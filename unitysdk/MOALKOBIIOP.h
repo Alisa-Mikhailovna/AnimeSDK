@@ -6,11 +6,11 @@ class MOALKOBIIOP;
 namespace RPG::Client { class GridFightGameSession; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOALKOBIIOP_CTOR_OFFSET UNITYSDK_OFFSET(0xC2DA5C0)
-#define MOALKOBIIOP_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xC2DA520)
-#define MOALKOBIIOP_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC2DA690)
+#define MOALKOBIIOP_CTOR_OFFSET UNITYSDK_OFFSET(0xCA71C20)
+#define MOALKOBIIOP_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xCA71B80)
+#define MOALKOBIIOP_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xCA71CF0)
 
-inline static constexpr unsigned int MOALKOBIIOP_TypeDefinitionIndex = 66957;
+inline static constexpr unsigned int MOALKOBIIOP_TypeDefinitionIndex = 68150;
 
 	class MOALKOBIIOP : public ::System::Object
 	{
@@ -18,7 +18,7 @@ inline static constexpr unsigned int MOALKOBIIOP_TypeDefinitionIndex = 66957;
 		::System::Collections::Generic::List_1<::CKHDLEHPOGJ*>* FPJJCBDIAHD; // 0x10
 		static ::MOALKOBIIOP** StaticGet_HPEJFCFEBOC()
 		{
-			return (::MOALKOBIIOP**)UnitySDK::FromName("", "MOALKOBIIOP")->GetStaticField(0xF540);
+			return (::MOALKOBIIOP**)UnitySDK::FromName("", "MOALKOBIIOP")->GetStaticField(0x10B50);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComplexSkillAIValueInTeamType_TypeDefinitionIndex = 15742;
+	inline static constexpr unsigned int ComplexSkillAIValueInTeamType_TypeDefinitionIndex = 16112;
 
 	enum class ComplexSkillAIValueInTeamType : ::System::Int32
 	{

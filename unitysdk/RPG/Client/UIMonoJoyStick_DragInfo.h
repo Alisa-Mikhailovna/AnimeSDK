@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_UIMONOJOYSTICK_DRAGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE90)
+#define RPG_CLIENT_UIMONOJOYSTICK_DRAGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x105DE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIMonoJoyStick_DragInfo_TypeDefinitionIndex = 74916;
+	inline static constexpr unsigned int UIMonoJoyStick_DragInfo_TypeDefinitionIndex = 76142;
 
 	struct alignas(4) UIMonoJoyStick_DragInfo
 	{

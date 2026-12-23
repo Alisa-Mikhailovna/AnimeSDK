@@ -8,23 +8,23 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define RPG_OUTLINEPOSTFXBEHAVIOR_KNEPAJDLOAF_ALACOOLGLGO_OFFSET UNITYSDK_OFFSET(0xF344B70)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_KNEPAJDLOAF_CTOR_OFFSET UNITYSDK_OFFSET(0xF3436D0)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_KNEPAJDLOAF_EXECUTE_OFFSET UNITYSDK_OFFSET(0xF344D50)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_KNEPAJDLOAF_GET_KEY_OFFSET UNITYSDK_OFFSET(0xF344980)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_KNEPAJDLOAF_ALACOOLGLGO_OFFSET UNITYSDK_OFFSET(0xFD0D6C0)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_KNEPAJDLOAF_CTOR_OFFSET UNITYSDK_OFFSET(0xFD0C3B0)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_KNEPAJDLOAF_EXECUTE_OFFSET UNITYSDK_OFFSET(0xFD0D8A0)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_KNEPAJDLOAF_GET_KEY_OFFSET UNITYSDK_OFFSET(0xFD0D500)
 
 namespace RPG
 {
-	inline static constexpr unsigned int OutlinePostFXBehavior_KNEPAJDLOAF_TypeDefinitionIndex = 52802;
+	inline static constexpr unsigned int OutlinePostFXBehavior_KNEPAJDLOAF_TypeDefinitionIndex = 53885;
 
 	class OutlinePostFXBehavior_KNEPAJDLOAF : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::UnityEngine::Material*>* OLHIEOOKKAE; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::Material*>* AFJEOBJJKCB; // 0x18
-		::UnityEngine::Material* KABHIMIFJMA; // 0x20
+		::UnityEngine::Material* GBPDAFLNJPN; // 0x10
+		::System::Collections::Generic::List_1<::UnityEngine::Material*>* OLHIEOOKKAE; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::Material*>* AFJEOBJJKCB; // 0x20
 		::RPG::OutlinePostFXBehavior* MIPMCEJIAMC; // 0x28
-		::UnityEngine::Material* GBPDAFLNJPN; // 0x30
+		::UnityEngine::Material* KABHIMIFJMA; // 0x30
 		::System::Int32 MOLMALIOKHN; // 0x38
 		::System::Void _ctor(::RPG::OutlinePostFXBehavior* a1)
 		{

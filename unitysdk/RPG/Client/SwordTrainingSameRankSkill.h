@@ -3,11 +3,11 @@
 namespace RPG::Client { class SwordTrainingSkillData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_SWORDTRAININGSAMERANKSKILL_CTOR_OFFSET UNITYSDK_OFFSET(0xFE570)
+#define RPG_CLIENT_SWORDTRAININGSAMERANKSKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x104F40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SwordTrainingSameRankSkill_TypeDefinitionIndex = 63388;
+	inline static constexpr unsigned int SwordTrainingSameRankSkill_TypeDefinitionIndex = 64566;
 
 	struct alignas(8) SwordTrainingSameRankSkill
 	{

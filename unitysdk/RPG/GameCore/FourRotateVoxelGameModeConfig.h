@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FourRotateVoxelGameModeConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELGAMEMODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F99C0)
-#define RPG_GAMECORE_FOURROTATEVOXELGAMEMODECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F98F0)
+#define RPG_GAMECORE_FOURROTATEVOXELGAMEMODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78F1B0)
+#define RPG_GAMECORE_FOURROTATEVOXELGAMEMODECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78F0E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelGameModeConfig_TypeDefinitionIndex = 16908;
+	inline static constexpr unsigned int FourRotateVoxelGameModeConfig_TypeDefinitionIndex = 17523;
 
 	class FourRotateVoxelGameModeConfig : public ::RPG::GameCore::JsonConfig
 	{

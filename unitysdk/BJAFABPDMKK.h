@@ -5,10 +5,10 @@ class GELIALJDFBL;
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerParamModifierCustomEvent; }
 
-#define BJAFABPDMKK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE59190)
-#define BJAFABPDMKK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE592F0)
+#define BJAFABPDMKK_CTOR_OFFSET UNITYSDK_OFFSET(0xC5706C0)
+#define BJAFABPDMKK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC570820)
 
-inline static constexpr unsigned int BJAFABPDMKK_TypeDefinitionIndex = 56964;
+inline static constexpr unsigned int BJAFABPDMKK_TypeDefinitionIndex = 58093;
 
 	class BJAFABPDMKK
 	{

@@ -6,12 +6,12 @@ namespace RPG::GameCore { class LevelPedestrianV2EmitInfo; }
 namespace RPG::GameCore { class LevelPedestrianV2RoadEntryInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANV2EMITINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA03A90)
-#define RPG_GAMECORE_LEVELPEDESTRIANV2EMITINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA038E0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2EMITINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B0370)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2EMITINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B01C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianV2EmitInfo_TypeDefinitionIndex = 17482;
+	inline static constexpr unsigned int LevelPedestrianV2EmitInfo_TypeDefinitionIndex = 18101;
 
 	class LevelPedestrianV2EmitInfo : public ::RPG::GameCore::JsonConfig
 	{

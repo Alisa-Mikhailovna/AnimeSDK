@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MLKDDLHNNHH.h"
 
-#define MPKCHKFKHMA_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FF9A0)
-#define MPKCHKFKHMA_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC2FF9B0)
+#define MPKCHKFKHMA_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9DEE0)
+#define MPKCHKFKHMA_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xCA9DEF0)
 
-inline static constexpr unsigned int MPKCHKFKHMA_TypeDefinitionIndex = 77685;
+inline static constexpr unsigned int MPKCHKFKHMA_TypeDefinitionIndex = 78929;
 
 	class MPKCHKFKHMA : public ::MLKDDLHNNHH
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LittleGameRadialBlurEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BJJFHIJKNGK_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F2710)
-#define BJJFHIJKNGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0F2740)
+#define BJJFHIJKNGK_CTOR_OFFSET UNITYSDK_OFFSET(0xC803860)
+#define BJJFHIJKNGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC803890)
 
-inline static constexpr unsigned int BJJFHIJKNGK_TypeDefinitionIndex = 54131;
+inline static constexpr unsigned int BJJFHIJKNGK_TypeDefinitionIndex = 55260;
 
 	class BJJFHIJKNGK
 	{

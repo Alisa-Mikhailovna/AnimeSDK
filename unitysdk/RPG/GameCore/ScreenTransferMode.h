@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ScreenTransferMode_TypeDefinitionIndex = 25265;
+	inline static constexpr unsigned int ScreenTransferMode_TypeDefinitionIndex = 25922;
 
 	enum class ScreenTransferMode : ::System::Int32
 	{

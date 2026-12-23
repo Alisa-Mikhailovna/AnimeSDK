@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DMGLFMNEJGL;
 class HNNMAGMNHAG;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define HNNMAGMNHAG_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0x16D476D0)
-#define HNNMAGMNHAG_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D478C0)
-#define HNNMAGMNHAG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D47670)
-#define HNNMAGMNHAG_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x16D47680)
+#define HNNMAGMNHAG_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0x17888700)
+#define HNNMAGMNHAG_CCTOR_OFFSET UNITYSDK_OFFSET(0x178888F0)
+#define HNNMAGMNHAG_CTOR_OFFSET UNITYSDK_OFFSET(0x178886A0)
+#define HNNMAGMNHAG_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x178886B0)
 
-inline static constexpr unsigned int HNNMAGMNHAG_TypeDefinitionIndex = 82159;
+inline static constexpr unsigned int HNNMAGMNHAG_TypeDefinitionIndex = 84070;
 
 	class HNNMAGMNHAG : public ::System::Object
 	{
 	public:
 		static ::HNNMAGMNHAG** StaticGet_FMJPMFEDIJL()
 		{
-			return (::HNNMAGMNHAG**)UnitySDK::FromName("", "HNNMAGMNHAG")->GetStaticField(0x1E410);
+			return (::HNNMAGMNHAG**)UnitySDK::FromName("", "HNNMAGMNHAG")->GetStaticField(0x8660);
 		}
 
 		::System::Void _ctor()
@@ -36,9 +36,9 @@ inline static constexpr unsigned int HNNMAGMNHAG_TypeDefinitionIndex = 82159;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HNNMAGMNHAG_JBIOGKPHKKC_OFFSET))(this);
 		}
 
-		::System::Object* BEJAJNEFHIB(::System::String* a1, ::DMGLFMNEJGL* a2)
+		::System::Object* BEJAJNEFHIB(::System::String* a1, ::RPG::Client::ITextProcessorContextProvider* a2)
 		{
-			return ((::System::Object*(*)(::PVOID, ::System::String*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + HNNMAGMNHAG_BEJAJNEFHIB_OFFSET))(this, a1, a2);
+			return ((::System::Object*(*)(::PVOID, ::System::String*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + HNNMAGMNHAG_BEJAJNEFHIB_OFFSET))(this, a1, a2);
 		}
 
 	};

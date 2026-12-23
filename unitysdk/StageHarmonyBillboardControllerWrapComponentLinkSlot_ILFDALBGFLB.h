@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class BillboardController; }
 
-#define STAGEHARMONYBILLBOARDCONTROLLERWRAPCOMPONENTLINKSLOT_ILFDALBGFLB_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A2A20)
+#define STAGEHARMONYBILLBOARDCONTROLLERWRAPCOMPONENTLINKSLOT_ILFDALBGFLB_CTOR_OFFSET UNITYSDK_OFFSET(0xFE78B80)
 
-inline static constexpr unsigned int StageHarmonyBillboardControllerWrapComponentLinkSlot_ILFDALBGFLB_TypeDefinitionIndex = 48389;
+inline static constexpr unsigned int StageHarmonyBillboardControllerWrapComponentLinkSlot_ILFDALBGFLB_TypeDefinitionIndex = 49235;
 
 	class StageHarmonyBillboardControllerWrapComponentLinkSlot_ILFDALBGFLB : public ::System::Object
 	{

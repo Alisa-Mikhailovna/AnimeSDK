@@ -8,24 +8,24 @@ namespace System { class Type; }
 namespace System::Reflection { class FieldInfo; }
 namespace System::Reflection { class PropertyInfo; }
 
-#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1757C230)
-#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1757BF10)
-#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_GETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x1757C0B0)
-#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1757C3D0)
-#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1757C4F0)
+#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x17E75C80)
+#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x17E75960)
+#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_GETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x17E75B00)
+#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_GETVALUE_OFFSET UNITYSDK_OFFSET(0x17E75E20)
+#define DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_SETVALUE_OFFSET UNITYSDK_OFFSET(0x17E75F40)
 
 namespace DesperateDevs::Utils
 {
-	inline static constexpr unsigned int PublicMemberInfo_TypeDefinitionIndex = 7108;
+	inline static constexpr unsigned int PublicMemberInfo_TypeDefinitionIndex = 7121;
 
 	class PublicMemberInfo : public ::System::Object
 	{
 	public:
 		::System::Reflection::PropertyInfo* _propertyInfo; // 0x10
-		::System::Reflection::FieldInfo* _fieldInfo; // 0x18
-		::Il2CppArray<::DesperateDevs::Utils::AttributeInfo*>* attributes; // 0x20
-		::System::Type* type; // 0x28
-		::System::String* name; // 0x30
+		::System::Type* type; // 0x18
+		::System::String* name; // 0x20
+		::Il2CppArray<::DesperateDevs::Utils::AttributeInfo*>* attributes; // 0x28
+		::System::Reflection::FieldInfo* _fieldInfo; // 0x30
 		::System::Void _ctor(::System::Reflection::FieldInfo* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Reflection::FieldInfo*))((::PBYTE)hIl2Cpp + DESPERATEDEVS_UTILS_PUBLICMEMBERINFO_CTOR_OFFSET))(this, a1);

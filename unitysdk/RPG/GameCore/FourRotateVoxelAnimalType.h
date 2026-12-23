@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelAnimalType_TypeDefinitionIndex = 16896;
+	inline static constexpr unsigned int FourRotateVoxelAnimalType_TypeDefinitionIndex = 17511;
 
 	enum class FourRotateVoxelAnimalType : ::System::Int32
 	{

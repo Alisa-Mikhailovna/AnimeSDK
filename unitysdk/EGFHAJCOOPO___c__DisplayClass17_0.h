@@ -5,17 +5,17 @@ class BDPODLBIFOH;
 class GNOCLCNNAPD;
 namespace RPG::Client::B51Racing { class B51RacingDIYPageViewModel; }
 
-#define EGFHAJCOOPO___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x152EAFE0)
-#define EGFHAJCOOPO___C__DISPLAYCLASS17_0__SHOWCARDIYPAGEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x152EC680)
+#define EGFHAJCOOPO___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE23B0)
+#define EGFHAJCOOPO___C__DISPLAYCLASS17_0__SHOWCARDIYPAGEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x16BE3A70)
 
-inline static constexpr unsigned int EGFHAJCOOPO___c__DisplayClass17_0_TypeDefinitionIndex = 84527;
+inline static constexpr unsigned int EGFHAJCOOPO___c__DisplayClass17_0_TypeDefinitionIndex = 87199;
 
 	class EGFHAJCOOPO___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::GNOCLCNNAPD* sceneService; // 0x10
-		::RPG::Client::B51Racing::B51RacingDIYPageViewModel* vm; // 0x18
-		::BDPODLBIFOH* transient; // 0x20
+		::BDPODLBIFOH* transient; // 0x10
+		::GNOCLCNNAPD* sceneService; // 0x18
+		::RPG::Client::B51Racing::B51RacingDIYPageViewModel* vm; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EGFHAJCOOPO___C__DISPLAYCLASS17_0_CTOR_OFFSET))(this);

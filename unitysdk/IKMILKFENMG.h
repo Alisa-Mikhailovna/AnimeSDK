@@ -5,11 +5,11 @@ class IKMILKFENMG;
 namespace RPG::Client::PixAir { class PixAirEquipItemChangeInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IKMILKFENMG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1746F130)
-#define IKMILKFENMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1746F1B0)
-#define IKMILKFENMG_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0x1746F1C0)
+#define IKMILKFENMG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBE428B0)
+#define IKMILKFENMG_CTOR_OFFSET UNITYSDK_OFFSET(0xBE42930)
+#define IKMILKFENMG_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xBE42940)
 
-inline static constexpr unsigned int IKMILKFENMG_TypeDefinitionIndex = 82054;
+inline static constexpr unsigned int IKMILKFENMG_TypeDefinitionIndex = 83965;
 
 	class IKMILKFENMG : public ::EEBDFMJEMBM
 	{

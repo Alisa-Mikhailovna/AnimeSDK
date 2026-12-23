@@ -4,10 +4,10 @@
 class IMENCDLHKAI;
 namespace System { class Action; }
 
-#define IMENCDLHKAI___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB8023F0)
-#define IMENCDLHKAI___C__DISPLAYCLASS5_0__REVERTTODEFAULT_B__0_OFFSET UNITYSDK_OFFSET(0xB8024C0)
+#define IMENCDLHKAI___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE86C30)
+#define IMENCDLHKAI___C__DISPLAYCLASS5_0__REVERTTODEFAULT_B__0_OFFSET UNITYSDK_OFFSET(0xBE86D00)
 
-inline static constexpr unsigned int IMENCDLHKAI___c__DisplayClass5_0_TypeDefinitionIndex = 59055;
+inline static constexpr unsigned int IMENCDLHKAI___c__DisplayClass5_0_TypeDefinitionIndex = 60187;
 
 	class IMENCDLHKAI___c__DisplayClass5_0 : public ::System::Object
 	{

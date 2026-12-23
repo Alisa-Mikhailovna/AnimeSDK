@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CONTROLLLIGHTEDITCOMP_CTOR_OFFSET UNITYSDK_OFFSET(0xD539ED0)
+#define RPG_CLIENT_CONTROLLLIGHTEDITCOMP_CTOR_OFFSET UNITYSDK_OFFSET(0xDE7B6B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ControllLightEditComp_TypeDefinitionIndex = 72147;
+	inline static constexpr unsigned int ControllLightEditComp_TypeDefinitionIndex = 73360;
 
 	class ControllLightEditComp : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int aePropertyType_TypeDefinitionIndex = 46811;
+	inline static constexpr unsigned int aePropertyType_TypeDefinitionIndex = 47639;
 
 	enum class aePropertyType : ::System::Int32
 	{

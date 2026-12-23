@@ -5,10 +5,10 @@
 class OONGDLIDJJJ;
 namespace RPG::GameCore { class CheckTurnStateAxis; }
 
-#define LLCIMAMACAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC002190)
-#define LLCIMAMACAH_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xC0021A0)
+#define LLCIMAMACAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7691F0)
+#define LLCIMAMACAH_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xC769200)
 
-inline static constexpr unsigned int LLCIMAMACAH_TypeDefinitionIndex = 55540;
+inline static constexpr unsigned int LLCIMAMACAH_TypeDefinitionIndex = 56669;
 
 	class LLCIMAMACAH : public ::BEMKNPIFMBI
 	{

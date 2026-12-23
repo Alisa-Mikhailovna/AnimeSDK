@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CARSTATEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE8FAFC0)
+#define CARSTATEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF3183A0)
 
-inline static constexpr unsigned int CarStateParam_TypeDefinitionIndex = 48104;
+inline static constexpr unsigned int CarStateParam_TypeDefinitionIndex = 48950;
 
 	class CarStateParam : public ::System::Object
 	{

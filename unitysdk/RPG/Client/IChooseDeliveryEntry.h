@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IChooseDeliveryEntry_TypeDefinitionIndex = 64967;
+	inline static constexpr unsigned int IChooseDeliveryEntry_TypeDefinitionIndex = 66151;
 
 	class IChooseDeliveryEntry
 	{

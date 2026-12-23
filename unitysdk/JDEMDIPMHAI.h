@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TimeRewindOverrideMaxRewindTime; }
 
-#define JDEMDIPMHAI_CTOR_OFFSET UNITYSDK_OFFSET(0xB9078E0)
-#define JDEMDIPMHAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB907910)
+#define JDEMDIPMHAI_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE7790)
+#define JDEMDIPMHAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFE77C0)
 
-inline static constexpr unsigned int JDEMDIPMHAI_TypeDefinitionIndex = 54565;
+inline static constexpr unsigned int JDEMDIPMHAI_TypeDefinitionIndex = 55694;
 
 	class JDEMDIPMHAI
 	{

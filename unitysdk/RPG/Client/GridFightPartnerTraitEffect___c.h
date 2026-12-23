@@ -8,43 +8,43 @@ namespace RPG::Client { class GridFightTraitConfig; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC1D640)
-#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC1D680)
-#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C__GETCOPYEQUIPDATA_B__36_0_OFFSET UNITYSDK_OFFSET(0xDC1D750)
-#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C__GET_BONUSTRAITCONFIGS_B__25_0_OFFSET UNITYSDK_OFFSET(0xDC1D690)
-#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C__GET_BONUSTRAITS_B__27_0_OFFSET UNITYSDK_OFFSET(0xDC1D6F0)
-#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C__GET_ROLEOPTIONS_B__48_0_OFFSET UNITYSDK_OFFSET(0xDC1D7A0)
+#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE53F8C0)
+#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE53F900)
+#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C__GETCOPYEQUIPDATA_B__36_0_OFFSET UNITYSDK_OFFSET(0xE53F9D0)
+#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C__GET_BONUSTRAITCONFIGS_B__25_0_OFFSET UNITYSDK_OFFSET(0xE53F910)
+#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C__GET_BONUSTRAITS_B__27_0_OFFSET UNITYSDK_OFFSET(0xE53F970)
+#define RPG_CLIENT_GRIDFIGHTPARTNERTRAITEFFECT___C__GET_ROLEOPTIONS_B__48_0_OFFSET UNITYSDK_OFFSET(0xE53FA20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPartnerTraitEffect___c_TypeDefinitionIndex = 67263;
+	inline static constexpr unsigned int GridFightPartnerTraitEffect___c_TypeDefinitionIndex = 68455;
 
 	class GridFightPartnerTraitEffect___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::Boolean>** StaticGet___9__36_0()
+		static ::System::Func_2<::RPG::Client::GridFightTraitConfig*, ::System::Boolean>** StaticGet___9__27_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72EF0);
+			return (::System::Func_2<::RPG::Client::GridFightTraitConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12D90);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightTraitConfig*, ::System::Boolean>** StaticGet___9__25_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightTraitConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72EF8);
+			return (::System::Func_2<::RPG::Client::GridFightTraitConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12D98);
 		}
 
-		static ::System::Func_2<::RPG::Client::GridFightRole*, ::RPG::Client::GridFightPartnerOption*>** StaticGet___9__48_0()
+		static ::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::Boolean>** StaticGet___9__36_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::RPG::Client::GridFightPartnerOption*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72F00);
+			return (::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12DA0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72F08);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12DA8);
 		}
 
-		static ::System::Func_2<::RPG::Client::GridFightTraitConfig*, ::System::Boolean>** StaticGet___9__27_0()
+		static ::System::Func_2<::RPG::Client::GridFightRole*, ::RPG::Client::GridFightPartnerOption*>** StaticGet___9__48_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightTraitConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72F10);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::RPG::Client::GridFightPartnerOption*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12DB0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 #include "unitysdk/MLKDDLHNNHH.h"
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define BGEEEPNMHOD_CTOR_OFFSET UNITYSDK_OFFSET(0xBB044B0)
-#define BGEEEPNMHOD_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xBB04330)
+#define BGEEEPNMHOD_CTOR_OFFSET UNITYSDK_OFFSET(0xC213590)
+#define BGEEEPNMHOD_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC213410)
 
-inline static constexpr unsigned int BGEEEPNMHOD_TypeDefinitionIndex = 78602;
+inline static constexpr unsigned int BGEEEPNMHOD_TypeDefinitionIndex = 79847;
 
 	class BGEEEPNMHOD : public ::MLKDDLHNNHH
 	{

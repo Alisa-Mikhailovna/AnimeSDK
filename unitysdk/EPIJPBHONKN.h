@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_CurrentTurnCompare; }
 
-#define EPIJPBHONKN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7624D0)
-#define EPIJPBHONKN_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D792140)
+#define EPIJPBHONKN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5A5530)
+#define EPIJPBHONKN_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E5D5120)
 
-inline static constexpr unsigned int EPIJPBHONKN_TypeDefinitionIndex = 37282;
+inline static constexpr unsigned int EPIJPBHONKN_TypeDefinitionIndex = 37942;
 
 	class EPIJPBHONKN : public ::HHOHBHGLHHF
 	{

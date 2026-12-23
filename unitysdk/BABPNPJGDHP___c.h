@@ -5,23 +5,23 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define BABPNPJGDHP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16CDE420)
-#define BABPNPJGDHP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16CDE450)
-#define BABPNPJGDHP___C__SORTDARKTEAMMULTIROWMEMBER_B__12_0_OFFSET UNITYSDK_OFFSET(0x16CDE460)
+#define BABPNPJGDHP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x176B9CD0)
+#define BABPNPJGDHP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x176B9D00)
+#define BABPNPJGDHP___C__SORTDARKTEAMMULTIROWMEMBER_B__12_0_OFFSET UNITYSDK_OFFSET(0x176B9D10)
 
-inline static constexpr unsigned int BABPNPJGDHP___c_TypeDefinitionIndex = 60327;
+inline static constexpr unsigned int BABPNPJGDHP___c_TypeDefinitionIndex = 61463;
 
 	class BABPNPJGDHP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62610);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44280);
 		}
 
 		static ::System::Comparison_1<::RPG::GameCore::GameEntity*>** StaticGet___9__12_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62618);
+			return (::System::Comparison_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44288);
 		}
 
 		static ::System::Void _cctor()

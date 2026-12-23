@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Reflection { class TypeInfo; }
 
-#define MESSAGEPACK_IMMUTABLECOLLECTION_REFLECTIONEXTENSIONS_ISNULLABLE_OFFSET UNITYSDK_OFFSET(0x1CD0AF70)
+#define MESSAGEPACK_IMMUTABLECOLLECTION_REFLECTIONEXTENSIONS_ISNULLABLE_OFFSET UNITYSDK_OFFSET(0x1DB26AB0)
 
 namespace MessagePack::ImmutableCollection
 {
-	inline static constexpr unsigned int ReflectionExtensions_TypeDefinitionIndex = 7382;
+	inline static constexpr unsigned int ReflectionExtensions_TypeDefinitionIndex = 7395;
 
 	class ReflectionExtensions : public ::System::Object
 	{

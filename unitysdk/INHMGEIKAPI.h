@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define INHMGEIKAPI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E10D1D0)
-#define INHMGEIKAPI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E10D7A0)
-#define INHMGEIKAPI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E10D340)
-#define INHMGEIKAPI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E10CC40)
-#define INHMGEIKAPI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E10CED0)
-#define INHMGEIKAPI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E10D3E0)
-#define INHMGEIKAPI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E10D430)
-#define INHMGEIKAPI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E10D210)
-#define INHMGEIKAPI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E10CE70)
-#define INHMGEIKAPI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E10D040)
-#define INHMGEIKAPI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E10D2A0)
-#define INHMGEIKAPI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E10CBC0)
+#define INHMGEIKAPI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EF96A10)
+#define INHMGEIKAPI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF96FE0)
+#define INHMGEIKAPI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EF96B80)
+#define INHMGEIKAPI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EF96480)
+#define INHMGEIKAPI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EF96710)
+#define INHMGEIKAPI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EF96C20)
+#define INHMGEIKAPI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EF96C70)
+#define INHMGEIKAPI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EF96A50)
+#define INHMGEIKAPI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EF966B0)
+#define INHMGEIKAPI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EF96880)
+#define INHMGEIKAPI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EF96AE0)
+#define INHMGEIKAPI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EF96400)
 
-inline static constexpr unsigned int INHMGEIKAPI_TypeDefinitionIndex = 13955;
+inline static constexpr unsigned int INHMGEIKAPI_TypeDefinitionIndex = 14321;
 
 	class INHMGEIKAPI : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ILBattleStageConfigRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ILBattleStageConfigRow*>**)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x1C940);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x11B00);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x1C948);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x11B08);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ILBattleStageConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x1C950);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ILBattleStageConfigRow*>**)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x11B10);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x5DB0);
+			return (::System::Byte*)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x5BC0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x5DB1);
+			return (::System::Boolean*)UnitySDK::FromName("", "INHMGEIKAPI")->GetStaticField(0x5BC1);
 		}
 
 		static ::System::Void _cctor()

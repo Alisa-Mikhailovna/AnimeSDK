@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ElfBuff; }
 
-#define PCPDHLJDDLH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB66E50)
+#define PCPDHLJDDLH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C2400)
 
-inline static constexpr unsigned int PCPDHLJDDLH_TypeDefinitionIndex = 44628;
+inline static constexpr unsigned int PCPDHLJDDLH_TypeDefinitionIndex = 45286;
 
 	class PCPDHLJDDLH : public ::System::Object
 	{

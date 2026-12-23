@@ -6,13 +6,13 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_QTETRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF40D350)
-#define RPGTOOLS_TIMELINE_QTETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xF40D4B0)
-#define RPGTOOLS_TIMELINE_QTETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF40D630)
+#define RPGTOOLS_TIMELINE_QTETRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDE30A0)
+#define RPGTOOLS_TIMELINE_QTETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xFDE3200)
+#define RPGTOOLS_TIMELINE_QTETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE3380)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int QTETrack_TypeDefinitionIndex = 49304;
+	inline static constexpr unsigned int QTETrack_TypeDefinitionIndex = 50164;
 
 	class QTETrack : public ::UnityEngine::Timeline::TrackAsset
 	{

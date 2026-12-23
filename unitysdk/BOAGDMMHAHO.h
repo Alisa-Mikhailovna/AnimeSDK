@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddStreamingSource; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BOAGDMMHAHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC767CA0)
-#define BOAGDMMHAHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC767CD0)
+#define BOAGDMMHAHO_CTOR_OFFSET UNITYSDK_OFFSET(0xD137590)
+#define BOAGDMMHAHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD1375C0)
 
-inline static constexpr unsigned int BOAGDMMHAHO_TypeDefinitionIndex = 59104;
+inline static constexpr unsigned int BOAGDMMHAHO_TypeDefinitionIndex = 60236;
 
 	class BOAGDMMHAHO
 	{

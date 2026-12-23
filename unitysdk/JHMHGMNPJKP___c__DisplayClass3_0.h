@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class LevelGraphComponent; }
 
-#define JHMHGMNPJKP___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9E0BE0)
-#define JHMHGMNPJKP___C__DISPLAYCLASS3_0___CREATEPERFORMANCELEVELGRAPH_B__0_OFFSET UNITYSDK_OFFSET(0xB9E0BF0)
+#define JHMHGMNPJKP___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C7EF0)
+#define JHMHGMNPJKP___C__DISPLAYCLASS3_0___CREATEPERFORMANCELEVELGRAPH_B__0_OFFSET UNITYSDK_OFFSET(0xC0C7F00)
 
-inline static constexpr unsigned int JHMHGMNPJKP___c__DisplayClass3_0_TypeDefinitionIndex = 63399;
+inline static constexpr unsigned int JHMHGMNPJKP___c__DisplayClass3_0_TypeDefinitionIndex = 64577;
 
 	class JHMHGMNPJKP___c__DisplayClass3_0 : public ::System::Object
 	{

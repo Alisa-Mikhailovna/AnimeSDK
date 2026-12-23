@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NBKBJHIFENA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8F0670)
+#define NBKBJHIFENA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E741F80)
 
-inline static constexpr unsigned int NBKBJHIFENA_TypeDefinitionIndex = 37380;
+inline static constexpr unsigned int NBKBJHIFENA_TypeDefinitionIndex = 38040;
 
 	class NBKBJHIFENA : public ::System::Object
 	{

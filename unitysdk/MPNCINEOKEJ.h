@@ -5,33 +5,33 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Font; }
 
-#define MPNCINEOKEJ_BAKANEIBLIP_OFFSET UNITYSDK_OFFSET(0xC301FB0)
-#define MPNCINEOKEJ_BKIMIPMLMKL_OFFSET UNITYSDK_OFFSET(0xC301E40)
-#define MPNCINEOKEJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xC302240)
-#define MPNCINEOKEJ_JGGOCPLLPPA_OFFSET UNITYSDK_OFFSET(0xC301790)
-#define MPNCINEOKEJ_LBBFGADNEHG_OFFSET UNITYSDK_OFFSET(0xC301940)
-#define MPNCINEOKEJ_LPFCIDHEJFE_OFFSET UNITYSDK_OFFSET(0xC3019D0)
-#define MPNCINEOKEJ_NFDOMALHMOJ_OFFSET UNITYSDK_OFFSET(0xC302120)
-#define MPNCINEOKEJ_NPAAKCGMOLP_OFFSET UNITYSDK_OFFSET(0xC301C10)
+#define MPNCINEOKEJ_BAKANEIBLIP_OFFSET UNITYSDK_OFFSET(0xCAA06D0)
+#define MPNCINEOKEJ_BKIMIPMLMKL_OFFSET UNITYSDK_OFFSET(0xCAA0560)
+#define MPNCINEOKEJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAA0990)
+#define MPNCINEOKEJ_JGGOCPLLPPA_OFFSET UNITYSDK_OFFSET(0xCA9FE80)
+#define MPNCINEOKEJ_LBBFGADNEHG_OFFSET UNITYSDK_OFFSET(0xCAA0030)
+#define MPNCINEOKEJ_LPFCIDHEJFE_OFFSET UNITYSDK_OFFSET(0xCAA00C0)
+#define MPNCINEOKEJ_NFDOMALHMOJ_OFFSET UNITYSDK_OFFSET(0xCAA0870)
+#define MPNCINEOKEJ_NPAAKCGMOLP_OFFSET UNITYSDK_OFFSET(0xCAA0300)
 
-inline static constexpr unsigned int MPNCINEOKEJ_TypeDefinitionIndex = 74756;
+inline static constexpr unsigned int MPNCINEOKEJ_TypeDefinitionIndex = 75976;
 
 	class MPNCINEOKEJ : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>** StaticGet_DCELJHGLCLH()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("", "MPNCINEOKEJ")->GetStaticField(0x11A90);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("", "MPNCINEOKEJ")->GetStaticField(0x14950);
 		}
 
 		static ::UnityEngine::Font** StaticGet_EGBLKEDNFDN()
 		{
-			return (::UnityEngine::Font**)UnitySDK::FromName("", "MPNCINEOKEJ")->GetStaticField(0x11A98);
+			return (::UnityEngine::Font**)UnitySDK::FromName("", "MPNCINEOKEJ")->GetStaticField(0x14958);
 		}
 
 		static ::System::Boolean* StaticGet_CPKGNGANNIO()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MPNCINEOKEJ")->GetStaticField(0x3A20);
+			return (::System::Boolean*)UnitySDK::FromName("", "MPNCINEOKEJ")->GetStaticField(0x6440);
 		}
 
 		// static const ::System::Object CJKPHGBNHFL; // 0x0

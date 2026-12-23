@@ -11,16 +11,16 @@ namespace System::Runtime::Serialization { class SerializationInfo; }
 namespace System::Security::Claims { class ClaimsIdentity; }
 namespace System::Security::Claims { class ClaimsPrincipal; }
 
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D4DD300)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D4DBC10)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4DBBB0)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_DESERIALIZEIDENTITIES_OFFSET UNITYSDK_OFFSET(0x1D4DCCA0)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D4DBCB0)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_GET_CLAIMSPRINCIPALSELECTOR_OFFSET UNITYSDK_OFFSET(0x1D4DBB50)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_ONDESERIALIZEDMETHOD_OFFSET UNITYSDK_OFFSET(0x1D4DCC60)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_ONSERIALIZINGMETHOD_OFFSET UNITYSDK_OFFSET(0x1D4DBE70)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_SELECTPRIMARYIDENTITY_OFFSET UNITYSDK_OFFSET(0x1D4DB650)
-#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_SERIALIZEIDENTITIES_OFFSET UNITYSDK_OFFSET(0x1D4DBEB0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E31CD60)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E31B590)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E31B530)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_DESERIALIZEIDENTITIES_OFFSET UNITYSDK_OFFSET(0x1E31C620)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E31B630)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_GET_CLAIMSPRINCIPALSELECTOR_OFFSET UNITYSDK_OFFSET(0x1E31B4D0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_ONDESERIALIZEDMETHOD_OFFSET UNITYSDK_OFFSET(0x1E31C5E0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_ONSERIALIZINGMETHOD_OFFSET UNITYSDK_OFFSET(0x1E31B7F0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_SELECTPRIMARYIDENTITY_OFFSET UNITYSDK_OFFSET(0x1E31AFD0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIMSPRINCIPAL_SERIALIZEIDENTITIES_OFFSET UNITYSDK_OFFSET(0x1E31B830)
 
 namespace System::Security::Claims
 {
@@ -30,17 +30,17 @@ namespace System::Security::Claims
 	{
 	public:
 		::System::String* m_serializedClaimsIdentities; // 0x10
-		::Il2CppArray<::System::Byte>* m_userSerializationData; // 0x18
-		::System::Collections::Generic::List_1<::System::Security::Claims::ClaimsIdentity*>* m_identities; // 0x20
-		::System::String* m_version; // 0x28
+		::System::String* m_version; // 0x18
+		::Il2CppArray<::System::Byte>* m_userSerializationData; // 0x20
+		::System::Collections::Generic::List_1<::System::Security::Claims::ClaimsIdentity*>* m_identities; // 0x28
 		static ::System::Func_1<::System::Security::Claims::ClaimsPrincipal*>** StaticGet_s_principalSelector()
 		{
-			return (::System::Func_1<::System::Security::Claims::ClaimsPrincipal*>**)UnitySDK::FromName("System.Security.Claims", "ClaimsPrincipal")->GetStaticField(0x1FE30);
+			return (::System::Func_1<::System::Security::Claims::ClaimsPrincipal*>**)UnitySDK::FromName("System.Security.Claims", "ClaimsPrincipal")->GetStaticField(0x20F20);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::System::Security::Claims::ClaimsIdentity*>*, ::System::Security::Claims::ClaimsIdentity*>** StaticGet_s_identitySelector()
 		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::System::Security::Claims::ClaimsIdentity*>*, ::System::Security::Claims::ClaimsIdentity*>**)UnitySDK::FromName("System.Security.Claims", "ClaimsPrincipal")->GetStaticField(0x1FE38);
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::System::Security::Claims::ClaimsIdentity*>*, ::System::Security::Claims::ClaimsIdentity*>**)UnitySDK::FromName("System.Security.Claims", "ClaimsPrincipal")->GetStaticField(0x20F28);
 		}
 
 		::System::Void _ctor()

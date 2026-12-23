@@ -9,23 +9,23 @@ class GKLHLDECJOL;
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EEDKHKMLMBF_CTOR_OFFSET UNITYSDK_OFFSET(0x147EA2A0)
-#define EEDKHKMLMBF_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0x147EA250)
-#define EEDKHKMLMBF_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0x147EA200)
-#define EEDKHKMLMBF_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x147EA140)
+#define EEDKHKMLMBF_CTOR_OFFSET UNITYSDK_OFFSET(0x15D39BC0)
+#define EEDKHKMLMBF_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0x15D39B70)
+#define EEDKHKMLMBF_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0x15D39B20)
+#define EEDKHKMLMBF_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x15D39A60)
 
-inline static constexpr unsigned int EEDKHKMLMBF_TypeDefinitionIndex = 55248;
+inline static constexpr unsigned int EEDKHKMLMBF_TypeDefinitionIndex = 56377;
 
 	class EEDKHKMLMBF : public ::CMPGEAFHHDC
 	{
 	public:
-		::RPG::GameCore::TaskContext* GPKCGOLOJKC; // 0x18
-		::RPG::GameCore::GameEntity* CFOAICLAMHO; // 0x20
+		::RPG::GameCore::GameEntity* DOCLLEDKMNK; // 0x18
+		::ENLBMCKHJOG* MGOHJJNKGNJ; // 0x20
 		::GKLHLDECJOL* MCDGBGOBFJN; // 0x28
-		::ENLBMCKHJOG* MGOHJJNKGNJ; // 0x30
-		::RPG::GameCore::GameEntity* DOCLLEDKMNK; // 0x38
-		::RPG::GameCore::FixPoint EMOHBJJJBDP; // 0x40
-		::RPG::GameCore::FixPoint DHCDELLIONN; // 0x48
+		::RPG::GameCore::GameEntity* CFOAICLAMHO; // 0x30
+		::RPG::GameCore::TaskContext* GPKCGOLOJKC; // 0x38
+		::RPG::GameCore::FixPoint DHCDELLIONN; // 0x40
+		::RPG::GameCore::FixPoint EMOHBJJJBDP; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EEDKHKMLMBF_CTOR_OFFSET))(this);

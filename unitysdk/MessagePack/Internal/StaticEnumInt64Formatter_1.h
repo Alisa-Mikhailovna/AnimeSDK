@@ -4,7 +4,7 @@
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int StaticEnumInt64Formatter_1_TypeDefinitionIndex = 7363;
+	inline static constexpr unsigned int StaticEnumInt64Formatter_1_TypeDefinitionIndex = 7376;
 
 	template <typename T>
 	class StaticEnumInt64Formatter_1 : public ::System::Object

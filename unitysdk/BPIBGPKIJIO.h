@@ -4,18 +4,18 @@
 #include "unitysdk/System/Object.h"
 namespace Proto { class MonopolyActionResult; }
 
-#define BPIBGPKIJIO_CTOR_OFFSET UNITYSDK_OFFSET(0xCB46E80)
-#define BPIBGPKIJIO_TRIGGER_OFFSET UNITYSDK_OFFSET(0xCB46F10)
+#define BPIBGPKIJIO_CTOR_OFFSET UNITYSDK_OFFSET(0xD15C420)
+#define BPIBGPKIJIO_TRIGGER_OFFSET UNITYSDK_OFFSET(0xD15C4B0)
 
-inline static constexpr unsigned int BPIBGPKIJIO_TypeDefinitionIndex = 68171;
+inline static constexpr unsigned int BPIBGPKIJIO_TypeDefinitionIndex = 69363;
 
 	class BPIBGPKIJIO : public ::System::Object
 	{
 	public:
 		::System::UInt32 AIDLKPHEAMD; // 0x10
 		::System::UInt32 NBJOOFCNMFM; // 0x14
-		::RPG::Client::MonopolyEffectShowType GDEIGEOELDJ; // 0x18
-		::System::UInt32 NHGPMJAGGCJ; // 0x1C
+		::System::UInt32 NHGPMJAGGCJ; // 0x18
+		::RPG::Client::MonopolyEffectShowType GDEIGEOELDJ; // 0x1C
 		::System::UInt32 IHFNLAGGGNM; // 0x20
 		::System::Void _ctor(::Proto::MonopolyActionResult* a1)
 		{

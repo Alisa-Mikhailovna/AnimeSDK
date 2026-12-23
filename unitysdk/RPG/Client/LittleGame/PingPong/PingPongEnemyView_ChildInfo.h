@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGENEMYVIEW_CHILDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDEE7B20)
+#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGENEMYVIEW_CHILDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A8B40)
 
 namespace RPG::Client::LittleGame::PingPong
 {
-	inline static constexpr unsigned int PingPongEnemyView_ChildInfo_TypeDefinitionIndex = 79012;
+	inline static constexpr unsigned int PingPongEnemyView_ChildInfo_TypeDefinitionIndex = 80257;
 
 	class PingPongEnemyView_ChildInfo : public ::System::Object
 	{

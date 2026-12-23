@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft
 {
-	inline static constexpr unsigned int MechCraftSymmetryType_TypeDefinitionIndex = 42638;
+	inline static constexpr unsigned int MechCraftSymmetryType_TypeDefinitionIndex = 43283;
 
 	enum class MechCraftSymmetryType : ::System::Int32
 	{

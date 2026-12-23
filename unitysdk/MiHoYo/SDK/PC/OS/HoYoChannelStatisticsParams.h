@@ -4,18 +4,18 @@
 namespace MiHoYo::SDK::PC::OS { class XboxStatisticsParamExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B7E30)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7E20)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEE4300)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFC390)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelStatisticsParams_TypeDefinitionIndex = 8640;
+	inline static constexpr unsigned int HoYoChannelStatisticsParams_TypeDefinitionIndex = 8713;
 
 	class HoYoChannelStatisticsParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{
 	public:
-		::System::String* action; // 0x18
-		::MiHoYo::SDK::PC::OS::XboxStatisticsParamExtension* xbox; // 0x20
+		::System::String* action; // 0x20
+		::MiHoYo::SDK::PC::OS::XboxStatisticsParamExtension* xbox; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSPARAMS_CTOR_OFFSET))(this);

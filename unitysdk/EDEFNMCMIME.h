@@ -6,11 +6,11 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDEFNMCMIME_CMMJFAELBKE_OFFSET UNITYSDK_OFFSET(0x140CEB30)
-#define EDEFNMCMIME_CTOR_OFFSET UNITYSDK_OFFSET(0x140CE890)
-#define EDEFNMCMIME_EVALUATE_OFFSET UNITYSDK_OFFSET(0x140CE8C0)
+#define EDEFNMCMIME_CMMJFAELBKE_OFFSET UNITYSDK_OFFSET(0x15245880)
+#define EDEFNMCMIME_CTOR_OFFSET UNITYSDK_OFFSET(0x152455D0)
+#define EDEFNMCMIME_EVALUATE_OFFSET UNITYSDK_OFFSET(0x15245600)
 
-inline static constexpr unsigned int EDEFNMCMIME_TypeDefinitionIndex = 59219;
+inline static constexpr unsigned int EDEFNMCMIME_TypeDefinitionIndex = 60351;
 
 	class EDEFNMCMIME
 	{

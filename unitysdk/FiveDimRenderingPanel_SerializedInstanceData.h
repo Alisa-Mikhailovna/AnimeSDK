@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int FiveDimRenderingPanel_SerializedInstanceData_TypeDefinitionIndex = 48150;
+inline static constexpr unsigned int FiveDimRenderingPanel_SerializedInstanceData_TypeDefinitionIndex = 48996;
 
 	struct alignas(4) FiveDimRenderingPanel_SerializedInstanceData
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceRegionRandomType_TypeDefinitionIndex = 11006;
+	inline static constexpr unsigned int CakeRaceRegionRandomType_TypeDefinitionIndex = 11338;
 
 	enum class CakeRaceRegionRandomType : ::System::Int32
 	{

@@ -15,7 +15,7 @@ namespace ZenFulcrum::VR::OpenVRBinding { class IVRSettings__Sync; }
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int IVRSettings_TypeDefinitionIndex = 40091;
+	inline static constexpr unsigned int IVRSettings_TypeDefinitionIndex = 40750;
 
 	struct alignas(8) IVRSettings
 	{

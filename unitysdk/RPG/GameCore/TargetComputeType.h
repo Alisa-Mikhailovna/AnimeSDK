@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetComputeType_TypeDefinitionIndex = 25275;
+	inline static constexpr unsigned int TargetComputeType_TypeDefinitionIndex = 25932;
 
 	enum class TargetComputeType : ::System::Int32
 	{

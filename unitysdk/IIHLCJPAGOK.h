@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class MODIHPIFAPK;
 
-#define IIHLCJPAGOK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D859EA0)
-#define IIHLCJPAGOK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D859EB0)
+#define IIHLCJPAGOK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E69D180)
+#define IIHLCJPAGOK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E69D190)
 
-inline static constexpr unsigned int IIHLCJPAGOK_TypeDefinitionIndex = 38123;
+inline static constexpr unsigned int IIHLCJPAGOK_TypeDefinitionIndex = 38783;
 
 	class IIHLCJPAGOK : public ::System::Object
 	{

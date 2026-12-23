@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_PIXAIR_PIXAIRPLANESTATUSCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE5BDAF0)
-#define RPG_CLIENT_PIXAIR_PIXAIRPLANESTATUSCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE5BDB30)
+#define RPG_CLIENT_PIXAIR_PIXAIRPLANESTATUSCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF74E30)
+#define RPG_CLIENT_PIXAIR_PIXAIRPLANESTATUSCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEF74E70)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirPlaneStatusControl___c_TypeDefinitionIndex = 82024;
+	inline static constexpr unsigned int PixAirPlaneStatusControl___c_TypeDefinitionIndex = 83935;
 
 	class PixAirPlaneStatusControl___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x39120);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x3BCA0);
 		}
 
 		static ::System::Void _cctor()

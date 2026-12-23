@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LittleGameState_TypeDefinitionIndex = 61854;
+	inline static constexpr unsigned int LittleGameState_TypeDefinitionIndex = 63008;
 
 	enum class LittleGameState : ::System::Int32
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightClaraEnhanceOptionConfig; }
 
-#define RPG_CLIENT_GRIDFIGHTCLARAENHANCEEFFECT___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDA94A20)
-#define RPG_CLIENT_GRIDFIGHTCLARAENHANCEEFFECT___C__DISPLAYCLASS17_0__GET_HASULTRA_B__0_OFFSET UNITYSDK_OFFSET(0xDA94B10)
+#define RPG_CLIENT_GRIDFIGHTCLARAENHANCEEFFECT___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE41F6A0)
+#define RPG_CLIENT_GRIDFIGHTCLARAENHANCEEFFECT___C__DISPLAYCLASS17_0__GET_HASULTRA_B__0_OFFSET UNITYSDK_OFFSET(0xE41F6B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightClaraEnhanceEffect___c__DisplayClass17_0_TypeDefinitionIndex = 67206;
+	inline static constexpr unsigned int GridFightClaraEnhanceEffect___c__DisplayClass17_0_TypeDefinitionIndex = 68398;
 
 	class GridFightClaraEnhanceEffect___c__DisplayClass17_0 : public ::System::Object
 	{

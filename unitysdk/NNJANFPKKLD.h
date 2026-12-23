@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapTeamFormation; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NNJANFPKKLD_CTOR_OFFSET UNITYSDK_OFFSET(0xC598EF0)
-#define NNJANFPKKLD_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC598F10)
+#define NNJANFPKKLD_CTOR_OFFSET UNITYSDK_OFFSET(0xCD53CE0)
+#define NNJANFPKKLD_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCD53D00)
 
-inline static constexpr unsigned int NNJANFPKKLD_TypeDefinitionIndex = 60526;
+inline static constexpr unsigned int NNJANFPKKLD_TypeDefinitionIndex = 61662;
 
 	class NNJANFPKKLD
 	{

@@ -4,25 +4,24 @@
 namespace System { class Object; }
 namespace XLua { class LuaEnv; }
 
-#define XLUA_LUABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x15C76C30)
-#define XLUA_LUABASE_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x15C76DF0)
-#define XLUA_LUABASE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x15C76D10)
-#define XLUA_LUABASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x15C770E0)
-#define XLUA_LUABASE_FINALIZE_OFFSET UNITYSDK_OFFSET(0x15C76C40)
-#define XLUA_LUABASE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x15C776D0)
-#define XLUA_LUABASE_PUSH_OFFSET UNITYSDK_OFFSET(0x15C77A60)
+#define XLUA_LUABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x166722B0)
+#define XLUA_LUABASE_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x16672470)
+#define XLUA_LUABASE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16672390)
+#define XLUA_LUABASE_EQUALS_OFFSET UNITYSDK_OFFSET(0x16672760)
+#define XLUA_LUABASE_FINALIZE_OFFSET UNITYSDK_OFFSET(0x166722C0)
+#define XLUA_LUABASE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x16672D50)
+#define XLUA_LUABASE_PUSH_OFFSET UNITYSDK_OFFSET(0x166730E0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaBase_TypeDefinitionIndex = 51254;
+	inline static constexpr unsigned int LuaBase_TypeDefinitionIndex = 52333;
 
 	class LuaBase : public ::System::Object
 	{
 	public:
 		::XLua::LuaEnv* luaEnv; // 0x10
-		::System::Boolean disposed; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::Int32 luaReference; // 0x1C
+		::System::Int32 luaReference; // 0x18
+		::System::Boolean disposed; // 0x1C
 		::System::Void _ctor(::System::Int32 a1, ::XLua::LuaEnv* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::XLua::LuaEnv*))((::PBYTE)hIl2Cpp + XLUA_LUABASE_CTOR_OFFSET))(this, a1, a2);

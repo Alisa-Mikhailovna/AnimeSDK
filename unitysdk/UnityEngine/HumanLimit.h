@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int HumanLimit_TypeDefinitionIndex = 5727;
+	inline static constexpr unsigned int HumanLimit_TypeDefinitionIndex = 5740;
 
 	struct alignas(4) HumanLimit
 	{

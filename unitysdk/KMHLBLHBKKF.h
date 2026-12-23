@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define KMHLBLHBKKF_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA2E00)
+#define KMHLBLHBKKF_CTOR_OFFSET UNITYSDK_OFFSET(0xC4A9080)
 
-inline static constexpr unsigned int KMHLBLHBKKF_TypeDefinitionIndex = 61902;
+inline static constexpr unsigned int KMHLBLHBKKF_TypeDefinitionIndex = 63059;
 
 	class KMHLBLHBKKF : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class JOGGBGBENHJ;
 
-#define EOFDHAPECOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC25480)
+#define EOFDHAPECOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA95E50)
 
-inline static constexpr unsigned int EOFDHAPECOF_TypeDefinitionIndex = 44201;
+inline static constexpr unsigned int EOFDHAPECOF_TypeDefinitionIndex = 44859;
 
 	class EOFDHAPECOF : public ::System::Object
 	{

@@ -5,23 +5,23 @@ class LPHINGPIEAJ;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define ALMCMIDIKDD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x163DF980)
-#define ALMCMIDIKDD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x163DF9C0)
-#define ALMCMIDIKDD___C___COLLECTMISSINGDISHES_B__6_0_OFFSET UNITYSDK_OFFSET(0x163DF9D0)
+#define ALMCMIDIKDD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17089100)
+#define ALMCMIDIKDD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17089140)
+#define ALMCMIDIKDD___C___COLLECTMISSINGDISHES_B__6_0_OFFSET UNITYSDK_OFFSET(0x17089150)
 
-inline static constexpr unsigned int ALMCMIDIKDD___c_TypeDefinitionIndex = 79895;
+inline static constexpr unsigned int ALMCMIDIKDD___c_TypeDefinitionIndex = 81476;
 
 	class ALMCMIDIKDD___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52330);
-		}
-
 		static ::System::Comparison_1<::LPHINGPIEAJ*>** StaticGet___9__6_0()
 		{
-			return (::System::Comparison_1<::LPHINGPIEAJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52338);
+			return (::System::Comparison_1<::LPHINGPIEAJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x378F0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x378F8);
 		}
 
 		static ::System::Void _cctor()

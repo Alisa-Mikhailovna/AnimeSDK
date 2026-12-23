@@ -5,13 +5,13 @@ namespace Spine { class AtlasPage; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SPINE_UNITY_NOOPTEXTURELOADER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBFC80)
-#define SPINE_UNITY_NOOPTEXTURELOADER_LOAD_OFFSET UNITYSDK_OFFSET(0x1FFBFC60)
-#define SPINE_UNITY_NOOPTEXTURELOADER_UNLOAD_OFFSET UNITYSDK_OFFSET(0x1FFBFC70)
+#define SPINE_UNITY_NOOPTEXTURELOADER_CTOR_OFFSET UNITYSDK_OFFSET(0x20EBB110)
+#define SPINE_UNITY_NOOPTEXTURELOADER_LOAD_OFFSET UNITYSDK_OFFSET(0x20EBB0F0)
+#define SPINE_UNITY_NOOPTEXTURELOADER_UNLOAD_OFFSET UNITYSDK_OFFSET(0x20EBB100)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int NoOpTextureLoader_TypeDefinitionIndex = 46084;
+	inline static constexpr unsigned int NoOpTextureLoader_TypeDefinitionIndex = 46912;
 
 	class NoOpTextureLoader : public ::System::Object
 	{

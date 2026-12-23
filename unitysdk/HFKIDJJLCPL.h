@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyTeamBoostPointMax; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HFKIDJJLCPL_CTOR_OFFSET UNITYSDK_OFFSET(0x16BCFAC0)
-#define HFKIDJJLCPL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BCFAF0)
+#define HFKIDJJLCPL_CTOR_OFFSET UNITYSDK_OFFSET(0x17743AA0)
+#define HFKIDJJLCPL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17743AD0)
 
-inline static constexpr unsigned int HFKIDJJLCPL_TypeDefinitionIndex = 56401;
+inline static constexpr unsigned int HFKIDJJLCPL_TypeDefinitionIndex = 57530;
 
 	class HFKIDJJLCPL
 	{

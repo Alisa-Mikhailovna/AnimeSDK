@@ -11,12 +11,12 @@ namespace RPG::GameCore { class MonopolyMapCell; }
 namespace RPG::GameCore { class MonopolyMapCellUnit; }
 namespace RPG::GameCore { class MonopolyMapGroundLayer; }
 
-#define RPG_GAMECORE_MONOPOLYMAPCELL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABD590)
-#define RPG_GAMECORE_MONOPOLYMAPCELL_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EABD190)
+#define RPG_GAMECORE_MONOPOLYMAPCELL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F967B00)
+#define RPG_GAMECORE_MONOPOLYMAPCELL_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F967700)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyMapCell_TypeDefinitionIndex = 16401;
+	inline static constexpr unsigned int MonopolyMapCell_TypeDefinitionIndex = 16832;
 
 	class MonopolyMapCell : public ::RPG::GameCore::JsonConfig
 	{

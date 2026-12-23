@@ -4,17 +4,17 @@
 class FCOEMCEDLNL;
 class GGONADMNDLP;
 
-#define GGONADMNDLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E01F030)
-#define GGONADMNDLP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E01EEF0)
+#define GGONADMNDLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA06F0)
+#define GGONADMNDLP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA05B0)
 
-inline static constexpr unsigned int GGONADMNDLP_TypeDefinitionIndex = 14918;
+inline static constexpr unsigned int GGONADMNDLP_TypeDefinitionIndex = 15286;
 
 	class GGONADMNDLP : public ::System::Object
 	{
 	public:
-		::System::UInt32 FFAIBNDHOBI; // 0x10
-		::System::UInt32 EFGMPBPHGPA; // 0x14
-		::System::UInt32 DICDMGODBCF; // 0x18
+		::System::UInt32 DICDMGODBCF; // 0x10
+		::System::UInt32 FFAIBNDHOBI; // 0x14
+		::System::UInt32 EFGMPBPHGPA; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GGONADMNDLP_CTOR_OFFSET))(this);

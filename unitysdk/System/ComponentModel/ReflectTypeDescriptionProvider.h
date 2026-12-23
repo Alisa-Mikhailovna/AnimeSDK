@@ -12,23 +12,23 @@ namespace System::ComponentModel { class ICustomTypeDescriptor; }
 namespace System::ComponentModel { class ReflectTypeDescriptionProvider_ReflectedTypeData; }
 namespace System::ComponentModel { class TypeConverter; }
 
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_CCTOR_OFFSET UNITYSDK_OFFSET(0x202A64B0)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x202A2E80)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x202A1930)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x202A2FD0)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETCACHE_OFFSET UNITYSDK_OFFSET(0x202A3E30)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETCONVERTER_OFFSET UNITYSDK_OFFSET(0x202A4430)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETEXTENDEDATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x202A4AA0)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETEXTENDEDCONVERTER_OFFSET UNITYSDK_OFFSET(0x202A4AD0)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETEXTENDEDTYPEDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x202A4B20)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETREFLECTIONTYPE_OFFSET UNITYSDK_OFFSET(0x202A4B30)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETTYPEDATA_OFFSET UNITYSDK_OFFSET(0x202A3000)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETTYPEDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x202A4B50)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GET_INTRINSICTYPECONVERTERS_OFFSET UNITYSDK_OFFSET(0x202A1950)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_ISPOPULATED_OFFSET UNITYSDK_OFFSET(0x202A4B60)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_REFLECTGETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x202A4BA0)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_REFRESH_OFFSET UNITYSDK_OFFSET(0x202A5290)
-#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_SEARCHINTRINSICTABLE_OFFSET UNITYSDK_OFFSET(0x202A52E0)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_CCTOR_OFFSET UNITYSDK_OFFSET(0x211A16C0)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x2119E140)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x2119CBF0)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x2119E290)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETCACHE_OFFSET UNITYSDK_OFFSET(0x2119F120)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETCONVERTER_OFFSET UNITYSDK_OFFSET(0x2119F720)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETEXTENDEDATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x2119FD90)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETEXTENDEDCONVERTER_OFFSET UNITYSDK_OFFSET(0x2119FDC0)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETEXTENDEDTYPEDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x2119FE10)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETREFLECTIONTYPE_OFFSET UNITYSDK_OFFSET(0x2119FE20)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETTYPEDATA_OFFSET UNITYSDK_OFFSET(0x2119E2C0)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GETTYPEDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x2119FE40)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_GET_INTRINSICTYPECONVERTERS_OFFSET UNITYSDK_OFFSET(0x2119CC10)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_ISPOPULATED_OFFSET UNITYSDK_OFFSET(0x2119FE50)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_REFLECTGETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x2119FE90)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_REFRESH_OFFSET UNITYSDK_OFFSET(0x211A0580)
+#define SYSTEM_COMPONENTMODEL_REFLECTTYPEDESCRIPTIONPROVIDER_SEARCHINTRINSICTABLE_OFFSET UNITYSDK_OFFSET(0x211A05D0)
 
 namespace System::ComponentModel
 {
@@ -38,59 +38,59 @@ namespace System::ComponentModel
 	{
 	public:
 		::System::Collections::Hashtable* _typeData; // 0x20
-		static ::System::Object** StaticGet__intrinsicNullableKey()
-		{
-			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x2B160);
-		}
-
-		static ::System::Object** StaticGet__dictionaryKey()
-		{
-			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x2B168);
-		}
-
-		static ::System::Collections::Hashtable** StaticGet__attributeCache()
-		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x2B170);
-		}
-
 		static ::Il2CppArray<::System::Type*>** StaticGet__typeConstructor()
 		{
-			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x2B178);
-		}
-
-		static ::System::Object** StaticGet__intrinsicReferenceKey()
-		{
-			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x2B180);
+			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x3F3B0);
 		}
 
 		static ::System::Collections::Hashtable** StaticGet__intrinsicTypeConverters()
 		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x2B188);
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x3F3B8);
 		}
 
-		static ::System::Object** StaticGet__internalSyncObject()
+		static ::System::Object** StaticGet__intrinsicNullableKey()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x2B190);
+			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x3F3C0);
 		}
 
 		static ::Il2CppArray<::System::Type*>** StaticGet__skipInterfaceAttributeList()
 		{
-			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x2B198);
+			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x3F3C8);
 		}
 
-		static ::System::Guid* StaticGet__extenderProviderKey()
+		static ::System::Object** StaticGet__intrinsicReferenceKey()
 		{
-			return (::System::Guid*)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x8D70);
+			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x3F3D0);
+		}
+
+		static ::System::Object** StaticGet__dictionaryKey()
+		{
+			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x3F3D8);
+		}
+
+		static ::System::Collections::Hashtable** StaticGet__attributeCache()
+		{
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x3F3E0);
+		}
+
+		static ::System::Object** StaticGet__internalSyncObject()
+		{
+			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x3F3E8);
 		}
 
 		static ::System::Guid* StaticGet__extenderProviderPropertiesKey()
 		{
-			return (::System::Guid*)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x8D80);
+			return (::System::Guid*)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0xEA80);
 		}
 
 		static ::System::Guid* StaticGet__extenderPropertiesKey()
 		{
-			return (::System::Guid*)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0x8D90);
+			return (::System::Guid*)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0xEA90);
+		}
+
+		static ::System::Guid* StaticGet__extenderProviderKey()
+		{
+			return (::System::Guid*)UnitySDK::FromName("System.ComponentModel", "ReflectTypeDescriptionProvider")->GetStaticField(0xEAA0);
 		}
 
 		::System::Void _ctor()

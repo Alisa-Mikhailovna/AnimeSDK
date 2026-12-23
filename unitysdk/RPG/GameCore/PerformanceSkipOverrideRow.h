@@ -8,28 +8,28 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceSkipOverrideRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB1F8F0)
-#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1EB1E7E0)
-#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB1EB80)
-#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1EB1F870)
-#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1EB1F8D0)
+#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C9F30)
+#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1F9C8E20)
+#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9C91C0)
+#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1F9C9EB0)
+#define RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1F9C9F10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceSkipOverrideRow_TypeDefinitionIndex = 14521;
+	inline static constexpr unsigned int PerformanceSkipOverrideRow_TypeDefinitionIndex = 14887;
 
 	class PerformanceSkipOverrideRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::String*>* OverrideCharacterList; // 0x10
-		::RPG::Client::TextID Desc; // 0x18
-		::System::UInt32 IsConfirmRequiredToSkipFlag; // 0x28
-		::System::UInt32 PerformanceID; // 0x2C
-		::System::UInt32 IsOverrideImportantFlag; // 0x30
-		::System::UInt32 OverrideImportantFlag; // 0x34
-		::RPG::GameCore::ELevelPerformanceType PerformanceType; // 0x38
-		::System::UInt32 PackID; // 0x3C
-		::System::UInt32 IsOverrideCharacter; // 0x40
+		::System::UInt32 PackID; // 0x18
+		::RPG::GameCore::ELevelPerformanceType PerformanceType; // 0x1C
+		::RPG::Client::TextID Desc; // 0x20
+		::System::UInt32 OverrideImportantFlag; // 0x30
+		::System::UInt32 IsOverrideImportantFlag; // 0x34
+		::System::UInt32 IsOverrideCharacter; // 0x38
+		::System::UInt32 IsConfirmRequiredToSkipFlag; // 0x3C
+		::System::UInt32 PerformanceID; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PERFORMANCESKIPOVERRIDEROW_CTOR_OFFSET))(this);

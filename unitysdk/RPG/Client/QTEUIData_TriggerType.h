@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int QTEUIData_TriggerType_TypeDefinitionIndex = 73157;
+	inline static constexpr unsigned int QTEUIData_TriggerType_TypeDefinitionIndex = 74368;
 
 	enum class QTEUIData_TriggerType : ::System::Int32
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/ElectricChainV2/Constraint.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_ELECTRICCHAINV2_ANIMATIONCURVECONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0xD743140)
-#define RPG_CLIENT_ELECTRICCHAINV2_ANIMATIONCURVECONSTRAINT_PKGJKCHPMJF_OFFSET UNITYSDK_OFFSET(0xD7430C0)
+#define RPG_CLIENT_ELECTRICCHAINV2_ANIMATIONCURVECONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0xE0DA0B0)
+#define RPG_CLIENT_ELECTRICCHAINV2_ANIMATIONCURVECONSTRAINT_PKGJKCHPMJF_OFFSET UNITYSDK_OFFSET(0xE0DA030)
 
 namespace RPG::Client::ElectricChainV2
 {
-	inline static constexpr unsigned int AnimationCurveConstraint_TypeDefinitionIndex = 75729;
+	inline static constexpr unsigned int AnimationCurveConstraint_TypeDefinitionIndex = 76960;
 
 	class AnimationCurveConstraint : public ::RPG::Client::ElectricChainV2::Constraint
 	{

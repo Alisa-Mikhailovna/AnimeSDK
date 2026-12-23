@@ -4,18 +4,18 @@
 class MAOKMPOELCO;
 namespace System { class Object; }
 
-#define MAOKMPOELCO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD07FD0)
-#define MAOKMPOELCO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD08000)
-#define MAOKMPOELCO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FD08010)
+#define MAOKMPOELCO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C084A0)
+#define MAOKMPOELCO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C084D0)
+#define MAOKMPOELCO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20C084E0)
 
-inline static constexpr unsigned int MAOKMPOELCO___c_TypeDefinitionIndex = 33922;
+inline static constexpr unsigned int MAOKMPOELCO___c_TypeDefinitionIndex = 34680;
 
 	class MAOKMPOELCO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BF70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B040);
 		}
 
 		static ::System::Void _cctor()

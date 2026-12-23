@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopBlendShapesEmotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KOCFGHGABAH_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE2B80)
-#define KOCFGHGABAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDE2BB0)
+#define KOCFGHGABAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F4490)
+#define KOCFGHGABAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4F44C0)
 
-inline static constexpr unsigned int KOCFGHGABAH_TypeDefinitionIndex = 57104;
+inline static constexpr unsigned int KOCFGHGABAH_TypeDefinitionIndex = 58235;
 
 	class KOCFGHGABAH
 	{

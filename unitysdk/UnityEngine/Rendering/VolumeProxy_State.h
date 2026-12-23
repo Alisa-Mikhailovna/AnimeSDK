@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int VolumeProxy_State_TypeDefinitionIndex = 36593;
+	inline static constexpr unsigned int VolumeProxy_State_TypeDefinitionIndex = 37351;
 
 	enum class VolumeProxy_State : ::System::Int32
 	{

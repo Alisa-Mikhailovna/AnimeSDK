@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int DiceCombatSkillTarget_TypeDefinitionIndex = 37319;
+	inline static constexpr unsigned int DiceCombatSkillTarget_TypeDefinitionIndex = 37979;
 
 	enum class DiceCombatSkillTarget : ::System::Int32
 	{

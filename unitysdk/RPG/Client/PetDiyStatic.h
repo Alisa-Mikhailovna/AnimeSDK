@@ -2,33 +2,33 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PETDIYSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0xE525820)
+#define RPG_CLIENT_PETDIYSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0xEEDCEF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PetDiyStatic_TypeDefinitionIndex = 68350;
+	inline static constexpr unsigned int PetDiyStatic_TypeDefinitionIndex = 69542;
 
 	class PetDiyStatic : public ::System::Object
 	{
 	public:
 		static ::System::UInt32* StaticGet_ContentID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PetDiyStatic")->GetStaticField(0x4F20);
-		}
-
-		static ::System::UInt32* StaticGet_UnlockTrainDiySubMissionID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PetDiyStatic")->GetStaticField(0x4F24);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PetDiyStatic")->GetStaticField(0x83D0);
 		}
 
 		static ::System::UInt32* StaticGet_PreMissionID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PetDiyStatic")->GetStaticField(0x4F28);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PetDiyStatic")->GetStaticField(0x83D4);
 		}
 
 		static ::System::UInt32* StaticGet_PreMissionGotoID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PetDiyStatic")->GetStaticField(0x4F2C);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PetDiyStatic")->GetStaticField(0x83D8);
+		}
+
+		static ::System::UInt32* StaticGet_UnlockTrainDiySubMissionID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PetDiyStatic")->GetStaticField(0x83DC);
 		}
 
 		static ::System::Void _cctor()

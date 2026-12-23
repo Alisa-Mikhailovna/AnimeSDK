@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define JIPJIAJGJIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xAF40)
-#define JIPJIAJGJIJ_TOSTRING_OFFSET UNITYSDK_OFFSET(0x148F0)
+#define JIPJIAJGJIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB540)
+#define JIPJIAJGJIJ_TOSTRING_OFFSET UNITYSDK_OFFSET(0x17220)
 
-inline static constexpr unsigned int JIPJIAJGJIJ_TypeDefinitionIndex = 69208;
+inline static constexpr unsigned int JIPJIAJGJIJ_TypeDefinitionIndex = 70409;
 
 	struct alignas(4) JIPJIAJGJIJ
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvChaseBailuSetDoor; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OBCAKEHOPNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC63A850)
-#define OBCAKEHOPNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC63A880)
+#define OBCAKEHOPNM_CTOR_OFFSET UNITYSDK_OFFSET(0xCE50040)
+#define OBCAKEHOPNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE50070)
 
-inline static constexpr unsigned int OBCAKEHOPNM_TypeDefinitionIndex = 53447;
+inline static constexpr unsigned int OBCAKEHOPNM_TypeDefinitionIndex = 54560;
 
 	class OBCAKEHOPNM
 	{

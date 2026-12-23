@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwitchCaseTaskListByAttackDamageType; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SWITCHCASETASKLISTBYATTACKDAMAGETYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEFF30)
-#define RPG_GAMECORE_SWITCHCASETASKLISTBYATTACKDAMAGETYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEFE10)
+#define RPG_GAMECORE_SWITCHCASETASKLISTBYATTACKDAMAGETYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC99B90)
+#define RPG_GAMECORE_SWITCHCASETASKLISTBYATTACKDAMAGETYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC99A70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchCaseTaskListByAttackDamageType_TypeDefinitionIndex = 24230;
+	inline static constexpr unsigned int SwitchCaseTaskListByAttackDamageType_TypeDefinitionIndex = 24880;
 
 	class SwitchCaseTaskListByAttackDamageType : public ::RPG::GameCore::JsonConfig
 	{

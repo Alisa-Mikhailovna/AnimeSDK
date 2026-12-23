@@ -3,10 +3,10 @@
 class FFFPDOPONLA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNNPKJLHIDL_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C2200)
-#define NNNPKJLHIDL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5C2230)
+#define NNNPKJLHIDL_CTOR_OFFSET UNITYSDK_OFFSET(0xCD7E110)
+#define NNNPKJLHIDL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD7E140)
 
-inline static constexpr unsigned int NNNPKJLHIDL_TypeDefinitionIndex = 54577;
+inline static constexpr unsigned int NNNPKJLHIDL_TypeDefinitionIndex = 55706;
 
 	class NNNPKJLHIDL
 	{

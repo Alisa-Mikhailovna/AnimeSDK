@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int PerformMark_TypeDefinitionIndex = 43983;
+	inline static constexpr unsigned int PerformMark_TypeDefinitionIndex = 44641;
 
 	enum class PerformMark : ::System::Int32
 	{

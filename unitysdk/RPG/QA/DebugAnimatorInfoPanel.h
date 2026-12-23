@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_QA_DEBUGANIMATORINFOPANEL_CTOR_OFFSET UNITYSDK_OFFSET(0xF3480F0)
-#define RPG_QA_DEBUGANIMATORINFOPANEL_SHOWENTITY_OFFSET UNITYSDK_OFFSET(0xF3480E0)
+#define RPG_QA_DEBUGANIMATORINFOPANEL_CTOR_OFFSET UNITYSDK_OFFSET(0xFD10AD0)
+#define RPG_QA_DEBUGANIMATORINFOPANEL_SHOWENTITY_OFFSET UNITYSDK_OFFSET(0xFD10AC0)
 
 namespace RPG::QA
 {
-	inline static constexpr unsigned int DebugAnimatorInfoPanel_TypeDefinitionIndex = 52907;
+	inline static constexpr unsigned int DebugAnimatorInfoPanel_TypeDefinitionIndex = 54019;
 
 	class DebugAnimatorInfoPanel : public ::UnityEngine::MonoBehaviour
 	{

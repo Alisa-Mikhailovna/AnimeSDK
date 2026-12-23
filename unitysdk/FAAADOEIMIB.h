@@ -8,61 +8,61 @@ class GNFIJNAMOHD;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class ComputeBuffer; }
 
-#define FAAADOEIMIB_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x1656CB30)
-#define FAAADOEIMIB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1656D470)
-#define FAAADOEIMIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1656D3D0)
-#define FAAADOEIMIB_FCDOGEAHNFM_OFFSET UNITYSDK_OFFSET(0x1656D250)
-#define FAAADOEIMIB_HBDDPBAJJJI_OFFSET UNITYSDK_OFFSET(0x1656D350)
-#define FAAADOEIMIB_KHBMJJKJLGO_OFFSET UNITYSDK_OFFSET(0x1656CC10)
-#define FAAADOEIMIB_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1656C9B0)
-#define FAAADOEIMIB_NDPNAEDIBOC_OFFSET UNITYSDK_OFFSET(0x1656C970)
+#define FAAADOEIMIB_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x17046750)
+#define FAAADOEIMIB_CCTOR_OFFSET UNITYSDK_OFFSET(0x17047090)
+#define FAAADOEIMIB_CTOR_OFFSET UNITYSDK_OFFSET(0x17046FF0)
+#define FAAADOEIMIB_FCDOGEAHNFM_OFFSET UNITYSDK_OFFSET(0x17046E70)
+#define FAAADOEIMIB_HBDDPBAJJJI_OFFSET UNITYSDK_OFFSET(0x17046F70)
+#define FAAADOEIMIB_KHBMJJKJLGO_OFFSET UNITYSDK_OFFSET(0x17046830)
+#define FAAADOEIMIB_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x170465D0)
+#define FAAADOEIMIB_NDPNAEDIBOC_OFFSET UNITYSDK_OFFSET(0x17046590)
 
-inline static constexpr unsigned int FAAADOEIMIB_TypeDefinitionIndex = 50616;
+inline static constexpr unsigned int FAAADOEIMIB_TypeDefinitionIndex = 51473;
 
 	class FAAADOEIMIB : public ::System::Object
 	{
 	public:
-		::UnityEngine::ComputeBuffer* OJMJMDKEAAI; // 0x10
-		::Il2CppArray<::UnityEngine::Vector4>* OLMJIPHFFJG; // 0x18
-		::DHCAOJAKHIG* PKKKBFMCDBG; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector4>* LBGOPGBNMEO; // 0x28
+		::Il2CppArray<::UnityEngine::Vector4>* OLMJIPHFFJG; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector4>* LBGOPGBNMEO; // 0x18
+		::UnityEngine::ComputeBuffer* OJMJMDKEAAI; // 0x20
+		::DHCAOJAKHIG* PKKKBFMCDBG; // 0x28
 		::System::Int32 PPLKDEIGAGM; // 0x30
 		::System::Int32 BONGHKFGFLN; // 0x34
-		::System::Boolean GIPHDPLKAIM; // 0x38
-		::System::Boolean BBJHDLLJBIL; // 0x39
-		static ::System::Int32* StaticGet_CEMHPKPOOGB()
+		::System::Boolean BBJHDLLJBIL; // 0x38
+		::System::Boolean GIPHDPLKAIM; // 0x39
+		static ::System::Int32* StaticGet_HPCGFLCLAPC()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0xD6C0);
-		}
-
-		static ::System::Int32* StaticGet_JCHFCNFHCMM()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0xD6C4);
-		}
-
-		static ::System::Int32* StaticGet_PJIFBJPFLEE()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0xD6C8);
+			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0x65F0);
 		}
 
 		static ::System::Int32* StaticGet_CMOGMGOPHJA()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0xD6CC);
+			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0x65F4);
 		}
 
 		static ::System::Int32* StaticGet_MBMENEBJBOI()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0xD6D0);
+			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0x65F8);
 		}
 
 		static ::System::Int32* StaticGet_FBAAJMMGCPK()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0xD6D4);
+			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0x65FC);
 		}
 
-		static ::System::Int32* StaticGet_HPCGFLCLAPC()
+		static ::System::Int32* StaticGet_PJIFBJPFLEE()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0xD6D8);
+			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0x6600);
+		}
+
+		static ::System::Int32* StaticGet_JCHFCNFHCMM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0x6604);
+		}
+
+		static ::System::Int32* StaticGet_CEMHPKPOOGB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "FAAADOEIMIB")->GetStaticField(0x6608);
 		}
 
 		::System::Void _ctor()

@@ -3,10 +3,10 @@
 #include "unitysdk/KDLEIHJGDAP.h"
 #include "unitysdk/UnityEngine/NetworkReachability.h"
 
-#define KGGBPDIDJDL_CTOR_OFFSET UNITYSDK_OFFSET(0xBC6EBB0)
-#define KGGBPDIDJDL_LJOLGCNKIEH_OFFSET UNITYSDK_OFFSET(0xBC6EB00)
+#define KGGBPDIDJDL_CTOR_OFFSET UNITYSDK_OFFSET(0xC35C230)
+#define KGGBPDIDJDL_LJOLGCNKIEH_OFFSET UNITYSDK_OFFSET(0xC35C180)
 
-inline static constexpr unsigned int KGGBPDIDJDL_TypeDefinitionIndex = 62488;
+inline static constexpr unsigned int KGGBPDIDJDL_TypeDefinitionIndex = 63649;
 
 	class KGGBPDIDJDL : public ::KDLEIHJGDAP
 	{

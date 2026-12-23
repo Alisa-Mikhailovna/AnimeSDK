@@ -8,17 +8,17 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DKOIGLHOGDH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D777190)
-#define DKOIGLHOGDH_HJJFOBGFBIO_OFFSET UNITYSDK_OFFSET(0x1D769F40)
+#define DKOIGLHOGDH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5BA1F0)
+#define DKOIGLHOGDH_HJJFOBGFBIO_OFFSET UNITYSDK_OFFSET(0x1E5ACFA0)
 
-inline static constexpr unsigned int DKOIGLHOGDH_TypeDefinitionIndex = 38357;
+inline static constexpr unsigned int DKOIGLHOGDH_TypeDefinitionIndex = 39017;
 
 	class DKOIGLHOGDH : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>** StaticGet_JMAPGFDDINP()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "DKOIGLHOGDH")->GetStaticField(0x693C0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "DKOIGLHOGDH")->GetStaticField(0x4D190);
 		}
 
 		static ::System::Void _cctor()

@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_EDITOR_SKILLPOINTASSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6C0A0)
+#define RPG_EDITOR_SKILLPOINTASSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF963520)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int SkillPointAssetConfig_TypeDefinitionIndex = 53141;
+	inline static constexpr unsigned int SkillPointAssetConfig_TypeDefinitionIndex = 54253;
 
 	class SkillPointAssetConfig : public ::System::Object
 	{

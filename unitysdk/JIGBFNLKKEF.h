@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/Client/SequentialPanelContainer/EdgeDirection.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define JIGBFNLKKEF_AACLJANIILC_OFFSET UNITYSDK_OFFSET(0xBA1C1D0)
-#define JIGBFNLKKEF_CTOR_OFFSET UNITYSDK_OFFSET(0xBA1C230)
+#define JIGBFNLKKEF_AACLJANIILC_OFFSET UNITYSDK_OFFSET(0xC103B20)
+#define JIGBFNLKKEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC103B80)
 
-inline static constexpr unsigned int JIGBFNLKKEF_TypeDefinitionIndex = 76918;
+inline static constexpr unsigned int JIGBFNLKKEF_TypeDefinitionIndex = 78162;
 
 	class JIGBFNLKKEF : public ::HKHAKEGOLDK
 	{

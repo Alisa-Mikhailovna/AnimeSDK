@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::GameCore { class CharacterInputData; }
 
-inline static constexpr unsigned int KKIGPBMNMMB_TypeDefinitionIndex = 58321;
+inline static constexpr unsigned int KKIGPBMNMMB_TypeDefinitionIndex = 59453;
 
 	struct alignas(8) KKIGPBMNMMB
 	{

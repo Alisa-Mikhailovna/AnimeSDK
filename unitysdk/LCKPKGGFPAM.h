@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class DDPLLJEOLHD;
 
-#define LCKPKGGFPAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB9260)
+#define LCKPKGGFPAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E909460)
 
-inline static constexpr unsigned int LCKPKGGFPAM_TypeDefinitionIndex = 44675;
+inline static constexpr unsigned int LCKPKGGFPAM_TypeDefinitionIndex = 45372;
 
 	class LCKPKGGFPAM : public ::System::Object
 	{

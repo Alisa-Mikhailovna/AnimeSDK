@@ -4,9 +4,9 @@
 class DKNHOGCDNHH;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HNHDELFECHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5E4640)
+#define HNHDELFECHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E427580)
 
-inline static constexpr unsigned int HNHDELFECHK_TypeDefinitionIndex = 42439;
+inline static constexpr unsigned int HNHDELFECHK_TypeDefinitionIndex = 43084;
 
 	class HNHDELFECHK : public ::System::Object
 	{

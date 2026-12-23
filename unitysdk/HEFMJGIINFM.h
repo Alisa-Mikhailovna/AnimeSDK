@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HEFMJGIINFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0770D0)
+#define HEFMJGIINFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEFAE20)
 
-inline static constexpr unsigned int HEFMJGIINFM_TypeDefinitionIndex = 10388;
+inline static constexpr unsigned int HEFMJGIINFM_TypeDefinitionIndex = 10679;
 
 	class HEFMJGIINFM : public ::System::Object
 	{

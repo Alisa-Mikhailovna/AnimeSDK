@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsSkillTypeDisable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMAIEJIPINA_CTOR_OFFSET UNITYSDK_OFFSET(0xC019920)
-#define LMAIEJIPINA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC019950)
+#define LMAIEJIPINA_CTOR_OFFSET UNITYSDK_OFFSET(0xC783EF0)
+#define LMAIEJIPINA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC783F20)
 
-inline static constexpr unsigned int LMAIEJIPINA_TypeDefinitionIndex = 55849;
+inline static constexpr unsigned int LMAIEJIPINA_TypeDefinitionIndex = 56978;
 
 	class LMAIEJIPINA
 	{

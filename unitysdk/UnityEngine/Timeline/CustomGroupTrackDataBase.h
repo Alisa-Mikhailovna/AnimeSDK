@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define UNITYENGINE_TIMELINE_CUSTOMGROUPTRACKDATABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x2063A7C0)
+#define UNITYENGINE_TIMELINE_CUSTOMGROUPTRACKDATABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x21532080)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int CustomGroupTrackDataBase_TypeDefinitionIndex = 39768;
+	inline static constexpr unsigned int CustomGroupTrackDataBase_TypeDefinitionIndex = 40427;
 
 	class CustomGroupTrackDataBase : public ::UnityEngine::ScriptableObject
 	{

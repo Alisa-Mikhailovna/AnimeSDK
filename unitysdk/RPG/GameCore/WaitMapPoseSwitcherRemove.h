@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicStringList; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitMapPoseSwitcherRemove; }
 
-#define RPG_GAMECORE_WAITMAPPOSESWITCHERREMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEADEE0)
-#define RPG_GAMECORE_WAITMAPPOSESWITCHERREMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEADEF0)
-#define RPG_GAMECORE_WAITMAPPOSESWITCHERREMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEADEA0)
+#define RPG_GAMECORE_WAITMAPPOSESWITCHERREMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD57E50)
+#define RPG_GAMECORE_WAITMAPPOSESWITCHERREMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD57E60)
+#define RPG_GAMECORE_WAITMAPPOSESWITCHERREMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD57E10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitMapPoseSwitcherRemove_TypeDefinitionIndex = 21607;
+	inline static constexpr unsigned int WaitMapPoseSwitcherRemove_TypeDefinitionIndex = 22254;
 
 	class WaitMapPoseSwitcherRemove : public ::RPG::GameCore::AdvWaitingEventBase
 	{

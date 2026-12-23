@@ -3,7 +3,7 @@
 
 namespace RPGTools::Octree::Agent
 {
-	inline static constexpr unsigned int AgentCurveNavigationParams_TypeDefinitionIndex = 49960;
+	inline static constexpr unsigned int AgentCurveNavigationParams_TypeDefinitionIndex = 50822;
 
 	struct alignas(4) AgentCurveNavigationParams
 	{

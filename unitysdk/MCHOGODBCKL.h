@@ -7,9 +7,9 @@ class KCLIKAPODAD;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define MCHOGODBCKL_BCPPMJHKHIL_OFFSET UNITYSDK_OFFSET(0xC0E67D0)
+#define MCHOGODBCKL_BCPPMJHKHIL_OFFSET UNITYSDK_OFFSET(0xC8A9FD0)
 
-inline static constexpr unsigned int MCHOGODBCKL_TypeDefinitionIndex = 64273;
+inline static constexpr unsigned int MCHOGODBCKL_TypeDefinitionIndex = 65451;
 
 	class MCHOGODBCKL : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropCurveMoveStop; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GEKPHKPOEBK_CTOR_OFFSET UNITYSDK_OFFSET(0x16919610)
-#define GEKPHKPOEBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16919640)
+#define GEKPHKPOEBK_CTOR_OFFSET UNITYSDK_OFFSET(0x17468FE0)
+#define GEKPHKPOEBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17469010)
 
-inline static constexpr unsigned int GEKPHKPOEBK_TypeDefinitionIndex = 59571;
+inline static constexpr unsigned int GEKPHKPOEBK_TypeDefinitionIndex = 60705;
 
 	class GEKPHKPOEBK
 	{

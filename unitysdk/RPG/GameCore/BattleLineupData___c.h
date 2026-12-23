@@ -5,25 +5,25 @@ namespace RPG::GameCore { class MazeBuffData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_GAMECORE_BATTLELINEUPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF049F90)
-#define RPG_GAMECORE_BATTLELINEUPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF049FC0)
-#define RPG_GAMECORE_BATTLELINEUPDATA___C__GETALLAVATARGLOBALMAZEBUFFDATALIST_B__11_0_OFFSET UNITYSDK_OFFSET(0xF049FD0)
+#define RPG_GAMECORE_BATTLELINEUPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFA431E0)
+#define RPG_GAMECORE_BATTLELINEUPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFA43210)
+#define RPG_GAMECORE_BATTLELINEUPDATA___C__GETALLAVATARGLOBALMAZEBUFFDATALIST_B__12_0_OFFSET UNITYSDK_OFFSET(0xFA43220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleLineupData___c_TypeDefinitionIndex = 57547;
+	inline static constexpr unsigned int BattleLineupData___c_TypeDefinitionIndex = 58678;
 
 	class BattleLineupData___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::MazeBuffData*, ::System::Boolean>** StaticGet___9__11_0()
-		{
-			return (::System::Func_2<::RPG::GameCore::MazeBuffData*, ::System::Boolean>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x67590);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x67598);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x5FE60);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::MazeBuffData*, ::System::Boolean>** StaticGet___9__12_0()
+		{
+			return (::System::Func_2<::RPG::GameCore::MazeBuffData*, ::System::Boolean>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x5FE68);
 		}
 
 		static ::System::Void _cctor()
@@ -36,9 +36,9 @@ namespace RPG::GameCore
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BATTLELINEUPDATA___C_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _GetAllAvatarGlobalMazeBuffDataList_b__11_0(::RPG::GameCore::MazeBuffData* a1)
+		::System::Boolean _GetAllAvatarGlobalMazeBuffDataList_b__12_0(::RPG::GameCore::MazeBuffData* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::RPG::GameCore::MazeBuffData*))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BATTLELINEUPDATA___C__GETALLAVATARGLOBALMAZEBUFFDATALIST_B__11_0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::RPG::GameCore::MazeBuffData*))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BATTLELINEUPDATA___C__GETALLAVATARGLOBALMAZEBUFFDATALIST_B__12_0_OFFSET))(this, a1);
 		}
 
 	};

@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightRole; }
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_GRIDFIGHTBONUSRESULTDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA8AE20)
-#define RPG_CLIENT_GRIDFIGHTBONUSRESULTDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8AE60)
-#define RPG_CLIENT_GRIDFIGHTBONUSRESULTDATA___C__POPUPEXPERTROLE_B__17_0_OFFSET UNITYSDK_OFFSET(0xDA8AE70)
+#define RPG_CLIENT_GRIDFIGHTBONUSRESULTDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE415E30)
+#define RPG_CLIENT_GRIDFIGHTBONUSRESULTDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE415E70)
+#define RPG_CLIENT_GRIDFIGHTBONUSRESULTDATA___C__POPUPEXPERTROLE_B__17_0_OFFSET UNITYSDK_OFFSET(0xE415E80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBonusResultData___c_TypeDefinitionIndex = 65892;
+	inline static constexpr unsigned int GridFightBonusResultData___c_TypeDefinitionIndex = 67080;
 
 	class GridFightBonusResultData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CB80);
-		}
-
 		static ::System::Predicate_1<::RPG::Client::GridFightRole*>** StaticGet___9__17_0()
 		{
-			return (::System::Predicate_1<::RPG::Client::GridFightRole*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CB88);
+			return (::System::Predicate_1<::RPG::Client::GridFightRole*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E730);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E738);
 		}
 
 		static ::System::Void _cctor()

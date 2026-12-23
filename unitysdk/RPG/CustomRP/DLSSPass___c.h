@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CUSTOMRP_DLSSPASS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDCDFC0)
-#define RPG_CUSTOMRP_DLSSPASS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDCDFF0)
-#define RPG_CUSTOMRP_DLSSPASS___C__WARMUP_B__4_0_OFFSET UNITYSDK_OFFSET(0x1DDCE000)
+#define RPG_CUSTOMRP_DLSSPASS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC35CF0)
+#define RPG_CUSTOMRP_DLSSPASS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC35D20)
+#define RPG_CUSTOMRP_DLSSPASS___C__WARMUP_B__4_0_OFFSET UNITYSDK_OFFSET(0x1EC35D30)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DLSSPass___c_TypeDefinitionIndex = 38491;
+	inline static constexpr unsigned int DLSSPass___c_TypeDefinitionIndex = 39151;
 
 	class DLSSPass___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__4_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x2A1F0);
+			return (::System::Action**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x1A10);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x2A1F8);
+			return (::System::Object**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x1A18);
 		}
 
 		static ::System::Void _cctor()

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerEnergyBarEffect; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRIGGERENERGYBAREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE661B0)
-#define RPG_GAMECORE_TRIGGERENERGYBAREFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE661F0)
-#define RPG_GAMECORE_TRIGGERENERGYBAREFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE66150)
+#define RPG_GAMECORE_TRIGGERENERGYBAREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD0FF70)
+#define RPG_GAMECORE_TRIGGERENERGYBAREFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD0FFB0)
+#define RPG_GAMECORE_TRIGGERENERGYBAREFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD0FF10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerEnergyBarEffect_TypeDefinitionIndex = 23162;
+	inline static constexpr unsigned int TriggerEnergyBarEffect_TypeDefinitionIndex = 23810;
 
 	class TriggerEnergyBarEffect : public ::RPG::GameCore::TaskConfig
 	{

@@ -8,24 +8,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HeliobusTemplateRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HELIOBUSTEMPLATEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97A330)
-#define RPG_GAMECORE_HELIOBUSTEMPLATEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E979B70)
+#define RPG_GAMECORE_HELIOBUSTEMPLATEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F853D60)
+#define RPG_GAMECORE_HELIOBUSTEMPLATEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8535A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeliobusTemplateRow_TypeDefinitionIndex = 13906;
+	inline static constexpr unsigned int HeliobusTemplateRow_TypeDefinitionIndex = 14272;
 
 	class HeliobusTemplateRow : public ::System::Object
 	{
 	public:
-		::System::String* PrefabPathSmall; // 0x10
-		::System::String* PrefabPathNormal; // 0x18
+		::System::String* PrefabPathNormal; // 0x10
+		::System::String* PrefabPathSmall; // 0x18
 		::RPG::Client::TextID HeliobusTemplateTitle; // 0x20
-		::System::UInt32 HeliobusTemplateID; // 0x30
-		::RPG::GameCore::HeliobusTemplateType TemplateType; // 0x34
-		::System::UInt32 PostImgID; // 0x38
-		::RPG::GameCore::HeliobusTendencyType TemplateTendency; // 0x3C
-		::RPG::Client::TextID HeliobusTemplateContent; // 0x40
+		::RPG::Client::TextID HeliobusTemplateContent; // 0x30
+		::RPG::GameCore::HeliobusTendencyType TemplateTendency; // 0x40
+		::RPG::GameCore::HeliobusTemplateType TemplateType; // 0x44
+		::System::UInt32 HeliobusTemplateID; // 0x48
+		::System::UInt32 PostImgID; // 0x4C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_HELIOBUSTEMPLATEROW_CTOR_OFFSET))(this);

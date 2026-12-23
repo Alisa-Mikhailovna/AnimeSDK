@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonsterBehaviour; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_MONSTERBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAC8960)
-#define RPG_GAMECORE_MONSTERBEHAVIOUR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAC8970)
-#define RPG_GAMECORE_MONSTERBEHAVIOUR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAC8930)
+#define RPG_GAMECORE_MONSTERBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x1F972DD0)
+#define RPG_GAMECORE_MONSTERBEHAVIOUR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F972DE0)
+#define RPG_GAMECORE_MONSTERBEHAVIOUR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F972DA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterBehaviour_TypeDefinitionIndex = 24525;
+	inline static constexpr unsigned int MonsterBehaviour_TypeDefinitionIndex = 25175;
 
 	class MonsterBehaviour : public ::RPG::GameCore::TaskConfig
 	{

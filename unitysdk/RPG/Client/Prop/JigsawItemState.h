@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int JigsawItemState_TypeDefinitionIndex = 81391;
+	inline static constexpr unsigned int JigsawItemState_TypeDefinitionIndex = 83296;
 
 	enum class JigsawItemState : ::System::Int32
 	{

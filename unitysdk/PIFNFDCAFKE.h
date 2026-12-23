@@ -5,18 +5,18 @@ class BJAKGOHEGBP;
 class LBJLBMOOJGM;
 class PIFNFDCAFKE;
 
-#define PIFNFDCAFKE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF41390)
-#define PIFNFDCAFKE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF41380)
-#define PIFNFDCAFKE_ENMEPNCHEMN_OFFSET UNITYSDK_OFFSET(0x1FF34F50)
+#define PIFNFDCAFKE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E375F0)
+#define PIFNFDCAFKE_CTOR_OFFSET UNITYSDK_OFFSET(0x20E37530)
+#define PIFNFDCAFKE_ENMEPNCHEMN_OFFSET UNITYSDK_OFFSET(0x20E37540)
 
-inline static constexpr unsigned int PIFNFDCAFKE_TypeDefinitionIndex = 45380;
+inline static constexpr unsigned int PIFNFDCAFKE_TypeDefinitionIndex = 46204;
 
 	class PIFNFDCAFKE : public ::System::Object
 	{
 	public:
 		static ::PIFNFDCAFKE** StaticGet_FMJPMFEDIJL()
 		{
-			return (::PIFNFDCAFKE**)UnitySDK::FromName("", "PIFNFDCAFKE")->GetStaticField(0x62680);
+			return (::PIFNFDCAFKE**)UnitySDK::FromName("", "PIFNFDCAFKE")->GetStaticField(0x3C360);
 		}
 
 		::System::Void _ctor()

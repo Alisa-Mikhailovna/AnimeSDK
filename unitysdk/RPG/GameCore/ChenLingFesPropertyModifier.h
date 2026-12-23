@@ -8,12 +8,12 @@ namespace RPG::GameCore { class ChenLingFesPropertyModifier; }
 namespace RPG::GameCore { class ChenLingFesToastConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHENLINGFESPROPERTYMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A04B0)
-#define RPG_GAMECORE_CHENLINGFESPROPERTYMODIFIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7A02B0)
+#define RPG_GAMECORE_CHENLINGFESPROPERTYMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64F250)
+#define RPG_GAMECORE_CHENLINGFESPROPERTYMODIFIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F64F050)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesPropertyModifier_TypeDefinitionIndex = 18611;
+	inline static constexpr unsigned int ChenLingFesPropertyModifier_TypeDefinitionIndex = 19231;
 
 	class ChenLingFesPropertyModifier : public ::RPG::GameCore::JsonConfig
 	{

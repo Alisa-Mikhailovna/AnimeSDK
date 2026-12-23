@@ -7,26 +7,26 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityFinalityBattleRoleRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYFINALITYBATTLEROLEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E573780)
-#define RPG_GAMECORE_ACTIVITYFINALITYBATTLEROLEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5732B0)
+#define RPG_GAMECORE_ACTIVITYFINALITYBATTLEROLEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F40E1B0)
+#define RPG_GAMECORE_ACTIVITYFINALITYBATTLEROLEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F40DCE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityFinalityBattleRoleRow_TypeDefinitionIndex = 11657;
+	inline static constexpr unsigned int ActivityFinalityBattleRoleRow_TypeDefinitionIndex = 12020;
 
 	class ActivityFinalityBattleRoleRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList_ModifiedSkill; // 0x10
-		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList_Stage; // 0x18
-		::System::String* AvatarEnglishName; // 0x20
-		::RPG::Client::TextID StageFeverCond; // 0x28
-		::System::UInt32 SpecialAvatarID; // 0x38
-		::System::UInt32 ID; // 0x3C
-		::RPG::Client::TextID AvatarFeverDesc; // 0x40
-		::RPG::Client::TextID StageFeverSimpleDesc; // 0x50
-		::RPG::Client::TextID StageFeverDesc; // 0x60
-		::RPG::Client::TextID AvatarFeverSimpleDesc; // 0x70
+		::System::String* AvatarEnglishName; // 0x18
+		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList_Stage; // 0x20
+		::RPG::Client::TextID AvatarFeverSimpleDesc; // 0x28
+		::RPG::Client::TextID StageFeverSimpleDesc; // 0x38
+		::RPG::Client::TextID StageFeverDesc; // 0x48
+		::System::UInt32 SpecialAvatarID; // 0x58
+		::System::UInt32 ID; // 0x5C
+		::RPG::Client::TextID StageFeverCond; // 0x60
+		::RPG::Client::TextID AvatarFeverDesc; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYFINALITYBATTLEROLEROW_CTOR_OFFSET))(this);

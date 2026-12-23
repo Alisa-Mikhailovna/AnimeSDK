@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/RtLifeBindingType.h"
 namespace System { class Object; }
 
-inline static constexpr unsigned int JPGCFEFDOAE_TypeDefinitionIndex = 55280;
+inline static constexpr unsigned int JPGCFEFDOAE_TypeDefinitionIndex = 56409;
 
 	struct alignas(8) JPGCFEFDOAE
 	{

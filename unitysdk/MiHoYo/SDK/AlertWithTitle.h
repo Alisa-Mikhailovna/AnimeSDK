@@ -8,16 +8,16 @@ namespace System { class String; }
 namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Text; }
 
-#define MIHOYO_SDK_ALERTWITHTITLE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1CDB7690)
-#define MIHOYO_SDK_ALERTWITHTITLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDB8040)
-#define MIHOYO_SDK_ALERTWITHTITLE_HIDE_OFFSET UNITYSDK_OFFSET(0x1CDB7FA0)
-#define MIHOYO_SDK_ALERTWITHTITLE_ONTAPCONFIRM_OFFSET UNITYSDK_OFFSET(0x1CDB7FE0)
-#define MIHOYO_SDK_ALERTWITHTITLE_SHOW_OFFSET UNITYSDK_OFFSET(0x1CDB7D90)
-#define MIHOYO_SDK_ALERTWITHTITLE_START_OFFSET UNITYSDK_OFFSET(0x1CDB7BD0)
+#define MIHOYO_SDK_ALERTWITHTITLE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DBD3580)
+#define MIHOYO_SDK_ALERTWITHTITLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD3F30)
+#define MIHOYO_SDK_ALERTWITHTITLE_HIDE_OFFSET UNITYSDK_OFFSET(0x1DBD3E90)
+#define MIHOYO_SDK_ALERTWITHTITLE_ONTAPCONFIRM_OFFSET UNITYSDK_OFFSET(0x1DBD3ED0)
+#define MIHOYO_SDK_ALERTWITHTITLE_SHOW_OFFSET UNITYSDK_OFFSET(0x1DBD3C80)
+#define MIHOYO_SDK_ALERTWITHTITLE_START_OFFSET UNITYSDK_OFFSET(0x1DBD3AC0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AlertWithTitle_TypeDefinitionIndex = 8004;
+	inline static constexpr unsigned int AlertWithTitle_TypeDefinitionIndex = 8047;
 
 	class AlertWithTitle : public ::MiHoYo::SDK::UIElement
 	{
@@ -32,14 +32,14 @@ namespace MiHoYo::SDK
 		::UnityEngine::UI::Text* contentText; // 0x88
 		::UnityEngine::UI::Button* confirmButton; // 0x90
 		::UnityEngine::UI::Text* confirmText; // 0x98
-		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
-		{
-			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "AlertWithTitle")->GetStaticField(0x52460);
-		}
-
 		static ::MiHoYo::SDK::AlertWithTitle** StaticGet_Instance()
 		{
-			return (::MiHoYo::SDK::AlertWithTitle**)UnitySDK::FromName("MiHoYo.SDK", "AlertWithTitle")->GetStaticField(0x52468);
+			return (::MiHoYo::SDK::AlertWithTitle**)UnitySDK::FromName("MiHoYo.SDK", "AlertWithTitle")->GetStaticField(0x3B190);
+		}
+
+		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
+		{
+			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "AlertWithTitle")->GetStaticField(0x3B198);
 		}
 
 		// static const ::System::String* PrefabName; // 0x0

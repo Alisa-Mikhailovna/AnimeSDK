@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_AUTODESTROY_CTOR_OFFSET UNITYSDK_OFFSET(0xD022130)
-#define RPG_CLIENT_AUTODESTROY_START_OFFSET UNITYSDK_OFFSET(0xD022050)
-#define RPG_CLIENT_AUTODESTROY_UPDATE_OFFSET UNITYSDK_OFFSET(0xD0220A0)
+#define RPG_CLIENT_AUTODESTROY_CTOR_OFFSET UNITYSDK_OFFSET(0xD912BC0)
+#define RPG_CLIENT_AUTODESTROY_START_OFFSET UNITYSDK_OFFSET(0xD912AE0)
+#define RPG_CLIENT_AUTODESTROY_UPDATE_OFFSET UNITYSDK_OFFSET(0xD912B30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AutoDestroy_TypeDefinitionIndex = 70264;
+	inline static constexpr unsigned int AutoDestroy_TypeDefinitionIndex = 71466;
 
 	class AutoDestroy : public ::UnityEngine::MonoBehaviour
 	{

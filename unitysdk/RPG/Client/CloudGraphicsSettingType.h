@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CloudGraphicsSettingType_TypeDefinitionIndex = 61110;
+	inline static constexpr unsigned int CloudGraphicsSettingType_TypeDefinitionIndex = 62247;
 
 	enum class CloudGraphicsSettingType : ::System::Int32
 	{

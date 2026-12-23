@@ -4,23 +4,23 @@
 class FDPALAEIHPB;
 class HJNDPHEDAGM;
 
-#define NEOCANJOBBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB17B80)
-#define NEOCANJOBBD_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DB17BA0)
-#define NEOCANJOBBD_TEARDOWN_OFFSET UNITYSDK_OFFSET(0x1DB180E0)
+#define NEOCANJOBBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E96A240)
+#define NEOCANJOBBD_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E96A260)
+#define NEOCANJOBBD_TEARDOWN_OFFSET UNITYSDK_OFFSET(0x1E96A820)
 
-inline static constexpr unsigned int NEOCANJOBBD_TypeDefinitionIndex = 43169;
+inline static constexpr unsigned int NEOCANJOBBD_TypeDefinitionIndex = 43817;
 
 	class NEOCANJOBBD : public ::System::Object
 	{
 	public:
 		static ::FDPALAEIHPB** StaticGet_BJPFDPILDDK()
 		{
-			return (::FDPALAEIHPB**)UnitySDK::FromName("", "NEOCANJOBBD")->GetStaticField(0x195F0);
+			return (::FDPALAEIHPB**)UnitySDK::FromName("", "NEOCANJOBBD")->GetStaticField(0x2ADD0);
 		}
 
 		static ::HJNDPHEDAGM** StaticGet_FKGGBEAELPE()
 		{
-			return (::HJNDPHEDAGM**)UnitySDK::FromName("", "NEOCANJOBBD")->GetStaticField(0x195F8);
+			return (::HJNDPHEDAGM**)UnitySDK::FromName("", "NEOCANJOBBD")->GetStaticField(0x2ADD8);
 		}
 
 		::System::Void _ctor(::FDPALAEIHPB* a1, ::HJNDPHEDAGM* a2)

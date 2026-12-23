@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ModifierBehaviorFlagListPair; }
 
-#define RPG_GAMECORE_MODIFIERBEHAVIORFLAGLISTPAIR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA6D00)
-#define RPG_GAMECORE_MODIFIERBEHAVIORFLAGLISTPAIR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA6BE0)
+#define RPG_GAMECORE_MODIFIERBEHAVIORFLAGLISTPAIR_CTOR_OFFSET UNITYSDK_OFFSET(0x1F951270)
+#define RPG_GAMECORE_MODIFIERBEHAVIORFLAGLISTPAIR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F951150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierBehaviorFlagListPair_TypeDefinitionIndex = 17274;
+	inline static constexpr unsigned int ModifierBehaviorFlagListPair_TypeDefinitionIndex = 17891;
 
 	class ModifierBehaviorFlagListPair : public ::RPG::GameCore::JsonConfig
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Security/Cryptography/AsymmetricSignatureFormatter.h"
 
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RSAPKCS1SIGNATUREFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D25D080)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RSAPKCS1SIGNATUREFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E09BA70)
 
 namespace System::Security::Cryptography
 {

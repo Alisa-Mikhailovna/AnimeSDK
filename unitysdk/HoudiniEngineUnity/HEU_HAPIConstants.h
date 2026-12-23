@@ -4,7 +4,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_HAPIConstants_TypeDefinitionIndex = 41419;
+	inline static constexpr unsigned int HEU_HAPIConstants_TypeDefinitionIndex = 42077;
 
 	class HEU_HAPIConstants : public ::System::Object
 	{

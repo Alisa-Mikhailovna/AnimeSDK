@@ -6,23 +6,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define PJJKDGFODDL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBBE0B0)
-#define PJJKDGFODDL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCBBE0E0)
-#define PJJKDGFODDL___C___RECONCILESELFPARTY_B__29_0_OFFSET UNITYSDK_OFFSET(0xCBBE0F0)
+#define PJJKDGFODDL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3DB6D0)
+#define PJJKDGFODDL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3DB700)
+#define PJJKDGFODDL___C___RECONCILESELFPARTY_B__29_0_OFFSET UNITYSDK_OFFSET(0xD3DB710)
 
-inline static constexpr unsigned int PJJKDGFODDL___c_TypeDefinitionIndex = 77965;
+inline static constexpr unsigned int PJJKDGFODDL___c_TypeDefinitionIndex = 79209;
 
 	class PJJKDGFODDL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72670);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D40);
 		}
 
 		static ::System::Comparison_1<::System::ValueTuple_2<::System::UInt32, ::System::String*>>** StaticGet___9__29_0()
 		{
-			return (::System::Comparison_1<::System::ValueTuple_2<::System::UInt32, ::System::String*>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72678);
+			return (::System::Comparison_1<::System::ValueTuple_2<::System::UInt32, ::System::String*>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D48);
 		}
 
 		static ::System::Void _cctor()

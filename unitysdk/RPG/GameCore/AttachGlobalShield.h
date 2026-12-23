@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_ATTACHGLOBALSHIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E621DF0)
-#define RPG_GAMECORE_ATTACHGLOBALSHIELD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E621E00)
-#define RPG_GAMECORE_ATTACHGLOBALSHIELD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E621DC0)
+#define RPG_GAMECORE_ATTACHGLOBALSHIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4BC7E0)
+#define RPG_GAMECORE_ATTACHGLOBALSHIELD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F4BC7F0)
+#define RPG_GAMECORE_ATTACHGLOBALSHIELD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4BC7B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AttachGlobalShield_TypeDefinitionIndex = 24046;
+	inline static constexpr unsigned int AttachGlobalShield_TypeDefinitionIndex = 24696;
 
 	class AttachGlobalShield : public ::RPG::GameCore::TaskConfig
 	{

@@ -5,10 +5,10 @@ class BDPODLBIFOH;
 class GNOCLCNNAPD;
 namespace RPG::Client::B51Racing { class B51RacingNewPartDisplayPageViewModel; }
 
-#define EGFHAJCOOPO___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0x152EBA00)
-#define EGFHAJCOOPO___C__DISPLAYCLASS25_0__SHOWNEWPARTDISPLAYPAGEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x152ECAC0)
+#define EGFHAJCOOPO___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE2DD0)
+#define EGFHAJCOOPO___C__DISPLAYCLASS25_0__SHOWNEWPARTDISPLAYPAGEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x16BE3EB0)
 
-inline static constexpr unsigned int EGFHAJCOOPO___c__DisplayClass25_0_TypeDefinitionIndex = 84531;
+inline static constexpr unsigned int EGFHAJCOOPO___c__DisplayClass25_0_TypeDefinitionIndex = 87203;
 
 	class EGFHAJCOOPO___c__DisplayClass25_0 : public ::System::Object
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define HMPEMGIONCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x2168550)
+#define HMPEMGIONCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x2832210)
 
-inline static constexpr unsigned int HMPEMGIONCJ_TypeDefinitionIndex = 73082;
+inline static constexpr unsigned int HMPEMGIONCJ_TypeDefinitionIndex = 74293;
 
 	struct alignas(4) HMPEMGIONCJ
 	{

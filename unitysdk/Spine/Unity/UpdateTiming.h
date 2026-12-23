@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int UpdateTiming_TypeDefinitionIndex = 46142;
+	inline static constexpr unsigned int UpdateTiming_TypeDefinitionIndex = 46970;
 
 	enum class UpdateTiming : ::System::Int32
 	{

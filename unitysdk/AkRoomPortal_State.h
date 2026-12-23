@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkRoomPortal_State_TypeDefinitionIndex = 46023;
+inline static constexpr unsigned int AkRoomPortal_State_TypeDefinitionIndex = 46851;
 
 	enum class AkRoomPortal_State : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class DMICEOCOGAD;
 namespace System { class Object; }
 
-#define DMICEOCOGAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4CC6C0)
-#define DMICEOCOGAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CC700)
-#define DMICEOCOGAD___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F4CC710)
+#define DMICEOCOGAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2039B4D0)
+#define DMICEOCOGAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2039B510)
+#define DMICEOCOGAD___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2039B520)
 
-inline static constexpr unsigned int DMICEOCOGAD___c_TypeDefinitionIndex = 28716;
+inline static constexpr unsigned int DMICEOCOGAD___c_TypeDefinitionIndex = 29476;
 
 	class DMICEOCOGAD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3A9F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22620);
 		}
 
 		static ::System::Void _cctor()

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class RevertActionEntityToObserveState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CCPFAPIFKOE_CTOR_OFFSET UNITYSDK_OFFSET(0xD0BCE10)
-#define CCPFAPIFKOE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD0BD120)
-#define CCPFAPIFKOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0BCE20)
-#define CCPFAPIFKOE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD0BD0D0)
-#define CCPFAPIFKOE_TICK_OFFSET UNITYSDK_OFFSET(0xD0BD070)
+#define CCPFAPIFKOE_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD73B0)
+#define CCPFAPIFKOE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDAD76C0)
+#define CCPFAPIFKOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDAD73C0)
+#define CCPFAPIFKOE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xDAD7670)
+#define CCPFAPIFKOE_TICK_OFFSET UNITYSDK_OFFSET(0xDAD7610)
 
-inline static constexpr unsigned int CCPFAPIFKOE_TypeDefinitionIndex = 56507;
+inline static constexpr unsigned int CCPFAPIFKOE_TypeDefinitionIndex = 57636;
 
 	class CCPFAPIFKOE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::RevertActionEntityToObserveState* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::RevertActionEntityToObserveState* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RevertActionEntityToObserveState* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RevertActionEntityToObserveState*))((::PBYTE)hIl2Cpp + CCPFAPIFKOE_CTOR_OFFSET))(this, a1, a2);

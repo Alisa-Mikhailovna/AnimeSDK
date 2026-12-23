@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TemporarySubStageConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TEMPORARYSUBSTAGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2F6C0)
-#define RPG_GAMECORE_TEMPORARYSUBSTAGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2F590)
+#define RPG_GAMECORE_TEMPORARYSUBSTAGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD96A0)
+#define RPG_GAMECORE_TEMPORARYSUBSTAGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD9570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TemporarySubStageConfig_TypeDefinitionIndex = 19329;
+	inline static constexpr unsigned int TemporarySubStageConfig_TypeDefinitionIndex = 19956;
 
 	class TemporarySubStageConfig : public ::RPG::GameCore::JsonConfig
 	{

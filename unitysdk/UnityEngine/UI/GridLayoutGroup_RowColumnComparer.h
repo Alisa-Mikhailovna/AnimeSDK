@@ -4,21 +4,21 @@
 #include "unitysdk/UnityEngine/UI/GridLayoutGroup_RowColumnPair.h"
 namespace UnityEngine::UI { class GridLayoutGroup_RowColumnComparer; }
 
-#define UNITYENGINE_UI_GRIDLAYOUTGROUP_ROWCOLUMNCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x207AFB20)
-#define UNITYENGINE_UI_GRIDLAYOUTGROUP_ROWCOLUMNCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x207AFB10)
-#define UNITYENGINE_UI_GRIDLAYOUTGROUP_ROWCOLUMNCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x207AFAF0)
-#define UNITYENGINE_UI_GRIDLAYOUTGROUP_ROWCOLUMNCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x207AFB00)
+#define UNITYENGINE_UI_GRIDLAYOUTGROUP_ROWCOLUMNCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x216A6960)
+#define UNITYENGINE_UI_GRIDLAYOUTGROUP_ROWCOLUMNCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x216A6950)
+#define UNITYENGINE_UI_GRIDLAYOUTGROUP_ROWCOLUMNCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x216A6930)
+#define UNITYENGINE_UI_GRIDLAYOUTGROUP_ROWCOLUMNCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x216A6940)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int GridLayoutGroup_RowColumnComparer_TypeDefinitionIndex = 6784;
+	inline static constexpr unsigned int GridLayoutGroup_RowColumnComparer_TypeDefinitionIndex = 6797;
 
 	class GridLayoutGroup_RowColumnComparer : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::UI::GridLayoutGroup_RowColumnComparer** StaticGet_comparer()
 		{
-			return (::UnityEngine::UI::GridLayoutGroup_RowColumnComparer**)UnitySDK::FromName("UnityEngine.UI", "RowColumnComparer")->GetStaticField(0x1E5D0);
+			return (::UnityEngine::UI::GridLayoutGroup_RowColumnComparer**)UnitySDK::FromName("UnityEngine.UI", "RowColumnComparer")->GetStaticField(0x6E20);
 		}
 
 		::System::Void _ctor()

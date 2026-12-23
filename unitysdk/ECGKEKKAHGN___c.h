@@ -4,18 +4,18 @@
 class ECGKEKKAHGN;
 namespace System { class Object; }
 
-#define ECGKEKKAHGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F54C540)
-#define ECGKEKKAHGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F54C580)
-#define ECGKEKKAHGN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F54C590)
+#define ECGKEKKAHGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2041BDD0)
+#define ECGKEKKAHGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2041BE10)
+#define ECGKEKKAHGN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2041BE20)
 
-inline static constexpr unsigned int ECGKEKKAHGN___c_TypeDefinitionIndex = 28641;
+inline static constexpr unsigned int ECGKEKKAHGN___c_TypeDefinitionIndex = 29401;
 
 	class ECGKEKKAHGN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E0D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2CD60);
 		}
 
 		static ::System::Void _cctor()

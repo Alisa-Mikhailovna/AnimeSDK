@@ -4,10 +4,11 @@
 #include "unitysdk/EFANACEOGDH.h"
 #include "unitysdk/System/Threading/CancellationToken.h"
 
-#define CLOFAEJGMPI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF17210)
-#define CLOFAEJGMPI_IGGPJHJPMPJ_OFFSET UNITYSDK_OFFSET(0x1FF17230)
+#define CLOFAEJGMPI_BOEEIOMJGKG_OFFSET UNITYSDK_OFFSET(0x20DF62D0)
+#define CLOFAEJGMPI_CTOR_OFFSET UNITYSDK_OFFSET(0x20DF6070)
+#define CLOFAEJGMPI_IGGPJHJPMPJ_OFFSET UNITYSDK_OFFSET(0x20DF6090)
 
-inline static constexpr unsigned int CLOFAEJGMPI_TypeDefinitionIndex = 45265;
+inline static constexpr unsigned int CLOFAEJGMPI_TypeDefinitionIndex = 46051;
 
 	class CLOFAEJGMPI
 	{
@@ -20,6 +21,11 @@ inline static constexpr unsigned int CLOFAEJGMPI_TypeDefinitionIndex = 45265;
 		::Cysharp::Threading::Tasks::UniTask IGGPJHJPMPJ(::System::Threading::CancellationToken a1)
 		{
 			return ((::Cysharp::Threading::Tasks::UniTask(*)(::PVOID, ::System::Threading::CancellationToken))((::PBYTE)hIl2Cpp + CLOFAEJGMPI_IGGPJHJPMPJ_OFFSET))(this, a1);
+		}
+
+		::System::Void BOEEIOMJGKG()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CLOFAEJGMPI_BOEEIOMJGKG_OFFSET))(this);
 		}
 
 	};

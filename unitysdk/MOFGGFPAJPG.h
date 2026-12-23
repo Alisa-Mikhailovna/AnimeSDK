@@ -3,10 +3,10 @@
 class IPLFIMHABNO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOFGGFPAJPG_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E84F0)
-#define MOFGGFPAJPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2E8520)
+#define MOFGGFPAJPG_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7FC00)
+#define MOFGGFPAJPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA7FC30)
 
-inline static constexpr unsigned int MOFGGFPAJPG_TypeDefinitionIndex = 55031;
+inline static constexpr unsigned int MOFGGFPAJPG_TypeDefinitionIndex = 56160;
 
 	class MOFGGFPAJPG
 	{

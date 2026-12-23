@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int InputDeviceTransportType_TypeDefinitionIndex = 41823;
+	inline static constexpr unsigned int InputDeviceTransportType_TypeDefinitionIndex = 42481;
 
 	enum class InputDeviceTransportType : ::System::UInt16
 	{

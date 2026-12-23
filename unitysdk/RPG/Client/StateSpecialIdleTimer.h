@@ -4,13 +4,13 @@
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_STATESPECIALIDLETIMER_CTOR_OFFSET UNITYSDK_OFFSET(0xEBDFAC0)
-#define RPG_CLIENT_STATESPECIALIDLETIMER_LMMKJBBALFC_OFFSET UNITYSDK_OFFSET(0xEBDFA30)
-#define RPG_CLIENT_STATESPECIALIDLETIMER_ONSTATEUPDATE_OFFSET UNITYSDK_OFFSET(0xEBDF8A0)
+#define RPG_CLIENT_STATESPECIALIDLETIMER_CTOR_OFFSET UNITYSDK_OFFSET(0xF559360)
+#define RPG_CLIENT_STATESPECIALIDLETIMER_LMMKJBBALFC_OFFSET UNITYSDK_OFFSET(0xF5592D0)
+#define RPG_CLIENT_STATESPECIALIDLETIMER_ONSTATEUPDATE_OFFSET UNITYSDK_OFFSET(0xF559140)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StateSpecialIdleTimer_TypeDefinitionIndex = 70797;
+	inline static constexpr unsigned int StateSpecialIdleTimer_TypeDefinitionIndex = 72000;
 
 	class StateSpecialIdleTimer : public ::RPG::Client::StateCommonIdleTimer
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Rendering/PcssSampleQuality.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPG_CUSTOMRP_CRPGRAPHICSSETTINGSDATA_PCSSSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAA370)
+#define RPG_CUSTOMRP_CRPGRAPHICSSETTINGSDATA_PCSSSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC10B10)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPGraphicsSettingsData_PcssSettings_TypeDefinitionIndex = 38599;
+	inline static constexpr unsigned int CRPGraphicsSettingsData_PcssSettings_TypeDefinitionIndex = 39259;
 
 	class CRPGraphicsSettingsData_PcssSettings : public ::System::Object
 	{

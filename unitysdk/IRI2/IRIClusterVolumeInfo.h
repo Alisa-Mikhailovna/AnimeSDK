@@ -6,7 +6,7 @@ namespace UnityEngine { class Transform; }
 
 namespace IRI2
 {
-	inline static constexpr unsigned int IRIClusterVolumeInfo_TypeDefinitionIndex = 50742;
+	inline static constexpr unsigned int IRIClusterVolumeInfo_TypeDefinitionIndex = 51599;
 
 	struct alignas(8) IRIClusterVolumeInfo
 	{

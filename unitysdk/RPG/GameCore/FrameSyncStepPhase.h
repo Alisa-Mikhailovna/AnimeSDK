@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FrameSyncStepPhase_TypeDefinitionIndex = 54826;
+	inline static constexpr unsigned int FrameSyncStepPhase_TypeDefinitionIndex = 55955;
 
 	enum class FrameSyncStepPhase : ::System::Int32
 	{

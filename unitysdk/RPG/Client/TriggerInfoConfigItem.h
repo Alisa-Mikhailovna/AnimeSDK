@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class LevelTriggerInfo; }
 namespace System { class String; }
 
-#define RPG_CLIENT_TRIGGERINFOCONFIGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xED9DE90)
+#define RPG_CLIENT_TRIGGERINFOCONFIGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xF7964F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TriggerInfoConfigItem_TypeDefinitionIndex = 70863;
+	inline static constexpr unsigned int TriggerInfoConfigItem_TypeDefinitionIndex = 72066;
 
 	class TriggerInfoConfigItem : public ::System::Object
 	{

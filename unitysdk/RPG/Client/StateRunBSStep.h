@@ -5,13 +5,13 @@
 namespace RPG::GameCore { class AdventureCharacterController; }
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_STATERUNBSSTEP_CTOR_OFFSET UNITYSDK_OFFSET(0xEBDD1B0)
-#define RPG_CLIENT_STATERUNBSSTEP_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xEBDCD70)
-#define RPG_CLIENT_STATERUNBSSTEP_ONSTATEEXIT_OFFSET UNITYSDK_OFFSET(0xEBDCE70)
+#define RPG_CLIENT_STATERUNBSSTEP_CTOR_OFFSET UNITYSDK_OFFSET(0xF556A20)
+#define RPG_CLIENT_STATERUNBSSTEP_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xF556510)
+#define RPG_CLIENT_STATERUNBSSTEP_ONSTATEEXIT_OFFSET UNITYSDK_OFFSET(0xF556610)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StateRunBSStep_TypeDefinitionIndex = 70794;
+	inline static constexpr unsigned int StateRunBSStep_TypeDefinitionIndex = 71997;
 
 	class StateRunBSStep : public ::UnityEngine::StateMachineBehaviour
 	{

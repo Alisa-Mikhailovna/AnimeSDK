@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MMGMLCPBCOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC280990)
+#define MMGMLCPBCOI_CTOR_OFFSET UNITYSDK_OFFSET(0xCA12BC0)
 
-inline static constexpr unsigned int MMGMLCPBCOI_TypeDefinitionIndex = 83355;
+inline static constexpr unsigned int MMGMLCPBCOI_TypeDefinitionIndex = 85282;
 
 	class MMGMLCPBCOI : public ::System::Object
 	{

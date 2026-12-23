@@ -9,11 +9,11 @@ namespace RPG::Client::LimaoNews { class LimaoNewsPopWindow; }
 namespace RPG::Client::LimaoNews { class LimaoNewsPostSubmitViewModel; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LOHFIAOJHKN___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC063AE0)
-#define LOHFIAOJHKN___C__DISPLAYCLASS6_0___DOSHOWENTRANCEPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xC064320)
-#define LOHFIAOJHKN___C__DISPLAYCLASS6_0___DOSHOWENTRANCEPAGE_B__1_OFFSET UNITYSDK_OFFSET(0xC064400)
+#define LOHFIAOJHKN___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D1890)
+#define LOHFIAOJHKN___C__DISPLAYCLASS6_0___DOSHOWENTRANCEPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xC7D20D0)
+#define LOHFIAOJHKN___C__DISPLAYCLASS6_0___DOSHOWENTRANCEPAGE_B__1_OFFSET UNITYSDK_OFFSET(0xC7D21B0)
 
-inline static constexpr unsigned int LOHFIAOJHKN___c__DisplayClass6_0_TypeDefinitionIndex = 54094;
+inline static constexpr unsigned int LOHFIAOJHKN___c__DisplayClass6_0_TypeDefinitionIndex = 55223;
 
 	class LOHFIAOJHKN___c__DisplayClass6_0 : public ::System::Object
 	{

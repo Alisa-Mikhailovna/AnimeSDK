@@ -5,7 +5,7 @@ class KFJGDFIDKOI;
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int EntityNonScaledTimeService_1_TypeDefinitionIndex = 78816;
+	inline static constexpr unsigned int EntityNonScaledTimeService_1_TypeDefinitionIndex = 80061;
 
 	template <typename T>
 	class EntityNonScaledTimeService_1 : public ::System::Object

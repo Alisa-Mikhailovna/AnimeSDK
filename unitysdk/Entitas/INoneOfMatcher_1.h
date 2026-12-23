@@ -3,7 +3,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int INoneOfMatcher_1_TypeDefinitionIndex = 10050;
+	inline static constexpr unsigned int INoneOfMatcher_1_TypeDefinitionIndex = 10179;
 
 	template <typename T>
 	class INoneOfMatcher_1

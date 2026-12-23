@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckModifierCallBackBehaviorFlag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AJLAGFAPGHO_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA2F90)
-#define AJLAGFAPGHO_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12DA2FC0)
+#define AJLAGFAPGHO_CTOR_OFFSET UNITYSDK_OFFSET(0x16D0FF10)
+#define AJLAGFAPGHO_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D0FF40)
 
-inline static constexpr unsigned int AJLAGFAPGHO_TypeDefinitionIndex = 55666;
+inline static constexpr unsigned int AJLAGFAPGHO_TypeDefinitionIndex = 56795;
 
 	class AJLAGFAPGHO
 	{

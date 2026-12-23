@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int ActionRole_TypeDefinitionIndex = 25361;
+	inline static constexpr unsigned int ActionRole_TypeDefinitionIndex = 26019;
 
 	enum class ActionRole : ::System::Int32
 	{

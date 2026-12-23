@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define GFJABFBIFKL_CCTOR_OFFSET UNITYSDK_OFFSET(0x16934C30)
+#define GFJABFBIFKL_CCTOR_OFFSET UNITYSDK_OFFSET(0x174852A0)
 
-inline static constexpr unsigned int GFJABFBIFKL_TypeDefinitionIndex = 83745;
+inline static constexpr unsigned int GFJABFBIFKL_TypeDefinitionIndex = 85672;
 
 	struct alignas(4) GFJABFBIFKL
 	{
@@ -14,7 +14,7 @@ inline static constexpr unsigned int GFJABFBIFKL_TypeDefinitionIndex = 83745;
 		::System::Single MHEHGCOIPIA; // 0x1C
 		static ::GFJABFBIFKL* StaticGet_GPKBJPNFGKI()
 		{
-			return (::GFJABFBIFKL*)UnitySDK::FromName("", "GFJABFBIFKL")->GetStaticField(0x14620);
+			return (::GFJABFBIFKL*)UnitySDK::FromName("", "GFJABFBIFKL")->GetStaticField(0x13BE0);
 		}
 
 		static ::System::Void _cctor()

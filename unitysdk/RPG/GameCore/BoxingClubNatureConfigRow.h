@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BoxingClubNatureConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BOXINGCLUBNATURECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E68D240)
-#define RPG_GAMECORE_BOXINGCLUBNATURECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E68CB70)
+#define RPG_GAMECORE_BOXINGCLUBNATURECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F53BCD0)
+#define RPG_GAMECORE_BOXINGCLUBNATURECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F53B600)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BoxingClubNatureConfigRow_TypeDefinitionIndex = 12998;
+	inline static constexpr unsigned int BoxingClubNatureConfigRow_TypeDefinitionIndex = 13364;
 
 	class BoxingClubNatureConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* BoxingBuffIcon; // 0x10
+		::System::String* NatureIconBackGround; // 0x10
 		::System::String* BoxingBuffBackground; // 0x18
-		::System::String* BoxingBuffIconBackground; // 0x20
-		::System::String* NatureIconBackGround; // 0x28
+		::System::String* BoxingBuffIcon; // 0x20
+		::System::String* BoxingBuffIconBackground; // 0x28
 		::RPG::GameCore::AttackDamageType BoxingClubNatureType; // 0x30
 		::System::Void _ctor()
 		{

@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_PARKOURGAME_MONOPARKOURCURVEMOVEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C9EB0)
-#define RPG_CLIENT_PARKOURGAME_MONOPARKOURCURVEMOVEITEM_SETPOSANDROT_OFFSET UNITYSDK_OFFSET(0xE4C9DF0)
+#define RPG_CLIENT_PARKOURGAME_MONOPARKOURCURVEMOVEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEE80C70)
+#define RPG_CLIENT_PARKOURGAME_MONOPARKOURCURVEMOVEITEM_SETPOSANDROT_OFFSET UNITYSDK_OFFSET(0xEE80BB0)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int MonoParkourCurveMoveItem_TypeDefinitionIndex = 76284;
+	inline static constexpr unsigned int MonoParkourCurveMoveItem_TypeDefinitionIndex = 77528;
 
 	class MonoParkourCurveMoveItem : public ::UnityEngine::MonoBehaviour
 	{

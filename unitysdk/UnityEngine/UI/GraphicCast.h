@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/UI/Graphic.h"
 namespace UnityEngine::UI { class VertexHelper; }
 
-#define UNITYENGINE_UI_GRAPHICCAST_CTOR_OFFSET UNITYSDK_OFFSET(0xF505110)
-#define UNITYENGINE_UI_GRAPHICCAST_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0xF5050F0)
+#define UNITYENGINE_UI_GRAPHICCAST_CTOR_OFFSET UNITYSDK_OFFSET(0xFEDCAE0)
+#define UNITYENGINE_UI_GRAPHICCAST_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0xFEDCAC0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int GraphicCast_TypeDefinitionIndex = 48762;
+	inline static constexpr unsigned int GraphicCast_TypeDefinitionIndex = 49611;
 
 	class GraphicCast : public ::UnityEngine::UI::Graphic
 	{

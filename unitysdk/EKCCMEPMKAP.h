@@ -7,33 +7,33 @@ class CDDIGGIDLNK;
 class LEBPPFADNNF;
 namespace RPG::Client::Prop { class ChimeraDuelNpcModelView; }
 
-#define EKCCMEPMKAP_CCTOR_OFFSET UNITYSDK_OFFSET(0x16446EA0)
-#define EKCCMEPMKAP_CTOR_OFFSET UNITYSDK_OFFSET(0x16446640)
-#define EKCCMEPMKAP_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x16446880)
-#define EKCCMEPMKAP_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0x16446650)
+#define EKCCMEPMKAP_CCTOR_OFFSET UNITYSDK_OFFSET(0x16F06770)
+#define EKCCMEPMKAP_CTOR_OFFSET UNITYSDK_OFFSET(0x16F05F10)
+#define EKCCMEPMKAP_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x16F06150)
+#define EKCCMEPMKAP_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0x16F05F20)
 
-inline static constexpr unsigned int EKCCMEPMKAP_TypeDefinitionIndex = 80990;
+inline static constexpr unsigned int EKCCMEPMKAP_TypeDefinitionIndex = 82895;
 
 	class EKCCMEPMKAP : public ::KNFCEJEJINK
 	{
 	public:
-		::RPG::Client::Prop::ChimeraDuelNpcModelView* ILAJEHHAPBD; // 0x18
-		::LEBPPFADNNF* MKKLHFCCCNF; // 0x20
+		::LEBPPFADNNF* MKKLHFCCCNF; // 0x18
+		::RPG::Client::Prop::ChimeraDuelNpcModelView* ILAJEHHAPBD; // 0x20
 		::CDDIGGIDLNK* EEFMDEHLLFI; // 0x28
-		::System::Single ANIPBKCEANB; // 0x30
-		::System::Single FOMCKBAHCFM; // 0x34
-		::UnityEngine::Vector3 OIMMGKNHKOA; // 0x38
-		::System::Boolean CMPCNMBHDBE; // 0x44
+		::UnityEngine::Quaternion HBAIICJGPGC; // 0x30
+		::System::Single FOMCKBAHCFM; // 0x40
+		::System::Single ANIPBKCEANB; // 0x44
+		::System::Boolean CMPCNMBHDBE; // 0x48
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Quaternion HBAIICJGPGC; // 0x48
-		static ::System::Int32* StaticGet_HEOKJKOGNBK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "EKCCMEPMKAP")->GetStaticField(0x7040);
-		}
-
+		::UnityEngine::Vector3 OIMMGKNHKOA; // 0x4C
 		static ::System::Int32* StaticGet_CEMIJHIHOEN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "EKCCMEPMKAP")->GetStaticField(0x7044);
+			return (::System::Int32*)UnitySDK::FromName("", "EKCCMEPMKAP")->GetStaticField(0x167B0);
+		}
+
+		static ::System::Int32* StaticGet_HEOKJKOGNBK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "EKCCMEPMKAP")->GetStaticField(0x167B4);
 		}
 
 		::System::Void _ctor(::LEBPPFADNNF* a1, ::CDDIGGIDLNK* a2)

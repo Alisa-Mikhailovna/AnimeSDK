@@ -6,9 +6,9 @@ class ODPGEKCDNCJ;
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define KDLFLGKKNMG_LPCJKDBAFHB_OFFSET UNITYSDK_OFFSET(0xBBF0040)
+#define KDLFLGKKNMG_LPCJKDBAFHB_OFFSET UNITYSDK_OFFSET(0xC2D7AA0)
 
-inline static constexpr unsigned int KDLFLGKKNMG_TypeDefinitionIndex = 73678;
+inline static constexpr unsigned int KDLFLGKKNMG_TypeDefinitionIndex = 74889;
 
 	class KDLFLGKKNMG : public ::System::Object
 	{

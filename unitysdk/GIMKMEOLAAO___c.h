@@ -4,18 +4,18 @@
 class GIMKMEOLAAO;
 namespace System { class Object; }
 
-#define GIMKMEOLAAO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F793B90)
-#define GIMKMEOLAAO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F793BD0)
-#define GIMKMEOLAAO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F793BE0)
+#define GIMKMEOLAAO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20664780)
+#define GIMKMEOLAAO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206647C0)
+#define GIMKMEOLAAO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x206647D0)
 
-inline static constexpr unsigned int GIMKMEOLAAO___c_TypeDefinitionIndex = 29694;
+inline static constexpr unsigned int GIMKMEOLAAO___c_TypeDefinitionIndex = 30454;
 
 	class GIMKMEOLAAO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x123B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C730);
 		}
 
 		static ::System::Void _cctor()

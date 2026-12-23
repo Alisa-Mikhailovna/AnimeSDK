@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define BIHGIFHFOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3BC10)
+#define BIHGIFHFOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889BA0)
 
-inline static constexpr unsigned int BIHGIFHFOGJ_TypeDefinitionIndex = 44226;
+inline static constexpr unsigned int BIHGIFHFOGJ_TypeDefinitionIndex = 44884;
 
 	class BIHGIFHFOGJ : public ::System::Attribute
 	{

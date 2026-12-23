@@ -6,18 +6,18 @@ class OIJHPIIBMGK;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define OIJHPIIBMGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E48B980)
-#define OIJHPIIBMGK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E48BA90)
-#define OIJHPIIBMGK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E48B940)
+#define OIJHPIIBMGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F322D30)
+#define OIJHPIIBMGK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F322E40)
+#define OIJHPIIBMGK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F322CF0)
 
-inline static constexpr unsigned int OIJHPIIBMGK_TypeDefinitionIndex = 24593;
+inline static constexpr unsigned int OIJHPIIBMGK_TypeDefinitionIndex = 25243;
 
 	class OIJHPIIBMGK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::RPG::GameCore::DynamicFloat* NCDCCHJIBFO; // 0x20
-		::RPG::GameCore::DynamicFloat* BLJPBPBEKJA; // 0x28
+		::RPG::GameCore::DynamicFloat* NCDCCHJIBFO; // 0x18
+		::RPG::GameCore::DynamicFloat* BLJPBPBEKJA; // 0x20
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
 		::RPG::GameCore::DynamicFloat* IKNEMCOPFIN; // 0x30
 		::RPG::GameCore::TargetEvaluator* EKNOCCGMJOF; // 0x38
 		::System::Boolean FFJMDIPNLII; // 0x40

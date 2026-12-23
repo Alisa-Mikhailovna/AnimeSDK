@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveChallengeBossInfoPanelState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBPKGNEFIPD_CTOR_OFFSET UNITYSDK_OFFSET(0xEB940B0)
-#define DBPKGNEFIPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEB940E0)
+#define DBPKGNEFIPD_CTOR_OFFSET UNITYSDK_OFFSET(0xF84F130)
+#define DBPKGNEFIPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF84F160)
 
-inline static constexpr unsigned int DBPKGNEFIPD_TypeDefinitionIndex = 56878;
+inline static constexpr unsigned int DBPKGNEFIPD_TypeDefinitionIndex = 58007;
 
 	class DBPKGNEFIPD
 	{

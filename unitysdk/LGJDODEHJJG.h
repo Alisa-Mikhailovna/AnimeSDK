@@ -6,11 +6,11 @@ namespace RPG::Client { class LuaUIGameFlowContext; }
 namespace RPG::Client::Promises { class IPromise; }
 namespace System { class Object; }
 
-#define LGJDODEHJJG_CTOR_OFFSET UNITYSDK_OFFSET(0xBF307F0)
-#define LGJDODEHJJG_ONENTER_OFFSET UNITYSDK_OFFSET(0xBF30800)
-#define LGJDODEHJJG_ONLEAVE_OFFSET UNITYSDK_OFFSET(0xBF30A80)
+#define LGJDODEHJJG_CTOR_OFFSET UNITYSDK_OFFSET(0xC68DE70)
+#define LGJDODEHJJG_ONENTER_OFFSET UNITYSDK_OFFSET(0xC68DE80)
+#define LGJDODEHJJG_ONLEAVE_OFFSET UNITYSDK_OFFSET(0xC68E100)
 
-inline static constexpr unsigned int LGJDODEHJJG_TypeDefinitionIndex = 78642;
+inline static constexpr unsigned int LGJDODEHJJG_TypeDefinitionIndex = 79887;
 
 	class LGJDODEHJJG : public ::RPG::Client::ChenLingBattle::GamePhase
 	{

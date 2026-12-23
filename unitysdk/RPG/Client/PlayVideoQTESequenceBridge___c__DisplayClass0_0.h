@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_PLAYVIDEOQTESEQUENCEBRIDGE___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE67C8F0)
-#define RPG_CLIENT_PLAYVIDEOQTESEQUENCEBRIDGE___C__DISPLAYCLASS0_0__STARTSEQUENCE_B__0_OFFSET UNITYSDK_OFFSET(0xE67CBB0)
+#define RPG_CLIENT_PLAYVIDEOQTESEQUENCEBRIDGE___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF032240)
+#define RPG_CLIENT_PLAYVIDEOQTESEQUENCEBRIDGE___C__DISPLAYCLASS0_0__STARTSEQUENCE_B__0_OFFSET UNITYSDK_OFFSET(0xF032500)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayVideoQTESequenceBridge___c__DisplayClass0_0_TypeDefinitionIndex = 74944;
+	inline static constexpr unsigned int PlayVideoQTESequenceBridge___c__DisplayClass0_0_TypeDefinitionIndex = 76170;
 
 	class PlayVideoQTESequenceBridge___c__DisplayClass0_0 : public ::System::Object
 	{

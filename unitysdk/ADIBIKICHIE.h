@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvAddExtraBattleMonster; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADIBIKICHIE_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A41B0)
-#define ADIBIKICHIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7A41E0)
+#define ADIBIKICHIE_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF20B0)
+#define ADIBIKICHIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAF20E0)
 
-inline static constexpr unsigned int ADIBIKICHIE_TypeDefinitionIndex = 53439;
+inline static constexpr unsigned int ADIBIKICHIE_TypeDefinitionIndex = 54552;
 
 	class ADIBIKICHIE
 	{

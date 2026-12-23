@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightElationLaughPointEquipComponent; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD1D80)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE45A2C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipCraftMapInfo___c__DisplayClass14_0_TypeDefinitionIndex = 66051;
+	inline static constexpr unsigned int GridFightEquipCraftMapInfo___c__DisplayClass14_0_TypeDefinitionIndex = 67239;
 
 	class GridFightEquipCraftMapInfo___c__DisplayClass14_0 : public ::System::Object
 	{

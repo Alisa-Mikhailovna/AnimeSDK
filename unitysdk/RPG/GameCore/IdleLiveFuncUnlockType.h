@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveFuncUnlockType_TypeDefinitionIndex = 11796;
+	inline static constexpr unsigned int IdleLiveFuncUnlockType_TypeDefinitionIndex = 12159;
 
 	enum class IdleLiveFuncUnlockType : ::System::Int32
 	{

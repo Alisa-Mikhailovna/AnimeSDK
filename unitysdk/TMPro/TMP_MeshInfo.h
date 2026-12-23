@@ -10,23 +10,23 @@ namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define TMPRO_TMP_MESHINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0x205CEA50)
-#define TMPRO_TMP_MESHINFO_CLEARUNUSEDVERTICES_1_OFFSET UNITYSDK_OFFSET(0x3EB7220)
-#define TMPRO_TMP_MESHINFO_CLEARUNUSEDVERTICES_2_OFFSET UNITYSDK_OFFSET(0x3EB7250)
-#define TMPRO_TMP_MESHINFO_CLEARUNUSEDVERTICES_OFFSET UNITYSDK_OFFSET(0x3EB71E0)
-#define TMPRO_TMP_MESHINFO_CLEAR_1_OFFSET UNITYSDK_OFFSET(0x3EB71D0)
-#define TMPRO_TMP_MESHINFO_CLEAR_OFFSET UNITYSDK_OFFSET(0x3EB7050)
-#define TMPRO_TMP_MESHINFO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3EB7020)
-#define TMPRO_TMP_MESHINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3EB7010)
-#define TMPRO_TMP_MESHINFO_RESIZEMESHINFO_1_OFFSET UNITYSDK_OFFSET(0x3EB7040)
-#define TMPRO_TMP_MESHINFO_RESIZEMESHINFO_OFFSET UNITYSDK_OFFSET(0x3EB7030)
-#define TMPRO_TMP_MESHINFO_SORTGEOMETRY_1_OFFSET UNITYSDK_OFFSET(0x3EB7440)
-#define TMPRO_TMP_MESHINFO_SORTGEOMETRY_OFFSET UNITYSDK_OFFSET(0x3EB73D0)
-#define TMPRO_TMP_MESHINFO_SWAPVERTEXDATA_OFFSET UNITYSDK_OFFSET(0x3EB7450)
+#define TMPRO_TMP_MESHINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0x214C6280)
+#define TMPRO_TMP_MESHINFO_CLEARUNUSEDVERTICES_1_OFFSET UNITYSDK_OFFSET(0x3F05F00)
+#define TMPRO_TMP_MESHINFO_CLEARUNUSEDVERTICES_2_OFFSET UNITYSDK_OFFSET(0x3F05F30)
+#define TMPRO_TMP_MESHINFO_CLEARUNUSEDVERTICES_OFFSET UNITYSDK_OFFSET(0x3F05EC0)
+#define TMPRO_TMP_MESHINFO_CLEAR_1_OFFSET UNITYSDK_OFFSET(0x3F05EB0)
+#define TMPRO_TMP_MESHINFO_CLEAR_OFFSET UNITYSDK_OFFSET(0x3F05D30)
+#define TMPRO_TMP_MESHINFO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3F05D00)
+#define TMPRO_TMP_MESHINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3F05CF0)
+#define TMPRO_TMP_MESHINFO_RESIZEMESHINFO_1_OFFSET UNITYSDK_OFFSET(0x3F05D20)
+#define TMPRO_TMP_MESHINFO_RESIZEMESHINFO_OFFSET UNITYSDK_OFFSET(0x3F05D10)
+#define TMPRO_TMP_MESHINFO_SORTGEOMETRY_1_OFFSET UNITYSDK_OFFSET(0x3F06120)
+#define TMPRO_TMP_MESHINFO_SORTGEOMETRY_OFFSET UNITYSDK_OFFSET(0x3F060B0)
+#define TMPRO_TMP_MESHINFO_SWAPVERTEXDATA_OFFSET UNITYSDK_OFFSET(0x3F06130)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_MeshInfo_TypeDefinitionIndex = 45695;
+	inline static constexpr unsigned int TMP_MeshInfo_TypeDefinitionIndex = 46523;
 
 	struct alignas(8) TMP_MeshInfo
 	{
@@ -41,24 +41,24 @@ namespace TMPro
 		::Il2CppArray<::UnityEngine::Color32>* colors32; // 0x48
 		::Il2CppArray<::System::Int32>* triangles; // 0x50
 		::UnityEngine::Material* material; // 0x58
-		static ::UnityEngine::Vector4* StaticGet_s_DefaultTangent()
+		static ::UnityEngine::Vector3* StaticGet_s_DefaultNormal()
 		{
-			return (::UnityEngine::Vector4*)UnitySDK::FromName("TMPro", "TMP_MeshInfo")->GetStaticField(0x15790);
-		}
-
-		static ::UnityEngine::Bounds* StaticGet_s_DefaultBounds()
-		{
-			return (::UnityEngine::Bounds*)UnitySDK::FromName("TMPro", "TMP_MeshInfo")->GetStaticField(0x157A0);
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("TMPro", "TMP_MeshInfo")->GetStaticField(0x10F50);
 		}
 
 		static ::UnityEngine::Color32* StaticGet_s_DefaultColor()
 		{
-			return (::UnityEngine::Color32*)UnitySDK::FromName("TMPro", "TMP_MeshInfo")->GetStaticField(0x157B8);
+			return (::UnityEngine::Color32*)UnitySDK::FromName("TMPro", "TMP_MeshInfo")->GetStaticField(0x10F5C);
 		}
 
-		static ::UnityEngine::Vector3* StaticGet_s_DefaultNormal()
+		static ::UnityEngine::Vector4* StaticGet_s_DefaultTangent()
 		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("TMPro", "TMP_MeshInfo")->GetStaticField(0x157BC);
+			return (::UnityEngine::Vector4*)UnitySDK::FromName("TMPro", "TMP_MeshInfo")->GetStaticField(0x10F60);
+		}
+
+		static ::UnityEngine::Bounds* StaticGet_s_DefaultBounds()
+		{
+			return (::UnityEngine::Bounds*)UnitySDK::FromName("TMPro", "TMP_MeshInfo")->GetStaticField(0x10F70);
 		}
 
 		::System::Void _ctor(::UnityEngine::Mesh* a1, ::System::Int32 a2)

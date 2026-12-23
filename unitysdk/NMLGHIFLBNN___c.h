@@ -4,18 +4,18 @@
 class NMLGHIFLBNN;
 namespace System { class Object; }
 
-#define NMLGHIFLBNN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F06C1D0)
-#define NMLGHIFLBNN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F06C210)
-#define NMLGHIFLBNN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F06C220)
+#define NMLGHIFLBNN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF2EFC0)
+#define NMLGHIFLBNN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF2F000)
+#define NMLGHIFLBNN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FF2F010)
 
-inline static constexpr unsigned int NMLGHIFLBNN___c_TypeDefinitionIndex = 26918;
+inline static constexpr unsigned int NMLGHIFLBNN___c_TypeDefinitionIndex = 27576;
 
 	class NMLGHIFLBNN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71A80);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AD50);
 		}
 
 		static ::System::Void _cctor()

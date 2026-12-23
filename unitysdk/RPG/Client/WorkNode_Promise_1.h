@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WorkNode_Promise_1_TypeDefinitionIndex = 62457;
+	inline static constexpr unsigned int WorkNode_Promise_1_TypeDefinitionIndex = 63618;
 
 	template <typename T>
 	class WorkNode_Promise_1

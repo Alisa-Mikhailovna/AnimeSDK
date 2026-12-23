@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LINAIKDAJHF_TypeDefinitionIndex = 43013;
+inline static constexpr unsigned int LINAIKDAJHF_TypeDefinitionIndex = 43659;
 
 	class LINAIKDAJHF
 	{

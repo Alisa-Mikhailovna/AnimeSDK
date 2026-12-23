@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class CakeRaceRegionCellConfig; }
 
-#define DHNPDHKLIAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D772A20)
+#define DHNPDHKLIAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B5A80)
 
-inline static constexpr unsigned int DHNPDHKLIAN_TypeDefinitionIndex = 37757;
+inline static constexpr unsigned int DHNPDHKLIAN_TypeDefinitionIndex = 38417;
 
 	class DHNPDHKLIAN : public ::System::Object
 	{

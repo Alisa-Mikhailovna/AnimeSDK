@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class PropertyRecord; }
 
-#define RPG_CLIENT_POOLPROPERTYRECORD_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A0FB0)
+#define RPG_CLIENT_POOLPROPERTYRECORD_CTOR_OFFSET UNITYSDK_OFFSET(0xF057260)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PoolPropertyRecord_TypeDefinitionIndex = 74706;
+	inline static constexpr unsigned int PoolPropertyRecord_TypeDefinitionIndex = 75920;
 
 	class PoolPropertyRecord : public ::System::Object
 	{

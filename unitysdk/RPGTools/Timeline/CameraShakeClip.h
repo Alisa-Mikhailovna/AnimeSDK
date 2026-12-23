@@ -8,13 +8,13 @@ namespace RPGTools::Timeline { class CameraShakeConfig; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_CAMERASHAKECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF39D140)
-#define RPGTOOLS_TIMELINE_CAMERASHAKECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF39D620)
-#define RPGTOOLS_TIMELINE_CAMERASHAKECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF39D610)
+#define RPGTOOLS_TIMELINE_CAMERASHAKECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD712F0)
+#define RPGTOOLS_TIMELINE_CAMERASHAKECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD717D0)
+#define RPGTOOLS_TIMELINE_CAMERASHAKECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD717C0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CameraShakeClip_TypeDefinitionIndex = 48840;
+	inline static constexpr unsigned int CameraShakeClip_TypeDefinitionIndex = 49689;
 
 	class CameraShakeClip : public ::UnityEngine::Playables::PlayableAsset
 	{

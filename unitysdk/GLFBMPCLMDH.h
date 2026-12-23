@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KNHCNPDALBB;
 
-#define GLFBMPCLMDH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16A32A90)
-#define GLFBMPCLMDH_CTOR_OFFSET UNITYSDK_OFFSET(0x16A32B80)
+#define GLFBMPCLMDH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1754F550)
+#define GLFBMPCLMDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1754F640)
 
-inline static constexpr unsigned int GLFBMPCLMDH_TypeDefinitionIndex = 82927;
+inline static constexpr unsigned int GLFBMPCLMDH_TypeDefinitionIndex = 84835;
 
 	class GLFBMPCLMDH : public ::System::Object
 	{

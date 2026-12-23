@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtBattleTriggerCharacterCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LOLEHDGCAGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC06C770)
-#define LOLEHDGCAGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC06C7A0)
+#define LOLEHDGCAGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7DA590)
+#define LOLEHDGCAGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7DA5C0)
 
-inline static constexpr unsigned int LOLEHDGCAGM_TypeDefinitionIndex = 55322;
+inline static constexpr unsigned int LOLEHDGCAGM_TypeDefinitionIndex = 56451;
 
 	class LOLEHDGCAGM
 	{

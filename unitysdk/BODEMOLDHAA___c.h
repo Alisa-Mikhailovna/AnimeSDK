@@ -4,18 +4,18 @@
 class BODEMOLDHAA;
 namespace System { class Object; }
 
-#define BODEMOLDHAA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2FA850)
-#define BODEMOLDHAA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FA890)
-#define BODEMOLDHAA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F2FA8A0)
+#define BODEMOLDHAA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201C6180)
+#define BODEMOLDHAA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201C61C0)
+#define BODEMOLDHAA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x201C61D0)
 
-inline static constexpr unsigned int BODEMOLDHAA___c_TypeDefinitionIndex = 35125;
+inline static constexpr unsigned int BODEMOLDHAA___c_TypeDefinitionIndex = 35883;
 
 	class BODEMOLDHAA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54310);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49610);
 		}
 
 		static ::System::Void _cctor()

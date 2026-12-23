@@ -1,15 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ACIMFGFNPDF_TypeDefinitionIndex = 32221;
+inline static constexpr unsigned int ACIMFGFNPDF_TypeDefinitionIndex = 32979;
 
 	enum class ACIMFGFNPDF : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		FEKBMNHPIHH = 4605,
-		KBJBDAOPHGG = 4671,
-		EKEMGKOPHFP = 4687,
-		NPKMBAOAPLD = 4674,
-		IEKEHEGBEKF = 4631,
-		DOICNEIODDH = 4619,
+		EKEMGKOPHFP = 4642,
+		KBJBDAOPHGG = 4633,
+		FEKBMNHPIHH = 4673,
+		IEKEHEGBEKF = 4696,
+		NPKMBAOAPLD = 4683,
+		DOICNEIODDH = 4654,
 	};

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class PhotoGraphAimTarget; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PHOTOGRAPHAIMTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB28E00)
-#define RPG_GAMECORE_PHOTOGRAPHAIMTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB28E10)
-#define RPG_GAMECORE_PHOTOGRAPHAIMTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB28DD0)
+#define RPG_GAMECORE_PHOTOGRAPHAIMTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D33E0)
+#define RPG_GAMECORE_PHOTOGRAPHAIMTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9D33F0)
+#define RPG_GAMECORE_PHOTOGRAPHAIMTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D33B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphAimTarget_TypeDefinitionIndex = 22048;
+	inline static constexpr unsigned int PhotoGraphAimTarget_TypeDefinitionIndex = 22695;
 
 	class PhotoGraphAimTarget : public ::RPG::GameCore::TaskConfig
 	{

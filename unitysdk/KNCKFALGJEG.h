@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DeployPuzzleChangeBoardState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KNCKFALGJEG_CTOR_OFFSET UNITYSDK_OFFSET(0xBDCA4A0)
-#define KNCKFALGJEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDCA4D0)
+#define KNCKFALGJEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC4D2E80)
+#define KNCKFALGJEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4D2EB0)
 
-inline static constexpr unsigned int KNCKFALGJEG_TypeDefinitionIndex = 59307;
+inline static constexpr unsigned int KNCKFALGJEG_TypeDefinitionIndex = 60439;
 
 	class KNCKFALGJEG
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class PlanetFesEventDataBase; }
 
-#define LBCPDBKAPGO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBE877F0)
+#define LBCPDBKAPGO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC5BFE60)
 
-inline static constexpr unsigned int LBCPDBKAPGO_TypeDefinitionIndex = 68491;
+inline static constexpr unsigned int LBCPDBKAPGO_TypeDefinitionIndex = 69683;
 
 	class LBCPDBKAPGO : public ::System::Object
 	{

@@ -4,15 +4,15 @@
 namespace UnityEngine { class Collider; }
 namespace UnityEngine { class Rigidbody; }
 
-#define NLJPKPAIILH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB31DD0)
+#define NLJPKPAIILH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9847F0)
 
-inline static constexpr unsigned int NLJPKPAIILH_TypeDefinitionIndex = 43882;
+inline static constexpr unsigned int NLJPKPAIILH_TypeDefinitionIndex = 44540;
 
 	class NLJPKPAIILH : public ::System::Object
 	{
 	public:
-		::UnityEngine::Rigidbody* LIPAHKEIFOM; // 0x10
-		::UnityEngine::Collider* FBPGNCCDEGP; // 0x18
+		::UnityEngine::Collider* FBPGNCCDEGP; // 0x10
+		::UnityEngine::Rigidbody* LIPAHKEIFOM; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NLJPKPAIILH_CTOR_OFFSET))(this);

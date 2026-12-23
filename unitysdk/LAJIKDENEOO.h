@@ -8,18 +8,18 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define LAJIKDENEOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2C7250)
-#define LAJIKDENEOO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E2C7260)
-#define LAJIKDENEOO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2C7210)
+#define LAJIKDENEOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F157510)
+#define LAJIKDENEOO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F157520)
+#define LAJIKDENEOO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1574D0)
 
-inline static constexpr unsigned int LAJIKDENEOO_TypeDefinitionIndex = 23018;
+inline static constexpr unsigned int LAJIKDENEOO_TypeDefinitionIndex = 23666;
 
 	class LAJIKDENEOO : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* AJHHCOHFIFA; // 0x18
+		::System::String* FHLJGDGMMHK; // 0x18
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
-		::System::String* FHLJGDGMMHK; // 0x28
+		::RPG::GameCore::DynamicFloat* AJHHCOHFIFA; // 0x28
 		::System::Boolean CMNJPIMBMMI; // 0x30
 		::System::Byte _padding0[0x3];
 		::RPG::GameCore::PropertyModifyFunction FKCKKFALPBK; // 0x34

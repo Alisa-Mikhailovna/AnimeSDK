@@ -7,22 +7,22 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MKJNDJCPAOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC253850)
-#define MKJNDJCPAOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC253950)
-#define MKJNDJCPAOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC253A00)
-#define MKJNDJCPAOB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC254870)
-#define MKJNDJCPAOB_TICK_OFFSET UNITYSDK_OFFSET(0xC2548C0)
+#define MKJNDJCPAOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC9E4AD0)
+#define MKJNDJCPAOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC9E4BD0)
+#define MKJNDJCPAOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9E4C80)
+#define MKJNDJCPAOB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC9E5AE0)
+#define MKJNDJCPAOB_TICK_OFFSET UNITYSDK_OFFSET(0xC9E5B30)
 
-inline static constexpr unsigned int MKJNDJCPAOB_TypeDefinitionIndex = 56179;
+inline static constexpr unsigned int MKJNDJCPAOB_TypeDefinitionIndex = 57308;
 
 	class MKJNDJCPAOB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* FABICEFOKHC; // 0x20
-		::GELIALJDFBL* LLHKOFLJFCH; // 0x28
-		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* BNLAOKGEFLK; // 0x30
-		::RPG::GameCore::DispelStatus* OFKGLJOAMLD; // 0x38
+		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* FABICEFOKHC; // 0x18
+		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* BNLAOKGEFLK; // 0x20
+		::RPG::GameCore::DispelStatus* OFKGLJOAMLD; // 0x28
+		::GELIALJDFBL* LLHKOFLJFCH; // 0x30
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::DispelStatus* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::DispelStatus*))((::PBYTE)hIl2Cpp + MKJNDJCPAOB_CTOR_OFFSET))(this, a1, a2);

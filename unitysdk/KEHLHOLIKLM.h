@@ -4,9 +4,9 @@
 #include "unitysdk/System/ValueTuple_2.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KEHLHOLIKLM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA6A710)
+#define KEHLHOLIKLM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BA160)
 
-inline static constexpr unsigned int KEHLHOLIKLM_TypeDefinitionIndex = 43218;
+inline static constexpr unsigned int KEHLHOLIKLM_TypeDefinitionIndex = 43866;
 
 	class KEHLHOLIKLM : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvGameplayTrackNpcReset; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DFJFMIPPOBB_CTOR_OFFSET UNITYSDK_OFFSET(0xF190560)
-#define DFJFMIPPOBB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF190590)
+#define DFJFMIPPOBB_CTOR_OFFSET UNITYSDK_OFFSET(0xFE1BEC0)
+#define DFJFMIPPOBB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE1BEF0)
 
-inline static constexpr unsigned int DFJFMIPPOBB_TypeDefinitionIndex = 53486;
+inline static constexpr unsigned int DFJFMIPPOBB_TypeDefinitionIndex = 54599;
 
 	class DFJFMIPPOBB
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_SKILLRADIALBLURPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x106150)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_SKILLRADIALBLURPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10C090)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int SkillRadialBlurParameter_TypeDefinitionIndex = 49652;
+	inline static constexpr unsigned int SkillRadialBlurParameter_TypeDefinitionIndex = 50514;
 
 	struct alignas(4) SkillRadialBlurParameter
 	{

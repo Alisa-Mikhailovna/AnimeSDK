@@ -5,37 +5,37 @@ namespace RPG::Client::FateRin::Card { class IFateRinSystemCardViewModel; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD9021D0)
-#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD902210)
-#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C__GETLISTTRANSFEROBJECT_B__6_0_OFFSET UNITYSDK_OFFSET(0xD902220)
-#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C__GETLISTTRANSFEROBJECT_B__6_1_OFFSET UNITYSDK_OFFSET(0xD902330)
-#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C__GETLISTTRANSFEROBJECT_B__6_2_OFFSET UNITYSDK_OFFSET(0xD902440)
+#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE247800)
+#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE247840)
+#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C__GETLISTTRANSFEROBJECT_B__6_0_OFFSET UNITYSDK_OFFSET(0xE247850)
+#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C__GETLISTTRANSFEROBJECT_B__6_1_OFFSET UNITYSDK_OFFSET(0xE247960)
+#define RPG_CLIENT_FATERIN_CARD_FATERINCARDDECKVIEWMODEL___C__GETLISTTRANSFEROBJECT_B__6_2_OFFSET UNITYSDK_OFFSET(0xE247A70)
 
 namespace RPG::Client::FateRin::Card
 {
-	inline static constexpr unsigned int FateRinCardDeckViewModel___c_TypeDefinitionIndex = 83914;
+	inline static constexpr unsigned int FateRinCardDeckViewModel___c_TypeDefinitionIndex = 85841;
 
 	class FateRinCardDeckViewModel___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.FateRin.Card", "<>c")->GetStaticField(0x5D900);
+			return (::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.FateRin.Card", "<>c")->GetStaticField(0x60850);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin.Card", "<>c")->GetStaticField(0x5D908);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin.Card", "<>c")->GetStaticField(0x60858);
 		}
 
 		static ::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>** StaticGet___9__6_1()
 		{
-			return (::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.FateRin.Card", "<>c")->GetStaticField(0x5D910);
+			return (::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.FateRin.Card", "<>c")->GetStaticField(0x60860);
 		}
 
 		static ::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>** StaticGet___9__6_2()
 		{
-			return (::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.FateRin.Card", "<>c")->GetStaticField(0x5D918);
+			return (::System::Func_2<::RPG::Client::FateRin::Card::IFateRinSystemCardViewModel*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.FateRin.Card", "<>c")->GetStaticField(0x60868);
 		}
 
 		static ::System::Void _cctor()

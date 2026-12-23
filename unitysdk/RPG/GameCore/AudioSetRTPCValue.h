@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AUDIOSETRTPCVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6293F0)
-#define RPG_GAMECORE_AUDIOSETRTPCVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E629400)
-#define RPG_GAMECORE_AUDIOSETRTPCVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6293C0)
+#define RPG_GAMECORE_AUDIOSETRTPCVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C3DE0)
+#define RPG_GAMECORE_AUDIOSETRTPCVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F4C3DF0)
+#define RPG_GAMECORE_AUDIOSETRTPCVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4C3DB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AudioSetRTPCValue_TypeDefinitionIndex = 20950;
+	inline static constexpr unsigned int AudioSetRTPCValue_TypeDefinitionIndex = 21597;
 
 	class AudioSetRTPCValue : public ::RPG::GameCore::TaskConfig
 	{

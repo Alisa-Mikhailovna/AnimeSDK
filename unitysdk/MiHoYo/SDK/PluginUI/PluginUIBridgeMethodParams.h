@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIBridgeMethodParams_TypeDefinitionIndex = 9179;
+	inline static constexpr unsigned int PluginUIBridgeMethodParams_TypeDefinitionIndex = 9298;
 
 	class PluginUIBridgeMethodParams : public ::System::Object
 	{

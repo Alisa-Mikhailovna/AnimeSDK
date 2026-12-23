@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CreateAirline; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CREATEAIRLINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F2920)
-#define RPG_GAMECORE_CREATEAIRLINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F2930)
-#define RPG_GAMECORE_CREATEAIRLINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F28F0)
+#define RPG_GAMECORE_CREATEAIRLINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B2580)
+#define RPG_GAMECORE_CREATEAIRLINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B2590)
+#define RPG_GAMECORE_CREATEAIRLINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B2550)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreateAirline_TypeDefinitionIndex = 22267;
+	inline static constexpr unsigned int CreateAirline_TypeDefinitionIndex = 22914;
 
 	class CreateAirline : public ::RPG::GameCore::TaskConfig
 	{

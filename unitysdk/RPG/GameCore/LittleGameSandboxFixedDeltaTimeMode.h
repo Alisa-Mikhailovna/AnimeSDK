@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxFixedDeltaTimeMode_TypeDefinitionIndex = 19092;
+	inline static constexpr unsigned int LittleGameSandboxFixedDeltaTimeMode_TypeDefinitionIndex = 19712;
 
 	enum class LittleGameSandboxFixedDeltaTimeMode : ::System::Int32
 	{

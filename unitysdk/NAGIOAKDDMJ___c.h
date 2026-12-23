@@ -4,18 +4,18 @@
 class NAGIOAKDDMJ;
 namespace System { class Object; }
 
-#define NAGIOAKDDMJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDFE6A0)
-#define NAGIOAKDDMJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDFE6E0)
-#define NAGIOAKDDMJ___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FDFE6F0)
+#define NAGIOAKDDMJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CE5330)
+#define NAGIOAKDDMJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CE5370)
+#define NAGIOAKDDMJ___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x20CE5380)
 
-inline static constexpr unsigned int NAGIOAKDDMJ___c_TypeDefinitionIndex = 25597;
+inline static constexpr unsigned int NAGIOAKDDMJ___c_TypeDefinitionIndex = 26255;
 
 	class NAGIOAKDDMJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66DD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44030);
 		}
 
 		static ::System::Void _cctor()

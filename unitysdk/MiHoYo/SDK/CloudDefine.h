@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_CLOUDDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDD0440)
+#define MIHOYO_SDK_CLOUDDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEC950)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int CloudDefine_TypeDefinitionIndex = 7942;
+	inline static constexpr unsigned int CloudDefine_TypeDefinitionIndex = 7985;
 
 	class CloudDefine : public ::System::Object
 	{

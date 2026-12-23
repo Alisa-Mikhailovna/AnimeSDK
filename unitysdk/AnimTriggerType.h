@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AnimTriggerType_TypeDefinitionIndex = 48162;
+inline static constexpr unsigned int AnimTriggerType_TypeDefinitionIndex = 49008;
 
 	enum class AnimTriggerType : ::System::Int32
 	{

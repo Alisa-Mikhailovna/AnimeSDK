@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AutoMappingAttachPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILLIEABHAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1749DA70)
-#define ILLIEABHAIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1749DAA0)
+#define ILLIEABHAIN_CTOR_OFFSET UNITYSDK_OFFSET(0xBE77690)
+#define ILLIEABHAIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE776C0)
 
-inline static constexpr unsigned int ILLIEABHAIN_TypeDefinitionIndex = 56041;
+inline static constexpr unsigned int ILLIEABHAIN_TypeDefinitionIndex = 57170;
 
 	class ILLIEABHAIN
 	{

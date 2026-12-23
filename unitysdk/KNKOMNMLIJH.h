@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_HasDicePair; }
 
-#define KNKOMNMLIJH_CTOR_OFFSET UNITYSDK_OFFSET(0x1D89DA30)
-#define KNKOMNMLIJH_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D89DA50)
+#define KNKOMNMLIJH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E11D0)
+#define KNKOMNMLIJH_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E6E11F0)
 
-inline static constexpr unsigned int KNKOMNMLIJH_TypeDefinitionIndex = 37267;
+inline static constexpr unsigned int KNKOMNMLIJH_TypeDefinitionIndex = 37927;
 
 	class KNKOMNMLIJH : public ::HHOHBHGLHHF
 	{

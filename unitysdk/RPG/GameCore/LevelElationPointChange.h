@@ -7,23 +7,23 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class LevelElationPointChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define RPG_GAMECORE_LEVELELATIONPOINTCHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0xF1EE560)
-#define RPG_GAMECORE_LEVELELATIONPOINTCHANGE_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF1EE510)
-#define RPG_GAMECORE_LEVELELATIONPOINTCHANGE_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF1EE4C0)
-#define RPG_GAMECORE_LEVELELATIONPOINTCHANGE_INIT_OFFSET UNITYSDK_OFFSET(0xF1EE430)
+#define RPG_GAMECORE_LEVELELATIONPOINTCHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0xFBB5EA0)
+#define RPG_GAMECORE_LEVELELATIONPOINTCHANGE_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xFBB5E50)
+#define RPG_GAMECORE_LEVELELATIONPOINTCHANGE_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xFBB5E00)
+#define RPG_GAMECORE_LEVELELATIONPOINTCHANGE_INIT_OFFSET UNITYSDK_OFFSET(0xFBB5D70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelElationPointChange_TypeDefinitionIndex = 57982;
+	inline static constexpr unsigned int LevelElationPointChange_TypeDefinitionIndex = 59113;
 
 	class LevelElationPointChange : public ::CMPGEAFHHDC
 	{
 	public:
-		::RPG::GameCore::TaskContext* Context; // 0x18
-		::RPG::GameCore::GameEntity* Source; // 0x20
+		::RPG::GameCore::GameEntity* Source; // 0x18
+		::RPG::GameCore::TaskContext* Context; // 0x20
 		::RPG::GameCore::FixPoint ChangeValue; // 0x28
-		::RPG::GameCore::FixPoint OldValue; // 0x30
-		::RPG::GameCore::FixPoint NewValue; // 0x38
+		::RPG::GameCore::FixPoint NewValue; // 0x30
+		::RPG::GameCore::FixPoint OldValue; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LEVELELATIONPOINTCHANGE_CTOR_OFFSET))(this);

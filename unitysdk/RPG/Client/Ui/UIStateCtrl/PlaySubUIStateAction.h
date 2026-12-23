@@ -1,0 +1,74 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/Client/UI/UIStateCtrl/AsyncAction.h"
+namespace RPG::Client { class UIStateCtrl; }
+namespace System { class String; }
+
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_ACANHBHDLCF_OFFSET UNITYSDK_OFFSET(0xF7B0CD0)
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xF7B1000)
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_ELPPOONIMFI_OFFSET UNITYSDK_OFFSET(0xF7B0DF0)
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_HKIDBHBLOAP_OFFSET UNITYSDK_OFFSET(0xF7B0EC0)
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_LIJFLBLLMHG_OFFSET UNITYSDK_OFFSET(0xF7B0D30)
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_LJCLGKCBKLE_OFFSET UNITYSDK_OFFSET(0xF7B0E70)
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_LJOLGCNKIEH_OFFSET UNITYSDK_OFFSET(0xF7B0D90)
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0xF7B0830)
+#define RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_PFOOEFJNOIO_OFFSET UNITYSDK_OFFSET(0xF7B0C60)
+
+namespace RPG::Client::UI::UIStateCtrl
+{
+	inline static constexpr unsigned int PlaySubUIStateAction_TypeDefinitionIndex = 77433;
+
+	class PlaySubUIStateAction : public ::RPG::Client::UI::UIStateCtrl::AsyncAction
+	{
+	public:
+		::RPG::Client::UIStateCtrl* UIStateCtrl; // 0x28
+		::System::String* TargetStateName; // 0x30
+		::System::Boolean IsImmediately; // 0x38
+		::System::Boolean UseSubStateDuration; // 0x39
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_CTOR_OFFSET))(this);
+		}
+
+		::System::Void MGFLFCHMGPA()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_MGFLFCHMGPA_OFFSET))(this);
+		}
+
+		::System::Void PFOOEFJNOIO(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_PFOOEFJNOIO_OFFSET))(this, a1);
+		}
+
+		::System::Void ACANHBHDLCF()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_ACANHBHDLCF_OFFSET))(this);
+		}
+
+		::System::Void LIJFLBLLMHG()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_LIJFLBLLMHG_OFFSET))(this);
+		}
+
+		::System::Void LJOLGCNKIEH(::System::Single a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_LJOLGCNKIEH_OFFSET))(this, a1);
+		}
+
+		::System::String* ELPPOONIMFI()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_ELPPOONIMFI_OFFSET))(this);
+		}
+
+		::System::Boolean LJCLGKCBKLE()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_LJCLGKCBKLE_OFFSET))(this);
+		}
+
+		::System::Void HKIDBHBLOAP()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UI_UISTATECTRL_PLAYSUBUISTATEACTION_HKIDBHBLOAP_OFFSET))(this);
+		}
+
+	};
+}

@@ -5,12 +5,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/JOGBIBJLPJB.h"
-#include "unitysdk/NEJLIGKNHCC_FMBGOEGGIDK.h"
-#include "unitysdk/NEJLIGKNHCC_KKGCNNMCFAP.h"
+#include "unitysdk/NEJLIGKNHCC_FPHPCJEJJIP.h"
+#include "unitysdk/NEJLIGKNHCC_MFFKLEDBPHC.h"
 class MHHBDDMJOII;
-class NEJLIGKNHCC_BAIGKBAJFJE;
-class NEJLIGKNHCC_BELACLLOLOJ;
-class NEJLIGKNHCC_EAPBDMFEBHD;
+class NEJLIGKNHCC_CLODBJLAKBF;
+class NEJLIGKNHCC_EHMJAIGHJPJ;
+class NEJLIGKNHCC_HBIJPFBBPOL;
 namespace Collections::Pooled { template <typename T> class PooledList_1; }
 namespace RPG::GameCore { class LevelPedestrianV2EmitInfo; }
 namespace RPG::GameCore { class LevelPedestrianV2MemberInfo; }
@@ -24,62 +24,62 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NEJLIGKNHCC_AAKLADCCEBB_1_OFFSET UNITYSDK_OFFSET(0xC3F0BB0)
-#define NEJLIGKNHCC_AAKLADCCEBB_OFFSET UNITYSDK_OFFSET(0xC3F0A20)
-#define NEJLIGKNHCC_BFIFILDNDEJ_OFFSET UNITYSDK_OFFSET(0xC3EAE80)
-#define NEJLIGKNHCC_BGMMIICDEBI_1_OFFSET UNITYSDK_OFFSET(0xC3ECEE0)
-#define NEJLIGKNHCC_BGMMIICDEBI_OFFSET UNITYSDK_OFFSET(0xC3EA1A0)
-#define NEJLIGKNHCC_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3F0D10)
-#define NEJLIGKNHCC_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E9210)
-#define NEJLIGKNHCC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC3E9940)
-#define NEJLIGKNHCC_EAOCEODDBDC_OFFSET UNITYSDK_OFFSET(0xC3EA030)
-#define NEJLIGKNHCC_EAPNCPBMLLO_OFFSET UNITYSDK_OFFSET(0xC3E9AA0)
-#define NEJLIGKNHCC_EEDFPNCIOAC_OFFSET UNITYSDK_OFFSET(0xC3EA490)
-#define NEJLIGKNHCC_EMGPJBOPELK_OFFSET UNITYSDK_OFFSET(0xC3EAB60)
-#define NEJLIGKNHCC_FIDDCMALNHK_OFFSET UNITYSDK_OFFSET(0xC3EA330)
-#define NEJLIGKNHCC_GOFOCENFPEA_OFFSET UNITYSDK_OFFSET(0xC3EF5F0)
-#define NEJLIGKNHCC_HEFAEJMHBIE_OFFSET UNITYSDK_OFFSET(0xC3EC1A0)
-#define NEJLIGKNHCC_HMILDFGJAPI_OFFSET UNITYSDK_OFFSET(0xC3E9E40)
-#define NEJLIGKNHCC_IDKCFBCPIDJ_OFFSET UNITYSDK_OFFSET(0xC3EA900)
-#define NEJLIGKNHCC_JHNKGNGOHFN_OFFSET UNITYSDK_OFFSET(0xC3EBC70)
-#define NEJLIGKNHCC_JKCLEHDIBPE_OFFSET UNITYSDK_OFFSET(0xC3F09B0)
-#define NEJLIGKNHCC_KBPJEGKOACB_OFFSET UNITYSDK_OFFSET(0xC3E9D00)
-#define NEJLIGKNHCC_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xC3E9DD0)
-#define NEJLIGKNHCC_KKFPHOCCIJG_OFFSET UNITYSDK_OFFSET(0xC3F0510)
-#define NEJLIGKNHCC_KLCKGELABLO_OFFSET UNITYSDK_OFFSET(0xC3F0960)
-#define NEJLIGKNHCC_MBAEANPBNMC_OFFSET UNITYSDK_OFFSET(0xC3F0610)
-#define NEJLIGKNHCC_MBPMBMEOCMM_OFFSET UNITYSDK_OFFSET(0xC3EA140)
-#define NEJLIGKNHCC_MCGJFLFNBEI_OFFSET UNITYSDK_OFFSET(0xC3EB8E0)
-#define NEJLIGKNHCC_MMELIDEPLOD_OFFSET UNITYSDK_OFFSET(0xC3F0240)
-#define NEJLIGKNHCC_NGNJKDMDFBE_OFFSET UNITYSDK_OFFSET(0xC3EA340)
-#define NEJLIGKNHCC_OBMIJAMONIN_OFFSET UNITYSDK_OFFSET(0xC3EC940)
-#define NEJLIGKNHCC_OGBLPKJEFDM_OFFSET UNITYSDK_OFFSET(0xC3EA560)
-#define NEJLIGKNHCC_PHHDCONJBBN_OFFSET UNITYSDK_OFFSET(0xC3EB9A0)
+#define NEJLIGKNHCC_AAKLADCCEBB_1_OFFSET UNITYSDK_OFFSET(0xCBE3FC0)
+#define NEJLIGKNHCC_AAKLADCCEBB_OFFSET UNITYSDK_OFFSET(0xCBE3E30)
+#define NEJLIGKNHCC_BFIFILDNDEJ_OFFSET UNITYSDK_OFFSET(0xCBDE260)
+#define NEJLIGKNHCC_BGMMIICDEBI_1_OFFSET UNITYSDK_OFFSET(0xCBE0300)
+#define NEJLIGKNHCC_BGMMIICDEBI_OFFSET UNITYSDK_OFFSET(0xCBDD580)
+#define NEJLIGKNHCC_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBE4120)
+#define NEJLIGKNHCC_CTOR_OFFSET UNITYSDK_OFFSET(0xCBDC620)
+#define NEJLIGKNHCC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCBDCD20)
+#define NEJLIGKNHCC_EAOCEODDBDC_OFFSET UNITYSDK_OFFSET(0xCBDD410)
+#define NEJLIGKNHCC_EAPNCPBMLLO_OFFSET UNITYSDK_OFFSET(0xCBDCE80)
+#define NEJLIGKNHCC_EEDFPNCIOAC_OFFSET UNITYSDK_OFFSET(0xCBDD870)
+#define NEJLIGKNHCC_EMGPJBOPELK_OFFSET UNITYSDK_OFFSET(0xCBDDF40)
+#define NEJLIGKNHCC_FIDDCMALNHK_OFFSET UNITYSDK_OFFSET(0xCBDD710)
+#define NEJLIGKNHCC_GOFOCENFPEA_OFFSET UNITYSDK_OFFSET(0xCBE2A10)
+#define NEJLIGKNHCC_HEFAEJMHBIE_OFFSET UNITYSDK_OFFSET(0xCBDF5B0)
+#define NEJLIGKNHCC_HMILDFGJAPI_OFFSET UNITYSDK_OFFSET(0xCBDD220)
+#define NEJLIGKNHCC_IDKCFBCPIDJ_OFFSET UNITYSDK_OFFSET(0xCBDDCE0)
+#define NEJLIGKNHCC_JHNKGNGOHFN_OFFSET UNITYSDK_OFFSET(0xCBDF080)
+#define NEJLIGKNHCC_JKCLEHDIBPE_OFFSET UNITYSDK_OFFSET(0xCBE3DC0)
+#define NEJLIGKNHCC_KBPJEGKOACB_OFFSET UNITYSDK_OFFSET(0xCBDD0E0)
+#define NEJLIGKNHCC_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xCBDD1B0)
+#define NEJLIGKNHCC_KKFPHOCCIJG_OFFSET UNITYSDK_OFFSET(0xCBE3920)
+#define NEJLIGKNHCC_KLCKGELABLO_OFFSET UNITYSDK_OFFSET(0xCBE3D70)
+#define NEJLIGKNHCC_MBAEANPBNMC_OFFSET UNITYSDK_OFFSET(0xCBE3A20)
+#define NEJLIGKNHCC_MBPMBMEOCMM_OFFSET UNITYSDK_OFFSET(0xCBDD520)
+#define NEJLIGKNHCC_MCGJFLFNBEI_OFFSET UNITYSDK_OFFSET(0xCBDECF0)
+#define NEJLIGKNHCC_MMELIDEPLOD_OFFSET UNITYSDK_OFFSET(0xCBE3650)
+#define NEJLIGKNHCC_NGNJKDMDFBE_OFFSET UNITYSDK_OFFSET(0xCBDD720)
+#define NEJLIGKNHCC_OBMIJAMONIN_OFFSET UNITYSDK_OFFSET(0xCBDFD60)
+#define NEJLIGKNHCC_OGBLPKJEFDM_OFFSET UNITYSDK_OFFSET(0xCBDD940)
+#define NEJLIGKNHCC_PHHDCONJBBN_OFFSET UNITYSDK_OFFSET(0xCBDEDB0)
 
-inline static constexpr unsigned int NEJLIGKNHCC_TypeDefinitionIndex = 71240;
+inline static constexpr unsigned int NEJLIGKNHCC_TypeDefinitionIndex = 72446;
 
 	class NEJLIGKNHCC : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Object*>* OJJMLFIMGMF; // 0x10
-		::MHHBDDMJOII* LGEGKIKIPOB; // 0x18
-		::Il2CppArray<::System::Boolean>* ABILPBBKDEB; // 0x20
-		::System::Comparison_1<::System::Object*>* PHHHGMJDDAM; // 0x28
+		::Il2CppArray<::System::Collections::Generic::List_1<::System::Object*>*>* CDOGDPBABKH; // 0x18
+		::Il2CppArray<::System::Boolean>* EGEBPLMONPP; // 0x20
+		::MHHBDDMJOII* LGEGKIKIPOB; // 0x28
 		::System::Collections::Generic::HashSet_1<::System::String*>* GJANKHMIHEE; // 0x30
-		::Il2CppArray<::System::Boolean>* EGEBPLMONPP; // 0x38
-		::System::Collections::Generic::HashSet_1<::System::Int64>* LNIGNEBPMCK; // 0x40
+		::Il2CppArray<::RPG::GameCore::LevelPedestrianV2EmitInfo*>* AHEEICBHNHG; // 0x38
+		::Il2CppArray<::System::Object*>* PELMKGJALAP; // 0x40
 		::System::Collections::Generic::HashSet_1<::System::Int64>* FEPMGNBGEMF; // 0x48
-		::Il2CppArray<::System::Collections::Generic::List_1<::System::Object*>*>* CDOGDPBABKH; // 0x50
-		::Il2CppArray<::RPG::GameCore::LevelPedestrianV2EmitInfo*>* AHEEICBHNHG; // 0x58
-		::System::Collections::Generic::Dictionary_2<::System::Int64, ::UnityEngine::Vector3>* FMEHKNLFINL; // 0x60
-		::Il2CppArray<::RPG::GameCore::LevelPedestrianV2MemberInfo*>* FAFMPBKGNPN; // 0x68
-		::Il2CppArray<::System::Object*>* PELMKGJALAP; // 0x70
+		::System::Collections::Generic::Dictionary_2<::System::Int64, ::UnityEngine::Vector3>* FMEHKNLFINL; // 0x50
+		::Il2CppArray<::System::Boolean>* ABILPBBKDEB; // 0x58
+		::Il2CppArray<::RPG::GameCore::LevelPedestrianV2MemberInfo*>* FAFMPBKGNPN; // 0x60
+		::System::Comparison_1<::System::Object*>* PHHHGMJDDAM; // 0x68
+		::System::Collections::Generic::HashSet_1<::System::Int64>* LNIGNEBPMCK; // 0x70
 		::System::Single KMOLAPGABHI; // 0x78
 		::System::Boolean KKLKNNHPGAO; // 0x7C
 		::System::Boolean KOBMCMGKDEL; // 0x7D
-		static ::NEJLIGKNHCC_EAPBDMFEBHD** StaticGet_BFMCIAPHGEK()
+		static ::NEJLIGKNHCC_CLODBJLAKBF** StaticGet_BFMCIAPHGEK()
 		{
-			return (::NEJLIGKNHCC_EAPBDMFEBHD**)UnitySDK::FromName("", "NEJLIGKNHCC")->GetStaticField(0x28020);
+			return (::NEJLIGKNHCC_CLODBJLAKBF**)UnitySDK::FromName("", "NEJLIGKNHCC")->GetStaticField(0x29960);
 		}
 
 		// static const ::System::Object IOPHJDDFMNL; // 0x0
@@ -150,19 +150,19 @@ inline static constexpr unsigned int NEJLIGKNHCC_TypeDefinitionIndex = 71240;
 			return ((::System::Collections::Generic::IEnumerable_1<::System::Object*>*(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_EEDFPNCIOAC_OFFSET))(this, a1);
 		}
 
-		::System::Boolean OGBLPKJEFDM(::NEJLIGKNHCC_KKGCNNMCFAP a1, ::RPG::Client::EPedestrianV2InitialFillMode a2)
+		::System::Boolean OGBLPKJEFDM(::NEJLIGKNHCC_FPHPCJEJJIP a1, ::RPG::Client::EPedestrianV2InitialFillMode a2)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::NEJLIGKNHCC_KKGCNNMCFAP, ::RPG::Client::EPedestrianV2InitialFillMode))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_OGBLPKJEFDM_OFFSET))(this, a1, a2);
+			return ((::System::Boolean(*)(::PVOID, ::NEJLIGKNHCC_FPHPCJEJJIP, ::RPG::Client::EPedestrianV2InitialFillMode))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_OGBLPKJEFDM_OFFSET))(this, a1, a2);
 		}
 
-		::System::Boolean JHNKGNGOHFN(::NEJLIGKNHCC_KKGCNNMCFAP a1, ::System::Single a2, ::RPG::Client::EPedestrianV2InitialFillMode a3)
+		::System::Boolean JHNKGNGOHFN(::NEJLIGKNHCC_FPHPCJEJJIP a1, ::System::Single a2, ::RPG::Client::EPedestrianV2InitialFillMode a3)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::NEJLIGKNHCC_KKGCNNMCFAP, ::System::Single, ::RPG::Client::EPedestrianV2InitialFillMode))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_JHNKGNGOHFN_OFFSET))(this, a1, a2, a3);
+			return ((::System::Boolean(*)(::PVOID, ::NEJLIGKNHCC_FPHPCJEJJIP, ::System::Single, ::RPG::Client::EPedestrianV2InitialFillMode))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_JHNKGNGOHFN_OFFSET))(this, a1, a2, a3);
 		}
 
-		::NEJLIGKNHCC_KKGCNNMCFAP OBMIJAMONIN(::JOGBIBJLPJB a1, ::RPG::Client::EPedestrianV2MotionState a2, ::System::Int32 a3, ::System::String* a4)
+		::NEJLIGKNHCC_FPHPCJEJJIP OBMIJAMONIN(::JOGBIBJLPJB a1, ::RPG::Client::EPedestrianV2MotionState a2, ::System::Int32 a3, ::System::String* a4)
 		{
-			return ((::NEJLIGKNHCC_KKGCNNMCFAP(*)(::PVOID, ::JOGBIBJLPJB, ::RPG::Client::EPedestrianV2MotionState, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_OBMIJAMONIN_OFFSET))(this, a1, a2, a3, a4);
+			return ((::NEJLIGKNHCC_FPHPCJEJJIP(*)(::PVOID, ::JOGBIBJLPJB, ::RPG::Client::EPedestrianV2MotionState, ::System::Int32, ::System::String*))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_OBMIJAMONIN_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::System::Single MCGJFLFNBEI(::JOGBIBJLPJB a1, ::System::Int32 a2)
@@ -175,19 +175,19 @@ inline static constexpr unsigned int NEJLIGKNHCC_TypeDefinitionIndex = 71240;
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_BGMMIICDEBI_OFFSET))(this);
 		}
 
-		::System::Int32 BGMMIICDEBI_1(::NEJLIGKNHCC_EAPBDMFEBHD* a1, ::System::Int32 a2)
+		::System::Int32 BGMMIICDEBI_1(::NEJLIGKNHCC_CLODBJLAKBF* a1, ::System::Int32 a2)
 		{
-			return ((::System::Int32(*)(::PVOID, ::NEJLIGKNHCC_EAPBDMFEBHD*, ::System::Int32))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_BGMMIICDEBI_1_OFFSET))(this, a1, a2);
+			return ((::System::Int32(*)(::PVOID, ::NEJLIGKNHCC_CLODBJLAKBF*, ::System::Int32))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_BGMMIICDEBI_1_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void GOFOCENFPEA(::NEJLIGKNHCC_EAPBDMFEBHD* a1, ::NEJLIGKNHCC_BELACLLOLOJ* a2, ::NEJLIGKNHCC_BAIGKBAJFJE* a3, ::System::Int32 a4, ::System::Int32 a5, ::System::Int32 a6, ::System::Action_3<::JOGBIBJLPJB, ::System::Int32, ::UnityEngine::Vector3>* a7)
+		::System::Void GOFOCENFPEA(::NEJLIGKNHCC_CLODBJLAKBF* a1, ::NEJLIGKNHCC_HBIJPFBBPOL* a2, ::NEJLIGKNHCC_EHMJAIGHJPJ* a3, ::System::Int32 a4, ::System::Int32 a5, ::System::Int32 a6, ::System::Action_3<::JOGBIBJLPJB, ::System::Int32, ::UnityEngine::Vector3>* a7)
 		{
-			return ((::System::Void(*)(::PVOID, ::NEJLIGKNHCC_EAPBDMFEBHD*, ::NEJLIGKNHCC_BELACLLOLOJ*, ::NEJLIGKNHCC_BAIGKBAJFJE*, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Action_3<::JOGBIBJLPJB, ::System::Int32, ::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_GOFOCENFPEA_OFFSET))(this, a1, a2, a3, a4, a5, a6, a7);
+			return ((::System::Void(*)(::PVOID, ::NEJLIGKNHCC_CLODBJLAKBF*, ::NEJLIGKNHCC_HBIJPFBBPOL*, ::NEJLIGKNHCC_EHMJAIGHJPJ*, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Action_3<::JOGBIBJLPJB, ::System::Int32, ::UnityEngine::Vector3>*))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_GOFOCENFPEA_OFFSET))(this, a1, a2, a3, a4, a5, a6, a7);
 		}
 
-		static ::System::Boolean KBPJEGKOACB(::NEJLIGKNHCC_BELACLLOLOJ* a1)
+		static ::System::Boolean KBPJEGKOACB(::NEJLIGKNHCC_HBIJPFBBPOL* a1)
 		{
-			return ((::System::Boolean(*)(::NEJLIGKNHCC_BELACLLOLOJ*))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_KBPJEGKOACB_OFFSET))(a1);
+			return ((::System::Boolean(*)(::NEJLIGKNHCC_HBIJPFBBPOL*))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_KBPJEGKOACB_OFFSET))(a1);
 		}
 
 		::System::Boolean MBAEANPBNMC(::System::Int32 a1)
@@ -195,9 +195,9 @@ inline static constexpr unsigned int NEJLIGKNHCC_TypeDefinitionIndex = 71240;
 			return ((::System::Boolean(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_MBAEANPBNMC_OFFSET))(this, a1);
 		}
 
-		::System::Boolean EMGPJBOPELK(::System::Int32 a1, ::NEJLIGKNHCC_FMBGOEGGIDK a2)
+		::System::Boolean EMGPJBOPELK(::System::Int32 a1, ::NEJLIGKNHCC_MFFKLEDBPHC a2)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::NEJLIGKNHCC_FMBGOEGGIDK))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_EMGPJBOPELK_OFFSET))(this, a1, a2);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::NEJLIGKNHCC_MFFKLEDBPHC))((::PBYTE)hIl2Cpp + NEJLIGKNHCC_EMGPJBOPELK_OFFSET))(this, a1, a2);
 		}
 
 		static ::System::Int64 KLCKGELABLO(::System::Int32 a1, ::System::Int32 a2)

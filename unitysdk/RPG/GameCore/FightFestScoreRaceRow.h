@@ -7,35 +7,35 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FightFestScoreRaceRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIGHTFESTSCORERACEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B2670)
-#define RPG_GAMECORE_FIGHTFESTSCORERACEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8B2070)
+#define RPG_GAMECORE_FIGHTFESTSCORERACEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F747490)
+#define RPG_GAMECORE_FIGHTFESTSCORERACEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F746E90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FightFestScoreRaceRow_TypeDefinitionIndex = 13347;
+	inline static constexpr unsigned int FightFestScoreRaceRow_TypeDefinitionIndex = 13713;
 
 	class FightFestScoreRaceRow : public ::System::Object
 	{
 	public:
-		::System::String* RaceBgFigurePath; // 0x10
-		::System::String* TutorialImgPath; // 0x18
-		::System::String* DetailImgPath; // 0x20
-		::System::String* ResultImgPath; // 0x28
+		::System::String* DetailImgPath; // 0x10
+		::System::String* ResultImgPath; // 0x18
+		::System::String* TutorialImgPath; // 0x20
+		::System::String* RaceBgFigurePath; // 0x28
 		::Il2CppArray<::System::UInt32>* EventIDList; // 0x30
-		::System::UInt32 ScoreRaceID; // 0x38
-		::System::UInt32 RedAvatarID; // 0x3C
-		::System::UInt32 PhaseID; // 0x40
-		::RPG::GameCore::ScoreRaceType ScoreRaceType; // 0x44
-		::System::UInt32 EventID; // 0x48
+		::System::UInt32 TakeMainMissionID; // 0x38
+		::RPG::GameCore::ScoreRaceType ScoreRaceType; // 0x3C
+		::System::UInt32 TutorialID; // 0x40
+		::System::UInt32 RewardID; // 0x44
+		::System::UInt32 SortWeight; // 0x48
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID StageName; // 0x50
-		::System::UInt32 TutorialID; // 0x60
-		::System::UInt32 BlueAvatarID; // 0x64
-		::System::UInt32 RewardID; // 0x68
-		::System::UInt32 SortWeight; // 0x6C
-		::RPG::Client::TextID RaceDesc; // 0x70
-		::System::UInt32 TakeMainMissionID; // 0x80
-		::System::UInt32 RewardScore; // 0x84
+		::RPG::Client::TextID RaceDesc; // 0x50
+		::System::UInt32 ScoreRaceID; // 0x60
+		::System::UInt32 RedAvatarID; // 0x64
+		::RPG::Client::TextID StageName; // 0x68
+		::System::UInt32 RewardScore; // 0x78
+		::System::UInt32 PhaseID; // 0x7C
+		::System::UInt32 EventID; // 0x80
+		::System::UInt32 BlueAvatarID; // 0x84
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_FIGHTFESTSCORERACEROW_CTOR_OFFSET))(this);

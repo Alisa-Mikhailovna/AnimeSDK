@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int LockAxis_TypeDefinitionIndex = 41851;
+	inline static constexpr unsigned int LockAxis_TypeDefinitionIndex = 42509;
 
 	enum class LockAxis : ::System::Int32
 	{

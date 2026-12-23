@@ -4,18 +4,18 @@
 class AMDOMPIGBPG;
 namespace System { class Object; }
 
-#define AMDOMPIGBPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7D53C0)
-#define AMDOMPIGBPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D5400)
-#define AMDOMPIGBPG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F7D5410)
+#define AMDOMPIGBPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2069BA00)
+#define AMDOMPIGBPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2069BA40)
+#define AMDOMPIGBPG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2069BA50)
 
-inline static constexpr unsigned int AMDOMPIGBPG___c_TypeDefinitionIndex = 35798;
+inline static constexpr unsigned int AMDOMPIGBPG___c_TypeDefinitionIndex = 36556;
 
 	class AMDOMPIGBPG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F000);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2FB40);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateGameStateType_TypeDefinitionIndex = 65484;
+	inline static constexpr unsigned int FateGameStateType_TypeDefinitionIndex = 66672;
 
 	enum class FateGameStateType : ::System::Int32
 	{

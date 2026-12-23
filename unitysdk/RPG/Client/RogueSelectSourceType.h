@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueSelectSourceType_TypeDefinitionIndex = 68973;
+	inline static constexpr unsigned int RogueSelectSourceType_TypeDefinitionIndex = 70174;
 
 	enum class RogueSelectSourceType : ::System::Int32
 	{

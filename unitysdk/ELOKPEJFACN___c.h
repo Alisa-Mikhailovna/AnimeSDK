@@ -4,18 +4,18 @@
 class ELOKPEJFACN;
 namespace System { class Object; }
 
-#define ELOKPEJFACN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5BD840)
-#define ELOKPEJFACN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5BD880)
-#define ELOKPEJFACN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5BD890)
+#define ELOKPEJFACN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2048D760)
+#define ELOKPEJFACN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2048D7A0)
+#define ELOKPEJFACN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2048D7B0)
 
-inline static constexpr unsigned int ELOKPEJFACN___c_TypeDefinitionIndex = 35158;
+inline static constexpr unsigned int ELOKPEJFACN___c_TypeDefinitionIndex = 35916;
 
 	class ELOKPEJFACN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B920);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3B990);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ONIGPALDGNK_TypeDefinitionIndex = 77074;
+inline static constexpr unsigned int ONIGPALDGNK_TypeDefinitionIndex = 78318;
 
 	class ONIGPALDGNK
 	{

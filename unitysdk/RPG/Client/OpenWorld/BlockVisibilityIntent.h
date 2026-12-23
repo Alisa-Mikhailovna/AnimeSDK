@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int BlockVisibilityIntent_TypeDefinitionIndex = 76047;
+	inline static constexpr unsigned int BlockVisibilityIntent_TypeDefinitionIndex = 77279;
 
 	enum class BlockVisibilityIntent : ::System::Int32
 	{

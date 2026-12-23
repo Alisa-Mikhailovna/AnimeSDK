@@ -3,7 +3,7 @@
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int SkillPointSimConfig_PointType_TypeDefinitionIndex = 53150;
+	inline static constexpr unsigned int SkillPointSimConfig_PointType_TypeDefinitionIndex = 54262;
 
 	enum class SkillPointSimConfig_PointType : ::System::Int32
 	{

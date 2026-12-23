@@ -6,12 +6,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class RPGQualitySettingsModel; }
 
-#define RPG_CLIENT_RPGQUALITYSETTINGSMODEL_CLONE_OFFSET UNITYSDK_OFFSET(0xE887650)
-#define RPG_CLIENT_RPGQUALITYSETTINGSMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE889EB0)
+#define RPG_CLIENT_RPGQUALITYSETTINGSMODEL_CLONE_OFFSET UNITYSDK_OFFSET(0xF23D330)
+#define RPG_CLIENT_RPGQUALITYSETTINGSMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xF23FB90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGQualitySettingsModel_TypeDefinitionIndex = 69870;
+	inline static constexpr unsigned int RPGQualitySettingsModel_TypeDefinitionIndex = 71071;
 
 	class RPGQualitySettingsModel : public ::System::Object
 	{
@@ -26,15 +26,16 @@ namespace RPG::Client
 		::RPG::CustomRP::Quality CharacterQuality; // 0x28
 		::RPG::CustomRP::Quality EnvDetailQuality; // 0x2C
 		::RPG::CustomRP::Quality ReflectionQuality; // 0x30
-		::RPG::CustomRP::Quality SFXQuality; // 0x34
-		::RPG::CustomRP::Quality BloomQuality; // 0x38
-		::RPG::Client::AntialiasingMode AAMode; // 0x3C
-		::System::Boolean EnableMetalFXSU; // 0x40
-		::System::Boolean EnableHalfResTransparent; // 0x41
+		::RPG::CustomRP::Quality RTXQuality; // 0x34
+		::RPG::CustomRP::Quality SFXQuality; // 0x38
+		::RPG::CustomRP::Quality BloomQuality; // 0x3C
+		::RPG::Client::AntialiasingMode AAMode; // 0x40
+		::System::Boolean EnableMetalFXSU; // 0x44
+		::System::Boolean EnableHalfResTransparent; // 0x45
 		::System::Byte _padding1[0x2];
-		::RPG::Client::RPGQualitySettingsBoolWrapper EnableSelfShadow; // 0x44
-		::RPG::CustomRP::Quality DlssQuality; // 0x48
-		::System::Int32 ParticleTrailSmoothness; // 0x4C
+		::RPG::Client::RPGQualitySettingsBoolWrapper EnableSelfShadow; // 0x48
+		::RPG::CustomRP::Quality DlssQuality; // 0x4C
+		::System::Int32 ParticleTrailSmoothness; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_RPGQUALITYSETTINGSMODEL_CTOR_OFFSET))(this);

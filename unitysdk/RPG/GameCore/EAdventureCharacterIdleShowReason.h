@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAdventureCharacterIdleShowReason_TypeDefinitionIndex = 58243;
+	inline static constexpr unsigned int EAdventureCharacterIdleShowReason_TypeDefinitionIndex = 59375;
 
 	enum class EAdventureCharacterIdleShowReason : ::System::Int32
 	{
@@ -12,5 +12,6 @@ namespace RPG::GameCore
 		TrainParty = 2,
 		TrainBuild = 3,
 		LittleGameSandbox = 4,
+		ActivityBangboo = 5,
 	};
 }

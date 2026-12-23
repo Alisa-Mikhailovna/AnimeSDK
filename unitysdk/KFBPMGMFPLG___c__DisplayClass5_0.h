@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LimaoNews { class LimaoNewsEmployeeCheckData; }
 
-#define KFBPMGMFPLG___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBC16FE0)
-#define KFBPMGMFPLG___C__DISPLAYCLASS5_0__GETEMPLOYEECHECK_B__0_OFFSET UNITYSDK_OFFSET(0xBC1BAB0)
+#define KFBPMGMFPLG___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC303590)
+#define KFBPMGMFPLG___C__DISPLAYCLASS5_0__GETEMPLOYEECHECK_B__0_OFFSET UNITYSDK_OFFSET(0xC308080)
 
-inline static constexpr unsigned int KFBPMGMFPLG___c__DisplayClass5_0_TypeDefinitionIndex = 83094;
+inline static constexpr unsigned int KFBPMGMFPLG___c__DisplayClass5_0_TypeDefinitionIndex = 85002;
 
 	class KFBPMGMFPLG___c__DisplayClass5_0 : public ::System::Object
 	{

@@ -6,22 +6,22 @@
 class FCOEMCEDLNL;
 class MPECPKKKCPK;
 
-#define MPECPKKKCPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F1E60)
-#define MPECPKKKCPK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3F1A90)
+#define MPECPKKKCPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F286BE0)
+#define MPECPKKKCPK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F286810)
 
-inline static constexpr unsigned int MPECPKKKCPK_TypeDefinitionIndex = 11597;
+inline static constexpr unsigned int MPECPKKKCPK_TypeDefinitionIndex = 11960;
 
 	class MPECPKKKCPK : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID NMAHGFAPENI; // 0x10
-		::RPG::GameCore::FateRinHouguOwnerType LOALOLNACOA; // 0x20
-		::System::UInt32 ENKMNJDEMJE; // 0x24
-		::System::UInt32 PHFMCACHFIJ; // 0x28
-		::System::UInt32 LIPCDDAPHNF; // 0x2C
-		::RPG::Client::TextID KJGFIMDLFHF; // 0x30
-		::RPG::Client::TextID DHJDDBMCNKJ; // 0x40
-		::RPG::Client::TextID NMPFJBDGGDE; // 0x50
+		::RPG::Client::TextID KJGFIMDLFHF; // 0x10
+		::RPG::Client::TextID DHJDDBMCNKJ; // 0x20
+		::RPG::Client::TextID NMPFJBDGGDE; // 0x30
+		::System::UInt32 LIPCDDAPHNF; // 0x40
+		::System::UInt32 ENKMNJDEMJE; // 0x44
+		::RPG::Client::TextID NMAHGFAPENI; // 0x48
+		::RPG::GameCore::FateRinHouguOwnerType LOALOLNACOA; // 0x58
+		::System::UInt32 PHFMCACHFIJ; // 0x5C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MPECPKKKCPK_CTOR_OFFSET))(this);

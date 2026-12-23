@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AlleyBlockAttachmentType_TypeDefinitionIndex = 63710;
+	inline static constexpr unsigned int AlleyBlockAttachmentType_TypeDefinitionIndex = 64887;
 
 	enum class AlleyBlockAttachmentType : ::System::Int32
 	{

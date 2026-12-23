@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DODMPBALAFA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DF230D0)
-#define DODMPBALAFA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF236A0)
-#define DODMPBALAFA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DF23240)
-#define DODMPBALAFA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DF22B40)
-#define DODMPBALAFA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DF22DD0)
-#define DODMPBALAFA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DF232E0)
-#define DODMPBALAFA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DF23330)
-#define DODMPBALAFA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DF23110)
-#define DODMPBALAFA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DF22D70)
-#define DODMPBALAFA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DF22F40)
-#define DODMPBALAFA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DF231A0)
-#define DODMPBALAFA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DF22AC0)
+#define DODMPBALAFA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ED9CB20)
+#define DODMPBALAFA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED9D0F0)
+#define DODMPBALAFA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ED9CC90)
+#define DODMPBALAFA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ED9C590)
+#define DODMPBALAFA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ED9C820)
+#define DODMPBALAFA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ED9CD30)
+#define DODMPBALAFA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ED9CD80)
+#define DODMPBALAFA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ED9CB60)
+#define DODMPBALAFA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ED9C7C0)
+#define DODMPBALAFA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ED9C990)
+#define DODMPBALAFA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ED9CBF0)
+#define DODMPBALAFA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ED9C510)
 
-inline static constexpr unsigned int DODMPBALAFA_TypeDefinitionIndex = 14353;
+inline static constexpr unsigned int DODMPBALAFA_TypeDefinitionIndex = 14719;
 
 	class DODMPBALAFA : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0x33CC0);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0x33CC8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0x56A80);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonsterRandomPoolRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonsterRandomPoolRow*>**)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0x33CD0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonsterRandomPoolRow*>**)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0x56A88);
 		}
 
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0xAEB0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0x56A90);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0xAEB1);
+			return (::System::Boolean*)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0x12B10);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "DODMPBALAFA")->GetStaticField(0x12B11);
 		}
 
 		static ::System::Void _cctor()

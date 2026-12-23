@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int WhenEachState_TypeDefinitionIndex = 39305;
+	inline static constexpr unsigned int WhenEachState_TypeDefinitionIndex = 39964;
 
 	enum class WhenEachState : ::System::Byte
 	{

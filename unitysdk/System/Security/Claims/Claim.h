@@ -9,17 +9,17 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Security::Claims { class Claim; }
 namespace System::Security::Claims { class ClaimsIdentity; }
 
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_CLONE_OFFSET UNITYSDK_OFFSET(0x1D4D7640)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D4D6E10)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_CTOR_2_OFFSET UNITYSDK_OFFSET(0x1D4D71B0)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4D6DE0)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_GET_PROPERTIES_OFFSET UNITYSDK_OFFSET(0x1D4D7070)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_GET_SUBJECT_OFFSET UNITYSDK_OFFSET(0x1D4D7600)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1D4D7620)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x1D4D7630)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_ONDESERIALIZEDMETHOD_OFFSET UNITYSDK_OFFSET(0x1D4D75E0)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_SET_SUBJECT_OFFSET UNITYSDK_OFFSET(0x1D4D7610)
-#define SYSTEM_SECURITY_CLAIMS_CLAIM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D4D76A0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_CLONE_OFFSET UNITYSDK_OFFSET(0x1E316E20)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E3165F0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_CTOR_2_OFFSET UNITYSDK_OFFSET(0x1E316990)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3165C0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_GET_PROPERTIES_OFFSET UNITYSDK_OFFSET(0x1E316850)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_GET_SUBJECT_OFFSET UNITYSDK_OFFSET(0x1E316DE0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1E316E00)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x1E316E10)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_ONDESERIALIZEDMETHOD_OFFSET UNITYSDK_OFFSET(0x1E316DC0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_SET_SUBJECT_OFFSET UNITYSDK_OFFSET(0x1E316DF0)
+#define SYSTEM_SECURITY_CLAIMS_CLAIM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E316E80)
 
 namespace System::Security::Claims
 {
@@ -28,15 +28,15 @@ namespace System::Security::Claims
 	class Claim : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Byte>* m_userSerializationData; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* m_properties; // 0x18
-		::System::String* m_issuer; // 0x20
-		::System::Object* m_propertyLock; // 0x28
-		::System::String* m_originalIssuer; // 0x30
-		::System::String* m_type; // 0x38
-		::System::Security::Claims::ClaimsIdentity* m_subject; // 0x40
-		::System::String* m_value; // 0x48
-		::System::String* m_valueType; // 0x50
+		::System::String* m_valueType; // 0x10
+		::System::String* m_value; // 0x18
+		::System::String* m_originalIssuer; // 0x20
+		::System::Security::Claims::ClaimsIdentity* m_subject; // 0x28
+		::System::String* m_issuer; // 0x30
+		::Il2CppArray<::System::Byte>* m_userSerializationData; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* m_properties; // 0x40
+		::System::String* m_type; // 0x48
+		::System::Object* m_propertyLock; // 0x50
 		::System::Void _ctor(::System::String* a1, ::System::String* a2, ::System::String* a3, ::System::String* a4, ::System::String* a5, ::System::Security::Claims::ClaimsIdentity* a6)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*, ::System::String*, ::System::String*, ::System::Security::Claims::ClaimsIdentity*))((::PBYTE)hIl2Cpp + SYSTEM_SECURITY_CLAIMS_CLAIM_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6);

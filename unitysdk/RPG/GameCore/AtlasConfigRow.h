@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AtlasConfigRow; }
 
-#define RPG_GAMECORE_ATLASCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6214E0)
-#define RPG_GAMECORE_ATLASCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E621360)
+#define RPG_GAMECORE_ATLASCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4BBED0)
+#define RPG_GAMECORE_ATLASCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4BBD50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AtlasConfigRow_TypeDefinitionIndex = 12745;
+	inline static constexpr unsigned int AtlasConfigRow_TypeDefinitionIndex = 13110;
 
 	class AtlasConfigRow : public ::System::Object
 	{

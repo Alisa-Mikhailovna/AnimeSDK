@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpecialSkillButtonGroupType_TypeDefinitionIndex = 16719;
+	inline static constexpr unsigned int SpecialSkillButtonGroupType_TypeDefinitionIndex = 17154;
 
 	enum class SpecialSkillButtonGroupType : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightGameTrait; }
 namespace RPG::Client { class GridFightTrait; }
 
-#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS55_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD01E70)
-#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS55_0__SORTTRAITIDSBYTEAM_B__0_OFFSET UNITYSDK_OFFSET(0xDD06170)
+#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS55_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A3D50)
+#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS55_0__SORTTRAITIDSBYTEAM_B__0_OFFSET UNITYSDK_OFFSET(0xE6A8410)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightUtils___c__DisplayClass55_0_TypeDefinitionIndex = 66441;
+	inline static constexpr unsigned int GridFightUtils___c__DisplayClass55_0_TypeDefinitionIndex = 67631;
 
 	class GridFightUtils___c__DisplayClass55_0 : public ::System::Object
 	{

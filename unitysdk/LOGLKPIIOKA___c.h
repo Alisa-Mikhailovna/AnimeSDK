@@ -4,18 +4,18 @@
 class LOGLKPIIOKA;
 namespace System { class Object; }
 
-#define LOGLKPIIOKA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCE2890)
-#define LOGLKPIIOKA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE28D0)
-#define LOGLKPIIOKA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FCE28E0)
+#define LOGLKPIIOKA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BC2390)
+#define LOGLKPIIOKA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BC23D0)
+#define LOGLKPIIOKA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20BC23E0)
 
-inline static constexpr unsigned int LOGLKPIIOKA___c_TypeDefinitionIndex = 27346;
+inline static constexpr unsigned int LOGLKPIIOKA___c_TypeDefinitionIndex = 28064;
 
 	class LOGLKPIIOKA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45480);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27C60);
 		}
 
 		static ::System::Void _cctor()

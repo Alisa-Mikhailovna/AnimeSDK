@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int HoYoPassSDK_ReportType_TypeDefinitionIndex = 8300;
+	inline static constexpr unsigned int HoYoPassSDK_ReportType_TypeDefinitionIndex = 8350;
 
 	enum class HoYoPassSDK_ReportType : ::System::Int32
 	{

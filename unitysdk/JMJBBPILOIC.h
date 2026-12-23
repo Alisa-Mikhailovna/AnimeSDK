@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JMJBBPILOIC_CTOR_OFFSET UNITYSDK_OFFSET(0xBA93E80)
+#define JMJBBPILOIC_CTOR_OFFSET UNITYSDK_OFFSET(0xC1842F0)
 
-inline static constexpr unsigned int JMJBBPILOIC_TypeDefinitionIndex = 74482;
+inline static constexpr unsigned int JMJBBPILOIC_TypeDefinitionIndex = 75693;
 
 	class JMJBBPILOIC : public ::System::Object
 	{

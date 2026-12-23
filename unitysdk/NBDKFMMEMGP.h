@@ -4,9 +4,9 @@
 namespace RPG::Client::FateRin::Card { class IFateRinCardViewModel; }
 namespace System { class String; }
 
-#define NBDKFMMEMGP_NIHPBABLPBP_OFFSET UNITYSDK_OFFSET(0xC343AC0)
+#define NBDKFMMEMGP_NIHPBABLPBP_OFFSET UNITYSDK_OFFSET(0xCB25660)
 
-inline static constexpr unsigned int NBDKFMMEMGP_TypeDefinitionIndex = 83444;
+inline static constexpr unsigned int NBDKFMMEMGP_TypeDefinitionIndex = 85371;
 
 	class NBDKFMMEMGP : public ::System::Object
 	{

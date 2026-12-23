@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RollerCoasterSectionConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROLLERCOASTERSECTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC59FA0)
-#define RPG_GAMECORE_ROLLERCOASTERSECTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC59D50)
+#define RPG_GAMECORE_ROLLERCOASTERSECTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB01190)
+#define RPG_GAMECORE_ROLLERCOASTERSECTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB00F20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RollerCoasterSectionConfig_TypeDefinitionIndex = 22399;
+	inline static constexpr unsigned int RollerCoasterSectionConfig_TypeDefinitionIndex = 23046;
 
 	class RollerCoasterSectionConfig : public ::RPG::GameCore::JsonConfig
 	{

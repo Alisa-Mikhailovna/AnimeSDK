@@ -4,10 +4,10 @@
 class NIEELAKBEKI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HPMJMHNDKBM_CTOR_OFFSET UNITYSDK_OFFSET(0x16D78A40)
-#define HPMJMHNDKBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D78B20)
+#define HPMJMHNDKBM_CTOR_OFFSET UNITYSDK_OFFSET(0x178BACB0)
+#define HPMJMHNDKBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178BAD90)
 
-inline static constexpr unsigned int HPMJMHNDKBM_TypeDefinitionIndex = 56617;
+inline static constexpr unsigned int HPMJMHNDKBM_TypeDefinitionIndex = 57746;
 
 	class HPMJMHNDKBM
 	{

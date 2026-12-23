@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class GlobalMainIntensityEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBOMDNAIIMK_CTOR_OFFSET UNITYSDK_OFFSET(0xEB93090)
-#define DBOMDNAIIMK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEB93970)
-#define DBOMDNAIIMK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEB930A0)
-#define DBOMDNAIIMK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xEB938C0)
-#define DBOMDNAIIMK_TICK_OFFSET UNITYSDK_OFFSET(0xEB93910)
+#define DBOMDNAIIMK_CTOR_OFFSET UNITYSDK_OFFSET(0xF84DE90)
+#define DBOMDNAIIMK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF84E770)
+#define DBOMDNAIIMK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF84DEA0)
+#define DBOMDNAIIMK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF84E6C0)
+#define DBOMDNAIIMK_TICK_OFFSET UNITYSDK_OFFSET(0xF84E710)
 
-inline static constexpr unsigned int DBOMDNAIIMK_TypeDefinitionIndex = 57576;
+inline static constexpr unsigned int DBOMDNAIIMK_TypeDefinitionIndex = 58707;
 
 	class DBOMDNAIIMK : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::GlobalMainIntensityEffect* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::GlobalMainIntensityEffect* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::GlobalMainIntensityEffect* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::GlobalMainIntensityEffect*))((::PBYTE)hIl2Cpp + DBOMDNAIIMK_CTOR_OFFSET))(this, a1, a2);

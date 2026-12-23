@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define DCEHAGKAHFE_CTOR_OFFSET UNITYSDK_OFFSET(0xEBA1B70)
+#define DCEHAGKAHFE_CTOR_OFFSET UNITYSDK_OFFSET(0xF85FC20)
 
-inline static constexpr unsigned int DCEHAGKAHFE_TypeDefinitionIndex = 73607;
+inline static constexpr unsigned int DCEHAGKAHFE_TypeDefinitionIndex = 74818;
 
 	class DCEHAGKAHFE : public ::System::Object
 	{

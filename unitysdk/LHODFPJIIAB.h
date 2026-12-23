@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define LHODFPJIIAB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF71870)
+#define LHODFPJIIAB_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE18B70)
 
-inline static constexpr unsigned int LHODFPJIIAB_TypeDefinitionIndex = 6318;
+inline static constexpr unsigned int LHODFPJIIAB_TypeDefinitionIndex = 6331;
 
 	class LHODFPJIIAB : public ::System::Attribute
 	{

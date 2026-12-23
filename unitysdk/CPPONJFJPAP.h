@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyAdventureCharacterRunSpeedRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CPPONJFJPAP_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F2310)
-#define CPPONJFJPAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE8F2340)
+#define CPPONJFJPAP_CTOR_OFFSET UNITYSDK_OFFSET(0xF30F670)
+#define CPPONJFJPAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF30F6A0)
 
-inline static constexpr unsigned int CPPONJFJPAP_TypeDefinitionIndex = 54183;
+inline static constexpr unsigned int CPPONJFJPAP_TypeDefinitionIndex = 55312;
 
 	class CPPONJFJPAP
 	{

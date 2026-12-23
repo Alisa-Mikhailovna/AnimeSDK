@@ -5,23 +5,23 @@ class LEEEHNMHAAP;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define GNFODCFLEMH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16A89E50)
-#define GNFODCFLEMH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16A89E80)
-#define GNFODCFLEMH___C___REFRESHAVATARHUDPANELSIBLINGINDEX_B__10_0_OFFSET UNITYSDK_OFFSET(0x16A89E90)
+#define GNFODCFLEMH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x175A7540)
+#define GNFODCFLEMH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x175A7570)
+#define GNFODCFLEMH___C___REFRESHAVATARHUDPANELSIBLINGINDEX_B__10_0_OFFSET UNITYSDK_OFFSET(0x175A7580)
 
-inline static constexpr unsigned int GNFODCFLEMH___c_TypeDefinitionIndex = 73431;
+inline static constexpr unsigned int GNFODCFLEMH___c_TypeDefinitionIndex = 74642;
 
 	class GNFODCFLEMH___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D730);
-		}
-
 		static ::System::Comparison_1<::LEEEHNMHAAP*>** StaticGet___9__10_0()
 		{
-			return (::System::Comparison_1<::LEEEHNMHAAP*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D738);
+			return (::System::Comparison_1<::LEEEHNMHAAP*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CB90);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CB98);
 		}
 
 		static ::System::Void _cctor()

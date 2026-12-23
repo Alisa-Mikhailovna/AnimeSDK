@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_PPFILTERTIMELINETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xF402B00)
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_PPFILTERTIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF402C70)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_PPFILTERTIMELINETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xFDD87C0)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_PPFILTERTIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDD8930)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int PPFilterTimelineTrack_TypeDefinitionIndex = 49633;
+	inline static constexpr unsigned int PPFilterTimelineTrack_TypeDefinitionIndex = 50495;
 
 	class PPFilterTimelineTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

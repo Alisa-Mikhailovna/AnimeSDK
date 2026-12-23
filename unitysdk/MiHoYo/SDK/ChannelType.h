@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ChannelType_TypeDefinitionIndex = 8094;
+	inline static constexpr unsigned int ChannelType_TypeDefinitionIndex = 8138;
 
 	enum class ChannelType : ::System::Int32
 	{

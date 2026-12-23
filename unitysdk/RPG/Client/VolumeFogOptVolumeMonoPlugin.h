@@ -4,12 +4,12 @@ namespace RPG::Client { class VolumeData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_VOLUMEFOGOPTVOLUMEMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEF191F0)
-#define RPG_CLIENT_VOLUMEFOGOPTVOLUMEMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xEF191A0)
+#define RPG_CLIENT_VOLUMEFOGOPTVOLUMEMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF90FAE0)
+#define RPG_CLIENT_VOLUMEFOGOPTVOLUMEMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xF90FA90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VolumeFogOptVolumeMonoPlugin_TypeDefinitionIndex = 72819;
+	inline static constexpr unsigned int VolumeFogOptVolumeMonoPlugin_TypeDefinitionIndex = 74034;
 
 	class VolumeFogOptVolumeMonoPlugin
 	{

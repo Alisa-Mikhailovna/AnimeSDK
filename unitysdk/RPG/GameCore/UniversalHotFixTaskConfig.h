@@ -10,13 +10,13 @@ namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_UNIVERSALHOTFIXTASKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE8A890)
-#define RPG_GAMECORE_UNIVERSALHOTFIXTASKCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1EE882A0)
-#define RPG_GAMECORE_UNIVERSALHOTFIXTASKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE87550)
+#define RPG_GAMECORE_UNIVERSALHOTFIXTASKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD34800)
+#define RPG_GAMECORE_UNIVERSALHOTFIXTASKCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1FD32210)
+#define RPG_GAMECORE_UNIVERSALHOTFIXTASKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD314C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UniversalHotFixTaskConfig_TypeDefinitionIndex = 23796;
+	inline static constexpr unsigned int UniversalHotFixTaskConfig_TypeDefinitionIndex = 24446;
 
 	class UniversalHotFixTaskConfig : public ::RPG::GameCore::JsonConfig
 	{

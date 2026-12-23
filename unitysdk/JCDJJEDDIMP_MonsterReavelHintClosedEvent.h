@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define JCDJJEDDIMP_MONSTERREAVELHINTCLOSEDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xB8BF320)
+#define JCDJJEDDIMP_MONSTERREAVELHINTCLOSEDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xBF9C580)
 
-inline static constexpr unsigned int JCDJJEDDIMP_MonsterReavelHintClosedEvent_TypeDefinitionIndex = 66110;
+inline static constexpr unsigned int JCDJJEDDIMP_MonsterReavelHintClosedEvent_TypeDefinitionIndex = 67298;
 
 	class JCDJJEDDIMP_MonsterReavelHintClosedEvent
 	{

@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DFIOFNAOPIC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DEE6540)
-#define DFIOFNAOPIC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DEE6B10)
-#define DFIOFNAOPIC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DEE66B0)
-#define DFIOFNAOPIC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DEE5FB0)
-#define DFIOFNAOPIC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DEE6240)
-#define DFIOFNAOPIC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DEE6750)
-#define DFIOFNAOPIC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DEE67A0)
-#define DFIOFNAOPIC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DEE6580)
-#define DFIOFNAOPIC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DEE61E0)
-#define DFIOFNAOPIC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DEE63B0)
-#define DFIOFNAOPIC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DEE6610)
-#define DFIOFNAOPIC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DEE5F30)
+#define DFIOFNAOPIC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ED5DAB0)
+#define DFIOFNAOPIC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED5E080)
+#define DFIOFNAOPIC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ED5DC20)
+#define DFIOFNAOPIC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ED5D520)
+#define DFIOFNAOPIC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ED5D7B0)
+#define DFIOFNAOPIC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ED5DCC0)
+#define DFIOFNAOPIC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ED5DD10)
+#define DFIOFNAOPIC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ED5DAF0)
+#define DFIOFNAOPIC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ED5D750)
+#define DFIOFNAOPIC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ED5D920)
+#define DFIOFNAOPIC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ED5DB80)
+#define DFIOFNAOPIC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ED5D4A0)
 
-inline static constexpr unsigned int DFIOFNAOPIC_TypeDefinitionIndex = 14831;
+inline static constexpr unsigned int DFIOFNAOPIC_TypeDefinitionIndex = 15199;
 
 	class DFIOFNAOPIC : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueArcadeConfigRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueArcadeConfigRow*>**)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0x50CB0);
+		}
+
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0x3B820);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0x50CB8);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0x3B828);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueArcadeConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueArcadeConfigRow*>**)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0x3B830);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0x50CC0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0xD180);
+			return (::System::Byte*)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0x12200);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0xD181);
+			return (::System::Boolean*)UnitySDK::FromName("", "DFIOFNAOPIC")->GetStaticField(0x12201);
 		}
 
 		static ::System::Void _cctor()

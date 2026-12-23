@@ -6,10 +6,10 @@ class KNFCEJEJINK;
 namespace RPG::GameCore { class ChimeraDuelLeaveNode; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OJCFBPDOHEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A2F80)
-#define OJCFBPDOHEF_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xC7A2EE0)
+#define OJCFBPDOHEF_CTOR_OFFSET UNITYSDK_OFFSET(0xCF98CE0)
+#define OJCFBPDOHEF_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xCF98C40)
 
-inline static constexpr unsigned int OJCFBPDOHEF_TypeDefinitionIndex = 80418;
+inline static constexpr unsigned int OJCFBPDOHEF_TypeDefinitionIndex = 81999;
 
 	class OJCFBPDOHEF : public ::HBLDGJCDJPF
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropServerStateRotation; }
 
-#define RPG_GAMECORE_PROPSERVERSTATEROTATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB6C560)
-#define RPG_GAMECORE_PROPSERVERSTATEROTATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB6C520)
+#define RPG_GAMECORE_PROPSERVERSTATEROTATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA442B0)
+#define RPG_GAMECORE_PROPSERVERSTATEROTATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA44270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropServerStateRotation_TypeDefinitionIndex = 20685;
+	inline static constexpr unsigned int PropServerStateRotation_TypeDefinitionIndex = 21332;
 
 	class PropServerStateRotation : public ::RPG::GameCore::JsonConfig
 	{

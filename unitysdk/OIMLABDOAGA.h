@@ -11,47 +11,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OIMLABDOAGA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E48C780)
-#define OIMLABDOAGA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E48CD00)
-#define OIMLABDOAGA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E48C8F0)
-#define OIMLABDOAGA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E48C230)
-#define OIMLABDOAGA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E48C4C0)
-#define OIMLABDOAGA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E48C990)
-#define OIMLABDOAGA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E48C9E0)
-#define OIMLABDOAGA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E48C7C0)
-#define OIMLABDOAGA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E48C460)
-#define OIMLABDOAGA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E48C630)
-#define OIMLABDOAGA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E48C850)
-#define OIMLABDOAGA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E48C1B0)
+#define OIMLABDOAGA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F323B30)
+#define OIMLABDOAGA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3240B0)
+#define OIMLABDOAGA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F323CA0)
+#define OIMLABDOAGA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F3235E0)
+#define OIMLABDOAGA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F323870)
+#define OIMLABDOAGA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F323D40)
+#define OIMLABDOAGA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F323D90)
+#define OIMLABDOAGA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F323B70)
+#define OIMLABDOAGA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F323810)
+#define OIMLABDOAGA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F3239E0)
+#define OIMLABDOAGA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F323C00)
+#define OIMLABDOAGA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F323560)
 
-inline static constexpr unsigned int OIMLABDOAGA_TypeDefinitionIndex = 11596;
+inline static constexpr unsigned int OIMLABDOAGA_TypeDefinitionIndex = 11959;
 
 	class OIMLABDOAGA : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x51F30);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x51F38);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x50DF0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::CONJABFPPOD*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::CONJABFPPOD*>**)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x51F40);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::CONJABFPPOD*>**)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x50DF8);
 		}
 
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x100D0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x50E00);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x100D1);
+			return (::System::Byte*)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x12240);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "OIMLABDOAGA")->GetStaticField(0x12241);
 		}
 
 		static ::System::Void _cctor()

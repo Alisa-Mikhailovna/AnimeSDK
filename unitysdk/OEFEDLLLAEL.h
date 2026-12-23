@@ -5,17 +5,17 @@
 class OEFEDLLLAEL;
 namespace RPG::GameCore { class GameEntity; }
 
-#define OEFEDLLLAEL_CLEAR_OFFSET UNITYSDK_OFFSET(0xC6E2700)
-#define OEFEDLLLAEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC6E2750)
-#define OEFEDLLLAEL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC6E2690)
+#define OEFEDLLLAEL_CLEAR_OFFSET UNITYSDK_OFFSET(0xCF012E0)
+#define OEFEDLLLAEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCF01330)
+#define OEFEDLLLAEL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCF01270)
 
-inline static constexpr unsigned int OEFEDLLLAEL_TypeDefinitionIndex = 55025;
+inline static constexpr unsigned int OEFEDLLLAEL_TypeDefinitionIndex = 56154;
 
 	class OEFEDLLLAEL : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* GNOCBLOMLAC; // 0x10
-		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x18
+		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x10
+		::RPG::GameCore::GameEntity* GNOCBLOMLAC; // 0x18
 		::RPG::GameCore::FixPoint PMEGJKPHDMH; // 0x20
 		::System::Void _ctor()
 		{

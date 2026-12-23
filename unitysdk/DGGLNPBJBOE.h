@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetCountDownWarning; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DGGLNPBJBOE_CTOR_OFFSET UNITYSDK_OFFSET(0xF41BDB0)
-#define DGGLNPBJBOE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF41BDC0)
-#define DGGLNPBJBOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF41BE00)
-#define DGGLNPBJBOE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF41BF30)
-#define DGGLNPBJBOE_TICK_OFFSET UNITYSDK_OFFSET(0xF41BF80)
+#define DGGLNPBJBOE_CTOR_OFFSET UNITYSDK_OFFSET(0x10361E80)
+#define DGGLNPBJBOE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x10361E90)
+#define DGGLNPBJBOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10361ED0)
+#define DGGLNPBJBOE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x10362000)
+#define DGGLNPBJBOE_TICK_OFFSET UNITYSDK_OFFSET(0x10362050)
 
-inline static constexpr unsigned int DGGLNPBJBOE_TypeDefinitionIndex = 57618;
+inline static constexpr unsigned int DGGLNPBJBOE_TypeDefinitionIndex = 58749;
 
 	class DGGLNPBJBOE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::SetCountDownWarning* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::SetCountDownWarning* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetCountDownWarning* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetCountDownWarning*))((::PBYTE)hIl2Cpp + DGGLNPBJBOE_CTOR_OFFSET))(this, a1, a2);

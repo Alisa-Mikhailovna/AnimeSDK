@@ -5,7 +5,7 @@ namespace System::Reflection { class FieldInfo; }
 
 namespace SRF
 {
-	inline static constexpr unsigned int SRMonoBehaviourEx_FieldInfo_TypeDefinitionIndex = 36293;
+	inline static constexpr unsigned int SRMonoBehaviourEx_FieldInfo_TypeDefinitionIndex = 37051;
 
 	struct alignas(8) SRMonoBehaviourEx_FieldInfo
 	{

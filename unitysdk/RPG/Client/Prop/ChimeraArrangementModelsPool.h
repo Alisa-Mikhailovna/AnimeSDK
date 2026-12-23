@@ -7,21 +7,21 @@ namespace System::Collections::Generic { template <typename T> class Queue_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PROP_CHIMERAARRANGEMENTMODELSPOOL_ACQUIRE_OFFSET UNITYSDK_OFFSET(0xE6E58E0)
-#define RPG_CLIENT_PROP_CHIMERAARRANGEMENTMODELSPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xE6E5840)
-#define RPG_CLIENT_PROP_CHIMERAARRANGEMENTMODELSPOOL_RELEASE_OFFSET UNITYSDK_OFFSET(0xE6E5C20)
+#define RPG_CLIENT_PROP_CHIMERAARRANGEMENTMODELSPOOL_ACQUIRE_OFFSET UNITYSDK_OFFSET(0xF09BA10)
+#define RPG_CLIENT_PROP_CHIMERAARRANGEMENTMODELSPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xF09B970)
+#define RPG_CLIENT_PROP_CHIMERAARRANGEMENTMODELSPOOL_RELEASE_OFFSET UNITYSDK_OFFSET(0xF09BD50)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraArrangementModelsPool_TypeDefinitionIndex = 81192;
+	inline static constexpr unsigned int ChimeraArrangementModelsPool_TypeDefinitionIndex = 83097;
 
 	class ChimeraArrangementModelsPool : public ::System::Object
 	{
 	public:
 		::RPG::Client::Prop::ChimeraArrangementModelInstance_Config* _Config; // 0x10
 		::UnityEngine::Transform* _Root; // 0x18
-		::System::Collections::Generic::Queue_1<::RPG::Client::Prop::ChimeraArrangementModelInstance*>* _ChimeraInstances; // 0x20
-		::UnityEngine::GameObject* _Prefab; // 0x28
+		::UnityEngine::GameObject* _Prefab; // 0x20
+		::System::Collections::Generic::Queue_1<::RPG::Client::Prop::ChimeraArrangementModelInstance*>* _ChimeraInstances; // 0x28
 		::System::Void _ctor(::UnityEngine::GameObject* a1, ::UnityEngine::Transform* a2, ::RPG::Client::Prop::ChimeraArrangementModelInstance_Config* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Transform*, ::RPG::Client::Prop::ChimeraArrangementModelInstance_Config*))((::PBYTE)hIl2Cpp + RPG_CLIENT_PROP_CHIMERAARRANGEMENTMODELSPOOL_CTOR_OFFSET))(this, a1, a2, a3);

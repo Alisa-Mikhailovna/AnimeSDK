@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroSetupCameraAxis; }
 
-#define LMIDAEOHENM_CTOR_OFFSET UNITYSDK_OFFSET(0xC024D80)
-#define LMIDAEOHENM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC024DB0)
+#define LMIDAEOHENM_CTOR_OFFSET UNITYSDK_OFFSET(0xC791740)
+#define LMIDAEOHENM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC791770)
 
-inline static constexpr unsigned int LMIDAEOHENM_TypeDefinitionIndex = 60237;
+inline static constexpr unsigned int LMIDAEOHENM_TypeDefinitionIndex = 61373;
 
 	class LMIDAEOHENM
 	{

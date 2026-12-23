@@ -4,10 +4,10 @@
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class Object; }
 
-#define NPJKDMFBDFG___C__DISPLAYCLASS63_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5F8420)
-#define NPJKDMFBDFG___C__DISPLAYCLASS63_0__PRELOADPROPERTYRESOURCESWITHHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0xC5FC3D0)
+#define NPJKDMFBDFG___C__DISPLAYCLASS63_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCDB96F0)
+#define NPJKDMFBDFG___C__DISPLAYCLASS63_0__PRELOADPROPERTYRESOURCESWITHHANDLE_B__0_OFFSET UNITYSDK_OFFSET(0xCDBD670)
 
-inline static constexpr unsigned int NPJKDMFBDFG___c__DisplayClass63_0_TypeDefinitionIndex = 50512;
+inline static constexpr unsigned int NPJKDMFBDFG___c__DisplayClass63_0_TypeDefinitionIndex = 51369;
 
 	class NPJKDMFBDFG___c__DisplayClass63_0 : public ::System::Object
 	{

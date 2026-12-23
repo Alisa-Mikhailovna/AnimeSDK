@@ -10,13 +10,13 @@ namespace RPGTools::Timeline { class StoryLightControlBehaviour; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_STORYLIGHTCONTROLCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF460B70)
-#define RPGTOOLS_TIMELINE_STORYLIGHTCONTROLCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF460D30)
-#define RPGTOOLS_TIMELINE_STORYLIGHTCONTROLCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF460D20)
+#define RPGTOOLS_TIMELINE_STORYLIGHTCONTROLCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDF4C50)
+#define RPGTOOLS_TIMELINE_STORYLIGHTCONTROLCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDF4E20)
+#define RPGTOOLS_TIMELINE_STORYLIGHTCONTROLCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDF4E10)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int StoryLightControlClip_TypeDefinitionIndex = 49383;
+	inline static constexpr unsigned int StoryLightControlClip_TypeDefinitionIndex = 50243;
 
 	class StoryLightControlClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -30,6 +30,7 @@ namespace RPGTools::Timeline
 		::System::Byte _padding1[0x7];
 		::System::Collections::Generic::List_1<::RPGTools::Timeline::StoryLightCharacterGroup>* CharacterGroupList; // 0x38
 		::System::Boolean AutoReset; // 0x40
+		::System::Boolean KeepMainLightDirOnGraphStopInPerformance; // 0x41
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPGTOOLS_TIMELINE_STORYLIGHTCONTROLCLIP_CTOR_OFFSET))(this);

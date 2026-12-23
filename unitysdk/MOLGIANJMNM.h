@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetBattleEndReason; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOLGIANJMNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F1B80)
-#define MOLGIANJMNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2F1BB0)
+#define MOLGIANJMNM_CTOR_OFFSET UNITYSDK_OFFSET(0xCA8E530)
+#define MOLGIANJMNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA8E560)
 
-inline static constexpr unsigned int MOLGIANJMNM_TypeDefinitionIndex = 56534;
+inline static constexpr unsigned int MOLGIANJMNM_TypeDefinitionIndex = 57663;
 
 	class MOLGIANJMNM
 	{

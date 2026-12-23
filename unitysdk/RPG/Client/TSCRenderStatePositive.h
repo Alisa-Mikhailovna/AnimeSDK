@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TSCRenderStatePositive_TypeDefinitionIndex = 72177;
+	inline static constexpr unsigned int TSCRenderStatePositive_TypeDefinitionIndex = 73390;
 
 	enum class TSCRenderStatePositive : ::System::Byte
 	{

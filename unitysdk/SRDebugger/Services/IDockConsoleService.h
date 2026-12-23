@@ -3,7 +3,7 @@
 
 namespace SRDebugger::Services
 {
-	inline static constexpr unsigned int IDockConsoleService_TypeDefinitionIndex = 38991;
+	inline static constexpr unsigned int IDockConsoleService_TypeDefinitionIndex = 39650;
 
 	class IDockConsoleService
 	{

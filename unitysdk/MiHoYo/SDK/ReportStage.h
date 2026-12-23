@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ReportStage_TypeDefinitionIndex = 7605;
+	inline static constexpr unsigned int ReportStage_TypeDefinitionIndex = 7620;
 
 	enum class ReportStage : ::System::Int32
 	{
@@ -166,21 +166,6 @@ namespace MiHoYo::SDK
 		AgeGatePayValidationException = 16,
 		PaymentShowAlert = 1,
 		PaymentRelogin = 2,
-		GoogleOAuthShow = 1,
-		GoogleOAuthGoToAuth = 2,
-		GoogleOAuthBack = 3,
-		GoogleOAuthBackLogin = 4,
-		GoogleOAuthContinueAuth = 5,
-		GoogleOAuthFinish = 6,
-		GoogleOAuthSuccess = 7,
-		GoogleOAuthHttpServerError = 8,
-		GoogleOAuthUserNoAction = 9,
-		GoogleOAuthUserCancle = 10,
-		GoogleOAuthPermissionMiss = 11,
-		GoogleOAuthServerFailed = 12,
-		GoogleOAuthServerPermissionMiss = 13,
-		GoogleOAuthShowHelp = 14,
-		GoogleOAuthWebAuthFinish = 15,
 		RestrictionShow = 1,
 		RestrictionClose = 2,
 		RestrictionContinue = 3,
@@ -273,6 +258,8 @@ namespace MiHoYo::SDK
 		AgeGatePayRestricted = 1,
 		AgeGateResendParentEmail = 2,
 		AgeGatePayRestrictedClose = 3,
+		AgeGatePayAgeAppeal = 4,
+		AgeGatePayAgeAssurance = 5,
 		AccountBanSingleWindow = 1,
 		AgeGateRequired = 1,
 		AgeGateConfirmDialogShow = 2,
@@ -323,5 +310,13 @@ namespace MiHoYo::SDK
 		BindingReactivateDialogConfirm = 15,
 		BindingSuccessDialogShow = 16,
 		BindingSuccessDialogConfirm = 17,
+		DiscordUpdateTokenSucc = 206,
+		DiscordUpdateTokenFail = 207,
+		DiscordConnectStart = 208,
+		DiscordConnectReady = 209,
+		DiscordConnectFail = 210,
+		DiscordRichPresenceUpdateSucc = 211,
+		DiscordRichPresenceUpdateFail = 212,
+		DiscordTokenExpired = 214,
 	};
 }

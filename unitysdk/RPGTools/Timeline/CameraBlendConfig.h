@@ -5,12 +5,12 @@
 namespace RPG::GameCore { class VCameraBlend; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_CAMERABLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF39C980)
-#define RPGTOOLS_TIMELINE_CAMERABLENDCONFIG_MAEIHBIOGDD_OFFSET UNITYSDK_OFFSET(0xF384630)
+#define RPGTOOLS_TIMELINE_CAMERABLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD70B30)
+#define RPGTOOLS_TIMELINE_CAMERABLENDCONFIG_MAEIHBIOGDD_OFFSET UNITYSDK_OFFSET(0xFD70AA0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CameraBlendConfig_TypeDefinitionIndex = 48846;
+	inline static constexpr unsigned int CameraBlendConfig_TypeDefinitionIndex = 49695;
 
 	class CameraBlendConfig : public ::System::Object
 	{

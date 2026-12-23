@@ -1,0 +1,160 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/FJIEGMAKIMA_EPerformanceInstanceState.h"
+#include "unitysdk/System/Object.h"
+class FJIEGMAKIMA;
+class FJIEGMAKIMA_CDCEKFGCIGE;
+namespace RPG::GameCore { class GameEntity; }
+namespace RPG::GameCore { class TrainPartyPerformance; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define FJIEGMAKIMA_LALBKJKPHLP_BCCBKJKKHAE_OFFSET UNITYSDK_OFFSET(0x17226670)
+#define FJIEGMAKIMA_LALBKJKPHLP_BGDKFHEBDFJ_OFFSET UNITYSDK_OFFSET(0x17226750)
+#define FJIEGMAKIMA_LALBKJKPHLP_CTOR_OFFSET UNITYSDK_OFFSET(0x17221C60)
+#define FJIEGMAKIMA_LALBKJKPHLP_DEJFCHGNDBL_OFFSET UNITYSDK_OFFSET(0x17225880)
+#define FJIEGMAKIMA_LALBKJKPHLP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1721E820)
+#define FJIEGMAKIMA_LALBKJKPHLP_EPODAGHCEKF_OFFSET UNITYSDK_OFFSET(0x1721FCA0)
+#define FJIEGMAKIMA_LALBKJKPHLP_FNPGEPDGOAC_OFFSET UNITYSDK_OFFSET(0x17222190)
+#define FJIEGMAKIMA_LALBKJKPHLP_GEDADHAGCEB_OFFSET UNITYSDK_OFFSET(0x17225950)
+#define FJIEGMAKIMA_LALBKJKPHLP_GNJMGFBAACI_OFFSET UNITYSDK_OFFSET(0x17226620)
+#define FJIEGMAKIMA_LALBKJKPHLP_HEEMIIBNCBJ_OFFSET UNITYSDK_OFFSET(0x17223560)
+#define FJIEGMAKIMA_LALBKJKPHLP_HEHJAJFJJMP_OFFSET UNITYSDK_OFFSET(0x17226760)
+#define FJIEGMAKIMA_LALBKJKPHLP_HIEIGBIMEMN_OFFSET UNITYSDK_OFFSET(0x17226770)
+#define FJIEGMAKIMA_LALBKJKPHLP_IECIAPPANHI_OFFSET UNITYSDK_OFFSET(0x1721F170)
+#define FJIEGMAKIMA_LALBKJKPHLP_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1721FF40)
+#define FJIEGMAKIMA_LALBKJKPHLP_LKCBDNDDAGN_OFFSET UNITYSDK_OFFSET(0x17226780)
+#define FJIEGMAKIMA_LALBKJKPHLP_MFEPFKKGDEB_OFFSET UNITYSDK_OFFSET(0x172262A0)
+#define FJIEGMAKIMA_LALBKJKPHLP_NJAIPHGPPNB_OFFSET UNITYSDK_OFFSET(0x17225A60)
+#define FJIEGMAKIMA_LALBKJKPHLP_NOEPMGAKLGN_OFFSET UNITYSDK_OFFSET(0x17226040)
+#define FJIEGMAKIMA_LALBKJKPHLP_NPLKLNMPOHH_OFFSET UNITYSDK_OFFSET(0x172264D0)
+#define FJIEGMAKIMA_LALBKJKPHLP_OHMHJFANEIF_OFFSET UNITYSDK_OFFSET(0x1721ED10)
+#define FJIEGMAKIMA_LALBKJKPHLP_OINBDMGFFJL_1_OFFSET UNITYSDK_OFFSET(0x17221E60)
+#define FJIEGMAKIMA_LALBKJKPHLP_OINBDMGFFJL_OFFSET UNITYSDK_OFFSET(0x17221F00)
+
+inline static constexpr unsigned int FJIEGMAKIMA_LALBKJKPHLP_TypeDefinitionIndex = 62666;
+
+	class FJIEGMAKIMA_LALBKJKPHLP : public ::System::Object
+	{
+	public:
+		::FJIEGMAKIMA* CPIIOIPAAKK; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* NMMHJPOOPEB; // 0x18
+		::RPG::GameCore::TrainPartyPerformance* JLGLHMJIKOF; // 0x20
+		::FJIEGMAKIMA_CDCEKFGCIGE* BEHHICMOFIE; // 0x28
+		::RPG::GameCore::GameEntity* OALILMALLAI; // 0x30
+		::System::Boolean GOFKAELMOPB; // 0x38
+		::System::Byte _padding0[0x3];
+		::System::UInt32 PEEFHNHDBMF; // 0x3C
+		::FJIEGMAKIMA_EPerformanceInstanceState DLNIGFGLPLJ; // 0x40
+		::System::Void _ctor(::FJIEGMAKIMA* a1, ::System::UInt32 a2, ::FJIEGMAKIMA_CDCEKFGCIGE* a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::FJIEGMAKIMA*, ::System::UInt32, ::FJIEGMAKIMA_CDCEKFGCIGE*))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_CTOR_OFFSET))(this, a1, a2, a3);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Void JLANKNHFKCN(::System::Single a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_JLANKNHFKCN_OFFSET))(this, a1);
+		}
+
+		::System::Void OINBDMGFFJL()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_OINBDMGFFJL_OFFSET))(this);
+		}
+
+		::System::Void OINBDMGFFJL_1(::RPG::GameCore::TrainPartyPerformance* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TrainPartyPerformance*))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_OINBDMGFFJL_1_OFFSET))(this, a1);
+		}
+
+		::System::Void MFEPFKKGDEB(::RPG::GameCore::TrainPartyPerformance* a1, ::System::Collections::Generic::List_1<::System::String*>* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TrainPartyPerformance*, ::System::Collections::Generic::List_1<::System::String*>*))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_MFEPFKKGDEB_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void OHMHJFANEIF()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_OHMHJFANEIF_OFFSET))(this);
+		}
+
+		::System::Void IECIAPPANHI()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_IECIAPPANHI_OFFSET))(this);
+		}
+
+		::System::Boolean EPODAGHCEKF(::System::Boolean a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_EPODAGHCEKF_OFFSET))(this, a1);
+		}
+
+		::System::Boolean FNPGEPDGOAC()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_FNPGEPDGOAC_OFFSET))(this);
+		}
+
+		::System::Boolean HEEMIIBNCBJ(::System::String* a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_HEEMIIBNCBJ_OFFSET))(this, a1);
+		}
+
+		::System::Void NPLKLNMPOHH(::RPG::GameCore::TrainPartyPerformance* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TrainPartyPerformance*))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_NPLKLNMPOHH_OFFSET))(this, a1);
+		}
+
+		::System::Void NJAIPHGPPNB()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_NJAIPHGPPNB_OFFSET))(this);
+		}
+
+		::System::Boolean GEDADHAGCEB()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_GEDADHAGCEB_OFFSET))(this);
+		}
+
+		::System::Void GNJMGFBAACI()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_GNJMGFBAACI_OFFSET))(this);
+		}
+
+		::System::Void DEJFCHGNDBL()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_DEJFCHGNDBL_OFFSET))(this);
+		}
+
+		::System::Void NOEPMGAKLGN()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_NOEPMGAKLGN_OFFSET))(this);
+		}
+
+		::System::Void BCCBKJKKHAE(::System::Single a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_BCCBKJKKHAE_OFFSET))(this, a1);
+		}
+
+		::FJIEGMAKIMA_EPerformanceInstanceState BGDKFHEBDFJ()
+		{
+			return ((::FJIEGMAKIMA_EPerformanceInstanceState(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_BGDKFHEBDFJ_OFFSET))(this);
+		}
+
+		::System::Void HEHJAJFJJMP(::FJIEGMAKIMA_EPerformanceInstanceState a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::FJIEGMAKIMA_EPerformanceInstanceState))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_HEHJAJFJJMP_OFFSET))(this, a1);
+		}
+
+		::System::UInt32 HIEIGBIMEMN()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_HIEIGBIMEMN_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::System::Object*>* LKCBDNDDAGN()
+		{
+			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIEGMAKIMA_LALBKJKPHLP_LKCBDNDDAGN_OFFSET))(this);
+		}
+
+	};

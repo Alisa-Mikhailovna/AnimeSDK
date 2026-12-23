@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraBattleTargetEvaluator; }
 namespace RPG::GameCore { class PlayChimeraAnimation; }
 
-#define RPG_GAMECORE_PLAYCHIMERAANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB45D60)
-#define RPG_GAMECORE_PLAYCHIMERAANIMATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB45D70)
-#define RPG_GAMECORE_PLAYCHIMERAANIMATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB45D10)
+#define RPG_GAMECORE_PLAYCHIMERAANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F02C0)
+#define RPG_GAMECORE_PLAYCHIMERAANIMATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F02D0)
+#define RPG_GAMECORE_PLAYCHIMERAANIMATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F0270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayChimeraAnimation_TypeDefinitionIndex = 16020;
+	inline static constexpr unsigned int PlayChimeraAnimation_TypeDefinitionIndex = 16390;
 
 	class PlayChimeraAnimation : public ::RPG::GameCore::ChimeraAbilityProgressBase
 	{

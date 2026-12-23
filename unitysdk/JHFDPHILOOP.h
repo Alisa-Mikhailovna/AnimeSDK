@@ -4,15 +4,15 @@
 class PMDPEENJIHC;
 namespace System { class String; }
 
-#define JHFDPHILOOP_CTOR_OFFSET UNITYSDK_OFFSET(0xB9CFF50)
+#define JHFDPHILOOP_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B5AC0)
 
-inline static constexpr unsigned int JHFDPHILOOP_TypeDefinitionIndex = 66336;
+inline static constexpr unsigned int JHFDPHILOOP_TypeDefinitionIndex = 67524;
 
 	class JHFDPHILOOP : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* IDs; // 0x10
-		::PMDPEENJIHC* Base; // 0x18
+		::PMDPEENJIHC* Base; // 0x10
+		::Il2CppArray<::System::String*>* IDs; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JHFDPHILOOP_CTOR_OFFSET))(this);

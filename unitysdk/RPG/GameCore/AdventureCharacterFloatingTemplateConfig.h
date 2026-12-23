@@ -6,12 +6,12 @@ namespace RPG::GameCore { class AdventureCharacterFloatingConfig; }
 namespace RPG::GameCore { class AdventureCharacterFloatingTemplateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENTURECHARACTERFLOATINGTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D6590)
-#define RPG_GAMECORE_ADVENTURECHARACTERFLOATINGTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5D64B0)
+#define RPG_GAMECORE_ADVENTURECHARACTERFLOATINGTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4820F0)
+#define RPG_GAMECORE_ADVENTURECHARACTERFLOATINGTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F482010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureCharacterFloatingTemplateConfig_TypeDefinitionIndex = 17656;
+	inline static constexpr unsigned int AdventureCharacterFloatingTemplateConfig_TypeDefinitionIndex = 18276;
 
 	class AdventureCharacterFloatingTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

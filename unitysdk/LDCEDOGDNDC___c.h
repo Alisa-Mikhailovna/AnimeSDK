@@ -4,18 +4,18 @@
 class LDCEDOGDNDC;
 namespace System { class Object; }
 
-#define LDCEDOGDNDC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC31870)
-#define LDCEDOGDNDC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC318B0)
-#define LDCEDOGDNDC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FC318C0)
+#define LDCEDOGDNDC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B10030)
+#define LDCEDOGDNDC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B10070)
+#define LDCEDOGDNDC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B10080)
 
-inline static constexpr unsigned int LDCEDOGDNDC___c_TypeDefinitionIndex = 31186;
+inline static constexpr unsigned int LDCEDOGDNDC___c_TypeDefinitionIndex = 31944;
 
 	class LDCEDOGDNDC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29350);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x108A0);
 		}
 
 		static ::System::Void _cctor()

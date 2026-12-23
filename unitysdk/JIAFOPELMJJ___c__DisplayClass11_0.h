@@ -8,10 +8,10 @@ class JIAFOPELMJJ;
 class KGPCBBIOGLB;
 namespace System { class Object; }
 
-#define JIAFOPELMJJ___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9F11C0)
-#define JIAFOPELMJJ___C__DISPLAYCLASS11_0___MAKEAUDIOPACKPROGRESS_B__0_OFFSET UNITYSDK_OFFSET(0xBA06F50)
+#define JIAFOPELMJJ___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0D80B0)
+#define JIAFOPELMJJ___C__DISPLAYCLASS11_0___MAKEAUDIOPACKPROGRESS_B__0_OFFSET UNITYSDK_OFFSET(0xC0EDF30)
 
-inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass11_0_TypeDefinitionIndex = 60778;
+inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass11_0_TypeDefinitionIndex = 61915;
 
 	class JIAFOPELMJJ___c__DisplayClass11_0 : public ::System::Object
 	{

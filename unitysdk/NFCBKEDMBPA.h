@@ -4,11 +4,11 @@
 namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightTemplateEquipTraitEffect; }
 
-#define NFCBKEDMBPA_CJDBCNNLKHH_OFFSET UNITYSDK_OFFSET(0xC453610)
-#define NFCBKEDMBPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC453830)
-#define NFCBKEDMBPA_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xC453510)
+#define NFCBKEDMBPA_CJDBCNNLKHH_OFFSET UNITYSDK_OFFSET(0xCBF6610)
+#define NFCBKEDMBPA_CTOR_OFFSET UNITYSDK_OFFSET(0xCBF6830)
+#define NFCBKEDMBPA_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xCBF6510)
 
-inline static constexpr unsigned int NFCBKEDMBPA_TypeDefinitionIndex = 66515;
+inline static constexpr unsigned int NFCBKEDMBPA_TypeDefinitionIndex = 67707;
 
 	class NFCBKEDMBPA : public ::GMAAIJFIFED
 	{

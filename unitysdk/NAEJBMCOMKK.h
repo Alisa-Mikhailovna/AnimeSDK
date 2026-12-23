@@ -3,7 +3,7 @@
 #include "unitysdk/DLGOFLDEIOF.h"
 class AAAGCHBIIFI;
 
-inline static constexpr unsigned int NAEJBMCOMKK_TypeDefinitionIndex = 50496;
+inline static constexpr unsigned int NAEJBMCOMKK_TypeDefinitionIndex = 51353;
 
 	class NAEJBMCOMKK : public ::DLGOFLDEIOF
 	{

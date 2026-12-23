@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int LogMessageType_TypeDefinitionIndex = 41807;
+	inline static constexpr unsigned int LogMessageType_TypeDefinitionIndex = 42465;
 
 	enum class LogMessageType : ::System::Int32
 	{

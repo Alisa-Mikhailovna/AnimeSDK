@@ -4,10 +4,10 @@
 class JAODHHPIKGJ;
 class JKMKFDBIPPD;
 
-#define JKMKFDBIPPD___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA4B250)
-#define JKMKFDBIPPD___C__DISPLAYCLASS1_0___ONENTER_B__0_OFFSET UNITYSDK_OFFSET(0xBA4C1C0)
+#define JKMKFDBIPPD___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1384B0)
+#define JKMKFDBIPPD___C__DISPLAYCLASS1_0___ONENTER_B__0_OFFSET UNITYSDK_OFFSET(0xC139420)
 
-inline static constexpr unsigned int JKMKFDBIPPD___c__DisplayClass1_0_TypeDefinitionIndex = 79132;
+inline static constexpr unsigned int JKMKFDBIPPD___c__DisplayClass1_0_TypeDefinitionIndex = 80377;
 
 	class JKMKFDBIPPD___c__DisplayClass1_0 : public ::System::Object
 	{

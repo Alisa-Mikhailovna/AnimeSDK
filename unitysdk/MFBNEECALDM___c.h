@@ -4,18 +4,18 @@
 class MFBNEECALDM;
 namespace System { class Object; }
 
-#define MFBNEECALDM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD609B0)
-#define MFBNEECALDM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD609F0)
-#define MFBNEECALDM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FD60A00)
+#define MFBNEECALDM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C41A60)
+#define MFBNEECALDM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C41AA0)
+#define MFBNEECALDM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20C41AB0)
 
-inline static constexpr unsigned int MFBNEECALDM___c_TypeDefinitionIndex = 35873;
+inline static constexpr unsigned int MFBNEECALDM___c_TypeDefinitionIndex = 36631;
 
 	class MFBNEECALDM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52C00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31540);
 		}
 
 		static ::System::Void _cctor()

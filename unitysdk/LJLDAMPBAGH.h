@@ -4,10 +4,10 @@ class NOEBJBDLNGN;
 namespace RPG::GameCore { class ST_ByContainAbnormalState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LJLDAMPBAGH_CTOR_OFFSET UNITYSDK_OFFSET(0xBFBB760)
-#define LJLDAMPBAGH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFBB820)
+#define LJLDAMPBAGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC71E5E0)
+#define LJLDAMPBAGH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC71E6A0)
 
-inline static constexpr unsigned int LJLDAMPBAGH_TypeDefinitionIndex = 53290;
+inline static constexpr unsigned int LJLDAMPBAGH_TypeDefinitionIndex = 54403;
 
 	class LJLDAMPBAGH
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsInCharacterIDGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BBLIMGFAJKH_CTOR_OFFSET UNITYSDK_OFFSET(0x17089520)
-#define BBLIMGFAJKH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17089550)
+#define BBLIMGFAJKH_CTOR_OFFSET UNITYSDK_OFFSET(0x17976A10)
+#define BBLIMGFAJKH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17976A40)
 
-inline static constexpr unsigned int BBLIMGFAJKH_TypeDefinitionIndex = 55830;
+inline static constexpr unsigned int BBLIMGFAJKH_TypeDefinitionIndex = 56959;
 
 	class BBLIMGFAJKH
 	{

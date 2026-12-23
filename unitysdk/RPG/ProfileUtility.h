@@ -12,148 +12,148 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_PROFILEUTILITY_ADDCOUNTER_OFFSET UNITYSDK_OFFSET(0x1FE6AF40)
-#define RPG_PROFILEUTILITY_APPENDGOPLISTITEM_OFFSET UNITYSDK_OFFSET(0x1FE6C2B0)
-#define RPG_PROFILEUTILITY_APPENDLOADERLISTITEM_OFFSET UNITYSDK_OFFSET(0x1FE6C360)
-#define RPG_PROFILEUTILITY_BEGINADVLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6B6A0)
-#define RPG_PROFILEUTILITY_BEGINBGPLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6C430)
-#define RPG_PROFILEUTILITY_BEGINDETAILSAMPLE_1_OFFSET UNITYSDK_OFFSET(0x1FE6DC30)
-#define RPG_PROFILEUTILITY_BEGINDETAILSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6DC20)
-#define RPG_PROFILEUTILITY_BEGINLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6CDE0)
-#define RPG_PROFILEUTILITY_BEGINSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6DC00)
-#define RPG_PROFILEUTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE6E400)
-#define RPG_PROFILEUTILITY_CLEARALLLOADINGDATA_OFFSET UNITYSDK_OFFSET(0x1FE6D650)
-#define RPG_PROFILEUTILITY_CLEARCOMPLETEDLOADINGDATA_OFFSET UNITYSDK_OFFSET(0x1FE6D890)
-#define RPG_PROFILEUTILITY_CLEARPROGRESSLOADINGDATA_OFFSET UNITYSDK_OFFSET(0x1FE6D9F0)
-#define RPG_PROFILEUTILITY_EMITFRAMEMETASTRING_OFFSET UNITYSDK_OFFSET(0x1FE6DC50)
-#define RPG_PROFILEUTILITY_ENDADVLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6B6B0)
-#define RPG_PROFILEUTILITY_ENDBGPLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6C440)
-#define RPG_PROFILEUTILITY_ENDDETAILSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6DC40)
-#define RPG_PROFILEUTILITY_ENDLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6D2C0)
-#define RPG_PROFILEUTILITY_ENDSAMPLE_OFFSET UNITYSDK_OFFSET(0x1FE6DC10)
-#define RPG_PROFILEUTILITY_EXPORTALLLOADINGDATA_OFFSET UNITYSDK_OFFSET(0x1FE6DBC0)
-#define RPG_PROFILEUTILITY_GETCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0x1FE6CDD0)
-#define RPG_PROFILEUTILITY_GETOUTPUTDIR_OFFSET UNITYSDK_OFFSET(0x1FE6B7E0)
-#define RPG_PROFILEUTILITY_GETPROFILENAME_OFFSET UNITYSDK_OFFSET(0x1FE6DE30)
-#define RPG_PROFILEUTILITY_GETTYPEFULLNAME_OFFSET UNITYSDK_OFFSET(0x1FE6E220)
-#define RPG_PROFILEUTILITY_INCCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0x1FE6CDC0)
-#define RPG_PROFILEUTILITY_LOGADVLOADINGPROFILE_OFFSET UNITYSDK_OFFSET(0x1FE6BC30)
-#define RPG_PROFILEUTILITY_LOGBGPLOADINGPROFILE_OFFSET UNITYSDK_OFFSET(0x1FE6C930)
-#define RPG_PROFILEUTILITY_LOGCOMMONLOADINGPROFILE_OFFSET UNITYSDK_OFFSET(0x1FE6BF70)
-#define RPG_PROFILEUTILITY_MARKENDADVENTURELOADING_OFFSET UNITYSDK_OFFSET(0x1FE6B820)
-#define RPG_PROFILEUTILITY_MARKENDBATTLELOADING_OFFSET UNITYSDK_OFFSET(0x1FE6C4D0)
-#define RPG_PROFILEUTILITY_MARKSTARTADVENTURELOADING_OFFSET UNITYSDK_OFFSET(0x1FE6B6C0)
-#define RPG_PROFILEUTILITY_MARKSTARTBATTLELOADING_OFFSET UNITYSDK_OFFSET(0x1FE6C450)
-#define RPG_PROFILEUTILITY_RESETALLCOUNTERS_OFFSET UNITYSDK_OFFSET(0x1FE6CC80)
-#define RPG_PROFILEUTILITY_SETCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0x1FE6CC70)
-#define RPG_PROFILEUTILITY__BGPSTATISTICSDATA_OFFSET UNITYSDK_OFFSET(0x1FE6C4C0)
-#define RPG_PROFILEUTILITY__STATISTICSDATA_OFFSET UNITYSDK_OFFSET(0x1FE6B810)
+#define RPG_PROFILEUTILITY_ADDCOUNTER_OFFSET UNITYSDK_OFFSET(0x20D37E30)
+#define RPG_PROFILEUTILITY_APPENDGOPLISTITEM_OFFSET UNITYSDK_OFFSET(0x20D391A0)
+#define RPG_PROFILEUTILITY_APPENDLOADERLISTITEM_OFFSET UNITYSDK_OFFSET(0x20D39250)
+#define RPG_PROFILEUTILITY_BEGINADVLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D38590)
+#define RPG_PROFILEUTILITY_BEGINBGPLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D39320)
+#define RPG_PROFILEUTILITY_BEGINDETAILSAMPLE_1_OFFSET UNITYSDK_OFFSET(0x20D3AB20)
+#define RPG_PROFILEUTILITY_BEGINDETAILSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D3AB10)
+#define RPG_PROFILEUTILITY_BEGINLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D39CD0)
+#define RPG_PROFILEUTILITY_BEGINSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D3AAF0)
+#define RPG_PROFILEUTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D3B2F0)
+#define RPG_PROFILEUTILITY_CLEARALLLOADINGDATA_OFFSET UNITYSDK_OFFSET(0x20D3A540)
+#define RPG_PROFILEUTILITY_CLEARCOMPLETEDLOADINGDATA_OFFSET UNITYSDK_OFFSET(0x20D3A780)
+#define RPG_PROFILEUTILITY_CLEARPROGRESSLOADINGDATA_OFFSET UNITYSDK_OFFSET(0x20D3A8E0)
+#define RPG_PROFILEUTILITY_EMITFRAMEMETASTRING_OFFSET UNITYSDK_OFFSET(0x20D3AB40)
+#define RPG_PROFILEUTILITY_ENDADVLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D385A0)
+#define RPG_PROFILEUTILITY_ENDBGPLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D39330)
+#define RPG_PROFILEUTILITY_ENDDETAILSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D3AB30)
+#define RPG_PROFILEUTILITY_ENDLOADINGSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D3A1B0)
+#define RPG_PROFILEUTILITY_ENDSAMPLE_OFFSET UNITYSDK_OFFSET(0x20D3AB00)
+#define RPG_PROFILEUTILITY_EXPORTALLLOADINGDATA_OFFSET UNITYSDK_OFFSET(0x20D3AAB0)
+#define RPG_PROFILEUTILITY_GETCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0x20D39CC0)
+#define RPG_PROFILEUTILITY_GETOUTPUTDIR_OFFSET UNITYSDK_OFFSET(0x20D386D0)
+#define RPG_PROFILEUTILITY_GETPROFILENAME_OFFSET UNITYSDK_OFFSET(0x20D3AD20)
+#define RPG_PROFILEUTILITY_GETTYPEFULLNAME_OFFSET UNITYSDK_OFFSET(0x20D3B110)
+#define RPG_PROFILEUTILITY_INCCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0x20D39CB0)
+#define RPG_PROFILEUTILITY_LOGADVLOADINGPROFILE_OFFSET UNITYSDK_OFFSET(0x20D38B20)
+#define RPG_PROFILEUTILITY_LOGBGPLOADINGPROFILE_OFFSET UNITYSDK_OFFSET(0x20D39820)
+#define RPG_PROFILEUTILITY_LOGCOMMONLOADINGPROFILE_OFFSET UNITYSDK_OFFSET(0x20D38E60)
+#define RPG_PROFILEUTILITY_MARKENDADVENTURELOADING_OFFSET UNITYSDK_OFFSET(0x20D38710)
+#define RPG_PROFILEUTILITY_MARKENDBATTLELOADING_OFFSET UNITYSDK_OFFSET(0x20D393C0)
+#define RPG_PROFILEUTILITY_MARKSTARTADVENTURELOADING_OFFSET UNITYSDK_OFFSET(0x20D385B0)
+#define RPG_PROFILEUTILITY_MARKSTARTBATTLELOADING_OFFSET UNITYSDK_OFFSET(0x20D39340)
+#define RPG_PROFILEUTILITY_RESETALLCOUNTERS_OFFSET UNITYSDK_OFFSET(0x20D39B70)
+#define RPG_PROFILEUTILITY_SETCOUNTERVALUE_OFFSET UNITYSDK_OFFSET(0x20D39B60)
+#define RPG_PROFILEUTILITY__BGPSTATISTICSDATA_OFFSET UNITYSDK_OFFSET(0x20D393B0)
+#define RPG_PROFILEUTILITY__STATISTICSDATA_OFFSET UNITYSDK_OFFSET(0x20D38700)
 
 namespace RPG
 {
-	inline static constexpr unsigned int ProfileUtility_TypeDefinitionIndex = 36077;
+	inline static constexpr unsigned int ProfileUtility_TypeDefinitionIndex = 36835;
 
 	class ProfileUtility : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_LoadingData()
+		static ::System::Collections::Generic::List_1<::RPG::ProfileCounter*>** StaticGet_s_AllCounters()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x7C0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>** StaticGet_s_ProgressData()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x7C8);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet__GOPList()
-		{
-			return (::System::Collections::Generic::List_1<::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x7D0);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet__Logs()
-		{
-			return (::System::Collections::Generic::List_1<::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x7D8);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet__LoaderList()
-		{
-			return (::System::Collections::Generic::List_1<::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x7E0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::String*>** StaticGet_s_CachedProfileStrings()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x7E8);
+			return (::System::Collections::Generic::List_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x8F0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::Il2CppArray<::System::Byte>*>** StaticGet_s_StringToBytesCache()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::Il2CppArray<::System::Byte>*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x7F0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::Il2CppArray<::System::Byte>*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x8F8);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet__LoaderList()
+		{
+			return (::System::Collections::Generic::List_1<::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x900);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet__Logs()
+		{
+			return (::System::Collections::Generic::List_1<::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x908);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>** StaticGet_s_LoadingData()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x910);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet__GOPList()
+		{
+			return (::System::Collections::Generic::List_1<::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x918);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>** StaticGet_s_ProgressData()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x920);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>** StaticGet_s_TypeFullNames()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x7F8);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x928);
 		}
 
-		static ::System::Collections::Generic::List_1<::RPG::ProfileCounter*>** StaticGet_s_AllCounters()
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::String*>** StaticGet_s_CachedProfileStrings()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x800);
-		}
-
-		static ::System::Int32* StaticGet__BgpLoadingStartFrame()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x4E0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x930);
 		}
 
 		static ::System::Int32* StaticGet__AdvLoadingStartFrame()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x4E4);
-		}
-
-		static ::System::Int32* StaticGet_DefaultTag()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x4E8);
-		}
-
-		static ::System::Single* StaticGet__CommonLoadingStartTime()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x4EC);
-		}
-
-		static ::Unity::Profiling::ProfilerMarker* StaticGet_EditorOnlyMarker()
-		{
-			return (::Unity::Profiling::ProfilerMarker*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x4F0);
-		}
-
-		static ::System::Int32* StaticGet__CommonLoadingStartFrame()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x4F8);
+			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x520);
 		}
 
 		static ::System::Single* StaticGet__BgpLoadingStartTime()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x4FC);
+			return (::System::Single*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x524);
 		}
 
-		static ::System::Int32* StaticGet_s_SerialId()
+		static ::System::Int32* StaticGet_DefaultTag()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x500);
+			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x528);
 		}
 
-		static ::System::Single* StaticGet__AdvLoadingStartTime()
+		static ::System::Single* StaticGet__CommonLoadingStartTime()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x504);
+			return (::System::Single*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x52C);
 		}
 
-		static ::System::Guid* StaticGet_ProfilerGuid()
+		static ::Unity::Profiling::ProfilerMarker* StaticGet_EditorOnlyMarker()
 		{
-			return (::System::Guid*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x508);
+			return (::Unity::Profiling::ProfilerMarker*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x530);
+		}
+
+		static ::System::Int32* StaticGet__CommonLoadingStartFrame()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x538);
 		}
 
 		static ::Unity::Profiling::ProfilerMarker* StaticGet_ProfilerOnlyMarker()
 		{
-			return (::Unity::Profiling::ProfilerMarker*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x518);
+			return (::Unity::Profiling::ProfilerMarker*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x540);
+		}
+
+		static ::System::Int32* StaticGet__BgpLoadingStartFrame()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x548);
+		}
+
+		static ::System::Single* StaticGet__AdvLoadingStartTime()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x54C);
+		}
+
+		static ::System::Guid* StaticGet_ProfilerGuid()
+		{
+			return (::System::Guid*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x550);
+		}
+
+		static ::System::Int32* StaticGet_s_SerialId()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "ProfileUtility")->GetStaticField(0x560);
 		}
 
 		// static const ::System::String* ProfilePrefixName; // 0x0

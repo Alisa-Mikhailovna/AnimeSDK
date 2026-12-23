@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DamageTextMobilePoolConfig; }
 namespace RPG::GameCore { class DamageTextPoolMaxSizeOfGraphicsQuality; }
 
-#define RPG_GAMECORE_DAMAGETEXTPOOLMAXSIZEOFGRAPHICSQUALITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8047E0)
-#define RPG_GAMECORE_DAMAGETEXTPOOLMAXSIZEOFGRAPHICSQUALITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E804720)
+#define RPG_GAMECORE_DAMAGETEXTPOOLMAXSIZEOFGRAPHICSQUALITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C4460)
+#define RPG_GAMECORE_DAMAGETEXTPOOLMAXSIZEOFGRAPHICSQUALITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6C43A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DamageTextPoolMaxSizeOfGraphicsQuality_TypeDefinitionIndex = 17309;
+	inline static constexpr unsigned int DamageTextPoolMaxSizeOfGraphicsQuality_TypeDefinitionIndex = 17926;
 
 	class DamageTextPoolMaxSizeOfGraphicsQuality : public ::RPG::GameCore::JsonConfig
 	{

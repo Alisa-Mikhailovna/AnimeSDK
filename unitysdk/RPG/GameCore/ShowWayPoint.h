@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ShowWayPoint; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWWAYPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF9ED0)
-#define RPG_GAMECORE_SHOWWAYPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF9F00)
-#define RPG_GAMECORE_SHOWWAYPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF9E80)
+#define RPG_GAMECORE_SHOWWAYPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC41850)
+#define RPG_GAMECORE_SHOWWAYPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC41880)
+#define RPG_GAMECORE_SHOWWAYPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC41800)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowWayPoint_TypeDefinitionIndex = 21207;
+	inline static constexpr unsigned int ShowWayPoint_TypeDefinitionIndex = 21854;
 
 	class ShowWayPoint : public ::RPG::GameCore::TaskConfig
 	{

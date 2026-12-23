@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SwitchCaseTaskList; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SWITCHCASETASKLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEFE00)
-#define RPG_GAMECORE_SWITCHCASETASKLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEFCB0)
+#define RPG_GAMECORE_SWITCHCASETASKLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC99A60)
+#define RPG_GAMECORE_SWITCHCASETASKLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC99910)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchCaseTaskList_TypeDefinitionIndex = 24227;
+	inline static constexpr unsigned int SwitchCaseTaskList_TypeDefinitionIndex = 24877;
 
 	class SwitchCaseTaskList : public ::RPG::GameCore::JsonConfig
 	{

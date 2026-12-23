@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearEntityDamageText; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IIGNODLLBLI_CTOR_OFFSET UNITYSDK_OFFSET(0x173F4800)
-#define IIGNODLLBLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173F4830)
+#define IIGNODLLBLI_CTOR_OFFSET UNITYSDK_OFFSET(0xBDBC0C0)
+#define IIGNODLLBLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDBC0F0)
 
-inline static constexpr unsigned int IIGNODLLBLI_TypeDefinitionIndex = 56134;
+inline static constexpr unsigned int IIGNODLLBLI_TypeDefinitionIndex = 57263;
 
 	class IIGNODLLBLI
 	{

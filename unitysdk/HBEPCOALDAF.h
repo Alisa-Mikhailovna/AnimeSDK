@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/R3/Unit.h"
+class AAKKAIPJMMM;
+class AMKNOKFMPKG;
+class BICOIIAPJKC;
+class CANALFHOGBC;
+class FNDGJNFCMKO;
+class GEJIHMNHCBA;
+class IJCPBHJMPCH;
+class KMDKLOLNBML;
+class KOEGEMBOPCN;
+class LCGCPCJANGK;
+class MAGNEDEDCDO;
+class MCIIACPKFGB;
+class MMGLGIEPBCJ;
+namespace R3 { template <typename T> class Observer_1; }
+
+#define HBEPCOALDAF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17650450)
+#define HBEPCOALDAF_CTOR_OFFSET UNITYSDK_OFFSET(0x17650330)
+
+inline static constexpr unsigned int HBEPCOALDAF_TypeDefinitionIndex = 88162;
+
+	class HBEPCOALDAF : public ::System::Object
+	{
+	public:
+		::BICOIIAPJKC* MPFFGNPIDOA; // 0x10
+		::IJCPBHJMPCH* DACAPMBKOGJ; // 0x18
+		::FNDGJNFCMKO* KFCKMCPGPPJ; // 0x20
+		::CANALFHOGBC* KHJCOOHAEKD; // 0x28
+		::GEJIHMNHCBA* KPIGILNLDGJ; // 0x30
+		::KOEGEMBOPCN* BKKLDDENBLI; // 0x38
+		::AMKNOKFMPKG* NFBAGCBPONC; // 0x40
+		::AAKKAIPJMMM* IOACMMIAFAP; // 0x48
+		::LCGCPCJANGK* AMKOLNMPJFA; // 0x50
+		::MMGLGIEPBCJ* MLGFMAEPDFN; // 0x58
+		::KMDKLOLNBML* JEMDKAKJIEP; // 0x60
+		::System::Void _ctor(::LCGCPCJANGK* a1, ::AMKNOKFMPKG* a2, ::FNDGJNFCMKO* a3, ::GEJIHMNHCBA* a4, ::MMGLGIEPBCJ* a5, ::KMDKLOLNBML* a6, ::BICOIIAPJKC* a7, ::AAKKAIPJMMM* a8, ::CANALFHOGBC* a9, ::IJCPBHJMPCH* a10, ::KOEGEMBOPCN* a11)
+		{
+			return ((::System::Void(*)(::PVOID, ::LCGCPCJANGK*, ::AMKNOKFMPKG*, ::FNDGJNFCMKO*, ::GEJIHMNHCBA*, ::MMGLGIEPBCJ*, ::KMDKLOLNBML*, ::BICOIIAPJKC*, ::AAKKAIPJMMM*, ::CANALFHOGBC*, ::IJCPBHJMPCH*, ::KOEGEMBOPCN*))((::PBYTE)hIl2Cpp + HBEPCOALDAF_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11);
+		}
+
+		::MAGNEDEDCDO* BPLPBPMEODA(::MCIIACPKFGB* a1, ::R3::Observer_1<::R3::Unit>* a2)
+		{
+			return ((::MAGNEDEDCDO*(*)(::PVOID, ::MCIIACPKFGB*, ::R3::Observer_1<::R3::Unit>*))((::PBYTE)hIl2Cpp + HBEPCOALDAF_BPLPBPMEODA_OFFSET))(this, a1, a2);
+		}
+
+	};

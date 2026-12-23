@@ -4,18 +4,18 @@
 class FDLGMIIOACH;
 namespace System { class Object; }
 
-#define FDLGMIIOACH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6447E0)
-#define FDLGMIIOACH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F644820)
-#define FDLGMIIOACH___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x1F644830)
+#define FDLGMIIOACH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20514810)
+#define FDLGMIIOACH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20514850)
+#define FDLGMIIOACH___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x20514860)
 
-inline static constexpr unsigned int FDLGMIIOACH___c_TypeDefinitionIndex = 29197;
+inline static constexpr unsigned int FDLGMIIOACH___c_TypeDefinitionIndex = 29957;
 
 	class FDLGMIIOACH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A330);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A110);
 		}
 
 		static ::System::Void _cctor()

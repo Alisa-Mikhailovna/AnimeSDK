@@ -6,10 +6,10 @@ class CBFJBNFLHJE;
 namespace RPG::GameCore { class BaseExpeditionBattleAction; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define NLCKLJDLEPD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC5485D0)
-#define NLCKLJDLEPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC548660)
+#define NLCKLJDLEPD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCCFA3B0)
+#define NLCKLJDLEPD_CTOR_OFFSET UNITYSDK_OFFSET(0xCCFA440)
 
-inline static constexpr unsigned int NLCKLJDLEPD_TypeDefinitionIndex = 65347;
+inline static constexpr unsigned int NLCKLJDLEPD_TypeDefinitionIndex = 66531;
 
 	class NLCKLJDLEPD : public ::System::Object
 	{

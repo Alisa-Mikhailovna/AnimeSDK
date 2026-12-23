@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int DragBehaviour_TypeDefinitionIndex = 44700;
+	inline static constexpr unsigned int DragBehaviour_TypeDefinitionIndex = 45397;
 
 	enum class DragBehaviour : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChimePuzzleLockChime; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MIFEMNGNMAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC2075D0)
-#define MIFEMNGNMAE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC207600)
+#define MIFEMNGNMAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC995600)
+#define MIFEMNGNMAE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC995630)
 
-inline static constexpr unsigned int MIFEMNGNMAE_TypeDefinitionIndex = 59259;
+inline static constexpr unsigned int MIFEMNGNMAE_TypeDefinitionIndex = 60391;
 
 	class MIFEMNGNMAE
 	{

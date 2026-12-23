@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PolymerDatabasePropertyType_TypeDefinitionIndex = 72266;
+	inline static constexpr unsigned int PolymerDatabasePropertyType_TypeDefinitionIndex = 73479;
 
 	enum class PolymerDatabasePropertyType : ::System::Int32
 	{

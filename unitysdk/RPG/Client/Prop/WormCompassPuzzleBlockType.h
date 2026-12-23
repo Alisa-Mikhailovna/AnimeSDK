@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int WormCompassPuzzleBlockType_TypeDefinitionIndex = 81697;
+	inline static constexpr unsigned int WormCompassPuzzleBlockType_TypeDefinitionIndex = 83602;
 
 	enum class WormCompassPuzzleBlockType : ::System::Int32
 	{

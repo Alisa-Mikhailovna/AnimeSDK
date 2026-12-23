@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PingPongMPSkillInfo; }
 
-#define RPG_GAMECORE_PINGPONGMPSKILLINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB31580)
-#define RPG_GAMECORE_PINGPONGMPSKILLINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB31450)
+#define RPG_GAMECORE_PINGPONGMPSKILLINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DBB60)
+#define RPG_GAMECORE_PINGPONGMPSKILLINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9DBA30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongMPSkillInfo_TypeDefinitionIndex = 17150;
+	inline static constexpr unsigned int PingPongMPSkillInfo_TypeDefinitionIndex = 17765;
 
 	class PingPongMPSkillInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define PKDDEIOKOKC___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCBDD7F0)
-#define PKDDEIOKOKC___C__DISPLAYCLASS14_0___OFFSETMODELWHENREADY_B__0_OFFSET UNITYSDK_OFFSET(0xCBDE150)
+#define PKDDEIOKOKC___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3FB7A0)
+#define PKDDEIOKOKC___C__DISPLAYCLASS14_0___OFFSETMODELWHENREADY_B__0_OFFSET UNITYSDK_OFFSET(0xD3FC0B0)
 
-inline static constexpr unsigned int PKDDEIOKOKC___c__DisplayClass14_0_TypeDefinitionIndex = 61492;
+inline static constexpr unsigned int PKDDEIOKOKC___c__DisplayClass14_0_TypeDefinitionIndex = 62646;
 
 	class PKDDEIOKOKC___c__DisplayClass14_0 : public ::System::Object
 	{

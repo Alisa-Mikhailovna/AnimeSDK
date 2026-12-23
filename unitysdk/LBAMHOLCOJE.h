@@ -10,39 +10,39 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LBAMHOLCOJE_AABALFLGKPE_OFFSET UNITYSDK_OFFSET(0xBE7DA50)
-#define LBAMHOLCOJE_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE7E400)
-#define LBAMHOLCOJE_DBAGALBCODO_OFFSET UNITYSDK_OFFSET(0xBE7CF60)
-#define LBAMHOLCOJE_FNPMJDIAOCM_OFFSET UNITYSDK_OFFSET(0xBE7C750)
-#define LBAMHOLCOJE_HJKJONMPKOK_OFFSET UNITYSDK_OFFSET(0xBE7DBA0)
-#define LBAMHOLCOJE_ILPFNEBPHBF_OFFSET UNITYSDK_OFFSET(0xBE7C900)
-#define LBAMHOLCOJE_JDKCDJNJAOL_OFFSET UNITYSDK_OFFSET(0xBE7E380)
-#define LBAMHOLCOJE_OICINKKCCCD_OFFSET UNITYSDK_OFFSET(0xBE7D600)
-#define LBAMHOLCOJE_OPMLENHJBIH_OFFSET UNITYSDK_OFFSET(0xBE7CCF0)
+#define LBAMHOLCOJE_AABALFLGKPE_OFFSET UNITYSDK_OFFSET(0xC5B60B0)
+#define LBAMHOLCOJE_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5B6A60)
+#define LBAMHOLCOJE_DBAGALBCODO_OFFSET UNITYSDK_OFFSET(0xC5B55D0)
+#define LBAMHOLCOJE_FNPMJDIAOCM_OFFSET UNITYSDK_OFFSET(0xC5B4DE0)
+#define LBAMHOLCOJE_HJKJONMPKOK_OFFSET UNITYSDK_OFFSET(0xC5B6200)
+#define LBAMHOLCOJE_ILPFNEBPHBF_OFFSET UNITYSDK_OFFSET(0xC5B4F70)
+#define LBAMHOLCOJE_JDKCDJNJAOL_OFFSET UNITYSDK_OFFSET(0xC5B69E0)
+#define LBAMHOLCOJE_OICINKKCCCD_OFFSET UNITYSDK_OFFSET(0xC5B5C60)
+#define LBAMHOLCOJE_OPMLENHJBIH_OFFSET UNITYSDK_OFFSET(0xC5B5360)
 
-inline static constexpr unsigned int LBAMHOLCOJE_TypeDefinitionIndex = 57749;
+inline static constexpr unsigned int LBAMHOLCOJE_TypeDefinitionIndex = 58880;
 
 	class LBAMHOLCOJE : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::DIFEEJPHMJC, ::EILOGENDCCG*>** StaticGet_HCLPCNHFLCG()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::TargetEvaluator*>** StaticGet_LJPBMKPNDLP()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::DIFEEJPHMJC, ::EILOGENDCCG*>**)UnitySDK::FromName("", "LBAMHOLCOJE")->GetStaticField(0x65CF0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::TargetEvaluator*>**)UnitySDK::FromName("", "LBAMHOLCOJE")->GetStaticField(0x53040);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_ENKNDGOHBIN()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("", "LBAMHOLCOJE")->GetStaticField(0x65CF8);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("", "LBAMHOLCOJE")->GetStaticField(0x53048);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::TargetEvaluator*>** StaticGet_LJPBMKPNDLP()
+		static ::System::Collections::Generic::Dictionary_2<::DIFEEJPHMJC, ::EILOGENDCCG*>** StaticGet_HCLPCNHFLCG()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::TargetEvaluator*>**)UnitySDK::FromName("", "LBAMHOLCOJE")->GetStaticField(0x65D00);
+			return (::System::Collections::Generic::Dictionary_2<::DIFEEJPHMJC, ::EILOGENDCCG*>**)UnitySDK::FromName("", "LBAMHOLCOJE")->GetStaticField(0x53050);
 		}
 
 		static ::System::Collections::Generic::HashSet_1<::DIFEEJPHMJC>** StaticGet_DGEJECBNNLO()
 		{
-			return (::System::Collections::Generic::HashSet_1<::DIFEEJPHMJC>**)UnitySDK::FromName("", "LBAMHOLCOJE")->GetStaticField(0x65D08);
+			return (::System::Collections::Generic::HashSet_1<::DIFEEJPHMJC>**)UnitySDK::FromName("", "LBAMHOLCOJE")->GetStaticField(0x53058);
 		}
 
 		// static const ::System::String* GNEINLIJOBC; // 0x0

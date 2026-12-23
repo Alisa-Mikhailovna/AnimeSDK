@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NOHKEMCAOCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB37FB0)
+#define NOHKEMCAOCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98A9D0)
 
-inline static constexpr unsigned int NOHKEMCAOCM_TypeDefinitionIndex = 44236;
+inline static constexpr unsigned int NOHKEMCAOCM_TypeDefinitionIndex = 44894;
 
 	class NOHKEMCAOCM : public ::System::Object
 	{

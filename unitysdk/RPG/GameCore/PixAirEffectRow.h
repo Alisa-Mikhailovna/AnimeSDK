@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirEffectRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_PIXAIREFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB32C90)
-#define RPG_GAMECORE_PIXAIREFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB32A60)
+#define RPG_GAMECORE_PIXAIREFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DD270)
+#define RPG_GAMECORE_PIXAIREFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9DD040)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirEffectRow_TypeDefinitionIndex = 12226;
+	inline static constexpr unsigned int PixAirEffectRow_TypeDefinitionIndex = 12589;
 
 	class PixAirEffectRow : public ::System::Object
 	{

@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class IRogueTournPersonaRoomCardInGame; }
 
-#define RPG_CLIENT_ROGUETOURNUTILS___C__DISPLAYCLASS28_1_CTOR_OFFSET UNITYSDK_OFFSET(0xEABF4D0)
-#define RPG_CLIENT_ROGUETOURNUTILS___C__DISPLAYCLASS28_1__MERGESAMEUIDCARD_B__1_OFFSET UNITYSDK_OFFSET(0xEAC52E0)
+#define RPG_CLIENT_ROGUETOURNUTILS___C__DISPLAYCLASS28_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF47C520)
+#define RPG_CLIENT_ROGUETOURNUTILS___C__DISPLAYCLASS28_1__MERGESAMEUIDCARD_B__1_OFFSET UNITYSDK_OFFSET(0xF482150)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournUtils___c__DisplayClass28_1_TypeDefinitionIndex = 69762;
+	inline static constexpr unsigned int RogueTournUtils___c__DisplayClass28_1_TypeDefinitionIndex = 70963;
 
-	template <typename T>
 	class RogueTournUtils___c__DisplayClass28_1 : public ::System::Object
 	{
 	public:

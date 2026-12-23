@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MuseumPageType_TypeDefinitionIndex = 25002;
+	inline static constexpr unsigned int MuseumPageType_TypeDefinitionIndex = 25657;
 
 	enum class MuseumPageType : ::System::Int32
 	{

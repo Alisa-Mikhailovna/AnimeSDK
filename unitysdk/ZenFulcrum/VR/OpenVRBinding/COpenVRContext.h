@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int COpenVRContext_TypeDefinitionIndex = 40255;
+	inline static constexpr unsigned int COpenVRContext_TypeDefinitionIndex = 40914;
 
 	struct alignas(4) COpenVRContext
 	{

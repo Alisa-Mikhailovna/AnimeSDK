@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DiceCombatPresetTurnActorRollConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_DICECOMBATPRESETTURNACTORROLLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E84E230)
-#define RPG_GAMECORE_DICECOMBATPRESETTURNACTORROLLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E84E140)
+#define RPG_GAMECORE_DICECOMBATPRESETTURNACTORROLLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E3160)
+#define RPG_GAMECORE_DICECOMBATPRESETTURNACTORROLLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6E3070)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatPresetTurnActorRollConfig_TypeDefinitionIndex = 16288;
+	inline static constexpr unsigned int DiceCombatPresetTurnActorRollConfig_TypeDefinitionIndex = 16658;
 
 	class DiceCombatPresetTurnActorRollConfig : public ::RPG::GameCore::JsonConfig
 	{

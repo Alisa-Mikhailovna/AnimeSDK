@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DGBLFOAPHPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEC580)
+#define DGBLFOAPHPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5C310)
 
-inline static constexpr unsigned int DGBLFOAPHPO_TypeDefinitionIndex = 44867;
+inline static constexpr unsigned int DGBLFOAPHPO_TypeDefinitionIndex = 45564;
 
 	class DGBLFOAPHPO : public ::System::Object
 	{

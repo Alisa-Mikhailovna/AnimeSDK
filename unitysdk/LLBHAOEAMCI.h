@@ -6,7 +6,7 @@ class NNIKOAIKFMO;
 namespace Entitas { class IComponent; }
 namespace Entitas { class IEntity; }
 
-inline static constexpr unsigned int LLBHAOEAMCI_TypeDefinitionIndex = 37784;
+inline static constexpr unsigned int LLBHAOEAMCI_TypeDefinitionIndex = 38444;
 
 	struct alignas(8) LLBHAOEAMCI
 	{

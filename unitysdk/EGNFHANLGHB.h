@@ -3,22 +3,23 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class DrinkMakerCheersPerformanceRow; }
 
-#define EGNFHANLGHB_CTOR_OFFSET UNITYSDK_OFFSET(0x152F98A0)
-#define EGNFHANLGHB_GET_GROUPID_OFFSET UNITYSDK_OFFSET(0x152F98D0)
-#define EGNFHANLGHB_GET_ISFIRSTDRINKONDAY_OFFSET UNITYSDK_OFFSET(0x152F98F0)
-#define EGNFHANLGHB_GET_PERFORMANCEID_OFFSET UNITYSDK_OFFSET(0x152F9910)
-#define EGNFHANLGHB_SET_GROUPID_OFFSET UNITYSDK_OFFSET(0x152F98E0)
-#define EGNFHANLGHB_SET_ISFIRSTDRINKONDAY_OFFSET UNITYSDK_OFFSET(0x152F9900)
-#define EGNFHANLGHB_SET_PERFORMANCEID_OFFSET UNITYSDK_OFFSET(0x152F9920)
+#define EGNFHANLGHB_CTOR_OFFSET UNITYSDK_OFFSET(0x16BF11B0)
+#define EGNFHANLGHB_GET_GROUPID_OFFSET UNITYSDK_OFFSET(0x16BF11E0)
+#define EGNFHANLGHB_GET_ISFIRSTDRINKONDAY_OFFSET UNITYSDK_OFFSET(0x16BF1200)
+#define EGNFHANLGHB_GET_PERFORMANCEID_OFFSET UNITYSDK_OFFSET(0x16BF1220)
+#define EGNFHANLGHB_SET_GROUPID_OFFSET UNITYSDK_OFFSET(0x16BF11F0)
+#define EGNFHANLGHB_SET_ISFIRSTDRINKONDAY_OFFSET UNITYSDK_OFFSET(0x16BF1210)
+#define EGNFHANLGHB_SET_PERFORMANCEID_OFFSET UNITYSDK_OFFSET(0x16BF1230)
 
-inline static constexpr unsigned int EGNFHANLGHB_TypeDefinitionIndex = 65066;
+inline static constexpr unsigned int EGNFHANLGHB_TypeDefinitionIndex = 66250;
 
 	class EGNFHANLGHB : public ::System::Object
 	{
 	public:
-		::System::UInt32 _PerformanceId_k__BackingField; // 0x10
-		::System::UInt32 _GroupId_k__BackingField; // 0x14
-		::System::Boolean _IsFirstDrinkOnDay_k__BackingField; // 0x18
+		::System::Boolean _IsFirstDrinkOnDay_k__BackingField; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::UInt32 _PerformanceId_k__BackingField; // 0x14
+		::System::UInt32 _GroupId_k__BackingField; // 0x18
 		::System::Void _ctor(::RPG::GameCore::DrinkMakerCheersPerformanceRow* a1, ::System::Boolean a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DrinkMakerCheersPerformanceRow*, ::System::Boolean))((::PBYTE)hIl2Cpp + EGNFHANLGHB_CTOR_OFFSET))(this, a1, a2);

@@ -6,10 +6,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/Nullable_1.h"
 
-#define NLJJDELDLMK_BINIHENIJKE_OFFSET UNITYSDK_OFFSET(0x1D6F5490)
-#define NLJJDELDLMK_GMKKLAKHJBD_OFFSET UNITYSDK_OFFSET(0x1D6F54F0)
+#define NLJJDELDLMK_BINIHENIJKE_OFFSET UNITYSDK_OFFSET(0x1E538400)
+#define NLJJDELDLMK_GMKKLAKHJBD_OFFSET UNITYSDK_OFFSET(0x1E538460)
 
-inline static constexpr unsigned int NLJJDELDLMK_TypeDefinitionIndex = 42626;
+inline static constexpr unsigned int NLJJDELDLMK_TypeDefinitionIndex = 43271;
 
 	class NLJJDELDLMK : public ::System::Object
 	{

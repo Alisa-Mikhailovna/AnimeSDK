@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IFateGameAffixItemPanelData_TypeDefinitionIndex = 65541;
+	inline static constexpr unsigned int IFateGameAffixItemPanelData_TypeDefinitionIndex = 66729;
 
 	class IFateGameAffixItemPanelData
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class NPCMonsterHintSoundConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NPCMONSTERHINTSOUNDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEBDB0)
-#define RPG_GAMECORE_NPCMONSTERHINTSOUNDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAEBCA0)
+#define RPG_GAMECORE_NPCMONSTERHINTSOUNDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F996390)
+#define RPG_GAMECORE_NPCMONSTERHINTSOUNDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F996280)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCMonsterHintSoundConfig_TypeDefinitionIndex = 17639;
+	inline static constexpr unsigned int NPCMonsterHintSoundConfig_TypeDefinitionIndex = 18259;
 
 	class NPCMonsterHintSoundConfig : public ::RPG::GameCore::JsonConfig
 	{

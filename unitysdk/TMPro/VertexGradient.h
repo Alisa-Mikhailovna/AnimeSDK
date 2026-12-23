@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define TMPRO_VERTEXGRADIENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3EB77F0)
-#define TMPRO_VERTEXGRADIENT_CTOR_OFFSET UNITYSDK_OFFSET(0x3EB77C0)
+#define TMPRO_VERTEXGRADIENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3F064D0)
+#define TMPRO_VERTEXGRADIENT_CTOR_OFFSET UNITYSDK_OFFSET(0x3F064A0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int VertexGradient_TypeDefinitionIndex = 45756;
+	inline static constexpr unsigned int VertexGradient_TypeDefinitionIndex = 46584;
 
 	struct alignas(4) VertexGradient
 	{

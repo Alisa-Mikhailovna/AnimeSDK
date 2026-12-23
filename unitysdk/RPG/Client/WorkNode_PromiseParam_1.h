@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WorkNode_PromiseParam_1_TypeDefinitionIndex = 62456;
+	inline static constexpr unsigned int WorkNode_PromiseParam_1_TypeDefinitionIndex = 63617;
 
 	template <typename T>
 	class WorkNode_PromiseParam_1 : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimatorLayerEmotionType_TypeDefinitionIndex = 24980;
+	inline static constexpr unsigned int AnimatorLayerEmotionType_TypeDefinitionIndex = 25635;
 
 	enum class AnimatorLayerEmotionType : ::System::Int32
 	{

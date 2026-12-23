@@ -4,18 +4,18 @@
 class BIHACLHMAKO;
 namespace System { class Object; }
 
-#define BIHACLHMAKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F15FF70)
-#define BIHACLHMAKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F15FFA0)
-#define BIHACLHMAKO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F15FFB0)
+#define BIHACLHMAKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20006F90)
+#define BIHACLHMAKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20006FC0)
+#define BIHACLHMAKO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20006FD0)
 
-inline static constexpr unsigned int BIHACLHMAKO___c_TypeDefinitionIndex = 34204;
+inline static constexpr unsigned int BIHACLHMAKO___c_TypeDefinitionIndex = 34962;
 
 	class BIHACLHMAKO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A410);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42230);
 		}
 
 		static ::System::Void _cctor()

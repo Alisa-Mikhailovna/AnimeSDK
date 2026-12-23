@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StoryLineSwitchReason_TypeDefinitionIndex = 69937;
+	inline static constexpr unsigned int StoryLineSwitchReason_TypeDefinitionIndex = 71139;
 
 	enum class StoryLineSwitchReason : ::System::Int32
 	{

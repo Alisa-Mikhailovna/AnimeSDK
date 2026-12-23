@@ -3,10 +3,10 @@
 class ONMOHNKNAID;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOENDCHJONH_CTOR_OFFSET UNITYSDK_OFFSET(0xC87A060)
-#define OOENDCHJONH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC87A090)
+#define OOENDCHJONH_CTOR_OFFSET UNITYSDK_OFFSET(0xD07DD30)
+#define OOENDCHJONH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD07DD60)
 
-inline static constexpr unsigned int OOENDCHJONH_TypeDefinitionIndex = 54122;
+inline static constexpr unsigned int OOENDCHJONH_TypeDefinitionIndex = 55251;
 
 	class OOENDCHJONH
 	{

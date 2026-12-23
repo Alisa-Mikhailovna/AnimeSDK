@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightModuleBanPortalConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTMODULEBANPORTALCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E944FC0)
-#define RPG_GAMECORE_GRIDFIGHTMODULEBANPORTALCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E944EA0)
+#define RPG_GAMECORE_GRIDFIGHTMODULEBANPORTALCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D5230)
+#define RPG_GAMECORE_GRIDFIGHTMODULEBANPORTALCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7D5110)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightModuleBanPortalConfigRow_TypeDefinitionIndex = 13555;
+	inline static constexpr unsigned int GridFightModuleBanPortalConfigRow_TypeDefinitionIndex = 13921;
 
 	class GridFightModuleBanPortalConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ModuleId; // 0x10
-		::System::UInt32 BanPortalId; // 0x14
+		::System::UInt32 BanPortalId; // 0x10
+		::System::UInt32 ModuleId; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTMODULEBANPORTALCONFIGROW_CTOR_OFFSET))(this);

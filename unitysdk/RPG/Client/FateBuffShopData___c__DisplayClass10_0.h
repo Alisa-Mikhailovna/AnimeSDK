@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FateBuffShopGoodsItem; }
 
-#define RPG_CLIENT_FATEBUFFSHOPDATA___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD846650)
-#define RPG_CLIENT_FATEBUFFSHOPDATA___C__DISPLAYCLASS10_0__GETSHOPGOODSITEM_B__0_OFFSET UNITYSDK_OFFSET(0xD847AB0)
+#define RPG_CLIENT_FATEBUFFSHOPDATA___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1DEA10)
+#define RPG_CLIENT_FATEBUFFSHOPDATA___C__DISPLAYCLASS10_0__GETSHOPGOODSITEM_B__0_OFFSET UNITYSDK_OFFSET(0xE1DFF50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateBuffShopData___c__DisplayClass10_0_TypeDefinitionIndex = 65568;
+	inline static constexpr unsigned int FateBuffShopData___c__DisplayClass10_0_TypeDefinitionIndex = 66756;
 
 	class FateBuffShopData___c__DisplayClass10_0 : public ::System::Object
 	{

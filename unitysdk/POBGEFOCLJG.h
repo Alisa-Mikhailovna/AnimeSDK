@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define POBGEFOCLJG_CTOR_OFFSET UNITYSDK_OFFSET(0xCC8A060)
-#define POBGEFOCLJG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xCC8A010)
+#define POBGEFOCLJG_CTOR_OFFSET UNITYSDK_OFFSET(0xD4B5F70)
+#define POBGEFOCLJG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xD4B5F20)
 
-inline static constexpr unsigned int POBGEFOCLJG_TypeDefinitionIndex = 71406;
+inline static constexpr unsigned int POBGEFOCLJG_TypeDefinitionIndex = 72612;
 
 	class POBGEFOCLJG : public ::System::Object
 	{

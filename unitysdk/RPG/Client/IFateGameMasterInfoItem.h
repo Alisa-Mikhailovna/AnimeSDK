@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IFateGameMasterInfoItem_TypeDefinitionIndex = 65543;
+	inline static constexpr unsigned int IFateGameMasterInfoItem_TypeDefinitionIndex = 66731;
 
 	class IFateGameMasterInfoItem
 	{

@@ -3,10 +3,10 @@
 class MFDGMNBPMLI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGOIEEDBBHL_CTOR_OFFSET UNITYSDK_OFFSET(0xD63A490)
-#define CGOIEEDBBHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD63A4C0)
+#define CGOIEEDBBHL_CTOR_OFFSET UNITYSDK_OFFSET(0xE02D420)
+#define CGOIEEDBBHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE02D450)
 
-inline static constexpr unsigned int CGOIEEDBBHL_TypeDefinitionIndex = 54019;
+inline static constexpr unsigned int CGOIEEDBBHL_TypeDefinitionIndex = 55148;
 
 	class CGOIEEDBBHL
 	{

@@ -7,21 +7,21 @@ namespace Google::Protobuf::Reflection { class FieldDescriptor; }
 namespace Google::Protobuf::Reflection { class ReflectionUtil_IExtensionReflectionHelper; }
 namespace System { class Object; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1C9FDDA0)
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1C9FDF50)
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1C9FDE10)
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_HASVALUE_OFFSET UNITYSDK_OFFSET(0x1C9FDE20)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1D819990)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1D819B40)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1D819A00)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_HASVALUE_OFFSET UNITYSDK_OFFSET(0x1D819A10)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int ExtensionAccessor_TypeDefinitionIndex = 5540;
+	inline static constexpr unsigned int ExtensionAccessor_TypeDefinitionIndex = 5552;
 
 	class ExtensionAccessor : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::Extension* extension; // 0x10
-		::Google::Protobuf::Reflection::ReflectionUtil_IExtensionReflectionHelper* helper; // 0x18
-		::Google::Protobuf::Reflection::FieldDescriptor* _Descriptor_k__BackingField; // 0x20
+		::Google::Protobuf::Reflection::FieldDescriptor* _Descriptor_k__BackingField; // 0x10
+		::Google::Protobuf::Extension* extension; // 0x18
+		::Google::Protobuf::Reflection::ReflectionUtil_IExtensionReflectionHelper* helper; // 0x20
 		::System::Void _ctor(::Google::Protobuf::Reflection::FieldDescriptor* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::Reflection::FieldDescriptor*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_EXTENSIONACCESSOR_CTOR_OFFSET))(this, a1);

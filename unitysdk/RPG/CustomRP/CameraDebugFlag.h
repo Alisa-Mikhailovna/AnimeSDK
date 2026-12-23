@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CameraDebugFlag_TypeDefinitionIndex = 38625;
+	inline static constexpr unsigned int CameraDebugFlag_TypeDefinitionIndex = 39285;
 
 	enum class CameraDebugFlag : ::System::Int32
 	{

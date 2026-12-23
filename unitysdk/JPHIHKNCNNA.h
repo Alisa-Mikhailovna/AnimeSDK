@@ -5,9 +5,9 @@ class BJHMBGLPOLB;
 class KOIACJAJFEC;
 class OOCCBMLAELL;
 
-#define JPHIHKNCNNA_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEAA00)
+#define JPHIHKNCNNA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1DC090)
 
-inline static constexpr unsigned int JPHIHKNCNNA_TypeDefinitionIndex = 83370;
+inline static constexpr unsigned int JPHIHKNCNNA_TypeDefinitionIndex = 85297;
 
 	class JPHIHKNCNNA : public ::System::Object
 	{

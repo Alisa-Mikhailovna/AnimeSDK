@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ISBYREFLIKEATTRIBUTE_C4A5231F520BF684_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF41A80)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ISBYREFLIKEATTRIBUTE_C4A5231F520BF684_CTOR_OFFSET UNITYSDK_OFFSET(0x20E3C1D0)
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int IsByRefLikeAttribute_C4A5231F520BF684_TypeDefinitionIndex = 45121;
+	inline static constexpr unsigned int IsByRefLikeAttribute_C4A5231F520BF684_TypeDefinitionIndex = 45844;
 
 	class IsByRefLikeAttribute_C4A5231F520BF684 : public ::System::Attribute
 	{

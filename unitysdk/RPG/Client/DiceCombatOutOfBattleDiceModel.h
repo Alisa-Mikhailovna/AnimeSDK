@@ -6,13 +6,13 @@ namespace RPG::Client { class DiceCombatOutOfBattleDiceModel; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_DICECOMBATOUTOFBATTLEDICEMODEL_CREATE_OFFSET UNITYSDK_OFFSET(0xD687590)
-#define RPG_CLIENT_DICECOMBATOUTOFBATTLEDICEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD687930)
-#define RPG_CLIENT_DICECOMBATOUTOFBATTLEDICEMODEL_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xD687980)
+#define RPG_CLIENT_DICECOMBATOUTOFBATTLEDICEMODEL_CREATE_OFFSET UNITYSDK_OFFSET(0xDF2EA90)
+#define RPG_CLIENT_DICECOMBATOUTOFBATTLEDICEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDF2EE30)
+#define RPG_CLIENT_DICECOMBATOUTOFBATTLEDICEMODEL_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xDF2EE80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DiceCombatOutOfBattleDiceModel_TypeDefinitionIndex = 65005;
+	inline static constexpr unsigned int DiceCombatOutOfBattleDiceModel_TypeDefinitionIndex = 66189;
 
 	class DiceCombatOutOfBattleDiceModel : public ::System::Object
 	{

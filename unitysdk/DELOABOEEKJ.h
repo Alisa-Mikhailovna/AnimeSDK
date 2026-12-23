@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TrainPartySwitchEnvironment; }
 
-#define DELOABOEEKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF17B5B0)
-#define DELOABOEEKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF17B5E0)
+#define DELOABOEEKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xFE06C00)
+#define DELOABOEEKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE06C30)
 
-inline static constexpr unsigned int DELOABOEEKJ_TypeDefinitionIndex = 54592;
+inline static constexpr unsigned int DELOABOEEKJ_TypeDefinitionIndex = 55721;
 
 	class DELOABOEEKJ
 	{

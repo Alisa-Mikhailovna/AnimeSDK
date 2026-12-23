@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingConquerLevelRow; }
 
-#define RPG_GAMECORE_CHENLINGCONQUERLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79B720)
-#define RPG_GAMECORE_CHENLINGCONQUERLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E79B630)
+#define RPG_GAMECORE_CHENLINGCONQUERLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64A4C0)
+#define RPG_GAMECORE_CHENLINGCONQUERLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F64A3D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingConquerLevelRow_TypeDefinitionIndex = 11104;
+	inline static constexpr unsigned int ChenLingConquerLevelRow_TypeDefinitionIndex = 11436;
 
 	class ChenLingConquerLevelRow : public ::System::Object
 	{

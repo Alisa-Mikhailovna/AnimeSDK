@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OperationTypeMask_TypeDefinitionIndex = 10541;
+	inline static constexpr unsigned int OperationTypeMask_TypeDefinitionIndex = 10832;
 
 	enum class OperationTypeMask : ::System::UInt16
 	{

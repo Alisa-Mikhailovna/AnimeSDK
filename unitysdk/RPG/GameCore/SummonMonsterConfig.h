@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SummonMonsterConfig; }
 
-#define RPG_GAMECORE_SUMMONMONSTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE9C40)
-#define RPG_GAMECORE_SUMMONMONSTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE9B80)
+#define RPG_GAMECORE_SUMMONMONSTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC93300)
+#define RPG_GAMECORE_SUMMONMONSTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC93240)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonMonsterConfig_TypeDefinitionIndex = 16529;
+	inline static constexpr unsigned int SummonMonsterConfig_TypeDefinitionIndex = 16960;
 
 	class SummonMonsterConfig : public ::RPG::GameCore::JsonConfig
 	{

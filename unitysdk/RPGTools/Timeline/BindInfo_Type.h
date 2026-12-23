@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int BindInfo_Type_TypeDefinitionIndex = 49549;
+	inline static constexpr unsigned int BindInfo_Type_TypeDefinitionIndex = 50410;
 
 	enum class BindInfo_Type : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Feedback
 {
-	inline static constexpr unsigned int TaiyakiCookedFeedback_FeedbackType_TypeDefinitionIndex = 78546;
+	inline static constexpr unsigned int TaiyakiCookedFeedback_FeedbackType_TypeDefinitionIndex = 79791;
 
 	enum class TaiyakiCookedFeedback_FeedbackType : ::System::Int32
 	{

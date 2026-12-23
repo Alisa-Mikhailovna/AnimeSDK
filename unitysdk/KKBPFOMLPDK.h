@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TalkFigure; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKBPFOMLPDK_CTOR_OFFSET UNITYSDK_OFFSET(0xBCFDC80)
-#define KKBPFOMLPDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCFDCB0)
+#define KKBPFOMLPDK_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F9970)
+#define KKBPFOMLPDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3F99A0)
 
-inline static constexpr unsigned int KKBPFOMLPDK_TypeDefinitionIndex = 54491;
+inline static constexpr unsigned int KKBPFOMLPDK_TypeDefinitionIndex = 55620;
 
 	class KKBPFOMLPDK
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/ValueTuple_2.h"
 namespace RPG { template <typename T> class PoolList_1; }
 
-#define GEOLICLPBPJ_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC4D300)
-#define GEOLICLPBPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC4D360)
+#define GEOLICLPBPJ_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EABB7D0)
+#define GEOLICLPBPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABB830)
 
-inline static constexpr unsigned int GEOLICLPBPJ_TypeDefinitionIndex = 43254;
+inline static constexpr unsigned int GEOLICLPBPJ_TypeDefinitionIndex = 43902;
 
 	class GEOLICLPBPJ : public ::System::Object
 	{

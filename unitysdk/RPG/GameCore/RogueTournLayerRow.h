@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournLayerRow; }
 
-#define RPG_GAMECORE_ROGUETOURNLAYERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC50A00)
-#define RPG_GAMECORE_ROGUETOURNLAYERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC50250)
+#define RPG_GAMECORE_ROGUETOURNLAYERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF7B60)
+#define RPG_GAMECORE_ROGUETOURNLAYERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAF73B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournLayerRow_TypeDefinitionIndex = 15112;
+	inline static constexpr unsigned int RogueTournLayerRow_TypeDefinitionIndex = 15480;
 
 	class RogueTournLayerRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 LayerID; // 0x10
-		::System::UInt32 LayerNumID; // 0x14
+		::System::UInt32 LayerNumID; // 0x10
+		::System::UInt32 LayerID; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUETOURNLAYERROW_CTOR_OFFSET))(this);

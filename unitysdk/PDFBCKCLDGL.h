@@ -6,10 +6,10 @@ class GGLKJLLMHBN;
 class GHCECAKHKJP;
 namespace RPG::AvatarSystem::Property { template <typename T> class IPropertyModifier_1; }
 
-#define PDFBCKCLDGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC917430)
-#define PDFBCKCLDGL_GETMODIFIER_OFFSET UNITYSDK_OFFSET(0xC917440)
+#define PDFBCKCLDGL_CTOR_OFFSET UNITYSDK_OFFSET(0xD1280E0)
+#define PDFBCKCLDGL_GETMODIFIER_OFFSET UNITYSDK_OFFSET(0xD1280F0)
 
-inline static constexpr unsigned int PDFBCKCLDGL_TypeDefinitionIndex = 64150;
+inline static constexpr unsigned int PDFBCKCLDGL_TypeDefinitionIndex = 65328;
 
 	class PDFBCKCLDGL : public ::System::Object
 	{

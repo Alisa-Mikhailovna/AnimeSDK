@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class OMNJCDDMLHI;
 
-#define ALCCPLJJOOE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x163CFA80)
-#define ALCCPLJJOOE___C__DISPLAYCLASS1_0__TICK_B__0_OFFSET UNITYSDK_OFFSET(0x163CFAF0)
+#define ALCCPLJJOOE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D45830)
+#define ALCCPLJJOOE___C__DISPLAYCLASS1_0__TICK_B__0_OFFSET UNITYSDK_OFFSET(0x16D458A0)
 
-inline static constexpr unsigned int ALCCPLJJOOE___c__DisplayClass1_0_TypeDefinitionIndex = 80678;
+inline static constexpr unsigned int ALCCPLJJOOE___c__DisplayClass1_0_TypeDefinitionIndex = 82259;
 
 	class ALCCPLJJOOE___c__DisplayClass1_0 : public ::System::Object
 	{

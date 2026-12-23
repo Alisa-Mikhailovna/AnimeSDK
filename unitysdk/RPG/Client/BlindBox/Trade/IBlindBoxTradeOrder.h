@@ -3,7 +3,7 @@
 
 namespace RPG::Client::BlindBox::Trade
 {
-	inline static constexpr unsigned int IBlindBoxTradeOrder_TypeDefinitionIndex = 77202;
+	inline static constexpr unsigned int IBlindBoxTradeOrder_TypeDefinitionIndex = 78446;
 
 	class IBlindBoxTradeOrder
 	{

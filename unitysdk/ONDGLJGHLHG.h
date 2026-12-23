@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TravelShipResetState; }
 
-#define ONDGLJGHLHG_CTOR_OFFSET UNITYSDK_OFFSET(0xC84D1C0)
-#define ONDGLJGHLHG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC84D1D0)
-#define ONDGLJGHLHG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC84D270)
-#define ONDGLJGHLHG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC84D2F0)
-#define ONDGLJGHLHG_TICK_OFFSET UNITYSDK_OFFSET(0xC84D210)
+#define ONDGLJGHLHG_CTOR_OFFSET UNITYSDK_OFFSET(0xD050A90)
+#define ONDGLJGHLHG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD050AA0)
+#define ONDGLJGHLHG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD050B40)
+#define ONDGLJGHLHG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD050BC0)
+#define ONDGLJGHLHG_TICK_OFFSET UNITYSDK_OFFSET(0xD050AE0)
 
-inline static constexpr unsigned int ONDGLJGHLHG_TypeDefinitionIndex = 54603;
+inline static constexpr unsigned int ONDGLJGHLHG_TypeDefinitionIndex = 55732;
 
 	class ONDGLJGHLHG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::TravelShipResetState* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::TravelShipResetState* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TravelShipResetState* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TravelShipResetState*))((::PBYTE)hIl2Cpp + ONDGLJGHLHG_CTOR_OFFSET))(this, a1, a2);

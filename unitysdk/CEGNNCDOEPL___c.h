@@ -4,18 +4,18 @@
 class CEGNNCDOEPL;
 namespace System { class Object; }
 
-#define CEGNNCDOEPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F358F20)
-#define CEGNNCDOEPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F358F60)
-#define CEGNNCDOEPL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F358F70)
+#define CEGNNCDOEPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20226480)
+#define CEGNNCDOEPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202264C0)
+#define CEGNNCDOEPL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x202264D0)
 
-inline static constexpr unsigned int CEGNNCDOEPL___c_TypeDefinitionIndex = 30587;
+inline static constexpr unsigned int CEGNNCDOEPL___c_TypeDefinitionIndex = 31345;
 
 	class CEGNNCDOEPL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5DF30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55CE0);
 		}
 
 		static ::System::Void _cctor()

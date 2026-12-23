@@ -6,13 +6,13 @@
 #include "unitysdk/UnityEngine/Keyframe.h"
 namespace MessagePack { class MessagePackSerializerOptions; }
 
-#define MESSAGEPACK_UNITY_KEYFRAMEFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCEE860)
-#define MESSAGEPACK_UNITY_KEYFRAMEFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCEE3F0)
-#define MESSAGEPACK_UNITY_KEYFRAMEFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCEE380)
+#define MESSAGEPACK_UNITY_KEYFRAMEFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB0A3A0)
+#define MESSAGEPACK_UNITY_KEYFRAMEFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB09F30)
+#define MESSAGEPACK_UNITY_KEYFRAMEFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB09EC0)
 
 namespace MessagePack::Unity
 {
-	inline static constexpr unsigned int KeyframeFormatter_TypeDefinitionIndex = 10135;
+	inline static constexpr unsigned int KeyframeFormatter_TypeDefinitionIndex = 10264;
 
 	class KeyframeFormatter : public ::System::Object
 	{

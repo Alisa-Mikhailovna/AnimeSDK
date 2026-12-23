@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OMFMODHAOCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D95A340)
+#define OMFMODHAOCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79DDB0)
 
-inline static constexpr unsigned int OMFMODHAOCM_TypeDefinitionIndex = 37363;
+inline static constexpr unsigned int OMFMODHAOCM_TypeDefinitionIndex = 38023;
 
 	class OMFMODHAOCM : public ::System::Object
 	{

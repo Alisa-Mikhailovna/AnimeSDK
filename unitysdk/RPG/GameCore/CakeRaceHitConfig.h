@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceActionBase; }
 namespace RPG::GameCore { class CakeRaceHitConfig; }
 
-#define RPG_GAMECORE_CAKERACEHITCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E762D40)
-#define RPG_GAMECORE_CAKERACEHITCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E762BF0)
+#define RPG_GAMECORE_CAKERACEHITCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6119A0)
+#define RPG_GAMECORE_CAKERACEHITCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F611850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceHitConfig_TypeDefinitionIndex = 18562;
+	inline static constexpr unsigned int CakeRaceHitConfig_TypeDefinitionIndex = 19182;
 
 	class CakeRaceHitConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceSectionRow; }
 
-#define RPG_GAMECORE_CAKERACESECTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E764F10)
-#define RPG_GAMECORE_CAKERACESECTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E764DA0)
+#define RPG_GAMECORE_CAKERACESECTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F613B70)
+#define RPG_GAMECORE_CAKERACESECTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F613A00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceSectionRow_TypeDefinitionIndex = 11009;
+	inline static constexpr unsigned int CakeRaceSectionRow_TypeDefinitionIndex = 11341;
 
 	class CakeRaceSectionRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 RegionNum; // 0x10
-		::System::UInt32 SectionID; // 0x14
-		::RPG::GameCore::CakeRaceRegionTag Tag; // 0x18
+		::RPG::GameCore::CakeRaceRegionTag Tag; // 0x10
+		::System::UInt32 RegionNum; // 0x14
+		::System::UInt32 SectionID; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CAKERACESECTIONROW_CTOR_OFFSET))(this);

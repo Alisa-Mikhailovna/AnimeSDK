@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ResidentActivityPanelDataSource_TypeDefinitionIndex = 63180;
+	inline static constexpr unsigned int ResidentActivityPanelDataSource_TypeDefinitionIndex = 64358;
 
 	enum class ResidentActivityPanelDataSource : ::System::Int32
 	{

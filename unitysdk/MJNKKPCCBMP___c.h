@@ -4,18 +4,18 @@
 class MJNKKPCCBMP;
 namespace System { class Object; }
 
-#define MJNKKPCCBMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDA1F40)
-#define MJNKKPCCBMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDA1F70)
-#define MJNKKPCCBMP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FDA1F80)
+#define MJNKKPCCBMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C854E0)
+#define MJNKKPCCBMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C85510)
+#define MJNKKPCCBMP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20C85520)
 
-inline static constexpr unsigned int MJNKKPCCBMP___c_TypeDefinitionIndex = 34119;
+inline static constexpr unsigned int MJNKKPCCBMP___c_TypeDefinitionIndex = 34877;
 
 	class MJNKKPCCBMP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AB40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39D30);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 #include "unitysdk/HBIAKFCLCIG.h"
 #include "unitysdk/CAHKKMIFGGB.h"
 
-#define ICOBBBAGFAD_CTOR_OFFSET UNITYSDK_OFFSET(0x16E0ACC0)
-#define ICOBBBAGFAD_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0x16E0AC40)
+#define ICOBBBAGFAD_CTOR_OFFSET UNITYSDK_OFFSET(0x17991E40)
+#define ICOBBBAGFAD_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0x17991DC0)
 
-inline static constexpr unsigned int ICOBBBAGFAD_TypeDefinitionIndex = 66499;
+inline static constexpr unsigned int ICOBBBAGFAD_TypeDefinitionIndex = 67691;
 
 	class ICOBBBAGFAD : public ::HBIAKFCLCIG
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ShadowCascades_TypeDefinitionIndex = 38468;
+	inline static constexpr unsigned int ShadowCascades_TypeDefinitionIndex = 39128;
 
 	enum class ShadowCascades : ::System::Int32
 	{

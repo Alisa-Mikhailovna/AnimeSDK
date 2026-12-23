@@ -4,10 +4,10 @@
 namespace RPG { template <typename T> class PoolList_1; }
 namespace RPG::GameCore { class ChenLingBattleAnimEventConfig; }
 
-#define KICPKKFAIBC___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBCB15C0)
-#define KICPKKFAIBC___C__DISPLAYCLASS12_0___TRYAPPLYEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xBCB1880)
+#define KICPKKFAIBC___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC3A4C60)
+#define KICPKKFAIBC___C__DISPLAYCLASS12_0___TRYAPPLYEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xC3A4F20)
 
-inline static constexpr unsigned int KICPKKFAIBC___c__DisplayClass12_0_TypeDefinitionIndex = 80647;
+inline static constexpr unsigned int KICPKKFAIBC___c__DisplayClass12_0_TypeDefinitionIndex = 82228;
 
 	class KICPKKFAIBC___c__DisplayClass12_0 : public ::System::Object
 	{

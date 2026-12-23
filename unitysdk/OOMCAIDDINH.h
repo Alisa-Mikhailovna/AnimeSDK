@@ -6,10 +6,10 @@ namespace RPG::GameCore { class RtTargetMapEntityInGrid; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OOMCAIDDINH_CTOR_OFFSET UNITYSDK_OFFSET(0xC88DAE0)
-#define OOMCAIDDINH_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC88DB00)
+#define OOMCAIDDINH_CTOR_OFFSET UNITYSDK_OFFSET(0xD092F80)
+#define OOMCAIDDINH_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xD092FA0)
 
-inline static constexpr unsigned int OOMCAIDDINH_TypeDefinitionIndex = 54978;
+inline static constexpr unsigned int OOMCAIDDINH_TypeDefinitionIndex = 56107;
 
 	class OOMCAIDDINH
 	{

@@ -4,11 +4,11 @@
 namespace RPG::Client { class EntityTimelineControlTrackInfo; }
 namespace RPG::Client { class TimeRewindCustomPathData; }
 
-#define RPG_CLIENT_TIMELINEITEMSINGLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xED165A0)
+#define RPG_CLIENT_TIMELINEITEMSINGLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF70ED70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimelineItemSingleData_TypeDefinitionIndex = 62234;
+	inline static constexpr unsigned int TimelineItemSingleData_TypeDefinitionIndex = 63395;
 
 	class TimelineItemSingleData : public ::UnityEngine::ScriptableObject
 	{

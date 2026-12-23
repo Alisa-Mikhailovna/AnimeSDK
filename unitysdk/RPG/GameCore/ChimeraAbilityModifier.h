@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ChimeraAbilityModifier; }
 namespace RPG::GameCore { class ChimeraAbilityModifierParam; }
 namespace RPG::GameCore { class ChimeraBattleTargetEvaluator; }
 
-#define RPG_GAMECORE_CHIMERAABILITYMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A7D20)
-#define RPG_GAMECORE_CHIMERAABILITYMODIFIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7A7B40)
+#define RPG_GAMECORE_CHIMERAABILITYMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F656970)
+#define RPG_GAMECORE_CHIMERAABILITYMODIFIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F656790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraAbilityModifier_TypeDefinitionIndex = 16001;
+	inline static constexpr unsigned int ChimeraAbilityModifier_TypeDefinitionIndex = 16371;
 
 	class ChimeraAbilityModifier : public ::RPG::GameCore::JsonConfig
 	{

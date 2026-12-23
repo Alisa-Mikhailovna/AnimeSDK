@@ -4,18 +4,18 @@
 class OGHAIFPHMPE;
 namespace System { class Object; }
 
-#define OGHAIFPHMPE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0F8E10)
-#define OGHAIFPHMPE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0F8E50)
-#define OGHAIFPHMPE___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F0F8E60)
+#define OGHAIFPHMPE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFBF4C0)
+#define OGHAIFPHMPE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBF500)
+#define OGHAIFPHMPE___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FFBF510)
 
-inline static constexpr unsigned int OGHAIFPHMPE___c_TypeDefinitionIndex = 25533;
+inline static constexpr unsigned int OGHAIFPHMPE___c_TypeDefinitionIndex = 26191;
 
 	class OGHAIFPHMPE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13890);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A880);
 		}
 
 		static ::System::Void _cctor()

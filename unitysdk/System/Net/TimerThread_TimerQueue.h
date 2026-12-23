@@ -3,7 +3,7 @@
 #include "unitysdk/System/Net/TimerThread_Queue.h"
 namespace System::Net { class TimerThread_TimerNode; }
 
-#define SYSTEM_NET_TIMERTHREAD_TIMERQUEUE_CTOR_OFFSET UNITYSDK_OFFSET(0x2033DBD0)
+#define SYSTEM_NET_TIMERTHREAD_TIMERQUEUE_CTOR_OFFSET UNITYSDK_OFFSET(0x212374D0)
 
 namespace System::Net
 {

@@ -3,10 +3,10 @@
 #include "unitysdk/BOIKIMJHDHK.h"
 #include "unitysdk/CAHKKMIFGGB.h"
 
-#define JBFODLMODBN_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xB8A69E0)
-#define JBFODLMODBN_CTOR_OFFSET UNITYSDK_OFFSET(0xB8A6B50)
+#define JBFODLMODBN_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xBF7BC90)
+#define JBFODLMODBN_CTOR_OFFSET UNITYSDK_OFFSET(0xBF7BE00)
 
-inline static constexpr unsigned int JBFODLMODBN_TypeDefinitionIndex = 66504;
+inline static constexpr unsigned int JBFODLMODBN_TypeDefinitionIndex = 67696;
 
 	class JBFODLMODBN : public ::BOIKIMJHDHK
 	{

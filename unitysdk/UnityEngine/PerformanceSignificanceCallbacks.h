@@ -5,9 +5,9 @@ namespace System { class Action; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace UnityEngine { class GameObject; }
 
-#define UNITYENGINE_PERFORMANCESIGNIFICANCECALLBACKS_ONLARGEOBJECTALLOCED_OFFSET UNITYSDK_OFFSET(0x206BB430)
-#define UNITYENGINE_PERFORMANCESIGNIFICANCECALLBACKS_ONPARTICLESYSTEMPREWARMHITCH_OFFSET UNITYSDK_OFFSET(0x206BB400)
-#define UNITYENGINE_PERFORMANCESIGNIFICANCECALLBACKS_ONSTATSCOLLECTFRAMEINFO_OFFSET UNITYSDK_OFFSET(0x206BB460)
+#define UNITYENGINE_PERFORMANCESIGNIFICANCECALLBACKS_ONLARGEOBJECTALLOCED_OFFSET UNITYSDK_OFFSET(0x215B3500)
+#define UNITYENGINE_PERFORMANCESIGNIFICANCECALLBACKS_ONPARTICLESYSTEMPREWARMHITCH_OFFSET UNITYSDK_OFFSET(0x215B34D0)
+#define UNITYENGINE_PERFORMANCESIGNIFICANCECALLBACKS_ONSTATSCOLLECTFRAMEINFO_OFFSET UNITYSDK_OFFSET(0x215B3530)
 
 namespace UnityEngine
 {
@@ -16,19 +16,19 @@ namespace UnityEngine
 	class PerformanceSignificanceCallbacks : public ::System::Object
 	{
 	public:
+		static ::System::Action** StaticGet_OnStatsCollectFrameInfoEvent()
+		{
+			return (::System::Action**)UnitySDK::FromName("UnityEngine", "PerformanceSignificanceCallbacks")->GetStaticField(0x6B30);
+		}
+
 		static ::System::Action_2<::UnityEngine::GameObject*, ::System::Double>** StaticGet_OnParticleSystemPrewarmHitchEvent()
 		{
-			return (::System::Action_2<::UnityEngine::GameObject*, ::System::Double>**)UnitySDK::FromName("UnityEngine", "PerformanceSignificanceCallbacks")->GetStaticField(0xE7D0);
+			return (::System::Action_2<::UnityEngine::GameObject*, ::System::Double>**)UnitySDK::FromName("UnityEngine", "PerformanceSignificanceCallbacks")->GetStaticField(0x6B38);
 		}
 
 		static ::System::Action_2<::UnityEngine::GameObject*, ::System::Double>** StaticGet_OnLargeObjectAllocedEvent()
 		{
-			return (::System::Action_2<::UnityEngine::GameObject*, ::System::Double>**)UnitySDK::FromName("UnityEngine", "PerformanceSignificanceCallbacks")->GetStaticField(0xE7D8);
-		}
-
-		static ::System::Action** StaticGet_OnStatsCollectFrameInfoEvent()
-		{
-			return (::System::Action**)UnitySDK::FromName("UnityEngine", "PerformanceSignificanceCallbacks")->GetStaticField(0xE7E0);
+			return (::System::Action_2<::UnityEngine::GameObject*, ::System::Double>**)UnitySDK::FromName("UnityEngine", "PerformanceSignificanceCallbacks")->GetStaticField(0x6B40);
 		}
 
 		static ::System::Void OnParticleSystemPrewarmHitch(::UnityEngine::GameObject* a1, ::System::Double a2)

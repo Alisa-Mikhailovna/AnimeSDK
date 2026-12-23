@@ -9,24 +9,24 @@ namespace RPG { template <typename T> class PoolList_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MANHOBHKDMG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAE4A70)
-#define MANHOBHKDMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE5E50)
-#define MANHOBHKDMG_EDLAAGIFIEA_OFFSET UNITYSDK_OFFSET(0x1DAE56B0)
-#define MANHOBHKDMG_FMNOPFCHBAF_OFFSET UNITYSDK_OFFSET(0x1DAE5BF0)
-#define MANHOBHKDMG_IBJEFGEPIJO_OFFSET UNITYSDK_OFFSET(0x1DAE4B80)
-#define MANHOBHKDMG_IIGCBFIALAP_OFFSET UNITYSDK_OFFSET(0x1DAE5350)
-#define MANHOBHKDMG_JPJJIADOPAB_OFFSET UNITYSDK_OFFSET(0x1DAE4BD0)
-#define MANHOBHKDMG_KLNHCGEBKGF_OFFSET UNITYSDK_OFFSET(0x1DAE57A0)
-#define MANHOBHKDMG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1DAE4890)
+#define MANHOBHKDMG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E9355C0)
+#define MANHOBHKDMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9369A0)
+#define MANHOBHKDMG_EDLAAGIFIEA_OFFSET UNITYSDK_OFFSET(0x1E936200)
+#define MANHOBHKDMG_FMNOPFCHBAF_OFFSET UNITYSDK_OFFSET(0x1E936740)
+#define MANHOBHKDMG_IBJEFGEPIJO_OFFSET UNITYSDK_OFFSET(0x1E9356D0)
+#define MANHOBHKDMG_IIGCBFIALAP_OFFSET UNITYSDK_OFFSET(0x1E935EA0)
+#define MANHOBHKDMG_JPJJIADOPAB_OFFSET UNITYSDK_OFFSET(0x1E935720)
+#define MANHOBHKDMG_KLNHCGEBKGF_OFFSET UNITYSDK_OFFSET(0x1E9362F0)
+#define MANHOBHKDMG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1E9353E0)
 
-inline static constexpr unsigned int MANHOBHKDMG_TypeDefinitionIndex = 44006;
+inline static constexpr unsigned int MANHOBHKDMG_TypeDefinitionIndex = 44664;
 
 	class MANHOBHKDMG : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::MFPCEFGHPIN>* CEKBMEGIPJP; // 0x10
-		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>>* KLEIMNLINEE; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::CAKNHIMMBOM*>* HIJPJBGAADF; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::CAKNHIMMBOM*>* HIJPJBGAADF; // 0x18
+		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>>* KLEIMNLINEE; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MANHOBHKDMG_CTOR_OFFSET))(this);

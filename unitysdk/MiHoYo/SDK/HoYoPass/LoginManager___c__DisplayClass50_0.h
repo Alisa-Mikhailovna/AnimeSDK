@@ -2,36 +2,28 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK::HoYoPass { class LoginManager; }
-namespace MiHoYo::SDK::HoYoPass { class LoginManager_HoYoPassResult; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFEA2C0)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0__ONHOYOPASSLOGINRESULT_B__0_OFFSET UNITYSDK_OFFSET(0x1CFF83A0)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0__ONHOYOPASSLOGINRESULT_B__3_OFFSET UNITYSDK_OFFSET(0x1CFF83D0)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE218C0)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0__ONHOYOPASSVERIFICATION_B__0_OFFSET UNITYSDK_OFFSET(0x1DE31400)
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass50_0_TypeDefinitionIndex = 8335;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass50_0_TypeDefinitionIndex = 8380;
 
 	class LoginManager___c__DisplayClass50_0 : public ::System::Object
 	{
 	public:
 		::System::String* args; // 0x10
-		::MiHoYo::SDK::HoYoPass::LoginManager_HoYoPassResult* result; // 0x18
-		::MiHoYo::SDK::HoYoPass::LoginManager* __4__this; // 0x20
+		::MiHoYo::SDK::HoYoPass::LoginManager* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnHoYoPassLoginResult_b__0()
+		::System::Void _OnHoYoPassVerification_b__0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0__ONHOYOPASSLOGINRESULT_B__0_OFFSET))(this);
-		}
-
-		::System::Void _OnHoYoPassLoginResult_b__3()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0__ONHOYOPASSLOGINRESULT_B__3_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS50_0__ONHOYOPASSVERIFICATION_B__0_OFFSET))(this);
 		}
 
 	};

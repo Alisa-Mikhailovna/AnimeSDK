@@ -4,15 +4,15 @@
 class PMDPEENJIHC;
 namespace System { class String; }
 
-#define IIMDGCBKGLF_CTOR_OFFSET UNITYSDK_OFFSET(0x17408A50)
+#define IIMDGCBKGLF_CTOR_OFFSET UNITYSDK_OFFSET(0xBDD0CB0)
 
-inline static constexpr unsigned int IIMDGCBKGLF_TypeDefinitionIndex = 66332;
+inline static constexpr unsigned int IIMDGCBKGLF_TypeDefinitionIndex = 67520;
 
 	class IIMDGCBKGLF : public ::System::Object
 	{
 	public:
-		::PMDPEENJIHC* Base; // 0x10
-		::Il2CppArray<::System::String*>* IDs; // 0x18
+		::Il2CppArray<::System::String*>* IDs; // 0x10
+		::PMDPEENJIHC* Base; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IIMDGCBKGLF_CTOR_OFFSET))(this);

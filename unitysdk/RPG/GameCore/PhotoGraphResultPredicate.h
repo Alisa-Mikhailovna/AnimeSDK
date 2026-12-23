@@ -8,12 +8,12 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PHOTOGRAPHRESULTPREDICATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2B7B0)
-#define RPG_GAMECORE_PHOTOGRAPHRESULTPREDICATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2B580)
+#define RPG_GAMECORE_PHOTOGRAPHRESULTPREDICATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D5B20)
+#define RPG_GAMECORE_PHOTOGRAPHRESULTPREDICATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D58F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphResultPredicate_TypeDefinitionIndex = 22036;
+	inline static constexpr unsigned int PhotoGraphResultPredicate_TypeDefinitionIndex = 22683;
 
 	class PhotoGraphResultPredicate : public ::RPG::GameCore::JsonConfig
 	{

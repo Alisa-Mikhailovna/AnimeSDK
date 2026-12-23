@@ -4,12 +4,12 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_GRIDFIGHTBOARDINDICATORACTIVECONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xDA7D710)
-#define RPG_CLIENT_GRIDFIGHTBOARDINDICATORACTIVECONTROLLER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xDA7D370)
+#define RPG_CLIENT_GRIDFIGHTBOARDINDICATORACTIVECONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xE4089C0)
+#define RPG_CLIENT_GRIDFIGHTBOARDINDICATORACTIVECONTROLLER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE408620)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBoardIndicatorActiveController_TypeDefinitionIndex = 65939;
+	inline static constexpr unsigned int GridFightBoardIndicatorActiveController_TypeDefinitionIndex = 67127;
 
 	class GridFightBoardIndicatorActiveController : public ::UnityEngine::MonoBehaviour
 	{

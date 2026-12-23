@@ -3,10 +3,10 @@
 #include "unitysdk/NKAKKMMLOPA.h"
 namespace UnityEngine { class Renderer; }
 
-#define PKPKDNKKFJG_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1B250)
-#define PKPKDNKKFJG_DBEFEPBMBAK_OFFSET UNITYSDK_OFFSET(0xCC1B1B0)
+#define PKPKDNKKFJG_CTOR_OFFSET UNITYSDK_OFFSET(0xD440D10)
+#define PKPKDNKKFJG_DBEFEPBMBAK_OFFSET UNITYSDK_OFFSET(0xD440C70)
 
-inline static constexpr unsigned int PKPKDNKKFJG_TypeDefinitionIndex = 48476;
+inline static constexpr unsigned int PKPKDNKKFJG_TypeDefinitionIndex = 49322;
 
 	class PKPKDNKKFJG : public ::NKAKKMMLOPA
 	{

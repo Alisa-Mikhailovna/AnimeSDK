@@ -4,18 +4,18 @@
 class ENILOPJOCBN;
 namespace System { class Object; }
 
-#define ENILOPJOCBN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5D5D70)
-#define ENILOPJOCBN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5D5DB0)
-#define ENILOPJOCBN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F5D5DC0)
+#define ENILOPJOCBN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204A5B60)
+#define ENILOPJOCBN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204A5BA0)
+#define ENILOPJOCBN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x204A5BB0)
 
-inline static constexpr unsigned int ENILOPJOCBN___c_TypeDefinitionIndex = 31515;
+inline static constexpr unsigned int ENILOPJOCBN___c_TypeDefinitionIndex = 32273;
 
 	class ENILOPJOCBN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50600);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E2E0);
 		}
 
 		static ::System::Void _cctor()

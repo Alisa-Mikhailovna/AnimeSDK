@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DefineDynamicValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OAABKOFDOOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC6156A0)
-#define OAABKOFDOOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6156D0)
+#define OAABKOFDOOB_CTOR_OFFSET UNITYSDK_OFFSET(0xCDD8350)
+#define OAABKOFDOOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDD8380)
 
-inline static constexpr unsigned int OAABKOFDOOB_TypeDefinitionIndex = 56173;
+inline static constexpr unsigned int OAABKOFDOOB_TypeDefinitionIndex = 57302;
 
 	class OAABKOFDOOB
 	{

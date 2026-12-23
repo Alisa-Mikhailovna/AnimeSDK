@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_WATERMARK_WATERMARKHEADERKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x1D19E9F0)
+#define MIHOYO_SDK_WATERMARK_WATERMARKHEADERKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC7BD80)
 
 namespace MiHoYo::SDK::Watermark
 {
-	inline static constexpr unsigned int WatermarkHeaderKey_TypeDefinitionIndex = 8884;
+	inline static constexpr unsigned int WatermarkHeaderKey_TypeDefinitionIndex = 8991;
 
 	class WatermarkHeaderKey : public ::System::Object
 	{

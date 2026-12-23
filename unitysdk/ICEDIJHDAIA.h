@@ -4,10 +4,10 @@
 class MLEHLBPAAKM;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ICEDIJHDAIA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D812B40)
-#define ICEDIJHDAIA_FGLGLHDAEDE_OFFSET UNITYSDK_OFFSET(0x1D7EA340)
+#define ICEDIJHDAIA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E655D10)
+#define ICEDIJHDAIA_FGLGLHDAEDE_OFFSET UNITYSDK_OFFSET(0x1E62D350)
 
-inline static constexpr unsigned int ICEDIJHDAIA_TypeDefinitionIndex = 37441;
+inline static constexpr unsigned int ICEDIJHDAIA_TypeDefinitionIndex = 38101;
 
 	class ICEDIJHDAIA : public ::System::Object
 	{

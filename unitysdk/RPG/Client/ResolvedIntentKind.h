@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ResolvedIntentKind_TypeDefinitionIndex = 63576;
+	inline static constexpr unsigned int ResolvedIntentKind_TypeDefinitionIndex = 64754;
 
 	enum class ResolvedIntentKind : ::System::Int32
 	{

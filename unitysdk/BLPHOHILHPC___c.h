@@ -5,29 +5,29 @@ class GDBCOMIAEDD;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define BLPHOHILHPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC417650)
-#define BLPHOHILHPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC417690)
-#define BLPHOHILHPC___C__ISTOOUNIFORM_B__16_0_OFFSET UNITYSDK_OFFSET(0xC4176C0)
-#define BLPHOHILHPC___C__TRYGENERATE_B__13_0_OFFSET UNITYSDK_OFFSET(0xC4176A0)
+#define BLPHOHILHPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAF3FF0)
+#define BLPHOHILHPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF4030)
+#define BLPHOHILHPC___C__ISTOOUNIFORM_B__16_0_OFFSET UNITYSDK_OFFSET(0xCAF4060)
+#define BLPHOHILHPC___C__TRYGENERATE_B__13_0_OFFSET UNITYSDK_OFFSET(0xCAF4040)
 
-inline static constexpr unsigned int BLPHOHILHPC___c_TypeDefinitionIndex = 80638;
+inline static constexpr unsigned int BLPHOHILHPC___c_TypeDefinitionIndex = 82219;
 
 	class BLPHOHILHPC___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Single, ::System::Single>** StaticGet___9__16_0()
 		{
-			return (::System::Func_2<::System::Single, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71780);
+			return (::System::Func_2<::System::Single, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63670);
 		}
 
 		static ::System::Func_2<::GDBCOMIAEDD*, ::System::Single>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::GDBCOMIAEDD*, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71788);
+			return (::System::Func_2<::GDBCOMIAEDD*, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63678);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71790);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63680);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StackAdditivePropertyOp_TypeDefinitionIndex = 16245;
+	inline static constexpr unsigned int StackAdditivePropertyOp_TypeDefinitionIndex = 16615;
 
 	enum class StackAdditivePropertyOp : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define OEMPEILLFCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6EAB30)
-#define OEMPEILLFCM_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xC6EAA80)
+#define OEMPEILLFCM_CTOR_OFFSET UNITYSDK_OFFSET(0xCF0A790)
+#define OEMPEILLFCM_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xCF0A6E0)
 
-inline static constexpr unsigned int OEMPEILLFCM_TypeDefinitionIndex = 84040;
+inline static constexpr unsigned int OEMPEILLFCM_TypeDefinitionIndex = 86700;
 
 	class OEMPEILLFCM : public ::System::Object
 	{

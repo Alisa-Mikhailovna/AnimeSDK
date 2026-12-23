@@ -5,23 +5,23 @@ class ENDEAPMHAOI;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define PCOECPCKLEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D96D9B0)
-#define PCOECPCKLEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96D9F0)
-#define PCOECPCKLEG___C__REMOVEENDBUFFS_B__8_0_OFFSET UNITYSDK_OFFSET(0x1D96DA00)
+#define PCOECPCKLEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7B1290)
+#define PCOECPCKLEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B12D0)
+#define PCOECPCKLEG___C__REMOVEENDBUFFS_B__8_0_OFFSET UNITYSDK_OFFSET(0x1E7B12E0)
 
-inline static constexpr unsigned int PCOECPCKLEG___c_TypeDefinitionIndex = 38216;
+inline static constexpr unsigned int PCOECPCKLEG___c_TypeDefinitionIndex = 38876;
 
 	class PCOECPCKLEG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14870);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69A60);
 		}
 
 		static ::System::Predicate_1<::ENDEAPMHAOI*>** StaticGet___9__8_0()
 		{
-			return (::System::Predicate_1<::ENDEAPMHAOI*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14878);
+			return (::System::Predicate_1<::ENDEAPMHAOI*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69A68);
 		}
 
 		static ::System::Void _cctor()

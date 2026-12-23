@@ -8,22 +8,22 @@
 #include "unitysdk/UnityEngine/Vector3Int.h"
 class AFOAMOJGBFC;
 
-#define GCCABICIFBN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC3F5D0)
-#define GCCABICIFBN_GHHOOCLEENA_OFFSET UNITYSDK_OFFSET(0x1DC3F590)
+#define GCCABICIFBN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAAE550)
+#define GCCABICIFBN_GHHOOCLEENA_OFFSET UNITYSDK_OFFSET(0x1EAAE510)
 
-inline static constexpr unsigned int GCCABICIFBN_TypeDefinitionIndex = 43475;
+inline static constexpr unsigned int GCCABICIFBN_TypeDefinitionIndex = 44123;
 
 	class GCCABICIFBN : public ::System::Object
 	{
 	public:
-		::AFOAMOJGBFC* CEOOOMFMKFO; // 0x10
-		::RPG::Client::LittleGame::TimelineControlGameWorld_LevelCell IDALAPNIBNC; // 0x18
-		::RPG::Client::LittleGame::ETimelineControlGameLevelFloor MIAFMBHCMOG; // 0x38
-		::UnityEngine::Vector3Int NHJHOGFKNNA; // 0x3C
-		::UnityEngine::Vector3Int BBFOLEOPPPL; // 0x48
-		::System::Single IJDBBLIFBMM; // 0x54
-		::UnityEngine::Vector2Int EOICNLEGJKN; // 0x58
-		::RPG::Client::LittleGame::ETimelineControlGameLevelRotation KCCKBDKEMDC; // 0x60
+		::RPG::Client::LittleGame::TimelineControlGameWorld_LevelCell IDALAPNIBNC; // 0x10
+		::AFOAMOJGBFC* CEOOOMFMKFO; // 0x30
+		::UnityEngine::Vector3Int NHJHOGFKNNA; // 0x38
+		::UnityEngine::Vector3Int BBFOLEOPPPL; // 0x44
+		::UnityEngine::Vector2Int EOICNLEGJKN; // 0x50
+		::RPG::Client::LittleGame::ETimelineControlGameLevelRotation KCCKBDKEMDC; // 0x58
+		::System::Single IJDBBLIFBMM; // 0x5C
+		::RPG::Client::LittleGame::ETimelineControlGameLevelFloor MIAFMBHCMOG; // 0x60
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCCABICIFBN_CTOR_OFFSET))(this);

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color32.h"
 
-#define UNITYENGINE_UI_RAMPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x207B2350)
+#define UNITYENGINE_UI_RAMPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x216A9190)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int RampData_TypeDefinitionIndex = 6814;
+	inline static constexpr unsigned int RampData_TypeDefinitionIndex = 6827;
 
 	class RampData : public ::System::Object
 	{

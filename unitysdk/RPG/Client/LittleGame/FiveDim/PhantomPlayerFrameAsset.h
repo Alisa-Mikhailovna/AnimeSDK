@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace RPG::Client::LittleGame::FiveDim { class PhantomPlayerRecordFrames; }
 
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_PHANTOMPLAYERFRAMEASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCA030)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_PHANTOMPLAYERFRAMEASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA24560)
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PhantomPlayerFrameAsset_TypeDefinitionIndex = 44567;
+	inline static constexpr unsigned int PhantomPlayerFrameAsset_TypeDefinitionIndex = 45225;
 
 	class PhantomPlayerFrameAsset : public ::UnityEngine::ScriptableObject
 	{

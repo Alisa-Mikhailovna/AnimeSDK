@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimEvilSmileStateOverrideConfig; }
 
-#define RPG_GAMECORE_FIVEDIMEVILSMILESTATEOVERRIDECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8CA030)
-#define RPG_GAMECORE_FIVEDIMEVILSMILESTATEOVERRIDECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C9EF0)
+#define RPG_GAMECORE_FIVEDIMEVILSMILESTATEOVERRIDECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F75DD40)
+#define RPG_GAMECORE_FIVEDIMEVILSMILESTATEOVERRIDECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F75DC00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimEvilSmileStateOverrideConfig_TypeDefinitionIndex = 18744;
+	inline static constexpr unsigned int FiveDimEvilSmileStateOverrideConfig_TypeDefinitionIndex = 19364;
 
 	class FiveDimEvilSmileStateOverrideConfig : public ::RPG::GameCore::JsonConfig
 	{

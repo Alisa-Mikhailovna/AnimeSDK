@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class OfflineCullingIndex; }
 namespace RPG::GameCore { class OfflineCullingLod; }
 
-#define RPG_GAMECORE_OFFLINECULLINGLOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF9010)
-#define RPG_GAMECORE_OFFLINECULLINGLOD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF8EF0)
+#define RPG_GAMECORE_OFFLINECULLINGLOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A3600)
+#define RPG_GAMECORE_OFFLINECULLINGLOD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A34E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OfflineCullingLod_TypeDefinitionIndex = 19317;
+	inline static constexpr unsigned int OfflineCullingLod_TypeDefinitionIndex = 19944;
 
 	class OfflineCullingLod : public ::RPG::GameCore::JsonConfig
 	{

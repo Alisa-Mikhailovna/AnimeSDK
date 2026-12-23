@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InsertBattlePerform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NFLALMANLAI_CTOR_OFFSET UNITYSDK_OFFSET(0xC472DB0)
-#define NFLALMANLAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC472DE0)
+#define NFLALMANLAI_CTOR_OFFSET UNITYSDK_OFFSET(0xCC196B0)
+#define NFLALMANLAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC196E0)
 
-inline static constexpr unsigned int NFLALMANLAI_TypeDefinitionIndex = 59431;
+inline static constexpr unsigned int NFLALMANLAI_TypeDefinitionIndex = 60565;
 
 	class NFLALMANLAI
 	{

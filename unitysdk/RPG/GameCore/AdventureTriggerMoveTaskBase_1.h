@@ -4,7 +4,7 @@ namespace RPG::Client { class CameraBlendCurve; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureTriggerMoveTaskBase_1_TypeDefinitionIndex = 59165;
+	inline static constexpr unsigned int AdventureTriggerMoveTaskBase_1_TypeDefinitionIndex = 60297;
 
 	template <typename T>
 	class AdventureTriggerMoveTaskBase_1

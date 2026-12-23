@@ -5,11 +5,11 @@ namespace RPG::GameCore { class ByCheckCharacterDie; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DPCENMOOIGE_CTOR_OFFSET UNITYSDK_OFFSET(0x12DF4BD0)
-#define DPCENMOOIGE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12DF4CB0)
-#define DPCENMOOIGE_FEJKOHFHHNN_OFFSET UNITYSDK_OFFSET(0x12DF4EA0)
+#define DPCENMOOIGE_CTOR_OFFSET UNITYSDK_OFFSET(0x144BCE20)
+#define DPCENMOOIGE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x144BCF00)
+#define DPCENMOOIGE_FEJKOHFHHNN_OFFSET UNITYSDK_OFFSET(0x144BD0F0)
 
-inline static constexpr unsigned int DPCENMOOIGE_TypeDefinitionIndex = 59205;
+inline static constexpr unsigned int DPCENMOOIGE_TypeDefinitionIndex = 60337;
 
 	class DPCENMOOIGE
 	{

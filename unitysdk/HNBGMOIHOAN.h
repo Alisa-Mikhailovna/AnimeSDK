@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HNBGMOIHOAN_TypeDefinitionIndex = 33465;
+inline static constexpr unsigned int HNBGMOIHOAN_TypeDefinitionIndex = 34223;
 
 	enum class HNBGMOIHOAN : ::System::Int32
 	{

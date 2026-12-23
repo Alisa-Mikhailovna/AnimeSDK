@@ -4,10 +4,10 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define JDCHCLENBJE_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB904A20)
-#define JDCHCLENBJE_CTOR_OFFSET UNITYSDK_OFFSET(0xB9049C0)
+#define JDCHCLENBJE_CTOR_1_OFFSET UNITYSDK_OFFSET(0xBFE46F0)
+#define JDCHCLENBJE_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE4690)
 
-inline static constexpr unsigned int JDCHCLENBJE_TypeDefinitionIndex = 61924;
+inline static constexpr unsigned int JDCHCLENBJE_TypeDefinitionIndex = 63085;
 
 	class JDCHCLENBJE : public ::System::Exception
 	{

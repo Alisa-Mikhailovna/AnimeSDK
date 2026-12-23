@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_ComboConfig_TypeDefinitionIndex = 47219;
+	inline static constexpr unsigned int MHYSDKC_ComboConfig_TypeDefinitionIndex = 48048;
 
 	class MHYSDKC_ComboConfig : public ::System::Object
 	{

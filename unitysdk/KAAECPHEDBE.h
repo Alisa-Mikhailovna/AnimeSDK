@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsElfRestaurantFarmPlantFull; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KAAECPHEDBE_CTOR_OFFSET UNITYSDK_OFFSET(0xBB53580)
-#define KAAECPHEDBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB535B0)
+#define KAAECPHEDBE_CTOR_OFFSET UNITYSDK_OFFSET(0xC1EFB10)
+#define KAAECPHEDBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1EFB40)
 
-inline static constexpr unsigned int KAAECPHEDBE_TypeDefinitionIndex = 55817;
+inline static constexpr unsigned int KAAECPHEDBE_TypeDefinitionIndex = 56946;
 
 	class KAAECPHEDBE
 	{

@@ -12,13 +12,13 @@ namespace RPG::GameCore { class SkillConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ENPCE07CONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86B700)
-#define RPG_GAMECORE_ENPCE07CONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86B2F0)
-#define RPG_GAMECORE_ENPCE07CONFIG_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x1E86B710)
+#define RPG_GAMECORE_ENPCE07CONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F700580)
+#define RPG_GAMECORE_ENPCE07CONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F700170)
+#define RPG_GAMECORE_ENPCE07CONFIG_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x1F700590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ENpcE07Config_TypeDefinitionIndex = 16684;
+	inline static constexpr unsigned int ENpcE07Config_TypeDefinitionIndex = 17119;
 
 	class ENpcE07Config : public ::RPG::GameCore::JsonConfig
 	{

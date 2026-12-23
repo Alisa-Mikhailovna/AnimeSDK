@@ -7,7 +7,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2MouseJoint_TypeDefinitionIndex = 37643;
+	inline static constexpr unsigned int B2MouseJoint_TypeDefinitionIndex = 38303;
 
 	struct alignas(4) B2MouseJoint
 	{

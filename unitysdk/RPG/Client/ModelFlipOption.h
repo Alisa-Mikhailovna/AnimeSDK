@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ModelFlipOption_TypeDefinitionIndex = 72029;
+	inline static constexpr unsigned int ModelFlipOption_TypeDefinitionIndex = 73242;
 
 	enum class ModelFlipOption : ::System::Int32
 	{

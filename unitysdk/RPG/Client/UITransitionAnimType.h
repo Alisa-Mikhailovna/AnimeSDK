@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UITransitionAnimType_TypeDefinitionIndex = 75246;
+	inline static constexpr unsigned int UITransitionAnimType_TypeDefinitionIndex = 76478;
 
 	enum class UITransitionAnimType : ::System::Int32
 	{

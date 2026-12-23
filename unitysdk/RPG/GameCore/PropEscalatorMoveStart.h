@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class PropEscalatorMoveStart; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPESCALATORMOVESTART_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB638F0)
-#define RPG_GAMECORE_PROPESCALATORMOVESTART_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB63930)
-#define RPG_GAMECORE_PROPESCALATORMOVESTART_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB63890)
+#define RPG_GAMECORE_PROPESCALATORMOVESTART_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3B5D0)
+#define RPG_GAMECORE_PROPESCALATORMOVESTART_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA3B610)
+#define RPG_GAMECORE_PROPESCALATORMOVESTART_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA3B570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropEscalatorMoveStart_TypeDefinitionIndex = 21355;
+	inline static constexpr unsigned int PropEscalatorMoveStart_TypeDefinitionIndex = 22002;
 
 	class PropEscalatorMoveStart : public ::RPG::GameCore::TaskConfig
 	{

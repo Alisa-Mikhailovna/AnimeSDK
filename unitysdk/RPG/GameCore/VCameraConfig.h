@@ -16,14 +16,16 @@ namespace RPG::GameCore { class VCameraShakeV2; }
 namespace RPG::GameCore { class VCameraShotAnimMovementConfig; }
 namespace RPG::GameCore { class VCameraShowTargetEntity; }
 namespace RPG::GameCore { class VCameraStateAdditiveNormalConfig; }
+namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_VCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE8DC00)
-#define RPG_GAMECORE_VCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE8D7A0)
+#define RPG_GAMECORE_VCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD37B70)
+#define RPG_GAMECORE_VCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD37710)
+#define RPG_GAMECORE_VCAMERACONFIG_SHAREBYCOPY_OFFSET UNITYSDK_OFFSET(0x1FD3A450)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraConfig_TypeDefinitionIndex = 16590;
+	inline static constexpr unsigned int VCameraConfig_TypeDefinitionIndex = 17024;
 
 	class VCameraConfig : public ::RPG::GameCore::JsonConfig
 	{
@@ -54,6 +56,11 @@ namespace RPG::GameCore
 		static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::RPG::GameCore::VCameraConfig* a2)
 		{
 			return ((::System::Void(*)(::FCOEMCEDLNL*, ::RPG::GameCore::VCameraConfig*))((::PBYTE)hIl2Cpp + RPG_GAMECORE_VCAMERACONFIG_OJNNBEJLDIJ_OFFSET))(a1, a2);
+		}
+
+		::System::Object* ShareByCopy()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_VCAMERACONFIG_SHAREBYCOPY_OFFSET))(this);
 		}
 
 	};

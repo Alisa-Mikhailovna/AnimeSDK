@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NMLPMPKAPHE_TypeDefinitionIndex = 28422;
+inline static constexpr unsigned int NMLPMPKAPHE_TypeDefinitionIndex = 29140;
 
 	enum class NMLPMPKAPHE : ::System::Int32
 	{

@@ -5,25 +5,25 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD02CF50)
-#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD02CF90)
-#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY___C__CREATEFORHIGHLIGHT_B__0_0_OFFSET UNITYSDK_OFFSET(0xD02CFA0)
+#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD91D690)
+#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD91D6D0)
+#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY___C__CREATEFORHIGHLIGHT_B__0_0_OFFSET UNITYSDK_OFFSET(0xD91D6E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarEducationComparerFactory___c_TypeDefinitionIndex = 63875;
+	inline static constexpr unsigned int AvatarEducationComparerFactory___c_TypeDefinitionIndex = 65052;
 
 	class AvatarEducationComparerFactory___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Boolean>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x56640);
+			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x55B50);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x56648);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x55B58);
 		}
 
 		static ::System::Void _cctor()

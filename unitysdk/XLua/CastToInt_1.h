@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace XLua
 {
-	inline static constexpr unsigned int CastToInt_1_TypeDefinitionIndex = 51307;
+	inline static constexpr unsigned int CastToInt_1_TypeDefinitionIndex = 52386;
 
 	template <typename T>
 	class CastToInt_1 : public ::System::Object

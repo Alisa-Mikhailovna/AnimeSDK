@@ -5,10 +5,10 @@ class KCFOLLEKPGG;
 namespace RPG::Client::BlindBox::Pool { class IPoolContents; }
 namespace RPG::Client::Pet::BlindBox { class IBlindBoxPetRepository; }
 
-#define FHKIHEIDKMJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x166A2060)
-#define FHKIHEIDKMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x166A2000)
+#define FHKIHEIDKMJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x171D3240)
+#define FHKIHEIDKMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x171D31E0)
 
-inline static constexpr unsigned int FHKIHEIDKMJ_TypeDefinitionIndex = 77266;
+inline static constexpr unsigned int FHKIHEIDKMJ_TypeDefinitionIndex = 78510;
 
 	class FHKIHEIDKMJ : public ::System::Object
 	{

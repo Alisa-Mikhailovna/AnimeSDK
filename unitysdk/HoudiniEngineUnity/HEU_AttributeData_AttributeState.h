@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_AttributeData_AttributeState_TypeDefinitionIndex = 41399;
+	inline static constexpr unsigned int HEU_AttributeData_AttributeState_TypeDefinitionIndex = 42057;
 
 	enum class HEU_AttributeData_AttributeState : ::System::Int32
 	{

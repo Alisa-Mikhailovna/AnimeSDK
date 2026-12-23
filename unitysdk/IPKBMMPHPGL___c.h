@@ -4,23 +4,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define IPKBMMPHPGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D6E5560)
-#define IPKBMMPHPGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6E55A0)
-#define IPKBMMPHPGL___C___TRYCREATECHIPSPREDICATETRACKER_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D6E55B0)
+#define IPKBMMPHPGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5284E0)
+#define IPKBMMPHPGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E528520)
+#define IPKBMMPHPGL___C___TRYCREATECHIPSPREDICATETRACKER_B__2_0_OFFSET UNITYSDK_OFFSET(0x1E528530)
 
-inline static constexpr unsigned int IPKBMMPHPGL___c_TypeDefinitionIndex = 42811;
+inline static constexpr unsigned int IPKBMMPHPGL___c_TypeDefinitionIndex = 43456;
 
 	class IPKBMMPHPGL___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10180);
-		}
-
 		static ::System::Func_2<::System::Int32, ::System::UInt32>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10188);
+			return (::System::Func_2<::System::Int32, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55290);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55298);
 		}
 
 		static ::System::Void _cctor()

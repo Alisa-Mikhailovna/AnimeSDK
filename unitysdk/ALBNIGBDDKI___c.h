@@ -6,41 +6,41 @@ namespace RPG::Client::Challenge::Tierce { class ChallengeTierceSessionStageResu
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define ALBNIGBDDKI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x163CDE20)
-#define ALBNIGBDDKI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x163CDE60)
-#define ALBNIGBDDKI___C___CREATEFORDEFAULT_B__1_0_OFFSET UNITYSDK_OFFSET(0x163CDE70)
-#define ALBNIGBDDKI___C___CREATEFORMEMORY_B__2_1_OFFSET UNITYSDK_OFFSET(0x163CDEC0)
-#define ALBNIGBDDKI___C___CREATEFORSTORY_B__3_6_OFFSET UNITYSDK_OFFSET(0x163CDF10)
-#define ALBNIGBDDKI___C___CREATEFORSTORY_B__3_7_OFFSET UNITYSDK_OFFSET(0x163CE010)
+#define ALBNIGBDDKI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D43BD0)
+#define ALBNIGBDDKI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16D43C10)
+#define ALBNIGBDDKI___C___CREATEFORDEFAULT_B__1_0_OFFSET UNITYSDK_OFFSET(0x16D43C20)
+#define ALBNIGBDDKI___C___CREATEFORMEMORY_B__2_1_OFFSET UNITYSDK_OFFSET(0x16D43C70)
+#define ALBNIGBDDKI___C___CREATEFORSTORY_B__3_6_OFFSET UNITYSDK_OFFSET(0x16D43CC0)
+#define ALBNIGBDDKI___C___CREATEFORSTORY_B__3_7_OFFSET UNITYSDK_OFFSET(0x16D43DC0)
 
-inline static constexpr unsigned int ALBNIGBDDKI___c_TypeDefinitionIndex = 84347;
+inline static constexpr unsigned int ALBNIGBDDKI___c_TypeDefinitionIndex = 87019;
 
 	class ALBNIGBDDKI___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::DCKGNOHECDC*, ::System::Int32>** StaticGet___9__3_6()
+		static ::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>** StaticGet___9__2_1()
 		{
-			return (::System::Func_2<::DCKGNOHECDC*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50A00);
+			return (::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34C80);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50A08);
-		}
-
-		static ::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>** StaticGet___9__2_1()
-		{
-			return (::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50A10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34C88);
 		}
 
 		static ::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50A18);
+			return (::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34C90);
+		}
+
+		static ::System::Func_2<::DCKGNOHECDC*, ::System::Int32>** StaticGet___9__3_6()
+		{
+			return (::System::Func_2<::DCKGNOHECDC*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34C98);
 		}
 
 		static ::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>** StaticGet___9__3_7()
 		{
-			return (::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50A20);
+			return (::System::Func_2<::DCKGNOHECDC*, ::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34CA0);
 		}
 
 		static ::System::Void _cctor()

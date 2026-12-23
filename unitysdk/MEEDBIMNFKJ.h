@@ -3,10 +3,10 @@
 class MDGGNPMMCCN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MEEDBIMNFKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC16F040)
-#define MEEDBIMNFKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC16F070)
+#define MEEDBIMNFKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F1560)
+#define MEEDBIMNFKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8F1590)
 
-inline static constexpr unsigned int MEEDBIMNFKJ_TypeDefinitionIndex = 53999;
+inline static constexpr unsigned int MEEDBIMNFKJ_TypeDefinitionIndex = 55128;
 
 	class MEEDBIMNFKJ
 	{

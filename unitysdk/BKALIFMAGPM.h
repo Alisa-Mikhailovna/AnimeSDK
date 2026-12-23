@@ -7,17 +7,17 @@ class BKALIFMAGPM;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MeshBound; }
 
-#define BKALIFMAGPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C4CF0)
-#define BKALIFMAGPM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9C4B30)
+#define BKALIFMAGPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F81D1F0)
+#define BKALIFMAGPM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F81D030)
 
-inline static constexpr unsigned int BKALIFMAGPM_TypeDefinitionIndex = 16979;
+inline static constexpr unsigned int BKALIFMAGPM_TypeDefinitionIndex = 17594;
 
 	class BKALIFMAGPM : public ::RPG::GameCore::JsonConfig
 	{
 	public:
 		::RPG::GameCore::MeshBound* PAMFCEDOEMO; // 0x10
-		::Il2CppArray<::System::UInt32>* PAEPOONBKAD; // 0x18
-		::Il2CppArray<::BMAGJGLPIIF>* OCHDMBJBIIC; // 0x20
+		::Il2CppArray<::BMAGJGLPIIF>* OCHDMBJBIIC; // 0x18
+		::Il2CppArray<::System::UInt32>* PAEPOONBKAD; // 0x20
 		::RPG::MVector3 EEBDABHHABC; // 0x28
 		::System::Void _ctor()
 		{

@@ -4,10 +4,10 @@
 class AEHGOOCDHCE;
 namespace RPG::GameCore { class LittleGameEntityVarConfig; }
 
-#define LNFBDONBEOG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAC8550)
-#define LNFBDONBEOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAC85B0)
+#define LNFBDONBEOG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E9186C0)
+#define LNFBDONBEOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E918720)
 
-inline static constexpr unsigned int LNFBDONBEOG_TypeDefinitionIndex = 44321;
+inline static constexpr unsigned int LNFBDONBEOG_TypeDefinitionIndex = 44979;
 
 	class LNFBDONBEOG : public ::System::Object
 	{

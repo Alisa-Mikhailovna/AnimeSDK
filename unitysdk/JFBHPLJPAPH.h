@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsRebuiltSummonUnit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFBHPLJPAPH_CTOR_OFFSET UNITYSDK_OFFSET(0xB98F260)
-#define JFBHPLJPAPH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB98F290)
+#define JFBHPLJPAPH_CTOR_OFFSET UNITYSDK_OFFSET(0xC072E70)
+#define JFBHPLJPAPH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC072EA0)
 
-inline static constexpr unsigned int JFBHPLJPAPH_TypeDefinitionIndex = 55846;
+inline static constexpr unsigned int JFBHPLJPAPH_TypeDefinitionIndex = 56975;
 
 	class JFBHPLJPAPH
 	{

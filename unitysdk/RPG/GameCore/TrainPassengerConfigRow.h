@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPassengerConfigRow; }
 
-#define RPG_GAMECORE_TRAINPASSENGERCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE49970)
-#define RPG_GAMECORE_TRAINPASSENGERCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE49860)
+#define RPG_GAMECORE_TRAINPASSENGERCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF37C0)
+#define RPG_GAMECORE_TRAINPASSENGERCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCF36B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPassengerConfigRow_TypeDefinitionIndex = 15518;
+	inline static constexpr unsigned int TrainPassengerConfigRow_TypeDefinitionIndex = 15888;
 
 	class TrainPassengerConfigRow : public ::System::Object
 	{

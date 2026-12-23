@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int CompressionLevel_TypeDefinitionIndex = 5777;
+	inline static constexpr unsigned int CompressionLevel_TypeDefinitionIndex = 5790;
 
 	enum class CompressionLevel : ::System::Int32
 	{

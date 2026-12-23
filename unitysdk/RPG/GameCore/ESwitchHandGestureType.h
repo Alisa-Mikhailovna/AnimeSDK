@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ESwitchHandGestureType_TypeDefinitionIndex = 10539;
+	inline static constexpr unsigned int ESwitchHandGestureType_TypeDefinitionIndex = 10830;
 
 	enum class ESwitchHandGestureType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChimeraDuelEnterShowcaseBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GJPGIBAFBEC_CTOR_OFFSET UNITYSDK_OFFSET(0x169BF520)
-#define GJPGIBAFBEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169BF550)
+#define GJPGIBAFBEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1751E970)
+#define GJPGIBAFBEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1751E9A0)
 
-inline static constexpr unsigned int GJPGIBAFBEC_TypeDefinitionIndex = 59260;
+inline static constexpr unsigned int GJPGIBAFBEC_TypeDefinitionIndex = 60392;
 
 	class GJPGIBAFBEC
 	{

@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_InputCurveMethod_TypeDefinitionIndex = 41440;
+	inline static constexpr unsigned int HAPI_InputCurveMethod_TypeDefinitionIndex = 42098;
 
 	enum class HAPI_InputCurveMethod : ::System::Int32
 	{

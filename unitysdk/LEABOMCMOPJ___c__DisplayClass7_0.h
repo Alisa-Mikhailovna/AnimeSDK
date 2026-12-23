@@ -7,18 +7,18 @@ class KNOOGHJPPBL;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LEABOMCMOPJ___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBEDFAE0)
-#define LEABOMCMOPJ___C__DISPLAYCLASS7_0___GETBUFFEDAVATARDISPLAYDATA_B__0_OFFSET UNITYSDK_OFFSET(0xBEDFB50)
+#define LEABOMCMOPJ___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC62EDE0)
+#define LEABOMCMOPJ___C__DISPLAYCLASS7_0___GETBUFFEDAVATARDISPLAYDATA_B__0_OFFSET UNITYSDK_OFFSET(0xC62EE50)
 
-inline static constexpr unsigned int LEABOMCMOPJ___c__DisplayClass7_0_TypeDefinitionIndex = 64048;
+inline static constexpr unsigned int LEABOMCMOPJ___c__DisplayClass7_0_TypeDefinitionIndex = 65225;
 
 	class LEABOMCMOPJ___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
 		::KNOOGHJPPBL* obtainedAvatarService; // 0x10
-		::OIPMNNAHIFP identifier; // 0x18
-		::System::Boolean obtained; // 0x1C
+		::System::Boolean obtained; // 0x18
 		::System::Byte _padding0[0x3];
+		::OIPMNNAHIFP identifier; // 0x1C
 		::DNFDBKCPBNM roleIdentifier; // 0x20
 		::System::Void _ctor()
 		{

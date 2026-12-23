@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define NEWTONSOFT_JSON_JSONCONVERTERCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D51E5C0)
+#define NEWTONSOFT_JSON_JSONCONVERTERCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E35D730)
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonConverterCollection_TypeDefinitionIndex = 9623;
+	inline static constexpr unsigned int JsonConverterCollection_TypeDefinitionIndex = 9752;
 
 	class JsonConverterCollection
 	{

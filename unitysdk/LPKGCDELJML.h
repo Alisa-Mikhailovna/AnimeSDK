@@ -6,18 +6,19 @@ class FCOEMCEDLNL;
 class LPKGCDELJML;
 namespace System { class String; }
 
-#define LPKGCDELJML_CTOR_OFFSET UNITYSDK_OFFSET(0x1E329950)
-#define LPKGCDELJML_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E329750)
+#define LPKGCDELJML_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1BAEB0)
+#define LPKGCDELJML_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1BACB0)
 
-inline static constexpr unsigned int LPKGCDELJML_TypeDefinitionIndex = 11309;
+inline static constexpr unsigned int LPKGCDELJML_TypeDefinitionIndex = 11641;
 
 	class LPKGCDELJML : public ::System::Object
 	{
 	public:
 		::System::String* OLOIFNNLKJP; // 0x10
 		::System::String* BDACPPLKLGL; // 0x18
-		::RPG::Client::TextID OENAMINOLLF; // 0x20
-		::System::UInt32 KJCGGEPHCMC; // 0x30
+		::System::UInt32 KJCGGEPHCMC; // 0x20
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID OENAMINOLLF; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LPKGCDELJML_CTOR_OFFSET))(this);

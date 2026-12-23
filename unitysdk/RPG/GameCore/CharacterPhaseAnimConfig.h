@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CharacterPhaseAnimConfig; }
 namespace RPG::GameCore { class ModifierBehaviorVisual; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERPHASEANIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E786DF0)
-#define RPG_GAMECORE_CHARACTERPHASEANIMCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E786E00)
-#define RPG_GAMECORE_CHARACTERPHASEANIMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E77C3D0)
+#define RPG_GAMECORE_CHARACTERPHASEANIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F635820)
+#define RPG_GAMECORE_CHARACTERPHASEANIMCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F635830)
+#define RPG_GAMECORE_CHARACTERPHASEANIMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F62AFF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterPhaseAnimConfig_TypeDefinitionIndex = 18363;
+	inline static constexpr unsigned int CharacterPhaseAnimConfig_TypeDefinitionIndex = 18983;
 
 	class CharacterPhaseAnimConfig : public ::RPG::GameCore::CharacterReactionAnimConfig
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HOGGFNELOEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6B41D0)
-#define HOGGFNELOEL_OGFHOGEFBJF_OFFSET UNITYSDK_OFFSET(0x1D6B4090)
+#define HOGGFNELOEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4F72E0)
+#define HOGGFNELOEL_OGFHOGEFBJF_OFFSET UNITYSDK_OFFSET(0x1E4F71A0)
 
-inline static constexpr unsigned int HOGGFNELOEL_TypeDefinitionIndex = 42582;
+inline static constexpr unsigned int HOGGFNELOEL_TypeDefinitionIndex = 43227;
 
 	class HOGGFNELOEL : public ::System::Object
 	{

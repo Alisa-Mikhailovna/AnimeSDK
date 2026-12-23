@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ModifyActivityElationPower; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFYACTIVITYELATIONPOWER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAAA2A0)
-#define RPG_GAMECORE_MODIFYACTIVITYELATIONPOWER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAAA2B0)
-#define RPG_GAMECORE_MODIFYACTIVITYELATIONPOWER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAAA270)
+#define RPG_GAMECORE_MODIFYACTIVITYELATIONPOWER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F954850)
+#define RPG_GAMECORE_MODIFYACTIVITYELATIONPOWER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F954860)
+#define RPG_GAMECORE_MODIFYACTIVITYELATIONPOWER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F954820)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifyActivityElationPower_TypeDefinitionIndex = 23578;
+	inline static constexpr unsigned int ModifyActivityElationPower_TypeDefinitionIndex = 24226;
 
 	class ModifyActivityElationPower : public ::RPG::GameCore::TaskConfig
 	{

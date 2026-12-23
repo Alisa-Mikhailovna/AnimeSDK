@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class CBHMKEHIDCA;
 
-#define LFFAJPMHLMD___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF366E0)
-#define LFFAJPMHLMD___C__DISPLAYCLASS4_0___ONTICKIMPLEMENT_B__0_OFFSET UNITYSDK_OFFSET(0x1FF36DF0)
+#define LFFAJPMHLMD___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x20E23F70)
+#define LFFAJPMHLMD___C__DISPLAYCLASS4_0___ONTICKIMPLEMENT_B__0_OFFSET UNITYSDK_OFFSET(0x20E249A0)
 
-inline static constexpr unsigned int LFFAJPMHLMD___c__DisplayClass4_0_TypeDefinitionIndex = 45279;
+inline static constexpr unsigned int LFFAJPMHLMD___c__DisplayClass4_0_TypeDefinitionIndex = 46072;
 
 	class LFFAJPMHLMD___c__DisplayClass4_0 : public ::System::Object
 	{

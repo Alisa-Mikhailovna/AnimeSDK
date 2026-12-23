@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define KNBOLECFCEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB5A50)
+#define KNBOLECFCEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E905C30)
 
-inline static constexpr unsigned int KNBOLECFCEF_TypeDefinitionIndex = 44814;
+inline static constexpr unsigned int KNBOLECFCEF_TypeDefinitionIndex = 45511;
 
 	class KNBOLECFCEF : public ::System::Object
 	{

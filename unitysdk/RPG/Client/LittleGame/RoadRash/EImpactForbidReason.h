@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int EImpactForbidReason_TypeDefinitionIndex = 43895;
+	inline static constexpr unsigned int EImpactForbidReason_TypeDefinitionIndex = 44553;
 
 	enum class EImpactForbidReason : ::System::Int32
 	{

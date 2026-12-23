@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SelectMissionItemConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SELECTMISSIONITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9EC70)
-#define RPG_GAMECORE_SELECTMISSIONITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9EAC0)
+#define RPG_GAMECORE_SELECTMISSIONITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB45FC0)
+#define RPG_GAMECORE_SELECTMISSIONITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB45E10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SelectMissionItemConfig_TypeDefinitionIndex = 20781;
+	inline static constexpr unsigned int SelectMissionItemConfig_TypeDefinitionIndex = 21428;
 
 	class SelectMissionItemConfig : public ::RPG::GameCore::JsonConfig
 	{

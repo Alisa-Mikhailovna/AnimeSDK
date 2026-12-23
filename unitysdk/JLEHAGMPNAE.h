@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RtTargetMapMoveTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JLEHAGMPNAE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA65BD0)
-#define JLEHAGMPNAE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xBA65BF0)
+#define JLEHAGMPNAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC153EB0)
+#define JLEHAGMPNAE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC153ED0)
 
-inline static constexpr unsigned int JLEHAGMPNAE_TypeDefinitionIndex = 54972;
+inline static constexpr unsigned int JLEHAGMPNAE_TypeDefinitionIndex = 56101;
 
 	class JLEHAGMPNAE
 	{

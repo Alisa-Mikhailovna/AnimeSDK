@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ControlType_TypeDefinitionIndex = 60557;
+	inline static constexpr unsigned int ControlType_TypeDefinitionIndex = 61693;
 
 	enum class ControlType : ::System::Int32
 	{

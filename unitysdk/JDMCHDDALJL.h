@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define JDMCHDDALJL_CTOR_OFFSET UNITYSDK_OFFSET(0xB91EC50)
-#define JDMCHDDALJL_INTERP_OFFSET UNITYSDK_OFFSET(0xB91ECC0)
+#define JDMCHDDALJL_CTOR_OFFSET UNITYSDK_OFFSET(0xBFFFD10)
+#define JDMCHDDALJL_INTERP_OFFSET UNITYSDK_OFFSET(0xBFFFD80)
 
-inline static constexpr unsigned int JDMCHDDALJL_TypeDefinitionIndex = 76162;
+inline static constexpr unsigned int JDMCHDDALJL_TypeDefinitionIndex = 77394;
 
 	class JDMCHDDALJL
 	{

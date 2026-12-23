@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LIIKKFCKALK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E2F38E0)
-#define LIIKKFCKALK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2F4430)
-#define LIIKKFCKALK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E2F3C80)
-#define LIIKKFCKALK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E2F3920)
-#define LIIKKFCKALK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E2F4170)
-#define LIIKKFCKALK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E2F3D20)
-#define LIIKKFCKALK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E2F3D70)
-#define LIIKKFCKALK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E2F3B50)
-#define LIIKKFCKALK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E2F4110)
-#define LIIKKFCKALK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E2F42E0)
-#define LIIKKFCKALK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E2F3BE0)
-#define LIIKKFCKALK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E2F4090)
+#define LIIKKFCKALK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F184010)
+#define LIIKKFCKALK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F184B60)
+#define LIIKKFCKALK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1843B0)
+#define LIIKKFCKALK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F184050)
+#define LIIKKFCKALK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1848A0)
+#define LIIKKFCKALK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F184450)
+#define LIIKKFCKALK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1844A0)
+#define LIIKKFCKALK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F184280)
+#define LIIKKFCKALK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F184840)
+#define LIIKKFCKALK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F184A10)
+#define LIIKKFCKALK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F184310)
+#define LIIKKFCKALK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1847C0)
 
-inline static constexpr unsigned int LIIKKFCKALK_TypeDefinitionIndex = 15364;
+inline static constexpr unsigned int LIIKKFCKALK_TypeDefinitionIndex = 15734;
 
 	class LIIKKFCKALK : public ::System::Object
 	{
 	public:
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0x3EE20);
+		}
+
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::SummonUnitDataRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::SummonUnitDataRow*>**)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0x332C0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::SummonUnitDataRow*>**)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0x3EE28);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0x332C8);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0x332D0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0x3EE30);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0xAD80);
+			return (::System::Byte*)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0xE970);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0xAD81);
+			return (::System::Boolean*)UnitySDK::FromName("", "LIIKKFCKALK")->GetStaticField(0xE971);
 		}
 
 		static ::System::Void _cctor()

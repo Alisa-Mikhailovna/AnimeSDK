@@ -4,11 +4,11 @@
 class HPCKCJDCNFM;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LITTLEGAME_TIMELINECONTROLGAMEWORLDLEVELGRID_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCF10)
+#define RPG_CLIENT_LITTLEGAME_TIMELINECONTROLGAMEWORLDLEVELGRID_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA27490)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TimelineControlGameWorldLevelGrid_TypeDefinitionIndex = 43494;
+	inline static constexpr unsigned int TimelineControlGameWorldLevelGrid_TypeDefinitionIndex = 44142;
 
 	class TimelineControlGameWorldLevelGrid : public ::System::Object
 	{

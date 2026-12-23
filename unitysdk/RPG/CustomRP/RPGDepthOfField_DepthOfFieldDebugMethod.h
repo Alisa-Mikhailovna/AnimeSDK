@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGDepthOfField_DepthOfFieldDebugMethod_TypeDefinitionIndex = 38731;
+	inline static constexpr unsigned int RPGDepthOfField_DepthOfFieldDebugMethod_TypeDefinitionIndex = 39391;
 
 	enum class RPGDepthOfField_DepthOfFieldDebugMethod : ::System::Int32
 	{

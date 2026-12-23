@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsMessageItemType_TypeDefinitionIndex = 83213;
+	inline static constexpr unsigned int LimaoNewsMessageItemType_TypeDefinitionIndex = 85121;
 
 	enum class LimaoNewsMessageItemType : ::System::Int32
 	{

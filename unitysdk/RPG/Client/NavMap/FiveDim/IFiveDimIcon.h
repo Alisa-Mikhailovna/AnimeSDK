@@ -3,7 +3,7 @@
 
 namespace RPG::Client::NavMap::FiveDim
 {
-	inline static constexpr unsigned int IFiveDimIcon_TypeDefinitionIndex = 76799;
+	inline static constexpr unsigned int IFiveDimIcon_TypeDefinitionIndex = 78043;
 
 	class IFiveDimIcon
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define ICOHAPENNHF_SEGMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x13290)
-#define ICOHAPENNHF_SEGMENT_GET_CENTER_OFFSET UNITYSDK_OFFSET(0x3055D30)
+#define ICOHAPENNHF_SEGMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x15A90)
+#define ICOHAPENNHF_SEGMENT_GET_CENTER_OFFSET UNITYSDK_OFFSET(0x307FE50)
 
-inline static constexpr unsigned int ICOHAPENNHF_Segment_TypeDefinitionIndex = 71283;
+inline static constexpr unsigned int ICOHAPENNHF_Segment_TypeDefinitionIndex = 72489;
 
 	struct alignas(4) ICOHAPENNHF_Segment
 	{

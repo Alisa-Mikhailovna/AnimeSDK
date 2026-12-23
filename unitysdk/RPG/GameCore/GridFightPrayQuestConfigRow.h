@@ -8,29 +8,29 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightPrayQuestConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTPRAYQUESTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94ABD0)
-#define RPG_GAMECORE_GRIDFIGHTPRAYQUESTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E94A620)
+#define RPG_GAMECORE_GRIDFIGHTPRAYQUESTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DAE40)
+#define RPG_GAMECORE_GRIDFIGHTPRAYQUESTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7DA890)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPrayQuestConfigRow_TypeDefinitionIndex = 13583;
+	inline static constexpr unsigned int GridFightPrayQuestConfigRow_TypeDefinitionIndex = 13949;
 
 	class GridFightPrayQuestConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* AcceptJsonPath; // 0x10
 		::Il2CppArray<::RPG::GameCore::FixPoint>* AcceptEffectParamList; // 0x18
-		::System::String* JsonPath; // 0x20
-		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x28
-		::System::UInt32 FinishBonus; // 0x30
-		::System::UInt32 ID; // 0x34
-		::RPG::Client::TextID PrayTitle; // 0x38
-		::System::UInt32 AcceptBonus; // 0x48
-		::RPG::GameCore::GridFightPrayType PrayType; // 0x4C
-		::System::UInt32 FinishWayID; // 0x50
-		::System::UInt32 Progress; // 0x54
-		::RPG::Client::TextID PrayDesc; // 0x58
-		::RPG::Client::TextID PrayPriceDesc; // 0x68
+		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x20
+		::System::String* JsonPath; // 0x28
+		::RPG::Client::TextID PrayTitle; // 0x30
+		::RPG::Client::TextID PrayPriceDesc; // 0x40
+		::RPG::Client::TextID PrayDesc; // 0x50
+		::RPG::GameCore::GridFightPrayType PrayType; // 0x60
+		::System::UInt32 AcceptBonus; // 0x64
+		::System::UInt32 FinishWayID; // 0x68
+		::System::UInt32 ID; // 0x6C
+		::System::UInt32 FinishBonus; // 0x70
+		::System::UInt32 Progress; // 0x74
 		::RPG::Client::TextID PrayDisPlayDesc; // 0x78
 		::System::Void _ctor()
 		{

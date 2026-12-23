@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowCableUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MCNIJAKJEBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC135E50)
-#define MCNIJAKJEBL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC135E80)
+#define MCNIJAKJEBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B68B0)
+#define MCNIJAKJEBL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8B68E0)
 
-inline static constexpr unsigned int MCNIJAKJEBL_TypeDefinitionIndex = 59888;
+inline static constexpr unsigned int MCNIJAKJEBL_TypeDefinitionIndex = 61024;
 
 	class MCNIJAKJEBL
 	{

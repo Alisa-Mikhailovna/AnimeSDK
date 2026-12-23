@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GGNKDLAHAGH_TypeDefinitionIndex = 29698;
+inline static constexpr unsigned int GGNKDLAHAGH_TypeDefinitionIndex = 30458;
 
 	enum class GGNKDLAHAGH : ::System::Int32
 	{

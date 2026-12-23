@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin
 {
-	inline static constexpr unsigned int IFateRinServiceProvider_TypeDefinitionIndex = 83311;
+	inline static constexpr unsigned int IFateRinServiceProvider_TypeDefinitionIndex = 85238;
 
 	class IFateRinServiceProvider
 	{

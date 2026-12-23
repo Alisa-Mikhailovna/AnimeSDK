@@ -4,18 +4,18 @@
 class FBFKDPMGFNL;
 namespace System { class Object; }
 
-#define FBFKDPMGFNL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F61A380)
-#define FBFKDPMGFNL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F61A3C0)
-#define FBFKDPMGFNL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F61A3D0)
+#define FBFKDPMGFNL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204E9C70)
+#define FBFKDPMGFNL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204E9CB0)
+#define FBFKDPMGFNL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x204E9CC0)
 
-inline static constexpr unsigned int FBFKDPMGFNL___c_TypeDefinitionIndex = 29544;
+inline static constexpr unsigned int FBFKDPMGFNL___c_TypeDefinitionIndex = 30304;
 
 	class FBFKDPMGFNL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56EA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46330);
 		}
 
 		static ::System::Void _cctor()

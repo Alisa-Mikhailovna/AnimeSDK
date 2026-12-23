@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int APMC_CRASH_TypeDefinitionIndex = 47521;
+	inline static constexpr unsigned int APMC_CRASH_TypeDefinitionIndex = 48354;
 
 	class APMC_CRASH : public ::System::Object
 	{

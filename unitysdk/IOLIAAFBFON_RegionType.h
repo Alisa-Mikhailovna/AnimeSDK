@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IOLIAAFBFON_RegionType_TypeDefinitionIndex = 48525;
+inline static constexpr unsigned int IOLIAAFBFON_RegionType_TypeDefinitionIndex = 49371;
 
 	enum class IOLIAAFBFON_RegionType : ::System::Int32
 	{

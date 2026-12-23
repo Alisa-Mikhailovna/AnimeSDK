@@ -9,23 +9,23 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Reflection { class Assembly; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D49F530)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_CREATEPRIMITIVEARRAY_OFFSET UNITYSDK_OFFSET(0x1D49EE70)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_FROMSTRING_OFFSET UNITYSDK_OFFSET(0x1D49F4B0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITARRAYTYPEA_OFFSET UNITYSDK_OFFSET(0x1D49E210)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITCODEA_OFFSET UNITYSDK_OFFSET(0x1D49F310)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITTYPEA_OFFSET UNITYSDK_OFFSET(0x1D49E840)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITTYPECODEA_OFFSET UNITYSDK_OFFSET(0x1D49F0B0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITVALUEA_OFFSET UNITYSDK_OFFSET(0x1D49EEE0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_ISPRIMITIVEARRAY_OFFSET UNITYSDK_OFFSET(0x1D4987F0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_ISWRITEASBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x1D49E1D0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOARRAYTYPE_OFFSET UNITYSDK_OFFSET(0x1D499860)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOCODE_OFFSET UNITYSDK_OFFSET(0x1D498FD0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOCOMTYPE_OFFSET UNITYSDK_OFFSET(0x1D499660)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOPRIMITIVETYPEENUM_OFFSET UNITYSDK_OFFSET(0x1D49E0E0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOTYPECODE_OFFSET UNITYSDK_OFFSET(0x1D49F220)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOTYPE_OFFSET UNITYSDK_OFFSET(0x1D499760)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TYPELENGTH_OFFSET UNITYSDK_OFFSET(0x1D49E1F0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2DEAA0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_CREATEPRIMITIVEARRAY_OFFSET UNITYSDK_OFFSET(0x1E2DE3E0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_FROMSTRING_OFFSET UNITYSDK_OFFSET(0x1E2DEA20)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITARRAYTYPEA_OFFSET UNITYSDK_OFFSET(0x1E2DD780)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITCODEA_OFFSET UNITYSDK_OFFSET(0x1E2DE880)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITTYPEA_OFFSET UNITYSDK_OFFSET(0x1E2DDDB0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITTYPECODEA_OFFSET UNITYSDK_OFFSET(0x1E2DE620)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_INITVALUEA_OFFSET UNITYSDK_OFFSET(0x1E2DE450)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_ISPRIMITIVEARRAY_OFFSET UNITYSDK_OFFSET(0x1E2D7EC0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_ISWRITEASBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x1E2DD740)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOARRAYTYPE_OFFSET UNITYSDK_OFFSET(0x1E2D8F00)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOCODE_OFFSET UNITYSDK_OFFSET(0x1E2D8670)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOCOMTYPE_OFFSET UNITYSDK_OFFSET(0x1E2D8D00)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOPRIMITIVETYPEENUM_OFFSET UNITYSDK_OFFSET(0x1E2DD650)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOTYPECODE_OFFSET UNITYSDK_OFFSET(0x1E2DE790)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TOTYPE_OFFSET UNITYSDK_OFFSET(0x1E2D8E00)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_CONVERTER_TYPELENGTH_OFFSET UNITYSDK_OFFSET(0x1E2DD760)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -34,239 +34,239 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class Converter : public ::System::Object
 	{
 	public:
-		static ::System::Type** StaticGet_typeofDateTimeArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CB60);
-		}
-
-		static ::System::Type** StaticGet_typeofDoubleArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CB68);
-		}
-
-		static ::System::Type** StaticGet_typeofISerializable()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CB70);
-		}
-
-		static ::System::Type** StaticGet_typeofStringArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CB78);
-		}
-
-		static ::System::Type** StaticGet_typeofTypeArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CB80);
-		}
-
-		static ::System::Reflection::Assembly** StaticGet_urtAssembly()
-		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CB88);
-		}
-
-		static ::System::Type** StaticGet_typeofInt32()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CB90);
-		}
-
-		static ::Il2CppArray<::System::TypeCode>** StaticGet_typeCodeA()
-		{
-			return (::Il2CppArray<::System::TypeCode>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CB98);
-		}
-
-		static ::System::Type** StaticGet_typeofConverter()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBA0);
-		}
-
-		static ::System::Type** StaticGet_typeofSByteArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBA8);
-		}
-
-		static ::System::Type** StaticGet_typeofInt64Array()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBB0);
-		}
-
 		static ::System::Type** StaticGet_typeofTimeSpanArray()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBB8);
-		}
-
-		static ::System::Type** StaticGet_typeofInt16()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBC0);
-		}
-
-		static ::System::Type** StaticGet_typeofUInt16Array()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBC8);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E1D0);
 		}
 
 		static ::System::Type** StaticGet_typeofBooleanArray()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBD0);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E1D8);
 		}
 
-		static ::System::Type** StaticGet_typeofInt32Array()
+		static ::System::Type** StaticGet_typeofSByteArray()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBD8);
-		}
-
-		static ::System::String** StaticGet_urtAssemblyString()
-		{
-			return (::System::String**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBE0);
-		}
-
-		static ::System::Type** StaticGet_typeofSingleArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBE8);
-		}
-
-		static ::System::Type** StaticGet_typeofSByte()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBF0);
-		}
-
-		static ::System::Type** StaticGet_typeofDouble()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CBF8);
-		}
-
-		static ::System::Type** StaticGet_typeofObjectArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC00);
-		}
-
-		static ::System::Type** StaticGet_typeofInt16Array()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC08);
-		}
-
-		static ::System::Type** StaticGet_typeofByteArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC10);
-		}
-
-		static ::System::Type** StaticGet_typeofMarshalByRefObject()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC18);
-		}
-
-		static ::System::Type** StaticGet_typeofCharArray()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC20);
-		}
-
-		static ::System::Type** StaticGet_typeofUInt32Array()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC28);
-		}
-
-		static ::System::Type** StaticGet_typeofTimeSpan()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC30);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E1E0);
 		}
 
 		static ::System::Type** StaticGet_typeofUInt16()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC38);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E1E8);
 		}
 
-		static ::System::Type** StaticGet_typeofObject()
+		static ::System::Type** StaticGet_typeofDouble()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC40);
-		}
-
-		static ::Il2CppArray<::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE>** StaticGet_codeA()
-		{
-			return (::Il2CppArray<::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC48);
-		}
-
-		static ::System::Type** StaticGet_typeofUInt32()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC50);
-		}
-
-		static ::System::Type** StaticGet_typeofDateTime()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC58);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E1F0);
 		}
 
 		static ::System::Type** StaticGet_typeofDecimalArray()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC60);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E1F8);
 		}
 
-		static ::System::Type** StaticGet_typeofInt64()
+		static ::System::Type** StaticGet_typeofUInt16Array()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC68);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E200);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_valueA()
+		static ::System::Type** StaticGet_typeofSByte()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC70);
-		}
-
-		static ::Il2CppArray<::System::Type*>** StaticGet_typeA()
-		{
-			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC78);
-		}
-
-		static ::Il2CppArray<::System::Type*>** StaticGet_arrayTypeA()
-		{
-			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC80);
-		}
-
-		static ::System::Type** StaticGet_typeofByte()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC88);
-		}
-
-		static ::System::Type** StaticGet_typeofBoolean()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC90);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E208);
 		}
 
 		static ::System::Type** StaticGet_typeofChar()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CC98);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E210);
 		}
 
-		static ::System::Type** StaticGet_typeofUInt64Array()
+		static ::System::Type** StaticGet_typeofInt16()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CCA0);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E218);
 		}
 
-		static ::System::Type** StaticGet_typeofSingle()
+		static ::System::Type** StaticGet_typeofInt32()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CCA8);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E220);
 		}
 
-		static ::System::Type** StaticGet_typeofString()
+		static ::System::Type** StaticGet_typeofUInt32Array()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CCB0);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E228);
+		}
+
+		static ::System::Type** StaticGet_typeofBoolean()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E230);
+		}
+
+		static ::System::Type** StaticGet_typeofStringArray()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E238);
+		}
+
+		static ::System::Type** StaticGet_typeofDateTime()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E240);
+		}
+
+		static ::System::Type** StaticGet_typeofInt64()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E248);
+		}
+
+		static ::System::Type** StaticGet_typeofTimeSpan()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E250);
+		}
+
+		static ::System::Type** StaticGet_typeofInt32Array()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E258);
+		}
+
+		static ::System::Type** StaticGet_typeofObjectArray()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E260);
 		}
 
 		static ::System::Type** StaticGet_typeofUInt64()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CCB8);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E268);
 		}
 
-		static ::System::Type** StaticGet_typeofSystemVoid()
+		static ::System::Type** StaticGet_typeofCharArray()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CCC0);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E270);
 		}
 
 		static ::System::Type** StaticGet_typeofDecimal()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1CCC8);
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E278);
+		}
+
+		static ::System::Type** StaticGet_typeofByteArray()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E280);
+		}
+
+		static ::Il2CppArray<::System::TypeCode>** StaticGet_typeCodeA()
+		{
+			return (::Il2CppArray<::System::TypeCode>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E288);
+		}
+
+		static ::System::Type** StaticGet_typeofObject()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E290);
+		}
+
+		static ::System::Type** StaticGet_typeofUInt32()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E298);
+		}
+
+		static ::System::Type** StaticGet_typeofByte()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2A0);
+		}
+
+		static ::System::Type** StaticGet_typeofString()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2A8);
+		}
+
+		static ::System::Type** StaticGet_typeofSingle()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2B0);
+		}
+
+		static ::System::Type** StaticGet_typeofDoubleArray()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2B8);
+		}
+
+		static ::System::Type** StaticGet_typeofInt16Array()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2C0);
+		}
+
+		static ::System::String** StaticGet_urtAssemblyString()
+		{
+			return (::System::String**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2C8);
+		}
+
+		static ::System::Reflection::Assembly** StaticGet_urtAssembly()
+		{
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2D0);
+		}
+
+		static ::Il2CppArray<::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE>** StaticGet_codeA()
+		{
+			return (::Il2CppArray<::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2D8);
+		}
+
+		static ::Il2CppArray<::System::Type*>** StaticGet_typeA()
+		{
+			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2E0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_valueA()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2E8);
+		}
+
+		static ::System::Type** StaticGet_typeofConverter()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2F0);
+		}
+
+		static ::System::Type** StaticGet_typeofTypeArray()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E2F8);
+		}
+
+		static ::System::Type** StaticGet_typeofSystemVoid()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E300);
+		}
+
+		static ::Il2CppArray<::System::Type*>** StaticGet_arrayTypeA()
+		{
+			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E308);
+		}
+
+		static ::System::Type** StaticGet_typeofUInt64Array()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E310);
+		}
+
+		static ::System::Type** StaticGet_typeofSingleArray()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E318);
+		}
+
+		static ::System::Type** StaticGet_typeofDateTimeArray()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E320);
+		}
+
+		static ::System::Type** StaticGet_typeofISerializable()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E328);
+		}
+
+		static ::System::Type** StaticGet_typeofMarshalByRefObject()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E330);
+		}
+
+		static ::System::Type** StaticGet_typeofInt64Array()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x1E338);
 		}
 
 		static ::System::Int32* StaticGet_primitiveTypeEnumLength()
 		{
-			return (::System::Int32*)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x5E30);
+			return (::System::Int32*)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "Converter")->GetStaticField(0x7810);
 		}
 
 		static ::System::Void _cctor()

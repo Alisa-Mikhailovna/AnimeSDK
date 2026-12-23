@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CUSTOMRP_ADDVOXELVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xEF4CC90)
+#define RPG_CUSTOMRP_ADDVOXELVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xF944130)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int AddVoxelVolume_TypeDefinitionIndex = 52923;
+	inline static constexpr unsigned int AddVoxelVolume_TypeDefinitionIndex = 54035;
 
 	class AddVoxelVolume : public ::UnityEngine::MonoBehaviour
 	{

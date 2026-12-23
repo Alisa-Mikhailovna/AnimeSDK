@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PKKCLCNFPLE_TypeDefinitionIndex = 28423;
+inline static constexpr unsigned int PKKCLCNFPLE_TypeDefinitionIndex = 29141;
 
 	enum class PKKCLCNFPLE : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		DAKANPJMLEA = 7548,
-		DODAJINHEGA = 7542,
-		LIGGAHEJBCM = 7535,
-		OCFEICNOBPC = 7538,
+		DAKANPJMLEA = 7511,
+		DODAJINHEGA = 7516,
+		OCFEICNOBPC = 7501,
+		LIGGAHEJBCM = 7515,
 	};

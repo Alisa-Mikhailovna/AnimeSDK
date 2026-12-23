@@ -5,10 +5,10 @@
 namespace RPG::Client { class ActivityPanelData; }
 namespace RPG::GameCore { class ActivityPanelRow; }
 
-#define ILKGGEOBKEH_CTOR_OFFSET UNITYSDK_OFFSET(0x1749C040)
-#define ILKGGEOBKEH_OPOLKCHBODB_OFFSET UNITYSDK_OFFSET(0x1749BD80)
+#define ILKGGEOBKEH_CTOR_OFFSET UNITYSDK_OFFSET(0xBE71060)
+#define ILKGGEOBKEH_OPOLKCHBODB_OFFSET UNITYSDK_OFFSET(0xBE70DA0)
 
-inline static constexpr unsigned int ILKGGEOBKEH_TypeDefinitionIndex = 63107;
+inline static constexpr unsigned int ILKGGEOBKEH_TypeDefinitionIndex = 64285;
 
 	class ILKGGEOBKEH : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_COMPASS_CTOR_OFFSET UNITYSDK_OFFSET(0x2071FD40)
+#define UNITYENGINE_COMPASS_CTOR_OFFSET UNITYSDK_OFFSET(0x21615FF0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int Compass_TypeDefinitionIndex = 5792;
+	inline static constexpr unsigned int Compass_TypeDefinitionIndex = 5805;
 
 	class Compass : public ::System::Object
 	{

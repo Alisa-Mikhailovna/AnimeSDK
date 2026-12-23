@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_COMPILERFEATUREREQUIREDATTRIBUTE_984B4B96B59E0A1F_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A4EF0)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_COMPILERFEATUREREQUIREDATTRIBUTE_984B4B96B59E0A1F_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E4240)
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int CompilerFeatureRequiredAttribute_984B4B96B59E0A1F_TypeDefinitionIndex = 36804;
+	inline static constexpr unsigned int CompilerFeatureRequiredAttribute_984B4B96B59E0A1F_TypeDefinitionIndex = 10312;
 
 	class CompilerFeatureRequiredAttribute_984B4B96B59E0A1F : public ::System::Attribute
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelPropStateConfig; }
 
-#define RPG_GAMECORE_LEVELPROPSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0CBB0)
-#define RPG_GAMECORE_LEVELPROPSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA0CA70)
+#define RPG_GAMECORE_LEVELPROPSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B68D0)
+#define RPG_GAMECORE_LEVELPROPSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B6790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPropStateConfig_TypeDefinitionIndex = 17426;
+	inline static constexpr unsigned int LevelPropStateConfig_TypeDefinitionIndex = 18043;
 
 	class LevelPropStateConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KEOAJCCJIAI_TypeDefinitionIndex = 33280;
+inline static constexpr unsigned int KEOAJCCJIAI_TypeDefinitionIndex = 34038;
 
 	enum class KEOAJCCJIAI : ::System::Int32
 	{

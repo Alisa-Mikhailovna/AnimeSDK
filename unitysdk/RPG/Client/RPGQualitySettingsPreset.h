@@ -5,11 +5,11 @@ namespace RPG::Client { class RPGQualitySettingsModel; }
 namespace RPG::Client { class RPGQualitySettingsPerPlatform; }
 namespace RPG::Client { class RPGQualitySettingsPresetDetail; }
 
-#define RPG_CLIENT_RPGQUALITYSETTINGSPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0xE88FD50)
+#define RPG_CLIENT_RPGQUALITYSETTINGSPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0xF245E30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGQualitySettingsPreset_TypeDefinitionIndex = 69887;
+	inline static constexpr unsigned int RPGQualitySettingsPreset_TypeDefinitionIndex = 71089;
 
 	class RPGQualitySettingsPreset : public ::System::Object
 	{

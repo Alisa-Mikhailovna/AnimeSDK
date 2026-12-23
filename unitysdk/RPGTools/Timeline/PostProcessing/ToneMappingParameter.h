@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_TONEMAPPINGPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x106200)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_TONEMAPPINGPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10C140)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int ToneMappingParameter_TypeDefinitionIndex = 49661;
+	inline static constexpr unsigned int ToneMappingParameter_TypeDefinitionIndex = 50523;
 
 	struct alignas(4) ToneMappingParameter
 	{

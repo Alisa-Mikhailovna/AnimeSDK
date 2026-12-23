@@ -11,13 +11,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetHP; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC7B50)
-#define RPG_GAMECORE_SETHP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC7BD0)
-#define RPG_GAMECORE_SETHP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC7AA0)
+#define RPG_GAMECORE_SETHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB6F1A0)
+#define RPG_GAMECORE_SETHP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB6F220)
+#define RPG_GAMECORE_SETHP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB6F0F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetHP_TypeDefinitionIndex = 23048;
+	inline static constexpr unsigned int SetHP_TypeDefinitionIndex = 23696;
 
 	class SetHP : public ::RPG::GameCore::TaskConfig
 	{

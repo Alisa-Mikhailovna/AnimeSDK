@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION4MACNATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CBBB4E0)
-#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION4MACNATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CBBA110)
+#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION4MACNATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9D6CE0)
+#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION4MACNATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1D9D5910)
 
 namespace InControl::NativeDeviceProfiles
 {
-	inline static constexpr unsigned int PlayStation4MacNativeProfile_TypeDefinitionIndex = 42239;
+	inline static constexpr unsigned int PlayStation4MacNativeProfile_TypeDefinitionIndex = 42897;
 
 	class PlayStation4MacNativeProfile : public ::InControl::InputDeviceProfile
 	{

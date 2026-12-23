@@ -6,21 +6,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTraitEffectLayerParamConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTTRAITEFFECTLAYERPARAMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95A6F0)
-#define RPG_GAMECORE_GRIDFIGHTTRAITEFFECTLAYERPARAMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95A480)
+#define RPG_GAMECORE_GRIDFIGHTTRAITEFFECTLAYERPARAMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F834330)
+#define RPG_GAMECORE_GRIDFIGHTTRAITEFFECTLAYERPARAMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8340C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitEffectLayerParamConfigRow_TypeDefinitionIndex = 13803;
+	inline static constexpr unsigned int GridFightTraitEffectLayerParamConfigRow_TypeDefinitionIndex = 14169;
 
 	class GridFightTraitEffectLayerParamConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Double>* DescParamList; // 0x10
-		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x18
-		::RPG::Client::TextID TraitEffectDesc; // 0x20
-		::System::UInt32 Layer; // 0x30
-		::System::UInt32 ID; // 0x34
+		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x10
+		::Il2CppArray<::System::Double>* DescParamList; // 0x18
+		::System::UInt32 ID; // 0x20
+		::System::UInt32 Layer; // 0x24
+		::RPG::Client::TextID TraitEffectDesc; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTTRAITEFFECTLAYERPARAMCONFIGROW_CTOR_OFFSET))(this);

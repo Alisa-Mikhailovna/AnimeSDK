@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InfiniteWaveSortByActivity340; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NJONBPFHKNF_CTOR_OFFSET UNITYSDK_OFFSET(0xC50D530)
-#define NJONBPFHKNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC50D560)
+#define NJONBPFHKNF_CTOR_OFFSET UNITYSDK_OFFSET(0xCCBB540)
+#define NJONBPFHKNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCBB570)
 
-inline static constexpr unsigned int NJONBPFHKNF_TypeDefinitionIndex = 56303;
+inline static constexpr unsigned int NJONBPFHKNF_TypeDefinitionIndex = 57432;
 
 	class NJONBPFHKNF
 	{

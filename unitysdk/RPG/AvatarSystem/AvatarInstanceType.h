@@ -3,7 +3,7 @@
 
 namespace RPG::AvatarSystem
 {
-	inline static constexpr unsigned int AvatarInstanceType_TypeDefinitionIndex = 52979;
+	inline static constexpr unsigned int AvatarInstanceType_TypeDefinitionIndex = 54091;
 
 	enum class AvatarInstanceType : ::System::Int32
 	{

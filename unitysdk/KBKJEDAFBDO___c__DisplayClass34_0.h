@@ -4,10 +4,10 @@
 class KBKJEDAFBDO;
 namespace RPG::Client { class Stage; }
 
-#define KBKJEDAFBDO___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB9B1D0)
-#define KBKJEDAFBDO___C__DISPLAYCLASS34_0___ONREGIONRESUMEUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0xBB9C1A0)
+#define KBKJEDAFBDO___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC27F260)
+#define KBKJEDAFBDO___C__DISPLAYCLASS34_0___ONREGIONRESUMEUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0xC280240)
 
-inline static constexpr unsigned int KBKJEDAFBDO___c__DisplayClass34_0_TypeDefinitionIndex = 61812;
+inline static constexpr unsigned int KBKJEDAFBDO___c__DisplayClass34_0_TypeDefinitionIndex = 62966;
 
 	class KBKJEDAFBDO___c__DisplayClass34_0 : public ::System::Object
 	{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class StageTypePrefabs; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_STAGEPREFABCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED25220)
-#define RPG_GAMECORE_STAGEPREFABCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED25120)
+#define RPG_GAMECORE_STAGEPREFABCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6D010)
+#define RPG_GAMECORE_STAGEPREFABCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6CF10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StagePrefabConfig_TypeDefinitionIndex = 16523;
+	inline static constexpr unsigned int StagePrefabConfig_TypeDefinitionIndex = 16954;
 
 	class StagePrefabConfig : public ::RPG::GameCore::JsonConfig
 	{

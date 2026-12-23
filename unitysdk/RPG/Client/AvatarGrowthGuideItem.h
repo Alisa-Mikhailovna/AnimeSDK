@@ -4,17 +4,17 @@
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define RPG_CLIENT_AVATARGROWTHGUIDEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD04E4A0)
+#define RPG_CLIENT_AVATARGROWTHGUIDEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD93E540)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarGrowthGuideItem_TypeDefinitionIndex = 67462;
+	inline static constexpr unsigned int AvatarGrowthGuideItem_TypeDefinitionIndex = 68654;
 
 	class AvatarGrowthGuideItem : public ::RPG::Client::BaseGrowthGuideItem
 	{
 	public:
-		::System::Func_1<::System::String*>* GetGuideDesc; // 0x20
-		::System::String* ReportMarkString; // 0x28
+		::System::String* ReportMarkString; // 0x20
+		::System::Func_1<::System::String*>* GetGuideDesc; // 0x28
 		::System::Boolean IsAllDone; // 0x30
 		::System::Void _ctor()
 		{

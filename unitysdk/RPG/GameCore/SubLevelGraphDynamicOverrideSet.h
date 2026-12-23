@@ -6,12 +6,12 @@ namespace RPG::GameCore { class SubLevelGraphDynamicFloatOverride; }
 namespace RPG::GameCore { class SubLevelGraphDynamicOverrideSet; }
 namespace RPG::GameCore { class SubLevelGraphDynamicStringOverride; }
 
-#define RPG_GAMECORE_SUBLEVELGRAPHDYNAMICOVERRIDESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDDEDF0)
-#define RPG_GAMECORE_SUBLEVELGRAPHDYNAMICOVERRIDESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDDEC60)
+#define RPG_GAMECORE_SUBLEVELGRAPHDYNAMICOVERRIDESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC88C30)
+#define RPG_GAMECORE_SUBLEVELGRAPHDYNAMICOVERRIDESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC789F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubLevelGraphDynamicOverrideSet_TypeDefinitionIndex = 21055;
+	inline static constexpr unsigned int SubLevelGraphDynamicOverrideSet_TypeDefinitionIndex = 21702;
 
 	class SubLevelGraphDynamicOverrideSet : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,10 +5,10 @@ class BIEHLNBOMFL;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TaskConfig; }
 
-#define BIEHLNBOMFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BAE80)
-#define BIEHLNBOMFL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9BAD30)
+#define BIEHLNBOMFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8125A0)
+#define BIEHLNBOMFL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F812450)
 
-inline static constexpr unsigned int BIEHLNBOMFL_TypeDefinitionIndex = 20210;
+inline static constexpr unsigned int BIEHLNBOMFL_TypeDefinitionIndex = 20838;
 
 	class BIEHLNBOMFL : public ::RPG::GameCore::JsonConfig
 	{

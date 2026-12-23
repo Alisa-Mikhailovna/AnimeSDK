@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/MulticastDelegate.h"
+namespace System { class Action; }
+namespace System { class AsyncCallback; }
+namespace System { class IAsyncResult; }
+namespace System { class Object; }
+namespace UnityEngine::UI { class Button; }
+namespace XLua { class LuaTable; }
+
+#define RPG_CLIENT_DICEYDUNGEON_LUABINDBTNACTION_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xDF78460)
+#define RPG_CLIENT_DICEYDUNGEON_LUABINDBTNACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDF78350)
+#define RPG_CLIENT_DICEYDUNGEON_LUABINDBTNACTION_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xDF784A0)
+#define RPG_CLIENT_DICEYDUNGEON_LUABINDBTNACTION_INVOKE_OFFSET UNITYSDK_OFFSET(0xDF78440)
+
+namespace RPG::Client::DiceyDungeon
+{
+	inline static constexpr unsigned int LuaBindBtnAction_TypeDefinitionIndex = 86385;
+
+	class LuaBindBtnAction : public ::System::MulticastDelegate
+	{
+	public:
+		::System::Void _ctor(::System::Object* a1, ::System::IntPtr a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::IntPtr))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_LUABINDBTNACTION_CTOR_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void Invoke(::XLua::LuaTable* a1, ::UnityEngine::UI::Button* a2, ::System::Action* a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::XLua::LuaTable*, ::UnityEngine::UI::Button*, ::System::Action*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_LUABINDBTNACTION_INVOKE_OFFSET))(this, a1, a2, a3);
+		}
+
+		::System::IAsyncResult* BeginInvoke(::XLua::LuaTable* a1, ::UnityEngine::UI::Button* a2, ::System::Action* a3, ::System::AsyncCallback* a4, ::System::Object* a5)
+		{
+			return ((::System::IAsyncResult*(*)(::PVOID, ::XLua::LuaTable*, ::UnityEngine::UI::Button*, ::System::Action*, ::System::AsyncCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_LUABINDBTNACTION_BEGININVOKE_OFFSET))(this, a1, a2, a3, a4, a5);
+		}
+
+		::System::Void EndInvoke(::System::IAsyncResult* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::IAsyncResult*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_LUABINDBTNACTION_ENDINVOKE_OFFSET))(this, a1);
+		}
+
+	};
+}

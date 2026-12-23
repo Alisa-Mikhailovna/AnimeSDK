@@ -5,7 +5,7 @@ namespace UnityEngine { class Texture; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnvironmentProbeSettings_TypeDefinitionIndex = 71734;
+	inline static constexpr unsigned int EnvironmentProbeSettings_TypeDefinitionIndex = 72945;
 
 	struct alignas(8) EnvironmentProbeSettings
 	{

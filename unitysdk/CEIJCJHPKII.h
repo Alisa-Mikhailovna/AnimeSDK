@@ -6,17 +6,17 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 
-#define CEIJCJHPKII_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED46640)
-#define CEIJCJHPKII_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED466A0)
-#define CEIJCJHPKII_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED465B0)
+#define CEIJCJHPKII_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBA5040)
+#define CEIJCJHPKII_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FBA50A0)
+#define CEIJCJHPKII_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FBA4FB0)
 
-inline static constexpr unsigned int CEIJCJHPKII_TypeDefinitionIndex = 22564;
+inline static constexpr unsigned int CEIJCJHPKII_TypeDefinitionIndex = 23211;
 
 	class CEIJCJHPKII : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicString* BFLIFKBEOPJ; // 0x18
-		::RPG::GameCore::DynamicFloat* JODPHBJFOPL; // 0x20
+		::RPG::GameCore::DynamicFloat* JODPHBJFOPL; // 0x18
+		::RPG::GameCore::DynamicString* BFLIFKBEOPJ; // 0x20
 		::RPG::GameCore::DynamicString* GEBAIALMBFB; // 0x28
 		::System::Boolean OPBKCOJPOPI; // 0x30
 		::System::Void _ctor()

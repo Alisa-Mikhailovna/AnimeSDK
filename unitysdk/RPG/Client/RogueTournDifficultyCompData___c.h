@@ -6,25 +6,25 @@ namespace RPG::Client { class RogueTournDifficultyCompData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROGUETOURNDIFFICULTYCOMPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA4D670)
-#define RPG_CLIENT_ROGUETOURNDIFFICULTYCOMPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA4D6B0)
-#define RPG_CLIENT_ROGUETOURNDIFFICULTYCOMPDATA___C__GETALLDATABYTOURN_B__2_1_OFFSET UNITYSDK_OFFSET(0xEA4D6C0)
+#define RPG_CLIENT_ROGUETOURNDIFFICULTYCOMPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF40A9D0)
+#define RPG_CLIENT_ROGUETOURNDIFFICULTYCOMPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF40AA10)
+#define RPG_CLIENT_ROGUETOURNDIFFICULTYCOMPDATA___C__GETALLDATABYTOURN_B__2_1_OFFSET UNITYSDK_OFFSET(0xF40AA20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournDifficultyCompData___c_TypeDefinitionIndex = 69527;
+	inline static constexpr unsigned int RogueTournDifficultyCompData___c_TypeDefinitionIndex = 70728;
 
 	class RogueTournDifficultyCompData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x717C0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76B80);
 		}
 
 		static ::System::Func_2<::KOKDNGLIFND*, ::RPG::Client::RogueTournDifficultyCompData*>** StaticGet___9__2_1()
 		{
-			return (::System::Func_2<::KOKDNGLIFND*, ::RPG::Client::RogueTournDifficultyCompData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x717C8);
+			return (::System::Func_2<::KOKDNGLIFND*, ::RPG::Client::RogueTournDifficultyCompData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76B88);
 		}
 
 		static ::System::Void _cctor()

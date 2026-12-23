@@ -3,18 +3,18 @@
 #include "unitysdk/BCFDAHOHJEA.h"
 namespace System { class String; }
 
-#define KILIPGOLIKO_CCTOR_OFFSET UNITYSDK_OFFSET(0xBCCA690)
-#define KILIPGOLIKO_CTOR_OFFSET UNITYSDK_OFFSET(0xBCCA660)
-#define KILIPGOLIKO__ONBIND_OFFSET UNITYSDK_OFFSET(0xBCCA280)
+#define KILIPGOLIKO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3C0610)
+#define KILIPGOLIKO_CTOR_OFFSET UNITYSDK_OFFSET(0xC3C05E0)
+#define KILIPGOLIKO__ONBIND_OFFSET UNITYSDK_OFFSET(0xC3C01F0)
 
-inline static constexpr unsigned int KILIPGOLIKO_TypeDefinitionIndex = 73483;
+inline static constexpr unsigned int KILIPGOLIKO_TypeDefinitionIndex = 74694;
 
 	class KILIPGOLIKO : public ::BCFDAHOHJEA
 	{
 	public:
 		static ::System::String** StaticGet_JFCMCPFPDFP()
 		{
-			return (::System::String**)UnitySDK::FromName("", "KILIPGOLIKO")->GetStaticField(0x17020);
+			return (::System::String**)UnitySDK::FromName("", "KILIPGOLIKO")->GetStaticField(0x37700);
 		}
 
 		::System::Void _ctor()

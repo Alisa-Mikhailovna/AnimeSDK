@@ -8,22 +8,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace System { class String; }
 
-#define ANJHFENLOIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE8EEC0)
-#define ANJHFENLOIJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DE8EED0)
-#define ANJHFENLOIJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE8EE80)
+#define ANJHFENLOIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF90C0)
+#define ANJHFENLOIJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF90D0)
+#define ANJHFENLOIJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF9080)
 
-inline static constexpr unsigned int ANJHFENLOIJ_TypeDefinitionIndex = 20227;
+inline static constexpr unsigned int ANJHFENLOIJ_TypeDefinitionIndex = 20874;
 
 	class ANJHFENLOIJ : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* BBBAMBGCGPL; // 0x18
-		::RPG::GameCore::DynamicFloat* PHFMCACHFIJ; // 0x20
-		::RPG::GameCore::DynamicFloat* AJHHCOHFIFA; // 0x28
+		::RPG::GameCore::DynamicFloat* PHFMCACHFIJ; // 0x18
+		::RPG::GameCore::DynamicFloat* AJHHCOHFIFA; // 0x20
+		::System::String* BBBAMBGCGPL; // 0x28
 		::RPG::GameCore::PropertyModifyFunction DNKFJMBHINL; // 0x30
-		::System::Boolean DKFAKDGFDGD; // 0x34
-		::System::Boolean JHLNDMMBMJP; // 0x35
-		::RPG::GameCore::FateRinCardPileType IANCHJFBKFC; // 0x36
+		::RPG::GameCore::FateRinCardPileType IANCHJFBKFC; // 0x34
+		::System::Boolean DKFAKDGFDGD; // 0x36
+		::System::Boolean JHLNDMMBMJP; // 0x37
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANJHFENLOIJ_CTOR_OFFSET))(this);

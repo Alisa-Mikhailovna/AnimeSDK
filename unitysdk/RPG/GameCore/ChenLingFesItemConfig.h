@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ChenLingFesItemConfig; }
 namespace RPG::GameCore { class ChenLingFesPosition; }
 namespace RPG::GameCore { class PreviewCellPerformConfig; }
 
-#define RPG_GAMECORE_CHENLINGFESITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79E380)
-#define RPG_GAMECORE_CHENLINGFESITEMCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E79E390)
-#define RPG_GAMECORE_CHENLINGFESITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E79E320)
+#define RPG_GAMECORE_CHENLINGFESITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64D3D0)
+#define RPG_GAMECORE_CHENLINGFESITEMCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F64D3E0)
+#define RPG_GAMECORE_CHENLINGFESITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F64D370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesItemConfig_TypeDefinitionIndex = 18600;
+	inline static constexpr unsigned int ChenLingFesItemConfig_TypeDefinitionIndex = 19220;
 
 	class ChenLingFesItemConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

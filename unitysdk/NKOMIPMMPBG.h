@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class CalcYawAngle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NKOMIPMMPBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC530A40)
-#define NKOMIPMMPBG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC530B20)
+#define NKOMIPMMPBG_CTOR_OFFSET UNITYSDK_OFFSET(0xCCE0660)
+#define NKOMIPMMPBG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCE0740)
 
-inline static constexpr unsigned int NKOMIPMMPBG_TypeDefinitionIndex = 57563;
+inline static constexpr unsigned int NKOMIPMMPBG_TypeDefinitionIndex = 58694;
 
 	class NKOMIPMMPBG
 	{

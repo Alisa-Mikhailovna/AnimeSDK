@@ -7,29 +7,29 @@ class NFICHOKOCMH;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define CGNHALFCLJB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD63A1E0)
-#define CGNHALFCLJB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD63A220)
-#define CGNHALFCLJB___C__GET_REACTIVEDRAGGED_B__22_0_OFFSET UNITYSDK_OFFSET(0xD63A2A0)
-#define CGNHALFCLJB___C__GET_REACTIVEIDLE_B__17_0_OFFSET UNITYSDK_OFFSET(0xD63A230)
+#define CGNHALFCLJB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE02D170)
+#define CGNHALFCLJB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE02D1B0)
+#define CGNHALFCLJB___C__GET_REACTIVEDRAGGED_B__22_0_OFFSET UNITYSDK_OFFSET(0xE02D230)
+#define CGNHALFCLJB___C__GET_REACTIVEIDLE_B__17_0_OFFSET UNITYSDK_OFFSET(0xE02D1C0)
 
-inline static constexpr unsigned int CGNHALFCLJB___c_TypeDefinitionIndex = 82295;
+inline static constexpr unsigned int CGNHALFCLJB___c_TypeDefinitionIndex = 84206;
 
 	class CGNHALFCLJB___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::JEOCDNBFEBF*, ::CKKMKFFFCAA*>** StaticGet___9__22_0()
-		{
-			return (::System::Func_2<::JEOCDNBFEBF*, ::CKKMKFFFCAA*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11F30);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11F38);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77AD0);
 		}
 
 		static ::System::Func_2<::JEOCDNBFEBF*, ::NFICHOKOCMH*>** StaticGet___9__17_0()
 		{
-			return (::System::Func_2<::JEOCDNBFEBF*, ::NFICHOKOCMH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11F40);
+			return (::System::Func_2<::JEOCDNBFEBF*, ::NFICHOKOCMH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77AD8);
+		}
+
+		static ::System::Func_2<::JEOCDNBFEBF*, ::CKKMKFFFCAA*>** StaticGet___9__22_0()
+		{
+			return (::System::Func_2<::JEOCDNBFEBF*, ::CKKMKFFFCAA*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77AE0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop::ChimePuzzle
 {
-	inline static constexpr unsigned int ChimeType_TypeDefinitionIndex = 81756;
+	inline static constexpr unsigned int ChimeType_TypeDefinitionIndex = 83661;
 
 	enum class ChimeType : ::System::Int32
 	{

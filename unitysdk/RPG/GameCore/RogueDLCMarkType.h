@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCMarkType; }
 
-#define RPG_GAMECORE_ROGUEDLCMARKTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC0EC40)
-#define RPG_GAMECORE_ROGUEDLCMARKTYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC0EB20)
+#define RPG_GAMECORE_ROGUEDLCMARKTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB5EE0)
+#define RPG_GAMECORE_ROGUEDLCMARKTYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAB5DC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCMarkType_TypeDefinitionIndex = 18081;
+	inline static constexpr unsigned int RogueDLCMarkType_TypeDefinitionIndex = 18701;
 
 	class RogueDLCMarkType : public ::RPG::GameCore::JsonConfig
 	{

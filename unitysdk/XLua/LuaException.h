@@ -3,11 +3,11 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define XLUA_LUAEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x15C81630)
+#define XLUA_LUAEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1667CBB0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaException_TypeDefinitionIndex = 51260;
+	inline static constexpr unsigned int LuaException_TypeDefinitionIndex = 52339;
 
 	class LuaException : public ::System::Exception
 	{

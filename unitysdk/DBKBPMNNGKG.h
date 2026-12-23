@@ -10,18 +10,18 @@ class PIPDCBLLPDI;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DBKBPMNNGKG_CTOR_OFFSET UNITYSDK_OFFSET(0xEB877E0)
-#define DBKBPMNNGKG_HCOIJJKNAJF_OFFSET UNITYSDK_OFFSET(0xEB87CD0)
-#define DBKBPMNNGKG_IFIDJPHDEHI_OFFSET UNITYSDK_OFFSET(0xEB87890)
+#define DBKBPMNNGKG_CTOR_OFFSET UNITYSDK_OFFSET(0xF842340)
+#define DBKBPMNNGKG_HCOIJJKNAJF_OFFSET UNITYSDK_OFFSET(0xF842830)
+#define DBKBPMNNGKG_IFIDJPHDEHI_OFFSET UNITYSDK_OFFSET(0xF8423F0)
 
-inline static constexpr unsigned int DBKBPMNNGKG_TypeDefinitionIndex = 82471;
+inline static constexpr unsigned int DBKBPMNNGKG_TypeDefinitionIndex = 84381;
 
 	class DBKBPMNNGKG : public ::System::Object
 	{
 	public:
-		::CGEAHGGAADH* CKFIMAJPOOA; // 0x10
-		::PIPDCBLLPDI* NEADLJNICHM; // 0x18
-		::JOOHEPGEHNK* PONKAEHCHGF; // 0x20
+		::JOOHEPGEHNK* PONKAEHCHGF; // 0x10
+		::CGEAHGGAADH* CKFIMAJPOOA; // 0x18
+		::PIPDCBLLPDI* NEADLJNICHM; // 0x20
 		::System::Collections::Generic::Dictionary_2<::RPG::Client::MechCraft::MechCraftConstraintConditionStatType, ::DAPLFNJDOAA*>* JMGKEICPACE; // 0x28
 		::System::Void _ctor(::PIPDCBLLPDI* a1, ::JOOHEPGEHNK* a2, ::CGEAHGGAADH* a3)
 		{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class KHPOKIKCOFO;
 
-#define OLOMBDFNFFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5FAD0)
+#define OLOMBDFNFFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BB060)
 
-inline static constexpr unsigned int OLOMBDFNFFG_TypeDefinitionIndex = 43119;
+inline static constexpr unsigned int OLOMBDFNFFG_TypeDefinitionIndex = 43767;
 
 	class OLOMBDFNFFG : public ::System::Object
 	{

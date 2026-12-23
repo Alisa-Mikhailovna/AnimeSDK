@@ -8,31 +8,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAITCOMPONENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCD5460)
-#define RPG_CLIENT_GRIDFIGHTTRAITCOMPONENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCD54A0)
-#define RPG_CLIENT_GRIDFIGHTTRAITCOMPONENT___C__GETROLETRAITDISPLAYDATAS_B__18_0_OFFSET UNITYSDK_OFFSET(0xDCD54B0)
-#define RPG_CLIENT_GRIDFIGHTTRAITCOMPONENT___C__GET_TRAITCONFIGS_B__26_0_OFFSET UNITYSDK_OFFSET(0xDCD5590)
+#define RPG_CLIENT_GRIDFIGHTTRAITCOMPONENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE676A80)
+#define RPG_CLIENT_GRIDFIGHTTRAITCOMPONENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE676AC0)
+#define RPG_CLIENT_GRIDFIGHTTRAITCOMPONENT___C__GETROLETRAITDISPLAYDATAS_B__18_0_OFFSET UNITYSDK_OFFSET(0xE676AD0)
+#define RPG_CLIENT_GRIDFIGHTTRAITCOMPONENT___C__GET_TRAITCONFIGS_B__26_0_OFFSET UNITYSDK_OFFSET(0xE676BB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitComponent___c_TypeDefinitionIndex = 67331;
+	inline static constexpr unsigned int GridFightTraitComponent___c_TypeDefinitionIndex = 68523;
 
 	class GridFightTraitComponent___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12FF0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21ED0);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::GridFightTraitDisplayData*>** StaticGet___9__18_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::GridFightTraitDisplayData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12FF8);
+			return (::System::Comparison_1<::RPG::Client::GridFightTraitDisplayData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21ED8);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightTrait*, ::RPG::Client::GridFightTraitConfigBase*>** StaticGet___9__26_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightTrait*, ::RPG::Client::GridFightTraitConfigBase*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x13000);
+			return (::System::Func_2<::RPG::Client::GridFightTrait*, ::RPG::Client::GridFightTraitConfigBase*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21EE0);
 		}
 
 		static ::System::Void _cctor()

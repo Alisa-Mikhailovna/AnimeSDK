@@ -5,12 +5,12 @@
 #include "unitysdk/System/Span_1_0C0D59FF8BC7380B.h"
 namespace System::IO { class Stream; }
 
-#define MESSAGEPACK_STREAMPOLYFILLEXTENSIONS_READ_OFFSET UNITYSDK_OFFSET(0x1CD60BE0)
-#define MESSAGEPACK_STREAMPOLYFILLEXTENSIONS_WRITE_OFFSET UNITYSDK_OFFSET(0x1CD60F90)
+#define MESSAGEPACK_STREAMPOLYFILLEXTENSIONS_READ_OFFSET UNITYSDK_OFFSET(0x1DB7C690)
+#define MESSAGEPACK_STREAMPOLYFILLEXTENSIONS_WRITE_OFFSET UNITYSDK_OFFSET(0x1DB7CA40)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int StreamPolyfillExtensions_TypeDefinitionIndex = 7256;
+	inline static constexpr unsigned int StreamPolyfillExtensions_TypeDefinitionIndex = 7269;
 
 	class StreamPolyfillExtensions : public ::System::Object
 	{

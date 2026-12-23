@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MessageItemType_TypeDefinitionIndex = 14609;
+	inline static constexpr unsigned int MessageItemType_TypeDefinitionIndex = 14975;
 
 	enum class MessageItemType : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-inline static constexpr unsigned int CFBCMGICDEE_TypeDefinitionIndex = 45161;
+inline static constexpr unsigned int CFBCMGICDEE_TypeDefinitionIndex = 45893;
 
 	class CFBCMGICDEE : public ::System::Object
 	{

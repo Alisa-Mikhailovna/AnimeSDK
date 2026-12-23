@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int UIShowPhase_TypeDefinitionIndex = 84701;
+	inline static constexpr unsigned int UIShowPhase_TypeDefinitionIndex = 87373;
 
 	enum class UIShowPhase : ::System::Int32
 	{

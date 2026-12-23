@@ -7,14 +7,14 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_BODYPARTMAPPING_AWAKE_OFFSET UNITYSDK_OFFSET(0xD211860)
-#define RPG_CLIENT_BODYPARTMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0xD2117E0)
-#define RPG_CLIENT_BODYPARTMAPPING_FINDBODYPART_OFFSET UNITYSDK_OFFSET(0xD2119A0)
-#define RPG_CLIENT_BODYPARTMAPPING_GETALLBODYPART_OFFSET UNITYSDK_OFFSET(0xD211AF0)
+#define RPG_CLIENT_BODYPARTMAPPING_AWAKE_OFFSET UNITYSDK_OFFSET(0xDB47180)
+#define RPG_CLIENT_BODYPARTMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0xDB47100)
+#define RPG_CLIENT_BODYPARTMAPPING_FINDBODYPART_OFFSET UNITYSDK_OFFSET(0xDB472C0)
+#define RPG_CLIENT_BODYPARTMAPPING_GETALLBODYPART_OFFSET UNITYSDK_OFFSET(0xDB47410)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BodyPartMapping_TypeDefinitionIndex = 70317;
+	inline static constexpr unsigned int BodyPartMapping_TypeDefinitionIndex = 71519;
 
 	class BodyPartMapping : public ::UnityEngine::MonoBehaviour
 	{

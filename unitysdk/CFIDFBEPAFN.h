@@ -4,17 +4,17 @@
 namespace System { class String; }
 namespace UnityEngine { class RectTransform; }
 
-#define CFIDFBEPAFN_CTOR_OFFSET UNITYSDK_OFFSET(0xD5FB930)
-#define CFIDFBEPAFN_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0xD5FB850)
-#define CFIDFBEPAFN_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0xD5FB8A0)
+#define CFIDFBEPAFN_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE87B0)
+#define CFIDFBEPAFN_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0xDFE86D0)
+#define CFIDFBEPAFN_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0xDFE8720)
 
-inline static constexpr unsigned int CFIDFBEPAFN_TypeDefinitionIndex = 74565;
+inline static constexpr unsigned int CFIDFBEPAFN_TypeDefinitionIndex = 75776;
 
 	class CFIDFBEPAFN : public ::LBAMBIMMJKB
 	{
 	public:
-		::UnityEngine::RectTransform* ADDAFGMEKBJ; // 0x18
-		::UnityEngine::RectTransform* AJJDFOMKAGF; // 0x20
+		::UnityEngine::RectTransform* AJJDFOMKAGF; // 0x18
+		::UnityEngine::RectTransform* ADDAFGMEKBJ; // 0x20
 		::UnityEngine::RectTransform* GMIHBHIFIJF; // 0x28
 		::System::Void _ctor()
 		{

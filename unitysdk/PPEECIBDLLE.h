@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAdvEffectForceField; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PPEECIBDLLE_CTOR_OFFSET UNITYSDK_OFFSET(0xCCB29D0)
-#define PPEECIBDLLE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCB2A00)
+#define PPEECIBDLLE_CTOR_OFFSET UNITYSDK_OFFSET(0xD4E03C0)
+#define PPEECIBDLLE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4E03F0)
 
-inline static constexpr unsigned int PPEECIBDLLE_TypeDefinitionIndex = 56525;
+inline static constexpr unsigned int PPEECIBDLLE_TypeDefinitionIndex = 57654;
 
 	class PPEECIBDLLE
 	{

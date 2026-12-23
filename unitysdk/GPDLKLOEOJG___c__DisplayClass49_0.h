@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class IFLICGOLBIG;
 
-#define GPDLKLOEOJG___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16ACEB80)
-#define GPDLKLOEOJG___C__DISPLAYCLASS49_0__CHANGEDICE_B__0_OFFSET UNITYSDK_OFFSET(0x16AD4BA0)
+#define GPDLKLOEOJG___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0x175F6EE0)
+#define GPDLKLOEOJG___C__DISPLAYCLASS49_0__CHANGEDICE_B__0_OFFSET UNITYSDK_OFFSET(0x175FCD50)
 
-inline static constexpr unsigned int GPDLKLOEOJG___c__DisplayClass49_0_TypeDefinitionIndex = 61605;
+inline static constexpr unsigned int GPDLKLOEOJG___c__DisplayClass49_0_TypeDefinitionIndex = 62759;
 
 	class GPDLKLOEOJG___c__DisplayClass49_0 : public ::System::Object
 	{

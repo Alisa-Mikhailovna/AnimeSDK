@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Protobuf
 {
-	inline static constexpr unsigned int ICustomDiagnosticMessage_TypeDefinitionIndex = 36648;
+	inline static constexpr unsigned int ICustomDiagnosticMessage_TypeDefinitionIndex = 37406;
 
 	class ICustomDiagnosticMessage
 	{

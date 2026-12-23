@@ -4,7 +4,7 @@
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int FieldCodec_ToInt32Func_1_TypeDefinitionIndex = 5383;
+	inline static constexpr unsigned int FieldCodec_ToInt32Func_1_TypeDefinitionIndex = 5395;
 
 	template <typename T>
 	class FieldCodec_ToInt32Func_1 : public ::System::MulticastDelegate

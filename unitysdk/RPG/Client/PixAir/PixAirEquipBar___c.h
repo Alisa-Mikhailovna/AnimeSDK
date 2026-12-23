@@ -5,31 +5,31 @@ namespace RPG::Client::PixAir { class PixAirSlot; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_PIXAIR_PIXAIREQUIPBAR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE5940F0)
-#define RPG_CLIENT_PIXAIR_PIXAIREQUIPBAR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE594130)
-#define RPG_CLIENT_PIXAIR_PIXAIREQUIPBAR___C__REPLACESLOTWITHEMPTY_B__20_0_OFFSET UNITYSDK_OFFSET(0xE5941E0)
-#define RPG_CLIENT_PIXAIR_PIXAIREQUIPBAR___C__REPLACESLOTWITHEQUIP_B__19_0_OFFSET UNITYSDK_OFFSET(0xE594140)
+#define RPG_CLIENT_PIXAIR_PIXAIREQUIPBAR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF4B510)
+#define RPG_CLIENT_PIXAIR_PIXAIREQUIPBAR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEF4B550)
+#define RPG_CLIENT_PIXAIR_PIXAIREQUIPBAR___C__REPLACESLOTWITHEMPTY_B__20_0_OFFSET UNITYSDK_OFFSET(0xEF4B600)
+#define RPG_CLIENT_PIXAIR_PIXAIREQUIPBAR___C__REPLACESLOTWITHEQUIP_B__19_0_OFFSET UNITYSDK_OFFSET(0xEF4B560)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirEquipBar___c_TypeDefinitionIndex = 82104;
+	inline static constexpr unsigned int PixAirEquipBar___c_TypeDefinitionIndex = 84015;
 
 	class PixAirEquipBar___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x335F0);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::PixAir::PixAirSlot*>** StaticGet___9__20_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::PixAir::PixAirSlot*>**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x335F8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x394B0);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::PixAir::PixAirSlot*>** StaticGet___9__19_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PixAir::PixAirSlot*>**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x33600);
+			return (::System::Comparison_1<::RPG::Client::PixAir::PixAirSlot*>**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x394B8);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::PixAir::PixAirSlot*>** StaticGet___9__20_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::PixAir::PixAirSlot*>**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x394C0);
 		}
 
 		static ::System::Void _cctor()

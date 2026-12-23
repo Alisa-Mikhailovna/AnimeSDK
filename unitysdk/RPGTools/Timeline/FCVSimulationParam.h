@@ -6,11 +6,11 @@ namespace RPGTools::Timeline { class AnimatorParam; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPGTOOLS_TIMELINE_FCVSIMULATIONPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF3D61B0)
+#define RPGTOOLS_TIMELINE_FCVSIMULATIONPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFDABB30)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int FCVSimulationParam_TypeDefinitionIndex = 49152;
+	inline static constexpr unsigned int FCVSimulationParam_TypeDefinitionIndex = 50009;
 
 	class FCVSimulationParam : public ::System::Object
 	{

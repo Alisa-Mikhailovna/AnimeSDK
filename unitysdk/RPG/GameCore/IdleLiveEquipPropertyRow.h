@@ -6,27 +6,27 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveEquipPropertyRow; }
 
-#define RPG_GAMECORE_IDLELIVEEQUIPPROPERTYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98DFE0)
-#define RPG_GAMECORE_IDLELIVEEQUIPPROPERTYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98DB20)
+#define RPG_GAMECORE_IDLELIVEEQUIPPROPERTYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8679A0)
+#define RPG_GAMECORE_IDLELIVEEQUIPPROPERTYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8674E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveEquipPropertyRow_TypeDefinitionIndex = 11814;
+	inline static constexpr unsigned int IdleLiveEquipPropertyRow_TypeDefinitionIndex = 12177;
 
 	class IdleLiveEquipPropertyRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* RandomFactorList; // 0x10
-		::RPG::GameCore::FixPoint OffsetRange; // 0x18
-		::RPG::GameCore::FixPoint RarityParam; // 0x20
-		::RPG::GameCore::FixPoint LevelParam; // 0x28
-		::RPG::GameCore::IdleLiveAvatarPropertyType PropertyType; // 0x30
-		::System::Boolean IsRare; // 0x34
+		::System::UInt32 OffsetQuantizeCount; // 0x18
+		::System::Boolean IsRare; // 0x1C
 		::System::Byte _padding0[0x3];
-		::RPG::GameCore::FixPoint BasicParam; // 0x38
-		::RPG::GameCore::FixPoint RarityPower; // 0x40
-		::System::UInt32 OffsetQuantizeCount; // 0x48
-		::System::UInt32 ID; // 0x4C
+		::System::UInt32 ID; // 0x20
+		::RPG::GameCore::IdleLiveAvatarPropertyType PropertyType; // 0x24
+		::RPG::GameCore::FixPoint BasicParam; // 0x28
+		::RPG::GameCore::FixPoint RarityParam; // 0x30
+		::RPG::GameCore::FixPoint RarityPower; // 0x38
+		::RPG::GameCore::FixPoint OffsetRange; // 0x40
+		::RPG::GameCore::FixPoint LevelParam; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVEEQUIPPROPERTYROW_CTOR_OFFSET))(this);

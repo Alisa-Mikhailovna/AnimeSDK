@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_STAGEHARMONYCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xEBB8450)
+#define RPG_CLIENT_STAGEHARMONYCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xF52E9C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageHarmonyCurve_TypeDefinitionIndex = 72961;
+	inline static constexpr unsigned int StageHarmonyCurve_TypeDefinitionIndex = 74172;
 
 	class StageHarmonyCurve : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_LINE3DPARTICLEEFFECTMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xDE4B390)
+#define RPG_CLIENT_LINE3DPARTICLEEFFECTMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE7D4C50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Line3DParticleEffectMonoPlugin_TypeDefinitionIndex = 72620;
+	inline static constexpr unsigned int Line3DParticleEffectMonoPlugin_TypeDefinitionIndex = 73835;
 
 	class Line3DParticleEffectMonoPlugin
 	{

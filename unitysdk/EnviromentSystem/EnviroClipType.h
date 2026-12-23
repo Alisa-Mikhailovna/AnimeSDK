@@ -3,7 +3,7 @@
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroClipType_TypeDefinitionIndex = 50658;
+	inline static constexpr unsigned int EnviroClipType_TypeDefinitionIndex = 51515;
 
 	enum class EnviroClipType : ::System::Int32
 	{

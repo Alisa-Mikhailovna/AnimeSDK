@@ -3,10 +3,10 @@
 class MHLHEHALOFL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBCIGHOMNNO_CTOR_OFFSET UNITYSDK_OFFSET(0xC8E48E0)
-#define PBCIGHOMNNO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8E4910)
+#define PBCIGHOMNNO_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F1C90)
+#define PBCIGHOMNNO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0F1CC0)
 
-inline static constexpr unsigned int PBCIGHOMNNO_TypeDefinitionIndex = 59957;
+inline static constexpr unsigned int PBCIGHOMNNO_TypeDefinitionIndex = 61093;
 
 	class PBCIGHOMNNO
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERSTORYMOVESTEPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3AA610)
+#define RPGTOOLS_TIMELINE_CHARACTERSTORYMOVESTEPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD805C0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterStoryMoveStepData_TypeDefinitionIndex = 49043;
+	inline static constexpr unsigned int CharacterStoryMoveStepData_TypeDefinitionIndex = 49896;
 
 	class CharacterStoryMoveStepData : public ::System::Object
 	{

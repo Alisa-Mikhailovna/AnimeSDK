@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournAreaGroupID_TypeDefinitionIndex = 15094;
+	inline static constexpr unsigned int RogueTournAreaGroupID_TypeDefinitionIndex = 15462;
 
 	enum class RogueTournAreaGroupID : ::System::Int32
 	{

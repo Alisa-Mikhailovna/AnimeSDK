@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimAvatarMoveAbilityConfig; }
 
-#define RPG_GAMECORE_FIVEDIMAVATARMOVEABILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BCC30)
-#define RPG_GAMECORE_FIVEDIMAVATARMOVEABILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8BC800)
+#define RPG_GAMECORE_FIVEDIMAVATARMOVEABILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F751880)
+#define RPG_GAMECORE_FIVEDIMAVATARMOVEABILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F751450)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimAvatarMoveAbilityConfig_TypeDefinitionIndex = 16874;
+	inline static constexpr unsigned int FiveDimAvatarMoveAbilityConfig_TypeDefinitionIndex = 17489;
 
 	class FiveDimAvatarMoveAbilityConfig : public ::RPG::GameCore::JsonConfig
 	{

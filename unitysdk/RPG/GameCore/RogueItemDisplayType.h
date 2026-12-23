@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueItemDisplayType_TypeDefinitionIndex = 10607;
+	inline static constexpr unsigned int RogueItemDisplayType_TypeDefinitionIndex = 10898;
 
 	enum class RogueItemDisplayType : ::System::Int32
 	{

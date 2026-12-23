@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ETestFlag_TypeDefinitionIndex = 38450;
+	inline static constexpr unsigned int ETestFlag_TypeDefinitionIndex = 39110;
 
 	enum class ETestFlag : ::System::Int32
 	{

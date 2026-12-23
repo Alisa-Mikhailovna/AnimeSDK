@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define BCLNOMLHKEI_CTOR_OFFSET UNITYSDK_OFFSET(0x170A98E0)
+#define BCLNOMLHKEI_CTOR_OFFSET UNITYSDK_OFFSET(0xBB122F0)
 
-inline static constexpr unsigned int BCLNOMLHKEI_TypeDefinitionIndex = 57659;
+inline static constexpr unsigned int BCLNOMLHKEI_TypeDefinitionIndex = 58790;
 
 	class BCLNOMLHKEI : public ::System::Object
 	{

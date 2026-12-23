@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int IReferenceEx_TypeDefinitionIndex = 5634;
+	inline static constexpr unsigned int IReferenceEx_TypeDefinitionIndex = 5647;
 
 	class IReferenceEx
 	{

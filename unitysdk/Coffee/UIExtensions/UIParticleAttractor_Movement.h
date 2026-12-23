@@ -3,7 +3,7 @@
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleAttractor_Movement_TypeDefinitionIndex = 40870;
+	inline static constexpr unsigned int UIParticleAttractor_Movement_TypeDefinitionIndex = 41528;
 
 	enum class UIParticleAttractor_Movement : ::System::Int32
 	{

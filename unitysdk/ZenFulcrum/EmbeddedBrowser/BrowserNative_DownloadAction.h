@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative_DownloadAction_TypeDefinitionIndex = 40317;
+	inline static constexpr unsigned int BrowserNative_DownloadAction_TypeDefinitionIndex = 40976;
 
 	enum class BrowserNative_DownloadAction : ::System::Int32
 	{

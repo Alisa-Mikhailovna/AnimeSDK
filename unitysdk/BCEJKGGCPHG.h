@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class NPECKAJCCAH;
 
-#define BCEJKGGCPHG_EPCCCIKOHJI_OFFSET UNITYSDK_OFFSET(0x1709E260)
+#define BCEJKGGCPHG_EPCCCIKOHJI_OFFSET UNITYSDK_OFFSET(0xBB06830)
 
-inline static constexpr unsigned int BCEJKGGCPHG_TypeDefinitionIndex = 75495;
+inline static constexpr unsigned int BCEJKGGCPHG_TypeDefinitionIndex = 76729;
 
 	class BCEJKGGCPHG : public ::System::Object
 	{

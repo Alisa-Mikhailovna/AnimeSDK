@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PamChatGreetingRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PAMCHATGREETINGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB04960)
-#define RPG_GAMECORE_PAMCHATGREETINGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB04630)
+#define RPG_GAMECORE_PAMCHATGREETINGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AEF30)
+#define RPG_GAMECORE_PAMCHATGREETINGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9AEC00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PamChatGreetingRow_TypeDefinitionIndex = 14472;
+	inline static constexpr unsigned int PamChatGreetingRow_TypeDefinitionIndex = 14838;
 
 	class PamChatGreetingRow : public ::System::Object
 	{
 	public:
-		::System::String* Condition; // 0x10
-		::Il2CppArray<::System::UInt32>* GreetingTextIDList; // 0x18
-		::System::Boolean CanTriggerWhenLLMDisabled; // 0x20
-		::System::Boolean IsDailyGreeting; // 0x21
-		::System::Byte _padding0[0x2];
-		::System::UInt32 ID; // 0x24
-		::System::UInt32 Priority; // 0x28
-		::System::Byte _padding1[0x4];
-		::RPG::Client::TextID HudBubble; // 0x30
+		::Il2CppArray<::System::UInt32>* GreetingTextIDList; // 0x10
+		::System::String* Condition; // 0x18
+		::System::UInt32 Priority; // 0x20
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID HudBubble; // 0x28
+		::System::Boolean IsDailyGreeting; // 0x38
+		::System::Boolean CanTriggerWhenLLMDisabled; // 0x39
+		::System::Byte _padding1[0x2];
+		::System::UInt32 ID; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PAMCHATGREETINGROW_CTOR_OFFSET))(this);

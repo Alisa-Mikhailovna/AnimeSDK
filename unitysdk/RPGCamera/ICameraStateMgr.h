@@ -3,7 +3,7 @@
 
 namespace RPGCamera
 {
-	inline static constexpr unsigned int ICameraStateMgr_TypeDefinitionIndex = 46975;
+	inline static constexpr unsigned int ICameraStateMgr_TypeDefinitionIndex = 47804;
 
 	class ICameraStateMgr
 	{

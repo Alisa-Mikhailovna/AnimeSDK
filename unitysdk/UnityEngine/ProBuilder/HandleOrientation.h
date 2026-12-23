@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int HandleOrientation_TypeDefinitionIndex = 45436;
+	inline static constexpr unsigned int HandleOrientation_TypeDefinitionIndex = 46264;
 
 	enum class HandleOrientation : ::System::Int32
 	{

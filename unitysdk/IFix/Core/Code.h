@@ -3,7 +3,7 @@
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int Code_TypeDefinitionIndex = 7121;
+	inline static constexpr unsigned int Code_TypeDefinitionIndex = 7134;
 
 	enum class Code : ::System::Int32
 	{

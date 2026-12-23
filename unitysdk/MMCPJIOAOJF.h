@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSpecialVisionProtect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MMCPJIOAOJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC27C4B0)
-#define MMCPJIOAOJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC27C4E0)
+#define MMCPJIOAOJF_CTOR_OFFSET UNITYSDK_OFFSET(0xCA0E6D0)
+#define MMCPJIOAOJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA0E700)
 
-inline static constexpr unsigned int MMCPJIOAOJF_TypeDefinitionIndex = 53616;
+inline static constexpr unsigned int MMCPJIOAOJF_TypeDefinitionIndex = 54729;
 
 	class MMCPJIOAOJF
 	{

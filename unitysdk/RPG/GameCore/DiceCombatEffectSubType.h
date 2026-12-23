@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatEffectSubType_TypeDefinitionIndex = 16193;
+	inline static constexpr unsigned int DiceCombatEffectSubType_TypeDefinitionIndex = 16563;
 
 	enum class DiceCombatEffectSubType : ::System::Int32
 	{

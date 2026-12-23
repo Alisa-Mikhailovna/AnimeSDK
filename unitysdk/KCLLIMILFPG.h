@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ClockParkUnlockScript; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCLLIMILFPG_CTOR_OFFSET UNITYSDK_OFFSET(0xBBC8280)
-#define KCLLIMILFPG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBBC8290)
-#define KCLLIMILFPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBC8330)
-#define KCLLIMILFPG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBBC8380)
-#define KCLLIMILFPG_TICK_OFFSET UNITYSDK_OFFSET(0xBBC82D0)
+#define KCLLIMILFPG_CTOR_OFFSET UNITYSDK_OFFSET(0xC2AE710)
+#define KCLLIMILFPG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC2AE720)
+#define KCLLIMILFPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2AE7C0)
+#define KCLLIMILFPG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC2AE810)
+#define KCLLIMILFPG_TICK_OFFSET UNITYSDK_OFFSET(0xC2AE760)
 
-inline static constexpr unsigned int KCLLIMILFPG_TypeDefinitionIndex = 53804;
+inline static constexpr unsigned int KCLLIMILFPG_TypeDefinitionIndex = 54932;
 
 	class KCLLIMILFPG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::ClockParkUnlockScript* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::ClockParkUnlockScript* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ClockParkUnlockScript* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ClockParkUnlockScript*))((::PBYTE)hIl2Cpp + KCLLIMILFPG_CTOR_OFFSET))(this, a1, a2);

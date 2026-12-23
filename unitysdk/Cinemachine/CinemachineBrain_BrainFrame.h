@@ -4,21 +4,21 @@
 namespace Cinemachine { class BlendSourceVirtualCamera; }
 namespace Cinemachine { class CinemachineBlend; }
 
-#define CINEMACHINE_CINEMACHINEBRAIN_BRAINFRAME_CTOR_OFFSET UNITYSDK_OFFSET(0x174AFF20)
-#define CINEMACHINE_CINEMACHINEBRAIN_BRAINFRAME_GET_ACTIVE_OFFSET UNITYSDK_OFFSET(0x174B2920)
+#define CINEMACHINE_CINEMACHINEBRAIN_BRAINFRAME_CTOR_OFFSET UNITYSDK_OFFSET(0x17DA9FF0)
+#define CINEMACHINE_CINEMACHINEBRAIN_BRAINFRAME_GET_ACTIVE_OFFSET UNITYSDK_OFFSET(0x17DAC9E0)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineBrain_BrainFrame_TypeDefinitionIndex = 40651;
+	inline static constexpr unsigned int CinemachineBrain_BrainFrame_TypeDefinitionIndex = 41310;
 
 	class CinemachineBrain_BrainFrame : public ::System::Object
 	{
 	public:
-		::Cinemachine::CinemachineBlend* blend; // 0x10
-		::Cinemachine::CinemachineBlend* workingBlend; // 0x18
-		::Cinemachine::BlendSourceVirtualCamera* workingBlendSource; // 0x20
-		::System::Single deltaTimeOverride; // 0x28
-		::System::Int32 id; // 0x2C
+		::Cinemachine::CinemachineBlend* workingBlend; // 0x10
+		::Cinemachine::BlendSourceVirtualCamera* workingBlendSource; // 0x18
+		::Cinemachine::CinemachineBlend* blend; // 0x20
+		::System::Int32 id; // 0x28
+		::System::Single deltaTimeOverride; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CINEMACHINE_CINEMACHINEBRAIN_BRAINFRAME_CTOR_OFFSET))(this);

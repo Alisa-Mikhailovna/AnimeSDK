@@ -8,26 +8,26 @@ namespace MessagePack::Formatters { template <typename T> class IMessagePackForm
 namespace MessagePack::Internal { template <typename T> class ThreadsafeTypeKeyHashTable_1; }
 namespace System { class Object; }
 
-#define MESSAGEPACK_FORMATTERS_DYNAMICOBJECTTYPEFALLBACKFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCFC050)
-#define MESSAGEPACK_FORMATTERS_DYNAMICOBJECTTYPEFALLBACKFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCFAE70)
-#define MESSAGEPACK_FORMATTERS_DYNAMICOBJECTTYPEFALLBACKFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFBED0)
-#define MESSAGEPACK_FORMATTERS_DYNAMICOBJECTTYPEFALLBACKFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFAE80)
+#define MESSAGEPACK_FORMATTERS_DYNAMICOBJECTTYPEFALLBACKFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB17B90)
+#define MESSAGEPACK_FORMATTERS_DYNAMICOBJECTTYPEFALLBACKFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB169B0)
+#define MESSAGEPACK_FORMATTERS_DYNAMICOBJECTTYPEFALLBACKFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB17A10)
+#define MESSAGEPACK_FORMATTERS_DYNAMICOBJECTTYPEFALLBACKFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB169C0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int DynamicObjectTypeFallbackFormatter_TypeDefinitionIndex = 7438;
+	inline static constexpr unsigned int DynamicObjectTypeFallbackFormatter_TypeDefinitionIndex = 7451;
 
 	class DynamicObjectTypeFallbackFormatter : public ::System::Object
 	{
 	public:
-		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Object*>** StaticGet_Instance()
-		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Object*>**)UnitySDK::FromName("MessagePack.Formatters", "DynamicObjectTypeFallbackFormatter")->GetStaticField(0x46E80);
-		}
-
 		static ::MessagePack::Internal::ThreadsafeTypeKeyHashTable_1<::System::Object*>** StaticGet_SerializerDelegates()
 		{
-			return (::MessagePack::Internal::ThreadsafeTypeKeyHashTable_1<::System::Object*>**)UnitySDK::FromName("MessagePack.Formatters", "DynamicObjectTypeFallbackFormatter")->GetStaticField(0x46E88);
+			return (::MessagePack::Internal::ThreadsafeTypeKeyHashTable_1<::System::Object*>**)UnitySDK::FromName("MessagePack.Formatters", "DynamicObjectTypeFallbackFormatter")->GetStaticField(0x346A0);
+		}
+
+		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Object*>** StaticGet_Instance()
+		{
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Object*>**)UnitySDK::FromName("MessagePack.Formatters", "DynamicObjectTypeFallbackFormatter")->GetStaticField(0x346A8);
 		}
 
 		::System::Void _ctor()

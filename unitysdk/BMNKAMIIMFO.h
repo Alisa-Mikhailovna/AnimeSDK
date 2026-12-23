@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvOverrideCameraModuleConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BMNKAMIIMFO_CTOR_OFFSET UNITYSDK_OFFSET(0xC73FED0)
-#define BMNKAMIIMFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC73FF00)
+#define BMNKAMIIMFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCE2DB10)
+#define BMNKAMIIMFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE2DB40)
 
-inline static constexpr unsigned int BMNKAMIIMFO_TypeDefinitionIndex = 55998;
+inline static constexpr unsigned int BMNKAMIIMFO_TypeDefinitionIndex = 57127;
 
 	class BMNKAMIIMFO
 	{

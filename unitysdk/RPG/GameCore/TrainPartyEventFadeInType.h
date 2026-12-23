@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyEventFadeInType_TypeDefinitionIndex = 25087;
+	inline static constexpr unsigned int TrainPartyEventFadeInType_TypeDefinitionIndex = 25743;
 
 	enum class TrainPartyEventFadeInType : ::System::Int32
 	{

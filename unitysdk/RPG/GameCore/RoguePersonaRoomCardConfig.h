@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RoguePersonaRoomCardConfig; }
 
-#define RPG_GAMECORE_ROGUEPERSONAROOMCARDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC3DCB0)
-#define RPG_GAMECORE_ROGUEPERSONAROOMCARDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC3DC70)
+#define RPG_GAMECORE_ROGUEPERSONAROOMCARDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAE4E90)
+#define RPG_GAMECORE_ROGUEPERSONAROOMCARDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAE4E50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RoguePersonaRoomCardConfig_TypeDefinitionIndex = 20112;
+	inline static constexpr unsigned int RoguePersonaRoomCardConfig_TypeDefinitionIndex = 20740;
 
 	class RoguePersonaRoomCardConfig : public ::RPG::GameCore::JsonConfig
 	{

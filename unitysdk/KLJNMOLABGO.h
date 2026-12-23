@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropResetGachaMachine; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KLJNMOLABGO_CTOR_OFFSET UNITYSDK_OFFSET(0xBD767F0)
-#define KLJNMOLABGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD76820)
+#define KLJNMOLABGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC479CF0)
+#define KLJNMOLABGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC479D20)
 
-inline static constexpr unsigned int KLJNMOLABGO_TypeDefinitionIndex = 59598;
+inline static constexpr unsigned int KLJNMOLABGO_TypeDefinitionIndex = 60732;
 
 	class KLJNMOLABGO
 	{

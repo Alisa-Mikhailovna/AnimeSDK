@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EffectPreloadLinkConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EFFECTPRELOADLINKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86ED00)
-#define RPG_GAMECORE_EFFECTPRELOADLINKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86EBF0)
+#define RPG_GAMECORE_EFFECTPRELOADLINKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F703B80)
+#define RPG_GAMECORE_EFFECTPRELOADLINKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F703A70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectPreloadLinkConfig_TypeDefinitionIndex = 16512;
+	inline static constexpr unsigned int EffectPreloadLinkConfig_TypeDefinitionIndex = 16943;
 
 	class EffectPreloadLinkConfig : public ::RPG::GameCore::JsonConfig
 	{

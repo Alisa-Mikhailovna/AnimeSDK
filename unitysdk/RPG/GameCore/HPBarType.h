@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HPBarType_TypeDefinitionIndex = 16679;
+	inline static constexpr unsigned int HPBarType_TypeDefinitionIndex = 17114;
 
 	enum class HPBarType : ::System::Int32
 	{

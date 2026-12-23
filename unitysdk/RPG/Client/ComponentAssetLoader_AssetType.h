@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ComponentAssetLoader_AssetType_TypeDefinitionIndex = 70335;
+	inline static constexpr unsigned int ComponentAssetLoader_AssetType_TypeDefinitionIndex = 71537;
 
 	enum class ComponentAssetLoader_AssetType : ::System::Int32
 	{

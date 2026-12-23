@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByPlayerInVisionZone; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JDMEKCBHMBL_CTOR_OFFSET UNITYSDK_OFFSET(0xB91ED40)
-#define JDMEKCBHMBL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB91ED70)
+#define JDMEKCBHMBL_CTOR_OFFSET UNITYSDK_OFFSET(0xBFFFE00)
+#define JDMEKCBHMBL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFFFE30)
 
-inline static constexpr unsigned int JDMEKCBHMBL_TypeDefinitionIndex = 54282;
+inline static constexpr unsigned int JDMEKCBHMBL_TypeDefinitionIndex = 55411;
 
 	class JDMEKCBHMBL
 	{

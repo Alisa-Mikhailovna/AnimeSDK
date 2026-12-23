@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class PHILMGOOGCK;
 
-#define PHILMGOOGCK___C__DISPLAYCLASS35_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB72EB0)
-#define PHILMGOOGCK___C__DISPLAYCLASS35_0__SETPREADD_B__0_OFFSET UNITYSDK_OFFSET(0xCB745A0)
+#define PHILMGOOGCK___C__DISPLAYCLASS35_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD38FEA0)
+#define PHILMGOOGCK___C__DISPLAYCLASS35_0__SETPREADD_B__0_OFFSET UNITYSDK_OFFSET(0xD391570)
 
-inline static constexpr unsigned int PHILMGOOGCK___c__DisplayClass35_0_TypeDefinitionIndex = 74132;
+inline static constexpr unsigned int PHILMGOOGCK___c__DisplayClass35_0_TypeDefinitionIndex = 75342;
 
 	class PHILMGOOGCK___c__DisplayClass35_0 : public ::System::Object
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LBEHAPAJCBI_CTOR_OFFSET UNITYSDK_OFFSET(0xBE8BE60)
-#define LBEHAPAJCBI_LJBCDJNNBJH_OFFSET UNITYSDK_OFFSET(0xBE8BE20)
+#define LBEHAPAJCBI_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C45D0)
+#define LBEHAPAJCBI_LJBCDJNNBJH_OFFSET UNITYSDK_OFFSET(0xC5C4590)
 
-inline static constexpr unsigned int LBEHAPAJCBI_TypeDefinitionIndex = 69389;
+inline static constexpr unsigned int LBEHAPAJCBI_TypeDefinitionIndex = 70590;
 
 	class LBEHAPAJCBI : public ::System::Object
 	{

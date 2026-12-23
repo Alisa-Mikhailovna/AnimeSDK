@@ -4,10 +4,10 @@ class IFBFJDCECML;
 class PAPOPANPGIJ;
 namespace RPG::Client::LittleGameShare { class ST_CakeRaceByIdleCanEnterAIState; }
 
-#define MJOOBPJDNAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8CE9E0)
-#define MJOOBPJDNAF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D8CEA60)
+#define MJOOBPJDNAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E712380)
+#define MJOOBPJDNAF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1E712400)
 
-inline static constexpr unsigned int MJOOBPJDNAF_TypeDefinitionIndex = 37912;
+inline static constexpr unsigned int MJOOBPJDNAF_TypeDefinitionIndex = 38572;
 
 	class MJOOBPJDNAF
 	{

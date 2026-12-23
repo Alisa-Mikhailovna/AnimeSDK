@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GameObjectPoolGroupConfig; }
 
-#define RPG_GAMECORE_GAMEOBJECTPOOLGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E921CE0)
-#define RPG_GAMECORE_GAMEOBJECTPOOLGROUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E921C20)
+#define RPG_GAMECORE_GAMEOBJECTPOOLGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B2320)
+#define RPG_GAMECORE_GAMEOBJECTPOOLGROUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7B2260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameObjectPoolGroupConfig_TypeDefinitionIndex = 18425;
+	inline static constexpr unsigned int GameObjectPoolGroupConfig_TypeDefinitionIndex = 19045;
 
 	class GameObjectPoolGroupConfig : public ::RPG::GameCore::JsonConfig
 	{

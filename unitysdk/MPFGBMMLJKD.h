@@ -2,26 +2,26 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class JGMDBNHGDND;
-class MPFGBMMLJKD_FOPECHDJDMN;
+class MPFGBMMLJKD_HCBEEGNPMLC;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MPFGBMMLJKD_AONEONHEHNA_OFFSET UNITYSDK_OFFSET(0x1EFB1B00)
-#define MPFGBMMLJKD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFB1D20)
-#define MPFGBMMLJKD_NOBBDDHOCKI_OFFSET UNITYSDK_OFFSET(0x1EFB14A0)
+#define MPFGBMMLJKD_AONEONHEHNA_OFFSET UNITYSDK_OFFSET(0x1FE58D70)
+#define MPFGBMMLJKD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE58F90)
+#define MPFGBMMLJKD_NOBBDDHOCKI_OFFSET UNITYSDK_OFFSET(0x1FE58710)
 
-inline static constexpr unsigned int MPFGBMMLJKD_TypeDefinitionIndex = 44999;
+inline static constexpr unsigned int MPFGBMMLJKD_TypeDefinitionIndex = 45722;
 
 	class MPFGBMMLJKD : public ::System::Object
 	{
 	public:
-		static ::MPFGBMMLJKD_FOPECHDJDMN** StaticGet_JCLEAFEOFAL()
+		static ::MPFGBMMLJKD_HCBEEGNPMLC** StaticGet_JCLEAFEOFAL()
 		{
-			return (::MPFGBMMLJKD_FOPECHDJDMN**)UnitySDK::FromName("", "MPFGBMMLJKD")->GetStaticField(0x5EAF0);
+			return (::MPFGBMMLJKD_HCBEEGNPMLC**)UnitySDK::FromName("", "MPFGBMMLJKD")->GetStaticField(0x37480);
 		}
 
 		static ::System::Collections::Generic::List_1<::JGMDBNHGDND*>** StaticGet_DPNMPDAKOFJ()
 		{
-			return (::System::Collections::Generic::List_1<::JGMDBNHGDND*>**)UnitySDK::FromName("", "MPFGBMMLJKD")->GetStaticField(0x5EAF8);
+			return (::System::Collections::Generic::List_1<::JGMDBNHGDND*>**)UnitySDK::FromName("", "MPFGBMMLJKD")->GetStaticField(0x37488);
 		}
 
 		static ::System::Void _cctor()

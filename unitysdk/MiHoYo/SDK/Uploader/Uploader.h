@@ -10,55 +10,55 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define MIHOYO_SDK_UPLOADER_UPLOADER_CCTOR_OFFSET UNITYSDK_OFFSET(0xB6C9340)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_CTOR_OFFSET UNITYSDK_OFFSET(0xB6C61E0)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_GENERATETASKID_OFFSET UNITYSDK_OFFSET(0xB6C89B0)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_GET_MAXERRORRETRY_OFFSET UNITYSDK_OFFSET(0xB6C8830)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_GET_MAXTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xB6C88F0)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_LOG_OFFSET UNITYSDK_OFFSET(0xB6C8FE0)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_NOTIFYUPLOADTASKCOMPLETED_OFFSET UNITYSDK_OFFSET(0xB6C67D0)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_SET_MAXERRORRETRY_OFFSET UNITYSDK_OFFSET(0xB6C8890)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_SET_MAXTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xB6C8950)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_UPDATETASKS_OFFSET UNITYSDK_OFFSET(0xB6C8D00)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_UPLOADBUFFER_OFFSET UNITYSDK_OFFSET(0xB6C9110)
-#define MIHOYO_SDK_UPLOADER_UPLOADER_UPLOADFILE_OFFSET UNITYSDK_OFFSET(0xB6C8AD0)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA12100)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_CTOR_OFFSET UNITYSDK_OFFSET(0xBA0EF20)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_GENERATETASKID_OFFSET UNITYSDK_OFFSET(0xBA11770)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_GET_MAXERRORRETRY_OFFSET UNITYSDK_OFFSET(0xBA115F0)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_GET_MAXTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xBA116B0)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_LOG_OFFSET UNITYSDK_OFFSET(0xBA11DA0)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_NOTIFYUPLOADTASKCOMPLETED_OFFSET UNITYSDK_OFFSET(0xBA0F510)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_SET_MAXERRORRETRY_OFFSET UNITYSDK_OFFSET(0xBA11650)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_SET_MAXTASKCOUNT_OFFSET UNITYSDK_OFFSET(0xBA11710)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_UPDATETASKS_OFFSET UNITYSDK_OFFSET(0xBA11AC0)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_UPLOADBUFFER_OFFSET UNITYSDK_OFFSET(0xBA11ED0)
+#define MIHOYO_SDK_UPLOADER_UPLOADER_UPLOADFILE_OFFSET UNITYSDK_OFFSET(0xBA11890)
 
 namespace MiHoYo::SDK::Uploader
 {
-	inline static constexpr unsigned int Uploader_TypeDefinitionIndex = 47695;
+	inline static constexpr unsigned int Uploader_TypeDefinitionIndex = 48538;
 
 	class Uploader : public ::System::Object
 	{
 	public:
-		::System::String* dir; // 0x10
-		::System::Object* m_mutexForTask; // 0x18
+		::System::Object* m_mutexForTask; // 0x10
+		::MiHoYo::SDK::Uploader::NativeUploaderInterface* m_nativeUploader; // 0x18
 		::System::Collections::Generic::Queue_1<::MiHoYo::SDK::Uploader::Task*>* m_queuePendingTasks; // 0x20
-		::MiHoYo::SDK::Uploader::NativeUploaderInterface* m_nativeUploader; // 0x28
+		::System::String* dir; // 0x28
 		::System::Int32 m_nRunningTasksCount; // 0x30
 		::MiHoYo::SDK::Uploader::Provider provider; // 0x34
-		static ::MiHoYo::SDK::Uploader::OnLogAction** StaticGet_OnLog()
-		{
-			return (::MiHoYo::SDK::Uploader::OnLogAction**)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0x2F510);
-		}
-
 		static ::System::String** StaticGet_aid()
 		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0x2F518);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0xE880);
 		}
 
-		static ::System::Int32* StaticGet_m_nMaxErrorRetry()
+		static ::MiHoYo::SDK::Uploader::OnLogAction** StaticGet_OnLog()
 		{
-			return (::System::Int32*)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0x9F60);
-		}
-
-		static ::System::Int32* StaticGet_m_nMaxTaskCount()
-		{
-			return (::System::Int32*)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0x9F64);
+			return (::MiHoYo::SDK::Uploader::OnLogAction**)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0xE888);
 		}
 
 		static ::System::Int32* StaticGet_sm_nTaskID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0x9F68);
+			return (::System::Int32*)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0x5480);
+		}
+
+		static ::System::Int32* StaticGet_m_nMaxTaskCount()
+		{
+			return (::System::Int32*)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0x5484);
+		}
+
+		static ::System::Int32* StaticGet_m_nMaxErrorRetry()
+		{
+			return (::System::Int32*)UnitySDK::FromName("MiHoYo.SDK.Uploader", "Uploader")->GetStaticField(0x5488);
 		}
 
 		::System::Void _ctor(::System::String* a1, ::System::String* a2, ::System::String* a3, ::System::String* a4, ::System::String* a5, ::System::String* a6)

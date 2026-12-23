@@ -1,25 +1,25 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DMGLFMNEJGL;
 class NPECKAJCCAH;
 class OOBCBPNPOLG;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NPECKAJCCAH_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xC5EB670)
-#define NPECKAJCCAH_BKHKBEJCGJK_OFFSET UNITYSDK_OFFSET(0xC5EAEC0)
-#define NPECKAJCCAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC5EB910)
-#define NPECKAJCCAH_DENOJDPJKJD_OFFSET UNITYSDK_OFFSET(0xC5EB350)
-#define NPECKAJCCAH_DPDBNHLHEDH_OFFSET UNITYSDK_OFFSET(0xC5EB610)
-#define NPECKAJCCAH_GCFPICNDPJK_OFFSET UNITYSDK_OFFSET(0xC5EAF70)
-#define NPECKAJCCAH_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0xC5EB000)
-#define NPECKAJCCAH_MJEGIKKOGAF_OFFSET UNITYSDK_OFFSET(0xC5EB0A0)
-#define NPECKAJCCAH_PBCGCKBCGFJ_OFFSET UNITYSDK_OFFSET(0xC5EB580)
+#define NPECKAJCCAH_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xCDAB9E0)
+#define NPECKAJCCAH_BKHKBEJCGJK_OFFSET UNITYSDK_OFFSET(0xCDAB230)
+#define NPECKAJCCAH_CTOR_OFFSET UNITYSDK_OFFSET(0xCDABC80)
+#define NPECKAJCCAH_DENOJDPJKJD_OFFSET UNITYSDK_OFFSET(0xCDAB6C0)
+#define NPECKAJCCAH_DPDBNHLHEDH_OFFSET UNITYSDK_OFFSET(0xCDAB980)
+#define NPECKAJCCAH_GCFPICNDPJK_OFFSET UNITYSDK_OFFSET(0xCDAB2E0)
+#define NPECKAJCCAH_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0xCDAB370)
+#define NPECKAJCCAH_MJEGIKKOGAF_OFFSET UNITYSDK_OFFSET(0xCDAB410)
+#define NPECKAJCCAH_PBCGCKBCGFJ_OFFSET UNITYSDK_OFFSET(0xCDAB8F0)
 
-inline static constexpr unsigned int NPECKAJCCAH_TypeDefinitionIndex = 75489;
+inline static constexpr unsigned int NPECKAJCCAH_TypeDefinitionIndex = 76723;
 
 	class NPECKAJCCAH : public ::System::Object
 	{
@@ -65,9 +65,9 @@ inline static constexpr unsigned int NPECKAJCCAH_TypeDefinitionIndex = 75489;
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NPECKAJCCAH_DPDBNHLHEDH_OFFSET))(this);
 		}
 
-		::System::Object* BEJAJNEFHIB(::System::String* a1, ::System::String* a2, ::DMGLFMNEJGL* a3)
+		::System::Object* BEJAJNEFHIB(::System::String* a1, ::System::String* a2, ::RPG::Client::ITextProcessorContextProvider* a3)
 		{
-			return ((::System::Object*(*)(::PVOID, ::System::String*, ::System::String*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + NPECKAJCCAH_BEJAJNEFHIB_OFFSET))(this, a1, a2, a3);
+			return ((::System::Object*(*)(::PVOID, ::System::String*, ::System::String*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + NPECKAJCCAH_BEJAJNEFHIB_OFFSET))(this, a1, a2, a3);
 		}
 
 	};

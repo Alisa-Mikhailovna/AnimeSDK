@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/GenderType.h"
 #include "unitysdk/System/Object.h"
 
-#define PPHOLPINOBK_CTOR_OFFSET UNITYSDK_OFFSET(0xCCBCB50)
-#define PPHOLPINOBK_JCEBBIMJCMK_OFFSET UNITYSDK_OFFSET(0xCCBCA90)
+#define PPHOLPINOBK_CTOR_OFFSET UNITYSDK_OFFSET(0xD4EA6A0)
+#define PPHOLPINOBK_JCEBBIMJCMK_OFFSET UNITYSDK_OFFSET(0xD4EA5E0)
 
-inline static constexpr unsigned int PPHOLPINOBK_TypeDefinitionIndex = 64089;
+inline static constexpr unsigned int PPHOLPINOBK_TypeDefinitionIndex = 65267;
 
 	class PPHOLPINOBK : public ::System::Object
 	{

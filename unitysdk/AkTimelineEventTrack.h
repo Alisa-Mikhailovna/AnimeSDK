@@ -5,10 +5,10 @@
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 namespace UnityEngine { class GameObject; }
 
-#define AKTIMELINEEVENTTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x208C2CA0)
-#define AKTIMELINEEVENTTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x208C34E0)
+#define AKTIMELINEEVENTTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x217B9920)
+#define AKTIMELINEEVENTTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x217BA160)
 
-inline static constexpr unsigned int AkTimelineEventTrack_TypeDefinitionIndex = 45952;
+inline static constexpr unsigned int AkTimelineEventTrack_TypeDefinitionIndex = 46780;
 
 	class AkTimelineEventTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

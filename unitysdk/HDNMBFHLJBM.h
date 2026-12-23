@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetStepperDecisionGroupIndex; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HDNMBFHLJBM_CTOR_OFFSET UNITYSDK_OFFSET(0x16B827F0)
-#define HDNMBFHLJBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B82820)
+#define HDNMBFHLJBM_CTOR_OFFSET UNITYSDK_OFFSET(0x176EF790)
+#define HDNMBFHLJBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176EF7C0)
 
-inline static constexpr unsigned int HDNMBFHLJBM_TypeDefinitionIndex = 56766;
+inline static constexpr unsigned int HDNMBFHLJBM_TypeDefinitionIndex = 57895;
 
 	class HDNMBFHLJBM
 	{

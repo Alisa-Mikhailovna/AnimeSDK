@@ -8,10 +8,10 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define MCONDNIAFFN_BOCGLLIDPDD_OFFSET UNITYSDK_OFFSET(0xC137850)
-#define MCONDNIAFFN_CTOR_OFFSET UNITYSDK_OFFSET(0xC1374E0)
+#define MCONDNIAFFN_BOCGLLIDPDD_OFFSET UNITYSDK_OFFSET(0xC8B82B0)
+#define MCONDNIAFFN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B7F40)
 
-inline static constexpr unsigned int MCONDNIAFFN_TypeDefinitionIndex = 83891;
+inline static constexpr unsigned int MCONDNIAFFN_TypeDefinitionIndex = 85818;
 
 	class MCONDNIAFFN : public ::System::Object
 	{

@@ -4,9 +4,9 @@
 class AJEAHAODOHJ;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ODAHABLMCHK_CTOR_OFFSET UNITYSDK_OFFSET(0xC67DEE0)
+#define ODAHABLMCHK_CTOR_OFFSET UNITYSDK_OFFSET(0xCE991C0)
 
-inline static constexpr unsigned int ODAHABLMCHK_TypeDefinitionIndex = 63448;
+inline static constexpr unsigned int ODAHABLMCHK_TypeDefinitionIndex = 64626;
 
 	class ODAHABLMCHK : public ::System::Object
 	{

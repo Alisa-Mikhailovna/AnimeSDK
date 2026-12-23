@@ -8,13 +8,13 @@ namespace RPGTools::Timeline { class TransitEnvProfileBehaviour; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_TRANSITENVPROFILECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF46BFF0)
-#define RPGTOOLS_TIMELINE_TRANSITENVPROFILECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF46C180)
-#define RPGTOOLS_TIMELINE_TRANSITENVPROFILECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF46C170)
+#define RPGTOOLS_TIMELINE_TRANSITENVPROFILECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFE407A0)
+#define RPGTOOLS_TIMELINE_TRANSITENVPROFILECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFE40930)
+#define RPGTOOLS_TIMELINE_TRANSITENVPROFILECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFE40920)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int TransitEnvProfileClip_TypeDefinitionIndex = 49455;
+	inline static constexpr unsigned int TransitEnvProfileClip_TypeDefinitionIndex = 50316;
 
 	class TransitEnvProfileClip : public ::UnityEngine::Playables::PlayableAsset
 	{

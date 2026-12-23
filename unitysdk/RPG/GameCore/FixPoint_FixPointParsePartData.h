@@ -4,7 +4,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FixPoint_FixPointParsePartData_TypeDefinitionIndex = 9948;
+	inline static constexpr unsigned int FixPoint_FixPointParsePartData_TypeDefinitionIndex = 10077;
 
 	struct alignas(4) FixPoint_FixPointParsePartData
 	{

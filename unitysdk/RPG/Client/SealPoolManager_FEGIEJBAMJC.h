@@ -4,11 +4,11 @@
 class MarbleTransformAnimationHandle;
 namespace UnityEngine { class Rigidbody; }
 
-#define RPG_CLIENT_SEALPOOLMANAGER_FEGIEJBAMJC_CTOR_OFFSET UNITYSDK_OFFSET(0xEB15750)
+#define RPG_CLIENT_SEALPOOLMANAGER_FEGIEJBAMJC_CTOR_OFFSET UNITYSDK_OFFSET(0xF4CF820)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SealPoolManager_FEGIEJBAMJC_TypeDefinitionIndex = 61714;
+	inline static constexpr unsigned int SealPoolManager_FEGIEJBAMJC_TypeDefinitionIndex = 62868;
 
 	class SealPoolManager_FEGIEJBAMJC : public ::System::Object
 	{

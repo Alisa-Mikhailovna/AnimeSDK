@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCBlockTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEDLCBLOCKTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC05CC0)
-#define RPG_GAMECORE_ROGUEDLCBLOCKTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC05570)
+#define RPG_GAMECORE_ROGUEDLCBLOCKTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAACF60)
+#define RPG_GAMECORE_ROGUEDLCBLOCKTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAAC810)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCBlockTypeRow_TypeDefinitionIndex = 14937;
+	inline static constexpr unsigned int RogueDLCBlockTypeRow_TypeDefinitionIndex = 15305;
 
 	class RogueDLCBlockTypeRow : public ::System::Object
 	{

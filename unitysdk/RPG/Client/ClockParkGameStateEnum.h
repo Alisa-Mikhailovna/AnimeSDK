@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ClockParkGameStateEnum_TypeDefinitionIndex = 62884;
+	inline static constexpr unsigned int ClockParkGameStateEnum_TypeDefinitionIndex = 64060;
 
 	enum class ClockParkGameStateEnum : ::System::Int32
 	{

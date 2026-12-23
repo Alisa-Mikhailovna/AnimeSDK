@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMagicConstDynamicValueKeys; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEMAGICCONSTDYNAMICVALUEKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC1D450)
-#define RPG_GAMECORE_ROGUEMAGICCONSTDYNAMICVALUEKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC1D2B0)
+#define RPG_GAMECORE_ROGUEMAGICCONSTDYNAMICVALUEKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC45F0)
+#define RPG_GAMECORE_ROGUEMAGICCONSTDYNAMICVALUEKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAC4450)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicConstDynamicValueKeys_TypeDefinitionIndex = 17296;
+	inline static constexpr unsigned int RogueMagicConstDynamicValueKeys_TypeDefinitionIndex = 17913;
 
 	class RogueMagicConstDynamicValueKeys : public ::RPG::GameCore::JsonConfig
 	{

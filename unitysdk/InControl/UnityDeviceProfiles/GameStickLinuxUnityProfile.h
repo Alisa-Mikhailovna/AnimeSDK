@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_UNITYDEVICEPROFILES_GAMESTICKLINUXUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CC3E7C0)
-#define INCONTROL_UNITYDEVICEPROFILES_GAMESTICKLINUXUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CC3D730)
+#define INCONTROL_UNITYDEVICEPROFILES_GAMESTICKLINUXUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5A270)
+#define INCONTROL_UNITYDEVICEPROFILES_GAMESTICKLINUXUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1DA591E0)
 
 namespace InControl::UnityDeviceProfiles
 {
-	inline static constexpr unsigned int GameStickLinuxUnityProfile_TypeDefinitionIndex = 41970;
+	inline static constexpr unsigned int GameStickLinuxUnityProfile_TypeDefinitionIndex = 42628;
 
 	class GameStickLinuxUnityProfile : public ::InControl::InputDeviceProfile
 	{

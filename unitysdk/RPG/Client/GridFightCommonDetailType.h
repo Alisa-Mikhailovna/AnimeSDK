@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightCommonDetailType_TypeDefinitionIndex = 66433;
+	inline static constexpr unsigned int GridFightCommonDetailType_TypeDefinitionIndex = 67623;
 
 	enum class GridFightCommonDetailType : ::System::Int32
 	{
@@ -21,5 +21,6 @@ namespace RPG::Client
 		ShopProjection = 11,
 		TrailblazeGood = 12,
 		TrailblazeMazeBuffPropertyGood = 13,
+		ShopAha = 14,
 	};
 }

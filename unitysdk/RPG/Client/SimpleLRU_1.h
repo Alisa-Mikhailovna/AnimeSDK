@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpleLRU_1_TypeDefinitionIndex = 75280;
+	inline static constexpr unsigned int SimpleLRU_1_TypeDefinitionIndex = 76512;
 
 	template <typename T>
 	class SimpleLRU_1 : public ::System::Object

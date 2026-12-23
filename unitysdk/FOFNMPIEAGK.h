@@ -6,10 +6,10 @@ class PBGNKMMDBGD;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOFNMPIEAGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7A7890)
-#define FOFNMPIEAGK_IMBNGHDBDLJ_OFFSET UNITYSDK_OFFSET(0x1D7A7950)
+#define FOFNMPIEAGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5EA980)
+#define FOFNMPIEAGK_IMBNGHDBDLJ_OFFSET UNITYSDK_OFFSET(0x1E5EAA40)
 
-inline static constexpr unsigned int FOFNMPIEAGK_TypeDefinitionIndex = 38356;
+inline static constexpr unsigned int FOFNMPIEAGK_TypeDefinitionIndex = 39016;
 
 	class FOFNMPIEAGK : public ::LMIOHCMPBJB
 	{

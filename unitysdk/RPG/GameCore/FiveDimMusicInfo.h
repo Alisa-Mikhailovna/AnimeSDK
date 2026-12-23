@@ -6,12 +6,12 @@ namespace RPG::GameCore { class FiveDimMusicCueInfo; }
 namespace RPG::GameCore { class FiveDimMusicInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMMUSICINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DA750)
-#define RPG_GAMECORE_FIVEDIMMUSICINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DA490)
+#define RPG_GAMECORE_FIVEDIMMUSICINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F76F5E0)
+#define RPG_GAMECORE_FIVEDIMMUSICINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F76F300)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimMusicInfo_TypeDefinitionIndex = 18981;
+	inline static constexpr unsigned int FiveDimMusicInfo_TypeDefinitionIndex = 19601;
 
 	class FiveDimMusicInfo : public ::RPG::GameCore::JsonConfig
 	{

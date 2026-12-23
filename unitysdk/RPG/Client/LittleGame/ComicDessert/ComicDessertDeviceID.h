@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertDeviceID_TypeDefinitionIndex = 79809;
+	inline static constexpr unsigned int ComicDessertDeviceID_TypeDefinitionIndex = 81390;
 
 	enum class ComicDessertDeviceID : ::System::UInt32
 	{

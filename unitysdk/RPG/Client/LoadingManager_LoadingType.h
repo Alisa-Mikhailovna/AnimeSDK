@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoadingManager_LoadingType_TypeDefinitionIndex = 61953;
+	inline static constexpr unsigned int LoadingManager_LoadingType_TypeDefinitionIndex = 63114;
 
 	enum class LoadingManager_LoadingType : ::System::Int32
 	{

@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SetNpcStatus; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETNPCSTATUS_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD0520)
-#define RPG_GAMECORE_SETNPCSTATUS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECD0550)
-#define RPG_GAMECORE_SETNPCSTATUS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD04D0)
+#define RPG_GAMECORE_SETNPCSTATUS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB77B70)
+#define RPG_GAMECORE_SETNPCSTATUS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB77BA0)
+#define RPG_GAMECORE_SETNPCSTATUS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB77B20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetNpcStatus_TypeDefinitionIndex = 20675;
+	inline static constexpr unsigned int SetNpcStatus_TypeDefinitionIndex = 21322;
 
 	class SetNpcStatus : public ::RPG::GameCore::TaskConfig
 	{

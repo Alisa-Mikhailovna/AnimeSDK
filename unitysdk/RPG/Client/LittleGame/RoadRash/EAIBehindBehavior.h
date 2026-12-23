@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int EAIBehindBehavior_TypeDefinitionIndex = 43880;
+	inline static constexpr unsigned int EAIBehindBehavior_TypeDefinitionIndex = 44538;
 
 	enum class EAIBehindBehavior : ::System::Int32
 	{

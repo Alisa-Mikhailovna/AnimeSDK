@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GOMOFGDEDBE_FIJLEDEKBJP_OFFSET UNITYSDK_OFFSET(0x16AC05A0)
+#define GOMOFGDEDBE_FIJLEDEKBJP_OFFSET UNITYSDK_OFFSET(0x175E1AB0)
 
-inline static constexpr unsigned int GOMOFGDEDBE_TypeDefinitionIndex = 79850;
+inline static constexpr unsigned int GOMOFGDEDBE_TypeDefinitionIndex = 81431;
 
 	class GOMOFGDEDBE : public ::System::Object
 	{

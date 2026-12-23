@@ -11,12 +11,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NHKPFIMPGPP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC4B2730)
-#define NHKPFIMPGPP_CTOR_OFFSET UNITYSDK_OFFSET(0xC4B2840)
-#define NHKPFIMPGPP_DPCKLFEKBNC_OFFSET UNITYSDK_OFFSET(0xC4B26F0)
-#define NHKPFIMPGPP_JLODINLPCCO_OFFSET UNITYSDK_OFFSET(0xC4B2F40)
+#define NHKPFIMPGPP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCC5B550)
+#define NHKPFIMPGPP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC5B660)
+#define NHKPFIMPGPP_DPCKLFEKBNC_OFFSET UNITYSDK_OFFSET(0xCC5B510)
+#define NHKPFIMPGPP_JLODINLPCCO_OFFSET UNITYSDK_OFFSET(0xCC5BD60)
 
-inline static constexpr unsigned int NHKPFIMPGPP_TypeDefinitionIndex = 77722;
+inline static constexpr unsigned int NHKPFIMPGPP_TypeDefinitionIndex = 78966;
 
 	class NHKPFIMPGPP : public ::System::Object
 	{

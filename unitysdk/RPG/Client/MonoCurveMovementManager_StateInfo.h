@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/CurveEdgePointSetting.h"
 #include "unitysdk/RPG/Client/ECurveMoveDirection.h"
 
-#define RPG_CLIENT_MONOCURVEMOVEMENTMANAGER_STATEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF7E70)
+#define RPG_CLIENT_MONOCURVEMOVEMENTMANAGER_STATEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xFDA60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoCurveMovementManager_StateInfo_TypeDefinitionIndex = 70495;
+	inline static constexpr unsigned int MonoCurveMovementManager_StateInfo_TypeDefinitionIndex = 71697;
 
 	struct alignas(4) MonoCurveMovementManager_StateInfo
 	{

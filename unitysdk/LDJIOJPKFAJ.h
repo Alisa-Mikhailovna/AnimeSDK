@@ -7,21 +7,21 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Text; }
 
-#define LDJIOJPKFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBEBA8B0)
-#define LDJIOJPKFAJ_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xBEBA740)
-#define LDJIOJPKFAJ__ONBIND_OFFSET UNITYSDK_OFFSET(0xBEBA430)
+#define LDJIOJPKFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC606C60)
+#define LDJIOJPKFAJ_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC606AF0)
+#define LDJIOJPKFAJ__ONBIND_OFFSET UNITYSDK_OFFSET(0xC6067E0)
 
-inline static constexpr unsigned int LDJIOJPKFAJ_TypeDefinitionIndex = 73178;
+inline static constexpr unsigned int LDJIOJPKFAJ_TypeDefinitionIndex = 74389;
 
 	class LDJIOJPKFAJ : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Text* AEJPECICBGN; // 0x60
-		::UnityEngine::Transform* MGCMKLNGPOF; // 0x68
-		::UnityEngine::UI::Text* JKOMLECEPJL; // 0x70
-		::UnityEngine::Transform* EFNNMOKGGEB; // 0x78
+		::UnityEngine::Transform* EFNNMOKGGEB; // 0x68
+		::UnityEngine::Transform* MGCMKLNGPOF; // 0x70
+		::UnityEngine::UI::Text* JKOMLECEPJL; // 0x78
 		::RPG::Client::UIStateCtrl* GIMAEGBDOBL; // 0x80
 		::UnityEngine::UI::Text* DKPGGBHIKII; // 0x88
+		::UnityEngine::UI::Text* AEJPECICBGN; // 0x90
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LDJIOJPKFAJ_CTOR_OFFSET))(this);

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int OECEIBFKDGD_TypeDefinitionIndex = 57543;
+inline static constexpr unsigned int OECEIBFKDGD_TypeDefinitionIndex = 58674;
 
 	struct alignas(8) OECEIBFKDGD
 	{

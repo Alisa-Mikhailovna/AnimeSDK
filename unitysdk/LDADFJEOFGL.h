@@ -1,20 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LDADFJEOFGL_TypeDefinitionIndex = 29666;
+inline static constexpr unsigned int LDADFJEOFGL_TypeDefinitionIndex = 30426;
 
 	enum class LDADFJEOFGL : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		IFAAMAEKHMA = 1931,
-		FMJBIBLGMPE = 1959,
-		PLMDADNMAEF = 1970,
-		PPPIJCMEAKH = 1974,
-		JPCFFNNOINO = 1918,
-		LMHLMHHADDE = 1919,
-		LNEPKAIOAKB = 1906,
-		NIGJMCKDBJL = 1971,
-		EGJDNEKJCBF = 1987,
-		PDCIIFCCBEH = 1927,
-		APPHIAAOGJJ = 1905,
+		IFAAMAEKHMA = 1996,
+		JPCFFNNOINO = 1991,
+		PLMDADNMAEF = 1978,
+		NIGJMCKDBJL = 1933,
+		FMJBIBLGMPE = 1907,
+		PDCIIFCCBEH = 1908,
+		LMHLMHHADDE = 1954,
+		EGJDNEKJCBF = 1942,
+		PPPIJCMEAKH = 1983,
+		APPHIAAOGJJ = 1973,
+		LNEPKAIOAKB = 1926,
 	};

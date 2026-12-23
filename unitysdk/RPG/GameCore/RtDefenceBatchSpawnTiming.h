@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDefenceBatchSpawnTiming_TypeDefinitionIndex = 18233;
+	inline static constexpr unsigned int RtDefenceBatchSpawnTiming_TypeDefinitionIndex = 18853;
 
 	enum class RtDefenceBatchSpawnTiming : ::System::Int32
 	{

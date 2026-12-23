@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_NONSERIALIZEDATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4078F0)
+#define SYSTEM_NONSERIALIZEDATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E246F60)
 
 namespace System
 {

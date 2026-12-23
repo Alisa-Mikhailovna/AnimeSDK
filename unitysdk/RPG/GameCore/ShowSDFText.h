@@ -9,13 +9,13 @@ namespace RPG::GameCore { class ShowSDFText; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWSDFTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF5E40)
-#define RPG_GAMECORE_SHOWSDFTEXT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF5ED0)
-#define RPG_GAMECORE_SHOWSDFTEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF5D90)
+#define RPG_GAMECORE_SHOWSDFTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC3D7C0)
+#define RPG_GAMECORE_SHOWSDFTEXT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC3D850)
+#define RPG_GAMECORE_SHOWSDFTEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC3D710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowSDFText_TypeDefinitionIndex = 21248;
+	inline static constexpr unsigned int ShowSDFText_TypeDefinitionIndex = 21895;
 
 	class ShowSDFText : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,11 +4,11 @@
 namespace RPG::Client::Prop { class OraclePuzzleSolutionItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PROP_ORACLEPUZZLESOLUTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE7B9B60)
+#define RPG_CLIENT_PROP_ORACLEPUZZLESOLUTION_CTOR_OFFSET UNITYSDK_OFFSET(0xF16F2E0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OraclePuzzleSolution_TypeDefinitionIndex = 81469;
+	inline static constexpr unsigned int OraclePuzzleSolution_TypeDefinitionIndex = 83374;
 
 	class OraclePuzzleSolution : public ::System::Object
 	{

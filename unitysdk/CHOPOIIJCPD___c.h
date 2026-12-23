@@ -4,18 +4,18 @@
 class CHOPOIIJCPD;
 namespace System { class Object; }
 
-#define CHOPOIIJCPD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F39E360)
-#define CHOPOIIJCPD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F39E3A0)
-#define CHOPOIIJCPD___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x1F39E3B0)
+#define CHOPOIIJCPD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2026BA00)
+#define CHOPOIIJCPD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2026BA40)
+#define CHOPOIIJCPD___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x2026BA50)
 
-inline static constexpr unsigned int CHOPOIIJCPD___c_TypeDefinitionIndex = 35398;
+inline static constexpr unsigned int CHOPOIIJCPD___c_TypeDefinitionIndex = 36156;
 
 	class CHOPOIIJCPD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10A40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BFA0);
 		}
 
 		static ::System::Void _cctor()

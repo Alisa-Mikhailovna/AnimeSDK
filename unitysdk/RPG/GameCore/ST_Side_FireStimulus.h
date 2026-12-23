@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ST_Side_FireStimulus; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ST_SIDE_FIRESTIMULUS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC95E10)
-#define RPG_GAMECORE_ST_SIDE_FIRESTIMULUS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC95E20)
-#define RPG_GAMECORE_ST_SIDE_FIRESTIMULUS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC95DE0)
+#define RPG_GAMECORE_ST_SIDE_FIRESTIMULUS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB3D0C0)
+#define RPG_GAMECORE_ST_SIDE_FIRESTIMULUS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB3D0D0)
+#define RPG_GAMECORE_ST_SIDE_FIRESTIMULUS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB3D090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_Side_FireStimulus_TypeDefinitionIndex = 20477;
+	inline static constexpr unsigned int ST_Side_FireStimulus_TypeDefinitionIndex = 21124;
 
 	class ST_Side_FireStimulus : public ::RPG::GameCore::STTaskConfig
 	{

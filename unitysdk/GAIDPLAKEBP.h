@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace RPG::Client::FateRin::Battle { class FateRinBattleHudHoverBrain; }
 
-#define GAIDPLAKEBP_CTOR_OFFSET UNITYSDK_OFFSET(0x16870800)
-#define GAIDPLAKEBP_DDDBKDFGAHF_OFFSET UNITYSDK_OFFSET(0x16870650)
+#define GAIDPLAKEBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1736F960)
+#define GAIDPLAKEBP_DDDBKDFGAHF_OFFSET UNITYSDK_OFFSET(0x1736F7B0)
 
-inline static constexpr unsigned int GAIDPLAKEBP_TypeDefinitionIndex = 83772;
+inline static constexpr unsigned int GAIDPLAKEBP_TypeDefinitionIndex = 85699;
 
 	class GAIDPLAKEBP : public ::OMCMJNICFCH
 	{

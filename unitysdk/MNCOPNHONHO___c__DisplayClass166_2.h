@@ -3,11 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define MNCOPNHONHO___C__DISPLAYCLASS166_2_CTOR_OFFSET UNITYSDK_OFFSET(0xC2B17F0)
+#define MNCOPNHONHO___C__DISPLAYCLASS166_2_CTOR_OFFSET UNITYSDK_OFFSET(0xCA56020)
 
-inline static constexpr unsigned int MNCOPNHONHO___c__DisplayClass166_2_TypeDefinitionIndex = 79024;
+inline static constexpr unsigned int MNCOPNHONHO___c__DisplayClass166_2_TypeDefinitionIndex = 80269;
 
-	template <typename T1, typename T2>
 	class MNCOPNHONHO___c__DisplayClass166_2 : public ::System::Object
 	{
 	public:

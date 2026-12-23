@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchBloodLinkTargets; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HHJLKCJLIJA_CTOR_OFFSET UNITYSDK_OFFSET(0x16C1D7C0)
-#define HHJLKCJLIJA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C1D810)
+#define HHJLKCJLIJA_CTOR_OFFSET UNITYSDK_OFFSET(0x17791280)
+#define HHJLKCJLIJA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x177912D0)
 
-inline static constexpr unsigned int HHJLKCJLIJA_TypeDefinitionIndex = 60418;
+inline static constexpr unsigned int HHJLKCJLIJA_TypeDefinitionIndex = 61554;
 
 	class HHJLKCJLIJA
 	{

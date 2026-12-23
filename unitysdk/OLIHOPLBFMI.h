@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OLIHOPLBFMI_CTOR_OFFSET UNITYSDK_OFFSET(0xC8089F0)
+#define OLIHOPLBFMI_CTOR_OFFSET UNITYSDK_OFFSET(0xD0048F0)
 
-inline static constexpr unsigned int OLIHOPLBFMI_TypeDefinitionIndex = 50112;
+inline static constexpr unsigned int OLIHOPLBFMI_TypeDefinitionIndex = 50969;
 
 	class OLIHOPLBFMI : public ::System::Object
 	{

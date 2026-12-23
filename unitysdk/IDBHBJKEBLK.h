@@ -5,11 +5,11 @@ class JNBAPNPIADL;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define IDBHBJKEBLK_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x16E16190)
-#define IDBHBJKEBLK_CTOR_OFFSET UNITYSDK_OFFSET(0x16E16330)
-#define IDBHBJKEBLK_OBHHNAKALGL_OFFSET UNITYSDK_OFFSET(0x16E16100)
+#define IDBHBJKEBLK_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1799D400)
+#define IDBHBJKEBLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1799D5A0)
+#define IDBHBJKEBLK_OBHHNAKALGL_OFFSET UNITYSDK_OFFSET(0x1799D370)
 
-inline static constexpr unsigned int IDBHBJKEBLK_TypeDefinitionIndex = 62786;
+inline static constexpr unsigned int IDBHBJKEBLK_TypeDefinitionIndex = 63962;
 
 	class IDBHBJKEBLK : public ::System::Object
 	{

@@ -4,21 +4,21 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class IEqualityComparer_1; }
 
-#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENEQUALITYCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x203C6380)
-#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENEQUALITYCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x203C6370)
-#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENEQUALITYCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x203C6260)
-#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENEQUALITYCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x203C6310)
+#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENEQUALITYCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x212BFA60)
+#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENEQUALITYCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x212BFA50)
+#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENEQUALITYCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x212BF940)
+#define CYSHARP_THREADING_TASKS_CANCELLATIONTOKENEQUALITYCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x212BF9F0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int CancellationTokenEqualityComparer_TypeDefinitionIndex = 39062;
+	inline static constexpr unsigned int CancellationTokenEqualityComparer_TypeDefinitionIndex = 39721;
 
 	class CancellationTokenEqualityComparer : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::IEqualityComparer_1<::System::Threading::CancellationToken>** StaticGet_Default()
 		{
-			return (::System::Collections::Generic::IEqualityComparer_1<::System::Threading::CancellationToken>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "CancellationTokenEqualityComparer")->GetStaticField(0x36380);
+			return (::System::Collections::Generic::IEqualityComparer_1<::System::Threading::CancellationToken>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "CancellationTokenEqualityComparer")->GetStaticField(0xD170);
 		}
 
 		::System::Void _ctor()

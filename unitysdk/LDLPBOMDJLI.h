@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ApplySwordTrainingOptionStrategy; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LDLPBOMDJLI_CTOR_OFFSET UNITYSDK_OFFSET(0xBED2750)
-#define LDLPBOMDJLI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBED2800)
-#define LDLPBOMDJLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBED2760)
-#define LDLPBOMDJLI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBED27B0)
-#define LDLPBOMDJLI_TICK_OFFSET UNITYSDK_OFFSET(0xBED2940)
+#define LDLPBOMDJLI_CTOR_OFFSET UNITYSDK_OFFSET(0xC61F870)
+#define LDLPBOMDJLI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC61F920)
+#define LDLPBOMDJLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC61F880)
+#define LDLPBOMDJLI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC61F8D0)
+#define LDLPBOMDJLI_TICK_OFFSET UNITYSDK_OFFSET(0xC61FA70)
 
-inline static constexpr unsigned int LDLPBOMDJLI_TypeDefinitionIndex = 59171;
+inline static constexpr unsigned int LDLPBOMDJLI_TypeDefinitionIndex = 60303;
 
 	class LDLPBOMDJLI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::ApplySwordTrainingOptionStrategy* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::ApplySwordTrainingOptionStrategy* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ApplySwordTrainingOptionStrategy* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ApplySwordTrainingOptionStrategy*))((::PBYTE)hIl2Cpp + LDLPBOMDJLI_CTOR_OFFSET))(this, a1, a2);

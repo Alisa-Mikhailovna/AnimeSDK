@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraAbilityBase; }
 namespace RPG::GameCore { class ChimeraAbilityList; }
 
-#define RPG_GAMECORE_CHIMERAABILITYLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A7B30)
-#define RPG_GAMECORE_CHIMERAABILITYLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7A79E0)
+#define RPG_GAMECORE_CHIMERAABILITYLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F656780)
+#define RPG_GAMECORE_CHIMERAABILITYLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F656630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraAbilityList_TypeDefinitionIndex = 15996;
+	inline static constexpr unsigned int ChimeraAbilityList_TypeDefinitionIndex = 16366;
 
 	class ChimeraAbilityList : public ::RPG::GameCore::JsonConfig
 	{

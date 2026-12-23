@@ -4,13 +4,13 @@
 namespace Hdg { class rdtUdpMessageHello; }
 namespace System::Threading { class Thread; }
 
-#define HDG_SERVERBROADCASTER_CTOR_OFFSET UNITYSDK_OFFSET(0xB58F120)
-#define HDG_SERVERBROADCASTER_STOP_OFFSET UNITYSDK_OFFSET(0xB58ED60)
-#define HDG_SERVERBROADCASTER_THREADFUNC_OFFSET UNITYSDK_OFFSET(0xB59A710)
+#define HDG_SERVERBROADCASTER_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C6180)
+#define HDG_SERVERBROADCASTER_STOP_OFFSET UNITYSDK_OFFSET(0xB8C5DC0)
+#define HDG_SERVERBROADCASTER_THREADFUNC_OFFSET UNITYSDK_OFFSET(0xB8D16F0)
 
 namespace Hdg
 {
-	inline static constexpr unsigned int ServerBroadcaster_TypeDefinitionIndex = 47973;
+	inline static constexpr unsigned int ServerBroadcaster_TypeDefinitionIndex = 48819;
 
 	class ServerBroadcaster : public ::System::Object
 	{

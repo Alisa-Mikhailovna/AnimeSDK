@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_BOOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDC5110)
+#define MIHOYO_SDK_BOOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE1300)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Bool_TypeDefinitionIndex = 7577;
+	inline static constexpr unsigned int Bool_TypeDefinitionIndex = 7592;
 
 	class Bool : public ::System::Object
 	{

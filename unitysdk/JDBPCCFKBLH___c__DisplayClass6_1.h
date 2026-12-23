@@ -4,12 +4,11 @@
 class JBPOKKNFOKM;
 namespace System { class Object; }
 
-#define JDBPCCFKBLH___C__DISPLAYCLASS6_1_CTOR_OFFSET UNITYSDK_OFFSET(0xB904930)
-#define JDBPCCFKBLH___C__DISPLAYCLASS6_1___REQUESTRANKBOARD_B__1_OFFSET UNITYSDK_OFFSET(0xB904940)
+#define JDBPCCFKBLH___C__DISPLAYCLASS6_1_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE4600)
+#define JDBPCCFKBLH___C__DISPLAYCLASS6_1___REQUESTRANKBOARD_B__1_OFFSET UNITYSDK_OFFSET(0xBFE4610)
 
-inline static constexpr unsigned int JDBPCCFKBLH___c__DisplayClass6_1_TypeDefinitionIndex = 84874;
+inline static constexpr unsigned int JDBPCCFKBLH___c__DisplayClass6_1_TypeDefinitionIndex = 87546;
 
-	template <typename T>
 	class JDBPCCFKBLH___c__DisplayClass6_1 : public ::System::Object
 	{
 	public:

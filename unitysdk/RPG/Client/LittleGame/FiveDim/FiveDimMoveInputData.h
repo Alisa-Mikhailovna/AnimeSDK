@@ -4,7 +4,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FiveDimMoveInputData_TypeDefinitionIndex = 79572;
+	inline static constexpr unsigned int FiveDimMoveInputData_TypeDefinitionIndex = 80817;
 
 	struct alignas(4) FiveDimMoveInputData
 	{

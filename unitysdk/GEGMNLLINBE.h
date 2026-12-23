@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByCanMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GEGMNLLINBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1690E9B0)
-#define GEGMNLLINBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1690E9E0)
+#define GEGMNLLINBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1745E170)
+#define GEGMNLLINBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1745E1A0)
 
-inline static constexpr unsigned int GEGMNLLINBE_TypeDefinitionIndex = 55338;
+inline static constexpr unsigned int GEGMNLLINBE_TypeDefinitionIndex = 56467;
 
 	class GEGMNLLINBE
 	{

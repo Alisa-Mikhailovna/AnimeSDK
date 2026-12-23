@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ForceSetDialogCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JNFIJALHLEG_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA9050)
-#define JNFIJALHLEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAA9080)
+#define JNFIJALHLEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC19A5A0)
+#define JNFIJALHLEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC19A5D0)
 
-inline static constexpr unsigned int JNFIJALHLEG_TypeDefinitionIndex = 59366;
+inline static constexpr unsigned int JNFIJALHLEG_TypeDefinitionIndex = 60500;
 
 	class JNFIJALHLEG
 	{

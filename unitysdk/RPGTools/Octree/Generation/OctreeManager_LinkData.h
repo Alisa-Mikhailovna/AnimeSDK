@@ -5,7 +5,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPGTools::Octree::Generation
 {
-	inline static constexpr unsigned int OctreeManager_LinkData_TypeDefinitionIndex = 49946;
+	inline static constexpr unsigned int OctreeManager_LinkData_TypeDefinitionIndex = 50808;
 
 	struct alignas(8) OctreeManager_LinkData
 	{

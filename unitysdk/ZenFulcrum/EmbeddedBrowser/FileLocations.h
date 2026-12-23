@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace ZenFulcrum::EmbeddedBrowser { class FileLocations_CEFDirs; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_FILELOCATIONS_GETCEFDIRS_OFFSET UNITYSDK_OFFSET(0x2090D8D0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_FILELOCATIONS_GET_DIRS_OFFSET UNITYSDK_OFFSET(0x208E7180)
+#define ZENFULCRUM_EMBEDDEDBROWSER_FILELOCATIONS_GETCEFDIRS_OFFSET UNITYSDK_OFFSET(0x21804400)
+#define ZENFULCRUM_EMBEDDEDBROWSER_FILELOCATIONS_GET_DIRS_OFFSET UNITYSDK_OFFSET(0x217DDCF0)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int FileLocations_TypeDefinitionIndex = 40434;
+	inline static constexpr unsigned int FileLocations_TypeDefinitionIndex = 41093;
 
 	class FileLocations : public ::System::Object
 	{
 	public:
 		static ::ZenFulcrum::EmbeddedBrowser::FileLocations_CEFDirs** StaticGet__dirs()
 		{
-			return (::ZenFulcrum::EmbeddedBrowser::FileLocations_CEFDirs**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "FileLocations")->GetStaticField(0x497F0);
+			return (::ZenFulcrum::EmbeddedBrowser::FileLocations_CEFDirs**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "FileLocations")->GetStaticField(0x19990);
 		}
 
 		// static const ::System::String* SlaveExecutable; // 0x0

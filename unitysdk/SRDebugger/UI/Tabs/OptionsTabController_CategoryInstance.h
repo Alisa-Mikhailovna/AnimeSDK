@@ -5,19 +5,19 @@ namespace SRDebugger::UI::Controls { class OptionsControlBase; }
 namespace SRDebugger::UI::Other { class CategoryGroup; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SRDEBUGGER_UI_TABS_OPTIONSTABCONTROLLER_CATEGORYINSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x2001DA10)
-#define SRDEBUGGER_UI_TABS_OPTIONSTABCONTROLLER_CATEGORYINSTANCE_GET_CATEGORYGROUP_OFFSET UNITYSDK_OFFSET(0x2001F390)
-#define SRDEBUGGER_UI_TABS_OPTIONSTABCONTROLLER_CATEGORYINSTANCE_SET_CATEGORYGROUP_OFFSET UNITYSDK_OFFSET(0x2001F3A0)
+#define SRDEBUGGER_UI_TABS_OPTIONSTABCONTROLLER_CATEGORYINSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x20F190D0)
+#define SRDEBUGGER_UI_TABS_OPTIONSTABCONTROLLER_CATEGORYINSTANCE_GET_CATEGORYGROUP_OFFSET UNITYSDK_OFFSET(0x20F1AA50)
+#define SRDEBUGGER_UI_TABS_OPTIONSTABCONTROLLER_CATEGORYINSTANCE_SET_CATEGORYGROUP_OFFSET UNITYSDK_OFFSET(0x20F1AA60)
 
 namespace SRDebugger::UI::Tabs
 {
-	inline static constexpr unsigned int OptionsTabController_CategoryInstance_TypeDefinitionIndex = 38920;
+	inline static constexpr unsigned int OptionsTabController_CategoryInstance_TypeDefinitionIndex = 39579;
 
 	class OptionsTabController_CategoryInstance : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::SRDebugger::UI::Controls::OptionsControlBase*>* Options; // 0x10
-		::SRDebugger::UI::Other::CategoryGroup* _CategoryGroup_k__BackingField; // 0x18
+		::SRDebugger::UI::Other::CategoryGroup* _CategoryGroup_k__BackingField; // 0x10
+		::System::Collections::Generic::List_1<::SRDebugger::UI::Controls::OptionsControlBase*>* Options; // 0x18
 		::System::Void _ctor(::SRDebugger::UI::Other::CategoryGroup* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::SRDebugger::UI::Other::CategoryGroup*))((::PBYTE)hIl2Cpp + SRDEBUGGER_UI_TABS_OPTIONSTABCONTROLLER_CATEGORYINSTANCE_CTOR_OFFSET))(this, a1);

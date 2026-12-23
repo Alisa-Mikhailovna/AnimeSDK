@@ -5,11 +5,11 @@
 namespace MiHoYo::SDK { class JSONNode; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_NEWDEVICEINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF23EA0)
+#define MIHOYO_SDK_WIN_NEWDEVICEINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD43130)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int NewDeviceInfoModel_TypeDefinitionIndex = 9341;
+	inline static constexpr unsigned int NewDeviceInfoModel_TypeDefinitionIndex = 9457;
 
 	class NewDeviceInfoModel : public ::System::Object
 	{

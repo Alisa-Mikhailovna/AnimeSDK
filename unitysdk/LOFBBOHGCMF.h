@@ -3,10 +3,10 @@
 class PLEFHKNEOCE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LOFBBOHGCMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC05E8B0)
-#define LOFBBOHGCMF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC05E8E0)
+#define LOFBBOHGCMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC7CC6C0)
+#define LOFBBOHGCMF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7CC6F0)
 
-inline static constexpr unsigned int LOFBBOHGCMF_TypeDefinitionIndex = 59226;
+inline static constexpr unsigned int LOFBBOHGCMF_TypeDefinitionIndex = 60358;
 
 	class LOFBBOHGCMF
 	{

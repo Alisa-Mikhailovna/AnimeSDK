@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FixStrecthDimension_TypeDefinitionIndex = 72575;
+	inline static constexpr unsigned int FixStrecthDimension_TypeDefinitionIndex = 73790;
 
 	enum class FixStrecthDimension : ::System::Int32
 	{

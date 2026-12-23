@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IActivityQuestRewardTabInfo_TypeDefinitionIndex = 63150;
+	inline static constexpr unsigned int IActivityQuestRewardTabInfo_TypeDefinitionIndex = 64328;
 
 	class IActivityQuestRewardTabInfo
 	{

@@ -6,10 +6,10 @@ class KNFCEJEJINK;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPOGDNFFIDI_CTOR_OFFSET UNITYSDK_OFFSET(0xC601F00)
-#define NPOGDNFFIDI_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xC601E60)
+#define NPOGDNFFIDI_CTOR_OFFSET UNITYSDK_OFFSET(0xCDC3970)
+#define NPOGDNFFIDI_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xCDC38D0)
 
-inline static constexpr unsigned int NPOGDNFFIDI_TypeDefinitionIndex = 80419;
+inline static constexpr unsigned int NPOGDNFFIDI_TypeDefinitionIndex = 82000;
 
 	class NPOGDNFFIDI : public ::HBLDGJCDJPF
 	{

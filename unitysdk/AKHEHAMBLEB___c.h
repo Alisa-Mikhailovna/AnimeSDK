@@ -4,18 +4,18 @@
 class AKHEHAMBLEB;
 namespace System { class Object; }
 
-#define AKHEHAMBLEB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6891F0)
-#define AKHEHAMBLEB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F689230)
-#define AKHEHAMBLEB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F689240)
+#define AKHEHAMBLEB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20553B60)
+#define AKHEHAMBLEB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20553BA0)
+#define AKHEHAMBLEB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20553BB0)
 
-inline static constexpr unsigned int AKHEHAMBLEB___c_TypeDefinitionIndex = 29914;
+inline static constexpr unsigned int AKHEHAMBLEB___c_TypeDefinitionIndex = 30674;
 
 	class AKHEHAMBLEB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DC00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2CC10);
 		}
 
 		static ::System::Void _cctor()

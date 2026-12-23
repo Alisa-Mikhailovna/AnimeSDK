@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DHHDBNNPIOL_CTOR_OFFSET UNITYSDK_OFFSET(0xF94ACA0)
-#define DHHDBNNPIOL_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xF94AC00)
+#define DHHDBNNPIOL_CTOR_OFFSET UNITYSDK_OFFSET(0x109BFB20)
+#define DHHDBNNPIOL_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x109BFA80)
 
-inline static constexpr unsigned int DHHDBNNPIOL_TypeDefinitionIndex = 63867;
+inline static constexpr unsigned int DHHDBNNPIOL_TypeDefinitionIndex = 65044;
 
 	class DHHDBNNPIOL : public ::System::Object
 	{

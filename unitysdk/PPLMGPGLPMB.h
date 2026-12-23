@@ -4,10 +4,10 @@
 namespace RPG::Client { class ActivityRaidAlleyOrderData; }
 namespace RPG::Client { class ActivityRaidAlleySpecialOrderData; }
 
-#define PPLMGPGLPMB_JOLJKLAFHEP_OFFSET UNITYSDK_OFFSET(0xCCC3210)
-#define PPLMGPGLPMB_OHFNGKOCCIO_OFFSET UNITYSDK_OFFSET(0xCCC3290)
+#define PPLMGPGLPMB_JOLJKLAFHEP_OFFSET UNITYSDK_OFFSET(0xD4F1CA0)
+#define PPLMGPGLPMB_OHFNGKOCCIO_OFFSET UNITYSDK_OFFSET(0xD4F1D20)
 
-inline static constexpr unsigned int PPLMGPGLPMB_TypeDefinitionIndex = 63655;
+inline static constexpr unsigned int PPLMGPGLPMB_TypeDefinitionIndex = 64832;
 
 	class PPLMGPGLPMB : public ::System::Object
 	{

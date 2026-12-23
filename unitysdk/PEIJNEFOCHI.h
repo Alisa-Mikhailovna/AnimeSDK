@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PEIJNEFOCHI_TypeDefinitionIndex = 29715;
+inline static constexpr unsigned int PEIJNEFOCHI_TypeDefinitionIndex = 30475;
 
 	enum class PEIJNEFOCHI : ::System::Int32
 	{

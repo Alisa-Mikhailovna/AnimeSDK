@@ -4,9 +4,9 @@
 namespace System { class String; }
 namespace UnityEngine::Rendering { class BatchAnimationInstance; }
 
-#define LMOEPMDHHOM_GCBIIHKKBBA_OFFSET UNITYSDK_OFFSET(0xC02EA80)
+#define LMOEPMDHHOM_GCBIIHKKBBA_OFFSET UNITYSDK_OFFSET(0xC79B4F0)
 
-inline static constexpr unsigned int LMOEPMDHHOM_TypeDefinitionIndex = 48313;
+inline static constexpr unsigned int LMOEPMDHHOM_TypeDefinitionIndex = 49159;
 
 	class LMOEPMDHHOM : public ::System::Object
 	{

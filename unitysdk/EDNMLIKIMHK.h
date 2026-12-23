@@ -9,12 +9,12 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define EDNMLIKIMHK_CCTOR_OFFSET UNITYSDK_OFFSET(0x140EAA40)
-#define EDNMLIKIMHK_CTOR_OFFSET UNITYSDK_OFFSET(0x140EA9F0)
-#define EDNMLIKIMHK_HABIPGHPLEB_OFFSET UNITYSDK_OFFSET(0x140EA610)
-#define EDNMLIKIMHK_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x140EA270)
+#define EDNMLIKIMHK_CCTOR_OFFSET UNITYSDK_OFFSET(0x15D16E10)
+#define EDNMLIKIMHK_CTOR_OFFSET UNITYSDK_OFFSET(0x15D16DC0)
+#define EDNMLIKIMHK_HABIPGHPLEB_OFFSET UNITYSDK_OFFSET(0x15D169E0)
+#define EDNMLIKIMHK_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x15D16640)
 
-inline static constexpr unsigned int EDNMLIKIMHK_TypeDefinitionIndex = 58406;
+inline static constexpr unsigned int EDNMLIKIMHK_TypeDefinitionIndex = 59537;
 
 	class EDNMLIKIMHK : public ::System::Object
 	{
@@ -22,7 +22,7 @@ inline static constexpr unsigned int EDNMLIKIMHK_TypeDefinitionIndex = 58406;
 		::System::Collections::Generic::List_1<::HPELHHKMIEK*>* BPKGBGDJCHG; // 0x10
 		static ::RPG::MVector3* StaticGet_JDFCENAIIAG()
 		{
-			return (::RPG::MVector3*)UnitySDK::FromName("", "EDNMLIKIMHK")->GetStaticField(0x16050);
+			return (::RPG::MVector3*)UnitySDK::FromName("", "EDNMLIKIMHK")->GetStaticField(0x155F0);
 		}
 
 		// static const ::System::Object EBDACMJDHFN; // 0x0

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PlayerBehaviorFlag_TypeDefinitionIndex = 44406;
+	inline static constexpr unsigned int PlayerBehaviorFlag_TypeDefinitionIndex = 45064;
 
 	enum class PlayerBehaviorFlag : ::System::Int32
 	{

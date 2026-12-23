@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTutorialTaskRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTTUTORIALTASKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95CD40)
-#define RPG_GAMECORE_GRIDFIGHTTUTORIALTASKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95CC10)
+#define RPG_GAMECORE_GRIDFIGHTTUTORIALTASKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F836980)
+#define RPG_GAMECORE_GRIDFIGHTTUTORIALTASKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F836850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTutorialTaskRow_TypeDefinitionIndex = 13776;
+	inline static constexpr unsigned int GridFightTutorialTaskRow_TypeDefinitionIndex = 14142;
 
 	class GridFightTutorialTaskRow : public ::System::Object
 	{

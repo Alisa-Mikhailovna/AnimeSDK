@@ -8,19 +8,19 @@ namespace RPG::Client { class GridFightSpotLightTrack; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define APCCEPNCBEE_CTOR_OFFSET UNITYSDK_OFFSET(0x169F6410)
-#define APCCEPNCBEE_FHONJDBHJGC_OFFSET UNITYSDK_OFFSET(0x169F5B60)
-#define APCCEPNCBEE_IIFPGNCJCDG_OFFSET UNITYSDK_OFFSET(0x169F6010)
-#define APCCEPNCBEE_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0x169F5620)
-#define APCCEPNCBEE_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0x169F4D60)
+#define APCCEPNCBEE_CTOR_OFFSET UNITYSDK_OFFSET(0x173B7530)
+#define APCCEPNCBEE_FHONJDBHJGC_OFFSET UNITYSDK_OFFSET(0x173B6C90)
+#define APCCEPNCBEE_IIFPGNCJCDG_OFFSET UNITYSDK_OFFSET(0x173B7130)
+#define APCCEPNCBEE_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0x173B6760)
+#define APCCEPNCBEE_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0x173B5EB0)
 
-inline static constexpr unsigned int APCCEPNCBEE_TypeDefinitionIndex = 66991;
+inline static constexpr unsigned int APCCEPNCBEE_TypeDefinitionIndex = 68183;
 
 	class APCCEPNCBEE : public ::RPG::Client::GridFightUpdateSummarizer
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>* LLIAEIFPLAE; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>* PNOFGIMOLGC; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>* PNOFGIMOLGC; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>* LLIAEIFPLAE; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + APCCEPNCBEE_CTOR_OFFSET))(this);

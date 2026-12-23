@@ -4,10 +4,10 @@ class MOFBPDIGHKJ;
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define GCKNEMLNKNE_CTOR_OFFSET UNITYSDK_OFFSET(0x168B8DA0)
-#define GCKNEMLNKNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168B8DD0)
+#define GCKNEMLNKNE_CTOR_OFFSET UNITYSDK_OFFSET(0x174008B0)
+#define GCKNEMLNKNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174008E0)
 
-inline static constexpr unsigned int GCKNEMLNKNE_TypeDefinitionIndex = 56609;
+inline static constexpr unsigned int GCKNEMLNKNE_TypeDefinitionIndex = 57738;
 
 	class GCKNEMLNKNE
 	{

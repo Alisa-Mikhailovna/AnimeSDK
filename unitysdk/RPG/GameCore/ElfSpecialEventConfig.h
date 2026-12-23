@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ElfSpecialEventConfig; }
 namespace RPG::GameCore { class ElfSpecialEventSelect; }
 namespace RPG::GameCore { class ElfSpecialEventWaveOrder; }
 
-#define RPG_GAMECORE_ELFSPECIALEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8763E0)
-#define RPG_GAMECORE_ELFSPECIALEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E876240)
+#define RPG_GAMECORE_ELFSPECIALEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70B570)
+#define RPG_GAMECORE_ELFSPECIALEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F70B3D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfSpecialEventConfig_TypeDefinitionIndex = 18659;
+	inline static constexpr unsigned int ElfSpecialEventConfig_TypeDefinitionIndex = 19279;
 
 	class ElfSpecialEventConfig : public ::RPG::GameCore::JsonConfig
 	{

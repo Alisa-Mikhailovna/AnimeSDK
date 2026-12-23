@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class EAGPPDDBBIM;
 
-#define OLIJAGFAOBM_CHECK_OFFSET UNITYSDK_OFFSET(0xC808A00)
-#define OLIJAGFAOBM_CTOR_OFFSET UNITYSDK_OFFSET(0xC808A50)
+#define OLIJAGFAOBM_CHECK_OFFSET UNITYSDK_OFFSET(0xD004900)
+#define OLIJAGFAOBM_CTOR_OFFSET UNITYSDK_OFFSET(0xD004950)
 
-inline static constexpr unsigned int OLIJAGFAOBM_TypeDefinitionIndex = 80059;
+inline static constexpr unsigned int OLIJAGFAOBM_TypeDefinitionIndex = 81640;
 
 	class OLIJAGFAOBM : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int DoActionSource_TypeDefinitionIndex = 44295;
+	inline static constexpr unsigned int DoActionSource_TypeDefinitionIndex = 44953;
 
 	enum class DoActionSource : ::System::Int32
 	{

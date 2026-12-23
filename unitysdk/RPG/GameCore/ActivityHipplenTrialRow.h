@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityHipplenTrialRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYHIPPLENTRIALROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E578040)
-#define RPG_GAMECORE_ACTIVITYHIPPLENTRIALROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E577E20)
+#define RPG_GAMECORE_ACTIVITYHIPPLENTRIALROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F412A70)
+#define RPG_GAMECORE_ACTIVITYHIPPLENTRIALROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F412850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHipplenTrialRow_TypeDefinitionIndex = 11690;
+	inline static constexpr unsigned int ActivityHipplenTrialRow_TypeDefinitionIndex = 12053;
 
 	class ActivityHipplenTrialRow : public ::System::Object
 	{

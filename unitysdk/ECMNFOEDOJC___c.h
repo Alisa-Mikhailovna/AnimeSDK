@@ -4,18 +4,18 @@
 class ECMNFOEDOJC;
 namespace System { class Object; }
 
-#define ECMNFOEDOJC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F553120)
-#define ECMNFOEDOJC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F553150)
-#define ECMNFOEDOJC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F553160)
+#define ECMNFOEDOJC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20422A50)
+#define ECMNFOEDOJC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20422A80)
+#define ECMNFOEDOJC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20422A90)
 
-inline static constexpr unsigned int ECMNFOEDOJC___c_TypeDefinitionIndex = 34718;
+inline static constexpr unsigned int ECMNFOEDOJC___c_TypeDefinitionIndex = 35476;
 
 	class ECMNFOEDOJC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E9E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D7C0);
 		}
 
 		static ::System::Void _cctor()

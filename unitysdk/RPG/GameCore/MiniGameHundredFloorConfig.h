@@ -6,13 +6,13 @@ namespace RPG::GameCore { class HoyoTagContainer; }
 namespace RPG::GameCore { class MiniGameHundredFloorConfig; }
 namespace RPG::GameCore { class MiniGameHundredFloorWaveConfig; }
 
-#define RPG_GAMECORE_MINIGAMEHUNDREDFLOORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9BB50)
-#define RPG_GAMECORE_MINIGAMEHUNDREDFLOORCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA9BB70)
-#define RPG_GAMECORE_MINIGAMEHUNDREDFLOORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA9BB00)
+#define RPG_GAMECORE_MINIGAMEHUNDREDFLOORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F945DB0)
+#define RPG_GAMECORE_MINIGAMEHUNDREDFLOORCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F945DD0)
+#define RPG_GAMECORE_MINIGAMEHUNDREDFLOORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F945D60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MiniGameHundredFloorConfig_TypeDefinitionIndex = 18973;
+	inline static constexpr unsigned int MiniGameHundredFloorConfig_TypeDefinitionIndex = 19593;
 
 	class MiniGameHundredFloorConfig : public ::RPG::GameCore::BaseScrollGameConfig
 	{

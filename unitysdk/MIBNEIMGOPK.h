@@ -8,20 +8,20 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace SimpleJSON { class JSONNode; }
 
-#define MIBNEIMGOPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3B1C90)
-#define MIBNEIMGOPK_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1E3B1FA0)
-#define MIBNEIMGOPK_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E3B1F40)
-#define MIBNEIMGOPK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E3B1CD0)
-#define MIBNEIMGOPK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3B1C30)
+#define MIBNEIMGOPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F256F10)
+#define MIBNEIMGOPK_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1F257220)
+#define MIBNEIMGOPK_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F2571C0)
+#define MIBNEIMGOPK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F256F50)
+#define MIBNEIMGOPK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F256EB0)
 
-inline static constexpr unsigned int MIBNEIMGOPK_TypeDefinitionIndex = 24613;
+inline static constexpr unsigned int MIBNEIMGOPK_TypeDefinitionIndex = 25263;
 
 	class MIBNEIMGOPK : public ::RPG::GameCore::PredicateConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* DPICNGBHFAC; // 0x20
+		::RPG::GameCore::TargetEvaluator* AAHOJJJPFLD; // 0x20
 		::RPG::GameCore::TargetEvaluator* MKMCENPANNO; // 0x28
-		::RPG::GameCore::TargetEvaluator* AAHOJJJPFLD; // 0x30
+		::RPG::GameCore::DynamicFloat* DPICNGBHFAC; // 0x30
 		::RPG::GameCore::CompareType EHCHAPPGJDJ; // 0x38
 		::System::Void _ctor()
 		{

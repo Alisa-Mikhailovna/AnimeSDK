@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageInvasionMonsterUIStyle_TypeDefinitionIndex = 25254;
+	inline static constexpr unsigned int StageInvasionMonsterUIStyle_TypeDefinitionIndex = 25911;
 
 	enum class StageInvasionMonsterUIStyle : ::System::Int32
 	{

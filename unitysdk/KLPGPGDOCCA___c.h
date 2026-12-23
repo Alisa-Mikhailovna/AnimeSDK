@@ -5,23 +5,23 @@ class KLPGPGDOCCA_AnimatedInstance;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define KLPGPGDOCCA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBD85A20)
-#define KLPGPGDOCCA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBD85A60)
-#define KLPGPGDOCCA___C__PLAY_B__4_0_OFFSET UNITYSDK_OFFSET(0xBD85A70)
+#define KLPGPGDOCCA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC488F00)
+#define KLPGPGDOCCA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC488F40)
+#define KLPGPGDOCCA___C__PLAY_B__4_0_OFFSET UNITYSDK_OFFSET(0xC488F50)
 
-inline static constexpr unsigned int KLPGPGDOCCA___c_TypeDefinitionIndex = 72287;
+inline static constexpr unsigned int KLPGPGDOCCA___c_TypeDefinitionIndex = 73502;
 
 	class KLPGPGDOCCA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55A10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42D40);
 		}
 
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__4_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55A18);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42D48);
 		}
 
 		static ::System::Void _cctor()

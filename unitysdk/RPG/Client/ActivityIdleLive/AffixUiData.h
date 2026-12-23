@@ -6,11 +6,11 @@
 class HIAHLINDEHP;
 namespace System { class String; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_AFFIXUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD8E1A0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_AFFIXUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD670080)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int AffixUiData_TypeDefinitionIndex = 77738;
+	inline static constexpr unsigned int AffixUiData_TypeDefinitionIndex = 78982;
 
 	class AffixUiData : public ::System::Object
 	{

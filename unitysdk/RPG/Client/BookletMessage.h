@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BookletMessage_TypeDefinitionIndex = 74492;
+	inline static constexpr unsigned int BookletMessage_TypeDefinitionIndex = 75703;
 
 	enum class BookletMessage : ::System::Int32
 	{

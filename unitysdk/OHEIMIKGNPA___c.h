@@ -5,23 +5,23 @@ class OHEIMIKGNPA;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define OHEIMIKGNPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC71D800)
-#define OHEIMIKGNPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC71D830)
-#define OHEIMIKGNPA___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xC71D840)
+#define OHEIMIKGNPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF47350)
+#define OHEIMIKGNPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF47390)
+#define OHEIMIKGNPA___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xCF473A0)
 
-inline static constexpr unsigned int OHEIMIKGNPA___c_TypeDefinitionIndex = 53985;
+inline static constexpr unsigned int OHEIMIKGNPA___c_TypeDefinitionIndex = 55114;
 
 	class OHEIMIKGNPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69660);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x636D0);
 		}
 
 		static ::System::Action_1<::OHEIMIKGNPA*>** StaticGet___9__0_0()
 		{
-			return (::System::Action_1<::OHEIMIKGNPA*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69668);
+			return (::System::Action_1<::OHEIMIKGNPA*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x636D8);
 		}
 
 		static ::System::Void _cctor()

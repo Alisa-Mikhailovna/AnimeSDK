@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int IRPData_TypeDefinitionIndex = 36416;
+	inline static constexpr unsigned int IRPData_TypeDefinitionIndex = 37174;
 
 	class IRPData
 	{

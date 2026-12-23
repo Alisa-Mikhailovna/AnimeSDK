@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int GPUDrivenFlag_TypeDefinitionIndex = 38449;
+	inline static constexpr unsigned int GPUDrivenFlag_TypeDefinitionIndex = 39109;
 
 	enum class GPUDrivenFlag : ::System::Int32
 	{

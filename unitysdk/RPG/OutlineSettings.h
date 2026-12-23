@@ -6,11 +6,11 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Shader; }
 
-#define RPG_OUTLINESETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xF347FA0)
+#define RPG_OUTLINESETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xFD10980)
 
 namespace RPG
 {
-	inline static constexpr unsigned int OutlineSettings_TypeDefinitionIndex = 52806;
+	inline static constexpr unsigned int OutlineSettings_TypeDefinitionIndex = 53889;
 
 	class OutlineSettings : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class PMEMIDKDAFG;
 namespace System { class Object; }
 
-#define PMEMIDKDAFG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F25CC20)
-#define PMEMIDKDAFG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F25CC60)
-#define PMEMIDKDAFG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F25CC70)
+#define PMEMIDKDAFG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20125960)
+#define PMEMIDKDAFG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201259A0)
+#define PMEMIDKDAFG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x201259B0)
 
-inline static constexpr unsigned int PMEMIDKDAFG___c_TypeDefinitionIndex = 26944;
+inline static constexpr unsigned int PMEMIDKDAFG___c_TypeDefinitionIndex = 27602;
 
 	class PMEMIDKDAFG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FF60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25C00);
 		}
 
 		static ::System::Void _cctor()

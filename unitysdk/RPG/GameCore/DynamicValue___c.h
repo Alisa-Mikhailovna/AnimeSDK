@@ -4,20 +4,20 @@
 namespace System { class Object; }
 namespace System::Text { class StringBuilder; }
 
-#define RPG_GAMECORE_DYNAMICVALUE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E86A370)
-#define RPG_GAMECORE_DYNAMICVALUE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86A3A0)
-#define RPG_GAMECORE_DYNAMICVALUE___C___CCTOR_B__80_0_OFFSET UNITYSDK_OFFSET(0x1E86A3B0)
+#define RPG_GAMECORE_DYNAMICVALUE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6FF1F0)
+#define RPG_GAMECORE_DYNAMICVALUE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FF220)
+#define RPG_GAMECORE_DYNAMICVALUE___C___CCTOR_B__80_0_OFFSET UNITYSDK_OFFSET(0x1F6FF230)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicValue___c_TypeDefinitionIndex = 10858;
+	inline static constexpr unsigned int DynamicValue___c_TypeDefinitionIndex = 11148;
 
 	class DynamicValue___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x1B2C0);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0xEC00);
 		}
 
 		static ::System::Void _cctor()

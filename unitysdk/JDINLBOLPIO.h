@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetIronTombProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JDINLBOLPIO_CTOR_OFFSET UNITYSDK_OFFSET(0xB915020)
-#define JDINLBOLPIO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB915050)
+#define JDINLBOLPIO_CTOR_OFFSET UNITYSDK_OFFSET(0xBFF5900)
+#define JDINLBOLPIO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFF5930)
 
-inline static constexpr unsigned int JDINLBOLPIO_TypeDefinitionIndex = 56718;
+inline static constexpr unsigned int JDINLBOLPIO_TypeDefinitionIndex = 57847;
 
 	class JDINLBOLPIO
 	{

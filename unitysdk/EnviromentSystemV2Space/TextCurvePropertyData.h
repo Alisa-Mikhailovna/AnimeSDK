@@ -7,13 +7,13 @@ namespace EnviromentSystemV2Space { class PropertyDataBase; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ENVIROMENTSYSTEMV2SPACE_TEXTCURVEPROPERTYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1656B1A0)
-#define ENVIROMENTSYSTEMV2SPACE_TEXTCURVEPROPERTYDATA_EIOEKCFAIMG_OFFSET UNITYSDK_OFFSET(0x1656AF80)
-#define ENVIROMENTSYSTEMV2SPACE_TEXTCURVEPROPERTYDATA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1656AFF0)
+#define ENVIROMENTSYSTEMV2SPACE_TEXTCURVEPROPERTYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x17044DA0)
+#define ENVIROMENTSYSTEMV2SPACE_TEXTCURVEPROPERTYDATA_EIOEKCFAIMG_OFFSET UNITYSDK_OFFSET(0x17044B80)
+#define ENVIROMENTSYSTEMV2SPACE_TEXTCURVEPROPERTYDATA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x17044BF0)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int TextCurvePropertyData_TypeDefinitionIndex = 50476;
+	inline static constexpr unsigned int TextCurvePropertyData_TypeDefinitionIndex = 51333;
 
 	class TextCurvePropertyData : public ::EnviromentSystemV2Space::CustomCurvePropertyData
 	{

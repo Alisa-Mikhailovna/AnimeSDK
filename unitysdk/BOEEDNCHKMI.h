@@ -5,10 +5,10 @@
 class IHPDAAPJNBB;
 namespace RPG::Client { class RechargeShopModule; }
 
-#define BOEEDNCHKMI_CTOR_OFFSET UNITYSDK_OFFSET(0xC76EFE0)
-#define BOEEDNCHKMI_DGOIGEGMDBG_OFFSET UNITYSDK_OFFSET(0xC76F030)
+#define BOEEDNCHKMI_CTOR_OFFSET UNITYSDK_OFFSET(0xD13E9E0)
+#define BOEEDNCHKMI_DGOIGEGMDBG_OFFSET UNITYSDK_OFFSET(0xD13EA30)
 
-inline static constexpr unsigned int BOEEDNCHKMI_TypeDefinitionIndex = 68726;
+inline static constexpr unsigned int BOEEDNCHKMI_TypeDefinitionIndex = 69927;
 
 	class BOEEDNCHKMI : public ::System::Object
 	{

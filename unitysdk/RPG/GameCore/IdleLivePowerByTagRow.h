@@ -6,20 +6,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLivePowerByTagRow; }
 
-#define RPG_GAMECORE_IDLELIVEPOWERBYTAGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E991260)
-#define RPG_GAMECORE_IDLELIVEPOWERBYTAGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E991020)
+#define RPG_GAMECORE_IDLELIVEPOWERBYTAGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86AC20)
+#define RPG_GAMECORE_IDLELIVEPOWERBYTAGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86A9E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLivePowerByTagRow_TypeDefinitionIndex = 11771;
+	inline static constexpr unsigned int IdleLivePowerByTagRow_TypeDefinitionIndex = 12134;
 
 	class IdleLivePowerByTagRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FixPoint TagPowerFactor; // 0x10
-		::RPG::GameCore::FixPoint TagAddPower; // 0x18
-		::RPG::GameCore::ILBattleAvatarTag AvatarTag; // 0x20
-		::System::UInt32 Num; // 0x24
+		::RPG::GameCore::FixPoint TagAddPower; // 0x10
+		::System::UInt32 Num; // 0x18
+		::RPG::GameCore::ILBattleAvatarTag AvatarTag; // 0x1C
+		::RPG::GameCore::FixPoint TagPowerFactor; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVEPOWERBYTAGROW_CTOR_OFFSET))(this);

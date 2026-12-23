@@ -12,55 +12,55 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define JEEOPLLKEEH_AMKCJBAHNJC_OFFSET UNITYSDK_OFFSET(0x1FA259E0)
-#define JEEOPLLKEEH_CABAOCMDPML_OFFSET UNITYSDK_OFFSET(0x1FA259A0)
-#define JEEOPLLKEEH_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FA25F10)
-#define JEEOPLLKEEH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA26250)
-#define JEEOPLLKEEH_CLONE_OFFSET UNITYSDK_OFFSET(0x1FA25970)
-#define JEEOPLLKEEH_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FA25870)
-#define JEEOPLLKEEH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA257E0)
-#define JEEOPLLKEEH_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FA25A30)
-#define JEEOPLLKEEH_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FA25A00)
-#define JEEOPLLKEEH_FPBCPNGJJJA_OFFSET UNITYSDK_OFFSET(0x1FA259B0)
-#define JEEOPLLKEEH_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FA25B60)
-#define JEEOPLLKEEH_HAPELACCNPP_OFFSET UNITYSDK_OFFSET(0x1FA259D0)
-#define JEEOPLLKEEH_HHKNFHDPOOD_OFFSET UNITYSDK_OFFSET(0x1FA259C0)
-#define JEEOPLLKEEH_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FA257A0)
-#define JEEOPLLKEEH_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FA26120)
-#define JEEOPLLKEEH_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FA260B0)
-#define JEEOPLLKEEH_OEMILEFLNHN_OFFSET UNITYSDK_OFFSET(0x1FA259F0)
-#define JEEOPLLKEEH_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FA257D0)
-#define JEEOPLLKEEH_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FA25D30)
-#define JEEOPLLKEEH_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FA25D90)
+#define JEEOPLLKEEH_AMKCJBAHNJC_OFFSET UNITYSDK_OFFSET(0x20900690)
+#define JEEOPLLKEEH_CABAOCMDPML_OFFSET UNITYSDK_OFFSET(0x20900650)
+#define JEEOPLLKEEH_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20900BA0)
+#define JEEOPLLKEEH_CCTOR_OFFSET UNITYSDK_OFFSET(0x20900EE0)
+#define JEEOPLLKEEH_CLONE_OFFSET UNITYSDK_OFFSET(0x20900620)
+#define JEEOPLLKEEH_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20900530)
+#define JEEOPLLKEEH_CTOR_OFFSET UNITYSDK_OFFSET(0x209004A0)
+#define JEEOPLLKEEH_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x209006E0)
+#define JEEOPLLKEEH_EQUALS_OFFSET UNITYSDK_OFFSET(0x209006B0)
+#define JEEOPLLKEEH_FPBCPNGJJJA_OFFSET UNITYSDK_OFFSET(0x20900660)
+#define JEEOPLLKEEH_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20900810)
+#define JEEOPLLKEEH_HAPELACCNPP_OFFSET UNITYSDK_OFFSET(0x20900670)
+#define JEEOPLLKEEH_HHKNFHDPOOD_OFFSET UNITYSDK_OFFSET(0x20900680)
+#define JEEOPLLKEEH_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20900460)
+#define JEEOPLLKEEH_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20900DB0)
+#define JEEOPLLKEEH_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20900D40)
+#define JEEOPLLKEEH_OEMILEFLNHN_OFFSET UNITYSDK_OFFSET(0x209006A0)
+#define JEEOPLLKEEH_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20900490)
+#define JEEOPLLKEEH_TOSTRING_OFFSET UNITYSDK_OFFSET(0x209009E0)
+#define JEEOPLLKEEH_WRITETO_OFFSET UNITYSDK_OFFSET(0x20900A40)
 
-inline static constexpr unsigned int JEEOPLLKEEH_TypeDefinitionIndex = 35215;
+inline static constexpr unsigned int JEEOPLLKEEH_TypeDefinitionIndex = 35973;
 
 	class JEEOPLLKEEH : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* DOCLCAKECCA; // 0x10
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* EHMGJDCEJOE; // 0x10
 		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* EHMGJDCEJOE; // 0x20
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* DOCLCAKECCA; // 0x20
 		::System::UInt32 FBFFHJOBFKC; // 0x28
 		::System::UInt32 EIGJAAPLADO; // 0x2C
-		static ::Google::Protobuf::MessageParser_1<::JEEOPLLKEEH*>** StaticGet_CHLCMCKIGKG()
+		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_NJOPDFMOJNJ()
 		{
-			return (::Google::Protobuf::MessageParser_1<::JEEOPLLKEEH*>**)UnitySDK::FromName("", "JEEOPLLKEEH")->GetStaticField(0x5F480);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JEEOPLLKEEH")->GetStaticField(0x46270);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_HFEGOFEFNMJ()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JEEOPLLKEEH")->GetStaticField(0x5F488);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JEEOPLLKEEH")->GetStaticField(0x46278);
 		}
 
-		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_NJOPDFMOJNJ()
+		static ::Google::Protobuf::MessageParser_1<::JEEOPLLKEEH*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JEEOPLLKEEH")->GetStaticField(0x5F490);
+			return (::Google::Protobuf::MessageParser_1<::JEEOPLLKEEH*>**)UnitySDK::FromName("", "JEEOPLLKEEH")->GetStaticField(0x46280);
 		}
 
 		// static const ::System::Object OGAMAPFEDCP; // 0x0
-		// static const ::System::Object DFPPCAJDBFK; // 0x0
 		// static const ::System::Object EFDMJICCNOB; // 0x0
+		// static const ::System::Object DFPPCAJDBFK; // 0x0
 		// static const ::System::Object FEKMNNACCAJ; // 0x0
 		::System::Void _ctor()
 		{
@@ -102,14 +102,14 @@ inline static constexpr unsigned int JEEOPLLKEEH_TypeDefinitionIndex = 35215;
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + JEEOPLLKEEH_FPBCPNGJJJA_OFFSET))(this, a1);
 		}
 
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* HHKNFHDPOOD()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEOPLLKEEH_HHKNFHDPOOD_OFFSET))(this);
-		}
-
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* HAPELACCNPP()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEOPLLKEEH_HAPELACCNPP_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* HHKNFHDPOOD()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JEEOPLLKEEH_HHKNFHDPOOD_OFFSET))(this);
 		}
 
 		::System::UInt32 AMKCJBAHNJC()

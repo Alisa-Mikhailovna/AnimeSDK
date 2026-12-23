@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define DIHCINGKNAC_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x38FC90)
+#define DIHCINGKNAC_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x747100)
 
-inline static constexpr unsigned int DIHCINGKNAC_TypeDefinitionIndex = 54957;
+inline static constexpr unsigned int DIHCINGKNAC_TypeDefinitionIndex = 56086;
 
 	struct alignas(4) DIHCINGKNAC
 	{

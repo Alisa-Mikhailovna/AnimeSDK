@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAsrRack_IPlatformConfig_TypeDefinitionIndex = 40895;
+	inline static constexpr unsigned int CriAtomExAsrRack_IPlatformConfig_TypeDefinitionIndex = 41553;
 
 	class CriAtomExAsrRack_IPlatformConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByContainOpInSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OPCPFKCFILF_CTOR_OFFSET UNITYSDK_OFFSET(0xC8A6D00)
-#define OPCPFKCFILF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8A6D30)
+#define OPCPFKCFILF_CTOR_OFFSET UNITYSDK_OFFSET(0xD0AF530)
+#define OPCPFKCFILF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0AF560)
 
-inline static constexpr unsigned int OPCPFKCFILF_TypeDefinitionIndex = 55758;
+inline static constexpr unsigned int OPCPFKCFILF_TypeDefinitionIndex = 56887;
 
 	class OPCPFKCFILF
 	{

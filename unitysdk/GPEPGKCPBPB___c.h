@@ -4,18 +4,18 @@
 class GPEPGKCPBPB;
 namespace System { class Object; }
 
-#define GPEPGKCPBPB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F80B8F0)
-#define GPEPGKCPBPB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F80B930)
-#define GPEPGKCPBPB___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F80B940)
+#define GPEPGKCPBPB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206DCFA0)
+#define GPEPGKCPBPB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206DCFE0)
+#define GPEPGKCPBPB___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x206DCFF0)
 
-inline static constexpr unsigned int GPEPGKCPBPB___c_TypeDefinitionIndex = 34397;
+inline static constexpr unsigned int GPEPGKCPBPB___c_TypeDefinitionIndex = 35155;
 
 	class GPEPGKCPBPB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9400);
 		}
 
 		static ::System::Void _cctor()

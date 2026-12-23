@@ -6,14 +6,14 @@ namespace RPG::Client { class GridFightRoleProperty; }
 namespace RPG::Client { class GridFightTraitEffectElationProperty; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTELATIONTRAITEFFECTPROPERTYOVERVIEW_CCTOR_OFFSET UNITYSDK_OFFSET(0xDAC3610)
-#define RPG_CLIENT_GRIDFIGHTELATIONTRAITEFFECTPROPERTYOVERVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDAC3450)
-#define RPG_CLIENT_GRIDFIGHTELATIONTRAITEFFECTPROPERTYOVERVIEW_GETPROPERTY_OFFSET UNITYSDK_OFFSET(0xDAC3510)
-#define RPG_CLIENT_GRIDFIGHTELATIONTRAITEFFECTPROPERTYOVERVIEW_GET_OVERVIEWPROPERTYCOUNT_OFFSET UNITYSDK_OFFSET(0xDAC3460)
+#define RPG_CLIENT_GRIDFIGHTELATIONTRAITEFFECTPROPERTYOVERVIEW_CCTOR_OFFSET UNITYSDK_OFFSET(0xE44C030)
+#define RPG_CLIENT_GRIDFIGHTELATIONTRAITEFFECTPROPERTYOVERVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE44BE70)
+#define RPG_CLIENT_GRIDFIGHTELATIONTRAITEFFECTPROPERTYOVERVIEW_GETPROPERTY_OFFSET UNITYSDK_OFFSET(0xE44BF30)
+#define RPG_CLIENT_GRIDFIGHTELATIONTRAITEFFECTPROPERTYOVERVIEW_GET_OVERVIEWPROPERTYCOUNT_OFFSET UNITYSDK_OFFSET(0xE44BE80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightElationTraitEffectPropertyOverview_TypeDefinitionIndex = 67166;
+	inline static constexpr unsigned int GridFightElationTraitEffectPropertyOverview_TypeDefinitionIndex = 68358;
 
 	class GridFightElationTraitEffectPropertyOverview : public ::System::Object
 	{
@@ -21,7 +21,7 @@ namespace RPG::Client
 		::RPG::Client::GridFightTraitEffectElationProperty* _Provider; // 0x10
 		static ::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>** StaticGet__PropertyTypes()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("RPG.Client", "GridFightElationTraitEffectPropertyOverview")->GetStaticField(0x6D7B0);
+			return (::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("RPG.Client", "GridFightElationTraitEffectPropertyOverview")->GetStaticField(0x767B0);
 		}
 
 		::System::Void _ctor(::RPG::Client::GridFightTraitEffectElationProperty* a1)

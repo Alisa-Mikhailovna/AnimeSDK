@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_DEBUGUI_CTOR_OFFSET UNITYSDK_OFFSET(0x2056DF40)
+#define UNITYENGINE_RENDERING_DEBUGUI_CTOR_OFFSET UNITYSDK_OFFSET(0x214654C0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_TypeDefinitionIndex = 36451;
+	inline static constexpr unsigned int DebugUI_TypeDefinitionIndex = 37209;
 
 	class DebugUI : public ::System::Object
 	{

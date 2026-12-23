@@ -10,7 +10,7 @@ namespace UnityEngine { class Animator; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtTransformAdaptor_2_TypeDefinitionIndex = 55142;
+	inline static constexpr unsigned int RtTransformAdaptor_2_TypeDefinitionIndex = 56271;
 
 	template <typename T1, typename T2>
 	class RtTransformAdaptor_2 : public ::System::Object

@@ -14,20 +14,20 @@ namespace UnityEngine::EventSystems { class PointerEventData; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class VertexHelper; }
 
-#define RPG_CLIENT_HYPERTEXTLINK_AWAKE_OFFSET UNITYSDK_OFFSET(0xDD64A00)
-#define RPG_CLIENT_HYPERTEXTLINK_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD674F0)
-#define RPG_CLIENT_HYPERTEXTLINK_CTOR_OFFSET UNITYSDK_OFFSET(0xDD673F0)
-#define RPG_CLIENT_HYPERTEXTLINK_GETOUTPUTTEXT_OFFSET UNITYSDK_OFFSET(0xDD662A0)
-#define RPG_CLIENT_HYPERTEXTLINK_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0xDD66F40)
-#define RPG_CLIENT_HYPERTEXTLINK_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0xDD65A50)
-#define RPG_CLIENT_HYPERTEXTLINK_SETTEXT_OFFSET UNITYSDK_OFFSET(0xDD67320)
-#define RPG_CLIENT_HYPERTEXTLINK_SETVERTICESDIRTY_OFFSET UNITYSDK_OFFSET(0xDD64B30)
-#define RPG_CLIENT_HYPERTEXTLINK_SET_TEXT_OFFSET UNITYSDK_OFFSET(0xDD64940)
-#define RPG_CLIENT_HYPERTEXTLINK_UPDATEQUADIMAGE_OFFSET UNITYSDK_OFFSET(0xDD64BC0)
+#define RPG_CLIENT_HYPERTEXTLINK_AWAKE_OFFSET UNITYSDK_OFFSET(0xE70A230)
+#define RPG_CLIENT_HYPERTEXTLINK_CCTOR_OFFSET UNITYSDK_OFFSET(0xE70CCA0)
+#define RPG_CLIENT_HYPERTEXTLINK_CTOR_OFFSET UNITYSDK_OFFSET(0xE70CBA0)
+#define RPG_CLIENT_HYPERTEXTLINK_GETOUTPUTTEXT_OFFSET UNITYSDK_OFFSET(0xE70BAD0)
+#define RPG_CLIENT_HYPERTEXTLINK_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0xE70C6F0)
+#define RPG_CLIENT_HYPERTEXTLINK_ONPOPULATEMESH_OFFSET UNITYSDK_OFFSET(0xE70B280)
+#define RPG_CLIENT_HYPERTEXTLINK_SETTEXT_OFFSET UNITYSDK_OFFSET(0xE70CAD0)
+#define RPG_CLIENT_HYPERTEXTLINK_SETVERTICESDIRTY_OFFSET UNITYSDK_OFFSET(0xE70A360)
+#define RPG_CLIENT_HYPERTEXTLINK_SET_TEXT_OFFSET UNITYSDK_OFFSET(0xE70A170)
+#define RPG_CLIENT_HYPERTEXTLINK_UPDATEQUADIMAGE_OFFSET UNITYSDK_OFFSET(0xE70A3F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HyperTextLink_TypeDefinitionIndex = 74620;
+	inline static constexpr unsigned int HyperTextLink_TypeDefinitionIndex = 75834;
 
 	class HyperTextLink : public ::UnityEngine::UI::Text
 	{
@@ -38,24 +38,24 @@ namespace RPG::Client
 		::System::Collections::Generic::List_1<::System::Object*>* m_HrefInfos; // 0x1A8
 		::System::Action_2<::System::String*, ::System::String*>* onClick; // 0x1B0
 		::UnityEngine::Color linkColor; // 0x1B8
-		static ::System::Text::StringBuilder** StaticGet_s_TextBuilder()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_s_HrefRegex()
 		{
-			return (::System::Text::StringBuilder**)UnitySDK::FromName("RPG.Client", "HyperTextLink")->GetStaticField(0x1B240);
-		}
-
-		static ::System::Text::RegularExpressions::Regex** StaticGet_s_ImageRegex()
-		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "HyperTextLink")->GetStaticField(0x1B248);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "HyperTextLink")->GetStaticField(0x18C20);
 		}
 
 		static ::System::Func_2<::System::String*, ::UnityEngine::Sprite*>** StaticGet_funLoadSprite()
 		{
-			return (::System::Func_2<::System::String*, ::UnityEngine::Sprite*>**)UnitySDK::FromName("RPG.Client", "HyperTextLink")->GetStaticField(0x1B250);
+			return (::System::Func_2<::System::String*, ::UnityEngine::Sprite*>**)UnitySDK::FromName("RPG.Client", "HyperTextLink")->GetStaticField(0x18C28);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_s_HrefRegex()
+		static ::System::Text::StringBuilder** StaticGet_s_TextBuilder()
 		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "HyperTextLink")->GetStaticField(0x1B258);
+			return (::System::Text::StringBuilder**)UnitySDK::FromName("RPG.Client", "HyperTextLink")->GetStaticField(0x18C30);
+		}
+
+		static ::System::Text::RegularExpressions::Regex** StaticGet_s_ImageRegex()
+		{
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "HyperTextLink")->GetStaticField(0x18C38);
 		}
 
 		::System::Void _ctor()

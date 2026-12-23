@@ -5,10 +5,10 @@
 class AkCallbackInfo;
 class StageHarmonyAudioLinkSlot;
 
-#define STAGEHARMONYAUDIOLINKSLOT___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A1B10)
-#define STAGEHARMONYAUDIOLINKSLOT___C__DISPLAYCLASS9_0__PLAYAUDIOEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xF4A1C90)
+#define STAGEHARMONYAUDIOLINKSLOT___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFE77C70)
+#define STAGEHARMONYAUDIOLINKSLOT___C__DISPLAYCLASS9_0__PLAYAUDIOEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xFE77DF0)
 
-inline static constexpr unsigned int StageHarmonyAudioLinkSlot___c__DisplayClass9_0_TypeDefinitionIndex = 48566;
+inline static constexpr unsigned int StageHarmonyAudioLinkSlot___c__DisplayClass9_0_TypeDefinitionIndex = 49412;
 
 	class StageHarmonyAudioLinkSlot___c__DisplayClass9_0 : public ::System::Object
 	{

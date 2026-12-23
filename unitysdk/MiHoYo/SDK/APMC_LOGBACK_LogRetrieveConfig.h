@@ -6,11 +6,11 @@ namespace MiHoYo::SDK { class APMC_LOGBACK_LogAttachmentUploaded; }
 namespace MiHoYo::SDK { class APMC_LOGBACK_LogUploadStart; }
 namespace MiHoYo::SDK { class APMC_LOGBACK_LogUploaded; }
 
-#define MIHOYO_SDK_APMC_LOGBACK_LOGRETRIEVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xB5B1600)
+#define MIHOYO_SDK_APMC_LOGBACK_LOGRETRIEVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xB8E8850)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int APMC_LOGBACK_LogRetrieveConfig_TypeDefinitionIndex = 47530;
+	inline static constexpr unsigned int APMC_LOGBACK_LogRetrieveConfig_TypeDefinitionIndex = 48363;
 
 	class APMC_LOGBACK_LogRetrieveConfig : public ::System::Object
 	{

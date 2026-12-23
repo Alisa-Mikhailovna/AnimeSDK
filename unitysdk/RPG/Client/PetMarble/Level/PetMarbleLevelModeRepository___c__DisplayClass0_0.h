@@ -5,12 +5,12 @@
 class CEPBMKIIJIK;
 namespace RPG::Client::PetMarble::Level { class PetMarbleLevelModeRepository; }
 
-#define RPG_CLIENT_PETMARBLE_LEVEL_PETMARBLELEVELMODEREPOSITORY___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE5268F0)
-#define RPG_CLIENT_PETMARBLE_LEVEL_PETMARBLELEVELMODEREPOSITORY___C__DISPLAYCLASS0_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0xE526B80)
+#define RPG_CLIENT_PETMARBLE_LEVEL_PETMARBLELEVELMODEREPOSITORY___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEEDDFC0)
+#define RPG_CLIENT_PETMARBLE_LEVEL_PETMARBLELEVELMODEREPOSITORY___C__DISPLAYCLASS0_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0xEEDE250)
 
 namespace RPG::Client::PetMarble::Level
 {
-	inline static constexpr unsigned int PetMarbleLevelModeRepository___c__DisplayClass0_0_TypeDefinitionIndex = 76894;
+	inline static constexpr unsigned int PetMarbleLevelModeRepository___c__DisplayClass0_0_TypeDefinitionIndex = 78138;
 
 	class PetMarbleLevelModeRepository___c__DisplayClass0_0 : public ::System::Object
 	{

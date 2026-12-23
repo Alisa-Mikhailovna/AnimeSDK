@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MakeSuccess; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_MAKESUCCESS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA41AC0)
-#define RPG_GAMECORE_MAKESUCCESS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA41AD0)
-#define RPG_GAMECORE_MAKESUCCESS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA41A90)
+#define RPG_GAMECORE_MAKESUCCESS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8EBF40)
+#define RPG_GAMECORE_MAKESUCCESS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8EBF50)
+#define RPG_GAMECORE_MAKESUCCESS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8EBF10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MakeSuccess_TypeDefinitionIndex = 22914;
+	inline static constexpr unsigned int MakeSuccess_TypeDefinitionIndex = 23562;
 
 	class MakeSuccess : public ::RPG::GameCore::TaskConfig
 	{

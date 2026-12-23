@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_QRENABLEDAPPS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D147890)
+#define MIHOYO_SDK_QRENABLEDAPPS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF91340)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int QREnabledApps_TypeDefinitionIndex = 7919;
+	inline static constexpr unsigned int QREnabledApps_TypeDefinitionIndex = 7962;
 
 	class QREnabledApps : public ::System::Object
 	{

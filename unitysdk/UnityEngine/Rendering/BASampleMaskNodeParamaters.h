@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Rendering/BANodeHash.h"
 namespace UnityEngine::Rendering { class BatchAnimationInstance; }
 
-#define UNITYENGINE_RENDERING_BASAMPLEMASKNODEPARAMATERS_PLAY_OFFSET UNITYSDK_OFFSET(0x206CB860)
+#define UNITYENGINE_RENDERING_BASAMPLEMASKNODEPARAMATERS_PLAY_OFFSET UNITYSDK_OFFSET(0x215C3950)
 
 namespace UnityEngine::Rendering
 {

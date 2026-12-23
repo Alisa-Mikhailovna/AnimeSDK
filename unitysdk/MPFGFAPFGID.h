@@ -8,16 +8,16 @@ class OINNEGOFKAA;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class ChallengeSnapshotAvatarProxy; }
 
-#define MPFGFAPFGID_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC2FBF30)
-#define MPFGFAPFGID_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FBE80)
+#define MPFGFAPFGID_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCA9A450)
+#define MPFGFAPFGID_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9A3A0)
 
-inline static constexpr unsigned int MPFGFAPFGID_TypeDefinitionIndex = 63960;
+inline static constexpr unsigned int MPFGFAPFGID_TypeDefinitionIndex = 65137;
 
 	class MPFGFAPFGID : public ::System::Object
 	{
 	public:
-		::LGCDLLEHBLG* ACCBKLPMHDH; // 0x10
-		::MFKPILFCGMB* HAMOPOPMANJ; // 0x18
+		::MFKPILFCGMB* HAMOPOPMANJ; // 0x10
+		::LGCDLLEHBLG* ACCBKLPMHDH; // 0x18
 		::System::Void _ctor(::LGCDLLEHBLG* a1, ::MFKPILFCGMB* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::LGCDLLEHBLG*, ::MFKPILFCGMB*))((::PBYTE)hIl2Cpp + MPFGFAPFGID_CTOR_OFFSET))(this, a1, a2);

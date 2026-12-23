@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int GamepadPickupSource_TypeDefinitionIndex = 79821;
+	inline static constexpr unsigned int GamepadPickupSource_TypeDefinitionIndex = 81402;
 
 	enum class GamepadPickupSource : ::System::Int32
 	{

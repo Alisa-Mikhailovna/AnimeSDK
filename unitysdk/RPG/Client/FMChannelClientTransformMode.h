@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FMChannelClientTransformMode_TypeDefinitionIndex = 72252;
+	inline static constexpr unsigned int FMChannelClientTransformMode_TypeDefinitionIndex = 73465;
 
 	enum class FMChannelClientTransformMode : ::System::Int32
 	{

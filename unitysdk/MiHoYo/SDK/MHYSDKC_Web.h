@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Web_TypeDefinitionIndex = 47194;
+	inline static constexpr unsigned int MHYSDKC_Web_TypeDefinitionIndex = 48023;
 
 	class MHYSDKC_Web : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class HILCBNGIFKL;
 namespace System { class Object; }
 
-#define HILCBNGIFKL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8958C0)
-#define HILCBNGIFKL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8958F0)
-#define HILCBNGIFKL___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F895900)
+#define HILCBNGIFKL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20769540)
+#define HILCBNGIFKL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20769570)
+#define HILCBNGIFKL___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20769580)
 
-inline static constexpr unsigned int HILCBNGIFKL___c_TypeDefinitionIndex = 25784;
+inline static constexpr unsigned int HILCBNGIFKL___c_TypeDefinitionIndex = 26442;
 
 	class HILCBNGIFKL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31C40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DD30);
 		}
 
 		static ::System::Void _cctor()

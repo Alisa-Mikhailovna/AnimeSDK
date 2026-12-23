@@ -6,20 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveGachaAvatarTextRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVEGACHAAVATARTEXTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98F3F0)
-#define RPG_GAMECORE_IDLELIVEGACHAAVATARTEXTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98F220)
+#define RPG_GAMECORE_IDLELIVEGACHAAVATARTEXTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F868DB0)
+#define RPG_GAMECORE_IDLELIVEGACHAAVATARTEXTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F868BE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveGachaAvatarTextRow_TypeDefinitionIndex = 11833;
+	inline static constexpr unsigned int IdleLiveGachaAvatarTextRow_TypeDefinitionIndex = 12196;
 
 	class IdleLiveGachaAvatarTextRow : public ::System::Object
 	{
 	public:
 		::System::String* VoiceID; // 0x10
-		::System::UInt32 AvatarID; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID AvatarText; // 0x20
+		::RPG::Client::TextID AvatarText; // 0x18
+		::System::UInt32 AvatarID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVEGACHAAVATARTEXTROW_CTOR_OFFSET))(this);

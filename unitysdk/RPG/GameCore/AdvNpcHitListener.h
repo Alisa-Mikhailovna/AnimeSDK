@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvNpcHitListener; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_ADVNPCHITLISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B72E0)
-#define RPG_GAMECORE_ADVNPCHITLISTENER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5B7310)
-#define RPG_GAMECORE_ADVNPCHITLISTENER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5B7290)
+#define RPG_GAMECORE_ADVNPCHITLISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F462DC0)
+#define RPG_GAMECORE_ADVNPCHITLISTENER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F462DF0)
+#define RPG_GAMECORE_ADVNPCHITLISTENER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F462D70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvNpcHitListener_TypeDefinitionIndex = 22427;
+	inline static constexpr unsigned int AdvNpcHitListener_TypeDefinitionIndex = 23074;
 
 	class AdvNpcHitListener : public ::RPG::GameCore::TaskConfig
 	{

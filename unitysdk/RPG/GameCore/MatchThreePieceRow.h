@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreePieceRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREEPIECEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA740C0)
-#define RPG_GAMECORE_MATCHTHREEPIECEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA73A40)
+#define RPG_GAMECORE_MATCHTHREEPIECEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F91E520)
+#define RPG_GAMECORE_MATCHTHREEPIECEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F91DEA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreePieceRow_TypeDefinitionIndex = 11970;
+	inline static constexpr unsigned int MatchThreePieceRow_TypeDefinitionIndex = 12333;
 
 	class MatchThreePieceRow : public ::System::Object
 	{
 	public:
-		::System::String* RowBombPath; // 0x10
-		::System::String* SquareBombPath; // 0x18
-		::System::String* ImagePath; // 0x20
+		::System::String* SquareBombPath; // 0x10
+		::System::String* ImagePath; // 0x18
+		::System::String* RowBombPath; // 0x20
 		::System::UInt32 PieceID; // 0x28
 		::System::Void _ctor()
 		{

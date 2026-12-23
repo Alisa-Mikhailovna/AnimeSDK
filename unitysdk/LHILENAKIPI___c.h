@@ -4,18 +4,18 @@
 class LHILENAKIPI;
 namespace System { class Object; }
 
-#define LHILENAKIPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC82A50)
-#define LHILENAKIPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC82A80)
-#define LHILENAKIPI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FC82A90)
+#define LHILENAKIPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B61990)
+#define LHILENAKIPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B619C0)
+#define LHILENAKIPI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20B619D0)
 
-inline static constexpr unsigned int LHILENAKIPI___c_TypeDefinitionIndex = 31073;
+inline static constexpr unsigned int LHILENAKIPI___c_TypeDefinitionIndex = 31831;
 
 	class LHILENAKIPI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x347E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D4F0);
 		}
 
 		static ::System::Void _cctor()

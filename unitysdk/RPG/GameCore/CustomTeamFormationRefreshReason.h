@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CustomTeamFormationRefreshReason_TypeDefinitionIndex = 58949;
+	inline static constexpr unsigned int CustomTeamFormationRefreshReason_TypeDefinitionIndex = 60080;
 
 	enum class CustomTeamFormationRefreshReason : ::System::Int32
 	{

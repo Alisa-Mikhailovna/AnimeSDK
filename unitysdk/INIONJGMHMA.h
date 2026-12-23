@@ -6,10 +6,10 @@ namespace System { class Action; }
 namespace System { class Object; }
 namespace System::Reflection { class MethodInfo; }
 
-#define INIONJGMHMA_CTOR_OFFSET UNITYSDK_OFFSET(0xB8209C0)
-#define INIONJGMHMA_INTERNALINVOKE_OFFSET UNITYSDK_OFFSET(0xB820A40)
+#define INIONJGMHMA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA96C0)
+#define INIONJGMHMA_INTERNALINVOKE_OFFSET UNITYSDK_OFFSET(0xBEA9740)
 
-inline static constexpr unsigned int INIONJGMHMA_TypeDefinitionIndex = 75260;
+inline static constexpr unsigned int INIONJGMHMA_TypeDefinitionIndex = 76492;
 
 	class INIONJGMHMA : public ::GMBPBAHKLDB
 	{

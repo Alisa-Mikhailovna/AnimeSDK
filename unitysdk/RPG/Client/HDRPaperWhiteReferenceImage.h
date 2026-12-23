@@ -6,14 +6,14 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class TextAsset; }
 namespace UnityEngine::UI { class Image; }
 
-#define RPG_CLIENT_HDRPAPERWHITEREFERENCEIMAGE_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD1A9C0)
-#define RPG_CLIENT_HDRPAPERWHITEREFERENCEIMAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xDD1A9B0)
-#define RPG_CLIENT_HDRPAPERWHITEREFERENCEIMAGE_START_OFFSET UNITYSDK_OFFSET(0xDD1A5D0)
-#define RPG_CLIENT_HDRPAPERWHITEREFERENCEIMAGE_UPDATE_OFFSET UNITYSDK_OFFSET(0xDD1A780)
+#define RPG_CLIENT_HDRPAPERWHITEREFERENCEIMAGE_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6BD090)
+#define RPG_CLIENT_HDRPAPERWHITEREFERENCEIMAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xE6BD080)
+#define RPG_CLIENT_HDRPAPERWHITEREFERENCEIMAGE_START_OFFSET UNITYSDK_OFFSET(0xE6BCCA0)
+#define RPG_CLIENT_HDRPAPERWHITEREFERENCEIMAGE_UPDATE_OFFSET UNITYSDK_OFFSET(0xE6BCE50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HDRPaperWhiteReferenceImage_TypeDefinitionIndex = 74884;
+	inline static constexpr unsigned int HDRPaperWhiteReferenceImage_TypeDefinitionIndex = 76110;
 
 	class HDRPaperWhiteReferenceImage : public ::UnityEngine::MonoBehaviour
 	{
@@ -22,44 +22,44 @@ namespace RPG::Client
 		::UnityEngine::Material* PCANJIIKLDC; // 0x20
 		::UnityEngine::TextAsset* curveParamsJson; // 0x28
 		::RPG::CustomRP::CurveData OHNILEIAFEB; // 0x30
-		static ::System::Int32* StaticGet_ILHCDFBNEHN()
+		static ::System::Int32* StaticGet_JANJLLAJLGF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x4D20);
-		}
-
-		static ::System::Int32* StaticGet_PEJDNHPLHKK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x4D24);
-		}
-
-		static ::System::Int32* StaticGet_LHPECKJBPFB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x4D28);
-		}
-
-		static ::System::Int32* StaticGet_ECMJLFALECH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x4D2C);
-		}
-
-		static ::System::Int32* StaticGet_CJLICPBKFGB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x4D30);
-		}
-
-		static ::System::Int32* StaticGet_FMDDHMGJBPG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x4D34);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x83F0);
 		}
 
 		static ::System::Int32* StaticGet_IOOLDFFILPI()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x4D38);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x83F4);
 		}
 
-		static ::System::Int32* StaticGet_JANJLLAJLGF()
+		static ::System::Int32* StaticGet_LHPECKJBPFB()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x4D3C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x83F8);
+		}
+
+		static ::System::Int32* StaticGet_ILHCDFBNEHN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x83FC);
+		}
+
+		static ::System::Int32* StaticGet_ECMJLFALECH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x8400);
+		}
+
+		static ::System::Int32* StaticGet_CJLICPBKFGB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x8404);
+		}
+
+		static ::System::Int32* StaticGet_FMDDHMGJBPG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x8408);
+		}
+
+		static ::System::Int32* StaticGet_PEJDNHPLHKK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "HDRPaperWhiteReferenceImage")->GetStaticField(0x840C);
 		}
 
 		::System::Void _ctor()

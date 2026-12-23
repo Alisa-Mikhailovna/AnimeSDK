@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionOverrideBaseWaitTime; }
 
-#define JBJJLAPMAJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D858930)
-#define JBJJLAPMAJO_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D874A10)
+#define JBJJLAPMAJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E69BC10)
+#define JBJJLAPMAJO_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E6B7C00)
 
-inline static constexpr unsigned int JBJJLAPMAJO_TypeDefinitionIndex = 38318;
+inline static constexpr unsigned int JBJJLAPMAJO_TypeDefinitionIndex = 38978;
 
 	class JBJJLAPMAJO : public ::GPLOFONGBGI
 	{

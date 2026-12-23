@@ -5,13 +5,13 @@ namespace RPG::Client { class CommonActivityLightConeRewardData; }
 namespace RPG::Client { class CommonActivityLightConeRewardGroup; }
 namespace RPG::GameCore { class ActivityEquipmentRewardMaterialRow; }
 
-#define RPG_CLIENT_COMMONACTIVITYLIGHTCONEREWARDFACTORY_CREATEGROUP_OFFSET UNITYSDK_OFFSET(0xD518270)
-#define RPG_CLIENT_COMMONACTIVITYLIGHTCONEREWARDFACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0xD517D90)
-#define RPG_CLIENT_COMMONACTIVITYLIGHTCONEREWARDFACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xD5184B0)
+#define RPG_CLIENT_COMMONACTIVITYLIGHTCONEREWARDFACTORY_CREATEGROUP_OFFSET UNITYSDK_OFFSET(0xDE53820)
+#define RPG_CLIENT_COMMONACTIVITYLIGHTCONEREWARDFACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0xDE53340)
+#define RPG_CLIENT_COMMONACTIVITYLIGHTCONEREWARDFACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xDE53A60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CommonActivityLightConeRewardFactory_TypeDefinitionIndex = 63085;
+	inline static constexpr unsigned int CommonActivityLightConeRewardFactory_TypeDefinitionIndex = 64263;
 
 	class CommonActivityLightConeRewardFactory : public ::System::Object
 	{

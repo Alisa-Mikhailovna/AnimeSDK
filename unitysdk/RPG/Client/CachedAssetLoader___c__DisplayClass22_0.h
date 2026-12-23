@@ -5,12 +5,12 @@ namespace RPG::Client { class IAssetOperation; }
 namespace RPG::Client { class OnAssetOperationDelegate; }
 namespace System { class String; }
 
-#define RPG_CLIENT_CACHEDASSETLOADER___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD238780)
-#define RPG_CLIENT_CACHEDASSETLOADER___C__DISPLAYCLASS22_0__ASYNCLOADASSET_B__0_OFFSET UNITYSDK_OFFSET(0xD23A8B0)
+#define RPG_CLIENT_CACHEDASSETLOADER___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB6E0A0)
+#define RPG_CLIENT_CACHEDASSETLOADER___C__DISPLAYCLASS22_0__ASYNCLOADASSET_B__0_OFFSET UNITYSDK_OFFSET(0xDB701B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CachedAssetLoader___c__DisplayClass22_0_TypeDefinitionIndex = 60715;
+	inline static constexpr unsigned int CachedAssetLoader___c__DisplayClass22_0_TypeDefinitionIndex = 61852;
 
 	class CachedAssetLoader___c__DisplayClass22_0 : public ::System::Object
 	{

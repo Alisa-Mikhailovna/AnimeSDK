@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_ANIMATORPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF389B20)
+#define RPGTOOLS_TIMELINE_ANIMATORPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFD5D6A0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AnimatorParam_TypeDefinitionIndex = 49153;
+	inline static constexpr unsigned int AnimatorParam_TypeDefinitionIndex = 50010;
 
 	class AnimatorParam : public ::System::Object
 	{

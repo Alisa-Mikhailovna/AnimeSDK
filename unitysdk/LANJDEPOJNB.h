@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define LANJDEPOJNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF1F540)
-#define LANJDEPOJNB_MMKGLLKFHCH_OFFSET UNITYSDK_OFFSET(0x1FF2C8D0)
+#define LANJDEPOJNB_CTOR_OFFSET UNITYSDK_OFFSET(0x20E08790)
+#define LANJDEPOJNB_MMKGLLKFHCH_OFFSET UNITYSDK_OFFSET(0x20E1AD60)
 
-inline static constexpr unsigned int LANJDEPOJNB_TypeDefinitionIndex = 45378;
+inline static constexpr unsigned int LANJDEPOJNB_TypeDefinitionIndex = 46202;
 
 	class LANJDEPOJNB : public ::System::Exception
 	{

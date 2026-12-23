@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DACHDDJDBDK_CTOR_OFFSET UNITYSDK_OFFSET(0xE91F730)
-#define DACHDDJDBDK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE91F760)
+#define DACHDDJDBDK_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A6A10)
+#define DACHDDJDBDK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5A6A40)
 
-inline static constexpr unsigned int DACHDDJDBDK_TypeDefinitionIndex = 55743;
+inline static constexpr unsigned int DACHDDJDBDK_TypeDefinitionIndex = 56872;
 
 	class DACHDDJDBDK
 	{

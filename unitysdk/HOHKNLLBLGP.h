@@ -4,11 +4,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerStanceCountDown; }
 
-#define HOHKNLLBLGP_CTOR_OFFSET UNITYSDK_OFFSET(0x16D5A200)
-#define HOHKNLLBLGP_GAAPHGOIMOD_OFFSET UNITYSDK_OFFSET(0x16D5A3D0)
-#define HOHKNLLBLGP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D5A230)
+#define HOHKNLLBLGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1789B2F0)
+#define HOHKNLLBLGP_GAAPHGOIMOD_OFFSET UNITYSDK_OFFSET(0x1789B4C0)
+#define HOHKNLLBLGP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1789B320)
 
-inline static constexpr unsigned int HOHKNLLBLGP_TypeDefinitionIndex = 56970;
+inline static constexpr unsigned int HOHKNLLBLGP_TypeDefinitionIndex = 58099;
 
 	class HOHKNLLBLGP
 	{

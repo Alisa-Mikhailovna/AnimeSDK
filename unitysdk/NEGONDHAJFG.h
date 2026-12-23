@@ -3,7 +3,7 @@
 namespace RPGTools::Timeline::Audio { class WwiseExternalAudioConfig; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 
-inline static constexpr unsigned int NEGONDHAJFG_TypeDefinitionIndex = 50036;
+inline static constexpr unsigned int NEGONDHAJFG_TypeDefinitionIndex = 50900;
 
 	struct alignas(8) NEGONDHAJFG
 	{

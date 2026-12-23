@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/IELMGLNMLFN.h"
-class AIDNGNILOAF;
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
+namespace RPG::Client { class TextCompileMetadata; }
 namespace System { class String; }
 
-#define IJGKMLEGBGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1743A1B0)
-#define IJGKMLEGBGK_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0x17439F20)
-#define IJGKMLEGBGK_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0x17439EB0)
-#define IJGKMLEGBGK_NELBJOFNEOP_OFFSET UNITYSDK_OFFSET(0x1743A040)
+#define IJGKMLEGBGK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE04920)
+#define IJGKMLEGBGK_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xBE04690)
+#define IJGKMLEGBGK_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xBE04620)
+#define IJGKMLEGBGK_NELBJOFNEOP_OFFSET UNITYSDK_OFFSET(0xBE047B0)
 
-inline static constexpr unsigned int IJGKMLEGBGK_TypeDefinitionIndex = 75480;
+inline static constexpr unsigned int IJGKMLEGBGK_TypeDefinitionIndex = 76714;
 
 	class IJGKMLEGBGK : public ::System::Object
 	{
@@ -31,9 +31,9 @@ inline static constexpr unsigned int IJGKMLEGBGK_TypeDefinitionIndex = 75480;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + IJGKMLEGBGK_MLMGEFIOION_OFFSET))(this);
 		}
 
-		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::DMGLFMNEJGL* a3, ::AIDNGNILOAF* a4)
+		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::RPG::Client::ITextProcessorContextProvider* a3, ::RPG::Client::TextCompileMetadata* a4)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::DMGLFMNEJGL*, ::AIDNGNILOAF*))((::PBYTE)hIl2Cpp + IJGKMLEGBGK_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::RPG::Client::ITextProcessorContextProvider*, ::RPG::Client::TextCompileMetadata*))((::PBYTE)hIl2Cpp + IJGKMLEGBGK_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::System::String* NELBJOFNEOP(::System::String* a1)

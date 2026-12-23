@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OfflineMessageSenderType_TypeDefinitionIndex = 11836;
+	inline static constexpr unsigned int OfflineMessageSenderType_TypeDefinitionIndex = 12199;
 
 	enum class OfflineMessageSenderType : ::System::Int32
 	{

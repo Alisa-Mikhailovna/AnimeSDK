@@ -6,10 +6,10 @@ class LPHINGPIEAJ;
 class MJAOHLLPLGK;
 namespace Entitas { template <typename T> class IGroup_1; }
 
-#define ALIAKCGBNEK_CTOR_OFFSET UNITYSDK_OFFSET(0x163DABD0)
-#define ALIAKCGBNEK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x163DAC90)
+#define ALIAKCGBNEK_CTOR_OFFSET UNITYSDK_OFFSET(0x17084320)
+#define ALIAKCGBNEK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x170843E0)
 
-inline static constexpr unsigned int ALIAKCGBNEK_TypeDefinitionIndex = 79994;
+inline static constexpr unsigned int ALIAKCGBNEK_TypeDefinitionIndex = 81575;
 
 	class ALIAKCGBNEK : public ::System::Object
 	{

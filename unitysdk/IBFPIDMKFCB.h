@@ -5,9 +5,9 @@ class IBFPIDMKFCB;
 class PBHJHNFMFDH;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IBFPIDMKFCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6D30F0)
+#define IBFPIDMKFCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E516120)
 
-inline static constexpr unsigned int IBFPIDMKFCB_TypeDefinitionIndex = 42847;
+inline static constexpr unsigned int IBFPIDMKFCB_TypeDefinitionIndex = 43492;
 
 	class IBFPIDMKFCB : public ::System::Object
 	{

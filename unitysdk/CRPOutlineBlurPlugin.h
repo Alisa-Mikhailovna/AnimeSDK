@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define CRPOUTLINEBLURPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F3340)
-#define CRPOUTLINEBLURPLUGIN_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xE8F32E0)
-#define CRPOUTLINEBLURPLUGIN_UPDATE_OFFSET UNITYSDK_OFFSET(0xE8F3260)
+#define CRPOUTLINEBLURPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF310670)
+#define CRPOUTLINEBLURPLUGIN_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xF310610)
+#define CRPOUTLINEBLURPLUGIN_UPDATE_OFFSET UNITYSDK_OFFSET(0xF310590)
 
-inline static constexpr unsigned int CRPOutlineBlurPlugin_TypeDefinitionIndex = 48355;
+inline static constexpr unsigned int CRPOutlineBlurPlugin_TypeDefinitionIndex = 49201;
 
 	class CRPOutlineBlurPlugin : public ::UnityEngine::MonoBehaviour
 	{

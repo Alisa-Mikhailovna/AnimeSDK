@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BNIPDPNMLPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC75A450)
-#define BNIPDPNMLPA_GET_CLOSEWINDOW_OFFSET UNITYSDK_OFFSET(0xC75A460)
-#define BNIPDPNMLPA_GET_SWITCHTAB_OFFSET UNITYSDK_OFFSET(0xC75A480)
-#define BNIPDPNMLPA_SET_CLOSEWINDOW_OFFSET UNITYSDK_OFFSET(0xC75A470)
-#define BNIPDPNMLPA_SET_SWITCHTAB_OFFSET UNITYSDK_OFFSET(0xC75A490)
+#define BNIPDPNMLPA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE4BD90)
+#define BNIPDPNMLPA_GET_CLOSEWINDOW_OFFSET UNITYSDK_OFFSET(0xCE4BDA0)
+#define BNIPDPNMLPA_GET_SWITCHTAB_OFFSET UNITYSDK_OFFSET(0xCE4BDC0)
+#define BNIPDPNMLPA_SET_CLOSEWINDOW_OFFSET UNITYSDK_OFFSET(0xCE4BDB0)
+#define BNIPDPNMLPA_SET_SWITCHTAB_OFFSET UNITYSDK_OFFSET(0xCE4BDD0)
 
-inline static constexpr unsigned int BNIPDPNMLPA_TypeDefinitionIndex = 83058;
+inline static constexpr unsigned int BNIPDPNMLPA_TypeDefinitionIndex = 84966;
 
 	class BNIPDPNMLPA : public ::System::Object
 	{
 	public:
-		::System::Boolean _CloseWindow_k__BackingField; // 0x10
-		::System::Boolean _SwitchTab_k__BackingField; // 0x11
+		::System::Boolean _SwitchTab_k__BackingField; // 0x10
+		::System::Boolean _CloseWindow_k__BackingField; // 0x11
 		::System::Void _ctor(::System::Boolean a1, ::System::Boolean a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + BNIPDPNMLPA_CTOR_OFFSET))(this, a1, a2);

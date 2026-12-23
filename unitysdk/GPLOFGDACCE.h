@@ -5,9 +5,9 @@
 class OPEJFIDCNPO;
 namespace RPG::GameCore { class ComplexSkillAIFactor; }
 
-#define GPLOFGDACCE_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x16AE5E50)
+#define GPLOFGDACCE_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1760EF60)
 
-inline static constexpr unsigned int GPLOFGDACCE_TypeDefinitionIndex = 55510;
+inline static constexpr unsigned int GPLOFGDACCE_TypeDefinitionIndex = 56639;
 
 	class GPLOFGDACCE : public ::System::Object
 	{

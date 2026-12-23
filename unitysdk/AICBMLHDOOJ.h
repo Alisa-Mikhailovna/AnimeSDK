@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/MVector2.h"
 class IOJGBIAJBIC;
 
-#define AICBMLHDOOJ_PJEMGKGLDOK_OFFSET UNITYSDK_OFFSET(0x3E78170)
+#define AICBMLHDOOJ_PJEMGKGLDOK_OFFSET UNITYSDK_OFFSET(0x3EC5EF0)
 
-inline static constexpr unsigned int AICBMLHDOOJ_TypeDefinitionIndex = 37486;
+inline static constexpr unsigned int AICBMLHDOOJ_TypeDefinitionIndex = 38146;
 
 	struct alignas(8) AICBMLHDOOJ
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvNpcHeadLookAtPlayer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NKGIBAHPOPP_CTOR_OFFSET UNITYSDK_OFFSET(0xC5188E0)
-#define NKGIBAHPOPP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC518910)
+#define NKGIBAHPOPP_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC71C0)
+#define NKGIBAHPOPP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCC71F0)
 
-inline static constexpr unsigned int NKGIBAHPOPP_TypeDefinitionIndex = 53556;
+inline static constexpr unsigned int NKGIBAHPOPP_TypeDefinitionIndex = 54669;
 
 	class NKGIBAHPOPP
 	{

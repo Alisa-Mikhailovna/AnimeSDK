@@ -3,7 +3,7 @@
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int Device_ProcessMemoryCounters_TypeDefinitionIndex = 47945;
+	inline static constexpr unsigned int Device_ProcessMemoryCounters_TypeDefinitionIndex = 48791;
 
 	struct alignas(4) Device_ProcessMemoryCounters
 	{

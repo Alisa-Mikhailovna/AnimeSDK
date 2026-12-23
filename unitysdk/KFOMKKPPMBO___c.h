@@ -6,23 +6,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define KFOMKKPPMBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBC58E30)
-#define KFOMKKPPMBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBC58E70)
-#define KFOMKKPPMBO___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xBC58E80)
+#define KFOMKKPPMBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3459D0)
+#define KFOMKKPPMBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC345A10)
+#define KFOMKKPPMBO___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xC345A20)
 
-inline static constexpr unsigned int KFOMKKPPMBO___c_TypeDefinitionIndex = 61809;
+inline static constexpr unsigned int KFOMKKPPMBO___c_TypeDefinitionIndex = 62963;
 
 	class KFOMKKPPMBO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x38F70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D670);
 		}
 
 		static ::System::Func_2<::RPG::Client::GeneralAudioItem*, ::System::String*>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::RPG::Client::GeneralAudioItem*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x38F78);
+			return (::System::Func_2<::RPG::Client::GeneralAudioItem*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D678);
 		}
 
 		static ::System::Void _cctor()

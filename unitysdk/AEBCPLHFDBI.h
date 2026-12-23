@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AEBCPLHFDBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9FA2B0)
+#define AEBCPLHFDBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83E240)
 
-inline static constexpr unsigned int AEBCPLHFDBI_TypeDefinitionIndex = 43334;
+inline static constexpr unsigned int AEBCPLHFDBI_TypeDefinitionIndex = 43982;
 
 	class AEBCPLHFDBI : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideEntityModifierPhaseCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HAGKIGMMACI_CTOR_OFFSET UNITYSDK_OFFSET(0x16AFD090)
-#define HAGKIGMMACI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AFD0C0)
+#define HAGKIGMMACI_CTOR_OFFSET UNITYSDK_OFFSET(0x176265F0)
+#define HAGKIGMMACI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17626620)
 
-inline static constexpr unsigned int HAGKIGMMACI_TypeDefinitionIndex = 56420;
+inline static constexpr unsigned int HAGKIGMMACI_TypeDefinitionIndex = 57549;
 
 	class HAGKIGMMACI
 	{

@@ -4,18 +4,18 @@
 class FPGBALIKPDE;
 namespace System { class Object; }
 
-#define FPGBALIKPDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6F61E0)
-#define FPGBALIKPDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6F6220)
-#define FPGBALIKPDE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F6F6230)
+#define FPGBALIKPDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205C7D80)
+#define FPGBALIKPDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205C7DC0)
+#define FPGBALIKPDE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205C7DD0)
 
-inline static constexpr unsigned int FPGBALIKPDE___c_TypeDefinitionIndex = 35895;
+inline static constexpr unsigned int FPGBALIKPDE___c_TypeDefinitionIndex = 36653;
 
 	class FPGBALIKPDE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51FC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BEB0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class ALJDCNLAICE;
 
-#define ALGCHOOFACC_MFOKDMAAOBB_OFFSET UNITYSDK_OFFSET(0x163D6910)
+#define ALGCHOOFACC_MFOKDMAAOBB_OFFSET UNITYSDK_OFFSET(0x16D4C950)
 
-inline static constexpr unsigned int ALGCHOOFACC_TypeDefinitionIndex = 66545;
+inline static constexpr unsigned int ALGCHOOFACC_TypeDefinitionIndex = 67737;
 
 	class ALGCHOOFACC : public ::System::Object
 	{

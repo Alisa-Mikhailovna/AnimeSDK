@@ -4,18 +4,18 @@
 namespace RPG::Client::ChenLingBattle { class Condition; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3B3450)
-#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS86_0__GETCLOSESTSATISFIEDCONDITIONSOLDIERS_B__0_OFFSET UNITYSDK_OFFSET(0xD3B5670)
+#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC9FF20)
+#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS86_0__GETCLOSESTSATISFIEDCONDITIONSOLDIERS_B__0_OFFSET UNITYSDK_OFFSET(0xDC9FF30)
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int ChenLingBattleGameSession___c__DisplayClass86_0_TypeDefinitionIndex = 78671;
+	inline static constexpr unsigned int ChenLingBattleGameSession___c__DisplayClass86_0_TypeDefinitionIndex = 79916;
 
 	class ChenLingBattleGameSession___c__DisplayClass86_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::ChenLingBattle::Condition* condition; // 0x10
-		::System::Func_2<::RPG::Client::ChenLingBattle::Condition*, ::System::Boolean>* __9__0; // 0x18
+		::System::Func_2<::RPG::Client::ChenLingBattle::Condition*, ::System::Boolean>* __9__0; // 0x10
+		::RPG::Client::ChenLingBattle::Condition* condition; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS86_0_CTOR_OFFSET))(this);

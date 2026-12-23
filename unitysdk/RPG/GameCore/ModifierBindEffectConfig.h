@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ModifierBindEffectConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MODIFIERBINDEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA7750)
-#define RPG_GAMECORE_MODIFIERBINDEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA7620)
+#define RPG_GAMECORE_MODIFIERBINDEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F951CC0)
+#define RPG_GAMECORE_MODIFIERBINDEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F951B90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierBindEffectConfig_TypeDefinitionIndex = 16651;
+	inline static constexpr unsigned int ModifierBindEffectConfig_TypeDefinitionIndex = 17086;
 
 	class ModifierBindEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

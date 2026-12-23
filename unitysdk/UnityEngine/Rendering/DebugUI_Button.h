@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/Rendering/DebugUI_Widget.h"
 namespace System { class Action; }
 
-#define UNITYENGINE_RENDERING_DEBUGUI_BUTTON_CTOR_OFFSET UNITYSDK_OFFSET(0x20552B90)
-#define UNITYENGINE_RENDERING_DEBUGUI_BUTTON_GET_ACTION_OFFSET UNITYSDK_OFFSET(0x2056E4B0)
-#define UNITYENGINE_RENDERING_DEBUGUI_BUTTON_SET_ACTION_OFFSET UNITYSDK_OFFSET(0x2056E4C0)
+#define UNITYENGINE_RENDERING_DEBUGUI_BUTTON_CTOR_OFFSET UNITYSDK_OFFSET(0x2144A160)
+#define UNITYENGINE_RENDERING_DEBUGUI_BUTTON_GET_ACTION_OFFSET UNITYSDK_OFFSET(0x21465A30)
+#define UNITYENGINE_RENDERING_DEBUGUI_BUTTON_SET_ACTION_OFFSET UNITYSDK_OFFSET(0x21465A40)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_Button_TypeDefinitionIndex = 36477;
+	inline static constexpr unsigned int DebugUI_Button_TypeDefinitionIndex = 37235;
 
 	class DebugUI_Button : public ::UnityEngine::Rendering::DebugUI_Widget
 	{

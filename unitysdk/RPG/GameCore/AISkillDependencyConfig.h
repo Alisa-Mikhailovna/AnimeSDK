@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AISkillDependencyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AISKILLDEPENDENCYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E54A570)
-#define RPG_GAMECORE_AISKILLDEPENDENCYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E54A420)
+#define RPG_GAMECORE_AISKILLDEPENDENCYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E4E10)
+#define RPG_GAMECORE_AISKILLDEPENDENCYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3E4CC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AISkillDependencyConfig_TypeDefinitionIndex = 15771;
+	inline static constexpr unsigned int AISkillDependencyConfig_TypeDefinitionIndex = 16141;
 
 	class AISkillDependencyConfig : public ::RPG::GameCore::JsonConfig
 	{

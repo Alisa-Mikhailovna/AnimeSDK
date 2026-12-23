@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RA_SetAIVariableFloat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HPBLMIFJONB_CTOR_OFFSET UNITYSDK_OFFSET(0x16D65960)
-#define HPBLMIFJONB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D65990)
+#define HPBLMIFJONB_CTOR_OFFSET UNITYSDK_OFFSET(0x178A8CC0)
+#define HPBLMIFJONB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178A8CF0)
 
-inline static constexpr unsigned int HPBLMIFJONB_TypeDefinitionIndex = 53207;
+inline static constexpr unsigned int HPBLMIFJONB_TypeDefinitionIndex = 54320;
 
 	class HPBLMIFJONB
 	{

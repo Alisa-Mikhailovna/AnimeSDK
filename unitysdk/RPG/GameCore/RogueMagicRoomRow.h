@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMagicRoomRow; }
 
-#define RPG_GAMECORE_ROGUEMAGICROOMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC1EEC0)
-#define RPG_GAMECORE_ROGUEMAGICROOMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC1ED80)
+#define RPG_GAMECORE_ROGUEMAGICROOMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC6060)
+#define RPG_GAMECORE_ROGUEMAGICROOMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAC5F20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicRoomRow_TypeDefinitionIndex = 15016;
+	inline static constexpr unsigned int RogueMagicRoomRow_TypeDefinitionIndex = 15384;
 
 	class RogueMagicRoomRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::RogueMagicRoomType RogueRoomType; // 0x10
-		::System::UInt32 RogueRoomID; // 0x14
+		::System::UInt32 RogueRoomID; // 0x10
+		::RPG::GameCore::RogueMagicRoomType RogueRoomType; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEMAGICROOMROW_CTOR_OFFSET))(this);

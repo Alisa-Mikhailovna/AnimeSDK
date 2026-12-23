@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define UNITYENGINE_SUBSYSTEMDESCRIPTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x2074E270)
-#define UNITYENGINE_SUBSYSTEMDESCRIPTOR_GET_ID_OFFSET UNITYSDK_OFFSET(0x2074E260)
+#define UNITYENGINE_SUBSYSTEMDESCRIPTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x21645030)
+#define UNITYENGINE_SUBSYSTEMDESCRIPTOR_GET_ID_OFFSET UNITYSDK_OFFSET(0x21645020)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SubsystemDescriptor_TypeDefinitionIndex = 5835;
+	inline static constexpr unsigned int SubsystemDescriptor_TypeDefinitionIndex = 5848;
 
 	class SubsystemDescriptor : public ::System::Object
 	{

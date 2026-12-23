@@ -6,23 +6,23 @@ namespace RPG::Client::Prop { class WolfBroPuzzleBoard; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitWolfBroPuzzleStartup; }
 
-#define KFECKGEEKCP_CTOR_OFFSET UNITYSDK_OFFSET(0xBC22030)
-#define KFECKGEEKCP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBC22540)
-#define KFECKGEEKCP_IKGIDBAJFGF_OFFSET UNITYSDK_OFFSET(0xBC22910)
-#define KFECKGEEKCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC22160)
-#define KFECKGEEKCP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBC223A0)
-#define KFECKGEEKCP_TICK_OFFSET UNITYSDK_OFFSET(0xBC22720)
+#define KFECKGEEKCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC30E190)
+#define KFECKGEEKCP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC30E610)
+#define KFECKGEEKCP_IKGIDBAJFGF_OFFSET UNITYSDK_OFFSET(0xC30E970)
+#define KFECKGEEKCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC30E270)
+#define KFECKGEEKCP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC30E4C0)
+#define KFECKGEEKCP_TICK_OFFSET UNITYSDK_OFFSET(0xC30E7F0)
 
-inline static constexpr unsigned int KFECKGEEKCP_TypeDefinitionIndex = 60220;
+inline static constexpr unsigned int KFECKGEEKCP_TypeDefinitionIndex = 61356;
 
 	class KFECKGEEKCP : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::Client::Prop::WolfBroPuzzleBoard* PNMFAOJNNIC; // 0x18
-		::RPG::GameCore::WaitWolfBroPuzzleStartup* IGHAHBNLIJA; // 0x20
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x28
-		::KFELGAIGHAP* EHOAHCNLNAN; // 0x30
-		::KFELGAIGHAP* BBLAHCCDCDH; // 0x38
+		::KFELGAIGHAP* EHOAHCNLNAN; // 0x20
+		::RPG::GameCore::WaitWolfBroPuzzleStartup* IGHAHBNLIJA; // 0x28
+		::KFELGAIGHAP* BBLAHCCDCDH; // 0x30
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitWolfBroPuzzleStartup* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WaitWolfBroPuzzleStartup*))((::PBYTE)hIl2Cpp + KFECKGEEKCP_CTOR_OFFSET))(this, a1, a2);

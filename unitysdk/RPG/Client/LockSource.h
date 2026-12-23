@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LockSource_TypeDefinitionIndex = 10337;
+	inline static constexpr unsigned int LockSource_TypeDefinitionIndex = 10628;
 
 	enum class LockSource : ::System::Int32
 	{
@@ -44,6 +44,7 @@ namespace RPG::Client
 		LevelPerformance = 34,
 		IdleLiveWaitLiveBegin = 35,
 		IdleLiveHoldForUIWaitPacket = 36,
-		_MaxCount = 37,
+		HideSummonUnit_Isolate = 37,
+		_MaxCount = 38,
 	};
 }

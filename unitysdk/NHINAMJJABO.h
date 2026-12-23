@@ -5,11 +5,11 @@
 namespace RPG::Client { class RogueMagicUnitDataItem; }
 namespace System { class Object; }
 
-#define NHINAMJJABO_CTOR_OFFSET UNITYSDK_OFFSET(0xC4A3E50)
-#define NHINAMJJABO_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xC4A3E60)
-#define NHINAMJJABO_KADGJPFHBCC_OFFSET UNITYSDK_OFFSET(0xC4A3F00)
+#define NHINAMJJABO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC4CC50)
+#define NHINAMJJABO_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xCC4CC60)
+#define NHINAMJJABO_KADGJPFHBCC_OFFSET UNITYSDK_OFFSET(0xCC4CD00)
 
-inline static constexpr unsigned int NHINAMJJABO_TypeDefinitionIndex = 69194;
+inline static constexpr unsigned int NHINAMJJABO_TypeDefinitionIndex = 70395;
 
 	class NHINAMJJABO : public ::System::Object
 	{

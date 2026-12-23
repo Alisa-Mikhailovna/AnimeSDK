@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define CRIWARE_CRIATOMEX_AISACCONTROLINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x305AAC0)
+#define CRIWARE_CRIATOMEX_AISACCONTROLINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3083240)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_AisacControlInfo_TypeDefinitionIndex = 40940;
+	inline static constexpr unsigned int CriAtomEx_AisacControlInfo_TypeDefinitionIndex = 41598;
 
 	struct alignas(8) CriAtomEx_AisacControlInfo
 	{

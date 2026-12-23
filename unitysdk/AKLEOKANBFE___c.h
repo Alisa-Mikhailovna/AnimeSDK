@@ -4,18 +4,18 @@
 class AKLEOKANBFE;
 namespace System { class Object; }
 
-#define AKLEOKANBFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F68D6A0)
-#define AKLEOKANBFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F68D6D0)
-#define AKLEOKANBFE___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x1F68D6E0)
+#define AKLEOKANBFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20557F40)
+#define AKLEOKANBFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20557F70)
+#define AKLEOKANBFE___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x20557F80)
 
-inline static constexpr unsigned int AKLEOKANBFE___c_TypeDefinitionIndex = 35360;
+inline static constexpr unsigned int AKLEOKANBFE___c_TypeDefinitionIndex = 36118;
 
 	class AKLEOKANBFE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DC90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D2D0);
 		}
 
 		static ::System::Void _cctor()

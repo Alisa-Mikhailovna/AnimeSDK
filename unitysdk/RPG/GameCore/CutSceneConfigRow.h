@@ -5,29 +5,29 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CutSceneConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CUTSCENECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7FCFC0)
-#define RPG_GAMECORE_CUTSCENECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7FCBA0)
+#define RPG_GAMECORE_CUTSCENECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6BCC40)
+#define RPG_GAMECORE_CUTSCENECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6BC820)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CutSceneConfigRow_TypeDefinitionIndex = 13169;
+	inline static constexpr unsigned int CutSceneConfigRow_TypeDefinitionIndex = 13535;
 
 	class CutSceneConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* CutScenePath; // 0x10
-		::System::String* CutSceneName; // 0x18
-		::Il2CppArray<::System::String*>* HideBlockList; // 0x20
-		::System::String* CutSceneSFXJsonPath; // 0x28
-		::System::String* CutSceneBGMStateName; // 0x30
-		::Il2CppArray<::System::Single>* PosOffSet; // 0x38
-		::System::String* CaptionPath; // 0x40
-		::System::UInt32 MazePlaneID; // 0x48
-		::System::UInt32 VoiceID; // 0x4C
-		::System::Boolean IsPlayerInvolved; // 0x50
+		::System::String* CutSceneSFXJsonPath; // 0x10
+		::Il2CppArray<::System::Single>* PosOffSet; // 0x18
+		::System::String* CutSceneName; // 0x20
+		::System::String* CutSceneBGMStateName; // 0x28
+		::System::String* CutScenePath; // 0x30
+		::System::String* CaptionPath; // 0x38
+		::Il2CppArray<::System::String*>* HideBlockList; // 0x40
+		::System::UInt32 VoiceID; // 0x48
+		::System::UInt32 MazeFloorID; // 0x4C
+		::System::UInt32 MazePlaneID; // 0x50
+		::System::Boolean IsPlayerInvolved; // 0x54
 		::System::Byte _padding0[0x3];
-		::System::UInt32 SFXID; // 0x54
-		::System::UInt32 MazeFloorID; // 0x58
+		::System::UInt32 SFXID; // 0x58
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CUTSCENECONFIGROW_CTOR_OFFSET))(this);

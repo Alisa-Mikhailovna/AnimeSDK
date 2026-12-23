@@ -5,23 +5,23 @@
 namespace System { class String; }
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define KJABOHJJJAG_APKAPIKJDOA_OFFSET UNITYSDK_OFFSET(0xBCD1A40)
-#define KJABOHJJJAG_CCTOR_OFFSET UNITYSDK_OFFSET(0xBCD27A0)
-#define KJABOHJJJAG_CTOR_OFFSET UNITYSDK_OFFSET(0xBCD2790)
+#define KJABOHJJJAG_APKAPIKJDOA_OFFSET UNITYSDK_OFFSET(0xC3CB360)
+#define KJABOHJJJAG_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3CC050)
+#define KJABOHJJJAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC3CC040)
 
-inline static constexpr unsigned int KJABOHJJJAG_TypeDefinitionIndex = 67075;
+inline static constexpr unsigned int KJABOHJJJAG_TypeDefinitionIndex = 68267;
 
 	class KJABOHJJJAG : public ::System::Object
 	{
 	public:
-		static ::System::Text::RegularExpressions::Regex** StaticGet_GLLBJLJJJIO()
-		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "KJABOHJJJAG")->GetStaticField(0x437B0);
-		}
-
 		static ::System::Text::RegularExpressions::Regex** StaticGet_LCKDHILMCLE()
 		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "KJABOHJJJAG")->GetStaticField(0x437B8);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "KJABOHJJJAG")->GetStaticField(0x37E60);
+		}
+
+		static ::System::Text::RegularExpressions::Regex** StaticGet_GLLBJLJJJIO()
+		{
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "KJABOHJJJAG")->GetStaticField(0x37E68);
 		}
 
 		// static const ::System::String* ANOLLKPBNIJ; // 0x0

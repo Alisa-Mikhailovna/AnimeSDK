@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Rendering/ShadowCastingMode.h"
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_SCENE_INSTANCEARRAYMONOPLUGIN_INDEXEDMATERIAL_CTOR_OFFSET UNITYSDK_OFFSET(0xEB0AA30)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYMONOPLUGIN_INDEXEDMATERIAL_CTOR_OFFSET UNITYSDK_OFFSET(0xF4C4B20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Scene_InstanceArrayMonoPlugin_IndexedMaterial_TypeDefinitionIndex = 72839;
+	inline static constexpr unsigned int Scene_InstanceArrayMonoPlugin_IndexedMaterial_TypeDefinitionIndex = 74054;
 
 	class Scene_InstanceArrayMonoPlugin_IndexedMaterial : public ::System::Object
 	{

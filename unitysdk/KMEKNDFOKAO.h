@@ -5,18 +5,18 @@ namespace RPG::GameCore { class LevelNPCStillConfig; }
 namespace RPG::GameCore { class LevelNPCStillConfigData; }
 namespace System { class String; }
 
-#define KMEKNDFOKAO_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xBD91BC0)
-#define KMEKNDFOKAO_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xBD91AD0)
-#define KMEKNDFOKAO_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xBD91B70)
+#define KMEKNDFOKAO_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xC495510)
+#define KMEKNDFOKAO_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xC495440)
+#define KMEKNDFOKAO_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xC4954C0)
 
-inline static constexpr unsigned int KMEKNDFOKAO_TypeDefinitionIndex = 75416;
+inline static constexpr unsigned int KMEKNDFOKAO_TypeDefinitionIndex = 76650;
 
 	class KMEKNDFOKAO : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::LevelNPCStillConfig** StaticGet_IGHAHBNLIJA()
 		{
-			return (::RPG::GameCore::LevelNPCStillConfig**)UnitySDK::FromName("", "KMEKNDFOKAO")->GetStaticField(0x55CE0);
+			return (::RPG::GameCore::LevelNPCStillConfig**)UnitySDK::FromName("", "KMEKNDFOKAO")->GetStaticField(0x43FE0);
 		}
 
 		static ::System::Void HCFINLKPIHL()

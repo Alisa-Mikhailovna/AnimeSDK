@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int TouchUnitType_TypeDefinitionIndex = 41870;
+	inline static constexpr unsigned int TouchUnitType_TypeDefinitionIndex = 42528;
 
 	enum class TouchUnitType : ::System::Int32
 	{

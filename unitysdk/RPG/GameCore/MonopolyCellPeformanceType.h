@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyCellPeformanceType_TypeDefinitionIndex = 12091;
+	inline static constexpr unsigned int MonopolyCellPeformanceType_TypeDefinitionIndex = 12454;
 
 	enum class MonopolyCellPeformanceType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FDRIStateMaskEnum_TypeDefinitionIndex = 16887;
+	inline static constexpr unsigned int FDRIStateMaskEnum_TypeDefinitionIndex = 17502;
 
 	enum class FDRIStateMaskEnum : ::System::Int32
 	{

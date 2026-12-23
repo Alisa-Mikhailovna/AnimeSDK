@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameSandboxProfileRef; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXPROFILEREF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA28910)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXPROFILEREF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA243F0)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXPROFILEREF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D3010)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXPROFILEREF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CE8C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxProfileRef_TypeDefinitionIndex = 19094;
+	inline static constexpr unsigned int LittleGameSandboxProfileRef_TypeDefinitionIndex = 19714;
 
 	class LittleGameSandboxProfileRef : public ::RPG::GameCore::JsonConfig
 	{

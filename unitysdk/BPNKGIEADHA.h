@@ -5,10 +5,10 @@ namespace System { class String; }
 namespace System::Linq::Expressions { class Expression; }
 namespace System::Linq::Expressions { class LambdaExpression; }
 
-#define BPNKGIEADHA_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x1FF16550)
-#define BPNKGIEADHA_JBMGIFPFHCL_OFFSET UNITYSDK_OFFSET(0x1FF165F0)
+#define BPNKGIEADHA_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x20DF3F10)
+#define BPNKGIEADHA_JBMGIFPFHCL_OFFSET UNITYSDK_OFFSET(0x20DF3FB0)
 
-inline static constexpr unsigned int BPNKGIEADHA_TypeDefinitionIndex = 45138;
+inline static constexpr unsigned int BPNKGIEADHA_TypeDefinitionIndex = 45866;
 
 	class BPNKGIEADHA : public ::System::Object
 	{

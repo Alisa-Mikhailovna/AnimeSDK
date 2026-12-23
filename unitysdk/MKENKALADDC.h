@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MKENKALADDC_TypeDefinitionIndex = 63833;
+inline static constexpr unsigned int MKENKALADDC_TypeDefinitionIndex = 65010;
 
 	class MKENKALADDC
 	{

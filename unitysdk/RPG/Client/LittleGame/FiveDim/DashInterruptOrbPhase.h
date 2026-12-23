@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int DashInterruptOrbPhase_TypeDefinitionIndex = 44422;
+	inline static constexpr unsigned int DashInterruptOrbPhase_TypeDefinitionIndex = 45080;
 
 	enum class DashInterruptOrbPhase : ::System::Int32
 	{

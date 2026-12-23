@@ -4,9 +4,9 @@
 class JKLGDLGFOPI;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DPKNLFCNBKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF3FB0)
+#define DPKNLFCNBKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA63E90)
 
-inline static constexpr unsigned int DPKNLFCNBKK_TypeDefinitionIndex = 43820;
+inline static constexpr unsigned int DPKNLFCNBKK_TypeDefinitionIndex = 44478;
 
 	class DPKNLFCNBKK : public ::System::Object
 	{

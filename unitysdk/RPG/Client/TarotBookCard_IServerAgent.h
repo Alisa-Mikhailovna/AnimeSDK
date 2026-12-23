@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TarotBookCard_IServerAgent_TypeDefinitionIndex = 69998;
+	inline static constexpr unsigned int TarotBookCard_IServerAgent_TypeDefinitionIndex = 71200;
 
 	class TarotBookCard_IServerAgent
 	{

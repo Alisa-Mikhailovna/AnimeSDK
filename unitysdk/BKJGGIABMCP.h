@@ -3,10 +3,10 @@
 class JFBLKOIBDEE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BKJGGIABMCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC1227A0)
-#define BKJGGIABMCP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1227D0)
+#define BKJGGIABMCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC833B30)
+#define BKJGGIABMCP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC833B60)
 
-inline static constexpr unsigned int BKJGGIABMCP_TypeDefinitionIndex = 54497;
+inline static constexpr unsigned int BKJGGIABMCP_TypeDefinitionIndex = 55626;
 
 	class BKJGGIABMCP
 	{

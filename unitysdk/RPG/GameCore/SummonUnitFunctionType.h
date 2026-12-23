@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonUnitFunctionType_TypeDefinitionIndex = 17759;
+	inline static constexpr unsigned int SummonUnitFunctionType_TypeDefinitionIndex = 18379;
 
 	enum class SummonUnitFunctionType : ::System::Int32
 	{

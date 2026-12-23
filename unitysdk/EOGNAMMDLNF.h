@@ -4,10 +4,10 @@
 class NDPFOOJIAIJ;
 namespace System { class String; }
 
-#define EOGNAMMDLNF_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0x164D2180)
-#define EOGNAMMDLNF_CTOR_OFFSET UNITYSDK_OFFSET(0x164D2420)
+#define EOGNAMMDLNF_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0x16FA1110)
+#define EOGNAMMDLNF_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA13B0)
 
-inline static constexpr unsigned int EOGNAMMDLNF_TypeDefinitionIndex = 66574;
+inline static constexpr unsigned int EOGNAMMDLNF_TypeDefinitionIndex = 67766;
 
 	class EOGNAMMDLNF : public ::System::Object
 	{

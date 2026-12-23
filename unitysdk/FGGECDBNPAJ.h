@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define FGGECDBNPAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC31CA0)
+#define FGGECDBNPAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA1EE0)
 
-inline static constexpr unsigned int FGGECDBNPAJ_TypeDefinitionIndex = 44286;
+inline static constexpr unsigned int FGGECDBNPAJ_TypeDefinitionIndex = 44944;
 
 	class FGGECDBNPAJ : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AttackDamageTypeSource_TypeDefinitionIndex = 25158;
+	inline static constexpr unsigned int AttackDamageTypeSource_TypeDefinitionIndex = 25815;
 
 	enum class AttackDamageTypeSource : ::System::Int32
 	{

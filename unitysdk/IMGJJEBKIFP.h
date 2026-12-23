@@ -4,10 +4,10 @@
 class EGDNEAMLDDG;
 namespace RPG::AvatarSystem { class AvatarSkin; }
 
-#define IMGJJEBKIFP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xB804230)
-#define IMGJJEBKIFP_CTOR_OFFSET UNITYSDK_OFFSET(0xB804330)
+#define IMGJJEBKIFP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBE88A60)
+#define IMGJJEBKIFP_CTOR_OFFSET UNITYSDK_OFFSET(0xBE88B60)
 
-inline static constexpr unsigned int IMGJJEBKIFP_TypeDefinitionIndex = 64040;
+inline static constexpr unsigned int IMGJJEBKIFP_TypeDefinitionIndex = 65217;
 
 	class IMGJJEBKIFP : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class SerializedWarmupPSO;
 
-#define SERIALIZEDWARMUPPSOSETJSON_CTOR_OFFSET UNITYSDK_OFFSET(0xF487270)
+#define SERIALIZEDWARMUPPSOSETJSON_CTOR_OFFSET UNITYSDK_OFFSET(0xFE5BAB0)
 
-inline static constexpr unsigned int SerializedWarmupPSOSetJson_TypeDefinitionIndex = 48451;
+inline static constexpr unsigned int SerializedWarmupPSOSetJson_TypeDefinitionIndex = 49297;
 
 	class SerializedWarmupPSOSetJson : public ::System::Object
 	{

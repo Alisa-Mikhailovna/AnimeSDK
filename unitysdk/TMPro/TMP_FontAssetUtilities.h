@@ -11,35 +11,35 @@ namespace TMPro { class TMP_FontAssetUtilities; }
 namespace TMPro { class TMP_SpriteAsset; }
 namespace TMPro { class TMP_SpriteCharacter; }
 
-#define TMPRO_TMP_FONTASSETUTILITIES_CCTOR_OFFSET UNITYSDK_OFFSET(0x205B21F0)
-#define TMPRO_TMP_FONTASSETUTILITIES_CTOR_OFFSET UNITYSDK_OFFSET(0x205B2220)
-#define TMPRO_TMP_FONTASSETUTILITIES_GETCHARACTERFROMFONTASSETS_OFFSET UNITYSDK_OFFSET(0x205B2890)
-#define TMPRO_TMP_FONTASSETUTILITIES_GETCHARACTERFROMFONTASSET_INTERNAL_OFFSET UNITYSDK_OFFSET(0x205B23D0)
-#define TMPRO_TMP_FONTASSETUTILITIES_GETCHARACTERFROMFONTASSET_OFFSET UNITYSDK_OFFSET(0x205B2260)
-#define TMPRO_TMP_FONTASSETUTILITIES_GETSPRITECHARACTERFROMSPRITEASSET_INTERNAL_OFFSET UNITYSDK_OFFSET(0x205B2F10)
-#define TMPRO_TMP_FONTASSETUTILITIES_GETSPRITECHARACTERFROMSPRITEASSET_OFFSET UNITYSDK_OFFSET(0x205B2B40)
-#define TMPRO_TMP_FONTASSETUTILITIES_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x205B2230)
+#define TMPRO_TMP_FONTASSETUTILITIES_CCTOR_OFFSET UNITYSDK_OFFSET(0x214A9A40)
+#define TMPRO_TMP_FONTASSETUTILITIES_CTOR_OFFSET UNITYSDK_OFFSET(0x214A9A70)
+#define TMPRO_TMP_FONTASSETUTILITIES_GETCHARACTERFROMFONTASSETS_OFFSET UNITYSDK_OFFSET(0x214AA0D0)
+#define TMPRO_TMP_FONTASSETUTILITIES_GETCHARACTERFROMFONTASSET_INTERNAL_OFFSET UNITYSDK_OFFSET(0x214A9C10)
+#define TMPRO_TMP_FONTASSETUTILITIES_GETCHARACTERFROMFONTASSET_OFFSET UNITYSDK_OFFSET(0x214A9AB0)
+#define TMPRO_TMP_FONTASSETUTILITIES_GETSPRITECHARACTERFROMSPRITEASSET_INTERNAL_OFFSET UNITYSDK_OFFSET(0x214AA740)
+#define TMPRO_TMP_FONTASSETUTILITIES_GETSPRITECHARACTERFROMSPRITEASSET_OFFSET UNITYSDK_OFFSET(0x214AA370)
+#define TMPRO_TMP_FONTASSETUTILITIES_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x214A9A80)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_FontAssetUtilities_TypeDefinitionIndex = 45660;
+	inline static constexpr unsigned int TMP_FontAssetUtilities_TypeDefinitionIndex = 46488;
 
 	class TMP_FontAssetUtilities : public ::System::Object
 	{
 	public:
 		static ::TMPro::TMP_FontAssetUtilities** StaticGet_s_Instance()
 		{
-			return (::TMPro::TMP_FontAssetUtilities**)UnitySDK::FromName("TMPro", "TMP_FontAssetUtilities")->GetStaticField(0x6A670);
+			return (::TMPro::TMP_FontAssetUtilities**)UnitySDK::FromName("TMPro", "TMP_FontAssetUtilities")->GetStaticField(0x49020);
 		}
 
 		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_k_SearchedAssets()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)UnitySDK::FromName("TMPro", "TMP_FontAssetUtilities")->GetStaticField(0x6A678);
+			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)UnitySDK::FromName("TMPro", "TMP_FontAssetUtilities")->GetStaticField(0x49028);
 		}
 
 		static ::System::Boolean* StaticGet_k_IsFontEngineInitialized()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("TMPro", "TMP_FontAssetUtilities")->GetStaticField(0x156C0);
+			return (::System::Boolean*)UnitySDK::FromName("TMPro", "TMP_FontAssetUtilities")->GetStaticField(0x10B50);
 		}
 
 		static ::System::Void _cctor()

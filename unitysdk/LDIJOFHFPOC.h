@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int LDIJOFHFPOC_TypeDefinitionIndex = 76684;
+inline static constexpr unsigned int LDIJOFHFPOC_TypeDefinitionIndex = 77928;
 
 	class LDIJOFHFPOC : public ::System::Object
 	{

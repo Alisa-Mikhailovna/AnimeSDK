@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_BLUSHLOCKEDTRANSFORMENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xD2117D0)
+#define RPG_CLIENT_BLUSHLOCKEDTRANSFORMENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xDB470F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BlushLockedTransformEntry_TypeDefinitionIndex = 72228;
+	inline static constexpr unsigned int BlushLockedTransformEntry_TypeDefinitionIndex = 73441;
 
 	class BlushLockedTransformEntry : public ::System::Object
 	{

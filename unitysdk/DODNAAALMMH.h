@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AbortModifierPhasePerform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DODNAAALMMH_CTOR_OFFSET UNITYSDK_OFFSET(0x12DDA640)
-#define DODNAAALMMH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DDA670)
+#define DODNAAALMMH_CTOR_OFFSET UNITYSDK_OFFSET(0x13E907A0)
+#define DODNAAALMMH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E907D0)
 
-inline static constexpr unsigned int DODNAAALMMH_TypeDefinitionIndex = 55964;
+inline static constexpr unsigned int DODNAAALMMH_TypeDefinitionIndex = 57093;
 
 	class DODNAAALMMH
 	{

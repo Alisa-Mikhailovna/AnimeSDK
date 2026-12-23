@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class BANDDFEHONE;
 
-#define LFDHNLHJOCH_ABNMKAPKMGF_OFFSET UNITYSDK_OFFSET(0xBEFC9B0)
+#define LFDHNLHJOCH_ABNMKAPKMGF_OFFSET UNITYSDK_OFFSET(0xC64C830)
 
-inline static constexpr unsigned int LFDHNLHJOCH_TypeDefinitionIndex = 74225;
+inline static constexpr unsigned int LFDHNLHJOCH_TypeDefinitionIndex = 75435;
 
 	class LFDHNLHJOCH : public ::System::Object
 	{

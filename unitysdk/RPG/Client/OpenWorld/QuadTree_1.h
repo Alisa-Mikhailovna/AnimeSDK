@@ -6,7 +6,7 @@ namespace RPG::Client::OpenWorld { template <typename T> class QuadTreeNode_1; }
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int QuadTree_1_TypeDefinitionIndex = 76019;
+	inline static constexpr unsigned int QuadTree_1_TypeDefinitionIndex = 77251;
 
 	template <typename T>
 	class QuadTree_1 : public ::System::Object

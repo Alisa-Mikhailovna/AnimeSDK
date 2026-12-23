@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleEffect; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MARBLEEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA576C0)
-#define RPG_GAMECORE_MARBLEEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA57160)
+#define RPG_GAMECORE_MARBLEEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F901B10)
+#define RPG_GAMECORE_MARBLEEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9015B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleEffect_TypeDefinitionIndex = 17075;
+	inline static constexpr unsigned int MarbleEffect_TypeDefinitionIndex = 17690;
 
 	class MarbleEffect : public ::RPG::GameCore::JsonConfig
 	{

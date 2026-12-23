@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int KBLNCNMGDKP_TypeDefinitionIndex = 79932;
+inline static constexpr unsigned int KBLNCNMGDKP_TypeDefinitionIndex = 81513;
 
 	class KBLNCNMGDKP : public ::System::Object
 	{

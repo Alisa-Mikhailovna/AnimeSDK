@@ -5,18 +5,18 @@ class EKCDBPBNIEM;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define EKCDBPBNIEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF67B60)
-#define EKCDBPBNIEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF67900)
+#define EKCDBPBNIEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE2BA0)
+#define EKCDBPBNIEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE2940)
 
-inline static constexpr unsigned int EKCDBPBNIEM_TypeDefinitionIndex = 23290;
+inline static constexpr unsigned int EKCDBPBNIEM_TypeDefinitionIndex = 23938;
 
 	class EKCDBPBNIEM : public ::RPG::GameCore::JsonConfig
 	{
 	public:
 		::RPG::GameCore::DynamicFloat* FJOGMCBIPGM; // 0x10
-		::RPG::GameCore::DynamicFloat* PHPNFMOOFBK; // 0x18
+		::RPG::GameCore::DynamicFloat* GOICKEFFKNP; // 0x18
 		::RPG::GameCore::DynamicFloat* COKBFAHFMPB; // 0x20
-		::RPG::GameCore::DynamicFloat* GOICKEFFKNP; // 0x28
+		::RPG::GameCore::DynamicFloat* PHPNFMOOFBK; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EKCDBPBNIEM_CTOR_OFFSET))(this);

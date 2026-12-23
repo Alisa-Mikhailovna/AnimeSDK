@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_CONFIGINI_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDD6FF0)
+#define MIHOYO_SDK_CONFIGINI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF5930)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfigIni_TypeDefinitionIndex = 7984;
+	inline static constexpr unsigned int ConfigIni_TypeDefinitionIndex = 8027;
 
 	class ConfigIni : public ::System::Object
 	{

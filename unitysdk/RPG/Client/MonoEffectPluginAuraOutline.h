@@ -5,14 +5,14 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_MONOEFFECTPLUGINAURAOUTLINE_ANOJNLJFJCG_OFFSET UNITYSDK_OFFSET(0xE215320)
-#define RPG_CLIENT_MONOEFFECTPLUGINAURAOUTLINE_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2154F0)
-#define RPG_CLIENT_MONOEFFECTPLUGINAURAOUTLINE_CTOR_OFFSET UNITYSDK_OFFSET(0xE215420)
-#define RPG_CLIENT_MONOEFFECTPLUGINAURAOUTLINE_IFOEAAAKONL_OFFSET UNITYSDK_OFFSET(0xE214F50)
+#define RPG_CLIENT_MONOEFFECTPLUGINAURAOUTLINE_ANOJNLJFJCG_OFFSET UNITYSDK_OFFSET(0xEBC8D90)
+#define RPG_CLIENT_MONOEFFECTPLUGINAURAOUTLINE_CCTOR_OFFSET UNITYSDK_OFFSET(0xEBC8FF0)
+#define RPG_CLIENT_MONOEFFECTPLUGINAURAOUTLINE_CTOR_OFFSET UNITYSDK_OFFSET(0xEBC8F20)
+#define RPG_CLIENT_MONOEFFECTPLUGINAURAOUTLINE_IFOEAAAKONL_OFFSET UNITYSDK_OFFSET(0xEBC89C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginAuraOutline_TypeDefinitionIndex = 71894;
+	inline static constexpr unsigned int MonoEffectPluginAuraOutline_TypeDefinitionIndex = 73107;
 
 	class MonoEffectPluginAuraOutline : public ::RPG::Client::MonoEffectPluginCharaOverlayMatBase
 	{
@@ -39,67 +39,67 @@ namespace RPG::Client
 		::System::Boolean ShowID7; // 0x2A5
 		static ::Il2CppArray<::System::Int32>** StaticGet_CJNJFEIAECK()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x595E0);
-		}
-
-		static ::System::Int32* StaticGet_DHHCNGLJLEN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FD0);
-		}
-
-		static ::System::Int32* StaticGet_EMBEMDDBENG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FD4);
-		}
-
-		static ::System::Int32* StaticGet_LGOPPJIALAK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FD8);
-		}
-
-		static ::System::Int32* StaticGet_NFOELAMKEND()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FDC);
-		}
-
-		static ::System::Int32* StaticGet_BPLIPDPAGGD()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FE0);
-		}
-
-		static ::System::Int32* StaticGet_PIMBGNJOEPF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FE4);
-		}
-
-		static ::System::Int32* StaticGet_KBGHONJEEAB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FE8);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x6D1F0);
 		}
 
 		static ::System::Int32* StaticGet_NADJGIMJGIP()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FEC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x15680);
+		}
+
+		static ::System::Int32* StaticGet_PIMBGNJOEPF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x15684);
+		}
+
+		static ::System::Int32* StaticGet_NFOELAMKEND()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x15688);
+		}
+
+		static ::System::Int32* StaticGet_KBGHONJEEAB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x1568C);
 		}
 
 		static ::System::Int32* StaticGet_IGCLPGGJINP()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FF0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x15690);
+		}
+
+		static ::System::Int32* StaticGet_EMBEMDDBENG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x15694);
 		}
 
 		static ::System::Int32* StaticGet_GKGDBANLPJD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FF4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x15698);
 		}
 
-		static ::System::Int32* StaticGet_BCPDFKGFOOF()
+		static ::System::Int32* StaticGet_DHHCNGLJLEN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FF8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x1569C);
+		}
+
+		static ::System::Int32* StaticGet_BPLIPDPAGGD()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x156A0);
+		}
+
+		static ::System::Int32* StaticGet_LGOPPJIALAK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x156A4);
 		}
 
 		static ::System::Int32* StaticGet_IAOODBDDNJI()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x10FFC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x156A8);
+		}
+
+		static ::System::Int32* StaticGet_BCPDFKGFOOF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginAuraOutline")->GetStaticField(0x156AC);
 		}
 
 		::System::Void _ctor()

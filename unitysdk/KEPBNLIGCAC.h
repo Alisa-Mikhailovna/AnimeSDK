@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerUINotify; }
 
-#define KEPBNLIGCAC_CTOR_OFFSET UNITYSDK_OFFSET(0xBC102A0)
-#define KEPBNLIGCAC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC102D0)
+#define KEPBNLIGCAC_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FD610)
+#define KEPBNLIGCAC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2FD640)
 
-inline static constexpr unsigned int KEPBNLIGCAC_TypeDefinitionIndex = 57697;
+inline static constexpr unsigned int KEPBNLIGCAC_TypeDefinitionIndex = 58828;
 
 	class KEPBNLIGCAC
 	{

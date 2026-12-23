@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PreloadItemFlag_TypeDefinitionIndex = 16506;
+	inline static constexpr unsigned int PreloadItemFlag_TypeDefinitionIndex = 16937;
 
 	enum class PreloadItemFlag : ::System::UInt32
 	{

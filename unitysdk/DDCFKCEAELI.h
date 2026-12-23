@@ -8,11 +8,11 @@ namespace RPG::GameCore { class ChimeraDuelEntitiesIntersectionSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DDCFKCEAELI_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xEE181A0)
-#define DDCFKCEAELI_CTOR_OFFSET UNITYSDK_OFFSET(0xEE18B10)
-#define DDCFKCEAELI_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0xEE18260)
+#define DDCFKCEAELI_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xFB5CE50)
+#define DDCFKCEAELI_CTOR_OFFSET UNITYSDK_OFFSET(0xFB5D7D0)
+#define DDCFKCEAELI_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0xFB5CF10)
 
-inline static constexpr unsigned int DDCFKCEAELI_TypeDefinitionIndex = 80260;
+inline static constexpr unsigned int DDCFKCEAELI_TypeDefinitionIndex = 81841;
 
 	class DDCFKCEAELI : public ::System::Object
 	{

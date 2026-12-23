@@ -4,10 +4,10 @@
 namespace RPG::Client { class NpcBodyEyeConfig_EyeTransform; }
 namespace UnityEngine { class Transform; }
 
-#define GPPPDGFLHLJ_EYETRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0x16AEFE10)
-#define GPPPDGFLHLJ_EYETRANSFORM_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x16AEFE20)
+#define GPPPDGFLHLJ_EYETRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0x17618E30)
+#define GPPPDGFLHLJ_EYETRANSFORM_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x17618E40)
 
-inline static constexpr unsigned int GPPPDGFLHLJ_EyeTransform_TypeDefinitionIndex = 61339;
+inline static constexpr unsigned int GPPPDGFLHLJ_EyeTransform_TypeDefinitionIndex = 62476;
 
 	class GPPPDGFLHLJ_EyeTransform : public ::System::Object
 	{

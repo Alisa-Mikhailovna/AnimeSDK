@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_EFFECTFADESYNCSET_CTOR_OFFSET UNITYSDK_OFFSET(0xD6D5E80)
+#define RPG_CLIENT_EFFECTFADESYNCSET_CTOR_OFFSET UNITYSDK_OFFSET(0xE06BEC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EffectFadeSyncSet_TypeDefinitionIndex = 71833;
+	inline static constexpr unsigned int EffectFadeSyncSet_TypeDefinitionIndex = 73044;
 
 	class EffectFadeSyncSet : public ::System::Object
 	{

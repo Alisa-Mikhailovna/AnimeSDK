@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int SessionConnectionState_TypeDefinitionIndex = 41558;
+	inline static constexpr unsigned int SessionConnectionState_TypeDefinitionIndex = 42216;
 
 	enum class SessionConnectionState : ::System::Int32
 	{

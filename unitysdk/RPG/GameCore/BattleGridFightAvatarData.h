@@ -14,46 +14,46 @@ namespace RPG::GameCore { class GridFightRoleBackendRankConfigRow; }
 namespace RPG::GameCore { class GridFightRoleConfigRow; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF0428D0)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_DEEPCLONE_OFFSET UNITYSDK_OFFSET(0xF042660)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_FULLEQUIPLIST_OFFSET UNITYSDK_OFFSET(0xF0421D0)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GETROLECONFIG_OFFSET UNITYSDK_OFFSET(0xF0420C0)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GETTRAITLIST_OFFSET UNITYSDK_OFFSET(0xF042030)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_ISBACKENDAVATAR_OFFSET UNITYSDK_OFFSET(0xF042600)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_POWER_GRIDFIGHT_OFFSET UNITYSDK_OFFSET(0xF042430)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_PRESETLOCATION_OFFSET UNITYSDK_OFFSET(0xF0425B0)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_PRESET_OFFSET UNITYSDK_OFFSET(0xF042610)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_ROLEPRESETTYPE_OFFSET UNITYSDK_OFFSET(0xF042140)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_SPOTLIGHTID_OFFSET UNITYSDK_OFFSET(0xF041FD0)
-#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_HASEQUIP_OFFSET UNITYSDK_OFFSET(0xF042310)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFA3B750)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_DEEPCLONE_OFFSET UNITYSDK_OFFSET(0xFA3B4E0)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_FULLEQUIPLIST_OFFSET UNITYSDK_OFFSET(0xFA3B070)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GETROLECONFIG_OFFSET UNITYSDK_OFFSET(0xFA3AF60)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GETTRAITLIST_OFFSET UNITYSDK_OFFSET(0xFA3AED0)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_ISBACKENDAVATAR_OFFSET UNITYSDK_OFFSET(0xFA26B60)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_POWER_GRIDFIGHT_OFFSET UNITYSDK_OFFSET(0xFA3B2D0)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_PRESETLOCATION_OFFSET UNITYSDK_OFFSET(0xFA3B440)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_PRESET_OFFSET UNITYSDK_OFFSET(0xFA3B490)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_ROLEPRESETTYPE_OFFSET UNITYSDK_OFFSET(0xFA3AFE0)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_GET_SPOTLIGHTID_OFFSET UNITYSDK_OFFSET(0xFA3AE70)
+#define RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_HASEQUIP_OFFSET UNITYSDK_OFFSET(0xFA3B1B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleGridFightAvatarData_TypeDefinitionIndex = 57505;
+	inline static constexpr unsigned int BattleGridFightAvatarData_TypeDefinitionIndex = 58636;
 
 	class BattleGridFightAvatarData : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GridFightManager* MgrRef; // 0x10
-		::RPG::GameCore::GridFightBackendRoleEquipmentConfigRow* ActiveBackendEquipmentConfig; // 0x18
-		::RPG::GameCore::GridFightRoleConfigRow* _RoleRow; // 0x20
-		::FNNMLBJJPBJ* AdditionalPropertyMap; // 0x28
-		::JJHJCIAPADP* BattleExtInfo; // 0x30
-		::System::Collections::Generic::List_1<::RPG::GameCore::BattleGridFightEquipData*>* NormalEquip; // 0x38
-		::System::Collections::Generic::List_1<::RPG::GameCore::GridFightRoleBackendRankConfigRow*>* ActiveBackendRankList; // 0x40
-		::JGOBLAHOHLB* CustomValueMap; // 0x48
-		::RPG::GameCore::FixPoint Power_Quality; // 0x50
-		::System::UInt32 AvatarLocation; // 0x58
-		::System::UInt32 UniqueID; // 0x5C
-		::System::UInt32 AvatarID; // 0x60
+		::JJHJCIAPADP* BattleExtInfo; // 0x10
+		::RPG::GameCore::GridFightManager* MgrRef; // 0x18
+		::System::Collections::Generic::List_1<::RPG::GameCore::BattleGridFightEquipData*>* NormalEquip; // 0x20
+		::RPG::GameCore::GridFightRoleConfigRow* _RoleRow; // 0x28
+		::System::Collections::Generic::List_1<::RPG::GameCore::GridFightRoleBackendRankConfigRow*>* ActiveBackendRankList; // 0x30
+		::FNNMLBJJPBJ* AdditionalPropertyMap; // 0x38
+		::JGOBLAHOHLB* CustomValueMap; // 0x40
+		::RPG::GameCore::GridFightBackendRoleEquipmentConfigRow* ActiveBackendEquipmentConfig; // 0x48
+		::System::UInt32 ID; // 0x50
+		::System::UInt32 AvatarStar; // 0x54
+		::RPG::GameCore::FixPoint Power_SpotLight; // 0x58
+		::RPG::GameCore::FixPoint Power_Quality; // 0x60
+		::System::UInt32 AvatarLocation; // 0x68
+		::System::UInt32 UniqueID; // 0x6C
+		::RPG::GameCore::FixPoint Power_Star; // 0x70
+		::RPG::GameCore::FixPoint Power_Equip; // 0x78
+		::RPG::GameCore::FixPoint Power_FormationPlace; // 0x80
+		::System::UInt32 AvatarID; // 0x88
 		::System::Byte _padding0[0x4];
-		::RPG::GameCore::FixPoint Power_Star; // 0x68
-		::RPG::GameCore::FixPoint Power_Equip; // 0x70
-		::RPG::GameCore::FixPoint Power_FormationPlace; // 0x78
-		::RPG::GameCore::FixPoint Power_Trait; // 0x80
-		::RPG::GameCore::FixPoint Power_SpotLight; // 0x88
-		::System::UInt32 ID; // 0x90
-		::System::UInt32 AvatarStar; // 0x94
+		::RPG::GameCore::FixPoint Power_Trait; // 0x90
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BATTLEGRIDFIGHTAVATARDATA_CTOR_OFFSET))(this);

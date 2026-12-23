@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_ADDITIONALPROPERTIESATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D664FC0)
+#define XLUA_ADDITIONALPROPERTIESATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A80D0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int AdditionalPropertiesAttribute_TypeDefinitionIndex = 5616;
+	inline static constexpr unsigned int AdditionalPropertiesAttribute_TypeDefinitionIndex = 5628;
 
 	class AdditionalPropertiesAttribute : public ::System::Attribute
 	{

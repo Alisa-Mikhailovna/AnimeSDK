@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HHKCBCKEGGI_CTOR_OFFSET UNITYSDK_OFFSET(0x16C1DCE0)
+#define HHKCBCKEGGI_CTOR_OFFSET UNITYSDK_OFFSET(0x177917A0)
 
-inline static constexpr unsigned int HHKCBCKEGGI_TypeDefinitionIndex = 78000;
+inline static constexpr unsigned int HHKCBCKEGGI_TypeDefinitionIndex = 79244;
 
 	class HHKCBCKEGGI : public ::System::Object
 	{

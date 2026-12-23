@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CustomLineType_TypeDefinitionIndex = 72366;
+	inline static constexpr unsigned int CustomLineType_TypeDefinitionIndex = 73581;
 
 	enum class CustomLineType : ::System::Int32
 	{

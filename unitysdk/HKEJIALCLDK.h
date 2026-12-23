@@ -4,9 +4,9 @@
 class MOEIAKJOONB;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HKEJIALCLDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB1580)
+#define HKEJIALCLDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23830)
 
-inline static constexpr unsigned int HKEJIALCLDK_TypeDefinitionIndex = 43828;
+inline static constexpr unsigned int HKEJIALCLDK_TypeDefinitionIndex = 44486;
 
 	class HKEJIALCLDK : public ::System::Object
 	{

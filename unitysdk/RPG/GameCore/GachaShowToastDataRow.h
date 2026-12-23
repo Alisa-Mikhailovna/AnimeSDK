@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GachaShowToastDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GACHASHOWTOASTDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E907D80)
-#define RPG_GAMECORE_GACHASHOWTOASTDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9075A0)
+#define RPG_GAMECORE_GACHASHOWTOASTDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F79D6E0)
+#define RPG_GAMECORE_GACHASHOWTOASTDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F79CE90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GachaShowToastDataRow_TypeDefinitionIndex = 13439;
+	inline static constexpr unsigned int GachaShowToastDataRow_TypeDefinitionIndex = 13805;
 
 	class GachaShowToastDataRow : public ::System::Object
 	{
 	public:
-		::System::String* LoopBGMState; // 0x10
-		::System::String* GotoBGMState; // 0x18
-		::RPG::Client::TextID AvatarShowTitle; // 0x20
-		::System::UInt32 TransitionVideoID; // 0x30
-		::System::UInt32 RoleID; // 0x34
-		::System::Single LoopBGMOpenTime; // 0x38
-		::System::UInt32 LoopVideoID; // 0x3C
+		::System::String* GotoBGMState; // 0x10
+		::System::String* LoopBGMState; // 0x18
+		::System::UInt32 LoopVideoID; // 0x20
+		::System::UInt32 GachaID; // 0x24
+		::System::UInt32 TransitionVideoID; // 0x28
+		::System::Single LoopBGMOpenTime; // 0x2C
+		::RPG::Client::TextID AvatarShowTitle; // 0x30
 		::System::UInt32 ShowVideoID; // 0x40
-		::System::UInt32 GachaID; // 0x44
+		::System::UInt32 RoleID; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GACHASHOWTOASTDATAROW_CTOR_OFFSET))(this);

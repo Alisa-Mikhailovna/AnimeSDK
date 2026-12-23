@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ToastPauseSource_TypeDefinitionIndex = 70095;
+	inline static constexpr unsigned int ToastPauseSource_TypeDefinitionIndex = 71297;
 
 	enum class ToastPauseSource : ::System::Int32
 	{
@@ -16,5 +16,6 @@ namespace RPG::Client
 		CakeRace = 7,
 		ChenLingBattle = 8,
 		B51Racing = 9,
+		ActivityBangboo = 10,
 	};
 }

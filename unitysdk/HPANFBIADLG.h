@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareUnusedUltraSkillCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HPANFBIADLG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D64CD0)
-#define HPANFBIADLG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D64D00)
+#define HPANFBIADLG_CTOR_OFFSET UNITYSDK_OFFSET(0x178A8030)
+#define HPANFBIADLG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x178A8060)
 
-inline static constexpr unsigned int HPANFBIADLG_TypeDefinitionIndex = 55751;
+inline static constexpr unsigned int HPANFBIADLG_TypeDefinitionIndex = 56880;
 
 	class HPANFBIADLG
 	{

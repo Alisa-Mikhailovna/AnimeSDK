@@ -4,15 +4,15 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define KHHBDDFHACN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA6AC20)
+#define KHHBDDFHACN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BA680)
 
-inline static constexpr unsigned int KHHBDDFHACN_TypeDefinitionIndex = 43220;
+inline static constexpr unsigned int KHHBDDFHACN_TypeDefinitionIndex = 43868;
 
 	class KHHBDDFHACN : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::Match3::GridTag BKFKAGDNGNN; // 0x10
-		::System::ValueTuple_2<::System::UInt32, ::System::UInt32> LBMFPCIBMAC; // 0x14
+		::System::ValueTuple_2<::System::UInt32, ::System::UInt32> LBMFPCIBMAC; // 0x10
+		::RPG::GameCore::Match3::GridTag BKFKAGDNGNN; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KHHBDDFHACN_CTOR_OFFSET))(this);

@@ -7,21 +7,21 @@ namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 namespace System::Collections { class BitArray; }
 
-#define MESSAGEPACK_FORMATTERS_BITARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF76C0)
-#define MESSAGEPACK_FORMATTERS_BITARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF7480)
-#define MESSAGEPACK_FORMATTERS_BITARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF7590)
-#define MESSAGEPACK_FORMATTERS_BITARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF7490)
+#define MESSAGEPACK_FORMATTERS_BITARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB13200)
+#define MESSAGEPACK_FORMATTERS_BITARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB12FC0)
+#define MESSAGEPACK_FORMATTERS_BITARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB130D0)
+#define MESSAGEPACK_FORMATTERS_BITARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB12FD0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int BitArrayFormatter_TypeDefinitionIndex = 7505;
+	inline static constexpr unsigned int BitArrayFormatter_TypeDefinitionIndex = 7518;
 
 	class BitArrayFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Collections::BitArray*>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Collections::BitArray*>**)UnitySDK::FromName("MessagePack.Formatters", "BitArrayFormatter")->GetStaticField(0x46620);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Collections::BitArray*>**)UnitySDK::FromName("MessagePack.Formatters", "BitArrayFormatter")->GetStaticField(0x33F20);
 		}
 
 		::System::Void _ctor()

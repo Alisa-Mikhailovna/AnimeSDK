@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int POCJMDKMABI_TypeDefinitionIndex = 28026;
+inline static constexpr unsigned int POCJMDKMABI_TypeDefinitionIndex = 28744;
 
 	enum class POCJMDKMABI : ::System::Int32
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IEPAEJLBHPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCEE10)
+#define IEPAEJLBHPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23030)
 
-inline static constexpr unsigned int IEPAEJLBHPP_TypeDefinitionIndex = 44313;
+inline static constexpr unsigned int IEPAEJLBHPP_TypeDefinitionIndex = 44971;
 
 	class IEPAEJLBHPP : public ::System::Object
 	{

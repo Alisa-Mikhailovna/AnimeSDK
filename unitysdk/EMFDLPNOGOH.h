@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EMFDLPNOGOH_TypeDefinitionIndex = 28849;
+inline static constexpr unsigned int EMFDLPNOGOH_TypeDefinitionIndex = 29609;
 
 	enum class EMFDLPNOGOH : ::System::Int32
 	{

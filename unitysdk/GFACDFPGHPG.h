@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class PBHBHNNFDCM;
 
-#define GFACDFPGHPG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1691DD30)
-#define GFACDFPGHPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1691E090)
+#define GFACDFPGHPG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1746D700)
+#define GFACDFPGHPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1746DA60)
 
-inline static constexpr unsigned int GFACDFPGHPG_TypeDefinitionIndex = 77782;
+inline static constexpr unsigned int GFACDFPGHPG_TypeDefinitionIndex = 79026;
 
 	class GFACDFPGHPG : public ::System::Object
 	{

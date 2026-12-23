@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CHLIAIJFBJF.h"
 
-#define MPLBCNINAFP_CTOR_OFFSET UNITYSDK_OFFSET(0xC300270)
-#define MPLBCNINAFP_NEPBDELGKOD_OFFSET UNITYSDK_OFFSET(0xC300210)
+#define MPLBCNINAFP_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9E980)
+#define MPLBCNINAFP_NEPBDELGKOD_OFFSET UNITYSDK_OFFSET(0xCA9E920)
 
-inline static constexpr unsigned int MPLBCNINAFP_TypeDefinitionIndex = 75956;
+inline static constexpr unsigned int MPLBCNINAFP_TypeDefinitionIndex = 77188;
 
 	class MPLBCNINAFP : public ::CHLIAIJFBJF
 	{

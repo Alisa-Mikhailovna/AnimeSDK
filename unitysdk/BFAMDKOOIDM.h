@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3Int.h"
 
-#define BFAMDKOOIDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA395D0)
+#define BFAMDKOOIDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E887520)
 
-inline static constexpr unsigned int BFAMDKOOIDM_TypeDefinitionIndex = 44862;
+inline static constexpr unsigned int BFAMDKOOIDM_TypeDefinitionIndex = 45559;
 
 	class BFAMDKOOIDM : public ::System::Object
 	{

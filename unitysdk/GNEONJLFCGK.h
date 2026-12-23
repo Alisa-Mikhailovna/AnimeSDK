@@ -3,10 +3,10 @@
 class GMODDCLOONA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GNEONJLFCGK_CTOR_OFFSET UNITYSDK_OFFSET(0x16A83A80)
-#define GNEONJLFCGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A83AB0)
+#define GNEONJLFCGK_CTOR_OFFSET UNITYSDK_OFFSET(0x175A1160)
+#define GNEONJLFCGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175A1190)
 
-inline static constexpr unsigned int GNEONJLFCGK_TypeDefinitionIndex = 59868;
+inline static constexpr unsigned int GNEONJLFCGK_TypeDefinitionIndex = 61002;
 
 	class GNEONJLFCGK
 	{

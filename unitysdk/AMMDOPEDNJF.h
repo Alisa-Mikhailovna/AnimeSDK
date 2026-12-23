@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Nullable_1.h"
 #include "unitysdk/System/Object.h"
-class AMMDOPEDNJF_KODGMKBBLGB;
+class AMMDOPEDNJF_FFPCMMBAJPI;
 namespace RPG::Client { class TeamBuild; }
 namespace RPG::Client { class TeamBuildRecipe; }
 namespace System { class Object; }
@@ -10,29 +10,29 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class ICollection_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AMMDOPEDNJF_AIPIFEIJJIC_OFFSET UNITYSDK_OFFSET(0x163F4750)
-#define AMMDOPEDNJF_BAGFFMKNKEH_OFFSET UNITYSDK_OFFSET(0x163F56B0)
-#define AMMDOPEDNJF_CTOR_OFFSET UNITYSDK_OFFSET(0x163F5DA0)
-#define AMMDOPEDNJF_EOFKOHPIMNN_OFFSET UNITYSDK_OFFSET(0x163F5080)
-#define AMMDOPEDNJF_FEJJPIAFBJK_OFFSET UNITYSDK_OFFSET(0x163F49E0)
-#define AMMDOPEDNJF_GET_HASAVATARCHECKER_OFFSET UNITYSDK_OFFSET(0x163F46E0)
-#define AMMDOPEDNJF_GET_TEAMBUILDRECIPE_OFFSET UNITYSDK_OFFSET(0x163F46C0)
-#define AMMDOPEDNJF_GMNGOAHOHIC_OFFSET UNITYSDK_OFFSET(0x163F4CA0)
-#define AMMDOPEDNJF_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x163F4700)
-#define AMMDOPEDNJF_LGNOHOBGDFK_OFFSET UNITYSDK_OFFSET(0x163F45C0)
-#define AMMDOPEDNJF_NLJKNOOJKAD_OFFSET UNITYSDK_OFFSET(0x163F5BF0)
-#define AMMDOPEDNJF_NNKMDKFMLGB_OFFSET UNITYSDK_OFFSET(0x163F58A0)
-#define AMMDOPEDNJF_SET_HASAVATARCHECKER_OFFSET UNITYSDK_OFFSET(0x163F46F0)
-#define AMMDOPEDNJF_SET_TEAMBUILDRECIPE_OFFSET UNITYSDK_OFFSET(0x163F46D0)
+#define AMMDOPEDNJF_AIPIFEIJJIC_OFFSET UNITYSDK_OFFSET(0x170A0510)
+#define AMMDOPEDNJF_BAGFFMKNKEH_OFFSET UNITYSDK_OFFSET(0x170A1470)
+#define AMMDOPEDNJF_CTOR_OFFSET UNITYSDK_OFFSET(0x170A1B60)
+#define AMMDOPEDNJF_EOFKOHPIMNN_OFFSET UNITYSDK_OFFSET(0x170A0E40)
+#define AMMDOPEDNJF_FEJJPIAFBJK_OFFSET UNITYSDK_OFFSET(0x170A07A0)
+#define AMMDOPEDNJF_GET_HASAVATARCHECKER_OFFSET UNITYSDK_OFFSET(0x170A04A0)
+#define AMMDOPEDNJF_GET_TEAMBUILDRECIPE_OFFSET UNITYSDK_OFFSET(0x170A0480)
+#define AMMDOPEDNJF_GMNGOAHOHIC_OFFSET UNITYSDK_OFFSET(0x170A0A60)
+#define AMMDOPEDNJF_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x170A04C0)
+#define AMMDOPEDNJF_LGNOHOBGDFK_OFFSET UNITYSDK_OFFSET(0x170A0380)
+#define AMMDOPEDNJF_NLJKNOOJKAD_OFFSET UNITYSDK_OFFSET(0x170A19B0)
+#define AMMDOPEDNJF_NNKMDKFMLGB_OFFSET UNITYSDK_OFFSET(0x170A1660)
+#define AMMDOPEDNJF_SET_HASAVATARCHECKER_OFFSET UNITYSDK_OFFSET(0x170A04B0)
+#define AMMDOPEDNJF_SET_TEAMBUILDRECIPE_OFFSET UNITYSDK_OFFSET(0x170A0490)
 
-inline static constexpr unsigned int AMMDOPEDNJF_TypeDefinitionIndex = 70030;
+inline static constexpr unsigned int AMMDOPEDNJF_TypeDefinitionIndex = 71232;
 
 	class AMMDOPEDNJF : public ::System::Object
 	{
 	public:
-		::RPG::Client::TeamBuildRecipe* _TeamBuildRecipe_k__BackingField; // 0x10
-		::System::Func_2<::System::UInt32, ::System::Boolean>* _HasAvatarChecker_k__BackingField; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* JCNCCBIKFJA; // 0x20
+		::System::Func_2<::System::UInt32, ::System::Boolean>* _HasAvatarChecker_k__BackingField; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* JCNCCBIKFJA; // 0x18
+		::RPG::Client::TeamBuildRecipe* _TeamBuildRecipe_k__BackingField; // 0x20
 		::System::Nullable_1<::System::Int32> FALBKBBEAHG; // 0x28
 		::System::Void _ctor()
 		{
@@ -99,9 +99,9 @@ inline static constexpr unsigned int AMMDOPEDNJF_TypeDefinitionIndex = 70030;
 			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + AMMDOPEDNJF_NNKMDKFMLGB_OFFSET))(this, a1, a2);
 		}
 
-		::System::Boolean NLJKNOOJKAD(::System::Int32 a1, ::AMMDOPEDNJF_KODGMKBBLGB* a2)
+		::System::Boolean NLJKNOOJKAD(::System::Int32 a1, ::AMMDOPEDNJF_FFPCMMBAJPI* a2)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::AMMDOPEDNJF_KODGMKBBLGB*))((::PBYTE)hIl2Cpp + AMMDOPEDNJF_NLJKNOOJKAD_OFFSET))(this, a1, a2);
+			return ((::System::Boolean(*)(::PVOID, ::System::Int32, ::AMMDOPEDNJF_FFPCMMBAJPI*))((::PBYTE)hIl2Cpp + AMMDOPEDNJF_NLJKNOOJKAD_OFFSET))(this, a1, a2);
 		}
 
 	};

@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int InControlUpdateMode_TypeDefinitionIndex = 41789;
+	inline static constexpr unsigned int InControlUpdateMode_TypeDefinitionIndex = 42447;
 
 	enum class InControlUpdateMode : ::System::Int32
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StrongChallengeQuestGroupRow; }
 
-#define RPG_GAMECORE_STRONGCHALLENGEQUESTGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDDC5A0)
-#define RPG_GAMECORE_STRONGCHALLENGEQUESTGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDDBF20)
+#define RPG_GAMECORE_STRONGCHALLENGEQUESTGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC86570)
+#define RPG_GAMECORE_STRONGCHALLENGEQUESTGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC85EF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StrongChallengeQuestGroupRow_TypeDefinitionIndex = 12466;
+	inline static constexpr unsigned int StrongChallengeQuestGroupRow_TypeDefinitionIndex = 12831;
 
 	class StrongChallengeQuestGroupRow : public ::System::Object
 	{

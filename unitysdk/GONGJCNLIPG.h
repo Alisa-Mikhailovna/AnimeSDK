@@ -4,10 +4,10 @@
 class ADGFFEDNPPO;
 namespace RPG::GameCore { class GameWorld; }
 
-#define GONGJCNLIPG_CIAAPMPJPBB_OFFSET UNITYSDK_OFFSET(0x16AC0CF0)
-#define GONGJCNLIPG_HNDBKEFFPNE_1_OFFSET UNITYSDK_OFFSET(0x16AC0D80)
+#define GONGJCNLIPG_CIAAPMPJPBB_OFFSET UNITYSDK_OFFSET(0x175E2200)
+#define GONGJCNLIPG_HNDBKEFFPNE_1_OFFSET UNITYSDK_OFFSET(0x175E2290)
 
-inline static constexpr unsigned int GONGJCNLIPG_TypeDefinitionIndex = 54877;
+inline static constexpr unsigned int GONGJCNLIPG_TypeDefinitionIndex = 56006;
 
 	class GONGJCNLIPG : public ::System::Object
 	{

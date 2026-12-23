@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CRPVirtualCameraConfig; }
 namespace RPG::GameCore { class CRPVirtualCameraConfigList; }
 
-#define RPG_GAMECORE_CRPVIRTUALCAMERACONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7568A0)
-#define RPG_GAMECORE_CRPVIRTUALCAMERACONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7567E0)
+#define RPG_GAMECORE_CRPVIRTUALCAMERACONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6054E0)
+#define RPG_GAMECORE_CRPVIRTUALCAMERACONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F605420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CRPVirtualCameraConfigList_TypeDefinitionIndex = 16591;
+	inline static constexpr unsigned int CRPVirtualCameraConfigList_TypeDefinitionIndex = 17025;
 
 	class CRPVirtualCameraConfigList : public ::RPG::GameCore::JsonConfig
 	{

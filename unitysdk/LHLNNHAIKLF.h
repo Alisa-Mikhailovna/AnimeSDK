@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class NotifyVersusBarQuestChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LHLNNHAIKLF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF544E0)
-#define LHLNNHAIKLF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF54510)
+#define LHLNNHAIKLF_CTOR_OFFSET UNITYSDK_OFFSET(0xC6B3250)
+#define LHLNNHAIKLF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6B3280)
 
-inline static constexpr unsigned int LHLNNHAIKLF_TypeDefinitionIndex = 57007;
+inline static constexpr unsigned int LHLNNHAIKLF_TypeDefinitionIndex = 58136;
 
 	class LHLNNHAIKLF
 	{

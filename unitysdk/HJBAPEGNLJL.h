@@ -6,20 +6,20 @@ namespace RPG::GameCore { class MonsterDieCheck; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HJBAPEGNLJL_AIEBAFCKIMJ_OFFSET UNITYSDK_OFFSET(0x16C517E0)
-#define HJBAPEGNLJL_CTOR_OFFSET UNITYSDK_OFFSET(0x16C51510)
-#define HJBAPEGNLJL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16C51560)
-#define HJBAPEGNLJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C515A0)
-#define HJBAPEGNLJL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16C51A30)
-#define HJBAPEGNLJL_TICK_OFFSET UNITYSDK_OFFSET(0x16C51AA0)
+#define HJBAPEGNLJL_AIEBAFCKIMJ_OFFSET UNITYSDK_OFFSET(0x177CD5C0)
+#define HJBAPEGNLJL_CTOR_OFFSET UNITYSDK_OFFSET(0x177CD2F0)
+#define HJBAPEGNLJL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x177CD340)
+#define HJBAPEGNLJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177CD380)
+#define HJBAPEGNLJL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x177CD810)
+#define HJBAPEGNLJL_TICK_OFFSET UNITYSDK_OFFSET(0x177CD880)
 
-inline static constexpr unsigned int HJBAPEGNLJL_TypeDefinitionIndex = 59485;
+inline static constexpr unsigned int HJBAPEGNLJL_TypeDefinitionIndex = 60619;
 
 	class HJBAPEGNLJL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::MonsterDieCheck* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::MonsterDieCheck* OFKGLJOAMLD; // 0x20
 		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* CLOPCKJCLMD; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::MonsterDieCheck* a2)
 		{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BindTimeRewindParent; }
 namespace RPG::GameCore { class TimeRewindChildConfig; }
 namespace RPG::GameCore { class TimeRewindParentPropStateConfig; }
 
-#define RPG_GAMECORE_BINDTIMEREWINDPARENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E67DCC0)
-#define RPG_GAMECORE_BINDTIMEREWINDPARENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E67DCD0)
-#define RPG_GAMECORE_BINDTIMEREWINDPARENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E67DC90)
+#define RPG_GAMECORE_BINDTIMEREWINDPARENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F52C750)
+#define RPG_GAMECORE_BINDTIMEREWINDPARENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F52C760)
+#define RPG_GAMECORE_BINDTIMEREWINDPARENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F52C720)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BindTimeRewindParent_TypeDefinitionIndex = 20991;
+	inline static constexpr unsigned int BindTimeRewindParent_TypeDefinitionIndex = 21638;
 
 	class BindTimeRewindParent : public ::RPG::GameCore::TaskConfig
 	{

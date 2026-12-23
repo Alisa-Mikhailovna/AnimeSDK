@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ConvinceHpChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IOIELMGKFAM_CTOR_OFFSET UNITYSDK_OFFSET(0xB837800)
-#define IOIELMGKFAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB837830)
+#define IOIELMGKFAM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC7FD0)
+#define IOIELMGKFAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEC8000)
 
-inline static constexpr unsigned int IOIELMGKFAM_TypeDefinitionIndex = 53848;
+inline static constexpr unsigned int IOIELMGKFAM_TypeDefinitionIndex = 54976;
 
 	class IOIELMGKFAM
 	{

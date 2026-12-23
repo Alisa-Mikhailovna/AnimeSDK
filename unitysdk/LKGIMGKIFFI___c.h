@@ -6,23 +6,23 @@ namespace RPG::Client::LittleGame::FiveDim { class FiveDimMonoCamera; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define LKGIMGKIFFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBFE45F0)
-#define LKGIMGKIFFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE4630)
-#define LKGIMGKIFFI___C___DEMOTEALLSTACKCAMERAPRIORITIES_B__4_0_OFFSET UNITYSDK_OFFSET(0xBFE4640)
+#define LKGIMGKIFFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC748230)
+#define LKGIMGKIFFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC748270)
+#define LKGIMGKIFFI___C___DEMOTEALLSTACKCAMERAPRIORITIES_B__4_0_OFFSET UNITYSDK_OFFSET(0xC748280)
 
-inline static constexpr unsigned int LKGIMGKIFFI___c_TypeDefinitionIndex = 79094;
+inline static constexpr unsigned int LKGIMGKIFFI___c_TypeDefinitionIndex = 80339;
 
 	class LKGIMGKIFFI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68070);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CF50);
 		}
 
 		static ::System::Action_2<::RPG::Client::LittleGame::FiveDim::FiveDimMonoCamera*, ::Cinemachine::CinemachineVirtualCameraBase*>** StaticGet___9__4_0()
 		{
-			return (::System::Action_2<::RPG::Client::LittleGame::FiveDim::FiveDimMonoCamera*, ::Cinemachine::CinemachineVirtualCameraBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68078);
+			return (::System::Action_2<::RPG::Client::LittleGame::FiveDim::FiveDimMonoCamera*, ::Cinemachine::CinemachineVirtualCameraBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CF58);
 		}
 
 		static ::System::Void _cctor()

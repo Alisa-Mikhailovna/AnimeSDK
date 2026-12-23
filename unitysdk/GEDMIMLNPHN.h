@@ -4,10 +4,10 @@
 class GBNPHKMEIHA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GEDMIMLNPHN_CTOR_OFFSET UNITYSDK_OFFSET(0x16908530)
-#define GEDMIMLNPHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16908610)
+#define GEDMIMLNPHN_CTOR_OFFSET UNITYSDK_OFFSET(0x174581F0)
+#define GEDMIMLNPHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174582D0)
 
-inline static constexpr unsigned int GEDMIMLNPHN_TypeDefinitionIndex = 56614;
+inline static constexpr unsigned int GEDMIMLNPHN_TypeDefinitionIndex = 57743;
 
 	class GEDMIMLNPHN
 	{

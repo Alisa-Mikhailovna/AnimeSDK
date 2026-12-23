@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TargetConfig; }
 
-#define RPG_GAMECORE_TARGETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE092A0)
-#define RPG_GAMECORE_TARGETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE09100)
+#define RPG_GAMECORE_TARGETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCB3010)
+#define RPG_GAMECORE_TARGETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCB2E70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetConfig_TypeDefinitionIndex = 15800;
+	inline static constexpr unsigned int TargetConfig_TypeDefinitionIndex = 16170;
 
 	class TargetConfig : public ::RPG::GameCore::JsonConfig
 	{

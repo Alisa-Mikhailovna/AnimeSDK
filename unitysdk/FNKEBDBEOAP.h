@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTeamLocationIndexType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FNKEBDBEOAP_CTOR_OFFSET UNITYSDK_OFFSET(0x167E7AD0)
-#define FNKEBDBEOAP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x167E7B00)
+#define FNKEBDBEOAP_CTOR_OFFSET UNITYSDK_OFFSET(0x172E07C0)
+#define FNKEBDBEOAP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x172E07F0)
 
-inline static constexpr unsigned int FNKEBDBEOAP_TypeDefinitionIndex = 55859;
+inline static constexpr unsigned int FNKEBDBEOAP_TypeDefinitionIndex = 56988;
 
 	class FNKEBDBEOAP
 	{

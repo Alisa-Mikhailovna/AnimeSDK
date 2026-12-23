@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int InputControlSourceType_TypeDefinitionIndex = 41797;
+	inline static constexpr unsigned int InputControlSourceType_TypeDefinitionIndex = 42455;
 
 	enum class InputControlSourceType : ::System::Int32
 	{

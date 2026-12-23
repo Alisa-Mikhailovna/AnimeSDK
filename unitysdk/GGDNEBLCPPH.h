@@ -5,10 +5,10 @@
 class KNAKIBHJLFN;
 namespace RPG::Client { class UIController; }
 
-#define GGDNEBLCPPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1693D6F0)
-#define GGDNEBLCPPH_HDMBIMBAKFB_OFFSET UNITYSDK_OFFSET(0x1693D610)
+#define GGDNEBLCPPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1748F0B0)
+#define GGDNEBLCPPH_HDMBIMBAKFB_OFFSET UNITYSDK_OFFSET(0x1748EFD0)
 
-inline static constexpr unsigned int GGDNEBLCPPH_TypeDefinitionIndex = 68013;
+inline static constexpr unsigned int GGDNEBLCPPH_TypeDefinitionIndex = 69205;
 
 	class GGDNEBLCPPH : public ::GHODJENKHNE
 	{

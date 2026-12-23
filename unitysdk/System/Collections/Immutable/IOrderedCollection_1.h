@@ -3,7 +3,7 @@
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int IOrderedCollection_1_TypeDefinitionIndex = 6624;
+	inline static constexpr unsigned int IOrderedCollection_1_TypeDefinitionIndex = 6637;
 
 	template <typename T>
 	class IOrderedCollection_1

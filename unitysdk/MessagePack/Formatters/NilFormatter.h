@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 
-#define MESSAGEPACK_FORMATTERS_NILFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD00BE0)
-#define MESSAGEPACK_FORMATTERS_NILFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD00BB0)
-#define MESSAGEPACK_FORMATTERS_NILFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD00BD0)
-#define MESSAGEPACK_FORMATTERS_NILFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD00BC0)
+#define MESSAGEPACK_FORMATTERS_NILFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB1C720)
+#define MESSAGEPACK_FORMATTERS_NILFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB1C6F0)
+#define MESSAGEPACK_FORMATTERS_NILFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB1C710)
+#define MESSAGEPACK_FORMATTERS_NILFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB1C700)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int NilFormatter_TypeDefinitionIndex = 7451;
+	inline static constexpr unsigned int NilFormatter_TypeDefinitionIndex = 7464;
 
 	class NilFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::MessagePack::Nil>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::MessagePack::Nil>**)UnitySDK::FromName("MessagePack.Formatters", "NilFormatter")->GetStaticField(0x47440);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::MessagePack::Nil>**)UnitySDK::FromName("MessagePack.Formatters", "NilFormatter")->GetStaticField(0x34890);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int DateFormatHandling_TypeDefinitionIndex = 9587;
+	inline static constexpr unsigned int DateFormatHandling_TypeDefinitionIndex = 9716;
 
 	enum class DateFormatHandling : ::System::Int32
 	{

@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageRegionConnection; }
 namespace RPG::GameCore { class StageVolumeConfigV2; }
 
-#define RPG_GAMECORE_STAGEREGIONCONNECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED25FD0)
-#define RPG_GAMECORE_STAGEREGIONCONNECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED25B50)
+#define RPG_GAMECORE_STAGEREGIONCONNECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6DDC0)
+#define RPG_GAMECORE_STAGEREGIONCONNECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6D940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageRegionConnection_TypeDefinitionIndex = 19380;
+	inline static constexpr unsigned int StageRegionConnection_TypeDefinitionIndex = 20007;
 
 	class StageRegionConnection : public ::RPG::GameCore::JsonConfig
 	{

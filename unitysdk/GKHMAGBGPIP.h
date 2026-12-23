@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InitActivityTelevisionBuffInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GKHMAGBGPIP_CTOR_OFFSET UNITYSDK_OFFSET(0x169D4A80)
-#define GKHMAGBGPIP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169D4AB0)
+#define GKHMAGBGPIP_CTOR_OFFSET UNITYSDK_OFFSET(0x17534C60)
+#define GKHMAGBGPIP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17534C90)
 
-inline static constexpr unsigned int GKHMAGBGPIP_TypeDefinitionIndex = 48630;
+inline static constexpr unsigned int GKHMAGBGPIP_TypeDefinitionIndex = 49476;
 
 	class GKHMAGBGPIP
 	{

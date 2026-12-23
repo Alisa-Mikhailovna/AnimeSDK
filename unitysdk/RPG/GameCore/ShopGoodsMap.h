@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ShopGoodsMap; }
 
-#define RPG_GAMECORE_SHOPGOODSMAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE6A30)
-#define RPG_GAMECORE_SHOPGOODSMAP_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECE6940)
+#define RPG_GAMECORE_SHOPGOODSMAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB8DF60)
+#define RPG_GAMECORE_SHOPGOODSMAP_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB8DE70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShopGoodsMap_TypeDefinitionIndex = 12663;
+	inline static constexpr unsigned int ShopGoodsMap_TypeDefinitionIndex = 13028;
 
 	class ShopGoodsMap : public ::System::Object
 	{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HEDGEHOGTEAM_EASYTOUCH_QUICKTWIST_ONTWISTACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759BB60)
+#define HEDGEHOGTEAM_EASYTOUCH_QUICKTWIST_ONTWISTACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E95610)
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int QuickTwist_OnTwistAction_TypeDefinitionIndex = 41256;
+	inline static constexpr unsigned int QuickTwist_OnTwistAction_TypeDefinitionIndex = 41914;
 
 	class QuickTwist_OnTwistAction
 	{

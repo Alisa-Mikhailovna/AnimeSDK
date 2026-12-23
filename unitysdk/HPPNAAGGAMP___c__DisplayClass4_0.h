@@ -4,10 +4,10 @@
 class EBMMGODFEEO;
 namespace System { class String; }
 
-#define HPPNAAGGAMP___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D81280)
-#define HPPNAAGGAMP___C__DISPLAYCLASS4_0__BORROW_B__0_OFFSET UNITYSDK_OFFSET(0x16D85F50)
+#define HPPNAAGGAMP___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x178C3520)
+#define HPPNAAGGAMP___C__DISPLAYCLASS4_0__BORROW_B__0_OFFSET UNITYSDK_OFFSET(0x178C8340)
 
-inline static constexpr unsigned int HPPNAAGGAMP___c__DisplayClass4_0_TypeDefinitionIndex = 49528;
+inline static constexpr unsigned int HPPNAAGGAMP___c__DisplayClass4_0_TypeDefinitionIndex = 50389;
 
 	class HPPNAAGGAMP___c__DisplayClass4_0 : public ::System::Object
 	{

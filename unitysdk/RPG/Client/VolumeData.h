@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
-#define RPG_CLIENT_VOLUMEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEF18730)
+#define RPG_CLIENT_VOLUMEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF90F020)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VolumeData_TypeDefinitionIndex = 72814;
+	inline static constexpr unsigned int VolumeData_TypeDefinitionIndex = 74029;
 
 	class VolumeData : public ::System::Object
 	{

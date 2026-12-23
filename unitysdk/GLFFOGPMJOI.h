@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GLFFOGPMJOI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC755F0)
+#define GLFFOGPMJOI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE65A0)
 
-inline static constexpr unsigned int GLFFOGPMJOI_TypeDefinitionIndex = 44772;
+inline static constexpr unsigned int GLFFOGPMJOI_TypeDefinitionIndex = 45469;
 
 	class GLFFOGPMJOI : public ::System::Object
 	{

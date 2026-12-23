@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LevelNPCStillConfigData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_LEVELNPCSTILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9FAAB0)
-#define RPG_GAMECORE_LEVELNPCSTILLCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9FA9D0)
+#define RPG_GAMECORE_LEVELNPCSTILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8A4F00)
+#define RPG_GAMECORE_LEVELNPCSTILLCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8A4E20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNPCStillConfig_TypeDefinitionIndex = 17436;
+	inline static constexpr unsigned int LevelNPCStillConfig_TypeDefinitionIndex = 18055;
 
 	class LevelNPCStillConfig : public ::RPG::GameCore::JsonConfig
 	{

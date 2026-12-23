@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK::PC::OS { class XboxLeaderboardRow; }
 
-#define MIHOYO_SDK_PC_OS_XBOXLEADERBOARDEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C9520)
+#define MIHOYO_SDK_PC_OS_XBOXLEADERBOARDEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF11470)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxLeaderboardExtension_TypeDefinitionIndex = 8693;
+	inline static constexpr unsigned int XboxLeaderboardExtension_TypeDefinitionIndex = 8772;
 
 	class XboxLeaderboardExtension : public ::System::Object
 	{

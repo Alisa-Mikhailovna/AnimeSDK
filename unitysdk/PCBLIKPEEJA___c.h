@@ -4,18 +4,18 @@
 class PCBLIKPEEJA;
 namespace System { class Object; }
 
-#define PCBLIKPEEJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1CBCF0)
-#define PCBLIKPEEJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1CBD30)
-#define PCBLIKPEEJA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F1CBD40)
+#define PCBLIKPEEJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20093CC0)
+#define PCBLIKPEEJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20093D00)
+#define PCBLIKPEEJA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20093D10)
 
-inline static constexpr unsigned int PCBLIKPEEJA___c_TypeDefinitionIndex = 26258;
+inline static constexpr unsigned int PCBLIKPEEJA___c_TypeDefinitionIndex = 26916;
 
 	class PCBLIKPEEJA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B8C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11580);
 		}
 
 		static ::System::Void _cctor()

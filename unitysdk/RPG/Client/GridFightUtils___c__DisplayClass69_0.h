@@ -5,13 +5,13 @@ namespace RPG::GameCore { class DynamicValue; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS69_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD03BA0)
-#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS69_0__GETFATEEQUIPRANK_B__0_OFFSET UNITYSDK_OFFSET(0xDD06340)
-#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS69_0__GETFATEEQUIPRANK_B__1_OFFSET UNITYSDK_OFFSET(0xDD06450)
+#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS69_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A5F10)
+#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS69_0__GETFATEEQUIPRANK_B__0_OFFSET UNITYSDK_OFFSET(0xE6A85E0)
+#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS69_0__GETFATEEQUIPRANK_B__1_OFFSET UNITYSDK_OFFSET(0xE6A86F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightUtils___c__DisplayClass69_0_TypeDefinitionIndex = 66443;
+	inline static constexpr unsigned int GridFightUtils___c__DisplayClass69_0_TypeDefinitionIndex = 67633;
 
 	class GridFightUtils___c__DisplayClass69_0 : public ::System::Object
 	{

@@ -10,103 +10,103 @@ namespace System { template <typename T> class Comparison_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OPLDPIALJBH_CCKCOMIKMIB_OFFSET UNITYSDK_OFFSET(0xC8B3470)
-#define OPLDPIALJBH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8B4330)
-#define OPLDPIALJBH_DEKJLFCLAIK_1_OFFSET UNITYSDK_OFFSET(0xC8B2FE0)
-#define OPLDPIALJBH_DEKJLFCLAIK_2_OFFSET UNITYSDK_OFFSET(0xC8B3180)
-#define OPLDPIALJBH_DEKJLFCLAIK_OFFSET UNITYSDK_OFFSET(0xC8B2E60)
-#define OPLDPIALJBH_EKEGGMMBMJD_1_OFFSET UNITYSDK_OFFSET(0xC8B3EE0)
-#define OPLDPIALJBH_EKEGGMMBMJD_2_OFFSET UNITYSDK_OFFSET(0xC8B4030)
-#define OPLDPIALJBH_EKEGGMMBMJD_OFFSET UNITYSDK_OFFSET(0xC8B3E10)
-#define OPLDPIALJBH_FGBNFLKBPIM_OFFSET UNITYSDK_OFFSET(0xC8B1EC0)
-#define OPLDPIALJBH_FJGCMHKCMHF_OFFSET UNITYSDK_OFFSET(0xC8B2D10)
-#define OPLDPIALJBH_GEHKHDEAACF_OFFSET UNITYSDK_OFFSET(0xC8B3520)
-#define OPLDPIALJBH_GMPKBNJJLEM_OFFSET UNITYSDK_OFFSET(0xC8B2CA0)
-#define OPLDPIALJBH_ICGHIAJLKKL_OFFSET UNITYSDK_OFFSET(0xC8B3310)
-#define OPLDPIALJBH_IKLEBFELMGB_OFFSET UNITYSDK_OFFSET(0xC8B3790)
-#define OPLDPIALJBH_JKDLJMPHMIA_OFFSET UNITYSDK_OFFSET(0xC8B35D0)
-#define OPLDPIALJBH_KHNCMBEFIKI_OFFSET UNITYSDK_OFFSET(0xC8B3640)
-#define OPLDPIALJBH_LEAJHHNFBAA_OFFSET UNITYSDK_OFFSET(0xC8B41A0)
-#define OPLDPIALJBH_OLGKNGDLMOK_OFFSET UNITYSDK_OFFSET(0xC8B33C0)
+#define OPLDPIALJBH_CCKCOMIKMIB_OFFSET UNITYSDK_OFFSET(0xD0BCE80)
+#define OPLDPIALJBH_CCTOR_OFFSET UNITYSDK_OFFSET(0xD0BDD40)
+#define OPLDPIALJBH_DEKJLFCLAIK_1_OFFSET UNITYSDK_OFFSET(0xD0BC9F0)
+#define OPLDPIALJBH_DEKJLFCLAIK_2_OFFSET UNITYSDK_OFFSET(0xD0BCB90)
+#define OPLDPIALJBH_DEKJLFCLAIK_OFFSET UNITYSDK_OFFSET(0xD0BC870)
+#define OPLDPIALJBH_EKEGGMMBMJD_1_OFFSET UNITYSDK_OFFSET(0xD0BD8F0)
+#define OPLDPIALJBH_EKEGGMMBMJD_2_OFFSET UNITYSDK_OFFSET(0xD0BDA40)
+#define OPLDPIALJBH_EKEGGMMBMJD_OFFSET UNITYSDK_OFFSET(0xD0BD820)
+#define OPLDPIALJBH_FGBNFLKBPIM_OFFSET UNITYSDK_OFFSET(0xD0BB8D0)
+#define OPLDPIALJBH_FJGCMHKCMHF_OFFSET UNITYSDK_OFFSET(0xD0BC720)
+#define OPLDPIALJBH_GEHKHDEAACF_OFFSET UNITYSDK_OFFSET(0xD0BCF30)
+#define OPLDPIALJBH_GMPKBNJJLEM_OFFSET UNITYSDK_OFFSET(0xD0BC6B0)
+#define OPLDPIALJBH_ICGHIAJLKKL_OFFSET UNITYSDK_OFFSET(0xD0BCD20)
+#define OPLDPIALJBH_IKLEBFELMGB_OFFSET UNITYSDK_OFFSET(0xD0BD1A0)
+#define OPLDPIALJBH_JKDLJMPHMIA_OFFSET UNITYSDK_OFFSET(0xD0BCFE0)
+#define OPLDPIALJBH_KHNCMBEFIKI_OFFSET UNITYSDK_OFFSET(0xD0BD050)
+#define OPLDPIALJBH_LEAJHHNFBAA_OFFSET UNITYSDK_OFFSET(0xD0BDBB0)
+#define OPLDPIALJBH_OLGKNGDLMOK_OFFSET UNITYSDK_OFFSET(0xD0BCDD0)
 
-inline static constexpr unsigned int OPLDPIALJBH_TypeDefinitionIndex = 57781;
+inline static constexpr unsigned int OPLDPIALJBH_TypeDefinitionIndex = 58912;
 
 	class OPLDPIALJBH : public ::System::Object
 	{
 	public:
-		static ::RPG::ProfileCounter** StaticGet_ANCLMJCKMDF()
-		{
-			return (::RPG::ProfileCounter**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C800);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::RPG::ProfileCounter*>*>** StaticGet_EIHLGNKJPOL()
-		{
-			return (::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::RPG::ProfileCounter*>*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C808);
-		}
-
-		static ::RPG::ProfileCounter** StaticGet_MAFNBEBMOKO()
-		{
-			return (::RPG::ProfileCounter**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C810);
-		}
-
-		static ::System::Comparison_1<::RPG::ProfileCounter*>** StaticGet_IDJLDKDMGIL()
-		{
-			return (::System::Comparison_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C818);
-		}
-
 		static ::RPG::ProfileCounter** StaticGet_FIOCDOLMBLM()
 		{
-			return (::RPG::ProfileCounter**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C820);
-		}
-
-		static ::RPG::ProfileCounter** StaticGet_HOAKIHGCKGP()
-		{
-			return (::RPG::ProfileCounter**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C828);
-		}
-
-		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_PAEFAPPGKPH()
-		{
-			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C830);
+			return (::RPG::ProfileCounter**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F6C0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::EntityType>** StaticGet_ABNOAFJGEFH()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::EntityType>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C838);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::EntityType>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F6C8);
 		}
 
-		static ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>** StaticGet_FHPPHIBIBGO()
+		static ::RPG::ProfileCounter** StaticGet_HOAKIHGCKGP()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C840);
+			return (::RPG::ProfileCounter**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F6D0);
+		}
+
+		static ::RPG::ProfileCounter** StaticGet_MAFNBEBMOKO()
+		{
+			return (::RPG::ProfileCounter**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F6D8);
 		}
 
 		static ::System::Collections::Generic::List_1<::RPG::ProfileCounter*>** StaticGet_LOOIBEBCNCB()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C848);
+			return (::System::Collections::Generic::List_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F6E0);
 		}
 
 		static ::System::Collections::Generic::List_1<::RPG::ProfileCounter*>** StaticGet_AHAMDPGJOGN()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C850);
+			return (::System::Collections::Generic::List_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F6E8);
+		}
+
+		static ::RPG::ProfileCounter** StaticGet_ANCLMJCKMDF()
+		{
+			return (::RPG::ProfileCounter**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F6F0);
+		}
+
+		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_PAEFAPPGKPH()
+		{
+			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F6F8);
+		}
+
+		static ::System::Comparison_1<::RPG::ProfileCounter*>** StaticGet_IDJLDKDMGIL()
+		{
+			return (::System::Comparison_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F700);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::RPG::ProfileCounter*>*>** StaticGet_EIHLGNKJPOL()
+		{
+			return (::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::RPG::ProfileCounter*>*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F708);
+		}
+
+		static ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>** StaticGet_FHPPHIBIBGO()
+		{
+			return (::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F710);
 		}
 
 		static ::System::Collections::Generic::List_1<::RPG::ProfileCounter*>** StaticGet_BKMEOJMIHAH()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x3C858);
-		}
-
-		static ::System::Int32* StaticGet_KEOBNLFJGLB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0xD5F0);
+			return (::System::Collections::Generic::List_1<::RPG::ProfileCounter*>**)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x2F718);
 		}
 
 		static ::System::Int32* StaticGet_AKGNOAELOMF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0xD5F4);
+			return (::System::Int32*)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x9530);
+		}
+
+		static ::System::Int32* StaticGet_KEOBNLFJGLB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x9534);
 		}
 
 		static ::System::Boolean* StaticGet_KJEDFFLGAPO()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0xD5F8);
+			return (::System::Boolean*)UnitySDK::FromName("", "OPLDPIALJBH")->GetStaticField(0x9538);
 		}
 
 		// static const ::System::Object JCEBJACGEKK; // 0x0

@@ -6,20 +6,20 @@ namespace RPG::GameCore { class PropCurveMoveStart; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define ILGIPIIOOCA_CTOR_OFFSET UNITYSDK_OFFSET(0x17486CE0)
-#define ILGIPIIOOCA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17486CF0)
-#define ILGIPIIOOCA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17486D90)
-#define ILGIPIIOOCA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17486D40)
-#define ILGIPIIOOCA_TICK_OFFSET UNITYSDK_OFFSET(0x17487980)
+#define ILGIPIIOOCA_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5B100)
+#define ILGIPIIOOCA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE5B110)
+#define ILGIPIIOOCA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE5B1B0)
+#define ILGIPIIOOCA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE5B160)
+#define ILGIPIIOOCA_TICK_OFFSET UNITYSDK_OFFSET(0xBE5BDD0)
 
-inline static constexpr unsigned int ILGIPIIOOCA_TypeDefinitionIndex = 59565;
+inline static constexpr unsigned int ILGIPIIOOCA_TypeDefinitionIndex = 60699;
 
 	class ILGIPIIOOCA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::System::String* IJMGEMMNNPI; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::System::String* IJMGEMMNNPI; // 0x20
+		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x28
 		::RPG::GameCore::PropCurveMoveStart* OFKGLJOAMLD; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropCurveMoveStart* a2)
 		{

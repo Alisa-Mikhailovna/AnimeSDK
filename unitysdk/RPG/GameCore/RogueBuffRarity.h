@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueBuffRarity_TypeDefinitionIndex = 10611;
+	inline static constexpr unsigned int RogueBuffRarity_TypeDefinitionIndex = 10902;
 
 	enum class RogueBuffRarity : ::System::Int32
 	{

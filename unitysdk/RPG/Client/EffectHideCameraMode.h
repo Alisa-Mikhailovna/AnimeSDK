@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EffectHideCameraMode_TypeDefinitionIndex = 72001;
+	inline static constexpr unsigned int EffectHideCameraMode_TypeDefinitionIndex = 73214;
 
 	enum class EffectHideCameraMode : ::System::Int32
 	{

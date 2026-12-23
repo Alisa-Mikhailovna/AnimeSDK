@@ -3,15 +3,15 @@
 #include "unitysdk/System/Object.h"
 class CJCHKDLALDN;
 
-#define HIOGHIDKJMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E93F0)
+#define HIOGHIDKJMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62C420)
 
-inline static constexpr unsigned int HIOGHIDKJMC_TypeDefinitionIndex = 37198;
+inline static constexpr unsigned int HIOGHIDKJMC_TypeDefinitionIndex = 37858;
 
 	class HIOGHIDKJMC : public ::System::Object
 	{
 	public:
-		::CJCHKDLALDN* CJJMDMOCPDJ; // 0x10
-		::CJCHKDLALDN* OIBCHBJCHJE; // 0x18
+		::CJCHKDLALDN* OIBCHBJCHJE; // 0x10
+		::CJCHKDLALDN* CJJMDMOCPDJ; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HIOGHIDKJMC_CTOR_OFFSET))(this);

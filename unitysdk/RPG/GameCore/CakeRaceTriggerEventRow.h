@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceTriggerEventRow; }
 
-#define RPG_GAMECORE_CAKERACETRIGGEREVENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E765AE0)
-#define RPG_GAMECORE_CAKERACETRIGGEREVENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E765920)
+#define RPG_GAMECORE_CAKERACETRIGGEREVENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F614740)
+#define RPG_GAMECORE_CAKERACETRIGGEREVENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F614580)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceTriggerEventRow_TypeDefinitionIndex = 11033;
+	inline static constexpr unsigned int CakeRaceTriggerEventRow_TypeDefinitionIndex = 11365;
 
 	class CakeRaceTriggerEventRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* TriggerPerformanceIDList; // 0x10
-		::Il2CppArray<::System::UInt32>* ConditionIDList; // 0x18
+		::Il2CppArray<::System::UInt32>* ConditionIDList; // 0x10
+		::Il2CppArray<::System::UInt32>* TriggerPerformanceIDList; // 0x18
 		::RPG::GameCore::CakeRaceTriggerEventType TriggerEventType; // 0x20
 		::System::UInt32 EventID; // 0x24
 		::System::Void _ctor()

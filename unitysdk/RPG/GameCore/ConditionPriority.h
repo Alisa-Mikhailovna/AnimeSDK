@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ConditionPriority; }
 namespace RPG::GameCore { class PredicateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONDITIONPRIORITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7E6C40)
-#define RPG_GAMECORE_CONDITIONPRIORITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7E6B30)
+#define RPG_GAMECORE_CONDITIONPRIORITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A6810)
+#define RPG_GAMECORE_CONDITIONPRIORITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6A6700)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConditionPriority_TypeDefinitionIndex = 23084;
+	inline static constexpr unsigned int ConditionPriority_TypeDefinitionIndex = 23732;
 
 	class ConditionPriority : public ::RPG::GameCore::JsonConfig
 	{

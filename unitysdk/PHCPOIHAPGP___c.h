@@ -4,18 +4,18 @@
 class PHCPOIHAPGP;
 namespace System { class Object; }
 
-#define PHCPOIHAPGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2059E0)
-#define PHCPOIHAPGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F205A20)
-#define PHCPOIHAPGP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F205A30)
+#define PHCPOIHAPGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200CDC80)
+#define PHCPOIHAPGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200CDCC0)
+#define PHCPOIHAPGP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200CDCD0)
 
-inline static constexpr unsigned int PHCPOIHAPGP___c_TypeDefinitionIndex = 32665;
+inline static constexpr unsigned int PHCPOIHAPGP___c_TypeDefinitionIndex = 33423;
 
 	class PHCPOIHAPGP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35060);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BB50);
 		}
 
 		static ::System::Void _cctor()

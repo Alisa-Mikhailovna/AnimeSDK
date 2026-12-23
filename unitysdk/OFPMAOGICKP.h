@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OFPMAOGICKP_CTOR_OFFSET UNITYSDK_OFFSET(0xC707A60)
-#define OFPMAOGICKP_EEBLEFFIHBP_OFFSET UNITYSDK_OFFSET(0xC7079C0)
+#define OFPMAOGICKP_CTOR_OFFSET UNITYSDK_OFFSET(0xCF2CE40)
+#define OFPMAOGICKP_EEBLEFFIHBP_OFFSET UNITYSDK_OFFSET(0xCF2CD90)
 
-inline static constexpr unsigned int OFPMAOGICKP_TypeDefinitionIndex = 64092;
+inline static constexpr unsigned int OFPMAOGICKP_TypeDefinitionIndex = 65270;
 
 	class OFPMAOGICKP : public ::System::Object
 	{

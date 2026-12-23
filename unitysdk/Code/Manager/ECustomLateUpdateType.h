@@ -3,7 +3,7 @@
 
 namespace Code::Manager
 {
-	inline static constexpr unsigned int ECustomLateUpdateType_TypeDefinitionIndex = 51103;
+	inline static constexpr unsigned int ECustomLateUpdateType_TypeDefinitionIndex = 52182;
 
 	enum class ECustomLateUpdateType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/ELFHDNANEMN.h"
 #include "unitysdk/System/Object.h"
 
-#define AOBFJFEJOKL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DA1FC50)
-#define AOBFJFEJOKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA1FCD0)
+#define AOBFJFEJOKL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E865070)
+#define AOBFJFEJOKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E865120)
 
-inline static constexpr unsigned int AOBFJFEJOKL_TypeDefinitionIndex = 42977;
+inline static constexpr unsigned int AOBFJFEJOKL_TypeDefinitionIndex = 43623;
 
 	class AOBFJFEJOKL : public ::System::Object
 	{

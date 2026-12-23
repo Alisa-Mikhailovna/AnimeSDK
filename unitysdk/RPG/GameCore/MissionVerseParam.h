@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionVerseParam_TypeDefinitionIndex = 19204;
+	inline static constexpr unsigned int MissionVerseParam_TypeDefinitionIndex = 19825;
 
 	enum class MissionVerseParam : ::System::Int32
 	{

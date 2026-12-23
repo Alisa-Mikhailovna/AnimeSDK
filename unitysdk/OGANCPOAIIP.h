@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OGANCPOAIIP_TypeDefinitionIndex = 12028;
+inline static constexpr unsigned int OGANCPOAIIP_TypeDefinitionIndex = 12391;
 
 	enum class OGANCPOAIIP : ::System::Int32
 	{

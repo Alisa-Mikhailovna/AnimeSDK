@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ENLNFBCDEIO_CTOR_OFFSET UNITYSDK_OFFSET(0x164C2E20)
+#define ENLNFBCDEIO_CTOR_OFFSET UNITYSDK_OFFSET(0x16F8BFA0)
 
-inline static constexpr unsigned int ENLNFBCDEIO_TypeDefinitionIndex = 81722;
+inline static constexpr unsigned int ENLNFBCDEIO_TypeDefinitionIndex = 83627;
 
 	class ENLNFBCDEIO : public ::System::Object
 	{

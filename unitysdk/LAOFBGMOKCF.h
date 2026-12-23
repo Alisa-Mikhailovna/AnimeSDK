@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionEnableTargetLockCat; }
 
-#define LAOFBGMOKCF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A17C0)
-#define LAOFBGMOKCF_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D8A17D0)
+#define LAOFBGMOKCF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E4F60)
+#define LAOFBGMOKCF_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E6E4F70)
 
-inline static constexpr unsigned int LAOFBGMOKCF_TypeDefinitionIndex = 38300;
+inline static constexpr unsigned int LAOFBGMOKCF_TypeDefinitionIndex = 38960;
 
 	class LAOFBGMOKCF : public ::GPLOFONGBGI
 	{

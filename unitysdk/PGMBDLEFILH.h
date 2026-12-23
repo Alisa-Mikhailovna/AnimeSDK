@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PGMBDLEFILH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBABD20)
+#define PGMBDLEFILH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA06140)
 
-inline static constexpr unsigned int PGMBDLEFILH_TypeDefinitionIndex = 44880;
+inline static constexpr unsigned int PGMBDLEFILH_TypeDefinitionIndex = 45577;
 
 	class PGMBDLEFILH : public ::System::Object
 	{

@@ -6,23 +6,23 @@ class BPIGEIIACAM;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define BPIGEIIACAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC4C40)
-#define BPIGEIIACAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBC4860)
+#define BPIGEIIACAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA25130)
+#define BPIGEIIACAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA24D50)
 
-inline static constexpr unsigned int BPIGEIIACAM_TypeDefinitionIndex = 14284;
+inline static constexpr unsigned int BPIGEIIACAM_TypeDefinitionIndex = 14650;
 
 	class BPIGEIIACAM : public ::System::Object
 	{
 	public:
-		::System::String* FBKAMIHGLFK; // 0x10
+		::System::String* LDIHBHDHOMF; // 0x10
 		::Il2CppArray<::System::UInt32>* OFABOLACEEN; // 0x18
-		::System::String* LDIHBHDHOMF; // 0x20
+		::System::String* FBKAMIHGLFK; // 0x20
 		::Il2CppArray<::System::UInt32>* PCFNMMOAGLA; // 0x28
 		::RPG::Client::TextID LGPDIDLJFOI; // 0x30
-		::System::UInt32 PHFMCACHFIJ; // 0x40
-		::System::UInt32 FPGMJLNEJCF; // 0x44
-		::System::UInt32 KEMBKKLCPBD; // 0x48
-		::System::UInt32 JMEJCLEBFHN; // 0x4C
+		::System::UInt32 KEMBKKLCPBD; // 0x40
+		::System::UInt32 PHFMCACHFIJ; // 0x44
+		::System::UInt32 JMEJCLEBFHN; // 0x48
+		::System::UInt32 FPGMJLNEJCF; // 0x4C
 		::RPG::Client::TextID GFOGDOBBJAF; // 0x50
 		::System::Void _ctor()
 		{

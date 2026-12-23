@@ -6,29 +6,29 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleEventDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEEVENTDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E66A4D0)
-#define RPG_GAMECORE_BATTLEEVENTDATAROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1E669EB0)
-#define RPG_GAMECORE_BATTLEEVENTDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E66A1B0)
-#define RPG_GAMECORE_BATTLEEVENTDATAROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1E669E30)
-#define RPG_GAMECORE_BATTLEEVENTDATAROW_RESET_OFFSET UNITYSDK_OFFSET(0x1E669E90)
+#define RPG_GAMECORE_BATTLEEVENTDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F518D60)
+#define RPG_GAMECORE_BATTLEEVENTDATAROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1F518740)
+#define RPG_GAMECORE_BATTLEEVENTDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F518A40)
+#define RPG_GAMECORE_BATTLEEVENTDATAROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1F5186C0)
+#define RPG_GAMECORE_BATTLEEVENTDATAROW_RESET_OFFSET UNITYSDK_OFFSET(0x1F518720)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleEventDataRow_TypeDefinitionIndex = 12928;
+	inline static constexpr unsigned int BattleEventDataRow_TypeDefinitionIndex = 13294;
 
 	class BattleEventDataRow : public ::System::Object
 	{
 	public:
-		::System::String* BasePoint; // 0x10
+		::System::String* BEActionBarPrefab; // 0x10
 		::System::String* Prefab; // 0x18
-		::System::String* BEActionBarPrefab; // 0x20
+		::System::String* Config; // 0x20
 		::System::String* LevelAreaPrefab; // 0x28
-		::System::String* Config; // 0x30
-		::Il2CppArray<::System::UInt32>* SkillIDList; // 0x38
-		::System::Boolean IsSPReserved; // 0x40
+		::Il2CppArray<::System::UInt32>* SkillIDList; // 0x30
+		::System::String* BasePoint; // 0x38
+		::System::UInt32 BelongAvatarID; // 0x40
+		::System::Boolean IsSPReserved; // 0x44
 		::System::Byte _padding0[0x3];
-		::System::UInt32 BattleEventID; // 0x44
-		::System::UInt32 BelongAvatarID; // 0x48
+		::System::UInt32 BattleEventID; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BATTLEEVENTDATAROW_CTOR_OFFSET))(this);

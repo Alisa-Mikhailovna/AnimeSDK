@@ -6,19 +6,19 @@ namespace System { class Action; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ConfirmDialogUtil___O_TypeDefinitionIndex = 74794;
+	inline static constexpr unsigned int ConfirmDialogUtil___O_TypeDefinitionIndex = 76020;
 
 	class ConfirmDialogUtil___O : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet__0___OnDialogExit()
-		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>O")->GetStaticField(0x1D290);
-		}
-
 		static ::RPG::Client::NotifyHandler** StaticGet__1___OnFocusChange()
 		{
-			return (::RPG::Client::NotifyHandler**)UnitySDK::FromName("RPG.Client", "<>O")->GetStaticField(0x1D298);
+			return (::RPG::Client::NotifyHandler**)UnitySDK::FromName("RPG.Client", "<>O")->GetStaticField(0x26F90);
+		}
+
+		static ::System::Action** StaticGet__0___OnDialogExit()
+		{
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>O")->GetStaticField(0x26F98);
 		}
 
 	};

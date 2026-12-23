@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class AOIAGGGHHBD;
 
-#define MADHNHEMBOJ___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0A81B0)
-#define MADHNHEMBOJ___C__DISPLAYCLASS32_0___SUBTRACTFROM_B__0_OFFSET UNITYSDK_OFFSET(0xC0ACA70)
+#define MADHNHEMBOJ___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC85EE10)
+#define MADHNHEMBOJ___C__DISPLAYCLASS32_0___SUBTRACTFROM_B__0_OFFSET UNITYSDK_OFFSET(0xC8636C0)
 
-inline static constexpr unsigned int MADHNHEMBOJ___c__DisplayClass32_0_TypeDefinitionIndex = 73189;
+inline static constexpr unsigned int MADHNHEMBOJ___c__DisplayClass32_0_TypeDefinitionIndex = 74400;
 
 	class MADHNHEMBOJ___c__DisplayClass32_0 : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class GAIANGFBBPG;
 namespace System { class Object; }
 
-#define GAIANGFBBPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F70AE40)
-#define GAIANGFBBPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70AE80)
-#define GAIANGFBBPG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F70AE90)
+#define GAIANGFBBPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205DC940)
+#define GAIANGFBBPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205DC980)
+#define GAIANGFBBPG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x205DC990)
 
-inline static constexpr unsigned int GAIANGFBBPG___c_TypeDefinitionIndex = 30893;
+inline static constexpr unsigned int GAIANGFBBPG___c_TypeDefinitionIndex = 31651;
 
 	class GAIANGFBBPG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54730);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x609F0);
 		}
 
 		static ::System::Void _cctor()

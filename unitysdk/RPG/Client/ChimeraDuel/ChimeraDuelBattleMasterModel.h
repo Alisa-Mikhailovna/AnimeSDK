@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sofa/Core/ObservableObject.h"
 
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEMASTERMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD478540)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEMASTERMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDDB2F30)
 
 namespace RPG::Client::ChimeraDuel
 {
-	inline static constexpr unsigned int ChimeraDuelBattleMasterModel_TypeDefinitionIndex = 84029;
+	inline static constexpr unsigned int ChimeraDuelBattleMasterModel_TypeDefinitionIndex = 86689;
 
 	class ChimeraDuelBattleMasterModel : public ::Sofa::Core::ObservableObject
 	{

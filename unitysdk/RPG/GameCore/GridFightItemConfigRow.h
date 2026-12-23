@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightItemConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTITEMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93E1B0)
-#define RPG_GAMECORE_GRIDFIGHTITEMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E93DF50)
+#define RPG_GAMECORE_GRIDFIGHTITEMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CE3C0)
+#define RPG_GAMECORE_GRIDFIGHTITEMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7CE160)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightItemConfigRow_TypeDefinitionIndex = 13519;
+	inline static constexpr unsigned int GridFightItemConfigRow_TypeDefinitionIndex = 13885;
 
 	class GridFightItemConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
 		::System::String* SmallIconPath; // 0x18
-		::System::UInt32 ID; // 0x20
-		::System::Int32 ItemPriority; // 0x24
+		::System::Int32 ItemPriority; // 0x20
+		::System::UInt32 ID; // 0x24
 		::RPG::Client::TextID ItemName; // 0x28
 		::System::Void _ctor()
 		{

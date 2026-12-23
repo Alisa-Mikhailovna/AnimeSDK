@@ -3,11 +3,11 @@
 #include "unitysdk/BIMHOGHOCKP.h"
 class DPMFBDHCNNO;
 
-#define RPG_GAMECORE_PVECHARACTERSTT_CTOR_OFFSET UNITYSDK_OFFSET(0xF215DD0)
+#define RPG_GAMECORE_PVECHARACTERSTT_CTOR_OFFSET UNITYSDK_OFFSET(0xFBDD760)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PVECharacterStt_TypeDefinitionIndex = 58854;
+	inline static constexpr unsigned int PVECharacterStt_TypeDefinitionIndex = 59985;
 
 	class PVECharacterStt : public ::BIMHOGHOCKP
 	{

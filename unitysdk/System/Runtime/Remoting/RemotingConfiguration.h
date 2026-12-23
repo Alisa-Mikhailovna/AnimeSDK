@@ -12,24 +12,24 @@ namespace System::Runtime::Remoting { class ProviderData; }
 namespace System::Runtime::Remoting { class WellKnownClientTypeEntry; }
 namespace System::Runtime::Remoting { class WellKnownServiceTypeEntry; }
 
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D48BCF0)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_CUSTOMERRORSENABLED_OFFSET UNITYSDK_OFFSET(0x1D48BA90)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_GET_APPLICATIONNAME_OFFSET UNITYSDK_OFFSET(0x1D488570)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_GET_PROCESSID_OFFSET UNITYSDK_OFFSET(0x1D488630)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_ISREMOTELYACTIVATEDCLIENTTYPE_OFFSET UNITYSDK_OFFSET(0x1D488A80)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_ISWELLKNOWNCLIENTTYPE_OFFSET UNITYSDK_OFFSET(0x1D488CA0)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_LOADDEFAULTDELAYEDCHANNELS_OFFSET UNITYSDK_OFFSET(0x1D488720)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERACTIVATEDCLIENTTYPE_OFFSET UNITYSDK_OFFSET(0x1D488EC0)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERACTIVATEDSERVICETYPE_OFFSET UNITYSDK_OFFSET(0x1D489320)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERCHANNELS_OFFSET UNITYSDK_OFFSET(0x1D489F70)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERCHANNELTEMPLATE_OFFSET UNITYSDK_OFFSET(0x1D489C70)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERCLIENTPROVIDERTEMPLATE_OFFSET UNITYSDK_OFFSET(0x1D489D70)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERSERVERPROVIDERTEMPLATE_OFFSET UNITYSDK_OFFSET(0x1D489E70)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERTYPES_OFFSET UNITYSDK_OFFSET(0x1D48B390)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERWELLKNOWNCLIENTTYPE_OFFSET UNITYSDK_OFFSET(0x1D4894F0)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERWELLKNOWNSERVICETYPE_OFFSET UNITYSDK_OFFSET(0x1D489950)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_SETCUSTOMERRORSMODE_OFFSET UNITYSDK_OFFSET(0x1D48BB90)
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_SET_APPLICATIONNAME_OFFSET UNITYSDK_OFFSET(0x1D4885D0)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2CB3D0)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_CUSTOMERRORSENABLED_OFFSET UNITYSDK_OFFSET(0x1E2CB170)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_GET_APPLICATIONNAME_OFFSET UNITYSDK_OFFSET(0x1E2C7C50)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_GET_PROCESSID_OFFSET UNITYSDK_OFFSET(0x1E2C7D10)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_ISREMOTELYACTIVATEDCLIENTTYPE_OFFSET UNITYSDK_OFFSET(0x1E2C8160)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_ISWELLKNOWNCLIENTTYPE_OFFSET UNITYSDK_OFFSET(0x1E2C8380)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_LOADDEFAULTDELAYEDCHANNELS_OFFSET UNITYSDK_OFFSET(0x1E2C7E00)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERACTIVATEDCLIENTTYPE_OFFSET UNITYSDK_OFFSET(0x1E2C85A0)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERACTIVATEDSERVICETYPE_OFFSET UNITYSDK_OFFSET(0x1E2C8A00)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERCHANNELS_OFFSET UNITYSDK_OFFSET(0x1E2C9650)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERCHANNELTEMPLATE_OFFSET UNITYSDK_OFFSET(0x1E2C9350)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERCLIENTPROVIDERTEMPLATE_OFFSET UNITYSDK_OFFSET(0x1E2C9450)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERSERVERPROVIDERTEMPLATE_OFFSET UNITYSDK_OFFSET(0x1E2C9550)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERTYPES_OFFSET UNITYSDK_OFFSET(0x1E2CAA70)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERWELLKNOWNCLIENTTYPE_OFFSET UNITYSDK_OFFSET(0x1E2C8BD0)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_REGISTERWELLKNOWNSERVICETYPE_OFFSET UNITYSDK_OFFSET(0x1E2C9030)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_SETCUSTOMERRORSMODE_OFFSET UNITYSDK_OFFSET(0x1E2CB270)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGCONFIGURATION_SET_APPLICATIONNAME_OFFSET UNITYSDK_OFFSET(0x1E2C7CB0)
 
 namespace System::Runtime::Remoting
 {
@@ -38,69 +38,69 @@ namespace System::Runtime::Remoting
 	class RemotingConfiguration : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Hashtable** StaticGet_channelTemplates()
-		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A740);
-		}
-
 		static ::System::String** StaticGet_processGuid()
 		{
-			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A748);
+			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CBC0);
 		}
 
 		static ::System::String** StaticGet_applicationID()
 		{
-			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A750);
-		}
-
-		static ::System::Collections::Hashtable** StaticGet_wellKnownClientEntries()
-		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A758);
-		}
-
-		static ::System::String** StaticGet_applicationName()
-		{
-			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A760);
-		}
-
-		static ::System::Collections::Hashtable** StaticGet_clientProviderTemplates()
-		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A768);
+			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CBC8);
 		}
 
 		static ::System::Collections::Hashtable** StaticGet_activatedClientEntries()
 		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A770);
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CBD0);
 		}
 
-		static ::System::Collections::Hashtable** StaticGet_activatedServiceEntries()
+		static ::System::Collections::Hashtable** StaticGet_clientProviderTemplates()
 		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A778);
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CBD8);
 		}
 
 		static ::System::Collections::Hashtable** StaticGet_serverProviderTemplates()
 		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A780);
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CBE0);
+		}
+
+		static ::System::Collections::Hashtable** StaticGet_wellKnownClientEntries()
+		{
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CBE8);
+		}
+
+		static ::System::Collections::Hashtable** StaticGet_activatedServiceEntries()
+		{
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CBF0);
 		}
 
 		static ::System::Collections::Hashtable** StaticGet_wellKnownServiceEntries()
 		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A788);
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CBF8);
+		}
+
+		static ::System::Collections::Hashtable** StaticGet_channelTemplates()
+		{
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CC00);
+		}
+
+		static ::System::String** StaticGet_applicationName()
+		{
+			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CC08);
 		}
 
 		static ::System::String** StaticGet__errorMode()
 		{
-			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1A790);
-		}
-
-		static ::System::Boolean* StaticGet_defaultDelayedConfigRead()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x5650);
+			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x1CC10);
 		}
 
 		static ::System::Boolean* StaticGet_defaultConfigRead()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x5651);
+			return (::System::Boolean*)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x7420);
+		}
+
+		static ::System::Boolean* StaticGet_defaultDelayedConfigRead()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("System.Runtime.Remoting", "RemotingConfiguration")->GetStaticField(0x7421);
 		}
 
 		static ::System::Void _cctor()

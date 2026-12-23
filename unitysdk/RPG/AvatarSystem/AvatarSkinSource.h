@@ -3,7 +3,7 @@
 
 namespace RPG::AvatarSystem
 {
-	inline static constexpr unsigned int AvatarSkinSource_TypeDefinitionIndex = 53079;
+	inline static constexpr unsigned int AvatarSkinSource_TypeDefinitionIndex = 54191;
 
 	enum class AvatarSkinSource : ::System::Int32
 	{

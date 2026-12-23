@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BySwitchMascotCanShootTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EAJGCKMEOMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1346D300)
-#define EAJGCKMEOMN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1346D330)
+#define EAJGCKMEOMN_CTOR_OFFSET UNITYSDK_OFFSET(0x14B09D50)
+#define EAJGCKMEOMN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x14B09D80)
 
-inline static constexpr unsigned int EAJGCKMEOMN_TypeDefinitionIndex = 59233;
+inline static constexpr unsigned int EAJGCKMEOMN_TypeDefinitionIndex = 60365;
 
 	class EAJGCKMEOMN
 	{

@@ -6,27 +6,27 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GMAccountConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GMACCOUNTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9034E0)
-#define RPG_GAMECORE_GMACCOUNTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E903120)
+#define RPG_GAMECORE_GMACCOUNTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F798DD0)
+#define RPG_GAMECORE_GMACCOUNTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F798A10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GMAccountConfigRow_TypeDefinitionIndex = 13410;
+	inline static constexpr unsigned int GMAccountConfigRow_TypeDefinitionIndex = 13776;
 
 	class GMAccountConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* RelicGroupIDList; // 0x10
-		::Il2CppArray<::System::UInt32>* FinishMainMissionList; // 0x18
-		::System::String* Name; // 0x20
-		::Il2CppArray<::System::UInt32>* ItemGroupIDList; // 0x28
-		::Il2CppArray<::DKFGFDBMKHL*>* AvatarList; // 0x30
-		::Il2CppArray<::System::UInt32>* EquipmentGroupIDList; // 0x38
-		::System::UInt32 FinishMainMissionUntil; // 0x40
-		::System::Boolean IsFinishTutorial; // 0x44
+		::Il2CppArray<::System::UInt32>* FinishMainMissionList; // 0x10
+		::Il2CppArray<::System::UInt32>* EquipmentGroupIDList; // 0x18
+		::Il2CppArray<::DKFGFDBMKHL*>* AvatarList; // 0x20
+		::Il2CppArray<::System::UInt32>* RelicGroupIDList; // 0x28
+		::System::String* Name; // 0x30
+		::Il2CppArray<::System::UInt32>* ItemGroupIDList; // 0x38
+		::System::UInt32 PlayerLevel; // 0x40
+		::System::UInt32 FinishMainMissionUntil; // 0x44
+		::System::Boolean IsFinishTutorial; // 0x48
 		::System::Byte _padding0[0x3];
-		::System::UInt32 ID; // 0x48
-		::System::UInt32 PlayerLevel; // 0x4C
+		::System::UInt32 ID; // 0x4C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GMACCOUNTCONFIGROW_CTOR_OFFSET))(this);

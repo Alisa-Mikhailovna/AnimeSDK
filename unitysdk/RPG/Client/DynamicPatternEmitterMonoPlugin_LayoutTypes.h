@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DynamicPatternEmitterMonoPlugin_LayoutTypes_TypeDefinitionIndex = 72877;
+	inline static constexpr unsigned int DynamicPatternEmitterMonoPlugin_LayoutTypes_TypeDefinitionIndex = 74092;
 
 	enum class DynamicPatternEmitterMonoPlugin_LayoutTypes : ::System::Int32
 	{

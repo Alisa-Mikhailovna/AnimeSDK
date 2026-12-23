@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueRoomAttributeCategory_TypeDefinitionIndex = 10614;
+	inline static constexpr unsigned int RogueRoomAttributeCategory_TypeDefinitionIndex = 10905;
 
 	enum class RogueRoomAttributeCategory : ::System::Int32
 	{

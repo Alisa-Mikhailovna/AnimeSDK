@@ -5,15 +5,13 @@ class EAODNLIPMEO;
 namespace RPG::Client { class MonsterData; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
-namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MKEGPKOGFIE_CCJJFNGDHLM_OFFSET UNITYSDK_OFFSET(0xC24B6E0)
-#define MKEGPKOGFIE_CTOR_OFFSET UNITYSDK_OFFSET(0xC24B8E0)
-#define MKEGPKOGFIE_FIEAJMFDBEG_OFFSET UNITYSDK_OFFSET(0xC24B5C0)
-#define MKEGPKOGFIE_KBDONBEMMMJ_OFFSET UNITYSDK_OFFSET(0xC24B830)
-#define MKEGPKOGFIE_LLGAFJEJLEA_OFFSET UNITYSDK_OFFSET(0xC24AAC0)
+#define MKEGPKOGFIE_CCJJFNGDHLM_OFFSET UNITYSDK_OFFSET(0xC9DBFC0)
+#define MKEGPKOGFIE_CTOR_OFFSET UNITYSDK_OFFSET(0xC9DC110)
+#define MKEGPKOGFIE_KBDONBEMMMJ_OFFSET UNITYSDK_OFFSET(0xC9DC060)
+#define MKEGPKOGFIE_LLGAFJEJLEA_OFFSET UNITYSDK_OFFSET(0xC9DBC80)
 
-inline static constexpr unsigned int MKEGPKOGFIE_TypeDefinitionIndex = 84283;
+inline static constexpr unsigned int MKEGPKOGFIE_TypeDefinitionIndex = 86956;
 
 	class MKEGPKOGFIE : public ::System::Object
 	{
@@ -23,14 +21,9 @@ inline static constexpr unsigned int MKEGPKOGFIE_TypeDefinitionIndex = 84283;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MKEGPKOGFIE_CTOR_OFFSET))(this);
 		}
 
-		::System::Collections::Generic::List_1<::System::Collections::Generic::IReadOnlyList_1<::RPG::Client::MonsterData*>*>* LLGAFJEJLEA(::EAODNLIPMEO* a1, ::System::Int32 a2)
+		::System::Collections::Generic::IEnumerable_1<::System::Collections::Generic::IReadOnlyList_1<::RPG::Client::MonsterData*>*>* LLGAFJEJLEA(::EAODNLIPMEO* a1, ::System::Int32 a2)
 		{
-			return ((::System::Collections::Generic::List_1<::System::Collections::Generic::IReadOnlyList_1<::RPG::Client::MonsterData*>*>*(*)(::PVOID, ::EAODNLIPMEO*, ::System::Int32))((::PBYTE)hIl2Cpp + MKEGPKOGFIE_LLGAFJEJLEA_OFFSET))(this, a1, a2);
-		}
-
-		::System::UInt32 FIEAJMFDBEG(::System::UInt32 a1)
-		{
-			return ((::System::UInt32(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MKEGPKOGFIE_FIEAJMFDBEG_OFFSET))(this, a1);
+			return ((::System::Collections::Generic::IEnumerable_1<::System::Collections::Generic::IReadOnlyList_1<::RPG::Client::MonsterData*>*>*(*)(::PVOID, ::EAODNLIPMEO*, ::System::Int32))((::PBYTE)hIl2Cpp + MKEGPKOGFIE_LLGAFJEJLEA_OFFSET))(this, a1, a2);
 		}
 
 		::System::Boolean CCJJFNGDHLM(::EAODNLIPMEO* a1)

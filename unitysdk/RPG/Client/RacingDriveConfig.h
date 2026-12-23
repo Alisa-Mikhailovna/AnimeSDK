@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_RACINGDRIVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A4B90)
+#define RPG_CLIENT_RACINGDRIVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF25ACA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RacingDriveConfig_TypeDefinitionIndex = 61053;
+	inline static constexpr unsigned int RacingDriveConfig_TypeDefinitionIndex = 62190;
 
 	class RacingDriveConfig : public ::System::Object
 	{

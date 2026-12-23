@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HoYoGroupType_TypeDefinitionIndex = 17501;
+	inline static constexpr unsigned int HoYoGroupType_TypeDefinitionIndex = 18120;
 
 	enum class HoYoGroupType : ::System::Int32
 	{

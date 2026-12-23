@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SubChannelType_TypeDefinitionIndex = 8095;
+	inline static constexpr unsigned int SubChannelType_TypeDefinitionIndex = 8139;
 
 	enum class SubChannelType : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_COMBODEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDD1040)
+#define MIHOYO_SDK_COMBODEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBED550)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ComboDefine_TypeDefinitionIndex = 7582;
+	inline static constexpr unsigned int ComboDefine_TypeDefinitionIndex = 7597;
 
 	class ComboDefine : public ::System::Object
 	{

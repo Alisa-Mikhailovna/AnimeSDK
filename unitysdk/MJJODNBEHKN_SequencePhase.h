@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MJJODNBEHKN_SequencePhase_TypeDefinitionIndex = 74949;
+inline static constexpr unsigned int MJJODNBEHKN_SequencePhase_TypeDefinitionIndex = 76175;
 
 	enum class MJJODNBEHKN_SequencePhase : ::System::Int32
 	{

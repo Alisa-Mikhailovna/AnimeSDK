@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MLLFELNBJNB_CTOR_OFFSET UNITYSDK_OFFSET(0xC2746B0)
-#define MLLFELNBJNB_INITINTERNAL_OFFSET UNITYSDK_OFFSET(0xC274590)
+#define MLLFELNBJNB_CTOR_OFFSET UNITYSDK_OFFSET(0xCA06690)
+#define MLLFELNBJNB_INITINTERNAL_OFFSET UNITYSDK_OFFSET(0xCA06570)
 
-inline static constexpr unsigned int MLLFELNBJNB_TypeDefinitionIndex = 71701;
+inline static constexpr unsigned int MLLFELNBJNB_TypeDefinitionIndex = 72912;
 
 	class MLLFELNBJNB
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JNCMIAHKALA_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DD77C90)
-#define JNCMIAHKALA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD77CE0)
+#define JNCMIAHKALA_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E8A8470)
+#define JNCMIAHKALA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A84C0)
 
-inline static constexpr unsigned int JNCMIAHKALA_TypeDefinitionIndex = 43047;
+inline static constexpr unsigned int JNCMIAHKALA_TypeDefinitionIndex = 43693;
 
 	class JNCMIAHKALA : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ReadParamPosition_TypeDefinitionIndex = 18334;
+	inline static constexpr unsigned int ReadParamPosition_TypeDefinitionIndex = 18954;
 
 	enum class ReadParamPosition : ::System::Int32
 	{

@@ -5,21 +5,21 @@ class FCOEMCEDLNL;
 class NPCKPMGEFLE;
 namespace RPG::GameCore { class HeliobusSpecialPostRow; }
 
-#define RPG_GAMECORE_HELIOBUSSPECIALPOSTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E979330)
-#define RPG_GAMECORE_HELIOBUSSPECIALPOSTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E979120)
+#define RPG_GAMECORE_HELIOBUSSPECIALPOSTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F852D60)
+#define RPG_GAMECORE_HELIOBUSSPECIALPOSTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F852B50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeliobusSpecialPostRow_TypeDefinitionIndex = 13902;
+	inline static constexpr unsigned int HeliobusSpecialPostRow_TypeDefinitionIndex = 14268;
 
 	class HeliobusSpecialPostRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::NPCKPMGEFLE*>* Likes; // 0x10
-		::Il2CppArray<::System::UInt32>* TemplateIDList; // 0x18
-		::Il2CppArray<::System::UInt32>* PostImgIDList; // 0x20
-		::System::UInt32 HeliobusSpecialPostID; // 0x28
-		::System::UInt32 SubMissionID; // 0x2C
+		::Il2CppArray<::System::UInt32>* PostImgIDList; // 0x18
+		::Il2CppArray<::System::UInt32>* TemplateIDList; // 0x20
+		::System::UInt32 SubMissionID; // 0x28
+		::System::UInt32 HeliobusSpecialPostID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_HELIOBUSSPECIALPOSTROW_CTOR_OFFSET))(this);

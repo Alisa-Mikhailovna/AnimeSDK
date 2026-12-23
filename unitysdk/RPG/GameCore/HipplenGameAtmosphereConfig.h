@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HipplenGameAtmosphereConfig; }
 
-#define RPG_GAMECORE_HIPPLENGAMEATMOSPHERECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97EE80)
-#define RPG_GAMECORE_HIPPLENGAMEATMOSPHERECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97EB10)
+#define RPG_GAMECORE_HIPPLENGAMEATMOSPHERECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8588B0)
+#define RPG_GAMECORE_HIPPLENGAMEATMOSPHERECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F858540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenGameAtmosphereConfig_TypeDefinitionIndex = 16950;
+	inline static constexpr unsigned int HipplenGameAtmosphereConfig_TypeDefinitionIndex = 17565;
 
 	class HipplenGameAtmosphereConfig : public ::RPG::GameCore::JsonConfig
 	{

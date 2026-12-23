@@ -4,18 +4,18 @@
 class FODAGGODIJM;
 namespace System { class Object; }
 
-#define FODAGGODIJM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6E4E40)
-#define FODAGGODIJM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E4E80)
-#define FODAGGODIJM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F6E4E90)
+#define FODAGGODIJM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205B6AE0)
+#define FODAGGODIJM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205B6B20)
+#define FODAGGODIJM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x205B6B30)
 
-inline static constexpr unsigned int FODAGGODIJM___c_TypeDefinitionIndex = 31644;
+inline static constexpr unsigned int FODAGGODIJM___c_TypeDefinitionIndex = 32402;
 
 	class FODAGGODIJM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x500D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ABE0);
 		}
 
 		static ::System::Void _cctor()

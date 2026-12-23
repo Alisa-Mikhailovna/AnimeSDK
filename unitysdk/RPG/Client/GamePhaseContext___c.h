@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_GAMEPHASECONTEXT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA2E4E0)
-#define RPG_CLIENT_GAMEPHASECONTEXT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA2E520)
-#define RPG_CLIENT_GAMEPHASECONTEXT___C___ONPSNLOGOUTHANDLER_B__10_0_OFFSET UNITYSDK_OFFSET(0xDA2E530)
+#define RPG_CLIENT_GAMEPHASECONTEXT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE3B94F0)
+#define RPG_CLIENT_GAMEPHASECONTEXT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE3B9530)
+#define RPG_CLIENT_GAMEPHASECONTEXT___C___ONPSNLOGOUTHANDLER_B__10_0_OFFSET UNITYSDK_OFFSET(0xE3B9540)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GamePhaseContext___c_TypeDefinitionIndex = 62490;
+	inline static constexpr unsigned int GamePhaseContext___c_TypeDefinitionIndex = 63651;
 
 	class GamePhaseContext___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::System::Boolean>** StaticGet___9__10_0()
 		{
-			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6A3C0);
+			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D360);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6A3C8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D368);
 		}
 
 		static ::System::Void _cctor()

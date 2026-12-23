@@ -6,10 +6,10 @@ class KNFCEJEJINK;
 namespace RPG::Client::Prop { class ChimeraDuelBubbleEvent; }
 namespace System { template <typename T> class Func_1; }
 
-#define NEDHMOODGGC_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E2530)
-#define NEDHMOODGGC_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xC3E2540)
+#define NEDHMOODGGC_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD4980)
+#define NEDHMOODGGC_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xCBD4990)
 
-inline static constexpr unsigned int NEDHMOODGGC_TypeDefinitionIndex = 80434;
+inline static constexpr unsigned int NEDHMOODGGC_TypeDefinitionIndex = 82015;
 
 	class NEDHMOODGGC : public ::HBLDGJCDJPF
 	{

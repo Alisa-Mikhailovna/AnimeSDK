@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::MechCraft::ViewModel { class MechCraftTalentPointViewModel; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTPOINTCONTROL___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0FB5A0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTPOINTCONTROL___C__DISPLAYCLASS21_0___REFRESHCONTENT_B__0_OFFSET UNITYSDK_OFFSET(0xE0FBCE0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTPOINTCONTROL___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA7FD70)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTPOINTCONTROL___C__DISPLAYCLASS21_0___REFRESHCONTENT_B__0_OFFSET UNITYSDK_OFFSET(0xEA804B0)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftTalentPointControl___c__DisplayClass21_0_TypeDefinitionIndex = 82849;
+	inline static constexpr unsigned int MechCraftTalentPointControl___c__DisplayClass21_0_TypeDefinitionIndex = 84757;
 
 	class MechCraftTalentPointControl___c__DisplayClass21_0 : public ::System::Object
 	{

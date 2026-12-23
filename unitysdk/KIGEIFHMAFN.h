@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchAllCustomUnselectable; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KIGEIFHMAFN_CTOR_OFFSET UNITYSDK_OFFSET(0xBCB5120)
-#define KIGEIFHMAFN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBCB5170)
+#define KIGEIFHMAFN_CTOR_OFFSET UNITYSDK_OFFSET(0xC3AAB20)
+#define KIGEIFHMAFN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3AAB70)
 
-inline static constexpr unsigned int KIGEIFHMAFN_TypeDefinitionIndex = 60421;
+inline static constexpr unsigned int KIGEIFHMAFN_TypeDefinitionIndex = 61557;
 
 	class KIGEIFHMAFN
 	{

@@ -4,11 +4,11 @@
 namespace RPG::Client::LimaoNews { class LimaoNewsPopWindow; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOPWINDOW___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE0A5E0)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOPWINDOW___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7B0470)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsPopWindow___c__DisplayClass5_0_TypeDefinitionIndex = 83129;
+	inline static constexpr unsigned int LimaoNewsPopWindow___c__DisplayClass5_0_TypeDefinitionIndex = 85037;
 
 	class LimaoNewsPopWindow___c__DisplayClass5_0 : public ::System::Object
 	{

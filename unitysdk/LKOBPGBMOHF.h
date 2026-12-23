@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_TriggerSkillHint; }
 
-#define LKOBPGBMOHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8BE630)
-#define LKOBPGBMOHF_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D8BE640)
+#define LKOBPGBMOHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E701E50)
+#define LKOBPGBMOHF_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E701E60)
 
-inline static constexpr unsigned int LKOBPGBMOHF_TypeDefinitionIndex = 37231;
+inline static constexpr unsigned int LKOBPGBMOHF_TypeDefinitionIndex = 37891;
 
 	class LKOBPGBMOHF : public ::AJBKGPOEBFG
 	{

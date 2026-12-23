@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimInteractEmitterConfig; }
 
-#define BNAAMMKHAHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3E3A0)
+#define BNAAMMKHAHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88C370)
 
-inline static constexpr unsigned int BNAAMMKHAHM_TypeDefinitionIndex = 44461;
+inline static constexpr unsigned int BNAAMMKHAHM_TypeDefinitionIndex = 45119;
 
 	class BNAAMMKHAHM : public ::System::Object
 	{

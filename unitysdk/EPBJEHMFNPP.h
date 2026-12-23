@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetMinimapAlertVisionState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EPBJEHMFNPP_CTOR_OFFSET UNITYSDK_OFFSET(0x164E11A0)
-#define EPBJEHMFNPP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164E11D0)
+#define EPBJEHMFNPP_CTOR_OFFSET UNITYSDK_OFFSET(0x16FB6FD0)
+#define EPBJEHMFNPP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16FB7000)
 
-inline static constexpr unsigned int EPBJEHMFNPP_TypeDefinitionIndex = 53604;
+inline static constexpr unsigned int EPBJEHMFNPP_TypeDefinitionIndex = 54717;
 
 	class EPBJEHMFNPP
 	{

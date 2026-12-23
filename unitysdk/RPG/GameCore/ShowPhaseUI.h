@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ShowPhaseUI; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SHOWPHASEUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF4540)
-#define RPG_GAMECORE_SHOWPHASEUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF4550)
-#define RPG_GAMECORE_SHOWPHASEUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF4510)
+#define RPG_GAMECORE_SHOWPHASEUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC3BEC0)
+#define RPG_GAMECORE_SHOWPHASEUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC3BED0)
+#define RPG_GAMECORE_SHOWPHASEUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC3BE90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowPhaseUI_TypeDefinitionIndex = 24141;
+	inline static constexpr unsigned int ShowPhaseUI_TypeDefinitionIndex = 24791;
 
 	class ShowPhaseUI : public ::RPG::GameCore::TaskConfig
 	{

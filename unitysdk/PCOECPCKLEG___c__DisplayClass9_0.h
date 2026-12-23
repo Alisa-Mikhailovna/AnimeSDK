@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class ENDEAPMHAOI;
 
-#define PCOECPCKLEG___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96D9A0)
-#define PCOECPCKLEG___C__DISPLAYCLASS9_0__REMOVEBUFFSBYNAMES_B__0_OFFSET UNITYSDK_OFFSET(0x1D96DAC0)
+#define PCOECPCKLEG___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B1280)
+#define PCOECPCKLEG___C__DISPLAYCLASS9_0__REMOVEBUFFSBYNAMES_B__0_OFFSET UNITYSDK_OFFSET(0x1E7B13A0)
 
-inline static constexpr unsigned int PCOECPCKLEG___c__DisplayClass9_0_TypeDefinitionIndex = 38218;
+inline static constexpr unsigned int PCOECPCKLEG___c__DisplayClass9_0_TypeDefinitionIndex = 38878;
 
 	class PCOECPCKLEG___c__DisplayClass9_0 : public ::System::Object
 	{

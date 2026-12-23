@@ -4,18 +4,18 @@
 class KMGEMNJJACK;
 namespace System { class Object; }
 
-#define KMGEMNJJACK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBB5160)
-#define KMGEMNJJACK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBB51A0)
-#define KMGEMNJJACK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FBB51B0)
+#define KMGEMNJJACK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AB09E0)
+#define KMGEMNJJACK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AB0A20)
+#define KMGEMNJJACK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20AB0A30)
 
-inline static constexpr unsigned int KMGEMNJJACK___c_TypeDefinitionIndex = 31936;
+inline static constexpr unsigned int KMGEMNJJACK___c_TypeDefinitionIndex = 32694;
 
 	class KMGEMNJJACK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1AB90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2C20);
 		}
 
 		static ::System::Void _cctor()

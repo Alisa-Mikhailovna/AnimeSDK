@@ -4,10 +4,10 @@
 class HIOEAKHGILF;
 class JNJKCEIJENA;
 
-#define JNJKCEIJENA___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB1CC0)
-#define JNJKCEIJENA___C__DISPLAYCLASS9_0___CREATETRIGGER_B__0_OFFSET UNITYSDK_OFFSET(0xBAB2F00)
+#define JNJKCEIJENA___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A31E0)
+#define JNJKCEIJENA___C__DISPLAYCLASS9_0___CREATETRIGGER_B__0_OFFSET UNITYSDK_OFFSET(0xC1A43E0)
 
-inline static constexpr unsigned int JNJKCEIJENA___c__DisplayClass9_0_TypeDefinitionIndex = 79476;
+inline static constexpr unsigned int JNJKCEIJENA___c__DisplayClass9_0_TypeDefinitionIndex = 80721;
 
 	class JNJKCEIJENA___c__DisplayClass9_0 : public ::System::Object
 	{

@@ -6,20 +6,20 @@ namespace RPG::Client::BlindBox::Pool { class BlindBoxPoolModule; }
 namespace RPG::Client::BlindBox::Pool { class IPoolContentEntry; }
 namespace UnityEngine { class Texture; }
 
-#define RPG_CLIENT_BLINDBOX_POOL_UI_BLINDBOXPOOLPAGES___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD1F4390)
-#define RPG_CLIENT_BLINDBOX_POOL_UI_BLINDBOXPOOLPAGES___C__DISPLAYCLASS1_0__SHOWBLINDBOXPOOLDETAILPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xD1F4660)
-#define RPG_CLIENT_BLINDBOX_POOL_UI_BLINDBOXPOOLPAGES___C__DISPLAYCLASS1_0__SHOWBLINDBOXPOOLDETAILPAGE_B__2_OFFSET UNITYSDK_OFFSET(0xD1F4880)
+#define RPG_CLIENT_BLINDBOX_POOL_UI_BLINDBOXPOOLPAGES___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB29C90)
+#define RPG_CLIENT_BLINDBOX_POOL_UI_BLINDBOXPOOLPAGES___C__DISPLAYCLASS1_0__SHOWBLINDBOXPOOLDETAILPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xDB29F60)
+#define RPG_CLIENT_BLINDBOX_POOL_UI_BLINDBOXPOOLPAGES___C__DISPLAYCLASS1_0__SHOWBLINDBOXPOOLDETAILPAGE_B__2_OFFSET UNITYSDK_OFFSET(0xDB2A180)
 
 namespace RPG::Client::BlindBox::Pool::Ui
 {
-	inline static constexpr unsigned int BlindBoxPoolPages___c__DisplayClass1_0_TypeDefinitionIndex = 77292;
+	inline static constexpr unsigned int BlindBoxPoolPages___c__DisplayClass1_0_TypeDefinitionIndex = 78536;
 
 	class BlindBoxPoolPages___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::BlindBox::Pool::BlindBoxPoolModule* module; // 0x10
-		::RPG::Client::BlindBox::Pool::IPoolContentEntry* targetEntry; // 0x18
-		::RPG::Client::UIFrameCapture* frameCapture; // 0x20
+		::RPG::Client::UIFrameCapture* frameCapture; // 0x10
+		::RPG::Client::BlindBox::Pool::BlindBoxPoolModule* module; // 0x18
+		::RPG::Client::BlindBox::Pool::IPoolContentEntry* targetEntry; // 0x20
 		::System::UInt32 poolId; // 0x28
 		::System::UInt32 blockId; // 0x2C
 		::System::Void _ctor()

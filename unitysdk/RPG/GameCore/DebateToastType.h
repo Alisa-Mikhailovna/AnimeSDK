@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DebateToastType_TypeDefinitionIndex = 25059;
+	inline static constexpr unsigned int DebateToastType_TypeDefinitionIndex = 25715;
 
 	enum class DebateToastType : ::System::Int32
 	{

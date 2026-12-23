@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int AvatarEffectInfo_IAvatarEffect_TypeDefinitionIndex = 38513;
+	inline static constexpr unsigned int AvatarEffectInfo_IAvatarEffect_TypeDefinitionIndex = 39173;
 
 	class AvatarEffectInfo_IAvatarEffect
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JLOBJGBDCOD_FocusTimingType_TypeDefinitionIndex = 50761;
+inline static constexpr unsigned int JLOBJGBDCOD_FocusTimingType_TypeDefinitionIndex = 51621;
 
 	enum class JLOBJGBDCOD_FocusTimingType : ::System::Int32
 	{

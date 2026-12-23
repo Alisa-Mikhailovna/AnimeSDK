@@ -4,11 +4,11 @@
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CUSTOMRP_STENCILDELEGATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE205A0)
+#define RPG_CUSTOMRP_STENCILDELEGATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC87D70)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int StencilDelegate_TypeDefinitionIndex = 38629;
+	inline static constexpr unsigned int StencilDelegate_TypeDefinitionIndex = 39289;
 
 	class StencilDelegate : public ::System::Object
 	{

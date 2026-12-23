@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 class SerializedWarmupPSO;
 
-#define SERIALIZEDWARMUPPSOSET_CTOR_OFFSET UNITYSDK_OFFSET(0xF487260)
+#define SERIALIZEDWARMUPPSOSET_CTOR_OFFSET UNITYSDK_OFFSET(0xFE5BAA0)
 
-inline static constexpr unsigned int SerializedWarmupPSOSet_TypeDefinitionIndex = 48457;
+inline static constexpr unsigned int SerializedWarmupPSOSet_TypeDefinitionIndex = 49303;
 
 	class SerializedWarmupPSOSet : public ::UnityEngine::ScriptableObject
 	{

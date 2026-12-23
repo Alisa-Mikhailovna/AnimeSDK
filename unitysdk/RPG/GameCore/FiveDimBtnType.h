@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimBtnType_TypeDefinitionIndex = 18671;
+	inline static constexpr unsigned int FiveDimBtnType_TypeDefinitionIndex = 19291;
 
 	enum class FiveDimBtnType : ::System::Int32
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define GKFPLMIBBGK_CTOR_OFFSET UNITYSDK_OFFSET(0x169D3850)
+#define GKFPLMIBBGK_CTOR_OFFSET UNITYSDK_OFFSET(0x17533A30)
 
-inline static constexpr unsigned int GKFPLMIBBGK_TypeDefinitionIndex = 49403;
+inline static constexpr unsigned int GKFPLMIBBGK_TypeDefinitionIndex = 50263;
 
 	class GKFPLMIBBGK : public ::UnityEngine::Playables::PlayableBehaviour
 	{

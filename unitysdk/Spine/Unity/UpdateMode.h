@@ -3,7 +3,7 @@
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int UpdateMode_TypeDefinitionIndex = 46141;
+	inline static constexpr unsigned int UpdateMode_TypeDefinitionIndex = 46969;
 
 	enum class UpdateMode : ::System::Int32
 	{

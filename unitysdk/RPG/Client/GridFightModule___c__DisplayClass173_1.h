@@ -4,14 +4,13 @@
 namespace RPG::Client { class GridFightTraitConfig; }
 namespace RPG::Client { class GridFightTraitConfigBase; }
 
-#define RPG_CLIENT_GRIDFIGHTMODULE___C__DISPLAYCLASS173_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDBED640)
-#define RPG_CLIENT_GRIDFIGHTMODULE___C__DISPLAYCLASS173_1__GETDIFFNAMESINHANDBOOK_B__1_OFFSET UNITYSDK_OFFSET(0xDC02E90)
+#define RPG_CLIENT_GRIDFIGHTMODULE___C__DISPLAYCLASS173_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE50E240)
+#define RPG_CLIENT_GRIDFIGHTMODULE___C__DISPLAYCLASS173_1__GETDIFFNAMESINHANDBOOK_B__1_OFFSET UNITYSDK_OFFSET(0xE524A10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightModule___c__DisplayClass173_1_TypeDefinitionIndex = 66421;
+	inline static constexpr unsigned int GridFightModule___c__DisplayClass173_1_TypeDefinitionIndex = 67610;
 
-	template <typename T>
 	class GridFightModule___c__DisplayClass173_1 : public ::System::Object
 	{
 	public:

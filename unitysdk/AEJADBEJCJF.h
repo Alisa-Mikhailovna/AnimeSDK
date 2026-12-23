@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureTriggerMoveWithPath; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AEJADBEJCJF_CTOR_OFFSET UNITYSDK_OFFSET(0xD5AF3F0)
-#define AEJADBEJCJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5AF420)
+#define AEJADBEJCJF_CTOR_OFFSET UNITYSDK_OFFSET(0xDA89840)
+#define AEJADBEJCJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDA89870)
 
-inline static constexpr unsigned int AEJADBEJCJF_TypeDefinitionIndex = 59166;
+inline static constexpr unsigned int AEJADBEJCJF_TypeDefinitionIndex = 60298;
 
 	class AEJADBEJCJF
 	{

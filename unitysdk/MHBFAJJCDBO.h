@@ -6,10 +6,10 @@ class CANFMMJEBJG;
 namespace System { class Object; }
 namespace System::Reflection { class MethodInfo; }
 
-#define MHBFAJJCDBO_CREATE_OFFSET UNITYSDK_OFFSET(0xC1E2FF0)
-#define MHBFAJJCDBO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E30E0)
+#define MHBFAJJCDBO_CREATE_OFFSET UNITYSDK_OFFSET(0xC96B440)
+#define MHBFAJJCDBO_CTOR_OFFSET UNITYSDK_OFFSET(0xC96B530)
 
-inline static constexpr unsigned int MHBFAJJCDBO_TypeDefinitionIndex = 75266;
+inline static constexpr unsigned int MHBFAJJCDBO_TypeDefinitionIndex = 76498;
 
 	class MHBFAJJCDBO : public ::System::Object
 	{

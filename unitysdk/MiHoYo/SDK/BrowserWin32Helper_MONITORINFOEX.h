@@ -3,11 +3,11 @@
 #include "unitysdk/MiHoYo/SDK/BrowserWin32Helper_RECT.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_BROWSERWIN32HELPER_MONITORINFOEX_CTOR_OFFSET UNITYSDK_OFFSET(0xB5C08C0)
+#define MIHOYO_SDK_BROWSERWIN32HELPER_MONITORINFOEX_CTOR_OFFSET UNITYSDK_OFFSET(0xB8F86E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BrowserWin32Helper_MONITORINFOEX_TypeDefinitionIndex = 47639;
+	inline static constexpr unsigned int BrowserWin32Helper_MONITORINFOEX_TypeDefinitionIndex = 48476;
 
 	class BrowserWin32Helper_MONITORINFOEX : public ::System::Object
 	{

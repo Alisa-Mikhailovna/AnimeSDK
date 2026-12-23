@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define CMBKDKLEBMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF2C300)
+#define CMBKDKLEBMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDD3660)
 
-inline static constexpr unsigned int CMBKDKLEBMF_TypeDefinitionIndex = 6323;
+inline static constexpr unsigned int CMBKDKLEBMF_TypeDefinitionIndex = 6336;
 
 	class CMBKDKLEBMF : public ::System::Attribute
 	{

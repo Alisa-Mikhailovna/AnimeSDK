@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 class NDPFOOJIAIJ;
 
-#define OABDFLPEHDO_CTOR_OFFSET UNITYSDK_OFFSET(0xC617650)
-#define OABDFLPEHDO_KLICCELODLB_OFFSET UNITYSDK_OFFSET(0xC6170B0)
-#define OABDFLPEHDO_LKAFOOENJID_OFFSET UNITYSDK_OFFSET(0xC617110)
+#define OABDFLPEHDO_CTOR_OFFSET UNITYSDK_OFFSET(0xCDDA420)
+#define OABDFLPEHDO_KLICCELODLB_OFFSET UNITYSDK_OFFSET(0xCDD9E80)
+#define OABDFLPEHDO_LKAFOOENJID_OFFSET UNITYSDK_OFFSET(0xCDD9EE0)
 
-inline static constexpr unsigned int OABDFLPEHDO_TypeDefinitionIndex = 66288;
+inline static constexpr unsigned int OABDFLPEHDO_TypeDefinitionIndex = 67476;
 
 	class OABDFLPEHDO : public ::System::Object
 	{
 	public:
-		::System::UInt32 MJFIKMCKMAD; // 0x10
-		::System::UInt32 BDAAMNHJOIC; // 0x14
-		::System::UInt32 BPEOPJPCCHD; // 0x18
-		::System::UInt32 BPOJBDLBKMC; // 0x1C
+		::System::UInt32 BPOJBDLBKMC; // 0x10
+		::System::UInt32 BPEOPJPCCHD; // 0x14
+		::System::UInt32 BDAAMNHJOIC; // 0x18
+		::System::UInt32 MJFIKMCKMAD; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OABDFLPEHDO_CTOR_OFFSET))(this);

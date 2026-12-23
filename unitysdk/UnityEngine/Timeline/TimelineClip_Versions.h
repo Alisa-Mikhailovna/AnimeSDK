@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimelineClip_Versions_TypeDefinitionIndex = 39714;
+	inline static constexpr unsigned int TimelineClip_Versions_TypeDefinitionIndex = 40373;
 
 	enum class TimelineClip_Versions : ::System::Int32
 	{

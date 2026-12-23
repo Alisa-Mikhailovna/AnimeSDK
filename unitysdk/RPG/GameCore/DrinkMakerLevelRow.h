@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DrinkMakerLevelRow; }
 
-#define RPG_GAMECORE_DRINKMAKERLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E85FD30)
-#define RPG_GAMECORE_DRINKMAKERLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E85F6B0)
+#define RPG_GAMECORE_DRINKMAKERLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6F4CD0)
+#define RPG_GAMECORE_DRINKMAKERLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6F4650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DrinkMakerLevelRow_TypeDefinitionIndex = 13250;
+	inline static constexpr unsigned int DrinkMakerLevelRow_TypeDefinitionIndex = 13616;
 
 	class DrinkMakerLevelRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID DrinkMakerLevel; // 0x10
-		::System::UInt32 LevelUpExp; // 0x20
-		::System::UInt32 Level; // 0x24
+		::System::UInt32 LevelUpExp; // 0x10
+		::System::UInt32 Level; // 0x14
+		::RPG::Client::TextID DrinkMakerLevel; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_DRINKMAKERLEVELROW_CTOR_OFFSET))(this);

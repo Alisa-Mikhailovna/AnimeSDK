@@ -4,18 +4,18 @@
 class AAKNOOFGMIC;
 namespace System { class Object; }
 
-#define AAKNOOFGMIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFC05F0)
-#define AAKNOOFGMIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFC0630)
-#define AAKNOOFGMIC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1EFC0640)
+#define AAKNOOFGMIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE67830)
+#define AAKNOOFGMIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE67870)
+#define AAKNOOFGMIC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FE67880)
 
-inline static constexpr unsigned int AAKNOOFGMIC___c_TypeDefinitionIndex = 27268;
+inline static constexpr unsigned int AAKNOOFGMIC___c_TypeDefinitionIndex = 27986;
 
 	class AAKNOOFGMIC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x320E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F620);
 		}
 
 		static ::System::Void _cctor()

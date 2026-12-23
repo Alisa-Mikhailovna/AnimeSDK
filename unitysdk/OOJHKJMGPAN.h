@@ -7,12 +7,12 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OOJHKJMGPAN_BHHABIPDODD_OFFSET UNITYSDK_OFFSET(0xC88B540)
-#define OOJHKJMGPAN_CTOR_OFFSET UNITYSDK_OFFSET(0xC88B4A0)
-#define OOJHKJMGPAN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC88C300)
-#define OOJHKJMGPAN_HJJFOBGFBIO_OFFSET UNITYSDK_OFFSET(0xC88C3A0)
+#define OOJHKJMGPAN_BHHABIPDODD_OFFSET UNITYSDK_OFFSET(0xD0909E0)
+#define OOJHKJMGPAN_CTOR_OFFSET UNITYSDK_OFFSET(0xD090940)
+#define OOJHKJMGPAN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD0917A0)
+#define OOJHKJMGPAN_HJJFOBGFBIO_OFFSET UNITYSDK_OFFSET(0xD091840)
 
-inline static constexpr unsigned int OOJHKJMGPAN_TypeDefinitionIndex = 79700;
+inline static constexpr unsigned int OOJHKJMGPAN_TypeDefinitionIndex = 81281;
 
 	class OOJHKJMGPAN : public ::System::Object
 	{

@@ -9,31 +9,31 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceERow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PERFORMANCEEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB15230)
-#define RPG_GAMECORE_PERFORMANCEEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1EB141E0)
-#define RPG_GAMECORE_PERFORMANCEEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB14590)
-#define RPG_GAMECORE_PERFORMANCEEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1EB151B0)
-#define RPG_GAMECORE_PERFORMANCEEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1EB15210)
+#define RPG_GAMECORE_PERFORMANCEEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9BF7E0)
+#define RPG_GAMECORE_PERFORMANCEEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1F9BE790)
+#define RPG_GAMECORE_PERFORMANCEEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9BEB40)
+#define RPG_GAMECORE_PERFORMANCEEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1F9BF760)
+#define RPG_GAMECORE_PERFORMANCEEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1F9BF7C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceERow_TypeDefinitionIndex = 14489;
+	inline static constexpr unsigned int PerformanceERow_TypeDefinitionIndex = 14855;
 
 	class PerformanceERow : public ::System::Object
 	{
 	public:
 		::System::String* PerformanceCharacter; // 0x10
 		::System::String* PerformancePath; // 0x18
-		::System::UInt32 PerformanceID; // 0x20
-		::System::Boolean EndWithCrack; // 0x24
-		::System::Boolean IsIntroDialogue; // 0x25
-		::System::Byte _padding0[0x2];
-		::RPG::GameCore::StoryBlackType StartBlack; // 0x28
-		::System::UInt32 PlaneID; // 0x2C
+		::System::UInt32 PlaneID; // 0x20
+		::System::UInt32 FloorID; // 0x24
+		::System::UInt32 PerformanceID; // 0x28
+		::RPG::GameCore::PerformanceSkipType IsSkip; // 0x2C
 		::RPG::GameCore::PerformanceChangePlayerType ChangePlayerType; // 0x30
-		::RPG::GameCore::StoryBlackType EndBlack; // 0x34
-		::System::UInt32 FloorID; // 0x38
-		::RPG::GameCore::PerformanceSkipType IsSkip; // 0x3C
+		::System::Boolean EndWithCrack; // 0x34
+		::System::Boolean IsIntroDialogue; // 0x35
+		::System::Byte _padding0[0x2];
+		::RPG::GameCore::StoryBlackType EndBlack; // 0x38
+		::RPG::GameCore::StoryBlackType StartBlack; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PERFORMANCEEROW_CTOR_OFFSET))(this);

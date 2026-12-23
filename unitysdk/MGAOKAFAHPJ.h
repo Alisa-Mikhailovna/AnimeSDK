@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ReadOnlySpan_1_075EFA8CFBE0DE9A.h"
 
-#define MGAOKAFAHPJ_LPGJLLJAGDN_OFFSET UNITYSDK_OFFSET(0x1FEE8460)
+#define MGAOKAFAHPJ_LPGJLLJAGDN_OFFSET UNITYSDK_OFFSET(0x20DB77D0)
 
-inline static constexpr unsigned int MGAOKAFAHPJ_TypeDefinitionIndex = 36181;
+inline static constexpr unsigned int MGAOKAFAHPJ_TypeDefinitionIndex = 36939;
 
 	class MGAOKAFAHPJ : public ::System::Object
 	{

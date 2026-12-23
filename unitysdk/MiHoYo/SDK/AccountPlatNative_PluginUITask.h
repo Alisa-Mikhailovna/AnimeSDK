@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_ACCOUNTPLATNATIVE_PLUGINUITASK_CTOR_OFFSET UNITYSDK_OFFSET(0xB5B6EE0)
+#define MIHOYO_SDK_ACCOUNTPLATNATIVE_PLUGINUITASK_CTOR_OFFSET UNITYSDK_OFFSET(0xB8EE0A0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AccountPlatNative_PluginUITask_TypeDefinitionIndex = 47117;
+	inline static constexpr unsigned int AccountPlatNative_PluginUITask_TypeDefinitionIndex = 47946;
 
 	class AccountPlatNative_PluginUITask : public ::System::Object
 	{

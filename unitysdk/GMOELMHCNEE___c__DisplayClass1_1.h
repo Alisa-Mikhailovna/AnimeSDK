@@ -3,9 +3,8 @@
 #include "unitysdk/RPG/GameCore/AttackDamageType.h"
 namespace RPG::GameCore { class TurnBasedAbilityComponent; }
 
-inline static constexpr unsigned int GMOELMHCNEE___c__DisplayClass1_1_TypeDefinitionIndex = 55995;
+inline static constexpr unsigned int GMOELMHCNEE___c__DisplayClass1_1_TypeDefinitionIndex = 57124;
 
-	template <typename T>
 	struct alignas(8) GMOELMHCNEE___c__DisplayClass1_1
 	{
 		::RPG::GameCore::TurnBasedAbilityComponent* abilityCpnt; // 0x10

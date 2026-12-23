@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int StandaloneInputModule_InputMode_TypeDefinitionIndex = 6956;
+	inline static constexpr unsigned int StandaloneInputModule_InputMode_TypeDefinitionIndex = 6969;
 
 	enum class StandaloneInputModule_InputMode : ::System::Int32
 	{

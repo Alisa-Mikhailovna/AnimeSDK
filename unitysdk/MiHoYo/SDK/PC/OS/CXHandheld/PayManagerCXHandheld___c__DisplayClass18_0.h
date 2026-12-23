@@ -5,26 +5,26 @@ namespace MiHoYo::SDK::PC::OS::CXHandheld { class PayManagerCXHandheld; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERCXHANDHELD___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0921C0)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERCXHANDHELD___C__DISPLAYCLASS18_0__REQUESTDETECTPAY_B__0_OFFSET UNITYSDK_OFFSET(0x1D094820)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERCXHANDHELD___C__DISPLAYCLASS18_0__REQUESTDETECTPAY_B__2_OFFSET UNITYSDK_OFFSET(0x1D094A50)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERCXHANDHELD___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DED2520)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERCXHANDHELD___C__DISPLAYCLASS18_0__REQUESTDETECTPAY_B__0_OFFSET UNITYSDK_OFFSET(0x1DED4B50)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERCXHANDHELD___C__DISPLAYCLASS18_0__REQUESTDETECTPAY_B__2_OFFSET UNITYSDK_OFFSET(0x1DED4D80)
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int PayManagerCXHandheld___c__DisplayClass18_0_TypeDefinitionIndex = 8779;
+	inline static constexpr unsigned int PayManagerCXHandheld___c__DisplayClass18_0_TypeDefinitionIndex = 8877;
 
 	class PayManagerCXHandheld___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::System::String* aid; // 0x10
-		::System::Action_1<::System::String*>* __9__2; // 0x18
-		::System::String* game; // 0x20
-		::System::String* collectionsId; // 0x28
-		::MiHoYo::SDK::PC::OS::CXHandheld::PayManagerCXHandheld* __4__this; // 0x30
-		::System::String* gameToken; // 0x38
-		::System::String* region; // 0x40
-		::System::String* device; // 0x48
-		::System::String* uid; // 0x50
+		::System::String* uid; // 0x10
+		::System::String* collectionsId; // 0x18
+		::System::String* device; // 0x20
+		::MiHoYo::SDK::PC::OS::CXHandheld::PayManagerCXHandheld* __4__this; // 0x28
+		::System::Action_1<::System::String*>* __9__2; // 0x30
+		::System::String* aid; // 0x38
+		::System::String* game; // 0x40
+		::System::String* gameToken; // 0x48
+		::System::String* region; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERCXHANDHELD___C__DISPLAYCLASS18_0_CTOR_OFFSET))(this);

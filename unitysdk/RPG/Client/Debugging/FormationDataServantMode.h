@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Debugging
 {
-	inline static constexpr unsigned int FormationDataServantMode_TypeDefinitionIndex = 84998;
+	inline static constexpr unsigned int FormationDataServantMode_TypeDefinitionIndex = 88357;
 
 	enum class FormationDataServantMode : ::System::Int32
 	{

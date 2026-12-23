@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightClaraEnhanceCategory_TypeDefinitionIndex = 13863;
+	inline static constexpr unsigned int GridFightClaraEnhanceCategory_TypeDefinitionIndex = 14229;
 
 	enum class GridFightClaraEnhanceCategory : ::System::Int32
 	{

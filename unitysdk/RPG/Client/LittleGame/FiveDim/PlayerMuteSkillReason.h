@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PlayerMuteSkillReason_TypeDefinitionIndex = 44404;
+	inline static constexpr unsigned int PlayerMuteSkillReason_TypeDefinitionIndex = 45062;
 
 	enum class PlayerMuteSkillReason : ::System::Int32
 	{

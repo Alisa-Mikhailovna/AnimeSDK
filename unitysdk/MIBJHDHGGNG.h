@@ -6,10 +6,10 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIBJHDHGGNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC202B00)
-#define MIBJHDHGGNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC202D90)
+#define MIBJHDHGGNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC98ED30)
+#define MIBJHDHGGNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC98EFC0)
 
-inline static constexpr unsigned int MIBJHDHGGNG_TypeDefinitionIndex = 57076;
+inline static constexpr unsigned int MIBJHDHGGNG_TypeDefinitionIndex = 58206;
 
 	class MIBJHDHGGNG
 	{

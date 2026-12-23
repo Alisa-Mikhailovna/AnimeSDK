@@ -4,18 +4,18 @@
 class AMFPHALPHMF;
 namespace System { class Object; }
 
-#define AMFPHALPHMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7DC750)
-#define AMFPHALPHMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DC790)
-#define AMFPHALPHMF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7DC7A0)
+#define AMFPHALPHMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206A2CD0)
+#define AMFPHALPHMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206A2D10)
+#define AMFPHALPHMF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x206A2D20)
 
-inline static constexpr unsigned int AMFPHALPHMF___c_TypeDefinitionIndex = 29767;
+inline static constexpr unsigned int AMFPHALPHMF___c_TypeDefinitionIndex = 30527;
 
 	class AMFPHALPHMF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FE40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x309D0);
 		}
 
 		static ::System::Void _cctor()

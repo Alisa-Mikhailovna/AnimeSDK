@@ -4,9 +4,9 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ABJEAECNPDK_PKOCDCNOAKH_OFFSET UNITYSDK_OFFSET(0x1D702860)
+#define ABJEAECNPDK_PKOCDCNOAKH_OFFSET UNITYSDK_OFFSET(0x1E545760)
 
-inline static constexpr unsigned int ABJEAECNPDK_TypeDefinitionIndex = 37323;
+inline static constexpr unsigned int ABJEAECNPDK_TypeDefinitionIndex = 37983;
 
 	class ABJEAECNPDK : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersBrickModifierTypeConfig_TypeDefinitionIndex = 19134;
+	inline static constexpr unsigned int TeamTowersBrickModifierTypeConfig_TypeDefinitionIndex = 19755;
 
 	enum class TeamTowersBrickModifierTypeConfig : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetPropCanBePlayerLock; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DKICKECEHAO_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE6670)
-#define DKICKECEHAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFE66A0)
+#define DKICKECEHAO_CTOR_OFFSET UNITYSDK_OFFSET(0x11054F30)
+#define DKICKECEHAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11054F60)
 
-inline static constexpr unsigned int DKICKECEHAO_TypeDefinitionIndex = 54415;
+inline static constexpr unsigned int DKICKECEHAO_TypeDefinitionIndex = 55544;
 
 	class DKICKECEHAO
 	{

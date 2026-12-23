@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AJCBEOILGLF_TypeDefinitionIndex = 33732;
+inline static constexpr unsigned int AJCBEOILGLF_TypeDefinitionIndex = 34490;
 
 	enum class AJCBEOILGLF : ::System::Int32
 	{

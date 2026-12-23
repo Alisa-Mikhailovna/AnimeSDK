@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PROCESSMEMORY_CTOR_OFFSET UNITYSDK_OFFSET(0x1D133C70)
-#define MIHOYO_SDK_PROCESSMEMORY_GETPROCESSMEMORYSIZE_OFFSET UNITYSDK_OFFSET(0x1D1089D0)
+#define MIHOYO_SDK_PROCESSMEMORY_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7C6F0)
+#define MIHOYO_SDK_PROCESSMEMORY_GETPROCESSMEMORYSIZE_OFFSET UNITYSDK_OFFSET(0x1DF7C2B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProcessMemory_TypeDefinitionIndex = 7956;
+	inline static constexpr unsigned int ProcessMemory_TypeDefinitionIndex = 7999;
 
 	class ProcessMemory : public ::System::Object
 	{

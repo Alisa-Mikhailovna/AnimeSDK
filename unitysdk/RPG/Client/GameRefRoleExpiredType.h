@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GameRefRoleExpiredType_TypeDefinitionIndex = 66290;
+	inline static constexpr unsigned int GameRefRoleExpiredType_TypeDefinitionIndex = 67478;
 
 	enum class GameRefRoleExpiredType : ::System::Int32
 	{

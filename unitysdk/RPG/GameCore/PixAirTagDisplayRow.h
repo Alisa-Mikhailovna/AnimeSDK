@@ -6,20 +6,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirTagDisplayRow; }
 
-#define RPG_GAMECORE_PIXAIRTAGDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB37390)
-#define RPG_GAMECORE_PIXAIRTAGDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB37190)
+#define RPG_GAMECORE_PIXAIRTAGDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E1970)
+#define RPG_GAMECORE_PIXAIRTAGDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E1770)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirTagDisplayRow_TypeDefinitionIndex = 12224;
+	inline static constexpr unsigned int PixAirTagDisplayRow_TypeDefinitionIndex = 12587;
 
 	class PixAirTagDisplayRow : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID Name; // 0x10
-		::System::Boolean IsEquipDisplayTag; // 0x20
-		::System::Byte _padding0[0x3];
-		::RPG::GameCore::PixAirEquipTag TagType; // 0x24
+		::RPG::GameCore::PixAirEquipTag TagType; // 0x20
+		::System::Boolean IsEquipDisplayTag; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PIXAIRTAGDISPLAYROW_CTOR_OFFSET))(this);

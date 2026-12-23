@@ -4,9 +4,9 @@
 #include "unitysdk/NHHMEPILLHL.h"
 namespace RPG::Client { class RogueTournPersonaStyleInfo; }
 
-#define LIJALNGMHPK_CTOR_OFFSET UNITYSDK_OFFSET(0xBF6CD00)
+#define LIJALNGMHPK_CTOR_OFFSET UNITYSDK_OFFSET(0xC6CC230)
 
-inline static constexpr unsigned int LIJALNGMHPK_TypeDefinitionIndex = 69043;
+inline static constexpr unsigned int LIJALNGMHPK_TypeDefinitionIndex = 70244;
 
 	class LIJALNGMHPK : public ::EBIMENNAEIE
 	{

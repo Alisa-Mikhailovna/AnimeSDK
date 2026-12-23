@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define CODE_RENDERING_ENVIRONMENTSYSTEMV2_ENVV2PARAMPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0xE902F90)
+#define CODE_RENDERING_ENVIRONMENTSYSTEMV2_ENVV2PARAMPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0xF3202C0)
 
 namespace Code::Rendering::EnvironmentSystemV2
 {
-	inline static constexpr unsigned int EnvV2ParamPreset_TypeDefinitionIndex = 51097;
+	inline static constexpr unsigned int EnvV2ParamPreset_TypeDefinitionIndex = 52176;
 
 	class EnvV2ParamPreset : public ::UnityEngine::ScriptableObject
 	{

@@ -4,7 +4,7 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SYSTEM_APPDOMAINSETUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2282D0)
+#define SYSTEM_APPDOMAINSETUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E066120)
 
 namespace System
 {

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLINKPARAMETER_JIHKKHMEKLO_OFFSET UNITYSDK_OFFSET(0xF3F61D0)
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLINKPARAMETER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x105220)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLINKPARAMETER_JIHKKHMEKLO_OFFSET UNITYSDK_OFFSET(0xFDCBE60)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLINKPARAMETER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x10B160)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int BlinkParameter_TypeDefinitionIndex = 49582;
+	inline static constexpr unsigned int BlinkParameter_TypeDefinitionIndex = 50444;
 
 	struct alignas(4) BlinkParameter
 	{

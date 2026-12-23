@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BattleQTEBaseConfig; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_BATTLEQTEBASECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6764D0)
-#define RPG_GAMECORE_BATTLEQTEBASECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E676290)
-#define RPG_GAMECORE_BATTLEQTEBASECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6760E0)
+#define RPG_GAMECORE_BATTLEQTEBASECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F514220)
+#define RPG_GAMECORE_BATTLEQTEBASECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F525500)
+#define RPG_GAMECORE_BATTLEQTEBASECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F524B30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleQTEBaseConfig_TypeDefinitionIndex = 23785;
+	inline static constexpr unsigned int BattleQTEBaseConfig_TypeDefinitionIndex = 24433;
 
 	class BattleQTEBaseConfig : public ::RPG::GameCore::JsonConfig
 	{

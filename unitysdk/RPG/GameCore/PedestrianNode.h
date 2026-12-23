@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PedestrianNode_TypeDefinitionIndex = 17351;
+	inline static constexpr unsigned int PedestrianNode_TypeDefinitionIndex = 17968;
 
 	enum class PedestrianNode : ::System::Int32
 	{

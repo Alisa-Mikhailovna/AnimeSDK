@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CaptureEntity; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_CAPTUREENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E768F90)
-#define RPG_GAMECORE_CAPTUREENTITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E768FA0)
-#define RPG_GAMECORE_CAPTUREENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E768F60)
+#define RPG_GAMECORE_CAPTUREENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F617BF0)
+#define RPG_GAMECORE_CAPTUREENTITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F617C00)
+#define RPG_GAMECORE_CAPTUREENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F617BC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CaptureEntity_TypeDefinitionIndex = 21157;
+	inline static constexpr unsigned int CaptureEntity_TypeDefinitionIndex = 21804;
 
 	class CaptureEntity : public ::RPG::GameCore::TaskConfig
 	{

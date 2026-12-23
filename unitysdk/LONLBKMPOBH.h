@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/IELMGLNMLFN.h"
-class AIDNGNILOAF;
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
+namespace RPG::Client { class TextCompileMetadata; }
 namespace System { class IFormatProvider; }
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define LONLBKMPOBH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC0704E0)
-#define LONLBKMPOBH_CLKIPNEJNGF_OFFSET UNITYSDK_OFFSET(0xC070340)
-#define LONLBKMPOBH_CTOR_OFFSET UNITYSDK_OFFSET(0xC070460)
-#define LONLBKMPOBH_HJGFJHKLPNF_OFFSET UNITYSDK_OFFSET(0xC0703F0)
-#define LONLBKMPOBH_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xC06FF30)
-#define LONLBKMPOBH_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xC06FEC0)
+#define LONLBKMPOBH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC7DE4E0)
+#define LONLBKMPOBH_CLKIPNEJNGF_OFFSET UNITYSDK_OFFSET(0xC7DE340)
+#define LONLBKMPOBH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7DE460)
+#define LONLBKMPOBH_HJGFJHKLPNF_OFFSET UNITYSDK_OFFSET(0xC7DE3F0)
+#define LONLBKMPOBH_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xC7DDF30)
+#define LONLBKMPOBH_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xC7DDEC0)
 
-inline static constexpr unsigned int LONLBKMPOBH_TypeDefinitionIndex = 75498;
+inline static constexpr unsigned int LONLBKMPOBH_TypeDefinitionIndex = 76732;
 
 	class LONLBKMPOBH : public ::System::Object
 	{
@@ -24,7 +24,7 @@ inline static constexpr unsigned int LONLBKMPOBH_TypeDefinitionIndex = 75498;
 		::System::Text::StringBuilder* NBGGLAANOJH; // 0x10
 		static ::System::Text::RegularExpressions::Regex** StaticGet_HLHJINEJLOA()
 		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "LONLBKMPOBH")->GetStaticField(0x6B280);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "LONLBKMPOBH")->GetStaticField(0x76F80);
 		}
 
 		// static const ::System::String* HNKDAMMJLJG; // 0x0
@@ -51,9 +51,9 @@ inline static constexpr unsigned int LONLBKMPOBH_TypeDefinitionIndex = 75498;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + LONLBKMPOBH_MLMGEFIOION_OFFSET))(this);
 		}
 
-		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::DMGLFMNEJGL* a3, ::AIDNGNILOAF* a4)
+		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::RPG::Client::ITextProcessorContextProvider* a3, ::RPG::Client::TextCompileMetadata* a4)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::DMGLFMNEJGL*, ::AIDNGNILOAF*))((::PBYTE)hIl2Cpp + LONLBKMPOBH_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::RPG::Client::ITextProcessorContextProvider*, ::RPG::Client::TextCompileMetadata*))((::PBYTE)hIl2Cpp + LONLBKMPOBH_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::System::String* CLKIPNEJNGF(::System::String* a1, ::System::Boolean a2)

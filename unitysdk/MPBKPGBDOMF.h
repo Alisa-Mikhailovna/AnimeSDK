@@ -6,16 +6,16 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MPBKPGBDOMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F7910)
+#define MPBKPGBDOMF_CTOR_OFFSET UNITYSDK_OFFSET(0xCA95760)
 
-inline static constexpr unsigned int MPBKPGBDOMF_TypeDefinitionIndex = 57040;
+inline static constexpr unsigned int MPBKPGBDOMF_TypeDefinitionIndex = 58170;
 
 	class MPBKPGBDOMF : public ::System::Object
 	{
 	public:
-		::FABMDCOFHCG* LMJICKDGGJI; // 0x10
-		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* PLKDKOPLLNB; // 0x18
-		::RPG::GameCore::GameEntity* FIDLMENLMNA; // 0x20
+		::RPG::GameCore::GameEntity* FIDLMENLMNA; // 0x10
+		::FABMDCOFHCG* LMJICKDGGJI; // 0x18
+		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* PLKDKOPLLNB; // 0x20
 		::System::Boolean KMGIHDHMBJB; // 0x28
 		::System::Void _ctor()
 		{

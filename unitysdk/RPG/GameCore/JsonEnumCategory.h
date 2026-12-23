@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int JsonEnumCategory_TypeDefinitionIndex = 10526;
+	inline static constexpr unsigned int JsonEnumCategory_TypeDefinitionIndex = 10817;
 
 	enum class JsonEnumCategory : ::System::Int32
 	{
@@ -31,5 +31,6 @@ namespace RPG::GameCore
 		ExpeditionBattleCustomType = 21,
 		ActivityStatisticsType = 22,
 		AdvModifierCustomEventType = 23,
+		BattleBGMStateSource = 24,
 	};
 }

@@ -7,31 +7,32 @@ class CKAPDOPHKJB;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LoadingDescRow; }
 
-#define RPG_GAMECORE_LOADINGDESCROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2E850)
-#define RPG_GAMECORE_LOADINGDESCROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA2DE60)
+#define RPG_GAMECORE_LOADINGDESCROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D8D00)
+#define RPG_GAMECORE_LOADINGDESCROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8D8310)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LoadingDescRow_TypeDefinitionIndex = 14140;
+	inline static constexpr unsigned int LoadingDescRow_TypeDefinitionIndex = 14506;
 
 	class LoadingDescRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::CKAPDOPHKJB*>* UnlockParam; // 0x10
-		::Il2CppArray<::CKAPDOPHKJB*>* ForceParam; // 0x18
-		::Il2CppArray<::CKAPDOPHKJB*>* ForceParamForOr; // 0x20
-		::Il2CppArray<::CKAPDOPHKJB*>* UnlockParamForOr; // 0x28
-		::Il2CppArray<::CKAPDOPHKJB*>* LockParamForOr; // 0x30
-		::Il2CppArray<::CKAPDOPHKJB*>* LockParam; // 0x38
-		::System::UInt32 ID; // 0x40
-		::System::UInt32 MinWorldLevel; // 0x44
-		::System::UInt32 Weight; // 0x48
-		::System::UInt32 MaxLevel; // 0x4C
-		::RPG::Client::TextID TitleTextmapID; // 0x50
-		::System::UInt32 MinLevel; // 0x60
-		::RPG::GameCore::LoadingDescGroup Group; // 0x64
-		::RPG::Client::TextID DescTextmapID; // 0x68
-		::System::UInt32 ImageID; // 0x78
+		::Il2CppArray<::CKAPDOPHKJB*>* ForceParamForOr; // 0x10
+		::Il2CppArray<::CKAPDOPHKJB*>* UnlockParam; // 0x18
+		::Il2CppArray<::CKAPDOPHKJB*>* UnlockParamForOr; // 0x20
+		::Il2CppArray<::CKAPDOPHKJB*>* LockParam; // 0x28
+		::Il2CppArray<::CKAPDOPHKJB*>* ForceParam; // 0x30
+		::Il2CppArray<::CKAPDOPHKJB*>* LockParamForOr; // 0x38
+		::System::UInt32 Weight; // 0x40
+		::System::UInt32 ID; // 0x44
+		::System::UInt32 ImageID; // 0x48
+		::RPG::GameCore::LoadingDescGroup Group; // 0x4C
+		::System::UInt32 MaxLevel; // 0x50
+		::System::UInt32 MinLevel; // 0x54
+		::System::UInt32 MinWorldLevel; // 0x58
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID DescTextmapID; // 0x60
+		::RPG::Client::TextID TitleTextmapID; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LOADINGDESCROW_CTOR_OFFSET))(this);

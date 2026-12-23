@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class MFFFJIIIMNH;
 
-#define NFFHMOLDPEH_CTOR_OFFSET UNITYSDK_OFFSET(0xC457D30)
+#define NFFHMOLDPEH_CTOR_OFFSET UNITYSDK_OFFSET(0xCBFDF10)
 
-inline static constexpr unsigned int NFFHMOLDPEH_TypeDefinitionIndex = 54820;
+inline static constexpr unsigned int NFFHMOLDPEH_TypeDefinitionIndex = 55949;
 
 	class NFFHMOLDPEH : public ::System::Object
 	{

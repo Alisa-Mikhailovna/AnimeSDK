@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class APJDGABPDGH;
 
-#define FNHHBOEKJLH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x167E35A0)
-#define FNHHBOEKJLH_CTOR_OFFSET UNITYSDK_OFFSET(0x167E3690)
+#define FNHHBOEKJLH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x172DC2A0)
+#define FNHHBOEKJLH_CTOR_OFFSET UNITYSDK_OFFSET(0x172DC390)
 
-inline static constexpr unsigned int FNHHBOEKJLH_TypeDefinitionIndex = 82898;
+inline static constexpr unsigned int FNHHBOEKJLH_TypeDefinitionIndex = 84806;
 
 	class FNHHBOEKJLH : public ::System::Object
 	{

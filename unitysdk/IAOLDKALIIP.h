@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int IAOLDKALIIP_TypeDefinitionIndex = 77045;
+inline static constexpr unsigned int IAOLDKALIIP_TypeDefinitionIndex = 78289;
 
 	class IAOLDKALIIP : public ::System::Object
 	{

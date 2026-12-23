@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class ToggleHitCountUITop; }
 
-#define DKFEBGBMEDB_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE00E0)
-#define DKFEBGBMEDB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFE0110)
+#define DKFEBGBMEDB_CTOR_OFFSET UNITYSDK_OFFSET(0x1104E9E0)
+#define DKFEBGBMEDB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1104EA10)
 
-inline static constexpr unsigned int DKFEBGBMEDB_TypeDefinitionIndex = 56908;
+inline static constexpr unsigned int DKFEBGBMEDB_TypeDefinitionIndex = 58037;
 
 	class DKFEBGBMEDB
 	{

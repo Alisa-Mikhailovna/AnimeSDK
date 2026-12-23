@@ -5,10 +5,10 @@
 namespace RPG::Client { class GridFightXingChaEquipScore; }
 namespace System { class String; }
 
-#define PMPKAJJFCIN_CTOR_OFFSET UNITYSDK_OFFSET(0xCC5A490)
-#define PMPKAJJFCIN_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0xCC5A4A0)
+#define PMPKAJJFCIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD484F50)
+#define PMPKAJJFCIN_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0xD484F60)
 
-inline static constexpr unsigned int PMPKAJJFCIN_TypeDefinitionIndex = 67069;
+inline static constexpr unsigned int PMPKAJJFCIN_TypeDefinitionIndex = 68261;
 
 	class PMPKAJJFCIN : public ::System::Object
 	{

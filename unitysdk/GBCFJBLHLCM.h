@@ -4,20 +4,20 @@
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 #include "unitysdk/RPG/GameCore/TurnState.h"
 
-#define GBCFJBLHLCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1687F800)
-#define GBCFJBLHLCM_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0x1687F680)
-#define GBCFJBLHLCM_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x1687F6C0)
-#define GBCFJBLHLCM_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1687F410)
-#define GBCFJBLHLCM_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0x1687F420)
+#define GBCFJBLHLCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1737FB30)
+#define GBCFJBLHLCM_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0x1737F9B0)
+#define GBCFJBLHLCM_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x1737F9F0)
+#define GBCFJBLHLCM_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x1737F740)
+#define GBCFJBLHLCM_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0x1737F750)
 
-inline static constexpr unsigned int GBCFJBLHLCM_TypeDefinitionIndex = 57323;
+inline static constexpr unsigned int GBCFJBLHLCM_TypeDefinitionIndex = 58453;
 
 	class GBCFJBLHLCM : public ::DBGDNLLDPFI
 	{
 	public:
-		::System::UInt32 HCDEOKNIGKG; // 0x10
-		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x14
-		::RPG::GameCore::TurnState MEPFOEEGBEA; // 0x18
+		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x10
+		::RPG::GameCore::TurnState MEPFOEEGBEA; // 0x14
+		::System::UInt32 HCDEOKNIGKG; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GBCFJBLHLCM_CTOR_OFFSET))(this);

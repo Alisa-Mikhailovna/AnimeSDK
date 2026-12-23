@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapRotationPerformanceID; }
 
-#define RPG_GAMECORE_MAPROTATIONPERFORMANCEID_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4AD10)
-#define RPG_GAMECORE_MAPROTATIONPERFORMANCEID_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA4ABE0)
+#define RPG_GAMECORE_MAPROTATIONPERFORMANCEID_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F51B0)
+#define RPG_GAMECORE_MAPROTATIONPERFORMANCEID_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F5080)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationPerformanceID_TypeDefinitionIndex = 17205;
+	inline static constexpr unsigned int MapRotationPerformanceID_TypeDefinitionIndex = 17820;
 
 	class MapRotationPerformanceID : public ::RPG::GameCore::JsonConfig
 	{

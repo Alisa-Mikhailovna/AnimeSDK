@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StaminaExchangeRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_STAMINAEXCHANGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2A440)
-#define RPG_GAMECORE_STAMINAEXCHANGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED29E70)
+#define RPG_GAMECORE_STAMINAEXCHANGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC72E40)
+#define RPG_GAMECORE_STAMINAEXCHANGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC72870)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StaminaExchangeRow_TypeDefinitionIndex = 14659;
+	inline static constexpr unsigned int StaminaExchangeRow_TypeDefinitionIndex = 15025;
 
 	class StaminaExchangeRow : public ::System::Object
 	{

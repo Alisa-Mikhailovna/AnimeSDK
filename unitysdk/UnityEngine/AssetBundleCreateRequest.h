@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/AsyncOperation.h"
 namespace UnityEngine { class AssetBundle; }
 
-#define UNITYENGINE_ASSETBUNDLECREATEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x206727B0)
-#define UNITYENGINE_ASSETBUNDLECREATEREQUEST_GET_ASSETBUNDLE_OFFSET UNITYSDK_OFFSET(0x206727A0)
+#define UNITYENGINE_ASSETBUNDLECREATEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x2156A580)
+#define UNITYENGINE_ASSETBUNDLECREATEREQUEST_GET_ASSETBUNDLE_OFFSET UNITYSDK_OFFSET(0x2156A570)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AssetBundleCreateRequest_TypeDefinitionIndex = 5770;
+	inline static constexpr unsigned int AssetBundleCreateRequest_TypeDefinitionIndex = 5783;
 
 	class AssetBundleCreateRequest : public ::UnityEngine::AsyncOperation
 	{

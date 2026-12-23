@@ -4,10 +4,10 @@
 namespace RPG::Client { class RoadRashGameAbilityValueModifer; }
 namespace RPG::Client::LittleGame::RoadRash { class RoadRashAbilityValueModifer; }
 
-#define JOIJIEOCBFO_FHAFHANKIJL_OFFSET UNITYSDK_OFFSET(0x1DD792B0)
-#define JOIJIEOCBFO_MIJGMJAHHDO_OFFSET UNITYSDK_OFFSET(0x1DD79070)
+#define JOIJIEOCBFO_FHAFHANKIJL_OFFSET UNITYSDK_OFFSET(0x1E8A9C00)
+#define JOIJIEOCBFO_MIJGMJAHHDO_OFFSET UNITYSDK_OFFSET(0x1E8A99C0)
 
-inline static constexpr unsigned int JOIJIEOCBFO_TypeDefinitionIndex = 43867;
+inline static constexpr unsigned int JOIJIEOCBFO_TypeDefinitionIndex = 44525;
 
 	class JOIJIEOCBFO : public ::System::Object
 	{

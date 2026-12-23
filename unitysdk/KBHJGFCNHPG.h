@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CacheCharacterAtlasFaceEmotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KBHJGFCNHPG_CTOR_OFFSET UNITYSDK_OFFSET(0xBB8A490)
-#define KBHJGFCNHPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB8A4C0)
+#define KBHJGFCNHPG_CTOR_OFFSET UNITYSDK_OFFSET(0xC26CAF0)
+#define KBHJGFCNHPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC26CB20)
 
-inline static constexpr unsigned int KBHJGFCNHPG_TypeDefinitionIndex = 57561;
+inline static constexpr unsigned int KBHJGFCNHPG_TypeDefinitionIndex = 58692;
 
 	class KBHJGFCNHPG
 	{

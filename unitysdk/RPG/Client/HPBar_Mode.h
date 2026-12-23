@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HPBar_Mode_TypeDefinitionIndex = 74617;
+	inline static constexpr unsigned int HPBar_Mode_TypeDefinitionIndex = 75829;
 
 	enum class HPBar_Mode : ::System::Int32
 	{

@@ -6,18 +6,18 @@ namespace RPG::GameCore { class ConstValueCommonRow; }
 namespace RPG::GameCore { class DynamicValue; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONSTVALUECOMMONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7EAED0)
-#define RPG_GAMECORE_CONSTVALUECOMMONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7EA840)
+#define RPG_GAMECORE_CONSTVALUECOMMONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6AAA90)
+#define RPG_GAMECORE_CONSTVALUECOMMONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6AA400)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConstValueCommonRow_TypeDefinitionIndex = 13157;
+	inline static constexpr unsigned int ConstValueCommonRow_TypeDefinitionIndex = 13523;
 
 	class ConstValueCommonRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::DynamicValue* Value; // 0x10
-		::System::String* ConstValueName; // 0x18
+		::System::String* ConstValueName; // 0x10
+		::RPG::GameCore::DynamicValue* Value; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CONSTVALUECOMMONROW_CTOR_OFFSET))(this);

@@ -5,18 +5,18 @@
 class CBJCBIIMPNM;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DGLGIFJEGMP_CCTOR_OFFSET UNITYSDK_OFFSET(0xF4235F0)
-#define DGLGIFJEGMP_HGHEOGLMHBC_OFFSET UNITYSDK_OFFSET(0xF423A30)
-#define DGLGIFJEGMP_HJIDBNJHKFA_OFFSET UNITYSDK_OFFSET(0xF4238B0)
+#define DGLGIFJEGMP_CCTOR_OFFSET UNITYSDK_OFFSET(0x103696E0)
+#define DGLGIFJEGMP_HGHEOGLMHBC_OFFSET UNITYSDK_OFFSET(0x10369B20)
+#define DGLGIFJEGMP_HJIDBNJHKFA_OFFSET UNITYSDK_OFFSET(0x103699A0)
 
-inline static constexpr unsigned int DGLGIFJEGMP_TypeDefinitionIndex = 50627;
+inline static constexpr unsigned int DGLGIFJEGMP_TypeDefinitionIndex = 51484;
 
 	class DGLGIFJEGMP : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::EnviromentSystemV2Space::PropertyType, ::CBJCBIIMPNM*>** StaticGet_PNHBBMBGALN()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::EnviromentSystemV2Space::PropertyType, ::CBJCBIIMPNM*>**)UnitySDK::FromName("", "DGLGIFJEGMP")->GetStaticField(0x5CBE0);
+			return (::System::Collections::Generic::Dictionary_2<::EnviromentSystemV2Space::PropertyType, ::CBJCBIIMPNM*>**)UnitySDK::FromName("", "DGLGIFJEGMP")->GetStaticField(0x32080);
 		}
 
 		static ::System::Void _cctor()

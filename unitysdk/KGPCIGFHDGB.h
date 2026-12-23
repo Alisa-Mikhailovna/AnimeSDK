@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTrainVisitorIsMeet; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KGPCIGFHDGB_CTOR_OFFSET UNITYSDK_OFFSET(0xBC8CA30)
-#define KGPCIGFHDGB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBC8CA60)
+#define KGPCIGFHDGB_CTOR_OFFSET UNITYSDK_OFFSET(0xC37D9E0)
+#define KGPCIGFHDGB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC37DA10)
 
-inline static constexpr unsigned int KGPCIGFHDGB_TypeDefinitionIndex = 54330;
+inline static constexpr unsigned int KGPCIGFHDGB_TypeDefinitionIndex = 55459;
 
 	class KGPCIGFHDGB
 	{

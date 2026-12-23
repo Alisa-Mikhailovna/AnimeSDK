@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_GenerateOptions_TypeDefinitionIndex = 41571;
+	inline static constexpr unsigned int HEU_GenerateOptions_TypeDefinitionIndex = 42229;
 
 	struct alignas(4) HEU_GenerateOptions
 	{

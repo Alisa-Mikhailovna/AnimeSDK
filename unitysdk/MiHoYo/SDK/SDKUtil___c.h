@@ -5,37 +5,37 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MIHOYO_SDK_SDKUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D1644C0)
-#define MIHOYO_SDK_SDKUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1644F0)
-#define MIHOYO_SDK_SDKUTIL___C__GETQUERYSTRING_B__10_0_OFFSET UNITYSDK_OFFSET(0x1D1645A0)
-#define MIHOYO_SDK_SDKUTIL___C__SIGNCOMBOBODY_B__8_0_OFFSET UNITYSDK_OFFSET(0x1D164550)
-#define MIHOYO_SDK_SDKUTIL___C__SIGNMDKBODY_B__7_0_OFFSET UNITYSDK_OFFSET(0x1D164500)
+#define MIHOYO_SDK_SDKUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFAEC50)
+#define MIHOYO_SDK_SDKUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFAEC80)
+#define MIHOYO_SDK_SDKUTIL___C__GETQUERYSTRING_B__10_0_OFFSET UNITYSDK_OFFSET(0x1DFAED30)
+#define MIHOYO_SDK_SDKUTIL___C__SIGNCOMBOBODY_B__8_0_OFFSET UNITYSDK_OFFSET(0x1DFAECE0)
+#define MIHOYO_SDK_SDKUTIL___C__SIGNMDKBODY_B__7_0_OFFSET UNITYSDK_OFFSET(0x1DFAEC90)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SDKUtil___c_TypeDefinitionIndex = 8189;
+	inline static constexpr unsigned int SDKUtil___c_TypeDefinitionIndex = 8234;
 
 	class SDKUtil___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::System::String*>** StaticGet___9__8_0()
-		{
-			return (::System::Comparison_1<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1E6B0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1E6B8);
-		}
-
-		static ::System::Comparison_1<::System::String*>** StaticGet___9__10_0()
-		{
-			return (::System::Comparison_1<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1E6C0);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x11360);
 		}
 
 		static ::System::Comparison_1<::System::String*>** StaticGet___9__7_0()
 		{
-			return (::System::Comparison_1<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1E6C8);
+			return (::System::Comparison_1<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x11368);
+		}
+
+		static ::System::Comparison_1<::System::String*>** StaticGet___9__10_0()
+		{
+			return (::System::Comparison_1<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x11370);
+		}
+
+		static ::System::Comparison_1<::System::String*>** StaticGet___9__8_0()
+		{
+			return (::System::Comparison_1<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x11378);
 		}
 
 		static ::System::Void _cctor()

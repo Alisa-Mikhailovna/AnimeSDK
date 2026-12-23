@@ -4,18 +4,18 @@
 class ILCBEINELFA;
 namespace System { class Object; }
 
-#define ILCBEINELFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9AF030)
-#define ILCBEINELFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AF070)
-#define ILCBEINELFA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F9AF080)
+#define ILCBEINELFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20886920)
+#define ILCBEINELFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20886960)
+#define ILCBEINELFA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20886970)
 
-inline static constexpr unsigned int ILCBEINELFA___c_TypeDefinitionIndex = 33503;
+inline static constexpr unsigned int ILCBEINELFA___c_TypeDefinitionIndex = 34261;
 
 	class ILCBEINELFA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52C90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39F50);
 		}
 
 		static ::System::Void _cctor()

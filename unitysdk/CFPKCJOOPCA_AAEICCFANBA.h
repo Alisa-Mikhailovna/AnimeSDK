@@ -1,0 +1,13 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+namespace RPG::GameCore { class SmellPathEdge; }
+
+inline static constexpr unsigned int CFPKCJOOPCA_AAEICCFANBA_TypeDefinitionIndex = 63482;
+
+	struct alignas(8) CFPKCJOOPCA_AAEICCFANBA
+	{
+		::UnityEngine::Vector3 GIGBFNIOCPF; // 0x10
+		::UnityEngine::Vector3 IGDPLGAGAHF; // 0x1C
+		::RPG::GameCore::SmellPathEdge* AGAJIPJKBFF; // 0x28
+	};

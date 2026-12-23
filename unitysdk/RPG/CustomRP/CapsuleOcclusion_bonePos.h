@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CapsuleOcclusion_bonePos_TypeDefinitionIndex = 52970;
+	inline static constexpr unsigned int CapsuleOcclusion_bonePos_TypeDefinitionIndex = 54082;
 
 	enum class CapsuleOcclusion_bonePos : ::System::Int32
 	{

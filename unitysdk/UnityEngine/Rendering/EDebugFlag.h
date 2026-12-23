@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int EDebugFlag_TypeDefinitionIndex = 38451;
+	inline static constexpr unsigned int EDebugFlag_TypeDefinitionIndex = 39111;
 
 	enum class EDebugFlag : ::System::Int64
 	{

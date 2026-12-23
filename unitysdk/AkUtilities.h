@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define AKUTILITIES_CTOR_OFFSET UNITYSDK_OFFSET(0x208C9AF0)
-#define AKUTILITIES_FIXSLASHES_1_OFFSET UNITYSDK_OFFSET(0x208C98F0)
-#define AKUTILITIES_FIXSLASHES_OFFSET UNITYSDK_OFFSET(0x208C9530)
+#define AKUTILITIES_CTOR_OFFSET UNITYSDK_OFFSET(0x217C0670)
+#define AKUTILITIES_FIXSLASHES_1_OFFSET UNITYSDK_OFFSET(0x217C0470)
+#define AKUTILITIES_FIXSLASHES_OFFSET UNITYSDK_OFFSET(0x217C00B0)
 
-inline static constexpr unsigned int AkUtilities_TypeDefinitionIndex = 45927;
+inline static constexpr unsigned int AkUtilities_TypeDefinitionIndex = 46755;
 
 	class AkUtilities : public ::System::Object
 	{

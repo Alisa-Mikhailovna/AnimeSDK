@@ -4,12 +4,12 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SRF_JSON_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x200216A0)
-#define SRF_JSON_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x20021810)
+#define SRF_JSON_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x20F1CD10)
+#define SRF_JSON_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x20F1CE80)
 
 namespace SRF
 {
-	inline static constexpr unsigned int Json_TypeDefinitionIndex = 36283;
+	inline static constexpr unsigned int Json_TypeDefinitionIndex = 37041;
 
 	class Json : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class DDILGBNCFNM;
 
-#define PLFMKIDHJEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBB9B00)
+#define PLFMKIDHJEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA13D70)
 
-inline static constexpr unsigned int PLFMKIDHJEB_TypeDefinitionIndex = 44680;
+inline static constexpr unsigned int PLFMKIDHJEB_TypeDefinitionIndex = 45377;
 
 	class PLFMKIDHJEB : public ::System::Object
 	{

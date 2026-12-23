@@ -4,13 +4,13 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_MONOPAMUFACEEFFECTPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE2A77C0)
-#define RPG_CLIENT_MONOPAMUFACEEFFECTPLUGIN_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE2A7120)
-#define RPG_CLIENT_MONOPAMUFACEEFFECTPLUGIN_START_OFFSET UNITYSDK_OFFSET(0xE2A70E0)
+#define RPG_CLIENT_MONOPAMUFACEEFFECTPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEC5C680)
+#define RPG_CLIENT_MONOPAMUFACEEFFECTPLUGIN_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xEC5BFE0)
+#define RPG_CLIENT_MONOPAMUFACEEFFECTPLUGIN_START_OFFSET UNITYSDK_OFFSET(0xEC5BFA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoPamuFaceEffectPlugin_TypeDefinitionIndex = 70560;
+	inline static constexpr unsigned int MonoPamuFaceEffectPlugin_TypeDefinitionIndex = 71762;
 
 	class MonoPamuFaceEffectPlugin : public ::UnityEngine::MonoBehaviour
 	{

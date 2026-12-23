@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::InputSystem
 {
-	inline static constexpr unsigned int KeyboardType_TypeDefinitionIndex = 10107;
+	inline static constexpr unsigned int KeyboardType_TypeDefinitionIndex = 10236;
 
 	enum class KeyboardType : ::System::Int32
 	{

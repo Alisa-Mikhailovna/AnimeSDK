@@ -4,11 +4,11 @@
 namespace RPG::Client { class CameraDynamicOffset; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_CAMERAFIGHTSTATECASTERTOTARGETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD29A5A0)
+#define RPG_CLIENT_CAMERAFIGHTSTATECASTERTOTARGETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDBD1F20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraFightStateCasterToTargetConfig_TypeDefinitionIndex = 71534;
+	inline static constexpr unsigned int CameraFightStateCasterToTargetConfig_TypeDefinitionIndex = 72740;
 
 	class CameraFightStateCasterToTargetConfig : public ::RPG::Client::CameraFightStateCommonConfig
 	{

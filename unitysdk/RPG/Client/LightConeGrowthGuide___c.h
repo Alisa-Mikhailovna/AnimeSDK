@@ -5,25 +5,25 @@ class NHPAANINLPK;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_LIGHTCONEGROWTHGUIDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDDCB820)
-#define RPG_CLIENT_LIGHTCONEGROWTHGUIDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDDCB860)
-#define RPG_CLIENT_LIGHTCONEGROWTHGUIDE___C__GET_ISGROWABLE_B__2_0_OFFSET UNITYSDK_OFFSET(0xDDCB870)
+#define RPG_CLIENT_LIGHTCONEGROWTHGUIDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE770AE0)
+#define RPG_CLIENT_LIGHTCONEGROWTHGUIDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE770B20)
+#define RPG_CLIENT_LIGHTCONEGROWTHGUIDE___C__GET_ISGROWABLE_B__2_0_OFFSET UNITYSDK_OFFSET(0xE770B30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeGrowthGuide___c_TypeDefinitionIndex = 67467;
+	inline static constexpr unsigned int LightConeGrowthGuide___c_TypeDefinitionIndex = 68659;
 
 	class LightConeGrowthGuide___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x28120);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x31550);
 		}
 
 		static ::System::Predicate_1<::NHPAANINLPK*>** StaticGet___9__2_0()
 		{
-			return (::System::Predicate_1<::NHPAANINLPK*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x28128);
+			return (::System::Predicate_1<::NHPAANINLPK*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x31558);
 		}
 
 		static ::System::Void _cctor()

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define DACFIOIMGBK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A7CB0)
-#define DACFIOIMGBK_GET_RETURNVALUE_OFFSET UNITYSDK_OFFSET(0x1D5A7CC0)
+#define DACFIOIMGBK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E7000)
+#define DACFIOIMGBK_GET_RETURNVALUE_OFFSET UNITYSDK_OFFSET(0x1E3E7010)
 
-inline static constexpr unsigned int DACFIOIMGBK_TypeDefinitionIndex = 5086;
+inline static constexpr unsigned int DACFIOIMGBK_TypeDefinitionIndex = 5098;
 
 	class DACFIOIMGBK : public ::System::Attribute
 	{

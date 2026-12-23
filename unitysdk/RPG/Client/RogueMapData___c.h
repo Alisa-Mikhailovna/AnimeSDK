@@ -5,31 +5,31 @@ namespace RPG::Client { class RogueSiteData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_ROGUEMAPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9F39C0)
-#define RPG_CLIENT_ROGUEMAPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9F3A00)
-#define RPG_CLIENT_ROGUEMAPDATA___C__GETBRANCHTOTALNUM_B__10_0_OFFSET UNITYSDK_OFFSET(0xE9F3A80)
-#define RPG_CLIENT_ROGUEMAPDATA___C__GETSTARTROGUESITEDATA_B__5_0_OFFSET UNITYSDK_OFFSET(0xE9F3A10)
+#define RPG_CLIENT_ROGUEMAPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF3B0BB0)
+#define RPG_CLIENT_ROGUEMAPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B0BF0)
+#define RPG_CLIENT_ROGUEMAPDATA___C__GETBRANCHTOTALNUM_B__10_0_OFFSET UNITYSDK_OFFSET(0xF3B0C70)
+#define RPG_CLIENT_ROGUEMAPDATA___C__GETSTARTROGUESITEDATA_B__5_0_OFFSET UNITYSDK_OFFSET(0xF3B0C00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueMapData___c_TypeDefinitionIndex = 69404;
+	inline static constexpr unsigned int RogueMapData___c_TypeDefinitionIndex = 70605;
 
 	class RogueMapData___c : public ::System::Object
 	{
 	public:
 		static ::System::Predicate_1<::RPG::Client::RogueSiteData*>** StaticGet___9__10_0()
 		{
-			return (::System::Predicate_1<::RPG::Client::RogueSiteData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D7C0);
+			return (::System::Predicate_1<::RPG::Client::RogueSiteData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E460);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D7C8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E468);
 		}
 
 		static ::System::Predicate_1<::RPG::Client::RogueSiteData*>** StaticGet___9__5_0()
 		{
-			return (::System::Predicate_1<::RPG::Client::RogueSiteData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D7D0);
+			return (::System::Predicate_1<::RPG::Client::RogueSiteData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E470);
 		}
 
 		static ::System::Void _cctor()

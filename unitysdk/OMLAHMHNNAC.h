@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableBattleOnAttacked; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OMLAHMHNNAC_CTOR_OFFSET UNITYSDK_OFFSET(0xC82E960)
-#define OMLAHMHNNAC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC82E990)
+#define OMLAHMHNNAC_CTOR_OFFSET UNITYSDK_OFFSET(0xD030E80)
+#define OMLAHMHNNAC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD030EB0)
 
-inline static constexpr unsigned int OMLAHMHNNAC_TypeDefinitionIndex = 59341;
+inline static constexpr unsigned int OMLAHMHNNAC_TypeDefinitionIndex = 60475;
 
 	class OMLAHMHNNAC
 	{

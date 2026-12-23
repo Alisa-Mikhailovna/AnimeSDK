@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define MKANBGPNGOH___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC240AC0)
-#define MKANBGPNGOH___C__DISPLAYCLASS13_0___PLAYDAMAGEHITSOUND_B__0_OFFSET UNITYSDK_OFFSET(0xC240E70)
+#define MKANBGPNGOH___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC9D01B0)
+#define MKANBGPNGOH___C__DISPLAYCLASS13_0___PLAYDAMAGEHITSOUND_B__0_OFFSET UNITYSDK_OFFSET(0xC9D0560)
 
-inline static constexpr unsigned int MKANBGPNGOH___c__DisplayClass13_0_TypeDefinitionIndex = 55019;
+inline static constexpr unsigned int MKANBGPNGOH___c__DisplayClass13_0_TypeDefinitionIndex = 56148;
 
 	class MKANBGPNGOH___c__DisplayClass13_0 : public ::System::Object
 	{

@@ -6,12 +6,12 @@ namespace RPG::GameCore { class SkillTreePointPreset; }
 namespace RPG::GameCore { class SkillTreePointPresetConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SKILLTREEPOINTPRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED022B0)
-#define RPG_GAMECORE_SKILLTREEPOINTPRESETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED02150)
+#define RPG_GAMECORE_SKILLTREEPOINTPRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC49CF0)
+#define RPG_GAMECORE_SKILLTREEPOINTPRESETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC49B90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillTreePointPresetConfig_TypeDefinitionIndex = 18299;
+	inline static constexpr unsigned int SkillTreePointPresetConfig_TypeDefinitionIndex = 18919;
 
 	class SkillTreePointPresetConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EntityVisiableInfo; }
 
-#define RPG_GAMECORE_ENTITYVISIABLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8874E0)
-#define RPG_GAMECORE_ENTITYVISIABLEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8873F0)
+#define RPG_GAMECORE_ENTITYVISIABLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F71C660)
+#define RPG_GAMECORE_ENTITYVISIABLEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F71C540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityVisiableInfo_TypeDefinitionIndex = 22244;
+	inline static constexpr unsigned int EntityVisiableInfo_TypeDefinitionIndex = 22891;
 
 	class EntityVisiableInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarSourceConfigRow; }
 
-#define RPG_GAMECORE_AVATARSOURCECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6511F0)
-#define RPG_GAMECORE_AVATARSOURCECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E651100)
+#define RPG_GAMECORE_AVATARSOURCECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EBA60)
+#define RPG_GAMECORE_AVATARSOURCECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4EB970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarSourceConfigRow_TypeDefinitionIndex = 10956;
+	inline static constexpr unsigned int AvatarSourceConfigRow_TypeDefinitionIndex = 11248;
 
 	class AvatarSourceConfigRow : public ::System::Object
 	{

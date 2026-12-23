@@ -6,10 +6,10 @@ class CONJABFPPOD;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define CONJABFPPOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEDE540)
-#define CONJABFPPOD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEDE430)
+#define CONJABFPPOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD93AA0)
+#define CONJABFPPOD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD93990)
 
-inline static constexpr unsigned int CONJABFPPOD_TypeDefinitionIndex = 11595;
+inline static constexpr unsigned int CONJABFPPOD_TypeDefinitionIndex = 11958;
 
 	class CONJABFPPOD : public ::System::Object
 	{

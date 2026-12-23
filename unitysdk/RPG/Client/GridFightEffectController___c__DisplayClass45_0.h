@@ -8,22 +8,22 @@ namespace System { class Action; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS45_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB6B80)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS45_0__PLAYASTROPOLISSHOPTOASTEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDAB6B90)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS45_0__PLAYASTROPOLISSHOPTOASTEFFECT_B__1_OFFSET UNITYSDK_OFFSET(0xDAB6C60)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS45_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE436DE0)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS45_0__PLAYASTROPOLISSHOPTOASTEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE440650)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS45_0__PLAYASTROPOLISSHOPTOASTEFFECT_B__1_OFFSET UNITYSDK_OFFSET(0xE440720)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass45_0_TypeDefinitionIndex = 65975;
+	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass45_0_TypeDefinitionIndex = 67163;
 
 	class GridFightEffectController___c__DisplayClass45_0 : public ::System::Object
 	{
 	public:
 		::System::Action* onFinish; // 0x10
-		::System::Action* onShopBtnActive; // 0x18
-		::RPG::Client::GridFightEffectController* __4__this; // 0x20
+		::System::Action_1<::System::String*>* onAnimationTrigger; // 0x18
+		::System::Action* onShopBtnActive; // 0x20
 		::RPG::Client::GridFightParticleEffect* effect; // 0x28
-		::System::Action_1<::System::String*>* onAnimationTrigger; // 0x30
+		::RPG::Client::GridFightEffectController* __4__this; // 0x30
 		::RPG::Client::MonoAnimationTrigger* animationTrigger; // 0x38
 		::System::Void _ctor()
 		{

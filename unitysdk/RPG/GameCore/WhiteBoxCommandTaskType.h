@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WhiteBoxCommandTaskType_TypeDefinitionIndex = 10537;
+	inline static constexpr unsigned int WhiteBoxCommandTaskType_TypeDefinitionIndex = 10828;
 
 	enum class WhiteBoxCommandTaskType : ::System::Int32
 	{

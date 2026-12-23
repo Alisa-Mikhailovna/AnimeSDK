@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/ReadOnlyMemory_1.h"
 
-#define PGOGABMCDCF_CTOR_OFFSET UNITYSDK_OFFSET(0xEAC00)
+#define PGOGABMCDCF_CTOR_OFFSET UNITYSDK_OFFSET(0xEF1F0)
 
-inline static constexpr unsigned int PGOGABMCDCF_TypeDefinitionIndex = 37817;
+inline static constexpr unsigned int PGOGABMCDCF_TypeDefinitionIndex = 38477;
 
 	struct alignas(8) PGOGABMCDCF
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AudioGameState_TypeDefinitionIndex = 16541;
+	inline static constexpr unsigned int AudioGameState_TypeDefinitionIndex = 16972;
 
 	enum class AudioGameState : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 namespace RPG::CustomRP { class LensFlareElement; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LENSFLAREPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0xDDC4B80)
+#define RPG_CLIENT_LENSFLAREPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0xE769DF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LensFlareProfile_TypeDefinitionIndex = 72134;
+	inline static constexpr unsigned int LensFlareProfile_TypeDefinitionIndex = 73347;
 
 	class LensFlareProfile : public ::UnityEngine::ScriptableObject
 	{

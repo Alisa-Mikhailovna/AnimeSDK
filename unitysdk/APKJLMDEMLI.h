@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define APKJLMDEMLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D724070)
+#define APKJLMDEMLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E566F10)
 
-inline static constexpr unsigned int APKJLMDEMLI_TypeDefinitionIndex = 38224;
+inline static constexpr unsigned int APKJLMDEMLI_TypeDefinitionIndex = 38884;
 
 	class APKJLMDEMLI : public ::System::Object
 	{

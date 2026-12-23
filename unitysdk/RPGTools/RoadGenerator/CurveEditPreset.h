@@ -3,11 +3,11 @@
 #include "unitysdk/RPGTools/RoadGenerator/CurveEditPreset_CurveCreateParam.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPGTOOLS_ROADGENERATOR_CURVEEDITPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0xF379480)
+#define RPGTOOLS_ROADGENERATOR_CURVEEDITPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0xFD4CDB0)
 
 namespace RPGTools::RoadGenerator
 {
-	inline static constexpr unsigned int CurveEditPreset_TypeDefinitionIndex = 49909;
+	inline static constexpr unsigned int CurveEditPreset_TypeDefinitionIndex = 50771;
 
 	class CurveEditPreset : public ::UnityEngine::MonoBehaviour
 	{

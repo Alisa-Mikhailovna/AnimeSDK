@@ -6,11 +6,11 @@ namespace UnityEngine::Rendering { class FloatParameter; }
 namespace UnityEngine::Rendering { class TextureParameter; }
 namespace UnityEngine::Rendering { class Vector2Parameter; }
 
-#define RPG_CUSTOMRP_RPGADDITIONALCOLORGRADING_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDE38D0)
+#define RPG_CUSTOMRP_RPGADDITIONALCOLORGRADING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC4B5C0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGAdditionalColorGrading_TypeDefinitionIndex = 38711;
+	inline static constexpr unsigned int RPGAdditionalColorGrading_TypeDefinitionIndex = 39371;
 
 	class RPGAdditionalColorGrading : public ::RPG::CustomRP::CustomVolumeComponent
 	{

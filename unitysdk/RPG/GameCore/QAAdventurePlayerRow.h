@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class QAAdventurePlayerRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_QAADVENTUREPLAYERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB769B0)
-#define RPG_GAMECORE_QAADVENTUREPLAYERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB76720)
+#define RPG_GAMECORE_QAADVENTUREPLAYERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4E7D0)
+#define RPG_GAMECORE_QAADVENTUREPLAYERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA4E540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int QAAdventurePlayerRow_TypeDefinitionIndex = 19251;
+	inline static constexpr unsigned int QAAdventurePlayerRow_TypeDefinitionIndex = 19872;
 
 	class QAAdventurePlayerRow : public ::RPG::GameCore::JsonConfig
 	{

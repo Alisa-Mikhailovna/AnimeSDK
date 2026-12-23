@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/CharacterMotionFlag.h"
 
-inline static constexpr unsigned int ILONCCDHCFN_TypeDefinitionIndex = 53520;
+inline static constexpr unsigned int ILONCCDHCFN_TypeDefinitionIndex = 54633;
 
 	struct alignas(4) ILONCCDHCFN
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PetMarble
 {
-	inline static constexpr unsigned int PetMarbleGameAreaUsage_TypeDefinitionIndex = 76866;
+	inline static constexpr unsigned int PetMarbleGameAreaUsage_TypeDefinitionIndex = 78110;
 
 	enum class PetMarbleGameAreaUsage : ::System::Int32
 	{

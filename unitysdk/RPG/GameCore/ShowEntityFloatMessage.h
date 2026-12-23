@@ -9,13 +9,13 @@ namespace RPG::GameCore { class ShowEntityFloatMessage; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWENTITYFLOATMESSAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECECFF0)
-#define RPG_GAMECORE_SHOWENTITYFLOATMESSAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECED010)
-#define RPG_GAMECORE_SHOWENTITYFLOATMESSAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECECFB0)
+#define RPG_GAMECORE_SHOWENTITYFLOATMESSAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC34970)
+#define RPG_GAMECORE_SHOWENTITYFLOATMESSAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC34990)
+#define RPG_GAMECORE_SHOWENTITYFLOATMESSAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC34930)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowEntityFloatMessage_TypeDefinitionIndex = 22893;
+	inline static constexpr unsigned int ShowEntityFloatMessage_TypeDefinitionIndex = 23541;
 
 	class ShowEntityFloatMessage : public ::RPG::GameCore::TaskConfig
 	{

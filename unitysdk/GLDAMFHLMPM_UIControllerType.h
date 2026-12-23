@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GLDAMFHLMPM_UIControllerType_TypeDefinitionIndex = 61133;
+inline static constexpr unsigned int GLDAMFHLMPM_UIControllerType_TypeDefinitionIndex = 62270;
 
 	enum class GLDAMFHLMPM_UIControllerType : ::System::Int32
 	{

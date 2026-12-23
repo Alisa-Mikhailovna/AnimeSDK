@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define DGPNFAOEGNK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBECFE0)
+#define DGPNFAOEGNK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5CDB0)
 
-inline static constexpr unsigned int DGPNFAOEGNK_TypeDefinitionIndex = 44866;
+inline static constexpr unsigned int DGPNFAOEGNK_TypeDefinitionIndex = 45563;
 
 	class DGPNFAOEGNK : public ::System::Object
 	{

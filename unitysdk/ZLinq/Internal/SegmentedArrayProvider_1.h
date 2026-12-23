@@ -5,7 +5,7 @@
 
 namespace ZLinq::Internal
 {
-	inline static constexpr unsigned int SegmentedArrayProvider_1_TypeDefinitionIndex = 6159;
+	inline static constexpr unsigned int SegmentedArrayProvider_1_TypeDefinitionIndex = 6172;
 
 	template <typename T>
 	struct alignas(8) SegmentedArrayProvider_1

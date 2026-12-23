@@ -5,9 +5,9 @@
 namespace EnviromentSystem { class EnviromentClip_OnEnvironmentClipLoadDelegate; }
 namespace EnviromentSystem { class EnviromentProfile; }
 
-#define HGEFPDEGLEN_CTOR_OFFSET UNITYSDK_OFFSET(0x16BDEAD0)
+#define HGEFPDEGLEN_CTOR_OFFSET UNITYSDK_OFFSET(0x17752C20)
 
-inline static constexpr unsigned int HGEFPDEGLEN_TypeDefinitionIndex = 71740;
+inline static constexpr unsigned int HGEFPDEGLEN_TypeDefinitionIndex = 72951;
 
 	class HGEFPDEGLEN : public ::System::Object
 	{

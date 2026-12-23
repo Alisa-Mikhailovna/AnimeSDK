@@ -4,10 +4,10 @@
 class MICBPNMPEFP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DHBCOBNPOAH_CTOR_OFFSET UNITYSDK_OFFSET(0xF435150)
-#define DHBCOBNPOAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF435230)
+#define DHBCOBNPOAH_CTOR_OFFSET UNITYSDK_OFFSET(0x1037DC10)
+#define DHBCOBNPOAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1037DCF0)
 
-inline static constexpr unsigned int DHBCOBNPOAH_TypeDefinitionIndex = 55039;
+inline static constexpr unsigned int DHBCOBNPOAH_TypeDefinitionIndex = 56168;
 
 	class DHBCOBNPOAH
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_UICAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D199780)
+#define MIHOYO_SDK_UICAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFE5A90)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UICameraConfig_TypeDefinitionIndex = 7940;
+	inline static constexpr unsigned int UICameraConfig_TypeDefinitionIndex = 7983;
 
 	class UICameraConfig : public ::System::Object
 	{

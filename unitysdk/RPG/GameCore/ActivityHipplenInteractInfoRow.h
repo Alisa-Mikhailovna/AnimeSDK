@@ -7,20 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityHipplenInteractInfoRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYHIPPLENINTERACTINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E576440)
-#define RPG_GAMECORE_ACTIVITYHIPPLENINTERACTINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E576110)
+#define RPG_GAMECORE_ACTIVITYHIPPLENINTERACTINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F410E70)
+#define RPG_GAMECORE_ACTIVITYHIPPLENINTERACTINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F410B40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHipplenInteractInfoRow_TypeDefinitionIndex = 11710;
+	inline static constexpr unsigned int ActivityHipplenInteractInfoRow_TypeDefinitionIndex = 12073;
 
 	class ActivityHipplenInteractInfoRow : public ::System::Object
 	{
 	public:
-		::System::String* IconPath; // 0x10
+		::System::String* JsonConfigPath; // 0x10
 		::Il2CppArray<::System::UInt32>* PropIDList; // 0x18
-		::System::String* JsonConfigPath; // 0x20
-		::System::String* PrefabPath; // 0x28
+		::System::String* PrefabPath; // 0x20
+		::System::String* IconPath; // 0x28
 		::RPG::Client::TextID Hint; // 0x30
 		::RPG::GameCore::HipplenInteractType Type; // 0x40
 		::System::Byte _padding0[0x4];

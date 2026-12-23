@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelSmartObjectCommonPointInfo; }
 
-#define RPG_GAMECORE_LEVELSMARTOBJECTCOMMONPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0F240)
-#define RPG_GAMECORE_LEVELSMARTOBJECTCOMMONPOINTINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA0F040)
+#define RPG_GAMECORE_LEVELSMARTOBJECTCOMMONPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B8F80)
+#define RPG_GAMECORE_LEVELSMARTOBJECTCOMMONPOINTINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B8D80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelSmartObjectCommonPointInfo_TypeDefinitionIndex = 17539;
+	inline static constexpr unsigned int LevelSmartObjectCommonPointInfo_TypeDefinitionIndex = 18158;
 
 	class LevelSmartObjectCommonPointInfo : public ::RPG::GameCore::JsonConfig
 	{

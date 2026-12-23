@@ -4,10 +4,10 @@ class CEGJADNLKED;
 namespace RPG::GameCore { class ST_ByFoundSmartObject; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPJBFKCEENA_CTOR_OFFSET UNITYSDK_OFFSET(0x1684C6A0)
-#define FPJBFKCEENA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1684C760)
+#define FPJBFKCEENA_CTOR_OFFSET UNITYSDK_OFFSET(0x1734B120)
+#define FPJBFKCEENA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1734B1E0)
 
-inline static constexpr unsigned int FPJBFKCEENA_TypeDefinitionIndex = 53297;
+inline static constexpr unsigned int FPJBFKCEENA_TypeDefinitionIndex = 54410;
 
 	class FPJBFKCEENA
 	{

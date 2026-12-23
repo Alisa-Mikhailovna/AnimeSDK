@@ -3,10 +3,10 @@
 class NABOEBEOBDB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MNINIONBJNK_CTOR_OFFSET UNITYSDK_OFFSET(0xC2CA560)
-#define MNINIONBJNK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2CA590)
+#define MNINIONBJNK_CTOR_OFFSET UNITYSDK_OFFSET(0xCA61EA0)
+#define MNINIONBJNK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA61ED0)
 
-inline static constexpr unsigned int MNINIONBJNK_TypeDefinitionIndex = 59468;
+inline static constexpr unsigned int MNINIONBJNK_TypeDefinitionIndex = 60602;
 
 	class MNINIONBJNK
 	{

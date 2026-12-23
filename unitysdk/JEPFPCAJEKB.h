@@ -3,10 +3,10 @@
 class GLFJJMLOPMO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JEPFPCAJEKB_CTOR_OFFSET UNITYSDK_OFFSET(0xB98C4D0)
-#define JEPFPCAJEKB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB98C500)
+#define JEPFPCAJEKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC0700C0)
+#define JEPFPCAJEKB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0700F0)
 
-inline static constexpr unsigned int JEPFPCAJEKB_TypeDefinitionIndex = 55048;
+inline static constexpr unsigned int JEPFPCAJEKB_TypeDefinitionIndex = 56177;
 
 	class JEPFPCAJEKB
 	{

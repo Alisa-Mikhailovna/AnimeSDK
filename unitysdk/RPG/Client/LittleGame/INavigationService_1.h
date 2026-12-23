@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int INavigationService_1_TypeDefinitionIndex = 43392;
+	inline static constexpr unsigned int INavigationService_1_TypeDefinitionIndex = 44040;
 
 	template <typename T>
 	class INavigationService_1

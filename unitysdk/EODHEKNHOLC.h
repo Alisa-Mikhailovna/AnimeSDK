@@ -7,21 +7,20 @@ class EODHEKNHOLC;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define EODHEKNHOLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF882B0)
-#define EODHEKNHOLC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF88010)
+#define EODHEKNHOLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE045F0)
+#define EODHEKNHOLC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE04350)
 
-inline static constexpr unsigned int EODHEKNHOLC_TypeDefinitionIndex = 14091;
+inline static constexpr unsigned int EODHEKNHOLC_TypeDefinitionIndex = 14457;
 
 	class EODHEKNHOLC : public ::System::Object
 	{
 	public:
-		::System::String* EEIEODMEMFI; // 0x10
-		::System::String* ODLDEEANNCM; // 0x18
-		::RPG::GameCore::LimaoNewsContentType MMNJODIJPOE; // 0x20
-		::System::UInt32 DFFLADLLADD; // 0x24
-		::System::UInt32 DGLJLJEHNNB; // 0x28
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID ANECPHCPLPP; // 0x30
+		::System::String* ODLDEEANNCM; // 0x10
+		::System::String* EEIEODMEMFI; // 0x18
+		::RPG::Client::TextID ANECPHCPLPP; // 0x20
+		::RPG::GameCore::LimaoNewsContentType MMNJODIJPOE; // 0x30
+		::System::UInt32 DFFLADLLADD; // 0x34
+		::System::UInt32 DGLJLJEHNNB; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EODHEKNHOLC_CTOR_OFFSET))(this);

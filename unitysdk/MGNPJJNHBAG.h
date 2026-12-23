@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MGNPJJNHBAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1DD0B0)
-#define MGNPJJNHBAG_KLAMOIEIAIO_OFFSET UNITYSDK_OFFSET(0xC1DD000)
+#define MGNPJJNHBAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC964BB0)
+#define MGNPJJNHBAG_KLAMOIEIAIO_OFFSET UNITYSDK_OFFSET(0xC964B00)
 
-inline static constexpr unsigned int MGNPJJNHBAG_TypeDefinitionIndex = 83118;
+inline static constexpr unsigned int MGNPJJNHBAG_TypeDefinitionIndex = 85026;
 
 	class MGNPJJNHBAG : public ::System::Object
 	{

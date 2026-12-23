@@ -2,34 +2,35 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/CustomRP/CustomLightQualityFilter.h"
 #include "unitysdk/ScenenLightManager/FadingState.h"
-class MLLBMBEIAAB_CNLBPFJAGJO;
+class MLLBMBEIAAB_CLMBAHMFGLB;
 namespace ScenenLightManager { class BaseComponentExportData; }
 namespace UnityEngine { class GameObject; }
 
-#define IFJLINPEJDM_CTOR_OFFSET UNITYSDK_OFFSET(0x16E8CD10)
-#define IFJLINPEJDM_GETQUALITYFILTER_OFFSET UNITYSDK_OFFSET(0x16E8D020)
-#define IFJLINPEJDM_GETTYPEID_OFFSET UNITYSDK_OFFSET(0x16E8D070)
-#define IFJLINPEJDM_HDFDHLOKCIB_OFFSET UNITYSDK_OFFSET(0x16E8CE70)
-#define IFJLINPEJDM_ONOBJECTENABLE_OFFSET UNITYSDK_OFFSET(0x16E8D100)
-#define IFJLINPEJDM_ONRELEASE_OFFSET UNITYSDK_OFFSET(0x16E8D0C0)
-#define IFJLINPEJDM_ONSCENELIGHTFADING_OFFSET UNITYSDK_OFFSET(0x16E8CEB0)
-#define IFJLINPEJDM_UNSERIALIZEASYNC_OFFSET UNITYSDK_OFFSET(0x16E8CD20)
+#define IFJLINPEJDM_CTOR_OFFSET UNITYSDK_OFFSET(0x17A1A670)
+#define IFJLINPEJDM_GETQUALITYFILTER_OFFSET UNITYSDK_OFFSET(0x17A1AAE0)
+#define IFJLINPEJDM_GETTYPEID_OFFSET UNITYSDK_OFFSET(0x17A1AB30)
+#define IFJLINPEJDM_HDFDHLOKCIB_OFFSET UNITYSDK_OFFSET(0x17A1A930)
+#define IFJLINPEJDM_ONOBJECTENABLE_OFFSET UNITYSDK_OFFSET(0x17A1ABC0)
+#define IFJLINPEJDM_ONRELEASE_OFFSET UNITYSDK_OFFSET(0x17A1AB80)
+#define IFJLINPEJDM_ONSCENELIGHTFADING_OFFSET UNITYSDK_OFFSET(0x17A1A970)
+#define IFJLINPEJDM_UNSERIALIZEASYNC_OFFSET UNITYSDK_OFFSET(0x17A1A680)
 
-inline static constexpr unsigned int IFJLINPEJDM_TypeDefinitionIndex = 50124;
+inline static constexpr unsigned int IFJLINPEJDM_TypeDefinitionIndex = 50981;
 
 	class IFJLINPEJDM
 	{
 	public:
-		::System::Single CCIDCHOPEJO; // 0x40
-		::System::Boolean GIKNGLNMPOO; // 0x44
+		::System::Boolean GIKNGLNMPOO; // 0x40
+		::System::Byte _padding0[0x3];
+		::System::Single CCIDCHOPEJO; // 0x44
 		::System::Void _ctor(::UnityEngine::GameObject* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + IFJLINPEJDM_CTOR_OFFSET))(this, a1);
 		}
 
-		::System::Void UnserializeAsync(::MLLBMBEIAAB_CNLBPFJAGJO* a1, ::ScenenLightManager::BaseComponentExportData* a2)
+		::System::Void UnserializeAsync(::MLLBMBEIAAB_CLMBAHMFGLB* a1, ::ScenenLightManager::BaseComponentExportData* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::MLLBMBEIAAB_CNLBPFJAGJO*, ::ScenenLightManager::BaseComponentExportData*))((::PBYTE)hIl2Cpp + IFJLINPEJDM_UNSERIALIZEASYNC_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::MLLBMBEIAAB_CLMBAHMFGLB*, ::ScenenLightManager::BaseComponentExportData*))((::PBYTE)hIl2Cpp + IFJLINPEJDM_UNSERIALIZEASYNC_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void HDFDHLOKCIB()

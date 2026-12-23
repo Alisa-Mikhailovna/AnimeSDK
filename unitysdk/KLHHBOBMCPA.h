@@ -3,7 +3,7 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector3.h"
 
-inline static constexpr unsigned int KLHHBOBMCPA_TypeDefinitionIndex = 6253;
+inline static constexpr unsigned int KLHHBOBMCPA_TypeDefinitionIndex = 6266;
 
 	struct alignas(4) KLHHBOBMCPA
 	{

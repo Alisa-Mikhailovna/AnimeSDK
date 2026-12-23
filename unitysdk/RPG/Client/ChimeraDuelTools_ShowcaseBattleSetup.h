@@ -8,20 +8,20 @@ namespace RPG::Client::LittleGame::ChimeraDuel { class ChimeraDuelChimeraCache; 
 namespace RPG::GameCore { class DynamicValue; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CHIMERADUELTOOLS_SHOWCASEBATTLESETUP_CREATE_OFFSET UNITYSDK_OFFSET(0xD4A76D0)
-#define RPG_CLIENT_CHIMERADUELTOOLS_SHOWCASEBATTLESETUP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4A7F50)
-#define RPG_CLIENT_CHIMERADUELTOOLS_SHOWCASEBATTLESETUP__CREATE_G__LOADPRESETCHIMERAS_3_0_OFFSET UNITYSDK_OFFSET(0xD4A7DC0)
+#define RPG_CLIENT_CHIMERADUELTOOLS_SHOWCASEBATTLESETUP_CREATE_OFFSET UNITYSDK_OFFSET(0xDDE2AD0)
+#define RPG_CLIENT_CHIMERADUELTOOLS_SHOWCASEBATTLESETUP_CTOR_OFFSET UNITYSDK_OFFSET(0xDDE3330)
+#define RPG_CLIENT_CHIMERADUELTOOLS_SHOWCASEBATTLESETUP__CREATE_G__LOADPRESETCHIMERAS_3_0_OFFSET UNITYSDK_OFFSET(0xDDE31A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraDuelTools_ShowcaseBattleSetup_TypeDefinitionIndex = 64748;
+	inline static constexpr unsigned int ChimeraDuelTools_ShowcaseBattleSetup_TypeDefinitionIndex = 65932;
 
 	class ChimeraDuelTools_ShowcaseBattleSetup : public ::System::Object
 	{
 	public:
 		::KKIPKCDNPLE* BattleSetup; // 0x10
-		::System::UInt32 AllyRankLevel; // 0x18
-		::System::UInt32 EnemyRankLevel; // 0x1C
+		::System::UInt32 EnemyRankLevel; // 0x18
+		::System::UInt32 AllyRankLevel; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHIMERADUELTOOLS_SHOWCASEBATTLESETUP_CTOR_OFFSET))(this);

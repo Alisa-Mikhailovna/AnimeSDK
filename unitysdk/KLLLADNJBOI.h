@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/NPCBodySize.h"
 namespace RPG::Client { class CharacterRootMotionBakedData; }
 
-#define KLLLADNJBOI_CTOR_OFFSET UNITYSDK_OFFSET(0xBD79DF0)
-#define KLLLADNJBOI_KFNNNEBIFLL_OFFSET UNITYSDK_OFFSET(0xBD79C80)
+#define KLLLADNJBOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC47D2F0)
+#define KLLLADNJBOI_KFNNNEBIFLL_OFFSET UNITYSDK_OFFSET(0xC47D160)
 
-inline static constexpr unsigned int KLLLADNJBOI_TypeDefinitionIndex = 54787;
+inline static constexpr unsigned int KLLLADNJBOI_TypeDefinitionIndex = 55916;
 
 	class KLLLADNJBOI : public ::LPCLNJFNJCL
 	{

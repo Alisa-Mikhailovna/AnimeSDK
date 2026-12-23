@@ -9,13 +9,13 @@ namespace RPG::GameCore { class SortByModifierValue; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SORTBYMODIFIERVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED035E0)
-#define RPG_GAMECORE_SORTBYMODIFIERVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED035F0)
-#define RPG_GAMECORE_SORTBYMODIFIERVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED035A0)
+#define RPG_GAMECORE_SORTBYMODIFIERVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4B030)
+#define RPG_GAMECORE_SORTBYMODIFIERVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC4B040)
+#define RPG_GAMECORE_SORTBYMODIFIERVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC4AFF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SortByModifierValue_TypeDefinitionIndex = 18422;
+	inline static constexpr unsigned int SortByModifierValue_TypeDefinitionIndex = 19042;
 
 	class SortByModifierValue : public ::RPG::GameCore::BaseSortConfig
 	{

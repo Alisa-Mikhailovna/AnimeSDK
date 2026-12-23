@@ -4,9 +4,9 @@
 #include "unitysdk/OIDGABHGFKB.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define IJKOIMBPFNI_EXECUTE_OFFSET UNITYSDK_OFFSET(0x30579B0)
+#define IJKOIMBPFNI_EXECUTE_OFFSET UNITYSDK_OFFSET(0x11540)
 
-inline static constexpr unsigned int IJKOIMBPFNI_TypeDefinitionIndex = 75850;
+inline static constexpr unsigned int IJKOIMBPFNI_TypeDefinitionIndex = 77081;
 
 	struct alignas(8) IJKOIMBPFNI
 	{

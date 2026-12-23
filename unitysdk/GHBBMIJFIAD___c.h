@@ -4,18 +4,18 @@
 class GHBBMIJFIAD;
 namespace System { class Object; }
 
-#define GHBBMIJFIAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F772A80)
-#define GHBBMIJFIAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F772AC0)
-#define GHBBMIJFIAD___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F772AD0)
+#define GHBBMIJFIAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20643830)
+#define GHBBMIJFIAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20643870)
+#define GHBBMIJFIAD___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20643880)
 
-inline static constexpr unsigned int GHBBMIJFIAD___c_TypeDefinitionIndex = 31229;
+inline static constexpr unsigned int GHBBMIJFIAD___c_TypeDefinitionIndex = 31987;
 
 	class GHBBMIJFIAD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF120);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AA40);
 		}
 
 		static ::System::Void _cctor()

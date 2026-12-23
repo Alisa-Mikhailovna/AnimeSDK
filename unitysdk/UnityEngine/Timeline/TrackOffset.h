@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TrackOffset_TypeDefinitionIndex = 39706;
+	inline static constexpr unsigned int TrackOffset_TypeDefinitionIndex = 40365;
 
 	enum class TrackOffset : ::System::Int32
 	{

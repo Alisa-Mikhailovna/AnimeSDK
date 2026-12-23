@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class Sprite; }
 
-#define MIHOYO_SDK_CONSOLE_CONSOLEBUTTONIMAGE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1CE161A0)
-#define MIHOYO_SDK_CONSOLE_CONSOLEBUTTONIMAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE164B0)
+#define MIHOYO_SDK_CONSOLE_CONSOLEBUTTONIMAGE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DC35A80)
+#define MIHOYO_SDK_CONSOLE_CONSOLEBUTTONIMAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC35DC0)
 
 namespace MiHoYo::SDK::Console
 {
-	inline static constexpr unsigned int ConsoleButtonImage_TypeDefinitionIndex = 9012;
+	inline static constexpr unsigned int ConsoleButtonImage_TypeDefinitionIndex = 9119;
 
 	class ConsoleButtonImage : public ::UnityEngine::MonoBehaviour
 	{

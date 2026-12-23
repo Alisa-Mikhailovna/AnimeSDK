@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropInitDayOfWeekAction; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HKBLDCPIMMB_CTOR_OFFSET UNITYSDK_OFFSET(0x16C90300)
-#define HKBLDCPIMMB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C904A0)
+#define HKBLDCPIMMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1780BB10)
+#define HKBLDCPIMMB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1780BB40)
 
-inline static constexpr unsigned int HKBLDCPIMMB_TypeDefinitionIndex = 54337;
+inline static constexpr unsigned int HKBLDCPIMMB_TypeDefinitionIndex = 55466;
 
 	class HKBLDCPIMMB
 	{

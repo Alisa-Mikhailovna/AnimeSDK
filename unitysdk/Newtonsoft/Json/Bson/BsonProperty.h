@@ -4,19 +4,19 @@
 namespace Newtonsoft::Json::Bson { class BsonString; }
 namespace Newtonsoft::Json::Bson { class BsonToken; }
 
-#define NEWTONSOFT_JSON_BSON_BSONPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4FD430)
-#define NEWTONSOFT_JSON_BSON_BSONPROPERTY_SET_NAME_OFFSET UNITYSDK_OFFSET(0x1D4FD660)
-#define NEWTONSOFT_JSON_BSON_BSONPROPERTY_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x1D4FD670)
+#define NEWTONSOFT_JSON_BSON_BSONPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E33C460)
+#define NEWTONSOFT_JSON_BSON_BSONPROPERTY_SET_NAME_OFFSET UNITYSDK_OFFSET(0x1E33C690)
+#define NEWTONSOFT_JSON_BSON_BSONPROPERTY_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x1E33C6A0)
 
 namespace Newtonsoft::Json::Bson
 {
-	inline static constexpr unsigned int BsonProperty_TypeDefinitionIndex = 9866;
+	inline static constexpr unsigned int BsonProperty_TypeDefinitionIndex = 9995;
 
 	class BsonProperty : public ::System::Object
 	{
 	public:
-		::Newtonsoft::Json::Bson::BsonToken* _Value_k__BackingField; // 0x10
-		::Newtonsoft::Json::Bson::BsonString* _Name_k__BackingField; // 0x18
+		::Newtonsoft::Json::Bson::BsonString* _Name_k__BackingField; // 0x10
+		::Newtonsoft::Json::Bson::BsonToken* _Value_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEWTONSOFT_JSON_BSON_BSONPROPERTY_CTOR_OFFSET))(this);

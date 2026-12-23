@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int ViewLoadModePriorityLevel_TypeDefinitionIndex = 44315;
+	inline static constexpr unsigned int ViewLoadModePriorityLevel_TypeDefinitionIndex = 44973;
 
 	enum class ViewLoadModePriorityLevel : ::System::Int32
 	{

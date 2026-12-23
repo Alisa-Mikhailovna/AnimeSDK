@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleBySpineDamage; }
 
-#define KNGBOACMDOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB5A80)
-#define KNGBOACMDOP_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DAB5B50)
+#define KNGBOACMDOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E905C60)
+#define KNGBOACMDOP_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1E905D30)
 
-inline static constexpr unsigned int KNGBOACMDOP_TypeDefinitionIndex = 44139;
+inline static constexpr unsigned int KNGBOACMDOP_TypeDefinitionIndex = 44797;
 
 	class KNGBOACMDOP : public ::LHJPMDPJPEC
 	{

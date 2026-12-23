@@ -10,54 +10,54 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OGCGINNNEIL_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E474190)
-#define OGCGINNNEIL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E474CB0)
-#define OGCGINNNEIL_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E474300)
-#define OGCGINNNEIL_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E473C80)
-#define OGCGINNNEIL_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E473F10)
-#define OGCGINNNEIL_HFBAFEEPOLN_OFFSET UNITYSDK_OFFSET(0x1E474C70)
-#define OGCGINNNEIL_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E4743A0)
-#define OGCGINNNEIL_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E4743F0)
-#define OGCGINNNEIL_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E4741D0)
-#define OGCGINNNEIL_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E473EB0)
-#define OGCGINNNEIL_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E474040)
-#define OGCGINNNEIL_OKMJFCIOEMO_OFFSET UNITYSDK_OFFSET(0x1E474710)
-#define OGCGINNNEIL_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E474260)
-#define OGCGINNNEIL_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E473C00)
+#define OGCGINNNEIL_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F30B070)
+#define OGCGINNNEIL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F30BB90)
+#define OGCGINNNEIL_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F30B1E0)
+#define OGCGINNNEIL_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F30AB60)
+#define OGCGINNNEIL_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F30ADF0)
+#define OGCGINNNEIL_HFBAFEEPOLN_OFFSET UNITYSDK_OFFSET(0x1F30BB50)
+#define OGCGINNNEIL_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F30B280)
+#define OGCGINNNEIL_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F30B2D0)
+#define OGCGINNNEIL_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F30B0B0)
+#define OGCGINNNEIL_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F30AD90)
+#define OGCGINNNEIL_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F30AF20)
+#define OGCGINNNEIL_OKMJFCIOEMO_OFFSET UNITYSDK_OFFSET(0x1F30B5F0)
+#define OGCGINNNEIL_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F30B140)
+#define OGCGINNNEIL_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F30AAE0)
 
-inline static constexpr unsigned int OGCGINNNEIL_TypeDefinitionIndex = 12537;
+inline static constexpr unsigned int OGCGINNNEIL_TypeDefinitionIndex = 12902;
 
 	class OGCGINNNEIL : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::HFGKIENKJLG*>** StaticGet_CDHIHELJEKK()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::HFGKIENKJLG*>**)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x4F860);
+		}
+
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x4FDB0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x4F868);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x4FDB8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x4F870);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::HFGKIENKJLG*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::HFGKIENKJLG*>**)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x4FDC0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::HFGKIENKJLG*>** StaticGet_CDHIHELJEKK()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::HFGKIENKJLG*>**)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x4FDC8);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0xFE00);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::HFGKIENKJLG*>**)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x4F878);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0xFE01);
+			return (::System::Boolean*)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x11F20);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "OGCGINNNEIL")->GetStaticField(0x11F21);
 		}
 
 		static ::System::Void _cctor()

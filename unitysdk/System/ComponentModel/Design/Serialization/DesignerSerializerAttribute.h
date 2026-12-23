@@ -4,8 +4,8 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SYSTEM_COMPONENTMODEL_DESIGN_SERIALIZATION_DESIGNERSERIALIZERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20295AF0)
-#define SYSTEM_COMPONENTMODEL_DESIGN_SERIALIZATION_DESIGNERSERIALIZERATTRIBUTE_GET_TYPEID_OFFSET UNITYSDK_OFFSET(0x20295B00)
+#define SYSTEM_COMPONENTMODEL_DESIGN_SERIALIZATION_DESIGNERSERIALIZERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21190D50)
+#define SYSTEM_COMPONENTMODEL_DESIGN_SERIALIZATION_DESIGNERSERIALIZERATTRIBUTE_GET_TYPEID_OFFSET UNITYSDK_OFFSET(0x21190D60)
 
 namespace System::ComponentModel::Design::Serialization
 {
@@ -15,8 +15,8 @@ namespace System::ComponentModel::Design::Serialization
 	{
 	public:
 		::System::String* serializerBaseTypeName; // 0x10
-		::System::String* serializerTypeName; // 0x18
-		::System::String* typeId; // 0x20
+		::System::String* typeId; // 0x18
+		::System::String* serializerTypeName; // 0x20
 		::System::Void _ctor(::System::String* a1, ::System::String* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_DESIGN_SERIALIZATION_DESIGNERSERIALIZERATTRIBUTE_CTOR_OFFSET))(this, a1, a2);

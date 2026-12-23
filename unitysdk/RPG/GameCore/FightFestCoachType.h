@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FightFestCoachType_TypeDefinitionIndex = 13357;
+	inline static constexpr unsigned int FightFestCoachType_TypeDefinitionIndex = 13723;
 
 	enum class FightFestCoachType : ::System::Int32
 	{

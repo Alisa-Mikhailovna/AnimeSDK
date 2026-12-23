@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MHLFFIDFHLA_TypeDefinitionIndex = 55229;
+inline static constexpr unsigned int MHLFFIDFHLA_TypeDefinitionIndex = 56358;
 
 	class MHLFFIDFHLA
 	{

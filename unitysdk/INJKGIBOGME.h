@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GOBNOHBLEHH;
 
-#define INJKGIBOGME_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DD3EF00)
-#define INJKGIBOGME_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3EF90)
+#define INJKGIBOGME_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EBB77E0)
+#define INJKGIBOGME_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB78B0)
 
-inline static constexpr unsigned int INJKGIBOGME_TypeDefinitionIndex = 44653;
+inline static constexpr unsigned int INJKGIBOGME_TypeDefinitionIndex = 45350;
 
 	class INJKGIBOGME : public ::System::Object
 	{

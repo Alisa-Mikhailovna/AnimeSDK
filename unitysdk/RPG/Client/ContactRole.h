@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ContactRole_TypeDefinitionIndex = 64665;
+	inline static constexpr unsigned int ContactRole_TypeDefinitionIndex = 65849;
 
 	enum class ContactRole : ::System::Int32
 	{

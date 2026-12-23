@@ -8,13 +8,13 @@ namespace RPG::GameCore { class LockActionDelayChange; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LOCKACTIONDELAYCHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA32660)
-#define RPG_GAMECORE_LOCKACTIONDELAYCHANGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA32670)
-#define RPG_GAMECORE_LOCKACTIONDELAYCHANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA32620)
+#define RPG_GAMECORE_LOCKACTIONDELAYCHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8DCB10)
+#define RPG_GAMECORE_LOCKACTIONDELAYCHANGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8DCB20)
+#define RPG_GAMECORE_LOCKACTIONDELAYCHANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8DCAD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LockActionDelayChange_TypeDefinitionIndex = 23717;
+	inline static constexpr unsigned int LockActionDelayChange_TypeDefinitionIndex = 24365;
 
 	class LockActionDelayChange : public ::RPG::GameCore::TaskConfig
 	{

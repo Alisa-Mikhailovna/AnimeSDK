@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TravelBrochureType_TypeDefinitionIndex = 15605;
+	inline static constexpr unsigned int TravelBrochureType_TypeDefinitionIndex = 15975;
 
 	enum class TravelBrochureType : ::System::Int32
 	{

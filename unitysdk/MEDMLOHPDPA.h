@@ -5,10 +5,10 @@ class AEKEIBNBMDJ;
 namespace System { class Object; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define MEDMLOHPDPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC16E940)
-#define MEDMLOHPDPA_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xC16E8E0)
+#define MEDMLOHPDPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F0E50)
+#define MEDMLOHPDPA_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xC8F0DF0)
 
-inline static constexpr unsigned int MEDMLOHPDPA_TypeDefinitionIndex = 50625;
+inline static constexpr unsigned int MEDMLOHPDPA_TypeDefinitionIndex = 51482;
 
 	class MEDMLOHPDPA : public ::System::Object
 	{

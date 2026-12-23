@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CEBattleAreaInfo; }
 
-#define RPG_GAMECORE_CEBATTLEAREAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E756090)
-#define RPG_GAMECORE_CEBATTLEAREAINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E755EE0)
+#define RPG_GAMECORE_CEBATTLEAREAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F604CD0)
+#define RPG_GAMECORE_CEBATTLEAREAINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F604B20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CEBattleAreaInfo_TypeDefinitionIndex = 18301;
+	inline static constexpr unsigned int CEBattleAreaInfo_TypeDefinitionIndex = 18921;
 
 	class CEBattleAreaInfo : public ::RPG::GameCore::JsonConfig
 	{

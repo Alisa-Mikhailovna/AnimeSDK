@@ -4,11 +4,11 @@ namespace RPG::GameCore { class FeverTimeInfoChangeParam; }
 namespace RPG::GameCore { class NotifyFeverTimeInfoChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HMCBAFHIOLP_CTOR_OFFSET UNITYSDK_OFFSET(0x16CD5410)
-#define HMCBAFHIOLP_ELPCLGDHAAG_OFFSET UNITYSDK_OFFSET(0x16CD56A0)
-#define HMCBAFHIOLP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CD5440)
+#define HMCBAFHIOLP_CTOR_OFFSET UNITYSDK_OFFSET(0x17852940)
+#define HMCBAFHIOLP_ELPCLGDHAAG_OFFSET UNITYSDK_OFFSET(0x17852BD0)
+#define HMCBAFHIOLP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17852970)
 
-inline static constexpr unsigned int HMCBAFHIOLP_TypeDefinitionIndex = 56416;
+inline static constexpr unsigned int HMCBAFHIOLP_TypeDefinitionIndex = 57545;
 
 	class HMCBAFHIOLP
 	{

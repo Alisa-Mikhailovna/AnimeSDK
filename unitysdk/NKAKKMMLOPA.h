@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NKAKKMMLOPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC511440)
+#define NKAKKMMLOPA_CTOR_OFFSET UNITYSDK_OFFSET(0xCCBF470)
 
-inline static constexpr unsigned int NKAKKMMLOPA_TypeDefinitionIndex = 48475;
+inline static constexpr unsigned int NKAKKMMLOPA_TypeDefinitionIndex = 49321;
 
 	class NKAKKMMLOPA : public ::System::Object
 	{

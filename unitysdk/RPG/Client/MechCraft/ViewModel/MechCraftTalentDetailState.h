@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftTalentDetailState_TypeDefinitionIndex = 82547;
+	inline static constexpr unsigned int MechCraftTalentDetailState_TypeDefinitionIndex = 84457;
 
 	enum class MechCraftTalentDetailState : ::System::Int32
 	{

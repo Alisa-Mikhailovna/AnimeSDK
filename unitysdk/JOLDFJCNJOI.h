@@ -4,9 +4,9 @@
 class ECIIEBFKNMJ;
 class LMJPODEEGKK;
 
-#define JOLDFJCNJOI_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD3470)
+#define JOLDFJCNJOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C4370)
 
-inline static constexpr unsigned int JOLDFJCNJOI_TypeDefinitionIndex = 80151;
+inline static constexpr unsigned int JOLDFJCNJOI_TypeDefinitionIndex = 81732;
 
 	class JOLDFJCNJOI : public ::DJJKNHPLHDI
 	{

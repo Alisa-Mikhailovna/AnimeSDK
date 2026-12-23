@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class StartWindowStage; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_STARTWINDOWSTAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED308C0)
-#define RPG_GAMECORE_STARTWINDOWSTAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED308D0)
-#define RPG_GAMECORE_STARTWINDOWSTAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED30890)
+#define RPG_GAMECORE_STARTWINDOWSTAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC79410)
+#define RPG_GAMECORE_STARTWINDOWSTAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC79420)
+#define RPG_GAMECORE_STARTWINDOWSTAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC793E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StartWindowStage_TypeDefinitionIndex = 21628;
+	inline static constexpr unsigned int StartWindowStage_TypeDefinitionIndex = 22275;
 
 	class StartWindowStage : public ::RPG::GameCore::TaskConfig
 	{

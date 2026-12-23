@@ -5,12 +5,12 @@
 namespace RPG::Client { class BlendCurveRange; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_RESULTMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE973E20)
-#define RPG_CLIENT_RESULTMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xE973DD0)
+#define RPG_CLIENT_RESULTMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF2E9580)
+#define RPG_CLIENT_RESULTMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xF2E9530)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ResultModuleConfig_TypeDefinitionIndex = 71641;
+	inline static constexpr unsigned int ResultModuleConfig_TypeDefinitionIndex = 72852;
 
 	class ResultModuleConfig : public ::RPG::Client::CameraModuleConfigBase
 	{

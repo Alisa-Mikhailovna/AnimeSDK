@@ -8,43 +8,43 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC8F740)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC8F780)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C__GET_SPOTLIGHTIDS_B__23_0_OFFSET UNITYSDK_OFFSET(0xDC8F860)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C__GET_TRACKSPOTLIGHTCONFIGS_B__17_0_OFFSET UNITYSDK_OFFSET(0xDC8F840)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C__UPDATE_B__1_0_OFFSET UNITYSDK_OFFSET(0xDC8F790)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C__UPDATE_B__1_1_OFFSET UNITYSDK_OFFSET(0xDC8F7A0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE630A30)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE630A70)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C__GET_SPOTLIGHTIDS_B__23_0_OFFSET UNITYSDK_OFFSET(0xE630B50)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C__GET_TRACKSPOTLIGHTCONFIGS_B__17_0_OFFSET UNITYSDK_OFFSET(0xE630B30)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C__UPDATE_B__1_0_OFFSET UNITYSDK_OFFSET(0xE630A80)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTTRACK___C__UPDATE_B__1_1_OFFSET UNITYSDK_OFFSET(0xE630A90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightTrack___c_TypeDefinitionIndex = 66989;
+	inline static constexpr unsigned int GridFightSpotLightTrack___c_TypeDefinitionIndex = 68181;
 
 	class GridFightSpotLightTrack___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::GridFightSpotLightConfig*>*>** StaticGet___9__17_0()
+		static ::System::Func_2<::RPG::Client::GridFightSpotLightConfig*, ::System::UInt32>** StaticGet___9__23_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::GridFightSpotLightConfig*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEC90);
+			return (::System::Func_2<::RPG::Client::GridFightSpotLightConfig*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E4A0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEC98);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E4A8);
 		}
 
 		static ::System::Func_2<::NAODPHAPKOA*, ::RPG::Client::GridFightSpotLightTrackGroup*>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::NAODPHAPKOA*, ::RPG::Client::GridFightSpotLightTrackGroup*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xECA0);
+			return (::System::Func_2<::NAODPHAPKOA*, ::RPG::Client::GridFightSpotLightTrackGroup*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E4B0);
 		}
 
 		static ::System::Func_2<::NAODPHAPKOA*, ::System::Boolean>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::NAODPHAPKOA*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xECA8);
+			return (::System::Func_2<::NAODPHAPKOA*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E4B8);
 		}
 
-		static ::System::Func_2<::RPG::Client::GridFightSpotLightConfig*, ::System::UInt32>** StaticGet___9__23_0()
+		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::GridFightSpotLightConfig*>*>** StaticGet___9__17_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightSpotLightConfig*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xECB0);
+			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::GridFightSpotLightConfig*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E4C0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class DamagePerformFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GPGKOFENFEI_CTOR_OFFSET UNITYSDK_OFFSET(0x16ADF370)
-#define GPGKOFENFEI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16ADF3A0)
+#define GPGKOFENFEI_CTOR_OFFSET UNITYSDK_OFFSET(0x17608480)
+#define GPGKOFENFEI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176084B0)
 
-inline static constexpr unsigned int GPGKOFENFEI_TypeDefinitionIndex = 56944;
+inline static constexpr unsigned int GPGKOFENFEI_TypeDefinitionIndex = 58073;
 
 	class GPGKOFENFEI : public ::HIPAIGMJNOE
 	{

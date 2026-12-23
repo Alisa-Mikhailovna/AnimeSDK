@@ -13,107 +13,107 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_QA_QAMANAGER_ADDPACKETHANDLERS_OFFSET UNITYSDK_OFFSET(0xF34AE70)
-#define RPG_QA_QAMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0xF349F50)
-#define RPG_QA_QAMANAGER_DESTROYRPGSHELL_OFFSET UNITYSDK_OFFSET(0xF34C960)
-#define RPG_QA_QAMANAGER_DESTROY_OFFSET UNITYSDK_OFFSET(0xF34A5A0)
-#define RPG_QA_QAMANAGER_EXECUTERELEASEGM_OFFSET UNITYSDK_OFFSET(0xF34C520)
-#define RPG_QA_QAMANAGER_INITRPGSHELL_OFFSET UNITYSDK_OFFSET(0xF34C950)
-#define RPG_QA_QAMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0xF34A400)
-#define RPG_QA_QAMANAGER_ISRPGSHELLSTARTED_OFFSET UNITYSDK_OFFSET(0xF34C990)
-#define RPG_QA_QAMANAGER_LOG_OFFSET UNITYSDK_OFFSET(0xF34C980)
-#define RPG_QA_QAMANAGER_SENDCRASH_OFFSET UNITYSDK_OFFSET(0xF34AFB0)
-#define RPG_QA_QAMANAGER_SENDLASTERRORMESSAGE_OFFSET UNITYSDK_OFFSET(0xF34BF90)
-#define RPG_QA_QAMANAGER_SENDMESSAGE_1_OFFSET UNITYSDK_OFFSET(0xF34B0B0)
-#define RPG_QA_QAMANAGER_SENDMESSAGE_OFFSET UNITYSDK_OFFSET(0xF34B050)
-#define RPG_QA_QAMANAGER_SETSENDLOGSWITCH_OFFSET UNITYSDK_OFFSET(0xF34AF40)
-#define RPG_QA_QAMANAGER_TICK_OFFSET UNITYSDK_OFFSET(0xF34C970)
-#define RPG_QA_QAMANAGER__ADDMESSAGE_OFFSET UNITYSDK_OFFSET(0xF34C170)
-#define RPG_QA_QAMANAGER__CLOSEDIALOGCALLBACK_OFFSET UNITYSDK_OFFSET(0xF34AD20)
-#define RPG_QA_QAMANAGER__GETRPGQAPLATFORM_OFFSET UNITYSDK_OFFSET(0xF34C510)
-#define RPG_QA_QAMANAGER__ISSENDLASTERRORMESSAGESUCCESS_OFFSET UNITYSDK_OFFSET(0xF34AE20)
-#define RPG_QA_QAMANAGER__NEEDSENDLOG_OFFSET UNITYSDK_OFFSET(0xF34BFA0)
-#define RPG_QA_QAMANAGER__ONCMDGMTALKSCNOTIFY_OFFSET UNITYSDK_OFFSET(0xF34AEF0)
-#define RPG_QA_QAMANAGER__ONLOGMESSAGERECEIVEDCO_OFFSET UNITYSDK_OFFSET(0xF34A7E0)
-#define RPG_QA_QAMANAGER__ONLOGMESSAGERECEIVEDTHREADED_OFFSET UNITYSDK_OFFSET(0xF34A780)
-#define RPG_QA_QAMANAGER__ONLOGMESSAGERECEIVED_OFFSET UNITYSDK_OFFSET(0xF34AAE0)
-#define RPG_QA_QAMANAGER__ONSENDMESSAGEERROR_OFFSET UNITYSDK_OFFSET(0xF34C040)
-#define RPG_QA_QAMANAGER__REBUILDEXCEPTIONSTACKTRACE_OFFSET UNITYSDK_OFFSET(0xF34A9D0)
-#define RPG_QA_QAMANAGER__REBUILDLUAEXCEPTION_OFFSET UNITYSDK_OFFSET(0xF34A820)
-#define RPG_QA_QAMANAGER__SENDMESSAGETOAPMCO_OFFSET UNITYSDK_OFFSET(0xF34C8E0)
-#define RPG_QA_QAMANAGER__SENDMESSAGETOAPM_OFFSET UNITYSDK_OFFSET(0xF34C820)
-#define RPG_QA_QAMANAGER__SHOWERRORDIALOG_OFFSET UNITYSDK_OFFSET(0xF34ACC0)
+#define RPG_QA_QAMANAGER_ADDPACKETHANDLERS_OFFSET UNITYSDK_OFFSET(0xFD139C0)
+#define RPG_QA_QAMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0xFD12920)
+#define RPG_QA_QAMANAGER_DESTROYRPGSHELL_OFFSET UNITYSDK_OFFSET(0xFD147E0)
+#define RPG_QA_QAMANAGER_DESTROY_OFFSET UNITYSDK_OFFSET(0xFD12FA0)
+#define RPG_QA_QAMANAGER_EXECUTERELEASEGM_OFFSET UNITYSDK_OFFSET(0xFD13A90)
+#define RPG_QA_QAMANAGER_INITRPGSHELL_OFFSET UNITYSDK_OFFSET(0xFD147D0)
+#define RPG_QA_QAMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0xFD12DF0)
+#define RPG_QA_QAMANAGER_ISRPGSHELLSTARTED_OFFSET UNITYSDK_OFFSET(0xFD14810)
+#define RPG_QA_QAMANAGER_LOG_OFFSET UNITYSDK_OFFSET(0xFD14800)
+#define RPG_QA_QAMANAGER_SENDCRASH_OFFSET UNITYSDK_OFFSET(0xFD13E00)
+#define RPG_QA_QAMANAGER_SENDLASTERRORMESSAGE_OFFSET UNITYSDK_OFFSET(0xFD13960)
+#define RPG_QA_QAMANAGER_SENDMESSAGE_1_OFFSET UNITYSDK_OFFSET(0xFD13F00)
+#define RPG_QA_QAMANAGER_SENDMESSAGE_OFFSET UNITYSDK_OFFSET(0xFD13EA0)
+#define RPG_QA_QAMANAGER_SETSENDLOGSWITCH_OFFSET UNITYSDK_OFFSET(0xFD13D90)
+#define RPG_QA_QAMANAGER_TICK_OFFSET UNITYSDK_OFFSET(0xFD147F0)
+#define RPG_QA_QAMANAGER__ADDMESSAGE_OFFSET UNITYSDK_OFFSET(0xFD141C0)
+#define RPG_QA_QAMANAGER__CLOSEDIALOGCALLBACK_OFFSET UNITYSDK_OFFSET(0xFD13880)
+#define RPG_QA_QAMANAGER__GETRPGQAPLATFORM_OFFSET UNITYSDK_OFFSET(0xFD14750)
+#define RPG_QA_QAMANAGER__ISSENDLASTERRORMESSAGESUCCESS_OFFSET UNITYSDK_OFFSET(0xFD13970)
+#define RPG_QA_QAMANAGER__NEEDSENDLOG_OFFSET UNITYSDK_OFFSET(0xFD136D0)
+#define RPG_QA_QAMANAGER__ONCMDGMTALKSCNOTIFY_OFFSET UNITYSDK_OFFSET(0xFD13A40)
+#define RPG_QA_QAMANAGER__ONLOGMESSAGERECEIVEDCO_OFFSET UNITYSDK_OFFSET(0xFD131E0)
+#define RPG_QA_QAMANAGER__ONLOGMESSAGERECEIVEDTHREADED_OFFSET UNITYSDK_OFFSET(0xFD13180)
+#define RPG_QA_QAMANAGER__ONLOGMESSAGERECEIVED_OFFSET UNITYSDK_OFFSET(0xFD134F0)
+#define RPG_QA_QAMANAGER__ONSENDMESSAGEERROR_OFFSET UNITYSDK_OFFSET(0xFD14400)
+#define RPG_QA_QAMANAGER__REBUILDEXCEPTIONSTACKTRACE_OFFSET UNITYSDK_OFFSET(0xFD133E0)
+#define RPG_QA_QAMANAGER__REBUILDLUAEXCEPTION_OFFSET UNITYSDK_OFFSET(0xFD13230)
+#define RPG_QA_QAMANAGER__SENDMESSAGETOAPMCO_OFFSET UNITYSDK_OFFSET(0xFD14760)
+#define RPG_QA_QAMANAGER__SENDMESSAGETOAPM_OFFSET UNITYSDK_OFFSET(0xFD14340)
+#define RPG_QA_QAMANAGER__SHOWERRORDIALOG_OFFSET UNITYSDK_OFFSET(0xFD13820)
 
 namespace RPG::QA
 {
-	inline static constexpr unsigned int QAManager_TypeDefinitionIndex = 52900;
+	inline static constexpr unsigned int QAManager_TypeDefinitionIndex = 54012;
 
 	class QAManager : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Boolean>** StaticGet__SendLogSwitch()
-		{
-			return (::Il2CppArray<::System::Boolean>**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x73B20);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet__LogTypeString()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x73B28);
-		}
-
 		static ::RPG::QA::QAManager_LogInfoSender** StaticGet__LogInfoSender()
 		{
-			return (::RPG::QA::QAManager_LogInfoSender**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x73B30);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__PendingMessages()
-		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x73B38);
-		}
-
-		static ::RPG::QA::QAManager_Message* StaticGet__LastErrorMessage()
-		{
-			return (::RPG::QA::QAManager_Message*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x73B40);
+			return (::RPG::QA::QAManager_LogInfoSender**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x77B50);
 		}
 
 		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet__SentMessages()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x73B60);
+			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x77B58);
 		}
 
-		static ::RPG::QA::QAManager_Message* StaticGet__EmptyMessage()
+		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__PendingMessages()
 		{
-			return (::RPG::QA::QAManager_Message*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x73B68);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x77B60);
+		}
+
+		static ::Il2CppArray<::System::Boolean>** StaticGet__SendLogSwitch()
+		{
+			return (::Il2CppArray<::System::Boolean>**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x77B68);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet__LogTypeString()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x77B70);
 		}
 
 		static ::RPG::Client::UIController** StaticGet__ErrorDialogController()
 		{
-			return (::RPG::Client::UIController**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x73B88);
+			return (::RPG::Client::UIController**)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x77B78);
 		}
 
-		static ::System::Int64* StaticGet__ReportImportDruation()
+		static ::RPG::QA::QAManager_Message* StaticGet__LastErrorMessage()
 		{
-			return (::System::Int64*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x163E0);
+			return (::RPG::QA::QAManager_Message*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x77B80);
+		}
+
+		static ::RPG::QA::QAManager_Message* StaticGet__EmptyMessage()
+		{
+			return (::RPG::QA::QAManager_Message*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x77BA0);
 		}
 
 		static ::System::Int64* StaticGet__LastSendTimeTicks()
 		{
-			return (::System::Int64*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x163E8);
+			return (::System::Int64*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x16350);
 		}
 
-		static ::System::Boolean* StaticGet_ErrorPause()
+		static ::System::Int64* StaticGet__ReportImportDruation()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x163F0);
+			return (::System::Int64*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x16358);
 		}
 
 		static ::System::Boolean* StaticGet_ErrorSaveReplay()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x163F1);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x16360);
+		}
+
+		static ::System::Boolean* StaticGet_ErrorPause()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x16361);
 		}
 
 		static ::System::Int32* StaticGet__MessgeReportIndex()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x163F4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.QA", "QAManager")->GetStaticField(0x16364);
 		}
 
 		// static const ::System::String* LuaExceptionSign; // 0x0

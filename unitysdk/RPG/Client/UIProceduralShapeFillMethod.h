@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIProceduralShapeFillMethod_TypeDefinitionIndex = 74779;
+	inline static constexpr unsigned int UIProceduralShapeFillMethod_TypeDefinitionIndex = 76000;
 
 	enum class UIProceduralShapeFillMethod : ::System::Int32
 	{

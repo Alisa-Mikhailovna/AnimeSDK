@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphTipRangeConfig; }
 
-#define RPG_GAMECORE_PHOTOGRAPHTIPRANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2D030)
-#define RPG_GAMECORE_PHOTOGRAPHTIPRANGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2CE70)
+#define RPG_GAMECORE_PHOTOGRAPHTIPRANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D7610)
+#define RPG_GAMECORE_PHOTOGRAPHTIPRANGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D7450)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphTipRangeConfig_TypeDefinitionIndex = 22026;
+	inline static constexpr unsigned int PhotoGraphTipRangeConfig_TypeDefinitionIndex = 22673;
 
 	class PhotoGraphTipRangeConfig : public ::RPG::GameCore::JsonConfig
 	{

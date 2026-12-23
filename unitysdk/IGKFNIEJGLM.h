@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class Object; }
 
-#define IGKFNIEJGLM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x173C0BF0)
-#define IGKFNIEJGLM_LDPGMGLCCPM_OFFSET UNITYSDK_OFFSET(0x3056F20)
+#define IGKFNIEJGLM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBD718F0)
+#define IGKFNIEJGLM_LDPGMGLCCPM_OFFSET UNITYSDK_OFFSET(0x107A0)
 
-inline static constexpr unsigned int IGKFNIEJGLM_TypeDefinitionIndex = 75137;
+inline static constexpr unsigned int IGKFNIEJGLM_TypeDefinitionIndex = 76364;
 
 	struct alignas(8) IGKFNIEJGLM
 	{

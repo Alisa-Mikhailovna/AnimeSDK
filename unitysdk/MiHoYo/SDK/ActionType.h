@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ActionType_TypeDefinitionIndex = 47389;
+	inline static constexpr unsigned int ActionType_TypeDefinitionIndex = 48221;
 
 	enum class ActionType : ::System::Int32
 	{

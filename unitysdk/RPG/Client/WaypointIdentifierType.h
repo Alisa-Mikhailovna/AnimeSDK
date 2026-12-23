@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WaypointIdentifierType_TypeDefinitionIndex = 71023;
+	inline static constexpr unsigned int WaypointIdentifierType_TypeDefinitionIndex = 72229;
 
 	enum class WaypointIdentifierType : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 class OEAKPLCANOI;
 namespace RPG::Client { class MainMissionData; }
 
-#define RPG_CLIENT_MISSIONUTILS___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1A9480)
-#define RPG_CLIENT_MISSIONUTILS___C__DISPLAYCLASS10_0__TRYASSISTWAYPOINTONECLICKCOMPLETETRANSFER_B__1_OFFSET UNITYSDK_OFFSET(0xE1AD7C0)
+#define RPG_CLIENT_MISSIONUTILS___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEB5BDB0)
+#define RPG_CLIENT_MISSIONUTILS___C__DISPLAYCLASS10_0__TRYASSISTWAYPOINTONECLICKCOMPLETETRANSFER_B__1_OFFSET UNITYSDK_OFFSET(0xEB60180)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionUtils___c__DisplayClass10_0_TypeDefinitionIndex = 68130;
+	inline static constexpr unsigned int MissionUtils___c__DisplayClass10_0_TypeDefinitionIndex = 69322;
 
 	class MissionUtils___c__DisplayClass10_0 : public ::System::Object
 	{

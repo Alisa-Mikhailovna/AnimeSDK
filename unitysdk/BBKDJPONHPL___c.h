@@ -4,18 +4,18 @@
 class BBKDJPONHPL;
 namespace System { class Object; }
 
-#define BBKDJPONHPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBC4330)
-#define BBKDJPONHPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBC4360)
-#define BBKDJPONHPL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FBC4370)
+#define BBKDJPONHPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A909D0)
+#define BBKDJPONHPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A90A00)
+#define BBKDJPONHPL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20A90A10)
 
-inline static constexpr unsigned int BBKDJPONHPL___c_TypeDefinitionIndex = 35568;
+inline static constexpr unsigned int BBKDJPONHPL___c_TypeDefinitionIndex = 36326;
 
 	class BBKDJPONHPL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42A10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39180);
 		}
 
 		static ::System::Void _cctor()

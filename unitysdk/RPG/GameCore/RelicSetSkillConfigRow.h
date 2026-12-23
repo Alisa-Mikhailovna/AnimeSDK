@@ -7,18 +7,18 @@ class NOCGHCNMOKB;
 namespace RPG::GameCore { class RelicSetSkillConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RELICSETSKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB9A490)
-#define RPG_GAMECORE_RELICSETSKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB99D60)
+#define RPG_GAMECORE_RELICSETSKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA72500)
+#define RPG_GAMECORE_RELICSETSKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA71E10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RelicSetSkillConfigRow_TypeDefinitionIndex = 14794;
+	inline static constexpr unsigned int RelicSetSkillConfigRow_TypeDefinitionIndex = 15162;
 
 	class RelicSetSkillConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::NOCGHCNMOKB*>* PropertyList; // 0x10
-		::Il2CppArray<::RPG::GameCore::FixPoint>* AbilityParamList; // 0x18
+		::Il2CppArray<::RPG::GameCore::FixPoint>* AbilityParamList; // 0x10
+		::Il2CppArray<::NOCGHCNMOKB*>* PropertyList; // 0x18
 		::System::String* AbilityName; // 0x20
 		::System::String* SkillDesc; // 0x28
 		::System::UInt32 SetID; // 0x30

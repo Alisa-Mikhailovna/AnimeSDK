@@ -5,24 +5,24 @@
 namespace BansheeGz::BGSpline::Curve { class BGCurveBaseMath; }
 namespace BansheeGz::BGSpline::Curve { class BGCurveBaseMath_SectionInfo; }
 
-#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECALCULATORCLOSESTPOINT_CALCPOSITIONBYCLOSESTPOINT_OFFSET UNITYSDK_OFFSET(0x1D696910)
-#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECALCULATORCLOSESTPOINT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D69C890)
-#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECALCULATORCLOSESTPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D696900)
-#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECALCULATORCLOSESTPOINT_MAXDISTANCE_OFFSET UNITYSDK_OFFSET(0x1D69C900)
+#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECALCULATORCLOSESTPOINT_CALCPOSITIONBYCLOSESTPOINT_OFFSET UNITYSDK_OFFSET(0x1E4D9A80)
+#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECALCULATORCLOSESTPOINT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4DFA30)
+#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECALCULATORCLOSESTPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4D9A70)
+#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECALCULATORCLOSESTPOINT_MAXDISTANCE_OFFSET UNITYSDK_OFFSET(0x1E4DFAA0)
 
 namespace BansheeGz::BGSpline::Curve
 {
-	inline static constexpr unsigned int BGCurveCalculatorClosestPoint_TypeDefinitionIndex = 36933;
+	inline static constexpr unsigned int BGCurveCalculatorClosestPoint_TypeDefinitionIndex = 37593;
 
 	class BGCurveCalculatorClosestPoint : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Single>* minSectionDistances; // 0x10
-		::Il2CppArray<::System::Boolean>* excludedSections; // 0x18
-		::BansheeGz::BGSpline::Curve::BGCurveBaseMath* math; // 0x20
+		::BansheeGz::BGSpline::Curve::BGCurveBaseMath* math; // 0x10
+		::Il2CppArray<::System::Single>* minSectionDistances; // 0x18
+		::Il2CppArray<::System::Boolean>* excludedSections; // 0x20
 		static ::Il2CppArray<::System::Int32>** StaticGet_TransitionsForPartitions()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("BansheeGz.BGSpline.Curve", "BGCurveCalculatorClosestPoint")->GetStaticField(0x66060);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("BansheeGz.BGSpline.Curve", "BGCurveCalculatorClosestPoint")->GetStaticField(0x432C0);
 		}
 
 		static ::System::Void _cctor()

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ResolutionAdaptionConfig; }
 namespace RPG::GameCore { class TeamFormationTemplateSingleConfig; }
 
-#define RPG_GAMECORE_RESOLUTIONADAPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD65A0)
-#define RPG_GAMECORE_RESOLUTIONADAPTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBD63F0)
+#define RPG_GAMECORE_RESOLUTIONADAPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7D870)
+#define RPG_GAMECORE_RESOLUTIONADAPTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA7D6C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResolutionAdaptionConfig_TypeDefinitionIndex = 17305;
+	inline static constexpr unsigned int ResolutionAdaptionConfig_TypeDefinitionIndex = 17922;
 
 	class ResolutionAdaptionConfig : public ::RPG::GameCore::JsonConfig
 	{

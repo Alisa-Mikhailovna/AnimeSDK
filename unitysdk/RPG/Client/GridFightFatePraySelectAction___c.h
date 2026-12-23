@@ -5,31 +5,31 @@ namespace RPG::Client { class GridFightPrayQuest; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTFATEPRAYSELECTACTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDAF3B10)
-#define RPG_CLIENT_GRIDFIGHTFATEPRAYSELECTACTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF3B50)
-#define RPG_CLIENT_GRIDFIGHTFATEPRAYSELECTACTION___C__GETBLACKCOUNT_B__10_0_OFFSET UNITYSDK_OFFSET(0xDAF3BD0)
-#define RPG_CLIENT_GRIDFIGHTFATEPRAYSELECTACTION___C__GET_HASBLACKQUEST_B__9_0_OFFSET UNITYSDK_OFFSET(0xDAF3B60)
+#define RPG_CLIENT_GRIDFIGHTFATEPRAYSELECTACTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE47D3C0)
+#define RPG_CLIENT_GRIDFIGHTFATEPRAYSELECTACTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE47D400)
+#define RPG_CLIENT_GRIDFIGHTFATEPRAYSELECTACTION___C__GETBLACKCOUNT_B__10_0_OFFSET UNITYSDK_OFFSET(0xE47D480)
+#define RPG_CLIENT_GRIDFIGHTFATEPRAYSELECTACTION___C__GET_HASBLACKQUEST_B__9_0_OFFSET UNITYSDK_OFFSET(0xE47D410)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightFatePraySelectAction___c_TypeDefinitionIndex = 67134;
+	inline static constexpr unsigned int GridFightFatePraySelectAction___c_TypeDefinitionIndex = 68326;
 
 	class GridFightFatePraySelectAction___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x70D90);
-		}
-
 		static ::System::Func_2<::RPG::Client::GridFightPrayQuest*, ::System::Boolean>** StaticGet___9__9_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightPrayQuest*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x70D98);
+			return (::System::Func_2<::RPG::Client::GridFightPrayQuest*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x37B0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x37B8);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightPrayQuest*, ::System::Boolean>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightPrayQuest*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x70DA0);
+			return (::System::Func_2<::RPG::Client::GridFightPrayQuest*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x37C0);
 		}
 
 		static ::System::Void _cctor()

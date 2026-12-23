@@ -4,18 +4,18 @@
 class DPLLFKALLIN;
 namespace RPG::Client::Prop { class InsertionPuzzleBoard; }
 
-#define RPG_CLIENT_PROP_INSERTIONPUZZLEBOARD___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE75E650)
-#define RPG_CLIENT_PROP_INSERTIONPUZZLEBOARD___C__DISPLAYCLASS37_0___RETREATTRANSFEROPERATION_B__0_OFFSET UNITYSDK_OFFSET(0xE75E660)
+#define RPG_CLIENT_PROP_INSERTIONPUZZLEBOARD___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF112680)
+#define RPG_CLIENT_PROP_INSERTIONPUZZLEBOARD___C__DISPLAYCLASS37_0___RETREATTRANSFEROPERATION_B__0_OFFSET UNITYSDK_OFFSET(0xF115190)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int InsertionPuzzleBoard___c__DisplayClass37_0_TypeDefinitionIndex = 81365;
+	inline static constexpr unsigned int InsertionPuzzleBoard___c__DisplayClass37_0_TypeDefinitionIndex = 83270;
 
 	class InsertionPuzzleBoard___c__DisplayClass37_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::Prop::InsertionPuzzleBoard* __4__this; // 0x10
-		::DPLLFKALLIN* __9__0; // 0x18
+		::DPLLFKALLIN* __9__0; // 0x10
+		::RPG::Client::Prop::InsertionPuzzleBoard* __4__this; // 0x18
 		::System::Int32 transferCount; // 0x20
 		::System::Void _ctor()
 		{

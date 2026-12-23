@@ -11,55 +11,55 @@ namespace XLua { class InternalGlobals_TryArraySet; }
 namespace XLua { class ObjectTranslatorPool; }
 namespace XLua::LuaDLL { class lua_CSFunction; }
 
-#define XLUA_INTERNALGLOBALS_CCTOR_OFFSET UNITYSDK_OFFSET(0x15C63820)
-#define XLUA_INTERNALGLOBALS_CTOR_OFFSET UNITYSDK_OFFSET(0x15C6D840)
-#define XLUA_INTERNALGLOBALS_INITEXTENSIONMETHODS_00_OFFSET UNITYSDK_OFFSET(0x15C63FB0)
+#define XLUA_INTERNALGLOBALS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1665EE70)
+#define XLUA_INTERNALGLOBALS_CTOR_OFFSET UNITYSDK_OFFSET(0x16668E90)
+#define XLUA_INTERNALGLOBALS_INITEXTENSIONMETHODS_00_OFFSET UNITYSDK_OFFSET(0x1665F600)
 
 namespace XLua
 {
-	inline static constexpr unsigned int InternalGlobals_TypeDefinitionIndex = 51143;
+	inline static constexpr unsigned int InternalGlobals_TypeDefinitionIndex = 52222;
 
 	class InternalGlobals : public ::System::Object
 	{
 	public:
-		static ::XLua::LuaDLL::lua_CSFunction** StaticGet_LazyReflectionWrap()
-		{
-			return (::XLua::LuaDLL::lua_CSFunction**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x5BFA0);
-		}
-
 		static ::XLua::ObjectTranslatorPool** StaticGet_objectTranslatorPool()
 		{
-			return (::XLua::ObjectTranslatorPool**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x5BFA8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_supportOp()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x5BFB0);
+			return (::XLua::ObjectTranslatorPool**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x368C0);
 		}
 
 		static ::XLua::InternalGlobals_TryArrayGet** StaticGet_genTryArrayGetPtr()
 		{
-			return (::XLua::InternalGlobals_TryArrayGet**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x5BFB8);
+			return (::XLua::InternalGlobals_TryArrayGet**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x368C8);
 		}
 
-		static ::Il2CppArray<::System::Byte>** StaticGet_strBuff()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_supportOp()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x5BFC0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x368D0);
 		}
 
 		static ::XLua::InternalGlobals_TryArraySet** StaticGet_genTryArraySetPtr()
 		{
-			return (::XLua::InternalGlobals_TryArraySet**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x5BFC8);
+			return (::XLua::InternalGlobals_TryArraySet**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x368D8);
+		}
+
+		static ::XLua::LuaDLL::lua_CSFunction** StaticGet_LazyReflectionWrap()
+		{
+			return (::XLua::LuaDLL::lua_CSFunction**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x368E0);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_strBuff()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x368E8);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::IEnumerable_1<::System::Reflection::MethodInfo*>*>** StaticGet_extensionMethodMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::IEnumerable_1<::System::Reflection::MethodInfo*>*>**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x5BFD0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::IEnumerable_1<::System::Reflection::MethodInfo*>*>**)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x368F0);
 		}
 
 		static ::System::Int32* StaticGet_LUA_REGISTRYINDEX()
 		{
-			return (::System::Int32*)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0x13990);
+			return (::System::Int32*)UnitySDK::FromName("XLua", "InternalGlobals")->GetStaticField(0xCD70);
 		}
 
 		static ::System::Void _cctor()

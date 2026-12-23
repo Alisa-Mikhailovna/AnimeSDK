@@ -11,13 +11,13 @@ namespace RPG::GameCore { class ProgressBarTypeConfig; }
 namespace RPG::GameCore { class SetSummonerEnergyBarState; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETSUMMONERENERGYBARSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD5AC0)
-#define RPG_GAMECORE_SETSUMMONERENERGYBARSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECD5BB0)
-#define RPG_GAMECORE_SETSUMMONERENERGYBARSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD5A80)
+#define RPG_GAMECORE_SETSUMMONERENERGYBARSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7D0A0)
+#define RPG_GAMECORE_SETSUMMONERENERGYBARSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB7D190)
+#define RPG_GAMECORE_SETSUMMONERENERGYBARSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB7D060)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetSummonerEnergyBarState_TypeDefinitionIndex = 23155;
+	inline static constexpr unsigned int SetSummonerEnergyBarState_TypeDefinitionIndex = 23803;
 
 	class SetSummonerEnergyBarState : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatStageFirstType_TypeDefinitionIndex = 11318;
+	inline static constexpr unsigned int DiceCombatStageFirstType_TypeDefinitionIndex = 11650;
 
 	enum class DiceCombatStageFirstType : ::System::Int32
 	{

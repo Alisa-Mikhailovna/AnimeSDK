@@ -4,18 +4,18 @@
 class CFJNAPDIMKM;
 namespace System { class Object; }
 
-#define CFJNAPDIMKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F36C9E0)
-#define CFJNAPDIMKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F36CA10)
-#define CFJNAPDIMKM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F36CA20)
+#define CFJNAPDIMKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2023A090)
+#define CFJNAPDIMKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2023A0C0)
+#define CFJNAPDIMKM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2023A0D0)
 
-inline static constexpr unsigned int CFJNAPDIMKM___c_TypeDefinitionIndex = 33940;
+inline static constexpr unsigned int CFJNAPDIMKM___c_TypeDefinitionIndex = 34698;
 
 	class CFJNAPDIMKM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA300);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57ED0);
 		}
 
 		static ::System::Void _cctor()

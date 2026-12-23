@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PreAvatarType_TypeDefinitionIndex = 14714;
+	inline static constexpr unsigned int PreAvatarType_TypeDefinitionIndex = 15080;
 
 	enum class PreAvatarType : ::System::Int32
 	{

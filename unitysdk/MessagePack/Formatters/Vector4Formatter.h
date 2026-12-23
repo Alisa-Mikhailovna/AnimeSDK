@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 
-#define MESSAGEPACK_FORMATTERS_VECTOR4FORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD0A820)
-#define MESSAGEPACK_FORMATTERS_VECTOR4FORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD0A4C0)
-#define MESSAGEPACK_FORMATTERS_VECTOR4FORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD0A540)
-#define MESSAGEPACK_FORMATTERS_VECTOR4FORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD0A4D0)
+#define MESSAGEPACK_FORMATTERS_VECTOR4FORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB26360)
+#define MESSAGEPACK_FORMATTERS_VECTOR4FORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB26000)
+#define MESSAGEPACK_FORMATTERS_VECTOR4FORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB26080)
+#define MESSAGEPACK_FORMATTERS_VECTOR4FORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB26010)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int Vector4Formatter_TypeDefinitionIndex = 7510;
+	inline static constexpr unsigned int Vector4Formatter_TypeDefinitionIndex = 7523;
 
 	class Vector4Formatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Vector4>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Vector4>**)UnitySDK::FromName("MessagePack.Formatters", "Vector4Formatter")->GetStaticField(0x47DD0);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Vector4>**)UnitySDK::FromName("MessagePack.Formatters", "Vector4Formatter")->GetStaticField(0x34F60);
 		}
 
 		::System::Void _ctor()

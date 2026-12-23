@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/LittleGame/BaseMonoGenericView.h"
 
-#define RPG_CLIENT_LITTLEGAME_BASEMONOCAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0xDE53350)
+#define RPG_CLIENT_LITTLEGAME_BASEMONOCAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0xE7EFDC0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int BaseMonoCamera_TypeDefinitionIndex = 78839;
+	inline static constexpr unsigned int BaseMonoCamera_TypeDefinitionIndex = 80084;
 
 	class BaseMonoCamera : public ::RPG::Client::LittleGame::BaseMonoGenericView
 	{

@@ -2,116 +2,116 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class OIMEGOHPNFI;
-class OOJHKJMGPAN_BMEEIPLOBFM;
+class OOJHKJMGPAN_GIMFMBAKNGM;
 namespace System { class Object; }
 
-#define OOJHKJMGPAN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC88C530)
-#define OOJHKJMGPAN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC88C570)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_0_OFFSET UNITYSDK_OFFSET(0xC88C580)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_10_OFFSET UNITYSDK_OFFSET(0xC88C800)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_11_OFFSET UNITYSDK_OFFSET(0xC88C840)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_12_OFFSET UNITYSDK_OFFSET(0xC88C880)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_13_OFFSET UNITYSDK_OFFSET(0xC88C8C0)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_14_OFFSET UNITYSDK_OFFSET(0xC88C900)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_15_OFFSET UNITYSDK_OFFSET(0xC88C940)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_1_OFFSET UNITYSDK_OFFSET(0xC88C5C0)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_2_OFFSET UNITYSDK_OFFSET(0xC88C600)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_3_OFFSET UNITYSDK_OFFSET(0xC88C640)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_4_OFFSET UNITYSDK_OFFSET(0xC88C680)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_5_OFFSET UNITYSDK_OFFSET(0xC88C6C0)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_6_OFFSET UNITYSDK_OFFSET(0xC88C700)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_7_OFFSET UNITYSDK_OFFSET(0xC88C740)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_8_OFFSET UNITYSDK_OFFSET(0xC88C780)
-#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_9_OFFSET UNITYSDK_OFFSET(0xC88C7C0)
+#define OOJHKJMGPAN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD0919D0)
+#define OOJHKJMGPAN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD091A10)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_0_OFFSET UNITYSDK_OFFSET(0xD091A20)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_10_OFFSET UNITYSDK_OFFSET(0xD091CA0)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_11_OFFSET UNITYSDK_OFFSET(0xD091CE0)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_12_OFFSET UNITYSDK_OFFSET(0xD091D20)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_13_OFFSET UNITYSDK_OFFSET(0xD091D60)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_14_OFFSET UNITYSDK_OFFSET(0xD091DA0)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_15_OFFSET UNITYSDK_OFFSET(0xD091DE0)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_1_OFFSET UNITYSDK_OFFSET(0xD091A60)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_2_OFFSET UNITYSDK_OFFSET(0xD091AA0)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_3_OFFSET UNITYSDK_OFFSET(0xD091AE0)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_4_OFFSET UNITYSDK_OFFSET(0xD091B20)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_5_OFFSET UNITYSDK_OFFSET(0xD091B60)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_6_OFFSET UNITYSDK_OFFSET(0xD091BA0)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_7_OFFSET UNITYSDK_OFFSET(0xD091BE0)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_8_OFFSET UNITYSDK_OFFSET(0xD091C20)
+#define OOJHKJMGPAN___C___INITDEFAULTMAPPINGS_B__2_9_OFFSET UNITYSDK_OFFSET(0xD091C60)
 
-inline static constexpr unsigned int OOJHKJMGPAN___c_TypeDefinitionIndex = 79702;
+inline static constexpr unsigned int OOJHKJMGPAN___c_TypeDefinitionIndex = 81283;
 
 	class OOJHKJMGPAN___c : public ::System::Object
 	{
 	public:
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_12()
-		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AC70);
-		}
-
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_1()
-		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AC78);
-		}
-
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_0()
-		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AC80);
-		}
-
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_4()
-		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AC88);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AC90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x765F0);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_13()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_9()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AC98);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x765F8);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_2()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_8()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACA0);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76600);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_3()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_2()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACA8);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76608);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_11()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_5()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACB0);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76610);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_5()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_10()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACB8);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76618);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_15()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_15()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACC0);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76620);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_8()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_4()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACC8);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76628);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_7()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_13()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACD0);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76630);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_14()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_1()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACD8);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76638);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_10()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_0()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACE0);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76640);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_6()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_6()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACE8);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76648);
 		}
 
-		static ::OOJHKJMGPAN_BMEEIPLOBFM** StaticGet___9__2_9()
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_14()
 		{
-			return (::OOJHKJMGPAN_BMEEIPLOBFM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ACF0);
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76650);
+		}
+
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_12()
+		{
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76658);
+		}
+
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_3()
+		{
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76660);
+		}
+
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_11()
+		{
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76668);
+		}
+
+		static ::OOJHKJMGPAN_GIMFMBAKNGM** StaticGet___9__2_7()
+		{
+			return (::OOJHKJMGPAN_GIMFMBAKNGM**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76670);
 		}
 
 		static ::System::Void _cctor()

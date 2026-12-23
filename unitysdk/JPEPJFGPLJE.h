@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByDeployPuzzleBasePointIsAnswer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JPEPJFGPLJE_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE8560)
-#define JPEPJFGPLJE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAE8590)
+#define JPEPJFGPLJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D9AE0)
+#define JPEPJFGPLJE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1D9B10)
 
-inline static constexpr unsigned int JPEPJFGPLJE_TypeDefinitionIndex = 59216;
+inline static constexpr unsigned int JPEPJFGPLJE_TypeDefinitionIndex = 60348;
 
 	class JPEPJFGPLJE
 	{

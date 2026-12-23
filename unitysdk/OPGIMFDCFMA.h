@@ -7,11 +7,11 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define OPGIMFDCFMA_CTOR_OFFSET UNITYSDK_OFFSET(0xC8ABAF0)
-#define OPGIMFDCFMA_JEEGIKIJOMC_OFFSET UNITYSDK_OFFSET(0xC8ABC30)
-#define OPGIMFDCFMA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8ABB20)
+#define OPGIMFDCFMA_CTOR_OFFSET UNITYSDK_OFFSET(0xD0B4A30)
+#define OPGIMFDCFMA_JEEGIKIJOMC_OFFSET UNITYSDK_OFFSET(0xD0B4B70)
+#define OPGIMFDCFMA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0B4A60)
 
-inline static constexpr unsigned int OPGIMFDCFMA_TypeDefinitionIndex = 59977;
+inline static constexpr unsigned int OPGIMFDCFMA_TypeDefinitionIndex = 61113;
 
 	class OPGIMFDCFMA
 	{

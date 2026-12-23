@@ -6,9 +6,9 @@ namespace RPG::Client { class CameraModuleConfigCollection; }
 namespace RPG::Client { class PipelineCameraEngine; }
 namespace RPG::Client { class PipelineCameraGlobalConfig; }
 
-#define EFMIDMBKAJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1481F6C0)
+#define EFMIDMBKAJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x162F8A90)
 
-inline static constexpr unsigned int EFMIDMBKAJJ_TypeDefinitionIndex = 71700;
+inline static constexpr unsigned int EFMIDMBKAJJ_TypeDefinitionIndex = 72911;
 
 	class EFMIDMBKAJJ : public ::ELALAHMNKGK
 	{

@@ -8,26 +8,26 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace ZXing::Common { class BitMatrix; }
 
-#define ZXING_ONED_ITFWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x20973710)
-#define ZXING_ONED_ITFWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x20966C70)
-#define ZXING_ONED_ITFWRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x20972AB0)
-#define ZXING_ONED_ITFWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x20972A00)
+#define ZXING_ONED_ITFWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2186AB10)
+#define ZXING_ONED_ITFWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x2185E020)
+#define ZXING_ONED_ITFWRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x21869EB0)
+#define ZXING_ONED_ITFWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x21869E00)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int ITFWriter_TypeDefinitionIndex = 6993;
+	inline static constexpr unsigned int ITFWriter_TypeDefinitionIndex = 7006;
 
 	class ITFWriter : public ::ZXing::OneD::OneDimensionalCodeWriter
 	{
 	public:
-		static ::Il2CppArray<::System::Int32>** StaticGet_START_PATTERN()
-		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "ITFWriter")->GetStaticField(0x43400);
-		}
-
 		static ::Il2CppArray<::System::Int32>** StaticGet_END_PATTERN()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "ITFWriter")->GetStaticField(0x43408);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "ITFWriter")->GetStaticField(0x32480);
+		}
+
+		static ::Il2CppArray<::System::Int32>** StaticGet_START_PATTERN()
+		{
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "ITFWriter")->GetStaticField(0x32488);
 		}
 
 		::System::Void _ctor()

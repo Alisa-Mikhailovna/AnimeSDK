@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeBuff; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MAZEBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA7A9C0)
-#define RPG_GAMECORE_MAZEBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA7A890)
+#define RPG_GAMECORE_MAZEBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F924E20)
+#define RPG_GAMECORE_MAZEBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F924CF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeBuff_TypeDefinitionIndex = 20752;
+	inline static constexpr unsigned int MazeBuff_TypeDefinitionIndex = 21399;
 
 	class MazeBuff : public ::RPG::GameCore::JsonConfig
 	{

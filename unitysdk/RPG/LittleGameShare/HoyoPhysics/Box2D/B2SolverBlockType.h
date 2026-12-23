@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SolverBlockType_TypeDefinitionIndex = 37705;
+	inline static constexpr unsigned int B2SolverBlockType_TypeDefinitionIndex = 38365;
 
 	enum class B2SolverBlockType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_Transform_PauseReason_TypeDefinitionIndex = 72543;
+	inline static constexpr unsigned int Effect_Transform_PauseReason_TypeDefinitionIndex = 73758;
 
 	enum class Effect_Transform_PauseReason : ::System::Int32
 	{

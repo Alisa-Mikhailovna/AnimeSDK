@@ -4,18 +4,18 @@
 #include "unitysdk/System/Threading/CancellationToken.h"
 namespace Cysharp::Threading::Tasks { template <typename T> class IUniTaskAsyncEnumerator_1; }
 
-#define CYSHARP_THREADING_TASKS_LINQ_RANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x203BBD90)
-#define CYSHARP_THREADING_TASKS_LINQ_RANGE_GETASYNCENUMERATOR_OFFSET UNITYSDK_OFFSET(0x203BBDA0)
+#define CYSHARP_THREADING_TASKS_LINQ_RANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x212B58F0)
+#define CYSHARP_THREADING_TASKS_LINQ_RANGE_GETASYNCENUMERATOR_OFFSET UNITYSDK_OFFSET(0x212B5900)
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Range_TypeDefinitionIndex = 46571;
+	inline static constexpr unsigned int Range_TypeDefinitionIndex = 47399;
 
 	class Range : public ::System::Object
 	{
 	public:
-		::System::Int32 end; // 0x10
-		::System::Int32 start; // 0x14
+		::System::Int32 start; // 0x10
+		::System::Int32 end; // 0x14
 		::System::Void _ctor(::System::Int32 a1, ::System::Int32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + CYSHARP_THREADING_TASKS_LINQ_RANGE_CTOR_OFFSET))(this, a1, a2);

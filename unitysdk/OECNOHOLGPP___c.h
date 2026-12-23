@@ -6,23 +6,23 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define OECNOHOLGPP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D6F99F0)
-#define OECNOHOLGPP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6F9A30)
-#define OECNOHOLGPP___C__LIFTMANY_B__39_0_OFFSET UNITYSDK_OFFSET(0x1D6F9A40)
+#define OECNOHOLGPP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E53C950)
+#define OECNOHOLGPP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E53C990)
+#define OECNOHOLGPP___C__LIFTMANY_B__39_0_OFFSET UNITYSDK_OFFSET(0x1E53C9A0)
 
-inline static constexpr unsigned int OECNOHOLGPP___c_TypeDefinitionIndex = 42769;
+inline static constexpr unsigned int OECNOHOLGPP___c_TypeDefinitionIndex = 43414;
 
 	class OECNOHOLGPP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x119B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56150);
 		}
 
 		static ::System::Func_2<::NKIJFPHFJCO*, ::System::Collections::Generic::IEnumerable_1<::System::Object*>*>** StaticGet___9__39_0()
 		{
-			return (::System::Func_2<::NKIJFPHFJCO*, ::System::Collections::Generic::IEnumerable_1<::System::Object*>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x119B8);
+			return (::System::Func_2<::NKIJFPHFJCO*, ::System::Collections::Generic::IEnumerable_1<::System::Object*>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56158);
 		}
 
 		static ::System::Void _cctor()

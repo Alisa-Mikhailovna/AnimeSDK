@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RaidTagType_TypeDefinitionIndex = 14744;
+	inline static constexpr unsigned int RaidTagType_TypeDefinitionIndex = 15112;
 
 	enum class RaidTagType : ::System::Int32
 	{

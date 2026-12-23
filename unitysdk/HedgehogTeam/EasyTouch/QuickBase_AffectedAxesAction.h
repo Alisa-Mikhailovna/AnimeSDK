@@ -3,7 +3,7 @@
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int QuickBase_AffectedAxesAction_TypeDefinitionIndex = 41228;
+	inline static constexpr unsigned int QuickBase_AffectedAxesAction_TypeDefinitionIndex = 41886;
 
 	enum class QuickBase_AffectedAxesAction : ::System::Int32
 	{

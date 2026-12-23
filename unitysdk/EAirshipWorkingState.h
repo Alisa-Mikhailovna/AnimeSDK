@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EAirshipWorkingState_TypeDefinitionIndex = 48111;
+inline static constexpr unsigned int EAirshipWorkingState_TypeDefinitionIndex = 48957;
 
 	enum class EAirshipWorkingState : ::System::Int32
 	{

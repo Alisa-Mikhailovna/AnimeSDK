@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace System::Threading { class CancellationTokenSource; }
 
-inline static constexpr unsigned int ONPBKDBBHDK_TypeDefinitionIndex = 45289;
+inline static constexpr unsigned int ONPBKDBBHDK_TypeDefinitionIndex = 46083;
 
 	class ONPBKDBBHDK
 	{

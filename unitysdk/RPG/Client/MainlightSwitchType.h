@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MainlightSwitchType_TypeDefinitionIndex = 71739;
+	inline static constexpr unsigned int MainlightSwitchType_TypeDefinitionIndex = 72950;
 
 	enum class MainlightSwitchType : ::System::Int32
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class CaptureCurrentInteractDialogueEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BJCEAHENOKP_CTOR_OFFSET UNITYSDK_OFFSET(0xBE59CE0)
-#define BJCEAHENOKP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE59CF0)
-#define BJCEAHENOKP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE59DA0)
-#define BJCEAHENOKP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE5A060)
-#define BJCEAHENOKP_TICK_OFFSET UNITYSDK_OFFSET(0xBE59D40)
+#define BJCEAHENOKP_CTOR_OFFSET UNITYSDK_OFFSET(0xC571220)
+#define BJCEAHENOKP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC571230)
+#define BJCEAHENOKP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5712E0)
+#define BJCEAHENOKP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC5715A0)
+#define BJCEAHENOKP_TICK_OFFSET UNITYSDK_OFFSET(0xC571280)
 
-inline static constexpr unsigned int BJCEAHENOKP_TypeDefinitionIndex = 53739;
+inline static constexpr unsigned int BJCEAHENOKP_TypeDefinitionIndex = 54867;
 
 	class BJCEAHENOKP : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::CaptureCurrentInteractDialogueEntity* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::CaptureCurrentInteractDialogueEntity* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CaptureCurrentInteractDialogueEntity* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::CaptureCurrentInteractDialogueEntity*))((::PBYTE)hIl2Cpp + BJCEAHENOKP_CTOR_OFFSET))(this, a1, a2);

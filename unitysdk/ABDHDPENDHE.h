@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define ABDHDPENDHE_CTOR_OFFSET UNITYSDK_OFFSET(0xB752F60)
-#define ABDHDPENDHE_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xB752EF0)
-#define ABDHDPENDHE_SET_VALUE_OFFSET UNITYSDK_OFFSET(0xB752F00)
+#define ABDHDPENDHE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9D410)
+#define ABDHDPENDHE_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xBA9D3A0)
+#define ABDHDPENDHE_SET_VALUE_OFFSET UNITYSDK_OFFSET(0xBA9D3B0)
 
-inline static constexpr unsigned int ABDHDPENDHE_TypeDefinitionIndex = 76149;
+inline static constexpr unsigned int ABDHDPENDHE_TypeDefinitionIndex = 77381;
 
 	class ABDHDPENDHE
 	{
 	public:
-		::System::Int32 ENMIPOPKOOL; // 0x18
-		::System::Int32 PJKFLONMKED; // 0x1C
+		::System::Int32 PJKFLONMKED; // 0x18
+		::System::Int32 ENMIPOPKOOL; // 0x1C
 		::System::Void _ctor(::System::Int32 a1, ::System::Int32 a2, ::System::Int32 a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + ABDHDPENDHE_CTOR_OFFSET))(this, a1, a2, a3);

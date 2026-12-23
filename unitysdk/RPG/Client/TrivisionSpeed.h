@@ -6,15 +6,15 @@ namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_TRIVISIONSPEED_CCTOR_OFFSET UNITYSDK_OFFSET(0xED9E340)
-#define RPG_CLIENT_TRIVISIONSPEED_CTOR_OFFSET UNITYSDK_OFFSET(0xED9E330)
-#define RPG_CLIENT_TRIVISIONSPEED_GETTEXTURENUM_OFFSET UNITYSDK_OFFSET(0xED9E0D0)
-#define RPG_CLIENT_TRIVISIONSPEED_MFGBCAMBEAJ_OFFSET UNITYSDK_OFFSET(0xED9E1E0)
-#define RPG_CLIENT_TRIVISIONSPEED_UPDATE_OFFSET UNITYSDK_OFFSET(0xED9DF00)
+#define RPG_CLIENT_TRIVISIONSPEED_CCTOR_OFFSET UNITYSDK_OFFSET(0xF7969A0)
+#define RPG_CLIENT_TRIVISIONSPEED_CTOR_OFFSET UNITYSDK_OFFSET(0xF796990)
+#define RPG_CLIENT_TRIVISIONSPEED_GETTEXTURENUM_OFFSET UNITYSDK_OFFSET(0xF796730)
+#define RPG_CLIENT_TRIVISIONSPEED_MFGBCAMBEAJ_OFFSET UNITYSDK_OFFSET(0xF796840)
+#define RPG_CLIENT_TRIVISIONSPEED_UPDATE_OFFSET UNITYSDK_OFFSET(0xF796560)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrivisionSpeed_TypeDefinitionIndex = 72687;
+	inline static constexpr unsigned int TrivisionSpeed_TypeDefinitionIndex = 73902;
 
 	class TrivisionSpeed : public ::UnityEngine::MonoBehaviour
 	{
@@ -32,19 +32,19 @@ namespace RPG::Client
 		::System::UInt32 ThirdTex_BoardID; // 0x50
 		::System::Single PGMIOKKLHIE; // 0x54
 		::System::Int32 EFHJOCLFEFD; // 0x58
-		static ::System::Int32* StaticGet_DJJLMOOBPLP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TrivisionSpeed")->GetStaticField(0xC420);
-		}
-
 		static ::System::Int32* StaticGet_FNGOBPOJMMD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TrivisionSpeed")->GetStaticField(0xC424);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TrivisionSpeed")->GetStaticField(0xCFB0);
+		}
+
+		static ::System::Int32* StaticGet_DJJLMOOBPLP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TrivisionSpeed")->GetStaticField(0xCFB4);
 		}
 
 		static ::System::Int32* StaticGet_BIKDJFJELDN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TrivisionSpeed")->GetStaticField(0xC428);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TrivisionSpeed")->GetStaticField(0xCFB8);
 		}
 
 		::System::Void _ctor()

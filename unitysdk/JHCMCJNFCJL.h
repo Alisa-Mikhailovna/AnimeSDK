@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareTurnActionEntityTeamType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JHCMCJNFCJL_CTOR_OFFSET UNITYSDK_OFFSET(0xB9C9BE0)
-#define JHCMCJNFCJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9C9C10)
+#define JHCMCJNFCJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC0AF800)
+#define JHCMCJNFCJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0AF830)
 
-inline static constexpr unsigned int JHCMCJNFCJL_TypeDefinitionIndex = 55749;
+inline static constexpr unsigned int JHCMCJNFCJL_TypeDefinitionIndex = 56878;
 
 	class JHCMCJNFCJL
 	{

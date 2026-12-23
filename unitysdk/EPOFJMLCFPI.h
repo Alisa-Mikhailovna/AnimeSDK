@@ -4,10 +4,10 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define EPOFJMLCFPI_CTOR_OFFSET UNITYSDK_OFFSET(0x164EBD10)
-#define EPOFJMLCFPI_GET_PROTOCOLDATA_OFFSET UNITYSDK_OFFSET(0x164EBD00)
+#define EPOFJMLCFPI_CTOR_OFFSET UNITYSDK_OFFSET(0x16FC5BC0)
+#define EPOFJMLCFPI_GET_PROTOCOLDATA_OFFSET UNITYSDK_OFFSET(0x16FC5BB0)
 
-inline static constexpr unsigned int EPOFJMLCFPI_TypeDefinitionIndex = 77403;
+inline static constexpr unsigned int EPOFJMLCFPI_TypeDefinitionIndex = 78647;
 
 	class EPOFJMLCFPI : public ::System::ComponentModel::PropertyChangedEventArgs
 	{

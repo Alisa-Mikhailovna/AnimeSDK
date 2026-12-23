@@ -4,18 +4,18 @@
 class PDMEBJHODBM;
 namespace System { class Object; }
 
-#define PDMEBJHODBM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1DDD60)
-#define PDMEBJHODBM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1DDDA0)
-#define PDMEBJHODBM___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F1DDDB0)
+#define PDMEBJHODBM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200A5DC0)
+#define PDMEBJHODBM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200A5E00)
+#define PDMEBJHODBM___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x200A5E10)
 
-inline static constexpr unsigned int PDMEBJHODBM___c_TypeDefinitionIndex = 32912;
+inline static constexpr unsigned int PDMEBJHODBM___c_TypeDefinitionIndex = 33670;
 
 	class PDMEBJHODBM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F410);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13B90);
 		}
 
 		static ::System::Void _cctor()

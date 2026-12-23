@@ -12,21 +12,21 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define CFPAENNGMMO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC8B50)
-#define CFPAENNGMMO_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1EDC8F00)
-#define CFPAENNGMMO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDC8BE0)
-#define CFPAENNGMMO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDC8AA0)
+#define CFPAENNGMMO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC2BBB0)
+#define CFPAENNGMMO_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1FC2BF60)
+#define CFPAENNGMMO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC2BC40)
+#define CFPAENNGMMO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC2BB00)
 
-inline static constexpr unsigned int CFPAENNGMMO_TypeDefinitionIndex = 24659;
+inline static constexpr unsigned int CFPAENNGMMO_TypeDefinitionIndex = 25309;
 
 	class CFPAENNGMMO : public ::RPG::GameCore::SetDynamicValueBase
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* PBLCIKOCKPB; // 0x18
-		::RPG::GameCore::DynamicString* IFNAGLOMHBK; // 0x20
+		::Il2CppArray<::RPG::GameCore::DynamicFloat*>* CAAJDHDLEHI; // 0x18
+		::RPG::GameCore::DynamicFloat* PBLCIKOCKPB; // 0x20
 		::RPG::GameCore::TargetEvaluator* OLPAJJAEEHH; // 0x28
 		::System::String* FHLJGDGMMHK; // 0x30
-		::Il2CppArray<::RPG::GameCore::DynamicFloat*>* CAAJDHDLEHI; // 0x38
+		::RPG::GameCore::DynamicString* IFNAGLOMHBK; // 0x38
 		::RPG::GameCore::NumOperationType PLPPPCEPBDO; // 0x40
 		::RPG::GameCore::RtModifierPropertyType FODBMMCKAEN; // 0x44
 		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x48

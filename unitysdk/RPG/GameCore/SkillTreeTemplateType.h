@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillTreeTemplateType_TypeDefinitionIndex = 15589;
+	inline static constexpr unsigned int SkillTreeTemplateType_TypeDefinitionIndex = 15959;
 
 	enum class SkillTreeTemplateType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationTimeAtmosphereShowNumberType_TypeDefinitionIndex = 25104;
+	inline static constexpr unsigned int ElationTimeAtmosphereShowNumberType_TypeDefinitionIndex = 25761;
 
 	enum class ElationTimeAtmosphereShowNumberType : ::System::Int32
 	{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define XLUA_CAST_FLOAT_CTOR_OFFSET UNITYSDK_OFFSET(0x15B75D50)
+#define XLUA_CAST_FLOAT_CTOR_OFFSET UNITYSDK_OFFSET(0x16570E10)
 
 namespace XLua::Cast
 {
-	inline static constexpr unsigned int Float_TypeDefinitionIndex = 51352;
+	inline static constexpr unsigned int Float_TypeDefinitionIndex = 52431;
 
 	class Float
 	{

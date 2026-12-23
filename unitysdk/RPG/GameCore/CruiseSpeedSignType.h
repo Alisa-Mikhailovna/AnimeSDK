@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CruiseSpeedSignType_TypeDefinitionIndex = 25140;
+	inline static constexpr unsigned int CruiseSpeedSignType_TypeDefinitionIndex = 25797;
 
 	enum class CruiseSpeedSignType : ::System::Int32
 	{

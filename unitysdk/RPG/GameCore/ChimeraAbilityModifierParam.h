@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraAbilityModifierParam; }
 
-#define RPG_GAMECORE_CHIMERAABILITYMODIFIERPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A7ED0)
-#define RPG_GAMECORE_CHIMERAABILITYMODIFIERPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7A7D80)
+#define RPG_GAMECORE_CHIMERAABILITYMODIFIERPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F656AD0)
+#define RPG_GAMECORE_CHIMERAABILITYMODIFIERPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F656980)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraAbilityModifierParam_TypeDefinitionIndex = 16002;
+	inline static constexpr unsigned int ChimeraAbilityModifierParam_TypeDefinitionIndex = 16372;
 
 	class ChimeraAbilityModifierParam : public ::RPG::GameCore::JsonConfig
 	{

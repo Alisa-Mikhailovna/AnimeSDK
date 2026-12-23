@@ -3,7 +3,7 @@
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ValueDropdownList_1_TypeDefinitionIndex = 9982;
+	inline static constexpr unsigned int ValueDropdownList_1_TypeDefinitionIndex = 10111;
 
 	template <typename T>
 	class ValueDropdownList_1

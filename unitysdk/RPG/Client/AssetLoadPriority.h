@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AssetLoadPriority_TypeDefinitionIndex = 42360;
+	inline static constexpr unsigned int AssetLoadPriority_TypeDefinitionIndex = 43005;
 
 	enum class AssetLoadPriority : ::System::Int32
 	{

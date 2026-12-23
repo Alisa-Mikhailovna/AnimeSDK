@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PauseAlertValueDecreaseReason_TypeDefinitionIndex = 58361;
+	inline static constexpr unsigned int PauseAlertValueDecreaseReason_TypeDefinitionIndex = 59493;
 
 	enum class PauseAlertValueDecreaseReason : ::System::Int32
 	{

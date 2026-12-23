@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TSCRendererType_TypeDefinitionIndex = 72184;
+	inline static constexpr unsigned int TSCRendererType_TypeDefinitionIndex = 73397;
 
 	enum class TSCRendererType : ::System::Byte
 	{

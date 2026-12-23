@@ -3,11 +3,11 @@
 #include "unitysdk/OAJOCEIKAGK.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ADVENTURESKILLMPREFRESHPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xCF7C1F0)
+#define RPG_CLIENT_ADVENTURESKILLMPREFRESHPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xD86BCB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventureSkillMPRefreshParam_TypeDefinitionIndex = 70072;
+	inline static constexpr unsigned int AdventureSkillMPRefreshParam_TypeDefinitionIndex = 71274;
 
 	class AdventureSkillMPRefreshParam : public ::System::Object
 	{

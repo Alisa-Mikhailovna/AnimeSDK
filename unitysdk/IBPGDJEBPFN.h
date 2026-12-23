@@ -4,10 +4,10 @@
 class FDBODHHKGFB;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IBPGDJEBPFN_BPDIGKDIJKN_OFFSET UNITYSDK_OFFSET(0x1D80FEB0)
-#define IBPGDJEBPFN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D80FF10)
+#define IBPGDJEBPFN_BPDIGKDIJKN_OFFSET UNITYSDK_OFFSET(0x1E653040)
+#define IBPGDJEBPFN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6530A0)
 
-inline static constexpr unsigned int IBPGDJEBPFN_TypeDefinitionIndex = 37390;
+inline static constexpr unsigned int IBPGDJEBPFN_TypeDefinitionIndex = 38050;
 
 	class IBPGDJEBPFN : public ::System::Object
 	{

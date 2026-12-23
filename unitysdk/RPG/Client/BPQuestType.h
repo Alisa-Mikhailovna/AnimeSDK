@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BPQuestType_TypeDefinitionIndex = 64331;
+	inline static constexpr unsigned int BPQuestType_TypeDefinitionIndex = 65509;
 
 	enum class BPQuestType : ::System::Int32
 	{

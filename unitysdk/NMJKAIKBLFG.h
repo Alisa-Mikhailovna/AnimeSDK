@@ -7,11 +7,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NMJKAIKBLFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC570960)
-#define NMJKAIKBLFG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC570A00)
-#define NMJKAIKBLFG_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC570970)
+#define NMJKAIKBLFG_CTOR_OFFSET UNITYSDK_OFFSET(0xCD249D0)
+#define NMJKAIKBLFG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCD24A70)
+#define NMJKAIKBLFG_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCD249E0)
 
-inline static constexpr unsigned int NMJKAIKBLFG_TypeDefinitionIndex = 60346;
+inline static constexpr unsigned int NMJKAIKBLFG_TypeDefinitionIndex = 61482;
 
 	class NMJKAIKBLFG : public ::System::Object
 	{

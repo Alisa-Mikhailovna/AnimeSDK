@@ -6,11 +6,11 @@ namespace System { class Type; }
 namespace System::Linq::Expressions::Interpreter { class CastInstruction; }
 namespace System::Linq::Expressions::Interpreter { class Instruction; }
 
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_CREATE_OFFSET UNITYSDK_OFFSET(0x2008D9D0)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_CTOR_OFFSET UNITYSDK_OFFSET(0x2008E040)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_GET_CONSUMEDSTACK_OFFSET UNITYSDK_OFFSET(0x2008D970)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_GET_INSTRUCTIONNAME_OFFSET UNITYSDK_OFFSET(0x2008D990)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_GET_PRODUCEDSTACK_OFFSET UNITYSDK_OFFSET(0x2008D980)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_CREATE_OFFSET UNITYSDK_OFFSET(0x20F88FB0)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_CTOR_OFFSET UNITYSDK_OFFSET(0x20F89620)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_GET_CONSUMEDSTACK_OFFSET UNITYSDK_OFFSET(0x20F88F50)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_GET_INSTRUCTIONNAME_OFFSET UNITYSDK_OFFSET(0x20F88F70)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_CASTINSTRUCTION_GET_PRODUCEDSTACK_OFFSET UNITYSDK_OFFSET(0x20F88F60)
 
 namespace System::Linq::Expressions::Interpreter
 {
@@ -19,79 +19,79 @@ namespace System::Linq::Expressions::Interpreter
 	class CastInstruction : public ::System::Linq::Expressions::Interpreter::Instruction
 	{
 	public:
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Decimal()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40500);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Int32()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40508);
-		}
-
 		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Double()
 		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40510);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Byte()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40518);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_UInt16()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40520);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Boolean()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40528);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Single()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40530);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_UInt32()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40538);
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51410);
 		}
 
 		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_SByte()
 		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40540);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Int16()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40548);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Int64()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40550);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Char()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40558);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_String()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40560);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_UInt64()
-		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40568);
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51418);
 		}
 
 		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_DateTime()
 		{
-			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x40570);
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51420);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Char()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51428);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_UInt16()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51430);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Int16()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51438);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_UInt32()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51440);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_UInt64()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51448);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Decimal()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51450);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Byte()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51458);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_String()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51460);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Single()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51468);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Int64()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51470);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Boolean()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51478);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::CastInstruction** StaticGet_s_Int32()
+		{
+			return (::System::Linq::Expressions::Interpreter::CastInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "CastInstruction")->GetStaticField(0x51480);
 		}
 
 		::System::Void _ctor()

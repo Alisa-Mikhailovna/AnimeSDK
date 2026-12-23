@@ -7,18 +7,18 @@ namespace System { class Type; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Reflection { class ConstructorInfo; }
 
-#define LDBCBLHGCLN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1FF35BF0)
-#define LDBCBLHGCLN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF363A0)
-#define LDBCBLHGCLN_KCAMCLANHCC_OFFSET UNITYSDK_OFFSET(0x1FF35EB0)
+#define LDBCBLHGCLN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x20DE6D50)
+#define LDBCBLHGCLN_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E23BB0)
+#define LDBCBLHGCLN_KCAMCLANHCC_OFFSET UNITYSDK_OFFSET(0x20E236C0)
 
-inline static constexpr unsigned int LDBCBLHGCLN_TypeDefinitionIndex = 45294;
+inline static constexpr unsigned int LDBCBLHGCLN_TypeDefinitionIndex = 46089;
 
 	class LDBCBLHGCLN : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::System::Reflection::ConstructorInfo*>** StaticGet_AEFFOKJDDEH()
 		{
-			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::System::Reflection::ConstructorInfo*>**)UnitySDK::FromName("", "LDBCBLHGCLN")->GetStaticField(0x65700);
+			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::System::Reflection::ConstructorInfo*>**)UnitySDK::FromName("", "LDBCBLHGCLN")->GetStaticField(0x3CCC0);
 		}
 
 		static ::System::Void _cctor()

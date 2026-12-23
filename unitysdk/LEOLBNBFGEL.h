@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LEOLBNBFGEL_TypeDefinitionIndex = 54942;
+inline static constexpr unsigned int LEOLBNBFGEL_TypeDefinitionIndex = 56071;
 
 	class LEOLBNBFGEL
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LJDKBAIOLIP_TypeDefinitionIndex = 71197;
+inline static constexpr unsigned int LJDKBAIOLIP_TypeDefinitionIndex = 72403;
 
 	class LJDKBAIOLIP
 	{

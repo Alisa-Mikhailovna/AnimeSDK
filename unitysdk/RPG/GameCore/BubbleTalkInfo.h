@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BubbleTalkInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BUBBLETALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E68FC90)
-#define RPG_GAMECORE_BUBBLETALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E68F940)
+#define RPG_GAMECORE_BUBBLETALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F53E720)
+#define RPG_GAMECORE_BUBBLETALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F53E3D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BubbleTalkInfo_TypeDefinitionIndex = 20739;
+	inline static constexpr unsigned int BubbleTalkInfo_TypeDefinitionIndex = 21386;
 
 	class BubbleTalkInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirEquipEnchantRow; }
 
-#define RPG_GAMECORE_PIXAIREQUIPENCHANTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB33530)
-#define RPG_GAMECORE_PIXAIREQUIPENCHANTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB333A0)
+#define RPG_GAMECORE_PIXAIREQUIPENCHANTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DDB10)
+#define RPG_GAMECORE_PIXAIREQUIPENCHANTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9DD980)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirEquipEnchantRow_TypeDefinitionIndex = 12216;
+	inline static constexpr unsigned int PixAirEquipEnchantRow_TypeDefinitionIndex = 12579;
 
 	class PixAirEquipEnchantRow : public ::System::Object
 	{

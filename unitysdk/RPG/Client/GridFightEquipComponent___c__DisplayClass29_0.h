@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightEquipItemData; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCOMPONENT___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDACF070)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCOMPONENT___C__DISPLAYCLASS29_0___CHECKEQUIPUPDATE_B__1_OFFSET UNITYSDK_OFFSET(0xDACF3E0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCOMPONENT___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE456F70)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCOMPONENT___C__DISPLAYCLASS29_0___CHECKEQUIPUPDATE_B__1_OFFSET UNITYSDK_OFFSET(0xE4572E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipComponent___c__DisplayClass29_0_TypeDefinitionIndex = 66524;
+	inline static constexpr unsigned int GridFightEquipComponent___c__DisplayClass29_0_TypeDefinitionIndex = 67716;
 
 	class GridFightEquipComponent___c__DisplayClass29_0 : public ::System::Object
 	{

@@ -6,26 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyProgressRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRAINPARTYPROGRESSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE47B80)
-#define RPG_GAMECORE_TRAINPARTYPROGRESSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE47840)
+#define RPG_GAMECORE_TRAINPARTYPROGRESSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF19D0)
+#define RPG_GAMECORE_TRAINPARTYPROGRESSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCF1690)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyProgressRow_TypeDefinitionIndex = 15463;
+	inline static constexpr unsigned int TrainPartyProgressRow_TypeDefinitionIndex = 15833;
 
 	class TrainPartyProgressRow : public ::System::Object
 	{
 	public:
-		::System::String* PassengerUnlockActPath; // 0x10
-		::Il2CppArray<::System::UInt32>* TeamIDList; // 0x18
+		::Il2CppArray<::System::UInt32>* TeamIDList; // 0x10
+		::System::String* PassengerUnlockActPath; // 0x18
 		::Il2CppArray<::System::UInt32>* UnlockPassengerList; // 0x20
-		::System::UInt32 UnlcokRequireArea; // 0x28
-		::System::UInt32 ProgressID; // 0x2C
-		::System::UInt32 CoinRatio; // 0x30
-		::System::UInt32 InitialStatExp; // 0x34
+		::RPG::Client::TextID ProgressTitle; // 0x28
 		::System::UInt32 StatRatio; // 0x38
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID ProgressTitle; // 0x40
+		::System::UInt32 InitialStatExp; // 0x3C
+		::System::UInt32 CoinRatio; // 0x40
+		::System::UInt32 ProgressID; // 0x44
+		::System::UInt32 UnlcokRequireArea; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TRAINPARTYPROGRESSROW_CTOR_OFFSET))(this);

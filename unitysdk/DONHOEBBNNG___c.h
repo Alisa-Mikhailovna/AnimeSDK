@@ -4,18 +4,18 @@
 class DONHOEBBNNG;
 namespace System { class Object; }
 
-#define DONHOEBBNNG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4E4810)
-#define DONHOEBBNNG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E4840)
-#define DONHOEBBNNG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F4E4850)
+#define DONHOEBBNNG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203B36E0)
+#define DONHOEBBNNG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203B3710)
+#define DONHOEBBNNG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x203B3720)
 
-inline static constexpr unsigned int DONHOEBBNNG___c_TypeDefinitionIndex = 31146;
+inline static constexpr unsigned int DONHOEBBNNG___c_TypeDefinitionIndex = 31904;
 
 	class DONHOEBBNNG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F190);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x258E0);
 		}
 
 		static ::System::Void _cctor()

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PAJHIBDCGDG_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CE140)
+#define PAJHIBDCGDG_CTOR_OFFSET UNITYSDK_OFFSET(0xD0DCA80)
 
-inline static constexpr unsigned int PAJHIBDCGDG_TypeDefinitionIndex = 58261;
+inline static constexpr unsigned int PAJHIBDCGDG_TypeDefinitionIndex = 59393;
 
 	class PAJHIBDCGDG : public ::System::Object
 	{

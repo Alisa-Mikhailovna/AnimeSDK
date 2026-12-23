@@ -5,10 +5,10 @@
 class IOMEMIEAPJO;
 namespace RPG::Client { class IRogueMiracleInfo; }
 
-#define BCFMCBANBOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1709EC60)
-#define BCFMCBANBOG_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0x1709EC70)
+#define BCFMCBANBOG_CTOR_OFFSET UNITYSDK_OFFSET(0xBB07230)
+#define BCFMCBANBOG_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xBB07240)
 
-inline static constexpr unsigned int BCFMCBANBOG_TypeDefinitionIndex = 69036;
+inline static constexpr unsigned int BCFMCBANBOG_TypeDefinitionIndex = 70237;
 
 	class BCFMCBANBOG : public ::DOLNICOMJJM
 	{

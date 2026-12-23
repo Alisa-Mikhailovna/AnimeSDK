@@ -4,7 +4,7 @@
 
 namespace MessagePack::Unity::Extension
 {
-	inline static constexpr unsigned int UnsafeBlitFormatterBase_2_TypeDefinitionIndex = 10162;
+	inline static constexpr unsigned int UnsafeBlitFormatterBase_2_TypeDefinitionIndex = 10291;
 
 	template <typename T1, typename T2>
 	class UnsafeBlitFormatterBase_2 : public ::System::Object

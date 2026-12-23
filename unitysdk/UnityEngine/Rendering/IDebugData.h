@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int IDebugData_TypeDefinitionIndex = 36449;
+	inline static constexpr unsigned int IDebugData_TypeDefinitionIndex = 37207;
 
 	class IDebugData
 	{

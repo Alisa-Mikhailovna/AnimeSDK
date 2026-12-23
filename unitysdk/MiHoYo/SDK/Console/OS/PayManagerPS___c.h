@@ -5,25 +5,25 @@ namespace MiHoYo::SDK { class NetworkResponseModel; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_CONSOLE_OS_PAYMANAGERPS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE5C680)
-#define MIHOYO_SDK_CONSOLE_OS_PAYMANAGERPS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE5C6C0)
-#define MIHOYO_SDK_CONSOLE_OS_PAYMANAGERPS___C__CHECKCONSOLEPAY_B__8_1_OFFSET UNITYSDK_OFFSET(0x1CE5C6D0)
+#define MIHOYO_SDK_CONSOLE_OS_PAYMANAGERPS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDCEA90)
+#define MIHOYO_SDK_CONSOLE_OS_PAYMANAGERPS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDCEAD0)
+#define MIHOYO_SDK_CONSOLE_OS_PAYMANAGERPS___C__CHECKCONSOLEPAY_B__8_1_OFFSET UNITYSDK_OFFSET(0x1DDCEAE0)
 
 namespace MiHoYo::SDK::Console::OS
 {
-	inline static constexpr unsigned int PayManagerPS___c_TypeDefinitionIndex = 9102;
+	inline static constexpr unsigned int PayManagerPS___c_TypeDefinitionIndex = 9221;
 
 	class PayManagerPS___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Console.OS", "<>c")->GetStaticField(0x5CB90);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Console.OS", "<>c")->GetStaticField(0x44BE0);
 		}
 
 		static ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>** StaticGet___9__8_1()
 		{
-			return (::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>**)UnitySDK::FromName("MiHoYo.SDK.Console.OS", "<>c")->GetStaticField(0x5CB98);
+			return (::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>**)UnitySDK::FromName("MiHoYo.SDK.Console.OS", "<>c")->GetStaticField(0x44BE8);
 		}
 
 		static ::System::Void _cctor()

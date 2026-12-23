@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EAudienceHideReason_TypeDefinitionIndex = 71105;
+	inline static constexpr unsigned int EAudienceHideReason_TypeDefinitionIndex = 72311;
 
 	enum class EAudienceHideReason : ::System::Int32
 	{

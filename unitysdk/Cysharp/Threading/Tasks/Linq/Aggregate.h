@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Aggregate_TypeDefinitionIndex = 46233;
+	inline static constexpr unsigned int Aggregate_TypeDefinitionIndex = 47061;
 
 	class Aggregate : public ::System::Object
 	{

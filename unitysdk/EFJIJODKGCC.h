@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class DrinkMakerController; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EFJIJODKGCC_CTOR_OFFSET UNITYSDK_OFFSET(0x14810290)
-#define EFJIJODKGCC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x148102A0)
-#define EFJIJODKGCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14810340)
-#define EFJIJODKGCC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x14810390)
-#define EFJIJODKGCC_TICK_OFFSET UNITYSDK_OFFSET(0x148102E0)
+#define EFJIJODKGCC_CTOR_OFFSET UNITYSDK_OFFSET(0x162E94B0)
+#define EFJIJODKGCC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x162E94C0)
+#define EFJIJODKGCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x162E9560)
+#define EFJIJODKGCC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x162E95B0)
+#define EFJIJODKGCC_TICK_OFFSET UNITYSDK_OFFSET(0x162E9500)
 
-inline static constexpr unsigned int EFJIJODKGCC_TypeDefinitionIndex = 53882;
+inline static constexpr unsigned int EFJIJODKGCC_TypeDefinitionIndex = 55011;
 
 	class EFJIJODKGCC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::DrinkMakerController* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::DrinkMakerController* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::DrinkMakerController* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::DrinkMakerController*))((::PBYTE)hIl2Cpp + EFJIJODKGCC_CTOR_OFFSET))(this, a1, a2);

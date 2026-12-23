@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_AssetTypeWrapper_TypeDefinitionIndex = 41534;
+	inline static constexpr unsigned int HEU_AssetTypeWrapper_TypeDefinitionIndex = 42192;
 
 	enum class HEU_AssetTypeWrapper : ::System::Int32
 	{

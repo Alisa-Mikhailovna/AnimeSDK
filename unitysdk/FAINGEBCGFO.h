@@ -3,10 +3,10 @@
 #include "unitysdk/DGBHGHNHBHO.h"
 #include "unitysdk/RPG/Client/LittleGame/Move/MoveState.h"
 
-#define FAINGEBCGFO_CTOR_OFFSET UNITYSDK_OFFSET(0x165938D0)
-#define FAINGEBCGFO_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0x165938C0)
+#define FAINGEBCGFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1706D740)
+#define FAINGEBCGFO_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0x1706D730)
 
-inline static constexpr unsigned int FAINGEBCGFO_TypeDefinitionIndex = 79128;
+inline static constexpr unsigned int FAINGEBCGFO_TypeDefinitionIndex = 80373;
 
 	class FAINGEBCGFO : public ::DGBHGHNHBHO
 	{

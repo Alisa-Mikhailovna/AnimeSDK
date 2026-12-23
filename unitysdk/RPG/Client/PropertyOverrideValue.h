@@ -7,11 +7,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Shader; }
 
-#define RPG_CLIENT_PROPERTYOVERRIDEVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xE85FEB0)
+#define RPG_CLIENT_PROPERTYOVERRIDEVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xF215B80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PropertyOverrideValue_TypeDefinitionIndex = 73000;
+	inline static constexpr unsigned int PropertyOverrideValue_TypeDefinitionIndex = 74211;
 
 	class PropertyOverrideValue : public ::System::Object
 	{

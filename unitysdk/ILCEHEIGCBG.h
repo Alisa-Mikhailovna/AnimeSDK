@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define ILCEHEIGCBG_CTOR_OFFSET UNITYSDK_OFFSET(0x1747BB30)
-#define ILCEHEIGCBG_GET_AVATARS_OFFSET UNITYSDK_OFFSET(0x1747BB20)
-#define ILCEHEIGCBG_GET_ROUTEID_OFFSET UNITYSDK_OFFSET(0x1747BB10)
+#define ILCEHEIGCBG_CTOR_OFFSET UNITYSDK_OFFSET(0xBE50110)
+#define ILCEHEIGCBG_GET_AVATARS_OFFSET UNITYSDK_OFFSET(0xBE50100)
+#define ILCEHEIGCBG_GET_ROUTEID_OFFSET UNITYSDK_OFFSET(0xBE500F0)
 
-inline static constexpr unsigned int ILCEHEIGCBG_TypeDefinitionIndex = 65292;
+inline static constexpr unsigned int ILCEHEIGCBG_TypeDefinitionIndex = 66476;
 
 	class ILCEHEIGCBG : public ::System::Object
 	{

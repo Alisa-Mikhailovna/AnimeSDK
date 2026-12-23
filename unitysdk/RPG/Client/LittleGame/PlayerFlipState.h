@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int PlayerFlipState_TypeDefinitionIndex = 43312;
+	inline static constexpr unsigned int PlayerFlipState_TypeDefinitionIndex = 43960;
 
 	enum class PlayerFlipState : ::System::Int32
 	{

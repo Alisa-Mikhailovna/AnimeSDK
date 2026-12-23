@@ -5,10 +5,10 @@ class NLHACPDMPIC;
 namespace RPG::Client::DiceCombat { class DiceCombatShopPageParam; }
 namespace RPG::Client::Promises { class IPromise; }
 
-#define NLHACPDMPIC___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC54E360)
-#define NLHACPDMPIC___C__DISPLAYCLASS21_0__HANDLESHOWSHOPPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xC5509D0)
+#define NLHACPDMPIC___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCD00160)
+#define NLHACPDMPIC___C__DISPLAYCLASS21_0__HANDLESHOWSHOPPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xCD027B0)
 
-inline static constexpr unsigned int NLHACPDMPIC___c__DisplayClass21_0_TypeDefinitionIndex = 78514;
+inline static constexpr unsigned int NLHACPDMPIC___c__DisplayClass21_0_TypeDefinitionIndex = 79759;
 
 	class NLHACPDMPIC___c__DisplayClass21_0 : public ::System::Object
 	{

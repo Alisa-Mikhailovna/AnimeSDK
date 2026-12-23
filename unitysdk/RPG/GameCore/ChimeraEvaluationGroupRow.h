@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraEvaluationGroupRow; }
 
-#define RPG_GAMECORE_CHIMERAEVALUATIONGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BD4B0)
-#define RPG_GAMECORE_CHIMERAEVALUATIONGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7BD3C0)
+#define RPG_GAMECORE_CHIMERAEVALUATIONGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66BC50)
+#define RPG_GAMECORE_CHIMERAEVALUATIONGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F66BB60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraEvaluationGroupRow_TypeDefinitionIndex = 13097;
+	inline static constexpr unsigned int ChimeraEvaluationGroupRow_TypeDefinitionIndex = 13463;
 
 	class ChimeraEvaluationGroupRow : public ::System::Object
 	{

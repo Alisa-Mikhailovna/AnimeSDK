@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_CLOUD_CLOUDDATASTORAGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CDCAB60)
-#define MIHOYO_SDK_CLOUD_CLOUDDATASTORAGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDCABA0)
-#define MIHOYO_SDK_CLOUD_CLOUDDATASTORAGE___C__STARTLOADINGCOROUTINEIFNEED_B__21_0_OFFSET UNITYSDK_OFFSET(0x1CDCABB0)
+#define MIHOYO_SDK_CLOUD_CLOUDDATASTORAGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBE7090)
+#define MIHOYO_SDK_CLOUD_CLOUDDATASTORAGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE70D0)
+#define MIHOYO_SDK_CLOUD_CLOUDDATASTORAGE___C__STARTLOADINGCOROUTINEIFNEED_B__21_0_OFFSET UNITYSDK_OFFSET(0x1DBE70E0)
 
 namespace MiHoYo::SDK::Cloud
 {
-	inline static constexpr unsigned int CloudDataStorage___c_TypeDefinitionIndex = 8891;
+	inline static constexpr unsigned int CloudDataStorage___c_TypeDefinitionIndex = 8998;
 
 	class CloudDataStorage___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__21_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.Cloud", "<>c")->GetStaticField(0x53CB0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Cloud", "<>c")->GetStaticField(0x53CB8);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Cloud", "<>c")->GetStaticField(0x3C500);
+		}
+
+		static ::System::Action** StaticGet___9__21_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.Cloud", "<>c")->GetStaticField(0x3C508);
 		}
 
 		static ::System::Void _cctor()

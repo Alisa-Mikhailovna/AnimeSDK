@@ -14,53 +14,53 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DEEGAJPPPBG_CTOR_OFFSET UNITYSDK_OFFSET(0xEE4D070)
-#define DEEGAJPPPBG_DHFBDMHFNIK_OFFSET UNITYSDK_OFFSET(0xEE4BAD0)
-#define DEEGAJPPPBG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEE4CF90)
-#define DEEGAJPPPBG_DKOIMGEHNCF_OFFSET UNITYSDK_OFFSET(0xEE4BB20)
-#define DEEGAJPPPBG_FCOMCBOECID_OFFSET UNITYSDK_OFFSET(0xEE4C5B0)
-#define DEEGAJPPPBG_KCLCICKJBCH_OFFSET UNITYSDK_OFFSET(0xEE4C520)
-#define DEEGAJPPPBG_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xEE4BA10)
-#define DEEGAJPPPBG_MGHBJGAFLBI_OFFSET UNITYSDK_OFFSET(0xEE4C7D0)
-#define DEEGAJPPPBG_MNDDGALECDH_OFFSET UNITYSDK_OFFSET(0xEE4C440)
-#define DEEGAJPPPBG_MOKNCFJICIC_OFFSET UNITYSDK_OFFSET(0xEE4BA80)
-#define DEEGAJPPPBG_NOKLFHJPEAE_OFFSET UNITYSDK_OFFSET(0xEE4C790)
-#define DEEGAJPPPBG_OLEHHDHEJGB_OFFSET UNITYSDK_OFFSET(0xEE4D020)
-#define DEEGAJPPPBG_PFCKLEMPAAD_OFFSET UNITYSDK_OFFSET(0xEE4BA70)
-#define DEEGAJPPPBG_PKNAKPALBEK_1_OFFSET UNITYSDK_OFFSET(0xEE4C320)
-#define DEEGAJPPPBG_PKNAKPALBEK_OFFSET UNITYSDK_OFFSET(0xEE4C010)
+#define DEEGAJPPPBG_CTOR_OFFSET UNITYSDK_OFFSET(0xFB94E00)
+#define DEEGAJPPPBG_DHFBDMHFNIK_OFFSET UNITYSDK_OFFSET(0xFB93850)
+#define DEEGAJPPPBG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFB94D20)
+#define DEEGAJPPPBG_DKOIMGEHNCF_OFFSET UNITYSDK_OFFSET(0xFB938A0)
+#define DEEGAJPPPBG_FCOMCBOECID_OFFSET UNITYSDK_OFFSET(0xFB94340)
+#define DEEGAJPPPBG_KCLCICKJBCH_OFFSET UNITYSDK_OFFSET(0xFB942B0)
+#define DEEGAJPPPBG_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xFB93790)
+#define DEEGAJPPPBG_MGHBJGAFLBI_OFFSET UNITYSDK_OFFSET(0xFB94560)
+#define DEEGAJPPPBG_MNDDGALECDH_OFFSET UNITYSDK_OFFSET(0xFB941D0)
+#define DEEGAJPPPBG_MOKNCFJICIC_OFFSET UNITYSDK_OFFSET(0xFB93800)
+#define DEEGAJPPPBG_NOKLFHJPEAE_OFFSET UNITYSDK_OFFSET(0xFB94520)
+#define DEEGAJPPPBG_OLEHHDHEJGB_OFFSET UNITYSDK_OFFSET(0xFB94DB0)
+#define DEEGAJPPPBG_PFCKLEMPAAD_OFFSET UNITYSDK_OFFSET(0xFB937F0)
+#define DEEGAJPPPBG_PKNAKPALBEK_1_OFFSET UNITYSDK_OFFSET(0xFB940B0)
+#define DEEGAJPPPBG_PKNAKPALBEK_OFFSET UNITYSDK_OFFSET(0xFB93DA0)
 
-inline static constexpr unsigned int DEEGAJPPPBG_TypeDefinitionIndex = 58204;
+inline static constexpr unsigned int DEEGAJPPPBG_TypeDefinitionIndex = 59336;
 
 	class DEEGAJPPPBG : public ::RPG::GameCore::GameComponentBase
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::COKLGCPKGIE*>* ILMKKLLICHA; // 0x18
-		::RPG::GameCore::TransformComponent* LMCMCFHLJEJ; // 0x20
+		::RPG::GameCore::TransformComponent* LMCMCFHLJEJ; // 0x18
+		::MHEPLMICGAO* HPBCADIENBE; // 0x20
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::RPG::GameCore::EntityTag>*>* IPMGFAJEEFP; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::RPG::GameCore::EntityTag>*>* GBCANCFOAKP; // 0x30
-		::MHEPLMICGAO* HPBCADIENBE; // 0x38
-		::EAHGHBMGCJE* DJFOLMKFBLL; // 0x40
-		::System::Single HKEGCBCHCKJ; // 0x48
-		::System::Int32 BIILCFAOPLN; // 0x4C
-		static ::System::Single* StaticGet_JGFCHJCLKKH()
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::COKLGCPKGIE*>* ILMKKLLICHA; // 0x30
+		::EAHGHBMGCJE* DJFOLMKFBLL; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::RPG::GameCore::EntityTag>*>* GBCANCFOAKP; // 0x40
+		::System::Int32 BIILCFAOPLN; // 0x48
+		::System::Single HKEGCBCHCKJ; // 0x4C
+		static ::System::Single* StaticGet_MCIJCCJMCAG()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "DEEGAJPPPBG")->GetStaticField(0x5620);
+			return (::System::Single*)UnitySDK::FromName("", "DEEGAJPPPBG")->GetStaticField(0x5BB0);
 		}
 
 		static ::System::Single* StaticGet_MMEGPLFBNAK()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "DEEGAJPPPBG")->GetStaticField(0x5624);
+			return (::System::Single*)UnitySDK::FromName("", "DEEGAJPPPBG")->GetStaticField(0x5BB4);
 		}
 
-		static ::System::Single* StaticGet_MCIJCCJMCAG()
+		static ::System::Single* StaticGet_JGFCHJCLKKH()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "DEEGAJPPPBG")->GetStaticField(0x5628);
+			return (::System::Single*)UnitySDK::FromName("", "DEEGAJPPPBG")->GetStaticField(0x5BB8);
 		}
 
 		static ::System::Single* StaticGet_KNLOFMMHMOF()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "DEEGAJPPPBG")->GetStaticField(0x562C);
+			return (::System::Single*)UnitySDK::FromName("", "DEEGAJPPPBG")->GetStaticField(0x5BBC);
 		}
 
 		::System::Void _ctor()

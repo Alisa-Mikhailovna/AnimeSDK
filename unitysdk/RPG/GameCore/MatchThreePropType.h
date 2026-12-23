@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreePropType_TypeDefinitionIndex = 10405;
+	inline static constexpr unsigned int MatchThreePropType_TypeDefinitionIndex = 10696;
 
 	enum class MatchThreePropType : ::System::Int32
 	{

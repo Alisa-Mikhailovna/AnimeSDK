@@ -3,11 +3,11 @@
 #include "unitysdk/ScenenLightManager/BaseComponentExportData.h"
 namespace System { class String; }
 
-#define SCENENLIGHTMANAGER_LIGHTWEIGHTPREFAB_EXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4844D0)
+#define SCENENLIGHTMANAGER_LIGHTWEIGHTPREFAB_EXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE58D10)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int LightWeightPrefab_ExportData_TypeDefinitionIndex = 50186;
+	inline static constexpr unsigned int LightWeightPrefab_ExportData_TypeDefinitionIndex = 51043;
 
 	class LightWeightPrefab_ExportData : public ::ScenenLightManager::BaseComponentExportData
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PreShowStanceCheckType_TypeDefinitionIndex = 25228;
+	inline static constexpr unsigned int PreShowStanceCheckType_TypeDefinitionIndex = 25885;
 
 	enum class PreShowStanceCheckType : ::System::Int32
 	{

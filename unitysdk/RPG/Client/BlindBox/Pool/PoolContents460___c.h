@@ -8,31 +8,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_BLINDBOX_POOL_POOLCONTENTS460___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD1F3CF0)
-#define RPG_CLIENT_BLINDBOX_POOL_POOLCONTENTS460___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD1F3D30)
-#define RPG_CLIENT_BLINDBOX_POOL_POOLCONTENTS460___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xD1F3D40)
-#define RPG_CLIENT_BLINDBOX_POOL_POOLCONTENTS460___C___CTOR_B__0_1_OFFSET UNITYSDK_OFFSET(0xD1F3D90)
+#define RPG_CLIENT_BLINDBOX_POOL_POOLCONTENTS460___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDB295F0)
+#define RPG_CLIENT_BLINDBOX_POOL_POOLCONTENTS460___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDB29630)
+#define RPG_CLIENT_BLINDBOX_POOL_POOLCONTENTS460___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xDB29640)
+#define RPG_CLIENT_BLINDBOX_POOL_POOLCONTENTS460___C___CTOR_B__0_1_OFFSET UNITYSDK_OFFSET(0xDB29690)
 
 namespace RPG::Client::BlindBox::Pool
 {
-	inline static constexpr unsigned int PoolContents460___c_TypeDefinitionIndex = 77259;
+	inline static constexpr unsigned int PoolContents460___c_TypeDefinitionIndex = 78503;
 
 	class PoolContents460___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.BlindBox.Pool", "<>c")->GetStaticField(0x5BE50);
-		}
-
 		static ::System::Func_2<::RPG::Client::Pet::BlindBox::IBlindBoxPet*, ::RPG::Client::Pet::PetIdentifier>** StaticGet___9__0_1()
 		{
-			return (::System::Func_2<::RPG::Client::Pet::BlindBox::IBlindBoxPet*, ::RPG::Client::Pet::PetIdentifier>**)UnitySDK::FromName("RPG.Client.BlindBox.Pool", "<>c")->GetStaticField(0x5BE58);
+			return (::System::Func_2<::RPG::Client::Pet::BlindBox::IBlindBoxPet*, ::RPG::Client::Pet::PetIdentifier>**)UnitySDK::FromName("RPG.Client.BlindBox.Pool", "<>c")->GetStaticField(0x6BAF0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.BlindBox.Pool", "<>c")->GetStaticField(0x6BAF8);
 		}
 
 		static ::System::Func_2<::RPG::Client::BlindBox::Pool::IPoolContentEntry*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::Pet::BlindBox::IBlindBoxPet*>*>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::RPG::Client::BlindBox::Pool::IPoolContentEntry*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::Pet::BlindBox::IBlindBoxPet*>*>**)UnitySDK::FromName("RPG.Client.BlindBox.Pool", "<>c")->GetStaticField(0x5BE60);
+			return (::System::Func_2<::RPG::Client::BlindBox::Pool::IPoolContentEntry*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::Pet::BlindBox::IBlindBoxPet*>*>**)UnitySDK::FromName("RPG.Client.BlindBox.Pool", "<>c")->GetStaticField(0x6BB00);
 		}
 
 		static ::System::Void _cctor()

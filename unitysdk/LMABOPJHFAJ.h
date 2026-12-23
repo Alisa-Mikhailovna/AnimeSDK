@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsAllLightTeamDied; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMABOPJHFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC019890)
-#define LMABOPJHFAJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0198C0)
+#define LMABOPJHFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC783E60)
+#define LMABOPJHFAJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC783E90)
 
-inline static constexpr unsigned int LMABOPJHFAJ_TypeDefinitionIndex = 55799;
+inline static constexpr unsigned int LMABOPJHFAJ_TypeDefinitionIndex = 56928;
 
 	class LMABOPJHFAJ
 	{

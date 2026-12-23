@@ -5,11 +5,11 @@ class MNBNFBAMKKI;
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EOHDKCHDCAI_CTOR_OFFSET UNITYSDK_OFFSET(0x164D28B0)
-#define EOHDKCHDCAI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x164D2920)
-#define EOHDKCHDCAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164D2960)
+#define EOHDKCHDCAI_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA1840)
+#define EOHDKCHDCAI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16FA18B0)
+#define EOHDKCHDCAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16FA18F0)
 
-inline static constexpr unsigned int EOHDKCHDCAI_TypeDefinitionIndex = 55057;
+inline static constexpr unsigned int EOHDKCHDCAI_TypeDefinitionIndex = 56186;
 
 	class EOHDKCHDCAI
 	{

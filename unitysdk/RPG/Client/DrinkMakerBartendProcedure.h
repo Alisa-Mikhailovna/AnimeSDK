@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DrinkMakerBartendProcedure_TypeDefinitionIndex = 65033;
+	inline static constexpr unsigned int DrinkMakerBartendProcedure_TypeDefinitionIndex = 66217;
 
 	enum class DrinkMakerBartendProcedure : ::System::Int32
 	{

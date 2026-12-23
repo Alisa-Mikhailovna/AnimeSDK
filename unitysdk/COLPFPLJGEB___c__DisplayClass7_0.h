@@ -4,10 +4,10 @@
 namespace RPG::Client::LittleGame::CakeRace { class CakeRaceCatMonoView; }
 namespace System { class String; }
 
-#define COLPFPLJGEB___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE60A4E0)
-#define COLPFPLJGEB___C__DISPLAYCLASS7_0__BUILDCATLOCKFOODCOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xE60B7E0)
+#define COLPFPLJGEB___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF2EC9B0)
+#define COLPFPLJGEB___C__DISPLAYCLASS7_0__BUILDCATLOCKFOODCOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xF2EDCB0)
 
-inline static constexpr unsigned int COLPFPLJGEB___c__DisplayClass7_0_TypeDefinitionIndex = 78761;
+inline static constexpr unsigned int COLPFPLJGEB___c__DisplayClass7_0_TypeDefinitionIndex = 80006;
 
 	class COLPFPLJGEB___c__DisplayClass7_0 : public ::System::Object
 	{

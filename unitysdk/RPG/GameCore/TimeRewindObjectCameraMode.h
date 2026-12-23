@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindObjectCameraMode_TypeDefinitionIndex = 16778;
+	inline static constexpr unsigned int TimeRewindObjectCameraMode_TypeDefinitionIndex = 17393;
 
 	enum class TimeRewindObjectCameraMode : ::System::Int32
 	{

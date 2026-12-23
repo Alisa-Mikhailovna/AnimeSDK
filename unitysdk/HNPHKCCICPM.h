@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HNPHKCCICPM_TypeDefinitionIndex = 33547;
+inline static constexpr unsigned int HNPHKCCICPM_TypeDefinitionIndex = 34305;
 
 	enum class HNPHKCCICPM : ::System::Int32
 	{

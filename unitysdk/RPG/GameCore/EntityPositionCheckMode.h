@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityPositionCheckMode_TypeDefinitionIndex = 16445;
+	inline static constexpr unsigned int EntityPositionCheckMode_TypeDefinitionIndex = 16876;
 
 	enum class EntityPositionCheckMode : ::System::Int32
 	{

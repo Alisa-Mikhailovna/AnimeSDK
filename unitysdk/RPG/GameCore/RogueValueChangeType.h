@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueValueChangeType_TypeDefinitionIndex = 10609;
+	inline static constexpr unsigned int RogueValueChangeType_TypeDefinitionIndex = 10900;
 
 	enum class RogueValueChangeType : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class DBIAIJKONFB;
 namespace System { class Object; }
 
-#define DBIAIJKONFB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F436670)
-#define DBIAIJKONFB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4366B0)
-#define DBIAIJKONFB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F4366C0)
+#define DBIAIJKONFB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20304140)
+#define DBIAIJKONFB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20304180)
+#define DBIAIJKONFB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20304190)
 
-inline static constexpr unsigned int DBIAIJKONFB___c_TypeDefinitionIndex = 26808;
+inline static constexpr unsigned int DBIAIJKONFB___c_TypeDefinitionIndex = 27466;
 
 	class DBIAIJKONFB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x204D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xDC90);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GJPBCNIIEOB_Mode_TypeDefinitionIndex = 73240;
+inline static constexpr unsigned int GJPBCNIIEOB_Mode_TypeDefinitionIndex = 74451;
 
 	enum class GJPBCNIIEOB_Mode : ::System::Int32
 	{

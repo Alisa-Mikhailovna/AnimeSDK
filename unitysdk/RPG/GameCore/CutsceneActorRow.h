@@ -5,20 +5,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CutsceneActorRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CUTSCENEACTORROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7FD4A0)
-#define RPG_GAMECORE_CUTSCENEACTORROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7FD2C0)
+#define RPG_GAMECORE_CUTSCENEACTORROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6BD120)
+#define RPG_GAMECORE_CUTSCENEACTORROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6BCF40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CutsceneActorRow_TypeDefinitionIndex = 13171;
+	inline static constexpr unsigned int CutsceneActorRow_TypeDefinitionIndex = 13537;
 
 	class CutsceneActorRow : public ::System::Object
 	{
 	public:
-		::System::String* ResidentPossessionKey; // 0x10
+		::System::String* ActorModelPath; // 0x10
 		::Il2CppArray<::System::String*>* ResidentEffectKey; // 0x18
-		::System::String* ActorID; // 0x20
-		::System::String* ActorModelPath; // 0x28
+		::System::String* ResidentPossessionKey; // 0x20
+		::System::String* ActorID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CUTSCENEACTORROW_CTOR_OFFSET))(this);

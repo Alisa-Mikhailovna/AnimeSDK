@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BPChangeValueType_TypeDefinitionIndex = 25162;
+	inline static constexpr unsigned int BPChangeValueType_TypeDefinitionIndex = 25819;
 
 	enum class BPChangeValueType : ::System::Int32
 	{

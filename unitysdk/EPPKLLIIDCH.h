@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EPPKLLIIDCH_CTOR_OFFSET UNITYSDK_OFFSET(0x164EDA40)
-#define EPPKLLIIDCH_GET_SENDERRUNTIMEID_OFFSET UNITYSDK_OFFSET(0x164EDA50)
+#define EPPKLLIIDCH_CTOR_OFFSET UNITYSDK_OFFSET(0x16FC7900)
+#define EPPKLLIIDCH_GET_SENDERRUNTIMEID_OFFSET UNITYSDK_OFFSET(0x16FC7910)
 
-inline static constexpr unsigned int EPPKLLIIDCH_TypeDefinitionIndex = 81977;
+inline static constexpr unsigned int EPPKLLIIDCH_TypeDefinitionIndex = 83888;
 
 	class EPPKLLIIDCH : public ::System::Object
 	{

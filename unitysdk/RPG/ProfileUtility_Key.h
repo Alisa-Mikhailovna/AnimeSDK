@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define RPG_PROFILEUTILITY_KEY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE6E990)
-#define RPG_PROFILEUTILITY_KEY_CTOR_OFFSET UNITYSDK_OFFSET(0x3E9EE60)
-#define RPG_PROFILEUTILITY_KEY_EQUALS_OFFSET UNITYSDK_OFFSET(0x3E74780)
-#define RPG_PROFILEUTILITY_KEY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3E9EE90)
+#define RPG_PROFILEUTILITY_KEY_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D3B880)
+#define RPG_PROFILEUTILITY_KEY_CTOR_OFFSET UNITYSDK_OFFSET(0x3EECB00)
+#define RPG_PROFILEUTILITY_KEY_EQUALS_OFFSET UNITYSDK_OFFSET(0x3EC24D0)
+#define RPG_PROFILEUTILITY_KEY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3EECB30)
 #define RPG_PROFILEUTILITY_KEY_GET_DETAIL_OFFSET UNITYSDK_OFFSET(0x1D40)
 #define RPG_PROFILEUTILITY_KEY_GET_SAMPLENAME_OFFSET UNITYSDK_OFFSET(0x1D30)
 
 namespace RPG
 {
-	inline static constexpr unsigned int ProfileUtility_Key_TypeDefinitionIndex = 36078;
+	inline static constexpr unsigned int ProfileUtility_Key_TypeDefinitionIndex = 36836;
 
 	struct alignas(8) ProfileUtility_Key
 	{
@@ -19,7 +19,7 @@ namespace RPG
 		::System::String* m_Detail; // 0x18
 		static ::RPG::ProfileUtility_Key* StaticGet_Null()
 		{
-			return (::RPG::ProfileUtility_Key*)UnitySDK::FromName("RPG", "Key")->GetStaticField(0x810);
+			return (::RPG::ProfileUtility_Key*)UnitySDK::FromName("RPG", "Key")->GetStaticField(0x940);
 		}
 
 		::System::Void _ctor(::System::String* a1, ::System::String* a2)

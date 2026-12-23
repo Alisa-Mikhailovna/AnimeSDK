@@ -6,13 +6,13 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitPropEventInBattle; }
 
-#define RPG_GAMECORE_WAITPROPEVENTINBATTLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB1850)
-#define RPG_GAMECORE_WAITPROPEVENTINBATTLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB1860)
-#define RPG_GAMECORE_WAITPROPEVENTINBATTLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB1810)
+#define RPG_GAMECORE_WAITPROPEVENTINBATTLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5B7C0)
+#define RPG_GAMECORE_WAITPROPEVENTINBATTLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD5B7D0)
+#define RPG_GAMECORE_WAITPROPEVENTINBATTLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD5B780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitPropEventInBattle_TypeDefinitionIndex = 22698;
+	inline static constexpr unsigned int WaitPropEventInBattle_TypeDefinitionIndex = 23345;
 
 	class WaitPropEventInBattle : public ::RPG::GameCore::AdvWaitingEventBase
 	{

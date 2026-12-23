@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int JMIKAIDEFKH_TypeDefinitionIndex = 50907;
+inline static constexpr unsigned int JMIKAIDEFKH_TypeDefinitionIndex = 51867;
 
 	class JMIKAIDEFKH : public ::System::Object
 	{

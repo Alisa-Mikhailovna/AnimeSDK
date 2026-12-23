@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_IsAttacker; }
 
-#define CKBMBEHPFGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D757BD0)
-#define CKBMBEHPFGB_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D757BF0)
+#define CKBMBEHPFGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59AC10)
+#define CKBMBEHPFGB_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E59AC30)
 
-inline static constexpr unsigned int CKBMBEHPFGB_TypeDefinitionIndex = 37276;
+inline static constexpr unsigned int CKBMBEHPFGB_TypeDefinitionIndex = 37936;
 
 	class CKBMBEHPFGB : public ::HHOHBHGLHHF
 	{

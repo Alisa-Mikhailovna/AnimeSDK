@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PEBBBNOOCFO_PoseEntitiesLoadingState_TypeDefinitionIndex = 61983;
+inline static constexpr unsigned int PEBBBNOOCFO_PoseEntitiesLoadingState_TypeDefinitionIndex = 63144;
 
 	enum class PEBBBNOOCFO_PoseEntitiesLoadingState : ::System::Int32
 	{

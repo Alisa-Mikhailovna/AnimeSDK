@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EHitDirectionType_TypeDefinitionIndex = 10482;
+	inline static constexpr unsigned int EHitDirectionType_TypeDefinitionIndex = 10773;
 
 	enum class EHitDirectionType : ::System::Int32
 	{

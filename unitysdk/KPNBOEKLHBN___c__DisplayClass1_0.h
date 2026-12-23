@@ -4,10 +4,10 @@
 namespace RPG::Client { class MainMissionData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KPNBOEKLHBN___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE17450)
-#define KPNBOEKLHBN___C__DISPLAYCLASS1_0___GETCANTRACKMISSION_B__0_OFFSET UNITYSDK_OFFSET(0xBE17530)
+#define KPNBOEKLHBN___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC586280)
+#define KPNBOEKLHBN___C__DISPLAYCLASS1_0___GETCANTRACKMISSION_B__0_OFFSET UNITYSDK_OFFSET(0xC586370)
 
-inline static constexpr unsigned int KPNBOEKLHBN___c__DisplayClass1_0_TypeDefinitionIndex = 68115;
+inline static constexpr unsigned int KPNBOEKLHBN___c__DisplayClass1_0_TypeDefinitionIndex = 69307;
 
 	class KPNBOEKLHBN___c__DisplayClass1_0 : public ::System::Object
 	{

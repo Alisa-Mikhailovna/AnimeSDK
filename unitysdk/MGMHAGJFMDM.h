@@ -5,10 +5,10 @@
 class OONGDLIDJJJ;
 namespace RPG::GameCore { class CheckCurrentAIPhaseAxis; }
 
-#define MGMHAGJFMDM_CTOR_OFFSET UNITYSDK_OFFSET(0xC1DC340)
-#define MGMHAGJFMDM_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xC1DC350)
+#define MGMHAGJFMDM_CTOR_OFFSET UNITYSDK_OFFSET(0xC963E40)
+#define MGMHAGJFMDM_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xC963E50)
 
-inline static constexpr unsigned int MGMHAGJFMDM_TypeDefinitionIndex = 55530;
+inline static constexpr unsigned int MGMHAGJFMDM_TypeDefinitionIndex = 56659;
 
 	class MGMHAGJFMDM : public ::BEMKNPIFMBI
 	{

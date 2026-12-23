@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonUnitMemoryStrategy_TypeDefinitionIndex = 17764;
+	inline static constexpr unsigned int SummonUnitMemoryStrategy_TypeDefinitionIndex = 18384;
 
 	enum class SummonUnitMemoryStrategy : ::System::Int32
 	{

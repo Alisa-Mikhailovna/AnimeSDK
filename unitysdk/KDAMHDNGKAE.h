@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtBySkillCanUse; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KDAMHDNGKAE_CTOR_OFFSET UNITYSDK_OFFSET(0xBBD0730)
-#define KDAMHDNGKAE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBBD0760)
+#define KDAMHDNGKAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC2B7910)
+#define KDAMHDNGKAE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2B7940)
 
-inline static constexpr unsigned int KDAMHDNGKAE_TypeDefinitionIndex = 55090;
+inline static constexpr unsigned int KDAMHDNGKAE_TypeDefinitionIndex = 56219;
 
 	class KDAMHDNGKAE
 	{

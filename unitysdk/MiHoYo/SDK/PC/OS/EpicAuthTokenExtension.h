@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_EPICAUTHTOKENEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0968D0)
+#define MIHOYO_SDK_PC_OS_EPICAUTHTOKENEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DED7970)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int EpicAuthTokenExtension_TypeDefinitionIndex = 8541;
+	inline static constexpr unsigned int EpicAuthTokenExtension_TypeDefinitionIndex = 8618;
 
 	class EpicAuthTokenExtension : public ::System::Object
 	{

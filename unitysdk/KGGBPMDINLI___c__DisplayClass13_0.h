@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/AvatarSystem/SeriesSkillConfig.h"
 
-#define KGGBPMDINLI___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBC701D0)
-#define KGGBPMDINLI___C__DISPLAYCLASS13_0___BUILDCONFIGS_B__1_OFFSET UNITYSDK_OFFSET(0xBC70F20)
+#define KGGBPMDINLI___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC35D850)
+#define KGGBPMDINLI___C__DISPLAYCLASS13_0___BUILDCONFIGS_B__1_OFFSET UNITYSDK_OFFSET(0xC35E580)
 
-inline static constexpr unsigned int KGGBPMDINLI___c__DisplayClass13_0_TypeDefinitionIndex = 64186;
+inline static constexpr unsigned int KGGBPMDINLI___c__DisplayClass13_0_TypeDefinitionIndex = 65364;
 
 	class KGGBPMDINLI___c__DisplayClass13_0 : public ::System::Object
 	{

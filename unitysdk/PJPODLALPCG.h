@@ -6,14 +6,14 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PJPODLALPCG_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBCBB20)
-#define PJPODLALPCG_CTOR_OFFSET UNITYSDK_OFFSET(0xCBCBA30)
-#define PJPODLALPCG_DFILIDFJGGB_OFFSET UNITYSDK_OFFSET(0xCBCB970)
-#define PJPODLALPCG_EADMJJNGDKG_OFFSET UNITYSDK_OFFSET(0xCBCB880)
-#define PJPODLALPCG_GMLKMFDNNFP_OFFSET UNITYSDK_OFFSET(0xCBCB180)
-#define PJPODLALPCG_JDAGFHEPMHF_OFFSET UNITYSDK_OFFSET(0xCBCB090)
+#define PJPODLALPCG_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3E9800)
+#define PJPODLALPCG_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E9710)
+#define PJPODLALPCG_DFILIDFJGGB_OFFSET UNITYSDK_OFFSET(0xD3E9650)
+#define PJPODLALPCG_EADMJJNGDKG_OFFSET UNITYSDK_OFFSET(0xD3E9530)
+#define PJPODLALPCG_GMLKMFDNNFP_OFFSET UNITYSDK_OFFSET(0xD3E8E30)
+#define PJPODLALPCG_JDAGFHEPMHF_OFFSET UNITYSDK_OFFSET(0xD3E8D40)
 
-inline static constexpr unsigned int PJPODLALPCG_TypeDefinitionIndex = 61595;
+inline static constexpr unsigned int PJPODLALPCG_TypeDefinitionIndex = 62749;
 
 	class PJPODLALPCG : public ::System::Object
 	{
@@ -23,17 +23,17 @@ inline static constexpr unsigned int PJPODLALPCG_TypeDefinitionIndex = 61595;
 		::Il2CppArray<::System::String*>* PGPEMCHEHKD; // 0x28
 		static ::System::String** StaticGet_PFIJGEHPIAJ()
 		{
-			return (::System::String**)UnitySDK::FromName("", "PJPODLALPCG")->GetStaticField(0x729E0);
-		}
-
-		static ::System::String** StaticGet_KCLDOCJPEPO()
-		{
-			return (::System::String**)UnitySDK::FromName("", "PJPODLALPCG")->GetStaticField(0x729E8);
+			return (::System::String**)UnitySDK::FromName("", "PJPODLALPCG")->GetStaticField(0x78D90);
 		}
 
 		static ::System::String** StaticGet_FIFCEJBOKPJ()
 		{
-			return (::System::String**)UnitySDK::FromName("", "PJPODLALPCG")->GetStaticField(0x729F0);
+			return (::System::String**)UnitySDK::FromName("", "PJPODLALPCG")->GetStaticField(0x78D98);
+		}
+
+		static ::System::String** StaticGet_KCLDOCJPEPO()
+		{
+			return (::System::String**)UnitySDK::FromName("", "PJPODLALPCG")->GetStaticField(0x78DA0);
 		}
 
 		::System::Void _ctor()

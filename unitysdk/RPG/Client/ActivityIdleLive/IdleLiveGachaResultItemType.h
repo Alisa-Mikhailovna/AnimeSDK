@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveGachaResultItemType_TypeDefinitionIndex = 77588;
+	inline static constexpr unsigned int IdleLiveGachaResultItemType_TypeDefinitionIndex = 78832;
 
 	enum class IdleLiveGachaResultItemType : ::System::Int32
 	{

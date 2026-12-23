@@ -4,7 +4,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_GeneralUtility_GetArray1ArgDel_1_TypeDefinitionIndex = 41603;
+	inline static constexpr unsigned int HEU_GeneralUtility_GetArray1ArgDel_1_TypeDefinitionIndex = 42261;
 
 	template <typename T>
 	class HEU_GeneralUtility_GetArray1ArgDel_1 : public ::System::MulticastDelegate

@@ -8,12 +8,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OIEKEIAHPIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB56950)
-#define OIEKEIAHPIB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DB56BE0)
-#define OIEKEIAHPIB_FILTER_OFFSET UNITYSDK_OFFSET(0x1DB56AF0)
-#define OIEKEIAHPIB_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1DB569D0)
+#define OIEKEIAHPIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A9A40)
+#define OIEKEIAHPIB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E9A9CE0)
+#define OIEKEIAHPIB_FILTER_OFFSET UNITYSDK_OFFSET(0x1E9A9BE0)
+#define OIEKEIAHPIB_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1E9A9AC0)
 
-inline static constexpr unsigned int OIEKEIAHPIB_TypeDefinitionIndex = 43142;
+inline static constexpr unsigned int OIEKEIAHPIB_TypeDefinitionIndex = 43790;
 
 	class OIEKEIAHPIB
 	{

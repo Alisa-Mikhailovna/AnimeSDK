@@ -7,20 +7,20 @@ namespace RPG::Client { class PlanetFesFloatingController; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define KKBMBCNKKNL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBCFD980)
-#define KKBMBCNKKNL_CTOR_OFFSET UNITYSDK_OFFSET(0xBCFDC60)
-#define KKBMBCNKKNL_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xBCFDBE0)
-#define KKBMBCNKKNL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xBCFDA40)
-#define KKBMBCNKKNL__ONEXECUTE_B__1_0_OFFSET UNITYSDK_OFFSET(0xBCFDC70)
+#define KKBMBCNKKNL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC3F9670)
+#define KKBMBCNKKNL_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F9950)
+#define KKBMBCNKKNL_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xC3F98D0)
+#define KKBMBCNKKNL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC3F9730)
+#define KKBMBCNKKNL__ONEXECUTE_B__1_0_OFFSET UNITYSDK_OFFSET(0xC3F9960)
 
-inline static constexpr unsigned int KKBMBCNKKNL_TypeDefinitionIndex = 76616;
+inline static constexpr unsigned int KKBMBCNKKNL_TypeDefinitionIndex = 77860;
 
 	class KKBMBCNKKNL : public ::MFDDEJCPLON
 	{
 	public:
-		::System::String* MJPKBIGCFOM; // 0x28
-		::UnityEngine::Transform* NPAFMEBNFOB; // 0x30
-		::System::String* GJEAIKIINML; // 0x38
+		::System::String* GJEAIKIINML; // 0x28
+		::System::String* MJPKBIGCFOM; // 0x30
+		::UnityEngine::Transform* NPAFMEBNFOB; // 0x38
 		::RPG::Client::PlanetFesFloatingController_ItemType LINLNNHIBAK; // 0x40
 		::System::Void _ctor()
 		{

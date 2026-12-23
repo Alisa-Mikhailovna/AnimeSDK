@@ -6,10 +6,10 @@ class DJPBAKPBELL;
 class PAPOPANPGIJ;
 namespace RPG::GameCore { class TaskConfig; }
 
-#define GALKDOMHJPJ_CCLOABELDPG_OFFSET UNITYSDK_OFFSET(0x1D7AAA80)
-#define GALKDOMHJPJ_IOJMJBCAADB_OFFSET UNITYSDK_OFFSET(0x1D7AAB30)
+#define GALKDOMHJPJ_CCLOABELDPG_OFFSET UNITYSDK_OFFSET(0x1E5EDBA0)
+#define GALKDOMHJPJ_IOJMJBCAADB_OFFSET UNITYSDK_OFFSET(0x1E5EDC50)
 
-inline static constexpr unsigned int GALKDOMHJPJ_TypeDefinitionIndex = 37938;
+inline static constexpr unsigned int GALKDOMHJPJ_TypeDefinitionIndex = 38598;
 
 	class GALKDOMHJPJ : public ::System::Object
 	{

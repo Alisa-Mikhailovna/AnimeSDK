@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client::ActivityAlley { class AlleyPackComponent; }
 
-#define AGDJMPPLIIA_CTOR_OFFSET UNITYSDK_OFFSET(0xD5DCF00)
-#define AGDJMPPLIIA_PALDJMEGECK_OFFSET UNITYSDK_OFFSET(0xD5DCE40)
+#define AGDJMPPLIIA_CTOR_OFFSET UNITYSDK_OFFSET(0xF55B730)
+#define AGDJMPPLIIA_PALDJMEGECK_OFFSET UNITYSDK_OFFSET(0xF55B670)
 
-inline static constexpr unsigned int AGDJMPPLIIA_TypeDefinitionIndex = 76267;
+inline static constexpr unsigned int AGDJMPPLIIA_TypeDefinitionIndex = 77511;
 
 	class AGDJMPPLIIA : public ::System::Object
 	{

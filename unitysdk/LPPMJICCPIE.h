@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int LPPMJICCPIE_TypeDefinitionIndex = 59074;
+inline static constexpr unsigned int LPPMJICCPIE_TypeDefinitionIndex = 60206;
 
 	class LPPMJICCPIE : public ::System::Object
 	{

@@ -5,20 +5,21 @@ class FCOEMCEDLNL;
 class JKBJBCIMDDO;
 namespace System { class String; }
 
-#define JKBJBCIMDDO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E22E560)
-#define JKBJBCIMDDO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E22E2D0)
+#define JKBJBCIMDDO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0B9FB0)
+#define JKBJBCIMDDO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F0B9D20)
 
-inline static constexpr unsigned int JKBJBCIMDDO_TypeDefinitionIndex = 23293;
+inline static constexpr unsigned int JKBJBCIMDDO_TypeDefinitionIndex = 23941;
 
 	class JKBJBCIMDDO : public ::RPG::GameCore::JsonConfig
 	{
 	public:
 		::System::String* IHHJGPJLNGD; // 0x10
 		::System::String* CEJBDKKJPBN; // 0x18
-		::System::Single IEFLOMPIIAK; // 0x20
-		::System::Single AABCFBDDNIE; // 0x24
-		::System::Boolean GBPJCBMDNAN; // 0x28
-		::System::Boolean KMFHIAABCOC; // 0x29
+		::System::Single AABCFBDDNIE; // 0x20
+		::System::Boolean KMFHIAABCOC; // 0x24
+		::System::Boolean GBPJCBMDNAN; // 0x25
+		::System::Byte _padding0[0x2];
+		::System::Single IEFLOMPIIAK; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JKBJBCIMDDO_CTOR_OFFSET))(this);

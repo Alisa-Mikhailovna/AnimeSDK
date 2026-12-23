@@ -4,11 +4,11 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define BGNKODNJAMM_CTOR_OFFSET UNITYSDK_OFFSET(0xBB1B1C0)
-#define BGNKODNJAMM_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0xBB1B130)
-#define BGNKODNJAMM_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0xBB1B0A0)
+#define BGNKODNJAMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC22E2F0)
+#define BGNKODNJAMM_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0xC22E260)
+#define BGNKODNJAMM_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0xC22E1D0)
 
-inline static constexpr unsigned int BGNKODNJAMM_TypeDefinitionIndex = 71781;
+inline static constexpr unsigned int BGNKODNJAMM_TypeDefinitionIndex = 72992;
 
 	class BGNKODNJAMM : public ::System::Object
 	{

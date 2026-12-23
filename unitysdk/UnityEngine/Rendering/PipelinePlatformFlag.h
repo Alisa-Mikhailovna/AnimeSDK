@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int PipelinePlatformFlag_TypeDefinitionIndex = 38448;
+	inline static constexpr unsigned int PipelinePlatformFlag_TypeDefinitionIndex = 39108;
 
 	enum class PipelinePlatformFlag : ::System::Int32
 	{

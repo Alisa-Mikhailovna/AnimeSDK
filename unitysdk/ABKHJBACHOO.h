@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define ABKHJBACHOO_TOSTRING_OFFSET UNITYSDK_OFFSET(0xEFB0)
+#define ABKHJBACHOO_TOSTRING_OFFSET UNITYSDK_OFFSET(0xF660)
 
-inline static constexpr unsigned int ABKHJBACHOO_TypeDefinitionIndex = 76696;
+inline static constexpr unsigned int ABKHJBACHOO_TypeDefinitionIndex = 77940;
 
 	struct alignas(4) ABKHJBACHOO
 	{

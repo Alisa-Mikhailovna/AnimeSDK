@@ -6,12 +6,12 @@ namespace RPG::GameCore { class MiniEmoEffectOverride; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_MINIEMOTIONOVERRIDE_AGICCCBFNJM_OFFSET UNITYSDK_OFFSET(0xF470E80)
-#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_MINIEMOTIONOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0xF471150)
+#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_MINIEMOTIONOVERRIDE_AGICCCBFNJM_OFFSET UNITYSDK_OFFSET(0xFE455D0)
+#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_MINIEMOTIONOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0xFE458A0)
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int MiniEmotionClip_MiniEmotionOverride_TypeDefinitionIndex = 49705;
+	inline static constexpr unsigned int MiniEmotionClip_MiniEmotionOverride_TypeDefinitionIndex = 50567;
 
 	class MiniEmotionClip_MiniEmotionOverride : public ::System::Object
 	{

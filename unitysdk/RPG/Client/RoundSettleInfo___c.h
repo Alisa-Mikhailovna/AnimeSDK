@@ -5,25 +5,25 @@ class OGGELMMFPKP;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROUNDSETTLEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEAD8BB0)
-#define RPG_CLIENT_ROUNDSETTLEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEAD8BF0)
-#define RPG_CLIENT_ROUNDSETTLEINFO___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xEAD8C00)
+#define RPG_CLIENT_ROUNDSETTLEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF495A80)
+#define RPG_CLIENT_ROUNDSETTLEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF495AC0)
+#define RPG_CLIENT_ROUNDSETTLEINFO___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xF495AD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RoundSettleInfo___c_TypeDefinitionIndex = 62826;
+	inline static constexpr unsigned int RoundSettleInfo___c_TypeDefinitionIndex = 64002;
 
 	class RoundSettleInfo___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x731B0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4070);
 		}
 
 		static ::System::Func_2<::OGGELMMFPKP*, ::System::UInt32>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::OGGELMMFPKP*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x731B8);
+			return (::System::Func_2<::OGGELMMFPKP*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4078);
 		}
 
 		static ::System::Void _cctor()

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::BlindBox::Trade { class IBlindBoxTradeOrder; }
 
-#define RPG_CLIENT_BLINDBOX_TRADE_BLINDBOXTRADEORDERREPOSITORY___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD202F20)
-#define RPG_CLIENT_BLINDBOX_TRADE_BLINDBOXTRADEORDERREPOSITORY___C__DISPLAYCLASS17_0__REMOVEMYCURRENTORDER_B__0_OFFSET UNITYSDK_OFFSET(0xD208560)
+#define RPG_CLIENT_BLINDBOX_TRADE_BLINDBOXTRADEORDERREPOSITORY___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB38850)
+#define RPG_CLIENT_BLINDBOX_TRADE_BLINDBOXTRADEORDERREPOSITORY___C__DISPLAYCLASS17_0__REMOVEMYCURRENTORDER_B__0_OFFSET UNITYSDK_OFFSET(0xDB3DE90)
 
 namespace RPG::Client::BlindBox::Trade
 {
-	inline static constexpr unsigned int BlindBoxTradeOrderRepository___c__DisplayClass17_0_TypeDefinitionIndex = 77201;
+	inline static constexpr unsigned int BlindBoxTradeOrderRepository___c__DisplayClass17_0_TypeDefinitionIndex = 78445;
 
 	class BlindBoxTradeOrderRepository___c__DisplayClass17_0 : public ::System::Object
 	{

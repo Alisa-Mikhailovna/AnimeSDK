@@ -6,10 +6,10 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { class Type; }
 
-#define KAOAIGPIJJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF2B840)
-#define KAOAIGPIJJB_KHJNHDOJDDP_1_OFFSET UNITYSDK_OFFSET(0x1FF2B950)
+#define KAOAIGPIJJB_CTOR_OFFSET UNITYSDK_OFFSET(0x20E198A0)
+#define KAOAIGPIJJB_KHJNHDOJDDP_1_OFFSET UNITYSDK_OFFSET(0x20E199B0)
 
-inline static constexpr unsigned int KAOAIGPIJJB_TypeDefinitionIndex = 45373;
+inline static constexpr unsigned int KAOAIGPIJJB_TypeDefinitionIndex = 46197;
 
 	class KAOAIGPIJJB : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleEntityPromotionWhiteBoxData; }
 
-#define RPG_GAMECORE_BATTLEENTITYPROMOTIONWHITEBOXDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6665F0)
-#define RPG_GAMECORE_BATTLEENTITYPROMOTIONWHITEBOXDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6659A0)
+#define RPG_GAMECORE_BATTLEENTITYPROMOTIONWHITEBOXDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F514E80)
+#define RPG_GAMECORE_BATTLEENTITYPROMOTIONWHITEBOXDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F514230)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleEntityPromotionWhiteBoxData_TypeDefinitionIndex = 23174;
+	inline static constexpr unsigned int BattleEntityPromotionWhiteBoxData_TypeDefinitionIndex = 23822;
 
 	class BattleEntityPromotionWhiteBoxData : public ::RPG::GameCore::JsonConfig
 	{

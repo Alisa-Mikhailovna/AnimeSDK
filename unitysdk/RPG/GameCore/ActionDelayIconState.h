@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActionDelayIconState_TypeDefinitionIndex = 25215;
+	inline static constexpr unsigned int ActionDelayIconState_TypeDefinitionIndex = 25872;
 
 	enum class ActionDelayIconState : ::System::Int32
 	{

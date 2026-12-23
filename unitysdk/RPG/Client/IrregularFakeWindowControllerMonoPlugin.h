@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_IRREGULARFAKEWINDOWCONTROLLERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xDDAA7A0)
+#define RPG_CLIENT_IRREGULARFAKEWINDOWCONTROLLERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE750CF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IrregularFakeWindowControllerMonoPlugin_TypeDefinitionIndex = 72841;
+	inline static constexpr unsigned int IrregularFakeWindowControllerMonoPlugin_TypeDefinitionIndex = 74056;
 
 	class IrregularFakeWindowControllerMonoPlugin
 	{

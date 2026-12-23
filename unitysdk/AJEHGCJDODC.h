@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/GridFightGameModifier.h"
 class NJKFOJJDGGG;
 
-#define AJEHGCJDODC_CTOR_OFFSET UNITYSDK_OFFSET(0x12D983B0)
+#define AJEHGCJDODC_CTOR_OFFSET UNITYSDK_OFFSET(0x12A4EE20)
 
-inline static constexpr unsigned int AJEHGCJDODC_TypeDefinitionIndex = 66608;
+inline static constexpr unsigned int AJEHGCJDODC_TypeDefinitionIndex = 67800;
 
 	class AJEHGCJDODC : public ::RPG::Client::GridFightGameModifier
 	{

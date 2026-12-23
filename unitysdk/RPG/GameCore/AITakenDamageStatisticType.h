@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AITakenDamageStatisticType_TypeDefinitionIndex = 15735;
+	inline static constexpr unsigned int AITakenDamageStatisticType_TypeDefinitionIndex = 16105;
 
 	enum class AITakenDamageStatisticType : ::System::Int32
 	{

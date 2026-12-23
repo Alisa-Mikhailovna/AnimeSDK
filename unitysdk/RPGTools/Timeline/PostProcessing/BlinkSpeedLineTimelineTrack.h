@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLINKSPEEDLINETIMELINETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xF3F7950)
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLINKSPEEDLINETIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3F7B00)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLINKSPEEDLINETIMELINETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xFDCD5E0)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLINKSPEEDLINETIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDCD790)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int BlinkSpeedLineTimelineTrack_TypeDefinitionIndex = 49581;
+	inline static constexpr unsigned int BlinkSpeedLineTimelineTrack_TypeDefinitionIndex = 50443;
 
 	class BlinkSpeedLineTimelineTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

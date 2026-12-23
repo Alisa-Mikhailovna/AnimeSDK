@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimelineType_TypeDefinitionIndex = 24984;
+	inline static constexpr unsigned int TimelineType_TypeDefinitionIndex = 25639;
 
 	enum class TimelineType : ::System::Int32
 	{

@@ -7,11 +7,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace RPG::Client { class EasyFog_ExtraExportData; }
 
-#define SCENENLIGHTMANAGER_EASYFOG_EXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF482580)
+#define SCENENLIGHTMANAGER_EASYFOG_EXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE56D80)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int EasyFog_ExportData_TypeDefinitionIndex = 50185;
+	inline static constexpr unsigned int EasyFog_ExportData_TypeDefinitionIndex = 51042;
 
 	class EasyFog_ExportData : public ::ScenenLightManager::BaseComponentExportData
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightTrait; }
 
-#define OHDPLBDPKIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC71C1E0)
+#define OHDPLBDPKIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCF45D10)
 
-inline static constexpr unsigned int OHDPLBDPKIJ_TypeDefinitionIndex = 67239;
+inline static constexpr unsigned int OHDPLBDPKIJ_TypeDefinitionIndex = 68431;
 
 	class OHDPLBDPKIJ : public ::System::Object
 	{

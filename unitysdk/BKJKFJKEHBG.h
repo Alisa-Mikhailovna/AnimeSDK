@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvAIRemeberGobackPosition; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BKJKFJKEHBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC122A80)
-#define BKJKFJKEHBG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC122AB0)
+#define BKJKFJKEHBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC833E10)
+#define BKJKFJKEHBG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC833E40)
 
-inline static constexpr unsigned int BKJKFJKEHBG_TypeDefinitionIndex = 53437;
+inline static constexpr unsigned int BKJKFJKEHBG_TypeDefinitionIndex = 54550;
 
 	class BKJKFJKEHBG
 	{

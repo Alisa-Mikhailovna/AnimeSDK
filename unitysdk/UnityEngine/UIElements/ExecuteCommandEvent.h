@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_EXECUTECOMMANDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20764140)
+#define UNITYENGINE_UIELEMENTS_EXECUTECOMMANDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2165AF80)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int ExecuteCommandEvent_TypeDefinitionIndex = 5928;
+	inline static constexpr unsigned int ExecuteCommandEvent_TypeDefinitionIndex = 5941;
 
 	class ExecuteCommandEvent
 	{

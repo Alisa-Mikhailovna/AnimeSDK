@@ -7,9 +7,9 @@
 class NDDFLGNNMDK;
 class PEEDLCHFAFL;
 
-#define EAEBHLNALON_FGKLJKEKAKE_OFFSET UNITYSDK_OFFSET(0x13463F90)
+#define EAEBHLNALON_FGKLJKEKAKE_OFFSET UNITYSDK_OFFSET(0x14AFE820)
 
-inline static constexpr unsigned int EAEBHLNALON_TypeDefinitionIndex = 79208;
+inline static constexpr unsigned int EAEBHLNALON_TypeDefinitionIndex = 80453;
 
 	class EAEBHLNALON : public ::System::Object
 	{

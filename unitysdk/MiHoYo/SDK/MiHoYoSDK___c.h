@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_MIHOYOSDK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB628AC0)
-#define MIHOYO_SDK_MIHOYOSDK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB628AF0)
-#define MIHOYO_SDK_MIHOYOSDK___C__INIT_B__20_0_OFFSET UNITYSDK_OFFSET(0xB628B00)
+#define MIHOYO_SDK_MIHOYOSDK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB964780)
+#define MIHOYO_SDK_MIHOYOSDK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB9647B0)
+#define MIHOYO_SDK_MIHOYOSDK___C__INIT_B__20_0_OFFSET UNITYSDK_OFFSET(0xB9647C0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDK___c_TypeDefinitionIndex = 47297;
+	inline static constexpr unsigned int MiHoYoSDK___c_TypeDefinitionIndex = 48129;
 
 	class MiHoYoSDK___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__20_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x201A0);
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x6B600);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x201A8);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x6B608);
 		}
 
 		static ::System::Void _cctor()

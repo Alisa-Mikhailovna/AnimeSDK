@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameEntityType_TypeDefinitionIndex = 18999;
+	inline static constexpr unsigned int LittleGameEntityType_TypeDefinitionIndex = 19619;
 
 	enum class LittleGameEntityType : ::System::Int32
 	{

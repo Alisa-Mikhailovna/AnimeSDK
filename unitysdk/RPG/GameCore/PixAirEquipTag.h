@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirEquipTag_TypeDefinitionIndex = 10407;
+	inline static constexpr unsigned int PixAirEquipTag_TypeDefinitionIndex = 10698;
 
 	enum class PixAirEquipTag : ::System::Int32
 	{

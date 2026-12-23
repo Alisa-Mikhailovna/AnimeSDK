@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class LKFPICOFNDF;
 
-#define MGOOJPHKFMF___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E0850)
-#define MGOOJPHKFMF___C__DISPLAYCLASS8_0__GETBUFFS_B__0_OFFSET UNITYSDK_OFFSET(0xC1E08D0)
+#define MGOOJPHKFMF___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC968BB0)
+#define MGOOJPHKFMF___C__DISPLAYCLASS8_0__GETBUFFS_B__0_OFFSET UNITYSDK_OFFSET(0xC968C30)
 
-inline static constexpr unsigned int MGOOJPHKFMF___c__DisplayClass8_0_TypeDefinitionIndex = 80542;
+inline static constexpr unsigned int MGOOJPHKFMF___c__DisplayClass8_0_TypeDefinitionIndex = 82123;
 
 	class MGOOJPHKFMF___c__DisplayClass8_0 : public ::System::Object
 	{

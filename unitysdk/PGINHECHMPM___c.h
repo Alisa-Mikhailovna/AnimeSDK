@@ -4,18 +4,18 @@
 class PGINHECHMPM;
 namespace System { class Object; }
 
-#define PGINHECHMPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F200330)
-#define PGINHECHMPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F200370)
-#define PGINHECHMPM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F200380)
+#define PGINHECHMPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200C8630)
+#define PGINHECHMPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200C8670)
+#define PGINHECHMPM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x200C8680)
 
-inline static constexpr unsigned int PGINHECHMPM___c_TypeDefinitionIndex = 34249;
+inline static constexpr unsigned int PGINHECHMPM___c_TypeDefinitionIndex = 35007;
 
 	class PGINHECHMPM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x346A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B460);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindEntityIgnoreSelectRangeReason_TypeDefinitionIndex = 58701;
+	inline static constexpr unsigned int TimeRewindEntityIgnoreSelectRangeReason_TypeDefinitionIndex = 59832;
 
 	enum class TimeRewindEntityIgnoreSelectRangeReason : ::System::Int32
 	{

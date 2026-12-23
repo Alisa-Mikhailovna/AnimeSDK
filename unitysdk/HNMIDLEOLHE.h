@@ -4,10 +4,10 @@
 class NEEAHLMKAAB;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define HNMIDLEOLHE_CTOR_OFFSET UNITYSDK_OFFSET(0x16D426F0)
-#define HNMIDLEOLHE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x16D424B0)
+#define HNMIDLEOLHE_CTOR_OFFSET UNITYSDK_OFFSET(0x17883610)
+#define HNMIDLEOLHE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x178833D0)
 
-inline static constexpr unsigned int HNMIDLEOLHE_TypeDefinitionIndex = 78597;
+inline static constexpr unsigned int HNMIDLEOLHE_TypeDefinitionIndex = 79842;
 
 	class HNMIDLEOLHE : public ::MLKDDLHNNHH
 	{

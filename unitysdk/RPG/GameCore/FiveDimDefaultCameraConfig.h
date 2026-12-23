@@ -9,12 +9,12 @@ namespace RPG::GameCore { class FiveDimCameraObserveConfig; }
 namespace RPG::GameCore { class FiveDimDefaultCameraConfig; }
 namespace RPG::GameCore { class FiveDimVCameraBlendConfig; }
 
-#define RPG_GAMECORE_FIVEDIMDEFAULTCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C54C0)
-#define RPG_GAMECORE_FIVEDIMDEFAULTCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C5320)
+#define RPG_GAMECORE_FIVEDIMDEFAULTCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7590C0)
+#define RPG_GAMECORE_FIVEDIMDEFAULTCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F758F20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimDefaultCameraConfig_TypeDefinitionIndex = 16837;
+	inline static constexpr unsigned int FiveDimDefaultCameraConfig_TypeDefinitionIndex = 17452;
 
 	class FiveDimDefaultCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

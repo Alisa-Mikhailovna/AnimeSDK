@@ -5,21 +5,21 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace UnityEngine { class MonoBehaviour; }
 
-#define SRDEBUGUTIL_ASSERTNOTNULL_OFFSET UNITYSDK_OFFSET(0x2001F9B0)
-#define SRDEBUGUTIL_ASSERT_OFFSET UNITYSDK_OFFSET(0x2001FB40)
-#define SRDEBUGUTIL_EDITORASSERTNOTNULL_OFFSET UNITYSDK_OFFSET(0x2001FC20)
-#define SRDEBUGUTIL_EDITORASSERT_OFFSET UNITYSDK_OFFSET(0x2001FC30)
-#define SRDEBUGUTIL_GET_ISFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x2001F990)
-#define SRDEBUGUTIL_SET_ISFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x2001F9A0)
+#define SRDEBUGUTIL_ASSERTNOTNULL_OFFSET UNITYSDK_OFFSET(0x20F1B070)
+#define SRDEBUGUTIL_ASSERT_OFFSET UNITYSDK_OFFSET(0x20F1B200)
+#define SRDEBUGUTIL_EDITORASSERTNOTNULL_OFFSET UNITYSDK_OFFSET(0x20F1B2E0)
+#define SRDEBUGUTIL_EDITORASSERT_OFFSET UNITYSDK_OFFSET(0x20F1B2F0)
+#define SRDEBUGUTIL_GET_ISFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x20F1B050)
+#define SRDEBUGUTIL_SET_ISFIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x20F1B060)
 
-inline static constexpr unsigned int SRDebugUtil_TypeDefinitionIndex = 36277;
+inline static constexpr unsigned int SRDebugUtil_TypeDefinitionIndex = 37035;
 
 	class SRDebugUtil : public ::System::Object
 	{
 	public:
 		static ::System::Boolean* StaticGet__IsFixedUpdate_k__BackingField()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "SRDebugUtil")->GetStaticField(0x10960);
+			return (::System::Boolean*)UnitySDK::FromName("", "SRDebugUtil")->GetStaticField(0xD180);
 		}
 
 		// static const ::System::Object LineBufferCount; // 0x0

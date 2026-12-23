@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Cysharp/Threading/Tasks/CompilerServices/AsyncUniTaskMethodBuilder.h"
 #include "unitysdk/Cysharp/Threading/Tasks/UniTask_Awaiter.h"
+class DEIPGFGBEMG;
 class LFFAJPMHLMD;
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define LFFAJPMHLMD___PLAYSEQUENCE_D__3_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x3EA1F60)
+#define LFFAJPMHLMD___PLAYSEQUENCE_D__3_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x3EF0A20)
 #define LFFAJPMHLMD___PLAYSEQUENCE_D__3_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x10B0)
 
-inline static constexpr unsigned int LFFAJPMHLMD___PlaySequence_d__3_TypeDefinitionIndex = 45280;
+inline static constexpr unsigned int LFFAJPMHLMD___PlaySequence_d__3_TypeDefinitionIndex = 46073;
 
-	template <typename T1, typename T2, typename T3>
 	struct alignas(8) LFFAJPMHLMD___PlaySequence_d__3
 	{
-		::LFFAJPMHLMD* __4__this; // 0x10
-		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x18
-		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__1; // 0x28
-		::System::Int32 _i_5__2; // 0x38
-		::System::Int32 __1__state; // 0x3C
+		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x10
+		::DEIPGFGBEMG* _stageStep_5__2; // 0x20
+		::LFFAJPMHLMD* __4__this; // 0x28
+		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__1; // 0x30
+		::System::Int32 __1__state; // 0x40
 		::System::Void MoveNext()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LFFAJPMHLMD___PLAYSEQUENCE_D__3_MOVENEXT_OFFSET))(this);

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ICEBONFCKMP_CTOR_OFFSET UNITYSDK_OFFSET(0x16DF8990)
+#define ICEBONFCKMP_CTOR_OFFSET UNITYSDK_OFFSET(0x1793CAE0)
 
-inline static constexpr unsigned int ICEBONFCKMP_TypeDefinitionIndex = 74480;
+inline static constexpr unsigned int ICEBONFCKMP_TypeDefinitionIndex = 75691;
 
 	class ICEBONFCKMP : public ::System::Object
 	{

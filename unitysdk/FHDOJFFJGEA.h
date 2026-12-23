@@ -3,10 +3,10 @@
 class LIMGBAHNNIK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FHDOJFFJGEA_CTOR_OFFSET UNITYSDK_OFFSET(0x16696AF0)
-#define FHDOJFFJGEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16696B20)
+#define FHDOJFFJGEA_CTOR_OFFSET UNITYSDK_OFFSET(0x171C79C0)
+#define FHDOJFFJGEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171C79F0)
 
-inline static constexpr unsigned int FHDOJFFJGEA_TypeDefinitionIndex = 56129;
+inline static constexpr unsigned int FHDOJFFJGEA_TypeDefinitionIndex = 57258;
 
 	class FHDOJFFJGEA
 	{

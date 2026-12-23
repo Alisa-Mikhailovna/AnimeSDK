@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTurnOwnerEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGCEOBOCIPM_CTOR_OFFSET UNITYSDK_OFFSET(0xC47DB50)
-#define NGCEOBOCIPM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC47DB80)
+#define NGCEOBOCIPM_CTOR_OFFSET UNITYSDK_OFFSET(0xCC245F0)
+#define NGCEOBOCIPM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC24620)
 
-inline static constexpr unsigned int NGCEOBOCIPM_TypeDefinitionIndex = 55865;
+inline static constexpr unsigned int NGCEOBOCIPM_TypeDefinitionIndex = 56994;
 
 	class NGCEOBOCIPM
 	{

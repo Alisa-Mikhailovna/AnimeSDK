@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMonsterDropType_TypeDefinitionIndex = 14840;
+	inline static constexpr unsigned int RogueMonsterDropType_TypeDefinitionIndex = 15208;
 
 	enum class RogueMonsterDropType : ::System::Int32
 	{

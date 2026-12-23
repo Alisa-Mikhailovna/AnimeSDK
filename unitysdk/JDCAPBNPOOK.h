@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JDCAPBNPOOK_TypeDefinitionIndex = 25774;
+inline static constexpr unsigned int JDCAPBNPOOK_TypeDefinitionIndex = 26432;
 
 	enum class JDCAPBNPOOK : ::System::Int32
 	{

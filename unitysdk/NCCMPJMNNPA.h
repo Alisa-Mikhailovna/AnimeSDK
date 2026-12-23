@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NCCMPJMNNPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB05440)
+#define NCCMPJMNNPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9579D0)
 
-inline static constexpr unsigned int NCCMPJMNNPA_TypeDefinitionIndex = 43324;
+inline static constexpr unsigned int NCCMPJMNNPA_TypeDefinitionIndex = 43972;
 
 	class NCCMPJMNNPA : public ::System::Object
 	{

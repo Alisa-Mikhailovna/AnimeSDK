@@ -3,7 +3,7 @@
 
 namespace System::ComponentModel
 {
-	inline static constexpr unsigned int NotifyCollectionChangedAction_TypeDefinitionIndex = 9581;
+	inline static constexpr unsigned int NotifyCollectionChangedAction_TypeDefinitionIndex = 9710;
 
 	enum class NotifyCollectionChangedAction : ::System::Int32
 	{

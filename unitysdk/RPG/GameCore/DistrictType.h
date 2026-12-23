@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DistrictType_TypeDefinitionIndex = 17353;
+	inline static constexpr unsigned int DistrictType_TypeDefinitionIndex = 17970;
 
 	enum class DistrictType : ::System::Int32
 	{

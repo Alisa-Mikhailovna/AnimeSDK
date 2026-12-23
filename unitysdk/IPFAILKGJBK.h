@@ -5,19 +5,19 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define IPFAILKGJBK_CTOR_OFFSET UNITYSDK_OFFSET(0xB853F30)
-#define IPFAILKGJBK_JOLDEBJNCLL_OFFSET UNITYSDK_OFFSET(0xB854140)
-#define IPFAILKGJBK_PFEKEEJINJD_OFFSET UNITYSDK_OFFSET(0xB853F50)
+#define IPFAILKGJBK_CTOR_OFFSET UNITYSDK_OFFSET(0xBF27190)
+#define IPFAILKGJBK_JOLDEBJNCLL_OFFSET UNITYSDK_OFFSET(0xBF273A0)
+#define IPFAILKGJBK_PFEKEEJINJD_OFFSET UNITYSDK_OFFSET(0xBF271B0)
 
-inline static constexpr unsigned int IPFAILKGJBK_TypeDefinitionIndex = 61365;
+inline static constexpr unsigned int IPFAILKGJBK_TypeDefinitionIndex = 62502;
 
 	class IPFAILKGJBK : public ::LNDHLHALKAK
 	{
 	public:
 		::System::Single CNDABONKHMH; // 0x30
-		::System::Single OCKOLFPPGDF; // 0x34
-		::System::Single PDJLNAILECG; // 0x38
-		::UnityEngine::Vector3 GFNEIGDFCII; // 0x3C
+		::UnityEngine::Vector3 GFNEIGDFCII; // 0x34
+		::System::Single PDJLNAILECG; // 0x40
+		::System::Single OCKOLFPPGDF; // 0x44
 		::System::Void _ctor(::UnityEngine::Transform* a1, ::System::String* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::System::String*))((::PBYTE)hIl2Cpp + IPFAILKGJBK_CTOR_OFFSET))(this, a1, a2);

@@ -8,13 +8,13 @@ namespace RPGTools::Timeline { class CharaEyeLightBehaviour; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_CHARAEYELIGHTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF39EA10)
-#define RPGTOOLS_TIMELINE_CHARAEYELIGHTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF39EBB0)
-#define RPGTOOLS_TIMELINE_CHARAEYELIGHTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF39EA00)
+#define RPGTOOLS_TIMELINE_CHARAEYELIGHTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD72BD0)
+#define RPGTOOLS_TIMELINE_CHARAEYELIGHTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD72D70)
+#define RPGTOOLS_TIMELINE_CHARAEYELIGHTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD72BC0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharaEyeLightClip_TypeDefinitionIndex = 48960;
+	inline static constexpr unsigned int CharaEyeLightClip_TypeDefinitionIndex = 49809;
 
 	class CharaEyeLightClip : public ::UnityEngine::Playables::PlayableAsset
 	{

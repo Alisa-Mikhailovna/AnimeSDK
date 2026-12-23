@@ -3,10 +3,10 @@
 class MHJOIIOMENF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OLIJMLNKKML_CTOR_OFFSET UNITYSDK_OFFSET(0xC808B20)
-#define OLIJMLNKKML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC808B50)
+#define OLIJMLNKKML_CTOR_OFFSET UNITYSDK_OFFSET(0xD004A20)
+#define OLIJMLNKKML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD004A50)
 
-inline static constexpr unsigned int OLIJMLNKKML_TypeDefinitionIndex = 56039;
+inline static constexpr unsigned int OLIJMLNKKML_TypeDefinitionIndex = 57168;
 
 	class OLIJMLNKKML
 	{

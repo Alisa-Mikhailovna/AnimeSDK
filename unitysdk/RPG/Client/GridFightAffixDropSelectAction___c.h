@@ -5,31 +5,31 @@ namespace RPG::Client { class GridFightMonsterAffixConfig; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTAFFIXDROPSELECTACTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA5A550)
-#define RPG_CLIENT_GRIDFIGHTAFFIXDROPSELECTACTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA5A590)
-#define RPG_CLIENT_GRIDFIGHTAFFIXDROPSELECTACTION___C___GETCANDIDATEAFFIXES_B__13_0_OFFSET UNITYSDK_OFFSET(0xDA5A5A0)
-#define RPG_CLIENT_GRIDFIGHTAFFIXDROPSELECTACTION___C___GETCANDIDATEAFFIXES_B__13_1_OFFSET UNITYSDK_OFFSET(0xDA5A650)
+#define RPG_CLIENT_GRIDFIGHTAFFIXDROPSELECTACTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE3E54A0)
+#define RPG_CLIENT_GRIDFIGHTAFFIXDROPSELECTACTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE3E54E0)
+#define RPG_CLIENT_GRIDFIGHTAFFIXDROPSELECTACTION___C___GETCANDIDATEAFFIXES_B__13_0_OFFSET UNITYSDK_OFFSET(0xE3E54F0)
+#define RPG_CLIENT_GRIDFIGHTAFFIXDROPSELECTACTION___C___GETCANDIDATEAFFIXES_B__13_1_OFFSET UNITYSDK_OFFSET(0xE3E55A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightAffixDropSelectAction___c_TypeDefinitionIndex = 66699;
+	inline static constexpr unsigned int GridFightAffixDropSelectAction___c_TypeDefinitionIndex = 67891;
 
 	class GridFightAffixDropSelectAction___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>** StaticGet___9__13_1()
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightMonsterAffixConfig*>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AD60);
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightMonsterAffixConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DD50);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AD68);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DD58);
 		}
 
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightMonsterAffixConfig*>** StaticGet___9__13_0()
+		static ::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>** StaticGet___9__13_1()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightMonsterAffixConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AD70);
+			return (::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DD60);
 		}
 
 		static ::System::Void _cctor()

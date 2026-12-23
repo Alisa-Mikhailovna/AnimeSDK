@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_UI_OS_UIUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D198130)
-#define MIHOYO_SDK_UI_OS_UIUTILS_GETCOLOREDTEXT_OFFSET UNITYSDK_OFFSET(0x1D198090)
+#define MIHOYO_SDK_UI_OS_UIUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFE3830)
+#define MIHOYO_SDK_UI_OS_UIUTILS_GETCOLOREDTEXT_OFFSET UNITYSDK_OFFSET(0x1DFC5290)
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int UIUtils_TypeDefinitionIndex = 8485;
+	inline static constexpr unsigned int UIUtils_TypeDefinitionIndex = 8546;
 
 	class UIUtils : public ::System::Object
 	{

@@ -6,10 +6,10 @@ class BPANGADOKAM;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define BPANGADOKAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC1BA0)
-#define BPANGADOKAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBC1A90)
+#define BPANGADOKAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA220D0)
+#define BPANGADOKAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA21FC0)
 
-inline static constexpr unsigned int BPANGADOKAM_TypeDefinitionIndex = 14151;
+inline static constexpr unsigned int BPANGADOKAM_TypeDefinitionIndex = 14517;
 
 	class BPANGADOKAM : public ::System::Object
 	{

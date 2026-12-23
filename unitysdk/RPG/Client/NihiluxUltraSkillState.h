@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NihiluxUltraSkillState_TypeDefinitionIndex = 73953;
+	inline static constexpr unsigned int NihiluxUltraSkillState_TypeDefinitionIndex = 75164;
 
 	enum class NihiluxUltraSkillState : ::System::Int32
 	{

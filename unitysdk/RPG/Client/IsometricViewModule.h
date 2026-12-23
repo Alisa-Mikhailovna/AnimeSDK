@@ -12,79 +12,79 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class BoxCollider; }
 
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_ADDCONNECTORS_OFFSET UNITYSDK_OFFSET(0xDDACE40)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_CCTOR_OFFSET UNITYSDK_OFFSET(0xDDAED50)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_CTOR_OFFSET UNITYSDK_OFFSET(0xDDAEC20)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_ENABLETELEPORT_OFFSET UNITYSDK_OFFSET(0xDDAD3F0)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_ENDMODULE_OFFSET UNITYSDK_OFFSET(0xDDAA930)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_ENDZOOMFOLLOW_OFFSET UNITYSDK_OFFSET(0xDDADD30)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xDDAEC00)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_GET_NEEDTICK_OFFSET UNITYSDK_OFFSET(0xDDAEBF0)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_GET_STARTTIME_OFFSET UNITYSDK_OFFSET(0xDDAEC10)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_ONINIT_OFFSET UNITYSDK_OFFSET(0xDDAA7B0)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_ONUNINIT_OFFSET UNITYSDK_OFFSET(0xDDAA870)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_OPERATEMOVEPLATFORM_OFFSET UNITYSDK_OFFSET(0xDDAE6E0)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_OPERATEROTATEPLATFORM_OFFSET UNITYSDK_OFFSET(0xDDAE730)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_REPORTENDMODULE_OFFSET UNITYSDK_OFFSET(0xDDADE90)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_REPORTSTARTMODULE_OFFSET UNITYSDK_OFFSET(0xDDAE3E0)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_STARTMODULE_OFFSET UNITYSDK_OFFSET(0xDDAD440)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_STARTSWIPECAMERA_OFFSET UNITYSDK_OFFSET(0xDDAE780)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_STARTZOOMFOLLOW_OFFSET UNITYSDK_OFFSET(0xDDAEB50)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_STOPSWIPECAMERA_OFFSET UNITYSDK_OFFSET(0xDDAE900)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_SWITCHISOMETRICVIEW_OFFSET UNITYSDK_OFFSET(0xDDAE980)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE_TICK_OFFSET UNITYSDK_OFFSET(0xDDAB170)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE__ADDSHADOW_OFFSET UNITYSDK_OFFSET(0xDDAC810)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE__ONADVENTUREPHASEEND_OFFSET UNITYSDK_OFFSET(0xDDAEBA0)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE__REMOVESHADOW_OFFSET UNITYSDK_OFFSET(0xDDAC7B0)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE__UPDATEFOLLOWANCHOR_OFFSET UNITYSDK_OFFSET(0xDDAC9B0)
-#define RPG_CLIENT_ISOMETRICVIEWMODULE__UPDATESHADOWPOSITION_OFFSET UNITYSDK_OFFSET(0xDDAC940)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_ADDCONNECTORS_OFFSET UNITYSDK_OFFSET(0xE7533E0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_CCTOR_OFFSET UNITYSDK_OFFSET(0xE755310)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_CTOR_OFFSET UNITYSDK_OFFSET(0xE7551E0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_ENABLETELEPORT_OFFSET UNITYSDK_OFFSET(0xE7539A0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_ENDMODULE_OFFSET UNITYSDK_OFFSET(0xE750E80)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_ENDZOOMFOLLOW_OFFSET UNITYSDK_OFFSET(0xE7542F0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xE7551C0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_GET_NEEDTICK_OFFSET UNITYSDK_OFFSET(0xE7551B0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_GET_STARTTIME_OFFSET UNITYSDK_OFFSET(0xE7551D0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_ONINIT_OFFSET UNITYSDK_OFFSET(0xE750D00)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_ONUNINIT_OFFSET UNITYSDK_OFFSET(0xE750DC0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_OPERATEMOVEPLATFORM_OFFSET UNITYSDK_OFFSET(0xE754C80)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_OPERATEROTATEPLATFORM_OFFSET UNITYSDK_OFFSET(0xE754CD0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_REPORTENDMODULE_OFFSET UNITYSDK_OFFSET(0xE754450)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_REPORTSTARTMODULE_OFFSET UNITYSDK_OFFSET(0xE754990)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_STARTMODULE_OFFSET UNITYSDK_OFFSET(0xE7539F0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_STARTSWIPECAMERA_OFFSET UNITYSDK_OFFSET(0xE754D20)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_STARTZOOMFOLLOW_OFFSET UNITYSDK_OFFSET(0xE755110)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_STOPSWIPECAMERA_OFFSET UNITYSDK_OFFSET(0xE754EB0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_SWITCHISOMETRICVIEW_OFFSET UNITYSDK_OFFSET(0xE754F30)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE_TICK_OFFSET UNITYSDK_OFFSET(0xE7516C0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE__ADDSHADOW_OFFSET UNITYSDK_OFFSET(0xE752DB0)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE__ONADVENTUREPHASEEND_OFFSET UNITYSDK_OFFSET(0xE755160)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE__REMOVESHADOW_OFFSET UNITYSDK_OFFSET(0xE752D40)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE__UPDATEFOLLOWANCHOR_OFFSET UNITYSDK_OFFSET(0xE752F50)
+#define RPG_CLIENT_ISOMETRICVIEWMODULE__UPDATESHADOWPOSITION_OFFSET UNITYSDK_OFFSET(0xE752EE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IsometricViewModule_TypeDefinitionIndex = 61441;
+	inline static constexpr unsigned int IsometricViewModule_TypeDefinitionIndex = 62595;
 
 	class IsometricViewModule : public ::HBCMHADMLOP
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::Prop::IsometricViewPuzzleItem*>* _Items; // 0x20
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::BoxCollider*, ::RPG::Client::Prop::IsometricViewPuzzleItem*>* _Colliders; // 0x28
-		::BCIFDHMKADE* _SwipeCamera; // 0x30
-		::RPG::GameCore::GameEntity* _OwnerProp; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* _ExtraData; // 0x40
+		::RPG::GameCore::AnchorInfo* _FollowAnchor; // 0x20
+		::RPG::GameCore::AnchorInfo* _OriginAnchor; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* _ExtraData; // 0x30
+		::BCIFDHMKADE* _SwipeCamera; // 0x38
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::BoxCollider*, ::RPG::Client::Prop::IsometricViewPuzzleItem*>* _Colliders; // 0x40
 		::RPG::GameCore::GameEntity* _Player; // 0x48
-		::RPG::GameCore::AnchorInfo* _SwipeAnchor; // 0x50
-		::RPG::GameCore::AnchorInfo* _OriginAnchor; // 0x58
-		::RPG::GameCore::AnchorInfo* _FollowAnchor; // 0x60
-		::System::Int32 _PositionID; // 0x68
-		::System::Int32 _LastReportEnd; // 0x6C
-		::System::Single _ZoomOffsetDown; // 0x70
-		::System::Single _ZoomOffsetRight; // 0x74
-		::System::Boolean _ShadowActive; // 0x78
-		::System::Boolean _InTriggerRegion; // 0x79
-		::System::Boolean RecordClusterLighting; // 0x7A
-		::System::Boolean _IsActive; // 0x7B
-		::System::Single _ZoomOffsetLeft; // 0x7C
-		::System::Single _ObserveTime; // 0x80
-		::System::UInt32 _RotateCount; // 0x84
-		::System::Single _MaxBorderY; // 0x88
-		::System::Single _MaxBorderX; // 0x8C
-		::System::Int32 _StartTime; // 0x90
-		::System::Single _ZoomOffsetUp; // 0x94
-		::System::Single _MaxCameraSize; // 0x98
-		::System::Boolean _EnableTeleport; // 0x9C
-		::System::Boolean _ZoomFollow; // 0x9D
+		::System::Collections::Generic::List_1<::RPG::Client::Prop::IsometricViewPuzzleItem*>* _Items; // 0x50
+		::RPG::GameCore::AnchorInfo* _SwipeAnchor; // 0x58
+		::RPG::GameCore::GameEntity* _OwnerProp; // 0x60
+		::System::Int32 _CasterID; // 0x68
+		::System::Single _MaxCameraSize; // 0x6C
+		::System::Single _MaxBorderY; // 0x70
+		::System::Int32 _StartTime; // 0x74
+		::System::Single _ZoomOffsetUp; // 0x78
+		::System::Int32 _LastReportEnd; // 0x7C
+		::System::Single _ZoomOffsetLeft; // 0x80
+		::System::Single _MaxBorderX; // 0x84
+		::System::Single _ZoomOffsetDown; // 0x88
+		::System::Single _ZoomOffsetRight; // 0x8C
+		::System::Boolean _InTriggerRegion; // 0x90
+		::System::Boolean RecordClusterLighting; // 0x91
 		::System::Byte _padding0[0x2];
-		::System::UInt32 _ObserveCounter; // 0xA0
-		::System::UInt32 _MoveCount; // 0xA4
-		::System::Int32 _CasterID; // 0xA8
+		::System::Single _ObserveTime; // 0x94
+		::System::Boolean _ZoomFollow; // 0x98
+		::System::Boolean _IsActive; // 0x99
+		::System::Boolean _ShadowActive; // 0x9A
+		::System::Boolean _EnableTeleport; // 0x9B
+		::System::Int32 _PositionID; // 0x9C
+		::System::UInt32 _MoveCount; // 0xA0
+		::System::UInt32 _RotateCount; // 0xA4
+		::System::UInt32 _ObserveCounter; // 0xA8
 		static ::System::String** StaticGet_GAME_KEY()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "IsometricViewModule")->GetStaticField(0x162A0);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "IsometricViewModule")->GetStaticField(0xEA60);
 		}
 
 		static ::System::Single* StaticGet_FloatEpsilon()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "IsometricViewModule")->GetStaticField(0x4950);
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "IsometricViewModule")->GetStaticField(0x54E0);
 		}
 
 		::System::Void _ctor()

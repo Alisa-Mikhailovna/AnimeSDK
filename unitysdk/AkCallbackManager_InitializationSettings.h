@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AKCALLBACKMANAGER_INITIALIZATIONSETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0x20831B00)
-#define AKCALLBACKMANAGER_INITIALIZATIONSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x2082D380)
+#define AKCALLBACKMANAGER_INITIALIZATIONSETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0x217287C0)
+#define AKCALLBACKMANAGER_INITIALIZATIONSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x21724040)
 
-inline static constexpr unsigned int AkCallbackManager_InitializationSettings_TypeDefinitionIndex = 45905;
+inline static constexpr unsigned int AkCallbackManager_InitializationSettings_TypeDefinitionIndex = 46733;
 
 	class AkCallbackManager_InitializationSettings : public ::System::Object
 	{
@@ -13,14 +13,14 @@ inline static constexpr unsigned int AkCallbackManager_InitializationSettings_Ty
 		::System::Boolean IsLoggingEnabled; // 0x10
 		::System::Byte _padding0[0x3];
 		::System::Int32 BufferSize; // 0x14
-		static ::System::Int32* StaticGet_DefaultBufferSize()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "InitializationSettings")->GetStaticField(0x6D90);
-		}
-
 		static ::System::Boolean* StaticGet_DefaultIsLoggingEnabled()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "InitializationSettings")->GetStaticField(0x6D94);
+			return (::System::Boolean*)UnitySDK::FromName("", "InitializationSettings")->GetStaticField(0x7F70);
+		}
+
+		static ::System::Int32* StaticGet_DefaultBufferSize()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "InitializationSettings")->GetStaticField(0x7F74);
 		}
 
 		::System::Void _ctor()

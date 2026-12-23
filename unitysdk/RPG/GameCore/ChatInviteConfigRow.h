@@ -7,27 +7,27 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChatInviteConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHATINVITECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78BDF0)
-#define RPG_GAMECORE_CHATINVITECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E78B880)
+#define RPG_GAMECORE_CHATINVITECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63AA10)
+#define RPG_GAMECORE_CHATINVITECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F63A4A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChatInviteConfigRow_TypeDefinitionIndex = 13073;
+	inline static constexpr unsigned int ChatInviteConfigRow_TypeDefinitionIndex = 13439;
 
 	class ChatInviteConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* PicPath; // 0x10
-		::System::UInt32 ID; // 0x18
-		::System::Single ExpireTime; // 0x1C
-		::RPG::Client::TextID SendDesc; // 0x20
-		::System::Single NoticeTime; // 0x30
-		::RPG::GameCore::ChatNoticeType ChatNoticeType; // 0x34
-		::RPG::Client::TextID InviteGo; // 0x38
-		::RPG::Client::TextID InviteInvalid; // 0x48
-		::RPG::Client::TextID NoticeDesc; // 0x58
-		::RPG::Client::TextID InviteContent; // 0x68
-		::RPG::Client::TextID InviteTitle; // 0x78
+		::RPG::Client::TextID InviteTitle; // 0x18
+		::RPG::Client::TextID SendDesc; // 0x28
+		::RPG::Client::TextID NoticeDesc; // 0x38
+		::RPG::Client::TextID InviteContent; // 0x48
+		::RPG::GameCore::ChatNoticeType ChatNoticeType; // 0x58
+		::System::UInt32 ID; // 0x5C
+		::RPG::Client::TextID InviteInvalid; // 0x60
+		::System::Single NoticeTime; // 0x70
+		::System::Single ExpireTime; // 0x74
+		::RPG::Client::TextID InviteGo; // 0x78
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHATINVITECONFIGROW_CTOR_OFFSET))(this);

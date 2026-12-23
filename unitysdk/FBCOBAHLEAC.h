@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FBCOBAHLEAC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DFA1920)
-#define FBCOBAHLEAC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFA1EA0)
-#define FBCOBAHLEAC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DFA1A90)
-#define FBCOBAHLEAC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DFA13D0)
-#define FBCOBAHLEAC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DFA1660)
-#define FBCOBAHLEAC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DFA1B30)
-#define FBCOBAHLEAC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DFA1B80)
-#define FBCOBAHLEAC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DFA1960)
-#define FBCOBAHLEAC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DFA1600)
-#define FBCOBAHLEAC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DFA1790)
-#define FBCOBAHLEAC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DFA19F0)
-#define FBCOBAHLEAC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DFA1350)
+#define FBCOBAHLEAC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EE1DEC0)
+#define FBCOBAHLEAC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EE1E440)
+#define FBCOBAHLEAC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EE1E030)
+#define FBCOBAHLEAC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EE1D970)
+#define FBCOBAHLEAC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EE1DC00)
+#define FBCOBAHLEAC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EE1E0D0)
+#define FBCOBAHLEAC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EE1E120)
+#define FBCOBAHLEAC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EE1DF00)
+#define FBCOBAHLEAC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EE1DBA0)
+#define FBCOBAHLEAC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EE1DD30)
+#define FBCOBAHLEAC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EE1DF90)
+#define FBCOBAHLEAC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EE1D8F0)
 
-inline static constexpr unsigned int FBCOBAHLEAC_TypeDefinitionIndex = 13689;
+inline static constexpr unsigned int FBCOBAHLEAC_TypeDefinitionIndex = 14055;
 
 	class FBCOBAHLEAC : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0x3F740);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0x5BF30);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightGuideQuestConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightGuideQuestConfigRow*>**)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0x3F748);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightGuideQuestConfigRow*>**)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0x5BF38);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0x3F750);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0x5BF40);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0xDA10);
+			return (::System::Boolean*)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0x13C50);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0xDA11);
+			return (::System::Byte*)UnitySDK::FromName("", "FBCOBAHLEAC")->GetStaticField(0x13C51);
 		}
 
 		static ::System::Void _cctor()

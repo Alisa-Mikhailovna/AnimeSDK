@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LegacyGPUParticleSystem_DeltaTimeMode_TypeDefinitionIndex = 45065;
+inline static constexpr unsigned int LegacyGPUParticleSystem_DeltaTimeMode_TypeDefinitionIndex = 45788;
 
 	enum class LegacyGPUParticleSystem_DeltaTimeMode : ::System::Int32
 	{

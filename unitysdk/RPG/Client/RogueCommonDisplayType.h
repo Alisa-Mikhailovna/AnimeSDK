@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueCommonDisplayType_TypeDefinitionIndex = 74983;
+	inline static constexpr unsigned int RogueCommonDisplayType_TypeDefinitionIndex = 76209;
 
 	enum class RogueCommonDisplayType : ::System::Int32
 	{

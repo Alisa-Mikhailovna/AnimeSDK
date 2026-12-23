@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JLNEKELMDNJ_TypeDefinitionIndex = 42695;
+inline static constexpr unsigned int JLNEKELMDNJ_TypeDefinitionIndex = 43340;
 
 	class JLNEKELMDNJ
 	{

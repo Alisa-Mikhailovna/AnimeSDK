@@ -8,11 +8,11 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define AJJANBAHOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE774E0)
-#define AJJANBAHOGJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DE774F0)
-#define AJJANBAHOGJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE774B0)
+#define AJJANBAHOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE0720)
+#define AJJANBAHOGJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECE0730)
+#define AJJANBAHOGJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECE06F0)
 
-inline static constexpr unsigned int AJJANBAHOGJ_TypeDefinitionIndex = 21883;
+inline static constexpr unsigned int AJJANBAHOGJ_TypeDefinitionIndex = 22530;
 
 	class AJJANBAHOGJ : public ::RPG::GameCore::TaskConfig
 	{
@@ -20,8 +20,8 @@ inline static constexpr unsigned int AJJANBAHOGJ_TypeDefinitionIndex = 21883;
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
 		::RPG::GameCore::DynamicString* DLHPOHJGBGI; // 0x20
 		::System::String* NMMKDFFHOLL; // 0x28
-		::System::Single IEHPFADHJFD; // 0x30
-		::RPG::GameCore::ComicDessertTalkBubbleType KFEGFMDEHIA; // 0x34
+		::RPG::GameCore::ComicDessertTalkBubbleType KFEGFMDEHIA; // 0x30
+		::System::Single IEHPFADHJFD; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AJJANBAHOGJ_CTOR_OFFSET))(this);

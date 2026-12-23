@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/MVector3.h"
 
-#define DDFDNJCFIHM_JFENOKLCCME_OFFSET UNITYSDK_OFFSET(0xFF450)
+#define DDFDNJCFIHM_JFENOKLCCME_OFFSET UNITYSDK_OFFSET(0x108A60)
 
-inline static constexpr unsigned int DDFDNJCFIHM_TypeDefinitionIndex = 58175;
+inline static constexpr unsigned int DDFDNJCFIHM_TypeDefinitionIndex = 59307;
 
 	struct alignas(4) DDFDNJCFIHM
 	{

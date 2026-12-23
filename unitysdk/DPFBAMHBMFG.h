@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DPFBAMHBMFG_CTOR_OFFSET UNITYSDK_OFFSET(0x12DF6840)
+#define DPFBAMHBMFG_CTOR_OFFSET UNITYSDK_OFFSET(0x144BEBC0)
 
-inline static constexpr unsigned int DPFBAMHBMFG_TypeDefinitionIndex = 82969;
+inline static constexpr unsigned int DPFBAMHBMFG_TypeDefinitionIndex = 84877;
 
 	class DPFBAMHBMFG : public ::System::Object
 	{

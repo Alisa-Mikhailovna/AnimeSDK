@@ -5,19 +5,19 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELRANDOMCHANCETASKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xF1F7030)
-#define RPG_GAMECORE_LEVELRANDOMCHANCETASKEVENT_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF1F7090)
-#define RPG_GAMECORE_LEVELRANDOMCHANCETASKEVENT_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF1F7040)
+#define RPG_GAMECORE_LEVELRANDOMCHANCETASKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xFBBE9B0)
+#define RPG_GAMECORE_LEVELRANDOMCHANCETASKEVENT_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xFBBEA10)
+#define RPG_GAMECORE_LEVELRANDOMCHANCETASKEVENT_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xFBBE9C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelRandomChanceTaskEvent_TypeDefinitionIndex = 58027;
+	inline static constexpr unsigned int LevelRandomChanceTaskEvent_TypeDefinitionIndex = 59158;
 
 	class LevelRandomChanceTaskEvent : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* CasterEntity; // 0x10
-		::System::String* LogComment; // 0x18
+		::System::String* LogComment; // 0x10
+		::RPG::GameCore::GameEntity* CasterEntity; // 0x18
 		::System::Single Chance; // 0x20
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::System::Single a2, ::System::String* a3)
 		{

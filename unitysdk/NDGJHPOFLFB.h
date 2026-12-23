@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define NDGJHPOFLFB_CTOR_OFFSET UNITYSDK_OFFSET(0xC3B1A90)
-#define NDGJHPOFLFB_GET_SCRIPTABLEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0xC3B1A80)
+#define NDGJHPOFLFB_CTOR_OFFSET UNITYSDK_OFFSET(0xCB9FCD0)
+#define NDGJHPOFLFB_GET_SCRIPTABLEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0xCB9FCC0)
 
-inline static constexpr unsigned int NDGJHPOFLFB_TypeDefinitionIndex = 50400;
+inline static constexpr unsigned int NDGJHPOFLFB_TypeDefinitionIndex = 51257;
 
 	class NDGJHPOFLFB : public ::System::Attribute
 	{

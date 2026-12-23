@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class HideWaypointByProp; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_HIDEWAYPOINTBYPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97D9D0)
-#define RPG_GAMECORE_HIDEWAYPOINTBYPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E97D9E0)
-#define RPG_GAMECORE_HIDEWAYPOINTBYPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97D9A0)
+#define RPG_GAMECORE_HIDEWAYPOINTBYPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F857400)
+#define RPG_GAMECORE_HIDEWAYPOINTBYPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F857410)
+#define RPG_GAMECORE_HIDEWAYPOINTBYPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8573D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HideWaypointByProp_TypeDefinitionIndex = 21212;
+	inline static constexpr unsigned int HideWaypointByProp_TypeDefinitionIndex = 21859;
 
 	class HideWaypointByProp : public ::RPG::GameCore::TaskConfig
 	{

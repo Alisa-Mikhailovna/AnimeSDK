@@ -5,10 +5,10 @@
 class AOBICCEGAMM;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AKGGMJGBKKI_CTOR_OFFSET UNITYSDK_OFFSET(0x12DB5AF0)
-#define AKGGMJGBKKI_KMHHKMENOEH_OFFSET UNITYSDK_OFFSET(0x12DB5B00)
+#define AKGGMJGBKKI_CTOR_OFFSET UNITYSDK_OFFSET(0x16D27E60)
+#define AKGGMJGBKKI_KMHHKMENOEH_OFFSET UNITYSDK_OFFSET(0x16D27E70)
 
-inline static constexpr unsigned int AKGGMJGBKKI_TypeDefinitionIndex = 69099;
+inline static constexpr unsigned int AKGGMJGBKKI_TypeDefinitionIndex = 70300;
 
 	class AKGGMJGBKKI : public ::System::Object
 	{

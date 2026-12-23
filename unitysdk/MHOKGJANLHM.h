@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearEntityFloatMessage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MHOKGJANLHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC1FE700)
-#define MHOKGJANLHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1FE730)
+#define MHOKGJANLHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC9886B0)
+#define MHOKGJANLHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9886E0)
 
-inline static constexpr unsigned int MHOKGJANLHM_TypeDefinitionIndex = 56136;
+inline static constexpr unsigned int MHOKGJANLHM_TypeDefinitionIndex = 57265;
 
 	class MHOKGJANLHM
 	{

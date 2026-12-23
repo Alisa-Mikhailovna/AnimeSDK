@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetLocalOffsetAsMoveTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MHAADMGJNGI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E2490)
-#define MHAADMGJNGI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1E24C0)
+#define MHAADMGJNGI_CTOR_OFFSET UNITYSDK_OFFSET(0xC96A7F0)
+#define MHAADMGJNGI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC96A820)
 
-inline static constexpr unsigned int MHAADMGJNGI_TypeDefinitionIndex = 56723;
+inline static constexpr unsigned int MHAADMGJNGI_TypeDefinitionIndex = 57852;
 
 	class MHAADMGJNGI
 	{

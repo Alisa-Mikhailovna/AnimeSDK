@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByShowChallengeSelectPage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MIMHNKDJFKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC2153E0)
-#define MIMHNKDJFKJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC215410)
+#define MIMHNKDJFKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC9A38B0)
+#define MIMHNKDJFKJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC9A38E0)
 
-inline static constexpr unsigned int MIMHNKDJFKJ_TypeDefinitionIndex = 53714;
+inline static constexpr unsigned int MIMHNKDJFKJ_TypeDefinitionIndex = 54842;
 
 	class MIMHNKDJFKJ
 	{

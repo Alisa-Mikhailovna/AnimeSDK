@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_BATTLEPERFORM_BPCHARACTERFULLBODYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF391A60)
+#define RPGTOOLS_TIMELINE_BATTLEPERFORM_BPCHARACTERFULLBODYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD65850)
 
 namespace RPGTools::Timeline::BattlePerform
 {
-	inline static constexpr unsigned int BPCharacterFullBodyData_TypeDefinitionIndex = 49848;
+	inline static constexpr unsigned int BPCharacterFullBodyData_TypeDefinitionIndex = 50710;
 
 	class BPCharacterFullBodyData : public ::System::Object
 	{

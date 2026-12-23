@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SwordTrainingSetDynamicValueByHPMultiplier; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CKDNJNAHJOM_CTOR_OFFSET UNITYSDK_OFFSET(0xE092390)
-#define CKDNJNAHJOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE092470)
+#define CKDNJNAHJOM_CTOR_OFFSET UNITYSDK_OFFSET(0xEA9F6B0)
+#define CKDNJNAHJOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEA9F790)
 
-inline static constexpr unsigned int CKDNJNAHJOM_TypeDefinitionIndex = 56903;
+inline static constexpr unsigned int CKDNJNAHJOM_TypeDefinitionIndex = 58032;
 
 	class CKDNJNAHJOM
 	{

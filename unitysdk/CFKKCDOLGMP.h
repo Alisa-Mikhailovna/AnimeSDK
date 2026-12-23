@@ -4,19 +4,19 @@
 #include "unitysdk/System/Object.h"
 namespace Proto { class MonopolyActionResult; }
 
-#define CFKKCDOLGMP_CTOR_OFFSET UNITYSDK_OFFSET(0xD5FCB00)
-#define CFKKCDOLGMP_TRIGGER_OFFSET UNITYSDK_OFFSET(0xD5FCB90)
+#define CFKKCDOLGMP_CTOR_OFFSET UNITYSDK_OFFSET(0xDFEDBD0)
+#define CFKKCDOLGMP_TRIGGER_OFFSET UNITYSDK_OFFSET(0xDFEDC60)
 
-inline static constexpr unsigned int CFKKCDOLGMP_TypeDefinitionIndex = 68180;
+inline static constexpr unsigned int CFKKCDOLGMP_TypeDefinitionIndex = 69372;
 
 	class CFKKCDOLGMP : public ::System::Object
 	{
 	public:
-		::System::UInt32 IHFNLAGGGNM; // 0x10
-		::System::UInt32 NHGPMJAGGCJ; // 0x14
-		::System::UInt32 NBJOOFCNMFM; // 0x18
-		::System::UInt32 AIDLKPHEAMD; // 0x1C
-		::RPG::Client::MonopolyEffectShowType GDEIGEOELDJ; // 0x20
+		::System::UInt32 NHGPMJAGGCJ; // 0x10
+		::System::UInt32 AIDLKPHEAMD; // 0x14
+		::System::UInt32 IHFNLAGGGNM; // 0x18
+		::RPG::Client::MonopolyEffectShowType GDEIGEOELDJ; // 0x1C
+		::System::UInt32 NBJOOFCNMFM; // 0x20
 		::System::Void _ctor(::Proto::MonopolyActionResult* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::Proto::MonopolyActionResult*))((::PBYTE)hIl2Cpp + CFKKCDOLGMP_CTOR_OFFSET))(this, a1);

@@ -10,29 +10,30 @@ namespace RPG::GameCore { class MoveToTargetList; }
 namespace RPG::GameCore { class TaskContext; }
 namespace UnityEngine { class Animator; }
 
-#define NEJPFDNIFDH_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F2060)
-#define NEJPFDNIFDH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC3F2100)
-#define NEJPFDNIFDH_FAELOPANPPM_OFFSET UNITYSDK_OFFSET(0xC3F29D0)
-#define NEJPFDNIFDH_KDPKEBNOKKC_OFFSET UNITYSDK_OFFSET(0xC3F2780)
-#define NEJPFDNIFDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3F2150)
-#define NEJPFDNIFDH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC3F2DD0)
-#define NEJPFDNIFDH_TICK_OFFSET UNITYSDK_OFFSET(0xC3F2E60)
+#define NEJPFDNIFDH_CTOR_OFFSET UNITYSDK_OFFSET(0xCBE5470)
+#define NEJPFDNIFDH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCBE5530)
+#define NEJPFDNIFDH_FAELOPANPPM_OFFSET UNITYSDK_OFFSET(0xCBE5DF0)
+#define NEJPFDNIFDH_KDPKEBNOKKC_OFFSET UNITYSDK_OFFSET(0xCBE5BB0)
+#define NEJPFDNIFDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBE5580)
+#define NEJPFDNIFDH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCBE61F0)
+#define NEJPFDNIFDH_TICK_OFFSET UNITYSDK_OFFSET(0xCBE6280)
 
-inline static constexpr unsigned int NEJPFDNIFDH_TypeDefinitionIndex = 56409;
+inline static constexpr unsigned int NEJPFDNIFDH_TypeDefinitionIndex = 57538;
 
 	class NEJPFDNIFDH : public ::GELIALJDFBL
 	{
 	public:
-		::BGOBCKLPEMK* JDNLKGBPHDC; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::CFFPEAALCPH* NCABPAPLJCI; // 0x28
-		::RPG::GameCore::MoveToTargetList* OFKGLJOAMLD; // 0x30
-		::ONLHJAEPLBB EJPILIBEFCB; // 0x38
-		::UnityEngine::Animator* JDFCDMAPBFJ; // 0x48
-		::System::Int32 APNGJPMPMOB; // 0x50
-		::System::Single NPPEEEAECNJ; // 0x54
-		::System::Boolean HHCFIHBHPLB; // 0x58
-		::System::Boolean PFMNLFEOAGO; // 0x59
+		::UnityEngine::Animator* JDFCDMAPBFJ; // 0x18
+		::ONLHJAEPLBB EJPILIBEFCB; // 0x20
+		::BGOBCKLPEMK* JDNLKGBPHDC; // 0x30
+		::CFFPEAALCPH* NCABPAPLJCI; // 0x38
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x40
+		::RPG::GameCore::MoveToTargetList* OFKGLJOAMLD; // 0x48
+		::System::Boolean PFMNLFEOAGO; // 0x50
+		::System::Boolean HHCFIHBHPLB; // 0x51
+		::System::Byte _padding0[0x2];
+		::System::Int32 APNGJPMPMOB; // 0x54
+		::System::Single NPPEEEAECNJ; // 0x58
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::MoveToTargetList* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::MoveToTargetList*))((::PBYTE)hIl2Cpp + NEJPFDNIFDH_CTOR_OFFSET))(this, a1, a2);

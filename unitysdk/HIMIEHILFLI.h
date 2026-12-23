@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HIMIEHILFLI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E08FA40)
-#define HIMIEHILFLI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E090010)
-#define HIMIEHILFLI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E08FBB0)
-#define HIMIEHILFLI_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1E08F830)
-#define HIMIEHILFLI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E08F430)
-#define HIMIEHILFLI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E08F6C0)
-#define HIMIEHILFLI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E08FC50)
-#define HIMIEHILFLI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E08FCA0)
-#define HIMIEHILFLI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E08FA80)
-#define HIMIEHILFLI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E08F660)
-#define HIMIEHILFLI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E08F8B0)
-#define HIMIEHILFLI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E08FB10)
-#define HIMIEHILFLI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E08F3B0)
+#define HIMIEHILFLI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EF13980)
+#define HIMIEHILFLI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF13F50)
+#define HIMIEHILFLI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EF13AF0)
+#define HIMIEHILFLI_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1EF13770)
+#define HIMIEHILFLI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EF13370)
+#define HIMIEHILFLI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EF13600)
+#define HIMIEHILFLI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EF13B90)
+#define HIMIEHILFLI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EF13BE0)
+#define HIMIEHILFLI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EF139C0)
+#define HIMIEHILFLI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EF135A0)
+#define HIMIEHILFLI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EF137F0)
+#define HIMIEHILFLI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EF13A50)
+#define HIMIEHILFLI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EF132F0)
 
-inline static constexpr unsigned int HIMIEHILFLI_TypeDefinitionIndex = 15142;
+inline static constexpr unsigned int HIMIEHILFLI_TypeDefinitionIndex = 15510;
 
 	class HIMIEHILFLI : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x16210);
-		}
-
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x16218);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x9910);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x9918);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::KOKDNGLIFND*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::KOKDNGLIFND*>**)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x16220);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x4930);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::KOKDNGLIFND*>**)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x9920);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x4931);
+			return (::System::Byte*)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x42C0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "HIMIEHILFLI")->GetStaticField(0x42C1);
 		}
 
 		static ::System::Void _cctor()

@@ -4,10 +4,10 @@
 class HGHEOOINJAK;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KBGIPLCCOCI_CTOR_OFFSET UNITYSDK_OFFSET(0xBB86400)
-#define KBGIPLCCOCI_GOLDLOOIIGF_OFFSET UNITYSDK_OFFSET(0xBB861A0)
+#define KBGIPLCCOCI_CTOR_OFFSET UNITYSDK_OFFSET(0xC2688D0)
+#define KBGIPLCCOCI_GOLDLOOIIGF_OFFSET UNITYSDK_OFFSET(0xC268670)
 
-inline static constexpr unsigned int KBGIPLCCOCI_TypeDefinitionIndex = 77681;
+inline static constexpr unsigned int KBGIPLCCOCI_TypeDefinitionIndex = 78925;
 
 	class KBGIPLCCOCI : public ::System::Object
 	{

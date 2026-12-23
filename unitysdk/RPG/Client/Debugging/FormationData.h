@@ -7,11 +7,11 @@ namespace RPG::Client::Debugging { class LocationData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_DEBUGGING_FORMATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD560AF0)
+#define RPG_CLIENT_DEBUGGING_FORMATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDEA23C0)
 
 namespace RPG::Client::Debugging
 {
-	inline static constexpr unsigned int FormationData_TypeDefinitionIndex = 85000;
+	inline static constexpr unsigned int FormationData_TypeDefinitionIndex = 88359;
 
 	class FormationData : public ::System::Object
 	{

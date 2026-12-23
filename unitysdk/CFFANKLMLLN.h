@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define CFFANKLMLLN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA62030)
+#define CFFANKLMLLN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA355D0)
 
-inline static constexpr unsigned int CFFANKLMLLN_TypeDefinitionIndex = 44654;
+inline static constexpr unsigned int CFFANKLMLLN_TypeDefinitionIndex = 45351;
 
 	class CFFANKLMLLN : public ::System::Object
 	{

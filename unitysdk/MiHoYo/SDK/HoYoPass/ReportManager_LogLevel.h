@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int ReportManager_LogLevel_TypeDefinitionIndex = 8357;
+	inline static constexpr unsigned int ReportManager_LogLevel_TypeDefinitionIndex = 8406;
 
 	enum class ReportManager_LogLevel : ::System::Int32
 	{

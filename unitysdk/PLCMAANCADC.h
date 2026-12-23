@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class KFELGAIGHAP;
 
-#define PLCMAANCADC_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1BBE0)
+#define PLCMAANCADC_CTOR_OFFSET UNITYSDK_OFFSET(0xD4416A0)
 
-inline static constexpr unsigned int PLCMAANCADC_TypeDefinitionIndex = 58611;
+inline static constexpr unsigned int PLCMAANCADC_TypeDefinitionIndex = 59742;
 
 	class PLCMAANCADC : public ::System::Object
 	{

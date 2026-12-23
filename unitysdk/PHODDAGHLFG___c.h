@@ -7,41 +7,41 @@ namespace RPG::Client { class RogueTournHexData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PHODDAGHLFG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB7D2F0)
-#define PHODDAGHLFG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7D330)
-#define PHODDAGHLFG___C__TOSTRING_B__1_0_OFFSET UNITYSDK_OFFSET(0xCB7D340)
-#define PHODDAGHLFG___C__TOSTRING_B__1_1_OFFSET UNITYSDK_OFFSET(0xCB7D360)
-#define PHODDAGHLFG___C__TOSTRING_B__1_2_OFFSET UNITYSDK_OFFSET(0xCB7D380)
-#define PHODDAGHLFG___C__TOSTRING_B__1_3_OFFSET UNITYSDK_OFFSET(0xCB7D3A0)
+#define PHODDAGHLFG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD39A2C0)
+#define PHODDAGHLFG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD39A300)
+#define PHODDAGHLFG___C__TOSTRING_B__1_0_OFFSET UNITYSDK_OFFSET(0xD39A310)
+#define PHODDAGHLFG___C__TOSTRING_B__1_1_OFFSET UNITYSDK_OFFSET(0xD39A330)
+#define PHODDAGHLFG___C__TOSTRING_B__1_2_OFFSET UNITYSDK_OFFSET(0xD39A350)
+#define PHODDAGHLFG___C__TOSTRING_B__1_3_OFFSET UNITYSDK_OFFSET(0xD39A370)
 
-inline static constexpr unsigned int PHODDAGHLFG___c_TypeDefinitionIndex = 69464;
+inline static constexpr unsigned int PHODDAGHLFG___c_TypeDefinitionIndex = 70665;
 
 	class PHODDAGHLFG___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::RPG::Client::RogueTournHexData*, ::System::Nullable_1<::System::UInt32>>** StaticGet___9__1_2()
+		{
+			return (::System::Func_2<::RPG::Client::RogueTournHexData*, ::System::Nullable_1<::System::UInt32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78B80);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71740);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78B88);
 		}
 
 		static ::System::Func_2<::RPG::Client::RogueFormulaData*, ::System::Nullable_1<::System::UInt32>>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::RPG::Client::RogueFormulaData*, ::System::Nullable_1<::System::UInt32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71748);
+			return (::System::Func_2<::RPG::Client::RogueFormulaData*, ::System::Nullable_1<::System::UInt32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78B90);
 		}
 
 		static ::System::Func_2<::RPG::Client::RogueTournHexData*, ::System::Nullable_1<::System::UInt32>>** StaticGet___9__1_3()
 		{
-			return (::System::Func_2<::RPG::Client::RogueTournHexData*, ::System::Nullable_1<::System::UInt32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71750);
+			return (::System::Func_2<::RPG::Client::RogueTournHexData*, ::System::Nullable_1<::System::UInt32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78B98);
 		}
 
 		static ::System::Func_2<::RPG::Client::RogueFormulaData*, ::System::Nullable_1<::System::UInt32>>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::RPG::Client::RogueFormulaData*, ::System::Nullable_1<::System::UInt32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71758);
-		}
-
-		static ::System::Func_2<::RPG::Client::RogueTournHexData*, ::System::Nullable_1<::System::UInt32>>** StaticGet___9__1_2()
-		{
-			return (::System::Func_2<::RPG::Client::RogueTournHexData*, ::System::Nullable_1<::System::UInt32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71760);
+			return (::System::Func_2<::RPG::Client::RogueFormulaData*, ::System::Nullable_1<::System::UInt32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78BA0);
 		}
 
 		static ::System::Void _cctor()

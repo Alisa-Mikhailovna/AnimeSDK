@@ -8,11 +8,11 @@ namespace RPG::GameCore { class ChimeraDuelOrderedEntitiesSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KFCMLMPIOOB_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xBC1BFF0)
-#define KFCMLMPIOOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBC1C200)
-#define KFCMLMPIOOB_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0xBC1C0B0)
+#define KFCMLMPIOOB_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xC3085C0)
+#define KFCMLMPIOOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC3087D0)
+#define KFCMLMPIOOB_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0xC308680)
 
-inline static constexpr unsigned int KFCMLMPIOOB_TypeDefinitionIndex = 80270;
+inline static constexpr unsigned int KFCMLMPIOOB_TypeDefinitionIndex = 81851;
 
 	class KFCMLMPIOOB : public ::System::Object
 	{

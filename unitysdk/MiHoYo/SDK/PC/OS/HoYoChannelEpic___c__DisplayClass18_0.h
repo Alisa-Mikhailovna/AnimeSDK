@@ -5,19 +5,19 @@ namespace MiHoYo::SDK::PC::OS { class EpicPayInfo; }
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelEpic; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0AE7A0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS18_0__PAY_B__0_OFFSET UNITYSDK_OFFSET(0x1D0AF790)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEF61C0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS18_0__PAY_B__0_OFFSET UNITYSDK_OFFSET(0x1DEF7180)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelEpic___c__DisplayClass18_0_TypeDefinitionIndex = 8530;
+	inline static constexpr unsigned int HoYoChannelEpic___c__DisplayClass18_0_TypeDefinitionIndex = 8607;
 
 	class HoYoChannelEpic___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::PC::OS::EpicPayInfo* payInfo; // 0x10
-		::MiHoYo::SDK::PC::OS::HoYoChannelEpic* __4__this; // 0x18
-		::System::String* productId; // 0x20
+		::System::String* productId; // 0x10
+		::MiHoYo::SDK::PC::OS::EpicPayInfo* payInfo; // 0x18
+		::MiHoYo::SDK::PC::OS::HoYoChannelEpic* __4__this; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELEPIC___C__DISPLAYCLASS18_0_CTOR_OFFSET))(this);

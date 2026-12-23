@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int RefreshMask_TypeDefinitionIndex = 45477;
+	inline static constexpr unsigned int RefreshMask_TypeDefinitionIndex = 46305;
 
 	enum class RefreshMask : ::System::Int32
 	{

@@ -25,85 +25,85 @@ namespace UnityEngine { class Texture3D; }
 namespace UnityEngine { class Texture; }
 namespace UnityEngine { class Transform; }
 
-#define REFGPUPARTICLESYSTEMBUFFER_AABPCEPPPEC_OFFSET UNITYSDK_OFFSET(0x1FE874D0)
-#define REFGPUPARTICLESYSTEMBUFFER_AFOEHLMAELF_OFFSET UNITYSDK_OFFSET(0x1FE891D0)
-#define REFGPUPARTICLESYSTEMBUFFER_AIFAEFJOFPM_OFFSET UNITYSDK_OFFSET(0x1FE89170)
-#define REFGPUPARTICLESYSTEMBUFFER_AKEAELFOKGC_OFFSET UNITYSDK_OFFSET(0x1FE8B710)
-#define REFGPUPARTICLESYSTEMBUFFER_ALMDEIOGJOI_OFFSET UNITYSDK_OFFSET(0x1FE88810)
-#define REFGPUPARTICLESYSTEMBUFFER_BDGOFCLFFIJ_OFFSET UNITYSDK_OFFSET(0x1FE87630)
-#define REFGPUPARTICLESYSTEMBUFFER_BEEHALCIAOO_OFFSET UNITYSDK_OFFSET(0x1FE89310)
-#define REFGPUPARTICLESYSTEMBUFFER_BHBJJKKEKKC_OFFSET UNITYSDK_OFFSET(0x1FE89480)
-#define REFGPUPARTICLESYSTEMBUFFER_BJIEOPKGOJH_OFFSET UNITYSDK_OFFSET(0x1FE8C330)
-#define REFGPUPARTICLESYSTEMBUFFER_CCLIIPPDKDP_OFFSET UNITYSDK_OFFSET(0x1FE84450)
-#define REFGPUPARTICLESYSTEMBUFFER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE9BB50)
-#define REFGPUPARTICLESYSTEMBUFFER_CFNJAHFOLKH_OFFSET UNITYSDK_OFFSET(0x1FE97F70)
-#define REFGPUPARTICLESYSTEMBUFFER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FE85100)
-#define REFGPUPARTICLESYSTEMBUFFER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE90E70)
-#define REFGPUPARTICLESYSTEMBUFFER_DDEPOCFHAHF_OFFSET UNITYSDK_OFFSET(0x1FE96470)
-#define REFGPUPARTICLESYSTEMBUFFER_DFDAOCIAADN_OFFSET UNITYSDK_OFFSET(0x1FE8C420)
-#define REFGPUPARTICLESYSTEMBUFFER_DFEIKCJKLBK_OFFSET UNITYSDK_OFFSET(0x1FE89EF0)
-#define REFGPUPARTICLESYSTEMBUFFER_DFPIBEJNHMP_1_OFFSET UNITYSDK_OFFSET(0x1FE8A280)
-#define REFGPUPARTICLESYSTEMBUFFER_DFPIBEJNHMP_OFFSET UNITYSDK_OFFSET(0x1FE94300)
-#define REFGPUPARTICLESYSTEMBUFFER_DHINPALLLNB_OFFSET UNITYSDK_OFFSET(0x1FE85040)
-#define REFGPUPARTICLESYSTEMBUFFER_DLAILGNMFGI_1_OFFSET UNITYSDK_OFFSET(0x1FE9B1B0)
-#define REFGPUPARTICLESYSTEMBUFFER_DLAILGNMFGI_OFFSET UNITYSDK_OFFSET(0x1FE9B120)
-#define REFGPUPARTICLESYSTEMBUFFER_DNCEOCKCOHA_OFFSET UNITYSDK_OFFSET(0x1FE88280)
-#define REFGPUPARTICLESYSTEMBUFFER_DOHBOIDLHLO_OFFSET UNITYSDK_OFFSET(0x1FE9BB20)
-#define REFGPUPARTICLESYSTEMBUFFER_DPDBMNLJFCD_OFFSET UNITYSDK_OFFSET(0x1FE87BF0)
-#define REFGPUPARTICLESYSTEMBUFFER_EEDCIAEEDDA_OFFSET UNITYSDK_OFFSET(0x1FE86630)
-#define REFGPUPARTICLESYSTEMBUFFER_EEOCDCMLOPB_OFFSET UNITYSDK_OFFSET(0x1FE87A70)
-#define REFGPUPARTICLESYSTEMBUFFER_EPAHOKOPGMI_OFFSET UNITYSDK_OFFSET(0x1FE9BA40)
-#define REFGPUPARTICLESYSTEMBUFFER_FHGOINBBFNF_1_OFFSET UNITYSDK_OFFSET(0x1FE98AA0)
-#define REFGPUPARTICLESYSTEMBUFFER_FHGOINBBFNF_OFFSET UNITYSDK_OFFSET(0x1FE86BD0)
-#define REFGPUPARTICLESYSTEMBUFFER_FJOGMHHGIKE_OFFSET UNITYSDK_OFFSET(0x1FE9B750)
-#define REFGPUPARTICLESYSTEMBUFFER_FLALLLOJIMH_1_OFFSET UNITYSDK_OFFSET(0x1FE9B7B0)
-#define REFGPUPARTICLESYSTEMBUFFER_FLALLLOJIMH_OFFSET UNITYSDK_OFFSET(0x1FE9B2C0)
-#define REFGPUPARTICLESYSTEMBUFFER_GJMPHLOMKPH_OFFSET UNITYSDK_OFFSET(0x1FE88090)
-#define REFGPUPARTICLESYSTEMBUFFER_GNHHCGLCBBO_OFFSET UNITYSDK_OFFSET(0x1FE819A0)
-#define REFGPUPARTICLESYSTEMBUFFER_GPHAKIELDPM_OFFSET UNITYSDK_OFFSET(0x1FE887A0)
-#define REFGPUPARTICLESYSTEMBUFFER_HBOCKFNMJPM_1_OFFSET UNITYSDK_OFFSET(0x1FE9B860)
-#define REFGPUPARTICLESYSTEMBUFFER_HBOCKFNMJPM_OFFSET UNITYSDK_OFFSET(0x1FE9B460)
-#define REFGPUPARTICLESYSTEMBUFFER_HENAKHMGBCA_OFFSET UNITYSDK_OFFSET(0x1FE897D0)
-#define REFGPUPARTICLESYSTEMBUFFER_HFMBFGHODCF_OFFSET UNITYSDK_OFFSET(0x1FE9BAF0)
-#define REFGPUPARTICLESYSTEMBUFFER_HGFIFNGJGCK_OFFSET UNITYSDK_OFFSET(0x1FE81480)
-#define REFGPUPARTICLESYSTEMBUFFER_HIHNFGOFGOG_OFFSET UNITYSDK_OFFSET(0x1FE850A0)
-#define REFGPUPARTICLESYSTEMBUFFER_HLPPJPKAKIP_OFFSET UNITYSDK_OFFSET(0x1FE87990)
-#define REFGPUPARTICLESYSTEMBUFFER_IMFOKMFMIML_OFFSET UNITYSDK_OFFSET(0x1FE89DA0)
-#define REFGPUPARTICLESYSTEMBUFFER_JEAHACPOKDK_OFFSET UNITYSDK_OFFSET(0x1FE888E0)
-#define REFGPUPARTICLESYSTEMBUFFER_JEEJIJLGDBG_OFFSET UNITYSDK_OFFSET(0x1FE8C730)
-#define REFGPUPARTICLESYSTEMBUFFER_JHKPHJHNBKJ_1_OFFSET UNITYSDK_OFFSET(0x1FE9B950)
-#define REFGPUPARTICLESYSTEMBUFFER_JHKPHJHNBKJ_OFFSET UNITYSDK_OFFSET(0x1FE9B5D0)
-#define REFGPUPARTICLESYSTEMBUFFER_JJIHNBGBFEM_OFFSET UNITYSDK_OFFSET(0x1FE87A20)
-#define REFGPUPARTICLESYSTEMBUFFER_JLAIGAAMPNC_OFFSET UNITYSDK_OFFSET(0x1FE89D00)
-#define REFGPUPARTICLESYSTEMBUFFER_JMPGJLEDILA_OFFSET UNITYSDK_OFFSET(0x1FE87400)
-#define REFGPUPARTICLESYSTEMBUFFER_KBMCDCHHIEJ_OFFSET UNITYSDK_OFFSET(0x1FE8B430)
-#define REFGPUPARTICLESYSTEMBUFFER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x1FE80B30)
-#define REFGPUPARTICLESYSTEMBUFFER_KPJOLADAODA_OFFSET UNITYSDK_OFFSET(0x1FE87530)
-#define REFGPUPARTICLESYSTEMBUFFER_LBEGAHHDKBE_OFFSET UNITYSDK_OFFSET(0x1FE86960)
-#define REFGPUPARTICLESYSTEMBUFFER_LBKIONGDFIK_OFFSET UNITYSDK_OFFSET(0x1FE87690)
-#define REFGPUPARTICLESYSTEMBUFFER_LBNPGENFGAK_OFFSET UNITYSDK_OFFSET(0x1FE8A0F0)
-#define REFGPUPARTICLESYSTEMBUFFER_LDMOBCODOLB_OFFSET UNITYSDK_OFFSET(0x1FE84E70)
-#define REFGPUPARTICLESYSTEMBUFFER_LINMLPBLPLD_OFFSET UNITYSDK_OFFSET(0x1FE95DD0)
-#define REFGPUPARTICLESYSTEMBUFFER_LJOOKEFIBEA_OFFSET UNITYSDK_OFFSET(0x1FE84FE0)
-#define REFGPUPARTICLESYSTEMBUFFER_LJPNDIPPFGM_OFFSET UNITYSDK_OFFSET(0x1FE9B390)
-#define REFGPUPARTICLESYSTEMBUFFER_MBBDNEJCCED_OFFSET UNITYSDK_OFFSET(0x1FE97FF0)
-#define REFGPUPARTICLESYSTEMBUFFER_MBJDBKGBMGP_OFFSET UNITYSDK_OFFSET(0x1FE8B820)
-#define REFGPUPARTICLESYSTEMBUFFER_MDJONMOPCFH_OFFSET UNITYSDK_OFFSET(0x1FE875D0)
-#define REFGPUPARTICLESYSTEMBUFFER_MJNDBPGMKIM_OFFSET UNITYSDK_OFFSET(0x1FE84330)
-#define REFGPUPARTICLESYSTEMBUFFER_MMGIKAGEPJO_OFFSET UNITYSDK_OFFSET(0x1FE8B5F0)
-#define REFGPUPARTICLESYSTEMBUFFER_NJKFIDAGDBM_OFFSET UNITYSDK_OFFSET(0x1FE86710)
-#define REFGPUPARTICLESYSTEMBUFFER_NLPAHGPDABB_OFFSET UNITYSDK_OFFSET(0x1FE843D0)
-#define REFGPUPARTICLESYSTEMBUFFER_NPNFPAAPJFJ_OFFSET UNITYSDK_OFFSET(0x1FE880F0)
-#define REFGPUPARTICLESYSTEMBUFFER_OFCIOFDKHBI_OFFSET UNITYSDK_OFFSET(0x1FE89390)
-#define REFGPUPARTICLESYSTEMBUFFER_OHIOLEKJMPG_OFFSET UNITYSDK_OFFSET(0x1FE89430)
-#define REFGPUPARTICLESYSTEMBUFFER_OMHGPDLADEA_OFFSET UNITYSDK_OFFSET(0x1FE86AD0)
-#define REFGPUPARTICLESYSTEMBUFFER_ONCIPPOHNNF_OFFSET UNITYSDK_OFFSET(0x1FE84F00)
-#define REFGPUPARTICLESYSTEMBUFFER_OPMONCLDAKI_OFFSET UNITYSDK_OFFSET(0x1FE88730)
-#define REFGPUPARTICLESYSTEMBUFFER_PAOKEIBMGGD_OFFSET UNITYSDK_OFFSET(0x1FE94C40)
-#define REFGPUPARTICLESYSTEMBUFFER_PDHEFNPNIDI_OFFSET UNITYSDK_OFFSET(0x1FE81BA0)
-#define REFGPUPARTICLESYSTEMBUFFER_PHLBAODCLPI_OFFSET UNITYSDK_OFFSET(0x1FE87940)
+#define REFGPUPARTICLESYSTEMBUFFER_AABPCEPPPEC_OFFSET UNITYSDK_OFFSET(0x20D55130)
+#define REFGPUPARTICLESYSTEMBUFFER_AFOEHLMAELF_OFFSET UNITYSDK_OFFSET(0x20D571C0)
+#define REFGPUPARTICLESYSTEMBUFFER_AIFAEFJOFPM_OFFSET UNITYSDK_OFFSET(0x20D57130)
+#define REFGPUPARTICLESYSTEMBUFFER_AKEAELFOKGC_OFFSET UNITYSDK_OFFSET(0x20D59C60)
+#define REFGPUPARTICLESYSTEMBUFFER_ALMDEIOGJOI_OFFSET UNITYSDK_OFFSET(0x20D566F0)
+#define REFGPUPARTICLESYSTEMBUFFER_BDGOFCLFFIJ_OFFSET UNITYSDK_OFFSET(0x20D55330)
+#define REFGPUPARTICLESYSTEMBUFFER_BEEHALCIAOO_OFFSET UNITYSDK_OFFSET(0x20D57330)
+#define REFGPUPARTICLESYSTEMBUFFER_BHBJJKKEKKC_OFFSET UNITYSDK_OFFSET(0x20D57510)
+#define REFGPUPARTICLESYSTEMBUFFER_BJIEOPKGOJH_OFFSET UNITYSDK_OFFSET(0x20D5A880)
+#define REFGPUPARTICLESYSTEMBUFFER_CCLIIPPDKDP_OFFSET UNITYSDK_OFFSET(0x20D51E10)
+#define REFGPUPARTICLESYSTEMBUFFER_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D6B030)
+#define REFGPUPARTICLESYSTEMBUFFER_CFNJAHFOLKH_OFFSET UNITYSDK_OFFSET(0x20D671A0)
+#define REFGPUPARTICLESYSTEMBUFFER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20D52BF0)
+#define REFGPUPARTICLESYSTEMBUFFER_CTOR_OFFSET UNITYSDK_OFFSET(0x20D5F670)
+#define REFGPUPARTICLESYSTEMBUFFER_DDEPOCFHAHF_OFFSET UNITYSDK_OFFSET(0x20D652F0)
+#define REFGPUPARTICLESYSTEMBUFFER_DFDAOCIAADN_OFFSET UNITYSDK_OFFSET(0x20D5A9B0)
+#define REFGPUPARTICLESYSTEMBUFFER_DFEIKCJKLBK_OFFSET UNITYSDK_OFFSET(0x20D58130)
+#define REFGPUPARTICLESYSTEMBUFFER_DFPIBEJNHMP_1_OFFSET UNITYSDK_OFFSET(0x20D584E0)
+#define REFGPUPARTICLESYSTEMBUFFER_DFPIBEJNHMP_OFFSET UNITYSDK_OFFSET(0x20D62EB0)
+#define REFGPUPARTICLESYSTEMBUFFER_DHINPALLLNB_OFFSET UNITYSDK_OFFSET(0x20D52AD0)
+#define REFGPUPARTICLESYSTEMBUFFER_DLAILGNMFGI_1_OFFSET UNITYSDK_OFFSET(0x20D6A500)
+#define REFGPUPARTICLESYSTEMBUFFER_DLAILGNMFGI_OFFSET UNITYSDK_OFFSET(0x20D6A440)
+#define REFGPUPARTICLESYSTEMBUFFER_DNCEOCKCOHA_OFFSET UNITYSDK_OFFSET(0x20D560A0)
+#define REFGPUPARTICLESYSTEMBUFFER_DOHBOIDLHLO_OFFSET UNITYSDK_OFFSET(0x20D6B000)
+#define REFGPUPARTICLESYSTEMBUFFER_DPDBMNLJFCD_OFFSET UNITYSDK_OFFSET(0x20D559B0)
+#define REFGPUPARTICLESYSTEMBUFFER_EEDCIAEEDDA_OFFSET UNITYSDK_OFFSET(0x20D54140)
+#define REFGPUPARTICLESYSTEMBUFFER_EEOCDCMLOPB_OFFSET UNITYSDK_OFFSET(0x20D55800)
+#define REFGPUPARTICLESYSTEMBUFFER_EPAHOKOPGMI_OFFSET UNITYSDK_OFFSET(0x20D6AED0)
+#define REFGPUPARTICLESYSTEMBUFFER_FHGOINBBFNF_1_OFFSET UNITYSDK_OFFSET(0x20D67CE0)
+#define REFGPUPARTICLESYSTEMBUFFER_FHGOINBBFNF_OFFSET UNITYSDK_OFFSET(0x20D547A0)
+#define REFGPUPARTICLESYSTEMBUFFER_FJOGMHHGIKE_OFFSET UNITYSDK_OFFSET(0x20D6AB00)
+#define REFGPUPARTICLESYSTEMBUFFER_FLALLLOJIMH_1_OFFSET UNITYSDK_OFFSET(0x20D6AB90)
+#define REFGPUPARTICLESYSTEMBUFFER_FLALLLOJIMH_OFFSET UNITYSDK_OFFSET(0x20D6A5B0)
+#define REFGPUPARTICLESYSTEMBUFFER_GJMPHLOMKPH_OFFSET UNITYSDK_OFFSET(0x20D55E50)
+#define REFGPUPARTICLESYSTEMBUFFER_GNHHCGLCBBO_OFFSET UNITYSDK_OFFSET(0x20D4F100)
+#define REFGPUPARTICLESYSTEMBUFFER_GPHAKIELDPM_OFFSET UNITYSDK_OFFSET(0x20D56640)
+#define REFGPUPARTICLESYSTEMBUFFER_HBOCKFNMJPM_1_OFFSET UNITYSDK_OFFSET(0x20D6AC70)
+#define REFGPUPARTICLESYSTEMBUFFER_HBOCKFNMJPM_OFFSET UNITYSDK_OFFSET(0x20D6A7C0)
+#define REFGPUPARTICLESYSTEMBUFFER_HENAKHMGBCA_OFFSET UNITYSDK_OFFSET(0x20D57890)
+#define REFGPUPARTICLESYSTEMBUFFER_HFMBFGHODCF_OFFSET UNITYSDK_OFFSET(0x20D6AFD0)
+#define REFGPUPARTICLESYSTEMBUFFER_HGFIFNGJGCK_OFFSET UNITYSDK_OFFSET(0x20D4EBC0)
+#define REFGPUPARTICLESYSTEMBUFFER_HIHNFGOFGOG_OFFSET UNITYSDK_OFFSET(0x20D52B60)
+#define REFGPUPARTICLESYSTEMBUFFER_HLPPJPKAKIP_OFFSET UNITYSDK_OFFSET(0x20D556F0)
+#define REFGPUPARTICLESYSTEMBUFFER_IMFOKMFMIML_OFFSET UNITYSDK_OFFSET(0x20D57FB0)
+#define REFGPUPARTICLESYSTEMBUFFER_JEAHACPOKDK_OFFSET UNITYSDK_OFFSET(0x20D56800)
+#define REFGPUPARTICLESYSTEMBUFFER_JEEJIJLGDBG_OFFSET UNITYSDK_OFFSET(0x20D5AD50)
+#define REFGPUPARTICLESYSTEMBUFFER_JHKPHJHNBKJ_1_OFFSET UNITYSDK_OFFSET(0x20D6ADA0)
+#define REFGPUPARTICLESYSTEMBUFFER_JHKPHJHNBKJ_OFFSET UNITYSDK_OFFSET(0x20D6A960)
+#define REFGPUPARTICLESYSTEMBUFFER_JJIHNBGBFEM_OFFSET UNITYSDK_OFFSET(0x20D557B0)
+#define REFGPUPARTICLESYSTEMBUFFER_JLAIGAAMPNC_OFFSET UNITYSDK_OFFSET(0x20D57EE0)
+#define REFGPUPARTICLESYSTEMBUFFER_JMPGJLEDILA_OFFSET UNITYSDK_OFFSET(0x20D55020)
+#define REFGPUPARTICLESYSTEMBUFFER_KBMCDCHHIEJ_OFFSET UNITYSDK_OFFSET(0x20D598E0)
+#define REFGPUPARTICLESYSTEMBUFFER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x20D4E380)
+#define REFGPUPARTICLESYSTEMBUFFER_KPJOLADAODA_OFFSET UNITYSDK_OFFSET(0x20D551C0)
+#define REFGPUPARTICLESYSTEMBUFFER_LBEGAHHDKBE_OFFSET UNITYSDK_OFFSET(0x20D544B0)
+#define REFGPUPARTICLESYSTEMBUFFER_LBKIONGDFIK_OFFSET UNITYSDK_OFFSET(0x20D553C0)
+#define REFGPUPARTICLESYSTEMBUFFER_LBNPGENFGAK_OFFSET UNITYSDK_OFFSET(0x20D58330)
+#define REFGPUPARTICLESYSTEMBUFFER_LDMOBCODOLB_OFFSET UNITYSDK_OFFSET(0x20D52870)
+#define REFGPUPARTICLESYSTEMBUFFER_LINMLPBLPLD_OFFSET UNITYSDK_OFFSET(0x20D64CB0)
+#define REFGPUPARTICLESYSTEMBUFFER_LJOOKEFIBEA_OFFSET UNITYSDK_OFFSET(0x20D52A40)
+#define REFGPUPARTICLESYSTEMBUFFER_LJPNDIPPFGM_OFFSET UNITYSDK_OFFSET(0x20D6A6B0)
+#define REFGPUPARTICLESYSTEMBUFFER_MBBDNEJCCED_OFFSET UNITYSDK_OFFSET(0x20D67250)
+#define REFGPUPARTICLESYSTEMBUFFER_MBJDBKGBMGP_OFFSET UNITYSDK_OFFSET(0x20D59D70)
+#define REFGPUPARTICLESYSTEMBUFFER_MDJONMOPCFH_OFFSET UNITYSDK_OFFSET(0x20D552A0)
+#define REFGPUPARTICLESYSTEMBUFFER_MJNDBPGMKIM_OFFSET UNITYSDK_OFFSET(0x20D51C90)
+#define REFGPUPARTICLESYSTEMBUFFER_MMGIKAGEPJO_OFFSET UNITYSDK_OFFSET(0x20D59B10)
+#define REFGPUPARTICLESYSTEMBUFFER_NJKFIDAGDBM_OFFSET UNITYSDK_OFFSET(0x20D54220)
+#define REFGPUPARTICLESYSTEMBUFFER_NLPAHGPDABB_OFFSET UNITYSDK_OFFSET(0x20D51D60)
+#define REFGPUPARTICLESYSTEMBUFFER_NPNFPAAPJFJ_OFFSET UNITYSDK_OFFSET(0x20D55EE0)
+#define REFGPUPARTICLESYSTEMBUFFER_OFCIOFDKHBI_OFFSET UNITYSDK_OFFSET(0x20D573B0)
+#define REFGPUPARTICLESYSTEMBUFFER_OHIOLEKJMPG_OFFSET UNITYSDK_OFFSET(0x20D57490)
+#define REFGPUPARTICLESYSTEMBUFFER_OMHGPDLADEA_OFFSET UNITYSDK_OFFSET(0x20D54660)
+#define REFGPUPARTICLESYSTEMBUFFER_ONCIPPOHNNF_OFFSET UNITYSDK_OFFSET(0x20D52930)
+#define REFGPUPARTICLESYSTEMBUFFER_OPMONCLDAKI_OFFSET UNITYSDK_OFFSET(0x20D56590)
+#define REFGPUPARTICLESYSTEMBUFFER_PAOKEIBMGGD_OFFSET UNITYSDK_OFFSET(0x20D639D0)
+#define REFGPUPARTICLESYSTEMBUFFER_PDHEFNPNIDI_OFFSET UNITYSDK_OFFSET(0x20D4F320)
+#define REFGPUPARTICLESYSTEMBUFFER_PHLBAODCLPI_OFFSET UNITYSDK_OFFSET(0x20D556A0)
 
-inline static constexpr unsigned int RefGPUParticleSystemBuffer_TypeDefinitionIndex = 45087;
+inline static constexpr unsigned int RefGPUParticleSystemBuffer_TypeDefinitionIndex = 45810;
 
 	class RefGPUParticleSystemBuffer : public ::System::Object
 	{
@@ -131,279 +131,279 @@ inline static constexpr unsigned int RefGPUParticleSystemBuffer_TypeDefinitionIn
 		::UnityEngine::Material* calculatePosition; // 0xB8
 		::UnityEngine::Material* resetMeta; // 0xC0
 		::UnityEngine::Material* resetPosition; // 0xC8
-		static ::System::Int32* StaticGet__TurbulenceMatrixID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14430);
-		}
-
-		static ::System::Int32* StaticGet__FollowSpeedID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14434);
-		}
-
-		static ::System::Int32* StaticGet__TightnessID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14438);
-		}
-
-		static ::System::Int32* StaticGet__MeshTargetID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x1443C);
-		}
-
-		static ::System::Int32* StaticGet__RandomValuesID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14440);
-		}
-
-		static ::System::Int32* StaticGet__AirResistanceID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14444);
-		}
-
-		static ::System::Int32* StaticGet__MeshTargetStrengthID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14448);
-		}
-
-		static ::System::Int32* StaticGet__GravityID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x1444C);
-		}
-
-		static ::System::Int32* StaticGet__CurvePointPositionsID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14450);
-		}
-
-		static ::System::Int32* StaticGet__CircularForceCenterID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14454);
-		}
-
-		static ::System::Int32* StaticGet__Meta4ID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14458);
-		}
-
-		static ::System::Int32* StaticGet__StartSize23ID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x1445C);
-		}
-
-		static ::System::Int32* StaticGet__EmitterParamID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14460);
-		}
-
-		static ::System::Int32* StaticGet__PositionID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14464);
-		}
-
-		static ::System::Int32* StaticGet__EmitterVelocityID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14468);
-		}
-
-		static ::System::Int32* StaticGet__MetaID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x1446C);
-		}
-
-		static ::System::Int32* StaticGet__TurbulenceID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14470);
-		}
-
-		static ::System::Int32* StaticGet__PosUVRandomID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14474);
-		}
-
-		static ::System::Int32* StaticGet__PosUVReverseID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14478);
-		}
-
-		static ::System::Int32* StaticGet__FollowSegmentID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x1447C);
-		}
-
-		static ::System::Int32* StaticGet__NewParticleID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14480);
-		}
-
-		static ::System::Int32* StaticGet__EffectLengthID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14484);
-		}
-
-		static ::System::Int32* StaticGet__MeshEmitterPositionsID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14488);
-		}
-
-		static ::System::Int32* StaticGet__EndIDID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x1448C);
-		}
-
-		static ::System::Int32* StaticGet__MeshEmitterTangentsID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14490);
-		}
-
-		static ::System::Int32* StaticGet__StartLifeTimeSpeedID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14494);
-		}
-
-		static ::System::Int32* StaticGet__CustomData2ZWID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14498);
-		}
-
-		static ::System::Int32* StaticGet__MeshEmitterNormalsID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x1449C);
-		}
-
-		static ::System::Int32* StaticGet__PlanePositionID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144A0);
-		}
-
-		static ::System::Int32* StaticGet__StrengthID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144A4);
-		}
-
-		static ::System::Int32* StaticGet__CustomData2XYID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144A8);
-		}
-
-		static ::System::Int32* StaticGet__AmplitudeID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144AC);
-		}
-
-		static ::System::Int32* StaticGet__Meta2ID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144B0);
-		}
-
-		static ::System::Int32* StaticGet__AttractorID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144B4);
-		}
-
-		static ::System::Int32* StaticGet__ForceOverLifetimeID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144B8);
-		}
-
-		static ::System::Int32* StaticGet__FrequencyID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144BC);
-		}
-
-		static ::System::Int32* StaticGet__VelocityID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144C0);
-		}
-
-		static ::System::Int32* StaticGet__StartSizeRotID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144C4);
-		}
-
-		static ::System::Int32* StaticGet__Meta3ID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144C8);
-		}
-
 		static ::System::Int32* StaticGet__OnTargetID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144CC);
-		}
-
-		static ::System::Int32* StaticGet__MapWidthID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144D0);
-		}
-
-		static ::System::Int32* StaticGet__TurbulenceDDDID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144D4);
-		}
-
-		static ::System::Int32* StaticGet__CustomTimeID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144D8);
-		}
-
-		static ::System::Int32* StaticGet__CustomData1XYID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144DC);
-		}
-
-		static ::System::Int32* StaticGet__StartIDID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144E0);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD570);
 		}
 
 		static ::System::Int32* StaticGet__CustomDeltaTimeID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144E4);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD574);
+		}
+
+		static ::System::Int32* StaticGet__FollowSegmentID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD578);
 		}
 
 		static ::System::Int32* StaticGet__CircularForceOverLifetimeID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144E8);
-		}
-
-		static ::System::Int32* StaticGet__MaxVelocityID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144EC);
-		}
-
-		static ::System::Int32* StaticGet__CustomData1ZWID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144F0);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD57C);
 		}
 
 		static ::System::Int32* StaticGet__OffsetID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144F4);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD580);
 		}
 
-		static ::System::Int32* StaticGet__TargetMatrixID()
+		static ::System::Int32* StaticGet__TightnessID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144F8);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD584);
 		}
 
-		static ::System::Int32* StaticGet__PlaneNormalID()
+		static ::System::Int32* StaticGet__CircularForceCenterID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x144FC);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD588);
+		}
+
+		static ::System::Int32* StaticGet__MaxVelocityID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD58C);
+		}
+
+		static ::System::Int32* StaticGet__AmplitudeID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD590);
+		}
+
+		static ::System::Int32* StaticGet__StartIDID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD594);
+		}
+
+		static ::System::Int32* StaticGet__CustomData1XYID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD598);
+		}
+
+		static ::System::Int32* StaticGet__TurbulenceDDDID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD59C);
+		}
+
+		static ::System::Int32* StaticGet__MetaID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5A0);
+		}
+
+		static ::System::Int32* StaticGet__MapWidthID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5A4);
 		}
 
 		static ::System::Int32* StaticGet__MapHeightID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14500);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5A8);
 		}
 
-		static ::System::Int32* StaticGet__EmitterPositionID()
+		static ::System::Int32* StaticGet__CustomData1ZWID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14504);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5AC);
+		}
+
+		static ::System::Int32* StaticGet__EndIDID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5B0);
+		}
+
+		static ::System::Int32* StaticGet__AttractorID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5B4);
+		}
+
+		static ::System::Int32* StaticGet__Meta3ID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5B8);
+		}
+
+		static ::System::Int32* StaticGet__EffectLengthID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5BC);
+		}
+
+		static ::System::Int32* StaticGet__AirResistanceID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5C0);
+		}
+
+		static ::System::Int32* StaticGet__VelocityID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5C4);
+		}
+
+		static ::System::Int32* StaticGet__ForceOverLifetimeID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5C8);
+		}
+
+		static ::System::Int32* StaticGet__MeshEmitterNormalsID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5CC);
+		}
+
+		static ::System::Int32* StaticGet__TargetMatrixID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5D0);
+		}
+
+		static ::System::Int32* StaticGet__StrengthID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5D4);
+		}
+
+		static ::System::Int32* StaticGet__CustomTimeID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5D8);
+		}
+
+		static ::System::Int32* StaticGet__StartSizeRotID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5DC);
 		}
 
 		static ::System::Int32* StaticGet__EmitterMatrixID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0x14508);
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5E0);
+		}
+
+		static ::System::Int32* StaticGet__TurbulenceID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5E4);
+		}
+
+		static ::System::Int32* StaticGet__PosUVRandomID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5E8);
+		}
+
+		static ::System::Int32* StaticGet__NewParticleID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5EC);
+		}
+
+		static ::System::Int32* StaticGet__FrequencyID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5F0);
+		}
+
+		static ::System::Int32* StaticGet__MeshEmitterTangentsID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5F4);
+		}
+
+		static ::System::Int32* StaticGet__EmitterVelocityID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5F8);
+		}
+
+		static ::System::Int32* StaticGet__StartLifeTimeSpeedID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD5FC);
+		}
+
+		static ::System::Int32* StaticGet__PosUVReverseID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD600);
+		}
+
+		static ::System::Int32* StaticGet__MeshEmitterPositionsID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD604);
+		}
+
+		static ::System::Int32* StaticGet__CustomData2ZWID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD608);
+		}
+
+		static ::System::Int32* StaticGet__PlanePositionID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD60C);
+		}
+
+		static ::System::Int32* StaticGet__RandomValuesID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD610);
+		}
+
+		static ::System::Int32* StaticGet__MeshTargetStrengthID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD614);
+		}
+
+		static ::System::Int32* StaticGet__EmitterPositionID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD618);
+		}
+
+		static ::System::Int32* StaticGet__Meta2ID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD61C);
+		}
+
+		static ::System::Int32* StaticGet__Meta4ID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD620);
+		}
+
+		static ::System::Int32* StaticGet__StartSize23ID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD624);
+		}
+
+		static ::System::Int32* StaticGet__MeshTargetID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD628);
+		}
+
+		static ::System::Int32* StaticGet__TurbulenceMatrixID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD62C);
+		}
+
+		static ::System::Int32* StaticGet__PositionID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD630);
+		}
+
+		static ::System::Int32* StaticGet__FollowSpeedID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD634);
+		}
+
+		static ::System::Int32* StaticGet__PlaneNormalID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD638);
+		}
+
+		static ::System::Int32* StaticGet__EmitterParamID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD63C);
+		}
+
+		static ::System::Int32* StaticGet__CurvePointPositionsID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD640);
+		}
+
+		static ::System::Int32* StaticGet__CustomData2XYID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD644);
+		}
+
+		static ::System::Int32* StaticGet__GravityID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "RefGPUParticleSystemBuffer")->GetStaticField(0xD648);
 		}
 
 		::System::Void _ctor(::System::Int32 a1, ::System::Int32 a2, ::UnityEngine::RenderTextureFormat a3, ::RefGPUParticleSystem_ParticleType a4, ::System::Int32 a5)

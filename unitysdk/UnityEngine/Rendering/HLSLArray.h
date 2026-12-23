@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define UNITYENGINE_RENDERING_HLSLARRAY_CTOR_OFFSET UNITYSDK_OFFSET(0x205742D0)
+#define UNITYENGINE_RENDERING_HLSLARRAY_CTOR_OFFSET UNITYSDK_OFFSET(0x2146B870)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int HLSLArray_TypeDefinitionIndex = 36504;
+	inline static constexpr unsigned int HLSLArray_TypeDefinitionIndex = 37262;
 
 	class HLSLArray : public ::System::Attribute
 	{

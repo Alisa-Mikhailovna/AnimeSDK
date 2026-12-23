@@ -4,18 +4,18 @@
 class JOFMCEMLDEA;
 namespace System { class Object; }
 
-#define JOFMCEMLDEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAD11D0)
-#define JOFMCEMLDEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD1210)
-#define JOFMCEMLDEA___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FAD1220)
+#define JOFMCEMLDEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209AC190)
+#define JOFMCEMLDEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209AC1D0)
+#define JOFMCEMLDEA___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x209AC1E0)
 
-inline static constexpr unsigned int JOFMCEMLDEA___c_TypeDefinitionIndex = 35175;
+inline static constexpr unsigned int JOFMCEMLDEA___c_TypeDefinitionIndex = 35933;
 
 	class JOFMCEMLDEA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57A70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57500);
 		}
 
 		static ::System::Void _cctor()

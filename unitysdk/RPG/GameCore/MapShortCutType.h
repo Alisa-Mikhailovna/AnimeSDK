@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapShortCutType_TypeDefinitionIndex = 12638;
+	inline static constexpr unsigned int MapShortCutType_TypeDefinitionIndex = 13003;
 
 	enum class MapShortCutType : ::System::Int32
 	{

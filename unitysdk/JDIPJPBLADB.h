@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckTimeRewindEntityPauseBySkillCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JDIPJPBLADB_CTOR_OFFSET UNITYSDK_OFFSET(0xB915240)
-#define JDIPJPBLADB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB915270)
+#define JDIPJPBLADB_CTOR_OFFSET UNITYSDK_OFFSET(0xBFF5B20)
+#define JDIPJPBLADB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFF5B50)
 
-inline static constexpr unsigned int JDIPJPBLADB_TypeDefinitionIndex = 54527;
+inline static constexpr unsigned int JDIPJPBLADB_TypeDefinitionIndex = 55656;
 
 	class JDIPJPBLADB
 	{

@@ -13,7 +13,7 @@ class IRI_BaseBuildingCustomData;
 class IRI_BuildingRendererList;
 class KLEFGGIHGMI;
 class LJFHKAJPFNE;
-class LJFHKAJPFNE_DMPFJOFLMEM;
+class LJFHKAJPFNE_JCJMGPHOHPL;
 class NFJIADFIJKO;
 namespace Collections::Pooled { template <typename T> class PooledList_1; }
 namespace RPG::Client { template <typename T> class ChunkedStructList_1; }
@@ -29,62 +29,61 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define CFNALNFLBIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xD605BE0)
-#define CFNALNFLBIN_CNHNHPCLBGE_OFFSET UNITYSDK_OFFSET(0xD6037D0)
-#define CFNALNFLBIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD602790)
-#define CFNALNFLBIN_DBIELBAPKIK_OFFSET UNITYSDK_OFFSET(0xD6025A0)
-#define CFNALNFLBIN_DNAAPLBBBIF_OFFSET UNITYSDK_OFFSET(0xD603A60)
-#define CFNALNFLBIN_FBFLKNGNCOC_OFFSET UNITYSDK_OFFSET(0xD602EF0)
-#define CFNALNFLBIN_JKHBCAMJMNL_1_OFFSET UNITYSDK_OFFSET(0xD605740)
-#define CFNALNFLBIN_JKHBCAMJMNL_2_OFFSET UNITYSDK_OFFSET(0xD605960)
-#define CFNALNFLBIN_JKHBCAMJMNL_OFFSET UNITYSDK_OFFSET(0xD604C90)
-#define CFNALNFLBIN_JPIJDLDKGHM_OFFSET UNITYSDK_OFFSET(0xD6034E0)
-#define CFNALNFLBIN_LMKKGAHJKBP_1_OFFSET UNITYSDK_OFFSET(0xD603D80)
-#define CFNALNFLBIN_LMKKGAHJKBP_OFFSET UNITYSDK_OFFSET(0xD603820)
-#define CFNALNFLBIN_LNPEPBEIABL_OFFSET UNITYSDK_OFFSET(0xD603760)
-#define CFNALNFLBIN_MLDBCKDDOMI_OFFSET UNITYSDK_OFFSET(0xD605100)
-#define CFNALNFLBIN_NNGJOACGKLC_OFFSET UNITYSDK_OFFSET(0xD6042F0)
-#define CFNALNFLBIN_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xD602CF0)
+#define CFNALNFLBIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xDFF6E80)
+#define CFNALNFLBIN_CNHNHPCLBGE_OFFSET UNITYSDK_OFFSET(0xDFF4A70)
+#define CFNALNFLBIN_CTOR_OFFSET UNITYSDK_OFFSET(0xDFF39F0)
+#define CFNALNFLBIN_DBIELBAPKIK_OFFSET UNITYSDK_OFFSET(0xDFF3800)
+#define CFNALNFLBIN_DNAAPLBBBIF_OFFSET UNITYSDK_OFFSET(0xDFF4D00)
+#define CFNALNFLBIN_FBFLKNGNCOC_OFFSET UNITYSDK_OFFSET(0xDFF4190)
+#define CFNALNFLBIN_JKHBCAMJMNL_1_OFFSET UNITYSDK_OFFSET(0xDFF69E0)
+#define CFNALNFLBIN_JKHBCAMJMNL_2_OFFSET UNITYSDK_OFFSET(0xDFF6C00)
+#define CFNALNFLBIN_JKHBCAMJMNL_OFFSET UNITYSDK_OFFSET(0xDFF5F30)
+#define CFNALNFLBIN_JPIJDLDKGHM_OFFSET UNITYSDK_OFFSET(0xDFF4780)
+#define CFNALNFLBIN_LMKKGAHJKBP_1_OFFSET UNITYSDK_OFFSET(0xDFF5020)
+#define CFNALNFLBIN_LMKKGAHJKBP_OFFSET UNITYSDK_OFFSET(0xDFF4AC0)
+#define CFNALNFLBIN_LNPEPBEIABL_OFFSET UNITYSDK_OFFSET(0xDFF4A00)
+#define CFNALNFLBIN_MLDBCKDDOMI_OFFSET UNITYSDK_OFFSET(0xDFF63A0)
+#define CFNALNFLBIN_NNGJOACGKLC_OFFSET UNITYSDK_OFFSET(0xDFF5590)
+#define CFNALNFLBIN_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xDFF3F90)
 
-inline static constexpr unsigned int CFNALNFLBIN_TypeDefinitionIndex = 75871;
+inline static constexpr unsigned int CFNALNFLBIN_TypeDefinitionIndex = 77103;
 
 	class CFNALNFLBIN : public ::System::Object
 	{
 	public:
-		::LJFHKAJPFNE* BJPKBELGNCM; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* BNKFDJOMHFN; // 0x18
-		::System::Collections::Generic::List_1<::UnityEngine::Mesh*>* MOMCBHDNIMK; // 0x20
-		::System::Collections::Generic::List_1<::System::Boolean>* PEFHBJPPOHJ; // 0x28
-		::System::Collections::Generic::List_1<::System::UInt32>* FBJGGCHDBJJ; // 0x30
-		::NFJIADFIJKO* PFOBDINCJDI; // 0x38
-		::System::Collections::Generic::List_1<::System::UInt32>* KMABJFMFLIG; // 0x40
-		::System::Collections::Generic::List_1<::System::Object*>* FPLKKCHBNMB; // 0x48
-		::System::String* ELNJHIBMKEF; // 0x50
-		::System::Collections::Generic::List_1<::System::Single>* AECKIHDLIOG; // 0x58
-		::RPG::Client::ChunkedStructList_1<::UnityEngine::Matrix4x4>* AKMMPPFIMOO; // 0x60
-		::System::Collections::Generic::HashSet_1<::System::Object*>* AGCJFLAOLFN; // 0x68
-		::System::Collections::Generic::List_1<::System::UInt32>* EBPCLMPIBJO; // 0x70
-		::System::Collections::Generic::List_1<::System::Int64>* MLIGICGFBGK; // 0x78
-		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::String*, ::System::String*>>* EGJHCKFCCLE; // 0x80
-		::LJFHKAJPFNE_DMPFJOFLMEM* HLKKIMJKPEA; // 0x88
-		::System::Collections::Generic::List_1<::System::UInt32>* INKMMAPGEMP; // 0x90
-		::System::Collections::Generic::List_1<::UnityEngine::Material*>* IKFOOBKMDHI; // 0x98
-		::Unity::Collections::NativeArray_1<::System::Single> COLDFNHHFLA; // 0xA0
+		::System::Collections::Generic::List_1<::System::UInt32>* BNKFDJOMHFN; // 0x10
+		::NFJIADFIJKO* PFOBDINCJDI; // 0x18
+		::System::Collections::Generic::HashSet_1<::System::Object*>* AGCJFLAOLFN; // 0x20
+		::System::Collections::Generic::List_1<::UnityEngine::Material*>* IKFOOBKMDHI; // 0x28
+		::LJFHKAJPFNE_JCJMGPHOHPL* HLKKIMJKPEA; // 0x30
+		::System::Collections::Generic::List_1<::System::UInt32>* KMABJFMFLIG; // 0x38
+		::System::Collections::Generic::List_1<::System::Single>* AECKIHDLIOG; // 0x40
+		::System::Collections::Generic::List_1<::System::Boolean>* PEFHBJPPOHJ; // 0x48
+		::LJFHKAJPFNE* BJPKBELGNCM; // 0x50
+		::System::Collections::Generic::List_1<::System::Object*>* FPLKKCHBNMB; // 0x58
+		::System::Collections::Generic::List_1<::UnityEngine::Mesh*>* MOMCBHDNIMK; // 0x60
+		::RPG::Client::ChunkedStructList_1<::UnityEngine::Matrix4x4>* AKMMPPFIMOO; // 0x68
+		::System::Collections::Generic::List_1<::System::Int64>* MLIGICGFBGK; // 0x70
+		::System::Collections::Generic::List_1<::System::UInt32>* INKMMAPGEMP; // 0x78
+		::System::Collections::Generic::List_1<::System::UInt32>* EBPCLMPIBJO; // 0x80
+		::System::String* ELNJHIBMKEF; // 0x88
+		::System::Collections::Generic::List_1<::System::UInt32>* FBJGGCHDBJJ; // 0x90
+		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::String*, ::System::String*>>* EGJHCKFCCLE; // 0x98
+		::System::Int32 CJNKMEPBEEM; // 0xA0
+		::System::UInt32 MFHCPLBEBHI; // 0xA4
+		::UnityEngine::Matrix4x4 KHFINMBNGBE; // 0xA8
+		::Unity::Collections::NativeArray_1<::System::Single> COLDFNHHFLA; // 0xE8
 		::System::Byte _padding0[0x8];
-		::Unity::Collections::NativeArray_1<::UnityEngine::Matrix4x4> OFFNNNKILLA; // 0xB0
+		::System::UInt64 PJDJNFIMJFK; // 0xF8
+		::System::UInt32 FMHPFJMFICI; // 0x100
+		::System::UInt32 JEMPFNHDPIA; // 0x104
+		::Unity::Collections::NativeArray_1<::UnityEngine::Matrix4x4> OFFNNNKILLA; // 0x108
 		::System::Byte _padding1[0x8];
-		::System::UInt32 FBIJDBKFNMM; // 0xC0
-		::System::UInt32 MFHCPLBEBHI; // 0xC4
-		::UnityEngine::Matrix4x4 KHFINMBNGBE; // 0xC8
-		::System::UInt32 FMHPFJMFICI; // 0x108
-		::System::Int32 CJNKMEPBEEM; // 0x10C
-		::UnityEngine::Bounds JHACKAOENJJ; // 0x110
-		::System::UInt32 JEMPFNHDPIA; // 0x128
-		::System::Byte _padding2[0x4];
-		::System::UInt64 PJDJNFIMJFK; // 0x130
+		::UnityEngine::Bounds JHACKAOENJJ; // 0x118
+		::System::UInt32 FBIJDBKFNMM; // 0x130
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_AEFKMILECGM()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("", "CFNALNFLBIN")->GetStaticField(0xFA50);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("", "CFNALNFLBIN")->GetStaticField(0x778A0);
 		}
 
 		::System::Void _ctor(::LJFHKAJPFNE* a1)

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChessRogueEventTriggerType_TypeDefinitionIndex = 14913;
+	inline static constexpr unsigned int ChessRogueEventTriggerType_TypeDefinitionIndex = 15281;
 
 	enum class ChessRogueEventTriggerType : ::System::Int32
 	{

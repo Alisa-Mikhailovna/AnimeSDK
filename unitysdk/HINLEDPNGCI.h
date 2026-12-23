@@ -4,10 +4,10 @@
 class MFLJIEBFMOF;
 namespace RPG::Client { class MonoDanmuItem; }
 
-#define HINLEDPNGCI_CTOR_OFFSET UNITYSDK_OFFSET(0x16C48750)
-#define HINLEDPNGCI_JDEKJLHMPLG_OFFSET UNITYSDK_OFFSET(0x16C48600)
+#define HINLEDPNGCI_CTOR_OFFSET UNITYSDK_OFFSET(0x177C44A0)
+#define HINLEDPNGCI_JDEKJLHMPLG_OFFSET UNITYSDK_OFFSET(0x177C4350)
 
-inline static constexpr unsigned int HINLEDPNGCI_TypeDefinitionIndex = 70897;
+inline static constexpr unsigned int HINLEDPNGCI_TypeDefinitionIndex = 72100;
 
 	class HINLEDPNGCI : public ::System::Object
 	{

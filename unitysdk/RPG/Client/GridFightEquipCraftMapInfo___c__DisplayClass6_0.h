@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightEquipInfo; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD0D00)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS6_0__GETRECIPESCANCRAFT_B__2_OFFSET UNITYSDK_OFFSET(0xDAD2E60)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4591E0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS6_0__GETRECIPESCANCRAFT_B__2_OFFSET UNITYSDK_OFFSET(0xE45B440)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipCraftMapInfo___c__DisplayClass6_0_TypeDefinitionIndex = 66054;
+	inline static constexpr unsigned int GridFightEquipCraftMapInfo___c__DisplayClass6_0_TypeDefinitionIndex = 67242;
 
 	class GridFightEquipCraftMapInfo___c__DisplayClass6_0 : public ::System::Object
 	{

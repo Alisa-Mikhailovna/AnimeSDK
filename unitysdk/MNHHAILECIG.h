@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class FOLDGFEBJNO;
 
-#define MNHHAILECIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC2C66E0)
+#define MNHHAILECIG_CTOR_OFFSET UNITYSDK_OFFSET(0xCA5E070)
 
-inline static constexpr unsigned int MNHHAILECIG_TypeDefinitionIndex = 55481;
+inline static constexpr unsigned int MNHHAILECIG_TypeDefinitionIndex = 56610;
 
 	class MNHHAILECIG : public ::System::Object
 	{

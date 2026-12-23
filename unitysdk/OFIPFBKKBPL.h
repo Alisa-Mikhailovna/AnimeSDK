@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimSwitchPlatformConfig; }
 
-#define OFIPFBKKBPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4EB00)
+#define OFIPFBKKBPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1B90)
 
-inline static constexpr unsigned int OFIPFBKKBPL_TypeDefinitionIndex = 44449;
+inline static constexpr unsigned int OFIPFBKKBPL_TypeDefinitionIndex = 45107;
 
 	class OFIPFBKKBPL : public ::System::Object
 	{

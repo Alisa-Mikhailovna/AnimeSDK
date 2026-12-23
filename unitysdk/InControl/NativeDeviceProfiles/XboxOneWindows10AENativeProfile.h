@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_NATIVEDEVICEPROFILES_XBOXONEWINDOWS10AENATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CBE9130)
-#define INCONTROL_NATIVEDEVICEPROFILES_XBOXONEWINDOWS10AENATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CBE7EF0)
+#define INCONTROL_NATIVEDEVICEPROFILES_XBOXONEWINDOWS10AENATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA04930)
+#define INCONTROL_NATIVEDEVICEPROFILES_XBOXONEWINDOWS10AENATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1DA036F0)
 
 namespace InControl::NativeDeviceProfiles
 {
-	inline static constexpr unsigned int XboxOneWindows10AENativeProfile_TypeDefinitionIndex = 42305;
+	inline static constexpr unsigned int XboxOneWindows10AENativeProfile_TypeDefinitionIndex = 42963;
 
 	class XboxOneWindows10AENativeProfile : public ::InControl::InputDeviceProfile
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_WOLFSLIVERHACKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xEF3E330)
+#define RPG_CLIENT_WOLFSLIVERHACKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xF935070)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WolfSliverHackEvent_TypeDefinitionIndex = 66882;
+	inline static constexpr unsigned int WolfSliverHackEvent_TypeDefinitionIndex = 68075;
 
 	class WolfSliverHackEvent : public ::System::Object
 	{

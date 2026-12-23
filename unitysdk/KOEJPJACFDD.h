@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class BMFJFABKKFE;
 
-#define KOEJPJACFDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D89F310)
+#define KOEJPJACFDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E2AB0)
 
-inline static constexpr unsigned int KOEJPJACFDD_TypeDefinitionIndex = 38103;
+inline static constexpr unsigned int KOEJPJACFDD_TypeDefinitionIndex = 38763;
 
 	class KOEJPJACFDD : public ::System::Object
 	{

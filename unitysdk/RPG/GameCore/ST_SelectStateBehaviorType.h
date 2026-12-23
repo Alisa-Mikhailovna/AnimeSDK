@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_SelectStateBehaviorType_TypeDefinitionIndex = 15653;
+	inline static constexpr unsigned int ST_SelectStateBehaviorType_TypeDefinitionIndex = 16023;
 
 	enum class ST_SelectStateBehaviorType : ::System::Int32
 	{

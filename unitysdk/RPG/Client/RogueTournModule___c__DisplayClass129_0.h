@@ -4,12 +4,12 @@
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 namespace XLua { class LuaTable; }
 
-#define RPG_CLIENT_ROGUETOURNMODULE___C__DISPLAYCLASS129_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA74040)
-#define RPG_CLIENT_ROGUETOURNMODULE___C__DISPLAYCLASS129_0__SHOWENTRANCEPAGEPROMISED_B__0_OFFSET UNITYSDK_OFFSET(0xEA7B3E0)
+#define RPG_CLIENT_ROGUETOURNMODULE___C__DISPLAYCLASS129_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF431150)
+#define RPG_CLIENT_ROGUETOURNMODULE___C__DISPLAYCLASS129_0__SHOWENTRANCEPAGEPROMISED_B__0_OFFSET UNITYSDK_OFFSET(0xF438360)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournModule___c__DisplayClass129_0_TypeDefinitionIndex = 69743;
+	inline static constexpr unsigned int RogueTournModule___c__DisplayClass129_0_TypeDefinitionIndex = 70944;
 
 	class RogueTournModule___c__DisplayClass129_0 : public ::System::Object
 	{

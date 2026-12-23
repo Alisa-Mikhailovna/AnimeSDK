@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/HGBCMFANCOE.h"
 
-#define OAEFCEJAING_CTOR_OFFSET UNITYSDK_OFFSET(0x3E7F1B0)
-#define OAEFCEJAING_NPIIEBDOBAE_OFFSET UNITYSDK_OFFSET(0x3E7F280)
+#define OAEFCEJAING_CTOR_OFFSET UNITYSDK_OFFSET(0x3ECCF40)
+#define OAEFCEJAING_NPIIEBDOBAE_OFFSET UNITYSDK_OFFSET(0x3ECD010)
 
-inline static constexpr unsigned int OAEFCEJAING_TypeDefinitionIndex = 44427;
+inline static constexpr unsigned int OAEFCEJAING_TypeDefinitionIndex = 45085;
 
 	struct alignas(4) OAEFCEJAING
 	{

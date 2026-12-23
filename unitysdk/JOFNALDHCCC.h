@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JOFNALDHCCC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD78E70)
+#define JOFNALDHCCC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A9770)
 
-inline static constexpr unsigned int JOFNALDHCCC_TypeDefinitionIndex = 43222;
+inline static constexpr unsigned int JOFNALDHCCC_TypeDefinitionIndex = 43870;
 
 	class JOFNALDHCCC : public ::System::Object
 	{

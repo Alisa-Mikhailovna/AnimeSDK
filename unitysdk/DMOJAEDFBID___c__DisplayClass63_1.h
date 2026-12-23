@@ -5,12 +5,11 @@ class MEDGOLOBNJM;
 namespace RPG::GameCore { class ModifierHint; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define DMOJAEDFBID___C__DISPLAYCLASS63_1_CTOR_OFFSET UNITYSDK_OFFSET(0x10646B70)
-#define DMOJAEDFBID___C__DISPLAYCLASS63_1___SETUPMODIFIERHINTS_B__3_OFFSET UNITYSDK_OFFSET(0x10646BE0)
+#define DMOJAEDFBID___C__DISPLAYCLASS63_1_CTOR_OFFSET UNITYSDK_OFFSET(0x11CD15D0)
+#define DMOJAEDFBID___C__DISPLAYCLASS63_1___SETUPMODIFIERHINTS_B__3_OFFSET UNITYSDK_OFFSET(0x11CD1640)
 
-inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass63_1_TypeDefinitionIndex = 73297;
+inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass63_1_TypeDefinitionIndex = 74508;
 
-	template <typename T>
 	class DMOJAEDFBID___c__DisplayClass63_1 : public ::System::Object
 	{
 	public:

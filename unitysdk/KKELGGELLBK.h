@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideCharacterFilteredEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKELGGELLBK_CTOR_OFFSET UNITYSDK_OFFSET(0xBD04930)
-#define KKELGGELLBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD04960)
+#define KKELGGELLBK_CTOR_OFFSET UNITYSDK_OFFSET(0xC400600)
+#define KKELGGELLBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC400630)
 
-inline static constexpr unsigned int KKELGGELLBK_TypeDefinitionIndex = 56268;
+inline static constexpr unsigned int KKELGGELLBK_TypeDefinitionIndex = 57397;
 
 	class KKELGGELLBK
 	{

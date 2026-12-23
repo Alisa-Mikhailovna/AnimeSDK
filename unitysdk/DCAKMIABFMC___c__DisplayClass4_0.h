@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 class DCAKMIABFMC;
 
-inline static constexpr unsigned int DCAKMIABFMC___c__DisplayClass4_0_TypeDefinitionIndex = 76901;
+inline static constexpr unsigned int DCAKMIABFMC___c__DisplayClass4_0_TypeDefinitionIndex = 78145;
 
 	struct alignas(8) DCAKMIABFMC___c__DisplayClass4_0
 	{

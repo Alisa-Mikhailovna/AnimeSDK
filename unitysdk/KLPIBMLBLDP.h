@@ -6,11 +6,11 @@
 #include "unitysdk/MessagePack/MessagePackWriter.h"
 namespace MessagePack { class MessagePackSerializerOptions; }
 
-#define KLPIBMLBLDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D89D880)
-#define KLPIBMLBLDP_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D89D3B0)
-#define KLPIBMLBLDP_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D89D2E0)
+#define KLPIBMLBLDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E1020)
+#define KLPIBMLBLDP_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E6E0B50)
+#define KLPIBMLBLDP_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E6E0A80)
 
-inline static constexpr unsigned int KLPIBMLBLDP_TypeDefinitionIndex = 38132;
+inline static constexpr unsigned int KLPIBMLBLDP_TypeDefinitionIndex = 38792;
 
 	class KLPIBMLBLDP : public ::System::Object
 	{

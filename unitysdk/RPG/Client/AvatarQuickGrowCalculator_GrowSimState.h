@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_AVATARQUICKGROWCALCULATOR_GROWSIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x16980)
+#define RPG_CLIENT_AVATARQUICKGROWCALCULATOR_GROWSIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x19340)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarQuickGrowCalculator_GrowSimState_TypeDefinitionIndex = 63882;
+	inline static constexpr unsigned int AvatarQuickGrowCalculator_GrowSimState_TypeDefinitionIndex = 65059;
 
 	struct alignas(4) AvatarQuickGrowCalculator_GrowSimState
 	{

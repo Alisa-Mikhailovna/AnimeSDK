@@ -5,11 +5,11 @@
 class HBIAKFCLCIG;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define INFGDNHDOLB_CHFGBNFJEMA_OFFSET UNITYSDK_OFFSET(0xB81C570)
-#define INFGDNHDOLB_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xB81C440)
-#define INFGDNHDOLB_CTOR_OFFSET UNITYSDK_OFFSET(0xB81C710)
+#define INFGDNHDOLB_CHFGBNFJEMA_OFFSET UNITYSDK_OFFSET(0xBEA5220)
+#define INFGDNHDOLB_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xBEA50F0)
+#define INFGDNHDOLB_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA53C0)
 
-inline static constexpr unsigned int INFGDNHDOLB_TypeDefinitionIndex = 66495;
+inline static constexpr unsigned int INFGDNHDOLB_TypeDefinitionIndex = 67687;
 
 	class INFGDNHDOLB : public ::System::Object
 	{

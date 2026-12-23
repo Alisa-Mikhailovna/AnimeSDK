@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareGraphDynamicString; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MANPFIHPBHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B77F0)
-#define MANPFIHPBHO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0B7820)
+#define MANPFIHPBHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC873000)
+#define MANPFIHPBHO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC873030)
 
-inline static constexpr unsigned int MANPFIHPBHO_TypeDefinitionIndex = 53672;
+inline static constexpr unsigned int MANPFIHPBHO_TypeDefinitionIndex = 54800;
 
 	class MANPFIHPBHO
 	{

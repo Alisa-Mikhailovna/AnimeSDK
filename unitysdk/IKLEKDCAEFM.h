@@ -4,10 +4,10 @@
 class KAAMFILLIND;
 namespace RPG::GameCore { class DiceCombatAIEffectEvaluatorConfig_DiceAllDiff; }
 
-#define IKLEKDCAEFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8632B0)
-#define IKLEKDCAEFM_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D8632C0)
+#define IKLEKDCAEFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6A65B0)
+#define IKLEKDCAEFM_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E6A65C0)
 
-inline static constexpr unsigned int IKLEKDCAEFM_TypeDefinitionIndex = 37149;
+inline static constexpr unsigned int IKLEKDCAEFM_TypeDefinitionIndex = 37809;
 
 	class IKLEKDCAEFM : public ::PNECKGBKMEL
 	{

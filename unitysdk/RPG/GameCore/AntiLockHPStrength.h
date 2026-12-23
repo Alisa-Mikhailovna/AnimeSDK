@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AntiLockHPStrength_TypeDefinitionIndex = 25241;
+	inline static constexpr unsigned int AntiLockHPStrength_TypeDefinitionIndex = 25898;
 
 	enum class AntiLockHPStrength : ::System::Int32
 	{

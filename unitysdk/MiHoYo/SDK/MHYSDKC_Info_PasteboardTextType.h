@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Info_PasteboardTextType_TypeDefinitionIndex = 47174;
+	inline static constexpr unsigned int MHYSDKC_Info_PasteboardTextType_TypeDefinitionIndex = 48003;
 
 	enum class MHYSDKC_Info_PasteboardTextType : ::System::Int32
 	{

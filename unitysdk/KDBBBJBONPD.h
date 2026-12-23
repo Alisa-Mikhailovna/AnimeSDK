@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueBySkillProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KDBBBJBONPD_CTOR_OFFSET UNITYSDK_OFFSET(0xBBD09A0)
-#define KDBBBJBONPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBD0A80)
+#define KDBBBJBONPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC2B7B80)
+#define KDBBBJBONPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2B7C60)
 
-inline static constexpr unsigned int KDBBBJBONPD_TypeDefinitionIndex = 56655;
+inline static constexpr unsigned int KDBBBJBONPD_TypeDefinitionIndex = 57784;
 
 	class KDBBBJBONPD
 	{

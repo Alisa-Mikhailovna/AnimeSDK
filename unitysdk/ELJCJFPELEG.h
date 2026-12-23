@@ -5,11 +5,11 @@ namespace RPG::GameCore { class MazePuzzleOrigamiRow; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ELJCJFPELEG_CTOR_OFFSET UNITYSDK_OFFSET(0x1646D1C0)
-#define ELJCJFPELEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1646D1F0)
-#define ELJCJFPELEG_PCPEOJKDHPH_OFFSET UNITYSDK_OFFSET(0x1646D6C0)
+#define ELJCJFPELEG_CTOR_OFFSET UNITYSDK_OFFSET(0x16F30C10)
+#define ELJCJFPELEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F30C40)
+#define ELJCJFPELEG_PCPEOJKDHPH_OFFSET UNITYSDK_OFFSET(0x16F31110)
 
-inline static constexpr unsigned int ELJCJFPELEG_TypeDefinitionIndex = 54083;
+inline static constexpr unsigned int ELJCJFPELEG_TypeDefinitionIndex = 55212;
 
 	class ELJCJFPELEG
 	{

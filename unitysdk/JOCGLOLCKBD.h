@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class EOKOEJKEFMN;
 
-#define JOCGLOLCKBD_CTOR_OFFSET UNITYSDK_OFFSET(0xBACA2E0)
+#define JOCGLOLCKBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BB1A0)
 
-inline static constexpr unsigned int JOCGLOLCKBD_TypeDefinitionIndex = 83886;
+inline static constexpr unsigned int JOCGLOLCKBD_TypeDefinitionIndex = 85813;
 
 	class JOCGLOLCKBD : public ::System::Object
 	{

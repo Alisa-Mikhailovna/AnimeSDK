@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_UIDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1997A0)
+#define MIHOYO_SDK_UIDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFE5AB0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UIDefine_TypeDefinitionIndex = 8222;
+	inline static constexpr unsigned int UIDefine_TypeDefinitionIndex = 8269;
 
 	class UIDefine : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelPedestrianV2IntersectionAreaInfo; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA04020)
-#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA03E80)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B0BB0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B09F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianV2IntersectionAreaInfo_TypeDefinitionIndex = 17464;
+	inline static constexpr unsigned int LevelPedestrianV2IntersectionAreaInfo_TypeDefinitionIndex = 18083;
 
 	class LevelPedestrianV2IntersectionAreaInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -7,50 +7,50 @@ namespace UnityEngine { class Component; }
 namespace UnityEngine::Events { template <typename T> class UnityAction_1; }
 namespace UnityEngine::UI { class LayoutRebuilder; }
 
-#define UNITYENGINE_UI_LAYOUTREBUILDER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207D4A70)
-#define UNITYENGINE_UI_LAYOUTREBUILDER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207D4AA0)
-#define UNITYENGINE_UI_LAYOUTREBUILDER___C__REBUILD_B__13_0_OFFSET UNITYSDK_OFFSET(0x207D4B30)
-#define UNITYENGINE_UI_LAYOUTREBUILDER___C__REBUILD_B__13_1_OFFSET UNITYSDK_OFFSET(0x207D4C70)
-#define UNITYENGINE_UI_LAYOUTREBUILDER___C__REBUILD_B__13_2_OFFSET UNITYSDK_OFFSET(0x207D4DB0)
-#define UNITYENGINE_UI_LAYOUTREBUILDER___C__REBUILD_B__13_3_OFFSET UNITYSDK_OFFSET(0x207D4F00)
-#define UNITYENGINE_UI_LAYOUTREBUILDER___C__STRIPDISABLEDBEHAVIOURSFROMLIST_B__11_0_OFFSET UNITYSDK_OFFSET(0x207D4AE0)
-#define UNITYENGINE_UI_LAYOUTREBUILDER___C___CCTOR_B__6_0_OFFSET UNITYSDK_OFFSET(0x207D4AB0)
+#define UNITYENGINE_UI_LAYOUTREBUILDER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x216CB8E0)
+#define UNITYENGINE_UI_LAYOUTREBUILDER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x216CB910)
+#define UNITYENGINE_UI_LAYOUTREBUILDER___C__REBUILD_B__13_0_OFFSET UNITYSDK_OFFSET(0x216CB9A0)
+#define UNITYENGINE_UI_LAYOUTREBUILDER___C__REBUILD_B__13_1_OFFSET UNITYSDK_OFFSET(0x216CBAE0)
+#define UNITYENGINE_UI_LAYOUTREBUILDER___C__REBUILD_B__13_2_OFFSET UNITYSDK_OFFSET(0x216CBC20)
+#define UNITYENGINE_UI_LAYOUTREBUILDER___C__REBUILD_B__13_3_OFFSET UNITYSDK_OFFSET(0x216CBD70)
+#define UNITYENGINE_UI_LAYOUTREBUILDER___C__STRIPDISABLEDBEHAVIOURSFROMLIST_B__11_0_OFFSET UNITYSDK_OFFSET(0x216CB950)
+#define UNITYENGINE_UI_LAYOUTREBUILDER___C___CCTOR_B__6_0_OFFSET UNITYSDK_OFFSET(0x216CB920)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int LayoutRebuilder___c_TypeDefinitionIndex = 6796;
+	inline static constexpr unsigned int LayoutRebuilder___c_TypeDefinitionIndex = 6809;
 
 	class LayoutRebuilder___c : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>** StaticGet___9__13_3()
-		{
-			return (::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CAC0);
-		}
-
 		static ::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>** StaticGet___9__13_0()
 		{
-			return (::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CAC8);
-		}
-
-		static ::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>** StaticGet___9__13_2()
-		{
-			return (::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CAD0);
-		}
-
-		static ::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>** StaticGet___9__13_1()
-		{
-			return (::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CAD8);
-		}
-
-		static ::System::Predicate_1<::UnityEngine::Component*>** StaticGet___9__11_0()
-		{
-			return (::System::Predicate_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CAE0);
+			return (::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2CF10);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CAE8);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2CF18);
+		}
+
+		static ::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>** StaticGet___9__13_2()
+		{
+			return (::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2CF20);
+		}
+
+		static ::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>** StaticGet___9__13_3()
+		{
+			return (::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2CF28);
+		}
+
+		static ::System::Predicate_1<::UnityEngine::Component*>** StaticGet___9__11_0()
+		{
+			return (::System::Predicate_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2CF30);
+		}
+
+		static ::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>** StaticGet___9__13_1()
+		{
+			return (::UnityEngine::Events::UnityAction_1<::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2CF38);
 		}
 
 		static ::System::Void _cctor()

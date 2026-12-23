@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DEEOAMEMOFD_OnlyUseCameraPosToTickLodReason_TypeDefinitionIndex = 59025;
+inline static constexpr unsigned int DEEOAMEMOFD_OnlyUseCameraPosToTickLodReason_TypeDefinitionIndex = 60157;
 
 	enum class DEEOAMEMOFD_OnlyUseCameraPosToTickLodReason : ::System::Int32
 	{

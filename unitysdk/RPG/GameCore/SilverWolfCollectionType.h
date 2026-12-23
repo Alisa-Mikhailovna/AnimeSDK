@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SilverWolfCollectionType_TypeDefinitionIndex = 12413;
+	inline static constexpr unsigned int SilverWolfCollectionType_TypeDefinitionIndex = 12778;
 
 	enum class SilverWolfCollectionType : ::System::Int32
 	{

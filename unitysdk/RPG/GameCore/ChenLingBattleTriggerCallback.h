@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BaseChenLingBattleAbilityNodeConfig; }
 namespace RPG::GameCore { class ChenLingBattleTriggerCallback; }
 
-#define RPG_GAMECORE_CHENLINGBATTLETRIGGERCALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E799AA0)
-#define RPG_GAMECORE_CHENLINGBATTLETRIGGERCALLBACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E790920)
+#define RPG_GAMECORE_CHENLINGBATTLETRIGGERCALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F648840)
+#define RPG_GAMECORE_CHENLINGBATTLETRIGGERCALLBACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63F570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleTriggerCallback_TypeDefinitionIndex = 15866;
+	inline static constexpr unsigned int ChenLingBattleTriggerCallback_TypeDefinitionIndex = 16236;
 
 	class ChenLingBattleTriggerCallback : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNpcLookAtTargetType_TypeDefinitionIndex = 17525;
+	inline static constexpr unsigned int LevelNpcLookAtTargetType_TypeDefinitionIndex = 18144;
 
 	enum class LevelNpcLookAtTargetType : ::System::Int32
 	{

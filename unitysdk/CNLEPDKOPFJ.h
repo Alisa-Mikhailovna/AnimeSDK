@@ -6,10 +6,10 @@ class ILHNCGGCBBL;
 namespace RPG::GameCore { class AdventureCharacterController; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define CNLEPDKOPFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xE5F1670)
-#define CNLEPDKOPFJ_GOHDHIMMDNG_OFFSET UNITYSDK_OFFSET(0xE5F1680)
+#define CNLEPDKOPFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xEFFBC50)
+#define CNLEPDKOPFJ_GOHDHIMMDNG_OFFSET UNITYSDK_OFFSET(0xEFFBC60)
 
-inline static constexpr unsigned int CNLEPDKOPFJ_TypeDefinitionIndex = 57065;
+inline static constexpr unsigned int CNLEPDKOPFJ_TypeDefinitionIndex = 58195;
 
 	class CNLEPDKOPFJ : public ::JGKIPOLPACC
 	{

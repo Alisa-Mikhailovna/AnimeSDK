@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Avatar
 {
-	inline static constexpr unsigned int IFateRinBattleAvatarViewModel_TypeDefinitionIndex = 84014;
+	inline static constexpr unsigned int IFateRinBattleAvatarViewModel_TypeDefinitionIndex = 85941;
 
 	class IFateRinBattleAvatarViewModel
 	{

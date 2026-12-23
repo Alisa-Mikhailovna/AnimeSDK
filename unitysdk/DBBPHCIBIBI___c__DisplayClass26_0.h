@@ -6,10 +6,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DBBPHCIBIBI___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D75C5C0)
-#define DBBPHCIBIBI___C__DISPLAYCLASS26_0___FORCECATTRANSFER_B__0_OFFSET UNITYSDK_OFFSET(0x1D75CA40)
+#define DBBPHCIBIBI___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59F620)
+#define DBBPHCIBIBI___C__DISPLAYCLASS26_0___FORCECATTRANSFER_B__0_OFFSET UNITYSDK_OFFSET(0x1E59FAA0)
 
-inline static constexpr unsigned int DBBPHCIBIBI___c__DisplayClass26_0_TypeDefinitionIndex = 38212;
+inline static constexpr unsigned int DBBPHCIBIBI___c__DisplayClass26_0_TypeDefinitionIndex = 38872;
 
 	class DBBPHCIBIBI___c__DisplayClass26_0 : public ::System::Object
 	{

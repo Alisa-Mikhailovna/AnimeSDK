@@ -6,13 +6,13 @@ namespace RPG::GameCore { class FateParamGetMapValueConfig; }
 namespace RPG::GameCore { class MiParameterConfigBase; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_FATEPARAMGETMAPVALUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A8A70)
-#define RPG_GAMECORE_FATEPARAMGETMAPVALUECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8A8A80)
-#define RPG_GAMECORE_FATEPARAMGETMAPVALUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8A8A20)
+#define RPG_GAMECORE_FATEPARAMGETMAPVALUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F73D840)
+#define RPG_GAMECORE_FATEPARAMGETMAPVALUECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F73D850)
+#define RPG_GAMECORE_FATEPARAMGETMAPVALUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F73D7F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateParamGetMapValueConfig_TypeDefinitionIndex = 16809;
+	inline static constexpr unsigned int FateParamGetMapValueConfig_TypeDefinitionIndex = 17424;
 
 	class FateParamGetMapValueConfig : public ::RPG::GameCore::FateParameterConfigBase
 	{

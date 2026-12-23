@@ -3,10 +3,10 @@
 class MLMOAFNJPBG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DLEDJDANOKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1060A260)
-#define DLEDJDANOKL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1060A290)
+#define DLEDJDANOKL_CTOR_OFFSET UNITYSDK_OFFSET(0x11670BE0)
+#define DLEDJDANOKL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x11670C10)
 
-inline static constexpr unsigned int DLEDJDANOKL_TypeDefinitionIndex = 53655;
+inline static constexpr unsigned int DLEDJDANOKL_TypeDefinitionIndex = 54783;
 
 	class DLEDJDANOKL
 	{

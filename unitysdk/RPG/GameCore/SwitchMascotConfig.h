@@ -7,12 +7,12 @@ namespace RPG::GameCore { class SwitchMascotConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_SWITCHMASCOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF36C0)
-#define RPG_GAMECORE_SWITCHMASCOTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDF2CC0)
+#define RPG_GAMECORE_SWITCHMASCOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC9D350)
+#define RPG_GAMECORE_SWITCHMASCOTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC9C950)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchMascotConfig_TypeDefinitionIndex = 17176;
+	inline static constexpr unsigned int SwitchMascotConfig_TypeDefinitionIndex = 17791;
 
 	class SwitchMascotConfig : public ::RPG::GameCore::JsonConfig
 	{

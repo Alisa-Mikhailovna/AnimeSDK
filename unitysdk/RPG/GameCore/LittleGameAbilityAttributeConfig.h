@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BaseLittleGameAbilityValueGetterConfig; }
 namespace RPG::GameCore { class LittleGameAbilityAttributeConfig; }
 
-#define RPG_GAMECORE_LITTLEGAMEABILITYATTRIBUTECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA17B10)
-#define RPG_GAMECORE_LITTLEGAMEABILITYATTRIBUTECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA179F0)
+#define RPG_GAMECORE_LITTLEGAMEABILITYATTRIBUTECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C1F60)
+#define RPG_GAMECORE_LITTLEGAMEABILITYATTRIBUTECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C1E40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameAbilityAttributeConfig_TypeDefinitionIndex = 21678;
+	inline static constexpr unsigned int LittleGameAbilityAttributeConfig_TypeDefinitionIndex = 22325;
 
 	class LittleGameAbilityAttributeConfig : public ::RPG::GameCore::JsonConfig
 	{

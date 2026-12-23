@@ -5,12 +5,12 @@ class ACOIJGAHAHK;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define KBBKFFAEGEO_CTOR_OFFSET UNITYSDK_OFFSET(0xBB75340)
-#define KBBKFFAEGEO_HFFPCELHKHK_OFFSET UNITYSDK_OFFSET(0xBB75250)
-#define KBBKFFAEGEO_KCADNHNCLKP_OFFSET UNITYSDK_OFFSET(0xBB74F80)
-#define KBBKFFAEGEO_NINHJDBHBDE_OFFSET UNITYSDK_OFFSET(0xBB74EC0)
+#define KBBKFFAEGEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC255950)
+#define KBBKFFAEGEO_HFFPCELHKHK_OFFSET UNITYSDK_OFFSET(0xC255860)
+#define KBBKFFAEGEO_KCADNHNCLKP_OFFSET UNITYSDK_OFFSET(0xC255590)
+#define KBBKFFAEGEO_NINHJDBHBDE_OFFSET UNITYSDK_OFFSET(0xC2554D0)
 
-inline static constexpr unsigned int KBBKFFAEGEO_TypeDefinitionIndex = 77320;
+inline static constexpr unsigned int KBBKFFAEGEO_TypeDefinitionIndex = 78564;
 
 	class KBBKFFAEGEO : public ::System::Object
 	{

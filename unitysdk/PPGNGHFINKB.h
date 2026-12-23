@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareHeartDialScriptEmo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PPGNGHFINKB_CTOR_OFFSET UNITYSDK_OFFSET(0xCCBBF30)
-#define PPGNGHFINKB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCCBBF60)
+#define PPGNGHFINKB_CTOR_OFFSET UNITYSDK_OFFSET(0xD4E99A0)
+#define PPGNGHFINKB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD4E99D0)
 
-inline static constexpr unsigned int PPGNGHFINKB_TypeDefinitionIndex = 53675;
+inline static constexpr unsigned int PPGNGHFINKB_TypeDefinitionIndex = 54803;
 
 	class PPGNGHFINKB
 	{

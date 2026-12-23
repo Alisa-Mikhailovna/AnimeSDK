@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_CLIENT_PPEFFECTMANAGER_SYNCCHARLIGHTBYENTITY_EQUALS_OFFSET UNITYSDK_OFFSET(0xF9390)
+#define RPG_CLIENT_PPEFFECTMANAGER_SYNCCHARLIGHTBYENTITY_EQUALS_OFFSET UNITYSDK_OFFSET(0xFF280)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PPEffectManager_SyncCharLightByEntity_TypeDefinitionIndex = 71730;
+	inline static constexpr unsigned int PPEffectManager_SyncCharLightByEntity_TypeDefinitionIndex = 72941;
 
 	struct alignas(8) PPEffectManager_SyncCharLightByEntity
 	{

@@ -6,19 +6,19 @@ class FCOEMCEDLNL;
 class ILIHEINIGFM;
 namespace System { class String; }
 
-#define ILIHEINIGFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E106740)
-#define ILIHEINIGFM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E106430)
+#define ILIHEINIGFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF8F770)
+#define ILIHEINIGFM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF8F460)
 
-inline static constexpr unsigned int ILIHEINIGFM_TypeDefinitionIndex = 11307;
+inline static constexpr unsigned int ILIHEINIGFM_TypeDefinitionIndex = 11639;
 
 	class ILIHEINIGFM : public ::System::Object
 	{
 	public:
-		::System::String* BDACPPLKLGL; // 0x10
-		::System::String* CGANPPICDAM; // 0x18
+		::System::String* CLCFMLOGBAN; // 0x10
+		::System::String* BDACPPLKLGL; // 0x18
 		::System::String* HAEBLLPPDHO; // 0x20
-		::System::String* BBDAFOAINPD; // 0x28
-		::System::String* CLCFMLOGBAN; // 0x30
+		::System::String* CGANPPICDAM; // 0x28
+		::System::String* BBDAFOAINPD; // 0x30
 		::System::String* KOIJMGCHFII; // 0x38
 		::System::Single KIPAGNCANAJ; // 0x40
 		::System::UInt32 NIDFIGFJJLL; // 0x44

@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class DHAFGMHPMHG;
-class DHAFGMHPMHG_NNIFNAGDEHL;
+class DHAFGMHPMHG_MPLJCIFLIBO;
 namespace System { class Object; }
 
-#define DHAFGMHPMHG___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF4325E0)
-#define DHAFGMHPMHG___C__DISPLAYCLASS9_0___ONITEMSUCCEEDBYTHREAD_B__0_OFFSET UNITYSDK_OFFSET(0xF4349B0)
+#define DHAFGMHPMHG___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1037B130)
+#define DHAFGMHPMHG___C__DISPLAYCLASS9_0___ONITEMSUCCEEDBYTHREAD_B__0_OFFSET UNITYSDK_OFFSET(0x1037D470)
 
-inline static constexpr unsigned int DHAFGMHPMHG___c__DisplayClass9_0_TypeDefinitionIndex = 60866;
+inline static constexpr unsigned int DHAFGMHPMHG___c__DisplayClass9_0_TypeDefinitionIndex = 62003;
 
 	class DHAFGMHPMHG___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::DHAFGMHPMHG_NNIFNAGDEHL* item; // 0x10
-		::DHAFGMHPMHG* __4__this; // 0x18
+		::DHAFGMHPMHG* __4__this; // 0x10
+		::DHAFGMHPMHG_MPLJCIFLIBO* item; // 0x18
 		::System::Object* obj; // 0x20
 		::System::Void _ctor()
 		{

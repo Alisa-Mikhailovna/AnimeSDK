@@ -4,7 +4,7 @@ namespace System { class Object; }
 
 namespace System::Threading::Tasks
 {
-	inline static constexpr unsigned int ValueTask_1_TypeDefinitionIndex = 6688;
+	inline static constexpr unsigned int ValueTask_1_TypeDefinitionIndex = 6701;
 
 	template <typename T>
 	struct alignas(8) ValueTask_1

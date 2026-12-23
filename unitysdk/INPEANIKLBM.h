@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTargetEntityFadeWithAnim; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define INPEANIKLBM_CTOR_OFFSET UNITYSDK_OFFSET(0xB82A380)
-#define INPEANIKLBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB82A3B0)
+#define INPEANIKLBM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB3280)
+#define INPEANIKLBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEB32B0)
 
-inline static constexpr unsigned int INPEANIKLBM_TypeDefinitionIndex = 59850;
+inline static constexpr unsigned int INPEANIKLBM_TypeDefinitionIndex = 60984;
 
 	class INPEANIKLBM
 	{

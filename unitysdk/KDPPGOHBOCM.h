@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class PPFilterStackEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KDPPGOHBOCM_CTOR_OFFSET UNITYSDK_OFFSET(0xBBF99B0)
-#define KDPPGOHBOCM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBBF99C0)
-#define KDPPGOHBOCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBF9A00)
-#define KDPPGOHBOCM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBBFA310)
-#define KDPPGOHBOCM_TICK_OFFSET UNITYSDK_OFFSET(0xBBFA360)
+#define KDPPGOHBOCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E13E0)
+#define KDPPGOHBOCM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC2E13F0)
+#define KDPPGOHBOCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2E1430)
+#define KDPPGOHBOCM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC2E1D40)
+#define KDPPGOHBOCM_TICK_OFFSET UNITYSDK_OFFSET(0xC2E1D90)
 
-inline static constexpr unsigned int KDPPGOHBOCM_TypeDefinitionIndex = 56436;
+inline static constexpr unsigned int KDPPGOHBOCM_TypeDefinitionIndex = 57565;
 
 	class KDPPGOHBOCM : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::PPFilterStackEffect* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::PPFilterStackEffect* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PPFilterStackEffect* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PPFilterStackEffect*))((::PBYTE)hIl2Cpp + KDPPGOHBOCM_CTOR_OFFSET))(this, a1, a2);

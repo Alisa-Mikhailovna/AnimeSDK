@@ -3,10 +3,10 @@
 class NGGIGGMKJPC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OFECOIDBBFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F6EF0)
-#define OFECOIDBBFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6F6F20)
+#define OFECOIDBBFD_CTOR_OFFSET UNITYSDK_OFFSET(0xCF18E00)
+#define OFECOIDBBFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF18E30)
 
-inline static constexpr unsigned int OFECOIDBBFD_TypeDefinitionIndex = 54018;
+inline static constexpr unsigned int OFECOIDBBFD_TypeDefinitionIndex = 55147;
 
 	class OFECOIDBBFD
 	{

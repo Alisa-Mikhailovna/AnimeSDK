@@ -13,7 +13,7 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-inline static constexpr unsigned int ODEFBOOANPF_TypeDefinitionIndex = 57443;
+inline static constexpr unsigned int ODEFBOOANPF_TypeDefinitionIndex = 58575;
 
 	struct alignas(8) ODEFBOOANPF
 	{

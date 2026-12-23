@@ -4,18 +4,18 @@
 class NOKANMFKNMM;
 namespace System { class Object; }
 
-#define NOKANMFKNMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0815E0)
-#define NOKANMFKNMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F081620)
-#define NOKANMFKNMM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F081630)
+#define NOKANMFKNMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF45990)
+#define NOKANMFKNMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF459D0)
+#define NOKANMFKNMM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FF459E0)
 
-inline static constexpr unsigned int NOKANMFKNMM___c_TypeDefinitionIndex = 32016;
+inline static constexpr unsigned int NOKANMFKNMM___c_TypeDefinitionIndex = 32774;
 
 	class NOKANMFKNMM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72910);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F1E0);
 		}
 
 		static ::System::Void _cctor()

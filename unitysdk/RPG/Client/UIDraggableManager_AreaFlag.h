@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIDraggableManager_AreaFlag_TypeDefinitionIndex = 71042;
+	inline static constexpr unsigned int UIDraggableManager_AreaFlag_TypeDefinitionIndex = 72248;
 
 	enum class UIDraggableManager_AreaFlag : ::System::Int32
 	{

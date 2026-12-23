@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class ECNEEKNHIOE;
 
-#define AOMPIIKDCFH_CTOR_OFFSET UNITYSDK_OFFSET(0x169EB740)
+#define AOMPIIKDCFH_CTOR_OFFSET UNITYSDK_OFFSET(0x173AB5F0)
 
-inline static constexpr unsigned int AOMPIIKDCFH_TypeDefinitionIndex = 83346;
+inline static constexpr unsigned int AOMPIIKDCFH_TypeDefinitionIndex = 85273;
 
 	class AOMPIIKDCFH : public ::System::Object
 	{

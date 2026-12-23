@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchMascotSection_TypeDefinitionIndex = 25064;
+	inline static constexpr unsigned int SwitchMascotSection_TypeDefinitionIndex = 25720;
 
 	enum class SwitchMascotSection : ::System::Int32
 	{

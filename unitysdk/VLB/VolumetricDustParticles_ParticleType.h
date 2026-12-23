@@ -3,7 +3,7 @@
 
 namespace VLB
 {
-	inline static constexpr unsigned int VolumetricDustParticles_ParticleType_TypeDefinitionIndex = 50082;
+	inline static constexpr unsigned int VolumetricDustParticles_ParticleType_TypeDefinitionIndex = 50946;
 
 	enum class VolumetricDustParticles_ParticleType : ::System::Int32
 	{

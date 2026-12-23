@@ -6,10 +6,10 @@ class MLEMMDNMHCG;
 class PHCMIJEDENP;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define AMAPKJDDKCO_BFCFPLCLCIG_OFFSET UNITYSDK_OFFSET(0x1D6C0D90)
-#define AMAPKJDDKCO_NNLJPBMDOGC_OFFSET UNITYSDK_OFFSET(0x1D6C0E60)
+#define AMAPKJDDKCO_BFCFPLCLCIG_OFFSET UNITYSDK_OFFSET(0x1E503E70)
+#define AMAPKJDDKCO_NNLJPBMDOGC_OFFSET UNITYSDK_OFFSET(0x1E503F40)
 
-inline static constexpr unsigned int AMAPKJDDKCO_TypeDefinitionIndex = 42880;
+inline static constexpr unsigned int AMAPKJDDKCO_TypeDefinitionIndex = 43525;
 
 	class AMAPKJDDKCO : public ::System::Object
 	{

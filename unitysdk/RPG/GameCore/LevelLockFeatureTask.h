@@ -4,21 +4,21 @@
 namespace RPG::GameCore { class LevelLockFeature; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define RPG_GAMECORE_LEVELLOCKFEATURETASK_CTOR_OFFSET UNITYSDK_OFFSET(0xF1F5E40)
-#define RPG_GAMECORE_LEVELLOCKFEATURETASK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF1F5E50)
-#define RPG_GAMECORE_LEVELLOCKFEATURETASK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF1F5E90)
-#define RPG_GAMECORE_LEVELLOCKFEATURETASK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF1F5F30)
-#define RPG_GAMECORE_LEVELLOCKFEATURETASK_TICK_OFFSET UNITYSDK_OFFSET(0xF1F5F80)
+#define RPG_GAMECORE_LEVELLOCKFEATURETASK_CTOR_OFFSET UNITYSDK_OFFSET(0xFBBD7B0)
+#define RPG_GAMECORE_LEVELLOCKFEATURETASK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFBBD7C0)
+#define RPG_GAMECORE_LEVELLOCKFEATURETASK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFBBD800)
+#define RPG_GAMECORE_LEVELLOCKFEATURETASK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xFBBD8A0)
+#define RPG_GAMECORE_LEVELLOCKFEATURETASK_TICK_OFFSET UNITYSDK_OFFSET(0xFBBD8F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelLockFeatureTask_TypeDefinitionIndex = 59437;
+	inline static constexpr unsigned int LevelLockFeatureTask_TypeDefinitionIndex = 60571;
 
 	class LevelLockFeatureTask : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::LevelLockFeature* _ConfigRef; // 0x18
-		::RPG::GameCore::TaskContext* _TaskContext; // 0x20
+		::RPG::GameCore::TaskContext* _TaskContext; // 0x18
+		::RPG::GameCore::LevelLockFeature* _ConfigRef; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::LevelLockFeature* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::LevelLockFeature*))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LEVELLOCKFEATURETASK_CTOR_OFFSET))(this, a1, a2);

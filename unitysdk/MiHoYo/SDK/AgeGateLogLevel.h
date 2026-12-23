@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_AGEGATELOGLEVEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDB2DB0)
+#define MIHOYO_SDK_AGEGATELOGLEVEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCECD0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AgeGateLogLevel_TypeDefinitionIndex = 7565;
+	inline static constexpr unsigned int AgeGateLogLevel_TypeDefinitionIndex = 7578;
 
 	class AgeGateLogLevel : public ::System::Object
 	{

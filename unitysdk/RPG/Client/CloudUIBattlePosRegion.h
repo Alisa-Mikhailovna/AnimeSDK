@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CloudUIBattlePosRegion_TypeDefinitionIndex = 61142;
+	inline static constexpr unsigned int CloudUIBattlePosRegion_TypeDefinitionIndex = 62279;
 
 	enum class CloudUIBattlePosRegion : ::System::Int32
 	{

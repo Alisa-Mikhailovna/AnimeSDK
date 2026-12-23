@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define GCNBOLCBKNB_CTOR_OFFSET UNITYSDK_OFFSET(0x304FB20)
-#define GCNBOLCBKNB_ICDIPLCJHGP_OFFSET UNITYSDK_OFFSET(0x304FBC0)
+#define GCNBOLCBKNB_CTOR_OFFSET UNITYSDK_OFFSET(0x3078470)
+#define GCNBOLCBKNB_ICDIPLCJHGP_OFFSET UNITYSDK_OFFSET(0x3078510)
 
-inline static constexpr unsigned int GCNBOLCBKNB_TypeDefinitionIndex = 58240;
+inline static constexpr unsigned int GCNBOLCBKNB_TypeDefinitionIndex = 59372;
 
 	struct alignas(8) GCNBOLCBKNB
 	{

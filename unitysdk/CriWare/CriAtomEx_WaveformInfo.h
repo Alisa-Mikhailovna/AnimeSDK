@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CRIWARE_CRIATOMEX_WAVEFORMINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x305B560)
+#define CRIWARE_CRIATOMEX_WAVEFORMINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3083CA0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_WaveformInfo_TypeDefinitionIndex = 40950;
+	inline static constexpr unsigned int CriAtomEx_WaveformInfo_TypeDefinitionIndex = 41608;
 
 	struct alignas(8) CriAtomEx_WaveformInfo
 	{

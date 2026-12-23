@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define KNEIIEMAHHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB5A70)
+#define KNEIIEMAHHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E905C50)
 
-inline static constexpr unsigned int KNEIIEMAHHM_TypeDefinitionIndex = 43211;
+inline static constexpr unsigned int KNEIIEMAHHM_TypeDefinitionIndex = 43859;
 
 	class KNEIIEMAHHM : public ::System::Object
 	{

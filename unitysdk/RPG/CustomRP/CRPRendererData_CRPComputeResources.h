@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class ComputeShader; }
 
-#define RPG_CUSTOMRP_CRPRENDERERDATA_CRPCOMPUTERESOURCES_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAF2B0)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_CRPCOMPUTERESOURCES_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC15A70)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPRendererData_CRPComputeResources_TypeDefinitionIndex = 38792;
+	inline static constexpr unsigned int CRPRendererData_CRPComputeResources_TypeDefinitionIndex = 39452;
 
 	class CRPRendererData_CRPComputeResources : public ::System::Object
 	{
@@ -36,8 +36,10 @@ namespace RPG::CustomRP
 		::UnityEngine::ComputeShader* SDFTraceBVHCS; // 0xB8
 		::UnityEngine::ComputeShader* SDFTraceSDFTracingCS; // 0xC0
 		::UnityEngine::ComputeShader* SDFTraceRelightingCS; // 0xC8
-		::UnityEngine::ComputeShader* GPUParticlesManagementCS; // 0xD0
-		::UnityEngine::ComputeShader* BatchSkinningCS; // 0xD8
+		::UnityEngine::ComputeShader* EnvWindZoneSimCS; // 0xD0
+		::UnityEngine::ComputeShader* GPUParticlesManagementCS; // 0xD8
+		::UnityEngine::ComputeShader* GPUParticlesSortingCS; // 0xE0
+		::UnityEngine::ComputeShader* BatchSkinningCS; // 0xE8
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_CRPRENDERERDATA_CRPCOMPUTERESOURCES_CTOR_OFFSET))(this);

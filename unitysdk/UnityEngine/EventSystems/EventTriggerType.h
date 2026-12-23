@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int EventTriggerType_TypeDefinitionIndex = 6944;
+	inline static constexpr unsigned int EventTriggerType_TypeDefinitionIndex = 6957;
 
 	enum class EventTriggerType : ::System::Int32
 	{

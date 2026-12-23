@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_DIAGNOSTICS_CODEANALYSIS_DOESNOTRETURNATTRIBUTE_AF543DA66AE10F6D_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD61F50)
+#define SYSTEM_DIAGNOSTICS_CODEANALYSIS_DOESNOTRETURNATTRIBUTE_AF543DA66AE10F6D_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7D9A0)
 
 namespace System::Diagnostics::CodeAnalysis
 {
-	inline static constexpr unsigned int DoesNotReturnAttribute_AF543DA66AE10F6D_TypeDefinitionIndex = 7535;
+	inline static constexpr unsigned int DoesNotReturnAttribute_AF543DA66AE10F6D_TypeDefinitionIndex = 7548;
 
 	class DoesNotReturnAttribute_AF543DA66AE10F6D : public ::System::Attribute
 	{

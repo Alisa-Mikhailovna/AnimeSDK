@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GIGJKOIHAAC;
 
-#define FDNAOLMKNIE_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC2A560)
-#define FDNAOLMKNIE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC2A5E0)
+#define FDNAOLMKNIE_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA9ADB0)
+#define FDNAOLMKNIE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9AE30)
 
-inline static constexpr unsigned int FDNAOLMKNIE_TypeDefinitionIndex = 44323;
+inline static constexpr unsigned int FDNAOLMKNIE_TypeDefinitionIndex = 44981;
 
 	class FDNAOLMKNIE : public ::System::Object
 	{

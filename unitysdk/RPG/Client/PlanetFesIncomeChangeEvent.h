@@ -3,11 +3,11 @@
 #include "unitysdk/System/Numerics/BigInteger.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PLANETFESINCOMECHANGEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE632700)
+#define RPG_CLIENT_PLANETFESINCOMECHANGEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xEFA63E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesIncomeChangeEvent_TypeDefinitionIndex = 68554;
+	inline static constexpr unsigned int PlanetFesIncomeChangeEvent_TypeDefinitionIndex = 69746;
 
 	class PlanetFesIncomeChangeEvent : public ::System::Object
 	{

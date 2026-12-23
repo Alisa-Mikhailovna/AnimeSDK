@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeMusicVisualBeatEffectState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NOKJHAEGJBA_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DF9C0)
-#define NOKJHAEGJBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5DF9F0)
+#define NOKJHAEGJBA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD9EEE0)
+#define NOKJHAEGJBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD9EF10)
 
-inline static constexpr unsigned int NOKJHAEGJBA_TypeDefinitionIndex = 53748;
+inline static constexpr unsigned int NOKJHAEGJBA_TypeDefinitionIndex = 54876;
 
 	class NOKJHAEGJBA
 	{

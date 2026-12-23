@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_OverseaAccountListLoginAccountIcons_TypeDefinitionIndex = 9256;
+	inline static constexpr unsigned int PluginUIConstants_OverseaAccountListLoginAccountIcons_TypeDefinitionIndex = 9375;
 
 	class PluginUIConstants_OverseaAccountListLoginAccountIcons : public ::System::Object
 	{
@@ -15,6 +15,7 @@ namespace MiHoYo::SDK::PluginUI
 		// static const ::System::String* MIHOYO_FACEBOOK_ACCOUNT; // 0x0
 		// static const ::System::String* MIHOYO_GOOGLE_ACCOUNT; // 0x0
 		// static const ::System::String* MIHOYO_APPLE_ACCOUNT; // 0x0
+		// static const ::System::String* MIHOYO_DISCORD_ACCOUNT; // 0x0
 		// static const ::System::String* GUEST_ACCOUNT; // 0x0
 	};
 }

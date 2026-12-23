@@ -4,20 +4,20 @@
 namespace MiHoYo::SDK::Protobuf::Reflection { class OneofOptions; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_PROTOBUF_REFLECTION_ONEOFOPTIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD97530)
-#define MIHOYO_SDK_PROTOBUF_REFLECTION_ONEOFOPTIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD97570)
-#define MIHOYO_SDK_PROTOBUF_REFLECTION_ONEOFOPTIONS___C___CCTOR_B__24_0_OFFSET UNITYSDK_OFFSET(0x1CD97580)
+#define MIHOYO_SDK_PROTOBUF_REFLECTION_ONEOFOPTIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBB3560)
+#define MIHOYO_SDK_PROTOBUF_REFLECTION_ONEOFOPTIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBB35A0)
+#define MIHOYO_SDK_PROTOBUF_REFLECTION_ONEOFOPTIONS___C___CCTOR_B__24_0_OFFSET UNITYSDK_OFFSET(0x1DBB35B0)
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int OneofOptions___c_TypeDefinitionIndex = 36724;
+	inline static constexpr unsigned int OneofOptions___c_TypeDefinitionIndex = 37482;
 
 	class OneofOptions___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Protobuf.Reflection", "<>c")->GetStaticField(0x5EBC0);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Protobuf.Reflection", "<>c")->GetStaticField(0x40870);
 		}
 
 		static ::System::Void _cctor()

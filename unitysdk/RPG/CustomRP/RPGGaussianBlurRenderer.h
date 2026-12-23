@@ -7,13 +7,13 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define RPG_CUSTOMRP_RPGGAUSSIANBLURRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDFD620)
-#define RPG_CUSTOMRP_RPGGAUSSIANBLURRENDERER_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1DDFD6F0)
-#define RPG_CUSTOMRP_RPGGAUSSIANBLURRENDERER_INNEREXECUTE_OFFSET UNITYSDK_OFFSET(0x1DDFD7B0)
+#define RPG_CUSTOMRP_RPGGAUSSIANBLURRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC65170)
+#define RPG_CUSTOMRP_RPGGAUSSIANBLURRENDERER_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1EC65240)
+#define RPG_CUSTOMRP_RPGGAUSSIANBLURRENDERER_INNEREXECUTE_OFFSET UNITYSDK_OFFSET(0x1EC65300)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGGaussianBlurRenderer_TypeDefinitionIndex = 38745;
+	inline static constexpr unsigned int RPGGaussianBlurRenderer_TypeDefinitionIndex = 39405;
 
 	class RPGGaussianBlurRenderer : public ::RPG::CustomRP::CRPPostprocessSubPass2
 	{
@@ -22,8 +22,8 @@ namespace RPG::CustomRP
 		::UnityEngine::MaterialPropertyBlock* _UberProperty; // 0x30
 		::UnityEngine::Material* _Uber; // 0x38
 		::System::Int32 _GlobalGaussianBlurTex0; // 0x40
-		::System::Int32 _GlobalGaussianBlurTex1; // 0x44
-		::System::Int32 _LightenTex; // 0x48
+		::System::Int32 _LightenTex; // 0x44
+		::System::Int32 _GlobalGaussianBlurTex1; // 0x48
 		::System::Void _ctor(::RPG::CustomRP::MaterialLibrary* a1, ::UnityEngine::MaterialPropertyBlock* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::CustomRP::MaterialLibrary*, ::UnityEngine::MaterialPropertyBlock*))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_RPGGAUSSIANBLURRENDERER_CTOR_OFFSET))(this, a1, a2);

@@ -4,18 +4,18 @@
 class KEHOGIENDKC;
 namespace System { class Object; }
 
-#define KEHOGIENDKC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB21100)
-#define KEHOGIENDKC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB21140)
-#define KEHOGIENDKC___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FB21150)
+#define KEHOGIENDKC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209FBFD0)
+#define KEHOGIENDKC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209FC010)
+#define KEHOGIENDKC___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x209FC020)
 
-inline static constexpr unsigned int KEHOGIENDKC___c_TypeDefinitionIndex = 33127;
+inline static constexpr unsigned int KEHOGIENDKC___c_TypeDefinitionIndex = 33885;
 
 	class KEHOGIENDKC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA060);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60AB0);
 		}
 
 		static ::System::Void _cctor()

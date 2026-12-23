@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define APGJJMPEPBL_CTOR_OFFSET UNITYSDK_OFFSET(0x16A0B0A0)
+#define APGJJMPEPBL_CTOR_OFFSET UNITYSDK_OFFSET(0x1768DDC0)
 
-inline static constexpr unsigned int APGJJMPEPBL_TypeDefinitionIndex = 83369;
+inline static constexpr unsigned int APGJJMPEPBL_TypeDefinitionIndex = 85296;
 
 	class APGJJMPEPBL : public ::System::Object
 	{

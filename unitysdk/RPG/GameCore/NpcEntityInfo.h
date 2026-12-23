@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class NpcEntityInfo; }
 
-#define RPG_GAMECORE_NPCENTITYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF4790)
-#define RPG_GAMECORE_NPCENTITYINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAF47A0)
-#define RPG_GAMECORE_NPCENTITYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF4740)
+#define RPG_GAMECORE_NPCENTITYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99EDA0)
+#define RPG_GAMECORE_NPCENTITYINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F99EDB0)
+#define RPG_GAMECORE_NPCENTITYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99ED50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NpcEntityInfo_TypeDefinitionIndex = 20623;
+	inline static constexpr unsigned int NpcEntityInfo_TypeDefinitionIndex = 21270;
 
 	class NpcEntityInfo : public ::RPG::GameCore::GroupEntityInfo
 	{

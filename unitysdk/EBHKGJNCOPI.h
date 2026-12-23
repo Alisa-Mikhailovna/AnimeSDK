@@ -5,20 +5,20 @@ class HCAAKJLECEH;
 namespace RPG::GameCore { class SetTargetCrossHairVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EBHKGJNCOPI_CTOR_OFFSET UNITYSDK_OFFSET(0x13AA6550)
-#define EBHKGJNCOPI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x13AA65A0)
-#define EBHKGJNCOPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13AA65E0)
-#define EBHKGJNCOPI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x13AA6780)
-#define EBHKGJNCOPI_TICK_OFFSET UNITYSDK_OFFSET(0x13AA67D0)
+#define EBHKGJNCOPI_CTOR_OFFSET UNITYSDK_OFFSET(0x14B2E1B0)
+#define EBHKGJNCOPI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14B2E230)
+#define EBHKGJNCOPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B2E270)
+#define EBHKGJNCOPI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x14B2E410)
+#define EBHKGJNCOPI_TICK_OFFSET UNITYSDK_OFFSET(0x14B2E460)
 
-inline static constexpr unsigned int EBHKGJNCOPI_TypeDefinitionIndex = 57646;
+inline static constexpr unsigned int EBHKGJNCOPI_TypeDefinitionIndex = 58777;
 
 	class EBHKGJNCOPI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::HCAAKJLECEH* AGAPPFLLEBA; // 0x20
-		::RPG::GameCore::SetTargetCrossHairVisible* OFKGLJOAMLD; // 0x28
+		::RPG::GameCore::SetTargetCrossHairVisible* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::HCAAKJLECEH* AGAPPFLLEBA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetTargetCrossHairVisible* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetTargetCrossHairVisible*))((::PBYTE)hIl2Cpp + EBHKGJNCOPI_CTOR_OFFSET))(this, a1, a2);

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/HDJIGMBHENE.h"
 
-#define JKHCLOAJILN_CTOR_OFFSET UNITYSDK_OFFSET(0xBA444D0)
+#define JKHCLOAJILN_CTOR_OFFSET UNITYSDK_OFFSET(0xC131190)
 
-inline static constexpr unsigned int JKHCLOAJILN_TypeDefinitionIndex = 62582;
+inline static constexpr unsigned int JKHCLOAJILN_TypeDefinitionIndex = 63743;
 
 	class JKHCLOAJILN : public ::HDJIGMBHENE
 	{

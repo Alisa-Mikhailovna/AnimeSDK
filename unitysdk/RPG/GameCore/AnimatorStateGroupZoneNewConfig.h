@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AnimatorStateGroupZoneDescConfig; }
 namespace RPG::GameCore { class AnimatorStateGroupZoneNewConfig; }
 
-#define RPG_GAMECORE_ANIMATORSTATEGROUPZONENEWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6150F0)
-#define RPG_GAMECORE_ANIMATORSTATEGROUPZONENEWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E615030)
+#define RPG_GAMECORE_ANIMATORSTATEGROUPZONENEWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AFB20)
+#define RPG_GAMECORE_ANIMATORSTATEGROUPZONENEWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4AFA60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimatorStateGroupZoneNewConfig_TypeDefinitionIndex = 16494;
+	inline static constexpr unsigned int AnimatorStateGroupZoneNewConfig_TypeDefinitionIndex = 16925;
 
 	class AnimatorStateGroupZoneNewConfig : public ::RPG::GameCore::JsonConfig
 	{

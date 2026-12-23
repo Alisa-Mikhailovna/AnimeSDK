@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class InitIsometricRoadLinker; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_INITISOMETRICROADLINKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E99BBB0)
-#define RPG_GAMECORE_INITISOMETRICROADLINKER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E99BBE0)
-#define RPG_GAMECORE_INITISOMETRICROADLINKER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E99BB60)
+#define RPG_GAMECORE_INITISOMETRICROADLINKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F875530)
+#define RPG_GAMECORE_INITISOMETRICROADLINKER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F875560)
+#define RPG_GAMECORE_INITISOMETRICROADLINKER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8754E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InitIsometricRoadLinker_TypeDefinitionIndex = 22609;
+	inline static constexpr unsigned int InitIsometricRoadLinker_TypeDefinitionIndex = 23256;
 
 	class InitIsometricRoadLinker : public ::RPG::GameCore::TaskConfig
 	{

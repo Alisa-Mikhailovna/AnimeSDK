@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GOFLIJPLDEP_CTOR_OFFSET UNITYSDK_OFFSET(0x16AB49F0)
-#define GOFLIJPLDEP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16AB4950)
-#define GOFLIJPLDEP_LOHADNFAFOJ_OFFSET UNITYSDK_OFFSET(0x16AB49D0)
-#define GOFLIJPLDEP_OEDLCCKBABE_OFFSET UNITYSDK_OFFSET(0x16AB49E0)
+#define GOFLIJPLDEP_CTOR_OFFSET UNITYSDK_OFFSET(0x175D5DA0)
+#define GOFLIJPLDEP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x175D5D00)
+#define GOFLIJPLDEP_LOHADNFAFOJ_OFFSET UNITYSDK_OFFSET(0x175D5D80)
+#define GOFLIJPLDEP_OEDLCCKBABE_OFFSET UNITYSDK_OFFSET(0x175D5D90)
 
-inline static constexpr unsigned int GOFLIJPLDEP_TypeDefinitionIndex = 58798;
+inline static constexpr unsigned int GOFLIJPLDEP_TypeDefinitionIndex = 59929;
 
 	class GOFLIJPLDEP : public ::System::Object
 	{
 	public:
-		static ::System::Boolean* StaticGet_LGECFPPLDMH()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GOFLIJPLDEP")->GetStaticField(0x15D40);
-		}
-
 		static ::System::Boolean* StaticGet_JHNDMPFIKCE()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GOFLIJPLDEP")->GetStaticField(0x15D41);
+			return (::System::Boolean*)UnitySDK::FromName("", "GOFLIJPLDEP")->GetStaticField(0x15820);
+		}
+
+		static ::System::Boolean* StaticGet_LGECFPPLDMH()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "GOFLIJPLDEP")->GetStaticField(0x15821);
 		}
 
 		::System::Void _ctor()

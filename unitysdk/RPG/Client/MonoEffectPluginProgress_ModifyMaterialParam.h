@@ -9,15 +9,15 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_AJAKNGPDHEN_OFFSET UNITYSDK_OFFSET(0xE259080)
-#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_BICKNMHHGOC_OFFSET UNITYSDK_OFFSET(0xE258EC0)
-#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_CCTOR_OFFSET UNITYSDK_OFFSET(0xE259230)
-#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE259220)
-#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xE258CF0)
+#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_AJAKNGPDHEN_OFFSET UNITYSDK_OFFSET(0xEC0D7F0)
+#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_BICKNMHHGOC_OFFSET UNITYSDK_OFFSET(0xEC0D630)
+#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_CCTOR_OFFSET UNITYSDK_OFFSET(0xEC0D9A0)
+#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEC0D990)
+#define RPG_CLIENT_MONOEFFECTPLUGINPROGRESS_MODIFYMATERIALPARAM_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xEC0D460)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginProgress_ModifyMaterialParam_TypeDefinitionIndex = 72063;
+	inline static constexpr unsigned int MonoEffectPluginProgress_ModifyMaterialParam_TypeDefinitionIndex = 73276;
 
 	class MonoEffectPluginProgress_ModifyMaterialParam : public ::System::Object
 	{
@@ -34,7 +34,7 @@ namespace RPG::Client
 		::UnityEngine::Vector4 VectorDataOnEnd; // 0x60
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_s_PropertyIDCache()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "ModifyMaterialParam")->GetStaticField(0x5C5D0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "ModifyMaterialParam")->GetStaticField(0x6E310);
 		}
 
 		::System::Void _ctor()

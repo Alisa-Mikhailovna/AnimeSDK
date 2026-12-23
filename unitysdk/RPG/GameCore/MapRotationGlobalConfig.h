@@ -14,12 +14,12 @@ namespace RPG::GameCore { class MapRotationTextConfig; }
 namespace RPG::GameCore { class PlayerEnergyConfig; }
 namespace RPG::GameCore { class SpecialNPCEffectConfig; }
 
-#define RPG_GAMECORE_MAPROTATIONGLOBALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4A5F0)
-#define RPG_GAMECORE_MAPROTATIONGLOBALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA4A2D0)
+#define RPG_GAMECORE_MAPROTATIONGLOBALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F4A90)
+#define RPG_GAMECORE_MAPROTATIONGLOBALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F4770)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationGlobalConfig_TypeDefinitionIndex = 17209;
+	inline static constexpr unsigned int MapRotationGlobalConfig_TypeDefinitionIndex = 17824;
 
 	class MapRotationGlobalConfig : public ::RPG::GameCore::JsonConfig
 	{

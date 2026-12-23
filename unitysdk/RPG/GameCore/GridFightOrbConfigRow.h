@@ -6,20 +6,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightOrbConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTORBCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E946920)
-#define RPG_GAMECORE_GRIDFIGHTORBCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E946710)
+#define RPG_GAMECORE_GRIDFIGHTORBCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D6B90)
+#define RPG_GAMECORE_GRIDFIGHTORBCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7D6980)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightOrbConfigRow_TypeDefinitionIndex = 13494;
+	inline static constexpr unsigned int GridFightOrbConfigRow_TypeDefinitionIndex = 13860;
 
 	class GridFightOrbConfigRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GridFightOrbType Type; // 0x10
-		::System::UInt32 BonusID; // 0x14
+		::System::UInt32 OrbID; // 0x10
+		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID OrbName; // 0x18
-		::System::UInt32 OrbID; // 0x28
+		::RPG::GameCore::GridFightOrbType Type; // 0x28
+		::System::UInt32 BonusID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTORBCONFIGROW_CTOR_OFFSET))(this);

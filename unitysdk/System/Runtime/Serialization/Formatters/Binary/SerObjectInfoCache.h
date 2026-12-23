@@ -5,8 +5,8 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Reflection { class MemberInfo; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SEROBJECTINFOCACHE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D4AC920)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SEROBJECTINFOCACHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4ACD70)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SEROBJECTINFOCACHE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E2EBE90)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SEROBJECTINFOCACHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2EC2E0)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -15,11 +15,11 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class SerObjectInfoCache : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* memberNames; // 0x10
-		::Il2CppArray<::System::Reflection::MemberInfo*>* memberInfos; // 0x18
-		::System::String* assemblyString; // 0x20
-		::System::String* fullTypeName; // 0x28
-		::Il2CppArray<::System::Type*>* memberTypes; // 0x30
+		::System::String* fullTypeName; // 0x10
+		::Il2CppArray<::System::Type*>* memberTypes; // 0x18
+		::Il2CppArray<::System::Reflection::MemberInfo*>* memberInfos; // 0x20
+		::Il2CppArray<::System::String*>* memberNames; // 0x28
+		::System::String* assemblyString; // 0x30
 		::System::Boolean hasTypeForwardedFrom; // 0x38
 		::System::Void _ctor(::System::String* a1, ::System::String* a2, ::System::Boolean a3)
 		{

@@ -3,7 +3,7 @@
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int MemThreshold_TypeDefinitionIndex = 47952;
+	inline static constexpr unsigned int MemThreshold_TypeDefinitionIndex = 48798;
 
 	enum class MemThreshold : ::System::Int32
 	{

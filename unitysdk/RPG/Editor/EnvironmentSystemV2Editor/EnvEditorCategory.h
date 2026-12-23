@@ -6,11 +6,11 @@ namespace RPG::Editor::EnvironmentSystemV2Editor { class EnvEditorCategorySubVer
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_EDITOR_ENVIRONMENTSYSTEMV2EDITOR_ENVEDITORCATEGORY_CTOR_OFFSET UNITYSDK_OFFSET(0xEF69CD0)
+#define RPG_EDITOR_ENVIRONMENTSYSTEMV2EDITOR_ENVEDITORCATEGORY_CTOR_OFFSET UNITYSDK_OFFSET(0xF961150)
 
 namespace RPG::Editor::EnvironmentSystemV2Editor
 {
-	inline static constexpr unsigned int EnvEditorCategory_TypeDefinitionIndex = 53175;
+	inline static constexpr unsigned int EnvEditorCategory_TypeDefinitionIndex = 54288;
 
 	class EnvEditorCategory : public ::System::Object
 	{

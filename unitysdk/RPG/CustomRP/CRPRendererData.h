@@ -18,22 +18,22 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Shader; }
 
-#define RPG_CUSTOMRP_CRPRENDERERDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDAF2A0)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAF200)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_GETDEFAULTMATERIAL_OFFSET UNITYSDK_OFFSET(0x1DDAEF60)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_GETDEFAULTSHADER_OFFSET UNITYSDK_OFFSET(0x1DDAF0E0)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_GETMATID_OFFSET UNITYSDK_OFFSET(0x1DDA2870)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_GETMAT_OFFSET UNITYSDK_OFFSET(0x1DDAEE90)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_INITMAT_1_OFFSET UNITYSDK_OFFSET(0x1DD9AC10)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_INITMAT_OFFSET UNITYSDK_OFFSET(0x1DDAF100)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_OVERRIDEDEFERLIGHTINGMATERIAL_OFFSET UNITYSDK_OFFSET(0x1DDAEEC0)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_RELOADRES_OFFSET UNITYSDK_OFFSET(0x1DDAEC30)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_UNITMAT_OFFSET UNITYSDK_OFFSET(0x1DD9FBC0)
-#define RPG_CUSTOMRP_CRPRENDERERDATA_UPDATECHAREYESTENCIL_OFFSET UNITYSDK_OFFSET(0x1DDAEC50)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC15A60)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC159C0)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_GETDEFAULTMATERIAL_OFFSET UNITYSDK_OFFSET(0x1EC15720)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_GETDEFAULTSHADER_OFFSET UNITYSDK_OFFSET(0x1EC158A0)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_GETMATID_OFFSET UNITYSDK_OFFSET(0x1EC09080)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_GETMAT_OFFSET UNITYSDK_OFFSET(0x1EC15650)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_INITMAT_1_OFFSET UNITYSDK_OFFSET(0x1EC01440)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_INITMAT_OFFSET UNITYSDK_OFFSET(0x1EC158C0)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_OVERRIDEDEFERLIGHTINGMATERIAL_OFFSET UNITYSDK_OFFSET(0x1EC15680)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_RELOADRES_OFFSET UNITYSDK_OFFSET(0x1EC15510)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_UNITMAT_OFFSET UNITYSDK_OFFSET(0x1EC06460)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_UPDATECHAREYESTENCIL_OFFSET UNITYSDK_OFFSET(0x1EC15530)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPRendererData_TypeDefinitionIndex = 38790;
+	inline static constexpr unsigned int CRPRendererData_TypeDefinitionIndex = 39450;
 
 	class CRPRendererData : public ::RPG::CustomRP::CRPRendererDataBase
 	{
@@ -48,34 +48,33 @@ namespace RPG::CustomRP
 		::System::Byte _padding0[0x4];
 		::System::Collections::Generic::List_1<::RPG::CustomRP::DebugRTName*>* debugRTs; // 0x60
 		::UnityEngine::Rendering::CRPPreConfig PreConfig; // 0x68
-		::UnityEngine::Material* CharDummyMat; // 0x90
-		::UnityEngine::Rendering::CRPPassStencil _CharHairStencil; // 0x98
-		::System::Int32 _CharHairShaderID; // 0x10C
-		::UnityEngine::PassTagID _HairPass0; // 0x110
-		::UnityEngine::PassTagID _HairPass1; // 0x120
-		::Il2CppArray<::UnityEngine::Material*>* _materialsCache; // 0x130
-		::UnityEngine::Material* DefaultMaterial; // 0x138
-		::UnityEngine::Material* UIDefaultMaterial; // 0x140
-		::UnityEngine::Material* EmptyDefaultMat; // 0x148
-		::UnityEngine::Material* GLESDummyDepth; // 0x150
-		static ::System::UInt32* StaticGet_Flag_PreLightMRTPass()
+		::UnityEngine::Rendering::CRPPassStencil _CharHairStencil; // 0x90
+		::System::Byte _padding1[0x4];
+		::UnityEngine::PassTagID _HairPass0; // 0x108
+		::UnityEngine::PassTagID _HairPass1; // 0x118
+		::Il2CppArray<::UnityEngine::Material*>* _materialsCache; // 0x128
+		::UnityEngine::Material* DefaultMaterial; // 0x130
+		::UnityEngine::Material* UIDefaultMaterial; // 0x138
+		::UnityEngine::Material* EmptyDefaultMat; // 0x140
+		::UnityEngine::Material* GLESDummyDepth; // 0x148
+		static ::System::UInt32* StaticGet_Flag_ShadowHalfRes()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "CRPRendererData")->GetStaticField(0x7A90);
-		}
-
-		static ::System::UInt32* StaticGet_Flag_StencilDebug()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "CRPRendererData")->GetStaticField(0x7A94);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "CRPRendererData")->GetStaticField(0x15880);
 		}
 
 		static ::System::UInt32* StaticGet_Flag_PreAOPass()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "CRPRendererData")->GetStaticField(0x7A98);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "CRPRendererData")->GetStaticField(0x15884);
 		}
 
-		static ::System::UInt32* StaticGet_Flag_ShadowHalfRes()
+		static ::System::UInt32* StaticGet_Flag_PreLightMRTPass()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "CRPRendererData")->GetStaticField(0x7A9C);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "CRPRendererData")->GetStaticField(0x15888);
+		}
+
+		static ::System::UInt32* StaticGet_Flag_StencilDebug()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "CRPRendererData")->GetStaticField(0x1588C);
 		}
 
 		::System::Void _ctor()

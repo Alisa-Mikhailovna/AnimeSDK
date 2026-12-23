@@ -3,13 +3,13 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define LMPKAECJFJD_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC0304C0)
-#define LMPKAECJFJD_CTOR_2_OFFSET UNITYSDK_OFFSET(0xC0306B0)
-#define LMPKAECJFJD_CTOR_3_OFFSET UNITYSDK_OFFSET(0xC0307C0)
-#define LMPKAECJFJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC0304A0)
-#define LMPKAECJFJD_LIEIJEFAGPN_OFFSET UNITYSDK_OFFSET(0xC0305A0)
+#define LMPKAECJFJD_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC79D280)
+#define LMPKAECJFJD_CTOR_2_OFFSET UNITYSDK_OFFSET(0xC79D470)
+#define LMPKAECJFJD_CTOR_3_OFFSET UNITYSDK_OFFSET(0xC79D580)
+#define LMPKAECJFJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC79D260)
+#define LMPKAECJFJD_LIEIJEFAGPN_OFFSET UNITYSDK_OFFSET(0xC79D360)
 
-inline static constexpr unsigned int LMPKAECJFJD_TypeDefinitionIndex = 75785;
+inline static constexpr unsigned int LMPKAECJFJD_TypeDefinitionIndex = 77016;
 
 	class LMPKAECJFJD : public ::System::Attribute
 	{
@@ -17,9 +17,9 @@ inline static constexpr unsigned int LMPKAECJFJD_TypeDefinitionIndex = 75785;
 		::Il2CppArray<::System::Single>* JIIHLCNPALD; // 0x10
 		::Il2CppArray<::System::Single>* MNOEGGPLECD; // 0x18
 		::Il2CppArray<::System::String*>* DKLNJDJGBDP; // 0x20
-		::System::Boolean LNJNLIOECNH; // 0x28
+		::System::Single PJKFLONMKED; // 0x28
+		::System::Boolean LNJNLIOECNH; // 0x2C
 		::System::Byte _padding0[0x3];
-		::System::Single PJKFLONMKED; // 0x2C
 		::System::Single ENMIPOPKOOL; // 0x30
 		::System::Void _ctor(::System::Single a1, ::System::Single a2, ::Il2CppArray<::System::String*>* a3)
 		{

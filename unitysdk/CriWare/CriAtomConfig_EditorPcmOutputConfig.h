@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CRIWARE_CRIATOMCONFIG_EDITORPCMOUTPUTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17511960)
+#define CRIWARE_CRIATOMCONFIG_EDITORPCMOUTPUTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17E0B8B0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomConfig_EditorPcmOutputConfig_TypeDefinitionIndex = 41132;
+	inline static constexpr unsigned int CriAtomConfig_EditorPcmOutputConfig_TypeDefinitionIndex = 41790;
 
 	class CriAtomConfig_EditorPcmOutputConfig : public ::System::Object
 	{

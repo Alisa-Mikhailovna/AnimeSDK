@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChenLing
 {
-	inline static constexpr unsigned int ChenLingHPChangeFormatType_TypeDefinitionIndex = 80561;
+	inline static constexpr unsigned int ChenLingHPChangeFormatType_TypeDefinitionIndex = 82142;
 
 	enum class ChenLingHPChangeFormatType : ::System::Int32
 	{

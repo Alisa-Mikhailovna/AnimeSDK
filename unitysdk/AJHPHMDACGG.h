@@ -5,23 +5,22 @@ class CPGHDGPPBJH;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AJHPHMDACGG_CTOR_OFFSET UNITYSDK_OFFSET(0x12D9CED0)
-#define AJHPHMDACGG_GET_ID_OFFSET UNITYSDK_OFFSET(0x12D9CF60)
-#define AJHPHMDACGG_GET_ISBATTLEEVENT_OFFSET UNITYSDK_OFFSET(0x12D9CF80)
-#define AJHPHMDACGG_GET_SPECIALMARKDICT_OFFSET UNITYSDK_OFFSET(0x12D9CFA0)
-#define AJHPHMDACGG_SET_ID_OFFSET UNITYSDK_OFFSET(0x12D9CF70)
-#define AJHPHMDACGG_SET_ISBATTLEEVENT_OFFSET UNITYSDK_OFFSET(0x12D9CF90)
-#define AJHPHMDACGG_SET_SPECIALMARKDICT_OFFSET UNITYSDK_OFFSET(0x12D9CFB0)
+#define AJHPHMDACGG_CTOR_OFFSET UNITYSDK_OFFSET(0x12A53830)
+#define AJHPHMDACGG_GET_ID_OFFSET UNITYSDK_OFFSET(0x12A538C0)
+#define AJHPHMDACGG_GET_ISBATTLEEVENT_OFFSET UNITYSDK_OFFSET(0x12A538E0)
+#define AJHPHMDACGG_GET_SPECIALMARKDICT_OFFSET UNITYSDK_OFFSET(0x12A53900)
+#define AJHPHMDACGG_SET_ID_OFFSET UNITYSDK_OFFSET(0x12A538D0)
+#define AJHPHMDACGG_SET_ISBATTLEEVENT_OFFSET UNITYSDK_OFFSET(0x12A538F0)
+#define AJHPHMDACGG_SET_SPECIALMARKDICT_OFFSET UNITYSDK_OFFSET(0x12A53910)
 
-inline static constexpr unsigned int AJHPHMDACGG_TypeDefinitionIndex = 83790;
+inline static constexpr unsigned int AJHPHMDACGG_TypeDefinitionIndex = 85717;
 
 	class AJHPHMDACGG : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::CPGHDGPPBJH*>* _SpecialMarkDict_k__BackingField; // 0x10
-		::System::Boolean _IsBattleEvent_k__BackingField; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::UInt32 _ID_k__BackingField; // 0x1C
+		::System::UInt32 _ID_k__BackingField; // 0x18
+		::System::Boolean _IsBattleEvent_k__BackingField; // 0x1C
 		::System::Void _ctor(::System::Boolean a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + AJHPHMDACGG_CTOR_OFFSET))(this, a1);

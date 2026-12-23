@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ReportEnumDefine_ReportType_TypeDefinitionIndex = 47513;
+	inline static constexpr unsigned int ReportEnumDefine_ReportType_TypeDefinitionIndex = 48346;
 
 	enum class ReportEnumDefine_ReportType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int IUniTaskSource_1_TypeDefinitionIndex = 39100;
+	inline static constexpr unsigned int IUniTaskSource_1_TypeDefinitionIndex = 39759;
 
 	template <typename T>
 	class IUniTaskSource_1

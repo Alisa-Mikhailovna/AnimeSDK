@@ -4,10 +4,10 @@
 namespace System { class Object; }
 namespace System::Text { class DecoderFallback; }
 
-#define SYSTEM_TEXT_DECODERFALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D29B0B0)
-#define SYSTEM_TEXT_DECODERFALLBACK_GET_EXCEPTIONFALLBACK_OFFSET UNITYSDK_OFFSET(0x1D29B5F0)
-#define SYSTEM_TEXT_DECODERFALLBACK_GET_INTERNALSYNCOBJECT_OFFSET UNITYSDK_OFFSET(0x1D29B5A0)
-#define SYSTEM_TEXT_DECODERFALLBACK_GET_REPLACEMENTFALLBACK_OFFSET UNITYSDK_OFFSET(0x1D297680)
+#define SYSTEM_TEXT_DECODERFALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0D98C0)
+#define SYSTEM_TEXT_DECODERFALLBACK_GET_EXCEPTIONFALLBACK_OFFSET UNITYSDK_OFFSET(0x1E0D9E00)
+#define SYSTEM_TEXT_DECODERFALLBACK_GET_INTERNALSYNCOBJECT_OFFSET UNITYSDK_OFFSET(0x1E0D9DB0)
+#define SYSTEM_TEXT_DECODERFALLBACK_GET_REPLACEMENTFALLBACK_OFFSET UNITYSDK_OFFSET(0x1E0D60B0)
 
 namespace System::Text
 {
@@ -17,19 +17,19 @@ namespace System::Text
 	{
 	public:
 		::System::Boolean bIsMicrosoftBestFitFallback; // 0x10
-		static ::System::Text::DecoderFallback** StaticGet_replacementFallback()
-		{
-			return (::System::Text::DecoderFallback**)UnitySDK::FromName("System.Text", "DecoderFallback")->GetStaticField(0x20560);
-		}
-
 		static ::System::Object** StaticGet_s_InternalSyncObject()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Text", "DecoderFallback")->GetStaticField(0x20568);
+			return (::System::Object**)UnitySDK::FromName("System.Text", "DecoderFallback")->GetStaticField(0x25EA0);
 		}
 
 		static ::System::Text::DecoderFallback** StaticGet_exceptionFallback()
 		{
-			return (::System::Text::DecoderFallback**)UnitySDK::FromName("System.Text", "DecoderFallback")->GetStaticField(0x20570);
+			return (::System::Text::DecoderFallback**)UnitySDK::FromName("System.Text", "DecoderFallback")->GetStaticField(0x25EA8);
+		}
+
+		static ::System::Text::DecoderFallback** StaticGet_replacementFallback()
+		{
+			return (::System::Text::DecoderFallback**)UnitySDK::FromName("System.Text", "DecoderFallback")->GetStaticField(0x25EB0);
 		}
 
 		::System::Void _ctor()

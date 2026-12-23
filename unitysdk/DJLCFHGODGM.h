@@ -5,9 +5,9 @@ class AIMNKMEFBKE;
 class BPHJOOGJPKD;
 class IJFIHJJPHNA;
 
-#define DJLCFHGODGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D774000)
+#define DJLCFHGODGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B7060)
 
-inline static constexpr unsigned int DJLCFHGODGM_TypeDefinitionIndex = 37468;
+inline static constexpr unsigned int DJLCFHGODGM_TypeDefinitionIndex = 38128;
 
 	class DJLCFHGODGM : public ::DHAIADCDCCG
 	{

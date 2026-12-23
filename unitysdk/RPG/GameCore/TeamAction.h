@@ -7,13 +7,13 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TeamAction; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TEAMACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE28A20)
-#define RPG_GAMECORE_TEAMACTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE28A30)
-#define RPG_GAMECORE_TEAMACTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE289E0)
+#define RPG_GAMECORE_TEAMACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD2920)
+#define RPG_GAMECORE_TEAMACTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCD2930)
+#define RPG_GAMECORE_TEAMACTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD28E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamAction_TypeDefinitionIndex = 23569;
+	inline static constexpr unsigned int TeamAction_TypeDefinitionIndex = 24217;
 
 	class TeamAction : public ::RPG::GameCore::TaskConfig
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TryRequestEnterRegion; }
 
-#define RPG_GAMECORE_TRYREQUESTENTERREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE738F0)
-#define RPG_GAMECORE_TRYREQUESTENTERREGION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE739F0)
-#define RPG_GAMECORE_TRYREQUESTENTERREGION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE737C0)
+#define RPG_GAMECORE_TRYREQUESTENTERREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD1D6B0)
+#define RPG_GAMECORE_TRYREQUESTENTERREGION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD1D7B0)
+#define RPG_GAMECORE_TRYREQUESTENTERREGION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD1D580)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TryRequestEnterRegion_TypeDefinitionIndex = 21095;
+	inline static constexpr unsigned int TryRequestEnterRegion_TypeDefinitionIndex = 21742;
 
 	class TryRequestEnterRegion : public ::RPG::GameCore::TaskConfig
 	{

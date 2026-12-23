@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int LightDataFlag_TypeDefinitionIndex = 38632;
+	inline static constexpr unsigned int LightDataFlag_TypeDefinitionIndex = 39292;
 
 	enum class LightDataFlag : ::System::Int32
 	{

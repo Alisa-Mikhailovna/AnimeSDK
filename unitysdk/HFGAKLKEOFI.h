@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class JLLEGKDHCIE;
 
-#define HFGAKLKEOFI_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC8CCC0)
-#define HFGAKLKEOFI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC8CD20)
+#define HFGAKLKEOFI_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EAFDC90)
+#define HFGAKLKEOFI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFDD10)
 
-inline static constexpr unsigned int HFGAKLKEOFI_TypeDefinitionIndex = 44480;
+inline static constexpr unsigned int HFGAKLKEOFI_TypeDefinitionIndex = 45138;
 
 	class HFGAKLKEOFI : public ::System::Object
 	{

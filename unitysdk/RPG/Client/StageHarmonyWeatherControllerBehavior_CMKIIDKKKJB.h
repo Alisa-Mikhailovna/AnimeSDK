@@ -8,30 +8,30 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Gradient; }
 
-#define RPG_CLIENT_STAGEHARMONYWEATHERCONTROLLERBEHAVIOR_CMKIIDKKKJB_CTOR_OFFSET UNITYSDK_OFFSET(0xEBCDC20)
+#define RPG_CLIENT_STAGEHARMONYWEATHERCONTROLLERBEHAVIOR_CMKIIDKKKJB_CTOR_OFFSET UNITYSDK_OFFSET(0xF544740)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageHarmonyWeatherControllerBehavior_CMKIIDKKKJB_TypeDefinitionIndex = 72996;
+	inline static constexpr unsigned int StageHarmonyWeatherControllerBehavior_CMKIIDKKKJB_TypeDefinitionIndex = 74207;
 
 	class StageHarmonyWeatherControllerBehavior_CMKIIDKKKJB : public ::System::Object
 	{
 	public:
-		::UnityEngine::Gradient* IEHAMAMNNKK; // 0x10
-		::UnityEngine::AnimationCurve* GIAABPCBIND; // 0x18
-		::UnityEngine::Vector4 NONHKHHLHPI; // 0x20
+		::UnityEngine::AnimationCurve* GIAABPCBIND; // 0x10
+		::UnityEngine::Gradient* IEHAMAMNNKK; // 0x18
+		::UnityEngine::Color FFNKAKKGKLG; // 0x20
 		::UnityEngine::Vector2 MEACDJBGELB; // 0x30
-		::UnityEngine::Color JOPGBJEPDAG; // 0x38
-		::UnityEngine::Vector3 OPFLAACBAEH; // 0x48
-		::UnityEngine::Vector4 JJHOLPJBDCJ; // 0x54
-		::UnityEngine::Vector4 PCJOOMGNGML; // 0x64
-		::UnityEngine::Vector3 DBGJPFGNMHF; // 0x74
-		::System::Boolean JOLIEPNADGH; // 0x80
+		::UnityEngine::Vector3 OPFLAACBAEH; // 0x38
+		::UnityEngine::Vector4 NONHKHHLHPI; // 0x44
+		::UnityEngine::Vector3 KKLPAEJBEGK; // 0x54
+		::UnityEngine::Vector4 JJHOLPJBDCJ; // 0x60
+		::UnityEngine::Color JOPGBJEPDAG; // 0x70
+		::UnityEngine::Vector4 OOKMFMMOFOO; // 0x80
+		::UnityEngine::Vector3 DBGJPFGNMHF; // 0x90
+		::UnityEngine::Vector4 PCJOOMGNGML; // 0x9C
+		::System::Boolean JOLIEPNADGH; // 0xAC
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector4 OOKMFMMOFOO; // 0x84
-		::UnityEngine::Vector3 KKLPAEJBEGK; // 0x94
-		::UnityEngine::Vector4 GDOAKBIBAAM; // 0xA0
-		::UnityEngine::Color FFNKAKKGKLG; // 0xB0
+		::UnityEngine::Vector4 GDOAKBIBAAM; // 0xB0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_STAGEHARMONYWEATHERCONTROLLERBEHAVIOR_CMKIIDKKKJB_CTOR_OFFSET))(this);

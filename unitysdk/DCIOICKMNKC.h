@@ -6,21 +6,21 @@ namespace RPG::GameCore { class ChimeraTriggerPerformanceByPhase; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define DCIOICKMNKC_CTOR_OFFSET UNITYSDK_OFFSET(0xEBA9A70)
-#define DCIOICKMNKC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEBA9A80)
-#define DCIOICKMNKC_OHFMNGCHCHN_OFFSET UNITYSDK_OFFSET(0xEBAA0F0)
-#define DCIOICKMNKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEBA9BA0)
-#define DCIOICKMNKC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xEBA9F00)
-#define DCIOICKMNKC_TICK_OFFSET UNITYSDK_OFFSET(0xEBAA020)
+#define DCIOICKMNKC_CTOR_OFFSET UNITYSDK_OFFSET(0xF868E80)
+#define DCIOICKMNKC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF868E90)
+#define DCIOICKMNKC_OHFMNGCHCHN_OFFSET UNITYSDK_OFFSET(0xF869500)
+#define DCIOICKMNKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF868FB0)
+#define DCIOICKMNKC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF869310)
+#define DCIOICKMNKC_TICK_OFFSET UNITYSDK_OFFSET(0xF869430)
 
-inline static constexpr unsigned int DCIOICKMNKC_TypeDefinitionIndex = 54791;
+inline static constexpr unsigned int DCIOICKMNKC_TypeDefinitionIndex = 55920;
 
 	class DCIOICKMNKC : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::GameCore::ChimeraTriggerPerformanceByPhase* OFKGLJOAMLD; // 0x18
-		::KFELGAIGHAP* DLJHJKLMADI; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::KFELGAIGHAP* DLJHJKLMADI; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ChimeraTriggerPerformanceByPhase* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ChimeraTriggerPerformanceByPhase*))((::PBYTE)hIl2Cpp + DCIOICKMNKC_CTOR_OFFSET))(this, a1, a2);

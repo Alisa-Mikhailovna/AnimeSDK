@@ -4,16 +4,16 @@
 class KODHAHDHIKJ;
 namespace RPG::Client::RelicSmartSuit { class RelicSmartSuitResultRelicInfo; }
 
-#define KODHAHDHIKJ___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE4E90)
-#define KODHAHDHIKJ___C__DISPLAYCLASS15_0__CONFIRM_B__0_OFFSET UNITYSDK_OFFSET(0xBDE52F0)
+#define KODHAHDHIKJ___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F6750)
+#define KODHAHDHIKJ___C__DISPLAYCLASS15_0__CONFIRM_B__0_OFFSET UNITYSDK_OFFSET(0xC4F6BB0)
 
-inline static constexpr unsigned int KODHAHDHIKJ___c__DisplayClass15_0_TypeDefinitionIndex = 76546;
+inline static constexpr unsigned int KODHAHDHIKJ___c__DisplayClass15_0_TypeDefinitionIndex = 77790;
 
 	class KODHAHDHIKJ___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
-		::KODHAHDHIKJ* __4__this; // 0x10
-		::RPG::Client::RelicSmartSuit::RelicSmartSuitResultRelicInfo* selectedRelicInfo; // 0x18
+		::RPG::Client::RelicSmartSuit::RelicSmartSuitResultRelicInfo* selectedRelicInfo; // 0x10
+		::KODHAHDHIKJ* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KODHAHDHIKJ___C__DISPLAYCLASS15_0_CTOR_OFFSET))(this);

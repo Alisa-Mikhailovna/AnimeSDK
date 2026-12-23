@@ -42,213 +42,213 @@ namespace MiHoYo::SDK { class SDKDelegate_WebEventDelegate; }
 namespace MiHoYo::SDK { class SDKDelegate_WebViewAnimationEnable; }
 namespace MiHoYo::SDK { class SDKDelegate_WebViewJoypadCloseEnable; }
 
-#define MIHOYO_SDK_SDKDELEGATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D159450)
+#define MIHOYO_SDK_SDKDELEGATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFA4190)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SDKDelegate_TypeDefinitionIndex = 7777;
+	inline static constexpr unsigned int SDKDelegate_TypeDefinitionIndex = 7821;
 
 	class SDKDelegate : public ::System::Object
 	{
 	public:
-		static ::MiHoYo::SDK::SDKDelegate_HttpRequestBytHttpDnsDelegate** StaticGet_HttpRequestBytHttpDns()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_HttpRequestBytHttpDnsDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9430);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_OnGyroEventDelegate** StaticGet_OnGyroEvent()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_OnGyroEventDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9438);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_OnGameRoleUpdateDelegate** StaticGet_OnGameRoleUpdate()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_OnGameRoleUpdateDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9440);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_GetMacAddressDelegate** StaticGet_GetMacAddress()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_GetMacAddressDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9448);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_SetAPMAgeGateDelegate** StaticGet_SetAPMAgeGate()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_SetAPMAgeGateDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9450);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_IsInStackTopDelegate** StaticGet_IsInStackTop()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_IsInStackTopDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9458);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_DownloadDelegate** StaticGet_MiHoYoSDKDownloadNotification()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_DownloadDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9460);
-		}
-
 		static ::MiHoYo::SDK::SDKDelegate_GeNetworkAdapterDescriptionDelegate** StaticGet_GeNetworkAdapterDescription()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_GeNetworkAdapterDescriptionDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9468);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_SecuritySetLoginResultDelegate** StaticGet_SecuritySetLoginResult()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_SecuritySetLoginResultDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9470);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_UnLoadAssetDelegate** StaticGet_UnLoadAsset()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_UnLoadAssetDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9478);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_LoadAssetDelegate** StaticGet_LoadAsset()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_LoadAssetDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9480);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_HttpRequestByHttpDnsPlusDelegate** StaticGet_HttpRequestByHttpDnsPlus()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_HttpRequestByHttpDnsPlusDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9488);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_GetNetworkTypeDelegate** StaticGet_GetNetworkType()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_GetNetworkTypeDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9490);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_AsbPathDelegate** StaticGet_OnGetAsbPath()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_AsbPathDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9498);
+			return (::MiHoYo::SDK::SDKDelegate_GeNetworkAdapterDescriptionDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4180);
 		}
 
 		static ::MiHoYo::SDK::SDKDelegate_UseRuntimeFontDelegate** StaticGet_UseRuntimeFontHandler()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_UseRuntimeFontDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94A0);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_ShowTextDelegate** StaticGet_MiHoYoSDKShowTextNotification()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_ShowTextDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94A8);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_OnShowNativeUIDelegate** StaticGet_OnShowNativeUI()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_OnShowNativeUIDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94B0);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_GetDriveTotalFreeSpaceDelegate** StaticGet_GetDriveTotalFreeSpace()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_GetDriveTotalFreeSpaceDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94B8);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_WebEventDelegate** StaticGet_OnGetWebEvent()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_WebEventDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94C0);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_CheckHttpDnsPlusEnableDelegate** StaticGet_CheckHttpDnsPlusEnable()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_CheckHttpDnsPlusEnableDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94C8);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_GetDeviceFPDelegate** StaticGet_OnGetDeviceFP()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_GetDeviceFPDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94D0);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_OnBoxConfigReadyDelegate** StaticGet_OnBoxConfigReady()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_OnBoxConfigReadyDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94D8);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_OnHideNativeUIDelegate** StaticGet_OnHideNativeUI()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_OnHideNativeUIDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94E0);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_OnGameControlReceiveDelegate** StaticGet_OnGameControlReceive()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_OnGameControlReceiveDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94E8);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_GetDiskTypeDelegate** StaticGet_GetDiskType()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_GetDiskTypeDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94F0);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_OnGyroscopeDelegate** StaticGet_OnGyroscope()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_OnGyroscopeDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x94F8);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_GetRamRemainDelegate** StaticGet_GetRamRemain()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_GetRamRemainDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9500);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_IsEditorDelegate** StaticGet_IsEditor()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_IsEditorDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9508);
-		}
-
-		static ::MiHoYo::SDK::SDKDelegate_WebViewJoypadCloseEnable** StaticGet_OnWebViewJoypadCloseEnable()
-		{
-			return (::MiHoYo::SDK::SDKDelegate_WebViewJoypadCloseEnable**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9510);
+			return (::MiHoYo::SDK::SDKDelegate_UseRuntimeFontDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4188);
 		}
 
 		static ::MiHoYo::SDK::SDKDelegate_ResourcePathDelegate** StaticGet_OnGetResourcePath()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_ResourcePathDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9518);
+			return (::MiHoYo::SDK::SDKDelegate_ResourcePathDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4190);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_OnGyroscopeDelegate** StaticGet_OnGyroscope()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_OnGyroscopeDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4198);
 		}
 
 		static ::MiHoYo::SDK::SDKDelegate_LoadFileDelegate** StaticGet_LoadFile()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_LoadFileDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9520);
+			return (::MiHoYo::SDK::SDKDelegate_LoadFileDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41A0);
 		}
 
-		static ::MiHoYo::SDK::SDKDelegate_GetNetworkAdapterListDelegate** StaticGet_GetNetworkAdapterList()
+		static ::MiHoYo::SDK::SDKDelegate_AsbPathDelegate** StaticGet_OnGetAsbPath()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_GetNetworkAdapterListDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9528);
+			return (::MiHoYo::SDK::SDKDelegate_AsbPathDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41A8);
 		}
 
-		static ::MiHoYo::SDK::SDKDelegate_InputFieldDelegate** StaticGet_MiHoYoSDKAddInputField()
+		static ::MiHoYo::SDK::SDKDelegate_OnGameControlReceiveDelegate** StaticGet_OnGameControlReceive()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_InputFieldDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9530);
+			return (::MiHoYo::SDK::SDKDelegate_OnGameControlReceiveDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41B0);
 		}
 
-		static ::MiHoYo::SDK::SDKDelegate_DeviceFPRefreshDelegate** StaticGet_OnDeviceFPRefresh()
+		static ::MiHoYo::SDK::SDKDelegate_DownloadDelegate** StaticGet_MiHoYoSDKDownloadNotification()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_DeviceFPRefreshDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9538);
+			return (::MiHoYo::SDK::SDKDelegate_DownloadDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41B8);
 		}
 
-		static ::MiHoYo::SDK::SDKDelegate_GetDiskFreeSpaceDelegate** StaticGet_GetDiskFreeSpace()
+		static ::MiHoYo::SDK::SDKDelegate_GetDiskTypeDelegate** StaticGet_GetDiskType()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_GetDiskFreeSpaceDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9540);
+			return (::MiHoYo::SDK::SDKDelegate_GetDiskTypeDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41C0);
 		}
 
-		static ::MiHoYo::SDK::SDKDelegate_GetDriveTotalSpaceDelegate** StaticGet_GetDriveTotalSpace()
+		static ::MiHoYo::SDK::SDKDelegate_IsInStackTopDelegate** StaticGet_IsInStackTop()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_GetDriveTotalSpaceDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9548);
+			return (::MiHoYo::SDK::SDKDelegate_IsInStackTopDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41C8);
 		}
 
 		static ::MiHoYo::SDK::SDKDelegate_GetDeviceDelegate** StaticGet_OnGetDevice()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_GetDeviceDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9550);
+			return (::MiHoYo::SDK::SDKDelegate_GetDeviceDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41D0);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_CheckHttpDnsPlusEnableDelegate** StaticGet_CheckHttpDnsPlusEnable()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_CheckHttpDnsPlusEnableDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41D8);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_OnGameRoleUpdateDelegate** StaticGet_OnGameRoleUpdate()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_OnGameRoleUpdateDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41E0);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_GetNetworkTypeDelegate** StaticGet_GetNetworkType()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_GetNetworkTypeDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41E8);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_OnBoxConfigReadyDelegate** StaticGet_OnBoxConfigReady()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_OnBoxConfigReadyDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41F0);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_GetNetworkAdapterListDelegate** StaticGet_GetNetworkAdapterList()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_GetNetworkAdapterListDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x41F8);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_SetAPMAgeGateDelegate** StaticGet_SetAPMAgeGate()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_SetAPMAgeGateDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4200);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_OnHideNativeUIDelegate** StaticGet_OnHideNativeUI()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_OnHideNativeUIDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4208);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_GetMacAddressDelegate** StaticGet_GetMacAddress()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_GetMacAddressDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4210);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_GetDriveTotalFreeSpaceDelegate** StaticGet_GetDriveTotalFreeSpace()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_GetDriveTotalFreeSpaceDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4218);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_IsEditorDelegate** StaticGet_IsEditor()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_IsEditorDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4220);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_UnLoadAssetDelegate** StaticGet_UnLoadAsset()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_UnLoadAssetDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4228);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_OnGyroEventDelegate** StaticGet_OnGyroEvent()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_OnGyroEventDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4230);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_OnShowNativeUIDelegate** StaticGet_OnShowNativeUI()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_OnShowNativeUIDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4238);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_GetRamRemainDelegate** StaticGet_GetRamRemain()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_GetRamRemainDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4240);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_HttpRequestByHttpDnsPlusDelegate** StaticGet_HttpRequestByHttpDnsPlus()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_HttpRequestByHttpDnsPlusDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4248);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_WebViewJoypadCloseEnable** StaticGet_OnWebViewJoypadCloseEnable()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_WebViewJoypadCloseEnable**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4250);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_GetDriveTotalSpaceDelegate** StaticGet_GetDriveTotalSpace()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_GetDriveTotalSpaceDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4258);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_GetDiskFreeSpaceDelegate** StaticGet_GetDiskFreeSpace()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_GetDiskFreeSpaceDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4260);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_GetDeviceFPDelegate** StaticGet_OnGetDeviceFP()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_GetDeviceFPDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4268);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_ShowTextDelegate** StaticGet_MiHoYoSDKShowTextNotification()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_ShowTextDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4270);
 		}
 
 		static ::MiHoYo::SDK::SDKDelegate_LogDelegate** StaticGet_MiHoYoSDKLogNotification()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_LogDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9558);
+			return (::MiHoYo::SDK::SDKDelegate_LogDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4278);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_SecuritySetLoginResultDelegate** StaticGet_SecuritySetLoginResult()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_SecuritySetLoginResultDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4280);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_LoadAssetDelegate** StaticGet_LoadAsset()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_LoadAssetDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4288);
 		}
 
 		static ::MiHoYo::SDK::SDKDelegate_WebViewAnimationEnable** StaticGet_OnWebViewAnimationEnable()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_WebViewAnimationEnable**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9560);
+			return (::MiHoYo::SDK::SDKDelegate_WebViewAnimationEnable**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4290);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_HttpRequestBytHttpDnsDelegate** StaticGet_HttpRequestBytHttpDns()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_HttpRequestBytHttpDnsDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x4298);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_WebEventDelegate** StaticGet_OnGetWebEvent()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_WebEventDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x42A0);
 		}
 
 		static ::MiHoYo::SDK::SDKDelegate_NotificationDelegate** StaticGet_MiHoYoSDKNotification()
 		{
-			return (::MiHoYo::SDK::SDKDelegate_NotificationDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x9568);
+			return (::MiHoYo::SDK::SDKDelegate_NotificationDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x42A8);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_DeviceFPRefreshDelegate** StaticGet_OnDeviceFPRefresh()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_DeviceFPRefreshDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x42B0);
+		}
+
+		static ::MiHoYo::SDK::SDKDelegate_InputFieldDelegate** StaticGet_MiHoYoSDKAddInputField()
+		{
+			return (::MiHoYo::SDK::SDKDelegate_InputFieldDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SDKDelegate")->GetStaticField(0x42B8);
 		}
 
 		::System::Void _ctor()

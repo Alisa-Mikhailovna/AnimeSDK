@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ModifierBehaviorVisual; }
 
-#define PGJJNAJLKKM_HNPOGLCAHPK_OFFSET UNITYSDK_OFFSET(0xCB06370)
+#define PGJJNAJLKKM_HNPOGLCAHPK_OFFSET UNITYSDK_OFFSET(0xD359FC0)
 
-inline static constexpr unsigned int PGJJNAJLKKM_TypeDefinitionIndex = 55592;
+inline static constexpr unsigned int PGJJNAJLKKM_TypeDefinitionIndex = 56721;
 
 	class PGJJNAJLKKM : public ::System::Object
 	{

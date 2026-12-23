@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CombatPowerRelicRarityType_TypeDefinitionIndex = 10487;
+	inline static constexpr unsigned int CombatPowerRelicRarityType_TypeDefinitionIndex = 10778;
 
 	enum class CombatPowerRelicRarityType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop::PillarPuzzle
 {
-	inline static constexpr unsigned int PillarPuzzleType_TypeDefinitionIndex = 81740;
+	inline static constexpr unsigned int PillarPuzzleType_TypeDefinitionIndex = 83645;
 
 	enum class PillarPuzzleType : ::System::Int32
 	{

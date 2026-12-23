@@ -6,7 +6,7 @@ namespace System::Collections::Concurrent { template <typename T> class Concurre
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int StatePool_1_TypeDefinitionIndex = 39598;
+	inline static constexpr unsigned int StatePool_1_TypeDefinitionIndex = 40257;
 
 	template <typename T>
 	class StatePool_1 : public ::System::Object

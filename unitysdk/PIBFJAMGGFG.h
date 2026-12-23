@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearTargetTimeSlow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PIBFJAMGGFG_CTOR_OFFSET UNITYSDK_OFFSET(0xCB816E0)
-#define PIBFJAMGGFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB81710)
+#define PIBFJAMGGFG_CTOR_OFFSET UNITYSDK_OFFSET(0xD39E6E0)
+#define PIBFJAMGGFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD39E710)
 
-inline static constexpr unsigned int PIBFJAMGGFG_TypeDefinitionIndex = 56141;
+inline static constexpr unsigned int PIBFJAMGGFG_TypeDefinitionIndex = 57270;
 
 	class PIBFJAMGGFG
 	{

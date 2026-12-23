@@ -4,13 +4,13 @@
 #include "unitysdk/System/AttributeTargets.h"
 namespace System { class AttributeUsageAttribute; }
 
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D236D90)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D236D40)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D236D30)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_GET_ALLOWMULTIPLE_OFFSET UNITYSDK_OFFSET(0x1D236D50)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_GET_INHERITED_OFFSET UNITYSDK_OFFSET(0x1D236D70)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_SET_ALLOWMULTIPLE_OFFSET UNITYSDK_OFFSET(0x1D236D60)
-#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_SET_INHERITED_OFFSET UNITYSDK_OFFSET(0x1D236D80)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E074BD0)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E074B80)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E074B70)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_GET_ALLOWMULTIPLE_OFFSET UNITYSDK_OFFSET(0x1E074B90)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_GET_INHERITED_OFFSET UNITYSDK_OFFSET(0x1E074BB0)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_SET_ALLOWMULTIPLE_OFFSET UNITYSDK_OFFSET(0x1E074BA0)
+#define SYSTEM_ATTRIBUTEUSAGEATTRIBUTE_SET_INHERITED_OFFSET UNITYSDK_OFFSET(0x1E074BC0)
 
 namespace System
 {
@@ -19,13 +19,12 @@ namespace System
 	class AttributeUsageAttribute : public ::System::Attribute
 	{
 	public:
-		::System::Boolean m_inherited; // 0x10
-		::System::Boolean m_allowMultiple; // 0x11
-		::System::Byte _padding0[0x2];
-		::System::AttributeTargets m_attributeTarget; // 0x14
+		::System::AttributeTargets m_attributeTarget; // 0x10
+		::System::Boolean m_allowMultiple; // 0x14
+		::System::Boolean m_inherited; // 0x15
 		static ::System::AttributeUsageAttribute** StaticGet_Default()
 		{
-			return (::System::AttributeUsageAttribute**)UnitySDK::FromName("System", "AttributeUsageAttribute")->GetStaticField(0xD820);
+			return (::System::AttributeUsageAttribute**)UnitySDK::FromName("System", "AttributeUsageAttribute")->GetStaticField(0x72E0);
 		}
 
 		::System::Void _ctor(::System::AttributeTargets a1)

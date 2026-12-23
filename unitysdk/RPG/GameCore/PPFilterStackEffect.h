@@ -8,13 +8,13 @@ namespace RPG::GameCore { class PPFilterStackEffect; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PPFILTERSTACKEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB02AA0)
-#define RPG_GAMECORE_PPFILTERSTACKEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB02AD0)
-#define RPG_GAMECORE_PPFILTERSTACKEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB02A40)
+#define RPG_GAMECORE_PPFILTERSTACKEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AD070)
+#define RPG_GAMECORE_PPFILTERSTACKEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9AD0A0)
+#define RPG_GAMECORE_PPFILTERSTACKEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9AD010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PPFilterStackEffect_TypeDefinitionIndex = 20598;
+	inline static constexpr unsigned int PPFilterStackEffect_TypeDefinitionIndex = 21245;
 
 	class PPFilterStackEffect : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 class KNKFLMOILNP;
 
-#define KNKFLMOILNP_CTOR_OFFSET UNITYSDK_OFFSET(0xBDD6120)
-#define KNKFLMOILNP_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xBDD6130)
-#define KNKFLMOILNP_NHNKBKHNDKA_OFFSET UNITYSDK_OFFSET(0xBDD61A0)
+#define KNKFLMOILNP_CTOR_OFFSET UNITYSDK_OFFSET(0xC4DF130)
+#define KNKFLMOILNP_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xC4DF140)
+#define KNKFLMOILNP_NHNKBKHNDKA_OFFSET UNITYSDK_OFFSET(0xC4DF1B0)
 
-inline static constexpr unsigned int KNKFLMOILNP_TypeDefinitionIndex = 52879;
+inline static constexpr unsigned int KNKFLMOILNP_TypeDefinitionIndex = 53991;
 
 	class KNKFLMOILNP : public ::System::Object
 	{
 	public:
 		static ::KNKFLMOILNP** StaticGet_EMLNOINPICJ()
 		{
-			return (::KNKFLMOILNP**)UnitySDK::FromName("", "KNKFLMOILNP")->GetStaticField(0x5B3E0);
+			return (::KNKFLMOILNP**)UnitySDK::FromName("", "KNKFLMOILNP")->GetStaticField(0x48CF0);
 		}
 
 		::System::Void _ctor()

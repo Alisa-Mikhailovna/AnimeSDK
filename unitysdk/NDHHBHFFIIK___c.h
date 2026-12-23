@@ -7,29 +7,29 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace UnityEngine { class Collider; }
 
-#define NDHHBHFFIIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3B3590)
-#define NDHHBHFFIIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC3B35C0)
-#define NDHHBHFFIIK___C___DEPLOYDASHORBTRIGGER_B__9_0_OFFSET UNITYSDK_OFFSET(0xC3B35D0)
-#define NDHHBHFFIIK___C___DEPLOYDASHORBTRIGGER_B__9_1_OFFSET UNITYSDK_OFFSET(0xC3B3600)
+#define NDHHBHFFIIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBA1800)
+#define NDHHBHFFIIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCBA1830)
+#define NDHHBHFFIIK___C___DEPLOYDASHORBTRIGGER_B__9_0_OFFSET UNITYSDK_OFFSET(0xCBA1840)
+#define NDHHBHFFIIK___C___DEPLOYDASHORBTRIGGER_B__9_1_OFFSET UNITYSDK_OFFSET(0xCBA1870)
 
-inline static constexpr unsigned int NDHHBHFFIIK___c_TypeDefinitionIndex = 79414;
+inline static constexpr unsigned int NDHHBHFFIIK___c_TypeDefinitionIndex = 80659;
 
 	class NDHHBHFFIIK___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_3<::NDHHBHFFIIK*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>** StaticGet___9__9_1()
-		{
-			return (::System::Action_3<::NDHHBHFFIIK*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x253C0);
-		}
-
 		static ::System::Action_3<::NDHHBHFFIIK*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>** StaticGet___9__9_0()
 		{
-			return (::System::Action_3<::NDHHBHFFIIK*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x253C8);
+			return (::System::Action_3<::NDHHBHFFIIK*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24420);
+		}
+
+		static ::System::Action_3<::NDHHBHFFIIK*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>** StaticGet___9__9_1()
+		{
+			return (::System::Action_3<::NDHHBHFFIIK*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24428);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x253D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24430);
 		}
 
 		static ::System::Void _cctor()

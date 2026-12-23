@@ -3,11 +3,11 @@
 #include "unitysdk/Sofa/Core/ObservableObject.h"
 class OBJANKHLNGO;
 
-#define SOFA_BASEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xF493A80)
+#define SOFA_BASEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xFE68A70)
 
 namespace Sofa
 {
-	inline static constexpr unsigned int BaseViewModel_TypeDefinitionIndex = 50775;
+	inline static constexpr unsigned int BaseViewModel_TypeDefinitionIndex = 51638;
 
 	class BaseViewModel : public ::Sofa::Core::ObservableObject
 	{

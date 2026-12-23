@@ -4,21 +4,21 @@
 class BCIKJINCAFN;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define AGCABCEELIM_BMENMEPDLLF_OFFSET UNITYSDK_OFFSET(0xD5DBAA0)
-#define AGCABCEELIM_CTOR_OFFSET UNITYSDK_OFFSET(0xD5DBA80)
-#define AGCABCEELIM_GPLLONMEDAC_OFFSET UNITYSDK_OFFSET(0xD5DBDD0)
-#define AGCABCEELIM_KDAOJADMNNA_OFFSET UNITYSDK_OFFSET(0xD5DBF70)
-#define AGCABCEELIM_NHJOOJJLMPH_OFFSET UNITYSDK_OFFSET(0xD5DBE50)
+#define AGCABCEELIM_BMENMEPDLLF_OFFSET UNITYSDK_OFFSET(0xF55A2D0)
+#define AGCABCEELIM_CTOR_OFFSET UNITYSDK_OFFSET(0xF55A2B0)
+#define AGCABCEELIM_GPLLONMEDAC_OFFSET UNITYSDK_OFFSET(0xF55A600)
+#define AGCABCEELIM_KDAOJADMNNA_OFFSET UNITYSDK_OFFSET(0xF55A7A0)
+#define AGCABCEELIM_NHJOOJJLMPH_OFFSET UNITYSDK_OFFSET(0xF55A680)
 
-inline static constexpr unsigned int AGCABCEELIM_TypeDefinitionIndex = 80060;
+inline static constexpr unsigned int AGCABCEELIM_TypeDefinitionIndex = 81641;
 
 	class AGCABCEELIM : public ::CNBNJLFNHKG
 	{
 	public:
-		::BCIKJINCAFN* AONGLKNKJNA; // 0x10
-		::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* KDINDMBLOAF; // 0x18
-		::BCIKJINCAFN* MNCBELIGINF; // 0x20
-		::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* GKGOPMJCPKA; // 0x28
+		::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* KDINDMBLOAF; // 0x10
+		::BCIKJINCAFN* MNCBELIGINF; // 0x18
+		::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* GKGOPMJCPKA; // 0x20
+		::BCIKJINCAFN* AONGLKNKJNA; // 0x28
 		::System::Boolean EAJGOMHBONN; // 0x30
 		::System::Void _ctor(::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* a1, ::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* a2, ::BCIKJINCAFN* a3, ::BCIKJINCAFN* a4, ::System::Boolean a5)
 		{

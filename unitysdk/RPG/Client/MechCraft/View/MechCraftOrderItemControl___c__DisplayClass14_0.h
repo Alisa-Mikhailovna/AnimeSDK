@@ -5,19 +5,19 @@ namespace RPG::Client::MechCraft::View { class MechCraftOrderItemControl; }
 namespace RPG::Client::MechCraft::ViewModel { class MechCraftOrderItemViewModel; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTORDERITEMCONTROL___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0DC3E0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTORDERITEMCONTROL___C__DISPLAYCLASS14_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xE0DCAC0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTORDERITEMCONTROL___C__DISPLAYCLASS14_0___REFRESH_B__1_OFFSET UNITYSDK_OFFSET(0xE0DCC10)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTORDERITEMCONTROL___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA607F0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTORDERITEMCONTROL___C__DISPLAYCLASS14_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xEA60ED0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTORDERITEMCONTROL___C__DISPLAYCLASS14_0___REFRESH_B__1_OFFSET UNITYSDK_OFFSET(0xEA61020)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftOrderItemControl___c__DisplayClass14_0_TypeDefinitionIndex = 82792;
+	inline static constexpr unsigned int MechCraftOrderItemControl___c__DisplayClass14_0_TypeDefinitionIndex = 84700;
 
 	class MechCraftOrderItemControl___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::MechCraft::ViewModel::MechCraftOrderItemViewModel* vm; // 0x10
-		::RPG::Client::MechCraft::View::MechCraftOrderItemControl* __4__this; // 0x18
+		::RPG::Client::MechCraft::View::MechCraftOrderItemControl* __4__this; // 0x10
+		::RPG::Client::MechCraft::ViewModel::MechCraftOrderItemViewModel* vm; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTORDERITEMCONTROL___C__DISPLAYCLASS14_0_CTOR_OFFSET))(this);

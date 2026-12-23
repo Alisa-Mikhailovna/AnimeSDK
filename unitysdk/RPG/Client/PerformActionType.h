@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PerformActionType_TypeDefinitionIndex = 72059;
+	inline static constexpr unsigned int PerformActionType_TypeDefinitionIndex = 73272;
 
 	enum class PerformActionType : ::System::Int32
 	{

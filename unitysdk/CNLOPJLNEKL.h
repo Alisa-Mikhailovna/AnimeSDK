@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFloorCustomString; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CNLOPJLNEKL_CTOR_OFFSET UNITYSDK_OFFSET(0xE5F1BB0)
-#define CNLOPJLNEKL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE5F1BE0)
+#define CNLOPJLNEKL_CTOR_OFFSET UNITYSDK_OFFSET(0xEFFC190)
+#define CNLOPJLNEKL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEFFC1C0)
 
-inline static constexpr unsigned int CNLOPJLNEKL_TypeDefinitionIndex = 53666;
+inline static constexpr unsigned int CNLOPJLNEKL_TypeDefinitionIndex = 54794;
 
 	class CNLOPJLNEKL
 	{

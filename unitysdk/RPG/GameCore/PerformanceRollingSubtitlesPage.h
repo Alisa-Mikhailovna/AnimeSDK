@@ -8,12 +8,12 @@ namespace RPG::GameCore { class PerformanceRollingSubtitlesFullScreenEffectParam
 namespace RPG::GameCore { class PerformanceRollingSubtitlesPage; }
 namespace RPG::GameCore { class PerformanceRollingSubtitlesScrollEffectParam; }
 
-#define RPG_GAMECORE_PERFORMANCEROLLINGSUBTITLESPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB1C3B0)
-#define RPG_GAMECORE_PERFORMANCEROLLINGSUBTITLESPAGE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB1C210)
+#define RPG_GAMECORE_PERFORMANCEROLLINGSUBTITLESPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C6A20)
+#define RPG_GAMECORE_PERFORMANCEROLLINGSUBTITLESPAGE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9C6880)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceRollingSubtitlesPage_TypeDefinitionIndex = 24870;
+	inline static constexpr unsigned int PerformanceRollingSubtitlesPage_TypeDefinitionIndex = 25522;
 
 	class PerformanceRollingSubtitlesPage : public ::RPG::GameCore::JsonConfig
 	{

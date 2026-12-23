@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int ActiveSkillDescShowMode_TypeDefinitionIndex = 84764;
+	inline static constexpr unsigned int ActiveSkillDescShowMode_TypeDefinitionIndex = 87436;
 
 	enum class ActiveSkillDescShowMode : ::System::Int32
 	{

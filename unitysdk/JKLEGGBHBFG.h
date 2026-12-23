@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTutorialFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JKLEGGBHBFG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA47E10)
-#define JKLEGGBHBFG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA47E40)
+#define JKLEGGBHBFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC134B40)
+#define JKLEGGBHBFG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC134B70)
 
-inline static constexpr unsigned int JKLEGGBHBFG_TypeDefinitionIndex = 59227;
+inline static constexpr unsigned int JKLEGGBHBFG_TypeDefinitionIndex = 60359;
 
 	class JKLEGGBHBFG
 	{

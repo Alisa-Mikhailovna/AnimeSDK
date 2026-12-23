@@ -3,10 +3,10 @@
 namespace RPG::Client { class RoadRashGameAbility_SlamCast; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DJLMBJDDMFL_CTOR_OFFSET UNITYSDK_OFFSET(0xFFBE0C0)
-#define DJLMBJDDMFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFBE0F0)
+#define DJLMBJDDMFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1102C7D0)
+#define DJLMBJDDMFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1102C800)
 
-inline static constexpr unsigned int DJLMBJDDMFL_TypeDefinitionIndex = 59664;
+inline static constexpr unsigned int DJLMBJDDMFL_TypeDefinitionIndex = 60798;
 
 	class DJLMBJDDMFL
 	{

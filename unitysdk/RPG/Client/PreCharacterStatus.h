@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PreCharacterStatus_TypeDefinitionIndex = 68640;
+	inline static constexpr unsigned int PreCharacterStatus_TypeDefinitionIndex = 69841;
 
 	enum class PreCharacterStatus : ::System::UInt32
 	{

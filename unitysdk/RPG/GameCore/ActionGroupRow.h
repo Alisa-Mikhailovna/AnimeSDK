@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActionGroupRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIONGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E554080)
-#define RPG_GAMECORE_ACTIONGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E553860)
+#define RPG_GAMECORE_ACTIONGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3EEA60)
+#define RPG_GAMECORE_ACTIONGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3EE240)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActionGroupRow_TypeDefinitionIndex = 13972;
+	inline static constexpr unsigned int ActionGroupRow_TypeDefinitionIndex = 14338;
 
 	class ActionGroupRow : public ::System::Object
 	{
 	public:
-		::System::String* XboxImagePath; // 0x10
-		::System::String* FranceKeyMouseImagePath; // 0x18
-		::Il2CppArray<::System::String*>* ActionListForOr; // 0x20
-		::Il2CppArray<::System::String*>* ActionListForAnd; // 0x28
-		::System::String* ActionName; // 0x30
-		::System::String* KeyMouseImagePath; // 0x38
-		::System::String* GermanyKeyMouseImagePath; // 0x40
-		::System::String* ActionGroupName; // 0x48
-		::System::String* PsImagePath; // 0x50
+		::System::String* ActionName; // 0x10
+		::System::String* KeyMouseImagePath; // 0x18
+		::System::String* XboxImagePath; // 0x20
+		::System::String* GermanyKeyMouseImagePath; // 0x28
+		::System::String* PsImagePath; // 0x30
+		::Il2CppArray<::System::String*>* ActionListForAnd; // 0x38
+		::System::String* FranceKeyMouseImagePath; // 0x40
+		::Il2CppArray<::System::String*>* ActionListForOr; // 0x48
+		::System::String* ActionGroupName; // 0x50
 		::RPG::Client::TextID ActionGroupTextmapID; // 0x58
 		::System::Void _ctor()
 		{

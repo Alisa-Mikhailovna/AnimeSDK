@@ -34,7 +34,7 @@ namespace ZenFulcrum::VR::OpenVRBinding { class IVRApplications__SetDefaultAppli
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int IVRApplications_TypeDefinitionIndex = 39881;
+	inline static constexpr unsigned int IVRApplications_TypeDefinitionIndex = 40540;
 
 	struct alignas(8) IVRApplications
 	{

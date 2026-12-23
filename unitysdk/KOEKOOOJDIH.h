@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RecordCameraRootPos; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KOEKOOOJDIH_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE59E0)
-#define KOEKOOOJDIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDE5A10)
+#define KOEKOOOJDIH_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F72A0)
+#define KOEKOOOJDIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4F72D0)
 
-inline static constexpr unsigned int KOEKOOOJDIH_TypeDefinitionIndex = 56462;
+inline static constexpr unsigned int KOEKOOOJDIH_TypeDefinitionIndex = 57591;
 
 	class KOEKOOOJDIH
 	{

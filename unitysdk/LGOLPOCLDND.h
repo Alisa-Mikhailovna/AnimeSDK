@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class GridFightShowTraitEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGOLPOCLDND_CTOR_OFFSET UNITYSDK_OFFSET(0xBF34AF0)
-#define LGOLPOCLDND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF34B20)
+#define LGOLPOCLDND_CTOR_OFFSET UNITYSDK_OFFSET(0xC6934F0)
+#define LGOLPOCLDND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC693520)
 
-inline static constexpr unsigned int LGOLPOCLDND_TypeDefinitionIndex = 59396;
+inline static constexpr unsigned int LGOLPOCLDND_TypeDefinitionIndex = 60530;
 
 	class LGOLPOCLDND
 	{

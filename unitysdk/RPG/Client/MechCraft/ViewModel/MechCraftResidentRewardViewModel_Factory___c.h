@@ -5,25 +5,25 @@ namespace RPG::Client { class QuestData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTRESIDENTREWARDVIEWMODEL_FACTORY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE113DE0)
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTRESIDENTREWARDVIEWMODEL_FACTORY___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE113E20)
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTRESIDENTREWARDVIEWMODEL_FACTORY___C__CREATE_B__8_0_OFFSET UNITYSDK_OFFSET(0xE113E30)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTRESIDENTREWARDVIEWMODEL_FACTORY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEAC6570)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTRESIDENTREWARDVIEWMODEL_FACTORY___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEAC65B0)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTRESIDENTREWARDVIEWMODEL_FACTORY___C__CREATE_B__8_0_OFFSET UNITYSDK_OFFSET(0xEAC65C0)
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftResidentRewardViewModel_Factory___c_TypeDefinitionIndex = 82466;
+	inline static constexpr unsigned int MechCraftResidentRewardViewModel_Factory___c_TypeDefinitionIndex = 84376;
 
 	class MechCraftResidentRewardViewModel_Factory___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>** StaticGet___9__8_0()
-		{
-			return (::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.MechCraft.ViewModel", "<>c")->GetStaticField(0x66D90);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.MechCraft.ViewModel", "<>c")->GetStaticField(0x66D98);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.MechCraft.ViewModel", "<>c")->GetStaticField(0x626A0);
+		}
+
+		static ::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>** StaticGet___9__8_0()
+		{
+			return (::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.MechCraft.ViewModel", "<>c")->GetStaticField(0x626A8);
 		}
 
 		static ::System::Void _cctor()

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HDIFJLMFKLF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC82790)
+#define HDIFJLMFKLF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF37A0)
 
-inline static constexpr unsigned int HDIFJLMFKLF_TypeDefinitionIndex = 44342;
+inline static constexpr unsigned int HDIFJLMFKLF_TypeDefinitionIndex = 45000;
 
 	class HDIFJLMFKLF : public ::System::Object
 	{

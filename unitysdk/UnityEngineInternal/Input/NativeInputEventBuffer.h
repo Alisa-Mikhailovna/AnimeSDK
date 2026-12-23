@@ -3,7 +3,7 @@
 
 namespace UnityEngineInternal::Input
 {
-	inline static constexpr unsigned int NativeInputEventBuffer_TypeDefinitionIndex = 5799;
+	inline static constexpr unsigned int NativeInputEventBuffer_TypeDefinitionIndex = 5812;
 
 	struct alignas(8) NativeInputEventBuffer
 	{

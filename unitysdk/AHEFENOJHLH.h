@@ -8,27 +8,26 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AHEFENOJHLH_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xF13C940)
-#define AHEFENOJHLH_CTOR_OFFSET UNITYSDK_OFFSET(0xF13CDD0)
-#define AHEFENOJHLH_DNHFCKDIFBC_OFFSET UNITYSDK_OFFSET(0xF13C8B0)
-#define AHEFENOJHLH_GET_AVATAR_OFFSET UNITYSDK_OFFSET(0xF13C890)
-#define AHEFENOJHLH_GET_IDENTIFIER_OFFSET UNITYSDK_OFFSET(0xF13C860)
-#define AHEFENOJHLH_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xF13CBE0)
-#define AHEFENOJHLH_PABKEMGJJAO_OFFSET UNITYSDK_OFFSET(0xF13CCE0)
-#define AHEFENOJHLH_SET_AVATAR_OFFSET UNITYSDK_OFFSET(0xF13C8A0)
-#define AHEFENOJHLH_SET_IDENTIFIER_OFFSET UNITYSDK_OFFSET(0xF13C880)
+#define AHEFENOJHLH_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xF583ED0)
+#define AHEFENOJHLH_CTOR_OFFSET UNITYSDK_OFFSET(0xF584360)
+#define AHEFENOJHLH_DNHFCKDIFBC_OFFSET UNITYSDK_OFFSET(0xF583E40)
+#define AHEFENOJHLH_GET_AVATAR_OFFSET UNITYSDK_OFFSET(0xF583E20)
+#define AHEFENOJHLH_GET_IDENTIFIER_OFFSET UNITYSDK_OFFSET(0xF583DF0)
+#define AHEFENOJHLH_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xF584170)
+#define AHEFENOJHLH_PABKEMGJJAO_OFFSET UNITYSDK_OFFSET(0xF584270)
+#define AHEFENOJHLH_SET_AVATAR_OFFSET UNITYSDK_OFFSET(0xF583E30)
+#define AHEFENOJHLH_SET_IDENTIFIER_OFFSET UNITYSDK_OFFSET(0xF583E10)
 
-inline static constexpr unsigned int AHEFENOJHLH_TypeDefinitionIndex = 64003;
+inline static constexpr unsigned int AHEFENOJHLH_TypeDefinitionIndex = 65180;
 
 	class AHEFENOJHLH : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::Type*, ::AEMKMKIBMEE*>* ONOKAJIHCBO; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* AMJBJGDBBDA; // 0x18
-		::RPG::AvatarSystem::Avatar* _Avatar_k__BackingField; // 0x20
-		::System::Boolean EPBPJGGDJKC; // 0x28
-		::System::Byte _padding0[0x3];
-		::AHHNGJGLOKA _Identifier_k__BackingField; // 0x2C
+		::RPG::AvatarSystem::Avatar* _Avatar_k__BackingField; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Type*, ::AEMKMKIBMEE*>* ONOKAJIHCBO; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* AMJBJGDBBDA; // 0x20
+		::AHHNGJGLOKA _Identifier_k__BackingField; // 0x28
+		::System::Boolean EPBPJGGDJKC; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AHEFENOJHLH_CTOR_OFFSET))(this);

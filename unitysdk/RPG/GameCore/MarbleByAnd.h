@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleByAnd; }
 namespace RPG::GameCore { class MarblePredicateConfig; }
 
-#define RPG_GAMECORE_MARBLEBYAND_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA52820)
-#define RPG_GAMECORE_MARBLEBYAND_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA52830)
-#define RPG_GAMECORE_MARBLEBYAND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA527D0)
+#define RPG_GAMECORE_MARBLEBYAND_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8FCC80)
+#define RPG_GAMECORE_MARBLEBYAND_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8FCC90)
+#define RPG_GAMECORE_MARBLEBYAND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8FCC30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleByAnd_TypeDefinitionIndex = 17040;
+	inline static constexpr unsigned int MarbleByAnd_TypeDefinitionIndex = 17655;
 
 	class MarbleByAnd : public ::RPG::GameCore::MarblePredicateConfig
 	{

@@ -4,9 +4,9 @@
 class AJHPHMDACGG;
 class CPGHDGPPBJH;
 
-#define JNFIJJCDLDO_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA92D0)
+#define JNFIJJCDLDO_CTOR_OFFSET UNITYSDK_OFFSET(0xC19A820)
 
-inline static constexpr unsigned int JNFIJJCDLDO_TypeDefinitionIndex = 83339;
+inline static constexpr unsigned int JNFIJJCDLDO_TypeDefinitionIndex = 85266;
 
 	class JNFIJJCDLDO : public ::System::Object
 	{

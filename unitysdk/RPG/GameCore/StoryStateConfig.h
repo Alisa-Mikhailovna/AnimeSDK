@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StoryStateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STORYSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDD8970)
-#define RPG_GAMECORE_STORYSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDD87D0)
+#define RPG_GAMECORE_STORYSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC83520)
+#define RPG_GAMECORE_STORYSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC83380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StoryStateConfig_TypeDefinitionIndex = 16548;
+	inline static constexpr unsigned int StoryStateConfig_TypeDefinitionIndex = 16979;
 
 	class StoryStateConfig : public ::RPG::GameCore::JsonConfig
 	{

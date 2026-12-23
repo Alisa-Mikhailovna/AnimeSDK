@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/MVector3.h"
 #include "unitysdk/System/Object.h"
 
-#define GCHKMEONAHE_CTOR_OFFSET UNITYSDK_OFFSET(0x168A7D20)
+#define GCHKMEONAHE_CTOR_OFFSET UNITYSDK_OFFSET(0x173EF7D0)
 
-inline static constexpr unsigned int GCHKMEONAHE_TypeDefinitionIndex = 57133;
+inline static constexpr unsigned int GCHKMEONAHE_TypeDefinitionIndex = 58264;
 
 	class GCHKMEONAHE : public ::System::Object
 	{

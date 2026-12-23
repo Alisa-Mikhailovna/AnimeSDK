@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ADHKPAMIMPF_TypeDefinitionIndex = 75229;
+inline static constexpr unsigned int ADHKPAMIMPF_TypeDefinitionIndex = 76461;
 
 	class ADHKPAMIMPF
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftChipMoldFilterTabType_TypeDefinitionIndex = 82299;
+	inline static constexpr unsigned int MechCraftChipMoldFilterTabType_TypeDefinitionIndex = 84210;
 
 	enum class MechCraftChipMoldFilterTabType : ::System::Int32
 	{

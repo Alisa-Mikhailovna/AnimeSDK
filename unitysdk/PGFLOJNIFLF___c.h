@@ -4,18 +4,18 @@
 class PGFLOJNIFLF;
 namespace System { class Object; }
 
-#define PGFLOJNIFLF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1FC120)
-#define PGFLOJNIFLF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1FC150)
-#define PGFLOJNIFLF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F1FC160)
+#define PGFLOJNIFLF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200C41F0)
+#define PGFLOJNIFLF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200C4220)
+#define PGFLOJNIFLF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x200C4230)
 
-inline static constexpr unsigned int PGFLOJNIFLF___c_TypeDefinitionIndex = 31705;
+inline static constexpr unsigned int PGFLOJNIFLF___c_TypeDefinitionIndex = 32463;
 
 	class PGFLOJNIFLF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33F00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1AF60);
 		}
 
 		static ::System::Void _cctor()

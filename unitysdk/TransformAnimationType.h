@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int TransformAnimationType_TypeDefinitionIndex = 48174;
+inline static constexpr unsigned int TransformAnimationType_TypeDefinitionIndex = 49020;
 
 	enum class TransformAnimationType : ::System::Int32
 	{

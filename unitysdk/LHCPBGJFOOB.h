@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSkillLevel; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LHCPBGJFOOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBF405C0)
-#define LHCPBGJFOOB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF405F0)
+#define LHCPBGJFOOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC69DEB0)
+#define LHCPBGJFOOB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC69DEE0)
 
-inline static constexpr unsigned int LHCPBGJFOOB_TypeDefinitionIndex = 55731;
+inline static constexpr unsigned int LHCPBGJFOOB_TypeDefinitionIndex = 56860;
 
 	class LHCPBGJFOOB
 	{

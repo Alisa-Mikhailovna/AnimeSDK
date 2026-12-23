@@ -7,16 +7,16 @@ namespace RPG::Client { class ClockParkAttributeItem; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4DFA00)
-#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD4DF390)
-#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_GET_ATTRIBUTEITEMSDICT_OFFSET UNITYSDK_OFFSET(0xD4DF9E0)
-#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_INIT_OFFSET UNITYSDK_OFFSET(0xD4DF3A0)
-#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_SET_ATTRIBUTEITEMSDICT_OFFSET UNITYSDK_OFFSET(0xD4DF9F0)
-#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_SYNC_OFFSET UNITYSDK_OFFSET(0xD4DF8B0)
+#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE1AE50)
+#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDE1A7E0)
+#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_GET_ATTRIBUTEITEMSDICT_OFFSET UNITYSDK_OFFSET(0xDE1AE30)
+#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_INIT_OFFSET UNITYSDK_OFFSET(0xDE1A7F0)
+#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_SET_ATTRIBUTEITEMSDICT_OFFSET UNITYSDK_OFFSET(0xDE1AE40)
+#define RPG_CLIENT_CLOCKPARKATTRIBUTEINFO_SYNC_OFFSET UNITYSDK_OFFSET(0xDE1AD00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ClockParkAttributeInfo_TypeDefinitionIndex = 62868;
+	inline static constexpr unsigned int ClockParkAttributeInfo_TypeDefinitionIndex = 64044;
 
 	class ClockParkAttributeInfo : public ::System::Object
 	{
@@ -24,7 +24,7 @@ namespace RPG::Client
 		::System::Collections::Generic::Dictionary_2<::RPG::Client::ClockParkAttributeType, ::RPG::Client::ClockParkAttributeItem*>* _AttributeItemsDict_k__BackingField; // 0x10
 		static ::System::Collections::Generic::List_1<::RPG::Client::ClockParkAttributeType>** StaticGet_AttributeTypeList()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::Client::ClockParkAttributeType>**)UnitySDK::FromName("RPG.Client", "ClockParkAttributeInfo")->GetStaticField(0x16780);
+			return (::System::Collections::Generic::List_1<::RPG::Client::ClockParkAttributeType>**)UnitySDK::FromName("RPG.Client", "ClockParkAttributeInfo")->GetStaticField(0x20160);
 		}
 
 		::System::Void _ctor()

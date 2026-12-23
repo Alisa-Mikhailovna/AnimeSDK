@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { class Promise; }
 
-#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMECONTEXT___C__DISPLAYCLASS15_5_CTOR_OFFSET UNITYSDK_OFFSET(0xD3A3600)
-#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMECONTEXT___C__DISPLAYCLASS15_5___INITPHASE_B__5_OFFSET UNITYSDK_OFFSET(0xD3A4160)
+#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMECONTEXT___C__DISPLAYCLASS15_5_CTOR_OFFSET UNITYSDK_OFFSET(0xDC8E890)
+#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMECONTEXT___C__DISPLAYCLASS15_5___INITPHASE_B__5_OFFSET UNITYSDK_OFFSET(0xDC8F3F0)
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int ChenLingBattleGameContext___c__DisplayClass15_5_TypeDefinitionIndex = 78563;
+	inline static constexpr unsigned int ChenLingBattleGameContext___c__DisplayClass15_5_TypeDefinitionIndex = 79808;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5>
 	class ChenLingBattleGameContext___c__DisplayClass15_5 : public ::System::Object
 	{
 	public:

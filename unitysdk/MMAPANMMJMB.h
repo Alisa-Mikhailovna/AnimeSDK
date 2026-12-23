@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/Client/LogicStateType.h"
 namespace System { class Object; }
 
-inline static constexpr unsigned int MMAPANMMJMB_TypeDefinitionIndex = 68622;
+inline static constexpr unsigned int MMAPANMMJMB_TypeDefinitionIndex = 69814;
 
 	struct alignas(8) MMAPANMMJMB
 	{

@@ -3,17 +3,17 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define ADHIHGCOHME_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A1180)
+#define ADHIHGCOHME_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEF150)
 
-inline static constexpr unsigned int ADHIHGCOHME_TypeDefinitionIndex = 66324;
+inline static constexpr unsigned int ADHIHGCOHME_TypeDefinitionIndex = 67512;
 
 	class ADHIHGCOHME : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Object*>* Datas; // 0x10
 		::System::Int32 TotalNum; // 0x18
-		::System::Int32 Version; // 0x1C
-		::System::Int32 MaxFavourNum; // 0x20
+		::System::Int32 MaxFavourNum; // 0x1C
+		::System::Int32 Version; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ADHIHGCOHME_CTOR_OFFSET))(this);

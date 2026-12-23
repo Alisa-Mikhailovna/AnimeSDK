@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace UnityEngine::UI { class Text; }
 
-#define SRDEBUGGER_UI_OTHER_VERSIONTEXTBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x20014FD0)
-#define SRDEBUGGER_UI_OTHER_VERSIONTEXTBEHAVIOUR_START_OFFSET UNITYSDK_OFFSET(0x20014F00)
+#define SRDEBUGGER_UI_OTHER_VERSIONTEXTBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x20F105E0)
+#define SRDEBUGGER_UI_OTHER_VERSIONTEXTBEHAVIOUR_START_OFFSET UNITYSDK_OFFSET(0x20F10510)
 
 namespace SRDebugger::UI::Other
 {
-	inline static constexpr unsigned int VersionTextBehaviour_TypeDefinitionIndex = 38948;
+	inline static constexpr unsigned int VersionTextBehaviour_TypeDefinitionIndex = 39607;
 
 	class VersionTextBehaviour : public ::SRF::SRMonoBehaviourEx
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NihiluxElationUIType_TypeDefinitionIndex = 25107;
+	inline static constexpr unsigned int NihiluxElationUIType_TypeDefinitionIndex = 25764;
 
 	enum class NihiluxElationUIType : ::System::Int32
 	{

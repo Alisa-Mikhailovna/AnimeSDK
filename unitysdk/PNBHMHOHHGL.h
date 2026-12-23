@@ -4,15 +4,15 @@
 class PMDPEENJIHC;
 namespace System { class String; }
 
-#define PNBHMHOHHGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC65880)
+#define PNBHMHOHHGL_CTOR_OFFSET UNITYSDK_OFFSET(0xD490320)
 
-inline static constexpr unsigned int PNBHMHOHHGL_TypeDefinitionIndex = 66328;
+inline static constexpr unsigned int PNBHMHOHHGL_TypeDefinitionIndex = 67516;
 
 	class PNBHMHOHHGL : public ::System::Object
 	{
 	public:
-		::System::String* OpType; // 0x10
-		::System::String* ID; // 0x18
+		::System::String* ID; // 0x10
+		::System::String* OpType; // 0x18
 		::PMDPEENJIHC* Base; // 0x20
 		::System::Void _ctor()
 		{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class SerialBellsNoteConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_SERIALBELLSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9F410)
-#define RPG_GAMECORE_SERIALBELLSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9F240)
+#define RPG_GAMECORE_SERIALBELLSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB46760)
+#define RPG_GAMECORE_SERIALBELLSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB46590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SerialBellsConfig_TypeDefinitionIndex = 16545;
+	inline static constexpr unsigned int SerialBellsConfig_TypeDefinitionIndex = 16976;
 
 	class SerialBellsConfig : public ::RPG::GameCore::JsonConfig
 	{

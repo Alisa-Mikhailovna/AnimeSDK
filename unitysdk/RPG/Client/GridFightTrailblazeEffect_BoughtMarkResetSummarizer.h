@@ -4,12 +4,12 @@
 class AINFNFIDGFF;
 namespace RPG::Client { class GridFightTrailblazeEffect; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT_BOUGHTMARKRESETSUMMARIZER_CTOR_OFFSET UNITYSDK_OFFSET(0xDCB7E80)
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT_BOUGHTMARKRESETSUMMARIZER_UPDATESTAGE_OFFSET UNITYSDK_OFFSET(0xDCBAE70)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT_BOUGHTMARKRESETSUMMARIZER_CTOR_OFFSET UNITYSDK_OFFSET(0xE659220)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT_BOUGHTMARKRESETSUMMARIZER_UPDATESTAGE_OFFSET UNITYSDK_OFFSET(0xE65C140)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTrailblazeEffect_BoughtMarkResetSummarizer_TypeDefinitionIndex = 67274;
+	inline static constexpr unsigned int GridFightTrailblazeEffect_BoughtMarkResetSummarizer_TypeDefinitionIndex = 68466;
 
 	class GridFightTrailblazeEffect_BoughtMarkResetSummarizer : public ::RPG::Client::GridFightUpdateSummarizer
 	{

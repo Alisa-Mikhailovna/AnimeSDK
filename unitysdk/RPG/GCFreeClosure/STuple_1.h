@@ -3,7 +3,7 @@
 
 namespace RPG::GCFreeClosure
 {
-	inline static constexpr unsigned int STuple_1_TypeDefinitionIndex = 6534;
+	inline static constexpr unsigned int STuple_1_TypeDefinitionIndex = 6547;
 
 	template <typename T>
 	struct alignas(8) STuple_1

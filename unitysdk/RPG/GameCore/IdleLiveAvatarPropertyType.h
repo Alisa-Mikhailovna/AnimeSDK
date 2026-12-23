@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveAvatarPropertyType_TypeDefinitionIndex = 13933;
+	inline static constexpr unsigned int IdleLiveAvatarPropertyType_TypeDefinitionIndex = 14299;
 
 	enum class IdleLiveAvatarPropertyType : ::System::Int32
 	{

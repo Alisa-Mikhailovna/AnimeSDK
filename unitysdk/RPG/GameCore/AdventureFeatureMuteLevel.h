@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureFeatureMuteLevel_TypeDefinitionIndex = 58263;
+	inline static constexpr unsigned int AdventureFeatureMuteLevel_TypeDefinitionIndex = 59395;
 
 	enum class AdventureFeatureMuteLevel : ::System::Int32
 	{

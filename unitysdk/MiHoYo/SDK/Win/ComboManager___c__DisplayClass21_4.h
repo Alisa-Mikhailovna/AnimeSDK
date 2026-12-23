@@ -4,14 +4,13 @@
 namespace MiHoYo::SDK { class JSONNode; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_4_CTOR_OFFSET UNITYSDK_OFFSET(0x1CEB8C90)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_4__LOGIN_B__14_OFFSET UNITYSDK_OFFSET(0x1CEB92D0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_4_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCDFD60)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_4__LOGIN_B__8_OFFSET UNITYSDK_OFFSET(0x1DCE27B0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass21_4_TypeDefinitionIndex = 9429;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass21_4_TypeDefinitionIndex = 9540;
 
-	template <typename T1, typename T2, typename T3, typename T4>
 	class ComboManager___c__DisplayClass21_4 : public ::System::Object
 	{
 	public:
@@ -22,9 +21,9 @@ namespace MiHoYo::SDK::Win
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_4_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _Login_b__14()
+		::System::Void _Login_b__8()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_4__LOGIN_B__14_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_4__LOGIN_B__8_OFFSET))(this);
 		}
 
 	};

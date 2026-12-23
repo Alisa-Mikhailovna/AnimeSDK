@@ -3,7 +3,7 @@
 
 namespace RVO
 {
-	inline static constexpr unsigned int EAsyncNavMeshAgentPriority_TypeDefinitionIndex = 47065;
+	inline static constexpr unsigned int EAsyncNavMeshAgentPriority_TypeDefinitionIndex = 47894;
 
 	enum class EAsyncNavMeshAgentPriority : ::System::Int32
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IDMANGCKPFO_RegionStrategy_TypeDefinitionIndex = 62109;
+inline static constexpr unsigned int IDMANGCKPFO_RegionStrategy_TypeDefinitionIndex = 63270;
 
 	enum class IDMANGCKPFO_RegionStrategy : ::System::Int32
 	{

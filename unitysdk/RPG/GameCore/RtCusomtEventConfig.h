@@ -6,12 +6,12 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class RtCusomtEventConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_RTCUSOMTEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6BE00)
-#define RPG_GAMECORE_RTCUSOMTEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC6BC50)
+#define RPG_GAMECORE_RTCUSOMTEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB13E80)
+#define RPG_GAMECORE_RTCUSOMTEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB13CD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtCusomtEventConfig_TypeDefinitionIndex = 24656;
+	inline static constexpr unsigned int RtCusomtEventConfig_TypeDefinitionIndex = 25306;
 
 	class RtCusomtEventConfig : public ::RPG::GameCore::JsonConfig
 	{

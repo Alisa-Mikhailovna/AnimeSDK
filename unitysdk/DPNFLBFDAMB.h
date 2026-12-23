@@ -3,7 +3,7 @@
 class JDGOFBPECPM;
 namespace UnityEngine { class Transform; }
 
-inline static constexpr unsigned int DPNFLBFDAMB_TypeDefinitionIndex = 44329;
+inline static constexpr unsigned int DPNFLBFDAMB_TypeDefinitionIndex = 44987;
 
 	struct alignas(8) DPNFLBFDAMB
 	{

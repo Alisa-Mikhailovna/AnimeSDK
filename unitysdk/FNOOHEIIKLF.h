@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckFightFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FNOOHEIIKLF_CTOR_OFFSET UNITYSDK_OFFSET(0x16804880)
-#define FNOOHEIIKLF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x168048B0)
+#define FNOOHEIIKLF_CTOR_OFFSET UNITYSDK_OFFSET(0x17300800)
+#define FNOOHEIIKLF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17300830)
 
-inline static constexpr unsigned int FNOOHEIIKLF_TypeDefinitionIndex = 55662;
+inline static constexpr unsigned int FNOOHEIIKLF_TypeDefinitionIndex = 56791;
 
 	class FNOOHEIIKLF
 	{

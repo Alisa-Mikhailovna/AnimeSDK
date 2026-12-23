@@ -4,18 +4,18 @@
 class MOHAGOFLGAP;
 namespace System { class Object; }
 
-#define MOHAGOFLGAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDE4C70)
-#define MOHAGOFLGAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDE4CB0)
-#define MOHAGOFLGAP___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x1FDE4CC0)
+#define MOHAGOFLGAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CC9600)
+#define MOHAGOFLGAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CC9640)
+#define MOHAGOFLGAP___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x20CC9650)
 
-inline static constexpr unsigned int MOHAGOFLGAP___c_TypeDefinitionIndex = 26228;
+inline static constexpr unsigned int MOHAGOFLGAP___c_TypeDefinitionIndex = 26886;
 
 	class MOHAGOFLGAP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65650);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40770);
 		}
 
 		static ::System::Void _cctor()

@@ -6,12 +6,12 @@ namespace RPG::GameCore { class FiveDimEffectItem; }
 namespace RPG::GameCore { class FiveDimOneSidePassConfig; }
 namespace RPG::GameCore { class LittleGameEvent; }
 
-#define RPG_GAMECORE_FIVEDIMONESIDEPASSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DB110)
-#define RPG_GAMECORE_FIVEDIMONESIDEPASSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DB000)
+#define RPG_GAMECORE_FIVEDIMONESIDEPASSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F76FFA0)
+#define RPG_GAMECORE_FIVEDIMONESIDEPASSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F76FE90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimOneSidePassConfig_TypeDefinitionIndex = 18706;
+	inline static constexpr unsigned int FiveDimOneSidePassConfig_TypeDefinitionIndex = 19326;
 
 	class FiveDimOneSidePassConfig : public ::RPG::GameCore::JsonConfig
 	{

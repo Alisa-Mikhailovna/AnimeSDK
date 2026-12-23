@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int QTEData_FailActionType_TypeDefinitionIndex = 49302;
+	inline static constexpr unsigned int QTEData_FailActionType_TypeDefinitionIndex = 50162;
 
 	enum class QTEData_FailActionType : ::System::Int32
 	{

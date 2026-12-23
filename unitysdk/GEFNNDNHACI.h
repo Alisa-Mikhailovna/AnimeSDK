@@ -3,10 +3,10 @@
 #include "unitysdk/EJLNMFOPGOP.h"
 namespace System { class String; }
 
-#define GEFNNDNHACI_CTOR_OFFSET UNITYSDK_OFFSET(0x1690C100)
-#define GEFNNDNHACI_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x1690C060)
+#define GEFNNDNHACI_CTOR_OFFSET UNITYSDK_OFFSET(0x1745C550)
+#define GEFNNDNHACI_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x1745C4B0)
 
-inline static constexpr unsigned int GEFNNDNHACI_TypeDefinitionIndex = 74438;
+inline static constexpr unsigned int GEFNNDNHACI_TypeDefinitionIndex = 75649;
 
 	class GEFNNDNHACI : public ::EJLNMFOPGOP
 	{

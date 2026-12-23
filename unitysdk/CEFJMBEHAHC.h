@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtStackInvisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CEFJMBEHAHC_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F0940)
-#define CEFJMBEHAHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0F0970)
+#define CEFJMBEHAHC_CTOR_OFFSET UNITYSDK_OFFSET(0xDB104F0)
+#define CEFJMBEHAHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDB10520)
 
-inline static constexpr unsigned int CEFJMBEHAHC_TypeDefinitionIndex = 55071;
+inline static constexpr unsigned int CEFJMBEHAHC_TypeDefinitionIndex = 56200;
 
 	class CEFJMBEHAHC
 	{

@@ -5,12 +5,12 @@ namespace RPG::Client { class MainMissionData; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ALLEYMODULE___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCFB35F0)
-#define RPG_CLIENT_ALLEYMODULE___C__DISPLAYCLASS17_0__REFRESHALLMISSIONDATA_B__0_OFFSET UNITYSDK_OFFSET(0xCFCF280)
+#define RPG_CLIENT_ALLEYMODULE___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8A3AD0)
+#define RPG_CLIENT_ALLEYMODULE___C__DISPLAYCLASS17_0__REFRESHALLMISSIONDATA_B__0_OFFSET UNITYSDK_OFFSET(0xD8BF760)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AlleyModule___c__DisplayClass17_0_TypeDefinitionIndex = 63663;
+	inline static constexpr unsigned int AlleyModule___c__DisplayClass17_0_TypeDefinitionIndex = 64840;
 
 	class AlleyModule___c__DisplayClass17_0 : public ::System::Object
 	{

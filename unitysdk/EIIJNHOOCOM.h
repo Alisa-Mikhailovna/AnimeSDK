@@ -5,17 +5,17 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define EIIJNHOOCOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1640D740)
+#define EIIJNHOOCOM_CTOR_OFFSET UNITYSDK_OFFSET(0x16EC3050)
 
-inline static constexpr unsigned int EIIJNHOOCOM_TypeDefinitionIndex = 75405;
+inline static constexpr unsigned int EIIJNHOOCOM_TypeDefinitionIndex = 76639;
 
 	class EIIJNHOOCOM : public ::System::Object
 	{
 	public:
 		::System::String* OEDECKGEFEO; // 0x10
-		::System::String* PDJGEJNENIH; // 0x18
-		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x20
-		::System::String* ADMPOKJGIBH; // 0x28
+		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x18
+		::System::String* ADMPOKJGIBH; // 0x20
+		::System::String* PDJGEJNENIH; // 0x28
 		::System::Boolean GNDCCBNILML; // 0x30
 		::System::Byte _padding0[0x3];
 		::RPG::GameCore::BattleAlertType HNBJHDBMMNN; // 0x34

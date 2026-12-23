@@ -13,13 +13,13 @@ namespace RPG::GameCore { class FiveDimCameraObserveConfig; }
 namespace RPG::GameCore { class FiveDimCameraSimpleOverrideFollow; }
 namespace RPG::GameCore { class FiveDimVCameraBlendConfig; }
 
-#define RPG_GAMECORE_FIVEDIMBASECAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BD5A0)
-#define RPG_GAMECORE_FIVEDIMBASECAMERACONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8BD5D0)
-#define RPG_GAMECORE_FIVEDIMBASECAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8BD290)
+#define RPG_GAMECORE_FIVEDIMBASECAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7521C0)
+#define RPG_GAMECORE_FIVEDIMBASECAMERACONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F7521F0)
+#define RPG_GAMECORE_FIVEDIMBASECAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F751EB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimBaseCameraConfig_TypeDefinitionIndex = 18784;
+	inline static constexpr unsigned int FiveDimBaseCameraConfig_TypeDefinitionIndex = 19404;
 
 	class FiveDimBaseCameraConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

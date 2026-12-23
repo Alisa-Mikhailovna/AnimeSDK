@@ -8,51 +8,50 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Texture; }
 
-#define RPG_CUSTOMRP_PASSRTRES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDE2660)
-#define RPG_CUSTOMRP_PASSRTRES_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DDE1DE0)
-#define RPG_CUSTOMRP_PASSRTRES_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDE1DD0)
-#define RPG_CUSTOMRP_PASSRTRES_FIND_OFFSET UNITYSDK_OFFSET(0x1DDE2080)
-#define RPG_CUSTOMRP_PASSRTRES_GETRTID_OFFSET UNITYSDK_OFFSET(0x1DDE2600)
-#define RPG_CUSTOMRP_PASSRTRES_GETRT_OFFSET UNITYSDK_OFFSET(0x1DDE2450)
-#define RPG_CUSTOMRP_PASSRTRES_GET_1_OFFSET UNITYSDK_OFFSET(0x1DDDDF80)
-#define RPG_CUSTOMRP_PASSRTRES_GET_OFFSET UNITYSDK_OFFSET(0x1DDE1F30)
-#define RPG_CUSTOMRP_PASSRTRES_INIT_OFFSET UNITYSDK_OFFSET(0x1DDE2190)
-#define RPG_CUSTOMRP_PASSRTRES_ISEQUAL_1_OFFSET UNITYSDK_OFFSET(0x1DDE2390)
-#define RPG_CUSTOMRP_PASSRTRES_ISEQUAL_OFFSET UNITYSDK_OFFSET(0x1DDE2350)
-#define RPG_CUSTOMRP_PASSRTRES_ISVALID_OFFSET UNITYSDK_OFFSET(0x1DDE25B0)
-#define RPG_CUSTOMRP_PASSRTRES_RESETALL_OFFSET UNITYSDK_OFFSET(0x1DDE2270)
-#define RPG_CUSTOMRP_PASSRTRES_RESET_OFFSET UNITYSDK_OFFSET(0x1DDE1F20)
-#define RPG_CUSTOMRP_PASSRTRES_RTRELEASE_OFFSET UNITYSDK_OFFSET(0x1DDE2570)
-#define RPG_CUSTOMRP_PASSRTRES_SETTEX_OFFSET UNITYSDK_OFFSET(0x1DDDD0E0)
+#define RPG_CUSTOMRP_PASSRTRES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC4A350)
+#define RPG_CUSTOMRP_PASSRTRES_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EC49AD0)
+#define RPG_CUSTOMRP_PASSRTRES_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC49AC0)
+#define RPG_CUSTOMRP_PASSRTRES_FIND_OFFSET UNITYSDK_OFFSET(0x1EC49D70)
+#define RPG_CUSTOMRP_PASSRTRES_GETRTID_OFFSET UNITYSDK_OFFSET(0x1EC4A2F0)
+#define RPG_CUSTOMRP_PASSRTRES_GETRT_OFFSET UNITYSDK_OFFSET(0x1EC4A140)
+#define RPG_CUSTOMRP_PASSRTRES_GET_1_OFFSET UNITYSDK_OFFSET(0x1EC45C20)
+#define RPG_CUSTOMRP_PASSRTRES_GET_OFFSET UNITYSDK_OFFSET(0x1EC49C20)
+#define RPG_CUSTOMRP_PASSRTRES_INIT_OFFSET UNITYSDK_OFFSET(0x1EC49E80)
+#define RPG_CUSTOMRP_PASSRTRES_ISEQUAL_1_OFFSET UNITYSDK_OFFSET(0x1EC4A080)
+#define RPG_CUSTOMRP_PASSRTRES_ISEQUAL_OFFSET UNITYSDK_OFFSET(0x1EC4A040)
+#define RPG_CUSTOMRP_PASSRTRES_ISVALID_OFFSET UNITYSDK_OFFSET(0x1EC4A2A0)
+#define RPG_CUSTOMRP_PASSRTRES_RESETALL_OFFSET UNITYSDK_OFFSET(0x1EC49F60)
+#define RPG_CUSTOMRP_PASSRTRES_RESET_OFFSET UNITYSDK_OFFSET(0x1EC49C10)
+#define RPG_CUSTOMRP_PASSRTRES_RTRELEASE_OFFSET UNITYSDK_OFFSET(0x1EC4A260)
+#define RPG_CUSTOMRP_PASSRTRES_SETTEX_OFFSET UNITYSDK_OFFSET(0x1EC44D80)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PassRTRes_TypeDefinitionIndex = 38798;
+	inline static constexpr unsigned int PassRTRes_TypeDefinitionIndex = 39458;
 
 	class PassRTRes : public ::System::Object
 	{
 	public:
-		::System::Int32 index; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::CustomRP::RTIDHandle rtHandler; // 0x18
-		static ::System::Collections::Generic::List_1<::RPG::CustomRP::PassRTRes*>** StaticGet__InternalRTPool()
-		{
-			return (::System::Collections::Generic::List_1<::RPG::CustomRP::PassRTRes*>**)UnitySDK::FromName("RPG.CustomRP", "PassRTRes")->GetStaticField(0x2A620);
-		}
-
+		::RPG::CustomRP::RTIDHandle rtHandler; // 0x10
+		::System::Int32 index; // 0x48
 		static ::RPG::CustomRP::PassRTRes** StaticGet_CameraRT()
 		{
-			return (::RPG::CustomRP::PassRTRes**)UnitySDK::FromName("RPG.CustomRP", "PassRTRes")->GetStaticField(0x2A628);
+			return (::RPG::CustomRP::PassRTRes**)UnitySDK::FromName("RPG.CustomRP", "PassRTRes")->GetStaticField(0x2A90);
 		}
 
-		static ::System::Int32* StaticGet_NullTarget()
+		static ::System::Collections::Generic::List_1<::RPG::CustomRP::PassRTRes*>** StaticGet__InternalRTPool()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "PassRTRes")->GetStaticField(0x8980);
+			return (::System::Collections::Generic::List_1<::RPG::CustomRP::PassRTRes*>**)UnitySDK::FromName("RPG.CustomRP", "PassRTRes")->GetStaticField(0x2A98);
 		}
 
 		static ::System::Int32* StaticGet_CameraTarget()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "PassRTRes")->GetStaticField(0x8984);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "PassRTRes")->GetStaticField(0x2760);
+		}
+
+		static ::System::Int32* StaticGet_NullTarget()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "PassRTRes")->GetStaticField(0x2764);
 		}
 
 		::System::Void _ctor()

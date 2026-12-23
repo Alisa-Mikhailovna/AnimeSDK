@@ -4,14 +4,13 @@
 class MMKKGCAMKCK;
 namespace RPG::Client { class GridFightRole; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS49_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDB4EF50)
-#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS49_1__COMPAREWITHCURTEAM_B__1_OFFSET UNITYSDK_OFFSET(0xDB50650)
+#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS49_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D9020)
+#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS49_1__COMPAREWITHCURTEAM_B__1_OFFSET UNITYSDK_OFFSET(0xE4DA7C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameSession___c__DisplayClass49_1_TypeDefinitionIndex = 66416;
+	inline static constexpr unsigned int GridFightGameSession___c__DisplayClass49_1_TypeDefinitionIndex = 67604;
 
-	template <typename T>
 	class GridFightGameSession___c__DisplayClass49_1 : public ::System::Object
 	{
 	public:

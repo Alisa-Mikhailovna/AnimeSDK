@@ -12,11 +12,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AMPFPHCKIFP_CTOR_OFFSET UNITYSDK_OFFSET(0x166F5A90)
-#define AMPFPHCKIFP_DOMEMPAEEKD_OFFSET UNITYSDK_OFFSET(0x166F6320)
-#define AMPFPHCKIFP_MJFKHPEKPBP_OFFSET UNITYSDK_OFFSET(0x166F5B40)
+#define AMPFPHCKIFP_CTOR_OFFSET UNITYSDK_OFFSET(0x170A9CA0)
+#define AMPFPHCKIFP_DOMEMPAEEKD_OFFSET UNITYSDK_OFFSET(0x170AA530)
+#define AMPFPHCKIFP_MJFKHPEKPBP_OFFSET UNITYSDK_OFFSET(0x170A9D50)
 
-inline static constexpr unsigned int AMPFPHCKIFP_TypeDefinitionIndex = 83885;
+inline static constexpr unsigned int AMPFPHCKIFP_TypeDefinitionIndex = 85812;
 
 	class AMPFPHCKIFP : public ::System::Object
 	{

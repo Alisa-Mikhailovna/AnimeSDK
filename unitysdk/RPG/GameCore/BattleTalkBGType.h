@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleTalkBGType_TypeDefinitionIndex = 25221;
+	inline static constexpr unsigned int BattleTalkBGType_TypeDefinitionIndex = 25878;
 
 	enum class BattleTalkBGType : ::System::Int32
 	{

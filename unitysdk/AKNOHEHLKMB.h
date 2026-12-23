@@ -4,16 +4,16 @@
 class AKNOHEHLKMB;
 class FCOEMCEDLNL;
 
-#define AKNOHEHLKMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE7FD70)
-#define AKNOHEHLKMB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE7FB90)
+#define AKNOHEHLKMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE9D70)
+#define AKNOHEHLKMB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECE9B90)
 
-inline static constexpr unsigned int AKNOHEHLKMB_TypeDefinitionIndex = 15490;
+inline static constexpr unsigned int AKNOHEHLKMB_TypeDefinitionIndex = 15860;
 
 	class AKNOHEHLKMB : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* LDCJONHGDAN; // 0x10
-		::Il2CppArray<::System::UInt32>* PBLPLDJKPEI; // 0x18
+		::Il2CppArray<::System::UInt32>* PBLPLDJKPEI; // 0x10
+		::Il2CppArray<::System::UInt32>* LDCJONHGDAN; // 0x18
 		::System::UInt32 BOKJJKFCFME; // 0x20
 		::System::UInt32 OFLMIGOHDDF; // 0x24
 		::System::Void _ctor()

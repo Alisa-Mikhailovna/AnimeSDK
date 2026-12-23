@@ -4,18 +4,18 @@
 class KNEJEHOOFGI;
 namespace System { class Object; }
 
-#define KNEJEHOOFGI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBDDD20)
-#define KNEJEHOOFGI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBDDD60)
-#define KNEJEHOOFGI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FBDDD70)
+#define KNEJEHOOFGI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AB9C70)
+#define KNEJEHOOFGI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AB9CB0)
+#define KNEJEHOOFGI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20AB9CC0)
 
-inline static constexpr unsigned int KNEJEHOOFGI___c_TypeDefinitionIndex = 33832;
+inline static constexpr unsigned int KNEJEHOOFGI___c_TypeDefinitionIndex = 34590;
 
 	class KNEJEHOOFGI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C920);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4730);
 		}
 
 		static ::System::Void _cctor()

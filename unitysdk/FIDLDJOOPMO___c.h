@@ -4,18 +4,18 @@
 class FIDLDJOOPMO;
 namespace System { class Object; }
 
-#define FIDLDJOOPMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F69C720)
-#define FIDLDJOOPMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69C750)
-#define FIDLDJOOPMO___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F69C760)
+#define FIDLDJOOPMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2056DA50)
+#define FIDLDJOOPMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2056DA80)
+#define FIDLDJOOPMO___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x2056DA90)
 
-inline static constexpr unsigned int FIDLDJOOPMO___c_TypeDefinitionIndex = 25921;
+inline static constexpr unsigned int FIDLDJOOPMO___c_TypeDefinitionIndex = 26579;
 
 	class FIDLDJOOPMO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x444E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51170);
 		}
 
 		static ::System::Void _cctor()

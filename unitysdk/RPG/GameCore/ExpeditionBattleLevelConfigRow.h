@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ExpeditionBattleLevelConfigRow; }
 
-#define RPG_GAMECORE_EXPEDITIONBATTLELEVELCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E89B980)
-#define RPG_GAMECORE_EXPEDITIONBATTLELEVELCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E89B860)
+#define RPG_GAMECORE_EXPEDITIONBATTLELEVELCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F730770)
+#define RPG_GAMECORE_EXPEDITIONBATTLELEVELCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F730650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionBattleLevelConfigRow_TypeDefinitionIndex = 11497;
+	inline static constexpr unsigned int ExpeditionBattleLevelConfigRow_TypeDefinitionIndex = 11860;
 
 	class ExpeditionBattleLevelConfigRow : public ::System::Object
 	{

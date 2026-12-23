@@ -4,18 +4,18 @@
 class MCJANHINPDO;
 namespace System { class Object; }
 
-#define MCJANHINPDO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD43AD0)
-#define MCJANHINPDO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD43B10)
-#define MCJANHINPDO___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FD43B20)
+#define MCJANHINPDO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C245C0)
+#define MCJANHINPDO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C24600)
+#define MCJANHINPDO___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20C24610)
 
-inline static constexpr unsigned int MCJANHINPDO___c_TypeDefinitionIndex = 33332;
+inline static constexpr unsigned int MCJANHINPDO___c_TypeDefinitionIndex = 34090;
 
 	class MCJANHINPDO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4EC00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2DD40);
 		}
 
 		static ::System::Void _cctor()

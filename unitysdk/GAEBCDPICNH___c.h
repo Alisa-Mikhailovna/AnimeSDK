@@ -4,18 +4,18 @@
 class GAEBCDPICNH;
 namespace System { class Object; }
 
-#define GAEBCDPICNH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F705E30)
-#define GAEBCDPICNH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F705E70)
-#define GAEBCDPICNH___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F705E80)
+#define GAEBCDPICNH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205D7950)
+#define GAEBCDPICNH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205D7990)
+#define GAEBCDPICNH___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x205D79A0)
 
-inline static constexpr unsigned int GAEBCDPICNH___c_TypeDefinitionIndex = 26680;
+inline static constexpr unsigned int GAEBCDPICNH___c_TypeDefinitionIndex = 27338;
 
 	class GAEBCDPICNH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53A30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60300);
 		}
 
 		static ::System::Void _cctor()

@@ -5,16 +5,16 @@
 class DDBILBLIOGP;
 class FCOEMCEDLNL;
 
-#define DDBILBLIOGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEB6560)
-#define DDBILBLIOGP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEB6430)
+#define DDBILBLIOGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2D760)
+#define DDBILBLIOGP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED2D630)
 
-inline static constexpr unsigned int DDBILBLIOGP_TypeDefinitionIndex = 11681;
+inline static constexpr unsigned int DDBILBLIOGP_TypeDefinitionIndex = 12044;
 
 	class DDBILBLIOGP : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::HipplenStatType GMPGDEINODK; // 0x10
-		::System::UInt32 NNACKOBKFGE; // 0x14
+		::System::UInt32 NNACKOBKFGE; // 0x10
+		::RPG::GameCore::HipplenStatType GMPGDEINODK; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DDBILBLIOGP_CTOR_OFFSET))(this);

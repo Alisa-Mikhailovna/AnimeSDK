@@ -4,16 +4,16 @@
 class AOBAIBBHDEL;
 class FCOEMCEDLNL;
 
-#define AOBAIBBHDEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE91480)
-#define AOBAIBBHDEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE91360)
+#define AOBAIBBHDEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFB680)
+#define AOBAIBBHDEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECFB560)
 
-inline static constexpr unsigned int AOBAIBBHDEL_TypeDefinitionIndex = 13769;
+inline static constexpr unsigned int AOBAIBBHDEL_TypeDefinitionIndex = 14135;
 
 	class AOBAIBBHDEL : public ::System::Object
 	{
 	public:
-		::System::UInt32 IMDPJFEGIDF; // 0x10
-		::System::UInt32 EEBLMLAEFHO; // 0x14
+		::System::UInt32 EEBLMLAEFHO; // 0x10
+		::System::UInt32 IMDPJFEGIDF; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AOBAIBBHDEL_CTOR_OFFSET))(this);

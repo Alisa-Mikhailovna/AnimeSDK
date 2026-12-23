@@ -3,7 +3,7 @@
 
 namespace SRDebugger::UI::Controls
 {
-	inline static constexpr unsigned int ProfilerGraphControl_VerticalAlignments_TypeDefinitionIndex = 38968;
+	inline static constexpr unsigned int ProfilerGraphControl_VerticalAlignments_TypeDefinitionIndex = 39627;
 
 	enum class ProfilerGraphControl_VerticalAlignments : ::System::Int32
 	{

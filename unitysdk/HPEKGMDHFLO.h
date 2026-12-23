@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HPEKGMDHFLO_TypeDefinitionIndex = 29456;
+inline static constexpr unsigned int HPEKGMDHFLO_TypeDefinitionIndex = 30216;
 
 	enum class HPEKGMDHFLO : ::System::Int32
 	{

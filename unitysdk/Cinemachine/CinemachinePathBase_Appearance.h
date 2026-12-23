@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define CINEMACHINE_CINEMACHINEPATHBASE_APPEARANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x174DDF30)
+#define CINEMACHINE_CINEMACHINEPATHBASE_APPEARANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x17DD8040)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachinePathBase_Appearance_TypeDefinitionIndex = 40749;
+	inline static constexpr unsigned int CinemachinePathBase_Appearance_TypeDefinitionIndex = 41408;
 
 	class CinemachinePathBase_Appearance : public ::System::Object
 	{

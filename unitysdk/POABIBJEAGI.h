@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int POABIBJEAGI_TypeDefinitionIndex = 25745;
+inline static constexpr unsigned int POABIBJEAGI_TypeDefinitionIndex = 26403;
 
 	enum class POABIBJEAGI : ::System::Int32
 	{

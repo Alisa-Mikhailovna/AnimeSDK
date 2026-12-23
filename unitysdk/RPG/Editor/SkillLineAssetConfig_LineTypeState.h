@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_EDITOR_SKILLLINEASSETCONFIG_LINETYPESTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6CD00)
+#define RPG_EDITOR_SKILLLINEASSETCONFIG_LINETYPESTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xF964180)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int SkillLineAssetConfig_LineTypeState_TypeDefinitionIndex = 53143;
+	inline static constexpr unsigned int SkillLineAssetConfig_LineTypeState_TypeDefinitionIndex = 54255;
 
 	class SkillLineAssetConfig_LineTypeState : public ::System::Object
 	{

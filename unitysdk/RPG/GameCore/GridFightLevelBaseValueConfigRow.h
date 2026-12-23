@@ -4,21 +4,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightLevelBaseValueConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTLEVELBASEVALUECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93E660)
-#define RPG_GAMECORE_GRIDFIGHTLEVELBASEVALUECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E93E470)
+#define RPG_GAMECORE_GRIDFIGHTLEVELBASEVALUECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CE870)
+#define RPG_GAMECORE_GRIDFIGHTLEVELBASEVALUECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7CE680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightLevelBaseValueConfigRow_TypeDefinitionIndex = 13745;
+	inline static constexpr unsigned int GridFightLevelBaseValueConfigRow_TypeDefinitionIndex = 14111;
 
 	class GridFightLevelBaseValueConfigRow : public ::System::Object
 	{
 	public:
 		::System::UInt32 LevelBaseAttack; // 0x10
-		::System::UInt32 ChapterID; // 0x14
+		::System::UInt32 LevelBaseCounter; // 0x14
 		::System::UInt32 LevelBaseHP; // 0x18
-		::System::UInt32 SectionID; // 0x1C
-		::System::UInt32 LevelBaseCounter; // 0x20
+		::System::UInt32 ChapterID; // 0x1C
+		::System::UInt32 SectionID; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTLEVELBASEVALUECONFIGROW_CTOR_OFFSET))(this);

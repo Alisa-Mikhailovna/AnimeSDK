@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FKNKNLGMACL_TypeDefinitionIndex = 25675;
+inline static constexpr unsigned int FKNKNLGMACL_TypeDefinitionIndex = 26333;
 
 	enum class FKNKNLGMACL : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByInAnimZone; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCDMILAHCLC_CTOR_OFFSET UNITYSDK_OFFSET(0xC38DA60)
-#define NCDMILAHCLC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC38DA90)
+#define NCDMILAHCLC_CTOR_OFFSET UNITYSDK_OFFSET(0xCB77260)
+#define NCDMILAHCLC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB77290)
 
-inline static constexpr unsigned int NCDMILAHCLC_TypeDefinitionIndex = 55625;
+inline static constexpr unsigned int NCDMILAHCLC_TypeDefinitionIndex = 56754;
 
 	class NCDMILAHCLC
 	{

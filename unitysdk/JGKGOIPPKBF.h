@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureSetAttackTargetMonsterDie; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JGKGOIPPKBF_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B5620)
-#define JGKGOIPPKBF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9B5650)
+#define JGKGOIPPKBF_CTOR_OFFSET UNITYSDK_OFFSET(0xC099CB0)
+#define JGKGOIPPKBF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC099CE0)
 
-inline static constexpr unsigned int JGKGOIPPKBF_TypeDefinitionIndex = 53637;
+inline static constexpr unsigned int JGKGOIPPKBF_TypeDefinitionIndex = 54750;
 
 	class JGKGOIPPKBF
 	{

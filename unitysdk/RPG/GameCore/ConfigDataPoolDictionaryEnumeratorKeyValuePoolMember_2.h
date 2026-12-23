@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigDataPoolDictionaryEnumeratorKeyValuePoolMember_2_TypeDefinitionIndex = 10798;
+	inline static constexpr unsigned int ConfigDataPoolDictionaryEnumeratorKeyValuePoolMember_2_TypeDefinitionIndex = 11089;
 
 	template <typename T1, typename T2>
 	struct alignas(8) ConfigDataPoolDictionaryEnumeratorKeyValuePoolMember_2

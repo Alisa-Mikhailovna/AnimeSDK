@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Material; }
 
-#define BOXMATERIAL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB5B1C0)
+#define BOXMATERIAL_CTOR_OFFSET UNITYSDK_OFFSET(0xD51B7A0)
 
-inline static constexpr unsigned int BoxMaterial_TypeDefinitionIndex = 48117;
+inline static constexpr unsigned int BoxMaterial_TypeDefinitionIndex = 48963;
 
 	class BoxMaterial : public ::System::Object
 	{

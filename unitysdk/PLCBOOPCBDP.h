@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PLCBOOPCBDP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E50AA00)
-#define PLCBOOPCBDP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E50AF80)
-#define PLCBOOPCBDP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E50AB70)
-#define PLCBOOPCBDP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E50A4B0)
-#define PLCBOOPCBDP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E50A740)
-#define PLCBOOPCBDP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E50AC10)
-#define PLCBOOPCBDP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E50AC60)
-#define PLCBOOPCBDP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E50AA40)
-#define PLCBOOPCBDP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E50A6E0)
-#define PLCBOOPCBDP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E50A870)
-#define PLCBOOPCBDP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E50AAD0)
-#define PLCBOOPCBDP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E50A430)
+#define PLCBOOPCBDP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F3A4460)
+#define PLCBOOPCBDP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3A49E0)
+#define PLCBOOPCBDP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F3A45D0)
+#define PLCBOOPCBDP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F3A3F10)
+#define PLCBOOPCBDP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F3A41A0)
+#define PLCBOOPCBDP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F3A4670)
+#define PLCBOOPCBDP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F3A46C0)
+#define PLCBOOPCBDP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F3A44A0)
+#define PLCBOOPCBDP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F3A4140)
+#define PLCBOOPCBDP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F3A42D0)
+#define PLCBOOPCBDP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F3A4530)
+#define PLCBOOPCBDP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F3A3E90)
 
-inline static constexpr unsigned int PLCBOOPCBDP_TypeDefinitionIndex = 11165;
+inline static constexpr unsigned int PLCBOOPCBDP_TypeDefinitionIndex = 11497;
 
 	class PLCBOOPCBDP : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0x39C50);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0x59B90);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraDuelTriggerEventRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraDuelTriggerEventRow*>**)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0x39C58);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraDuelTriggerEventRow*>**)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0x59B98);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0x39C60);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0xCAF0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0x59BA0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0xCAF1);
+			return (::System::Boolean*)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0x13570);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "PLCBOOPCBDP")->GetStaticField(0x13571);
 		}
 
 		static ::System::Void _cctor()

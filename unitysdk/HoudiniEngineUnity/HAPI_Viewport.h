@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HOUDINIENGINEUNITY_HAPI_VIEWPORT_CTOR_OFFSET UNITYSDK_OFFSET(0x322D340)
-#define HOUDINIENGINEUNITY_HAPI_VIEWPORT_INIT_OFFSET UNITYSDK_OFFSET(0x322D3A0)
+#define HOUDINIENGINEUNITY_HAPI_VIEWPORT_CTOR_OFFSET UNITYSDK_OFFSET(0x325AD40)
+#define HOUDINIENGINEUNITY_HAPI_VIEWPORT_INIT_OFFSET UNITYSDK_OFFSET(0x325ADA0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_Viewport_TypeDefinitionIndex = 41496;
+	inline static constexpr unsigned int HAPI_Viewport_TypeDefinitionIndex = 42154;
 
 	struct alignas(8) HAPI_Viewport
 	{

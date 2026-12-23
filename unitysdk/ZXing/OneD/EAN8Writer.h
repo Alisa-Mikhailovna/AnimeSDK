@@ -8,13 +8,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace ZXing::Common { class BitMatrix; }
 
-#define ZXING_ONED_EAN8WRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x20966990)
-#define ZXING_ONED_EAN8WRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x20970B30)
-#define ZXING_ONED_EAN8WRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x20970A90)
+#define ZXING_ONED_EAN8WRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x2185DD40)
+#define ZXING_ONED_EAN8WRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x21867F30)
+#define ZXING_ONED_EAN8WRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x21867E90)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int EAN8Writer_TypeDefinitionIndex = 6997;
+	inline static constexpr unsigned int EAN8Writer_TypeDefinitionIndex = 7010;
 
 	class EAN8Writer : public ::ZXing::OneD::UPCEANWriter
 	{

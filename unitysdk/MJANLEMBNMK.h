@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MJANLEMBNMK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x21BA0)
+#define MJANLEMBNMK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x256A0)
 
-inline static constexpr unsigned int MJANLEMBNMK_TypeDefinitionIndex = 73083;
+inline static constexpr unsigned int MJANLEMBNMK_TypeDefinitionIndex = 74294;
 
 	struct alignas(4) MJANLEMBNMK
 	{

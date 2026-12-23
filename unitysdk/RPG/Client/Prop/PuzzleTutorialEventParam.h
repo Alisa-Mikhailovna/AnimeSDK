@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/PuzzleTutorialType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PROP_PUZZLETUTORIALEVENTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE7E6630)
+#define RPG_CLIENT_PROP_PUZZLETUTORIALEVENTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF19BC40)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PuzzleTutorialEventParam_TypeDefinitionIndex = 81520;
+	inline static constexpr unsigned int PuzzleTutorialEventParam_TypeDefinitionIndex = 83425;
 
 	class PuzzleTutorialEventParam : public ::System::Object
 	{

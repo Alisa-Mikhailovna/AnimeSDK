@@ -5,12 +5,12 @@ namespace RPG::Client { class BattleBuffListViewData; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_BATTLEBUFFLISTVIEWDATA___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD176B90)
-#define RPG_CLIENT_BATTLEBUFFLISTVIEWDATA___C__DISPLAYCLASS8_0___CLASSIFYMODIFIERS_B__0_OFFSET UNITYSDK_OFFSET(0xD1770E0)
+#define RPG_CLIENT_BATTLEBUFFLISTVIEWDATA___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDA177C0)
+#define RPG_CLIENT_BATTLEBUFFLISTVIEWDATA___C__DISPLAYCLASS8_0___CLASSIFYMODIFIERS_B__0_OFFSET UNITYSDK_OFFSET(0xDA17CD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleBuffListViewData___c__DisplayClass8_0_TypeDefinitionIndex = 73502;
+	inline static constexpr unsigned int BattleBuffListViewData___c__DisplayClass8_0_TypeDefinitionIndex = 74713;
 
 	class BattleBuffListViewData___c__DisplayClass8_0 : public ::System::Object
 	{

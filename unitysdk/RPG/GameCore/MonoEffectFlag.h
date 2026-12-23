@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonoEffectFlag_TypeDefinitionIndex = 18460;
+	inline static constexpr unsigned int MonoEffectFlag_TypeDefinitionIndex = 19080;
 
 	enum class MonoEffectFlag : ::System::Int32
 	{

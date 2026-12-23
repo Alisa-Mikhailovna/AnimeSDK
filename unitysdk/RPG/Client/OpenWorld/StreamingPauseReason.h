@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingPauseReason_TypeDefinitionIndex = 75996;
+	inline static constexpr unsigned int StreamingPauseReason_TypeDefinitionIndex = 77228;
 
 	enum class StreamingPauseReason : ::System::Int32
 	{

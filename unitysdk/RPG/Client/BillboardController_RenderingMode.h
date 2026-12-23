@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BillboardController_RenderingMode_TypeDefinitionIndex = 72760;
+	inline static constexpr unsigned int BillboardController_RenderingMode_TypeDefinitionIndex = 73975;
 
 	enum class BillboardController_RenderingMode : ::System::Int32
 	{

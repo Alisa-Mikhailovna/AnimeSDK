@@ -6,20 +6,20 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define RPG_CLIENT_SIMPLETEXTMANAGERMONO_EGBPIIIMGFJ_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xEB3E7B0)
-#define RPG_CLIENT_SIMPLETEXTMANAGERMONO_EGBPIIIMGFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xEB46F60)
-#define RPG_CLIENT_SIMPLETEXTMANAGERMONO_EGBPIIIMGFJ_EABHINGMBDH_OFFSET UNITYSDK_OFFSET(0xEB440C0)
+#define RPG_CLIENT_SIMPLETEXTMANAGERMONO_EGBPIIIMGFJ_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xF4F6570)
+#define RPG_CLIENT_SIMPLETEXTMANAGERMONO_EGBPIIIMGFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF4FED20)
+#define RPG_CLIENT_SIMPLETEXTMANAGERMONO_EGBPIIIMGFJ_EABHINGMBDH_OFFSET UNITYSDK_OFFSET(0xF4FBE80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpleTextManagerMono_EGBPIIIMGFJ_TypeDefinitionIndex = 74726;
+	inline static constexpr unsigned int SimpleTextManagerMono_EGBPIIIMGFJ_TypeDefinitionIndex = 75943;
 
 	class SimpleTextManagerMono_EGBPIIIMGFJ : public ::System::Object
 	{
 	public:
 		::UnityEngine::Mesh* HKHIMGIMIFI; // 0x10
-		::UnityEngine::MeshRenderer* EMHJGPKACPK; // 0x18
-		::UnityEngine::GameObject* IOHOMAPFIGH; // 0x20
+		::UnityEngine::GameObject* IOHOMAPFIGH; // 0x18
+		::UnityEngine::MeshRenderer* EMHJGPKACPK; // 0x20
 		::System::Void _ctor(::System::String* a1, ::System::Int32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_SIMPLETEXTMANAGERMONO_EGBPIIIMGFJ_CTOR_OFFSET))(this, a1, a2);

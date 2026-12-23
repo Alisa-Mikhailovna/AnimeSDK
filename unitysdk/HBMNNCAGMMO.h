@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class GPPAJJILOHB_LKAEJCFKLMO;
+class GPPAJJILOHB_EBIACCNIJBO;
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 
-#define HBMNNCAGMMO_CTOR_OFFSET UNITYSDK_OFFSET(0x16B52FD0)
-#define HBMNNCAGMMO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B53070)
-#define HBMNNCAGMMO_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x16B531B0)
-#define HBMNNCAGMMO_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0x16B530F0)
+#define HBMNNCAGMMO_CTOR_OFFSET UNITYSDK_OFFSET(0x17674C10)
+#define HBMNNCAGMMO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17674CB0)
+#define HBMNNCAGMMO_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x17674DF0)
+#define HBMNNCAGMMO_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0x17674D30)
 
-inline static constexpr unsigned int HBMNNCAGMMO_TypeDefinitionIndex = 81333;
+inline static constexpr unsigned int HBMNNCAGMMO_TypeDefinitionIndex = 83238;
 
 	class HBMNNCAGMMO : public ::System::Object
 	{
 	public:
-		::GPPAJJILOHB_LKAEJCFKLMO* GCJINNEANCH; // 0x10
+		::GPPAJJILOHB_EBIACCNIJBO* GCJINNEANCH; // 0x10
 		::UnityEngine::Material* IMOHCDHKBAJ; // 0x18
 		// static const ::System::Object OKFMABJGOPI; // 0x0
 		// static const ::System::String* IJIFHOEEBHJ; // 0x0

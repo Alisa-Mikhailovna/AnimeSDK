@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ELookAtTargetSource_TypeDefinitionIndex = 58532;
+	inline static constexpr unsigned int ELookAtTargetSource_TypeDefinitionIndex = 59663;
 
 	enum class ELookAtTargetSource : ::System::Int32
 	{

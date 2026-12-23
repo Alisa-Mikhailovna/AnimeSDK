@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetupPropagateBeingAttackInTeam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IHBGGDMGAGB_CTOR_OFFSET UNITYSDK_OFFSET(0x173C99C0)
-#define IHBGGDMGAGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173C99F0)
+#define IHBGGDMGAGB_CTOR_OFFSET UNITYSDK_OFFSET(0xBD80DB0)
+#define IHBGGDMGAGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD80DE0)
 
-inline static constexpr unsigned int IHBGGDMGAGB_TypeDefinitionIndex = 56451;
+inline static constexpr unsigned int IHBGGDMGAGB_TypeDefinitionIndex = 57580;
 
 	class IHBGGDMGAGB
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Uploader
 {
-	inline static constexpr unsigned int Provider_TypeDefinitionIndex = 47692;
+	inline static constexpr unsigned int Provider_TypeDefinitionIndex = 48535;
 
 	enum class Provider : ::System::Int32
 	{

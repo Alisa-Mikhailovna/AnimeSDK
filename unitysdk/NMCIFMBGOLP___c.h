@@ -4,18 +4,18 @@
 class NMCIFMBGOLP;
 namespace System { class Object; }
 
-#define NMCIFMBGOLP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F05FC40)
-#define NMCIFMBGOLP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F05FC80)
-#define NMCIFMBGOLP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F05FC90)
+#define NMCIFMBGOLP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF225C0)
+#define NMCIFMBGOLP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF22600)
+#define NMCIFMBGOLP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FF22610)
 
-inline static constexpr unsigned int NMCIFMBGOLP___c_TypeDefinitionIndex = 34754;
+inline static constexpr unsigned int NMCIFMBGOLP___c_TypeDefinitionIndex = 35512;
 
 	class NMCIFMBGOLP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x714A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59CB0);
 		}
 
 		static ::System::Void _cctor()

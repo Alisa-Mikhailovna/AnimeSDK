@@ -8,12 +8,12 @@ namespace RPG::GameCore { class FiveDimBaseEventAction; }
 namespace RPG::GameCore { class FiveDimBaseEventCondition; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMAVATARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BC7C0)
-#define RPG_GAMECORE_FIVEDIMAVATARCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8BC4B0)
+#define RPG_GAMECORE_FIVEDIMAVATARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F751410)
+#define RPG_GAMECORE_FIVEDIMAVATARCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F751100)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimAvatarConfig_TypeDefinitionIndex = 16875;
+	inline static constexpr unsigned int FiveDimAvatarConfig_TypeDefinitionIndex = 17490;
 
 	class FiveDimAvatarConfig : public ::RPG::GameCore::JsonConfig
 	{

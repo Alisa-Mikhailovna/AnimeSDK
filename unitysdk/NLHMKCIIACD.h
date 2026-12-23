@@ -8,19 +8,19 @@ namespace RPG::GameCore { class IdleLiveSpEquipSkillRow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NLHMKCIIACD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC556E70)
-#define NLHMKCIIACD_CGHBELIKMGJ_OFFSET UNITYSDK_OFFSET(0xC5570C0)
-#define NLHMKCIIACD_CTOR_OFFSET UNITYSDK_OFFSET(0xC556FB0)
-#define NLHMKCIIACD_GET_ABILITYNAME_OFFSET UNITYSDK_OFFSET(0xC556E60)
+#define NLHMKCIIACD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCD08C40)
+#define NLHMKCIIACD_CGHBELIKMGJ_OFFSET UNITYSDK_OFFSET(0xCD08E90)
+#define NLHMKCIIACD_CTOR_OFFSET UNITYSDK_OFFSET(0xCD08D80)
+#define NLHMKCIIACD_GET_ABILITYNAME_OFFSET UNITYSDK_OFFSET(0xCD08C30)
 
-inline static constexpr unsigned int NLHMKCIIACD_TypeDefinitionIndex = 77562;
+inline static constexpr unsigned int NLHMKCIIACD_TypeDefinitionIndex = 78806;
 
 	class NLHMKCIIACD : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::FixPoint>* HDPKLNCIMKO; // 0x10
+		::System::Collections::Generic::List_1<::RPG::GameCore::FixPoint>* BGDDKFHKAKM; // 0x10
 		::System::String* _AbilityName_k__BackingField; // 0x18
-		::System::Collections::Generic::List_1<::RPG::GameCore::FixPoint>* BGDDKFHKAKM; // 0x20
+		::Il2CppArray<::RPG::GameCore::FixPoint>* HDPKLNCIMKO; // 0x20
 		::RPG::Client::TextID CCOIIOCJIDI; // 0x28
 		::System::Void _ctor(::RPG::GameCore::IdleLiveSpEquipSkillRow* a1)
 		{

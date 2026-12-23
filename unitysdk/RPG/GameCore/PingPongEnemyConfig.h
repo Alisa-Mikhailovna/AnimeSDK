@@ -9,12 +9,12 @@ namespace RPG::GameCore { class PingPongEnemyStackConfig; }
 namespace RPG::GameCore { class PingPongEnemyUnitConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PINGPONGENEMYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2EE10)
-#define RPG_GAMECORE_PINGPONGENEMYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2EBC0)
+#define RPG_GAMECORE_PINGPONGENEMYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D93F0)
+#define RPG_GAMECORE_PINGPONGENEMYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D91A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongEnemyConfig_TypeDefinitionIndex = 17158;
+	inline static constexpr unsigned int PingPongEnemyConfig_TypeDefinitionIndex = 17773;
 
 	class PingPongEnemyConfig : public ::RPG::GameCore::JsonConfig
 	{

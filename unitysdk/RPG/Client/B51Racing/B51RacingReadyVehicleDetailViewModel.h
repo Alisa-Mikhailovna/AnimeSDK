@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_B51RACING_B51RACINGREADYVEHICLEDETAILVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD115C30)
+#define RPG_CLIENT_B51RACING_B51RACINGREADYVEHICLEDETAILVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD9B5CE0)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingReadyVehicleDetailViewModel_TypeDefinitionIndex = 84831;
+	inline static constexpr unsigned int B51RacingReadyVehicleDetailViewModel_TypeDefinitionIndex = 87503;
 
 	class B51RacingReadyVehicleDetailViewModel : public ::System::Object
 	{

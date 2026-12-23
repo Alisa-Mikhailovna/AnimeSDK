@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExeCode_TypeDefinitionIndex = 60814;
+	inline static constexpr unsigned int ExeCode_TypeDefinitionIndex = 61951;
 
 	enum class ExeCode : ::System::Int32
 	{

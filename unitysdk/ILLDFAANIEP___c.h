@@ -4,18 +4,18 @@
 class ILLDFAANIEP;
 namespace System { class Object; }
 
-#define ILLDFAANIEP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9B8ED0)
-#define ILLDFAANIEP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B8F10)
-#define ILLDFAANIEP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F9B8F20)
+#define ILLDFAANIEP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20890920)
+#define ILLDFAANIEP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20890960)
+#define ILLDFAANIEP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20890970)
 
-inline static constexpr unsigned int ILLDFAANIEP___c_TypeDefinitionIndex = 30655;
+inline static constexpr unsigned int ILLDFAANIEP___c_TypeDefinitionIndex = 31413;
 
 	class ILLDFAANIEP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54160);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3ADC0);
 		}
 
 		static ::System::Void _cctor()

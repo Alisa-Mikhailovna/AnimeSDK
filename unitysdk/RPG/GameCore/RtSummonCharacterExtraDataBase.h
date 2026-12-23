@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtSummonCharacterExtraDataBase; }
 
-#define RPG_GAMECORE_RTSUMMONCHARACTEREXTRADATABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC78C60)
-#define RPG_GAMECORE_RTSUMMONCHARACTEREXTRADATABASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC78BD0)
+#define RPG_GAMECORE_RTSUMMONCHARACTEREXTRADATABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1FDA0)
+#define RPG_GAMECORE_RTSUMMONCHARACTEREXTRADATABASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1FD10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtSummonCharacterExtraDataBase_TypeDefinitionIndex = 24582;
+	inline static constexpr unsigned int RtSummonCharacterExtraDataBase_TypeDefinitionIndex = 25232;
 
 	class RtSummonCharacterExtraDataBase : public ::RPG::GameCore::JsonConfig
 	{

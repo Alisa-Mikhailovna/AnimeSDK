@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareAbilityProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MNIMMIONAGG_CTOR_OFFSET UNITYSDK_OFFSET(0xC2CA3E0)
-#define MNIMMIONAGG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2CA410)
+#define MNIMMIONAGG_CTOR_OFFSET UNITYSDK_OFFSET(0xCA61D20)
+#define MNIMMIONAGG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCA61D50)
 
-inline static constexpr unsigned int MNIMMIONAGG_TypeDefinitionIndex = 55676;
+inline static constexpr unsigned int MNIMMIONAGG_TypeDefinitionIndex = 56805;
 
 	class MNIMMIONAGG
 	{

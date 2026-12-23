@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/Client/PerformanceTools/CpuProfileModule.h"
+#include "unitysdk/RPG/Client/PerformanceTools/CpuProfileToolsApi_Operation.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/DLEBPCGAJGJ.h"
+#include "unitysdk/OOGCPOKADPN.h"
+namespace System { class String; }
+
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_GETOUTPUTDIRECTORY_OFFSET UNITYSDK_OFFSET(0xEEB5200)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_GETSTATUS_OFFSET UNITYSDK_OFFSET(0xEEB5110)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_GET_ISSUPPORTED_OFFSET UNITYSDK_OFFSET(0xEEB4940)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_REQUESTANIMATIONSNAPSHOT_OFFSET UNITYSDK_OFFSET(0xEEB4FF0)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_SETMODULESELECTED_OFFSET UNITYSDK_OFFSET(0xEEB4950)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_STARTRECORDING_1_OFFSET UNITYSDK_OFFSET(0xEEB4C70)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_STARTRECORDING_OFFSET UNITYSDK_OFFSET(0xEEB4B50)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_STOPRECORDING_OFFSET UNITYSDK_OFFSET(0xEEB4DA0)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_UPLOADTOFTP_OFFSET UNITYSDK_OFFSET(0xEEB4ED0)
+#define RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI__EXECUTE_OFFSET UNITYSDK_OFFSET(0xEEB4A80)
+
+namespace RPG::Client::PerformanceTools
+{
+	inline static constexpr unsigned int CpuProfileToolsApi_TypeDefinitionIndex = 77417;
+
+	class CpuProfileToolsApi : public ::System::Object
+	{
+	public:
+		static ::System::Boolean get_IsSupported()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_GET_ISSUPPORTED_OFFSET))();
+		}
+
+		static ::OOGCPOKADPN SetModuleSelected(::RPG::Client::PerformanceTools::CpuProfileModule a1, ::System::Boolean a2)
+		{
+			return ((::OOGCPOKADPN(*)(::RPG::Client::PerformanceTools::CpuProfileModule, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_SETMODULESELECTED_OFFSET))(a1, a2);
+		}
+
+		static ::OOGCPOKADPN StartRecording()
+		{
+			return ((::OOGCPOKADPN(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_STARTRECORDING_OFFSET))();
+		}
+
+		static ::OOGCPOKADPN StartRecording_1(::System::String* a1)
+		{
+			return ((::OOGCPOKADPN(*)(::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_STARTRECORDING_1_OFFSET))(a1);
+		}
+
+		static ::OOGCPOKADPN StopRecording()
+		{
+			return ((::OOGCPOKADPN(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_STOPRECORDING_OFFSET))();
+		}
+
+		static ::OOGCPOKADPN UploadToFtp()
+		{
+			return ((::OOGCPOKADPN(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_UPLOADTOFTP_OFFSET))();
+		}
+
+		static ::OOGCPOKADPN RequestAnimationSnapshot()
+		{
+			return ((::OOGCPOKADPN(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_REQUESTANIMATIONSNAPSHOT_OFFSET))();
+		}
+
+		static ::OOGCPOKADPN _Execute(::RPG::Client::PerformanceTools::CpuProfileToolsApi_Operation a1, ::RPG::Client::PerformanceTools::CpuProfileModule a2, ::System::Boolean a3, ::System::String* a4)
+		{
+			return ((::OOGCPOKADPN(*)(::RPG::Client::PerformanceTools::CpuProfileToolsApi_Operation, ::RPG::Client::PerformanceTools::CpuProfileModule, ::System::Boolean, ::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI__EXECUTE_OFFSET))(a1, a2, a3, a4);
+		}
+
+		static ::DLEBPCGAJGJ GetStatus()
+		{
+			return ((::DLEBPCGAJGJ(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_GETSTATUS_OFFSET))();
+		}
+
+		static ::System::String* GetOutputDirectory()
+		{
+			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_PERFORMANCETOOLS_CPUPROFILETOOLSAPI_GETOUTPUTDIRECTORY_OFFSET))();
+		}
+
+	};
+}

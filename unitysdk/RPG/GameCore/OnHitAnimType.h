@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OnHitAnimType_TypeDefinitionIndex = 57134;
+	inline static constexpr unsigned int OnHitAnimType_TypeDefinitionIndex = 58265;
 
 	enum class OnHitAnimType : ::System::Int32
 	{

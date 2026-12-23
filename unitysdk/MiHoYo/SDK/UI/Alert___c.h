@@ -4,31 +4,31 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_UI_ALERT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D177390)
-#define MIHOYO_SDK_UI_ALERT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1773D0)
-#define MIHOYO_SDK_UI_ALERT___C__SHOWPLUGINUI_B__20_2_OFFSET UNITYSDK_OFFSET(0x1D1773E0)
-#define MIHOYO_SDK_UI_ALERT___C__SHOW_B__21_1_OFFSET UNITYSDK_OFFSET(0x1D177480)
+#define MIHOYO_SDK_UI_ALERT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFC42E0)
+#define MIHOYO_SDK_UI_ALERT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFC4320)
+#define MIHOYO_SDK_UI_ALERT___C__SHOWPLUGINUI_B__20_2_OFFSET UNITYSDK_OFFSET(0x1DFC4330)
+#define MIHOYO_SDK_UI_ALERT___C__SHOW_B__21_1_OFFSET UNITYSDK_OFFSET(0x1DFC43D0)
 
 namespace MiHoYo::SDK::UI
 {
-	inline static constexpr unsigned int Alert___c_TypeDefinitionIndex = 8407;
+	inline static constexpr unsigned int Alert___c_TypeDefinitionIndex = 8470;
 
 	class Alert___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__21_1()
 		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.UI", "<>c")->GetStaticField(0x1F3B0);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.UI", "<>c")->GetStaticField(0x1F3B8);
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.UI", "<>c")->GetStaticField(0x12830);
 		}
 
 		static ::System::Action** StaticGet___9__20_2()
 		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.UI", "<>c")->GetStaticField(0x1F3C0);
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.UI", "<>c")->GetStaticField(0x12838);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.UI", "<>c")->GetStaticField(0x12840);
 		}
 
 		static ::System::Void _cctor()

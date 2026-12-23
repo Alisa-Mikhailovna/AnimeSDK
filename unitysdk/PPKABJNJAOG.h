@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByCasterAction; }
 
-#define PPKABJNJAOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCCF0)
-#define PPKABJNJAOG_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DBBCD00)
+#define PPKABJNJAOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA17040)
+#define PPKABJNJAOG_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1EA17050)
 
-inline static constexpr unsigned int PPKABJNJAOG_TypeDefinitionIndex = 44121;
+inline static constexpr unsigned int PPKABJNJAOG_TypeDefinitionIndex = 44779;
 
 	class PPKABJNJAOG : public ::LHJPMDPJPEC
 	{

@@ -6,13 +6,13 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA_EDGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD9CD8D0)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA_EDGEINFO_GETFIRSTORDEFAULTCONNECTION_OFFSET UNITYSDK_OFFSET(0xD9CD2E0)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA_EDGEINFO_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD9CDCB0)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA_EDGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE358210)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA_EDGEINFO_GETFIRSTORDEFAULTCONNECTION_OFFSET UNITYSDK_OFFSET(0xE357BD0)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA_EDGEINFO_TOSTRING_OFFSET UNITYSDK_OFFSET(0xE3585F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FloorConnectivityData_EdgeInfo_TypeDefinitionIndex = 65675;
+	inline static constexpr unsigned int FloorConnectivityData_EdgeInfo_TypeDefinitionIndex = 66863;
 
 	class FloorConnectivityData_EdgeInfo : public ::System::Object
 	{

@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SilverWolfCollectionRow; }
 
-#define RPG_GAMECORE_SILVERWOLFCOLLECTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFACB0)
-#define RPG_GAMECORE_SILVERWOLFCOLLECTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECFAB20)
+#define RPG_GAMECORE_SILVERWOLFCOLLECTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC42630)
+#define RPG_GAMECORE_SILVERWOLFCOLLECTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC424A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SilverWolfCollectionRow_TypeDefinitionIndex = 12414;
+	inline static constexpr unsigned int SilverWolfCollectionRow_TypeDefinitionIndex = 12779;
 
 	class SilverWolfCollectionRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 TypeParam; // 0x10
-		::System::UInt32 PositionID; // 0x14
-		::System::UInt32 QuestID; // 0x18
+		::System::UInt32 PositionID; // 0x10
+		::System::UInt32 QuestID; // 0x14
+		::System::UInt32 TypeParam; // 0x18
 		::RPG::GameCore::SilverWolfCollectionType Type; // 0x1C
 		::System::Void _ctor()
 		{

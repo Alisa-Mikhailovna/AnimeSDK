@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TalkBackgroundCG; }
 
-#define RPG_GAMECORE_TALKBACKGROUNDCG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE03DB0)
-#define RPG_GAMECORE_TALKBACKGROUNDCG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE03A50)
+#define RPG_GAMECORE_TALKBACKGROUNDCG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCADB40)
+#define RPG_GAMECORE_TALKBACKGROUNDCG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCAD7E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TalkBackgroundCG_TypeDefinitionIndex = 24852;
+	inline static constexpr unsigned int TalkBackgroundCG_TypeDefinitionIndex = 25504;
 
 	class TalkBackgroundCG : public ::RPG::GameCore::JsonConfig
 	{

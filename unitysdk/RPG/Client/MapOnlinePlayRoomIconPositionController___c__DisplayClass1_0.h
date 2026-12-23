@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MapOnlinePlayRoomIconPositionController_RoomTypePositionConfig; }
 
-#define RPG_CLIENT_MAPONLINEPLAYROOMICONPOSITIONCONTROLLER___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDFAA500)
-#define RPG_CLIENT_MAPONLINEPLAYROOMICONPOSITIONCONTROLLER___C__DISPLAYCLASS1_0__APPLYROOMTYPEPOSITIONS_B__0_OFFSET UNITYSDK_OFFSET(0xDFAA860)
+#define RPG_CLIENT_MAPONLINEPLAYROOMICONPOSITIONCONTROLLER___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE96BA50)
+#define RPG_CLIENT_MAPONLINEPLAYROOMICONPOSITIONCONTROLLER___C__DISPLAYCLASS1_0__APPLYROOMTYPEPOSITIONS_B__0_OFFSET UNITYSDK_OFFSET(0xE96BDB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MapOnlinePlayRoomIconPositionController___c__DisplayClass1_0_TypeDefinitionIndex = 74891;
+	inline static constexpr unsigned int MapOnlinePlayRoomIconPositionController___c__DisplayClass1_0_TypeDefinitionIndex = 76117;
 
 	class MapOnlinePlayRoomIconPositionController___c__DisplayClass1_0 : public ::System::Object
 	{

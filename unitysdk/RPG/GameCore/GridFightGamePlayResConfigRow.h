@@ -6,19 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightGamePlayResConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTGAMEPLAYRESCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93D5D0)
-#define RPG_GAMECORE_GRIDFIGHTGAMEPLAYRESCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E93D400)
+#define RPG_GAMECORE_GRIDFIGHTGAMEPLAYRESCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CD7E0)
+#define RPG_GAMECORE_GRIDFIGHTGAMEPLAYRESCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7CD610)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightGamePlayResConfigRow_TypeDefinitionIndex = 13533;
+	inline static constexpr unsigned int GridFightGamePlayResConfigRow_TypeDefinitionIndex = 13899;
 
 	class GridFightGamePlayResConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* Name; // 0x10
-		::System::String* IconPath; // 0x18
-		::System::String* Desc; // 0x20
+		::System::String* Desc; // 0x18
+		::System::String* IconPath; // 0x20
 		::RPG::GameCore::GridFightGamePlayResType ID; // 0x28
 		::System::Void _ctor()
 		{

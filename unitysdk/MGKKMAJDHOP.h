@@ -5,53 +5,53 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::IO { class StreamWriter; }
 
-#define MGKKMAJDHOP_CCKNBJMOEPN_OFFSET UNITYSDK_OFFSET(0x1D63FA40)
-#define MGKKMAJDHOP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D63FB10)
-#define MGKKMAJDHOP_DAMECECDJHH_OFFSET UNITYSDK_OFFSET(0x1D63F9E0)
-#define MGKKMAJDHOP_DIOEAJEHHND_OFFSET UNITYSDK_OFFSET(0x1D63E770)
-#define MGKKMAJDHOP_DJFELJABBHP_OFFSET UNITYSDK_OFFSET(0x1D63F980)
-#define MGKKMAJDHOP_GET_ENABLEASSETLOADRECORD_OFFSET UNITYSDK_OFFSET(0x1D63FAA0)
-#define MGKKMAJDHOP_GNAAOCHCEOB_OFFSET UNITYSDK_OFFSET(0x1D63F420)
-#define MGKKMAJDHOP_IBHCPBKNIOI_OFFSET UNITYSDK_OFFSET(0x1D63EDC0)
-#define MGKKMAJDHOP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1D63E6D0)
-#define MGKKMAJDHOP_MNFOFJKGCHL_OFFSET UNITYSDK_OFFSET(0x1D63ED10)
-#define MGKKMAJDHOP_NIFLOHIKPCO_OFFSET UNITYSDK_OFFSET(0x1D63F370)
-#define MGKKMAJDHOP_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x1D63EBC0)
-#define MGKKMAJDHOP_SET_ENABLEASSETLOADRECORD_OFFSET UNITYSDK_OFFSET(0x1D63FAE0)
+#define MGKKMAJDHOP_CCKNBJMOEPN_OFFSET UNITYSDK_OFFSET(0x1E482AE0)
+#define MGKKMAJDHOP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E482BB0)
+#define MGKKMAJDHOP_DAMECECDJHH_OFFSET UNITYSDK_OFFSET(0x1E482A80)
+#define MGKKMAJDHOP_DIOEAJEHHND_OFFSET UNITYSDK_OFFSET(0x1E4817E0)
+#define MGKKMAJDHOP_DJFELJABBHP_OFFSET UNITYSDK_OFFSET(0x1E482A20)
+#define MGKKMAJDHOP_GET_ENABLEASSETLOADRECORD_OFFSET UNITYSDK_OFFSET(0x1E482B40)
+#define MGKKMAJDHOP_GNAAOCHCEOB_OFFSET UNITYSDK_OFFSET(0x1E4824C0)
+#define MGKKMAJDHOP_IBHCPBKNIOI_OFFSET UNITYSDK_OFFSET(0x1E481E60)
+#define MGKKMAJDHOP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1E481740)
+#define MGKKMAJDHOP_MNFOFJKGCHL_OFFSET UNITYSDK_OFFSET(0x1E481DB0)
+#define MGKKMAJDHOP_NIFLOHIKPCO_OFFSET UNITYSDK_OFFSET(0x1E482410)
+#define MGKKMAJDHOP_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x1E481C60)
+#define MGKKMAJDHOP_SET_ENABLEASSETLOADRECORD_OFFSET UNITYSDK_OFFSET(0x1E482B80)
 
-inline static constexpr unsigned int MGKKMAJDHOP_TypeDefinitionIndex = 42353;
+inline static constexpr unsigned int MGKKMAJDHOP_TypeDefinitionIndex = 42998;
 
 	class MGKKMAJDHOP : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_KBINADGPLBO()
 		{
-			return (::System::String**)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0xBE80);
-		}
-
-		static ::System::IO::StreamWriter** StaticGet_IADACDFOAJC()
-		{
-			return (::System::IO::StreamWriter**)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0xBE88);
+			return (::System::String**)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0x4EC70);
 		}
 
 		static ::System::String** StaticGet_IPBLECJACII()
 		{
-			return (::System::String**)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0xBE90);
+			return (::System::String**)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0x4EC78);
 		}
 
 		static ::System::String** StaticGet_MHINMLHJKKN()
 		{
-			return (::System::String**)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0xBE98);
+			return (::System::String**)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0x4EC80);
 		}
 
-		static ::System::Int32* StaticGet_BMLMPIHLNDP()
+		static ::System::IO::StreamWriter** StaticGet_IADACDFOAJC()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0x1590);
+			return (::System::IO::StreamWriter**)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0x4EC88);
 		}
 
 		static ::System::Boolean* StaticGet__EnableAssetLoadRecord_k__BackingField()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0x1594);
+			return (::System::Boolean*)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0x11B80);
+		}
+
+		static ::System::Int32* StaticGet_BMLMPIHLNDP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "MGKKMAJDHOP")->GetStaticField(0x11B84);
 		}
 
 		// static const ::System::Object DHJCCOOBGIE; // 0x0

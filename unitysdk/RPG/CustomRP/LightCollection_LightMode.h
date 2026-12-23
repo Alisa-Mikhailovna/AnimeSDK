@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int LightCollection_LightMode_TypeDefinitionIndex = 52925;
+	inline static constexpr unsigned int LightCollection_LightMode_TypeDefinitionIndex = 54037;
 
 	enum class LightCollection_LightMode : ::System::Int32
 	{

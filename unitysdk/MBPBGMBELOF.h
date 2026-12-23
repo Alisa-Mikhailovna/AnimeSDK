@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleLeadHand; }
 
-#define MBPBGMBELOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE6070)
-#define MBPBGMBELOF_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DAE6080)
+#define MBPBGMBELOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936BD0)
+#define MBPBGMBELOF_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E936BE0)
 
-inline static constexpr unsigned int MBPBGMBELOF_TypeDefinitionIndex = 44110;
+inline static constexpr unsigned int MBPBGMBELOF_TypeDefinitionIndex = 44768;
 
 	class MBPBGMBELOF : public ::BKABEBEPPJK
 	{

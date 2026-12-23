@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareMissionBattleWin; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NOJOECCKHAD_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DF0C0)
-#define NOJOECCKHAD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5DF0F0)
+#define NOJOECCKHAD_CTOR_OFFSET UNITYSDK_OFFSET(0xCD9BB20)
+#define NOJOECCKHAD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCD9BB50)
 
-inline static constexpr unsigned int NOJOECCKHAD_TypeDefinitionIndex = 53684;
+inline static constexpr unsigned int NOJOECCKHAD_TypeDefinitionIndex = 54812;
 
 	class NOJOECCKHAD
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ANMELOCBHGK_TypeDefinitionIndex = 35628;
+inline static constexpr unsigned int ANMELOCBHGK_TypeDefinitionIndex = 36386;
 
 	enum class ANMELOCBHGK : ::System::Int32
 	{

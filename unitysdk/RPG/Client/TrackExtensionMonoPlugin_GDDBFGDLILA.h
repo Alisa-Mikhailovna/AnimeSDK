@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_TRACKEXTENSIONMONOPLUGIN_GDDBFGDLILA_CCTOR_OFFSET UNITYSDK_OFFSET(0xED20DD0)
+#define RPG_CLIENT_TRACKEXTENSIONMONOPLUGIN_GDDBFGDLILA_CCTOR_OFFSET UNITYSDK_OFFSET(0xF7197A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrackExtensionMonoPlugin_GDDBFGDLILA_TypeDefinitionIndex = 73009;
+	inline static constexpr unsigned int TrackExtensionMonoPlugin_GDDBFGDLILA_TypeDefinitionIndex = 74220;
 
 	struct alignas(4) TrackExtensionMonoPlugin_GDDBFGDLILA
 	{
@@ -16,7 +16,7 @@ namespace RPG::Client
 		::UnityEngine::Vector3 LLKCEKEOIME; // 0x34
 		static ::RPG::Client::TrackExtensionMonoPlugin_GDDBFGDLILA* StaticGet_KPJGDHLENIP()
 		{
-			return (::RPG::Client::TrackExtensionMonoPlugin_GDDBFGDLILA*)UnitySDK::FromName("RPG.Client", "GDDBFGDLILA")->GetStaticField(0x8EB0);
+			return (::RPG::Client::TrackExtensionMonoPlugin_GDDBFGDLILA*)UnitySDK::FromName("RPG.Client", "GDDBFGDLILA")->GetStaticField(0x93E0);
 		}
 
 		static ::System::Void _cctor()

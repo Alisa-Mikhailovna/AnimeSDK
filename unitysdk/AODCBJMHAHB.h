@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MakeCharacterHUDVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AODCBJMHAHB_CTOR_OFFSET UNITYSDK_OFFSET(0x1671DC00)
-#define AODCBJMHAHB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1671DC30)
+#define AODCBJMHAHB_CTOR_OFFSET UNITYSDK_OFFSET(0x1738DB00)
+#define AODCBJMHAHB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1738DB30)
 
-inline static constexpr unsigned int AODCBJMHAHB_TypeDefinitionIndex = 56347;
+inline static constexpr unsigned int AODCBJMHAHB_TypeDefinitionIndex = 57476;
 
 	class AODCBJMHAHB
 	{

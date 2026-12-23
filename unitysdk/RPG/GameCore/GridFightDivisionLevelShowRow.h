@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightDivisionLevelShowRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTDIVISIONLEVELSHOWROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9351F0)
-#define RPG_GAMECORE_GRIDFIGHTDIVISIONLEVELSHOWROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E934E30)
+#define RPG_GAMECORE_GRIDFIGHTDIVISIONLEVELSHOWROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C5400)
+#define RPG_GAMECORE_GRIDFIGHTDIVISIONLEVELSHOWROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C5040)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightDivisionLevelShowRow_TypeDefinitionIndex = 13727;
+	inline static constexpr unsigned int GridFightDivisionLevelShowRow_TypeDefinitionIndex = 14093;
 
 	class GridFightDivisionLevelShowRow : public ::System::Object
 	{
 	public:
-		::System::String* DivisionShowPic; // 0x10
-		::System::String* DivisionIcon; // 0x18
-		::RPG::Client::TextID DivisionName; // 0x20
-		::System::UInt32 SeasonID; // 0x30
-		::System::UInt32 DivisionLevel; // 0x34
-		::System::UInt32 DivisionRewardQuest; // 0x38
-		::System::UInt32 DivisionSPRewardQuest; // 0x3C
-		::RPG::Client::TextID DivisionNameWithNum; // 0x40
-		::RPG::Client::TextID DivisionAbbr; // 0x50
+		::System::String* DivisionIcon; // 0x10
+		::System::String* DivisionShowPic; // 0x18
+		::System::UInt32 SeasonID; // 0x20
+		::System::UInt32 DivisionRewardQuest; // 0x24
+		::RPG::Client::TextID DivisionName; // 0x28
+		::RPG::Client::TextID DivisionAbbr; // 0x38
+		::RPG::Client::TextID DivisionNameWithNum; // 0x48
+		::System::UInt32 DivisionLevel; // 0x58
+		::System::UInt32 DivisionSPRewardQuest; // 0x5C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTDIVISIONLEVELSHOWROW_CTOR_OFFSET))(this);

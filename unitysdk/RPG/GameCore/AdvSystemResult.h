@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvSystemResult_TypeDefinitionIndex = 53366;
+	inline static constexpr unsigned int AdvSystemResult_TypeDefinitionIndex = 54479;
 
 	enum class AdvSystemResult : ::System::Int32
 	{

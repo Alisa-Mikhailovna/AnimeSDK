@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OHJPOHMEINI_TypeDefinitionIndex = 76704;
+inline static constexpr unsigned int OHJPOHMEINI_TypeDefinitionIndex = 77948;
 
 	class OHJPOHMEINI
 	{

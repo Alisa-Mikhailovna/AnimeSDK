@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AddReShaEasterEggProp; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADDRESHAEASTEREGGPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59AC20)
-#define RPG_GAMECORE_ADDRESHAEASTEREGGPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E59AC50)
-#define RPG_GAMECORE_ADDRESHAEASTEREGGPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E59ABD0)
+#define RPG_GAMECORE_ADDRESHAEASTEREGGPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4356D0)
+#define RPG_GAMECORE_ADDRESHAEASTEREGGPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F435700)
+#define RPG_GAMECORE_ADDRESHAEASTEREGGPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F435680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddReShaEasterEggProp_TypeDefinitionIndex = 22436;
+	inline static constexpr unsigned int AddReShaEasterEggProp_TypeDefinitionIndex = 23083;
 
 	class AddReShaEasterEggProp : public ::RPG::GameCore::TaskConfig
 	{

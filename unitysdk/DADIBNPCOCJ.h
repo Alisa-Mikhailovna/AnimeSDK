@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerEvolveBuildFeature; }
 
-#define DADIBNPCOCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xE923F30)
-#define DADIBNPCOCJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE923F60)
+#define DADIBNPCOCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF5AB200)
+#define DADIBNPCOCJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF5AB230)
 
-inline static constexpr unsigned int DADIBNPCOCJ_TypeDefinitionIndex = 60051;
+inline static constexpr unsigned int DADIBNPCOCJ_TypeDefinitionIndex = 61187;
 
 	class DADIBNPCOCJ
 	{

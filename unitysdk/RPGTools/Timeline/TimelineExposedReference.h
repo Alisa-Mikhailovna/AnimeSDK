@@ -6,12 +6,12 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class IExposedPropertyTable; }
 namespace UnityEngine { class Transform; }
 
-#define RPGTOOLS_TIMELINE_TIMELINEEXPOSEDREFERENCE_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0x1068D0)
-#define RPGTOOLS_TIMELINE_TIMELINEEXPOSEDREFERENCE_OABECOGKJPM_OFFSET UNITYSDK_OFFSET(0x1068E0)
+#define RPGTOOLS_TIMELINE_TIMELINEEXPOSEDREFERENCE_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0x10C7E0)
+#define RPGTOOLS_TIMELINE_TIMELINEEXPOSEDREFERENCE_OABECOGKJPM_OFFSET UNITYSDK_OFFSET(0x10C7F0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int TimelineExposedReference_TypeDefinitionIndex = 49559;
+	inline static constexpr unsigned int TimelineExposedReference_TypeDefinitionIndex = 50421;
 
 	struct alignas(8) TimelineExposedReference
 	{

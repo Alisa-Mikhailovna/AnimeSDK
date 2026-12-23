@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class RtModifierPropertyOverrideData; }
 
-#define RPG_GAMECORE_RTMODIFIERPROPERTYOVERRIDEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC74A00)
-#define RPG_GAMECORE_RTMODIFIERPROPERTYOVERRIDEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC74850)
+#define RPG_GAMECORE_RTMODIFIERPROPERTYOVERRIDEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1BF70)
+#define RPG_GAMECORE_RTMODIFIERPROPERTYOVERRIDEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1BDC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtModifierPropertyOverrideData_TypeDefinitionIndex = 24643;
+	inline static constexpr unsigned int RtModifierPropertyOverrideData_TypeDefinitionIndex = 25293;
 
 	class RtModifierPropertyOverrideData : public ::RPG::GameCore::JsonConfig
 	{

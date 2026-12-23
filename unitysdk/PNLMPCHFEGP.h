@@ -5,25 +5,24 @@
 class BOJKDLCIJCN;
 namespace System { class String; }
 
-#define PNLMPCHFEGP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC80670)
-#define PNLMPCHFEGP_DKDLBLLMPNE_OFFSET UNITYSDK_OFFSET(0xCC80750)
-#define PNLMPCHFEGP_GET_NAME_OFFSET UNITYSDK_OFFSET(0xCC80700)
-#define PNLMPCHFEGP_GHLBAAJGKJG_OFFSET UNITYSDK_OFFSET(0xCC806A0)
-#define PNLMPCHFEGP_MNLDMBGAJIF_OFFSET UNITYSDK_OFFSET(0xCC80710)
+#define PNLMPCHFEGP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4AC480)
+#define PNLMPCHFEGP_DKDLBLLMPNE_OFFSET UNITYSDK_OFFSET(0xD4AC560)
+#define PNLMPCHFEGP_GET_NAME_OFFSET UNITYSDK_OFFSET(0xD4AC510)
+#define PNLMPCHFEGP_GHLBAAJGKJG_OFFSET UNITYSDK_OFFSET(0xD4AC4B0)
+#define PNLMPCHFEGP_MNLDMBGAJIF_OFFSET UNITYSDK_OFFSET(0xD4AC520)
 
-inline static constexpr unsigned int PNLMPCHFEGP_TypeDefinitionIndex = 63540;
+inline static constexpr unsigned int PNLMPCHFEGP_TypeDefinitionIndex = 64718;
 
 	class PNLMPCHFEGP : public ::System::Object
 	{
 	public:
-		::BOJKDLCIJCN* PBJAENMIKEJ; // 0x10
-		::System::String* _Name_k__BackingField; // 0x18
-		::System::Int16 NDOGICGCDIP; // 0x20
-		::System::Byte _padding0[0x2];
-		::RPG::GameCore::GroupPropertySide EGHDMDEJICM; // 0x24
-		::System::Int16 BFLNNOEKIGE; // 0x28
-		::System::Int16 AIKAPJELHNK; // 0x2A
-		::System::UInt32 LLDCHLHNADA; // 0x2C
+		::System::String* _Name_k__BackingField; // 0x10
+		::BOJKDLCIJCN* PBJAENMIKEJ; // 0x18
+		::RPG::GameCore::GroupPropertySide EGHDMDEJICM; // 0x20
+		::System::UInt32 LLDCHLHNADA; // 0x24
+		::System::Int16 NDOGICGCDIP; // 0x28
+		::System::Int16 BFLNNOEKIGE; // 0x2A
+		::System::Int16 AIKAPJELHNK; // 0x2C
 		::System::Void _ctor(::System::UInt32 a1, ::System::String* a2, ::System::Int16 a3, ::System::Int16 a4, ::System::Int16 a5, ::RPG::GameCore::GroupPropertySide a6)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::String*, ::System::Int16, ::System::Int16, ::System::Int16, ::RPG::GameCore::GroupPropertySide))((::PBYTE)hIl2Cpp + PNLMPCHFEGP_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6);

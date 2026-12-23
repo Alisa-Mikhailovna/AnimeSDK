@@ -3,10 +3,10 @@
 class DOAPHOAMCDH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CDCCKPGIMOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD0CA7F0)
-#define CDCCKPGIMOJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0CA820)
+#define CDCCKPGIMOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xDAE54C0)
+#define CDCCKPGIMOJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDAE54F0)
 
-inline static constexpr unsigned int CDCCKPGIMOJ_TypeDefinitionIndex = 53946;
+inline static constexpr unsigned int CDCCKPGIMOJ_TypeDefinitionIndex = 55075;
 
 	class CDCCKPGIMOJ
 	{

@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define SYSTEM_LAZYHELPERS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D400540)
+#define SYSTEM_LAZYHELPERS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E23FC90)
 
 namespace System
 {
@@ -14,7 +14,7 @@ namespace System
 	public:
 		static ::System::Object** StaticGet_PUBLICATION_ONLY_SENTINEL()
 		{
-			return (::System::Object**)UnitySDK::FromName("System", "LazyHelpers")->GetStaticField(0x19B80);
+			return (::System::Object**)UnitySDK::FromName("System", "LazyHelpers")->GetStaticField(0x13E00);
 		}
 
 		static ::System::Void _cctor()

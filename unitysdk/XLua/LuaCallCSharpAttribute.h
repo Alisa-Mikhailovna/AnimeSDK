@@ -3,12 +3,12 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/XLua/GenFlag.h"
 
-#define XLUA_LUACALLCSHARPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D665090)
-#define XLUA_LUACALLCSHARPATTRIBUTE_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x1D665080)
+#define XLUA_LUACALLCSHARPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A81A0)
+#define XLUA_LUACALLCSHARPATTRIBUTE_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x1E4A8190)
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaCallCSharpAttribute_TypeDefinitionIndex = 5604;
+	inline static constexpr unsigned int LuaCallCSharpAttribute_TypeDefinitionIndex = 5616;
 
 	class LuaCallCSharpAttribute : public ::System::Attribute
 	{

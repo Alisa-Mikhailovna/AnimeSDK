@@ -10,13 +10,13 @@ namespace RPG::Client { class MonoEmoPlayableGraph; }
 namespace RPGTools::Timeline::Emotion { class PoseData; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_EMOTION_EMOTIMELINECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3CBA20)
-#define RPGTOOLS_TIMELINE_EMOTION_EMOTIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3CBCB0)
-#define RPGTOOLS_TIMELINE_EMOTION_EMOTIMELINECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF3CBA10)
+#define RPGTOOLS_TIMELINE_EMOTION_EMOTIMELINECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDA0AD0)
+#define RPGTOOLS_TIMELINE_EMOTION_EMOTIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDA0D60)
+#define RPGTOOLS_TIMELINE_EMOTION_EMOTIMELINECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDA0AC0)
 
 namespace RPGTools::Timeline::Emotion
 {
-	inline static constexpr unsigned int EmoTimelineClip_TypeDefinitionIndex = 49788;
+	inline static constexpr unsigned int EmoTimelineClip_TypeDefinitionIndex = 50650;
 
 	class EmoTimelineClip : public ::UnityEngine::Playables::PlayableAsset
 	{

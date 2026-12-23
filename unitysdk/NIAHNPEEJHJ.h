@@ -5,9 +5,9 @@ class CKFDNGOHNPC;
 class LIJOBNIMALC;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NIAHNPEEJHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB27EB0)
+#define NIAHNPEEJHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97A860)
 
-inline static constexpr unsigned int NIAHNPEEJHJ_TypeDefinitionIndex = 43163;
+inline static constexpr unsigned int NIAHNPEEJHJ_TypeDefinitionIndex = 43811;
 
 	class NIAHNPEEJHJ : public ::System::Object
 	{

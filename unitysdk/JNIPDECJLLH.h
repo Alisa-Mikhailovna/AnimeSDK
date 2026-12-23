@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define JNIPDECJLLH_CTOR_OFFSET UNITYSDK_OFFSET(0xBAAD300)
+#define JNIPDECJLLH_CTOR_OFFSET UNITYSDK_OFFSET(0xC19E830)
 
-inline static constexpr unsigned int JNIPDECJLLH_TypeDefinitionIndex = 48907;
+inline static constexpr unsigned int JNIPDECJLLH_TypeDefinitionIndex = 49756;
 
 	class JNIPDECJLLH : public ::UnityEngine::Playables::PlayableBehaviour
 	{

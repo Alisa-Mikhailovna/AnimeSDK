@@ -5,22 +5,22 @@ namespace RPG::Client::LittleGame { class ElfRestaurantGameEntity; }
 namespace RPG::GameCore { class ST_Main_ElfCustomerDrink; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OEFKMHPCACD_AJMLMFCGGBM_OFFSET UNITYSDK_OFFSET(0xC6E30B0)
-#define OEFKMHPCACD_CTOR_OFFSET UNITYSDK_OFFSET(0xC6E2760)
-#define OEFKMHPCACD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC6E3230)
-#define OEFKMHPCACD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6E2780)
-#define OEFKMHPCACD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC6E2B80)
-#define OEFKMHPCACD_TICK_OFFSET UNITYSDK_OFFSET(0xC6E2BD0)
+#define OEFKMHPCACD_AJMLMFCGGBM_OFFSET UNITYSDK_OFFSET(0xCF01C90)
+#define OEFKMHPCACD_CTOR_OFFSET UNITYSDK_OFFSET(0xCF01340)
+#define OEFKMHPCACD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCF01E10)
+#define OEFKMHPCACD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF01360)
+#define OEFKMHPCACD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCF01760)
+#define OEFKMHPCACD_TICK_OFFSET UNITYSDK_OFFSET(0xCF017B0)
 
-inline static constexpr unsigned int OEFKMHPCACD_TypeDefinitionIndex = 53256;
+inline static constexpr unsigned int OEFKMHPCACD_TypeDefinitionIndex = 54369;
 
 	class OEFKMHPCACD
 	{
 	public:
 		::RPG::Client::ElfRestaurantGameInstance* MIJMIIENKAK; // 0x28
 		::RPG::Client::LittleGame::ElfRestaurantGameEntity* PCPOJALEGGF; // 0x30
-		::System::Single PGMIOKKLHIE; // 0x38
-		::System::Single HBDJCFFDGDD; // 0x3C
+		::System::Single HBDJCFFDGDD; // 0x38
+		::System::Single PGMIOKKLHIE; // 0x3C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ST_Main_ElfCustomerDrink* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ST_Main_ElfCustomerDrink*))((::PBYTE)hIl2Cpp + OEFKMHPCACD_CTOR_OFFSET))(this, a1, a2);

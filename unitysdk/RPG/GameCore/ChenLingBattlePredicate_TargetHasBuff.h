@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BaseChenLingBattleTargetEvaluator; }
 namespace RPG::GameCore { class BaseChenLingBattleValueGetter; }
 namespace RPG::GameCore { class ChenLingBattlePredicate_TargetHasBuff; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEPREDICATE_TARGETHASBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7974F0)
-#define RPG_GAMECORE_CHENLINGBATTLEPREDICATE_TARGETHASBUFF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E797500)
-#define RPG_GAMECORE_CHENLINGBATTLEPREDICATE_TARGETHASBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7974A0)
+#define RPG_GAMECORE_CHENLINGBATTLEPREDICATE_TARGETHASBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F646290)
+#define RPG_GAMECORE_CHENLINGBATTLEPREDICATE_TARGETHASBUFF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6462A0)
+#define RPG_GAMECORE_CHENLINGBATTLEPREDICATE_TARGETHASBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F646240)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattlePredicate_TargetHasBuff_TypeDefinitionIndex = 15970;
+	inline static constexpr unsigned int ChenLingBattlePredicate_TargetHasBuff_TypeDefinitionIndex = 16340;
 
 	class ChenLingBattlePredicate_TargetHasBuff : public ::RPG::GameCore::BaseChenLingBattlePredicate
 	{

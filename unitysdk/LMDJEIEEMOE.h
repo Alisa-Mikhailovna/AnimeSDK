@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class ByIsBodyPartClientOnly; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMDJEIEEMOE_CTOR_OFFSET UNITYSDK_OFFSET(0xC01ACF0)
+#define LMDJEIEEMOE_CTOR_OFFSET UNITYSDK_OFFSET(0xC7852D0)
 
-inline static constexpr unsigned int LMDJEIEEMOE_TypeDefinitionIndex = 55805;
+inline static constexpr unsigned int LMDJEIEEMOE_TypeDefinitionIndex = 56934;
 
 	class LMDJEIEEMOE : public ::LBDBJGIIIAK
 	{

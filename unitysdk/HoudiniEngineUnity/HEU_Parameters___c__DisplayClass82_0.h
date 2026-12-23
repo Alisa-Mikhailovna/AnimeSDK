@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T> class Predicate_1; }
 
-#define HOUDINIENGINEUNITY_HEU_PARAMETERS___C__DISPLAYCLASS82_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CAEFC90)
-#define HOUDINIENGINEUNITY_HEU_PARAMETERS___C__DISPLAYCLASS82_0__INITIALIZE_B__0_OFFSET UNITYSDK_OFFSET(0x1CAF0970)
+#define HOUDINIENGINEUNITY_HEU_PARAMETERS___C__DISPLAYCLASS82_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D90B620)
+#define HOUDINIENGINEUNITY_HEU_PARAMETERS___C__DISPLAYCLASS82_0__INITIALIZE_B__0_OFFSET UNITYSDK_OFFSET(0x1D90C300)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_Parameters___c__DisplayClass82_0_TypeDefinitionIndex = 41528;
+	inline static constexpr unsigned int HEU_Parameters___c__DisplayClass82_0_TypeDefinitionIndex = 42186;
 
 	class HEU_Parameters___c__DisplayClass82_0 : public ::System::Object
 	{

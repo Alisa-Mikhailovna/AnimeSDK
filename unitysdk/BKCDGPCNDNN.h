@@ -6,11 +6,11 @@ class KNHCNPDALBB;
 class NKFJNBDNEJA;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define BKCDGPCNDNN_AGCMADLIKOJ_OFFSET UNITYSDK_OFFSET(0xC103040)
-#define BKCDGPCNDNN_CTOR_OFFSET UNITYSDK_OFFSET(0xC102FB0)
-#define BKCDGPCNDNN_GMCFMKCBCBN_OFFSET UNITYSDK_OFFSET(0xC102FC0)
+#define BKCDGPCNDNN_AGCMADLIKOJ_OFFSET UNITYSDK_OFFSET(0xC814330)
+#define BKCDGPCNDNN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8142A0)
+#define BKCDGPCNDNN_GMCFMKCBCBN_OFFSET UNITYSDK_OFFSET(0xC8142B0)
 
-inline static constexpr unsigned int BKCDGPCNDNN_TypeDefinitionIndex = 82928;
+inline static constexpr unsigned int BKCDGPCNDNN_TypeDefinitionIndex = 84836;
 
 	class BKCDGPCNDNN : public ::System::Object
 	{

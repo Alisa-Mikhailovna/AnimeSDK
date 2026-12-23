@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByContainCustomString; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OKOBKNADKCE_CTOR_OFFSET UNITYSDK_OFFSET(0xC7ECA70)
-#define OKOBKNADKCE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7ECAA0)
+#define OKOBKNADKCE_CTOR_OFFSET UNITYSDK_OFFSET(0xCFE6A80)
+#define OKOBKNADKCE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCFE6AB0)
 
-inline static constexpr unsigned int OKOBKNADKCE_TypeDefinitionIndex = 55756;
+inline static constexpr unsigned int OKOBKNADKCE_TypeDefinitionIndex = 56885;
 
 	class OKOBKNADKCE
 	{

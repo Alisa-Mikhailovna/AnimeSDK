@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageInfiniteGroupRow; }
 
-#define RPG_GAMECORE_STAGEINFINITEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED20210)
-#define RPG_GAMECORE_STAGEINFINITEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED20100)
+#define RPG_GAMECORE_STAGEINFINITEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC68000)
+#define RPG_GAMECORE_STAGEINFINITEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC67EF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageInfiniteGroupRow_TypeDefinitionIndex = 15305;
+	inline static constexpr unsigned int StageInfiniteGroupRow_TypeDefinitionIndex = 15675;
 
 	class StageInfiniteGroupRow : public ::System::Object
 	{

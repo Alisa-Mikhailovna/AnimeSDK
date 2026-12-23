@@ -6,25 +6,25 @@ namespace RPG::Client { class ItemDisplayData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_TREASURECHALLENGESETTLEMENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xED89E70)
-#define RPG_CLIENT_TREASURECHALLENGESETTLEMENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xED89EB0)
-#define RPG_CLIENT_TREASURECHALLENGESETTLEMENT___C__CREATESETTLEMENT_B__0_0_OFFSET UNITYSDK_OFFSET(0xED89EC0)
+#define RPG_CLIENT_TREASURECHALLENGESETTLEMENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF782910)
+#define RPG_CLIENT_TREASURECHALLENGESETTLEMENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF782950)
+#define RPG_CLIENT_TREASURECHALLENGESETTLEMENT___C__CREATESETTLEMENT_B__0_0_OFFSET UNITYSDK_OFFSET(0xF782960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TreasureChallengeSettlement___c_TypeDefinitionIndex = 68722;
+	inline static constexpr unsigned int TreasureChallengeSettlement___c_TypeDefinitionIndex = 69923;
 
 	class TreasureChallengeSettlement___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::ItemDisplayData*, ::RPG::GameCore::ItemRarity>** StaticGet___9__0_0()
-		{
-			return (::System::Func_2<::RPG::Client::ItemDisplayData*, ::RPG::GameCore::ItemRarity>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x355A0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x355A8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x36750);
+		}
+
+		static ::System::Func_2<::RPG::Client::ItemDisplayData*, ::RPG::GameCore::ItemRarity>** StaticGet___9__0_0()
+		{
+			return (::System::Func_2<::RPG::Client::ItemDisplayData*, ::RPG::GameCore::ItemRarity>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x36758);
 		}
 
 		static ::System::Void _cctor()

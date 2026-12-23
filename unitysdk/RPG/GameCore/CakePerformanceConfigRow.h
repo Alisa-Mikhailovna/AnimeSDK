@@ -6,23 +6,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakePerformanceConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAKEPERFORMANCECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E759160)
-#define RPG_GAMECORE_CAKEPERFORMANCECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E758EF0)
+#define RPG_GAMECORE_CAKEPERFORMANCECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F607DC0)
+#define RPG_GAMECORE_CAKEPERFORMANCECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F607B50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakePerformanceConfigRow_TypeDefinitionIndex = 13002;
+	inline static constexpr unsigned int CakePerformanceConfigRow_TypeDefinitionIndex = 13368;
 
 	class CakePerformanceConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ActorsList; // 0x10
 		::System::String* MoviePicPath; // 0x18
-		::System::UInt32 ID; // 0x20
+		::System::UInt32 PerformanceID; // 0x20
 		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID PerformanceName; // 0x28
-		::System::UInt32 PerformanceID; // 0x38
-		::System::UInt32 QuestID; // 0x3C
+		::System::UInt32 QuestID; // 0x38
+		::System::UInt32 ID; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CAKEPERFORMANCECONFIGROW_CTOR_OFFSET))(this);

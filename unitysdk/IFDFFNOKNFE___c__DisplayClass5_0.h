@@ -4,10 +4,10 @@
 class PHKFMKDHNBO;
 namespace RPG::GameCore { class SkillData; }
 
-#define IFDFFNOKNFE___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16E79BE0)
-#define IFDFFNOKNFE___C__DISPLAYCLASS5_0__REMOVESKILLDATA_B__0_OFFSET UNITYSDK_OFFSET(0x16E79E80)
+#define IFDFFNOKNFE___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17A07080)
+#define IFDFFNOKNFE___C__DISPLAYCLASS5_0__REMOVESKILLDATA_B__0_OFFSET UNITYSDK_OFFSET(0x17A07320)
 
-inline static constexpr unsigned int IFDFFNOKNFE___c__DisplayClass5_0_TypeDefinitionIndex = 74206;
+inline static constexpr unsigned int IFDFFNOKNFE___c__DisplayClass5_0_TypeDefinitionIndex = 75416;
 
 	class IFDFFNOKNFE___c__DisplayClass5_0 : public ::System::Object
 	{

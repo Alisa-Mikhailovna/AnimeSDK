@@ -5,14 +5,14 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameBillboardConfig; }
 
-#define RPG_GAMECORE_LITTLEGAMEBILLBOARDCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA1EBE0)
-#define RPG_GAMECORE_LITTLEGAMEBILLBOARDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA1E860)
-#define RPG_GAMECORE_LITTLEGAMEBILLBOARDCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA1E870)
-#define RPG_GAMECORE_LITTLEGAMEBILLBOARDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA1E800)
+#define RPG_GAMECORE_LITTLEGAMEBILLBOARDCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8C9030)
+#define RPG_GAMECORE_LITTLEGAMEBILLBOARDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C8CB0)
+#define RPG_GAMECORE_LITTLEGAMEBILLBOARDCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8C8CC0)
+#define RPG_GAMECORE_LITTLEGAMEBILLBOARDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C8C50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameBillboardConfig_TypeDefinitionIndex = 18996;
+	inline static constexpr unsigned int LittleGameBillboardConfig_TypeDefinitionIndex = 19616;
 
 	class LittleGameBillboardConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{
@@ -29,7 +29,7 @@ namespace RPG::GameCore
 		::System::Single OverrideShowDistance; // 0x30
 		static ::RPG::GameCore::LittleGameBillboardConfig** StaticGet_DefaultBillboardConfig()
 		{
-			return (::RPG::GameCore::LittleGameBillboardConfig**)UnitySDK::FromName("RPG.GameCore", "LittleGameBillboardConfig")->GetStaticField(0x3C910);
+			return (::RPG::GameCore::LittleGameBillboardConfig**)UnitySDK::FromName("RPG.GameCore", "LittleGameBillboardConfig")->GetStaticField(0x2A7B0);
 		}
 
 		::System::Void _ctor()

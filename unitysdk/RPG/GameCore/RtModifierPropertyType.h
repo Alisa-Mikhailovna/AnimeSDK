@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtModifierPropertyType_TypeDefinitionIndex = 25287;
+	inline static constexpr unsigned int RtModifierPropertyType_TypeDefinitionIndex = 25944;
 
 	enum class RtModifierPropertyType : ::System::Int32
 	{

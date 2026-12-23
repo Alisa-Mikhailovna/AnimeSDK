@@ -7,28 +7,28 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class LevelEntityActionDelayChanged; }
 
-#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_CLEAR_OFFSET UNITYSDK_OFFSET(0xF1EE7E0)
-#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_COPY_OFFSET UNITYSDK_OFFSET(0xF1EE760)
-#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_CTOR_OFFSET UNITYSDK_OFFSET(0xF1EE8D0)
-#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF1EE880)
-#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF1EE830)
-#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_INIT_OFFSET UNITYSDK_OFFSET(0xF1EE6A0)
+#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_CLEAR_OFFSET UNITYSDK_OFFSET(0xFBB6120)
+#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_COPY_OFFSET UNITYSDK_OFFSET(0xFBB60A0)
+#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_CTOR_OFFSET UNITYSDK_OFFSET(0xFBB6210)
+#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xFBB61C0)
+#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xFBB6170)
+#define RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_INIT_OFFSET UNITYSDK_OFFSET(0xFBB5FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelEntityActionDelayChanged_TypeDefinitionIndex = 58006;
+	inline static constexpr unsigned int LevelEntityActionDelayChanged_TypeDefinitionIndex = 59137;
 
 	class LevelEntityActionDelayChanged : public ::CMPGEAFHHDC
 	{
 	public:
 		::RPG::GameCore::GameEntity* SourceEntityRef; // 0x18
 		::RPG::GameCore::GameEntity* EntityRef; // 0x20
-		::RPG::GameCore::FixPoint ChangeValue; // 0x28
-		::RPG::GameCore::FixPoint PrevValue; // 0x30
-		::RPG::GameCore::FixPoint CurrentValue; // 0x38
-		::System::Boolean ForbidSortEntities; // 0x40
+		::RPG::GameCore::FixPoint PrevValue; // 0x28
+		::RPG::GameCore::FixPoint ChangeValue; // 0x30
+		::System::Boolean ForbidSortEntities; // 0x38
 		::System::Byte _padding0[0x3];
-		::RPG::GameCore::ActionDelayChangeReason Reason; // 0x44
+		::RPG::GameCore::ActionDelayChangeReason Reason; // 0x3C
+		::RPG::GameCore::FixPoint CurrentValue; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LEVELENTITYACTIONDELAYCHANGED_CTOR_OFFSET))(this);

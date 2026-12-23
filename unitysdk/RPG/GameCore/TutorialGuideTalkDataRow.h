@@ -6,19 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TutorialGuideTalkDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TUTORIALGUIDETALKDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE7EE20)
-#define RPG_GAMECORE_TUTORIALGUIDETALKDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE7E3D0)
+#define RPG_GAMECORE_TUTORIALGUIDETALKDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD28DA0)
+#define RPG_GAMECORE_TUTORIALGUIDETALKDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD28340)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialGuideTalkDataRow_TypeDefinitionIndex = 15538;
+	inline static constexpr unsigned int TutorialGuideTalkDataRow_TypeDefinitionIndex = 15908;
 
 	class TutorialGuideTalkDataRow : public ::System::Object
 	{
 	public:
 		::System::String* AvatarHeadIcon; // 0x10
-		::RPG::Client::TextID TalkDataText; // 0x18
-		::System::UInt32 ID; // 0x28
+		::System::UInt32 ID; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID TalkDataText; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TUTORIALGUIDETALKDATAROW_CTOR_OFFSET))(this);

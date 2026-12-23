@@ -10,20 +10,20 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Text; }
 
-#define MIHOYO_SDK_POPUPDIALOG_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D131CE0)
-#define MIHOYO_SDK_POPUPDIALOG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D132EF0)
-#define MIHOYO_SDK_POPUPDIALOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D132EA0)
-#define MIHOYO_SDK_POPUPDIALOG_HIDE_OFFSET UNITYSDK_OFFSET(0x1D132AB0)
-#define MIHOYO_SDK_POPUPDIALOG_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1D132E70)
-#define MIHOYO_SDK_POPUPDIALOG_ONTAPBOTTOM_OFFSET UNITYSDK_OFFSET(0x1D132E00)
-#define MIHOYO_SDK_POPUPDIALOG_ONTAPCLOSE_OFFSET UNITYSDK_OFFSET(0x1D132D20)
-#define MIHOYO_SDK_POPUPDIALOG_ONTAPTOP_OFFSET UNITYSDK_OFFSET(0x1D132D90)
-#define MIHOYO_SDK_POPUPDIALOG_SHOW_OFFSET UNITYSDK_OFFSET(0x1D132720)
-#define MIHOYO_SDK_POPUPDIALOG_START_OFFSET UNITYSDK_OFFSET(0x1D132560)
+#define MIHOYO_SDK_POPUPDIALOG_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DF7A310)
+#define MIHOYO_SDK_POPUPDIALOG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF7B520)
+#define MIHOYO_SDK_POPUPDIALOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7B4D0)
+#define MIHOYO_SDK_POPUPDIALOG_HIDE_OFFSET UNITYSDK_OFFSET(0x1DF7B0E0)
+#define MIHOYO_SDK_POPUPDIALOG_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1DF7B4A0)
+#define MIHOYO_SDK_POPUPDIALOG_ONTAPBOTTOM_OFFSET UNITYSDK_OFFSET(0x1DF7B430)
+#define MIHOYO_SDK_POPUPDIALOG_ONTAPCLOSE_OFFSET UNITYSDK_OFFSET(0x1DF7B350)
+#define MIHOYO_SDK_POPUPDIALOG_ONTAPTOP_OFFSET UNITYSDK_OFFSET(0x1DF7B3C0)
+#define MIHOYO_SDK_POPUPDIALOG_SHOW_OFFSET UNITYSDK_OFFSET(0x1DF7AD50)
+#define MIHOYO_SDK_POPUPDIALOG_START_OFFSET UNITYSDK_OFFSET(0x1DF7AB90)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PopupDialog_TypeDefinitionIndex = 8017;
+	inline static constexpr unsigned int PopupDialog_TypeDefinitionIndex = 8060;
 
 	class PopupDialog : public ::MiHoYo::SDK::UIElement
 	{
@@ -43,12 +43,12 @@ namespace MiHoYo::SDK
 		::UnityEngine::UI::Text* bottomButtonText; // 0xA8
 		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
 		{
-			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "PopupDialog")->GetStaticField(0x19AD0);
+			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "PopupDialog")->GetStaticField(0xD550);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::Action*>** StaticGet_PopupDialogHideTaskList()
 		{
-			return (::System::Collections::Generic::List_1<::System::Action*>**)UnitySDK::FromName("MiHoYo.SDK", "PopupDialog")->GetStaticField(0x19AD8);
+			return (::System::Collections::Generic::List_1<::System::Action*>**)UnitySDK::FromName("MiHoYo.SDK", "PopupDialog")->GetStaticField(0xD558);
 		}
 
 		// static const ::System::String* PrefabName; // 0x0

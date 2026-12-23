@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_LITTLEGAME_PRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCD30)
+#define RPG_CLIENT_LITTLEGAME_PRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA272B0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int PresetConfig_TypeDefinitionIndex = 43300;
+	inline static constexpr unsigned int PresetConfig_TypeDefinitionIndex = 43948;
 
 	class PresetConfig : public ::System::Object
 	{

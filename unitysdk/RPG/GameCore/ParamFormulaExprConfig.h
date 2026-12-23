@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ParamFormulaExprConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_PARAMFORMULAEXPRCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB07540)
-#define RPG_GAMECORE_PARAMFORMULAEXPRCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB07550)
-#define RPG_GAMECORE_PARAMFORMULAEXPRCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB074F0)
+#define RPG_GAMECORE_PARAMFORMULAEXPRCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B1B10)
+#define RPG_GAMECORE_PARAMFORMULAEXPRCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9B1B20)
+#define RPG_GAMECORE_PARAMFORMULAEXPRCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B1AC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParamFormulaExprConfig_TypeDefinitionIndex = 17256;
+	inline static constexpr unsigned int ParamFormulaExprConfig_TypeDefinitionIndex = 17871;
 
 	class ParamFormulaExprConfig : public ::RPG::GameCore::MiParameterConfigBase
 	{

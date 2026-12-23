@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ElfBehaviorStateContentItem; }
 namespace RPG::GameCore { class ElfBehaviorStateEmojiItem; }
 namespace RPG::GameCore { class ElfBehaviorStateItem; }
 
-#define RPG_GAMECORE_ELFBEHAVIORSTATEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E871DA0)
-#define RPG_GAMECORE_ELFBEHAVIORSTATEITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E871BE0)
+#define RPG_GAMECORE_ELFBEHAVIORSTATEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F706C20)
+#define RPG_GAMECORE_ELFBEHAVIORSTATEITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F706A60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfBehaviorStateItem_TypeDefinitionIndex = 18664;
+	inline static constexpr unsigned int ElfBehaviorStateItem_TypeDefinitionIndex = 19284;
 
 	class ElfBehaviorStateItem : public ::RPG::GameCore::JsonConfig
 	{

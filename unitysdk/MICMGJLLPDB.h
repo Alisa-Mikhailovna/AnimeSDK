@@ -5,20 +5,20 @@ namespace RPG::GameCore { class ShowTransitionLoadingUI; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define MICMGJLLPDB_AILOHLMKGBB_OFFSET UNITYSDK_OFFSET(0xC206230)
-#define MICMGJLLPDB_CTOR_OFFSET UNITYSDK_OFFSET(0xC205F50)
-#define MICMGJLLPDB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC205F60)
-#define MICMGJLLPDB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC205FA0)
-#define MICMGJLLPDB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC206180)
-#define MICMGJLLPDB_TICK_OFFSET UNITYSDK_OFFSET(0xC2061D0)
+#define MICMGJLLPDB_AILOHLMKGBB_OFFSET UNITYSDK_OFFSET(0xC992470)
+#define MICMGJLLPDB_CTOR_OFFSET UNITYSDK_OFFSET(0xC992190)
+#define MICMGJLLPDB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC9921A0)
+#define MICMGJLLPDB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9921E0)
+#define MICMGJLLPDB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC9923C0)
+#define MICMGJLLPDB_TICK_OFFSET UNITYSDK_OFFSET(0xC992410)
 
-inline static constexpr unsigned int MICMGJLLPDB_TypeDefinitionIndex = 59965;
+inline static constexpr unsigned int MICMGJLLPDB_TypeDefinitionIndex = 61101;
 
 	class MICMGJLLPDB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowTransitionLoadingUI* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowTransitionLoadingUI* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowTransitionLoadingUI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowTransitionLoadingUI*))((::PBYTE)hIl2Cpp + MICMGJLLPDB_CTOR_OFFSET))(this, a1, a2);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSoundEventInCD; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KIFEKPPKGEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBCB4600)
-#define KIFEKPPKGEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBCB4630)
+#define KIFEKPPKGEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC3A7B30)
+#define KIFEKPPKGEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3A7B60)
 
-inline static constexpr unsigned int KIFEKPPKGEL_TypeDefinitionIndex = 53698;
+inline static constexpr unsigned int KIFEKPPKGEL_TypeDefinitionIndex = 54826;
 
 	class KIFEKPPKGEL
 	{

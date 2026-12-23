@@ -9,12 +9,12 @@ namespace RPG::GameCore { class PhotoGraphTipRangeConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PHOTOGRAPHAIMCONTAINERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB27D10)
-#define RPG_GAMECORE_PHOTOGRAPHAIMCONTAINERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB27790)
+#define RPG_GAMECORE_PHOTOGRAPHAIMCONTAINERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D2310)
+#define RPG_GAMECORE_PHOTOGRAPHAIMCONTAINERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D1DC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphAimContainerConfig_TypeDefinitionIndex = 22028;
+	inline static constexpr unsigned int PhotoGraphAimContainerConfig_TypeDefinitionIndex = 22675;
 
 	class PhotoGraphAimContainerConfig : public ::RPG::GameCore::JsonConfig
 	{

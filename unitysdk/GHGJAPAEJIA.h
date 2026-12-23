@@ -5,10 +5,10 @@ class MOBLPGFPLEM;
 namespace RPG::AvatarSystem::Property { template <typename T> class PropertyModifierBuilder_1; }
 namespace RPG::Client::ActivityIdleLive { class IIdleLiveAvatarData; }
 
-#define GHGJAPAEJIA_BUILD_OFFSET UNITYSDK_OFFSET(0x169592A0)
-#define GHGJAPAEJIA_CTOR_OFFSET UNITYSDK_OFFSET(0x16959280)
+#define GHGJAPAEJIA_BUILD_OFFSET UNITYSDK_OFFSET(0x174AD900)
+#define GHGJAPAEJIA_CTOR_OFFSET UNITYSDK_OFFSET(0x174AD8E0)
 
-inline static constexpr unsigned int GHGJAPAEJIA_TypeDefinitionIndex = 77460;
+inline static constexpr unsigned int GHGJAPAEJIA_TypeDefinitionIndex = 78704;
 
 	class GHGJAPAEJIA
 	{

@@ -3,67 +3,67 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define AKJOPOJBHBH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5B9970)
-#define AKJOPOJBHBH_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5B9960)
+#define AKJOPOJBHBH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3FC9F0)
+#define AKJOPOJBHBH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3FC9E0)
 
-inline static constexpr unsigned int AKJOPOJBHBH_TypeDefinitionIndex = 42521;
+inline static constexpr unsigned int AKJOPOJBHBH_TypeDefinitionIndex = 43166;
 
 	class AKJOPOJBHBH : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_JBOPMGIKINB()
+		static ::System::String** StaticGet_BIGMHPPPEOG()
 		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xEF0);
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF70);
 		}
 
 		static ::System::String** StaticGet_OJEDGJBJFEC()
 		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xEF8);
-		}
-
-		static ::System::String** StaticGet_LIKMDKFMHME()
-		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF00);
-		}
-
-		static ::System::String** StaticGet_GBKLLIPLNLM()
-		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF08);
-		}
-
-		static ::System::String** StaticGet_BIGMHPPPEOG()
-		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF10);
-		}
-
-		static ::System::String** StaticGet_BDFAFPKNNIN()
-		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF18);
-		}
-
-		static ::System::String** StaticGet_ADHGPGDGDPD()
-		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF20);
-		}
-
-		static ::System::String** StaticGet_IEHFEKGPGDA()
-		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF28);
-		}
-
-		static ::System::String** StaticGet_EKIALHINAAD()
-		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF30);
-		}
-
-		static ::System::String** StaticGet_CIENEEBKPBN()
-		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF38);
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF78);
 		}
 
 		static ::System::String** StaticGet_FKGGINBEPOA()
 		{
-			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF40);
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF80);
+		}
+
+		static ::System::String** StaticGet_EKIALHINAAD()
+		{
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF88);
+		}
+
+		static ::System::String** StaticGet_GBKLLIPLNLM()
+		{
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF90);
+		}
+
+		static ::System::String** StaticGet_JBOPMGIKINB()
+		{
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xF98);
+		}
+
+		static ::System::String** StaticGet_BDFAFPKNNIN()
+		{
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xFA0);
+		}
+
+		static ::System::String** StaticGet_CIENEEBKPBN()
+		{
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xFA8);
+		}
+
+		static ::System::String** StaticGet_ADHGPGDGDPD()
+		{
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xFB0);
+		}
+
+		static ::System::String** StaticGet_LIKMDKFMHME()
+		{
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xFB8);
+		}
+
+		static ::System::String** StaticGet_IEHFEKGPGDA()
+		{
+			return (::System::String**)UnitySDK::FromName("", "AKJOPOJBHBH")->GetStaticField(0xFC0);
 		}
 
 		// static const ::System::String* AOLEEFGJKOJ; // 0x0

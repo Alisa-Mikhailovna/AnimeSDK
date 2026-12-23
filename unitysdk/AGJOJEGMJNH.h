@@ -8,31 +8,31 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class MonoBehaviour; }
 
-#define AGJOJEGMJNH_BIKNOLHCEOC_OFFSET UNITYSDK_OFFSET(0xD5F4950)
-#define AGJOJEGMJNH_CTOR_OFFSET UNITYSDK_OFFSET(0xD5F6630)
-#define AGJOJEGMJNH_GBEAMKCHEEK_OFFSET UNITYSDK_OFFSET(0xD5F40A0)
-#define AGJOJEGMJNH_HBOHKIPCHHE_OFFSET UNITYSDK_OFFSET(0xD5F48B0)
-#define AGJOJEGMJNH_HPNDIIPEFLJ_OFFSET UNITYSDK_OFFSET(0xD5F4050)
-#define AGJOJEGMJNH_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xD5F3760)
+#define AGJOJEGMJNH_BIKNOLHCEOC_OFFSET UNITYSDK_OFFSET(0xF573260)
+#define AGJOJEGMJNH_CTOR_OFFSET UNITYSDK_OFFSET(0xF574F30)
+#define AGJOJEGMJNH_GBEAMKCHEEK_OFFSET UNITYSDK_OFFSET(0xF5729B0)
+#define AGJOJEGMJNH_HBOHKIPCHHE_OFFSET UNITYSDK_OFFSET(0xF5731C0)
+#define AGJOJEGMJNH_HPNDIIPEFLJ_OFFSET UNITYSDK_OFFSET(0xF572960)
+#define AGJOJEGMJNH_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xF572070)
 
-inline static constexpr unsigned int AGJOJEGMJNH_TypeDefinitionIndex = 72344;
+inline static constexpr unsigned int AGJOJEGMJNH_TypeDefinitionIndex = 73559;
 
 	class AGJOJEGMJNH : public ::RPG::Client::BehaviorBase
 	{
 	public:
 		::UnityEngine::GameObject* EJDCMEDEBGO; // 0x18
-		::UnityEngine::MaterialPropertyBlock* HMHMGLCEALK; // 0x20
+		::UnityEngine::GameObject* JPCMHJPCJLP; // 0x20
 		::UnityEngine::GameObject* JJGCCEGHDDM; // 0x28
-		::UnityEngine::GameObject* JPCMHJPCJLP; // 0x30
-		::UnityEngine::Quaternion NCMEPPHLGEG; // 0x38
-		::UnityEngine::Vector3 NFBLJCEJGDL; // 0x48
-		::System::Single DLHGCGFDLBN; // 0x54
-		::UnityEngine::Vector3 NOKOFCBMICO; // 0x58
-		::UnityEngine::Vector3 BHOPCDGLGEE; // 0x64
-		::System::Single NECEODNNDMA; // 0x70
-		::UnityEngine::Vector3 ICNBBLAOJGH; // 0x74
-		::System::Single JBMGKOLIJBD; // 0x80
-		::System::Single AJOEFOBJGBH; // 0x84
+		::UnityEngine::MaterialPropertyBlock* HMHMGLCEALK; // 0x30
+		::UnityEngine::Vector3 NOKOFCBMICO; // 0x38
+		::UnityEngine::Vector3 BHOPCDGLGEE; // 0x44
+		::System::Single DLHGCGFDLBN; // 0x50
+		::System::Single JBMGKOLIJBD; // 0x54
+		::System::Single AJOEFOBJGBH; // 0x58
+		::System::Single NECEODNNDMA; // 0x5C
+		::UnityEngine::Vector3 NFBLJCEJGDL; // 0x60
+		::UnityEngine::Vector3 ICNBBLAOJGH; // 0x6C
+		::UnityEngine::Quaternion NCMEPPHLGEG; // 0x78
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AGJOJEGMJNH_CTOR_OFFSET))(this);

@@ -10,22 +10,22 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_ADDEMPTY_OFFSET UNITYSDK_OFFSET(0xF1D2840)
-#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_CTOR_OFFSET UNITYSDK_OFFSET(0xF1D36F0)
-#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_GETCUSTOMVALUE_1_OFFSET UNITYSDK_OFFSET(0xF1D8E40)
-#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_GETCUSTOMVALUE_OFFSET UNITYSDK_OFFSET(0xF1CDF70)
-#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_SETCUSTOMVALUE_OFFSET UNITYSDK_OFFSET(0xF1CE300)
+#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_ADDEMPTY_OFFSET UNITYSDK_OFFSET(0xFB50BA0)
+#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_CTOR_OFFSET UNITYSDK_OFFSET(0xFB519F0)
+#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_GETCUSTOMVALUE_1_OFFSET UNITYSDK_OFFSET(0xFB57140)
+#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_GETCUSTOMVALUE_OFFSET UNITYSDK_OFFSET(0xFB4C340)
+#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUELOOKUP_SETCUSTOMVALUE_OFFSET UNITYSDK_OFFSET(0xFB4C6D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightManager_GridFightCustomValueLookup_TypeDefinitionIndex = 57387;
+	inline static constexpr unsigned int GridFightManager_GridFightCustomValueLookup_TypeDefinitionIndex = 58517;
 
 	class GridFightManager_GridFightCustomValueLookup : public ::System::Object
 	{
 	public:
-		::System::Object* DefaultSourceObject; // 0x10
-		::System::Action_1<::System::Object*>* OnChangedDefault; // 0x18
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::StringHash, ::System::Object*>* _CustomValue; // 0x20
+		::System::Action_1<::System::Object*>* OnChangedDefault; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::StringHash, ::System::Object*>* _CustomValue; // 0x18
+		::System::Object* DefaultSourceObject; // 0x20
 		::RPG::GameCore::GridFightManager_GridFightCustomValue_ValueClassify DefaultClassify; // 0x28
 		::System::Void _ctor()
 		{

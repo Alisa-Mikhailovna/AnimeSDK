@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define PKCFIMPMAAK_CTOR_OFFSET UNITYSDK_OFFSET(0xCBDC090)
+#define PKCFIMPMAAK_CTOR_OFFSET UNITYSDK_OFFSET(0xD3FA110)
 
-inline static constexpr unsigned int PKCFIMPMAAK_TypeDefinitionIndex = 49316;
+inline static constexpr unsigned int PKCFIMPMAAK_TypeDefinitionIndex = 50176;
 
 	class PKCFIMPMAAK : public ::UnityEngine::Playables::PlayableBehaviour
 	{

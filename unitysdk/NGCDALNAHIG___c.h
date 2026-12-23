@@ -4,18 +4,18 @@
 class NGCDALNAHIG;
 namespace System { class Object; }
 
-#define NGCDALNAHIG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE4E2F0)
-#define NGCDALNAHIG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE4E320)
-#define NGCDALNAHIG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FE4E330)
+#define NGCDALNAHIG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D358F0)
+#define NGCDALNAHIG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D35920)
+#define NGCDALNAHIG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20D35930)
 
-inline static constexpr unsigned int NGCDALNAHIG___c_TypeDefinitionIndex = 27543;
+inline static constexpr unsigned int NGCDALNAHIG___c_TypeDefinitionIndex = 28261;
 
 	class NGCDALNAHIG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A080);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4CDC0);
 		}
 
 		static ::System::Void _cctor()

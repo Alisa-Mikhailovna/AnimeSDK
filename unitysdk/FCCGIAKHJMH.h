@@ -8,31 +8,31 @@ namespace RPG::GameCore { class EntityLodLoadingArtData; }
 namespace RPG::GameCore { class EntityRuntimeReplaceArtPrefabConfig; }
 namespace System { class String; }
 
-#define FCCGIAKHJMH_CCTOR_OFFSET UNITYSDK_OFFSET(0x165C8790)
-#define FCCGIAKHJMH_CKGMAJFCFLB_OFFSET UNITYSDK_OFFSET(0x165C8590)
-#define FCCGIAKHJMH_FIMOFHJMJCB_OFFSET UNITYSDK_OFFSET(0x165C8070)
-#define FCCGIAKHJMH_NGIEBCMOPKM_OFFSET UNITYSDK_OFFSET(0x165C8310)
-#define FCCGIAKHJMH_ODPAPLIIDDD_OFFSET UNITYSDK_OFFSET(0x165C7CB0)
-#define FCCGIAKHJMH_PHFIONFIMEH_OFFSET UNITYSDK_OFFSET(0x165C7D70)
+#define FCCGIAKHJMH_CCTOR_OFFSET UNITYSDK_OFFSET(0x170E6100)
+#define FCCGIAKHJMH_CKGMAJFCFLB_OFFSET UNITYSDK_OFFSET(0x170E5F20)
+#define FCCGIAKHJMH_FIMOFHJMJCB_OFFSET UNITYSDK_OFFSET(0x170E5A60)
+#define FCCGIAKHJMH_NGIEBCMOPKM_OFFSET UNITYSDK_OFFSET(0x170E5CD0)
+#define FCCGIAKHJMH_ODPAPLIIDDD_OFFSET UNITYSDK_OFFSET(0x170E56F0)
+#define FCCGIAKHJMH_PHFIONFIMEH_OFFSET UNITYSDK_OFFSET(0x170E5790)
 
-inline static constexpr unsigned int FCCGIAKHJMH_TypeDefinitionIndex = 71717;
+inline static constexpr unsigned int FCCGIAKHJMH_TypeDefinitionIndex = 72928;
 
 	class FCCGIAKHJMH : public ::System::Object
 	{
 	public:
-		static ::RPG::GameCore::CharacterLodConfig** StaticGet_GBPIBEILGLJ()
-		{
-			return (::RPG::GameCore::CharacterLodConfig**)UnitySDK::FromName("", "FCCGIAKHJMH")->GetStaticField(0x488C0);
-		}
-
 		static ::RPG::GameCore::EntityRuntimeReplaceArtPrefabConfig** StaticGet_PJMJBNAGAAP()
 		{
-			return (::RPG::GameCore::EntityRuntimeReplaceArtPrefabConfig**)UnitySDK::FromName("", "FCCGIAKHJMH")->GetStaticField(0x488C8);
+			return (::RPG::GameCore::EntityRuntimeReplaceArtPrefabConfig**)UnitySDK::FromName("", "FCCGIAKHJMH")->GetStaticField(0x20130);
+		}
+
+		static ::RPG::GameCore::CharacterLodConfig** StaticGet_GBPIBEILGLJ()
+		{
+			return (::RPG::GameCore::CharacterLodConfig**)UnitySDK::FromName("", "FCCGIAKHJMH")->GetStaticField(0x20138);
 		}
 
 		static ::System::Int32* StaticGet_GGKBDIMDCEL()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "FCCGIAKHJMH")->GetStaticField(0xEF20);
+			return (::System::Int32*)UnitySDK::FromName("", "FCCGIAKHJMH")->GetStaticField(0x7B10);
 		}
 
 		// static const ::System::String* PLNHFAKJEKH; // 0x0

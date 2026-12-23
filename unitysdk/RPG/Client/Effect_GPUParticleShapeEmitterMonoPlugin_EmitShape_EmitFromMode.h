@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_GPUParticleShapeEmitterMonoPlugin_EmitShape_EmitFromMode_TypeDefinitionIndex = 72461;
+	inline static constexpr unsigned int Effect_GPUParticleShapeEmitterMonoPlugin_EmitShape_EmitFromMode_TypeDefinitionIndex = 73676;
 
 	enum class Effect_GPUParticleShapeEmitterMonoPlugin_EmitShape_EmitFromMode : ::System::Int32
 	{

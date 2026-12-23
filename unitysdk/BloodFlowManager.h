@@ -11,12 +11,12 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Mesh; }
 
-#define BLOODFLOWMANAGER_AWAKE_OFFSET UNITYSDK_OFFSET(0xCB57170)
-#define BLOODFLOWMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xCB57300)
-#define BLOODFLOWMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xCB57250)
-#define BLOODFLOWMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0xCB57200)
+#define BLOODFLOWMANAGER_AWAKE_OFFSET UNITYSDK_OFFSET(0xD5176B0)
+#define BLOODFLOWMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xD517840)
+#define BLOODFLOWMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xD517790)
+#define BLOODFLOWMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0xD517740)
 
-inline static constexpr unsigned int BloodFlowManager_TypeDefinitionIndex = 48480;
+inline static constexpr unsigned int BloodFlowManager_TypeDefinitionIndex = 49326;
 
 	class BloodFlowManager : public ::UnityEngine::MonoBehaviour
 	{

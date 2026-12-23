@@ -7,24 +7,24 @@ namespace RPG::Client { class FateHandbookMasterCollection; }
 namespace RPG::Client { class FateHandbookReijuCollection; }
 namespace RPG::Client { class FateHandbookTraitCollection; }
 
-#define RPG_CLIENT_FATEHANDBOOKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD867850)
-#define RPG_CLIENT_FATEHANDBOOKINFO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD867860)
-#define RPG_CLIENT_FATEHANDBOOKINFO_GET_BUFFCOLLECTION_OFFSET UNITYSDK_OFFSET(0xD867D30)
-#define RPG_CLIENT_FATEHANDBOOKINFO_GET_HOUGUCOLLECTION_OFFSET UNITYSDK_OFFSET(0xD867ED0)
-#define RPG_CLIENT_FATEHANDBOOKINFO_GET_MASTERCOLLECTION_OFFSET UNITYSDK_OFFSET(0xD867F50)
-#define RPG_CLIENT_FATEHANDBOOKINFO_GET_REIJUCOLLECTION_OFFSET UNITYSDK_OFFSET(0xD867E40)
-#define RPG_CLIENT_FATEHANDBOOKINFO_GET_TRAITCOLLECTION_OFFSET UNITYSDK_OFFSET(0xD867DB0)
+#define RPG_CLIENT_FATEHANDBOOKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE1FE580)
+#define RPG_CLIENT_FATEHANDBOOKINFO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE1FE590)
+#define RPG_CLIENT_FATEHANDBOOKINFO_GET_BUFFCOLLECTION_OFFSET UNITYSDK_OFFSET(0xE1FE8A0)
+#define RPG_CLIENT_FATEHANDBOOKINFO_GET_HOUGUCOLLECTION_OFFSET UNITYSDK_OFFSET(0xE1FEA20)
+#define RPG_CLIENT_FATEHANDBOOKINFO_GET_MASTERCOLLECTION_OFFSET UNITYSDK_OFFSET(0xE1FEAA0)
+#define RPG_CLIENT_FATEHANDBOOKINFO_GET_REIJUCOLLECTION_OFFSET UNITYSDK_OFFSET(0xE1FE9A0)
+#define RPG_CLIENT_FATEHANDBOOKINFO_GET_TRAITCOLLECTION_OFFSET UNITYSDK_OFFSET(0xE1FE920)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateHandbookInfo_TypeDefinitionIndex = 65517;
+	inline static constexpr unsigned int FateHandbookInfo_TypeDefinitionIndex = 66705;
 
 	class FateHandbookInfo : public ::System::Object
 	{
 	public:
-		::RPG::Client::FateHandbookBuffCollection* _BuffCollection; // 0x10
+		::RPG::Client::FateHandbookTraitCollection* _TraitCollection; // 0x10
 		::RPG::Client::FateHandbookMasterCollection* _MasterCollection; // 0x18
-		::RPG::Client::FateHandbookTraitCollection* _TraitCollection; // 0x20
+		::RPG::Client::FateHandbookBuffCollection* _BuffCollection; // 0x20
 		::RPG::Client::FateHandbookHouguCollection* _HouguCollection; // 0x28
 		::RPG::Client::FateHandbookReijuCollection* _ReijuCollection; // 0x30
 		::System::Void _ctor()

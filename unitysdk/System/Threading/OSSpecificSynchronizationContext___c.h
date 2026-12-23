@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System::Threading { class OSSpecificSynchronizationContext; }
 
-#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2D0B30)
-#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2D0B60)
-#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C__GET_B__3_0_OFFSET UNITYSDK_OFFSET(0x1D2D0B70)
+#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E10F380)
+#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E10F3B0)
+#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT___C__GET_B__3_0_OFFSET UNITYSDK_OFFSET(0x1E10F3C0)
 
 namespace System::Threading
 {
@@ -15,14 +15,14 @@ namespace System::Threading
 	class OSSpecificSynchronizationContext___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9__3_0()
-		{
-			return (::System::Object**)UnitySDK::FromName("System.Threading", "<>c")->GetStaticField(0x26840);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Threading", "<>c")->GetStaticField(0x26848);
+			return (::System::Object**)UnitySDK::FromName("System.Threading", "<>c")->GetStaticField(0x29750);
+		}
+
+		static ::System::Object** StaticGet___9__3_0()
+		{
+			return (::System::Object**)UnitySDK::FromName("System.Threading", "<>c")->GetStaticField(0x29758);
 		}
 
 		static ::System::Void _cctor()

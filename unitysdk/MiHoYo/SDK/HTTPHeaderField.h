@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HTTPHeaderField_TypeDefinitionIndex = 47335;
+	inline static constexpr unsigned int HTTPHeaderField_TypeDefinitionIndex = 48167;
 
 	enum class HTTPHeaderField : ::System::Int32
 	{

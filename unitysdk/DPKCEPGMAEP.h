@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define DPKCEPGMAEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6D0D90)
+#define DPKCEPGMAEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E513DC0)
 
-inline static constexpr unsigned int DPKCEPGMAEP_TypeDefinitionIndex = 42707;
+inline static constexpr unsigned int DPKCEPGMAEP_TypeDefinitionIndex = 43352;
 
 	class DPKCEPGMAEP
 	{

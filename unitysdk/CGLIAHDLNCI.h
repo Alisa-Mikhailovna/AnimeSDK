@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BattleFullScreenTransfer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGLIAHDLNCI_CTOR_OFFSET UNITYSDK_OFFSET(0xD639070)
-#define CGLIAHDLNCI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD6390A0)
+#define CGLIAHDLNCI_CTOR_OFFSET UNITYSDK_OFFSET(0xE02C000)
+#define CGLIAHDLNCI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE02C030)
 
-inline static constexpr unsigned int CGLIAHDLNCI_TypeDefinitionIndex = 59188;
+inline static constexpr unsigned int CGLIAHDLNCI_TypeDefinitionIndex = 60320;
 
 	class CGLIAHDLNCI
 	{

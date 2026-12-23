@@ -4,7 +4,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CPPCaptureData_TypeDefinitionIndex = 38548;
+	inline static constexpr unsigned int CPPCaptureData_TypeDefinitionIndex = 39208;
 
 	struct alignas(4) CPPCaptureData
 	{

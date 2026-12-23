@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CUSTOMRP_COLORGRADINGGRADUALPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDC4B40)
+#define RPG_CUSTOMRP_COLORGRADINGGRADUALPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC2B5E0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ColorGradingGradualParameter_TypeDefinitionIndex = 38725;
+	inline static constexpr unsigned int ColorGradingGradualParameter_TypeDefinitionIndex = 39385;
 
 	class ColorGradingGradualParameter
 	{

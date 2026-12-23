@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicVector3; }
 
-#define RPG_GAMECORE_DYNAMICVECTOR3_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86AF30)
-#define RPG_GAMECORE_DYNAMICVECTOR3_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86AD60)
+#define RPG_GAMECORE_DYNAMICVECTOR3_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FFDB0)
+#define RPG_GAMECORE_DYNAMICVECTOR3_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6FFBE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicVector3_TypeDefinitionIndex = 24303;
+	inline static constexpr unsigned int DynamicVector3_TypeDefinitionIndex = 24953;
 
 	class DynamicVector3 : public ::RPG::GameCore::JsonConfig
 	{

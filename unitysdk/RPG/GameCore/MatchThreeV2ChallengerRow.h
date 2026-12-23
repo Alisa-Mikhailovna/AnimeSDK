@@ -6,24 +6,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeV2ChallengerRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREEV2CHALLENGERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA769A0)
-#define RPG_GAMECORE_MATCHTHREEV2CHALLENGERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA76690)
+#define RPG_GAMECORE_MATCHTHREEV2CHALLENGERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F920E00)
+#define RPG_GAMECORE_MATCHTHREEV2CHALLENGERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F920AF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeV2ChallengerRow_TypeDefinitionIndex = 12001;
+	inline static constexpr unsigned int MatchThreeV2ChallengerRow_TypeDefinitionIndex = 12364;
 
 	class MatchThreeV2ChallengerRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* StarTargetList; // 0x10
-		::System::String* ChallengerImage; // 0x18
-		::RPG::Client::TextID ChallengerTitle; // 0x20
-		::System::UInt32 LevelID; // 0x30
+		::System::String* ChallengerImage; // 0x10
+		::Il2CppArray<::System::UInt32>* StarTargetList; // 0x18
+		::System::UInt32 UnlockBattleItem; // 0x20
+		::System::UInt32 ChallengerID; // 0x24
+		::System::UInt32 LevelID; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID ChallengerDesc; // 0x38
-		::System::UInt32 UnlockBattleItem; // 0x48
-		::System::UInt32 ChallengerID; // 0x4C
+		::RPG::Client::TextID ChallengerTitle; // 0x30
+		::RPG::Client::TextID ChallengerDesc; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MATCHTHREEV2CHALLENGERROW_CTOR_OFFSET))(this);

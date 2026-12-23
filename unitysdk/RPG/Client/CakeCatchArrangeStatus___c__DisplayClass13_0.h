@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class CakeCatchFreeAreaPosition; }
 
-#define RPG_CLIENT_CAKECATCHARRANGESTATUS___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD242D00)
-#define RPG_CLIENT_CAKECATCHARRANGESTATUS___C__DISPLAYCLASS13_0__ISPLACEDINFREEAREA_B__0_OFFSET UNITYSDK_OFFSET(0xD242E20)
+#define RPG_CLIENT_CAKECATCHARRANGESTATUS___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB78600)
+#define RPG_CLIENT_CAKECATCHARRANGESTATUS___C__DISPLAYCLASS13_0__ISPLACEDINFREEAREA_B__0_OFFSET UNITYSDK_OFFSET(0xDB78720)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeCatchArrangeStatus___c__DisplayClass13_0_TypeDefinitionIndex = 64417;
+	inline static constexpr unsigned int CakeCatchArrangeStatus___c__DisplayClass13_0_TypeDefinitionIndex = 65599;
 
 	class CakeCatchArrangeStatus___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
-		::System::Int32 index; // 0x10
-		::System::UInt32 slotId; // 0x14
+		::System::UInt32 slotId; // 0x10
+		::System::Int32 index; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CAKECATCHARRANGESTATUS___C__DISPLAYCLASS13_0_CTOR_OFFSET))(this);

@@ -6,18 +6,18 @@ class IHCIIDJIJDN;
 class LBJLBMOOJGM;
 namespace System { class Object; }
 
-#define IHCIIDJIJDN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF26F60)
-#define IHCIIDJIJDN_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF265D0)
-#define IHCIIDJIJDN_KEBEIGGJIPA_OFFSET UNITYSDK_OFFSET(0x1FF265E0)
+#define IHCIIDJIJDN_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E14C90)
+#define IHCIIDJIJDN_CTOR_OFFSET UNITYSDK_OFFSET(0x20E14870)
+#define IHCIIDJIJDN_KEBEIGGJIPA_OFFSET UNITYSDK_OFFSET(0x20E14880)
 
-inline static constexpr unsigned int IHCIIDJIJDN_TypeDefinitionIndex = 45389;
+inline static constexpr unsigned int IHCIIDJIJDN_TypeDefinitionIndex = 46213;
 
 	class IHCIIDJIJDN : public ::System::Object
 	{
 	public:
 		static ::IHCIIDJIJDN** StaticGet_FMJPMFEDIJL()
 		{
-			return (::IHCIIDJIJDN**)UnitySDK::FromName("", "IHCIIDJIJDN")->GetStaticField(0x62650);
+			return (::IHCIIDJIJDN**)UnitySDK::FromName("", "IHCIIDJIJDN")->GetStaticField(0x3C330);
 		}
 
 		::System::Void _ctor()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByInTimelinePerform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EKEENEJNNKC_CTOR_OFFSET UNITYSDK_OFFSET(0x164497B0)
-#define EKEENEJNNKC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164497E0)
+#define EKEENEJNNKC_CTOR_OFFSET UNITYSDK_OFFSET(0x16F090B0)
+#define EKEENEJNNKC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F090E0)
 
-inline static constexpr unsigned int EKEENEJNNKC_TypeDefinitionIndex = 55797;
+inline static constexpr unsigned int EKEENEJNNKC_TypeDefinitionIndex = 56926;
 
 	class EKEENEJNNKC
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FindClosestAttachPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AJFPGBDMLAL_CTOR_OFFSET UNITYSDK_OFFSET(0x12D9A5A0)
-#define AJFPGBDMLAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12D9A5D0)
+#define AJFPGBDMLAL_CTOR_OFFSET UNITYSDK_OFFSET(0x12A51000)
+#define AJFPGBDMLAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12A51030)
 
-inline static constexpr unsigned int AJFPGBDMLAL_TypeDefinitionIndex = 56239;
+inline static constexpr unsigned int AJFPGBDMLAL_TypeDefinitionIndex = 57368;
 
 	class AJFPGBDMLAL
 	{

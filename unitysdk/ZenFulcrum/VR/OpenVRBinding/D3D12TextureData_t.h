@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int D3D12TextureData_t_TypeDefinitionIndex = 40210;
+	inline static constexpr unsigned int D3D12TextureData_t_TypeDefinitionIndex = 40869;
 
 	struct alignas(4) D3D12TextureData_t
 	{

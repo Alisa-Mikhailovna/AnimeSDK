@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByRankActivated; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AHEAHNJEEEL_CTOR_OFFSET UNITYSDK_OFFSET(0xF13C030)
-#define AHEAHNJEEEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF13C060)
+#define AHEAHNJEEEL_CTOR_OFFSET UNITYSDK_OFFSET(0xF5835C0)
+#define AHEAHNJEEEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5835F0)
 
-inline static constexpr unsigned int AHEAHNJEEEL_TypeDefinitionIndex = 55878;
+inline static constexpr unsigned int AHEAHNJEEEL_TypeDefinitionIndex = 57007;
 
 	class AHEAHNJEEEL
 	{

@@ -4,19 +4,19 @@
 class NAIEKONLHAL;
 namespace RPG::Client { class LightConeQuickGrowCalculator; }
 
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDDCE330)
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS23_0___FILLEXPUSAGESUMMARY_B__0_OFFSET UNITYSDK_OFFSET(0xDDD0320)
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS23_0___FILLEXPUSAGESUMMARY_B__1_OFFSET UNITYSDK_OFFSET(0xDDD0340)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE773570)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS23_0___FILLEXPUSAGESUMMARY_B__0_OFFSET UNITYSDK_OFFSET(0xE775540)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS23_0___FILLEXPUSAGESUMMARY_B__1_OFFSET UNITYSDK_OFFSET(0xE775560)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeQuickGrowCalculator___c__DisplayClass23_0_TypeDefinitionIndex = 67651;
+	inline static constexpr unsigned int LightConeQuickGrowCalculator___c__DisplayClass23_0_TypeDefinitionIndex = 68843;
 
 	class LightConeQuickGrowCalculator___c__DisplayClass23_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::LightConeQuickGrowCalculator* __4__this; // 0x10
-		::NAIEKONLHAL* totalConsumedBeforeExp; // 0x18
+		::NAIEKONLHAL* totalConsumedBeforeExp; // 0x10
+		::RPG::Client::LightConeQuickGrowCalculator* __4__this; // 0x18
 		::System::UInt32 expNeed; // 0x20
 		::System::Void _ctor()
 		{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GIFCKMLCEJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1696EA80)
+#define GIFCKMLCEJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x174C7540)
 
-inline static constexpr unsigned int GIFCKMLCEJJ_TypeDefinitionIndex = 84057;
+inline static constexpr unsigned int GIFCKMLCEJJ_TypeDefinitionIndex = 86717;
 
 	class GIFCKMLCEJJ : public ::System::Object
 	{

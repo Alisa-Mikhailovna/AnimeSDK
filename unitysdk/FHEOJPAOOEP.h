@@ -4,11 +4,11 @@ namespace RPG::GameCore { class OpenFarmRelic; }
 namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FHEOJPAOOEP_CTOR_OFFSET UNITYSDK_OFFSET(0x166996D0)
-#define FHEOJPAOOEP_JFMHMKKOBIC_OFFSET UNITYSDK_OFFSET(0x16699960)
-#define FHEOJPAOOEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166997E0)
+#define FHEOJPAOOEP_CTOR_OFFSET UNITYSDK_OFFSET(0x171CA620)
+#define FHEOJPAOOEP_JFMHMKKOBIC_OFFSET UNITYSDK_OFFSET(0x171CA8B0)
+#define FHEOJPAOOEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171CA730)
 
-inline static constexpr unsigned int FHEOJPAOOEP_TypeDefinitionIndex = 59497;
+inline static constexpr unsigned int FHEOJPAOOEP_TypeDefinitionIndex = 60631;
 
 	class FHEOJPAOOEP
 	{

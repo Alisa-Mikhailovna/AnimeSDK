@@ -5,25 +5,25 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define UNITYENGINE_TIMELINE_TIMENOTIFICATIONBEHAVIOUR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206444A0)
-#define UNITYENGINE_TIMELINE_TIMENOTIFICATIONBEHAVIOUR___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206444E0)
-#define UNITYENGINE_TIMELINE_TIMENOTIFICATIONBEHAVIOUR___C__SORTNOTIFICATIONS_B__12_0_OFFSET UNITYSDK_OFFSET(0x206444F0)
+#define UNITYENGINE_TIMELINE_TIMENOTIFICATIONBEHAVIOUR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2153BD50)
+#define UNITYENGINE_TIMELINE_TIMENOTIFICATIONBEHAVIOUR___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2153BD90)
+#define UNITYENGINE_TIMELINE_TIMENOTIFICATIONBEHAVIOUR___C__SORTNOTIFICATIONS_B__12_0_OFFSET UNITYSDK_OFFSET(0x2153BDA0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimeNotificationBehaviour___c_TypeDefinitionIndex = 39782;
+	inline static constexpr unsigned int TimeNotificationBehaviour___c_TypeDefinitionIndex = 40441;
 
 	class TimeNotificationBehaviour___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__12_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x41760);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x12F10);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x41768);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x12F18);
 		}
 
 		static ::System::Void _cctor()

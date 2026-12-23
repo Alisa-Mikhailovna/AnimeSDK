@@ -7,47 +7,47 @@ namespace Entitas { class IComponent; }
 namespace Entitas { class IEntity; }
 namespace System { class Object; }
 
-#define OOOMFGFNAIO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC895B90)
-#define OOOMFGFNAIO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC895BD0)
-#define OOOMFGFNAIO___C__INITIALIZE_B__1_0_OFFSET UNITYSDK_OFFSET(0xC895BE0)
-#define OOOMFGFNAIO___C__INITIALIZE_B__1_1_OFFSET UNITYSDK_OFFSET(0xC895F60)
-#define OOOMFGFNAIO___C__INITIALIZE_B__1_2_OFFSET UNITYSDK_OFFSET(0xC896040)
-#define OOOMFGFNAIO___C__INITIALIZE_B__1_3_OFFSET UNITYSDK_OFFSET(0xC896100)
-#define OOOMFGFNAIO___C__INITIALIZE_B__1_4_OFFSET UNITYSDK_OFFSET(0xC8961B0)
+#define OOOMFGFNAIO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD09AEC0)
+#define OOOMFGFNAIO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD09AF00)
+#define OOOMFGFNAIO___C__INITIALIZE_B__1_0_OFFSET UNITYSDK_OFFSET(0xD09AF10)
+#define OOOMFGFNAIO___C__INITIALIZE_B__1_1_OFFSET UNITYSDK_OFFSET(0xD09B290)
+#define OOOMFGFNAIO___C__INITIALIZE_B__1_2_OFFSET UNITYSDK_OFFSET(0xD09B370)
+#define OOOMFGFNAIO___C__INITIALIZE_B__1_3_OFFSET UNITYSDK_OFFSET(0xD09B430)
+#define OOOMFGFNAIO___C__INITIALIZE_B__1_4_OFFSET UNITYSDK_OFFSET(0xD09B4E0)
 
-inline static constexpr unsigned int OOOMFGFNAIO___c_TypeDefinitionIndex = 78937;
+inline static constexpr unsigned int OOOMFGFNAIO___c_TypeDefinitionIndex = 80182;
 
 	class OOOMFGFNAIO___c : public ::System::Object
 	{
 	public:
-		static ::Entitas::EntityComponentChanged** StaticGet___9__1_2()
+		static ::Entitas::EntityComponentChanged** StaticGet___9__1_1()
 		{
-			return (::Entitas::EntityComponentChanged**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B460);
+			return (::Entitas::EntityComponentChanged**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76810);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B468);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76818);
 		}
 
 		static ::Entitas::EntityComponentReplaced** StaticGet___9__1_4()
 		{
-			return (::Entitas::EntityComponentReplaced**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B470);
+			return (::Entitas::EntityComponentReplaced**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76820);
 		}
 
-		static ::Entitas::EntityComponentChanged** StaticGet___9__1_3()
+		static ::Entitas::EntityComponentChanged** StaticGet___9__1_2()
 		{
-			return (::Entitas::EntityComponentChanged**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B478);
+			return (::Entitas::EntityComponentChanged**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76828);
 		}
 
 		static ::Entitas::EntityComponentReplaced** StaticGet___9__1_0()
 		{
-			return (::Entitas::EntityComponentReplaced**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B480);
+			return (::Entitas::EntityComponentReplaced**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76830);
 		}
 
-		static ::Entitas::EntityComponentChanged** StaticGet___9__1_1()
+		static ::Entitas::EntityComponentChanged** StaticGet___9__1_3()
 		{
-			return (::Entitas::EntityComponentChanged**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B488);
+			return (::Entitas::EntityComponentChanged**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76838);
 		}
 
 		static ::System::Void _cctor()

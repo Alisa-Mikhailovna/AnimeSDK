@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ReflcetionModifyType_TypeDefinitionIndex = 71973;
+	inline static constexpr unsigned int ReflcetionModifyType_TypeDefinitionIndex = 73186;
 
 	enum class ReflcetionModifyType : ::System::Int32
 	{

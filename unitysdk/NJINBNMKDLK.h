@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ResetBillboardInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NJINBNMKDLK_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F4C60)
-#define NJINBNMKDLK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4F4C90)
+#define NJINBNMKDLK_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA2840)
+#define NJINBNMKDLK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA2870)
 
-inline static constexpr unsigned int NJINBNMKDLK_TypeDefinitionIndex = 59650;
+inline static constexpr unsigned int NJINBNMKDLK_TypeDefinitionIndex = 60784;
 
 	class NJINBNMKDLK
 	{

@@ -11,12 +11,12 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 
-#define MIRRORMENT_MIRRORMENTTOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC30CCB0)
-#define MIRRORMENT_MIRRORMENTTOOL_GET_MIRRORPLANE_OFFSET UNITYSDK_OFFSET(0xC30CC10)
+#define MIRRORMENT_MIRRORMENTTOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xCAAB450)
+#define MIRRORMENT_MIRRORMENTTOOL_GET_MIRRORPLANE_OFFSET UNITYSDK_OFFSET(0xCAAB3B0)
 
 namespace Mirrorment
 {
-	inline static constexpr unsigned int MirrormentTool_TypeDefinitionIndex = 48796;
+	inline static constexpr unsigned int MirrormentTool_TypeDefinitionIndex = 49645;
 
 	class MirrormentTool : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,18 +4,18 @@
 namespace System { class String; }
 namespace UnityEngine::UI { class Image; }
 
-#define ADBCFNJOHCM_CTOR_OFFSET UNITYSDK_OFFSET(0xB79BD50)
-#define ADBCFNJOHCM_MDIBFNDMBGE_OFFSET UNITYSDK_OFFSET(0xB79BC10)
-#define ADBCFNJOHCM__ONBIND_OFFSET UNITYSDK_OFFSET(0xB79BAA0)
+#define ADBCFNJOHCM_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE9800)
+#define ADBCFNJOHCM_MDIBFNDMBGE_OFFSET UNITYSDK_OFFSET(0xBAE96C0)
+#define ADBCFNJOHCM__ONBIND_OFFSET UNITYSDK_OFFSET(0xBAE9550)
 
-inline static constexpr unsigned int ADBCFNJOHCM_TypeDefinitionIndex = 73409;
+inline static constexpr unsigned int ADBCFNJOHCM_TypeDefinitionIndex = 74620;
 
 	class ADBCFNJOHCM : public ::FMPCODLIOLG
 	{
 	public:
-		::System::String* GJNLHFPAKAD; // 0x60
 		::UnityEngine::UI::Image* OBKJKJMPJLC; // 0x68
-		::UnityEngine::UI::Image* BNCKJHCAOEA; // 0x70
+		::System::String* GJNLHFPAKAD; // 0x70
+		::UnityEngine::UI::Image* BNCKJHCAOEA; // 0x78
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

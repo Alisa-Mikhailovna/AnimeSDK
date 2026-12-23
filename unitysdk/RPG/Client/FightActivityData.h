@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/ActivityPanelData.h"
 
-#define RPG_CLIENT_FIGHTACTIVITYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD96AF50)
-#define RPG_CLIENT_FIGHTACTIVITYDATA_ISSHOWNORMALREDDOT_OFFSET UNITYSDK_OFFSET(0xD96AF60)
+#define RPG_CLIENT_FIGHTACTIVITYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE2F5600)
+#define RPG_CLIENT_FIGHTACTIVITYDATA_ISSHOWNORMALREDDOT_OFFSET UNITYSDK_OFFSET(0xE2F5610)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FightActivityData_TypeDefinitionIndex = 63023;
+	inline static constexpr unsigned int FightActivityData_TypeDefinitionIndex = 64201;
 
 	class FightActivityData : public ::RPG::Client::ActivityPanelData
 	{

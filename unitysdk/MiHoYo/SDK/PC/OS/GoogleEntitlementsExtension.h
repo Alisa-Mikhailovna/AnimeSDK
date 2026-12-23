@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK::PC::OS { class PurchaseData; }
 
-#define MIHOYO_SDK_PC_OS_GOOGLEENTITLEMENTSEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0974D0)
+#define MIHOYO_SDK_PC_OS_GOOGLEENTITLEMENTSEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEDC5A0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int GoogleEntitlementsExtension_TypeDefinitionIndex = 8546;
+	inline static constexpr unsigned int GoogleEntitlementsExtension_TypeDefinitionIndex = 8623;
 
 	class GoogleEntitlementsExtension : public ::System::Object
 	{

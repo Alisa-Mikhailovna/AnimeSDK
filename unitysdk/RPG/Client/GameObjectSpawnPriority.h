@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GameObjectSpawnPriority_TypeDefinitionIndex = 60654;
+	inline static constexpr unsigned int GameObjectSpawnPriority_TypeDefinitionIndex = 61791;
 
 	enum class GameObjectSpawnPriority : ::System::Int32
 	{

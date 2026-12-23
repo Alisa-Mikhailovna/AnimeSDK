@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageInvasionBuffRow; }
 
-#define RPG_GAMECORE_STAGEINVASIONBUFFROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED21460)
-#define RPG_GAMECORE_STAGEINVASIONBUFFROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED20B00)
+#define RPG_GAMECORE_STAGEINVASIONBUFFROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC69250)
+#define RPG_GAMECORE_STAGEINVASIONBUFFROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC688F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageInvasionBuffRow_TypeDefinitionIndex = 15311;
+	inline static constexpr unsigned int StageInvasionBuffRow_TypeDefinitionIndex = 15681;
 
 	class StageInvasionBuffRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 InvasionID; // 0x10
-		::System::UInt32 MazeBuffID; // 0x14
-		::RPG::Client::TextID InvasionDesc; // 0x18
+		::RPG::Client::TextID InvasionDesc; // 0x10
+		::System::UInt32 InvasionID; // 0x20
+		::System::UInt32 MazeBuffID; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_STAGEINVASIONBUFFROW_CTOR_OFFSET))(this);

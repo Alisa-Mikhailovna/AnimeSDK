@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MaterialSubmitterGroupRow; }
 
-#define RPG_GAMECORE_MATERIALSUBMITTERGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA78D00)
-#define RPG_GAMECORE_MATERIALSUBMITTERGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA78B90)
+#define RPG_GAMECORE_MATERIALSUBMITTERGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F923160)
+#define RPG_GAMECORE_MATERIALSUBMITTERGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F922FF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MaterialSubmitterGroupRow_TypeDefinitionIndex = 12018;
+	inline static constexpr unsigned int MaterialSubmitterGroupRow_TypeDefinitionIndex = 12381;
 
 	class MaterialSubmitterGroupRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* SubmitterIDList; // 0x10
-		::System::UInt32 ActivityID; // 0x18
-		::RPG::GameCore::MaterialSubmissionType Type; // 0x1C
+		::RPG::GameCore::MaterialSubmissionType Type; // 0x18
+		::System::UInt32 ActivityID; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MATERIALSUBMITTERGROUPROW_CTOR_OFFSET))(this);

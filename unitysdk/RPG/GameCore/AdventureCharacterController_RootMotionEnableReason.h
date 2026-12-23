@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureCharacterController_RootMotionEnableReason_TypeDefinitionIndex = 58246;
+	inline static constexpr unsigned int AdventureCharacterController_RootMotionEnableReason_TypeDefinitionIndex = 59378;
 
 	enum class AdventureCharacterController_RootMotionEnableReason : ::System::Int32
 	{

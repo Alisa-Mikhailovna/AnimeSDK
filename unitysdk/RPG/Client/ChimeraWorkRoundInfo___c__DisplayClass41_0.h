@@ -5,12 +5,12 @@ namespace RPG::Client { class SubMissionData; }
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CHIMERAWORKROUNDINFO___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D0530)
-#define RPG_CLIENT_CHIMERAWORKROUNDINFO___C__DISPLAYCLASS41_0___ISROUNDALLSUBMISSIONFINISHED_B__0_OFFSET UNITYSDK_OFFSET(0xD4D0CB0)
+#define RPG_CLIENT_CHIMERAWORKROUNDINFO___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE0B9B0)
+#define RPG_CLIENT_CHIMERAWORKROUNDINFO___C__DISPLAYCLASS41_0___ISROUNDALLSUBMISSIONFINISHED_B__0_OFFSET UNITYSDK_OFFSET(0xDE0C120)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraWorkRoundInfo___c__DisplayClass41_0_TypeDefinitionIndex = 64950;
+	inline static constexpr unsigned int ChimeraWorkRoundInfo___c__DisplayClass41_0_TypeDefinitionIndex = 66134;
 
 	class ChimeraWorkRoundInfo___c__DisplayClass41_0 : public ::System::Object
 	{

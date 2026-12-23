@@ -4,9 +4,9 @@
 namespace RPG::Client { class GridFightTrait; }
 namespace RPG::Client { class IGridFightTraitEffect; }
 
-#define COJJLHDODMP_KPKLEJFGPHO_OFFSET UNITYSDK_OFFSET(0xE604DE0)
+#define COJJLHDODMP_KPKLEJFGPHO_OFFSET UNITYSDK_OFFSET(0xF00F790)
 
-inline static constexpr unsigned int COJJLHDODMP_TypeDefinitionIndex = 67352;
+inline static constexpr unsigned int COJJLHDODMP_TypeDefinitionIndex = 68544;
 
 	class COJJLHDODMP : public ::System::Object
 	{

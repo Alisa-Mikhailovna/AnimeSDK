@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemTrailMode_TypeDefinitionIndex = 5286;
+	inline static constexpr unsigned int ParticleSystemTrailMode_TypeDefinitionIndex = 5298;
 
 	enum class ParticleSystemTrailMode : ::System::Int32
 	{

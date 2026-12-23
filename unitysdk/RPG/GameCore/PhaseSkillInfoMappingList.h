@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhaseSkillInfoMappingList; }
 
-#define RPG_GAMECORE_PHASESKILLINFOMAPPINGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB24BA0)
-#define RPG_GAMECORE_PHASESKILLINFOMAPPINGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB24AE0)
+#define RPG_GAMECORE_PHASESKILLINFOMAPPINGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CF210)
+#define RPG_GAMECORE_PHASESKILLINFOMAPPINGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9CF150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhaseSkillInfoMappingList_TypeDefinitionIndex = 16699;
+	inline static constexpr unsigned int PhaseSkillInfoMappingList_TypeDefinitionIndex = 17134;
 
 	class PhaseSkillInfoMappingList : public ::RPG::GameCore::JsonConfig
 	{

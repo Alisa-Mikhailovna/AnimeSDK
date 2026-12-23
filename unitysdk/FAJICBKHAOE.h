@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGameShare/FightServerLogLevel.h"
 namespace System { class String; }
 
-#define FAJICBKHAOE_CTOR_OFFSET UNITYSDK_OFFSET(0x2B570)
+#define FAJICBKHAOE_CTOR_OFFSET UNITYSDK_OFFSET(0x30060)
 
-inline static constexpr unsigned int FAJICBKHAOE_TypeDefinitionIndex = 37873;
+inline static constexpr unsigned int FAJICBKHAOE_TypeDefinitionIndex = 38533;
 
 	struct alignas(8) FAJICBKHAOE
 	{

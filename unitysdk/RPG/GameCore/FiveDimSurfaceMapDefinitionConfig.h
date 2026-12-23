@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimSurfaceMapDefinitionConfig; }
 
-#define RPG_GAMECORE_FIVEDIMSURFACEMAPDEFINITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EAB40)
-#define RPG_GAMECORE_FIVEDIMSURFACEMAPDEFINITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8EAB00)
+#define RPG_GAMECORE_FIVEDIMSURFACEMAPDEFINITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F780010)
+#define RPG_GAMECORE_FIVEDIMSURFACEMAPDEFINITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F77FFD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSurfaceMapDefinitionConfig_TypeDefinitionIndex = 18681;
+	inline static constexpr unsigned int FiveDimSurfaceMapDefinitionConfig_TypeDefinitionIndex = 19301;
 
 	class FiveDimSurfaceMapDefinitionConfig : public ::RPG::GameCore::JsonConfig
 	{

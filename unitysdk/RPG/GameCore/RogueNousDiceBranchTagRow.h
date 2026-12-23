@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueNousDiceBranchTagRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUENOUSDICEBRANCHTAGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC31160)
-#define RPG_GAMECORE_ROGUENOUSDICEBRANCHTAGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC30FA0)
+#define RPG_GAMECORE_ROGUENOUSDICEBRANCHTAGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD8380)
+#define RPG_GAMECORE_ROGUENOUSDICEBRANCHTAGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAD81C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueNousDiceBranchTagRow_TypeDefinitionIndex = 15059;
+	inline static constexpr unsigned int RogueNousDiceBranchTagRow_TypeDefinitionIndex = 15427;
 
 	class RogueNousDiceBranchTagRow : public ::System::Object
 	{

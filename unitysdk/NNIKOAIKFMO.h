@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NNIKOAIKFMO_TypeDefinitionIndex = 37779;
+inline static constexpr unsigned int NNIKOAIKFMO_TypeDefinitionIndex = 38439;
 
 	class NNIKOAIKFMO
 	{

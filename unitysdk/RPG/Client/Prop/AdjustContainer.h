@@ -16,28 +16,28 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_BDBIICKFDMM_OFFSET UNITYSDK_OFFSET(0xE6ACA20)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6AEA10)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_CLEARALL_OFFSET UNITYSDK_OFFSET(0xE6AD360)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_CTOR_OFFSET UNITYSDK_OFFSET(0xE6AE990)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE6AB860)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_FKOIMMDALHH_OFFSET UNITYSDK_OFFSET(0xE6AE470)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_GETLOD0PATH_OFFSET UNITYSDK_OFFSET(0xE6ADE70)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_GOAMLFAHEGB_OFFSET UNITYSDK_OFFSET(0xE6AB5B0)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_HMKMFCBCMAC_OFFSET UNITYSDK_OFFSET(0xE6ADF50)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_INITPUZZLE_OFFSET UNITYSDK_OFFSET(0xE6AAC40)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_LIIONILJCAP_OFFSET UNITYSDK_OFFSET(0xE6ACA90)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_RESET_OFFSET UNITYSDK_OFFSET(0xE6AACE0)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_SETALLCONTAINERSACTIVE_OFFSET UNITYSDK_OFFSET(0xE6ADC80)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_SETPROPEFFECTACTIVE_OFFSET UNITYSDK_OFFSET(0xE6AD230)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_STARTPUZZLE_OFFSET UNITYSDK_OFFSET(0xE6AB800)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_UPDATEALLCONTROLLERS_OFFSET UNITYSDK_OFFSET(0xE6ADBF0)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_UPDATECONTROLLERSTATE_OFFSET UNITYSDK_OFFSET(0xE6AD620)
-#define RPG_CLIENT_PROP_ADJUSTCONTAINER_UPDATE_OFFSET UNITYSDK_OFFSET(0xE6AC050)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_BDBIICKFDMM_OFFSET UNITYSDK_OFFSET(0xF0635F0)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_CCTOR_OFFSET UNITYSDK_OFFSET(0xF065630)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_CLEARALL_OFFSET UNITYSDK_OFFSET(0xF063F50)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_CTOR_OFFSET UNITYSDK_OFFSET(0xF0655B0)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF062430)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_FKOIMMDALHH_OFFSET UNITYSDK_OFFSET(0xF065090)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_GETLOD0PATH_OFFSET UNITYSDK_OFFSET(0xF064A90)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_GOAMLFAHEGB_OFFSET UNITYSDK_OFFSET(0xF062180)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_HMKMFCBCMAC_OFFSET UNITYSDK_OFFSET(0xF064B70)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_INITPUZZLE_OFFSET UNITYSDK_OFFSET(0xF061810)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_LIIONILJCAP_OFFSET UNITYSDK_OFFSET(0xF063660)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_RESET_OFFSET UNITYSDK_OFFSET(0xF0618B0)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_SETALLCONTAINERSACTIVE_OFFSET UNITYSDK_OFFSET(0xF064870)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_SETPROPEFFECTACTIVE_OFFSET UNITYSDK_OFFSET(0xF063E20)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_STARTPUZZLE_OFFSET UNITYSDK_OFFSET(0xF0623D0)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_UPDATEALLCONTROLLERS_OFFSET UNITYSDK_OFFSET(0xF0647E0)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_UPDATECONTROLLERSTATE_OFFSET UNITYSDK_OFFSET(0xF064210)
+#define RPG_CLIENT_PROP_ADJUSTCONTAINER_UPDATE_OFFSET UNITYSDK_OFFSET(0xF062C20)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int AdjustContainer_TypeDefinitionIndex = 80928;
+	inline static constexpr unsigned int AdjustContainer_TypeDefinitionIndex = 82833;
 
 	class AdjustContainer : public ::RPG::Client::Prop::PuzzleBoardBase
 	{
@@ -60,39 +60,39 @@ namespace RPG::Client::Prop
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::System::Object*>*>* CHMDGMJPJBA; // 0xA8
 		::System::Collections::Generic::List_1<::UnityEngine::Animator*>* KAHCBAKFNOJ; // 0xB0
 		::System::Collections::Generic::List_1<::RPG::Client::MonoMovementPropHandle*>* LAKKINOPEFC; // 0xB8
-		static ::System::String** StaticGet_IJOKJAOCOND()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x4B470);
-		}
-
-		static ::System::String** StaticGet_EDBHFLBEFNC()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x4B478);
-		}
-
-		static ::System::String** StaticGet_IAPBJHPPKOL()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x4B480);
-		}
-
-		static ::System::String** StaticGet_MJACCEBBOOF()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x4B488);
-		}
-
-		static ::System::String** StaticGet_IHDPFADCECH()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x4B490);
-		}
-
 		static ::System::String** StaticGet_FDPFOCEPKBO()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x4B498);
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x46160);
 		}
 
 		static ::System::String** StaticGet_NKKEEBMOBEH()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x4B4A0);
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x46168);
+		}
+
+		static ::System::String** StaticGet_IHDPFADCECH()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x46170);
+		}
+
+		static ::System::String** StaticGet_IAPBJHPPKOL()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x46178);
+		}
+
+		static ::System::String** StaticGet_IJOKJAOCOND()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x46180);
+		}
+
+		static ::System::String** StaticGet_EDBHFLBEFNC()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x46188);
+		}
+
+		static ::System::String** StaticGet_MJACCEBBOOF()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "AdjustContainer")->GetStaticField(0x46190);
 		}
 
 		::System::Void _ctor()

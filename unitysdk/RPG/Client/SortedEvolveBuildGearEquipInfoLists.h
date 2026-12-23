@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class EvolveBuildGearEquipInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_SORTEDEVOLVEBUILDGEAREQUIPINFOLISTS_CTOR_OFFSET UNITYSDK_OFFSET(0xEB588F0)
+#define RPG_CLIENT_SORTEDEVOLVEBUILDGEAREQUIPINFOLISTS_CTOR_OFFSET UNITYSDK_OFFSET(0xF510730)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SortedEvolveBuildGearEquipInfoLists_TypeDefinitionIndex = 65265;
+	inline static constexpr unsigned int SortedEvolveBuildGearEquipInfoLists_TypeDefinitionIndex = 66449;
 
 	class SortedEvolveBuildGearEquipInfoLists : public ::System::Object
 	{

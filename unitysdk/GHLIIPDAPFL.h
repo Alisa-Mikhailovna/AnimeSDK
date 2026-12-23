@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class MiniGameHundredFloorConfig; }
 
-#define GHLIIPDAPFL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC65B50)
-#define GHLIIPDAPFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC65BA0)
+#define GHLIIPDAPFL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EAD68F0)
+#define GHLIIPDAPFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD6940)
 
-inline static constexpr unsigned int GHLIIPDAPFL_TypeDefinitionIndex = 44373;
+inline static constexpr unsigned int GHLIIPDAPFL_TypeDefinitionIndex = 45031;
 
 	class GHLIIPDAPFL : public ::System::Object
 	{

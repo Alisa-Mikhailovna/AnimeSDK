@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComicDessertIllustrationRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_COMICDESSERTILLUSTRATIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DCA10)
-#define RPG_GAMECORE_COMICDESSERTILLUSTRATIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7DC7C0)
+#define RPG_GAMECORE_COMICDESSERTILLUSTRATIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69C4C0)
+#define RPG_GAMECORE_COMICDESSERTILLUSTRATIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F69C270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertIllustrationRow_TypeDefinitionIndex = 11243;
+	inline static constexpr unsigned int ComicDessertIllustrationRow_TypeDefinitionIndex = 11575;
 
 	class ComicDessertIllustrationRow : public ::System::Object
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class MonopolyShowSwitchTransition; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EICMIMMLOOM_CTOR_OFFSET UNITYSDK_OFFSET(0x163FB6A0)
-#define EICMIMMLOOM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x163FB7A0)
-#define EICMIMMLOOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163FB6B0)
-#define EICMIMMLOOM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x163FB750)
-#define EICMIMMLOOM_TICK_OFFSET UNITYSDK_OFFSET(0x163FB7E0)
+#define EICMIMMLOOM_CTOR_OFFSET UNITYSDK_OFFSET(0x16EAFDF0)
+#define EICMIMMLOOM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16EAFEF0)
+#define EICMIMMLOOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16EAFE00)
+#define EICMIMMLOOM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16EAFEA0)
+#define EICMIMMLOOM_TICK_OFFSET UNITYSDK_OFFSET(0x16EAFF30)
 
-inline static constexpr unsigned int EICMIMMLOOM_TypeDefinitionIndex = 59481;
+inline static constexpr unsigned int EICMIMMLOOM_TypeDefinitionIndex = 60615;
 
 	class EICMIMMLOOM : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::MonopolyShowSwitchTransition* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::MonopolyShowSwitchTransition* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::MonopolyShowSwitchTransition* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::MonopolyShowSwitchTransition*))((::PBYTE)hIl2Cpp + EICMIMMLOOM_CTOR_OFFSET))(this, a1, a2);

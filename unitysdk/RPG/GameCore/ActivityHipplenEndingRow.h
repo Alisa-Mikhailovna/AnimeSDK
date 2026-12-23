@@ -7,25 +7,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityHipplenEndingRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYHIPPLENENDINGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5758F0)
-#define RPG_GAMECORE_ACTIVITYHIPPLENENDINGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E575510)
+#define RPG_GAMECORE_ACTIVITYHIPPLENENDINGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F410320)
+#define RPG_GAMECORE_ACTIVITYHIPPLENENDINGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F40FF40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHipplenEndingRow_TypeDefinitionIndex = 11724;
+	inline static constexpr unsigned int ActivityHipplenEndingRow_TypeDefinitionIndex = 12087;
 
 	class ActivityHipplenEndingRow : public ::System::Object
 	{
 	public:
 		::System::String* ImagePath; // 0x10
-		::RPG::GameCore::HipplenStatType StatType; // 0x18
-		::System::UInt32 RewardID; // 0x1C
-		::RPG::Client::TextID Name; // 0x20
-		::RPG::Client::TextID UnlockDesc; // 0x30
-		::System::Boolean IsShowInGuidePage; // 0x40
+		::RPG::Client::TextID UnlockDesc; // 0x18
+		::System::UInt32 RewardID; // 0x28
+		::RPG::GameCore::HipplenStatType StatType; // 0x2C
+		::RPG::Client::TextID Desc; // 0x30
+		::RPG::Client::TextID Name; // 0x40
+		::System::Boolean IsShowInGuidePage; // 0x50
 		::System::Byte _padding0[0x3];
-		::System::UInt32 ID; // 0x44
-		::RPG::Client::TextID Desc; // 0x48
+		::System::UInt32 ID; // 0x54
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYHIPPLENENDINGROW_CTOR_OFFSET))(this);

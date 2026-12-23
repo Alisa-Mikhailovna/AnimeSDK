@@ -7,9 +7,9 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define POOHLADAKBD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCCAA4A0)
+#define POOHLADAKBD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD4D66B0)
 
-inline static constexpr unsigned int POOHLADAKBD_TypeDefinitionIndex = 65798;
+inline static constexpr unsigned int POOHLADAKBD_TypeDefinitionIndex = 66986;
 
 	class POOHLADAKBD : public ::System::Object
 	{

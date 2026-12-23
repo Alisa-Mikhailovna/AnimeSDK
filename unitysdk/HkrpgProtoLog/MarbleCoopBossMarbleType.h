@@ -3,7 +3,7 @@
 
 namespace HkrpgProtoLog
 {
-	inline static constexpr unsigned int MarbleCoopBossMarbleType_TypeDefinitionIndex = 25528;
+	inline static constexpr unsigned int MarbleCoopBossMarbleType_TypeDefinitionIndex = 26186;
 
 	enum class MarbleCoopBossMarbleType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareControlSkillEffectIsDamaging; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IKEELIMFFKP_CTOR_OFFSET UNITYSDK_OFFSET(0x174581D0)
-#define IKEELIMFFKP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17458200)
+#define IKEELIMFFKP_CTOR_OFFSET UNITYSDK_OFFSET(0xBE29FC0)
+#define IKEELIMFFKP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE29FF0)
 
-inline static constexpr unsigned int IKEELIMFFKP_TypeDefinitionIndex = 55690;
+inline static constexpr unsigned int IKEELIMFFKP_TypeDefinitionIndex = 56819;
 
 	class IKEELIMFFKP
 	{

@@ -14,58 +14,58 @@ namespace Proto { class TakeMailAttachmentScRsp; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PROTO_TAKEMAILATTACHMENTSCRSP_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F2E7EB0)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2E82D0)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_CLONE_OFFSET UNITYSDK_OFFSET(0x1F2E7800)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F2E76A0)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2E7610)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F2E78C0)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F2E7890)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F2E7AC0)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_ATTACHMENT_OFFSET UNITYSDK_OFFSET(0x1F2E7830)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_FAILMAILLIST_OFFSET UNITYSDK_OFFSET(0x1F2E7880)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x1F2E75D0)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_RETCODE_OFFSET UNITYSDK_OFFSET(0x1F2E7850)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_SUCCMAILIDLIST_OFFSET UNITYSDK_OFFSET(0x1F2E7870)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F2E8140)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F2E8020)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F2E7600)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_SET_ATTACHMENT_OFFSET UNITYSDK_OFFSET(0x1F2E7840)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_SET_RETCODE_OFFSET UNITYSDK_OFFSET(0x1F2E7860)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F2E7C90)
-#define PROTO_TAKEMAILATTACHMENTSCRSP_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F2E7CF0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x201B06B0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_CCTOR_OFFSET UNITYSDK_OFFSET(0x201B0C00)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_CLONE_OFFSET UNITYSDK_OFFSET(0x201B0020)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x201AFE40)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_CTOR_OFFSET UNITYSDK_OFFSET(0x201AFDB0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x201B00E0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_EQUALS_OFFSET UNITYSDK_OFFSET(0x201B00B0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x201B02E0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_ATTACHMENT_OFFSET UNITYSDK_OFFSET(0x201B0050)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_FAILMAILLIST_OFFSET UNITYSDK_OFFSET(0x201B0070)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x201AFD70)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_RETCODE_OFFSET UNITYSDK_OFFSET(0x201B0080)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_GET_SUCCMAILIDLIST_OFFSET UNITYSDK_OFFSET(0x201B00A0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x201B0A50)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x201B0870)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x201AFDA0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_SET_ATTACHMENT_OFFSET UNITYSDK_OFFSET(0x201B0060)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_SET_RETCODE_OFFSET UNITYSDK_OFFSET(0x201B0090)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_TOSTRING_OFFSET UNITYSDK_OFFSET(0x201B04B0)
+#define PROTO_TAKEMAILATTACHMENTSCRSP_WRITETO_OFFSET UNITYSDK_OFFSET(0x201B0510)
 
 namespace Proto
 {
-	inline static constexpr unsigned int TakeMailAttachmentScRsp_TypeDefinitionIndex = 31406;
+	inline static constexpr unsigned int TakeMailAttachmentScRsp_TypeDefinitionIndex = 32164;
 
 	class TakeMailAttachmentScRsp : public ::System::Object
 	{
 	public:
-		::Proto::ItemList* attachment_; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* succMailIdList_; // 0x18
-		::Google::Protobuf::Collections::RepeatedField_1<::KNPNAHPHNJK*>* failMailList_; // 0x20
+		::Google::Protobuf::Collections::RepeatedField_1<::KNPNAHPHNJK*>* failMailList_; // 0x10
+		::Proto::ItemList* attachment_; // 0x18
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* succMailIdList_; // 0x20
 		::Google::Protobuf::UnknownFieldSet* _unknownFields; // 0x28
 		::System::UInt32 retcode_; // 0x30
 		static ::Google::Protobuf::FieldCodec_1<::KNPNAHPHNJK*>** StaticGet__repeated_failMailList_codec()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::KNPNAHPHNJK*>**)UnitySDK::FromName("Proto", "TakeMailAttachmentScRsp")->GetStaticField(0x24C20);
+			return (::Google::Protobuf::FieldCodec_1<::KNPNAHPHNJK*>**)UnitySDK::FromName("Proto", "TakeMailAttachmentScRsp")->GetStaticField(0x21A00);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet__repeated_succMailIdList_codec()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("Proto", "TakeMailAttachmentScRsp")->GetStaticField(0x24C28);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("Proto", "TakeMailAttachmentScRsp")->GetStaticField(0x21A08);
 		}
 
 		static ::Google::Protobuf::MessageParser_1<::Proto::TakeMailAttachmentScRsp*>** StaticGet__parser()
 		{
-			return (::Google::Protobuf::MessageParser_1<::Proto::TakeMailAttachmentScRsp*>**)UnitySDK::FromName("Proto", "TakeMailAttachmentScRsp")->GetStaticField(0x24C30);
+			return (::Google::Protobuf::MessageParser_1<::Proto::TakeMailAttachmentScRsp*>**)UnitySDK::FromName("Proto", "TakeMailAttachmentScRsp")->GetStaticField(0x21A10);
 		}
 
 		// static const ::System::Object AttachmentFieldNumber; // 0x0
+		// static const ::System::Object FailMailListFieldNumber; // 0x0
 		// static const ::System::Object RetcodeFieldNumber; // 0x0
 		// static const ::System::Object SuccMailIdListFieldNumber; // 0x0
-		// static const ::System::Object FailMailListFieldNumber; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TAKEMAILATTACHMENTSCRSP_CTOR_OFFSET))(this);
@@ -106,6 +106,11 @@ namespace Proto
 			return ((::System::Void(*)(::PVOID, ::Proto::ItemList*))((::PBYTE)hIl2Cpp + PROTO_TAKEMAILATTACHMENTSCRSP_SET_ATTACHMENT_OFFSET))(this, a1);
 		}
 
+		::Google::Protobuf::Collections::RepeatedField_1<::KNPNAHPHNJK*>* get_FailMailList()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::KNPNAHPHNJK*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TAKEMAILATTACHMENTSCRSP_GET_FAILMAILLIST_OFFSET))(this);
+		}
+
 		::System::UInt32 get_Retcode()
 		{
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TAKEMAILATTACHMENTSCRSP_GET_RETCODE_OFFSET))(this);
@@ -119,11 +124,6 @@ namespace Proto
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* get_SuccMailIdList()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TAKEMAILATTACHMENTSCRSP_GET_SUCCMAILIDLIST_OFFSET))(this);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::KNPNAHPHNJK*>* get_FailMailList()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::KNPNAHPHNJK*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TAKEMAILATTACHMENTSCRSP_GET_FAILMAILLIST_OFFSET))(this);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddRegardAsSkillType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LBNKIJHDBHI_CTOR_OFFSET UNITYSDK_OFFSET(0xBE9FE50)
-#define LBNKIJHDBHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE9FE80)
+#define LBNKIJHDBHI_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DF940)
+#define LBNKIJHDBHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5DF970)
 
-inline static constexpr unsigned int LBNKIJHDBHI_TypeDefinitionIndex = 55988;
+inline static constexpr unsigned int LBNKIJHDBHI_TypeDefinitionIndex = 57117;
 
 	class LBNKIJHDBHI
 	{

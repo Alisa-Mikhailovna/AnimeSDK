@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleAlertType_TypeDefinitionIndex = 25143;
+	inline static constexpr unsigned int BattleAlertType_TypeDefinitionIndex = 25800;
 
 	enum class BattleAlertType : ::System::Int32
 	{

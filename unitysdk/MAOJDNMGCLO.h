@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class JAACNICGMHN;
 
-#define MAOJDNMGCLO_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B8120)
+#define MAOJDNMGCLO_CTOR_OFFSET UNITYSDK_OFFSET(0xC87AE30)
 
-inline static constexpr unsigned int MAOJDNMGCLO_TypeDefinitionIndex = 83334;
+inline static constexpr unsigned int MAOJDNMGCLO_TypeDefinitionIndex = 85261;
 
 	class MAOJDNMGCLO : public ::System::Object
 	{

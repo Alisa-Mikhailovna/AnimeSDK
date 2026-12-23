@@ -4,23 +4,22 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 
-#define PIADFJMKFEI_CTOR_OFFSET UNITYSDK_OFFSET(0xCB813A0)
-#define PIADFJMKFEI_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xCB81170)
-#define PIADFJMKFEI_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xCB811B0)
-#define PIADFJMKFEI_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xCB80E40)
-#define PIADFJMKFEI_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xCB80E50)
+#define PIADFJMKFEI_CTOR_OFFSET UNITYSDK_OFFSET(0xD39E340)
+#define PIADFJMKFEI_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xD39E110)
+#define PIADFJMKFEI_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xD39E150)
+#define PIADFJMKFEI_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xD39DDE0)
+#define PIADFJMKFEI_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xD39DDF0)
 
-inline static constexpr unsigned int PIADFJMKFEI_TypeDefinitionIndex = 57361;
+inline static constexpr unsigned int PIADFJMKFEI_TypeDefinitionIndex = 58491;
 
 	class PIADFJMKFEI : public ::DBGDNLLDPFI
 	{
 	public:
-		::System::UInt32 BNCODJLHDMN; // 0x10
-		::System::Byte _padding0[0x4];
+		::RPG::GameCore::FixPoint IFLBAAABKAI; // 0x10
 		::RPG::GameCore::FixPoint KHBBNDBJAFK; // 0x18
-		::RPG::GameCore::FixPoint IFLBAAABKAI; // 0x20
-		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x28
-		::System::UInt32 AIMGACMOMDD; // 0x2C
+		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x20
+		::System::UInt32 BNCODJLHDMN; // 0x24
+		::System::UInt32 AIMGACMOMDD; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PIADFJMKFEI_CTOR_OFFSET))(this);

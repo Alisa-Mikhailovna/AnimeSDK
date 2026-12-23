@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/Client/UIController.h"
+class JDFPIPINHPH_EKIAGOKIEFP;
+namespace System { class String; }
+
+#define JDFPIPINHPH_EFHIIAEIDOF_CTOR_OFFSET UNITYSDK_OFFSET(0xBFEBBF0)
+#define JDFPIPINHPH_EFHIIAEIDOF_DKMLNKGGCOO_OFFSET UNITYSDK_OFFSET(0xBFEBD00)
+#define JDFPIPINHPH_EFHIIAEIDOF_DKOODCOCAOA_OFFSET UNITYSDK_OFFSET(0xBFEC2A0)
+#define JDFPIPINHPH_EFHIIAEIDOF_ILAAHBICBHA_OFFSET UNITYSDK_OFFSET(0xBFEBDA0)
+#define JDFPIPINHPH_EFHIIAEIDOF_JFNDMGPKLOJ_OFFSET UNITYSDK_OFFSET(0xBFEBE40)
+#define JDFPIPINHPH_EFHIIAEIDOF_KGCGHCMOLLG_OFFSET UNITYSDK_OFFSET(0xBFEC170)
+#define JDFPIPINHPH_EFHIIAEIDOF_OICGPNAMNAI_OFFSET UNITYSDK_OFFSET(0xBFEC100)
+#define JDFPIPINHPH_EFHIIAEIDOF__CUSTOMBINDVIEW_OFFSET UNITYSDK_OFFSET(0xBFEC340)
+#define JDFPIPINHPH_EFHIIAEIDOF__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xBFEC3E0)
+
+inline static constexpr unsigned int JDFPIPINHPH_EFHIIAEIDOF_TypeDefinitionIndex = 76105;
+
+	class JDFPIPINHPH_EFHIIAEIDOF : public ::RPG::Client::UIController
+	{
+	public:
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF_CTOR_OFFSET))(this);
+		}
+
+		::System::Void DKMLNKGGCOO()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF_DKMLNKGGCOO_OFFSET))(this);
+		}
+
+		::System::Void ILAAHBICBHA()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF_ILAAHBICBHA_OFFSET))(this);
+		}
+
+		::System::Void JFNDMGPKLOJ(::System::Single a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF_JFNDMGPKLOJ_OFFSET))(this, a1);
+		}
+
+		::System::Void KGCGHCMOLLG(::System::String* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF_KGCGHCMOLLG_OFFSET))(this, a1);
+		}
+
+		::System::Void DKOODCOCAOA()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF_DKOODCOCAOA_OFFSET))(this);
+		}
+
+		::System::Void _CustomBindView()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF__CUSTOMBINDVIEW_OFFSET))(this);
+		}
+
+		::System::Void _SetupView()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF__SETUPVIEW_OFFSET))(this);
+		}
+
+		::JDFPIPINHPH_EKIAGOKIEFP* OICGPNAMNAI()
+		{
+			return ((::JDFPIPINHPH_EKIAGOKIEFP*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFPIPINHPH_EFHIIAEIDOF_OICGPNAMNAI_OFFSET))(this);
+		}
+
+	};

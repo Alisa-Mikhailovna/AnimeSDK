@@ -4,20 +4,20 @@
 namespace RPG::GameCore { class SwitchHandCancelLift; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFLFGEGOFFC_CTOR_OFFSET UNITYSDK_OFFSET(0xB99F370)
-#define JFLFGEGOFFC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB99F380)
-#define JFLFGEGOFFC_MJIHIBJLEJA_OFFSET UNITYSDK_OFFSET(0xB99F710)
-#define JFLFGEGOFFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB99F420)
-#define JFLFGEGOFFC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB99F6C0)
-#define JFLFGEGOFFC_TICK_OFFSET UNITYSDK_OFFSET(0xB99F3C0)
+#define JFLFGEGOFFC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0831D0)
+#define JFLFGEGOFFC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC0831E0)
+#define JFLFGEGOFFC_MJIHIBJLEJA_OFFSET UNITYSDK_OFFSET(0xC083570)
+#define JFLFGEGOFFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC083280)
+#define JFLFGEGOFFC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC083520)
+#define JFLFGEGOFFC_TICK_OFFSET UNITYSDK_OFFSET(0xC083220)
 
-inline static constexpr unsigned int JFLFGEGOFFC_TypeDefinitionIndex = 54468;
+inline static constexpr unsigned int JFLFGEGOFFC_TypeDefinitionIndex = 55597;
 
 	class JFLFGEGOFFC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SwitchHandCancelLift* IGHAHBNLIJA; // 0x18
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
+		::RPG::GameCore::SwitchHandCancelLift* IGHAHBNLIJA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SwitchHandCancelLift* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SwitchHandCancelLift*))((::PBYTE)hIl2Cpp + JFLFGEGOFFC_CTOR_OFFSET))(this, a1, a2);

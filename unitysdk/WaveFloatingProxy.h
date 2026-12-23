@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class SphereCollider; }
 
-#define WAVEFLOATINGPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xF50E0E0)
+#define WAVEFLOATINGPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xFEE5A70)
 
-inline static constexpr unsigned int WaveFloatingProxy_TypeDefinitionIndex = 48518;
+inline static constexpr unsigned int WaveFloatingProxy_TypeDefinitionIndex = 49364;
 
 	class WaveFloatingProxy
 	{

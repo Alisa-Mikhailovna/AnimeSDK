@@ -3,10 +3,10 @@
 class LDODCBONPLA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IECJEHPAJAG_CTOR_OFFSET UNITYSDK_OFFSET(0x16E58310)
-#define IECJEHPAJAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E58340)
+#define IECJEHPAJAG_CTOR_OFFSET UNITYSDK_OFFSET(0x179DFED0)
+#define IECJEHPAJAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x179DFF00)
 
-inline static constexpr unsigned int IECJEHPAJAG_TypeDefinitionIndex = 59893;
+inline static constexpr unsigned int IECJEHPAJAG_TypeDefinitionIndex = 61029;
 
 	class IECJEHPAJAG
 	{

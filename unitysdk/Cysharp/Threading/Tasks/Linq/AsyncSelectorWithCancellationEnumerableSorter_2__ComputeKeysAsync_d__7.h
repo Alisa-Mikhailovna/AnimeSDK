@@ -7,9 +7,9 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int AsyncSelectorWithCancellationEnumerableSorter_2__ComputeKeysAsync_d__7_TypeDefinitionIndex = 46554;
+	inline static constexpr unsigned int AsyncSelectorWithCancellationEnumerableSorter_2__ComputeKeysAsync_d__7_TypeDefinitionIndex = 47382;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7>
+	template <typename T1, typename T2>
 	struct alignas(8) AsyncSelectorWithCancellationEnumerableSorter_2__ComputeKeysAsync_d__7
 	{
 		::System::Int32 __1__state; // 0x0

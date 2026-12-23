@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NBLIHLMDEDB_MPLPCDODCKA_OFFSET UNITYSDK_OFFSET(0xC362F80)
+#define NBLIHLMDEDB_MPLPCDODCKA_OFFSET UNITYSDK_OFFSET(0xCB46EB0)
 
-inline static constexpr unsigned int NBLIHLMDEDB_TypeDefinitionIndex = 70430;
+inline static constexpr unsigned int NBLIHLMDEDB_TypeDefinitionIndex = 71632;
 
 	class NBLIHLMDEDB : public ::System::Object
 	{

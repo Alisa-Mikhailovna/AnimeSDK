@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 
-#define MESSAGEPACK_FORMATTERS_GUIDFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCFEBB0)
-#define MESSAGEPACK_FORMATTERS_GUIDFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCFD0C0)
-#define MESSAGEPACK_FORMATTERS_GUIDFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFDE10)
-#define MESSAGEPACK_FORMATTERS_GUIDFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFD0D0)
+#define MESSAGEPACK_FORMATTERS_GUIDFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB1A6F0)
+#define MESSAGEPACK_FORMATTERS_GUIDFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB18C00)
+#define MESSAGEPACK_FORMATTERS_GUIDFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB19950)
+#define MESSAGEPACK_FORMATTERS_GUIDFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB18C10)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int GuidFormatter_TypeDefinitionIndex = 7500;
+	inline static constexpr unsigned int GuidFormatter_TypeDefinitionIndex = 7513;
 
 	class GuidFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Guid>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Guid>**)UnitySDK::FromName("MessagePack.Formatters", "GuidFormatter")->GetStaticField(0x471D0);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Guid>**)UnitySDK::FromName("MessagePack.Formatters", "GuidFormatter")->GetStaticField(0x34790);
 		}
 
 		::System::Void _ctor()

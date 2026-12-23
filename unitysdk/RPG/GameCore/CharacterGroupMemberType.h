@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterGroupMemberType_TypeDefinitionIndex = 58169;
+	inline static constexpr unsigned int CharacterGroupMemberType_TypeDefinitionIndex = 59301;
 
 	enum class CharacterGroupMemberType : ::System::Int32
 	{

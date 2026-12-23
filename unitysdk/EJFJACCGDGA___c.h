@@ -4,18 +4,18 @@
 class EJFJACCGDGA;
 namespace System { class Object; }
 
-#define EJFJACCGDGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5998A0)
-#define EJFJACCGDGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5998D0)
-#define EJFJACCGDGA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F5998E0)
+#define EJFJACCGDGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20469840)
+#define EJFJACCGDGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20469870)
+#define EJFJACCGDGA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20469880)
 
-inline static constexpr unsigned int EJFJACCGDGA___c_TypeDefinitionIndex = 34988;
+inline static constexpr unsigned int EJFJACCGDGA___c_TypeDefinitionIndex = 35746;
 
 	class EJFJACCGDGA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x450B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37A90);
 		}
 
 		static ::System::Void _cctor()

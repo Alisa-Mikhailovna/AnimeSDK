@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_DELAYENABLEGAMEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0xD564E40)
+#define RPG_CLIENT_DELAYENABLEGAMEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0xDEA66B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DelayEnableGameObject_TypeDefinitionIndex = 72019;
+	inline static constexpr unsigned int DelayEnableGameObject_TypeDefinitionIndex = 73232;
 
 	class DelayEnableGameObject : public ::System::Object
 	{

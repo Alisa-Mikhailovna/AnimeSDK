@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class Cubemap; }
 
-#define UNITYENGINE_RENDERING_NOINTERPCUBEMAPPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x20575FB0)
+#define UNITYENGINE_RENDERING_NOINTERPCUBEMAPPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2146D500)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int NoInterpCubemapParameter_TypeDefinitionIndex = 36584;
+	inline static constexpr unsigned int NoInterpCubemapParameter_TypeDefinitionIndex = 37342;
 
 	class NoInterpCubemapParameter
 	{

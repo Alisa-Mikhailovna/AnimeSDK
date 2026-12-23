@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TutorialFinish; }
 
-#define BJENIEEJJJM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5C540)
-#define BJENIEEJJJM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE5C550)
-#define BJENIEEJJJM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE5C590)
-#define BJENIEEJJJM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE5C610)
-#define BJENIEEJJJM_TICK_OFFSET UNITYSDK_OFFSET(0xBE5C660)
+#define BJENIEEJJJM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F8C30)
+#define BJENIEEJJJM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7F8C40)
+#define BJENIEEJJJM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7F8C80)
+#define BJENIEEJJJM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC7F8D00)
+#define BJENIEEJJJM_TICK_OFFSET UNITYSDK_OFFSET(0xC7F8D50)
 
-inline static constexpr unsigned int BJENIEEJJJM_TypeDefinitionIndex = 60090;
+inline static constexpr unsigned int BJENIEEJJJM_TypeDefinitionIndex = 61226;
 
 	class BJENIEEJJJM : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TutorialFinish* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TutorialFinish* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TutorialFinish* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TutorialFinish*))((::PBYTE)hIl2Cpp + BJENIEEJJJM_CTOR_OFFSET))(this, a1, a2);

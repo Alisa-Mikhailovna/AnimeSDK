@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterMaterialPropertyTemplateConfig; }
 
-#define RPG_GAMECORE_CHARACTERMATERIALPROPERTYTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E783A50)
-#define RPG_GAMECORE_CHARACTERMATERIALPROPERTYTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E783A10)
+#define RPG_GAMECORE_CHARACTERMATERIALPROPERTYTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F632480)
+#define RPG_GAMECORE_CHARACTERMATERIALPROPERTYTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F632440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterMaterialPropertyTemplateConfig_TypeDefinitionIndex = 17613;
+	inline static constexpr unsigned int CharacterMaterialPropertyTemplateConfig_TypeDefinitionIndex = 18233;
 
 	class CharacterMaterialPropertyTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

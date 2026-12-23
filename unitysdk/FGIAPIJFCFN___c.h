@@ -4,23 +4,23 @@
 namespace Cinemachine { class CinemachineVirtualCamera_OnUpdateVirtualCameraDelegate; }
 namespace System { class Object; }
 
-#define FGIAPIJFCFN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16684C50)
-#define FGIAPIJFCFN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16684C90)
-#define FGIAPIJFCFN___C___SETVCAM_B__10_0_OFFSET UNITYSDK_OFFSET(0x16684CA0)
+#define FGIAPIJFCFN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x171B1B90)
+#define FGIAPIJFCFN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x171B1BD0)
+#define FGIAPIJFCFN___C___SETVCAM_B__10_0_OFFSET UNITYSDK_OFFSET(0x171B1BE0)
 
-inline static constexpr unsigned int FGIAPIJFCFN___c_TypeDefinitionIndex = 62143;
+inline static constexpr unsigned int FGIAPIJFCFN___c_TypeDefinitionIndex = 63304;
 
 	class FGIAPIJFCFN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59E70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D750);
 		}
 
 		static ::Cinemachine::CinemachineVirtualCamera_OnUpdateVirtualCameraDelegate** StaticGet___9__10_0()
 		{
-			return (::Cinemachine::CinemachineVirtualCamera_OnUpdateVirtualCameraDelegate**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59E78);
+			return (::Cinemachine::CinemachineVirtualCamera_OnUpdateVirtualCameraDelegate**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D758);
 		}
 
 		static ::System::Void _cctor()

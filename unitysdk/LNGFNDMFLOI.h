@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define LNGFNDMFLOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC03ADC0)
+#define LNGFNDMFLOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A8350)
 
-inline static constexpr unsigned int LNGFNDMFLOI_TypeDefinitionIndex = 53156;
+inline static constexpr unsigned int LNGFNDMFLOI_TypeDefinitionIndex = 54268;
 
 	class LNGFNDMFLOI : public ::System::Attribute
 	{

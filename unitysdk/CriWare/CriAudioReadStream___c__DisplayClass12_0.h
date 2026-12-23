@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace CriWare { class CriAudioReadStream_Delegate; }
 
-#define CRIWARE_CRIAUDIOREADSTREAM___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17552160)
-#define CRIWARE_CRIAUDIOREADSTREAM___C__DISPLAYCLASS12_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x17552170)
+#define CRIWARE_CRIAUDIOREADSTREAM___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17E4C0D0)
+#define CRIWARE_CRIAUDIOREADSTREAM___C__DISPLAYCLASS12_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x17E4C0E0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAudioReadStream___c__DisplayClass12_0_TypeDefinitionIndex = 41065;
+	inline static constexpr unsigned int CriAudioReadStream___c__DisplayClass12_0_TypeDefinitionIndex = 41723;
 
 	class CriAudioReadStream___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::Il2CppArray<::System::Single>*>* buffer; // 0x10
-		::CriWare::CriAudioReadStream_Delegate* callback; // 0x18
+		::CriWare::CriAudioReadStream_Delegate* callback; // 0x10
+		::Il2CppArray<::Il2CppArray<::System::Single>*>* buffer; // 0x18
 		::System::Int32 bufferSize; // 0x20
 		::System::Int32 numChannels; // 0x24
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MeshColliderCookingOptions_TypeDefinitionIndex = 5307;
+	inline static constexpr unsigned int MeshColliderCookingOptions_TypeDefinitionIndex = 5319;
 
 	enum class MeshColliderCookingOptions : ::System::Int32
 	{

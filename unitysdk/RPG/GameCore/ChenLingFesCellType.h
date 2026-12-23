@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesCellType_TypeDefinitionIndex = 18593;
+	inline static constexpr unsigned int ChenLingFesCellType_TypeDefinitionIndex = 19213;
 
 	enum class ChenLingFesCellType : ::System::Int32
 	{

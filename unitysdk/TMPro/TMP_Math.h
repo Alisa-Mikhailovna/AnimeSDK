@@ -3,25 +3,25 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define TMPRO_TMP_MATH_APPROXIMATELY_OFFSET UNITYSDK_OFFSET(0x205CA9A0)
-#define TMPRO_TMP_MATH_CCTOR_OFFSET UNITYSDK_OFFSET(0x205CA9F0)
-#define TMPRO_TMP_MATH_MOD_OFFSET UNITYSDK_OFFSET(0x205CA9D0)
+#define TMPRO_TMP_MATH_APPROXIMATELY_OFFSET UNITYSDK_OFFSET(0x214C21D0)
+#define TMPRO_TMP_MATH_CCTOR_OFFSET UNITYSDK_OFFSET(0x214C2220)
+#define TMPRO_TMP_MATH_MOD_OFFSET UNITYSDK_OFFSET(0x214C2200)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_Math_TypeDefinitionIndex = 45754;
+	inline static constexpr unsigned int TMP_Math_TypeDefinitionIndex = 46582;
 
 	class TMP_Math : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Vector2* StaticGet_MIN_16BIT()
 		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_Math")->GetStaticField(0x15770);
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_Math")->GetStaticField(0x10F30);
 		}
 
 		static ::UnityEngine::Vector2* StaticGet_MAX_16BIT()
 		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_Math")->GetStaticField(0x15778);
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_Math")->GetStaticField(0x10F38);
 		}
 
 		// static const ::System::Object FLOAT_MAX; // 0x0

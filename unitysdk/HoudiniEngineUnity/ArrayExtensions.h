@@ -4,7 +4,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int ArrayExtensions_TypeDefinitionIndex = 41599;
+	inline static constexpr unsigned int ArrayExtensions_TypeDefinitionIndex = 42257;
 
 	class ArrayExtensions : public ::System::Object
 	{

@@ -6,22 +6,22 @@ class FCOEMCEDLNL;
 class GDPGBLHPJNO;
 namespace System { class String; }
 
-#define GDPGBLHPJNO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E00C690)
-#define GDPGBLHPJNO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E00C380)
+#define GDPGBLHPJNO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE8D170)
+#define GDPGBLHPJNO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE8CE60)
 
-inline static constexpr unsigned int GDPGBLHPJNO_TypeDefinitionIndex = 11332;
+inline static constexpr unsigned int GDPGBLHPJNO_TypeDefinitionIndex = 11664;
 
 	class GDPGBLHPJNO : public ::System::Object
 	{
 	public:
-		::System::String* NJINPDOKGPM; // 0x10
+		::Il2CppArray<::System::UInt32>* KECPLLBNNNA; // 0x10
 		::System::String* NBKAKPMNIDF; // 0x18
-		::Il2CppArray<::System::UInt32>* KECPLLBNNNA; // 0x20
-		::System::String* BIDDPFIKJLN; // 0x28
+		::System::String* BIDDPFIKJLN; // 0x20
+		::System::String* NJINPDOKGPM; // 0x28
 		::Il2CppArray<::System::UInt32>* GBJGDOAAEKL; // 0x30
-		::RPG::Client::TextID PLGOICOBHGA; // 0x38
-		::System::UInt32 KFNMJCJPNBK; // 0x48
-		::System::UInt32 LIIPLGLNPGB; // 0x4C
+		::System::UInt32 LIIPLGLNPGB; // 0x38
+		::System::UInt32 KFNMJCJPNBK; // 0x3C
+		::RPG::Client::TextID PLGOICOBHGA; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GDPGBLHPJNO_CTOR_OFFSET))(this);

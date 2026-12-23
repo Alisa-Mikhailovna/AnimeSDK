@@ -3,16 +3,16 @@
 #include "unitysdk/RPG/Client/ControlType.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/IELMGLNMLFN.h"
-class AIDNGNILOAF;
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
+namespace RPG::Client { class TextCompileMetadata; }
 namespace System { class String; }
 
-#define JOJHAPEHLHP_CEGLKMHPHHK_OFFSET UNITYSDK_OFFSET(0xBACD350)
-#define JOJHAPEHLHP_CTOR_OFFSET UNITYSDK_OFFSET(0xBACD540)
-#define JOJHAPEHLHP_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xBACCFF0)
-#define JOJHAPEHLHP_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xBACCFA0)
+#define JOJHAPEHLHP_CEGLKMHPHHK_OFFSET UNITYSDK_OFFSET(0xC1BE290)
+#define JOJHAPEHLHP_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BE480)
+#define JOJHAPEHLHP_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xC1BDF30)
+#define JOJHAPEHLHP_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xC1BDEE0)
 
-inline static constexpr unsigned int JOJHAPEHLHP_TypeDefinitionIndex = 75474;
+inline static constexpr unsigned int JOJHAPEHLHP_TypeDefinitionIndex = 76708;
 
 	class JOJHAPEHLHP : public ::System::Object
 	{
@@ -31,9 +31,9 @@ inline static constexpr unsigned int JOJHAPEHLHP_TypeDefinitionIndex = 75474;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + JOJHAPEHLHP_MLMGEFIOION_OFFSET))(this);
 		}
 
-		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::DMGLFMNEJGL* a3, ::AIDNGNILOAF* a4)
+		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::RPG::Client::ITextProcessorContextProvider* a3, ::RPG::Client::TextCompileMetadata* a4)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::DMGLFMNEJGL*, ::AIDNGNILOAF*))((::PBYTE)hIl2Cpp + JOJHAPEHLHP_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::RPG::Client::ITextProcessorContextProvider*, ::RPG::Client::TextCompileMetadata*))((::PBYTE)hIl2Cpp + JOJHAPEHLHP_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::RPG::Client::ControlType CEGLKMHPHHK()

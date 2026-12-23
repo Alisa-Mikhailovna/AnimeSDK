@@ -10,33 +10,33 @@ namespace RPG::GameCore { class IdleLiveEquipPropertyRow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HIAHLINDEHP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16C28EB0)
-#define HIAHLINDEHP_CBJLPOGLLOG_OFFSET UNITYSDK_OFFSET(0x16C28E30)
-#define HIAHLINDEHP_CGCDDHBEIEO_OFFSET UNITYSDK_OFFSET(0x16C29720)
-#define HIAHLINDEHP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16C293D0)
-#define HIAHLINDEHP_CTOR_OFFSET UNITYSDK_OFFSET(0x16C28FD0)
-#define HIAHLINDEHP_GET_IDLELIVEPROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0x16C28E90)
-#define HIAHLINDEHP_IHEFFDKFAOA_OFFSET UNITYSDK_OFFSET(0x16C28DF0)
-#define HIAHLINDEHP_OBLBGMKAIFD_OFFSET UNITYSDK_OFFSET(0x16C2A150)
-#define HIAHLINDEHP_PAALJDJAMDK_OFFSET UNITYSDK_OFFSET(0x16C2A690)
-#define HIAHLINDEHP_SET_IDLELIVEPROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0x16C28EA0)
+#define HIAHLINDEHP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1779D100)
+#define HIAHLINDEHP_CBJLPOGLLOG_OFFSET UNITYSDK_OFFSET(0x1779D080)
+#define HIAHLINDEHP_CGCDDHBEIEO_OFFSET UNITYSDK_OFFSET(0x1779D970)
+#define HIAHLINDEHP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1779D620)
+#define HIAHLINDEHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1779D220)
+#define HIAHLINDEHP_GET_IDLELIVEPROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0x1779D0E0)
+#define HIAHLINDEHP_IHEFFDKFAOA_OFFSET UNITYSDK_OFFSET(0x1779D040)
+#define HIAHLINDEHP_OBLBGMKAIFD_OFFSET UNITYSDK_OFFSET(0x1779E3A0)
+#define HIAHLINDEHP_PAALJDJAMDK_OFFSET UNITYSDK_OFFSET(0x1779E8E0)
+#define HIAHLINDEHP_SET_IDLELIVEPROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0x1779D0F0)
 
-inline static constexpr unsigned int HIAHLINDEHP_TypeDefinitionIndex = 77657;
+inline static constexpr unsigned int HIAHLINDEHP_TypeDefinitionIndex = 78901;
 
 	class HIAHLINDEHP : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::ActivityIdleLive::IdleLiveDecimal>* ILOBNLFGNBM; // 0x10
-		::RPG::Client::ActivityIdleLive::IdleLiveDecimal MLCCAFBJIJD; // 0x18
+		::RPG::Client::ActivityIdleLive::IdleLiveDecimal BCGEKLGHMFI; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::ActivityIdleLive::IdleLiveDecimal>* ILOBNLFGNBM; // 0x28
 		::RPG::Client::ActivityIdleLive::IdleLiveDecimal NHKBABFADEK; // 0x30
 		::System::String* FADILKPGCEM; // 0x48
-		::RPG::Client::ActivityIdleLive::IdleLiveDecimal BCGEKLGHMFI; // 0x50
+		::RPG::Client::ActivityIdleLive::IdleLiveDecimal MLCCAFBJIJD; // 0x50
 		::RPG::Client::ActivityIdleLive::IdleLiveDecimal BECGKKEKNGI; // 0x68
-		::RPG::Client::TextID FKFFDCCCGFE; // 0x80
-		::RPG::GameCore::FixPoint IFFGPNJIIJI; // 0x90
-		::System::Boolean GFLDACJFAAO; // 0x98
+		::System::Boolean GFLDACJFAAO; // 0x80
 		::System::Byte _padding0[0x3];
-		::RPG::GameCore::IdleLiveAvatarPropertyType _IdleLivePropertyType_k__BackingField; // 0x9C
+		::RPG::GameCore::IdleLiveAvatarPropertyType _IdleLivePropertyType_k__BackingField; // 0x84
+		::RPG::GameCore::FixPoint IFFGPNJIIJI; // 0x88
+		::RPG::Client::TextID FKFFDCCCGFE; // 0x90
 		::System::Void _ctor(::RPG::GameCore::IdleLiveEquipPropertyRow* a1, ::System::UInt32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::IdleLiveEquipPropertyRow*, ::System::UInt32))((::PBYTE)hIl2Cpp + HIAHLINDEHP_CTOR_OFFSET))(this, a1, a2);

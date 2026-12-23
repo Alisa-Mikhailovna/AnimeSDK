@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class EBMBCBBKEHJ;
 
-#define EGNBLHHKMFB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x152F9080)
-#define EGNBLHHKMFB_CTOR_OFFSET UNITYSDK_OFFSET(0x152F91C0)
+#define EGNBLHHKMFB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16BF0990)
+#define EGNBLHHKMFB_CTOR_OFFSET UNITYSDK_OFFSET(0x16BF0AD0)
 
-inline static constexpr unsigned int EGNBLHHKMFB_TypeDefinitionIndex = 64128;
+inline static constexpr unsigned int EGNBLHHKMFB_TypeDefinitionIndex = 65306;
 
 	class EGNBLHHKMFB : public ::System::Object
 	{

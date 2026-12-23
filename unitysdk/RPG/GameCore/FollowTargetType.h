@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FollowTargetType_TypeDefinitionIndex = 24934;
+	inline static constexpr unsigned int FollowTargetType_TypeDefinitionIndex = 25588;
 
 	enum class FollowTargetType : ::System::Int32
 	{

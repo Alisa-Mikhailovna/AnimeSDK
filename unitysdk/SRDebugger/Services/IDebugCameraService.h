@@ -3,7 +3,7 @@
 
 namespace SRDebugger::Services
 {
-	inline static constexpr unsigned int IDebugCameraService_TypeDefinitionIndex = 38986;
+	inline static constexpr unsigned int IDebugCameraService_TypeDefinitionIndex = 39645;
 
 	class IDebugCameraService
 	{

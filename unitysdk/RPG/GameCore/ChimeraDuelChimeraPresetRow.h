@@ -4,23 +4,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraDuelChimeraPresetRow; }
 
-#define RPG_GAMECORE_CHIMERADUELCHIMERAPRESETROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AE310)
-#define RPG_GAMECORE_CHIMERADUELCHIMERAPRESETROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7AE080)
+#define RPG_GAMECORE_CHIMERADUELCHIMERAPRESETROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F65CB30)
+#define RPG_GAMECORE_CHIMERADUELCHIMERAPRESETROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F65C8A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelChimeraPresetRow_TypeDefinitionIndex = 11155;
+	inline static constexpr unsigned int ChimeraDuelChimeraPresetRow_TypeDefinitionIndex = 11487;
 
 	class ChimeraDuelChimeraPresetRow : public ::System::Object
 	{
 	public:
-		::System::Int32 DeltaAttack; // 0x10
-		::System::UInt32 SpecialParam; // 0x14
-		::System::Int32 DeltaHP; // 0x18
-		::System::UInt32 ChimeraPresetID; // 0x1C
-		::System::UInt32 ChimeraID; // 0x20
-		::System::UInt32 EquipmentID; // 0x24
-		::System::UInt32 ExpGained; // 0x28
+		::System::UInt32 SpecialParam; // 0x10
+		::System::UInt32 EquipmentID; // 0x14
+		::System::UInt32 ExpGained; // 0x18
+		::System::Int32 DeltaAttack; // 0x1C
+		::System::Int32 DeltaHP; // 0x20
+		::System::UInt32 ChimeraID; // 0x24
+		::System::UInt32 ChimeraPresetID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHIMERADUELCHIMERAPRESETROW_CTOR_OFFSET))(this);

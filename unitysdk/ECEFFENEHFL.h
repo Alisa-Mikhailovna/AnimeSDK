@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvNpcResetEyeTransforms; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ECEFFENEHFL_CTOR_OFFSET UNITYSDK_OFFSET(0x13ABC0E0)
-#define ECEFFENEHFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13ABC110)
+#define ECEFFENEHFL_CTOR_OFFSET UNITYSDK_OFFSET(0x152255A0)
+#define ECEFFENEHFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x152255D0)
 
-inline static constexpr unsigned int ECEFFENEHFL_TypeDefinitionIndex = 53562;
+inline static constexpr unsigned int ECEFFENEHFL_TypeDefinitionIndex = 54675;
 
 	class ECEFFENEHFL
 	{

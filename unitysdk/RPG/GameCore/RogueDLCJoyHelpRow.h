@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCJoyHelpRow; }
 
-#define RPG_GAMECORE_ROGUEDLCJOYHELPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC0B490)
-#define RPG_GAMECORE_ROGUEDLCJOYHELPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC0B310)
+#define RPG_GAMECORE_ROGUEDLCJOYHELPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB2730)
+#define RPG_GAMECORE_ROGUEDLCJOYHELPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAB25B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCJoyHelpRow_TypeDefinitionIndex = 14907;
+	inline static constexpr unsigned int RogueDLCJoyHelpRow_TypeDefinitionIndex = 15275;
 
 	class RogueDLCJoyHelpRow : public ::System::Object
 	{

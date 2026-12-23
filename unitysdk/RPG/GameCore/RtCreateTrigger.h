@@ -13,13 +13,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RTCREATETRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6B520)
-#define RPG_GAMECORE_RTCREATETRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC6B5F0)
-#define RPG_GAMECORE_RTCREATETRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC6B420)
+#define RPG_GAMECORE_RTCREATETRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB135A0)
+#define RPG_GAMECORE_RTCREATETRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB13670)
+#define RPG_GAMECORE_RTCREATETRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB134A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtCreateTrigger_TypeDefinitionIndex = 24588;
+	inline static constexpr unsigned int RtCreateTrigger_TypeDefinitionIndex = 25238;
 
 	class RtCreateTrigger : public ::RPG::GameCore::TaskConfig
 	{

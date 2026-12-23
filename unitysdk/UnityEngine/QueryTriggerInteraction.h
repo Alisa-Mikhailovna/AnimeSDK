@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int QueryTriggerInteraction_TypeDefinitionIndex = 5313;
+	inline static constexpr unsigned int QueryTriggerInteraction_TypeDefinitionIndex = 5325;
 
 	enum class QueryTriggerInteraction : ::System::Int32
 	{

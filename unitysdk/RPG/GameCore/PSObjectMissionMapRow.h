@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PSObjectMissionMapRow; }
 
-#define RPG_GAMECORE_PSOBJECTMISSIONMAPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB03440)
-#define RPG_GAMECORE_PSOBJECTMISSIONMAPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB03300)
+#define RPG_GAMECORE_PSOBJECTMISSIONMAPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9ADA10)
+#define RPG_GAMECORE_PSOBJECTMISSIONMAPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9AD8D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PSObjectMissionMapRow_TypeDefinitionIndex = 13149;
+	inline static constexpr unsigned int PSObjectMissionMapRow_TypeDefinitionIndex = 13515;
 
 	class PSObjectMissionMapRow : public ::System::Object
 	{

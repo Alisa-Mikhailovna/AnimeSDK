@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int ValueDropdownItem_1_TypeDefinitionIndex = 9983;
+	inline static constexpr unsigned int ValueDropdownItem_1_TypeDefinitionIndex = 10112;
 
 	template <typename T>
 	struct alignas(8) ValueDropdownItem_1

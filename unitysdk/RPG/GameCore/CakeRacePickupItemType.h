@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRacePickupItemType_TypeDefinitionIndex = 18580;
+	inline static constexpr unsigned int CakeRacePickupItemType_TypeDefinitionIndex = 19200;
 
 	enum class CakeRacePickupItemType : ::System::Int32
 	{

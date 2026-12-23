@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace R3::Internal
 {
-	inline static constexpr unsigned int WeakDictionary_2_TypeDefinitionIndex = 36905;
+	inline static constexpr unsigned int WeakDictionary_2_TypeDefinitionIndex = 10471;
 
 	template <typename T1, typename T2>
 	class WeakDictionary_2 : public ::System::Object

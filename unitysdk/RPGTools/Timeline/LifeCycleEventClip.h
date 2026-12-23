@@ -8,13 +8,13 @@ namespace RPGTools::Timeline { class LifeCycleEventArgument; }
 namespace RPGTools::Timeline { class LifeCycleEventBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_LIFECYCLEEVENTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3E0470)
-#define RPGTOOLS_TIMELINE_LIFECYCLEEVENTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3E0620)
-#define RPGTOOLS_TIMELINE_LIFECYCLEEVENTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF3E0610)
+#define RPGTOOLS_TIMELINE_LIFECYCLEEVENTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDB5E20)
+#define RPGTOOLS_TIMELINE_LIFECYCLEEVENTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDB5FD0)
+#define RPGTOOLS_TIMELINE_LIFECYCLEEVENTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDB5FC0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int LifeCycleEventClip_TypeDefinitionIndex = 49181;
+	inline static constexpr unsigned int LifeCycleEventClip_TypeDefinitionIndex = 50038;
 
 	class LifeCycleEventClip : public ::UnityEngine::Playables::PlayableAsset
 	{

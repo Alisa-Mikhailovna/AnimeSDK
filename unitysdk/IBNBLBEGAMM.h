@@ -3,10 +3,10 @@
 class GBNMAFLAHED;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IBNBLBEGAMM_CTOR_OFFSET UNITYSDK_OFFSET(0x16DEDC00)
-#define IBNBLBEGAMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DEDC30)
+#define IBNBLBEGAMM_CTOR_OFFSET UNITYSDK_OFFSET(0x17931E40)
+#define IBNBLBEGAMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17931E70)
 
-inline static constexpr unsigned int IBNBLBEGAMM_TypeDefinitionIndex = 54502;
+inline static constexpr unsigned int IBNBLBEGAMM_TypeDefinitionIndex = 55631;
 
 	class IBNBLBEGAMM
 	{

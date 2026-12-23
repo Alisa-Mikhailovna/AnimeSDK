@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PETPARTYTESTMONO_MEMBERSLOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE543B60)
+#define RPG_CLIENT_PETPARTYTESTMONO_MEMBERSLOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEEFB060)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PetPartyTestMono_MemberSlotConfig_TypeDefinitionIndex = 61494;
+	inline static constexpr unsigned int PetPartyTestMono_MemberSlotConfig_TypeDefinitionIndex = 62648;
 
 	class PetPartyTestMono_MemberSlotConfig : public ::System::Object
 	{

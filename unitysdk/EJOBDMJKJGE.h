@@ -13,30 +13,30 @@ namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class GridLayoutGroup; }
 namespace XLua { class LuaTable; }
 
-#define EJOBDMJKJGE_AGANFOOPFDD_OFFSET UNITYSDK_OFFSET(0x1643A160)
-#define EJOBDMJKJGE_BBFKJMDFGNB_OFFSET UNITYSDK_OFFSET(0x16439DD0)
-#define EJOBDMJKJGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1643A480)
-#define EJOBDMJKJGE_GBBODEIFAMF_OFFSET UNITYSDK_OFFSET(0x1643A200)
-#define EJOBDMJKJGE_NGFGKIFCEMB_OFFSET UNITYSDK_OFFSET(0x16439EF0)
-#define EJOBDMJKJGE_OFEMKJPLDNN_OFFSET UNITYSDK_OFFSET(0x1643A3E0)
-#define EJOBDMJKJGE__INITVARONCE_OFFSET UNITYSDK_OFFSET(0x16439A40)
-#define EJOBDMJKJGE__ONBIND_OFFSET UNITYSDK_OFFSET(0x164395C0)
-#define EJOBDMJKJGE__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0x16439CB0)
+#define EJOBDMJKJGE_AGANFOOPFDD_OFFSET UNITYSDK_OFFSET(0x16EF9750)
+#define EJOBDMJKJGE_BBFKJMDFGNB_OFFSET UNITYSDK_OFFSET(0x16EF93C0)
+#define EJOBDMJKJGE_CTOR_OFFSET UNITYSDK_OFFSET(0x16EF9A90)
+#define EJOBDMJKJGE_GBBODEIFAMF_OFFSET UNITYSDK_OFFSET(0x16EF9800)
+#define EJOBDMJKJGE_NGFGKIFCEMB_OFFSET UNITYSDK_OFFSET(0x16EF94E0)
+#define EJOBDMJKJGE_OFEMKJPLDNN_OFFSET UNITYSDK_OFFSET(0x16EF99E0)
+#define EJOBDMJKJGE__INITVARONCE_OFFSET UNITYSDK_OFFSET(0x16EF9040)
+#define EJOBDMJKJGE__ONBIND_OFFSET UNITYSDK_OFFSET(0x16EF8BC0)
+#define EJOBDMJKJGE__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0x16EF92A0)
 
-inline static constexpr unsigned int EJOBDMJKJGE_TypeDefinitionIndex = 74335;
+inline static constexpr unsigned int EJOBDMJKJGE_TypeDefinitionIndex = 75545;
 
 	class EJOBDMJKJGE : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::GridLayoutGroup* MBCDOOEGKKF; // 0x60
-		::System::Collections::Generic::List_1<::RPG::GameCore::BattleGridFightAvatarData*>* HCMEOAMDOJA; // 0x68
-		::UnityEngine::UI::Button* ACHGKGCEDEH; // 0x70
-		::UnityEngine::UI::Button* MDFBLLAGKPF; // 0x78
-		::UnityEngine::Animation* LEEJFLHCOPK; // 0x80
+		::UnityEngine::UI::GridLayoutGroup* MBCDOOEGKKF; // 0x68
+		::RPG::GameCore::GridFightManager* LKIGACIFAAA; // 0x70
+		::RPG::Client::StaticListView* MHLINDENENF; // 0x78
+		::UnityEngine::UI::Button* MDFBLLAGKPF; // 0x80
 		::RPG::GameCore::BattleInstance* IFKCCHIFMOC; // 0x88
-		::RPG::Client::StaticListView* MHLINDENENF; // 0x90
-		::RPG::GameCore::GridFightManager* LKIGACIFAAA; // 0x98
-		::System::Boolean OEBHPNCLIAH; // 0xA0
+		::UnityEngine::UI::Button* ACHGKGCEDEH; // 0x90
+		::UnityEngine::Animation* LEEJFLHCOPK; // 0x98
+		::System::Collections::Generic::List_1<::RPG::GameCore::BattleGridFightAvatarData*>* HCMEOAMDOJA; // 0xA0
+		::System::Boolean OEBHPNCLIAH; // 0xA8
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		// static const ::System::Object IOAGJCLKELH; // 0x0
 		// static const ::System::Object OJMDMIEOKDI; // 0x0

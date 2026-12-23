@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BOGGFILDAGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA44460)
+#define BOGGFILDAGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E892140)
 
-inline static constexpr unsigned int BOGGFILDAGL_TypeDefinitionIndex = 44283;
+inline static constexpr unsigned int BOGGFILDAGL_TypeDefinitionIndex = 44941;
 
 	class BOGGFILDAGL : public ::System::Object
 	{

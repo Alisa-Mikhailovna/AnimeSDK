@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PreloadItemSilence; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PRELOADITEMSILENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB59270)
-#define RPG_GAMECORE_PRELOADITEMSILENCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB590F0)
+#define RPG_GAMECORE_PRELOADITEMSILENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA30F70)
+#define RPG_GAMECORE_PRELOADITEMSILENCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA30DF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PreloadItemSilence_TypeDefinitionIndex = 16525;
+	inline static constexpr unsigned int PreloadItemSilence_TypeDefinitionIndex = 16956;
 
 	class PreloadItemSilence : public ::RPG::GameCore::JsonConfig
 	{

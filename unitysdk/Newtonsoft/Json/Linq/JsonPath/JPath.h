@@ -4,7 +4,7 @@
 
 namespace Newtonsoft::Json::Linq::JsonPath
 {
-	inline static constexpr unsigned int JPath_TypeDefinitionIndex = 9811;
+	inline static constexpr unsigned int JPath_TypeDefinitionIndex = 9940;
 
 	class JPath : public ::System::Object
 	{

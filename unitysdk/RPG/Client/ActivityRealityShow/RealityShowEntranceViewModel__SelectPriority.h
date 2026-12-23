@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityRealityShow
 {
-	inline static constexpr unsigned int RealityShowEntranceViewModel__SelectPriority_TypeDefinitionIndex = 84916;
+	inline static constexpr unsigned int RealityShowEntranceViewModel__SelectPriority_TypeDefinitionIndex = 87588;
 
 	enum class RealityShowEntranceViewModel__SelectPriority : ::System::Int32
 	{

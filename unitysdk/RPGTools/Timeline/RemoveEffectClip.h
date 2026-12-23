@@ -8,13 +8,13 @@ namespace RPGTools::Timeline { class RemoveEffectBehaviour; }
 namespace RPGTools::Timeline { class RemoveEffectData; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_REMOVEEFFECTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF40DD30)
-#define RPGTOOLS_TIMELINE_REMOVEEFFECTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF40DFC0)
-#define RPGTOOLS_TIMELINE_REMOVEEFFECTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF40DFB0)
+#define RPGTOOLS_TIMELINE_REMOVEEFFECTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDE3CD0)
+#define RPGTOOLS_TIMELINE_REMOVEEFFECTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE3F60)
+#define RPGTOOLS_TIMELINE_REMOVEEFFECTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDE3F50)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int RemoveEffectClip_TypeDefinitionIndex = 49368;
+	inline static constexpr unsigned int RemoveEffectClip_TypeDefinitionIndex = 50228;
 
 	class RemoveEffectClip : public ::UnityEngine::Playables::PlayableAsset
 	{

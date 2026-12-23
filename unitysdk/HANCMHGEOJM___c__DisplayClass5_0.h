@@ -5,10 +5,10 @@ class HANCMHGEOJM;
 namespace RPG::Client::OpenWorld { class StreamingItemData; }
 namespace UnityEngine { class Object; }
 
-#define HANCMHGEOJM___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16B1EED0)
-#define HANCMHGEOJM___C__DISPLAYCLASS5_0___PERSISTENTASYNCLOAD_B__0_OFFSET UNITYSDK_OFFSET(0x16B1EF60)
+#define HANCMHGEOJM___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1763F070)
+#define HANCMHGEOJM___C__DISPLAYCLASS5_0___PERSISTENTASYNCLOAD_B__0_OFFSET UNITYSDK_OFFSET(0x1763F100)
 
-inline static constexpr unsigned int HANCMHGEOJM___c__DisplayClass5_0_TypeDefinitionIndex = 76011;
+inline static constexpr unsigned int HANCMHGEOJM___c__DisplayClass5_0_TypeDefinitionIndex = 77243;
 
 	class HANCMHGEOJM___c__DisplayClass5_0 : public ::System::Object
 	{

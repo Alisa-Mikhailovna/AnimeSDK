@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int RoadRashObstacleHitAudioType_TypeDefinitionIndex = 84461;
+	inline static constexpr unsigned int RoadRashObstacleHitAudioType_TypeDefinitionIndex = 87133;
 
 	enum class RoadRashObstacleHitAudioType : ::System::Int32
 	{

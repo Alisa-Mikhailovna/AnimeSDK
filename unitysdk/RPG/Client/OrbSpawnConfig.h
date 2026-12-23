@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ORBSPAWNCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE4B05C0)
+#define RPG_CLIENT_ORBSPAWNCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEE67390)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OrbSpawnConfig_TypeDefinitionIndex = 65945;
+	inline static constexpr unsigned int OrbSpawnConfig_TypeDefinitionIndex = 67133;
 
 	class OrbSpawnConfig : public ::System::Object
 	{

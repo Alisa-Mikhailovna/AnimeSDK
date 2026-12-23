@@ -5,23 +5,23 @@ namespace RPG::Client::MechCraft::ViewModel { class MechCraftTalentPointViewMode
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FOHGGGFAGNK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16820B70)
-#define FOHGGGFAGNK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16820BB0)
-#define FOHGGGFAGNK___C___REFRESHACTORSTATES_B__74_1_OFFSET UNITYSDK_OFFSET(0x16820BC0)
+#define FOHGGGFAGNK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1731CAC0)
+#define FOHGGGFAGNK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1731CB00)
+#define FOHGGGFAGNK___C___REFRESHACTORSTATES_B__74_1_OFFSET UNITYSDK_OFFSET(0x1731CB10)
 
-inline static constexpr unsigned int FOHGGGFAGNK___c_TypeDefinitionIndex = 82537;
+inline static constexpr unsigned int FOHGGGFAGNK___c_TypeDefinitionIndex = 84447;
 
 	class FOHGGGFAGNK___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointViewModel*, ::System::Boolean>** StaticGet___9__74_1()
-		{
-			return (::System::Func_2<::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointViewModel*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x530C0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x530C8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48020);
+		}
+
+		static ::System::Func_2<::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointViewModel*, ::System::Boolean>** StaticGet___9__74_1()
+		{
+			return (::System::Func_2<::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointViewModel*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48028);
 		}
 
 		static ::System::Void _cctor()

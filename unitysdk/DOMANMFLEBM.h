@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchCallBackModifierCaster; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DOMANMFLEBM_CTOR_OFFSET UNITYSDK_OFFSET(0x12DEA2A0)
-#define DOMANMFLEBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12DEA2F0)
+#define DOMANMFLEBM_CTOR_OFFSET UNITYSDK_OFFSET(0x144B21A0)
+#define DOMANMFLEBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x144B21F0)
 
-inline static constexpr unsigned int DOMANMFLEBM_TypeDefinitionIndex = 60499;
+inline static constexpr unsigned int DOMANMFLEBM_TypeDefinitionIndex = 61635;
 
 	class DOMANMFLEBM
 	{

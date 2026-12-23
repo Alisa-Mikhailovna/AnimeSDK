@@ -4,7 +4,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SimplexVertex_TypeDefinitionIndex = 37702;
+	inline static constexpr unsigned int B2SimplexVertex_TypeDefinitionIndex = 38362;
 
 	struct alignas(4) B2SimplexVertex
 	{

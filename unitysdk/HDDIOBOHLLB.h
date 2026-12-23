@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsContainAdventureModifier; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HDDIOBOHLLB_CTOR_OFFSET UNITYSDK_OFFSET(0x16B74C20)
-#define HDDIOBOHLLB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16B74C50)
+#define HDDIOBOHLLB_CTOR_OFFSET UNITYSDK_OFFSET(0x176E11B0)
+#define HDDIOBOHLLB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x176E11E0)
 
-inline static constexpr unsigned int HDDIOBOHLLB_TypeDefinitionIndex = 55807;
+inline static constexpr unsigned int HDDIOBOHLLB_TypeDefinitionIndex = 56936;
 
 	class HDDIOBOHLLB
 	{

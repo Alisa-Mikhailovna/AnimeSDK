@@ -10,23 +10,23 @@ namespace RPG::Client { class PlanetFesGachaResultAvatarFragmentsData; }
 namespace RPG::Client { class PlanetFesGachaResultItemData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PLANETFESGACHARESULTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE631E00)
-#define RPG_CLIENT_PLANETFESGACHARESULTDATA_SYNC_OFFSET UNITYSDK_OFFSET(0xE631030)
-#define RPG_CLIENT_PLANETFESGACHARESULTDATA__SYNCAVATARITEMLIST_OFFSET UNITYSDK_OFFSET(0xE631350)
-#define RPG_CLIENT_PLANETFESGACHARESULTDATA__SYNCITEMLIST_OFFSET UNITYSDK_OFFSET(0xE6316A0)
-#define RPG_CLIENT_PLANETFESGACHARESULTDATA__SYNCNEWAVATARLIST_OFFSET UNITYSDK_OFFSET(0xE6312A0)
+#define RPG_CLIENT_PLANETFESGACHARESULTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEFA5AE0)
+#define RPG_CLIENT_PLANETFESGACHARESULTDATA_SYNC_OFFSET UNITYSDK_OFFSET(0xEFA4D00)
+#define RPG_CLIENT_PLANETFESGACHARESULTDATA__SYNCAVATARITEMLIST_OFFSET UNITYSDK_OFFSET(0xEFA5020)
+#define RPG_CLIENT_PLANETFESGACHARESULTDATA__SYNCITEMLIST_OFFSET UNITYSDK_OFFSET(0xEFA5370)
+#define RPG_CLIENT_PLANETFESGACHARESULTDATA__SYNCNEWAVATARLIST_OFFSET UNITYSDK_OFFSET(0xEFA4F70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesGachaResultData_TypeDefinitionIndex = 68533;
+	inline static constexpr unsigned int PlanetFesGachaResultData_TypeDefinitionIndex = 69725;
 
 	class PlanetFesGachaResultData : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::PlanetFesGachaResultItemData*>* ItemList; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::PlanetFesGachaResultAvatarFragmentsData*>* AvatarFragmentsList; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::PlanetFesGachaResultAvatarFragmentsData*>* AvatarFragmentsList; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::PlanetFesAvatarData*>* NewAvatarList; // 0x18
 		::System::Numerics::BigInteger Coin; // 0x20
-		::System::Collections::Generic::List_1<::RPG::Client::PlanetFesAvatarData*>* NewAvatarList; // 0x30
+		::System::Collections::Generic::List_1<::RPG::Client::PlanetFesGachaResultItemData*>* ItemList; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PLANETFESGACHARESULTDATA_CTOR_OFFSET))(this);

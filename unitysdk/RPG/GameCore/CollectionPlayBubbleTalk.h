@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BubbleTalkInfo; }
 namespace RPG::GameCore { class CollectionPlayBubbleTalk; }
 namespace RPG::GameCore { class DynamicStringList; }
 
-#define RPG_GAMECORE_COLLECTIONPLAYBUBBLETALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DA090)
-#define RPG_GAMECORE_COLLECTIONPLAYBUBBLETALK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7DA0B0)
-#define RPG_GAMECORE_COLLECTIONPLAYBUBBLETALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7DA040)
+#define RPG_GAMECORE_COLLECTIONPLAYBUBBLETALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F699B40)
+#define RPG_GAMECORE_COLLECTIONPLAYBUBBLETALK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F699B60)
+#define RPG_GAMECORE_COLLECTIONPLAYBUBBLETALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F699AF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CollectionPlayBubbleTalk_TypeDefinitionIndex = 20745;
+	inline static constexpr unsigned int CollectionPlayBubbleTalk_TypeDefinitionIndex = 21392;
 
 	class CollectionPlayBubbleTalk : public ::RPG::GameCore::TaskConfig
 	{

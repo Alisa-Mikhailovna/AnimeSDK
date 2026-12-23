@@ -8,12 +8,12 @@ namespace RPG::GameCore { class FreeStyleAnimClipGroupZoneInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define RPG_GAMECORE_FREESTYLEANIMCLIPGROUPZONEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FD180)
-#define RPG_GAMECORE_FREESTYLEANIMCLIPGROUPZONEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FCFC0)
+#define RPG_GAMECORE_FREESTYLEANIMCLIPGROUPZONEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F792A70)
+#define RPG_GAMECORE_FREESTYLEANIMCLIPGROUPZONEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7928B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleAnimClipGroupZoneInfo_TypeDefinitionIndex = 16467;
+	inline static constexpr unsigned int FreeStyleAnimClipGroupZoneInfo_TypeDefinitionIndex = 16898;
 
 	class FreeStyleAnimClipGroupZoneInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueRoomState_TypeDefinitionIndex = 10621;
+	inline static constexpr unsigned int RogueRoomState_TypeDefinitionIndex = 10912;
 
 	enum class RogueRoomState : ::System::Int32
 	{

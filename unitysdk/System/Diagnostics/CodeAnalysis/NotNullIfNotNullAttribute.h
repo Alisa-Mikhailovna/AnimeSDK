@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define SYSTEM_DIAGNOSTICS_CODEANALYSIS_NOTNULLIFNOTNULLATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD61F90)
+#define SYSTEM_DIAGNOSTICS_CODEANALYSIS_NOTNULLIFNOTNULLATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7D9E0)
 
 namespace System::Diagnostics::CodeAnalysis
 {
-	inline static constexpr unsigned int NotNullIfNotNullAttribute_TypeDefinitionIndex = 7539;
+	inline static constexpr unsigned int NotNullIfNotNullAttribute_TypeDefinitionIndex = 7552;
 
 	class NotNullIfNotNullAttribute : public ::System::Attribute
 	{

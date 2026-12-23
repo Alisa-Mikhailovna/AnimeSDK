@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class MmtManager_GeetestModel; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MMTMANAGER_CHECKRESULTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D02D3D0)
+#define MIHOYO_SDK_MMTMANAGER_CHECKRESULTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE68100)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MmtManager_CheckResultModel_TypeDefinitionIndex = 8044;
+	inline static constexpr unsigned int MmtManager_CheckResultModel_TypeDefinitionIndex = 8087;
 
 	class MmtManager_CheckResultModel : public ::System::Object
 	{

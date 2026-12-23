@@ -4,9 +4,9 @@
 class FHBHJAHCJHN;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ANGGDDJJBKO_CTOR_OFFSET UNITYSDK_OFFSET(0x166FF9E0)
+#define ANGGDDJJBKO_CTOR_OFFSET UNITYSDK_OFFSET(0x170B4050)
 
-inline static constexpr unsigned int ANGGDDJJBKO_TypeDefinitionIndex = 55374;
+inline static constexpr unsigned int ANGGDDJJBKO_TypeDefinitionIndex = 56503;
 
 	class ANGGDDJJBKO : public ::System::Object
 	{

@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class DecimalFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_DECIMALFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCFA9C0)
-#define MESSAGEPACK_FORMATTERS_DECIMALFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF9C50)
-#define MESSAGEPACK_FORMATTERS_DECIMALFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF9E30)
-#define MESSAGEPACK_FORMATTERS_DECIMALFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF9C60)
+#define MESSAGEPACK_FORMATTERS_DECIMALFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB16500)
+#define MESSAGEPACK_FORMATTERS_DECIMALFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB15790)
+#define MESSAGEPACK_FORMATTERS_DECIMALFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB15970)
+#define MESSAGEPACK_FORMATTERS_DECIMALFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB157A0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int DecimalFormatter_TypeDefinitionIndex = 7497;
+	inline static constexpr unsigned int DecimalFormatter_TypeDefinitionIndex = 7510;
 
 	class DecimalFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::DecimalFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::DecimalFormatter**)UnitySDK::FromName("MessagePack.Formatters", "DecimalFormatter")->GetStaticField(0x46BE0);
+			return (::MessagePack::Formatters::DecimalFormatter**)UnitySDK::FromName("MessagePack.Formatters", "DecimalFormatter")->GetStaticField(0x344A0);
 		}
 
 		::System::Void _ctor()

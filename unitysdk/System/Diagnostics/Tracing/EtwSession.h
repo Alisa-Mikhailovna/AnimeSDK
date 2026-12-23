@@ -6,11 +6,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Diagnostics::Tracing { class ActivityFilter; }
 namespace System::Diagnostics::Tracing { class EtwSession; }
 
-#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D361B40)
-#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D3617F0)
-#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_GETETWSESSION_OFFSET UNITYSDK_OFFSET(0x1D361400)
-#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_REMOVEETWSESSION_OFFSET UNITYSDK_OFFSET(0x1D3619B0)
-#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_TRIMGLOBALLIST_OFFSET UNITYSDK_OFFSET(0x1D361800)
+#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E1A01E0)
+#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E19FE90)
+#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_GETETWSESSION_OFFSET UNITYSDK_OFFSET(0x1E19FAA0)
+#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_REMOVEETWSESSION_OFFSET UNITYSDK_OFFSET(0x1E1A0050)
+#define SYSTEM_DIAGNOSTICS_TRACING_ETWSESSION_TRIMGLOBALLIST_OFFSET UNITYSDK_OFFSET(0x1E19FEA0)
 
 namespace System::Diagnostics::Tracing
 {
@@ -23,7 +23,7 @@ namespace System::Diagnostics::Tracing
 		::System::Int32 m_etwSessionId; // 0x18
 		static ::System::Collections::Generic::List_1<::System::WeakReference_1<::System::Diagnostics::Tracing::EtwSession*>*>** StaticGet_s_etwSessions()
 		{
-			return (::System::Collections::Generic::List_1<::System::WeakReference_1<::System::Diagnostics::Tracing::EtwSession*>*>**)UnitySDK::FromName("System.Diagnostics.Tracing", "EtwSession")->GetStaticField(0x11180);
+			return (::System::Collections::Generic::List_1<::System::WeakReference_1<::System::Diagnostics::Tracing::EtwSession*>*>**)UnitySDK::FromName("System.Diagnostics.Tracing", "EtwSession")->GetStaticField(0xC480);
 		}
 
 		::System::Void _ctor(::System::Int32 a1)

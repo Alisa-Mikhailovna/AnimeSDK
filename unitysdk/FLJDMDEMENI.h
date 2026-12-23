@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FLJDMDEMENI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34BD0)
+#define FLJDMDEMENI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA4E10)
 
-inline static constexpr unsigned int FLJDMDEMENI_TypeDefinitionIndex = 44851;
+inline static constexpr unsigned int FLJDMDEMENI_TypeDefinitionIndex = 45548;
 
 	class FLJDMDEMENI : public ::System::Object
 	{

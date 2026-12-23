@@ -4,12 +4,12 @@
 namespace HoudiniEngineUnity { class HEU_SessionBase; }
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_GEOSYNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA852F0)
-#define HOUDINIENGINEUNITY_HEU_GEOSYNC_SETUPLOADTASK_OFFSET UNITYSDK_OFFSET(0x1CA85230)
+#define HOUDINIENGINEUNITY_HEU_GEOSYNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A0B40)
+#define HOUDINIENGINEUNITY_HEU_GEOSYNC_SETUPLOADTASK_OFFSET UNITYSDK_OFFSET(0x1D8A0A80)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_GeoSync_TypeDefinitionIndex = 41572;
+	inline static constexpr unsigned int HEU_GeoSync_TypeDefinitionIndex = 42230;
 
 	class HEU_GeoSync : public ::HoudiniEngineUnity::HEU_BaseSync
 	{

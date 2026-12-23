@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_PROPSELECTIONMATERIALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE85FDC0)
+#define RPG_CLIENT_PROPSELECTIONMATERIALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF215A90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PropSelectionMaterialConfig_TypeDefinitionIndex = 61538;
+	inline static constexpr unsigned int PropSelectionMaterialConfig_TypeDefinitionIndex = 62692;
 
 	class PropSelectionMaterialConfig : public ::System::Object
 	{

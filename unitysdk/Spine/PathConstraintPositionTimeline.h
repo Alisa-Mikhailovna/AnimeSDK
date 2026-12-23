@@ -7,13 +7,13 @@ namespace Spine { class Event; }
 namespace Spine { class Skeleton; }
 namespace Spine { template <typename T> class ExposedList_1; }
 
-#define SPINE_PATHCONSTRAINTPOSITIONTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x1FF5BC80)
-#define SPINE_PATHCONSTRAINTPOSITIONTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF5BC00)
-#define SPINE_PATHCONSTRAINTPOSITIONTIMELINE_GET_PATHCONSTRAINTINDEX_OFFSET UNITYSDK_OFFSET(0x1FF5BC70)
+#define SPINE_PATHCONSTRAINTPOSITIONTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x20E56570)
+#define SPINE_PATHCONSTRAINTPOSITIONTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x20E564F0)
+#define SPINE_PATHCONSTRAINTPOSITIONTIMELINE_GET_PATHCONSTRAINTINDEX_OFFSET UNITYSDK_OFFSET(0x20E56560)
 
 namespace Spine
 {
-	inline static constexpr unsigned int PathConstraintPositionTimeline_TypeDefinitionIndex = 40553;
+	inline static constexpr unsigned int PathConstraintPositionTimeline_TypeDefinitionIndex = 41212;
 
 	class PathConstraintPositionTimeline : public ::Spine::CurveTimeline1
 	{

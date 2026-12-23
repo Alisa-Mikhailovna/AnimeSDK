@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PingPongProjectileGroup; }
 namespace RPG::GameCore { class PingPongProjectileInfo; }
 
-#define RPG_GAMECORE_PINGPONGPROJECTILEGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB31A70)
-#define RPG_GAMECORE_PINGPONGPROJECTILEGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB318D0)
+#define RPG_GAMECORE_PINGPONGPROJECTILEGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DC050)
+#define RPG_GAMECORE_PINGPONGPROJECTILEGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9DBEB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongProjectileGroup_TypeDefinitionIndex = 17154;
+	inline static constexpr unsigned int PingPongProjectileGroup_TypeDefinitionIndex = 17769;
 
 	class PingPongProjectileGroup : public ::RPG::GameCore::JsonConfig
 	{

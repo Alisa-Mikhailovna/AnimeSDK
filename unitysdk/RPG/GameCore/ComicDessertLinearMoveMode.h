@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertLinearMoveMode_TypeDefinitionIndex = 25031;
+	inline static constexpr unsigned int ComicDessertLinearMoveMode_TypeDefinitionIndex = 25686;
 
 	enum class ComicDessertLinearMoveMode : ::System::Int32
 	{

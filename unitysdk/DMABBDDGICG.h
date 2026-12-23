@@ -4,21 +4,21 @@
 #include "unitysdk/System/RuntimeTypeHandle.h"
 namespace System { class String; }
 
-#define DMABBDDGICG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBF2310)
+#define DMABBDDGICG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA62190)
 
-inline static constexpr unsigned int DMABBDDGICG_TypeDefinitionIndex = 43772;
+inline static constexpr unsigned int DMABBDDGICG_TypeDefinitionIndex = 44428;
 
 	class DMABBDDGICG : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::RuntimeTypeHandle>** StaticGet_FJFMMIIMAGL()
-		{
-			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "DMABBDDGICG")->GetStaticField(0x1AF00);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_MLFGMEBDJLD()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DMABBDDGICG")->GetStaticField(0x1AF08);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DMABBDDGICG")->GetStaticField(0x4050);
+		}
+
+		static ::Il2CppArray<::System::RuntimeTypeHandle>** StaticGet_FJFMMIIMAGL()
+		{
+			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "DMABBDDGICG")->GetStaticField(0x4058);
 		}
 
 		// static const ::System::Object BMGOFHDLJGE; // 0x0

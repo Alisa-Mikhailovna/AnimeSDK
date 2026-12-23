@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVENTURECAMERALOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D2750)
-#define RPG_GAMECORE_ADVENTURECAMERALOOKAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5D2760)
-#define RPG_GAMECORE_ADVENTURECAMERALOOKAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5D2710)
+#define RPG_GAMECORE_ADVENTURECAMERALOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F47E240)
+#define RPG_GAMECORE_ADVENTURECAMERALOOKAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F47E250)
+#define RPG_GAMECORE_ADVENTURECAMERALOOKAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F47E200)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureCameraLookAt_TypeDefinitionIndex = 20845;
+	inline static constexpr unsigned int AdventureCameraLookAt_TypeDefinitionIndex = 21492;
 
 	class AdventureCameraLookAt : public ::RPG::GameCore::BaseAdventureCameraLookAt
 	{

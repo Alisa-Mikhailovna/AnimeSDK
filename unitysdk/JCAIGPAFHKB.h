@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowRogueFormaluaUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JCAIGPAFHKB_CTOR_OFFSET UNITYSDK_OFFSET(0xB8B1090)
-#define JCAIGPAFHKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8B10C0)
+#define JCAIGPAFHKB_CTOR_OFFSET UNITYSDK_OFFSET(0xBF8D7A0)
+#define JCAIGPAFHKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF8D7D0)
 
-inline static constexpr unsigned int JCAIGPAFHKB_TypeDefinitionIndex = 59950;
+inline static constexpr unsigned int JCAIGPAFHKB_TypeDefinitionIndex = 61086;
 
 	class JCAIGPAFHKB
 	{

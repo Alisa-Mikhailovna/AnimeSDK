@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraWorkRoundOptionRow; }
 
-#define RPG_GAMECORE_CHIMERAWORKROUNDOPTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C19D0)
-#define RPG_GAMECORE_CHIMERAWORKROUNDOPTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7C1870)
+#define RPG_GAMECORE_CHIMERAWORKROUNDOPTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6703B0)
+#define RPG_GAMECORE_CHIMERAWORKROUNDOPTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F670250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraWorkRoundOptionRow_TypeDefinitionIndex = 13093;
+	inline static constexpr unsigned int ChimeraWorkRoundOptionRow_TypeDefinitionIndex = 13459;
 
 	class ChimeraWorkRoundOptionRow : public ::System::Object
 	{

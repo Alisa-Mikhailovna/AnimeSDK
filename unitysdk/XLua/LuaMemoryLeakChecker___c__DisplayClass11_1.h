@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/XLua/LuaMemoryLeakChecker_RefInfo.h"
 
-#define XLUA_LUAMEMORYLEAKCHECKER___C__DISPLAYCLASS11_1_CTOR_OFFSET UNITYSDK_OFFSET(0x15C843B0)
-#define XLUA_LUAMEMORYLEAKCHECKER___C__DISPLAYCLASS11_1__MEMORYLEAKREPORT_B__6_OFFSET UNITYSDK_OFFSET(0x15C843C0)
+#define XLUA_LUAMEMORYLEAKCHECKER___C__DISPLAYCLASS11_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1667F900)
+#define XLUA_LUAMEMORYLEAKCHECKER___C__DISPLAYCLASS11_1__MEMORYLEAKREPORT_B__6_OFFSET UNITYSDK_OFFSET(0x1667F910)
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaMemoryLeakChecker___c__DisplayClass11_1_TypeDefinitionIndex = 51112;
+	inline static constexpr unsigned int LuaMemoryLeakChecker___c__DisplayClass11_1_TypeDefinitionIndex = 52191;
 
-	template <typename T>
 	class LuaMemoryLeakChecker___c__DisplayClass11_1 : public ::System::Object
 	{
 	public:

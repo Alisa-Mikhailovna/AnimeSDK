@@ -4,52 +4,52 @@
 class AkBasePathGetter;
 namespace System { class String; }
 
-#define AKBASEPATHGETTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2082D130)
-#define AKBASEPATHGETTER_CTOR_OFFSET UNITYSDK_OFFSET(0x2082CC90)
-#define AKBASEPATHGETTER_EVALUATEGAMEPATHS_OFFSET UNITYSDK_OFFSET(0x2082CCA0)
-#define AKBASEPATHGETTER_GETPLATFORMBASEPATH_OFFSET UNITYSDK_OFFSET(0x2082CB20)
-#define AKBASEPATHGETTER_GETPLATFORMNAME_OFFSET UNITYSDK_OFFSET(0x2082CA30)
-#define AKBASEPATHGETTER_GET_DECODEDBANKFULLPATH_OFFSET UNITYSDK_OFFSET(0x2082D110)
-#define AKBASEPATHGETTER_GET_LOGWARNINGS_OFFSET UNITYSDK_OFFSET(0x2082CAB0)
-#define AKBASEPATHGETTER_GET_OFFSET UNITYSDK_OFFSET(0x2082C2F0)
-#define AKBASEPATHGETTER_GET_PERSISTENTDATAPATH_OFFSET UNITYSDK_OFFSET(0x2082D0F0)
-#define AKBASEPATHGETTER_GET_SOUNDBANKBASEPATH_OFFSET UNITYSDK_OFFSET(0x2082D0D0)
-#define AKBASEPATHGETTER_SET_DECODEDBANKFULLPATH_OFFSET UNITYSDK_OFFSET(0x2082D120)
-#define AKBASEPATHGETTER_SET_LOGWARNINGS_OFFSET UNITYSDK_OFFSET(0x2082CAF0)
-#define AKBASEPATHGETTER_SET_PERSISTENTDATAPATH_OFFSET UNITYSDK_OFFSET(0x2082D100)
-#define AKBASEPATHGETTER_SET_SOUNDBANKBASEPATH_OFFSET UNITYSDK_OFFSET(0x2082D0E0)
+#define AKBASEPATHGETTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x21723DF0)
+#define AKBASEPATHGETTER_CTOR_OFFSET UNITYSDK_OFFSET(0x21723950)
+#define AKBASEPATHGETTER_EVALUATEGAMEPATHS_OFFSET UNITYSDK_OFFSET(0x21723960)
+#define AKBASEPATHGETTER_GETPLATFORMBASEPATH_OFFSET UNITYSDK_OFFSET(0x217237E0)
+#define AKBASEPATHGETTER_GETPLATFORMNAME_OFFSET UNITYSDK_OFFSET(0x217236F0)
+#define AKBASEPATHGETTER_GET_DECODEDBANKFULLPATH_OFFSET UNITYSDK_OFFSET(0x21723DD0)
+#define AKBASEPATHGETTER_GET_LOGWARNINGS_OFFSET UNITYSDK_OFFSET(0x21723770)
+#define AKBASEPATHGETTER_GET_OFFSET UNITYSDK_OFFSET(0x21722FB0)
+#define AKBASEPATHGETTER_GET_PERSISTENTDATAPATH_OFFSET UNITYSDK_OFFSET(0x21723DB0)
+#define AKBASEPATHGETTER_GET_SOUNDBANKBASEPATH_OFFSET UNITYSDK_OFFSET(0x21723D90)
+#define AKBASEPATHGETTER_SET_DECODEDBANKFULLPATH_OFFSET UNITYSDK_OFFSET(0x21723DE0)
+#define AKBASEPATHGETTER_SET_LOGWARNINGS_OFFSET UNITYSDK_OFFSET(0x217237B0)
+#define AKBASEPATHGETTER_SET_PERSISTENTDATAPATH_OFFSET UNITYSDK_OFFSET(0x21723DC0)
+#define AKBASEPATHGETTER_SET_SOUNDBANKBASEPATH_OFFSET UNITYSDK_OFFSET(0x21723DA0)
 
-inline static constexpr unsigned int AkBasePathGetter_TypeDefinitionIndex = 45896;
+inline static constexpr unsigned int AkBasePathGetter_TypeDefinitionIndex = 46724;
 
 	class AkBasePathGetter : public ::System::Object
 	{
 	public:
-		::System::String* _SoundBankBasePath_k__BackingField; // 0x10
+		::System::String* _PersistentDataPath_k__BackingField; // 0x10
 		::System::String* _DecodedBankFullPath_k__BackingField; // 0x18
-		::System::String* _PersistentDataPath_k__BackingField; // 0x20
-		static ::System::String** StaticGet_DefaultBasePath()
+		::System::String* _SoundBankBasePath_k__BackingField; // 0x20
+		static ::AkBasePathGetter** StaticGet_Instance()
 		{
-			return (::System::String**)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x6D540);
+			return (::AkBasePathGetter**)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x50A10);
 		}
 
 		static ::System::String** StaticGet_DefaultPersistentDataPath()
 		{
-			return (::System::String**)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x6D548);
+			return (::System::String**)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x50A18);
 		}
 
-		static ::AkBasePathGetter** StaticGet_Instance()
+		static ::System::String** StaticGet_DefaultBasePath()
 		{
-			return (::AkBasePathGetter**)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x6D550);
+			return (::System::String**)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x50A20);
 		}
 
 		static ::System::String** StaticGet_DefaultPlatformName()
 		{
-			return (::System::String**)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x6D558);
+			return (::System::String**)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x50A28);
 		}
 
 		static ::System::Boolean* StaticGet_LogWarnings_Internal()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x15BA0);
+			return (::System::Boolean*)UnitySDK::FromName("", "AkBasePathGetter")->GetStaticField(0x12170);
 		}
 
 		// static const ::System::String* DecodedBankFolder; // 0x0

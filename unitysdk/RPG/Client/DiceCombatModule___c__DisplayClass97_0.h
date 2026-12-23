@@ -5,13 +5,13 @@ namespace RPG::Client { class DiceCombatModule; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS97_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD685330)
-#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS97_0__UPDATEV2FRIENDDATA_B__0_OFFSET UNITYSDK_OFFSET(0xD6874E0)
-#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS97_0__UPDATEV2FRIENDDATA_B__1_OFFSET UNITYSDK_OFFSET(0xD687520)
+#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS97_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDF2CC50)
+#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS97_0__UPDATEV2FRIENDDATA_B__0_OFFSET UNITYSDK_OFFSET(0xDF2E9E0)
+#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS97_0__UPDATEV2FRIENDDATA_B__1_OFFSET UNITYSDK_OFFSET(0xDF2EA20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DiceCombatModule___c__DisplayClass97_0_TypeDefinitionIndex = 65004;
+	inline static constexpr unsigned int DiceCombatModule___c__DisplayClass97_0_TypeDefinitionIndex = 66188;
 
 	class DiceCombatModule___c__DisplayClass97_0 : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/WwiseObjectReference.h"
 #include "unitysdk/WwiseObjectType.h"
 
-#define WWISEBANKREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x208E6860)
-#define WWISEBANKREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x208E6850)
+#define WWISEBANKREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x217DD3D0)
+#define WWISEBANKREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x217DD3C0)
 
-inline static constexpr unsigned int WwiseBankReference_TypeDefinitionIndex = 45958;
+inline static constexpr unsigned int WwiseBankReference_TypeDefinitionIndex = 46786;
 
 	class WwiseBankReference : public ::WwiseObjectReference
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define DELIAOGHDJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D76A110)
+#define DELIAOGHDJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5AD170)
 
-inline static constexpr unsigned int DELIAOGHDJG_TypeDefinitionIndex = 37985;
+inline static constexpr unsigned int DELIAOGHDJG_TypeDefinitionIndex = 38645;
 
 	class DELIAOGHDJG : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

@@ -4,18 +4,18 @@
 class BEEFLEJAOCN;
 namespace System { class Object; }
 
-#define BEEFLEJAOCN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD21D20)
-#define BEEFLEJAOCN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD21D60)
-#define BEEFLEJAOCN___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x1FD21D70)
+#define BEEFLEJAOCN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BEDCA0)
+#define BEEFLEJAOCN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BEDCE0)
+#define BEEFLEJAOCN___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x20BEDCF0)
 
-inline static constexpr unsigned int BEEFLEJAOCN___c_TypeDefinitionIndex = 29893;
+inline static constexpr unsigned int BEEFLEJAOCN___c_TypeDefinitionIndex = 30653;
 
 	class BEEFLEJAOCN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40180);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D300);
 		}
 
 		static ::System::Void _cctor()

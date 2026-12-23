@@ -6,11 +6,11 @@ namespace RPG::GameCore { class GridFightBasicBonusConfigRow; }
 namespace RPG::GameCore { class GridFightCombinationBonusConfigRow; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OKDLGOAKJKG_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC7CE4C0)
-#define OKDLGOAKJKG_HCHMIIALFPN_OFFSET UNITYSDK_OFFSET(0xC7CE5C0)
-#define OKDLGOAKJKG_JBIMJAHMNHA_OFFSET UNITYSDK_OFFSET(0xC7CE980)
+#define OKDLGOAKJKG_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xCFC4DE0)
+#define OKDLGOAKJKG_HCHMIIALFPN_OFFSET UNITYSDK_OFFSET(0xCFC4EE0)
+#define OKDLGOAKJKG_JBIMJAHMNHA_OFFSET UNITYSDK_OFFSET(0xCFC52A0)
 
-inline static constexpr unsigned int OKDLGOAKJKG_TypeDefinitionIndex = 65890;
+inline static constexpr unsigned int OKDLGOAKJKG_TypeDefinitionIndex = 67078;
 
 	class OKDLGOAKJKG : public ::System::Object
 	{

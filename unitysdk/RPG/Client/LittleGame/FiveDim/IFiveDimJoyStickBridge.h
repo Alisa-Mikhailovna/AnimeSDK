@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int IFiveDimJoyStickBridge_TypeDefinitionIndex = 79560;
+	inline static constexpr unsigned int IFiveDimJoyStickBridge_TypeDefinitionIndex = 80805;
 
 	class IFiveDimJoyStickBridge
 	{

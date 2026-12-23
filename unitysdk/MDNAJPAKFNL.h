@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FlappyScrollAgentConfig; }
 
-#define MDNAJPAKFNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE61F0)
+#define MDNAJPAKFNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936D50)
 
-inline static constexpr unsigned int MDNAJPAKFNL_TypeDefinitionIndex = 44348;
+inline static constexpr unsigned int MDNAJPAKFNL_TypeDefinitionIndex = 45006;
 
 	class MDNAJPAKFNL : public ::System::Object
 	{

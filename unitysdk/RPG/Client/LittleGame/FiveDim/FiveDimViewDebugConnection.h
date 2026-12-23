@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::Client::LittleGame::FiveDim { class FiveDimEntityBehaviour; }
 
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMVIEWDEBUGCONNECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDEC3590)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMVIEWDEBUGCONNECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE883100)
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FiveDimViewDebugConnection_TypeDefinitionIndex = 79206;
+	inline static constexpr unsigned int FiveDimViewDebugConnection_TypeDefinitionIndex = 80451;
 
 	class FiveDimViewDebugConnection : public ::UnityEngine::MonoBehaviour
 	{

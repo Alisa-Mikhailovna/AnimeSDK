@@ -5,15 +5,15 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimAvatarConfig; }
 
-#define BPKAFDONEDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5C7B0)
+#define BPKAFDONEDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2FBB0)
 
-inline static constexpr unsigned int BPKAFDONEDH_TypeDefinitionIndex = 44356;
+inline static constexpr unsigned int BPKAFDONEDH_TypeDefinitionIndex = 45014;
 
 	class BPKAFDONEDH : public ::System::Object
 	{
 	public:
-		::NCFFJACLJMC IAOEFADOKKA; // 0x10
-		::RPG::GameCore::FiveDimAvatarConfig* JIHEDFDCCAD; // 0x58
+		::RPG::GameCore::FiveDimAvatarConfig* JIHEDFDCCAD; // 0x10
+		::NCFFJACLJMC IAOEFADOKKA; // 0x18
 		::BIMDKNHEBFF IPPKEEBMOEA; // 0x60
 		::System::Void _ctor()
 		{

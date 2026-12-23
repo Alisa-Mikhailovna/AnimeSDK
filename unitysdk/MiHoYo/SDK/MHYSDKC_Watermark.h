@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Watermark_TypeDefinitionIndex = 47211;
+	inline static constexpr unsigned int MHYSDKC_Watermark_TypeDefinitionIndex = 48040;
 
 	class MHYSDKC_Watermark : public ::System::Object
 	{

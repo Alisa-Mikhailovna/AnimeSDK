@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightModuleSwitchTraitConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTMODULESWITCHTRAITCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9453F0)
-#define RPG_GAMECORE_GRIDFIGHTMODULESWITCHTRAITCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E945280)
+#define RPG_GAMECORE_GRIDFIGHTMODULESWITCHTRAITCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D5660)
+#define RPG_GAMECORE_GRIDFIGHTMODULESWITCHTRAITCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7D54F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightModuleSwitchTraitConfigRow_TypeDefinitionIndex = 13557;
+	inline static constexpr unsigned int GridFightModuleSwitchTraitConfigRow_TypeDefinitionIndex = 13923;
 
 	class GridFightModuleSwitchTraitConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 TraitID; // 0x10
-		::System::UInt32 OverrideTraitID; // 0x14
+		::System::UInt32 OverrideTraitID; // 0x10
+		::System::UInt32 TraitID; // 0x14
 		::System::UInt32 ModuleID; // 0x18
 		::System::Void _ctor()
 		{

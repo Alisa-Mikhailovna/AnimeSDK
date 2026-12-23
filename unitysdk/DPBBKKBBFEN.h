@@ -7,11 +7,11 @@ namespace RPG::GameCore { class RtTargetMapPosWithMaxTargetCount; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DPBBKKBBFEN_CTOR_OFFSET UNITYSDK_OFFSET(0x12DF3AF0)
-#define DPBBKKBBFEN_LEMEKFPJJFL_OFFSET UNITYSDK_OFFSET(0x12DF3DE0)
-#define DPBBKKBBFEN_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x12DF3B10)
+#define DPBBKKBBFEN_CTOR_OFFSET UNITYSDK_OFFSET(0x144BB9A0)
+#define DPBBKKBBFEN_LEMEKFPJJFL_OFFSET UNITYSDK_OFFSET(0x144BBC90)
+#define DPBBKKBBFEN_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x144BB9C0)
 
-inline static constexpr unsigned int DPBBKKBBFEN_TypeDefinitionIndex = 54979;
+inline static constexpr unsigned int DPBBKKBBFEN_TypeDefinitionIndex = 56108;
 
 	class DPBBKKBBFEN
 	{

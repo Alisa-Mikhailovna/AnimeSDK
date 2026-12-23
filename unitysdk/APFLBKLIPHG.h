@@ -3,10 +3,10 @@
 class HBFEMMFOLEA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define APFLBKLIPHG_CTOR_OFFSET UNITYSDK_OFFSET(0x16A09880)
-#define APFLBKLIPHG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A098B0)
+#define APFLBKLIPHG_CTOR_OFFSET UNITYSDK_OFFSET(0x1767F710)
+#define APFLBKLIPHG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1767F740)
 
-inline static constexpr unsigned int APFLBKLIPHG_TypeDefinitionIndex = 59894;
+inline static constexpr unsigned int APFLBKLIPHG_TypeDefinitionIndex = 61030;
 
 	class APFLBKLIPHG
 	{

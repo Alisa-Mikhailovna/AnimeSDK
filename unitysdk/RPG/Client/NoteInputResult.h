@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NoteInputResult_TypeDefinitionIndex = 61459;
+	inline static constexpr unsigned int NoteInputResult_TypeDefinitionIndex = 62613;
 
 	enum class NoteInputResult : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/System/RuntimeTypeHandle.h"
 namespace System { class String; }
 
-#define ENTITAS_CONTEXTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1759D390)
+#define ENTITAS_CONTEXTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96E30)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int ContextInfo_TypeDefinitionIndex = 10009;
+	inline static constexpr unsigned int ContextInfo_TypeDefinitionIndex = 10138;
 
 	class ContextInfo : public ::System::Object
 	{

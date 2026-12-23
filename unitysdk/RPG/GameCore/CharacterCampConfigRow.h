@@ -7,20 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterCampConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERCAMPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E77BE60)
-#define RPG_GAMECORE_CHARACTERCAMPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E77B710)
+#define RPG_GAMECORE_CHARACTERCAMPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F62AA80)
+#define RPG_GAMECORE_CHARACTERCAMPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F62A330)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterCampConfigRow_TypeDefinitionIndex = 12765;
+	inline static constexpr unsigned int CharacterCampConfigRow_TypeDefinitionIndex = 13130;
 
 	class CharacterCampConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::RPG::GameCore::CharacterCampType CampType; // 0x28
-		::System::UInt32 ID; // 0x2C
+		::System::UInt32 ID; // 0x18
+		::RPG::GameCore::CharacterCampType CampType; // 0x1C
+		::RPG::Client::TextID Name; // 0x20
 		::System::Int32 SortID; // 0x30
 		::System::Void _ctor()
 		{

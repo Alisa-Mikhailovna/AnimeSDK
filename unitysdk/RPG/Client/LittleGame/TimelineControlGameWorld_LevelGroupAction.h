@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_LITTLEGAME_TIMELINECONTROLGAMEWORLD_LEVELGROUPACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCF60)
+#define RPG_CLIENT_LITTLEGAME_TIMELINECONTROLGAMEWORLD_LEVELGROUPACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA274E0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TimelineControlGameWorld_LevelGroupAction_TypeDefinitionIndex = 43496;
+	inline static constexpr unsigned int TimelineControlGameWorld_LevelGroupAction_TypeDefinitionIndex = 44144;
 
 	class TimelineControlGameWorld_LevelGroupAction : public ::System::Object
 	{

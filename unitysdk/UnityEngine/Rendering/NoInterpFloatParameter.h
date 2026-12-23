@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_RENDERING_NOINTERPFLOATPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x20576100)
+#define UNITYENGINE_RENDERING_NOINTERPFLOATPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2146D650)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int NoInterpFloatParameter_TypeDefinitionIndex = 36562;
+	inline static constexpr unsigned int NoInterpFloatParameter_TypeDefinitionIndex = 37320;
 
 	class NoInterpFloatParameter
 	{

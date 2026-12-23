@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_MONOALLEYROUTEDEBUG_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BD6E0)
+#define RPG_CLIENT_MONOALLEYROUTEDEBUG_CTOR_OFFSET UNITYSDK_OFFSET(0xEB70540)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoAlleyRouteDebug_TypeDefinitionIndex = 63731;
+	inline static constexpr unsigned int MonoAlleyRouteDebug_TypeDefinitionIndex = 64908;
 
 	class MonoAlleyRouteDebug : public ::UnityEngine::MonoBehaviour
 	{

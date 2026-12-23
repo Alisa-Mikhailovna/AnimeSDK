@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByStanceCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CHKIGOMLMKB_CTOR_OFFSET UNITYSDK_OFFSET(0xD8BD040)
-#define CHKIGOMLMKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD8BD120)
+#define CHKIGOMLMKB_CTOR_OFFSET UNITYSDK_OFFSET(0xE2AB1F0)
+#define CHKIGOMLMKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE2AB2D0)
 
-inline static constexpr unsigned int CHKIGOMLMKB_TypeDefinitionIndex = 56657;
+inline static constexpr unsigned int CHKIGOMLMKB_TypeDefinitionIndex = 57786;
 
 	class CHKIGOMLMKB
 	{

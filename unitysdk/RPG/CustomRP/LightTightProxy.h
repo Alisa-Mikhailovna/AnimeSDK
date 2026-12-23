@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CUSTOMRP_LIGHTTIGHTPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xEF4E920)
+#define RPG_CUSTOMRP_LIGHTTIGHTPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xF945DC0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int LightTightProxy_TypeDefinitionIndex = 52926;
+	inline static constexpr unsigned int LightTightProxy_TypeDefinitionIndex = 54038;
 
 	class LightTightProxy : public ::UnityEngine::MonoBehaviour
 	{

@@ -6,20 +6,20 @@ namespace System { class Action; }
 namespace System { class Exception; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS56_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD89140)
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS56_0__THEN_B__0_OFFSET UNITYSDK_OFFSET(0x1DD8A9F0)
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS56_0__THEN_B__1_OFFSET UNITYSDK_OFFSET(0x1DD8AA30)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS56_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBEEF70)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS56_0__THEN_B__0_OFFSET UNITYSDK_OFFSET(0x1EBF0850)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS56_0__THEN_B__1_OFFSET UNITYSDK_OFFSET(0x1EBF0890)
 
 namespace RPG::Client::Promises
 {
-	inline static constexpr unsigned int Promise___c__DisplayClass56_0_TypeDefinitionIndex = 9926;
+	inline static constexpr unsigned int Promise___c__DisplayClass56_0_TypeDefinitionIndex = 10055;
 
 	class Promise___c__DisplayClass56_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::Promises::Promise* resultPromise; // 0x10
-		::System::Action_1<::System::Exception*>* onRejected; // 0x18
-		::System::Action* onResolved; // 0x20
+		::System::Action_1<::System::Exception*>* onRejected; // 0x10
+		::System::Action* onResolved; // 0x18
+		::RPG::Client::Promises::Promise* resultPromise; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS56_0_CTOR_OFFSET))(this);

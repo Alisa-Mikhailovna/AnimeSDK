@@ -7,13 +7,13 @@ namespace RPG::GameCore { class LittleGameDynamicVar; }
 namespace RPG::GameCore { class LittleGameEvent; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMSWITCHPLATFORMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EAD30)
-#define RPG_GAMECORE_FIVEDIMSWITCHPLATFORMCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8EAD40)
-#define RPG_GAMECORE_FIVEDIMSWITCHPLATFORMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8EAD00)
+#define RPG_GAMECORE_FIVEDIMSWITCHPLATFORMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F780200)
+#define RPG_GAMECORE_FIVEDIMSWITCHPLATFORMCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F780210)
+#define RPG_GAMECORE_FIVEDIMSWITCHPLATFORMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7801D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSwitchPlatformConfig_TypeDefinitionIndex = 18719;
+	inline static constexpr unsigned int FiveDimSwitchPlatformConfig_TypeDefinitionIndex = 19339;
 
 	class FiveDimSwitchPlatformConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

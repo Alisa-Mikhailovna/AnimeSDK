@@ -7,11 +7,11 @@ class DADDJLABCNM;
 class DLECIKAMKEG;
 namespace RPG::Client::Prop { class DuelChimeraProxy; }
 
-#define EOECLJCFFEB_CTOR_OFFSET UNITYSDK_OFFSET(0x164CED30)
-#define EOECLJCFFEB_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x164CF390)
-#define EOECLJCFFEB_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0x164CED40)
+#define EOECLJCFFEB_CTOR_OFFSET UNITYSDK_OFFSET(0x16F97DA0)
+#define EOECLJCFFEB_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x16F98400)
+#define EOECLJCFFEB_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0x16F97DB0)
 
-inline static constexpr unsigned int EOECLJCFFEB_TypeDefinitionIndex = 81000;
+inline static constexpr unsigned int EOECLJCFFEB_TypeDefinitionIndex = 82905;
 
 	class EOECLJCFFEB : public ::KNFCEJEJINK
 	{
@@ -21,11 +21,11 @@ inline static constexpr unsigned int EOECLJCFFEB_TypeDefinitionIndex = 81000;
 		::DLECIKAMKEG* EEFMDEHLLFI; // 0x28
 		::DADDJLABCNM* MKKLHFCCCNF; // 0x30
 		::UnityEngine::Quaternion OKBPGPNJMFL; // 0x38
-		::UnityEngine::Vector3 JNFHAIACECG; // 0x48
-		::UnityEngine::Quaternion NGIMALNHLNI; // 0x54
-		::UnityEngine::Vector3 KGMNHAFNOHK; // 0x64
-		::System::Single FOMCKBAHCFM; // 0x70
-		::System::Single MFLNKDOADDG; // 0x74
+		::System::Single FOMCKBAHCFM; // 0x48
+		::UnityEngine::Quaternion NGIMALNHLNI; // 0x4C
+		::UnityEngine::Vector3 JNFHAIACECG; // 0x5C
+		::System::Single MFLNKDOADDG; // 0x68
+		::UnityEngine::Vector3 KGMNHAFNOHK; // 0x6C
 		::System::Void _ctor(::DADDJLABCNM* a1, ::DLECIKAMKEG* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::DADDJLABCNM*, ::DLECIKAMKEG*))((::PBYTE)hIl2Cpp + EOECLJCFFEB_CTOR_OFFSET))(this, a1, a2);

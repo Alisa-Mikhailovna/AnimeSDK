@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define AJNHAPHCDCL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x12DA7290)
-#define AJNHAPHCDCL_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA7280)
+#define AJNHAPHCDCL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16D14170)
+#define AJNHAPHCDCL_CTOR_OFFSET UNITYSDK_OFFSET(0x16D14160)
 
-inline static constexpr unsigned int AJNHAPHCDCL_TypeDefinitionIndex = 71295;
+inline static constexpr unsigned int AJNHAPHCDCL_TypeDefinitionIndex = 72501;
 
 	class AJNHAPHCDCL : public ::System::Attribute
 	{

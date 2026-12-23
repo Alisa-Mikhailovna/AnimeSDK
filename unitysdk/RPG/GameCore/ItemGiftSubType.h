@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemGiftSubType_TypeDefinitionIndex = 14008;
+	inline static constexpr unsigned int ItemGiftSubType_TypeDefinitionIndex = 14374;
 
 	enum class ItemGiftSubType : ::System::Int32
 	{

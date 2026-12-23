@@ -6,13 +6,13 @@ namespace RPG::GameCore { class SetWeatherUI; }
 namespace RPG::GameCore { class WeatherUIBaseConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETWEATHERUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECDC150)
-#define RPG_GAMECORE_SETWEATHERUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECDC160)
-#define RPG_GAMECORE_SETWEATHERUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECDC120)
+#define RPG_GAMECORE_SETWEATHERUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB83700)
+#define RPG_GAMECORE_SETWEATHERUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB83710)
+#define RPG_GAMECORE_SETWEATHERUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB836D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetWeatherUI_TypeDefinitionIndex = 23210;
+	inline static constexpr unsigned int SetWeatherUI_TypeDefinitionIndex = 23858;
 
 	class SetWeatherUI : public ::RPG::GameCore::TaskConfig
 	{

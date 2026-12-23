@@ -4,20 +4,20 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define CEFEPAIHCAG_CTOR_1_OFFSET UNITYSDK_OFFSET(0xD0EE5B0)
-#define CEFEPAIHCAG_CTOR_OFFSET UNITYSDK_OFFSET(0xD0EE470)
-#define CEFEPAIHCAG_GET_CONTAINERNAME_OFFSET UNITYSDK_OFFSET(0xD0EE440)
-#define CEFEPAIHCAG_GET_METHODNAME_OFFSET UNITYSDK_OFFSET(0xD0EE450)
-#define CEFEPAIHCAG_GET_PARAMKINDS_OFFSET UNITYSDK_OFFSET(0xD0EE460)
+#define CEFEPAIHCAG_CTOR_1_OFFSET UNITYSDK_OFFSET(0xDB0E170)
+#define CEFEPAIHCAG_CTOR_OFFSET UNITYSDK_OFFSET(0xDB0E030)
+#define CEFEPAIHCAG_GET_CONTAINERNAME_OFFSET UNITYSDK_OFFSET(0xDB0E000)
+#define CEFEPAIHCAG_GET_METHODNAME_OFFSET UNITYSDK_OFFSET(0xDB0E010)
+#define CEFEPAIHCAG_GET_PARAMKINDS_OFFSET UNITYSDK_OFFSET(0xDB0E020)
 
-inline static constexpr unsigned int CEFEPAIHCAG_TypeDefinitionIndex = 50114;
+inline static constexpr unsigned int CEFEPAIHCAG_TypeDefinitionIndex = 50971;
 
 	class CEFEPAIHCAG : public ::System::Attribute
 	{
 	public:
 		::Il2CppArray<::LightCodeGen::VarKind>* _ParamKinds_k__BackingField; // 0x10
-		::System::String* _ContainerName_k__BackingField; // 0x18
-		::System::String* _MethodName_k__BackingField; // 0x20
+		::System::String* _MethodName_k__BackingField; // 0x18
+		::System::String* _ContainerName_k__BackingField; // 0x20
 		::System::Void _ctor(::System::String* a1, ::System::String* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + CEFEPAIHCAG_CTOR_OFFSET))(this, a1, a2);

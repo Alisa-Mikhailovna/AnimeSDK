@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EraVisibleReason_TypeDefinitionIndex = 75432;
+	inline static constexpr unsigned int EraVisibleReason_TypeDefinitionIndex = 76666;
 
 	enum class EraVisibleReason : ::System::Int32
 	{

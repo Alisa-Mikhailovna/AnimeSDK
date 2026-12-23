@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimZoneType_TypeDefinitionIndex = 16449;
+	inline static constexpr unsigned int AnimZoneType_TypeDefinitionIndex = 16880;
 
 	enum class AnimZoneType : ::System::Int32
 	{

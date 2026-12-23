@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::PetMarble { class PetMarblePVEMatchContext; }
 
-#define DMJLELAHHDP___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1063C720)
-#define DMJLELAHHDP___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1063C7A0)
+#define DMJLELAHHDP___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x11CC6100)
+#define DMJLELAHHDP___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x11CC6180)
 
-inline static constexpr unsigned int DMJLELAHHDP___c__DisplayClass1_0_TypeDefinitionIndex = 53409;
+inline static constexpr unsigned int DMJLELAHHDP___c__DisplayClass1_0_TypeDefinitionIndex = 54522;
 
 	class DMJLELAHHDP___c__DisplayClass1_0 : public ::System::Object
 	{

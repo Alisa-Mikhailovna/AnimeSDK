@@ -4,12 +4,12 @@
 namespace RPG::Client { class RogueTournHexData; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_ROGUETOURNHEXDATA___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA62A00)
-#define RPG_CLIENT_ROGUETOURNHEXDATA___C__DISPLAYCLASS41_0__GETALLDATAS_B__1_OFFSET UNITYSDK_OFFSET(0xEA63090)
+#define RPG_CLIENT_ROGUETOURNHEXDATA___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF41FB10)
+#define RPG_CLIENT_ROGUETOURNHEXDATA___C__DISPLAYCLASS41_0__GETALLDATAS_B__1_OFFSET UNITYSDK_OFFSET(0xF4201A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournHexData___c__DisplayClass41_0_TypeDefinitionIndex = 69618;
+	inline static constexpr unsigned int RogueTournHexData___c__DisplayClass41_0_TypeDefinitionIndex = 70819;
 
 	class RogueTournHexData___c__DisplayClass41_0 : public ::System::Object
 	{

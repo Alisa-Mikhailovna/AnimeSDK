@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KPIBCFNBLEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB7C00)
+#define KPIBCFNBLEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E907E10)
 
-inline static constexpr unsigned int KPIBCFNBLEB_TypeDefinitionIndex = 44703;
+inline static constexpr unsigned int KPIBCFNBLEB_TypeDefinitionIndex = 45400;
 
 	class KPIBCFNBLEB : public ::System::Object
 	{

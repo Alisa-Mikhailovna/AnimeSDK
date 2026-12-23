@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2JointType_TypeDefinitionIndex = 37629;
+	inline static constexpr unsigned int B2JointType_TypeDefinitionIndex = 38289;
 
 	enum class B2JointType : ::System::Int32
 	{

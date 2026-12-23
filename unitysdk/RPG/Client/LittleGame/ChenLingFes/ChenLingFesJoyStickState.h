@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChenLingFes
 {
-	inline static constexpr unsigned int ChenLingFesJoyStickState_TypeDefinitionIndex = 80504;
+	inline static constexpr unsigned int ChenLingFesJoyStickState_TypeDefinitionIndex = 82085;
 
 	enum class ChenLingFesJoyStickState : ::System::Int32
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define IDMGCEJLKLL_CTOR_OFFSET UNITYSDK_OFFSET(0x16E46880)
+#define IDMGCEJLKLL_CTOR_OFFSET UNITYSDK_OFFSET(0x179CDD60)
 
-inline static constexpr unsigned int IDMGCEJLKLL_TypeDefinitionIndex = 62215;
+inline static constexpr unsigned int IDMGCEJLKLL_TypeDefinitionIndex = 63376;
 
 	class IDMGCEJLKLL : public ::System::Object
 	{

@@ -4,38 +4,27 @@
 namespace MiHoYo::SDK::HoYoPass { class LoginManager; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFE8BD0)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0__ONHOYOPASSCHANNELACCOUNTBINDING_B__0_OFFSET UNITYSDK_OFFSET(0x1CFF82E0)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0__ONHOYOPASSCHANNELACCOUNTBINDING_B__1_OFFSET UNITYSDK_OFFSET(0x1CFF8310)
-#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0__ONHOYOPASSCHANNELACCOUNTBINDING_B__2_OFFSET UNITYSDK_OFFSET(0x1CFF8330)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE20640)
+#define MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0__ONHOYOPASSREACTIVATE_B__0_OFFSET UNITYSDK_OFFSET(0x1DE306D0)
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass48_0_TypeDefinitionIndex = 8333;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass48_0_TypeDefinitionIndex = 8376;
 
 	class LoginManager___c__DisplayClass48_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::HoYoPass::LoginManager* __4__this; // 0x10
-		::System::String* args; // 0x18
+		::System::String* args; // 0x10
+		::MiHoYo::SDK::HoYoPass::LoginManager* __4__this; // 0x18
+		::System::String* reactivateTicket; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _OnHoYoPassChannelAccountBinding_b__0()
+		::System::Void _OnHoYoPassReactivate_b__0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0__ONHOYOPASSCHANNELACCOUNTBINDING_B__0_OFFSET))(this);
-		}
-
-		::System::Void _OnHoYoPassChannelAccountBinding_b__1()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0__ONHOYOPASSCHANNELACCOUNTBINDING_B__1_OFFSET))(this);
-		}
-
-		::System::Void _OnHoYoPassChannelAccountBinding_b__2(::System::Boolean a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0__ONHOYOPASSCHANNELACCOUNTBINDING_B__2_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_HOYOPASS_LOGINMANAGER___C__DISPLAYCLASS48_0__ONHOYOPASSREACTIVATE_B__0_OFFSET))(this);
 		}
 
 	};

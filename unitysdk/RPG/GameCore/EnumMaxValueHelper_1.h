@@ -4,7 +4,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnumMaxValueHelper_1_TypeDefinitionIndex = 54868;
+	inline static constexpr unsigned int EnumMaxValueHelper_1_TypeDefinitionIndex = 55997;
 
 	template <typename T>
 	class EnumMaxValueHelper_1 : public ::System::Object

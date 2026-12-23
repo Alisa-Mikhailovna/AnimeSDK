@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MDIHMNFMNBH_TypeDefinitionIndex = 44777;
+inline static constexpr unsigned int MDIHMNFMNBH_TypeDefinitionIndex = 45474;
 
 	class MDIHMNFMNBH
 	{

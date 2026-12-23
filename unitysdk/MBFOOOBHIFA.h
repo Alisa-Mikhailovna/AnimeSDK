@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetupActionDelayLink; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MBFOOOBHIFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C03F0)
-#define MBFOOOBHIFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0C0420)
+#define MBFOOOBHIFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC883120)
+#define MBFOOOBHIFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC883150)
 
-inline static constexpr unsigned int MBFOOOBHIFA_TypeDefinitionIndex = 56794;
+inline static constexpr unsigned int MBFOOOBHIFA_TypeDefinitionIndex = 57923;
 
 	class MBFOOOBHIFA
 	{

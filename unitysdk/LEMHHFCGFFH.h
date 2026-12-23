@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LEMHHFCGFFH_TypeDefinitionIndex = 75044;
+inline static constexpr unsigned int LEMHHFCGFFH_TypeDefinitionIndex = 76270;
 
 	class LEMHHFCGFFH
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class FJOADPKDFLC;
 
-#define ELLMHEMKPPO___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6D1E60)
-#define ELLMHEMKPPO___C__DISPLAYCLASS10_0__EXCEPT_B__0_OFFSET UNITYSDK_OFFSET(0x1D6D2460)
+#define ELLMHEMKPPO___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E514E90)
+#define ELLMHEMKPPO___C__DISPLAYCLASS10_0__EXCEPT_B__0_OFFSET UNITYSDK_OFFSET(0x1E515490)
 
-inline static constexpr unsigned int ELLMHEMKPPO___c__DisplayClass10_0_TypeDefinitionIndex = 42719;
+inline static constexpr unsigned int ELLMHEMKPPO___c__DisplayClass10_0_TypeDefinitionIndex = 43364;
 
 	class ELLMHEMKPPO___c__DisplayClass10_0 : public ::System::Object
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ADLHEPFKAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F9690)
+#define ADLHEPFKAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83D620)
 
-inline static constexpr unsigned int ADLHEPFKAGE_TypeDefinitionIndex = 44856;
+inline static constexpr unsigned int ADLHEPFKAGE_TypeDefinitionIndex = 45553;
 
 	class ADLHEPFKAGE : public ::System::Object
 	{

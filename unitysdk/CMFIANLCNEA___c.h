@@ -4,18 +4,18 @@
 class CMFIANLCNEA;
 namespace System { class Object; }
 
-#define CMFIANLCNEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3F8C60)
-#define CMFIANLCNEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3F8CA0)
-#define CMFIANLCNEA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F3F8CB0)
+#define CMFIANLCNEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202C64C0)
+#define CMFIANLCNEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202C6500)
+#define CMFIANLCNEA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x202C6510)
 
-inline static constexpr unsigned int CMFIANLCNEA___c_TypeDefinitionIndex = 32864;
+inline static constexpr unsigned int CMFIANLCNEA___c_TypeDefinitionIndex = 33622;
 
 	class CMFIANLCNEA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19720);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5440);
 		}
 
 		static ::System::Void _cctor()

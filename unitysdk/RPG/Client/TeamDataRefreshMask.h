@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TeamDataRefreshMask_TypeDefinitionIndex = 70061;
+	inline static constexpr unsigned int TeamDataRefreshMask_TypeDefinitionIndex = 71263;
 
 	enum class TeamDataRefreshMask : ::System::Int32
 	{

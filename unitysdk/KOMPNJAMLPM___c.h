@@ -4,18 +4,18 @@
 class KOMPNJAMLPM;
 namespace System { class Object; }
 
-#define KOMPNJAMLPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBF1000)
-#define KOMPNJAMLPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBF1040)
-#define KOMPNJAMLPM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FBF1050)
+#define KOMPNJAMLPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20ACCFB0)
+#define KOMPNJAMLPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20ACCFF0)
+#define KOMPNJAMLPM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20ACD000)
 
-inline static constexpr unsigned int KOMPNJAMLPM___c_TypeDefinitionIndex = 29895;
+inline static constexpr unsigned int KOMPNJAMLPM___c_TypeDefinitionIndex = 30655;
 
 	class KOMPNJAMLPM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F8D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x7610);
 		}
 
 		static ::System::Void _cctor()

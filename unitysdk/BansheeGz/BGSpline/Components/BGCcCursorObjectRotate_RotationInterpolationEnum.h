@@ -3,7 +3,7 @@
 
 namespace BansheeGz::BGSpline::Components
 {
-	inline static constexpr unsigned int BGCcCursorObjectRotate_RotationInterpolationEnum_TypeDefinitionIndex = 36966;
+	inline static constexpr unsigned int BGCcCursorObjectRotate_RotationInterpolationEnum_TypeDefinitionIndex = 37626;
 
 	enum class BGCcCursorObjectRotate_RotationInterpolationEnum : ::System::Int32
 	{

@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { class Promise; }
 
-#define HJCHNOIBJCA___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16C549A0)
-#define HJCHNOIBJCA___C__DISPLAYCLASS21_0__REQUESTRELICDATAREFRESH_B__0_OFFSET UNITYSDK_OFFSET(0x16C56890)
-#define HJCHNOIBJCA___C__DISPLAYCLASS21_0__REQUESTRELICDATAREFRESH_B__1_OFFSET UNITYSDK_OFFSET(0x16C568B0)
-#define HJCHNOIBJCA___C__DISPLAYCLASS21_0__REQUESTRELICDATAREFRESH_B__2_OFFSET UNITYSDK_OFFSET(0x16C568D0)
+#define HJCHNOIBJCA___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0x177D0880)
+#define HJCHNOIBJCA___C__DISPLAYCLASS21_0__REQUESTRELICDATAREFRESH_B__0_OFFSET UNITYSDK_OFFSET(0x177D2770)
+#define HJCHNOIBJCA___C__DISPLAYCLASS21_0__REQUESTRELICDATAREFRESH_B__1_OFFSET UNITYSDK_OFFSET(0x177D2790)
+#define HJCHNOIBJCA___C__DISPLAYCLASS21_0__REQUESTRELICDATAREFRESH_B__2_OFFSET UNITYSDK_OFFSET(0x177D27B0)
 
-inline static constexpr unsigned int HJCHNOIBJCA___c__DisplayClass21_0_TypeDefinitionIndex = 68662;
+inline static constexpr unsigned int HJCHNOIBJCA___c__DisplayClass21_0_TypeDefinitionIndex = 69863;
 
 	class HJCHNOIBJCA___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::Promises::Promise* getRecommendDataPromise; // 0x10
-		::RPG::Client::Promises::Promise* promise; // 0x18
-		::RPG::Client::Promises::Promise* getRecommendBigDataPromise; // 0x20
+		::RPG::Client::Promises::Promise* promise; // 0x10
+		::RPG::Client::Promises::Promise* getRecommendBigDataPromise; // 0x18
+		::RPG::Client::Promises::Promise* getRecommendDataPromise; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HJCHNOIBJCA___C__DISPLAYCLASS21_0_CTOR_OFFSET))(this);

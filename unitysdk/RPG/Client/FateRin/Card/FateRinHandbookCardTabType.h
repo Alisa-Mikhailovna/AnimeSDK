@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Card
 {
-	inline static constexpr unsigned int FateRinHandbookCardTabType_TypeDefinitionIndex = 83961;
+	inline static constexpr unsigned int FateRinHandbookCardTabType_TypeDefinitionIndex = 85888;
 
 	enum class FateRinHandbookCardTabType : ::System::Int32
 	{

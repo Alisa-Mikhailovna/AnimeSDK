@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvCharacterSetMotionBlendTime; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NBHJHHLJHIH_CTOR_OFFSET UNITYSDK_OFFSET(0xC349630)
-#define NBHJHHLJHIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC349660)
+#define NBHJHHLJHIH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB2C4F0)
+#define NBHJHHLJHIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB2C520)
 
-inline static constexpr unsigned int NBHJHHLJHIH_TypeDefinitionIndex = 53445;
+inline static constexpr unsigned int NBHJHHLJHIH_TypeDefinitionIndex = 54558;
 
 	class NBHJHHLJHIH
 	{

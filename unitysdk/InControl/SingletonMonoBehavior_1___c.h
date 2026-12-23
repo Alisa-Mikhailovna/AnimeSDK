@@ -7,7 +7,7 @@ namespace System { template <typename T> class Comparison_1; }
 
 namespace InControl
 {
-	inline static constexpr unsigned int SingletonMonoBehavior_1___c_TypeDefinitionIndex = 41890;
+	inline static constexpr unsigned int SingletonMonoBehavior_1___c_TypeDefinitionIndex = 42548;
 
 	template <typename T>
 	class SingletonMonoBehavior_1___c : public ::System::Object

@@ -5,25 +5,25 @@ namespace MiHoYo::SDK::PS { class PSWelcomeDialog; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PS_PSWELCOMEDIALOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D0F5B10)
-#define MIHOYO_SDK_PS_PSWELCOMEDIALOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0F5B50)
-#define MIHOYO_SDK_PS_PSWELCOMEDIALOG___C__SHOW_B__19_0_OFFSET UNITYSDK_OFFSET(0x1D0F5B60)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF401A0)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF401E0)
+#define MIHOYO_SDK_PS_PSWELCOMEDIALOG___C__SHOW_B__19_0_OFFSET UNITYSDK_OFFSET(0x1DF401F0)
 
 namespace MiHoYo::SDK::PS
 {
-	inline static constexpr unsigned int PSWelcomeDialog___c_TypeDefinitionIndex = 8954;
+	inline static constexpr unsigned int PSWelcomeDialog___c_TypeDefinitionIndex = 9061;
 
 	class PSWelcomeDialog___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::MiHoYo::SDK::PS::PSWelcomeDialog*>** StaticGet___9__19_0()
 		{
-			return (::System::Action_1<::MiHoYo::SDK::PS::PSWelcomeDialog*>**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x16920);
+			return (::System::Action_1<::MiHoYo::SDK::PS::PSWelcomeDialog*>**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0xA280);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x16928);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0xA288);
 		}
 
 		static ::System::Void _cctor()

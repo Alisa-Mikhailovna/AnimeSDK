@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BJHNJIPKPHN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1DA3C640)
+#define BJHNJIPKPHN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E88A5D0)
 
-inline static constexpr unsigned int BJHNJIPKPHN_TypeDefinitionIndex = 43876;
+inline static constexpr unsigned int BJHNJIPKPHN_TypeDefinitionIndex = 44534;
 
 	struct alignas(8) BJHNJIPKPHN
 	{

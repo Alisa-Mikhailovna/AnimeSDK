@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Ray.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define GIJGAKKAKGK_CTOR_OFFSET UNITYSDK_OFFSET(0x16979530)
-#define GIJGAKKAKGK_FBEFKEMJHGG_OFFSET UNITYSDK_OFFSET(0x169791B0)
+#define GIJGAKKAKGK_CTOR_OFFSET UNITYSDK_OFFSET(0x174D2030)
+#define GIJGAKKAKGK_FBEFKEMJHGG_OFFSET UNITYSDK_OFFSET(0x174D1CB0)
 
-inline static constexpr unsigned int GIJGAKKAKGK_TypeDefinitionIndex = 76269;
+inline static constexpr unsigned int GIJGAKKAKGK_TypeDefinitionIndex = 77513;
 
 	class GIJGAKKAKGK : public ::System::Object
 	{

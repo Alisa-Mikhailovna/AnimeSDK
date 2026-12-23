@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ChimeraDuelEventListener; }
 
-#define AILGEOEGMJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA0F060)
+#define AILGEOEGMJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E853230)
 
-inline static constexpr unsigned int AILGEOEGMJK_TypeDefinitionIndex = 42905;
+inline static constexpr unsigned int AILGEOEGMJK_TypeDefinitionIndex = 43551;
 
 	class AILGEOEGMJK : public ::System::Object
 	{

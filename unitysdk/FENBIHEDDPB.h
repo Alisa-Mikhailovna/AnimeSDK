@@ -6,15 +6,15 @@ class AEHPHKBKPJA;
 class GLLAKJJGELM;
 class PLAJONHLDJN;
 
-#define FENBIHEDDPB_CTOR_OFFSET UNITYSDK_OFFSET(0x166411C0)
+#define FENBIHEDDPB_CTOR_OFFSET UNITYSDK_OFFSET(0x17169B40)
 
-inline static constexpr unsigned int FENBIHEDDPB_TypeDefinitionIndex = 61668;
+inline static constexpr unsigned int FENBIHEDDPB_TypeDefinitionIndex = 62822;
 
 	class FENBIHEDDPB : public ::ILEDHBPJGFC
 	{
 	public:
-		::PLAJONHLDJN* JJAOKAJJOBM; // 0x30
-		::AEHPHKBKPJA* FOFKAOELGPN; // 0x38
+		::AEHPHKBKPJA* FOFKAOELGPN; // 0x30
+		::PLAJONHLDJN* JJAOKAJJOBM; // 0x38
 		::GLLAKJJGELM* MEEGCHMGNAJ; // 0x40
 		::NDGBEEKKHFI NHACJDFHFEI; // 0x48
 		::System::Void _ctor()

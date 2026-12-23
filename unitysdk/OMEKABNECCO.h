@@ -9,21 +9,21 @@
 #include "unitysdk/RPG/GameCore/PauseAbilityReason.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define OMEKABNECCO_ADALJLPBDOE_OFFSET UNITYSDK_OFFSET(0xC822E90)
-#define OMEKABNECCO_BBGDOBDNAOB_OFFSET UNITYSDK_OFFSET(0xC822E40)
-#define OMEKABNECCO_CTOR_OFFSET UNITYSDK_OFFSET(0xC822CC0)
-#define OMEKABNECCO_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xC822EE0)
-#define OMEKABNECCO_GET__PAUSEMOVEMENTREASON_OFFSET UNITYSDK_OFFSET(0xC822EF0)
-#define OMEKABNECCO_IDPLOFEJCMD_OFFSET UNITYSDK_OFFSET(0xC822DF0)
-#define OMEKABNECCO_LICLBMEDGJM_OFFSET UNITYSDK_OFFSET(0xC822D30)
+#define OMEKABNECCO_ADALJLPBDOE_OFFSET UNITYSDK_OFFSET(0xD025240)
+#define OMEKABNECCO_BBGDOBDNAOB_OFFSET UNITYSDK_OFFSET(0xD0251F0)
+#define OMEKABNECCO_CTOR_OFFSET UNITYSDK_OFFSET(0xD025070)
+#define OMEKABNECCO_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xD025290)
+#define OMEKABNECCO_GET__PAUSEMOVEMENTREASON_OFFSET UNITYSDK_OFFSET(0xD0252A0)
+#define OMEKABNECCO_IDPLOFEJCMD_OFFSET UNITYSDK_OFFSET(0xD0251A0)
+#define OMEKABNECCO_LICLBMEDGJM_OFFSET UNITYSDK_OFFSET(0xD0250E0)
 
-inline static constexpr unsigned int OMEKABNECCO_TypeDefinitionIndex = 58258;
+inline static constexpr unsigned int OMEKABNECCO_TypeDefinitionIndex = 59390;
 
 	class OMEKABNECCO : public ::CMJCPMOPHJJ
 	{
 	public:
-		::RPG::GameCore::AdvPauseMovementFloatingAndRotationReason __PauseMovementReason_k__BackingField; // 0x80
-		::RPG::GameCore::AdventureModifierBehaviorFlag _Flag_k__BackingField; // 0x84
+		::RPG::GameCore::AdventureModifierBehaviorFlag _Flag_k__BackingField; // 0x80
+		::RPG::GameCore::AdvPauseMovementFloatingAndRotationReason __PauseMovementReason_k__BackingField; // 0x84
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + OMEKABNECCO_CTOR_OFFSET))(this, a1);

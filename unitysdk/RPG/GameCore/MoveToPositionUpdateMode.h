@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MoveToPositionUpdateMode_TypeDefinitionIndex = 58174;
+	inline static constexpr unsigned int MoveToPositionUpdateMode_TypeDefinitionIndex = 59306;
 
 	enum class MoveToPositionUpdateMode : ::System::Int32
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/ZXing/Common/EncodingOptions.h"
 namespace System { class String; }
 
-#define ZXING_QRCODE_QRCODEENCODINGOPTIONS_CTOR_OFFSET UNITYSDK_OFFSET(0x20995DE0)
-#define ZXING_QRCODE_QRCODEENCODINGOPTIONS_SET_CHARACTERSET_OFFSET UNITYSDK_OFFSET(0x20995AA0)
+#define ZXING_QRCODE_QRCODEENCODINGOPTIONS_CTOR_OFFSET UNITYSDK_OFFSET(0x2188D320)
+#define ZXING_QRCODE_QRCODEENCODINGOPTIONS_SET_CHARACTERSET_OFFSET UNITYSDK_OFFSET(0x2188CFE0)
 
 namespace ZXing::QrCode
 {
-	inline static constexpr unsigned int QrCodeEncodingOptions_TypeDefinitionIndex = 7022;
+	inline static constexpr unsigned int QrCodeEncodingOptions_TypeDefinitionIndex = 7035;
 
 	class QrCodeEncodingOptions : public ::ZXing::Common::EncodingOptions
 	{

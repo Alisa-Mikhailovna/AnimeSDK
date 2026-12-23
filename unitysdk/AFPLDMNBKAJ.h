@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsInfiniteBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AFPLDMNBKAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD5D9870)
-#define AFPLDMNBKAJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD5D98A0)
+#define AFPLDMNBKAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xDAC3CA0)
+#define AFPLDMNBKAJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xDAC3CD0)
 
-inline static constexpr unsigned int AFPLDMNBKAJ_TypeDefinitionIndex = 56291;
+inline static constexpr unsigned int AFPLDMNBKAJ_TypeDefinitionIndex = 57420;
 
 	class AFPLDMNBKAJ
 	{

@@ -7,26 +7,26 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class NPCMonsterDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NPCMONSTERDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEBC90)
-#define RPG_GAMECORE_NPCMONSTERDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAEB490)
+#define RPG_GAMECORE_NPCMONSTERDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F996270)
+#define RPG_GAMECORE_NPCMONSTERDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F995A30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCMonsterDataRow_TypeDefinitionIndex = 14441;
+	inline static constexpr unsigned int NPCMonsterDataRow_TypeDefinitionIndex = 14807;
 
 	class NPCMonsterDataRow : public ::System::Object
 	{
 	public:
-		::System::String* DefaultAIPath; // 0x10
-		::System::String* JsonPath; // 0x18
-		::System::String* ConfigEntityPath; // 0x20
-		::RPG::Client::TextID NPCName; // 0x28
-		::System::UInt32 MiniMapIconType; // 0x38
-		::System::Boolean IsMazeLink; // 0x3C
+		::System::String* JsonPath; // 0x10
+		::System::String* ConfigEntityPath; // 0x18
+		::System::String* DefaultAIPath; // 0x20
+		::System::Boolean IsMazeLink; // 0x28
 		::System::Byte _padding0[0x3];
-		::System::UInt32 ID; // 0x40
-		::System::UInt32 PrototypeID; // 0x44
-		::RPG::GameCore::MonsterRank Rank; // 0x48
+		::RPG::GameCore::MonsterRank Rank; // 0x2C
+		::System::UInt32 ID; // 0x30
+		::System::UInt32 PrototypeID; // 0x34
+		::RPG::Client::TextID NPCName; // 0x38
+		::System::UInt32 MiniMapIconType; // 0x48
 		::System::UInt32 MappingInfoID; // 0x4C
 		::System::Void _ctor()
 		{

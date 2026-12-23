@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTDRAGBLOCKZONE_CTOR_OFFSET UNITYSDK_OFFSET(0xDE84160)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTDRAGBLOCKZONE_CTOR_OFFSET UNITYSDK_OFFSET(0xE83DC60)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertDragBlockZone_TypeDefinitionIndex = 79762;
+	inline static constexpr unsigned int ComicDessertDragBlockZone_TypeDefinitionIndex = 81343;
 
 	class ComicDessertDragBlockZone : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering
 {
-	inline static constexpr unsigned int GraphicsFormat_TypeDefinitionIndex = 4949;
+	inline static constexpr unsigned int GraphicsFormat_TypeDefinitionIndex = 4961;
 
 	enum class GraphicsFormat : ::System::Int32
 	{

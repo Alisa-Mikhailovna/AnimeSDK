@@ -3,7 +3,7 @@
 
 namespace ZXing
 {
-	inline static constexpr unsigned int BarcodeFormat_TypeDefinitionIndex = 7059;
+	inline static constexpr unsigned int BarcodeFormat_TypeDefinitionIndex = 7072;
 
 	enum class BarcodeFormat : ::System::Int32
 	{

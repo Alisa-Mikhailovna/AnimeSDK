@@ -5,20 +5,20 @@ class BCIKJINCAFN;
 class FEFLMKBBDLO;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define EAGPPDDBBIM_CTOR_OFFSET UNITYSDK_OFFSET(0x13469160)
-#define EAGPPDDBBIM_GET_DISHTARGET_OFFSET UNITYSDK_OFFSET(0x13469190)
-#define EAGPPDDBBIM_GET_EMITCOUNT_OFFSET UNITYSDK_OFFSET(0x134691B0)
-#define EAGPPDDBBIM_GET_LANDINGTARGETS_OFFSET UNITYSDK_OFFSET(0x134691A0)
-#define EAGPPDDBBIM_GET_SOURCE_OFFSET UNITYSDK_OFFSET(0x13469180)
+#define EAGPPDDBBIM_CTOR_OFFSET UNITYSDK_OFFSET(0x14B058E0)
+#define EAGPPDDBBIM_GET_DISHTARGET_OFFSET UNITYSDK_OFFSET(0x14B05910)
+#define EAGPPDDBBIM_GET_EMITCOUNT_OFFSET UNITYSDK_OFFSET(0x14B05930)
+#define EAGPPDDBBIM_GET_LANDINGTARGETS_OFFSET UNITYSDK_OFFSET(0x14B05920)
+#define EAGPPDDBBIM_GET_SOURCE_OFFSET UNITYSDK_OFFSET(0x14B05900)
 
-inline static constexpr unsigned int EAGPPDDBBIM_TypeDefinitionIndex = 80055;
+inline static constexpr unsigned int EAGPPDDBBIM_TypeDefinitionIndex = 81636;
 
 	class EAGPPDDBBIM : public ::System::Object
 	{
 	public:
-		::FEFLMKBBDLO* _Source_k__BackingField; // 0x10
-		::BCIKJINCAFN* _DishTarget_k__BackingField; // 0x18
-		::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* _LandingTargets_k__BackingField; // 0x20
+		::BCIKJINCAFN* _DishTarget_k__BackingField; // 0x10
+		::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* _LandingTargets_k__BackingField; // 0x18
+		::FEFLMKBBDLO* _Source_k__BackingField; // 0x20
 		::System::Int32 _EmitCount_k__BackingField; // 0x28
 		::System::Void _ctor(::FEFLMKBBDLO* a1, ::BCIKJINCAFN* a2, ::System::Collections::Generic::IReadOnlyList_1<::BCIKJINCAFN*>* a3, ::System::Int32 a4)
 		{

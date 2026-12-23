@@ -4,18 +4,18 @@
 class LPODFEEGDOB;
 namespace System { class Object; }
 
-#define LPODFEEGDOB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCFBFA0)
-#define LPODFEEGDOB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCFBFE0)
-#define LPODFEEGDOB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FCFBFF0)
+#define LPODFEEGDOB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BDB970)
+#define LPODFEEGDOB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BDB9B0)
+#define LPODFEEGDOB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20BDB9C0)
 
-inline static constexpr unsigned int LPODFEEGDOB___c_TypeDefinitionIndex = 34247;
+inline static constexpr unsigned int LPODFEEGDOB___c_TypeDefinitionIndex = 35005;
 
 	class LPODFEEGDOB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A090);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29D40);
 		}
 
 		static ::System::Void _cctor()

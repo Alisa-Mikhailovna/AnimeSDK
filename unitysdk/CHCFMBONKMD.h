@@ -5,17 +5,17 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CHCFMBONKMD_CCTOR_OFFSET UNITYSDK_OFFSET(0xD63FB00)
-#define CHCFMBONKMD_IJJAJACCGCD_OFFSET UNITYSDK_OFFSET(0xD63F8F0)
+#define CHCFMBONKMD_CCTOR_OFFSET UNITYSDK_OFFSET(0xE293DC0)
+#define CHCFMBONKMD_IJJAJACCGCD_OFFSET UNITYSDK_OFFSET(0xE293BB0)
 
-inline static constexpr unsigned int CHCFMBONKMD_TypeDefinitionIndex = 50695;
+inline static constexpr unsigned int CHCFMBONKMD_TypeDefinitionIndex = 51552;
 
 	class CHCFMBONKMD : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>** StaticGet_HDAGADJGEKF()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)UnitySDK::FromName("", "CHCFMBONKMD")->GetStaticField(0x12400);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)UnitySDK::FromName("", "CHCFMBONKMD")->GetStaticField(0x77C70);
 		}
 
 		static ::System::Void _cctor()

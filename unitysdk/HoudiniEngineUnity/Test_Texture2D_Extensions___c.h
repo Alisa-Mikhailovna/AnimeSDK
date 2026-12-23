@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace UnityEngine { class Texture2D; }
 
-#define HOUDINIENGINEUNITY_TEST_TEXTURE2D_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB3FFC0)
-#define HOUDINIENGINEUNITY_TEST_TEXTURE2D_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB40000)
-#define HOUDINIENGINEUNITY_TEST_TEXTURE2D_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1CB40010)
-#define HOUDINIENGINEUNITY_TEST_TEXTURE2D_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1CB40050)
+#define HOUDINIENGINEUNITY_TEST_TEXTURE2D_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D95B5F0)
+#define HOUDINIENGINEUNITY_TEST_TEXTURE2D_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D95B630)
+#define HOUDINIENGINEUNITY_TEST_TEXTURE2D_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D95B640)
+#define HOUDINIENGINEUNITY_TEST_TEXTURE2D_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D95B680)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Texture2D_Extensions___c_TypeDefinitionIndex = 41731;
+	inline static constexpr unsigned int Test_Texture2D_Extensions___c_TypeDefinitionIndex = 42389;
 
 	class Test_Texture2D_Extensions___c : public ::System::Object
 	{
 	public:
 		static ::System::Converter_2<::UnityEngine::Texture2D*, ::HoudiniEngineUnity::Test_Texture2D*>** StaticGet___9__1_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Texture2D*, ::HoudiniEngineUnity::Test_Texture2D*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68ED0);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68ED8);
+			return (::System::Converter_2<::UnityEngine::Texture2D*, ::HoudiniEngineUnity::Test_Texture2D*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39D00);
 		}
 
 		static ::System::Converter_2<::UnityEngine::Texture2D*, ::HoudiniEngineUnity::Test_Texture2D*>** StaticGet___9__2_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Texture2D*, ::HoudiniEngineUnity::Test_Texture2D*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68EE0);
+			return (::System::Converter_2<::UnityEngine::Texture2D*, ::HoudiniEngineUnity::Test_Texture2D*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39D08);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39D10);
 		}
 
 		static ::System::Void _cctor()

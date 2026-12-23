@@ -5,7 +5,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int DishAnchorGroup_TypeDefinitionIndex = 80085;
+	inline static constexpr unsigned int DishAnchorGroup_TypeDefinitionIndex = 81666;
 
 	struct alignas(8) DishAnchorGroup
 	{

@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class ByteArraySegmentFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_BYTEARRAYSEGMENTFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF8590)
-#define MESSAGEPACK_FORMATTERS_BYTEARRAYSEGMENTFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF8410)
-#define MESSAGEPACK_FORMATTERS_BYTEARRAYSEGMENTFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF84C0)
-#define MESSAGEPACK_FORMATTERS_BYTEARRAYSEGMENTFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF8420)
+#define MESSAGEPACK_FORMATTERS_BYTEARRAYSEGMENTFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB140D0)
+#define MESSAGEPACK_FORMATTERS_BYTEARRAYSEGMENTFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB13F50)
+#define MESSAGEPACK_FORMATTERS_BYTEARRAYSEGMENTFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB14000)
+#define MESSAGEPACK_FORMATTERS_BYTEARRAYSEGMENTFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB13F60)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ByteArraySegmentFormatter_TypeDefinitionIndex = 7387;
+	inline static constexpr unsigned int ByteArraySegmentFormatter_TypeDefinitionIndex = 7400;
 
 	class ByteArraySegmentFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::ByteArraySegmentFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::ByteArraySegmentFormatter**)UnitySDK::FromName("MessagePack.Formatters", "ByteArraySegmentFormatter")->GetStaticField(0x46820);
+			return (::MessagePack::Formatters::ByteArraySegmentFormatter**)UnitySDK::FromName("MessagePack.Formatters", "ByteArraySegmentFormatter")->GetStaticField(0x34040);
 		}
 
 		::System::Void _ctor()

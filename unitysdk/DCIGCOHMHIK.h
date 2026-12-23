@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DCIGCOHMHIK_CTOR_OFFSET UNITYSDK_OFFSET(0xEBA9320)
-#define DCIGCOHMHIK_GET_HANDLED_OFFSET UNITYSDK_OFFSET(0xEBA9300)
-#define DCIGCOHMHIK_SET_HANDLED_OFFSET UNITYSDK_OFFSET(0xEBA9310)
+#define DCIGCOHMHIK_CTOR_OFFSET UNITYSDK_OFFSET(0xF868720)
+#define DCIGCOHMHIK_GET_HANDLED_OFFSET UNITYSDK_OFFSET(0xF868700)
+#define DCIGCOHMHIK_SET_HANDLED_OFFSET UNITYSDK_OFFSET(0xF868710)
 
-inline static constexpr unsigned int DCIGCOHMHIK_TypeDefinitionIndex = 50772;
+inline static constexpr unsigned int DCIGCOHMHIK_TypeDefinitionIndex = 51633;
 
 	class DCIGCOHMHIK : public ::System::Object
 	{

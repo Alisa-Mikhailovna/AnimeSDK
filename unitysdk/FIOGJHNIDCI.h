@@ -10,41 +10,41 @@ namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class ScriptableObject; }
 
-#define FIOGJHNIDCI_CCTOR_OFFSET UNITYSDK_OFFSET(0x166D23C0)
-#define FIOGJHNIDCI_FMPAOKGPMNG_OFFSET UNITYSDK_OFFSET(0x166D1C50)
-#define FIOGJHNIDCI_HCLHNJJGMEH_1_OFFSET UNITYSDK_OFFSET(0x166D1E50)
-#define FIOGJHNIDCI_HCLHNJJGMEH_2_OFFSET UNITYSDK_OFFSET(0x166D2260)
-#define FIOGJHNIDCI_KAIIMFPAFPL_1_OFFSET UNITYSDK_OFFSET(0x166D1F80)
-#define FIOGJHNIDCI_LOPDPKNMMHN_1_OFFSET UNITYSDK_OFFSET(0x166D20F0)
+#define FIOGJHNIDCI_CCTOR_OFFSET UNITYSDK_OFFSET(0x17203C90)
+#define FIOGJHNIDCI_FMPAOKGPMNG_OFFSET UNITYSDK_OFFSET(0x17203520)
+#define FIOGJHNIDCI_HCLHNJJGMEH_1_OFFSET UNITYSDK_OFFSET(0x17203720)
+#define FIOGJHNIDCI_HCLHNJJGMEH_2_OFFSET UNITYSDK_OFFSET(0x17203B30)
+#define FIOGJHNIDCI_KAIIMFPAFPL_1_OFFSET UNITYSDK_OFFSET(0x17203850)
+#define FIOGJHNIDCI_LOPDPKNMMHN_1_OFFSET UNITYSDK_OFFSET(0x172039C0)
 
-inline static constexpr unsigned int FIOGJHNIDCI_TypeDefinitionIndex = 50602;
+inline static constexpr unsigned int FIOGJHNIDCI_TypeDefinitionIndex = 51459;
 
 	class FIOGJHNIDCI : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::UnityEngine::ScriptableObject*, ::EMLPMKPFLAH*>*>** StaticGet_HHDFAFLKINC()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::UnityEngine::ScriptableObject*, ::EMLPMKPFLAH*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x59870);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Func_2<::System::String*, ::GGJFAFONDHN*>*>** StaticGet_PPMMPMEAKBH()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Func_2<::System::String*, ::GGJFAFONDHN*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x59878);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::UnityEngine::ScriptableObject*, ::EMLPMKPFLAH*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x34F90);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_1<::EMLPMKPFLAH*>*>** StaticGet_PPLKOBMIICF()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_1<::EMLPMKPFLAH*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x59880);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_1<::EMLPMKPFLAH*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x34F98);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::System::String*, ::GGJFAFONDHN*>*>** StaticGet_PBFJBLKMBIA()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Func_2<::System::String*, ::GGJFAFONDHN*>*>** StaticGet_PPMMPMEAKBH()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::System::String*, ::GGJFAFONDHN*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x59888);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Func_2<::System::String*, ::GGJFAFONDHN*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x34FA0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::UnityEngine::ScriptableObject*, ::EMLPMKPFLAH*>*>** StaticGet_AGDMNDCMAEC()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::UnityEngine::ScriptableObject*, ::EMLPMKPFLAH*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x59890);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::UnityEngine::ScriptableObject*, ::EMLPMKPFLAH*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x34FA8);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::System::String*, ::GGJFAFONDHN*>*>** StaticGet_PBFJBLKMBIA()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::System::String*, ::GGJFAFONDHN*>*>**)UnitySDK::FromName("", "FIOGJHNIDCI")->GetStaticField(0x34FB0);
 		}
 
 		static ::System::Void _cctor()

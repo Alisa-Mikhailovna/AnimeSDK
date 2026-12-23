@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CEBJAAAIPDA_TypeDefinitionIndex = 35962;
+inline static constexpr unsigned int CEBJAAAIPDA_TypeDefinitionIndex = 36720;
 
 	enum class CEBJAAAIPDA : ::System::Int32
 	{

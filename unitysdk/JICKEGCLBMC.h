@@ -4,11 +4,11 @@
 namespace System { class Version; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JICKEGCLBMC_CTOR_OFFSET UNITYSDK_OFFSET(0xBA0E9F0)
-#define JICKEGCLBMC_GODCHGIMIAJ_OFFSET UNITYSDK_OFFSET(0xBA0E9A0)
-#define JICKEGCLBMC_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBA0E930)
+#define JICKEGCLBMC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F6110)
+#define JICKEGCLBMC_GODCHGIMIAJ_OFFSET UNITYSDK_OFFSET(0xC0F60C0)
+#define JICKEGCLBMC_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC0F6050)
 
-inline static constexpr unsigned int JICKEGCLBMC_TypeDefinitionIndex = 85120;
+inline static constexpr unsigned int JICKEGCLBMC_TypeDefinitionIndex = 88479;
 
 	class JICKEGCLBMC : public ::System::Object
 	{

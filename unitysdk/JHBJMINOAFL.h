@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByEntityOriginalEraConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JHBJMINOAFL_CTOR_OFFSET UNITYSDK_OFFSET(0xB9C8310)
-#define JHBJMINOAFL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9C8340)
+#define JHBJMINOAFL_CTOR_OFFSET UNITYSDK_OFFSET(0xC0ADF40)
+#define JHBJMINOAFL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0ADF70)
 
-inline static constexpr unsigned int JHBJMINOAFL_TypeDefinitionIndex = 53899;
+inline static constexpr unsigned int JHBJMINOAFL_TypeDefinitionIndex = 55028;
 
 	class JHBJMINOAFL
 	{

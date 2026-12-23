@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int DefaultArrayPoolSource_1_TypeDefinitionIndex = 5093;
+	inline static constexpr unsigned int DefaultArrayPoolSource_1_TypeDefinitionIndex = 5105;
 
 	template <typename T>
 	class DefaultArrayPoolSource_1

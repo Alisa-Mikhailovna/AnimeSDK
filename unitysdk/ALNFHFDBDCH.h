@@ -3,17 +3,17 @@
 #include "unitysdk/System/Object.h"
 class JBGMDJBCHFO;
 
-#define ALNFHFDBDCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF0EA60)
-#define ALNFHFDBDCH_GDNFNCJPDKD_OFFSET UNITYSDK_OFFSET(0x1EF0EA40)
-#define ALNFHFDBDCH_ILJANLIPIKB_OFFSET UNITYSDK_OFFSET(0x1EF0EA50)
+#define ALNFHFDBDCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB5DA0)
+#define ALNFHFDBDCH_GDNFNCJPDKD_OFFSET UNITYSDK_OFFSET(0x1FDB5D80)
+#define ALNFHFDBDCH_ILJANLIPIKB_OFFSET UNITYSDK_OFFSET(0x1FDB5D90)
 
-inline static constexpr unsigned int ALNFHFDBDCH_TypeDefinitionIndex = 6280;
+inline static constexpr unsigned int ALNFHFDBDCH_TypeDefinitionIndex = 6293;
 
 	class ALNFHFDBDCH : public ::System::Object
 	{
 	public:
-		::JBGMDJBCHFO* FGJCDIODHML; // 0x10
-		::Il2CppArray<::System::Single>* CDGOENMGNNH; // 0x18
+		::Il2CppArray<::System::Single>* CDGOENMGNNH; // 0x10
+		::JBGMDJBCHFO* FGJCDIODHML; // 0x18
 		::System::Int32 FFJHGDOLECF; // 0x20
 		::System::Single CLPOMLADGFD; // 0x24
 		::System::Void _ctor(::System::Int32 a1, ::System::Single a2, ::JBGMDJBCHFO* a3)

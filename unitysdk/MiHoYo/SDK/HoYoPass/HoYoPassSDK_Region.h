@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int HoYoPassSDK_Region_TypeDefinitionIndex = 8303;
+	inline static constexpr unsigned int HoYoPassSDK_Region_TypeDefinitionIndex = 8353;
 
 	enum class HoYoPassSDK_Region : ::System::Int32
 	{

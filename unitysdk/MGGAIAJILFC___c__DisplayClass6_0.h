@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MGGAIAJILFC___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D0220)
-#define MGGAIAJILFC___C__DISPLAYCLASS6_0__LAUNCH_B__0_OFFSET UNITYSDK_OFFSET(0xC1D0280)
+#define MGGAIAJILFC___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC954950)
+#define MGGAIAJILFC___C__DISPLAYCLASS6_0__LAUNCH_B__0_OFFSET UNITYSDK_OFFSET(0xC9549B0)
 
-inline static constexpr unsigned int MGGAIAJILFC___c__DisplayClass6_0_TypeDefinitionIndex = 71436;
+inline static constexpr unsigned int MGGAIAJILFC___c__DisplayClass6_0_TypeDefinitionIndex = 72642;
 
 	class MGGAIAJILFC___c__DisplayClass6_0 : public ::System::Object
 	{

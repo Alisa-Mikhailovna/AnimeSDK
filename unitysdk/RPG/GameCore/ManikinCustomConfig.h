@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ManikinCustomConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_MANIKINCUSTOMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA42C40)
-#define RPG_GAMECORE_MANIKINCUSTOMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA42A90)
+#define RPG_GAMECORE_MANIKINCUSTOMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8ED130)
+#define RPG_GAMECORE_MANIKINCUSTOMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8ECF80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ManikinCustomConfig_TypeDefinitionIndex = 17643;
+	inline static constexpr unsigned int ManikinCustomConfig_TypeDefinitionIndex = 18263;
 
 	class ManikinCustomConfig : public ::RPG::GameCore::JsonConfig
 	{

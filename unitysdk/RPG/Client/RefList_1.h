@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RefList_1_TypeDefinitionIndex = 36179;
+	inline static constexpr unsigned int RefList_1_TypeDefinitionIndex = 36937;
 
 	template <typename T>
 	class RefList_1 : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPipeCameraActiveCondition_TypeDefinitionIndex = 18733;
+	inline static constexpr unsigned int FiveDimPipeCameraActiveCondition_TypeDefinitionIndex = 19353;
 
 	enum class FiveDimPipeCameraActiveCondition : ::System::Int32
 	{

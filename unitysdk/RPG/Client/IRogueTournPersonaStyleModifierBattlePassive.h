@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournPersonaStyleModifierBattlePassive_TypeDefinitionIndex = 69633;
+	inline static constexpr unsigned int IRogueTournPersonaStyleModifierBattlePassive_TypeDefinitionIndex = 70834;
 
 	class IRogueTournPersonaStyleModifierBattlePassive
 	{

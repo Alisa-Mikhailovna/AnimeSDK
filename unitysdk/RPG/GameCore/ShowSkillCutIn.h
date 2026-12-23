@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ShowSkillCutIn; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWSKILLCUTIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF6940)
-#define RPG_GAMECORE_SHOWSKILLCUTIN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF6950)
-#define RPG_GAMECORE_SHOWSKILLCUTIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF6910)
+#define RPG_GAMECORE_SHOWSKILLCUTIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC3E2C0)
+#define RPG_GAMECORE_SHOWSKILLCUTIN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC3E2D0)
+#define RPG_GAMECORE_SHOWSKILLCUTIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC3E290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowSkillCutIn_TypeDefinitionIndex = 23379;
+	inline static constexpr unsigned int ShowSkillCutIn_TypeDefinitionIndex = 24027;
 
 	class ShowSkillCutIn : public ::RPG::GameCore::TaskConfig
 	{

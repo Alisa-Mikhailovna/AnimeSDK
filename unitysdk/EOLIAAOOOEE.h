@@ -3,10 +3,10 @@
 class LCBCNOJNFHE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EOLIAAOOOEE_CTOR_OFFSET UNITYSDK_OFFSET(0x164D79E0)
-#define EOLIAAOOOEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164D7A10)
+#define EOLIAAOOOEE_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA7F80)
+#define EOLIAAOOOEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16FA7FB0)
 
-inline static constexpr unsigned int EOLIAAOOOEE_TypeDefinitionIndex = 56124;
+inline static constexpr unsigned int EOLIAAOOOEE_TypeDefinitionIndex = 57253;
 
 	class EOLIAAOOOEE
 	{

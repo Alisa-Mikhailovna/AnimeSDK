@@ -4,18 +4,18 @@
 class EIFJNMDDNPF;
 namespace System { class Object; }
 
-#define EIFJNMDDNPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F58C870)
-#define EIFJNMDDNPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F58C8B0)
-#define EIFJNMDDNPF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F58C8C0)
+#define EIFJNMDDNPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2045C810)
+#define EIFJNMDDNPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2045C850)
+#define EIFJNMDDNPF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2045C860)
 
-inline static constexpr unsigned int EIFJNMDDNPF___c_TypeDefinitionIndex = 27656;
+inline static constexpr unsigned int EIFJNMDDNPF___c_TypeDefinitionIndex = 28374;
 
 	class EIFJNMDDNPF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42DC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36040);
 		}
 
 		static ::System::Void _cctor()

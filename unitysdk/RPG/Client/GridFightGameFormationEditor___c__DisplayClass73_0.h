@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightGameFormationEditor; }
 namespace RPG::Client { class GridFightRoleConfig; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS73_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB12970)
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS73_0__GETFIRSTEMPTYINDEX_B__0_OFFSET UNITYSDK_OFFSET(0xDB184F0)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS73_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE49D210)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS73_0__GETFIRSTEMPTYINDEX_B__0_OFFSET UNITYSDK_OFFSET(0xE4A2980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameFormationEditor___c__DisplayClass73_0_TypeDefinitionIndex = 66190;
+	inline static constexpr unsigned int GridFightGameFormationEditor___c__DisplayClass73_0_TypeDefinitionIndex = 67378;
 
 	class GridFightGameFormationEditor___c__DisplayClass73_0 : public ::System::Object
 	{

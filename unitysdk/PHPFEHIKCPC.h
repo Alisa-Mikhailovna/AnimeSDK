@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PHPFEHIKCPC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E4F8CF0)
-#define PHPFEHIKCPC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4F92C0)
-#define PHPFEHIKCPC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E4F8E60)
-#define PHPFEHIKCPC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E4F8760)
-#define PHPFEHIKCPC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E4F89F0)
-#define PHPFEHIKCPC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E4F8F00)
-#define PHPFEHIKCPC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E4F8F50)
-#define PHPFEHIKCPC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E4F8D30)
-#define PHPFEHIKCPC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E4F8990)
-#define PHPFEHIKCPC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E4F8B60)
-#define PHPFEHIKCPC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E4F8DC0)
-#define PHPFEHIKCPC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E4F86E0)
+#define PHPFEHIKCPC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F391650)
+#define PHPFEHIKCPC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F391C20)
+#define PHPFEHIKCPC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F3917C0)
+#define PHPFEHIKCPC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F3910C0)
+#define PHPFEHIKCPC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F391350)
+#define PHPFEHIKCPC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F391860)
+#define PHPFEHIKCPC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F3918B0)
+#define PHPFEHIKCPC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F391690)
+#define PHPFEHIKCPC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F3912F0)
+#define PHPFEHIKCPC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F3914C0)
+#define PHPFEHIKCPC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F391720)
+#define PHPFEHIKCPC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F391040)
 
-inline static constexpr unsigned int PHPFEHIKCPC_TypeDefinitionIndex = 13704;
+inline static constexpr unsigned int PHPFEHIKCPC_TypeDefinitionIndex = 14070;
 
 	class PHPFEHIKCPC : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightGuideQuestGoToWikiConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightGuideQuestGoToWikiConfigRow*>**)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0x38FB0);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0x38FB8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0x58E80);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightGuideQuestGoToWikiConfigRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightGuideQuestGoToWikiConfigRow*>**)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0x58E88);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0x38FC0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0x58E90);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0xC620);
+			return (::System::Boolean*)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0x131E0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0xC621);
+			return (::System::Byte*)UnitySDK::FromName("", "PHPFEHIKCPC")->GetStaticField(0x131E1);
 		}
 
 		static ::System::Void _cctor()

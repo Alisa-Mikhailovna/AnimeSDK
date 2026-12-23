@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueNousSurfaceTag_TypeDefinitionIndex = 15054;
+	inline static constexpr unsigned int RogueNousSurfaceTag_TypeDefinitionIndex = 15422;
 
 	enum class RogueNousSurfaceTag : ::System::Int32
 	{

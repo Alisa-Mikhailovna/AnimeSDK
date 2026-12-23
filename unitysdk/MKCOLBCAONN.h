@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MKCOLBCAONN_TypeDefinitionIndex = 12792;
+inline static constexpr unsigned int MKCOLBCAONN_TypeDefinitionIndex = 13154;
 
 	class MKCOLBCAONN
 	{

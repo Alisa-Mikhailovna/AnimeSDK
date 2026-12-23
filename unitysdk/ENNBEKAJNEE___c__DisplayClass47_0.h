@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/OPPEGLOCAGH_CCMBOGFDEII.h"
+#include "unitysdk/OPPEGLOCAGH_OKEJEAEMPGM.h"
 namespace System { class String; }
 
-#define ENNBEKAJNEE___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0x164C4D50)
-#define ENNBEKAJNEE___C__DISPLAYCLASS47_0__GETEFFECTPARAMS_B__0_OFFSET UNITYSDK_OFFSET(0x164C4D60)
+#define ENNBEKAJNEE___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16F8DE60)
+#define ENNBEKAJNEE___C__DISPLAYCLASS47_0__GETEFFECTPARAMS_B__0_OFFSET UNITYSDK_OFFSET(0x16F8DE70)
 
-inline static constexpr unsigned int ENNBEKAJNEE___c__DisplayClass47_0_TypeDefinitionIndex = 82895;
+inline static constexpr unsigned int ENNBEKAJNEE___c__DisplayClass47_0_TypeDefinitionIndex = 84803;
 
 	class ENNBEKAJNEE___c__DisplayClass47_0 : public ::System::Object
 	{
@@ -18,9 +18,9 @@ inline static constexpr unsigned int ENNBEKAJNEE___c__DisplayClass47_0_TypeDefin
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENNBEKAJNEE___C__DISPLAYCLASS47_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _GetEffectParams_b__0(::OPPEGLOCAGH_CCMBOGFDEII a1)
+		::System::Boolean _GetEffectParams_b__0(::OPPEGLOCAGH_OKEJEAEMPGM a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::OPPEGLOCAGH_CCMBOGFDEII))((::PBYTE)hIl2Cpp + ENNBEKAJNEE___C__DISPLAYCLASS47_0__GETEFFECTPARAMS_B__0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::OPPEGLOCAGH_OKEJEAEMPGM))((::PBYTE)hIl2Cpp + ENNBEKAJNEE___C__DISPLAYCLASS47_0__GETEFFECTPARAMS_B__0_OFFSET))(this, a1);
 		}
 
 	};

@@ -4,12 +4,12 @@
 #include "unitysdk/RPG/Client/CameraModuleType.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_SHAKEMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEB21010)
-#define RPG_CLIENT_SHAKEMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xEB20FC0)
+#define RPG_CLIENT_SHAKEMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF4DB140)
+#define RPG_CLIENT_SHAKEMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xF4DB0F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ShakeModuleConfig_TypeDefinitionIndex = 71643;
+	inline static constexpr unsigned int ShakeModuleConfig_TypeDefinitionIndex = 72854;
 
 	class ShakeModuleConfig : public ::RPG::Client::CameraModuleConfigBase
 	{

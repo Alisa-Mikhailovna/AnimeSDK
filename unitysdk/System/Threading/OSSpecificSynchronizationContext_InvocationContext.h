@@ -4,8 +4,8 @@
 namespace System { class Object; }
 namespace System::Threading { class SendOrPostCallback; }
 
-#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT_INVOCATIONCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2D0A70)
-#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT_INVOCATIONCONTEXT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D2D0A90)
+#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT_INVOCATIONCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E10F2C0)
+#define SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT_INVOCATIONCONTEXT_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E10F2E0)
 
 namespace System::Threading
 {
@@ -14,8 +14,8 @@ namespace System::Threading
 	class OSSpecificSynchronizationContext_InvocationContext : public ::System::Object
 	{
 	public:
-		::System::Object* m_State; // 0x10
-		::System::Threading::SendOrPostCallback* m_Delegate; // 0x18
+		::System::Threading::SendOrPostCallback* m_Delegate; // 0x10
+		::System::Object* m_State; // 0x18
 		::System::Void _ctor(::System::Threading::SendOrPostCallback* a1, ::System::Object* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Threading::SendOrPostCallback*, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_THREADING_OSSPECIFICSYNCHRONIZATIONCONTEXT_INVOCATIONCONTEXT_CTOR_OFFSET))(this, a1, a2);

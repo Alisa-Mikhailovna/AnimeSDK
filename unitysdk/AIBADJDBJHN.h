@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RefreshWeaknessUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AIBADJDBJHN_CTOR_OFFSET UNITYSDK_OFFSET(0xF1519C0)
-#define AIBADJDBJHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF1519F0)
+#define AIBADJDBJHN_CTOR_OFFSET UNITYSDK_OFFSET(0x12A18DD0)
+#define AIBADJDBJHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12A18E00)
 
-inline static constexpr unsigned int AIBADJDBJHN_TypeDefinitionIndex = 56475;
+inline static constexpr unsigned int AIBADJDBJHN_TypeDefinitionIndex = 57604;
 
 	class AIBADJDBJHN
 	{

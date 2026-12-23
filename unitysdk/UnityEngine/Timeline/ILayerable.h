@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ILayerable_TypeDefinitionIndex = 39769;
+	inline static constexpr unsigned int ILayerable_TypeDefinitionIndex = 40428;
 
 	class ILayerable
 	{

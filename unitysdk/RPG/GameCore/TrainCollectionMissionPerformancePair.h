@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainCollectionMissionPerformancePair; }
 
-#define RPG_GAMECORE_TRAINCOLLECTIONMISSIONPERFORMANCEPAIR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE40100)
-#define RPG_GAMECORE_TRAINCOLLECTIONMISSIONPERFORMANCEPAIR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE3FF90)
+#define RPG_GAMECORE_TRAINCOLLECTIONMISSIONPERFORMANCEPAIR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCEA0B0)
+#define RPG_GAMECORE_TRAINCOLLECTIONMISSIONPERFORMANCEPAIR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE9F40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainCollectionMissionPerformancePair_TypeDefinitionIndex = 21376;
+	inline static constexpr unsigned int TrainCollectionMissionPerformancePair_TypeDefinitionIndex = 22023;
 
 	class TrainCollectionMissionPerformancePair : public ::RPG::GameCore::JsonConfig
 	{

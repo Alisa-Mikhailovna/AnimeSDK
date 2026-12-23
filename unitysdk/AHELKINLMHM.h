@@ -6,11 +6,11 @@ namespace RPG::Client { class IRogueTournBuildRefTeamMemberData; }
 namespace RPG::Client { class RogueTournBuildRefTeamData; }
 namespace RPG::Client { class RogueTournBuildRefTeamRecomResult; }
 
-#define AHELKINLMHM_CTOR_OFFSET UNITYSDK_OFFSET(0xF13F1D0)
-#define AHELKINLMHM_NMOILPMMMMA_OFFSET UNITYSDK_OFFSET(0xF13E830)
-#define AHELKINLMHM_OIHHFAFFEPA_OFFSET UNITYSDK_OFFSET(0xF13EF60)
+#define AHELKINLMHM_CTOR_OFFSET UNITYSDK_OFFSET(0xF586770)
+#define AHELKINLMHM_NMOILPMMMMA_OFFSET UNITYSDK_OFFSET(0xF585DD0)
+#define AHELKINLMHM_OIHHFAFFEPA_OFFSET UNITYSDK_OFFSET(0xF586500)
 
-inline static constexpr unsigned int AHELKINLMHM_TypeDefinitionIndex = 69487;
+inline static constexpr unsigned int AHELKINLMHM_TypeDefinitionIndex = 70688;
 
 	class AHELKINLMHM : public ::System::Object
 	{

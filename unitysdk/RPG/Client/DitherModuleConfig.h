@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/CameraModuleConfigBase.h"
 #include "unitysdk/RPG/Client/CameraModuleType.h"
 
-#define RPG_CLIENT_DITHERMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD691830)
-#define RPG_CLIENT_DITHERMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xD6917E0)
+#define RPG_CLIENT_DITHERMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDFD1760)
+#define RPG_CLIENT_DITHERMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xDFD1710)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DitherModuleConfig_TypeDefinitionIndex = 71630;
+	inline static constexpr unsigned int DitherModuleConfig_TypeDefinitionIndex = 72840;
 
 	class DitherModuleConfig : public ::RPG::Client::CameraModuleConfigBase
 	{

@@ -8,12 +8,12 @@ namespace RPG::GameCore { class MonopolyMapCellUnit; }
 namespace RPG::GameCore { class MonopolyMapConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_MONOPOLYMAPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABDC00)
-#define RPG_GAMECORE_MONOPOLYMAPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EABD9F0)
+#define RPG_GAMECORE_MONOPOLYMAPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F968170)
+#define RPG_GAMECORE_MONOPOLYMAPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F967F60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyMapConfig_TypeDefinitionIndex = 16402;
+	inline static constexpr unsigned int MonopolyMapConfig_TypeDefinitionIndex = 16833;
 
 	class MonopolyMapConfig : public ::RPG::GameCore::JsonConfig
 	{

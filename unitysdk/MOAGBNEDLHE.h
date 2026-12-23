@@ -3,10 +3,10 @@
 class FEOGAJHIAIO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOAGBNEDLHE_CTOR_OFFSET UNITYSDK_OFFSET(0xC2DA070)
-#define MOAGBNEDLHE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2DA0A0)
+#define MOAGBNEDLHE_CTOR_OFFSET UNITYSDK_OFFSET(0xCA716D0)
+#define MOAGBNEDLHE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA71700)
 
-inline static constexpr unsigned int MOAGBNEDLHE_TypeDefinitionIndex = 54062;
+inline static constexpr unsigned int MOAGBNEDLHE_TypeDefinitionIndex = 55191;
 
 	class MOAGBNEDLHE
 	{

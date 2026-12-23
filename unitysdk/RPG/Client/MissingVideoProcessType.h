@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissingVideoProcessType_TypeDefinitionIndex = 75324;
+	inline static constexpr unsigned int MissingVideoProcessType_TypeDefinitionIndex = 76556;
 
 	enum class MissingVideoProcessType : ::System::Int32
 	{

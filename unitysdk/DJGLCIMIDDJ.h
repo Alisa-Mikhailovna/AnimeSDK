@@ -3,9 +3,9 @@
 #include "unitysdk/Entitas/Systems.h"
 class PLMODIOCPAF;
 
-#define DJGLCIMIDDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D773EA0)
+#define DJGLCIMIDDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B6F00)
 
-inline static constexpr unsigned int DJGLCIMIDDJ_TypeDefinitionIndex = 38073;
+inline static constexpr unsigned int DJGLCIMIDDJ_TypeDefinitionIndex = 38733;
 
 	class DJGLCIMIDDJ : public ::Entitas::Systems
 	{

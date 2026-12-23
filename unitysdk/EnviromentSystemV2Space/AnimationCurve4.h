@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define ENVIROMENTSYSTEMV2SPACE_ANIMATIONCURVE4_CTOR_OFFSET UNITYSDK_OFFSET(0x16546980)
+#define ENVIROMENTSYSTEMV2SPACE_ANIMATIONCURVE4_CTOR_OFFSET UNITYSDK_OFFSET(0x170205B0)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int AnimationCurve4_TypeDefinitionIndex = 50452;
+	inline static constexpr unsigned int AnimationCurve4_TypeDefinitionIndex = 51309;
 
 	class AnimationCurve4 : public ::System::Object
 	{

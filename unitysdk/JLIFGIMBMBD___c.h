@@ -4,18 +4,18 @@
 class JLIFGIMBMBD;
 namespace System { class Object; }
 
-#define JLIFGIMBMBD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAAB0D0)
-#define JLIFGIMBMBD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAAB110)
-#define JLIFGIMBMBD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FAAB120)
+#define JLIFGIMBMBD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20985EC0)
+#define JLIFGIMBMBD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20985F00)
+#define JLIFGIMBMBD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20985F10)
 
-inline static constexpr unsigned int JLIFGIMBMBD___c_TypeDefinitionIndex = 27567;
+inline static constexpr unsigned int JLIFGIMBMBD___c_TypeDefinitionIndex = 28285;
 
 	class JLIFGIMBMBD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x532D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51290);
 		}
 
 		static ::System::Void _cctor()

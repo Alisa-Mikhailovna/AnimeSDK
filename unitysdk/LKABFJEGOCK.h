@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LKABFJEGOCK_EIMIIHEDKFM_OFFSET UNITYSDK_OFFSET(0xBFC1C60)
+#define LKABFJEGOCK_EIMIIHEDKFM_OFFSET UNITYSDK_OFFSET(0xC724C70)
 
-inline static constexpr unsigned int LKABFJEGOCK_TypeDefinitionIndex = 76333;
+inline static constexpr unsigned int LKABFJEGOCK_TypeDefinitionIndex = 77577;
 
 	class LKABFJEGOCK : public ::System::Object
 	{

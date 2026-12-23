@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByDelayCumulate; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JPEKACPHGEM_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE7BF0)
-#define JPEKACPHGEM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAE7CD0)
+#define JPEKACPHGEM_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D9170)
+#define JPEKACPHGEM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1D9250)
 
-inline static constexpr unsigned int JPEKACPHGEM_TypeDefinitionIndex = 56613;
+inline static constexpr unsigned int JPEKACPHGEM_TypeDefinitionIndex = 57742;
 
 	class JPEKACPHGEM
 	{

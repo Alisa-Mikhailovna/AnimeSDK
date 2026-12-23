@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActionDelayLinkExtraBehaviorGroup; }
 
-#define RPG_GAMECORE_ACTIONDELAYLINKEXTRABEHAVIORGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E552AB0)
-#define RPG_GAMECORE_ACTIONDELAYLINKEXTRABEHAVIORGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5529D0)
+#define RPG_GAMECORE_ACTIONDELAYLINKEXTRABEHAVIORGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3ED490)
+#define RPG_GAMECORE_ACTIONDELAYLINKEXTRABEHAVIORGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3ED3B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActionDelayLinkExtraBehaviorGroup_TypeDefinitionIndex = 23709;
+	inline static constexpr unsigned int ActionDelayLinkExtraBehaviorGroup_TypeDefinitionIndex = 24357;
 
 	class ActionDelayLinkExtraBehaviorGroup : public ::RPG::GameCore::JsonConfig
 	{

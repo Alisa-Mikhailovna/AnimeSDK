@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace Mono::Globalization::Unicode { class CodePointIndexer; }
 
-#define MONO_GLOBALIZATION_UNICODE_NORMALIZATIONTABLEUTIL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D1E15C0)
-#define MONO_GLOBALIZATION_UNICODE_NORMALIZATIONTABLEUTIL_MAPIDX_OFFSET UNITYSDK_OFFSET(0x1D1E1BA0)
-#define MONO_GLOBALIZATION_UNICODE_NORMALIZATIONTABLEUTIL_PROPIDX_OFFSET UNITYSDK_OFFSET(0x1D1E1AC0)
+#define MONO_GLOBALIZATION_UNICODE_NORMALIZATIONTABLEUTIL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E01F3D0)
+#define MONO_GLOBALIZATION_UNICODE_NORMALIZATIONTABLEUTIL_MAPIDX_OFFSET UNITYSDK_OFFSET(0x1E01F9B0)
+#define MONO_GLOBALIZATION_UNICODE_NORMALIZATIONTABLEUTIL_PROPIDX_OFFSET UNITYSDK_OFFSET(0x1E01F8D0)
 
 namespace Mono::Globalization::Unicode
 {
@@ -14,29 +14,29 @@ namespace Mono::Globalization::Unicode
 	class NormalizationTableUtil : public ::System::Object
 	{
 	public:
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Prop()
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Combining()
 		{
-			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0xA0A0);
+			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0x2CD0);
 		}
 
 		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Map()
 		{
-			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0xA0A8);
-		}
-
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Composite()
-		{
-			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0xA0B0);
+			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0x2CD8);
 		}
 
 		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Helper()
 		{
-			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0xA0B8);
+			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0x2CE0);
 		}
 
-		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Combining()
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Prop()
 		{
-			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0xA0C0);
+			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0x2CE8);
+		}
+
+		static ::Mono::Globalization::Unicode::CodePointIndexer** StaticGet_Composite()
+		{
+			return (::Mono::Globalization::Unicode::CodePointIndexer**)UnitySDK::FromName("Mono.Globalization.Unicode", "NormalizationTableUtil")->GetStaticField(0x2CF0);
 		}
 
 		static ::System::Void _cctor()

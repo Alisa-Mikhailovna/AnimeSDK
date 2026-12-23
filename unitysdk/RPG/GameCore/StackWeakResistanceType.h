@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StackWeakResistanceType_TypeDefinitionIndex = 25160;
+	inline static constexpr unsigned int StackWeakResistanceType_TypeDefinitionIndex = 25817;
 
 	enum class StackWeakResistanceType : ::System::Int32
 	{

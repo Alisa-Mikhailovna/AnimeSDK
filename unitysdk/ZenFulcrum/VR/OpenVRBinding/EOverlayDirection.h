@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EOverlayDirection_TypeDefinitionIndex = 40184;
+	inline static constexpr unsigned int EOverlayDirection_TypeDefinitionIndex = 40843;
 
 	enum class EOverlayDirection : ::System::Int32
 	{

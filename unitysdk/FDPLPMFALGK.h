@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasStanceWeak; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FDPLPMFALGK_CTOR_OFFSET UNITYSDK_OFFSET(0x165FD1A0)
-#define FDPLPMFALGK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165FD1D0)
+#define FDPLPMFALGK_CTOR_OFFSET UNITYSDK_OFFSET(0x17123760)
+#define FDPLPMFALGK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17123790)
 
-inline static constexpr unsigned int FDPLPMFALGK_TypeDefinitionIndex = 55787;
+inline static constexpr unsigned int FDPLPMFALGK_TypeDefinitionIndex = 56916;
 
 	class FDPLPMFALGK
 	{

@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_PanType_TypeDefinitionIndex = 40929;
+	inline static constexpr unsigned int CriAtomEx_PanType_TypeDefinitionIndex = 41587;
 
 	enum class CriAtomEx_PanType : ::System::Int32
 	{

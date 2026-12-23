@@ -8,13 +8,13 @@ namespace RPG::GameCore { class DamageDisplayData; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class StackShield; }
 
-#define RPG_GAMECORE_STACKSHIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED15FE0)
-#define RPG_GAMECORE_STACKSHIELD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED16000)
-#define RPG_GAMECORE_STACKSHIELD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED15F90)
+#define RPG_GAMECORE_STACKSHIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5DBA0)
+#define RPG_GAMECORE_STACKSHIELD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC5DBC0)
+#define RPG_GAMECORE_STACKSHIELD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5DB50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StackShield_TypeDefinitionIndex = 24048;
+	inline static constexpr unsigned int StackShield_TypeDefinitionIndex = 24698;
 
 	class StackShield : public ::RPG::GameCore::TaskConfig
 	{

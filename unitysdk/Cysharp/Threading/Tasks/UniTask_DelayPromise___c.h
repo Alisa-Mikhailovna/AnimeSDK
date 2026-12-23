@@ -4,26 +4,26 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203F94B0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203F94F0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE___C__CREATE_B__13_0_OFFSET UNITYSDK_OFFSET(0x203F9560)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x203F9500)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212F1D90)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212F1DD0)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE___C__CREATE_B__13_0_OFFSET UNITYSDK_OFFSET(0x212F1E10)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x212F1DE0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_DelayPromise___c_TypeDefinitionIndex = 39166;
+	inline static constexpr unsigned int UniTask_DelayPromise___c_TypeDefinitionIndex = 39825;
 
 	class UniTask_DelayPromise___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::System::Object*>** StaticGet___9__13_0()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3A0D0);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xEEE0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3A0D8);
+			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xEEE8);
 		}
 
 		static ::System::Void _cctor()

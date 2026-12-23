@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int EntityTag_TypeDefinitionIndex = 44255;
+	inline static constexpr unsigned int EntityTag_TypeDefinitionIndex = 44913;
 
 	enum class EntityTag : ::System::Int32
 	{

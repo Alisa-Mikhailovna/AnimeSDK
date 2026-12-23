@@ -5,12 +5,13 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TurnInsertAction; }
 namespace System { class String; }
 
-#define OPNMFOPFDNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B6700)
-#define OPNMFOPFDNG_GCNPNLAHIMI_OFFSET UNITYSDK_OFFSET(0xC8B6C50)
-#define OPNMFOPFDNG_KIADNFBKOCM_OFFSET UNITYSDK_OFFSET(0xC8B6B10)
-#define OPNMFOPFDNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8B6730)
+#define OPNMFOPFDNG_CTOR_OFFSET UNITYSDK_OFFSET(0xD0C0380)
+#define OPNMFOPFDNG_EBOBECDFHOD_OFFSET UNITYSDK_OFFSET(0xD0C12B0)
+#define OPNMFOPFDNG_GCNPNLAHIMI_OFFSET UNITYSDK_OFFSET(0xD0C08D0)
+#define OPNMFOPFDNG_KIADNFBKOCM_OFFSET UNITYSDK_OFFSET(0xD0C0790)
+#define OPNMFOPFDNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0C03B0)
 
-inline static constexpr unsigned int OPNMFOPFDNG_TypeDefinitionIndex = 56981;
+inline static constexpr unsigned int OPNMFOPFDNG_TypeDefinitionIndex = 58110;
 
 	class OPNMFOPFDNG
 	{
@@ -33,6 +34,11 @@ inline static constexpr unsigned int OPNMFOPFDNG_TypeDefinitionIndex = 56981;
 		::Il2CppArray<::System::String*>* KIADNFBKOCM()
 		{
 			return ((::Il2CppArray<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + OPNMFOPFDNG_KIADNFBKOCM_OFFSET))(this);
+		}
+
+		static ::RPG::GameCore::GameEntity* EBOBECDFHOD(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TurnInsertAction* a2)
+		{
+			return ((::RPG::GameCore::GameEntity*(*)(::RPG::GameCore::TaskContext*, ::RPG::GameCore::TurnInsertAction*))((::PBYTE)hIl2Cpp + OPNMFOPFDNG_EBOBECDFHOD_OFFSET))(a1, a2);
 		}
 
 	};

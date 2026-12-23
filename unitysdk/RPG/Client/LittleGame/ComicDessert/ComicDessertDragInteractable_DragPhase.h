@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertDragInteractable_DragPhase_TypeDefinitionIndex = 79765;
+	inline static constexpr unsigned int ComicDessertDragInteractable_DragPhase_TypeDefinitionIndex = 81346;
 
 	enum class ComicDessertDragInteractable_DragPhase : ::System::Int32
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/KODIMAJKOMJ.h"
 
-#define FDNMIDJAILJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB6C20)
+#define FDNMIDJAILJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE33900)
 
-inline static constexpr unsigned int FDNMIDJAILJ_TypeDefinitionIndex = 25485;
+inline static constexpr unsigned int FDNMIDJAILJ_TypeDefinitionIndex = 26143;
 
 	class FDNMIDJAILJ : public ::KODIMAJKOMJ
 	{

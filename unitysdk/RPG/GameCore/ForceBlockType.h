@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ForceBlockType_TypeDefinitionIndex = 24894;
+	inline static constexpr unsigned int ForceBlockType_TypeDefinitionIndex = 25546;
 
 	enum class ForceBlockType : ::System::Int32
 	{

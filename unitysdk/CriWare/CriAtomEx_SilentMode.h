@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_SilentMode_TypeDefinitionIndex = 40948;
+	inline static constexpr unsigned int CriAtomEx_SilentMode_TypeDefinitionIndex = 41606;
 
 	enum class CriAtomEx_SilentMode : ::System::Int32
 	{

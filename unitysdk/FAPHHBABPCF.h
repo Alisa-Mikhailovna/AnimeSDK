@@ -5,10 +5,10 @@
 class FAPHHBABPCF;
 namespace RPG::Client::ActivityIdleLive { class IdleLiveEquipmentData; }
 
-#define FAPHHBABPCF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1659EB20)
-#define FAPHHBABPCF_CTOR_OFFSET UNITYSDK_OFFSET(0x1659EBE0)
+#define FAPHHBABPCF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17079660)
+#define FAPHHBABPCF_CTOR_OFFSET UNITYSDK_OFFSET(0x17079720)
 
-inline static constexpr unsigned int FAPHHBABPCF_TypeDefinitionIndex = 77720;
+inline static constexpr unsigned int FAPHHBABPCF_TypeDefinitionIndex = 78964;
 
 	class FAPHHBABPCF : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightDropCfgType_TypeDefinitionIndex = 25097;
+	inline static constexpr unsigned int GridFightDropCfgType_TypeDefinitionIndex = 25754;
 
 	enum class GridFightDropCfgType : ::System::Int32
 	{

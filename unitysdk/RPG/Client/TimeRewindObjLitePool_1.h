@@ -5,7 +5,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindObjLitePool_1_TypeDefinitionIndex = 62231;
+	inline static constexpr unsigned int TimeRewindObjLitePool_1_TypeDefinitionIndex = 63392;
 
 	template <typename T>
 	class TimeRewindObjLitePool_1 : public ::System::Object

@@ -5,10 +5,10 @@ class APDIKADKOPG;
 namespace RPG::GameCore { class MissionDisableRow; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define APDIKADKOPG___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16A073B0)
-#define APDIKADKOPG___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x16A076B0)
+#define APDIKADKOPG___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1767D210)
+#define APDIKADKOPG___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1767D510)
 
-inline static constexpr unsigned int APDIKADKOPG___c__DisplayClass2_0_TypeDefinitionIndex = 54429;
+inline static constexpr unsigned int APDIKADKOPG___c__DisplayClass2_0_TypeDefinitionIndex = 55558;
 
 	class APDIKADKOPG___c__DisplayClass2_0 : public ::System::Object
 	{

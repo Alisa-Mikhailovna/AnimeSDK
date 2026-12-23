@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ASSETSPATHDICT_CTOR_OFFSET UNITYSDK_OFFSET(0xCFFB760)
+#define RPG_CLIENT_ASSETSPATHDICT_CTOR_OFFSET UNITYSDK_OFFSET(0xD8EC090)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AssetsPathDict_TypeDefinitionIndex = 61294;
+	inline static constexpr unsigned int AssetsPathDict_TypeDefinitionIndex = 62431;
 
 	class AssetsPathDict : public ::System::Object
 	{

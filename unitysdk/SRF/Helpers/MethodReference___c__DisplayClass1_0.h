@@ -4,12 +4,12 @@
 namespace System { class Object; }
 namespace System::Reflection { class MethodInfo; }
 
-#define SRF_HELPERS_METHODREFERENCE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x2001FE50)
-#define SRF_HELPERS_METHODREFERENCE___C__DISPLAYCLASS1_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x2001FF60)
+#define SRF_HELPERS_METHODREFERENCE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x20F1B4F0)
+#define SRF_HELPERS_METHODREFERENCE___C__DISPLAYCLASS1_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x20F1B5D0)
 
 namespace SRF::Helpers
 {
-	inline static constexpr unsigned int MethodReference___c__DisplayClass1_0_TypeDefinitionIndex = 36352;
+	inline static constexpr unsigned int MethodReference___c__DisplayClass1_0_TypeDefinitionIndex = 37110;
 
 	class MethodReference___c__DisplayClass1_0 : public ::System::Object
 	{

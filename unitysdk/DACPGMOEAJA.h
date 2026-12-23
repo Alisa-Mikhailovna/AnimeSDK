@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsEraFlipperEntityShow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DACPGMOEAJA_CTOR_OFFSET UNITYSDK_OFFSET(0xE921A10)
-#define DACPGMOEAJA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE921A40)
+#define DACPGMOEAJA_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A8CF0)
+#define DACPGMOEAJA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5A8D20)
 
-inline static constexpr unsigned int DACPGMOEAJA_TypeDefinitionIndex = 53900;
+inline static constexpr unsigned int DACPGMOEAJA_TypeDefinitionIndex = 55029;
 
 	class DACPGMOEAJA
 	{

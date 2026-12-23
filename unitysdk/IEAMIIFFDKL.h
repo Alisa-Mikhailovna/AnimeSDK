@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define IEAMIIFFDKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0DA6A0)
+#define IEAMIIFFDKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF62E50)
 
-inline static constexpr unsigned int IEAMIIFFDKL_TypeDefinitionIndex = 25488;
+inline static constexpr unsigned int IEAMIIFFDKL_TypeDefinitionIndex = 26146;
 
 	class IEAMIIFFDKL : public ::System::Attribute
 	{

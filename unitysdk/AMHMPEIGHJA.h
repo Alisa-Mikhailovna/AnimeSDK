@@ -3,10 +3,10 @@
 class MDHFIOPLNDM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define AMHMPEIGHJA_CTOR_OFFSET UNITYSDK_OFFSET(0x163EE340)
-#define AMHMPEIGHJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163EE370)
+#define AMHMPEIGHJA_CTOR_OFFSET UNITYSDK_OFFSET(0x170995F0)
+#define AMHMPEIGHJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17099620)
 
-inline static constexpr unsigned int AMHMPEIGHJA_TypeDefinitionIndex = 55026;
+inline static constexpr unsigned int AMHMPEIGHJA_TypeDefinitionIndex = 56155;
 
 	class AMHMPEIGHJA
 	{

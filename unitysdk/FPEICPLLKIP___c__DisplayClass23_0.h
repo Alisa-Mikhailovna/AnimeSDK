@@ -5,10 +5,10 @@ class FPEICPLLKIP;
 class NGFHCJIAOLH;
 namespace UnityEngine { class Transform; }
 
-#define FPEICPLLKIP___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16845FD0)
-#define FPEICPLLKIP___C__DISPLAYCLASS23_0__LOCKCELL_B__0_OFFSET UNITYSDK_OFFSET(0x16849380)
+#define FPEICPLLKIP___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17342360)
+#define FPEICPLLKIP___C__DISPLAYCLASS23_0__LOCKCELL_B__0_OFFSET UNITYSDK_OFFSET(0x17345710)
 
-inline static constexpr unsigned int FPEICPLLKIP___c__DisplayClass23_0_TypeDefinitionIndex = 80501;
+inline static constexpr unsigned int FPEICPLLKIP___c__DisplayClass23_0_TypeDefinitionIndex = 82082;
 
 	class FPEICPLLKIP___c__DisplayClass23_0 : public ::System::Object
 	{

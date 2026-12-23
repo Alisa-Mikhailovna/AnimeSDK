@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_CAKEBUBBLEOFFSET_CTOR_OFFSET UNITYSDK_OFFSET(0x19910)
+#define RPG_CLIENT_CAKEBUBBLEOFFSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1C360)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeBubbleOffset_TypeDefinitionIndex = 64400;
+	inline static constexpr unsigned int CakeBubbleOffset_TypeDefinitionIndex = 65578;
 
 	struct alignas(4) CakeBubbleOffset
 	{

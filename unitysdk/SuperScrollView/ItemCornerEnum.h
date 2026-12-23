@@ -3,7 +3,7 @@
 
 namespace SuperScrollView
 {
-	inline static constexpr unsigned int ItemCornerEnum_TypeDefinitionIndex = 48659;
+	inline static constexpr unsigned int ItemCornerEnum_TypeDefinitionIndex = 49505;
 
 	enum class ItemCornerEnum : ::System::Int32
 	{

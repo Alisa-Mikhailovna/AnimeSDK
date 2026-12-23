@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/TextCore/GlyphRect.h"
 namespace UnityEngine::TextCore { class Glyph; }
 
-#define UNITYENGINE_TEXTCORE_LOWLEVEL_GLYPHMARSHALLINGSTRUCT_CTOR_OFFSET UNITYSDK_OFFSET(0x3ED6C80)
+#define UNITYENGINE_TEXTCORE_LOWLEVEL_GLYPHMARSHALLINGSTRUCT_CTOR_OFFSET UNITYSDK_OFFSET(0x3F24640)
 
 namespace UnityEngine::TextCore::LowLevel
 {
-	inline static constexpr unsigned int GlyphMarshallingStruct_TypeDefinitionIndex = 5860;
+	inline static constexpr unsigned int GlyphMarshallingStruct_TypeDefinitionIndex = 5873;
 
 	struct alignas(4) GlyphMarshallingStruct
 	{

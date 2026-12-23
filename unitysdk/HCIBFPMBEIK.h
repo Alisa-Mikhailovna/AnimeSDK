@@ -6,10 +6,10 @@ class LPHINGPIEAJ;
 class MJAOHLLPLGK;
 namespace Entitas { template <typename T> class IGroup_1; }
 
-#define HCIBFPMBEIK_CTOR_OFFSET UNITYSDK_OFFSET(0x16B62330)
-#define HCIBFPMBEIK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x16B623F0)
+#define HCIBFPMBEIK_CTOR_OFFSET UNITYSDK_OFFSET(0x176CC520)
+#define HCIBFPMBEIK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x176CC5E0)
 
-inline static constexpr unsigned int HCIBFPMBEIK_TypeDefinitionIndex = 80016;
+inline static constexpr unsigned int HCIBFPMBEIK_TypeDefinitionIndex = 81597;
 
 	class HCIBFPMBEIK : public ::System::Object
 	{

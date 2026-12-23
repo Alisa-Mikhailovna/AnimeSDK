@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EffectSurfaceOverride; }
 namespace RPG::GameCore { class EffectSurfaceTypeConfig; }
 
-#define RPG_GAMECORE_EFFECTSURFACETYPECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86EF10)
-#define RPG_GAMECORE_EFFECTSURFACETYPECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86EE50)
+#define RPG_GAMECORE_EFFECTSURFACETYPECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F703D90)
+#define RPG_GAMECORE_EFFECTSURFACETYPECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F703CD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectSurfaceTypeConfig_TypeDefinitionIndex = 16650;
+	inline static constexpr unsigned int EffectSurfaceTypeConfig_TypeDefinitionIndex = 17085;
 
 	class EffectSurfaceTypeConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DisableLoopTowerShake; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MEBECGBEFML_CTOR_OFFSET UNITYSDK_OFFSET(0xC16A210)
-#define MEBECGBEFML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC16A240)
+#define MEBECGBEFML_CTOR_OFFSET UNITYSDK_OFFSET(0xC8EC790)
+#define MEBECGBEFML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8EC7C0)
 
-inline static constexpr unsigned int MEBECGBEFML_TypeDefinitionIndex = 56177;
+inline static constexpr unsigned int MEBECGBEFML_TypeDefinitionIndex = 57306;
 
 	class MEBECGBEFML
 	{

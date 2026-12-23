@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JCMAEKICABC_TypeDefinitionIndex = 27800;
+inline static constexpr unsigned int JCMAEKICABC_TypeDefinitionIndex = 28518;
 
 	enum class JCMAEKICABC : ::System::Int32
 	{

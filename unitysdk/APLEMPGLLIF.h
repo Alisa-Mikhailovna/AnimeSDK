@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/Client/GridFightUpdateSummarizer.h"
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define APLEMPGLLIF_CTOR_OFFSET UNITYSDK_OFFSET(0x16A129F0)
-#define APLEMPGLLIF_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0x16A127F0)
-#define APLEMPGLLIF_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0x16A12530)
+#define APLEMPGLLIF_CTOR_OFFSET UNITYSDK_OFFSET(0x176981C0)
+#define APLEMPGLLIF_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0x17697FC0)
+#define APLEMPGLLIF_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0x17697D00)
 
-inline static constexpr unsigned int APLEMPGLLIF_TypeDefinitionIndex = 66896;
+inline static constexpr unsigned int APLEMPGLLIF_TypeDefinitionIndex = 68089;
 
 	class APLEMPGLLIF : public ::RPG::Client::GridFightUpdateSummarizer
 	{

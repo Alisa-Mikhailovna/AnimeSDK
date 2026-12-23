@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CreateTeamFormationSnapshot; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MBHOEOHDGDC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C1500)
-#define MBHOEOHDGDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0C1530)
+#define MBHOEOHDGDC_CTOR_OFFSET UNITYSDK_OFFSET(0xC884230)
+#define MBHOEOHDGDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC884260)
 
-inline static constexpr unsigned int MBHOEOHDGDC_TypeDefinitionIndex = 57568;
+inline static constexpr unsigned int MBHOEOHDGDC_TypeDefinitionIndex = 58699;
 
 	class MBHOEOHDGDC
 	{

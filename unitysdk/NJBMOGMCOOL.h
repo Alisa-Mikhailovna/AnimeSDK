@@ -6,20 +6,20 @@
 class NJBMOGMCOOL;
 namespace RPG::Client { class MatchThreeBoard; }
 
-#define NJBMOGMCOOL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC4EC230)
-#define NJBMOGMCOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC4EC380)
-#define NJBMOGMCOOL_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xC4EC320)
-#define NJBMOGMCOOL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC4EC2B0)
+#define NJBMOGMCOOL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCC99430)
+#define NJBMOGMCOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC99580)
+#define NJBMOGMCOOL_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xCC99520)
+#define NJBMOGMCOOL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xCC994B0)
 
-inline static constexpr unsigned int NJBMOGMCOOL_TypeDefinitionIndex = 67802;
+inline static constexpr unsigned int NJBMOGMCOOL_TypeDefinitionIndex = 68994;
 
 	class NJBMOGMCOOL : public ::FNIDIOCNBBI
 	{
 	public:
-		::RPG::GameCore::Match3::BombType FEKGEPDLOCE; // 0x28
-		::UnityEngine::Vector2 GMDBHJKEAEI; // 0x2C
-		::System::UInt32 MNDFOPKBHKP; // 0x34
-		::System::UInt32 KLOEJIMMPJM; // 0x38
+		::System::UInt32 MNDFOPKBHKP; // 0x28
+		::System::UInt32 KLOEJIMMPJM; // 0x2C
+		::UnityEngine::Vector2 GMDBHJKEAEI; // 0x30
+		::RPG::GameCore::Match3::BombType FEKGEPDLOCE; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NJBMOGMCOOL_CTOR_OFFSET))(this);

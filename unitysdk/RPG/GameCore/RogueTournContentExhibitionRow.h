@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournContentExhibitionRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUETOURNCONTENTEXHIBITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC49340)
-#define RPG_GAMECORE_ROGUETOURNCONTENTEXHIBITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC49120)
+#define RPG_GAMECORE_ROGUETOURNCONTENTEXHIBITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF0460)
+#define RPG_GAMECORE_ROGUETOURNCONTENTEXHIBITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAF0240)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournContentExhibitionRow_TypeDefinitionIndex = 15191;
+	inline static constexpr unsigned int RogueTournContentExhibitionRow_TypeDefinitionIndex = 15559;
 
 	class RogueTournContentExhibitionRow : public ::System::Object
 	{

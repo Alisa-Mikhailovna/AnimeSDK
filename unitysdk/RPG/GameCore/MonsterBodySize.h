@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterBodySize_TypeDefinitionIndex = 10460;
+	inline static constexpr unsigned int MonsterBodySize_TypeDefinitionIndex = 10751;
 
 	enum class MonsterBodySize : ::System::Int32
 	{

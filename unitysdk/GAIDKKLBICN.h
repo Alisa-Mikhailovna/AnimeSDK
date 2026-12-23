@@ -3,10 +3,10 @@
 class MIBNEIMGOPK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GAIDKKLBICN_CTOR_OFFSET UNITYSDK_OFFSET(0x168703B0)
-#define GAIDKKLBICN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x168703E0)
+#define GAIDKKLBICN_CTOR_OFFSET UNITYSDK_OFFSET(0x1736F510)
+#define GAIDKKLBICN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1736F540)
 
-inline static constexpr unsigned int GAIDKKLBICN_TypeDefinitionIndex = 55035;
+inline static constexpr unsigned int GAIDKKLBICN_TypeDefinitionIndex = 56164;
 
 	class GAIDKKLBICN
 	{

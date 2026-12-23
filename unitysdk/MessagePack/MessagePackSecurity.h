@@ -8,20 +8,20 @@ namespace MessagePack { class MessagePackSecurity_ObjectFallbackEqualityComparer
 namespace MessagePack { class SipHash; }
 namespace System::Collections { class IEqualityComparer; }
 
-#define MESSAGEPACK_MESSAGEPACKSECURITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD49F00)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD49040)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_DEPTHSTEP_OFFSET UNITYSDK_OFFSET(0x1CD492A0)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_GETEQUALITYCOMPARER_1_OFFSET UNITYSDK_OFFSET(0x1CD49200)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_GETHASHCOLLISIONRESISTANTEQUALITYCOMPARER_1_OFFSET UNITYSDK_OFFSET(0x1CD49340)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_GET_HASHCOLLISIONRESISTANT_OFFSET UNITYSDK_OFFSET(0x1CD491C0)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_GET_MAXIMUMOBJECTGRAPHDEPTH_OFFSET UNITYSDK_OFFSET(0x1CD491E0)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_SECUREHASH_1_OFFSET UNITYSDK_OFFSET(0x1CD494D0)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_SET_HASHCOLLISIONRESISTANT_OFFSET UNITYSDK_OFFSET(0x1CD491D0)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_SET_MAXIMUMOBJECTGRAPHDEPTH_OFFSET UNITYSDK_OFFSET(0x1CD491F0)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB65AD0)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB64C10)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_DEPTHSTEP_OFFSET UNITYSDK_OFFSET(0x1DB64E70)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_GETEQUALITYCOMPARER_1_OFFSET UNITYSDK_OFFSET(0x1DB64DD0)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_GETHASHCOLLISIONRESISTANTEQUALITYCOMPARER_1_OFFSET UNITYSDK_OFFSET(0x1DB64F10)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_GET_HASHCOLLISIONRESISTANT_OFFSET UNITYSDK_OFFSET(0x1DB64D90)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_GET_MAXIMUMOBJECTGRAPHDEPTH_OFFSET UNITYSDK_OFFSET(0x1DB64DB0)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_SECUREHASH_1_OFFSET UNITYSDK_OFFSET(0x1DB650A0)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_SET_HASHCOLLISIONRESISTANT_OFFSET UNITYSDK_OFFSET(0x1DB64DA0)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_SET_MAXIMUMOBJECTGRAPHDEPTH_OFFSET UNITYSDK_OFFSET(0x1DB64DC0)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MessagePackSecurity_TypeDefinitionIndex = 7211;
+	inline static constexpr unsigned int MessagePackSecurity_TypeDefinitionIndex = 7224;
 
 	class MessagePackSecurity : public ::System::Object
 	{
@@ -29,19 +29,19 @@ namespace MessagePack
 		::MessagePack::MessagePackSecurity_ObjectFallbackEqualityComparer* objectFallbackEqualityComparer; // 0x10
 		::System::Int32 _MaximumObjectGraphDepth_k__BackingField; // 0x18
 		::System::Boolean _HashCollisionResistant_k__BackingField; // 0x1C
-		static ::MessagePack::MessagePackSecurity** StaticGet_TrustedData()
+		static ::MessagePack::MessagePackSecurity** StaticGet_UntrustedData()
 		{
-			return (::MessagePack::MessagePackSecurity**)UnitySDK::FromName("MessagePack", "MessagePackSecurity")->GetStaticField(0x4E5E0);
+			return (::MessagePack::MessagePackSecurity**)UnitySDK::FromName("MessagePack", "MessagePackSecurity")->GetStaticField(0x38820);
 		}
 
 		static ::MessagePack::SipHash** StaticGet_Hash()
 		{
-			return (::MessagePack::SipHash**)UnitySDK::FromName("MessagePack", "MessagePackSecurity")->GetStaticField(0x4E5E8);
+			return (::MessagePack::SipHash**)UnitySDK::FromName("MessagePack", "MessagePackSecurity")->GetStaticField(0x38828);
 		}
 
-		static ::MessagePack::MessagePackSecurity** StaticGet_UntrustedData()
+		static ::MessagePack::MessagePackSecurity** StaticGet_TrustedData()
 		{
-			return (::MessagePack::MessagePackSecurity**)UnitySDK::FromName("MessagePack", "MessagePackSecurity")->GetStaticField(0x4E5F0);
+			return (::MessagePack::MessagePackSecurity**)UnitySDK::FromName("MessagePack", "MessagePackSecurity")->GetStaticField(0x38830);
 		}
 
 		::System::Void _ctor()

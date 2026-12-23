@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OPKDBCOPPAI_TypeDefinitionIndex = 6272;
+inline static constexpr unsigned int OPKDBCOPPAI_TypeDefinitionIndex = 6285;
 
 	struct alignas(4) OPKDBCOPPAI
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int INewsTickerPoolableItemCreator_1_TypeDefinitionIndex = 70956;
+	inline static constexpr unsigned int INewsTickerPoolableItemCreator_1_TypeDefinitionIndex = 72160;
 
 	template <typename T>
 	class INewsTickerPoolableItemCreator_1

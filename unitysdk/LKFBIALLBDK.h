@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LKFBIALLBDK_TypeDefinitionIndex = 26216;
+inline static constexpr unsigned int LKFBIALLBDK_TypeDefinitionIndex = 26874;
 
 	enum class LKFBIALLBDK : ::System::Int32
 	{

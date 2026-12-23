@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int LandingLevel_TypeDefinitionIndex = 44410;
+	inline static constexpr unsigned int LandingLevel_TypeDefinitionIndex = 45068;
 
 	enum class LandingLevel : ::System::Int32
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class FEMAHFBGJJP;
 
-#define MCOCCKJILFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE61C0)
+#define MCOCCKJILFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936D20)
 
-inline static constexpr unsigned int MCOCCKJILFO_TypeDefinitionIndex = 44222;
+inline static constexpr unsigned int MCOCCKJILFO_TypeDefinitionIndex = 44880;
 
 	class MCOCCKJILFO : public ::System::Object
 	{

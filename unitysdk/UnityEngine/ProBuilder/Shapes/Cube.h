@@ -7,26 +7,26 @@
 namespace UnityEngine::ProBuilder { class ProBuilderMesh; }
 namespace UnityEngine::ProBuilder::Shapes { class Shape; }
 
-#define UNITYENGINE_PROBUILDER_SHAPES_CUBE_CCTOR_OFFSET UNITYSDK_OFFSET(0x2052BDB0)
-#define UNITYENGINE_PROBUILDER_SHAPES_CUBE_COPYSHAPE_OFFSET UNITYSDK_OFFSET(0x2052B9C0)
-#define UNITYENGINE_PROBUILDER_SHAPES_CUBE_CTOR_OFFSET UNITYSDK_OFFSET(0x2052BDA0)
-#define UNITYENGINE_PROBUILDER_SHAPES_CUBE_REBUILDMESH_OFFSET UNITYSDK_OFFSET(0x2052B9D0)
+#define UNITYENGINE_PROBUILDER_SHAPES_CUBE_CCTOR_OFFSET UNITYSDK_OFFSET(0x21423360)
+#define UNITYENGINE_PROBUILDER_SHAPES_CUBE_COPYSHAPE_OFFSET UNITYSDK_OFFSET(0x21422F70)
+#define UNITYENGINE_PROBUILDER_SHAPES_CUBE_CTOR_OFFSET UNITYSDK_OFFSET(0x21423350)
+#define UNITYENGINE_PROBUILDER_SHAPES_CUBE_REBUILDMESH_OFFSET UNITYSDK_OFFSET(0x21422F80)
 
 namespace UnityEngine::ProBuilder::Shapes
 {
-	inline static constexpr unsigned int Cube_TypeDefinitionIndex = 45535;
+	inline static constexpr unsigned int Cube_TypeDefinitionIndex = 46363;
 
 	class Cube : public ::UnityEngine::ProBuilder::Shapes::Shape
 	{
 	public:
 		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_k_CubeVertices()
 		{
-			return (::Il2CppArray<::UnityEngine::Vector3>**)UnitySDK::FromName("UnityEngine.ProBuilder.Shapes", "Cube")->GetStaticField(0x69600);
+			return (::Il2CppArray<::UnityEngine::Vector3>**)UnitySDK::FromName("UnityEngine.ProBuilder.Shapes", "Cube")->GetStaticField(0x46450);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet_k_CubeTriangles()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder.Shapes", "Cube")->GetStaticField(0x69608);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder.Shapes", "Cube")->GetStaticField(0x46458);
 		}
 
 		::System::Void _ctor()

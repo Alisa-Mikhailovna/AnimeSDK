@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define GBCLFIPFEAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1687F810)
+#define GBCLFIPFEAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1737FB40)
 
-inline static constexpr unsigned int GBCLFIPFEAP_TypeDefinitionIndex = 58234;
+inline static constexpr unsigned int GBCLFIPFEAP_TypeDefinitionIndex = 59366;
 
 	class GBCLFIPFEAP
 	{

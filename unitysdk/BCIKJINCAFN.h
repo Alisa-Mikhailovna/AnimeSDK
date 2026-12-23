@@ -4,9 +4,9 @@
 class AJDCLALCDLJ;
 class LPHINGPIEAJ;
 
-#define BCIKJINCAFN_CTOR_OFFSET UNITYSDK_OFFSET(0x170A31B0)
+#define BCIKJINCAFN_CTOR_OFFSET UNITYSDK_OFFSET(0xBB0BB50)
 
-inline static constexpr unsigned int BCIKJINCAFN_TypeDefinitionIndex = 80057;
+inline static constexpr unsigned int BCIKJINCAFN_TypeDefinitionIndex = 81638;
 
 	class BCIKJINCAFN : public ::System::Object
 	{

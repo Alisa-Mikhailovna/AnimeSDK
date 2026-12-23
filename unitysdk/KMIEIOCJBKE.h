@@ -5,20 +5,20 @@ namespace RPG::Client { class LuaUIController; }
 namespace RPG::Client { class UIController; }
 namespace RPG::Client::Promises { class Promise; }
 
-#define KMIEIOCJBKE_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA4810)
-#define KMIEIOCJBKE_ONENTERBEGIN_OFFSET UNITYSDK_OFFSET(0xBDA4A30)
-#define KMIEIOCJBKE_ONEXITBEGIN_OFFSET UNITYSDK_OFFSET(0xBDA48C0)
-#define KMIEIOCJBKE__ONEXITBEGIN_B__1_0_OFFSET UNITYSDK_OFFSET(0xBDA4A80)
+#define KMIEIOCJBKE_CTOR_OFFSET UNITYSDK_OFFSET(0xC4AAAD0)
+#define KMIEIOCJBKE_ONENTERBEGIN_OFFSET UNITYSDK_OFFSET(0xC4AACF0)
+#define KMIEIOCJBKE_ONEXITBEGIN_OFFSET UNITYSDK_OFFSET(0xC4AAB80)
+#define KMIEIOCJBKE__ONEXITBEGIN_B__1_0_OFFSET UNITYSDK_OFFSET(0xC4AAD40)
 
-inline static constexpr unsigned int KMIEIOCJBKE_TypeDefinitionIndex = 66148;
+inline static constexpr unsigned int KMIEIOCJBKE_TypeDefinitionIndex = 67336;
 
 	class KMIEIOCJBKE : public ::HFACHPPOANI
 	{
 	public:
-		::RPG::Client::UIController* IBLBKLNHKLL; // 0x10
+		::RPG::Client::Promises::Promise* DBIFFNIBBDL; // 0x10
 		::RPG::Client::LuaUIController* BBELBMLHHBG; // 0x18
 		::RPG::Client::UIController* HKJLKMCDMGB; // 0x20
-		::RPG::Client::Promises::Promise* DBIFFNIBBDL; // 0x28
+		::RPG::Client::UIController* IBLBKLNHKLL; // 0x28
 		::System::Void _ctor(::RPG::Client::UIController* a1, ::RPG::Client::UIController* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::UIController*, ::RPG::Client::UIController*))((::PBYTE)hIl2Cpp + KMIEIOCJBKE_CTOR_OFFSET))(this, a1, a2);

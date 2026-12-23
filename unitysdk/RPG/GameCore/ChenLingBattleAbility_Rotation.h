@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BaseChenLingBattleValueGetter; }
 namespace RPG::GameCore { class ChenLingBattleAbility_Rotation; }
 namespace RPG::GameCore { class ChenLingBattleAnimEventConfig; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_ROTATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E791D70)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_ROTATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E791D80)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_ROTATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E791D20)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_ROTATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6409C0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_ROTATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6409D0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_ROTATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F640970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAbility_Rotation_TypeDefinitionIndex = 15907;
+	inline static constexpr unsigned int ChenLingBattleAbility_Rotation_TypeDefinitionIndex = 16277;
 
 	class ChenLingBattleAbility_Rotation : public ::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig
 	{

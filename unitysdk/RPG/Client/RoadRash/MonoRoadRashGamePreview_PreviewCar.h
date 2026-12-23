@@ -4,11 +4,11 @@
 namespace RPG::Client::RoadRash { class MonoRoadRashGamePreviewCar; }
 namespace RPG::Client::RoadRash { class MonoRoadRashGameRoad; }
 
-#define RPG_CLIENT_ROADRASH_MONOROADRASHGAMEPREVIEW_PREVIEWCAR_CTOR_OFFSET UNITYSDK_OFFSET(0xE98F940)
+#define RPG_CLIENT_ROADRASH_MONOROADRASHGAMEPREVIEW_PREVIEWCAR_CTOR_OFFSET UNITYSDK_OFFSET(0xF34CAE0)
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int MonoRoadRashGamePreview_PreviewCar_TypeDefinitionIndex = 78184;
+	inline static constexpr unsigned int MonoRoadRashGamePreview_PreviewCar_TypeDefinitionIndex = 79429;
 
 	class MonoRoadRashGamePreview_PreviewCar : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CRPRenderObjectFlag_TypeDefinitionIndex = 38444;
+	inline static constexpr unsigned int CRPRenderObjectFlag_TypeDefinitionIndex = 39104;
 
 	enum class CRPRenderObjectFlag : ::System::Int32
 	{

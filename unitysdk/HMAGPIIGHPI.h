@@ -3,10 +3,10 @@
 class NJKMPJGBNMK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HMAGPIIGHPI_CTOR_OFFSET UNITYSDK_OFFSET(0x16CD4330)
-#define HMAGPIIGHPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CD4360)
+#define HMAGPIIGHPI_CTOR_OFFSET UNITYSDK_OFFSET(0x17851890)
+#define HMAGPIIGHPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178518C0)
 
-inline static constexpr unsigned int HMAGPIIGHPI_TypeDefinitionIndex = 54020;
+inline static constexpr unsigned int HMAGPIIGHPI_TypeDefinitionIndex = 55149;
 
 	class HMAGPIIGHPI
 	{

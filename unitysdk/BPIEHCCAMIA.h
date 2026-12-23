@@ -6,19 +6,19 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class Coroutine; }
 
-#define BPIEHCCAMIA_CTOR_OFFSET UNITYSDK_OFFSET(0xCB46FC0)
-#define BPIEHCCAMIA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB47430)
-#define BPIEHCCAMIA_JKAILKNKMHO_OFFSET UNITYSDK_OFFSET(0xCB46FD0)
-#define BPIEHCCAMIA_LDLGJOOEOFM_OFFSET UNITYSDK_OFFSET(0xCB47350)
-#define BPIEHCCAMIA_MMAAGGPCFGL_OFFSET UNITYSDK_OFFSET(0xCB473B0)
+#define BPIEHCCAMIA_CTOR_OFFSET UNITYSDK_OFFSET(0xD15C560)
+#define BPIEHCCAMIA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD15CA10)
+#define BPIEHCCAMIA_JKAILKNKMHO_OFFSET UNITYSDK_OFFSET(0xD15C570)
+#define BPIEHCCAMIA_LDLGJOOEOFM_OFFSET UNITYSDK_OFFSET(0xD15C910)
+#define BPIEHCCAMIA_MMAAGGPCFGL_OFFSET UNITYSDK_OFFSET(0xD15C970)
 
-inline static constexpr unsigned int BPIEHCCAMIA_TypeDefinitionIndex = 62261;
+inline static constexpr unsigned int BPIEHCCAMIA_TypeDefinitionIndex = 63422;
 
 	class BPIEHCCAMIA : public ::System::Object
 	{
 	public:
-		::EOABGMGNKGA* CGJNMCLDIGO; // 0x10
-		::UnityEngine::Coroutine* CGAEACAKGMP; // 0x18
+		::UnityEngine::Coroutine* CGAEACAKGMP; // 0x10
+		::EOABGMGNKGA* CGJNMCLDIGO; // 0x18
 		::System::Void _ctor(::EOABGMGNKGA* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::EOABGMGNKGA*))((::PBYTE)hIl2Cpp + BPIEHCCAMIA_CTOR_OFFSET))(this, a1);

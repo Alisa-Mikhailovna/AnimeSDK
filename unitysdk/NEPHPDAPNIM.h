@@ -9,19 +9,19 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class ValueEvaluatorConfig; }
 namespace System { class String; }
 
-#define NEPHPDAPNIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4132B0)
-#define NEPHPDAPNIM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4132C0)
-#define NEPHPDAPNIM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E413280)
+#define NEPHPDAPNIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2A8680)
+#define NEPHPDAPNIM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2A8690)
+#define NEPHPDAPNIM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2A8650)
 
-inline static constexpr unsigned int NEPHPDAPNIM_TypeDefinitionIndex = 24682;
+inline static constexpr unsigned int NEPHPDAPNIM_TypeDefinitionIndex = 25332;
 
 	class NEPHPDAPNIM : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::ValueEvaluatorConfig* MNDFOPKBHKP; // 0x18
-		::Il2CppArray<::RPG::GameCore::JsonEnum*>* KGIDDABCHON; // 0x20
+		::Il2CppArray<::RPG::GameCore::JsonEnum*>* KGIDDABCHON; // 0x18
+		::Il2CppArray<::System::String*>* COIKNMHIEPK; // 0x20
 		::Il2CppArray<::RPG::GameCore::SkillType>* OOOPJAECBIN; // 0x28
-		::Il2CppArray<::System::String*>* COIKNMHIEPK; // 0x30
+		::RPG::GameCore::ValueEvaluatorConfig* MNDFOPKBHKP; // 0x30
 		::RPG::GameCore::RtSkillPropertyType ACHILGIPGKL; // 0x38
 		::System::Void _ctor()
 		{

@@ -7,12 +7,12 @@
 class CommonShipEngineController;
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_AIRSHIPSETENGINESTATECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3850E0)
-#define RPGTOOLS_TIMELINE_AIRSHIPSETENGINESTATECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF385280)
+#define RPGTOOLS_TIMELINE_AIRSHIPSETENGINESTATECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD58C90)
+#define RPGTOOLS_TIMELINE_AIRSHIPSETENGINESTATECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD58E30)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AirshipSetEngineStateClip_TypeDefinitionIndex = 48868;
+	inline static constexpr unsigned int AirshipSetEngineStateClip_TypeDefinitionIndex = 49717;
 
 	class AirshipSetEngineStateClip : public ::RPGTools::Timeline::CustomEventClip
 	{

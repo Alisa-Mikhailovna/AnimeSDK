@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournCollectionConfigRow; }
 
-#define RPG_GAMECORE_ROGUETOURNCOLLECTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC47B30)
-#define RPG_GAMECORE_ROGUETOURNCOLLECTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC47A20)
+#define RPG_GAMECORE_ROGUETOURNCOLLECTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAEED00)
+#define RPG_GAMECORE_ROGUETOURNCOLLECTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAEEBF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournCollectionConfigRow_TypeDefinitionIndex = 15149;
+	inline static constexpr unsigned int RogueTournCollectionConfigRow_TypeDefinitionIndex = 15517;
 
 	class RogueTournCollectionConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 PillarID; // 0x10
-		::RPG::GameCore::RogueTournCollectionExhibitionPropFloor Floor; // 0x14
+		::RPG::GameCore::RogueTournCollectionExhibitionPropFloor Floor; // 0x10
+		::System::UInt32 PillarID; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUETOURNCOLLECTIONCONFIGROW_CTOR_OFFSET))(this);

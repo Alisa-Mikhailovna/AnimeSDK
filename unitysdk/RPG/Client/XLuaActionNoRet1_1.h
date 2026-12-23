@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int XLuaActionNoRet1_1_TypeDefinitionIndex = 60687;
+	inline static constexpr unsigned int XLuaActionNoRet1_1_TypeDefinitionIndex = 61824;
 
 	template <typename T>
 	class XLuaActionNoRet1_1 : public ::System::MulticastDelegate

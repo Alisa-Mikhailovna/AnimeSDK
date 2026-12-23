@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int MGFHNKFNPJI_TypeDefinitionIndex = 45218;
+inline static constexpr unsigned int MGFHNKFNPJI_TypeDefinitionIndex = 45948;
 
 	class MGFHNKFNPJI : public ::System::Object
 	{

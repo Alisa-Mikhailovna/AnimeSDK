@@ -4,14 +4,13 @@
 namespace RPG::Client::B51Racing { class B51RacingNewPartHintDialogViewModel; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS18_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD1153A0)
-#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS18_1__ONCONFIRMCLICK_B__1_OFFSET UNITYSDK_OFFSET(0xD1153B0)
+#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS18_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD9B5450)
+#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS18_1__ONCONFIRMCLICK_B__1_OFFSET UNITYSDK_OFFSET(0xD9B5460)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingNewPartHintDialogControl___c__DisplayClass18_1_TypeDefinitionIndex = 84574;
+	inline static constexpr unsigned int B51RacingNewPartHintDialogControl___c__DisplayClass18_1_TypeDefinitionIndex = 87246;
 
-	template <typename T>
 	class B51RacingNewPartHintDialogControl___c__DisplayClass18_1 : public ::System::Object
 	{
 	public:

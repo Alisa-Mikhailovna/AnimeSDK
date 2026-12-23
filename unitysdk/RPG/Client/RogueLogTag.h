@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueLogTag_TypeDefinitionIndex = 69435;
+	inline static constexpr unsigned int RogueLogTag_TypeDefinitionIndex = 70636;
 
 	enum class RogueLogTag : ::System::Int32
 	{

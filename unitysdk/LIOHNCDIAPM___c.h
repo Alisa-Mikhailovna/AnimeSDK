@@ -4,18 +4,18 @@
 class LIOHNCDIAPM;
 namespace System { class Object; }
 
-#define LIOHNCDIAPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC947C0)
-#define LIOHNCDIAPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC94800)
-#define LIOHNCDIAPM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FC94810)
+#define LIOHNCDIAPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B74320)
+#define LIOHNCDIAPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B74360)
+#define LIOHNCDIAPM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B74370)
 
-inline static constexpr unsigned int LIOHNCDIAPM___c_TypeDefinitionIndex = 34300;
+inline static constexpr unsigned int LIOHNCDIAPM___c_TypeDefinitionIndex = 35058;
 
 	class LIOHNCDIAPM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37570);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1FBE0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CAMERASHAKETASK_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F34B0)
+#define CAMERASHAKETASK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3107E0)
 
-inline static constexpr unsigned int CameraShakeTask_TypeDefinitionIndex = 48271;
+inline static constexpr unsigned int CameraShakeTask_TypeDefinitionIndex = 49117;
 
 	class CameraShakeTask : public ::System::Object
 	{

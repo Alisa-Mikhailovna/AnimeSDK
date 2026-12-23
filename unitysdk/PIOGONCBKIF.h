@@ -5,19 +5,19 @@ class MEDGOLOBNJM;
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Text; }
 
-#define PIOGONCBKIF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB9D360)
-#define PIOGONCBKIF_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCB9D0C0)
-#define PIOGONCBKIF__ONBIND_OFFSET UNITYSDK_OFFSET(0xCB9CEB0)
+#define PIOGONCBKIF_CTOR_OFFSET UNITYSDK_OFFSET(0xD3BA6D0)
+#define PIOGONCBKIF_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xD3BA420)
+#define PIOGONCBKIF__ONBIND_OFFSET UNITYSDK_OFFSET(0xD3BA210)
 
-inline static constexpr unsigned int PIOGONCBKIF_TypeDefinitionIndex = 73307;
+inline static constexpr unsigned int PIOGONCBKIF_TypeDefinitionIndex = 74518;
 
 	class PIOGONCBKIF : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* FCLGOLCJBOE; // 0x60
 		::UnityEngine::UI::Text* CCOIIOCJIDI; // 0x68
 		::UnityEngine::Transform* BIIDDLHFPPG; // 0x70
-		::UnityEngine::Transform* AGOGNADGDNM; // 0x78
+		::UnityEngine::Transform* FCLGOLCJBOE; // 0x78
+		::UnityEngine::Transform* AGOGNADGDNM; // 0x80
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PIOGONCBKIF_CTOR_OFFSET))(this);

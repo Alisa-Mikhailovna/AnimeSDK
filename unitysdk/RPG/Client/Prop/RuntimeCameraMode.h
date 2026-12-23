@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RuntimeCameraMode_TypeDefinitionIndex = 81564;
+	inline static constexpr unsigned int RuntimeCameraMode_TypeDefinitionIndex = 83469;
 
 	enum class RuntimeCameraMode : ::System::Int32
 	{

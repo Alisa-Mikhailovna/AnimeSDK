@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimDanmuTrackAlignment_TypeDefinitionIndex = 18863;
+	inline static constexpr unsigned int FiveDimDanmuTrackAlignment_TypeDefinitionIndex = 19483;
 
 	enum class FiveDimDanmuTrackAlignment : ::System::Int32
 	{

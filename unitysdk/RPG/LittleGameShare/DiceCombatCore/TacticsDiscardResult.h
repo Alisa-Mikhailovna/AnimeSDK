@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int TacticsDiscardResult_TypeDefinitionIndex = 37447;
+	inline static constexpr unsigned int TacticsDiscardResult_TypeDefinitionIndex = 38107;
 
 	enum class TacticsDiscardResult : ::System::Byte
 	{

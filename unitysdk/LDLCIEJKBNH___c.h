@@ -5,23 +5,23 @@ namespace RPG::Client { class MonoEffect; }
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define LDLCIEJKBNH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBED1DA0)
-#define LDLCIEJKBNH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBED1DE0)
-#define LDLCIEJKBNH___C___COMPACTORDEREDSTATEFORKEY_B__27_0_OFFSET UNITYSDK_OFFSET(0xBED1DF0)
+#define LDLCIEJKBNH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC61E4C0)
+#define LDLCIEJKBNH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC61E500)
+#define LDLCIEJKBNH___C___COMPACTORDEREDSTATEFORKEY_B__27_0_OFFSET UNITYSDK_OFFSET(0xC61E510)
 
-inline static constexpr unsigned int LDLCIEJKBNH___c_TypeDefinitionIndex = 80548;
+inline static constexpr unsigned int LDLCIEJKBNH___c_TypeDefinitionIndex = 82129;
 
 	class LDLCIEJKBNH___c : public ::System::Object
 	{
 	public:
 		static ::System::Predicate_1<::RPG::Client::MonoEffect*>** StaticGet___9__27_0()
 		{
-			return (::System::Predicate_1<::RPG::Client::MonoEffect*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55E20);
+			return (::System::Predicate_1<::RPG::Client::MonoEffect*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F0A0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55E28);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F0A8);
 		}
 
 		static ::System::Void _cctor()

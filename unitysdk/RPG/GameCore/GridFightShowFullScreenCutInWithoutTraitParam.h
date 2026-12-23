@@ -5,22 +5,23 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTSHOWFULLSCREENCUTINWITHOUTTRAITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF1D9200)
-#define RPG_GAMECORE_GRIDFIGHTSHOWFULLSCREENCUTINWITHOUTTRAITPARAM_GET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xF1D91E0)
-#define RPG_GAMECORE_GRIDFIGHTSHOWFULLSCREENCUTINWITHOUTTRAITPARAM_SET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xF1D91F0)
+#define RPG_GAMECORE_GRIDFIGHTSHOWFULLSCREENCUTINWITHOUTTRAITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFB57500)
+#define RPG_GAMECORE_GRIDFIGHTSHOWFULLSCREENCUTINWITHOUTTRAITPARAM_GET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xFB574E0)
+#define RPG_GAMECORE_GRIDFIGHTSHOWFULLSCREENCUTINWITHOUTTRAITPARAM_SET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xFB574F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightShowFullScreenCutInWithoutTraitParam_TypeDefinitionIndex = 59390;
+	inline static constexpr unsigned int GridFightShowFullScreenCutInWithoutTraitParam_TypeDefinitionIndex = 60524;
 
 	class GridFightShowFullScreenCutInWithoutTraitParam : public ::System::Object
 	{
 	public:
-		::System::String* ImagePath; // 0x10
-		::System::String* _IconPath_k__BackingField; // 0x18
-		::RPG::Client::TextID TitleTextID; // 0x20
-		::System::Int32 Quality; // 0x30
-		::System::Nullable_1<::System::Single> OverrideDelayFadeOutTime; // 0x34
+		::System::String* _IconPath_k__BackingField; // 0x10
+		::System::String* ImagePath; // 0x18
+		::System::Int32 Quality; // 0x20
+		::System::Nullable_1<::System::Single> OverrideDelayFadeOutTime; // 0x24
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID TitleTextID; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTSHOWFULLSCREENCUTINWITHOUTTRAITPARAM_CTOR_OFFSET))(this);

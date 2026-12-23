@@ -4,9 +4,9 @@
 namespace RPG::GameCore::Match3 { class Match3EnvActionConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IAAICFLEJMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCAC50)
+#define IAAICFLEJMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3D850)
 
-inline static constexpr unsigned int IAAICFLEJMH_TypeDefinitionIndex = 43212;
+inline static constexpr unsigned int IAAICFLEJMH_TypeDefinitionIndex = 43860;
 
 	class IAAICFLEJMH : public ::System::Object
 	{

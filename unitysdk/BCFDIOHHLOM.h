@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define BCFDIOHHLOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1709EC50)
+#define BCFDIOHHLOM_CTOR_OFFSET UNITYSDK_OFFSET(0xBB07220)
 
-inline static constexpr unsigned int BCFDIOHHLOM_TypeDefinitionIndex = 58769;
+inline static constexpr unsigned int BCFDIOHHLOM_TypeDefinitionIndex = 59900;
 
 	class BCFDIOHHLOM : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace AK::Wwise { class AuxBus; }
 
-#define AKEARLYREFLECTIONS_CTOR_OFFSET UNITYSDK_OFFSET(0x2083EAA0)
-#define AKEARLYREFLECTIONS_ONENABLE_OFFSET UNITYSDK_OFFSET(0x2083E930)
-#define AKEARLYREFLECTIONS_SETEARLYREFLECTIONSVOLUME_OFFSET UNITYSDK_OFFSET(0x2083EA00)
+#define AKEARLYREFLECTIONS_CTOR_OFFSET UNITYSDK_OFFSET(0x21735760)
+#define AKEARLYREFLECTIONS_ONENABLE_OFFSET UNITYSDK_OFFSET(0x217355F0)
+#define AKEARLYREFLECTIONS_SETEARLYREFLECTIONSVOLUME_OFFSET UNITYSDK_OFFSET(0x217356C0)
 
-inline static constexpr unsigned int AkEarlyReflections_TypeDefinitionIndex = 45990;
+inline static constexpr unsigned int AkEarlyReflections_TypeDefinitionIndex = 46818;
 
 	class AkEarlyReflections : public ::UnityEngine::MonoBehaviour
 	{

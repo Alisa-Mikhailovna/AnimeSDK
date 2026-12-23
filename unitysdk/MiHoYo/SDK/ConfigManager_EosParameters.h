@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class EOSParametersModel; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_CONFIGMANAGER_EOSPARAMETERS_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDE5170)
+#define MIHOYO_SDK_CONFIGMANAGER_EOSPARAMETERS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC03F10)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfigManager_EosParameters_TypeDefinitionIndex = 8218;
+	inline static constexpr unsigned int ConfigManager_EosParameters_TypeDefinitionIndex = 8265;
 
 	class ConfigManager_EosParameters : public ::System::Object
 	{

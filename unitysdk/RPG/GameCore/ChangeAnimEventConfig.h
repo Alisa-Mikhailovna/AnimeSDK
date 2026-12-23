@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ChangeAnimEventConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHANGEANIMEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7755F0)
-#define RPG_GAMECORE_CHANGEANIMEVENTCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E775630)
-#define RPG_GAMECORE_CHANGEANIMEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E775590)
+#define RPG_GAMECORE_CHANGEANIMEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6241D0)
+#define RPG_GAMECORE_CHANGEANIMEVENTCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F624210)
+#define RPG_GAMECORE_CHANGEANIMEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F624170)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChangeAnimEventConfig_TypeDefinitionIndex = 23307;
+	inline static constexpr unsigned int ChangeAnimEventConfig_TypeDefinitionIndex = 23955;
 
 	class ChangeAnimEventConfig : public ::RPG::GameCore::TaskConfig
 	{

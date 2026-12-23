@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_ObjectInfo_TypeDefinitionIndex = 41478;
+	inline static constexpr unsigned int HAPI_ObjectInfo_TypeDefinitionIndex = 42136;
 
 	struct alignas(4) HAPI_ObjectInfo
 	{

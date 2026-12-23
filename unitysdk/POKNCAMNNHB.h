@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetStanceCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define POKNCAMNNHB_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA4210)
-#define POKNCAMNNHB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA4240)
+#define POKNCAMNNHB_CTOR_OFFSET UNITYSDK_OFFSET(0xD4CFF30)
+#define POKNCAMNNHB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4CFF60)
 
-inline static constexpr unsigned int POKNCAMNNHB_TypeDefinitionIndex = 56764;
+inline static constexpr unsigned int POKNCAMNNHB_TypeDefinitionIndex = 57893;
 
 	class POKNCAMNNHB
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ProjectileMoveBehavior_TypeDefinitionIndex = 15809;
+	inline static constexpr unsigned int ProjectileMoveBehavior_TypeDefinitionIndex = 16179;
 
 	enum class ProjectileMoveBehavior : ::System::Int32
 	{

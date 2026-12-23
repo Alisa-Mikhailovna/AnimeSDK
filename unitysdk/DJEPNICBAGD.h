@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define DJEPNICBAGD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEFAC70)
+#define DJEPNICBAGD_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED741B0)
 
-inline static constexpr unsigned int DJEPNICBAGD_TypeDefinitionIndex = 25469;
+inline static constexpr unsigned int DJEPNICBAGD_TypeDefinitionIndex = 26127;
 
 	class DJEPNICBAGD : public ::System::Attribute
 	{

@@ -4,18 +4,18 @@
 class GNEBIBDMKHP;
 namespace System { class Object; }
 
-#define GNEBIBDMKHP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7ED290)
-#define GNEBIBDMKHP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7ED2D0)
-#define GNEBIBDMKHP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F7ED2E0)
+#define GNEBIBDMKHP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206BDDE0)
+#define GNEBIBDMKHP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206BDE20)
+#define GNEBIBDMKHP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x206BDE30)
 
-inline static constexpr unsigned int GNEBIBDMKHP___c_TypeDefinitionIndex = 33186;
+inline static constexpr unsigned int GNEBIBDMKHP___c_TypeDefinitionIndex = 33944;
 
 	class GNEBIBDMKHP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19AF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53D0);
 		}
 
 		static ::System::Void _cctor()

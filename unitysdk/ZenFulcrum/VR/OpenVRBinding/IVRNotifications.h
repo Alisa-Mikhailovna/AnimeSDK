@@ -5,7 +5,7 @@ namespace ZenFulcrum::VR::OpenVRBinding { class IVRNotifications__RemoveNotifica
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int IVRNotifications_TypeDefinitionIndex = 40088;
+	inline static constexpr unsigned int IVRNotifications_TypeDefinitionIndex = 40747;
 
 	struct alignas(8) IVRNotifications
 	{

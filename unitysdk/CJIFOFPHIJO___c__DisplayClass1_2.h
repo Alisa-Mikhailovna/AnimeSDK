@@ -4,12 +4,11 @@
 namespace Proto { class Item; }
 namespace System { class Object; }
 
-#define CJIFOFPHIJO___C__DISPLAYCLASS1_2_CTOR_OFFSET UNITYSDK_OFFSET(0xDB894F0)
-#define CJIFOFPHIJO___C__DISPLAYCLASS1_2__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0xDB89740)
+#define CJIFOFPHIJO___C__DISPLAYCLASS1_2_CTOR_OFFSET UNITYSDK_OFFSET(0xE5875A0)
+#define CJIFOFPHIJO___C__DISPLAYCLASS1_2__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0xE5877F0)
 
-inline static constexpr unsigned int CJIFOFPHIJO___c__DisplayClass1_2_TypeDefinitionIndex = 77284;
+inline static constexpr unsigned int CJIFOFPHIJO___c__DisplayClass1_2_TypeDefinitionIndex = 78528;
 
-	template <typename T1, typename T2>
 	class CJIFOFPHIJO___c__DisplayClass1_2 : public ::System::Object
 	{
 	public:

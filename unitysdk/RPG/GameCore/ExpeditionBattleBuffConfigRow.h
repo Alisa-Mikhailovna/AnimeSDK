@@ -5,22 +5,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ExpeditionBattleBuffConfigRow; }
 
-#define RPG_GAMECORE_EXPEDITIONBATTLEBUFFCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E89ACC0)
-#define RPG_GAMECORE_EXPEDITIONBATTLEBUFFCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E89AA50)
+#define RPG_GAMECORE_EXPEDITIONBATTLEBUFFCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F72FAB0)
+#define RPG_GAMECORE_EXPEDITIONBATTLEBUFFCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F72F840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionBattleBuffConfigRow_TypeDefinitionIndex = 11499;
+	inline static constexpr unsigned int ExpeditionBattleBuffConfigRow_TypeDefinitionIndex = 11862;
 
 	class ExpeditionBattleBuffConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt64 BuffRank; // 0x10
-		::RPG::Client::TextID BuffDataDesc; // 0x18
-		::System::Boolean BuffDataIsPercentage; // 0x28
-		::System::Byte _padding0[0x3];
-		::System::UInt32 MazeBuffID; // 0x2C
-		::System::UInt32 ID; // 0x30
+		::System::UInt32 ID; // 0x10
+		::System::UInt32 MazeBuffID; // 0x14
+		::System::Boolean BuffDataIsPercentage; // 0x18
+		::System::Byte _padding0[0x7];
+		::RPG::Client::TextID BuffDataDesc; // 0x20
+		::System::UInt64 BuffRank; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_EXPEDITIONBATTLEBUFFCONFIGROW_CTOR_OFFSET))(this);

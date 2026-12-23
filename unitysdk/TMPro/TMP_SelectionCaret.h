@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/UI/MaskableGraphic.h"
 #include "unitysdk/UnityEngine/Rect.h"
 
-#define TMPRO_TMP_SELECTIONCARET_CTOR_OFFSET UNITYSDK_OFFSET(0x205CF610)
-#define TMPRO_TMP_SELECTIONCARET_CULL_OFFSET UNITYSDK_OFFSET(0x205CF550)
-#define TMPRO_TMP_SELECTIONCARET_UPDATEGEOMETRY_OFFSET UNITYSDK_OFFSET(0x205CF600)
+#define TMPRO_TMP_SELECTIONCARET_CTOR_OFFSET UNITYSDK_OFFSET(0x214C6E40)
+#define TMPRO_TMP_SELECTIONCARET_CULL_OFFSET UNITYSDK_OFFSET(0x214C6D80)
+#define TMPRO_TMP_SELECTIONCARET_UPDATEGEOMETRY_OFFSET UNITYSDK_OFFSET(0x214C6E30)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_SelectionCaret_TypeDefinitionIndex = 45703;
+	inline static constexpr unsigned int TMP_SelectionCaret_TypeDefinitionIndex = 46531;
 
 	class TMP_SelectionCaret : public ::UnityEngine::UI::MaskableGraphic
 	{

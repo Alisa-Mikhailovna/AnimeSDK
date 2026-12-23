@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TeamBoostCheck; }
 
-#define DKODGNPOGNC_CTOR_OFFSET UNITYSDK_OFFSET(0xFFF1F80)
-#define DKODGNPOGNC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFFF1F90)
-#define DKODGNPOGNC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFF1FD0)
-#define DKODGNPOGNC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xFFF2020)
-#define DKODGNPOGNC_TICK_OFFSET UNITYSDK_OFFSET(0xFFF2070)
+#define DKODGNPOGNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1165EFB0)
+#define DKODGNPOGNC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1165EFC0)
+#define DKODGNPOGNC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1165F000)
+#define DKODGNPOGNC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1165F050)
+#define DKODGNPOGNC_TICK_OFFSET UNITYSDK_OFFSET(0x1165F0A0)
 
-inline static constexpr unsigned int DKODGNPOGNC_TypeDefinitionIndex = 60032;
+inline static constexpr unsigned int DKODGNPOGNC_TypeDefinitionIndex = 61168;
 
 	class DKODGNPOGNC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TeamBoostCheck* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TeamBoostCheck* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TeamBoostCheck* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TeamBoostCheck*))((::PBYTE)hIl2Cpp + DKODGNPOGNC_CTOR_OFFSET))(this, a1, a2);

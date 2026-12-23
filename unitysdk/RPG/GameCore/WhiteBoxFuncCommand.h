@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class WhiteBoxFuncCommand; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WHITEBOXFUNCCOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB9CC0)
-#define RPG_GAMECORE_WHITEBOXFUNCCOMMAND_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB9D00)
-#define RPG_GAMECORE_WHITEBOXFUNCCOMMAND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB9C60)
+#define RPG_GAMECORE_WHITEBOXFUNCCOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD63C30)
+#define RPG_GAMECORE_WHITEBOXFUNCCOMMAND_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD63C70)
+#define RPG_GAMECORE_WHITEBOXFUNCCOMMAND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD63BD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WhiteBoxFuncCommand_TypeDefinitionIndex = 23237;
+	inline static constexpr unsigned int WhiteBoxFuncCommand_TypeDefinitionIndex = 23885;
 
 	class WhiteBoxFuncCommand : public ::RPG::GameCore::TaskConfig
 	{

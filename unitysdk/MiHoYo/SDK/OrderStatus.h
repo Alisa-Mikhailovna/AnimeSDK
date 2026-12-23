@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int OrderStatus_TypeDefinitionIndex = 8110;
+	inline static constexpr unsigned int OrderStatus_TypeDefinitionIndex = 8154;
 
 	enum class OrderStatus : ::System::Int32
 	{

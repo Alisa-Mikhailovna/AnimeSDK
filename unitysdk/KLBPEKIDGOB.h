@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByRegionEraState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KLBPEKIDGOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBD2A040)
-#define KLBPEKIDGOB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBD2A070)
+#define KLBPEKIDGOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC42BA40)
+#define KLBPEKIDGOB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC42BA70)
 
-inline static constexpr unsigned int KLBPEKIDGOB_TypeDefinitionIndex = 53903;
+inline static constexpr unsigned int KLBPEKIDGOB_TypeDefinitionIndex = 55032;
 
 	class KLBPEKIDGOB
 	{

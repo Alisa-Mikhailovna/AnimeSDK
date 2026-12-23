@@ -4,7 +4,7 @@
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int SpeedEffectPartOffset_TypeDefinitionIndex = 78209;
+	inline static constexpr unsigned int SpeedEffectPartOffset_TypeDefinitionIndex = 79454;
 
 	struct alignas(4) SpeedEffectPartOffset
 	{

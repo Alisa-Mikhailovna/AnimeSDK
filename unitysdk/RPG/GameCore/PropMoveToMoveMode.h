@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropMoveToMoveMode_TypeDefinitionIndex = 25039;
+	inline static constexpr unsigned int PropMoveToMoveMode_TypeDefinitionIndex = 25694;
 
 	enum class PropMoveToMoveMode : ::System::Int32
 	{

@@ -3,8 +3,8 @@
 #include "unitysdk/System/Net/NetworkInformation/Win32_FIXED_INFO.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_NET_NETWORKINFORMATION_WIN32NETWORKINTERFACE_GETNETWORKPARAMS_OFFSET UNITYSDK_OFFSET(0x20320F70)
-#define SYSTEM_NET_NETWORKINFORMATION_WIN32NETWORKINTERFACE_GET_FIXEDINFO_OFFSET UNITYSDK_OFFSET(0x20320B80)
+#define SYSTEM_NET_NETWORKINFORMATION_WIN32NETWORKINTERFACE_GETNETWORKPARAMS_OFFSET UNITYSDK_OFFSET(0x2121BD70)
+#define SYSTEM_NET_NETWORKINFORMATION_WIN32NETWORKINTERFACE_GET_FIXEDINFO_OFFSET UNITYSDK_OFFSET(0x2121B980)
 
 namespace System::Net::NetworkInformation
 {
@@ -15,12 +15,12 @@ namespace System::Net::NetworkInformation
 	public:
 		static ::System::Net::NetworkInformation::Win32_FIXED_INFO* StaticGet_fixedInfo()
 		{
-			return (::System::Net::NetworkInformation::Win32_FIXED_INFO*)UnitySDK::FromName("System.Net.NetworkInformation", "Win32NetworkInterface")->GetStaticField(0x33060);
+			return (::System::Net::NetworkInformation::Win32_FIXED_INFO*)UnitySDK::FromName("System.Net.NetworkInformation", "Win32NetworkInterface")->GetStaticField(0x45200);
 		}
 
 		static ::System::Boolean* StaticGet_initialized()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("System.Net.NetworkInformation", "Win32NetworkInterface")->GetStaticField(0xAD00);
+			return (::System::Boolean*)UnitySDK::FromName("System.Net.NetworkInformation", "Win32NetworkInterface")->GetStaticField(0xFE80);
 		}
 
 		static ::System::Int32 GetNetworkParams(::System::IntPtr a1, ::System::Int32 a2)

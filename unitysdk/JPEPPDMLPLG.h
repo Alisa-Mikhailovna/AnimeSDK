@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JPEPPDMLPLG_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE8720)
+#define JPEPPDMLPLG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D9CA0)
 
-inline static constexpr unsigned int JPEPPDMLPLG_TypeDefinitionIndex = 55553;
+inline static constexpr unsigned int JPEPPDMLPLG_TypeDefinitionIndex = 56682;
 
 	class JPEPPDMLPLG : public ::System::Object
 	{

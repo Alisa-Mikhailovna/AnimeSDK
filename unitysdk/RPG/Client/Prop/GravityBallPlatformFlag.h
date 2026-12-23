@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_PROP_GRAVITYBALLPLATFORMFLAG_CTOR_OFFSET UNITYSDK_OFFSET(0xE751C60)
+#define RPG_CLIENT_PROP_GRAVITYBALLPLATFORMFLAG_CTOR_OFFSET UNITYSDK_OFFSET(0xF107DE0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int GravityBallPlatformFlag_TypeDefinitionIndex = 81327;
+	inline static constexpr unsigned int GravityBallPlatformFlag_TypeDefinitionIndex = 83232;
 
 	class GravityBallPlatformFlag : public ::UnityEngine::MonoBehaviour
 	{

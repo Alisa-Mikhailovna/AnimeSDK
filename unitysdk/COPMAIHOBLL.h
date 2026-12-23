@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DronesSwitchDynamicCollider; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define COPMAIHOBLL_CTOR_OFFSET UNITYSDK_OFFSET(0xE61AA40)
-#define COPMAIHOBLL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE61AA70)
+#define COPMAIHOBLL_CTOR_OFFSET UNITYSDK_OFFSET(0xF2FD060)
+#define COPMAIHOBLL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF2FD090)
 
-inline static constexpr unsigned int COPMAIHOBLL_TypeDefinitionIndex = 59331;
+inline static constexpr unsigned int COPMAIHOBLL_TypeDefinitionIndex = 60465;
 
 	class COPMAIHOBLL
 	{

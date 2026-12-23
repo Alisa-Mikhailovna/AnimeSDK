@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_CONTEXTCLICKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2075EAA0)
+#define UNITYENGINE_UIELEMENTS_CONTEXTCLICKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x216558E0)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int ContextClickEvent_TypeDefinitionIndex = 5971;
+	inline static constexpr unsigned int ContextClickEvent_TypeDefinitionIndex = 5984;
 
 	class ContextClickEvent
 	{

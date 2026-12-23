@@ -5,25 +5,25 @@ namespace RPG::Client { class RogueGambleGroupData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ROGUEGAMBLEBASEFUNC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9BBCF0)
-#define RPG_CLIENT_ROGUEGAMBLEBASEFUNC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9BBD30)
-#define RPG_CLIENT_ROGUEGAMBLEBASEFUNC___C___SORTGROUPDATALIST_B__12_0_OFFSET UNITYSDK_OFFSET(0xE9BBD40)
+#define RPG_CLIENT_ROGUEGAMBLEBASEFUNC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF3790B0)
+#define RPG_CLIENT_ROGUEGAMBLEBASEFUNC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF3790F0)
+#define RPG_CLIENT_ROGUEGAMBLEBASEFUNC___C___SORTGROUPDATALIST_B__12_0_OFFSET UNITYSDK_OFFSET(0xF379100)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueGambleBaseFunc___c_TypeDefinitionIndex = 69176;
+	inline static constexpr unsigned int RogueGambleBaseFunc___c_TypeDefinitionIndex = 70377;
 
 	class RogueGambleBaseFunc___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::RogueGambleGroupData*>** StaticGet___9__12_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::RogueGambleGroupData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D180);
+			return (::System::Comparison_1<::RPG::Client::RogueGambleGroupData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D140);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D188);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D148);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleCanvasPass_TypeDefinitionIndex = 6029;
+	inline static constexpr unsigned int ParticleCanvasPass_TypeDefinitionIndex = 6042;
 
 	enum class ParticleCanvasPass : ::System::Byte
 	{

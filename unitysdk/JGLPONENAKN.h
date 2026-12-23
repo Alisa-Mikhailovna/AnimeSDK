@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define JGLPONENAKN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE3A1E0)
-#define JGLPONENAKN_GET_CONSTKEY_OFFSET UNITYSDK_OFFSET(0x1DE3A260)
+#define JGLPONENAKN_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA1BB0)
+#define JGLPONENAKN_GET_CONSTKEY_OFFSET UNITYSDK_OFFSET(0x1ECA1C30)
 
-inline static constexpr unsigned int JGLPONENAKN_TypeDefinitionIndex = 44947;
+inline static constexpr unsigned int JGLPONENAKN_TypeDefinitionIndex = 45670;
 
 	class JGLPONENAKN : public ::System::Attribute
 	{

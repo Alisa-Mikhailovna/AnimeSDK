@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ADVENTUREABILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C5360)
-#define RPG_GAMECORE_ADVENTUREABILITYCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5C5370)
-#define RPG_GAMECORE_ADVENTUREABILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5C5330)
+#define RPG_GAMECORE_ADVENTUREABILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F470E50)
+#define RPG_GAMECORE_ADVENTUREABILITYCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F470E60)
+#define RPG_GAMECORE_ADVENTUREABILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F470E20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureAbilityConfig_TypeDefinitionIndex = 17593;
+	inline static constexpr unsigned int AdventureAbilityConfig_TypeDefinitionIndex = 18212;
 
 	class AdventureAbilityConfig : public ::RPG::GameCore::AbilityConfig
 	{

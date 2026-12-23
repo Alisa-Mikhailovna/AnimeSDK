@@ -6,19 +6,19 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightItemFrameInfo; }
 namespace RPG::Client { class GridFightTemplateEquipTraitEffect; }
 
-#define LDLLJHAEPKK_CCTOR_OFFSET UNITYSDK_OFFSET(0xBED2710)
-#define LDLLJHAEPKK_CTOR_OFFSET UNITYSDK_OFFSET(0xBED2300)
-#define LDLLJHAEPKK_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xBED2310)
-#define LDLLJHAEPKK_JIPEELKDLPD_OFFSET UNITYSDK_OFFSET(0xBED2670)
+#define LDLLJHAEPKK_CCTOR_OFFSET UNITYSDK_OFFSET(0xC61EE30)
+#define LDLLJHAEPKK_CTOR_OFFSET UNITYSDK_OFFSET(0xC61EA20)
+#define LDLLJHAEPKK_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xC61EA30)
+#define LDLLJHAEPKK_JIPEELKDLPD_OFFSET UNITYSDK_OFFSET(0xC61ED90)
 
-inline static constexpr unsigned int LDLLJHAEPKK_TypeDefinitionIndex = 66517;
+inline static constexpr unsigned int LDLLJHAEPKK_TypeDefinitionIndex = 67709;
 
 	class LDLLJHAEPKK : public ::NFCBKEDMBPA
 	{
 	public:
 		static ::LDLLJHAEPKK** StaticGet_FMJPMFEDIJL()
 		{
-			return (::LDLLJHAEPKK**)UnitySDK::FromName("", "LDLLJHAEPKK")->GetStaticField(0x55E30);
+			return (::LDLLJHAEPKK**)UnitySDK::FromName("", "LDLLJHAEPKK")->GetStaticField(0x5F1D0);
 		}
 
 		// static const ::System::String* GKOGGAKOBDK; // 0x0

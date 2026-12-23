@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RelateTimeRewindTargetMaterial; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NLPKEDLGOJB_CTOR_OFFSET UNITYSDK_OFFSET(0xC561580)
-#define NLPKEDLGOJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5615B0)
+#define NLPKEDLGOJB_CTOR_OFFSET UNITYSDK_OFFSET(0xCD15A30)
+#define NLPKEDLGOJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD15A60)
 
-inline static constexpr unsigned int NLPKEDLGOJB_TypeDefinitionIndex = 54546;
+inline static constexpr unsigned int NLPKEDLGOJB_TypeDefinitionIndex = 55675;
 
 	class NLPKEDLGOJB
 	{

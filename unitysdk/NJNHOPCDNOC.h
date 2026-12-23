@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 class NOOHPODHIAA;
 
-#define NJNHOPCDNOC_FBOFBLKBHOH_OFFSET UNITYSDK_OFFSET(0xC50A940)
+#define NJNHOPCDNOC_FBOFBLKBHOH_OFFSET UNITYSDK_OFFSET(0xCCB8A90)
 
-inline static constexpr unsigned int NJNHOPCDNOC_TypeDefinitionIndex = 79354;
+inline static constexpr unsigned int NJNHOPCDNOC_TypeDefinitionIndex = 80599;
 
 	class NJNHOPCDNOC : public ::System::Object
 	{

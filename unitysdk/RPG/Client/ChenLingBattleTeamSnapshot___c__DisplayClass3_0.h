@@ -4,12 +4,12 @@
 class DKEFAMNAFAK;
 namespace RPG::Client::ChenLingBattle { class Policy; }
 
-#define RPG_CLIENT_CHENLINGBATTLETEAMSNAPSHOT___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3D9830)
-#define RPG_CLIENT_CHENLINGBATTLETEAMSNAPSHOT___C__DISPLAYCLASS3_0__ATTACHPOLICYSKILLS_B__0_OFFSET UNITYSDK_OFFSET(0xD3DAFA0)
+#define RPG_CLIENT_CHENLINGBATTLETEAMSNAPSHOT___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDCC62C0)
+#define RPG_CLIENT_CHENLINGBATTLETEAMSNAPSHOT___C__DISPLAYCLASS3_0__ATTACHPOLICYSKILLS_B__0_OFFSET UNITYSDK_OFFSET(0xDCC7A30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChenLingBattleTeamSnapshot___c__DisplayClass3_0_TypeDefinitionIndex = 62820;
+	inline static constexpr unsigned int ChenLingBattleTeamSnapshot___c__DisplayClass3_0_TypeDefinitionIndex = 63996;
 
 	class ChenLingBattleTeamSnapshot___c__DisplayClass3_0 : public ::System::Object
 	{

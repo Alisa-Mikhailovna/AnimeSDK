@@ -4,11 +4,11 @@
 namespace RPG::Client::LittleGame { class PresetConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LITTLEGAME_PLACEMENTGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCD20)
+#define RPG_CLIENT_LITTLEGAME_PLACEMENTGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA272A0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int PlacementGroupConfig_TypeDefinitionIndex = 43301;
+	inline static constexpr unsigned int PlacementGroupConfig_TypeDefinitionIndex = 43949;
 
 	class PlacementGroupConfig : public ::RPG::Client::LittleGame::WeightConfig
 	{

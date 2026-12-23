@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinCaseBoardAvatarType_TypeDefinitionIndex = 10557;
+	inline static constexpr unsigned int FateRinCaseBoardAvatarType_TypeDefinitionIndex = 10848;
 
 	enum class FateRinCaseBoardAvatarType : ::System::Int32
 	{

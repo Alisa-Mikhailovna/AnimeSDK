@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int OpenWorldCullingPauseReason_TypeDefinitionIndex = 75896;
+	inline static constexpr unsigned int OpenWorldCullingPauseReason_TypeDefinitionIndex = 77128;
 
 	enum class OpenWorldCullingPauseReason : ::System::Int32
 	{

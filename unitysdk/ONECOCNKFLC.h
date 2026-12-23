@@ -3,10 +3,10 @@
 class CMCFPEBEHPK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ONECOCNKFLC_CTOR_OFFSET UNITYSDK_OFFSET(0xC84DE20)
-#define ONECOCNKFLC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC84DE50)
+#define ONECOCNKFLC_CTOR_OFFSET UNITYSDK_OFFSET(0xD051720)
+#define ONECOCNKFLC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD051750)
 
-inline static constexpr unsigned int ONECOCNKFLC_TypeDefinitionIndex = 53998;
+inline static constexpr unsigned int ONECOCNKFLC_TypeDefinitionIndex = 55127;
 
 	class ONECOCNKFLC
 	{

@@ -4,11 +4,11 @@
 namespace RPG::Client { class GridFightRole; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTROLEAUTOSELLEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDC4C080)
+#define RPG_CLIENT_GRIDFIGHTROLEAUTOSELLEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE5EC940)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRoleAutoSellEvent_TypeDefinitionIndex = 66848;
+	inline static constexpr unsigned int GridFightRoleAutoSellEvent_TypeDefinitionIndex = 68041;
 
 	class GridFightRoleAutoSellEvent : public ::System::Object
 	{

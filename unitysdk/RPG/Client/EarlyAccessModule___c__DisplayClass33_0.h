@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class EarlyAccessContent; }
 
-#define RPG_CLIENT_EARLYACCESSMODULE___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD6CEDC0)
-#define RPG_CLIENT_EARLYACCESSMODULE___C__DISPLAYCLASS33_0___GETCONTENT_B__0_OFFSET UNITYSDK_OFFSET(0xD6CF930)
+#define RPG_CLIENT_EARLYACCESSMODULE___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE063CB0)
+#define RPG_CLIENT_EARLYACCESSMODULE___C__DISPLAYCLASS33_0___GETCONTENT_B__0_OFFSET UNITYSDK_OFFSET(0xE064830)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EarlyAccessModule___c__DisplayClass33_0_TypeDefinitionIndex = 65093;
+	inline static constexpr unsigned int EarlyAccessModule___c__DisplayClass33_0_TypeDefinitionIndex = 66277;
 
 	class EarlyAccessModule___c__DisplayClass33_0 : public ::System::Object
 	{

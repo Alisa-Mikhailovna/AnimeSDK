@@ -6,11 +6,11 @@
 #include "unitysdk/RPG/MVector2.h"
 namespace MessagePack { class MessagePackSerializerOptions; }
 
-#define DOCHMPOABII_CTOR_OFFSET UNITYSDK_OFFSET(0x1D77B890)
-#define DOCHMPOABII_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D77B550)
-#define DOCHMPOABII_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D77B480)
+#define DOCHMPOABII_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BE900)
+#define DOCHMPOABII_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E5BE5C0)
+#define DOCHMPOABII_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E5BE4F0)
 
-inline static constexpr unsigned int DOCHMPOABII_TypeDefinitionIndex = 38134;
+inline static constexpr unsigned int DOCHMPOABII_TypeDefinitionIndex = 38794;
 
 	class DOCHMPOABII : public ::System::Object
 	{

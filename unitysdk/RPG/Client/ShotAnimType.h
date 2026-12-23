@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ShotAnimType_TypeDefinitionIndex = 71603;
+	inline static constexpr unsigned int ShotAnimType_TypeDefinitionIndex = 72809;
 
 	enum class ShotAnimType : ::System::Int32
 	{

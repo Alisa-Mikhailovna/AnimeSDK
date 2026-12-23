@@ -4,17 +4,17 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define NDNBAKIOMIC_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DC810)
-#define NDNBAKIOMIC_GET_STRINGPARAMS_OFFSET UNITYSDK_OFFSET(0xC3DC800)
-#define NDNBAKIOMIC_GET_UINTPARAMS_OFFSET UNITYSDK_OFFSET(0xC3DC7F0)
+#define NDNBAKIOMIC_CTOR_OFFSET UNITYSDK_OFFSET(0xCBCECE0)
+#define NDNBAKIOMIC_GET_STRINGPARAMS_OFFSET UNITYSDK_OFFSET(0xCBCECD0)
+#define NDNBAKIOMIC_GET_UINTPARAMS_OFFSET UNITYSDK_OFFSET(0xCBCECC0)
 
-inline static constexpr unsigned int NDNBAKIOMIC_TypeDefinitionIndex = 65800;
+inline static constexpr unsigned int NDNBAKIOMIC_TypeDefinitionIndex = 66988;
 
 	class NDNBAKIOMIC : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>* _UintParams_k__BackingField; // 0x10
-		::System::Collections::Generic::IReadOnlyList_1<::System::String*>* _StringParams_k__BackingField; // 0x18
+		::System::Collections::Generic::IReadOnlyList_1<::System::String*>* _StringParams_k__BackingField; // 0x10
+		::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>* _UintParams_k__BackingField; // 0x18
 		::System::Void _ctor(::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>* a1, ::System::Collections::Generic::IReadOnlyList_1<::System::String*>* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>*, ::System::Collections::Generic::IReadOnlyList_1<::System::String*>*))((::PBYTE)hIl2Cpp + NDNBAKIOMIC_CTOR_OFFSET))(this, a1, a2);

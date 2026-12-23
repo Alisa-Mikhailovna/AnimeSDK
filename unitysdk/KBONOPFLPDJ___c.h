@@ -4,18 +4,18 @@
 class KBONOPFLPDJ;
 namespace System { class Object; }
 
-#define KBONOPFLPDJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB070C0)
-#define KBONOPFLPDJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB070F0)
-#define KBONOPFLPDJ___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FB07100)
+#define KBONOPFLPDJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209E1EE0)
+#define KBONOPFLPDJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209E1F10)
+#define KBONOPFLPDJ___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x209E1F20)
 
-inline static constexpr unsigned int KBONOPFLPDJ___c_TypeDefinitionIndex = 33298;
+inline static constexpr unsigned int KBONOPFLPDJ___c_TypeDefinitionIndex = 34056;
 
 	class KBONOPFLPDJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E850);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BC90);
 		}
 
 		static ::System::Void _cctor()

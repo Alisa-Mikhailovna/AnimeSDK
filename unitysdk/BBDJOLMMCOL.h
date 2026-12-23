@@ -10,15 +10,15 @@ namespace RPG::Client::ActivityHipplen { class ActivityHipplenIncidentOption; }
 namespace RPG::GameCore { class HipplenIncidentOptionStepConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BBDJOLMMCOL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16D09E60)
-#define BBDJOLMMCOL_CNKLGPEIBGI_OFFSET UNITYSDK_OFFSET(0x16D0A100)
-#define BBDJOLMMCOL_CTOR_OFFSET UNITYSDK_OFFSET(0x16D09F00)
-#define BBDJOLMMCOL_EPGNFOIJHAK_OFFSET UNITYSDK_OFFSET(0x16D0A2C0)
-#define BBDJOLMMCOL_EPJPICKMJLF_OFFSET UNITYSDK_OFFSET(0x16D0A530)
-#define BBDJOLMMCOL_JJHHOJFLOAK_OFFSET UNITYSDK_OFFSET(0x16D0A230)
-#define BBDJOLMMCOL_OKAAGEKIOCD_OFFSET UNITYSDK_OFFSET(0x16D0A150)
+#define BBDJOLMMCOL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17967740)
+#define BBDJOLMMCOL_CNKLGPEIBGI_OFFSET UNITYSDK_OFFSET(0x179679E0)
+#define BBDJOLMMCOL_CTOR_OFFSET UNITYSDK_OFFSET(0x179677E0)
+#define BBDJOLMMCOL_EPGNFOIJHAK_OFFSET UNITYSDK_OFFSET(0x17967BA0)
+#define BBDJOLMMCOL_EPJPICKMJLF_OFFSET UNITYSDK_OFFSET(0x17967E10)
+#define BBDJOLMMCOL_JJHHOJFLOAK_OFFSET UNITYSDK_OFFSET(0x17967B10)
+#define BBDJOLMMCOL_OKAAGEKIOCD_OFFSET UNITYSDK_OFFSET(0x17967A30)
 
-inline static constexpr unsigned int BBDJOLMMCOL_TypeDefinitionIndex = 77878;
+inline static constexpr unsigned int BBDJOLMMCOL_TypeDefinitionIndex = 79122;
 
 	class BBDJOLMMCOL : public ::JCHBFEIOIHA
 	{
@@ -26,9 +26,8 @@ inline static constexpr unsigned int BBDJOLMMCOL_TypeDefinitionIndex = 77878;
 		::RPG::GameCore::HipplenIncidentOptionStepConfig* IGHAHBNLIJA; // 0x30
 		::System::Collections::Generic::List_1<::RPG::Client::ActivityHipplen::ActivityHipplenIncidentOption*>* AMDDFDJAHCG; // 0x38
 		::System::Collections::Generic::List_1<::RPG::Client::ActivityHipplen::StatusViewData>* DAKADOEFDKC; // 0x40
-		::System::Boolean JABLOGLPLOP; // 0x48
-		::System::Byte _padding0[0x3];
-		::System::Int32 ANBBJKEFNJH; // 0x4C
+		::System::Int32 ANBBJKEFNJH; // 0x48
+		::System::Boolean JABLOGLPLOP; // 0x4C
 		::System::Void _ctor(::RPG::GameCore::HipplenIncidentOptionStepConfig* a1, ::PKBOFOOJCGL* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::HipplenIncidentOptionStepConfig*, ::PKBOFOOJCGL*))((::PBYTE)hIl2Cpp + BBDJOLMMCOL_CTOR_OFFSET))(this, a1, a2);

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int EDebugPlatform_TypeDefinitionIndex = 38453;
+	inline static constexpr unsigned int EDebugPlatform_TypeDefinitionIndex = 39113;
 
 	enum class EDebugPlatform : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtGridMoveStopType_TypeDefinitionIndex = 25284;
+	inline static constexpr unsigned int RtGridMoveStopType_TypeDefinitionIndex = 25941;
 
 	enum class RtGridMoveStopType : ::System::Int32
 	{

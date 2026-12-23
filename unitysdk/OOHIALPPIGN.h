@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvPlayerRide; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOHIALPPIGN_CTOR_OFFSET UNITYSDK_OFFSET(0xC884D50)
-#define OOHIALPPIGN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC884D80)
+#define OOHIALPPIGN_CTOR_OFFSET UNITYSDK_OFFSET(0xD089970)
+#define OOHIALPPIGN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0899A0)
 
-inline static constexpr unsigned int OOHIALPPIGN_TypeDefinitionIndex = 53580;
+inline static constexpr unsigned int OOHIALPPIGN_TypeDefinitionIndex = 54693;
 
 	class OOHIALPPIGN
 	{

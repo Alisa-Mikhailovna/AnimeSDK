@@ -7,18 +7,18 @@ class LKGIMGKIFFI;
 namespace Cinemachine { class CinemachineVirtualCamera; }
 namespace RPG::Client::LittleGame::FiveDim { class FiveDimMonoCamera; }
 
-#define LKGIMGKIFFI___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE1730)
-#define LKGIMGKIFFI___C__DISPLAYCLASS38_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0xBFE4660)
-#define LKGIMGKIFFI___C__DISPLAYCLASS38_0__EXECUTE_B__1_OFFSET UNITYSDK_OFFSET(0xBFE4780)
+#define LKGIMGKIFFI___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC744C60)
+#define LKGIMGKIFFI___C__DISPLAYCLASS38_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0xC7482A0)
+#define LKGIMGKIFFI___C__DISPLAYCLASS38_0__EXECUTE_B__1_OFFSET UNITYSDK_OFFSET(0xC7483C0)
 
-inline static constexpr unsigned int LKGIMGKIFFI___c__DisplayClass38_0_TypeDefinitionIndex = 79095;
+inline static constexpr unsigned int LKGIMGKIFFI___c__DisplayClass38_0_TypeDefinitionIndex = 80340;
 
 	class LKGIMGKIFFI___c__DisplayClass38_0 : public ::System::Object
 	{
 	public:
 		::LKGIMGKIFFI* __4__this; // 0x10
-		::UnityEngine::Quaternion enterDir; // 0x18
-		::UnityEngine::Vector3 correctedCanonicalPos; // 0x28
+		::UnityEngine::Vector3 correctedCanonicalPos; // 0x18
+		::UnityEngine::Quaternion enterDir; // 0x24
 		::UnityEngine::Vector3 enterCanonicalPos; // 0x34
 		::System::Void _ctor()
 		{

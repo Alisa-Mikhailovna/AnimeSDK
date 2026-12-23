@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PauseDialogTabEnum_TypeDefinitionIndex = 73634;
+	inline static constexpr unsigned int PauseDialogTabEnum_TypeDefinitionIndex = 74845;
 
 	enum class PauseDialogTabEnum : ::System::Int32
 	{

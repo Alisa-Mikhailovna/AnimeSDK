@@ -4,17 +4,18 @@
 class FCOEMCEDLNL;
 class LMEOENBOKCK;
 
-#define LMEOENBOKCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E310020)
-#define LMEOENBOKCK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E30FE80)
+#define LMEOENBOKCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1A15D0)
+#define LMEOENBOKCK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1A1430)
 
-inline static constexpr unsigned int LMEOENBOKCK_TypeDefinitionIndex = 14570;
+inline static constexpr unsigned int LMEOENBOKCK_TypeDefinitionIndex = 14936;
 
 	class LMEOENBOKCK : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Single>* JFAGECNFHJL; // 0x10
-		::System::UInt32 FNBGMDDOHEA; // 0x18
-		::System::Boolean OHGCLLOGKOE; // 0x1C
+		::System::Boolean OHGCLLOGKOE; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::UInt32 FNBGMDDOHEA; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LMEOENBOKCK_CTOR_OFFSET))(this);

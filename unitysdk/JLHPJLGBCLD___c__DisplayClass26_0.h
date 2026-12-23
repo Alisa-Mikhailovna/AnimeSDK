@@ -4,10 +4,10 @@
 class JLHPJLGBCLD;
 namespace System { class Action; }
 
-#define JLHPJLGBCLD___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA764D0)
-#define JLHPJLGBCLD___C__DISPLAYCLASS26_0___HANDLESANDBOXCOMPLETION_B__0_OFFSET UNITYSDK_OFFSET(0xBA76980)
+#define JLHPJLGBCLD___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC164690)
+#define JLHPJLGBCLD___C__DISPLAYCLASS26_0___HANDLESANDBOXCOMPLETION_B__0_OFFSET UNITYSDK_OFFSET(0xC164B40)
 
-inline static constexpr unsigned int JLHPJLGBCLD___c__DisplayClass26_0_TypeDefinitionIndex = 77036;
+inline static constexpr unsigned int JLHPJLGBCLD___c__DisplayClass26_0_TypeDefinitionIndex = 78280;
 
 	class JLHPJLGBCLD___c__DisplayClass26_0 : public ::System::Object
 	{

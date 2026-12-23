@@ -12,12 +12,12 @@ namespace RPG::GameCore { class StatisticsBakedInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_FIVEDIMBAKEDLEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BD060)
-#define RPG_GAMECORE_FIVEDIMBAKEDLEVELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8BCC40)
+#define RPG_GAMECORE_FIVEDIMBAKEDLEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F751CB0)
+#define RPG_GAMECORE_FIVEDIMBAKEDLEVELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F751890)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimBakedLevelConfig_TypeDefinitionIndex = 16891;
+	inline static constexpr unsigned int FiveDimBakedLevelConfig_TypeDefinitionIndex = 17506;
 
 	class FiveDimBakedLevelConfig : public ::RPG::GameCore::JsonConfig
 	{

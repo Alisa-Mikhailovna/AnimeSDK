@@ -4,20 +4,20 @@
 namespace Proto { class DelMailScRsp; }
 namespace System { class Object; }
 
-#define PROTO_DELMAILSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F29D8D0)
-#define PROTO_DELMAILSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F29D910)
-#define PROTO_DELMAILSCRSP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F29D920)
+#define PROTO_DELMAILSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20184A40)
+#define PROTO_DELMAILSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20184A80)
+#define PROTO_DELMAILSCRSP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20184A90)
 
 namespace Proto
 {
-	inline static constexpr unsigned int DelMailScRsp___c_TypeDefinitionIndex = 31401;
+	inline static constexpr unsigned int DelMailScRsp___c_TypeDefinitionIndex = 32159;
 
 	class DelMailScRsp___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4BCA0);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2BB70);
 		}
 
 		static ::System::Void _cctor()

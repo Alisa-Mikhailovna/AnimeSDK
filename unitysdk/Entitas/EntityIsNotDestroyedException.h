@@ -3,11 +3,11 @@
 #include "unitysdk/Entitas/EntitasException.h"
 namespace System { class String; }
 
-#define ENTITAS_ENTITYISNOTDESTROYEDEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x175A10F0)
+#define ENTITAS_ENTITYISNOTDESTROYEDEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E9ABC0)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int EntityIsNotDestroyedException_TypeDefinitionIndex = 10003;
+	inline static constexpr unsigned int EntityIsNotDestroyedException_TypeDefinitionIndex = 10132;
 
 	class EntityIsNotDestroyedException : public ::Entitas::EntitasException
 	{

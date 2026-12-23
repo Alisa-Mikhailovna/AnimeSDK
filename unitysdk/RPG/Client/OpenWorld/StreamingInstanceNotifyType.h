@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingInstanceNotifyType_TypeDefinitionIndex = 76063;
+	inline static constexpr unsigned int StreamingInstanceNotifyType_TypeDefinitionIndex = 77295;
 
 	enum class StreamingInstanceNotifyType : ::System::Int32
 	{

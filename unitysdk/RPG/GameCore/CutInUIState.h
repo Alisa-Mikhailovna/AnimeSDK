@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CutInUIState_TypeDefinitionIndex = 18382;
+	inline static constexpr unsigned int CutInUIState_TypeDefinitionIndex = 19002;
 
 	enum class CutInUIState : ::System::Int32
 	{

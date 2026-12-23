@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RefreshMunicipalPedestrian; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DDBMCCFAHDF_CTOR_OFFSET UNITYSDK_OFFSET(0xEE17D60)
-#define DDBMCCFAHDF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE17D90)
+#define DDBMCCFAHDF_CTOR_OFFSET UNITYSDK_OFFSET(0xFB5CA10)
+#define DDBMCCFAHDF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB5CA40)
 
-inline static constexpr unsigned int DDBMCCFAHDF_TypeDefinitionIndex = 59633;
+inline static constexpr unsigned int DDBMCCFAHDF_TypeDefinitionIndex = 60767;
 
 	class DDBMCCFAHDF
 	{

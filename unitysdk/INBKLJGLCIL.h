@@ -4,11 +4,11 @@
 class GKMDIDJNMKA;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define INBKLJGLCIL_CTOR_OFFSET UNITYSDK_OFFSET(0xB8163C0)
-#define INBKLJGLCIL_DMAPBGHPDCI_OFFSET UNITYSDK_OFFSET(0xB816250)
-#define INBKLJGLCIL_NPJPBDLJLLN_OFFSET UNITYSDK_OFFSET(0xB8160F0)
+#define INBKLJGLCIL_CTOR_OFFSET UNITYSDK_OFFSET(0xBE9EF00)
+#define INBKLJGLCIL_DMAPBGHPDCI_OFFSET UNITYSDK_OFFSET(0xBE9ED90)
+#define INBKLJGLCIL_NPJPBDLJLLN_OFFSET UNITYSDK_OFFSET(0xBE9EC30)
 
-inline static constexpr unsigned int INBKLJGLCIL_TypeDefinitionIndex = 84257;
+inline static constexpr unsigned int INBKLJGLCIL_TypeDefinitionIndex = 86930;
 
 	class INBKLJGLCIL : public ::System::Object
 	{

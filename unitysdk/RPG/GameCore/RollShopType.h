@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RollShopType_TypeDefinitionIndex = 15233;
+	inline static constexpr unsigned int RollShopType_TypeDefinitionIndex = 15601;
 
 	enum class RollShopType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeV2ConditionType_TypeDefinitionIndex = 11993;
+	inline static constexpr unsigned int MatchThreeV2ConditionType_TypeDefinitionIndex = 12356;
 
 	enum class MatchThreeV2ConditionType : ::System::Int32
 	{

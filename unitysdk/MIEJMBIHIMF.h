@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 
-#define MIEJMBIHIMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC2073D0)
-#define MIEJMBIHIMF_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xC2072D0)
-#define MIEJMBIHIMF_MMOFFFCEOIC_OFFSET UNITYSDK_OFFSET(0xC207350)
+#define MIEJMBIHIMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC993610)
+#define MIEJMBIHIMF_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xC993510)
+#define MIEJMBIHIMF_MMOFFFCEOIC_OFFSET UNITYSDK_OFFSET(0xC993590)
 
-inline static constexpr unsigned int MIEJMBIHIMF_TypeDefinitionIndex = 64923;
+inline static constexpr unsigned int MIEJMBIHIMF_TypeDefinitionIndex = 66107;
 
 	class MIEJMBIHIMF : public ::System::Object
 	{

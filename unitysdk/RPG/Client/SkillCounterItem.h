@@ -4,13 +4,13 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define RPG_CLIENT_SKILLCOUNTERITEM_BINDVIEW_OFFSET UNITYSDK_OFFSET(0xEB4DC90)
-#define RPG_CLIENT_SKILLCOUNTERITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEB4E0E0)
-#define RPG_CLIENT_SKILLCOUNTERITEM_SETSHOWSTATE_OFFSET UNITYSDK_OFFSET(0xEB4DF10)
+#define RPG_CLIENT_SKILLCOUNTERITEM_BINDVIEW_OFFSET UNITYSDK_OFFSET(0xF505A70)
+#define RPG_CLIENT_SKILLCOUNTERITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xF505EC0)
+#define RPG_CLIENT_SKILLCOUNTERITEM_SETSHOWSTATE_OFFSET UNITYSDK_OFFSET(0xF505CF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkillCounterItem_TypeDefinitionIndex = 74456;
+	inline static constexpr unsigned int SkillCounterItem_TypeDefinitionIndex = 75667;
 
 	class SkillCounterItem : public ::UnityEngine::MonoBehaviour
 	{

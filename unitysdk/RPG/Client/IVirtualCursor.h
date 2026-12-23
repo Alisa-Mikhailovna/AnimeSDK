@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IVirtualCursor_TypeDefinitionIndex = 75344;
+	inline static constexpr unsigned int IVirtualCursor_TypeDefinitionIndex = 76578;
 
 	class IVirtualCursor
 	{

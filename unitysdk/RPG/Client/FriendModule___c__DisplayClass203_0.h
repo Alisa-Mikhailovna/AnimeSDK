@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class LJOLNGEEKFE;
 
-#define RPG_CLIENT_FRIENDMODULE___C__DISPLAYCLASS203_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD9E5000)
-#define RPG_CLIENT_FRIENDMODULE___C__DISPLAYCLASS203_0__TRYGETPLAYERBRIEFDATA_B__0_OFFSET UNITYSDK_OFFSET(0xD9E9B30)
+#define RPG_CLIENT_FRIENDMODULE___C__DISPLAYCLASS203_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE36FFE0)
+#define RPG_CLIENT_FRIENDMODULE___C__DISPLAYCLASS203_0__TRYGETPLAYERBRIEFDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE374AE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FriendModule___c__DisplayClass203_0_TypeDefinitionIndex = 65698;
+	inline static constexpr unsigned int FriendModule___c__DisplayClass203_0_TypeDefinitionIndex = 66886;
 
 	class FriendModule___c__DisplayClass203_0 : public ::System::Object
 	{

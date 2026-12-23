@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 namespace UnityEngine { class Animator; }
 
-#define STATEWHEELMOVE_CCTOR_OFFSET UNITYSDK_OFFSET(0xF4AE370)
-#define STATEWHEELMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0xF4AE360)
-#define STATEWHEELMOVE_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xF4AE130)
-#define STATEWHEELMOVE_ONSTATEUPDATE_OFFSET UNITYSDK_OFFSET(0xF4AE1A0)
+#define STATEWHEELMOVE_CCTOR_OFFSET UNITYSDK_OFFSET(0xFE844D0)
+#define STATEWHEELMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0xFE844C0)
+#define STATEWHEELMOVE_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xFE84290)
+#define STATEWHEELMOVE_ONSTATEUPDATE_OFFSET UNITYSDK_OFFSET(0xFE84300)
 
-inline static constexpr unsigned int StateWheelMove_TypeDefinitionIndex = 48303;
+inline static constexpr unsigned int StateWheelMove_TypeDefinitionIndex = 49149;
 
 	class StateWheelMove : public ::UnityEngine::StateMachineBehaviour
 	{
@@ -18,12 +18,12 @@ inline static constexpr unsigned int StateWheelMove_TypeDefinitionIndex = 48303;
 		::System::Single MoveAnimSpeed; // 0x1C
 		static ::System::Int32* StaticGet__IsMove()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "StateWheelMove")->GetStaticField(0x4180);
+			return (::System::Int32*)UnitySDK::FromName("", "StateWheelMove")->GetStaticField(0x6FB0);
 		}
 
 		static ::System::Int32* StaticGet__WheelSpeedScale()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "StateWheelMove")->GetStaticField(0x4184);
+			return (::System::Int32*)UnitySDK::FromName("", "StateWheelMove")->GetStaticField(0x6FB4);
 		}
 
 		::System::Void _ctor()

@@ -5,12 +5,12 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Net { class CaseInsensitiveAscii; }
 
-#define SYSTEM_NET_CASEINSENSITIVEASCII_CCTOR_OFFSET UNITYSDK_OFFSET(0x202D0340)
-#define SYSTEM_NET_CASEINSENSITIVEASCII_COMPARE_OFFSET UNITYSDK_OFFSET(0x202CFE50)
-#define SYSTEM_NET_CASEINSENSITIVEASCII_CTOR_OFFSET UNITYSDK_OFFSET(0x202D0330)
-#define SYSTEM_NET_CASEINSENSITIVEASCII_EQUALS_OFFSET UNITYSDK_OFFSET(0x202D0190)
-#define SYSTEM_NET_CASEINSENSITIVEASCII_FASTGETHASHCODE_OFFSET UNITYSDK_OFFSET(0x202D0090)
-#define SYSTEM_NET_CASEINSENSITIVEASCII_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x202CFD50)
+#define SYSTEM_NET_CASEINSENSITIVEASCII_CCTOR_OFFSET UNITYSDK_OFFSET(0x211CB320)
+#define SYSTEM_NET_CASEINSENSITIVEASCII_COMPARE_OFFSET UNITYSDK_OFFSET(0x211CAE30)
+#define SYSTEM_NET_CASEINSENSITIVEASCII_CTOR_OFFSET UNITYSDK_OFFSET(0x211CB310)
+#define SYSTEM_NET_CASEINSENSITIVEASCII_EQUALS_OFFSET UNITYSDK_OFFSET(0x211CB170)
+#define SYSTEM_NET_CASEINSENSITIVEASCII_FASTGETHASHCODE_OFFSET UNITYSDK_OFFSET(0x211CB070)
+#define SYSTEM_NET_CASEINSENSITIVEASCII_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x211CAD30)
 
 namespace System::Net
 {
@@ -19,14 +19,14 @@ namespace System::Net
 	class CaseInsensitiveAscii : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Byte>** StaticGet_AsciiToLower()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("System.Net", "CaseInsensitiveAscii")->GetStaticField(0x2DBD0);
-		}
-
 		static ::System::Net::CaseInsensitiveAscii** StaticGet_StaticInstance()
 		{
-			return (::System::Net::CaseInsensitiveAscii**)UnitySDK::FromName("System.Net", "CaseInsensitiveAscii")->GetStaticField(0x2DBD8);
+			return (::System::Net::CaseInsensitiveAscii**)UnitySDK::FromName("System.Net", "CaseInsensitiveAscii")->GetStaticField(0x409B0);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_AsciiToLower()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("System.Net", "CaseInsensitiveAscii")->GetStaticField(0x409B8);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int ProfileCounterType_TypeDefinitionIndex = 36087;
+	inline static constexpr unsigned int ProfileCounterType_TypeDefinitionIndex = 36845;
 
 	enum class ProfileCounterType : ::System::Int32
 	{

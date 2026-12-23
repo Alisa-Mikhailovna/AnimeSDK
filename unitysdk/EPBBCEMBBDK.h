@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class RtSetDynamicValueByHealDataProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EPBBCEMBBDK_CTOR_OFFSET UNITYSDK_OFFSET(0x164E0880)
-#define EPBBCEMBBDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164E0960)
+#define EPBBCEMBBDK_CTOR_OFFSET UNITYSDK_OFFSET(0x16FB66B0)
+#define EPBBCEMBBDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16FB6790)
 
-inline static constexpr unsigned int EPBBCEMBBDK_TypeDefinitionIndex = 55030;
+inline static constexpr unsigned int EPBBCEMBBDK_TypeDefinitionIndex = 56159;
 
 	class EPBBCEMBBDK
 	{

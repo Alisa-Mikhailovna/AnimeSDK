@@ -5,11 +5,11 @@ namespace SRDebugger::UI::Controls { class InfoBlock; }
 namespace SRF::UI { class FlashGraphic; }
 namespace UnityEngine { class RectTransform; }
 
-#define SRDEBUGGER_UI_TABS_PERFORMANCEINFOCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xF47D540)
+#define SRDEBUGGER_UI_TABS_PERFORMANCEINFOCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xFE51D40)
 
 namespace SRDebugger::UI::Tabs
 {
-	inline static constexpr unsigned int PerformanceInfoController_TypeDefinitionIndex = 48738;
+	inline static constexpr unsigned int PerformanceInfoController_TypeDefinitionIndex = 49587;
 
 	class PerformanceInfoController : public ::SRF::SRMonoBehaviourEx
 	{

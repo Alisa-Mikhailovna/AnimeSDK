@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/CakeRaceCellType.h"
 
-#define CKPLIMLCMIL_CTOR_OFFSET UNITYSDK_OFFSET(0x3E78D60)
-#define CKPLIMLCMIL_KPPBAJJNIII_OFFSET UNITYSDK_OFFSET(0x3E78D70)
+#define CKPLIMLCMIL_CTOR_OFFSET UNITYSDK_OFFSET(0x3EC6AE0)
+#define CKPLIMLCMIL_KPPBAJJNIII_OFFSET UNITYSDK_OFFSET(0x3EC6AF0)
 
-inline static constexpr unsigned int CKPLIMLCMIL_TypeDefinitionIndex = 38149;
+inline static constexpr unsigned int CKPLIMLCMIL_TypeDefinitionIndex = 38809;
 
 	struct alignas(4) CKPLIMLCMIL
 	{

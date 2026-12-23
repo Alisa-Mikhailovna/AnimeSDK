@@ -7,37 +7,37 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCDBF7A0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCDBF7D0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C__UPDATE_B__21_1_OFFSET UNITYSDK_OFFSET(0xCDBF7E0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C__UPDATE_B__21_2_OFFSET UNITYSDK_OFFSET(0xCDBF800)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C___INITSPSLOTS_B__27_0_OFFSET UNITYSDK_OFFSET(0xCDBF820)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD6A17C0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD6A17F0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C__UPDATE_B__21_1_OFFSET UNITYSDK_OFFSET(0xD6A1800)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C__UPDATE_B__21_2_OFFSET UNITYSDK_OFFSET(0xD6A1820)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEDUNGEONINFO___C___INITSPSLOTS_B__27_0_OFFSET UNITYSDK_OFFSET(0xD6A1840)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveDungeonInfo___c_TypeDefinitionIndex = 77537;
+	inline static constexpr unsigned int IdleLiveDungeonInfo___c_TypeDefinitionIndex = 78781;
 
 	class IdleLiveDungeonInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>** StaticGet___9__21_2()
-		{
-			return (::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x1DF60);
-		}
-
-		static ::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>** StaticGet___9__21_1()
-		{
-			return (::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x1DF68);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x1DF70);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x31720);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::ActivityIdleLive::SpEquipSlotData*>** StaticGet___9__27_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ActivityIdleLive::SpEquipSlotData*>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x1DF78);
+			return (::System::Comparison_1<::RPG::Client::ActivityIdleLive::SpEquipSlotData*>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x31728);
+		}
+
+		static ::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>** StaticGet___9__21_1()
+		{
+			return (::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x31730);
+		}
+
+		static ::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>** StaticGet___9__21_2()
+		{
+			return (::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x31738);
 		}
 
 		static ::System::Void _cctor()

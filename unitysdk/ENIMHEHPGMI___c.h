@@ -4,18 +4,18 @@
 class ENIMHEHPGMI;
 namespace System { class Object; }
 
-#define ENIMHEHPGMI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5D6880)
-#define ENIMHEHPGMI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5D68C0)
-#define ENIMHEHPGMI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5D68D0)
+#define ENIMHEHPGMI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204A6670)
+#define ENIMHEHPGMI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204A66B0)
+#define ENIMHEHPGMI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x204A66C0)
 
-inline static constexpr unsigned int ENIMHEHPGMI___c_TypeDefinitionIndex = 34453;
+inline static constexpr unsigned int ENIMHEHPGMI___c_TypeDefinitionIndex = 35211;
 
 	class ENIMHEHPGMI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x507B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E4C0);
 		}
 
 		static ::System::Void _cctor()

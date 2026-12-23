@@ -7,18 +7,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveGiftActionRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVEGIFTACTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98F970)
-#define RPG_GAMECORE_IDLELIVEGIFTACTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98F790)
+#define RPG_GAMECORE_IDLELIVEGIFTACTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F869330)
+#define RPG_GAMECORE_IDLELIVEGIFTACTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F869150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveGiftActionRow_TypeDefinitionIndex = 11861;
+	inline static constexpr unsigned int IdleLiveGiftActionRow_TypeDefinitionIndex = 12224;
 
 	class IdleLiveGiftActionRow : public ::System::Object
 	{
 	public:
-		::System::String* AbilityName; // 0x10
-		::Il2CppArray<::RPG::GameCore::FixPoint>* AbilityParam; // 0x18
+		::Il2CppArray<::RPG::GameCore::FixPoint>* AbilityParam; // 0x10
+		::System::String* AbilityName; // 0x18
 		::RPG::GameCore::IdleLiveGiftEffectType EffectType; // 0x20
 		::System::UInt32 ID; // 0x24
 		::System::Void _ctor()

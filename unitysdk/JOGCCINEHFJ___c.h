@@ -4,18 +4,18 @@
 class JOGCCINEHFJ;
 namespace System { class Object; }
 
-#define JOGCCINEHFJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAD1E90)
-#define JOGCCINEHFJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD1ED0)
-#define JOGCCINEHFJ___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FAD1EE0)
+#define JOGCCINEHFJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209ACE60)
+#define JOGCCINEHFJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209ACEA0)
+#define JOGCCINEHFJ___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x209ACEB0)
 
-inline static constexpr unsigned int JOGCCINEHFJ___c_TypeDefinitionIndex = 28854;
+inline static constexpr unsigned int JOGCCINEHFJ___c_TypeDefinitionIndex = 29614;
 
 	class JOGCCINEHFJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57B00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x575F0);
 		}
 
 		static ::System::Void _cctor()

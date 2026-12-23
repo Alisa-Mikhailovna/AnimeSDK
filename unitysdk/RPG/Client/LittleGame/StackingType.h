@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int StackingType_TypeDefinitionIndex = 43106;
+	inline static constexpr unsigned int StackingType_TypeDefinitionIndex = 43754;
 
 	enum class StackingType : ::System::Int32
 	{

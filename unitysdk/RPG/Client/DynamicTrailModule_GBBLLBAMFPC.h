@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DynamicTrailModule_GBBLLBAMFPC_TypeDefinitionIndex = 72413;
+	inline static constexpr unsigned int DynamicTrailModule_GBBLLBAMFPC_TypeDefinitionIndex = 73628;
 
 	struct alignas(8) DynamicTrailModule_GBBLLBAMFPC
 	{

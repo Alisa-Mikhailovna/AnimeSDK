@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareTextJoinValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FEECDGCCGHI_CTOR_OFFSET UNITYSDK_OFFSET(0x16601670)
-#define FEECDGCCGHI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x166016A0)
+#define FEECDGCCGHI_CTOR_OFFSET UNITYSDK_OFFSET(0x17127FE0)
+#define FEECDGCCGHI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17128010)
 
-inline static constexpr unsigned int FEECDGCCGHI_TypeDefinitionIndex = 53701;
+inline static constexpr unsigned int FEECDGCCGHI_TypeDefinitionIndex = 54829;
 
 	class FEECDGCCGHI
 	{

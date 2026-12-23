@@ -6,21 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyWorkingBuffConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRAINPARTYWORKINGBUFFCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE49850)
-#define RPG_GAMECORE_TRAINPARTYWORKINGBUFFCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE495F0)
+#define RPG_GAMECORE_TRAINPARTYWORKINGBUFFCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF36A0)
+#define RPG_GAMECORE_TRAINPARTYWORKINGBUFFCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCF3440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyWorkingBuffConfigRow_TypeDefinitionIndex = 15476;
+	inline static constexpr unsigned int TrainPartyWorkingBuffConfigRow_TypeDefinitionIndex = 15846;
 
 	class TrainPartyWorkingBuffConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::System::UInt32 WorkingBuffID; // 0x28
+		::System::UInt32 WorkingBuffID; // 0x18
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Description; // 0x30
+		::RPG::Client::TextID Description; // 0x20
+		::RPG::Client::TextID Name; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TRAINPARTYWORKINGBUFFCONFIGROW_CTOR_OFFSET))(this);

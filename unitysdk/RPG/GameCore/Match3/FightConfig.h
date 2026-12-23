@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore::Match3 { class FightConfig; }
 
-#define RPG_GAMECORE_MATCH3_FIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA66340)
-#define RPG_GAMECORE_MATCH3_FIGHTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA66180)
+#define RPG_GAMECORE_MATCH3_FIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9107A0)
+#define RPG_GAMECORE_MATCH3_FIGHTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9105E0)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int FightConfig_TypeDefinitionIndex = 25350;
+	inline static constexpr unsigned int FightConfig_TypeDefinitionIndex = 26008;
 
 	class FightConfig : public ::RPG::GameCore::JsonConfig
 	{

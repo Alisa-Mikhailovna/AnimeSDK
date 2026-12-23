@@ -3,10 +3,10 @@
 class GFJHLACJMNK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MPKLOFIMGGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FFC00)
-#define MPKLOFIMGGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2FFC30)
+#define MPKLOFIMGGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9E310)
+#define MPKLOFIMGGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA9E340)
 
-inline static constexpr unsigned int MPKLOFIMGGL_TypeDefinitionIndex = 59630;
+inline static constexpr unsigned int MPKLOFIMGGL_TypeDefinitionIndex = 60764;
 
 	class MPKLOFIMGGL
 	{

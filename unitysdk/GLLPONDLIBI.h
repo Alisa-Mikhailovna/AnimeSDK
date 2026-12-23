@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BattleSeekOnBGM; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLLPONDLIBI_CTOR_OFFSET UNITYSDK_OFFSET(0x16A3F790)
-#define GLLPONDLIBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A3F7C0)
+#define GLLPONDLIBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1755C2B0)
+#define GLLPONDLIBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1755C2E0)
 
-inline static constexpr unsigned int GLLPONDLIBI_TypeDefinitionIndex = 59195;
+inline static constexpr unsigned int GLLPONDLIBI_TypeDefinitionIndex = 60327;
 
 	class GLLPONDLIBI
 	{

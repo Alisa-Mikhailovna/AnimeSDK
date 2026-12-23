@@ -5,23 +5,23 @@ namespace RPGTools::RoadGenerator { class TrackSamplePointDetector_SpeedPoint; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define IIMEBHGNNKP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17416920)
-#define IIMEBHGNNKP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17416950)
-#define IIMEBHGNNKP___C___REBUILDSPEEDPOINTCACHE_B__108_0_OFFSET UNITYSDK_OFFSET(0x17416960)
+#define IIMEBHGNNKP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBDDF200)
+#define IIMEBHGNNKP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBDDF240)
+#define IIMEBHGNNKP___C___REBUILDSPEEDPOINTCACHE_B__108_0_OFFSET UNITYSDK_OFFSET(0xBDDF250)
 
-inline static constexpr unsigned int IIMEBHGNNKP___c_TypeDefinitionIndex = 81545;
+inline static constexpr unsigned int IIMEBHGNNKP___c_TypeDefinitionIndex = 83450;
 
 	class IIMEBHGNNKP___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68300);
-		}
-
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__108_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68308);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E7C0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E7C8);
 		}
 
 		static ::System::Void _cctor()

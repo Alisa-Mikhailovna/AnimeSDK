@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleActionAgainTowardBuffSource; }
 
-#define JOBNGJDKNNJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD77E90)
-#define JOBNGJDKNNJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DD77EA0)
+#define JOBNGJDKNNJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A8670)
+#define JOBNGJDKNNJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E8A8680)
 
-inline static constexpr unsigned int JOBNGJDKNNJ_TypeDefinitionIndex = 44081;
+inline static constexpr unsigned int JOBNGJDKNNJ_TypeDefinitionIndex = 44739;
 
 	class JOBNGJDKNNJ : public ::BKABEBEPPJK
 	{

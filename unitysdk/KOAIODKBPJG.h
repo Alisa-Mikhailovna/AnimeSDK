@@ -8,21 +8,21 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Behaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define KOAIODKBPJG_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE1940)
-#define KOAIODKBPJG_DBNCJFBIHAL_OFFSET UNITYSDK_OFFSET(0xBDE1A10)
-#define KOAIODKBPJG_JNACBACPDEM_OFFSET UNITYSDK_OFFSET(0xBDE1E80)
-#define KOAIODKBPJG_KEDKMLMOPDB_OFFSET UNITYSDK_OFFSET(0xBDE19C0)
-#define KOAIODKBPJG_OOOAAALPEGJ_OFFSET UNITYSDK_OFFSET(0xBDE1A60)
-#define KOAIODKBPJG_PFMHCPFPMIM_OFFSET UNITYSDK_OFFSET(0xBDE1C20)
+#define KOAIODKBPJG_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F3250)
+#define KOAIODKBPJG_DBNCJFBIHAL_OFFSET UNITYSDK_OFFSET(0xC4F3320)
+#define KOAIODKBPJG_JNACBACPDEM_OFFSET UNITYSDK_OFFSET(0xC4F3790)
+#define KOAIODKBPJG_KEDKMLMOPDB_OFFSET UNITYSDK_OFFSET(0xC4F32D0)
+#define KOAIODKBPJG_OOOAAALPEGJ_OFFSET UNITYSDK_OFFSET(0xC4F3370)
+#define KOAIODKBPJG_PFMHCPFPMIM_OFFSET UNITYSDK_OFFSET(0xC4F3530)
 
-inline static constexpr unsigned int KOAIODKBPJG_TypeDefinitionIndex = 74709;
+inline static constexpr unsigned int KOAIODKBPJG_TypeDefinitionIndex = 75923;
 
 	class KOAIODKBPJG : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::RecordPropertyType, ::BHNGBMGOPIA*>* OLLHMJJAMCK; // 0x10
-		::UnityEngine::GameObject* GGOPIDNLIJJ; // 0x18
-		::UnityEngine::Behaviour* EOIJBPGPNAE; // 0x20
+		::UnityEngine::Behaviour* EOIJBPGPNAE; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::RecordPropertyType, ::BHNGBMGOPIA*>* OLLHMJJAMCK; // 0x18
+		::UnityEngine::GameObject* GGOPIDNLIJJ; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KOAIODKBPJG_CTOR_OFFSET))(this);

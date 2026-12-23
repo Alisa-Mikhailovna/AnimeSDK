@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HeliobusRewardRow; }
 
-#define RPG_GAMECORE_HELIOBUSREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E977EE0)
-#define RPG_GAMECORE_HELIOBUSREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9778F0)
+#define RPG_GAMECORE_HELIOBUSREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F851950)
+#define RPG_GAMECORE_HELIOBUSREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8513A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeliobusRewardRow_TypeDefinitionIndex = 13910;
+	inline static constexpr unsigned int HeliobusRewardRow_TypeDefinitionIndex = 14276;
 
 	class HeliobusRewardRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 IncomeTarget; // 0x10
-		::System::UInt32 RewardQuestID; // 0x14
+		::System::UInt32 RewardQuestID; // 0x10
+		::System::UInt32 IncomeTarget; // 0x14
 		::System::UInt32 Level; // 0x18
 		::System::Void _ctor()
 		{

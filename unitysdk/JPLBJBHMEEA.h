@@ -5,9 +5,9 @@ class MBLFKBFEOPN;
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define JPLBJBHMEEA_HOJHIAHMDCA_OFFSET UNITYSDK_OFFSET(0xBB4B650)
+#define JPLBJBHMEEA_HOJHIAHMDCA_OFFSET UNITYSDK_OFFSET(0xC1E7A10)
 
-inline static constexpr unsigned int JPLBJBHMEEA_TypeDefinitionIndex = 79856;
+inline static constexpr unsigned int JPLBJBHMEEA_TypeDefinitionIndex = 81437;
 
 	class JPLBJBHMEEA : public ::System::Object
 	{

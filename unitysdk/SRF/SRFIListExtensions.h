@@ -4,7 +4,7 @@
 
 namespace SRF
 {
-	inline static constexpr unsigned int SRFIListExtensions_TypeDefinitionIndex = 36298;
+	inline static constexpr unsigned int SRFIListExtensions_TypeDefinitionIndex = 37056;
 
 	class SRFIListExtensions : public ::System::Object
 	{

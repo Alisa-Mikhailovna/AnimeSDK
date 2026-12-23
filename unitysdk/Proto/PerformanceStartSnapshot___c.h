@@ -4,20 +4,20 @@
 namespace Proto { class PerformanceStartSnapshot; }
 namespace System { class Object; }
 
-#define PROTO_PERFORMANCESTARTSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2DC3C0)
-#define PROTO_PERFORMANCESTARTSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2DC400)
-#define PROTO_PERFORMANCESTARTSNAPSHOT___C___CCTOR_B__133_0_OFFSET UNITYSDK_OFFSET(0x1F2DC410)
+#define PROTO_PERFORMANCESTARTSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201A4CB0)
+#define PROTO_PERFORMANCESTARTSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201A4CF0)
+#define PROTO_PERFORMANCESTARTSNAPSHOT___C___CCTOR_B__133_0_OFFSET UNITYSDK_OFFSET(0x201A4D00)
 
 namespace Proto
 {
-	inline static constexpr unsigned int PerformanceStartSnapshot___c_TypeDefinitionIndex = 26354;
+	inline static constexpr unsigned int PerformanceStartSnapshot___c_TypeDefinitionIndex = 27012;
 
 	class PerformanceStartSnapshot___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x51710);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2F1F0);
 		}
 
 		static ::System::Void _cctor()

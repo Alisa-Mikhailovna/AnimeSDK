@@ -5,29 +5,29 @@ class HBPJOJJIPPM;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define FKAHAIEPHJP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1674F7E0)
-#define FKAHAIEPHJP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1674F810)
-#define FKAHAIEPHJP___C__ADDSEQUENCE_B__1_0_OFFSET UNITYSDK_OFFSET(0x1674F820)
-#define FKAHAIEPHJP___C__CLEARENDED_B__4_0_OFFSET UNITYSDK_OFFSET(0x1674F870)
+#define FKAHAIEPHJP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1723DB50)
+#define FKAHAIEPHJP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1723DB90)
+#define FKAHAIEPHJP___C__ADDSEQUENCE_B__1_0_OFFSET UNITYSDK_OFFSET(0x1723DBA0)
+#define FKAHAIEPHJP___C__CLEARENDED_B__4_0_OFFSET UNITYSDK_OFFSET(0x1723DBF0)
 
-inline static constexpr unsigned int FKAHAIEPHJP___c_TypeDefinitionIndex = 70885;
+inline static constexpr unsigned int FKAHAIEPHJP___c_TypeDefinitionIndex = 72088;
 
 	class FKAHAIEPHJP___c : public ::System::Object
 	{
 	public:
+		static ::System::Predicate_1<::HBPJOJJIPPM*>** StaticGet___9__4_0()
+		{
+			return (::System::Predicate_1<::HBPJOJJIPPM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39C70);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65CA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39C78);
 		}
 
 		static ::System::Predicate_1<::HBPJOJJIPPM*>** StaticGet___9__1_0()
 		{
-			return (::System::Predicate_1<::HBPJOJJIPPM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65CA8);
-		}
-
-		static ::System::Predicate_1<::HBPJOJJIPPM*>** StaticGet___9__4_0()
-		{
-			return (::System::Predicate_1<::HBPJOJJIPPM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65CB0);
+			return (::System::Predicate_1<::HBPJOJJIPPM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39C80);
 		}
 
 		static ::System::Void _cctor()

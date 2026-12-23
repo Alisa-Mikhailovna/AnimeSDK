@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialSubmitterState_TypeDefinitionIndex = 63201;
+	inline static constexpr unsigned int MaterialSubmitterState_TypeDefinitionIndex = 64379;
 
 	enum class MaterialSubmitterState : ::System::Int32
 	{

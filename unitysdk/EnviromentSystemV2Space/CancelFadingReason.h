@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int CancelFadingReason_TypeDefinitionIndex = 50492;
+	inline static constexpr unsigned int CancelFadingReason_TypeDefinitionIndex = 51349;
 
 	enum class CancelFadingReason : ::System::Int32
 	{

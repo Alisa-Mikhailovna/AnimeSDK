@@ -4,18 +4,18 @@
 class ELJDPDFMLPM;
 namespace System { class Object; }
 
-#define ELJDPDFMLPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5B8360)
-#define ELJDPDFMLPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5B83A0)
-#define ELJDPDFMLPM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F5B83B0)
+#define ELJDPDFMLPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204882A0)
+#define ELJDPDFMLPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204882E0)
+#define ELJDPDFMLPM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x204882F0)
 
-inline static constexpr unsigned int ELJDPDFMLPM___c_TypeDefinitionIndex = 34029;
+inline static constexpr unsigned int ELJDPDFMLPM___c_TypeDefinitionIndex = 34787;
 
 	class ELJDPDFMLPM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4ADD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3AF10);
 		}
 
 		static ::System::Void _cctor()

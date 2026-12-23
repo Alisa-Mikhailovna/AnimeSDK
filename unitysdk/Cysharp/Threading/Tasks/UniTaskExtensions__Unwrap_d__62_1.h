@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskExtensions__Unwrap_d__62_1_TypeDefinitionIndex = 39357;
+	inline static constexpr unsigned int UniTaskExtensions__Unwrap_d__62_1_TypeDefinitionIndex = 40016;
 
 	template <typename T>
 	struct alignas(8) UniTaskExtensions__Unwrap_d__62_1

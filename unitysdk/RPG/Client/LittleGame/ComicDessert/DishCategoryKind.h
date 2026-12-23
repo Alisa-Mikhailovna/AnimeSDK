@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int DishCategoryKind_TypeDefinitionIndex = 80129;
+	inline static constexpr unsigned int DishCategoryKind_TypeDefinitionIndex = 81710;
 
 	enum class DishCategoryKind : ::System::Int32
 	{

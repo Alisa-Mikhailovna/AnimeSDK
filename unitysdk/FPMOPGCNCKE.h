@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareProjectileLifetime; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPMOPGCNCKE_CTOR_OFFSET UNITYSDK_OFFSET(0x16853910)
-#define FPMOPGCNCKE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16853940)
+#define FPMOPGCNCKE_CTOR_OFFSET UNITYSDK_OFFSET(0x17352960)
+#define FPMOPGCNCKE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17352990)
 
-inline static constexpr unsigned int FPMOPGCNCKE_TypeDefinitionIndex = 55721;
+inline static constexpr unsigned int FPMOPGCNCKE_TypeDefinitionIndex = 56850;
 
 	class FPMOPGCNCKE
 	{

@@ -4,17 +4,17 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PROP_CHIMERADUELBATTLEBUFFCHANGEEVENT_BUFFDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE6F27C0)
+#define RPG_CLIENT_PROP_CHIMERADUELBATTLEBUFFCHANGEEVENT_BUFFDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF0A8A60)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraDuelBattleBuffChangeEvent_BuffDisplayData_TypeDefinitionIndex = 81006;
+	inline static constexpr unsigned int ChimeraDuelBattleBuffChangeEvent_BuffDisplayData_TypeDefinitionIndex = 82911;
 
 	class ChimeraDuelBattleBuffChangeEvent_BuffDisplayData : public ::System::Object
 	{
 	public:
-		::System::String* UniqueName; // 0x10
-		::Il2CppArray<::System::Int32>* DescParams; // 0x18
+		::Il2CppArray<::System::Int32>* DescParams; // 0x10
+		::System::String* UniqueName; // 0x18
 		::RPG::Client::TextID Desc; // 0x20
 		::RPG::Client::TextID Name; // 0x30
 		::System::Void _ctor()

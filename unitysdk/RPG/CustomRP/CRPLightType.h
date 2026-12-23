@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPLightType_TypeDefinitionIndex = 38631;
+	inline static constexpr unsigned int CRPLightType_TypeDefinitionIndex = 39291;
 
 	enum class CRPLightType : ::System::Int32
 	{

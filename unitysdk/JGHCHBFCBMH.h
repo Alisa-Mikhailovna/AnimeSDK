@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchFateRinCardSkillTargetList; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JGHCHBFCBMH_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B44D0)
-#define JGHCHBFCBMH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9B4520)
+#define JGHCHBFCBMH_CTOR_OFFSET UNITYSDK_OFFSET(0xC098800)
+#define JGHCHBFCBMH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC098850)
 
-inline static constexpr unsigned int JGHCHBFCBMH_TypeDefinitionIndex = 60410;
+inline static constexpr unsigned int JGHCHBFCBMH_TypeDefinitionIndex = 61546;
 
 	class JGHCHBFCBMH
 	{

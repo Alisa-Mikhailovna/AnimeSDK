@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_GAMECORE_CHARACTERMODELSCALEEVENTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF081920)
+#define RPG_GAMECORE_CHARACTERMODELSCALEEVENTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFA7B370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterModelScaleEventParam_TypeDefinitionIndex = 56512;
+	inline static constexpr unsigned int CharacterModelScaleEventParam_TypeDefinitionIndex = 57641;
 
 	class CharacterModelScaleEventParam : public ::System::Object
 	{

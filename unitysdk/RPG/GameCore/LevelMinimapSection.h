@@ -9,12 +9,12 @@ namespace RPG::GameCore { class LevelMinimapPassage; }
 namespace RPG::GameCore { class LevelMinimapSection; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELMINIMAPSECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F61F0)
-#define RPG_GAMECORE_LEVELMINIMAPSECTION_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9F5C70)
+#define RPG_GAMECORE_LEVELMINIMAPSECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8A02E0)
+#define RPG_GAMECORE_LEVELMINIMAPSECTION_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F89FD60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelMinimapSection_TypeDefinitionIndex = 17387;
+	inline static constexpr unsigned int LevelMinimapSection_TypeDefinitionIndex = 18004;
 
 	class LevelMinimapSection : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ShareSource_TypeDefinitionIndex = 62477;
+	inline static constexpr unsigned int ShareSource_TypeDefinitionIndex = 63638;
 
 	enum class ShareSource : ::System::Int32
 	{

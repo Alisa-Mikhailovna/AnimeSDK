@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define JMDAIKOHCAE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA89A80)
-#define JMDAIKOHCAE_GET_ID_OFFSET UNITYSDK_OFFSET(0xBA89A40)
-#define JMDAIKOHCAE_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xBA89A50)
-#define JMDAIKOHCAE_SET_POSITION_OFFSET UNITYSDK_OFFSET(0xBA89A70)
+#define JMDAIKOHCAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC17A120)
+#define JMDAIKOHCAE_GET_ID_OFFSET UNITYSDK_OFFSET(0xC17A0E0)
+#define JMDAIKOHCAE_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xC17A0F0)
+#define JMDAIKOHCAE_SET_POSITION_OFFSET UNITYSDK_OFFSET(0xC17A110)
 
-inline static constexpr unsigned int JMDAIKOHCAE_TypeDefinitionIndex = 75458;
+inline static constexpr unsigned int JMDAIKOHCAE_TypeDefinitionIndex = 76692;
 
 	class JMDAIKOHCAE : public ::System::Object
 	{
 	public:
-		::System::UInt32 _ID_k__BackingField; // 0x10
-		::UnityEngine::Vector3 _Position_k__BackingField; // 0x14
+		::UnityEngine::Vector3 _Position_k__BackingField; // 0x10
+		::System::UInt32 _ID_k__BackingField; // 0x1C
 		::System::Void _ctor(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + JMDAIKOHCAE_CTOR_OFFSET))(this, a1);

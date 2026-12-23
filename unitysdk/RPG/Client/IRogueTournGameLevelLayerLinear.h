@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournGameLevelLayerLinear_TypeDefinitionIndex = 69563;
+	inline static constexpr unsigned int IRogueTournGameLevelLayerLinear_TypeDefinitionIndex = 70764;
 
 	class IRogueTournGameLevelLayerLinear
 	{

@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphResultPredicate; }
 namespace RPG::GameCore { class PhotoGraphShotResultCondition; }
 
-#define RPG_GAMECORE_PHOTOGRAPHSHOTRESULTCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2C690)
-#define RPG_GAMECORE_PHOTOGRAPHSHOTRESULTCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2C440)
+#define RPG_GAMECORE_PHOTOGRAPHSHOTRESULTCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D6C70)
+#define RPG_GAMECORE_PHOTOGRAPHSHOTRESULTCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D6A20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphShotResultCondition_TypeDefinitionIndex = 22042;
+	inline static constexpr unsigned int PhotoGraphShotResultCondition_TypeDefinitionIndex = 22689;
 
 	class PhotoGraphShotResultCondition : public ::RPG::GameCore::JsonConfig
 	{

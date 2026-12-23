@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ONEGHOPELAC.h"
 
-#define BHMCNLAIGNM_CTOR_OFFSET UNITYSDK_OFFSET(0xBB47EE0)
+#define BHMCNLAIGNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC539040)
 
-inline static constexpr unsigned int BHMCNLAIGNM_TypeDefinitionIndex = 49842;
+inline static constexpr unsigned int BHMCNLAIGNM_TypeDefinitionIndex = 50704;
 
 	class BHMCNLAIGNM : public ::ONEGHOPELAC
 	{

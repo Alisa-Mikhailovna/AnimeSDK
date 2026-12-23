@@ -8,19 +8,19 @@ namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 namespace System { class Exception; }
 namespace System { template <typename T> class Action_1; }
 
-#define CJGNCPIDGNH___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB82190)
-#define CJGNCPIDGNH___C__DISPLAYCLASS5_0___DOJOINLOBBY_B__0_OFFSET UNITYSDK_OFFSET(0xDB87500)
-#define CJGNCPIDGNH___C__DISPLAYCLASS5_0___DOJOINLOBBY_B__1_OFFSET UNITYSDK_OFFSET(0xDB875B0)
-#define CJGNCPIDGNH___C__DISPLAYCLASS5_0___DOJOINLOBBY_B__2_OFFSET UNITYSDK_OFFSET(0xDB87870)
+#define CJGNCPIDGNH___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE5801E0)
+#define CJGNCPIDGNH___C__DISPLAYCLASS5_0___DOJOINLOBBY_B__0_OFFSET UNITYSDK_OFFSET(0xE5855A0)
+#define CJGNCPIDGNH___C__DISPLAYCLASS5_0___DOJOINLOBBY_B__1_OFFSET UNITYSDK_OFFSET(0xE585650)
+#define CJGNCPIDGNH___C__DISPLAYCLASS5_0___DOJOINLOBBY_B__2_OFFSET UNITYSDK_OFFSET(0xE585910)
 
-inline static constexpr unsigned int CJGNCPIDGNH___c__DisplayClass5_0_TypeDefinitionIndex = 83051;
+inline static constexpr unsigned int CJGNCPIDGNH___c__DisplayClass5_0_TypeDefinitionIndex = 84959;
 
 	class CJGNCPIDGNH___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::MBJOEPEGLII* session; // 0x10
-		::CJGNCPIDGNH* __4__this; // 0x18
-		::System::Action_1<::System::Exception*>* __9__2; // 0x20
+		::CJGNCPIDGNH* __4__this; // 0x10
+		::System::Action_1<::System::Exception*>* __9__2; // 0x18
+		::MBJOEPEGLII* session; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CJGNCPIDGNH___C__DISPLAYCLASS5_0_CTOR_OFFSET))(this);

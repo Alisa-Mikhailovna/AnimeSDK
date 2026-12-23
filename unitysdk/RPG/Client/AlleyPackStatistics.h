@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AlleyPackStatistics_TypeDefinitionIndex = 63677;
+	inline static constexpr unsigned int AlleyPackStatistics_TypeDefinitionIndex = 64854;
 
 	struct alignas(4) AlleyPackStatistics
 	{

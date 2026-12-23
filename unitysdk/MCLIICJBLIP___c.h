@@ -4,18 +4,18 @@
 class MCLIICJBLIP;
 namespace System { class Object; }
 
-#define MCLIICJBLIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD44EF0)
-#define MCLIICJBLIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD44F30)
-#define MCLIICJBLIP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD44F40)
+#define MCLIICJBLIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C259E0)
+#define MCLIICJBLIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C25A20)
+#define MCLIICJBLIP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20C25A30)
 
-inline static constexpr unsigned int MCLIICJBLIP___c_TypeDefinitionIndex = 32818;
+inline static constexpr unsigned int MCLIICJBLIP___c_TypeDefinitionIndex = 33576;
 
 	class MCLIICJBLIP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4EE60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2E100);
 		}
 
 		static ::System::Void _cctor()

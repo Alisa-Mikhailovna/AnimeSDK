@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RaidFinishType_TypeDefinitionIndex = 14738;
+	inline static constexpr unsigned int RaidFinishType_TypeDefinitionIndex = 15106;
 
 	enum class RaidFinishType : ::System::Int32
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define DJOOMFGNEGK_CTOR_OFFSET UNITYSDK_OFFSET(0xFFD1830)
+#define DJOOMFGNEGK_CTOR_OFFSET UNITYSDK_OFFSET(0x11040130)
 
-inline static constexpr unsigned int DJOOMFGNEGK_TypeDefinitionIndex = 62306;
+inline static constexpr unsigned int DJOOMFGNEGK_TypeDefinitionIndex = 63467;
 
 	class DJOOMFGNEGK : public ::System::Object
 	{

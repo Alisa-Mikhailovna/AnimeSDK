@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCMonsterCheckState_TypeDefinitionIndex = 25038;
+	inline static constexpr unsigned int NPCMonsterCheckState_TypeDefinitionIndex = 25693;
 
 	enum class NPCMonsterCheckState : ::System::Int32
 	{

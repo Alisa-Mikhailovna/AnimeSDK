@@ -4,7 +4,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int b2FilterJointDef_TypeDefinitionIndex = 37752;
+	inline static constexpr unsigned int b2FilterJointDef_TypeDefinitionIndex = 38412;
 
 	struct alignas(4) b2FilterJointDef
 	{

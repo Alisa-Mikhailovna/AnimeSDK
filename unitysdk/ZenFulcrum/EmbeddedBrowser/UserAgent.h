@@ -3,26 +3,26 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_USERAGENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20920160)
-#define ZENFULCRUM_EMBEDDEDBROWSER_USERAGENT_GETUSERAGENT_OFFSET UNITYSDK_OFFSET(0x2091FE80)
-#define ZENFULCRUM_EMBEDDEDBROWSER_USERAGENT_SETUSERAGENTAPPEND_OFFSET UNITYSDK_OFFSET(0x209200B0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_USERAGENT_SETUSERAGENT_OFFSET UNITYSDK_OFFSET(0x20920020)
+#define ZENFULCRUM_EMBEDDEDBROWSER_USERAGENT_CTOR_OFFSET UNITYSDK_OFFSET(0x21816CB0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_USERAGENT_GETUSERAGENT_OFFSET UNITYSDK_OFFSET(0x218169D0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_USERAGENT_SETUSERAGENTAPPEND_OFFSET UNITYSDK_OFFSET(0x21816C00)
+#define ZENFULCRUM_EMBEDDEDBROWSER_USERAGENT_SETUSERAGENT_OFFSET UNITYSDK_OFFSET(0x21816B70)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int UserAgent_TypeDefinitionIndex = 40495;
+	inline static constexpr unsigned int UserAgent_TypeDefinitionIndex = 41154;
 
 	class UserAgent : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_agentOverride()
-		{
-			return (::System::String**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "UserAgent")->GetStaticField(0x4C330);
-		}
-
 		static ::System::String** StaticGet_s_strAgentAppendSuffix()
 		{
-			return (::System::String**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "UserAgent")->GetStaticField(0x4C338);
+			return (::System::String**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "UserAgent")->GetStaticField(0x1AB40);
+		}
+
+		static ::System::String** StaticGet_agentOverride()
+		{
+			return (::System::String**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "UserAgent")->GetStaticField(0x1AB48);
 		}
 
 		::System::Void _ctor()

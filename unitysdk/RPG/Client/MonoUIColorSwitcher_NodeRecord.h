@@ -5,11 +5,11 @@ namespace RPG::Client { class ColorData; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_MONOUICOLORSWITCHER_NODERECORD_CTOR_OFFSET UNITYSDK_OFFSET(0xE2CD990)
+#define RPG_CLIENT_MONOUICOLORSWITCHER_NODERECORD_CTOR_OFFSET UNITYSDK_OFFSET(0xEC827E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoUIColorSwitcher_NodeRecord_TypeDefinitionIndex = 70928;
+	inline static constexpr unsigned int MonoUIColorSwitcher_NodeRecord_TypeDefinitionIndex = 72132;
 
 	class MonoUIColorSwitcher_NodeRecord : public ::System::Object
 	{

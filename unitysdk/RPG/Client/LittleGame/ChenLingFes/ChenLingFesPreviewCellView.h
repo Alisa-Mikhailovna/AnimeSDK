@@ -8,16 +8,16 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Texture; }
 
-#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE6ACD0)
-#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDE6ACB0)
-#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_GIAFOBLOJKB_OFFSET UNITYSDK_OFFSET(0xDE6ABA0)
-#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_INITPEFORMCELL_OFFSET UNITYSDK_OFFSET(0xDE6A750)
-#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_OPFHEADNNLD_OFFSET UNITYSDK_OFFSET(0xDE6A980)
-#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_SETPEFORMCELLAVAILABLE_OFFSET UNITYSDK_OFFSET(0xDE6AAB0)
+#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_CCTOR_OFFSET UNITYSDK_OFFSET(0xE8246A0)
+#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE824680)
+#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_GIAFOBLOJKB_OFFSET UNITYSDK_OFFSET(0xE824570)
+#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_INITPEFORMCELL_OFFSET UNITYSDK_OFFSET(0xE824120)
+#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_OPFHEADNNLD_OFFSET UNITYSDK_OFFSET(0xE824350)
+#define RPG_CLIENT_LITTLEGAME_CHENLINGFES_CHENLINGFESPREVIEWCELLVIEW_SETPEFORMCELLAVAILABLE_OFFSET UNITYSDK_OFFSET(0xE824480)
 
 namespace RPG::Client::LittleGame::ChenLingFes
 {
-	inline static constexpr unsigned int ChenLingFesPreviewCellView_TypeDefinitionIndex = 80524;
+	inline static constexpr unsigned int ChenLingFesPreviewCellView_TypeDefinitionIndex = 82105;
 
 	class ChenLingFesPreviewCellView : public ::RPG::Client::LittleGame::ChenLingFes::ChenLingFesView
 	{
@@ -40,14 +40,14 @@ namespace RPG::Client::LittleGame::ChenLingFes
 		::UnityEngine::GameObject* NineSliceEdit; // 0xC8
 		::UnityEngine::GameObject* Transparent; // 0xD0
 		::UnityEngine::Renderer* JAMDAALMOAL; // 0xD8
-		static ::System::Int32* StaticGet_MainTextureId()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client.LittleGame.ChenLingFes", "ChenLingFesPreviewCellView")->GetStaticField(0xBDC0);
-		}
-
 		static ::System::Int32* StaticGet_RectScaleId()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client.LittleGame.ChenLingFes", "ChenLingFesPreviewCellView")->GetStaticField(0xBDC4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client.LittleGame.ChenLingFes", "ChenLingFesPreviewCellView")->GetStaticField(0xDFA0);
+		}
+
+		static ::System::Int32* StaticGet_MainTextureId()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client.LittleGame.ChenLingFes", "ChenLingFesPreviewCellView")->GetStaticField(0xDFA4);
 		}
 
 		::System::Void _ctor()

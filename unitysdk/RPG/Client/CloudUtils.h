@@ -4,22 +4,22 @@
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define RPG_CLIENT_CLOUDUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0xD4F5E90)
-#define RPG_CLIENT_CLOUDUTILS_GETCLIPBOARDTEXTFROMSDK_OFFSET UNITYSDK_OFFSET(0xD4F5760)
-#define RPG_CLIENT_CLOUDUTILS_ISCLOUDGAMEURLCONFIGURATED_OFFSET UNITYSDK_OFFSET(0xD4F5E00)
-#define RPG_CLIENT_CLOUDUTILS_KEEPALIVEBYAUTOBATTLE_OFFSET UNITYSDK_OFFSET(0xD4F5B90)
-#define RPG_CLIENT_CLOUDUTILS_ONGETCLIPBOARDDATA_OFFSET UNITYSDK_OFFSET(0xD4F5890)
+#define RPG_CLIENT_CLOUDUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0xDE31400)
+#define RPG_CLIENT_CLOUDUTILS_GETCLIPBOARDTEXTFROMSDK_OFFSET UNITYSDK_OFFSET(0xDE30CD0)
+#define RPG_CLIENT_CLOUDUTILS_ISCLOUDGAMEURLCONFIGURATED_OFFSET UNITYSDK_OFFSET(0xDE31370)
+#define RPG_CLIENT_CLOUDUTILS_KEEPALIVEBYAUTOBATTLE_OFFSET UNITYSDK_OFFSET(0xDE31100)
+#define RPG_CLIENT_CLOUDUTILS_ONGETCLIPBOARDDATA_OFFSET UNITYSDK_OFFSET(0xDE30E00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CloudUtils_TypeDefinitionIndex = 61144;
+	inline static constexpr unsigned int CloudUtils_TypeDefinitionIndex = 62281;
 
 	class CloudUtils : public ::System::Object
 	{
 	public:
 		static ::System::Action_2<::System::Boolean, ::System::String*>** StaticGet__clipboardCallback()
 		{
-			return (::System::Action_2<::System::Boolean, ::System::String*>**)UnitySDK::FromName("RPG.Client", "CloudUtils")->GetStaticField(0x177A0);
+			return (::System::Action_2<::System::Boolean, ::System::String*>**)UnitySDK::FromName("RPG.Client", "CloudUtils")->GetStaticField(0x21BF0);
 		}
 
 		// static const ::System::String* AUTO_BATTLE_KEEP_ALIVE; // 0x0

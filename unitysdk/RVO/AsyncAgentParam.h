@@ -4,7 +4,7 @@
 
 namespace RVO
 {
-	inline static constexpr unsigned int AsyncAgentParam_TypeDefinitionIndex = 47066;
+	inline static constexpr unsigned int AsyncAgentParam_TypeDefinitionIndex = 47895;
 
 	struct alignas(4) AsyncAgentParam
 	{

@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HOIGPAEEAHD_CTOR_OFFSET UNITYSDK_OFFSET(0x16D5BEF0)
+#define HOIGPAEEAHD_CTOR_OFFSET UNITYSDK_OFFSET(0x1789D0B0)
 
-inline static constexpr unsigned int HOIGPAEEAHD_TypeDefinitionIndex = 57524;
+inline static constexpr unsigned int HOIGPAEEAHD_TypeDefinitionIndex = 58655;
 
 	class HOIGPAEEAHD : public ::System::Object
 	{
 	public:
-		::System::UInt32 MBCACNKDMFG; // 0x10
-		::System::UInt32 FIJLEDEKBJP; // 0x14
+		::System::UInt32 FIJLEDEKBJP; // 0x10
+		::System::UInt32 MBCACNKDMFG; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOIGPAEEAHD_CTOR_OFFSET))(this);

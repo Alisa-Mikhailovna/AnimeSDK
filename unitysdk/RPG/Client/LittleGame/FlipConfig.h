@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_LITTLEGAME_FLIPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCA640)
+#define RPG_CLIENT_LITTLEGAME_FLIPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA24B70)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int FlipConfig_TypeDefinitionIndex = 43298;
+	inline static constexpr unsigned int FlipConfig_TypeDefinitionIndex = 43946;
 
 	class FlipConfig : public ::System::Object
 	{

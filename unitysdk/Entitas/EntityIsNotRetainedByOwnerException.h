@@ -4,11 +4,11 @@
 namespace Entitas { class IEntity; }
 namespace System { class Object; }
 
-#define ENTITAS_ENTITYISNOTRETAINEDBYOWNEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x175A11B0)
+#define ENTITAS_ENTITYISNOTRETAINEDBYOWNEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E9AC80)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int EntityIsNotRetainedByOwnerException_TypeDefinitionIndex = 10018;
+	inline static constexpr unsigned int EntityIsNotRetainedByOwnerException_TypeDefinitionIndex = 10147;
 
 	class EntityIsNotRetainedByOwnerException : public ::Entitas::EntitasException
 	{

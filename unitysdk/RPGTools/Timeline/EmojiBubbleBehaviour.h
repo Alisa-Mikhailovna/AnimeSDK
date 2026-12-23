@@ -7,15 +7,15 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPGTools::Timeline { class EmojiBubbleClip; }
 namespace UnityEngine { class Transform; }
 
-#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF3BE140)
-#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_GET_CLIP_OFFSET UNITYSDK_OFFSET(0xF3BD780)
-#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_LGAEBMDADEN_OFFSET UNITYSDK_OFFSET(0xF3BDCB0)
-#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xF3BD7A0)
-#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_SET_CLIP_OFFSET UNITYSDK_OFFSET(0xF3BD790)
+#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFD93AE0)
+#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_GET_CLIP_OFFSET UNITYSDK_OFFSET(0xFD93230)
+#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_LGAEBMDADEN_OFFSET UNITYSDK_OFFSET(0xFD93760)
+#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xFD93250)
+#define RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_SET_CLIP_OFFSET UNITYSDK_OFFSET(0xFD93240)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int EmojiBubbleBehaviour_TypeDefinitionIndex = 49128;
+	inline static constexpr unsigned int EmojiBubbleBehaviour_TypeDefinitionIndex = 49981;
 
 	class EmojiBubbleBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{
@@ -41,9 +41,9 @@ namespace RPGTools::Timeline
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData))((::PBYTE)hIl2Cpp + RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET))(this, a1, a2);
 		}
 
-		::UnityEngine::Transform* LGAEBMDADEN(::RPG::GameCore::GameEntity* a1, ::System::UInt32 a2)
+		::UnityEngine::Transform* LGAEBMDADEN(::RPG::GameCore::GameEntity* a1, ::RPGTools::Timeline::EmojiBubbleClip* a2)
 		{
-			return ((::UnityEngine::Transform*(*)(::PVOID, ::RPG::GameCore::GameEntity*, ::System::UInt32))((::PBYTE)hIl2Cpp + RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_LGAEBMDADEN_OFFSET))(this, a1, a2);
+			return ((::UnityEngine::Transform*(*)(::PVOID, ::RPG::GameCore::GameEntity*, ::RPGTools::Timeline::EmojiBubbleClip*))((::PBYTE)hIl2Cpp + RPGTOOLS_TIMELINE_EMOJIBUBBLEBEHAVIOUR_LGAEBMDADEN_OFFSET))(this, a1, a2);
 		}
 
 	};

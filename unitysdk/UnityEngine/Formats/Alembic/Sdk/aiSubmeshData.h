@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int aiSubmeshData_TypeDefinitionIndex = 46842;
+	inline static constexpr unsigned int aiSubmeshData_TypeDefinitionIndex = 47670;
 
 	struct alignas(8) aiSubmeshData
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/ComicDessertDropZoneKind.h"
 #include "unitysdk/System/Object.h"
 
-#define FNABCPPIKPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34E50)
+#define FNABCPPIKPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA5090)
 
-inline static constexpr unsigned int FNABCPPIKPA_TypeDefinitionIndex = 44727;
+inline static constexpr unsigned int FNABCPPIKPA_TypeDefinitionIndex = 45424;
 
 	class FNABCPPIKPA : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::CakeRace
 {
-	inline static constexpr unsigned int CakeRaceLoanPrepareType_TypeDefinitionIndex = 78796;
+	inline static constexpr unsigned int CakeRaceLoanPrepareType_TypeDefinitionIndex = 80041;
 
 	enum class CakeRaceLoanPrepareType : ::System::Int32
 	{

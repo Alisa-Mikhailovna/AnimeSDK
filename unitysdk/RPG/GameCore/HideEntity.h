@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HideEntity; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_HIDEENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97BC20)
-#define RPG_GAMECORE_HIDEENTITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E97BC30)
-#define RPG_GAMECORE_HIDEENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97BBF0)
+#define RPG_GAMECORE_HIDEENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F855650)
+#define RPG_GAMECORE_HIDEENTITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F855660)
+#define RPG_GAMECORE_HIDEENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F855620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HideEntity_TypeDefinitionIndex = 22055;
+	inline static constexpr unsigned int HideEntity_TypeDefinitionIndex = 22702;
 
 	class HideEntity : public ::RPG::GameCore::TaskConfig
 	{

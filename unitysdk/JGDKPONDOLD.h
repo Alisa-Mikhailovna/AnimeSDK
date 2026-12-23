@@ -13,36 +13,36 @@ namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Text; }
 
-#define JGDKPONDOLD_AOCANOGJPDC_OFFSET UNITYSDK_OFFSET(0xB9B2BB0)
-#define JGDKPONDOLD_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B2D40)
-#define JGDKPONDOLD_EPDNLPPFJMC_OFFSET UNITYSDK_OFFSET(0xB9B2940)
-#define JGDKPONDOLD_FJOIJMJEOGN_OFFSET UNITYSDK_OFFSET(0xB9B2420)
-#define JGDKPONDOLD_GKCIHCIAGNF_OFFSET UNITYSDK_OFFSET(0xB9B2700)
-#define JGDKPONDOLD_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xB9B2280)
-#define JGDKPONDOLD_OJHLLKFGIOH_OFFSET UNITYSDK_OFFSET(0xB9B2590)
-#define JGDKPONDOLD__ONBIND_OFFSET UNITYSDK_OFFSET(0xB9B1C70)
-#define JGDKPONDOLD___ONBUTTONCLICK_B__19_0_OFFSET UNITYSDK_OFFSET(0xB9B2DE0)
+#define JGDKPONDOLD_AOCANOGJPDC_OFFSET UNITYSDK_OFFSET(0xC096F40)
+#define JGDKPONDOLD_CTOR_OFFSET UNITYSDK_OFFSET(0xC0970D0)
+#define JGDKPONDOLD_EPDNLPPFJMC_OFFSET UNITYSDK_OFFSET(0xC096CD0)
+#define JGDKPONDOLD_FJOIJMJEOGN_OFFSET UNITYSDK_OFFSET(0xC0967B0)
+#define JGDKPONDOLD_GKCIHCIAGNF_OFFSET UNITYSDK_OFFSET(0xC096A90)
+#define JGDKPONDOLD_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC096610)
+#define JGDKPONDOLD_OJHLLKFGIOH_OFFSET UNITYSDK_OFFSET(0xC096920)
+#define JGDKPONDOLD__ONBIND_OFFSET UNITYSDK_OFFSET(0xC096000)
+#define JGDKPONDOLD___ONBUTTONCLICK_B__19_0_OFFSET UNITYSDK_OFFSET(0xC097170)
 
-inline static constexpr unsigned int JGDKPONDOLD_TypeDefinitionIndex = 74357;
+inline static constexpr unsigned int JGDKPONDOLD_TypeDefinitionIndex = 75567;
 
 	class JGDKPONDOLD : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Text* GIDAEFPOGHI; // 0x60
-		::RPG::Client::AnimatorButton* AAFGIHCCPOP; // 0x68
+		::UnityEngine::UI::Text* GIDAEFPOGHI; // 0x68
 		::UnityEngine::Transform* IKPLBMDLNFD; // 0x70
-		::UnityEngine::Transform* ACNEFGLKBKF; // 0x78
-		::UnityEngine::UI::Text* BCPFKOEODIO; // 0x80
-		::UnityEngine::UI::Text* LENCFMMAOIH; // 0x88
-		::System::Collections::Generic::List_1<::System::UInt32>* GEKNAHPEDIE; // 0x90
-		::UnityEngine::UI::Button* JJCEJBMJELA; // 0x98
-		::UnityEngine::Transform* GPINPEEEGEC; // 0xA0
-		::System::Text::StringBuilder* EEKCKMPNIPB; // 0xA8
-		::IJIJMJNMIIN* KCKANELOJKG; // 0xB0
-		::RPG::GameCore::BattleGridFightTeamTraitData* NHDBMHJLKNF; // 0xB8
-		::UnityEngine::Transform* EJLCPOKFBKO; // 0xC0
-		::UnityEngine::UI::Text* PPNBGHOPMNB; // 0xC8
-		::UnityEngine::Transform* OMLENALCNEG; // 0xD0
+		::UnityEngine::UI::Text* LENCFMMAOIH; // 0x78
+		::UnityEngine::Transform* ACNEFGLKBKF; // 0x80
+		::UnityEngine::Transform* OMLENALCNEG; // 0x88
+		::System::Text::StringBuilder* EEKCKMPNIPB; // 0x90
+		::UnityEngine::Transform* EJLCPOKFBKO; // 0x98
+		::UnityEngine::UI::Text* PPNBGHOPMNB; // 0xA0
+		::UnityEngine::UI::Button* JJCEJBMJELA; // 0xA8
+		::UnityEngine::UI::Text* BCPFKOEODIO; // 0xB0
+		::UnityEngine::Transform* GPINPEEEGEC; // 0xB8
+		::RPG::Client::AnimatorButton* AAFGIHCCPOP; // 0xC0
+		::RPG::GameCore::BattleGridFightTeamTraitData* NHDBMHJLKNF; // 0xC8
+		::System::Collections::Generic::List_1<::System::UInt32>* GEKNAHPEDIE; // 0xD0
+		::IJIJMJNMIIN* KCKANELOJKG; // 0xD8
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		// static const ::System::String* KJOAOPHMBPI; // 0x0
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournCollectionExhibitionDisplayableData_TypeDefinitionIndex = 69511;
+	inline static constexpr unsigned int IRogueTournCollectionExhibitionDisplayableData_TypeDefinitionIndex = 70712;
 
 	class IRogueTournCollectionExhibitionDisplayableData
 	{

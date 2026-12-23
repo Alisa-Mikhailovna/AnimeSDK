@@ -5,22 +5,22 @@ namespace RPG::Client::LittleGame { class ElfRestaurantGameEntity; }
 namespace RPG::GameCore { class ST_Main_ElfCustomerProcessBill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LLCHJHBLHEG_APCGKNBLMPE_OFFSET UNITYSDK_OFFSET(0xC001B90)
-#define LLCHJHBLHEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC0016B0)
-#define LLCHJHBLHEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0016E0)
-#define LLCHJHBLHEG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC0019B0)
-#define LLCHJHBLHEG_TICK_OFFSET UNITYSDK_OFFSET(0xC001A00)
+#define LLCHJHBLHEG_APCGKNBLMPE_OFFSET UNITYSDK_OFFSET(0xC768BF0)
+#define LLCHJHBLHEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC768710)
+#define LLCHJHBLHEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC768740)
+#define LLCHJHBLHEG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC768A10)
+#define LLCHJHBLHEG_TICK_OFFSET UNITYSDK_OFFSET(0xC768A60)
 
-inline static constexpr unsigned int LLCHJHBLHEG_TypeDefinitionIndex = 53260;
+inline static constexpr unsigned int LLCHJHBLHEG_TypeDefinitionIndex = 54373;
 
 	class LLCHJHBLHEG
 	{
 	public:
 		::RPG::Client::LittleGame::ElfRestaurantGameEntity* PCPOJALEGGF; // 0x28
-		::UnityEngine::Quaternion ACDOFFNEDEF; // 0x30
-		::System::Single PGMIOKKLHIE; // 0x40
-		::System::Single KLBFFEFFJID; // 0x44
-		::UnityEngine::Quaternion HBAIICJGPGC; // 0x48
+		::System::Single KLBFFEFFJID; // 0x30
+		::UnityEngine::Quaternion ACDOFFNEDEF; // 0x34
+		::UnityEngine::Quaternion HBAIICJGPGC; // 0x44
+		::System::Single PGMIOKKLHIE; // 0x54
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ST_Main_ElfCustomerProcessBill* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ST_Main_ElfCustomerProcessBill*))((::PBYTE)hIl2Cpp + LLCHJHBLHEG_CTOR_OFFSET))(this, a1, a2);

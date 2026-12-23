@@ -7,24 +7,24 @@ class DHOKPKHPKCH;
 class GGJBEDDBAJH;
 namespace RPG::Client { class MatchThreeBoard; }
 
-#define GGJBEDDBAJH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16941E50)
-#define GGJBEDDBAJH_CTOR_OFFSET UNITYSDK_OFFSET(0x16942440)
-#define GGJBEDDBAJH_LGAOOKPFIMF_OFFSET UNITYSDK_OFFSET(0x169423F0)
-#define GGJBEDDBAJH_ONCLEAR_OFFSET UNITYSDK_OFFSET(0x16941EE0)
-#define GGJBEDDBAJH_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x16941F70)
+#define GGJBEDDBAJH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17493FE0)
+#define GGJBEDDBAJH_CTOR_OFFSET UNITYSDK_OFFSET(0x174945D0)
+#define GGJBEDDBAJH_LGAOOKPFIMF_OFFSET UNITYSDK_OFFSET(0x17494580)
+#define GGJBEDDBAJH_ONCLEAR_OFFSET UNITYSDK_OFFSET(0x17494070)
+#define GGJBEDDBAJH_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x17494100)
 
-inline static constexpr unsigned int GGJBEDDBAJH_TypeDefinitionIndex = 67795;
+inline static constexpr unsigned int GGJBEDDBAJH_TypeDefinitionIndex = 68987;
 
 	class GGJBEDDBAJH : public ::FNIDIOCNBBI
 	{
 	public:
 		::DHOKPKHPKCH* MJKBBDNJFDN; // 0x28
-		::System::Boolean LLMLOGNFFCD; // 0x30
-		::System::Boolean AELFMDGFAIK; // 0x31
+		::RPG::Client::LittleGame::Match3::OpponentRole BDPIMPJOJBK; // 0x30
+		::System::Boolean AELFMDGFAIK; // 0x34
+		::System::Boolean LLMLOGNFFCD; // 0x35
 		::System::Byte _padding0[0x2];
-		::UnityEngine::Vector2 ICGKFDEILKA; // 0x34
-		::System::UInt32 IGDOFKLAILH; // 0x3C
-		::RPG::Client::LittleGame::Match3::OpponentRole BDPIMPJOJBK; // 0x40
+		::UnityEngine::Vector2 ICGKFDEILKA; // 0x38
+		::System::UInt32 IGDOFKLAILH; // 0x40
 		// static const ::System::Object JCENJMALKBB; // 0x0
 		// static const ::System::Object KMINGMBCIBI; // 0x0
 		::System::Void _ctor()

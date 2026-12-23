@@ -3,10 +3,10 @@
 class MLOGMOLADMP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GGOHGKBIOPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1694BBB0)
-#define GGOHGKBIOPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1694BBE0)
+#define GGOHGKBIOPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1749E240)
+#define GGOHGKBIOPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1749E270)
 
-inline static constexpr unsigned int GGOHGKBIOPO_TypeDefinitionIndex = 56114;
+inline static constexpr unsigned int GGOHGKBIOPO_TypeDefinitionIndex = 57243;
 
 	class GGOHGKBIOPO
 	{

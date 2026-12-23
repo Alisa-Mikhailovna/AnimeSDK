@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoginPanelFunction_TypeDefinitionIndex = 62540;
+	inline static constexpr unsigned int LoginPanelFunction_TypeDefinitionIndex = 63701;
 
 	enum class LoginPanelFunction : ::System::Int32
 	{

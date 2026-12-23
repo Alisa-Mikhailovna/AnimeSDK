@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightManager_GridFightCustomValue_ValueClassify_TypeDefinitionIndex = 57386;
+	inline static constexpr unsigned int GridFightManager_GridFightCustomValue_ValueClassify_TypeDefinitionIndex = 58516;
 
 	enum class GridFightManager_GridFightCustomValue_ValueClassify : ::System::Int32
 	{

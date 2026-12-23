@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonsterAvatarPropertySource_TypeDefinitionIndex = 63639;
+	inline static constexpr unsigned int MonsterAvatarPropertySource_TypeDefinitionIndex = 64816;
 
 	enum class MonsterAvatarPropertySource : ::System::Int32
 	{

@@ -5,25 +5,25 @@ namespace System { class Exception; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_GROWTHTARGETRELICRECOMMENDER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD18D20)
-#define RPG_CLIENT_GROWTHTARGETRELICRECOMMENDER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDD18D60)
-#define RPG_CLIENT_GROWTHTARGETRELICRECOMMENDER___C__PREPAREDATA_B__7_0_OFFSET UNITYSDK_OFFSET(0xDD18D70)
+#define RPG_CLIENT_GROWTHTARGETRELICRECOMMENDER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6BB3F0)
+#define RPG_CLIENT_GROWTHTARGETRELICRECOMMENDER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE6BB430)
+#define RPG_CLIENT_GROWTHTARGETRELICRECOMMENDER___C__PREPAREDATA_B__7_0_OFFSET UNITYSDK_OFFSET(0xE6BB440)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GrowthTargetRelicRecommender___c_TypeDefinitionIndex = 67531;
+	inline static constexpr unsigned int GrowthTargetRelicRecommender___c_TypeDefinitionIndex = 68723;
 
 	class GrowthTargetRelicRecommender___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x176F0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26E70);
 		}
 
 		static ::System::Action_1<::System::Exception*>** StaticGet___9__7_0()
 		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x176F8);
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26E78);
 		}
 
 		static ::System::Void _cctor()

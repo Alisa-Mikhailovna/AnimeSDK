@@ -4,9 +4,9 @@
 namespace RPG::Client::PixAir { class PixAirEquipItemChangeInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EEBDFMJEMBM_CTOR_OFFSET UNITYSDK_OFFSET(0x147E88A0)
+#define EEBDFMJEMBM_CTOR_OFFSET UNITYSDK_OFFSET(0x15D38140)
 
-inline static constexpr unsigned int EEBDFMJEMBM_TypeDefinitionIndex = 82048;
+inline static constexpr unsigned int EEBDFMJEMBM_TypeDefinitionIndex = 83959;
 
 	class EEBDFMJEMBM : public ::System::Object
 	{

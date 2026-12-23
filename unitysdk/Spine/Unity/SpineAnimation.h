@@ -3,11 +3,11 @@
 #include "unitysdk/Spine/Unity/SpineAttributeBase.h"
 namespace System { class String; }
 
-#define SPINE_UNITY_SPINEANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE2030)
+#define SPINE_UNITY_SPINEANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x20EDD5F0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SpineAnimation_TypeDefinitionIndex = 46168;
+	inline static constexpr unsigned int SpineAnimation_TypeDefinitionIndex = 46996;
 
 	class SpineAnimation : public ::Spine::Unity::SpineAttributeBase
 	{

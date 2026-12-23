@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int MeshArrays_TypeDefinitionIndex = 45475;
+	inline static constexpr unsigned int MeshArrays_TypeDefinitionIndex = 46303;
 
 	enum class MeshArrays : ::System::Int32
 	{

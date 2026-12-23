@@ -4,12 +4,12 @@
 namespace RPG::Client { class HeliobusChallengeTargetData; }
 namespace RPG::GameCore { class BattleTargetConfigRow; }
 
-#define RPG_CLIENT_HELIOBUSCHALLENGETARGETDATA_CTOR_1_OFFSET UNITYSDK_OFFSET(0xDD48A90)
-#define RPG_CLIENT_HELIOBUSCHALLENGETARGETDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDD48850)
+#define RPG_CLIENT_HELIOBUSCHALLENGETARGETDATA_CTOR_1_OFFSET UNITYSDK_OFFSET(0xE6EB250)
+#define RPG_CLIENT_HELIOBUSCHALLENGETARGETDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE6EB010)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HeliobusChallengeTargetData_TypeDefinitionIndex = 67583;
+	inline static constexpr unsigned int HeliobusChallengeTargetData_TypeDefinitionIndex = 68775;
 
 	class HeliobusChallengeTargetData : public ::System::Object
 	{

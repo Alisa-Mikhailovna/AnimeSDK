@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ForceIgnoreTickLodReason_TypeDefinitionIndex = 59020;
+	inline static constexpr unsigned int ForceIgnoreTickLodReason_TypeDefinitionIndex = 60152;
 
 	enum class ForceIgnoreTickLodReason : ::System::Int32
 	{

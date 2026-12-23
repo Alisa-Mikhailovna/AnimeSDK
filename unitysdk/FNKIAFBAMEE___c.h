@@ -5,29 +5,29 @@ class FPPNANNOMPF;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FNKIAFBAMEE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x167EA0A0)
-#define FNKIAFBAMEE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x167EA0E0)
-#define FNKIAFBAMEE___C__BUILDGAMESETTLECONTEXT_B__19_0_OFFSET UNITYSDK_OFFSET(0x167EA0F0)
-#define FNKIAFBAMEE___C___BUILDOFFLINELEVELDATA_B__20_0_OFFSET UNITYSDK_OFFSET(0x167EA100)
+#define FNKIAFBAMEE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x172E2DA0)
+#define FNKIAFBAMEE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x172E2DE0)
+#define FNKIAFBAMEE___C__BUILDGAMESETTLECONTEXT_B__19_0_OFFSET UNITYSDK_OFFSET(0x172E2DF0)
+#define FNKIAFBAMEE___C___BUILDOFFLINELEVELDATA_B__20_0_OFFSET UNITYSDK_OFFSET(0x172E2E00)
 
-inline static constexpr unsigned int FNKIAFBAMEE___c_TypeDefinitionIndex = 84072;
+inline static constexpr unsigned int FNKIAFBAMEE___c_TypeDefinitionIndex = 86732;
 
 	class FNKIAFBAMEE___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::FPPNANNOMPF*, ::System::Boolean>** StaticGet___9__20_0()
 		{
-			return (::System::Func_2<::FPPNANNOMPF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69AE0);
+			return (::System::Func_2<::FPPNANNOMPF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44D50);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69AE8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44D58);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::System::Int32>** StaticGet___9__19_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69AF0);
+			return (::System::Func_2<::System::UInt32, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44D60);
 		}
 
 		static ::System::Void _cctor()

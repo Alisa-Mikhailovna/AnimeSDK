@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetWaypointSafeZone; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADAGAKBMIML_CTOR_OFFSET UNITYSDK_OFFSET(0xB79A830)
-#define ADAGAKBMIML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB79A860)
+#define ADAGAKBMIML_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE6260)
+#define ADAGAKBMIML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAE6290)
 
-inline static constexpr unsigned int ADAGAKBMIML_TypeDefinitionIndex = 59857;
+inline static constexpr unsigned int ADAGAKBMIML_TypeDefinitionIndex = 60991;
 
 	class ADAGAKBMIML
 	{

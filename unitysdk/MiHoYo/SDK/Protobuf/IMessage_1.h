@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Protobuf
 {
-	inline static constexpr unsigned int IMessage_1_TypeDefinitionIndex = 36651;
+	inline static constexpr unsigned int IMessage_1_TypeDefinitionIndex = 37409;
 
 	template <typename T>
 	class IMessage_1

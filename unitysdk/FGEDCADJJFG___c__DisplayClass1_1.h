@@ -3,12 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define FGEDCADJJFG___C__DISPLAYCLASS1_1_CTOR_OFFSET UNITYSDK_OFFSET(0x166795B0)
-#define FGEDCADJJFG___C__DISPLAYCLASS1_1__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0x166797E0)
+#define FGEDCADJJFG___C__DISPLAYCLASS1_1_CTOR_OFFSET UNITYSDK_OFFSET(0x171A3CB0)
+#define FGEDCADJJFG___C__DISPLAYCLASS1_1__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0x171A3CC0)
 
-inline static constexpr unsigned int FGEDCADJJFG___c__DisplayClass1_1_TypeDefinitionIndex = 79945;
+inline static constexpr unsigned int FGEDCADJJFG___c__DisplayClass1_1_TypeDefinitionIndex = 81526;
 
-	template <typename T>
 	class FGEDCADJJFG___c__DisplayClass1_1 : public ::System::Object
 	{
 	public:

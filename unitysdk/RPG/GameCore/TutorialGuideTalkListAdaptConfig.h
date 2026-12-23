@@ -8,12 +8,12 @@ namespace RPG::GameCore { class TutorialGuideTalkListAdaptConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_TUTORIALGUIDETALKLISTADAPTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE7F010)
-#define RPG_GAMECORE_TUTORIALGUIDETALKLISTADAPTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE7EE30)
+#define RPG_GAMECORE_TUTORIALGUIDETALKLISTADAPTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD28F90)
+#define RPG_GAMECORE_TUTORIALGUIDETALKLISTADAPTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD28DB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialGuideTalkListAdaptConfig_TypeDefinitionIndex = 24855;
+	inline static constexpr unsigned int TutorialGuideTalkListAdaptConfig_TypeDefinitionIndex = 25507;
 
 	class TutorialGuideTalkListAdaptConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/TextID.h"
 #include "unitysdk/System/Object.h"
 
-#define LHHCPMMADKG_CTOR_OFFSET UNITYSDK_OFFSET(0xBF49260)
+#define LHHCPMMADKG_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A7F00)
 
-inline static constexpr unsigned int LHHCPMMADKG_TypeDefinitionIndex = 56538;
+inline static constexpr unsigned int LHHCPMMADKG_TypeDefinitionIndex = 57667;
 
 	class LHHCPMMADKG : public ::System::Object
 	{

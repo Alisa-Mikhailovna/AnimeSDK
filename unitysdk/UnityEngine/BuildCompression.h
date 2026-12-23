@@ -3,32 +3,32 @@
 #include "unitysdk/UnityEngine/CompressionLevel.h"
 #include "unitysdk/UnityEngine/CompressionType.h"
 
-#define UNITYENGINE_BUILDCOMPRESSION_CCTOR_OFFSET UNITYSDK_OFFSET(0x20672910)
-#define UNITYENGINE_BUILDCOMPRESSION_CTOR_OFFSET UNITYSDK_OFFSET(0x16980)
-#define UNITYENGINE_BUILDCOMPRESSION_SET_BLOCKSIZE_OFFSET UNITYSDK_OFFSET(0xACF0)
-#define UNITYENGINE_BUILDCOMPRESSION_SET_COMPRESSION_OFFSET UNITYSDK_OFFSET(0xAF40)
-#define UNITYENGINE_BUILDCOMPRESSION_SET_LEVEL_OFFSET UNITYSDK_OFFSET(0x12B20)
+#define UNITYENGINE_BUILDCOMPRESSION_CCTOR_OFFSET UNITYSDK_OFFSET(0x2156A6E0)
+#define UNITYENGINE_BUILDCOMPRESSION_CTOR_OFFSET UNITYSDK_OFFSET(0x19340)
+#define UNITYENGINE_BUILDCOMPRESSION_SET_BLOCKSIZE_OFFSET UNITYSDK_OFFSET(0xB2F0)
+#define UNITYENGINE_BUILDCOMPRESSION_SET_COMPRESSION_OFFSET UNITYSDK_OFFSET(0xB540)
+#define UNITYENGINE_BUILDCOMPRESSION_SET_LEVEL_OFFSET UNITYSDK_OFFSET(0xFF70)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int BuildCompression_TypeDefinitionIndex = 5778;
+	inline static constexpr unsigned int BuildCompression_TypeDefinitionIndex = 5791;
 
 	struct alignas(4) BuildCompression
 	{
 		::UnityEngine::CompressionType _compression; // 0x10
 		::UnityEngine::CompressionLevel _level; // 0x14
 		::System::UInt32 _blockSize; // 0x18
-		static ::UnityEngine::BuildCompression* StaticGet_LZ4()
+		static ::UnityEngine::BuildCompression* StaticGet_LZMA()
 		{
 			return (::UnityEngine::BuildCompression*)UnitySDK::FromName("UnityEngine", "BuildCompression")->GetStaticField(0x260);
 		}
 
-		static ::UnityEngine::BuildCompression* StaticGet_LZMA()
+		static ::UnityEngine::BuildCompression* StaticGet_LZ4()
 		{
 			return (::UnityEngine::BuildCompression*)UnitySDK::FromName("UnityEngine", "BuildCompression")->GetStaticField(0x26C);
 		}
 
-		static ::UnityEngine::BuildCompression* StaticGet_UncompressedRuntime()
+		static ::UnityEngine::BuildCompression* StaticGet_LZ4Runtime()
 		{
 			return (::UnityEngine::BuildCompression*)UnitySDK::FromName("UnityEngine", "BuildCompression")->GetStaticField(0x278);
 		}
@@ -38,7 +38,7 @@ namespace UnityEngine
 			return (::UnityEngine::BuildCompression*)UnitySDK::FromName("UnityEngine", "BuildCompression")->GetStaticField(0x284);
 		}
 
-		static ::UnityEngine::BuildCompression* StaticGet_LZ4Runtime()
+		static ::UnityEngine::BuildCompression* StaticGet_UncompressedRuntime()
 		{
 			return (::UnityEngine::BuildCompression*)UnitySDK::FromName("UnityEngine", "BuildCompression")->GetStaticField(0x290);
 		}

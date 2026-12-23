@@ -6,13 +6,13 @@ namespace RPG::Client { class GridFightEquipCraftRecipe; }
 namespace RPG::Client { class GridFightEquipCraftRecipeCollection; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD1B80)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS12_0__CANUSEDTOCRAFT_B__0_OFFSET UNITYSDK_OFFSET(0xDAD2980)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS12_0__CANUSEDTOCRAFT_B__1_OFFSET UNITYSDK_OFFSET(0xDAD2AD0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE45A0C0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS12_0__CANUSEDTOCRAFT_B__0_OFFSET UNITYSDK_OFFSET(0xE45AEB0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS12_0__CANUSEDTOCRAFT_B__1_OFFSET UNITYSDK_OFFSET(0xE45B000)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipCraftMapInfo___c__DisplayClass12_0_TypeDefinitionIndex = 66050;
+	inline static constexpr unsigned int GridFightEquipCraftMapInfo___c__DisplayClass12_0_TypeDefinitionIndex = 67238;
 
 	class GridFightEquipCraftMapInfo___c__DisplayClass12_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityAlley
 {
-	inline static constexpr unsigned int AlleyPackDragStateEnum_TypeDefinitionIndex = 76234;
+	inline static constexpr unsigned int AlleyPackDragStateEnum_TypeDefinitionIndex = 77478;
 
 	enum class AlleyPackDragStateEnum : ::System::Int32
 	{

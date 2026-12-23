@@ -4,11 +4,11 @@ namespace RPG::GameCore { class GameEntityList; }
 namespace RPG::GameCore { class HitDamageSplit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AEALFONCGGD_CTOR_OFFSET UNITYSDK_OFFSET(0xB7AF200)
-#define AEALFONCGGD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7AF230)
-#define AEALFONCGGD_POBOCAFKFMA_OFFSET UNITYSDK_OFFSET(0xB7AF870)
+#define AEALFONCGGD_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFDFC0)
+#define AEALFONCGGD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAFDFF0)
+#define AEALFONCGGD_POBOCAFKFMA_OFFSET UNITYSDK_OFFSET(0xBAFE620)
 
-inline static constexpr unsigned int AEALFONCGGD_TypeDefinitionIndex = 56280;
+inline static constexpr unsigned int AEALFONCGGD_TypeDefinitionIndex = 57409;
 
 	class AEALFONCGGD
 	{

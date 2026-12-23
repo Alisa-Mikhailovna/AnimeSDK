@@ -6,21 +6,21 @@ class CEKGGHILKPC;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define CEKGGHILKPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED47B70)
-#define CEKGGHILKPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED47810)
+#define CEKGGHILKPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBA6530)
+#define CEKGGHILKPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FBA61D0)
 
-inline static constexpr unsigned int CEKGGHILKPC_TypeDefinitionIndex = 11623;
+inline static constexpr unsigned int CEKGGHILKPC_TypeDefinitionIndex = 11986;
 
 	class CEKGGHILKPC : public ::System::Object
 	{
 	public:
-		::System::String* GKLAPFJKONI; // 0x10
-		::System::String* LFMFLBMDCGE; // 0x18
-		::System::String* GAIFKHJMCJO; // 0x20
-		::System::String* MEPIMHPJKPP; // 0x28
-		::System::String* NCCJOMIOKML; // 0x30
-		::System::String* OHMIIOMCIMA; // 0x38
-		::System::String* EMFJFPAAEMB; // 0x40
+		::System::String* NCCJOMIOKML; // 0x10
+		::System::String* GAIFKHJMCJO; // 0x18
+		::System::String* LFMFLBMDCGE; // 0x20
+		::System::String* OHMIIOMCIMA; // 0x28
+		::System::String* EMFJFPAAEMB; // 0x30
+		::System::String* MEPIMHPJKPP; // 0x38
+		::System::String* GKLAPFJKONI; // 0x40
 		::RPG::GameCore::FateRinHouguOwnerType GHNJCLNKGHH; // 0x48
 		::System::UInt32 PKJDFMCKNMC; // 0x4C
 		::System::UInt32 HHDMOCBJKOF; // 0x50

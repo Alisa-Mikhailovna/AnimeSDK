@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayVoice_Single; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PLAYVOICE_SINGLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB4C560)
-#define RPG_GAMECORE_PLAYVOICE_SINGLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB4C570)
-#define RPG_GAMECORE_PLAYVOICE_SINGLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB4C530)
+#define RPG_GAMECORE_PLAYVOICE_SINGLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F6AC0)
+#define RPG_GAMECORE_PLAYVOICE_SINGLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F6AD0)
+#define RPG_GAMECORE_PLAYVOICE_SINGLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F6A90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayVoice_Single_TypeDefinitionIndex = 20955;
+	inline static constexpr unsigned int PlayVoice_Single_TypeDefinitionIndex = 21602;
 
 	class PlayVoice_Single : public ::RPG::GameCore::TaskConfig
 	{

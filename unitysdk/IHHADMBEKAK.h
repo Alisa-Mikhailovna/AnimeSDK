@@ -3,10 +3,10 @@
 class OHONOHOIOJA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IHHADMBEKAK_CTOR_OFFSET UNITYSDK_OFFSET(0x173D5B90)
-#define IHHADMBEKAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173D5BC0)
+#define IHHADMBEKAK_CTOR_OFFSET UNITYSDK_OFFSET(0xBD8D150)
+#define IHHADMBEKAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD8D180)
 
-inline static constexpr unsigned int IHHADMBEKAK_TypeDefinitionIndex = 56227;
+inline static constexpr unsigned int IHHADMBEKAK_TypeDefinitionIndex = 57356;
 
 	class IHHADMBEKAK
 	{

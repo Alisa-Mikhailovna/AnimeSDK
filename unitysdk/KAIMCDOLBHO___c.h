@@ -4,18 +4,18 @@
 class KAIMCDOLBHO;
 namespace System { class Object; }
 
-#define KAIMCDOLBHO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAF9D10)
-#define KAIMCDOLBHO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF9D50)
-#define KAIMCDOLBHO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FAF9D60)
+#define KAIMCDOLBHO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209D4C40)
+#define KAIMCDOLBHO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209D4C80)
+#define KAIMCDOLBHO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x209D4C90)
 
-inline static constexpr unsigned int KAIMCDOLBHO___c_TypeDefinitionIndex = 27917;
+inline static constexpr unsigned int KAIMCDOLBHO___c_TypeDefinitionIndex = 28635;
 
 	class KAIMCDOLBHO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B7F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AF00);
 		}
 
 		static ::System::Void _cctor()

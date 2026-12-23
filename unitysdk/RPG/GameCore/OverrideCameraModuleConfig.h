@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class OverrideCameraModuleConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_OVERRIDECAMERAMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFF7B0)
-#define RPG_GAMECORE_OVERRIDECAMERAMODULECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAFF6A0)
+#define RPG_GAMECORE_OVERRIDECAMERAMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A9D80)
+#define RPG_GAMECORE_OVERRIDECAMERAMODULECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A9C70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OverrideCameraModuleConfig_TypeDefinitionIndex = 22598;
+	inline static constexpr unsigned int OverrideCameraModuleConfig_TypeDefinitionIndex = 23245;
 
 	class OverrideCameraModuleConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,18 +4,18 @@
 class AGEPCIIPMEF;
 namespace System { class Object; }
 
-#define AGEPCIIPMEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3E97C0)
-#define AGEPCIIPMEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E97F0)
-#define AGEPCIIPMEF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F3E9800)
+#define AGEPCIIPMEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202B3A40)
+#define AGEPCIIPMEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202B3A70)
+#define AGEPCIIPMEF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x202B3A80)
 
-inline static constexpr unsigned int AGEPCIIPMEF___c_TypeDefinitionIndex = 27610;
+inline static constexpr unsigned int AGEPCIIPMEF___c_TypeDefinitionIndex = 28328;
 
 	class AGEPCIIPMEF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C660);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28B50);
 		}
 
 		static ::System::Void _cctor()

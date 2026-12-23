@@ -3,14 +3,14 @@
 
 namespace Proto
 {
-	inline static constexpr unsigned int ItemCost_ItemOneofCase_TypeDefinitionIndex = 28366;
+	inline static constexpr unsigned int ItemCost_ItemOneofCase_TypeDefinitionIndex = 29084;
 
 	enum class ItemCost_ItemOneofCase : ::System::Int32
 	{
 		None = 0,
-		PileItem = 3,
-		EquipmentUniqueId = 9,
-		RelicUniqueId = 11,
-		BlindBoxPetUid = 5,
+		PileItem = 12,
+		EquipmentUniqueId = 3,
+		RelicUniqueId = 2,
+		BlindBoxPetUid = 7,
 	};
 }

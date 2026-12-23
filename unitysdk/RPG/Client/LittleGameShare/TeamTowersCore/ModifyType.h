@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::TeamTowersCore
 {
-	inline static constexpr unsigned int ModifyType_TypeDefinitionIndex = 38052;
+	inline static constexpr unsigned int ModifyType_TypeDefinitionIndex = 38712;
 
 	enum class ModifyType : ::System::Int32
 	{

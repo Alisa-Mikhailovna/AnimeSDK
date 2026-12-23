@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int DynamicCollisionRegisterReason_TypeDefinitionIndex = 44247;
+	inline static constexpr unsigned int DynamicCollisionRegisterReason_TypeDefinitionIndex = 44905;
 
 	enum class DynamicCollisionRegisterReason : ::System::Byte
 	{

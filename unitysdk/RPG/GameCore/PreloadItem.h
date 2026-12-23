@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PreloadItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PRELOADITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB58C40)
-#define RPG_GAMECORE_PRELOADITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB58B40)
+#define RPG_GAMECORE_PRELOADITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA30940)
+#define RPG_GAMECORE_PRELOADITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA30840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PreloadItem_TypeDefinitionIndex = 16524;
+	inline static constexpr unsigned int PreloadItem_TypeDefinitionIndex = 16955;
 
 	class PreloadItem : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client { class Airline; }
 
-#define JJBAAGFMEKM_CTOR_OFFSET UNITYSDK_OFFSET(0x14970)
+#define JJBAAGFMEKM_CTOR_OFFSET UNITYSDK_OFFSET(0x172A0)
 
-inline static constexpr unsigned int JJBAAGFMEKM_TypeDefinitionIndex = 61058;
+inline static constexpr unsigned int JJBAAGFMEKM_TypeDefinitionIndex = 62195;
 
 	struct alignas(8) JJBAAGFMEKM
 	{

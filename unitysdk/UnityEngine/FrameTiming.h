@@ -11,8 +11,9 @@ namespace UnityEngine
 		::System::Double cpuFrameTime; // 0x18
 		::System::UInt64 cpuTimeFrameComplete; // 0x20
 		::System::Double gpuFrameTime; // 0x28
-		::System::Single heightScale; // 0x30
-		::System::Single widthScale; // 0x34
-		::System::UInt32 syncInterval; // 0x38
+		::System::Double gpuRenderingTime; // 0x30
+		::System::Single heightScale; // 0x38
+		::System::Single widthScale; // 0x3C
+		::System::UInt32 syncInterval; // 0x40
 	};
 }

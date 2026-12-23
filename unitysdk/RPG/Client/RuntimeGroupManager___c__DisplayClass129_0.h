@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MapDistrictDef; }
 
-#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS129_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEAEB280)
-#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS129_0___REMOVELOCALLEGACYDISTRICT_B__0_OFFSET UNITYSDK_OFFSET(0xEAEE540)
+#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS129_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF4AA4F0)
+#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS129_0___REMOVELOCALLEGACYDISTRICT_B__0_OFFSET UNITYSDK_OFFSET(0xF4AA500)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RuntimeGroupManager___c__DisplayClass129_0_TypeDefinitionIndex = 63484;
+	inline static constexpr unsigned int RuntimeGroupManager___c__DisplayClass129_0_TypeDefinitionIndex = 64662;
 
 	class RuntimeGroupManager___c__DisplayClass129_0 : public ::System::Object
 	{

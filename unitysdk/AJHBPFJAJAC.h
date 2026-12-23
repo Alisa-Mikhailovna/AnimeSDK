@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/IIJLENHLAIJ.h"
 
-#define AJHBPFJAJAC_CTOR_OFFSET UNITYSDK_OFFSET(0x12D9B5E0)
-#define AJHBPFJAJAC_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x12D9B620)
+#define AJHBPFJAJAC_CTOR_OFFSET UNITYSDK_OFFSET(0x12A51F50)
+#define AJHBPFJAJAC_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x12A51F90)
 
-inline static constexpr unsigned int AJHBPFJAJAC_TypeDefinitionIndex = 62719;
+inline static constexpr unsigned int AJHBPFJAJAC_TypeDefinitionIndex = 63880;
 
 	class AJHBPFJAJAC : public ::IIJLENHLAIJ
 	{

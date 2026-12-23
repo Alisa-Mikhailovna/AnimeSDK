@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class Freelook3rdVCamConfigChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLLFPJGJKMC_CTOR_OFFSET UNITYSDK_OFFSET(0x16A3E990)
-#define GLLFPJGJKMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A3E9C0)
+#define GLLFPJGJKMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1755B4B0)
+#define GLLFPJGJKMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1755B4E0)
 
-inline static constexpr unsigned int GLLFPJGJKMC_TypeDefinitionIndex = 56254;
+inline static constexpr unsigned int GLLFPJGJKMC_TypeDefinitionIndex = 57383;
 
 	class GLLFPJGJKMC
 	{

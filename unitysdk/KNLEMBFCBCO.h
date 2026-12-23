@@ -4,10 +4,10 @@
 class NBPHDOPHNKH;
 namespace System { class String; }
 
-#define KNLEMBFCBCO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAB5DF0)
-#define KNLEMBFCBCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB5E80)
+#define KNLEMBFCBCO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E905FD0)
+#define KNLEMBFCBCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E906060)
 
-inline static constexpr unsigned int KNLEMBFCBCO_TypeDefinitionIndex = 44400;
+inline static constexpr unsigned int KNLEMBFCBCO_TypeDefinitionIndex = 45058;
 
 	class KNLEMBFCBCO : public ::System::Object
 	{

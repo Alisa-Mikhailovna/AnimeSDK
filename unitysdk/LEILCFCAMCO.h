@@ -5,24 +5,23 @@ class KAANKGHDHCB;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define LEILCFCAMCO_ADEGKJGNLGG_OFFSET UNITYSDK_OFFSET(0xBEEB0E0)
-#define LEILCFCAMCO_CTOR_OFFSET UNITYSDK_OFFSET(0xBEEB040)
-#define LEILCFCAMCO_GET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xBEEB020)
-#define LEILCFCAMCO_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xBEEB8A0)
-#define LEILCFCAMCO_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xBEEB8F0)
-#define LEILCFCAMCO_SET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xBEEB030)
-#define LEILCFCAMCO_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBEEC250)
+#define LEILCFCAMCO_ADEGKJGNLGG_OFFSET UNITYSDK_OFFSET(0xC63A360)
+#define LEILCFCAMCO_CTOR_OFFSET UNITYSDK_OFFSET(0xC63A2C0)
+#define LEILCFCAMCO_GET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xC63A2A0)
+#define LEILCFCAMCO_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC63AB20)
+#define LEILCFCAMCO_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC63AB70)
+#define LEILCFCAMCO_SET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xC63A2B0)
+#define LEILCFCAMCO_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC63B4D0)
 
-inline static constexpr unsigned int LEILCFCAMCO_TypeDefinitionIndex = 85141;
+inline static constexpr unsigned int LEILCFCAMCO_TypeDefinitionIndex = 88500;
 
 	class LEILCFCAMCO : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Queue_1<::KAANKGHDHCB*>* OJFECHILFHG; // 0x10
 		::System::String* IPKCFNKIDMB; // 0x18
-		::System::Boolean _IsRunning_k__BackingField; // 0x20
-		::System::Byte _padding0[0x3];
-		::System::Int32 HLLMPHJOKFC; // 0x24
+		::System::Int32 HLLMPHJOKFC; // 0x20
+		::System::Boolean _IsRunning_k__BackingField; // 0x24
 		::System::Void _ctor(::System::String* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + LEILCFCAMCO_CTOR_OFFSET))(this, a1);

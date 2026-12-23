@@ -7,9 +7,9 @@
 class PMGIMPDMIKC;
 namespace System { class String; }
 
-#define HJMFDDMHOJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB1400)
+#define HJMFDDMHOJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB236B0)
 
-inline static constexpr unsigned int HJMFDDMHOJC_TypeDefinitionIndex = 44668;
+inline static constexpr unsigned int HJMFDDMHOJC_TypeDefinitionIndex = 45365;
 
 	class HJMFDDMHOJC : public ::System::Object
 	{
@@ -17,15 +17,16 @@ inline static constexpr unsigned int HJMFDDMHOJC_TypeDefinitionIndex = 44668;
 		::System::String* PFAHDCPHKIH; // 0x10
 		::Il2CppArray<::PMGIMPDMIKC*>* JLFFNDBKBOA; // 0x18
 		::RPG::GameCore::FixPoint EMFGEFNHOIB; // 0x20
-		::RPG::GameCore::FixPoint MCCIKOBOIEM; // 0x28
-		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x30
-		::System::UInt32 OLGJGECHDOF; // 0x3C
-		::System::Boolean MBNJBEPIIGJ; // 0x40
-		::System::Byte _padding0[0x3];
-		::System::Int32 NJIOMOHBILM; // 0x44
-		::RPG::GameCore::FixPoint PJCLCODCBKN; // 0x48
+		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x28
+		::UnityEngine::Quaternion NMELCPIOKNO; // 0x34
+		::System::Byte _padding0[0x4];
+		::RPG::GameCore::FixPoint MCCIKOBOIEM; // 0x48
 		::UnityEngine::Vector3 NEMDKBKDFDN; // 0x50
-		::UnityEngine::Quaternion NMELCPIOKNO; // 0x5C
+		::System::Int32 NJIOMOHBILM; // 0x5C
+		::System::UInt32 OLGJGECHDOF; // 0x60
+		::System::Boolean MBNJBEPIIGJ; // 0x64
+		::System::Byte _padding1[0x3];
+		::RPG::GameCore::FixPoint PJCLCODCBKN; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HJMFDDMHOJC_CTOR_OFFSET))(this);

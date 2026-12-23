@@ -5,12 +5,12 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Text::RegularExpressions { class Match; }
 
-#define IFIX_CORE_PATCHMANAGER__READMETHOD_C__ANONSTOREY0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB49300)
-#define IFIX_CORE_PATCHMANAGER__READMETHOD_C__ANONSTOREY0___M__0_OFFSET UNITYSDK_OFFSET(0x1CB57B80)
+#define IFIX_CORE_PATCHMANAGER__READMETHOD_C__ANONSTOREY0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D964930)
+#define IFIX_CORE_PATCHMANAGER__READMETHOD_C__ANONSTOREY0___M__0_OFFSET UNITYSDK_OFFSET(0x1D973240)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int PatchManager__readMethod_c__AnonStorey0_TypeDefinitionIndex = 7114;
+	inline static constexpr unsigned int PatchManager__readMethod_c__AnonStorey0_TypeDefinitionIndex = 7127;
 
 	class PatchManager__readMethod_c__AnonStorey0 : public ::System::Object
 	{

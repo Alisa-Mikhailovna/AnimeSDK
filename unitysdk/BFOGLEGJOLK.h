@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BFOGLEGJOLK_TypeDefinitionIndex = 10875;
+inline static constexpr unsigned int BFOGLEGJOLK_TypeDefinitionIndex = 11165;
 
 	struct alignas(4) BFOGLEGJOLK
 	{

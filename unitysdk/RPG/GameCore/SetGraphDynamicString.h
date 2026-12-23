@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class SetGraphDynamicString; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETGRAPHDYNAMICSTRING_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC70C0)
-#define RPG_GAMECORE_SETGRAPHDYNAMICSTRING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC70D0)
-#define RPG_GAMECORE_SETGRAPHDYNAMICSTRING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC7080)
+#define RPG_GAMECORE_SETGRAPHDYNAMICSTRING_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB6E710)
+#define RPG_GAMECORE_SETGRAPHDYNAMICSTRING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB6E720)
+#define RPG_GAMECORE_SETGRAPHDYNAMICSTRING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB6E6D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetGraphDynamicString_TypeDefinitionIndex = 21048;
+	inline static constexpr unsigned int SetGraphDynamicString_TypeDefinitionIndex = 21695;
 
 	class SetGraphDynamicString : public ::RPG::GameCore::TaskConfig
 	{

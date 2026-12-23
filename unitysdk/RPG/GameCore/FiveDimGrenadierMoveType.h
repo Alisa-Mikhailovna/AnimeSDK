@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimGrenadierMoveType_TypeDefinitionIndex = 16869;
+	inline static constexpr unsigned int FiveDimGrenadierMoveType_TypeDefinitionIndex = 17484;
 
 	enum class FiveDimGrenadierMoveType : ::System::Int32
 	{

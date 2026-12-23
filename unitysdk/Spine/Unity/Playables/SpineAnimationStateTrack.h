@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 namespace UnityEngine { class GameObject; }
 
-#define SPINE_UNITY_PLAYABLES_SPINEANIMATIONSTATETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1FFA5400)
-#define SPINE_UNITY_PLAYABLES_SPINEANIMATIONSTATETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA5A50)
+#define SPINE_UNITY_PLAYABLES_SPINEANIMATIONSTATETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x20EA08F0)
+#define SPINE_UNITY_PLAYABLES_SPINEANIMATIONSTATETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x20EA0F40)
 
 namespace Spine::Unity::Playables
 {
-	inline static constexpr unsigned int SpineAnimationStateTrack_TypeDefinitionIndex = 46940;
+	inline static constexpr unsigned int SpineAnimationStateTrack_TypeDefinitionIndex = 47768;
 
 	class SpineAnimationStateTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

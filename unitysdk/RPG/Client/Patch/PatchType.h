@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Patch
 {
-	inline static constexpr unsigned int PatchType_TypeDefinitionIndex = 85110;
+	inline static constexpr unsigned int PatchType_TypeDefinitionIndex = 88469;
 
 	enum class PatchType : ::System::Int32
 	{

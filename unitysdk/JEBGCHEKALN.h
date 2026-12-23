@@ -3,10 +3,10 @@
 #include "unitysdk/IHDHPABKGPB.h"
 namespace UnityEngine { class Transform; }
 
-#define JEBGCHEKALN_CTOR_OFFSET UNITYSDK_OFFSET(0xB9617E0)
-#define JEBGCHEKALN_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xB961850)
+#define JEBGCHEKALN_CTOR_OFFSET UNITYSDK_OFFSET(0xC0427A0)
+#define JEBGCHEKALN_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC042810)
 
-inline static constexpr unsigned int JEBGCHEKALN_TypeDefinitionIndex = 71758;
+inline static constexpr unsigned int JEBGCHEKALN_TypeDefinitionIndex = 72969;
 
 	class JEBGCHEKALN : public ::IHDHPABKGPB
 	{

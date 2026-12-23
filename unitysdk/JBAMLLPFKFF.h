@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/TargetAliasPrecedence.h"
 #include "unitysdk/System/Object.h"
-class JBAMLLPFKFF_GMMEADJNPBI;
+class JBAMLLPFKFF_GDBJNDJCJIH;
 
-#define JBAMLLPFKFF_CTOR_OFFSET UNITYSDK_OFFSET(0xB897500)
+#define JBAMLLPFKFF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF6CA20)
 
-inline static constexpr unsigned int JBAMLLPFKFF_TypeDefinitionIndex = 60342;
+inline static constexpr unsigned int JBAMLLPFKFF_TypeDefinitionIndex = 61478;
 
 	class JBAMLLPFKFF : public ::System::Object
 	{
 	public:
-		::JBAMLLPFKFF_GMMEADJNPBI* MMLNGGEKDEN; // 0x10
-		::JBAMLLPFKFF_GMMEADJNPBI* ECHFHBKOMLC; // 0x18
+		::JBAMLLPFKFF_GDBJNDJCJIH* ECHFHBKOMLC; // 0x10
+		::JBAMLLPFKFF_GDBJNDJCJIH* MMLNGGEKDEN; // 0x18
 		::RPG::GameCore::TargetAliasPrecedence BPCGJGFOAGM; // 0x20
 		::System::Void _ctor()
 		{

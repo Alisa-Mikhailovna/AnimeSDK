@@ -5,7 +5,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AutoBindEventHandler_1_TypeDefinitionIndex = 75263;
+	inline static constexpr unsigned int AutoBindEventHandler_1_TypeDefinitionIndex = 76495;
 
 	template <typename T>
 	class AutoBindEventHandler_1 : public ::DGCNFOOAFPO

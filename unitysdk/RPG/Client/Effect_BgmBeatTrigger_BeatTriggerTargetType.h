@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_BgmBeatTrigger_BeatTriggerTargetType_TypeDefinitionIndex = 72402;
+	inline static constexpr unsigned int Effect_BgmBeatTrigger_BeatTriggerTargetType_TypeDefinitionIndex = 73617;
 
 	enum class Effect_BgmBeatTrigger_BeatTriggerTargetType : ::System::Int32
 	{

@@ -6,18 +6,18 @@ namespace RPG { template <typename T> class PoolList_1; }
 namespace RPG::GameCore { class FiveDimDanmuManagerConfig; }
 namespace RPG::GameCore { class FiveDimDanmuTrack; }
 
-#define FIKCELBIPJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC322C0)
-#define FIKCELBIPJM_FPCBOACOLDK_OFFSET UNITYSDK_OFFSET(0x1DC31FE0)
-#define FIKCELBIPJM_OLIBOBNAGBG_OFFSET UNITYSDK_OFFSET(0x1DC32220)
-#define FIKCELBIPJM_PANOONGGPNA_OFFSET UNITYSDK_OFFSET(0x1DC32170)
+#define FIKCELBIPJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA2500)
+#define FIKCELBIPJM_FPCBOACOLDK_OFFSET UNITYSDK_OFFSET(0x1EAA2220)
+#define FIKCELBIPJM_OLIBOBNAGBG_OFFSET UNITYSDK_OFFSET(0x1EAA2460)
+#define FIKCELBIPJM_PANOONGGPNA_OFFSET UNITYSDK_OFFSET(0x1EAA23B0)
 
-inline static constexpr unsigned int FIKCELBIPJM_TypeDefinitionIndex = 44386;
+inline static constexpr unsigned int FIKCELBIPJM_TypeDefinitionIndex = 45044;
 
 	class FIKCELBIPJM : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FiveDimDanmuManagerConfig* EABKOHGCHFP; // 0x10
-		::DDFLAIAOEKC* MEPFOEEGBEA; // 0x18
+		::DDFLAIAOEKC* MEPFOEEGBEA; // 0x10
+		::RPG::GameCore::FiveDimDanmuManagerConfig* EABKOHGCHFP; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FIKCELBIPJM_CTOR_OFFSET))(this);

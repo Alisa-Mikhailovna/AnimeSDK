@@ -4,9 +4,9 @@
 #include "unitysdk/NHHMEPILLHL.h"
 namespace RPG::Client { class RogueBuffInfo; }
 
-#define KOJHMGMKDPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBDEC550)
+#define KOJHMGMKDPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC5012A0)
 
-inline static constexpr unsigned int KOJHMGMKDPJ_TypeDefinitionIndex = 69015;
+inline static constexpr unsigned int KOJHMGMKDPJ_TypeDefinitionIndex = 70216;
 
 	class KOJHMGMKDPJ : public ::EBIMENNAEIE
 	{

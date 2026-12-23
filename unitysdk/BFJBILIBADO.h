@@ -5,17 +5,17 @@ class OPBLDAGPPFB;
 namespace RPG::Client { class ExpeditionBattleMap; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BFJBILIBADO_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF6810)
-#define BFJBILIBADO_GET_MAPS_OFFSET UNITYSDK_OFFSET(0xBAF6800)
-#define BFJBILIBADO_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0xBAF6890)
+#define BFJBILIBADO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2030A0)
+#define BFJBILIBADO_GET_MAPS_OFFSET UNITYSDK_OFFSET(0xC203090)
+#define BFJBILIBADO_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0xC203120)
 
-inline static constexpr unsigned int BFJBILIBADO_TypeDefinitionIndex = 65369;
+inline static constexpr unsigned int BFJBILIBADO_TypeDefinitionIndex = 66553;
 
 	class BFJBILIBADO : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::ExpeditionBattleMap*>* _Maps_k__BackingField; // 0x10
-		::OPBLDAGPPFB* NIJOOBIAPGP; // 0x18
+		::OPBLDAGPPFB* NIJOOBIAPGP; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::ExpeditionBattleMap*>* _Maps_k__BackingField; // 0x18
 		::System::Void _ctor(::OPBLDAGPPFB* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::OPBLDAGPPFB*))((::PBYTE)hIl2Cpp + BFJBILIBADO_CTOR_OFFSET))(this, a1);

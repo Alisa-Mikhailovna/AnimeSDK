@@ -6,10 +6,10 @@ namespace Entitas { class IEntity; }
 namespace RPG::GameCore { class BaseLittleGameAbilityEffectConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OBJMIBHIAOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC64FA30)
-#define OBJMIBHIAOJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC64F270)
+#define OBJMIBHIAOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCE67600)
+#define OBJMIBHIAOJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCE66E40)
 
-inline static constexpr unsigned int OBJMIBHIAOJ_TypeDefinitionIndex = 79669;
+inline static constexpr unsigned int OBJMIBHIAOJ_TypeDefinitionIndex = 81250;
 
 	class OBJMIBHIAOJ : public ::System::Object
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define IRI_BASEWALLCUSTOMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xB867DD0)
+#define IRI_BASEWALLCUSTOMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF3C2E0)
 
-inline static constexpr unsigned int IRI_BaseWallCustomData_TypeDefinitionIndex = 48192;
+inline static constexpr unsigned int IRI_BaseWallCustomData_TypeDefinitionIndex = 49038;
 
 	class IRI_BaseWallCustomData : public ::UnityEngine::MonoBehaviour
 	{

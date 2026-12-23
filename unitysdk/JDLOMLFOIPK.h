@@ -7,12 +7,12 @@ namespace System { class Exception; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JDLOMLFOIPK_CTOR_OFFSET UNITYSDK_OFFSET(0xB91EAC0)
-#define JDLOMLFOIPK_FAEBNMMIADH_OFFSET UNITYSDK_OFFSET(0xB91E970)
-#define JDLOMLFOIPK_IECFILHPBEF_OFFSET UNITYSDK_OFFSET(0xB91E900)
-#define JDLOMLFOIPK_JMBCNNMEGAE_OFFSET UNITYSDK_OFFSET(0xB91E7B0)
+#define JDLOMLFOIPK_CTOR_OFFSET UNITYSDK_OFFSET(0xBFFFB80)
+#define JDLOMLFOIPK_FAEBNMMIADH_OFFSET UNITYSDK_OFFSET(0xBFFFA30)
+#define JDLOMLFOIPK_IECFILHPBEF_OFFSET UNITYSDK_OFFSET(0xBFFF9C0)
+#define JDLOMLFOIPK_JMBCNNMEGAE_OFFSET UNITYSDK_OFFSET(0xBFFF870)
 
-inline static constexpr unsigned int JDLOMLFOIPK_TypeDefinitionIndex = 65703;
+inline static constexpr unsigned int JDLOMLFOIPK_TypeDefinitionIndex = 66891;
 
 	class JDLOMLFOIPK : public ::System::Object
 	{

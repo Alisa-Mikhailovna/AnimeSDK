@@ -10,11 +10,11 @@ namespace ScenenLightManager { class Tup; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SCENENLIGHTMANAGER_BLOCKENVEXPORTDATAHEADER_CTOR_OFFSET UNITYSDK_OFFSET(0xF482310)
+#define SCENENLIGHTMANAGER_BLOCKENVEXPORTDATAHEADER_CTOR_OFFSET UNITYSDK_OFFSET(0xFE56B10)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int BlockEnvExportDataHeader_TypeDefinitionIndex = 50121;
+	inline static constexpr unsigned int BlockEnvExportDataHeader_TypeDefinitionIndex = 50978;
 
 	class BlockEnvExportDataHeader : public ::UnityEngine::ScriptableObject
 	{

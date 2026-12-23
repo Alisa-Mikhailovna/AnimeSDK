@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class OONGDLIDJJJ;
 
-#define BEMKNPIFMBI_CTOR_OFFSET UNITYSDK_OFFSET(0xB7E13F0)
-#define BEMKNPIFMBI_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xB7E1400)
+#define BEMKNPIFMBI_CTOR_OFFSET UNITYSDK_OFFSET(0xBF020C0)
+#define BEMKNPIFMBI_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xBF020D0)
 
-inline static constexpr unsigned int BEMKNPIFMBI_TypeDefinitionIndex = 55528;
+inline static constexpr unsigned int BEMKNPIFMBI_TypeDefinitionIndex = 56657;
 
 	class BEMKNPIFMBI : public ::System::Object
 	{

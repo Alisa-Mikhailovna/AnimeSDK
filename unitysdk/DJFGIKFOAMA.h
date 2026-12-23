@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvStopTickValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DJFGIKFOAMA_CTOR_OFFSET UNITYSDK_OFFSET(0xFFB5B20)
-#define DJFGIKFOAMA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFB5B50)
+#define DJFGIKFOAMA_CTOR_OFFSET UNITYSDK_OFFSET(0x1101EDF0)
+#define DJFGIKFOAMA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1101EE20)
 
-inline static constexpr unsigned int DJFGIKFOAMA_TypeDefinitionIndex = 59130;
+inline static constexpr unsigned int DJFGIKFOAMA_TypeDefinitionIndex = 60262;
 
 	class DJFGIKFOAMA
 	{

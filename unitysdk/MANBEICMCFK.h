@@ -4,10 +4,10 @@
 class BDDPLIAEAIN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MANBEICMCFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B64B0)
-#define MANBEICMCFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0B64E0)
+#define MANBEICMCFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC871CC0)
+#define MANBEICMCFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC871CF0)
 
-inline static constexpr unsigned int MANBEICMCFK_TypeDefinitionIndex = 56546;
+inline static constexpr unsigned int MANBEICMCFK_TypeDefinitionIndex = 57675;
 
 	class MANBEICMCFK
 	{

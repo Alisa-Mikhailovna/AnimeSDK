@@ -5,23 +5,23 @@ namespace RPG::Client { class GridFightGridMember; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FPADILFFAIO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16839390)
-#define FPADILFFAIO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x168393D0)
-#define FPADILFFAIO___C__GETSHOWMEMBERUIDS_B__8_0_OFFSET UNITYSDK_OFFSET(0x168393E0)
+#define FPADILFFAIO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17335240)
+#define FPADILFFAIO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17335280)
+#define FPADILFFAIO___C__GETSHOWMEMBERUIDS_B__8_0_OFFSET UNITYSDK_OFFSET(0x17335290)
 
-inline static constexpr unsigned int FPADILFFAIO___c_TypeDefinitionIndex = 67158;
+inline static constexpr unsigned int FPADILFFAIO___c_TypeDefinitionIndex = 68350;
 
 	class FPADILFFAIO___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x549E0);
-		}
-
 		static ::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::UInt32>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x549E8);
+			return (::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49380);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49388);
 		}
 
 		static ::System::Void _cctor()

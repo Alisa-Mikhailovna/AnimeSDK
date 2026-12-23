@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityDynamicStringInjection_TypeDefinitionIndex = 55563;
+	inline static constexpr unsigned int AbilityDynamicStringInjection_TypeDefinitionIndex = 56692;
 
 	struct alignas(8) AbilityDynamicStringInjection
 	{

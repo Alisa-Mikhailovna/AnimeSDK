@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ActivityData; }
 
-#define PMHCOEEKDON_CTOR_OFFSET UNITYSDK_OFFSET(0xCC4B7B0)
-#define PMHCOEEKDON_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xCC4B730)
+#define PMHCOEEKDON_CTOR_OFFSET UNITYSDK_OFFSET(0xD476650)
+#define PMHCOEEKDON_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xD4765D0)
 
-inline static constexpr unsigned int PMHCOEEKDON_TypeDefinitionIndex = 63129;
+inline static constexpr unsigned int PMHCOEEKDON_TypeDefinitionIndex = 64307;
 
 	class PMHCOEEKDON : public ::System::Object
 	{

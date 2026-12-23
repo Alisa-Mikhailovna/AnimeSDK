@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CustomMonsterWaveInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BFHOLIEJIPC_CTOR_OFFSET UNITYSDK_OFFSET(0xB7EE3C0)
-#define BFHOLIEJIPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7EE3F0)
+#define BFHOLIEJIPC_CTOR_OFFSET UNITYSDK_OFFSET(0xBF0F090)
+#define BFHOLIEJIPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF0F0C0)
 
-inline static constexpr unsigned int BFHOLIEJIPC_TypeDefinitionIndex = 56295;
+inline static constexpr unsigned int BFHOLIEJIPC_TypeDefinitionIndex = 57424;
 
 	class BFHOLIEJIPC
 	{

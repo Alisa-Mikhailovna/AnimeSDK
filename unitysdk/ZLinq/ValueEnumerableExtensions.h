@@ -4,7 +4,7 @@
 
 namespace ZLinq
 {
-	inline static constexpr unsigned int ValueEnumerableExtensions_TypeDefinitionIndex = 6098;
+	inline static constexpr unsigned int ValueEnumerableExtensions_TypeDefinitionIndex = 6111;
 
 	class ValueEnumerableExtensions : public ::System::Object
 	{

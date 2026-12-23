@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class UIImageNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_UIIMAGENODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE82240)
-#define RPG_GAMECORE_UIIMAGENODE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE82130)
+#define RPG_GAMECORE_UIIMAGENODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2C1B0)
+#define RPG_GAMECORE_UIIMAGENODE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD2C0A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UIImageNode_TypeDefinitionIndex = 24294;
+	inline static constexpr unsigned int UIImageNode_TypeDefinitionIndex = 24944;
 
 	class UIImageNode : public ::RPG::GameCore::JsonConfig
 	{

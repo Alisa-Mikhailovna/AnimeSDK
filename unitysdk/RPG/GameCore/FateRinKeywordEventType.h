@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinKeywordEventType_TypeDefinitionIndex = 57182;
+	inline static constexpr unsigned int FateRinKeywordEventType_TypeDefinitionIndex = 58313;
 
 	enum class FateRinKeywordEventType : ::System::Byte
 	{

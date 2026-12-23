@@ -5,12 +5,12 @@ namespace RPG::Client { class EmoBlendShapesConfig_BlendShapesMouthConfig; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_EMOBLENDSHAPESCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD7ACC10)
-#define RPG_CLIENT_EMOBLENDSHAPESCONFIG_GET_MOUTHDEFAULTCONFIG_OFFSET UNITYSDK_OFFSET(0xD7AC6F0)
+#define RPG_CLIENT_EMOBLENDSHAPESCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE143BD0)
+#define RPG_CLIENT_EMOBLENDSHAPESCONFIG_GET_MOUTHDEFAULTCONFIG_OFFSET UNITYSDK_OFFSET(0xE1436B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EmoBlendShapesConfig_TypeDefinitionIndex = 61318;
+	inline static constexpr unsigned int EmoBlendShapesConfig_TypeDefinitionIndex = 62455;
 
 	class EmoBlendShapesConfig : public ::UnityEngine::ScriptableObject
 	{

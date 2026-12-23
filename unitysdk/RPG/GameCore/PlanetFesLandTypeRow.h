@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesLandTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESLANDTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB411B0)
-#define RPG_GAMECORE_PLANETFESLANDTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB40A50)
+#define RPG_GAMECORE_PLANETFESLANDTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9EB740)
+#define RPG_GAMECORE_PLANETFESLANDTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9EB020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesLandTypeRow_TypeDefinitionIndex = 12242;
+	inline static constexpr unsigned int PlanetFesLandTypeRow_TypeDefinitionIndex = 12605;
 
 	class PlanetFesLandTypeRow : public ::System::Object
 	{
@@ -20,9 +20,8 @@ namespace RPG::GameCore
 		::System::String* SmallBuffIconPath; // 0x10
 		::System::String* IconPath; // 0x18
 		::System::String* BigBuffIconPath; // 0x20
-		::RPG::GameCore::PlanetFesLandType Type; // 0x28
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Name; // 0x30
+		::RPG::Client::TextID Name; // 0x28
+		::RPG::GameCore::PlanetFesLandType Type; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLANETFESLANDTYPEROW_CTOR_OFFSET))(this);

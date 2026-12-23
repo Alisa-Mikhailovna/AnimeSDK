@@ -5,18 +5,17 @@
 class FCOEMCEDLNL;
 class PFGKPGHEGJM;
 
-#define PFGKPGHEGJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E74E0)
-#define PFGKPGHEGJM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4E72D0)
+#define PFGKPGHEGJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F37FF40)
+#define PFGKPGHEGJM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F37FD30)
 
-inline static constexpr unsigned int PFGKPGHEGJM_TypeDefinitionIndex = 11351;
+inline static constexpr unsigned int PFGKPGHEGJM_TypeDefinitionIndex = 11683;
 
 	class PFGKPGHEGJM : public ::System::Object
 	{
 	public:
-		::System::UInt32 ACCJKGEKHKP; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID AEMNEJEHNKA; // 0x18
-		::RPG::Client::TextID AOCDOMPGEKK; // 0x28
+		::RPG::Client::TextID AOCDOMPGEKK; // 0x10
+		::RPG::Client::TextID AEMNEJEHNKA; // 0x20
+		::System::UInt32 ACCJKGEKHKP; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PFGKPGHEGJM_CTOR_OFFSET))(this);

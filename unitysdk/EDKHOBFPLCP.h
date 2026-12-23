@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/KODIMAJKOMJ.h"
 
-#define EDKHOBFPLCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF42580)
+#define EDKHOBFPLCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDBD680)
 
-inline static constexpr unsigned int EDKHOBFPLCP_TypeDefinitionIndex = 25487;
+inline static constexpr unsigned int EDKHOBFPLCP_TypeDefinitionIndex = 26145;
 
 	class EDKHOBFPLCP : public ::KODIMAJKOMJ
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GKPDKBNFDGM;
 
-#define GNHJPLODAMB_CTOR_OFFSET UNITYSDK_OFFSET(0x16A8DAF0)
-#define GNHJPLODAMB_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0x16A8DA90)
+#define GNHJPLODAMB_CTOR_OFFSET UNITYSDK_OFFSET(0x175AB3D0)
+#define GNHJPLODAMB_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0x175AB370)
 
-inline static constexpr unsigned int GNHJPLODAMB_TypeDefinitionIndex = 63366;
+inline static constexpr unsigned int GNHJPLODAMB_TypeDefinitionIndex = 64544;
 
 	class GNHJPLODAMB : public ::System::Object
 	{

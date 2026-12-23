@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LoopSceneMode_TypeDefinitionIndex = 18459;
+	inline static constexpr unsigned int LoopSceneMode_TypeDefinitionIndex = 19079;
 
 	enum class LoopSceneMode : ::System::Int32
 	{

@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace UnityEngine { class Collider; }
 
-#define PDHLJJCMEDJ_CTOR_1_OFFSET UNITYSDK_OFFSET(0x2CAC0)
-#define PDHLJJCMEDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x2CA80)
+#define PDHLJJCMEDJ_CTOR_1_OFFSET UNITYSDK_OFFSET(0x31D50)
+#define PDHLJJCMEDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x31D10)
 
-inline static constexpr unsigned int PDHLJJCMEDJ_TypeDefinitionIndex = 73094;
+inline static constexpr unsigned int PDHLJJCMEDJ_TypeDefinitionIndex = 74305;
 
 	struct alignas(8) PDHLJJCMEDJ
 	{

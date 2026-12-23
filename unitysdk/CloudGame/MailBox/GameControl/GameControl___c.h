@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CLOUDGAME_MAILBOX_GAMECONTROL_GAMECONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CDA7AF0)
-#define CLOUDGAME_MAILBOX_GAMECONTROL_GAMECONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDA7B30)
-#define CLOUDGAME_MAILBOX_GAMECONTROL_GAMECONTROL___C__CONNECT_B__13_0_OFFSET UNITYSDK_OFFSET(0x1CDA7B40)
+#define CLOUDGAME_MAILBOX_GAMECONTROL_GAMECONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBC3B00)
+#define CLOUDGAME_MAILBOX_GAMECONTROL_GAMECONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBC3B40)
+#define CLOUDGAME_MAILBOX_GAMECONTROL_GAMECONTROL___C__CONNECT_B__13_0_OFFSET UNITYSDK_OFFSET(0x1DBC3B50)
 
 namespace CloudGame::MailBox::GameControl
 {
-	inline static constexpr unsigned int GameControl___c_TypeDefinitionIndex = 7560;
+	inline static constexpr unsigned int GameControl___c_TypeDefinitionIndex = 7573;
 
 	class GameControl___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::Il2CppArray<::System::Byte>*>** StaticGet___9__13_0()
 		{
-			return (::System::Action_1<::Il2CppArray<::System::Byte>*>**)UnitySDK::FromName("CloudGame.MailBox.GameControl", "<>c")->GetStaticField(0x50C10);
+			return (::System::Action_1<::Il2CppArray<::System::Byte>*>**)UnitySDK::FromName("CloudGame.MailBox.GameControl", "<>c")->GetStaticField(0x39F90);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("CloudGame.MailBox.GameControl", "<>c")->GetStaticField(0x50C18);
+			return (::System::Object**)UnitySDK::FromName("CloudGame.MailBox.GameControl", "<>c")->GetStaticField(0x39F98);
 		}
 
 		static ::System::Void _cctor()

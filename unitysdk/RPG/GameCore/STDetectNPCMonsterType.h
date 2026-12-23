@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int STDetectNPCMonsterType_TypeDefinitionIndex = 24937;
+	inline static constexpr unsigned int STDetectNPCMonsterType_TypeDefinitionIndex = 25591;
 
 	enum class STDetectNPCMonsterType : ::System::Int32
 	{

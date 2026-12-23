@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int ReadType_TypeDefinitionIndex = 9615;
+	inline static constexpr unsigned int ReadType_TypeDefinitionIndex = 9744;
 
 	enum class ReadType : ::System::Int32
 	{

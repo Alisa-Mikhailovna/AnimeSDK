@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChessRogueDecayEffectType_TypeDefinitionIndex = 14915;
+	inline static constexpr unsigned int ChessRogueDecayEffectType_TypeDefinitionIndex = 15283;
 
 	enum class ChessRogueDecayEffectType : ::System::Int32
 	{

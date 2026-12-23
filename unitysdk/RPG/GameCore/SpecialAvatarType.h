@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpecialAvatarType_TypeDefinitionIndex = 10414;
+	inline static constexpr unsigned int SpecialAvatarType_TypeDefinitionIndex = 10705;
 
 	enum class SpecialAvatarType : ::System::Int32
 	{

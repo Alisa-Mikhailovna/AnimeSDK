@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PLLLNKAPKFD_TypeDefinitionIndex = 29704;
+inline static constexpr unsigned int PLLLNKAPKFD_TypeDefinitionIndex = 30464;
 
 	enum class PLLLNKAPKFD : ::System::Int32
 	{

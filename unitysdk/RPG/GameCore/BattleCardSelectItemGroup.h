@@ -7,12 +7,12 @@ namespace RPG::GameCore { class BattleCardSelectItemGroup; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_BATTLECARDSELECTITEMGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E662DB0)
-#define RPG_GAMECORE_BATTLECARDSELECTITEMGROUP_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E662BF0)
+#define RPG_GAMECORE_BATTLECARDSELECTITEMGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F511280)
+#define RPG_GAMECORE_BATTLECARDSELECTITEMGROUP_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F5110C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleCardSelectItemGroup_TypeDefinitionIndex = 22958;
+	inline static constexpr unsigned int BattleCardSelectItemGroup_TypeDefinitionIndex = 23606;
 
 	class BattleCardSelectItemGroup : public ::RPG::GameCore::JsonConfig
 	{

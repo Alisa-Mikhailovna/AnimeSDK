@@ -4,18 +4,18 @@
 class NOAGHDALEJE;
 namespace System { class Object; }
 
-#define NOAGHDALEJE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F07A3D0)
-#define NOAGHDALEJE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F07A410)
-#define NOAGHDALEJE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F07A420)
+#define NOAGHDALEJE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF3DA30)
+#define NOAGHDALEJE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF3DA70)
+#define NOAGHDALEJE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FF3DA80)
 
-inline static constexpr unsigned int NOAGHDALEJE___c_TypeDefinitionIndex = 29616;
+inline static constexpr unsigned int NOAGHDALEJE___c_TypeDefinitionIndex = 30376;
 
 	class NOAGHDALEJE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72440);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BCC0);
 		}
 
 		static ::System::Void _cctor()

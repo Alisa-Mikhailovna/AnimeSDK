@@ -8,13 +8,13 @@ namespace RPG::GameCore { class EntityLodLoadingData; }
 namespace RPG::GameCore { class EntitySpawnConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ENTITYLODLOADINGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E884640)
-#define RPG_GAMECORE_ENTITYLODLOADINGDATA_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1E884680)
-#define RPG_GAMECORE_ENTITYLODLOADINGDATA_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E884BE0)
+#define RPG_GAMECORE_ENTITYLODLOADINGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F719790)
+#define RPG_GAMECORE_ENTITYLODLOADINGDATA_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F7197D0)
+#define RPG_GAMECORE_ENTITYLODLOADINGDATA_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F719D30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityLodLoadingData_TypeDefinitionIndex = 19406;
+	inline static constexpr unsigned int EntityLodLoadingData_TypeDefinitionIndex = 20033;
 
 	class EntityLodLoadingData : public ::RPG::GameCore::EntityLodLoadingArtData
 	{

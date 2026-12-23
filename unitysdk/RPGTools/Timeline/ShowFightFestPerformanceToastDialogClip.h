@@ -7,27 +7,27 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_SHOWFIGHTFESTPERFORMANCETOASTDIALOGCLIP_CCTOR_OFFSET UNITYSDK_OFFSET(0xF457130)
-#define RPGTOOLS_TIMELINE_SHOWFIGHTFESTPERFORMANCETOASTDIALOGCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF456F00)
-#define RPGTOOLS_TIMELINE_SHOWFIGHTFESTPERFORMANCETOASTDIALOGCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF4570C0)
-#define RPGTOOLS_TIMELINE_SHOWFIGHTFESTPERFORMANCETOASTDIALOGCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF456EF0)
+#define RPGTOOLS_TIMELINE_SHOWFIGHTFESTPERFORMANCETOASTDIALOGCLIP_CCTOR_OFFSET UNITYSDK_OFFSET(0xFDEB2C0)
+#define RPGTOOLS_TIMELINE_SHOWFIGHTFESTPERFORMANCETOASTDIALOGCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDEB090)
+#define RPGTOOLS_TIMELINE_SHOWFIGHTFESTPERFORMANCETOASTDIALOGCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDEB250)
+#define RPGTOOLS_TIMELINE_SHOWFIGHTFESTPERFORMANCETOASTDIALOGCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDEB080)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ShowFightFestPerformanceToastDialogClip_TypeDefinitionIndex = 49337;
+	inline static constexpr unsigned int ShowFightFestPerformanceToastDialogClip_TypeDefinitionIndex = 50197;
 
 	class ShowFightFestPerformanceToastDialogClip : public ::UnityEngine::Playables::PlayableAsset
 	{
 	public:
 		::System::String* UILuaPath; // 0x18
-		static ::System::String** StaticGet_UI_LUA_PATH()
-		{
-			return (::System::String**)UnitySDK::FromName("RPGTools.Timeline", "ShowFightFestPerformanceToastDialogClip")->GetStaticField(0xE300);
-		}
-
 		static ::System::String** StaticGet_UI_NAME()
 		{
-			return (::System::String**)UnitySDK::FromName("RPGTools.Timeline", "ShowFightFestPerformanceToastDialogClip")->GetStaticField(0xE308);
+			return (::System::String**)UnitySDK::FromName("RPGTools.Timeline", "ShowFightFestPerformanceToastDialogClip")->GetStaticField(0xF6B0);
+		}
+
+		static ::System::String** StaticGet_UI_LUA_PATH()
+		{
+			return (::System::String**)UnitySDK::FromName("RPGTools.Timeline", "ShowFightFestPerformanceToastDialogClip")->GetStaticField(0xF6B8);
 		}
 
 		::System::Void _ctor()

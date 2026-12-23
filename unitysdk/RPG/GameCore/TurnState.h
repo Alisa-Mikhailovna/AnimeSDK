@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnState_TypeDefinitionIndex = 18385;
+	inline static constexpr unsigned int TurnState_TypeDefinitionIndex = 19005;
 
 	enum class TurnState : ::System::Int32
 	{

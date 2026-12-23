@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvRemoveAIHangUpInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ELBOJJJOADE_CTOR_OFFSET UNITYSDK_OFFSET(0x16464600)
-#define ELBOJJJOADE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16464630)
+#define ELBOJJJOADE_CTOR_OFFSET UNITYSDK_OFFSET(0x16F27B30)
+#define ELBOJJJOADE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F27B60)
 
-inline static constexpr unsigned int ELBOJJJOADE_TypeDefinitionIndex = 53586;
+inline static constexpr unsigned int ELBOJJJOADE_TypeDefinitionIndex = 54699;
 
 	class ELBOJJJOADE
 	{

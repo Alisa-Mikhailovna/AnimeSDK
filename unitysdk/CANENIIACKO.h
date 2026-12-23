@@ -4,16 +4,16 @@
 class LGFBMEACHPI;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define CANENIIACKO_CTOR_OFFSET UNITYSDK_OFFSET(0xCDFB690)
-#define CANENIIACKO_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xCDFB620)
+#define CANENIIACKO_CTOR_OFFSET UNITYSDK_OFFSET(0xD544410)
+#define CANENIIACKO_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xD5443A0)
 
-inline static constexpr unsigned int CANENIIACKO_TypeDefinitionIndex = 78605;
+inline static constexpr unsigned int CANENIIACKO_TypeDefinitionIndex = 79850;
 
 	class CANENIIACKO : public ::MLKDDLHNNHH
 	{
 	public:
-		::LGFBMEACHPI* HPBKIGIFFIA; // 0x20
-		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x28
+		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x20
+		::LGFBMEACHPI* HPBKIGIFFIA; // 0x28
 		::System::Void _ctor(::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* a1, ::LGFBMEACHPI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ChenLingBattle::ChenLingBattleGameContext*, ::LGFBMEACHPI*))((::PBYTE)hIl2Cpp + CANENIIACKO_CTOR_OFFSET))(this, a1, a2);

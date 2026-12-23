@@ -4,18 +4,18 @@
 class PAGLMEAGPPC;
 namespace System { class Object; }
 
-#define PAGLMEAGPPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1B6C40)
-#define PAGLMEAGPPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1B6C80)
-#define PAGLMEAGPPC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F1B6C90)
+#define PAGLMEAGPPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2007EBE0)
+#define PAGLMEAGPPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2007EC20)
+#define PAGLMEAGPPC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2007EC30)
 
-inline static constexpr unsigned int PAGLMEAGPPC___c_TypeDefinitionIndex = 27123;
+inline static constexpr unsigned int PAGLMEAGPPC___c_TypeDefinitionIndex = 27841;
 
 	class PAGLMEAGPPC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29940);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xE670);
 		}
 
 		static ::System::Void _cctor()

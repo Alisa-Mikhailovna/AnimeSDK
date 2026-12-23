@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueNousValueAreaLimitRow; }
 
-#define RPG_GAMECORE_ROGUENOUSVALUEAREALIMITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC3C470)
-#define RPG_GAMECORE_ROGUENOUSVALUEAREALIMITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC3BE00)
+#define RPG_GAMECORE_ROGUENOUSVALUEAREALIMITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAE3650)
+#define RPG_GAMECORE_ROGUENOUSVALUEAREALIMITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAE2FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueNousValueAreaLimitRow_TypeDefinitionIndex = 15073;
+	inline static constexpr unsigned int RogueNousValueAreaLimitRow_TypeDefinitionIndex = 15441;
 
 	class RogueNousValueAreaLimitRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 AreaID; // 0x10
-		::System::Int32 MinNousValue; // 0x14
+		::System::Int32 MinNousValue; // 0x10
+		::System::UInt32 AreaID; // 0x14
 		::System::Int32 MaxNousValue; // 0x18
 		::System::Void _ctor()
 		{

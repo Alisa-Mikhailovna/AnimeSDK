@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KLDACPIHCCN_BattleActionType_TypeDefinitionIndex = 57420;
+inline static constexpr unsigned int KLDACPIHCCN_BattleActionType_TypeDefinitionIndex = 58552;
 
 	enum class KLDACPIHCCN_BattleActionType : ::System::Int32
 	{

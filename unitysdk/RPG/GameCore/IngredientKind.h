@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IngredientKind_TypeDefinitionIndex = 11214;
+	inline static constexpr unsigned int IngredientKind_TypeDefinitionIndex = 11546;
 
 	enum class IngredientKind : ::System::Int32
 	{

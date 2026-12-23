@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ZenFulcrum/VR/OpenVRBinding/RenderModel_t.h"
 
-#define ZENFULCRUM_VR_OPENVRBINDING_RENDERMODEL_T_PACKED_CTOR_OFFSET UNITYSDK_OFFSET(0x3EE4060)
-#define ZENFULCRUM_VR_OPENVRBINDING_RENDERMODEL_T_PACKED_UNPACK_OFFSET UNITYSDK_OFFSET(0x3EE4080)
+#define ZENFULCRUM_VR_OPENVRBINDING_RENDERMODEL_T_PACKED_CTOR_OFFSET UNITYSDK_OFFSET(0x3F31730)
+#define ZENFULCRUM_VR_OPENVRBINDING_RENDERMODEL_T_PACKED_UNPACK_OFFSET UNITYSDK_OFFSET(0x3F31750)
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int RenderModel_t_Packed_TypeDefinitionIndex = 40252;
+	inline static constexpr unsigned int RenderModel_t_Packed_TypeDefinitionIndex = 40911;
 
 	struct alignas(4) RenderModel_t_Packed
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ListenStepOnTarget; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_LISTENSTEPONTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA17480)
-#define RPG_GAMECORE_LISTENSTEPONTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA17490)
-#define RPG_GAMECORE_LISTENSTEPONTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA17440)
+#define RPG_GAMECORE_LISTENSTEPONTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C18D0)
+#define RPG_GAMECORE_LISTENSTEPONTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8C18E0)
+#define RPG_GAMECORE_LISTENSTEPONTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C1890)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ListenStepOnTarget_TypeDefinitionIndex = 20982;
+	inline static constexpr unsigned int ListenStepOnTarget_TypeDefinitionIndex = 21629;
 
 	class ListenStepOnTarget : public ::RPG::GameCore::TaskConfig
 	{

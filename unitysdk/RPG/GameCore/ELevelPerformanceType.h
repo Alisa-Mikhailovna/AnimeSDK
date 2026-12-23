@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ELevelPerformanceType_TypeDefinitionIndex = 10495;
+	inline static constexpr unsigned int ELevelPerformanceType_TypeDefinitionIndex = 10786;
 
 	enum class ELevelPerformanceType : ::System::Int32
 	{

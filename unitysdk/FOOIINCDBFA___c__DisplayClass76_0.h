@@ -7,18 +7,18 @@ namespace UnityEngine { class AsyncOperation; }
 namespace UnityEngine::AI { class NavMeshPath; }
 namespace UnityEngine::AI { class NavMeshPathAsyncOperation; }
 
-#define FOOIINCDBFA___C__DISPLAYCLASS76_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16836340)
-#define FOOIINCDBFA___C__DISPLAYCLASS76_0___STARTPATHQUERY_B__0_OFFSET UNITYSDK_OFFSET(0x16837CE0)
+#define FOOIINCDBFA___C__DISPLAYCLASS76_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17332200)
+#define FOOIINCDBFA___C__DISPLAYCLASS76_0___STARTPATHQUERY_B__0_OFFSET UNITYSDK_OFFSET(0x17333B90)
 
-inline static constexpr unsigned int FOOIINCDBFA___c__DisplayClass76_0_TypeDefinitionIndex = 58351;
+inline static constexpr unsigned int FOOIINCDBFA___c__DisplayClass76_0_TypeDefinitionIndex = 59483;
 
 	class FOOIINCDBFA___c__DisplayClass76_0 : public ::System::Object
 	{
 	public:
-		::PEDAPLLONJD* request; // 0x10
-		::FOOIINCDBFA* __4__this; // 0x18
-		::UnityEngine::AI::NavMeshPathAsyncOperation* op; // 0x20
-		::UnityEngine::AI::NavMeshPath* path; // 0x28
+		::FOOIINCDBFA* __4__this; // 0x10
+		::PEDAPLLONJD* request; // 0x18
+		::UnityEngine::AI::NavMeshPath* path; // 0x20
+		::UnityEngine::AI::NavMeshPathAsyncOperation* op; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FOOIINCDBFA___C__DISPLAYCLASS76_0_CTOR_OFFSET))(this);

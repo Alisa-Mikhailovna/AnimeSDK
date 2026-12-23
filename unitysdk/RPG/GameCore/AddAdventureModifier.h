@@ -8,13 +8,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ADDADVENTUREMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E594F30)
-#define RPG_GAMECORE_ADDADVENTUREMODIFIER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E594F40)
-#define RPG_GAMECORE_ADDADVENTUREMODIFIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E594F00)
+#define RPG_GAMECORE_ADDADVENTUREMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42F970)
+#define RPG_GAMECORE_ADDADVENTUREMODIFIER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F42F980)
+#define RPG_GAMECORE_ADDADVENTUREMODIFIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F42F940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddAdventureModifier_TypeDefinitionIndex = 20762;
+	inline static constexpr unsigned int AddAdventureModifier_TypeDefinitionIndex = 21409;
 
 	class AddAdventureModifier : public ::RPG::GameCore::TaskConfig
 	{

@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace UnityEngine { class Object; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 
-#define RPGTOOLS_TIMELINE_BINDINFO_PFMNODOHKGB_OFFSET UNITYSDK_OFFSET(0x104320)
+#define RPGTOOLS_TIMELINE_BINDINFO_PFMNODOHKGB_OFFSET UNITYSDK_OFFSET(0x10A1F0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int BindInfo_TypeDefinitionIndex = 49548;
+	inline static constexpr unsigned int BindInfo_TypeDefinitionIndex = 50409;
 
 	struct alignas(8) BindInfo
 	{

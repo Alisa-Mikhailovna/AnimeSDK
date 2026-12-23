@@ -9,31 +9,31 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DDBIKAEOHKB_ABFDIFLKGDF_OFFSET UNITYSDK_OFFSET(0xEE15BD0)
-#define DDBIKAEOHKB_AGGMLPPKKJD_OFFSET UNITYSDK_OFFSET(0xEE15D60)
-#define DDBIKAEOHKB_BKEOHOJINBP_OFFSET UNITYSDK_OFFSET(0xEE14CD0)
-#define DDBIKAEOHKB_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE16190)
-#define DDBIKAEOHKB_CDHEIDBGFLK_OFFSET UNITYSDK_OFFSET(0xEE149E0)
-#define DDBIKAEOHKB_CTOR_OFFSET UNITYSDK_OFFSET(0xEE15FA0)
-#define DDBIKAEOHKB_DHGCADHCDLK_OFFSET UNITYSDK_OFFSET(0xEE15C80)
-#define DDBIKAEOHKB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEE15810)
-#define DDBIKAEOHKB_HNLCPNDIEJF_OFFSET UNITYSDK_OFFSET(0xEE159B0)
-#define DDBIKAEOHKB_LJILNJJJPHI_OFFSET UNITYSDK_OFFSET(0xEE14A50)
-#define DDBIKAEOHKB_OFELLAFMLAH_OFFSET UNITYSDK_OFFSET(0xEE15680)
+#define DDBIKAEOHKB_ABFDIFLKGDF_OFFSET UNITYSDK_OFFSET(0xF87E9E0)
+#define DDBIKAEOHKB_AGGMLPPKKJD_OFFSET UNITYSDK_OFFSET(0xF87EB70)
+#define DDBIKAEOHKB_BKEOHOJINBP_OFFSET UNITYSDK_OFFSET(0xF87DAE0)
+#define DDBIKAEOHKB_CCTOR_OFFSET UNITYSDK_OFFSET(0xF87EFA0)
+#define DDBIKAEOHKB_CDHEIDBGFLK_OFFSET UNITYSDK_OFFSET(0xF87D7F0)
+#define DDBIKAEOHKB_CTOR_OFFSET UNITYSDK_OFFSET(0xF87EDB0)
+#define DDBIKAEOHKB_DHGCADHCDLK_OFFSET UNITYSDK_OFFSET(0xF87EA90)
+#define DDBIKAEOHKB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF87E620)
+#define DDBIKAEOHKB_HNLCPNDIEJF_OFFSET UNITYSDK_OFFSET(0xF87E7C0)
+#define DDBIKAEOHKB_LJILNJJJPHI_OFFSET UNITYSDK_OFFSET(0xF87D860)
+#define DDBIKAEOHKB_OFELLAFMLAH_OFFSET UNITYSDK_OFFSET(0xF87E490)
 
-inline static constexpr unsigned int DDBIKAEOHKB_TypeDefinitionIndex = 57190;
+inline static constexpr unsigned int DDBIKAEOHKB_TypeDefinitionIndex = 58321;
 
 	class DDBIKAEOHKB : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::GHEBHGIJDMC*>* LCOCCIKDGFH; // 0x10
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinKeywordEventType, ::System::Type*>* KMJECEAIGLB; // 0x18
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinKeywordEventType, ::System::Type*>* KMJECEAIGLB; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinKeywordEventType, ::MKPPJMBJLMO*>* NEEFLIFLMPG; // 0x18
 		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinKeywordEventType, ::GHEBHGIJDMC*>* JDFODDEKBHO; // 0x20
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinKeywordEventType, ::MKPPJMBJLMO*>* NEEFLIFLMPG; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::GHEBHGIJDMC*>* LCOCCIKDGFH; // 0x28
 		::System::Boolean HMLBBCPEGAH; // 0x30
 		static ::Il2CppArray<::System::Object*>** StaticGet_EEPHDFEPKLH()
 		{
-			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("", "DDBIKAEOHKB")->GetStaticField(0x543F0);
+			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("", "DDBIKAEOHKB")->GetStaticField(0x25240);
 		}
 
 		::System::Void _ctor()

@@ -5,18 +5,18 @@ class CBEBICGIOAB;
 class OBMNAMNDCCK;
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define ILHNANNMPPJ_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x1748B2A0)
-#define ILHNANNMPPJ_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1748B090)
-#define ILHNANNMPPJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x1748B4D0)
+#define ILHNANNMPPJ_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xBE5F810)
+#define ILHNANNMPPJ_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xBE5F600)
+#define ILHNANNMPPJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE5FA40)
 
-inline static constexpr unsigned int ILHNANNMPPJ_TypeDefinitionIndex = 50486;
+inline static constexpr unsigned int ILHNANNMPPJ_TypeDefinitionIndex = 51343;
 
 	class ILHNANNMPPJ : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Queue_1<::OBMNAMNDCCK*>** StaticGet_MFPNICMCKJG()
 		{
-			return (::System::Collections::Generic::Queue_1<::OBMNAMNDCCK*>**)UnitySDK::FromName("", "ILHNANNMPPJ")->GetStaticField(0x6AE40);
+			return (::System::Collections::Generic::Queue_1<::OBMNAMNDCCK*>**)UnitySDK::FromName("", "ILHNANNMPPJ")->GetStaticField(0x773D0);
 		}
 
 		static ::System::Void _cctor()

@@ -6,11 +6,11 @@ namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_MONOEFFECTPROJECTORIMAGECONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xE263AC0)
+#define RPG_CLIENT_MONOEFFECTPROJECTORIMAGECONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xEC182D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectProjectorImageControl_TypeDefinitionIndex = 72716;
+	inline static constexpr unsigned int MonoEffectProjectorImageControl_TypeDefinitionIndex = 73931;
 
 	class MonoEffectProjectorImageControl
 	{

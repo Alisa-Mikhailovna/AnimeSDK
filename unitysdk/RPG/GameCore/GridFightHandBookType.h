@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightHandBookType_TypeDefinitionIndex = 13677;
+	inline static constexpr unsigned int GridFightHandBookType_TypeDefinitionIndex = 14043;
 
 	enum class GridFightHandBookType : ::System::Int32
 	{

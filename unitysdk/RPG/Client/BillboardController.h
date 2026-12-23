@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_BILLBOARDCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xD1E9A50)
+#define RPG_CLIENT_BILLBOARDCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xDB1F380)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BillboardController_TypeDefinitionIndex = 72759;
+	inline static constexpr unsigned int BillboardController_TypeDefinitionIndex = 73974;
 
 	class BillboardController
 	{

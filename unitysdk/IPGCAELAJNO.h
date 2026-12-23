@@ -5,9 +5,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Camera; }
 
-#define IPGCAELAJNO_OALFBAGCBHG_OFFSET UNITYSDK_OFFSET(0xB8544A0)
+#define IPGCAELAJNO_OALFBAGCBHG_OFFSET UNITYSDK_OFFSET(0xBF278F0)
 
-inline static constexpr unsigned int IPGCAELAJNO_TypeDefinitionIndex = 79766;
+inline static constexpr unsigned int IPGCAELAJNO_TypeDefinitionIndex = 81347;
 
 	class IPGCAELAJNO : public ::System::Object
 	{

@@ -4,16 +4,16 @@
 class EJLIOMPMHHI;
 class IDEAGHGONNI;
 
-#define IDEAGHGONNI___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16E238E0)
-#define IDEAGHGONNI___C__DISPLAYCLASS20_0___STARTUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x16E252C0)
+#define IDEAGHGONNI___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0x179AAD70)
+#define IDEAGHGONNI___C__DISPLAYCLASS20_0___STARTUPDATE_B__0_OFFSET UNITYSDK_OFFSET(0x179AC750)
 
-inline static constexpr unsigned int IDEAGHGONNI___c__DisplayClass20_0_TypeDefinitionIndex = 62608;
+inline static constexpr unsigned int IDEAGHGONNI___c__DisplayClass20_0_TypeDefinitionIndex = 63769;
 
 	class IDEAGHGONNI___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::IDEAGHGONNI* __4__this; // 0x10
-		::EJLIOMPMHHI* queue; // 0x18
+		::EJLIOMPMHHI* queue; // 0x10
+		::IDEAGHGONNI* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IDEAGHGONNI___C__DISPLAYCLASS20_0_CTOR_OFFSET))(this);

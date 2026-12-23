@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelGameModeType_TypeDefinitionIndex = 16898;
+	inline static constexpr unsigned int FourRotateVoxelGameModeType_TypeDefinitionIndex = 17513;
 
 	enum class FourRotateVoxelGameModeType : ::System::Int32
 	{

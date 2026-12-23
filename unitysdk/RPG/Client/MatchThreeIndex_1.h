@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeIndex_1_TypeDefinitionIndex = 67885;
+	inline static constexpr unsigned int MatchThreeIndex_1_TypeDefinitionIndex = 69077;
 
 	template <typename T>
 	class MatchThreeIndex_1 : public ::System::Object

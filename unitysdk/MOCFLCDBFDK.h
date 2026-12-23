@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasPlayerMoveInput; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOCFLCDBFDK_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E3A70)
-#define MOCFLCDBFDK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2E3AA0)
+#define MOCFLCDBFDK_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7B150)
+#define MOCFLCDBFDK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCA7B180)
 
-inline static constexpr unsigned int MOCFLCDBFDK_TypeDefinitionIndex = 55783;
+inline static constexpr unsigned int MOCFLCDBFDK_TypeDefinitionIndex = 56912;
 
 	class MOCFLCDBFDK
 	{

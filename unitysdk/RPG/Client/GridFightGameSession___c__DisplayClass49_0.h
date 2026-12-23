@@ -4,12 +4,12 @@
 class PJDOLCFHBBN;
 namespace RPG::Client { class GridFightRole; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB4DD50)
-#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS49_0__COMPAREWITHCURTEAM_B__0_OFFSET UNITYSDK_OFFSET(0xDB505E0)
+#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D7D00)
+#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS49_0__COMPAREWITHCURTEAM_B__0_OFFSET UNITYSDK_OFFSET(0xE4DA750)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameSession___c__DisplayClass49_0_TypeDefinitionIndex = 66415;
+	inline static constexpr unsigned int GridFightGameSession___c__DisplayClass49_0_TypeDefinitionIndex = 67603;
 
 	class GridFightGameSession___c__DisplayClass49_0 : public ::System::Object
 	{

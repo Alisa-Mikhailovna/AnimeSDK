@@ -4,12 +4,12 @@
 namespace RPG::Client { class AdventurePhase; }
 namespace RPG::Client { class InputDataController; }
 
-#define RPG_CLIENT_UIUTILS___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEEC5F50)
-#define RPG_CLIENT_UIUTILS___C__DISPLAYCLASS67_0__SUSPENDUICAMERAINPUT_B__0_OFFSET UNITYSDK_OFFSET(0xEEC6760)
+#define RPG_CLIENT_UIUTILS___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF8BA240)
+#define RPG_CLIENT_UIUTILS___C__DISPLAYCLASS67_0__SUSPENDUICAMERAINPUT_B__0_OFFSET UNITYSDK_OFFSET(0xF8BAA50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIUtils___c__DisplayClass67_0_TypeDefinitionIndex = 75304;
+	inline static constexpr unsigned int UIUtils___c__DisplayClass67_0_TypeDefinitionIndex = 76536;
 
 	class UIUtils___c__DisplayClass67_0 : public ::System::Object
 	{

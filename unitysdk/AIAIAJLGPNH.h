@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetupFreeStyleSupport; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AIAIAJLGPNH_CTOR_OFFSET UNITYSDK_OFFSET(0xF14DEB0)
-#define AIAIAJLGPNH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF14DEE0)
+#define AIAIAJLGPNH_CTOR_OFFSET UNITYSDK_OFFSET(0xF597690)
+#define AIAIAJLGPNH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF5976C0)
 
-inline static constexpr unsigned int AIAIAJLGPNH_TypeDefinitionIndex = 59252;
+inline static constexpr unsigned int AIAIAJLGPNH_TypeDefinitionIndex = 60384;
 
 	class AIAIAJLGPNH
 	{

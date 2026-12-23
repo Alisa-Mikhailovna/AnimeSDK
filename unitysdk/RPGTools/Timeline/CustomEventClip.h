@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Playables/PlayableAsset.h"
 #include "unitysdk/UnityEngine/Timeline/ClipCaps.h"
 
-#define RPGTOOLS_TIMELINE_CUSTOMEVENTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B0980)
-#define RPGTOOLS_TIMELINE_CUSTOMEVENTCLIP_UNITYENGINE_TIMELINE_ITIMELINECLIPASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF3B0970)
+#define RPGTOOLS_TIMELINE_CUSTOMEVENTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD86840)
+#define RPGTOOLS_TIMELINE_CUSTOMEVENTCLIP_UNITYENGINE_TIMELINE_ITIMELINECLIPASSET_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD86830)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CustomEventClip_TypeDefinitionIndex = 49440;
+	inline static constexpr unsigned int CustomEventClip_TypeDefinitionIndex = 50301;
 
 	class CustomEventClip : public ::UnityEngine::Playables::PlayableAsset
 	{

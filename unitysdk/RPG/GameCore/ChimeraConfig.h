@@ -9,12 +9,12 @@ namespace RPG::GameCore { class ChimeraLevelStatus; }
 namespace RPG::GameCore { class ChimeraTalkConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AA650)
-#define RPG_GAMECORE_CHIMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7AA4D0)
+#define RPG_GAMECORE_CHIMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F658CB0)
+#define RPG_GAMECORE_CHIMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F658B30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraConfig_TypeDefinitionIndex = 15984;
+	inline static constexpr unsigned int ChimeraConfig_TypeDefinitionIndex = 16354;
 
 	class ChimeraConfig : public ::RPG::GameCore::JsonConfig
 	{

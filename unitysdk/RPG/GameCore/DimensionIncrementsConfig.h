@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DimensionIncrementsConfig; }
 
-#define RPG_GAMECORE_DIMENSIONINCREMENTSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E854860)
-#define RPG_GAMECORE_DIMENSIONINCREMENTSCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E854770)
+#define RPG_GAMECORE_DIMENSIONINCREMENTSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E97A0)
+#define RPG_GAMECORE_DIMENSIONINCREMENTSCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6E96B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DimensionIncrementsConfig_TypeDefinitionIndex = 14892;
+	inline static constexpr unsigned int DimensionIncrementsConfig_TypeDefinitionIndex = 15260;
 
 	class DimensionIncrementsConfig : public ::System::Object
 	{
 	public:
-		::System::UInt32 Increments; // 0x10
-		::System::UInt32 DimensionID; // 0x14
+		::System::UInt32 DimensionID; // 0x10
+		::System::UInt32 Increments; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_DIMENSIONINCREMENTSCONFIG_CTOR_OFFSET))(this);

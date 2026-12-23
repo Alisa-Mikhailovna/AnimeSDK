@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define HLONMANFCJE_CTOR_OFFSET UNITYSDK_OFFSET(0x16CD18B0)
+#define HLONMANFCJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1784EE50)
 
-inline static constexpr unsigned int HLONMANFCJE_TypeDefinitionIndex = 83373;
+inline static constexpr unsigned int HLONMANFCJE_TypeDefinitionIndex = 85300;
 
 	class HLONMANFCJE : public ::System::Object
 	{

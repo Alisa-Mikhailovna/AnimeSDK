@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class WaitFor; }
 
-#define RPG_GAMECORE_WAITFOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAB0D0)
-#define RPG_GAMECORE_WAITFOR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEAB0E0)
-#define RPG_GAMECORE_WAITFOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEAB0A0)
+#define RPG_GAMECORE_WAITFOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD55040)
+#define RPG_GAMECORE_WAITFOR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD55050)
+#define RPG_GAMECORE_WAITFOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD55010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitFor_TypeDefinitionIndex = 24248;
+	inline static constexpr unsigned int WaitFor_TypeDefinitionIndex = 24898;
 
 	class WaitFor : public ::RPG::GameCore::TaskConfig
 	{

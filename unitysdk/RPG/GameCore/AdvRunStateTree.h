@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AIVariable; }
 namespace RPG::GameCore { class AdvRunStateTree; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVRUNSTATETREE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BC3B0)
-#define RPG_GAMECORE_ADVRUNSTATETREE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5BC3C0)
-#define RPG_GAMECORE_ADVRUNSTATETREE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BC380)
+#define RPG_GAMECORE_ADVRUNSTATETREE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F467E90)
+#define RPG_GAMECORE_ADVRUNSTATETREE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F467EA0)
+#define RPG_GAMECORE_ADVRUNSTATETREE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F467E60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvRunStateTree_TypeDefinitionIndex = 20343;
+	inline static constexpr unsigned int AdvRunStateTree_TypeDefinitionIndex = 20990;
 
 	class AdvRunStateTree : public ::RPG::GameCore::TaskConfig
 	{

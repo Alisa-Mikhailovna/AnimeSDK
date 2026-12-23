@@ -3,10 +3,10 @@
 class KOFKLJILCOE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGKKMIPGGFH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF314D0)
-#define LGKKMIPGGFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF31500)
+#define LGKKMIPGGFH_CTOR_OFFSET UNITYSDK_OFFSET(0xC68EB50)
+#define LGKKMIPGGFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC68EB80)
 
-inline static constexpr unsigned int LGKKMIPGGFH_TypeDefinitionIndex = 56921;
+inline static constexpr unsigned int LGKKMIPGGFH_TypeDefinitionIndex = 58050;
 
 	class LGKKMIPGGFH
 	{

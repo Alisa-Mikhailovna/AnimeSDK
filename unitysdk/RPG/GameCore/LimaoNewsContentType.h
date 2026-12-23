@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LimaoNewsContentType_TypeDefinitionIndex = 14090;
+	inline static constexpr unsigned int LimaoNewsContentType_TypeDefinitionIndex = 14456;
 
 	enum class LimaoNewsContentType : ::System::Int32
 	{

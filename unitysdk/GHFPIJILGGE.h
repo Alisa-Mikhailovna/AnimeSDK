@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvCharacterLerpAnimRunPoseParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GHFPIJILGGE_CTOR_OFFSET UNITYSDK_OFFSET(0x169559B0)
-#define GHFPIJILGGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169559E0)
+#define GHFPIJILGGE_CTOR_OFFSET UNITYSDK_OFFSET(0x174AA010)
+#define GHFPIJILGGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174AA040)
 
-inline static constexpr unsigned int GHFPIJILGGE_TypeDefinitionIndex = 53444;
+inline static constexpr unsigned int GHFPIJILGGE_TypeDefinitionIndex = 54557;
 
 	class GHFPIJILGGE
 	{

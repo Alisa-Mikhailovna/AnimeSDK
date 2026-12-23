@@ -7,18 +7,18 @@ namespace Entitas { class IEntity; }
 namespace Entitas::VisualDebugging::Unity { class EntityBehaviour; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OBLMFFJNNKP_AAJNAFJEDHB_OFFSET UNITYSDK_OFFSET(0xC650210)
-#define OBLMFFJNNKP_CTOR_OFFSET UNITYSDK_OFFSET(0xC64FCB0)
-#define OBLMFFJNNKP_DEACTIVATE_OFFSET UNITYSDK_OFFSET(0xC64FE30)
-#define OBLMFFJNNKP_ONENTITYCREATED_OFFSET UNITYSDK_OFFSET(0xC64FFD0)
+#define OBLMFFJNNKP_AAJNAFJEDHB_OFFSET UNITYSDK_OFFSET(0xCE68A50)
+#define OBLMFFJNNKP_CTOR_OFFSET UNITYSDK_OFFSET(0xCE684F0)
+#define OBLMFFJNNKP_DEACTIVATE_OFFSET UNITYSDK_OFFSET(0xCE68670)
+#define OBLMFFJNNKP_ONENTITYCREATED_OFFSET UNITYSDK_OFFSET(0xCE68810)
 
-inline static constexpr unsigned int OBLMFFJNNKP_TypeDefinitionIndex = 79582;
+inline static constexpr unsigned int OBLMFFJNNKP_TypeDefinitionIndex = 80827;
 
 	class OBLMFFJNNKP : public ::Entitas::VisualDebugging::Unity::ContextObserver
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::Entitas::IEntity*, ::Entitas::VisualDebugging::Unity::EntityBehaviour*>* HIHDEEBFGIL; // 0x38
-		::PGBLBOJBDGG* EEFMDEHLLFI; // 0x40
+		::PGBLBOJBDGG* EEFMDEHLLFI; // 0x38
+		::System::Collections::Generic::Dictionary_2<::Entitas::IEntity*, ::Entitas::VisualDebugging::Unity::EntityBehaviour*>* HIHDEEBFGIL; // 0x40
 		::System::Void _ctor(::Entitas::IContext* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::Entitas::IContext*))((::PBYTE)hIl2Cpp + OBLMFFJNNKP_CTOR_OFFSET))(this, a1);

@@ -6,12 +6,12 @@
 namespace RPGTools::Timeline { class SetStageItemStateBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_SETSTAGEITEMSTATEEVENTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF454D80)
-#define RPGTOOLS_TIMELINE_SETSTAGEITEMSTATEEVENTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF454F20)
+#define RPGTOOLS_TIMELINE_SETSTAGEITEMSTATEEVENTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDE8ED0)
+#define RPGTOOLS_TIMELINE_SETSTAGEITEMSTATEEVENTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE9070)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int SetStageItemStateEventClip_TypeDefinitionIndex = 49448;
+	inline static constexpr unsigned int SetStageItemStateEventClip_TypeDefinitionIndex = 50309;
 
 	class SetStageItemStateEventClip : public ::RPGTools::Timeline::CustomEventClip
 	{

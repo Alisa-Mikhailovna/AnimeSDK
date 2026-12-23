@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ECPOOCKEJMK_TypeDefinitionIndex = 25339;
+inline static constexpr unsigned int ECPOOCKEJMK_TypeDefinitionIndex = 25997;
 
 	struct alignas(4) ECPOOCKEJMK
 	{

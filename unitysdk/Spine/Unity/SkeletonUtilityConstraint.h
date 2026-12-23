@@ -4,13 +4,13 @@
 namespace Spine::Unity { class SkeletonUtility; }
 namespace Spine::Unity { class SkeletonUtilityBone; }
 
-#define SPINE_UNITY_SKELETONUTILITYCONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE2020)
-#define SPINE_UNITY_SKELETONUTILITYCONSTRAINT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1FFE1FC0)
-#define SPINE_UNITY_SKELETONUTILITYCONSTRAINT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1FFE1E10)
+#define SPINE_UNITY_SKELETONUTILITYCONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0x20EDD5E0)
+#define SPINE_UNITY_SKELETONUTILITYCONSTRAINT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x20EDD580)
+#define SPINE_UNITY_SKELETONUTILITYCONSTRAINT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x20EDD3D0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonUtilityConstraint_TypeDefinitionIndex = 46140;
+	inline static constexpr unsigned int SkeletonUtilityConstraint_TypeDefinitionIndex = 46968;
 
 	class SkeletonUtilityConstraint : public ::UnityEngine::MonoBehaviour
 	{

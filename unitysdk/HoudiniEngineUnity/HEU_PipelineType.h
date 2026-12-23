@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PipelineType_TypeDefinitionIndex = 41633;
+	inline static constexpr unsigned int HEU_PipelineType_TypeDefinitionIndex = 42291;
 
 	enum class HEU_PipelineType : ::System::Int32
 	{

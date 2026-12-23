@@ -3,11 +3,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPGTOOLS_TIMELINE_STORYENTITYANIMATORCURVEPARAM_OMCOKGCFJBD_OFFSET UNITYSDK_OFFSET(0xF45AEB0)
+#define RPGTOOLS_TIMELINE_STORYENTITYANIMATORCURVEPARAM_OMCOKGCFJBD_OFFSET UNITYSDK_OFFSET(0xFDEEF30)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int StoryEntityAnimatorCurveParam_TypeDefinitionIndex = 49274;
+	inline static constexpr unsigned int StoryEntityAnimatorCurveParam_TypeDefinitionIndex = 50134;
 
 	struct alignas(8) StoryEntityAnimatorCurveParam
 	{

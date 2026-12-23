@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int Compositor_CumulativeStats_TypeDefinitionIndex = 40241;
+	inline static constexpr unsigned int Compositor_CumulativeStats_TypeDefinitionIndex = 40900;
 
 	struct alignas(4) Compositor_CumulativeStats
 	{

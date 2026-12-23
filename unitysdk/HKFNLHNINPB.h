@@ -5,21 +5,21 @@ namespace RPG::Client::NavMap::FiveDim { class CartographyFiveDim; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define HKFNLHNINPB_CPLDCCJBDOH_OFFSET UNITYSDK_OFFSET(0x16C97D00)
-#define HKFNLHNINPB_CTOR_OFFSET UNITYSDK_OFFSET(0x16C97900)
-#define HKFNLHNINPB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16C97D70)
-#define HKFNLHNINPB_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x16C97D50)
-#define HKFNLHNINPB_LJGBKLIKPJP_OFFSET UNITYSDK_OFFSET(0x16C97CB0)
-#define HKFNLHNINPB_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x16C97990)
-#define HKFNLHNINPB_SET_CURRENT_OFFSET UNITYSDK_OFFSET(0x16C97D60)
+#define HKFNLHNINPB_CPLDCCJBDOH_OFFSET UNITYSDK_OFFSET(0x178132B0)
+#define HKFNLHNINPB_CTOR_OFFSET UNITYSDK_OFFSET(0x17812EB0)
+#define HKFNLHNINPB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17813320)
+#define HKFNLHNINPB_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x17813300)
+#define HKFNLHNINPB_LJGBKLIKPJP_OFFSET UNITYSDK_OFFSET(0x17813260)
+#define HKFNLHNINPB_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x17812F40)
+#define HKFNLHNINPB_SET_CURRENT_OFFSET UNITYSDK_OFFSET(0x17813310)
 
-inline static constexpr unsigned int HKFNLHNINPB_TypeDefinitionIndex = 76808;
+inline static constexpr unsigned int HKFNLHNINPB_TypeDefinitionIndex = 78052;
 
 	class HKFNLHNINPB : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* AMGOFIHIOEK; // 0x10
-		::RPG::Client::NavMap::FiveDim::CartographyFiveDim* NJEIIMCMDFN; // 0x18
+		::RPG::Client::NavMap::FiveDim::CartographyFiveDim* NJEIIMCMDFN; // 0x10
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* AMGOFIHIOEK; // 0x18
 		::System::Int32 _Current_k__BackingField; // 0x20
 		::System::Void _ctor(::RPG::Client::NavMap::FiveDim::CartographyFiveDim* a1)
 		{

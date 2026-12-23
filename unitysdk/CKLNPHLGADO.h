@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtBattleSetCameraMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CKLNPHLGADO_CTOR_OFFSET UNITYSDK_OFFSET(0xE09E180)
-#define CKLNPHLGADO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE09E1B0)
+#define CKLNPHLGADO_CTOR_OFFSET UNITYSDK_OFFSET(0xEAACAD0)
+#define CKLNPHLGADO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEAACB00)
 
-inline static constexpr unsigned int CKLNPHLGADO_TypeDefinitionIndex = 55320;
+inline static constexpr unsigned int CKLNPHLGADO_TypeDefinitionIndex = 56449;
 
 	class CKLNPHLGADO
 	{

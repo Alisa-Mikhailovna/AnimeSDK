@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/IKHitReactionChainEnd.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_IKHITREACTIONLIMB_CTOR_OFFSET UNITYSDK_OFFSET(0xDD6F810)
+#define RPG_CLIENT_IKHITREACTIONLIMB_CTOR_OFFSET UNITYSDK_OFFSET(0xE714C50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IKHitReactionLimb_TypeDefinitionIndex = 70404;
+	inline static constexpr unsigned int IKHitReactionLimb_TypeDefinitionIndex = 71606;
 
 	class IKHitReactionLimb : public ::System::Object
 	{

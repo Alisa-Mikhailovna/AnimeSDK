@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OpticalIllusionBubble; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FEHHACDHIJK_CTOR_OFFSET UNITYSDK_OFFSET(0x16603020)
-#define FEHHACDHIJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16603050)
+#define FEHHACDHIJK_CTOR_OFFSET UNITYSDK_OFFSET(0x17129AD0)
+#define FEHHACDHIJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17129B00)
 
-inline static constexpr unsigned int FEHHACDHIJK_TypeDefinitionIndex = 54199;
+inline static constexpr unsigned int FEHHACDHIJK_TypeDefinitionIndex = 55328;
 
 	class FEHHACDHIJK
 	{

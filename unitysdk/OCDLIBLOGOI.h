@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RtTargetMapTargetInTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OCDLIBLOGOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC65EDC0)
-#define OCDLIBLOGOI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC65EDE0)
+#define OCDLIBLOGOI_CTOR_OFFSET UNITYSDK_OFFSET(0xCE780C0)
+#define OCDLIBLOGOI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCE780E0)
 
-inline static constexpr unsigned int OCDLIBLOGOI_TypeDefinitionIndex = 54966;
+inline static constexpr unsigned int OCDLIBLOGOI_TypeDefinitionIndex = 56095;
 
 	class OCDLIBLOGOI
 	{

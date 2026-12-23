@@ -4,16 +4,16 @@
 #include "unitysdk/System/Object.h"
 class KIGLHBEPNOG;
 
-#define DBBPHCIBIBI___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D75A780)
-#define DBBPHCIBIBI___C__DISPLAYCLASS5_0__GETCAKERACECORECYCLEABILITY_B__0_OFFSET UNITYSDK_OFFSET(0x1D75D090)
+#define DBBPHCIBIBI___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59D7D0)
+#define DBBPHCIBIBI___C__DISPLAYCLASS5_0__GETCAKERACECORECYCLEABILITY_B__0_OFFSET UNITYSDK_OFFSET(0x1E5A00F0)
 
-inline static constexpr unsigned int DBBPHCIBIBI___c__DisplayClass5_0_TypeDefinitionIndex = 38214;
+inline static constexpr unsigned int DBBPHCIBIBI___c__DisplayClass5_0_TypeDefinitionIndex = 38874;
 
 	class DBBPHCIBIBI___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::CakeRaceAbilityName abilityType; // 0x10
-		::System::Int32 entityRuntimeID; // 0x14
+		::System::Int32 entityRuntimeID; // 0x10
+		::RPG::GameCore::CakeRaceAbilityName abilityType; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBBPHCIBIBI___C__DISPLAYCLASS5_0_CTOR_OFFSET))(this);

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MABHMGJMHFC.h"
 
-#define FDEEAPALFKE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB3000)
+#define FDEEAPALFKE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2FCA0)
 
-inline static constexpr unsigned int FDEEAPALFKE_TypeDefinitionIndex = 25495;
+inline static constexpr unsigned int FDEEAPALFKE_TypeDefinitionIndex = 26153;
 
 	class FDEEAPALFKE : public ::MABHMGJMHFC
 	{

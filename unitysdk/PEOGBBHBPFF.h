@@ -12,32 +12,32 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Object; }
 
-#define PEOGBBHBPFF_AABIJAPKCAH_OFFSET UNITYSDK_OFFSET(0xCAD75A0)
-#define PEOGBBHBPFF_AHGNCDFAFBM_OFFSET UNITYSDK_OFFSET(0xCAD7BF0)
-#define PEOGBBHBPFF_BLMPJCGHOJI_OFFSET UNITYSDK_OFFSET(0xCAD7BA0)
-#define PEOGBBHBPFF_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAD85F0)
-#define PEOGBBHBPFF_CTOR_OFFSET UNITYSDK_OFFSET(0xCAD83E0)
-#define PEOGBBHBPFF_EOCIAFLJOIB_OFFSET UNITYSDK_OFFSET(0xCAD7220)
-#define PEOGBBHBPFF_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCAD6FD0)
-#define PEOGBBHBPFF_LCEFDMEICIM_OFFSET UNITYSDK_OFFSET(0xCAD7B50)
-#define PEOGBBHBPFF__LOADBLOCK_B__7_0_OFFSET UNITYSDK_OFFSET(0xCAD8610)
-#define PEOGBBHBPFF__LOADBLOCK_B__7_1_OFFSET UNITYSDK_OFFSET(0xCAD8650)
+#define PEOGBBHBPFF_AABIJAPKCAH_OFFSET UNITYSDK_OFFSET(0xD327210)
+#define PEOGBBHBPFF_AHGNCDFAFBM_OFFSET UNITYSDK_OFFSET(0xD327860)
+#define PEOGBBHBPFF_BLMPJCGHOJI_OFFSET UNITYSDK_OFFSET(0xD327810)
+#define PEOGBBHBPFF_CCTOR_OFFSET UNITYSDK_OFFSET(0xD328260)
+#define PEOGBBHBPFF_CTOR_OFFSET UNITYSDK_OFFSET(0xD328050)
+#define PEOGBBHBPFF_EOCIAFLJOIB_OFFSET UNITYSDK_OFFSET(0xD326E90)
+#define PEOGBBHBPFF_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xD326C40)
+#define PEOGBBHBPFF_LCEFDMEICIM_OFFSET UNITYSDK_OFFSET(0xD3277C0)
+#define PEOGBBHBPFF__LOADBLOCK_B__7_0_OFFSET UNITYSDK_OFFSET(0xD328280)
+#define PEOGBBHBPFF__LOADBLOCK_B__7_1_OFFSET UNITYSDK_OFFSET(0xD3282C0)
 
-inline static constexpr unsigned int PEOGBBHBPFF_TypeDefinitionIndex = 50648;
+inline static constexpr unsigned int PEOGBBHBPFF_TypeDefinitionIndex = 51505;
 
 	class PEOGBBHBPFF : public ::BNIEAMHOKJE
 	{
 	public:
-		::System::String* PEFALGOFDIK; // 0x60
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MEIGMBOLDOF*>* AJMBJKAJEFB; // 0x68
-		::MEHINBDPFCF* HPAKKMNLCND; // 0x70
-		::System::Collections::Generic::Dictionary_2<::RPG::CustomRP::CustomLightQualityFilter, ::System::Collections::Generic::List_1<::System::Int32>*>* LPAJOEFJPJA; // 0x78
-		::NPAGGDLHIND* NIJEOJCIINK; // 0x80
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::MEIGMBOLDOF*>* AJMBJKAJEFB; // 0x60
+		::NPAGGDLHIND* NIJEOJCIINK; // 0x68
+		::System::Collections::Generic::Dictionary_2<::RPG::CustomRP::CustomLightQualityFilter, ::System::Collections::Generic::List_1<::System::Int32>*>* LPAJOEFJPJA; // 0x70
+		::System::String* PEFALGOFDIK; // 0x78
+		::MEHINBDPFCF* HPAKKMNLCND; // 0x80
 		::System::Int32 GCKDCLLBGEH; // 0x88
 		::RPG::CustomRP::CustomLightQualityFilter AJMAPJOPFFP; // 0x8C
 		static ::System::String** StaticGet_ONHNCCGAIKH()
 		{
-			return (::System::String**)UnitySDK::FromName("", "PEOGBBHBPFF")->GetStaticField(0x6D470);
+			return (::System::String**)UnitySDK::FromName("", "PEOGBBHBPFF")->GetStaticField(0x788F0);
 		}
 
 		::System::Void _ctor()

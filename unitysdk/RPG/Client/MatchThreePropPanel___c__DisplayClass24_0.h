@@ -4,12 +4,12 @@
 namespace RPG::Client { class MatchThreeGameProp; }
 namespace RPG::Client { class MatchThreePropPanel; }
 
-#define RPG_CLIENT_MATCHTHREEPROPPANEL___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDFFDB80)
-#define RPG_CLIENT_MATCHTHREEPROPPANEL___C__DISPLAYCLASS24_0__SETUPVIEW_B__2_OFFSET UNITYSDK_OFFSET(0xDFFDDB0)
+#define RPG_CLIENT_MATCHTHREEPROPPANEL___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE9BF490)
+#define RPG_CLIENT_MATCHTHREEPROPPANEL___C__DISPLAYCLASS24_0__SETUPVIEW_B__2_OFFSET UNITYSDK_OFFSET(0xE9BF6C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreePropPanel___c__DisplayClass24_0_TypeDefinitionIndex = 67903;
+	inline static constexpr unsigned int MatchThreePropPanel___c__DisplayClass24_0_TypeDefinitionIndex = 69095;
 
 	class MatchThreePropPanel___c__DisplayClass24_0 : public ::System::Object
 	{

@@ -5,10 +5,10 @@
 class EAGPPDDBBIM;
 class HLJNBBHKKMI;
 
-#define DAKPJHMKLEA_CHECK_OFFSET UNITYSDK_OFFSET(0xE928750)
-#define DAKPJHMKLEA_CTOR_OFFSET UNITYSDK_OFFSET(0xE928740)
+#define DAKPJHMKLEA_CHECK_OFFSET UNITYSDK_OFFSET(0xF5B1840)
+#define DAKPJHMKLEA_CTOR_OFFSET UNITYSDK_OFFSET(0xF5B1830)
 
-inline static constexpr unsigned int DAKPJHMKLEA_TypeDefinitionIndex = 80058;
+inline static constexpr unsigned int DAKPJHMKLEA_TypeDefinitionIndex = 81639;
 
 	class DAKPJHMKLEA : public ::System::Object
 	{

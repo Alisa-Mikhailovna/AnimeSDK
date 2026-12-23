@@ -9,31 +9,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPROGRESSATTRTARGETCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE07F320)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPROGRESSATTRTARGETCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE07F360)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPROGRESSATTRTARGETCONTROL___C__GETTARGETANCHORPOS_B__5_0_OFFSET UNITYSDK_OFFSET(0xE07F370)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPROGRESSATTRTARGETCONTROL___C___REFRESH_B__6_1_OFFSET UNITYSDK_OFFSET(0xE07F390)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPROGRESSATTRTARGETCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA40440)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPROGRESSATTRTARGETCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA40480)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPROGRESSATTRTARGETCONTROL___C__GETTARGETANCHORPOS_B__5_0_OFFSET UNITYSDK_OFFSET(0xEA40490)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPROGRESSATTRTARGETCONTROL___C___REFRESH_B__6_1_OFFSET UNITYSDK_OFFSET(0xEA404B0)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftCraftProgressAttrTargetControl___c_TypeDefinitionIndex = 82692;
+	inline static constexpr unsigned int MechCraftCraftProgressAttrTargetControl___c_TypeDefinitionIndex = 84602;
 
 	class MechCraftCraftProgressAttrTargetControl___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5F940);
-		}
-
 		static ::System::Func_3<::BHHPHPGCODJ*, ::System::Int32, ::System::ValueTuple_2<::BHHPHPGCODJ*, ::System::Int32>>** StaticGet___9__5_0()
 		{
-			return (::System::Func_3<::BHHPHPGCODJ*, ::System::Int32, ::System::ValueTuple_2<::BHHPHPGCODJ*, ::System::Int32>>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5F948);
+			return (::System::Func_3<::BHHPHPGCODJ*, ::System::Int32, ::System::ValueTuple_2<::BHHPHPGCODJ*, ::System::Int32>>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5EFA0);
 		}
 
 		static ::RPG::Client::MechCraft::View::MechCraftNodeListControl_CBPOMADILDL** StaticGet___9__6_1()
 		{
-			return (::RPG::Client::MechCraft::View::MechCraftNodeListControl_CBPOMADILDL**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5F950);
+			return (::RPG::Client::MechCraft::View::MechCraftNodeListControl_CBPOMADILDL**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5EFA8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5EFB0);
 		}
 
 		static ::System::Void _cctor()

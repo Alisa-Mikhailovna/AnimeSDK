@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int PipelineFlag_TypeDefinitionIndex = 38447;
+	inline static constexpr unsigned int PipelineFlag_TypeDefinitionIndex = 39107;
 
 	enum class PipelineFlag : ::System::Int64
 	{
@@ -23,7 +23,7 @@ namespace UnityEngine::Rendering
 		kHalfProbeRT = 8192,
 		kProbePreBRDF = 16384,
 		kSSREnable = 32768,
-		kEnableAreaLightDraw = 65536,
+		kEnableAreaLightDraw_NotUse = 65536,
 		kForceHizmap = 131072,
 		kHalfShadowTex = 262144,
 		kEnablePOSMOpt = 524288,

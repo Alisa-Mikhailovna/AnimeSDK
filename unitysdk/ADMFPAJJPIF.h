@@ -8,12 +8,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define ADMFPAJJPIF_CCTOR_OFFSET UNITYSDK_OFFSET(0xB7AC250)
-#define ADMFPAJJPIF_CTOR_OFFSET UNITYSDK_OFFSET(0xB7AC1D0)
-#define ADMFPAJJPIF_JOLDDCGIKIL_OFFSET UNITYSDK_OFFSET(0xB7ABED0)
-#define ADMFPAJJPIF_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xB7AC140)
+#define ADMFPAJJPIF_CCTOR_OFFSET UNITYSDK_OFFSET(0xBAFA2A0)
+#define ADMFPAJJPIF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFA220)
+#define ADMFPAJJPIF_JOLDDCGIKIL_OFFSET UNITYSDK_OFFSET(0xBAF9F40)
+#define ADMFPAJJPIF_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xBAFA190)
 
-inline static constexpr unsigned int ADMFPAJJPIF_TypeDefinitionIndex = 75875;
+inline static constexpr unsigned int ADMFPAJJPIF_TypeDefinitionIndex = 77107;
 
 	class ADMFPAJJPIF : public ::System::Object
 	{
@@ -21,7 +21,7 @@ inline static constexpr unsigned int ADMFPAJJPIF_TypeDefinitionIndex = 75875;
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::KDEFLDJHDEB*>* BEHHICMOFIE; // 0x10
 		static ::System::Collections::Generic::HashSet_1<::System::String*>** StaticGet_OEHLFICEHCO()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::String*>**)UnitySDK::FromName("", "ADMFPAJJPIF")->GetStaticField(0x40B60);
+			return (::System::Collections::Generic::HashSet_1<::System::String*>**)UnitySDK::FromName("", "ADMFPAJJPIF")->GetStaticField(0x20010);
 		}
 
 		::System::Void _ctor()

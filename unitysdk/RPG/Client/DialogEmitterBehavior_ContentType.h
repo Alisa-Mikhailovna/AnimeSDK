@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DialogEmitterBehavior_ContentType_TypeDefinitionIndex = 72866;
+	inline static constexpr unsigned int DialogEmitterBehavior_ContentType_TypeDefinitionIndex = 74081;
 
 	enum class DialogEmitterBehavior_ContentType : ::System::Int32
 	{

@@ -5,12 +5,12 @@ class NJKFOJJDGGG;
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KFHGFEFAOHN_CTOR_OFFSET UNITYSDK_OFFSET(0xBC2FD30)
-#define KFHGFEFAOHN_GET_POSINDEXS_OFFSET UNITYSDK_OFFSET(0xBC2FDD0)
-#define KFHGFEFAOHN_KKGOFMBMMAC_OFFSET UNITYSDK_OFFSET(0xBC2FDF0)
-#define KFHGFEFAOHN_SET_POSINDEXS_OFFSET UNITYSDK_OFFSET(0xBC2FDE0)
+#define KFHGFEFAOHN_CTOR_OFFSET UNITYSDK_OFFSET(0xC31C200)
+#define KFHGFEFAOHN_GET_POSINDEXS_OFFSET UNITYSDK_OFFSET(0xC31C2A0)
+#define KFHGFEFAOHN_KKGOFMBMMAC_OFFSET UNITYSDK_OFFSET(0xC31C2C0)
+#define KFHGFEFAOHN_SET_POSINDEXS_OFFSET UNITYSDK_OFFSET(0xC31C2B0)
 
-inline static constexpr unsigned int KFHGFEFAOHN_TypeDefinitionIndex = 66601;
+inline static constexpr unsigned int KFHGFEFAOHN_TypeDefinitionIndex = 67793;
 
 	class KFHGFEFAOHN : public ::RPG::Client::GridFightGameModifier
 	{

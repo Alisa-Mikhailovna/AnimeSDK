@@ -5,29 +5,29 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define DJEGNALJODF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFFB12D0)
-#define DJEGNALJODF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFFB1310)
-#define DJEGNALJODF___C___CREATEBIGDATARECOMMEND_B__4_0_OFFSET UNITYSDK_OFFSET(0xFFB13C0)
-#define DJEGNALJODF___C___CREATESYSTEMRECOMMEND_B__3_0_OFFSET UNITYSDK_OFFSET(0xFFB1320)
+#define DJEGNALJODF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1101A5A0)
+#define DJEGNALJODF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1101A5E0)
+#define DJEGNALJODF___C___CREATEBIGDATARECOMMEND_B__4_0_OFFSET UNITYSDK_OFFSET(0x1101A690)
+#define DJEGNALJODF___C___CREATESYSTEMRECOMMEND_B__3_0_OFFSET UNITYSDK_OFFSET(0x1101A5F0)
 
-inline static constexpr unsigned int DJEGNALJODF___c_TypeDefinitionIndex = 67500;
+inline static constexpr unsigned int DJEGNALJODF___c_TypeDefinitionIndex = 68692;
 
 	class DJEGNALJODF___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_1<::System::String*>** StaticGet___9__4_0()
 		{
-			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67420);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67428);
+			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C6B0);
 		}
 
 		static ::System::Func_1<::System::String*>** StaticGet___9__3_0()
 		{
-			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67430);
+			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C6B8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C6C0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ECurveMoveDirection_TypeDefinitionIndex = 70499;
+	inline static constexpr unsigned int ECurveMoveDirection_TypeDefinitionIndex = 71701;
 
 	enum class ECurveMoveDirection : ::System::Int32
 	{

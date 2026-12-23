@@ -3,10 +3,10 @@
 class NMANONOFOMC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NJIOPBEDMOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4FBE10)
-#define NJIOPBEDMOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4FBE40)
+#define NJIOPBEDMOA_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA99C0)
+#define NJIOPBEDMOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA99F0)
 
-inline static constexpr unsigned int NJIOPBEDMOA_TypeDefinitionIndex = 53959;
+inline static constexpr unsigned int NJIOPBEDMOA_TypeDefinitionIndex = 55088;
 
 	class NJIOPBEDMOA
 	{

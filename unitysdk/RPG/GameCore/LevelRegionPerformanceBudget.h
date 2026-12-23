@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelRegionPerformanceBudget; }
 
-#define RPG_GAMECORE_LEVELREGIONPERFORMANCEBUDGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0D3A0)
-#define RPG_GAMECORE_LEVELREGIONPERFORMANCEBUDGET_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA0D360)
+#define RPG_GAMECORE_LEVELREGIONPERFORMANCEBUDGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B70E0)
+#define RPG_GAMECORE_LEVELREGIONPERFORMANCEBUDGET_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B70A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelRegionPerformanceBudget_TypeDefinitionIndex = 17558;
+	inline static constexpr unsigned int LevelRegionPerformanceBudget_TypeDefinitionIndex = 18177;
 
 	class LevelRegionPerformanceBudget : public ::RPG::GameCore::JsonConfig
 	{

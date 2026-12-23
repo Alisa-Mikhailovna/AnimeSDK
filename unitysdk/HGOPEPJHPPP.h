@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class FOLHKNBFONK;
 
-#define HGOPEPJHPPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC8F900)
+#define HGOPEPJHPPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB008F0)
 
-inline static constexpr unsigned int HGOPEPJHPPP_TypeDefinitionIndex = 42998;
+inline static constexpr unsigned int HGOPEPJHPPP_TypeDefinitionIndex = 43644;
 
 	class HGOPEPJHPPP : public ::System::Object
 	{

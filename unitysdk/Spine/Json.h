@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::IO { class TextReader; }
 
-#define SPINE_JSON_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1FF56550)
+#define SPINE_JSON_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x20E50E60)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Json_TypeDefinitionIndex = 40604;
+	inline static constexpr unsigned int Json_TypeDefinitionIndex = 41263;
 
 	class Json : public ::System::Object
 	{

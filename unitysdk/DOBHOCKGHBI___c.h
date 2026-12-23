@@ -4,18 +4,18 @@
 class DOBHOCKGHBI;
 namespace System { class Object; }
 
-#define DOBHOCKGHBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4DA3F0)
-#define DOBHOCKGHBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DA430)
-#define DOBHOCKGHBI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F4DA440)
+#define DOBHOCKGHBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203A92A0)
+#define DOBHOCKGHBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203A92E0)
+#define DOBHOCKGHBI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203A92F0)
 
-inline static constexpr unsigned int DOBHOCKGHBI___c_TypeDefinitionIndex = 28938;
+inline static constexpr unsigned int DOBHOCKGHBI___c_TypeDefinitionIndex = 29698;
 
 	class DOBHOCKGHBI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C0C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x248C0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define AOJGGMJAIPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE941D0)
+#define AOJGGMJAIPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFE350)
 
-inline static constexpr unsigned int AOJGGMJAIPG_TypeDefinitionIndex = 25473;
+inline static constexpr unsigned int AOJGGMJAIPG_TypeDefinitionIndex = 26131;
 
 	class AOJGGMJAIPG : public ::System::Attribute
 	{

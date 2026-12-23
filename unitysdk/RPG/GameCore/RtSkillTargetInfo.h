@@ -8,12 +8,12 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class RtSkillTargetInfo; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_RTSKILLTARGETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC77770)
-#define RPG_GAMECORE_RTSKILLTARGETINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC76770)
+#define RPG_GAMECORE_RTSKILLTARGETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1E8B0)
+#define RPG_GAMECORE_RTSKILLTARGETINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1D9D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtSkillTargetInfo_TypeDefinitionIndex = 17838;
+	inline static constexpr unsigned int RtSkillTargetInfo_TypeDefinitionIndex = 18458;
 
 	class RtSkillTargetInfo : public ::RPG::GameCore::JsonConfig
 	{

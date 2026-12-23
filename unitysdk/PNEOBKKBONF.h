@@ -5,20 +5,20 @@ namespace RPG::Client { class SubMissionData; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class LevelGraphComponent; }
 
-#define PNEOBKKBONF_CTOR_OFFSET UNITYSDK_OFFSET(0xCC687B0)
-#define PNEOBKKBONF_ECIEEFJOMGD_OFFSET UNITYSDK_OFFSET(0xCC688B0)
-#define PNEOBKKBONF_FNAFBOHCJOJ_OFFSET UNITYSDK_OFFSET(0xCC68930)
-#define PNEOBKKBONF_KBOJANLFKIJ_OFFSET UNITYSDK_OFFSET(0xCC68990)
-#define PNEOBKKBONF_LHMKCOHPLMN_OFFSET UNITYSDK_OFFSET(0xCC68980)
+#define PNEOBKKBONF_CTOR_OFFSET UNITYSDK_OFFSET(0xD493CE0)
+#define PNEOBKKBONF_ECIEEFJOMGD_OFFSET UNITYSDK_OFFSET(0xD493DE0)
+#define PNEOBKKBONF_FNAFBOHCJOJ_OFFSET UNITYSDK_OFFSET(0xD493E60)
+#define PNEOBKKBONF_KBOJANLFKIJ_OFFSET UNITYSDK_OFFSET(0xD493EC0)
+#define PNEOBKKBONF_LHMKCOHPLMN_OFFSET UNITYSDK_OFFSET(0xD493EB0)
 
-inline static constexpr unsigned int PNEOBKKBONF_TypeDefinitionIndex = 62285;
+inline static constexpr unsigned int PNEOBKKBONF_TypeDefinitionIndex = 63446;
 
 	class PNEOBKKBONF : public ::System::Object
 	{
 	public:
-		::RPG::Client::SubMissionData* IMPMJINFCMG; // 0x10
-		::RPG::GameCore::GameEntity* ICHEDAEHEBG; // 0x18
-		::RPG::GameCore::LevelGraphComponent* BAEACBLBDLC; // 0x20
+		::RPG::GameCore::GameEntity* ICHEDAEHEBG; // 0x10
+		::RPG::GameCore::LevelGraphComponent* BAEACBLBDLC; // 0x18
+		::RPG::Client::SubMissionData* IMPMJINFCMG; // 0x20
 		::System::Void _ctor(::RPG::Client::SubMissionData* a1, ::RPG::GameCore::GameEntity* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::SubMissionData*, ::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + PNEOBKKBONF_CTOR_OFFSET))(this, a1, a2);

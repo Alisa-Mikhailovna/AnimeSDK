@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvTriggerAIEvent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HDKMGNMHEFB_CTOR_OFFSET UNITYSDK_OFFSET(0x16B7F210)
-#define HDKMGNMHEFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B7F240)
+#define HDKMGNMHEFB_CTOR_OFFSET UNITYSDK_OFFSET(0x176EB770)
+#define HDKMGNMHEFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176EB7A0)
 
-inline static constexpr unsigned int HDKMGNMHEFB_TypeDefinitionIndex = 53622;
+inline static constexpr unsigned int HDKMGNMHEFB_TypeDefinitionIndex = 54735;
 
 	class HDKMGNMHEFB
 	{

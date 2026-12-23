@@ -4,18 +4,18 @@
 class LFFFJFAJGEF;
 namespace System { class Object; }
 
-#define LFFFJFAJGEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC5AB20)
-#define LFFFJFAJGEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5AB60)
-#define LFFFJFAJGEF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FC5AB70)
+#define LFFFJFAJGEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B392D0)
+#define LFFFJFAJGEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B39310)
+#define LFFFJFAJGEF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20B39320)
 
-inline static constexpr unsigned int LFFFJFAJGEF___c_TypeDefinitionIndex = 32482;
+inline static constexpr unsigned int LFFFJFAJGEF___c_TypeDefinitionIndex = 33240;
 
 	class LFFFJFAJGEF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30000);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19B60);
 		}
 
 		static ::System::Void _cctor()

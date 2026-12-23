@@ -4,14 +4,14 @@
 class BOCEFFDMFPM;
 namespace System { template <typename T> class Comparison_1; }
 
-inline static constexpr unsigned int LPPHFFMPNCH___O_TypeDefinitionIndex = 42556;
+inline static constexpr unsigned int LPPHFFMPNCH___O_TypeDefinitionIndex = 43201;
 
 	class LPPHFFMPNCH___O : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::BOCEFFDMFPM*>** StaticGet__0___CompareBundleLoaderByBlockOffset()
 		{
-			return (::System::Comparison_1<::BOCEFFDMFPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0xB850);
+			return (::System::Comparison_1<::BOCEFFDMFPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x4E9B0);
 		}
 
 	};

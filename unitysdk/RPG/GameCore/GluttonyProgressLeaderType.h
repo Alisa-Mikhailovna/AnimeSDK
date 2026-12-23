@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GluttonyProgressLeaderType_TypeDefinitionIndex = 25132;
+	inline static constexpr unsigned int GluttonyProgressLeaderType_TypeDefinitionIndex = 25789;
 
 	enum class GluttonyProgressLeaderType : ::System::Int32
 	{

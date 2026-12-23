@@ -4,10 +4,10 @@ class GELIALJDFBL;
 namespace RPG::GameCore { class ByCompareCharacterNumber; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DDIFBCDICDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xEE255A0)
-#define DDIFBCDICDJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEE25660)
+#define DDIFBCDICDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xFB6AF40)
+#define DDIFBCDICDJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xFB6B000)
 
-inline static constexpr unsigned int DDIFBCDICDJ_TypeDefinitionIndex = 55687;
+inline static constexpr unsigned int DDIFBCDICDJ_TypeDefinitionIndex = 56816;
 
 	class DDIFBCDICDJ
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattleHudInputBrain_TypeDefinitionIndex = 83740;
+	inline static constexpr unsigned int IFateRinBattleHudInputBrain_TypeDefinitionIndex = 85667;
 
 	class IFateRinBattleHudInputBrain
 	{

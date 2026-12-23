@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define EPALLNMDBNA_CTOR_OFFSET UNITYSDK_OFFSET(0x164E0680)
+#define EPALLNMDBNA_CTOR_OFFSET UNITYSDK_OFFSET(0x16FB64B0)
 
-inline static constexpr unsigned int EPALLNMDBNA_TypeDefinitionIndex = 49244;
+inline static constexpr unsigned int EPALLNMDBNA_TypeDefinitionIndex = 50104;
 
 	class EPALLNMDBNA : public ::UnityEngine::Playables::PlayableBehaviour
 	{

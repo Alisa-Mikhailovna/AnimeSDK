@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTimeRewindEntityMinRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGFLBDOFPCC_CTOR_OFFSET UNITYSDK_OFFSET(0xD636020)
-#define CGFLBDOFPCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD636050)
+#define CGFLBDOFPCC_CTOR_OFFSET UNITYSDK_OFFSET(0xE028C50)
+#define CGFLBDOFPCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE028C80)
 
-inline static constexpr unsigned int CGFLBDOFPCC_TypeDefinitionIndex = 54557;
+inline static constexpr unsigned int CGFLBDOFPCC_TypeDefinitionIndex = 55686;
 
 	class CGFLBDOFPCC
 	{

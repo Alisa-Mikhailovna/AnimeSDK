@@ -7,9 +7,9 @@ class ICCLDNDNHPD;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FDDLMBHMELH_IBJDLEKCGPO_OFFSET UNITYSDK_OFFSET(0x165EE5D0)
+#define FDDLMBHMELH_IBJDLEKCGPO_OFFSET UNITYSDK_OFFSET(0x17112210)
 
-inline static constexpr unsigned int FDDLMBHMELH_TypeDefinitionIndex = 80963;
+inline static constexpr unsigned int FDDLMBHMELH_TypeDefinitionIndex = 82868;
 
 	class FDDLMBHMELH : public ::System::Object
 	{

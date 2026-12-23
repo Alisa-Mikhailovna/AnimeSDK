@@ -6,23 +6,23 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LEEIEHAGAKL_CCTOR_OFFSET UNITYSDK_OFFSET(0xBEE5B80)
-#define LEEIEHAGAKL_LEGNMDLCKLE_OFFSET UNITYSDK_OFFSET(0xBEE5AC0)
-#define LEEIEHAGAKL_PNCHIFBCBJH_OFFSET UNITYSDK_OFFSET(0xBEE5990)
+#define LEEIEHAGAKL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC634DF0)
+#define LEEIEHAGAKL_LEGNMDLCKLE_OFFSET UNITYSDK_OFFSET(0xC634D30)
+#define LEEIEHAGAKL_PNCHIFBCBJH_OFFSET UNITYSDK_OFFSET(0xC634C00)
 
-inline static constexpr unsigned int LEEIEHAGAKL_TypeDefinitionIndex = 59072;
+inline static constexpr unsigned int LEEIEHAGAKL_TypeDefinitionIndex = 60204;
 
 	class LEEIEHAGAKL : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::BFFKCODOCCC>** StaticGet_GBKLAKDLIBA()
 		{
-			return (::System::Collections::Generic::List_1<::BFFKCODOCCC>**)UnitySDK::FromName("", "LEEIEHAGAKL")->GetStaticField(0x589E0);
+			return (::System::Collections::Generic::List_1<::BFFKCODOCCC>**)UnitySDK::FromName("", "LEEIEHAGAKL")->GetStaticField(0x60F20);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::System::Int32>** StaticGet_NOGJPJJOMHL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::System::Int32>**)UnitySDK::FromName("", "LEEIEHAGAKL")->GetStaticField(0x589E8);
+			return (::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::System::Int32>**)UnitySDK::FromName("", "LEEIEHAGAKL")->GetStaticField(0x60F28);
 		}
 
 		static ::System::Void _cctor()

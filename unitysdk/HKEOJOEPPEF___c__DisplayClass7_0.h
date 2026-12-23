@@ -4,10 +4,10 @@
 namespace RPG::Client { class GridFightRole; }
 namespace RPG::Client { class GridFightSpecialModifyConfig; }
 
-#define HKEOJOEPPEF___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16C976B0)
-#define HKEOJOEPPEF___C__DISPLAYCLASS7_0___ISSPECIALCONFIGACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0x16C97830)
+#define HKEOJOEPPEF___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17812C60)
+#define HKEOJOEPPEF___C__DISPLAYCLASS7_0___ISSPECIALCONFIGACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0x17812DE0)
 
-inline static constexpr unsigned int HKEOJOEPPEF___c__DisplayClass7_0_TypeDefinitionIndex = 67059;
+inline static constexpr unsigned int HKEOJOEPPEF___c__DisplayClass7_0_TypeDefinitionIndex = 68251;
 
 	class HKEOJOEPPEF___c__DisplayClass7_0 : public ::System::Object
 	{

@@ -7,23 +7,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class VoiceConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_VOICECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA52A0)
-#define RPG_GAMECORE_VOICECONFIGROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1EEA3F90)
-#define RPG_GAMECORE_VOICECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EEA43C0)
-#define RPG_GAMECORE_VOICECONFIGROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1EEA52B0)
-#define RPG_GAMECORE_VOICECONFIGROW_RESET_OFFSET UNITYSDK_OFFSET(0x1EEA5310)
+#define RPG_GAMECORE_VOICECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4F270)
+#define RPG_GAMECORE_VOICECONFIGROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1FD4DF80)
+#define RPG_GAMECORE_VOICECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD4E390)
+#define RPG_GAMECORE_VOICECONFIGROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1FD4F280)
+#define RPG_GAMECORE_VOICECONFIGROW_RESET_OFFSET UNITYSDK_OFFSET(0x1FD4F2E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VoiceConfigRow_TypeDefinitionIndex = 15580;
+	inline static constexpr unsigned int VoiceConfigRow_TypeDefinitionIndex = 15950;
 
 	class VoiceConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* VoicePath; // 0x10
-		::RPG::GameCore::VoicePlayType VoiceType; // 0x18
-		::System::Boolean IsPlayerInvolved; // 0x1C
+		::System::Boolean IsPlayerInvolved; // 0x18
 		::System::Byte _padding0[0x3];
+		::RPG::GameCore::VoicePlayType VoiceType; // 0x1C
 		::System::UInt32 VoiceID; // 0x20
 		::System::Void _ctor()
 		{

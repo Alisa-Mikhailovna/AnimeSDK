@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KKPNEOIKLJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D897440)
+#define KKPNEOIKLJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6DA860)
 
-inline static constexpr unsigned int KKPNEOIKLJG_TypeDefinitionIndex = 37401;
+inline static constexpr unsigned int KKPNEOIKLJG_TypeDefinitionIndex = 38061;
 
 	class KKPNEOIKLJG : public ::System::Object
 	{

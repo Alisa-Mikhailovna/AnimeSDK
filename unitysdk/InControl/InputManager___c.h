@@ -5,25 +5,25 @@ namespace InControl { class InputDevice; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define INCONTROL_INPUTMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB87090)
-#define INCONTROL_INPUTMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB870D0)
-#define INCONTROL_INPUTMANAGER___C__ATTACHDEVICE_B__92_0_OFFSET UNITYSDK_OFFSET(0x1CB870E0)
+#define INCONTROL_INPUTMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D9A28B0)
+#define INCONTROL_INPUTMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9A28F0)
+#define INCONTROL_INPUTMANAGER___C__ATTACHDEVICE_B__92_0_OFFSET UNITYSDK_OFFSET(0x1D9A2900)
 
 namespace InControl
 {
-	inline static constexpr unsigned int InputManager___c_TypeDefinitionIndex = 41831;
+	inline static constexpr unsigned int InputManager___c_TypeDefinitionIndex = 42489;
 
 	class InputManager___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::InControl::InputDevice*>** StaticGet___9__92_0()
 		{
-			return (::System::Comparison_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "<>c")->GetStaticField(0x69540);
+			return (::System::Comparison_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "<>c")->GetStaticField(0x3B0D0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("InControl", "<>c")->GetStaticField(0x69548);
+			return (::System::Object**)UnitySDK::FromName("InControl", "<>c")->GetStaticField(0x3B0D8);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 class AGPCKNGHOAH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JNCAKKOJEFK_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA4730)
-#define JNCAKKOJEFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAA4760)
+#define JNCAKKOJEFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC1952E0)
+#define JNCAKKOJEFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC195310)
 
-inline static constexpr unsigned int JNCAKKOJEFK_TypeDefinitionIndex = 55961;
+inline static constexpr unsigned int JNCAKKOJEFK_TypeDefinitionIndex = 57090;
 
 	class JNCAKKOJEFK
 	{

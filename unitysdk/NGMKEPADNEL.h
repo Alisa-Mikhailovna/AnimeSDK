@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class KDKHADGLIPJ;
 
-#define NGMKEPADNEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC48B670)
-#define NGMKEPADNEL_JIHPBLELIMG_OFFSET UNITYSDK_OFFSET(0xC48B610)
+#define NGMKEPADNEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC344C0)
+#define NGMKEPADNEL_JIHPBLELIMG_OFFSET UNITYSDK_OFFSET(0xCC34460)
 
-inline static constexpr unsigned int NGMKEPADNEL_TypeDefinitionIndex = 78088;
+inline static constexpr unsigned int NGMKEPADNEL_TypeDefinitionIndex = 79333;
 
 	class NGMKEPADNEL : public ::System::Object
 	{

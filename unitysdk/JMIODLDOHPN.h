@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/PreloadItemFlag.h"
 #include "unitysdk/System/Object.h"
 
-#define JMIODLDOHPN_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xBA93DE0)
-#define JMIODLDOHPN_MGIAPKNODHI_OFFSET UNITYSDK_OFFSET(0xBA93E30)
+#define JMIODLDOHPN_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC184250)
+#define JMIODLDOHPN_MGIAPKNODHI_OFFSET UNITYSDK_OFFSET(0xC1842A0)
 
-inline static constexpr unsigned int JMIODLDOHPN_TypeDefinitionIndex = 60975;
+inline static constexpr unsigned int JMIODLDOHPN_TypeDefinitionIndex = 62112;
 
 	class JMIODLDOHPN : public ::System::Object
 	{

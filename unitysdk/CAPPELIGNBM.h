@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetMunicipalEnable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CAPPELIGNBM_CTOR_OFFSET UNITYSDK_OFFSET(0xCE06380)
-#define CAPPELIGNBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE063B0)
+#define CAPPELIGNBM_CTOR_OFFSET UNITYSDK_OFFSET(0xD7A2C90)
+#define CAPPELIGNBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD7A2CC0)
 
-inline static constexpr unsigned int CAPPELIGNBM_TypeDefinitionIndex = 59824;
+inline static constexpr unsigned int CAPPELIGNBM_TypeDefinitionIndex = 60958;
 
 	class CAPPELIGNBM
 	{

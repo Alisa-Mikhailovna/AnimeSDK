@@ -8,23 +8,23 @@ namespace RPG::Client::PixAir { class PixAirBagEquipsViewModel; }
 namespace RPG::Client::PixAir { class PixAirBattleEquipsViewModel; }
 namespace Sofa::Core { class SimpleCommand; }
 
-#define RPG_CLIENT_PIXAIR_PIXAIREQUIPASSEMBLEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE591880)
-#define RPG_CLIENT_PIXAIR_PIXAIREQUIPASSEMBLEVIEWMODEL_GET_BTNCLOSECOMMAND_OFFSET UNITYSDK_OFFSET(0xE591A20)
-#define RPG_CLIENT_PIXAIR_PIXAIREQUIPASSEMBLEVIEWMODEL_SET_BTNCLOSECOMMAND_OFFSET UNITYSDK_OFFSET(0xE591A30)
+#define RPG_CLIENT_PIXAIR_PIXAIREQUIPASSEMBLEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xEF48C80)
+#define RPG_CLIENT_PIXAIR_PIXAIREQUIPASSEMBLEVIEWMODEL_GET_BTNCLOSECOMMAND_OFFSET UNITYSDK_OFFSET(0xEF48E20)
+#define RPG_CLIENT_PIXAIR_PIXAIREQUIPASSEMBLEVIEWMODEL_SET_BTNCLOSECOMMAND_OFFSET UNITYSDK_OFFSET(0xEF48E30)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirEquipAssembleViewModel_TypeDefinitionIndex = 82030;
+	inline static constexpr unsigned int PixAirEquipAssembleViewModel_TypeDefinitionIndex = 83941;
 
 	class PixAirEquipAssembleViewModel : public ::Sofa::BaseViewModel
 	{
 	public:
 		::Sofa::Core::SimpleCommand* _BtnCloseCommand_k__BackingField; // 0x20
 		::RPG::Client::PixAir::PixAirBagEquipsViewModel* BagEquipsViewModel; // 0x28
-		::JIAPCHALLMF* _GameFlowService; // 0x30
-		::LPOOJCMOLDC* _EquipService; // 0x38
-		::KIICEFFNEGG* _WindowService; // 0x40
-		::RPG::Client::PixAir::PixAirBattleEquipsViewModel* BattleEquipsViewModel; // 0x48
+		::LPOOJCMOLDC* _EquipService; // 0x30
+		::KIICEFFNEGG* _WindowService; // 0x38
+		::RPG::Client::PixAir::PixAirBattleEquipsViewModel* BattleEquipsViewModel; // 0x40
+		::JIAPCHALLMF* _GameFlowService; // 0x48
 		::System::Void _ctor(::KIICEFFNEGG* a1, ::JIAPCHALLMF* a2, ::LPOOJCMOLDC* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::KIICEFFNEGG*, ::JIAPCHALLMF*, ::LPOOJCMOLDC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_PIXAIR_PIXAIREQUIPASSEMBLEVIEWMODEL_CTOR_OFFSET))(this, a1, a2, a3);

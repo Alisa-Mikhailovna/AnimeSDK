@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int EImpactType_TypeDefinitionIndex = 43896;
+	inline static constexpr unsigned int EImpactType_TypeDefinitionIndex = 44554;
 
 	enum class EImpactType : ::System::Int32
 	{

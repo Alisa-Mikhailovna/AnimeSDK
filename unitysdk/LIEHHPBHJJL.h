@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LockTargetHP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LIEHHPBHJJL_CTOR_OFFSET UNITYSDK_OFFSET(0xBF60C90)
-#define LIEHHPBHJJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF60CC0)
+#define LIEHHPBHJJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC6C01B0)
+#define LIEHHPBHJJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6C01E0)
 
-inline static constexpr unsigned int LIEHHPBHJJL_TypeDefinitionIndex = 56333;
+inline static constexpr unsigned int LIEHHPBHJJL_TypeDefinitionIndex = 57462;
 
 	class LIEHHPBHJJL
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicRadiusType_TypeDefinitionIndex = 18547;
+	inline static constexpr unsigned int DynamicRadiusType_TypeDefinitionIndex = 19167;
 
 	enum class DynamicRadiusType : ::System::Int32
 	{

@@ -9,22 +9,22 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Shader; }
 
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xF347E30)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF347DE0)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDGLOWRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xF344880)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDOBJECTRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xF344800)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDOCCLUDERRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xF346AD0)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDSETTINGS_OFFSET UNITYSDK_OFFSET(0xF344900)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDUIMASKRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xF346B50)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_HASUNIFIEDMANAGER_OFFSET UNITYSDK_OFFSET(0xF346DC0)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_REGISTERPLUGIN_OFFSET UNITYSDK_OFFSET(0xF343540)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_UNREGISTERPLUGIN_OFFSET UNITYSDK_OFFSET(0xF343BF0)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_UPDATEUNIFIEDRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xF346E40)
-#define RPG_OUTLINEPOSTFXMONOPLUGIN_UPDATEUNIFIEDSETTINGS_OFFSET UNITYSDK_OFFSET(0xF346BD0)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xFD10830)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xFD107E0)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDGLOWRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xFD0D440)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDOBJECTRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xFD0D3E0)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDOCCLUDERRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xFD0F530)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDSETTINGS_OFFSET UNITYSDK_OFFSET(0xFD0D4A0)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_GETUNIFIEDUIMASKRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xFD0F590)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_HASUNIFIEDMANAGER_OFFSET UNITYSDK_OFFSET(0xFD0F7E0)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_REGISTERPLUGIN_OFFSET UNITYSDK_OFFSET(0xFD0C220)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_UNREGISTERPLUGIN_OFFSET UNITYSDK_OFFSET(0xFD0C880)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_UPDATEUNIFIEDRENDERERLIST_OFFSET UNITYSDK_OFFSET(0xFD0F840)
+#define RPG_OUTLINEPOSTFXMONOPLUGIN_UPDATEUNIFIEDSETTINGS_OFFSET UNITYSDK_OFFSET(0xFD0F5F0)
 
 namespace RPG
 {
-	inline static constexpr unsigned int OutlinePostFXMonoPlugin_TypeDefinitionIndex = 52805;
+	inline static constexpr unsigned int OutlinePostFXMonoPlugin_TypeDefinitionIndex = 53888;
 
 	class OutlinePostFXMonoPlugin
 	{
@@ -50,39 +50,39 @@ namespace RPG
 		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* UIMaskRendererList; // 0x90
 		::UnityEngine::Shader* OutlineShader; // 0x98
 		::UnityEngine::Material* OutlineMaterial; // 0xA0
-		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet__unifiedObjectRendererList()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x73A50);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet__unifiedGlowRendererList()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x73A58);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet__unifiedUIMaskRendererList()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x73A60);
-		}
-
 		static ::RPG::OutlineSettings** StaticGet__unifiedSettings()
 		{
-			return (::RPG::OutlineSettings**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x73A68);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet__unifiedOccluderRendererList()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x73A70);
+			return (::RPG::OutlineSettings**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x77AA0);
 		}
 
 		static ::System::Collections::Generic::List_1<::RPG::OutlinePostFXMonoPlugin*>** StaticGet_activeList()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::OutlinePostFXMonoPlugin*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x73A78);
+			return (::System::Collections::Generic::List_1<::RPG::OutlinePostFXMonoPlugin*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x77AA8);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet__unifiedOccluderRendererList()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x77AB0);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet__unifiedObjectRendererList()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x77AB8);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet__unifiedGlowRendererList()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x77AC0);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet__unifiedUIMaskRendererList()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x77AC8);
 		}
 
 		static ::System::Boolean* StaticGet__hasUnifiedManager()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x163D0);
+			return (::System::Boolean*)UnitySDK::FromName("RPG", "OutlinePostFXMonoPlugin")->GetStaticField(0x16340);
 		}
 
 		::System::Void _ctor()

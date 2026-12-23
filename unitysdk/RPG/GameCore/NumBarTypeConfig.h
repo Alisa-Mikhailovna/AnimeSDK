@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class NumBarTypeConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NUMBARTYPECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF71A0)
-#define RPG_GAMECORE_NUMBARTYPECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF7010)
+#define RPG_GAMECORE_NUMBARTYPECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A1790)
+#define RPG_GAMECORE_NUMBARTYPECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A1620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NumBarTypeConfig_TypeDefinitionIndex = 23158;
+	inline static constexpr unsigned int NumBarTypeConfig_TypeDefinitionIndex = 23806;
 
 	class NumBarTypeConfig : public ::RPG::GameCore::JsonConfig
 	{

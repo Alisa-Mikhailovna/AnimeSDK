@@ -3,10 +3,10 @@
 class FCGFCPOLLKL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HBJHFGNEOKB_CTOR_OFFSET UNITYSDK_OFFSET(0x16B51220)
-#define HBJHFGNEOKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B51250)
+#define HBJHFGNEOKB_CTOR_OFFSET UNITYSDK_OFFSET(0x17672E40)
+#define HBJHFGNEOKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17672E70)
 
-inline static constexpr unsigned int HBJHFGNEOKB_TypeDefinitionIndex = 54264;
+inline static constexpr unsigned int HBJHFGNEOKB_TypeDefinitionIndex = 55393;
 
 	class HBJHFGNEOKB
 	{

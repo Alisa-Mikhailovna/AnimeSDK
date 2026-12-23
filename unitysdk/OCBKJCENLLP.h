@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ILPPBGLJABD.h"
 
-#define OCBKJCENLLP_CTOR_OFFSET UNITYSDK_OFFSET(0xC65E320)
+#define OCBKJCENLLP_CTOR_OFFSET UNITYSDK_OFFSET(0xCE77620)
 
-inline static constexpr unsigned int OCBKJCENLLP_TypeDefinitionIndex = 63717;
+inline static constexpr unsigned int OCBKJCENLLP_TypeDefinitionIndex = 64894;
 
 	class OCBKJCENLLP : public ::ILPPBGLJABD
 	{

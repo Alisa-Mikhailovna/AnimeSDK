@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveSpineCLTriggerRow; }
 
-#define RPG_GAMECORE_IDLELIVESPINECLTRIGGERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E993710)
-#define RPG_GAMECORE_IDLELIVESPINECLTRIGGERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9935D0)
+#define RPG_GAMECORE_IDLELIVESPINECLTRIGGERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86D0D0)
+#define RPG_GAMECORE_IDLELIVESPINECLTRIGGERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86CF90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveSpineCLTriggerRow_TypeDefinitionIndex = 11877;
+	inline static constexpr unsigned int IdleLiveSpineCLTriggerRow_TypeDefinitionIndex = 12240;
 
 	class IdleLiveSpineCLTriggerRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 TriggerID; // 0x10
-		::RPG::GameCore::IdleLiveSpineAnimTriggerType TriggerType; // 0x14
+		::RPG::GameCore::IdleLiveSpineAnimTriggerType TriggerType; // 0x10
+		::System::UInt32 TriggerID; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVESPINECLTRIGGERROW_CTOR_OFFSET))(this);

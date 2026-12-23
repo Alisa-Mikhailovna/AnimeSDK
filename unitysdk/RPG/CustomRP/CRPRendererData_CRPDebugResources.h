@@ -4,11 +4,11 @@
 namespace UnityEngine { class ComputeShader; }
 namespace UnityEngine { class Shader; }
 
-#define RPG_CUSTOMRP_CRPRENDERERDATA_CRPDEBUGRESOURCES_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAF2C0)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_CRPDEBUGRESOURCES_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC15A80)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPRendererData_CRPDebugResources_TypeDefinitionIndex = 38794;
+	inline static constexpr unsigned int CRPRendererData_CRPDebugResources_TypeDefinitionIndex = 39454;
 
 	class CRPRendererData_CRPDebugResources : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace Cinemachine { class CinemachineBrain; }
 
-#define ICNAPAAPBCI___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16E08B60)
-#define ICNAPAAPBCI___C__DISPLAYCLASS49_0___INITBATTLECAMERATARGETGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x16E08B70)
+#define ICNAPAAPBCI___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1798FC60)
+#define ICNAPAAPBCI___C__DISPLAYCLASS49_0___INITBATTLECAMERATARGETGROUP_B__0_OFFSET UNITYSDK_OFFSET(0x1798FC70)
 
-inline static constexpr unsigned int ICNAPAAPBCI___c__DisplayClass49_0_TypeDefinitionIndex = 80544;
+inline static constexpr unsigned int ICNAPAAPBCI___c__DisplayClass49_0_TypeDefinitionIndex = 82125;
 
 	class ICNAPAAPBCI___c__DisplayClass49_0 : public ::System::Object
 	{

@@ -8,13 +8,13 @@ namespace RPG::GameCore { class EntityMoveTrack; }
 namespace RPG::GameCore { class SetTargetTrackMove; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETTARGETTRACKMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD82C0)
-#define RPG_GAMECORE_SETTARGETTRACKMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECD8320)
-#define RPG_GAMECORE_SETTARGETTRACKMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD8240)
+#define RPG_GAMECORE_SETTARGETTRACKMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7F870)
+#define RPG_GAMECORE_SETTARGETTRACKMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB7F8D0)
+#define RPG_GAMECORE_SETTARGETTRACKMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB7F7F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetTargetTrackMove_TypeDefinitionIndex = 20505;
+	inline static constexpr unsigned int SetTargetTrackMove_TypeDefinitionIndex = 21152;
 
 	class SetTargetTrackMove : public ::RPG::GameCore::TaskConfig
 	{

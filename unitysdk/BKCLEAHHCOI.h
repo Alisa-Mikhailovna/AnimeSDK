@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BKCLEAHHCOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC103BB0)
+#define BKCLEAHHCOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC814EA0)
 
-inline static constexpr unsigned int BKCLEAHHCOI_TypeDefinitionIndex = 59082;
+inline static constexpr unsigned int BKCLEAHHCOI_TypeDefinitionIndex = 60214;
 
 	class BKCLEAHHCOI : public ::System::Object
 	{

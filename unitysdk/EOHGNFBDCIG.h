@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareEnvProfilePath; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EOHGNFBDCIG_CTOR_OFFSET UNITYSDK_OFFSET(0x164D2EE0)
-#define EOHGNFBDCIG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164D2F10)
+#define EOHGNFBDCIG_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA1E70)
+#define EOHGNFBDCIG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16FA1EA0)
 
-inline static constexpr unsigned int EOHGNFBDCIG_TypeDefinitionIndex = 54295;
+inline static constexpr unsigned int EOHGNFBDCIG_TypeDefinitionIndex = 55424;
 
 	class EOHGNFBDCIG
 	{

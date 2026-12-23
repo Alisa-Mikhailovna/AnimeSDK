@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int VFXOverlayCharacterBackgroundClip_BackgroundImageMode_TypeDefinitionIndex = 49718;
+	inline static constexpr unsigned int VFXOverlayCharacterBackgroundClip_BackgroundImageMode_TypeDefinitionIndex = 50580;
 
 	enum class VFXOverlayCharacterBackgroundClip_BackgroundImageMode : ::System::Int32
 	{

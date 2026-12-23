@@ -4,18 +4,18 @@
 class LKIOMEBIICO;
 namespace System { class Object; }
 
-#define LKIOMEBIICO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCB2DF0)
-#define LKIOMEBIICO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCB2E30)
-#define LKIOMEBIICO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FCB2E40)
+#define LKIOMEBIICO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B92940)
+#define LKIOMEBIICO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B92980)
+#define LKIOMEBIICO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B92990)
 
-inline static constexpr unsigned int LKIOMEBIICO___c_TypeDefinitionIndex = 35725;
+inline static constexpr unsigned int LKIOMEBIICO___c_TypeDefinitionIndex = 36483;
 
 	class LKIOMEBIICO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3B5D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x23000);
 		}
 
 		static ::System::Void _cctor()

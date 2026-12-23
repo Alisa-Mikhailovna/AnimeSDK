@@ -4,18 +4,18 @@
 class FFDJLHCAKAP;
 namespace System { class Object; }
 
-#define FFDJLHCAKAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6525F0)
-#define FFDJLHCAKAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F652630)
-#define FFDJLHCAKAP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F652640)
+#define FFDJLHCAKAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20522610)
+#define FFDJLHCAKAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20522650)
+#define FFDJLHCAKAP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20522660)
 
-inline static constexpr unsigned int FFDJLHCAKAP___c_TypeDefinitionIndex = 34376;
+inline static constexpr unsigned int FFDJLHCAKAP___c_TypeDefinitionIndex = 35134;
 
 	class FFDJLHCAKAP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B930);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4CFD0);
 		}
 
 		static ::System::Void _cctor()

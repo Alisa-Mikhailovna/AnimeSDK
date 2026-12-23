@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyBuildItemSlotExt; }
 
-#define RPG_GAMECORE_TRAINPARTYBUILDITEMSLOTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE427A0)
-#define RPG_GAMECORE_TRAINPARTYBUILDITEMSLOTEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE42620)
+#define RPG_GAMECORE_TRAINPARTYBUILDITEMSLOTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCEC620)
+#define RPG_GAMECORE_TRAINPARTYBUILDITEMSLOTEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCEC4D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyBuildItemSlotExt_TypeDefinitionIndex = 16422;
+	inline static constexpr unsigned int TrainPartyBuildItemSlotExt_TypeDefinitionIndex = 16853;
 
 	class TrainPartyBuildItemSlotExt : public ::RPG::GameCore::JsonConfig
 	{

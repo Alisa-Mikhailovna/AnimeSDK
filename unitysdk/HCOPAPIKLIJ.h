@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define HCOPAPIKLIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF64320)
-#define HCOPAPIKLIJ_GET_PARAMETERNAME_OFFSET UNITYSDK_OFFSET(0x1EF64330)
+#define HCOPAPIKLIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE0B620)
+#define HCOPAPIKLIJ_GET_PARAMETERNAME_OFFSET UNITYSDK_OFFSET(0x1FE0B630)
 
-inline static constexpr unsigned int HCOPAPIKLIJ_TypeDefinitionIndex = 6324;
+inline static constexpr unsigned int HCOPAPIKLIJ_TypeDefinitionIndex = 6337;
 
 	class HCOPAPIKLIJ : public ::System::Attribute
 	{

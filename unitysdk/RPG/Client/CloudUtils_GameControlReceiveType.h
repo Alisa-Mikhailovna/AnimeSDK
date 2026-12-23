@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CloudUtils_GameControlReceiveType_TypeDefinitionIndex = 61146;
+	inline static constexpr unsigned int CloudUtils_GameControlReceiveType_TypeDefinitionIndex = 62283;
 
 	enum class CloudUtils_GameControlReceiveType : ::System::Int32
 	{

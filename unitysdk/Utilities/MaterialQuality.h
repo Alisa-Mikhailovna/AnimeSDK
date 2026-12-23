@@ -3,7 +3,7 @@
 
 namespace Utilities
 {
-	inline static constexpr unsigned int MaterialQuality_TypeDefinitionIndex = 36370;
+	inline static constexpr unsigned int MaterialQuality_TypeDefinitionIndex = 37128;
 
 	enum class MaterialQuality : ::System::Int32
 	{

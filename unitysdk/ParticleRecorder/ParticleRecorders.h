@@ -3,11 +3,11 @@
 #include "unitysdk/ParticleRecorder/ParticleRecorderState.h"
 #include "unitysdk/System/Object.h"
 
-#define PARTICLERECORDER_PARTICLERECORDERS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD91F50)
+#define PARTICLERECORDER_PARTICLERECORDERS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF8700)
 
 namespace ParticleRecorder
 {
-	inline static constexpr unsigned int ParticleRecorders_TypeDefinitionIndex = 38416;
+	inline static constexpr unsigned int ParticleRecorders_TypeDefinitionIndex = 39076;
 
 	class ParticleRecorders : public ::System::Object
 	{

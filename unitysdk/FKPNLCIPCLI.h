@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FKPNLCIPCLI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DFDB470)
-#define FKPNLCIPCLI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFDB9F0)
-#define FKPNLCIPCLI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DFDB5E0)
-#define FKPNLCIPCLI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DFDAF20)
-#define FKPNLCIPCLI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DFDB1B0)
-#define FKPNLCIPCLI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DFDB680)
-#define FKPNLCIPCLI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DFDB6D0)
-#define FKPNLCIPCLI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DFDB4B0)
-#define FKPNLCIPCLI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DFDB150)
-#define FKPNLCIPCLI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DFDB2E0)
-#define FKPNLCIPCLI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DFDB540)
-#define FKPNLCIPCLI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DFDAEA0)
+#define FKPNLCIPCLI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EE5A6E0)
+#define FKPNLCIPCLI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EE5AC60)
+#define FKPNLCIPCLI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EE5A850)
+#define FKPNLCIPCLI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EE5A190)
+#define FKPNLCIPCLI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EE5A420)
+#define FKPNLCIPCLI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EE5A8F0)
+#define FKPNLCIPCLI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EE5A940)
+#define FKPNLCIPCLI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EE5A720)
+#define FKPNLCIPCLI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EE5A3C0)
+#define FKPNLCIPCLI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EE5A550)
+#define FKPNLCIPCLI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EE5A7B0)
+#define FKPNLCIPCLI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EE5A110)
 
-inline static constexpr unsigned int FKPNLCIPCLI_TypeDefinitionIndex = 13040;
+inline static constexpr unsigned int FKPNLCIPCLI_TypeDefinitionIndex = 13406;
 
 	class FKPNLCIPCLI : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x9780);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x9788);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x615C0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::HNGODOCOCCF*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::HNGODOCOCCF*>**)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x9790);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::HNGODOCOCCF*>**)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x615C8);
 		}
 
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x990);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x615D0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x991);
+			return (::System::Byte*)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x143A0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "FKPNLCIPCLI")->GetStaticField(0x143A1);
 		}
 
 		static ::System::Void _cctor()

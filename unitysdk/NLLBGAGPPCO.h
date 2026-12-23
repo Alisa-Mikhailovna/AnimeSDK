@@ -7,25 +7,26 @@ namespace UnityEngine { class Animation; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Text; }
 
-#define NLLBGAGPPCO_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xC5582C0)
-#define NLLBGAGPPCO_CTOR_OFFSET UNITYSDK_OFFSET(0xC5584D0)
-#define NLLBGAGPPCO_FAFJMNNJCNM_OFFSET UNITYSDK_OFFSET(0xC5580C0)
-#define NLLBGAGPPCO_HFIKOLCJEOE_OFFSET UNITYSDK_OFFSET(0xC558370)
-#define NLLBGAGPPCO_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC557F30)
-#define NLLBGAGPPCO__ONBIND_OFFSET UNITYSDK_OFFSET(0xC557D40)
+#define NLLBGAGPPCO_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xCD0A0A0)
+#define NLLBGAGPPCO_CTOR_OFFSET UNITYSDK_OFFSET(0xCD0A2B0)
+#define NLLBGAGPPCO_FAFJMNNJCNM_OFFSET UNITYSDK_OFFSET(0xCD09EB0)
+#define NLLBGAGPPCO_HFIKOLCJEOE_OFFSET UNITYSDK_OFFSET(0xCD0A150)
+#define NLLBGAGPPCO_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCD09D10)
+#define NLLBGAGPPCO__ONBIND_OFFSET UNITYSDK_OFFSET(0xCD09B20)
 
-inline static constexpr unsigned int NLLBGAGPPCO_TypeDefinitionIndex = 74421;
+inline static constexpr unsigned int NLLBGAGPPCO_TypeDefinitionIndex = 75632;
 
 	class NLLBGAGPPCO : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x60
-		::UnityEngine::UI::Image* LKAOENJHMHA; // 0x68
-		::UnityEngine::UI::Text* KPICPMEANJJ; // 0x70
-		::System::Int32 GEINOAHHBIP; // 0x78
+		::UnityEngine::UI::Text* KPICPMEANJJ; // 0x68
+		::UnityEngine::UI::Image* LKAOENJHMHA; // 0x70
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x78
+		::System::Int32 KMEPHECNFDK; // 0x80
 		// static const ::System::String* GKJNMLAAGPF; // 0x0
 		// static const ::System::String* EHPGJAFDAGI; // 0x0
 		// static const ::System::String* NANMNMKDECK; // 0x0
+		// static const ::System::Object OOBMAPABAJD; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NLLBGAGPPCO_CTOR_OFFSET))(this);
@@ -36,19 +37,19 @@ inline static constexpr unsigned int NLLBGAGPPCO_TypeDefinitionIndex = 74421;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NLLBGAGPPCO__ONBIND_OFFSET))(this);
 		}
 
-		::System::Void NKPPGDENJAE(::System::Int32 a1, ::System::Int32 a2, ::System::Int32 a3, ::RPG::GameCore::JsonConfig* a4)
+		::System::Void NKPPGDENJAE(::System::Int32 a1, ::System::Int32 a2, ::System::Int32 a3, ::System::Int32 a4, ::RPG::GameCore::JsonConfig* a5)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::RPG::GameCore::JsonConfig*))((::PBYTE)hIl2Cpp + NLLBGAGPPCO_NKPPGDENJAE_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::RPG::GameCore::JsonConfig*))((::PBYTE)hIl2Cpp + NLLBGAGPPCO_NKPPGDENJAE_OFFSET))(this, a1, a2, a3, a4, a5);
 		}
 
-		::System::Void FAFJMNNJCNM(::System::Int32 a1, ::System::Int32 a2)
+		::System::Void FAFJMNNJCNM(::System::Int32 a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NLLBGAGPPCO_FAFJMNNJCNM_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NLLBGAGPPCO_FAFJMNNJCNM_OFFSET))(this, a1);
 		}
 
-		::System::Void BIOBBNGDGDF(::System::Int32 a1, ::System::Int32 a2)
+		::System::Void BIOBBNGDGDF(::System::Int32 a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + NLLBGAGPPCO_BIOBBNGDGDF_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NLLBGAGPPCO_BIOBBNGDGDF_OFFSET))(this, a1);
 		}
 
 		::System::Void HFIKOLCJEOE(::System::String* a1)

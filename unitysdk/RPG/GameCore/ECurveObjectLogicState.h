@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ECurveObjectLogicState_TypeDefinitionIndex = 10500;
+	inline static constexpr unsigned int ECurveObjectLogicState_TypeDefinitionIndex = 10791;
 
 	enum class ECurveObjectLogicState : ::System::Int32
 	{

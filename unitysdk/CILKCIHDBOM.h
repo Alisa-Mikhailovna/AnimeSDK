@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CILKCIHDBOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCD0D0)
+#define CILKCIHDBOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38C80)
 
-inline static constexpr unsigned int CILKCIHDBOM_TypeDefinitionIndex = 43321;
+inline static constexpr unsigned int CILKCIHDBOM_TypeDefinitionIndex = 43969;
 
 	class CILKCIHDBOM : public ::System::Object
 	{

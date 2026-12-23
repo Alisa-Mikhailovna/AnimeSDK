@@ -10,21 +10,21 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class GameObject; }
 
-#define BMIKHDAIIMO___C__DISPLAYCLASS93_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC73B310)
-#define BMIKHDAIIMO___C__DISPLAYCLASS93_0__INSTANCERENDERSTUB_B__0_OFFSET UNITYSDK_OFFSET(0xC73B320)
-#define BMIKHDAIIMO___C__DISPLAYCLASS93_0__INSTANCERENDERSTUB_B__1_OFFSET UNITYSDK_OFFSET(0xC73B4E0)
-#define BMIKHDAIIMO___C__DISPLAYCLASS93_0__INSTANCERENDERSTUB_B__2_OFFSET UNITYSDK_OFFSET(0xC73B7F0)
+#define BMIKHDAIIMO___C__DISPLAYCLASS93_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE22A10)
+#define BMIKHDAIIMO___C__DISPLAYCLASS93_0__INSTANCERENDERSTUB_B__0_OFFSET UNITYSDK_OFFSET(0xCE24930)
+#define BMIKHDAIIMO___C__DISPLAYCLASS93_0__INSTANCERENDERSTUB_B__1_OFFSET UNITYSDK_OFFSET(0xCE24AF0)
+#define BMIKHDAIIMO___C__DISPLAYCLASS93_0__INSTANCERENDERSTUB_B__2_OFFSET UNITYSDK_OFFSET(0xCE24E00)
 
-inline static constexpr unsigned int BMIKHDAIIMO___c__DisplayClass93_0_TypeDefinitionIndex = 76007;
+inline static constexpr unsigned int BMIKHDAIIMO___c__DisplayClass93_0_TypeDefinitionIndex = 77239;
 
 	class BMIKHDAIIMO___c__DisplayClass93_0 : public ::System::Object
 	{
 	public:
 		::UnityEngine::Animator* animator; // 0x10
-		::BMIKHDAIIMO* __4__this; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::PolymerEffectControllBase*>* effectController; // 0x18
 		::UnityEngine::GameObject* instObj; // 0x20
 		::RPG::Client::MonoRenderPerfOptIndicator* monoRenderPerfOptIndicator; // 0x28
-		::System::Collections::Generic::List_1<::RPG::Client::PolymerEffectControllBase*>* effectController; // 0x30
+		::BMIKHDAIIMO* __4__this; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BMIKHDAIIMO___C__DISPLAYCLASS93_0_CTOR_OFFSET))(this);

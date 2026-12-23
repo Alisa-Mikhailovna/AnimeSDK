@@ -10,28 +10,29 @@ class MJAOHLLPLGK;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define AIMNIEIFJIO_CTOR_OFFSET UNITYSDK_OFFSET(0x12D85E30)
-#define AIMNIEIFJIO_JJOBPJGFNAC_OFFSET UNITYSDK_OFFSET(0x12D86640)
-#define AIMNIEIFJIO_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x12D860C0)
-#define AIMNIEIFJIO_JLGCGAAPEFH_OFFSET UNITYSDK_OFFSET(0x12D86870)
-#define AIMNIEIFJIO_PLELODHLCEG_OFFSET UNITYSDK_OFFSET(0x12D86770)
+#define AIMNIEIFJIO_CTOR_OFFSET UNITYSDK_OFFSET(0x12A3C5A0)
+#define AIMNIEIFJIO_JJOBPJGFNAC_OFFSET UNITYSDK_OFFSET(0x12A3CDB0)
+#define AIMNIEIFJIO_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x12A3C830)
+#define AIMNIEIFJIO_JLGCGAAPEFH_OFFSET UNITYSDK_OFFSET(0x12A3CFE0)
+#define AIMNIEIFJIO_PLELODHLCEG_OFFSET UNITYSDK_OFFSET(0x12A3CEE0)
 
-inline static constexpr unsigned int AIMNIEIFJIO_TypeDefinitionIndex = 79893;
+inline static constexpr unsigned int AIMNIEIFJIO_TypeDefinitionIndex = 81474;
 
 	class AIMNIEIFJIO : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::HashSet_1<::System::UInt64>* JBACCJGHMBF; // 0x10
-		::JHKLFDOEELE* DJEBMFEGCHN; // 0x18
-		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x20
+		::JHKLFDOEELE* DJEBMFEGCHN; // 0x10
+		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x18
+		::System::Collections::Generic::HashSet_1<::System::UInt64>* JBACCJGHMBF; // 0x20
 		::HLJNBBHKKMI* PDENFEFCAGN; // 0x28
-		::ALMCMIDIKDD* DBCDNDPKGJF; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Single>* FELLCJPEMNA; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Single>* FELLCJPEMNA; // 0x30
+		::ALMCMIDIKDD* DBCDNDPKGJF; // 0x38
 		::System::UInt32 PPPKKCFIOFF; // 0x40
-		::System::UInt32 IFCFDIHGOKA; // 0x44
-		::System::Single PBLGHIGPEIP; // 0x48
-		::System::Single ENHODBOKIDN; // 0x4C
-		::System::Boolean KGHINGAEMLN; // 0x50
+		::System::Boolean KGHINGAEMLN; // 0x44
+		::System::Byte _padding0[0x3];
+		::System::Single ENHODBOKIDN; // 0x48
+		::System::Single PBLGHIGPEIP; // 0x4C
+		::System::UInt32 IFCFDIHGOKA; // 0x50
 		// static const ::System::Object OMBCGKHLNNO; // 0x0
 		::System::Void _ctor(::MJAOHLLPLGK* a1, ::HLJNBBHKKMI* a2)
 		{

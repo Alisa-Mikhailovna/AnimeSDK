@@ -3,10 +3,10 @@
 class HAACGHDLFOK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HLFHEENBEPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB7DE0)
-#define HLFHEENBEPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CB7E10)
+#define HLFHEENBEPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x178350E0)
+#define HLFHEENBEPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17835110)
 
-inline static constexpr unsigned int HLFHEENBEPJ_TypeDefinitionIndex = 53972;
+inline static constexpr unsigned int HLFHEENBEPJ_TypeDefinitionIndex = 55101;
 
 	class HLFHEENBEPJ
 	{

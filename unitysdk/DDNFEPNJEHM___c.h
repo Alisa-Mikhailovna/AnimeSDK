@@ -4,18 +4,18 @@
 class DDNFEPNJEHM;
 namespace System { class Object; }
 
-#define DDNFEPNJEHM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F463610)
-#define DDNFEPNJEHM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F463640)
-#define DDNFEPNJEHM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F463650)
+#define DDNFEPNJEHM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20331170)
+#define DDNFEPNJEHM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203311A0)
+#define DDNFEPNJEHM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x203311B0)
 
-inline static constexpr unsigned int DDNFEPNJEHM___c_TypeDefinitionIndex = 34876;
+inline static constexpr unsigned int DDNFEPNJEHM___c_TypeDefinitionIndex = 35634;
 
 	class DDNFEPNJEHM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28400);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13A80);
 		}
 
 		static ::System::Void _cctor()

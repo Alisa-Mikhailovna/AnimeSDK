@@ -4,9 +4,9 @@
 class FCHFBJKLIPF;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BJHEOCMKDPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3C630)
+#define BJHEOCMKDPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88A5C0)
 
-inline static constexpr unsigned int BJHEOCMKDPE_TypeDefinitionIndex = 43826;
+inline static constexpr unsigned int BJHEOCMKDPE_TypeDefinitionIndex = 44484;
 
 	class BJHEOCMKDPE : public ::System::Object
 	{

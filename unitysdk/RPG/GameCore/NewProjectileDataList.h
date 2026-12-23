@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class NewProjectileConfig; }
 namespace RPG::GameCore { class NewProjectileDataList; }
 
-#define RPG_GAMECORE_NEWPROJECTILEDATALIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF2040)
-#define RPG_GAMECORE_NEWPROJECTILEDATALIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF1EC0)
+#define RPG_GAMECORE_NEWPROJECTILEDATALIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99C650)
+#define RPG_GAMECORE_NEWPROJECTILEDATALIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99C4D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NewProjectileDataList_TypeDefinitionIndex = 23001;
+	inline static constexpr unsigned int NewProjectileDataList_TypeDefinitionIndex = 23649;
 
 	class NewProjectileDataList : public ::RPG::GameCore::JsonConfig
 	{

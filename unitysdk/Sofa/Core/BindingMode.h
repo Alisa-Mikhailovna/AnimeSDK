@@ -3,7 +3,7 @@
 
 namespace Sofa::Core
 {
-	inline static constexpr unsigned int BindingMode_TypeDefinitionIndex = 45130;
+	inline static constexpr unsigned int BindingMode_TypeDefinitionIndex = 45858;
 
 	enum class BindingMode : ::System::Int32
 	{

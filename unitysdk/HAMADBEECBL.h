@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HAMADBEECBL_CTOR_OFFSET UNITYSDK_OFFSET(0x16B168A0)
-#define HAMADBEECBL_GET_ORDERIDLIST_OFFSET UNITYSDK_OFFSET(0x16B16880)
-#define HAMADBEECBL_SET_ORDERIDLIST_OFFSET UNITYSDK_OFFSET(0x16B16890)
+#define HAMADBEECBL_CTOR_OFFSET UNITYSDK_OFFSET(0x17636AB0)
+#define HAMADBEECBL_GET_ORDERIDLIST_OFFSET UNITYSDK_OFFSET(0x17636A90)
+#define HAMADBEECBL_SET_ORDERIDLIST_OFFSET UNITYSDK_OFFSET(0x17636AA0)
 
-inline static constexpr unsigned int HAMADBEECBL_TypeDefinitionIndex = 82449;
+inline static constexpr unsigned int HAMADBEECBL_TypeDefinitionIndex = 84359;
 
 	class HAMADBEECBL : public ::System::Object
 	{

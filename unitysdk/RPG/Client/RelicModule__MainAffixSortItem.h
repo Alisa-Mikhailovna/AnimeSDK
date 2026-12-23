@@ -4,7 +4,7 @@ namespace RPG::GameCore { class RelicMainAffixConfigRow; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RelicModule__MainAffixSortItem_TypeDefinitionIndex = 68798;
+	inline static constexpr unsigned int RelicModule__MainAffixSortItem_TypeDefinitionIndex = 69999;
 
 	struct alignas(8) RelicModule__MainAffixSortItem
 	{

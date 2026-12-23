@@ -4,11 +4,11 @@
 namespace UnityEngine::Rendering { class ColorParameter; }
 namespace UnityEngine::Rendering { class FloatParameter; }
 
-#define RPG_CUSTOMRP_RPGPOLAROID_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE06260)
+#define RPG_CUSTOMRP_RPGPOLAROID_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6DD80)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGPolaroid_TypeDefinitionIndex = 38767;
+	inline static constexpr unsigned int RPGPolaroid_TypeDefinitionIndex = 39427;
 
 	class RPGPolaroid : public ::RPG::CustomRP::CustomVolumeComponent
 	{

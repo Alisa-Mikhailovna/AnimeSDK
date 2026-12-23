@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByAttackDamageData; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EJHJHNLGDCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1641C610)
-#define EJHJHNLGDCE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1641C6F0)
+#define EJHJHNLGDCE_CTOR_OFFSET UNITYSDK_OFFSET(0x16EDB1A0)
+#define EJHJHNLGDCE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16EDB280)
 
-inline static constexpr unsigned int EJHJHNLGDCE_TypeDefinitionIndex = 56591;
+inline static constexpr unsigned int EJHJHNLGDCE_TypeDefinitionIndex = 57720;
 
 	class EJHJHNLGDCE
 	{

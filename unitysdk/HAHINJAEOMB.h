@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HAHINJAEOMB_CTOR_OFFSET UNITYSDK_OFFSET(0x16AFF080)
+#define HAHINJAEOMB_CTOR_OFFSET UNITYSDK_OFFSET(0x176285E0)
 
-inline static constexpr unsigned int HAHINJAEOMB_TypeDefinitionIndex = 56736;
+inline static constexpr unsigned int HAHINJAEOMB_TypeDefinitionIndex = 57865;
 
 	class HAHINJAEOMB : public ::System::Object
 	{

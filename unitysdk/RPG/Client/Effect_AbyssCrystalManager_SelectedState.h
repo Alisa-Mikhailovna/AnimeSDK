@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_AbyssCrystalManager_SelectedState_TypeDefinitionIndex = 72390;
+	inline static constexpr unsigned int Effect_AbyssCrystalManager_SelectedState_TypeDefinitionIndex = 73605;
 
 	enum class Effect_AbyssCrystalManager_SelectedState : ::System::Int32
 	{

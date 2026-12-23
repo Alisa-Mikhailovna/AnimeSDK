@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DrawType_TypeDefinitionIndex = 13418;
+	inline static constexpr unsigned int DrawType_TypeDefinitionIndex = 13784;
 
 	enum class DrawType : ::System::Int32
 	{

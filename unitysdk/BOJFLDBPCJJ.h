@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define BOJFLDBPCJJ_AAFKDOFODJB_OFFSET UNITYSDK_OFFSET(0xC774050)
+#define BOJFLDBPCJJ_AAFKDOFODJB_OFFSET UNITYSDK_OFFSET(0xD144C00)
 
-inline static constexpr unsigned int BOJFLDBPCJJ_TypeDefinitionIndex = 49954;
+inline static constexpr unsigned int BOJFLDBPCJJ_TypeDefinitionIndex = 50816;
 
 	class BOJFLDBPCJJ : public ::System::Object
 	{

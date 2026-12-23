@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AutoLayoutPerformType_TypeDefinitionIndex = 25170;
+	inline static constexpr unsigned int AutoLayoutPerformType_TypeDefinitionIndex = 25827;
 
 	enum class AutoLayoutPerformType : ::System::Int32
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleEmojiRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MARBLEEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA579C0)
-#define RPG_GAMECORE_MARBLEEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA57850)
+#define RPG_GAMECORE_MARBLEEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F901E10)
+#define RPG_GAMECORE_MARBLEEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F901CA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleEmojiRow_TypeDefinitionIndex = 11922;
+	inline static constexpr unsigned int MarbleEmojiRow_TypeDefinitionIndex = 12285;
 
 	class MarbleEmojiRow : public ::System::Object
 	{

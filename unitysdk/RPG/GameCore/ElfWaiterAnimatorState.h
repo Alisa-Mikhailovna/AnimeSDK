@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfWaiterAnimatorState_TypeDefinitionIndex = 18665;
+	inline static constexpr unsigned int ElfWaiterAnimatorState_TypeDefinitionIndex = 19285;
 
 	enum class ElfWaiterAnimatorState : ::System::Int32
 	{

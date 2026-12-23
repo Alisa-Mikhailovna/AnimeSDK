@@ -4,9 +4,9 @@
 class FAHKECADCOF;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JIBEBJKOEKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD64410)
+#define JIBEBJKOEKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBDD190)
 
-inline static constexpr unsigned int JIBEBJKOEKK_TypeDefinitionIndex = 43816;
+inline static constexpr unsigned int JIBEBJKOEKK_TypeDefinitionIndex = 44474;
 
 	class JIBEBJKOEKK : public ::System::Object
 	{

@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define JNJABDILGEB_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E241DA0)
-#define JNJABDILGEB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E242980)
-#define JNJABDILGEB_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E242140)
-#define JNJABDILGEB_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E241DE0)
-#define JNJABDILGEB_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E242680)
-#define JNJABDILGEB_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E2421E0)
-#define JNJABDILGEB_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E242230)
-#define JNJABDILGEB_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E242010)
-#define JNJABDILGEB_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E242620)
-#define JNJABDILGEB_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E2427F0)
-#define JNJABDILGEB_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E2420A0)
-#define JNJABDILGEB_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E2425A0)
+#define JNJABDILGEB_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F0CD9D0)
+#define JNJABDILGEB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0CE5B0)
+#define JNJABDILGEB_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F0CDD70)
+#define JNJABDILGEB_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F0CDA10)
+#define JNJABDILGEB_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F0CE2B0)
+#define JNJABDILGEB_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F0CDE10)
+#define JNJABDILGEB_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F0CDE60)
+#define JNJABDILGEB_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F0CDC40)
+#define JNJABDILGEB_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F0CE250)
+#define JNJABDILGEB_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F0CE420)
+#define JNJABDILGEB_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F0CDCD0)
+#define JNJABDILGEB_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F0CE1D0)
 
-inline static constexpr unsigned int JNJABDILGEB_TypeDefinitionIndex = 15428;
+inline static constexpr unsigned int JNJABDILGEB_TypeDefinitionIndex = 15798;
 
 	class JNJABDILGEB : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0x2F940);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0x34450);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0x2F948);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0x34458);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::TarotBookDeleteInfoRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::TarotBookDeleteInfoRow*>**)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0x2F950);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::TarotBookDeleteInfoRow*>**)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0x34460);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0xA030);
+			return (::System::Boolean*)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0xC760);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0xA031);
+			return (::System::Byte*)UnitySDK::FromName("", "JNJABDILGEB")->GetStaticField(0xC761);
 		}
 
 		static ::System::Void _cctor()

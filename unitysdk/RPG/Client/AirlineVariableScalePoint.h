@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_AIRLINEVARIABLESCALEPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xCF9B470)
+#define RPG_CLIENT_AIRLINEVARIABLESCALEPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xD88B510)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AirlineVariableScalePoint_TypeDefinitionIndex = 61051;
+	inline static constexpr unsigned int AirlineVariableScalePoint_TypeDefinitionIndex = 62188;
 
 	class AirlineVariableScalePoint : public ::System::Object
 	{

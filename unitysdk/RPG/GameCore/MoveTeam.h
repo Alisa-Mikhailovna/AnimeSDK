@@ -7,13 +7,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MoveTeam; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MOVETEAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD6F70)
-#define RPG_GAMECORE_MOVETEAM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAD6F80)
-#define RPG_GAMECORE_MOVETEAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAD6F30)
+#define RPG_GAMECORE_MOVETEAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F981550)
+#define RPG_GAMECORE_MOVETEAM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F981560)
+#define RPG_GAMECORE_MOVETEAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F981510)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MoveTeam_TypeDefinitionIndex = 23059;
+	inline static constexpr unsigned int MoveTeam_TypeDefinitionIndex = 23707;
 
 	class MoveTeam : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,15 +3,15 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/MVector2.h"
 class AMNHOAGPGNI;
-class NGPOJOFKFGI_GEOEFGOJLCF;
+class NGPOJOFKFGI_FKNGPOBALOD;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define NGPOJOFKFGI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1EF81BD0)
-#define NGPOJOFKFGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF82720)
-#define NGPOJOFKFGI_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x1EF82360)
+#define NGPOJOFKFGI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1FE28ED0)
+#define NGPOJOFKFGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE29A20)
+#define NGPOJOFKFGI_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x1FE29660)
 
-inline static constexpr unsigned int NGPOJOFKFGI_TypeDefinitionIndex = 6197;
+inline static constexpr unsigned int NGPOJOFKFGI_TypeDefinitionIndex = 6210;
 
 	class NGPOJOFKFGI : public ::System::Object
 	{
@@ -26,9 +26,9 @@ inline static constexpr unsigned int NGPOJOFKFGI_TypeDefinitionIndex = 6197;
 			return ((::System::Boolean(*)(::System::Collections::Generic::IList_1<::RPG::MVector2>*, ::System::Single, ::System::Int32, ::System::Object*))((::PBYTE)hIl2Cpp + NGPOJOFKFGI_BPLPBPMEODA_OFFSET))(a1, a2, a3, a4);
 		}
 
-		static ::System::Boolean PAGKOAEOLKA(::NGPOJOFKFGI_GEOEFGOJLCF* a1, ::System::Int32 a2, ::AMNHOAGPGNI* a3)
+		static ::System::Boolean PAGKOAEOLKA(::NGPOJOFKFGI_FKNGPOBALOD* a1, ::System::Int32 a2, ::AMNHOAGPGNI* a3)
 		{
-			return ((::System::Boolean(*)(::NGPOJOFKFGI_GEOEFGOJLCF*, ::System::Int32, ::AMNHOAGPGNI*))((::PBYTE)hIl2Cpp + NGPOJOFKFGI_PAGKOAEOLKA_OFFSET))(a1, a2, a3);
+			return ((::System::Boolean(*)(::NGPOJOFKFGI_FKNGPOBALOD*, ::System::Int32, ::AMNHOAGPGNI*))((::PBYTE)hIl2Cpp + NGPOJOFKFGI_PAGKOAEOLKA_OFFSET))(a1, a2, a3);
 		}
 
 	};

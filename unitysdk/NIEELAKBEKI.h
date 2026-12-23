@@ -9,20 +9,20 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define NIEELAKBEKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E426590)
-#define NIEELAKBEKI_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1E4267C0)
-#define NIEELAKBEKI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4265A0)
-#define NIEELAKBEKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E426560)
+#define NIEELAKBEKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2BC710)
+#define NIEELAKBEKI_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1F2BC940)
+#define NIEELAKBEKI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2BC720)
+#define NIEELAKBEKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2BC6E0)
 
-inline static constexpr unsigned int NIEELAKBEKI_TypeDefinitionIndex = 23821;
+inline static constexpr unsigned int NIEELAKBEKI_TypeDefinitionIndex = 24471;
 
 	class NIEELAKBEKI : public ::RPG::GameCore::SetDynamicValueBase
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* ACCJKGEKHKP; // 0x18
-		::System::String* FHLJGDGMMHK; // 0x20
-		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x28
-		::RPG::GameCore::AbilityProperty FODBMMCKAEN; // 0x2C
+		::System::String* FHLJGDGMMHK; // 0x18
+		::RPG::GameCore::DynamicFloat* ACCJKGEKHKP; // 0x20
+		::RPG::GameCore::AbilityProperty FODBMMCKAEN; // 0x28
+		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NIEELAKBEKI_CTOR_OFFSET))(this);

@@ -5,9 +5,9 @@
 namespace RPG::GameCore { class PossessionConfigRow; }
 namespace System { class String; }
 
-#define ADOJBOKNGMB_CTOR_OFFSET UNITYSDK_OFFSET(0xF520)
+#define ADOJBOKNGMB_CTOR_OFFSET UNITYSDK_OFFSET(0xFBF0)
 
-inline static constexpr unsigned int ADOJBOKNGMB_TypeDefinitionIndex = 71218;
+inline static constexpr unsigned int ADOJBOKNGMB_TypeDefinitionIndex = 72424;
 
 	struct alignas(8) ADOJBOKNGMB
 	{

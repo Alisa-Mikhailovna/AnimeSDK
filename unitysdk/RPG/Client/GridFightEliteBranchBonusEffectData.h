@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightBonusResultData; }
 
-#define RPG_CLIENT_GRIDFIGHTELITEBRANCHBONUSEFFECTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDAC8FA0)
+#define RPG_CLIENT_GRIDFIGHTELITEBRANCHBONUSEFFECTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE451300)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEliteBranchBonusEffectData_TypeDefinitionIndex = 66768;
+	inline static constexpr unsigned int GridFightEliteBranchBonusEffectData_TypeDefinitionIndex = 67961;
 
 	class GridFightEliteBranchBonusEffectData : public ::System::Object
 	{

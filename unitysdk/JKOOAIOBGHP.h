@@ -7,16 +7,16 @@ class LPHINGPIEAJ;
 class MBJGGCCKIOC;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define JKOOAIOBGHP_CTOR_OFFSET UNITYSDK_OFFSET(0xBA566D0)
+#define JKOOAIOBGHP_CTOR_OFFSET UNITYSDK_OFFSET(0xC143D90)
 
-inline static constexpr unsigned int JKOOAIOBGHP_TypeDefinitionIndex = 80054;
+inline static constexpr unsigned int JKOOAIOBGHP_TypeDefinitionIndex = 81635;
 
 	class JKOOAIOBGHP : public ::System::Object
 	{
 	public:
-		::MBJGGCCKIOC* EABKOHGCHFP; // 0x10
+		::LPHINGPIEAJ* EKLOGGLELCG; // 0x10
 		::FEFLMKBBDLO* MIAJNJNECOG; // 0x18
-		::LPHINGPIEAJ* EKLOGGLELCG; // 0x20
+		::MBJGGCCKIOC* EABKOHGCHFP; // 0x20
 		::System::Collections::Generic::IReadOnlyList_1<::AJDCLALCDLJ*>* DMMIBAMEFEI; // 0x28
 		::System::Int32 BKDIICHMLFM; // 0x30
 		::System::Void _ctor()

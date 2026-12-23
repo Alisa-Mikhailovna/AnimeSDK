@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareIsBookAvailable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBKJGFKLJOM_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F6C40)
-#define PBKJGFKLJOM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8F6C70)
+#define PBKJGFKLJOM_CTOR_OFFSET UNITYSDK_OFFSET(0xD105C30)
+#define PBKJGFKLJOM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD105C60)
 
-inline static constexpr unsigned int PBKJGFKLJOM_TypeDefinitionIndex = 53678;
+inline static constexpr unsigned int PBKJGFKLJOM_TypeDefinitionIndex = 54806;
 
 	class PBKJGFKLJOM
 	{

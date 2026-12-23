@@ -1,6 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/ELevelPerformanceType.h"
+#include "unitysdk/RPG/GameCore/ETalkDialogStyle.h"
 #include "unitysdk/RPG/GameCore/TaskConfig.h"
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AudioStateConfig; }
@@ -14,15 +15,15 @@ namespace RPG::GameCore { class StageItemAlias; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_AFOANPPKNEB_OFFSET UNITYSDK_OFFSET(0x1EA0A020)
-#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_CJPOMBDNEKH_OFFSET UNITYSDK_OFFSET(0x1EA0A030)
-#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA09540)
-#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA09560)
-#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA094F0)
+#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_AFOANPPKNEB_OFFSET UNITYSDK_OFFSET(0x1F8B5980)
+#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_CJPOMBDNEKH_OFFSET UNITYSDK_OFFSET(0x1F8B5990)
+#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B4E50)
+#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8B4E70)
+#define RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B4E00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPerformanceInitialize_TypeDefinitionIndex = 22247;
+	inline static constexpr unsigned int LevelPerformanceInitialize_TypeDefinitionIndex = 22894;
 
 	class LevelPerformanceInitialize : public ::RPG::GameCore::TaskConfig
 	{
@@ -62,6 +63,8 @@ namespace RPG::GameCore
 		::Il2CppArray<::RPG::GameCore::PerformanceOverrideCharacterOutfit*>* OverrideCharacterOutfits; // 0xA0
 		::Il2CppArray<::RPG::GameCore::TaskConfig*>* OnLoadBeginImmediately; // 0xA8
 		::System::Boolean HideCityAtmosphese; // 0xB0
+		::System::Byte _padding7[0x3];
+		::RPG::GameCore::ETalkDialogStyle TalkDialogStyle; // 0xB4
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LEVELPERFORMANCEINITIALIZE_CTOR_OFFSET))(this);

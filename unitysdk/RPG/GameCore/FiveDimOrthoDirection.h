@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimOrthoDirection_TypeDefinitionIndex = 18735;
+	inline static constexpr unsigned int FiveDimOrthoDirection_TypeDefinitionIndex = 19355;
 
 	enum class FiveDimOrthoDirection : ::System::Int32
 	{

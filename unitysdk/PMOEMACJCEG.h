@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareStoryLineID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PMOEMACJCEG_CTOR_OFFSET UNITYSDK_OFFSET(0xCC58380)
-#define PMOEMACJCEG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC583B0)
+#define PMOEMACJCEG_CTOR_OFFSET UNITYSDK_OFFSET(0xD482E50)
+#define PMOEMACJCEG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD482E80)
 
-inline static constexpr unsigned int PMOEMACJCEG_TypeDefinitionIndex = 56062;
+inline static constexpr unsigned int PMOEMACJCEG_TypeDefinitionIndex = 57191;
 
 	class PMOEMACJCEG
 	{

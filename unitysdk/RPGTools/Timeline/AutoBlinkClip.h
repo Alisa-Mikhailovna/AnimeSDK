@@ -6,13 +6,13 @@
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_AUTOBLINKCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF38E170)
-#define RPGTOOLS_TIMELINE_AUTOBLINKCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF38E2F0)
-#define RPGTOOLS_TIMELINE_AUTOBLINKCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF38E2E0)
+#define RPGTOOLS_TIMELINE_AUTOBLINKCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD61D90)
+#define RPGTOOLS_TIMELINE_AUTOBLINKCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD61F10)
+#define RPGTOOLS_TIMELINE_AUTOBLINKCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD61F00)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AutoBlinkClip_TypeDefinitionIndex = 48896;
+	inline static constexpr unsigned int AutoBlinkClip_TypeDefinitionIndex = 49745;
 
 	class AutoBlinkClip : public ::UnityEngine::Playables::PlayableAsset
 	{

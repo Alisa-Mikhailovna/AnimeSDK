@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MenuItemExtraInfoRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MENUITEMEXTRAINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA8DD30)
-#define RPG_GAMECORE_MENUITEMEXTRAINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA8D690)
+#define RPG_GAMECORE_MENUITEMEXTRAINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F937EE0)
+#define RPG_GAMECORE_MENUITEMEXTRAINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F937840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MenuItemExtraInfoRow_TypeDefinitionIndex = 13212;
+	inline static constexpr unsigned int MenuItemExtraInfoRow_TypeDefinitionIndex = 13578;
 
 	class MenuItemExtraInfoRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* ExtraInfoType; // 0x10
-		::System::String* ExtraInfoParam; // 0x18
+		::System::String* ExtraInfoParam; // 0x10
+		::Il2CppArray<::System::UInt32>* ExtraInfoType; // 0x18
 		::System::UInt32 ID; // 0x20
 		::RPG::GameCore::MenuItemExtraInfoCondition Condition; // 0x24
 		::System::Void _ctor()

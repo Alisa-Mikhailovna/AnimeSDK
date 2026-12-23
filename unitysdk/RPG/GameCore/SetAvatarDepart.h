@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SetAvatarDepart; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETAVATARDEPART_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA7E40)
-#define RPG_GAMECORE_SETAVATARDEPART_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECA7E80)
-#define RPG_GAMECORE_SETAVATARDEPART_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECA7DE0)
+#define RPG_GAMECORE_SETAVATARDEPART_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB4F360)
+#define RPG_GAMECORE_SETAVATARDEPART_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB4F3A0)
+#define RPG_GAMECORE_SETAVATARDEPART_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB4F300)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetAvatarDepart_TypeDefinitionIndex = 23166;
+	inline static constexpr unsigned int SetAvatarDepart_TypeDefinitionIndex = 23814;
 
 	class SetAvatarDepart : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,9 +4,9 @@
 class HNCHGCMKAKE;
 class MKENKALADDC;
 
-#define CLKBNDOJEHF_ABFDIFLKGDF_OFFSET UNITYSDK_OFFSET(0xE357820)
+#define CLKBNDOJEHF_ABFDIFLKGDF_OFFSET UNITYSDK_OFFSET(0xED5FAC0)
 
-inline static constexpr unsigned int CLKBNDOJEHF_TypeDefinitionIndex = 63834;
+inline static constexpr unsigned int CLKBNDOJEHF_TypeDefinitionIndex = 65011;
 
 	class CLKBNDOJEHF : public ::System::Object
 	{

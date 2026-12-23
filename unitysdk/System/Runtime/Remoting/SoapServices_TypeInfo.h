@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections { class Hashtable; }
 
-#define SYSTEM_RUNTIME_REMOTING_SOAPSERVICES_TYPEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D492230)
+#define SYSTEM_RUNTIME_REMOTING_SOAPSERVICES_TYPEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2D1950)
 
 namespace System::Runtime::Remoting
 {

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JGDLPLLAHAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD5AB40)
+#define JGDLPLLAHAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD3A20)
 
-inline static constexpr unsigned int JGDLPLLAHAF_TypeDefinitionIndex = 43422;
+inline static constexpr unsigned int JGDLPLLAHAF_TypeDefinitionIndex = 44070;
 
 	class JGDLPLLAHAF : public ::System::Object
 	{

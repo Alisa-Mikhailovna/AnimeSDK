@@ -3,9 +3,9 @@
 #include "unitysdk/KCJOKGFPCDN.h"
 #include "unitysdk/System/Object.h"
 
-#define OKLLHAFFNAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5F9C0)
+#define OKLLHAFFNAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BAF40)
 
-inline static constexpr unsigned int OKLLHAFFNAA_TypeDefinitionIndex = 43757;
+inline static constexpr unsigned int OKLLHAFFNAA_TypeDefinitionIndex = 44411;
 
 	class OKLLHAFFNAA : public ::System::Object
 	{

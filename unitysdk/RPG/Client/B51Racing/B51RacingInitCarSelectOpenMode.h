@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingInitCarSelectOpenMode_TypeDefinitionIndex = 84785;
+	inline static constexpr unsigned int B51RacingInitCarSelectOpenMode_TypeDefinitionIndex = 87457;
 
 	enum class B51RacingInitCarSelectOpenMode : ::System::Int32
 	{

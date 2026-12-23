@@ -4,18 +4,18 @@
 class OIMLMDHOHAP;
 namespace System { class Object; }
 
-#define OIMLMDHOHAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F11D050)
-#define OIMLMDHOHAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F11D090)
-#define OIMLMDHOHAP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F11D0A0)
+#define OIMLMDHOHAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFE45B0)
+#define OIMLMDHOHAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE45F0)
+#define OIMLMDHOHAP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FFE4600)
 
-inline static constexpr unsigned int OIMLMDHOHAP___c_TypeDefinitionIndex = 29505;
+inline static constexpr unsigned int OIMLMDHOHAP___c_TypeDefinitionIndex = 30265;
 
 	class OIMLMDHOHAP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x186F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D150);
 		}
 
 		static ::System::Void _cctor()

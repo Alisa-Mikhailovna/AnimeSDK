@@ -7,13 +7,13 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Light; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define RPG_CLIENT_EFFECT_VERTEXLITMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD73E030)
-#define RPG_CLIENT_EFFECT_VERTEXLITMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xD73DFE0)
-#define RPG_CLIENT_EFFECT_VERTEXLITMONOPLUGIN_GET_BEHAVIOR_OFFSET UNITYSDK_OFFSET(0xD73DF50)
+#define RPG_CLIENT_EFFECT_VERTEXLITMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE0D5000)
+#define RPG_CLIENT_EFFECT_VERTEXLITMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE0D4FB0)
+#define RPG_CLIENT_EFFECT_VERTEXLITMONOPLUGIN_GET_BEHAVIOR_OFFSET UNITYSDK_OFFSET(0xE0D4F20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_VertexLitMonoPlugin_TypeDefinitionIndex = 72563;
+	inline static constexpr unsigned int Effect_VertexLitMonoPlugin_TypeDefinitionIndex = 73778;
 
 	class Effect_VertexLitMonoPlugin
 	{

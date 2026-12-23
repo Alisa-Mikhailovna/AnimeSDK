@@ -4,18 +4,18 @@
 class GFAMMPEELKD;
 namespace System { class Object; }
 
-#define GFAMMPEELKD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F74DE90)
-#define GFAMMPEELKD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F74DED0)
-#define GFAMMPEELKD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F74DEE0)
+#define GFAMMPEELKD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2061EC00)
+#define GFAMMPEELKD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2061EC40)
+#define GFAMMPEELKD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2061EC50)
 
-inline static constexpr unsigned int GFAMMPEELKD___c_TypeDefinitionIndex = 34684;
+inline static constexpr unsigned int GFAMMPEELKD___c_TypeDefinitionIndex = 35442;
 
 	class GFAMMPEELKD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9D40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68660);
 		}
 
 		static ::System::Void _cctor()

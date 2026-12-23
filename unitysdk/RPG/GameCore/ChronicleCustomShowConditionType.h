@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChronicleCustomShowConditionType_TypeDefinitionIndex = 19160;
+	inline static constexpr unsigned int ChronicleCustomShowConditionType_TypeDefinitionIndex = 19781;
 
 	enum class ChronicleCustomShowConditionType : ::System::Int32
 	{

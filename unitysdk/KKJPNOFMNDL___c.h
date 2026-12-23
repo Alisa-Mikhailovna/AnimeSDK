@@ -5,35 +5,35 @@ namespace RPG::GameCore { class DynamicValue; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define KKJPNOFMNDL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBD1ABD0)
-#define KKJPNOFMNDL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBD1AC00)
-#define KKJPNOFMNDL___C__GETBLOCKGAMEPLAYSUBMISSIONIDS_B__8_0_OFFSET UNITYSDK_OFFSET(0xBD1AC10)
-#define KKJPNOFMNDL___C__RPG_CLIENT_MECHCRAFT_IMECHCRAFTCONSTANTCONFIGREPOSITORY_GETINTEGRATIONBARDIVISIONLEVELUPRULE_B__10_0_OFFSET UNITYSDK_OFFSET(0xBD1AC70)
-#define KKJPNOFMNDL___C__RPG_CLIENT_MECHCRAFT_IMECHCRAFTCONSTANTCONFIGREPOSITORY_GETRESIDENTQUESTIDS_B__14_0_OFFSET UNITYSDK_OFFSET(0xBD1ACD0)
+#define KKJPNOFMNDL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC41B8C0)
+#define KKJPNOFMNDL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC41B8F0)
+#define KKJPNOFMNDL___C__GETBLOCKGAMEPLAYSUBMISSIONIDS_B__8_0_OFFSET UNITYSDK_OFFSET(0xC41B900)
+#define KKJPNOFMNDL___C__RPG_CLIENT_MECHCRAFT_IMECHCRAFTCONSTANTCONFIGREPOSITORY_GETINTEGRATIONBARDIVISIONLEVELUPRULE_B__10_0_OFFSET UNITYSDK_OFFSET(0xC41B960)
+#define KKJPNOFMNDL___C__RPG_CLIENT_MECHCRAFT_IMECHCRAFTCONSTANTCONFIGREPOSITORY_GETRESIDENTQUESTIDS_B__14_0_OFFSET UNITYSDK_OFFSET(0xC41B9C0)
 
-inline static constexpr unsigned int KKJPNOFMNDL___c_TypeDefinitionIndex = 82877;
+inline static constexpr unsigned int KKJPNOFMNDL___c_TypeDefinitionIndex = 84785;
 
 	class KKJPNOFMNDL___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__14_0()
+		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D920);
+			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C5B0);
 		}
 
 		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::Int32>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D928);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__8_0()
-		{
-			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D930);
+			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C5B8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D938);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C5C0);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__14_0()
+		{
+			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C5C8);
 		}
 
 		static ::System::Void _cctor()

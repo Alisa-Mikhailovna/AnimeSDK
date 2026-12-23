@@ -6,21 +6,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class BooleanFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_BOOLEANFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF7FD0)
-#define MESSAGEPACK_FORMATTERS_BOOLEANFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF7FA0)
-#define MESSAGEPACK_FORMATTERS_BOOLEANFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF7FC0)
-#define MESSAGEPACK_FORMATTERS_BOOLEANFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF7FB0)
+#define MESSAGEPACK_FORMATTERS_BOOLEANFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB13B10)
+#define MESSAGEPACK_FORMATTERS_BOOLEANFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB13AE0)
+#define MESSAGEPACK_FORMATTERS_BOOLEANFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB13B00)
+#define MESSAGEPACK_FORMATTERS_BOOLEANFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB13AF0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int BooleanFormatter_TypeDefinitionIndex = 7479;
+	inline static constexpr unsigned int BooleanFormatter_TypeDefinitionIndex = 7492;
 
 	class BooleanFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::BooleanFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::BooleanFormatter**)UnitySDK::FromName("MessagePack.Formatters", "BooleanFormatter")->GetStaticField(0x46750);
+			return (::MessagePack::Formatters::BooleanFormatter**)UnitySDK::FromName("MessagePack.Formatters", "BooleanFormatter")->GetStaticField(0x33FF0);
 		}
 
 		::System::Void _ctor()

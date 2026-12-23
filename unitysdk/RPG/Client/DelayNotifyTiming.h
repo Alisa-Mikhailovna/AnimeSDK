@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DelayNotifyTiming_TypeDefinitionIndex = 63609;
+	inline static constexpr unsigned int DelayNotifyTiming_TypeDefinitionIndex = 64786;
 
 	enum class DelayNotifyTiming : ::System::Int32
 	{

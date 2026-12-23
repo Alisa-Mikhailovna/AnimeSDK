@@ -5,18 +5,18 @@ class DKOHHGBCGEI;
 namespace RPG::Client::LittleGame::CakeRace { class CakeRaceCatMonoView; }
 namespace System { class String; }
 
-#define DKOHHGBCGEI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xFFF22C0)
-#define DKOHHGBCGEI_CTOR_OFFSET UNITYSDK_OFFSET(0xFFF2460)
-#define DKOHHGBCGEI_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xFFF23F0)
-#define DKOHHGBCGEI_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xFFF2350)
+#define DKOHHGBCGEI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1165F2F0)
+#define DKOHHGBCGEI_CTOR_OFFSET UNITYSDK_OFFSET(0x1165F490)
+#define DKOHHGBCGEI_ONCLEAR_OFFSET UNITYSDK_OFFSET(0x1165F420)
+#define DKOHHGBCGEI_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1165F380)
 
-inline static constexpr unsigned int DKOHHGBCGEI_TypeDefinitionIndex = 80907;
+inline static constexpr unsigned int DKOHHGBCGEI_TypeDefinitionIndex = 82488;
 
 	class DKOHHGBCGEI : public ::AJHHFMBOCEN
 	{
 	public:
-		::System::String* GOLLNCJAPJC; // 0x20
-		::RPG::Client::LittleGame::CakeRace::CakeRaceCatMonoView* FOIJHDEGJMM; // 0x28
+		::RPG::Client::LittleGame::CakeRace::CakeRaceCatMonoView* FOIJHDEGJMM; // 0x20
+		::System::String* GOLLNCJAPJC; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DKOHHGBCGEI_CTOR_OFFSET))(this);

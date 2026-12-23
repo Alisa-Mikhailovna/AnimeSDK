@@ -6,12 +6,12 @@ namespace RPG::GameCore { class TimelineIntermediaStateConfig; }
 namespace RPG::GameCore { class TimelineStateTransitionConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TIMELINESTATETRANSITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE391D0)
-#define RPG_GAMECORE_TIMELINESTATETRANSITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE39040)
+#define RPG_GAMECORE_TIMELINESTATETRANSITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE3180)
+#define RPG_GAMECORE_TIMELINESTATETRANSITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE2FF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimelineStateTransitionConfig_TypeDefinitionIndex = 16777;
+	inline static constexpr unsigned int TimelineStateTransitionConfig_TypeDefinitionIndex = 17392;
 
 	class TimelineStateTransitionConfig : public ::RPG::GameCore::JsonConfig
 	{

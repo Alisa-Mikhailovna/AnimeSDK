@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GKPDKBNFDGM;
 
-#define LAFHCMKBMFH_CTOR_OFFSET UNITYSDK_OFFSET(0xBE71A80)
-#define LAFHCMKBMFH_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xBE71A10)
+#define LAFHCMKBMFH_CTOR_OFFSET UNITYSDK_OFFSET(0xC5A7E60)
+#define LAFHCMKBMFH_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xC5A7DF0)
 
-inline static constexpr unsigned int LAFHCMKBMFH_TypeDefinitionIndex = 63367;
+inline static constexpr unsigned int LAFHCMKBMFH_TypeDefinitionIndex = 64545;
 
 	class LAFHCMKBMFH : public ::System::Object
 	{

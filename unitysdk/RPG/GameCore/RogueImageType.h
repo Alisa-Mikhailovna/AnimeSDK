@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueImageType_TypeDefinitionIndex = 14961;
+	inline static constexpr unsigned int RogueImageType_TypeDefinitionIndex = 15329;
 
 	enum class RogueImageType : ::System::Int32
 	{

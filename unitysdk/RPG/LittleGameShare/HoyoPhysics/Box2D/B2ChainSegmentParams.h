@@ -4,7 +4,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2ChainSegmentParams_TypeDefinitionIndex = 37537;
+	inline static constexpr unsigned int B2ChainSegmentParams_TypeDefinitionIndex = 38197;
 
 	struct alignas(4) B2ChainSegmentParams
 	{

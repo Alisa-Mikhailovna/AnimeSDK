@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2GAMEFLOW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD665FC0)
-#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2GAMEFLOW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD666000)
-#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2GAMEFLOW___C___ONEXITED_B__8_0_OFFSET UNITYSDK_OFFSET(0xD666010)
+#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2GAMEFLOW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDF0C750)
+#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2GAMEFLOW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDF0C790)
+#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2GAMEFLOW___C___ONEXITED_B__8_0_OFFSET UNITYSDK_OFFSET(0xDF0C7A0)
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatV2GameFlow___c_TypeDefinitionIndex = 78510;
+	inline static constexpr unsigned int DiceCombatV2GameFlow___c_TypeDefinitionIndex = 79755;
 
 	class DiceCombatV2GameFlow___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.DiceCombat", "<>c")->GetStaticField(0x28C80);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.DiceCombat", "<>c")->GetStaticField(0x2E550);
 		}
 
 		static ::System::Action** StaticGet___9__8_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client.DiceCombat", "<>c")->GetStaticField(0x28C88);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client.DiceCombat", "<>c")->GetStaticField(0x2E558);
 		}
 
 		static ::System::Void _cctor()

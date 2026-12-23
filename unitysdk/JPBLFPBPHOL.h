@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define JPBLFPBPHOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E247D80)
+#define JPBLFPBPHOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D39A0)
 
-inline static constexpr unsigned int JPBLFPBPHOL_TypeDefinitionIndex = 25474;
+inline static constexpr unsigned int JPBLFPBPHOL_TypeDefinitionIndex = 26132;
 
 	class JPBLFPBPHOL : public ::System::Attribute
 	{

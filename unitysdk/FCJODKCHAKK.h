@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Type; }
 
-#define FCJODKCHAKK_BELNEIKHHAJ_OFFSET UNITYSDK_OFFSET(0x1FEB8580)
-#define FCJODKCHAKK_EKELAKECLJA_OFFSET UNITYSDK_OFFSET(0x1FEB86D0)
+#define FCJODKCHAKK_BELNEIKHHAJ_OFFSET UNITYSDK_OFFSET(0x20D879D0)
+#define FCJODKCHAKK_EKELAKECLJA_OFFSET UNITYSDK_OFFSET(0x20D87B20)
 
-inline static constexpr unsigned int FCJODKCHAKK_TypeDefinitionIndex = 36193;
+inline static constexpr unsigned int FCJODKCHAKK_TypeDefinitionIndex = 36951;
 
 	class FCJODKCHAKK : public ::System::Object
 	{

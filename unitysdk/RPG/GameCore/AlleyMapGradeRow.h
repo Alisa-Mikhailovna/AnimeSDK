@@ -6,12 +6,12 @@ class ILGDPAKJKGE;
 namespace RPG::GameCore { class AlleyMapGradeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ALLEYMAPGRADEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E607A70)
-#define RPG_GAMECORE_ALLEYMAPGRADEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E607450)
+#define RPG_GAMECORE_ALLEYMAPGRADEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4A2520)
+#define RPG_GAMECORE_ALLEYMAPGRADEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4A1F00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlleyMapGradeRow_TypeDefinitionIndex = 12703;
+	inline static constexpr unsigned int AlleyMapGradeRow_TypeDefinitionIndex = 13068;
 
 	class AlleyMapGradeRow : public ::System::Object
 	{

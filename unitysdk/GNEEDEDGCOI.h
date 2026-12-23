@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define GNEEDEDGCOI_CTOR_OFFSET UNITYSDK_OFFSET(0x23280)
+#define GNEEDEDGCOI_CTOR_OFFSET UNITYSDK_OFFSET(0x173B0)
 
-inline static constexpr unsigned int GNEEDEDGCOI_TypeDefinitionIndex = 84837;
+inline static constexpr unsigned int GNEEDEDGCOI_TypeDefinitionIndex = 87509;
 
 	struct alignas(4) GNEEDEDGCOI
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class GlobalOverrideTimeRewindSpecialControlMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IMHIGHEBGDD_CTOR_OFFSET UNITYSDK_OFFSET(0xB804340)
-#define IMHIGHEBGDD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB804370)
+#define IMHIGHEBGDD_CTOR_OFFSET UNITYSDK_OFFSET(0xBE88B70)
+#define IMHIGHEBGDD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE88BA0)
 
-inline static constexpr unsigned int IMHIGHEBGDD_TypeDefinitionIndex = 54535;
+inline static constexpr unsigned int IMHIGHEBGDD_TypeDefinitionIndex = 55664;
 
 	class IMHIGHEBGDD
 	{

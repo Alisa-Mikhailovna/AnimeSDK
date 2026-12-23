@@ -11,47 +11,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LPPJIGMBMGA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E32D640)
-#define LPPJIGMBMGA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E32E2A0)
-#define LPPJIGMBMGA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E32D9E0)
-#define LPPJIGMBMGA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E32D680)
-#define LPPJIGMBMGA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E32DF50)
-#define LPPJIGMBMGA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E32DA80)
-#define LPPJIGMBMGA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E32DAD0)
-#define LPPJIGMBMGA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E32D8B0)
-#define LPPJIGMBMGA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E32DEF0)
-#define LPPJIGMBMGA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E32E0C0)
-#define LPPJIGMBMGA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E32D940)
-#define LPPJIGMBMGA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E32DE70)
+#define LPPJIGMBMGA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1BEBA0)
+#define LPPJIGMBMGA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1BF800)
+#define LPPJIGMBMGA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1BEF40)
+#define LPPJIGMBMGA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1BEBE0)
+#define LPPJIGMBMGA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1BF4B0)
+#define LPPJIGMBMGA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1BEFE0)
+#define LPPJIGMBMGA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1BF030)
+#define LPPJIGMBMGA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1BEE10)
+#define LPPJIGMBMGA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1BF450)
+#define LPPJIGMBMGA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1BF620)
+#define LPPJIGMBMGA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1BEEA0)
+#define LPPJIGMBMGA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1BF3D0)
 
-inline static constexpr unsigned int LPPJIGMBMGA_TypeDefinitionIndex = 15555;
+inline static constexpr unsigned int LPPJIGMBMGA_TypeDefinitionIndex = 15925;
 
 	class LPPJIGMBMGA : public ::System::Object
 	{
 	public:
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0x41600);
+		}
+
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0x375C0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0x41608);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::MDPJLLMJGEC*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::MDPJLLMJGEC*>**)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0x375C8);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0x375D0);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0xBF30);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::MDPJLLMJGEC*>**)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0x41610);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0xBF31);
+			return (::System::Byte*)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0xF200);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "LPPJIGMBMGA")->GetStaticField(0xF201);
 		}
 
 		static ::System::Void _cctor()

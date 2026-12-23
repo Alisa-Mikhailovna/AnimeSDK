@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPGTOOLS_TIMELINE_CAMERADATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF39C9A0)
+#define RPGTOOLS_TIMELINE_CAMERADATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD70B50)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CameraData_TypeDefinitionIndex = 49488;
+	inline static constexpr unsigned int CameraData_TypeDefinitionIndex = 50349;
 
 	class CameraData : public ::System::Object
 	{

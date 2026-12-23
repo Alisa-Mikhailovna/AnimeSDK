@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LittleGame { class PlacementConfig; }
 
-#define RPG_CLIENT_LITTLEGAME_SHOOTINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCE70)
+#define RPG_CLIENT_LITTLEGAME_SHOOTINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA273F0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ShootingConfig_TypeDefinitionIndex = 43297;
+	inline static constexpr unsigned int ShootingConfig_TypeDefinitionIndex = 43945;
 
 	class ShootingConfig : public ::System::Object
 	{

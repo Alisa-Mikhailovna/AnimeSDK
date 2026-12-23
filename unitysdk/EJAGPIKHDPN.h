@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StartTarotBookTalk; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EJAGPIKHDPN_CTOR_OFFSET UNITYSDK_OFFSET(0x16416180)
-#define EJAGPIKHDPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164161B0)
+#define EJAGPIKHDPN_CTOR_OFFSET UNITYSDK_OFFSET(0x16ED4D40)
+#define EJAGPIKHDPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16ED4D70)
 
-inline static constexpr unsigned int EJAGPIKHDPN_TypeDefinitionIndex = 59998;
+inline static constexpr unsigned int EJAGPIKHDPN_TypeDefinitionIndex = 61134;
 
 	class EJAGPIKHDPN
 	{

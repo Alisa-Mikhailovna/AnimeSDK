@@ -3,7 +3,7 @@
 
 namespace Sofa::Runtime
 {
-	inline static constexpr unsigned int TabHeaderBaseControl_1_TypeDefinitionIndex = 50777;
+	inline static constexpr unsigned int TabHeaderBaseControl_1_TypeDefinitionIndex = 51640;
 
 	template <typename T>
 	class TabHeaderBaseControl_1

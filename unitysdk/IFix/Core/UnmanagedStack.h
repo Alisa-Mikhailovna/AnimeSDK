@@ -3,7 +3,7 @@
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int UnmanagedStack_TypeDefinitionIndex = 7142;
+	inline static constexpr unsigned int UnmanagedStack_TypeDefinitionIndex = 7155;
 
 	struct alignas(8) UnmanagedStack
 	{

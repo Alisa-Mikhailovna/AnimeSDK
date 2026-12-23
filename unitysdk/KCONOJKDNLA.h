@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SkipBillboardModelVisibleCheck; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCONOJKDNLA_CTOR_OFFSET UNITYSDK_OFFSET(0xBBCF480)
-#define KCONOJKDNLA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBCF4B0)
+#define KCONOJKDNLA_CTOR_OFFSET UNITYSDK_OFFSET(0xC2B5C90)
+#define KCONOJKDNLA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2B5CC0)
 
-inline static constexpr unsigned int KCONOJKDNLA_TypeDefinitionIndex = 59980;
+inline static constexpr unsigned int KCONOJKDNLA_TypeDefinitionIndex = 61116;
 
 	class KCONOJKDNLA
 	{

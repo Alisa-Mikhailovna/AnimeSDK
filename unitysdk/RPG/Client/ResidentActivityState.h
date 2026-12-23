@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ResidentActivityState_TypeDefinitionIndex = 63183;
+	inline static constexpr unsigned int ResidentActivityState_TypeDefinitionIndex = 64361;
 
 	enum class ResidentActivityState : ::System::Int32
 	{

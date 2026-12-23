@@ -10,12 +10,12 @@ namespace RPG::GameCore { class RotatableRegion; }
 namespace RPG::GameCore { class RotatableRegionPose; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROTATABLEREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC5A470)
-#define RPG_GAMECORE_ROTATABLEREGION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC59FB0)
+#define RPG_GAMECORE_ROTATABLEREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB01660)
+#define RPG_GAMECORE_ROTATABLEREGION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB011A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RotatableRegion_TypeDefinitionIndex = 17193;
+	inline static constexpr unsigned int RotatableRegion_TypeDefinitionIndex = 17808;
 
 	class RotatableRegion : public ::RPG::GameCore::JsonConfig
 	{

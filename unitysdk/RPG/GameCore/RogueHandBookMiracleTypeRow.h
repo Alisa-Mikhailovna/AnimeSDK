@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueHandBookMiracleTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEHANDBOOKMIRACLETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC17B30)
-#define RPG_GAMECORE_ROGUEHANDBOOKMIRACLETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC17950)
+#define RPG_GAMECORE_ROGUEHANDBOOKMIRACLETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FABEDB0)
+#define RPG_GAMECORE_ROGUEHANDBOOKMIRACLETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FABEBD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueHandBookMiracleTypeRow_TypeDefinitionIndex = 14993;
+	inline static constexpr unsigned int RogueHandBookMiracleTypeRow_TypeDefinitionIndex = 15361;
 
 	class RogueHandBookMiracleTypeRow : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class MIANKMJALAB;
 
-#define MIANKMJALAB___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC201230)
-#define MIANKMJALAB___C__DISPLAYCLASS18_0__SETUPINITANIM_B__0_OFFSET UNITYSDK_OFFSET(0xC201880)
+#define MIANKMJALAB___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC98D5B0)
+#define MIANKMJALAB___C__DISPLAYCLASS18_0__SETUPINITANIM_B__0_OFFSET UNITYSDK_OFFSET(0xC98DAB0)
 
-inline static constexpr unsigned int MIANKMJALAB___c__DisplayClass18_0_TypeDefinitionIndex = 73369;
+inline static constexpr unsigned int MIANKMJALAB___c__DisplayClass18_0_TypeDefinitionIndex = 74580;
 
 	class MIANKMJALAB___c__DisplayClass18_0 : public ::System::Object
 	{

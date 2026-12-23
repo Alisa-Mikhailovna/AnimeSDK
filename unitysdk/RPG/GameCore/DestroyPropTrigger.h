@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DestroyPropTrigger; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DESTROYPROPTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8106A0)
-#define RPG_GAMECORE_DESTROYPROPTRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8106D0)
-#define RPG_GAMECORE_DESTROYPROPTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E810650)
+#define RPG_GAMECORE_DESTROYPROPTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D0340)
+#define RPG_GAMECORE_DESTROYPROPTRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6D0370)
+#define RPG_GAMECORE_DESTROYPROPTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D02F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DestroyPropTrigger_TypeDefinitionIndex = 21971;
+	inline static constexpr unsigned int DestroyPropTrigger_TypeDefinitionIndex = 22618;
 
 	class DestroyPropTrigger : public ::RPG::GameCore::TaskConfig
 	{

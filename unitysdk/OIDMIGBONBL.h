@@ -9,10 +9,10 @@ class MDIMPDIOOIE;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define OIDMIGBONBL_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0x1D651F00)
-#define OIDMIGBONBL_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x1D650F60)
+#define OIDMIGBONBL_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0x1E495040)
+#define OIDMIGBONBL_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x1E4940A0)
 
-inline static constexpr unsigned int OIDMIGBONBL_TypeDefinitionIndex = 42506;
+inline static constexpr unsigned int OIDMIGBONBL_TypeDefinitionIndex = 43151;
 
 	class OIDMIGBONBL : public ::System::Object
 	{

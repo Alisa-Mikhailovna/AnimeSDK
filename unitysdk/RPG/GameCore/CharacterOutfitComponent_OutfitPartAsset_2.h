@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterOutfitComponent_OutfitPartAsset_2_TypeDefinitionIndex = 58438;
+	inline static constexpr unsigned int CharacterOutfitComponent_OutfitPartAsset_2_TypeDefinitionIndex = 59569;
 
 	template <typename T1, typename T2>
 	class CharacterOutfitComponent_OutfitPartAsset_2 : public ::System::Object

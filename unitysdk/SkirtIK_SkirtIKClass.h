@@ -6,11 +6,11 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Transform; }
 
-#define SKIRTIK_SKIRTIKCLASS_AIJFJPGLOAJ_OFFSET UNITYSDK_OFFSET(0xF490C50)
-#define SKIRTIK_SKIRTIKCLASS_CTOR_OFFSET UNITYSDK_OFFSET(0xF490C90)
-#define SKIRTIK_SKIRTIKCLASS_GPOHHLEEMKC_OFFSET UNITYSDK_OFFSET(0xF490C10)
+#define SKIRTIK_SKIRTIKCLASS_AIJFJPGLOAJ_OFFSET UNITYSDK_OFFSET(0xFE65450)
+#define SKIRTIK_SKIRTIKCLASS_CTOR_OFFSET UNITYSDK_OFFSET(0xFE65490)
+#define SKIRTIK_SKIRTIKCLASS_GPOHHLEEMKC_OFFSET UNITYSDK_OFFSET(0xFE65410)
 
-inline static constexpr unsigned int SkirtIK_SkirtIKClass_TypeDefinitionIndex = 48283;
+inline static constexpr unsigned int SkirtIK_SkirtIKClass_TypeDefinitionIndex = 49129;
 
 	class SkirtIK_SkirtIKClass : public ::System::Object
 	{

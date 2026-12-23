@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MatchTargetWeightMask_TypeDefinitionIndex = 5714;
+	inline static constexpr unsigned int MatchTargetWeightMask_TypeDefinitionIndex = 5727;
 
 	struct alignas(4) MatchTargetWeightMask
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IDAPGOKNGMP_TypeDefinitionIndex = 63464;
+inline static constexpr unsigned int IDAPGOKNGMP_TypeDefinitionIndex = 64642;
 
 	struct alignas(4) IDAPGOKNGMP
 	{

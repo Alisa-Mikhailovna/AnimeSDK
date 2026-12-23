@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckColonyTrace; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DCMKNJIGCCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xEE0B8C0)
-#define DCMKNJIGCCJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEE0B8F0)
+#define DCMKNJIGCCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF8735A0)
+#define DCMKNJIGCCJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF8735D0)
 
-inline static constexpr unsigned int DCMKNJIGCCJ_TypeDefinitionIndex = 54291;
+inline static constexpr unsigned int DCMKNJIGCCJ_TypeDefinitionIndex = 55420;
 
 	class DCMKNJIGCCJ
 	{

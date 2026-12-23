@@ -5,10 +5,10 @@
 class AKHEOAIPAPA;
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define HGLIFHHGLAD___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16BFAD20)
-#define HGLIFHHGLAD___C__DISPLAYCLASS5_0__GETBASEADDSEQUENCE_B__0_OFFSET UNITYSDK_OFFSET(0x16BFB410)
+#define HGLIFHHGLAD___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1776EF50)
+#define HGLIFHHGLAD___C__DISPLAYCLASS5_0__GETBASEADDSEQUENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1776F640)
 
-inline static constexpr unsigned int HGLIFHHGLAD___c__DisplayClass5_0_TypeDefinitionIndex = 78717;
+inline static constexpr unsigned int HGLIFHHGLAD___c__DisplayClass5_0_TypeDefinitionIndex = 79962;
 
 	class HGLIFHHGLAD___c__DisplayClass5_0 : public ::System::Object
 	{

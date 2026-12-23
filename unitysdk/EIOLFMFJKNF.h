@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableSpecificModifierSpecialMark; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EIOLFMFJKNF_CTOR_OFFSET UNITYSDK_OFFSET(0x16415BB0)
-#define EIOLFMFJKNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16415BE0)
+#define EIOLFMFJKNF_CTOR_OFFSET UNITYSDK_OFFSET(0x16ED3B50)
+#define EIOLFMFJKNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16ED3B80)
 
-inline static constexpr unsigned int EIOLFMFJKNF_TypeDefinitionIndex = 48628;
+inline static constexpr unsigned int EIOLFMFJKNF_TypeDefinitionIndex = 49474;
 
 	class EIOLFMFJKNF
 	{

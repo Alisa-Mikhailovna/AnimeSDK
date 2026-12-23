@@ -3,10 +3,10 @@
 class BMDKIBJJAPP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OEHJAMKIGCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6E4F40)
-#define OEHJAMKIGCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6E4F70)
+#define OEHJAMKIGCM_CTOR_OFFSET UNITYSDK_OFFSET(0xCF03C00)
+#define OEHJAMKIGCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF03C30)
 
-inline static constexpr unsigned int OEHJAMKIGCM_TypeDefinitionIndex = 54003;
+inline static constexpr unsigned int OEHJAMKIGCM_TypeDefinitionIndex = 55132;
 
 	class OEHJAMKIGCM
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMagicUnitDisplayRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEMAGICUNITDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC21500)
-#define RPG_GAMECORE_ROGUEMAGICUNITDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC21340)
+#define RPG_GAMECORE_ROGUEMAGICUNITDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC86E0)
+#define RPG_GAMECORE_ROGUEMAGICUNITDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAC8520)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicUnitDisplayRow_TypeDefinitionIndex = 15042;
+	inline static constexpr unsigned int RogueMagicUnitDisplayRow_TypeDefinitionIndex = 15410;
 
 	class RogueMagicUnitDisplayRow : public ::System::Object
 	{

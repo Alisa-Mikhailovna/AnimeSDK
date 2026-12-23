@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define EAIJJHGMBNI_CTOR_OFFSET UNITYSDK_OFFSET(0x1346C310)
-#define EAIJJHGMBNI_GET_DISHIDS_OFFSET UNITYSDK_OFFSET(0x1346C2F0)
-#define EAIJJHGMBNI_SET_DISHIDS_OFFSET UNITYSDK_OFFSET(0x1346C300)
+#define EAIJJHGMBNI_CTOR_OFFSET UNITYSDK_OFFSET(0x14B08AC0)
+#define EAIJJHGMBNI_GET_DISHIDS_OFFSET UNITYSDK_OFFSET(0x14B08AA0)
+#define EAIJJHGMBNI_SET_DISHIDS_OFFSET UNITYSDK_OFFSET(0x14B08AB0)
 
-inline static constexpr unsigned int EAIJJHGMBNI_TypeDefinitionIndex = 77013;
+inline static constexpr unsigned int EAIJJHGMBNI_TypeDefinitionIndex = 78257;
 
 	class EAIJJHGMBNI : public ::System::Object
 	{

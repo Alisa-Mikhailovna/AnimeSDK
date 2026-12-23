@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraAnimationType_TypeDefinitionIndex = 81129;
+	inline static constexpr unsigned int ChimeraAnimationType_TypeDefinitionIndex = 83034;
 
 	enum class ChimeraAnimationType : ::System::Int32
 	{

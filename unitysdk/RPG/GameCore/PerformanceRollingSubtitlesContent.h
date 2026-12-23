@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceRollingSubtitlesContent; }
 
-#define RPG_GAMECORE_PERFORMANCEROLLINGSUBTITLESCONTENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB1C030)
-#define RPG_GAMECORE_PERFORMANCEROLLINGSUBTITLESCONTENT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB1BE50)
+#define RPG_GAMECORE_PERFORMANCEROLLINGSUBTITLESCONTENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C66A0)
+#define RPG_GAMECORE_PERFORMANCEROLLINGSUBTITLESCONTENT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9C64C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceRollingSubtitlesContent_TypeDefinitionIndex = 24867;
+	inline static constexpr unsigned int PerformanceRollingSubtitlesContent_TypeDefinitionIndex = 25519;
 
 	class PerformanceRollingSubtitlesContent : public ::RPG::GameCore::JsonConfig
 	{

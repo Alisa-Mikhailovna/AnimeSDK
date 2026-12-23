@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class UIPanelGroup; }
 
-#define RPG_GAMECORE_UIPANELGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE83C50)
-#define RPG_GAMECORE_UIPANELGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE83B90)
+#define RPG_GAMECORE_UIPANELGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2DBC0)
+#define RPG_GAMECORE_UIPANELGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD2DB00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UIPanelGroup_TypeDefinitionIndex = 17312;
+	inline static constexpr unsigned int UIPanelGroup_TypeDefinitionIndex = 17929;
 
 	class UIPanelGroup : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelRegionConnectivityType_TypeDefinitionIndex = 17545;
+	inline static constexpr unsigned int LevelRegionConnectivityType_TypeDefinitionIndex = 18164;
 
 	enum class LevelRegionConnectivityType : ::System::Int32
 	{

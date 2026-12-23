@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAdvCharacterResidentEffectVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EBDEGGEIFBK_CTOR_OFFSET UNITYSDK_OFFSET(0x13A9DCC0)
-#define EBDEGGEIFBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13A9DCF0)
+#define EBDEGGEIFBK_CTOR_OFFSET UNITYSDK_OFFSET(0x14B25980)
+#define EBDEGGEIFBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B259B0)
 
-inline static constexpr unsigned int EBDEGGEIFBK_TypeDefinitionIndex = 54380;
+inline static constexpr unsigned int EBDEGGEIFBK_TypeDefinitionIndex = 55509;
 
 	class EBDEGGEIFBK
 	{

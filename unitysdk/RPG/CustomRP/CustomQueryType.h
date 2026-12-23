@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CustomQueryType_TypeDefinitionIndex = 38460;
+	inline static constexpr unsigned int CustomQueryType_TypeDefinitionIndex = 39120;
 
 	enum class CustomQueryType : ::System::Int32
 	{

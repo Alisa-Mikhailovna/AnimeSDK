@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GotoType_TypeDefinitionIndex = 13375;
+	inline static constexpr unsigned int GotoType_TypeDefinitionIndex = 13741;
 
 	enum class GotoType : ::System::Int32
 	{
@@ -115,5 +115,6 @@ namespace RPG::GameCore
 		PetParkEntrance = 462,
 		PlayerReturn = 470,
 		TryEnterActivity = 471,
+		ActivityBangbooPreview = 480,
 	};
 }

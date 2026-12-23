@@ -4,17 +4,17 @@
 #include "unitysdk/System/Nullable_1.h"
 namespace UnityEngine { class Animation; }
 
-#define PKKFCCHPDEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEF440)
-#define PKKFCCHPDEL_FGICCPHJGGB_OFFSET UNITYSDK_OFFSET(0xCBEF2D0)
-#define PKKFCCHPDEL__ONBIND_OFFSET UNITYSDK_OFFSET(0xCBEF390)
+#define PKKFCCHPDEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD414D10)
+#define PKKFCCHPDEL_FGICCPHJGGB_OFFSET UNITYSDK_OFFSET(0xD414BA0)
+#define PKKFCCHPDEL__ONBIND_OFFSET UNITYSDK_OFFSET(0xD414C60)
 
-inline static constexpr unsigned int PKKFCCHPDEL_TypeDefinitionIndex = 74432;
+inline static constexpr unsigned int PKKFCCHPDEL_TypeDefinitionIndex = 75643;
 
 	class PKKFCCHPDEL : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x60
-		::System::Nullable_1<::System::Boolean> IAPJFCPEOBL; // 0x68
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x68
+		::System::Nullable_1<::System::Boolean> IAPJFCPEOBL; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PKKFCCHPDEL_CTOR_OFFSET))(this);

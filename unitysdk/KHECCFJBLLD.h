@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace RPG::Client::LittleGame::ComicDessert { class ComicDessertOrderBubbleServeAreaQuery; }
 
-#define KHECCFJBLLD_CTOR_OFFSET UNITYSDK_OFFSET(0xBC96470)
-#define KHECCFJBLLD_NNMAKLEDAIP_OFFSET UNITYSDK_OFFSET(0xBC96480)
+#define KHECCFJBLLD_CTOR_OFFSET UNITYSDK_OFFSET(0xC388180)
+#define KHECCFJBLLD_NNMAKLEDAIP_OFFSET UNITYSDK_OFFSET(0xC388190)
 
-inline static constexpr unsigned int KHECCFJBLLD_TypeDefinitionIndex = 79923;
+inline static constexpr unsigned int KHECCFJBLLD_TypeDefinitionIndex = 81504;
 
 	class KHECCFJBLLD : public ::System::Object
 	{

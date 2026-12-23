@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FreeStyleTriggerInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FREESTYLETRIGGERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FF800)
-#define RPG_GAMECORE_FREESTYLETRIGGERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FF5F0)
+#define RPG_GAMECORE_FREESTYLETRIGGERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7950F0)
+#define RPG_GAMECORE_FREESTYLETRIGGERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F794EE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleTriggerInfo_TypeDefinitionIndex = 17106;
+	inline static constexpr unsigned int FreeStyleTriggerInfo_TypeDefinitionIndex = 17721;
 
 	class FreeStyleTriggerInfo : public ::RPG::GameCore::JsonConfig
 	{

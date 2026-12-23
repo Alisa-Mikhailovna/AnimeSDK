@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define XLUA_LUAINDEXES_CTOR_OFFSET UNITYSDK_OFFSET(0x15C82770)
-#define XLUA_LUAINDEXES_GET_LUA_REGISTRYINDEX_OFFSET UNITYSDK_OFFSET(0x15C79000)
-#define XLUA_LUAINDEXES_SET_LUA_REGISTRYINDEX_OFFSET UNITYSDK_OFFSET(0x15C7FBA0)
+#define XLUA_LUAINDEXES_CTOR_OFFSET UNITYSDK_OFFSET(0x1667DCF0)
+#define XLUA_LUAINDEXES_GET_LUA_REGISTRYINDEX_OFFSET UNITYSDK_OFFSET(0x16674680)
+#define XLUA_LUAINDEXES_SET_LUA_REGISTRYINDEX_OFFSET UNITYSDK_OFFSET(0x1667B1C0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaIndexes_TypeDefinitionIndex = 51303;
+	inline static constexpr unsigned int LuaIndexes_TypeDefinitionIndex = 52382;
 
 	class LuaIndexes : public ::System::Object
 	{

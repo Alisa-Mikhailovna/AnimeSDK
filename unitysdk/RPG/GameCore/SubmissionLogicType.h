@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubmissionLogicType_TypeDefinitionIndex = 19202;
+	inline static constexpr unsigned int SubmissionLogicType_TypeDefinitionIndex = 19823;
 
 	enum class SubmissionLogicType : ::System::Int32
 	{

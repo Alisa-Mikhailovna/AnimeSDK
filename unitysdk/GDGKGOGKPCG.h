@@ -5,11 +5,11 @@ namespace RPG::Client { class MonoAboveSwitch; }
 namespace System { class String; }
 namespace UnityEngine::UI { class Image; }
 
-#define GDGKGOGKPCG_CTOR_OFFSET UNITYSDK_OFFSET(0x168D30F0)
-#define GDGKGOGKPCG_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x168D3020)
-#define GDGKGOGKPCG_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x168D3070)
+#define GDGKGOGKPCG_CTOR_OFFSET UNITYSDK_OFFSET(0x17421A80)
+#define GDGKGOGKPCG_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x174219B0)
+#define GDGKGOGKPCG_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x17421A00)
 
-inline static constexpr unsigned int GDGKGOGKPCG_TypeDefinitionIndex = 75220;
+inline static constexpr unsigned int GDGKGOGKPCG_TypeDefinitionIndex = 76452;
 
 	class GDGKGOGKPCG : public ::LBAMBIMMJKB
 	{

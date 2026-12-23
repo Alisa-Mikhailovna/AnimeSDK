@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System::Text::RegularExpressions { class RegexRunner; }
 
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_EXCLUSIVEREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x20367DE0)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_EXCLUSIVEREFERENCE_GET_OFFSET UNITYSDK_OFFSET(0x20367CF0)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_EXCLUSIVEREFERENCE_RELEASE_OFFSET UNITYSDK_OFFSET(0x20367D20)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_EXCLUSIVEREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x21261950)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_EXCLUSIVEREFERENCE_GET_OFFSET UNITYSDK_OFFSET(0x21261860)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_EXCLUSIVEREFERENCE_RELEASE_OFFSET UNITYSDK_OFFSET(0x21261890)
 
 namespace System::Text::RegularExpressions
 {
@@ -15,8 +15,8 @@ namespace System::Text::RegularExpressions
 	class ExclusiveReference : public ::System::Object
 	{
 	public:
-		::System::Text::RegularExpressions::RegexRunner* _ref; // 0x10
-		::System::Object* _obj; // 0x18
+		::System::Object* _obj; // 0x10
+		::System::Text::RegularExpressions::RegexRunner* _ref; // 0x18
 		::System::Int32 _locked; // 0x20
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraGameModeType_TypeDefinitionIndex = 64868;
+	inline static constexpr unsigned int ChimeraGameModeType_TypeDefinitionIndex = 66052;
 
 	enum class ChimeraGameModeType : ::System::Int32
 	{

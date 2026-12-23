@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int GeometryShadowQuality_TypeDefinitionIndex = 38584;
+	inline static constexpr unsigned int GeometryShadowQuality_TypeDefinitionIndex = 39244;
 
 	enum class GeometryShadowQuality : ::System::Int32
 	{

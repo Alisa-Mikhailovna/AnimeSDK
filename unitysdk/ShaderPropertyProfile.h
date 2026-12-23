@@ -4,9 +4,9 @@
 class ShaderGroup;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SHADERPROPERTYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0xF487FF0)
+#define SHADERPROPERTYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0xFE5C830)
 
-inline static constexpr unsigned int ShaderPropertyProfile_TypeDefinitionIndex = 48580;
+inline static constexpr unsigned int ShaderPropertyProfile_TypeDefinitionIndex = 49426;
 
 	class ShaderPropertyProfile : public ::UnityEngine::ScriptableObject
 	{

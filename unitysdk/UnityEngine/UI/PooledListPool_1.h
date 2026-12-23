@@ -6,7 +6,7 @@ namespace UnityEngine::UI { template <typename T> class ObjectPool_1; }
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int PooledListPool_1_TypeDefinitionIndex = 6888;
+	inline static constexpr unsigned int PooledListPool_1_TypeDefinitionIndex = 6901;
 
 	template <typename T>
 	class PooledListPool_1 : public ::System::Object

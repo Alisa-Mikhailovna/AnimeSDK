@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TargetTypeInferResult_TypeDefinitionIndex = 60942;
+	inline static constexpr unsigned int TargetTypeInferResult_TypeDefinitionIndex = 62079;
 
 	enum class TargetTypeInferResult : ::System::Int32
 	{

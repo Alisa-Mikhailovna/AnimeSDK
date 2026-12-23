@@ -6,26 +6,26 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RelicSetConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RELICSETCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB994D0)
-#define RPG_GAMECORE_RELICSETCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB98C90)
+#define RPG_GAMECORE_RELICSETCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA71580)
+#define RPG_GAMECORE_RELICSETCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA70D00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RelicSetConfigRow_TypeDefinitionIndex = 14796;
+	inline static constexpr unsigned int RelicSetConfigRow_TypeDefinitionIndex = 15164;
 
 	class RelicSetConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* ReleaseVersion; // 0x10
-		::Il2CppArray<::System::UInt32>* SetSkillList; // 0x18
-		::System::String* SetIconPath; // 0x20
-		::System::String* SetIconFigurePath; // 0x28
-		::RPG::Client::TextID SetName; // 0x30
-		::System::UInt32 SetID; // 0x40
-		::System::Boolean IsPlanarSuit; // 0x44
-		::System::Boolean Release; // 0x45
+		::System::String* SetIconPath; // 0x10
+		::System::String* ReleaseVersion; // 0x18
+		::System::String* SetIconFigurePath; // 0x20
+		::Il2CppArray<::System::UInt32>* SetSkillList; // 0x28
+		::System::Boolean IsPlanarSuit; // 0x30
+		::System::Boolean Release; // 0x31
 		::System::Byte _padding0[0x2];
-		::System::UInt32 DisplayItemID; // 0x48
+		::System::UInt32 DisplayItemID; // 0x34
+		::RPG::Client::TextID SetName; // 0x38
+		::System::UInt32 SetID; // 0x48
 		::System::UInt32 DisplayItemIDRarity4; // 0x4C
 		::System::Void _ctor()
 		{

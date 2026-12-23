@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore::Match3 { class MatchThreePropConfig; }
 namespace RPG::GameCore::Match3 { class MatchThreePropSystemConfig; }
 
-#define RPG_GAMECORE_MATCH3_MATCHTHREEPROPSYSTEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA6A770)
-#define RPG_GAMECORE_MATCH3_MATCHTHREEPROPSYSTEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA68D00)
+#define RPG_GAMECORE_MATCH3_MATCHTHREEPROPSYSTEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F914BD0)
+#define RPG_GAMECORE_MATCH3_MATCHTHREEPROPSYSTEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F913160)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int MatchThreePropSystemConfig_TypeDefinitionIndex = 25424;
+	inline static constexpr unsigned int MatchThreePropSystemConfig_TypeDefinitionIndex = 26082;
 
 	class MatchThreePropSystemConfig : public ::RPG::GameCore::JsonConfig
 	{

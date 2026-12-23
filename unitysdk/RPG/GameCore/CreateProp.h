@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CreateProp; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class GroupEntityInfo; }
 
-#define RPG_GAMECORE_CREATEPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F6FF0)
-#define RPG_GAMECORE_CREATEPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F7000)
-#define RPG_GAMECORE_CREATEPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F6FC0)
+#define RPG_GAMECORE_CREATEPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B6C50)
+#define RPG_GAMECORE_CREATEPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B6C60)
+#define RPG_GAMECORE_CREATEPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B6C20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreateProp_TypeDefinitionIndex = 22338;
+	inline static constexpr unsigned int CreateProp_TypeDefinitionIndex = 22985;
 
 	class CreateProp : public ::RPG::GameCore::TaskConfig
 	{

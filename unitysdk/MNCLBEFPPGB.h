@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MNCLBEFPPGB_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A53D0)
-#define MNCLBEFPPGB_EAOIFEDPNMJ_OFFSET UNITYSDK_OFFSET(0xC2A52F0)
-#define MNCLBEFPPGB_KKEJDPBPKBC_OFFSET UNITYSDK_OFFSET(0xC2A5260)
+#define MNCLBEFPPGB_CTOR_OFFSET UNITYSDK_OFFSET(0xCA3AC00)
+#define MNCLBEFPPGB_EAOIFEDPNMJ_OFFSET UNITYSDK_OFFSET(0xCA3AB20)
+#define MNCLBEFPPGB_KKEJDPBPKBC_OFFSET UNITYSDK_OFFSET(0xCA3AA90)
 
-inline static constexpr unsigned int MNCLBEFPPGB_TypeDefinitionIndex = 58861;
+inline static constexpr unsigned int MNCLBEFPPGB_TypeDefinitionIndex = 59992;
 
 	class MNCLBEFPPGB : public ::System::Object
 	{

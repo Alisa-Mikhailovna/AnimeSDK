@@ -4,7 +4,7 @@
 
 namespace RPG::QA::RemoteDebug
 {
-	inline static constexpr unsigned int RemoteDebugConfig_TypeDefinitionIndex = 52916;
+	inline static constexpr unsigned int RemoteDebugConfig_TypeDefinitionIndex = 54028;
 
 	class RemoteDebugConfig : public ::System::Object
 	{

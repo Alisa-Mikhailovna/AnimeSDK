@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System::Threading { class WaitCallback; }
 
-#define SYSTEM_NET_SOCKETS_SOCKETASYNCRESULT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2033B8A0)
-#define SYSTEM_NET_SOCKETS_SOCKETASYNCRESULT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2033B8D0)
-#define SYSTEM_NET_SOCKETS_SOCKETASYNCRESULT___C__COMPLETE_B__27_0_OFFSET UNITYSDK_OFFSET(0x2033B8E0)
+#define SYSTEM_NET_SOCKETS_SOCKETASYNCRESULT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x21235390)
+#define SYSTEM_NET_SOCKETS_SOCKETASYNCRESULT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212353C0)
+#define SYSTEM_NET_SOCKETS_SOCKETASYNCRESULT___C__COMPLETE_B__27_0_OFFSET UNITYSDK_OFFSET(0x212353D0)
 
 namespace System::Net::Sockets
 {
@@ -15,14 +15,14 @@ namespace System::Net::Sockets
 	class SocketAsyncResult___c : public ::System::Object
 	{
 	public:
-		static ::System::Threading::WaitCallback** StaticGet___9__27_0()
-		{
-			return (::System::Threading::WaitCallback**)UnitySDK::FromName("System.Net.Sockets", "<>c")->GetStaticField(0x35AD0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Net.Sockets", "<>c")->GetStaticField(0x35AD8);
+			return (::System::Object**)UnitySDK::FromName("System.Net.Sockets", "<>c")->GetStaticField(0x46CC0);
+		}
+
+		static ::System::Threading::WaitCallback** StaticGet___9__27_0()
+		{
+			return (::System::Threading::WaitCallback**)UnitySDK::FromName("System.Net.Sockets", "<>c")->GetStaticField(0x46CC8);
 		}
 
 		static ::System::Void _cctor()

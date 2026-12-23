@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::InputSystem
 {
-	inline static constexpr unsigned int IKeyAdapter_TypeDefinitionIndex = 10109;
+	inline static constexpr unsigned int IKeyAdapter_TypeDefinitionIndex = 10238;
 
 	class IKeyAdapter
 	{

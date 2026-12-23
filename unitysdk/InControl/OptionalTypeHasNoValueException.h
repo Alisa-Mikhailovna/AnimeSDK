@@ -3,11 +3,11 @@
 #include "unitysdk/System/SystemException.h"
 namespace System { class String; }
 
-#define INCONTROL_OPTIONALTYPEHASNOVALUEEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1CBF70E0)
+#define INCONTROL_OPTIONALTYPEHASNOVALUEEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA128F0)
 
 namespace InControl
 {
-	inline static constexpr unsigned int OptionalTypeHasNoValueException_TypeDefinitionIndex = 41879;
+	inline static constexpr unsigned int OptionalTypeHasNoValueException_TypeDefinitionIndex = 42537;
 
 	class OptionalTypeHasNoValueException : public ::System::SystemException
 	{

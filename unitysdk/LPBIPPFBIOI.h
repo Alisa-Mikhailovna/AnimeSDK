@@ -3,10 +3,10 @@
 class OHFCLBIKMKD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPBIPPFBIOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC077B50)
-#define LPBIPPFBIOI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC077B80)
+#define LPBIPPFBIOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E6D90)
+#define LPBIPPFBIOI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7E6DC0)
 
-inline static constexpr unsigned int LPBIPPFBIOI_TypeDefinitionIndex = 54503;
+inline static constexpr unsigned int LPBIPPFBIOI_TypeDefinitionIndex = 55632;
 
 	class LPBIPPFBIOI
 	{

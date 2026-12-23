@@ -4,16 +4,16 @@
 class DEJDNPBEBFG;
 class FCOEMCEDLNL;
 
-#define DEJDNPBEBFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEDE1F0)
-#define DEJDNPBEBFG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEDE100)
+#define DEJDNPBEBFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED55910)
+#define DEJDNPBEBFG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED55820)
 
-inline static constexpr unsigned int DEJDNPBEBFG_TypeDefinitionIndex = 11768;
+inline static constexpr unsigned int DEJDNPBEBFG_TypeDefinitionIndex = 12131;
 
 	class DEJDNPBEBFG : public ::System::Object
 	{
 	public:
-		::System::UInt32 ACCJKGEKHKP; // 0x10
-		::System::UInt32 APAKCBFMCAB; // 0x14
+		::System::UInt32 APAKCBFMCAB; // 0x10
+		::System::UInt32 ACCJKGEKHKP; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DEJDNPBEBFG_CTOR_OFFSET))(this);

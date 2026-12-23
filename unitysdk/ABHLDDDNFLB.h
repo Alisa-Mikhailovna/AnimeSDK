@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ABHLDDDNFLB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F9110)
+#define ABHLDDDNFLB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83D080)
 
-inline static constexpr unsigned int ABHLDDDNFLB_TypeDefinitionIndex = 43976;
+inline static constexpr unsigned int ABHLDDDNFLB_TypeDefinitionIndex = 44634;
 
 	class ABHLDDDNFLB : public ::System::Object
 	{

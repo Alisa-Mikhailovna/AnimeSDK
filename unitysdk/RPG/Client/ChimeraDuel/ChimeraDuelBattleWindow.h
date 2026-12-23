@@ -8,28 +8,28 @@ namespace RPG::Client::ChimeraDuel { class ChimeraDuelBattleViewModel; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW_CTOR_OFFSET UNITYSDK_OFFSET(0xD478A30)
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW_DESTROYCHIMERACONTROL_OFFSET UNITYSDK_OFFSET(0xD479350)
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW__INITCHIMERALIST_OFFSET UNITYSDK_OFFSET(0xD478EA0)
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW__ONBINDVIEWMODEL_OFFSET UNITYSDK_OFFSET(0xD4791E0)
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW__ONINITIALIZECOMPONENT_OFFSET UNITYSDK_OFFSET(0xD478B80)
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW___ONBINDVIEWMODEL_B__3_0_OFFSET UNITYSDK_OFFSET(0xD4794A0)
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW___ONBINDVIEWMODEL_B__3_1_OFFSET UNITYSDK_OFFSET(0xD479550)
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW___ONBINDVIEWMODEL_B__3_2_OFFSET UNITYSDK_OFFSET(0xD479600)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW_CTOR_OFFSET UNITYSDK_OFFSET(0xDDB3420)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW_DESTROYCHIMERACONTROL_OFFSET UNITYSDK_OFFSET(0xDDB3D50)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW__INITCHIMERALIST_OFFSET UNITYSDK_OFFSET(0xDDB38A0)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW__ONBINDVIEWMODEL_OFFSET UNITYSDK_OFFSET(0xDDB3BE0)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW__ONINITIALIZECOMPONENT_OFFSET UNITYSDK_OFFSET(0xDDB3570)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW___ONBINDVIEWMODEL_B__3_0_OFFSET UNITYSDK_OFFSET(0xDDB3EA0)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW___ONBINDVIEWMODEL_B__3_1_OFFSET UNITYSDK_OFFSET(0xDDB3F50)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW___ONBINDVIEWMODEL_B__3_2_OFFSET UNITYSDK_OFFSET(0xDDB4000)
 
 namespace RPG::Client::ChimeraDuel
 {
-	inline static constexpr unsigned int ChimeraDuelBattleWindow_TypeDefinitionIndex = 84032;
+	inline static constexpr unsigned int ChimeraDuelBattleWindow_TypeDefinitionIndex = 86692;
 
 	class ChimeraDuelBattleWindow : public ::Sofa::BaseSofaWindow
 	{
 	public:
-		::RPG::Client::AnimatorButton* _BtnApplyAccelerate; // 0x48
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::RPG::Client::ChimeraDuel::ChimeraDuelBattleChimeraControl*>* _ChimeraControlMap; // 0x50
-		::RPG::Client::AnimatorButton* _BtnExit; // 0x58
-		::RPG::Client::AnimatorButton* _BtnSwitchAutoMode; // 0x60
-		::RPG::Client::PrefabLoadMeta* _DynamicControlMeta; // 0x68
-		::System::Int32 _ChimeraMetaIndex; // 0x70
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::RPG::Client::ChimeraDuel::ChimeraDuelBattleChimeraControl*>* _ChimeraControlMap; // 0x68
+		::RPG::Client::AnimatorButton* _BtnSwitchAutoMode; // 0x70
+		::RPG::Client::AnimatorButton* _BtnExit; // 0x78
+		::RPG::Client::AnimatorButton* _BtnApplyAccelerate; // 0x80
+		::RPG::Client::PrefabLoadMeta* _DynamicControlMeta; // 0x88
+		::System::Int32 _ChimeraMetaIndex; // 0x90
 		::System::Void _ctor(::RPG::Client::ChimeraDuel::ChimeraDuelBattleViewModel* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ChimeraDuel::ChimeraDuelBattleViewModel*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEWINDOW_CTOR_OFFSET))(this, a1);

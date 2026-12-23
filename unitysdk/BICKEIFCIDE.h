@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BICKEIFCIDE_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E9BA020)
-#define BICKEIFCIDE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9BA5F0)
-#define BICKEIFCIDE_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E9BA190)
-#define BICKEIFCIDE_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E9B9A90)
-#define BICKEIFCIDE_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E9B9D20)
-#define BICKEIFCIDE_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E9BA230)
-#define BICKEIFCIDE_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E9BA280)
-#define BICKEIFCIDE_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E9BA060)
-#define BICKEIFCIDE_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E9B9CC0)
-#define BICKEIFCIDE_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E9B9E90)
-#define BICKEIFCIDE_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E9BA0F0)
-#define BICKEIFCIDE_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E9B9A10)
+#define BICKEIFCIDE_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F811740)
+#define BICKEIFCIDE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F811D10)
+#define BICKEIFCIDE_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F8118B0)
+#define BICKEIFCIDE_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F8111B0)
+#define BICKEIFCIDE_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F811440)
+#define BICKEIFCIDE_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F811950)
+#define BICKEIFCIDE_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F8119A0)
+#define BICKEIFCIDE_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F811780)
+#define BICKEIFCIDE_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F8113E0)
+#define BICKEIFCIDE_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F8115B0)
+#define BICKEIFCIDE_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F811810)
+#define BICKEIFCIDE_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F811130)
 
-inline static constexpr unsigned int BICKEIFCIDE_TypeDefinitionIndex = 12014;
+inline static constexpr unsigned int BICKEIFCIDE_TypeDefinitionIndex = 12377;
 
 	class BICKEIFCIDE : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0x44A40);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0x414D0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MatchThreeV2DmgLimitRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MatchThreeV2DmgLimitRow*>**)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0x44A48);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MatchThreeV2DmgLimitRow*>**)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0x414D8);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0x44A50);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0x414E0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0xE7F0);
+			return (::System::Boolean*)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0xF1B0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0xE7F1);
+			return (::System::Byte*)UnitySDK::FromName("", "BICKEIFCIDE")->GetStaticField(0xF1B1);
 		}
 
 		static ::System::Void _cctor()

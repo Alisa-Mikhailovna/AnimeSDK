@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyGlobalVisionParams; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KADLKJCMEEN_CTOR_OFFSET UNITYSDK_OFFSET(0xBB56690)
-#define KADLKJCMEEN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB566C0)
+#define KADLKJCMEEN_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F2D50)
+#define KADLKJCMEEN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1F2D80)
 
-inline static constexpr unsigned int KADLKJCMEEN_TypeDefinitionIndex = 54187;
+inline static constexpr unsigned int KADLKJCMEEN_TypeDefinitionIndex = 55316;
 
 	class KADLKJCMEEN
 	{

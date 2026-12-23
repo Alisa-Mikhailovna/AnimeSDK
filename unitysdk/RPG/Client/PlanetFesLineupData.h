@@ -5,20 +5,20 @@ namespace RPG::Client { class PlanetFesLandLineupData; }
 namespace RPG::Client { class PlanetFesLineupData; }
 namespace RPG::GameCore { class PlanetFesRecommendTeamRow; }
 
-#define RPG_CLIENT_PLANETFESLINEUPDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xE636300)
-#define RPG_CLIENT_PLANETFESLINEUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE6363E0)
-#define RPG_CLIENT_PLANETFESLINEUPDATA_GET_INDEX_OFFSET UNITYSDK_OFFSET(0xE6362E0)
-#define RPG_CLIENT_PLANETFESLINEUPDATA_SET_INDEX_OFFSET UNITYSDK_OFFSET(0xE6362F0)
+#define RPG_CLIENT_PLANETFESLINEUPDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xEFA9FF0)
+#define RPG_CLIENT_PLANETFESLINEUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEFAA0D0)
+#define RPG_CLIENT_PLANETFESLINEUPDATA_GET_INDEX_OFFSET UNITYSDK_OFFSET(0xEFA9FD0)
+#define RPG_CLIENT_PLANETFESLINEUPDATA_SET_INDEX_OFFSET UNITYSDK_OFFSET(0xEFA9FE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesLineupData_TypeDefinitionIndex = 68464;
+	inline static constexpr unsigned int PlanetFesLineupData_TypeDefinitionIndex = 69656;
 
 	class PlanetFesLineupData : public ::System::Object
 	{
 	public:
-		::RPG::Client::PlanetFesLandLineupData* GameLineup; // 0x10
-		::RPG::Client::PlanetFesLandLineupData* BusinessLineup; // 0x18
+		::RPG::Client::PlanetFesLandLineupData* BusinessLineup; // 0x10
+		::RPG::Client::PlanetFesLandLineupData* GameLineup; // 0x18
 		::RPG::Client::PlanetFesLandLineupData* ExhibitionLineup; // 0x20
 		::System::UInt32 _Index_k__BackingField; // 0x28
 		::System::Void _ctor()

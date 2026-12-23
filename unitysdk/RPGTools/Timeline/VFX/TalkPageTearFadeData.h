@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPGTools::Timeline::VFX { class PageTearFadeConfig; }
 
-#define RPGTOOLS_TIMELINE_VFX_TALKPAGETEARFADEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4715D0)
-#define RPGTOOLS_TIMELINE_VFX_TALKPAGETEARFADEDATA_SETUP_OFFSET UNITYSDK_OFFSET(0xF471570)
+#define RPGTOOLS_TIMELINE_VFX_TALKPAGETEARFADEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE45D20)
+#define RPGTOOLS_TIMELINE_VFX_TALKPAGETEARFADEDATA_SETUP_OFFSET UNITYSDK_OFFSET(0xFE45CC0)
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int TalkPageTearFadeData_TypeDefinitionIndex = 49726;
+	inline static constexpr unsigned int TalkPageTearFadeData_TypeDefinitionIndex = 50588;
 
 	class TalkPageTearFadeData : public ::System::Object
 	{

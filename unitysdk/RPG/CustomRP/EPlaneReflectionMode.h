@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int EPlaneReflectionMode_TypeDefinitionIndex = 38574;
+	inline static constexpr unsigned int EPlaneReflectionMode_TypeDefinitionIndex = 39234;
 
 	enum class EPlaneReflectionMode : ::System::Int32
 	{

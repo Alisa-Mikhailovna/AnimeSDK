@@ -6,12 +6,12 @@ class PATRenderer;
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_EFFECT_PATCHIPSMATCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xD713DA0)
-#define RPG_CLIENT_EFFECT_PATCHIPSMATCONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0xD713940)
+#define RPG_CLIENT_EFFECT_PATCHIPSMATCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xE0AABF0)
+#define RPG_CLIENT_EFFECT_PATCHIPSMATCONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0xE0AA790)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_PATChipsMatController_TypeDefinitionIndex = 72490;
+	inline static constexpr unsigned int Effect_PATChipsMatController_TypeDefinitionIndex = 73705;
 
 	class Effect_PATChipsMatController : public ::UnityEngine::MonoBehaviour
 	{

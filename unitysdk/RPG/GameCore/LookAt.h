@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LookAt; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_LOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA36AA0)
-#define RPG_GAMECORE_LOOKAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA36AF0)
-#define RPG_GAMECORE_LOOKAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA36A30)
+#define RPG_GAMECORE_LOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E0FB0)
+#define RPG_GAMECORE_LOOKAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8E1000)
+#define RPG_GAMECORE_LOOKAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E0F40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LookAt_TypeDefinitionIndex = 23298;
+	inline static constexpr unsigned int LookAt_TypeDefinitionIndex = 23946;
 
 	class LookAt : public ::RPG::GameCore::TaskConfig
 	{

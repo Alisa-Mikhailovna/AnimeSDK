@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class ECNEEKNHIOE;
 
-#define PNLFOGCNENP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC804E0)
+#define PNLFOGCNENP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4AC2F0)
 
-inline static constexpr unsigned int PNLFOGCNENP_TypeDefinitionIndex = 83347;
+inline static constexpr unsigned int PNLFOGCNENP_TypeDefinitionIndex = 85274;
 
 	class PNLFOGCNENP : public ::System::Object
 	{

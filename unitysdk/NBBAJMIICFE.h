@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NBBAJMIICFE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAF6280)
+#define NBBAJMIICFE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9474C0)
 
-inline static constexpr unsigned int NBBAJMIICFE_TypeDefinitionIndex = 44253;
+inline static constexpr unsigned int NBBAJMIICFE_TypeDefinitionIndex = 44911;
 
 	class NBBAJMIICFE : public ::System::Object
 	{

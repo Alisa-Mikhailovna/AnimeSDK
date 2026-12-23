@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Image_FillMethod_TypeDefinitionIndex = 6741;
+	inline static constexpr unsigned int Image_FillMethod_TypeDefinitionIndex = 6754;
 
 	enum class Image_FillMethod : ::System::Int32
 	{

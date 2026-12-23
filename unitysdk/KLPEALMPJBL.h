@@ -7,25 +7,25 @@ class OAIPJANPCEK;
 namespace Entitas { template <typename T> class IGroup_1; }
 namespace System { class String; }
 
-#define KLPEALMPJBL_CCTOR_OFFSET UNITYSDK_OFFSET(0xBD817B0)
-#define KLPEALMPJBL_CTOR_OFFSET UNITYSDK_OFFSET(0xBD81640)
-#define KLPEALMPJBL_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBD81770)
+#define KLPEALMPJBL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC484CA0)
+#define KLPEALMPJBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC484B30)
+#define KLPEALMPJBL_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC484C60)
 
-inline static constexpr unsigned int KLPEALMPJBL_TypeDefinitionIndex = 80511;
+inline static constexpr unsigned int KLPEALMPJBL_TypeDefinitionIndex = 82092;
 
 	class KLPEALMPJBL : public ::System::Object
 	{
 	public:
-		::HDIAALCMDNG* EEFMDEHLLFI; // 0x10
-		::Entitas::IGroup_1<::NGFHCJIAOLH*>* MBBMBOMFIGF; // 0x18
-		static ::System::String** StaticGet_NHPMFOEICCO()
-		{
-			return (::System::String**)UnitySDK::FromName("", "KLPEALMPJBL")->GetStaticField(0x55960);
-		}
-
+		::Entitas::IGroup_1<::NGFHCJIAOLH*>* MBBMBOMFIGF; // 0x10
+		::HDIAALCMDNG* EEFMDEHLLFI; // 0x18
 		static ::System::String** StaticGet_DAAKOJMCPOJ()
 		{
-			return (::System::String**)UnitySDK::FromName("", "KLPEALMPJBL")->GetStaticField(0x55968);
+			return (::System::String**)UnitySDK::FromName("", "KLPEALMPJBL")->GetStaticField(0x42C80);
+		}
+
+		static ::System::String** StaticGet_NHPMFOEICCO()
+		{
+			return (::System::String**)UnitySDK::FromName("", "KLPEALMPJBL")->GetStaticField(0x42C88);
 		}
 
 		::System::Void _ctor(::OAIPJANPCEK* a1)

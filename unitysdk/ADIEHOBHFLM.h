@@ -4,21 +4,21 @@
 namespace RPG::GameCore { class ShowHintEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADIEHOBHFLM_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A4420)
-#define ADIEHOBHFLM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB7A4430)
-#define ADIEHOBHFLM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7A4550)
-#define ADIEHOBHFLM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB7A4480)
-#define ADIEHOBHFLM_TICK_OFFSET UNITYSDK_OFFSET(0xB7A4A80)
+#define ADIEHOBHFLM_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF2320)
+#define ADIEHOBHFLM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBAF2330)
+#define ADIEHOBHFLM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAF2450)
+#define ADIEHOBHFLM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBAF2380)
+#define ADIEHOBHFLM_TICK_OFFSET UNITYSDK_OFFSET(0xBAF2990)
 
-inline static constexpr unsigned int ADIEHOBHFLM_TypeDefinitionIndex = 54437;
+inline static constexpr unsigned int ADIEHOBHFLM_TypeDefinitionIndex = 55566;
 
 	class ADIEHOBHFLM : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowHintEffect* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::System::UInt32 PEEFHNHDBMF; // 0x28
-		::System::UInt32 JGGDKOCIEGH; // 0x2C
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowHintEffect* OFKGLJOAMLD; // 0x20
+		::System::UInt32 JGGDKOCIEGH; // 0x28
+		::System::UInt32 PEEFHNHDBMF; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowHintEffect* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowHintEffect*))((::PBYTE)hIl2Cpp + ADIEHOBHFLM_CTOR_OFFSET))(this, a1, a2);

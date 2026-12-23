@@ -4,7 +4,7 @@ namespace R3 { template <typename T> class Observable_1; }
 
 namespace R3
 {
-	inline static constexpr unsigned int Switch_1_TypeDefinitionIndex = 36881;
+	inline static constexpr unsigned int Switch_1_TypeDefinitionIndex = 10434;
 
 	template <typename T>
 	class Switch_1

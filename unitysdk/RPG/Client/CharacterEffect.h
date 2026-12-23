@@ -14,57 +14,57 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_CHARACTEREFFECT_AHKLLHHCFLH_OFFSET UNITYSDK_OFFSET(0xD330A30)
-#define RPG_CLIENT_CHARACTEREFFECT_AWAKE_OFFSET UNITYSDK_OFFSET(0xD3344A0)
-#define RPG_CLIENT_CHARACTEREFFECT_BCBDKBAKKGF_OFFSET UNITYSDK_OFFSET(0xD3306A0)
-#define RPG_CLIENT_CHARACTEREFFECT_BOJLCKAAIBH_OFFSET UNITYSDK_OFFSET(0xD333A40)
-#define RPG_CLIENT_CHARACTEREFFECT_CCTOR_OFFSET UNITYSDK_OFFSET(0xD334AE0)
-#define RPG_CLIENT_CHARACTEREFFECT_COLIJDNEOGA_OFFSET UNITYSDK_OFFSET(0xD3321C0)
-#define RPG_CLIENT_CHARACTEREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0xD3348B0)
-#define RPG_CLIENT_CHARACTEREFFECT_DFHFIOLGHCG_OFFSET UNITYSDK_OFFSET(0xD332FD0)
-#define RPG_CLIENT_CHARACTEREFFECT_DFNADPEPBAC_OFFSET UNITYSDK_OFFSET(0xD333B10)
-#define RPG_CLIENT_CHARACTEREFFECT_EADKKIMJCHP_OFFSET UNITYSDK_OFFSET(0xD3319A0)
-#define RPG_CLIENT_CHARACTEREFFECT_EEOKHKFAODG_OFFSET UNITYSDK_OFFSET(0xD330B40)
-#define RPG_CLIENT_CHARACTEREFFECT_EIFALGNIKMD_OFFSET UNITYSDK_OFFSET(0xD334120)
-#define RPG_CLIENT_CHARACTEREFFECT_EPBBJJFLEKH_OFFSET UNITYSDK_OFFSET(0xD331FC0)
-#define RPG_CLIENT_CHARACTEREFFECT_FBCMOBCPADE_OFFSET UNITYSDK_OFFSET(0xD332E60)
-#define RPG_CLIENT_CHARACTEREFFECT_GDFDLOIGMJC_OFFSET UNITYSDK_OFFSET(0xD32F2A0)
-#define RPG_CLIENT_CHARACTEREFFECT_GEMLHPHBFAN_OFFSET UNITYSDK_OFFSET(0xD32F740)
-#define RPG_CLIENT_CHARACTEREFFECT_GETHIGHOUTLINERENDERER2MATDIC_OFFSET UNITYSDK_OFFSET(0xD32F240)
-#define RPG_CLIENT_CHARACTEREFFECT_GET_ALLMESHRENDER_OFFSET UNITYSDK_OFFSET(0xD3348A0)
-#define RPG_CLIENT_CHARACTEREFFECT_GET_ARTMODELLOADED_OFFSET UNITYSDK_OFFSET(0xD3347F0)
-#define RPG_CLIENT_CHARACTEREFFECT_GET_ENABLEHIGHLIGHTOUTLINE_OFFSET UNITYSDK_OFFSET(0xD3347C0)
-#define RPG_CLIENT_CHARACTEREFFECT_GET_FETCHOWNERTIMESCALE_OFFSET UNITYSDK_OFFSET(0xD3347E0)
-#define RPG_CLIENT_CHARACTEREFFECT_IAJLJEEICOA_OFFSET UNITYSDK_OFFSET(0xD32FE20)
-#define RPG_CLIENT_CHARACTEREFFECT_IAOKJLIPLJP_OFFSET UNITYSDK_OFFSET(0xD330AA0)
-#define RPG_CLIENT_CHARACTEREFFECT_IBIEPFFANMN_OFFSET UNITYSDK_OFFSET(0xD330FA0)
-#define RPG_CLIENT_CHARACTEREFFECT_INHERITSHOWPARTIDFROMORIGINMATERIAL_OFFSET UNITYSDK_OFFSET(0xD331B10)
-#define RPG_CLIENT_CHARACTEREFFECT_IOKFBKHOGMD_OFFSET UNITYSDK_OFFSET(0xD330320)
-#define RPG_CLIENT_CHARACTEREFFECT_JAGGEBFPGDK_OFFSET UNITYSDK_OFFSET(0xD331DC0)
-#define RPG_CLIENT_CHARACTEREFFECT_KDNADLLOHJP_OFFSET UNITYSDK_OFFSET(0xD330E50)
-#define RPG_CLIENT_CHARACTEREFFECT_LATETICK_OFFSET UNITYSDK_OFFSET(0xD334020)
-#define RPG_CLIENT_CHARACTEREFFECT_MBDPMJCLFHO_OFFSET UNITYSDK_OFFSET(0xD330280)
-#define RPG_CLIENT_CHARACTEREFFECT_NILOHOHFLDF_OFFSET UNITYSDK_OFFSET(0xD331880)
-#define RPG_CLIENT_CHARACTEREFFECT_NNBHGMOHLME_OFFSET UNITYSDK_OFFSET(0xD3310F0)
-#define RPG_CLIENT_CHARACTEREFFECT_OAKECNENKJB_OFFSET UNITYSDK_OFFSET(0xD32F0F0)
-#define RPG_CLIENT_CHARACTEREFFECT_OFGEHAAJJNF_OFFSET UNITYSDK_OFFSET(0xD3312E0)
-#define RPG_CLIENT_CHARACTEREFFECT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xD334630)
-#define RPG_CLIENT_CHARACTEREFFECT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xD334590)
-#define RPG_CLIENT_CHARACTEREFFECT_ONENABLE_OFFSET UNITYSDK_OFFSET(0xD3344F0)
-#define RPG_CLIENT_CHARACTEREFFECT_PAJOCGNIGAK_OFFSET UNITYSDK_OFFSET(0xD3335A0)
-#define RPG_CLIENT_CHARACTEREFFECT_REFRESHHIGHOUTLINE_OFFSET UNITYSDK_OFFSET(0xD32F6D0)
-#define RPG_CLIENT_CHARACTEREFFECT_REFRESHRENDERBATTLESTENCIL_OFFSET UNITYSDK_OFFSET(0xD32F030)
-#define RPG_CLIENT_CHARACTEREFFECT_SETBATTLECHARASTENCIL_OFFSET UNITYSDK_OFFSET(0xD32EFB0)
-#define RPG_CLIENT_CHARACTEREFFECT_SETENABLEHIGHLIGHTOUTLINE_OFFSET UNITYSDK_OFFSET(0xD32EE80)
-#define RPG_CLIENT_CHARACTEREFFECT_SETEXTRATARGETRENDERS_OFFSET UNITYSDK_OFFSET(0xD3300B0)
-#define RPG_CLIENT_CHARACTEREFFECT_SETSHADERSIMULATIONSPEEDENABLE_OFFSET UNITYSDK_OFFSET(0xD334360)
-#define RPG_CLIENT_CHARACTEREFFECT_SET_ARTMODELLOADED_OFFSET UNITYSDK_OFFSET(0xD334800)
-#define RPG_CLIENT_CHARACTEREFFECT_SET_ENABLEHIGHLIGHTOUTLINE_OFFSET UNITYSDK_OFFSET(0xD32EF40)
-#define RPG_CLIENT_CHARACTEREFFECT_SET_FETCHOWNERTIMESCALE_OFFSET UNITYSDK_OFFSET(0xD3347D0)
+#define RPG_CLIENT_CHARACTEREFFECT_AHKLLHHCFLH_OFFSET UNITYSDK_OFFSET(0xDC68180)
+#define RPG_CLIENT_CHARACTEREFFECT_AWAKE_OFFSET UNITYSDK_OFFSET(0xDC6BBF0)
+#define RPG_CLIENT_CHARACTEREFFECT_BCBDKBAKKGF_OFFSET UNITYSDK_OFFSET(0xDC67DF0)
+#define RPG_CLIENT_CHARACTEREFFECT_BOJLCKAAIBH_OFFSET UNITYSDK_OFFSET(0xDC6B190)
+#define RPG_CLIENT_CHARACTEREFFECT_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC6C230)
+#define RPG_CLIENT_CHARACTEREFFECT_COLIJDNEOGA_OFFSET UNITYSDK_OFFSET(0xDC69910)
+#define RPG_CLIENT_CHARACTEREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0xDC6C000)
+#define RPG_CLIENT_CHARACTEREFFECT_DFHFIOLGHCG_OFFSET UNITYSDK_OFFSET(0xDC6A720)
+#define RPG_CLIENT_CHARACTEREFFECT_DFNADPEPBAC_OFFSET UNITYSDK_OFFSET(0xDC6B260)
+#define RPG_CLIENT_CHARACTEREFFECT_EADKKIMJCHP_OFFSET UNITYSDK_OFFSET(0xDC690F0)
+#define RPG_CLIENT_CHARACTEREFFECT_EEOKHKFAODG_OFFSET UNITYSDK_OFFSET(0xDC68290)
+#define RPG_CLIENT_CHARACTEREFFECT_EIFALGNIKMD_OFFSET UNITYSDK_OFFSET(0xDC6B870)
+#define RPG_CLIENT_CHARACTEREFFECT_EPBBJJFLEKH_OFFSET UNITYSDK_OFFSET(0xDC69710)
+#define RPG_CLIENT_CHARACTEREFFECT_FBCMOBCPADE_OFFSET UNITYSDK_OFFSET(0xDC6A5B0)
+#define RPG_CLIENT_CHARACTEREFFECT_GDFDLOIGMJC_OFFSET UNITYSDK_OFFSET(0xDC669F0)
+#define RPG_CLIENT_CHARACTEREFFECT_GEMLHPHBFAN_OFFSET UNITYSDK_OFFSET(0xDC66E90)
+#define RPG_CLIENT_CHARACTEREFFECT_GETHIGHOUTLINERENDERER2MATDIC_OFFSET UNITYSDK_OFFSET(0xDC66990)
+#define RPG_CLIENT_CHARACTEREFFECT_GET_ALLMESHRENDER_OFFSET UNITYSDK_OFFSET(0xDC6BFF0)
+#define RPG_CLIENT_CHARACTEREFFECT_GET_ARTMODELLOADED_OFFSET UNITYSDK_OFFSET(0xDC6BF40)
+#define RPG_CLIENT_CHARACTEREFFECT_GET_ENABLEHIGHLIGHTOUTLINE_OFFSET UNITYSDK_OFFSET(0xDC6BF10)
+#define RPG_CLIENT_CHARACTEREFFECT_GET_FETCHOWNERTIMESCALE_OFFSET UNITYSDK_OFFSET(0xDC6BF30)
+#define RPG_CLIENT_CHARACTEREFFECT_IAJLJEEICOA_OFFSET UNITYSDK_OFFSET(0xDC67570)
+#define RPG_CLIENT_CHARACTEREFFECT_IAOKJLIPLJP_OFFSET UNITYSDK_OFFSET(0xDC681F0)
+#define RPG_CLIENT_CHARACTEREFFECT_IBIEPFFANMN_OFFSET UNITYSDK_OFFSET(0xDC686F0)
+#define RPG_CLIENT_CHARACTEREFFECT_INHERITSHOWPARTIDFROMORIGINMATERIAL_OFFSET UNITYSDK_OFFSET(0xDC69260)
+#define RPG_CLIENT_CHARACTEREFFECT_IOKFBKHOGMD_OFFSET UNITYSDK_OFFSET(0xDC67A70)
+#define RPG_CLIENT_CHARACTEREFFECT_JAGGEBFPGDK_OFFSET UNITYSDK_OFFSET(0xDC69510)
+#define RPG_CLIENT_CHARACTEREFFECT_KDNADLLOHJP_OFFSET UNITYSDK_OFFSET(0xDC685A0)
+#define RPG_CLIENT_CHARACTEREFFECT_LATETICK_OFFSET UNITYSDK_OFFSET(0xDC6B770)
+#define RPG_CLIENT_CHARACTEREFFECT_MBDPMJCLFHO_OFFSET UNITYSDK_OFFSET(0xDC679D0)
+#define RPG_CLIENT_CHARACTEREFFECT_NILOHOHFLDF_OFFSET UNITYSDK_OFFSET(0xDC68FD0)
+#define RPG_CLIENT_CHARACTEREFFECT_NNBHGMOHLME_OFFSET UNITYSDK_OFFSET(0xDC68840)
+#define RPG_CLIENT_CHARACTEREFFECT_OAKECNENKJB_OFFSET UNITYSDK_OFFSET(0xDC66840)
+#define RPG_CLIENT_CHARACTEREFFECT_OFGEHAAJJNF_OFFSET UNITYSDK_OFFSET(0xDC68A30)
+#define RPG_CLIENT_CHARACTEREFFECT_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xDC6BD80)
+#define RPG_CLIENT_CHARACTEREFFECT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xDC6BCE0)
+#define RPG_CLIENT_CHARACTEREFFECT_ONENABLE_OFFSET UNITYSDK_OFFSET(0xDC6BC40)
+#define RPG_CLIENT_CHARACTEREFFECT_PAJOCGNIGAK_OFFSET UNITYSDK_OFFSET(0xDC6ACF0)
+#define RPG_CLIENT_CHARACTEREFFECT_REFRESHHIGHOUTLINE_OFFSET UNITYSDK_OFFSET(0xDC66E20)
+#define RPG_CLIENT_CHARACTEREFFECT_REFRESHRENDERBATTLESTENCIL_OFFSET UNITYSDK_OFFSET(0xDC66780)
+#define RPG_CLIENT_CHARACTEREFFECT_SETBATTLECHARASTENCIL_OFFSET UNITYSDK_OFFSET(0xDC66700)
+#define RPG_CLIENT_CHARACTEREFFECT_SETENABLEHIGHLIGHTOUTLINE_OFFSET UNITYSDK_OFFSET(0xDC665D0)
+#define RPG_CLIENT_CHARACTEREFFECT_SETEXTRATARGETRENDERS_OFFSET UNITYSDK_OFFSET(0xDC67800)
+#define RPG_CLIENT_CHARACTEREFFECT_SETSHADERSIMULATIONSPEEDENABLE_OFFSET UNITYSDK_OFFSET(0xDC6BAB0)
+#define RPG_CLIENT_CHARACTEREFFECT_SET_ARTMODELLOADED_OFFSET UNITYSDK_OFFSET(0xDC6BF50)
+#define RPG_CLIENT_CHARACTEREFFECT_SET_ENABLEHIGHLIGHTOUTLINE_OFFSET UNITYSDK_OFFSET(0xDC66690)
+#define RPG_CLIENT_CHARACTEREFFECT_SET_FETCHOWNERTIMESCALE_OFFSET UNITYSDK_OFFSET(0xDC6BF20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CharacterEffect_TypeDefinitionIndex = 71715;
+	inline static constexpr unsigned int CharacterEffect_TypeDefinitionIndex = 72926;
 
 	class CharacterEffect : public ::UnityEngine::MonoBehaviour
 	{
@@ -118,162 +118,162 @@ namespace RPG::Client
 		::System::Single KFJHPJGJKOH; // 0x12C
 		static ::System::Collections::Generic::List_1<::UnityEngine::Material*>** StaticGet_ENHACCDNEAG()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Material*>**)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x67350);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Material*>**)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x1D20);
 		}
 
 		static ::System::Int32* StaticGet_IGCLPGGJINP()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BD0);
-		}
-
-		static ::System::Int32* StaticGet_GEFCFOEEFCK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BD4);
-		}
-
-		static ::System::Int32* StaticGet_ABODEMMFCLG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BD8);
-		}
-
-		static ::System::Int32* StaticGet_OLEHEABALOG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BDC);
-		}
-
-		static ::System::Int32* StaticGet_OEDMGHHOPIA()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BE0);
-		}
-
-		static ::System::Int32* StaticGet_JJHLFFJCNBI()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BE4);
-		}
-
-		static ::System::Int32* StaticGet_KDCNLDLPDFF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BE8);
-		}
-
-		static ::System::Int32* StaticGet_FNGOJAKEOFI()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BEC);
-		}
-
-		static ::System::Int32* StaticGet_FJKPOAAOPLJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BF0);
-		}
-
-		static ::System::Int32* StaticGet_LOMMDDDHCNK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BF4);
-		}
-
-		static ::System::Int32* StaticGet_BHIHGNPBDLP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BF8);
-		}
-
-		static ::System::Int32* StaticGet_HILEBEIAKKJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14BFC);
-		}
-
-		static ::System::Int32* StaticGet_IICOCBPHNKJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C00);
-		}
-
-		static ::System::Int32* StaticGet_AOLJMHILLMB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C04);
-		}
-
-		static ::System::Int32* StaticGet_CIKIGLKBALH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C08);
-		}
-
-		static ::System::Int32* StaticGet_LGOPPJIALAK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C0C);
-		}
-
-		static ::System::Int32* StaticGet_NBNHBDLCPHN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C10);
-		}
-
-		static ::System::Int32* StaticGet_KAMKHBFCJCC()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C14);
-		}
-
-		static ::System::Int32* StaticGet_DJIFHOFAGCP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C18);
-		}
-
-		static ::System::Int32* StaticGet_EMPHAJAAJIC()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C1C);
-		}
-
-		static ::System::Int32* StaticGet_GGIBLJMIGKI()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C20);
-		}
-
-		static ::System::Int32* StaticGet_AEMCMCCPEJK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C24);
-		}
-
-		static ::System::Int32* StaticGet_OKIFJGGKIAE()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C28);
-		}
-
-		static ::System::Int32* StaticGet_KGKHKHBCHIN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C2C);
-		}
-
-		static ::System::Int32* StaticGet_ODBMPJHLJLB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C30);
-		}
-
-		static ::System::Int32* StaticGet_IBFAMLBFFFF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C34);
-		}
-
-		static ::System::Int32* StaticGet_GGHDIOAEOMA()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C38);
-		}
-
-		static ::System::Int32* StaticGet_LDNCEBMLLOC()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C3C);
-		}
-
-		static ::System::Int32* StaticGet_MCFKPLLFPBH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C40);
-		}
-
-		static ::System::Int32* StaticGet_KEPMGABJHLB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C44);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xA80);
 		}
 
 		static ::System::Int32* StaticGet_CPFHJMOMBHH()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0x14C48);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xA84);
+		}
+
+		static ::System::Int32* StaticGet_KGKHKHBCHIN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xA88);
+		}
+
+		static ::System::Int32* StaticGet_BHIHGNPBDLP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xA8C);
+		}
+
+		static ::System::Int32* StaticGet_GEFCFOEEFCK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xA90);
+		}
+
+		static ::System::Int32* StaticGet_DJIFHOFAGCP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xA94);
+		}
+
+		static ::System::Int32* StaticGet_HILEBEIAKKJ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xA98);
+		}
+
+		static ::System::Int32* StaticGet_IBFAMLBFFFF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xA9C);
+		}
+
+		static ::System::Int32* StaticGet_AOLJMHILLMB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAA0);
+		}
+
+		static ::System::Int32* StaticGet_OLEHEABALOG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAA4);
+		}
+
+		static ::System::Int32* StaticGet_AEMCMCCPEJK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAA8);
+		}
+
+		static ::System::Int32* StaticGet_KAMKHBFCJCC()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAAC);
+		}
+
+		static ::System::Int32* StaticGet_LDNCEBMLLOC()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAB0);
+		}
+
+		static ::System::Int32* StaticGet_LOMMDDDHCNK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAB4);
+		}
+
+		static ::System::Int32* StaticGet_NBNHBDLCPHN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAB8);
+		}
+
+		static ::System::Int32* StaticGet_EMPHAJAAJIC()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xABC);
+		}
+
+		static ::System::Int32* StaticGet_KDCNLDLPDFF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAC0);
+		}
+
+		static ::System::Int32* StaticGet_ODBMPJHLJLB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAC4);
+		}
+
+		static ::System::Int32* StaticGet_FJKPOAAOPLJ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAC8);
+		}
+
+		static ::System::Int32* StaticGet_MCFKPLLFPBH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xACC);
+		}
+
+		static ::System::Int32* StaticGet_OKIFJGGKIAE()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAD0);
+		}
+
+		static ::System::Int32* StaticGet_ABODEMMFCLG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAD4);
+		}
+
+		static ::System::Int32* StaticGet_CIKIGLKBALH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAD8);
+		}
+
+		static ::System::Int32* StaticGet_JJHLFFJCNBI()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xADC);
+		}
+
+		static ::System::Int32* StaticGet_KEPMGABJHLB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAE0);
+		}
+
+		static ::System::Int32* StaticGet_GGIBLJMIGKI()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAE4);
+		}
+
+		static ::System::Int32* StaticGet_IICOCBPHNKJ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAE8);
+		}
+
+		static ::System::Int32* StaticGet_OEDMGHHOPIA()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAEC);
+		}
+
+		static ::System::Int32* StaticGet_FNGOJAKEOFI()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAF0);
+		}
+
+		static ::System::Int32* StaticGet_LGOPPJIALAK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAF4);
+		}
+
+		static ::System::Int32* StaticGet_GGHDIOAEOMA()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CharacterEffect")->GetStaticField(0xAF8);
 		}
 
 		::System::Void _ctor()

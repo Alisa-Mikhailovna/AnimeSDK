@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class NLOOHFMLFMM;
 
-#define FKLOAACMIGL___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1677A820)
-#define FKLOAACMIGL___C__DISPLAYCLASS22_0___GETORBPANELBYTYPE_B__0_OFFSET UNITYSDK_OFFSET(0x1677B080)
+#define FKLOAACMIGL___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0x172699C0)
+#define FKLOAACMIGL___C__DISPLAYCLASS22_0___GETORBPANELBYTYPE_B__0_OFFSET UNITYSDK_OFFSET(0x1726A220)
 
-inline static constexpr unsigned int FKLOAACMIGL___c__DisplayClass22_0_TypeDefinitionIndex = 74363;
+inline static constexpr unsigned int FKLOAACMIGL___c__DisplayClass22_0_TypeDefinitionIndex = 75573;
 
 	class FKLOAACMIGL___c__DisplayClass22_0 : public ::System::Object
 	{

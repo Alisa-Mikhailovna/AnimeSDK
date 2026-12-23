@@ -4,10 +4,10 @@
 namespace RPG::Client::ActivityMarble { class MarbleTeamSelection; }
 namespace RPG::Client::PetMarble { class IPetMarbleData; }
 
-#define DLANPNGEOJK_COMPARE_OFFSET UNITYSDK_OFFSET(0x105FFC70)
-#define DLANPNGEOJK_CTOR_OFFSET UNITYSDK_OFFSET(0x105FFC60)
+#define DLANPNGEOJK_COMPARE_OFFSET UNITYSDK_OFFSET(0x11663410)
+#define DLANPNGEOJK_CTOR_OFFSET UNITYSDK_OFFSET(0x11663400)
 
-inline static constexpr unsigned int DLANPNGEOJK_TypeDefinitionIndex = 76841;
+inline static constexpr unsigned int DLANPNGEOJK_TypeDefinitionIndex = 78085;
 
 	class DLANPNGEOJK : public ::System::Object
 	{

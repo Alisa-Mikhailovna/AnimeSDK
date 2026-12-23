@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Xml/Serialization/XmlTypeMapMember.h"
 
-#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERNAMESPACES_CTOR_OFFSET UNITYSDK_OFFSET(0x201C0890)
+#define SYSTEM_XML_SERIALIZATION_XMLTYPEMAPMEMBERNAMESPACES_CTOR_OFFSET UNITYSDK_OFFSET(0x210BBD30)
 
 namespace System::Xml::Serialization
 {

@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PipelineQueryType_TypeDefinitionIndex = 38461;
+	inline static constexpr unsigned int PipelineQueryType_TypeDefinitionIndex = 39121;
 
 	enum class PipelineQueryType : ::System::Int32
 	{

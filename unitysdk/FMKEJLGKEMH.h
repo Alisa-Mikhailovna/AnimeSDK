@@ -6,20 +6,20 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FMKEJLGKEMH_AGJLAGMJPFP_OFFSET UNITYSDK_OFFSET(0x167D1040)
-#define FMKEJLGKEMH_CTOR_OFFSET UNITYSDK_OFFSET(0x167D1030)
-#define FMKEJLGKEMH_EDEOEMBDFCM_OFFSET UNITYSDK_OFFSET(0x167D0FB0)
-#define FMKEJLGKEMH_FCGFPHKDEBI_OFFSET UNITYSDK_OFFSET(0x167D1300)
-#define FMKEJLGKEMH_FEPHIMHEDGL_OFFSET UNITYSDK_OFFSET(0x167D10C0)
-#define FMKEJLGKEMH_OLPALFOGMBF_OFFSET UNITYSDK_OFFSET(0x167D11E0)
+#define FMKEJLGKEMH_AGJLAGMJPFP_OFFSET UNITYSDK_OFFSET(0x172C7480)
+#define FMKEJLGKEMH_CTOR_OFFSET UNITYSDK_OFFSET(0x172C7470)
+#define FMKEJLGKEMH_EDEOEMBDFCM_OFFSET UNITYSDK_OFFSET(0x172C73F0)
+#define FMKEJLGKEMH_FCGFPHKDEBI_OFFSET UNITYSDK_OFFSET(0x172C7740)
+#define FMKEJLGKEMH_FEPHIMHEDGL_OFFSET UNITYSDK_OFFSET(0x172C7500)
+#define FMKEJLGKEMH_OLPALFOGMBF_OFFSET UNITYSDK_OFFSET(0x172C7620)
 
-inline static constexpr unsigned int FMKEJLGKEMH_TypeDefinitionIndex = 67084;
+inline static constexpr unsigned int FMKEJLGKEMH_TypeDefinitionIndex = 68276;
 
 	class FMKEJLGKEMH : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::FMKEJLGKEMH*>* EGGCADJJJOD; // 0x10
-		::System::String* NHALJPDONCP; // 0x18
+		::System::String* NHALJPDONCP; // 0x10
+		::System::Collections::Generic::List_1<::FMKEJLGKEMH*>* EGGCADJJJOD; // 0x18
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* JOFJEIFLGBP; // 0x20
 		::System::String* NGPMDMBFNKA; // 0x28
 		::System::Void _ctor()

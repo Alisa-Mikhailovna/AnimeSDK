@@ -8,13 +8,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerSound; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRIGGERSOUND_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE70BD0)
-#define RPG_GAMECORE_TRIGGERSOUND_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE70BE0)
-#define RPG_GAMECORE_TRIGGERSOUND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE70A20)
+#define RPG_GAMECORE_TRIGGERSOUND_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD1A990)
+#define RPG_GAMECORE_TRIGGERSOUND_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD1A9A0)
+#define RPG_GAMECORE_TRIGGERSOUND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD1A7E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerSound_TypeDefinitionIndex = 20945;
+	inline static constexpr unsigned int TriggerSound_TypeDefinitionIndex = 21592;
 
 	class TriggerSound : public ::RPG::GameCore::TaskConfig
 	{

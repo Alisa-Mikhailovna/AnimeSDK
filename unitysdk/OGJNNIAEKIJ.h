@@ -6,10 +6,10 @@ class KJAMNOGFAMJ;
 namespace RPG::Client { class RogueBuffInfo; }
 namespace RPG::Client { class RogueFormulaInfo; }
 
-#define OGJNNIAEKIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC7133C0)
-#define OGJNNIAEKIJ_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xC7133E0)
+#define OGJNNIAEKIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCF39E30)
+#define OGJNNIAEKIJ_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xCF39E50)
 
-inline static constexpr unsigned int OGJNNIAEKIJ_TypeDefinitionIndex = 69019;
+inline static constexpr unsigned int OGJNNIAEKIJ_TypeDefinitionIndex = 70220;
 
 	class OGJNNIAEKIJ : public ::KOJHMGMKDPJ
 	{

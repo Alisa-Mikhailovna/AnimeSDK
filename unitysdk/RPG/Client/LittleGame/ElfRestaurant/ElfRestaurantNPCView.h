@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/LittleGame/ElfRestaurant/ElfRestaurantView.h"
 
-#define RPG_CLIENT_LITTLEGAME_ELFRESTAURANT_ELFRESTAURANTNPCVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDE98790)
+#define RPG_CLIENT_LITTLEGAME_ELFRESTAURANT_ELFRESTAURANTNPCVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE8567E0)
 
 namespace RPG::Client::LittleGame::ElfRestaurant
 {
-	inline static constexpr unsigned int ElfRestaurantNPCView_TypeDefinitionIndex = 79614;
+	inline static constexpr unsigned int ElfRestaurantNPCView_TypeDefinitionIndex = 80859;
 
 	class ElfRestaurantNPCView : public ::RPG::Client::LittleGame::ElfRestaurant::ElfRestaurantView
 	{

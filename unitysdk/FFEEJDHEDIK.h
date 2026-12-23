@@ -6,21 +6,21 @@ namespace RPG::GameCore { class AdvChaseBailu; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FFEEJDHEDIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1664EC70)
-#define FFEEJDHEDIK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1664EC80)
-#define FFEEJDHEDIK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1664ED30)
-#define FFEEJDHEDIK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1664ECF0)
-#define FFEEJDHEDIK_TICK_OFFSET UNITYSDK_OFFSET(0x1664F170)
+#define FFEEJDHEDIK_CTOR_OFFSET UNITYSDK_OFFSET(0x17177F40)
+#define FFEEJDHEDIK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17177F50)
+#define FFEEJDHEDIK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17178000)
+#define FFEEJDHEDIK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17177FC0)
+#define FFEEJDHEDIK_TICK_OFFSET UNITYSDK_OFFSET(0x17178450)
 
-inline static constexpr unsigned int FFEEJDHEDIK_TypeDefinitionIndex = 53448;
+inline static constexpr unsigned int FFEEJDHEDIK_TypeDefinitionIndex = 54561;
 
 	class FFEEJDHEDIK : public ::GELIALJDFBL
 	{
 	public:
-		::AKGKDDMPGPA* KCAPNKMBOBO; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::RPG::GameCore::AdvChaseBailu* OFKGLJOAMLD; // 0x28
-		::RPG::GameCore::GameEntity* ILAJEHHAPBD; // 0x30
+		::RPG::GameCore::GameEntity* ILAJEHHAPBD; // 0x18
+		::RPG::GameCore::AdvChaseBailu* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::AKGKDDMPGPA* KCAPNKMBOBO; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdvChaseBailu* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AdvChaseBailu*))((::PBYTE)hIl2Cpp + FFEEJDHEDIK_CTOR_OFFSET))(this, a1, a2);

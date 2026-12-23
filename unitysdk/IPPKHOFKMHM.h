@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IPPKHOFKMHM_TypeDefinitionIndex = 35293;
+inline static constexpr unsigned int IPPKHOFKMHM_TypeDefinitionIndex = 36051;
 
 	enum class IPPKHOFKMHM : ::System::Int32
 	{

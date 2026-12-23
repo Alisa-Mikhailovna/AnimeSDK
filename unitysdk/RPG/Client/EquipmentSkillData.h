@@ -9,21 +9,21 @@ namespace RPG::GameCore { class EquipmentSkillRow; }
 namespace System { class String; }
 namespace System::Runtime::CompilerServices { template <typename T1, typename T2> class ConditionalWeakTable_2; }
 
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xD7DCB80)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD7DC880)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_GETDATA_OFFSET UNITYSDK_OFFSET(0xD7DAEA0)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_ABILITYNAME_OFFSET UNITYSDK_OFFSET(0xD7DCB50)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_ABILITYPROPERTY_OFFSET UNITYSDK_OFFSET(0xD7DCB70)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0xD7DCB40)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0xD7DCB60)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_SKILLDESC_OFFSET UNITYSDK_OFFSET(0xD7DCB30)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_SKILLID_OFFSET UNITYSDK_OFFSET(0xD7DCB10)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_SKILLNAME_OFFSET UNITYSDK_OFFSET(0xD7DCB20)
-#define RPG_CLIENT_EQUIPMENTSKILLDATA__CREATEDATA_OFFSET UNITYSDK_OFFSET(0xD7DCA90)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xE173CF0)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE1739F0)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_GETDATA_OFFSET UNITYSDK_OFFSET(0xE171E80)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_ABILITYNAME_OFFSET UNITYSDK_OFFSET(0xE173CC0)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_ABILITYPROPERTY_OFFSET UNITYSDK_OFFSET(0xE173CE0)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0xE173CB0)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0xE173CD0)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_SKILLDESC_OFFSET UNITYSDK_OFFSET(0xE173CA0)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_SKILLID_OFFSET UNITYSDK_OFFSET(0xE173C80)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA_GET_SKILLNAME_OFFSET UNITYSDK_OFFSET(0xE173C90)
+#define RPG_CLIENT_EQUIPMENTSKILLDATA__CREATEDATA_OFFSET UNITYSDK_OFFSET(0xE173C00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EquipmentSkillData_TypeDefinitionIndex = 67602;
+	inline static constexpr unsigned int EquipmentSkillData_TypeDefinitionIndex = 68794;
 
 	class EquipmentSkillData : public ::System::Object
 	{
@@ -31,13 +31,13 @@ namespace RPG::Client
 		::System::String* _AbilityName_k__BackingField; // 0x10
 		::Il2CppArray<::RPG::GameCore::FixPoint>* _ParamList_k__BackingField; // 0x18
 		::Il2CppArray<::RPG::GameCore::AvatarPropertyValue*>* _AbilityProperty_k__BackingField; // 0x20
-		::System::UInt32 _Level_k__BackingField; // 0x28
-		::System::UInt32 _SkillID_k__BackingField; // 0x2C
-		::RPG::Client::TextID _SkillName_k__BackingField; // 0x30
-		::RPG::Client::TextID _SkillDesc_k__BackingField; // 0x40
+		::RPG::Client::TextID _SkillName_k__BackingField; // 0x28
+		::RPG::Client::TextID _SkillDesc_k__BackingField; // 0x38
+		::System::UInt32 _SkillID_k__BackingField; // 0x48
+		::System::UInt32 _Level_k__BackingField; // 0x4C
 		static ::System::Runtime::CompilerServices::ConditionalWeakTable_2<::RPG::GameCore::EquipmentSkillRow*, ::RPG::Client::EquipmentSkillData*>** StaticGet__Cache()
 		{
-			return (::System::Runtime::CompilerServices::ConditionalWeakTable_2<::RPG::GameCore::EquipmentSkillRow*, ::RPG::Client::EquipmentSkillData*>**)UnitySDK::FromName("RPG.Client", "EquipmentSkillData")->GetStaticField(0x4D0A0);
+			return (::System::Runtime::CompilerServices::ConditionalWeakTable_2<::RPG::GameCore::EquipmentSkillRow*, ::RPG::Client::EquipmentSkillData*>**)UnitySDK::FromName("RPG.Client", "EquipmentSkillData")->GetStaticField(0x4FC60);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::EquipmentSkillRow* a1)

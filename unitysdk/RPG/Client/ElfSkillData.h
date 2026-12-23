@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ELFSKILLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD7ABC90)
+#define RPG_CLIENT_ELFSKILLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE142CA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfSkillData_TypeDefinitionIndex = 65192;
+	inline static constexpr unsigned int ElfSkillData_TypeDefinitionIndex = 66376;
 
 	class ElfSkillData : public ::System::Object
 	{

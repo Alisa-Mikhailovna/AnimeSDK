@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EABCFKBADGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF3FC0)
+#define EABCFKBADGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA63EA0)
 
-inline static constexpr unsigned int EABCFKBADGP_TypeDefinitionIndex = 44757;
+inline static constexpr unsigned int EABCFKBADGP_TypeDefinitionIndex = 45454;
 
 	class EABCFKBADGP : public ::System::Object
 	{

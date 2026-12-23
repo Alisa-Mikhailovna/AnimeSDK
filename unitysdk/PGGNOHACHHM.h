@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_IsPVE; }
 
-#define PGGNOHACHHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96E680)
-#define PGGNOHACHHM_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D96E6A0)
+#define PGGNOHACHHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B1F60)
+#define PGGNOHACHHM_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E7B1F80)
 
-inline static constexpr unsigned int PGGNOHACHHM_TypeDefinitionIndex = 37279;
+inline static constexpr unsigned int PGGNOHACHHM_TypeDefinitionIndex = 37939;
 
 	class PGGNOHACHHM : public ::HHOHBHGLHHF
 	{

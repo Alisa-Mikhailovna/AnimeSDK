@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class ChangeMonsterUIDisplay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFEICGEJNLL_CTOR_OFFSET UNITYSDK_OFFSET(0x16E7B1B0)
-#define IFEICGEJNLL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E7B1E0)
+#define IFEICGEJNLL_CTOR_OFFSET UNITYSDK_OFFSET(0x17A084E0)
+#define IFEICGEJNLL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A08510)
 
-inline static constexpr unsigned int IFEICGEJNLL_TypeDefinitionIndex = 56100;
+inline static constexpr unsigned int IFEICGEJNLL_TypeDefinitionIndex = 57229;
 
 	class IFEICGEJNLL : public ::ODDAPNFHBCN
 	{

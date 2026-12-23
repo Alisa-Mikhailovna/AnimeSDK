@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/BattleGamePhase.h"
 namespace RPG::Client { class BattleGamePhaseInitParams; }
 
-#define EBIEELNHAHL_CTOR_OFFSET UNITYSDK_OFFSET(0x13AAA270)
+#define EBIEELNHAHL_CTOR_OFFSET UNITYSDK_OFFSET(0x14B31F40)
 
-inline static constexpr unsigned int EBIEELNHAHL_TypeDefinitionIndex = 73105;
+inline static constexpr unsigned int EBIEELNHAHL_TypeDefinitionIndex = 74316;
 
 	class EBIEELNHAHL : public ::RPG::Client::BattleGamePhase
 	{

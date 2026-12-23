@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattleTeamInfoUltraSkillItemViewModel_TypeDefinitionIndex = 83755;
+	inline static constexpr unsigned int IFateRinBattleTeamInfoUltraSkillItemViewModel_TypeDefinitionIndex = 85682;
 
 	class IFateRinBattleTeamInfoUltraSkillItemViewModel
 	{

@@ -4,18 +4,18 @@
 class FLIPLAHLMKM;
 namespace System { class Object; }
 
-#define FLIPLAHLMKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6C4050)
-#define FLIPLAHLMKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C4090)
-#define FLIPLAHLMKM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F6C40A0)
+#define FLIPLAHLMKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20595D70)
+#define FLIPLAHLMKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20595DB0)
+#define FLIPLAHLMKM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20595DC0)
 
-inline static constexpr unsigned int FLIPLAHLMKM___c_TypeDefinitionIndex = 28934;
+inline static constexpr unsigned int FLIPLAHLMKM___c_TypeDefinitionIndex = 29694;
 
 	class FLIPLAHLMKM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4ADC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57800);
 		}
 
 		static ::System::Void _cctor()

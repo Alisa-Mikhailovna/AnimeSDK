@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SkillRangeConfig; }
 
-#define RPG_GAMECORE_SKILLRANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED01D80)
-#define RPG_GAMECORE_SKILLRANGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED01C50)
+#define RPG_GAMECORE_SKILLRANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC497C0)
+#define RPG_GAMECORE_SKILLRANGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC49690)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillRangeConfig_TypeDefinitionIndex = 17675;
+	inline static constexpr unsigned int SkillRangeConfig_TypeDefinitionIndex = 18295;
 
 	class SkillRangeConfig : public ::RPG::GameCore::JsonConfig
 	{

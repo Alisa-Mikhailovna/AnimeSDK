@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IFateGameMasterInfoMirrorItem_TypeDefinitionIndex = 65545;
+	inline static constexpr unsigned int IFateGameMasterInfoMirrorItem_TypeDefinitionIndex = 66733;
 
 	class IFateGameMasterInfoMirrorItem
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectAudioMuteReason_TypeDefinitionIndex = 71998;
+	inline static constexpr unsigned int MonoEffectAudioMuteReason_TypeDefinitionIndex = 73211;
 
 	enum class MonoEffectAudioMuteReason : ::System::Int32
 	{

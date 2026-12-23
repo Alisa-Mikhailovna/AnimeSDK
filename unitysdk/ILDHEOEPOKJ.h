@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DefineDynamicString; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILDHEOEPOKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1747DDB0)
-#define ILDHEOEPOKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1747DDE0)
+#define ILDHEOEPOKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE51B50)
+#define ILDHEOEPOKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE51B80)
 
-inline static constexpr unsigned int ILDHEOEPOKJ_TypeDefinitionIndex = 56172;
+inline static constexpr unsigned int ILDHEOEPOKJ_TypeDefinitionIndex = 57301;
 
 	class ILDHEOEPOKJ
 	{

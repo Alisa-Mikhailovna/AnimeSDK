@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightHandBookRewardRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTHANDBOOKREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93DDF0)
-#define RPG_GAMECORE_GRIDFIGHTHANDBOOKREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E93DCA0)
+#define RPG_GAMECORE_GRIDFIGHTHANDBOOKREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CE000)
+#define RPG_GAMECORE_GRIDFIGHTHANDBOOKREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7CDEB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightHandBookRewardRow_TypeDefinitionIndex = 13684;
+	inline static constexpr unsigned int GridFightHandBookRewardRow_TypeDefinitionIndex = 14050;
 
 	class GridFightHandBookRewardRow : public ::System::Object
 	{

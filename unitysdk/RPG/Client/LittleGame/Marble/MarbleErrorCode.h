@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Marble
 {
-	inline static constexpr unsigned int MarbleErrorCode_TypeDefinitionIndex = 44031;
+	inline static constexpr unsigned int MarbleErrorCode_TypeDefinitionIndex = 44689;
 
 	enum class MarbleErrorCode : ::System::Int32
 	{

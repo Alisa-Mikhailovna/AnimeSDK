@@ -5,7 +5,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SensorEvents_TypeDefinitionIndex = 37678;
+	inline static constexpr unsigned int B2SensorEvents_TypeDefinitionIndex = 38338;
 
 	struct alignas(8) B2SensorEvents
 	{

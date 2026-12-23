@@ -1,0 +1,20 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define IPOPGAAKKAD_EMGINEOCPPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6AD630)
+
+inline static constexpr unsigned int IPOPGAAKKAD_EMGINEOCPPJ_TypeDefinitionIndex = 38893;
+
+	class IPOPGAAKKAD_EMGINEOCPPJ : public ::System::Object
+	{
+	public:
+		::System::Int32 ANHEOHPNKKC; // 0x10
+		::System::UInt32 FCFGHOHHJLE; // 0x14
+		::System::Int32 BLKOJCABBJO; // 0x18
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IPOPGAAKKAD_EMGINEOCPPJ_CTOR_OFFSET))(this);
+		}
+
+	};

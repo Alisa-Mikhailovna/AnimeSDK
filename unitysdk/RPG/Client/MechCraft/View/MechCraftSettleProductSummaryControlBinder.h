@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/MechCraft/View/MechCraftBinderBase.h"
 namespace RPG::Client { class LocalizedText; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEPRODUCTSUMMARYCONTROLBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0xE0F3F50)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEPRODUCTSUMMARYCONTROLBINDER_GET_TEXTNAME_OFFSET UNITYSDK_OFFSET(0xE0F3E90)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEPRODUCTSUMMARYCONTROLBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0xEA78630)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEPRODUCTSUMMARYCONTROLBINDER_GET_TEXTNAME_OFFSET UNITYSDK_OFFSET(0xEA78570)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftSettleProductSummaryControlBinder_TypeDefinitionIndex = 82823;
+	inline static constexpr unsigned int MechCraftSettleProductSummaryControlBinder_TypeDefinitionIndex = 84731;
 
 	class MechCraftSettleProductSummaryControlBinder : public ::RPG::Client::MechCraft::View::MechCraftBinderBase
 	{

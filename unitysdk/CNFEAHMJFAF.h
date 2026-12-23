@@ -4,9 +4,9 @@
 class GCFPDEHADKC;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CNFEAHMJFAF_CTOR_OFFSET UNITYSDK_OFFSET(0xE5E4BA0)
+#define CNFEAHMJFAF_CTOR_OFFSET UNITYSDK_OFFSET(0xEFEF100)
 
-inline static constexpr unsigned int CNFEAHMJFAF_TypeDefinitionIndex = 75861;
+inline static constexpr unsigned int CNFEAHMJFAF_TypeDefinitionIndex = 77092;
 
 	class CNFEAHMJFAF : public ::System::Object
 	{

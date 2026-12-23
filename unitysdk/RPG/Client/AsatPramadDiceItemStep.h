@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AsatPramadDiceItemStep_TypeDefinitionIndex = 68792;
+	inline static constexpr unsigned int AsatPramadDiceItemStep_TypeDefinitionIndex = 69993;
 
 	enum class AsatPramadDiceItemStep : ::System::Int32
 	{

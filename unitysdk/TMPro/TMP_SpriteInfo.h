@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_SpriteInfo_TypeDefinitionIndex = 45760;
+	inline static constexpr unsigned int TMP_SpriteInfo_TypeDefinitionIndex = 46588;
 
 	struct alignas(4) TMP_SpriteInfo
 	{

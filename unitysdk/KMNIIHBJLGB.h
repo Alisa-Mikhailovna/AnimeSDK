@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KMNIIHBJLGB_TypeDefinitionIndex = 84901;
+inline static constexpr unsigned int KMNIIHBJLGB_TypeDefinitionIndex = 87573;
 
 	class KMNIIHBJLGB
 	{

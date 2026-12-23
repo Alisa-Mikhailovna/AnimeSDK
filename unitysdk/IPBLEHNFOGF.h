@@ -5,10 +5,10 @@
 namespace RPG::Client { class SwordTrainingStatusChangeInfo; }
 namespace RPG::GameCore { class SwordTrainingEffectRow; }
 
-#define IPBLEHNFOGF_BOEPEMKFPDH_OFFSET UNITYSDK_OFFSET(0xB851A90)
-#define IPBLEHNFOGF_CTOR_OFFSET UNITYSDK_OFFSET(0xB851A80)
+#define IPBLEHNFOGF_BOEPEMKFPDH_OFFSET UNITYSDK_OFFSET(0xBF23970)
+#define IPBLEHNFOGF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF23960)
 
-inline static constexpr unsigned int IPBLEHNFOGF_TypeDefinitionIndex = 77346;
+inline static constexpr unsigned int IPBLEHNFOGF_TypeDefinitionIndex = 78590;
 
 	class IPBLEHNFOGF : public ::BNAIELOHEFF
 	{

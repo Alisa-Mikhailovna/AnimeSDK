@@ -6,24 +6,24 @@ class AFMMIMLKEDK;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define AFMMIMLKEDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE60A10)
-#define AFMMIMLKEDK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE60650)
+#define AFMMIMLKEDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC9AF0)
+#define AFMMIMLKEDK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC9730)
 
-inline static constexpr unsigned int AFMMIMLKEDK_TypeDefinitionIndex = 12035;
+inline static constexpr unsigned int AFMMIMLKEDK_TypeDefinitionIndex = 12398;
 
 	class AFMMIMLKEDK : public ::System::Object
 	{
 	public:
 		::System::String* GNHGAOHCDNK; // 0x10
-		::Il2CppArray<::System::UInt32>* PNEPAFOAEJD; // 0x18
-		::Il2CppArray<::System::UInt32>* MGHLJNKMDJJ; // 0x20
-		::Il2CppArray<::System::UInt32>* IEFAOJFMIJB; // 0x28
-		::System::String* CDDCLPHPKNC; // 0x30
-		::System::Boolean DFKJCMCDMEI; // 0x38
+		::Il2CppArray<::System::UInt32>* IEFAOJFMIJB; // 0x18
+		::System::String* CDDCLPHPKNC; // 0x20
+		::Il2CppArray<::System::UInt32>* MGHLJNKMDJJ; // 0x28
+		::Il2CppArray<::System::UInt32>* PNEPAFOAEJD; // 0x30
+		::System::UInt32 KHIJNANHBFB; // 0x38
+		::System::UInt32 GDBJDAOOCOH; // 0x3C
+		::System::Boolean DFKJCMCDMEI; // 0x40
 		::System::Byte _padding0[0x3];
-		::System::UInt32 KHIJNANHBFB; // 0x3C
-		::System::UInt32 PHFMCACHFIJ; // 0x40
-		::System::UInt32 GDBJDAOOCOH; // 0x44
+		::System::UInt32 PHFMCACHFIJ; // 0x44
 		::RPG::Client::TextID OENAMINOLLF; // 0x48
 		::System::Void _ctor()
 		{

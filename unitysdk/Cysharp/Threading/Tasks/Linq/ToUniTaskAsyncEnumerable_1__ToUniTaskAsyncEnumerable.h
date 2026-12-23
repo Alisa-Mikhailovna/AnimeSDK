@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToUniTaskAsyncEnumerable_1__ToUniTaskAsyncEnumerable_TypeDefinitionIndex = 46732;
+	inline static constexpr unsigned int ToUniTaskAsyncEnumerable_1__ToUniTaskAsyncEnumerable_TypeDefinitionIndex = 47560;
 
 	template <typename T>
 	class ToUniTaskAsyncEnumerable_1__ToUniTaskAsyncEnumerable : public ::System::Object

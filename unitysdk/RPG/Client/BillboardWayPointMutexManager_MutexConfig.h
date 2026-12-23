@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Billboard { class BillboardIdentifier; }
 
-#define RPG_CLIENT_BILLBOARDWAYPOINTMUTEXMANAGER_MUTEXCONFIG_CTOR_1_OFFSET UNITYSDK_OFFSET(0xD1EAD40)
-#define RPG_CLIENT_BILLBOARDWAYPOINTMUTEXMANAGER_MUTEXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD1EA010)
+#define RPG_CLIENT_BILLBOARDWAYPOINTMUTEXMANAGER_MUTEXCONFIG_CTOR_1_OFFSET UNITYSDK_OFFSET(0xDB20670)
+#define RPG_CLIENT_BILLBOARDWAYPOINTMUTEXMANAGER_MUTEXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDB1F940)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BillboardWayPointMutexManager_MutexConfig_TypeDefinitionIndex = 61790;
+	inline static constexpr unsigned int BillboardWayPointMutexManager_MutexConfig_TypeDefinitionIndex = 62944;
 
 	class BillboardWayPointMutexManager_MutexConfig : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GEDMHFPPBHN;
 
-#define DMOJAEDFBID___C__DISPLAYCLASS81_0_CTOR_OFFSET UNITYSDK_OFFSET(0x10C3B690)
-#define DMOJAEDFBID___C__DISPLAYCLASS81_0___PRUNEITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x10C3B6A0)
+#define DMOJAEDFBID___C__DISPLAYCLASS81_0_CTOR_OFFSET UNITYSDK_OFFSET(0x11CD0FC0)
+#define DMOJAEDFBID___C__DISPLAYCLASS81_0___PRUNEITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x11CD17A0)
 
-inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass81_0_TypeDefinitionIndex = 73301;
+inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass81_0_TypeDefinitionIndex = 74512;
 
 	class DMOJAEDFBID___c__DisplayClass81_0 : public ::System::Object
 	{

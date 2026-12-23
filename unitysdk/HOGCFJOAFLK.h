@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchTimeRewindStrikeSource; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOGCFJOAFLK_CTOR_OFFSET UNITYSDK_OFFSET(0x16D55AD0)
-#define HOGCFJOAFLK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D55B40)
+#define HOGCFJOAFLK_CTOR_OFFSET UNITYSDK_OFFSET(0x17896B60)
+#define HOGCFJOAFLK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17896BD0)
 
-inline static constexpr unsigned int HOGCFJOAFLK_TypeDefinitionIndex = 60373;
+inline static constexpr unsigned int HOGCFJOAFLK_TypeDefinitionIndex = 61509;
 
 	class HOGCFJOAFLK
 	{

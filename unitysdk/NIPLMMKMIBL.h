@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NIPLMMKMIBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC4EA2A0)
+#define NIPLMMKMIBL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC974A0)
 
-inline static constexpr unsigned int NIPLMMKMIBL_TypeDefinitionIndex = 80284;
+inline static constexpr unsigned int NIPLMMKMIBL_TypeDefinitionIndex = 81865;
 
 	class NIPLMMKMIBL : public ::System::Object
 	{

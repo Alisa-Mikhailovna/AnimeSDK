@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HipplenHintWeightConfig; }
 namespace RPG::GameCore { class HipplenRequireStatGrade; }
 
-#define RPG_GAMECORE_HIPPLENHINTWEIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E980150)
-#define RPG_GAMECORE_HIPPLENHINTWEIGHTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97FFC0)
+#define RPG_GAMECORE_HIPPLENHINTWEIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F859B80)
+#define RPG_GAMECORE_HIPPLENHINTWEIGHTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8599F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenHintWeightConfig_TypeDefinitionIndex = 16955;
+	inline static constexpr unsigned int HipplenHintWeightConfig_TypeDefinitionIndex = 17570;
 
 	class HipplenHintWeightConfig : public ::RPG::GameCore::JsonConfig
 	{

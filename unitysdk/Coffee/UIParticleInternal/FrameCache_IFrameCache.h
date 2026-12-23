@@ -3,7 +3,7 @@
 
 namespace Coffee::UIParticleInternal
 {
-	inline static constexpr unsigned int FrameCache_IFrameCache_TypeDefinitionIndex = 40844;
+	inline static constexpr unsigned int FrameCache_IFrameCache_TypeDefinitionIndex = 41503;
 
 	class FrameCache_IFrameCache
 	{

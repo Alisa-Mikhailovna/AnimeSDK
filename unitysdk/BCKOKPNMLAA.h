@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCurrentTextLanguage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BCKOKPNMLAA_CTOR_OFFSET UNITYSDK_OFFSET(0x170A8020)
-#define BCKOKPNMLAA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170A8050)
+#define BCKOKPNMLAA_CTOR_OFFSET UNITYSDK_OFFSET(0xBB10A30)
+#define BCKOKPNMLAA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB10A60)
 
-inline static constexpr unsigned int BCKOKPNMLAA_TypeDefinitionIndex = 53703;
+inline static constexpr unsigned int BCKOKPNMLAA_TypeDefinitionIndex = 54831;
 
 	class BCKOKPNMLAA
 	{

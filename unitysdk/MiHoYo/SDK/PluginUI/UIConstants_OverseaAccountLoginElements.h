@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaAccountLoginElements_TypeDefinitionIndex = 47880;
+	inline static constexpr unsigned int UIConstants_OverseaAccountLoginElements_TypeDefinitionIndex = 48723;
 
 	class UIConstants_OverseaAccountLoginElements : public ::System::Object
 	{
@@ -22,6 +22,7 @@ namespace MiHoYo::SDK::PluginUI
 		// static const ::System::String* GAME_CENTER_LOGIN_BUTTON; // 0x0
 		// static const ::System::String* APPLE_LOGIN_BUTTON; // 0x0
 		// static const ::System::String* HOYOLAB_LOGIN_BUTTON; // 0x0
+		// static const ::System::String* DISCORD_LOGIN_BUTTON; // 0x0
 		// static const ::System::String* LOGIN_BUTTON; // 0x0
 		// static const ::System::String* TEST_TIPS; // 0x0
 	};

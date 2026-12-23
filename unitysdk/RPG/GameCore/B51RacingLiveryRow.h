@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class B51RacingLiveryRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_B51RACINGLIVERYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E654A40)
-#define RPG_GAMECORE_B51RACINGLIVERYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E654830)
+#define RPG_GAMECORE_B51RACINGLIVERYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EF2E0)
+#define RPG_GAMECORE_B51RACINGLIVERYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4EF0D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int B51RacingLiveryRow_TypeDefinitionIndex = 10968;
+	inline static constexpr unsigned int B51RacingLiveryRow_TypeDefinitionIndex = 11260;
 
 	class B51RacingLiveryRow : public ::System::Object
 	{

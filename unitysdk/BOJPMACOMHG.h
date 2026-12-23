@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BOJPMACOMHG_TypeDefinitionIndex = 29402;
+inline static constexpr unsigned int BOJPMACOMHG_TypeDefinitionIndex = 30162;
 
 	enum class BOJPMACOMHG : ::System::Int32
 	{

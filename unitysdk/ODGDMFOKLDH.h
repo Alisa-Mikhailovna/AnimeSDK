@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowExpandElationItem; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ODGDMFOKLDH_CTOR_OFFSET UNITYSDK_OFFSET(0xC699100)
-#define ODGDMFOKLDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC699130)
+#define ODGDMFOKLDH_CTOR_OFFSET UNITYSDK_OFFSET(0xCEB65A0)
+#define ODGDMFOKLDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCEB65D0)
 
-inline static constexpr unsigned int ODGDMFOKLDH_TypeDefinitionIndex = 57673;
+inline static constexpr unsigned int ODGDMFOKLDH_TypeDefinitionIndex = 58804;
 
 	class ODGDMFOKLDH
 	{

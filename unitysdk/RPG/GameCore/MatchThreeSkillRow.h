@@ -6,24 +6,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeSkillRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREESKILLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA75A80)
-#define RPG_GAMECORE_MATCHTHREESKILLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA75790)
+#define RPG_GAMECORE_MATCHTHREESKILLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F91FEE0)
+#define RPG_GAMECORE_MATCHTHREESKILLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F91FBF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeSkillRow_TypeDefinitionIndex = 11962;
+	inline static constexpr unsigned int MatchThreeSkillRow_TypeDefinitionIndex = 12325;
 
 	class MatchThreeSkillRow : public ::System::Object
 	{
 	public:
-		::System::String* SkillChargedImg; // 0x10
-		::System::String* DescFigure; // 0x18
+		::System::String* DescFigure; // 0x10
+		::System::String* SkillUnchangedImg; // 0x18
 		::System::String* BirdSkillTrailEffectPath; // 0x20
 		::System::String* SkillJson; // 0x28
-		::System::String* SkillUnchangedImg; // 0x30
-		::System::UInt32 SkillID; // 0x38
-		::System::UInt32 VideoID; // 0x3C
-		::RPG::Client::TextID Desc; // 0x40
+		::System::String* SkillChargedImg; // 0x30
+		::RPG::Client::TextID Desc; // 0x38
+		::System::UInt32 SkillID; // 0x48
+		::System::UInt32 VideoID; // 0x4C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MATCHTHREESKILLROW_CTOR_OFFSET))(this);

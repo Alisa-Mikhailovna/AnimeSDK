@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierAddReason_TypeDefinitionIndex = 57041;
+	inline static constexpr unsigned int ModifierAddReason_TypeDefinitionIndex = 58171;
 
 	enum class ModifierAddReason : ::System::Int32
 	{

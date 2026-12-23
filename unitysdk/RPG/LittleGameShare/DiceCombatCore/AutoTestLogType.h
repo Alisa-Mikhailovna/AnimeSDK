@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int AutoTestLogType_TypeDefinitionIndex = 37192;
+	inline static constexpr unsigned int AutoTestLogType_TypeDefinitionIndex = 37852;
 
 	enum class AutoTestLogType : ::System::Int32
 	{

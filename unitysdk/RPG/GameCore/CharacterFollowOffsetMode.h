@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterFollowOffsetMode_TypeDefinitionIndex = 16749;
+	inline static constexpr unsigned int CharacterFollowOffsetMode_TypeDefinitionIndex = 17184;
 
 	enum class CharacterFollowOffsetMode : ::System::Int32
 	{

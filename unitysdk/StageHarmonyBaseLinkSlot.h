@@ -6,10 +6,10 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Object; }
 
-#define STAGEHARMONYBASELINKSLOT_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A0BF0)
-#define STAGEHARMONYBASELINKSLOT_NJLEENKCHNO_OFFSET UNITYSDK_OFFSET(0xF4A1CC0)
+#define STAGEHARMONYBASELINKSLOT_CTOR_OFFSET UNITYSDK_OFFSET(0xFE76D60)
+#define STAGEHARMONYBASELINKSLOT_NJLEENKCHNO_OFFSET UNITYSDK_OFFSET(0xFE77E20)
 
-inline static constexpr unsigned int StageHarmonyBaseLinkSlot_TypeDefinitionIndex = 48567;
+inline static constexpr unsigned int StageHarmonyBaseLinkSlot_TypeDefinitionIndex = 49413;
 
 	class StageHarmonyBaseLinkSlot : public ::System::Object
 	{

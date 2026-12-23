@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IEventDispatchingStrategy_TypeDefinitionIndex = 5954;
+	inline static constexpr unsigned int IEventDispatchingStrategy_TypeDefinitionIndex = 5967;
 
 	class IEventDispatchingStrategy
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvEnableOwnerIdleShow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LKBICJNIJIE_CTOR_OFFSET UNITYSDK_OFFSET(0xBFC5840)
-#define LKBICJNIJIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFC5870)
+#define LKBICJNIJIE_CTOR_OFFSET UNITYSDK_OFFSET(0xC728850)
+#define LKBICJNIJIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC728880)
 
-inline static constexpr unsigned int LKBICJNIJIE_TypeDefinitionIndex = 53460;
+inline static constexpr unsigned int LKBICJNIJIE_TypeDefinitionIndex = 54573;
 
 	class LKBICJNIJIE
 	{

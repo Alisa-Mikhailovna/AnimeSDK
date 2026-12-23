@@ -4,9 +4,9 @@
 class DABGOCJPFBI;
 class OCOAGBCDNBC;
 
-#define AABKJIJLLBJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1EF9CA50)
+#define AABKJIJLLBJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1FE43DC0)
 
-inline static constexpr unsigned int AABKJIJLLBJ_TypeDefinitionIndex = 45008;
+inline static constexpr unsigned int AABKJIJLLBJ_TypeDefinitionIndex = 45731;
 
 	class AABKJIJLLBJ : public ::System::Object
 	{

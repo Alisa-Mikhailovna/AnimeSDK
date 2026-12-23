@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int FieldOptions_Types_JSType_TypeDefinitionIndex = 5502;
+	inline static constexpr unsigned int FieldOptions_Types_JSType_TypeDefinitionIndex = 5514;
 
 	enum class FieldOptions_Types_JSType : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/EvolveBuildGearResonanceEffectType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_EVOLVEBUILDGEARRESONANCEEFFECTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD7EE050)
+#define RPG_CLIENT_EVOLVEBUILDGEARRESONANCEEFFECTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE184680)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EvolveBuildGearResonanceEffectInfo_TypeDefinitionIndex = 65217;
+	inline static constexpr unsigned int EvolveBuildGearResonanceEffectInfo_TypeDefinitionIndex = 66401;
 
 	class EvolveBuildGearResonanceEffectInfo : public ::System::Object
 	{

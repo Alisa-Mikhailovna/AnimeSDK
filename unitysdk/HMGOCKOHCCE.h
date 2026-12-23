@@ -4,9 +4,9 @@
 class GHHJNCOAIJF;
 namespace System { class String; }
 
-#define HMGOCKOHCCE_CTOR_OFFSET UNITYSDK_OFFSET(0x16D1ED00)
+#define HMGOCKOHCCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1785C950)
 
-inline static constexpr unsigned int HMGOCKOHCCE_TypeDefinitionIndex = 71301;
+inline static constexpr unsigned int HMGOCKOHCCE_TypeDefinitionIndex = 72507;
 
 	class HMGOCKOHCCE : public ::FPNCAGDDHPO
 	{

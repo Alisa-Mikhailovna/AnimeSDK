@@ -4,18 +4,18 @@
 class POCKHIABCKH;
 namespace System { class Object; }
 
-#define POCKHIABCKH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2793D0)
-#define POCKHIABCKH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F279400)
-#define POCKHIABCKH___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F279410)
+#define POCKHIABCKH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201423F0)
+#define POCKHIABCKH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20142420)
+#define POCKHIABCKH___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20142430)
 
-inline static constexpr unsigned int POCKHIABCKH___c_TypeDefinitionIndex = 26486;
+inline static constexpr unsigned int POCKHIABCKH___c_TypeDefinitionIndex = 27144;
 
 	class POCKHIABCKH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45FF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x286C0);
 		}
 
 		static ::System::Void _cctor()

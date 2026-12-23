@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SpanSplitter_1_TypeDefinitionIndex = 6571;
+	inline static constexpr unsigned int SpanSplitter_1_TypeDefinitionIndex = 6584;
 
 	template <typename T>
 	struct alignas(8) SpanSplitter_1

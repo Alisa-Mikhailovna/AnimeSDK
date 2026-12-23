@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FourRotateVoxelAnimalAttachBillboardConfig; }
 
-#define EKJELNMHMON_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC24C30)
+#define EKJELNMHMON_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA95500)
 
-inline static constexpr unsigned int EKJELNMHMON_TypeDefinitionIndex = 44215;
+inline static constexpr unsigned int EKJELNMHMON_TypeDefinitionIndex = 44873;
 
 	class EKJELNMHMON : public ::System::Object
 	{

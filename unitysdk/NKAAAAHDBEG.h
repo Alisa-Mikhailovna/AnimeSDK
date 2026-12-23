@@ -7,20 +7,20 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define NKAAAAHDBEG_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xC50FF40)
-#define NKAAAAHDBEG_BDPJDEHAEOP_OFFSET UNITYSDK_OFFSET(0xC50FAE0)
-#define NKAAAAHDBEG_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xC510030)
-#define NKAAAAHDBEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC510100)
-#define NKAAAAHDBEG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC50F980)
-#define NKAAAAHDBEG_PJGLPOGNACN_OFFSET UNITYSDK_OFFSET(0xC5100B0)
+#define NKAAAAHDBEG_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xCCBDF80)
+#define NKAAAAHDBEG_BDPJDEHAEOP_OFFSET UNITYSDK_OFFSET(0xCCBDB20)
+#define NKAAAAHDBEG_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xCCBE070)
+#define NKAAAAHDBEG_CTOR_OFFSET UNITYSDK_OFFSET(0xCCBE140)
+#define NKAAAAHDBEG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCCBD9C0)
+#define NKAAAAHDBEG_PJGLPOGNACN_OFFSET UNITYSDK_OFFSET(0xCCBE0F0)
 
-inline static constexpr unsigned int NKAAAAHDBEG_TypeDefinitionIndex = 58873;
+inline static constexpr unsigned int NKAAAAHDBEG_TypeDefinitionIndex = 60004;
 
 	class NKAAAAHDBEG : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::CruiseOrbitBGCurvePlugin*>* BEJLAIOOEFB; // 0x10
-		::UnityEngine::GameObject* OLAMDDNDGMC; // 0x18
+		::UnityEngine::GameObject* OLAMDDNDGMC; // 0x10
+		::System::Collections::Generic::List_1<::CruiseOrbitBGCurvePlugin*>* BEJLAIOOEFB; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NKAAAAHDBEG_CTOR_OFFSET))(this);

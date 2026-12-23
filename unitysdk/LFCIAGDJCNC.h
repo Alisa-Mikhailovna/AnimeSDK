@@ -3,10 +3,10 @@
 #include "unitysdk/DLPNMGKEIHD.h"
 #include "unitysdk/RPG/Client/LittleGame/Move/MoveState.h"
 
-#define LFCIAGDJCNC_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF89A0)
-#define LFCIAGDJCNC_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0xBEF8990)
+#define LFCIAGDJCNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC648800)
+#define LFCIAGDJCNC_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0xC6487F0)
 
-inline static constexpr unsigned int LFCIAGDJCNC_TypeDefinitionIndex = 48160;
+inline static constexpr unsigned int LFCIAGDJCNC_TypeDefinitionIndex = 49006;
 
 	class LFCIAGDJCNC : public ::DLPNMGKEIHD
 	{

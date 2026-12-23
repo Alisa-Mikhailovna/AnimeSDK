@@ -3,11 +3,11 @@
 namespace UnityEngine { class LineRenderer; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_CABLEPROCEDURAL_CABLEDATA_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xEEE40)
+#define RPG_CLIENT_CABLEPROCEDURAL_CABLEDATA_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xF46E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CableProcedural_CableData_TypeDefinitionIndex = 72356;
+	inline static constexpr unsigned int CableProcedural_CableData_TypeDefinitionIndex = 73571;
 
 	struct alignas(8) CableProcedural_CableData
 	{

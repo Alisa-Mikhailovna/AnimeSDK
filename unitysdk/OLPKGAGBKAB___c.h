@@ -4,18 +4,18 @@
 class OLPKGAGBKAB;
 namespace System { class Object; }
 
-#define OLPKGAGBKAB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F155A90)
-#define OLPKGAGBKAB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F155AD0)
-#define OLPKGAGBKAB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F155AE0)
+#define OLPKGAGBKAB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2003D510)
+#define OLPKGAGBKAB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2003D550)
+#define OLPKGAGBKAB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2003D560)
 
-inline static constexpr unsigned int OLPKGAGBKAB___c_TypeDefinitionIndex = 31969;
+inline static constexpr unsigned int OLPKGAGBKAB___c_TypeDefinitionIndex = 32727;
 
 	class OLPKGAGBKAB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1FDC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5C90);
 		}
 
 		static ::System::Void _cctor()

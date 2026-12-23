@@ -4,18 +4,18 @@
 class OMJPICCHOEG;
 namespace System { class Object; }
 
-#define OMJPICCHOEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1808E0)
-#define OMJPICCHOEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F180920)
-#define OMJPICCHOEG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F180930)
+#define OMJPICCHOEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200488B0)
+#define OMJPICCHOEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200488F0)
+#define OMJPICCHOEG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20048900)
 
-inline static constexpr unsigned int OMJPICCHOEG___c_TypeDefinitionIndex = 31075;
+inline static constexpr unsigned int OMJPICCHOEG___c_TypeDefinitionIndex = 31833;
 
 	class OMJPICCHOEG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24D90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76C0);
 		}
 
 		static ::System::Void _cctor()

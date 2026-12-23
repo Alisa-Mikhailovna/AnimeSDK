@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class PNIFMEAJAEB;
 
-#define JOBOHFJKJNG_CTOR_OFFSET UNITYSDK_OFFSET(0xBACA2D0)
+#define JOBOHFJKJNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BB190)
 
-inline static constexpr unsigned int JOBOHFJKJNG_TypeDefinitionIndex = 83379;
+inline static constexpr unsigned int JOBOHFJKJNG_TypeDefinitionIndex = 85306;
 
 	class JOBOHFJKJNG : public ::System::Object
 	{

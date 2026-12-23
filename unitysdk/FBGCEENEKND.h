@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/PBEFEAJGFMA.h"
 
-#define FBGCEENEKND_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x165B1B60)
-#define FBGCEENEKND_MEDLNGKACMG_OFFSET UNITYSDK_OFFSET(0x304A580)
+#define FBGCEENEKND_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x170CED90)
+#define FBGCEENEKND_MEDLNGKACMG_OFFSET UNITYSDK_OFFSET(0x30726F0)
 
-inline static constexpr unsigned int FBGCEENEKND_TypeDefinitionIndex = 71800;
+inline static constexpr unsigned int FBGCEENEKND_TypeDefinitionIndex = 73011;
 
 	struct alignas(4) FBGCEENEKND
 	{

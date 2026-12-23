@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GOINBANJKJD_TypeDefinitionIndex = 35104;
+inline static constexpr unsigned int GOINBANJKJD_TypeDefinitionIndex = 35862;
 
 	enum class GOINBANJKJD : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		EOLIBGKHEKK = 10248,
-		CHCMDPMGDCG = 10256,
-		IDHBKFKMLID = 10244,
-		GJJDCALIBLM = 10255,
-		CIDLLMABIEI = 10260,
+		CHCMDPMGDCG = 10254,
+		EOLIBGKHEKK = 10259,
+		CIDLLMABIEI = 10252,
+		IDHBKFKMLID = 10258,
+		GJJDCALIBLM = 10246,
 	};

@@ -5,10 +5,10 @@ class BEFFANHAGFG;
 class BKOBHMFCKJH;
 class MGEHMMODJHE;
 
-#define BKOBHMFCKJH___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC12AE10)
-#define BKOBHMFCKJH___C__DISPLAYCLASS2_0__POSTEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xC12BA70)
+#define BKOBHMFCKJH___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCACC960)
+#define BKOBHMFCKJH___C__DISPLAYCLASS2_0__POSTEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xCACD5C0)
 
-inline static constexpr unsigned int BKOBHMFCKJH___c__DisplayClass2_0_TypeDefinitionIndex = 80157;
+inline static constexpr unsigned int BKOBHMFCKJH___c__DisplayClass2_0_TypeDefinitionIndex = 81738;
 
 	class BKOBHMFCKJH___c__DisplayClass2_0 : public ::System::Object
 	{

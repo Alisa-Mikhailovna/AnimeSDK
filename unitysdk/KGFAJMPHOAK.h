@@ -5,9 +5,9 @@
 class APMIBDHBPBI;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KGFAJMPHOAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA6AB20)
+#define KGFAJMPHOAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BA580)
 
-inline static constexpr unsigned int KGFAJMPHOAK_TypeDefinitionIndex = 44834;
+inline static constexpr unsigned int KGFAJMPHOAK_TypeDefinitionIndex = 45531;
 
 	class KGFAJMPHOAK : public ::System::Object
 	{

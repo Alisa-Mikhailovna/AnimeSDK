@@ -3,9 +3,9 @@
 #include "unitysdk/MHCOBFJNNJB.h"
 #include "unitysdk/System/Object.h"
 
-#define BEFKINHLJDC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA391E0)
+#define BEFKINHLJDC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8870F0)
 
-inline static constexpr unsigned int BEFKINHLJDC_TypeDefinitionIndex = 43217;
+inline static constexpr unsigned int BEFKINHLJDC_TypeDefinitionIndex = 43865;
 
 	class BEFKINHLJDC : public ::System::Object
 	{

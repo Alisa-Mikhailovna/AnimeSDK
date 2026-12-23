@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HIPPLENBUILDERBEHAVIORASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x16D875F0)
+#define HIPPLENBUILDERBEHAVIORASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x178C99C0)
 
-inline static constexpr unsigned int HipplenBuilderBehaviorAsset_TypeDefinitionIndex = 48251;
+inline static constexpr unsigned int HipplenBuilderBehaviorAsset_TypeDefinitionIndex = 49097;
 
 	class HipplenBuilderBehaviorAsset : public ::UnityEngine::ScriptableObject
 	{

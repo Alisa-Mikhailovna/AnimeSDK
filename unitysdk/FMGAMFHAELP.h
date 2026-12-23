@@ -4,9 +4,9 @@
 class FDPALAEIHPB;
 class OAIPJANPCEK;
 
-#define FMGAMFHAELP_CTOR_OFFSET UNITYSDK_OFFSET(0x167C4350)
+#define FMGAMFHAELP_CTOR_OFFSET UNITYSDK_OFFSET(0x172BA190)
 
-inline static constexpr unsigned int FMGAMFHAELP_TypeDefinitionIndex = 80515;
+inline static constexpr unsigned int FMGAMFHAELP_TypeDefinitionIndex = 82096;
 
 	class FMGAMFHAELP : public ::DJJKNHPLHDI
 	{

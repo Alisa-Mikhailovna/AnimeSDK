@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_UNITYDEVICEPROFILES_MOGAPROMACUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CC72700)
-#define INCONTROL_UNITYDEVICEPROFILES_MOGAPROMACUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CC714A0)
+#define INCONTROL_UNITYDEVICEPROFILES_MOGAPROMACUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA8E1B0)
+#define INCONTROL_UNITYDEVICEPROFILES_MOGAPROMACUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1DA8CF50)
 
 namespace InControl::UnityDeviceProfiles
 {
-	inline static constexpr unsigned int MogaProMacUnityProfile_TypeDefinitionIndex = 41995;
+	inline static constexpr unsigned int MogaProMacUnityProfile_TypeDefinitionIndex = 42653;
 
 	class MogaProMacUnityProfile : public ::InControl::InputDeviceProfile
 	{

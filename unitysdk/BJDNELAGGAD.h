@@ -4,10 +4,10 @@ namespace RPG::GameCore { class CustomTeamFormationConfig; }
 namespace RPG::GameCore { class SetCharacterCustomTeamFormation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BJDNELAGGAD_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5BC50)
-#define BJDNELAGGAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE5BC80)
+#define BJDNELAGGAD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F8340)
+#define BJDNELAGGAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7F8370)
 
-inline static constexpr unsigned int BJDNELAGGAD_TypeDefinitionIndex = 56551;
+inline static constexpr unsigned int BJDNELAGGAD_TypeDefinitionIndex = 57680;
 
 	class BJDNELAGGAD
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ShowTutorialMask; }
 namespace RPG::GameCore { class TutorialAnimConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWTUTORIALMASK_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF8C80)
-#define RPG_GAMECORE_SHOWTUTORIALMASK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF8C90)
-#define RPG_GAMECORE_SHOWTUTORIALMASK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF8C40)
+#define RPG_GAMECORE_SHOWTUTORIALMASK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC40600)
+#define RPG_GAMECORE_SHOWTUTORIALMASK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC40610)
+#define RPG_GAMECORE_SHOWTUTORIALMASK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC405C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowTutorialMask_TypeDefinitionIndex = 24802;
+	inline static constexpr unsigned int ShowTutorialMask_TypeDefinitionIndex = 25454;
 
 	class ShowTutorialMask : public ::RPG::GameCore::TaskConfig
 	{

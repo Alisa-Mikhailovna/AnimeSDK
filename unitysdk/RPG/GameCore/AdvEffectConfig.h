@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdvEffectConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5ABB80)
-#define RPG_GAMECORE_ADVEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5AB830)
+#define RPG_GAMECORE_ADVEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F446600)
+#define RPG_GAMECORE_ADVEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4462B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvEffectConfig_TypeDefinitionIndex = 22721;
+	inline static constexpr unsigned int AdvEffectConfig_TypeDefinitionIndex = 23368;
 
 	class AdvEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

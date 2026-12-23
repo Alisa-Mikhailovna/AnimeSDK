@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define HGGOICIMHCA_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE94E0)
+#define HGGOICIMHCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1775D710)
 
-inline static constexpr unsigned int HGGOICIMHCA_TypeDefinitionIndex = 50826;
+inline static constexpr unsigned int HGGOICIMHCA_TypeDefinitionIndex = 51744;
 
 	class HGGOICIMHCA : public ::System::Attribute
 	{

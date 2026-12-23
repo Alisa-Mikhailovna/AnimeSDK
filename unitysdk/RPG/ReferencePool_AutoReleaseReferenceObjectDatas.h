@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace RPG
 {
-	inline static constexpr unsigned int ReferencePool_AutoReleaseReferenceObjectDatas_TypeDefinitionIndex = 5627;
+	inline static constexpr unsigned int ReferencePool_AutoReleaseReferenceObjectDatas_TypeDefinitionIndex = 5639;
 
 	struct alignas(8) ReferencePool_AutoReleaseReferenceObjectDatas
 	{

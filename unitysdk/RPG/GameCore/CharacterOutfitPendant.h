@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterOutfitPendant; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTEROUTFITPENDANT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7858B0)
-#define RPG_GAMECORE_CHARACTEROUTFITPENDANT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E785660)
+#define RPG_GAMECORE_CHARACTEROUTFITPENDANT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6342E0)
+#define RPG_GAMECORE_CHARACTEROUTFITPENDANT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F634090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterOutfitPendant_TypeDefinitionIndex = 17652;
+	inline static constexpr unsigned int CharacterOutfitPendant_TypeDefinitionIndex = 18272;
 
 	class CharacterOutfitPendant : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,7 +4,7 @@ namespace System { class IDisposable; }
 
 namespace R3
 {
-	inline static constexpr unsigned int ConnectedReactiveProperty_1_TypeDefinitionIndex = 36892;
+	inline static constexpr unsigned int ConnectedReactiveProperty_1_TypeDefinitionIndex = 10450;
 
 	template <typename T>
 	class ConnectedReactiveProperty_1

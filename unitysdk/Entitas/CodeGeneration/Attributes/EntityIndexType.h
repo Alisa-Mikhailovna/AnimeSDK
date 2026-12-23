@@ -3,7 +3,7 @@
 
 namespace Entitas::CodeGeneration::Attributes
 {
-	inline static constexpr unsigned int EntityIndexType_TypeDefinitionIndex = 10088;
+	inline static constexpr unsigned int EntityIndexType_TypeDefinitionIndex = 10217;
 
 	enum class EntityIndexType : ::System::Int32
 	{

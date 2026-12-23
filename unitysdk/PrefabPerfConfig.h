@@ -4,9 +4,9 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define PREFABPERFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD2110)
+#define PREFABPERFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD500A50)
 
-inline static constexpr unsigned int PrefabPerfConfig_TypeDefinitionIndex = 48507;
+inline static constexpr unsigned int PrefabPerfConfig_TypeDefinitionIndex = 49353;
 
 	class PrefabPerfConfig : public ::UnityEngine::ScriptableObject
 	{

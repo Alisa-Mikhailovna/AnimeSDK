@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtDefenceStageRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RTDEFENCESTAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6E590)
-#define RPG_GAMECORE_RTDEFENCESTAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC6E490)
+#define RPG_GAMECORE_RTDEFENCESTAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB15B00)
+#define RPG_GAMECORE_RTDEFENCESTAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB15A00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDefenceStageRow_TypeDefinitionIndex = 18224;
+	inline static constexpr unsigned int RtDefenceStageRow_TypeDefinitionIndex = 18844;
 
 	class RtDefenceStageRow : public ::RPG::GameCore::JsonConfig
 	{

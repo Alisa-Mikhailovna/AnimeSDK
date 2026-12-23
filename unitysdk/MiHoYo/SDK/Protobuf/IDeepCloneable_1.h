@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Protobuf
 {
-	inline static constexpr unsigned int IDeepCloneable_1_TypeDefinitionIndex = 36649;
+	inline static constexpr unsigned int IDeepCloneable_1_TypeDefinitionIndex = 37407;
 
 	template <typename T>
 	class IDeepCloneable_1

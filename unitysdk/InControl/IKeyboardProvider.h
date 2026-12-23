@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int IKeyboardProvider_TypeDefinitionIndex = 41832;
+	inline static constexpr unsigned int IKeyboardProvider_TypeDefinitionIndex = 42490;
 
 	class IKeyboardProvider
 	{

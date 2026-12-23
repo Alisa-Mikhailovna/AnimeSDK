@@ -5,29 +5,29 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FIKIBJDOEGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x166CDA60)
-#define FIKIBJDOEGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x166CDA90)
-#define FIKIBJDOEGP___C__GETCOMBATPOWER_B__3_0_OFFSET UNITYSDK_OFFSET(0x166CDAA0)
-#define FIKIBJDOEGP___C__GETCOMBATPOWER_B__3_1_OFFSET UNITYSDK_OFFSET(0x166CDAB0)
+#define FIKIBJDOEGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x171FF100)
+#define FIKIBJDOEGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x171FF130)
+#define FIKIBJDOEGP___C__GETCOMBATPOWER_B__3_0_OFFSET UNITYSDK_OFFSET(0x171FF140)
+#define FIKIBJDOEGP___C__GETCOMBATPOWER_B__3_1_OFFSET UNITYSDK_OFFSET(0x171FF150)
 
-inline static constexpr unsigned int FIKIBJDOEGP___c_TypeDefinitionIndex = 63979;
+inline static constexpr unsigned int FIKIBJDOEGP___c_TypeDefinitionIndex = 65156;
 
 	class FIKIBJDOEGP___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__3_0()
+		{
+			return (::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34730);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E620);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34738);
 		}
 
 		static ::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__3_1()
 		{
-			return (::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E628);
-		}
-
-		static ::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__3_0()
-		{
-			return (::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E630);
+			return (::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34740);
 		}
 
 		static ::System::Void _cctor()

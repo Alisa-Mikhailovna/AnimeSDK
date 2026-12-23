@@ -4,18 +4,18 @@
 class NEMJDLLBBGN;
 namespace System { class Object; }
 
-#define NEMJDLLBBGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE40690)
-#define NEMJDLLBBGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE406D0)
-#define NEMJDLLBBGN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FE406E0)
+#define NEMJDLLBBGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D26FA0)
+#define NEMJDLLBBGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D26FE0)
+#define NEMJDLLBBGN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20D26FF0)
 
-inline static constexpr unsigned int NEMJDLLBBGN___c_TypeDefinitionIndex = 34009;
+inline static constexpr unsigned int NEMJDLLBBGN___c_TypeDefinitionIndex = 34767;
 
 	class NEMJDLLBBGN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69510);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A2A0);
 		}
 
 		static ::System::Void _cctor()

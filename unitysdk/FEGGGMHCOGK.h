@@ -5,20 +5,20 @@ namespace RPG::GameCore { class MonopolyTriggerMoveToNextMap; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define FEGGGMHCOGK_AAFEFOMGDOM_OFFSET UNITYSDK_OFFSET(0x16602D00)
-#define FEGGGMHCOGK_CTOR_OFFSET UNITYSDK_OFFSET(0x16602BC0)
-#define FEGGGMHCOGK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16602E10)
-#define FEGGGMHCOGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16602BD0)
-#define FEGGGMHCOGK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16602DC0)
-#define FEGGGMHCOGK_TICK_OFFSET UNITYSDK_OFFSET(0x16602E50)
+#define FEGGGMHCOGK_AAFEFOMGDOM_OFFSET UNITYSDK_OFFSET(0x171297B0)
+#define FEGGGMHCOGK_CTOR_OFFSET UNITYSDK_OFFSET(0x17129670)
+#define FEGGGMHCOGK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x171298C0)
+#define FEGGGMHCOGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17129680)
+#define FEGGGMHCOGK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17129870)
+#define FEGGGMHCOGK_TICK_OFFSET UNITYSDK_OFFSET(0x17129900)
 
-inline static constexpr unsigned int FEGGGMHCOGK_TypeDefinitionIndex = 59483;
+inline static constexpr unsigned int FEGGGMHCOGK_TypeDefinitionIndex = 60617;
 
 	class FEGGGMHCOGK : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::MonopolyTriggerMoveToNextMap* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::MonopolyTriggerMoveToNextMap* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::MonopolyTriggerMoveToNextMap* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::MonopolyTriggerMoveToNextMap*))((::PBYTE)hIl2Cpp + FEGGGMHCOGK_CTOR_OFFSET))(this, a1, a2);

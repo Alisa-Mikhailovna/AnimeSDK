@@ -6,19 +6,19 @@ class DDCDKHALPDP;
 class LAECFLNNOFH;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ODGCMOMJABL_AAHHNBBOFJJ_OFFSET UNITYSDK_OFFSET(0xC698D50)
-#define ODGCMOMJABL_CTOR_OFFSET UNITYSDK_OFFSET(0xC698CA0)
-#define ODGCMOMJABL_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC698D10)
-#define ODGCMOMJABL_MAHOMOKIJID_OFFSET UNITYSDK_OFFSET(0xC698F90)
+#define ODGCMOMJABL_AAHHNBBOFJJ_OFFSET UNITYSDK_OFFSET(0xCEB61F0)
+#define ODGCMOMJABL_CTOR_OFFSET UNITYSDK_OFFSET(0xCEB6140)
+#define ODGCMOMJABL_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCEB61B0)
+#define ODGCMOMJABL_MAHOMOKIJID_OFFSET UNITYSDK_OFFSET(0xCEB6430)
 
-inline static constexpr unsigned int ODGCMOMJABL_TypeDefinitionIndex = 79648;
+inline static constexpr unsigned int ODGCMOMJABL_TypeDefinitionIndex = 81229;
 
 	class ODGCMOMJABL : public ::System::Object
 	{
 	public:
 		::DDCDKHALPDP* PDENFEFCAGN; // 0x10
-		::System::Collections::Generic::List_1<::System::Int32>* EGGDAAEJAPI; // 0x18
-		::LAECFLNNOFH* FKINCGODJEP; // 0x20
+		::LAECFLNNOFH* FKINCGODJEP; // 0x18
+		::System::Collections::Generic::List_1<::System::Int32>* EGGDAAEJAPI; // 0x20
 		::System::Void _ctor(::LAECFLNNOFH* a1, ::DDCDKHALPDP* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::LAECFLNNOFH*, ::DDCDKHALPDP*))((::PBYTE)hIl2Cpp + ODGCMOMJABL_CTOR_OFFSET))(this, a1, a2);

@@ -3,7 +3,7 @@
 
 namespace Mirrorment
 {
-	inline static constexpr unsigned int MirrormentTool_OpModuleType_TypeDefinitionIndex = 48800;
+	inline static constexpr unsigned int MirrormentTool_OpModuleType_TypeDefinitionIndex = 49649;
 
 	enum class MirrormentTool_OpModuleType : ::System::Int32
 	{

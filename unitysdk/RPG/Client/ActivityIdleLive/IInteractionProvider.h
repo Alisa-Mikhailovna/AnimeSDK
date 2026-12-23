@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IInteractionProvider_TypeDefinitionIndex = 77655;
+	inline static constexpr unsigned int IInteractionProvider_TypeDefinitionIndex = 78899;
 
 	class IInteractionProvider
 	{

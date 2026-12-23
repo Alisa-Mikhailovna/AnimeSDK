@@ -8,24 +8,24 @@ namespace RPG::GameCore { class AdventureCharacterController; }
 namespace RPG::GameCore { class NPCComponent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IAIICPGPEAN_CTOR_OFFSET UNITYSDK_OFFSET(0x16DB9220)
-#define IAIICPGPEAN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16DB9500)
-#define IAIICPGPEAN_MJKOKJGNPIF_OFFSET UNITYSDK_OFFSET(0x16DB95B0)
-#define IAIICPGPEAN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DB9540)
-#define IAIICPGPEAN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16DB9890)
-#define IAIICPGPEAN_TICK_OFFSET UNITYSDK_OFFSET(0x16DB98F0)
+#define IAIICPGPEAN_CTOR_OFFSET UNITYSDK_OFFSET(0x178FBE80)
+#define IAIICPGPEAN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x178FC160)
+#define IAIICPGPEAN_MJKOKJGNPIF_OFFSET UNITYSDK_OFFSET(0x178FC210)
+#define IAIICPGPEAN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178FC1A0)
+#define IAIICPGPEAN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x178FC4F0)
+#define IAIICPGPEAN_TICK_OFFSET UNITYSDK_OFFSET(0x178FC550)
 
-inline static constexpr unsigned int IAIICPGPEAN_TypeDefinitionIndex = 53506;
+inline static constexpr unsigned int IAIICPGPEAN_TypeDefinitionIndex = 54619;
 
 	class IAIICPGPEAN : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::AdventureCharacterController* GGMECPDBABM; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
 		::RPG::GameCore::NPCComponent* ACMDKOBBDNJ; // 0x20
-		::RPG::GameCore::AdvNPCAttack* IGHAHBNLIJA; // 0x28
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x30
-		::FOOIINCDBFA* DIFOMCDONEO; // 0x38
-		::EFHJJIGLPDL* CHAOCFGKDAP; // 0x40
+		::EFHJJIGLPDL* CHAOCFGKDAP; // 0x28
+		::FOOIINCDBFA* DIFOMCDONEO; // 0x30
+		::RPG::GameCore::AdventureCharacterController* GGMECPDBABM; // 0x38
+		::RPG::GameCore::AdvNPCAttack* IGHAHBNLIJA; // 0x40
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdvNPCAttack* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AdvNPCAttack*))((::PBYTE)hIl2Cpp + IAIICPGPEAN_CTOR_OFFSET))(this, a1, a2);

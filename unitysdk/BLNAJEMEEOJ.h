@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define BLNAJEMEEOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBA9400)
+#define BLNAJEMEEOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA096C0)
 
-inline static constexpr unsigned int BLNAJEMEEOJ_TypeDefinitionIndex = 25477;
+inline static constexpr unsigned int BLNAJEMEEOJ_TypeDefinitionIndex = 26135;
 
 	class BLNAJEMEEOJ : public ::System::Attribute
 	{

@@ -5,10 +5,10 @@ class IOGNBKGNPFD;
 namespace RPG::GameCore { class BaseLittleGameAbilityTargetSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define CAOIBJNJHOF_ABHMCPCPPPP_OFFSET UNITYSDK_OFFSET(0xCE00FA0)
-#define CAOIBJNJHOF_CTOR_OFFSET UNITYSDK_OFFSET(0xCE01470)
+#define CAOIBJNJHOF_ABHMCPCPPPP_OFFSET UNITYSDK_OFFSET(0xD549D70)
+#define CAOIBJNJHOF_CTOR_OFFSET UNITYSDK_OFFSET(0xD54A240)
 
-inline static constexpr unsigned int CAOIBJNJHOF_TypeDefinitionIndex = 79706;
+inline static constexpr unsigned int CAOIBJNJHOF_TypeDefinitionIndex = 81287;
 
 	class CAOIBJNJHOF : public ::System::Object
 	{

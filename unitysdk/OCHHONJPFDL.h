@@ -6,18 +6,18 @@ class OMOJEJPCLFB;
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OCHHONJPFDL_CTOR_OFFSET UNITYSDK_OFFSET(0xC6688D0)
-#define OCHHONJPFDL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC6689E0)
-#define OCHHONJPFDL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC668B40)
+#define OCHHONJPFDL_CTOR_OFFSET UNITYSDK_OFFSET(0xCE81BA0)
+#define OCHHONJPFDL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCE81CB0)
+#define OCHHONJPFDL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE81E10)
 
-inline static constexpr unsigned int OCHHONJPFDL_TypeDefinitionIndex = 56217;
+inline static constexpr unsigned int OCHHONJPFDL_TypeDefinitionIndex = 57346;
 
 	class OCHHONJPFDL
 	{
 	public:
-		::System::Collections::Generic::List_1<::OILICJACMFA>* AAECKGKGJFG; // 0x28
+		::KFELGAIGHAP* LNMOCNDILJN; // 0x28
 		::KFELGAIGHAP* CHOOMNGLJHI; // 0x30
-		::KFELGAIGHAP* LNMOCNDILJN; // 0x38
+		::System::Collections::Generic::List_1<::OILICJACMFA>* AAECKGKGJFG; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::OMOJEJPCLFB* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::OMOJEJPCLFB*))((::PBYTE)hIl2Cpp + OCHHONJPFDL_CTOR_OFFSET))(this, a1, a2);

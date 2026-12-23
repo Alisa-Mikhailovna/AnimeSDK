@@ -4,10 +4,10 @@
 class JCDJJEDDIMP_IFlowStateEvent;
 class JCDJJEDDIMP_ITransitionRule;
 
-#define JCDJJEDDIMP___C__DISPLAYCLASS54_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB8BC1C0)
-#define JCDJJEDDIMP___C__DISPLAYCLASS54_0___TRIGGERTRANSITION_B__0_OFFSET UNITYSDK_OFFSET(0xB8BCA60)
+#define JCDJJEDDIMP___C__DISPLAYCLASS54_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF988B0)
+#define JCDJJEDDIMP___C__DISPLAYCLASS54_0___TRIGGERTRANSITION_B__0_OFFSET UNITYSDK_OFFSET(0xBF99C20)
 
-inline static constexpr unsigned int JCDJJEDDIMP___c__DisplayClass54_0_TypeDefinitionIndex = 66142;
+inline static constexpr unsigned int JCDJJEDDIMP___c__DisplayClass54_0_TypeDefinitionIndex = 67330;
 
 	class JCDJJEDDIMP___c__DisplayClass54_0 : public ::System::Object
 	{

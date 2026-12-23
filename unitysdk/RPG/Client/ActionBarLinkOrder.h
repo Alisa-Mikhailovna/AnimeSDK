@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActionBarLinkOrder_TypeDefinitionIndex = 73225;
+	inline static constexpr unsigned int ActionBarLinkOrder_TypeDefinitionIndex = 74436;
 
 	enum class ActionBarLinkOrder : ::System::Int32
 	{

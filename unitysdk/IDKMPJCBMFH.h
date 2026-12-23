@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class EAHCLJPMCIG;
 
-#define IDKMPJCBMFH_CTOR_OFFSET UNITYSDK_OFFSET(0x16E440D0)
+#define IDKMPJCBMFH_CTOR_OFFSET UNITYSDK_OFFSET(0x179CB650)
 
-inline static constexpr unsigned int IDKMPJCBMFH_TypeDefinitionIndex = 83335;
+inline static constexpr unsigned int IDKMPJCBMFH_TypeDefinitionIndex = 85262;
 
 	class IDKMPJCBMFH : public ::System::Object
 	{

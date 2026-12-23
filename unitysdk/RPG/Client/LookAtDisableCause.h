@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LookAtDisableCause_TypeDefinitionIndex = 70421;
+	inline static constexpr unsigned int LookAtDisableCause_TypeDefinitionIndex = 71623;
 
 	enum class LookAtDisableCause : ::System::Int32
 	{

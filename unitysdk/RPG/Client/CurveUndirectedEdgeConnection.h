@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class CurveUndirectedEdge; }
 
-#define RPG_CLIENT_CURVEUNDIRECTEDEDGECONNECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD551EE0)
+#define RPG_CLIENT_CURVEUNDIRECTEDEDGECONNECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDE93710)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CurveUndirectedEdgeConnection_TypeDefinitionIndex = 70515;
+	inline static constexpr unsigned int CurveUndirectedEdgeConnection_TypeDefinitionIndex = 71717;
 
 	class CurveUndirectedEdgeConnection : public ::System::Object
 	{

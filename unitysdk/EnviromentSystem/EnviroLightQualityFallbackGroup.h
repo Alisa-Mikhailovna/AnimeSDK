@@ -9,14 +9,14 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ENVIROMENTSYSTEM_ENVIROLIGHTQUALITYFALLBACKGROUP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1651F760)
-#define ENVIROMENTSYSTEM_ENVIROLIGHTQUALITYFALLBACKGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1651E660)
-#define ENVIROMENTSYSTEM_ENVIROLIGHTQUALITYFALLBACKGROUP_HEMJMGIPCKA_OFFSET UNITYSDK_OFFSET(0x1651E7C0)
-#define ENVIROMENTSYSTEM_ENVIROLIGHTQUALITYFALLBACKGROUP_IKOHLHDGFKH_OFFSET UNITYSDK_OFFSET(0x1651F100)
+#define ENVIROMENTSYSTEM_ENVIROLIGHTQUALITYFALLBACKGROUP_CCTOR_OFFSET UNITYSDK_OFFSET(0x16FFBFD0)
+#define ENVIROMENTSYSTEM_ENVIROLIGHTQUALITYFALLBACKGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x16FFA8E0)
+#define ENVIROMENTSYSTEM_ENVIROLIGHTQUALITYFALLBACKGROUP_HEMJMGIPCKA_OFFSET UNITYSDK_OFFSET(0x16FFADB0)
+#define ENVIROMENTSYSTEM_ENVIROLIGHTQUALITYFALLBACKGROUP_IKOHLHDGFKH_OFFSET UNITYSDK_OFFSET(0x16FFB780)
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroLightQualityFallbackGroup_TypeDefinitionIndex = 50699;
+	inline static constexpr unsigned int EnviroLightQualityFallbackGroup_TypeDefinitionIndex = 51556;
 
 	class EnviroLightQualityFallbackGroup : public ::EnviromentSystem::EnviroBoolProperty
 	{
@@ -28,7 +28,7 @@ namespace EnviromentSystem
 		::System::Boolean LastValue; // 0x70
 		static ::System::Collections::Generic::Dictionary_2<::EnviromentSystem::EnviromentPropertiesID, ::System::String*>** StaticGet_PropertyGroupNameDic()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::EnviromentSystem::EnviromentPropertiesID, ::System::String*>**)UnitySDK::FromName("EnviromentSystem", "EnviroLightQualityFallbackGroup")->GetStaticField(0x37790);
+			return (::System::Collections::Generic::Dictionary_2<::EnviromentSystem::EnviromentPropertiesID, ::System::String*>**)UnitySDK::FromName("EnviromentSystem", "EnviroLightQualityFallbackGroup")->GetStaticField(0x11250);
 		}
 
 		::System::Void _ctor(::EnviromentSystem::EnviromentProfile* a1, ::System::String* a2, ::EnviromentSystem::EnviromentPropertiesID a3, ::EnviromentSystem::EnviromentPropertiesID a4, ::EnviromentSystem::EnviromentPropertiesID a5, ::System::Boolean a6)

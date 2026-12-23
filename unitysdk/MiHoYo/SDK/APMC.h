@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int APMC_TypeDefinitionIndex = 47520;
+	inline static constexpr unsigned int APMC_TypeDefinitionIndex = 48353;
 
 	class APMC : public ::System::Object
 	{

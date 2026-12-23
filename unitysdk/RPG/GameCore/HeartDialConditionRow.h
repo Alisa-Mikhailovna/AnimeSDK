@@ -5,20 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HeartDialConditionRow; }
 
-#define RPG_GAMECORE_HEARTDIALCONDITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E96AF80)
-#define RPG_GAMECORE_HEARTDIALCONDITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E96AD90)
+#define RPG_GAMECORE_HEARTDIALCONDITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F844BB0)
+#define RPG_GAMECORE_HEARTDIALCONDITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8449C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeartDialConditionRow_TypeDefinitionIndex = 13879;
+	inline static constexpr unsigned int HeartDialConditionRow_TypeDefinitionIndex = 14245;
 
 	class HeartDialConditionRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::HeartDialFinishType FinishType; // 0x10
+		::System::UInt32 ParamUint1; // 0x10
 		::System::UInt32 ParamUint2; // 0x14
-		::System::UInt32 ID; // 0x18
-		::System::UInt32 ParamUint1; // 0x1C
+		::RPG::GameCore::HeartDialFinishType FinishType; // 0x18
+		::System::UInt32 ID; // 0x1C
 		::System::UInt32 ParamUint3; // 0x20
 		::System::Void _ctor()
 		{

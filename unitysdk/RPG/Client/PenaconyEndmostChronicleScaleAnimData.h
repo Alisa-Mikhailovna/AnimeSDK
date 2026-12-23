@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PENACONYENDMOSTCHRONICLESCALEANIMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE4F0C10)
+#define RPG_CLIENT_PENACONYENDMOSTCHRONICLESCALEANIMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA7940)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PenaconyEndmostChronicleScaleAnimData_TypeDefinitionIndex = 68037;
+	inline static constexpr unsigned int PenaconyEndmostChronicleScaleAnimData_TypeDefinitionIndex = 69229;
 
 	class PenaconyEndmostChronicleScaleAnimData : public ::System::Object
 	{

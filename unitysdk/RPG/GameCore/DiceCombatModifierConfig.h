@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DiceCombatModifierConfig; }
 namespace RPG::GameCore { class DiceCombatTaskConfig; }
 
-#define RPG_GAMECORE_DICECOMBATMODIFIERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8482F0)
-#define RPG_GAMECORE_DICECOMBATMODIFIERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E847AC0)
+#define RPG_GAMECORE_DICECOMBATMODIFIERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6DD160)
+#define RPG_GAMECORE_DICECOMBATMODIFIERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6DC930)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatModifierConfig_TypeDefinitionIndex = 16218;
+	inline static constexpr unsigned int DiceCombatModifierConfig_TypeDefinitionIndex = 16588;
 
 	class DiceCombatModifierConfig : public ::RPG::GameCore::JsonConfig
 	{

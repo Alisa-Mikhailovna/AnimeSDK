@@ -6,20 +6,20 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FGAOCKNPOPJ_AIEBAFCKIMJ_OFFSET UNITYSDK_OFFSET(0x1666DD30)
-#define FGAOCKNPOPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1666DAD0)
-#define FGAOCKNPOPJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1666DB20)
-#define FGAOCKNPOPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1666DB60)
-#define FGAOCKNPOPJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1666DEE0)
-#define FGAOCKNPOPJ_TICK_OFFSET UNITYSDK_OFFSET(0x1666DF30)
+#define FGAOCKNPOPJ_AIEBAFCKIMJ_OFFSET UNITYSDK_OFFSET(0x171986E0)
+#define FGAOCKNPOPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17198480)
+#define FGAOCKNPOPJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0x171984D0)
+#define FGAOCKNPOPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17198510)
+#define FGAOCKNPOPJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17198890)
+#define FGAOCKNPOPJ_TICK_OFFSET UNITYSDK_OFFSET(0x171988E0)
 
-inline static constexpr unsigned int FGAOCKNPOPJ_TypeDefinitionIndex = 59255;
+inline static constexpr unsigned int FGAOCKNPOPJ_TypeDefinitionIndex = 60387;
 
 	class FGAOCKNPOPJ : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::CheckMonsterStance* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::CheckMonsterStance* OFKGLJOAMLD; // 0x20
 		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* CLOPCKJCLMD; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CheckMonsterStance* a2)
 		{

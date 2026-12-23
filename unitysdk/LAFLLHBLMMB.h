@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2BodyType.h"
 #include "unitysdk/System/Object.h"
 
-#define LAFLLHBLMMB_DPOIIHDJGGF_1_OFFSET UNITYSDK_OFFSET(0x1D8A1720)
-#define LAFLLHBLMMB_DPOIIHDJGGF_OFFSET UNITYSDK_OFFSET(0x1D8A1680)
+#define LAFLLHBLMMB_DPOIIHDJGGF_1_OFFSET UNITYSDK_OFFSET(0x1E6E4EC0)
+#define LAFLLHBLMMB_DPOIIHDJGGF_OFFSET UNITYSDK_OFFSET(0x1E6E4E20)
 
-inline static constexpr unsigned int LAFLLHBLMMB_TypeDefinitionIndex = 37479;
+inline static constexpr unsigned int LAFLLHBLMMB_TypeDefinitionIndex = 38139;
 
 	class LAFLLHBLMMB : public ::System::Object
 	{

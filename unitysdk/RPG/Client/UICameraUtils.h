@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ICameraFightState; }
 
-#define RPG_CLIENT_UICAMERAUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0xEDF19B0)
-#define RPG_CLIENT_UICAMERAUTILS_GETSELECTDARKTEAMENTITY_OFFSET UNITYSDK_OFFSET(0xEDF1890)
+#define RPG_CLIENT_UICAMERAUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0xF7EBBB0)
+#define RPG_CLIENT_UICAMERAUTILS_GETSELECTDARKTEAMENTITY_OFFSET UNITYSDK_OFFSET(0xF7EBA90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UICameraUtils_TypeDefinitionIndex = 75282;
+	inline static constexpr unsigned int UICameraUtils_TypeDefinitionIndex = 76514;
 
 	class UICameraUtils : public ::System::Object
 	{

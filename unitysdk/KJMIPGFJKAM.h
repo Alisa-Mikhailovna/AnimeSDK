@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchMainMonster; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KJMIPGFJKAM_CTOR_OFFSET UNITYSDK_OFFSET(0xBCF3C60)
-#define KJMIPGFJKAM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBCF3CB0)
+#define KJMIPGFJKAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC3EDE80)
+#define KJMIPGFJKAM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3EDED0)
 
-inline static constexpr unsigned int KJMIPGFJKAM_TypeDefinitionIndex = 60505;
+inline static constexpr unsigned int KJMIPGFJKAM_TypeDefinitionIndex = 61641;
 
 	class KJMIPGFJKAM
 	{

@@ -2,50 +2,50 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-class LOPKOIMKGOF_BELPNMDCFEM;
+class LOPKOIMKGOF_IEGHMINKHBL;
 namespace System { class Action; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LOPKOIMKGOF_ALLCPAFCOLI_OFFSET UNITYSDK_OFFSET(0xC074480)
-#define LOPKOIMKGOF_CLNPFDLLDBH_OFFSET UNITYSDK_OFFSET(0xC074B40)
-#define LOPKOIMKGOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC075160)
-#define LOPKOIMKGOF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC073530)
-#define LOPKOIMKGOF_HIAFMADCMFO_OFFSET UNITYSDK_OFFSET(0xC0745B0)
-#define LOPKOIMKGOF_IBGHDEFBLKG_OFFSET UNITYSDK_OFFSET(0xC0747B0)
-#define LOPKOIMKGOF_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC073630)
-#define LOPKOIMKGOF_JPFLCMFBLDM_OFFSET UNITYSDK_OFFSET(0xC075120)
-#define LOPKOIMKGOF_KNCAEOGPAIA_OFFSET UNITYSDK_OFFSET(0xC074860)
-#define LOPKOIMKGOF_LDEPCHKJGCA_OFFSET UNITYSDK_OFFSET(0xC074CC0)
-#define LOPKOIMKGOF_LLANCOOEKKJ_OFFSET UNITYSDK_OFFSET(0xC074600)
-#define LOPKOIMKGOF_PEFCAOFOGIO_OFFSET UNITYSDK_OFFSET(0xC074680)
-#define LOPKOIMKGOF_PNMGHOBKFMN_OFFSET UNITYSDK_OFFSET(0xC074FA0)
-#define LOPKOIMKGOF_POJBDKANIHE_OFFSET UNITYSDK_OFFSET(0xC0744C0)
+#define LOPKOIMKGOF_ALLCPAFCOLI_OFFSET UNITYSDK_OFFSET(0xC7E3800)
+#define LOPKOIMKGOF_CLNPFDLLDBH_OFFSET UNITYSDK_OFFSET(0xC7E3E20)
+#define LOPKOIMKGOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E43B0)
+#define LOPKOIMKGOF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7E28B0)
+#define LOPKOIMKGOF_HIAFMADCMFO_OFFSET UNITYSDK_OFFSET(0xC7E3930)
+#define LOPKOIMKGOF_IBGHDEFBLKG_OFFSET UNITYSDK_OFFSET(0xC7E3AF0)
+#define LOPKOIMKGOF_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC7E29B0)
+#define LOPKOIMKGOF_JPFLCMFBLDM_OFFSET UNITYSDK_OFFSET(0xC7E4370)
+#define LOPKOIMKGOF_KNCAEOGPAIA_OFFSET UNITYSDK_OFFSET(0xC7E3B70)
+#define LOPKOIMKGOF_LDEPCHKJGCA_OFFSET UNITYSDK_OFFSET(0xC7E3F70)
+#define LOPKOIMKGOF_LLANCOOEKKJ_OFFSET UNITYSDK_OFFSET(0xC7E3980)
+#define LOPKOIMKGOF_PEFCAOFOGIO_OFFSET UNITYSDK_OFFSET(0xC7E3A00)
+#define LOPKOIMKGOF_PNMGHOBKFMN_OFFSET UNITYSDK_OFFSET(0xC7E4220)
+#define LOPKOIMKGOF_POJBDKANIHE_OFFSET UNITYSDK_OFFSET(0xC7E3840)
 
-inline static constexpr unsigned int LOPKOIMKGOF_TypeDefinitionIndex = 81522;
+inline static constexpr unsigned int LOPKOIMKGOF_TypeDefinitionIndex = 83427;
 
 	class LOPKOIMKGOF : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>*>* LELCKNAIGAP; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>* OCFGGPCIPLL; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>*>* CNNEDDJLHHF; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* LBMEHBKMAIL; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* LBMEHBKMAIL; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>*>* CNNEDDJLHHF; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>*>* LELCKNAIGAP; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Action*>* OCFGGPCIPLL; // 0x28
 		::System::Int32 OLLCNEODNDE; // 0x30
+		static ::UnityEngine::Vector3* StaticGet_AIINOKOMLMD()
+		{
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "LOPKOIMKGOF")->GetStaticField(0x160D0);
+		}
+
 		static ::UnityEngine::Vector3* StaticGet_AAFKKGHFMAA()
 		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "LOPKOIMKGOF")->GetStaticField(0x15870);
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "LOPKOIMKGOF")->GetStaticField(0x160DC);
 		}
 
 		static ::System::Boolean* StaticGet_EMIOBNKHPEH()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LOPKOIMKGOF")->GetStaticField(0x1587C);
-		}
-
-		static ::UnityEngine::Vector3* StaticGet_AIINOKOMLMD()
-		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "LOPKOIMKGOF")->GetStaticField(0x15880);
+			return (::System::Boolean*)UnitySDK::FromName("", "LOPKOIMKGOF")->GetStaticField(0x160E8);
 		}
 
 		::System::Void _ctor()
@@ -78,9 +78,9 @@ inline static constexpr unsigned int LOPKOIMKGOF_TypeDefinitionIndex = 81522;
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + LOPKOIMKGOF_LLANCOOEKKJ_OFFSET))(this, a1);
 		}
 
-		::System::Int32 PEFCAOFOGIO(::LOPKOIMKGOF_BELPNMDCFEM* a1)
+		::System::Int32 PEFCAOFOGIO(::LOPKOIMKGOF_IEGHMINKHBL* a1)
 		{
-			return ((::System::Int32(*)(::PVOID, ::LOPKOIMKGOF_BELPNMDCFEM*))((::PBYTE)hIl2Cpp + LOPKOIMKGOF_PEFCAOFOGIO_OFFSET))(this, a1);
+			return ((::System::Int32(*)(::PVOID, ::LOPKOIMKGOF_IEGHMINKHBL*))((::PBYTE)hIl2Cpp + LOPKOIMKGOF_PEFCAOFOGIO_OFFSET))(this, a1);
 		}
 
 		::System::Void IBGHDEFBLKG(::System::Int32 a1)

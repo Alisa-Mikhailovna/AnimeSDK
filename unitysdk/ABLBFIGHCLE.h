@@ -7,18 +7,18 @@ class GKPDKBNFDGM;
 namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ABLBFIGHCLE_CCTOR_OFFSET UNITYSDK_OFFSET(0xB768D00)
-#define ABLBFIGHCLE_JOKCJKOHIAJ_OFFSET UNITYSDK_OFFSET(0xB768960)
-#define ABLBFIGHCLE_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xB768B50)
+#define ABLBFIGHCLE_CCTOR_OFFSET UNITYSDK_OFFSET(0xBAB3200)
+#define ABLBFIGHCLE_JOKCJKOHIAJ_OFFSET UNITYSDK_OFFSET(0xBAB2E60)
+#define ABLBFIGHCLE_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xBAB3050)
 
-inline static constexpr unsigned int ABLBFIGHCLE_TypeDefinitionIndex = 63368;
+inline static constexpr unsigned int ABLBFIGHCLE_TypeDefinitionIndex = 64546;
 
 	class ABLBFIGHCLE : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::SwordTrainingResultType, ::System::Func_1<::FCCPECCFHLN*>*>** StaticGet_EEMPAAFDLAP()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::SwordTrainingResultType, ::System::Func_1<::FCCPECCFHLN*>*>**)UnitySDK::FromName("", "ABLBFIGHCLE")->GetStaticField(0x39C30);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::SwordTrainingResultType, ::System::Func_1<::FCCPECCFHLN*>*>**)UnitySDK::FromName("", "ABLBFIGHCLE")->GetStaticField(0x1AC60);
 		}
 
 		static ::System::Void _cctor()

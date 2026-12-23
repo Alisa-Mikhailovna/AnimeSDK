@@ -5,35 +5,35 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define HIIBKHBAJOI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16C33410)
-#define HIIBKHBAJOI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16C33450)
-#define HIIBKHBAJOI___C__CREATEITEM_B__1_0_OFFSET UNITYSDK_OFFSET(0x16C33460)
-#define HIIBKHBAJOI___C__CREATEITEM_B__1_1_OFFSET UNITYSDK_OFFSET(0x16C33500)
-#define HIIBKHBAJOI___C__CREATEITEM_B__1_2_OFFSET UNITYSDK_OFFSET(0x16C335A0)
+#define HIIBKHBAJOI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x177AB9D0)
+#define HIIBKHBAJOI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x177ABA10)
+#define HIIBKHBAJOI___C__CREATEITEM_B__1_0_OFFSET UNITYSDK_OFFSET(0x177ABA20)
+#define HIIBKHBAJOI___C__CREATEITEM_B__1_1_OFFSET UNITYSDK_OFFSET(0x177ABAC0)
+#define HIIBKHBAJOI___C__CREATEITEM_B__1_2_OFFSET UNITYSDK_OFFSET(0x177ABB60)
 
-inline static constexpr unsigned int HIIBKHBAJOI___c_TypeDefinitionIndex = 67481;
+inline static constexpr unsigned int HIIBKHBAJOI___c_TypeDefinitionIndex = 68673;
 
 	class HIIBKHBAJOI___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_1<::System::String*>** StaticGet___9__1_2()
 		{
-			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC580);
-		}
-
-		static ::System::Func_1<::System::String*>** StaticGet___9__1_0()
-		{
-			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC588);
+			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x781B0);
 		}
 
 		static ::System::Func_1<::System::String*>** StaticGet___9__1_1()
 		{
-			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC590);
+			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x781B8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC598);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x781C0);
+		}
+
+		static ::System::Func_1<::System::String*>** StaticGet___9__1_0()
+		{
+			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x781C8);
 		}
 
 		static ::System::Void _cctor()

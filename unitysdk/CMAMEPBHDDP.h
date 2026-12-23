@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class LDMBNFAMCOI;
 
-#define CMAMEPBHDDP_CTOR_OFFSET UNITYSDK_OFFSET(0xE363460)
+#define CMAMEPBHDDP_CTOR_OFFSET UNITYSDK_OFFSET(0xED6C030)
 
-inline static constexpr unsigned int CMAMEPBHDDP_TypeDefinitionIndex = 83344;
+inline static constexpr unsigned int CMAMEPBHDDP_TypeDefinitionIndex = 85271;
 
 	class CMAMEPBHDDP : public ::System::Object
 	{

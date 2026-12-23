@@ -4,10 +4,10 @@
 class GBDIKBFIMIM;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define EDGKHGLGIGD_CTOR_OFFSET UNITYSDK_OFFSET(0x140D0E40)
-#define EDGKHGLGIGD_DPMMPFGKAFJ_OFFSET UNITYSDK_OFFSET(0x140D1490)
+#define EDGKHGLGIGD_CTOR_OFFSET UNITYSDK_OFFSET(0x15CFC6B0)
+#define EDGKHGLGIGD_DPMMPFGKAFJ_OFFSET UNITYSDK_OFFSET(0x15CFCD00)
 
-inline static constexpr unsigned int EDGKHGLGIGD_TypeDefinitionIndex = 83848;
+inline static constexpr unsigned int EDGKHGLGIGD_TypeDefinitionIndex = 85775;
 
 	class EDGKHGLGIGD : public ::System::Object
 	{

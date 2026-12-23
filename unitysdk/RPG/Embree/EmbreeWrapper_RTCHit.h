@@ -3,7 +3,7 @@
 
 namespace RPG::Embree
 {
-	inline static constexpr unsigned int EmbreeWrapper_RTCHit_TypeDefinitionIndex = 48049;
+	inline static constexpr unsigned int EmbreeWrapper_RTCHit_TypeDefinitionIndex = 48895;
 
 	struct alignas(4) EmbreeWrapper_RTCHit
 	{

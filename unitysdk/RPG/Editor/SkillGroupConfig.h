@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class RectTransform; }
 
-#define RPG_EDITOR_SKILLGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6CCF0)
+#define RPG_EDITOR_SKILLGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF964170)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int SkillGroupConfig_TypeDefinitionIndex = 53147;
+	inline static constexpr unsigned int SkillGroupConfig_TypeDefinitionIndex = 54259;
 
 	class SkillGroupConfig : public ::System::Object
 	{

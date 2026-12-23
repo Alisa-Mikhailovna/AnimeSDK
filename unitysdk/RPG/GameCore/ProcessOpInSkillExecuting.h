@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ProcessOpInSkillExecuting; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PROCESSOPINSKILLEXECUTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB5B970)
-#define RPG_GAMECORE_PROCESSOPINSKILLEXECUTING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB5B980)
-#define RPG_GAMECORE_PROCESSOPINSKILLEXECUTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB5B940)
+#define RPG_GAMECORE_PROCESSOPINSKILLEXECUTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA33670)
+#define RPG_GAMECORE_PROCESSOPINSKILLEXECUTING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA33680)
+#define RPG_GAMECORE_PROCESSOPINSKILLEXECUTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA33640)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ProcessOpInSkillExecuting_TypeDefinitionIndex = 22891;
+	inline static constexpr unsigned int ProcessOpInSkillExecuting_TypeDefinitionIndex = 23539;
 
 	class ProcessOpInSkillExecuting : public ::RPG::GameCore::TaskConfig
 	{

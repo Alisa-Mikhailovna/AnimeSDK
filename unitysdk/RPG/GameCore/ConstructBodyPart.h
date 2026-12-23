@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ConstructBodyPart; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONSTRUCTBODYPART_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7ECD40)
-#define RPG_GAMECORE_CONSTRUCTBODYPART_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7ECD60)
-#define RPG_GAMECORE_CONSTRUCTBODYPART_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7ECD00)
+#define RPG_GAMECORE_CONSTRUCTBODYPART_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6AC900)
+#define RPG_GAMECORE_CONSTRUCTBODYPART_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6AC920)
+#define RPG_GAMECORE_CONSTRUCTBODYPART_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6AC8C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConstructBodyPart_TypeDefinitionIndex = 23121;
+	inline static constexpr unsigned int ConstructBodyPart_TypeDefinitionIndex = 23769;
 
 	class ConstructBodyPart : public ::RPG::GameCore::TaskConfig
 	{

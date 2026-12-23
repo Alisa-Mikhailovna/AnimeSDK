@@ -7,20 +7,20 @@
 namespace RPG::GameCore { class AdventureModifierInstance; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define HMCLPKKBHGH_ABBKNIKBKPP_OFFSET UNITYSDK_OFFSET(0x16D15820)
-#define HMCLPKKBHGH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D15550)
-#define HMCLPKKBHGH_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x16D15890)
-#define HMCLPKKBHGH_IEHGJKIODLM_OFFSET UNITYSDK_OFFSET(0x16D155A0)
-#define HMCLPKKBHGH_NDAENKCAIJF_OFFSET UNITYSDK_OFFSET(0x16D156F0)
+#define HMCLPKKBHGH_ABBKNIKBKPP_OFFSET UNITYSDK_OFFSET(0x17853180)
+#define HMCLPKKBHGH_CTOR_OFFSET UNITYSDK_OFFSET(0x17852EB0)
+#define HMCLPKKBHGH_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x178531F0)
+#define HMCLPKKBHGH_IEHGJKIODLM_OFFSET UNITYSDK_OFFSET(0x17852F00)
+#define HMCLPKKBHGH_NDAENKCAIJF_OFFSET UNITYSDK_OFFSET(0x17853050)
 
-inline static constexpr unsigned int HMCLPKKBHGH_TypeDefinitionIndex = 58255;
+inline static constexpr unsigned int HMCLPKKBHGH_TypeDefinitionIndex = 59387;
 
 	class HMCLPKKBHGH : public ::NHPNLANLMDB
 	{
 	public:
-		::RPG::GameCore::AdventureModifierBehaviorFlag _Flag_k__BackingField; // 0x90
-		::System::Nullable_1<::System::Single> KMNKEBCIPEM; // 0x94
-		::System::Nullable_1<::System::Single> HDEPECEDLBO; // 0x9C
+		::System::Nullable_1<::System::Single> KMNKEBCIPEM; // 0x90
+		::System::Nullable_1<::System::Single> HDEPECEDLBO; // 0x98
+		::RPG::GameCore::AdventureModifierBehaviorFlag _Flag_k__BackingField; // 0xA0
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + HMCLPKKBHGH_CTOR_OFFSET))(this, a1);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightGamePlayResType_TypeDefinitionIndex = 13518;
+	inline static constexpr unsigned int GridFightGamePlayResType_TypeDefinitionIndex = 13884;
 
 	enum class GridFightGamePlayResType : ::System::Int32
 	{

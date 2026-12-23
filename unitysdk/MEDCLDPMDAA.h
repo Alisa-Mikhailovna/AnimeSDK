@@ -10,35 +10,35 @@ namespace Sofa::Core { class SimpleCommand; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MEDCLDPMDAA_ADD_EXITREQUESTED_OFFSET UNITYSDK_OFFSET(0xC16D9B0)
-#define MEDCLDPMDAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC16D590)
-#define MEDCLDPMDAA_GET_ARCHIVETIMETEXT_OFFSET UNITYSDK_OFFSET(0xC16D7E0)
-#define MEDCLDPMDAA_GET_FAVOURTEXT_OFFSET UNITYSDK_OFFSET(0xC16D820)
-#define MEDCLDPMDAA_GET_ISFAVOUR_OFFSET UNITYSDK_OFFSET(0xC16D810)
-#define MEDCLDPMDAA_GET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xC16D7D0)
-#define MEDCLDPMDAA_GET_SELECTEDTABINDEX_OFFSET UNITYSDK_OFFSET(0xC16D800)
-#define MEDCLDPMDAA_GET_TABS_OFFSET UNITYSDK_OFFSET(0xC16D7C0)
-#define MEDCLDPMDAA_GET_VERSIONTEXT_OFFSET UNITYSDK_OFFSET(0xC16D7F0)
-#define MEDCLDPMDAA_MAFKACBNNIJ_OFFSET UNITYSDK_OFFSET(0xC16D830)
-#define MEDCLDPMDAA_NJHJMCAOCBC_OFFSET UNITYSDK_OFFSET(0xC16D8F0)
-#define MEDCLDPMDAA_REMOVE_EXITREQUESTED_OFFSET UNITYSDK_OFFSET(0xC16DA10)
-#define MEDCLDPMDAA__GET_ONEXITCOMMAND_B__27_0_OFFSET UNITYSDK_OFFSET(0xC16DB90)
-#define MEDCLDPMDAA__GET_ONFAVOURCOMMAND_B__24_0_OFFSET UNITYSDK_OFFSET(0xC16DA70)
+#define MEDCLDPMDAA_ADD_EXITREQUESTED_OFFSET UNITYSDK_OFFSET(0xC8EFEB0)
+#define MEDCLDPMDAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC8EFA90)
+#define MEDCLDPMDAA_GET_ARCHIVETIMETEXT_OFFSET UNITYSDK_OFFSET(0xC8EFCE0)
+#define MEDCLDPMDAA_GET_FAVOURTEXT_OFFSET UNITYSDK_OFFSET(0xC8EFD20)
+#define MEDCLDPMDAA_GET_ISFAVOUR_OFFSET UNITYSDK_OFFSET(0xC8EFD10)
+#define MEDCLDPMDAA_GET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xC8EFCD0)
+#define MEDCLDPMDAA_GET_SELECTEDTABINDEX_OFFSET UNITYSDK_OFFSET(0xC8EFD00)
+#define MEDCLDPMDAA_GET_TABS_OFFSET UNITYSDK_OFFSET(0xC8EFCC0)
+#define MEDCLDPMDAA_GET_VERSIONTEXT_OFFSET UNITYSDK_OFFSET(0xC8EFCF0)
+#define MEDCLDPMDAA_MAFKACBNNIJ_OFFSET UNITYSDK_OFFSET(0xC8EFD30)
+#define MEDCLDPMDAA_NJHJMCAOCBC_OFFSET UNITYSDK_OFFSET(0xC8EFDF0)
+#define MEDCLDPMDAA_REMOVE_EXITREQUESTED_OFFSET UNITYSDK_OFFSET(0xC8EFF10)
+#define MEDCLDPMDAA__GET_ONEXITCOMMAND_B__27_0_OFFSET UNITYSDK_OFFSET(0xC8F0090)
+#define MEDCLDPMDAA__GET_ONFAVOURCOMMAND_B__24_0_OFFSET UNITYSDK_OFFSET(0xC8EFF70)
 
-inline static constexpr unsigned int MEDCLDPMDAA_TypeDefinitionIndex = 75582;
+inline static constexpr unsigned int MEDCLDPMDAA_TypeDefinitionIndex = 76816;
 
 	class MEDCLDPMDAA : public ::System::Object
 	{
 	public:
-		::Sofa::Core::SimpleCommand* GFFLPAOPOHA; // 0x10
-		::R3::Observable_1<::System::String*>* _FavourText_k__BackingField; // 0x18
-		::System::String* _ArchiveTimeText_k__BackingField; // 0x20
-		::System::Action* ExitRequested; // 0x28
-		::System::String* _VersionText_k__BackingField; // 0x30
-		::R3::ReactiveProperty_1<::System::Int32>* _SelectedTabIndex_k__BackingField; // 0x38
-		::R3::ReactiveProperty_1<::System::Boolean>* _IsFavour_k__BackingField; // 0x40
-		::Sofa::Core::SimpleCommand* FKPDLPNELCO; // 0x48
-		::ObservableCollections::ObservableList_1<::RPG::Client::Ui::Samples::GridFightSettleTabViewModel*>* _Tabs_k__BackingField; // 0x50
+		::R3::ReactiveProperty_1<::System::Boolean>* _IsFavour_k__BackingField; // 0x10
+		::System::Action* ExitRequested; // 0x18
+		::R3::Observable_1<::System::String*>* _FavourText_k__BackingField; // 0x20
+		::Sofa::Core::SimpleCommand* GFFLPAOPOHA; // 0x28
+		::Sofa::Core::SimpleCommand* FKPDLPNELCO; // 0x30
+		::System::String* _VersionText_k__BackingField; // 0x38
+		::ObservableCollections::ObservableList_1<::RPG::Client::Ui::Samples::GridFightSettleTabViewModel*>* _Tabs_k__BackingField; // 0x40
+		::R3::ReactiveProperty_1<::System::Int32>* _SelectedTabIndex_k__BackingField; // 0x48
+		::System::String* _ArchiveTimeText_k__BackingField; // 0x50
 		::System::Boolean _IsFinished_k__BackingField; // 0x58
 		::System::Void _ctor(::System::Boolean a1, ::System::String* a2, ::System::String* a3)
 		{

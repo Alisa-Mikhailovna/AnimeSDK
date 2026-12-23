@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int HandleAxis_TypeDefinitionIndex = 45468;
+	inline static constexpr unsigned int HandleAxis_TypeDefinitionIndex = 46296;
 
 	enum class HandleAxis : ::System::Int32
 	{

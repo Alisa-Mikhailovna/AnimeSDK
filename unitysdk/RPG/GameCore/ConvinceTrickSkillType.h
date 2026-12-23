@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConvinceTrickSkillType_TypeDefinitionIndex = 25054;
+	inline static constexpr unsigned int ConvinceTrickSkillType_TypeDefinitionIndex = 25709;
 
 	enum class ConvinceTrickSkillType : ::System::Int32
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesAvatarEmojiEffectInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESAVATAREMOJIEFFECTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB39EA0)
-#define RPG_GAMECORE_PLANETFESAVATAREMOJIEFFECTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB39D20)
+#define RPG_GAMECORE_PLANETFESAVATAREMOJIEFFECTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E4470)
+#define RPG_GAMECORE_PLANETFESAVATAREMOJIEFFECTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9E42F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesAvatarEmojiEffectInfo_TypeDefinitionIndex = 16413;
+	inline static constexpr unsigned int PlanetFesAvatarEmojiEffectInfo_TypeDefinitionIndex = 16844;
 
 	class PlanetFesAvatarEmojiEffectInfo : public ::RPG::GameCore::JsonConfig
 	{

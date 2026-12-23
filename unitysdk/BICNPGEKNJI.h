@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AutoUseUltraSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BICNPGEKNJI_CTOR_OFFSET UNITYSDK_OFFSET(0xBE28EC0)
-#define BICNPGEKNJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE28EF0)
+#define BICNPGEKNJI_CTOR_OFFSET UNITYSDK_OFFSET(0xC53FF00)
+#define BICNPGEKNJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC53FF30)
 
-inline static constexpr unsigned int BICNPGEKNJI_TypeDefinitionIndex = 56042;
+inline static constexpr unsigned int BICNPGEKNJI_TypeDefinitionIndex = 57171;
 
 	class BICNPGEKNJI
 	{

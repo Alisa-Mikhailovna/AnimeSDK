@@ -9,13 +9,13 @@ namespace RPG::GameCore { class EntityPosAdaptionConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_CREATESHAREDSUMMONUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F7ED0)
-#define RPG_GAMECORE_CREATESHAREDSUMMONUNIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F8080)
-#define RPG_GAMECORE_CREATESHAREDSUMMONUNIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F7E90)
+#define RPG_GAMECORE_CREATESHAREDSUMMONUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B7B30)
+#define RPG_GAMECORE_CREATESHAREDSUMMONUNIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B7CE0)
+#define RPG_GAMECORE_CREATESHAREDSUMMONUNIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B7AF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreateSharedSummonUnit_TypeDefinitionIndex = 21505;
+	inline static constexpr unsigned int CreateSharedSummonUnit_TypeDefinitionIndex = 22152;
 
 	class CreateSharedSummonUnit : public ::RPG::GameCore::TaskConfig
 	{

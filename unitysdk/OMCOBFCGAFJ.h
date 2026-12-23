@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define OMCOBFCGAFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC81F830)
+#define OMCOBFCGAFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD021B40)
 
-inline static constexpr unsigned int OMCOBFCGAFJ_TypeDefinitionIndex = 53171;
+inline static constexpr unsigned int OMCOBFCGAFJ_TypeDefinitionIndex = 54283;
 
 	class OMCOBFCGAFJ : public ::System::Attribute
 	{

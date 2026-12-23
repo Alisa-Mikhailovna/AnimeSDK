@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Type; }
 
-#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_C__ANONSTOREY0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB46CE0)
+#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_C__ANONSTOREY0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D962310)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int GenericDelegateFactory__Create_c__AnonStorey0_TypeDefinitionIndex = 7130;
+	inline static constexpr unsigned int GenericDelegateFactory__Create_c__AnonStorey0_TypeDefinitionIndex = 7143;
 
 	class GenericDelegateFactory__Create_c__AnonStorey0 : public ::System::Object
 	{

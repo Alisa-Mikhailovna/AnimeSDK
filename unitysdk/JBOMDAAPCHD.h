@@ -4,16 +4,16 @@
 namespace System { class String; }
 namespace UnityEngine::UI { class Image; }
 
-#define JBOMDAAPCHD_CTOR_OFFSET UNITYSDK_OFFSET(0xB8AFED0)
-#define JBOMDAAPCHD_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xB8AFE00)
-#define JBOMDAAPCHD__ONBIND_OFFSET UNITYSDK_OFFSET(0xB8AFD30)
+#define JBOMDAAPCHD_CTOR_OFFSET UNITYSDK_OFFSET(0xBF8C5D0)
+#define JBOMDAAPCHD_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xBF8C500)
+#define JBOMDAAPCHD__ONBIND_OFFSET UNITYSDK_OFFSET(0xBF8C430)
 
-inline static constexpr unsigned int JBOMDAAPCHD_TypeDefinitionIndex = 73306;
+inline static constexpr unsigned int JBOMDAAPCHD_TypeDefinitionIndex = 74517;
 
 	class JBOMDAAPCHD : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Image* LPMHMLOGPPN; // 0x60
+		::UnityEngine::UI::Image* LPMHMLOGPPN; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JBOMDAAPCHD_CTOR_OFFSET))(this);

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HOIDGPICBOJ_TypeDefinitionIndex = 29711;
+inline static constexpr unsigned int HOIDGPICBOJ_TypeDefinitionIndex = 30471;
 
 	enum class HOIDGPICBOJ : ::System::Int32
 	{

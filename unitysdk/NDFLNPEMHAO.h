@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NDFLNPEMHAO_TypeDefinitionIndex = 68922;
+inline static constexpr unsigned int NDFLNPEMHAO_TypeDefinitionIndex = 70123;
 
 	class NDFLNPEMHAO
 	{

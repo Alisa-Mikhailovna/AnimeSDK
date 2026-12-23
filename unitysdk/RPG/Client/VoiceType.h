@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VoiceType_TypeDefinitionIndex = 62760;
+	inline static constexpr unsigned int VoiceType_TypeDefinitionIndex = 63936;
 
 	enum class VoiceType : ::System::Int32
 	{

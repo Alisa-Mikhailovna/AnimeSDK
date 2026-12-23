@@ -4,29 +4,29 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define HJDGINDNJEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16C5D190)
-#define HJDGINDNJEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16C5D1C0)
-#define HJDGINDNJEM___C__FROMHTTP_B__2_0_OFFSET UNITYSDK_OFFSET(0x16C5D1E0)
-#define HJDGINDNJEM___C__FROMSERVERARCHIVE_B__1_0_OFFSET UNITYSDK_OFFSET(0x16C5D1D0)
+#define HJDGINDNJEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x177D9110)
+#define HJDGINDNJEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x177D9140)
+#define HJDGINDNJEM___C__FROMHTTP_B__2_0_OFFSET UNITYSDK_OFFSET(0x177D9160)
+#define HJDGINDNJEM___C__FROMSERVERARCHIVE_B__1_0_OFFSET UNITYSDK_OFFSET(0x177D9150)
 
-inline static constexpr unsigned int HJDGINDNJEM___c_TypeDefinitionIndex = 69467;
+inline static constexpr unsigned int HJDGINDNJEM___c_TypeDefinitionIndex = 70668;
 
 	class HJDGINDNJEM___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::System::UInt32, ::System::Int32>** StaticGet___9__2_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFFD0);
+			return (::System::Func_2<::System::UInt32, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78450);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::System::Int32>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFFD8);
+			return (::System::Func_2<::System::UInt32, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78458);
 		}
 
-		static ::System::Func_2<::System::UInt32, ::System::Int32>** StaticGet___9__2_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFFE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78460);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WorldType_TypeDefinitionIndex = 10499;
+	inline static constexpr unsigned int WorldType_TypeDefinitionIndex = 10790;
 
 	enum class WorldType : ::System::Int32
 	{

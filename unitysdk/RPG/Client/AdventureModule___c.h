@@ -7,37 +7,37 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ADVENTUREMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF51110)
-#define RPG_CLIENT_ADVENTUREMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF51140)
-#define RPG_CLIENT_ADVENTUREMODULE___C__GETTRAINOUTSIDESCENEID_B__86_0_OFFSET UNITYSDK_OFFSET(0xCF51150)
-#define RPG_CLIENT_ADVENTUREMODULE___C__GETTRAINOUTSIDESCENEID_B__86_1_OFFSET UNITYSDK_OFFSET(0xCF51190)
-#define RPG_CLIENT_ADVENTUREMODULE___C__TRIGGERONFINISHPERFORMANCESTANDALONEPLAY_B__328_0_OFFSET UNITYSDK_OFFSET(0xCF511B0)
+#define RPG_CLIENT_ADVENTUREMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD840AE0)
+#define RPG_CLIENT_ADVENTUREMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD840B10)
+#define RPG_CLIENT_ADVENTUREMODULE___C__GETTRAINOUTSIDESCENEID_B__86_0_OFFSET UNITYSDK_OFFSET(0xD840B20)
+#define RPG_CLIENT_ADVENTUREMODULE___C__GETTRAINOUTSIDESCENEID_B__86_1_OFFSET UNITYSDK_OFFSET(0xD840B60)
+#define RPG_CLIENT_ADVENTUREMODULE___C__TRIGGERONFINISHPERFORMANCESTANDALONEPLAY_B__328_0_OFFSET UNITYSDK_OFFSET(0xD840B80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventureModule___c_TypeDefinitionIndex = 63423;
+	inline static constexpr unsigned int AdventureModule___c_TypeDefinitionIndex = 64601;
 
 	class AdventureModule___c : public ::System::Object
 	{
 	public:
+		static ::System::Action** StaticGet___9__328_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x443B0);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39B40);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x443B8);
 		}
 
 		static ::System::Comparison_1<::RPG::GameCore::TrainExteriorConfigRow*>** StaticGet___9__86_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::TrainExteriorConfigRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39B48);
+			return (::System::Comparison_1<::RPG::GameCore::TrainExteriorConfigRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x443C0);
 		}
 
 		static ::System::Func_2<::RPG::GameCore::TrainExteriorConfigRow*, ::System::Boolean>** StaticGet___9__86_1()
 		{
-			return (::System::Func_2<::RPG::GameCore::TrainExteriorConfigRow*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39B50);
-		}
-
-		static ::System::Action** StaticGet___9__328_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39B58);
+			return (::System::Func_2<::RPG::GameCore::TrainExteriorConfigRow*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x443C8);
 		}
 
 		static ::System::Void _cctor()

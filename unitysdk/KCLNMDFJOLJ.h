@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByAttackTargetCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCLNMDFJOLJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBBC83D0)
-#define KCLNMDFJOLJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBC84B0)
+#define KCLNMDFJOLJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC2AE860)
+#define KCLNMDFJOLJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2AE940)
 
-inline static constexpr unsigned int KCLNMDFJOLJ_TypeDefinitionIndex = 56606;
+inline static constexpr unsigned int KCLNMDFJOLJ_TypeDefinitionIndex = 57735;
 
 	class KCLNMDFJOLJ
 	{

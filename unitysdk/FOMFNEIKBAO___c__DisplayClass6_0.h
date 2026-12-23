@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int FOMFNEIKBAO___c__DisplayClass6_0_TypeDefinitionIndex = 45195;
+inline static constexpr unsigned int FOMFNEIKBAO___c__DisplayClass6_0_TypeDefinitionIndex = 45925;
 
 	class FOMFNEIKBAO___c__DisplayClass6_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattleHudCardPileBtnViewModel_TypeDefinitionIndex = 83675;
+	inline static constexpr unsigned int IFateRinBattleHudCardPileBtnViewModel_TypeDefinitionIndex = 85602;
 
 	class IFateRinBattleHudCardPileBtnViewModel
 	{

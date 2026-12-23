@@ -4,12 +4,12 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MESSAGEPACK_INTERNAL_CODEGENHELPERS_GETARRAYFROMNULLABLESEQUENCE_OFFSET UNITYSDK_OFFSET(0x1CD14410)
-#define MESSAGEPACK_INTERNAL_CODEGENHELPERS_GETENCODEDSTRINGBYTES_OFFSET UNITYSDK_OFFSET(0x1CD13E20)
+#define MESSAGEPACK_INTERNAL_CODEGENHELPERS_GETARRAYFROMNULLABLESEQUENCE_OFFSET UNITYSDK_OFFSET(0x1DB2FF60)
+#define MESSAGEPACK_INTERNAL_CODEGENHELPERS_GETENCODEDSTRINGBYTES_OFFSET UNITYSDK_OFFSET(0x1DB2F970)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int CodeGenHelpers_TypeDefinitionIndex = 7299;
+	inline static constexpr unsigned int CodeGenHelpers_TypeDefinitionIndex = 7312;
 
 	class CodeGenHelpers : public ::System::Object
 	{

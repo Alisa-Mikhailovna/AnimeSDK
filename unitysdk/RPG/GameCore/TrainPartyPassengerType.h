@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyPassengerType_TypeDefinitionIndex = 10650;
+	inline static constexpr unsigned int TrainPartyPassengerType_TypeDefinitionIndex = 10941;
 
 	enum class TrainPartyPassengerType : ::System::Int32
 	{

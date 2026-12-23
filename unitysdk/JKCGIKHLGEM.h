@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JKCGIKHLGEM_OHKNLDMIKCE_OFFSET UNITYSDK_OFFSET(0xBA3C010)
+#define JKCGIKHLGEM_OHKNLDMIKCE_OFFSET UNITYSDK_OFFSET(0xC128880)
 
-inline static constexpr unsigned int JKCGIKHLGEM_TypeDefinitionIndex = 71351;
+inline static constexpr unsigned int JKCGIKHLGEM_TypeDefinitionIndex = 72557;
 
 	class JKCGIKHLGEM : public ::System::Object
 	{

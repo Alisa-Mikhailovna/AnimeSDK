@@ -4,14 +4,13 @@
 namespace RPG::Client { class IPlanetFesBuff; }
 namespace RPG::Client { class PlanetFesActiveBuff; }
 
-#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS153_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE65AD20)
-#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS153_1__CALCINCOMEAFTERSWITCHAVATAR_B__2_OFFSET UNITYSDK_OFFSET(0xE65AD30)
+#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS153_1_CTOR_OFFSET UNITYSDK_OFFSET(0xEFCE520)
+#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS153_1__CALCINCOMEAFTERSWITCHAVATAR_B__2_OFFSET UNITYSDK_OFFSET(0xEFCE530)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesModule___c__DisplayClass153_1_TypeDefinitionIndex = 68585;
+	inline static constexpr unsigned int PlanetFesModule___c__DisplayClass153_1_TypeDefinitionIndex = 69777;
 
-	template <typename T>
 	class PlanetFesModule___c__DisplayClass153_1 : public ::System::Object
 	{
 	public:

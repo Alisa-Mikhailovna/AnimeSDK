@@ -9,11 +9,11 @@ namespace RPG::GameCore { class LevelNavNodeConditionInfos; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PICMINKDDFA_FMAKAHMBAPF_1_OFFSET UNITYSDK_OFFSET(0xCB85010)
-#define PICMINKDDFA_FMAKAHMBAPF_2_OFFSET UNITYSDK_OFFSET(0xCB850A0)
-#define PICMINKDDFA_FMAKAHMBAPF_OFFSET UNITYSDK_OFFSET(0xCB84E00)
+#define PICMINKDDFA_FMAKAHMBAPF_1_OFFSET UNITYSDK_OFFSET(0xD3A2070)
+#define PICMINKDDFA_FMAKAHMBAPF_2_OFFSET UNITYSDK_OFFSET(0xD3A2100)
+#define PICMINKDDFA_FMAKAHMBAPF_OFFSET UNITYSDK_OFFSET(0xD3A1E60)
 
-inline static constexpr unsigned int PICMINKDDFA_TypeDefinitionIndex = 76746;
+inline static constexpr unsigned int PICMINKDDFA_TypeDefinitionIndex = 77990;
 
 	class PICMINKDDFA : public ::System::Object
 	{

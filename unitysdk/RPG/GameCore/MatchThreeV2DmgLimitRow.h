@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeV2DmgLimitRow; }
 
-#define RPG_GAMECORE_MATCHTHREEV2DMGLIMITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA76B20)
-#define RPG_GAMECORE_MATCHTHREEV2DMGLIMITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA769B0)
+#define RPG_GAMECORE_MATCHTHREEV2DMGLIMITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F920F80)
+#define RPG_GAMECORE_MATCHTHREEV2DMGLIMITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F920E10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeV2DmgLimitRow_TypeDefinitionIndex = 12013;
+	inline static constexpr unsigned int MatchThreeV2DmgLimitRow_TypeDefinitionIndex = 12376;
 
 	class MatchThreeV2DmgLimitRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 BasicDamage; // 0x10
-		::System::UInt32 Round; // 0x14
-		::System::UInt32 MaxDamage; // 0x18
+		::System::UInt32 MaxDamage; // 0x10
+		::System::UInt32 BasicDamage; // 0x14
+		::System::UInt32 Round; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MATCHTHREEV2DMGLIMITROW_CTOR_OFFSET))(this);

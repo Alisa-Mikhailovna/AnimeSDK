@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ChimeraBattlePostEvent; }
 namespace RPG::GameCore { class ChimeraBattleTargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERABATTLEPOSTEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A8420)
-#define RPG_GAMECORE_CHIMERABATTLEPOSTEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7A8430)
-#define RPG_GAMECORE_CHIMERABATTLEPOSTEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7AA200)
+#define RPG_GAMECORE_CHIMERABATTLEPOSTEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F657020)
+#define RPG_GAMECORE_CHIMERABATTLEPOSTEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F657030)
+#define RPG_GAMECORE_CHIMERABATTLEPOSTEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6580C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraBattlePostEvent_TypeDefinitionIndex = 16003;
+	inline static constexpr unsigned int ChimeraBattlePostEvent_TypeDefinitionIndex = 16373;
 
 	class ChimeraBattlePostEvent : public ::RPG::GameCore::ChimeraAbilityProgressBase
 	{

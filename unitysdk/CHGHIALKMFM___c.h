@@ -5,23 +5,23 @@ class DIGCDGKOBMK;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define CHGHIALKMFM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D6CD120)
-#define CHGHIALKMFM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6CD160)
-#define CHGHIALKMFM___C__GET_ISOVERLAPFREE_B__31_0_OFFSET UNITYSDK_OFFSET(0x1D6CD170)
+#define CHGHIALKMFM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E510150)
+#define CHGHIALKMFM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E510190)
+#define CHGHIALKMFM___C__GET_ISOVERLAPFREE_B__31_0_OFFSET UNITYSDK_OFFSET(0x1E5101A0)
 
-inline static constexpr unsigned int CHGHIALKMFM___c_TypeDefinitionIndex = 42781;
+inline static constexpr unsigned int CHGHIALKMFM___c_TypeDefinitionIndex = 43426;
 
 	class CHGHIALKMFM___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xEB90);
-		}
-
 		static ::System::Func_2<::DIGCDGKOBMK*, ::System::Boolean>** StaticGet___9__31_0()
 		{
-			return (::System::Func_2<::DIGCDGKOBMK*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xEB98);
+			return (::System::Func_2<::DIGCDGKOBMK*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51230);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51238);
 		}
 
 		static ::System::Void _cctor()

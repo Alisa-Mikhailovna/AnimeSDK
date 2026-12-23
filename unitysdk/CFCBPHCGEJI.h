@@ -3,17 +3,18 @@
 #include "unitysdk/MJMCCBBANDN.h"
 #include "unitysdk/System/Object.h"
 
-#define CFCBPHCGEJI_CTOR_OFFSET UNITYSDK_OFFSET(0xD36DFC0)
-#define CFCBPHCGEJI_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xD36E010)
+#define CFCBPHCGEJI_CTOR_OFFSET UNITYSDK_OFFSET(0xDD75330)
+#define CFCBPHCGEJI_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xDD753A0)
 
-inline static constexpr unsigned int CFCBPHCGEJI_TypeDefinitionIndex = 71479;
+inline static constexpr unsigned int CFCBPHCGEJI_TypeDefinitionIndex = 72685;
 
 	class CFCBPHCGEJI : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::MJMCCBBANDN>* PJJEKELFPJA; // 0x10
-		::System::Int32 GMIDJMPLOJJ; // 0x18
-		::System::Boolean JHLDDMECMDC; // 0x1C
+		::System::Boolean JHLDDMECMDC; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::Int32 GMIDJMPLOJJ; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CFCBPHCGEJI_CTOR_OFFSET))(this);

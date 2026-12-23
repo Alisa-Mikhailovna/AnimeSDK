@@ -6,29 +6,29 @@ namespace RPG::Client { class GridFightRole; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FALOGMPHKKH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16598430)
-#define FALOGMPHKKH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16598470)
-#define FALOGMPHKKH___C__GET_ISVALID_B__5_0_OFFSET UNITYSDK_OFFSET(0x16598480)
-#define FALOGMPHKKH___C__GET_ISVALID_B__5_1_OFFSET UNITYSDK_OFFSET(0x16598540)
+#define FALOGMPHKKH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17072EB0)
+#define FALOGMPHKKH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17072EF0)
+#define FALOGMPHKKH___C__GET_ISVALID_B__5_0_OFFSET UNITYSDK_OFFSET(0x17072F00)
+#define FALOGMPHKKH___C__GET_ISVALID_B__5_1_OFFSET UNITYSDK_OFFSET(0x17072FC0)
 
-inline static constexpr unsigned int FALOGMPHKKH___c_TypeDefinitionIndex = 66875;
+inline static constexpr unsigned int FALOGMPHKKH___c_TypeDefinitionIndex = 68068;
 
 	class FALOGMPHKKH___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::GridFightProjection*, ::System::Boolean>** StaticGet___9__5_1()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightProjection*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41150);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__5_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41158);
+			return (::System::Func_2<::RPG::Client::GridFightProjection*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BAC0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41160);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BAC8);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__5_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BAD0);
 		}
 
 		static ::System::Void _cctor()

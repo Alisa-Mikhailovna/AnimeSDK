@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraPageState_TypeDefinitionIndex = 64854;
+	inline static constexpr unsigned int ChimeraPageState_TypeDefinitionIndex = 66038;
 
 	enum class ChimeraPageState : ::System::UInt32
 	{

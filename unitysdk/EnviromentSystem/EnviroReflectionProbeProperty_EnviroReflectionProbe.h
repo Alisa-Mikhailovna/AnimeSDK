@@ -9,7 +9,7 @@ namespace UnityEngine { class Texture; }
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroReflectionProbeProperty_EnviroReflectionProbe_TypeDefinitionIndex = 50701;
+	inline static constexpr unsigned int EnviroReflectionProbeProperty_EnviroReflectionProbe_TypeDefinitionIndex = 51558;
 
 	struct alignas(8) EnviroReflectionProbeProperty_EnviroReflectionProbe
 	{

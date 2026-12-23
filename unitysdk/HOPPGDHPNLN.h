@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideFieldEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOPPGDHPNLN_CTOR_OFFSET UNITYSDK_OFFSET(0x16D63B80)
-#define HOPPGDHPNLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D63BB0)
+#define HOPPGDHPNLN_CTOR_OFFSET UNITYSDK_OFFSET(0x178A6CB0)
+#define HOPPGDHPNLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178A6CE0)
 
-inline static constexpr unsigned int HOPPGDHPNLN_TypeDefinitionIndex = 56275;
+inline static constexpr unsigned int HOPPGDHPNLN_TypeDefinitionIndex = 57404;
 
 	class HOPPGDHPNLN
 	{

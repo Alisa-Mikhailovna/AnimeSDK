@@ -5,18 +5,18 @@ namespace RPG::GameCore { class CSVRow; }
 namespace System { class String; }
 namespace System::IO { class TextWriter; }
 
-#define EPEDNGKJEDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF95720)
-#define EPEDNGKJEDH_KONFKKIOFLH_OFFSET UNITYSDK_OFFSET(0x1DF95A30)
-#define EPEDNGKJEDH_MCAGHMBABGB_OFFSET UNITYSDK_OFFSET(0x1DF957A0)
-#define EPEDNGKJEDH_MEGNNLKMBAJ_OFFSET UNITYSDK_OFFSET(0x1DF95A20)
+#define EPEDNGKJEDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE11B10)
+#define EPEDNGKJEDH_KONFKKIOFLH_OFFSET UNITYSDK_OFFSET(0x1EE11E20)
+#define EPEDNGKJEDH_MCAGHMBABGB_OFFSET UNITYSDK_OFFSET(0x1EE11B90)
+#define EPEDNGKJEDH_MEGNNLKMBAJ_OFFSET UNITYSDK_OFFSET(0x1EE11E10)
 
-inline static constexpr unsigned int EPEDNGKJEDH_TypeDefinitionIndex = 10839;
+inline static constexpr unsigned int EPEDNGKJEDH_TypeDefinitionIndex = 11129;
 
 	class EPEDNGKJEDH : public ::System::Object
 	{
 	public:
-		::System::IO::TextWriter* IADACDFOAJC; // 0x10
-		::Il2CppArray<::System::String*>* LADKLBIOMNC; // 0x18
+		::Il2CppArray<::System::String*>* LADKLBIOMNC; // 0x10
+		::System::IO::TextWriter* IADACDFOAJC; // 0x18
 		::RPG::GameCore::CSVRow* NAENFAMAPBD; // 0x20
 		::System::Void _ctor(::System::IO::TextWriter* a1, ::Il2CppArray<::System::String*>* a2)
 		{

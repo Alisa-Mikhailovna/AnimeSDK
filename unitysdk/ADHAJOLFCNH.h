@@ -3,10 +3,10 @@
 #include "unitysdk/PJPIEKNGCMC.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define ADHAJOLFCNH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF430)
-#define ADHAJOLFCNH_EXECUTE_OFFSET UNITYSDK_OFFSET(0xF420)
+#define ADHAJOLFCNH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFB00)
+#define ADHAJOLFCNH_EXECUTE_OFFSET UNITYSDK_OFFSET(0xFAF0)
 
-inline static constexpr unsigned int ADHAJOLFCNH_TypeDefinitionIndex = 73074;
+inline static constexpr unsigned int ADHAJOLFCNH_TypeDefinitionIndex = 74285;
 
 	struct alignas(8) ADHAJOLFCNH
 	{

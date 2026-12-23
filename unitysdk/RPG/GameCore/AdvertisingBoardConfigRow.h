@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdvertisingBoardConfigRow; }
 
-#define RPG_GAMECORE_ADVERTISINGBOARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5DFBE0)
-#define RPG_GAMECORE_ADVERTISINGBOARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5DF9A0)
+#define RPG_GAMECORE_ADVERTISINGBOARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F48B9C0)
+#define RPG_GAMECORE_ADVERTISINGBOARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F48B780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvertisingBoardConfigRow_TypeDefinitionIndex = 12658;
+	inline static constexpr unsigned int AdvertisingBoardConfigRow_TypeDefinitionIndex = 13023;
 
 	class AdvertisingBoardConfigRow : public ::System::Object
 	{
@@ -17,8 +17,8 @@ namespace RPG::GameCore
 		::System::Boolean IsPlayerInvolved; // 0x10
 		::System::Boolean IsSwitch; // 0x11
 		::System::Byte _padding0[0x2];
-		::System::UInt32 VoiceID; // 0x14
-		::System::UInt32 AdvertisingBoardID; // 0x18
+		::System::UInt32 AdvertisingBoardID; // 0x14
+		::System::UInt32 VoiceID; // 0x18
 		::System::Single Interval; // 0x1C
 		::System::Void _ctor()
 		{

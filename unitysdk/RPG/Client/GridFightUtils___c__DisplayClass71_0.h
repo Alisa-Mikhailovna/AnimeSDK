@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class DynamicValue; }
 
-#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS71_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD03EE0)
-#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS71_0__ISEQUIPCANTUSEDBYELATIONEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDD064B0)
+#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS71_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A6250)
+#define RPG_CLIENT_GRIDFIGHTUTILS___C__DISPLAYCLASS71_0__ISEQUIPCANTUSEDBYELATIONEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE6A8750)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightUtils___c__DisplayClass71_0_TypeDefinitionIndex = 66444;
+	inline static constexpr unsigned int GridFightUtils___c__DisplayClass71_0_TypeDefinitionIndex = 67634;
 
 	class GridFightUtils___c__DisplayClass71_0 : public ::System::Object
 	{

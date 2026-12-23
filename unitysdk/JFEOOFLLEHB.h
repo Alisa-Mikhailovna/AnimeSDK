@@ -1,19 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define JFEOOFLLEHB_CTOR_OFFSET UNITYSDK_OFFSET(0xB992BE0)
-#define JFEOOFLLEHB_DNBBINLIDDH_OFFSET UNITYSDK_OFFSET(0xB992960)
-#define JFEOOFLLEHB_GGNBOEIMEPM_OFFSET UNITYSDK_OFFSET(0xB992800)
-#define JFEOOFLLEHB_LJOLGCNKIEH_OFFSET UNITYSDK_OFFSET(0xB992B70)
+#define JFEOOFLLEHB_CTOR_OFFSET UNITYSDK_OFFSET(0xC076820)
+#define JFEOOFLLEHB_DNBBINLIDDH_OFFSET UNITYSDK_OFFSET(0xC0765A0)
+#define JFEOOFLLEHB_GGNBOEIMEPM_OFFSET UNITYSDK_OFFSET(0xC076440)
+#define JFEOOFLLEHB_LJOLGCNKIEH_OFFSET UNITYSDK_OFFSET(0xC0767B0)
 
-inline static constexpr unsigned int JFEOOFLLEHB_TypeDefinitionIndex = 70645;
+inline static constexpr unsigned int JFEOOFLLEHB_TypeDefinitionIndex = 71847;
 
 	class JFEOOFLLEHB
 	{
 	public:
-		::System::Boolean PPCOLLOBFHH; // 0x28
-		::System::Byte _padding0[0x3];
-		::System::Int32 HFHILHOCPNL; // 0x2C
+		::System::Int32 HFHILHOCPNL; // 0x28
+		::System::Boolean PPCOLLOBFHH; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JFEOOFLLEHB_CTOR_OFFSET))(this);

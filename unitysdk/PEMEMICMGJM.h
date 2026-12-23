@@ -4,10 +4,10 @@
 #include "unitysdk/JGELGFLEHJF.h"
 class BBJOIFLIONN;
 
-#define PEMEMICMGJM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAD3FE0)
-#define PEMEMICMGJM_DFACNDFPDHK_OFFSET UNITYSDK_OFFSET(0xCAD4010)
+#define PEMEMICMGJM_CTOR_OFFSET UNITYSDK_OFFSET(0xD323C00)
+#define PEMEMICMGJM_DFACNDFPDHK_OFFSET UNITYSDK_OFFSET(0xD323C30)
 
-inline static constexpr unsigned int PEMEMICMGJM_TypeDefinitionIndex = 76966;
+inline static constexpr unsigned int PEMEMICMGJM_TypeDefinitionIndex = 78210;
 
 	class PEMEMICMGJM : public ::System::Object
 	{

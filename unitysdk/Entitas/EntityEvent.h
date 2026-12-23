@@ -6,14 +6,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define ENTITAS_ENTITYEVENT_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x175A0DC0)
-#define ENTITAS_ENTITYEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x175A0CD0)
-#define ENTITAS_ENTITYEVENT_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x175A0DF0)
-#define ENTITAS_ENTITYEVENT_INVOKE_OFFSET UNITYSDK_OFFSET(0x175A05F0)
+#define ENTITAS_ENTITYEVENT_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x17E9A890)
+#define ENTITAS_ENTITYEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x17E9A7A0)
+#define ENTITAS_ENTITYEVENT_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x17E9A8C0)
+#define ENTITAS_ENTITYEVENT_INVOKE_OFFSET UNITYSDK_OFFSET(0x17E9A0C0)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int EntityEvent_TypeDefinitionIndex = 10022;
+	inline static constexpr unsigned int EntityEvent_TypeDefinitionIndex = 10151;
 
 	class EntityEvent : public ::System::MulticastDelegate
 	{

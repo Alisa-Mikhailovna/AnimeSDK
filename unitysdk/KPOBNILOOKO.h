@@ -1,31 +1,31 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/HBCMHADMLOP.h"
-class KPOBNILOOKO_DOPNLNNMIEM;
+class KPOBNILOOKO_EMCNFLGBCOP;
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KPOBNILOOKO_AEEKJMLKKLH_OFFSET UNITYSDK_OFFSET(0xBE23D30)
-#define KPOBNILOOKO_CTOR_OFFSET UNITYSDK_OFFSET(0xBE24420)
-#define KPOBNILOOKO_FPJOIGNNIAB_OFFSET UNITYSDK_OFFSET(0xBE23520)
-#define KPOBNILOOKO_HPNKDJDJMLN_OFFSET UNITYSDK_OFFSET(0xBE24280)
-#define KPOBNILOOKO_ONINIT_OFFSET UNITYSDK_OFFSET(0xBE233E0)
-#define KPOBNILOOKO_ONUNINIT_OFFSET UNITYSDK_OFFSET(0xBE23420)
-#define KPOBNILOOKO_PEJIBJMDHPH_OFFSET UNITYSDK_OFFSET(0xBE24050)
+#define KPOBNILOOKO_AEEKJMLKKLH_OFFSET UNITYSDK_OFFSET(0xC592B30)
+#define KPOBNILOOKO_CTOR_OFFSET UNITYSDK_OFFSET(0xC593220)
+#define KPOBNILOOKO_FPJOIGNNIAB_OFFSET UNITYSDK_OFFSET(0xC592320)
+#define KPOBNILOOKO_HPNKDJDJMLN_OFFSET UNITYSDK_OFFSET(0xC593080)
+#define KPOBNILOOKO_ONINIT_OFFSET UNITYSDK_OFFSET(0xC5921E0)
+#define KPOBNILOOKO_ONUNINIT_OFFSET UNITYSDK_OFFSET(0xC592220)
+#define KPOBNILOOKO_PEJIBJMDHPH_OFFSET UNITYSDK_OFFSET(0xC592E50)
 
-inline static constexpr unsigned int KPOBNILOOKO_TypeDefinitionIndex = 75455;
+inline static constexpr unsigned int KPOBNILOOKO_TypeDefinitionIndex = 76689;
 
 	class KPOBNILOOKO : public ::HBCMHADMLOP
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::Object*>* FCBNHELBMMM; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* JBJEHKEBCJI; // 0x20
 		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* HHAAOGJBFHD; // 0x28
-		::System::Collections::Generic::List_1<::System::Object*>* JBJEHKEBCJI; // 0x30
-		::System::Boolean AINFEIKOOAA; // 0x38
-		::System::Boolean IMLAADIJHMD; // 0x39
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::Object*>* FCBNHELBMMM; // 0x30
+		::System::Boolean IMLAADIJHMD; // 0x38
+		::System::Boolean AINFEIKOOAA; // 0x39
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPOBNILOOKO_CTOR_OFFSET))(this);
@@ -56,9 +56,9 @@ inline static constexpr unsigned int KPOBNILOOKO_TypeDefinitionIndex = 75455;
 			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + KPOBNILOOKO_FPJOIGNNIAB_OFFSET))(this, a1);
 		}
 
-		::KPOBNILOOKO_DOPNLNNMIEM* HPNKDJDJMLN(::RPG::GameCore::GameEntity* a1, ::System::Boolean a2)
+		::KPOBNILOOKO_EMCNFLGBCOP* HPNKDJDJMLN(::RPG::GameCore::GameEntity* a1, ::System::Boolean a2)
 		{
-			return ((::KPOBNILOOKO_DOPNLNNMIEM*(*)(::PVOID, ::RPG::GameCore::GameEntity*, ::System::Boolean))((::PBYTE)hIl2Cpp + KPOBNILOOKO_HPNKDJDJMLN_OFFSET))(this, a1, a2);
+			return ((::KPOBNILOOKO_EMCNFLGBCOP*(*)(::PVOID, ::RPG::GameCore::GameEntity*, ::System::Boolean))((::PBYTE)hIl2Cpp + KPOBNILOOKO_HPNKDJDJMLN_OFFSET))(this, a1, a2);
 		}
 
 	};

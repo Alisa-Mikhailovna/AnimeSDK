@@ -14,14 +14,14 @@ namespace System::Net::Http { class HttpRequestMessage; }
 namespace System::Net::Http { class HttpResponseMessage; }
 namespace System::Threading::Tasks { template <typename T> class Task_1; }
 
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CREATERESPONSEMESSAGE_OFFSET UNITYSDK_OFFSET(0x2010F520)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CREATEWEBREQUEST_OFFSET UNITYSDK_OFFSET(0x2010E7C0)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0x2010CF00)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x2010E740)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_GET_COOKIECONTAINER_OFFSET UNITYSDK_OFFSET(0x2010E6F0)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_GET_MAXREQUESTCONTENTBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x2010E730)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_METHODHASBODY_OFFSET UNITYSDK_OFFSET(0x2010FAB0)
-#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_SENDASYNC_OFFSET UNITYSDK_OFFSET(0x2010FBC0)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CREATERESPONSEMESSAGE_OFFSET UNITYSDK_OFFSET(0x2100AA50)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CREATEWEBREQUEST_OFFSET UNITYSDK_OFFSET(0x21009DD0)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0x21008540)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x21009D70)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_GET_COOKIECONTAINER_OFFSET UNITYSDK_OFFSET(0x21009D20)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_GET_MAXREQUESTCONTENTBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x21009D60)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_METHODHASBODY_OFFSET UNITYSDK_OFFSET(0x2100AFB0)
+#define SYSTEM_NET_HTTP_HTTPCLIENTHANDLER_SENDASYNC_OFFSET UNITYSDK_OFFSET(0x2100B0C0)
 
 namespace System::Net::Http
 {
@@ -30,23 +30,24 @@ namespace System::Net::Http
 	class HttpClientHandler : public ::System::Net::Http::HttpMessageHandler
 	{
 	public:
-		::System::Net::IWebProxy* proxy; // 0x10
-		::System::Net::CookieContainer* cookieContainer; // 0x18
-		::System::Net::ICredentials* credentials; // 0x20
-		::System::String* connectionGroupName; // 0x28
-		::System::Int64 maxRequestContentBufferSize; // 0x30
+		::System::Net::ICredentials* credentials; // 0x10
+		::System::String* connectionGroupName; // 0x18
+		::System::Net::CookieContainer* cookieContainer; // 0x20
+		::System::Net::IWebProxy* proxy; // 0x28
+		::System::Boolean useDefaultCredentials; // 0x30
+		::System::Boolean sentRequest; // 0x31
+		::System::Boolean allowAutoRedirect; // 0x32
+		::System::Boolean disposed; // 0x33
+		::System::Boolean preAuthenticate; // 0x34
+		::System::Boolean useProxy; // 0x35
+		::System::Boolean useCookies; // 0x36
+		::System::Byte _padding0[0x1];
 		::System::Int32 maxAutomaticRedirections; // 0x38
 		::System::Net::DecompressionMethods automaticDecompression; // 0x3C
-		::System::Boolean allowAutoRedirect; // 0x40
-		::System::Boolean useProxy; // 0x41
-		::System::Boolean preAuthenticate; // 0x42
-		::System::Boolean disposed; // 0x43
-		::System::Boolean useDefaultCredentials; // 0x44
-		::System::Boolean useCookies; // 0x45
-		::System::Boolean sentRequest; // 0x46
+		::System::Int64 maxRequestContentBufferSize; // 0x40
 		static ::System::Int64* StaticGet_groupCounter()
 		{
-			return (::System::Int64*)UnitySDK::FromName("System.Net.Http", "HttpClientHandler")->GetStaticField(0xF280);
+			return (::System::Int64*)UnitySDK::FromName("System.Net.Http", "HttpClientHandler")->GetStaticField(0x135A0);
 		}
 
 		::System::Void _ctor()

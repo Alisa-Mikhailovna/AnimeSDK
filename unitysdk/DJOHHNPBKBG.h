@@ -6,21 +6,21 @@ namespace RPG::Client { class MapDef; }
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define DJOHHNPBKBG_CTOR_OFFSET UNITYSDK_OFFSET(0xFFD1820)
-#define DJOHHNPBKBG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xFFD16F0)
-#define DJOHHNPBKBG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xFFD12A0)
-#define DJOHHNPBKBG_TOSTRING_OFFSET UNITYSDK_OFFSET(0xFFD1740)
+#define DJOHHNPBKBG_CTOR_OFFSET UNITYSDK_OFFSET(0x11040120)
+#define DJOHHNPBKBG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x1103FFF0)
+#define DJOHHNPBKBG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1103FBB0)
+#define DJOHHNPBKBG_TOSTRING_OFFSET UNITYSDK_OFFSET(0x11040040)
 
-inline static constexpr unsigned int DJOHHNPBKBG_TypeDefinitionIndex = 62136;
+inline static constexpr unsigned int DJOHHNPBKBG_TypeDefinitionIndex = 63297;
 
 	class DJOHHNPBKBG : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* DGCEHLHOGAE; // 0x10
-		::System::String* JIDLKIHJLFL; // 0x18
-		::System::Boolean ADAMOADIAPO; // 0x20
-		::System::Boolean FKCJMOLAMKL; // 0x21
-		::System::Boolean KLOIHHLKCNG; // 0x22
+		::System::String* JIDLKIHJLFL; // 0x10
+		::RPG::GameCore::GameEntity* DGCEHLHOGAE; // 0x18
+		::System::Boolean KLOIHHLKCNG; // 0x20
+		::System::Boolean ADAMOADIAPO; // 0x21
+		::System::Boolean FKCJMOLAMKL; // 0x22
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DJOHHNPBKBG_CTOR_OFFSET))(this);

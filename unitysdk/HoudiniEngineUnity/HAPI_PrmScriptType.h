@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_PrmScriptType_TypeDefinitionIndex = 41432;
+	inline static constexpr unsigned int HAPI_PrmScriptType_TypeDefinitionIndex = 42090;
 
 	enum class HAPI_PrmScriptType : ::System::Int32
 	{

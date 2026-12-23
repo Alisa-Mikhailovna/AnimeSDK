@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTargetUniqueName; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HJPOJOOICFO_CTOR_OFFSET UNITYSDK_OFFSET(0x16C8C0B0)
-#define HJPOJOOICFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C8C0E0)
+#define HJPOJOOICFO_CTOR_OFFSET UNITYSDK_OFFSET(0x178078C0)
+#define HJPOJOOICFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178078F0)
 
-inline static constexpr unsigned int HJPOJOOICFO_TypeDefinitionIndex = 56776;
+inline static constexpr unsigned int HJPOJOOICFO_TypeDefinitionIndex = 57905;
 
 	class HJPOJOOICFO
 	{

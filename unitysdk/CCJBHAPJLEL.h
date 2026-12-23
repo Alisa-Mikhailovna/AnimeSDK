@@ -6,16 +6,16 @@ class CCJBHAPJLEL;
 class FCOEMCEDLNL;
 class NCOOOFILFOE;
 
-#define CCJBHAPJLEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED3EF40)
-#define CCJBHAPJLEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED3EDA0)
+#define CCJBHAPJLEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB9D6F0)
+#define CCJBHAPJLEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB9D550)
 
-inline static constexpr unsigned int CCJBHAPJLEL_TypeDefinitionIndex = 16981;
+inline static constexpr unsigned int CCJBHAPJLEL_TypeDefinitionIndex = 17596;
 
 	class CCJBHAPJLEL : public ::RPG::GameCore::JsonConfig
 	{
 	public:
-		::Il2CppArray<::BMAGJGLPIIF>* OGNBBKOJJOL; // 0x10
-		::Il2CppArray<::NCOOOFILFOE*>* BMMCDIJNDLP; // 0x18
+		::Il2CppArray<::NCOOOFILFOE*>* BMMCDIJNDLP; // 0x10
+		::Il2CppArray<::BMAGJGLPIIF>* OGNBBKOJJOL; // 0x18
 		::System::UInt64 DEKLOHIDHCO; // 0x20
 		::System::Void _ctor()
 		{

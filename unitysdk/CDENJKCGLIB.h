@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CDENJKCGLIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5E1E0)
+#define CDENJKCGLIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA31580)
 
-inline static constexpr unsigned int CDENJKCGLIB_TypeDefinitionIndex = 44164;
+inline static constexpr unsigned int CDENJKCGLIB_TypeDefinitionIndex = 44822;
 
 	class CDENJKCGLIB
 	{

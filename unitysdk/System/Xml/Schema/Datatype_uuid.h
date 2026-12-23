@@ -8,13 +8,13 @@ namespace System { class Type; }
 namespace System::Xml { class IXmlNamespaceResolver; }
 namespace System::Xml { class XmlNameTable; }
 
-#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_CCTOR_OFFSET UNITYSDK_OFFSET(0x2016CFC0)
-#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_COMPARE_OFFSET UNITYSDK_OFFSET(0x2016CCD0)
-#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_CTOR_OFFSET UNITYSDK_OFFSET(0x2015FD30)
-#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_GET_LISTVALUETYPE_OFFSET UNITYSDK_OFFSET(0x2016CC70)
-#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_GET_VALUETYPE_OFFSET UNITYSDK_OFFSET(0x2016CC10)
-#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_PARSEVALUE_OFFSET UNITYSDK_OFFSET(0x2016CDC0)
-#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_TRYPARSEVALUE_OFFSET UNITYSDK_OFFSET(0x2016CF30)
+#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_CCTOR_OFFSET UNITYSDK_OFFSET(0x210685D0)
+#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_COMPARE_OFFSET UNITYSDK_OFFSET(0x210682E0)
+#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_CTOR_OFFSET UNITYSDK_OFFSET(0x2105B260)
+#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_GET_LISTVALUETYPE_OFFSET UNITYSDK_OFFSET(0x21068280)
+#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_GET_VALUETYPE_OFFSET UNITYSDK_OFFSET(0x21068220)
+#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_PARSEVALUE_OFFSET UNITYSDK_OFFSET(0x210683D0)
+#define SYSTEM_XML_SCHEMA_DATATYPE_UUID_TRYPARSEVALUE_OFFSET UNITYSDK_OFFSET(0x21068540)
 
 namespace System::Xml::Schema
 {
@@ -23,14 +23,14 @@ namespace System::Xml::Schema
 	class Datatype_uuid : public ::System::Xml::Schema::Datatype_anySimpleType
 	{
 	public:
-		static ::System::Type** StaticGet_listValueType()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Xml.Schema", "Datatype_uuid")->GetStaticField(0x2D320);
-		}
-
 		static ::System::Type** StaticGet_atomicValueType()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Xml.Schema", "Datatype_uuid")->GetStaticField(0x2D328);
+			return (::System::Type**)UnitySDK::FromName("System.Xml.Schema", "Datatype_uuid")->GetStaticField(0x2F000);
+		}
+
+		static ::System::Type** StaticGet_listValueType()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Xml.Schema", "Datatype_uuid")->GetStaticField(0x2F008);
 		}
 
 		::System::Void _ctor()

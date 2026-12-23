@@ -3,11 +3,11 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_EFFECT_GPUPARTICLESHAPEEMITTERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD6F6190)
+#define RPG_CLIENT_EFFECT_GPUPARTICLESHAPEEMITTERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE08C7F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_GPUParticleShapeEmitterMonoPlugin_TypeDefinitionIndex = 72459;
+	inline static constexpr unsigned int Effect_GPUParticleShapeEmitterMonoPlugin_TypeDefinitionIndex = 73674;
 
 	class Effect_GPUParticleShapeEmitterMonoPlugin
 	{

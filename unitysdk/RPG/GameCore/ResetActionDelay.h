@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ResetActionDelay; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_RESETACTIONDELAY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBA2290)
-#define RPG_GAMECORE_RESETACTIONDELAY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBA22A0)
-#define RPG_GAMECORE_RESETACTIONDELAY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBA2260)
+#define RPG_GAMECORE_RESETACTIONDELAY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7A380)
+#define RPG_GAMECORE_RESETACTIONDELAY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA7A390)
+#define RPG_GAMECORE_RESETACTIONDELAY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA7A350)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResetActionDelay_TypeDefinitionIndex = 23721;
+	inline static constexpr unsigned int ResetActionDelay_TypeDefinitionIndex = 24369;
 
 	class ResetActionDelay : public ::RPG::GameCore::TaskConfig
 	{

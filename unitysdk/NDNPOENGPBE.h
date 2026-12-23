@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class RemoveShield; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NDNPOENGPBE_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DEC10)
-#define NDNPOENGPBE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC3DEC20)
-#define NDNPOENGPBE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3DEC60)
-#define NDNPOENGPBE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC3DF150)
-#define NDNPOENGPBE_TICK_OFFSET UNITYSDK_OFFSET(0xC3DF1A0)
+#define NDNPOENGPBE_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD10C0)
+#define NDNPOENGPBE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCBD10D0)
+#define NDNPOENGPBE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBD1110)
+#define NDNPOENGPBE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCBD15B0)
+#define NDNPOENGPBE_TICK_OFFSET UNITYSDK_OFFSET(0xCBD1600)
 
-inline static constexpr unsigned int NDNPOENGPBE_TypeDefinitionIndex = 56494;
+inline static constexpr unsigned int NDNPOENGPBE_TypeDefinitionIndex = 57623;
 
 	class NDNPOENGPBE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::RemoveShield* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::RemoveShield* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RemoveShield* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RemoveShield*))((::PBYTE)hIl2Cpp + NDNPOENGPBE_CTOR_OFFSET))(this, a1, a2);

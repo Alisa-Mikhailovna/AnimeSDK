@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TextID.h"
 
-#define RPG_CLIENT_MUSICRHYTHMLEVELINFO_GET_ISFINISH_OFFSET UNITYSDK_OFFSET(0xF8C00)
+#define RPG_CLIENT_MUSICRHYTHMLEVELINFO_GET_ISFINISH_OFFSET UNITYSDK_OFFSET(0xFE700)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MusicRhythmLevelInfo_TypeDefinitionIndex = 63222;
+	inline static constexpr unsigned int MusicRhythmLevelInfo_TypeDefinitionIndex = 64400;
 
 	struct alignas(8) MusicRhythmLevelInfo
 	{

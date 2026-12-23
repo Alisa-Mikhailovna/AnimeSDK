@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::HoYoUI
 {
-	inline static constexpr unsigned int SerializableDictionary_TypeDefinitionIndex = 47761;
+	inline static constexpr unsigned int SerializableDictionary_TypeDefinitionIndex = 48604;
 
 	class SerializableDictionary : public ::System::Object
 	{

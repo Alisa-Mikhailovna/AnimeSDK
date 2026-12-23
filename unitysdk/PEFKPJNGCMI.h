@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class AbilityPropertyValue; }
 namespace System { class String; }
 
-#define PEFKPJNGCMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4DF290)
+#define PEFKPJNGCMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F377930)
 
-inline static constexpr unsigned int PEFKPJNGCMI_TypeDefinitionIndex = 15619;
+inline static constexpr unsigned int PEFKPJNGCMI_TypeDefinitionIndex = 15989;
 
 	class PEFKPJNGCMI : public ::System::Object
 	{

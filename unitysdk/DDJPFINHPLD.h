@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnterTrainPartyGame; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DDJPFINHPLD_CTOR_OFFSET UNITYSDK_OFFSET(0xEE29930)
-#define DDJPFINHPLD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE29960)
+#define DDJPFINHPLD_CTOR_OFFSET UNITYSDK_OFFSET(0xFB6F710)
+#define DDJPFINHPLD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB6F740)
 
-inline static constexpr unsigned int DDJPFINHPLD_TypeDefinitionIndex = 54576;
+inline static constexpr unsigned int DDJPFINHPLD_TypeDefinitionIndex = 55705;
 
 	class DDJPFINHPLD
 	{

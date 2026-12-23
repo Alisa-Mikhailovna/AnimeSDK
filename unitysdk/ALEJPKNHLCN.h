@@ -2,36 +2,36 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
-class ALEJPKNHLCN_HHPCKGMJCDB;
+class ALEJPKNHLCN_JCKLOGFFCOA;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 namespace System::Diagnostics { class Stopwatch; }
 
-#define ALEJPKNHLCN_CCTOR_OFFSET UNITYSDK_OFFSET(0x163D3860)
-#define ALEJPKNHLCN_DEMJNHFOHLB_OFFSET UNITYSDK_OFFSET(0x163D36C0)
-#define ALEJPKNHLCN_HFKFNFKIEON_OFFSET UNITYSDK_OFFSET(0x163D33D0)
-#define ALEJPKNHLCN_IODAJBGLBNL_OFFSET UNITYSDK_OFFSET(0x163D3490)
-#define ALEJPKNHLCN_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x163D3290)
+#define ALEJPKNHLCN_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D494A0)
+#define ALEJPKNHLCN_DEMJNHFOHLB_OFFSET UNITYSDK_OFFSET(0x16D49300)
+#define ALEJPKNHLCN_HFKFNFKIEON_OFFSET UNITYSDK_OFFSET(0x16D49010)
+#define ALEJPKNHLCN_IODAJBGLBNL_OFFSET UNITYSDK_OFFSET(0x16D490D0)
+#define ALEJPKNHLCN_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x16D48ED0)
 
-inline static constexpr unsigned int ALEJPKNHLCN_TypeDefinitionIndex = 51094;
+inline static constexpr unsigned int ALEJPKNHLCN_TypeDefinitionIndex = 52173;
 
 	class ALEJPKNHLCN : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Stack_1<::System::Diagnostics::Stopwatch*>** StaticGet_IMNLIHHEAKE()
+		static ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::String*, ::System::Int64>>** StaticGet_GJEMIPOHMJF()
 		{
-			return (::System::Collections::Generic::Stack_1<::System::Diagnostics::Stopwatch*>**)UnitySDK::FromName("", "ALEJPKNHLCN")->GetStaticField(0x511E0);
+			return (::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::String*, ::System::Int64>>**)UnitySDK::FromName("", "ALEJPKNHLCN")->GetStaticField(0x355B0);
 		}
 
 		static ::System::Collections::Generic::Stack_1<::System::String*>** StaticGet_KPPMDCAFMLG()
 		{
-			return (::System::Collections::Generic::Stack_1<::System::String*>**)UnitySDK::FromName("", "ALEJPKNHLCN")->GetStaticField(0x511E8);
+			return (::System::Collections::Generic::Stack_1<::System::String*>**)UnitySDK::FromName("", "ALEJPKNHLCN")->GetStaticField(0x355B8);
 		}
 
-		static ::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::String*, ::System::Int64>>** StaticGet_GJEMIPOHMJF()
+		static ::System::Collections::Generic::Stack_1<::System::Diagnostics::Stopwatch*>** StaticGet_IMNLIHHEAKE()
 		{
-			return (::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::String*, ::System::Int64>>**)UnitySDK::FromName("", "ALEJPKNHLCN")->GetStaticField(0x511F0);
+			return (::System::Collections::Generic::Stack_1<::System::Diagnostics::Stopwatch*>**)UnitySDK::FromName("", "ALEJPKNHLCN")->GetStaticField(0x355C0);
 		}
 
 		static ::System::Void _cctor()
@@ -44,9 +44,9 @@ inline static constexpr unsigned int ALEJPKNHLCN_TypeDefinitionIndex = 51094;
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + ALEJPKNHLCN_NPAFMEBNFOB_OFFSET))();
 		}
 
-		static ::ALEJPKNHLCN_HHPCKGMJCDB* HFKFNFKIEON()
+		static ::ALEJPKNHLCN_JCKLOGFFCOA* HFKFNFKIEON()
 		{
-			return ((::ALEJPKNHLCN_HHPCKGMJCDB*(*)())((::PBYTE)hIl2Cpp + ALEJPKNHLCN_HFKFNFKIEON_OFFSET))();
+			return ((::ALEJPKNHLCN_JCKLOGFFCOA*(*)())((::PBYTE)hIl2Cpp + ALEJPKNHLCN_HFKFNFKIEON_OFFSET))();
 		}
 
 		static ::System::Void IODAJBGLBNL(::System::String* a1)

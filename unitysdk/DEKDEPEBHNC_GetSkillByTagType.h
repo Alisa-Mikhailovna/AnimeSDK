@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DEKDEPEBHNC_GetSkillByTagType_TypeDefinitionIndex = 57442;
+inline static constexpr unsigned int DEKDEPEBHNC_GetSkillByTagType_TypeDefinitionIndex = 58574;
 
 	enum class DEKDEPEBHNC_GetSkillByTagType : ::System::Int32
 	{

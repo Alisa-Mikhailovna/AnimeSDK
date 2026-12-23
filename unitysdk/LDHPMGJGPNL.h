@@ -4,10 +4,10 @@
 class MCDOIAPPMBF;
 namespace RPG::GameCore { class MiParameterConfigBase; }
 
-#define LDHPMGJGPNL_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xBEB8660)
-#define LDHPMGJGPNL_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB8720)
+#define LDHPMGJGPNL_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xC604A10)
+#define LDHPMGJGPNL_CTOR_OFFSET UNITYSDK_OFFSET(0xC604AD0)
 
-inline static constexpr unsigned int LDHPMGJGPNL_TypeDefinitionIndex = 65587;
+inline static constexpr unsigned int LDHPMGJGPNL_TypeDefinitionIndex = 66775;
 
 	class LDHPMGJGPNL : public ::System::Object
 	{

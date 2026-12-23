@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GNFLPMACOFA_CTOR_OFFSET UNITYSDK_OFFSET(0x16A85270)
+#define GNFLPMACOFA_CTOR_OFFSET UNITYSDK_OFFSET(0x175A2950)
 
-inline static constexpr unsigned int GNFLPMACOFA_TypeDefinitionIndex = 68863;
+inline static constexpr unsigned int GNFLPMACOFA_TypeDefinitionIndex = 70064;
 
 	class GNFLPMACOFA : public ::System::Object
 	{

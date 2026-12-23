@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define IPFGCPEKGIM_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E114530)
-#define IPFGCPEKGIM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E114B30)
-#define IPFGCPEKGIM_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E1146A0)
-#define IPFGCPEKGIM_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E113F60)
-#define IPFGCPEKGIM_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E1141F0)
-#define IPFGCPEKGIM_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E114740)
-#define IPFGCPEKGIM_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E114790)
-#define IPFGCPEKGIM_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E114570)
-#define IPFGCPEKGIM_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E114190)
-#define IPFGCPEKGIM_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E114360)
-#define IPFGCPEKGIM_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E114600)
-#define IPFGCPEKGIM_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E113EE0)
+#define IPFGCPEKGIM_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EF9EA50)
+#define IPFGCPEKGIM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF9F050)
+#define IPFGCPEKGIM_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EF9EBC0)
+#define IPFGCPEKGIM_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EF9E480)
+#define IPFGCPEKGIM_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EF9E710)
+#define IPFGCPEKGIM_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EF9EC60)
+#define IPFGCPEKGIM_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EF9ECB0)
+#define IPFGCPEKGIM_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EF9EA90)
+#define IPFGCPEKGIM_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EF9E6B0)
+#define IPFGCPEKGIM_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EF9E880)
+#define IPFGCPEKGIM_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EF9EB20)
+#define IPFGCPEKGIM_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EF9E400)
 
-inline static constexpr unsigned int IPFGCPEKGIM_TypeDefinitionIndex = 13542;
+inline static constexpr unsigned int IPFGCPEKGIM_TypeDefinitionIndex = 13908;
 
 	class IPFGCPEKGIM : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x1D520);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x1D528);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x12010);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightEquipRecommendRoleConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightEquipRecommendRoleConfigRow*>**)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x1D530);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightEquipRecommendRoleConfigRow*>**)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x12018);
+		}
+
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x12020);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x6640);
+			return (::System::Byte*)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x5CC0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x6641);
+			return (::System::Boolean*)UnitySDK::FromName("", "IPFGCPEKGIM")->GetStaticField(0x5CC1);
 		}
 
 		static ::System::Void _cctor()

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PetMarbleGameConfig; }
 
-#define RPG_GAMECORE_PETMARBLEGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB22470)
-#define RPG_GAMECORE_PETMARBLEGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB22230)
+#define RPG_GAMECORE_PETMARBLEGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CCAE0)
+#define RPG_GAMECORE_PETMARBLEGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9CC8A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetMarbleGameConfig_TypeDefinitionIndex = 19116;
+	inline static constexpr unsigned int PetMarbleGameConfig_TypeDefinitionIndex = 19737;
 
 	class PetMarbleGameConfig : public ::RPG::GameCore::JsonConfig
 	{

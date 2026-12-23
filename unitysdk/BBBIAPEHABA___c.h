@@ -4,18 +4,18 @@
 class BBBIAPEHABA;
 namespace System { class Object; }
 
-#define BBBIAPEHABA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA795F0)
-#define BBBIAPEHABA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA79630)
-#define BBBIAPEHABA___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FA79640)
+#define BBBIAPEHABA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20945E20)
+#define BBBIAPEHABA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20945E60)
+#define BBBIAPEHABA___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x20945E70)
 
-inline static constexpr unsigned int BBBIAPEHABA___c_TypeDefinitionIndex = 25666;
+inline static constexpr unsigned int BBBIAPEHABA___c_TypeDefinitionIndex = 26324;
 
 	class BBBIAPEHABA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F790);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37AA0);
 		}
 
 		static ::System::Void _cctor()

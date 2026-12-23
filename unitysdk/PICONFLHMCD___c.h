@@ -4,18 +4,18 @@
 class PICONFLHMCD;
 namespace System { class Object; }
 
-#define PICONFLHMCD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F214AB0)
-#define PICONFLHMCD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F214AF0)
-#define PICONFLHMCD___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F214B00)
+#define PICONFLHMCD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200DCD10)
+#define PICONFLHMCD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200DCD50)
+#define PICONFLHMCD___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200DCD60)
 
-inline static constexpr unsigned int PICONFLHMCD___c_TypeDefinitionIndex = 31811;
+inline static constexpr unsigned int PICONFLHMCD___c_TypeDefinitionIndex = 32569;
 
 	class PICONFLHMCD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37C20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D770);
 		}
 
 		static ::System::Void _cctor()

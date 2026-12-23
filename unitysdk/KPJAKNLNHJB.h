@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetClientGroupProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KPJAKNLNHJB_CTOR_OFFSET UNITYSDK_OFFSET(0xBE144E0)
-#define KPJAKNLNHJB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE144F0)
-#define KPJAKNLNHJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE14600)
-#define KPJAKNLNHJB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE14550)
-#define KPJAKNLNHJB_TICK_OFFSET UNITYSDK_OFFSET(0xBE145A0)
+#define KPJAKNLNHJB_CTOR_OFFSET UNITYSDK_OFFSET(0xC581B60)
+#define KPJAKNLNHJB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC581B70)
+#define KPJAKNLNHJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC581C80)
+#define KPJAKNLNHJB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC581BD0)
+#define KPJAKNLNHJB_TICK_OFFSET UNITYSDK_OFFSET(0xC581C20)
 
-inline static constexpr unsigned int KPJAKNLNHJB_TypeDefinitionIndex = 54388;
+inline static constexpr unsigned int KPJAKNLNHJB_TypeDefinitionIndex = 55517;
 
 	class KPJAKNLNHJB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetClientGroupProperty* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetClientGroupProperty* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetClientGroupProperty* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetClientGroupProperty*))((::PBYTE)hIl2Cpp + KPJAKNLNHJB_CTOR_OFFSET))(this, a1, a2);

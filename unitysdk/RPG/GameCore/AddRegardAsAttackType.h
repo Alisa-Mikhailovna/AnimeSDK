@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AddRegardAsAttackType; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADDREGARDASATTACKTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59B130)
-#define RPG_GAMECORE_ADDREGARDASATTACKTYPE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E59B140)
-#define RPG_GAMECORE_ADDREGARDASATTACKTYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E59B100)
+#define RPG_GAMECORE_ADDREGARDASATTACKTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F435BE0)
+#define RPG_GAMECORE_ADDREGARDASATTACKTYPE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F435BF0)
+#define RPG_GAMECORE_ADDREGARDASATTACKTYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F435BB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddRegardAsAttackType_TypeDefinitionIndex = 23641;
+	inline static constexpr unsigned int AddRegardAsAttackType_TypeDefinitionIndex = 24289;
 
 	class AddRegardAsAttackType : public ::RPG::GameCore::TaskConfig
 	{

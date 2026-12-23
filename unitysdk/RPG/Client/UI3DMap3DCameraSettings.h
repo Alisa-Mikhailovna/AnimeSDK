@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_UI3DMAP3DCAMERASETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xEDD1B10)
+#define RPG_CLIENT_UI3DMAP3DCAMERASETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xF7CBDD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UI3DMap3DCameraSettings_TypeDefinitionIndex = 75118;
+	inline static constexpr unsigned int UI3DMap3DCameraSettings_TypeDefinitionIndex = 76345;
 
 	class UI3DMap3DCameraSettings : public ::UnityEngine::MonoBehaviour
 	{

@@ -2,19 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_GAMECORE_GRIDFIGHTSHOWGUIDEHINTWITHTEXTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF1D9210)
+#define RPG_GAMECORE_GRIDFIGHTSHOWGUIDEHINTWITHTEXTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFB57510)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightShowGuideHintWithTextConfig_TypeDefinitionIndex = 54750;
+	inline static constexpr unsigned int GridFightShowGuideHintWithTextConfig_TypeDefinitionIndex = 55879;
 
 	class GridFightShowGuideHintWithTextConfig : public ::System::Object
 	{
 	public:
-		::System::Boolean IsEnd; // 0x10
-		::System::Boolean IsBegin; // 0x11
-		::System::Byte _padding0[0x2];
-		::System::UInt32 TalkID; // 0x14
+		::System::UInt32 TalkID; // 0x10
+		::System::Boolean IsEnd; // 0x14
+		::System::Boolean IsBegin; // 0x15
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTSHOWGUIDEHINTWITHTEXTCONFIG_CTOR_OFFSET))(this);

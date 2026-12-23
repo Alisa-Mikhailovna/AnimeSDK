@@ -3,10 +3,10 @@
 class MADACECCBAJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IBKNOMOILIO_CTOR_OFFSET UNITYSDK_OFFSET(0x16DE77C0)
-#define IBKNOMOILIO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DE77F0)
+#define IBKNOMOILIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1792B660)
+#define IBKNOMOILIO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1792B690)
 
-inline static constexpr unsigned int IBKNOMOILIO_TypeDefinitionIndex = 54990;
+inline static constexpr unsigned int IBKNOMOILIO_TypeDefinitionIndex = 56119;
 
 	class IBKNOMOILIO
 	{

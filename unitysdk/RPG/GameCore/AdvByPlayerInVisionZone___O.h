@@ -5,14 +5,14 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvByPlayerInVisionZone___O_TypeDefinitionIndex = 20353;
+	inline static constexpr unsigned int AdvByPlayerInVisionZone___O_TypeDefinitionIndex = 21000;
 
 	class AdvByPlayerInVisionZone___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x3B710);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x621D0);
 		}
 
 	};

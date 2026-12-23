@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BuffType_TypeDefinitionIndex = 12667;
+	inline static constexpr unsigned int BuffType_TypeDefinitionIndex = 13032;
 
 	enum class BuffType : ::System::Int32
 	{

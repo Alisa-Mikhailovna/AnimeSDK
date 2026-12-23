@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int IReplicatedContext_1_TypeDefinitionIndex = 37971;
+	inline static constexpr unsigned int IReplicatedContext_1_TypeDefinitionIndex = 38631;
 
 	template <typename T>
 	class IReplicatedContext_1

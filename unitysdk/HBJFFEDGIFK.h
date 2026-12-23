@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define HBJFFEDGIFK_CTOR_OFFSET UNITYSDK_OFFSET(0x16B4CA90)
+#define HBJFFEDGIFK_CTOR_OFFSET UNITYSDK_OFFSET(0x1766E640)
 
-inline static constexpr unsigned int HBJFFEDGIFK_TypeDefinitionIndex = 48909;
+inline static constexpr unsigned int HBJFFEDGIFK_TypeDefinitionIndex = 49758;
 
 	class HBJFFEDGIFK : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -4,31 +4,31 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_BINDMANAGERBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D05B840)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_BINDMANAGERBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D05B880)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_BINDMANAGERBASE___C__SHOWEMAILBINDINGDIALOG_B__19_0_OFFSET UNITYSDK_OFFSET(0x1D05B890)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_BINDMANAGERBASE___C__SHOWEMAILBINDINGDIALOG_B__19_1_OFFSET UNITYSDK_OFFSET(0x1D05BA50)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_BINDMANAGERBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE97800)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_BINDMANAGERBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE97840)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_BINDMANAGERBASE___C__SHOWEMAILBINDINGDIALOG_B__19_0_OFFSET UNITYSDK_OFFSET(0x1DE97850)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_BINDMANAGERBASE___C__SHOWEMAILBINDINGDIALOG_B__19_1_OFFSET UNITYSDK_OFFSET(0x1DE97CD0)
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int BindManagerBase___c_TypeDefinitionIndex = 8746;
+	inline static constexpr unsigned int BindManagerBase___c_TypeDefinitionIndex = 8844;
 
 	class BindManagerBase___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PC.OS.CXHandheld", "<>c")->GetStaticField(0xCAF0);
-		}
-
-		static ::System::Action** StaticGet___9__19_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.PC.OS.CXHandheld", "<>c")->GetStaticField(0xCAF8);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PC.OS.CXHandheld", "<>c")->GetStaticField(0x4F3B0);
 		}
 
 		static ::System::Action** StaticGet___9__19_1()
 		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.PC.OS.CXHandheld", "<>c")->GetStaticField(0xCB00);
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.PC.OS.CXHandheld", "<>c")->GetStaticField(0x4F3B8);
+		}
+
+		static ::System::Action** StaticGet___9__19_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.PC.OS.CXHandheld", "<>c")->GetStaticField(0x4F3C0);
 		}
 
 		static ::System::Void _cctor()

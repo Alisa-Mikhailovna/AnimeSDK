@@ -6,37 +6,37 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Threading::Tasks { class Task; }
 
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20403540)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20403580)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C__ASTASK_B__35_0_OFFSET UNITYSDK_OFFSET(0x20403710)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C__ASUNITASK_B__33_0_OFFSET UNITYSDK_OFFSET(0x20403590)
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C__FORGET_B__48_0_OFFSET UNITYSDK_OFFSET(0x20403910)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212FB350)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212FB380)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C__ASTASK_B__35_0_OFFSET UNITYSDK_OFFSET(0x212FB5F0)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C__ASUNITASK_B__33_0_OFFSET UNITYSDK_OFFSET(0x212FB390)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS___C__FORGET_B__48_0_OFFSET UNITYSDK_OFFSET(0x212FB7F0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskExtensions___c_TypeDefinitionIndex = 39339;
+	inline static constexpr unsigned int UniTaskExtensions___c_TypeDefinitionIndex = 39998;
 
 	class UniTaskExtensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Action_1<::System::Object*>** StaticGet___9__35_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3ACA0);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xF760);
 		}
 
-		static ::System::Action_2<::System::Threading::Tasks::Task*, ::System::Object*>** StaticGet___9__33_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Action_2<::System::Threading::Tasks::Task*, ::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3ACA8);
+			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xF768);
 		}
 
 		static ::System::Action_1<::System::Object*>** StaticGet___9__48_0()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3ACB0);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xF770);
 		}
 
-		static ::System::Action_1<::System::Object*>** StaticGet___9__35_0()
+		static ::System::Action_2<::System::Threading::Tasks::Task*, ::System::Object*>** StaticGet___9__33_0()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3ACB8);
+			return (::System::Action_2<::System::Threading::Tasks::Task*, ::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xF778);
 		}
 
 		static ::System::Void _cctor()

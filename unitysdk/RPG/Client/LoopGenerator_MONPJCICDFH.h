@@ -5,7 +5,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoopGenerator_MONPJCICDFH_TypeDefinitionIndex = 75087;
+	inline static constexpr unsigned int LoopGenerator_MONPJCICDFH_TypeDefinitionIndex = 76314;
 
 	struct alignas(4) LoopGenerator_MONPJCICDFH
 	{

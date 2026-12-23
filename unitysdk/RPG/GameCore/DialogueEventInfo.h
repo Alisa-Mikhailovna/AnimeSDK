@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DialogueEventInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DIALOGUEEVENTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83EE90)
-#define RPG_GAMECORE_DIALOGUEEVENTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E83ED40)
+#define RPG_GAMECORE_DIALOGUEEVENTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D3DB0)
+#define RPG_GAMECORE_DIALOGUEEVENTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D3C60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DialogueEventInfo_TypeDefinitionIndex = 21467;
+	inline static constexpr unsigned int DialogueEventInfo_TypeDefinitionIndex = 22114;
 
 	class DialogueEventInfo : public ::RPG::GameCore::JsonConfig
 	{

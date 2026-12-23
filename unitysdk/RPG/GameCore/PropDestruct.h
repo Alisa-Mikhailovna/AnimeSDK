@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropDestruct; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPDESTRUCT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB62390)
-#define RPG_GAMECORE_PROPDESTRUCT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB623C0)
-#define RPG_GAMECORE_PROPDESTRUCT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB62210)
+#define RPG_GAMECORE_PROPDESTRUCT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3A070)
+#define RPG_GAMECORE_PROPDESTRUCT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA3A0A0)
+#define RPG_GAMECORE_PROPDESTRUCT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA39EF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropDestruct_TypeDefinitionIndex = 22471;
+	inline static constexpr unsigned int PropDestruct_TypeDefinitionIndex = 23118;
 
 	class PropDestruct : public ::RPG::GameCore::TaskConfig
 	{

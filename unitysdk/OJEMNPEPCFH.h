@@ -5,20 +5,20 @@ namespace RPG::Client { class LuaUIController; }
 namespace RPG::GameCore { class ShowPuzzleHudWolfBro; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OJEMNPEPCFH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A5850)
-#define OJEMNPEPCFH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7A5860)
-#define OJEMNPEPCFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7A58A0)
-#define OJEMNPEPCFH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC7A5B30)
-#define OJEMNPEPCFH_TICK_OFFSET UNITYSDK_OFFSET(0xC7A5B80)
+#define OJEMNPEPCFH_CTOR_OFFSET UNITYSDK_OFFSET(0xCF9B5C0)
+#define OJEMNPEPCFH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCF9B5D0)
+#define OJEMNPEPCFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF9B610)
+#define OJEMNPEPCFH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCF9B820)
+#define OJEMNPEPCFH_TICK_OFFSET UNITYSDK_OFFSET(0xCF9B870)
 
-inline static constexpr unsigned int OJEMNPEPCFH_TypeDefinitionIndex = 59947;
+inline static constexpr unsigned int OJEMNPEPCFH_TypeDefinitionIndex = 61083;
 
 	class OJEMNPEPCFH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::Client::LuaUIController* OGOFNHAGOPO; // 0x20
-		::RPG::GameCore::ShowPuzzleHudWolfBro* OFKGLJOAMLD; // 0x28
+		::RPG::GameCore::ShowPuzzleHudWolfBro* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::Client::LuaUIController* OGOFNHAGOPO; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowPuzzleHudWolfBro* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowPuzzleHudWolfBro*))((::PBYTE)hIl2Cpp + OJEMNPEPCFH_CTOR_OFFSET))(this, a1, a2);

@@ -4,9 +4,9 @@
 #include "unitysdk/NHHMEPILLHL.h"
 namespace RPG::Client { class RogueTournTitanBlessInfo; }
 
-#define DBJKFNLCOJI_CTOR_OFFSET UNITYSDK_OFFSET(0xEB872A0)
+#define DBJKFNLCOJI_CTOR_OFFSET UNITYSDK_OFFSET(0xF841E00)
 
-inline static constexpr unsigned int DBJKFNLCOJI_TypeDefinitionIndex = 69065;
+inline static constexpr unsigned int DBJKFNLCOJI_TypeDefinitionIndex = 70266;
 
 	class DBJKFNLCOJI : public ::EBIMENNAEIE
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class LAAMIAJFOMC;
 
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__DISPLAYCLASS104_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC957D0)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__DISPLAYCLASS104_0__ISAFFIXREMOVED_B__0_OFFSET UNITYSDK_OFFSET(0xDC96630)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__DISPLAYCLASS104_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE636B80)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__DISPLAYCLASS104_0__ISAFFIXREMOVED_B__0_OFFSET UNITYSDK_OFFSET(0xE6379E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightStage___c__DisplayClass104_0_TypeDefinitionIndex = 66995;
+	inline static constexpr unsigned int GridFightStage___c__DisplayClass104_0_TypeDefinitionIndex = 68187;
 
 	class GridFightStage___c__DisplayClass104_0 : public ::System::Object
 	{

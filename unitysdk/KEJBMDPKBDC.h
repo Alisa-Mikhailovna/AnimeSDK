@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class ToastPage; }
 
-#define KEJBMDPKBDC_CTOR_OFFSET UNITYSDK_OFFSET(0xBC062D0)
-#define KEJBMDPKBDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC06300)
+#define KEJBMDPKBDC_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F2CD0)
+#define KEJBMDPKBDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2F2D00)
 
-inline static constexpr unsigned int KEJBMDPKBDC_TypeDefinitionIndex = 54569;
+inline static constexpr unsigned int KEJBMDPKBDC_TypeDefinitionIndex = 55698;
 
 	class KEJBMDPKBDC
 	{

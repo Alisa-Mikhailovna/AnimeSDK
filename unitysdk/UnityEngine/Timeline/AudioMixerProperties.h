@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Playables/FrameData.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 
-#define UNITYENGINE_TIMELINE_AUDIOMIXERPROPERTIES_CTOR_OFFSET UNITYSDK_OFFSET(0x20632C70)
-#define UNITYENGINE_TIMELINE_AUDIOMIXERPROPERTIES_PREPAREFRAME_OFFSET UNITYSDK_OFFSET(0x206328A0)
+#define UNITYENGINE_TIMELINE_AUDIOMIXERPROPERTIES_CTOR_OFFSET UNITYSDK_OFFSET(0x2152A530)
+#define UNITYENGINE_TIMELINE_AUDIOMIXERPROPERTIES_PREPAREFRAME_OFFSET UNITYSDK_OFFSET(0x2152A160)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int AudioMixerProperties_TypeDefinitionIndex = 39735;
+	inline static constexpr unsigned int AudioMixerProperties_TypeDefinitionIndex = 40394;
 
 	class AudioMixerProperties : public ::UnityEngine::Playables::PlayableBehaviour
 	{

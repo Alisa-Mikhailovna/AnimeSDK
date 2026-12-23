@@ -4,15 +4,15 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define CBFCLHAAJHF_CTOR_OFFSET UNITYSDK_OFFSET(0xCE0AEC0)
+#define CBFCLHAAJHF_CTOR_OFFSET UNITYSDK_OFFSET(0xD7C33E0)
 
-inline static constexpr unsigned int CBFCLHAAJHF_TypeDefinitionIndex = 56855;
+inline static constexpr unsigned int CBFCLHAAJHF_TypeDefinitionIndex = 57984;
 
 	class CBFCLHAAJHF : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::FixPoint>* PFALOELOAJP; // 0x10
-		::System::String* KBKOGLCAEKG; // 0x18
+		::System::String* KBKOGLCAEKG; // 0x10
+		::Il2CppArray<::RPG::GameCore::FixPoint>* PFALOELOAJP; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CBFCLHAAJHF_CTOR_OFFSET))(this);

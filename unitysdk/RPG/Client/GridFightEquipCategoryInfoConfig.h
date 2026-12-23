@@ -6,26 +6,27 @@
 namespace RPG::Client { class GridFightEquipCategoryInfoConfig; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDACC210)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xDACC1A0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_GET_CANBEUSEDASCRAFTCOST_OFFSET UNITYSDK_OFFSET(0xDAB9300)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_GET_CATEGORYNAME_OFFSET UNITYSDK_OFFSET(0xDACC290)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_GET_EQUIPCATEGORY_OFFSET UNITYSDK_OFFSET(0xDACC270)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_SET_CATEGORYNAME_OFFSET UNITYSDK_OFFSET(0xDACC2A0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_SET_EQUIPCATEGORY_OFFSET UNITYSDK_OFFSET(0xDACC280)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE454110)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xE4540A0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_GET_CANBEUSEDASCRAFTCOST_OFFSET UNITYSDK_OFFSET(0xE442B40)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_GET_CATEGORYNAME_OFFSET UNITYSDK_OFFSET(0xE454190)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_GET_EQUIPCATEGORY_OFFSET UNITYSDK_OFFSET(0xE454170)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_SET_CATEGORYNAME_OFFSET UNITYSDK_OFFSET(0xE4541A0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCATEGORYINFOCONFIG_SET_EQUIPCATEGORY_OFFSET UNITYSDK_OFFSET(0xE454180)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipCategoryInfoConfig_TypeDefinitionIndex = 66037;
+	inline static constexpr unsigned int GridFightEquipCategoryInfoConfig_TypeDefinitionIndex = 67225;
 
 	class GridFightEquipCategoryInfoConfig : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID _CategoryName_k__BackingField; // 0x10
-		::RPG::GameCore::GridFightEquipCategory _EquipCategory_k__BackingField; // 0x20
+		::RPG::GameCore::GridFightEquipCategory _EquipCategory_k__BackingField; // 0x10
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID _CategoryName_k__BackingField; // 0x18
 		static ::System::Func_2<::RPG::GameCore::GridFightEquipCategory, ::RPG::Client::GridFightEquipCategoryInfoConfig*>** StaticGet_GetConfigImpl()
 		{
-			return (::System::Func_2<::RPG::GameCore::GridFightEquipCategory, ::RPG::Client::GridFightEquipCategoryInfoConfig*>**)UnitySDK::FromName("RPG.Client", "GridFightEquipCategoryInfoConfig")->GetStaticField(0x6D970);
+			return (::System::Func_2<::RPG::GameCore::GridFightEquipCategory, ::RPG::Client::GridFightEquipCategoryInfoConfig*>**)UnitySDK::FromName("RPG.Client", "GridFightEquipCategoryInfoConfig")->GetStaticField(0xF880);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::GridFightEquipCategory a1)

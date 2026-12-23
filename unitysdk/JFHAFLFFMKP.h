@@ -3,24 +3,24 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define JFHAFLFFMKP_AMOHJEFHMPA_OFFSET UNITYSDK_OFFSET(0x1FEE1BE0)
-#define JFHAFLFFMKP_FHFOJIKGJKO_OFFSET UNITYSDK_OFFSET(0x1FEE1B80)
-#define JFHAFLFFMKP_GKKBJJJFBHP_OFFSET UNITYSDK_OFFSET(0x1FEE1AE0)
-#define JFHAFLFFMKP_HNHPLIKFGFB_OFFSET UNITYSDK_OFFSET(0x1FEE1B30)
+#define JFHAFLFFMKP_AMOHJEFHMPA_OFFSET UNITYSDK_OFFSET(0x20DB0F80)
+#define JFHAFLFFMKP_FHFOJIKGJKO_OFFSET UNITYSDK_OFFSET(0x20DB0F20)
+#define JFHAFLFFMKP_GKKBJJJFBHP_OFFSET UNITYSDK_OFFSET(0x20DB0E80)
+#define JFHAFLFFMKP_HNHPLIKFGFB_OFFSET UNITYSDK_OFFSET(0x20DB0ED0)
 
-inline static constexpr unsigned int JFHAFLFFMKP_TypeDefinitionIndex = 36239;
+inline static constexpr unsigned int JFHAFLFFMKP_TypeDefinitionIndex = 36997;
 
 	class JFHAFLFFMKP : public ::System::Object
 	{
 	public:
-		static ::System::Int32* StaticGet_FNDEDLLABNP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JFHAFLFFMKP")->GetStaticField(0x10800);
-		}
-
 		static ::System::Int32* StaticGet_CFKKJMNCPLP()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JFHAFLFFMKP")->GetStaticField(0x10804);
+			return (::System::Int32*)UnitySDK::FromName("", "JFHAFLFFMKP")->GetStaticField(0xCB00);
+		}
+
+		static ::System::Int32* StaticGet_FNDEDLLABNP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JFHAFLFFMKP")->GetStaticField(0xCB04);
 		}
 
 		static ::System::Int32 GKKBJJJFBHP(::System::String* a1)

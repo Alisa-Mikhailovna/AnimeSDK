@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int SwitchBattleAreaReason_TypeDefinitionIndex = 75993;
+	inline static constexpr unsigned int SwitchBattleAreaReason_TypeDefinitionIndex = 77225;
 
 	enum class SwitchBattleAreaReason : ::System::Int32
 	{

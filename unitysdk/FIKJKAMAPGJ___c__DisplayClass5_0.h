@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MapEntityDef; }
 
-#define FIKJKAMAPGJ___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x166CE170)
-#define FIKJKAMAPGJ___C__DISPLAYCLASS5_0__REMOVESERVERENTITYDEF_B__0_OFFSET UNITYSDK_OFFSET(0x166CE980)
+#define FIKJKAMAPGJ___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x171FF810)
+#define FIKJKAMAPGJ___C__DISPLAYCLASS5_0__REMOVESERVERENTITYDEF_B__0_OFFSET UNITYSDK_OFFSET(0x17200020)
 
-inline static constexpr unsigned int FIKJKAMAPGJ___c__DisplayClass5_0_TypeDefinitionIndex = 63544;
+inline static constexpr unsigned int FIKJKAMAPGJ___c__DisplayClass5_0_TypeDefinitionIndex = 64722;
 
 	class FIKJKAMAPGJ___c__DisplayClass5_0 : public ::System::Object
 	{

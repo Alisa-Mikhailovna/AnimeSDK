@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MKDIABPCAPG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E3BAAA0)
-#define MKDIABPCAPG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3BB070)
-#define MKDIABPCAPG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E3BAC10)
-#define MKDIABPCAPG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E3BA510)
-#define MKDIABPCAPG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E3BA7A0)
-#define MKDIABPCAPG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E3BACB0)
-#define MKDIABPCAPG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E3BAD00)
-#define MKDIABPCAPG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E3BAAE0)
-#define MKDIABPCAPG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E3BA740)
-#define MKDIABPCAPG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E3BA910)
-#define MKDIABPCAPG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E3BAB70)
-#define MKDIABPCAPG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E3BA490)
+#define MKDIABPCAPG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F2605B0)
+#define MKDIABPCAPG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F260B80)
+#define MKDIABPCAPG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F260720)
+#define MKDIABPCAPG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F260020)
+#define MKDIABPCAPG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F2602B0)
+#define MKDIABPCAPG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F2607C0)
+#define MKDIABPCAPG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F260810)
+#define MKDIABPCAPG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F2605F0)
+#define MKDIABPCAPG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F260250)
+#define MKDIABPCAPG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F260420)
+#define MKDIABPCAPG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F260680)
+#define MKDIABPCAPG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F25FFA0)
 
-inline static constexpr unsigned int MKDIABPCAPG_TypeDefinitionIndex = 12727;
+inline static constexpr unsigned int MKDIABPCAPG_TypeDefinitionIndex = 13092;
 
 	class MKDIABPCAPG : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::Anniversary2NDContentConfigRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::Anniversary2NDContentConfigRow*>**)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0x40240);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0x46B90);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0x40248);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0x46B98);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::Anniversary2NDContentConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0x40250);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0xDC30);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::Anniversary2NDContentConfigRow*>**)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0x46BA0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0xDC31);
+			return (::System::Boolean*)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0x103F0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "MKDIABPCAPG")->GetStaticField(0x103F1);
 		}
 
 		static ::System::Void _cctor()

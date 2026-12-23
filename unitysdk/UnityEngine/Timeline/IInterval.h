@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IInterval_TypeDefinitionIndex = 39747;
+	inline static constexpr unsigned int IInterval_TypeDefinitionIndex = 40406;
 
 	class IInterval
 	{

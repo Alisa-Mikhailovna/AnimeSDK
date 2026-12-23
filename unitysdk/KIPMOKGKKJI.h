@@ -4,10 +4,10 @@ class FOANFBELJLK;
 namespace RPG::GameCore { class ShowBattleWhiteboxImage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KIPMOKGKKJI_CTOR_OFFSET UNITYSDK_OFFSET(0xBCD00D0)
-#define KIPMOKGKKJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCD0100)
+#define KIPMOKGKKJI_CTOR_OFFSET UNITYSDK_OFFSET(0xC3C99E0)
+#define KIPMOKGKKJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3C9A10)
 
-inline static constexpr unsigned int KIPMOKGKKJI_TypeDefinitionIndex = 59883;
+inline static constexpr unsigned int KIPMOKGKKJI_TypeDefinitionIndex = 61017;
 
 	class KIPMOKGKKJI
 	{

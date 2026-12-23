@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OOLALMAHBCH_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E4C3AF0)
-#define OOLALMAHBCH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4C4120)
-#define OOLALMAHBCH_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E4C3C60)
-#define OOLALMAHBCH_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1E4C3860)
-#define OOLALMAHBCH_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E4C3460)
-#define OOLALMAHBCH_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E4C36F0)
-#define OOLALMAHBCH_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E4C3D00)
-#define OOLALMAHBCH_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E4C3D50)
-#define OOLALMAHBCH_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E4C3B30)
-#define OOLALMAHBCH_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E4C3690)
-#define OOLALMAHBCH_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E4C38E0)
-#define OOLALMAHBCH_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E4C3BC0)
-#define OOLALMAHBCH_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E4C33E0)
+#define OOLALMAHBCH_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F35BF50)
+#define OOLALMAHBCH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F35C580)
+#define OOLALMAHBCH_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F35C0C0)
+#define OOLALMAHBCH_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1F35BCC0)
+#define OOLALMAHBCH_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F35B8C0)
+#define OOLALMAHBCH_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F35BB50)
+#define OOLALMAHBCH_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F35C160)
+#define OOLALMAHBCH_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F35C1B0)
+#define OOLALMAHBCH_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F35BF90)
+#define OOLALMAHBCH_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F35BAF0)
+#define OOLALMAHBCH_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F35BD40)
+#define OOLALMAHBCH_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F35C020)
+#define OOLALMAHBCH_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F35B840)
 
-inline static constexpr unsigned int OOLALMAHBCH_TypeDefinitionIndex = 13687;
+inline static constexpr unsigned int OOLALMAHBCH_TypeDefinitionIndex = 14053;
 
 	class OOLALMAHBCH : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonExpScoreRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonExpScoreRow*>**)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0x561F0);
+		}
+
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0x34B50);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0x561F8);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0x34B58);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonExpScoreRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonExpScoreRow*>**)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0x34B60);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0x56200);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0xB290);
+			return (::System::Byte*)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0x129B0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0xB291);
+			return (::System::Boolean*)UnitySDK::FromName("", "OOLALMAHBCH")->GetStaticField(0x129B1);
 		}
 
 		static ::System::Void _cctor()

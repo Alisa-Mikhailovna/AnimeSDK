@@ -7,9 +7,9 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HIPPLENBUILDERACTIVITYASSET_ACTIVITY_CTOR_OFFSET UNITYSDK_OFFSET(0x16D875C0)
+#define HIPPLENBUILDERACTIVITYASSET_ACTIVITY_CTOR_OFFSET UNITYSDK_OFFSET(0x178C9990)
 
-inline static constexpr unsigned int HipplenBuilderActivityAsset_Activity_TypeDefinitionIndex = 48250;
+inline static constexpr unsigned int HipplenBuilderActivityAsset_Activity_TypeDefinitionIndex = 49096;
 
 	class HipplenBuilderActivityAsset_Activity : public ::System::Object
 	{

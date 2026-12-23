@@ -4,10 +4,10 @@
 namespace RPG::Client { class ActivityElationAvatarData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JCDIFIAMNEA___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB8B60E0)
-#define JCDIFIAMNEA___C__DISPLAYCLASS23_0___REFRESHLOADERVIEW_B__0_OFFSET UNITYSDK_OFFSET(0xB8B6DB0)
+#define JCDIFIAMNEA___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF927A0)
+#define JCDIFIAMNEA___C__DISPLAYCLASS23_0___REFRESHLOADERVIEW_B__0_OFFSET UNITYSDK_OFFSET(0xBF93470)
 
-inline static constexpr unsigned int JCDIFIAMNEA___c__DisplayClass23_0_TypeDefinitionIndex = 73344;
+inline static constexpr unsigned int JCDIFIAMNEA___c__DisplayClass23_0_TypeDefinitionIndex = 74555;
 
 	class JCDIFIAMNEA___c__DisplayClass23_0 : public ::System::Object
 	{

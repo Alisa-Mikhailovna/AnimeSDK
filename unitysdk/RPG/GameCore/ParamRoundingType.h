@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParamRoundingType_TypeDefinitionIndex = 17252;
+	inline static constexpr unsigned int ParamRoundingType_TypeDefinitionIndex = 17867;
 
 	enum class ParamRoundingType : ::System::Int32
 	{

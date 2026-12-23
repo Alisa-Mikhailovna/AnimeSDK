@@ -4,18 +4,18 @@
 class LENKELHGNBG;
 namespace System { class Object; }
 
-#define LENKELHGNBG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC566F0)
-#define LENKELHGNBG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC56730)
-#define LENKELHGNBG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FC56740)
+#define LENKELHGNBG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B34EA0)
+#define LENKELHGNBG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B34EE0)
+#define LENKELHGNBG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B34EF0)
 
-inline static constexpr unsigned int LENKELHGNBG___c_TypeDefinitionIndex = 28235;
+inline static constexpr unsigned int LENKELHGNBG___c_TypeDefinitionIndex = 28953;
 
 	class LENKELHGNBG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F3D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19530);
 		}
 
 		static ::System::Void _cctor()

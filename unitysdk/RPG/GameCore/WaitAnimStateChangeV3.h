@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitAnimStateChangeV3; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITANIMSTATECHANGEV3_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA6870)
-#define RPG_GAMECORE_WAITANIMSTATECHANGEV3_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEA6880)
-#define RPG_GAMECORE_WAITANIMSTATECHANGEV3_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA6830)
+#define RPG_GAMECORE_WAITANIMSTATECHANGEV3_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD50840)
+#define RPG_GAMECORE_WAITANIMSTATECHANGEV3_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD50850)
+#define RPG_GAMECORE_WAITANIMSTATECHANGEV3_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD50800)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitAnimStateChangeV3_TypeDefinitionIndex = 22702;
+	inline static constexpr unsigned int WaitAnimStateChangeV3_TypeDefinitionIndex = 23349;
 
 	class WaitAnimStateChangeV3 : public ::RPG::GameCore::AdvWaitingEventBase
 	{

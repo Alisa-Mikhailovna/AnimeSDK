@@ -4,18 +4,18 @@
 class FHCCHMLGAEF;
 namespace System { class Object; }
 
-#define FHCCHMLGAEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F670970)
-#define FHCCHMLGAEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6709B0)
-#define FHCCHMLGAEF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F6709C0)
+#define FHCCHMLGAEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2055DD00)
+#define FHCCHMLGAEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2055DD40)
+#define FHCCHMLGAEF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2055DD50)
 
-inline static constexpr unsigned int FHCCHMLGAEF___c_TypeDefinitionIndex = 32856;
+inline static constexpr unsigned int FHCCHMLGAEF___c_TypeDefinitionIndex = 33614;
 
 	class FHCCHMLGAEF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E770);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4FC80);
 		}
 
 		static ::System::Void _cctor()

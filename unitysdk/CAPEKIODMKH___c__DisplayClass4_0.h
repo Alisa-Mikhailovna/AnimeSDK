@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LittleGame::FiveDim { class SidePuzzleTargetData; }
 
-#define CAPEKIODMKH___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE031A0)
-#define CAPEKIODMKH___C__DISPLAYCLASS4_0___ONQUESTUPDATED_B__0_OFFSET UNITYSDK_OFFSET(0xCE05C20)
+#define CAPEKIODMKH___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD79FA70)
+#define CAPEKIODMKH___C__DISPLAYCLASS4_0___ONQUESTUPDATED_B__0_OFFSET UNITYSDK_OFFSET(0xD7A2530)
 
-inline static constexpr unsigned int CAPEKIODMKH___c__DisplayClass4_0_TypeDefinitionIndex = 79169;
+inline static constexpr unsigned int CAPEKIODMKH___c__DisplayClass4_0_TypeDefinitionIndex = 80414;
 
 	class CAPEKIODMKH___c__DisplayClass4_0 : public ::System::Object
 	{

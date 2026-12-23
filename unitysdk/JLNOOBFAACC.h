@@ -5,21 +5,21 @@
 class IMEFEGGEMIJ;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JLNOOBFAACC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DD712F0)
-#define JLNOOBFAACC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD71340)
-#define JLNOOBFAACC_DFDDDDBAHOC_OFFSET UNITYSDK_OFFSET(0x1DD71290)
+#define JLNOOBFAACC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EBEA200)
+#define JLNOOBFAACC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A18E0)
+#define JLNOOBFAACC_DFDDDDBAHOC_OFFSET UNITYSDK_OFFSET(0x1EBEA1A0)
 
-inline static constexpr unsigned int JLNOOBFAACC_TypeDefinitionIndex = 43086;
+inline static constexpr unsigned int JLNOOBFAACC_TypeDefinitionIndex = 43734;
 
 	class JLNOOBFAACC : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::System::UInt32>* LEABPMKPDKP; // 0x10
 		::IMEFEGGEMIJ* EDIMGKLHMBG; // 0x18
-		::System::Int32 BEFKNFBNBGJ; // 0x20
-		::System::UInt32 PHFMCACHFIJ; // 0x24
-		::System::UInt32 AAGKEBFHLMC; // 0x28
-		::RPG::Client::LittleGame::ElfRestaurant::SIMFoodState MEPFOEEGBEA; // 0x2C
+		::System::UInt32 PHFMCACHFIJ; // 0x20
+		::System::Int32 BEFKNFBNBGJ; // 0x24
+		::RPG::Client::LittleGame::ElfRestaurant::SIMFoodState MEPFOEEGBEA; // 0x28
+		::System::UInt32 AAGKEBFHLMC; // 0x2C
 		::System::Boolean BOPGCHFNIPK; // 0x30
 		::System::Void _ctor()
 		{

@@ -4,17 +4,17 @@
 class MiniMapClipper;
 namespace UnityEngine { class RectTransform; }
 
-#define RPG_CLIENT_UIADVENTUREMINIMAP_INSTANCEDZONE_CTOR_OFFSET UNITYSDK_OFFSET(0xEDE4A10)
+#define RPG_CLIENT_UIADVENTUREMINIMAP_INSTANCEDZONE_CTOR_OFFSET UNITYSDK_OFFSET(0xF7DEBE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIAdventureMinimap_InstancedZone_TypeDefinitionIndex = 71013;
+	inline static constexpr unsigned int UIAdventureMinimap_InstancedZone_TypeDefinitionIndex = 72219;
 
 	class UIAdventureMinimap_InstancedZone : public ::System::Object
 	{
 	public:
-		::MiniMapClipper* Clipper; // 0x10
-		::UnityEngine::RectTransform* ZoneTransform; // 0x18
+		::UnityEngine::RectTransform* ZoneTransform; // 0x10
+		::MiniMapClipper* Clipper; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UIADVENTUREMINIMAP_INSTANCEDZONE_CTOR_OFFSET))(this);

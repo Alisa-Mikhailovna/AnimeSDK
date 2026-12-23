@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::ProBuilder::Poly2Tri { class AdvancingFrontNode; }
 
-#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPBASIN_CTOR_OFFSET UNITYSDK_OFFSET(0x2043FE50)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPBASIN_CTOR_OFFSET UNITYSDK_OFFSET(0x213373C0)
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int DTSweepBasin_TypeDefinitionIndex = 39670;
+	inline static constexpr unsigned int DTSweepBasin_TypeDefinitionIndex = 40329;
 
 	class DTSweepBasin : public ::System::Object
 	{
 	public:
 		::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* rightNode; // 0x10
-		::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* leftNode; // 0x18
-		::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* bottomNode; // 0x20
+		::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* bottomNode; // 0x18
+		::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* leftNode; // 0x20
 		::System::Boolean leftHighest; // 0x28
 		::System::Byte _padding0[0x7];
 		::System::Double width; // 0x30

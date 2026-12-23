@@ -8,54 +8,54 @@ namespace RPG::Client { class RPGProfilerMarkerWithStringData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE6A580)
-#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_GETMARKERWITHINTDATA_OFFSET UNITYSDK_OFFSET(0x1FE6A4F0)
-#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_GETMARKERWITHOBJECT_OFFSET UNITYSDK_OFFSET(0x1FE6A510)
-#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_GETMARKERWITHSTRINGDATA_OFFSET UNITYSDK_OFFSET(0x1FE6A500)
-#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_GETMARKER_OFFSET UNITYSDK_OFFSET(0x1FE6A4E0)
-#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_PROFILELEVEL_OFFSET UNITYSDK_OFFSET(0x1FE6A520)
-#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_SETPROFILELEVEL_OFFSET UNITYSDK_OFFSET(0x1FE6A560)
+#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D37470)
+#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_GETMARKERWITHINTDATA_OFFSET UNITYSDK_OFFSET(0x20D373E0)
+#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_GETMARKERWITHOBJECT_OFFSET UNITYSDK_OFFSET(0x20D37400)
+#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_GETMARKERWITHSTRINGDATA_OFFSET UNITYSDK_OFFSET(0x20D373F0)
+#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_GETMARKER_OFFSET UNITYSDK_OFFSET(0x20D373D0)
+#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_PROFILELEVEL_OFFSET UNITYSDK_OFFSET(0x20D37410)
+#define RPG_CLIENT_RPGPROFILERMARKERUTILITY_SETPROFILELEVEL_OFFSET UNITYSDK_OFFSET(0x20D37450)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGProfilerMarkerUtility_TypeDefinitionIndex = 36089;
+	inline static constexpr unsigned int RPGProfilerMarkerUtility_TypeDefinitionIndex = 36847;
 
 	class RPGProfilerMarkerUtility : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithStringData*>** StaticGet_s_RPGProfilerMarkerWithStringData()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithStringData*>**)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x7A0);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithObject*>** StaticGet_s_RPGProfilerMarkersWithObject()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithObject*>**)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x7A8);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithObject*>**)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x8D0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithIntData*>** StaticGet_s_RPGProfilerMarkersWithIntData()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithIntData*>**)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x7B0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithIntData*>**)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x8D8);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarker*>** StaticGet_s_RPGProfilerMarkers()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarker*>**)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x7B8);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarker*>**)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x8E0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithStringData*>** StaticGet_s_RPGProfilerMarkerWithStringData()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::RPGProfilerMarkerWithStringData*>**)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x8E8);
 		}
 
 		static ::System::Int32* StaticGet_s_ProfileLevel()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x4D0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x510);
 		}
 
 		static ::System::Int32* StaticGet_s_SetProfileLevelInFrameCount()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x4D4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x514);
 		}
 
 		static ::System::Int32* StaticGet_s_SetProfileLevelCache()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x4D8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "RPGProfilerMarkerUtility")->GetStaticField(0x518);
 		}
 
 		static ::System::Void _cctor()

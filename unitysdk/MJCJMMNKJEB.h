@@ -4,9 +4,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/CustomerTrigger.h"
 #include "unitysdk/System/Object.h"
 
-#define MJCJMMNKJEB_LABNOBJEDBD_OFFSET UNITYSDK_OFFSET(0xC21E500)
+#define MJCJMMNKJEB_LABNOBJEDBD_OFFSET UNITYSDK_OFFSET(0xC9ACA00)
 
-inline static constexpr unsigned int MJCJMMNKJEB_TypeDefinitionIndex = 79843;
+inline static constexpr unsigned int MJCJMMNKJEB_TypeDefinitionIndex = 81424;
 
 	class MJCJMMNKJEB : public ::System::Object
 	{

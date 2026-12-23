@@ -7,19 +7,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HudTemplateConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HUDTEMPLATECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E987AE0)
-#define RPG_GAMECORE_HUDTEMPLATECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E987460)
+#define RPG_GAMECORE_HUDTEMPLATECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8614A0)
+#define RPG_GAMECORE_HUDTEMPLATECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F860E20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HudTemplateConfigRow_TypeDefinitionIndex = 13929;
+	inline static constexpr unsigned int HudTemplateConfigRow_TypeDefinitionIndex = 14295;
 
 	class HudTemplateConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::GotoType>* LockGotoTypeList; // 0x10
-		::Il2CppArray<::RPG::GameCore::HudType>* HideHudUINodeList; // 0x18
-		::Il2CppArray<::System::String*>* LockInputActionName; // 0x20
+		::Il2CppArray<::RPG::GameCore::HudType>* HideHudUINodeList; // 0x10
+		::Il2CppArray<::System::String*>* LockInputActionName; // 0x18
+		::Il2CppArray<::RPG::GameCore::GotoType>* LockGotoTypeList; // 0x20
 		::System::UInt32 ActionOperationSetID; // 0x28
 		::System::UInt32 ID; // 0x2C
 		::System::Void _ctor()

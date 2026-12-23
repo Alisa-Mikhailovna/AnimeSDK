@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define EOJPHAFGCJH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D7920C0)
-#define EOJPHAFGCJH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D792100)
-#define EOJPHAFGCJH___C__TRYSHOWBOSSPERSISTENTTIPSPERFORMANCE_B__48_0_OFFSET UNITYSDK_OFFSET(0x1D792110)
+#define EOJPHAFGCJH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5D50A0)
+#define EOJPHAFGCJH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D50E0)
+#define EOJPHAFGCJH___C__TRYSHOWBOSSPERSISTENTTIPSPERFORMANCE_B__48_0_OFFSET UNITYSDK_OFFSET(0x1E5D50F0)
 
-inline static constexpr unsigned int EOJPHAFGCJH___c_TypeDefinitionIndex = 37410;
+inline static constexpr unsigned int EOJPHAFGCJH___c_TypeDefinitionIndex = 38070;
 
 	class EOJPHAFGCJH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69A30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E430);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>** StaticGet___9__48_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69A38);
+			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E438);
 		}
 
 		static ::System::Void _cctor()

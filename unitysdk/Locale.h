@@ -4,8 +4,8 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define LOCALE_GETTEXT_1_OFFSET UNITYSDK_OFFSET(0x1D1D3C80)
-#define LOCALE_GETTEXT_OFFSET UNITYSDK_OFFSET(0x1D1D3C70)
+#define LOCALE_GETTEXT_1_OFFSET UNITYSDK_OFFSET(0x1E011A80)
+#define LOCALE_GETTEXT_OFFSET UNITYSDK_OFFSET(0x1E011A70)
 
 inline static constexpr unsigned int Locale_TypeDefinitionIndex = 2;
 

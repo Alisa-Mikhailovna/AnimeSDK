@@ -5,10 +5,10 @@
 class LHKNCMFEPFK;
 namespace RPG::Client { class IRogueMiracleInfo; }
 
-#define IAKEKGNBAON_CTOR_OFFSET UNITYSDK_OFFSET(0x16DC0810)
-#define IAKEKGNBAON_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0x16DC0820)
+#define IAKEKGNBAON_CTOR_OFFSET UNITYSDK_OFFSET(0x17903820)
+#define IAKEKGNBAON_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0x17903830)
 
-inline static constexpr unsigned int IAKEKGNBAON_TypeDefinitionIndex = 69041;
+inline static constexpr unsigned int IAKEKGNBAON_TypeDefinitionIndex = 70242;
 
 	class IAKEKGNBAON : public ::DOLNICOMJJM
 	{

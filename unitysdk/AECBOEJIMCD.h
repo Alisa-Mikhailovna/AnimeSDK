@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int AECBOEJIMCD_TypeDefinitionIndex = 78055;
+inline static constexpr unsigned int AECBOEJIMCD_TypeDefinitionIndex = 79300;
 
 	class AECBOEJIMCD : public ::System::Object
 	{

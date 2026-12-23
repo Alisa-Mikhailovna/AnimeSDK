@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LittleGame::CakeRace { class MonoCakeRaceAudioPostEvent; }
 
-#define RPG_CLIENT_LITTLEGAME_CAKERACE_MONOCAKERACEAUDIOPOSTEVENT___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE59D80)
-#define RPG_CLIENT_LITTLEGAME_CAKERACE_MONOCAKERACEAUDIOPOSTEVENT___C__DISPLAYCLASS6_0___POSTAUDIOEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xDE5A090)
+#define RPG_CLIENT_LITTLEGAME_CAKERACE_MONOCAKERACEAUDIOPOSTEVENT___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7F67E0)
+#define RPG_CLIENT_LITTLEGAME_CAKERACE_MONOCAKERACEAUDIOPOSTEVENT___C__DISPLAYCLASS6_0___POSTAUDIOEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xE7F6AF0)
 
 namespace RPG::Client::LittleGame::CakeRace
 {
-	inline static constexpr unsigned int MonoCakeRaceAudioPostEvent___c__DisplayClass6_0_TypeDefinitionIndex = 80719;
+	inline static constexpr unsigned int MonoCakeRaceAudioPostEvent___c__DisplayClass6_0_TypeDefinitionIndex = 82300;
 
 	class MonoCakeRaceAudioPostEvent___c__DisplayClass6_0 : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarColliderCameraConfig; }
 
-#define RPG_GAMECORE_AVATARCOLLIDERCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62DC60)
-#define RPG_GAMECORE_AVATARCOLLIDERCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E62DB50)
+#define RPG_GAMECORE_AVATARCOLLIDERCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C8610)
+#define RPG_GAMECORE_AVATARCOLLIDERCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4C8500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarColliderCameraConfig_TypeDefinitionIndex = 16596;
+	inline static constexpr unsigned int AvatarColliderCameraConfig_TypeDefinitionIndex = 17030;
 
 	class AvatarColliderCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

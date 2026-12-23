@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdventureBehaviorConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENTUREBEHAVIORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C6D00)
-#define RPG_GAMECORE_ADVENTUREBEHAVIORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5C6960)
+#define RPG_GAMECORE_ADVENTUREBEHAVIORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4727F0)
+#define RPG_GAMECORE_ADVENTUREBEHAVIORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F472450)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureBehaviorConfig_TypeDefinitionIndex = 17799;
+	inline static constexpr unsigned int AdventureBehaviorConfig_TypeDefinitionIndex = 18419;
 
 	class AdventureBehaviorConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShortCutWheelGotoType_TypeDefinitionIndex = 10520;
+	inline static constexpr unsigned int ShortCutWheelGotoType_TypeDefinitionIndex = 10811;
 
 	enum class ShortCutWheelGotoType : ::System::Int32
 	{
@@ -29,5 +29,6 @@ namespace RPG::GameCore
 		OnlinePlayRoomManagement = 4200,
 		CakeCatchAtlas = 4201,
 		PlayerReturn = 4700,
+		ActivityBangbooPreview = 4800,
 	};
 }

@@ -6,14 +6,14 @@ namespace System { class Object; }
 namespace System::IO { class BinaryReader; }
 namespace System::IO { class BinaryWriter; }
 
-#define HDG_RDTSERIALIZERINT_CTOR_OFFSET UNITYSDK_OFFSET(0xB5A50E0)
-#define HDG_RDTSERIALIZERINT_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xB5A50F0)
-#define HDG_RDTSERIALIZERINT_READ_OFFSET UNITYSDK_OFFSET(0xB5A51B0)
-#define HDG_RDTSERIALIZERINT_WRITE_OFFSET UNITYSDK_OFFSET(0xB5A5120)
+#define HDG_RDTSERIALIZERINT_CTOR_OFFSET UNITYSDK_OFFSET(0xB8DC060)
+#define HDG_RDTSERIALIZERINT_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xB8DC070)
+#define HDG_RDTSERIALIZERINT_READ_OFFSET UNITYSDK_OFFSET(0xB8DC130)
+#define HDG_RDTSERIALIZERINT_WRITE_OFFSET UNITYSDK_OFFSET(0xB8DC0A0)
 
 namespace Hdg
 {
-	inline static constexpr unsigned int rdtSerializerInt_TypeDefinitionIndex = 47987;
+	inline static constexpr unsigned int rdtSerializerInt_TypeDefinitionIndex = 48833;
 
 	class rdtSerializerInt : public ::System::Object
 	{

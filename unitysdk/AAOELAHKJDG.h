@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define AAOELAHKJDG_CTOR_OFFSET UNITYSDK_OFFSET(0xB739ED0)
+#define AAOELAHKJDG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA83DC0)
 
-inline static constexpr unsigned int AAOELAHKJDG_TypeDefinitionIndex = 49073;
+inline static constexpr unsigned int AAOELAHKJDG_TypeDefinitionIndex = 49926;
 
 	class AAOELAHKJDG : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -5,20 +5,20 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FPIKDGKBBAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1684C140)
-#define FPIKDGKBBAN_DFILDMGKFAD_OFFSET UNITYSDK_OFFSET(0x1684B620)
-#define FPIKDGKBBAN_ENNCCPIDPGI_OFFSET UNITYSDK_OFFSET(0x1684BCB0)
-#define FPIKDGKBBAN_GIBABKGHHJA_OFFSET UNITYSDK_OFFSET(0x1684BDD0)
-#define FPIKDGKBBAN_MBEGFDMEMBG_OFFSET UNITYSDK_OFFSET(0x1684BED0)
-#define FPIKDGKBBAN_OEGANPJGOIG_OFFSET UNITYSDK_OFFSET(0x1684B720)
+#define FPIKDGKBBAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1734ABC0)
+#define FPIKDGKBBAN_DFILDMGKFAD_OFFSET UNITYSDK_OFFSET(0x1734A0A0)
+#define FPIKDGKBBAN_ENNCCPIDPGI_OFFSET UNITYSDK_OFFSET(0x1734A730)
+#define FPIKDGKBBAN_GIBABKGHHJA_OFFSET UNITYSDK_OFFSET(0x1734A850)
+#define FPIKDGKBBAN_MBEGFDMEMBG_OFFSET UNITYSDK_OFFSET(0x1734A950)
+#define FPIKDGKBBAN_OEGANPJGOIG_OFFSET UNITYSDK_OFFSET(0x1734A1A0)
 
-inline static constexpr unsigned int FPIKDGKBBAN_TypeDefinitionIndex = 68201;
+inline static constexpr unsigned int FPIKDGKBBAN_TypeDefinitionIndex = 69393;
 
 	class FPIKDGKBBAN : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* IHEKIDJHBCB; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::MonopolyCellPeformanceType>* JOAHDLJKOMF; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::MonopolyCellPeformanceType>* JOAHDLJKOMF; // 0x10
+		::Il2CppArray<::System::String*>* IHEKIDJHBCB; // 0x18
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>*>* KPAADJNLHBL; // 0x20
 		::System::Void _ctor()
 		{

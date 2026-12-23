@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_OPEUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE4926F0)
-#define RPG_CLIENT_OPEUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE492730)
-#define RPG_CLIENT_OPEUTIL___C__OPENGACHAHISTORYURL_B__55_0_OFFSET UNITYSDK_OFFSET(0xE492740)
+#define RPG_CLIENT_OPEUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE48C80)
+#define RPG_CLIENT_OPEUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEE48CC0)
+#define RPG_CLIENT_OPEUTIL___C__OPENGACHAHISTORYURL_B__55_0_OFFSET UNITYSDK_OFFSET(0xEE48CD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OpeUtil___c_TypeDefinitionIndex = 60586;
+	inline static constexpr unsigned int OpeUtil___c_TypeDefinitionIndex = 61722;
 
 	class OpeUtil___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::UInt32, ::System::String*>** StaticGet___9__55_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::String*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1AB70);
+			return (::System::Func_2<::System::UInt32, ::System::String*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x28190);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1AB78);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x28198);
 		}
 
 		static ::System::Void _cctor()

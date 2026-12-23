@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DesignerUserPrefsDomain_TypeDefinitionIndex = 25014;
+	inline static constexpr unsigned int DesignerUserPrefsDomain_TypeDefinitionIndex = 25669;
 
 	enum class DesignerUserPrefsDomain : ::System::Int32
 	{

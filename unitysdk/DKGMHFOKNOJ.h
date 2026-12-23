@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define DKGMHFOKNOJ_DGCBAFHIIPO_OFFSET UNITYSDK_OFFSET(0xFFE1350)
-#define DKGMHFOKNOJ_FMEDGNOKIEC_OFFSET UNITYSDK_OFFSET(0xFFE1480)
+#define DKGMHFOKNOJ_DGCBAFHIIPO_OFFSET UNITYSDK_OFFSET(0x1104FC10)
+#define DKGMHFOKNOJ_FMEDGNOKIEC_OFFSET UNITYSDK_OFFSET(0x1104FD40)
 
-inline static constexpr unsigned int DKGMHFOKNOJ_TypeDefinitionIndex = 60540;
+inline static constexpr unsigned int DKGMHFOKNOJ_TypeDefinitionIndex = 61676;
 
 	class DKGMHFOKNOJ : public ::System::Object
 	{

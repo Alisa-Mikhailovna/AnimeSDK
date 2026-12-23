@@ -7,17 +7,17 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AIGHNCCAJPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE72670)
-#define AIGHNCCAJPL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DE72680)
-#define AIGHNCCAJPL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE72640)
+#define AIGHNCCAJPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECDB8B0)
+#define AIGHNCCAJPL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECDB8C0)
+#define AIGHNCCAJPL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECDB880)
 
-inline static constexpr unsigned int AIGHNCCAJPL_TypeDefinitionIndex = 23794;
+inline static constexpr unsigned int AIGHNCCAJPL_TypeDefinitionIndex = 24444;
 
 	class AIGHNCCAJPL : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* OELMOCMDEJI; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::DynamicFloat*>* CHLBKIKJFLC; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::DynamicFloat*>* CHLBKIKJFLC; // 0x18
+		::System::String* OELMOCMDEJI; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AIGHNCCAJPL_CTOR_OFFSET))(this);

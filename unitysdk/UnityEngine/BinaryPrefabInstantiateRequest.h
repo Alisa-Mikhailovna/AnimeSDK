@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/AsyncOperation.h"
 namespace UnityEngine { class Object; }
 
-#define UNITYENGINE_BINARYPREFABINSTANTIATEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x206728C0)
-#define UNITYENGINE_BINARYPREFABINSTANTIATEREQUEST_GET_ASSET_OFFSET UNITYSDK_OFFSET(0x206728B0)
+#define UNITYENGINE_BINARYPREFABINSTANTIATEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x2156A690)
+#define UNITYENGINE_BINARYPREFABINSTANTIATEREQUEST_GET_ASSET_OFFSET UNITYSDK_OFFSET(0x2156A680)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int BinaryPrefabInstantiateRequest_TypeDefinitionIndex = 5775;
+	inline static constexpr unsigned int BinaryPrefabInstantiateRequest_TypeDefinitionIndex = 5788;
 
 	class BinaryPrefabInstantiateRequest : public ::UnityEngine::AsyncOperation
 	{

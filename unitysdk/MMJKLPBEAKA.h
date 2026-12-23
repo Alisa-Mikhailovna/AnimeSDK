@@ -3,10 +3,10 @@
 class LLPEOHPKGOM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MMJKLPBEAKA_CTOR_OFFSET UNITYSDK_OFFSET(0xC28F940)
-#define MMJKLPBEAKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC28F970)
+#define MMJKLPBEAKA_CTOR_OFFSET UNITYSDK_OFFSET(0xCA21BC0)
+#define MMJKLPBEAKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA21BF0)
 
-inline static constexpr unsigned int MMJKLPBEAKA_TypeDefinitionIndex = 59800;
+inline static constexpr unsigned int MMJKLPBEAKA_TypeDefinitionIndex = 60934;
 
 	class MMJKLPBEAKA
 	{

@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_VolumeType_TypeDefinitionIndex = 41442;
+	inline static constexpr unsigned int HAPI_VolumeType_TypeDefinitionIndex = 42100;
 
 	enum class HAPI_VolumeType : ::System::Int32
 	{

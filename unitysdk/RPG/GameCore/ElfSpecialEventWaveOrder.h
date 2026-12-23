@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfSpecialEventWaveOrder; }
 namespace RPG::GameCore { class ElfWaveOrder; }
 
-#define RPG_GAMECORE_ELFSPECIALEVENTWAVEORDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E876EC0)
-#define RPG_GAMECORE_ELFSPECIALEVENTWAVEORDER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E876710)
+#define RPG_GAMECORE_ELFSPECIALEVENTWAVEORDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70C050)
+#define RPG_GAMECORE_ELFSPECIALEVENTWAVEORDER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F70B8A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfSpecialEventWaveOrder_TypeDefinitionIndex = 18658;
+	inline static constexpr unsigned int ElfSpecialEventWaveOrder_TypeDefinitionIndex = 19278;
 
 	class ElfSpecialEventWaveOrder : public ::RPG::GameCore::JsonConfig
 	{

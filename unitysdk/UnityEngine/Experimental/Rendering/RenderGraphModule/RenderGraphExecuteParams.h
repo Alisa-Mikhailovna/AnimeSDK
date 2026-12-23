@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Experimental::Rendering::RenderGraphModule
 {
-	inline static constexpr unsigned int RenderGraphExecuteParams_TypeDefinitionIndex = 36376;
+	inline static constexpr unsigned int RenderGraphExecuteParams_TypeDefinitionIndex = 37134;
 
 	struct alignas(4) RenderGraphExecuteParams
 	{

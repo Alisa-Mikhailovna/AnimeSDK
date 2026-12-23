@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetMonsterPhase; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HGGFAILKOAH_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE4230)
-#define HGGFAILKOAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BE4260)
+#define HGGFAILKOAH_CTOR_OFFSET UNITYSDK_OFFSET(0x17758360)
+#define HGGFAILKOAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17758390)
 
-inline static constexpr unsigned int HGGFAILKOAH_TypeDefinitionIndex = 56742;
+inline static constexpr unsigned int HGGFAILKOAH_TypeDefinitionIndex = 57871;
 
 	class HGGFAILKOAH
 	{

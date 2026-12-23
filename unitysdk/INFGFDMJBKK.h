@@ -8,11 +8,11 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define INFGFDMJBKK_ANAHFGMKJMB_OFFSET UNITYSDK_OFFSET(0xB81D150)
-#define INFGFDMJBKK_CTOR_OFFSET UNITYSDK_OFFSET(0xB81CA70)
-#define INFGFDMJBKK_KILEPBKMIHE_OFFSET UNITYSDK_OFFSET(0xB81CB00)
+#define INFGFDMJBKK_ANAHFGMKJMB_OFFSET UNITYSDK_OFFSET(0xBEA5E00)
+#define INFGFDMJBKK_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA5720)
+#define INFGFDMJBKK_KILEPBKMIHE_OFFSET UNITYSDK_OFFSET(0xBEA57B0)
 
-inline static constexpr unsigned int INFGFDMJBKK_TypeDefinitionIndex = 64227;
+inline static constexpr unsigned int INFGFDMJBKK_TypeDefinitionIndex = 65405;
 
 	class INFGFDMJBKK : public ::System::Object
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FormationZOffsetList; }
 namespace RPG::GameCore { class LightTeamFightFormationParams; }
 
-#define RPG_GAMECORE_LIGHTTEAMFIGHTFORMATIONPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA11590)
-#define RPG_GAMECORE_LIGHTTEAMFIGHTFORMATIONPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA11150)
+#define RPG_GAMECORE_LIGHTTEAMFIGHTFORMATIONPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BADC0)
+#define RPG_GAMECORE_LIGHTTEAMFIGHTFORMATIONPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8BA980)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LightTeamFightFormationParams_TypeDefinitionIndex = 16742;
+	inline static constexpr unsigned int LightTeamFightFormationParams_TypeDefinitionIndex = 17177;
 
 	class LightTeamFightFormationParams : public ::RPG::GameCore::JsonConfig
 	{

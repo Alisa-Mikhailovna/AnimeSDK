@@ -4,9 +4,8 @@
 
 namespace Newtonsoft::Json::Linq::JsonPath
 {
-	inline static constexpr unsigned int QueryFilter__ExecuteFilter_d__4_TypeDefinitionIndex = 9818;
+	inline static constexpr unsigned int QueryFilter__ExecuteFilter_d__4_TypeDefinitionIndex = 9947;
 
-	template <typename T1, typename T2, typename T3, typename T4>
 	class QueryFilter__ExecuteFilter_d__4 : public ::System::Object
 	{
 	public:

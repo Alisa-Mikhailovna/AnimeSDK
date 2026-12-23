@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace UnityEngine { class Material; }
 
-#define TMPRO_TMP_ASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x2059B3B0)
-#define TMPRO_TMP_ASSET_GET_INSTANCEID_OFFSET UNITYSDK_OFFSET(0x2059B360)
+#define TMPRO_TMP_ASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x21492820)
+#define TMPRO_TMP_ASSET_GET_INSTANCEID_OFFSET UNITYSDK_OFFSET(0x214927D0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_Asset_TypeDefinitionIndex = 45615;
+	inline static constexpr unsigned int TMP_Asset_TypeDefinitionIndex = 46443;
 
 	class TMP_Asset : public ::UnityEngine::ScriptableObject
 	{

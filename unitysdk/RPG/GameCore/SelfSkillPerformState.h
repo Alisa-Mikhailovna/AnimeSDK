@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SelfSkillPerformState_TypeDefinitionIndex = 58919;
+	inline static constexpr unsigned int SelfSkillPerformState_TypeDefinitionIndex = 60050;
 
 	enum class SelfSkillPerformState : ::System::Int32
 	{

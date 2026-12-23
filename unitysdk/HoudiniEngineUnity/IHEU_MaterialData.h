@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int IHEU_MaterialData_TypeDefinitionIndex = 41541;
+	inline static constexpr unsigned int IHEU_MaterialData_TypeDefinitionIndex = 42199;
 
 	class IHEU_MaterialData
 	{

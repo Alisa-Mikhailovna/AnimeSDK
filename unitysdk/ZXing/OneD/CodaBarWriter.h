@@ -3,35 +3,35 @@
 #include "unitysdk/ZXing/OneD/OneDimensionalCodeWriter.h"
 namespace System { class String; }
 
-#define ZXING_ONED_CODABARWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x20967B80)
-#define ZXING_ONED_CODABARWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x20966D10)
-#define ZXING_ONED_CODABARWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x20967040)
+#define ZXING_ONED_CODABARWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2185EF30)
+#define ZXING_ONED_CODABARWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x2185E0C0)
+#define ZXING_ONED_CODABARWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x2185E3F0)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int CodaBarWriter_TypeDefinitionIndex = 6988;
+	inline static constexpr unsigned int CodaBarWriter_TypeDefinitionIndex = 7001;
 
 	class CodaBarWriter : public ::ZXing::OneD::OneDimensionalCodeWriter
 	{
 	public:
-		static ::Il2CppArray<::System::Char>** StaticGet_START_END_CHARS()
-		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("ZXing.OneD", "CodaBarWriter")->GetStaticField(0x42EC0);
-		}
-
 		static ::Il2CppArray<::System::Char>** StaticGet_ALT_START_END_CHARS()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("ZXing.OneD", "CodaBarWriter")->GetStaticField(0x42EC8);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("ZXing.OneD", "CodaBarWriter")->GetStaticField(0x321E0);
 		}
 
 		static ::Il2CppArray<::System::Char>** StaticGet_CHARS_WHICH_ARE_TEN_LENGTH_EACH_AFTER_DECODED()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("ZXing.OneD", "CodaBarWriter")->GetStaticField(0x42ED0);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("ZXing.OneD", "CodaBarWriter")->GetStaticField(0x321E8);
+		}
+
+		static ::Il2CppArray<::System::Char>** StaticGet_START_END_CHARS()
+		{
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("ZXing.OneD", "CodaBarWriter")->GetStaticField(0x321F0);
 		}
 
 		static ::System::Char* StaticGet_DEFAULT_GUARD()
 		{
-			return (::System::Char*)UnitySDK::FromName("ZXing.OneD", "CodaBarWriter")->GetStaticField(0xE250);
+			return (::System::Char*)UnitySDK::FromName("ZXing.OneD", "CodaBarWriter")->GetStaticField(0x9C80);
 		}
 
 		::System::Void _ctor()

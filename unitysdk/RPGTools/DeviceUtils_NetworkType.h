@@ -3,7 +3,7 @@
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int DeviceUtils_NetworkType_TypeDefinitionIndex = 47948;
+	inline static constexpr unsigned int DeviceUtils_NetworkType_TypeDefinitionIndex = 48794;
 
 	enum class DeviceUtils_NetworkType : ::System::Int32
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HKNJCCODPIF_WaitEntityResult_TypeDefinitionIndex = 62152;
+inline static constexpr unsigned int HKNJCCODPIF_WaitEntityResult_TypeDefinitionIndex = 63313;
 
 	enum class HKNJCCODPIF_WaitEntityResult : ::System::Int32
 	{

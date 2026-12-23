@@ -4,11 +4,11 @@ namespace RPG::GameCore { class ConstructBodyPart; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CCKGGJLBADC_CTOR_OFFSET UNITYSDK_OFFSET(0xD0B5060)
-#define CCKGGJLBADC_IMKCBHPOBEF_OFFSET UNITYSDK_OFFSET(0xD0B5670)
-#define CCKGGJLBADC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0B5090)
+#define CCKGGJLBADC_CTOR_OFFSET UNITYSDK_OFFSET(0xDACEF70)
+#define CCKGGJLBADC_IMKCBHPOBEF_OFFSET UNITYSDK_OFFSET(0xDACF580)
+#define CCKGGJLBADC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDACEFA0)
 
-inline static constexpr unsigned int CCKGGJLBADC_TypeDefinitionIndex = 56149;
+inline static constexpr unsigned int CCKGGJLBADC_TypeDefinitionIndex = 57278;
 
 	class CCKGGJLBADC
 	{

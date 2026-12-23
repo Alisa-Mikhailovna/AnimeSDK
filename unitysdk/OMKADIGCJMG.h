@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsScepter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OMKADIGCJMG_CTOR_OFFSET UNITYSDK_OFFSET(0xC82D5D0)
-#define OMKADIGCJMG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC82D600)
+#define OMKADIGCJMG_CTOR_OFFSET UNITYSDK_OFFSET(0xD02FAF0)
+#define OMKADIGCJMG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD02FB20)
 
-inline static constexpr unsigned int OMKADIGCJMG_TypeDefinitionIndex = 56060;
+inline static constexpr unsigned int OMKADIGCJMG_TypeDefinitionIndex = 57189;
 
 	class OMKADIGCJMG
 	{

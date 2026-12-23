@@ -4,18 +4,18 @@
 class MMEDLCAENAL;
 namespace System { class Object; }
 
-#define MMEDLCAENAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDC26D0)
-#define MMEDLCAENAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDC2710)
-#define MMEDLCAENAL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FDC2720)
+#define MMEDLCAENAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CA5E50)
+#define MMEDLCAENAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CA5E90)
+#define MMEDLCAENAL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20CA5EA0)
 
-inline static constexpr unsigned int MMEDLCAENAL___c_TypeDefinitionIndex = 30087;
+inline static constexpr unsigned int MMEDLCAENAL___c_TypeDefinitionIndex = 30847;
 
 	class MMEDLCAENAL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E420);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D2A0);
 		}
 
 		static ::System::Void _cctor()

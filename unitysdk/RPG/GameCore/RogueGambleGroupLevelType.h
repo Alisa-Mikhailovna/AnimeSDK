@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueGambleGroupLevelType_TypeDefinitionIndex = 10643;
+	inline static constexpr unsigned int RogueGambleGroupLevelType_TypeDefinitionIndex = 10934;
 
 	enum class RogueGambleGroupLevelType : ::System::Int32
 	{

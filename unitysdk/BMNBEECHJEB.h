@@ -4,9 +4,9 @@
 class AJEAHAODOHJ;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BMNBEECHJEB_CTOR_OFFSET UNITYSDK_OFFSET(0xC73DBB0)
+#define BMNBEECHJEB_CTOR_OFFSET UNITYSDK_OFFSET(0xCE2A2B0)
 
-inline static constexpr unsigned int BMNBEECHJEB_TypeDefinitionIndex = 63447;
+inline static constexpr unsigned int BMNBEECHJEB_TypeDefinitionIndex = 64625;
 
 	class BMNBEECHJEB : public ::System::Object
 	{

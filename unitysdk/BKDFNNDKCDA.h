@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class BattleSingleClickQTEConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BKDFNNDKCDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1047E0)
+#define BKDFNNDKCDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC815AD0)
 
-inline static constexpr unsigned int BKDFNNDKCDA_TypeDefinitionIndex = 57404;
+inline static constexpr unsigned int BKDFNNDKCDA_TypeDefinitionIndex = 58536;
 
 	class BKDFNNDKCDA : public ::GIBILAKDENF
 	{

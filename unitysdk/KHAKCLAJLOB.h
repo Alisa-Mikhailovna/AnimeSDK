@@ -6,20 +6,20 @@ class AJLEDLIELON;
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define KHAKCLAJLOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBC8FAD0)
-#define KHAKCLAJLOB_FGDCNFFPOGI_OFFSET UNITYSDK_OFFSET(0xBC8F6A0)
+#define KHAKCLAJLOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC380A80)
+#define KHAKCLAJLOB_FGDCNFFPOGI_OFFSET UNITYSDK_OFFSET(0xC380650)
 
-inline static constexpr unsigned int KHAKCLAJLOB_TypeDefinitionIndex = 50429;
+inline static constexpr unsigned int KHAKCLAJLOB_TypeDefinitionIndex = 51286;
 
 	class KHAKCLAJLOB : public ::ONLKOENMDNA
 	{
 	public:
-		::UnityEngine::GameObject* EMPCGLEGLIE; // 0x58
-		::AJLEDLIELON* EMOCJFBHHPP; // 0x60
-		::System::String* FADGEPEMDIJ; // 0x68
+		::System::String* FADGEPEMDIJ; // 0x58
+		::UnityEngine::GameObject* EMPCGLEGLIE; // 0x60
+		::AJLEDLIELON* EMOCJFBHHPP; // 0x68
 		static ::System::Int32* StaticGet_PEPNPCCEBOM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "KHAKCLAJLOB")->GetStaticField(0xD760);
+			return (::System::Int32*)UnitySDK::FromName("", "KHAKCLAJLOB")->GetStaticField(0x9C50);
 		}
 
 		::System::Void _ctor()

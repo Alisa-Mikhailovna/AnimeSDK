@@ -3,7 +3,7 @@
 
 namespace RPG::Client::NavMap
 {
-	inline static constexpr unsigned int NavPositionTargetType_TypeDefinitionIndex = 76720;
+	inline static constexpr unsigned int NavPositionTargetType_TypeDefinitionIndex = 77964;
 
 	enum class NavPositionTargetType : ::System::Int32
 	{

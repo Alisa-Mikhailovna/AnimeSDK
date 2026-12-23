@@ -5,10 +5,10 @@ class AEKEIBNBMDJ;
 namespace System { class Object; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define PNHANPJBNBM_CTOR_OFFSET UNITYSDK_OFFSET(0xCC6C060)
-#define PNHANPJBNBM_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xCC6C000)
+#define PNHANPJBNBM_CTOR_OFFSET UNITYSDK_OFFSET(0xD497580)
+#define PNHANPJBNBM_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xD497520)
 
-inline static constexpr unsigned int PNHANPJBNBM_TypeDefinitionIndex = 50629;
+inline static constexpr unsigned int PNHANPJBNBM_TypeDefinitionIndex = 51486;
 
 	class PNHANPJBNBM : public ::System::Object
 	{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_KEYDOWNEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20768A20)
+#define UNITYENGINE_UIELEMENTS_KEYDOWNEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2165F860)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int KeyDownEvent_TypeDefinitionIndex = 5960;
+	inline static constexpr unsigned int KeyDownEvent_TypeDefinitionIndex = 5973;
 
 	class KeyDownEvent
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournSaveUseModeType_TypeDefinitionIndex = 15096;
+	inline static constexpr unsigned int RogueTournSaveUseModeType_TypeDefinitionIndex = 15464;
 
 	enum class RogueTournSaveUseModeType : ::System::Int32
 	{

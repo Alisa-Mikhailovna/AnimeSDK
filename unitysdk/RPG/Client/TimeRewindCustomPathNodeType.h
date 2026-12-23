@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindCustomPathNodeType_TypeDefinitionIndex = 65205;
+	inline static constexpr unsigned int TimeRewindCustomPathNodeType_TypeDefinitionIndex = 66389;
 
 	enum class TimeRewindCustomPathNodeType : ::System::Int32
 	{

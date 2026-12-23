@@ -3,10 +3,10 @@
 class CPBDANBHPBE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DMJLELAHHDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1063C100)
-#define DMJLELAHHDP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1063C130)
+#define DMJLELAHHDP_CTOR_OFFSET UNITYSDK_OFFSET(0x11CC5AF0)
+#define DMJLELAHHDP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11CC5B20)
 
-inline static constexpr unsigned int DMJLELAHHDP_TypeDefinitionIndex = 53407;
+inline static constexpr unsigned int DMJLELAHHDP_TypeDefinitionIndex = 54520;
 
 	class DMJLELAHHDP
 	{

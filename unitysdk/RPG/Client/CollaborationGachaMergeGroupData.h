@@ -4,12 +4,12 @@
 namespace RPG::Client { class CollaborationGachaMergeSubGroupData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_COLLABORATIONGACHAMERGEGROUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD500250)
-#define RPG_CLIENT_COLLABORATIONGACHAMERGEGROUPDATA_GETSORTEDGACHAPOOLGROUPS_OFFSET UNITYSDK_OFFSET(0xD5002D0)
+#define RPG_CLIENT_COLLABORATIONGACHAMERGEGROUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDE3B7C0)
+#define RPG_CLIENT_COLLABORATIONGACHAMERGEGROUPDATA_GETSORTEDGACHAPOOLGROUPS_OFFSET UNITYSDK_OFFSET(0xDE3B840)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CollaborationGachaMergeGroupData_TypeDefinitionIndex = 65760;
+	inline static constexpr unsigned int CollaborationGachaMergeGroupData_TypeDefinitionIndex = 66948;
 
 	class CollaborationGachaMergeGroupData : public ::RPG::Client::BaseGachaGroupData
 	{

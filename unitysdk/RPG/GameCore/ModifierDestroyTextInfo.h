@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ModifierDestroyTextInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MODIFIERDESTROYTEXTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA82D0)
-#define RPG_GAMECORE_MODIFIERDESTROYTEXTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA8100)
+#define RPG_GAMECORE_MODIFIERDESTROYTEXTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F952840)
+#define RPG_GAMECORE_MODIFIERDESTROYTEXTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F952670)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierDestroyTextInfo_TypeDefinitionIndex = 17313;
+	inline static constexpr unsigned int ModifierDestroyTextInfo_TypeDefinitionIndex = 17930;
 
 	class ModifierDestroyTextInfo : public ::RPG::GameCore::JsonConfig
 	{

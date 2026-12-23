@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class StartBattleQTE; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OGNNHJAEGJI_CTOR_OFFSET UNITYSDK_OFFSET(0xC717880)
-#define OGNNHJAEGJI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7179A0)
-#define OGNNHJAEGJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC717890)
-#define OGNNHJAEGJI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC717950)
-#define OGNNHJAEGJI_TICK_OFFSET UNITYSDK_OFFSET(0xC7179E0)
+#define OGNNHJAEGJI_CTOR_OFFSET UNITYSDK_OFFSET(0xCF3F190)
+#define OGNNHJAEGJI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCF3F2B0)
+#define OGNNHJAEGJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF3F1A0)
+#define OGNNHJAEGJI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCF3F260)
+#define OGNNHJAEGJI_TICK_OFFSET UNITYSDK_OFFSET(0xCF3F2F0)
 
-inline static constexpr unsigned int OGNNHJAEGJI_TypeDefinitionIndex = 59987;
+inline static constexpr unsigned int OGNNHJAEGJI_TypeDefinitionIndex = 61123;
 
 	class OGNNHJAEGJI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::StartBattleQTE* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::StartBattleQTE* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::StartBattleQTE* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::StartBattleQTE*))((::PBYTE)hIl2Cpp + OGNNHJAEGJI_CTOR_OFFSET))(this, a1, a2);

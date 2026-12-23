@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ColorMaterialBlock_TypeDefinitionIndex = 71887;
+	inline static constexpr unsigned int ColorMaterialBlock_TypeDefinitionIndex = 73100;
 
 	struct alignas(4) ColorMaterialBlock
 	{

@@ -4,7 +4,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VRControllerState_t_TypeDefinitionIndex = 40235;
+	inline static constexpr unsigned int VRControllerState_t_TypeDefinitionIndex = 40894;
 
 	struct alignas(4) VRControllerState_t
 	{

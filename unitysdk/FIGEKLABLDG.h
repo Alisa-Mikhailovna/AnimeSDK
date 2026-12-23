@@ -3,10 +3,10 @@
 class GCACHGBMAKD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FIGEKLABLDG_CTOR_OFFSET UNITYSDK_OFFSET(0x166C7B20)
-#define FIGEKLABLDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166C7B50)
+#define FIGEKLABLDG_CTOR_OFFSET UNITYSDK_OFFSET(0x171F90F0)
+#define FIGEKLABLDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171F9120)
 
-inline static constexpr unsigned int FIGEKLABLDG_TypeDefinitionIndex = 56955;
+inline static constexpr unsigned int FIGEKLABLDG_TypeDefinitionIndex = 58084;
 
 	class FIGEKLABLDG
 	{

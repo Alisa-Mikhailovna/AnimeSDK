@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FiveDimEntityLodStateChangeType_TypeDefinitionIndex = 61818;
+	inline static constexpr unsigned int FiveDimEntityLodStateChangeType_TypeDefinitionIndex = 62972;
 
 	enum class FiveDimEntityLodStateChangeType : ::System::Int32
 	{

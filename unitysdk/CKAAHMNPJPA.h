@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KCJNGDLDKFG;
 
-#define CKAAHMNPJPA_CTOR_OFFSET UNITYSDK_OFFSET(0xE08BA90)
-#define CKAAHMNPJPA_GET__FLOWCOORDINATOR_OFFSET UNITYSDK_OFFSET(0xE08BA80)
+#define CKAAHMNPJPA_CTOR_OFFSET UNITYSDK_OFFSET(0xEA97DD0)
+#define CKAAHMNPJPA_GET__FLOWCOORDINATOR_OFFSET UNITYSDK_OFFSET(0xEA97DC0)
 
-inline static constexpr unsigned int CKAAHMNPJPA_TypeDefinitionIndex = 82482;
+inline static constexpr unsigned int CKAAHMNPJPA_TypeDefinitionIndex = 84392;
 
 	class CKAAHMNPJPA : public ::System::Object
 	{

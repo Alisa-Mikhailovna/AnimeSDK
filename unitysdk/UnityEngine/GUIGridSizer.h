@@ -6,13 +6,13 @@ namespace UnityEngine { class GUIContent; }
 namespace UnityEngine { class GUILayoutOption; }
 namespace UnityEngine { class GUIStyle; }
 
-#define UNITYENGINE_GUIGRIDSIZER_CTOR_OFFSET UNITYSDK_OFFSET(0x20703540)
-#define UNITYENGINE_GUIGRIDSIZER_GETRECT_OFFSET UNITYSDK_OFFSET(0x20703340)
-#define UNITYENGINE_GUIGRIDSIZER_GET_ROWS_OFFSET UNITYSDK_OFFSET(0x20704660)
+#define UNITYENGINE_GUIGRIDSIZER_CTOR_OFFSET UNITYSDK_OFFSET(0x215F97F0)
+#define UNITYENGINE_GUIGRIDSIZER_GETRECT_OFFSET UNITYSDK_OFFSET(0x215F95F0)
+#define UNITYENGINE_GUIGRIDSIZER_GET_ROWS_OFFSET UNITYSDK_OFFSET(0x215FA910)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int GUIGridSizer_TypeDefinitionIndex = 5195;
+	inline static constexpr unsigned int GUIGridSizer_TypeDefinitionIndex = 5207;
 
 	class GUIGridSizer : public ::UnityEngine::GUILayoutEntry
 	{

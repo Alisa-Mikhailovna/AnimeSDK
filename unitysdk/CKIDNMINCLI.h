@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define CKIDNMINCLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6740)
+#define CKIDNMINCLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA422A0)
 
-inline static constexpr unsigned int CKIDNMINCLI_TypeDefinitionIndex = 43787;
+inline static constexpr unsigned int CKIDNMINCLI_TypeDefinitionIndex = 44443;
 
 	class CKIDNMINCLI : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

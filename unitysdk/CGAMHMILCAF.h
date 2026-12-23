@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsConvertDamage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGAMHMILCAF_CTOR_OFFSET UNITYSDK_OFFSET(0xD610D20)
-#define CGAMHMILCAF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD610D50)
+#define CGAMHMILCAF_CTOR_OFFSET UNITYSDK_OFFSET(0xE003180)
+#define CGAMHMILCAF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE0031B0)
 
-inline static constexpr unsigned int CGAMHMILCAF_TypeDefinitionIndex = 55810;
+inline static constexpr unsigned int CGAMHMILCAF_TypeDefinitionIndex = 56939;
 
 	class CGAMHMILCAF
 	{

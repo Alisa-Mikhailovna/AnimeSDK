@@ -7,18 +7,18 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOLOGINTRAINCONTROL_CCFNGFBMHKO_OFFSET UNITYSDK_OFFSET(0xE298C40)
-#define RPG_CLIENT_MONOLOGINTRAINCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2996E0)
-#define RPG_CLIENT_MONOLOGINTRAINCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xE2996B0)
-#define RPG_CLIENT_MONOLOGINTRAINCONTROL_FEGBLLOFDHA_OFFSET UNITYSDK_OFFSET(0xE298A10)
-#define RPG_CLIENT_MONOLOGINTRAINCONTROL_HNJCLJMEAJJ_OFFSET UNITYSDK_OFFSET(0xE298E20)
-#define RPG_CLIENT_MONOLOGINTRAINCONTROL_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE299400)
-#define RPG_CLIENT_MONOLOGINTRAINCONTROL_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xE299660)
-#define RPG_CLIENT_MONOLOGINTRAINCONTROL_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE298530)
+#define RPG_CLIENT_MONOLOGINTRAINCONTROL_CCFNGFBMHKO_OFFSET UNITYSDK_OFFSET(0xEC4DAB0)
+#define RPG_CLIENT_MONOLOGINTRAINCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0xEC4E550)
+#define RPG_CLIENT_MONOLOGINTRAINCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xEC4E520)
+#define RPG_CLIENT_MONOLOGINTRAINCONTROL_FEGBLLOFDHA_OFFSET UNITYSDK_OFFSET(0xEC4D880)
+#define RPG_CLIENT_MONOLOGINTRAINCONTROL_HNJCLJMEAJJ_OFFSET UNITYSDK_OFFSET(0xEC4DC90)
+#define RPG_CLIENT_MONOLOGINTRAINCONTROL_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xEC4E270)
+#define RPG_CLIENT_MONOLOGINTRAINCONTROL_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xEC4E4D0)
+#define RPG_CLIENT_MONOLOGINTRAINCONTROL_ONENABLE_OFFSET UNITYSDK_OFFSET(0xEC4D3A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoLoginTrainControl_TypeDefinitionIndex = 72121;
+	inline static constexpr unsigned int MonoLoginTrainControl_TypeDefinitionIndex = 73334;
 
 	class MonoLoginTrainControl : public ::UnityEngine::MonoBehaviour
 	{
@@ -33,14 +33,14 @@ namespace RPG::Client
 		::System::Byte _padding0[0x3];
 		::System::Collections::Generic::List_1<::UnityEngine::Material*>* JDDAANCPKHO; // 0x50
 		::System::Collections::Generic::List_1<::UnityEngine::Material*>* EEFPGBGALJI; // 0x58
-		static ::System::Int32* StaticGet_MCFKPLLFPBH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoLoginTrainControl")->GetStaticField(0x14310);
-		}
-
 		static ::System::Int32* StaticGet_GEANMPPJPDK()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoLoginTrainControl")->GetStaticField(0x14314);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoLoginTrainControl")->GetStaticField(0x15FA0);
+		}
+
+		static ::System::Int32* StaticGet_MCFKPLLFPBH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoLoginTrainControl")->GetStaticField(0x15FA4);
 		}
 
 		::System::Void _ctor()

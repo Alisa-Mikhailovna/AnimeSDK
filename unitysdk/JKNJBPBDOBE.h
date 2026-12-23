@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/MultiLightEffectMatBlockType.h"
 #include "unitysdk/System/Object.h"
 
-#define JKNJBPBDOBE_HJKIEKODDAL_OFFSET UNITYSDK_OFFSET(0xBA518B0)
+#define JKNJBPBDOBE_HJKIEKODDAL_OFFSET UNITYSDK_OFFSET(0xC13EB00)
 
-inline static constexpr unsigned int JKNJBPBDOBE_TypeDefinitionIndex = 72665;
+inline static constexpr unsigned int JKNJBPBDOBE_TypeDefinitionIndex = 73880;
 
 	class JKNJBPBDOBE : public ::System::Object
 	{

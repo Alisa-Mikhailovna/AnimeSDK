@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MonoInControlButton; }
 
-#define RPG_UINAVIGATION_UINAVIGATIONZONECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF369DF0)
+#define RPG_UINAVIGATION_UINAVIGATIONZONECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD3C610)
 
 namespace RPG::UINavigation
 {
-	inline static constexpr unsigned int UINavigationZoneConfig_TypeDefinitionIndex = 52823;
+	inline static constexpr unsigned int UINavigationZoneConfig_TypeDefinitionIndex = 53912;
 
 	class UINavigationZoneConfig : public ::System::Object
 	{

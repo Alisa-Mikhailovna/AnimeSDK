@@ -4,23 +4,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define GDPHGHOPGOH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D7BBF10)
-#define GDPHGHOPGOH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BBF50)
-#define GDPHGHOPGOH___C___DISPATCHTITLES_B__25_0_OFFSET UNITYSDK_OFFSET(0x1D7BBF60)
+#define GDPHGHOPGOH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5FF0E0)
+#define GDPHGHOPGOH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5FF120)
+#define GDPHGHOPGOH___C___DISPATCHTITLES_B__25_0_OFFSET UNITYSDK_OFFSET(0x1E5FF130)
 
-inline static constexpr unsigned int GDPHGHOPGOH___c_TypeDefinitionIndex = 37457;
+inline static constexpr unsigned int GDPHGHOPGOH___c_TypeDefinitionIndex = 38117;
 
 	class GDPHGHOPGOH___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A510);
-		}
-
 		static ::System::Func_2<::System::Int32, ::System::Int32>** StaticGet___9__25_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A518);
+			return (::System::Func_2<::System::Int32, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50510);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50518);
 		}
 
 		static ::System::Void _cctor()

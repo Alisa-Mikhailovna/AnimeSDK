@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTrailblazeGoodDisplayType_TypeDefinitionIndex = 67278;
+	inline static constexpr unsigned int GridFightTrailblazeGoodDisplayType_TypeDefinitionIndex = 68470;
 
 	enum class GridFightTrailblazeGoodDisplayType : ::System::Int32
 	{

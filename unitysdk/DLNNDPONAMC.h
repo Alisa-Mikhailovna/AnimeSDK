@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByHealDataProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DLNNDPONAMC_CTOR_OFFSET UNITYSDK_OFFSET(0x10629D60)
-#define DLNNDPONAMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10629E40)
+#define DLNNDPONAMC_CTOR_OFFSET UNITYSDK_OFFSET(0x11691080)
+#define DLNNDPONAMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11691160)
 
-inline static constexpr unsigned int DLNNDPONAMC_TypeDefinitionIndex = 56636;
+inline static constexpr unsigned int DLNNDPONAMC_TypeDefinitionIndex = 57765;
 
 	class DLNNDPONAMC
 	{

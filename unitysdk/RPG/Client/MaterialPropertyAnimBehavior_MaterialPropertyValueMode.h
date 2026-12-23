@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialPropertyAnimBehavior_MaterialPropertyValueMode_TypeDefinitionIndex = 72698;
+	inline static constexpr unsigned int MaterialPropertyAnimBehavior_MaterialPropertyValueMode_TypeDefinitionIndex = 73913;
 
 	enum class MaterialPropertyAnimBehavior_MaterialPropertyValueMode : ::System::Int32
 	{

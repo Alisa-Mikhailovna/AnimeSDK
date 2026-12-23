@@ -3,10 +3,10 @@
 #include "unitysdk/EGFGCOMABKB.h"
 #include "unitysdk/RPG/Client/LittleGame/FiveDim/PropMoveState.h"
 
-#define MAAMBDPMAKI_BPMGPFLHPLC_OFFSET UNITYSDK_OFFSET(0xC09ED20)
-#define MAAMBDPMAKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC09ED70)
+#define MAAMBDPMAKI_BPMGPFLHPLC_OFFSET UNITYSDK_OFFSET(0xC8558A0)
+#define MAAMBDPMAKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC8558F0)
 
-inline static constexpr unsigned int MAAMBDPMAKI_TypeDefinitionIndex = 79367;
+inline static constexpr unsigned int MAAMBDPMAKI_TypeDefinitionIndex = 80612;
 
 	class MAAMBDPMAKI : public ::EGFGCOMABKB
 	{

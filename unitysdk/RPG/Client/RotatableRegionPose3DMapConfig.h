@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_ROTATABLEREGIONPOSE3DMAPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEAD87C0)
+#define RPG_CLIENT_ROTATABLEREGIONPOSE3DMAPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF495690)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RotatableRegionPose3DMapConfig_TypeDefinitionIndex = 70999;
+	inline static constexpr unsigned int RotatableRegionPose3DMapConfig_TypeDefinitionIndex = 72205;
 
 	class RotatableRegionPose3DMapConfig : public ::System::Object
 	{

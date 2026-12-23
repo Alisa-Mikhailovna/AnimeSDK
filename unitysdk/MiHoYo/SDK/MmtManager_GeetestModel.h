@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_MMTMANAGER_GEETESTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D02D3E0)
+#define MIHOYO_SDK_MMTMANAGER_GEETESTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE68110)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MmtManager_GeetestModel_TypeDefinitionIndex = 8045;
+	inline static constexpr unsigned int MmtManager_GeetestModel_TypeDefinitionIndex = 8088;
 
 	class MmtManager_GeetestModel : public ::System::Object
 	{

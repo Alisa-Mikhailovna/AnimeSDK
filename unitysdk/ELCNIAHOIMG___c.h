@@ -4,18 +4,18 @@
 class ELCNIAHOIMG;
 namespace System { class Object; }
 
-#define ELCNIAHOIMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5AF930)
-#define ELCNIAHOIMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5AF960)
-#define ELCNIAHOIMG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F5AF970)
+#define ELCNIAHOIMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2047F880)
+#define ELCNIAHOIMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2047F8B0)
+#define ELCNIAHOIMG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2047F8C0)
 
-inline static constexpr unsigned int ELCNIAHOIMG___c_TypeDefinitionIndex = 33038;
+inline static constexpr unsigned int ELCNIAHOIMG___c_TypeDefinitionIndex = 33796;
 
 	class ELCNIAHOIMG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49290);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3A270);
 		}
 
 		static ::System::Void _cctor()

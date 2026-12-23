@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int InterfaceSetFormatter_1_TypeDefinitionIndex = 7421;
+	inline static constexpr unsigned int InterfaceSetFormatter_1_TypeDefinitionIndex = 7434;
 
 	template <typename T>
 	class InterfaceSetFormatter_1

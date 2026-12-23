@@ -6,11 +6,11 @@ namespace RPGTools::AudioRecordingAnnotator { class Segment; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPGTOOLS_AUDIORECORDINGANNOTATOR_RECORDINGRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xF36C880)
+#define RPGTOOLS_AUDIORECORDINGANNOTATOR_RECORDINGRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xFD3F5D0)
 
 namespace RPGTools::AudioRecordingAnnotator
 {
-	inline static constexpr unsigned int RecordingResult_TypeDefinitionIndex = 50038;
+	inline static constexpr unsigned int RecordingResult_TypeDefinitionIndex = 50902;
 
 	class RecordingResult : public ::System::Object
 	{

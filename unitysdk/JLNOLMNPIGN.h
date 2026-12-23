@@ -5,9 +5,9 @@
 class HIOGHIDKJMC;
 class HJAGOKIHCLK;
 
-#define JLNOLMNPIGN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D888170)
+#define JLNOLMNPIGN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6CB550)
 
-inline static constexpr unsigned int JLNOLMNPIGN_TypeDefinitionIndex = 37200;
+inline static constexpr unsigned int JLNOLMNPIGN_TypeDefinitionIndex = 37860;
 
 	class JLNOLMNPIGN : public ::NCEBAMHOOJM
 	{

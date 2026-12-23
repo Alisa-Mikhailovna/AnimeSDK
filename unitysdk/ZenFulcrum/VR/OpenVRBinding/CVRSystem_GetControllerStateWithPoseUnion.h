@@ -5,7 +5,7 @@ namespace ZenFulcrum::VR::OpenVRBinding { class IVRSystem__GetControllerStateWit
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int CVRSystem_GetControllerStateWithPoseUnion_TypeDefinitionIndex = 40124;
+	inline static constexpr unsigned int CVRSystem_GetControllerStateWithPoseUnion_TypeDefinitionIndex = 40783;
 
 	struct alignas(8) CVRSystem_GetControllerStateWithPoseUnion
 	{

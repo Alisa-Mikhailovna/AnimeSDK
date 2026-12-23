@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IBGIGFMLJDK_BDNNHJJPNDE_OFFSET UNITYSDK_OFFSET(0x16DDCB80)
-#define IBGIGFMLJDK_CTOR_OFFSET UNITYSDK_OFFSET(0x16DDCC00)
-#define IBGIGFMLJDK_DPDJOAOLJCI_OFFSET UNITYSDK_OFFSET(0x16DDC840)
+#define IBGIGFMLJDK_BDNNHJJPNDE_OFFSET UNITYSDK_OFFSET(0x17920750)
+#define IBGIGFMLJDK_CTOR_OFFSET UNITYSDK_OFFSET(0x179207D0)
+#define IBGIGFMLJDK_DPDJOAOLJCI_OFFSET UNITYSDK_OFFSET(0x17920410)
 
-inline static constexpr unsigned int IBGIGFMLJDK_TypeDefinitionIndex = 68403;
+inline static constexpr unsigned int IBGIGFMLJDK_TypeDefinitionIndex = 69595;
 
 	class IBGIGFMLJDK : public ::System::Object
 	{

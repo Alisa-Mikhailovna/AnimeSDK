@@ -3,7 +3,7 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define SYSTEM_DIAGNOSTICS_CONDITIONALATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D358B80)
+#define SYSTEM_DIAGNOSTICS_CONDITIONALATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E1971F0)
 
 namespace System::Diagnostics
 {

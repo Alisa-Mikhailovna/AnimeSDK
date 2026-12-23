@@ -4,18 +4,18 @@
 class PGGJPHKJJON;
 namespace System { class Object; }
 
-#define PGGJPHKJJON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1FD860)
-#define PGGJPHKJJON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1FD8A0)
-#define PGGJPHKJJON___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F1FD8B0)
+#define PGGJPHKJJON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200C5B00)
+#define PGGJPHKJJON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200C5B40)
+#define PGGJPHKJJON___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x200C5B50)
 
-inline static constexpr unsigned int PGGJPHKJJON___c_TypeDefinitionIndex = 30310;
+inline static constexpr unsigned int PGGJPHKJJON___c_TypeDefinitionIndex = 31068;
 
 	class PGGJPHKJJON___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34130);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B080);
 		}
 
 		static ::System::Void _cctor()
@@ -28,9 +28,9 @@ inline static constexpr unsigned int PGGJPHKJJON___c_TypeDefinitionIndex = 30310
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PGGJPHKJJON___C_CTOR_OFFSET))(this);
 		}
 
-		::PGGJPHKJJON* __cctor_b__23_0()
+		::PGGJPHKJJON* __cctor_b__28_0()
 		{
-			return ((::PGGJPHKJJON*(*)(::PVOID))((::PBYTE)hIl2Cpp + PGGJPHKJJON___C___CCTOR_B__23_0_OFFSET))(this);
+			return ((::PGGJPHKJJON*(*)(::PVOID))((::PBYTE)hIl2Cpp + PGGJPHKJJON___C___CCTOR_B__28_0_OFFSET))(this);
 		}
 
 	};

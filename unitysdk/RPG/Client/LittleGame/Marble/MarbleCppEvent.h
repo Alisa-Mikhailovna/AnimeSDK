@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Marble
 {
-	inline static constexpr unsigned int MarbleCppEvent_TypeDefinitionIndex = 44028;
+	inline static constexpr unsigned int MarbleCppEvent_TypeDefinitionIndex = 44686;
 
 	enum class MarbleCppEvent : ::System::Int32
 	{

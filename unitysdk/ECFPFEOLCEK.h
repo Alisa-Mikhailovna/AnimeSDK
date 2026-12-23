@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PinballPuzzleLaunch; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ECFPFEOLCEK_CTOR_OFFSET UNITYSDK_OFFSET(0x13ABC8D0)
-#define ECFPFEOLCEK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13ABC900)
+#define ECFPFEOLCEK_CTOR_OFFSET UNITYSDK_OFFSET(0x15225D90)
+#define ECFPFEOLCEK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15225DC0)
 
-inline static constexpr unsigned int ECFPFEOLCEK_TypeDefinitionIndex = 59512;
+inline static constexpr unsigned int ECFPFEOLCEK_TypeDefinitionIndex = 60646;
 
 	class ECFPFEOLCEK
 	{

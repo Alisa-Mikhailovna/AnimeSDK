@@ -4,18 +4,18 @@
 class GNIOONGIJLP;
 namespace System { class Object; }
 
-#define GNIOONGIJLP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7F3B60)
-#define GNIOONGIJLP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7F3BA0)
-#define GNIOONGIJLP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F7F3BB0)
+#define GNIOONGIJLP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206C46B0)
+#define GNIOONGIJLP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206C46F0)
+#define GNIOONGIJLP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x206C4700)
 
-inline static constexpr unsigned int GNIOONGIJLP___c_TypeDefinitionIndex = 31319;
+inline static constexpr unsigned int GNIOONGIJLP___c_TypeDefinitionIndex = 32077;
 
 	class GNIOONGIJLP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A7A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5C30);
 		}
 
 		static ::System::Void _cctor()

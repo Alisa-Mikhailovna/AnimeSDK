@@ -5,9 +5,9 @@ class BAIMNJOBDOD;
 class FDPALAEIHPB;
 class GIFNELLKBFE;
 
-#define NODGJIJBINP_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D40E0)
+#define NODGJIJBINP_CTOR_OFFSET UNITYSDK_OFFSET(0xCD90040)
 
-inline static constexpr unsigned int NODGJIJBINP_TypeDefinitionIndex = 78119;
+inline static constexpr unsigned int NODGJIJBINP_TypeDefinitionIndex = 79364;
 
 	class NODGJIJBINP : public ::DJJKNHPLHDI
 	{

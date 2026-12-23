@@ -4,18 +4,18 @@
 class CDCCPHILOCC;
 namespace System { class Object; }
 
-#define CDCCPHILOCC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F345360)
-#define CDCCPHILOCC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F345390)
-#define CDCCPHILOCC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F3453A0)
+#define CDCCPHILOCC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20212760)
+#define CDCCPHILOCC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20212790)
+#define CDCCPHILOCC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x202127A0)
 
-inline static constexpr unsigned int CDCCPHILOCC___c_TypeDefinitionIndex = 25814;
+inline static constexpr unsigned int CDCCPHILOCC___c_TypeDefinitionIndex = 26472;
 
 	class CDCCPHILOCC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5C0B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51C30);
 		}
 
 		static ::System::Void _cctor()

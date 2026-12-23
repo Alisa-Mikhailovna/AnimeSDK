@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AITargetSelectorType_TypeDefinitionIndex = 15736;
+	inline static constexpr unsigned int AITargetSelectorType_TypeDefinitionIndex = 16106;
 
 	enum class AITargetSelectorType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DynamicMaterialLoader_LoadOption_TypeDefinitionIndex = 70355;
+	inline static constexpr unsigned int DynamicMaterialLoader_LoadOption_TypeDefinitionIndex = 71557;
 
 	enum class DynamicMaterialLoader_LoadOption : ::System::Int32
 	{

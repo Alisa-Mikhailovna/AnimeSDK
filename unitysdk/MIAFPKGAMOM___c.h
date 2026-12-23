@@ -4,18 +4,18 @@
 class MIAFPKGAMOM;
 namespace System { class Object; }
 
-#define MIAFPKGAMOM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD8BA00)
-#define MIAFPKGAMOM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD8BA40)
-#define MIAFPKGAMOM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD8BA50)
+#define MIAFPKGAMOM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C6E900)
+#define MIAFPKGAMOM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C6E940)
+#define MIAFPKGAMOM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20C6E950)
 
-inline static constexpr unsigned int MIAFPKGAMOM___c_TypeDefinitionIndex = 27983;
+inline static constexpr unsigned int MIAFPKGAMOM___c_TypeDefinitionIndex = 28701;
 
 	class MIAFPKGAMOM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58E30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x379B0);
 		}
 
 		static ::System::Void _cctor()

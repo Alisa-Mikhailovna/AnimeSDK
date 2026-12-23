@@ -9,13 +9,13 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Linq { template <typename T1, typename T2> class IGrouping_2; }
 
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC985F0)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__DISPLAYCLASS5_0__SYNCALLROUTENODES_B__4_OFFSET UNITYSDK_OFFSET(0xDC99180)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__DISPLAYCLASS5_0__SYNCALLROUTENODES_B__5_OFFSET UNITYSDK_OFFSET(0xDC99220)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6399D0)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__DISPLAYCLASS5_0__SYNCALLROUTENODES_B__4_OFFSET UNITYSDK_OFFSET(0xE63A560)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__DISPLAYCLASS5_0__SYNCALLROUTENODES_B__5_OFFSET UNITYSDK_OFFSET(0xE63A600)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightStageRoute___c__DisplayClass5_0_TypeDefinitionIndex = 67001;
+	inline static constexpr unsigned int GridFightStageRoute___c__DisplayClass5_0_TypeDefinitionIndex = 68193;
 
 	class GridFightStageRoute___c__DisplayClass5_0 : public ::System::Object
 	{

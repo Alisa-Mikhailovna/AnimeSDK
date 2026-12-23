@@ -4,9 +4,9 @@
 class BJBOCLCFBEO;
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define GHMLIAKEMMC_MLJHDMDHDOH_OFFSET UNITYSDK_OFFSET(0x16964940)
+#define GHMLIAKEMMC_MLJHDMDHDOH_OFFSET UNITYSDK_OFFSET(0x174B94F0)
 
-inline static constexpr unsigned int GHMLIAKEMMC_TypeDefinitionIndex = 76687;
+inline static constexpr unsigned int GHMLIAKEMMC_TypeDefinitionIndex = 77931;
 
 	class GHMLIAKEMMC : public ::System::Object
 	{

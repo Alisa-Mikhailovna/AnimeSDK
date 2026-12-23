@@ -8,49 +8,49 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD519EE0)
-#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD519F20)
-#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_0_OFFSET UNITYSDK_OFFSET(0xD519F30)
-#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_1_OFFSET UNITYSDK_OFFSET(0xD519F50)
-#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_2_OFFSET UNITYSDK_OFFSET(0xD519FA0)
-#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_3_OFFSET UNITYSDK_OFFSET(0xD519FF0)
-#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_4_OFFSET UNITYSDK_OFFSET(0xD51A040)
+#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE55520)
+#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDE55560)
+#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_0_OFFSET UNITYSDK_OFFSET(0xDE55570)
+#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_1_OFFSET UNITYSDK_OFFSET(0xDE55590)
+#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_2_OFFSET UNITYSDK_OFFSET(0xDE555E0)
+#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_3_OFFSET UNITYSDK_OFFSET(0xDE55630)
+#define RPG_CLIENT_COMMONBUTTON_COMMONBUTTONCONTROL___C___BINDING_B__6_4_OFFSET UNITYSDK_OFFSET(0xDE55680)
 
 namespace RPG::Client::CommonButton
 {
-	inline static constexpr unsigned int CommonButtonControl___c_TypeDefinitionIndex = 84025;
+	inline static constexpr unsigned int CommonButtonControl___c_TypeDefinitionIndex = 86685;
 
 	class CommonButtonControl___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__6_3()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x19BF0);
+			return (::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x243E0);
 		}
 
 		static ::System::Func_2<::KCFGMKGNMNP*, ::CEEGMMCFCBG*>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::KCFGMKGNMNP*, ::CEEGMMCFCBG*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x19BF8);
+			return (::System::Func_2<::KCFGMKGNMNP*, ::CEEGMMCFCBG*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x243E8);
 		}
 
 		static ::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__6_1()
 		{
-			return (::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x19C00);
-		}
-
-		static ::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__6_2()
-		{
-			return (::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x19C08);
-		}
-
-		static ::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__6_3()
-		{
-			return (::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x19C10);
+			return (::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x243F0);
 		}
 
 		static ::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__6_4()
 		{
-			return (::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x19C18);
+			return (::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x243F8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x24400);
+		}
+
+		static ::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__6_2()
+		{
+			return (::System::Func_2<::KCFGMKGNMNP*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.CommonButton", "<>c")->GetStaticField(0x24408);
 		}
 
 		static ::System::Void _cctor()

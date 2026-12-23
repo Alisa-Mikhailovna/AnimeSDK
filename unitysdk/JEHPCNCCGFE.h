@@ -6,11 +6,11 @@ namespace RPG::GameCore { class FloorCustomValueConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define JEHPCNCCGFE_CTOR_OFFSET UNITYSDK_OFFSET(0xB96D250)
-#define JEHPCNCCGFE_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xB96D2D0)
-#define JEHPCNCCGFE_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xB96D8D0)
+#define JEHPCNCCGFE_CTOR_OFFSET UNITYSDK_OFFSET(0xC050F00)
+#define JEHPCNCCGFE_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC050F80)
+#define JEHPCNCCGFE_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xC051580)
 
-inline static constexpr unsigned int JEHPCNCCGFE_TypeDefinitionIndex = 63504;
+inline static constexpr unsigned int JEHPCNCCGFE_TypeDefinitionIndex = 64682;
 
 	class JEHPCNCCGFE : public ::System::Object
 	{

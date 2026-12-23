@@ -4,7 +4,7 @@
 
 namespace Google::Protobuf::Collections
 {
-	inline static constexpr unsigned int MapField_2___c__DisplayClass7_0_TypeDefinitionIndex = 5590;
+	inline static constexpr unsigned int MapField_2___c__DisplayClass7_0_TypeDefinitionIndex = 5602;
 
 	template <typename T1, typename T2>
 	class MapField_2___c__DisplayClass7_0 : public ::System::Object

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define RPG_EDITOR_BGCURVEPCG_BEZIERCURVEGENERATOR_CURVEGENERATESETTING_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF5EE90)
+#define RPG_EDITOR_BGCURVEPCG_BEZIERCURVEGENERATOR_CURVEGENERATESETTING_CCTOR_OFFSET UNITYSDK_OFFSET(0xF956330)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int BGCurvePCG_BezierCurveGenerator_CurveGenerateSetting_TypeDefinitionIndex = 53124;
+	inline static constexpr unsigned int BGCurvePCG_BezierCurveGenerator_CurveGenerateSetting_TypeDefinitionIndex = 54236;
 
 	struct alignas(4) BGCurvePCG_BezierCurveGenerator_CurveGenerateSetting
 	{
@@ -17,7 +17,7 @@ namespace RPG::Editor
 		::System::Single HandleControl; // 0x28
 		static ::RPG::Editor::BGCurvePCG_BezierCurveGenerator_CurveGenerateSetting* StaticGet_init()
 		{
-			return (::RPG::Editor::BGCurvePCG_BezierCurveGenerator_CurveGenerateSetting*)UnitySDK::FromName("RPG.Editor", "CurveGenerateSetting")->GetStaticField(0x110B0);
+			return (::RPG::Editor::BGCurvePCG_BezierCurveGenerator_CurveGenerateSetting*)UnitySDK::FromName("RPG.Editor", "CurveGenerateSetting")->GetStaticField(0x11960);
 		}
 
 		static ::System::Void _cctor()

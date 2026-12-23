@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingMoodState_TypeDefinitionIndex = 12484;
+	inline static constexpr unsigned int SwordTrainingMoodState_TypeDefinitionIndex = 12849;
 
 	enum class SwordTrainingMoodState : ::System::Int32
 	{

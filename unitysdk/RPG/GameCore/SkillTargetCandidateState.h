@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillTargetCandidateState_TypeDefinitionIndex = 58921;
+	inline static constexpr unsigned int SkillTargetCandidateState_TypeDefinitionIndex = 60052;
 
 	enum class SkillTargetCandidateState : ::System::Int32
 	{

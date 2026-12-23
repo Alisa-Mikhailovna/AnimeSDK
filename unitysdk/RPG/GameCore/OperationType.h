@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OperationType_TypeDefinitionIndex = 60276;
+	inline static constexpr unsigned int OperationType_TypeDefinitionIndex = 61412;
 
 	enum class OperationType : ::System::Int32
 	{

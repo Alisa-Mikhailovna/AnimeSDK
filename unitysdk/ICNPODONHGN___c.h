@@ -4,18 +4,18 @@
 class ICNPODONHGN;
 namespace System { class Object; }
 
-#define ICNPODONHGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F942350)
-#define ICNPODONHGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F942390)
-#define ICNPODONHGN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F9423A0)
+#define ICNPODONHGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20817DB0)
+#define ICNPODONHGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20817DF0)
+#define ICNPODONHGN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20817E00)
 
-inline static constexpr unsigned int ICNPODONHGN___c_TypeDefinitionIndex = 34427;
+inline static constexpr unsigned int ICNPODONHGN___c_TypeDefinitionIndex = 35185;
 
 	class ICNPODONHGN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4C150);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BB30);
 		}
 
 		static ::System::Void _cctor()

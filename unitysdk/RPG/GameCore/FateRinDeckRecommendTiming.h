@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinDeckRecommendTiming_TypeDefinitionIndex = 11599;
+	inline static constexpr unsigned int FateRinDeckRecommendTiming_TypeDefinitionIndex = 11962;
 
 	enum class FateRinDeckRecommendTiming : ::System::Int32
 	{

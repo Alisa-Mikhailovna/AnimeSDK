@@ -5,19 +5,19 @@
 namespace System { class Object; }
 namespace UnityEngine { class Camera; }
 
-#define UNITYENGINE_SENDMOUSEEVENTS_CCTOR_OFFSET UNITYSDK_OFFSET(0x20721E50)
-#define UNITYENGINE_SENDMOUSEEVENTS_DOSENDMOUSEEVENTS_OFFSET UNITYSDK_OFFSET(0x20720A10)
-#define UNITYENGINE_SENDMOUSEEVENTS_SENDEVENTS_OFFSET UNITYSDK_OFFSET(0x20721620)
-#define UNITYENGINE_SENDMOUSEEVENTS_SETMOUSEMOVED_OFFSET UNITYSDK_OFFSET(0x207209D0)
+#define UNITYENGINE_SENDMOUSEEVENTS_CCTOR_OFFSET UNITYSDK_OFFSET(0x21618100)
+#define UNITYENGINE_SENDMOUSEEVENTS_DOSENDMOUSEEVENTS_OFFSET UNITYSDK_OFFSET(0x21616CC0)
+#define UNITYENGINE_SENDMOUSEEVENTS_SENDEVENTS_OFFSET UNITYSDK_OFFSET(0x216178D0)
+#define UNITYENGINE_SENDMOUSEEVENTS_SETMOUSEMOVED_OFFSET UNITYSDK_OFFSET(0x21616C80)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SendMouseEvents_TypeDefinitionIndex = 5795;
+	inline static constexpr unsigned int SendMouseEvents_TypeDefinitionIndex = 5808;
 
 	class SendMouseEvents : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Object*>** StaticGet_m_CurrentHit()
+		static ::Il2CppArray<::System::Object*>** StaticGet_m_LastHit()
 		{
 			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("UnityEngine", "SendMouseEvents")->GetStaticField(0x340);
 		}
@@ -27,7 +27,7 @@ namespace UnityEngine
 			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("UnityEngine", "SendMouseEvents")->GetStaticField(0x348);
 		}
 
-		static ::Il2CppArray<::System::Object*>** StaticGet_m_LastHit()
+		static ::Il2CppArray<::System::Object*>** StaticGet_m_CurrentHit()
 		{
 			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("UnityEngine", "SendMouseEvents")->GetStaticField(0x350);
 		}

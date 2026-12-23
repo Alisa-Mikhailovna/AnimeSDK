@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimTrainEnergySpeedMapItem; }
 
-#define RPG_GAMECORE_FIVEDIMTRAINENERGYSPEEDMAPITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EB630)
-#define RPG_GAMECORE_FIVEDIMTRAINENERGYSPEEDMAPITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8EB520)
+#define RPG_GAMECORE_FIVEDIMTRAINENERGYSPEEDMAPITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F780B00)
+#define RPG_GAMECORE_FIVEDIMTRAINENERGYSPEEDMAPITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7809F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimTrainEnergySpeedMapItem_TypeDefinitionIndex = 18691;
+	inline static constexpr unsigned int FiveDimTrainEnergySpeedMapItem_TypeDefinitionIndex = 19311;
 
 	class FiveDimTrainEnergySpeedMapItem : public ::RPG::GameCore::JsonConfig
 	{

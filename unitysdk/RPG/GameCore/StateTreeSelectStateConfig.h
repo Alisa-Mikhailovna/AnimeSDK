@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StateTreeSelectStateConfig; }
 
-#define RPG_GAMECORE_STATETREESELECTSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED31000)
-#define RPG_GAMECORE_STATETREESELECTSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED30F00)
+#define RPG_GAMECORE_STATETREESELECTSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC79B50)
+#define RPG_GAMECORE_STATETREESELECTSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC79A50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StateTreeSelectStateConfig_TypeDefinitionIndex = 15654;
+	inline static constexpr unsigned int StateTreeSelectStateConfig_TypeDefinitionIndex = 16024;
 
 	class StateTreeSelectStateConfig : public ::RPG::GameCore::JsonConfig
 	{

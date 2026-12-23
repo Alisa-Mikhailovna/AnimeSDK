@@ -4,18 +4,18 @@
 class DNPDLODGAHA;
 namespace System { class Object; }
 
-#define DNPDLODGAHA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4D90E0)
-#define DNPDLODGAHA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D9120)
-#define DNPDLODGAHA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F4D9130)
+#define DNPDLODGAHA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203A7F90)
+#define DNPDLODGAHA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203A7FD0)
+#define DNPDLODGAHA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x203A7FE0)
 
-inline static constexpr unsigned int DNPDLODGAHA___c_TypeDefinitionIndex = 26192;
+inline static constexpr unsigned int DNPDLODGAHA___c_TypeDefinitionIndex = 26850;
 
 	class DNPDLODGAHA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BF30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24670);
 		}
 
 		static ::System::Void _cctor()

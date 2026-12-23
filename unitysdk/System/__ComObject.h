@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM___COMOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D3189D0)
+#define SYSTEM___COMOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E156F40)
 
 namespace System
 {

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_ROADGENERATOR_TRACKSAMPLEPOINTDETECTOR_SPEEDPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xF381DA0)
+#define RPGTOOLS_ROADGENERATOR_TRACKSAMPLEPOINTDETECTOR_SPEEDPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xFD55A60)
 
 namespace RPGTools::RoadGenerator
 {
-	inline static constexpr unsigned int TrackSamplePointDetector_SpeedPoint_TypeDefinitionIndex = 49924;
+	inline static constexpr unsigned int TrackSamplePointDetector_SpeedPoint_TypeDefinitionIndex = 50786;
 
 	class TrackSamplePointDetector_SpeedPoint : public ::System::Object
 	{

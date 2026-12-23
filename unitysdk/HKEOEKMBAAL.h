@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LockPhotoIdentifyHint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HKEOEKMBAAL_CTOR_OFFSET UNITYSDK_OFFSET(0x16C95510)
-#define HKEOEKMBAAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C95540)
+#define HKEOEKMBAAL_CTOR_OFFSET UNITYSDK_OFFSET(0x17810AC0)
+#define HKEOEKMBAAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17810AF0)
 
-inline static constexpr unsigned int HKEOEKMBAAL_TypeDefinitionIndex = 54146;
+inline static constexpr unsigned int HKEOEKMBAAL_TypeDefinitionIndex = 55275;
 
 	class HKEOEKMBAAL
 	{

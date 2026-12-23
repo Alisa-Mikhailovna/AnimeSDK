@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int AnchorType_TypeDefinitionIndex = 44688;
+	inline static constexpr unsigned int AnchorType_TypeDefinitionIndex = 45385;
 
 	enum class AnchorType : ::System::Int32
 	{

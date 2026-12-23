@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ODENGLAMPEH_CTOR_OFFSET UNITYSDK_OFFSET(0xC697F50)
-#define ODENGLAMPEH_PAEOPFFDNJM_OFFSET UNITYSDK_OFFSET(0xC698140)
-#define ODENGLAMPEH_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC697FD0)
-#define ODENGLAMPEH_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xC698060)
+#define ODENGLAMPEH_CTOR_OFFSET UNITYSDK_OFFSET(0xCEB53F0)
+#define ODENGLAMPEH_PAEOPFFDNJM_OFFSET UNITYSDK_OFFSET(0xCEB55E0)
+#define ODENGLAMPEH_TOSTRING_OFFSET UNITYSDK_OFFSET(0xCEB5470)
+#define ODENGLAMPEH_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xCEB5500)
 
-inline static constexpr unsigned int ODENGLAMPEH_TypeDefinitionIndex = 68937;
+inline static constexpr unsigned int ODENGLAMPEH_TypeDefinitionIndex = 70138;
 
 	class ODENGLAMPEH : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace VLB
 {
-	inline static constexpr unsigned int RenderingMode_TypeDefinitionIndex = 50060;
+	inline static constexpr unsigned int RenderingMode_TypeDefinitionIndex = 50924;
 
 	enum class RenderingMode : ::System::Int32
 	{

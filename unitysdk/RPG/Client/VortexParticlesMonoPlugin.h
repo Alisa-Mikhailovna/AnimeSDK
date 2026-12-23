@@ -8,11 +8,11 @@ namespace UnityEngine { class ComputeShader; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define RPG_CLIENT_VORTEXPARTICLESMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEF225A0)
+#define RPG_CLIENT_VORTEXPARTICLESMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF918E90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VortexParticlesMonoPlugin_TypeDefinitionIndex = 72692;
+	inline static constexpr unsigned int VortexParticlesMonoPlugin_TypeDefinitionIndex = 73907;
 
 	class VortexParticlesMonoPlugin
 	{

@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int ExtensionSet_1_TypeDefinitionIndex = 5380;
+	inline static constexpr unsigned int ExtensionSet_1_TypeDefinitionIndex = 5392;
 
 	template <typename T>
 	class ExtensionSet_1 : public ::System::Object

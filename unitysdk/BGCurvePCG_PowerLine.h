@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define BGCURVEPCG_POWERLINE_CTOR_OFFSET UNITYSDK_OFFSET(0xBB00B10)
+#define BGCURVEPCG_POWERLINE_CTOR_OFFSET UNITYSDK_OFFSET(0xC20E810)
 
-inline static constexpr unsigned int BGCurvePCG_PowerLine_TypeDefinitionIndex = 48582;
+inline static constexpr unsigned int BGCurvePCG_PowerLine_TypeDefinitionIndex = 49428;
 
 	class BGCurvePCG_PowerLine : public ::UnityEngine::MonoBehaviour
 	{

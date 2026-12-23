@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int FileDownloadStatus_TypeDefinitionIndex = 47319;
+	inline static constexpr unsigned int FileDownloadStatus_TypeDefinitionIndex = 48151;
 
 	enum class FileDownloadStatus : ::System::Int32
 	{

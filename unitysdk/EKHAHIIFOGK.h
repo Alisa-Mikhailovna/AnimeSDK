@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByPlayerCurrentSkillType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EKHAHIIFOGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1644DDD0)
-#define EKHAHIIFOGK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1644DE00)
+#define EKHAHIIFOGK_CTOR_OFFSET UNITYSDK_OFFSET(0x16F0DEC0)
+#define EKHAHIIFOGK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F0DEF0)
 
-inline static constexpr unsigned int EKHAHIIFOGK_TypeDefinitionIndex = 55638;
+inline static constexpr unsigned int EKHAHIIFOGK_TypeDefinitionIndex = 56767;
 
 	class EKHAHIIFOGK
 	{

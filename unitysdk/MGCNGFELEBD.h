@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class LeaveLoopScene; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGCNGFELEBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C9920)
-#define MGCNGFELEBD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1C9930)
-#define MGCNGFELEBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1C9970)
-#define MGCNGFELEBD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1C9C20)
-#define MGCNGFELEBD_TICK_OFFSET UNITYSDK_OFFSET(0xC1C9C70)
+#define MGCNGFELEBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC94E0F0)
+#define MGCNGFELEBD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC94E100)
+#define MGCNGFELEBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC94E140)
+#define MGCNGFELEBD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC94E3F0)
+#define MGCNGFELEBD_TICK_OFFSET UNITYSDK_OFFSET(0xC94E440)
 
-inline static constexpr unsigned int MGCNGFELEBD_TypeDefinitionIndex = 59432;
+inline static constexpr unsigned int MGCNGFELEBD_TypeDefinitionIndex = 60566;
 
 	class MGCNGFELEBD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::LeaveLoopScene* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::LeaveLoopScene* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::LeaveLoopScene* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::LeaveLoopScene*))((::PBYTE)hIl2Cpp + MGCNGFELEBD_CTOR_OFFSET))(this, a1, a2);

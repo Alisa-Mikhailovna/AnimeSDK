@@ -5,38 +5,37 @@
 namespace RPG::Client::Prop { class RotatePillarPuzzleFragment; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_CTOR_OFFSET UNITYSDK_OFFSET(0xE7FBB10)
-#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xE7FC0B0)
-#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xE7FCC00)
-#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xE7FCC60)
-#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xE7FCC10)
-#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE7FC0A0)
+#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_CTOR_OFFSET UNITYSDK_OFFSET(0xF1B1740)
+#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xF1B1CB0)
+#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xF1B27F0)
+#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xF1B2850)
+#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xF1B2800)
+#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF1B1CA0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RotatePillarPuzzleFragment__DoRotateAction_d__12_TypeDefinitionIndex = 81579;
+	inline static constexpr unsigned int RotatePillarPuzzleFragment__DoRotateAction_d__12_TypeDefinitionIndex = 83484;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12>
 	class RotatePillarPuzzleFragment__DoRotateAction_d__12 : public ::System::Object
 	{
 	public:
-		::System::Object* __2__current; // 0x10
-		::RPG::Client::Prop::RotatePillarPuzzleFragment* __4__this; // 0x18
-		::System::Single _totalTime_5__4; // 0x20
-		::System::Boolean _childRotate_5__5; // 0x24
-		::System::Boolean needPlaySound; // 0x25
+		::RPG::Client::Prop::RotatePillarPuzzleFragment* __4__this; // 0x10
+		::System::Object* __2__current; // 0x18
+		::System::Int32 _sgn_5__2; // 0x20
+		::System::Single _fElapsedTimeInSec_5__9; // 0x24
+		::System::Int32 nowDegree; // 0x28
+		::System::Single _st_5__6; // 0x2C
+		::System::Single _clock_5__7; // 0x30
+		::System::Int32 cnt; // 0x34
+		::System::Int32 targetDegree; // 0x38
+		::System::Single _totalTime_5__4; // 0x3C
+		::System::Single _closeWait_5__8; // 0x40
+		::System::Int32 _rotDeg_5__3; // 0x44
+		::System::Boolean needPlaySound; // 0x48
+		::System::Boolean _childRotate_5__5; // 0x49
 		::System::Byte _padding0[0x2];
-		::System::Int32 targetDegree; // 0x28
-		::System::Int32 nowDegree; // 0x2C
-		::System::Int32 cnt; // 0x30
-		::System::Single _closeWait_5__8; // 0x34
-		::System::Single _clock_5__7; // 0x38
-		::System::Int32 __1__state; // 0x3C
-		::System::Nullable_1<::System::Single> forceTime; // 0x40
-		::System::Single _st_5__6; // 0x48
-		::System::Single _fElapsedTimeInSec_5__9; // 0x4C
-		::System::Int32 _rotDeg_5__3; // 0x50
-		::System::Int32 _sgn_5__2; // 0x54
+		::System::Nullable_1<::System::Single> forceTime; // 0x4C
+		::System::Int32 __1__state; // 0x54
 		::System::Void _ctor(::System::Int32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_PROP_ROTATEPILLARPUZZLEFRAGMENT__DOROTATEACTION_D__12_CTOR_OFFSET))(this, a1);

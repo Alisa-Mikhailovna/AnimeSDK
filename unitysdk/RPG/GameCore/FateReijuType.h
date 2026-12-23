@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateReijuType_TypeDefinitionIndex = 11580;
+	inline static constexpr unsigned int FateReijuType_TypeDefinitionIndex = 11943;
 
 	enum class FateReijuType : ::System::Int32
 	{

@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByVersusBar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KDLGAPFHIMM_CTOR_OFFSET UNITYSDK_OFFSET(0xBBF04B0)
-#define KDLGAPFHIMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBF0590)
+#define KDLGAPFHIMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D7EA0)
+#define KDLGAPFHIMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2D7F80)
 
-inline static constexpr unsigned int KDLGAPFHIMM_TypeDefinitionIndex = 57005;
+inline static constexpr unsigned int KDLGAPFHIMM_TypeDefinitionIndex = 58134;
 
 	class KDLGAPFHIMM
 	{

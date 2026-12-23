@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_UGCNETWORK_RESPONSEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB6C6030)
+#define MIHOYO_SDK_UGCNETWORK_RESPONSEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBA0ED70)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UGCNetwork_ResponseModel_TypeDefinitionIndex = 47479;
+	inline static constexpr unsigned int UGCNetwork_ResponseModel_TypeDefinitionIndex = 48311;
 
 	class UGCNetwork_ResponseModel : public ::System::Object
 	{

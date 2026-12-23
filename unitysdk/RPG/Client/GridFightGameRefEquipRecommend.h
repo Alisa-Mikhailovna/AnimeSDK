@@ -5,12 +5,12 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightGameRefEquipRecommend; }
 namespace RPG::Client { class GridFightRole; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREFEQUIPRECOMMEND_COMPARETO_OFFSET UNITYSDK_OFFSET(0xDB39370)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFEQUIPRECOMMEND_CTOR_OFFSET UNITYSDK_OFFSET(0xDB36C80)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFEQUIPRECOMMEND_COMPARETO_OFFSET UNITYSDK_OFFSET(0xE4C2330)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFEQUIPRECOMMEND_CTOR_OFFSET UNITYSDK_OFFSET(0xE4BFCF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRefEquipRecommend_TypeDefinitionIndex = 66285;
+	inline static constexpr unsigned int GridFightGameRefEquipRecommend_TypeDefinitionIndex = 67473;
 
 	class GridFightGameRefEquipRecommend : public ::System::Object
 	{

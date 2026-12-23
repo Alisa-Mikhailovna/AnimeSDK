@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimSingleFogOfWarConfig; }
 
-#define RPG_GAMECORE_FIVEDIMSINGLEFOGOFWARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E6C00)
-#define RPG_GAMECORE_FIVEDIMSINGLEFOGOFWARCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8E6AB0)
+#define RPG_GAMECORE_FIVEDIMSINGLEFOGOFWARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F77C0A0)
+#define RPG_GAMECORE_FIVEDIMSINGLEFOGOFWARCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F77BF50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSingleFogOfWarConfig_TypeDefinitionIndex = 18687;
+	inline static constexpr unsigned int FiveDimSingleFogOfWarConfig_TypeDefinitionIndex = 19307;
 
 	class FiveDimSingleFogOfWarConfig : public ::RPG::GameCore::JsonConfig
 	{

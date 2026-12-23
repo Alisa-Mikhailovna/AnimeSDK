@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define IFJOOOHNFPM_CTOR_OFFSET UNITYSDK_OFFSET(0x16E8DE00)
+#define IFJOOOHNFPM_CTOR_OFFSET UNITYSDK_OFFSET(0x17A1BB90)
 
-inline static constexpr unsigned int IFJOOOHNFPM_TypeDefinitionIndex = 56531;
+inline static constexpr unsigned int IFJOOOHNFPM_TypeDefinitionIndex = 57660;
 
 	class IFJOOOHNFPM : public ::System::Object
 	{

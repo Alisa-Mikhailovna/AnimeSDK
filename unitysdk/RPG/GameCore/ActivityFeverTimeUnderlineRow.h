@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityFeverTimeUnderlineRow; }
 
-#define RPG_GAMECORE_ACTIVITYFEVERTIMEUNDERLINEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E570D10)
-#define RPG_GAMECORE_ACTIVITYFEVERTIMEUNDERLINEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E570730)
+#define RPG_GAMECORE_ACTIVITYFEVERTIMEUNDERLINEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F40B700)
+#define RPG_GAMECORE_ACTIVITYFEVERTIMEUNDERLINEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F40B120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityFeverTimeUnderlineRow_TypeDefinitionIndex = 11644;
+	inline static constexpr unsigned int ActivityFeverTimeUnderlineRow_TypeDefinitionIndex = 12007;
 
 	class ActivityFeverTimeUnderlineRow : public ::System::Object
 	{

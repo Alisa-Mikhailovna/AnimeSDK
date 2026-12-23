@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ActivityData; }
 
-#define ACONFLKJFEM_CTOR_OFFSET UNITYSDK_OFFSET(0xB793BE0)
-#define ACONFLKJFEM_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xB793B60)
+#define ACONFLKJFEM_CTOR_OFFSET UNITYSDK_OFFSET(0xBADF5C0)
+#define ACONFLKJFEM_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xBADF540)
 
-inline static constexpr unsigned int ACONFLKJFEM_TypeDefinitionIndex = 63128;
+inline static constexpr unsigned int ACONFLKJFEM_TypeDefinitionIndex = 64306;
 
 	class ACONFLKJFEM : public ::System::Object
 	{

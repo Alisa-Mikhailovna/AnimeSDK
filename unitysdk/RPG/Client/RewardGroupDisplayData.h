@@ -5,11 +5,11 @@
 namespace RPG::Client { class RewardDisplayData; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_REWARDGROUPDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE974A70)
+#define RPG_CLIENT_REWARDGROUPDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF330510)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RewardGroupDisplayData_TypeDefinitionIndex = 67639;
+	inline static constexpr unsigned int RewardGroupDisplayData_TypeDefinitionIndex = 68831;
 
 	class RewardGroupDisplayData : public ::System::Object
 	{

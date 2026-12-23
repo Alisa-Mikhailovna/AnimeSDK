@@ -6,17 +6,17 @@ class FCOEMCEDLNL;
 class OHONOHOIOJA;
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define OHONOHOIOJA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4880E0)
-#define OHONOHOIOJA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4880F0)
-#define OHONOHOIOJA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4880B0)
+#define OHONOHOIOJA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F31F4A0)
+#define OHONOHOIOJA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F31F4B0)
+#define OHONOHOIOJA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F31F470)
 
-inline static constexpr unsigned int OHONOHOIOJA_TypeDefinitionIndex = 20231;
+inline static constexpr unsigned int OHONOHOIOJA_TypeDefinitionIndex = 20878;
 
 	class OHONOHOIOJA : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::Il2CppArray<::RPG::GameCore::FateRinActionIntentType>* ACJEBIJEHOK; // 0x20
+		::Il2CppArray<::RPG::GameCore::FateRinActionIntentType>* ACJEBIJEHOK; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
 		::RPG::GameCore::FateRinActionIntentType FMKBONPIOAG; // 0x28
 		::System::Void _ctor()
 		{

@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirEquipPriceRow; }
 
-#define RPG_GAMECORE_PIXAIREQUIPPRICEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB34BD0)
-#define RPG_GAMECORE_PIXAIREQUIPPRICEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB34A20)
+#define RPG_GAMECORE_PIXAIREQUIPPRICEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DF1B0)
+#define RPG_GAMECORE_PIXAIREQUIPPRICEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9DF000)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirEquipPriceRow_TypeDefinitionIndex = 12220;
+	inline static constexpr unsigned int PixAirEquipPriceRow_TypeDefinitionIndex = 12583;
 
 	class PixAirEquipPriceRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Level; // 0x10
-		::RPG::GameCore::PixAirSlotType SlotType; // 0x14
+		::RPG::GameCore::PixAirSlotType SlotType; // 0x10
+		::System::UInt32 Level; // 0x14
 		::System::UInt32 SellPrice; // 0x18
 		::System::UInt32 BuyPrice; // 0x1C
 		::System::Void _ctor()

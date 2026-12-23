@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchHandForbidUIOperate; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LKHHLIGGIHL_CTOR_OFFSET UNITYSDK_OFFSET(0xBFEBCB0)
-#define LKHHLIGGIHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFEBCE0)
+#define LKHHLIGGIHL_CTOR_OFFSET UNITYSDK_OFFSET(0xC74F8F0)
+#define LKHHLIGGIHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC74F920)
 
-inline static constexpr unsigned int LKHHLIGGIHL_TypeDefinitionIndex = 54475;
+inline static constexpr unsigned int LKHHLIGGIHL_TypeDefinitionIndex = 55604;
 
 	class LKHHLIGGIHL
 	{

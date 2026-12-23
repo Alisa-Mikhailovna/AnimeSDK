@@ -4,18 +4,18 @@
 class HCKADDLIGEB;
 namespace System { class Object; }
 
-#define HCKADDLIGEB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F839210)
-#define HCKADDLIGEB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F839250)
-#define HCKADDLIGEB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F839260)
+#define HCKADDLIGEB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2070CD30)
+#define HCKADDLIGEB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2070CD70)
+#define HCKADDLIGEB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2070CD80)
 
-inline static constexpr unsigned int HCKADDLIGEB___c_TypeDefinitionIndex = 25730;
+inline static constexpr unsigned int HCKADDLIGEB___c_TypeDefinitionIndex = 26388;
 
 	class HCKADDLIGEB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25C30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xEA50);
 		}
 
 		static ::System::Void _cctor()

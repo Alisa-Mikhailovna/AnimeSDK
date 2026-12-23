@@ -7,22 +7,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightElationGoodsConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTELATIONGOODSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9373C0)
-#define RPG_GAMECORE_GRIDFIGHTELATIONGOODSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E937170)
+#define RPG_GAMECORE_GRIDFIGHTELATIONGOODSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C7590)
+#define RPG_GAMECORE_GRIDFIGHTELATIONGOODSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C7340)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightElationGoodsConfigRow_TypeDefinitionIndex = 13853;
+	inline static constexpr unsigned int GridFightElationGoodsConfigRow_TypeDefinitionIndex = 14219;
 
 	class GridFightElationGoodsConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* Icon; // 0x10
-		::System::UInt32 UpgradeMark; // 0x18
-		::RPG::GameCore::GridFightElationGoodsType Type; // 0x1C
-		::System::UInt32 ID; // 0x20
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID ElationGoodDesc; // 0x28
+		::RPG::Client::TextID ElationGoodDesc; // 0x18
+		::System::UInt32 ID; // 0x28
+		::System::UInt32 UpgradeMark; // 0x2C
+		::RPG::GameCore::GridFightElationGoodsType Type; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTELATIONGOODSCONFIGROW_CTOR_OFFSET))(this);

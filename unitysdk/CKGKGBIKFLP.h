@@ -6,11 +6,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class ModifyActionDelay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CKGKGBIKFLP_CTOR_OFFSET UNITYSDK_OFFSET(0xE094890)
-#define CKGKGBIKFLP_GEJNOLBPEBO_OFFSET UNITYSDK_OFFSET(0xE094DC0)
-#define CKGKGBIKFLP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE0948C0)
+#define CKGKGBIKFLP_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA3220)
+#define CKGKGBIKFLP_GEJNOLBPEBO_OFFSET UNITYSDK_OFFSET(0xEAA3750)
+#define CKGKGBIKFLP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEAA3250)
 
-inline static constexpr unsigned int CKGKGBIKFLP_TypeDefinitionIndex = 56367;
+inline static constexpr unsigned int CKGKGBIKFLP_TypeDefinitionIndex = 57496;
 
 	class CKGKGBIKFLP
 	{

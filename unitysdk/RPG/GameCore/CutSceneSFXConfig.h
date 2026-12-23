@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CutSceneSFXConfig; }
 namespace RPG::GameCore { class CutSceneSFXItem; }
 
-#define RPG_GAMECORE_CUTSCENESFXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7FD0C0)
-#define RPG_GAMECORE_CUTSCENESFXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7FCFD0)
+#define RPG_GAMECORE_CUTSCENESFXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6BCD40)
+#define RPG_GAMECORE_CUTSCENESFXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6BCC50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CutSceneSFXConfig_TypeDefinitionIndex = 17186;
+	inline static constexpr unsigned int CutSceneSFXConfig_TypeDefinitionIndex = 17801;
 
 	class CutSceneSFXConfig : public ::RPG::GameCore::JsonConfig
 	{

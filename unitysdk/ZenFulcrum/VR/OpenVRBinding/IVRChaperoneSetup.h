@@ -23,7 +23,7 @@ namespace ZenFulcrum::VR::OpenVRBinding { class IVRChaperoneSetup__SetWorkingSta
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int IVRChaperoneSetup_TypeDefinitionIndex = 39922;
+	inline static constexpr unsigned int IVRChaperoneSetup_TypeDefinitionIndex = 40581;
 
 	struct alignas(8) IVRChaperoneSetup
 	{

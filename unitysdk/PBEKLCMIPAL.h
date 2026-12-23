@@ -10,72 +10,72 @@ namespace System::Collections::Generic { template <typename T> class Queue_1; }
 namespace System::Text { class StringBuilder; }
 namespace UnityEngine::Networking { class UnityWebRequest; }
 
-#define PBEKLCMIPAL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8EF450)
-#define PBEKLCMIPAL_CDLLNIDGONB_OFFSET UNITYSDK_OFFSET(0xC8EEB00)
-#define PBEKLCMIPAL_DKHAAPAIFOG_OFFSET UNITYSDK_OFFSET(0xC8EEF60)
-#define PBEKLCMIPAL_ELEPDOMDAGA_1_OFFSET UNITYSDK_OFFSET(0xC8EE670)
-#define PBEKLCMIPAL_ELEPDOMDAGA_2_OFFSET UNITYSDK_OFFSET(0xC8EE8F0)
-#define PBEKLCMIPAL_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC8EE290)
-#define PBEKLCMIPAL_KJHFONLPFDG_OFFSET UNITYSDK_OFFSET(0xC8EE500)
-#define PBEKLCMIPAL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC8EEA40)
-#define PBEKLCMIPAL_NBJBJFMJIDF_1_OFFSET UNITYSDK_OFFSET(0xC8EE720)
-#define PBEKLCMIPAL_NBJBJFMJIDF_OFFSET UNITYSDK_OFFSET(0xC8EE340)
-#define PBEKLCMIPAL_OAFHHCFIJBC_1_OFFSET UNITYSDK_OFFSET(0xC8EEFE0)
-#define PBEKLCMIPAL_OAFHHCFIJBC_OFFSET UNITYSDK_OFFSET(0xC8EECC0)
+#define PBEKLCMIPAL_CCTOR_OFFSET UNITYSDK_OFFSET(0xD0FE490)
+#define PBEKLCMIPAL_CDLLNIDGONB_OFFSET UNITYSDK_OFFSET(0xD0FDB40)
+#define PBEKLCMIPAL_DKHAAPAIFOG_OFFSET UNITYSDK_OFFSET(0xD0FDFA0)
+#define PBEKLCMIPAL_ELEPDOMDAGA_1_OFFSET UNITYSDK_OFFSET(0xD0FD6B0)
+#define PBEKLCMIPAL_ELEPDOMDAGA_2_OFFSET UNITYSDK_OFFSET(0xD0FD930)
+#define PBEKLCMIPAL_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xD0FD2D0)
+#define PBEKLCMIPAL_KJHFONLPFDG_OFFSET UNITYSDK_OFFSET(0xD0FD540)
+#define PBEKLCMIPAL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xD0FDA80)
+#define PBEKLCMIPAL_NBJBJFMJIDF_1_OFFSET UNITYSDK_OFFSET(0xD0FD760)
+#define PBEKLCMIPAL_NBJBJFMJIDF_OFFSET UNITYSDK_OFFSET(0xD0FD380)
+#define PBEKLCMIPAL_OAFHHCFIJBC_1_OFFSET UNITYSDK_OFFSET(0xD0FE020)
+#define PBEKLCMIPAL_OAFHHCFIJBC_OFFSET UNITYSDK_OFFSET(0xD0FDD00)
 
-inline static constexpr unsigned int PBEKLCMIPAL_TypeDefinitionIndex = 52794;
+inline static constexpr unsigned int PBEKLCMIPAL_TypeDefinitionIndex = 53877;
 
 	class PBEKLCMIPAL : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_DDGKONKNNIM()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x623C0);
-		}
-
-		static ::System::Collections::Generic::Queue_1<::System::String*>** StaticGet_LHKEFIECHNO()
-		{
-			return (::System::Collections::Generic::Queue_1<::System::String*>**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x623C8);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_IKOCAOENCFG()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x623D0);
-		}
-
-		static ::UnityEngine::Networking::UnityWebRequest** StaticGet_PCLIEKPBNIB()
-		{
-			return (::UnityEngine::Networking::UnityWebRequest**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x623D8);
-		}
-
-		static ::System::Text::StringBuilder** StaticGet_BKLIGLDOEGF()
-		{
-			return (::System::Text::StringBuilder**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x623E0);
-		}
-
-		static ::OLGBOBMGFIA** StaticGet_ONOJFGCGJOB()
-		{
-			return (::OLGBOBMGFIA**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x623E8);
-		}
-
-		static ::System::String** StaticGet_EAPFHMKBKNE()
-		{
-			return (::System::String**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x623F0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77430);
 		}
 
 		static ::System::Uri** StaticGet_BFIKAFECNLC()
 		{
-			return (::System::Uri**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x623F8);
+			return (::System::Uri**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77438);
+		}
+
+		static ::System::String** StaticGet_EAPFHMKBKNE()
+		{
+			return (::System::String**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77440);
 		}
 
 		static ::System::String** StaticGet_OCHOHJFMMIM()
 		{
-			return (::System::String**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x62400);
+			return (::System::String**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77448);
+		}
+
+		static ::System::Collections::Generic::Queue_1<::System::String*>** StaticGet_LHKEFIECHNO()
+		{
+			return (::System::Collections::Generic::Queue_1<::System::String*>**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77450);
+		}
+
+		static ::UnityEngine::Networking::UnityWebRequest** StaticGet_PCLIEKPBNIB()
+		{
+			return (::UnityEngine::Networking::UnityWebRequest**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77458);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_DDGKONKNNIM()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77460);
+		}
+
+		static ::System::Text::StringBuilder** StaticGet_BKLIGLDOEGF()
+		{
+			return (::System::Text::StringBuilder**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77468);
+		}
+
+		static ::OLGBOBMGFIA** StaticGet_ONOJFGCGJOB()
+		{
+			return (::OLGBOBMGFIA**)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x77470);
 		}
 
 		static ::System::Boolean* StaticGet_NJGPOCALKFE()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x14570);
+			return (::System::Boolean*)UnitySDK::FromName("", "PBEKLCMIPAL")->GetStaticField(0x161C0);
 		}
 
 		static ::System::Void _cctor()

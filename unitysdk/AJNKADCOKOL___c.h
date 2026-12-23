@@ -4,18 +4,18 @@
 class AJNKADCOKOL;
 namespace System { class Object; }
 
-#define AJNKADCOKOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F682380)
-#define AJNKADCOKOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6823C0)
-#define AJNKADCOKOL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F6823D0)
+#define AJNKADCOKOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2054C9E0)
+#define AJNKADCOKOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2054CA20)
+#define AJNKADCOKOL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2054CA30)
 
-inline static constexpr unsigned int AJNKADCOKOL___c_TypeDefinitionIndex = 28282;
+inline static constexpr unsigned int AJNKADCOKOL___c_TypeDefinitionIndex = 29000;
 
 	class AJNKADCOKOL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DAB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2C410);
 		}
 
 		static ::System::Void _cctor()

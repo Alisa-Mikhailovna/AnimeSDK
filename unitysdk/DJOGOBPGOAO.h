@@ -9,19 +9,19 @@ class MJAOHLLPLGK;
 namespace Entitas { template <typename T> class IGroup_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DJOGOBPGOAO_CHKAEMLFNNP_OFFSET UNITYSDK_OFFSET(0xFFD0FF0)
-#define DJOGOBPGOAO_CTOR_OFFSET UNITYSDK_OFFSET(0xFFD0050)
-#define DJOGOBPGOAO_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xFFD0BF0)
-#define DJOGOBPGOAO_KHOKCFOIOKK_OFFSET UNITYSDK_OFFSET(0xFFD0DD0)
+#define DJOGOBPGOAO_CHKAEMLFNNP_OFFSET UNITYSDK_OFFSET(0x1103F8F0)
+#define DJOGOBPGOAO_CTOR_OFFSET UNITYSDK_OFFSET(0x1103E950)
+#define DJOGOBPGOAO_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0x1103F4F0)
+#define DJOGOBPGOAO_KHOKCFOIOKK_OFFSET UNITYSDK_OFFSET(0x1103F6D0)
 
-inline static constexpr unsigned int DJOGOBPGOAO_TypeDefinitionIndex = 79888;
+inline static constexpr unsigned int DJOGOBPGOAO_TypeDefinitionIndex = 81469;
 
 	class DJOGOBPGOAO : public ::System::Object
 	{
 	public:
-		::Entitas::IGroup_1<::LPHINGPIEAJ*>* KEDNAFIPFGD; // 0x10
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::ComicDessert::DragBehaviour, ::FBICDIEGANJ*>* DCNEHLOAIJD; // 0x18
-		::Entitas::IGroup_1<::LPHINGPIEAJ*>* ANLPKHOOFKI; // 0x20
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::ComicDessert::DragBehaviour, ::FBICDIEGANJ*>* DCNEHLOAIJD; // 0x10
+		::Entitas::IGroup_1<::LPHINGPIEAJ*>* ANLPKHOOFKI; // 0x18
+		::Entitas::IGroup_1<::LPHINGPIEAJ*>* KEDNAFIPFGD; // 0x20
 		::System::Void _ctor(::MJAOHLLPLGK* a1, ::HLJNBBHKKMI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::MJAOHLLPLGK*, ::HLJNBBHKKMI*))((::PBYTE)hIl2Cpp + DJOGOBPGOAO_CTOR_OFFSET))(this, a1, a2);

@@ -6,21 +6,21 @@ namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class PropStartPuzzle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BHGOLOGEMFD_CTOR_OFFSET UNITYSDK_OFFSET(0xBB31960)
-#define BHGOLOGEMFD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBB31CE0)
-#define BHGOLOGEMFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB319F0)
-#define BHGOLOGEMFD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBB31C60)
-#define BHGOLOGEMFD_TICK_OFFSET UNITYSDK_OFFSET(0xBB31E00)
+#define BHGOLOGEMFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC522760)
+#define BHGOLOGEMFD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC522AE0)
+#define BHGOLOGEMFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5227F0)
+#define BHGOLOGEMFD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC522A60)
+#define BHGOLOGEMFD_TICK_OFFSET UNITYSDK_OFFSET(0xC522C00)
 
-inline static constexpr unsigned int BHGOLOGEMFD_TypeDefinitionIndex = 59614;
+inline static constexpr unsigned int BHGOLOGEMFD_TypeDefinitionIndex = 60748;
 
 	class BHGOLOGEMFD : public ::GELIALJDFBL
 	{
 	public:
 		::KFELGAIGHAP* EDBPHODBFCP; // 0x18
-		::RPG::GameCore::PropStartPuzzle* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::PropComponent* IKHBMOJMEEM; // 0x20
 		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x28
-		::RPG::GameCore::PropComponent* IKHBMOJMEEM; // 0x30
+		::RPG::GameCore::PropStartPuzzle* IGHAHBNLIJA; // 0x30
 		::System::Boolean KBJACNAMHBA; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropStartPuzzle* a2)
 		{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class AdvEffectConfig; }
 
-#define JFOMIINFEMG_AEOIKFNKAAP_OFFSET UNITYSDK_OFFSET(0xB9A56C0)
+#define JFOMIINFEMG_AEOIKFNKAAP_OFFSET UNITYSDK_OFFSET(0xC089520)
 
-inline static constexpr unsigned int JFOMIINFEMG_TypeDefinitionIndex = 58558;
+inline static constexpr unsigned int JFOMIINFEMG_TypeDefinitionIndex = 59689;
 
 	class JFOMIINFEMG : public ::System::Object
 	{

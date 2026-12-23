@@ -4,9 +4,9 @@
 #include "unitysdk/RPG/Client/PerformanceTools/CpuProfileModule.h"
 namespace System { class String; }
 
-#define OOGCPOKADPN_CTOR_OFFSET UNITYSDK_OFFSET(0x2BA10)
+#define OOGCPOKADPN_CTOR_OFFSET UNITYSDK_OFFSET(0x30500)
 
-inline static constexpr unsigned int OOGCPOKADPN_TypeDefinitionIndex = 76183;
+inline static constexpr unsigned int OOGCPOKADPN_TypeDefinitionIndex = 77415;
 
 	struct alignas(8) OOGCPOKADPN
 	{

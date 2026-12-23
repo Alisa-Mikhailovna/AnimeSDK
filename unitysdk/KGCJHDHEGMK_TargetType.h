@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KGCJHDHEGMK_TargetType_TypeDefinitionIndex = 57737;
+inline static constexpr unsigned int KGCJHDHEGMK_TargetType_TypeDefinitionIndex = 58868;
 
 	enum class KGCJHDHEGMK_TargetType : ::System::Int32
 	{

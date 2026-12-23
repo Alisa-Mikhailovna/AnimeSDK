@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks::CompilerServices
 {
-	inline static constexpr unsigned int AsyncUniTaskVoid_1___c_TypeDefinitionIndex = 39640;
+	inline static constexpr unsigned int AsyncUniTaskVoid_1___c_TypeDefinitionIndex = 40299;
 
 	template <typename T>
 	class AsyncUniTaskVoid_1___c : public ::System::Object

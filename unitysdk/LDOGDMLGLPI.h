@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/IELMGLNMLFN.h"
-class DMGLFMNEJGL;
 class EFIDOJDHNGJ;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class String; }
 
-#define LDOGDMLGLPI_CTOR_OFFSET UNITYSDK_OFFSET(0xBED8E20)
-#define LDOGDMLGLPI_DODBOKHHICP_OFFSET UNITYSDK_OFFSET(0xBED79B0)
+#define LDOGDMLGLPI_CTOR_OFFSET UNITYSDK_OFFSET(0xC626040)
+#define LDOGDMLGLPI_DODBOKHHICP_OFFSET UNITYSDK_OFFSET(0xC624BD0)
 
-inline static constexpr unsigned int LDOGDMLGLPI_TypeDefinitionIndex = 75546;
+inline static constexpr unsigned int LDOGDMLGLPI_TypeDefinitionIndex = 76780;
 
 	class LDOGDMLGLPI : public ::System::Object
 	{
@@ -19,9 +19,9 @@ inline static constexpr unsigned int LDOGDMLGLPI_TypeDefinitionIndex = 75546;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LDOGDMLGLPI_CTOR_OFFSET))(this);
 		}
 
-		::System::String* DODBOKHHICP(::EFIDOJDHNGJ* a1, ::IELMGLNMLFN a2, ::DMGLFMNEJGL* a3)
+		::System::String* DODBOKHHICP(::EFIDOJDHNGJ* a1, ::IELMGLNMLFN a2, ::RPG::Client::ITextProcessorContextProvider* a3)
 		{
-			return ((::System::String*(*)(::PVOID, ::EFIDOJDHNGJ*, ::IELMGLNMLFN, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + LDOGDMLGLPI_DODBOKHHICP_OFFSET))(this, a1, a2, a3);
+			return ((::System::String*(*)(::PVOID, ::EFIDOJDHNGJ*, ::IELMGLNMLFN, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + LDOGDMLGLPI_DODBOKHHICP_OFFSET))(this, a1, a2, a3);
 		}
 
 	};

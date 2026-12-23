@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2BitSet.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SENSORTASKCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9D0E60)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SENSORTASKCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8149D0)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SensorTaskContext_TypeDefinitionIndex = 37682;
+	inline static constexpr unsigned int B2SensorTaskContext_TypeDefinitionIndex = 38342;
 
 	class B2SensorTaskContext : public ::System::Object
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int NOHENAPBMFN_TypeDefinitionIndex = 49953;
+inline static constexpr unsigned int NOHENAPBMFN_TypeDefinitionIndex = 50815;
 
 	class NOHENAPBMFN : public ::System::Object
 	{

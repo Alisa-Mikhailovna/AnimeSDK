@@ -5,20 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AlleyMapRewardRow; }
 
-#define RPG_GAMECORE_ALLEYMAPREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E607FA0)
-#define RPG_GAMECORE_ALLEYMAPREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E607DF0)
+#define RPG_GAMECORE_ALLEYMAPREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4A2A50)
+#define RPG_GAMECORE_ALLEYMAPREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4A28A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlleyMapRewardRow_TypeDefinitionIndex = 12707;
+	inline static constexpr unsigned int AlleyMapRewardRow_TypeDefinitionIndex = 13072;
 
 	class AlleyMapRewardRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 MapScore; // 0x10
-		::RPG::GameCore::AlleyFloorType LayerID; // 0x14
-		::System::UInt32 ScoreID; // 0x18
-		::System::UInt32 RewardID; // 0x1C
+		::RPG::GameCore::AlleyFloorType LayerID; // 0x10
+		::System::UInt32 ScoreID; // 0x14
+		::System::UInt32 RewardID; // 0x18
+		::System::UInt32 MapScore; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ALLEYMAPREWARDROW_CTOR_OFFSET))(this);

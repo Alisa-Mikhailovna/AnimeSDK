@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PVSOptSamplerType_TypeDefinitionIndex = 24898;
+	inline static constexpr unsigned int PVSOptSamplerType_TypeDefinitionIndex = 25550;
 
 	enum class PVSOptSamplerType : ::System::Int32
 	{

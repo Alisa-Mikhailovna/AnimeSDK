@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 class FiveDimPlayerSkillCurveAsset;
 
-inline static constexpr unsigned int BPPLDFJGNAP_TypeDefinitionIndex = 44332;
+inline static constexpr unsigned int BPPLDFJGNAP_TypeDefinitionIndex = 44990;
 
 	struct alignas(8) BPPLDFJGNAP
 	{

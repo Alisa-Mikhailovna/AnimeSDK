@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideWaypointByProp; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NDNNIJGEGGC_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DD510)
-#define NDNNIJGEGGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3DD540)
+#define NDNNIJGEGGC_CTOR_OFFSET UNITYSDK_OFFSET(0xCBCF9F0)
+#define NDNNIJGEGGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBCFA20)
 
-inline static constexpr unsigned int NDNNIJGEGGC_TypeDefinitionIndex = 59409;
+inline static constexpr unsigned int NDNNIJGEGGC_TypeDefinitionIndex = 60543;
 
 	class NDNNIJGEGGC
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxAudioListenerMode_TypeDefinitionIndex = 19091;
+	inline static constexpr unsigned int LittleGameSandboxAudioListenerMode_TypeDefinitionIndex = 19711;
 
 	enum class LittleGameSandboxAudioListenerMode : ::System::Int32
 	{

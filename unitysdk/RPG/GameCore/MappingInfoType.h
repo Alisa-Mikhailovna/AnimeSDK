@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MappingInfoType_TypeDefinitionIndex = 12624;
+	inline static constexpr unsigned int MappingInfoType_TypeDefinitionIndex = 12989;
 
 	enum class MappingInfoType : ::System::Int32
 	{

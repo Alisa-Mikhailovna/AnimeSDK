@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightBinaryNodeRuleConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTBINARYNODERULECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E931340)
-#define RPG_GAMECORE_GRIDFIGHTBINARYNODERULECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9311D0)
+#define RPG_GAMECORE_GRIDFIGHTBINARYNODERULECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C1550)
+#define RPG_GAMECORE_GRIDFIGHTBINARYNODERULECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C13E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightBinaryNodeRuleConfigRow_TypeDefinitionIndex = 13739;
+	inline static constexpr unsigned int GridFightBinaryNodeRuleConfigRow_TypeDefinitionIndex = 14105;
 
 	class GridFightBinaryNodeRuleConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ID; // 0x10
+		::System::UInt32 Quality; // 0x10
 		::System::UInt32 PerformLevel; // 0x14
-		::System::UInt32 Quality; // 0x18
+		::System::UInt32 ID; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTBINARYNODERULECONFIGROW_CTOR_OFFSET))(this);

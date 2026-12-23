@@ -1,25 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class OBJANKHLNGO;
 
-#define NEJPJAPAHMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F3190)
-#define NEJPJAPAHMF_NAKIGFCHAMF_OFFSET UNITYSDK_OFFSET(0xC3F3200)
+#define NEJPJAPAHMF_CTOR_OFFSET UNITYSDK_OFFSET(0xCBE65B0)
 
-inline static constexpr unsigned int NEJPJAPAHMF_TypeDefinitionIndex = 83282;
+inline static constexpr unsigned int NEJPJAPAHMF_TypeDefinitionIndex = 85201;
 
 	class NEJPJAPAHMF : public ::System::Object
 	{
 	public:
-		::OBJANKHLNGO* GJALMBBNNOF; // 0x10
-		::System::Void _ctor(::OBJANKHLNGO* a1)
+		::System::Void _ctor()
 		{
-			return ((::System::Void(*)(::PVOID, ::OBJANKHLNGO*))((::PBYTE)hIl2Cpp + NEJPJAPAHMF_CTOR_OFFSET))(this, a1);
-		}
-
-		::System::Void NAKIGFCHAMF()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEJPJAPAHMF_NAKIGFCHAMF_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEJPJAPAHMF_CTOR_OFFSET))(this);
 		}
 
 	};

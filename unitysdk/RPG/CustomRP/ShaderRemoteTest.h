@@ -4,7 +4,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ShaderRemoteTest_TypeDefinitionIndex = 38680;
+	inline static constexpr unsigned int ShaderRemoteTest_TypeDefinitionIndex = 39340;
 
 	class ShaderRemoteTest : public ::System::Object
 	{

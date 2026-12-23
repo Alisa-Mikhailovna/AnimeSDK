@@ -4,10 +4,10 @@
 class GCBOJGNGLGO;
 namespace RPG::Client::Promises { class Promise; }
 
-#define GCBOJGNGLGO___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16896250)
-#define GCBOJGNGLGO___C__DISPLAYCLASS5_0___SHOWWORLDFINISHTOAST_B__0_OFFSET UNITYSDK_OFFSET(0x168962F0)
+#define GCBOJGNGLGO___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x173DAA20)
+#define GCBOJGNGLGO___C__DISPLAYCLASS5_0___SHOWWORLDFINISHTOAST_B__0_OFFSET UNITYSDK_OFFSET(0x173DAAC0)
 
-inline static constexpr unsigned int GCBOJGNGLGO___c__DisplayClass5_0_TypeDefinitionIndex = 68903;
+inline static constexpr unsigned int GCBOJGNGLGO___c__DisplayClass5_0_TypeDefinitionIndex = 70104;
 
 	class GCBOJGNGLGO___c__DisplayClass5_0 : public ::System::Object
 	{

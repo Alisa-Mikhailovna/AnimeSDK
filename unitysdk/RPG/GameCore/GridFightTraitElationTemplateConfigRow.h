@@ -4,21 +4,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTraitElationTemplateConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTTRAITELATIONTEMPLATECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95A930)
-#define RPG_GAMECORE_GRIDFIGHTTRAITELATIONTEMPLATECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95A700)
+#define RPG_GAMECORE_GRIDFIGHTTRAITELATIONTEMPLATECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F834570)
+#define RPG_GAMECORE_GRIDFIGHTTRAITELATIONTEMPLATECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F834340)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitElationTemplateConfigRow_TypeDefinitionIndex = 13832;
+	inline static constexpr unsigned int GridFightTraitElationTemplateConfigRow_TypeDefinitionIndex = 14198;
 
 	class GridFightTraitElationTemplateConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* FirstRecommendEquipList; // 0x10
-		::Il2CppArray<::System::UInt32>* PreEquipList; // 0x18
-		::Il2CppArray<::System::UInt32>* SecondRecommendEquipList; // 0x20
-		::System::UInt32 ID; // 0x28
-		::System::UInt32 Weight; // 0x2C
+		::Il2CppArray<::System::UInt32>* SecondRecommendEquipList; // 0x18
+		::Il2CppArray<::System::UInt32>* PreEquipList; // 0x20
+		::System::UInt32 Weight; // 0x28
+		::System::UInt32 ID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTTRAITELATIONTEMPLATECONFIGROW_CTOR_OFFSET))(this);

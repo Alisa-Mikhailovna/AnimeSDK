@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMonsterRow; }
 
-#define RPG_GAMECORE_ROGUEMONSTERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC2EC40)
-#define RPG_GAMECORE_ROGUEMONSTERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC2D820)
+#define RPG_GAMECORE_ROGUEMONSTERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD5E20)
+#define RPG_GAMECORE_ROGUEMONSTERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAD4A00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMonsterRow_TypeDefinitionIndex = 14841;
+	inline static constexpr unsigned int RogueMonsterRow_TypeDefinitionIndex = 15209;
 
 	class RogueMonsterRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::RogueMonsterDropType MonsterDropType; // 0x10
-		::System::UInt32 RogueMonsterID; // 0x14
-		::System::UInt32 NpcMonsterID; // 0x18
+		::System::UInt32 NpcMonsterID; // 0x10
+		::RPG::GameCore::RogueMonsterDropType MonsterDropType; // 0x14
+		::System::UInt32 RogueMonsterID; // 0x18
 		::System::UInt32 EventID; // 0x1C
 		::System::Void _ctor()
 		{

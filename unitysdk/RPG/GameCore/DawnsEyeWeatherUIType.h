@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DawnsEyeWeatherUIType_TypeDefinitionIndex = 56572;
+	inline static constexpr unsigned int DawnsEyeWeatherUIType_TypeDefinitionIndex = 57701;
 
 	enum class DawnsEyeWeatherUIType : ::System::Int32
 	{

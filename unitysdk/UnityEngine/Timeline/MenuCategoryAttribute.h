@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define UNITYENGINE_TIMELINE_MENUCATEGORYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2063E110)
+#define UNITYENGINE_TIMELINE_MENUCATEGORYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x215359D0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int MenuCategoryAttribute_TypeDefinitionIndex = 39796;
+	inline static constexpr unsigned int MenuCategoryAttribute_TypeDefinitionIndex = 40455;
 
 	class MenuCategoryAttribute : public ::System::Attribute
 	{

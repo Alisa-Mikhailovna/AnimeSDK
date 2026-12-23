@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CCBBMJPLKME_CTOR_OFFSET UNITYSDK_OFFSET(0xBA30)
+#define CCBBMJPLKME_CTOR_OFFSET UNITYSDK_OFFSET(0xC030)
 
-inline static constexpr unsigned int CCBBMJPLKME_TypeDefinitionIndex = 58206;
+inline static constexpr unsigned int CCBBMJPLKME_TypeDefinitionIndex = 59338;
 
 	struct alignas(4) CCBBMJPLKME
 	{

@@ -17,11 +17,11 @@ namespace System::Xml
 	{
 	public:
 		::Il2CppArray<::System::Byte>* inputBytes; // 0x10
-		::System::IO::Stream* inputStream; // 0x18
+		::System::Xml::XmlParserContext* inputContext; // 0x18
 		::System::Uri* inputbaseUri; // 0x20
-		::System::Xml::XmlParserContext* inputContext; // 0x28
+		::System::String* inputUriStr; // 0x28
 		::System::Xml::XmlResolver* inputUriResolver; // 0x30
-		::System::String* inputUriStr; // 0x38
+		::System::IO::Stream* inputStream; // 0x38
 		::System::IO::TextReader* inputTextReader; // 0x40
 		::System::Xml::XmlTextReaderImpl_InitInputType initType; // 0x48
 		::System::Int32 inputByteCount; // 0x4C

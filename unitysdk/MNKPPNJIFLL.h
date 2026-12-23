@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MNKPPNJIFLL_CTOR_OFFSET UNITYSDK_OFFSET(0xC2CFC90)
+#define MNKPPNJIFLL_CTOR_OFFSET UNITYSDK_OFFSET(0xCA670F0)
 
-inline static constexpr unsigned int MNKPPNJIFLL_TypeDefinitionIndex = 69734;
+inline static constexpr unsigned int MNKPPNJIFLL_TypeDefinitionIndex = 70935;
 
 	class MNKPPNJIFLL : public ::System::Object
 	{

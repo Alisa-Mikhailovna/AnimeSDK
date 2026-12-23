@@ -4,11 +4,11 @@
 namespace RPG::Client { class BattleLogUploadContent; }
 namespace System { class String; }
 
-#define RPG_CLIENT_BATTLELOGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD1A53F0)
+#define RPG_CLIENT_BATTLELOGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDA46730)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleLogModel_TypeDefinitionIndex = 62333;
+	inline static constexpr unsigned int BattleLogModel_TypeDefinitionIndex = 63494;
 
 	class BattleLogModel : public ::System::Object
 	{

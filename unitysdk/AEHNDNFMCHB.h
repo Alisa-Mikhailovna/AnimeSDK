@@ -3,10 +3,10 @@
 class BCNMIFBIGIE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define AEHNDNFMCHB_CTOR_OFFSET UNITYSDK_OFFSET(0xD5ADF70)
-#define AEHNDNFMCHB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5ADFA0)
+#define AEHNDNFMCHB_CTOR_OFFSET UNITYSDK_OFFSET(0xDA88380)
+#define AEHNDNFMCHB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDA883B0)
 
-inline static constexpr unsigned int AEHNDNFMCHB_TypeDefinitionIndex = 56883;
+inline static constexpr unsigned int AEHNDNFMCHB_TypeDefinitionIndex = 58012;
 
 	class AEHNDNFMCHB
 	{

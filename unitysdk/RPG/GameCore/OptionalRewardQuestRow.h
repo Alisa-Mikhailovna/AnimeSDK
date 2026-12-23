@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class OptionalRewardQuestRow; }
 
-#define RPG_GAMECORE_OPTIONALREWARDQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFF150)
-#define RPG_GAMECORE_OPTIONALREWARDQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAFEB70)
+#define RPG_GAMECORE_OPTIONALREWARDQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A9720)
+#define RPG_GAMECORE_OPTIONALREWARDQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9A9140)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OptionalRewardQuestRow_TypeDefinitionIndex = 14733;
+	inline static constexpr unsigned int OptionalRewardQuestRow_TypeDefinitionIndex = 15101;
 
 	class OptionalRewardQuestRow : public ::System::Object
 	{

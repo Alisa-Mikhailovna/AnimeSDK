@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinCardHitTestService_TypeDefinitionIndex = 83747;
+	inline static constexpr unsigned int IFateRinCardHitTestService_TypeDefinitionIndex = 85674;
 
 	class IFateRinCardHitTestService
 	{

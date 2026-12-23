@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class RspHandler; }
 
-#define RPG_CLIENT_NOTIFYMANAGER_RSPHANDLERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE46E1C0)
+#define RPG_CLIENT_NOTIFYMANAGER_RSPHANDLERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEE24880)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NotifyManager_RspHandlerInfo_TypeDefinitionIndex = 60565;
+	inline static constexpr unsigned int NotifyManager_RspHandlerInfo_TypeDefinitionIndex = 61701;
 
 	class NotifyManager_RspHandlerInfo : public ::System::Object
 	{

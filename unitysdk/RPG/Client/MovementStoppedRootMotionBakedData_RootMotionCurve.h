@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Keyframe.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_MOVEMENTSTOPPEDROOTMOTIONBAKEDDATA_ROOTMOTIONCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xF8800)
-#define RPG_CLIENT_MOVEMENTSTOPPEDROOTMOTIONBAKEDDATA_ROOTMOTIONCURVE_GET_PROTECTDISTANCE_OFFSET UNITYSDK_OFFSET(0xF87A0)
+#define RPG_CLIENT_MOVEMENTSTOPPEDROOTMOTIONBAKEDDATA_ROOTMOTIONCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xFE3F0)
+#define RPG_CLIENT_MOVEMENTSTOPPEDROOTMOTIONBAKEDDATA_ROOTMOTIONCURVE_GET_PROTECTDISTANCE_OFFSET UNITYSDK_OFFSET(0xFE390)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MovementStoppedRootMotionBakedData_RootMotionCurve_TypeDefinitionIndex = 70767;
+	inline static constexpr unsigned int MovementStoppedRootMotionBakedData_RootMotionCurve_TypeDefinitionIndex = 71969;
 
 	struct alignas(8) MovementStoppedRootMotionBakedData_RootMotionCurve
 	{

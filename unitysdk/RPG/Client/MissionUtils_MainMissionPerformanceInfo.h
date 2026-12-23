@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class PerformanceSortedItem; }
 
-#define RPG_CLIENT_MISSIONUTILS_MAINMISSIONPERFORMANCEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE1AA2A0)
+#define RPG_CLIENT_MISSIONUTILS_MAINMISSIONPERFORMANCEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEB5CBA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionUtils_MainMissionPerformanceInfo_TypeDefinitionIndex = 68128;
+	inline static constexpr unsigned int MissionUtils_MainMissionPerformanceInfo_TypeDefinitionIndex = 69320;
 
 	class MissionUtils_MainMissionPerformanceInfo : public ::System::Object
 	{

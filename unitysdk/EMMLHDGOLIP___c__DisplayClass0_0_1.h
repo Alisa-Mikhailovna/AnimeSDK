@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 class LJHCGAGNIKN;
 
-inline static constexpr unsigned int EMMLHDGOLIP___c__DisplayClass0_0_1_TypeDefinitionIndex = 44960;
+inline static constexpr unsigned int EMMLHDGOLIP___c__DisplayClass0_0_1_TypeDefinitionIndex = 45683;
 
 	template <typename T>
 	class EMMLHDGOLIP___c__DisplayClass0_0_1 : public ::System::Object

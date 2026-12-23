@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchMascotEnableCameraLookAt; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NMNOGLLBANJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC57C4C0)
-#define NMNOGLLBANJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC57C4F0)
+#define NMNOGLLBANJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCD32C10)
+#define NMNOGLLBANJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD32C40)
 
-inline static constexpr unsigned int NMNOGLLBANJ_TypeDefinitionIndex = 60015;
+inline static constexpr unsigned int NMNOGLLBANJ_TypeDefinitionIndex = 61151;
 
 	class NMNOGLLBANJ
 	{

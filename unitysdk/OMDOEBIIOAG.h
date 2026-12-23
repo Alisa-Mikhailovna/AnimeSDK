@@ -6,9 +6,9 @@ class JMHHBMNIJJB;
 class LPHINGPIEAJ;
 namespace UnityEngine { class Transform; }
 
-#define OMDOEBIIOAG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC820690)
+#define OMDOEBIIOAG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD022A40)
 
-inline static constexpr unsigned int OMDOEBIIOAG_TypeDefinitionIndex = 79754;
+inline static constexpr unsigned int OMDOEBIIOAG_TypeDefinitionIndex = 81335;
 
 	class OMDOEBIIOAG : public ::System::Object
 	{

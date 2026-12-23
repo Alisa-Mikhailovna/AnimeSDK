@@ -3,19 +3,19 @@
 #include "unitysdk/MessagePack/MonoProtectionDisposal.h"
 namespace System { class Object; }
 
-#define MESSAGEPACK_MONOPROTECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD56A80)
-#define MESSAGEPACK_MONOPROTECTION_ENTERREFEMITLOCK_OFFSET UNITYSDK_OFFSET(0x1CD568D0)
-#define MESSAGEPACK_MONOPROTECTION_GET_ISRUNNINGONMONO_OFFSET UNITYSDK_OFFSET(0x1CD56820)
+#define MESSAGEPACK_MONOPROTECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB72540)
+#define MESSAGEPACK_MONOPROTECTION_ENTERREFEMITLOCK_OFFSET UNITYSDK_OFFSET(0x1DB723E0)
+#define MESSAGEPACK_MONOPROTECTION_GET_ISRUNNINGONMONO_OFFSET UNITYSDK_OFFSET(0x1DB72380)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MonoProtection_TypeDefinitionIndex = 7244;
+	inline static constexpr unsigned int MonoProtection_TypeDefinitionIndex = 7257;
 
 	struct alignas(4) MonoProtection
 	{
 		static ::System::Object** StaticGet_RefEmitLock()
 		{
-			return (::System::Object**)UnitySDK::FromName("MessagePack", "MonoProtection")->GetStaticField(0x4F170);
+			return (::System::Object**)UnitySDK::FromName("MessagePack", "MonoProtection")->GetStaticField(0x38F40);
 		}
 
 		static ::System::Void _cctor()

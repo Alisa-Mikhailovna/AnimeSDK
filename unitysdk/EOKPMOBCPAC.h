@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EOKPMOBCPAC_CTOR_OFFSET UNITYSDK_OFFSET(0x164D6C70)
+#define EOKPMOBCPAC_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA7210)
 
-inline static constexpr unsigned int EOKPMOBCPAC_TypeDefinitionIndex = 84052;
+inline static constexpr unsigned int EOKPMOBCPAC_TypeDefinitionIndex = 86712;
 
 	class EOKPMOBCPAC : public ::System::Object
 	{

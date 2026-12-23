@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define RPG_EDITOR_BGCURVEPCG_CURVESCATTER_SCATTERSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1021B0)
+#define RPG_EDITOR_BGCURVEPCG_CURVESCATTER_SCATTERSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1084A0)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int BGCurvePCG_CurveScatter_ScatterSetting_TypeDefinitionIndex = 53127;
+	inline static constexpr unsigned int BGCurvePCG_CurveScatter_ScatterSetting_TypeDefinitionIndex = 54239;
 
 	struct alignas(4) BGCurvePCG_CurveScatter_ScatterSetting
 	{

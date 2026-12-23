@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierWorking_TypeDefinitionIndex = 18386;
+	inline static constexpr unsigned int ModifierWorking_TypeDefinitionIndex = 19006;
 
 	enum class ModifierWorking : ::System::Int32
 	{

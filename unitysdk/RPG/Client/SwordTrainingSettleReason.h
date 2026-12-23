@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SwordTrainingSettleReason_TypeDefinitionIndex = 63372;
+	inline static constexpr unsigned int SwordTrainingSettleReason_TypeDefinitionIndex = 64550;
 
 	enum class SwordTrainingSettleReason : ::System::Int32
 	{

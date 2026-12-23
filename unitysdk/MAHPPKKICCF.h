@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropSetSceneTVMenu; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MAHPPKKICCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC0AFF50)
-#define MAHPPKKICCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0AFF80)
+#define MAHPPKKICCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC86B770)
+#define MAHPPKKICCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC86B7A0)
 
-inline static constexpr unsigned int MAHPPKKICCF_TypeDefinitionIndex = 59604;
+inline static constexpr unsigned int MAHPPKKICCF_TypeDefinitionIndex = 60738;
 
 	class MAHPPKKICCF
 	{

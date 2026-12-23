@@ -4,21 +4,20 @@
 class KAANKGHDHCB;
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
 
-#define NMBPFIMKHLA_CTOR_OFFSET UNITYSDK_OFFSET(0xC568AE0)
-#define NMBPFIMKHLA_GET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xC568AC0)
-#define NMBPFIMKHLA_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC568CA0)
-#define NMBPFIMKHLA_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC568CF0)
-#define NMBPFIMKHLA_SET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xC568AD0)
+#define NMBPFIMKHLA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD1CEB0)
+#define NMBPFIMKHLA_GET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xCD1CE90)
+#define NMBPFIMKHLA_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xCD1D070)
+#define NMBPFIMKHLA_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xCD1D0C0)
+#define NMBPFIMKHLA_SET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xCD1CEA0)
 
-inline static constexpr unsigned int NMBPFIMKHLA_TypeDefinitionIndex = 85142;
+inline static constexpr unsigned int NMBPFIMKHLA_TypeDefinitionIndex = 88501;
 
 	class NMBPFIMKHLA : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::IEnumerator_1<::KAANKGHDHCB*>* OJFECHILFHG; // 0x10
-		::System::Boolean _IsRunning_k__BackingField; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::Int32 HLLMPHJOKFC; // 0x1C
+		::System::Int32 HLLMPHJOKFC; // 0x18
+		::System::Boolean _IsRunning_k__BackingField; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NMBPFIMKHLA_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::TeamTowersCore
 {
-	inline static constexpr unsigned int BossSkillViewType_TypeDefinitionIndex = 38004;
+	inline static constexpr unsigned int BossSkillViewType_TypeDefinitionIndex = 38664;
 
 	enum class BossSkillViewType : ::System::Byte
 	{

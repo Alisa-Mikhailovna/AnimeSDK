@@ -6,22 +6,22 @@ class FBKKFMONGAA;
 class NKIJFPHFJCO;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define AGDBDNGEKFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6BE780)
-#define AGDBDNGEKFP_GET_AFFECTEDCELLS_OFFSET UNITYSDK_OFFSET(0x1D6BE740)
-#define AGDBDNGEKFP_GET_AFFECTEDPIECES_OFFSET UNITYSDK_OFFSET(0x1D6BE760)
-#define AGDBDNGEKFP_GET_BUFF_OFFSET UNITYSDK_OFFSET(0x1D6BE720)
-#define AGDBDNGEKFP_SET_AFFECTEDCELLS_OFFSET UNITYSDK_OFFSET(0x1D6BE750)
-#define AGDBDNGEKFP_SET_AFFECTEDPIECES_OFFSET UNITYSDK_OFFSET(0x1D6BE770)
-#define AGDBDNGEKFP_SET_BUFF_OFFSET UNITYSDK_OFFSET(0x1D6BE730)
+#define AGDBDNGEKFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E501890)
+#define AGDBDNGEKFP_GET_AFFECTEDCELLS_OFFSET UNITYSDK_OFFSET(0x1E501850)
+#define AGDBDNGEKFP_GET_AFFECTEDPIECES_OFFSET UNITYSDK_OFFSET(0x1E501870)
+#define AGDBDNGEKFP_GET_BUFF_OFFSET UNITYSDK_OFFSET(0x1E501830)
+#define AGDBDNGEKFP_SET_AFFECTEDCELLS_OFFSET UNITYSDK_OFFSET(0x1E501860)
+#define AGDBDNGEKFP_SET_AFFECTEDPIECES_OFFSET UNITYSDK_OFFSET(0x1E501880)
+#define AGDBDNGEKFP_SET_BUFF_OFFSET UNITYSDK_OFFSET(0x1E501840)
 
-inline static constexpr unsigned int AGDBDNGEKFP_TypeDefinitionIndex = 42722;
+inline static constexpr unsigned int AGDBDNGEKFP_TypeDefinitionIndex = 43367;
 
 	class AGDBDNGEKFP : public ::LHGAEBPLFFK
 	{
 	public:
-		::System::Collections::Generic::HashSet_1<::NKIJFPHFJCO*>* _AffectedPieces_k__BackingField; // 0x10
-		::System::Collections::Generic::HashSet_1<::UnityEngine::Vector2Int>* _AffectedCells_k__BackingField; // 0x18
-		::FBKKFMONGAA* _Buff_k__BackingField; // 0x20
+		::System::Collections::Generic::HashSet_1<::UnityEngine::Vector2Int>* _AffectedCells_k__BackingField; // 0x10
+		::FBKKFMONGAA* _Buff_k__BackingField; // 0x18
+		::System::Collections::Generic::HashSet_1<::NKIJFPHFJCO*>* _AffectedPieces_k__BackingField; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AGDBDNGEKFP_CTOR_OFFSET))(this);

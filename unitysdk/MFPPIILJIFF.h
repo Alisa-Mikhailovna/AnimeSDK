@@ -11,29 +11,29 @@ namespace RPG::GameCore { class TriggerAnimStateWithMove; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animator; }
 
-#define MFPPIILJIFF_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C5210)
-#define MFPPIILJIFF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1C5540)
-#define MFPPIILJIFF_FAELOPANPPM_OFFSET UNITYSDK_OFFSET(0xC1C6050)
-#define MFPPIILJIFF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1C56B0)
-#define MFPPIILJIFF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1C6450)
-#define MFPPIILJIFF_TICK_OFFSET UNITYSDK_OFFSET(0xC1C6600)
+#define MFPPIILJIFF_CTOR_OFFSET UNITYSDK_OFFSET(0xC949140)
+#define MFPPIILJIFF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC949490)
+#define MFPPIILJIFF_FAELOPANPPM_OFFSET UNITYSDK_OFFSET(0xC949F90)
+#define MFPPIILJIFF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC949600)
+#define MFPPIILJIFF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC94A390)
+#define MFPPIILJIFF_TICK_OFFSET UNITYSDK_OFFSET(0xC94A540)
 
-inline static constexpr unsigned int MFPPIILJIFF_TypeDefinitionIndex = 56918;
+inline static constexpr unsigned int MFPPIILJIFF_TypeDefinitionIndex = 58047;
 
 	class MFPPIILJIFF : public ::GELIALJDFBL
 	{
 	public:
-		::BGOBCKLPEMK* JDNLKGBPHDC; // 0x18
-		::System::Collections::Generic::List_1<::KFELGAIGHAP*>* KELALIPPMIM; // 0x20
+		::ONLHJAEPLBB EJPILIBEFCB; // 0x18
 		::RPG::GameCore::GameEntity* KCKEHDGBGGG; // 0x28
 		::UnityEngine::Animator* JDFCDMAPBFJ; // 0x30
-		::System::Collections::Generic::List_1<::System::Boolean>* NFJNDAFJCAG; // 0x38
+		::BGOBCKLPEMK* JDNLKGBPHDC; // 0x38
 		::RPG::GameCore::TriggerAnimStateWithMove* OFKGLJOAMLD; // 0x40
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x48
-		::ONLHJAEPLBB EJPILIBEFCB; // 0x50
+		::System::Collections::Generic::List_1<::System::Boolean>* NFJNDAFJCAG; // 0x48
+		::System::Collections::Generic::List_1<::KFELGAIGHAP*>* KELALIPPMIM; // 0x50
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x58
 		::System::Int32 APNGJPMPMOB; // 0x60
-		::System::Boolean HHCFIHBHPLB; // 0x64
-		::System::Boolean PFMNLFEOAGO; // 0x65
+		::System::Boolean PFMNLFEOAGO; // 0x64
+		::System::Boolean HHCFIHBHPLB; // 0x65
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerAnimStateWithMove* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerAnimStateWithMove*))((::PBYTE)hIl2Cpp + MFPPIILJIFF_CTOR_OFFSET))(this, a1, a2);

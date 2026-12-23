@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define CODE_MONOBEHAVIOR_LEVEL_MONOTRAINPARTYBUILDEFFECTSETTING_SHADERCOLOR_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xFC4D0)
+#define CODE_MONOBEHAVIOR_LEVEL_MONOTRAINPARTYBUILDEFFECTSETTING_SHADERCOLOR_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x102590)
 
 namespace Code::MonoBehavior::Level
 {
-	inline static constexpr unsigned int MonoTrainPartyBuildEffectSetting_ShaderColor_TypeDefinitionIndex = 51102;
+	inline static constexpr unsigned int MonoTrainPartyBuildEffectSetting_ShaderColor_TypeDefinitionIndex = 52181;
 
 	struct alignas(8) MonoTrainPartyBuildEffectSetting_ShaderColor
 	{

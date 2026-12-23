@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RollingSubtitlesDisplayType_TypeDefinitionIndex = 25311;
+	inline static constexpr unsigned int RollingSubtitlesDisplayType_TypeDefinitionIndex = 25968;
 
 	enum class RollingSubtitlesDisplayType : ::System::Int32
 	{

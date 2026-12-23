@@ -3,12 +3,12 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/XLua/OptimizeFlag.h"
 
-#define XLUA_GCOPTIMIZEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D665030)
-#define XLUA_GCOPTIMIZEATTRIBUTE_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x1D665020)
+#define XLUA_GCOPTIMIZEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A8140)
+#define XLUA_GCOPTIMIZEATTRIBUTE_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x1E4A8130)
 
 namespace XLua
 {
-	inline static constexpr unsigned int GCOptimizeAttribute_TypeDefinitionIndex = 5613;
+	inline static constexpr unsigned int GCOptimizeAttribute_TypeDefinitionIndex = 5625;
 
 	class GCOptimizeAttribute : public ::System::Attribute
 	{

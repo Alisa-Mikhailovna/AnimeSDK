@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DPHCPLJMDKL_FileLoadMode_TypeDefinitionIndex = 61309;
+inline static constexpr unsigned int DPHCPLJMDKL_FileLoadMode_TypeDefinitionIndex = 62446;
 
 	enum class DPHCPLJMDKL_FileLoadMode : ::System::Int32
 	{

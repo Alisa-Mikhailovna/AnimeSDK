@@ -5,10 +5,10 @@
 namespace RPG::GameCore { class ComplexSkillAISourceWeaknessCompare; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define PBHHDCBLNGK_ABBKNAHINIG_OFFSET UNITYSDK_OFFSET(0xC8F2760)
-#define PBHHDCBLNGK_JMPDCKBCPND_OFFSET UNITYSDK_OFFSET(0xC8F2B30)
+#define PBHHDCBLNGK_ABBKNAHINIG_OFFSET UNITYSDK_OFFSET(0xD101780)
+#define PBHHDCBLNGK_JMPDCKBCPND_OFFSET UNITYSDK_OFFSET(0xD101B50)
 
-inline static constexpr unsigned int PBHHDCBLNGK_TypeDefinitionIndex = 55522;
+inline static constexpr unsigned int PBHHDCBLNGK_TypeDefinitionIndex = 56651;
 
 	class PBHHDCBLNGK : public ::System::Object
 	{

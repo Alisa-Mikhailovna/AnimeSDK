@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIAdaptState_TypeDefinitionIndex = 61362;
+	inline static constexpr unsigned int UIAdaptState_TypeDefinitionIndex = 62499;
 
 	enum class UIAdaptState : ::System::Int32
 	{

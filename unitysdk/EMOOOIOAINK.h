@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define EMOOOIOAINK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC24E30)
+#define EMOOOIOAINK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA95760)
 
-inline static constexpr unsigned int EMOOOIOAINK_TypeDefinitionIndex = 44858;
+inline static constexpr unsigned int EMOOOIOAINK_TypeDefinitionIndex = 45555;
 
 	class EMOOOIOAINK : public ::System::Object
 	{

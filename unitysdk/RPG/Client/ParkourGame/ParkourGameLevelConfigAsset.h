@@ -6,11 +6,11 @@ namespace RPG::Client::ParkourGame { class MonoParkourRoadMap; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_PARKOURGAME_PARKOURGAMELEVELCONFIGASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D1F50)
+#define RPG_CLIENT_PARKOURGAME_PARKOURGAMELEVELCONFIGASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xEE88D10)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int ParkourGameLevelConfigAsset_TypeDefinitionIndex = 76358;
+	inline static constexpr unsigned int ParkourGameLevelConfigAsset_TypeDefinitionIndex = 77602;
 
 	class ParkourGameLevelConfigAsset : public ::UnityEngine::ScriptableObject
 	{

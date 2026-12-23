@@ -6,13 +6,13 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class ParticleSystem; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_CHIMERARANKCOOKIEADDCONTROLLER_AWAKE_OFFSET UNITYSDK_OFFSET(0xD4BB0B0)
-#define RPG_CLIENT_CHIMERARANKCOOKIEADDCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xD4BB340)
-#define RPG_CLIENT_CHIMERARANKCOOKIEADDCONTROLLER_ONPARTICLETRIGGER_OFFSET UNITYSDK_OFFSET(0xD4BB180)
+#define RPG_CLIENT_CHIMERARANKCOOKIEADDCONTROLLER_AWAKE_OFFSET UNITYSDK_OFFSET(0xDDF4390)
+#define RPG_CLIENT_CHIMERARANKCOOKIEADDCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xDDF4620)
+#define RPG_CLIENT_CHIMERARANKCOOKIEADDCONTROLLER_ONPARTICLETRIGGER_OFFSET UNITYSDK_OFFSET(0xDDF4460)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraRankCookieAddController_TypeDefinitionIndex = 74554;
+	inline static constexpr unsigned int ChimeraRankCookieAddController_TypeDefinitionIndex = 75765;
 
 	class ChimeraRankCookieAddController : public ::UnityEngine::MonoBehaviour
 	{

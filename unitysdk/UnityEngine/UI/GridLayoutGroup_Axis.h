@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int GridLayoutGroup_Axis_TypeDefinitionIndex = 6781;
+	inline static constexpr unsigned int GridLayoutGroup_Axis_TypeDefinitionIndex = 6794;
 
 	enum class GridLayoutGroup_Axis : ::System::Int32
 	{

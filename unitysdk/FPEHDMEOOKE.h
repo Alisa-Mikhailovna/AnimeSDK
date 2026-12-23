@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class JOOHEPGEHNK;
 
-#define FPEHDMEOOKE_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0x1D6D74D0)
+#define FPEHDMEOOKE_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0x1E51A4B0)
 
-inline static constexpr unsigned int FPEHDMEOOKE_TypeDefinitionIndex = 42883;
+inline static constexpr unsigned int FPEHDMEOOKE_TypeDefinitionIndex = 43528;
 
 	class FPEHDMEOOKE : public ::System::Object
 	{

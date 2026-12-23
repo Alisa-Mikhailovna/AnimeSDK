@@ -4,18 +4,18 @@
 class GIDPDEJAAED;
 namespace System { class Object; }
 
-#define GIDPDEJAAED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F787000)
-#define GIDPDEJAAED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F787040)
-#define GIDPDEJAAED___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F787050)
+#define GIDPDEJAAED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20657C00)
+#define GIDPDEJAAED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20657C40)
+#define GIDPDEJAAED___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20657C50)
 
-inline static constexpr unsigned int GIDPDEJAAED___c_TypeDefinitionIndex = 26994;
+inline static constexpr unsigned int GIDPDEJAAED___c_TypeDefinitionIndex = 27652;
 
 	class GIDPDEJAAED___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11550);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6BBE0);
 		}
 
 		static ::System::Void _cctor()

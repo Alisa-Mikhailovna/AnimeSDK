@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AIGGGEGKODA_CTOR_OFFSET UNITYSDK_OFFSET(0xF162F40)
+#define AIGGGEGKODA_CTOR_OFFSET UNITYSDK_OFFSET(0x12A29D50)
 
-inline static constexpr unsigned int AIGGGEGKODA_TypeDefinitionIndex = 83262;
+inline static constexpr unsigned int AIGGGEGKODA_TypeDefinitionIndex = 85170;
 
 	class AIGGGEGKODA : public ::System::Object
 	{

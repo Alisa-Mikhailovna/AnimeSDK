@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PROP_CHIMERADUELSHOPVIEWEFFECTBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xE70FDB0)
+#define RPG_CLIENT_PROP_CHIMERADUELSHOPVIEWEFFECTBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xF0C5DC0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraDuelShopViewEffectBase_TypeDefinitionIndex = 81098;
+	inline static constexpr unsigned int ChimeraDuelShopViewEffectBase_TypeDefinitionIndex = 83003;
 
 	class ChimeraDuelShopViewEffectBase : public ::System::Object
 	{

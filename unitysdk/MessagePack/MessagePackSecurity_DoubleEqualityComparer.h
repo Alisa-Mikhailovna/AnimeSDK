@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 namespace MessagePack { class MessagePackSecurity_DoubleEqualityComparer; }
 
-#define MESSAGEPACK_MESSAGEPACKSECURITY_DOUBLEEQUALITYCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD4A8F0)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_DOUBLEEQUALITYCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD4A890)
-#define MESSAGEPACK_MESSAGEPACKSECURITY_DOUBLEEQUALITYCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1CD4A810)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_DOUBLEEQUALITYCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB664C0)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_DOUBLEEQUALITYCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB66460)
+#define MESSAGEPACK_MESSAGEPACKSECURITY_DOUBLEEQUALITYCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1DB663E0)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MessagePackSecurity_DoubleEqualityComparer_TypeDefinitionIndex = 7218;
+	inline static constexpr unsigned int MessagePackSecurity_DoubleEqualityComparer_TypeDefinitionIndex = 7231;
 
 	class MessagePackSecurity_DoubleEqualityComparer
 	{
 	public:
 		static ::MessagePack::MessagePackSecurity_DoubleEqualityComparer** StaticGet_Instance()
 		{
-			return (::MessagePack::MessagePackSecurity_DoubleEqualityComparer**)UnitySDK::FromName("MessagePack", "DoubleEqualityComparer")->GetStaticField(0x4E640);
+			return (::MessagePack::MessagePackSecurity_DoubleEqualityComparer**)UnitySDK::FromName("MessagePack", "DoubleEqualityComparer")->GetStaticField(0x388A0);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Promises
 {
-	inline static constexpr unsigned int IPromiseTimer_TypeDefinitionIndex = 9911;
+	inline static constexpr unsigned int IPromiseTimer_TypeDefinitionIndex = 10040;
 
 	class IPromiseTimer
 	{

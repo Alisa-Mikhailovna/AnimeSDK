@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceBattleItemUIHandler_MouseCornerPositionType_TypeDefinitionIndex = 64441;
+	inline static constexpr unsigned int CakeRaceBattleItemUIHandler_MouseCornerPositionType_TypeDefinitionIndex = 65623;
 
 	enum class CakeRaceBattleItemUIHandler_MouseCornerPositionType : ::System::Int32
 	{

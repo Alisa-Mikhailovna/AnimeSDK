@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IAvatarServantRowWrap_TypeDefinitionIndex = 12876;
+	inline static constexpr unsigned int IAvatarServantRowWrap_TypeDefinitionIndex = 13239;
 
 	class IAvatarServantRowWrap
 	{

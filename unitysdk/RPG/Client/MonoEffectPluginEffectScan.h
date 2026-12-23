@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define RPG_CLIENT_MONOEFFECTPLUGINEFFECTSCAN_CTOR_OFFSET UNITYSDK_OFFSET(0xE24D2B0)
-#define RPG_CLIENT_MONOEFFECTPLUGINEFFECTSCAN_IFOEAAAKONL_OFFSET UNITYSDK_OFFSET(0xE24CE50)
+#define RPG_CLIENT_MONOEFFECTPLUGINEFFECTSCAN_CTOR_OFFSET UNITYSDK_OFFSET(0xEC017D0)
+#define RPG_CLIENT_MONOEFFECTPLUGINEFFECTSCAN_IFOEAAAKONL_OFFSET UNITYSDK_OFFSET(0xEC01370)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginEffectScan_TypeDefinitionIndex = 71964;
+	inline static constexpr unsigned int MonoEffectPluginEffectScan_TypeDefinitionIndex = 73177;
 
 	class MonoEffectPluginEffectScan : public ::RPG::Client::MonoEffectPluginCharaOverlayMatBase
 	{

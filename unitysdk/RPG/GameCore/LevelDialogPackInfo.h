@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelDialogPackInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELDIALOGPACKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9EBC80)
-#define RPG_GAMECORE_LEVELDIALOGPACKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9EBB70)
+#define RPG_GAMECORE_LEVELDIALOGPACKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F895930)
+#define RPG_GAMECORE_LEVELDIALOGPACKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F895820)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelDialogPackInfo_TypeDefinitionIndex = 17404;
+	inline static constexpr unsigned int LevelDialogPackInfo_TypeDefinitionIndex = 18021;
 
 	class LevelDialogPackInfo : public ::RPG::GameCore::JsonConfig
 	{

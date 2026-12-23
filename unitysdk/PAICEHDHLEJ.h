@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PAICEHDHLEJ_TypeDefinitionIndex = 33727;
+inline static constexpr unsigned int PAICEHDHLEJ_TypeDefinitionIndex = 34485;
 
 	enum class PAICEHDHLEJ : ::System::Int32
 	{

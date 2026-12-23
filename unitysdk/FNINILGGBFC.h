@@ -4,15 +4,15 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define FNINILGGBFC_CCTOR_OFFSET UNITYSDK_OFFSET(0x167E6600)
-#define FNINILGGBFC_DHCPMHIAAOK_OFFSET UNITYSDK_OFFSET(0x304DEB0)
-#define FNINILGGBFC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x304DEE0)
-#define FNINILGGBFC_EXECUTE_OFFSET UNITYSDK_OFFSET(0x304DEA0)
-#define FNINILGGBFC_GBFEGLDAENA_OFFSET UNITYSDK_OFFSET(0x304DEC0)
-#define FNINILGGBFC_JAJLIBEAMMH_OFFSET UNITYSDK_OFFSET(0x167E41F0)
-#define FNINILGGBFC_PHFIBKDEIJB_OFFSET UNITYSDK_OFFSET(0x304DED0)
+#define FNINILGGBFC_CCTOR_OFFSET UNITYSDK_OFFSET(0x172DF2F0)
+#define FNINILGGBFC_DHCPMHIAAOK_OFFSET UNITYSDK_OFFSET(0x30760F0)
+#define FNINILGGBFC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x3076120)
+#define FNINILGGBFC_EXECUTE_OFFSET UNITYSDK_OFFSET(0x30760E0)
+#define FNINILGGBFC_GBFEGLDAENA_OFFSET UNITYSDK_OFFSET(0x3076100)
+#define FNINILGGBFC_JAJLIBEAMMH_OFFSET UNITYSDK_OFFSET(0x172DCEF0)
+#define FNINILGGBFC_PHFIBKDEIJB_OFFSET UNITYSDK_OFFSET(0x3076110)
 
-inline static constexpr unsigned int FNINILGGBFC_TypeDefinitionIndex = 73068;
+inline static constexpr unsigned int FNINILGGBFC_TypeDefinitionIndex = 74279;
 
 	struct alignas(8) FNINILGGBFC
 	{
@@ -21,12 +21,12 @@ inline static constexpr unsigned int FNINILGGBFC_TypeDefinitionIndex = 73068;
 		::System::Single ADPJPDDOLLK; // 0x20
 		static ::System::Object** StaticGet_JNACIPNELFK()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "FNINILGGBFC")->GetStaticField(0x5F460);
+			return (::System::Object**)UnitySDK::FromName("", "FNINILGGBFC")->GetStaticField(0x42F20);
 		}
 
 		static ::System::Boolean* StaticGet_KCJNNDMOFLB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "FNINILGGBFC")->GetStaticField(0x141F0);
+			return (::System::Boolean*)UnitySDK::FromName("", "FNINILGGBFC")->GetStaticField(0xF710);
 		}
 
 		static ::System::Void _cctor()

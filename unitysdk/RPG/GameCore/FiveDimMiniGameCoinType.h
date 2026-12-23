@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimMiniGameCoinType_TypeDefinitionIndex = 18907;
+	inline static constexpr unsigned int FiveDimMiniGameCoinType_TypeDefinitionIndex = 19527;
 
 	enum class FiveDimMiniGameCoinType : ::System::Int32
 	{

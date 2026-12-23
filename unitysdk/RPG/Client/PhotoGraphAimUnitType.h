@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphAimUnitType_TypeDefinitionIndex = 71385;
+	inline static constexpr unsigned int PhotoGraphAimUnitType_TypeDefinitionIndex = 72591;
 
 	enum class PhotoGraphAimUnitType : ::System::Int32
 	{

@@ -14,21 +14,21 @@ namespace RPG::GameCore { class GridFightDragOpGridSelector; }
 namespace RPG::GameCore { class GridFightDragOpRoleSelector; }
 namespace RPG::GameCore { class GridFightDragOpgConsumableSelector; }
 
-#define MJKAAFGONCL_CTOR_OFFSET UNITYSDK_OFFSET(0xC227700)
-#define MJKAAFGONCL_EFJNHEPHDJM_OFFSET UNITYSDK_OFFSET(0xC2274B0)
-#define MJKAAFGONCL_KJNMMFEAFCH_OFFSET UNITYSDK_OFFSET(0xC2275C0)
-#define MJKAAFGONCL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC2272F0)
-#define MJKAAFGONCL_MDJBPLKFAKP_OFFSET UNITYSDK_OFFSET(0xC227660)
-#define MJKAAFGONCL_OJOFNANIKLC_OFFSET UNITYSDK_OFFSET(0xC227360)
+#define MJKAAFGONCL_CTOR_OFFSET UNITYSDK_OFFSET(0xC9B69F0)
+#define MJKAAFGONCL_EFJNHEPHDJM_OFFSET UNITYSDK_OFFSET(0xC9B67A0)
+#define MJKAAFGONCL_KJNMMFEAFCH_OFFSET UNITYSDK_OFFSET(0xC9B68B0)
+#define MJKAAFGONCL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC9B65D0)
+#define MJKAAFGONCL_MDJBPLKFAKP_OFFSET UNITYSDK_OFFSET(0xC9B6950)
+#define MJKAAFGONCL_OJOFNANIKLC_OFFSET UNITYSDK_OFFSET(0xC9B6650)
 
-inline static constexpr unsigned int MJKAAFGONCL_TypeDefinitionIndex = 67416;
+inline static constexpr unsigned int MJKAAFGONCL_TypeDefinitionIndex = 68608;
 
 	class MJKAAFGONCL : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightConsumableInfo* KBOHJOMPLKH; // 0x10
-		::RPG::Client::GridFightEquipInfo* NCHCLADAFBP; // 0x18
-		::RPG::Client::GridFightTeam* GJHCMKBNING; // 0x20
+		::RPG::Client::GridFightEquipInfo* NCHCLADAFBP; // 0x10
+		::RPG::Client::GridFightTeam* GJHCMKBNING; // 0x18
+		::RPG::Client::GridFightConsumableInfo* KBOHJOMPLKH; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MJKAAFGONCL_CTOR_OFFSET))(this);

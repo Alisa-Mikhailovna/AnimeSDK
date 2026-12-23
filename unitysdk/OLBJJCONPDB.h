@@ -5,9 +5,9 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OLBJJCONPDB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5FAA0)
+#define OLBJJCONPDB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BB030)
 
-inline static constexpr unsigned int OLBJJCONPDB_TypeDefinitionIndex = 42949;
+inline static constexpr unsigned int OLBJJCONPDB_TypeDefinitionIndex = 43595;
 
 	class OLBJJCONPDB : public ::System::Object
 	{

@@ -2,36 +2,36 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class DGHDHELLBBC;
-class FPIKMMDHEDE_GFIODGHGCHK;
+class FPIKMMDHEDE_EHJFLPHOFIK;
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 
-#define FPIKMMDHEDE_AOPKBPPKPIM_OFFSET UNITYSDK_OFFSET(0x1684C200)
-#define FPIKMMDHEDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1684C520)
-#define FPIKMMDHEDE_GET_GUIDEPROMISE_OFFSET UNITYSDK_OFFSET(0x1684C1E0)
-#define FPIKMMDHEDE_GET_TARGET_OFFSET UNITYSDK_OFFSET(0x1684C1C0)
-#define FPIKMMDHEDE_SET_GUIDEPROMISE_OFFSET UNITYSDK_OFFSET(0x1684C1F0)
-#define FPIKMMDHEDE_SET_TARGET_OFFSET UNITYSDK_OFFSET(0x1684C1D0)
+#define FPIKMMDHEDE_AOPKBPPKPIM_OFFSET UNITYSDK_OFFSET(0x1734AC80)
+#define FPIKMMDHEDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1734AFA0)
+#define FPIKMMDHEDE_GET_GUIDEPROMISE_OFFSET UNITYSDK_OFFSET(0x1734AC60)
+#define FPIKMMDHEDE_GET_TARGET_OFFSET UNITYSDK_OFFSET(0x1734AC40)
+#define FPIKMMDHEDE_SET_GUIDEPROMISE_OFFSET UNITYSDK_OFFSET(0x1734AC70)
+#define FPIKMMDHEDE_SET_TARGET_OFFSET UNITYSDK_OFFSET(0x1734AC50)
 
-inline static constexpr unsigned int FPIKMMDHEDE_TypeDefinitionIndex = 82265;
+inline static constexpr unsigned int FPIKMMDHEDE_TypeDefinitionIndex = 84176;
 
 	class FPIKMMDHEDE : public ::System::Object
 	{
 	public:
-		::FPIKMMDHEDE_GFIODGHGCHK* _Target_k__BackingField; // 0x10
-		::RPG::Client::Promises::Promise_1<::System::Boolean>* _GuidePromise_k__BackingField; // 0x18
+		::RPG::Client::Promises::Promise_1<::System::Boolean>* _GuidePromise_k__BackingField; // 0x10
+		::FPIKMMDHEDE_EHJFLPHOFIK* _Target_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FPIKMMDHEDE_CTOR_OFFSET))(this);
 		}
 
-		::FPIKMMDHEDE_GFIODGHGCHK* get_Target()
+		::FPIKMMDHEDE_EHJFLPHOFIK* get_Target()
 		{
-			return ((::FPIKMMDHEDE_GFIODGHGCHK*(*)(::PVOID))((::PBYTE)hIl2Cpp + FPIKMMDHEDE_GET_TARGET_OFFSET))(this);
+			return ((::FPIKMMDHEDE_EHJFLPHOFIK*(*)(::PVOID))((::PBYTE)hIl2Cpp + FPIKMMDHEDE_GET_TARGET_OFFSET))(this);
 		}
 
-		::System::Void set_Target(::FPIKMMDHEDE_GFIODGHGCHK* a1)
+		::System::Void set_Target(::FPIKMMDHEDE_EHJFLPHOFIK* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::FPIKMMDHEDE_GFIODGHGCHK*))((::PBYTE)hIl2Cpp + FPIKMMDHEDE_SET_TARGET_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::FPIKMMDHEDE_EHJFLPHOFIK*))((::PBYTE)hIl2Cpp + FPIKMMDHEDE_SET_TARGET_OFFSET))(this, a1);
 		}
 
 		::RPG::Client::Promises::Promise_1<::System::Boolean>* get_GuidePromise()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FormationMoveSetGroupToStation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DEAHNLJEHLK_CTOR_OFFSET UNITYSDK_OFFSET(0xEE3A0C0)
-#define DEAHNLJEHLK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE3A0F0)
+#define DEAHNLJEHLK_CTOR_OFFSET UNITYSDK_OFFSET(0xFB81DB0)
+#define DEAHNLJEHLK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB81DE0)
 
-inline static constexpr unsigned int DEAHNLJEHLK_TypeDefinitionIndex = 59372;
+inline static constexpr unsigned int DEAHNLJEHLK_TypeDefinitionIndex = 60506;
 
 	class DEAHNLJEHLK
 	{

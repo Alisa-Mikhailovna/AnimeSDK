@@ -6,20 +6,20 @@ namespace System { class String; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class GameObject; }
 
-#define JBMLJKFMLBC_CTOR_OFFSET UNITYSDK_OFFSET(0xB8AD750)
-#define JBMLJKFMLBC_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xB8AD4C0)
-#define JBMLJKFMLBC_FJFLEJHLANM_OFFSET UNITYSDK_OFFSET(0xB8AD650)
-#define JBMLJKFMLBC_KKHOMFOPFJA_OFFSET UNITYSDK_OFFSET(0xB8AD530)
-#define JBMLJKFMLBC__ONBIND_OFFSET UNITYSDK_OFFSET(0xB8AD420)
+#define JBMLJKFMLBC_CTOR_OFFSET UNITYSDK_OFFSET(0xBF89E50)
+#define JBMLJKFMLBC_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xBF89BC0)
+#define JBMLJKFMLBC_FJFLEJHLANM_OFFSET UNITYSDK_OFFSET(0xBF89D50)
+#define JBMLJKFMLBC_KKHOMFOPFJA_OFFSET UNITYSDK_OFFSET(0xBF89C30)
+#define JBMLJKFMLBC__ONBIND_OFFSET UNITYSDK_OFFSET(0xBF89B20)
 
-inline static constexpr unsigned int JBMLJKFMLBC_TypeDefinitionIndex = 73968;
+inline static constexpr unsigned int JBMLJKFMLBC_TypeDefinitionIndex = 75179;
 
 	class JBMLJKFMLBC : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animation* PMOJILOJEPE; // 0x60
-		::UnityEngine::GameObject* ADBCGAPLGOL; // 0x68
-		::RPG::GameCore::AttackDamageType OBEKPICAOGA; // 0x70
+		::UnityEngine::Animation* PMOJILOJEPE; // 0x68
+		::UnityEngine::GameObject* ADBCGAPLGOL; // 0x70
+		::RPG::GameCore::AttackDamageType OBEKPICAOGA; // 0x78
 		// static const ::System::String* AILCOOFIDPG; // 0x0
 		// static const ::System::String* IIPEBGKKNLC; // 0x0
 		::System::Void _ctor()

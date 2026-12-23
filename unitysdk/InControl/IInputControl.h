@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int IInputControl_TypeDefinitionIndex = 41794;
+	inline static constexpr unsigned int IInputControl_TypeDefinitionIndex = 42452;
 
 	class IInputControl
 	{

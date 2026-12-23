@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JCEMKEPNKEH_TypeDefinitionIndex = 26364;
+inline static constexpr unsigned int JCEMKEPNKEH_TypeDefinitionIndex = 27022;
 
 	enum class JCEMKEPNKEH : ::System::Int32
 	{
@@ -1476,6 +1476,16 @@ inline static constexpr unsigned int JCEMKEPNKEH_TypeDefinitionIndex = 26364;
 		OBCLAOGLIAC = 7711,
 		LAADLAAJAIC = 7712,
 		GDOKFMGBILK = 7713,
+		IJMECJBOMKP = 7721,
+		BOMPGBMOPCH = 7722,
+		GOHENKJAFJM = 7723,
+		BBPHLCNKNHN = 7724,
+		DEDIKGNJENG = 7725,
+		MGLPABICEOE = 7731,
+		HIMDFOJLHBG = 7732,
+		IODODHOFBKF = 7733,
+		FFNIHCLLDLM = 7734,
+		MBPBMNBLOGN = 7735,
 		ACJMHKAAICH = 7801,
 		BPANPKHAJPI = 7802,
 		GHANNBFCEDI = 7803,

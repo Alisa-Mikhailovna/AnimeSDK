@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T> class Action_1; }
 
-#define OFFGIKEAIFM___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F9920)
-#define OFFGIKEAIFM___C__DISPLAYCLASS4_0__FOREACHPETID_B__0_OFFSET UNITYSDK_OFFSET(0xC6F9DE0)
+#define OFFGIKEAIFM___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCF1B910)
+#define OFFGIKEAIFM___C__DISPLAYCLASS4_0__FOREACHPETID_B__0_OFFSET UNITYSDK_OFFSET(0xCF1BDD0)
 
-inline static constexpr unsigned int OFFGIKEAIFM___c__DisplayClass4_0_TypeDefinitionIndex = 78053;
+inline static constexpr unsigned int OFFGIKEAIFM___c__DisplayClass4_0_TypeDefinitionIndex = 79298;
 
 	class OFFGIKEAIFM___c__DisplayClass4_0 : public ::System::Object
 	{

@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightTrait; }
 
-#define CDCEDEEBDDA_CTOR_OFFSET UNITYSDK_OFFSET(0xD0CA8D0)
-#define CDCEDEEBDDA_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xD0CAB80)
-#define CDCEDEEBDDA_GET_ISSHOW_OFFSET UNITYSDK_OFFSET(0xD0CABD0)
-#define CDCEDEEBDDA_LPBJDOMPMNA_OFFSET UNITYSDK_OFFSET(0xD0CA8F0)
+#define CDCEDEEBDDA_CTOR_OFFSET UNITYSDK_OFFSET(0xDAE55A0)
+#define CDCEDEEBDDA_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xDAE5850)
+#define CDCEDEEBDDA_GET_ISSHOW_OFFSET UNITYSDK_OFFSET(0xDAE58A0)
+#define CDCEDEEBDDA_LPBJDOMPMNA_OFFSET UNITYSDK_OFFSET(0xDAE55C0)
 
-inline static constexpr unsigned int CDCEDEEBDDA_TypeDefinitionIndex = 67395;
+inline static constexpr unsigned int CDCEDEEBDDA_TypeDefinitionIndex = 68587;
 
 	class CDCEDEEBDDA : public ::System::Object
 	{
 	public:
 		::RPG::Client::GridFightTrait* ENFAMOIAMGL; // 0x10
-		::System::UInt32 MFECFKKKNEJ; // 0x18
-		::System::UInt32 HCABNNKKNLP; // 0x1C
+		::System::UInt32 HCABNNKKNLP; // 0x18
+		::System::UInt32 MFECFKKKNEJ; // 0x1C
 		::System::Void _ctor(::Il2CppArray<::System::UInt32>* a1, ::RPG::Client::GridFightTrait* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::UInt32>*, ::RPG::Client::GridFightTrait*))((::PBYTE)hIl2Cpp + CDCEDEEBDDA_CTOR_OFFSET))(this, a1, a2);

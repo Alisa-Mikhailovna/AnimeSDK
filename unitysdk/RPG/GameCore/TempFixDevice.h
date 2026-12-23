@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CPUGPUInfo; }
 namespace RPG::GameCore { class TempFixDevice; }
 
-#define RPG_GAMECORE_TEMPFIXDEVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2F220)
-#define RPG_GAMECORE_TEMPFIXDEVICE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2F160)
+#define RPG_GAMECORE_TEMPFIXDEVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD9200)
+#define RPG_GAMECORE_TEMPFIXDEVICE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD9140)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TempFixDevice_TypeDefinitionIndex = 18436;
+	inline static constexpr unsigned int TempFixDevice_TypeDefinitionIndex = 19056;
 
 	class TempFixDevice : public ::RPG::GameCore::JsonConfig
 	{

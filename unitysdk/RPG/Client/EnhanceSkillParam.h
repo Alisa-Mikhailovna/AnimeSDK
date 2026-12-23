@@ -5,12 +5,12 @@
 class EANKAFJCEEH;
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_CLIENT_ENHANCESKILLPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xD7B3560)
-#define RPG_CLIENT_ENHANCESKILLPARAM_GETSHOWENHANCEEFFECT_OFFSET UNITYSDK_OFFSET(0xD7B3450)
+#define RPG_CLIENT_ENHANCESKILLPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE14A550)
+#define RPG_CLIENT_ENHANCESKILLPARAM_GETSHOWENHANCEEFFECT_OFFSET UNITYSDK_OFFSET(0xE14A440)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnhanceSkillParam_TypeDefinitionIndex = 73969;
+	inline static constexpr unsigned int EnhanceSkillParam_TypeDefinitionIndex = 75180;
 
 	class EnhanceSkillParam : public ::System::Object
 	{

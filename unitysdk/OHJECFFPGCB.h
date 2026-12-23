@@ -4,11 +4,11 @@
 namespace RPG::Client { class Stage; }
 namespace System { class String; }
 
-#define OHJECFFPGCB_CTOR_OFFSET UNITYSDK_OFFSET(0xC727D20)
-#define OHJECFFPGCB_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0xC727D30)
-#define OHJECFFPGCB_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC727F20)
+#define OHJECFFPGCB_CTOR_OFFSET UNITYSDK_OFFSET(0xCF520C0)
+#define OHJECFFPGCB_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0xCF520D0)
+#define OHJECFFPGCB_TOSTRING_OFFSET UNITYSDK_OFFSET(0xCF522C0)
 
-inline static constexpr unsigned int OHJECFFPGCB_TypeDefinitionIndex = 60551;
+inline static constexpr unsigned int OHJECFFPGCB_TypeDefinitionIndex = 61687;
 
 	class OHJECFFPGCB : public ::System::Object
 	{

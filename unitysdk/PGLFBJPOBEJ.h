@@ -11,6 +11,7 @@
 #include "unitysdk/UnityEngine/Playables/FrameData.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 namespace RPG::Client { class MonoEmoPlayableGraph; }
+namespace RPGTools::Timeline::Emotion { class BaseEmoTimelineTrackV2; }
 namespace RPGTools::Timeline::Emotion { class EmoTimelineClip; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
@@ -18,42 +19,43 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define PGLFBJPOBEJ_ACHECCIHIGA_OFFSET UNITYSDK_OFFSET(0xCB11130)
-#define PGLFBJPOBEJ_AMGAMLHNJEL_OFFSET UNITYSDK_OFFSET(0xCB0E860)
-#define PGLFBJPOBEJ_BKPGOFAOBIA_OFFSET UNITYSDK_OFFSET(0xCB0ECE0)
-#define PGLFBJPOBEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCB11B10)
-#define PGLFBJPOBEJ_DACNGFAILDK_OFFSET UNITYSDK_OFFSET(0xCB0E240)
-#define PGLFBJPOBEJ_ECKKGIIEPNM_OFFSET UNITYSDK_OFFSET(0xCB119C0)
-#define PGLFBJPOBEJ_FIABLKFJCBF_OFFSET UNITYSDK_OFFSET(0xCB0E1A0)
-#define PGLFBJPOBEJ_GHBBBIDHLGI_OFFSET UNITYSDK_OFFSET(0xCB0E340)
-#define PGLFBJPOBEJ_GPEDAMBMBJA_OFFSET UNITYSDK_OFFSET(0xCB0DAB0)
-#define PGLFBJPOBEJ_IAABEBFCMBA_OFFSET UNITYSDK_OFFSET(0xCB10460)
-#define PGLFBJPOBEJ_JEELDDHHDMJ_OFFSET UNITYSDK_OFFSET(0xCB0DAD0)
-#define PGLFBJPOBEJ_LLAOHPIKAKO_OFFSET UNITYSDK_OFFSET(0xCB112A0)
-#define PGLFBJPOBEJ_MBLDOKEJHDK_OFFSET UNITYSDK_OFFSET(0xCB0DAC0)
-#define PGLFBJPOBEJ_NKHOLHDIDIC_OFFSET UNITYSDK_OFFSET(0xCB0E2E0)
-#define PGLFBJPOBEJ_ONPLAYABLECREATE_OFFSET UNITYSDK_OFFSET(0xCB0EA70)
-#define PGLFBJPOBEJ_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0xCB0EAE0)
-#define PGLFBJPOBEJ_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0xCB0EB50)
+#define PGLFBJPOBEJ_ACHECCIHIGA_OFFSET UNITYSDK_OFFSET(0xD365130)
+#define PGLFBJPOBEJ_AMGAMLHNJEL_OFFSET UNITYSDK_OFFSET(0xD362770)
+#define PGLFBJPOBEJ_BKPGOFAOBIA_OFFSET UNITYSDK_OFFSET(0xD362CE0)
+#define PGLFBJPOBEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD365B10)
+#define PGLFBJPOBEJ_DACNGFAILDK_OFFSET UNITYSDK_OFFSET(0xD362150)
+#define PGLFBJPOBEJ_ECKKGIIEPNM_OFFSET UNITYSDK_OFFSET(0xD3659C0)
+#define PGLFBJPOBEJ_FIABLKFJCBF_OFFSET UNITYSDK_OFFSET(0xD3620B0)
+#define PGLFBJPOBEJ_GHBBBIDHLGI_OFFSET UNITYSDK_OFFSET(0xD362250)
+#define PGLFBJPOBEJ_GPEDAMBMBJA_OFFSET UNITYSDK_OFFSET(0xD3619C0)
+#define PGLFBJPOBEJ_IAABEBFCMBA_OFFSET UNITYSDK_OFFSET(0xD364460)
+#define PGLFBJPOBEJ_JEELDDHHDMJ_OFFSET UNITYSDK_OFFSET(0xD3619E0)
+#define PGLFBJPOBEJ_LLAOHPIKAKO_OFFSET UNITYSDK_OFFSET(0xD3652A0)
+#define PGLFBJPOBEJ_MBLDOKEJHDK_OFFSET UNITYSDK_OFFSET(0xD3619D0)
+#define PGLFBJPOBEJ_NKHOLHDIDIC_OFFSET UNITYSDK_OFFSET(0xD3621F0)
+#define PGLFBJPOBEJ_ONPLAYABLECREATE_OFFSET UNITYSDK_OFFSET(0xD362980)
+#define PGLFBJPOBEJ_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0xD3629F0)
+#define PGLFBJPOBEJ_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0xD362B50)
 
-inline static constexpr unsigned int PGLFBJPOBEJ_TypeDefinitionIndex = 49821;
+inline static constexpr unsigned int PGLFBJPOBEJ_TypeDefinitionIndex = 50683;
 
 	class PGLFBJPOBEJ : public ::UnityEngine::Playables::PlayableBehaviour
 	{
 	public:
-		::HOAKPIIOFPG ACDJEMJDEFE; // 0x10
-		::System::Collections::Generic::List_1<::EPHNKOEJNFB>* EEPPHHAPFGM; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* ELHLFCJHMFN; // 0x30
-		::RPG::Client::MonoEmoPlayableGraph* IPKADGBKLEK; // 0x38
-		::System::Collections::Generic::IEnumerable_1<::UnityEngine::Timeline::TimelineClip*>* BCPHFKOEPGK; // 0x40
-		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::Single>>* KLJAIMDINMG; // 0x48
-		::UnityEngine::AnimationBlendMode LABKKJGFKGB; // 0x50
-		::RPGTools::Timeline::Emotion::EmoTrackType LHOGNPFFLMB; // 0x54
-		::System::Single JLDBMPIOAED; // 0x58
-		::System::Boolean FOKJJHOCCNK; // 0x5C
-		::System::Boolean GBJMFEKOCGO; // 0x5D
+		::RPGTools::Timeline::Emotion::BaseEmoTimelineTrackV2* FIDDNNGOEDK; // 0x10
+		::System::Collections::Generic::IEnumerable_1<::UnityEngine::Timeline::TimelineClip*>* BCPHFKOEPGK; // 0x18
+		::RPG::Client::MonoEmoPlayableGraph* IPKADGBKLEK; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* ELHLFCJHMFN; // 0x28
+		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::Int32, ::System::Single>>* KLJAIMDINMG; // 0x30
+		::System::Collections::Generic::List_1<::EPHNKOEJNFB>* EEPPHHAPFGM; // 0x38
+		::HOAKPIIOFPG ACDJEMJDEFE; // 0x40
+		::UnityEngine::AnimationBlendMode LABKKJGFKGB; // 0x58
+		::System::Single JLDBMPIOAED; // 0x5C
+		::System::Boolean FOKJJHOCCNK; // 0x60
+		::System::Boolean GBJMFEKOCGO; // 0x61
 		::System::Byte _padding0[0x2];
-		::UnityEngine::Animations::AnimationMixerPlayable PJFFKDHKKCE; // 0x60
+		::RPGTools::Timeline::Emotion::EmoTrackType LHOGNPFFLMB; // 0x64
+		::UnityEngine::Animations::AnimationMixerPlayable PJFFKDHKKCE; // 0x68
 		// static const ::System::Object JFJFPDHILBB; // 0x0
 		::System::Void _ctor()
 		{

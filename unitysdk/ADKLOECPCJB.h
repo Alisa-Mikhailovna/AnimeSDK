@@ -3,22 +3,22 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define ADKLOECPCJB_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A9230)
-#define ADKLOECPCJB_GET_MAPPATH_OFFSET UNITYSDK_OFFSET(0xB7A91D0)
-#define ADKLOECPCJB_GET_STARTCELLID_OFFSET UNITYSDK_OFFSET(0xB7A91F0)
-#define ADKLOECPCJB_GET_STARTMAPID_OFFSET UNITYSDK_OFFSET(0xB7A9210)
-#define ADKLOECPCJB_SET_MAPPATH_OFFSET UNITYSDK_OFFSET(0xB7A91E0)
-#define ADKLOECPCJB_SET_STARTCELLID_OFFSET UNITYSDK_OFFSET(0xB7A9200)
-#define ADKLOECPCJB_SET_STARTMAPID_OFFSET UNITYSDK_OFFSET(0xB7A9220)
+#define ADKLOECPCJB_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF7260)
+#define ADKLOECPCJB_GET_MAPPATH_OFFSET UNITYSDK_OFFSET(0xBAF7200)
+#define ADKLOECPCJB_GET_STARTCELLID_OFFSET UNITYSDK_OFFSET(0xBAF7220)
+#define ADKLOECPCJB_GET_STARTMAPID_OFFSET UNITYSDK_OFFSET(0xBAF7240)
+#define ADKLOECPCJB_SET_MAPPATH_OFFSET UNITYSDK_OFFSET(0xBAF7210)
+#define ADKLOECPCJB_SET_STARTCELLID_OFFSET UNITYSDK_OFFSET(0xBAF7230)
+#define ADKLOECPCJB_SET_STARTMAPID_OFFSET UNITYSDK_OFFSET(0xBAF7250)
 
-inline static constexpr unsigned int ADKLOECPCJB_TypeDefinitionIndex = 78118;
+inline static constexpr unsigned int ADKLOECPCJB_TypeDefinitionIndex = 79363;
 
 	class ADKLOECPCJB : public ::System::Object
 	{
 	public:
 		::System::String* _MapPath_k__BackingField; // 0x10
-		::System::UInt32 _StartMapID_k__BackingField; // 0x18
-		::System::UInt32 _StartCellID_k__BackingField; // 0x1C
+		::System::UInt32 _StartCellID_k__BackingField; // 0x18
+		::System::UInt32 _StartMapID_k__BackingField; // 0x1C
 		::System::Void _ctor(::System::String* a1, ::System::UInt32 a2, ::System::UInt32 a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + ADKLOECPCJB_CTOR_OFFSET))(this, a1, a2, a3);

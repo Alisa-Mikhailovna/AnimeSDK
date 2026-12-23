@@ -5,21 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTreasuryInfoConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTTREASURYINFOCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95C460)
-#define RPG_GAMECORE_GRIDFIGHTTREASURYINFOCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95C240)
+#define RPG_GAMECORE_GRIDFIGHTTREASURYINFOCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8360A0)
+#define RPG_GAMECORE_GRIDFIGHTTREASURYINFOCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F835E80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTreasuryInfoConfigRow_TypeDefinitionIndex = 13501;
+	inline static constexpr unsigned int GridFightTreasuryInfoConfigRow_TypeDefinitionIndex = 13867;
 
 	class GridFightTreasuryInfoConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ID; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID TreasuryTitle; // 0x18
+		::RPG::Client::TextID TreasuryTitle; // 0x10
+		::System::UInt32 RefreshCost; // 0x20
+		::System::UInt32 ID; // 0x24
 		::System::Int32 RefreshMaxNum; // 0x28
-		::System::UInt32 RefreshCost; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTTREASURYINFOCONFIGROW_CTOR_OFFSET))(this);

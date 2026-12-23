@@ -6,8 +6,8 @@ namespace System { class Object; }
 namespace System::ComponentModel { class Component; }
 namespace System::ComponentModel { class EventHandlerList_ListEntry; }
 
-#define SYSTEM_COMPONENTMODEL_EVENTHANDLERLIST_FIND_OFFSET UNITYSDK_OFFSET(0x2029C3A0)
-#define SYSTEM_COMPONENTMODEL_EVENTHANDLERLIST_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x2029C230)
+#define SYSTEM_COMPONENTMODEL_EVENTHANDLERLIST_FIND_OFFSET UNITYSDK_OFFSET(0x21197660)
+#define SYSTEM_COMPONENTMODEL_EVENTHANDLERLIST_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x211974F0)
 
 namespace System::ComponentModel
 {
@@ -16,8 +16,8 @@ namespace System::ComponentModel
 	class EventHandlerList : public ::System::Object
 	{
 	public:
-		::System::ComponentModel::Component* parent; // 0x10
-		::System::ComponentModel::EventHandlerList_ListEntry* head; // 0x18
+		::System::ComponentModel::EventHandlerList_ListEntry* head; // 0x10
+		::System::ComponentModel::Component* parent; // 0x18
 		::System::Delegate* get_Item(::System::Object* a1)
 		{
 			return ((::System::Delegate*(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_COMPONENTMODEL_EVENTHANDLERLIST_GET_ITEM_OFFSET))(this, a1);

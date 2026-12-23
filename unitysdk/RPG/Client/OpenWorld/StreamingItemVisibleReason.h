@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingItemVisibleReason_TypeDefinitionIndex = 76064;
+	inline static constexpr unsigned int StreamingItemVisibleReason_TypeDefinitionIndex = 77296;
 
 	enum class StreamingItemVisibleReason : ::System::Int32
 	{

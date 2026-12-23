@@ -5,11 +5,11 @@ class FFPAHFKMNOC;
 namespace RPG::Client { class ExpeditionBattleRoute; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MODHHPELPLO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E5BB0)
-#define MODHHPELPLO_GET_ROUTES_OFFSET UNITYSDK_OFFSET(0xC2E5BA0)
-#define MODHHPELPLO_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0xC2E5C30)
+#define MODHHPELPLO_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7D2B0)
+#define MODHHPELPLO_GET_ROUTES_OFFSET UNITYSDK_OFFSET(0xCA7D2A0)
+#define MODHHPELPLO_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0xCA7D330)
 
-inline static constexpr unsigned int MODHHPELPLO_TypeDefinitionIndex = 65371;
+inline static constexpr unsigned int MODHHPELPLO_TypeDefinitionIndex = 66555;
 
 	class MODHHPELPLO : public ::System::Object
 	{

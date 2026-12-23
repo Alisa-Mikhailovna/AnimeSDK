@@ -4,7 +4,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2DistanceOutput_TypeDefinitionIndex = 37589;
+	inline static constexpr unsigned int B2DistanceOutput_TypeDefinitionIndex = 38249;
 
 	struct alignas(4) B2DistanceOutput
 	{

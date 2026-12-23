@@ -5,19 +5,19 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_LITTLEGAMESHARE_REPLICATIONFORMATTERRESOLVER_FIJPBNBAHGD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D9799E0)
-#define RPG_CLIENT_LITTLEGAMESHARE_REPLICATIONFORMATTERRESOLVER_FIJPBNBAHGD_GNLJKGAHBLI_OFFSET UNITYSDK_OFFSET(0x1D979820)
+#define RPG_CLIENT_LITTLEGAMESHARE_REPLICATIONFORMATTERRESOLVER_FIJPBNBAHGD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7BD2F0)
+#define RPG_CLIENT_LITTLEGAMESHARE_REPLICATIONFORMATTERRESOLVER_FIJPBNBAHGD_GNLJKGAHBLI_OFFSET UNITYSDK_OFFSET(0x1E7BD130)
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int ReplicationFormatterResolver_FIJPBNBAHGD_TypeDefinitionIndex = 37994;
+	inline static constexpr unsigned int ReplicationFormatterResolver_FIJPBNBAHGD_TypeDefinitionIndex = 38654;
 
 	class ReplicationFormatterResolver_FIJPBNBAHGD : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Int32>** StaticGet_PJHNAIJGAOI()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Int32>**)UnitySDK::FromName("RPG.Client.LittleGameShare", "FIJPBNBAHGD")->GetStaticField(0x17C70);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Int32>**)UnitySDK::FromName("RPG.Client.LittleGameShare", "FIJPBNBAHGD")->GetStaticField(0x6A180);
 		}
 
 		static ::System::Void _cctor()

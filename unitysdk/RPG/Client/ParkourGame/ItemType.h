@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int ItemType_TypeDefinitionIndex = 76288;
+	inline static constexpr unsigned int ItemType_TypeDefinitionIndex = 77532;
 
 	enum class ItemType : ::System::Int32
 	{

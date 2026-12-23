@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IHoYoTagService_1_TypeDefinitionIndex = 43384;
+	inline static constexpr unsigned int IHoYoTagService_1_TypeDefinitionIndex = 44032;
 
 	template <typename T>
 	class IHoYoTagService_1

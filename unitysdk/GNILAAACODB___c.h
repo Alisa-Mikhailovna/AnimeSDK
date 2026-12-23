@@ -4,18 +4,18 @@
 class GNILAAACODB;
 namespace System { class Object; }
 
-#define GNILAAACODB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7F2F30)
-#define GNILAAACODB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7F2F70)
-#define GNILAAACODB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F7F2F80)
+#define GNILAAACODB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206C3A50)
+#define GNILAAACODB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206C3A90)
+#define GNILAAACODB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x206C3AA0)
 
-inline static constexpr unsigned int GNILAAACODB___c_TypeDefinitionIndex = 35877;
+inline static constexpr unsigned int GNILAAACODB___c_TypeDefinitionIndex = 36635;
 
 	class GNILAAACODB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A540);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B90);
 		}
 
 		static ::System::Void _cctor()

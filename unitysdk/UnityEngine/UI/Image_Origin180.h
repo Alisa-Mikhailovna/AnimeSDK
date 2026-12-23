@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Image_Origin180_TypeDefinitionIndex = 6745;
+	inline static constexpr unsigned int Image_Origin180_TypeDefinitionIndex = 6758;
 
 	enum class Image_Origin180 : ::System::Int32
 	{

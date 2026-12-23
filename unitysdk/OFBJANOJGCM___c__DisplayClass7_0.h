@@ -5,10 +5,10 @@ class HFCOGLIEHFB;
 class OFBJANOJGCM;
 namespace RPG::Client { class IAssetOperation; }
 
-#define OFBJANOJGCM___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F51B0)
-#define OFBJANOJGCM___C__DISPLAYCLASS7_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0xC6F52A0)
+#define OFBJANOJGCM___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCF16D30)
+#define OFBJANOJGCM___C__DISPLAYCLASS7_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0xCF16E20)
 
-inline static constexpr unsigned int OFBJANOJGCM___c__DisplayClass7_0_TypeDefinitionIndex = 85145;
+inline static constexpr unsigned int OFBJANOJGCM___c__DisplayClass7_0_TypeDefinitionIndex = 88504;
 
 	class OFBJANOJGCM___c__DisplayClass7_0 : public ::System::Object
 	{

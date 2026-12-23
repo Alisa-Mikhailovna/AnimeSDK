@@ -4,18 +4,18 @@
 class ILAMAONBODN;
 namespace System { class Object; }
 
-#define ILAMAONBODN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9AD2F0)
-#define ILAMAONBODN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AD320)
-#define ILAMAONBODN___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F9AD330)
+#define ILAMAONBODN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20884BB0)
+#define ILAMAONBODN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20884BE0)
+#define ILAMAONBODN___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20884BF0)
 
-inline static constexpr unsigned int ILAMAONBODN___c_TypeDefinitionIndex = 35437;
+inline static constexpr unsigned int ILAMAONBODN___c_TypeDefinitionIndex = 36195;
 
 	class ILAMAONBODN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x529F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39BE0);
 		}
 
 		static ::System::Void _cctor()

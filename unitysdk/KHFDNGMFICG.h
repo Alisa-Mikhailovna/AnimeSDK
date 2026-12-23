@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareGridFightProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KHFDNGMFICG_CTOR_OFFSET UNITYSDK_OFFSET(0xBC99EE0)
-#define KHFDNGMFICG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBC99F10)
+#define KHFDNGMFICG_CTOR_OFFSET UNITYSDK_OFFSET(0xC38BEE0)
+#define KHFDNGMFICG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC38BF10)
 
-inline static constexpr unsigned int KHFDNGMFICG_TypeDefinitionIndex = 55700;
+inline static constexpr unsigned int KHFDNGMFICG_TypeDefinitionIndex = 56829;
 
 	class KHFDNGMFICG
 	{

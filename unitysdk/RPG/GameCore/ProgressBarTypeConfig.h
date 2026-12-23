@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ProgressBarTypeConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROGRESSBARTYPECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB5BF50)
-#define RPG_GAMECORE_PROGRESSBARTYPECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB5BE80)
+#define RPG_GAMECORE_PROGRESSBARTYPECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA33C50)
+#define RPG_GAMECORE_PROGRESSBARTYPECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA33B80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ProgressBarTypeConfig_TypeDefinitionIndex = 23157;
+	inline static constexpr unsigned int ProgressBarTypeConfig_TypeDefinitionIndex = 23805;
 
 	class ProgressBarTypeConfig : public ::RPG::GameCore::JsonConfig
 	{

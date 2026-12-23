@@ -7,12 +7,12 @@ namespace RPG::Client { class LookAtIK; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Transform; }
 
-#define BONECONSTRAINT_CPOICLJHJDK_OFFSET UNITYSDK_OFFSET(0xCB58590)
-#define BONECONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0xCB58600)
-#define BONECONSTRAINT_HJFFHBPCBNC_OFFSET UNITYSDK_OFFSET(0xCB576F0)
-#define BONECONSTRAINT_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xCB57680)
+#define BONECONSTRAINT_CPOICLJHJDK_OFFSET UNITYSDK_OFFSET(0xD518B60)
+#define BONECONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0xD518BD0)
+#define BONECONSTRAINT_HJFFHBPCBNC_OFFSET UNITYSDK_OFFSET(0xD517CC0)
+#define BONECONSTRAINT_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xD517C50)
 
-inline static constexpr unsigned int BoneConstraint_TypeDefinitionIndex = 48470;
+inline static constexpr unsigned int BoneConstraint_TypeDefinitionIndex = 49316;
 
 	class BoneConstraint : public ::UnityEngine::MonoBehaviour
 	{

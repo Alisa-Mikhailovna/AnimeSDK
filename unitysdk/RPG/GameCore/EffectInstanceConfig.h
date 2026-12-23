@@ -7,12 +7,12 @@ namespace RPG::GameCore { class EffectInstanceConfig; }
 namespace RPG::GameCore { class EffectPreloadLinkConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EFFECTINSTANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86DBB0)
-#define RPG_GAMECORE_EFFECTINSTANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86D930)
+#define RPG_GAMECORE_EFFECTINSTANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F702A30)
+#define RPG_GAMECORE_EFFECTINSTANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7027B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectInstanceConfig_TypeDefinitionIndex = 16507;
+	inline static constexpr unsigned int EffectInstanceConfig_TypeDefinitionIndex = 16938;
 
 	class EffectInstanceConfig : public ::RPG::GameCore::JsonConfig
 	{

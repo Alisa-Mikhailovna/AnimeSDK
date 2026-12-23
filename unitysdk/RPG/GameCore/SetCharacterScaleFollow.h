@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_SETCHARACTERSCALEFOLLOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECAD720)
-#define RPG_GAMECORE_SETCHARACTERSCALEFOLLOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECAD730)
-#define RPG_GAMECORE_SETCHARACTERSCALEFOLLOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECAD6E0)
+#define RPG_GAMECORE_SETCHARACTERSCALEFOLLOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB54DA0)
+#define RPG_GAMECORE_SETCHARACTERSCALEFOLLOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB54DB0)
+#define RPG_GAMECORE_SETCHARACTERSCALEFOLLOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB54D60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetCharacterScaleFollow_TypeDefinitionIndex = 23073;
+	inline static constexpr unsigned int SetCharacterScaleFollow_TypeDefinitionIndex = 23721;
 
 	class SetCharacterScaleFollow : public ::RPG::GameCore::TaskConfig
 	{

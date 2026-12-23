@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT_EXTRACAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF381C50)
+#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT_EXTRACAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD558F0)
 
 namespace RPGTools::RoadGenerator
 {
-	inline static constexpr unsigned int FollowRoadMovement_ExtraCameraConfig_TypeDefinitionIndex = 49917;
+	inline static constexpr unsigned int FollowRoadMovement_ExtraCameraConfig_TypeDefinitionIndex = 50779;
 
 	class FollowRoadMovement_ExtraCameraConfig : public ::System::Object
 	{

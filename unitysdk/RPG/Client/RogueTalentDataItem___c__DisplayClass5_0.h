@@ -4,12 +4,12 @@
 class GKFGIMIBBHF;
 namespace RPG::Client { class RogueTalentUnlockData; }
 
-#define RPG_CLIENT_ROGUETALENTDATAITEM___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA23910)
-#define RPG_CLIENT_ROGUETALENTDATAITEM___C__DISPLAYCLASS5_0__UPDATESRVDATA_B__0_OFFSET UNITYSDK_OFFSET(0xEA24250)
+#define RPG_CLIENT_ROGUETALENTDATAITEM___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF3E0AA0)
+#define RPG_CLIENT_ROGUETALENTDATAITEM___C__DISPLAYCLASS5_0__UPDATESRVDATA_B__0_OFFSET UNITYSDK_OFFSET(0xF3E13E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTalentDataItem___c__DisplayClass5_0_TypeDefinitionIndex = 69417;
+	inline static constexpr unsigned int RogueTalentDataItem___c__DisplayClass5_0_TypeDefinitionIndex = 70618;
 
 	class RogueTalentDataItem___c__DisplayClass5_0 : public ::System::Object
 	{

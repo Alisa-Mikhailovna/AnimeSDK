@@ -7,12 +7,12 @@ namespace RPG::GameCore { class PassiveUnitEffectTypeMatchFactorConfig; }
 namespace RPG::GameCore { class RogueMagicPowerConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ROGUEMAGICPOWERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC1EAB0)
-#define RPG_GAMECORE_ROGUEMAGICPOWERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC1E880)
+#define RPG_GAMECORE_ROGUEMAGICPOWERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC5C50)
+#define RPG_GAMECORE_ROGUEMAGICPOWERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAC5A20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicPowerConfig_TypeDefinitionIndex = 18097;
+	inline static constexpr unsigned int RogueMagicPowerConfig_TypeDefinitionIndex = 18717;
 
 	class RogueMagicPowerConfig : public ::RPG::GameCore::JsonConfig
 	{

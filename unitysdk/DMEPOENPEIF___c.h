@@ -4,18 +4,18 @@
 class DMEPOENPEIF;
 namespace System { class Object; }
 
-#define DMEPOENPEIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4C7A40)
-#define DMEPOENPEIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C7A80)
-#define DMEPOENPEIF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F4C7A90)
+#define DMEPOENPEIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20396810)
+#define DMEPOENPEIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20396850)
+#define DMEPOENPEIF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20396860)
 
-inline static constexpr unsigned int DMEPOENPEIF___c_TypeDefinitionIndex = 30897;
+inline static constexpr unsigned int DMEPOENPEIF___c_TypeDefinitionIndex = 31655;
 
 	class DMEPOENPEIF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39E70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21F70);
 		}
 
 		static ::System::Void _cctor()

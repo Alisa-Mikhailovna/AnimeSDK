@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class SetFuncBtn; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETFUNCBTN_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC68E0)
-#define RPG_GAMECORE_SETFUNCBTN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC68F0)
-#define RPG_GAMECORE_SETFUNCBTN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC68B0)
+#define RPG_GAMECORE_SETFUNCBTN_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB6DF30)
+#define RPG_GAMECORE_SETFUNCBTN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB6DF40)
+#define RPG_GAMECORE_SETFUNCBTN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB6DF00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetFuncBtn_TypeDefinitionIndex = 22008;
+	inline static constexpr unsigned int SetFuncBtn_TypeDefinitionIndex = 22655;
 
 	class SetFuncBtn : public ::RPG::GameCore::TaskConfig
 	{

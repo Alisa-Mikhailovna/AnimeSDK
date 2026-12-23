@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/BossTransitionReason.h"
 #include "unitysdk/System/Object.h"
 
-#define APOCIBEFCEJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA2E1C0)
+#define APOCIBEFCEJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E879FF0)
 
-inline static constexpr unsigned int APOCIBEFCEJ_TypeDefinitionIndex = 43350;
+inline static constexpr unsigned int APOCIBEFCEJ_TypeDefinitionIndex = 43998;
 
 	class APOCIBEFCEJ : public ::System::Object
 	{

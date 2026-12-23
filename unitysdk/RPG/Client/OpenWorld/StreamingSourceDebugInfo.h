@@ -6,15 +6,15 @@
 class APLEMBNFLAA;
 namespace System { class String; }
 
-#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0xE4A4160)
-#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE4A4150)
-#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_EDFJBMNKAHA_OFFSET UNITYSDK_OFFSET(0xE4A3C80)
-#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_HEJIJGENIFL_OFFSET UNITYSDK_OFFSET(0xE4A3EC0)
-#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_UPDATEINFO_OFFSET UNITYSDK_OFFSET(0xE4A3A50)
+#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE5AE20)
+#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEE5AE10)
+#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_EDFJBMNKAHA_OFFSET UNITYSDK_OFFSET(0xEE5A940)
+#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_HEJIJGENIFL_OFFSET UNITYSDK_OFFSET(0xEE5AB80)
+#define RPG_CLIENT_OPENWORLD_STREAMINGSOURCEDEBUGINFO_UPDATEINFO_OFFSET UNITYSDK_OFFSET(0xEE5A710)
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingSourceDebugInfo_TypeDefinitionIndex = 76080;
+	inline static constexpr unsigned int StreamingSourceDebugInfo_TypeDefinitionIndex = 77312;
 
 	class StreamingSourceDebugInfo : public ::UnityEngine::MonoBehaviour
 	{
@@ -25,14 +25,14 @@ namespace RPG::Client::OpenWorld
 		::System::String* _AttachTargetType; // 0x28
 		::System::String* _AttachTargetInfo; // 0x30
 		::UnityEngine::Vector3 _AttachPosition; // 0x38
-		static ::Il2CppArray<::System::String*>** StaticGet_MMDBIBADGPK()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.Client.OpenWorld", "StreamingSourceDebugInfo")->GetStaticField(0x1BCE0);
-		}
-
 		static ::Il2CppArray<::System::Int32>** StaticGet_DIIOBHMCNMN()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.Client.OpenWorld", "StreamingSourceDebugInfo")->GetStaticField(0x1BCE8);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.Client.OpenWorld", "StreamingSourceDebugInfo")->GetStaticField(0x29060);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_MMDBIBADGPK()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.Client.OpenWorld", "StreamingSourceDebugInfo")->GetStaticField(0x29068);
 		}
 
 		::System::Void _ctor()

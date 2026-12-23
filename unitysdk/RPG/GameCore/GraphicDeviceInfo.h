@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GraphicDeviceInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRAPHICDEVICEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E92C4D0)
-#define RPG_GAMECORE_GRAPHICDEVICEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E92C380)
+#define RPG_GAMECORE_GRAPHICDEVICEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7BCA30)
+#define RPG_GAMECORE_GRAPHICDEVICEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7ACAD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GraphicDeviceInfo_TypeDefinitionIndex = 18432;
+	inline static constexpr unsigned int GraphicDeviceInfo_TypeDefinitionIndex = 19052;
 
 	class GraphicDeviceInfo : public ::RPG::GameCore::JsonConfig
 	{

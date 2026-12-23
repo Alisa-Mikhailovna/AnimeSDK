@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchDataViewUISelectEnter; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JFDBBEDHDFK_CTOR_OFFSET UNITYSDK_OFFSET(0xB98FFB0)
-#define JFDBBEDHDFK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB990000)
+#define JFDBBEDHDFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC073BF0)
+#define JFDBBEDHDFK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC073C40)
 
-inline static constexpr unsigned int JFDBBEDHDFK_TypeDefinitionIndex = 60529;
+inline static constexpr unsigned int JFDBBEDHDFK_TypeDefinitionIndex = 61665;
 
 	class JFDBBEDHDFK
 	{

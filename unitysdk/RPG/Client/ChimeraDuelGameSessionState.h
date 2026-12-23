@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraDuelGameSessionState_TypeDefinitionIndex = 64743;
+	inline static constexpr unsigned int ChimeraDuelGameSessionState_TypeDefinitionIndex = 65927;
 
 	enum class ChimeraDuelGameSessionState : ::System::Int32
 	{

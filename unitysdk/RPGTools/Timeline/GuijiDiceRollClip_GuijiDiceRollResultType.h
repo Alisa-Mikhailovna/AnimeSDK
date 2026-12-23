@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int GuijiDiceRollClip_GuijiDiceRollResultType_TypeDefinitionIndex = 49164;
+	inline static constexpr unsigned int GuijiDiceRollClip_GuijiDiceRollResultType_TypeDefinitionIndex = 50021;
 
 	enum class GuijiDiceRollClip_GuijiDiceRollResultType : ::System::Int32
 	{

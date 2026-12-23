@@ -5,8 +5,8 @@ namespace System::Xml { class IDtdParserAdapter; }
 namespace System::Xml::Schema { class DtdValidator_NamespaceManager; }
 namespace System::Xml::Schema { class SchemaAttDef; }
 
-#define SYSTEM_XML_SCHEMA_DTDVALIDATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x2016DED0)
-#define SYSTEM_XML_SCHEMA_DTDVALIDATOR_SETDEFAULTTYPEDVALUE_OFFSET UNITYSDK_OFFSET(0x2014A280)
+#define SYSTEM_XML_SCHEMA_DTDVALIDATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x210694E0)
+#define SYSTEM_XML_SCHEMA_DTDVALIDATOR_SETDEFAULTTYPEDVALUE_OFFSET UNITYSDK_OFFSET(0x21045780)
 
 namespace System::Xml::Schema
 {
@@ -17,7 +17,7 @@ namespace System::Xml::Schema
 	public:
 		static ::System::Xml::Schema::DtdValidator_NamespaceManager** StaticGet_namespaceManager()
 		{
-			return (::System::Xml::Schema::DtdValidator_NamespaceManager**)UnitySDK::FromName("System.Xml.Schema", "DtdValidator")->GetStaticField(0x2D4F0);
+			return (::System::Xml::Schema::DtdValidator_NamespaceManager**)UnitySDK::FromName("System.Xml.Schema", "DtdValidator")->GetStaticField(0x2F170);
 		}
 
 		static ::System::Void _cctor()

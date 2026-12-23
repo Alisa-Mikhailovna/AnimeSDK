@@ -4,11 +4,11 @@ namespace RPG::GameCore { class AdvEnableButtons; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CFHCHGFFPIE_CMMJFAELBKE_OFFSET UNITYSDK_OFFSET(0xD5F8C40)
-#define CFHCHGFFPIE_CTOR_OFFSET UNITYSDK_OFFSET(0xD5F8C10)
-#define CFHCHGFFPIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5F8DE0)
+#define CFHCHGFFPIE_CMMJFAELBKE_OFFSET UNITYSDK_OFFSET(0xDFE5A90)
+#define CFHCHGFFPIE_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE5A60)
+#define CFHCHGFFPIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDFE5C30)
 
-inline static constexpr unsigned int CFHCHGFFPIE_TypeDefinitionIndex = 53457;
+inline static constexpr unsigned int CFHCHGFFPIE_TypeDefinitionIndex = 54570;
 
 	class CFHCHGFFPIE
 	{

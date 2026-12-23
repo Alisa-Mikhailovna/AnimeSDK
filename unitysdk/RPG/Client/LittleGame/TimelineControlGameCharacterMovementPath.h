@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 class HPCKCJDCNFM;
 
-#define RPG_CLIENT_LITTLEGAME_TIMELINECONTROLGAMECHARACTERMOVEMENTPATH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCF00)
+#define RPG_CLIENT_LITTLEGAME_TIMELINECONTROLGAMECHARACTERMOVEMENTPATH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA27480)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TimelineControlGameCharacterMovementPath_TypeDefinitionIndex = 43465;
+	inline static constexpr unsigned int TimelineControlGameCharacterMovementPath_TypeDefinitionIndex = 44113;
 
 	class TimelineControlGameCharacterMovementPath : public ::System::Object
 	{

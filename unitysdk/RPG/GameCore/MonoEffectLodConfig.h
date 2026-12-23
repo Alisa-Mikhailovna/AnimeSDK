@@ -7,12 +7,12 @@ namespace RPG::GameCore { class MonoEffectLodDetail; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_MONOEFFECTLODCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB5F60)
-#define RPG_GAMECORE_MONOEFFECTLODCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB5E60)
+#define RPG_GAMECORE_MONOEFFECTLODCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F960510)
+#define RPG_GAMECORE_MONOEFFECTLODCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F960410)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonoEffectLodConfig_TypeDefinitionIndex = 19293;
+	inline static constexpr unsigned int MonoEffectLodConfig_TypeDefinitionIndex = 19920;
 
 	class MonoEffectLodConfig : public ::RPG::GameCore::JsonConfig
 	{

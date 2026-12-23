@@ -3,10 +3,10 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define IALALIPNFPM_CTOR_OFFSET UNITYSDK_OFFSET(0x16DC1C20)
-#define IALALIPNFPM_GET_MESSAGE_OFFSET UNITYSDK_OFFSET(0x16DC1C90)
+#define IALALIPNFPM_CTOR_OFFSET UNITYSDK_OFFSET(0x17904C30)
+#define IALALIPNFPM_GET_MESSAGE_OFFSET UNITYSDK_OFFSET(0x17904CA0)
 
-inline static constexpr unsigned int IALALIPNFPM_TypeDefinitionIndex = 51093;
+inline static constexpr unsigned int IALALIPNFPM_TypeDefinitionIndex = 52172;
 
 	class IALALIPNFPM : public ::System::Exception
 	{

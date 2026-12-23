@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LogSamplerType_TypeDefinitionIndex = 57306;
+	inline static constexpr unsigned int LogSamplerType_TypeDefinitionIndex = 58436;
 
 	enum class LogSamplerType : ::System::Int32
 	{

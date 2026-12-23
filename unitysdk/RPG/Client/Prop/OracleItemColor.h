@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OracleItemColor_TypeDefinitionIndex = 81464;
+	inline static constexpr unsigned int OracleItemColor_TypeDefinitionIndex = 83369;
 
 	enum class OracleItemColor : ::System::Int32
 	{

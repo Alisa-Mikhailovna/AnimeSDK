@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::CakeRace
 {
-	inline static constexpr unsigned int CakeRaceCommandQueueType_TypeDefinitionIndex = 80900;
+	inline static constexpr unsigned int CakeRaceCommandQueueType_TypeDefinitionIndex = 82481;
 
 	enum class CakeRaceCommandQueueType : ::System::Int32
 	{

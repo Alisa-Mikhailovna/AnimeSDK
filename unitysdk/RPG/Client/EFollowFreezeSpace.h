@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EFollowFreezeSpace_TypeDefinitionIndex = 70370;
+	inline static constexpr unsigned int EFollowFreezeSpace_TypeDefinitionIndex = 71572;
 
 	enum class EFollowFreezeSpace : ::System::Int32
 	{

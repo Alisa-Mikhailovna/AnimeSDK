@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIPartialBlur_ShapeType_TypeDefinitionIndex = 75204;
+	inline static constexpr unsigned int UIPartialBlur_ShapeType_TypeDefinitionIndex = 76436;
 
 	enum class UIPartialBlur_ShapeType : ::System::Int32
 	{

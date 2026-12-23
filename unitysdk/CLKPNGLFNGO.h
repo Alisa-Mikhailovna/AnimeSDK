@@ -4,10 +4,10 @@
 class BIDINAPIGNA;
 namespace RPG::GameCore { class ChimeraDuelAttackJumpTextNode; }
 
-#define CLKPNGLFNGO_CTOR_OFFSET UNITYSDK_OFFSET(0xE3598A0)
-#define CLKPNGLFNGO_DCAICGJHLPP_OFFSET UNITYSDK_OFFSET(0xE3598B0)
+#define CLKPNGLFNGO_CTOR_OFFSET UNITYSDK_OFFSET(0xED61B30)
+#define CLKPNGLFNGO_DCAICGJHLPP_OFFSET UNITYSDK_OFFSET(0xED61B40)
 
-inline static constexpr unsigned int CLKPNGLFNGO_TypeDefinitionIndex = 80361;
+inline static constexpr unsigned int CLKPNGLFNGO_TypeDefinitionIndex = 81942;
 
 	class CLKPNGLFNGO : public ::HMDKMIJLJFH
 	{

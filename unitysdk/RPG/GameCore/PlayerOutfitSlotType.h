@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerOutfitSlotType_TypeDefinitionIndex = 10595;
+	inline static constexpr unsigned int PlayerOutfitSlotType_TypeDefinitionIndex = 10886;
 
 	enum class PlayerOutfitSlotType : ::System::Int32
 	{

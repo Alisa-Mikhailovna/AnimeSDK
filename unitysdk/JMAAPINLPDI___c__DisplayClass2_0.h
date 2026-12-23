@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class KAKADGHNMFK;
 
-#define JMAAPINLPDI___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA83300)
-#define JMAAPINLPDI___C__DISPLAYCLASS2_0__SELECTTARGET_B__0_OFFSET UNITYSDK_OFFSET(0xBA83310)
+#define JMAAPINLPDI___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1733E0)
+#define JMAAPINLPDI___C__DISPLAYCLASS2_0__SELECTTARGET_B__0_OFFSET UNITYSDK_OFFSET(0xC1733F0)
 
-inline static constexpr unsigned int JMAAPINLPDI___c__DisplayClass2_0_TypeDefinitionIndex = 80282;
+inline static constexpr unsigned int JMAAPINLPDI___c__DisplayClass2_0_TypeDefinitionIndex = 81863;
 
 	class JMAAPINLPDI___c__DisplayClass2_0 : public ::System::Object
 	{

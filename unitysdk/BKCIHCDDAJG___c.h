@@ -5,23 +5,23 @@ class HCLLCONFADM;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define BKCIHCDDAJG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC103B20)
-#define BKCIHCDDAJG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC103B60)
-#define BKCIHCDDAJG___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xC103B70)
+#define BKCIHCDDAJG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC814E10)
+#define BKCIHCDDAJG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC814E50)
+#define BKCIHCDDAJG___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xC814E60)
 
-inline static constexpr unsigned int BKCIHCDDAJG___c_TypeDefinitionIndex = 83562;
+inline static constexpr unsigned int BKCIHCDDAJG___c_TypeDefinitionIndex = 85489;
 
 	class BKCIHCDDAJG___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DBB0);
-		}
-
 		static ::System::Comparison_1<::HCLLCONFADM*>** StaticGet___9__0_0()
 		{
-			return (::System::Comparison_1<::HCLLCONFADM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DBB8);
+			return (::System::Comparison_1<::HCLLCONFADM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FBF0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FBF8);
 		}
 
 		static ::System::Void _cctor()

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphSetSingleTargetUniqueName; }
 namespace RPG::GameCore { class PhotoGraphSetUniqueNameConfig; }
 
-#define RPG_GAMECORE_PHOTOGRAPHSETUNIQUENAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2B9C0)
-#define RPG_GAMECORE_PHOTOGRAPHSETUNIQUENAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2AC70)
+#define RPG_GAMECORE_PHOTOGRAPHSETUNIQUENAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D5FA0)
+#define RPG_GAMECORE_PHOTOGRAPHSETUNIQUENAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D5EB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphSetUniqueNameConfig_TypeDefinitionIndex = 22015;
+	inline static constexpr unsigned int PhotoGraphSetUniqueNameConfig_TypeDefinitionIndex = 22662;
 
 	class PhotoGraphSetUniqueNameConfig : public ::RPG::GameCore::JsonConfig
 	{

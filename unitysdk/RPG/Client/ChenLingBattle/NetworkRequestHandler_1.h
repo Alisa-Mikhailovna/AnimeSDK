@@ -5,7 +5,7 @@ namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int NetworkRequestHandler_1_TypeDefinitionIndex = 78571;
+	inline static constexpr unsigned int NetworkRequestHandler_1_TypeDefinitionIndex = 79816;
 
 	template <typename T>
 	class NetworkRequestHandler_1 : public ::System::Object

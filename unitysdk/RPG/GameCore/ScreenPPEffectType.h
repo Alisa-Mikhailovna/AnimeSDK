@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ScreenPPEffectType_TypeDefinitionIndex = 25260;
+	inline static constexpr unsigned int ScreenPPEffectType_TypeDefinitionIndex = 25917;
 
 	enum class ScreenPPEffectType : ::System::Int32
 	{

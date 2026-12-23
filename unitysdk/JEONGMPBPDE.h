@@ -5,18 +5,18 @@ class JHOLLBGPLAE;
 namespace RPG::Client { class ChenLingFesGameInstance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JEONGMPBPDE_BLBGBLLHDAB_OFFSET UNITYSDK_OFFSET(0xB98B850)
-#define JEONGMPBPDE_CLEJNNGJGLO_OFFSET UNITYSDK_OFFSET(0xB98B720)
-#define JEONGMPBPDE_CTOR_OFFSET UNITYSDK_OFFSET(0xB98B3A0)
-#define JEONGMPBPDE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB98B3B0)
+#define JEONGMPBPDE_BLBGBLLHDAB_OFFSET UNITYSDK_OFFSET(0xC06F440)
+#define JEONGMPBPDE_CLEJNNGJGLO_OFFSET UNITYSDK_OFFSET(0xC06F310)
+#define JEONGMPBPDE_CTOR_OFFSET UNITYSDK_OFFSET(0xC06EF90)
+#define JEONGMPBPDE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC06EFA0)
 
-inline static constexpr unsigned int JEONGMPBPDE_TypeDefinitionIndex = 53788;
+inline static constexpr unsigned int JEONGMPBPDE_TypeDefinitionIndex = 54916;
 
 	class JEONGMPBPDE : public ::CMMNJAMJJCN
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x28
-		::JHOLLBGPLAE* IGHAHBNLIJA; // 0x30
+		::JHOLLBGPLAE* IGHAHBNLIJA; // 0x28
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::JHOLLBGPLAE* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::JHOLLBGPLAE*))((::PBYTE)hIl2Cpp + JEONGMPBPDE_CTOR_OFFSET))(this, a1, a2);

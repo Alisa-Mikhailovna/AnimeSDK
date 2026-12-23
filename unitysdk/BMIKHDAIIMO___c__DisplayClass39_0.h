@@ -5,17 +5,17 @@ class BMIKHDAIIMO;
 namespace RPG::Client::OpenWorld { class StreamingItemData; }
 namespace UnityEngine { class GameObject; }
 
-#define BMIKHDAIIMO___C__DISPLAYCLASS39_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC73B280)
-#define BMIKHDAIIMO___C__DISPLAYCLASS39_0___INITINSTOBJ_B__0_OFFSET UNITYSDK_OFFSET(0xC73B290)
+#define BMIKHDAIIMO___C__DISPLAYCLASS39_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE1E930)
+#define BMIKHDAIIMO___C__DISPLAYCLASS39_0___INITINSTOBJ_B__0_OFFSET UNITYSDK_OFFSET(0xCE248C0)
 
-inline static constexpr unsigned int BMIKHDAIIMO___c__DisplayClass39_0_TypeDefinitionIndex = 76005;
+inline static constexpr unsigned int BMIKHDAIIMO___c__DisplayClass39_0_TypeDefinitionIndex = 77237;
 
 	class BMIKHDAIIMO___c__DisplayClass39_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::OpenWorld::StreamingItemData* renderItem; // 0x10
-		::UnityEngine::GameObject* instObject; // 0x18
-		::BMIKHDAIIMO* __4__this; // 0x20
+		::UnityEngine::GameObject* instObject; // 0x10
+		::BMIKHDAIIMO* __4__this; // 0x18
+		::RPG::Client::OpenWorld::StreamingItemData* renderItem; // 0x20
 		::System::Boolean isLoadedBySync; // 0x28
 		::System::Void _ctor()
 		{

@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/Prop/JigsawItemDirection.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PROP_JIGSAWITEMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE766E50)
+#define RPG_CLIENT_PROP_JIGSAWITEMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF11CE10)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int JigsawItemData_TypeDefinitionIndex = 81382;
+	inline static constexpr unsigned int JigsawItemData_TypeDefinitionIndex = 83287;
 
 	class JigsawItemData : public ::System::Object
 	{

@@ -10,26 +10,26 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::IO { class TextReader; }
 
-#define SPINE_ATLAS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF4B990)
-#define SPINE_ATLAS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF4B890)
-#define SPINE_ATLAS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FF4D330)
-#define SPINE_ATLAS_FINDREGION_OFFSET UNITYSDK_OFFSET(0x1FF4D1D0)
-#define SPINE_ATLAS_FLIPV_OFFSET UNITYSDK_OFFSET(0x1FF4D140)
-#define SPINE_ATLAS_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1FF4B790)
-#define SPINE_ATLAS_GET_PAGES_OFFSET UNITYSDK_OFFSET(0x1FF4B880)
-#define SPINE_ATLAS_GET_REGIONS_OFFSET UNITYSDK_OFFSET(0x1FF4B870)
-#define SPINE_ATLAS_READENTRY_OFFSET UNITYSDK_OFFSET(0x1FF4CE90)
-#define SPINE_ATLAS_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1FF4B800)
+#define SPINE_ATLAS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20E46190)
+#define SPINE_ATLAS_CTOR_OFFSET UNITYSDK_OFFSET(0x20E46090)
+#define SPINE_ATLAS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x20E47B40)
+#define SPINE_ATLAS_FINDREGION_OFFSET UNITYSDK_OFFSET(0x20E479E0)
+#define SPINE_ATLAS_FLIPV_OFFSET UNITYSDK_OFFSET(0x20E47950)
+#define SPINE_ATLAS_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x20E45F90)
+#define SPINE_ATLAS_GET_PAGES_OFFSET UNITYSDK_OFFSET(0x20E46080)
+#define SPINE_ATLAS_GET_REGIONS_OFFSET UNITYSDK_OFFSET(0x20E46070)
+#define SPINE_ATLAS_READENTRY_OFFSET UNITYSDK_OFFSET(0x20E476A0)
+#define SPINE_ATLAS_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x20E46000)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Atlas_TypeDefinitionIndex = 40570;
+	inline static constexpr unsigned int Atlas_TypeDefinitionIndex = 41229;
 
 	class Atlas : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::Spine::AtlasPage*>* pages; // 0x10
-		::Spine::TextureLoader* textureLoader; // 0x18
+		::Spine::TextureLoader* textureLoader; // 0x10
+		::System::Collections::Generic::List_1<::Spine::AtlasPage*>* pages; // 0x18
 		::System::Collections::Generic::List_1<::Spine::AtlasRegion*>* regions; // 0x20
 		::System::Void _ctor(::System::Collections::Generic::List_1<::Spine::AtlasPage*>* a1, ::System::Collections::Generic::List_1<::Spine::AtlasRegion*>* a2)
 		{

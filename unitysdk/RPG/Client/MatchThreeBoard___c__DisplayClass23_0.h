@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDFD7590)
-#define RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS23_0__DOSWITCHPIECE_B__0_OFFSET UNITYSDK_OFFSET(0xDFE0EA0)
+#define RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE998C10)
+#define RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS23_0__DOSWITCHPIECE_B__0_OFFSET UNITYSDK_OFFSET(0xE9A2820)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeBoard___c__DisplayClass23_0_TypeDefinitionIndex = 67838;
+	inline static constexpr unsigned int MatchThreeBoard___c__DisplayClass23_0_TypeDefinitionIndex = 69030;
 
 	class MatchThreeBoard___c__DisplayClass23_0 : public ::System::Object
 	{

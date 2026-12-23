@@ -3,7 +3,7 @@
 #include "unitysdk/GAOJJMLMFHI.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int FMJDAJGMDNL_TypeDefinitionIndex = 50601;
+inline static constexpr unsigned int FMJDAJGMDNL_TypeDefinitionIndex = 51458;
 
 	class FMJDAJGMDNL : public ::System::Object
 	{

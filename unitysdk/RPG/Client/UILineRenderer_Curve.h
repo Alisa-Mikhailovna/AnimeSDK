@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UILineRenderer_Curve_TypeDefinitionIndex = 74774;
+	inline static constexpr unsigned int UILineRenderer_Curve_TypeDefinitionIndex = 75995;
 
 	struct alignas(4) UILineRenderer_Curve
 	{

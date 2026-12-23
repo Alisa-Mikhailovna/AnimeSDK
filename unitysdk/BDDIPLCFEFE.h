@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ST_ByCompareVariableFloat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BDDIPLCFEFE_CTOR_OFFSET UNITYSDK_OFFSET(0x170B93E0)
-#define BDDIPLCFEFE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170B9410)
+#define BDDIPLCFEFE_CTOR_OFFSET UNITYSDK_OFFSET(0xBB23920)
+#define BDDIPLCFEFE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB23950)
 
-inline static constexpr unsigned int BDDIPLCFEFE_TypeDefinitionIndex = 53288;
+inline static constexpr unsigned int BDDIPLCFEFE_TypeDefinitionIndex = 54401;
 
 	class BDDIPLCFEFE
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CombatPowerSource_TypeDefinitionIndex = 60315;
+	inline static constexpr unsigned int CombatPowerSource_TypeDefinitionIndex = 61451;
 
 	enum class CombatPowerSource : ::System::Int32
 	{

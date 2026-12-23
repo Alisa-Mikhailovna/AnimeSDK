@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AlleyOrderStatus_TypeDefinitionIndex = 63672;
+	inline static constexpr unsigned int AlleyOrderStatus_TypeDefinitionIndex = 64849;
 
 	enum class AlleyOrderStatus : ::System::Int32
 	{

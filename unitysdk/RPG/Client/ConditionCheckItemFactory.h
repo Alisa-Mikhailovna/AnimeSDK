@@ -5,11 +5,11 @@
 class DJBLFPJDAHG;
 namespace System { class Object; }
 
-#define RPG_CLIENT_CONDITIONCHECKITEMFACTORY_CREATECONDITIONCHECKITEM_OFFSET UNITYSDK_OFFSET(0xD52C2F0)
+#define RPG_CLIENT_CONDITIONCHECKITEMFACTORY_CREATECONDITIONCHECKITEM_OFFSET UNITYSDK_OFFSET(0xDE6D460)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ConditionCheckItemFactory_TypeDefinitionIndex = 61178;
+	inline static constexpr unsigned int ConditionCheckItemFactory_TypeDefinitionIndex = 62315;
 
 	class ConditionCheckItemFactory : public ::System::Object
 	{

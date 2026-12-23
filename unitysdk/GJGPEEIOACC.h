@@ -3,15 +3,15 @@
 #include "unitysdk/RPG/Client/LittleGame/ChenLingFes/ChenLingFesJoyStickState.h"
 #include "unitysdk/System/Object.h"
 
-#define GJGPEEIOACC_CTOR_OFFSET UNITYSDK_OFFSET(0x169A4A50)
+#define GJGPEEIOACC_CTOR_OFFSET UNITYSDK_OFFSET(0x174FE6A0)
 
-inline static constexpr unsigned int GJGPEEIOACC_TypeDefinitionIndex = 84062;
+inline static constexpr unsigned int GJGPEEIOACC_TypeDefinitionIndex = 86722;
 
 	class GJGPEEIOACC : public ::System::Object
 	{
 	public:
-		::RPG::Client::LittleGame::ChenLingFes::ChenLingFesJoyStickState GAMKDICCNGG; // 0x10
-		::RPG::Client::LittleGame::ChenLingFes::ChenLingFesJoyStickState CGDIHAOAKDC; // 0x14
+		::RPG::Client::LittleGame::ChenLingFes::ChenLingFesJoyStickState CGDIHAOAKDC; // 0x10
+		::RPG::Client::LittleGame::ChenLingFes::ChenLingFesJoyStickState GAMKDICCNGG; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GJGPEEIOACC_CTOR_OFFSET))(this);

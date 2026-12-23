@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ElfGame; }
 
-#define HOAKIBHGHLJ___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D4AA60)
-#define HOAKIBHGHLJ___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x16D4AB20)
+#define HOAKIBHGHLJ___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1788BAA0)
+#define HOAKIBHGHLJ___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1788BB60)
 
-inline static constexpr unsigned int HOAKIBHGHLJ___c__DisplayClass2_0_TypeDefinitionIndex = 59334;
+inline static constexpr unsigned int HOAKIBHGHLJ___c__DisplayClass2_0_TypeDefinitionIndex = 60468;
 
 	class HOAKIBHGHLJ___c__DisplayClass2_0 : public ::System::Object
 	{

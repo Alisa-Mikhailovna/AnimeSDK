@@ -14,55 +14,55 @@ namespace UnityEngine { class MonoBehaviour; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::Rendering { class CRPVirtualCamera; }
 
-#define HAJLCBHPACI_ADLPFIHHJPM_OFFSET UNITYSDK_OFFSET(0x16B05320)
-#define HAJLCBHPACI_BKGHMFCOFPA_OFFSET UNITYSDK_OFFSET(0x16B041B0)
-#define HAJLCBHPACI_COOGLDNKAIO_OFFSET UNITYSDK_OFFSET(0x16B046F0)
-#define HAJLCBHPACI_CTOR_OFFSET UNITYSDK_OFFSET(0x16B053D0)
-#define HAJLCBHPACI_DDGAJAANKFA_OFFSET UNITYSDK_OFFSET(0x16B04B00)
-#define HAJLCBHPACI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B04740)
-#define HAJLCBHPACI_GDHLIMDHFOL_OFFSET UNITYSDK_OFFSET(0x16B04B60)
-#define HAJLCBHPACI_HKCMEKODBHM_OFFSET UNITYSDK_OFFSET(0x16B04CA0)
-#define HAJLCBHPACI_HNDDPHCMEEL_OFFSET UNITYSDK_OFFSET(0x16B05190)
-#define HAJLCBHPACI_HPNDIIPEFLJ_OFFSET UNITYSDK_OFFSET(0x16B02B90)
-#define HAJLCBHPACI_IAMMNDNCHKE_OFFSET UNITYSDK_OFFSET(0x16B04C00)
-#define HAJLCBHPACI_IEDHLHHLOOJ_OFFSET UNITYSDK_OFFSET(0x16B04EA0)
-#define HAJLCBHPACI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x16B02BE0)
-#define HAJLCBHPACI_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16B04620)
-#define HAJLCBHPACI_LNDCKCLNKHO_OFFSET UNITYSDK_OFFSET(0x16B03D70)
-#define HAJLCBHPACI_LPDPKOOEHFE_OFFSET UNITYSDK_OFFSET(0x16B04DA0)
-#define HAJLCBHPACI_NIOJLAEEMLG_OFFSET UNITYSDK_OFFSET(0x16B02C40)
-#define HAJLCBHPACI_PJCJEAJNPBE_OFFSET UNITYSDK_OFFSET(0x16B03CC0)
+#define HAJLCBHPACI_ADLPFIHHJPM_OFFSET UNITYSDK_OFFSET(0x1762E8F0)
+#define HAJLCBHPACI_BKGHMFCOFPA_OFFSET UNITYSDK_OFFSET(0x1762D760)
+#define HAJLCBHPACI_COOGLDNKAIO_OFFSET UNITYSDK_OFFSET(0x1762DCA0)
+#define HAJLCBHPACI_CTOR_OFFSET UNITYSDK_OFFSET(0x1762E9A0)
+#define HAJLCBHPACI_DDGAJAANKFA_OFFSET UNITYSDK_OFFSET(0x1762E0C0)
+#define HAJLCBHPACI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1762DCF0)
+#define HAJLCBHPACI_GDHLIMDHFOL_OFFSET UNITYSDK_OFFSET(0x1762E120)
+#define HAJLCBHPACI_HKCMEKODBHM_OFFSET UNITYSDK_OFFSET(0x1762E260)
+#define HAJLCBHPACI_HNDDPHCMEEL_OFFSET UNITYSDK_OFFSET(0x1762E760)
+#define HAJLCBHPACI_HPNDIIPEFLJ_OFFSET UNITYSDK_OFFSET(0x1762C130)
+#define HAJLCBHPACI_IAMMNDNCHKE_OFFSET UNITYSDK_OFFSET(0x1762E1C0)
+#define HAJLCBHPACI_IEDHLHHLOOJ_OFFSET UNITYSDK_OFFSET(0x1762E460)
+#define HAJLCBHPACI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1762C180)
+#define HAJLCBHPACI_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1762DBD0)
+#define HAJLCBHPACI_LNDCKCLNKHO_OFFSET UNITYSDK_OFFSET(0x1762D320)
+#define HAJLCBHPACI_LPDPKOOEHFE_OFFSET UNITYSDK_OFFSET(0x1762E360)
+#define HAJLCBHPACI_NIOJLAEEMLG_OFFSET UNITYSDK_OFFSET(0x1762C1E0)
+#define HAJLCBHPACI_PJCJEAJNPBE_OFFSET UNITYSDK_OFFSET(0x1762D270)
 
-inline static constexpr unsigned int HAJLCBHPACI_TypeDefinitionIndex = 71672;
+inline static constexpr unsigned int HAJLCBHPACI_TypeDefinitionIndex = 72883;
 
 	class HAJLCBHPACI : public ::RPG::Client::BehaviorBase
 	{
 	public:
-		::System::String* AGJDKFLBNLA; // 0x18
+		::UnityEngine::Texture2D* IPFHEKOCABD; // 0x18
 		::UnityEngine::Texture2D* POJMAKPIJHK; // 0x20
-		::UnityEngine::Texture2D* IPFHEKOCABD; // 0x28
+		::System::String* AGJDKFLBNLA; // 0x28
 		::System::String* ALIHAFPMPOA; // 0x30
-		::System::Nullable_1<::System::Single> HBIPIGHGPFH; // 0x38
-		::System::Nullable_1<::UnityEngine::Color> CDGOEKBKLAD; // 0x40
-		::System::Byte _padding0[0xC];
-		::System::Nullable_1<::System::Single> JBHNCHNFGKO; // 0x54
-		::UnityEngine::Vector2 DEAGFGEGGDJ; // 0x5C
-		::System::Nullable_1<::System::Single> IHINAPMNICE; // 0x64
-		::System::Nullable_1<::UnityEngine::Vector2> DIACFBPMAJM; // 0x6C
+		::System::Nullable_1<::UnityEngine::Vector2> DIACFBPMAJM; // 0x38
+		::System::Byte _padding0[0x4];
+		::UnityEngine::Vector2 ANAFLKMMEFJ; // 0x44
+		::System::Nullable_1<::UnityEngine::Vector2> HDNMPNPBOAA; // 0x4C
 		::System::Byte _padding1[0x4];
-		::System::Nullable_1<::System::Boolean> PNEBIBKJMCM; // 0x78
-		::System::Boolean DDFBKOHOIOI; // 0x7A
-		::System::Nullable_1<::System::Boolean> ADINFEHCJCE; // 0x7B
-		::System::Nullable_1<::UnityEngine::Vector2> HDNMPNPBOAA; // 0x80
+		::System::Nullable_1<::UnityEngine::Vector2> BGJBONAALME; // 0x58
 		::System::Byte _padding2[0x4];
-		::UnityEngine::Vector2 ANAFLKMMEFJ; // 0x8C
-		::System::Nullable_1<::System::Single> JGFEBMPNHGE; // 0x94
-		::System::Nullable_1<::System::Single> JFKBDNMFOFL; // 0x9C
-		::System::Nullable_1<::UnityEngine::Vector2> BGJBONAALME; // 0xA4
-		::System::Byte _padding3[0x4];
-		::System::Nullable_1<::UnityEngine::Color> HOEFNNIJLLB; // 0xB0
-		::System::Byte _padding4[0xC];
-		::System::Nullable_1<::UnityEngine::Vector2> KNDJODMHDIA; // 0xC4
+		::System::Nullable_1<::System::Single> HBIPIGHGPFH; // 0x64
+		::System::Nullable_1<::System::Single> JBHNCHNFGKO; // 0x6C
+		::System::Nullable_1<::System::Single> JGFEBMPNHGE; // 0x74
+		::System::Nullable_1<::System::Single> IHINAPMNICE; // 0x7C
+		::System::Nullable_1<::UnityEngine::Color> HOEFNNIJLLB; // 0x84
+		::System::Byte _padding3[0xC];
+		::System::Boolean DDFBKOHOIOI; // 0x98
+		::System::Nullable_1<::System::Boolean> PNEBIBKJMCM; // 0x99
+		::System::Nullable_1<::System::Boolean> ADINFEHCJCE; // 0x9B
+		::UnityEngine::Vector2 DEAGFGEGGDJ; // 0xA0
+		::System::Nullable_1<::UnityEngine::Vector2> KNDJODMHDIA; // 0xA8
+		::System::Byte _padding4[0x4];
+		::System::Nullable_1<::System::Single> JFKBDNMFOFL; // 0xB4
+		::System::Nullable_1<::UnityEngine::Color> CDGOEKBKLAD; // 0xBC
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HAJLCBHPACI_CTOR_OFFSET))(this);

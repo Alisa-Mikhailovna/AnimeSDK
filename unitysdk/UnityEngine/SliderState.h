@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_SLIDERSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x20715E40)
+#define UNITYENGINE_SLIDERSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x2160C0F0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SliderState_TypeDefinitionIndex = 5201;
+	inline static constexpr unsigned int SliderState_TypeDefinitionIndex = 5213;
 
 	class SliderState : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class FMIHMGNLBPN;
 
-#define IDIDNDHOJMI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16E41370)
-#define IDIDNDHOJMI_CTOR_OFFSET UNITYSDK_OFFSET(0x16E414E0)
+#define IDIDNDHOJMI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x179C88E0)
+#define IDIDNDHOJMI_CTOR_OFFSET UNITYSDK_OFFSET(0x179C8A50)
 
-inline static constexpr unsigned int IDIDNDHOJMI_TypeDefinitionIndex = 68443;
+inline static constexpr unsigned int IDIDNDHOJMI_TypeDefinitionIndex = 69635;
 
 	class IDIDNDHOJMI : public ::System::Object
 	{

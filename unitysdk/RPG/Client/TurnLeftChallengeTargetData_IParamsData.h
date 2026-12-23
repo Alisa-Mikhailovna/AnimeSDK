@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TurnLeftChallengeTargetData_IParamsData_TypeDefinitionIndex = 64557;
+	inline static constexpr unsigned int TurnLeftChallengeTargetData_IParamsData_TypeDefinitionIndex = 65739;
 
 	class TurnLeftChallengeTargetData_IParamsData
 	{

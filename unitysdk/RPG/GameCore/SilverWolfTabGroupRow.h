@@ -7,22 +7,22 @@ namespace RPG::GameCore { class ConditionParam; }
 namespace RPG::GameCore { class SilverWolfTabGroupRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SILVERWOLFTABGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFB4C0)
-#define RPG_GAMECORE_SILVERWOLFTABGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECFB1E0)
+#define RPG_GAMECORE_SILVERWOLFTABGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC42E40)
+#define RPG_GAMECORE_SILVERWOLFTABGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC42B60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SilverWolfTabGroupRow_TypeDefinitionIndex = 12416;
+	inline static constexpr unsigned int SilverWolfTabGroupRow_TypeDefinitionIndex = 12781;
 
 	class SilverWolfTabGroupRow : public ::System::Object
 	{
 	public:
 		::System::String* ExploreFigurePath; // 0x10
-		::System::String* IconPath; // 0x18
-		::System::String* RaidFigurePath; // 0x20
-		::Il2CppArray<::RPG::GameCore::ConditionParam*>* Conditions; // 0x28
-		::System::UInt32 ActivityModuleID; // 0x30
-		::System::UInt32 GroupID; // 0x34
+		::Il2CppArray<::RPG::GameCore::ConditionParam*>* Conditions; // 0x18
+		::System::String* IconPath; // 0x20
+		::System::String* RaidFigurePath; // 0x28
+		::System::UInt32 GroupID; // 0x30
+		::System::UInt32 ActivityModuleID; // 0x34
 		::RPG::Client::TextID Name; // 0x38
 		::System::Void _ctor()
 		{

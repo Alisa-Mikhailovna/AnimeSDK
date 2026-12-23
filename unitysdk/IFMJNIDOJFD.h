@@ -3,10 +3,10 @@
 #include "unitysdk/KIEMPKOFMLG.h"
 #include "unitysdk/RPG/Client/LittleGame/Move/MoveState.h"
 
-#define IFMJNIDOJFD_CTOR_OFFSET UNITYSDK_OFFSET(0x16E93ED0)
-#define IFMJNIDOJFD_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0x16E93EC0)
+#define IFMJNIDOJFD_CTOR_OFFSET UNITYSDK_OFFSET(0x17A24190)
+#define IFMJNIDOJFD_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0x17A24180)
 
-inline static constexpr unsigned int IFMJNIDOJFD_TypeDefinitionIndex = 79338;
+inline static constexpr unsigned int IFMJNIDOJFD_TypeDefinitionIndex = 80583;
 
 	class IFMJNIDOJFD : public ::KIEMPKOFMLG
 	{

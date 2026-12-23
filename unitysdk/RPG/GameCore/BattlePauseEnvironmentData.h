@@ -7,12 +7,12 @@ namespace RPG::GameCore { class BattlePauseEnvironmentData; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEPAUSEENVIRONMENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E674400)
-#define RPG_GAMECORE_BATTLEPAUSEENVIRONMENTDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6741B0)
+#define RPG_GAMECORE_BATTLEPAUSEENVIRONMENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F522D80)
+#define RPG_GAMECORE_BATTLEPAUSEENVIRONMENTDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F522B10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattlePauseEnvironmentData_TypeDefinitionIndex = 23223;
+	inline static constexpr unsigned int BattlePauseEnvironmentData_TypeDefinitionIndex = 23871;
 
 	class BattlePauseEnvironmentData : public ::RPG::GameCore::JsonConfig
 	{

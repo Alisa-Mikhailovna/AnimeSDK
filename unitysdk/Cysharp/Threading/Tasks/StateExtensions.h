@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int StateExtensions_TypeDefinitionIndex = 39060;
+	inline static constexpr unsigned int StateExtensions_TypeDefinitionIndex = 39719;
 
 	class StateExtensions : public ::System::Object
 	{

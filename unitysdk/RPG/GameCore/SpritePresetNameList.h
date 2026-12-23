@@ -5,17 +5,17 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SpritePresetNameList; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SPRITEPRESETNAMELIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED13BA0)
-#define RPG_GAMECORE_SPRITEPRESETNAMELIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED13AB0)
+#define RPG_GAMECORE_SPRITEPRESETNAMELIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5B7F0)
+#define RPG_GAMECORE_SPRITEPRESETNAMELIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5B700)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpritePresetNameList_TypeDefinitionIndex = 24881;
+	inline static constexpr unsigned int SpritePresetNameList_TypeDefinitionIndex = 25534;
 
 	class SpritePresetNameList : public ::RPG::GameCore::JsonConfig
 	{
 	public:
-		::Il2CppArray<::System::String*>* NameList; // 0x10
+		::Il2CppArray<::System::String*>* PresetNameList; // 0x10
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SPRITEPRESETNAMELIST_CTOR_OFFSET))(this);

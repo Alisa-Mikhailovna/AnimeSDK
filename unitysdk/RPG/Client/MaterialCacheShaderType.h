@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialCacheShaderType_TypeDefinitionIndex = 71793;
+	inline static constexpr unsigned int MaterialCacheShaderType_TypeDefinitionIndex = 73004;
 
 	enum class MaterialCacheShaderType : ::System::Int32
 	{

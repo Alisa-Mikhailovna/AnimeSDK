@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class FiveDimFloatingSpiritPropSpawnerParam; }
 
-inline static constexpr unsigned int ABLJFELHPOE_TypeDefinitionIndex = 44472;
+inline static constexpr unsigned int ABLJFELHPOE_TypeDefinitionIndex = 45130;
 
 	struct alignas(8) ABLJFELHPOE
 	{

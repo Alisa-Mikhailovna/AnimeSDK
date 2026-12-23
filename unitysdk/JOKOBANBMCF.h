@@ -6,11 +6,11 @@ class PFFMOOLAIHJ;
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JOKOBANBMCF_CLEAR_OFFSET UNITYSDK_OFFSET(0xBAD31C0)
-#define JOKOBANBMCF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD3430)
-#define JOKOBANBMCF_ECNNDACGNBF_OFFSET UNITYSDK_OFFSET(0xBAD32D0)
+#define JOKOBANBMCF_CLEAR_OFFSET UNITYSDK_OFFSET(0xC1C4120)
+#define JOKOBANBMCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C4330)
+#define JOKOBANBMCF_ECNNDACGNBF_OFFSET UNITYSDK_OFFSET(0xC1C4200)
 
-inline static constexpr unsigned int JOKOBANBMCF_TypeDefinitionIndex = 58948;
+inline static constexpr unsigned int JOKOBANBMCF_TypeDefinitionIndex = 60079;
 
 	class JOKOBANBMCF : public ::System::Object
 	{

@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace miHoYoEmotion { class SequenceBakeData_BakeData; }
 
-#define MIHOYOEMOTION_SUBSEQUENCEBAKEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xB720AF0)
-#define MIHOYOEMOTION_SUBSEQUENCEBAKEDATA_GET_BAKEDATA_OFFSET UNITYSDK_OFFSET(0xB720AE0)
-#define MIHOYOEMOTION_SUBSEQUENCEBAKEDATA_SET_BAKEDATA_OFFSET UNITYSDK_OFFSET(0xB720AD0)
+#define MIHOYOEMOTION_SUBSEQUENCEBAKEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xBA69A90)
+#define MIHOYOEMOTION_SUBSEQUENCEBAKEDATA_GET_BAKEDATA_OFFSET UNITYSDK_OFFSET(0xBA69A80)
+#define MIHOYOEMOTION_SUBSEQUENCEBAKEDATA_SET_BAKEDATA_OFFSET UNITYSDK_OFFSET(0xBA69A70)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int SubSequenceBakeData_TypeDefinitionIndex = 46997;
+	inline static constexpr unsigned int SubSequenceBakeData_TypeDefinitionIndex = 47826;
 
 	class SubSequenceBakeData : public ::UnityEngine::ScriptableObject
 	{

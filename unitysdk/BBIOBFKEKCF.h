@@ -4,7 +4,7 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityChan { class SpringManager; }
 
-inline static constexpr unsigned int BBIOBFKEKCF_TypeDefinitionIndex = 70413;
+inline static constexpr unsigned int BBIOBFKEKCF_TypeDefinitionIndex = 71615;
 
 	struct alignas(8) BBIOBFKEKCF
 	{

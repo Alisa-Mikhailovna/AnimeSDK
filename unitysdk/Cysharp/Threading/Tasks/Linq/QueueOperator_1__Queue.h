@@ -8,7 +8,7 @@ namespace Cysharp::Threading::Tasks { template <typename T> class IUniTaskAsyncE
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int QueueOperator_1__Queue_TypeDefinitionIndex = 46568;
+	inline static constexpr unsigned int QueueOperator_1__Queue_TypeDefinitionIndex = 47396;
 
 	template <typename T>
 	class QueueOperator_1__Queue : public ::System::Object

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerReturnQuestGroupRow; }
 
-#define RPG_GAMECORE_PLAYERRETURNQUESTGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB543B0)
-#define RPG_GAMECORE_PLAYERRETURNQUESTGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB54290)
+#define RPG_GAMECORE_PLAYERRETURNQUESTGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FE920)
+#define RPG_GAMECORE_PLAYERRETURNQUESTGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9FE800)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerReturnQuestGroupRow_TypeDefinitionIndex = 14684;
+	inline static constexpr unsigned int PlayerReturnQuestGroupRow_TypeDefinitionIndex = 15050;
 
 	class PlayerReturnQuestGroupRow : public ::System::Object
 	{

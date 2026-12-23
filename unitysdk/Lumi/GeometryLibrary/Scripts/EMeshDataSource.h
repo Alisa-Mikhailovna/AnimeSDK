@@ -3,7 +3,7 @@
 
 namespace Lumi::GeometryLibrary::Scripts
 {
-	inline static constexpr unsigned int EMeshDataSource_TypeDefinitionIndex = 48730;
+	inline static constexpr unsigned int EMeshDataSource_TypeDefinitionIndex = 49579;
 
 	enum class EMeshDataSource : ::System::Int32
 	{

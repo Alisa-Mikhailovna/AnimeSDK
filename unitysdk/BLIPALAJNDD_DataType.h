@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BLIPALAJNDD_DataType_TypeDefinitionIndex = 44991;
+inline static constexpr unsigned int BLIPALAJNDD_DataType_TypeDefinitionIndex = 45714;
 
 	enum class BLIPALAJNDD_DataType : ::System::Int32
 	{

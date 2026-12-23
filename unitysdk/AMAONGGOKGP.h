@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Rect.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define AMAONGGOKGP_PHOOLFPABIL_OFFSET UNITYSDK_OFFSET(0x1DA1F600)
+#define AMAONGGOKGP_PHOOLFPABIL_OFFSET UNITYSDK_OFFSET(0x1E864A20)
 
-inline static constexpr unsigned int AMAONGGOKGP_TypeDefinitionIndex = 44573;
+inline static constexpr unsigned int AMAONGGOKGP_TypeDefinitionIndex = 45231;
 
 	class AMAONGGOKGP : public ::System::Object
 	{

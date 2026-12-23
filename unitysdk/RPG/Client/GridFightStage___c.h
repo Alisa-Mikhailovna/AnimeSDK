@@ -9,61 +9,61 @@ namespace RPG::Client { class GridFightStageNode; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC96220)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC96260)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_AFFIXDATALIST_B__107_0_OFFSET UNITYSDK_OFFSET(0xDC963B0)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_AFFIXDATALIST_B__107_1_OFFSET UNITYSDK_OFFSET(0xDC96470)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_CAMPDATALIST_B__109_0_OFFSET UNITYSDK_OFFSET(0xDC96480)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_CAMPDATALIST_B__109_1_OFFSET UNITYSDK_OFFSET(0xDC96620)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_LATESTBATTENODE_B__91_0_OFFSET UNITYSDK_OFFSET(0xDC96270)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_LATESTMONSTERNODE_B__93_0_OFFSET UNITYSDK_OFFSET(0xDC96350)
-#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_PROGRESS_B__97_0_OFFSET UNITYSDK_OFFSET(0xDC96390)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6375D0)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE637610)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_AFFIXDATALIST_B__107_0_OFFSET UNITYSDK_OFFSET(0xE637760)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_AFFIXDATALIST_B__107_1_OFFSET UNITYSDK_OFFSET(0xE637820)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_CAMPDATALIST_B__109_0_OFFSET UNITYSDK_OFFSET(0xE637830)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_CAMPDATALIST_B__109_1_OFFSET UNITYSDK_OFFSET(0xE6379D0)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_LATESTBATTENODE_B__91_0_OFFSET UNITYSDK_OFFSET(0xE637620)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_LATESTMONSTERNODE_B__93_0_OFFSET UNITYSDK_OFFSET(0xE637700)
+#define RPG_CLIENT_GRIDFIGHTSTAGE___C__GET_PROGRESS_B__97_0_OFFSET UNITYSDK_OFFSET(0xE637740)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightStage___c_TypeDefinitionIndex = 66994;
+	inline static constexpr unsigned int GridFightStage___c_TypeDefinitionIndex = 68186;
 
 	class GridFightStage___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>** StaticGet___9__93_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEE20);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightMonsterCampConfig*, ::System::Boolean>** StaticGet___9__109_1()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightMonsterCampConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEE28);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E760);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>** StaticGet___9__97_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEE30);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>** StaticGet___9__107_1()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEE38);
+			return (::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E768);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>** StaticGet___9__91_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEE40);
+			return (::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E770);
 		}
 
-		static ::System::Func_2<::LHNCMINFONJ*, ::RPG::Client::GridFightMonsterCampConfig*>** StaticGet___9__109_0()
+		static ::System::Func_2<::RPG::Client::GridFightMonsterCampConfig*, ::System::Boolean>** StaticGet___9__109_1()
 		{
-			return (::System::Func_2<::LHNCMINFONJ*, ::RPG::Client::GridFightMonsterCampConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEE48);
+			return (::System::Func_2<::RPG::Client::GridFightMonsterCampConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E778);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>** StaticGet___9__107_1()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E780);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>** StaticGet___9__93_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightStageNode*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E788);
 		}
 
 		static ::System::Func_2<::LAAMIAJFOMC*, ::RPG::Client::GridFightMonsterAffixConfig*>** StaticGet___9__107_0()
 		{
-			return (::System::Func_2<::LAAMIAJFOMC*, ::RPG::Client::GridFightMonsterAffixConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEE50);
+			return (::System::Func_2<::LAAMIAJFOMC*, ::RPG::Client::GridFightMonsterAffixConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E790);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::LHNCMINFONJ*, ::RPG::Client::GridFightMonsterCampConfig*>** StaticGet___9__109_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEE58);
+			return (::System::Func_2<::LHNCMINFONJ*, ::RPG::Client::GridFightMonsterCampConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E798);
 		}
 
 		static ::System::Void _cctor()

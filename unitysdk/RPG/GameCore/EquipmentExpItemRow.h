@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EquipmentExpItemRow; }
 
-#define RPG_GAMECORE_EQUIPMENTEXPITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889E70)
-#define RPG_GAMECORE_EQUIPMENTEXPITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E889880)
+#define RPG_GAMECORE_EQUIPMENTEXPITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F71EFA0)
+#define RPG_GAMECORE_EQUIPMENTEXPITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F71E9F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EquipmentExpItemRow_TypeDefinitionIndex = 13318;
+	inline static constexpr unsigned int EquipmentExpItemRow_TypeDefinitionIndex = 13684;
 
 	class EquipmentExpItemRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ExpProvide; // 0x10
-		::System::UInt32 ItemID; // 0x14
+		::System::UInt32 ItemID; // 0x10
+		::System::UInt32 ExpProvide; // 0x14
 		::System::UInt32 CoinCost; // 0x18
 		::System::Void _ctor()
 		{

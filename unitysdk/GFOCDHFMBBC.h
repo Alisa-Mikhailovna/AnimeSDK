@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GFOCDHFMBBC_TypeDefinitionIndex = 28561;
+inline static constexpr unsigned int GFOCDHFMBBC_TypeDefinitionIndex = 29321;
 
 	enum class GFOCDHFMBBC : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		ELNGDMKBHIE = 9108,
-		FAGCDJLHAAE = 9103,
-		AECKJFFELBJ = 9110,
-		GMCIMIMJNKC = 9107,
-		NLNGGABBEEK = 9106,
+		FAGCDJLHAAE = 9106,
+		ELNGDMKBHIE = 9101,
+		NLNGGABBEEK = 9104,
+		AECKJFFELBJ = 9105,
+		GMCIMIMJNKC = 9108,
 	};

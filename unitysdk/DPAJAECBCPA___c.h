@@ -5,20 +5,20 @@
 class DPAJAECBCPA;
 namespace System { class Object; }
 
-#define DPAJAECBCPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4E8B00)
-#define DPAJAECBCPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E8B40)
-#define DPAJAECBCPA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F4E8B50)
-#define DPAJAECBCPA___C___CCTOR_B__33_1_OFFSET UNITYSDK_OFFSET(0x1F4E8B80)
-#define DPAJAECBCPA___C___CCTOR_B__33_2_OFFSET UNITYSDK_OFFSET(0x1F4E8B90)
+#define DPAJAECBCPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203B79A0)
+#define DPAJAECBCPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203B79E0)
+#define DPAJAECBCPA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x203B79F0)
+#define DPAJAECBCPA___C___CCTOR_B__33_1_OFFSET UNITYSDK_OFFSET(0x203B7A20)
+#define DPAJAECBCPA___C___CCTOR_B__33_2_OFFSET UNITYSDK_OFFSET(0x203B7A30)
 
-inline static constexpr unsigned int DPAJAECBCPA___c_TypeDefinitionIndex = 31223;
+inline static constexpr unsigned int DPAJAECBCPA___c_TypeDefinitionIndex = 31981;
 
 	class DPAJAECBCPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F780);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25D40);
 		}
 
 		static ::System::Void _cctor()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class Object; }
 
-#define PJPIEKNGCMC_EQUALS_1_OFFSET UNITYSDK_OFFSET(0xE9A30)
-#define PJPIEKNGCMC_EQUALS_OFFSET UNITYSDK_OFFSET(0xE99B0)
-#define PJPIEKNGCMC_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xE9A40)
+#define PJPIEKNGCMC_EQUALS_1_OFFSET UNITYSDK_OFFSET(0xEDFC0)
+#define PJPIEKNGCMC_EQUALS_OFFSET UNITYSDK_OFFSET(0xEDF40)
+#define PJPIEKNGCMC_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xEDFD0)
 
-inline static constexpr unsigned int PJPIEKNGCMC_TypeDefinitionIndex = 75942;
+inline static constexpr unsigned int PJPIEKNGCMC_TypeDefinitionIndex = 77174;
 
 	struct alignas(4) PJPIEKNGCMC
 	{

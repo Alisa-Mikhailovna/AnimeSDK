@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SoundNotifyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SOUNDNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED03DE0)
-#define RPG_GAMECORE_SOUNDNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED03D10)
+#define RPG_GAMECORE_SOUNDNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4B830)
+#define RPG_GAMECORE_SOUNDNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC4B760)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SoundNotifyConfig_TypeDefinitionIndex = 17123;
+	inline static constexpr unsigned int SoundNotifyConfig_TypeDefinitionIndex = 17738;
 
 	class SoundNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

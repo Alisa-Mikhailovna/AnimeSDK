@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvGameplayTrackNpcInit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OMFNKMOEAEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC824A70)
-#define OMFNKMOEAEJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC824AA0)
+#define OMFNKMOEAEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD026E20)
+#define OMFNKMOEAEJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD026E50)
 
-inline static constexpr unsigned int OMFNKMOEAEJ_TypeDefinitionIndex = 53485;
+inline static constexpr unsigned int OMFNKMOEAEJ_TypeDefinitionIndex = 54598;
 
 	class OMFNKMOEAEJ
 	{

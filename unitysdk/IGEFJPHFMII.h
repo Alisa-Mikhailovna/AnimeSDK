@@ -3,10 +3,10 @@
 #include "unitysdk/LEMPCCICHAA.h"
 namespace System { class String; }
 
-#define IGEFJPHFMII_CTOR_OFFSET UNITYSDK_OFFSET(0x173BAC90)
-#define IGEFJPHFMII_KAJOBJFIAMJ_OFFSET UNITYSDK_OFFSET(0x173BAC20)
+#define IGEFJPHFMII_CTOR_OFFSET UNITYSDK_OFFSET(0xBD6B4F0)
+#define IGEFJPHFMII_KAJOBJFIAMJ_OFFSET UNITYSDK_OFFSET(0xBD6B480)
 
-inline static constexpr unsigned int IGEFJPHFMII_TypeDefinitionIndex = 80304;
+inline static constexpr unsigned int IGEFJPHFMII_TypeDefinitionIndex = 81885;
 
 	class IGEFJPHFMII : public ::LEMPCCICHAA
 	{

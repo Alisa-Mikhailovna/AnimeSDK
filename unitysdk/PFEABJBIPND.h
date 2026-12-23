@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetBattleEventUltraSkillCutin; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PFEABJBIPND_CTOR_OFFSET UNITYSDK_OFFSET(0xCAED400)
-#define PFEABJBIPND_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCAED410)
-#define PFEABJBIPND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAED450)
-#define PFEABJBIPND_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCAED5A0)
-#define PFEABJBIPND_TICK_OFFSET UNITYSDK_OFFSET(0xCAED5F0)
+#define PFEABJBIPND_CTOR_OFFSET UNITYSDK_OFFSET(0xD33E540)
+#define PFEABJBIPND_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD33E550)
+#define PFEABJBIPND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD33E590)
+#define PFEABJBIPND_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD33E6E0)
+#define PFEABJBIPND_TICK_OFFSET UNITYSDK_OFFSET(0xD33E730)
 
-inline static constexpr unsigned int PFEABJBIPND_TypeDefinitionIndex = 56535;
+inline static constexpr unsigned int PFEABJBIPND_TypeDefinitionIndex = 57664;
 
 	class PFEABJBIPND : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetBattleEventUltraSkillCutin* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetBattleEventUltraSkillCutin* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetBattleEventUltraSkillCutin* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetBattleEventUltraSkillCutin*))((::PBYTE)hIl2Cpp + PFEABJBIPND_CTOR_OFFSET))(this, a1, a2);

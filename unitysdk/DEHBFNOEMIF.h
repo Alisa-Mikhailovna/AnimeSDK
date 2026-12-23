@@ -6,11 +6,11 @@ class BEFIOALJIMP;
 namespace RPG::AvatarSystem { class AvatarSkin; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DEHBFNOEMIF_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xF16D8E0)
-#define DEHBFNOEMIF_CTOR_OFFSET UNITYSDK_OFFSET(0xF16D820)
-#define DEHBFNOEMIF_HGLDMFDHEBF_OFFSET UNITYSDK_OFFSET(0xF16DA30)
+#define DEHBFNOEMIF_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xFB9B8D0)
+#define DEHBFNOEMIF_CTOR_OFFSET UNITYSDK_OFFSET(0xFB9B810)
+#define DEHBFNOEMIF_HGLDMFDHEBF_OFFSET UNITYSDK_OFFSET(0xFB9BA20)
 
-inline static constexpr unsigned int DEHBFNOEMIF_TypeDefinitionIndex = 64179;
+inline static constexpr unsigned int DEHBFNOEMIF_TypeDefinitionIndex = 65357;
 
 	class DEHBFNOEMIF : public ::System::Object
 	{

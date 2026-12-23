@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class MNAMIKAHFDM;
 namespace System { class String; }
 
-#define MNAMIKAHFDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E7B40)
-#define MNAMIKAHFDM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3E7A10)
+#define MNAMIKAHFDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F27C880)
+#define MNAMIKAHFDM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F27C750)
 
-inline static constexpr unsigned int MNAMIKAHFDM_TypeDefinitionIndex = 12554;
+inline static constexpr unsigned int MNAMIKAHFDM_TypeDefinitionIndex = 12919;
 
 	class MNAMIKAHFDM : public ::System::Object
 	{

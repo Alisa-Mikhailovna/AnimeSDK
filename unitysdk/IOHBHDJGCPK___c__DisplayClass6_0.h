@@ -7,17 +7,17 @@ class PIGILFCALBA;
 namespace RPG::Client::Promises { class IPromise; }
 namespace RPG::GameCore { class LittleGameLevelConfig; }
 
-#define IOHBHDJGCPK___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB837310)
-#define IOHBHDJGCPK___C__DISPLAYCLASS6_0__RETRYLEVEL_B__0_OFFSET UNITYSDK_OFFSET(0xB837320)
-#define IOHBHDJGCPK___C__DISPLAYCLASS6_0__RETRYLEVEL_B__1_OFFSET UNITYSDK_OFFSET(0xB837400)
+#define IOHBHDJGCPK___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC73F0)
+#define IOHBHDJGCPK___C__DISPLAYCLASS6_0__RETRYLEVEL_B__0_OFFSET UNITYSDK_OFFSET(0xBEC7B00)
+#define IOHBHDJGCPK___C__DISPLAYCLASS6_0__RETRYLEVEL_B__1_OFFSET UNITYSDK_OFFSET(0xBEC7BE0)
 
-inline static constexpr unsigned int IOHBHDJGCPK___c__DisplayClass6_0_TypeDefinitionIndex = 77131;
+inline static constexpr unsigned int IOHBHDJGCPK___c__DisplayClass6_0_TypeDefinitionIndex = 78375;
 
 	class IOHBHDJGCPK___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::IOHBHDJGCPK* __4__this; // 0x10
-		::RPG::GameCore::LittleGameLevelConfig* levelConfig; // 0x18
+		::RPG::GameCore::LittleGameLevelConfig* levelConfig; // 0x10
+		::IOHBHDJGCPK* __4__this; // 0x18
 		::System::UInt32 levelId; // 0x20
 		::System::Void _ctor()
 		{

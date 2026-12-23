@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ACNNPBJEOFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D702F30)
+#define ACNNPBJEOFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E545E30)
 
-inline static constexpr unsigned int ACNNPBJEOFJ_TypeDefinitionIndex = 38097;
+inline static constexpr unsigned int ACNNPBJEOFJ_TypeDefinitionIndex = 38757;
 
 	class ACNNPBJEOFJ : public ::System::Object
 	{
 	public:
-		::System::UInt32 GHMHMKINNEJ; // 0x10
+		::System::Int32 OFKGNDMDFNC; // 0x10
 		::System::Int32 NCMMPGOLMDK; // 0x14
-		::System::Int32 OFKGNDMDFNC; // 0x18
-		::System::Int32 ENBBGHEKIEE; // 0x1C
+		::System::Int32 ENBBGHEKIEE; // 0x18
+		::System::UInt32 GHMHMKINNEJ; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ACNNPBJEOFJ_CTOR_OFFSET))(this);

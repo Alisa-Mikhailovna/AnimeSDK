@@ -3,64 +3,64 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class Int64UserDataTestData; }
 
-#define RPG_CLIENT_INT64USERDATATESTDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD8B7F0)
-#define RPG_CLIENT_INT64USERDATATESTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDD8B7E0)
-#define RPG_CLIENT_INT64USERDATATESTDATA_GETINT64U_OFFSET UNITYSDK_OFFSET(0xDD8B4B0)
-#define RPG_CLIENT_INT64USERDATATESTDATA_GETINT64_OFFSET UNITYSDK_OFFSET(0xDD8B530)
-#define RPG_CLIENT_INT64USERDATATESTDATA_GETUINT64U_OFFSET UNITYSDK_OFFSET(0xDD8B4F0)
-#define RPG_CLIENT_INT64USERDATATESTDATA_GETUINT64_OFFSET UNITYSDK_OFFSET(0xDD8B570)
-#define RPG_CLIENT_INT64USERDATATESTDATA_TOINT64CHECK_OFFSET UNITYSDK_OFFSET(0xDD8B6A0)
-#define RPG_CLIENT_INT64USERDATATESTDATA_TOINT64MAX_OFFSET UNITYSDK_OFFSET(0xDD8B600)
-#define RPG_CLIENT_INT64USERDATATESTDATA_TOINT64MIN_OFFSET UNITYSDK_OFFSET(0xDD8B5B0)
-#define RPG_CLIENT_INT64USERDATATESTDATA_TOINT64_OFFSET UNITYSDK_OFFSET(0xDD8B740)
-#define RPG_CLIENT_INT64USERDATATESTDATA_TOUINT64CHECK_OFFSET UNITYSDK_OFFSET(0xDD8B6F0)
-#define RPG_CLIENT_INT64USERDATATESTDATA_TOUINT64MAX_OFFSET UNITYSDK_OFFSET(0xDD8B650)
-#define RPG_CLIENT_INT64USERDATATESTDATA_TOUINT64_OFFSET UNITYSDK_OFFSET(0xDD8B790)
+#define RPG_CLIENT_INT64USERDATATESTDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xE7307A0)
+#define RPG_CLIENT_INT64USERDATATESTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE730790)
+#define RPG_CLIENT_INT64USERDATATESTDATA_GETINT64U_OFFSET UNITYSDK_OFFSET(0xE730460)
+#define RPG_CLIENT_INT64USERDATATESTDATA_GETINT64_OFFSET UNITYSDK_OFFSET(0xE7304E0)
+#define RPG_CLIENT_INT64USERDATATESTDATA_GETUINT64U_OFFSET UNITYSDK_OFFSET(0xE7304A0)
+#define RPG_CLIENT_INT64USERDATATESTDATA_GETUINT64_OFFSET UNITYSDK_OFFSET(0xE730520)
+#define RPG_CLIENT_INT64USERDATATESTDATA_TOINT64CHECK_OFFSET UNITYSDK_OFFSET(0xE730650)
+#define RPG_CLIENT_INT64USERDATATESTDATA_TOINT64MAX_OFFSET UNITYSDK_OFFSET(0xE7305B0)
+#define RPG_CLIENT_INT64USERDATATESTDATA_TOINT64MIN_OFFSET UNITYSDK_OFFSET(0xE730560)
+#define RPG_CLIENT_INT64USERDATATESTDATA_TOINT64_OFFSET UNITYSDK_OFFSET(0xE7306F0)
+#define RPG_CLIENT_INT64USERDATATESTDATA_TOUINT64CHECK_OFFSET UNITYSDK_OFFSET(0xE7306A0)
+#define RPG_CLIENT_INT64USERDATATESTDATA_TOUINT64MAX_OFFSET UNITYSDK_OFFSET(0xE730600)
+#define RPG_CLIENT_INT64USERDATATESTDATA_TOUINT64_OFFSET UNITYSDK_OFFSET(0xE730740)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Int64UserDataTestData_TypeDefinitionIndex = 71431;
+	inline static constexpr unsigned int Int64UserDataTestData_TypeDefinitionIndex = 72637;
 
 	class Int64UserDataTestData : public ::System::Object
 	{
 	public:
-		::System::UInt64 uint64u; // 0x10
+		::System::Int64 int64; // 0x10
 		::System::Int64 int64u; // 0x18
-		::System::UInt64 uint64; // 0x20
-		::System::Int64 int64; // 0x28
-		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataDiv5()
-		{
-			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x24760);
-		}
-
+		::System::UInt64 uint64u; // 0x20
+		::System::UInt64 uint64; // 0x28
 		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataMul2()
 		{
-			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x24768);
-		}
-
-		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataUnm()
-		{
-			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x24770);
-		}
-
-		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataMax()
-		{
-			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x24778);
+			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x2D080);
 		}
 
 		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataAdd1()
 		{
-			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x24780);
+			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x2D088);
 		}
 
-		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestData()
+		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataUnm()
 		{
-			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x24788);
+			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x2D090);
+		}
+
+		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataMax()
+		{
+			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x2D098);
+		}
+
+		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataDiv5()
+		{
+			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x2D0A0);
 		}
 
 		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestDataMod3()
 		{
-			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x24790);
+			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x2D0A8);
+		}
+
+		static ::RPG::Client::Int64UserDataTestData** StaticGet_TestData()
+		{
+			return (::RPG::Client::Int64UserDataTestData**)UnitySDK::FromName("RPG.Client", "Int64UserDataTestData")->GetStaticField(0x2D0B0);
 		}
 
 		::System::Void _ctor()

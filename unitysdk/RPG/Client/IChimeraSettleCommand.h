@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IChimeraSettleCommand_TypeDefinitionIndex = 64904;
+	inline static constexpr unsigned int IChimeraSettleCommand_TypeDefinitionIndex = 66088;
 
 	class IChimeraSettleCommand
 	{

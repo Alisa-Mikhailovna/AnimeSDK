@@ -5,19 +5,19 @@
 #include "unitysdk/RPG/GameCore/ChenLingSoldierScale.h"
 #include "unitysdk/System/Object.h"
 
-#define GHJDHNMCJDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC65B40)
+#define GHJDHNMCJDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD68E0)
 
-inline static constexpr unsigned int GHJDHNMCJDE_TypeDefinitionIndex = 44841;
+inline static constexpr unsigned int GHJDHNMCJDE_TypeDefinitionIndex = 45538;
 
 	class GHJDHNMCJDE : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ChenLingSoldierScale NEMDKBKDFDN; // 0x10
-		::RPG::Client::LittleGame::ChenLing::ChenLingSoldierState MEPFOEEGBEA; // 0x14
-		::System::UInt32 GJKEMDINKGO; // 0x18
-		::System::Boolean HFINPNHFENI; // 0x1C
+		::System::UInt32 GJKEMDINKGO; // 0x10
+		::RPG::GameCore::ChenLingSoldierScale NEMDKBKDFDN; // 0x14
+		::RPG::GameCore::ChenLingBattleInitPosition LDDBFJDDNJO; // 0x18
+		::RPG::Client::LittleGame::ChenLing::ChenLingSoldierState MEPFOEEGBEA; // 0x1C
+		::System::Boolean HFINPNHFENI; // 0x20
 		::System::Byte _padding0[0x3];
-		::RPG::GameCore::ChenLingBattleInitPosition LDDBFJDDNJO; // 0x20
 		::System::UInt32 BHDDBJBGENI; // 0x24
 		::System::Void _ctor()
 		{

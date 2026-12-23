@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Pet::BlindBox { class IBlindBoxPet; }
 
-#define RPG_CLIENT_PET_BLINDBOX_BLINDBOXPETREPOSITORY___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE505E40)
-#define RPG_CLIENT_PET_BLINDBOX_BLINDBOXPETREPOSITORY___C__DISPLAYCLASS2_0__GETALLAPPEARANCES_B__0_OFFSET UNITYSDK_OFFSET(0xE5068F0)
+#define RPG_CLIENT_PET_BLINDBOX_BLINDBOXPETREPOSITORY___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEEBD3C0)
+#define RPG_CLIENT_PET_BLINDBOX_BLINDBOXPETREPOSITORY___C__DISPLAYCLASS2_0__GETALLAPPEARANCES_B__0_OFFSET UNITYSDK_OFFSET(0xEEBDE70)
 
 namespace RPG::Client::Pet::BlindBox
 {
-	inline static constexpr unsigned int BlindBoxPetRepository___c__DisplayClass2_0_TypeDefinitionIndex = 78061;
+	inline static constexpr unsigned int BlindBoxPetRepository___c__DisplayClass2_0_TypeDefinitionIndex = 79306;
 
 	class BlindBoxPetRepository___c__DisplayClass2_0 : public ::System::Object
 	{

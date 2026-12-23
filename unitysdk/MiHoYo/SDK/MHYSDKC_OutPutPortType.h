@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_OutPutPortType_TypeDefinitionIndex = 47244;
+	inline static constexpr unsigned int MHYSDKC_OutPutPortType_TypeDefinitionIndex = 48073;
 
 	class MHYSDKC_OutPutPortType : public ::System::Object
 	{

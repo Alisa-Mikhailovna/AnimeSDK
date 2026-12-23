@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournBuildRefSortConfig; }
 
-#define RPG_GAMECORE_ROGUETOURNBUILDREFSORTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC47510)
-#define RPG_GAMECORE_ROGUETOURNBUILDREFSORTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC47310)
+#define RPG_GAMECORE_ROGUETOURNBUILDREFSORTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAEE6E0)
+#define RPG_GAMECORE_ROGUETOURNBUILDREFSORTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAEE4E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournBuildRefSortConfig_TypeDefinitionIndex = 17849;
+	inline static constexpr unsigned int RogueTournBuildRefSortConfig_TypeDefinitionIndex = 18469;
 
 	class RogueTournBuildRefSortConfig : public ::RPG::GameCore::JsonConfig
 	{

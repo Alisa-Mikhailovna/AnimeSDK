@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_LINQ_TIMERFRAME__TIMERFRAME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203C1BC0)
-#define CYSHARP_THREADING_TASKS_LINQ_TIMERFRAME__TIMERFRAME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203C1C00)
-#define CYSHARP_THREADING_TASKS_LINQ_TIMERFRAME__TIMERFRAME___C___CTOR_B__9_0_OFFSET UNITYSDK_OFFSET(0x203C1C10)
+#define CYSHARP_THREADING_TASKS_LINQ_TIMERFRAME__TIMERFRAME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212BB530)
+#define CYSHARP_THREADING_TASKS_LINQ_TIMERFRAME__TIMERFRAME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212BB570)
+#define CYSHARP_THREADING_TASKS_LINQ_TIMERFRAME__TIMERFRAME___C___CTOR_B__9_0_OFFSET UNITYSDK_OFFSET(0x212BB580)
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int TimerFrame__TimerFrame___c_TypeDefinitionIndex = 46755;
+	inline static constexpr unsigned int TimerFrame__TimerFrame___c_TypeDefinitionIndex = 47583;
 
 	class TimerFrame__TimerFrame___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks.Linq", "<>c")->GetStaticField(0x1160);
+			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks.Linq", "<>c")->GetStaticField(0x11E0);
 		}
 
 		static ::System::Action_1<::System::Object*>** StaticGet___9__9_0()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks.Linq", "<>c")->GetStaticField(0x1168);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks.Linq", "<>c")->GetStaticField(0x11E8);
 		}
 
 		static ::System::Void _cctor()

@@ -8,12 +8,12 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IReadOnlyDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define PNNDJDFCNHP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC82960)
-#define PNNDJDFCNHP_GET_DRESSEDSKIN_OFFSET UNITYSDK_OFFSET(0xCC82BB0)
-#define PNNDJDFCNHP_GET_SKINIDS_OFFSET UNITYSDK_OFFSET(0xCC82A30)
-#define PNNDJDFCNHP_OCBLLILHAPG_OFFSET UNITYSDK_OFFSET(0xCC829D0)
+#define PNNDJDFCNHP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4AE830)
+#define PNNDJDFCNHP_GET_DRESSEDSKIN_OFFSET UNITYSDK_OFFSET(0xD4AEA80)
+#define PNNDJDFCNHP_GET_SKINIDS_OFFSET UNITYSDK_OFFSET(0xD4AE900)
+#define PNNDJDFCNHP_OCBLLILHAPG_OFFSET UNITYSDK_OFFSET(0xD4AE8A0)
 
-inline static constexpr unsigned int PNNDJDFCNHP_TypeDefinitionIndex = 83989;
+inline static constexpr unsigned int PNNDJDFCNHP_TypeDefinitionIndex = 85916;
 
 	class PNNDJDFCNHP : public ::System::Object
 	{

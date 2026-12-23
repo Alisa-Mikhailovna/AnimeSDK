@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CountToModifierMapRangeItem; }
 
-#define RPG_GAMECORE_COUNTTOMODIFIERMAPRANGEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F27E0)
-#define RPG_GAMECORE_COUNTTOMODIFIERMAPRANGEITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F2670)
+#define RPG_GAMECORE_COUNTTOMODIFIERMAPRANGEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B2440)
+#define RPG_GAMECORE_COUNTTOMODIFIERMAPRANGEITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B22D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CountToModifierMapRangeItem_TypeDefinitionIndex = 16222;
+	inline static constexpr unsigned int CountToModifierMapRangeItem_TypeDefinitionIndex = 16592;
 
 	class CountToModifierMapRangeItem : public ::RPG::GameCore::JsonConfig
 	{

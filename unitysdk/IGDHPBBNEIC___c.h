@@ -4,18 +4,18 @@
 class IGDHPBBNEIC;
 namespace System { class Object; }
 
-#define IGDHPBBNEIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F96ABC0)
-#define IGDHPBBNEIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F96ABF0)
-#define IGDHPBBNEIC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F96AC00)
+#define IGDHPBBNEIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208405E0)
+#define IGDHPBBNEIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20840610)
+#define IGDHPBBNEIC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20840620)
 
-inline static constexpr unsigned int IGDHPBBNEIC___c_TypeDefinitionIndex = 34620;
+inline static constexpr unsigned int IGDHPBBNEIC___c_TypeDefinitionIndex = 35378;
 
 	class IGDHPBBNEIC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48F90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31200);
 		}
 
 		static ::System::Void _cctor()

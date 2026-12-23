@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OLEDBOBEPKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D959430)
+#define OLEDBOBEPKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79CEA0)
 
-inline static constexpr unsigned int OLEDBOBEPKP_TypeDefinitionIndex = 38181;
+inline static constexpr unsigned int OLEDBOBEPKP_TypeDefinitionIndex = 38841;
 
 	class OLEDBOBEPKP : public ::System::Object
 	{

@@ -5,21 +5,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ILHardLevelGroupConfigRow; }
 
-#define RPG_GAMECORE_ILHARDLEVELGROUPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98AC10)
-#define RPG_GAMECORE_ILHARDLEVELGROUPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98A960)
+#define RPG_GAMECORE_ILHARDLEVELGROUPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8645D0)
+#define RPG_GAMECORE_ILHARDLEVELGROUPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F864320)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ILHardLevelGroupConfigRow_TypeDefinitionIndex = 13956;
+	inline static constexpr unsigned int ILHardLevelGroupConfigRow_TypeDefinitionIndex = 14322;
 
 	class ILHardLevelGroupConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Level; // 0x10
-		::System::UInt32 HardLevelGroup; // 0x14
-		::RPG::GameCore::FixPoint HPRatio; // 0x18
-		::RPG::GameCore::FixPoint AttackRatio; // 0x20
-		::RPG::GameCore::FixPoint DefenceRatio; // 0x28
+		::RPG::GameCore::FixPoint DefenceRatio; // 0x10
+		::RPG::GameCore::FixPoint AttackRatio; // 0x18
+		::System::UInt32 HardLevelGroup; // 0x20
+		::System::UInt32 Level; // 0x24
+		::RPG::GameCore::FixPoint HPRatio; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ILHARDLEVELGROUPCONFIGROW_CTOR_OFFSET))(this);

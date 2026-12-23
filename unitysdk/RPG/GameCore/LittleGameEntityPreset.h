@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LittleGameComponentConfig; }
 namespace RPG::GameCore { class LittleGameEntityPreset; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMEENTITYPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA22570)
-#define RPG_GAMECORE_LITTLEGAMEENTITYPRESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA22340)
+#define RPG_GAMECORE_LITTLEGAMEENTITYPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8CCA40)
+#define RPG_GAMECORE_LITTLEGAMEENTITYPRESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CC7F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameEntityPreset_TypeDefinitionIndex = 19084;
+	inline static constexpr unsigned int LittleGameEntityPreset_TypeDefinitionIndex = 19704;
 
 	class LittleGameEntityPreset : public ::RPG::GameCore::JsonConfig
 	{

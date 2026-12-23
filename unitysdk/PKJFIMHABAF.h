@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BindTimeRewindParent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKJFIMHABAF_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEC920)
-#define PKJFIMHABAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBEC950)
+#define PKJFIMHABAF_CTOR_OFFSET UNITYSDK_OFFSET(0xD412260)
+#define PKJFIMHABAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD412290)
 
-inline static constexpr unsigned int PKJFIMHABAF_TypeDefinitionIndex = 54525;
+inline static constexpr unsigned int PKJFIMHABAF_TypeDefinitionIndex = 55654;
 
 	class PKJFIMHABAF
 	{

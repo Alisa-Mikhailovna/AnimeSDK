@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class SwitchEffectBattleArea; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SWITCHEFFECTBATTLEAREA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF0BA0)
-#define RPG_GAMECORE_SWITCHEFFECTBATTLEAREA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDF0BB0)
-#define RPG_GAMECORE_SWITCHEFFECTBATTLEAREA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDF0B70)
+#define RPG_GAMECORE_SWITCHEFFECTBATTLEAREA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC9A800)
+#define RPG_GAMECORE_SWITCHEFFECTBATTLEAREA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC9A810)
+#define RPG_GAMECORE_SWITCHEFFECTBATTLEAREA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC9A7D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchEffectBattleArea_TypeDefinitionIndex = 23763;
+	inline static constexpr unsigned int SwitchEffectBattleArea_TypeDefinitionIndex = 24411;
 
 	class SwitchEffectBattleArea : public ::RPG::GameCore::TaskConfig
 	{

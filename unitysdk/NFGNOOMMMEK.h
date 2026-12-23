@@ -5,9 +5,9 @@ class EFANNBCFAOD;
 namespace System::Collections::Generic { template <typename T> class ICollection_1; }
 namespace UnityEngine { class Transform; }
 
-#define NFGNOOMMMEK_CTOR_OFFSET UNITYSDK_OFFSET(0xC46D420)
+#define NFGNOOMMMEK_CTOR_OFFSET UNITYSDK_OFFSET(0xCC13CB0)
 
-inline static constexpr unsigned int NFGNOOMMMEK_TypeDefinitionIndex = 73217;
+inline static constexpr unsigned int NFGNOOMMMEK_TypeDefinitionIndex = 74428;
 
 	class NFGNOOMMMEK : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActionDelayChangeTypeMask_TypeDefinitionIndex = 25214;
+	inline static constexpr unsigned int ActionDelayChangeTypeMask_TypeDefinitionIndex = 25871;
 
 	enum class ActionDelayChangeTypeMask : ::System::UInt16
 	{

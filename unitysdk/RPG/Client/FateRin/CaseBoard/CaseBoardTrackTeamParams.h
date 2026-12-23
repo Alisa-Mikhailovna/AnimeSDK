@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/FateRinCaseBoardTeamType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_FATERIN_CASEBOARD_CASEBOARDTRACKTEAMPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xD918BD0)
+#define RPG_CLIENT_FATERIN_CASEBOARD_CASEBOARDTRACKTEAMPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xE25DDC0)
 
 namespace RPG::Client::FateRin::CaseBoard
 {
-	inline static constexpr unsigned int CaseBoardTrackTeamParams_TypeDefinitionIndex = 83587;
+	inline static constexpr unsigned int CaseBoardTrackTeamParams_TypeDefinitionIndex = 85514;
 
 	class CaseBoardTrackTeamParams : public ::System::Object
 	{

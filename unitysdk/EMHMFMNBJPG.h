@@ -6,18 +6,19 @@ class ELENICENJKP;
 class EMHMFMNBJPG;
 class GMGOEKLIILL;
 
-#define EMHMFMNBJPG_CLONE_OFFSET UNITYSDK_OFFSET(0x16485500)
-#define EMHMFMNBJPG_CTOR_OFFSET UNITYSDK_OFFSET(0x16485570)
-#define EMHMFMNBJPG_FLUSH_OFFSET UNITYSDK_OFFSET(0x16485580)
-#define EMHMFMNBJPG_OKINNGPHENJ_OFFSET UNITYSDK_OFFSET(0x16485600)
+#define EMHMFMNBJPG_CLONE_OFFSET UNITYSDK_OFFSET(0x16F49FC0)
+#define EMHMFMNBJPG_CTOR_OFFSET UNITYSDK_OFFSET(0x16F4A010)
+#define EMHMFMNBJPG_FLUSH_OFFSET UNITYSDK_OFFSET(0x16F4A020)
+#define EMHMFMNBJPG_OKINNGPHENJ_OFFSET UNITYSDK_OFFSET(0x16F4A0A0)
 
-inline static constexpr unsigned int EMHMFMNBJPG_TypeDefinitionIndex = 81943;
+inline static constexpr unsigned int EMHMFMNBJPG_TypeDefinitionIndex = 83852;
 
 	class EMHMFMNBJPG : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::RedDotType MOOODBAJBJG; // 0x10
-		::System::Boolean IJCDEINGADN; // 0x14
+		::System::Boolean IJCDEINGADN; // 0x10
+		::System::Byte _padding0[0x3];
+		::RPG::GameCore::RedDotType MOOODBAJBJG; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EMHMFMNBJPG_CTOR_OFFSET))(this);
@@ -33,9 +34,9 @@ inline static constexpr unsigned int EMHMFMNBJPG_TypeDefinitionIndex = 81943;
 			return ((::System::Void(*)(::PVOID, ::GMGOEKLIILL*, ::ELENICENJKP*))((::PBYTE)hIl2Cpp + EMHMFMNBJPG_FLUSH_OFFSET))(this, a1, a2);
 		}
 
-		static ::RPG::GameCore::RedDotType OKINNGPHENJ(::GMGOEKLIILL* a1, ::ELENICENJKP* a2)
+		::RPG::GameCore::RedDotType OKINNGPHENJ(::GMGOEKLIILL* a1, ::ELENICENJKP* a2)
 		{
-			return ((::RPG::GameCore::RedDotType(*)(::GMGOEKLIILL*, ::ELENICENJKP*))((::PBYTE)hIl2Cpp + EMHMFMNBJPG_OKINNGPHENJ_OFFSET))(a1, a2);
+			return ((::RPG::GameCore::RedDotType(*)(::PVOID, ::GMGOEKLIILL*, ::ELENICENJKP*))((::PBYTE)hIl2Cpp + EMHMFMNBJPG_OKINNGPHENJ_OFFSET))(this, a1, a2);
 		}
 
 	};

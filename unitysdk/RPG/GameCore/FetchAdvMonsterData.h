@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class FetchAdvMonsterData; }
 namespace SimpleJSON { class JSONNode; }
 
-#define RPG_GAMECORE_FETCHADVMONSTERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8ABF20)
-#define RPG_GAMECORE_FETCHADVMONSTERDATA_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E8ABF90)
-#define RPG_GAMECORE_FETCHADVMONSTERDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8ABD30)
+#define RPG_GAMECORE_FETCHADVMONSTERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F740CF0)
+#define RPG_GAMECORE_FETCHADVMONSTERDATA_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F740D60)
+#define RPG_GAMECORE_FETCHADVMONSTERDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F740B00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FetchAdvMonsterData_TypeDefinitionIndex = 24326;
+	inline static constexpr unsigned int FetchAdvMonsterData_TypeDefinitionIndex = 24976;
 
 	class FetchAdvMonsterData : public ::RPG::GameCore::JsonConfig
 	{

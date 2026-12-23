@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerModifierPhase1Perform; }
 
-#define GKOCGBKMJIF_CTOR_OFFSET UNITYSDK_OFFSET(0x169E4D80)
-#define GKOCGBKMJIF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x169E4D90)
-#define GKOCGBKMJIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169E4DD0)
-#define GKOCGBKMJIF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x169E4EB0)
-#define GKOCGBKMJIF_TICK_OFFSET UNITYSDK_OFFSET(0x169E4F00)
+#define GKOCGBKMJIF_CTOR_OFFSET UNITYSDK_OFFSET(0x17546580)
+#define GKOCGBKMJIF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17546590)
+#define GKOCGBKMJIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175465D0)
+#define GKOCGBKMJIF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x175466C0)
+#define GKOCGBKMJIF_TICK_OFFSET UNITYSDK_OFFSET(0x17546710)
 
-inline static constexpr unsigned int GKOCGBKMJIF_TypeDefinitionIndex = 56954;
+inline static constexpr unsigned int GKOCGBKMJIF_TypeDefinitionIndex = 58083;
 
 	class GKOCGBKMJIF : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TriggerModifierPhase1Perform* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TriggerModifierPhase1Perform* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerModifierPhase1Perform* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerModifierPhase1Perform*))((::PBYTE)hIl2Cpp + GKOCGBKMJIF_CTOR_OFFSET))(this, a1, a2);

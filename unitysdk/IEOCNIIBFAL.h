@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StartControlTimeRewindEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IEOCNIIBFAL_CTOR_OFFSET UNITYSDK_OFFSET(0x16E758D0)
-#define IEOCNIIBFAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E75900)
+#define IEOCNIIBFAL_CTOR_OFFSET UNITYSDK_OFFSET(0x17A00320)
+#define IEOCNIIBFAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A00350)
 
-inline static constexpr unsigned int IEOCNIIBFAL_TypeDefinitionIndex = 54559;
+inline static constexpr unsigned int IEOCNIIBFAL_TypeDefinitionIndex = 55688;
 
 	class IEOCNIIBFAL
 	{

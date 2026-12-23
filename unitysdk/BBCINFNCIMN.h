@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByActionCountDown; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BBCINFNCIMN_CTOR_OFFSET UNITYSDK_OFFSET(0x16D07830)
-#define BBCINFNCIMN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D07910)
+#define BBCINFNCIMN_CTOR_OFFSET UNITYSDK_OFFSET(0x17965120)
+#define BBCINFNCIMN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17965200)
 
-inline static constexpr unsigned int BBCINFNCIMN_TypeDefinitionIndex = 55968;
+inline static constexpr unsigned int BBCINFNCIMN_TypeDefinitionIndex = 57097;
 
 	class BBCINFNCIMN
 	{

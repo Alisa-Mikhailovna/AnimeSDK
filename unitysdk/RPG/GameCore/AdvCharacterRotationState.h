@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvCharacterRotationState_TypeDefinitionIndex = 58279;
+	inline static constexpr unsigned int AdvCharacterRotationState_TypeDefinitionIndex = 59411;
 
 	enum class AdvCharacterRotationState : ::System::Int32
 	{

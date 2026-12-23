@@ -10,54 +10,54 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PLIHGGEFANM_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E50E470)
-#define PLIHGGEFANM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E50EDC0)
-#define PLIHGGEFANM_CNGMGIBFPIL_OFFSET UNITYSDK_OFFSET(0x1E50E9F0)
-#define PLIHGGEFANM_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E50E5E0)
-#define PLIHGGEFANM_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E50DF20)
-#define PLIHGGEFANM_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E50E1B0)
-#define PLIHGGEFANM_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E50E680)
-#define PLIHGGEFANM_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E50E6D0)
-#define PLIHGGEFANM_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E50E4B0)
-#define PLIHGGEFANM_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E50E150)
-#define PLIHGGEFANM_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E50E2E0)
-#define PLIHGGEFANM_PEECNCABGFD_OFFSET UNITYSDK_OFFSET(0x1E50ED30)
-#define PLIHGGEFANM_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E50E540)
-#define PLIHGGEFANM_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E50DEA0)
+#define PLIHGGEFANM_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F3A8860)
+#define PLIHGGEFANM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3A91B0)
+#define PLIHGGEFANM_CNGMGIBFPIL_OFFSET UNITYSDK_OFFSET(0x1F3A8DE0)
+#define PLIHGGEFANM_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F3A89D0)
+#define PLIHGGEFANM_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F3A8310)
+#define PLIHGGEFANM_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F3A85A0)
+#define PLIHGGEFANM_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F3A8A70)
+#define PLIHGGEFANM_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F3A8AC0)
+#define PLIHGGEFANM_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F3A88A0)
+#define PLIHGGEFANM_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F3A8540)
+#define PLIHGGEFANM_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F3A86D0)
+#define PLIHGGEFANM_PEECNCABGFD_OFFSET UNITYSDK_OFFSET(0x1F3A9120)
+#define PLIHGGEFANM_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F3A8930)
+#define PLIHGGEFANM_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F3A8290)
 
-inline static constexpr unsigned int PLIHGGEFANM_TypeDefinitionIndex = 11658;
+inline static constexpr unsigned int PLIHGGEFANM_TypeDefinitionIndex = 12021;
 
 	class PLIHGGEFANM : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityFinalityBattleRoleRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityFinalityBattleRoleRow*>**)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x39E20);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>** StaticGet_JIHNCJAHNAB()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x39E28);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityFinalityBattleRoleRow*>**)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x5A0F0);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x39E30);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x5A0F8);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>** StaticGet_JIHNCJAHNAB()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x5A100);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x39E38);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x5A108);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0xCB70);
+			return (::System::Byte*)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x13670);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0xCB71);
+			return (::System::Boolean*)UnitySDK::FromName("", "PLIHGGEFANM")->GetStaticField(0x13671);
 		}
 
 		static ::System::Void _cctor()

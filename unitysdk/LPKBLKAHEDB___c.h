@@ -4,18 +4,18 @@
 class LPKBLKAHEDB;
 namespace System { class Object; }
 
-#define LPKBLKAHEDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCF7A20)
-#define LPKBLKAHEDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF7A60)
-#define LPKBLKAHEDB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FCF7A70)
+#define LPKBLKAHEDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BD7480)
+#define LPKBLKAHEDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BD74C0)
+#define LPKBLKAHEDB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20BD74D0)
 
-inline static constexpr unsigned int LPKBLKAHEDB___c_TypeDefinitionIndex = 27017;
+inline static constexpr unsigned int LPKBLKAHEDB___c_TypeDefinitionIndex = 27675;
 
 	class LPKBLKAHEDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49950);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x297B0);
 		}
 
 		static ::System::Void _cctor()

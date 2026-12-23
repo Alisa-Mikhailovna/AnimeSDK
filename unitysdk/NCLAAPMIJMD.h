@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace ScenenLightManager { class Tup; }
 
-#define NCLAAPMIJMD_COMPARE_OFFSET UNITYSDK_OFFSET(0xC39BC20)
-#define NCLAAPMIJMD_CTOR_OFFSET UNITYSDK_OFFSET(0xC39BCB0)
+#define NCLAAPMIJMD_COMPARE_OFFSET UNITYSDK_OFFSET(0xCB85F20)
+#define NCLAAPMIJMD_CTOR_OFFSET UNITYSDK_OFFSET(0xCB85FB0)
 
-inline static constexpr unsigned int NCLAAPMIJMD_TypeDefinitionIndex = 50241;
+inline static constexpr unsigned int NCLAAPMIJMD_TypeDefinitionIndex = 51098;
 
 	class NCLAAPMIJMD : public ::System::Object
 	{

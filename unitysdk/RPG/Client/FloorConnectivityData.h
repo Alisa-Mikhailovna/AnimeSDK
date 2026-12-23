@@ -10,29 +10,29 @@ namespace System::Collections::Generic { template <typename T> class LinkedList_
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA_CLEARCACHESOLUTIONS_OFFSET UNITYSDK_OFFSET(0xD9CC980)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD9CDA40)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0xD9CC8E0)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA_SETUPDATA_OFFSET UNITYSDK_OFFSET(0xD9CC940)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA_TRYFINDNEXTPOINT_OFFSET UNITYSDK_OFFSET(0xD9CCA70)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA__GETAVAILABLEEDGE_OFFSET UNITYSDK_OFFSET(0xD9CCB10)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA__GETPATH_OFFSET UNITYSDK_OFFSET(0xD9CD470)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA__RESETALLVERTICESVISITEDFLAG_OFFSET UNITYSDK_OFFSET(0xD9CD360)
-#define RPG_CLIENT_FLOORCONNECTIVITYDATA__TRYADDNEWVERTEX_OFFSET UNITYSDK_OFFSET(0xD9CD910)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA_CLEARCACHESOLUTIONS_OFFSET UNITYSDK_OFFSET(0xE357270)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE358380)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0xE3571D0)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA_SETUPDATA_OFFSET UNITYSDK_OFFSET(0xE357230)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA_TRYFINDNEXTPOINT_OFFSET UNITYSDK_OFFSET(0xE357360)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA__GETAVAILABLEEDGE_OFFSET UNITYSDK_OFFSET(0xE357400)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA__GETPATH_OFFSET UNITYSDK_OFFSET(0xE357D60)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA__RESETALLVERTICESVISITEDFLAG_OFFSET UNITYSDK_OFFSET(0xE357C50)
+#define RPG_CLIENT_FLOORCONNECTIVITYDATA__TRYADDNEWVERTEX_OFFSET UNITYSDK_OFFSET(0xE358250)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FloorConnectivityData_TypeDefinitionIndex = 65673;
+	inline static constexpr unsigned int FloorConnectivityData_TypeDefinitionIndex = 66861;
 
 	class FloorConnectivityData : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _Vertices; // 0x10
-		::System::Collections::Generic::Queue_1<::System::Collections::Generic::LinkedList_1<::System::Object*>*>* _PathsNeedCheck; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* _Edges; // 0x20
-		::RPG::Client::TwoKeyDictionary_3<::System::UInt32, ::System::UInt32, ::System::Object*>* _Solutions; // 0x28
-		::System::Collections::Generic::List_1<::System::UInt32>* _TempIDs; // 0x30
-		::RPG::Client::TwoKeyDictionary_3<::System::UInt32, ::System::UInt32, ::System::Collections::Generic::List_1<::System::Object*>*>* _SolutionPathes; // 0x38
+		::System::Collections::Generic::Queue_1<::System::Collections::Generic::LinkedList_1<::System::Object*>*>* _PathsNeedCheck; // 0x10
+		::RPG::Client::TwoKeyDictionary_3<::System::UInt32, ::System::UInt32, ::System::Object*>* _Solutions; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* _TempIDs; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* _Edges; // 0x28
+		::RPG::Client::TwoKeyDictionary_3<::System::UInt32, ::System::UInt32, ::System::Collections::Generic::List_1<::System::Object*>*>* _SolutionPathes; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Object*>* _Vertices; // 0x38
 		// static const ::System::Object WildcardID; // 0x0
 		::System::Void _ctor()
 		{

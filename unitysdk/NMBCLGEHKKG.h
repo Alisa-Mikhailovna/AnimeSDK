@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define NMBCLGEHKKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB31DF0)
+#define NMBCLGEHKKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E984810)
 
-inline static constexpr unsigned int NMBCLGEHKKG_TypeDefinitionIndex = 42996;
+inline static constexpr unsigned int NMBCLGEHKKG_TypeDefinitionIndex = 43642;
 
 	class NMBCLGEHKKG : public ::System::Object
 	{

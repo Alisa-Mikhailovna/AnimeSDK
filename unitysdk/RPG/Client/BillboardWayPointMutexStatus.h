@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BillboardWayPointMutexStatus_TypeDefinitionIndex = 61786;
+	inline static constexpr unsigned int BillboardWayPointMutexStatus_TypeDefinitionIndex = 62940;
 
 	enum class BillboardWayPointMutexStatus : ::System::Int32
 	{

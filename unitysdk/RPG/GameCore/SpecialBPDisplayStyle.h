@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpecialBPDisplayStyle_TypeDefinitionIndex = 25229;
+	inline static constexpr unsigned int SpecialBPDisplayStyle_TypeDefinitionIndex = 25886;
 
 	enum class SpecialBPDisplayStyle : ::System::Int32
 	{

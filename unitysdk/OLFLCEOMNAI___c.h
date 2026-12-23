@@ -5,29 +5,29 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define OLFLCEOMNAI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC803730)
-#define OLFLCEOMNAI___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC803770)
-#define OLFLCEOMNAI___C__GETCASEFILEAUTO_B__26_0_OFFSET UNITYSDK_OFFSET(0xC803780)
-#define OLFLCEOMNAI___C__GETCASEFILEAUTO_B__26_1_OFFSET UNITYSDK_OFFSET(0xC8037A0)
+#define OLFLCEOMNAI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCFFD810)
+#define OLFLCEOMNAI___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCFFD850)
+#define OLFLCEOMNAI___C__GETCASEFILEAUTO_B__26_0_OFFSET UNITYSDK_OFFSET(0xCFFD860)
+#define OLFLCEOMNAI___C__GETCASEFILEAUTO_B__26_1_OFFSET UNITYSDK_OFFSET(0xCFFD880)
 
-inline static constexpr unsigned int OLFLCEOMNAI___c_TypeDefinitionIndex = 85133;
+inline static constexpr unsigned int OLFLCEOMNAI___c_TypeDefinitionIndex = 88492;
 
 	class OLFLCEOMNAI___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__26_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x562E0);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x562E8);
+			return (::System::Func_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C6E0);
 		}
 
 		static ::System::Func_2<::System::String*, ::System::Boolean>** StaticGet___9__26_1()
 		{
-			return (::System::Func_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x562F0);
+			return (::System::Func_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C6E8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C6F0);
 		}
 
 		static ::System::Void _cctor()

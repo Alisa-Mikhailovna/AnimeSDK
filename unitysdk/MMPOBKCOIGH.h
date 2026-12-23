@@ -5,18 +5,18 @@ class CJLCPMDGIBO;
 class IFJOADBBGHG;
 namespace RPG::Client { class AvatarOutfit; }
 
-#define MMPOBKCOIGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC29C870)
-#define MMPOBKCOIGH_GET_OUTFIT_OFFSET UNITYSDK_OFFSET(0xC29C860)
-#define MMPOBKCOIGH_LAEKOKGBDIG_OFFSET UNITYSDK_OFFSET(0xC29C9E0)
-#define MMPOBKCOIGH_MKHOINGLJDN_OFFSET UNITYSDK_OFFSET(0xC29C950)
+#define MMPOBKCOIGH_CTOR_OFFSET UNITYSDK_OFFSET(0xCA31E60)
+#define MMPOBKCOIGH_GET_OUTFIT_OFFSET UNITYSDK_OFFSET(0xCA31E50)
+#define MMPOBKCOIGH_LAEKOKGBDIG_OFFSET UNITYSDK_OFFSET(0xCA31FD0)
+#define MMPOBKCOIGH_MKHOINGLJDN_OFFSET UNITYSDK_OFFSET(0xCA31F40)
 
-inline static constexpr unsigned int MMPOBKCOIGH_TypeDefinitionIndex = 64109;
+inline static constexpr unsigned int MMPOBKCOIGH_TypeDefinitionIndex = 65287;
 
 	class MMPOBKCOIGH : public ::System::Object
 	{
 	public:
-		::RPG::Client::AvatarOutfit* _Outfit_k__BackingField; // 0x10
-		::IFJOADBBGHG* FHPLLDMHOJK; // 0x18
+		::IFJOADBBGHG* FHPLLDMHOJK; // 0x10
+		::RPG::Client::AvatarOutfit* _Outfit_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMPOBKCOIGH_CTOR_OFFSET))(this);

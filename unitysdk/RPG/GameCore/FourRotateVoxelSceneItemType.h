@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelSceneItemType_TypeDefinitionIndex = 16900;
+	inline static constexpr unsigned int FourRotateVoxelSceneItemType_TypeDefinitionIndex = 17515;
 
 	enum class FourRotateVoxelSceneItemType : ::System::Int32
 	{

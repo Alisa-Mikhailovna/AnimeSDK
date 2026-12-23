@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/MechCraft/View/MechCraftBinderBase.h"
 namespace RPG::Client::MechCraft::View { class MechCraftMechatronView; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTPRODUCTUI3DCONTROLBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0xE0E79C0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTPRODUCTUI3DCONTROLBINDER_GET_MECHATRONVIEW_OFFSET UNITYSDK_OFFSET(0xE0E7910)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTPRODUCTUI3DCONTROLBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0xEA6C010)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTPRODUCTUI3DCONTROLBINDER_GET_MECHATRONVIEW_OFFSET UNITYSDK_OFFSET(0xEA6BF60)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftProductUI3DControlBinder_TypeDefinitionIndex = 82828;
+	inline static constexpr unsigned int MechCraftProductUI3DControlBinder_TypeDefinitionIndex = 84736;
 
 	class MechCraftProductUI3DControlBinder : public ::RPG::Client::MechCraft::View::MechCraftBinderBase
 	{

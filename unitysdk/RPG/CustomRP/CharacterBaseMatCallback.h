@@ -8,121 +8,121 @@ namespace System { class String; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDBD260)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_CREATELUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1DDB9E60)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_DEEPCOPYLUT_OFFSET UNITYSDK_OFFSET(0x1DDB9E30)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_DESTROYDEEPCOPYLUT_OFFSET UNITYSDK_OFFSET(0x1DDBA160)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_DESTROYLUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1DDBA1A0)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_GETCHARLUTCOLOR_1_OFFSET UNITYSDK_OFFSET(0x1DDBB0C0)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_GETCHARLUTCOLOR_OFFSET UNITYSDK_OFFSET(0x1DDBADC0)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_GETCHARLUTFLOAT_1_OFFSET UNITYSDK_OFFSET(0x1DDBBFB0)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_GETCHARLUTFLOAT_OFFSET UNITYSDK_OFFSET(0x1DDBBB30)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_SETCHARLUTCOLOR_1_OFFSET UNITYSDK_OFFSET(0x1DDBA670)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_SETCHARLUTCOLOR_OFFSET UNITYSDK_OFFSET(0x1DDBA500)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_SETCHARLUTFLOAT_1_OFFSET UNITYSDK_OFFSET(0x1DDBB3C0)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_SETCHARLUTFLOAT_OFFSET UNITYSDK_OFFSET(0x1DDBB250)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_TRYCREATELUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1DDBA430)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_UPDATEANDAPPLYLUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1DDBA390)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK__UPDATEOUTLINEPACKLUT_OFFSET UNITYSDK_OFFSET(0x1DDBC810)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK__UPDATERIMLIGHTPACKLUT_OFFSET UNITYSDK_OFFSET(0x1DDBCA50)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK__UPDATERIMSHADOWPACKLUT_OFFSET UNITYSDK_OFFSET(0x1DDBCDF0)
-#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK__UPDATESPECULARPACKLUT_OFFSET UNITYSDK_OFFSET(0x1DDBC110)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC23C90)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_CREATELUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1EC20620)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_DEEPCOPYLUT_OFFSET UNITYSDK_OFFSET(0x1EC205F0)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_DESTROYDEEPCOPYLUT_OFFSET UNITYSDK_OFFSET(0x1EC20920)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_DESTROYLUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1EC20960)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_GETCHARLUTCOLOR_1_OFFSET UNITYSDK_OFFSET(0x1EC21960)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_GETCHARLUTCOLOR_OFFSET UNITYSDK_OFFSET(0x1EC21580)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_GETCHARLUTFLOAT_1_OFFSET UNITYSDK_OFFSET(0x1EC22BB0)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_GETCHARLUTFLOAT_OFFSET UNITYSDK_OFFSET(0x1EC22580)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_SETCHARLUTCOLOR_1_OFFSET UNITYSDK_OFFSET(0x1EC20E30)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_SETCHARLUTCOLOR_OFFSET UNITYSDK_OFFSET(0x1EC20CC0)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_SETCHARLUTFLOAT_1_OFFSET UNITYSDK_OFFSET(0x1EC21C60)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_SETCHARLUTFLOAT_OFFSET UNITYSDK_OFFSET(0x1EC21AF0)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_TRYCREATELUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1EC20BF0)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK_UPDATEANDAPPLYLUTTEXTURE_OFFSET UNITYSDK_OFFSET(0x1EC20B50)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK__UPDATEOUTLINEPACKLUT_OFFSET UNITYSDK_OFFSET(0x1EC23350)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK__UPDATERIMLIGHTPACKLUT_OFFSET UNITYSDK_OFFSET(0x1EC23570)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK__UPDATERIMSHADOWPACKLUT_OFFSET UNITYSDK_OFFSET(0x1EC238B0)
+#define RPG_CUSTOMRP_CHARACTERBASEMATCALLBACK__UPDATESPECULARPACKLUT_OFFSET UNITYSDK_OFFSET(0x1EC22D10)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CharacterBaseMatCallback_TypeDefinitionIndex = 38813;
+	inline static constexpr unsigned int CharacterBaseMatCallback_TypeDefinitionIndex = 39472;
 
 	class CharacterBaseMatCallback : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_OutlineColor()
+		static ::Il2CppArray<::System::String*>** StaticGet_SpecularIntensity()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26910);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_SpecularShininess()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26918);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_CustomParamA()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26920);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_RimShadowWidth()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26928);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_RimShadowColor()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26930);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_RimShadowFeather()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26938);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E250);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_mBloomIntensity()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26940);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E258);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_RimColor()
+		static ::Il2CppArray<::System::String*>** StaticGet_OutlineColor()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26948);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_SpecularRoughness()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26950);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_SpecularColor()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26958);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_RimType()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26960);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_mBloomColor()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26968);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_RimDark()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26970);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E260);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_CustomParamB()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26978);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E268);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_RimEdgeSoftness()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26980);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E270);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_SpecularIntensity()
+		static ::Il2CppArray<::System::String*>** StaticGet_mBloomColor()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x26988);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E278);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_SpecularShininess()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E280);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_SpecularRoughness()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E288);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_SpecularColor()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E290);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_RimType()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E298);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_RimColor()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E2A0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_RimShadowFeather()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E2A8);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_RimShadowWidth()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E2B0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_CustomParamA()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E2B8);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_RimDark()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E2C0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_RimShadowColor()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x6E2C8);
 		}
 
 		static ::System::Int32* StaticGet_MaterialLUTProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x7BD0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x15960);
 		}
 
 		static ::System::Int32* StaticGet_UseMaterialLUTProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x7BD4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterBaseMatCallback")->GetStaticField(0x15964);
 		}
 
 		// static const ::System::Object MaterialIDPackHeight; // 0x0

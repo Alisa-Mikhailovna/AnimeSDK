@@ -7,32 +7,32 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class RectTransform; }
 
-#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_CLEARTMPRECYCLEDITEM_OFFSET UNITYSDK_OFFSET(0xF4EBC70)
-#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_CREATEITEM_OFFSET UNITYSDK_OFFSET(0xF4F6440)
-#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xF4EBEF0)
-#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_DESTROYALLITEM_OFFSET UNITYSDK_OFFSET(0xF4EEB40)
-#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_GETITEM_OFFSET UNITYSDK_OFFSET(0xF4E9930)
-#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_INIT_OFFSET UNITYSDK_OFFSET(0xF4EBF70)
-#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_RECYCLEITEMREAL_OFFSET UNITYSDK_OFFSET(0xF4F6770)
-#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_RECYCLEITEM_OFFSET UNITYSDK_OFFSET(0xF4EB8F0)
+#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_CLEARTMPRECYCLEDITEM_OFFSET UNITYSDK_OFFSET(0xFEC22D0)
+#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_CREATEITEM_OFFSET UNITYSDK_OFFSET(0xFECDD50)
+#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xFEC2550)
+#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_DESTROYALLITEM_OFFSET UNITYSDK_OFFSET(0xFEC6020)
+#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_GETITEM_OFFSET UNITYSDK_OFFSET(0xFEBFF80)
+#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_INIT_OFFSET UNITYSDK_OFFSET(0xFEC25D0)
+#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_RECYCLEITEMREAL_OFFSET UNITYSDK_OFFSET(0xFECE080)
+#define SUPERSCROLLVIEW_STAGGEREDGRIDITEMPOOL_RECYCLEITEM_OFFSET UNITYSDK_OFFSET(0xFEC1F30)
 
 namespace SuperScrollView
 {
-	inline static constexpr unsigned int StaggeredGridItemPool_TypeDefinitionIndex = 48711;
+	inline static constexpr unsigned int StaggeredGridItemPool_TypeDefinitionIndex = 49559;
 
 	class StaggeredGridItemPool : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* mPrefabObj; // 0x10
+		::System::Collections::Generic::List_1<::SuperScrollView::LoopStaggeredGridViewItem*>* mTmpPooledItemList; // 0x10
 		::System::Collections::Generic::List_1<::SuperScrollView::LoopStaggeredGridViewItem*>* mPooledItemList; // 0x18
-		::System::String* mPrefabName; // 0x20
-		::System::Collections::Generic::List_1<::SuperScrollView::LoopStaggeredGridViewItem*>* mTmpPooledItemList; // 0x28
-		::UnityEngine::RectTransform* mItemParent; // 0x30
-		::System::Single mPadding; // 0x38
-		::System::Int32 mInitCreateCount; // 0x3C
+		::UnityEngine::RectTransform* mItemParent; // 0x20
+		::UnityEngine::GameObject* mPrefabObj; // 0x28
+		::System::String* mPrefabName; // 0x30
+		::System::Int32 mInitCreateCount; // 0x38
+		::System::Single mPadding; // 0x3C
 		static ::System::Int32* StaticGet_mCurItemIdCount()
 		{
-			return (::System::Int32*)UnitySDK::FromName("SuperScrollView", "StaggeredGridItemPool")->GetStaticField(0x4E50);
+			return (::System::Int32*)UnitySDK::FromName("SuperScrollView", "StaggeredGridItemPool")->GetStaticField(0x7820);
 		}
 
 		::System::Void _ctor()

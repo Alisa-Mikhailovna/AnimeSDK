@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DNKHMGOAIJP_CTOR_OFFSET UNITYSDK_OFFSET(0x12DCD070)
-#define DNKHMGOAIJP_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0x12DCD090)
+#define DNKHMGOAIJP_CTOR_OFFSET UNITYSDK_OFFSET(0x13E81EF0)
+#define DNKHMGOAIJP_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0x13E81F10)
 
-inline static constexpr unsigned int DNKHMGOAIJP_TypeDefinitionIndex = 60549;
+inline static constexpr unsigned int DNKHMGOAIJP_TypeDefinitionIndex = 61685;
 
 	class DNKHMGOAIJP : public ::System::Object
 	{

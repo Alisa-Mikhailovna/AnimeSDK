@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int IResolvePromise_1_TypeDefinitionIndex = 39316;
+	inline static constexpr unsigned int IResolvePromise_1_TypeDefinitionIndex = 39975;
 
 	template <typename T>
 	class IResolvePromise_1

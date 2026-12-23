@@ -11,12 +11,12 @@ namespace RPG::GameCore { class SavedValueDimensionConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_LEVELDIMENSIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9EDAE0)
-#define RPG_GAMECORE_LEVELDIMENSIONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9ED660)
+#define RPG_GAMECORE_LEVELDIMENSIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F897790)
+#define RPG_GAMECORE_LEVELDIMENSIONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F897310)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelDimensionInfo_TypeDefinitionIndex = 17523;
+	inline static constexpr unsigned int LevelDimensionInfo_TypeDefinitionIndex = 18142;
 
 	class LevelDimensionInfo : public ::RPG::GameCore::JsonConfig
 	{

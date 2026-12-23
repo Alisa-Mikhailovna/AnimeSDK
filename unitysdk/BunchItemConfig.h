@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define BUNCHITEMCONFIG_AWAKE_OFFSET UNITYSDK_OFFSET(0xCB5B1D0)
-#define BUNCHITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xCB5B3E0)
+#define BUNCHITEMCONFIG_AWAKE_OFFSET UNITYSDK_OFFSET(0xD51B7B0)
+#define BUNCHITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD51B9C0)
 
-inline static constexpr unsigned int BunchItemConfig_TypeDefinitionIndex = 48351;
+inline static constexpr unsigned int BunchItemConfig_TypeDefinitionIndex = 49197;
 
 	class BunchItemConfig : public ::UnityEngine::MonoBehaviour
 	{

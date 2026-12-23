@@ -5,19 +5,19 @@ class IEIGLAPKDNK;
 namespace RPG::GameCore { class StackAdditionalTeamBoostPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GCMJFGAPLEE_CTOR_OFFSET UNITYSDK_OFFSET(0x168BAB00)
-#define GCMJFGAPLEE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x168BABC0)
-#define GCMJFGAPLEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168BAC60)
-#define GCMJFGAPLEE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x168BB070)
-#define GCMJFGAPLEE_TICK_OFFSET UNITYSDK_OFFSET(0x168BB0C0)
+#define GCMJFGAPLEE_CTOR_OFFSET UNITYSDK_OFFSET(0x174025B0)
+#define GCMJFGAPLEE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17402670)
+#define GCMJFGAPLEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17402710)
+#define GCMJFGAPLEE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17402B10)
+#define GCMJFGAPLEE_TICK_OFFSET UNITYSDK_OFFSET(0x17402B60)
 
-inline static constexpr unsigned int GCMJFGAPLEE_TypeDefinitionIndex = 56834;
+inline static constexpr unsigned int GCMJFGAPLEE_TypeDefinitionIndex = 57963;
 
 	class GCMJFGAPLEE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::StackAdditionalTeamBoostPoint* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::StackAdditionalTeamBoostPoint* OFKGLJOAMLD; // 0x20
 		::IEIGLAPKDNK* MFFNFOHJGGL; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::StackAdditionalTeamBoostPoint* a2)
 		{

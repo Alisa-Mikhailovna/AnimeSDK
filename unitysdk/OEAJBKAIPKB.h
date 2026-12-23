@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OADEJAABALE;
 
-#define OEAJBKAIPKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4E370)
+#define OEAJBKAIPKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1400)
 
-inline static constexpr unsigned int OEAJBKAIPKB_TypeDefinitionIndex = 43871;
+inline static constexpr unsigned int OEAJBKAIPKB_TypeDefinitionIndex = 44529;
 
 	class OEAJBKAIPKB : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/AndroidJavaProxy.h"
 namespace UnityEngine { class AndroidJavaRunnable; }
 
-#define UNITYENGINE_ANDROIDJAVARUNNABLEPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0x20662B60)
+#define UNITYENGINE_ANDROIDJAVARUNNABLEPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0x2155A470)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AndroidJavaRunnableProxy_TypeDefinitionIndex = 5685;
+	inline static constexpr unsigned int AndroidJavaRunnableProxy_TypeDefinitionIndex = 5698;
 
 	class AndroidJavaRunnableProxy : public ::UnityEngine::AndroidJavaProxy
 	{

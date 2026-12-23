@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Tutorial
 {
-	inline static constexpr unsigned int IFateRinBattleTutorialViewModel_TypeDefinitionIndex = 83500;
+	inline static constexpr unsigned int IFateRinBattleTutorialViewModel_TypeDefinitionIndex = 85427;
 
 	class IFateRinBattleTutorialViewModel
 	{

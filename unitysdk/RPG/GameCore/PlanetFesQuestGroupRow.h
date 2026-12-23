@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesQuestGroupRow; }
 
-#define RPG_GAMECORE_PLANETFESQUESTGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB43880)
-#define RPG_GAMECORE_PLANETFESQUESTGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB436E0)
+#define RPG_GAMECORE_PLANETFESQUESTGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9EDE10)
+#define RPG_GAMECORE_PLANETFESQUESTGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9EDC70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesQuestGroupRow_TypeDefinitionIndex = 12282;
+	inline static constexpr unsigned int PlanetFesQuestGroupRow_TypeDefinitionIndex = 12645;
 
 	class PlanetFesQuestGroupRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* RewardIDList; // 0x10
-		::Il2CppArray<::System::UInt32>* QuestList; // 0x18
+		::Il2CppArray<::System::UInt32>* QuestList; // 0x10
+		::Il2CppArray<::System::UInt32>* RewardIDList; // 0x18
 		::System::UInt32 GroupID; // 0x20
 		::System::Void _ctor()
 		{

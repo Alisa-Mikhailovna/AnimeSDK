@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SwipeCameraInputMode_TypeDefinitionIndex = 71619;
+	inline static constexpr unsigned int SwipeCameraInputMode_TypeDefinitionIndex = 72829;
 
 	enum class SwipeCameraInputMode : ::System::Int32
 	{

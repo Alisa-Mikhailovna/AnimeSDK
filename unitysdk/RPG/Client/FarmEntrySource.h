@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FarmEntrySource_TypeDefinitionIndex = 67518;
+	inline static constexpr unsigned int FarmEntrySource_TypeDefinitionIndex = 68710;
 
 	enum class FarmEntrySource : ::System::UInt32
 	{

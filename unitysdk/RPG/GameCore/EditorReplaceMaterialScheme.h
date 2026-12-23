@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EditorReplaceMaterialScheme; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EDITORREPLACEMATERIALSCHEME_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86C320)
-#define RPG_GAMECORE_EDITORREPLACEMATERIALSCHEME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86C1A0)
+#define RPG_GAMECORE_EDITORREPLACEMATERIALSCHEME_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7011A0)
+#define RPG_GAMECORE_EDITORREPLACEMATERIALSCHEME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F701020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EditorReplaceMaterialScheme_TypeDefinitionIndex = 17600;
+	inline static constexpr unsigned int EditorReplaceMaterialScheme_TypeDefinitionIndex = 18219;
 
 	class EditorReplaceMaterialScheme : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeTargetModifierEffectState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NKDKKBDJLEP_CTOR_OFFSET UNITYSDK_OFFSET(0xC516730)
-#define NKDKKBDJLEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC516760)
+#define NKDKKBDJLEP_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC48B0)
+#define NKDKKBDJLEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCC48E0)
 
-inline static constexpr unsigned int NKDKKBDJLEP_TypeDefinitionIndex = 56104;
+inline static constexpr unsigned int NKDKKBDJLEP_TypeDefinitionIndex = 57233;
 
 	class NKDKKBDJLEP
 	{

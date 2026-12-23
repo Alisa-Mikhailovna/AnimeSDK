@@ -9,25 +9,25 @@ namespace RPG::Client::PixAir { class PixAirGameProgressViewModel; }
 namespace RPG::Client::PixAir { class PixAirPrepareContentViewModel; }
 namespace Sofa::Core { class SimpleCommand; }
 
-#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE5A4FF0)
-#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL_GET_BTNSHOWEQUIPASSEMBLE_OFFSET UNITYSDK_OFFSET(0xE5A52C0)
-#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL_SET_BTNSHOWEQUIPASSEMBLE_OFFSET UNITYSDK_OFFSET(0xE5A52D0)
-#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xE5A52E0)
+#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xEF5C290)
+#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL_GET_BTNSHOWEQUIPASSEMBLE_OFFSET UNITYSDK_OFFSET(0xEF5C560)
+#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL_SET_BTNSHOWEQUIPASSEMBLE_OFFSET UNITYSDK_OFFSET(0xEF5C570)
+#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xEF5C580)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirGamePrepareViewModel_TypeDefinitionIndex = 82033;
+	inline static constexpr unsigned int PixAirGamePrepareViewModel_TypeDefinitionIndex = 83944;
 
 	class PixAirGamePrepareViewModel : public ::Sofa::BaseViewModel
 	{
 	public:
 		::Sofa::Core::SimpleCommand* _BtnShowEquipAssemble_k__BackingField; // 0x20
-		::KIICEFFNEGG* _WindowService; // 0x28
-		::RPG::Client::PixAir::PixAirGameProgressViewModel* ProgressViewModel; // 0x30
-		::RPG::Client::PixAir::PixAirBattleEquipsViewModel* BattleEquipsViewModel; // 0x38
-		::LPOOJCMOLDC* _EquipService; // 0x40
-		::JIAPCHALLMF* _GameFlowService; // 0x48
-		::RPG::Client::PixAir::PixAirPrepareContentViewModel* ContentViewModel; // 0x50
+		::RPG::Client::PixAir::PixAirBattleEquipsViewModel* BattleEquipsViewModel; // 0x28
+		::JIAPCHALLMF* _GameFlowService; // 0x30
+		::LPOOJCMOLDC* _EquipService; // 0x38
+		::KIICEFFNEGG* _WindowService; // 0x40
+		::RPG::Client::PixAir::PixAirPrepareContentViewModel* ContentViewModel; // 0x48
+		::RPG::Client::PixAir::PixAirGameProgressViewModel* ProgressViewModel; // 0x50
 		::System::Void _ctor(::KIICEFFNEGG* a1, ::JIAPCHALLMF* a2, ::LPOOJCMOLDC* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::KIICEFFNEGG*, ::JIAPCHALLMF*, ::LPOOJCMOLDC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREVIEWMODEL_CTOR_OFFSET))(this, a1, a2, a3);

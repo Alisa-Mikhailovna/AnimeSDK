@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VREvent_Reserved_t_TypeDefinitionIndex = 40222;
+	inline static constexpr unsigned int VREvent_Reserved_t_TypeDefinitionIndex = 40881;
 
 	struct alignas(4) VREvent_Reserved_t
 	{

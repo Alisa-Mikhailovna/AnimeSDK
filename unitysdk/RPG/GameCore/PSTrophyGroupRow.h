@@ -5,19 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PSTrophyGroupRow; }
 
-#define RPG_GAMECORE_PSTROPHYGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB035D0)
-#define RPG_GAMECORE_PSTROPHYGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB03450)
+#define RPG_GAMECORE_PSTROPHYGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9ADBA0)
+#define RPG_GAMECORE_PSTROPHYGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9ADA20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PSTrophyGroupRow_TypeDefinitionIndex = 13151;
+	inline static constexpr unsigned int PSTrophyGroupRow_TypeDefinitionIndex = 13517;
 
 	class PSTrophyGroupRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 PSTrophyGroup; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID TrophyGroup; // 0x18
+		::RPG::Client::TextID TrophyGroup; // 0x10
+		::System::UInt32 PSTrophyGroup; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PSTROPHYGROUPROW_CTOR_OFFSET))(this);

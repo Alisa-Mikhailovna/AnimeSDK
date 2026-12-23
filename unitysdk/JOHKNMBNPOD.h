@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define JOHKNMBNPOD_DGCGLNOLDIB_OFFSET UNITYSDK_OFFSET(0x165F0)
+#define JOHKNMBNPOD_DGCGLNOLDIB_OFFSET UNITYSDK_OFFSET(0x18EF0)
 
-inline static constexpr unsigned int JOHKNMBNPOD_TypeDefinitionIndex = 81721;
+inline static constexpr unsigned int JOHKNMBNPOD_TypeDefinitionIndex = 83626;
 
 	struct alignas(4) JOHKNMBNPOD
 	{

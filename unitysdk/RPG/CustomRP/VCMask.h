@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int VCMask_TypeDefinitionIndex = 38616;
+	inline static constexpr unsigned int VCMask_TypeDefinitionIndex = 39276;
 
 	enum class VCMask : ::System::Int32
 	{

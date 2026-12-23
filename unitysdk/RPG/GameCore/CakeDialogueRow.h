@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeDialogueRow; }
 
-#define RPG_GAMECORE_CAKEDIALOGUEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E758C90)
-#define RPG_GAMECORE_CAKEDIALOGUEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E758AD0)
+#define RPG_GAMECORE_CAKEDIALOGUEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6078F0)
+#define RPG_GAMECORE_CAKEDIALOGUEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F607730)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeDialogueRow_TypeDefinitionIndex = 13004;
+	inline static constexpr unsigned int CakeDialogueRow_TypeDefinitionIndex = 13370;
 
 	class CakeDialogueRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID RuanMadeCakeDialogue; // 0x10
-		::System::UInt32 ID; // 0x20
-		::System::UInt32 CatID; // 0x24
+		::System::UInt32 CatID; // 0x10
+		::System::UInt32 ID; // 0x14
+		::RPG::Client::TextID RuanMadeCakeDialogue; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CAKEDIALOGUEROW_CTOR_OFFSET))(this);

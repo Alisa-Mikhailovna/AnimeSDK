@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournGameWithGodMode_TypeDefinitionIndex = 69552;
+	inline static constexpr unsigned int IRogueTournGameWithGodMode_TypeDefinitionIndex = 70753;
 
 	class IRogueTournGameWithGodMode
 	{

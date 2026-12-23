@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define BANMMCONAFC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D01E20)
-#define BANMMCONAFC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16D01E60)
-#define BANMMCONAFC___C___DOSPLIT_B__11_1_OFFSET UNITYSDK_OFFSET(0x16D01E70)
+#define BANMMCONAFC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1795F670)
+#define BANMMCONAFC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1795F6B0)
+#define BANMMCONAFC___C___DOSPLIT_B__11_1_OFFSET UNITYSDK_OFFSET(0x1795F6C0)
 
-inline static constexpr unsigned int BANMMCONAFC___c_TypeDefinitionIndex = 80633;
+inline static constexpr unsigned int BANMMCONAFC___c_TypeDefinitionIndex = 82214;
 
 	class BANMMCONAFC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66310);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46CF0);
 		}
 
 		static ::System::Action_1<::UnityEngine::Vector3>** StaticGet___9__11_1()
 		{
-			return (::System::Action_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66318);
+			return (::System::Action_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46CF8);
 		}
 
 		static ::System::Void _cctor()

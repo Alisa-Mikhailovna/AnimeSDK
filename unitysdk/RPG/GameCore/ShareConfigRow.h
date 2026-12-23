@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ShareConfigRow; }
 
-#define RPG_GAMECORE_SHARECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE1F70)
-#define RPG_GAMECORE_SHARECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECE1DD0)
+#define RPG_GAMECORE_SHARECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB89500)
+#define RPG_GAMECORE_SHARECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB89380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShareConfigRow_TypeDefinitionIndex = 14646;
+	inline static constexpr unsigned int ShareConfigRow_TypeDefinitionIndex = 15012;
 
 	class ShareConfigRow : public ::System::Object
 	{

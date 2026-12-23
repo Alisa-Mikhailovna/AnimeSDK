@@ -3,12 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MapPropDef; }
 
-#define BIDDFDEAEGB___C__DISPLAYCLASS39_2_CTOR_OFFSET UNITYSDK_OFFSET(0xBE32E70)
-#define BIDDFDEAEGB___C__DISPLAYCLASS39_2___INITSERVERHOYOGROUPCLIENTENTITYDEF_B__2_OFFSET UNITYSDK_OFFSET(0xBE35170)
+#define BIDDFDEAEGB___C__DISPLAYCLASS39_2_CTOR_OFFSET UNITYSDK_OFFSET(0xC549EC0)
+#define BIDDFDEAEGB___C__DISPLAYCLASS39_2___INITSERVERHOYOGROUPCLIENTENTITYDEF_B__2_OFFSET UNITYSDK_OFFSET(0xC54C1F0)
 
-inline static constexpr unsigned int BIDDFDEAEGB___c__DisplayClass39_2_TypeDefinitionIndex = 63527;
+inline static constexpr unsigned int BIDDFDEAEGB___c__DisplayClass39_2_TypeDefinitionIndex = 64705;
 
-	template <typename T1, typename T2>
 	class BIDDFDEAEGB___c__DisplayClass39_2 : public ::System::Object
 	{
 	public:

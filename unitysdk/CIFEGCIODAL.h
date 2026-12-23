@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CIFEGCIODAL_TypeDefinitionIndex = 62740;
+inline static constexpr unsigned int CIFEGCIODAL_TypeDefinitionIndex = 63901;
 
 	class CIFEGCIODAL
 	{

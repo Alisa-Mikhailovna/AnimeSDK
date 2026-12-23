@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class LOHBCIPAIPI;
 
-#define GGDFGFCEOGA_CTOR_OFFSET UNITYSDK_OFFSET(0x1693D5C0)
-#define GGDFGFCEOGA_HBAHPOFEDDI_OFFSET UNITYSDK_OFFSET(0x1693D5B0)
+#define GGDFGFCEOGA_CTOR_OFFSET UNITYSDK_OFFSET(0x1748EF80)
+#define GGDFGFCEOGA_HBAHPOFEDDI_OFFSET UNITYSDK_OFFSET(0x1748EF70)
 
-inline static constexpr unsigned int GGDFGFCEOGA_TypeDefinitionIndex = 58857;
+inline static constexpr unsigned int GGDFGFCEOGA_TypeDefinitionIndex = 59988;
 
 	class GGDFGFCEOGA : public ::OMAHHACEANO
 	{

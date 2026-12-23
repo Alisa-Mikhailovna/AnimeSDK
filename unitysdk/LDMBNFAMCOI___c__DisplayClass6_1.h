@@ -3,12 +3,11 @@
 #include "unitysdk/System/Object.h"
 class ECNEEKNHIOE;
 
-#define LDMBNFAMCOI___C__DISPLAYCLASS6_1_CTOR_OFFSET UNITYSDK_OFFSET(0xBED3B50)
-#define LDMBNFAMCOI___C__DISPLAYCLASS6_1___REFRESHSUMMONLINK_B__1_OFFSET UNITYSDK_OFFSET(0xBED3D60)
+#define LDMBNFAMCOI___C__DISPLAYCLASS6_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC620C80)
+#define LDMBNFAMCOI___C__DISPLAYCLASS6_1___REFRESHSUMMONLINK_B__1_OFFSET UNITYSDK_OFFSET(0xC620E90)
 
-inline static constexpr unsigned int LDMBNFAMCOI___c__DisplayClass6_1_TypeDefinitionIndex = 83786;
+inline static constexpr unsigned int LDMBNFAMCOI___c__DisplayClass6_1_TypeDefinitionIndex = 85713;
 
-	template <typename T>
 	class LDMBNFAMCOI___c__DisplayClass6_1 : public ::System::Object
 	{
 	public:

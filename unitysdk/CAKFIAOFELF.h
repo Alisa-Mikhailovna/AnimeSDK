@@ -5,20 +5,20 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class HeartDialEmoBlackList; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CAKFIAOFELF_CTOR_OFFSET UNITYSDK_OFFSET(0xCDEFC40)
-#define CAKFIAOFELF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCDEFEB0)
-#define CAKFIAOFELF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDEFC50)
-#define CAKFIAOFELF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCDEFE60)
-#define CAKFIAOFELF_TICK_OFFSET UNITYSDK_OFFSET(0xCDEFEF0)
+#define CAKFIAOFELF_CTOR_OFFSET UNITYSDK_OFFSET(0xD5389C0)
+#define CAKFIAOFELF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD538C30)
+#define CAKFIAOFELF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5389D0)
+#define CAKFIAOFELF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD538BE0)
+#define CAKFIAOFELF_TICK_OFFSET UNITYSDK_OFFSET(0xD538C70)
 
-inline static constexpr unsigned int CAKFIAOFELF_TypeDefinitionIndex = 59402;
+inline static constexpr unsigned int CAKFIAOFELF_TypeDefinitionIndex = 60536;
 
 	class CAKFIAOFELF : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::GameCore::HeartDialEmoBlackList* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::GameEntity* FEECCONDBLP; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::GameEntity* FEECCONDBLP; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::HeartDialEmoBlackList* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::HeartDialEmoBlackList*))((::PBYTE)hIl2Cpp + CAKFIAOFELF_CTOR_OFFSET))(this, a1, a2);

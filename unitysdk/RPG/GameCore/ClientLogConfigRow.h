@@ -5,21 +5,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClientLogConfigRow; }
 namespace RPG::GameCore { class DynamicValue; }
 
-#define RPG_GAMECORE_CLIENTLOGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C7E20)
-#define RPG_GAMECORE_CLIENTLOGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7C7C40)
+#define RPG_GAMECORE_CLIENTLOGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F676860)
+#define RPG_GAMECORE_CLIENTLOGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F676680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClientLogConfigRow_TypeDefinitionIndex = 13305;
+	inline static constexpr unsigned int ClientLogConfigRow_TypeDefinitionIndex = 13671;
 
 	class ClientLogConfigRow : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::DynamicValue* Params; // 0x10
-		::System::Boolean IsWhiteMode; // 0x18
-		::System::Byte _padding0[0x3];
+		::System::UInt32 ID; // 0x18
 		::System::UInt32 Actionid; // 0x1C
-		::System::UInt32 ID; // 0x20
+		::System::Boolean IsWhiteMode; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CLIENTLOGCONFIGROW_CTOR_OFFSET))(this);

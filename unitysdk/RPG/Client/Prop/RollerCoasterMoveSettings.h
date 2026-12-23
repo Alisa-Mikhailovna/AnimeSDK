@@ -6,11 +6,11 @@
 namespace RPG::Client::Prop { class RollerCoasterMoveSettings_SpeedLineEffectParams; }
 namespace System { class String; }
 
-#define RPG_CLIENT_PROP_ROLLERCOASTERMOVESETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xE7EF060)
+#define RPG_CLIENT_PROP_ROLLERCOASTERMOVESETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xF1A4860)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RollerCoasterMoveSettings_TypeDefinitionIndex = 81539;
+	inline static constexpr unsigned int RollerCoasterMoveSettings_TypeDefinitionIndex = 83444;
 
 	class RollerCoasterMoveSettings : public ::System::Object
 	{

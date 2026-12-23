@@ -10,18 +10,18 @@ namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::UI { class Button; }
 
-#define MIHOYO_SDK_PROTOCOLCONFIRM_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D1356C0)
-#define MIHOYO_SDK_PROTOCOLCONFIRM_CLICKACCEPTBUTTON_OFFSET UNITYSDK_OFFSET(0x1D136320)
-#define MIHOYO_SDK_PROTOCOLCONFIRM_CLICKREFUSEBUTTON_OFFSET UNITYSDK_OFFSET(0x1D136300)
-#define MIHOYO_SDK_PROTOCOLCONFIRM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D136340)
-#define MIHOYO_SDK_PROTOCOLCONFIRM_HIDE_OFFSET UNITYSDK_OFFSET(0x1D135690)
-#define MIHOYO_SDK_PROTOCOLCONFIRM_ONHREFCLICK_OFFSET UNITYSDK_OFFSET(0x1D1362E0)
-#define MIHOYO_SDK_PROTOCOLCONFIRM_SHOW_OFFSET UNITYSDK_OFFSET(0x1D135530)
-#define MIHOYO_SDK_PROTOCOLCONFIRM_UPDATETEXT_OFFSET UNITYSDK_OFFSET(0x1D135BE0)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DF7E4C0)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_CLICKACCEPTBUTTON_OFFSET UNITYSDK_OFFSET(0x1DF7F0C0)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_CLICKREFUSEBUTTON_OFFSET UNITYSDK_OFFSET(0x1DF7F0A0)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7F0E0)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_HIDE_OFFSET UNITYSDK_OFFSET(0x1DF7E490)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_ONHREFCLICK_OFFSET UNITYSDK_OFFSET(0x1DF7F080)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_SHOW_OFFSET UNITYSDK_OFFSET(0x1DF7E330)
+#define MIHOYO_SDK_PROTOCOLCONFIRM_UPDATETEXT_OFFSET UNITYSDK_OFFSET(0x1DF7E9E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolConfirm_TypeDefinitionIndex = 8034;
+	inline static constexpr unsigned int ProtocolConfirm_TypeDefinitionIndex = 8077;
 
 	class ProtocolConfirm : public ::MiHoYo::SDK::UIElement
 	{
@@ -34,14 +34,14 @@ namespace MiHoYo::SDK
 		::System::Action* OnRefuse; // 0x80
 		::System::Action_1<::System::String*>* OnHrefButtonClicked; // 0x88
 		::System::String* noticeContent; // 0x90
-		static ::MiHoYo::SDK::ProtocolConfirm** StaticGet_Instance()
-		{
-			return (::MiHoYo::SDK::ProtocolConfirm**)UnitySDK::FromName("MiHoYo.SDK", "ProtocolConfirm")->GetStaticField(0x19E30);
-		}
-
 		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
 		{
-			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "ProtocolConfirm")->GetStaticField(0x19E38);
+			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "ProtocolConfirm")->GetStaticField(0x7DB0);
+		}
+
+		static ::MiHoYo::SDK::ProtocolConfirm** StaticGet_Instance()
+		{
+			return (::MiHoYo::SDK::ProtocolConfirm**)UnitySDK::FromName("MiHoYo.SDK", "ProtocolConfirm")->GetStaticField(0x7DB8);
 		}
 
 		// static const ::System::String* PrefabName; // 0x0

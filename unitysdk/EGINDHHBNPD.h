@@ -11,19 +11,19 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EGINDHHBNPD_BDBBOLPMGAM_OFFSET UNITYSDK_OFFSET(0x152F0700)
-#define EGINDHHBNPD_CJPBDEOHOGF_OFFSET UNITYSDK_OFFSET(0x152F0A00)
-#define EGINDHHBNPD_CTOR_OFFSET UNITYSDK_OFFSET(0x152F0C00)
-#define EGINDHHBNPD_IJOAKGDPLPL_OFFSET UNITYSDK_OFFSET(0x152F08B0)
-#define EGINDHHBNPD_KKFKKOPCLBG_OFFSET UNITYSDK_OFFSET(0x152F0910)
+#define EGINDHHBNPD_BDBBOLPMGAM_OFFSET UNITYSDK_OFFSET(0x16BE7FE0)
+#define EGINDHHBNPD_CJPBDEOHOGF_OFFSET UNITYSDK_OFFSET(0x16BE82E0)
+#define EGINDHHBNPD_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE84E0)
+#define EGINDHHBNPD_IJOAKGDPLPL_OFFSET UNITYSDK_OFFSET(0x16BE8190)
+#define EGINDHHBNPD_KKFKKOPCLBG_OFFSET UNITYSDK_OFFSET(0x16BE81F0)
 
-inline static constexpr unsigned int EGINDHHBNPD_TypeDefinitionIndex = 54900;
+inline static constexpr unsigned int EGINDHHBNPD_TypeDefinitionIndex = 56029;
 
 	class EGINDHHBNPD : public ::KIFCLJJAOFJ
 	{
 	public:
-		::System::Collections::Generic::List_1<::CBLPNGOLFGM*>* IHDKHABKMDI; // 0x20
-		::System::Action* HPNACLGCGPB; // 0x28
+		::System::Action* HPNACLGCGPB; // 0x20
+		::System::Collections::Generic::List_1<::CBLPNGOLFGM*>* IHDKHABKMDI; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EGINDHHBNPD_CTOR_OFFSET))(this);

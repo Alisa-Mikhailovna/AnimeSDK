@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int RigidbodyConstraints_TypeDefinitionIndex = 5305;
+	inline static constexpr unsigned int RigidbodyConstraints_TypeDefinitionIndex = 5317;
 
 	enum class RigidbodyConstraints : ::System::Int32
 	{

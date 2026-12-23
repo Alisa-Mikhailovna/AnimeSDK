@@ -7,16 +7,16 @@ class GHLNPFDIJLF;
 class JCLBAEHIBLA;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GGGFPEMNIMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1693E450)
-#define GGGFPEMNIMN_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1693E470)
+#define GGGFPEMNIMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1748FE00)
+#define GGGFPEMNIMN_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1748FE20)
 
-inline static constexpr unsigned int GGGFPEMNIMN_TypeDefinitionIndex = 61633;
+inline static constexpr unsigned int GGGFPEMNIMN_TypeDefinitionIndex = 62787;
 
 	class GGGFPEMNIMN : public ::EFNJLACKEDH
 	{
 	public:
-		::JCLBAEHIBLA* NOKJFPPOHKM; // 0x18
-		::System::Collections::Generic::List_1<::GHLNPFDIJLF*>* LOIGPFNCEHA; // 0x20
+		::System::Collections::Generic::List_1<::GHLNPFDIJLF*>* LOIGPFNCEHA; // 0x18
+		::JCLBAEHIBLA* NOKJFPPOHKM; // 0x20
 		::RPG::LittleGameShare::DiceCombatCore::TacticsCardUseCheckResult KKPMKENCGFD; // 0x28
 		::System::UInt32 MPIMEEAIELI; // 0x2C
 		::System::Void _ctor(::BKHHFIJCHEP* a1, ::JCLBAEHIBLA* a2, ::System::UInt32 a3, ::RPG::LittleGameShare::DiceCombatCore::TacticsCardUseCheckResult a4, ::System::Collections::Generic::List_1<::GHLNPFDIJLF*>* a5)

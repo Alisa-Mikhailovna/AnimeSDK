@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class IsometricEnableClusterLighting; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AGMJPIPHCHN_CTOR_OFFSET UNITYSDK_OFFSET(0xF12F310)
-#define AGMJPIPHCHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF12F340)
+#define AGMJPIPHCHN_CTOR_OFFSET UNITYSDK_OFFSET(0xF576860)
+#define AGMJPIPHCHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF576890)
 
-inline static constexpr unsigned int AGMJPIPHCHN_TypeDefinitionIndex = 54086;
+inline static constexpr unsigned int AGMJPIPHCHN_TypeDefinitionIndex = 55215;
 
 	class AGMJPIPHCHN
 	{

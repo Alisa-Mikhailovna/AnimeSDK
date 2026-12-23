@@ -6,21 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClockParkStoryRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CLOCKPARKSTORYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7D55C0)
-#define RPG_GAMECORE_CLOCKPARKSTORYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7D4E60)
+#define RPG_GAMECORE_CLOCKPARKSTORYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F694EF0)
+#define RPG_GAMECORE_CLOCKPARKSTORYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F694790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkStoryRow_TypeDefinitionIndex = 11194;
+	inline static constexpr unsigned int ClockParkStoryRow_TypeDefinitionIndex = 11526;
 
 	class ClockParkStoryRow : public ::System::Object
 	{
 	public:
-		::System::String* StoryJsonPath; // 0x10
-		::System::String* ImgPath; // 0x18
-		::RPG::Client::TextID StoryTitle; // 0x20
-		::System::UInt32 StoryID; // 0x30
+		::System::String* ImgPath; // 0x10
+		::System::String* StoryJsonPath; // 0x18
+		::System::UInt32 StoryID; // 0x20
 		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID StoryTitle; // 0x28
 		::RPG::Client::TextID StoryDesc; // 0x38
 		::System::Void _ctor()
 		{

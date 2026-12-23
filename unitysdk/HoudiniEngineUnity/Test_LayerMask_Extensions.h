@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/LayerMask.h"
 namespace HoudiniEngineUnity { class Test_LayerMask; }
 
-#define HOUDINIENGINEUNITY_TEST_LAYERMASK_EXTENSIONS_TOTESTOBJECT_OFFSET UNITYSDK_OFFSET(0x1CB3BBC0)
+#define HOUDINIENGINEUNITY_TEST_LAYERMASK_EXTENSIONS_TOTESTOBJECT_OFFSET UNITYSDK_OFFSET(0x1D9571F0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_LayerMask_Extensions_TypeDefinitionIndex = 41719;
+	inline static constexpr unsigned int Test_LayerMask_Extensions_TypeDefinitionIndex = 42377;
 
 	class Test_LayerMask_Extensions : public ::System::Object
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FreeStyleCharacterIDMapping; }
 namespace RPG::GameCore { class FreeStyleCharacterIDMappingConfig; }
 
-#define RPG_GAMECORE_FREESTYLECHARACTERIDMAPPINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FE190)
-#define RPG_GAMECORE_FREESTYLECHARACTERIDMAPPINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FE0D0)
+#define RPG_GAMECORE_FREESTYLECHARACTERIDMAPPINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F793A80)
+#define RPG_GAMECORE_FREESTYLECHARACTERIDMAPPINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7939C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleCharacterIDMappingConfig_TypeDefinitionIndex = 16475;
+	inline static constexpr unsigned int FreeStyleCharacterIDMappingConfig_TypeDefinitionIndex = 16906;
 
 	class FreeStyleCharacterIDMappingConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByVariateType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LOKMFMPNNCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC0685E0)
-#define LOKMFMPNNCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0686C0)
+#define LOKMFMPNNCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D6420)
+#define LOKMFMPNNCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7D6500)
 
-inline static constexpr unsigned int LOKMFMPNNCF_TypeDefinitionIndex = 56666;
+inline static constexpr unsigned int LOKMFMPNNCF_TypeDefinitionIndex = 57795;
 
 	class LOKMFMPNNCF
 	{

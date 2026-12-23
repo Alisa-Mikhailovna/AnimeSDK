@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define RPG_CLIENT_CAMERAMODULECONFIGBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xD29D430)
+#define RPG_CLIENT_CAMERAMODULECONFIGBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xDBD4700)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraModuleConfigBase_TypeDefinitionIndex = 71626;
+	inline static constexpr unsigned int CameraModuleConfigBase_TypeDefinitionIndex = 72836;
 
 	class CameraModuleConfigBase : public ::UnityEngine::ScriptableObject
 	{

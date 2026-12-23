@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define EPOKJLLDFOK_CTOR_OFFSET UNITYSDK_OFFSET(0x164EBF50)
+#define EPOKJLLDFOK_CTOR_OFFSET UNITYSDK_OFFSET(0x16FC5E00)
 
-inline static constexpr unsigned int EPOKJLLDFOK_TypeDefinitionIndex = 75782;
+inline static constexpr unsigned int EPOKJLLDFOK_TypeDefinitionIndex = 77013;
 
 	class EPOKJLLDFOK : public ::System::Attribute
 	{

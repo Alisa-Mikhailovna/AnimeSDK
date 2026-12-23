@@ -6,19 +6,18 @@
 class FCOEMCEDLNL;
 class IFGDFILPFGL;
 
-#define IFGDFILPFGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0E2250)
-#define IFGDFILPFGL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0E2070)
+#define IFGDFILPFGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF6A9D0)
+#define IFGDFILPFGL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF6A7F0)
 
-inline static constexpr unsigned int IFGDFILPFGL_TypeDefinitionIndex = 14132;
+inline static constexpr unsigned int IFGDFILPFGL_TypeDefinitionIndex = 14498;
 
 	class IFGDFILPFGL : public ::System::Object
 	{
 	public:
 		::System::UInt32 LPNBEANGIGE; // 0x10
 		::RPG::GameCore::LimaoNewsEmployeeStateType BKEMOJMOLBB; // 0x14
-		::System::UInt32 CNHDBLLCFFB; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID EJJIJCCPJHP; // 0x20
+		::RPG::Client::TextID EJJIJCCPJHP; // 0x18
+		::System::UInt32 CNHDBLLCFFB; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IFGDFILPFGL_CTOR_OFFSET))(this);

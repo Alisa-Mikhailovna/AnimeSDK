@@ -4,10 +4,10 @@
 class MMPOBKCOIGH;
 namespace RPG::Client { class AvatarOutfit; }
 
-#define BIHJIOKBACN_CTOR_OFFSET UNITYSDK_OFFSET(0xBE3B890)
-#define BIHJIOKBACN_IAJBHGAOPDG_OFFSET UNITYSDK_OFFSET(0xBE3B840)
+#define BIHJIOKBACN_CTOR_OFFSET UNITYSDK_OFFSET(0xC552930)
+#define BIHJIOKBACN_IAJBHGAOPDG_OFFSET UNITYSDK_OFFSET(0xC5528E0)
 
-inline static constexpr unsigned int BIHJIOKBACN_TypeDefinitionIndex = 64112;
+inline static constexpr unsigned int BIHJIOKBACN_TypeDefinitionIndex = 65290;
 
 	class BIHJIOKBACN : public ::System::Object
 	{

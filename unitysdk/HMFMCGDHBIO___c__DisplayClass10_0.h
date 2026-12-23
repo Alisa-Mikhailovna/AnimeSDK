@@ -5,11 +5,11 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightEquipTrack; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define HMFMCGDHBIO___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D19630)
-#define HMFMCGDHBIO___C__DISPLAYCLASS10_0___TRYASSIGNBASICEQUIP_B__0_OFFSET UNITYSDK_OFFSET(0x16D196C0)
-#define HMFMCGDHBIO___C__DISPLAYCLASS10_0___TRYASSIGNBASICEQUIP_G___NOTAVAILABLE_2_OFFSET UNITYSDK_OFFSET(0x16D196D0)
+#define HMFMCGDHBIO___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17857280)
+#define HMFMCGDHBIO___C__DISPLAYCLASS10_0___TRYASSIGNBASICEQUIP_B__0_OFFSET UNITYSDK_OFFSET(0x17857310)
+#define HMFMCGDHBIO___C__DISPLAYCLASS10_0___TRYASSIGNBASICEQUIP_G___NOTAVAILABLE_2_OFFSET UNITYSDK_OFFSET(0x17857320)
 
-inline static constexpr unsigned int HMFMCGDHBIO___c__DisplayClass10_0_TypeDefinitionIndex = 67123;
+inline static constexpr unsigned int HMFMCGDHBIO___c__DisplayClass10_0_TypeDefinitionIndex = 68315;
 
 	class HMFMCGDHBIO___c__DisplayClass10_0 : public ::System::Object
 	{

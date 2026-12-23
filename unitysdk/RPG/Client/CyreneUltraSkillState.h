@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CyreneUltraSkillState_TypeDefinitionIndex = 73943;
+	inline static constexpr unsigned int CyreneUltraSkillState_TypeDefinitionIndex = 75154;
 
 	enum class CyreneUltraSkillState : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsProjectileHitTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MHKKMDNFGOP_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F9CA0)
-#define MHKKMDNFGOP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1F9CD0)
+#define MHKKMDNFGOP_CTOR_OFFSET UNITYSDK_OFFSET(0xC9826C0)
+#define MHKKMDNFGOP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC9826F0)
 
-inline static constexpr unsigned int MHKKMDNFGOP_TypeDefinitionIndex = 55844;
+inline static constexpr unsigned int MHKKMDNFGOP_TypeDefinitionIndex = 56973;
 
 	class MHKKMDNFGOP
 	{

@@ -3,10 +3,10 @@
 class LAPKGFCDPCD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DLKLGGHNGBA_CTOR_OFFSET UNITYSDK_OFFSET(0x10613180)
-#define DLKLGGHNGBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x106131B0)
+#define DLKLGGHNGBA_CTOR_OFFSET UNITYSDK_OFFSET(0x11679FE0)
+#define DLKLGGHNGBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1167A010)
 
-inline static constexpr unsigned int DLKLGGHNGBA_TypeDefinitionIndex = 56338;
+inline static constexpr unsigned int DLKLGGHNGBA_TypeDefinitionIndex = 57467;
 
 	class DLKLGGHNGBA
 	{

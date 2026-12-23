@@ -5,19 +5,19 @@
 class KAPEMBCNNIG;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GHNIDOJKJMP_CCTOR_OFFSET UNITYSDK_OFFSET(0x16965930)
-#define GHNIDOJKJMP_CTOR_OFFSET UNITYSDK_OFFSET(0x16965920)
-#define GHNIDOJKJMP_ECGJFNEJOGM_OFFSET UNITYSDK_OFFSET(0x169658C0)
-#define GHNIDOJKJMP_KPOEEGOOEPO_OFFSET UNITYSDK_OFFSET(0x16965490)
+#define GHNIDOJKJMP_CCTOR_OFFSET UNITYSDK_OFFSET(0x174BA540)
+#define GHNIDOJKJMP_CTOR_OFFSET UNITYSDK_OFFSET(0x174BA530)
+#define GHNIDOJKJMP_ECGJFNEJOGM_OFFSET UNITYSDK_OFFSET(0x174BA4D0)
+#define GHNIDOJKJMP_KPOEEGOOEPO_OFFSET UNITYSDK_OFFSET(0x174BA0A0)
 
-inline static constexpr unsigned int GHNIDOJKJMP_TypeDefinitionIndex = 73564;
+inline static constexpr unsigned int GHNIDOJKJMP_TypeDefinitionIndex = 74775;
 
 	class GHNIDOJKJMP : public ::System::Object
 	{
 	public:
 		static ::KAPEMBCNNIG** StaticGet_OHAANDBJIOD()
 		{
-			return (::KAPEMBCNNIG**)UnitySDK::FromName("", "GHNIDOJKJMP")->GetStaticField(0x68FE0);
+			return (::KAPEMBCNNIG**)UnitySDK::FromName("", "GHNIDOJKJMP")->GetStaticField(0x61B60);
 		}
 
 		::System::Void _ctor()

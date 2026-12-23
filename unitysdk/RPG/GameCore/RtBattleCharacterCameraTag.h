@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleCharacterCameraTag_TypeDefinitionIndex = 18204;
+	inline static constexpr unsigned int RtBattleCharacterCameraTag_TypeDefinitionIndex = 18824;
 
 	enum class RtBattleCharacterCameraTag : ::System::Int32
 	{

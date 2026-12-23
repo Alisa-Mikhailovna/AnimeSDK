@@ -4,18 +4,18 @@
 class MCHAMBDHPEN;
 namespace System { class Object; }
 
-#define MCHAMBDHPEN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD40C70)
-#define MCHAMBDHPEN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD40CB0)
-#define MCHAMBDHPEN___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x1FD40CC0)
+#define MCHAMBDHPEN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C21780)
+#define MCHAMBDHPEN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C217C0)
+#define MCHAMBDHPEN___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x20C217D0)
 
-inline static constexpr unsigned int MCHAMBDHPEN___c_TypeDefinitionIndex = 25609;
+inline static constexpr unsigned int MCHAMBDHPEN___c_TypeDefinitionIndex = 26267;
 
 	class MCHAMBDHPEN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E540);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D4A0);
 		}
 
 		static ::System::Void _cctor()

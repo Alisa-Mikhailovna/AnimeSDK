@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByPlayerHide; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PEIJFNLJGKP_CTOR_OFFSET UNITYSDK_OFFSET(0xC947E90)
-#define PEIJFNLJGKP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC947EC0)
+#define PEIJFNLJGKP_CTOR_OFFSET UNITYSDK_OFFSET(0xD1974B0)
+#define PEIJFNLJGKP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD1974E0)
 
-inline static constexpr unsigned int PEIJFNLJGKP_TypeDefinitionIndex = 54281;
+inline static constexpr unsigned int PEIJFNLJGKP_TypeDefinitionIndex = 55410;
 
 	class PEIJFNLJGKP
 	{

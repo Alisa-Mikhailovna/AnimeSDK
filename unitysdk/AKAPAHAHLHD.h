@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AKAPAHAHLHD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DE7C4A0)
-#define AKAPAHAHLHD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE7CB00)
-#define AKAPAHAHLHD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DE7C610)
-#define AKAPAHAHLHD_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1DE7C1D0)
-#define AKAPAHAHLHD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DE7BDD0)
-#define AKAPAHAHLHD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DE7C060)
-#define AKAPAHAHLHD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DE7C6B0)
-#define AKAPAHAHLHD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DE7C700)
-#define AKAPAHAHLHD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DE7C4E0)
-#define AKAPAHAHLHD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DE7C000)
-#define AKAPAHAHLHD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DE7C250)
-#define AKAPAHAHLHD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DE7C570)
-#define AKAPAHAHLHD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DE7BD50)
+#define AKAPAHAHLHD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ECE64A0)
+#define AKAPAHAHLHD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ECE6B00)
+#define AKAPAHAHLHD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ECE6610)
+#define AKAPAHAHLHD_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1ECE61D0)
+#define AKAPAHAHLHD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ECE5DD0)
+#define AKAPAHAHLHD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ECE6060)
+#define AKAPAHAHLHD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ECE66B0)
+#define AKAPAHAHLHD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ECE6700)
+#define AKAPAHAHLHD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ECE64E0)
+#define AKAPAHAHLHD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ECE6000)
+#define AKAPAHAHLHD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ECE6250)
+#define AKAPAHAHLHD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ECE6570)
+#define AKAPAHAHLHD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ECE5D50)
 
-inline static constexpr unsigned int AKAPAHAHLHD_TypeDefinitionIndex = 13773;
+inline static constexpr unsigned int AKAPAHAHLHD_TypeDefinitionIndex = 14139;
 
 	class AKAPAHAHLHD : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0x2FE10);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTutorialStageNodeConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTutorialStageNodeConfigRow*>**)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0x2FE18);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0x377C0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0x2FE20);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0x377C8);
 		}
 
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTutorialStageNodeConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0xA150);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTutorialStageNodeConfigRow*>**)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0x377D0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0xA151);
+			return (::System::Boolean*)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0xCF00);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "AKAPAHAHLHD")->GetStaticField(0xCF01);
 		}
 
 		static ::System::Void _cctor()

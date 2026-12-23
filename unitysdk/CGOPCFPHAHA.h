@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CGOPCFPHAHA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA653D0)
+#define CGOPCFPHAHA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38900)
 
-inline static constexpr unsigned int CGOPCFPHAHA_TypeDefinitionIndex = 44869;
+inline static constexpr unsigned int CGOPCFPHAHA_TypeDefinitionIndex = 45566;
 
 	class CGOPCFPHAHA : public ::System::Object
 	{

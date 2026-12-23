@@ -4,9 +4,9 @@
 namespace System::Runtime::Serialization { class ObjectHolder; }
 namespace System::Runtime::Serialization { class ObjectHolderList; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_OBJECTHOLDERLISTENUMERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4BD030)
-#define SYSTEM_RUNTIME_SERIALIZATION_OBJECTHOLDERLISTENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1D4BD170)
-#define SYSTEM_RUNTIME_SERIALIZATION_OBJECTHOLDERLISTENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1D4BD080)
+#define SYSTEM_RUNTIME_SERIALIZATION_OBJECTHOLDERLISTENUMERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2FC7C0)
+#define SYSTEM_RUNTIME_SERIALIZATION_OBJECTHOLDERLISTENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1E2FC900)
+#define SYSTEM_RUNTIME_SERIALIZATION_OBJECTHOLDERLISTENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1E2FC810)
 
 namespace System::Runtime::Serialization
 {
@@ -16,8 +16,8 @@ namespace System::Runtime::Serialization
 	{
 	public:
 		::System::Runtime::Serialization::ObjectHolderList* m_list; // 0x10
-		::System::Int32 m_currPos; // 0x18
-		::System::Int32 m_startingVersion; // 0x1C
+		::System::Int32 m_startingVersion; // 0x18
+		::System::Int32 m_currPos; // 0x1C
 		::System::Boolean m_isFixupEnumerator; // 0x20
 		::System::Void _ctor(::System::Runtime::Serialization::ObjectHolderList* a1, ::System::Boolean a2)
 		{

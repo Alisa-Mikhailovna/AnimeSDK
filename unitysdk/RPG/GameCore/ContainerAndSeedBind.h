@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ContainerAndSeedBind; }
 namespace RPG::GameCore { class ContainerStateToSeedStateConfig; }
 
-#define RPG_GAMECORE_CONTAINERANDSEEDBIND_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7EDDD0)
-#define RPG_GAMECORE_CONTAINERANDSEEDBIND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7EDCB0)
+#define RPG_GAMECORE_CONTAINERANDSEEDBIND_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6AD9C0)
+#define RPG_GAMECORE_CONTAINERANDSEEDBIND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6AD870)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ContainerAndSeedBind_TypeDefinitionIndex = 17740;
+	inline static constexpr unsigned int ContainerAndSeedBind_TypeDefinitionIndex = 18360;
 
 	class ContainerAndSeedBind : public ::RPG::GameCore::JsonConfig
 	{

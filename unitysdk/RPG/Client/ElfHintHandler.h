@@ -4,13 +4,13 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_ELFHINTHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0xD76A460)
-#define RPG_CLIENT_ELFHINTHANDLER_GETCONTENT_OFFSET UNITYSDK_OFFSET(0xD76A4D0)
-#define RPG_CLIENT_ELFHINTHANDLER_SHOW_OFFSET UNITYSDK_OFFSET(0xD76A470)
+#define RPG_CLIENT_ELFHINTHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0xE100EE0)
+#define RPG_CLIENT_ELFHINTHANDLER_GETCONTENT_OFFSET UNITYSDK_OFFSET(0xE100F50)
+#define RPG_CLIENT_ELFHINTHANDLER_SHOW_OFFSET UNITYSDK_OFFSET(0xE100EF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfHintHandler_TypeDefinitionIndex = 65139;
+	inline static constexpr unsigned int ElfHintHandler_TypeDefinitionIndex = 66323;
 
 	class ElfHintHandler : public ::System::Object
 	{

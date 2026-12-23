@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int SerializableDictionary_3_TypeDefinitionIndex = 52964;
+	inline static constexpr unsigned int SerializableDictionary_3_TypeDefinitionIndex = 54076;
 
 	template <typename T1, typename T2, typename T3>
 	class SerializableDictionary_3

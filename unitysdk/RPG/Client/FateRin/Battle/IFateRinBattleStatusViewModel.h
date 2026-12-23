@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattleStatusViewModel_TypeDefinitionIndex = 83733;
+	inline static constexpr unsigned int IFateRinBattleStatusViewModel_TypeDefinitionIndex = 85660;
 
 	class IFateRinBattleStatusViewModel
 	{

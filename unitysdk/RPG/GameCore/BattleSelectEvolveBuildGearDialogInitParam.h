@@ -4,12 +4,12 @@
 namespace RPG::GameCore { class EvolveBuildGearSelectInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_BATTLESELECTEVOLVEBUILDGEARDIALOGINITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF04D670)
-#define RPG_GAMECORE_BATTLESELECTEVOLVEBUILDGEARDIALOGINITPARAM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF04D5E0)
+#define RPG_GAMECORE_BATTLESELECTEVOLVEBUILDGEARDIALOGINITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFA46890)
+#define RPG_GAMECORE_BATTLESELECTEVOLVEBUILDGEARDIALOGINITPARAM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFA46800)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleSelectEvolveBuildGearDialogInitParam_TypeDefinitionIndex = 59910;
+	inline static constexpr unsigned int BattleSelectEvolveBuildGearDialogInitParam_TypeDefinitionIndex = 61046;
 
 	class BattleSelectEvolveBuildGearDialogInitParam : public ::System::Object
 	{

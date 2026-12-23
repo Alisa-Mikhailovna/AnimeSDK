@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearRegardAsAttackType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JGGNPDLOLMM_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B4130)
-#define JGGNPDLOLMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9B4160)
+#define JGGNPDLOLMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC098470)
+#define JGGNPDLOLMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0984A0)
 
-inline static constexpr unsigned int JGGNPDLOLMM_TypeDefinitionIndex = 56139;
+inline static constexpr unsigned int JGGNPDLOLMM_TypeDefinitionIndex = 57268;
 
 	class JGGNPDLOLMM
 	{

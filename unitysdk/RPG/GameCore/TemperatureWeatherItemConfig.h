@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TemperatureWeatherItemConfig; }
 
-#define RPG_GAMECORE_TEMPERATUREWEATHERITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2F420)
-#define RPG_GAMECORE_TEMPERATUREWEATHERITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2F230)
+#define RPG_GAMECORE_TEMPERATUREWEATHERITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD9400)
+#define RPG_GAMECORE_TEMPERATUREWEATHERITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD9210)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TemperatureWeatherItemConfig_TypeDefinitionIndex = 23214;
+	inline static constexpr unsigned int TemperatureWeatherItemConfig_TypeDefinitionIndex = 23862;
 
 	class TemperatureWeatherItemConfig : public ::RPG::GameCore::JsonConfig
 	{

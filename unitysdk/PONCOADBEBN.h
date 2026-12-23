@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DisableHeadLookAtOverride; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PONCOADBEBN_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA69A0)
-#define PONCOADBEBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA69D0)
+#define PONCOADBEBN_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D26C0)
+#define PONCOADBEBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4D26F0)
 
-inline static constexpr unsigned int PONCOADBEBN_TypeDefinitionIndex = 59322;
+inline static constexpr unsigned int PONCOADBEBN_TypeDefinitionIndex = 60456;
 
 	class PONCOADBEBN
 	{

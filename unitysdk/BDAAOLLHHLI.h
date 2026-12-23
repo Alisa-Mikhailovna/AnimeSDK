@@ -7,30 +7,30 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define BDAAOLLHHLI_CCTOR_OFFSET UNITYSDK_OFFSET(0x170B26F0)
-#define BDAAOLLHHLI_GPKIEBPEKDG_OFFSET UNITYSDK_OFFSET(0x170B1BA0)
-#define BDAAOLLHHLI_IJBLECNCCFA_OFFSET UNITYSDK_OFFSET(0x170B1C80)
-#define BDAAOLLHHLI_OCJGPCNJDGG_OFFSET UNITYSDK_OFFSET(0x170B2500)
-#define BDAAOLLHHLI_PFNCKNAICGC_OFFSET UNITYSDK_OFFSET(0x170B2580)
+#define BDAAOLLHHLI_CCTOR_OFFSET UNITYSDK_OFFSET(0xBB1C8E0)
+#define BDAAOLLHHLI_GPKIEBPEKDG_OFFSET UNITYSDK_OFFSET(0xBB1BD90)
+#define BDAAOLLHHLI_IJBLECNCCFA_OFFSET UNITYSDK_OFFSET(0xBB1BE70)
+#define BDAAOLLHHLI_OCJGPCNJDGG_OFFSET UNITYSDK_OFFSET(0xBB1C6F0)
+#define BDAAOLLHHLI_PFNCKNAICGC_OFFSET UNITYSDK_OFFSET(0xBB1C770)
 
-inline static constexpr unsigned int BDAAOLLHHLI_TypeDefinitionIndex = 61369;
+inline static constexpr unsigned int BDAAOLLHHLI_TypeDefinitionIndex = 62506;
 
 	class BDAAOLLHHLI : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>** StaticGet_IMDHKOKGNJF()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::GameObject*>**)UnitySDK::FromName("", "BDAAOLLHHLI")->GetStaticField(0x5F7C0);
+			return (::System::Collections::Generic::List_1<::UnityEngine::GameObject*>**)UnitySDK::FromName("", "BDAAOLLHHLI")->GetStaticField(0x4A5D0);
 		}
 
 		static ::System::Boolean* StaticGet_HKBBJJEDNJL()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BDAAOLLHHLI")->GetStaticField(0x142E0);
+			return (::System::Boolean*)UnitySDK::FromName("", "BDAAOLLHHLI")->GetStaticField(0x10FE0);
 		}
 
 		static ::UnityEngine::SceneManagement::Scene* StaticGet_PDNJFABBNPL()
 		{
-			return (::UnityEngine::SceneManagement::Scene*)UnitySDK::FromName("", "BDAAOLLHHLI")->GetStaticField(0x142E4);
+			return (::UnityEngine::SceneManagement::Scene*)UnitySDK::FromName("", "BDAAOLLHHLI")->GetStaticField(0x10FE4);
 		}
 
 		// static const ::System::Object HFNCJEJJPJO; // 0x0

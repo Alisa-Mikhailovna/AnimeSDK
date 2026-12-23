@@ -5,10 +5,10 @@
 class CIICMHFLBNF;
 namespace RPG::Client { class ExpeditionBattleTeam; }
 
-#define OFEODCOJNKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F7EE0)
-#define OFEODCOJNKB_HEIJDKMBPMI_OFFSET UNITYSDK_OFFSET(0xC6F7EF0)
+#define OFEODCOJNKB_CTOR_OFFSET UNITYSDK_OFFSET(0xCF19E00)
+#define OFEODCOJNKB_HEIJDKMBPMI_OFFSET UNITYSDK_OFFSET(0xCF19E10)
 
-inline static constexpr unsigned int OFEODCOJNKB_TypeDefinitionIndex = 65382;
+inline static constexpr unsigned int OFEODCOJNKB_TypeDefinitionIndex = 66566;
 
 	class OFEODCOJNKB : public ::System::Object
 	{

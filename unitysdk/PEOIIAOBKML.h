@@ -3,10 +3,10 @@
 class DFFLGKHHLLH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PEOIIAOBKML_CTOR_OFFSET UNITYSDK_OFFSET(0xCAD8970)
-#define PEOIIAOBKML_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCAD89A0)
+#define PEOIIAOBKML_CTOR_OFFSET UNITYSDK_OFFSET(0xD3285E0)
+#define PEOIIAOBKML_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD328610)
 
-inline static constexpr unsigned int PEOIIAOBKML_TypeDefinitionIndex = 55325;
+inline static constexpr unsigned int PEOIIAOBKML_TypeDefinitionIndex = 56454;
 
 	class PEOIIAOBKML
 	{

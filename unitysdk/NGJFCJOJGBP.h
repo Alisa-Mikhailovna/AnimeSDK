@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/PlayerFlipState.h"
 #include "unitysdk/System/Object.h"
 
-#define NGJFCJOJGBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB22B00)
+#define NGJFCJOJGBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E975470)
 
-inline static constexpr unsigned int NGJFCJOJGBP_TypeDefinitionIndex = 43316;
+inline static constexpr unsigned int NGJFCJOJGBP_TypeDefinitionIndex = 43964;
 
 	class NGJFCJOJGBP : public ::System::Object
 	{

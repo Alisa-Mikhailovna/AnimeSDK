@@ -7,22 +7,22 @@ namespace RPG { class OutlinePostFXMonoPlugin; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Texture; }
 
-#define RPG_OUTLINEPOSTFXBEHAVIOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xF343FA0)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xF343D30)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xF343F80)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_EAHHOGMDPDK_OFFSET UNITYSDK_OFFSET(0xF343DA0)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_GET__OWNERMONOPLUGIN_OFFSET UNITYSDK_OFFSET(0xF343170)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_HCNNPOEJPMM_OFFSET UNITYSDK_OFFSET(0xF343A90)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_JPKHCNDFAEL_OFFSET UNITYSDK_OFFSET(0xF343E50)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xF342D70)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xF343750)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_OIBPOPCFDHA_OFFSET UNITYSDK_OFFSET(0xF343EB0)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xF3431F0)
-#define RPG_OUTLINEPOSTFXBEHAVIOR_TICK_OFFSET UNITYSDK_OFFSET(0xF343F10)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xFD0CC30)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xFD0C9C0)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xFD0CC10)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_EAHHOGMDPDK_OFFSET UNITYSDK_OFFSET(0xFD0CA30)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_GET__OWNERMONOPLUGIN_OFFSET UNITYSDK_OFFSET(0xFD0BEC0)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_HCNNPOEJPMM_OFFSET UNITYSDK_OFFSET(0xFD0C720)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_JPKHCNDFAEL_OFFSET UNITYSDK_OFFSET(0xFD0CAE0)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xFD0BBC0)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xFD0C430)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_OIBPOPCFDHA_OFFSET UNITYSDK_OFFSET(0xFD0CB40)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xFD0BF00)
+#define RPG_OUTLINEPOSTFXBEHAVIOR_TICK_OFFSET UNITYSDK_OFFSET(0xFD0CBA0)
 
 namespace RPG
 {
-	inline static constexpr unsigned int OutlinePostFXBehavior_TypeDefinitionIndex = 52801;
+	inline static constexpr unsigned int OutlinePostFXBehavior_TypeDefinitionIndex = 53884;
 
 	class OutlinePostFXBehavior : public ::RPG::Client::TABehaviorBase
 	{
@@ -33,97 +33,97 @@ namespace RPG
 		::UnityEngine::RenderTexture* _glowBlurRT; // 0x48
 		static ::RPG::OutlinePostFXBehavior_KNEPAJDLOAF** StaticGet__outlineCmdCb()
 		{
-			return (::RPG::OutlinePostFXBehavior_KNEPAJDLOAF**)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x73A40);
+			return (::RPG::OutlinePostFXBehavior_KNEPAJDLOAF**)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x77A90);
 		}
 
 		static ::RPG::OutlinePostFXBehavior_GICJGOPKKEK** StaticGet__outlineFinalCmdCb()
 		{
-			return (::RPG::OutlinePostFXBehavior_GICJGOPKKEK**)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x73A48);
-		}
-
-		static ::System::Int32* StaticGet__OutlineColorID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16380);
-		}
-
-		static ::System::Int32* StaticGet__GlowSelfTexID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16384);
-		}
-
-		static ::System::Int32* StaticGet__DepthTestBiasID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16388);
-		}
-
-		static ::System::Int32* StaticGet__GlowColorID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x1638C);
+			return (::RPG::OutlinePostFXBehavior_GICJGOPKKEK**)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x77A98);
 		}
 
 		static ::System::Int32* StaticGet__GlowRangeID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16390);
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x162F0);
+		}
+
+		static ::System::Int32* StaticGet__OutlineColorID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x162F4);
 		}
 
 		static ::System::Int32* StaticGet__GlowQuarterID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16394);
-		}
-
-		static ::System::Int32* StaticGet__StitchModeID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16398);
-		}
-
-		static ::System::Int32* StaticGet__GlowEighthID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x1639C);
-		}
-
-		static ::System::Int32* StaticGet__HideNPCPartsID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163A0);
-		}
-
-		static ::System::Int32* StaticGet__BlurDirectionID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163A4);
-		}
-
-		static ::System::Int32* StaticGet__OutlineOccludedAlphaID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163A8);
-		}
-
-		static ::System::Int32* StaticGet__ObjectIdID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163AC);
-		}
-
-		static ::System::Int32* StaticGet__OutlineMaskRTID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163B0);
-		}
-
-		static ::System::Int32* StaticGet__ShowPartID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163B4);
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x162F8);
 		}
 
 		static ::System::Int32* StaticGet__GlowIntensityID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163B8);
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x162FC);
+		}
+
+		static ::System::Int32* StaticGet__GlowSelfTexID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16300);
+		}
+
+		static ::System::Int32* StaticGet__GlowEighthID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16304);
+		}
+
+		static ::System::Int32* StaticGet__DepthTestBiasID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16308);
 		}
 
 		static ::System::Int32* StaticGet__DepthRTID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163BC);
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x1630C);
+		}
+
+		static ::System::Int32* StaticGet__BlurDirectionID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16310);
+		}
+
+		static ::System::Int32* StaticGet__StitchModeID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16314);
+		}
+
+		static ::System::Int32* StaticGet__ShowPartID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16318);
+		}
+
+		static ::System::Int32* StaticGet__GlowColorID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x1631C);
+		}
+
+		static ::System::Int32* StaticGet__HideNPCPartsID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16320);
+		}
+
+		static ::System::Int32* StaticGet__OutlineMaskRTID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16324);
+		}
+
+		static ::System::Int32* StaticGet__ObjectIdID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16328);
 		}
 
 		static ::System::Int32* StaticGet__EnableDepthTestID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x163C0);
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x1632C);
+		}
+
+		static ::System::Int32* StaticGet__OutlineOccludedAlphaID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG", "OutlinePostFXBehavior")->GetStaticField(0x16330);
 		}
 
 		// static const ::System::Object GlowSilhouettePass; // 0x0

@@ -6,10 +6,10 @@ class IOGNBKGNPFD;
 namespace Entitas { class IEntity; }
 namespace RPG::GameCore { class BaseLittleGameAbilityValueGetterConfig; }
 
-#define KGCCNAMPFEC_CTOR_OFFSET UNITYSDK_OFFSET(0xBC5E270)
-#define KGCCNAMPFEC_GETVALUE_OFFSET UNITYSDK_OFFSET(0xBC5DE90)
+#define KGCCNAMPFEC_CTOR_OFFSET UNITYSDK_OFFSET(0xC34B160)
+#define KGCCNAMPFEC_GETVALUE_OFFSET UNITYSDK_OFFSET(0xC34AD80)
 
-inline static constexpr unsigned int KGCCNAMPFEC_TypeDefinitionIndex = 79731;
+inline static constexpr unsigned int KGCCNAMPFEC_TypeDefinitionIndex = 81312;
 
 	class KGCCNAMPFEC : public ::System::Object
 	{

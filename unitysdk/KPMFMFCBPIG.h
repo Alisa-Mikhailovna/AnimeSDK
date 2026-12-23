@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BFINOGCFBMJ.h"
 
-#define KPMFMFCBPIG_CTOR_OFFSET UNITYSDK_OFFSET(0xBE16410)
+#define KPMFMFCBPIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC5847C0)
 
-inline static constexpr unsigned int KPMFMFCBPIG_TypeDefinitionIndex = 55450;
+inline static constexpr unsigned int KPMFMFCBPIG_TypeDefinitionIndex = 56579;
 
 	class KPMFMFCBPIG : public ::BFINOGCFBMJ
 	{

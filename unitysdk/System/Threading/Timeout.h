@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/TimeSpan.h"
 
-#define SYSTEM_THREADING_TIMEOUT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2EA300)
+#define SYSTEM_THREADING_TIMEOUT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E128BF0)
 
 namespace System::Threading
 {
@@ -14,7 +14,7 @@ namespace System::Threading
 	public:
 		static ::System::TimeSpan* StaticGet_InfiniteTimeSpan()
 		{
-			return (::System::TimeSpan*)UnitySDK::FromName("System.Threading", "Timeout")->GetStaticField(0x8130);
+			return (::System::TimeSpan*)UnitySDK::FromName("System.Threading", "Timeout")->GetStaticField(0x8D20);
 		}
 
 		static ::System::Void _cctor()

@@ -8,13 +8,13 @@ namespace RPG::GameCore { class PropAttachMove; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPATTACHMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB5DDF0)
-#define RPG_GAMECORE_PROPATTACHMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB5DE20)
-#define RPG_GAMECORE_PROPATTACHMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB5DDA0)
+#define RPG_GAMECORE_PROPATTACHMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA35AF0)
+#define RPG_GAMECORE_PROPATTACHMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA35B20)
+#define RPG_GAMECORE_PROPATTACHMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA35AA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropAttachMove_TypeDefinitionIndex = 22358;
+	inline static constexpr unsigned int PropAttachMove_TypeDefinitionIndex = 23005;
 
 	class PropAttachMove : public ::RPG::GameCore::TaskConfig
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define LDNLBGAJNBC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8BBDF0)
+#define LDNLBGAJNBC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6FF590)
 
-inline static constexpr unsigned int LDNLBGAJNBC_TypeDefinitionIndex = 37809;
+inline static constexpr unsigned int LDNLBGAJNBC_TypeDefinitionIndex = 38469;
 
 	class LDNLBGAJNBC : public ::System::Attribute
 	{

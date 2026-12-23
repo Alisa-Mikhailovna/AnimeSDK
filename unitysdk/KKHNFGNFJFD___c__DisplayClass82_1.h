@@ -6,18 +6,17 @@ namespace RPG::GameCore { class ModifierAffectedPreshowConfig; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System { class Object; }
 
-#define KKHNFGNFJFD___C__DISPLAYCLASS82_1_CTOR_OFFSET UNITYSDK_OFFSET(0xBD14F20)
-#define KKHNFGNFJFD___C__DISPLAYCLASS82_1__ONCASTERMODIFIERPREVIEWAFFECTTARGETS_B__1_OFFSET UNITYSDK_OFFSET(0xBD14F30)
+#define KKHNFGNFJFD___C__DISPLAYCLASS82_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC415C30)
+#define KKHNFGNFJFD___C__DISPLAYCLASS82_1__ONCASTERMODIFIERPREVIEWAFFECTTARGETS_B__1_OFFSET UNITYSDK_OFFSET(0xC415C40)
 
-inline static constexpr unsigned int KKHNFGNFJFD___c__DisplayClass82_1_TypeDefinitionIndex = 73284;
+inline static constexpr unsigned int KKHNFGNFJFD___c__DisplayClass82_1_TypeDefinitionIndex = 74495;
 
-	template <typename T>
 	class KKHNFGNFJFD___c__DisplayClass82_1 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ModifierAffectedPreshowConfig* pPreshowConfig; // 0x10
-		::System::Object* CS___8__locals1; // 0x18
-		::RPG::GameCore::TurnBasedModifierInstance* modifier; // 0x20
+		::System::Object* CS___8__locals1; // 0x10
+		::RPG::GameCore::TurnBasedModifierInstance* modifier; // 0x18
+		::RPG::GameCore::ModifierAffectedPreshowConfig* pPreshowConfig; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KKHNFGNFJFD___C__DISPLAYCLASS82_1_CTOR_OFFSET))(this);

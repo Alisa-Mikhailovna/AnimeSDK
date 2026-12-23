@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DailyActiveTypeRow; }
 
-#define RPG_GAMECORE_DAILYACTIVETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8004B0)
-#define RPG_GAMECORE_DAILYACTIVETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E800390)
+#define RPG_GAMECORE_DAILYACTIVETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C0130)
+#define RPG_GAMECORE_DAILYACTIVETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6C0010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DailyActiveTypeRow_TypeDefinitionIndex = 13185;
+	inline static constexpr unsigned int DailyActiveTypeRow_TypeDefinitionIndex = 13551;
 
 	class DailyActiveTypeRow : public ::System::Object
 	{

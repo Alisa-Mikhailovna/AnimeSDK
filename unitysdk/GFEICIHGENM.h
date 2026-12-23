@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByCurrentBP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GFEICIHGENM_CTOR_OFFSET UNITYSDK_OFFSET(0x16926C20)
-#define GFEICIHGENM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16926D00)
+#define GFEICIHGENM_CTOR_OFFSET UNITYSDK_OFFSET(0x17476E20)
+#define GFEICIHGENM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17476F00)
 
-inline static constexpr unsigned int GFEICIHGENM_TypeDefinitionIndex = 56611;
+inline static constexpr unsigned int GFEICIHGENM_TypeDefinitionIndex = 57740;
 
 	class GFEICIHGENM
 	{

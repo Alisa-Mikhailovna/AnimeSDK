@@ -8,12 +8,12 @@ namespace RPG::GameCore { class ChenLingBattleEffectConfig; }
 namespace RPG::GameCore { class ChenLingBattleEffectTier; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E794190)
-#define RPG_GAMECORE_CHENLINGBATTLEEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7904B0)
+#define RPG_GAMECORE_CHENLINGBATTLEEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F642DE0)
+#define RPG_GAMECORE_CHENLINGBATTLEEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63F100)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleEffectConfig_TypeDefinitionIndex = 15865;
+	inline static constexpr unsigned int ChenLingBattleEffectConfig_TypeDefinitionIndex = 16235;
 
 	class ChenLingBattleEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

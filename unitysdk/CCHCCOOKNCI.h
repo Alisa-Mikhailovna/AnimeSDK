@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DeployPuzzleChangeLineIntensity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CCHCCOOKNCI_CTOR_OFFSET UNITYSDK_OFFSET(0xCE2E810)
-#define CCHCCOOKNCI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE2E840)
+#define CCHCCOOKNCI_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E8B70)
+#define CCHCCOOKNCI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD7E8BA0)
 
-inline static constexpr unsigned int CCHCCOOKNCI_TypeDefinitionIndex = 59306;
+inline static constexpr unsigned int CCHCCOOKNCI_TypeDefinitionIndex = 60438;
 
 	class CCHCCOOKNCI
 	{

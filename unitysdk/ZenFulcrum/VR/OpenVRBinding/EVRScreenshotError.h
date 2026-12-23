@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRScreenshotError_TypeDefinitionIndex = 40191;
+	inline static constexpr unsigned int EVRScreenshotError_TypeDefinitionIndex = 40850;
 
 	enum class EVRScreenshotError : ::System::Int32
 	{

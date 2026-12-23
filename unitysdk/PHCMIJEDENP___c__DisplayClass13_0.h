@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GMDIBFIGIEG;
 
-#define PHCMIJEDENP___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6FF4E0)
-#define PHCMIJEDENP___C__DISPLAYCLASS13_0__GETTALENTPOINT_B__0_OFFSET UNITYSDK_OFFSET(0x1D6FF4F0)
+#define PHCMIJEDENP___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E542400)
+#define PHCMIJEDENP___C__DISPLAYCLASS13_0__GETTALENTPOINT_B__0_OFFSET UNITYSDK_OFFSET(0x1E542410)
 
-inline static constexpr unsigned int PHCMIJEDENP___c__DisplayClass13_0_TypeDefinitionIndex = 42851;
+inline static constexpr unsigned int PHCMIJEDENP___c__DisplayClass13_0_TypeDefinitionIndex = 43496;
 
 	class PHCMIJEDENP___c__DisplayClass13_0 : public ::System::Object
 	{

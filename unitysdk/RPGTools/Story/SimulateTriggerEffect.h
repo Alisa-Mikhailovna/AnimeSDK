@@ -3,11 +3,11 @@
 #include "unitysdk/RPGTools/Story/CapturePropConfig.h"
 namespace RPG::GameCore { class TriggerEffectList; }
 
-#define RPGTOOLS_STORY_SIMULATETRIGGEREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0xF382B70)
+#define RPGTOOLS_STORY_SIMULATETRIGGEREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0xFD56830)
 
 namespace RPGTools::Story
 {
-	inline static constexpr unsigned int SimulateTriggerEffect_TypeDefinitionIndex = 50029;
+	inline static constexpr unsigned int SimulateTriggerEffect_TypeDefinitionIndex = 50893;
 
 	class SimulateTriggerEffect : public ::RPGTools::Story::CapturePropConfig
 	{

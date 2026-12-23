@@ -7,12 +7,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BJJIBNNEOGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3C6E0)
-#define BJJIBNNEOGL_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DA3C980)
-#define BJJIBNNEOGL_FILTER_OFFSET UNITYSDK_OFFSET(0x1DA3C880)
-#define BJJIBNNEOGL_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1DA3C760)
+#define BJJIBNNEOGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88A670)
+#define BJJIBNNEOGL_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E88A910)
+#define BJJIBNNEOGL_FILTER_OFFSET UNITYSDK_OFFSET(0x1E88A810)
+#define BJJIBNNEOGL_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1E88A6F0)
 
-inline static constexpr unsigned int BJJIBNNEOGL_TypeDefinitionIndex = 43845;
+inline static constexpr unsigned int BJJIBNNEOGL_TypeDefinitionIndex = 44503;
 
 	class BJJIBNNEOGL
 	{

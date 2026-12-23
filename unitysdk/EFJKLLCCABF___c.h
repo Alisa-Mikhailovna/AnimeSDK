@@ -5,23 +5,23 @@ class BKLPIMMNFOC;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define EFJKLLCCABF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x14812B70)
-#define EFJKLLCCABF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x14812BB0)
-#define EFJKLLCCABF___C___ENSURETEAMEDITCONTROLLER_B__12_1_OFFSET UNITYSDK_OFFSET(0x14812BC0)
+#define EFJKLLCCABF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x162EBDB0)
+#define EFJKLLCCABF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x162EBDF0)
+#define EFJKLLCCABF___C___ENSURETEAMEDITCONTROLLER_B__12_1_OFFSET UNITYSDK_OFFSET(0x162EBE00)
 
-inline static constexpr unsigned int EFJKLLCCABF___c_TypeDefinitionIndex = 61698;
+inline static constexpr unsigned int EFJKLLCCABF___c_TypeDefinitionIndex = 62852;
 
 	class EFJKLLCCABF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73750);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DC60);
 		}
 
 		static ::System::Func_2<::BKLPIMMNFOC*, ::System::Boolean>** StaticGet___9__12_1()
 		{
-			return (::System::Func_2<::BKLPIMMNFOC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73758);
+			return (::System::Func_2<::BKLPIMMNFOC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DC68);
 		}
 
 		static ::System::Void _cctor()

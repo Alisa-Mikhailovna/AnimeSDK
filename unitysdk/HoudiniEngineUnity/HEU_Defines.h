@@ -3,44 +3,44 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_DEFINES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CA6A300)
-#define HOUDINIENGINEUNITY_HEU_DEFINES_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA6A2F0)
+#define HOUDINIENGINEUNITY_HEU_DEFINES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D885C30)
+#define HOUDINIENGINEUNITY_HEU_DEFINES_CTOR_OFFSET UNITYSDK_OFFSET(0x1D885C20)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_Defines_TypeDefinitionIndex = 41408;
+	inline static constexpr unsigned int HEU_Defines_TypeDefinitionIndex = 42066;
 
 	class HEU_Defines : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_HEU_PLUGIN_PATH()
+		static ::System::String** StaticGet_HEU_TEXTURES_PATH()
 		{
-			return (::System::String**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x5EC70);
-		}
-
-		static ::System::String** StaticGet_HEU_ENGINE_ASSETS()
-		{
-			return (::System::String**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x5EC78);
+			return (::System::String**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x2DC00);
 		}
 
 		static ::System::String** StaticGet_HEU_BAKED_ASSETS_PATH()
 		{
-			return (::System::String**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x5EC80);
+			return (::System::String**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x2DC08);
 		}
 
-		static ::System::String** StaticGet_HEU_TEXTURES_PATH()
+		static ::System::String** StaticGet_HEU_PLUGIN_PATH()
 		{
-			return (::System::String**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x5EC88);
+			return (::System::String**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x2DC10);
 		}
 
-		static ::System::Int32* StaticGet_EDITABLE_MATERIAL_KEY()
+		static ::System::String** StaticGet_HEU_ENGINE_ASSETS()
 		{
-			return (::System::Int32*)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x140B0);
+			return (::System::String**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x2DC18);
 		}
 
 		static ::System::Int32* StaticGet_DEFAULT_MATERIAL_KEY()
 		{
-			return (::System::Int32*)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x140B4);
+			return (::System::Int32*)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x92B0);
+		}
+
+		static ::System::Int32* StaticGet_EDITABLE_MATERIAL_KEY()
+		{
+			return (::System::Int32*)UnitySDK::FromName("HoudiniEngineUnity", "HEU_Defines")->GetStaticField(0x92B4);
 		}
 
 		// static const ::System::String* HEU_PRODUCT_NAME; // 0x0

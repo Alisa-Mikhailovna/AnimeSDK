@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckActionDelayChanged; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BJJKJJJFKEH_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F3C60)
-#define BJJKJJJFKEH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0F3C90)
+#define BJJKJJJFKEH_CTOR_OFFSET UNITYSDK_OFFSET(0xC804DA0)
+#define BJJKJJJFKEH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC804DD0)
 
-inline static constexpr unsigned int BJJKJJJFKEH_TypeDefinitionIndex = 55654;
+inline static constexpr unsigned int BJJKJJJFKEH_TypeDefinitionIndex = 56783;
 
 	class BJJKJJJFKEH
 	{

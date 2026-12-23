@@ -7,22 +7,22 @@ namespace RPG::Client { class MonoUIColorSwitcher; }
 namespace UnityEngine { class Sprite; }
 namespace UnityEngine::UI { class SmoothMask; }
 
-#define JDNDFEHHDEM_CTOR_OFFSET UNITYSDK_OFFSET(0xB920300)
-#define JDNDFEHHDEM_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xB920060)
-#define JDNDFEHHDEM_PHIMKHKMNOH_OFFSET UNITYSDK_OFFSET(0xB920180)
-#define JDNDFEHHDEM__ONBIND_OFFSET UNITYSDK_OFFSET(0xB91FF00)
+#define JDNDFEHHDEM_CTOR_OFFSET UNITYSDK_OFFSET(0xC001340)
+#define JDNDFEHHDEM_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC0010A0)
+#define JDNDFEHHDEM_PHIMKHKMNOH_OFFSET UNITYSDK_OFFSET(0xC0011C0)
+#define JDNDFEHHDEM__ONBIND_OFFSET UNITYSDK_OFFSET(0xC000F40)
 
-inline static constexpr unsigned int JDNDFEHHDEM_TypeDefinitionIndex = 74351;
+inline static constexpr unsigned int JDNDFEHHDEM_TypeDefinitionIndex = 75561;
 
 	class JDNDFEHHDEM : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::SmoothMask* LMAMGADEJDM; // 0x60
-		::FFLFKJJLJEJ* AKEKCBLCBEK; // 0x68
-		::UnityEngine::Sprite* EKHDCANFFIL; // 0x70
-		::RPG::Client::GridFightAugmentConfig* IGHAHBNLIJA; // 0x78
-		::RPG::Client::MonoUIColorSwitcher* NFNKELKMJPJ; // 0x80
-		::System::Double GBOONBHNDFC; // 0x88
+		::RPG::Client::GridFightAugmentConfig* IGHAHBNLIJA; // 0x68
+		::UnityEngine::UI::SmoothMask* LMAMGADEJDM; // 0x70
+		::UnityEngine::Sprite* EKHDCANFFIL; // 0x78
+		::FFLFKJJLJEJ* AKEKCBLCBEK; // 0x80
+		::RPG::Client::MonoUIColorSwitcher* NFNKELKMJPJ; // 0x88
+		::System::Double GBOONBHNDFC; // 0x90
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDNDFEHHDEM_CTOR_OFFSET))(this);

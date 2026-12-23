@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_BossChangePhase; }
 
-#define OOBKLABGHFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D965A90)
-#define OOBKLABGHFP_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D965AA0)
+#define OOBKLABGHFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A9350)
+#define OOBKLABGHFP_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E7A9360)
 
-inline static constexpr unsigned int OOBKLABGHFP_TypeDefinitionIndex = 37258;
+inline static constexpr unsigned int OOBKLABGHFP_TypeDefinitionIndex = 37918;
 
 	class OOBKLABGHFP : public ::AJBKGPOEBFG
 	{

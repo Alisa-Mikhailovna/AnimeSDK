@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropDayOfWeekAction_TypeDefinitionIndex = 10467;
+	inline static constexpr unsigned int PropDayOfWeekAction_TypeDefinitionIndex = 10758;
 
 	enum class PropDayOfWeekAction : ::System::Int32
 	{

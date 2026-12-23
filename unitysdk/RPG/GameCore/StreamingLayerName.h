@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StreamingLayerName_TypeDefinitionIndex = 24890;
+	inline static constexpr unsigned int StreamingLayerName_TypeDefinitionIndex = 25542;
 
 	enum class StreamingLayerName : ::System::Int32
 	{

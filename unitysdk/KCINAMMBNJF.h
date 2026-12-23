@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int KCINAMMBNJF_TypeDefinitionIndex = 48720;
+inline static constexpr unsigned int KCINAMMBNJF_TypeDefinitionIndex = 49568;
 
 	struct alignas(4) KCINAMMBNJF
 	{

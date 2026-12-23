@@ -5,23 +5,23 @@ class WaveSimPanel;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define IOLIAAFBFON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB846770)
-#define IOLIAAFBFON___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB8467B0)
-#define IOLIAAFBFON___C__UPDATEVOLUME_B__161_0_OFFSET UNITYSDK_OFFSET(0xB8467C0)
+#define IOLIAAFBFON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBED6F20)
+#define IOLIAAFBFON___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBED6F60)
+#define IOLIAAFBFON___C__UPDATEVOLUME_B__161_0_OFFSET UNITYSDK_OFFSET(0xBED6F70)
 
-inline static constexpr unsigned int IOLIAAFBFON___c_TypeDefinitionIndex = 48527;
+inline static constexpr unsigned int IOLIAAFBFON___c_TypeDefinitionIndex = 49373;
 
 	class IOLIAAFBFON___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::WaveSimPanel*>** StaticGet___9__161_0()
-		{
-			return (::System::Comparison_1<::WaveSimPanel*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58C60);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58C68);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77A40);
+		}
+
+		static ::System::Comparison_1<::WaveSimPanel*>** StaticGet___9__161_0()
+		{
+			return (::System::Comparison_1<::WaveSimPanel*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77A48);
 		}
 
 		static ::System::Void _cctor()

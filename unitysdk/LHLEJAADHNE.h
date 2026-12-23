@@ -4,9 +4,9 @@
 class BJHMBGLPOLB;
 class OOCCBMLAELL;
 
-#define LHLEJAADHNE_CTOR_OFFSET UNITYSDK_OFFSET(0xBF52530)
+#define LHLEJAADHNE_CTOR_OFFSET UNITYSDK_OFFSET(0xC6B1170)
 
-inline static constexpr unsigned int LHLEJAADHNE_TypeDefinitionIndex = 83362;
+inline static constexpr unsigned int LHLEJAADHNE_TypeDefinitionIndex = 85289;
 
 	class LHLEJAADHNE : public ::System::Object
 	{

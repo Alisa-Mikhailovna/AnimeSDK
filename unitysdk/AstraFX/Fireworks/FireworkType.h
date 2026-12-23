@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Gradient; }
 
-#define ASTRAFX_FIREWORKS_FIREWORKTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x16CD6AB0)
+#define ASTRAFX_FIREWORKS_FIREWORKTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x176B2510)
 
 namespace AstraFX::Fireworks
 {
-	inline static constexpr unsigned int FireworkType_TypeDefinitionIndex = 50099;
+	inline static constexpr unsigned int FireworkType_TypeDefinitionIndex = 50962;
 
 	class FireworkType : public ::System::Object
 	{

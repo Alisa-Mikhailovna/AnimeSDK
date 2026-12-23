@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ACKNOAAIMPC_TypeDefinitionIndex = 28225;
+inline static constexpr unsigned int ACKNOAAIMPC_TypeDefinitionIndex = 28943;
 
 	enum class ACKNOAAIMPC : ::System::Int32
 	{

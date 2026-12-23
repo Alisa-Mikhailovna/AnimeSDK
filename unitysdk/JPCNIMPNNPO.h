@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleAddScore; }
 
-#define JPCNIMPNNPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD79440)
-#define JPCNIMPNNPO_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DD79450)
+#define JPCNIMPNNPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A9D90)
+#define JPCNIMPNNPO_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E8A9DA0)
 
-inline static constexpr unsigned int JPCNIMPNNPO_TypeDefinitionIndex = 44109;
+inline static constexpr unsigned int JPCNIMPNNPO_TypeDefinitionIndex = 44767;
 
 	class JPCNIMPNNPO : public ::BKABEBEPPJK
 	{

@@ -14,65 +14,65 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define FEIDIMNGJJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1660D100)
-#define FEIDIMNGJJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1660D130)
-#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_0_OFFSET UNITYSDK_OFFSET(0x1660D140)
-#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_1_OFFSET UNITYSDK_OFFSET(0x1660D4D0)
-#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_2_OFFSET UNITYSDK_OFFSET(0x1660D880)
-#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_3_OFFSET UNITYSDK_OFFSET(0x1660DC10)
-#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_4_OFFSET UNITYSDK_OFFSET(0x1660D4B0)
-#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_5_OFFSET UNITYSDK_OFFSET(0x1660D860)
-#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_6_OFFSET UNITYSDK_OFFSET(0x1660DBF0)
-#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_7_OFFSET UNITYSDK_OFFSET(0x1660DFA0)
+#define FEIDIMNGJJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17133CB0)
+#define FEIDIMNGJJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17133CE0)
+#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_0_OFFSET UNITYSDK_OFFSET(0x17133CF0)
+#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_1_OFFSET UNITYSDK_OFFSET(0x17134080)
+#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_2_OFFSET UNITYSDK_OFFSET(0x17134430)
+#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_3_OFFSET UNITYSDK_OFFSET(0x171347C0)
+#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_4_OFFSET UNITYSDK_OFFSET(0x17134060)
+#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_5_OFFSET UNITYSDK_OFFSET(0x17134410)
+#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_6_OFFSET UNITYSDK_OFFSET(0x171347A0)
+#define FEIDIMNGJJI___C__HANDLEPOSTPROCESS_B__1_7_OFFSET UNITYSDK_OFFSET(0x17134B50)
 
-inline static constexpr unsigned int FEIDIMNGJJI___c_TypeDefinitionIndex = 69083;
+inline static constexpr unsigned int FEIDIMNGJJI___c_TypeDefinitionIndex = 70284;
 
 	class FEIDIMNGJJI___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::HMJOALIFFGO*>*, ::ODENGLAMPEH*>** StaticGet___9__1_0()
-		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::HMJOALIFFGO*>*, ::ODENGLAMPEH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50AD0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50AD8);
-		}
-
-		static ::System::Func_2<::DJDGPBBPACL*, ::RPG::Client::RogueFormulaData*>** StaticGet___9__1_5()
-		{
-			return (::System::Func_2<::DJDGPBBPACL*, ::RPG::Client::RogueFormulaData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50AE0);
-		}
-
-		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::DPGJKPEOAEL*>*, ::OAAOEKMCCNG*>** StaticGet___9__1_3()
-		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::DPGJKPEOAEL*>*, ::OAAOEKMCCNG*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50AE8);
-		}
-
-		static ::System::Func_2<::HMJOALIFFGO*, ::RPG::Client::RogueFormulaData*>** StaticGet___9__1_4()
-		{
-			return (::System::Func_2<::HMJOALIFFGO*, ::RPG::Client::RogueFormulaData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50AF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FB0);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::OGNDLEOODHN*>*, ::DDGKLDJJBKK*>** StaticGet___9__1_2()
 		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::OGNDLEOODHN*>*, ::DDGKLDJJBKK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50AF8);
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::OGNDLEOODHN*>*, ::DDGKLDJJBKK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FB8);
 		}
 
 		static ::System::Func_2<::DPGJKPEOAEL*, ::RPG::Client::RogueFormulaData*>** StaticGet___9__1_7()
 		{
-			return (::System::Func_2<::DPGJKPEOAEL*, ::RPG::Client::RogueFormulaData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50B00);
+			return (::System::Func_2<::DPGJKPEOAEL*, ::RPG::Client::RogueFormulaData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FC0);
 		}
 
 		static ::System::Func_2<::OGNDLEOODHN*, ::RPG::Client::RogueFormulaData*>** StaticGet___9__1_6()
 		{
-			return (::System::Func_2<::OGNDLEOODHN*, ::RPG::Client::RogueFormulaData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50B08);
+			return (::System::Func_2<::OGNDLEOODHN*, ::RPG::Client::RogueFormulaData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FC8);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::DJDGPBBPACL*>*, ::PHLFCAAANAE*>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::DJDGPBBPACL*>*, ::PHLFCAAANAE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50B10);
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::DJDGPBBPACL*>*, ::PHLFCAAANAE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FD0);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::HMJOALIFFGO*>*, ::ODENGLAMPEH*>** StaticGet___9__1_0()
+		{
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::HMJOALIFFGO*>*, ::ODENGLAMPEH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FD8);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::DPGJKPEOAEL*>*, ::OAAOEKMCCNG*>** StaticGet___9__1_3()
+		{
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::DPGJKPEOAEL*>*, ::OAAOEKMCCNG*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FE0);
+		}
+
+		static ::System::Func_2<::HMJOALIFFGO*, ::RPG::Client::RogueFormulaData*>** StaticGet___9__1_4()
+		{
+			return (::System::Func_2<::HMJOALIFFGO*, ::RPG::Client::RogueFormulaData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FE8);
+		}
+
+		static ::System::Func_2<::DJDGPBBPACL*, ::RPG::Client::RogueFormulaData*>** StaticGet___9__1_5()
+		{
+			return (::System::Func_2<::DJDGPBBPACL*, ::RPG::Client::RogueFormulaData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25FF0);
 		}
 
 		static ::System::Void _cctor()

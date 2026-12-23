@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BoxingClubUIStageEnum_TypeDefinitionIndex = 64393;
+	inline static constexpr unsigned int BoxingClubUIStageEnum_TypeDefinitionIndex = 65571;
 
 	enum class BoxingClubUIStageEnum : ::System::Int32
 	{

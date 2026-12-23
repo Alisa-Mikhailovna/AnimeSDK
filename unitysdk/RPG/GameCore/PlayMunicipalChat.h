@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PlayMunicipalChat; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYMUNICIPALCHAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB476C0)
-#define RPG_GAMECORE_PLAYMUNICIPALCHAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB476D0)
-#define RPG_GAMECORE_PLAYMUNICIPALCHAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB47690)
+#define RPG_GAMECORE_PLAYMUNICIPALCHAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F1C20)
+#define RPG_GAMECORE_PLAYMUNICIPALCHAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F1C30)
+#define RPG_GAMECORE_PLAYMUNICIPALCHAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F1BF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayMunicipalChat_TypeDefinitionIndex = 21106;
+	inline static constexpr unsigned int PlayMunicipalChat_TypeDefinitionIndex = 21753;
 
 	class PlayMunicipalChat : public ::RPG::GameCore::TaskConfig
 	{

@@ -10,13 +10,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_INCLUDETASKLISTTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9996F0)
-#define RPG_GAMECORE_INCLUDETASKLISTTEMPLATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E999700)
-#define RPG_GAMECORE_INCLUDETASKLISTTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9996C0)
+#define RPG_GAMECORE_INCLUDETASKLISTTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F873070)
+#define RPG_GAMECORE_INCLUDETASKLISTTEMPLATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F873080)
+#define RPG_GAMECORE_INCLUDETASKLISTTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F873040)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IncludeTaskListTemplate_TypeDefinitionIndex = 24287;
+	inline static constexpr unsigned int IncludeTaskListTemplate_TypeDefinitionIndex = 24937;
 
 	class IncludeTaskListTemplate : public ::RPG::GameCore::TaskConfig
 	{

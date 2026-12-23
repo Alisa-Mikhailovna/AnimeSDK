@@ -5,9 +5,9 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class ICollection_1; }
 
-#define CFCAMFHPGKC_DJMAKDCNPDA_OFFSET UNITYSDK_OFFSET(0xD36B9C0)
+#define CFCAMFHPGKC_DJMAKDCNPDA_OFFSET UNITYSDK_OFFSET(0xDD72D20)
 
-inline static constexpr unsigned int CFCAMFHPGKC_TypeDefinitionIndex = 64114;
+inline static constexpr unsigned int CFCAMFHPGKC_TypeDefinitionIndex = 65292;
 
 	class CFCAMFHPGKC : public ::System::Object
 	{

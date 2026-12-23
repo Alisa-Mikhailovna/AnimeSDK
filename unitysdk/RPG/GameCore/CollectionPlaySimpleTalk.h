@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CollectionPlaySimpleTalk; }
 namespace RPG::GameCore { class DynamicStringList; }
 namespace RPG::GameCore { class SimpleTalkInfo; }
 
-#define RPG_GAMECORE_COLLECTIONPLAYSIMPLETALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DA3B0)
-#define RPG_GAMECORE_COLLECTIONPLAYSIMPLETALK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7DA3C0)
-#define RPG_GAMECORE_COLLECTIONPLAYSIMPLETALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7DA370)
+#define RPG_GAMECORE_COLLECTIONPLAYSIMPLETALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F699E60)
+#define RPG_GAMECORE_COLLECTIONPLAYSIMPLETALK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F699E70)
+#define RPG_GAMECORE_COLLECTIONPLAYSIMPLETALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F699E20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CollectionPlaySimpleTalk_TypeDefinitionIndex = 20747;
+	inline static constexpr unsigned int CollectionPlaySimpleTalk_TypeDefinitionIndex = 21394;
 
 	class CollectionPlaySimpleTalk : public ::RPG::GameCore::TaskConfig
 	{

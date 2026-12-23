@@ -6,12 +6,12 @@ namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class Object; }
 
-#define RPG_CLIENT_TABEHAVIORBASE___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEC37210)
-#define RPG_CLIENT_TABEHAVIORBASE___C__DISPLAYCLASS8_0__PRELOADDEPENDENTASSET_B__0_OFFSET UNITYSDK_OFFSET(0xEC37610)
+#define RPG_CLIENT_TABEHAVIORBASE___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF62EEB0)
+#define RPG_CLIENT_TABEHAVIORBASE___C__DISPLAYCLASS8_0__PRELOADDEPENDENTASSET_B__0_OFFSET UNITYSDK_OFFSET(0xF62F2B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TABehaviorBase___c__DisplayClass8_0_TypeDefinitionIndex = 72747;
+	inline static constexpr unsigned int TABehaviorBase___c__DisplayClass8_0_TypeDefinitionIndex = 73962;
 
 	class TABehaviorBase___c__DisplayClass8_0 : public ::System::Object
 	{

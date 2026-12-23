@@ -3,10 +3,10 @@
 class DBLFKIDDKDO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGMHDHBIJJM_CTOR_OFFSET UNITYSDK_OFFSET(0xC48B580)
-#define NGMHDHBIJJM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC48B5B0)
+#define NGMHDHBIJJM_CTOR_OFFSET UNITYSDK_OFFSET(0xCC343D0)
+#define NGMHDHBIJJM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC34400)
 
-inline static constexpr unsigned int NGMHDHBIJJM_TypeDefinitionIndex = 56224;
+inline static constexpr unsigned int NGMHDHBIJJM_TypeDefinitionIndex = 57353;
 
 	class NGMHDHBIJJM
 	{

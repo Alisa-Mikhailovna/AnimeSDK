@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int HideStageItemBehaviour_StageItemInfo_TypeDefinitionIndex = 49178;
+	inline static constexpr unsigned int HideStageItemBehaviour_StageItemInfo_TypeDefinitionIndex = 50035;
 
 	struct alignas(8) HideStageItemBehaviour_StageItemInfo
 	{

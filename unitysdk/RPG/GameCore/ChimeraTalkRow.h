@@ -6,20 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraTalkRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERATALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C0220)
-#define RPG_GAMECORE_CHIMERATALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7BFB90)
+#define RPG_GAMECORE_CHIMERATALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66EC00)
+#define RPG_GAMECORE_CHIMERATALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F66E570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraTalkRow_TypeDefinitionIndex = 13112;
+	inline static constexpr unsigned int ChimeraTalkRow_TypeDefinitionIndex = 13478;
 
 	class ChimeraTalkRow : public ::System::Object
 	{
 	public:
 		::System::String* EvPath; // 0x10
-		::System::UInt32 TalkID; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID TalkContent; // 0x20
+		::RPG::Client::TextID TalkContent; // 0x18
+		::System::UInt32 TalkID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHIMERATALKROW_CTOR_OFFSET))(this);

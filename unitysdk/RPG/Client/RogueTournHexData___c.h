@@ -6,25 +6,25 @@ namespace RPG::GameCore { class RogueTournHexRow; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROGUETOURNHEXDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA63000)
-#define RPG_CLIENT_ROGUETOURNHEXDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA63040)
-#define RPG_CLIENT_ROGUETOURNHEXDATA___C__GETALLDATAS_B__41_0_OFFSET UNITYSDK_OFFSET(0xEA63050)
+#define RPG_CLIENT_ROGUETOURNHEXDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF420110)
+#define RPG_CLIENT_ROGUETOURNHEXDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF420150)
+#define RPG_CLIENT_ROGUETOURNHEXDATA___C__GETALLDATAS_B__41_0_OFFSET UNITYSDK_OFFSET(0xF420160)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournHexData___c_TypeDefinitionIndex = 69617;
+	inline static constexpr unsigned int RogueTournHexData___c_TypeDefinitionIndex = 70818;
 
 	class RogueTournHexData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71F00);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76D60);
 		}
 
 		static ::System::Func_2<::RPG::GameCore::RogueTournHexRow*, ::RPG::Client::RogueTournHexData*>** StaticGet___9__41_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::RogueTournHexRow*, ::RPG::Client::RogueTournHexData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71F08);
+			return (::System::Func_2<::RPG::GameCore::RogueTournHexRow*, ::RPG::Client::RogueTournHexData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76D68);
 		}
 
 		static ::System::Void _cctor()

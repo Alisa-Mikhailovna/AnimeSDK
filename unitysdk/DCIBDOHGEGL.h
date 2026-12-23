@@ -5,17 +5,17 @@
 class DCIBDOHGEGL;
 class FCOEMCEDLNL;
 
-#define DCIBDOHGEGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEB2D10)
-#define DCIBDOHGEGL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEB2A00)
+#define DCIBDOHGEGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED29F50)
+#define DCIBDOHGEGL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED29C40)
 
-inline static constexpr unsigned int DCIBDOHGEGL_TypeDefinitionIndex = 14116;
+inline static constexpr unsigned int DCIBDOHGEGL_TypeDefinitionIndex = 14482;
 
 	class DCIBDOHGEGL : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* KCJAICDOHPN; // 0x10
-		::RPG::Client::TextID BBOHFMDPCJP; // 0x18
-		::RPG::Client::TextID OIHMMHAJHHB; // 0x28
+		::RPG::Client::TextID OIHMMHAJHHB; // 0x18
+		::RPG::Client::TextID BBOHFMDPCJP; // 0x28
 		::RPG::Client::TextID KFCJIAKLCFD; // 0x38
 		::System::UInt32 AEONKNDCDKN; // 0x48
 		::System::UInt32 LIIBNDIFNDO; // 0x4C

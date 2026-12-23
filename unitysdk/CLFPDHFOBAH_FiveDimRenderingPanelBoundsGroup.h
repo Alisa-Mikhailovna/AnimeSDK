@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CLFPDHFOBAH_FiveDimRenderingPanelBoundsGroup_TypeDefinitionIndex = 48153;
+inline static constexpr unsigned int CLFPDHFOBAH_FiveDimRenderingPanelBoundsGroup_TypeDefinitionIndex = 48999;
 
 	enum class CLFPDHFOBAH_FiveDimRenderingPanelBoundsGroup : ::System::Byte
 	{

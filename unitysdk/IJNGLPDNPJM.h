@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IJNGLPDNPJM_TypeDefinitionIndex = 70841;
+inline static constexpr unsigned int IJNGLPDNPJM_TypeDefinitionIndex = 72044;
 
 	class IJNGLPDNPJM
 	{

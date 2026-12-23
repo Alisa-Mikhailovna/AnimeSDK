@@ -5,24 +5,24 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GachPoolRewardConfigRow; }
 
-#define RPG_GAMECORE_GACHPOOLREWARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E903E80)
-#define RPG_GAMECORE_GACHPOOLREWARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E903AB0)
+#define RPG_GAMECORE_GACHPOOLREWARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F799770)
+#define RPG_GAMECORE_GACHPOOLREWARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7993A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GachPoolRewardConfigRow_TypeDefinitionIndex = 14782;
+	inline static constexpr unsigned int GachPoolRewardConfigRow_TypeDefinitionIndex = 15150;
 
 	class GachPoolRewardConfigRow : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID Title; // 0x10
-		::RPG::Client::TextID Bubble; // 0x20
-		::System::UInt32 ID; // 0x30
-		::System::UInt32 QuestID; // 0x34
-		::RPG::Client::TextID Tips; // 0x38
-		::System::UInt32 ActivityID; // 0x48
-		::System::UInt32 GachaID; // 0x4C
-		::RPG::Client::TextID Desc; // 0x50
+		::System::UInt32 ActivityID; // 0x20
+		::System::UInt32 QuestID; // 0x24
+		::RPG::Client::TextID Tips; // 0x28
+		::RPG::Client::TextID Bubble; // 0x38
+		::RPG::Client::TextID Desc; // 0x48
+		::System::UInt32 ID; // 0x58
+		::System::UInt32 GachaID; // 0x5C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GACHPOOLREWARDCONFIGROW_CTOR_OFFSET))(this);

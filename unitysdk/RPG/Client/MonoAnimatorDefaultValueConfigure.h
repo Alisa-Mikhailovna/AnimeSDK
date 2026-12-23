@@ -4,12 +4,12 @@
 namespace System { class Object; }
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_MONOANIMATORDEFAULTVALUECONFIGURE_AWAKE_OFFSET UNITYSDK_OFFSET(0xE1BDCC0)
-#define RPG_CLIENT_MONOANIMATORDEFAULTVALUECONFIGURE_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BDE80)
+#define RPG_CLIENT_MONOANIMATORDEFAULTVALUECONFIGURE_AWAKE_OFFSET UNITYSDK_OFFSET(0xEB70B20)
+#define RPG_CLIENT_MONOANIMATORDEFAULTVALUECONFIGURE_CTOR_OFFSET UNITYSDK_OFFSET(0xEB70CE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoAnimatorDefaultValueConfigure_TypeDefinitionIndex = 70461;
+	inline static constexpr unsigned int MonoAnimatorDefaultValueConfigure_TypeDefinitionIndex = 71663;
 
 	class MonoAnimatorDefaultValueConfigure : public ::UnityEngine::MonoBehaviour
 	{

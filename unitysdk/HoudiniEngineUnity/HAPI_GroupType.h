@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_GroupType_TypeDefinitionIndex = 41437;
+	inline static constexpr unsigned int HAPI_GroupType_TypeDefinitionIndex = 42095;
 
 	enum class HAPI_GroupType : ::System::Int32
 	{

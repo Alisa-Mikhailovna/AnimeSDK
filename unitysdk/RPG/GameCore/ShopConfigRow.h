@@ -8,35 +8,35 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ShopConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE5150)
-#define RPG_GAMECORE_SHOPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECE4210)
+#define RPG_GAMECORE_SHOPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB8C6B0)
+#define RPG_GAMECORE_SHOPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB8B7A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShopConfigRow_TypeDefinitionIndex = 15256;
+	inline static constexpr unsigned int ShopConfigRow_TypeDefinitionIndex = 15626;
 
 	class ShopConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* ShopIconPath; // 0x10
+		::Il2CppArray<::System::UInt32>* LimitValue1List; // 0x10
 		::Il2CppArray<::System::UInt32>* LimitValue2List; // 0x18
-		::Il2CppArray<::System::UInt32>* LimitValue1List; // 0x20
-		::System::String* ShopBar; // 0x28
-		::System::UInt32 ShopGroupID; // 0x30
-		::System::UInt32 ShopID; // 0x34
-		::System::UInt32 ScheduleDataID; // 0x38
+		::System::String* ShopBar; // 0x20
+		::System::String* ShopIconPath; // 0x28
+		::System::UInt32 ShopID; // 0x30
+		::System::UInt32 ScheduleDataID; // 0x34
+		::RPG::GameCore::ShopMainType ShopMainType; // 0x38
 		::System::UInt32 ActivityModuleID; // 0x3C
-		::RPG::Client::TextID ShopDesc; // 0x40
-		::RPG::Client::TextID ShopName; // 0x50
-		::System::Boolean HideRemainTime; // 0x60
-		::System::Boolean IsOpen; // 0x61
-		::System::Boolean ServerVerification; // 0x62
+		::RPG::Client::TextID ShopName; // 0x40
+		::System::UInt32 ShopSortID; // 0x50
+		::System::Boolean HideRemainTime; // 0x54
+		::System::Boolean IsOpen; // 0x55
+		::System::Boolean ServerVerification; // 0x56
 		::System::Byte _padding0[0x1];
-		::System::UInt32 ShopType; // 0x64
-		::RPG::GameCore::LimitType LimitType2; // 0x68
-		::RPG::GameCore::LimitType LimitType1; // 0x6C
-		::RPG::GameCore::ShopMainType ShopMainType; // 0x70
-		::System::UInt32 ShopSortID; // 0x74
+		::RPG::GameCore::LimitType LimitType2; // 0x58
+		::System::UInt32 ShopGroupID; // 0x5C
+		::RPG::Client::TextID ShopDesc; // 0x60
+		::RPG::GameCore::LimitType LimitType1; // 0x70
+		::System::UInt32 ShopType; // 0x74
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SHOPCONFIGROW_CTOR_OFFSET))(this);

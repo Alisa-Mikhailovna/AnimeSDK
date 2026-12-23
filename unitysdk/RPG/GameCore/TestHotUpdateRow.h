@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TestHotUpdateRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TESTHOTUPDATEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE30770)
-#define RPG_GAMECORE_TESTHOTUPDATEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE2FC40)
+#define RPG_GAMECORE_TESTHOTUPDATEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCDA750)
+#define RPG_GAMECORE_TESTHOTUPDATEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCD9C20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TestHotUpdateRow_TypeDefinitionIndex = 15437;
+	inline static constexpr unsigned int TestHotUpdateRow_TypeDefinitionIndex = 15807;
 
 	class TestHotUpdateRow : public ::System::Object
 	{

@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CAFLCJEMBAE_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EBC92E0)
-#define CAFLCJEMBAE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBC98E0)
-#define CAFLCJEMBAE_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EBC9450)
-#define CAFLCJEMBAE_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1EBC9090)
-#define CAFLCJEMBAE_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EBC8C90)
-#define CAFLCJEMBAE_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EBC8F20)
-#define CAFLCJEMBAE_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EBC94F0)
-#define CAFLCJEMBAE_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EBC9540)
-#define CAFLCJEMBAE_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EBC9320)
-#define CAFLCJEMBAE_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EBC8EC0)
-#define CAFLCJEMBAE_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EBC9110)
-#define CAFLCJEMBAE_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EBC93B0)
-#define CAFLCJEMBAE_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EBC8C10)
+#define CAFLCJEMBAE_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1FA297A0)
+#define CAFLCJEMBAE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA29DA0)
+#define CAFLCJEMBAE_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1FA29910)
+#define CAFLCJEMBAE_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1FA29550)
+#define CAFLCJEMBAE_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1FA29150)
+#define CAFLCJEMBAE_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1FA293E0)
+#define CAFLCJEMBAE_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1FA299B0)
+#define CAFLCJEMBAE_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1FA29A00)
+#define CAFLCJEMBAE_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1FA297E0)
+#define CAFLCJEMBAE_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1FA29380)
+#define CAFLCJEMBAE_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1FA295D0)
+#define CAFLCJEMBAE_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1FA29870)
+#define CAFLCJEMBAE_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1FA290D0)
 
-inline static constexpr unsigned int CAFLCJEMBAE_TypeDefinitionIndex = 14031;
+inline static constexpr unsigned int CAFLCJEMBAE_TypeDefinitionIndex = 14397;
 
 	class CAFLCJEMBAE : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ItemGiftPackDataRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0x4BFE0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ItemGiftPackDataRow*>**)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0x44750);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0x4BFE8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0x44758);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ItemGiftPackDataRow*>** StaticGet_EHNHPCGDOIO()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ItemGiftPackDataRow*>**)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0x4BFF0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0x44760);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0xF6D0);
+			return (::System::Byte*)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0xFCF0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0xF6D1);
+			return (::System::Boolean*)UnitySDK::FromName("", "CAFLCJEMBAE")->GetStaticField(0xFCF1);
 		}
 
 		static ::System::Void _cctor()

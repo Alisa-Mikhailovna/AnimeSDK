@@ -8,21 +8,21 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class NPCMonsterDataRow; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_NPCMANAGER___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE3BC8D0)
-#define RPG_CLIENT_NPCMANAGER___C__DISPLAYCLASS4_0__CREATENPCMONSTER_B__0_OFFSET UNITYSDK_OFFSET(0xE3C30C0)
+#define RPG_CLIENT_NPCMANAGER___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xED30720)
+#define RPG_CLIENT_NPCMANAGER___C__DISPLAYCLASS4_0__CREATENPCMONSTER_B__0_OFFSET UNITYSDK_OFFSET(0xED370B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NPCManager___c__DisplayClass4_0_TypeDefinitionIndex = 62041;
+	inline static constexpr unsigned int NPCManager___c__DisplayClass4_0_TypeDefinitionIndex = 63202;
 
 	class NPCManager___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::NPCMonsterDataRow* npcMonsterRow; // 0x10
+		::RPG::Client::NPCManager* __4__this; // 0x10
 		::RPG::Client::MapNpcDef* npcDef; // 0x18
-		::System::Action_1<::RPG::GameCore::GameEntity*>* onLoadFinish; // 0x20
-		::RPG::Client::NPCManager* __4__this; // 0x28
-		::RPG::Client::AdventurePhase* adventurePhase; // 0x30
+		::RPG::GameCore::NPCMonsterDataRow* npcMonsterRow; // 0x20
+		::RPG::Client::AdventurePhase* adventurePhase; // 0x28
+		::System::Action_1<::RPG::GameCore::GameEntity*>* onLoadFinish; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_NPCMANAGER___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);

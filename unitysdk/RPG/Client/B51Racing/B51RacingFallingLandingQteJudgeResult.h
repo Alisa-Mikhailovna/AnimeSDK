@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingFallingLandingQteJudgeResult_TypeDefinitionIndex = 84658;
+	inline static constexpr unsigned int B51RacingFallingLandingQteJudgeResult_TypeDefinitionIndex = 87330;
 
 	enum class B51RacingFallingLandingQteJudgeResult : ::System::Int32
 	{

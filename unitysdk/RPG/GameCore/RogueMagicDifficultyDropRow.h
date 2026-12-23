@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMagicDifficultyDropRow; }
 
-#define RPG_GAMECORE_ROGUEMAGICDIFFICULTYDROPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC1D9A0)
-#define RPG_GAMECORE_ROGUEMAGICDIFFICULTYDROPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC1D830)
+#define RPG_GAMECORE_ROGUEMAGICDIFFICULTYDROPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC4B40)
+#define RPG_GAMECORE_ROGUEMAGICDIFFICULTYDROPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAC49D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicDifficultyDropRow_TypeDefinitionIndex = 15008;
+	inline static constexpr unsigned int RogueMagicDifficultyDropRow_TypeDefinitionIndex = 15376;
 
 	class RogueMagicDifficultyDropRow : public ::System::Object
 	{

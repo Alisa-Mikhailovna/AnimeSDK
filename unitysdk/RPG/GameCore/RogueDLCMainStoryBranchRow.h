@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCMainStoryBranchRow; }
 
-#define RPG_GAMECORE_ROGUEDLCMAINSTORYBRANCHROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC0C5B0)
-#define RPG_GAMECORE_ROGUEDLCMAINSTORYBRANCHROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC0C440)
+#define RPG_GAMECORE_ROGUEDLCMAINSTORYBRANCHROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB3850)
+#define RPG_GAMECORE_ROGUEDLCMAINSTORYBRANCHROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAB36E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCMainStoryBranchRow_TypeDefinitionIndex = 14949;
+	inline static constexpr unsigned int RogueDLCMainStoryBranchRow_TypeDefinitionIndex = 15317;
 
 	class RogueDLCMainStoryBranchRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 AeonID; // 0x10
-		::System::UInt32 MainStoryBranchID; // 0x14
-		::System::UInt32 RogueNPCID; // 0x18
+		::System::UInt32 MainStoryBranchID; // 0x10
+		::System::UInt32 RogueNPCID; // 0x14
+		::System::UInt32 AeonID; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEDLCMAINSTORYBRANCHROW_CTOR_OFFSET))(this);

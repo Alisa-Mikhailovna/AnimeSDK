@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSubMissionState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DKHAAKLJIHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE1950)
-#define DKHAAKLJIHJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xFFE1980)
+#define DKHAAKLJIHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x11050210)
+#define DKHAAKLJIHJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x11050240)
 
-inline static constexpr unsigned int DKHAAKLJIHJ_TypeDefinitionIndex = 53699;
+inline static constexpr unsigned int DKHAAKLJIHJ_TypeDefinitionIndex = 54827;
 
 	class DKHAAKLJIHJ
 	{

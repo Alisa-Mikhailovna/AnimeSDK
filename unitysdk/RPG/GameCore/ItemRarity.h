@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemRarity_TypeDefinitionIndex = 10582;
+	inline static constexpr unsigned int ItemRarity_TypeDefinitionIndex = 10873;
 
 	enum class ItemRarity : ::System::Int32
 	{

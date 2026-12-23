@@ -6,21 +6,21 @@ namespace RPG::GameCore { class ChimeraTeamRow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHIMERATEAMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C04A0)
-#define RPG_GAMECORE_CHIMERATEAMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7C0230)
+#define RPG_GAMECORE_CHIMERATEAMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66EE80)
+#define RPG_GAMECORE_CHIMERATEAMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F66EC10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraTeamRow_TypeDefinitionIndex = 13099;
+	inline static constexpr unsigned int ChimeraTeamRow_TypeDefinitionIndex = 13465;
 
 	class ChimeraTeamRow : public ::System::Object
 	{
 	public:
-		::System::String* TeamName; // 0x10
-		::System::String* TeamConfigJson; // 0x18
-		::System::String* TeamAvatarIcon; // 0x20
-		::System::String* TeamIcon; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* RoundTalkMap; // 0x30
+		::System::String* TeamConfigJson; // 0x10
+		::System::String* TeamIcon; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* RoundTalkMap; // 0x20
+		::System::String* TeamAvatarIcon; // 0x28
+		::System::String* TeamName; // 0x30
 		::System::UInt32 TeamID; // 0x38
 		::System::UInt32 Sort; // 0x3C
 		::System::Void _ctor()

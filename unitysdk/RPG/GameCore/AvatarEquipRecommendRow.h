@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarEquipRecommendRow; }
 
-#define RPG_GAMECORE_AVATAREQUIPRECOMMENDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6338E0)
-#define RPG_GAMECORE_AVATAREQUIPRECOMMENDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E6337A0)
+#define RPG_GAMECORE_AVATAREQUIPRECOMMENDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CE2D0)
+#define RPG_GAMECORE_AVATAREQUIPRECOMMENDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4CE190)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarEquipRecommendRow_TypeDefinitionIndex = 12833;
+	inline static constexpr unsigned int AvatarEquipRecommendRow_TypeDefinitionIndex = 13196;
 
 	class AvatarEquipRecommendRow : public ::System::Object
 	{

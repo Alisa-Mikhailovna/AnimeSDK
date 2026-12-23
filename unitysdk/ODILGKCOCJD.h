@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ODILGKCOCJD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E45E670)
-#define ODILGKCOCJD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E45EC40)
-#define ODILGKCOCJD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E45E7E0)
-#define ODILGKCOCJD_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1E45E460)
-#define ODILGKCOCJD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E45E060)
-#define ODILGKCOCJD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E45E2F0)
-#define ODILGKCOCJD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E45E880)
-#define ODILGKCOCJD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E45E8D0)
-#define ODILGKCOCJD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E45E6B0)
-#define ODILGKCOCJD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E45E290)
-#define ODILGKCOCJD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E45E4E0)
-#define ODILGKCOCJD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E45E740)
-#define ODILGKCOCJD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E45DFE0)
+#define ODILGKCOCJD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F2F5540)
+#define ODILGKCOCJD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2F5B10)
+#define ODILGKCOCJD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F2F56B0)
+#define ODILGKCOCJD_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1F2F5330)
+#define ODILGKCOCJD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F2F4F30)
+#define ODILGKCOCJD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F2F51C0)
+#define ODILGKCOCJD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F2F5750)
+#define ODILGKCOCJD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F2F57A0)
+#define ODILGKCOCJD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F2F5580)
+#define ODILGKCOCJD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F2F5160)
+#define ODILGKCOCJD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F2F53B0)
+#define ODILGKCOCJD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F2F5610)
+#define ODILGKCOCJD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F2F4EB0)
 
-inline static constexpr unsigned int ODILGKCOCJD_TypeDefinitionIndex = 11626;
+inline static constexpr unsigned int ODILGKCOCJD_TypeDefinitionIndex = 11989;
 
 	class ODILGKCOCJD : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::JCAOAPBEMJD*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0x4ED10);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::JCAOAPBEMJD*>**)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0x4EC20);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0x4ED18);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0x4EC28);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::JCAOAPBEMJD*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::JCAOAPBEMJD*>**)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0x4ED20);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0x4EC30);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0xFBD0);
+			return (::System::Boolean*)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0x11B60);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0xFBD1);
+			return (::System::Byte*)UnitySDK::FromName("", "ODILGKCOCJD")->GetStaticField(0x11B61);
 		}
 
 		static ::System::Void _cctor()

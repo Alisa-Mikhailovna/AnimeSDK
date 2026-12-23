@@ -4,16 +4,16 @@
 namespace RPG::GameCore { class AudioConfig; }
 namespace System { class String; }
 
-#define EDPHMDDGGGL___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x147E6380)
-#define EDPHMDDGGGL___C__DISPLAYCLASS10_0___SETAUDIOSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x147E6390)
+#define EDPHMDDGGGL___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x15D19830)
+#define EDPHMDDGGGL___C__DISPLAYCLASS10_0___SETAUDIOSTATE_B__0_OFFSET UNITYSDK_OFFSET(0x15D35C10)
 
-inline static constexpr unsigned int EDPHMDDGGGL___c__DisplayClass10_0_TypeDefinitionIndex = 62099;
+inline static constexpr unsigned int EDPHMDDGGGL___c__DisplayClass10_0_TypeDefinitionIndex = 63260;
 
 	class EDPHMDDGGGL___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::System::String* groupName; // 0x10
-		::RPG::GameCore::AudioConfig* audioConfig; // 0x18
+		::RPG::GameCore::AudioConfig* audioConfig; // 0x10
+		::System::String* groupName; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EDPHMDDGGGL___C__DISPLAYCLASS10_0_CTOR_OFFSET))(this);

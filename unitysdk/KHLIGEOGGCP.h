@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define KHLIGEOGGCP_CTOR_OFFSET UNITYSDK_OFFSET(0xBCA0F30)
+#define KHLIGEOGGCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC3938E0)
 
-inline static constexpr unsigned int KHLIGEOGGCP_TypeDefinitionIndex = 48967;
+inline static constexpr unsigned int KHLIGEOGGCP_TypeDefinitionIndex = 49816;
 
 	class KHLIGEOGGCP : public ::UnityEngine::Playables::PlayableBehaviour
 	{

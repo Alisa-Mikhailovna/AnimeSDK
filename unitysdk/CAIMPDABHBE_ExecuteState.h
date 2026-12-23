@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CAIMPDABHBE_ExecuteState_TypeDefinitionIndex = 73102;
+inline static constexpr unsigned int CAIMPDABHBE_ExecuteState_TypeDefinitionIndex = 74313;
 
 	enum class CAIMPDABHBE_ExecuteState : ::System::Int32
 	{

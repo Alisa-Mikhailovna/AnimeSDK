@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ValueEvaluatorConfig; }
 namespace RPG::GameCore { class ValueEvaluatorVec2; }
 
-#define RPG_GAMECORE_VALUEEVALUATORVEC2_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE9ED70)
-#define RPG_GAMECORE_VALUEEVALUATORVEC2_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE9EC90)
+#define RPG_GAMECORE_VALUEEVALUATORVEC2_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD48DA0)
+#define RPG_GAMECORE_VALUEEVALUATORVEC2_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD48CC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ValueEvaluatorVec2_TypeDefinitionIndex = 24497;
+	inline static constexpr unsigned int ValueEvaluatorVec2_TypeDefinitionIndex = 25147;
 
 	class ValueEvaluatorVec2 : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,18 +5,18 @@ class FCOEMCEDLNL;
 class KBOGKMCJGAO;
 namespace System { class String; }
 
-#define LHEBCLLKDFB_BFNIAGIOOAI_OFFSET UNITYSDK_OFFSET(0x1E2EB2E0)
-#define LHEBCLLKDFB_EJDOLLILIMM_OFFSET UNITYSDK_OFFSET(0x1E2EB2B0)
-#define LHEBCLLKDFB_LFANOJFAEDL_OFFSET UNITYSDK_OFFSET(0x1E2EB360)
+#define LHEBCLLKDFB_BFNIAGIOOAI_OFFSET UNITYSDK_OFFSET(0x1F17B9A0)
+#define LHEBCLLKDFB_EJDOLLILIMM_OFFSET UNITYSDK_OFFSET(0x1F17B970)
+#define LHEBCLLKDFB_LFANOJFAEDL_OFFSET UNITYSDK_OFFSET(0x1F17BA20)
 
-inline static constexpr unsigned int LHEBCLLKDFB_TypeDefinitionIndex = 10826;
+inline static constexpr unsigned int LHEBCLLKDFB_TypeDefinitionIndex = 11117;
 
 	class LHEBCLLKDFB : public ::System::Object
 	{
 	public:
 		static ::KBOGKMCJGAO** StaticGet_CEOMOMFGGNF()
 		{
-			return (::KBOGKMCJGAO**)UnitySDK::FromName("", "LHEBCLLKDFB")->GetStaticField(0x12150);
+			return (::KBOGKMCJGAO**)UnitySDK::FromName("", "LHEBCLLKDFB")->GetStaticField(0x4710);
 		}
 
 		static ::System::String* EJDOLLILIMM()

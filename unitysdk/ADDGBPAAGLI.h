@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MarblePauseGame; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADDGBPAAGLI_CTOR_OFFSET UNITYSDK_OFFSET(0xB79CC60)
-#define ADDGBPAAGLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB79CC90)
+#define ADDGBPAAGLI_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEA710)
+#define ADDGBPAAGLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAEA740)
 
-inline static constexpr unsigned int ADDGBPAAGLI_TypeDefinitionIndex = 53410;
+inline static constexpr unsigned int ADDGBPAAGLI_TypeDefinitionIndex = 54523;
 
 	class ADDGBPAAGLI
 	{

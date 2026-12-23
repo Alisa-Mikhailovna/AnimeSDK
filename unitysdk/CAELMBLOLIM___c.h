@@ -4,29 +4,29 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define CAELMBLOLIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB65C50)
-#define CAELMBLOLIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCB65C80)
-#define CAELMBLOLIM___C__OPENSCREENTRANSFER_B__79_2_OFFSET UNITYSDK_OFFSET(0xCB65DA0)
-#define CAELMBLOLIM___C___ONGAMEFINALLEAVE_B__41_0_OFFSET UNITYSDK_OFFSET(0xCB65C90)
+#define CAELMBLOLIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD526EC0)
+#define CAELMBLOLIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD526EF0)
+#define CAELMBLOLIM___C__OPENSCREENTRANSFER_B__79_2_OFFSET UNITYSDK_OFFSET(0xD527010)
+#define CAELMBLOLIM___C___ONGAMEFINALLEAVE_B__41_0_OFFSET UNITYSDK_OFFSET(0xD526F00)
 
-inline static constexpr unsigned int CAELMBLOLIM___c_TypeDefinitionIndex = 61850;
+inline static constexpr unsigned int CAELMBLOLIM___c_TypeDefinitionIndex = 63004;
 
 	class CAELMBLOLIM___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x733B0);
-		}
-
 		static ::System::Action** StaticGet___9__41_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x733B8);
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D460);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D468);
 		}
 
 		static ::System::Action** StaticGet___9__79_2()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x733C0);
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D470);
 		}
 
 		static ::System::Void _cctor()

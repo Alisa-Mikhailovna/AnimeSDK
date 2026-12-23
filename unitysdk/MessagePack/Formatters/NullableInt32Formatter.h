@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class NullableInt32Formatter; }
 
-#define MESSAGEPACK_FORMATTERS_NULLABLEINT32FORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD04810)
-#define MESSAGEPACK_FORMATTERS_NULLABLEINT32FORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD046C0)
-#define MESSAGEPACK_FORMATTERS_NULLABLEINT32FORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD046F0)
-#define MESSAGEPACK_FORMATTERS_NULLABLEINT32FORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD046D0)
+#define MESSAGEPACK_FORMATTERS_NULLABLEINT32FORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB20350)
+#define MESSAGEPACK_FORMATTERS_NULLABLEINT32FORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB20200)
+#define MESSAGEPACK_FORMATTERS_NULLABLEINT32FORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB20230)
+#define MESSAGEPACK_FORMATTERS_NULLABLEINT32FORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB20210)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int NullableInt32Formatter_TypeDefinitionIndex = 7459;
+	inline static constexpr unsigned int NullableInt32Formatter_TypeDefinitionIndex = 7472;
 
 	class NullableInt32Formatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::NullableInt32Formatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::NullableInt32Formatter**)UnitySDK::FromName("MessagePack.Formatters", "NullableInt32Formatter")->GetStaticField(0x47610);
+			return (::MessagePack::Formatters::NullableInt32Formatter**)UnitySDK::FromName("MessagePack.Formatters", "NullableInt32Formatter")->GetStaticField(0x34B00);
 		}
 
 		::System::Void _ctor()

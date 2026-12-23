@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HHJGMFEALEB_TypeDefinitionIndex = 35961;
+inline static constexpr unsigned int HHJGMFEALEB_TypeDefinitionIndex = 36719;
 
 	enum class HHJGMFEALEB : ::System::Int32
 	{

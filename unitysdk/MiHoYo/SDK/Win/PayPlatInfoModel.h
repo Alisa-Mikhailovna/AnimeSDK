@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::Win { class MerchantInfoModel; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_PAYPLATINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF5F7A0)
-#define MIHOYO_SDK_WIN_PAYPLATINFOMODEL_GETPAYPLATTYPE_OFFSET UNITYSDK_OFFSET(0x1CF5F600)
+#define MIHOYO_SDK_WIN_PAYPLATINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD80F90)
+#define MIHOYO_SDK_WIN_PAYPLATINFOMODEL_GETPAYPLATTYPE_OFFSET UNITYSDK_OFFSET(0x1DD80DD0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int PayPlatInfoModel_TypeDefinitionIndex = 9270;
+	inline static constexpr unsigned int PayPlatInfoModel_TypeDefinitionIndex = 9389;
 
 	class PayPlatInfoModel : public ::System::Object
 	{

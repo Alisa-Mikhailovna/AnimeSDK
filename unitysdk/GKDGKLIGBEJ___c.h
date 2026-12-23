@@ -4,23 +4,23 @@
 namespace RPG::Client { class RPGAnimationEvent_AnimationEventCallBack; }
 namespace System { class Object; }
 
-#define GKDGKLIGBEJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x169D02E0)
-#define GKDGKLIGBEJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x169D0310)
-#define GKDGKLIGBEJ___C___ONBIND_B__1_0_OFFSET UNITYSDK_OFFSET(0x169D0320)
+#define GKDGKLIGBEJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1752FD20)
+#define GKDGKLIGBEJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1752FD50)
+#define GKDGKLIGBEJ___C___ONBIND_B__1_0_OFFSET UNITYSDK_OFFSET(0x1752FD60)
 
-inline static constexpr unsigned int GKDGKLIGBEJ___c_TypeDefinitionIndex = 74078;
+inline static constexpr unsigned int GKDGKLIGBEJ___c_TypeDefinitionIndex = 75289;
 
 	class GKDGKLIGBEJ___c : public ::System::Object
 	{
 	public:
 		static ::RPG::Client::RPGAnimationEvent_AnimationEventCallBack** StaticGet___9__1_0()
 		{
-			return (::RPG::Client::RPGAnimationEvent_AnimationEventCallBack**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6ADD0);
+			return (::RPG::Client::RPGAnimationEvent_AnimationEventCallBack**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A1E0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6ADD8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A1E8);
 		}
 
 		static ::System::Void _cctor()

@@ -4,14 +4,14 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define TMPRO_TMP_COLORGRADIENT_CCTOR_OFFSET UNITYSDK_OFFSET(0x2059B5B0)
-#define TMPRO_TMP_COLORGRADIENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x2059B500)
-#define TMPRO_TMP_COLORGRADIENT_CTOR_2_OFFSET UNITYSDK_OFFSET(0x2059B550)
-#define TMPRO_TMP_COLORGRADIENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2059B470)
+#define TMPRO_TMP_COLORGRADIENT_CCTOR_OFFSET UNITYSDK_OFFSET(0x21492A20)
+#define TMPRO_TMP_COLORGRADIENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x21492970)
+#define TMPRO_TMP_COLORGRADIENT_CTOR_2_OFFSET UNITYSDK_OFFSET(0x214929C0)
+#define TMPRO_TMP_COLORGRADIENT_CTOR_OFFSET UNITYSDK_OFFSET(0x214928E0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_ColorGradient_TypeDefinitionIndex = 45622;
+	inline static constexpr unsigned int TMP_ColorGradient_TypeDefinitionIndex = 46450;
 
 	class TMP_ColorGradient : public ::UnityEngine::ScriptableObject
 	{
@@ -23,7 +23,7 @@ namespace TMPro
 		::UnityEngine::Color bottomRight; // 0x4C
 		static ::UnityEngine::Color* StaticGet_k_DefaultColor()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("TMPro", "TMP_ColorGradient")->GetStaticField(0x154C0);
+			return (::UnityEngine::Color*)UnitySDK::FromName("TMPro", "TMP_ColorGradient")->GetStaticField(0x10870);
 		}
 
 		// static const ::System::Object k_DefaultColorMode; // 0x0

@@ -3,10 +3,10 @@
 #include "unitysdk/NOOHPODHIAA.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define GBPPLGFHHOO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC3F500)
-#define GBPPLGFHHOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC3F560)
+#define GBPPLGFHHOO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EAAE480)
+#define GBPPLGFHHOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAAE4E0)
 
-inline static constexpr unsigned int GBPPLGFHHOO_TypeDefinitionIndex = 44521;
+inline static constexpr unsigned int GBPPLGFHHOO_TypeDefinitionIndex = 45179;
 
 	class GBPPLGFHHOO : public ::NOOHPODHIAA
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Marble
 {
-	inline static constexpr unsigned int MarbleNetWorkMsg_TypeDefinitionIndex = 44030;
+	inline static constexpr unsigned int MarbleNetWorkMsg_TypeDefinitionIndex = 44688;
 
 	enum class MarbleNetWorkMsg : ::System::Int32
 	{

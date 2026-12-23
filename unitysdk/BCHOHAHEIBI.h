@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BCHOHAHEIBI_TypeDefinitionIndex = 68920;
+inline static constexpr unsigned int BCHOHAHEIBI_TypeDefinitionIndex = 70121;
 
 	class BCHOHAHEIBI
 	{

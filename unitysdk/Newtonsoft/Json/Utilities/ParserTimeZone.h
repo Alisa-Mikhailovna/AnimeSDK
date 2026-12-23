@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int ParserTimeZone_TypeDefinitionIndex = 9637;
+	inline static constexpr unsigned int ParserTimeZone_TypeDefinitionIndex = 9766;
 
 	enum class ParserTimeZone : ::System::Int32
 	{

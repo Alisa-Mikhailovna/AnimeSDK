@@ -5,11 +5,11 @@ class ICCLDNDNHPD;
 namespace RPG::Client { class ChimeraDuelGameShopStallData; }
 namespace System { class Action; }
 
-#define JJMCGMPFLEC_CTOR_OFFSET UNITYSDK_OFFSET(0xBA2C1E0)
-#define JJMCGMPFLEC_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBA2C1F0)
-#define JJMCGMPFLEC_TICK_OFFSET UNITYSDK_OFFSET(0xBA2C270)
+#define JJMCGMPFLEC_CTOR_OFFSET UNITYSDK_OFFSET(0xC114C70)
+#define JJMCGMPFLEC_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC114C80)
+#define JJMCGMPFLEC_TICK_OFFSET UNITYSDK_OFFSET(0xC114D00)
 
-inline static constexpr unsigned int JJMCGMPFLEC_TypeDefinitionIndex = 81085;
+inline static constexpr unsigned int JJMCGMPFLEC_TypeDefinitionIndex = 82990;
 
 	class JJMCGMPFLEC : public ::System::Object
 	{

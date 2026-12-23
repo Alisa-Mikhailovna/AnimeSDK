@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_GeoType_TypeDefinitionIndex = 41446;
+	inline static constexpr unsigned int HAPI_GeoType_TypeDefinitionIndex = 42104;
 
 	enum class HAPI_GeoType : ::System::Int32
 	{

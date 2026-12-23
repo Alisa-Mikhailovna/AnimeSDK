@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraTeamWorkIncreaseTeamConfig; }
 
-#define RPG_GAMECORE_CHIMERATEAMWORKINCREASETEAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C0750)
-#define RPG_GAMECORE_CHIMERATEAMWORKINCREASETEAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7C0710)
+#define RPG_GAMECORE_CHIMERATEAMWORKINCREASETEAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66F130)
+#define RPG_GAMECORE_CHIMERATEAMWORKINCREASETEAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F66F0F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraTeamWorkIncreaseTeamConfig_TypeDefinitionIndex = 16047;
+	inline static constexpr unsigned int ChimeraTeamWorkIncreaseTeamConfig_TypeDefinitionIndex = 16417;
 
 	class ChimeraTeamWorkIncreaseTeamConfig : public ::RPG::GameCore::JsonConfig
 	{

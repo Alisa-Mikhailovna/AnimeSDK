@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleOnField; }
 
-#define OGCBMGHDEFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4EB30)
-#define OGCBMGHDEFP_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DB4EB40)
+#define OGCBMGHDEFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1C20)
+#define OGCBMGHDEFP_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E9A1C30)
 
-inline static constexpr unsigned int OGCBMGHDEFP_TypeDefinitionIndex = 44095;
+inline static constexpr unsigned int OGCBMGHDEFP_TypeDefinitionIndex = 44753;
 
 	class OGCBMGHDEFP : public ::BKABEBEPPJK
 	{

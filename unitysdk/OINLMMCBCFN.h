@@ -4,16 +4,16 @@
 class FCOEMCEDLNL;
 class OINLMMCBCFN;
 
-#define OINLMMCBCFN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E48E1E0)
-#define OINLMMCBCFN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E48E0F0)
+#define OINLMMCBCFN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F325550)
+#define OINLMMCBCFN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F325460)
 
-inline static constexpr unsigned int OINLMMCBCFN_TypeDefinitionIndex = 13144;
+inline static constexpr unsigned int OINLMMCBCFN_TypeDefinitionIndex = 13510;
 
 	class OINLMMCBCFN : public ::System::Object
 	{
 	public:
-		::System::UInt32 NCKAICABJIK; // 0x10
-		::System::UInt32 DBLDCKODNEN; // 0x14
+		::System::UInt32 DBLDCKODNEN; // 0x10
+		::System::UInt32 NCKAICABJIK; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OINLMMCBCFN_CTOR_OFFSET))(this);

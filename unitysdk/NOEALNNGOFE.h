@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NOEALNNGOFE_TypeDefinitionIndex = 70022;
+inline static constexpr unsigned int NOEALNNGOFE_TypeDefinitionIndex = 71224;
 
 	class NOEALNNGOFE
 	{

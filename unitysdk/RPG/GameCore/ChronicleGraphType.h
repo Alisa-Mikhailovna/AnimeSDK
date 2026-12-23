@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChronicleGraphType_TypeDefinitionIndex = 19155;
+	inline static constexpr unsigned int ChronicleGraphType_TypeDefinitionIndex = 19776;
 
 	enum class ChronicleGraphType : ::System::Int32
 	{

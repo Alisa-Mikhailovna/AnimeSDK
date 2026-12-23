@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PredicateTaskListWithFail; }
 namespace RPG::GameCore { class SwitchCase; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SWITCHCASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEF360)
-#define RPG_GAMECORE_SWITCHCASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDEF370)
-#define RPG_GAMECORE_SWITCHCASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEF320)
+#define RPG_GAMECORE_SWITCHCASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC98FC0)
+#define RPG_GAMECORE_SWITCHCASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC98FD0)
+#define RPG_GAMECORE_SWITCHCASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC98F80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchCase_TypeDefinitionIndex = 24223;
+	inline static constexpr unsigned int SwitchCase_TypeDefinitionIndex = 24873;
 
 	class SwitchCase : public ::RPG::GameCore::TaskConfig
 	{

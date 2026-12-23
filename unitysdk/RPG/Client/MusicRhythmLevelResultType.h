@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MusicRhythmLevelResultType_TypeDefinitionIndex = 63226;
+	inline static constexpr unsigned int MusicRhythmLevelResultType_TypeDefinitionIndex = 64404;
 
 	enum class MusicRhythmLevelResultType : ::System::Int32
 	{

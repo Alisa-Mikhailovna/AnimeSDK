@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SetType_TypeDefinitionIndex = 37688;
+	inline static constexpr unsigned int B2SetType_TypeDefinitionIndex = 38348;
 
 	enum class B2SetType : ::System::Int32
 	{

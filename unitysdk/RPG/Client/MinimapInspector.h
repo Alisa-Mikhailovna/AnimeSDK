@@ -4,13 +4,13 @@
 class MADBGHENHAF;
 namespace RPG::GameCore { class LevelMinimapVolume; }
 
-#define RPG_CLIENT_MINIMAPINSPECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE156160)
-#define RPG_CLIENT_MINIMAPINSPECTOR_GET_HANDLE_OFFSET UNITYSDK_OFFSET(0xE156140)
-#define RPG_CLIENT_MINIMAPINSPECTOR_SET_HANDLE_OFFSET UNITYSDK_OFFSET(0xE156150)
+#define RPG_CLIENT_MINIMAPINSPECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0xEB08C50)
+#define RPG_CLIENT_MINIMAPINSPECTOR_GET_HANDLE_OFFSET UNITYSDK_OFFSET(0xEB08C30)
+#define RPG_CLIENT_MINIMAPINSPECTOR_SET_HANDLE_OFFSET UNITYSDK_OFFSET(0xEB08C40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MinimapInspector_TypeDefinitionIndex = 70456;
+	inline static constexpr unsigned int MinimapInspector_TypeDefinitionIndex = 71658;
 
 	class MinimapInspector : public ::UnityEngine::MonoBehaviour
 	{

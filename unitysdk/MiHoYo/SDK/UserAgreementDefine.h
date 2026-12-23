@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_USERAGREEMENTDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D19DA20)
+#define MIHOYO_SDK_USERAGREEMENTDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC7AD80)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UserAgreementDefine_TypeDefinitionIndex = 7594;
+	inline static constexpr unsigned int UserAgreementDefine_TypeDefinitionIndex = 7609;
 
 	class UserAgreementDefine : public ::System::Object
 	{

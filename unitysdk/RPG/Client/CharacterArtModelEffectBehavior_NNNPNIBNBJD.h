@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CharacterArtModelEffectBehavior_NNNPNIBNBJD_TypeDefinitionIndex = 72221;
+	inline static constexpr unsigned int CharacterArtModelEffectBehavior_NNNPNIBNBJD_TypeDefinitionIndex = 73434;
 
 	class CharacterArtModelEffectBehavior_NNNPNIBNBJD
 	{

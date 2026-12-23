@@ -3,12 +3,12 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define UNITYENGINE_EXITGUIEXCEPTION_CTOR_1_OFFSET UNITYSDK_OFFSET(0x206F5C10)
-#define UNITYENGINE_EXITGUIEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x206F5BB0)
+#define UNITYENGINE_EXITGUIEXCEPTION_CTOR_1_OFFSET UNITYSDK_OFFSET(0x215EBED0)
+#define UNITYENGINE_EXITGUIEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x215EBE70)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ExitGUIException_TypeDefinitionIndex = 5193;
+	inline static constexpr unsigned int ExitGUIException_TypeDefinitionIndex = 5205;
 
 	class ExitGUIException : public ::System::Exception
 	{

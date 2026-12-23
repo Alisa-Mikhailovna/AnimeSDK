@@ -9,11 +9,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class VCameraBlend; }
 namespace System { class String; }
 
-#define RPG_CLIENT_CAMERANAMEDDYNAMICOFFSET_CTOR_OFFSET UNITYSDK_OFFSET(0xD29D5E0)
+#define RPG_CLIENT_CAMERANAMEDDYNAMICOFFSET_CTOR_OFFSET UNITYSDK_OFFSET(0xDBD48B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraNamedDynamicOffset_TypeDefinitionIndex = 71682;
+	inline static constexpr unsigned int CameraNamedDynamicOffset_TypeDefinitionIndex = 72893;
 
 	class CameraNamedDynamicOffset : public ::System::Object
 	{

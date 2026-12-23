@@ -5,12 +5,12 @@ namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_ARWAVINGTIMESYCHRONIZEMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xCCDCB00)
-#define RPG_CLIENT_ARWAVINGTIMESYCHRONIZEMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xCCDCAB0)
+#define RPG_CLIENT_ARWAVINGTIMESYCHRONIZEMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD54C120)
+#define RPG_CLIENT_ARWAVINGTIMESYCHRONIZEMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xD54C0D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ARWavingTimeSychronizeMonoPlugin_TypeDefinitionIndex = 72317;
+	inline static constexpr unsigned int ARWavingTimeSychronizeMonoPlugin_TypeDefinitionIndex = 73532;
 
 	class ARWavingTimeSychronizeMonoPlugin
 	{

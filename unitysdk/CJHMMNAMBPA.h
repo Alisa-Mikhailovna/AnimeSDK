@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FormationMoveAddStream; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CJHMMNAMBPA_CTOR_OFFSET UNITYSDK_OFFSET(0xDB88000)
-#define CJHMMNAMBPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDB88030)
+#define CJHMMNAMBPA_CTOR_OFFSET UNITYSDK_OFFSET(0xE5860A0)
+#define CJHMMNAMBPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE5860D0)
 
-inline static constexpr unsigned int CJHMMNAMBPA_TypeDefinitionIndex = 59368;
+inline static constexpr unsigned int CJHMMNAMBPA_TypeDefinitionIndex = 60502;
 
 	class CJHMMNAMBPA
 	{

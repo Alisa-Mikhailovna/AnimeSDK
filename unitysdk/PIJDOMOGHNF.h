@@ -5,19 +5,19 @@ namespace RPG::GameCore { class CharacterReplaceMaterialVariant; }
 namespace RPG::GameCore { class CharacterReplaceMaterialVariantConfig; }
 namespace System { class String; }
 
-#define PIJDOMOGHNF_CMFEGAGLPGM_OFFSET UNITYSDK_OFFSET(0xCB917F0)
-#define PIJDOMOGHNF_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xCB918D0)
-#define PIJDOMOGHNF_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xCB91700)
-#define PIJDOMOGHNF_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xCB917A0)
+#define PIJDOMOGHNF_CMFEGAGLPGM_OFFSET UNITYSDK_OFFSET(0xD3AEAE0)
+#define PIJDOMOGHNF_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xD3AEB90)
+#define PIJDOMOGHNF_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xD3AEA10)
+#define PIJDOMOGHNF_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xD3AEA90)
 
-inline static constexpr unsigned int PIJDOMOGHNF_TypeDefinitionIndex = 75414;
+inline static constexpr unsigned int PIJDOMOGHNF_TypeDefinitionIndex = 76648;
 
 	class PIJDOMOGHNF : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::CharacterReplaceMaterialVariantConfig** StaticGet_IGHAHBNLIJA()
 		{
-			return (::RPG::GameCore::CharacterReplaceMaterialVariantConfig**)UnitySDK::FromName("", "PIJDOMOGHNF")->GetStaticField(0x71CB0);
+			return (::RPG::GameCore::CharacterReplaceMaterialVariantConfig**)UnitySDK::FromName("", "PIJDOMOGHNF")->GetStaticField(0x78C50);
 		}
 
 		static ::System::Void HCFINLKPIHL()

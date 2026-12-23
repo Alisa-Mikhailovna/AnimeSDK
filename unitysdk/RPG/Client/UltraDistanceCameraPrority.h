@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UltraDistanceCameraPrority_TypeDefinitionIndex = 71681;
+	inline static constexpr unsigned int UltraDistanceCameraPrority_TypeDefinitionIndex = 72892;
 
 	enum class UltraDistanceCameraPrority : ::System::Int32
 	{

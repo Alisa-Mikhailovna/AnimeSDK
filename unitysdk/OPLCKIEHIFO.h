@@ -3,10 +3,10 @@
 class ECEGLOOOCHL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OPLCKIEHIFO_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B1D10)
-#define OPLCKIEHIFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8B1D40)
+#define OPLCKIEHIFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD0BB720)
+#define OPLCKIEHIFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0BB750)
 
-inline static constexpr unsigned int OPLCKIEHIFO_TypeDefinitionIndex = 56219;
+inline static constexpr unsigned int OPLCKIEHIFO_TypeDefinitionIndex = 57348;
 
 	class OPLCKIEHIFO
 	{

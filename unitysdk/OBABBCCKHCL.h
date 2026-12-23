@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveStreamingSource; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OBABBCCKHCL_CTOR_OFFSET UNITYSDK_OFFSET(0xC633EF0)
-#define OBABBCCKHCL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC633F20)
+#define OBABBCCKHCL_CTOR_OFFSET UNITYSDK_OFFSET(0xCDF9F30)
+#define OBABBCCKHCL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDF9F60)
 
-inline static constexpr unsigned int OBABBCCKHCL_TypeDefinitionIndex = 59646;
+inline static constexpr unsigned int OBABBCCKHCL_TypeDefinitionIndex = 60780;
 
 	class OBABBCCKHCL
 	{

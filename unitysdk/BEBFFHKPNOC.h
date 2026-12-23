@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NGHKLMAIFFB.h"
 
-inline static constexpr unsigned int BEBFFHKPNOC_TypeDefinitionIndex = 70445;
+inline static constexpr unsigned int BEBFFHKPNOC_TypeDefinitionIndex = 71647;
 
 	struct alignas(8) BEBFFHKPNOC
 	{

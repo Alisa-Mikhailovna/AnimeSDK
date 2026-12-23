@@ -4,18 +4,18 @@
 class DMPOEAEMPFO;
 class FCOEMCEDLNL;
 
-#define DMPOEAEMPFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF180B0)
-#define DMPOEAEMPFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF180C0)
-#define DMPOEAEMPFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF18070)
+#define DMPOEAEMPFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED919B0)
+#define DMPOEAEMPFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED919C0)
+#define DMPOEAEMPFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED91970)
 
-inline static constexpr unsigned int DMPOEAEMPFO_TypeDefinitionIndex = 10238;
+inline static constexpr unsigned int DMPOEAEMPFO_TypeDefinitionIndex = 10529;
 
 	class DMPOEAEMPFO : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::Boolean DMKJAJLNEBK; // 0x18
+		::System::UInt32 DGLJLJEHNNB; // 0x18
+		::System::Boolean DMKJAJLNEBK; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::UInt32 DGLJLJEHNNB; // 0x1C
 		::System::UInt32 LEAPPNPBINI; // 0x20
 		::System::UInt32 IHALCLABNOJ; // 0x24
 		::System::Void _ctor()

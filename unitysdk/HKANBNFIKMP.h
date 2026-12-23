@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchLastKillCaster; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HKANBNFIKMP_CTOR_OFFSET UNITYSDK_OFFSET(0x16C8ECD0)
-#define HKANBNFIKMP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C8ED40)
+#define HKANBNFIKMP_CTOR_OFFSET UNITYSDK_OFFSET(0x1780A4E0)
+#define HKANBNFIKMP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1780A550)
 
-inline static constexpr unsigned int HKANBNFIKMP_TypeDefinitionIndex = 60400;
+inline static constexpr unsigned int HKANBNFIKMP_TypeDefinitionIndex = 61536;
 
 	class HKANBNFIKMP
 	{

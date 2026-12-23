@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define ENVIROMENTSYSTEMV2SPACE_ENVIRONMENTSYSTEMV2___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16566450)
-#define ENVIROMENTSYSTEMV2SPACE_ENVIRONMENTSYSTEMV2___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16566490)
-#define ENVIROMENTSYSTEMV2SPACE_ENVIRONMENTSYSTEMV2___C__SETACTIVEPROFILEAFTERASYNCRESLOADING_B__56_1_OFFSET UNITYSDK_OFFSET(0x165664A0)
+#define ENVIROMENTSYSTEMV2SPACE_ENVIRONMENTSYSTEMV2___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17040030)
+#define ENVIROMENTSYSTEMV2SPACE_ENVIRONMENTSYSTEMV2___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17040070)
+#define ENVIROMENTSYSTEMV2SPACE_ENVIRONMENTSYSTEMV2___C__SETACTIVEPROFILEAFTERASYNCRESLOADING_B__56_1_OFFSET UNITYSDK_OFFSET(0x17040080)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvironmentSystemV2___c_TypeDefinitionIndex = 50547;
+	inline static constexpr unsigned int EnvironmentSystemV2___c_TypeDefinitionIndex = 51404;
 
 	class EnvironmentSystemV2___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("EnviromentSystemV2Space", "<>c")->GetStaticField(0x3C7A0);
-		}
-
 		static ::System::Action** StaticGet___9__56_1()
 		{
-			return (::System::Action**)UnitySDK::FromName("EnviromentSystemV2Space", "<>c")->GetStaticField(0x3C7A8);
+			return (::System::Action**)UnitySDK::FromName("EnviromentSystemV2Space", "<>c")->GetStaticField(0x13E30);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("EnviromentSystemV2Space", "<>c")->GetStaticField(0x13E38);
 		}
 
 		static ::System::Void _cctor()

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define AKILPHPMMBF___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x12DBAD80)
-#define AKILPHPMMBF___C__DISPLAYCLASS4_0___GETGLOBALVALUEINDEX_B__0_OFFSET UNITYSDK_OFFSET(0x12DBADA0)
+#define AKILPHPMMBF___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D2EC80)
+#define AKILPHPMMBF___C__DISPLAYCLASS4_0___GETGLOBALVALUEINDEX_B__0_OFFSET UNITYSDK_OFFSET(0x16D2ECA0)
 
-inline static constexpr unsigned int AKILPHPMMBF___c__DisplayClass4_0_TypeDefinitionIndex = 67055;
+inline static constexpr unsigned int AKILPHPMMBF___c__DisplayClass4_0_TypeDefinitionIndex = 68247;
 
 	class AKILPHPMMBF___c__DisplayClass4_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarRowWrapperDeriveType_TypeDefinitionIndex = 58098;
+	inline static constexpr unsigned int AvatarRowWrapperDeriveType_TypeDefinitionIndex = 59230;
 
 	enum class AvatarRowWrapperDeriveType : ::System::Int32
 	{

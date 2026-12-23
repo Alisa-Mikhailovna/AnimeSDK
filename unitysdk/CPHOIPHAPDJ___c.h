@@ -4,18 +4,18 @@
 class CPHOIPHAPDJ;
 namespace System { class Object; }
 
-#define CPHOIPHAPDJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4177D0)
-#define CPHOIPHAPDJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F417810)
-#define CPHOIPHAPDJ___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F417820)
+#define CPHOIPHAPDJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202E50F0)
+#define CPHOIPHAPDJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202E5130)
+#define CPHOIPHAPDJ___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x202E5140)
 
-inline static constexpr unsigned int CPHOIPHAPDJ___c_TypeDefinitionIndex = 32663;
+inline static constexpr unsigned int CPHOIPHAPDJ___c_TypeDefinitionIndex = 33421;
 
 	class CPHOIPHAPDJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D590);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9970);
 		}
 
 		static ::System::Void _cctor()

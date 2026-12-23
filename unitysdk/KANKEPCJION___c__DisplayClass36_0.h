@@ -5,16 +5,16 @@ class KANKEPCJION;
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class SkillData; }
 
-#define KANKEPCJION___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB67480)
-#define KANKEPCJION___C__DISPLAYCLASS36_0__SETUPSKILL_B__0_OFFSET UNITYSDK_OFFSET(0xBB69EE0)
+#define KANKEPCJION___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC2478D0)
+#define KANKEPCJION___C__DISPLAYCLASS36_0__SETUPSKILL_B__0_OFFSET UNITYSDK_OFFSET(0xC24A4F0)
 
-inline static constexpr unsigned int KANKEPCJION___c__DisplayClass36_0_TypeDefinitionIndex = 73919;
+inline static constexpr unsigned int KANKEPCJION___c__DisplayClass36_0_TypeDefinitionIndex = 75130;
 
 	class KANKEPCJION___c__DisplayClass36_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* entity; // 0x10
-		::RPG::GameCore::SkillData* skillData; // 0x18
+		::RPG::GameCore::SkillData* skillData; // 0x10
+		::RPG::GameCore::GameEntity* entity; // 0x18
 		::KANKEPCJION* __4__this; // 0x20
 		::System::Void _ctor()
 		{

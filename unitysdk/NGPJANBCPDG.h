@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NGPJANBCPDG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB22BE0)
+#define NGPJANBCPDG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9755C0)
 
-inline static constexpr unsigned int NGPJANBCPDG_TypeDefinitionIndex = 43364;
+inline static constexpr unsigned int NGPJANBCPDG_TypeDefinitionIndex = 44012;
 
 	class NGPJANBCPDG : public ::System::Object
 	{

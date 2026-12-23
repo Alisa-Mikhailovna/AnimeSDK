@@ -13,49 +13,48 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class Image; }
 
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xEE8C8F0)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ENTERATTACKING_OFFSET UNITYSDK_OFFSET(0xEE8C590)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ENTERDANGER_OFFSET UNITYSDK_OFFSET(0xEE8B590)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ENTERGUARDING_OFFSET UNITYSDK_OFFSET(0xEE8B350)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ENTERSAFE_OFFSET UNITYSDK_OFFSET(0xEE8B7B0)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_GIVEBACK_OFFSET UNITYSDK_OFFSET(0xEE8BC70)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xEE8C8A0)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_LEAVEATTACKING_OFFSET UNITYSDK_OFFSET(0xEE8C6C0)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_TICK_OFFSET UNITYSDK_OFFSET(0xEE8A150)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT__ISFORCEHIDE_OFFSET UNITYSDK_OFFSET(0xEE8C750)
-#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT__ISHIDEWARNINGTIP_OFFSET UNITYSDK_OFFSET(0xEE8C7E0)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xF83D620)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ENTERATTACKING_OFFSET UNITYSDK_OFFSET(0xF83D2C0)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ENTERDANGER_OFFSET UNITYSDK_OFFSET(0xF83C2C0)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ENTERGUARDING_OFFSET UNITYSDK_OFFSET(0xF83C090)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ENTERSAFE_OFFSET UNITYSDK_OFFSET(0xF83C4E0)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_GIVEBACK_OFFSET UNITYSDK_OFFSET(0xF83C9A0)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xF83D5D0)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_LEAVEATTACKING_OFFSET UNITYSDK_OFFSET(0xF83D3F0)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT_TICK_OFFSET UNITYSDK_OFFSET(0xF83AEA0)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT__ISFORCEHIDE_OFFSET UNITYSDK_OFFSET(0xF83D480)
+#define RPG_CLIENT_UINPCWARNINGTIPSCONTAINER_WAYPOINT__ISHIDEWARNINGTIP_OFFSET UNITYSDK_OFFSET(0xF83D510)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UINPCWarningTipsContainer_Waypoint_TypeDefinitionIndex = 71058;
+	inline static constexpr unsigned int UINPCWarningTipsContainer_Waypoint_TypeDefinitionIndex = 72264;
 
 	class UINPCWarningTipsContainer_Waypoint : public ::System::Object
 	{
 	public:
-		::UnityEngine::UI::Image* ArrowImage; // 0x10
-		::UnityEngine::GameObject* UnityGO; // 0x18
-		::RPG::Client::UINPCWarningTipsContainer* OwnerContainer; // 0x20
-		::UnityEngine::RectTransform* WaypointRect; // 0x28
-		::RPG::GameCore::NPCComponent* NpcComponent; // 0x30
-		::UnityEngine::RectTransform* ProgressRect; // 0x38
+		::UnityEngine::GameObject* TargetGO; // 0x10
+		::RPG::GameCore::BillboardComponent* BillboardCmpt; // 0x18
+		::System::String* PrefabPath; // 0x20
+		::RPG::GameCore::GameEntity* TargetEntity; // 0x28
+		::UnityEngine::RectTransform* WaypointRect; // 0x30
+		::UnityEngine::Animation* AnimationCmpt; // 0x38
 		::UnityEngine::RectTransform* WayPointArrow; // 0x40
-		::RPG::GameCore::GameEntity* TargetEntity; // 0x48
-		::System::String* _NowAnimName; // 0x50
-		::UnityEngine::Animation* AnimationCmpt; // 0x58
-		::UnityEngine::GameObject* TargetGO; // 0x60
-		::UnityEngine::UI::Image* SmoothMaskProgress; // 0x68
-		::RPG::GameCore::BillboardComponent* BillboardCmpt; // 0x70
-		::UnityEngine::RectTransform* EffectRect; // 0x78
-		::UnityEngine::RectTransform* WarningRect; // 0x80
-		::System::String* PrefabPath; // 0x88
-		::System::Single pre_alert_value; // 0x90
+		::System::String* _NowAnimName; // 0x48
+		::UnityEngine::RectTransform* ProgressRect; // 0x50
+		::UnityEngine::GameObject* UnityGO; // 0x58
+		::UnityEngine::UI::Image* ArrowImage; // 0x60
+		::UnityEngine::RectTransform* WarningRect; // 0x68
+		::UnityEngine::UI::Image* SmoothMaskProgress; // 0x70
+		::RPG::Client::UINPCWarningTipsContainer* OwnerContainer; // 0x78
+		::RPG::GameCore::NPCComponent* NpcComponent; // 0x80
+		::UnityEngine::RectTransform* EffectRect; // 0x88
+		::System::Single AlertValue; // 0x90
 		::RPG::Client::UINPCWarningTipsContainer_WaypointStatus Status; // 0x94
-		::System::Single AlertValue; // 0x98
-		::UnityEngine::Vector3 Offset; // 0x9C
-		::System::Int32 pre_is_value_up; // 0xA8
-		::System::Boolean IsMonsterAttack; // 0xAC
-		::System::Byte _padding0[0x3];
-		::RPG::Client::UINPCWarningTipsContainer_WaypointStatus _FromStatus; // 0xB0
+		::UnityEngine::Vector3 Offset; // 0x98
+		::RPG::Client::UINPCWarningTipsContainer_WaypointStatus _FromStatus; // 0xA4
+		::System::Single pre_alert_value; // 0xA8
+		::System::Int32 pre_is_value_up; // 0xAC
+		::System::Boolean IsMonsterAttack; // 0xB0
 		// static const ::System::String* NORMAL_ANIM; // 0x0
 		// static const ::System::String* ATTACK_HINT; // 0x0
 		// static const ::System::String* ALERT_ANIM; // 0x0

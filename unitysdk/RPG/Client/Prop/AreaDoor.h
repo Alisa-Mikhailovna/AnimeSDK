@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PROP_AREADOOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE6B9670)
+#define RPG_CLIENT_PROP_AREADOOR_CTOR_OFFSET UNITYSDK_OFFSET(0xF0705A0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int AreaDoor_TypeDefinitionIndex = 80954;
+	inline static constexpr unsigned int AreaDoor_TypeDefinitionIndex = 82859;
 
 	class AreaDoor : public ::System::Object
 	{

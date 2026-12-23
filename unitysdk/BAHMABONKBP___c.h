@@ -4,18 +4,18 @@
 class BAHMABONKBP;
 namespace System { class Object; }
 
-#define BAHMABONKBP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA72C50)
-#define BAHMABONKBP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA72C90)
-#define BAHMABONKBP___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1FA72CA0)
+#define BAHMABONKBP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2093F470)
+#define BAHMABONKBP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2093F4B0)
+#define BAHMABONKBP___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x2093F4C0)
 
-inline static constexpr unsigned int BAHMABONKBP___c_TypeDefinitionIndex = 35881;
+inline static constexpr unsigned int BAHMABONKBP___c_TypeDefinitionIndex = 36639;
 
 	class BAHMABONKBP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3EBA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36D50);
 		}
 
 		static ::System::Void _cctor()

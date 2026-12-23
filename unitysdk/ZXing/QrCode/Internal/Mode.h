@@ -5,15 +5,15 @@ namespace System { class String; }
 namespace ZXing::QrCode::Internal { class Mode; }
 namespace ZXing::QrCode::Internal { class Version; }
 
-#define ZXING_QRCODE_INTERNAL_MODE_CCTOR_OFFSET UNITYSDK_OFFSET(0x2098BC40)
-#define ZXING_QRCODE_INTERNAL_MODE_CTOR_OFFSET UNITYSDK_OFFSET(0x2098BC10)
-#define ZXING_QRCODE_INTERNAL_MODE_GETCHARACTERCOUNTBITS_OFFSET UNITYSDK_OFFSET(0x20985250)
-#define ZXING_QRCODE_INTERNAL_MODE_GET_BITS_OFFSET UNITYSDK_OFFSET(0x2098BC20)
-#define ZXING_QRCODE_INTERNAL_MODE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2098BC30)
+#define ZXING_QRCODE_INTERNAL_MODE_CCTOR_OFFSET UNITYSDK_OFFSET(0x21883180)
+#define ZXING_QRCODE_INTERNAL_MODE_CTOR_OFFSET UNITYSDK_OFFSET(0x21883150)
+#define ZXING_QRCODE_INTERNAL_MODE_GETCHARACTERCOUNTBITS_OFFSET UNITYSDK_OFFSET(0x2187C790)
+#define ZXING_QRCODE_INTERNAL_MODE_GET_BITS_OFFSET UNITYSDK_OFFSET(0x21883160)
+#define ZXING_QRCODE_INTERNAL_MODE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x21883170)
 
 namespace ZXing::QrCode::Internal
 {
-	inline static constexpr unsigned int Mode_TypeDefinitionIndex = 7051;
+	inline static constexpr unsigned int Mode_TypeDefinitionIndex = 7064;
 
 	class Mode : public ::System::Object
 	{
@@ -21,54 +21,54 @@ namespace ZXing::QrCode::Internal
 		::Il2CppArray<::System::Int32>* characterCountBitsForVersions; // 0x10
 		::System::String* name; // 0x18
 		::System::Int32 bits; // 0x20
-		static ::ZXing::QrCode::Internal::Mode** StaticGet_ECI()
+		static ::ZXing::QrCode::Internal::Mode** StaticGet_STRUCTURED_APPEND()
 		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x448C0);
-		}
-
-		static ::ZXing::QrCode::Internal::Mode** StaticGet_ALPHANUMERIC()
-		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x448C8);
-		}
-
-		static ::ZXing::QrCode::Internal::Mode** StaticGet_NUMERIC()
-		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x448D0);
-		}
-
-		static ::ZXing::QrCode::Internal::Mode** StaticGet_BYTE()
-		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x448D8);
-		}
-
-		static ::ZXing::QrCode::Internal::Mode** StaticGet_HANZI()
-		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x448E0);
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32BD0);
 		}
 
 		static ::ZXing::QrCode::Internal::Mode** StaticGet_KANJI()
 		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x448E8);
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32BD8);
 		}
 
-		static ::ZXing::QrCode::Internal::Mode** StaticGet_TERMINATOR()
+		static ::ZXing::QrCode::Internal::Mode** StaticGet_ALPHANUMERIC()
 		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x448F0);
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32BE0);
+		}
+
+		static ::ZXing::QrCode::Internal::Mode** StaticGet_HANZI()
+		{
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32BE8);
 		}
 
 		static ::ZXing::QrCode::Internal::Mode** StaticGet_FNC1_SECOND_POSITION()
 		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x448F8);
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32BF0);
 		}
 
 		static ::ZXing::QrCode::Internal::Mode** StaticGet_FNC1_FIRST_POSITION()
 		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x44900);
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32BF8);
 		}
 
-		static ::ZXing::QrCode::Internal::Mode** StaticGet_STRUCTURED_APPEND()
+		static ::ZXing::QrCode::Internal::Mode** StaticGet_BYTE()
 		{
-			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x44908);
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32C00);
+		}
+
+		static ::ZXing::QrCode::Internal::Mode** StaticGet_TERMINATOR()
+		{
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32C08);
+		}
+
+		static ::ZXing::QrCode::Internal::Mode** StaticGet_ECI()
+		{
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32C10);
+		}
+
+		static ::ZXing::QrCode::Internal::Mode** StaticGet_NUMERIC()
+		{
+			return (::ZXing::QrCode::Internal::Mode**)UnitySDK::FromName("ZXing.QrCode.Internal", "Mode")->GetStaticField(0x32C18);
 		}
 
 		::System::Void _ctor(::Il2CppArray<::System::Int32>* a1, ::System::Int32 a2, ::System::String* a3)

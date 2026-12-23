@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_GRASSSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xDA50830)
+#define RPG_CLIENT_GRASSSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xE3DB770)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GrassSettings_TypeDefinitionIndex = 69883;
+	inline static constexpr unsigned int GrassSettings_TypeDefinitionIndex = 71085;
 
 	class GrassSettings : public ::System::Object
 	{

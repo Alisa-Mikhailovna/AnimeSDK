@@ -4,9 +4,9 @@
 class AGCPAMNLCGN;
 class BKFOHAKAJLP;
 
-#define NEIPCLPIJIB_NKCKKFAHKNN_OFFSET UNITYSDK_OFFSET(0xC3E8730)
+#define NEIPCLPIJIB_NKCKKFAHKNN_OFFSET UNITYSDK_OFFSET(0xCBDBB40)
 
-inline static constexpr unsigned int NEIPCLPIJIB_TypeDefinitionIndex = 80741;
+inline static constexpr unsigned int NEIPCLPIJIB_TypeDefinitionIndex = 82322;
 
 	class NEIPCLPIJIB : public ::System::Object
 	{

@@ -4,15 +4,14 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_WIN_BINDMANAGER___C__DISPLAYCLASS36_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE77BA0)
-#define MIHOYO_SDK_WIN_BINDMANAGER___C__DISPLAYCLASS36_1__ONCHECKACCOUNT_B__14_OFFSET UNITYSDK_OFFSET(0x1CE81310)
-#define MIHOYO_SDK_WIN_BINDMANAGER___C__DISPLAYCLASS36_1__ONCHECKACCOUNT_B__16_OFFSET UNITYSDK_OFFSET(0x1CE81480)
+#define MIHOYO_SDK_WIN_BINDMANAGER___C__DISPLAYCLASS36_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCA7CD0)
+#define MIHOYO_SDK_WIN_BINDMANAGER___C__DISPLAYCLASS36_1__ONCHECKACCOUNT_B__14_OFFSET UNITYSDK_OFFSET(0x1DCA7CE0)
+#define MIHOYO_SDK_WIN_BINDMANAGER___C__DISPLAYCLASS36_1__ONCHECKACCOUNT_B__16_OFFSET UNITYSDK_OFFSET(0x1DCA7E50)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int BindManager___c__DisplayClass36_1_TypeDefinitionIndex = 9398;
+	inline static constexpr unsigned int BindManager___c__DisplayClass36_1_TypeDefinitionIndex = 9509;
 
-	template <typename T>
 	class BindManager___c__DisplayClass36_1 : public ::System::Object
 	{
 	public:

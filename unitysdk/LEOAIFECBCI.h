@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace Proto { class MonopolyActionResult; }
 
-#define LEOAIFECBCI_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF2DF0)
-#define LEOAIFECBCI_TRIGGER_OFFSET UNITYSDK_OFFSET(0xBEF2D50)
+#define LEOAIFECBCI_CTOR_OFFSET UNITYSDK_OFFSET(0xC6421A0)
+#define LEOAIFECBCI_TRIGGER_OFFSET UNITYSDK_OFFSET(0xC642100)
 
-inline static constexpr unsigned int LEOAIFECBCI_TypeDefinitionIndex = 68184;
+inline static constexpr unsigned int LEOAIFECBCI_TypeDefinitionIndex = 69376;
 
 	class LEOAIFECBCI : public ::System::Object
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FPAMNIDHKHC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC35B00)
+#define FPAMNIDHKHC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA5D30)
 
-inline static constexpr unsigned int FPAMNIDHKHC_TypeDefinitionIndex = 43964;
+inline static constexpr unsigned int FPAMNIDHKHC_TypeDefinitionIndex = 44622;
 
 	class FPAMNIDHKHC : public ::System::Object
 	{

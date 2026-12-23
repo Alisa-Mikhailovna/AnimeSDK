@@ -4,7 +4,7 @@ namespace RPG::Client::RoadRash { class MonoRoadRashGameRoad; }
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int MonoRoadRashGameSettings_StartPointInfo_TypeDefinitionIndex = 78202;
+	inline static constexpr unsigned int MonoRoadRashGameSettings_StartPointInfo_TypeDefinitionIndex = 79447;
 
 	struct alignas(8) MonoRoadRashGameSettings_StartPointInfo
 	{

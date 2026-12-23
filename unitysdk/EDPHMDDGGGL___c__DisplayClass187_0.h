@@ -4,16 +4,16 @@
 class EDPHMDDGGGL;
 namespace System { class Action; }
 
-#define EDPHMDDGGGL___C__DISPLAYCLASS187_0_CTOR_OFFSET UNITYSDK_OFFSET(0x147E6580)
-#define EDPHMDDGGGL___C__DISPLAYCLASS187_0___RELOADINVISIBLERESOURCE_B__0_OFFSET UNITYSDK_OFFSET(0x147E6590)
+#define EDPHMDDGGGL___C__DISPLAYCLASS187_0_CTOR_OFFSET UNITYSDK_OFFSET(0x15D2A0F0)
+#define EDPHMDDGGGL___C__DISPLAYCLASS187_0___RELOADINVISIBLERESOURCE_B__0_OFFSET UNITYSDK_OFFSET(0x15D35E00)
 
-inline static constexpr unsigned int EDPHMDDGGGL___c__DisplayClass187_0_TypeDefinitionIndex = 62100;
+inline static constexpr unsigned int EDPHMDDGGGL___c__DisplayClass187_0_TypeDefinitionIndex = 63261;
 
 	class EDPHMDDGGGL___c__DisplayClass187_0 : public ::System::Object
 	{
 	public:
-		::System::Action* onAllFinish; // 0x10
-		::EDPHMDDGGGL* __4__this; // 0x18
+		::EDPHMDDGGGL* __4__this; // 0x10
+		::System::Action* onAllFinish; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EDPHMDDGGGL___C__DISPLAYCLASS187_0_CTOR_OFFSET))(this);

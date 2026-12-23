@@ -2,6 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/ChallengeTargetState.h"
 #include "unitysdk/System/Object.h"
+#include "unitysdk/ALBNIGBDDKI___c__DisplayClass3_1.h"
 class CKCJOCJGHKC;
 class ILDNJGBJGPF;
 namespace RPG::Client { class BaseChallengeTargetData; }
@@ -9,22 +10,21 @@ namespace RPG::Client { class ChallengeGroupData; }
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceBattlePauseViewModel; }
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceSessionStageResultBase; }
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceTargetsViewModel; }
-namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ALBNIGBDDKI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x163CBEE0)
-#define ALBNIGBDDKI_DJNKECFKIJC_OFFSET UNITYSDK_OFFSET(0x163CC010)
-#define ALBNIGBDDKI_MOOECCLBNJM_OFFSET UNITYSDK_OFFSET(0x163CC6A0)
-#define ALBNIGBDDKI_PBMLOCMBHPI_OFFSET UNITYSDK_OFFSET(0x163CC2E0)
-#define ALBNIGBDDKI___CREATEFORMEMORY_G__CREATESTAGERESULTS_2_0_OFFSET UNITYSDK_OFFSET(0x163CCAD0)
-#define ALBNIGBDDKI___CREATEFORSTORY_G__CHECKISPASSED_3_2_OFFSET UNITYSDK_OFFSET(0x163CD360)
-#define ALBNIGBDDKI___CREATEFORSTORY_G__CREATESTAGERESULTS_3_3_OFFSET UNITYSDK_OFFSET(0x163CD400)
-#define ALBNIGBDDKI___CREATEFORSTORY_G__CREATETARGETS_3_4_OFFSET UNITYSDK_OFFSET(0x163CD750)
-#define ALBNIGBDDKI___CREATEFORSTORY_G__DETERMINESTATE_3_8_OFFSET UNITYSDK_OFFSET(0x163CDD10)
-#define ALBNIGBDDKI___CREATEFORSTORY_G__GETREALTIMECURRENTSTAGESCORE_3_1_OFFSET UNITYSDK_OFFSET(0x163CD110)
-#define ALBNIGBDDKI___CREATEFORSTORY_G__GETREALTIMETOTALSCORE_3_0_OFFSET UNITYSDK_OFFSET(0x163CCED0)
+#define ALBNIGBDDKI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16D41C90)
+#define ALBNIGBDDKI_DJNKECFKIJC_OFFSET UNITYSDK_OFFSET(0x16D41DC0)
+#define ALBNIGBDDKI_MOOECCLBNJM_OFFSET UNITYSDK_OFFSET(0x16D42450)
+#define ALBNIGBDDKI_PBMLOCMBHPI_OFFSET UNITYSDK_OFFSET(0x16D42090)
+#define ALBNIGBDDKI___CREATEFORMEMORY_G__CREATESTAGERESULTS_2_0_OFFSET UNITYSDK_OFFSET(0x16D42880)
+#define ALBNIGBDDKI___CREATEFORSTORY_G__CHECKISPASSED_3_2_OFFSET UNITYSDK_OFFSET(0x16D43110)
+#define ALBNIGBDDKI___CREATEFORSTORY_G__CREATESTAGERESULTS_3_3_OFFSET UNITYSDK_OFFSET(0x16D431B0)
+#define ALBNIGBDDKI___CREATEFORSTORY_G__CREATETARGETS_3_4_OFFSET UNITYSDK_OFFSET(0x16D43500)
+#define ALBNIGBDDKI___CREATEFORSTORY_G__DETERMINESTATE_3_8_OFFSET UNITYSDK_OFFSET(0x16D43AC0)
+#define ALBNIGBDDKI___CREATEFORSTORY_G__GETREALTIMECURRENTSTAGESCORE_3_1_OFFSET UNITYSDK_OFFSET(0x16D42EC0)
+#define ALBNIGBDDKI___CREATEFORSTORY_G__GETREALTIMETOTALSCORE_3_0_OFFSET UNITYSDK_OFFSET(0x16D42C80)
 
-inline static constexpr unsigned int ALBNIGBDDKI_TypeDefinitionIndex = 84346;
+inline static constexpr unsigned int ALBNIGBDDKI_TypeDefinitionIndex = 87018;
 
 	class ALBNIGBDDKI : public ::System::Object
 	{
@@ -79,9 +79,9 @@ inline static constexpr unsigned int ALBNIGBDDKI_TypeDefinitionIndex = 84346;
 			return ((::RPG::Client::Challenge::Tierce::ChallengeTierceTargetsViewModel*(*)(::CKCJOCJGHKC*, ::System::Int32))((::PBYTE)hIl2Cpp + ALBNIGBDDKI___CREATEFORSTORY_G__CREATETARGETS_3_4_OFFSET))(a1, a2);
 		}
 
-		static ::RPG::Client::ChallengeTargetState __CreateForStory_g__DetermineState_3_8(::RPG::Client::BaseChallengeTargetData* a1, ::System::Object* a2)
+		static ::RPG::Client::ChallengeTargetState __CreateForStory_g__DetermineState_3_8(::RPG::Client::BaseChallengeTargetData* a1, ::ALBNIGBDDKI___c__DisplayClass3_1 a2)
 		{
-			return ((::RPG::Client::ChallengeTargetState(*)(::RPG::Client::BaseChallengeTargetData*, ::System::Object*))((::PBYTE)hIl2Cpp + ALBNIGBDDKI___CREATEFORSTORY_G__DETERMINESTATE_3_8_OFFSET))(a1, a2);
+			return ((::RPG::Client::ChallengeTargetState(*)(::RPG::Client::BaseChallengeTargetData*, ::ALBNIGBDDKI___c__DisplayClass3_1))((::PBYTE)hIl2Cpp + ALBNIGBDDKI___CREATEFORSTORY_G__DETERMINESTATE_3_8_OFFSET))(a1, a2);
 		}
 
 	};

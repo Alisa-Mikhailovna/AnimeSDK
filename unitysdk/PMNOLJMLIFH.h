@@ -4,12 +4,12 @@
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PMNOLJMLIFH_AMFONDKCDEN_OFFSET UNITYSDK_OFFSET(0xCC57D00)
-#define PMNOLJMLIFH_CIJMOJJPBBN_OFFSET UNITYSDK_OFFSET(0xCC57DD0)
-#define PMNOLJMLIFH_CTOR_OFFSET UNITYSDK_OFFSET(0xCC57E90)
-#define PMNOLJMLIFH_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xCC57D70)
+#define PMNOLJMLIFH_AMFONDKCDEN_OFFSET UNITYSDK_OFFSET(0xD4827D0)
+#define PMNOLJMLIFH_CIJMOJJPBBN_OFFSET UNITYSDK_OFFSET(0xD4828A0)
+#define PMNOLJMLIFH_CTOR_OFFSET UNITYSDK_OFFSET(0xD482960)
+#define PMNOLJMLIFH_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xD482840)
 
-inline static constexpr unsigned int PMNOLJMLIFH_TypeDefinitionIndex = 68654;
+inline static constexpr unsigned int PMNOLJMLIFH_TypeDefinitionIndex = 69855;
 
 	class PMNOLJMLIFH : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace System::Threading::Tasks::Sources
 {
-	inline static constexpr unsigned int IValueTaskSource_1_TypeDefinitionIndex = 6690;
+	inline static constexpr unsigned int IValueTaskSource_1_TypeDefinitionIndex = 6703;
 
 	template <typename T>
 	class IValueTaskSource_1

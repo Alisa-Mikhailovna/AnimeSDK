@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetActionDelayNearTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJDLDAOPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA23F80)
-#define JJDLDAOPAGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA23FB0)
+#define JJDLDAOPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC10C830)
+#define JJDLDAOPAGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC10C860)
 
-inline static constexpr unsigned int JJDLDAOPAGE_TypeDefinitionIndex = 56517;
+inline static constexpr unsigned int JJDLDAOPAGE_TypeDefinitionIndex = 57646;
 
 	class JJDLDAOPAGE
 	{

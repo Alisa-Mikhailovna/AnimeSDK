@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActionBarUIConfig; }
 namespace RPG::GameCore { class TurnInsertActionUIConfig; }
 
-#define RPG_GAMECORE_TURNINSERTACTIONUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE78410)
-#define RPG_GAMECORE_TURNINSERTACTIONUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE782F0)
+#define RPG_GAMECORE_TURNINSERTACTIONUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD22290)
+#define RPG_GAMECORE_TURNINSERTACTIONUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD22170)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnInsertActionUIConfig_TypeDefinitionIndex = 23081;
+	inline static constexpr unsigned int TurnInsertActionUIConfig_TypeDefinitionIndex = 23729;
 
 	class TurnInsertActionUIConfig : public ::RPG::GameCore::JsonConfig
 	{

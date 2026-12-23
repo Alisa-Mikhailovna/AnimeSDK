@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int WaveInteract_TypeDefinitionIndex = 48521;
+inline static constexpr unsigned int WaveInteract_TypeDefinitionIndex = 49367;
 
 	struct alignas(4) WaveInteract
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class DOJOHDFGJLB;
 
-#define HBPBHGILAMK_CTOR_OFFSET UNITYSDK_OFFSET(0x16B55C10)
-#define HBPBHGILAMK_GET_RESPONSE_OFFSET UNITYSDK_OFFSET(0x16B55C00)
+#define HBPBHGILAMK_CTOR_OFFSET UNITYSDK_OFFSET(0x17677840)
+#define HBPBHGILAMK_GET_RESPONSE_OFFSET UNITYSDK_OFFSET(0x17677830)
 
-inline static constexpr unsigned int HBPBHGILAMK_TypeDefinitionIndex = 77891;
+inline static constexpr unsigned int HBPBHGILAMK_TypeDefinitionIndex = 79135;
 
 	class HBPBHGILAMK : public ::System::Object
 	{

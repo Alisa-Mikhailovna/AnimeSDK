@@ -5,16 +5,16 @@ namespace RPG { template <typename T1, typename T2> class PoolDictionary_2; }
 namespace RPG::GameCore { class LittleGameLevelCurveInfo; }
 namespace System { class String; }
 
-#define LKDKEEDNMOJ_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DABB9B0)
-#define LKDKEEDNMOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABBA20)
+#define LKDKEEDNMOJ_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E90BBE0)
+#define LKDKEEDNMOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90BC50)
 
-inline static constexpr unsigned int LKDKEEDNMOJ_TypeDefinitionIndex = 44652;
+inline static constexpr unsigned int LKDKEEDNMOJ_TypeDefinitionIndex = 45349;
 
 	class LKDKEEDNMOJ : public ::System::Object
 	{
 	public:
-		::RPG::PoolDictionary_2<::System::String*, ::System::UInt32>* LKPLGMNCKFL; // 0x10
-		::RPG::GameCore::LittleGameLevelCurveInfo* JDLHEOANNAP; // 0x18
+		::RPG::GameCore::LittleGameLevelCurveInfo* JDLHEOANNAP; // 0x10
+		::RPG::PoolDictionary_2<::System::String*, ::System::UInt32>* LKPLGMNCKFL; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LKDKEEDNMOJ_CTOR_OFFSET))(this);

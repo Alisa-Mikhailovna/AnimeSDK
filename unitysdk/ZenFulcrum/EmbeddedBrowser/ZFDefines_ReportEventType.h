@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int ZFDefines_ReportEventType_TypeDefinitionIndex = 40505;
+	inline static constexpr unsigned int ZFDefines_ReportEventType_TypeDefinitionIndex = 41164;
 
 	enum class ZFDefines_ReportEventType : ::System::Int32
 	{

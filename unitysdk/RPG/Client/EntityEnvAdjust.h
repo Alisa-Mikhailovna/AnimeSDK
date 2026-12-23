@@ -6,15 +6,15 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_ENTITYENVADJUST_CCTOR_OFFSET UNITYSDK_OFFSET(0xD7BA5B0)
-#define RPG_CLIENT_ENTITYENVADJUST_CTOR_OFFSET UNITYSDK_OFFSET(0xD7BA510)
-#define RPG_CLIENT_ENTITYENVADJUST_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xD7BA230)
-#define RPG_CLIENT_ENTITYENVADJUST_START_OFFSET UNITYSDK_OFFSET(0xD7B9D40)
-#define RPG_CLIENT_ENTITYENVADJUST_UPDATE_OFFSET UNITYSDK_OFFSET(0xD7BA080)
+#define RPG_CLIENT_ENTITYENVADJUST_CCTOR_OFFSET UNITYSDK_OFFSET(0xE1515C0)
+#define RPG_CLIENT_ENTITYENVADJUST_CTOR_OFFSET UNITYSDK_OFFSET(0xE151520)
+#define RPG_CLIENT_ENTITYENVADJUST_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xE151240)
+#define RPG_CLIENT_ENTITYENVADJUST_START_OFFSET UNITYSDK_OFFSET(0xE150D50)
+#define RPG_CLIENT_ENTITYENVADJUST_UPDATE_OFFSET UNITYSDK_OFFSET(0xE151090)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EntityEnvAdjust_TypeDefinitionIndex = 72239;
+	inline static constexpr unsigned int EntityEnvAdjust_TypeDefinitionIndex = 73452;
 
 	class EntityEnvAdjust : public ::UnityEngine::MonoBehaviour
 	{
@@ -29,12 +29,12 @@ namespace RPG::Client
 		::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::Il2CppArray<::UnityEngine::Material*>*>* HOKOOCAHEAO; // 0x68
 		static ::System::Int32* StaticGet_HPJJPPKHOKN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EntityEnvAdjust")->GetStaticField(0xF260);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EntityEnvAdjust")->GetStaticField(0x11800);
 		}
 
 		static ::System::Int32* StaticGet_NIAJFKBGIGH()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EntityEnvAdjust")->GetStaticField(0xF264);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EntityEnvAdjust")->GetStaticField(0x11804);
 		}
 
 		::System::Void _ctor()

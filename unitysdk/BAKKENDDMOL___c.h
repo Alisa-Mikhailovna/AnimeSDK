@@ -4,18 +4,18 @@
 class BAKKENDDMOL;
 namespace System { class Object; }
 
-#define BAKKENDDMOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA75D30)
-#define BAKKENDDMOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA75D70)
-#define BAKKENDDMOL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FA75D80)
+#define BAKKENDDMOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20942560)
+#define BAKKENDDMOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209425A0)
+#define BAKKENDDMOL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x209425B0)
 
-inline static constexpr unsigned int BAKKENDDMOL___c_TypeDefinitionIndex = 28608;
+inline static constexpr unsigned int BAKKENDDMOL___c_TypeDefinitionIndex = 29368;
 
 	class BAKKENDDMOL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F0F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37320);
 		}
 
 		static ::System::Void _cctor()

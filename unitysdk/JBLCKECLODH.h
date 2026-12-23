@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
-#define JBLCKECLODH_CTOR_OFFSET UNITYSDK_OFFSET(0xB8AAAB0)
-#define JBLCKECLODH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB8AA990)
+#define JBLCKECLODH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF81180)
+#define JBLCKECLODH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF81060)
 
-inline static constexpr unsigned int JBLCKECLODH_TypeDefinitionIndex = 70547;
+inline static constexpr unsigned int JBLCKECLODH_TypeDefinitionIndex = 71749;
 
 	class JBLCKECLODH
 	{

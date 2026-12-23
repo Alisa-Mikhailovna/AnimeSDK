@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Collections/Generic/KeyValuePair_2.h"
+#include "unitysdk/System/Object.h"
+namespace System { class Object; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+namespace UnityEngine { class Object; }
+
+#define MLLBMBEIAAB_CLMBAHMFGLB___C__DISPLAYCLASS10_1_CTOR_OFFSET UNITYSDK_OFFSET(0xCA063C0)
+#define MLLBMBEIAAB_CLMBAHMFGLB___C__DISPLAYCLASS10_1__SCENENLIGHTMANAGER_RESOURCELOADINGHELPER_IASYNCRESOURCELOADERTASK_SUBMITLOADING_B__0_OFFSET UNITYSDK_OFFSET(0xCA06430)
+
+inline static constexpr unsigned int MLLBMBEIAAB_CLMBAHMFGLB___c__DisplayClass10_1_TypeDefinitionIndex = 51109;
+
+	class MLLBMBEIAAB_CLMBAHMFGLB___c__DisplayClass10_1 : public ::System::Object
+	{
+	public:
+		::System::Collections::Generic::KeyValuePair_2<::System::String*, ::System::Collections::Generic::List_1<::System::Action_1<::UnityEngine::Object*>*>*> item; // 0x10
+		::System::Byte _padding0[0x8];
+		::System::Object* CS___8__locals1; // 0x20
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MLLBMBEIAAB_CLMBAHMFGLB___C__DISPLAYCLASS10_1_CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ScenenLightManager_ResourceLoadingHelper_IAsyncResourceLoaderTask_SubmitLoading_b__0(::UnityEngine::Object* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Object*))((::PBYTE)hIl2Cpp + MLLBMBEIAAB_CLMBAHMFGLB___C__DISPLAYCLASS10_1__SCENENLIGHTMANAGER_RESOURCELOADINGHELPER_IASYNCRESOURCELOADERTASK_SUBMITLOADING_B__0_OFFSET))(this, a1);
+		}
+
+	};

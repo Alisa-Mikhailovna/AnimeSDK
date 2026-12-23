@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionBattleBranchConditionKey_TypeDefinitionIndex = 16353;
+	inline static constexpr unsigned int ExpeditionBattleBranchConditionKey_TypeDefinitionIndex = 16784;
 
 	enum class ExpeditionBattleBranchConditionKey : ::System::Int32
 	{

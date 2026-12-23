@@ -8,13 +8,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class ToggleSkillPreShow; }
 
-#define RPG_GAMECORE_TOGGLESKILLPRESHOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3B500)
-#define RPG_GAMECORE_TOGGLESKILLPRESHOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE3B510)
-#define RPG_GAMECORE_TOGGLESKILLPRESHOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE3B4D0)
+#define RPG_GAMECORE_TOGGLESKILLPRESHOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE54B0)
+#define RPG_GAMECORE_TOGGLESKILLPRESHOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCE54C0)
+#define RPG_GAMECORE_TOGGLESKILLPRESHOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE5480)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ToggleSkillPreShow_TypeDefinitionIndex = 24138;
+	inline static constexpr unsigned int ToggleSkillPreShow_TypeDefinitionIndex = 24788;
 
 	class ToggleSkillPreShow : public ::RPG::GameCore::TaskConfig
 	{

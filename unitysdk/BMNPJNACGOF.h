@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CloneWeakness; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BMNPJNACGOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC7401F0)
-#define BMNPJNACGOF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC740220)
+#define BMNPJNACGOF_CTOR_OFFSET UNITYSDK_OFFSET(0xCE2DE30)
+#define BMNPJNACGOF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE2DE60)
 
-inline static constexpr unsigned int BMNPJNACGOF_TypeDefinitionIndex = 56143;
+inline static constexpr unsigned int BMNPJNACGOF_TypeDefinitionIndex = 57272;
 
 	class BMNPJNACGOF
 	{

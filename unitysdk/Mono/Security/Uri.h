@@ -5,36 +5,36 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MONO_SECURITY_URI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D20C380)
-#define MONO_SECURITY_URI_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D207C40)
-#define MONO_SECURITY_URI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D207BE0)
-#define MONO_SECURITY_URI_EQUALS_OFFSET UNITYSDK_OFFSET(0x1D2080B0)
-#define MONO_SECURITY_URI_ESCAPESTRING_1_OFFSET UNITYSDK_OFFSET(0x1D209FF0)
-#define MONO_SECURITY_URI_ESCAPESTRING_OFFSET UNITYSDK_OFFSET(0x1D209F90)
-#define MONO_SECURITY_URI_FROMHEX_OFFSET UNITYSDK_OFFSET(0x1D209050)
-#define MONO_SECURITY_URI_GETDEFAULTPORT_OFFSET UNITYSDK_OFFSET(0x1D208E00)
-#define MONO_SECURITY_URI_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1D208370)
-#define MONO_SECURITY_URI_GETLEFTPART_OFFSET UNITYSDK_OFFSET(0x1D208650)
-#define MONO_SECURITY_URI_GETOPAQUEWISESCHEMEDELIMITER_OFFSET UNITYSDK_OFFSET(0x1D208D90)
-#define MONO_SECURITY_URI_GETSCHEMEDELIMITER_OFFSET UNITYSDK_OFFSET(0x1D20C110)
-#define MONO_SECURITY_URI_GET_ABSOLUTEPATH_OFFSET UNITYSDK_OFFSET(0x1D207D80)
-#define MONO_SECURITY_URI_GET_ISFILE_OFFSET UNITYSDK_OFFSET(0x1D207D90)
-#define MONO_SECURITY_URI_GET_ISUNC_OFFSET UNITYSDK_OFFSET(0x1D207E40)
-#define MONO_SECURITY_URI_GET_LOCALPATH_OFFSET UNITYSDK_OFFSET(0x1D207E50)
-#define MONO_SECURITY_URI_HEXESCAPE_OFFSET UNITYSDK_OFFSET(0x1D2090F0)
-#define MONO_SECURITY_URI_HEXUNESCAPE_OFFSET UNITYSDK_OFFSET(0x1D209300)
-#define MONO_SECURITY_URI_ISHEXDIGIT_OFFSET UNITYSDK_OFFSET(0x1D209830)
-#define MONO_SECURITY_URI_ISHEXENCODING_OFFSET UNITYSDK_OFFSET(0x1D209850)
-#define MONO_SECURITY_URI_ISPREDEFINEDSCHEME_OFFSET UNITYSDK_OFFSET(0x1D20B930)
-#define MONO_SECURITY_URI_PARSEASUNIXABSOLUTEFILEPATH_OFFSET UNITYSDK_OFFSET(0x1D20B7C0)
-#define MONO_SECURITY_URI_PARSEASWINDOWSABSOLUTEFILEPATH_OFFSET UNITYSDK_OFFSET(0x1D20B6B0)
-#define MONO_SECURITY_URI_PARSEASWINDOWSUNC_OFFSET UNITYSDK_OFFSET(0x1D20B530)
-#define MONO_SECURITY_URI_PARSE_1_OFFSET UNITYSDK_OFFSET(0x1D20A6C0)
-#define MONO_SECURITY_URI_PARSE_OFFSET UNITYSDK_OFFSET(0x1D207CB0)
-#define MONO_SECURITY_URI_REDUCE_OFFSET UNITYSDK_OFFSET(0x1D20BAB0)
-#define MONO_SECURITY_URI_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D2099F0)
-#define MONO_SECURITY_URI_UNESCAPE_1_OFFSET UNITYSDK_OFFSET(0x1D209AE0)
-#define MONO_SECURITY_URI_UNESCAPE_OFFSET UNITYSDK_OFFSET(0x1D2080A0)
+#define MONO_SECURITY_URI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E04A170)
+#define MONO_SECURITY_URI_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E045A30)
+#define MONO_SECURITY_URI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0459D0)
+#define MONO_SECURITY_URI_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E045EA0)
+#define MONO_SECURITY_URI_ESCAPESTRING_1_OFFSET UNITYSDK_OFFSET(0x1E047DE0)
+#define MONO_SECURITY_URI_ESCAPESTRING_OFFSET UNITYSDK_OFFSET(0x1E047D80)
+#define MONO_SECURITY_URI_FROMHEX_OFFSET UNITYSDK_OFFSET(0x1E046E40)
+#define MONO_SECURITY_URI_GETDEFAULTPORT_OFFSET UNITYSDK_OFFSET(0x1E046BF0)
+#define MONO_SECURITY_URI_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1E046160)
+#define MONO_SECURITY_URI_GETLEFTPART_OFFSET UNITYSDK_OFFSET(0x1E046440)
+#define MONO_SECURITY_URI_GETOPAQUEWISESCHEMEDELIMITER_OFFSET UNITYSDK_OFFSET(0x1E046B80)
+#define MONO_SECURITY_URI_GETSCHEMEDELIMITER_OFFSET UNITYSDK_OFFSET(0x1E049F00)
+#define MONO_SECURITY_URI_GET_ABSOLUTEPATH_OFFSET UNITYSDK_OFFSET(0x1E045B70)
+#define MONO_SECURITY_URI_GET_ISFILE_OFFSET UNITYSDK_OFFSET(0x1E045B80)
+#define MONO_SECURITY_URI_GET_ISUNC_OFFSET UNITYSDK_OFFSET(0x1E045C30)
+#define MONO_SECURITY_URI_GET_LOCALPATH_OFFSET UNITYSDK_OFFSET(0x1E045C40)
+#define MONO_SECURITY_URI_HEXESCAPE_OFFSET UNITYSDK_OFFSET(0x1E046EE0)
+#define MONO_SECURITY_URI_HEXUNESCAPE_OFFSET UNITYSDK_OFFSET(0x1E0470F0)
+#define MONO_SECURITY_URI_ISHEXDIGIT_OFFSET UNITYSDK_OFFSET(0x1E047620)
+#define MONO_SECURITY_URI_ISHEXENCODING_OFFSET UNITYSDK_OFFSET(0x1E047640)
+#define MONO_SECURITY_URI_ISPREDEFINEDSCHEME_OFFSET UNITYSDK_OFFSET(0x1E049720)
+#define MONO_SECURITY_URI_PARSEASUNIXABSOLUTEFILEPATH_OFFSET UNITYSDK_OFFSET(0x1E0495B0)
+#define MONO_SECURITY_URI_PARSEASWINDOWSABSOLUTEFILEPATH_OFFSET UNITYSDK_OFFSET(0x1E0494A0)
+#define MONO_SECURITY_URI_PARSEASWINDOWSUNC_OFFSET UNITYSDK_OFFSET(0x1E049320)
+#define MONO_SECURITY_URI_PARSE_1_OFFSET UNITYSDK_OFFSET(0x1E0484B0)
+#define MONO_SECURITY_URI_PARSE_OFFSET UNITYSDK_OFFSET(0x1E045AA0)
+#define MONO_SECURITY_URI_REDUCE_OFFSET UNITYSDK_OFFSET(0x1E0498A0)
+#define MONO_SECURITY_URI_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E0477E0)
+#define MONO_SECURITY_URI_UNESCAPE_1_OFFSET UNITYSDK_OFFSET(0x1E0478D0)
+#define MONO_SECURITY_URI_UNESCAPE_OFFSET UNITYSDK_OFFSET(0x1E045E90)
 
 namespace Mono::Security
 {
@@ -43,76 +43,75 @@ namespace Mono::Security
 	class Uri : public ::System::Object
 	{
 	public:
-		::System::String* query; // 0x10
-		::System::String* userinfo; // 0x18
-		::System::String* cachedToString; // 0x20
-		::System::String* fragment; // 0x28
+		::System::String* cachedLocalPath; // 0x10
+		::System::String* query; // 0x18
+		::System::String* fragment; // 0x20
+		::System::String* host; // 0x28
 		::System::String* scheme; // 0x30
-		::System::String* source; // 0x38
+		::System::String* userinfo; // 0x38
 		::System::String* path; // 0x40
-		::System::String* cachedLocalPath; // 0x48
-		::System::String* host; // 0x50
-		::System::Boolean isUnc; // 0x58
-		::System::Boolean isOpaquePart; // 0x59
-		::System::Byte _padding0[0x2];
+		::System::String* cachedToString; // 0x48
+		::System::String* source; // 0x50
+		::System::Int32 cachedHashCode; // 0x58
 		::System::Int32 port; // 0x5C
-		::System::Int32 cachedHashCode; // 0x60
-		::System::Boolean isUnixFilePath; // 0x64
-		::System::Boolean userEscaped; // 0x65
-		::System::Boolean reduce; // 0x66
-		static ::System::String** StaticGet_UriSchemeFile()
-		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC040);
-		}
-
-		static ::System::String** StaticGet_hexUpperChars()
-		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC048);
-		}
-
+		::System::Boolean isOpaquePart; // 0x60
+		::System::Boolean userEscaped; // 0x61
+		::System::Boolean reduce; // 0x62
+		::System::Boolean isUnixFilePath; // 0x63
+		::System::Boolean isUnc; // 0x64
 		static ::System::String** StaticGet_SchemeDelimiter()
 		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC050);
-		}
-
-		static ::System::String** StaticGet_UriSchemeMailto()
-		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC058);
-		}
-
-		static ::Il2CppArray<::System::Object*>** StaticGet_schemes()
-		{
-			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC060);
-		}
-
-		static ::System::String** StaticGet_UriSchemeNews()
-		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC068);
-		}
-
-		static ::System::String** StaticGet_UriSchemeGopher()
-		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC070);
-		}
-
-		static ::System::String** StaticGet_UriSchemeFtp()
-		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC078);
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C10);
 		}
 
 		static ::System::String** StaticGet_UriSchemeNntp()
 		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC080);
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C18);
+		}
+
+		static ::System::String** StaticGet_UriSchemeGopher()
+		{
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C20);
+		}
+
+		static ::System::String** StaticGet_UriSchemeFtp()
+		{
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C28);
+		}
+
+		static ::System::String** StaticGet_UriSchemeNews()
+		{
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C30);
 		}
 
 		static ::System::String** StaticGet_UriSchemeHttps()
 		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC088);
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C38);
 		}
 
 		static ::System::String** StaticGet_UriSchemeHttp()
 		{
-			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0xC090);
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C40);
+		}
+
+		static ::Il2CppArray<::System::Object*>** StaticGet_schemes()
+		{
+			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C48);
+		}
+
+		static ::System::String** StaticGet_UriSchemeMailto()
+		{
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C50);
+		}
+
+		static ::System::String** StaticGet_UriSchemeFile()
+		{
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C58);
+		}
+
+		static ::System::String** StaticGet_hexUpperChars()
+		{
+			return (::System::String**)UnitySDK::FromName("Mono.Security", "Uri")->GetStaticField(0x4C60);
 		}
 
 		::System::Void _ctor(::System::String* a1)

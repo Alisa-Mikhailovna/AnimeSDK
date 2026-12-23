@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PhantomPlayerAssetLoadState_TypeDefinitionIndex = 44394;
+	inline static constexpr unsigned int PhantomPlayerAssetLoadState_TypeDefinitionIndex = 45052;
 
 	enum class PhantomPlayerAssetLoadState : ::System::Int32
 	{

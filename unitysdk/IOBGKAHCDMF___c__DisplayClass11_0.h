@@ -7,17 +7,17 @@ namespace RPG::Client { class MonoEffect; }
 namespace RPG::Client { class TriggerEffectParams; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define IOBGKAHCDMF___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB82FD50)
-#define IOBGKAHCDMF___C__DISPLAYCLASS11_0___ATTACHCOMPLETIONWRAPPER_B__0_OFFSET UNITYSDK_OFFSET(0xB830AA0)
+#define IOBGKAHCDMF___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB8BF0)
+#define IOBGKAHCDMF___C__DISPLAYCLASS11_0___ATTACHCOMPLETIONWRAPPER_B__0_OFFSET UNITYSDK_OFFSET(0xBEB9920)
 
-inline static constexpr unsigned int IOBGKAHCDMF___c__DisplayClass11_0_TypeDefinitionIndex = 61897;
+inline static constexpr unsigned int IOBGKAHCDMF___c__DisplayClass11_0_TypeDefinitionIndex = 63054;
 
 	class IOBGKAHCDMF___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::System::Action_2<::RPG::Client::MonoEffect*, ::RPG::Client::TriggerEffectCallbackParams>* wrapper; // 0x10
-		::RPG::Client::TriggerEffectParams* parameters; // 0x18
-		::IOBGKAHCDMF* __4__this; // 0x20
+		::IOBGKAHCDMF* __4__this; // 0x10
+		::System::Action_2<::RPG::Client::MonoEffect*, ::RPG::Client::TriggerEffectCallbackParams>* wrapper; // 0x18
+		::RPG::Client::TriggerEffectParams* parameters; // 0x20
 		::System::UInt32 uniqueEffectId; // 0x28
 		::System::Void _ctor()
 		{

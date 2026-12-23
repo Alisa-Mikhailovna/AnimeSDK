@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define HIHFJCIJENK_CTOR_OFFSET UNITYSDK_OFFSET(0x16C32EB0)
+#define HIHFJCIJENK_CTOR_OFFSET UNITYSDK_OFFSET(0x177AB470)
 
-inline static constexpr unsigned int HIHFJCIJENK_TypeDefinitionIndex = 83365;
+inline static constexpr unsigned int HIHFJCIJENK_TypeDefinitionIndex = 85292;
 
 	class HIHFJCIJENK : public ::System::Object
 	{

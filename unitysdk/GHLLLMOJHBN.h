@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GHLLLMOJHBN_TypeDefinitionIndex = 42875;
+inline static constexpr unsigned int GHLLLMOJHBN_TypeDefinitionIndex = 43520;
 
 	class GHLLLMOJHBN
 	{

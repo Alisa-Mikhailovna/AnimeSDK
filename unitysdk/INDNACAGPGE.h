@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StackStatusProbability; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define INDNACAGPGE_CTOR_OFFSET UNITYSDK_OFFSET(0xB8183D0)
-#define INDNACAGPGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB818400)
+#define INDNACAGPGE_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA0F50)
+#define INDNACAGPGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEA0F80)
 
-inline static constexpr unsigned int INDNACAGPGE_TypeDefinitionIndex = 56851;
+inline static constexpr unsigned int INDNACAGPGE_TypeDefinitionIndex = 57980;
 
 	class INDNACAGPGE
 	{

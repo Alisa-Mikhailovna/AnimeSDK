@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MABHMGJMHFC.h"
 
-#define NBMCEAADABC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4049D0)
+#define NBMCEAADABC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F299940)
 
-inline static constexpr unsigned int NBMCEAADABC_TypeDefinitionIndex = 25494;
+inline static constexpr unsigned int NBMCEAADABC_TypeDefinitionIndex = 26152;
 
 	class NBMCEAADABC : public ::MABHMGJMHFC
 	{

@@ -4,10 +4,10 @@
 class GEDMHFPPBHN;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KLLJEFNNCBM___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBD795A0)
-#define KLLJEFNNCBM___C__DISPLAYCLASS2_0__ADDITEMDATA_B__0_OFFSET UNITYSDK_OFFSET(0xBD79C10)
+#define KLLJEFNNCBM___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC47CA80)
+#define KLLJEFNNCBM___C__DISPLAYCLASS2_0__ADDITEMDATA_B__0_OFFSET UNITYSDK_OFFSET(0xC47D0F0)
 
-inline static constexpr unsigned int KLLJEFNNCBM___c__DisplayClass2_0_TypeDefinitionIndex = 74235;
+inline static constexpr unsigned int KLLJEFNNCBM___c__DisplayClass2_0_TypeDefinitionIndex = 75445;
 
 	class KLLJEFNNCBM___c__DisplayClass2_0 : public ::System::Object
 	{

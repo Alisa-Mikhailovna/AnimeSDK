@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define ATTRACTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE70ED0)
+#define ATTRACTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x20D3DA80)
 
-inline static constexpr unsigned int Attractor_TypeDefinitionIndex = 45061;
+inline static constexpr unsigned int Attractor_TypeDefinitionIndex = 45784;
 
 	class Attractor : public ::System::Object
 	{

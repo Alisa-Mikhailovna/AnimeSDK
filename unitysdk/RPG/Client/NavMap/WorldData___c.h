@@ -5,25 +5,25 @@ namespace RPG::Client::NavMap { class IMainTab; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_NAVMAP_WORLDDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE40F2A0)
-#define RPG_CLIENT_NAVMAP_WORLDDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE40F2E0)
-#define RPG_CLIENT_NAVMAP_WORLDDATA___C__GET_SHOWTABS_B__24_0_OFFSET UNITYSDK_OFFSET(0xE40F2F0)
+#define RPG_CLIENT_NAVMAP_WORLDDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEDC5630)
+#define RPG_CLIENT_NAVMAP_WORLDDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEDC5670)
+#define RPG_CLIENT_NAVMAP_WORLDDATA___C__GET_SHOWTABS_B__24_0_OFFSET UNITYSDK_OFFSET(0xEDC5680)
 
 namespace RPG::Client::NavMap
 {
-	inline static constexpr unsigned int WorldData___c_TypeDefinitionIndex = 76794;
+	inline static constexpr unsigned int WorldData___c_TypeDefinitionIndex = 78038;
 
 	class WorldData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0xE2F0);
-		}
-
 		static ::System::Func_2<::RPG::Client::NavMap::IMainTab*, ::System::Boolean>** StaticGet___9__24_0()
 		{
-			return (::System::Func_2<::RPG::Client::NavMap::IMainTab*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0xE2F8);
+			return (::System::Func_2<::RPG::Client::NavMap::IMainTab*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0x1CA80);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0x1CA88);
 		}
 
 		static ::System::Void _cctor()

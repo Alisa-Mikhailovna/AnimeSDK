@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StoryCharacterApperMode_TypeDefinitionIndex = 58583;
+	inline static constexpr unsigned int StoryCharacterApperMode_TypeDefinitionIndex = 59714;
 
 	enum class StoryCharacterApperMode : ::System::Int32
 	{

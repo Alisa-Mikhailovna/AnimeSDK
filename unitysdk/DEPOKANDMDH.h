@@ -4,10 +4,10 @@
 namespace RPG::Client { class AlleyOrderData; }
 namespace RPG::Client { class AlleySpecialOrderData; }
 
-#define DEPOKANDMDH_JOLJKLAFHEP_OFFSET UNITYSDK_OFFSET(0xF182710)
-#define DEPOKANDMDH_OHFNGKOCCIO_OFFSET UNITYSDK_OFFSET(0xF182790)
+#define DEPOKANDMDH_JOLJKLAFHEP_OFFSET UNITYSDK_OFFSET(0xFE0DE90)
+#define DEPOKANDMDH_OHFNGKOCCIO_OFFSET UNITYSDK_OFFSET(0xFE0DF20)
 
-inline static constexpr unsigned int DEPOKANDMDH_TypeDefinitionIndex = 63676;
+inline static constexpr unsigned int DEPOKANDMDH_TypeDefinitionIndex = 64853;
 
 	class DEPOKANDMDH : public ::System::Object
 	{

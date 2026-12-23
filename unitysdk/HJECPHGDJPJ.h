@@ -7,10 +7,10 @@ class ICCLDNDNHPD;
 class KNFCEJEJINK;
 namespace RPG::GameCore { class ChimeraDuelFireGlobalEffectNode; }
 
-#define HJECPHGDJPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16C64220)
-#define HJECPHGDJPJ_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0x16C641A0)
+#define HJECPHGDJPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x177E0050)
+#define HJECPHGDJPJ_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0x177DFFD0)
 
-inline static constexpr unsigned int HJECPHGDJPJ_TypeDefinitionIndex = 80416;
+inline static constexpr unsigned int HJECPHGDJPJ_TypeDefinitionIndex = 81997;
 
 	class HJECPHGDJPJ : public ::HBLDGJCDJPF
 	{

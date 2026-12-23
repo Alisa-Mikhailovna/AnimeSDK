@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AimEntityInfoType_TypeDefinitionIndex = 62307;
+	inline static constexpr unsigned int AimEntityInfoType_TypeDefinitionIndex = 63468;
 
 	enum class AimEntityInfoType : ::System::Int32
 	{

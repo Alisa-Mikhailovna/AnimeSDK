@@ -4,9 +4,9 @@
 class BIKACOEGFGO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KCMDMBAMLAC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD82B80)
+#define KCMDMBAMLAC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B3750)
 
-inline static constexpr unsigned int KCMDMBAMLAC_TypeDefinitionIndex = 43821;
+inline static constexpr unsigned int KCMDMBAMLAC_TypeDefinitionIndex = 44479;
 
 	class KCMDMBAMLAC : public ::System::Object
 	{

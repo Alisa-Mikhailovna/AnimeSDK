@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimCameraLookAheadConfig; }
 namespace RPG::GameCore { class FloatCurve; }
 
-#define RPG_GAMECORE_FIVEDIMCAMERALOOKAHEADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C0D90)
-#define RPG_GAMECORE_FIVEDIMCAMERALOOKAHEADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C09A0)
+#define RPG_GAMECORE_FIVEDIMCAMERALOOKAHEADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F754260)
+#define RPG_GAMECORE_FIVEDIMCAMERALOOKAHEADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F753D60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimCameraLookAheadConfig_TypeDefinitionIndex = 18775;
+	inline static constexpr unsigned int FiveDimCameraLookAheadConfig_TypeDefinitionIndex = 19395;
 
 	class FiveDimCameraLookAheadConfig : public ::RPG::GameCore::JsonConfig
 	{

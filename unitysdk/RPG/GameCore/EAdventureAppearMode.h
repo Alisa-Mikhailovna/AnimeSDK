@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAdventureAppearMode_TypeDefinitionIndex = 58224;
+	inline static constexpr unsigned int EAdventureAppearMode_TypeDefinitionIndex = 59356;
 
 	enum class EAdventureAppearMode : ::System::Int32
 	{

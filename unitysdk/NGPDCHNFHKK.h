@@ -4,16 +4,16 @@
 #include "unitysdk/System/Object.h"
 class BNGCBENBDPA;
 
-#define NGPDCHNFHKK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DB22B20)
-#define NGPDCHNFHKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB22BD0)
+#define NGPDCHNFHKK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E975490)
+#define NGPDCHNFHKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9755B0)
 
-inline static constexpr unsigned int NGPDCHNFHKK_TypeDefinitionIndex = 43004;
+inline static constexpr unsigned int NGPDCHNFHKK_TypeDefinitionIndex = 43650;
 
 	class NGPDCHNFHKK : public ::System::Object
 	{
 	public:
-		::HBBDELABEAM HLCIBNIDADC; // 0x10
-		::BNGCBENBDPA* KPJGAIFEMOM; // 0x28
+		::BNGCBENBDPA* KPJGAIFEMOM; // 0x10
+		::HBBDELABEAM HLCIBNIDADC; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NGPDCHNFHKK_CTOR_OFFSET))(this);

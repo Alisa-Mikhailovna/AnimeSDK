@@ -5,7 +5,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Polygon_TypeDefinitionIndex = 37655;
+	inline static constexpr unsigned int B2Polygon_TypeDefinitionIndex = 38315;
 
 	struct alignas(8) B2Polygon
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BoolEx_TypeDefinitionIndex = 25119;
+	inline static constexpr unsigned int BoolEx_TypeDefinitionIndex = 25776;
 
 	enum class BoolEx : ::System::Int32
 	{

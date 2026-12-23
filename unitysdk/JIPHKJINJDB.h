@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define JIPHKJINJDB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA21D30)
-#define JIPHKJINJDB_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0xBA21BB0)
-#define JIPHKJINJDB_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBA21C30)
+#define JIPHKJINJDB_CTOR_OFFSET UNITYSDK_OFFSET(0xC10A520)
+#define JIPHKJINJDB_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0xC10A3A0)
+#define JIPHKJINJDB_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC10A420)
 
-inline static constexpr unsigned int JIPHKJINJDB_TypeDefinitionIndex = 60552;
+inline static constexpr unsigned int JIPHKJINJDB_TypeDefinitionIndex = 61688;
 
 	class JIPHKJINJDB : public ::System::Object
 	{

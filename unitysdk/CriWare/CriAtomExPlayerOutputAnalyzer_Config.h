@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CRIWARE_CRIATOMEXPLAYEROUTPUTANALYZER_CONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
+#define CRIWARE_CRIATOMEXPLAYEROUTPUTANALYZER_CONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExPlayerOutputAnalyzer_Config_TypeDefinitionIndex = 41038;
+	inline static constexpr unsigned int CriAtomExPlayerOutputAnalyzer_Config_TypeDefinitionIndex = 41696;
 
 	struct alignas(4) CriAtomExPlayerOutputAnalyzer_Config
 	{

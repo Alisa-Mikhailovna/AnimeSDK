@@ -5,10 +5,10 @@ namespace RPG::Client { class OnAssetOperationDelegate; }
 namespace System { class String; }
 namespace System { class Type; }
 
-#define IPKGHGJPNKB_BHLGOFHCJLA_OFFSET UNITYSDK_OFFSET(0x1D6289C0)
-#define IPKGHGJPNKB_JFOJDKCCMNB_OFFSET UNITYSDK_OFFSET(0x1D628950)
+#define IPKGHGJPNKB_BHLGOFHCJLA_OFFSET UNITYSDK_OFFSET(0x1E46B9D0)
+#define IPKGHGJPNKB_JFOJDKCCMNB_OFFSET UNITYSDK_OFFSET(0x1E46B960)
 
-inline static constexpr unsigned int IPKGHGJPNKB_TypeDefinitionIndex = 42362;
+inline static constexpr unsigned int IPKGHGJPNKB_TypeDefinitionIndex = 43007;
 
 	struct alignas(8) IPKGHGJPNKB
 	{

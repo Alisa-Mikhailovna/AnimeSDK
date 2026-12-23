@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define OLFCGKCAPMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC7FED30)
+#define OLFCGKCAPMF_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF8DF0)
 
-inline static constexpr unsigned int OLFCGKCAPMF_TypeDefinitionIndex = 62653;
+inline static constexpr unsigned int OLFCGKCAPMF_TypeDefinitionIndex = 63814;
 
 	class OLFCGKCAPMF : public ::System::Exception
 	{

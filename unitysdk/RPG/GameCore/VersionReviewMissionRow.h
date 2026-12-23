@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class VersionReviewMissionRow; }
 
-#define RPG_GAMECORE_VERSIONREVIEWMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA11C0)
-#define RPG_GAMECORE_VERSIONREVIEWMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EEA0BD0)
+#define RPG_GAMECORE_VERSIONREVIEWMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4B1F0)
+#define RPG_GAMECORE_VERSIONREVIEWMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD4AC00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VersionReviewMissionRow_TypeDefinitionIndex = 14323;
+	inline static constexpr unsigned int VersionReviewMissionRow_TypeDefinitionIndex = 14689;
 
 	class VersionReviewMissionRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 StoryPerformanceID; // 0x10
+		::System::UInt32 PreMainMissionID; // 0x10
 		::System::UInt32 ReviewMainMissionID; // 0x14
-		::System::UInt32 PreMainMissionID; // 0x18
+		::System::UInt32 StoryPerformanceID; // 0x18
 		::System::UInt32 StoryStartEntranceID; // 0x1C
 		::System::Void _ctor()
 		{

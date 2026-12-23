@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int LongCount_TypeDefinitionIndex = 46444;
+	inline static constexpr unsigned int LongCount_TypeDefinitionIndex = 47272;
 
 	class LongCount : public ::System::Object
 	{

@@ -8,22 +8,22 @@ class HPCKCJDCNFM;
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define AFOAMOJGBFC_BLPLAFPIJPC_OFFSET UNITYSDK_OFFSET(0x1DA026B0)
-#define AFOAMOJGBFC_BPLHGGOHOMB_OFFSET UNITYSDK_OFFSET(0x1DA02670)
-#define AFOAMOJGBFC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA02730)
-#define AFOAMOJGBFC_FOBFBGPONKO_OFFSET UNITYSDK_OFFSET(0x1DA026F0)
+#define AFOAMOJGBFC_BLPLAFPIJPC_OFFSET UNITYSDK_OFFSET(0x1E846590)
+#define AFOAMOJGBFC_BPLHGGOHOMB_OFFSET UNITYSDK_OFFSET(0x1E846550)
+#define AFOAMOJGBFC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E846610)
+#define AFOAMOJGBFC_FOBFBGPONKO_OFFSET UNITYSDK_OFFSET(0x1E8465D0)
 
-inline static constexpr unsigned int AFOAMOJGBFC_TypeDefinitionIndex = 43501;
+inline static constexpr unsigned int AFOAMOJGBFC_TypeDefinitionIndex = 44149;
 
 	class AFOAMOJGBFC : public ::System::Object
 	{
 	public:
 		::RPG::Client::LittleGame::TimelineControlGameWorld_LevelGroup EJEHPEFPPNL; // 0x10
 		::Il2CppArray<::HPCKCJDCNFM*>* POIBMHKAKAA; // 0x38
-		::UnityEngine::Vector3Int BBFOLEOPPPL; // 0x40
-		::System::Boolean CAGCHKJHMPD; // 0x4C
+		::RPG::Client::LittleGame::ETimelineControlGameLevelRotation NMELCPIOKNO; // 0x40
+		::System::Boolean CAGCHKJHMPD; // 0x44
 		::System::Byte _padding0[0x3];
-		::RPG::Client::LittleGame::ETimelineControlGameLevelRotation NMELCPIOKNO; // 0x50
+		::UnityEngine::Vector3Int BBFOLEOPPPL; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AFOAMOJGBFC_CTOR_OFFSET))(this);

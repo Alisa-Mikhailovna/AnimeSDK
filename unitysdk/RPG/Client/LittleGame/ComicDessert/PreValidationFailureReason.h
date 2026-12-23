@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int PreValidationFailureReason_TypeDefinitionIndex = 79780;
+	inline static constexpr unsigned int PreValidationFailureReason_TypeDefinitionIndex = 81361;
 
 	enum class PreValidationFailureReason : ::System::Int32
 	{

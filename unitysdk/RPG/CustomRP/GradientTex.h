@@ -5,15 +5,15 @@ namespace System { class String; }
 namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CUSTOMRP_GRADIENTTEX_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDB160)
-#define RPG_CUSTOMRP_GRADIENTTEX_GEN_OFFSET UNITYSDK_OFFSET(0x1DDDAF70)
-#define RPG_CUSTOMRP_GRADIENTTEX_GET_TEX_OFFSET UNITYSDK_OFFSET(0x1DDDB140)
-#define RPG_CUSTOMRP_GRADIENTTEX_INIT_OFFSET UNITYSDK_OFFSET(0x1DDDAD50)
-#define RPG_CUSTOMRP_GRADIENTTEX_RELEASE_OFFSET UNITYSDK_OFFSET(0x1DDDB0F0)
+#define RPG_CUSTOMRP_GRADIENTTEX_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC42E40)
+#define RPG_CUSTOMRP_GRADIENTTEX_GEN_OFFSET UNITYSDK_OFFSET(0x1EC42C80)
+#define RPG_CUSTOMRP_GRADIENTTEX_GET_TEX_OFFSET UNITYSDK_OFFSET(0x1EC42E20)
+#define RPG_CUSTOMRP_GRADIENTTEX_INIT_OFFSET UNITYSDK_OFFSET(0x1EC42A60)
+#define RPG_CUSTOMRP_GRADIENTTEX_RELEASE_OFFSET UNITYSDK_OFFSET(0x1EC42DD0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int GradientTex_TypeDefinitionIndex = 38815;
+	inline static constexpr unsigned int GradientTex_TypeDefinitionIndex = 39474;
 
 	class GradientTex : public ::System::Object
 	{
@@ -22,7 +22,7 @@ namespace RPG::CustomRP
 		::UnityEngine::Texture2D* _Tex; // 0x18
 		static ::UnityEngine::Texture2D** StaticGet__DefaultTex()
 		{
-			return (::UnityEngine::Texture2D**)UnitySDK::FromName("RPG.CustomRP", "GradientTex")->GetStaticField(0x2A580);
+			return (::UnityEngine::Texture2D**)UnitySDK::FromName("RPG.CustomRP", "GradientTex")->GetStaticField(0x2830);
 		}
 
 		::System::Void _ctor()

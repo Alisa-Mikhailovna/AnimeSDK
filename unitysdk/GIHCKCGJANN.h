@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FateBattleArcherProgressReachLimit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GIHCKCGJANN_CTOR_OFFSET UNITYSDK_OFFSET(0x16971E20)
-#define GIHCKCGJANN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16971E50)
+#define GIHCKCGJANN_CTOR_OFFSET UNITYSDK_OFFSET(0x174CA940)
+#define GIHCKCGJANN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174CA970)
 
-inline static constexpr unsigned int GIHCKCGJANN_TypeDefinitionIndex = 56205;
+inline static constexpr unsigned int GIHCKCGJANN_TypeDefinitionIndex = 57334;
 
 	class GIHCKCGJANN
 	{

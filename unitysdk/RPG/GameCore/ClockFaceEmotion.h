@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClockFaceEmotion; }
 
-#define RPG_GAMECORE_CLOCKFACEEMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C8C30)
-#define RPG_GAMECORE_CLOCKFACEEMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7C8A60)
+#define RPG_GAMECORE_CLOCKFACEEMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F677670)
+#define RPG_GAMECORE_CLOCKFACEEMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6774A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockFaceEmotion_TypeDefinitionIndex = 22284;
+	inline static constexpr unsigned int ClockFaceEmotion_TypeDefinitionIndex = 22931;
 
 	class ClockFaceEmotion : public ::RPG::GameCore::JsonConfig
 	{

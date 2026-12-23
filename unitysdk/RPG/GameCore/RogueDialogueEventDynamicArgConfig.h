@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDialogueEventDynamicArgConfig; }
 
-#define RPG_GAMECORE_ROGUEDIALOGUEEVENTDYNAMICARGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC11700)
-#define RPG_GAMECORE_ROGUEDIALOGUEEVENTDYNAMICARGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC116C0)
+#define RPG_GAMECORE_ROGUEDIALOGUEEVENTDYNAMICARGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB89A0)
+#define RPG_GAMECORE_ROGUEDIALOGUEEVENTDYNAMICARGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAB8960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDialogueEventDynamicArgConfig_TypeDefinitionIndex = 18088;
+	inline static constexpr unsigned int RogueDialogueEventDynamicArgConfig_TypeDefinitionIndex = 18708;
 
 	class RogueDialogueEventDynamicArgConfig : public ::RPG::GameCore::JsonConfig
 	{

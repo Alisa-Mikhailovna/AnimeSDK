@@ -5,21 +5,21 @@
 namespace RPG::Client { class MessageContentBlock; }
 namespace System { class String; }
 
-#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xE12EC10)
-#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_EQUALS_OFFSET UNITYSDK_OFFSET(0xE12EC20)
-#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_GET_TITLE_OFFSET UNITYSDK_OFFSET(0xE12ECF0)
-#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xE12EBC0)
-#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_GET_URL_OFFSET UNITYSDK_OFFSET(0xE12ED00)
+#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xEAE16F0)
+#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_EQUALS_OFFSET UNITYSDK_OFFSET(0xEAE1700)
+#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_GET_TITLE_OFFSET UNITYSDK_OFFSET(0xEAE17D0)
+#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xEAE16A0)
+#define RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_GET_URL_OFFSET UNITYSDK_OFFSET(0xEAE17E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MessageContentHyperlinkBlock_TypeDefinitionIndex = 64678;
+	inline static constexpr unsigned int MessageContentHyperlinkBlock_TypeDefinitionIndex = 65862;
 
 	class MessageContentHyperlinkBlock : public ::RPG::Client::MessageContentBlock
 	{
 	public:
-		::System::String* _Url_k__BackingField; // 0x18
-		::System::String* _Title_k__BackingField; // 0x20
+		::System::String* _Title_k__BackingField; // 0x18
+		::System::String* _Url_k__BackingField; // 0x20
 		::System::Void _ctor(::System::String* a1, ::System::String* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_MESSAGECONTENTHYPERLINKBLOCK_CTOR_OFFSET))(this, a1, a2);

@@ -4,18 +4,18 @@
 class OPIKBFAICKP;
 namespace System { class Object; }
 
-#define OPIKBFAICKP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1ACB60)
-#define OPIKBFAICKP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1ACBA0)
-#define OPIKBFAICKP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F1ACBB0)
+#define OPIKBFAICKP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20074B60)
+#define OPIKBFAICKP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20074BA0)
+#define OPIKBFAICKP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20074BB0)
 
-inline static constexpr unsigned int OPIKBFAICKP___c_TypeDefinitionIndex = 29251;
+inline static constexpr unsigned int OPIKBFAICKP___c_TypeDefinitionIndex = 30011;
 
 	class OPIKBFAICKP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29140);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD7A0);
 		}
 
 		static ::System::Void _cctor()

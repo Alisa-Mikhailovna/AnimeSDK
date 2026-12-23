@@ -4,13 +4,13 @@
 #include "unitysdk/RPG/Client/MessageContentBlock_BlockType.h"
 namespace RPG::Client { class MessageContentBlock; }
 
-#define RPG_CLIENT_EMPTYMESSAGECONTENTBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xD7B3060)
-#define RPG_CLIENT_EMPTYMESSAGECONTENTBLOCK_EQUALS_OFFSET UNITYSDK_OFFSET(0xD7B2FD0)
-#define RPG_CLIENT_EMPTYMESSAGECONTENTBLOCK_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xD7B2F90)
+#define RPG_CLIENT_EMPTYMESSAGECONTENTBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xE14A050)
+#define RPG_CLIENT_EMPTYMESSAGECONTENTBLOCK_EQUALS_OFFSET UNITYSDK_OFFSET(0xE149FC0)
+#define RPG_CLIENT_EMPTYMESSAGECONTENTBLOCK_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xE149F80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EmptyMessageContentBlock_TypeDefinitionIndex = 64675;
+	inline static constexpr unsigned int EmptyMessageContentBlock_TypeDefinitionIndex = 65859;
 
 	class EmptyMessageContentBlock : public ::RPG::Client::MessageContentBlock
 	{

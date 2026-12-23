@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class CakeRaceModule; }
 
-#define RPG_CLIENT_CAKERACEMODULE___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD288880)
-#define RPG_CLIENT_CAKERACEMODULE___C__DISPLAYCLASS86_0___TRYACCEPTINVITED_B__0_OFFSET UNITYSDK_OFFSET(0xD28ADA0)
+#define RPG_CLIENT_CAKERACEMODULE___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBBED60)
+#define RPG_CLIENT_CAKERACEMODULE___C__DISPLAYCLASS86_0___TRYACCEPTINVITED_B__0_OFFSET UNITYSDK_OFFSET(0xDBC1290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceModule___c__DisplayClass86_0_TypeDefinitionIndex = 64449;
+	inline static constexpr unsigned int CakeRaceModule___c__DisplayClass86_0_TypeDefinitionIndex = 65631;
 
 	class CakeRaceModule___c__DisplayClass86_0 : public ::System::Object
 	{

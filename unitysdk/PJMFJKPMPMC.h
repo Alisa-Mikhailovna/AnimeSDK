@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class NLJMEMAMJLC;
 
-#define PJMFJKPMPMC_LNMDJKPKMHO_OFFSET UNITYSDK_OFFSET(0x1FF413C0)
+#define PJMFJKPMPMC_LNMDJKPKMHO_OFFSET UNITYSDK_OFFSET(0x20E37620)
 
-inline static constexpr unsigned int PJMFJKPMPMC_TypeDefinitionIndex = 45358;
+inline static constexpr unsigned int PJMFJKPMPMC_TypeDefinitionIndex = 46182;
 
 	class PJMFJKPMPMC : public ::System::Object
 	{

@@ -4,20 +4,21 @@
 #include "unitysdk/RPG/GameCore/EventType.h"
 #include "unitysdk/System/Object.h"
 
-#define OKDCIDOMKPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC7CB260)
-#define OKDCIDOMKPL_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC7CB2C0)
-#define OKDCIDOMKPL_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xC7CB270)
+#define OKDCIDOMKPL_CTOR_OFFSET UNITYSDK_OFFSET(0xCFC1A90)
+#define OKDCIDOMKPL_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xCFC1AF0)
+#define OKDCIDOMKPL_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xCFC1AA0)
 
-inline static constexpr unsigned int OKDCIDOMKPL_TypeDefinitionIndex = 57853;
+inline static constexpr unsigned int OKDCIDOMKPL_TypeDefinitionIndex = 58984;
 
 	class OKDCIDOMKPL : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::AttackDamageType HPADLBCEKOG; // 0x10
-		::System::UInt32 DOCIPOEABOM; // 0x14
+		::System::Boolean EEOIILCKPNH; // 0x10
+		::System::Boolean MAAKDJAOJGJ; // 0x11
+		::System::Byte _padding0[0x2];
+		::RPG::GameCore::AttackDamageType HPADLBCEKOG; // 0x14
 		::System::UInt32 GNOCBLOMLAC; // 0x18
-		::System::Boolean MAAKDJAOJGJ; // 0x1C
-		::System::Boolean EEOIILCKPNH; // 0x1D
+		::System::UInt32 DOCIPOEABOM; // 0x1C
 		::System::Void _ctor(::System::UInt32 a1, ::System::UInt32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + OKDCIDOMKPL_CTOR_OFFSET))(this, a1, a2);

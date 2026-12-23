@@ -5,23 +5,23 @@ namespace RPG::Client { class ScheduleData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define HKKDCCADHHA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16CA1520)
-#define HKKDCCADHHA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16CA1560)
-#define HKKDCCADHHA___C__GETUNSEENINSCHEDULECHALLENGEIDS_B__1_0_OFFSET UNITYSDK_OFFSET(0x16CA1570)
+#define HKKDCCADHHA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1781E770)
+#define HKKDCCADHHA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1781E7B0)
+#define HKKDCCADHHA___C__GETUNSEENINSCHEDULECHALLENGEIDS_B__1_0_OFFSET UNITYSDK_OFFSET(0x1781E7C0)
 
-inline static constexpr unsigned int HKKDCCADHHA___c_TypeDefinitionIndex = 84877;
+inline static constexpr unsigned int HKKDCCADHHA___c_TypeDefinitionIndex = 87549;
 
 	class HKKDCCADHHA___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15280);
-		}
-
 		static ::System::Action_1<::RPG::Client::ScheduleData*>** StaticGet___9__1_0()
 		{
-			return (::System::Action_1<::RPG::Client::ScheduleData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15288);
+			return (::System::Action_1<::RPG::Client::ScheduleData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78700);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78708);
 		}
 
 		static ::System::Void _cctor()

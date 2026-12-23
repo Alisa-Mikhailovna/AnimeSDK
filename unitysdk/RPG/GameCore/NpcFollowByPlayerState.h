@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NpcFollowByPlayerState_TypeDefinitionIndex = 53512;
+	inline static constexpr unsigned int NpcFollowByPlayerState_TypeDefinitionIndex = 54625;
 
 	enum class NpcFollowByPlayerState : ::System::Int32
 	{

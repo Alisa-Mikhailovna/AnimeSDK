@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UI3DVirtualCameraComponent_BlendStyle_TypeDefinitionIndex = 58782;
+	inline static constexpr unsigned int UI3DVirtualCameraComponent_BlendStyle_TypeDefinitionIndex = 59913;
 
 	enum class UI3DVirtualCameraComponent_BlendStyle : ::System::Int32
 	{

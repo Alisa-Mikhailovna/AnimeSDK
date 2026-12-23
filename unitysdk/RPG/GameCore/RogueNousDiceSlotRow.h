@@ -5,22 +5,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueNousDiceSlotRow; }
 
-#define RPG_GAMECORE_ROGUENOUSDICESLOTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC323F0)
-#define RPG_GAMECORE_ROGUENOUSDICESLOTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC32140)
+#define RPG_GAMECORE_ROGUENOUSDICESLOTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD9610)
+#define RPG_GAMECORE_ROGUENOUSDICESLOTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAD9360)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueNousDiceSlotRow_TypeDefinitionIndex = 15061;
+	inline static constexpr unsigned int RogueNousDiceSlotRow_TypeDefinitionIndex = 15429;
 
 	class RogueNousDiceSlotRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 SlotUnlockID; // 0x10
-		::System::UInt32 MaxRarity; // 0x14
-		::RPG::Client::TextID SlotName; // 0x18
-		::RPG::Client::TextID UpgradedSlotName; // 0x28
-		::System::UInt32 ExtraMaxRarity; // 0x38
-		::System::UInt32 SlotID; // 0x3C
+		::System::UInt32 ExtraMaxRarity; // 0x10
+		::System::UInt32 SlotID; // 0x14
+		::RPG::Client::TextID UpgradedSlotName; // 0x18
+		::RPG::Client::TextID SlotName; // 0x28
+		::System::UInt32 MaxRarity; // 0x38
+		::System::UInt32 SlotUnlockID; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUENOUSDICESLOTROW_CTOR_OFFSET))(this);

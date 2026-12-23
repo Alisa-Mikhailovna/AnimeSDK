@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvIsometricSetSwipeCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JPEOHAINNHF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE8040)
-#define JPEOHAINNHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAE8070)
+#define JPEOHAINNHF_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D95C0)
+#define JPEOHAINNHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1D95F0)
 
-inline static constexpr unsigned int JPEOHAINNHF_TypeDefinitionIndex = 53494;
+inline static constexpr unsigned int JPEOHAINNHF_TypeDefinitionIndex = 54607;
 
 	class JPEOHAINNHF
 	{

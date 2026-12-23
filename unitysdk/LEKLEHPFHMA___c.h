@@ -4,18 +4,18 @@
 class LEKLEHPFHMA;
 namespace System { class Object; }
 
-#define LEKLEHPFHMA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC54B60)
-#define LEKLEHPFHMA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC54BA0)
-#define LEKLEHPFHMA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FC54BB0)
+#define LEKLEHPFHMA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B33310)
+#define LEKLEHPFHMA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B33350)
+#define LEKLEHPFHMA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B33360)
 
-inline static constexpr unsigned int LEKLEHPFHMA___c_TypeDefinitionIndex = 33668;
+inline static constexpr unsigned int LEKLEHPFHMA___c_TypeDefinitionIndex = 34426;
 
 	class LEKLEHPFHMA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2EE20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19350);
 		}
 
 		static ::System::Void _cctor()

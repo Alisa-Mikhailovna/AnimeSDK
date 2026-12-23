@@ -8,13 +8,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitPropAnimState; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITPROPANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB0BE0)
-#define RPG_GAMECORE_WAITPROPANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB0BF0)
-#define RPG_GAMECORE_WAITPROPANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB0BA0)
+#define RPG_GAMECORE_WAITPROPANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5AB50)
+#define RPG_GAMECORE_WAITPROPANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD5AB60)
+#define RPG_GAMECORE_WAITPROPANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD5AB10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitPropAnimState_TypeDefinitionIndex = 21023;
+	inline static constexpr unsigned int WaitPropAnimState_TypeDefinitionIndex = 21670;
 
 	class WaitPropAnimState : public ::RPG::GameCore::TaskConfig
 	{

@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_JIGSAWCOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDDC35A0)
+#define RPG_CLIENT_JIGSAWCOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE768850)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int JigsawCommonConfig_TypeDefinitionIndex = 61327;
+	inline static constexpr unsigned int JigsawCommonConfig_TypeDefinitionIndex = 62464;
 
 	class JigsawCommonConfig : public ::UnityEngine::ScriptableObject
 	{

@@ -5,11 +5,11 @@
 class HCLBAOIGOJI;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define IEEPDOJLPFN_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0x16E60660)
-#define IEEPDOJLPFN_CTOR_OFFSET UNITYSDK_OFFSET(0x16E609C0)
-#define IEEPDOJLPFN_LIEJEAGAHAM_OFFSET UNITYSDK_OFFSET(0x16E60720)
+#define IEEPDOJLPFN_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0x179E8290)
+#define IEEPDOJLPFN_CTOR_OFFSET UNITYSDK_OFFSET(0x179E85F0)
+#define IEEPDOJLPFN_LIEJEAGAHAM_OFFSET UNITYSDK_OFFSET(0x179E8350)
 
-inline static constexpr unsigned int IEEPDOJLPFN_TypeDefinitionIndex = 84693;
+inline static constexpr unsigned int IEEPDOJLPFN_TypeDefinitionIndex = 87365;
 
 	class IEEPDOJLPFN : public ::System::Object
 	{

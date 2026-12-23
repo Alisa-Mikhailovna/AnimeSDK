@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemUseMethod_TypeDefinitionIndex = 14007;
+	inline static constexpr unsigned int ItemUseMethod_TypeDefinitionIndex = 14373;
 
 	enum class ItemUseMethod : ::System::Int32
 	{
@@ -32,5 +32,6 @@ namespace RPG::GameCore
 		FightFestMemorialPaper = 2501,
 		Anniv3rdLiveItem = 4201,
 		AsatPramadDiceItem = 4701,
+		BangbooDriveDisc = 4801,
 	};
 }

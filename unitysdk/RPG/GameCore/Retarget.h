@@ -8,13 +8,13 @@ namespace RPG::GameCore { class Retarget; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_RETARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE1770)
-#define RPG_GAMECORE_RETARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBE17D0)
-#define RPG_GAMECORE_RETARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBE15B0)
+#define RPG_GAMECORE_RETARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA88A40)
+#define RPG_GAMECORE_RETARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA88AA0)
+#define RPG_GAMECORE_RETARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA88880)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int Retarget_TypeDefinitionIndex = 23333;
+	inline static constexpr unsigned int Retarget_TypeDefinitionIndex = 23981;
 
 	class Retarget : public ::RPG::GameCore::TaskConfig
 	{

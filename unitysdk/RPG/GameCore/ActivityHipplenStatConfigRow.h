@@ -7,23 +7,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityHipplenStatConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYHIPPLENSTATCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E577980)
-#define RPG_GAMECORE_ACTIVITYHIPPLENSTATCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5776E0)
+#define RPG_GAMECORE_ACTIVITYHIPPLENSTATCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4123B0)
+#define RPG_GAMECORE_ACTIVITYHIPPLENSTATCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F412110)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHipplenStatConfigRow_TypeDefinitionIndex = 11714;
+	inline static constexpr unsigned int ActivityHipplenStatConfigRow_TypeDefinitionIndex = 12077;
 
 	class ActivityHipplenStatConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* IconPath; // 0x10
-		::System::String* SmallIconPath; // 0x18
-		::System::String* OutlineIconPath; // 0x20
-		::System::String* BgColor; // 0x28
-		::RPG::GameCore::HipplenStatType StatType; // 0x30
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Name; // 0x38
+		::System::String* OutlineIconPath; // 0x10
+		::System::String* BgColor; // 0x18
+		::System::String* IconPath; // 0x20
+		::System::String* SmallIconPath; // 0x28
+		::RPG::Client::TextID Name; // 0x30
+		::RPG::GameCore::HipplenStatType StatType; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYHIPPLENSTATCONFIGROW_CTOR_OFFSET))(this);

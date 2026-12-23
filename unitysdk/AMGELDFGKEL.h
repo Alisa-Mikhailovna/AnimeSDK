@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByHPRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AMGELDFGKEL_CTOR_OFFSET UNITYSDK_OFFSET(0x163EDB10)
-#define AMGELDFGKEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163EDBF0)
+#define AMGELDFGKEL_CTOR_OFFSET UNITYSDK_OFFSET(0x17098C30)
+#define AMGELDFGKEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17098D10)
 
-inline static constexpr unsigned int AMGELDFGKEL_TypeDefinitionIndex = 56632;
+inline static constexpr unsigned int AMGELDFGKEL_TypeDefinitionIndex = 57761;
 
 	class AMGELDFGKEL
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define RPGTOOLS_TIMELINE_LOCKACTORSTENCILTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3E79C0)
+#define RPGTOOLS_TIMELINE_LOCKACTORSTENCILTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDBD290)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int LockActorStencilTrack_TypeDefinitionIndex = 49222;
+	inline static constexpr unsigned int LockActorStencilTrack_TypeDefinitionIndex = 50079;
 
 	class LockActorStencilTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

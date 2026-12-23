@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int IRPMessage_TypeDefinitionIndex = 38843;
+	inline static constexpr unsigned int IRPMessage_TypeDefinitionIndex = 39502;
 
 	class IRPMessage
 	{

@@ -5,9 +5,9 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class IConfigReader; }
 
-#define UNITYENGINE_CONFIGREADER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2068CBC0)
-#define UNITYENGINE_CONFIGREADER_GET_CUSTOMREADERS_OFFSET UNITYSDK_OFFSET(0x2068CB90)
-#define UNITYENGINE_CONFIGREADER_READFROMPATH_OFFSET UNITYSDK_OFFSET(0x2068C9E0)
+#define UNITYENGINE_CONFIGREADER_CCTOR_OFFSET UNITYSDK_OFFSET(0x215849C0)
+#define UNITYENGINE_CONFIGREADER_GET_CUSTOMREADERS_OFFSET UNITYSDK_OFFSET(0x21584990)
+#define UNITYENGINE_CONFIGREADER_READFROMPATH_OFFSET UNITYSDK_OFFSET(0x215847E0)
 
 namespace UnityEngine
 {
@@ -18,7 +18,7 @@ namespace UnityEngine
 	public:
 		static ::System::Collections::Generic::List_1<::UnityEngine::IConfigReader*>** StaticGet__customReaders_k__BackingField()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::IConfigReader*>**)UnitySDK::FromName("UnityEngine", "ConfigReader")->GetStaticField(0xC0F0);
+			return (::System::Collections::Generic::List_1<::UnityEngine::IConfigReader*>**)UnitySDK::FromName("UnityEngine", "ConfigReader")->GetStaticField(0x1D30);
 		}
 
 		static ::System::Void _cctor()

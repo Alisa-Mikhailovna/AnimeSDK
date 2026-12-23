@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JLBLKFOCEIB_WaitEventState_TypeDefinitionIndex = 53265;
+inline static constexpr unsigned int JLBLKFOCEIB_WaitEventState_TypeDefinitionIndex = 54378;
 
 	enum class JLBLKFOCEIB_WaitEventState : ::System::Int32
 	{

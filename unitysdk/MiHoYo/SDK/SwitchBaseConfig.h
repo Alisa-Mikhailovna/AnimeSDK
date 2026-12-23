@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_SWITCHBASECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D168E00)
+#define MIHOYO_SDK_SWITCHBASECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB3680)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SwitchBaseConfig_TypeDefinitionIndex = 7935;
+	inline static constexpr unsigned int SwitchBaseConfig_TypeDefinitionIndex = 7978;
 
 	class SwitchBaseConfig : public ::System::Object
 	{

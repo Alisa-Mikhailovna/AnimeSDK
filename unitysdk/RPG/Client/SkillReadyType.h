@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkillReadyType_TypeDefinitionIndex = 74030;
+	inline static constexpr unsigned int SkillReadyType_TypeDefinitionIndex = 75241;
 
 	enum class SkillReadyType : ::System::Int32
 	{

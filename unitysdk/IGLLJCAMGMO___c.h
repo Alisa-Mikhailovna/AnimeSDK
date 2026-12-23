@@ -4,18 +4,18 @@
 class IGLLJCAMGMO;
 namespace System { class Object; }
 
-#define IGLLJCAMGMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F972500)
-#define IGLLJCAMGMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F972540)
-#define IGLLJCAMGMO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F972550)
+#define IGLLJCAMGMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20847FB0)
+#define IGLLJCAMGMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20847FF0)
+#define IGLLJCAMGMO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20848000)
 
-inline static constexpr unsigned int IGLLJCAMGMO___c_TypeDefinitionIndex = 27342;
+inline static constexpr unsigned int IGLLJCAMGMO___c_TypeDefinitionIndex = 28060;
 
 	class IGLLJCAMGMO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A820);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31B90);
 		}
 
 		static ::System::Void _cctor()

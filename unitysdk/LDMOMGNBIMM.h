@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHeroGender; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LDMOMGNBIMM_CTOR_OFFSET UNITYSDK_OFFSET(0xBED3EF0)
-#define LDMOMGNBIMM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBED3F20)
+#define LDMOMGNBIMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC621020)
+#define LDMOMGNBIMM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC621050)
 
-inline static constexpr unsigned int LDMOMGNBIMM_TypeDefinitionIndex = 54306;
+inline static constexpr unsigned int LDMOMGNBIMM_TypeDefinitionIndex = 55435;
 
 	class LDMOMGNBIMM
 	{

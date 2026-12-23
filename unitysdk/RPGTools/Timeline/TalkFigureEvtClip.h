@@ -6,12 +6,12 @@
 namespace RPGTools::Timeline { class TalkFigureEvtBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_TALKFIGUREEVTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF467E00)
-#define RPGTOOLS_TIMELINE_TALKFIGUREEVTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF467F70)
+#define RPGTOOLS_TIMELINE_TALKFIGUREEVTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDFC190)
+#define RPGTOOLS_TIMELINE_TALKFIGUREEVTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDFC300)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int TalkFigureEvtClip_TypeDefinitionIndex = 49425;
+	inline static constexpr unsigned int TalkFigureEvtClip_TypeDefinitionIndex = 50285;
 
 	class TalkFigureEvtClip : public ::RPGTools::Timeline::CustomEventClip
 	{

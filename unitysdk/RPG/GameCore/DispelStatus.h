@@ -11,13 +11,13 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DISPELSTATUS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E855A30)
-#define RPG_GAMECORE_DISPELSTATUS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E855A50)
-#define RPG_GAMECORE_DISPELSTATUS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8559F0)
+#define RPG_GAMECORE_DISPELSTATUS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6EA9D0)
+#define RPG_GAMECORE_DISPELSTATUS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6EA9F0)
+#define RPG_GAMECORE_DISPELSTATUS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6EA990)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DispelStatus_TypeDefinitionIndex = 23106;
+	inline static constexpr unsigned int DispelStatus_TypeDefinitionIndex = 23754;
 
 	class DispelStatus : public ::RPG::GameCore::TaskConfig
 	{

@@ -13,22 +13,22 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ELDKPCBCIIO_CTOR_OFFSET UNITYSDK_OFFSET(0x16465400)
-#define ELDKPCBCIIO_EEPDLJNHGJA_OFFSET UNITYSDK_OFFSET(0x16466310)
-#define ELDKPCBCIIO_GDJLAOPOAIA_OFFSET UNITYSDK_OFFSET(0x16465D60)
-#define ELDKPCBCIIO_GHAFDPHHOLG_OFFSET UNITYSDK_OFFSET(0x16465EA0)
-#define ELDKPCBCIIO_IJILDPAHHGM_OFFSET UNITYSDK_OFFSET(0x16466010)
-#define ELDKPCBCIIO_IOADDIIOBLF_OFFSET UNITYSDK_OFFSET(0x164660E0)
-#define ELDKPCBCIIO_NHMJAJMFDEE_OFFSET UNITYSDK_OFFSET(0x16465F40)
+#define ELDKPCBCIIO_CTOR_OFFSET UNITYSDK_OFFSET(0x16F28960)
+#define ELDKPCBCIIO_EEPDLJNHGJA_OFFSET UNITYSDK_OFFSET(0x16F29870)
+#define ELDKPCBCIIO_GDJLAOPOAIA_OFFSET UNITYSDK_OFFSET(0x16F292C0)
+#define ELDKPCBCIIO_GHAFDPHHOLG_OFFSET UNITYSDK_OFFSET(0x16F29400)
+#define ELDKPCBCIIO_IJILDPAHHGM_OFFSET UNITYSDK_OFFSET(0x16F29570)
+#define ELDKPCBCIIO_IOADDIIOBLF_OFFSET UNITYSDK_OFFSET(0x16F29640)
+#define ELDKPCBCIIO_NHMJAJMFDEE_OFFSET UNITYSDK_OFFSET(0x16F294A0)
 
-inline static constexpr unsigned int ELDKPCBCIIO_TypeDefinitionIndex = 83397;
+inline static constexpr unsigned int ELDKPCBCIIO_TypeDefinitionIndex = 85324;
 
 	class ELDKPCBCIIO : public ::System::Object
 	{
 	public:
 		::MDBOGJINCFP* MLGCJCPCLJP; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>* JOBAHEDGFAK; // 0x18
-		::RPG::Client::FateRin::Logging::ILogger* JKCNFDEAMDJ; // 0x20
+		::RPG::Client::FateRin::Logging::ILogger* JKCNFDEAMDJ; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>* JOBAHEDGFAK; // 0x20
 		::System::Void _ctor(::RPG::Client::FateRin::Logging::ILoggerFactory* a1, ::MDBOGJINCFP* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::FateRin::Logging::ILoggerFactory*, ::MDBOGJINCFP*))((::PBYTE)hIl2Cpp + ELDKPCBCIIO_CTOR_OFFSET))(this, a1, a2);

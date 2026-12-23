@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define AMBAAIEGGBL_CDCMJBOMMLC_OFFSET UNITYSDK_OFFSET(0x163E4800)
+#define AMBAAIEGGBL_CDCMJBOMMLC_OFFSET UNITYSDK_OFFSET(0x1708F800)
 
-inline static constexpr unsigned int AMBAAIEGGBL_TypeDefinitionIndex = 58141;
+inline static constexpr unsigned int AMBAAIEGGBL_TypeDefinitionIndex = 59273;
 
 	class AMBAAIEGGBL : public ::System::Object
 	{

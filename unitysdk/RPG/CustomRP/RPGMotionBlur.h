@@ -6,13 +6,13 @@ namespace RPG::CustomRP { class MotionBlurQualityParameter; }
 namespace UnityEngine::Rendering { class FloatParameter; }
 namespace UnityEngine::Rendering { class IntParameter; }
 
-#define RPG_CUSTOMRP_RPGMOTIONBLUR_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE02DE0)
-#define RPG_CUSTOMRP_RPGMOTIONBLUR_ISACTIVEIMPL_OFFSET UNITYSDK_OFFSET(0x1DE02D50)
-#define RPG_CUSTOMRP_RPGMOTIONBLUR_ONOVERRIDE_OFFSET UNITYSDK_OFFSET(0x1DE02C30)
+#define RPG_CUSTOMRP_RPGMOTIONBLUR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6A900)
+#define RPG_CUSTOMRP_RPGMOTIONBLUR_ISACTIVEIMPL_OFFSET UNITYSDK_OFFSET(0x1EC6A870)
+#define RPG_CUSTOMRP_RPGMOTIONBLUR_ONOVERRIDE_OFFSET UNITYSDK_OFFSET(0x1EC6A750)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGMotionBlur_TypeDefinitionIndex = 38761;
+	inline static constexpr unsigned int RPGMotionBlur_TypeDefinitionIndex = 39421;
 
 	class RPGMotionBlur : public ::RPG::CustomRP::CustomVolumeComponent
 	{
@@ -23,7 +23,7 @@ namespace RPG::CustomRP
 		::UnityEngine::Rendering::IntParameter* MotionBlurMax; // 0x50
 		static ::System::Boolean* StaticGet_IsMotionBlurEnable()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RPGMotionBlur")->GetStaticField(0x8DF0);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RPGMotionBlur")->GetStaticField(0x2E80);
 		}
 
 		// static const ::System::Object kMotionBlurTileSize; // 0x0

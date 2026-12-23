@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnterHipplenGame; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EMLODNDAKFN_CTOR_OFFSET UNITYSDK_OFFSET(0x164A19D0)
-#define EMLODNDAKFN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164A1A00)
+#define EMLODNDAKFN_CTOR_OFFSET UNITYSDK_OFFSET(0x16F67090)
+#define EMLODNDAKFN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F670C0)
 
-inline static constexpr unsigned int EMLODNDAKFN_TypeDefinitionIndex = 53375;
+inline static constexpr unsigned int EMLODNDAKFN_TypeDefinitionIndex = 54488;
 
 	class EMLODNDAKFN
 	{

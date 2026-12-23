@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IBattleMonsterBehaviorFlagShieldStyle_TypeDefinitionIndex = 73773;
+	inline static constexpr unsigned int IBattleMonsterBehaviorFlagShieldStyle_TypeDefinitionIndex = 74984;
 
 	class IBattleMonsterBehaviorFlagShieldStyle
 	{

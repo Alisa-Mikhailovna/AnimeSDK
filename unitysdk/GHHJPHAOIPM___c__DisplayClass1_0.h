@@ -5,17 +5,17 @@ class GHHJPHAOIPM;
 namespace RPG::Client { class PartialFlipDeviceComponent; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define GHHJPHAOIPM___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1695BEE0)
-#define GHHJPHAOIPM___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1695C100)
+#define GHHJPHAOIPM___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x174B0510)
+#define GHHJPHAOIPM___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x174B0730)
 
-inline static constexpr unsigned int GHHJPHAOIPM___c__DisplayClass1_0_TypeDefinitionIndex = 53917;
+inline static constexpr unsigned int GHHJPHAOIPM___c__DisplayClass1_0_TypeDefinitionIndex = 55046;
 
 	class GHHJPHAOIPM___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
 		::RPG::Client::PartialFlipDeviceComponent* deviceComponent; // 0x10
-		::RPG::GameCore::GameEntity* pPointTarget; // 0x18
-		::GHHJPHAOIPM* __4__this; // 0x20
+		::GHHJPHAOIPM* __4__this; // 0x18
+		::RPG::GameCore::GameEntity* pPointTarget; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GHHJPHAOIPM___C__DISPLAYCLASS1_0_CTOR_OFFSET))(this);

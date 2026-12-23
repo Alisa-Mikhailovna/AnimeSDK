@@ -6,17 +6,17 @@
 class ADGFFEDNPPO;
 namespace System { class Type; }
 
-#define KIEEIEMHEFD_CCTOR_OFFSET UNITYSDK_OFFSET(0xBCB2E50)
-#define KIEEIEMHEFD_LMMDFHDLDAD_OFFSET UNITYSDK_OFFSET(0xBCB2C80)
+#define KIEEIEMHEFD_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3A6380)
+#define KIEEIEMHEFD_LMMDFHDLDAD_OFFSET UNITYSDK_OFFSET(0xC3A61B0)
 
-inline static constexpr unsigned int KIEEIEMHEFD_TypeDefinitionIndex = 54793;
+inline static constexpr unsigned int KIEEIEMHEFD_TypeDefinitionIndex = 55922;
 
 	class KIEEIEMHEFD : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::ValueTuple_2<::RPG::GameCore::BattleModeType, ::System::Type*>>** StaticGet_HKHFDOODKOA()
 		{
-			return (::Il2CppArray<::System::ValueTuple_2<::RPG::GameCore::BattleModeType, ::System::Type*>>**)UnitySDK::FromName("", "KIEEIEMHEFD")->GetStaticField(0x408E0);
+			return (::Il2CppArray<::System::ValueTuple_2<::RPG::GameCore::BattleModeType, ::System::Type*>>**)UnitySDK::FromName("", "KIEEIEMHEFD")->GetStaticField(0x34490);
 		}
 
 		static ::System::Void _cctor()

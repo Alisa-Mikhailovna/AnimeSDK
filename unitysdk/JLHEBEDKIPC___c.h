@@ -4,18 +4,18 @@
 class JLHEBEDKIPC;
 namespace System { class Object; }
 
-#define JLHEBEDKIPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAA7FC0)
-#define JLHEBEDKIPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAA8000)
-#define JLHEBEDKIPC___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FAA8010)
+#define JLHEBEDKIPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20982DD0)
+#define JLHEBEDKIPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20982E10)
+#define JLHEBEDKIPC___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20982E20)
 
-inline static constexpr unsigned int JLHEBEDKIPC___c_TypeDefinitionIndex = 33471;
+inline static constexpr unsigned int JLHEBEDKIPC___c_TypeDefinitionIndex = 34229;
 
 	class JLHEBEDKIPC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52AA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50900);
 		}
 
 		static ::System::Void _cctor()

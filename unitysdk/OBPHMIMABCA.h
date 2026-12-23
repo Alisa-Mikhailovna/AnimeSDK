@@ -6,11 +6,11 @@
 #include "unitysdk/RPG/GameCore/FixVec3.h"
 namespace MessagePack { class MessagePackSerializerOptions; }
 
-#define OBPHMIMABCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D94D470)
-#define OBPHMIMABCA_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D94CE70)
-#define OBPHMIMABCA_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D94CA50)
+#define OBPHMIMABCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E790E70)
+#define OBPHMIMABCA_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E790870)
+#define OBPHMIMABCA_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E790450)
 
-inline static constexpr unsigned int OBPHMIMABCA_TypeDefinitionIndex = 38131;
+inline static constexpr unsigned int OBPHMIMABCA_TypeDefinitionIndex = 38791;
 
 	class OBPHMIMABCA : public ::System::Object
 	{

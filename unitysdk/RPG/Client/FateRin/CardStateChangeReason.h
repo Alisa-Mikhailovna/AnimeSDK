@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin
 {
-	inline static constexpr unsigned int CardStateChangeReason_TypeDefinitionIndex = 83381;
+	inline static constexpr unsigned int CardStateChangeReason_TypeDefinitionIndex = 85308;
 
 	enum class CardStateChangeReason : ::System::Int32
 	{

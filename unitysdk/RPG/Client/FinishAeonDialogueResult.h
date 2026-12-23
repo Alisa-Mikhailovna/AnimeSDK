@@ -7,12 +7,12 @@ namespace RPG::Client { class ItemDisplayData; }
 namespace RPG::Client { class RogueAeonData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_FINISHAEONDIALOGUERESULT_CREATE_OFFSET UNITYSDK_OFFSET(0xD98AF50)
-#define RPG_CLIENT_FINISHAEONDIALOGUERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xD98B000)
+#define RPG_CLIENT_FINISHAEONDIALOGUERESULT_CREATE_OFFSET UNITYSDK_OFFSET(0xE315670)
+#define RPG_CLIENT_FINISHAEONDIALOGUERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xE315720)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FinishAeonDialogueResult_TypeDefinitionIndex = 69411;
+	inline static constexpr unsigned int FinishAeonDialogueResult_TypeDefinitionIndex = 70612;
 
 	class FinishAeonDialogueResult : public ::System::Object
 	{

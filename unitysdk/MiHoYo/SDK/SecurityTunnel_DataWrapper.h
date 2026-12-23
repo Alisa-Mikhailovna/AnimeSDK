@@ -4,18 +4,18 @@
 namespace MiHoYo::SDK { class SecurityTunnel_Packet; }
 namespace MiHoYo::SDK { class SecurityTunnel_ResponseCallbackAction; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL_DATAWRAPPER_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB6A43C0)
-#define MIHOYO_SDK_SECURITYTUNNEL_DATAWRAPPER_CTOR_OFFSET UNITYSDK_OFFSET(0xB6A4950)
+#define MIHOYO_SDK_SECURITYTUNNEL_DATAWRAPPER_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB9E0ED0)
+#define MIHOYO_SDK_SECURITYTUNNEL_DATAWRAPPER_CTOR_OFFSET UNITYSDK_OFFSET(0xB9E14E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel_DataWrapper_TypeDefinitionIndex = 47416;
+	inline static constexpr unsigned int SecurityTunnel_DataWrapper_TypeDefinitionIndex = 48248;
 
 	class SecurityTunnel_DataWrapper : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::SecurityTunnel_Packet* Packet; // 0x10
-		::MiHoYo::SDK::SecurityTunnel_ResponseCallbackAction* Callback; // 0x18
+		::MiHoYo::SDK::SecurityTunnel_ResponseCallbackAction* Callback; // 0x10
+		::MiHoYo::SDK::SecurityTunnel_Packet* Packet; // 0x18
 		::Il2CppArray<::System::Byte>* Bytes; // 0x20
 		::System::Void _ctor(::Il2CppArray<::System::Byte>* a1)
 		{

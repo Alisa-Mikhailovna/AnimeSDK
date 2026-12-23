@@ -5,28 +5,27 @@
 class PGJINBJDAHN;
 namespace RPG::GameCore { class AdventureModifierInitParams; }
 
-#define RPG_GAMECORE_ADVENTUREMODIFIERINITPARAMS_CCTOR_OFFSET UNITYSDK_OFFSET(0xEFED320)
-#define RPG_GAMECORE_ADVENTUREMODIFIERINITPARAMS_CLONE_OFFSET UNITYSDK_OFFSET(0xEFED070)
-#define RPG_GAMECORE_ADVENTUREMODIFIERINITPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xEFED310)
+#define RPG_GAMECORE_ADVENTUREMODIFIERINITPARAMS_CCTOR_OFFSET UNITYSDK_OFFSET(0xF9E6930)
+#define RPG_GAMECORE_ADVENTUREMODIFIERINITPARAMS_CLONE_OFFSET UNITYSDK_OFFSET(0xF9E6890)
+#define RPG_GAMECORE_ADVENTUREMODIFIERINITPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xF9E6920)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureModifierInitParams_TypeDefinitionIndex = 55578;
+	inline static constexpr unsigned int AdventureModifierInitParams_TypeDefinitionIndex = 56707;
 
 	class AdventureModifierInitParams : public ::System::Object
 	{
 	public:
 		::PGJINBJDAHN* BaseInitParams; // 0x10
-		::System::Nullable_1<::System::Single> OverrideLifeTime; // 0x18
-		::System::Boolean IsServerSync; // 0x20
-		::System::Boolean IsBuffCreate; // 0x21
-		::System::Boolean IsClientOnly; // 0x22
-		::System::Byte _padding0[0x1];
-		::System::UInt32 SkillSeqID; // 0x24
-		::System::UInt32 InitLvl; // 0x28
+		::System::UInt32 InitLvl; // 0x18
+		::System::UInt32 SkillSeqID; // 0x1C
+		::System::Nullable_1<::System::Single> OverrideLifeTime; // 0x20
+		::System::Boolean IsBuffCreate; // 0x28
+		::System::Boolean IsServerSync; // 0x29
+		::System::Boolean IsClientOnly; // 0x2A
 		static ::RPG::GameCore::AdventureModifierInitParams** StaticGet_s_Empty()
 		{
-			return (::RPG::GameCore::AdventureModifierInitParams**)UnitySDK::FromName("RPG.GameCore", "AdventureModifierInitParams")->GetStaticField(0x5EAB0);
+			return (::RPG::GameCore::AdventureModifierInitParams**)UnitySDK::FromName("RPG.GameCore", "AdventureModifierInitParams")->GetStaticField(0x55A40);
 		}
 
 		::System::Void _ctor()

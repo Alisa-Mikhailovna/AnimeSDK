@@ -6,20 +6,20 @@ namespace RPG::GameCore { class ProcessStoredDamage; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TurnBasedAbilityComponent; }
 
-#define AABAELPKKGK_CTOR_OFFSET UNITYSDK_OFFSET(0xB720FF0)
-#define AABAELPKKGK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB721000)
-#define AABAELPKKGK_FENDMHJDPJD_OFFSET UNITYSDK_OFFSET(0xB7217D0)
-#define AABAELPKKGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB721040)
-#define AABAELPKKGK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB7219D0)
-#define AABAELPKKGK_TICK_OFFSET UNITYSDK_OFFSET(0xB721A20)
+#define AABAELPKKGK_CTOR_OFFSET UNITYSDK_OFFSET(0xBA69F90)
+#define AABAELPKKGK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBA69FA0)
+#define AABAELPKKGK_FENDMHJDPJD_OFFSET UNITYSDK_OFFSET(0xBA6A740)
+#define AABAELPKKGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA69FE0)
+#define AABAELPKKGK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBA6A980)
+#define AABAELPKKGK_TICK_OFFSET UNITYSDK_OFFSET(0xBA6A9D0)
 
-inline static constexpr unsigned int AABAELPKKGK_TypeDefinitionIndex = 56450;
+inline static constexpr unsigned int AABAELPKKGK_TypeDefinitionIndex = 57579;
 
 	class AABAELPKKGK : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ProcessStoredDamage* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ProcessStoredDamage* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ProcessStoredDamage* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ProcessStoredDamage*))((::PBYTE)hIl2Cpp + AABAELPKKGK_CTOR_OFFSET))(this, a1, a2);

@@ -9,7 +9,7 @@ namespace RPG::CustomRP { class CustomAdditionalLightData; }
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPLightDebugData_TypeDefinitionIndex = 38496;
+	inline static constexpr unsigned int CRPLightDebugData_TypeDefinitionIndex = 39156;
 
 	struct alignas(8) CRPLightDebugData
 	{

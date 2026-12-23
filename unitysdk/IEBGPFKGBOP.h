@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetLocalPlayerDitherAlpha; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IEBGPFKGBOP_CTOR_OFFSET UNITYSDK_OFFSET(0x16E52A30)
-#define IEBGPFKGBOP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E52A60)
+#define IEBGPFKGBOP_CTOR_OFFSET UNITYSDK_OFFSET(0x179DA310)
+#define IEBGPFKGBOP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x179DA340)
 
-inline static constexpr unsigned int IEBGPFKGBOP_TypeDefinitionIndex = 59817;
+inline static constexpr unsigned int IEBGPFKGBOP_TypeDefinitionIndex = 60951;
 
 	class IEBGPFKGBOP
 	{

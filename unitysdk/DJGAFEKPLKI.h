@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitConditionString; }
 
-#define DJGAFEKPLKI_CTOR_OFFSET UNITYSDK_OFFSET(0xFFB5CB0)
+#define DJGAFEKPLKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1101EF80)
 
-inline static constexpr unsigned int DJGAFEKPLKI_TypeDefinitionIndex = 60151;
+inline static constexpr unsigned int DJGAFEKPLKI_TypeDefinitionIndex = 61287;
 
 	class DJGAFEKPLKI : public ::ODKMIIMEEPG
 	{

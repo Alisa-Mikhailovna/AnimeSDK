@@ -3,15 +3,15 @@
 #include "unitysdk/System/Object.h"
 class BDKNHKCLPIC;
 
-#define HPDGCJJCBIH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D66340)
+#define HPDGCJJCBIH_CTOR_OFFSET UNITYSDK_OFFSET(0x178A96A0)
 
-inline static constexpr unsigned int HPDGCJJCBIH_TypeDefinitionIndex = 65366;
+inline static constexpr unsigned int HPDGCJJCBIH_TypeDefinitionIndex = 66550;
 
 	class HPDGCJJCBIH : public ::System::Object
 	{
 	public:
-		::BDKNHKCLPIC* KJEIFIDKANK; // 0x10
-		::BDKNHKCLPIC* EMNPNGMDDHP; // 0x18
+		::BDKNHKCLPIC* EMNPNGMDDHP; // 0x10
+		::BDKNHKCLPIC* KJEIFIDKANK; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPDGCJJCBIH_CTOR_OFFSET))(this);

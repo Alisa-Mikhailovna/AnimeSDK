@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MPPPICCECPN_TypeDefinitionIndex = 43272;
+inline static constexpr unsigned int MPPPICCECPN_TypeDefinitionIndex = 43920;
 
 	class MPPPICCECPN
 	{

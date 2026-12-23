@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ValueEvaluatorConfig; }
 namespace RPG::GameCore { class ValueEvaluatorVec3; }
 namespace SimpleJSON { class JSONNode; }
 
-#define RPG_GAMECORE_VALUEEVALUATORVEC3_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE9EE60)
-#define RPG_GAMECORE_VALUEEVALUATORVEC3_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1EE9EE70)
-#define RPG_GAMECORE_VALUEEVALUATORVEC3_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE9ED80)
+#define RPG_GAMECORE_VALUEEVALUATORVEC3_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD48E90)
+#define RPG_GAMECORE_VALUEEVALUATORVEC3_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1FD48EA0)
+#define RPG_GAMECORE_VALUEEVALUATORVEC3_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD48DB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ValueEvaluatorVec3_TypeDefinitionIndex = 24498;
+	inline static constexpr unsigned int ValueEvaluatorVec3_TypeDefinitionIndex = 25148;
 
 	class ValueEvaluatorVec3 : public ::RPG::GameCore::JsonConfig
 	{

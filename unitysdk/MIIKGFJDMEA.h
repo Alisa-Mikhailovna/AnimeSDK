@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MIIKGFJDMEA_TypeDefinitionIndex = 58400;
+inline static constexpr unsigned int MIIKGFJDMEA_TypeDefinitionIndex = 59531;
 
 	struct alignas(4) MIIKGFJDMEA
 	{

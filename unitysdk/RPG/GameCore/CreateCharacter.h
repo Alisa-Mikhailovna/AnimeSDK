@@ -7,13 +7,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CreateCharacter; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CREATECHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F50F0)
-#define RPG_GAMECORE_CREATECHARACTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F5110)
-#define RPG_GAMECORE_CREATECHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F50B0)
+#define RPG_GAMECORE_CREATECHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B4D50)
+#define RPG_GAMECORE_CREATECHARACTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B4D70)
+#define RPG_GAMECORE_CREATECHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B4D10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreateCharacter_TypeDefinitionIndex = 21156;
+	inline static constexpr unsigned int CreateCharacter_TypeDefinitionIndex = 21803;
 
 	class CreateCharacter : public ::RPG::GameCore::TaskConfig
 	{

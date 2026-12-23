@@ -7,18 +7,18 @@
 class FCOEMCEDLNL;
 class PMOFCNKNJCA;
 
-#define PMOFCNKNJCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E519BE0)
-#define PMOFCNKNJCA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5199A0)
+#define PMOFCNKNJCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3B41F0)
+#define PMOFCNKNJCA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3B3FB0)
 
-inline static constexpr unsigned int PMOFCNKNJCA_TypeDefinitionIndex = 13134;
+inline static constexpr unsigned int PMOFCNKNJCA_TypeDefinitionIndex = 13500;
 
 	class PMOFCNKNJCA : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::SkillDamageRange HJNEHAAIIGI; // 0x10
-		::RPG::GameCore::AttackDamageType PAIECOBACKB; // 0x14
+		::RPG::GameCore::FixPoint PIBDDOGGDKL; // 0x10
 		::RPG::GameCore::FixPoint ABINBKACLJK; // 0x18
-		::RPG::GameCore::FixPoint PIBDDOGGDKL; // 0x20
+		::RPG::GameCore::AttackDamageType PAIECOBACKB; // 0x20
+		::RPG::GameCore::SkillDamageRange HJNEHAAIIGI; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PMOFCNKNJCA_CTOR_OFFSET))(this);

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FIOHLEFGFPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x166D2620)
+#define FIOHLEFGFPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17203EF0)
 
-inline static constexpr unsigned int FIOHLEFGFPJ_TypeDefinitionIndex = 83336;
+inline static constexpr unsigned int FIOHLEFGFPJ_TypeDefinitionIndex = 85263;
 
 	class FIOHLEFGFPJ : public ::System::Object
 	{

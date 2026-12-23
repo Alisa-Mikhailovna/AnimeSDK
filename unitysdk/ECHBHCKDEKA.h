@@ -3,10 +3,10 @@
 class PGFAJJBCMDK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ECHBHCKDEKA_CTOR_OFFSET UNITYSDK_OFFSET(0x13ABEC90)
-#define ECHBHCKDEKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13ABECC0)
+#define ECHBHCKDEKA_CTOR_OFFSET UNITYSDK_OFFSET(0x152285E0)
+#define ECHBHCKDEKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15228610)
 
-inline static constexpr unsigned int ECHBHCKDEKA_TypeDefinitionIndex = 56570;
+inline static constexpr unsigned int ECHBHCKDEKA_TypeDefinitionIndex = 57699;
 
 	class ECHBHCKDEKA
 	{

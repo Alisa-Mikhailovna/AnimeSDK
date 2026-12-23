@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTargetModelDynamicLoadPriority; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DMNMAKAGOGN_CTOR_OFFSET UNITYSDK_OFFSET(0x106409B0)
-#define DMNMAKAGOGN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x106409E0)
+#define DMNMAKAGOGN_CTOR_OFFSET UNITYSDK_OFFSET(0x11CCA700)
+#define DMNMAKAGOGN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11CCA730)
 
-inline static constexpr unsigned int DMNMAKAGOGN_TypeDefinitionIndex = 59852;
+inline static constexpr unsigned int DMNMAKAGOGN_TypeDefinitionIndex = 60986;
 
 	class DMNMAKAGOGN
 	{

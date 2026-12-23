@@ -4,12 +4,12 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_ACTIVEACTIVITYDATA___C__DISPLAYCLASS39_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCCEF030)
-#define RPG_CLIENT_ACTIVEACTIVITYDATA___C__DISPLAYCLASS39_0__USEACTIVEITEMWITHCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xCCEF060)
+#define RPG_CLIENT_ACTIVEACTIVITYDATA___C__DISPLAYCLASS39_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD55E730)
+#define RPG_CLIENT_ACTIVEACTIVITYDATA___C__DISPLAYCLASS39_0__USEACTIVEITEMWITHCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xD55E760)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActiveActivityData___c__DisplayClass39_0_TypeDefinitionIndex = 62764;
+	inline static constexpr unsigned int ActiveActivityData___c__DisplayClass39_0_TypeDefinitionIndex = 63940;
 
 	class ActiveActivityData___c__DisplayClass39_0 : public ::System::Object
 	{

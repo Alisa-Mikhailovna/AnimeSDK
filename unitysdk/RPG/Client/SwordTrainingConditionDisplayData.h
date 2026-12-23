@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/Client/TextID.h"
 
-#define RPG_CLIENT_SWORDTRAININGCONDITIONDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEC165B0)
-#define RPG_CLIENT_SWORDTRAININGCONDITIONDISPLAYDATA_GETDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0xEC165C0)
+#define RPG_CLIENT_SWORDTRAININGCONDITIONDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF60E4E0)
+#define RPG_CLIENT_SWORDTRAININGCONDITIONDISPLAYDATA_GETDISPLAYNAME_OFFSET UNITYSDK_OFFSET(0xF60E4F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SwordTrainingConditionDisplayData_TypeDefinitionIndex = 63345;
+	inline static constexpr unsigned int SwordTrainingConditionDisplayData_TypeDefinitionIndex = 64523;
 
 	class SwordTrainingConditionDisplayData : public ::System::Object
 	{

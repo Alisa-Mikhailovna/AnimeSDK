@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeItemUseBuffGameModeDropConfig; }
 
-#define RPG_GAMECORE_MAZEITEMUSEBUFFGAMEMODEDROPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA82070)
-#define RPG_GAMECORE_MAZEITEMUSEBUFFGAMEMODEDROPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA82030)
+#define RPG_GAMECORE_MAZEITEMUSEBUFFGAMEMODEDROPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F92C660)
+#define RPG_GAMECORE_MAZEITEMUSEBUFFGAMEMODEDROPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F92C620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeItemUseBuffGameModeDropConfig_TypeDefinitionIndex = 22148;
+	inline static constexpr unsigned int MazeItemUseBuffGameModeDropConfig_TypeDefinitionIndex = 22795;
 
 	class MazeItemUseBuffGameModeDropConfig : public ::RPG::GameCore::JsonConfig
 	{

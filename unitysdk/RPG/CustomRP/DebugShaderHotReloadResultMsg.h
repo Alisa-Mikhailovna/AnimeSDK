@@ -6,24 +6,23 @@ namespace System { class String; }
 namespace System::IO { class BinaryReader; }
 namespace System::IO { class BinaryWriter; }
 
-#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDD2790)
-#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_GETMESSAGETYPE_OFFSET UNITYSDK_OFFSET(0x1DDD22F0)
-#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_READ_OFFSET UNITYSDK_OFFSET(0x1DDD2570)
-#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_RESET_OFFSET UNITYSDK_OFFSET(0x1DDD2760)
-#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_WRITE_OFFSET UNITYSDK_OFFSET(0x1DDD2330)
+#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC3A4A0)
+#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_GETMESSAGETYPE_OFFSET UNITYSDK_OFFSET(0x1EC3A000)
+#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_READ_OFFSET UNITYSDK_OFFSET(0x1EC3A280)
+#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_RESET_OFFSET UNITYSDK_OFFSET(0x1EC3A470)
+#define RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_WRITE_OFFSET UNITYSDK_OFFSET(0x1EC3A040)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DebugShaderHotReloadResultMsg_TypeDefinitionIndex = 38678;
+	inline static constexpr unsigned int DebugShaderHotReloadResultMsg_TypeDefinitionIndex = 39338;
 
 	class DebugShaderHotReloadResultMsg : public ::System::Object
 	{
 	public:
 		::System::String* shaderName; // 0x10
 		::System::String* detail; // 0x18
-		::System::Boolean success; // 0x20
-		::System::Byte _padding0[0x3];
-		::RPG::CustomRP::DebugShaderHotReloadMsg_UpdateType updateType; // 0x24
+		::RPG::CustomRP::DebugShaderHotReloadMsg_UpdateType updateType; // 0x20
+		::System::Boolean success; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_DEBUGSHADERHOTRELOADRESULTMSG_CTOR_OFFSET))(this);

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class IGridFightTutorialData; }
 
-#define GDOIFDKDEFD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x168F7330)
+#define GDOIFDKDEFD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17445F20)
 
-inline static constexpr unsigned int GDOIFDKDEFD_TypeDefinitionIndex = 67423;
+inline static constexpr unsigned int GDOIFDKDEFD_TypeDefinitionIndex = 68615;
 
 	class GDOIFDKDEFD : public ::System::Object
 	{

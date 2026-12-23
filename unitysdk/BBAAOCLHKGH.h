@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BBAAOCLHKGH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D05190)
+#define BBAAOCLHKGH_CTOR_OFFSET UNITYSDK_OFFSET(0x179629A0)
 
-inline static constexpr unsigned int BBAAOCLHKGH_TypeDefinitionIndex = 84428;
+inline static constexpr unsigned int BBAAOCLHKGH_TypeDefinitionIndex = 87100;
 
 	class BBAAOCLHKGH : public ::System::Object
 	{

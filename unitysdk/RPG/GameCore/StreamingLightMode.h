@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StreamingLightMode_TypeDefinitionIndex = 24893;
+	inline static constexpr unsigned int StreamingLightMode_TypeDefinitionIndex = 25545;
 
 	enum class StreamingLightMode : ::System::Int32
 	{

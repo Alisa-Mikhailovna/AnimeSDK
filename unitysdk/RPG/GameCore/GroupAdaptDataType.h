@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupAdaptDataType_TypeDefinitionIndex = 24992;
+	inline static constexpr unsigned int GroupAdaptDataType_TypeDefinitionIndex = 25647;
 
 	enum class GroupAdaptDataType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ILayoutSelfController_TypeDefinitionIndex = 6790;
+	inline static constexpr unsigned int ILayoutSelfController_TypeDefinitionIndex = 6803;
 
 	class ILayoutSelfController
 	{

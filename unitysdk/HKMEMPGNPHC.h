@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetIndex; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HKMEMPGNPHC_CTOR_OFFSET UNITYSDK_OFFSET(0x16CA5470)
-#define HKMEMPGNPHC_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x16CA5490)
+#define HKMEMPGNPHC_CTOR_OFFSET UNITYSDK_OFFSET(0x178226B0)
+#define HKMEMPGNPHC_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x178226D0)
 
-inline static constexpr unsigned int HKMEMPGNPHC_TypeDefinitionIndex = 60481;
+inline static constexpr unsigned int HKMEMPGNPHC_TypeDefinitionIndex = 61617;
 
 	class HKMEMPGNPHC
 	{

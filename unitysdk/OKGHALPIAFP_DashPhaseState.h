@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OKGHALPIAFP_DashPhaseState_TypeDefinitionIndex = 80641;
+inline static constexpr unsigned int OKGHALPIAFP_DashPhaseState_TypeDefinitionIndex = 82222;
 
 	enum class OKGHALPIAFP_DashPhaseState : ::System::Int32
 	{

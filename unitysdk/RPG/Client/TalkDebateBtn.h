@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TalkDebateBtn_TypeDefinitionIndex = 62065;
+	inline static constexpr unsigned int TalkDebateBtn_TypeDefinitionIndex = 63226;
 
 	enum class TalkDebateBtn : ::System::Int32
 	{

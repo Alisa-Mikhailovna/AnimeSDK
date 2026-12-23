@@ -10,24 +10,24 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class WeakReference_1; }
 
-#define NEKANHCFAJJ_CKBCLDKJJDC_OFFSET UNITYSDK_OFFSET(0xC3F47A0)
-#define NEKANHCFAJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F41D0)
-#define NEKANHCFAJJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC3F42F0)
-#define NEKANHCFAJJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3F4580)
-#define NEKANHCFAJJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC3F4460)
-#define NEKANHCFAJJ_TICK_OFFSET UNITYSDK_OFFSET(0xC3F4700)
+#define NEKANHCFAJJ_CKBCLDKJJDC_OFFSET UNITYSDK_OFFSET(0xCBE7AF0)
+#define NEKANHCFAJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCBE7520)
+#define NEKANHCFAJJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCBE7640)
+#define NEKANHCFAJJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBE78D0)
+#define NEKANHCFAJJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCBE77B0)
+#define NEKANHCFAJJ_TICK_OFFSET UNITYSDK_OFFSET(0xCBE7A50)
 
-inline static constexpr unsigned int NEKANHCFAJJ_TypeDefinitionIndex = 60189;
+inline static constexpr unsigned int NEKANHCFAJJ_TypeDefinitionIndex = 61325;
 
 	class NEKANHCFAJJ : public ::GELIALJDFBL
 	{
 	public:
-		::System::WeakReference_1<::EBLHIMCKJIJ*>* HPIHLICKLAD; // 0x18
+		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x18
 		::RPG::GameCore::WaitPropCurveMovePaused* OFKGLJOAMLD; // 0x20
-		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x28
-		::System::String* IJMGEMMNNPI; // 0x30
+		::System::String* IJMGEMMNNPI; // 0x28
+		::KFELGAIGHAP* HFOFIODMFGB; // 0x30
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x38
-		::KFELGAIGHAP* HFOFIODMFGB; // 0x40
+		::System::WeakReference_1<::EBLHIMCKJIJ*>* HPIHLICKLAD; // 0x40
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitPropCurveMovePaused* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WaitPropCurveMovePaused*))((::PBYTE)hIl2Cpp + NEKANHCFAJJ_CTOR_OFFSET))(this, a1, a2);

@@ -3,10 +3,10 @@
 class IJCGPOILPIF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OFJPKLOBGML_CTOR_OFFSET UNITYSDK_OFFSET(0xC6FCB30)
-#define OFJPKLOBGML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6FCB60)
+#define OFJPKLOBGML_CTOR_OFFSET UNITYSDK_OFFSET(0xCF21F10)
+#define OFJPKLOBGML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF21F40)
 
-inline static constexpr unsigned int OFJPKLOBGML_TypeDefinitionIndex = 53982;
+inline static constexpr unsigned int OFJPKLOBGML_TypeDefinitionIndex = 55111;
 
 	class OFJPKLOBGML
 	{

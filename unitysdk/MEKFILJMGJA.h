@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define MEKFILJMGJA_CTOR_OFFSET UNITYSDK_OFFSET(0xC18E4C0)
+#define MEKFILJMGJA_CTOR_OFFSET UNITYSDK_OFFSET(0xC911040)
 
-inline static constexpr unsigned int MEKFILJMGJA_TypeDefinitionIndex = 56807;
+inline static constexpr unsigned int MEKFILJMGJA_TypeDefinitionIndex = 57936;
 
 	class MEKFILJMGJA : public ::System::Object
 	{

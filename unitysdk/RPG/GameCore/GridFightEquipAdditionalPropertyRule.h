@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightEquipAdditionalPropertyRule; }
 
-#define RPG_GAMECORE_GRIDFIGHTEQUIPADDITIONALPROPERTYRULE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E938010)
-#define RPG_GAMECORE_GRIDFIGHTEQUIPADDITIONALPROPERTYRULE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E937FD0)
+#define RPG_GAMECORE_GRIDFIGHTEQUIPADDITIONALPROPERTYRULE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C81E0)
+#define RPG_GAMECORE_GRIDFIGHTEQUIPADDITIONALPROPERTYRULE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7C81A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightEquipAdditionalPropertyRule_TypeDefinitionIndex = 19605;
+	inline static constexpr unsigned int GridFightEquipAdditionalPropertyRule_TypeDefinitionIndex = 20232;
 
 	class GridFightEquipAdditionalPropertyRule : public ::RPG::GameCore::JsonConfig
 	{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class FoundationAndBallBind; }
 namespace RPG::GameCore { class FoundationPropStateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FOUNDATIONANDBALLBIND_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F6970)
-#define RPG_GAMECORE_FOUNDATIONANDBALLBIND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F6700)
+#define RPG_GAMECORE_FOUNDATIONANDBALLBIND_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78C0A0)
+#define RPG_GAMECORE_FOUNDATIONANDBALLBIND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78BE00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FoundationAndBallBind_TypeDefinitionIndex = 17743;
+	inline static constexpr unsigned int FoundationAndBallBind_TypeDefinitionIndex = 18363;
 
 	class FoundationAndBallBind : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,11 +6,11 @@ namespace RPG::Client { class AssemblyNPCAttachPointInfo; }
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_ARTNPCPEDESTRIANENTITYCONFIG_ENTITYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF4570)
+#define RPG_CLIENT_ARTNPCPEDESTRIANENTITYCONFIG_ENTITYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E4EC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ArtNPCPedestrianEntityConfig_EntityInfo_TypeDefinitionIndex = 71189;
+	inline static constexpr unsigned int ArtNPCPedestrianEntityConfig_EntityInfo_TypeDefinitionIndex = 72395;
 
 	class ArtNPCPedestrianEntityConfig_EntityInfo : public ::System::Object
 	{

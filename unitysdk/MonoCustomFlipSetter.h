@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 namespace UnityEngine { class Material; }
 
-#define MONOCUSTOMFLIPSETTER_CTOR_OFFSET UNITYSDK_OFFSET(0xC30D2B0)
-#define MONOCUSTOMFLIPSETTER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xC30D160)
+#define MONOCUSTOMFLIPSETTER_CTOR_OFFSET UNITYSDK_OFFSET(0xCAAB910)
+#define MONOCUSTOMFLIPSETTER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xCAAB7C0)
 
-inline static constexpr unsigned int MonoCustomFlipSetter_TypeDefinitionIndex = 48466;
+inline static constexpr unsigned int MonoCustomFlipSetter_TypeDefinitionIndex = 49312;
 
 	class MonoCustomFlipSetter : public ::UnityEngine::MonoBehaviour
 	{

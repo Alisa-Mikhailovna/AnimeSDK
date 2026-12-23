@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetupModifierExtraMaxLayer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DMCNOBBBFID_CTOR_OFFSET UNITYSDK_OFFSET(0x10631710)
-#define DMCNOBBBFID_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10631740)
+#define DMCNOBBBFID_CTOR_OFFSET UNITYSDK_OFFSET(0x116989C0)
+#define DMCNOBBBFID_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x116989F0)
 
-inline static constexpr unsigned int DMCNOBBBFID_TypeDefinitionIndex = 56797;
+inline static constexpr unsigned int DMCNOBBBFID_TypeDefinitionIndex = 57926;
 
 	class DMCNOBBBFID
 	{

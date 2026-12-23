@@ -5,37 +5,37 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDAB6730)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB6770)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__PLAYFLYEFFECT_B__34_0_OFFSET UNITYSDK_OFFSET(0xDAB6780)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__PLAYFLYEFFECT_B__34_1_OFFSET UNITYSDK_OFFSET(0xDAB6790)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__PLAYFLYEFFECT_B__34_2_OFFSET UNITYSDK_OFFSET(0xDAB67A0)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE440280)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE4402C0)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__PLAYFLYEFFECT_B__34_0_OFFSET UNITYSDK_OFFSET(0xE4402D0)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__PLAYFLYEFFECT_B__34_1_OFFSET UNITYSDK_OFFSET(0xE4402E0)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__PLAYFLYEFFECT_B__34_2_OFFSET UNITYSDK_OFFSET(0xE4402F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEffectController___c_TypeDefinitionIndex = 65966;
+	inline static constexpr unsigned int GridFightEffectController___c_TypeDefinitionIndex = 67154;
 
 	class GridFightEffectController___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::Vector3, ::System::Single>** StaticGet___9__34_1()
+		static ::System::Func_2<::UnityEngine::Vector3, ::System::Single>** StaticGet___9__34_2()
 		{
-			return (::System::Func_2<::UnityEngine::Vector3, ::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CF20);
+			return (::System::Func_2<::UnityEngine::Vector3, ::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76500);
 		}
 
 		static ::System::Func_2<::UnityEngine::Vector3, ::System::Single>** StaticGet___9__34_0()
 		{
-			return (::System::Func_2<::UnityEngine::Vector3, ::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CF28);
-		}
-
-		static ::System::Func_2<::UnityEngine::Vector3, ::System::Single>** StaticGet___9__34_2()
-		{
-			return (::System::Func_2<::UnityEngine::Vector3, ::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CF30);
+			return (::System::Func_2<::UnityEngine::Vector3, ::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76508);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CF38);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76510);
+		}
+
+		static ::System::Func_2<::UnityEngine::Vector3, ::System::Single>** StaticGet___9__34_1()
+		{
+			return (::System::Func_2<::UnityEngine::Vector3, ::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76518);
 		}
 
 		static ::System::Void _cctor()

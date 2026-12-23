@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ShakeDistanceAttenuation; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHAKEDISTANCEATTENUATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE0CE0)
-#define RPG_GAMECORE_SHAKEDISTANCEATTENUATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECE0B40)
+#define RPG_GAMECORE_SHAKEDISTANCEATTENUATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB88290)
+#define RPG_GAMECORE_SHAKEDISTANCEATTENUATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB880F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShakeDistanceAttenuation_TypeDefinitionIndex = 16580;
+	inline static constexpr unsigned int ShakeDistanceAttenuation_TypeDefinitionIndex = 17014;
 
 	class ShakeDistanceAttenuation : public ::RPG::GameCore::JsonConfig
 	{

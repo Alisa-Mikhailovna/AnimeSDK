@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RenderTestItemJson; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RENDERTESTITEMJSON_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB9FE70)
-#define RPG_GAMECORE_RENDERTESTITEMJSON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB9FD30)
+#define RPG_GAMECORE_RENDERTESTITEMJSON_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA77F60)
+#define RPG_GAMECORE_RENDERTESTITEMJSON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA77E20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RenderTestItemJson_TypeDefinitionIndex = 24857;
+	inline static constexpr unsigned int RenderTestItemJson_TypeDefinitionIndex = 25509;
 
 	class RenderTestItemJson : public ::RPG::GameCore::JsonConfig
 	{

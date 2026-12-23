@@ -12,12 +12,12 @@ namespace RPG::GameCore { class ChenLingBattleScoreSoldierConfig; }
 namespace RPG::GameCore { class ChenLingDeathEffectConfig; }
 namespace RPG::GameCore { class ChenLingRageModeConfig; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E795B00)
-#define RPG_GAMECORE_CHENLINGBATTLEGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E795370)
+#define RPG_GAMECORE_CHENLINGBATTLEGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F644750)
+#define RPG_GAMECORE_CHENLINGBATTLEGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F643FC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleGameConfig_TypeDefinitionIndex = 15844;
+	inline static constexpr unsigned int ChenLingBattleGameConfig_TypeDefinitionIndex = 16214;
 
 	class ChenLingBattleGameConfig : public ::RPG::GameCore::JsonConfig
 	{

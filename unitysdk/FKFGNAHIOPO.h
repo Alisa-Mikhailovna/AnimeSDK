@@ -4,9 +4,9 @@
 namespace RPG::Client::LittleGame::ComicDessert { class TransportFlightSettings; }
 namespace System { class String; }
 
-#define FKFGNAHIOPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1675BE20)
+#define FKFGNAHIOPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1724A6F0)
 
-inline static constexpr unsigned int FKFGNAHIOPO_TypeDefinitionIndex = 80052;
+inline static constexpr unsigned int FKFGNAHIOPO_TypeDefinitionIndex = 81633;
 
 	class FKFGNAHIOPO : public ::System::Object
 	{

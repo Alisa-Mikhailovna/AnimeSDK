@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define PDCOJGIJMEP_CTOR_OFFSET UNITYSDK_OFFSET(0xC914020)
+#define PDCOJGIJMEP_CTOR_OFFSET UNITYSDK_OFFSET(0xD124CD0)
 
-inline static constexpr unsigned int PDCOJGIJMEP_TypeDefinitionIndex = 49413;
+inline static constexpr unsigned int PDCOJGIJMEP_TypeDefinitionIndex = 50273;
 
 	class PDCOJGIJMEP : public ::UnityEngine::Playables::PlayableBehaviour
 	{

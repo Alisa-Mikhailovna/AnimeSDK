@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ConvinceSplitLineChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EFDANHABBGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1480AFC0)
-#define EFDANHABBGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1480AFF0)
+#define EFDANHABBGB_CTOR_OFFSET UNITYSDK_OFFSET(0x162E41F0)
+#define EFDANHABBGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x162E4220)
 
-inline static constexpr unsigned int EFDANHABBGB_TypeDefinitionIndex = 53857;
+inline static constexpr unsigned int EFDANHABBGB_TypeDefinitionIndex = 54985;
 
 	class EFDANHABBGB
 	{

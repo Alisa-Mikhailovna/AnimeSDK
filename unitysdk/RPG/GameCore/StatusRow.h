@@ -9,32 +9,33 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StatusRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STATUSROW_CONTAINSTAG_OFFSET UNITYSDK_OFFSET(0x1ED35880)
-#define RPG_GAMECORE_STATUSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED357E0)
-#define RPG_GAMECORE_STATUSROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1ED32CF0)
-#define RPG_GAMECORE_STATUSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED333F0)
-#define RPG_GAMECORE_STATUSROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1ED357F0)
-#define RPG_GAMECORE_STATUSROW_RESET_OFFSET UNITYSDK_OFFSET(0x1ED35850)
+#define RPG_GAMECORE_STATUSROW_CONTAINSTAG_OFFSET UNITYSDK_OFFSET(0x1FC7E3B0)
+#define RPG_GAMECORE_STATUSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC7E310)
+#define RPG_GAMECORE_STATUSROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1FC7B830)
+#define RPG_GAMECORE_STATUSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC7BF20)
+#define RPG_GAMECORE_STATUSROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1FC7E320)
+#define RPG_GAMECORE_STATUSROW_RESET_OFFSET UNITYSDK_OFFSET(0x1FC7E380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StatusRow_TypeDefinitionIndex = 15336;
+	inline static constexpr unsigned int StatusRow_TypeDefinitionIndex = 15706;
 
 	class StatusRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::EnumStatusTag>* TagList; // 0x10
-		::System::String* StatusIconPath; // 0x18
-		::System::String* StatusIconPathHighSize; // 0x20
-		::Il2CppArray<::System::String*>* ReadParamList; // 0x28
-		::System::String* ModifierName; // 0x30
-		::RPG::Client::TextID StatusEffect; // 0x38
-		::RPG::GameCore::EnumStatusType StatusType; // 0x48
+		::System::String* StatusIconPathHighSize; // 0x10
+		::Il2CppArray<::System::String*>* ReadParamList; // 0x18
+		::System::String* ModifierName; // 0x20
+		::System::String* StatusIconPath; // 0x28
+		::Il2CppArray<::RPG::GameCore::EnumStatusTag>* TagList; // 0x30
+		::RPG::GameCore::EnumStatusType StatusType; // 0x38
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID StatusName; // 0x50
-		::RPG::Client::TextID StatusDesc; // 0x60
-		::System::UInt32 StatusID; // 0x70
-		::System::Boolean CanDispel; // 0x74
+		::RPG::Client::TextID StatusName; // 0x40
+		::RPG::Client::TextID StatusDesc; // 0x50
+		::System::Boolean CanDispel; // 0x60
+		::System::Byte _padding1[0x3];
+		::System::UInt32 StatusID; // 0x64
+		::RPG::Client::TextID StatusEffect; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_STATUSROW_CTOR_OFFSET))(this);

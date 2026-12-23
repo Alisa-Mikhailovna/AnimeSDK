@@ -8,12 +8,12 @@ namespace RPG::GameCore { class FiveDimCameraFollowConfig; }
 namespace RPG::GameCore { class FiveDimCameraLookAheadConfig; }
 namespace RPG::GameCore { class FloatCurve; }
 
-#define RPG_GAMECORE_FIVEDIMCAMERAFOLLOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C0980)
-#define RPG_GAMECORE_FIVEDIMCAMERAFOLLOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8BF020)
+#define RPG_GAMECORE_FIVEDIMCAMERAFOLLOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F753D40)
+#define RPG_GAMECORE_FIVEDIMCAMERAFOLLOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7535F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimCameraFollowConfig_TypeDefinitionIndex = 18781;
+	inline static constexpr unsigned int FiveDimCameraFollowConfig_TypeDefinitionIndex = 19401;
 
 	class FiveDimCameraFollowConfig : public ::RPG::GameCore::JsonConfig
 	{

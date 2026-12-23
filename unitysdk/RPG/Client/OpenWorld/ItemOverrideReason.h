@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int ItemOverrideReason_TypeDefinitionIndex = 75935;
+	inline static constexpr unsigned int ItemOverrideReason_TypeDefinitionIndex = 77167;
 
 	enum class ItemOverrideReason : ::System::Int32
 	{

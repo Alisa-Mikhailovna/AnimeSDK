@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CharacterFollowAnimState; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERFOLLOWANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7824C0)
-#define RPG_GAMECORE_CHARACTERFOLLOWANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7824D0)
-#define RPG_GAMECORE_CHARACTERFOLLOWANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E782480)
+#define RPG_GAMECORE_CHARACTERFOLLOWANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F630EF0)
+#define RPG_GAMECORE_CHARACTERFOLLOWANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F630F00)
+#define RPG_GAMECORE_CHARACTERFOLLOWANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F630EB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterFollowAnimState_TypeDefinitionIndex = 22835;
+	inline static constexpr unsigned int CharacterFollowAnimState_TypeDefinitionIndex = 23483;
 
 	class CharacterFollowAnimState : public ::RPG::GameCore::TaskConfig
 	{

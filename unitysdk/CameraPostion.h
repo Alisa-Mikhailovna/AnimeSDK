@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define CAMERAPOSTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F34A0)
+#define CAMERAPOSTION_CTOR_OFFSET UNITYSDK_OFFSET(0xF3107D0)
 
-inline static constexpr unsigned int CameraPostion_TypeDefinitionIndex = 48126;
+inline static constexpr unsigned int CameraPostion_TypeDefinitionIndex = 48972;
 
 	class CameraPostion : public ::System::Object
 	{

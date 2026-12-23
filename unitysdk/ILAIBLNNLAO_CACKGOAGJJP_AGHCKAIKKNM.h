@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class NNDAJDLAHNC;
+namespace RPG::Client { class IAssetOperation; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+namespace UnityEngine::AI { class NavMeshData; }
+namespace UnityEngine::AI { class NavMeshSurface; }
+
+#define ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE4DE30)
+#define ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE4DF40)
+#define ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_EGKNKHEANAN_OFFSET UNITYSDK_OFFSET(0xBE4E6B0)
+#define ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBE4DE40)
+#define ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM__ASYNCLOAD_B__2_0_OFFSET UNITYSDK_OFFSET(0xBE4E7B0)
+
+inline static constexpr unsigned int ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_TypeDefinitionIndex = 63160;
+
+	class ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM : public ::System::Object
+	{
+	public:
+		::UnityEngine::AI::NavMeshData* LPNENPCNIHK; // 0x10
+		::RPG::Client::IAssetOperation* EGGKEMOBIFG; // 0x18
+		::System::String* HJGPOFGOHHB; // 0x20
+		::UnityEngine::AI::NavMeshSurface* LIEBNDMOPHJ; // 0x28
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_CTOR_OFFSET))(this);
+		}
+
+		::System::Void KPJGDHLENIP(::System::String* a1, ::UnityEngine::AI::NavMeshSurface* a2, ::System::Int32 a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::UnityEngine::AI::NavMeshSurface*, ::System::Int32))((::PBYTE)hIl2Cpp + ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_KPJGDHLENIP_OFFSET))(this, a1, a2, a3);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::NNDAJDLAHNC*>* EGKNKHEANAN()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::NNDAJDLAHNC*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM_EGKNKHEANAN_OFFSET))(this);
+		}
+
+		::System::Boolean _AsyncLoad_b__2_0(::RPG::Client::IAssetOperation* a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::IAssetOperation*))((::PBYTE)hIl2Cpp + ILAIBLNNLAO_CACKGOAGJJP_AGHCKAIKKNM__ASYNCLOAD_B__2_0_OFFSET))(this, a1);
+		}
+
+	};

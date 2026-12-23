@@ -4,22 +4,23 @@
 namespace RPG::GameCore { class SwitchHandLiftToAnchor; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KBCNMDLFBIF_CTOR_OFFSET UNITYSDK_OFFSET(0xBB76FE0)
-#define KBCNMDLFBIF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBB76FF0)
-#define KBCNMDLFBIF_GPHJGFDKGEP_OFFSET UNITYSDK_OFFSET(0xBB776B0)
-#define KBCNMDLFBIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB770B0)
-#define KBCNMDLFBIF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBB77660)
-#define KBCNMDLFBIF_TICK_OFFSET UNITYSDK_OFFSET(0xBB77030)
+#define KBCNMDLFBIF_CTOR_OFFSET UNITYSDK_OFFSET(0xC257710)
+#define KBCNMDLFBIF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC257720)
+#define KBCNMDLFBIF_GPHJGFDKGEP_OFFSET UNITYSDK_OFFSET(0xC257DE0)
+#define KBCNMDLFBIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2577E0)
+#define KBCNMDLFBIF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC257D90)
+#define KBCNMDLFBIF_TICK_OFFSET UNITYSDK_OFFSET(0xC257760)
 
-inline static constexpr unsigned int KBCNMDLFBIF_TypeDefinitionIndex = 54478;
+inline static constexpr unsigned int KBCNMDLFBIF_TypeDefinitionIndex = 55607;
 
 	class KBCNMDLFBIF : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
 		::RPG::GameCore::SwitchHandLiftToAnchor* IGHAHBNLIJA; // 0x20
-		::System::Single HBDJCFFDGDD; // 0x28
-		::System::Boolean FIFNJAFKHDO; // 0x2C
+		::System::Boolean FIFNJAFKHDO; // 0x28
+		::System::Byte _padding0[0x3];
+		::System::Single HBDJCFFDGDD; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SwitchHandLiftToAnchor* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SwitchHandLiftToAnchor*))((::PBYTE)hIl2Cpp + KBCNMDLFBIF_CTOR_OFFSET))(this, a1, a2);

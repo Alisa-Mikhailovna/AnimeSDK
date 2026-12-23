@@ -4,10 +4,10 @@
 class LFJJMNNJEEK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOGMLLOPJBM_CTOR_OFFSET UNITYSDK_OFFSET(0xC2EAD70)
-#define MOGMLLOPJBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2EAE50)
+#define MOGMLLOPJBM_CTOR_OFFSET UNITYSDK_OFFSET(0xCA87100)
+#define MOGMLLOPJBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA871E0)
 
-inline static constexpr unsigned int MOGMLLOPJBM_TypeDefinitionIndex = 56230;
+inline static constexpr unsigned int MOGMLLOPJBM_TypeDefinitionIndex = 57359;
 
 	class MOGMLLOPJBM
 	{

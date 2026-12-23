@@ -7,12 +7,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEQTEUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E676790)
-#define RPG_GAMECORE_BATTLEQTEUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6764E0)
+#define RPG_GAMECORE_BATTLEQTEUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F525A10)
+#define RPG_GAMECORE_BATTLEQTEUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F525740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleQTEUIConfig_TypeDefinitionIndex = 23789;
+	inline static constexpr unsigned int BattleQTEUIConfig_TypeDefinitionIndex = 24438;
 
 	class BattleQTEUIConfig : public ::RPG::GameCore::JsonConfig
 	{

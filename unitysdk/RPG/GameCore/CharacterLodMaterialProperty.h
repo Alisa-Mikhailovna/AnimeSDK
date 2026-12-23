@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterLodMaterialProperty; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERLODMATERIALPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7838E0)
-#define RPG_GAMECORE_CHARACTERLODMATERIALPROPERTY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E783710)
+#define RPG_GAMECORE_CHARACTERLODMATERIALPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F632310)
+#define RPG_GAMECORE_CHARACTERLODMATERIALPROPERTY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F632140)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterLodMaterialProperty_TypeDefinitionIndex = 19287;
+	inline static constexpr unsigned int CharacterLodMaterialProperty_TypeDefinitionIndex = 19914;
 
 	class CharacterLodMaterialProperty : public ::RPG::GameCore::JsonConfig
 	{

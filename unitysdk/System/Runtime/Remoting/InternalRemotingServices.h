@@ -5,8 +5,8 @@ namespace System { class Object; }
 namespace System::Collections { class Hashtable; }
 namespace System::Runtime::Remoting::Metadata { class SoapAttribute; }
 
-#define SYSTEM_RUNTIME_REMOTING_INTERNALREMOTINGSERVICES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D464C60)
-#define SYSTEM_RUNTIME_REMOTING_INTERNALREMOTINGSERVICES_GETCACHEDSOAPATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1D464530)
+#define SYSTEM_RUNTIME_REMOTING_INTERNALREMOTINGSERVICES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2A43E0)
+#define SYSTEM_RUNTIME_REMOTING_INTERNALREMOTINGSERVICES_GETCACHEDSOAPATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1E2A3CB0)
 
 namespace System::Runtime::Remoting
 {
@@ -17,7 +17,7 @@ namespace System::Runtime::Remoting
 	public:
 		static ::System::Collections::Hashtable** StaticGet__soapAttributes()
 		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "InternalRemotingServices")->GetStaticField(0x1AE70);
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Runtime.Remoting", "InternalRemotingServices")->GetStaticField(0x1CFA0);
 		}
 
 		static ::System::Void _cctor()

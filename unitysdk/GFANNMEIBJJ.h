@@ -5,16 +5,16 @@ class IFBFJDCECML;
 class PAPOPANPGIJ;
 namespace RPG::Client::LittleGameShare { class ST_CakeRaceByCompareSupportCatID; }
 
-#define GFANNMEIBJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BD0B0)
-#define GFANNMEIBJJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D7BD190)
+#define GFANNMEIBJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E600290)
+#define GFANNMEIBJJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1E600370)
 
-inline static constexpr unsigned int GFANNMEIBJJ_TypeDefinitionIndex = 37910;
+inline static constexpr unsigned int GFANNMEIBJJ_TypeDefinitionIndex = 38570;
 
 	class GFANNMEIBJJ
 	{
 	public:
-		::IFBFJDCECML* MMLCJLCFEBB; // 0x28
-		::AGENEONNBML* HEJHGJIGEGK; // 0x30
+		::AGENEONNBML* HEJHGJIGEGK; // 0x28
+		::IFBFJDCECML* MMLCJLCFEBB; // 0x30
 		::System::Void _ctor(::PAPOPANPGIJ* a1, ::RPG::Client::LittleGameShare::ST_CakeRaceByCompareSupportCatID* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::PAPOPANPGIJ*, ::RPG::Client::LittleGameShare::ST_CakeRaceByCompareSupportCatID*))((::PBYTE)hIl2Cpp + GFANNMEIBJJ_CTOR_OFFSET))(this, a1, a2);

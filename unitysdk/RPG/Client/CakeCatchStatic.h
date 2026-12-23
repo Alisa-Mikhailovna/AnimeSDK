@@ -9,170 +9,170 @@ namespace RPG::Client { class TrainCakeCatchExhibitController; }
 namespace RPG::GameCore { class DynamicValue; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CAKECATCHSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0xD254070)
-#define RPG_CLIENT_CAKECATCHSTATIC_GETBUBBLEOFFSETINDEX_OFFSET UNITYSDK_OFFSET(0xD243A50)
-#define RPG_CLIENT_CAKECATCHSTATIC_GETDEFAULTBUBBLEOFFSET_OFFSET UNITYSDK_OFFSET(0xD243CC0)
-#define RPG_CLIENT_CAKECATCHSTATIC_GETEXHIBITCONTROLLER_OFFSET UNITYSDK_OFFSET(0xD23CCF0)
-#define RPG_CLIENT_CAKECATCHSTATIC_GETGROUNDBUBBLEOFFSETINDEX_OFFSET UNITYSDK_OFFSET(0xD253FC0)
-#define RPG_CLIENT_CAKECATCHSTATIC_GETSHELFBUBBLEOFFSETINDEX_OFFSET UNITYSDK_OFFSET(0xD254020)
-#define RPG_CLIENT_CAKECATCHSTATIC_GETSHELFDATALIST_OFFSET UNITYSDK_OFFSET(0xD253340)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_CATDIALOGUEBUBBLEOFFSETS_OFFSET UNITYSDK_OFFSET(0xD253270)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_FINISHEDFIRSTCAKECATCH_OFFSET UNITYSDK_OFFSET(0xD24C980)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_FINISHEDPREARRANGEMISSION_OFFSET UNITYSDK_OFFSET(0xD252F60)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_FINISHEDPREGUIDEMISSION_OFFSET UNITYSDK_OFFSET(0xD252EB0)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_FINISHEDPRELEVELREQUIREMENT_OFFSET UNITYSDK_OFFSET(0xD252E00)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_MAX_CAT_OBTAINABLE_COUNT_OFFSET UNITYSDK_OFFSET(0xD24EA10)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_POSE1_UNLOCK_THRESHOLD_OFFSET UNITYSDK_OFFSET(0xD242510)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_POSE2_UNLOCK_THRESHOLD_OFFSET UNITYSDK_OFFSET(0xD242610)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_SOCIALPLAYUNLOCKED_OFFSET UNITYSDK_OFFSET(0xD2530C0)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_SOCIALPLAYUNLOCKID_OFFSET UNITYSDK_OFFSET(0xD253170)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_STORY_UNLOCK_THRESHOLD_OFFSET UNITYSDK_OFFSET(0xD244520)
-#define RPG_CLIENT_CAKECATCHSTATIC_GET_VISITFUNCTIONUNLOCKED_OFFSET UNITYSDK_OFFSET(0xD253010)
-#define RPG_CLIENT_CAKECATCHSTATIC_ISCAKEGODSEEN_OFFSET UNITYSDK_OFFSET(0xD253B20)
-#define RPG_CLIENT_CAKECATCHSTATIC_ISCATGODINTERACTABLE_OFFSET UNITYSDK_OFFSET(0xD23C210)
-#define RPG_CLIENT_CAKECATCHSTATIC_ISLOCALBOXOPENABLE_OFFSET UNITYSDK_OFFSET(0xD23C3B0)
-#define RPG_CLIENT_CAKECATCHSTATIC_ISLOCALCATGODVISIBLE_OFFSET UNITYSDK_OFFSET(0xD23C2E0)
-#define RPG_CLIENT_CAKECATCHSTATIC_ISSPECIALSHELFUNLOCKSTATUSSEEN_OFFSET UNITYSDK_OFFSET(0xD253A70)
-#define RPG_CLIENT_CAKECATCHSTATIC_SETCAKEGODSEEN_OFFSET UNITYSDK_OFFSET(0xD253CF0)
-#define RPG_CLIENT_CAKECATCHSTATIC_SETSPECIALSHELFUNLOCKSTATUSSEEN_OFFSET UNITYSDK_OFFSET(0xD253AC0)
-#define RPG_CLIENT_CAKECATCHSTATIC_STARTCAKEPERFORMANCE_OFFSET UNITYSDK_OFFSET(0xD2534B0)
-#define RPG_CLIENT_CAKECATCHSTATIC__GETGROUNDTYPETOBUBBLEOFFSETID_OFFSET UNITYSDK_OFFSET(0xD253F70)
+#define RPG_CLIENT_CAKECATCHSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0xDB8B2A0)
+#define RPG_CLIENT_CAKECATCHSTATIC_GETBUBBLEOFFSETINDEX_OFFSET UNITYSDK_OFFSET(0xDB8B090)
+#define RPG_CLIENT_CAKECATCHSTATIC_GETDEFAULTBUBBLEOFFSET_OFFSET UNITYSDK_OFFSET(0xDB8B230)
+#define RPG_CLIENT_CAKECATCHSTATIC_GETEXHIBITCONTROLLER_OFFSET UNITYSDK_OFFSET(0xDB8A100)
+#define RPG_CLIENT_CAKECATCHSTATIC_GETGROUNDBUBBLEOFFSETINDEX_OFFSET UNITYSDK_OFFSET(0xDB8AFE0)
+#define RPG_CLIENT_CAKECATCHSTATIC_GETSHELFBUBBLEOFFSETINDEX_OFFSET UNITYSDK_OFFSET(0xDB8B040)
+#define RPG_CLIENT_CAKECATCHSTATIC_GETSHELFDATALIST_OFFSET UNITYSDK_OFFSET(0xDB8A180)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_CATDIALOGUEBUBBLEOFFSETS_OFFSET UNITYSDK_OFFSET(0xDB8A030)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_FINISHEDFIRSTCAKECATCH_OFFSET UNITYSDK_OFFSET(0xDB89920)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_FINISHEDPREARRANGEMISSION_OFFSET UNITYSDK_OFFSET(0xDB89870)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_FINISHEDPREGUIDEMISSION_OFFSET UNITYSDK_OFFSET(0xDB897C0)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_FINISHEDPRELEVELREQUIREMENT_OFFSET UNITYSDK_OFFSET(0xDB89710)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_MAX_CAT_OBTAINABLE_COUNT_OFFSET UNITYSDK_OFFSET(0xDB89F30)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_POSE1_UNLOCK_THRESHOLD_OFFSET UNITYSDK_OFFSET(0xDB89C30)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_POSE2_UNLOCK_THRESHOLD_OFFSET UNITYSDK_OFFSET(0xDB89D30)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_SOCIALPLAYUNLOCKED_OFFSET UNITYSDK_OFFSET(0xDB89A80)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_SOCIALPLAYUNLOCKID_OFFSET UNITYSDK_OFFSET(0xDB89B30)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_STORY_UNLOCK_THRESHOLD_OFFSET UNITYSDK_OFFSET(0xDB89E30)
+#define RPG_CLIENT_CAKECATCHSTATIC_GET_VISITFUNCTIONUNLOCKED_OFFSET UNITYSDK_OFFSET(0xDB899D0)
+#define RPG_CLIENT_CAKECATCHSTATIC_ISCAKEGODSEEN_OFFSET UNITYSDK_OFFSET(0xDB8A8E0)
+#define RPG_CLIENT_CAKECATCHSTATIC_ISCATGODINTERACTABLE_OFFSET UNITYSDK_OFFSET(0xDB8AAB0)
+#define RPG_CLIENT_CAKECATCHSTATIC_ISLOCALBOXOPENABLE_OFFSET UNITYSDK_OFFSET(0xDB8AC50)
+#define RPG_CLIENT_CAKECATCHSTATIC_ISLOCALCATGODVISIBLE_OFFSET UNITYSDK_OFFSET(0xDB8AB80)
+#define RPG_CLIENT_CAKECATCHSTATIC_ISSPECIALSHELFUNLOCKSTATUSSEEN_OFFSET UNITYSDK_OFFSET(0xDB8A830)
+#define RPG_CLIENT_CAKECATCHSTATIC_SETCAKEGODSEEN_OFFSET UNITYSDK_OFFSET(0xDB8AD10)
+#define RPG_CLIENT_CAKECATCHSTATIC_SETSPECIALSHELFUNLOCKSTATUSSEEN_OFFSET UNITYSDK_OFFSET(0xDB8A880)
+#define RPG_CLIENT_CAKECATCHSTATIC_STARTCAKEPERFORMANCE_OFFSET UNITYSDK_OFFSET(0xDB8A2F0)
+#define RPG_CLIENT_CAKECATCHSTATIC__GETGROUNDTYPETOBUBBLEOFFSETID_OFFSET UNITYSDK_OFFSET(0xDB8AF90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeCatchStatic_TypeDefinitionIndex = 64409;
+	inline static constexpr unsigned int CakeCatchStatic_TypeDefinitionIndex = 65591;
 
 	class CakeCatchStatic : public ::System::Object
 	{
 	public:
-		static ::System::UInt32* StaticGet__FinishedPreLevelRequirementUnlockID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30C0);
-		}
-
-		static ::System::UInt32* StaticGet_CatBoxInstanceID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30C4);
-		}
-
-		static ::System::UInt32* StaticGet_CatGodMappingInfoID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30C8);
-		}
-
-		static ::System::UInt32* StaticGet_CatGodPropID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30CC);
-		}
-
-		static ::System::UInt32* StaticGet_CatGodMapIconType()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30D0);
-		}
-
-		static ::System::UInt32* StaticGet_OnlinePlayRoomSelfEntryId()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30D4);
-		}
-
 		static ::System::UInt32* StaticGet_CAT_NUM_PER_ROOM()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30D8);
-		}
-
-		static ::System::UInt32* StaticGet_OnlinePlayRoomFriendEntryId()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30DC);
-		}
-
-		static ::System::UInt32* StaticGet_ArrangeAreaInteractPropInstanceID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30E0);
-		}
-
-		static ::System::UInt32* StaticGet_CatBoxGroupID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30E4);
-		}
-
-		static ::System::UInt32* StaticGet_CatGodInstanceID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30E8);
-		}
-
-		static ::System::UInt32* StaticGet_CatGodGroupID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30EC);
-		}
-
-		static ::System::UInt32* StaticGet__FirstCatCatchUnlockID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30F0);
-		}
-
-		static ::System::Single* StaticGet_CatDialogueGroupCD()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30F4);
-		}
-
-		static ::System::Single* StaticGet_CatTextBubbleTime()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30F8);
-		}
-
-		static ::System::UInt32* StaticGet_WEEKLY_MAX_CATCH_COUNT()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x30FC);
-		}
-
-		static ::System::Single* StaticGet_CatDialogueBubbleTime()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x3100);
-		}
-
-		static ::System::UInt32* StaticGet_MAX_CAT_ARRANGE_COUNT()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x3104);
-		}
-
-		static ::System::UInt32* StaticGet_ArrangeAreaInteractPropGroupID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x3108);
-		}
-
-		static ::System::UInt32* StaticGet_CakeCatchShelfMappingInfoID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x310C);
-		}
-
-		static ::System::UInt32* StaticGet__FinishedPreArrangeMissionUnlockID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x3110);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74A0);
 		}
 
 		static ::System::UInt32* StaticGet_PreGuideMissionGotoID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x3114);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74A4);
+		}
+
+		static ::System::UInt32* StaticGet_OnlinePlayRoomFriendEntryId()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74A8);
+		}
+
+		static ::System::UInt32* StaticGet_CatGodInstanceID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74AC);
 		}
 
 		static ::System::UInt32* StaticGet__VisitFunctionUnlockID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x3118);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74B0);
+		}
+
+		static ::System::UInt32* StaticGet__FinishedPreLevelRequirementUnlockID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74B4);
 		}
 
 		static ::System::UInt32* StaticGet__FinishedPreGuideMissionUnlockID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x311C);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74B8);
 		}
 
-		static ::System::UInt32* StaticGet_PreMainMissionID()
+		static ::System::UInt32* StaticGet_CakeCatchShelfMappingInfoID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x3120);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74BC);
+		}
+
+		static ::System::UInt32* StaticGet_WEEKLY_MAX_CATCH_COUNT()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74C0);
+		}
+
+		static ::System::UInt32* StaticGet_ArrangeAreaInteractPropInstanceID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74C4);
+		}
+
+		static ::System::UInt32* StaticGet__FinishedPreArrangeMissionUnlockID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74C8);
+		}
+
+		static ::System::UInt32* StaticGet_MAX_CAT_ARRANGE_COUNT()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74CC);
+		}
+
+		static ::System::UInt32* StaticGet__FirstCatCatchUnlockID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74D0);
 		}
 
 		static ::System::UInt32* StaticGet_TEXTJOIN_ID_CAKE_CATCH_WEEKLY_CAUGHT_COUNT()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x3124);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74D4);
+		}
+
+		static ::System::UInt32* StaticGet_CatGodMappingInfoID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74D8);
+		}
+
+		static ::System::UInt32* StaticGet_ArrangeAreaInteractPropGroupID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74DC);
+		}
+
+		static ::System::Single* StaticGet_CatDialogueGroupCD()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74E0);
+		}
+
+		static ::System::UInt32* StaticGet_CatBoxGroupID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74E4);
+		}
+
+		static ::System::Single* StaticGet_CatTextBubbleTime()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74E8);
+		}
+
+		static ::System::UInt32* StaticGet_CatGodGroupID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74EC);
+		}
+
+		static ::System::UInt32* StaticGet_PreMainMissionID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74F0);
+		}
+
+		static ::System::UInt32* StaticGet_CatBoxInstanceID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74F4);
+		}
+
+		static ::System::UInt32* StaticGet_OnlinePlayRoomSelfEntryId()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74F8);
+		}
+
+		static ::System::UInt32* StaticGet_CatGodPropID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x74FC);
+		}
+
+		static ::System::UInt32* StaticGet_CatGodMapIconType()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x7500);
+		}
+
+		static ::System::Single* StaticGet_CatDialogueBubbleTime()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "CakeCatchStatic")->GetStaticField(0x7504);
 		}
 
 		static ::System::Void _cctor()

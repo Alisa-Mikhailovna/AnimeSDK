@@ -8,13 +8,13 @@ namespace RPG::GameCore { class PropSetupAbilityTrigger; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPSETUPABILITYTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB6D380)
-#define RPG_GAMECORE_PROPSETUPABILITYTRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB6D3E0)
-#define RPG_GAMECORE_PROPSETUPABILITYTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB6D300)
+#define RPG_GAMECORE_PROPSETUPABILITYTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA450D0)
+#define RPG_GAMECORE_PROPSETUPABILITYTRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA45130)
+#define RPG_GAMECORE_PROPSETUPABILITYTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA45050)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSetupAbilityTrigger_TypeDefinitionIndex = 20689;
+	inline static constexpr unsigned int PropSetupAbilityTrigger_TypeDefinitionIndex = 21336;
 
 	class PropSetupAbilityTrigger : public ::RPG::GameCore::TaskConfig
 	{

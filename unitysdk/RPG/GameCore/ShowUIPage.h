@@ -8,13 +8,13 @@ namespace RPG::GameCore { class UIImageNode; }
 namespace RPG::GameCore { class UITextNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWUIPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF9A40)
-#define RPG_GAMECORE_SHOWUIPAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF9A50)
-#define RPG_GAMECORE_SHOWUIPAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF9A10)
+#define RPG_GAMECORE_SHOWUIPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC413C0)
+#define RPG_GAMECORE_SHOWUIPAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC413D0)
+#define RPG_GAMECORE_SHOWUIPAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC41390)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowUIPage_TypeDefinitionIndex = 24297;
+	inline static constexpr unsigned int ShowUIPage_TypeDefinitionIndex = 24947;
 
 	class ShowUIPage : public ::RPG::GameCore::TaskConfig
 	{

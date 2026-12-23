@@ -3,9 +3,9 @@
 #include "unitysdk/JMDAIKOHCAE.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define IKOIKKCBNJA_CTOR_OFFSET UNITYSDK_OFFSET(0x17473460)
+#define IKOIKKCBNJA_CTOR_OFFSET UNITYSDK_OFFSET(0xBE20800)
 
-inline static constexpr unsigned int IKOIKKCBNJA_TypeDefinitionIndex = 75459;
+inline static constexpr unsigned int IKOIKKCBNJA_TypeDefinitionIndex = 76693;
 
 	class IKOIKKCBNJA : public ::JMDAIKOHCAE
 	{

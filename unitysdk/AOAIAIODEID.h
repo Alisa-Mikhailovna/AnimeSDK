@@ -5,10 +5,10 @@
 namespace RPG::Client { class SwordTrainingStatusChangeInfo; }
 namespace RPG::GameCore { class SwordTrainingEffectRow; }
 
-#define AOAIAIODEID_CTOR_OFFSET UNITYSDK_OFFSET(0x1671D080)
-#define AOAIAIODEID_NDGMNPMNPAD_OFFSET UNITYSDK_OFFSET(0x1671D090)
+#define AOAIAIODEID_CTOR_OFFSET UNITYSDK_OFFSET(0x1738CF40)
+#define AOAIAIODEID_NDGMNPMNPAD_OFFSET UNITYSDK_OFFSET(0x1738CF50)
 
-inline static constexpr unsigned int AOAIAIODEID_TypeDefinitionIndex = 77344;
+inline static constexpr unsigned int AOAIAIODEID_TypeDefinitionIndex = 78588;
 
 	class AOAIAIODEID : public ::BNAIELOHEFF
 	{

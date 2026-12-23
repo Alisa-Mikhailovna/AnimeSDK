@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define SUBWAYSCHEDULEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4AE7A0)
+#define SUBWAYSCHEDULEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE84940)
 
-inline static constexpr unsigned int SubwayScheduleData_TypeDefinitionIndex = 48121;
+inline static constexpr unsigned int SubwayScheduleData_TypeDefinitionIndex = 48967;
 
 	class SubwayScheduleData : public ::System::Object
 	{

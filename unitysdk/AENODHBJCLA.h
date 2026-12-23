@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class SetDynamicValueClientOnly; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AENODHBJCLA_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B5350)
+#define AENODHBJCLA_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8F7E0)
 
-inline static constexpr unsigned int AENODHBJCLA_TypeDefinitionIndex = 56673;
+inline static constexpr unsigned int AENODHBJCLA_TypeDefinitionIndex = 57802;
 
 	class AENODHBJCLA : public ::GAIJNANMMHK
 	{

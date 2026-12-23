@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraDuelBattlePageViewModel_GameViewModel_ExitModeType_TypeDefinitionIndex = 64836;
+	inline static constexpr unsigned int ChimeraDuelBattlePageViewModel_GameViewModel_ExitModeType_TypeDefinitionIndex = 66020;
 
 	enum class ChimeraDuelBattlePageViewModel_GameViewModel_ExitModeType : ::System::Int32
 	{

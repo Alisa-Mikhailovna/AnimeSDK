@@ -8,13 +8,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_DEFINEDYNAMICVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E80CB80)
-#define RPG_GAMECORE_DEFINEDYNAMICVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E80CBF0)
-#define RPG_GAMECORE_DEFINEDYNAMICVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E80CAF0)
+#define RPG_GAMECORE_DEFINEDYNAMICVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CC820)
+#define RPG_GAMECORE_DEFINEDYNAMICVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6CC890)
+#define RPG_GAMECORE_DEFINEDYNAMICVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6CC790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DefineDynamicValue_TypeDefinitionIndex = 23325;
+	inline static constexpr unsigned int DefineDynamicValue_TypeDefinitionIndex = 23973;
 
 	class DefineDynamicValue : public ::RPG::GameCore::TaskConfig
 	{

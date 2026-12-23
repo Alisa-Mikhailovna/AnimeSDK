@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define TA_LOCALLIGHTTEST_CTOR_OFFSET UNITYSDK_OFFSET(0xF4F6BA0)
-#define TA_LOCALLIGHTTEST_START_OFFSET UNITYSDK_OFFSET(0xF4F69D0)
-#define TA_LOCALLIGHTTEST_UPDATE_OFFSET UNITYSDK_OFFSET(0xF4F6A20)
+#define TA_LOCALLIGHTTEST_CTOR_OFFSET UNITYSDK_OFFSET(0xFECE4F0)
+#define TA_LOCALLIGHTTEST_START_OFFSET UNITYSDK_OFFSET(0xFECE320)
+#define TA_LOCALLIGHTTEST_UPDATE_OFFSET UNITYSDK_OFFSET(0xFECE370)
 
-inline static constexpr unsigned int TA_LocalLightTest_TypeDefinitionIndex = 48467;
+inline static constexpr unsigned int TA_LocalLightTest_TypeDefinitionIndex = 49313;
 
 	class TA_LocalLightTest : public ::UnityEngine::MonoBehaviour
 	{

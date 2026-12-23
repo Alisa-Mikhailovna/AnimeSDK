@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetSwitchMascotLockDistance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJKKDHPJFCO_CTOR_OFFSET UNITYSDK_OFFSET(0xBA2A690)
-#define JJKKDHPJFCO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA2A6C0)
+#define JJKKDHPJFCO_CTOR_OFFSET UNITYSDK_OFFSET(0xC113120)
+#define JJKKDHPJFCO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC113150)
 
-inline static constexpr unsigned int JJKKDHPJFCO_TypeDefinitionIndex = 59847;
+inline static constexpr unsigned int JJKKDHPJFCO_TypeDefinitionIndex = 60981;
 
 	class JJKKDHPJFCO
 	{

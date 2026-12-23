@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class StopNPCBubbleTalk; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MDENPLNJACN_CTOR_OFFSET UNITYSDK_OFFSET(0xC152F50)
-#define MDENPLNJACN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC152F60)
-#define MDENPLNJACN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC152FA0)
-#define MDENPLNJACN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1530F0)
-#define MDENPLNJACN_TICK_OFFSET UNITYSDK_OFFSET(0xC153140)
+#define MDENPLNJACN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8D3CB0)
+#define MDENPLNJACN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC8D3CC0)
+#define MDENPLNJACN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8D3D00)
+#define MDENPLNJACN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC8D3E50)
+#define MDENPLNJACN_TICK_OFFSET UNITYSDK_OFFSET(0xC8D3EA0)
 
-inline static constexpr unsigned int MDENPLNJACN_TypeDefinitionIndex = 60002;
+inline static constexpr unsigned int MDENPLNJACN_TypeDefinitionIndex = 61138;
 
 	class MDENPLNJACN : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::StopNPCBubbleTalk* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::StopNPCBubbleTalk* OFKGLJOAMLD; // 0x20
 		// static const ::System::String* JPJAMENFBKD; // 0x0
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::StopNPCBubbleTalk* a2)
 		{

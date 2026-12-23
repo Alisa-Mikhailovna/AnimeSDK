@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournHex_TypeDefinitionIndex = 69614;
+	inline static constexpr unsigned int IRogueTournHex_TypeDefinitionIndex = 70815;
 
 	class IRogueTournHex
 	{

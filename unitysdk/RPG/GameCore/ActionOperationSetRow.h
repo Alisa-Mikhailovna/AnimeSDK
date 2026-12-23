@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActionOperationSetRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIONOPERATIONSETROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E554FD0)
-#define RPG_GAMECORE_ACTIONOPERATIONSETROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E554A40)
+#define RPG_GAMECORE_ACTIONOPERATIONSETROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3EF9B0)
+#define RPG_GAMECORE_ACTIONOPERATIONSETROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3EF420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActionOperationSetRow_TypeDefinitionIndex = 13970;
+	inline static constexpr unsigned int ActionOperationSetRow_TypeDefinitionIndex = 14336;
 
 	class ActionOperationSetRow : public ::System::Object
 	{

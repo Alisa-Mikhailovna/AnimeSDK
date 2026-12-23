@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfHeadWaiterTalkConfig; }
 namespace RPG::GameCore { class ElfHeadWaiterTalkConfigItem; }
 
-#define RPG_GAMECORE_ELFHEADWAITERTALKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E874080)
-#define RPG_GAMECORE_ELFHEADWAITERTALKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E873F30)
+#define RPG_GAMECORE_ELFHEADWAITERTALKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F709210)
+#define RPG_GAMECORE_ELFHEADWAITERTALKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7090C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfHeadWaiterTalkConfig_TypeDefinitionIndex = 18624;
+	inline static constexpr unsigned int ElfHeadWaiterTalkConfig_TypeDefinitionIndex = 19244;
 
 	class ElfHeadWaiterTalkConfig : public ::RPG::GameCore::JsonConfig
 	{

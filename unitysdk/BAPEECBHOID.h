@@ -5,9 +5,9 @@
 class BAMPJJAPJJG;
 namespace RPG::GameCore { class ChenLingBattleTriggerCallback; }
 
-#define BAPEECBHOID_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA31680)
+#define BAPEECBHOID_CTOR_OFFSET UNITYSDK_OFFSET(0x1E87D450)
 
-inline static constexpr unsigned int BAPEECBHOID_TypeDefinitionIndex = 44848;
+inline static constexpr unsigned int BAPEECBHOID_TypeDefinitionIndex = 45545;
 
 	class BAPEECBHOID : public ::System::Object
 	{

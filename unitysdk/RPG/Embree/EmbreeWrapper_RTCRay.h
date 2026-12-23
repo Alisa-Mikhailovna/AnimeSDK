@@ -3,7 +3,7 @@
 
 namespace RPG::Embree
 {
-	inline static constexpr unsigned int EmbreeWrapper_RTCRay_TypeDefinitionIndex = 48048;
+	inline static constexpr unsigned int EmbreeWrapper_RTCRay_TypeDefinitionIndex = 48894;
 
 	struct alignas(4) EmbreeWrapper_RTCRay
 	{

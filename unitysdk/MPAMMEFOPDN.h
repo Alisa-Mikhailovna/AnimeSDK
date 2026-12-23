@@ -3,10 +3,10 @@
 class CDMPEOENGEK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MPAMMEFOPDN_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F6750)
-#define MPAMMEFOPDN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2F6780)
+#define MPAMMEFOPDN_CTOR_OFFSET UNITYSDK_OFFSET(0xCA945A0)
+#define MPAMMEFOPDN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA945D0)
 
-inline static constexpr unsigned int MPAMMEFOPDN_TypeDefinitionIndex = 54120;
+inline static constexpr unsigned int MPAMMEFOPDN_TypeDefinitionIndex = 55249;
 
 	class MPAMMEFOPDN
 	{

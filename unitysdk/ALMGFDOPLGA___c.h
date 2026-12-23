@@ -4,18 +4,18 @@
 class ALMGFDOPLGA;
 namespace System { class Object; }
 
-#define ALMGFDOPLGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7CD790)
-#define ALMGFDOPLGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CD7C0)
-#define ALMGFDOPLGA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7CD7D0)
+#define ALMGFDOPLGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20693D80)
+#define ALMGFDOPLGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20693DB0)
+#define ALMGFDOPLGA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20693DC0)
 
-inline static constexpr unsigned int ALMGFDOPLGA___c_TypeDefinitionIndex = 34050;
+inline static constexpr unsigned int ALMGFDOPLGA___c_TypeDefinitionIndex = 34808;
 
 	class ALMGFDOPLGA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E430);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F1E0);
 		}
 
 		static ::System::Void _cctor()

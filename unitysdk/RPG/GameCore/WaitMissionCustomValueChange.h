@@ -7,13 +7,13 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitMissionCustomValueChange; }
 
-#define RPG_GAMECORE_WAITMISSIONCUSTOMVALUECHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAE7E0)
-#define RPG_GAMECORE_WAITMISSIONCUSTOMVALUECHANGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEAE7F0)
-#define RPG_GAMECORE_WAITMISSIONCUSTOMVALUECHANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEAE7A0)
+#define RPG_GAMECORE_WAITMISSIONCUSTOMVALUECHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD58750)
+#define RPG_GAMECORE_WAITMISSIONCUSTOMVALUECHANGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD58760)
+#define RPG_GAMECORE_WAITMISSIONCUSTOMVALUECHANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD58710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitMissionCustomValueChange_TypeDefinitionIndex = 22070;
+	inline static constexpr unsigned int WaitMissionCustomValueChange_TypeDefinitionIndex = 22717;
 
 	class WaitMissionCustomValueChange : public ::RPG::GameCore::AdvWaitingEventBase
 	{

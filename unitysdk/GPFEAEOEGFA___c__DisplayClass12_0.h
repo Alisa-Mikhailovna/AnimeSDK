@@ -4,10 +4,10 @@
 namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class Object; }
 
-#define GPFEAEOEGFA___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16ADA0E0)
-#define GPFEAEOEGFA___C__DISPLAYCLASS12_0__UNSERIALIZEASYNC_B__2_OFFSET UNITYSDK_OFFSET(0x16ADA310)
+#define GPFEAEOEGFA___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17603420)
+#define GPFEAEOEGFA___C__DISPLAYCLASS12_0__UNSERIALIZEASYNC_B__2_OFFSET UNITYSDK_OFFSET(0x17603430)
 
-inline static constexpr unsigned int GPFEAEOEGFA___c__DisplayClass12_0_TypeDefinitionIndex = 50118;
+inline static constexpr unsigned int GPFEAEOEGFA___c__DisplayClass12_0_TypeDefinitionIndex = 50975;
 
 	class GPFEAEOEGFA___c__DisplayClass12_0 : public ::System::Object
 	{

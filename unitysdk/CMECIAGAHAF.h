@@ -3,10 +3,10 @@
 class AFONHNKGNLD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CMECIAGAHAF_CTOR_OFFSET UNITYSDK_OFFSET(0xE3685D0)
-#define CMECIAGAHAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE368600)
+#define CMECIAGAHAF_CTOR_OFFSET UNITYSDK_OFFSET(0xED71970)
+#define CMECIAGAHAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xED719A0)
 
-inline static constexpr unsigned int CMECIAGAHAF_TypeDefinitionIndex = 60080;
+inline static constexpr unsigned int CMECIAGAHAF_TypeDefinitionIndex = 61216;
 
 	class CMECIAGAHAF
 	{

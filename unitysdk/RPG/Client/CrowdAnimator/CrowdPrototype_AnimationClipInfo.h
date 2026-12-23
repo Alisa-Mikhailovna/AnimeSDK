@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::Client::CrowdAnimator
 {
-	inline static constexpr unsigned int CrowdPrototype_AnimationClipInfo_TypeDefinitionIndex = 75843;
+	inline static constexpr unsigned int CrowdPrototype_AnimationClipInfo_TypeDefinitionIndex = 77074;
 
 	struct alignas(8) CrowdPrototype_AnimationClipInfo
 	{

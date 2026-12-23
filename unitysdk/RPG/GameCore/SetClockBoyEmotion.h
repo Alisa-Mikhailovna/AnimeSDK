@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ClockFaceEmotion; }
 namespace RPG::GameCore { class SetClockBoyEmotion; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETCLOCKBOYEMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECAEA90)
-#define RPG_GAMECORE_SETCLOCKBOYEMOTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECAEAA0)
-#define RPG_GAMECORE_SETCLOCKBOYEMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECAEA60)
+#define RPG_GAMECORE_SETCLOCKBOYEMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB56110)
+#define RPG_GAMECORE_SETCLOCKBOYEMOTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB56120)
+#define RPG_GAMECORE_SETCLOCKBOYEMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB560E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetClockBoyEmotion_TypeDefinitionIndex = 22285;
+	inline static constexpr unsigned int SetClockBoyEmotion_TypeDefinitionIndex = 22932;
 
 	class SetClockBoyEmotion : public ::RPG::GameCore::TaskConfig
 	{

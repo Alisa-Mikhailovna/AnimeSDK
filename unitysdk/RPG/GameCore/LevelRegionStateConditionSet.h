@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelRegionStateCondition; }
 namespace RPG::GameCore { class LevelRegionStateConditionSet; }
 
-#define RPG_GAMECORE_LEVELREGIONSTATECONDITIONSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0D990)
-#define RPG_GAMECORE_LEVELREGIONSTATECONDITIONSET_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA0D860)
+#define RPG_GAMECORE_LEVELREGIONSTATECONDITIONSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B76D0)
+#define RPG_GAMECORE_LEVELREGIONSTATECONDITIONSET_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B75A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelRegionStateConditionSet_TypeDefinitionIndex = 17552;
+	inline static constexpr unsigned int LevelRegionStateConditionSet_TypeDefinitionIndex = 18171;
 
 	class LevelRegionStateConditionSet : public ::RPG::GameCore::JsonConfig
 	{

@@ -12,13 +12,13 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_EFFECT_SLOWRAINDROP_CTOR_OFFSET UNITYSDK_OFFSET(0xD72DB40)
-#define RPG_CLIENT_EFFECT_SLOWRAINDROP_HBJKGDAMEPP_OFFSET UNITYSDK_OFFSET(0xD72D310)
-#define RPG_CLIENT_EFFECT_SLOWRAINDROP_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xD72D380)
+#define RPG_CLIENT_EFFECT_SLOWRAINDROP_CTOR_OFFSET UNITYSDK_OFFSET(0xE0C4A70)
+#define RPG_CLIENT_EFFECT_SLOWRAINDROP_HBJKGDAMEPP_OFFSET UNITYSDK_OFFSET(0xE0C4240)
+#define RPG_CLIENT_EFFECT_SLOWRAINDROP_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE0C42B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_SlowRaindrop_TypeDefinitionIndex = 72528;
+	inline static constexpr unsigned int Effect_SlowRaindrop_TypeDefinitionIndex = 73743;
 
 	class Effect_SlowRaindrop : public ::UnityEngine::MonoBehaviour
 	{

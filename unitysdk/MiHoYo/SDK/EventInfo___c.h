@@ -4,20 +4,20 @@
 namespace MiHoYo::SDK { class EventInfo; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_EVENTINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB5DBFA0)
-#define MIHOYO_SDK_EVENTINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB5DBFE0)
-#define MIHOYO_SDK_EVENTINFO___C___CCTOR_B__54_0_OFFSET UNITYSDK_OFFSET(0xB5DBFF0)
+#define MIHOYO_SDK_EVENTINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB915BE0)
+#define MIHOYO_SDK_EVENTINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB915C20)
+#define MIHOYO_SDK_EVENTINFO___C___CCTOR_B__54_0_OFFSET UNITYSDK_OFFSET(0xB915C30)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int EventInfo___c_TypeDefinitionIndex = 47397;
+	inline static constexpr unsigned int EventInfo___c_TypeDefinitionIndex = 48229;
 
 	class EventInfo___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1B160);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x69460);
 		}
 
 		static ::System::Void _cctor()

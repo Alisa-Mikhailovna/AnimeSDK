@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StoryAdditionStreamingCenter; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STORYADDITIONSTREAMINGCENTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED37EB0)
-#define RPG_GAMECORE_STORYADDITIONSTREAMINGCENTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED37D30)
+#define RPG_GAMECORE_STORYADDITIONSTREAMINGCENTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC809E0)
+#define RPG_GAMECORE_STORYADDITIONSTREAMINGCENTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC80860)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StoryAdditionStreamingCenter_TypeDefinitionIndex = 21583;
+	inline static constexpr unsigned int StoryAdditionStreamingCenter_TypeDefinitionIndex = 22230;
 
 	class StoryAdditionStreamingCenter : public ::RPG::GameCore::JsonConfig
 	{

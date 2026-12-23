@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HipplenBuilderMiniGameController_RingGameState_TypeDefinitionIndex = 48231;
+inline static constexpr unsigned int HipplenBuilderMiniGameController_RingGameState_TypeDefinitionIndex = 49077;
 
 	enum class HipplenBuilderMiniGameController_RingGameState : ::System::Int32
 	{

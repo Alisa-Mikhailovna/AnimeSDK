@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class RandomSelectDynamicValue; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RANDOMSELECTDYNAMICVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB84150)
-#define RPG_GAMECORE_RANDOMSELECTDYNAMICVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB84160)
-#define RPG_GAMECORE_RANDOMSELECTDYNAMICVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB84120)
+#define RPG_GAMECORE_RANDOMSELECTDYNAMICVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5BFC0)
+#define RPG_GAMECORE_RANDOMSELECTDYNAMICVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA5BFD0)
+#define RPG_GAMECORE_RANDOMSELECTDYNAMICVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA5BF90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RandomSelectDynamicValue_TypeDefinitionIndex = 23328;
+	inline static constexpr unsigned int RandomSelectDynamicValue_TypeDefinitionIndex = 23976;
 
 	class RandomSelectDynamicValue : public ::RPG::GameCore::TaskConfig
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NpcWalkStyleWeightInfo; }
 
-#define RPG_GAMECORE_NPCWALKSTYLEWEIGHTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF7000)
-#define RPG_GAMECORE_NPCWALKSTYLEWEIGHTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF6E60)
+#define RPG_GAMECORE_NPCWALKSTYLEWEIGHTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A1610)
+#define RPG_GAMECORE_NPCWALKSTYLEWEIGHTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A1470)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NpcWalkStyleWeightInfo_TypeDefinitionIndex = 17083;
+	inline static constexpr unsigned int NpcWalkStyleWeightInfo_TypeDefinitionIndex = 17698;
 
 	class NpcWalkStyleWeightInfo : public ::RPG::GameCore::JsonConfig
 	{

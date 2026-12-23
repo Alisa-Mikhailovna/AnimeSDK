@@ -4,18 +4,18 @@
 class GOELKOBOCDI;
 namespace System { class Object; }
 
-#define GOELKOBOCDI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F801920)
-#define GOELKOBOCDI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F801960)
-#define GOELKOBOCDI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F801970)
+#define GOELKOBOCDI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206D24F0)
+#define GOELKOBOCDI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206D2530)
+#define GOELKOBOCDI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206D2540)
 
-inline static constexpr unsigned int GOELKOBOCDI___c_TypeDefinitionIndex = 29044;
+inline static constexpr unsigned int GOELKOBOCDI___c_TypeDefinitionIndex = 29804;
 
 	class GOELKOBOCDI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C8B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x7E00);
 		}
 
 		static ::System::Void _cctor()

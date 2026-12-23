@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightBonusResultData; }
 
-#define RPG_CLIENT_GRIDFIGHTPENDINGACTIONBONUSEFFECTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDC1D8B0)
+#define RPG_CLIENT_GRIDFIGHTPENDINGACTIONBONUSEFFECTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE53FB30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPendingActionBonusEffectData_TypeDefinitionIndex = 66705;
+	inline static constexpr unsigned int GridFightPendingActionBonusEffectData_TypeDefinitionIndex = 67897;
 
 	class GridFightPendingActionBonusEffectData : public ::System::Object
 	{

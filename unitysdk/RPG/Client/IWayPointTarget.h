@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IWayPointTarget_TypeDefinitionIndex = 71025;
+	inline static constexpr unsigned int IWayPointTarget_TypeDefinitionIndex = 72231;
 
 	class IWayPointTarget
 	{

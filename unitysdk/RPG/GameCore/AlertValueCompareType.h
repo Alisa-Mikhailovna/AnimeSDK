@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlertValueCompareType_TypeDefinitionIndex = 24995;
+	inline static constexpr unsigned int AlertValueCompareType_TypeDefinitionIndex = 25650;
 
 	enum class AlertValueCompareType : ::System::Int32
 	{

@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class KPNFPHJPOMM;
-class KPNFPHJPOMM_BNODLLNHEME;
+class KPNFPHJPOMM_OBOLOMHFPJF;
 namespace RPG::Client { class IAssetOperation; }
 
-#define KPNFPHJPOMM___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE1E6B0)
-#define KPNFPHJPOMM___C__DISPLAYCLASS37_0__ASYNCLOADDATABLOCK_B__0_OFFSET UNITYSDK_OFFSET(0xBE21A70)
+#define KPNFPHJPOMM___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC58D4B0)
+#define KPNFPHJPOMM___C__DISPLAYCLASS37_0__ASYNCLOADDATABLOCK_B__0_OFFSET UNITYSDK_OFFSET(0xC590840)
 
-inline static constexpr unsigned int KPNFPHJPOMM___c__DisplayClass37_0_TypeDefinitionIndex = 50260;
+inline static constexpr unsigned int KPNFPHJPOMM___c__DisplayClass37_0_TypeDefinitionIndex = 51117;
 
 	class KPNFPHJPOMM___c__DisplayClass37_0 : public ::System::Object
 	{
 	public:
 		::KPNFPHJPOMM* __4__this; // 0x10
-		::KPNFPHJPOMM_BNODLLNHEME* cb; // 0x18
+		::KPNFPHJPOMM_OBOLOMHFPJF* cb; // 0x18
 		::System::Boolean finished; // 0x20
 		::System::Byte _padding0[0x3];
 		::System::Int32 blockId; // 0x24

@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int AsyncEnumerableSorter_1_TypeDefinitionIndex = 46547;
+	inline static constexpr unsigned int AsyncEnumerableSorter_1_TypeDefinitionIndex = 47375;
 
 	template <typename T>
 	class AsyncEnumerableSorter_1 : public ::System::Object

@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/FDRIStateMaskEnum.h"
 #include "unitysdk/System/Object.h"
 
-#define FDRISTATEOPERATION_CTOR_OFFSET UNITYSDK_OFFSET(0x165FE3E0)
+#define FDRISTATEOPERATION_CTOR_OFFSET UNITYSDK_OFFSET(0x171249A0)
 
-inline static constexpr unsigned int FDRIStateOperation_TypeDefinitionIndex = 48140;
+inline static constexpr unsigned int FDRIStateOperation_TypeDefinitionIndex = 48986;
 
 	class FDRIStateOperation : public ::System::Object
 	{

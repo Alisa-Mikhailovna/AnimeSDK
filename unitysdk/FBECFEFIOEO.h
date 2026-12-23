@@ -5,18 +5,18 @@ namespace RPG::Client { class UIController; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System { class String; }
 
-#define FBECFEFIOEO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x165AD6E0)
-#define FBECFEFIOEO_CTOR_OFFSET UNITYSDK_OFFSET(0x165AD6D0)
-#define FBECFEFIOEO_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0x165AD700)
-#define FBECFEFIOEO_HLGPGJCBJJP_OFFSET UNITYSDK_OFFSET(0x165AD870)
+#define FBECFEFIOEO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x170CA8F0)
+#define FBECFEFIOEO_CTOR_OFFSET UNITYSDK_OFFSET(0x170CA8E0)
+#define FBECFEFIOEO_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0x170CA910)
+#define FBECFEFIOEO_HLGPGJCBJJP_OFFSET UNITYSDK_OFFSET(0x170CAA80)
 
-inline static constexpr unsigned int FBECFEFIOEO_TypeDefinitionIndex = 75231;
+inline static constexpr unsigned int FBECFEFIOEO_TypeDefinitionIndex = 76463;
 
 	class FBECFEFIOEO : public ::System::Object
 	{
 	public:
-		::RPG::Client::UIController* HKJLKMCDMGB; // 0x10
-		::RPG::Client::UIController* IBLBKLNHKLL; // 0x18
+		::RPG::Client::UIController* IBLBKLNHKLL; // 0x10
+		::RPG::Client::UIController* HKJLKMCDMGB; // 0x18
 		::System::Boolean ONGHHJLHEIH; // 0x20
 		::System::Void _ctor(::RPG::Client::UIController* a1, ::RPG::Client::UIController* a2, ::System::Boolean a3)
 		{

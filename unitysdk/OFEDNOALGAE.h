@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define OFEDNOALGAE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4EA70)
+#define OFEDNOALGAE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1B00)
 
-inline static constexpr unsigned int OFEDNOALGAE_TypeDefinitionIndex = 43796;
+inline static constexpr unsigned int OFEDNOALGAE_TypeDefinitionIndex = 44452;
 
 	class OFEDNOALGAE : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

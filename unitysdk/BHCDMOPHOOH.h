@@ -4,9 +4,9 @@
 class LIGHCKCMMAD;
 class NLJMEMAMJLC;
 
-#define BHCDMOPHOOH_CHIKMEOMFBE_OFFSET UNITYSDK_OFFSET(0xBB2AFB0)
+#define BHCDMOPHOOH_CHIKMEOMFBE_OFFSET UNITYSDK_OFFSET(0xC23E2B0)
 
-inline static constexpr unsigned int BHCDMOPHOOH_TypeDefinitionIndex = 62520;
+inline static constexpr unsigned int BHCDMOPHOOH_TypeDefinitionIndex = 63681;
 
 	class BHCDMOPHOOH : public ::System::Object
 	{

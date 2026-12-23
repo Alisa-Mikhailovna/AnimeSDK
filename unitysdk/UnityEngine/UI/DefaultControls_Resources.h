@@ -4,7 +4,7 @@ namespace UnityEngine { class Sprite; }
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int DefaultControls_Resources_TypeDefinitionIndex = 6717;
+	inline static constexpr unsigned int DefaultControls_Resources_TypeDefinitionIndex = 6730;
 
 	struct alignas(8) DefaultControls_Resources
 	{

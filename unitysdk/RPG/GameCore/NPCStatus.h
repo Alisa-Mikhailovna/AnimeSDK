@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCStatus_TypeDefinitionIndex = 15738;
+	inline static constexpr unsigned int NPCStatus_TypeDefinitionIndex = 16108;
 
 	enum class NPCStatus : ::System::Int32
 	{

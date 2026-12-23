@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IMCPKODGAEO_ColorGradient_TypeDefinitionIndex = 50071;
+inline static constexpr unsigned int IMCPKODGAEO_ColorGradient_TypeDefinitionIndex = 50935;
 
 	enum class IMCPKODGAEO_ColorGradient : ::System::Int32
 	{

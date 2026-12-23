@@ -4,12 +4,12 @@
 class KLGJDILNNDH;
 namespace RPG::Client { class MatchThreeGameOpponent; }
 
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE6860)
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS6_0___UPDATEPLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xDFEFF00)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE9A81B0)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS6_0___UPDATEPLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xE9B1800)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass6_0_TypeDefinitionIndex = 67877;
+	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass6_0_TypeDefinitionIndex = 69069;
 
 	class MatchThreeGame___c__DisplayClass6_0 : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CriWare/CriAtomExVoicePool_PlayerConfig.h"
 
-#define CRIWARE_CRIATOMEXSTANDARDVOICEPOOL_CONFIG_DEFAULT_OFFSET UNITYSDK_OFFSET(0x17543D60)
+#define CRIWARE_CRIATOMEXSTANDARDVOICEPOOL_CONFIG_DEFAULT_OFFSET UNITYSDK_OFFSET(0x17E3DD00)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExStandardVoicePool_Config_TypeDefinitionIndex = 41055;
+	inline static constexpr unsigned int CriAtomExStandardVoicePool_Config_TypeDefinitionIndex = 41713;
 
 	struct alignas(4) CriAtomExStandardVoicePool_Config
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AbortInsertAbility; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IMEJHDMBAFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB801730)
-#define IMEJHDMBAFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB801760)
+#define IMEJHDMBAFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE85F60)
+#define IMEJHDMBAFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE85F90)
 
-inline static constexpr unsigned int IMEJHDMBAFJ_TypeDefinitionIndex = 55963;
+inline static constexpr unsigned int IMEJHDMBAFJ_TypeDefinitionIndex = 57092;
 
 	class IMEJHDMBAFJ
 	{

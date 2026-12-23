@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class IIDHAJDAMDE;
 
-#define EHGLAELHDEE_CTOR_OFFSET UNITYSDK_OFFSET(0x163A4B10)
-#define EHGLAELHDEE_PNHAMFBHDCN_OFFSET UNITYSDK_OFFSET(0x163A4B00)
+#define EHGLAELHDEE_CTOR_OFFSET UNITYSDK_OFFSET(0x16E95D60)
+#define EHGLAELHDEE_PNHAMFBHDCN_OFFSET UNITYSDK_OFFSET(0x16E95D50)
 
-inline static constexpr unsigned int EHGLAELHDEE_TypeDefinitionIndex = 80050;
+inline static constexpr unsigned int EHGLAELHDEE_TypeDefinitionIndex = 81631;
 
 	class EHGLAELHDEE : public ::System::Object
 	{

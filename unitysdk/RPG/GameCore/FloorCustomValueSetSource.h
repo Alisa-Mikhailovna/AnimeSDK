@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FloorCustomValueSetSource_TypeDefinitionIndex = 24991;
+	inline static constexpr unsigned int FloorCustomValueSetSource_TypeDefinitionIndex = 25646;
 
 	enum class FloorCustomValueSetSource : ::System::Int32
 	{

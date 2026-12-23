@@ -5,9 +5,9 @@
 class KIIGKJKMCHP;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NECPDLAEDMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E2370)
+#define NECPDLAEDMF_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD47C0)
 
-inline static constexpr unsigned int NECPDLAEDMF_TypeDefinitionIndex = 84783;
+inline static constexpr unsigned int NECPDLAEDMF_TypeDefinitionIndex = 87455;
 
 	class NECPDLAEDMF : public ::System::Object
 	{

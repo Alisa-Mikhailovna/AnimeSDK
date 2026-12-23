@@ -6,10 +6,10 @@ namespace RPG { template <typename T> class PoolList_1; }
 namespace RPG::GameCore { class FiveDimBaseEventAction; }
 namespace RPG::GameCore { class LittleGameEvent; }
 
-#define BPPMOBDMFAB_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DA5C7D0)
-#define BPPMOBDMFAB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5C910)
+#define BPPMOBDMFAB_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA2FBD0)
+#define BPPMOBDMFAB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2FD10)
 
-inline static constexpr unsigned int BPPMOBDMFAB_TypeDefinitionIndex = 44293;
+inline static constexpr unsigned int BPPMOBDMFAB_TypeDefinitionIndex = 44951;
 
 	class BPPMOBDMFAB : public ::System::Object
 	{

@@ -7,22 +7,22 @@ namespace RPG::GameCore { class CreateBattleCharacter; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NLMMELENMLB_AJABCNCOMOH_OFFSET UNITYSDK_OFFSET(0xC55B430)
-#define NLMMELENMLB_CTOR_OFFSET UNITYSDK_OFFSET(0xC55A560)
-#define NLMMELENMLB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC55A600)
-#define NLMMELENMLB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC55A650)
-#define NLMMELENMLB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC55B720)
-#define NLMMELENMLB_TICK_OFFSET UNITYSDK_OFFSET(0xC55B770)
+#define NLMMELENMLB_AJABCNCOMOH_OFFSET UNITYSDK_OFFSET(0xCD0F700)
+#define NLMMELENMLB_CTOR_OFFSET UNITYSDK_OFFSET(0xCD0E830)
+#define NLMMELENMLB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCD0E8D0)
+#define NLMMELENMLB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD0E920)
+#define NLMMELENMLB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCD0F9F0)
+#define NLMMELENMLB_TICK_OFFSET UNITYSDK_OFFSET(0xCD0FA40)
 
-inline static constexpr unsigned int NLMMELENMLB_TypeDefinitionIndex = 56151;
+inline static constexpr unsigned int NLMMELENMLB_TypeDefinitionIndex = 57280;
 
 	class NLMMELENMLB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::KFELGAIGHAP* KLCAHFOFIHC; // 0x20
-		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x28
-		::RPG::GameCore::CreateBattleCharacter* OFKGLJOAMLD; // 0x30
+		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x18
+		::RPG::GameCore::CreateBattleCharacter* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::KFELGAIGHAP* KLCAHFOFIHC; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CreateBattleCharacter* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::CreateBattleCharacter*))((::PBYTE)hIl2Cpp + NLMMELENMLB_CTOR_OFFSET))(this, a1, a2);

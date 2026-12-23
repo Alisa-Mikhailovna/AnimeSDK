@@ -6,18 +6,17 @@ class FCOEMCEDLNL;
 class HFMDIOFCBHM;
 namespace System { class String; }
 
-#define HFMDIOFCBHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E07F820)
-#define HFMDIOFCBHM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E07F670)
+#define HFMDIOFCBHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF03630)
+#define HFMDIOFCBHM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF03480)
 
-inline static constexpr unsigned int HFMDIOFCBHM_TypeDefinitionIndex = 13143;
+inline static constexpr unsigned int HFMDIOFCBHM_TypeDefinitionIndex = 13509;
 
 	class HFMDIOFCBHM : public ::System::Object
 	{
 	public:
 		::System::String* CEGADPFLPGM; // 0x10
-		::System::UInt32 DPPCACLHEIL; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::GameCore::FixPoint AALPICLABCO; // 0x20
+		::RPG::GameCore::FixPoint AALPICLABCO; // 0x18
+		::System::UInt32 DPPCACLHEIL; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HFMDIOFCBHM_CTOR_OFFSET))(this);

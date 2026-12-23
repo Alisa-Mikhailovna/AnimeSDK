@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace TMPro { class TMP_GlyphPairAdjustmentRecord; }
 
-#define TMPRO_GLYPHPAIRKEY_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3EB6790)
-#define TMPRO_GLYPHPAIRKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x3EB6770)
+#define TMPRO_GLYPHPAIRKEY_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3F05470)
+#define TMPRO_GLYPHPAIRKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x3F05450)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int GlyphPairKey_TypeDefinitionIndex = 45667;
+	inline static constexpr unsigned int GlyphPairKey_TypeDefinitionIndex = 46495;
 
 	struct alignas(4) GlyphPairKey
 	{

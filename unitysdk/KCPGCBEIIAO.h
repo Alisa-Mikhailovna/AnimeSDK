@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KCPGCBEIIAO_CTOR_OFFSET UNITYSDK_OFFSET(0xBBCFA50)
-#define KCPGCBEIIAO_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xBBCFA80)
+#define KCPGCBEIIAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2B6A80)
+#define KCPGCBEIIAO_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC2B6AB0)
 
-inline static constexpr unsigned int KCPGCBEIIAO_TypeDefinitionIndex = 63858;
+inline static constexpr unsigned int KCPGCBEIIAO_TypeDefinitionIndex = 65035;
 
 	class KCPGCBEIIAO : public ::System::Object
 	{

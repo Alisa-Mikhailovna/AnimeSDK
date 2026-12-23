@@ -4,11 +4,11 @@
 class BBBEMIEOGAG;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KPDEDHJECEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBE07770)
-#define KPDEDHJECEL_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xBE07990)
-#define KPDEDHJECEL_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0xBE079D0)
+#define KPDEDHJECEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC51EF00)
+#define KPDEDHJECEL_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC51F120)
+#define KPDEDHJECEL_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0xC51F160)
 
-inline static constexpr unsigned int KPDEDHJECEL_TypeDefinitionIndex = 64794;
+inline static constexpr unsigned int KPDEDHJECEL_TypeDefinitionIndex = 65978;
 
 	class KPDEDHJECEL : public ::System::Object
 	{

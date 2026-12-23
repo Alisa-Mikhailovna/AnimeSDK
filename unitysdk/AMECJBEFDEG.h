@@ -4,10 +4,10 @@
 class NDPFOOJIAIJ;
 namespace System { class String; }
 
-#define AMECJBEFDEG_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0x163EAF80)
-#define AMECJBEFDEG_CTOR_OFFSET UNITYSDK_OFFSET(0x163EB240)
+#define AMECJBEFDEG_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0x170960D0)
+#define AMECJBEFDEG_CTOR_OFFSET UNITYSDK_OFFSET(0x17096390)
 
-inline static constexpr unsigned int AMECJBEFDEG_TypeDefinitionIndex = 66579;
+inline static constexpr unsigned int AMECJBEFDEG_TypeDefinitionIndex = 67771;
 
 	class AMECJBEFDEG : public ::System::Object
 	{

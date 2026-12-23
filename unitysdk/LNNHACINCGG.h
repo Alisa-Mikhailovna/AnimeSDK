@@ -3,10 +3,10 @@
 class IEICGPPGDAO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LNNHACINCGG_CTOR_OFFSET UNITYSDK_OFFSET(0xC048D70)
-#define LNNHACINCGG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC048DA0)
+#define LNNHACINCGG_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B62F0)
+#define LNNHACINCGG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7B6320)
 
-inline static constexpr unsigned int LNNHACINCGG_TypeDefinitionIndex = 57613;
+inline static constexpr unsigned int LNNHACINCGG_TypeDefinitionIndex = 58744;
 
 	class LNNHACINCGG
 	{

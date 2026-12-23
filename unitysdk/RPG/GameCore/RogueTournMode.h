@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournMode_TypeDefinitionIndex = 10642;
+	inline static constexpr unsigned int RogueTournMode_TypeDefinitionIndex = 10933;
 
 	enum class RogueTournMode : ::System::Int32
 	{

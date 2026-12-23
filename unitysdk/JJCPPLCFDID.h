@@ -3,10 +3,10 @@
 #include "unitysdk/HBIAKFCLCIG.h"
 #include "unitysdk/CAHKKMIFGGB.h"
 
-#define JJCPPLCFDID_CTOR_OFFSET UNITYSDK_OFFSET(0xBA23EC0)
-#define JJCPPLCFDID_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xBA236C0)
+#define JJCPPLCFDID_CTOR_OFFSET UNITYSDK_OFFSET(0xC10C770)
+#define JJCPPLCFDID_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xC10BF70)
 
-inline static constexpr unsigned int JJCPPLCFDID_TypeDefinitionIndex = 66500;
+inline static constexpr unsigned int JJCPPLCFDID_TypeDefinitionIndex = 67692;
 
 	class JJCPPLCFDID : public ::HBIAKFCLCIG
 	{

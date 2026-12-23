@@ -9,26 +9,26 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CUSTOMRP_MSGCALLBACK_ADDMSGCREATOR_OFFSET UNITYSDK_OFFSET(0x1DDE0FC0)
-#define RPG_CUSTOMRP_MSGCALLBACK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DDE15D0)
-#define RPG_CUSTOMRP_MSGCALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDCF3E0)
-#define RPG_CUSTOMRP_MSGCALLBACK_FINDMSGCREATOR_OFFSET UNITYSDK_OFFSET(0x1DDCF690)
-#define RPG_CUSTOMRP_MSGCALLBACK_GET_MSGCB_OFFSET UNITYSDK_OFFSET(0x1DDD0970)
-#define RPG_CUSTOMRP_MSGCALLBACK_PROCESSMESSAGE_OFFSET UNITYSDK_OFFSET(0x1DDE0FB0)
-#define RPG_CUSTOMRP_MSGCALLBACK_PROCESS_OFFSET UNITYSDK_OFFSET(0x1DDD1010)
-#define RPG_CUSTOMRP_MSGCALLBACK__ONREADMESSAGE_OFFSET UNITYSDK_OFFSET(0x1DDE12A0)
+#define RPG_CUSTOMRP_MSGCALLBACK_ADDMSGCREATOR_OFFSET UNITYSDK_OFFSET(0x1EC48CB0)
+#define RPG_CUSTOMRP_MSGCALLBACK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EC492C0)
+#define RPG_CUSTOMRP_MSGCALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC37110)
+#define RPG_CUSTOMRP_MSGCALLBACK_FINDMSGCREATOR_OFFSET UNITYSDK_OFFSET(0x1EC373C0)
+#define RPG_CUSTOMRP_MSGCALLBACK_GET_MSGCB_OFFSET UNITYSDK_OFFSET(0x1EC386A0)
+#define RPG_CUSTOMRP_MSGCALLBACK_PROCESSMESSAGE_OFFSET UNITYSDK_OFFSET(0x1EC48CA0)
+#define RPG_CUSTOMRP_MSGCALLBACK_PROCESS_OFFSET UNITYSDK_OFFSET(0x1EC38D20)
+#define RPG_CUSTOMRP_MSGCALLBACK__ONREADMESSAGE_OFFSET UNITYSDK_OFFSET(0x1EC48F90)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MsgCallback_TypeDefinitionIndex = 38848;
+	inline static constexpr unsigned int MsgCallback_TypeDefinitionIndex = 39507;
 
 	class MsgCallback : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::CustomRP::IRPMsgCreator*>* _messageCreators; // 0x10
+		::System::Collections::Generic::List_1<::RPG::CustomRP::IRPMessage*>* _messagesToProcess; // 0x10
 		::System::Action_1<::RPG::CustomRP::IRPMessage*>* _msgCb; // 0x18
-		::RPG::CustomRP::IMsgFactory* _msgFactory; // 0x20
-		::System::Collections::Generic::List_1<::RPG::CustomRP::IRPMessage*>* _messagesToProcess; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::CustomRP::IRPMsgCreator*>* _messageCreators; // 0x20
+		::RPG::CustomRP::IMsgFactory* _msgFactory; // 0x28
 		::System::Boolean _DelayProcess; // 0x30
 		::System::Void _ctor(::System::Boolean a1, ::RPG::CustomRP::IMsgFactory* a2)
 		{

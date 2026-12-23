@@ -6,22 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityThemeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYTHEMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5937D0)
-#define RPG_GAMECORE_ACTIVITYTHEMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E593580)
+#define RPG_GAMECORE_ACTIVITYTHEMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42E250)
+#define RPG_GAMECORE_ACTIVITYTHEMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F42E000)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityThemeRow_TypeDefinitionIndex = 11264;
+	inline static constexpr unsigned int ActivityThemeRow_TypeDefinitionIndex = 11596;
 
 	class ActivityThemeRow : public ::System::Object
 	{
 	public:
-		::System::String* LittleCornerIconPath; // 0x10
-		::System::String* CornerIconPath; // 0x18
-		::System::String* IconPath; // 0x20
-		::System::UInt32 ThemeID; // 0x28
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Name; // 0x30
+		::System::String* IconPath; // 0x10
+		::System::String* LittleCornerIconPath; // 0x18
+		::System::String* CornerIconPath; // 0x20
+		::RPG::Client::TextID Name; // 0x28
+		::System::UInt32 ThemeID; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYTHEMEROW_CTOR_OFFSET))(this);

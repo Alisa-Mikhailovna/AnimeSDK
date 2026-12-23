@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveVideoSequence; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OJAHGFDLAJI_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A00B0)
-#define OJAHGFDLAJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7A00E0)
+#define OJAHGFDLAJI_CTOR_OFFSET UNITYSDK_OFFSET(0xCF95880)
+#define OJAHGFDLAJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF958B0)
 
-inline static constexpr unsigned int OJAHGFDLAJI_TypeDefinitionIndex = 54362;
+inline static constexpr unsigned int OJAHGFDLAJI_TypeDefinitionIndex = 55491;
 
 	class OJAHGFDLAJI
 	{

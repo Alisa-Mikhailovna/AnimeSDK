@@ -4,18 +4,18 @@
 class IKHFAEBGEIB;
 namespace RPG::Client::Promises { class Promise; }
 
-#define IKHFAEBGEIB_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1745FE70)
-#define IKHFAEBGEIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1745FEE0)
-#define IKHFAEBGEIB_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0x1745FEF0)
+#define IKHFAEBGEIB_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xBE31D90)
+#define IKHFAEBGEIB_CTOR_OFFSET UNITYSDK_OFFSET(0xBE31E00)
+#define IKHFAEBGEIB_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xBE31E10)
 
-inline static constexpr unsigned int IKHFAEBGEIB_TypeDefinitionIndex = 75230;
+inline static constexpr unsigned int IKHFAEBGEIB_TypeDefinitionIndex = 76462;
 
 	class IKHFAEBGEIB : public ::System::Object
 	{
 	public:
 		static ::IKHFAEBGEIB** StaticGet_FLMODBLFAGD()
 		{
-			return (::IKHFAEBGEIB**)UnitySDK::FromName("", "IKHFAEBGEIB")->GetStaticField(0x6A0E0);
+			return (::IKHFAEBGEIB**)UnitySDK::FromName("", "IKHFAEBGEIB")->GetStaticField(0x76D20);
 		}
 
 		::System::Void _ctor()

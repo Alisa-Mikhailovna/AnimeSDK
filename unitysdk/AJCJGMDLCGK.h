@@ -4,18 +4,18 @@
 #include "unitysdk/RPG/GameCore/GameFlowType.h"
 class AJCJGMDLCGK;
 
-#define AJCJGMDLCGK_CCTOR_OFFSET UNITYSDK_OFFSET(0x12D91040)
-#define AJCJGMDLCGK_CTOR_OFFSET UNITYSDK_OFFSET(0x12D91030)
-#define AJCJGMDLCGK_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x12D90FF0)
+#define AJCJGMDLCGK_CCTOR_OFFSET UNITYSDK_OFFSET(0x12A47AC0)
+#define AJCJGMDLCGK_CTOR_OFFSET UNITYSDK_OFFSET(0x12A47AB0)
+#define AJCJGMDLCGK_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x12A47A70)
 
-inline static constexpr unsigned int AJCJGMDLCGK_TypeDefinitionIndex = 65797;
+inline static constexpr unsigned int AJCJGMDLCGK_TypeDefinitionIndex = 66985;
 
 	class AJCJGMDLCGK : public ::RPG::Client::BaseGameFlow
 	{
 	public:
 		static ::AJCJGMDLCGK** StaticGet_FMJPMFEDIJL()
 		{
-			return (::AJCJGMDLCGK**)UnitySDK::FromName("", "AJCJGMDLCGK")->GetStaticField(0x592C0);
+			return (::AJCJGMDLCGK**)UnitySDK::FromName("", "AJCJGMDLCGK")->GetStaticField(0x2E770);
 		}
 
 		::System::Void _ctor()

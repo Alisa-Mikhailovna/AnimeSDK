@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimScrollViewConfig; }
 
-#define KIMNFNGOECG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAAD430)
+#define KIMNFNGOECG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FD7B0)
 
-inline static constexpr unsigned int KIMNFNGOECG_TypeDefinitionIndex = 44345;
+inline static constexpr unsigned int KIMNFNGOECG_TypeDefinitionIndex = 45003;
 
 	class KIMNFNGOECG : public ::System::Object
 	{

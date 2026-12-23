@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByScoringID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AGOBHHJKMDH_CTOR_OFFSET UNITYSDK_OFFSET(0xF134DC0)
-#define AGOBHHJKMDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF134EA0)
+#define AGOBHHJKMDH_CTOR_OFFSET UNITYSDK_OFFSET(0xF57C3A0)
+#define AGOBHHJKMDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF57C480)
 
-inline static constexpr unsigned int AGOBHHJKMDH_TypeDefinitionIndex = 56652;
+inline static constexpr unsigned int AGOBHHJKMDH_TypeDefinitionIndex = 57781;
 
 	class AGOBHHJKMDH
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/CustomRP/Quality.h"
 #include "unitysdk/System/Object.h"
 
-#define JFPMHAIENHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB9A6700)
-#define JFPMHAIENHJ_EIOOHNDIEMN_OFFSET UNITYSDK_OFFSET(0xB9A6670)
+#define JFPMHAIENHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC08A550)
+#define JFPMHAIENHJ_EIOOHNDIEMN_OFFSET UNITYSDK_OFFSET(0xC08A4C0)
 
-inline static constexpr unsigned int JFPMHAIENHJ_TypeDefinitionIndex = 83830;
+inline static constexpr unsigned int JFPMHAIENHJ_TypeDefinitionIndex = 85757;
 
 	class JFPMHAIENHJ : public ::System::Object
 	{

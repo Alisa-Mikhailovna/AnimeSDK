@@ -4,7 +4,7 @@
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int ProtoPreconditions_TypeDefinitionIndex = 5417;
+	inline static constexpr unsigned int ProtoPreconditions_TypeDefinitionIndex = 5429;
 
 	class ProtoPreconditions : public ::System::Object
 	{

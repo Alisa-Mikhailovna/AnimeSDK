@@ -5,12 +5,12 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define CINEMACHINE_CINEMACHINEBLENDERSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x174AF450)
-#define CINEMACHINE_CINEMACHINEBLENDERSETTINGS_GETBLENDFORVIRTUALCAMERAS_OFFSET UNITYSDK_OFFSET(0x174AF120)
+#define CINEMACHINE_CINEMACHINEBLENDERSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x17DA9520)
+#define CINEMACHINE_CINEMACHINEBLENDERSETTINGS_GETBLENDFORVIRTUALCAMERAS_OFFSET UNITYSDK_OFFSET(0x17DA91F0)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineBlenderSettings_TypeDefinitionIndex = 40736;
+	inline static constexpr unsigned int CinemachineBlenderSettings_TypeDefinitionIndex = 41395;
 
 	class CinemachineBlenderSettings : public ::UnityEngine::ScriptableObject
 	{

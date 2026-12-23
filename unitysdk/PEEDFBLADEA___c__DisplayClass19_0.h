@@ -5,17 +5,18 @@
 namespace RPG::Client { class MonoEffect; }
 namespace System { template <typename T> class Action_1; }
 
-#define PEEDFBLADEA___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC93CA30)
-#define PEEDFBLADEA___C__DISPLAYCLASS19_0___FIREEXITTELEPORTEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xC93CA90)
+#define PEEDFBLADEA___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD18C2A0)
+#define PEEDFBLADEA___C__DISPLAYCLASS19_0___FIREEXITTELEPORTEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xD18C300)
 
-inline static constexpr unsigned int PEEDFBLADEA___c__DisplayClass19_0_TypeDefinitionIndex = 81554;
+inline static constexpr unsigned int PEEDFBLADEA___c__DisplayClass19_0_TypeDefinitionIndex = 83459;
 
 	class PEEDFBLADEA___c__DisplayClass19_0 : public ::System::Object
 	{
 	public:
 		::System::Action_1<::System::Int32>* onLoadFailed; // 0x10
-		::System::Int32 exitFlightVersion; // 0x18
-		::System::Boolean callbackInvoked; // 0x1C
+		::System::Boolean callbackInvoked; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::Int32 exitFlightVersion; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PEEDFBLADEA___C__DISPLAYCLASS19_0_CTOR_OFFSET))(this);

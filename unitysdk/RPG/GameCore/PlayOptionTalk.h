@@ -6,13 +6,13 @@ namespace RPG::GameCore { class OptionTalkInfo; }
 namespace RPG::GameCore { class PlayOptionTalk; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYOPTIONTALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB48720)
-#define RPG_GAMECORE_PLAYOPTIONTALK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB48730)
-#define RPG_GAMECORE_PLAYOPTIONTALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB486F0)
+#define RPG_GAMECORE_PLAYOPTIONTALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F2C80)
+#define RPG_GAMECORE_PLAYOPTIONTALK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F2C90)
+#define RPG_GAMECORE_PLAYOPTIONTALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F2C50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayOptionTalk_TypeDefinitionIndex = 21188;
+	inline static constexpr unsigned int PlayOptionTalk_TypeDefinitionIndex = 21835;
 
 	class PlayOptionTalk : public ::RPG::GameCore::TaskConfig
 	{

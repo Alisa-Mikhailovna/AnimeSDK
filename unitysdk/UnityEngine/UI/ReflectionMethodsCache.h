@@ -9,12 +9,12 @@ namespace UnityEngine::UI { class ReflectionMethodsCache_Raycast2DCallback; }
 namespace UnityEngine::UI { class ReflectionMethodsCache_Raycast3DCallback; }
 namespace UnityEngine::UI { class ReflectionMethodsCache_RaycastAllCallback; }
 
-#define UNITYENGINE_UI_REFLECTIONMETHODSCACHE_CTOR_OFFSET UNITYSDK_OFFSET(0x207E7B90)
-#define UNITYENGINE_UI_REFLECTIONMETHODSCACHE_GET_SINGLETON_OFFSET UNITYSDK_OFFSET(0x207E8AB0)
+#define UNITYENGINE_UI_REFLECTIONMETHODSCACHE_CTOR_OFFSET UNITYSDK_OFFSET(0x216DEA00)
+#define UNITYENGINE_UI_REFLECTIONMETHODSCACHE_GET_SINGLETON_OFFSET UNITYSDK_OFFSET(0x216DF920)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ReflectionMethodsCache_TypeDefinitionIndex = 6890;
+	inline static constexpr unsigned int ReflectionMethodsCache_TypeDefinitionIndex = 6903;
 
 	class ReflectionMethodsCache : public ::System::Object
 	{
@@ -27,7 +27,7 @@ namespace UnityEngine::UI
 		::UnityEngine::UI::ReflectionMethodsCache_GetRayIntersectionAllNonAllocCallback* getRayIntersectionAllNonAlloc; // 0x38
 		static ::UnityEngine::UI::ReflectionMethodsCache** StaticGet_s_ReflectionMethodsCache()
 		{
-			return (::UnityEngine::UI::ReflectionMethodsCache**)UnitySDK::FromName("UnityEngine.UI", "ReflectionMethodsCache")->GetStaticField(0x3CFA0);
+			return (::UnityEngine::UI::ReflectionMethodsCache**)UnitySDK::FromName("UnityEngine.UI", "ReflectionMethodsCache")->GetStaticField(0x2DD00);
 		}
 
 		::System::Void _ctor()

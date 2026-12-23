@@ -3,9 +3,9 @@
 #include "unitysdk/GHADLBDBHNA.h"
 namespace System { class String; }
 
-#define NCEBAMHOOJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D907DA0)
+#define NCEBAMHOOJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E74B760)
 
-inline static constexpr unsigned int NCEBAMHOOJM_TypeDefinitionIndex = 37796;
+inline static constexpr unsigned int NCEBAMHOOJM_TypeDefinitionIndex = 38456;
 
 	class NCEBAMHOOJM : public ::GHADLBDBHNA
 	{

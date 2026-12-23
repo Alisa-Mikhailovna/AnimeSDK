@@ -5,25 +5,25 @@ namespace RPG::Client { class PlayerBriefDisplayData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ONLINEPLAYROOMFRIENDINVITECONTEXTBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE47D800)
-#define RPG_CLIENT_ONLINEPLAYROOMFRIENDINVITECONTEXTBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE47D840)
-#define RPG_CLIENT_ONLINEPLAYROOMFRIENDINVITECONTEXTBASE___C__GETINVITEFRIENDGROUPS_B__0_0_OFFSET UNITYSDK_OFFSET(0xE47D850)
+#define RPG_CLIENT_ONLINEPLAYROOMFRIENDINVITECONTEXTBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE33EF0)
+#define RPG_CLIENT_ONLINEPLAYROOMFRIENDINVITECONTEXTBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEE33F30)
+#define RPG_CLIENT_ONLINEPLAYROOMFRIENDINVITECONTEXTBASE___C__GETINVITEFRIENDGROUPS_B__0_0_OFFSET UNITYSDK_OFFSET(0xEE33F40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OnlinePlayRoomFriendInviteContextBase___c_TypeDefinitionIndex = 68330;
+	inline static constexpr unsigned int OnlinePlayRoomFriendInviteContextBase___c_TypeDefinitionIndex = 69522;
 
 	class OnlinePlayRoomFriendInviteContextBase___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17A90);
-		}
-
 		static ::System::Func_2<::RPG::Client::PlayerBriefDisplayData*, ::System::UInt32>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::RPG::Client::PlayerBriefDisplayData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17A98);
+			return (::System::Func_2<::RPG::Client::PlayerBriefDisplayData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26A50);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26A58);
 		}
 
 		static ::System::Void _cctor()

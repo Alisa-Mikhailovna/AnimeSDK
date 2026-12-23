@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoTrainPartyBuildItem_ItemType_TypeDefinitionIndex = 70826;
+	inline static constexpr unsigned int MonoTrainPartyBuildItem_ItemType_TypeDefinitionIndex = 72029;
 
 	enum class MonoTrainPartyBuildItem_ItemType : ::System::Int32
 	{

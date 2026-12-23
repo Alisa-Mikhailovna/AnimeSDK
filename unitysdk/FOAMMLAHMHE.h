@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByRandomChance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FOAMMLAHMHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1680E390)
-#define FOAMMLAHMHE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1680E3C0)
+#define FOAMMLAHMHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1730A320)
+#define FOAMMLAHMHE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1730A350)
 
-inline static constexpr unsigned int FOAMMLAHMHE_TypeDefinitionIndex = 55876;
+inline static constexpr unsigned int FOAMMLAHMHE_TypeDefinitionIndex = 57005;
 
 	class FOAMMLAHMHE
 	{

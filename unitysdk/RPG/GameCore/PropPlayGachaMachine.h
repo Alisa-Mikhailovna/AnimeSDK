@@ -7,13 +7,13 @@ namespace RPG::GameCore { class PropPlayGachaMachine; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PROPPLAYGACHAMACHINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB69850)
-#define RPG_GAMECORE_PROPPLAYGACHAMACHINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB69880)
-#define RPG_GAMECORE_PROPPLAYGACHAMACHINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB697F0)
+#define RPG_GAMECORE_PROPPLAYGACHAMACHINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA415E0)
+#define RPG_GAMECORE_PROPPLAYGACHAMACHINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA41610)
+#define RPG_GAMECORE_PROPPLAYGACHAMACHINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA41580)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropPlayGachaMachine_TypeDefinitionIndex = 22360;
+	inline static constexpr unsigned int PropPlayGachaMachine_TypeDefinitionIndex = 23007;
 
 	class PropPlayGachaMachine : public ::RPG::GameCore::TaskConfig
 	{

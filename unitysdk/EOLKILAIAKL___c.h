@@ -4,18 +4,18 @@
 class EOLKILAIAKL;
 namespace System { class Object; }
 
-#define EOLKILAIAKL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5E4EF0)
-#define EOLKILAIAKL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5E4F30)
-#define EOLKILAIAKL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5E4F40)
+#define EOLKILAIAKL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204B4BF0)
+#define EOLKILAIAKL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204B4C30)
+#define EOLKILAIAKL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x204B4C40)
 
-inline static constexpr unsigned int EOLKILAIAKL___c_TypeDefinitionIndex = 34518;
+inline static constexpr unsigned int EOLKILAIAKL___c_TypeDefinitionIndex = 35276;
 
 	class EOLKILAIAKL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52230);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FA90);
 		}
 
 		static ::System::Void _cctor()

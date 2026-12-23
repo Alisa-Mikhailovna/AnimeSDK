@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveSelfModifier; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AJLHHBLBICH_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA4130)
-#define AJLHHBLBICH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DA4160)
+#define AJLHHBLBICH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D11220)
+#define AJLHHBLBICH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D11250)
 
-inline static constexpr unsigned int AJLHHBLBICH_TypeDefinitionIndex = 56493;
+inline static constexpr unsigned int AJLHHBLBICH_TypeDefinitionIndex = 57622;
 
 	class AJLHHBLBICH
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int OffMeshLinkType_TypeDefinitionIndex = 5654;
+	inline static constexpr unsigned int OffMeshLinkType_TypeDefinitionIndex = 5667;
 
 	enum class OffMeshLinkType : ::System::Int32
 	{

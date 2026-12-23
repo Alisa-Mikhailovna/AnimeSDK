@@ -4,12 +4,12 @@
 namespace RPG::Client::Promises { class Promise; }
 namespace System { class String; }
 
-#define RPG_CLIENT_PREFS___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A7140)
-#define RPG_CLIENT_PREFS___C__DISPLAYCLASS18_0__RECOVERFROMCLOUD_B__0_OFFSET UNITYSDK_OFFSET(0xE6A7150)
+#define RPG_CLIENT_PREFS___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF05DCC0)
+#define RPG_CLIENT_PREFS___C__DISPLAYCLASS18_0__RECOVERFROMCLOUD_B__0_OFFSET UNITYSDK_OFFSET(0xF05DCD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Prefs___c__DisplayClass18_0_TypeDefinitionIndex = 60630;
+	inline static constexpr unsigned int Prefs___c__DisplayClass18_0_TypeDefinitionIndex = 61767;
 
 	class Prefs___c__DisplayClass18_0 : public ::System::Object
 	{

@@ -6,20 +6,20 @@ class OAIPJANPCEK;
 namespace Entitas { template <typename T> class IGroup_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BHPNOCKFMDA_CTOR_OFFSET UNITYSDK_OFFSET(0xBE27120)
-#define BHPNOCKFMDA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBE27490)
-#define BHPNOCKFMDA_GPACOODFGAH_OFFSET UNITYSDK_OFFSET(0xBE27810)
-#define BHPNOCKFMDA_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xBE27450)
-#define BHPNOCKFMDA_TEARDOWN_OFFSET UNITYSDK_OFFSET(0xBE276B0)
+#define BHPNOCKFMDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC53DF80)
+#define BHPNOCKFMDA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC53E300)
+#define BHPNOCKFMDA_GPACOODFGAH_OFFSET UNITYSDK_OFFSET(0xC53E680)
+#define BHPNOCKFMDA_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xC53E2C0)
+#define BHPNOCKFMDA_TEARDOWN_OFFSET UNITYSDK_OFFSET(0xC53E520)
 
-inline static constexpr unsigned int BHPNOCKFMDA_TypeDefinitionIndex = 80513;
+inline static constexpr unsigned int BHPNOCKFMDA_TypeDefinitionIndex = 82094;
 
 	class BHPNOCKFMDA : public ::System::Object
 	{
 	public:
-		::OAIPJANPCEK* PDENFEFCAGN; // 0x10
-		::Entitas::IGroup_1<::NGFHCJIAOLH*>* MBBMBOMFIGF; // 0x18
-		::System::Collections::Generic::List_1<::System::UInt32>* LAKFMBIIAAK; // 0x20
+		::System::Collections::Generic::List_1<::System::UInt32>* LAKFMBIIAAK; // 0x10
+		::OAIPJANPCEK* PDENFEFCAGN; // 0x18
+		::Entitas::IGroup_1<::NGFHCJIAOLH*>* MBBMBOMFIGF; // 0x20
 		::System::UInt32 IAGMNMEJPMN; // 0x28
 		::System::Void _ctor(::OAIPJANPCEK* a1)
 		{

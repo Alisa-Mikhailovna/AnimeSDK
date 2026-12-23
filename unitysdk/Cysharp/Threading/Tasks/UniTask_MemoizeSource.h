@@ -7,21 +7,21 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Runtime::ExceptionServices { class ExceptionDispatchInfo; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_CTOR_OFFSET UNITYSDK_OFFSET(0x203F5BE0)
-#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_GETRESULT_OFFSET UNITYSDK_OFFSET(0x203FAA90)
-#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0x203FACE0)
-#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0x203FAE10)
-#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_UNSAFEGETSTATUS_OFFSET UNITYSDK_OFFSET(0x203FAF70)
+#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_CTOR_OFFSET UNITYSDK_OFFSET(0x212EEA90)
+#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_GETRESULT_OFFSET UNITYSDK_OFFSET(0x212F3120)
+#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0x212F3370)
+#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0x212F3470)
+#define CYSHARP_THREADING_TASKS_UNITASK_MEMOIZESOURCE_UNSAFEGETSTATUS_OFFSET UNITYSDK_OFFSET(0x212F35A0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_MemoizeSource_TypeDefinitionIndex = 39263;
+	inline static constexpr unsigned int UniTask_MemoizeSource_TypeDefinitionIndex = 39922;
 
 	class UniTask_MemoizeSource : public ::System::Object
 	{
 	public:
-		::System::Runtime::ExceptionServices::ExceptionDispatchInfo* exception; // 0x10
-		::Cysharp::Threading::Tasks::IUniTaskSource* source; // 0x18
+		::Cysharp::Threading::Tasks::IUniTaskSource* source; // 0x10
+		::System::Runtime::ExceptionServices::ExceptionDispatchInfo* exception; // 0x18
 		::Cysharp::Threading::Tasks::UniTaskStatus status; // 0x20
 		::System::Void _ctor(::Cysharp::Threading::Tasks::IUniTaskSource* a1)
 		{

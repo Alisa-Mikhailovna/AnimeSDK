@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvEntityModifyCameraRootTransform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NAOGNAHONKL_CTOR_OFFSET UNITYSDK_OFFSET(0xC32E4A0)
-#define NAOGNAHONKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC32E4D0)
+#define NAOGNAHONKL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB0ECB0)
+#define NAOGNAHONKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB0ECE0)
 
-inline static constexpr unsigned int NAOGNAHONKL_TypeDefinitionIndex = 53472;
+inline static constexpr unsigned int NAOGNAHONKL_TypeDefinitionIndex = 54585;
 
 	class NAOGNAHONKL
 	{

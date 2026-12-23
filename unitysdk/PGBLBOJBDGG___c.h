@@ -8,29 +8,29 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Func_1; }
 
-#define PGBLBOJBDGG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBAB970)
-#define PGBLBOJBDGG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBAB9B0)
-#define PGBLBOJBDGG___C___CTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1DBAB9C0)
-#define PGBLBOJBDGG___C___CTOR_B__23_1_OFFSET UNITYSDK_OFFSET(0x1DBAB9F0)
+#define PGBLBOJBDGG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA05D90)
+#define PGBLBOJBDGG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA05DD0)
+#define PGBLBOJBDGG___C___CTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1EA05DE0)
+#define PGBLBOJBDGG___C___CTOR_B__23_1_OFFSET UNITYSDK_OFFSET(0x1EA05E10)
 
-inline static constexpr unsigned int PGBLBOJBDGG___c_TypeDefinitionIndex = 43563;
+inline static constexpr unsigned int PGBLBOJBDGG___c_TypeDefinitionIndex = 44217;
 
 	class PGBLBOJBDGG___c : public ::System::Object
 	{
 	public:
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32AE0);
+		}
+
 		static ::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>** StaticGet___9__23_0()
 		{
-			return (::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BEF0);
+			return (::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32AE8);
 		}
 
 		static ::System::Func_1<::RPG::Client::LittleGame::ElfRestaurantGameEntity*>** StaticGet___9__23_1()
 		{
-			return (::System::Func_1<::RPG::Client::LittleGame::ElfRestaurantGameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BEF8);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BF00);
+			return (::System::Func_1<::RPG::Client::LittleGame::ElfRestaurantGameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32AF0);
 		}
 
 		static ::System::Void _cctor()

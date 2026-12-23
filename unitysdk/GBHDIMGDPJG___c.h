@@ -4,18 +4,18 @@
 class GBHDIMGDPJG;
 namespace System { class Object; }
 
-#define GBHDIMGDPJG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7196A0)
-#define GBHDIMGDPJG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7196E0)
-#define GBHDIMGDPJG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7196F0)
+#define GBHDIMGDPJG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205EB120)
+#define GBHDIMGDPJG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205EB160)
+#define GBHDIMGDPJG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x205EB170)
 
-inline static constexpr unsigned int GBHDIMGDPJG___c_TypeDefinitionIndex = 27921;
+inline static constexpr unsigned int GBHDIMGDPJG___c_TypeDefinitionIndex = 28639;
 
 	class GBHDIMGDPJG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x555F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61DF0);
 		}
 
 		static ::System::Void _cctor()

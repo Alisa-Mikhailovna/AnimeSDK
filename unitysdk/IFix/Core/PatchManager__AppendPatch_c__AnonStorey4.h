@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IFIX_CORE_PATCHMANAGER__APPENDPATCH_C__ANONSTOREY4_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB56A60)
-#define IFIX_CORE_PATCHMANAGER__APPENDPATCH_C__ANONSTOREY4___M__0_OFFSET UNITYSDK_OFFSET(0x1CB57690)
+#define IFIX_CORE_PATCHMANAGER__APPENDPATCH_C__ANONSTOREY4_CTOR_OFFSET UNITYSDK_OFFSET(0x1D971F90)
+#define IFIX_CORE_PATCHMANAGER__APPENDPATCH_C__ANONSTOREY4___M__0_OFFSET UNITYSDK_OFFSET(0x1D972D50)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int PatchManager__AppendPatch_c__AnonStorey4_TypeDefinitionIndex = 7118;
+	inline static constexpr unsigned int PatchManager__AppendPatch_c__AnonStorey4_TypeDefinitionIndex = 7131;
 
 	class PatchManager__AppendPatch_c__AnonStorey4 : public ::System::Object
 	{

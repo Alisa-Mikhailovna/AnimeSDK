@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartySimpleTalkData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRAINPARTYSIMPLETALKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE48290)
-#define RPG_GAMECORE_TRAINPARTYSIMPLETALKDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE48170)
+#define RPG_GAMECORE_TRAINPARTYSIMPLETALKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF20E0)
+#define RPG_GAMECORE_TRAINPARTYSIMPLETALKDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCF1FC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartySimpleTalkData_TypeDefinitionIndex = 22770;
+	inline static constexpr unsigned int TrainPartySimpleTalkData_TypeDefinitionIndex = 23417;
 
 	class TrainPartySimpleTalkData : public ::RPG::GameCore::JsonConfig
 	{

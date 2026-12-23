@@ -7,16 +7,16 @@ class BEIJCJFHANG;
 class FEIPLKMMIOI;
 namespace RPG::Client::FateRin::Card { class IFateRinHandbookCardTabViewModel; }
 
-#define EFONDDJNOEA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x148230B0)
-#define EFONDDJNOEA_CTOR_OFFSET UNITYSDK_OFFSET(0x14823000)
+#define EFONDDJNOEA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x162FC450)
+#define EFONDDJNOEA_CTOR_OFFSET UNITYSDK_OFFSET(0x162FC3A0)
 
-inline static constexpr unsigned int EFONDDJNOEA_TypeDefinitionIndex = 83967;
+inline static constexpr unsigned int EFONDDJNOEA_TypeDefinitionIndex = 85894;
 
 	class EFONDDJNOEA : public ::System::Object
 	{
 	public:
-		::BEIJCJFHANG* LBNAGLIGKIO; // 0x10
-		::FEIPLKMMIOI* DEEMJACOGII; // 0x18
+		::FEIPLKMMIOI* DEEMJACOGII; // 0x10
+		::BEIJCJFHANG* LBNAGLIGKIO; // 0x18
 		::System::Void _ctor(::BEIJCJFHANG* a1, ::FEIPLKMMIOI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::BEIJCJFHANG*, ::FEIPLKMMIOI*))((::PBYTE)hIl2Cpp + EFONDDJNOEA_CTOR_OFFSET))(this, a1, a2);

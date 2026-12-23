@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupInvisibleReason_TypeDefinitionIndex = 58307;
+	inline static constexpr unsigned int GroupInvisibleReason_TypeDefinitionIndex = 59439;
 
 	enum class GroupInvisibleReason : ::System::Int32
 	{

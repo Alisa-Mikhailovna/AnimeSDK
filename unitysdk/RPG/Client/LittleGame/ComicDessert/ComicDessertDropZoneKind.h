@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertDropZoneKind_TypeDefinitionIndex = 44728;
+	inline static constexpr unsigned int ComicDessertDropZoneKind_TypeDefinitionIndex = 45425;
 
 	enum class ComicDessertDropZoneKind : ::System::Int32
 	{

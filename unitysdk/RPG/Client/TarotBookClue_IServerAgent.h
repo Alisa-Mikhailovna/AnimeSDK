@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TarotBookClue_IServerAgent_TypeDefinitionIndex = 70003;
+	inline static constexpr unsigned int TarotBookClue_IServerAgent_TypeDefinitionIndex = 71205;
 
 	class TarotBookClue_IServerAgent
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchPhotographDragMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJJDCOODOAK_CTOR_OFFSET UNITYSDK_OFFSET(0xBA298F0)
-#define JJJDCOODOAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA29920)
+#define JJJDCOODOAK_CTOR_OFFSET UNITYSDK_OFFSET(0xC112320)
+#define JJJDCOODOAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC112350)
 
-inline static constexpr unsigned int JJJDCOODOAK_TypeDefinitionIndex = 54485;
+inline static constexpr unsigned int JJJDCOODOAK_TypeDefinitionIndex = 55614;
 
 	class JJJDCOODOAK
 	{

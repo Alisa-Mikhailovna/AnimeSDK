@@ -10,53 +10,53 @@ class POLMJOOOBNK;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define KMOKCHFNKAH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBDB7DC0)
-#define KMOKCHFNKAH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBDB7E00)
-#define KMOKCHFNKAH___C__ACTIVEEIDOLON_B__16_0_OFFSET UNITYSDK_OFFSET(0xBDB8280)
-#define KMOKCHFNKAH___C__ACTIVEEXEIDOLON_B__17_0_OFFSET UNITYSDK_OFFSET(0xBDB8290)
-#define KMOKCHFNKAH___C__LEVELUPAVATAR_B__7_0_OFFSET UNITYSDK_OFFSET(0xBDB7E10)
-#define KMOKCHFNKAH___C__PROMOTEAVATAR_B__10_0_OFFSET UNITYSDK_OFFSET(0xBDB8000)
-#define KMOKCHFNKAH___C__QUICKGROWAVATAR_B__11_0_OFFSET UNITYSDK_OFFSET(0xBDB8010)
-#define KMOKCHFNKAH___C__UNLOCKTRACENODE_B__15_0_OFFSET UNITYSDK_OFFSET(0xBDB8200)
+#define KMOKCHFNKAH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC4BF870)
+#define KMOKCHFNKAH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC4BF8B0)
+#define KMOKCHFNKAH___C__ACTIVEEIDOLON_B__16_0_OFFSET UNITYSDK_OFFSET(0xC4BFD30)
+#define KMOKCHFNKAH___C__ACTIVEEXEIDOLON_B__17_0_OFFSET UNITYSDK_OFFSET(0xC4BFD40)
+#define KMOKCHFNKAH___C__LEVELUPAVATAR_B__7_0_OFFSET UNITYSDK_OFFSET(0xC4BF8C0)
+#define KMOKCHFNKAH___C__PROMOTEAVATAR_B__10_0_OFFSET UNITYSDK_OFFSET(0xC4BFAB0)
+#define KMOKCHFNKAH___C__QUICKGROWAVATAR_B__11_0_OFFSET UNITYSDK_OFFSET(0xC4BFAC0)
+#define KMOKCHFNKAH___C__UNLOCKTRACENODE_B__15_0_OFFSET UNITYSDK_OFFSET(0xC4BFCB0)
 
-inline static constexpr unsigned int KMOKCHFNKAH___c_TypeDefinitionIndex = 64203;
+inline static constexpr unsigned int KMOKCHFNKAH___c_TypeDefinitionIndex = 65381;
 
 	class KMOKCHFNKAH___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::LFKNBJPPOGC*>** StaticGet___9__10_0()
-		{
-			return (::System::Action_1<::LFKNBJPPOGC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59790);
-		}
-
 		static ::System::Action_1<::DPBMNEMLMBI*>** StaticGet___9__7_0()
 		{
-			return (::System::Action_1<::DPBMNEMLMBI*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59798);
-		}
-
-		static ::System::Action_1<::GJNEHIMBFMC*>** StaticGet___9__16_0()
-		{
-			return (::System::Action_1<::GJNEHIMBFMC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x597A0);
-		}
-
-		static ::System::Action_1<::POLMJOOOBNK*>** StaticGet___9__15_0()
-		{
-			return (::System::Action_1<::POLMJOOOBNK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x597A8);
+			return (::System::Action_1<::DPBMNEMLMBI*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46A20);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x597B0);
-		}
-
-		static ::System::Action_1<::LPOLGDLAADM*>** StaticGet___9__17_0()
-		{
-			return (::System::Action_1<::LPOLGDLAADM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x597B8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46A28);
 		}
 
 		static ::System::Action_1<::PMEMIDKDAFG*>** StaticGet___9__11_0()
 		{
-			return (::System::Action_1<::PMEMIDKDAFG*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x597C0);
+			return (::System::Action_1<::PMEMIDKDAFG*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46A30);
+		}
+
+		static ::System::Action_1<::POLMJOOOBNK*>** StaticGet___9__15_0()
+		{
+			return (::System::Action_1<::POLMJOOOBNK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46A38);
+		}
+
+		static ::System::Action_1<::LFKNBJPPOGC*>** StaticGet___9__10_0()
+		{
+			return (::System::Action_1<::LFKNBJPPOGC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46A40);
+		}
+
+		static ::System::Action_1<::LPOLGDLAADM*>** StaticGet___9__17_0()
+		{
+			return (::System::Action_1<::LPOLGDLAADM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46A48);
+		}
+
+		static ::System::Action_1<::GJNEHIMBFMC*>** StaticGet___9__16_0()
+		{
+			return (::System::Action_1<::GJNEHIMBFMC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46A50);
 		}
 
 		static ::System::Void _cctor()

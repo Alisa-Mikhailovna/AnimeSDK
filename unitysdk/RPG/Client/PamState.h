@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PamState_TypeDefinitionIndex = 68365;
+	inline static constexpr unsigned int PamState_TypeDefinitionIndex = 69557;
 
 	enum class PamState : ::System::Int32
 	{

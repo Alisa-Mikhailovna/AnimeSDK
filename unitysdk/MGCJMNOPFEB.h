@@ -5,18 +5,18 @@ class MGCJMNOPFEB;
 namespace RPG::Client::LittleGame::CakeRace { class CakeRaceCatMonoView; }
 namespace System { class String; }
 
-#define MGCJMNOPFEB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC1C9260)
-#define MGCJMNOPFEB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C9430)
-#define MGCJMNOPFEB_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xC1C93C0)
-#define MGCJMNOPFEB_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC1C92F0)
+#define MGCJMNOPFEB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC94DA30)
+#define MGCJMNOPFEB_CTOR_OFFSET UNITYSDK_OFFSET(0xC94DC00)
+#define MGCJMNOPFEB_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xC94DB90)
+#define MGCJMNOPFEB_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC94DAC0)
 
-inline static constexpr unsigned int MGCJMNOPFEB_TypeDefinitionIndex = 80913;
+inline static constexpr unsigned int MGCJMNOPFEB_TypeDefinitionIndex = 82494;
 
 	class MGCJMNOPFEB : public ::AJHHFMBOCEN
 	{
 	public:
-		::RPG::Client::LittleGame::CakeRace::CakeRaceCatMonoView* FOIJHDEGJMM; // 0x20
-		::System::String* GLGOFGALBHP; // 0x28
+		::System::String* GLGOFGALBHP; // 0x20
+		::RPG::Client::LittleGame::CakeRace::CakeRaceCatMonoView* FOIJHDEGJMM; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MGCJMNOPFEB_CTOR_OFFSET))(this);

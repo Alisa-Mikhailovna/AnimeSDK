@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StartWindowStage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MFOCLABNFGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C23E0)
-#define MFOCLABNFGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1C2410)
+#define MFOCLABNFGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC9463B0)
+#define MFOCLABNFGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9463E0)
 
-inline static constexpr unsigned int MFOCLABNFGE_TypeDefinitionIndex = 54048;
+inline static constexpr unsigned int MFOCLABNFGE_TypeDefinitionIndex = 55177;
 
 	class MFOCLABNFGE
 	{

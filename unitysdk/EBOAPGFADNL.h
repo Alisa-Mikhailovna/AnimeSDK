@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define EBOAPGFADNL_PEFLJDOKOIL_OFFSET UNITYSDK_OFFSET(0x3E957B0)
+#define EBOAPGFADNL_PEFLJDOKOIL_OFFSET UNITYSDK_OFFSET(0x3EE3500)
 
-inline static constexpr unsigned int EBOAPGFADNL_TypeDefinitionIndex = 6285;
+inline static constexpr unsigned int EBOAPGFADNL_TypeDefinitionIndex = 6298;
 
 	struct alignas(4) EBOAPGFADNL
 	{

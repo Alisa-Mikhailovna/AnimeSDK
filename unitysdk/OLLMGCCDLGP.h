@@ -4,21 +4,21 @@
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 namespace System { class String; }
 
-#define OLLMGCCDLGP_CTOR_OFFSET UNITYSDK_OFFSET(0xC80D760)
-#define OLLMGCCDLGP_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC80D610)
-#define OLLMGCCDLGP_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC80D650)
-#define OLLMGCCDLGP_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC80D3C0)
-#define OLLMGCCDLGP_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xC80D3D0)
+#define OLLMGCCDLGP_CTOR_OFFSET UNITYSDK_OFFSET(0xD00A2F0)
+#define OLLMGCCDLGP_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xD00A1A0)
+#define OLLMGCCDLGP_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xD00A1E0)
+#define OLLMGCCDLGP_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xD009F50)
+#define OLLMGCCDLGP_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xD009F60)
 
-inline static constexpr unsigned int OLLMGCCDLGP_TypeDefinitionIndex = 57318;
+inline static constexpr unsigned int OLLMGCCDLGP_TypeDefinitionIndex = 58448;
 
 	class OLLMGCCDLGP : public ::DBGDNLLDPFI
 	{
 	public:
-		::System::String* MCLLALGABAB; // 0x10
-		::System::String* GDCCJFKJGPD; // 0x18
-		::System::Int32 KBAPBCNJHDB; // 0x20
-		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x24
+		::System::String* GDCCJFKJGPD; // 0x10
+		::System::String* MCLLALGABAB; // 0x18
+		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x20
+		::System::Int32 KBAPBCNJHDB; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OLLMGCCDLGP_CTOR_OFFSET))(this);

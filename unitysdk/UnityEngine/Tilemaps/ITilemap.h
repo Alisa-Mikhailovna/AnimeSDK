@@ -5,13 +5,13 @@
 namespace UnityEngine::Tilemaps { class ITilemap; }
 namespace UnityEngine::Tilemaps { class Tilemap; }
 
-#define UNITYENGINE_TILEMAPS_ITILEMAP_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x207596D0)
-#define UNITYENGINE_TILEMAPS_ITILEMAP_CTOR_OFFSET UNITYSDK_OFFSET(0x20759670)
-#define UNITYENGINE_TILEMAPS_ITILEMAP_REFRESHTILE_OFFSET UNITYSDK_OFFSET(0x20759680)
+#define UNITYENGINE_TILEMAPS_ITILEMAP_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x21650510)
+#define UNITYENGINE_TILEMAPS_ITILEMAP_CTOR_OFFSET UNITYSDK_OFFSET(0x216504B0)
+#define UNITYENGINE_TILEMAPS_ITILEMAP_REFRESHTILE_OFFSET UNITYSDK_OFFSET(0x216504C0)
 
 namespace UnityEngine::Tilemaps
 {
-	inline static constexpr unsigned int ITilemap_TypeDefinitionIndex = 5862;
+	inline static constexpr unsigned int ITilemap_TypeDefinitionIndex = 5875;
 
 	class ITilemap : public ::System::Object
 	{

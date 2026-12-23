@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareParamValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGIELMEPJJL_CTOR_OFFSET UNITYSDK_OFFSET(0xD637600)
-#define CGIELMEPJJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD637630)
+#define CGIELMEPJJL_CTOR_OFFSET UNITYSDK_OFFSET(0xE02A2E0)
+#define CGIELMEPJJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE02A310)
 
-inline static constexpr unsigned int CGIELMEPJJL_TypeDefinitionIndex = 55720;
+inline static constexpr unsigned int CGIELMEPJJL_TypeDefinitionIndex = 56849;
 
 	class CGIELMEPJJL
 	{

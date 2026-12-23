@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelSDK_LogLevel_TypeDefinitionIndex = 47575;
+	inline static constexpr unsigned int HoYoChannelSDK_LogLevel_TypeDefinitionIndex = 48406;
 
 	enum class HoYoChannelSDK_LogLevel : ::System::Int32
 	{

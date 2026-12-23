@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FailedType_TypeDefinitionIndex = 60816;
+	inline static constexpr unsigned int FailedType_TypeDefinitionIndex = 61953;
 
 	enum class FailedType : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 namespace ScenenLightManager { class BaseComponentExportData; }
 namespace ScenenLightManager { class EngineLight_ExportData; }
 
-#define SCENENLIGHTMANAGER_ENGINELIGHT_SCENELIGHTEXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4825E0)
-#define SCENENLIGHTMANAGER_ENGINELIGHT_SCENELIGHTEXPORTDATA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0xF4825D0)
+#define SCENENLIGHTMANAGER_ENGINELIGHT_SCENELIGHTEXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE56DE0)
+#define SCENENLIGHTMANAGER_ENGINELIGHT_SCENELIGHTEXPORTDATA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0xFE56DD0)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int EngineLight_SceneLightExportData_TypeDefinitionIndex = 50132;
+	inline static constexpr unsigned int EngineLight_SceneLightExportData_TypeDefinitionIndex = 50989;
 
 	class EngineLight_SceneLightExportData : public ::ScenenLightManager::BaseSceneLightExportData
 	{

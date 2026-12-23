@@ -111,83 +111,84 @@ namespace UnityEngine::Rendering
 		::System::Int32 ClearBackgroundDepthMaterial; // 0x184
 		::System::Int32 VolumetricLightMaterial; // 0x188
 		::System::Int32 VolumetricFogShadowLightingMaterial; // 0x18C
-		::System::Int32 HairDummyMaterial; // 0x190
-		::System::Int32 VolumetricFogCS; // 0x194
-		::System::Int32 SSAOCS; // 0x198
-		::System::Int32 LightCullingCS; // 0x19C
-		::System::Int32 GrassGPUDrivenCS; // 0x1A0
-		::System::Int32 DeformationMaterial; // 0x1A4
-		::System::Int32 DeformationCS; // 0x1A8
-		::System::Int32 FluidSimulation2DCS; // 0x1AC
-		::System::Int32 AdaptiveTessellationCS; // 0x1B0
-		::System::Int32 ShadowmapCompressCS; // 0x1B4
-		::System::Int32 ShadowmapDecompressCS; // 0x1B8
-		::System::Int32 ShadowmapDecompressPS; // 0x1BC
-		::System::Int32 ShadowFilterCS; // 0x1C0
-		::System::Int32 HiZCS; // 0x1C4
-		::System::Int32 DecalMaterial; // 0x1C8
-		::System::Int32 FrameCapturePPCS; // 0x1CC
-		::System::Int32 InstancedItemCullCS; // 0x1D0
-		::System::Int32 InstancedItemCullClusterCS; // 0x1D4
-		::System::Int32 FogEmissionBakeVolumeInjectMaterial; // 0x1D8
-		::System::Int32 GlobalSDFUpdateCS; // 0x1DC
-		::System::Int32 IrradianceCacheMaterial; // 0x1E0
-		::System::Int32 SSGIMaterial; // 0x1E4
-		::System::Int32 GPUSceneCS; // 0x1E8
-		::System::Int32 GPUSceneUpdateCS; // 0x1EC
-		::System::Int32 GeometryShadowMaterial; // 0x1F0
-		::System::Int32 OcclusionQueryMaterial; // 0x1F4
-		::System::Int32 SSGICS; // 0x1F8
-		::System::Int32 GPUParticlesManagementCS; // 0x1FC
+		::System::Int32 VolumetricFogCS; // 0x190
+		::System::Int32 SSAOCS; // 0x194
+		::System::Int32 LightCullingCS; // 0x198
+		::System::Int32 GrassGPUDrivenCS; // 0x19C
+		::System::Int32 DeformationMaterial; // 0x1A0
+		::System::Int32 DeformationCS; // 0x1A4
+		::System::Int32 FluidSimulation2DCS; // 0x1A8
+		::System::Int32 AdaptiveTessellationCS; // 0x1AC
+		::System::Int32 ShadowmapCompressCS; // 0x1B0
+		::System::Int32 ShadowmapDecompressCS; // 0x1B4
+		::System::Int32 ShadowmapDecompressPS; // 0x1B8
+		::System::Int32 ShadowFilterCS; // 0x1BC
+		::System::Int32 HiZCS; // 0x1C0
+		::System::Int32 DecalMaterial; // 0x1C4
+		::System::Int32 FrameCapturePPCS; // 0x1C8
+		::System::Int32 InstancedItemCullCS; // 0x1CC
+		::System::Int32 InstancedItemCullClusterCS; // 0x1D0
+		::System::Int32 FogEmissionBakeVolumeInjectMaterial; // 0x1D4
+		::System::Int32 GlobalSDFUpdateCS; // 0x1D8
+		::System::Int32 IrradianceCacheMaterial; // 0x1DC
+		::System::Int32 SSGIMaterial; // 0x1E0
+		::System::Int32 GPUSceneCS; // 0x1E4
+		::System::Int32 GPUSceneUpdateCS; // 0x1E8
+		::System::Int32 GeometryShadowMaterial; // 0x1EC
+		::System::Int32 OcclusionQueryMaterial; // 0x1F0
+		::System::Int32 SSGICS; // 0x1F4
+		::System::Int32 GPUParticlesManagementCS; // 0x1F8
+		::System::Int32 GPUParticlesSortingCS; // 0x1FC
 		::System::Int32 BatchAnimationCS; // 0x200
 		::System::Int32 SDFTraceEmitterUtilsCS; // 0x204
 		::System::Int32 SDFTraceSSRFilterCS; // 0x208
 		::System::Int32 SDFTraceBVHCS; // 0x20C
 		::System::Int32 SDFTraceSDFTracingCS; // 0x210
 		::System::Int32 SDFTraceRelightingCS; // 0x214
-		::System::Int32 PipelineValidation; // 0x218
-		::System::Int32 AOJitterTex; // 0x21C
-		::System::Int32 LtcTex1; // 0x220
-		::System::Int32 LtcTex2; // 0x224
-		::System::Int32 LtcTex3; // 0x228
-		::System::Int32 DeformationNoiseTex; // 0x22C
-		::System::Int32 SMAAAreaTexture; // 0x230
-		::System::Int32 SMAASearchTexture; // 0x234
-		::System::Int32 BlueNoiseTex3D; // 0x238
-		::System::Int32 zWritePropId; // 0x23C
-		::System::Int32 hasDepthFetchPropId; // 0x240
-		::UnityEngine::Rendering::AOSetting aoSetting; // 0x244
-		::UnityEngine::Rendering::TAASettings taaSettings; // 0x280
-		::UnityEngine::Rendering::UIBlurSettings uiBlurSettings; // 0x298
-		::UnityEngine::Rendering::OffScreenUISettings offScreenUISettings; // 0x374
-		::UnityEngine::Rendering::SSRSettings ssrSettings; // 0x38C
-		::UnityEngine::Rendering::SSGISettings ssgiSettings; // 0x3C0
-		::UnityEngine::Rendering::WaterSettings waterSettings; // 0x420
-		::UnityEngine::Rendering::VolumetricCloudSettings volumetricCloudSettings; // 0x438
-		::UnityEngine::Rendering::VolumetricFogSettings volumetricFogSettings; // 0x450
-		::UnityEngine::Rendering::VolumetricCloudSphereSettings volumetricCloudSphereSettings; // 0x510
-		::UnityEngine::Rendering::VolumetricLightSettings volumetricLightSettings; // 0x524
-		::UnityEngine::Rendering::GlobalSDFSettings globalSDFSettings; // 0x534
-		::UnityEngine::Rendering::AmbientVolumneData ambientData; // 0x540
-		::UnityEngine::Rendering::ClusterLightingSettings clusterSettings; // 0x5B0
-		::UnityEngine::Rendering::VoxelIrradianceCacheSettings voxelIrradianceCacheSettings; // 0x5D0
-		::UnityEngine::Rendering::AdaptiveTessellationSettings adaptiveTessellationSettings; // 0x5E0
-		::UnityEngine::Rendering::AstraFXSettings astraFXSettings; // 0x5EC
-		::System::Byte _padding2[0x2];
-		::UnityEngine::Rendering::DLSSData dlssData; // 0x5F0
-		::UnityEngine::Rendering::DepthCopyFlag forwardDepthCopyFlag; // 0x620
-		::System::Int32 minInstanceCountAsyncFill; // 0x624
-		::System::Single geometryShadowFadeRatio; // 0x628
-		::System::Int32 geometryShadowQuality; // 0x62C
-		::System::Byte defaultSplitScreenStencilMask; // 0x630
-		::System::Boolean enableMetalVrr; // 0x631
-		::System::Boolean shouldSkipDrawWhenLoading; // 0x632
+		::System::Int32 EnvWindZoneSimCS; // 0x218
+		::System::Int32 PipelineValidation; // 0x21C
+		::System::Int32 AOJitterTex; // 0x220
+		::System::Int32 LtcTex1; // 0x224
+		::System::Int32 LtcTex2; // 0x228
+		::System::Int32 LtcTex3; // 0x22C
+		::System::Int32 DeformationNoiseTex; // 0x230
+		::System::Int32 SMAAAreaTexture; // 0x234
+		::System::Int32 SMAASearchTexture; // 0x238
+		::System::Int32 BlueNoiseTex3D; // 0x23C
+		::System::Int32 zWritePropId; // 0x240
+		::System::Int32 hasDepthFetchPropId; // 0x244
+		::UnityEngine::Rendering::AOSetting aoSetting; // 0x248
+		::UnityEngine::Rendering::TAASettings taaSettings; // 0x284
+		::UnityEngine::Rendering::UIBlurSettings uiBlurSettings; // 0x29C
+		::UnityEngine::Rendering::OffScreenUISettings offScreenUISettings; // 0x378
+		::UnityEngine::Rendering::SSRSettings ssrSettings; // 0x390
+		::UnityEngine::Rendering::SSGISettings ssgiSettings; // 0x3C4
+		::UnityEngine::Rendering::WaterSettings waterSettings; // 0x424
+		::UnityEngine::Rendering::VolumetricCloudSettings volumetricCloudSettings; // 0x43C
+		::UnityEngine::Rendering::VolumetricFogSettings volumetricFogSettings; // 0x454
+		::UnityEngine::Rendering::VolumetricCloudSphereSettings volumetricCloudSphereSettings; // 0x514
+		::UnityEngine::Rendering::VolumetricLightSettings volumetricLightSettings; // 0x528
+		::UnityEngine::Rendering::GlobalSDFSettings globalSDFSettings; // 0x538
+		::UnityEngine::Rendering::AmbientVolumneData ambientData; // 0x544
+		::UnityEngine::Rendering::ClusterLightingSettings clusterSettings; // 0x5B4
+		::UnityEngine::Rendering::VoxelIrradianceCacheSettings voxelIrradianceCacheSettings; // 0x5D4
+		::UnityEngine::Rendering::AdaptiveTessellationSettings adaptiveTessellationSettings; // 0x5E4
+		::UnityEngine::Rendering::AstraFXSettings astraFXSettings; // 0x5F0
+		::System::Byte _padding2[0x6];
+		::UnityEngine::Rendering::DLSSData dlssData; // 0x5F8
+		::UnityEngine::Rendering::DepthCopyFlag forwardDepthCopyFlag; // 0x628
+		::System::Int32 minInstanceCountAsyncFill; // 0x62C
+		::System::Single geometryShadowFadeRatio; // 0x630
+		::System::Int32 geometryShadowQuality; // 0x634
+		::System::Byte defaultSplitScreenStencilMask; // 0x638
+		::System::Boolean enableMetalVrr; // 0x639
+		::System::Boolean shouldSkipDrawWhenLoading; // 0x63A
 		::System::Byte _padding3[0x1];
-		::System::Int32 skipFrameDelay; // 0x634
-		::System::Int32 particleTrailSmoothness; // 0x638
+		::System::Int32 skipFrameDelay; // 0x63C
+		::System::Int32 particleTrailSmoothness; // 0x640
 		::System::Byte _padding4[0x4];
-		::System::UInt64 _Flag; // 0x640
-		::System::UInt32 _GPUDrivenFlag; // 0x648
-		::System::UInt32 _PlatformFlag; // 0x64C
+		::System::UInt64 _Flag; // 0x648
+		::System::UInt32 _GPUDrivenFlag; // 0x650
+		::System::UInt32 _PlatformFlag; // 0x654
 	};
 }

@@ -4,16 +4,16 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_AttackEffect_Cutin; }
 
-#define FPFGMNODBEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7A9290)
-#define FPFGMNODBEK_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D7A92A0)
+#define FPFGMNODBEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5EC380)
+#define FPFGMNODBEK_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E5EC390)
 
-inline static constexpr unsigned int FPFGMNODBEK_TypeDefinitionIndex = 37234;
+inline static constexpr unsigned int FPFGMNODBEK_TypeDefinitionIndex = 37894;
 
 	class FPFGMNODBEK : public ::AJBKGPOEBFG
 	{
 	public:
-		::RPG::GameCore::DiceCombatTaskConfig_AttackEffect_Cutin* IGHAHBNLIJA; // 0x18
-		::EHMBINMCDGN* EEFMDEHLLFI; // 0x20
+		::EHMBINMCDGN* EEFMDEHLLFI; // 0x18
+		::RPG::GameCore::DiceCombatTaskConfig_AttackEffect_Cutin* IGHAHBNLIJA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::DiceCombatTaskConfig_AttackEffect_Cutin* a1, ::EHMBINMCDGN* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatTaskConfig_AttackEffect_Cutin*, ::EHMBINMCDGN*))((::PBYTE)hIl2Cpp + FPFGMNODBEK_CTOR_OFFSET))(this, a1, a2);

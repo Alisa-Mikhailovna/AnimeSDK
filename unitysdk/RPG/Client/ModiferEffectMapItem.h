@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_MODIFEREFFECTMAPITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BA770)
+#define RPG_CLIENT_MODIFEREFFECTMAPITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEB6D530)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ModiferEffectMapItem_TypeDefinitionIndex = 72095;
+	inline static constexpr unsigned int ModiferEffectMapItem_TypeDefinitionIndex = 73308;
 
 	class ModiferEffectMapItem : public ::System::Object
 	{

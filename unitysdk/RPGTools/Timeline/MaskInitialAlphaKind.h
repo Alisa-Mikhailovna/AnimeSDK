@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int MaskInitialAlphaKind_TypeDefinitionIndex = 49347;
+	inline static constexpr unsigned int MaskInitialAlphaKind_TypeDefinitionIndex = 50207;
 
 	enum class MaskInitialAlphaKind : ::System::Int32
 	{

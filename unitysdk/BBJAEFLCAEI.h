@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Matrix4x4.h"
 
-#define BBJAEFLCAEI_CTOR_OFFSET UNITYSDK_OFFSET(0x16D131D0)
-#define BBJAEFLCAEI_NJJIFIKEPGM_OFFSET UNITYSDK_OFFSET(0x16D13150)
+#define BBJAEFLCAEI_CTOR_OFFSET UNITYSDK_OFFSET(0x17970A40)
+#define BBJAEFLCAEI_NJJIFIKEPGM_OFFSET UNITYSDK_OFFSET(0x179709C0)
 
-inline static constexpr unsigned int BBJAEFLCAEI_TypeDefinitionIndex = 75873;
+inline static constexpr unsigned int BBJAEFLCAEI_TypeDefinitionIndex = 77105;
 
 	class BBJAEFLCAEI : public ::System::Object
 	{

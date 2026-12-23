@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KOMPACOCACJ_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E2B92C0)
-#define KOMPACOCACJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2B9840)
-#define KOMPACOCACJ_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E2B9430)
-#define KOMPACOCACJ_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E2B8D70)
-#define KOMPACOCACJ_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E2B9000)
-#define KOMPACOCACJ_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E2B94D0)
-#define KOMPACOCACJ_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E2B9520)
-#define KOMPACOCACJ_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E2B9300)
-#define KOMPACOCACJ_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E2B8FA0)
-#define KOMPACOCACJ_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E2B9170)
-#define KOMPACOCACJ_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E2B9390)
-#define KOMPACOCACJ_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E2B8CF0)
+#define KOMPACOCACJ_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F149550)
+#define KOMPACOCACJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F149AD0)
+#define KOMPACOCACJ_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1496C0)
+#define KOMPACOCACJ_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F149000)
+#define KOMPACOCACJ_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F149290)
+#define KOMPACOCACJ_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F149760)
+#define KOMPACOCACJ_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1497B0)
+#define KOMPACOCACJ_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F149590)
+#define KOMPACOCACJ_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F149230)
+#define KOMPACOCACJ_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F149400)
+#define KOMPACOCACJ_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F149620)
+#define KOMPACOCACJ_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F148F80)
 
-inline static constexpr unsigned int KOMPACOCACJ_TypeDefinitionIndex = 14359;
+inline static constexpr unsigned int KOMPACOCACJ_TypeDefinitionIndex = 14725;
 
 	class KOMPACOCACJ : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonsterGuidePhaseConfigRow*>** StaticGet_EHNHPCGDOIO()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonsterGuidePhaseConfigRow*>**)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0x31250);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0x3CBC0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0x31258);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0x3CBC8);
 		}
 
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonsterGuidePhaseConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0x31260);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonsterGuidePhaseConfigRow*>**)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0x3CBD0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0xA680);
+			return (::System::Boolean*)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0xE220);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0xA681);
+			return (::System::Byte*)UnitySDK::FromName("", "KOMPACOCACJ")->GetStaticField(0xE221);
 		}
 
 		static ::System::Void _cctor()

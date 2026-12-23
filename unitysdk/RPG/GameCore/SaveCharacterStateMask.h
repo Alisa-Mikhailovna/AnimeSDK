@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SaveCharacterStateMask_TypeDefinitionIndex = 25124;
+	inline static constexpr unsigned int SaveCharacterStateMask_TypeDefinitionIndex = 25781;
 
 	enum class SaveCharacterStateMask : ::System::UInt32
 	{

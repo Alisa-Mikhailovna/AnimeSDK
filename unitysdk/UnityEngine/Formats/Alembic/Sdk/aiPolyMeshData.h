@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int aiPolyMeshData_TypeDefinitionIndex = 46841;
+	inline static constexpr unsigned int aiPolyMeshData_TypeDefinitionIndex = 47669;
 
 	struct alignas(8) aiPolyMeshData
 	{

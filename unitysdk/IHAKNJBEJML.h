@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEmoGraphAlwaysEvaluate; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IHAKNJBEJML_CTOR_OFFSET UNITYSDK_OFFSET(0x173C8BD0)
-#define IHAKNJBEJML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173C8C00)
+#define IHAKNJBEJML_CTOR_OFFSET UNITYSDK_OFFSET(0xBD7FF90)
+#define IHAKNJBEJML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD7FFC0)
 
-inline static constexpr unsigned int IHAKNJBEJML_TypeDefinitionIndex = 57095;
+inline static constexpr unsigned int IHAKNJBEJML_TypeDefinitionIndex = 58225;
 
 	class IHAKNJBEJML
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BAPartVariantRes_LoadState_TypeDefinitionIndex = 71481;
+	inline static constexpr unsigned int BAPartVariantRes_LoadState_TypeDefinitionIndex = 72687;
 
 	enum class BAPartVariantRes_LoadState : ::System::Int32
 	{

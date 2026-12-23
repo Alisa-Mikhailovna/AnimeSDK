@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define HCKKJKBKCBD_CTOR_OFFSET UNITYSDK_OFFSET(0x16B63AB0)
+#define HCKKJKBKCBD_CTOR_OFFSET UNITYSDK_OFFSET(0x176CDB50)
 
-inline static constexpr unsigned int HCKKJKBKCBD_TypeDefinitionIndex = 76163;
+inline static constexpr unsigned int HCKKJKBKCBD_TypeDefinitionIndex = 77395;
 
 	class HCKKJKBKCBD
 	{

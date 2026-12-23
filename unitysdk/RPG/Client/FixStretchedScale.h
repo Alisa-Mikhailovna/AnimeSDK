@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_FIXSTRETCHEDSCALE_CTOR_OFFSET UNITYSDK_OFFSET(0xD9C84D0)
-#define RPG_CLIENT_FIXSTRETCHEDSCALE_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xD9C8480)
+#define RPG_CLIENT_FIXSTRETCHEDSCALE_CTOR_OFFSET UNITYSDK_OFFSET(0xE352CD0)
+#define RPG_CLIENT_FIXSTRETCHEDSCALE_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE352C80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FixStretchedScale_TypeDefinitionIndex = 72578;
+	inline static constexpr unsigned int FixStretchedScale_TypeDefinitionIndex = 73793;
 
 	class FixStretchedScale
 	{

@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_SPRINGBONECOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEBAEB50)
-#define RPG_CLIENT_SPRINGBONECOMMONCONFIG_GET_NAMEHASH_OFFSET UNITYSDK_OFFSET(0xEBAEB30)
-#define RPG_CLIENT_SPRINGBONECOMMONCONFIG_SET_NAMEHASH_OFFSET UNITYSDK_OFFSET(0xEBAEB40)
+#define RPG_CLIENT_SPRINGBONECOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF524330)
+#define RPG_CLIENT_SPRINGBONECOMMONCONFIG_GET_NAMEHASH_OFFSET UNITYSDK_OFFSET(0xF524310)
+#define RPG_CLIENT_SPRINGBONECOMMONCONFIG_SET_NAMEHASH_OFFSET UNITYSDK_OFFSET(0xF524320)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SpringBoneCommonConfig_TypeDefinitionIndex = 61346;
+	inline static constexpr unsigned int SpringBoneCommonConfig_TypeDefinitionIndex = 62483;
 
 	class SpringBoneCommonConfig : public ::UnityEngine::ScriptableObject
 	{

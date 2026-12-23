@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/GameCore/StageInvasionMonsterState.h"
 #include "unitysdk/RPG/GameCore/StageInvasionMonsterUIStyle.h"
 
-#define RPG_GAMECORE_STAGEINVASIONMONSTERUIDATA_ISVALID_OFFSET UNITYSDK_OFFSET(0x1038A0)
+#define RPG_GAMECORE_STAGEINVASIONMONSTERUIDATA_ISVALID_OFFSET UNITYSDK_OFFSET(0x109770)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageInvasionMonsterUIData_TypeDefinitionIndex = 57392;
+	inline static constexpr unsigned int StageInvasionMonsterUIData_TypeDefinitionIndex = 58522;
 
 	struct alignas(4) StageInvasionMonsterUIData
 	{

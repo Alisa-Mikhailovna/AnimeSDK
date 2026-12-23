@@ -6,28 +6,28 @@ namespace UnityEngine { class Light; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CUSTOMRP_SHAREDOBJECT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE1FDE0)
+#define RPG_CUSTOMRP_SHAREDOBJECT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC87940)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int SharedObject_TypeDefinitionIndex = 38818;
+	inline static constexpr unsigned int SharedObject_TypeDefinitionIndex = 39477;
 
 	class SharedObject : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::UnityEngine::Material*>** StaticGet_TmpMats()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Material*>**)UnitySDK::FromName("RPG.CustomRP", "SharedObject")->GetStaticField(0x264C0);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Material*>**)UnitySDK::FromName("RPG.CustomRP", "SharedObject")->GetStaticField(0x70F0);
 		}
 
 		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet_TmpRenders()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG.CustomRP", "SharedObject")->GetStaticField(0x264C8);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("RPG.CustomRP", "SharedObject")->GetStaticField(0x70F8);
 		}
 
 		static ::System::Collections::Generic::List_1<::UnityEngine::Light*>** StaticGet_TmpLights()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Light*>**)UnitySDK::FromName("RPG.CustomRP", "SharedObject")->GetStaticField(0x264D0);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Light*>**)UnitySDK::FromName("RPG.CustomRP", "SharedObject")->GetStaticField(0x7100);
 		}
 
 		static ::System::Void _cctor()

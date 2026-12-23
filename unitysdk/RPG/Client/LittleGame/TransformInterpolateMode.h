@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TransformInterpolateMode_TypeDefinitionIndex = 78875;
+	inline static constexpr unsigned int TransformInterpolateMode_TypeDefinitionIndex = 80120;
 
 	enum class TransformInterpolateMode : ::System::Int32
 	{

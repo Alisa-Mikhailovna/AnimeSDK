@@ -7,10 +7,10 @@ class IJFIHJJPHNA;
 namespace RPG::GameCore { class DiceCombatDiceSelectorConfig_Union; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KIEPGODFCPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8911D0)
-#define KIEPGODFCPG_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1D8911E0)
+#define KIEPGODFCPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6D4620)
+#define KIEPGODFCPG_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1E6D4630)
 
-inline static constexpr unsigned int KIEPGODFCPG_TypeDefinitionIndex = 37314;
+inline static constexpr unsigned int KIEPGODFCPG_TypeDefinitionIndex = 37974;
 
 	class KIEPGODFCPG : public ::IFNMPBPNBIF
 	{

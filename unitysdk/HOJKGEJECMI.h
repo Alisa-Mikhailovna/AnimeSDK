@@ -3,10 +3,10 @@
 class GJPIDDDMDDK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOJKGEJECMI_CTOR_OFFSET UNITYSDK_OFFSET(0x16D5BF00)
-#define HOJKGEJECMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D5BF30)
+#define HOJKGEJECMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1789D0C0)
+#define HOJKGEJECMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1789D0F0)
 
-inline static constexpr unsigned int HOJKGEJECMI_TypeDefinitionIndex = 56305;
+inline static constexpr unsigned int HOJKGEJECMI_TypeDefinitionIndex = 57434;
 
 	class HOJKGEJECMI
 	{

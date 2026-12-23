@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChronicleCustomShowCondition; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHRONICLECUSTOMSHOWCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C2510)
-#define RPG_GAMECORE_CHRONICLECUSTOMSHOWCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7C2400)
+#define RPG_GAMECORE_CHRONICLECUSTOMSHOWCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F670EF0)
+#define RPG_GAMECORE_CHRONICLECUSTOMSHOWCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F670DE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChronicleCustomShowCondition_TypeDefinitionIndex = 19163;
+	inline static constexpr unsigned int ChronicleCustomShowCondition_TypeDefinitionIndex = 19784;
 
 	class ChronicleCustomShowCondition : public ::RPG::GameCore::JsonConfig
 	{

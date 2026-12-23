@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapPartToOwner; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JGFLBNBDPLI_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B3AF0)
-#define JGFLBNBDPLI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xB9B3B10)
+#define JGFLBNBDPLI_CTOR_OFFSET UNITYSDK_OFFSET(0xC097E30)
+#define JGFLBNBDPLI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC097E50)
 
-inline static constexpr unsigned int JGFLBNBDPLI_TypeDefinitionIndex = 60467;
+inline static constexpr unsigned int JGFLBNBDPLI_TypeDefinitionIndex = 61603;
 
 	class JGFLBNBDPLI
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitLastKillFinish; }
 
-#define GAJMCFJOMPF_CTOR_OFFSET UNITYSDK_OFFSET(0x16871C60)
-#define GAJMCFJOMPF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16871C70)
-#define GAJMCFJOMPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16871CB0)
-#define GAJMCFJOMPF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16871D50)
-#define GAJMCFJOMPF_TICK_OFFSET UNITYSDK_OFFSET(0x16871DA0)
+#define GAJMCFJOMPF_CTOR_OFFSET UNITYSDK_OFFSET(0x173716E0)
+#define GAJMCFJOMPF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x173716F0)
+#define GAJMCFJOMPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17371730)
+#define GAJMCFJOMPF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x173717D0)
+#define GAJMCFJOMPF_TICK_OFFSET UNITYSDK_OFFSET(0x17371820)
 
-inline static constexpr unsigned int GAJMCFJOMPF_TypeDefinitionIndex = 60173;
+inline static constexpr unsigned int GAJMCFJOMPF_TypeDefinitionIndex = 61309;
 
 	class GAJMCFJOMPF : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::WaitLastKillFinish* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::WaitLastKillFinish* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitLastKillFinish* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WaitLastKillFinish*))((::PBYTE)hIl2Cpp + GAJMCFJOMPF_CTOR_OFFSET))(this, a1, a2);

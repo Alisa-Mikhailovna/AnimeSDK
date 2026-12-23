@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropDayOfWeekActionParamObject; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPDAYOFWEEKACTIONPARAMOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB62200)
-#define RPG_GAMECORE_PROPDAYOFWEEKACTIONPARAMOBJECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB61FD0)
+#define RPG_GAMECORE_PROPDAYOFWEEKACTIONPARAMOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA39EE0)
+#define RPG_GAMECORE_PROPDAYOFWEEKACTIONPARAMOBJECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA39CB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropDayOfWeekActionParamObject_TypeDefinitionIndex = 22480;
+	inline static constexpr unsigned int PropDayOfWeekActionParamObject_TypeDefinitionIndex = 23127;
 
 	class PropDayOfWeekActionParamObject : public ::RPG::GameCore::JsonConfig
 	{

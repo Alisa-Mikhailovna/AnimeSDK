@@ -3,10 +3,10 @@
 class BLPDNBMFBDH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JCBMGHDOEME_CTOR_OFFSET UNITYSDK_OFFSET(0xB8B42E0)
-#define JCBMGHDOEME_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8B4310)
+#define JCBMGHDOEME_CTOR_OFFSET UNITYSDK_OFFSET(0xBF909C0)
+#define JCBMGHDOEME_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF909F0)
 
-inline static constexpr unsigned int JCBMGHDOEME_TypeDefinitionIndex = 54040;
+inline static constexpr unsigned int JCBMGHDOEME_TypeDefinitionIndex = 55169;
 
 	class JCBMGHDOEME
 	{

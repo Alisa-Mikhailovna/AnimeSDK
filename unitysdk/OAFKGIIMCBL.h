@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/TextID.h"
 #include "unitysdk/System/Object.h"
 
-#define OAFKGIIMCBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC61ECB0)
+#define OAFKGIIMCBL_CTOR_OFFSET UNITYSDK_OFFSET(0xCDE3C00)
 
-inline static constexpr unsigned int OAFKGIIMCBL_TypeDefinitionIndex = 67429;
+inline static constexpr unsigned int OAFKGIIMCBL_TypeDefinitionIndex = 68621;
 
 	class OAFKGIIMCBL : public ::System::Object
 	{

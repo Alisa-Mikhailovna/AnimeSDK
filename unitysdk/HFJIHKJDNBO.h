@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureCameraToOrthographic; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HFJIHKJDNBO_CTOR_OFFSET UNITYSDK_OFFSET(0x16BC4460)
-#define HFJIHKJDNBO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BC4490)
+#define HFJIHKJDNBO_CTOR_OFFSET UNITYSDK_OFFSET(0x177382D0)
+#define HFJIHKJDNBO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17738300)
 
-inline static constexpr unsigned int HFJIHKJDNBO_TypeDefinitionIndex = 56003;
+inline static constexpr unsigned int HFJIHKJDNBO_TypeDefinitionIndex = 57132;
 
 	class HFJIHKJDNBO
 	{

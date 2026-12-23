@@ -4,14 +4,13 @@
 namespace System { class Object; }
 namespace XLua::LuaDLL { class lua_CSFunction; }
 
-#define XLUA_METHODWRAPSCACHE___C__DISPLAYCLASS7_1_CTOR_OFFSET UNITYSDK_OFFSET(0x15C86F40)
-#define XLUA_METHODWRAPSCACHE___C__DISPLAYCLASS7_1__GETCONSTRUCTORWRAP_B__1_OFFSET UNITYSDK_OFFSET(0x15C895C0)
+#define XLUA_METHODWRAPSCACHE___C__DISPLAYCLASS7_1_CTOR_OFFSET UNITYSDK_OFFSET(0x166824A0)
+#define XLUA_METHODWRAPSCACHE___C__DISPLAYCLASS7_1__GETCONSTRUCTORWRAP_B__1_OFFSET UNITYSDK_OFFSET(0x16684B20)
 
 namespace XLua
 {
-	inline static constexpr unsigned int MethodWrapsCache___c__DisplayClass7_1_TypeDefinitionIndex = 51270;
+	inline static constexpr unsigned int MethodWrapsCache___c__DisplayClass7_1_TypeDefinitionIndex = 52349;
 
-	template <typename T>
 	class MethodWrapsCache___c__DisplayClass7_1 : public ::System::Object
 	{
 	public:

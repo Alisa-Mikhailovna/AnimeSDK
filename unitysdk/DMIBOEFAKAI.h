@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByComparePropertyRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DMIBOEFAKAI_CTOR_OFFSET UNITYSDK_OFFSET(0x1063BB60)
-#define DMIBOEFAKAI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1063BB90)
+#define DMIBOEFAKAI_CTOR_OFFSET UNITYSDK_OFFSET(0x11CC30F0)
+#define DMIBOEFAKAI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x11CC3120)
 
-inline static constexpr unsigned int DMIBOEFAKAI_TypeDefinitionIndex = 55078;
+inline static constexpr unsigned int DMIBOEFAKAI_TypeDefinitionIndex = 56207;
 
 	class DMIBOEFAKAI
 	{

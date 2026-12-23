@@ -5,12 +5,12 @@
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define JKKPKNKKFBI_CTOR_OFFSET UNITYSDK_OFFSET(0xBA47E00)
-#define JKKPKNKKFBI_OKJFHINKGOM_OFFSET UNITYSDK_OFFSET(0xBA47AA0)
-#define JKKPKNKKFBI_ONGRAPHSTOP_OFFSET UNITYSDK_OFFSET(0xBA47A40)
-#define JKKPKNKKFBI_OOGBIKEGJPH_OFFSET UNITYSDK_OFFSET(0xBA47C50)
+#define JKKPKNKKFBI_CTOR_OFFSET UNITYSDK_OFFSET(0xC134B30)
+#define JKKPKNKKFBI_OKJFHINKGOM_OFFSET UNITYSDK_OFFSET(0xC1347E0)
+#define JKKPKNKKFBI_ONGRAPHSTOP_OFFSET UNITYSDK_OFFSET(0xC134780)
+#define JKKPKNKKFBI_OOGBIKEGJPH_OFFSET UNITYSDK_OFFSET(0xC134980)
 
-inline static constexpr unsigned int JKKPKNKKFBI_TypeDefinitionIndex = 49836;
+inline static constexpr unsigned int JKKPKNKKFBI_TypeDefinitionIndex = 50698;
 
 	class JKKPKNKKFBI : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define OJBNCFANGJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A16E0)
+#define OJBNCFANGJD_CTOR_OFFSET UNITYSDK_OFFSET(0xCF96EB0)
 
-inline static constexpr unsigned int OJBNCFANGJD_TypeDefinitionIndex = 62547;
+inline static constexpr unsigned int OJBNCFANGJD_TypeDefinitionIndex = 63708;
 
 	class OJBNCFANGJD : public ::System::Exception
 	{

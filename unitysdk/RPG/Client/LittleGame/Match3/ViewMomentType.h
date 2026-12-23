@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int ViewMomentType_TypeDefinitionIndex = 44002;
+	inline static constexpr unsigned int ViewMomentType_TypeDefinitionIndex = 44660;
 
 	enum class ViewMomentType : ::System::Int32
 	{

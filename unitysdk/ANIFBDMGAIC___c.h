@@ -4,18 +4,18 @@
 class ANIFBDMGAIC;
 namespace System { class Object; }
 
-#define ANIFBDMGAIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F91E7E0)
-#define ANIFBDMGAIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F91E810)
-#define ANIFBDMGAIC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F91E820)
+#define ANIFBDMGAIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207E89F0)
+#define ANIFBDMGAIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207E8A20)
+#define ANIFBDMGAIC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x207E8A30)
 
-inline static constexpr unsigned int ANIFBDMGAIC___c_TypeDefinitionIndex = 35561;
+inline static constexpr unsigned int ANIFBDMGAIC___c_TypeDefinitionIndex = 36319;
 
 	class ANIFBDMGAIC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43180);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32090);
 		}
 
 		static ::System::Void _cctor()

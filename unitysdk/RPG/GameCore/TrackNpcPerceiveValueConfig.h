@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrackNpcPerceiveValueConfig; }
 
-#define RPG_GAMECORE_TRACKNPCPERCEIVEVALUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3DFA0)
-#define RPG_GAMECORE_TRACKNPCPERCEIVEVALUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE3DDA0)
+#define RPG_GAMECORE_TRACKNPCPERCEIVEVALUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE7F50)
+#define RPG_GAMECORE_TRACKNPCPERCEIVEVALUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE7D50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrackNpcPerceiveValueConfig_TypeDefinitionIndex = 22582;
+	inline static constexpr unsigned int TrackNpcPerceiveValueConfig_TypeDefinitionIndex = 23229;
 
 	class TrackNpcPerceiveValueConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,23 +6,23 @@ namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 namespace UnityEngine { class GameObject; }
 
-#define KOIGANAMAFA_BMENMEPDLLF_OFFSET UNITYSDK_OFFSET(0xBDEB680)
-#define KOIGANAMAFA_CTOR_OFFSET UNITYSDK_OFFSET(0xBDEB600)
-#define KOIGANAMAFA_DKBOCOFMMGN_OFFSET UNITYSDK_OFFSET(0xBDEB620)
-#define KOIGANAMAFA_ELCIEFMELFL_OFFSET UNITYSDK_OFFSET(0xBDEB740)
-#define KOIGANAMAFA_ODINOMPCBCC_OFFSET UNITYSDK_OFFSET(0xBDEB6E0)
-#define KOIGANAMAFA_PKCLFEIAKBJ_OFFSET UNITYSDK_OFFSET(0xBDEB7B0)
+#define KOIGANAMAFA_BMENMEPDLLF_OFFSET UNITYSDK_OFFSET(0xC5003D0)
+#define KOIGANAMAFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC500350)
+#define KOIGANAMAFA_DKBOCOFMMGN_OFFSET UNITYSDK_OFFSET(0xC500370)
+#define KOIGANAMAFA_ELCIEFMELFL_OFFSET UNITYSDK_OFFSET(0xC500490)
+#define KOIGANAMAFA_ODINOMPCBCC_OFFSET UNITYSDK_OFFSET(0xC500430)
+#define KOIGANAMAFA_PKCLFEIAKBJ_OFFSET UNITYSDK_OFFSET(0xC500500)
 
-inline static constexpr unsigned int KOIGANAMAFA_TypeDefinitionIndex = 80077;
+inline static constexpr unsigned int KOIGANAMAFA_TypeDefinitionIndex = 81658;
 
 	class KOIGANAMAFA : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Int32>* DLJMMFPMDFD; // 0x10
-		::System::Action* FOGCFLHHDIE; // 0x18
-		::System::Action* EJDBBNAHNHA; // 0x20
+		::System::Action_1<::UnityEngine::GameObject*>* PEJCNLBKIGN; // 0x10
+		::System::Action_1<::System::Int32>* DLJMMFPMDFD; // 0x18
+		::System::Action* FOGCFLHHDIE; // 0x20
 		::System::Func_1<::System::Boolean>* AJEEDOFEJAK; // 0x28
-		::System::Action_1<::UnityEngine::GameObject*>* PEJCNLBKIGN; // 0x30
+		::System::Action* EJDBBNAHNHA; // 0x30
 		::System::Void _ctor(::System::Func_1<::System::Boolean>* a1, ::System::Action* a2, ::System::Action* a3, ::System::Action_1<::System::Int32>* a4, ::System::Action_1<::UnityEngine::GameObject*>* a5)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Func_1<::System::Boolean>*, ::System::Action*, ::System::Action*, ::System::Action_1<::System::Int32>*, ::System::Action_1<::UnityEngine::GameObject*>*))((::PBYTE)hIl2Cpp + KOIGANAMAFA_CTOR_OFFSET))(this, a1, a2, a3, a4, a5);

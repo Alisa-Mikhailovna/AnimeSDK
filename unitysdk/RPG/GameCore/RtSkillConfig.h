@@ -14,12 +14,12 @@ namespace RPG::GameCore { class RtSkillPropertyConfig; }
 namespace RPG::GameCore { class RtSkillTargetInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RTSKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC766F0)
-#define RPG_GAMECORE_RTSKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC76100)
+#define RPG_GAMECORE_RTSKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1D950)
+#define RPG_GAMECORE_RTSKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1D360)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtSkillConfig_TypeDefinitionIndex = 17842;
+	inline static constexpr unsigned int RtSkillConfig_TypeDefinitionIndex = 18462;
 
 	class RtSkillConfig : public ::RPG::GameCore::JsonConfig
 	{

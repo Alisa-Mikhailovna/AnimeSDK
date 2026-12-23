@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeScoreFinishType_TypeDefinitionIndex = 11951;
+	inline static constexpr unsigned int MatchThreeScoreFinishType_TypeDefinitionIndex = 12314;
 
 	enum class MatchThreeScoreFinishType : ::System::Int32
 	{

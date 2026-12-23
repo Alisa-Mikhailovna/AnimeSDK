@@ -5,23 +5,23 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define GPLMEFBGGGM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16AE5910)
-#define GPLMEFBGGGM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16AE5940)
-#define GPLMEFBGGGM___C___CREATESTORYPLAYER_B__4_1_OFFSET UNITYSDK_OFFSET(0x16AE5950)
+#define GPLMEFBGGGM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1760EA20)
+#define GPLMEFBGGGM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1760EA50)
+#define GPLMEFBGGGM___C___CREATESTORYPLAYER_B__4_1_OFFSET UNITYSDK_OFFSET(0x1760EA60)
 
-inline static constexpr unsigned int GPLMEFBGGGM___c_TypeDefinitionIndex = 62138;
+inline static constexpr unsigned int GPLMEFBGGGM___c_TypeDefinitionIndex = 63299;
 
 	class GPLMEFBGGGM___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::RPG::GameCore::GameEntity*>** StaticGet___9__4_1()
-		{
-			return (::System::Action_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71820);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71828);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x762C0);
+		}
+
+		static ::System::Action_1<::RPG::GameCore::GameEntity*>** StaticGet___9__4_1()
+		{
+			return (::System::Action_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x762C8);
 		}
 
 		static ::System::Void _cctor()

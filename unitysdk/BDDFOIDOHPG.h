@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FateRoundInfoItem; }
 
-#define BDDFOIDOHPG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x170B9250)
-#define BDDFOIDOHPG_CEJDFOKPHKC_OFFSET UNITYSDK_OFFSET(0x170B92F0)
-#define BDDFOIDOHPG_CTOR_OFFSET UNITYSDK_OFFSET(0x170B9240)
+#define BDDFOIDOHPG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBB23790)
+#define BDDFOIDOHPG_CEJDFOKPHKC_OFFSET UNITYSDK_OFFSET(0xBB23830)
+#define BDDFOIDOHPG_CTOR_OFFSET UNITYSDK_OFFSET(0xBB23780)
 
-inline static constexpr unsigned int BDDFOIDOHPG_TypeDefinitionIndex = 65558;
+inline static constexpr unsigned int BDDFOIDOHPG_TypeDefinitionIndex = 66746;
 
 	class BDDFOIDOHPG : public ::System::Object
 	{

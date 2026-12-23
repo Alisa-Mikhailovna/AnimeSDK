@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropReplaceTVTexture; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LOKBNDDCILM_CTOR_OFFSET UNITYSDK_OFFSET(0xC0672E0)
-#define LOKBNDDCILM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC067310)
+#define LOKBNDDCILM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D5120)
+#define LOKBNDDCILM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7D5150)
 
-inline static constexpr unsigned int LOKBNDDCILM_TypeDefinitionIndex = 54341;
+inline static constexpr unsigned int LOKBNDDCILM_TypeDefinitionIndex = 55470;
 
 	class LOKBNDDCILM
 	{

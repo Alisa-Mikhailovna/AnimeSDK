@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FateBattleShowArcherUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BKDDOIOFKAI_CTOR_OFFSET UNITYSDK_OFFSET(0xC103ED0)
-#define BKDDOIOFKAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC103F00)
+#define BKDDOIOFKAI_CTOR_OFFSET UNITYSDK_OFFSET(0xC8151C0)
+#define BKDDOIOFKAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8151F0)
 
-inline static constexpr unsigned int BKDDOIOFKAI_TypeDefinitionIndex = 56206;
+inline static constexpr unsigned int BKDDOIOFKAI_TypeDefinitionIndex = 57335;
 
 	class BKDDOIOFKAI
 	{

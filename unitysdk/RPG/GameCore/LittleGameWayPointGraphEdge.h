@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameWayPointGraphEdge; }
 
-#define RPG_GAMECORE_LITTLEGAMEWAYPOINTGRAPHEDGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2AA50)
-#define RPG_GAMECORE_LITTLEGAMEWAYPOINTGRAPHEDGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA2A930)
+#define RPG_GAMECORE_LITTLEGAMEWAYPOINTGRAPHEDGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D4F00)
+#define RPG_GAMECORE_LITTLEGAMEWAYPOINTGRAPHEDGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D4DE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameWayPointGraphEdge_TypeDefinitionIndex = 19039;
+	inline static constexpr unsigned int LittleGameWayPointGraphEdge_TypeDefinitionIndex = 19659;
 
 	class LittleGameWayPointGraphEdge : public ::RPG::GameCore::JsonConfig
 	{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define LMCJNMNOKOI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC00)
+#define LMCJNMNOKOI_CTOR_OFFSET UNITYSDK_OFFSET(0x221E0)
 #define LMCJNMNOKOI_GET_DAMAGEMULTIPLIER_OFFSET UNITYSDK_OFFSET(0x1D00)
-#define LMCJNMNOKOI_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0x12B10)
+#define LMCJNMNOKOI_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0xEE50)
 
-inline static constexpr unsigned int LMCJNMNOKOI_TypeDefinitionIndex = 73749;
+inline static constexpr unsigned int LMCJNMNOKOI_TypeDefinitionIndex = 74960;
 
 	struct alignas(4) LMCJNMNOKOI
 	{

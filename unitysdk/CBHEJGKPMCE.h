@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerEffectForUI; }
 
-#define CBHEJGKPMCE_CTOR_OFFSET UNITYSDK_OFFSET(0xCE0C0D0)
+#define CBHEJGKPMCE_CTOR_OFFSET UNITYSDK_OFFSET(0xD7C4600)
 
-inline static constexpr unsigned int CBHEJGKPMCE_TypeDefinitionIndex = 56930;
+inline static constexpr unsigned int CBHEJGKPMCE_TypeDefinitionIndex = 58059;
 
 	class CBHEJGKPMCE : public ::NFGENDDOCJJ
 	{

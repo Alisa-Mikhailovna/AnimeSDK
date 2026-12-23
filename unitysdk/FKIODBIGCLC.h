@@ -4,9 +4,9 @@
 class MOILELMFJPL;
 namespace RPG::GameCore { class ChimeraEvaluationCondition; }
 
-#define FKIODBIGCLC_JOKCJKOHIAJ_OFFSET UNITYSDK_OFFSET(0x1676C420)
+#define FKIODBIGCLC_JOKCJKOHIAJ_OFFSET UNITYSDK_OFFSET(0x1725BAA0)
 
-inline static constexpr unsigned int FKIODBIGCLC_TypeDefinitionIndex = 64908;
+inline static constexpr unsigned int FKIODBIGCLC_TypeDefinitionIndex = 66092;
 
 	class FKIODBIGCLC : public ::System::Object
 	{

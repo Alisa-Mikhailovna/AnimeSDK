@@ -7,24 +7,24 @@ namespace RPG::Client::LimaoNews { class LimaoNewsWindowService; }
 namespace Sofa::Core { class SimpleCommand; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDE37530)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_GET_ONBTNCONTACT_OFFSET UNITYSDK_OFFSET(0xDE376C0)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_GET_SHOWSPONSORS_OFFSET UNITYSDK_OFFSET(0xDE376A0)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_SET_ONBTNCONTACT_OFFSET UNITYSDK_OFFSET(0xDE376D0)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_SET_SHOWSPONSORS_OFFSET UNITYSDK_OFFSET(0xDE376B0)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xDE376E0)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE7C1FE0)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_GET_ONBTNCONTACT_OFFSET UNITYSDK_OFFSET(0xE7C2170)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_GET_SHOWSPONSORS_OFFSET UNITYSDK_OFFSET(0xE7C2150)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_SET_ONBTNCONTACT_OFFSET UNITYSDK_OFFSET(0xE7C2180)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_SET_SHOWSPONSORS_OFFSET UNITYSDK_OFFSET(0xE7C2160)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xE7C2190)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsSponsorViewModel_TypeDefinitionIndex = 83253;
+	inline static constexpr unsigned int LimaoNewsSponsorViewModel_TypeDefinitionIndex = 85161;
 
 	class LimaoNewsSponsorViewModel : public ::Sofa::BaseViewModel
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::LimaoNews::LimaoNewsSponsorItemViewModel*>* _ShowSponsors_k__BackingField; // 0x20
-		::Sofa::Core::SimpleCommand* _OnBtnContact_k__BackingField; // 0x28
-		::RPG::Client::LimaoNews::LimaoNewsWindowService* _WindowService; // 0x30
-		::KPEKFHGKGFN* _SponsorService; // 0x38
+		::Sofa::Core::SimpleCommand* _OnBtnContact_k__BackingField; // 0x20
+		::System::Collections::Generic::List_1<::RPG::Client::LimaoNews::LimaoNewsSponsorItemViewModel*>* _ShowSponsors_k__BackingField; // 0x28
+		::KPEKFHGKGFN* _SponsorService; // 0x30
+		::RPG::Client::LimaoNews::LimaoNewsWindowService* _WindowService; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORVIEWMODEL_CTOR_OFFSET))(this);

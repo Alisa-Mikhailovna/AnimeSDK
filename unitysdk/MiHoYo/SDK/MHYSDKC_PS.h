@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_PS_TypeDefinitionIndex = 47175;
+	inline static constexpr unsigned int MHYSDKC_PS_TypeDefinitionIndex = 48004;
 
 	class MHYSDKC_PS : public ::System::Object
 	{
@@ -27,6 +27,14 @@ namespace MiHoYo::SDK
 		// static const ::System::String* NOTIFY_PREMIUM_FEATURE; // 0x0
 		// static const ::System::String* PREMIUM_PAY; // 0x0
 		// static const ::System::String* DLC_PAY; // 0x0
+		// static const ::System::String* DLC_INIT; // 0x0
+		// static const ::System::String* DLC_GET_ALL_INFO; // 0x0
+		// static const ::System::String* DLC_GET_INFO; // 0x0
+		// static const ::System::String* DLC_ENQUEUE_DOWNLOAD; // 0x0
+		// static const ::System::String* DLC_GET_DOWNLOAD_PROGRESS; // 0x0
+		// static const ::System::String* DLC_CONTENT_OPEN; // 0x0
+		// static const ::System::String* DLC_CONTENT_CLOSE; // 0x0
+		// static const ::System::String* DLC_GET_MOUNT_POINT; // 0x0
 		// static const ::System::String* REGISTER_NP_STATE; // 0x0
 		// static const ::System::String* UNREGISTER_NP_STATE; // 0x0
 		// static const ::System::String* ACTIVITY_MANAGER_INIT; // 0x0

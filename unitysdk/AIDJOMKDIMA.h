@@ -5,10 +5,10 @@ class OGHCJKOKOPF;
 namespace RPG::GameCore { class JsonConfig; }
 namespace System { class Object; }
 
-#define AIDJOMKDIMA_IJIIDFGDCPI_OFFSET UNITYSDK_OFFSET(0xF160530)
-#define AIDJOMKDIMA_JMFDMJOIBMG_OFFSET UNITYSDK_OFFSET(0xF1604E0)
+#define AIDJOMKDIMA_IJIIDFGDCPI_OFFSET UNITYSDK_OFFSET(0x12A27850)
+#define AIDJOMKDIMA_JMFDMJOIBMG_OFFSET UNITYSDK_OFFSET(0x12A27800)
 
-inline static constexpr unsigned int AIDJOMKDIMA_TypeDefinitionIndex = 51079;
+inline static constexpr unsigned int AIDJOMKDIMA_TypeDefinitionIndex = 52158;
 
 	class AIDJOMKDIMA : public ::System::Object
 	{

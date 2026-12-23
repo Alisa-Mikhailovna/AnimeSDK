@@ -8,27 +8,27 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ECAIAJKEKLJ_CNADGAKBGEJ_OFFSET UNITYSDK_OFFSET(0x13AB6C30)
-#define ECAIAJKEKLJ_FECFIIDHEKG_OFFSET UNITYSDK_OFFSET(0x13AB69C0)
-#define ECAIAJKEKLJ_FEDMMGKLGPK_OFFSET UNITYSDK_OFFSET(0x13AB6850)
-#define ECAIAJKEKLJ_GHEJFJKKMLJ_OFFSET UNITYSDK_OFFSET(0x13AB6A90)
-#define ECAIAJKEKLJ_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0x13AB64F0)
-#define ECAIAJKEKLJ_IKOIMKBLGJP_OFFSET UNITYSDK_OFFSET(0x13AB6640)
-#define ECAIAJKEKLJ_LMEAHGFFMIB_OFFSET UNITYSDK_OFFSET(0x13AB65F0)
+#define ECAIAJKEKLJ_CNADGAKBGEJ_OFFSET UNITYSDK_OFFSET(0x1521FEE0)
+#define ECAIAJKEKLJ_FECFIIDHEKG_OFFSET UNITYSDK_OFFSET(0x1521FC70)
+#define ECAIAJKEKLJ_FEDMMGKLGPK_OFFSET UNITYSDK_OFFSET(0x1521FB00)
+#define ECAIAJKEKLJ_GHEJFJKKMLJ_OFFSET UNITYSDK_OFFSET(0x1521FD40)
+#define ECAIAJKEKLJ_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0x1521F7D0)
+#define ECAIAJKEKLJ_IKOIMKBLGJP_OFFSET UNITYSDK_OFFSET(0x1521F8F0)
+#define ECAIAJKEKLJ_LMEAHGFFMIB_OFFSET UNITYSDK_OFFSET(0x1521F8A0)
 
-inline static constexpr unsigned int ECAIAJKEKLJ_TypeDefinitionIndex = 57709;
+inline static constexpr unsigned int ECAIAJKEKLJ_TypeDefinitionIndex = 58840;
 
 	class ECAIAJKEKLJ : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::CharacterSkillCustomStatisticConfig** StaticGet_PNAKCBAAJAC()
 		{
-			return (::RPG::GameCore::CharacterSkillCustomStatisticConfig**)UnitySDK::FromName("", "ECAIAJKEKLJ")->GetStaticField(0x72A70);
+			return (::RPG::GameCore::CharacterSkillCustomStatisticConfig**)UnitySDK::FromName("", "ECAIAJKEKLJ")->GetStaticField(0x6A870);
 		}
 
 		static ::RPG::GameCore::CharacterSkillStatisticConfig** StaticGet_BLKEHCLJJLC()
 		{
-			return (::RPG::GameCore::CharacterSkillStatisticConfig**)UnitySDK::FromName("", "ECAIAJKEKLJ")->GetStaticField(0x72A78);
+			return (::RPG::GameCore::CharacterSkillStatisticConfig**)UnitySDK::FromName("", "ECAIAJKEKLJ")->GetStaticField(0x6A878);
 		}
 
 		static ::System::Void HCFINLKPIHL()

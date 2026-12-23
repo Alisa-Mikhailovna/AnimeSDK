@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerUITopEffect; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRIGGERUITOPEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE725E0)
-#define RPG_GAMECORE_TRIGGERUITOPEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE72620)
-#define RPG_GAMECORE_TRIGGERUITOPEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE72580)
+#define RPG_GAMECORE_TRIGGERUITOPEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD1C3A0)
+#define RPG_GAMECORE_TRIGGERUITOPEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD1C3E0)
+#define RPG_GAMECORE_TRIGGERUITOPEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD1C340)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerUITopEffect_TypeDefinitionIndex = 23581;
+	inline static constexpr unsigned int TriggerUITopEffect_TypeDefinitionIndex = 24229;
 
 	class TriggerUITopEffect : public ::RPG::GameCore::TaskConfig
 	{

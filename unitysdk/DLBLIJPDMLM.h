@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DLBLIJPDMLM_TypeDefinitionIndex = 29079;
+inline static constexpr unsigned int DLBLIJPDMLM_TypeDefinitionIndex = 29839;
 
 	enum class DLBLIJPDMLM : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		PNHBCILHNJC = 30019,
-		MGKEDPLBGEM = 30018,
-		DGAFIEGABBG = 30031,
-		MCEEDBGJJLG = 30070,
-		OBLJAHGJMKL = 30071,
-		APKLPCMGJNL = 30006,
-		EHGEBECOEJO = 30005,
-		INICAJCFINI = 30074,
-		CCBKEMOFOBB = 30059,
+		APKLPCMGJNL = 30026,
+		PNHBCILHNJC = 30054,
+		INICAJCFINI = 30083,
+		MCEEDBGJJLG = 30078,
+		DGAFIEGABBG = 30096,
+		MGKEDPLBGEM = 30091,
+		EHGEBECOEJO = 30073,
+		OBLJAHGJMKL = 30033,
+		CCBKEMOFOBB = 30007,
 	};

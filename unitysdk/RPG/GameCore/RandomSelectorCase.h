@@ -6,12 +6,12 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class RandomSelectorCase; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_RANDOMSELECTORCASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB85110)
-#define RPG_GAMECORE_RANDOMSELECTORCASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB84FB0)
+#define RPG_GAMECORE_RANDOMSELECTORCASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5CF80)
+#define RPG_GAMECORE_RANDOMSELECTORCASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA5CE20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RandomSelectorCase_TypeDefinitionIndex = 24232;
+	inline static constexpr unsigned int RandomSelectorCase_TypeDefinitionIndex = 24882;
 
 	class RandomSelectorCase : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,11 +6,11 @@ namespace RPG::GameCore { class ModifyGridFightCustomProperty; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define NMHPBAMNAJE_CPNBEICDINP_OFFSET UNITYSDK_OFFSET(0xC56EAC0)
-#define NMHPBAMNAJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC56E800)
-#define NMHPBAMNAJE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC56E830)
+#define NMHPBAMNAJE_CPNBEICDINP_OFFSET UNITYSDK_OFFSET(0xCD22B30)
+#define NMHPBAMNAJE_CTOR_OFFSET UNITYSDK_OFFSET(0xCD22870)
+#define NMHPBAMNAJE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD228A0)
 
-inline static constexpr unsigned int NMHPBAMNAJE_TypeDefinitionIndex = 56384;
+inline static constexpr unsigned int NMHPBAMNAJE_TypeDefinitionIndex = 57513;
 
 	class NMHPBAMNAJE
 	{

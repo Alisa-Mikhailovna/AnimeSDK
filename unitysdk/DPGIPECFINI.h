@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/TeamTypeMask.h"
 
-inline static constexpr unsigned int DPGIPECFINI_TypeDefinitionIndex = 56464;
+inline static constexpr unsigned int DPGIPECFINI_TypeDefinitionIndex = 57593;
 
 	struct alignas(4) DPGIPECFINI
 	{

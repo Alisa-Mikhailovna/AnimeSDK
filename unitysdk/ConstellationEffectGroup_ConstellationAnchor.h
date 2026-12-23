@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define CONSTELLATIONEFFECTGROUP_CONSTELLATIONANCHOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE915A20)
+#define CONSTELLATIONEFFECTGROUP_CONSTELLATIONANCHOR_CTOR_OFFSET UNITYSDK_OFFSET(0xF59D180)
 
-inline static constexpr unsigned int ConstellationEffectGroup_ConstellationAnchor_TypeDefinitionIndex = 48359;
+inline static constexpr unsigned int ConstellationEffectGroup_ConstellationAnchor_TypeDefinitionIndex = 49205;
 
 	class ConstellationEffectGroup_ConstellationAnchor : public ::System::Object
 	{

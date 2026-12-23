@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropCurveReadMoveRatio; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPCURVEREADMOVERATIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB61670)
-#define RPG_GAMECORE_PROPCURVEREADMOVERATIO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB616C0)
-#define RPG_GAMECORE_PROPCURVEREADMOVERATIO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB61600)
+#define RPG_GAMECORE_PROPCURVEREADMOVERATIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA39350)
+#define RPG_GAMECORE_PROPCURVEREADMOVERATIO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA393A0)
+#define RPG_GAMECORE_PROPCURVEREADMOVERATIO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA392E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropCurveReadMoveRatio_TypeDefinitionIndex = 21340;
+	inline static constexpr unsigned int PropCurveReadMoveRatio_TypeDefinitionIndex = 21987;
 
 	class PropCurveReadMoveRatio : public ::RPG::GameCore::TaskConfig
 	{

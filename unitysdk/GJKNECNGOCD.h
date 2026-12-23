@@ -3,10 +3,10 @@
 class JKHKKELCKDJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GJKNECNGOCD_CTOR_OFFSET UNITYSDK_OFFSET(0x169A8640)
-#define GJKNECNGOCD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169A8670)
+#define GJKNECNGOCD_CTOR_OFFSET UNITYSDK_OFFSET(0x175022C0)
+#define GJKNECNGOCD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175022F0)
 
-inline static constexpr unsigned int GJKNECNGOCD_TypeDefinitionIndex = 54061;
+inline static constexpr unsigned int GJKNECNGOCD_TypeDefinitionIndex = 55190;
 
 	class GJKNECNGOCD
 	{

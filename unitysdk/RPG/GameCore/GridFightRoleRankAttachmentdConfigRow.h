@@ -5,20 +5,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarPropertyValue; }
 namespace RPG::GameCore { class GridFightRoleRankAttachmentdConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTROLERANKATTACHMENTDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94F290)
-#define RPG_GAMECORE_GRIDFIGHTROLERANKATTACHMENTDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E94F0D0)
+#define RPG_GAMECORE_GRIDFIGHTROLERANKATTACHMENTDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DF500)
+#define RPG_GAMECORE_GRIDFIGHTROLERANKATTACHMENTDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7DF340)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleRankAttachmentdConfigRow_TypeDefinitionIndex = 13656;
+	inline static constexpr unsigned int GridFightRoleRankAttachmentdConfigRow_TypeDefinitionIndex = 14022;
 
 	class GridFightRoleRankAttachmentdConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::AvatarPropertyValue*>* GeneralPropertyModifyList; // 0x10
-		::System::UInt32 Rank; // 0x18
-		::System::UInt32 Star; // 0x1C
-		::System::UInt32 RoleID; // 0x20
+		::System::UInt32 RoleID; // 0x18
+		::System::UInt32 Rank; // 0x1C
+		::System::UInt32 Star; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTROLERANKATTACHMENTDCONFIGROW_CTOR_OFFSET))(this);

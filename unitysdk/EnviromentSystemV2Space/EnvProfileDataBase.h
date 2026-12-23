@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define ENVIROMENTSYSTEMV2SPACE_ENVPROFILEDATABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1654F390)
+#define ENVIROMENTSYSTEMV2SPACE_ENVPROFILEDATABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x17028FA0)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvProfileDataBase_TypeDefinitionIndex = 50457;
+	inline static constexpr unsigned int EnvProfileDataBase_TypeDefinitionIndex = 51314;
 
 	class EnvProfileDataBase : public ::UnityEngine::ScriptableObject
 	{

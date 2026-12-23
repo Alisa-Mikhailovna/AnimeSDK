@@ -3,13 +3,13 @@
 #include "unitysdk/Cysharp/Threading/Tasks/PlayerLoopTiming.h"
 #include "unitysdk/Cysharp/Threading/Tasks/YieldAwaitable_Awaiter.h"
 
-#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_CTOR_OFFSET UNITYSDK_OFFSET(0xAF40)
-#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_GETAWAITER_OFFSET UNITYSDK_OFFSET(0xE600)
-#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_TOUNITASK_OFFSET UNITYSDK_OFFSET(0x3EAEB40)
+#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_CTOR_OFFSET UNITYSDK_OFFSET(0xB540)
+#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_GETAWAITER_OFFSET UNITYSDK_OFFSET(0xEC20)
+#define CYSHARP_THREADING_TASKS_YIELDAWAITABLE_TOUNITASK_OFFSET UNITYSDK_OFFSET(0x3EFD880)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int YieldAwaitable_TypeDefinitionIndex = 39289;
+	inline static constexpr unsigned int YieldAwaitable_TypeDefinitionIndex = 39948;
 
 	struct alignas(4) YieldAwaitable
 	{

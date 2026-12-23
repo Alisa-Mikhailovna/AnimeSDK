@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertDeviceAbilityKey_TypeDefinitionIndex = 11217;
+	inline static constexpr unsigned int ComicDessertDeviceAbilityKey_TypeDefinitionIndex = 11549;
 
 	enum class ComicDessertDeviceAbilityKey : ::System::Int32
 	{

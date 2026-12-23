@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int IPreparePagePreviewer_TypeDefinitionIndex = 78630;
+	inline static constexpr unsigned int IPreparePagePreviewer_TypeDefinitionIndex = 79875;
 
 	class IPreparePagePreviewer
 	{

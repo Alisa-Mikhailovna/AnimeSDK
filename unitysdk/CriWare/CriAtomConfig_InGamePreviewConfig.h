@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CRIWARE_CRIATOMCONFIG_INGAMEPREVIEWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17511940)
+#define CRIWARE_CRIATOMCONFIG_INGAMEPREVIEWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17E0B890)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomConfig_InGamePreviewConfig_TypeDefinitionIndex = 41131;
+	inline static constexpr unsigned int CriAtomConfig_InGamePreviewConfig_TypeDefinitionIndex = 41789;
 
 	class CriAtomConfig_InGamePreviewConfig : public ::System::Object
 	{

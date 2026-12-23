@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ConvinceSplitLine; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LIGGMGJCMNG_CTOR_OFFSET UNITYSDK_OFFSET(0xBF64C40)
-#define LIGGMGJCMNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF64C70)
+#define LIGGMGJCMNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC6C4160)
+#define LIGGMGJCMNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6C4190)
 
-inline static constexpr unsigned int LIGGMGJCMNG_TypeDefinitionIndex = 53858;
+inline static constexpr unsigned int LIGGMGJCMNG_TypeDefinitionIndex = 54986;
 
 	class LIGGMGJCMNG
 	{

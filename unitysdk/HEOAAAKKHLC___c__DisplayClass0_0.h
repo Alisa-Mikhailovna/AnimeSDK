@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore::Match3 { class MatchThree1v1AILevelConfig; }
 
-#define HEOAAAKKHLC___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC84160)
-#define HEOAAAKKHLC___C__DISPLAYCLASS0_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x1DC8BE80)
+#define HEOAAAKKHLC___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFCE20)
+#define HEOAAAKKHLC___C__DISPLAYCLASS0_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x1EAFCE30)
 
-inline static constexpr unsigned int HEOAAAKKHLC___c__DisplayClass0_0_TypeDefinitionIndex = 44014;
+inline static constexpr unsigned int HEOAAAKKHLC___c__DisplayClass0_0_TypeDefinitionIndex = 44672;
 
 	class HEOAAAKKHLC___c__DisplayClass0_0 : public ::System::Object
 	{

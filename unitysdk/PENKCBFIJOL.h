@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KKGMHJNMOID;
 
-#define PENKCBFIJOL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCAD4CB0)
-#define PENKCBFIJOL_CTOR_OFFSET UNITYSDK_OFFSET(0xCAD4D70)
+#define PENKCBFIJOL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD3248D0)
+#define PENKCBFIJOL_CTOR_OFFSET UNITYSDK_OFFSET(0xD3249A0)
 
-inline static constexpr unsigned int PENKCBFIJOL_TypeDefinitionIndex = 82874;
+inline static constexpr unsigned int PENKCBFIJOL_TypeDefinitionIndex = 84782;
 
 	class PENKCBFIJOL : public ::System::Object
 	{

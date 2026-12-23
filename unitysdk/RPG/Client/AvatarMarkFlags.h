@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarMarkFlags_TypeDefinitionIndex = 61377;
+	inline static constexpr unsigned int AvatarMarkFlags_TypeDefinitionIndex = 62514;
 
 	enum class AvatarMarkFlags : ::System::Int32
 	{

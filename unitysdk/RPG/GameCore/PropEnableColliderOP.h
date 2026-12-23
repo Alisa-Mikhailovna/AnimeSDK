@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropEnableColliderOP_TypeDefinitionIndex = 24961;
+	inline static constexpr unsigned int PropEnableColliderOP_TypeDefinitionIndex = 25616;
 
 	enum class PropEnableColliderOP : ::System::Int32
 	{

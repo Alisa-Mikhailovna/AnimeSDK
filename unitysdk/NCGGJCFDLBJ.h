@@ -4,16 +4,16 @@
 class AFIKKAEOGFF;
 namespace RPG::GameCore { class FiveDimGravitySwitchLineConfig; }
 
-#define NCGGJCFDLBJ_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DB05450)
-#define NCGGJCFDLBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB054C0)
+#define NCGGJCFDLBJ_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E9579E0)
+#define NCGGJCFDLBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E957A70)
 
-inline static constexpr unsigned int NCGGJCFDLBJ_TypeDefinitionIndex = 44490;
+inline static constexpr unsigned int NCGGJCFDLBJ_TypeDefinitionIndex = 45148;
 
 	class NCGGJCFDLBJ : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FiveDimGravitySwitchLineConfig* EABKOHGCHFP; // 0x10
-		::AFIKKAEOGFF* BPAPBAFOMCH; // 0x18
+		::AFIKKAEOGFF* BPAPBAFOMCH; // 0x10
+		::RPG::GameCore::FiveDimGravitySwitchLineConfig* EABKOHGCHFP; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NCGGJCFDLBJ_CTOR_OFFSET))(this);

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CLPCAFJKOBK_CTOR_OFFSET UNITYSDK_OFFSET(0xE361400)
-#define CLPCAFJKOBK_INTERP_OFFSET UNITYSDK_OFFSET(0xE361480)
+#define CLPCAFJKOBK_CTOR_OFFSET UNITYSDK_OFFSET(0xED6A0A0)
+#define CLPCAFJKOBK_INTERP_OFFSET UNITYSDK_OFFSET(0xED6A120)
 
-inline static constexpr unsigned int CLPCAFJKOBK_TypeDefinitionIndex = 76164;
+inline static constexpr unsigned int CLPCAFJKOBK_TypeDefinitionIndex = 77396;
 
 	class CLPCAFJKOBK
 	{

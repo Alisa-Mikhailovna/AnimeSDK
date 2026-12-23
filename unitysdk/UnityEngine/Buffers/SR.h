@@ -5,27 +5,27 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Resources { class ResourceManager; }
 
-#define UNITYENGINE_BUFFERS_SR_CCTOR_OFFSET UNITYSDK_OFFSET(0x20686660)
-#define UNITYENGINE_BUFFERS_SR_GETRESOURCESTRING_OFFSET UNITYSDK_OFFSET(0x206864D0)
-#define UNITYENGINE_BUFFERS_SR_GET_ARGUMENTEXCEPTION_BUFFERNOTFROMPOOL_OFFSET UNITYSDK_OFFSET(0x20686470)
-#define UNITYENGINE_BUFFERS_SR_GET_RESOURCEMANAGER_OFFSET UNITYSDK_OFFSET(0x20686350)
-#define UNITYENGINE_BUFFERS_SR_GET_RESOURCETYPE_OFFSET UNITYSDK_OFFSET(0x20686440)
+#define UNITYENGINE_BUFFERS_SR_CCTOR_OFFSET UNITYSDK_OFFSET(0x2157E3E0)
+#define UNITYENGINE_BUFFERS_SR_GETRESOURCESTRING_OFFSET UNITYSDK_OFFSET(0x2157E250)
+#define UNITYENGINE_BUFFERS_SR_GET_ARGUMENTEXCEPTION_BUFFERNOTFROMPOOL_OFFSET UNITYSDK_OFFSET(0x2157E1F0)
+#define UNITYENGINE_BUFFERS_SR_GET_RESOURCEMANAGER_OFFSET UNITYSDK_OFFSET(0x2157E0D0)
+#define UNITYENGINE_BUFFERS_SR_GET_RESOURCETYPE_OFFSET UNITYSDK_OFFSET(0x2157E1C0)
 
 namespace UnityEngine::Buffers
 {
-	inline static constexpr unsigned int SR_TypeDefinitionIndex = 4954;
+	inline static constexpr unsigned int SR_TypeDefinitionIndex = 4966;
 
 	class SR : public ::System::Object
 	{
 	public:
 		static ::System::Type** StaticGet__ResourceType_k__BackingField()
 		{
-			return (::System::Type**)UnitySDK::FromName("UnityEngine.Buffers", "SR")->GetStaticField(0xB3C0);
+			return (::System::Type**)UnitySDK::FromName("UnityEngine.Buffers", "SR")->GetStaticField(0x5B720);
 		}
 
 		static ::System::Resources::ResourceManager** StaticGet_s_resourceManager()
 		{
-			return (::System::Resources::ResourceManager**)UnitySDK::FromName("UnityEngine.Buffers", "SR")->GetStaticField(0xB3C8);
+			return (::System::Resources::ResourceManager**)UnitySDK::FromName("UnityEngine.Buffers", "SR")->GetStaticField(0x5B728);
 		}
 
 		static ::System::Void _cctor()

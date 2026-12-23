@@ -3,10 +3,10 @@
 class LKJFPIFKPNE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FBAIFABHDNM_CTOR_OFFSET UNITYSDK_OFFSET(0x165A24D0)
-#define FBAIFABHDNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165A2500)
+#define FBAIFABHDNM_CTOR_OFFSET UNITYSDK_OFFSET(0x1707D010)
+#define FBAIFABHDNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1707D040)
 
-inline static constexpr unsigned int FBAIFABHDNM_TypeDefinitionIndex = 59181;
+inline static constexpr unsigned int FBAIFABHDNM_TypeDefinitionIndex = 60313;
 
 	class FBAIFABHDNM
 	{

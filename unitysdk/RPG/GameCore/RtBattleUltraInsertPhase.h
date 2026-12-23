@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleUltraInsertPhase_TypeDefinitionIndex = 55412;
+	inline static constexpr unsigned int RtBattleUltraInsertPhase_TypeDefinitionIndex = 56541;
 
 	enum class RtBattleUltraInsertPhase : ::System::Int32
 	{

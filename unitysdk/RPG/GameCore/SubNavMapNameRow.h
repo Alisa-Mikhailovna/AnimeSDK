@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SubNavMapNameRow; }
 
-#define RPG_GAMECORE_SUBNAVMAPNAMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE8620)
-#define RPG_GAMECORE_SUBNAVMAPNAMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDE8480)
+#define RPG_GAMECORE_SUBNAVMAPNAMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC923D0)
+#define RPG_GAMECORE_SUBNAVMAPNAMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC92230)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubNavMapNameRow_TypeDefinitionIndex = 14177;
+	inline static constexpr unsigned int SubNavMapNameRow_TypeDefinitionIndex = 14543;
 
 	class SubNavMapNameRow : public ::System::Object
 	{

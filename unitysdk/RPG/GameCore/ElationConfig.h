@@ -9,12 +9,12 @@ namespace RPG::GameCore { class ElationUIConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ELATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86FF20)
-#define RPG_GAMECORE_ELATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86FBA0)
+#define RPG_GAMECORE_ELATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F704DA0)
+#define RPG_GAMECORE_ELATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F704A20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationConfig_TypeDefinitionIndex = 16708;
+	inline static constexpr unsigned int ElationConfig_TypeDefinitionIndex = 17143;
 
 	class ElationConfig : public ::RPG::GameCore::JsonConfig
 	{

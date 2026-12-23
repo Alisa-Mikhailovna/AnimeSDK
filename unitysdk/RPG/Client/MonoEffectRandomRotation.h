@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_MONOEFFECTRANDOMROTATION_CTOR_OFFSET UNITYSDK_OFFSET(0xE2655D0)
-#define RPG_CLIENT_MONOEFFECTRANDOMROTATION_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE265580)
+#define RPG_CLIENT_MONOEFFECTRANDOMROTATION_CTOR_OFFSET UNITYSDK_OFFSET(0xEC19DE0)
+#define RPG_CLIENT_MONOEFFECTRANDOMROTATION_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xEC19D90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectRandomRotation_TypeDefinitionIndex = 70534;
+	inline static constexpr unsigned int MonoEffectRandomRotation_TypeDefinitionIndex = 71736;
 
 	class MonoEffectRandomRotation
 	{

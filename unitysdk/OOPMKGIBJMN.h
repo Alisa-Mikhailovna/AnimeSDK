@@ -7,16 +7,16 @@ class DELPKNBPNLN;
 namespace RPG { template <typename T1, typename T2> class PoolDictionary_2; }
 namespace System { class String; }
 
-#define OOPMKGIBJMN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DB62A50)
-#define OOPMKGIBJMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB62AD0)
+#define OOPMKGIBJMN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E9BDFE0)
+#define OOPMKGIBJMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BE060)
 
-inline static constexpr unsigned int OOPMKGIBJMN_TypeDefinitionIndex = 44639;
+inline static constexpr unsigned int OOPMKGIBJMN_TypeDefinitionIndex = 45336;
 
 	class OOPMKGIBJMN : public ::System::Object
 	{
 	public:
-		::RPG::PoolDictionary_2<::System::String*, ::OEEKHELGHKF>* FOIACAGEHCD; // 0x10
-		::DELPKNBPNLN* JAEPOBKJKOJ; // 0x18
+		::DELPKNBPNLN* JAEPOBKJKOJ; // 0x10
+		::RPG::PoolDictionary_2<::System::String*, ::OEEKHELGHKF>* FOIACAGEHCD; // 0x18
 		::OPDCFALBEEP BPAPBAFOMCH; // 0x20
 		::System::Void _ctor()
 		{

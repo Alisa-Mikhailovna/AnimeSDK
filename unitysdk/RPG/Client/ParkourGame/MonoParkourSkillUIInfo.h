@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace UnityEngine { class Sprite; }
 namespace UnityEngine::UI { class Image; }
 
-#define RPG_CLIENT_PARKOURGAME_MONOPARKOURSKILLUIINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D1120)
+#define RPG_CLIENT_PARKOURGAME_MONOPARKOURSKILLUIINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEE87EE0)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int MonoParkourSkillUIInfo_TypeDefinitionIndex = 76316;
+	inline static constexpr unsigned int MonoParkourSkillUIInfo_TypeDefinitionIndex = 77560;
 
 	class MonoParkourSkillUIInfo : public ::UnityEngine::MonoBehaviour
 	{

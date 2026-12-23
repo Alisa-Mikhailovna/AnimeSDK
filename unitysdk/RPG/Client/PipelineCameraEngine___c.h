@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_PIPELINECAMERAENGINE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE584390)
-#define RPG_CLIENT_PIPELINECAMERAENGINE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE5843C0)
-#define RPG_CLIENT_PIPELINECAMERAENGINE___C___ONWORLDSHIFTING_B__56_0_OFFSET UNITYSDK_OFFSET(0xE5843D0)
+#define RPG_CLIENT_PIPELINECAMERAENGINE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF3B6F0)
+#define RPG_CLIENT_PIPELINECAMERAENGINE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEF3B720)
+#define RPG_CLIENT_PIPELINECAMERAENGINE___C___ONWORLDSHIFTING_B__56_0_OFFSET UNITYSDK_OFFSET(0xEF3B730)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PipelineCameraEngine___c_TypeDefinitionIndex = 71674;
+	inline static constexpr unsigned int PipelineCameraEngine___c_TypeDefinitionIndex = 72885;
 
 	class PipelineCameraEngine___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x304E0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x378E0);
 		}
 
 		static ::System::Action** StaticGet___9__56_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x304E8);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x378E8);
 		}
 
 		static ::System::Void _cctor()

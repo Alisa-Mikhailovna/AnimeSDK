@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OpticalIllusionSwitchCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGAFPGHEPPP_CTOR_OFFSET UNITYSDK_OFFSET(0xBF218E0)
-#define LGAFPGHEPPP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF21910)
+#define LGAFPGHEPPP_CTOR_OFFSET UNITYSDK_OFFSET(0xC675C40)
+#define LGAFPGHEPPP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC675C70)
 
-inline static constexpr unsigned int LGAFPGHEPPP_TypeDefinitionIndex = 54205;
+inline static constexpr unsigned int LGAFPGHEPPP_TypeDefinitionIndex = 55334;
 
 	class LGAFPGHEPPP
 	{

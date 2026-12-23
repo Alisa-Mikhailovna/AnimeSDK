@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define UNITYENGINE_TIMELINE_SUPPORTSCHILDTRACKSATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20643020)
+#define UNITYENGINE_TIMELINE_SUPPORTSCHILDTRACKSATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2153A8D0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int SupportsChildTracksAttribute_TypeDefinitionIndex = 39790;
+	inline static constexpr unsigned int SupportsChildTracksAttribute_TypeDefinitionIndex = 40449;
 
 	class SupportsChildTracksAttribute : public ::System::Attribute
 	{

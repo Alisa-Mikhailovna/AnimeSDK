@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightBonfireOptionShowType_TypeDefinitionIndex = 13571;
+	inline static constexpr unsigned int GridFightBonfireOptionShowType_TypeDefinitionIndex = 13937;
 
 	enum class GridFightBonfireOptionShowType : ::System::Int32
 	{

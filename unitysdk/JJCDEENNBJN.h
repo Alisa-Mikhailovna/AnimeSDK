@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimPlayerMoveModifierConfig; }
 
-#define JJCDEENNBJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD6F340)
+#define JJCDEENNBJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE8140)
 
-inline static constexpr unsigned int JJCDEENNBJN_TypeDefinitionIndex = 44440;
+inline static constexpr unsigned int JJCDEENNBJN_TypeDefinitionIndex = 45098;
 
 	class JJCDEENNBJN : public ::System::Object
 	{

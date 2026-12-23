@@ -5,25 +5,25 @@ namespace RPG::Client { class ChallengePeak; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MESSAGECONTENTCHALLENGEPEAKTEAMBLOCK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE12D0C0)
-#define RPG_CLIENT_MESSAGECONTENTCHALLENGEPEAKTEAMBLOCK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE12D100)
-#define RPG_CLIENT_MESSAGECONTENTCHALLENGEPEAKTEAMBLOCK___C___CTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE12D110)
+#define RPG_CLIENT_MESSAGECONTENTCHALLENGEPEAKTEAMBLOCK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEADFBA0)
+#define RPG_CLIENT_MESSAGECONTENTCHALLENGEPEAKTEAMBLOCK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEADFBE0)
+#define RPG_CLIENT_MESSAGECONTENTCHALLENGEPEAKTEAMBLOCK___C___CTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xEADFBF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MessageContentChallengePeakTeamBlock___c_TypeDefinitionIndex = 64703;
+	inline static constexpr unsigned int MessageContentChallengePeakTeamBlock___c_TypeDefinitionIndex = 65887;
 
 	class MessageContentChallengePeakTeamBlock___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::ChallengePeak*, ::System::Boolean>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::RPG::Client::ChallengePeak*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x67230);
+			return (::System::Func_2<::RPG::Client::ChallengePeak*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x63320);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x67238);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x63328);
 		}
 
 		static ::System::Void _cctor()

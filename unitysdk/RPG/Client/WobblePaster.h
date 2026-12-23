@@ -6,14 +6,14 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_WOBBLEPASTER_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF26BF0)
-#define RPG_CLIENT_WOBBLEPASTER_CTOR_OFFSET UNITYSDK_OFFSET(0xEF26B90)
-#define RPG_CLIENT_WOBBLEPASTER_START_OFFSET UNITYSDK_OFFSET(0xEF254E0)
-#define RPG_CLIENT_WOBBLEPASTER_UPDATE_OFFSET UNITYSDK_OFFSET(0xEF259C0)
+#define RPG_CLIENT_WOBBLEPASTER_CCTOR_OFFSET UNITYSDK_OFFSET(0xF91D4B0)
+#define RPG_CLIENT_WOBBLEPASTER_CTOR_OFFSET UNITYSDK_OFFSET(0xF91D450)
+#define RPG_CLIENT_WOBBLEPASTER_START_OFFSET UNITYSDK_OFFSET(0xF91BDA0)
+#define RPG_CLIENT_WOBBLEPASTER_UPDATE_OFFSET UNITYSDK_OFFSET(0xF91C280)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WobblePaster_TypeDefinitionIndex = 72243;
+	inline static constexpr unsigned int WobblePaster_TypeDefinitionIndex = 73456;
 
 	class WobblePaster : public ::UnityEngine::MonoBehaviour
 	{
@@ -53,49 +53,49 @@ namespace RPG::Client
 		::System::Single LLICGDGPMJL; // 0x108
 		::System::Byte _padding0[0x4];
 		::UnityEngine::MaterialPropertyBlock* HFCGFGDABGJ; // 0x110
-		static ::System::Int32* StaticGet_HEJJEJPOEJB()
+		static ::System::Int32* StaticGet_GKHLKFONLMJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x10650);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x11000);
 		}
 
 		static ::System::Int32* StaticGet_JNMEMOEDEMM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x10654);
-		}
-
-		static ::System::Int32* StaticGet_EMJKNNNJOLA()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x10658);
-		}
-
-		static ::System::Int32* StaticGet_DDADGDLKMJC()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x1065C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x11004);
 		}
 
 		static ::System::Int32* StaticGet_BKEDALEHLJF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x10660);
-		}
-
-		static ::System::Int32* StaticGet_GKHLKFONLMJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x10664);
-		}
-
-		static ::System::Int32* StaticGet_AAAPPKLCENA()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x10668);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x11008);
 		}
 
 		static ::System::Int32* StaticGet_OHNCIOPAJNL()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x1066C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x1100C);
+		}
+
+		static ::System::Int32* StaticGet_EMJKNNNJOLA()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x11010);
+		}
+
+		static ::System::Int32* StaticGet_AAAPPKLCENA()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x11014);
+		}
+
+		static ::System::Int32* StaticGet_HEJJEJPOEJB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x11018);
+		}
+
+		static ::System::Int32* StaticGet_DDADGDLKMJC()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x1101C);
 		}
 
 		static ::System::Int32* StaticGet_CFBOCKJLFCK()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x10670);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "WobblePaster")->GetStaticField(0x11020);
 		}
 
 		::System::Void _ctor()

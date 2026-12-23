@@ -4,18 +4,18 @@
 class GCIPPFFMEDI;
 namespace System { class Object; }
 
-#define GCIPPFFMEDI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F72CDE0)
-#define GCIPPFFMEDI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F72CE20)
-#define GCIPPFFMEDI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F72CE30)
+#define GCIPPFFMEDI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205FE860)
+#define GCIPPFFMEDI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205FE8A0)
+#define GCIPPFFMEDI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205FE8B0)
 
-inline static constexpr unsigned int GCIPPFFMEDI___c_TypeDefinitionIndex = 32489;
+inline static constexpr unsigned int GCIPPFFMEDI___c_TypeDefinitionIndex = 33247;
 
 	class GCIPPFFMEDI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56720);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x635D0);
 		}
 
 		static ::System::Void _cctor()

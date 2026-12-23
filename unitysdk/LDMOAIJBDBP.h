@@ -5,17 +5,17 @@ class FCOEMCEDLNL;
 class LDMOAIJBDBP;
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define LDMOAIJBDBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2DA2A0)
-#define LDMOAIJBDBP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E2DA2B0)
-#define LDMOAIJBDBP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2DA270)
+#define LDMOAIJBDBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F16AA50)
+#define LDMOAIJBDBP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F16AA60)
+#define LDMOAIJBDBP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F16AA20)
 
-inline static constexpr unsigned int LDMOAIJBDBP_TypeDefinitionIndex = 21814;
+inline static constexpr unsigned int LDMOAIJBDBP_TypeDefinitionIndex = 22461;
 
 	class LDMOAIJBDBP : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* KGKLPAMNDBK; // 0x18
-		::RPG::GameCore::DynamicFloat* BJBIBMDPCNP; // 0x20
+		::RPG::GameCore::DynamicFloat* BJBIBMDPCNP; // 0x18
+		::RPG::GameCore::DynamicFloat* KGKLPAMNDBK; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LDMOAIJBDBP_CTOR_OFFSET))(this);

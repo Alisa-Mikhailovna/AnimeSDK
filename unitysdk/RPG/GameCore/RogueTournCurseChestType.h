@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournCurseChestType_TypeDefinitionIndex = 15201;
+	inline static constexpr unsigned int RogueTournCurseChestType_TypeDefinitionIndex = 15569;
 
 	enum class RogueTournCurseChestType : ::System::Int32
 	{

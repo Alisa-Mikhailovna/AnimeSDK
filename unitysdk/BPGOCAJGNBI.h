@@ -6,21 +6,21 @@ namespace RPG::Client { class FuncUnlockData; }
 namespace RPG::GameCore { class FunctionConfigRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BPGOCAJGNBI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCB45F60)
-#define BPGOCAJGNBI_CEKEHDFCHNL_OFFSET UNITYSDK_OFFSET(0xCB45E10)
-#define BPGOCAJGNBI_CTOR_OFFSET UNITYSDK_OFFSET(0xCB45FD0)
-#define BPGOCAJGNBI_MJGKNFEILLI_OFFSET UNITYSDK_OFFSET(0xCB45D10)
-#define BPGOCAJGNBI_MKPNHOKPKJG_OFFSET UNITYSDK_OFFSET(0xCB45EC0)
-#define BPGOCAJGNBI_NPLNADKMELF_OFFSET UNITYSDK_OFFSET(0xCB45D60)
+#define BPGOCAJGNBI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD15B4B0)
+#define BPGOCAJGNBI_CEKEHDFCHNL_OFFSET UNITYSDK_OFFSET(0xD15B350)
+#define BPGOCAJGNBI_CTOR_OFFSET UNITYSDK_OFFSET(0xD15B520)
+#define BPGOCAJGNBI_MJGKNFEILLI_OFFSET UNITYSDK_OFFSET(0xD15B250)
+#define BPGOCAJGNBI_MKPNHOKPKJG_OFFSET UNITYSDK_OFFSET(0xD15B400)
+#define BPGOCAJGNBI_NPLNADKMELF_OFFSET UNITYSDK_OFFSET(0xD15B2A0)
 
-inline static constexpr unsigned int BPGOCAJGNBI_TypeDefinitionIndex = 69965;
+inline static constexpr unsigned int BPGOCAJGNBI_TypeDefinitionIndex = 71167;
 
 	class BPGOCAJGNBI : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* BHINHANLDAL; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* KLLKKBOFKEK; // 0x18
-		::RPG::GameCore::FunctionConfigRow* POBMBPIIJND; // 0x20
+		::RPG::GameCore::FunctionConfigRow* POBMBPIIJND; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* BHINHANLDAL; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* KLLKKBOFKEK; // 0x20
 		::System::Void _ctor(::RPG::GameCore::FunctionConfigRow* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::FunctionConfigRow*))((::PBYTE)hIl2Cpp + BPGOCAJGNBI_CTOR_OFFSET))(this, a1);

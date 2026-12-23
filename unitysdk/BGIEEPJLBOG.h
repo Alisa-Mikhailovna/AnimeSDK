@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchCurrentPlayerMazeSkillLockTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BGIEEPJLBOG_CTOR_OFFSET UNITYSDK_OFFSET(0xBB11350)
-#define BGIEEPJLBOG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB113C0)
+#define BGIEEPJLBOG_CTOR_OFFSET UNITYSDK_OFFSET(0xC223020)
+#define BGIEEPJLBOG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC223090)
 
-inline static constexpr unsigned int BGIEEPJLBOG_TypeDefinitionIndex = 60372;
+inline static constexpr unsigned int BGIEEPJLBOG_TypeDefinitionIndex = 61508;
 
 	class BGIEEPJLBOG
 	{

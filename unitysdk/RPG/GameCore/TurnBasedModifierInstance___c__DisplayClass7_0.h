@@ -6,18 +6,18 @@ namespace RPG::Client { class MonoEffect; }
 namespace RPG::GameCore { class BaseModifierInstance_ModifierEffectData; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define RPG_GAMECORE_TURNBASEDMODIFIERINSTANCE___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF314E60)
-#define RPG_GAMECORE_TURNBASEDMODIFIERINSTANCE___C__DISPLAYCLASS7_0__ATTACHEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xF32A4B0)
+#define RPG_GAMECORE_TURNBASEDMODIFIERINSTANCE___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFCDD1F0)
+#define RPG_GAMECORE_TURNBASEDMODIFIERINSTANCE___C__DISPLAYCLASS7_0__ATTACHEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xFCF2250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnBasedModifierInstance___c__DisplayClass7_0_TypeDefinitionIndex = 56019;
+	inline static constexpr unsigned int TurnBasedModifierInstance___c__DisplayClass7_0_TypeDefinitionIndex = 57148;
 
 	class TurnBasedModifierInstance___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::BaseModifierInstance_ModifierEffectData* effectData; // 0x10
-		::RPG::GameCore::TurnBasedModifierInstance* __4__this; // 0x18
+		::RPG::GameCore::TurnBasedModifierInstance* __4__this; // 0x10
+		::RPG::GameCore::BaseModifierInstance_ModifierEffectData* effectData; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TURNBASEDMODIFIERINSTANCE___C__DISPLAYCLASS7_0_CTOR_OFFSET))(this);

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int GKBBIDBHIEI_TypeDefinitionIndex = 24310;
+inline static constexpr unsigned int GKBBIDBHIEI_TypeDefinitionIndex = 24960;
 
 	class GKBBIDBHIEI : public ::System::Object
 	{

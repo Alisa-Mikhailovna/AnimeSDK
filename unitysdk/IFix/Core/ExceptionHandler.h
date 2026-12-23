@@ -4,22 +4,22 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Type; }
 
-#define IFIX_CORE_EXCEPTIONHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB45760)
+#define IFIX_CORE_EXCEPTIONHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D960D90)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int ExceptionHandler_TypeDefinitionIndex = 7124;
+	inline static constexpr unsigned int ExceptionHandler_TypeDefinitionIndex = 7137;
 
 	class ExceptionHandler : public ::System::Object
 	{
 	public:
 		::System::Type* CatchType; // 0x10
 		::System::Int32 HandlerEnd; // 0x18
-		::IFix::Core::ExceptionHandlerType HandlerType; // 0x1C
+		::System::Int32 TryEnd; // 0x1C
 		::System::Int32 TryStart; // 0x20
-		::System::Int32 HandlerStart; // 0x24
-		::System::Int32 CatchTypeId; // 0x28
-		::System::Int32 TryEnd; // 0x2C
+		::System::Int32 CatchTypeId; // 0x24
+		::IFix::Core::ExceptionHandlerType HandlerType; // 0x28
+		::System::Int32 HandlerStart; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IFIX_CORE_EXCEPTIONHANDLER_CTOR_OFFSET))(this);

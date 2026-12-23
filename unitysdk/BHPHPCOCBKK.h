@@ -3,10 +3,10 @@
 class IHLFEBHOKAP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BHPHPCOCBKK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE26B80)
-#define BHPHPCOCBKK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE26BB0)
+#define BHPHPCOCBKK_CTOR_OFFSET UNITYSDK_OFFSET(0xC53D9E0)
+#define BHPHPCOCBKK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC53DA10)
 
-inline static constexpr unsigned int BHPHPCOCBKK_TypeDefinitionIndex = 55005;
+inline static constexpr unsigned int BHPHPCOCBKK_TypeDefinitionIndex = 56134;
 
 	class BHPHPCOCBKK
 	{

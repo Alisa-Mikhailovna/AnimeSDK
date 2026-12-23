@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpaceZooInteractionCase_TypeDefinitionIndex = 12450;
+	inline static constexpr unsigned int SpaceZooInteractionCase_TypeDefinitionIndex = 12815;
 
 	enum class SpaceZooInteractionCase : ::System::Int32
 	{

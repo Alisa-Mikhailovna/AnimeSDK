@@ -5,17 +5,17 @@ class AJDCLALCDLJ;
 class LPHINGPIEAJ;
 class MBJGGCCKIOC;
 
-#define FEFLMKBBDLO_CTOR_OFFSET UNITYSDK_OFFSET(0x16602980)
+#define FEFLMKBBDLO_CTOR_OFFSET UNITYSDK_OFFSET(0x17129430)
 
-inline static constexpr unsigned int FEFLMKBBDLO_TypeDefinitionIndex = 80056;
+inline static constexpr unsigned int FEFLMKBBDLO_TypeDefinitionIndex = 81637;
 
 	class FEFLMKBBDLO : public ::System::Object
 	{
 	public:
-		::LPHINGPIEAJ* EKLOGGLELCG; // 0x10
+		::MBJGGCCKIOC* EABKOHGCHFP; // 0x10
 		::LPHINGPIEAJ* ICMGBBLCJML; // 0x18
-		::MBJGGCCKIOC* EABKOHGCHFP; // 0x20
-		::AJDCLALCDLJ* HNDBLECKHHH; // 0x28
+		::AJDCLALCDLJ* HNDBLECKHHH; // 0x20
+		::LPHINGPIEAJ* EKLOGGLELCG; // 0x28
 		::AJDCLALCDLJ* CAIOECOMBFM; // 0x30
 		::System::Void _ctor()
 		{

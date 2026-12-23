@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_CRPCAMERABLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF397A50)
+#define RPGTOOLS_TIMELINE_CRPCAMERABLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD6BB60)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CRPCameraBlendConfig_TypeDefinitionIndex = 48916;
+	inline static constexpr unsigned int CRPCameraBlendConfig_TypeDefinitionIndex = 49765;
 
 	class CRPCameraBlendConfig : public ::System::Object
 	{

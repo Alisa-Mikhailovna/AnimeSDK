@@ -9,32 +9,32 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PMHNFBHKCGE_AABALFLGKPE_OFFSET UNITYSDK_OFFSET(0xCC4D630)
-#define PMHNFBHKCGE_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC4DDF0)
-#define PMHNFBHKCGE_DBAGALBCODO_OFFSET UNITYSDK_OFFSET(0xCC4CD50)
-#define PMHNFBHKCGE_FNPMJDIAOCM_OFFSET UNITYSDK_OFFSET(0xCC4C930)
-#define PMHNFBHKCGE_HHOAENGOCFE_OFFSET UNITYSDK_OFFSET(0xCC4D6F0)
-#define PMHNFBHKCGE_JDKCDJNJAOL_OFFSET UNITYSDK_OFFSET(0xCC4DD70)
-#define PMHNFBHKCGE_OICINKKCCCD_OFFSET UNITYSDK_OFFSET(0xCC4D300)
+#define PMHNFBHKCGE_AABALFLGKPE_OFFSET UNITYSDK_OFFSET(0xD4784B0)
+#define PMHNFBHKCGE_CCTOR_OFFSET UNITYSDK_OFFSET(0xD478C70)
+#define PMHNFBHKCGE_DBAGALBCODO_OFFSET UNITYSDK_OFFSET(0xD477BF0)
+#define PMHNFBHKCGE_FNPMJDIAOCM_OFFSET UNITYSDK_OFFSET(0xD4777F0)
+#define PMHNFBHKCGE_HHOAENGOCFE_OFFSET UNITYSDK_OFFSET(0xD478570)
+#define PMHNFBHKCGE_JDKCDJNJAOL_OFFSET UNITYSDK_OFFSET(0xD478BF0)
+#define PMHNFBHKCGE_OICINKKCCCD_OFFSET UNITYSDK_OFFSET(0xD478180)
 
-inline static constexpr unsigned int PMHNFBHKCGE_TypeDefinitionIndex = 57752;
+inline static constexpr unsigned int PMHNFBHKCGE_TypeDefinitionIndex = 58883;
 
 	class PMHNFBHKCGE : public ::System::Object
 	{
 	public:
-		static ::RPG::GameCore::TargetOperationConfigList** StaticGet_KMNIGKAGPAH()
-		{
-			return (::RPG::GameCore::TargetOperationConfigList**)UnitySDK::FromName("", "PMHNFBHKCGE")->GetStaticField(0x735D0);
-		}
-
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_IAOICKALEHJ()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("", "PMHNFBHKCGE")->GetStaticField(0x735D8);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("", "PMHNFBHKCGE")->GetStaticField(0xC640);
+		}
+
+		static ::RPG::GameCore::TargetOperationConfigList** StaticGet_KMNIGKAGPAH()
+		{
+			return (::RPG::GameCore::TargetOperationConfigList**)UnitySDK::FromName("", "PMHNFBHKCGE")->GetStaticField(0xC648);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::DIFEEJPHMJC, ::NDEKPFNFNDD*>** StaticGet_BLLHKPLCIPL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::DIFEEJPHMJC, ::NDEKPFNFNDD*>**)UnitySDK::FromName("", "PMHNFBHKCGE")->GetStaticField(0x735E0);
+			return (::System::Collections::Generic::Dictionary_2<::DIFEEJPHMJC, ::NDEKPFNFNDD*>**)UnitySDK::FromName("", "PMHNFBHKCGE")->GetStaticField(0xC650);
 		}
 
 		static ::System::Void _cctor()

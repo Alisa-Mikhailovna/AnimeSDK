@@ -4,22 +4,22 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTBATTLERESULTBONUS_CLEAR_OFFSET UNITYSDK_OFFSET(0xDA71590)
-#define RPG_CLIENT_GRIDFIGHTBATTLERESULTBONUS_CTOR_OFFSET UNITYSDK_OFFSET(0xDA71660)
-#define RPG_CLIENT_GRIDFIGHTBATTLERESULTBONUS_GET_HASREWARD_OFFSET UNITYSDK_OFFSET(0xDA71600)
-#define RPG_CLIENT_GRIDFIGHTBATTLERESULTBONUS_GET_SRCTYPE_OFFSET UNITYSDK_OFFSET(0xDA71540)
+#define RPG_CLIENT_GRIDFIGHTBATTLERESULTBONUS_CLEAR_OFFSET UNITYSDK_OFFSET(0xE3FE620)
+#define RPG_CLIENT_GRIDFIGHTBATTLERESULTBONUS_CTOR_OFFSET UNITYSDK_OFFSET(0xE3FE6F0)
+#define RPG_CLIENT_GRIDFIGHTBATTLERESULTBONUS_GET_HASREWARD_OFFSET UNITYSDK_OFFSET(0xE3FE690)
+#define RPG_CLIENT_GRIDFIGHTBATTLERESULTBONUS_GET_SRCTYPE_OFFSET UNITYSDK_OFFSET(0xE3FE5D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBattleResultBonus_TypeDefinitionIndex = 65894;
+	inline static constexpr unsigned int GridFightBattleResultBonus_TypeDefinitionIndex = 67082;
 
 	class GridFightBattleResultBonus : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::System::UInt32>* OrbAdds; // 0x10
-		::System::Int32 GoldAdd; // 0x18
+		::System::Int32 ExpAdd; // 0x18
 		::System::Int32 LevelAdd; // 0x1C
-		::System::Int32 ExpAdd; // 0x20
+		::System::Int32 GoldAdd; // 0x20
 		::System::Int32 RoleNumAdd; // 0x24
 		::System::Void _ctor()
 		{

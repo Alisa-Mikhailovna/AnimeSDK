@@ -12,79 +12,79 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE48A4F0)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE48A530)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETMAPUIBRIDGELIST_B__70_0_OFFSET UNITYSDK_OFFSET(0xE48A710)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETMAPUIBRIDGELIST_B__70_1_OFFSET UNITYSDK_OFFSET(0xE48A870)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETONLINEROOMPLAYERBRIEFDISPLAYDATALISTBYFLOOR_B__40_0_OFFSET UNITYSDK_OFFSET(0xE48A650)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETONLINEROOMPLAYERBRIEFDISPLAYDATALIST_B__39_0_OFFSET UNITYSDK_OFFSET(0xE48A610)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETRECENTVISITORLIST_B__69_0_OFFSET UNITYSDK_OFFSET(0xE48A6D0)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GET__FIRSTPENDINGVISITINFO_B__129_0_OFFSET UNITYSDK_OFFSET(0xE48A910)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__TRANSFERTOARRANGEPAGE_B__62_3_OFFSET UNITYSDK_OFFSET(0xE48A690)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__TRYQUERYONLINEROOMSTATUS_B__36_0_OFFSET UNITYSDK_OFFSET(0xE48A580)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C___GETONLINEPLAYERINFOLISTINROOM_B__82_0_OFFSET UNITYSDK_OFFSET(0xE48A900)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C___ONSOCIALPLAYGAMEPLAYOPERATIONSCNOTIFY_B__9_0_OFFSET UNITYSDK_OFFSET(0xE48A540)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE40A30)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEE40A70)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETMAPUIBRIDGELIST_B__70_0_OFFSET UNITYSDK_OFFSET(0xEE40C50)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETMAPUIBRIDGELIST_B__70_1_OFFSET UNITYSDK_OFFSET(0xEE40DB0)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETONLINEROOMPLAYERBRIEFDISPLAYDATALISTBYFLOOR_B__40_0_OFFSET UNITYSDK_OFFSET(0xEE40B90)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETONLINEROOMPLAYERBRIEFDISPLAYDATALIST_B__39_0_OFFSET UNITYSDK_OFFSET(0xEE40B50)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GETRECENTVISITORLIST_B__69_0_OFFSET UNITYSDK_OFFSET(0xEE40C10)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__GET__FIRSTPENDINGVISITINFO_B__129_0_OFFSET UNITYSDK_OFFSET(0xEE40E50)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__TRANSFERTOARRANGEPAGE_B__62_3_OFFSET UNITYSDK_OFFSET(0xEE40BD0)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__TRYQUERYONLINEROOMSTATUS_B__36_0_OFFSET UNITYSDK_OFFSET(0xEE40AC0)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C___GETONLINEPLAYERINFOLISTINROOM_B__82_0_OFFSET UNITYSDK_OFFSET(0xEE40E40)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C___ONSOCIALPLAYGAMEPLAYOPERATIONSCNOTIFY_B__9_0_OFFSET UNITYSDK_OFFSET(0xEE40A80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OnlinePlayRoomModule___c_TypeDefinitionIndex = 68338;
+	inline static constexpr unsigned int OnlinePlayRoomModule___c_TypeDefinitionIndex = 69530;
 
 	class OnlinePlayRoomModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::JBJNJPAOCDA*>** StaticGet___9__39_0()
-		{
-			return (::System::Comparison_1<::JBJNJPAOCDA*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17AF0);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::OnlinePlayRoomRecentVisitorInfo*>** StaticGet___9__69_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::OnlinePlayRoomRecentVisitorInfo*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17AF8);
-		}
-
-		static ::System::Comparison_1<::JBJNJPAOCDA*>** StaticGet___9__40_0()
-		{
-			return (::System::Comparison_1<::JBJNJPAOCDA*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B00);
-		}
-
-		static ::System::Func_2<::JBJNJPAOCDA*, ::System::Boolean>** StaticGet___9__82_0()
-		{
-			return (::System::Func_2<::JBJNJPAOCDA*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B08);
-		}
-
-		static ::System::Func_2<::KHBEIDOCBCN*, ::RPG::Client::SocialPlay::SocialPlayMapUIBridge*>** StaticGet___9__70_1()
-		{
-			return (::System::Func_2<::KHBEIDOCBCN*, ::RPG::Client::SocialPlay::SocialPlayMapUIBridge*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B10);
-		}
-
-		static ::System::Action** StaticGet___9__9_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B18);
-		}
-
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__129_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B20);
-		}
-
-		static ::System::Action** StaticGet___9__62_3()
-		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B28);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26B70);
 		}
 
 		static ::System::Action_1<::System::Boolean>** StaticGet___9__36_0()
 		{
-			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B30);
+			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26B78);
+		}
+
+		static ::System::Func_2<::JBJNJPAOCDA*, ::System::Boolean>** StaticGet___9__82_0()
+		{
+			return (::System::Func_2<::JBJNJPAOCDA*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26B80);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::OnlinePlayRoomRecentVisitorInfo*>** StaticGet___9__69_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::OnlinePlayRoomRecentVisitorInfo*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26B88);
+		}
+
+		static ::System::Comparison_1<::JBJNJPAOCDA*>** StaticGet___9__40_0()
+		{
+			return (::System::Comparison_1<::JBJNJPAOCDA*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26B90);
+		}
+
+		static ::System::Comparison_1<::JBJNJPAOCDA*>** StaticGet___9__39_0()
+		{
+			return (::System::Comparison_1<::JBJNJPAOCDA*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26B98);
+		}
+
+		static ::System::Action** StaticGet___9__62_3()
+		{
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26BA0);
+		}
+
+		static ::System::Action** StaticGet___9__9_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26BA8);
+		}
+
+		static ::System::Func_2<::KHBEIDOCBCN*, ::RPG::Client::SocialPlay::SocialPlayMapUIBridge*>** StaticGet___9__70_1()
+		{
+			return (::System::Func_2<::KHBEIDOCBCN*, ::RPG::Client::SocialPlay::SocialPlayMapUIBridge*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26BB0);
 		}
 
 		static ::System::Comparison_1<::KHBEIDOCBCN*>** StaticGet___9__70_0()
 		{
-			return (::System::Comparison_1<::KHBEIDOCBCN*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B38);
+			return (::System::Comparison_1<::KHBEIDOCBCN*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26BB8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x17B40);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x26BC0);
 		}
 
 		static ::System::Void _cctor()

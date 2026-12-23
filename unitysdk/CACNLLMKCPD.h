@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CACNLLMKCPD_TypeDefinitionIndex = 54030;
+inline static constexpr unsigned int CACNLLMKCPD_TypeDefinitionIndex = 55159;
 
 	struct alignas(4) CACNLLMKCPD
 	{

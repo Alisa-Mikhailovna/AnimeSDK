@@ -4,18 +4,18 @@
 class CEINLELLFLF;
 namespace System { class Object; }
 
-#define CEINLELLFLF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F35B040)
-#define CEINLELLFLF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F35B080)
-#define CEINLELLFLF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F35B090)
+#define CEINLELLFLF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202285A0)
+#define CEINLELLFLF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202285E0)
+#define CEINLELLFLF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x202285F0)
 
-inline static constexpr unsigned int CEINLELLFLF___c_TypeDefinitionIndex = 33169;
+inline static constexpr unsigned int CEINLELLFLF___c_TypeDefinitionIndex = 33927;
 
 	class CEINLELLFLF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E240);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55F10);
 		}
 
 		static ::System::Void _cctor()

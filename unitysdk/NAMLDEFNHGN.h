@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-inline static constexpr unsigned int NAMLDEFNHGN_TypeDefinitionIndex = 50338;
+inline static constexpr unsigned int NAMLDEFNHGN_TypeDefinitionIndex = 51195;
 
 	class NAMLDEFNHGN : public ::System::Object
 	{

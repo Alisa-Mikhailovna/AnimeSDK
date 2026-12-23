@@ -4,16 +4,16 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_TriggerBossSpecialEffect; }
 
-#define BOIKLKGBAKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D74A420)
-#define BOIKLKGBAKA_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D74A430)
+#define BOIKLKGBAKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E58D440)
+#define BOIKLKGBAKA_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E58D450)
 
-inline static constexpr unsigned int BOIKLKGBAKA_TypeDefinitionIndex = 37232;
+inline static constexpr unsigned int BOIKLKGBAKA_TypeDefinitionIndex = 37892;
 
 	class BOIKLKGBAKA : public ::AJBKGPOEBFG
 	{
 	public:
-		::EHMBINMCDGN* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::DiceCombatTaskConfig_TriggerBossSpecialEffect* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::DiceCombatTaskConfig_TriggerBossSpecialEffect* IGHAHBNLIJA; // 0x18
+		::EHMBINMCDGN* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::DiceCombatTaskConfig_TriggerBossSpecialEffect* a1, ::EHMBINMCDGN* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatTaskConfig_TriggerBossSpecialEffect*, ::EHMBINMCDGN*))((::PBYTE)hIl2Cpp + BOIKLKGBAKA_CTOR_OFFSET))(this, a1, a2);

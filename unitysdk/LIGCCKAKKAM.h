@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define LIGCCKAKKAM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF62C60)
+#define LIGCCKAKKAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6C2180)
 
-inline static constexpr unsigned int LIGCCKAKKAM_TypeDefinitionIndex = 49731;
+inline static constexpr unsigned int LIGCCKAKKAM_TypeDefinitionIndex = 50593;
 
 	class LIGCCKAKKAM : public ::UnityEngine::Playables::PlayableBehaviour
 	{

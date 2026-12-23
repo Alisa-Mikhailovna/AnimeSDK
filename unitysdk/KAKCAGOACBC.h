@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideAdventureCharacterTiltConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KAKCAGOACBC_CTOR_OFFSET UNITYSDK_OFFSET(0xBB5F900)
-#define KAKCAGOACBC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB5F930)
+#define KAKCAGOACBC_CTOR_OFFSET UNITYSDK_OFFSET(0xC1FBB20)
+#define KAKCAGOACBC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1FBB50)
 
-inline static constexpr unsigned int KAKCAGOACBC_TypeDefinitionIndex = 54206;
+inline static constexpr unsigned int KAKCAGOACBC_TypeDefinitionIndex = 55335;
 
 	class KAKCAGOACBC
 	{

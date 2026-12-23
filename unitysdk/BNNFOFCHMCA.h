@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class IIAJFCNCMEB;
 
-#define BNNFOFCHMCA_CTOR_OFFSET UNITYSDK_OFFSET(0xC762A20)
+#define BNNFOFCHMCA_CTOR_OFFSET UNITYSDK_OFFSET(0xD131F70)
 
-inline static constexpr unsigned int BNNFOFCHMCA_TypeDefinitionIndex = 83328;
+inline static constexpr unsigned int BNNFOFCHMCA_TypeDefinitionIndex = 85255;
 
 	class BNNFOFCHMCA : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FinalityBattleDifficultyLevel_TypeDefinitionIndex = 11659;
+	inline static constexpr unsigned int FinalityBattleDifficultyLevel_TypeDefinitionIndex = 12022;
 
 	enum class FinalityBattleDifficultyLevel : ::System::Int32
 	{

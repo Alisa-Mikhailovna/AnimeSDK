@@ -6,14 +6,14 @@ namespace RPG::Editor { class SkillLineAssetConfig; }
 namespace RPG::Editor { class SkillPointAssetConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_EDITOR_SKILLASSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6C8E0)
-#define RPG_EDITOR_SKILLASSETCONFIG_HPHIBKHKKBL_OFFSET UNITYSDK_OFFSET(0xEF6C7E0)
-#define RPG_EDITOR_SKILLASSETCONFIG_IHEPDJJJOBA_OFFSET UNITYSDK_OFFSET(0xEF6BFA0)
-#define RPG_EDITOR_SKILLASSETCONFIG_NCLDGKBDNHM_OFFSET UNITYSDK_OFFSET(0xEF6C0B0)
+#define RPG_EDITOR_SKILLASSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF963D60)
+#define RPG_EDITOR_SKILLASSETCONFIG_HPHIBKHKKBL_OFFSET UNITYSDK_OFFSET(0xF963C60)
+#define RPG_EDITOR_SKILLASSETCONFIG_IHEPDJJJOBA_OFFSET UNITYSDK_OFFSET(0xF963420)
+#define RPG_EDITOR_SKILLASSETCONFIG_NCLDGKBDNHM_OFFSET UNITYSDK_OFFSET(0xF963530)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int SkillAssetConfig_TypeDefinitionIndex = 53140;
+	inline static constexpr unsigned int SkillAssetConfig_TypeDefinitionIndex = 54252;
 
 	class SkillAssetConfig : public ::System::Object
 	{

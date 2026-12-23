@@ -6,21 +6,21 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NLPGEOGDHKA_BABODMNHICM_OFFSET UNITYSDK_OFFSET(0xC5613D0)
-#define NLPGEOGDHKA_BIHMKFMBLPD_OFFSET UNITYSDK_OFFSET(0xC5610E0)
-#define NLPGEOGDHKA_CTOR_OFFSET UNITYSDK_OFFSET(0xC5614A0)
-#define NLPGEOGDHKA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC5609D0)
-#define NLPGEOGDHKA_GOLDLOOIIGF_OFFSET UNITYSDK_OFFSET(0xC560E00)
-#define NLPGEOGDHKA_LPPFEMHGCLH_OFFSET UNITYSDK_OFFSET(0xC560AF0)
+#define NLPGEOGDHKA_BABODMNHICM_OFFSET UNITYSDK_OFFSET(0xCD15880)
+#define NLPGEOGDHKA_BIHMKFMBLPD_OFFSET UNITYSDK_OFFSET(0xCD15590)
+#define NLPGEOGDHKA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD15950)
+#define NLPGEOGDHKA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCD14E80)
+#define NLPGEOGDHKA_GOLDLOOIIGF_OFFSET UNITYSDK_OFFSET(0xCD152B0)
+#define NLPGEOGDHKA_LPPFEMHGCLH_OFFSET UNITYSDK_OFFSET(0xCD14FA0)
 
-inline static constexpr unsigned int NLPGEOGDHKA_TypeDefinitionIndex = 77649;
+inline static constexpr unsigned int NLPGEOGDHKA_TypeDefinitionIndex = 78893;
 
 	class NLPGEOGDHKA : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* CJJAHIJOJMN; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::HashSet_1<::System::UInt32>*>* BDMJFJAHFGN; // 0x18
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* LDLIFOBHINC; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::HashSet_1<::System::UInt32>*>* BDMJFJAHFGN; // 0x10
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* LDLIFOBHINC; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* CJJAHIJOJMN; // 0x20
 		::System::Boolean HHGMFCMPCIK; // 0x28
 		::System::Void _ctor()
 		{

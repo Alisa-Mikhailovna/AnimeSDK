@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_ModifierActionWrapper_TypeDefinitionIndex = 41523;
+	inline static constexpr unsigned int HEU_ModifierActionWrapper_TypeDefinitionIndex = 42181;
 
 	enum class HEU_ModifierActionWrapper : ::System::Int32
 	{

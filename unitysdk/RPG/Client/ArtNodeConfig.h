@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ARTNODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF4620)
-#define RPG_CLIENT_ARTNODECONFIG_GETASSETPATHWITHLOD_OFFSET UNITYSDK_OFFSET(0xCFF4580)
+#define RPG_CLIENT_ARTNODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E4F70)
+#define RPG_CLIENT_ARTNODECONFIG_GETASSETPATHWITHLOD_OFFSET UNITYSDK_OFFSET(0xD8E4ED0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ArtNodeConfig_TypeDefinitionIndex = 70263;
+	inline static constexpr unsigned int ArtNodeConfig_TypeDefinitionIndex = 71465;
 
 	class ArtNodeConfig : public ::UnityEngine::MonoBehaviour
 	{

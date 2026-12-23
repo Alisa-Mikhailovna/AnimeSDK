@@ -8,12 +8,12 @@ namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_CHARACTERDISSOLVE_CTOR_OFFSET UNITYSDK_OFFSET(0xD32D080)
-#define RPG_CLIENT_CHARACTERDISSOLVE_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xD32D030)
+#define RPG_CLIENT_CHARACTERDISSOLVE_CTOR_OFFSET UNITYSDK_OFFSET(0xDC647D0)
+#define RPG_CLIENT_CHARACTERDISSOLVE_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xDC64780)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CharacterDissolve_TypeDefinitionIndex = 72230;
+	inline static constexpr unsigned int CharacterDissolve_TypeDefinitionIndex = 73443;
 
 	class CharacterDissolve
 	{

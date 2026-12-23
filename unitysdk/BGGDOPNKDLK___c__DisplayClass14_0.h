@@ -6,20 +6,20 @@ class CKEIGJNHMDN;
 class OIKDLNCBPFM;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BGGDOPNKDLK___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D73C090)
-#define BGGDOPNKDLK___C__DISPLAYCLASS14_0__GETFARTARGETROUGHGOALWEIGHTCOMPUTER_B__0_OFFSET UNITYSDK_OFFSET(0x1D73EBF0)
-#define BGGDOPNKDLK___C__DISPLAYCLASS14_0__GETFARTARGETROUGHGOALWEIGHTCOMPUTER_B__1_OFFSET UNITYSDK_OFFSET(0x1D73EC50)
+#define BGGDOPNKDLK___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E57F060)
+#define BGGDOPNKDLK___C__DISPLAYCLASS14_0__GETFARTARGETROUGHGOALWEIGHTCOMPUTER_B__0_OFFSET UNITYSDK_OFFSET(0x1E581BE0)
+#define BGGDOPNKDLK___C__DISPLAYCLASS14_0__GETFARTARGETROUGHGOALWEIGHTCOMPUTER_B__1_OFFSET UNITYSDK_OFFSET(0x1E581C40)
 
-inline static constexpr unsigned int BGGDOPNKDLK___c__DisplayClass14_0_TypeDefinitionIndex = 38195;
+inline static constexpr unsigned int BGGDOPNKDLK___c__DisplayClass14_0_TypeDefinitionIndex = 38855;
 
 	class BGGDOPNKDLK___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>* preferPos; // 0x10
-		::System::Int32 yDiff; // 0x18
-		::System::Int32 xDiff; // 0x1C
-		::System::Int32 targetX; // 0x20
-		::System::Int32 targetY; // 0x24
+		::System::Int32 xDiff; // 0x18
+		::System::Int32 targetY; // 0x1C
+		::System::Int32 yDiff; // 0x20
+		::System::Int32 targetX; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BGGDOPNKDLK___C__DISPLAYCLASS14_0_CTOR_OFFSET))(this);

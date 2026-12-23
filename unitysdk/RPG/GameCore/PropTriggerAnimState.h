@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PropTriggerAnimState; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPTRIGGERANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB73850)
-#define RPG_GAMECORE_PROPTRIGGERANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB73880)
-#define RPG_GAMECORE_PROPTRIGGERANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB73800)
+#define RPG_GAMECORE_PROPTRIGGERANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4B670)
+#define RPG_GAMECORE_PROPTRIGGERANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA4B6A0)
+#define RPG_GAMECORE_PROPTRIGGERANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA4B620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropTriggerAnimState_TypeDefinitionIndex = 20736;
+	inline static constexpr unsigned int PropTriggerAnimState_TypeDefinitionIndex = 21383;
 
 	class PropTriggerAnimState : public ::RPG::GameCore::TaskConfig
 	{

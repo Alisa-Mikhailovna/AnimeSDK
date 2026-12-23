@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OODEOHIDMEG;
 
-#define FLCFGOAOKNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34A70)
+#define FLCFGOAOKNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA4CB0)
 
-inline static constexpr unsigned int FLCFGOAOKNL_TypeDefinitionIndex = 44864;
+inline static constexpr unsigned int FLCFGOAOKNL_TypeDefinitionIndex = 45561;
 
 	class FLCFGOAOKNL : public ::System::Object
 	{

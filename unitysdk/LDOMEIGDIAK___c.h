@@ -4,18 +4,18 @@
 class LDOMEIGDIAK;
 namespace System { class Object; }
 
-#define LDOMEIGDIAK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC404D0)
-#define LDOMEIGDIAK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC40510)
-#define LDOMEIGDIAK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FC40520)
+#define LDOMEIGDIAK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B1EBF0)
+#define LDOMEIGDIAK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B1EC30)
+#define LDOMEIGDIAK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20B1EC40)
 
-inline static constexpr unsigned int LDOMEIGDIAK___c_TypeDefinitionIndex = 32787;
+inline static constexpr unsigned int LDOMEIGDIAK___c_TypeDefinitionIndex = 33545;
 
 	class LDOMEIGDIAK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BBF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x127F0);
 		}
 
 		static ::System::Void _cctor()

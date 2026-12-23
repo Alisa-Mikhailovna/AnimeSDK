@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/UIFloatingTextType.h"
 #include "unitysdk/System/Object.h"
-class ANJOILDLGOC_COICIMMBADI;
+class ANJOILDLGOC_NOACOMJMMEG;
 
-#define ANJOILDLGOC___C__DISPLAYCLASS178_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1670C100)
-#define ANJOILDLGOC___C__DISPLAYCLASS178_0___TRYSETUPMARKPANEL_B__0_OFFSET UNITYSDK_OFFSET(0x1670DF70)
+#define ANJOILDLGOC___C__DISPLAYCLASS178_0_CTOR_OFFSET UNITYSDK_OFFSET(0x170C0950)
+#define ANJOILDLGOC___C__DISPLAYCLASS178_0___TRYSETUPMARKPANEL_B__0_OFFSET UNITYSDK_OFFSET(0x170C2810)
 
-inline static constexpr unsigned int ANJOILDLGOC___c__DisplayClass178_0_TypeDefinitionIndex = 74450;
+inline static constexpr unsigned int ANJOILDLGOC___c__DisplayClass178_0_TypeDefinitionIndex = 75661;
 
 	class ANJOILDLGOC___c__DisplayClass178_0 : public ::System::Object
 	{
@@ -18,9 +18,9 @@ inline static constexpr unsigned int ANJOILDLGOC___c__DisplayClass178_0_TypeDefi
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANJOILDLGOC___C__DISPLAYCLASS178_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean __TrySetupMarkPanel_b__0(::ANJOILDLGOC_COICIMMBADI* a1)
+		::System::Boolean __TrySetupMarkPanel_b__0(::ANJOILDLGOC_NOACOMJMMEG* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::ANJOILDLGOC_COICIMMBADI*))((::PBYTE)hIl2Cpp + ANJOILDLGOC___C__DISPLAYCLASS178_0___TRYSETUPMARKPANEL_B__0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::ANJOILDLGOC_NOACOMJMMEG*))((::PBYTE)hIl2Cpp + ANJOILDLGOC___C__DISPLAYCLASS178_0___TRYSETUPMARKPANEL_B__0_OFFSET))(this, a1);
 		}
 
 	};

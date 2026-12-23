@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace HoudiniEngineUnity { class Test_HAPI_TransformEuler; }
 
-#define HOUDINIENGINEUNITY_TEST_HAPI_TRANSFORMEULER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB3B300)
-#define HOUDINIENGINEUNITY_TEST_HAPI_TRANSFORMEULER_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CB3B320)
+#define HOUDINIENGINEUNITY_TEST_HAPI_TRANSFORMEULER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D956930)
+#define HOUDINIENGINEUNITY_TEST_HAPI_TRANSFORMEULER_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D956950)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_HAPI_TransformEuler_TypeDefinitionIndex = 41681;
+	inline static constexpr unsigned int Test_HAPI_TransformEuler_TypeDefinitionIndex = 42339;
 
 	class Test_HAPI_TransformEuler : public ::System::Object
 	{

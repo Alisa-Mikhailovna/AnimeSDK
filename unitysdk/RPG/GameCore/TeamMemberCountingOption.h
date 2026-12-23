@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamMemberCountingOption_TypeDefinitionIndex = 18456;
+	inline static constexpr unsigned int TeamMemberCountingOption_TypeDefinitionIndex = 19076;
 
 	enum class TeamMemberCountingOption : ::System::UInt32
 	{

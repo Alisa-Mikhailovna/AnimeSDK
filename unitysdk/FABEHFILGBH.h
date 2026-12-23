@@ -6,10 +6,10 @@
 #include "unitysdk/GCACCBNIGKA.h"
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define FABEHFILGBH_ELOBECJCAHO_OFFSET UNITYSDK_OFFSET(0x16577750)
-#define FABEHFILGBH_MNPFDFDBMNG_OFFSET UNITYSDK_OFFSET(0x16576DB0)
+#define FABEHFILGBH_ELOBECJCAHO_OFFSET UNITYSDK_OFFSET(0x17051270)
+#define FABEHFILGBH_MNPFDFDBMNG_OFFSET UNITYSDK_OFFSET(0x170508D0)
 
-inline static constexpr unsigned int FABEHFILGBH_TypeDefinitionIndex = 63580;
+inline static constexpr unsigned int FABEHFILGBH_TypeDefinitionIndex = 64758;
 
 	class FABEHFILGBH : public ::System::Object
 	{

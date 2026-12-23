@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Prop { class TimeRewindParterrePuzzleContainerConfig; }
 
-#define RPG_CLIENT_PROP_TIMEREWINDPARTERREPUZZLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE82CBC0)
+#define RPG_CLIENT_PROP_TIMEREWINDPARTERREPUZZLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF1E2790)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int TimeRewindParterrePuzzleConfig_TypeDefinitionIndex = 81677;
+	inline static constexpr unsigned int TimeRewindParterrePuzzleConfig_TypeDefinitionIndex = 83582;
 
 	class TimeRewindParterrePuzzleConfig : public ::System::Object
 	{

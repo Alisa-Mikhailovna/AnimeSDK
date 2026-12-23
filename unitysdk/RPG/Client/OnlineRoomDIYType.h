@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OnlineRoomDIYType_TypeDefinitionIndex = 10332;
+	inline static constexpr unsigned int OnlineRoomDIYType_TypeDefinitionIndex = 10623;
 
 	enum class OnlineRoomDIYType : ::System::Int32
 	{

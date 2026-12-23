@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SyncBattleEventPropertyValues; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGBICBDKMAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C75A0)
-#define MGBICBDKMAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1C75D0)
+#define MGBICBDKMAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC94B4D0)
+#define MGBICBDKMAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC94B500)
 
-inline static constexpr unsigned int MGBICBDKMAG_TypeDefinitionIndex = 60028;
+inline static constexpr unsigned int MGBICBDKMAG_TypeDefinitionIndex = 61164;
 
 	class MGBICBDKMAG
 	{

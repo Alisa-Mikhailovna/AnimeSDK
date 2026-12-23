@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EvolveBuildGearResonanceEffectType_TypeDefinitionIndex = 65218;
+	inline static constexpr unsigned int EvolveBuildGearResonanceEffectType_TypeDefinitionIndex = 66402;
 
 	enum class EvolveBuildGearResonanceEffectType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleEventButtonSlotType_TypeDefinitionIndex = 16692;
+	inline static constexpr unsigned int BattleEventButtonSlotType_TypeDefinitionIndex = 17127;
 
 	enum class BattleEventButtonSlotType : ::System::Int32
 	{

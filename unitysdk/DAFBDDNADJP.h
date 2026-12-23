@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareBP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DAFBDDNADJP_CTOR_OFFSET UNITYSDK_OFFSET(0xE9247D0)
-#define DAFBDDNADJP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE924800)
+#define DAFBDDNADJP_CTOR_OFFSET UNITYSDK_OFFSET(0xF5ABAA0)
+#define DAFBDDNADJP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5ABAD0)
 
-inline static constexpr unsigned int DAFBDDNADJP_TypeDefinitionIndex = 55680;
+inline static constexpr unsigned int DAFBDDNADJP_TypeDefinitionIndex = 56809;
 
 	class DAFBDDNADJP
 	{

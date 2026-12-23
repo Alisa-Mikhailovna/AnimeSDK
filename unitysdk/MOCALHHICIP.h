@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MOCALHHICIP_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E3570)
+#define MOCALHHICIP_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7AC50)
 
-inline static constexpr unsigned int MOCALHHICIP_TypeDefinitionIndex = 75407;
+inline static constexpr unsigned int MOCALHHICIP_TypeDefinitionIndex = 76641;
 
 	class MOCALHHICIP : public ::System::Object
 	{

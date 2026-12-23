@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsCharacterWeaknessActivated; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PJPGIEJCPOF_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC9150)
-#define PJPGIEJCPOF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBC9180)
+#define PJPGIEJCPOF_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E6DF0)
+#define PJPGIEJCPOF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD3E6E20)
 
-inline static constexpr unsigned int PJPGIEJCPOF_TypeDefinitionIndex = 55806;
+inline static constexpr unsigned int PJPGIEJCPOF_TypeDefinitionIndex = 56935;
 
 	class PJPGIEJCPOF
 	{

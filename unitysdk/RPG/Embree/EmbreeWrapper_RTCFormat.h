@@ -3,7 +3,7 @@
 
 namespace RPG::Embree
 {
-	inline static constexpr unsigned int EmbreeWrapper_RTCFormat_TypeDefinitionIndex = 48047;
+	inline static constexpr unsigned int EmbreeWrapper_RTCFormat_TypeDefinitionIndex = 48893;
 
 	enum class EmbreeWrapper_RTCFormat : ::System::Int32
 	{

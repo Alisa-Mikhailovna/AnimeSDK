@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SoldierLineupPatrolStatus_TypeDefinitionIndex = 53549;
+	inline static constexpr unsigned int SoldierLineupPatrolStatus_TypeDefinitionIndex = 54662;
 
 	enum class SoldierLineupPatrolStatus : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class FABKOODPCLA;
 namespace System { class Object; }
 
-#define FABKOODPCLA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6011D0)
-#define FABKOODPCLA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F601210)
-#define FABKOODPCLA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F601220)
+#define FABKOODPCLA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204D0A70)
+#define FABKOODPCLA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204D0AB0)
+#define FABKOODPCLA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x204D0AC0)
 
-inline static constexpr unsigned int FABKOODPCLA___c_TypeDefinitionIndex = 33527;
+inline static constexpr unsigned int FABKOODPCLA___c_TypeDefinitionIndex = 34285;
 
 	class FABKOODPCLA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54E30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43650);
 		}
 
 		static ::System::Void _cctor()

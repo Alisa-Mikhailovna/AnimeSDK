@@ -5,21 +5,21 @@
 namespace System { class String; }
 namespace UnityEngine { class GUILayoutOption; }
 
-#define DBJGGNJFJDI_CTOR_OFFSET UNITYSDK_OFFSET(0xEB86B60)
-#define DBJGGNJFJDI_FHKHOKLDGIC_OFFSET UNITYSDK_OFFSET(0xEB86BD0)
-#define DBJGGNJFJDI_HAFBDMJEGAG_OFFSET UNITYSDK_OFFSET(0xEB86D10)
-#define DBJGGNJFJDI_HPCPFBKDDAL_OFFSET UNITYSDK_OFFSET(0xEB86C70)
+#define DBJGGNJFJDI_CTOR_OFFSET UNITYSDK_OFFSET(0xF8416C0)
+#define DBJGGNJFJDI_FHKHOKLDGIC_OFFSET UNITYSDK_OFFSET(0xF841730)
+#define DBJGGNJFJDI_HAFBDMJEGAG_OFFSET UNITYSDK_OFFSET(0xF841870)
+#define DBJGGNJFJDI_HPCPFBKDDAL_OFFSET UNITYSDK_OFFSET(0xF8417D0)
 
-inline static constexpr unsigned int DBJGGNJFJDI_TypeDefinitionIndex = 50632;
+inline static constexpr unsigned int DBJGGNJFJDI_TypeDefinitionIndex = 51489;
 
 	class DBJGGNJFJDI : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::String*>* PMNMJEKKIJP; // 0x10
 		::System::String* IOCBBJLGEAJ; // 0x18
-		::System::Int32 MDBPILHONEH; // 0x20
-		::System::Single KHBCIBHMIOG; // 0x24
-		::UnityEngine::Vector2 BKIHBBGJAPK; // 0x28
+		::System::Single KHBCIBHMIOG; // 0x20
+		::UnityEngine::Vector2 BKIHBBGJAPK; // 0x24
+		::System::Int32 MDBPILHONEH; // 0x2C
 		::System::Boolean LOFJANMAILC; // 0x30
 		::System::Void _ctor(::Il2CppArray<::System::String*>* a1, ::System::Int32 a2)
 		{

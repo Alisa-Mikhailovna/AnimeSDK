@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TacticsCardType_TypeDefinitionIndex = 11360;
+	inline static constexpr unsigned int TacticsCardType_TypeDefinitionIndex = 11692;
 
 	enum class TacticsCardType : ::System::Int32
 	{

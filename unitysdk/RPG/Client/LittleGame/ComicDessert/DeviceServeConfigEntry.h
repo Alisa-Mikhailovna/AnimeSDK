@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_DEVICESERVECONFIGENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xDE91910)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_DEVICESERVECONFIGENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xE84B2B0)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int DeviceServeConfigEntry_TypeDefinitionIndex = 80098;
+	inline static constexpr unsigned int DeviceServeConfigEntry_TypeDefinitionIndex = 81679;
 
 	class DeviceServeConfigEntry : public ::System::Object
 	{

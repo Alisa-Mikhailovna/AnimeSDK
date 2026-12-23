@@ -5,25 +5,25 @@ namespace RPG::Client { class MonopolyJackpotData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_MONOPOLYJACKPOTINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2F0F60)
-#define RPG_CLIENT_MONOPOLYJACKPOTINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE2F0FA0)
-#define RPG_CLIENT_MONOPOLYJACKPOTINFO___C__GETJACKPOTDATAS_B__8_0_OFFSET UNITYSDK_OFFSET(0xE2F0FB0)
+#define RPG_CLIENT_MONOPOLYJACKPOTINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xECA5CC0)
+#define RPG_CLIENT_MONOPOLYJACKPOTINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xECA5D00)
+#define RPG_CLIENT_MONOPOLYJACKPOTINFO___C__GETJACKPOTDATAS_B__8_0_OFFSET UNITYSDK_OFFSET(0xECA5D10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonopolyJackpotInfo___c_TypeDefinitionIndex = 68200;
+	inline static constexpr unsigned int MonopolyJackpotInfo___c_TypeDefinitionIndex = 69392;
 
 	class MonopolyJackpotInfo___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x67300);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x8F30);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::MonopolyJackpotData*>** StaticGet___9__8_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::MonopolyJackpotData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x67308);
+			return (::System::Comparison_1<::RPG::Client::MonopolyJackpotData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x8F38);
 		}
 
 		static ::System::Void _cctor()

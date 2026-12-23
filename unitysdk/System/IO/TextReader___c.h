@@ -4,10 +4,10 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SYSTEM_IO_TEXTREADER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D3F6CE0)
-#define SYSTEM_IO_TEXTREADER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D3F6D10)
-#define SYSTEM_IO_TEXTREADER___C___CCTOR_B__22_0_OFFSET UNITYSDK_OFFSET(0x1D3F6D20)
-#define SYSTEM_IO_TEXTREADER___C___CCTOR_B__22_1_OFFSET UNITYSDK_OFFSET(0x1D3F6DE0)
+#define SYSTEM_IO_TEXTREADER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E236000)
+#define SYSTEM_IO_TEXTREADER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E236030)
+#define SYSTEM_IO_TEXTREADER___C___CCTOR_B__22_0_OFFSET UNITYSDK_OFFSET(0x1E236040)
+#define SYSTEM_IO_TEXTREADER___C___CCTOR_B__22_1_OFFSET UNITYSDK_OFFSET(0x1E236100)
 
 namespace System::IO
 {
@@ -18,7 +18,7 @@ namespace System::IO
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.IO", "<>c")->GetStaticField(0x18D40);
+			return (::System::Object**)UnitySDK::FromName("System.IO", "<>c")->GetStaticField(0x13650);
 		}
 
 		static ::System::Void _cctor()

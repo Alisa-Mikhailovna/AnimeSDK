@@ -6,17 +6,17 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AKTRIGGERHANDLER_AWAKE_OFFSET UNITYSDK_OFFSET(0x208C7EB0)
-#define AKTRIGGERHANDLER_CCTOR_OFFSET UNITYSDK_OFFSET(0x208C9060)
-#define AKTRIGGERHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0x208C8FD0)
-#define AKTRIGGERHANDLER_DODESTROY_OFFSET UNITYSDK_OFFSET(0x208C8710)
-#define AKTRIGGERHANDLER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x208C86C0)
-#define AKTRIGGERHANDLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x208C8D10)
-#define AKTRIGGERHANDLER_REGISTERTRIGGERS_OFFSET UNITYSDK_OFFSET(0x208C80B0)
-#define AKTRIGGERHANDLER_START_OFFSET UNITYSDK_OFFSET(0x208C8560)
-#define AKTRIGGERHANDLER_UNREGISTERTRIGGERS_OFFSET UNITYSDK_OFFSET(0x208C8910)
+#define AKTRIGGERHANDLER_AWAKE_OFFSET UNITYSDK_OFFSET(0x217BEB30)
+#define AKTRIGGERHANDLER_CCTOR_OFFSET UNITYSDK_OFFSET(0x217BFBE0)
+#define AKTRIGGERHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0x217BFB50)
+#define AKTRIGGERHANDLER_DODESTROY_OFFSET UNITYSDK_OFFSET(0x217BF2F0)
+#define AKTRIGGERHANDLER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x217BF2A0)
+#define AKTRIGGERHANDLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x217BF890)
+#define AKTRIGGERHANDLER_REGISTERTRIGGERS_OFFSET UNITYSDK_OFFSET(0x217BED30)
+#define AKTRIGGERHANDLER_START_OFFSET UNITYSDK_OFFSET(0x217BF140)
+#define AKTRIGGERHANDLER_UNREGISTERTRIGGERS_OFFSET UNITYSDK_OFFSET(0x217BF4F0)
 
-inline static constexpr unsigned int AkTriggerHandler_TypeDefinitionIndex = 46042;
+inline static constexpr unsigned int AkTriggerHandler_TypeDefinitionIndex = 46870;
 
 	class AkTriggerHandler : public ::UnityEngine::MonoBehaviour
 	{
@@ -27,7 +27,7 @@ inline static constexpr unsigned int AkTriggerHandler_TypeDefinitionIndex = 4604
 		::System::Boolean useOtherObject; // 0x28
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::String*>** StaticGet_triggerTypes()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::String*>**)UnitySDK::FromName("", "AkTriggerHandler")->GetStaticField(0xA740);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::String*>**)UnitySDK::FromName("", "AkTriggerHandler")->GetStaticField(0x599B0);
 		}
 
 		// static const ::System::Object AWAKE_TRIGGER_ID; // 0x0

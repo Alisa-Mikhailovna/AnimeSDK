@@ -3,7 +3,7 @@
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int IReadOnlyPooledList_1_TypeDefinitionIndex = 5101;
+	inline static constexpr unsigned int IReadOnlyPooledList_1_TypeDefinitionIndex = 5113;
 
 	template <typename T>
 	class IReadOnlyPooledList_1

@@ -5,10 +5,10 @@ class BMIKHDAIIMO;
 namespace RPG::Client::OpenWorld { class StreamingItemData; }
 namespace UnityEngine { class Object; }
 
-#define BMIKHDAIIMO___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC73B2D0)
-#define BMIKHDAIIMO___C__DISPLAYCLASS43_0___PERSISTENTASYNCLOAD_B__0_OFFSET UNITYSDK_OFFSET(0xC73B2E0)
+#define BMIKHDAIIMO___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE20050)
+#define BMIKHDAIIMO___C__DISPLAYCLASS43_0___PERSISTENTASYNCLOAD_B__0_OFFSET UNITYSDK_OFFSET(0xCE24900)
 
-inline static constexpr unsigned int BMIKHDAIIMO___c__DisplayClass43_0_TypeDefinitionIndex = 76006;
+inline static constexpr unsigned int BMIKHDAIIMO___c__DisplayClass43_0_TypeDefinitionIndex = 77238;
 
 	class BMIKHDAIIMO___c__DisplayClass43_0 : public ::System::Object
 	{

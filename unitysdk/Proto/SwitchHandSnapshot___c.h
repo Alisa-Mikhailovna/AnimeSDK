@@ -4,20 +4,20 @@
 namespace Proto { class SwitchHandSnapshot; }
 namespace System { class Object; }
 
-#define PROTO_SWITCHHANDSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2E7500)
-#define PROTO_SWITCHHANDSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2E7540)
-#define PROTO_SWITCHHANDSNAPSHOT___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F2E7550)
+#define PROTO_SWITCHHANDSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201AFCA0)
+#define PROTO_SWITCHHANDSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201AFCE0)
+#define PROTO_SWITCHHANDSNAPSHOT___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x201AFCF0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int SwitchHandSnapshot___c_TypeDefinitionIndex = 26352;
+	inline static constexpr unsigned int SwitchHandSnapshot___c_TypeDefinitionIndex = 27010;
 
 	class SwitchHandSnapshot___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x52B10);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x309C0);
 		}
 
 		static ::System::Void _cctor()

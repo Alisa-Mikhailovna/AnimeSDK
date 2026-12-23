@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockFaceEmotionMoveDirection_TypeDefinitionIndex = 25056;
+	inline static constexpr unsigned int ClockFaceEmotionMoveDirection_TypeDefinitionIndex = 25712;
 
 	enum class ClockFaceEmotionMoveDirection : ::System::Int32
 	{

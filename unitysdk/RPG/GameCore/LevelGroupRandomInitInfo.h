@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelGroupRandomInitControl; }
 namespace RPG::GameCore { class LevelGroupRandomInitInfo; }
 
-#define RPG_GAMECORE_LEVELGROUPRANDOMINITINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F4A30)
-#define RPG_GAMECORE_LEVELGROUPRANDOMINITINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9F3F40)
+#define RPG_GAMECORE_LEVELGROUPRANDOMINITINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89EB20)
+#define RPG_GAMECORE_LEVELGROUPRANDOMINITINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F89DFE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupRandomInitInfo_TypeDefinitionIndex = 17498;
+	inline static constexpr unsigned int LevelGroupRandomInitInfo_TypeDefinitionIndex = 18117;
 
 	class LevelGroupRandomInitInfo : public ::RPG::GameCore::JsonConfig
 	{

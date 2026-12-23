@@ -4,15 +4,15 @@
 class DFHFOEODPLF;
 class IKBAMHGDEJC;
 
-#define JHPCJGHOMOP_CTOR_OFFSET UNITYSDK_OFFSET(0xB9EAE50)
+#define JHPCJGHOMOP_CTOR_OFFSET UNITYSDK_OFFSET(0xC0D1D30)
 
-inline static constexpr unsigned int JHPCJGHOMOP_TypeDefinitionIndex = 73215;
+inline static constexpr unsigned int JHPCJGHOMOP_TypeDefinitionIndex = 74426;
 
 	class JHPCJGHOMOP : public ::System::Object
 	{
 	public:
-		::DFHFOEODPLF* HGJLGKJMMAN; // 0x10
-		::IKBAMHGDEJC* MAJJCFLLBCO; // 0x18
+		::IKBAMHGDEJC* MAJJCFLLBCO; // 0x10
+		::DFHFOEODPLF* HGJLGKJMMAN; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JHPCJGHOMOP_CTOR_OFFSET))(this);

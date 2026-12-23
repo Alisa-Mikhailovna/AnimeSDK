@@ -3,7 +3,7 @@
 
 namespace RPGTools::LDWhiteBox
 {
-	inline static constexpr unsigned int RouteNodeConnectivity_TypeDefinitionIndex = 50021;
+	inline static constexpr unsigned int RouteNodeConnectivity_TypeDefinitionIndex = 50885;
 
 	enum class RouteNodeConnectivity : ::System::Int32
 	{

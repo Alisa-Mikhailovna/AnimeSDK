@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightSpotLightRecommend; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS89_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB14F80)
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS89_0__ISSPOTLIGHT_B__0_OFFSET UNITYSDK_OFFSET(0xDB18780)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS89_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE49F3B0)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS89_0__ISSPOTLIGHT_B__0_OFFSET UNITYSDK_OFFSET(0xE4A2C10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameFormationEditor___c__DisplayClass89_0_TypeDefinitionIndex = 66194;
+	inline static constexpr unsigned int GridFightGameFormationEditor___c__DisplayClass89_0_TypeDefinitionIndex = 67382;
 
 	class GridFightGameFormationEditor___c__DisplayClass89_0 : public ::System::Object
 	{

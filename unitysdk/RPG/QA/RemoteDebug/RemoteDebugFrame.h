@@ -4,7 +4,7 @@
 
 namespace RPG::QA::RemoteDebug
 {
-	inline static constexpr unsigned int RemoteDebugFrame_TypeDefinitionIndex = 52919;
+	inline static constexpr unsigned int RemoteDebugFrame_TypeDefinitionIndex = 54031;
 
 	struct alignas(8) RemoteDebugFrame
 	{

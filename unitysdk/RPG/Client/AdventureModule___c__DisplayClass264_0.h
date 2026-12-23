@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class AdventureModule; }
 
-#define RPG_CLIENT_ADVENTUREMODULE___C__DISPLAYCLASS264_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCF48DF0)
-#define RPG_CLIENT_ADVENTUREMODULE___C__DISPLAYCLASS264_0__ONSINGLEPERFORMANCEREPLAYFINISH_B__0_OFFSET UNITYSDK_OFFSET(0xCF511C0)
+#define RPG_CLIENT_ADVENTUREMODULE___C__DISPLAYCLASS264_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD840B90)
+#define RPG_CLIENT_ADVENTUREMODULE___C__DISPLAYCLASS264_0__ONSINGLEPERFORMANCEREPLAYFINISH_B__0_OFFSET UNITYSDK_OFFSET(0xD840BA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventureModule___c__DisplayClass264_0_TypeDefinitionIndex = 63424;
+	inline static constexpr unsigned int AdventureModule___c__DisplayClass264_0_TypeDefinitionIndex = 64602;
 
 	class AdventureModule___c__DisplayClass264_0 : public ::System::Object
 	{

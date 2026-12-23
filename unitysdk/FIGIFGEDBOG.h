@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/IceMachineState.h"
 #include "unitysdk/System/Object.h"
 
-#define FIGIFGEDBOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC31FD0)
+#define FIGIFGEDBOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA2210)
 
-inline static constexpr unsigned int FIGIFGEDBOG_TypeDefinitionIndex = 44742;
+inline static constexpr unsigned int FIGIFGEDBOG_TypeDefinitionIndex = 45439;
 
 	class FIGIFGEDBOG : public ::System::Object
 	{

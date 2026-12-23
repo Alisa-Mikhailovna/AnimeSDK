@@ -1,35 +1,29 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-namespace RPG::Client { class StaticListView; }
 namespace RPG::Client { class StaticListViewItem; }
-namespace SuperScrollView { class LoopFlexibleGridView; }
 namespace SuperScrollView { class LoopFlexibleGridViewItem; }
-namespace SuperScrollView { class LoopGridView; }
 namespace SuperScrollView { class LoopGridViewItem; }
-namespace SuperScrollView { class LoopListView2; }
 namespace SuperScrollView { class LoopListViewItem2; }
-namespace SuperScrollView { class LoopStaggeredGridView; }
 namespace SuperScrollView { class LoopStaggeredGridViewItem; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class GameObject; }
-namespace XLua { class LuaTable; }
 
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE4DDC0)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__0_OFFSET UNITYSDK_OFFSET(0xDE50F60)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__1_OFFSET UNITYSDK_OFFSET(0xDE51030)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__2_OFFSET UNITYSDK_OFFSET(0xDE510D0)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__3_OFFSET UNITYSDK_OFFSET(0xDE51120)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__4_OFFSET UNITYSDK_OFFSET(0xDE511C0)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__5_OFFSET UNITYSDK_OFFSET(0xDE51210)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__6_OFFSET UNITYSDK_OFFSET(0xDE512E0)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__7_OFFSET UNITYSDK_OFFSET(0xDE51330)
-#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__8_OFFSET UNITYSDK_OFFSET(0xDE51400)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7D74A0)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__0_OFFSET UNITYSDK_OFFSET(0xE7DB4C0)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__1_OFFSET UNITYSDK_OFFSET(0xE7DB590)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__2_OFFSET UNITYSDK_OFFSET(0xE7DB630)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__3_OFFSET UNITYSDK_OFFSET(0xE7DB680)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__4_OFFSET UNITYSDK_OFFSET(0xE7DB720)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__5_OFFSET UNITYSDK_OFFSET(0xE7DB770)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__6_OFFSET UNITYSDK_OFFSET(0xE7DB840)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__7_OFFSET UNITYSDK_OFFSET(0xE7DB890)
+#define RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__8_OFFSET UNITYSDK_OFFSET(0xE7DB960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ListView___c__DisplayClass29_0_TypeDefinitionIndex = 74639;
+	inline static constexpr unsigned int ListView___c__DisplayClass29_0_TypeDefinitionIndex = 75853;
 
 	class ListView___c__DisplayClass29_0 : public ::System::Object
 	{
@@ -41,14 +35,14 @@ namespace RPG::Client
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0_CTOR_OFFSET))(this);
 		}
 
-		::RPG::Client::StaticListViewItem* _Init_b__0(::RPG::Client::StaticListView* a1, ::System::Int32 a2)
+		::RPG::Client::StaticListViewItem* _Init_b__0(::System::Int32 a1)
 		{
-			return ((::RPG::Client::StaticListViewItem*(*)(::PVOID, ::RPG::Client::StaticListView*, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__0_OFFSET))(this, a1, a2);
+			return ((::RPG::Client::StaticListViewItem*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__0_OFFSET))(this, a1);
 		}
 
-		::SuperScrollView::LoopListViewItem2* _Init_b__1(::SuperScrollView::LoopListView2* a1, ::System::Int32 a2)
+		::SuperScrollView::LoopListViewItem2* _Init_b__1(::System::Int32 a1)
 		{
-			return ((::SuperScrollView::LoopListViewItem2*(*)(::PVOID, ::SuperScrollView::LoopListView2*, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__1_OFFSET))(this, a1, a2);
+			return ((::SuperScrollView::LoopListViewItem2*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__1_OFFSET))(this, a1);
 		}
 
 		::System::Void _Init_b__2(::SuperScrollView::LoopListViewItem2* a1)
@@ -56,9 +50,9 @@ namespace RPG::Client
 			return ((::System::Void(*)(::PVOID, ::SuperScrollView::LoopListViewItem2*))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__2_OFFSET))(this, a1);
 		}
 
-		::SuperScrollView::LoopGridViewItem* _Init_b__3(::SuperScrollView::LoopGridView* a1, ::System::Int32 a2, ::System::Int32 a3, ::System::Int32 a4)
+		::SuperScrollView::LoopGridViewItem* _Init_b__3(::System::Int32 a1)
 		{
-			return ((::SuperScrollView::LoopGridViewItem*(*)(::PVOID, ::SuperScrollView::LoopGridView*, ::System::Int32, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__3_OFFSET))(this, a1, a2, a3, a4);
+			return ((::SuperScrollView::LoopGridViewItem*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__3_OFFSET))(this, a1);
 		}
 
 		::System::Void _Init_b__4(::SuperScrollView::LoopGridViewItem* a1)
@@ -66,9 +60,9 @@ namespace RPG::Client
 			return ((::System::Void(*)(::PVOID, ::SuperScrollView::LoopGridViewItem*))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__4_OFFSET))(this, a1);
 		}
 
-		::SuperScrollView::LoopStaggeredGridViewItem* _Init_b__5(::SuperScrollView::LoopStaggeredGridView* a1, ::System::Int32 a2)
+		::SuperScrollView::LoopStaggeredGridViewItem* _Init_b__5(::System::Int32 a1)
 		{
-			return ((::SuperScrollView::LoopStaggeredGridViewItem*(*)(::PVOID, ::SuperScrollView::LoopStaggeredGridView*, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__5_OFFSET))(this, a1, a2);
+			return ((::SuperScrollView::LoopStaggeredGridViewItem*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__5_OFFSET))(this, a1);
 		}
 
 		::System::Void _Init_b__6(::SuperScrollView::LoopStaggeredGridViewItem* a1)
@@ -76,9 +70,9 @@ namespace RPG::Client
 			return ((::System::Void(*)(::PVOID, ::SuperScrollView::LoopStaggeredGridViewItem*))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__6_OFFSET))(this, a1);
 		}
 
-		::SuperScrollView::LoopFlexibleGridViewItem* _Init_b__7(::XLua::LuaTable* a1, ::SuperScrollView::LoopFlexibleGridView* a2, ::System::Int32 a3)
+		::SuperScrollView::LoopFlexibleGridViewItem* _Init_b__7(::System::Int32 a1)
 		{
-			return ((::SuperScrollView::LoopFlexibleGridViewItem*(*)(::PVOID, ::XLua::LuaTable*, ::SuperScrollView::LoopFlexibleGridView*, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__7_OFFSET))(this, a1, a2, a3);
+			return ((::SuperScrollView::LoopFlexibleGridViewItem*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LISTVIEW___C__DISPLAYCLASS29_0__INIT_B__7_OFFSET))(this, a1);
 		}
 
 		::System::Void _Init_b__8(::SuperScrollView::LoopFlexibleGridViewItem* a1)

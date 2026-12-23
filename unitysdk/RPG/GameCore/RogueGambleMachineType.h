@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueGambleMachineType_TypeDefinitionIndex = 10618;
+	inline static constexpr unsigned int RogueGambleMachineType_TypeDefinitionIndex = 10909;
 
 	enum class RogueGambleMachineType : ::System::Int32
 	{

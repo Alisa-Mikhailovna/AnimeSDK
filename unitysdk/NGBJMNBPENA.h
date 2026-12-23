@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByContainResistBehaviorFlag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGBJMNBPENA_CTOR_OFFSET UNITYSDK_OFFSET(0xC47D9B0)
-#define NGBJMNBPENA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC47D9E0)
+#define NGBJMNBPENA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC24450)
+#define NGBJMNBPENA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC24480)
 
-inline static constexpr unsigned int NGBJMNBPENA_TypeDefinitionIndex = 56063;
+inline static constexpr unsigned int NGBJMNBPENA_TypeDefinitionIndex = 57192;
 
 	class NGBJMNBPENA
 	{

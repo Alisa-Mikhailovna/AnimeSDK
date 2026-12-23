@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Video
 {
-	inline static constexpr unsigned int Video3DLayout_TypeDefinitionIndex = 6058;
+	inline static constexpr unsigned int Video3DLayout_TypeDefinitionIndex = 6071;
 
 	enum class Video3DLayout : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityHipplen
 {
-	inline static constexpr unsigned int ActivityHipplenBubbleType_TypeDefinitionIndex = 77792;
+	inline static constexpr unsigned int ActivityHipplenBubbleType_TypeDefinitionIndex = 79036;
 
 	enum class ActivityHipplenBubbleType : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 namespace RPG::Client { class ItemDisplayData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE_CTOR_OFFSET UNITYSDK_OFFSET(0xCDDFE30)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE_TAKEMESSAGEREWARD_OFFSET UNITYSDK_OFFSET(0xCDDFC60)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE_CTOR_OFFSET UNITYSDK_OFFSET(0xD6C14A0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE_TAKEMESSAGEREWARD_OFFSET UNITYSDK_OFFSET(0xD6C12D0)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveMessageService_TypeDefinitionIndex = 77698;
+	inline static constexpr unsigned int IdleLiveMessageService_TypeDefinitionIndex = 78942;
 
 	class IdleLiveMessageService : public ::System::Object
 	{

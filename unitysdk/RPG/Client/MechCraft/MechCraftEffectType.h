@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft
 {
-	inline static constexpr unsigned int MechCraftEffectType_TypeDefinitionIndex = 42632;
+	inline static constexpr unsigned int MechCraftEffectType_TypeDefinitionIndex = 43277;
 
 	enum class MechCraftEffectType : ::System::Int32
 	{

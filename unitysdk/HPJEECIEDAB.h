@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HPJEECIEDAB_TypeDefinitionIndex = 53055;
+inline static constexpr unsigned int HPJEECIEDAB_TypeDefinitionIndex = 54167;
 
 	class HPJEECIEDAB
 	{

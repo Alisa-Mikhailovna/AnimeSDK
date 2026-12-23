@@ -6,10 +6,10 @@ class KNFCEJEJINK;
 namespace RPG::GameCore { class ChimeraDuelFireEffectNode; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ALOGEFGNAAP_CTOR_OFFSET UNITYSDK_OFFSET(0x163E1470)
-#define ALOGEFGNAAP_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0x163E13D0)
+#define ALOGEFGNAAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1708AC10)
+#define ALOGEFGNAAP_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0x1708AB70)
 
-inline static constexpr unsigned int ALOGEFGNAAP_TypeDefinitionIndex = 80415;
+inline static constexpr unsigned int ALOGEFGNAAP_TypeDefinitionIndex = 81996;
 
 	class ALOGEFGNAAP : public ::HBLDGJCDJPF
 	{

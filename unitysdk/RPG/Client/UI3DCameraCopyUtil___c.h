@@ -5,31 +5,31 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::Rendering { class VolumeComponent; }
 
-#define RPG_CLIENT_UI3DCAMERACOPYUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEDBF2B0)
-#define RPG_CLIENT_UI3DCAMERACOPYUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEDBF2F0)
-#define RPG_CLIENT_UI3DCAMERACOPYUTIL___C__OVERRIDEDOFOFENVVOLUME_B__1_0_OFFSET UNITYSDK_OFFSET(0xEDBF300)
-#define RPG_CLIENT_UI3DCAMERACOPYUTIL___C__OVERRIDEDOFOFENVVOLUME_B__1_1_OFFSET UNITYSDK_OFFSET(0xEDBF320)
+#define RPG_CLIENT_UI3DCAMERACOPYUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF7B92A0)
+#define RPG_CLIENT_UI3DCAMERACOPYUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF7B92E0)
+#define RPG_CLIENT_UI3DCAMERACOPYUTIL___C__OVERRIDEDOFOFENVVOLUME_B__1_0_OFFSET UNITYSDK_OFFSET(0xF7B92F0)
+#define RPG_CLIENT_UI3DCAMERACOPYUTIL___C__OVERRIDEDOFOFENVVOLUME_B__1_1_OFFSET UNITYSDK_OFFSET(0xF7B9310)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UI3DCameraCopyUtil___c_TypeDefinitionIndex = 75110;
+	inline static constexpr unsigned int UI3DCameraCopyUtil___c_TypeDefinitionIndex = 76337;
 
 	class UI3DCameraCopyUtil___c : public ::System::Object
 	{
 	public:
+		static ::System::Action_1<::UnityEngine::Rendering::VolumeComponent*>** StaticGet___9__1_1()
+		{
+			return (::System::Action_1<::UnityEngine::Rendering::VolumeComponent*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39500);
+		}
+
 		static ::System::Action_1<::UnityEngine::Rendering::VolumeComponent*>** StaticGet___9__1_0()
 		{
-			return (::System::Action_1<::UnityEngine::Rendering::VolumeComponent*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3AC80);
+			return (::System::Action_1<::UnityEngine::Rendering::VolumeComponent*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39508);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3AC88);
-		}
-
-		static ::System::Action_1<::UnityEngine::Rendering::VolumeComponent*>** StaticGet___9__1_1()
-		{
-			return (::System::Action_1<::UnityEngine::Rendering::VolumeComponent*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3AC90);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39510);
 		}
 
 		static ::System::Void _cctor()

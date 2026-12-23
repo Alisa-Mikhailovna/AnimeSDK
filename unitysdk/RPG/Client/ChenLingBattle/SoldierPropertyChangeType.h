@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int SoldierPropertyChangeType_TypeDefinitionIndex = 78574;
+	inline static constexpr unsigned int SoldierPropertyChangeType_TypeDefinitionIndex = 79819;
 
 	enum class SoldierPropertyChangeType : ::System::Int32
 	{

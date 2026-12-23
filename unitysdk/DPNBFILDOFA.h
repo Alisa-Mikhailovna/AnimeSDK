@@ -4,9 +4,9 @@
 namespace RPG::Client { class GridFightConsumableItemData; }
 namespace RPG::Client { class GridFightItemFrameInfo; }
 
-#define DPNBFILDOFA_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0x1344D240)
+#define DPNBFILDOFA_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0x144EF440)
 
-inline static constexpr unsigned int DPNBFILDOFA_TypeDefinitionIndex = 66464;
+inline static constexpr unsigned int DPNBFILDOFA_TypeDefinitionIndex = 67654;
 
 	class DPNBFILDOFA : public ::System::Object
 	{

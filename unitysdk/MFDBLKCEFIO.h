@@ -3,10 +3,10 @@
 class KLKIDJCFOLM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MFDBLKCEFIO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A0800)
-#define MFDBLKCEFIO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1A0830)
+#define MFDBLKCEFIO_CTOR_OFFSET UNITYSDK_OFFSET(0xC9233F0)
+#define MFDBLKCEFIO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC923420)
 
-inline static constexpr unsigned int MFDBLKCEFIO_TypeDefinitionIndex = 59386;
+inline static constexpr unsigned int MFDBLKCEFIO_TypeDefinitionIndex = 60520;
 
 	class MFDBLKCEFIO
 	{

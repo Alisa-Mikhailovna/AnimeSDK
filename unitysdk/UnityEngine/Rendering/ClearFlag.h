@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ClearFlag_TypeDefinitionIndex = 36400;
+	inline static constexpr unsigned int ClearFlag_TypeDefinitionIndex = 37158;
 
 	enum class ClearFlag : ::System::Int32
 	{

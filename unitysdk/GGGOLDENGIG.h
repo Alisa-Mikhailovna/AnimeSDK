@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvLockSpecialTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GGGOLDENGIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1693EA90)
-#define GGGOLDENGIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1693EAC0)
+#define GGGOLDENGIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17490440)
+#define GGGOLDENGIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17490470)
 
-inline static constexpr unsigned int GGGOLDENGIG_TypeDefinitionIndex = 53497;
+inline static constexpr unsigned int GGGOLDENGIG_TypeDefinitionIndex = 54610;
 
 	class GGGOLDENGIG
 	{

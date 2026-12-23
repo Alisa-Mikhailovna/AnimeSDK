@@ -12,71 +12,71 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Threading { class SynchronizationContext; }
 
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_ADDACTION_OFFSET UNITYSDK_OFFSET(0x203C91A0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_ADDCONTINUATION_OFFSET UNITYSDK_OFFSET(0x203C7AA0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_CCTOR_OFFSET UNITYSDK_OFFSET(0x203D4230)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_DUMPCURRENTPLAYERLOOP_OFFSET UNITYSDK_OFFSET(0x203D3900)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_FINDLOOPSYSTEMINDEX_OFFSET UNITYSDK_OFFSET(0x203D3500)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_APPLICATIONDATAPATH_OFFSET UNITYSDK_OFFSET(0x203D2100)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_ISEDITORAPPLICATIONQUITTING_OFFSET UNITYSDK_OFFSET(0x203D2130)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_ISMAINTHREAD_OFFSET UNITYSDK_OFFSET(0x203C83C0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_MAINTHREADID_OFFSET UNITYSDK_OFFSET(0x203D20D0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_UNITYSYNCHRONIZATIONCONTEXT_OFFSET UNITYSDK_OFFSET(0x203D20A0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x203D2AC0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INIT_OFFSET UNITYSDK_OFFSET(0x203D28F0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INSERTLOOP_OFFSET UNITYSDK_OFFSET(0x203D3590)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INSERTRUNNER_OFFSET UNITYSDK_OFFSET(0x203D21A0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INSERTUNITASKSYNCHRONIZATIONCONTEXT_OFFSET UNITYSDK_OFFSET(0x203D24D0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_ISINJECTEDUNITASKPLAYERLOOP_OFFSET UNITYSDK_OFFSET(0x203D4130)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_REMOVERUNNER_OFFSET UNITYSDK_OFFSET(0x203D2430)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_SET_ISEDITORAPPLICATIONQUITTING_OFFSET UNITYSDK_OFFSET(0x203D2170)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_THROWINVALIDLOOPTIMING_OFFSET UNITYSDK_OFFSET(0x203D3860)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_ADDACTION_OFFSET UNITYSDK_OFFSET(0x212C25F0)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_ADDCONTINUATION_OFFSET UNITYSDK_OFFSET(0x212C1060)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_CCTOR_OFFSET UNITYSDK_OFFSET(0x212CD490)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_DUMPCURRENTPLAYERLOOP_OFFSET UNITYSDK_OFFSET(0x212CCB60)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_FINDLOOPSYSTEMINDEX_OFFSET UNITYSDK_OFFSET(0x212CC760)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_APPLICATIONDATAPATH_OFFSET UNITYSDK_OFFSET(0x212CB360)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_ISEDITORAPPLICATIONQUITTING_OFFSET UNITYSDK_OFFSET(0x212CB390)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_ISMAINTHREAD_OFFSET UNITYSDK_OFFSET(0x212C1930)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_MAINTHREADID_OFFSET UNITYSDK_OFFSET(0x212CB330)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_GET_UNITYSYNCHRONIZATIONCONTEXT_OFFSET UNITYSDK_OFFSET(0x212CB300)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x212CBD20)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INIT_OFFSET UNITYSDK_OFFSET(0x212CBB50)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INSERTLOOP_OFFSET UNITYSDK_OFFSET(0x212CC7F0)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INSERTRUNNER_OFFSET UNITYSDK_OFFSET(0x212CB400)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_INSERTUNITASKSYNCHRONIZATIONCONTEXT_OFFSET UNITYSDK_OFFSET(0x212CB730)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_ISINJECTEDUNITASKPLAYERLOOP_OFFSET UNITYSDK_OFFSET(0x212CD390)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_REMOVERUNNER_OFFSET UNITYSDK_OFFSET(0x212CB690)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_SET_ISEDITORAPPLICATIONQUITTING_OFFSET UNITYSDK_OFFSET(0x212CB3D0)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER_THROWINVALIDLOOPTIMING_OFFSET UNITYSDK_OFFSET(0x212CCAC0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int PlayerLoopHelper_TypeDefinitionIndex = 39136;
+	inline static constexpr unsigned int PlayerLoopHelper_TypeDefinitionIndex = 39795;
 
 	class PlayerLoopHelper : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_applicationDataPath()
-		{
-			return (::System::String**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0x373A0);
-		}
-
 		static ::Il2CppArray<::Cysharp::Threading::Tasks::Internal::ContinuationQueue*>** StaticGet_yielders()
 		{
-			return (::Il2CppArray<::Cysharp::Threading::Tasks::Internal::ContinuationQueue*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0x373A8);
-		}
-
-		static ::Cysharp::Threading::Tasks::Internal::ContinuationQueue** StaticGet_ThrowMarkerContinuationQueue()
-		{
-			return (::Cysharp::Threading::Tasks::Internal::ContinuationQueue**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0x373B0);
-		}
-
-		static ::Il2CppArray<::Cysharp::Threading::Tasks::Internal::PlayerLoopRunner*>** StaticGet_runners()
-		{
-			return (::Il2CppArray<::Cysharp::Threading::Tasks::Internal::PlayerLoopRunner*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0x373B8);
-		}
-
-		static ::Cysharp::Threading::Tasks::Internal::PlayerLoopRunner** StaticGet_ThrowMarkerPlayerLoopRunner()
-		{
-			return (::Cysharp::Threading::Tasks::Internal::PlayerLoopRunner**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0x373C0);
+			return (::Il2CppArray<::Cysharp::Threading::Tasks::Internal::ContinuationQueue*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0xD880);
 		}
 
 		static ::System::Threading::SynchronizationContext** StaticGet_unitySynchronizationContext()
 		{
-			return (::System::Threading::SynchronizationContext**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0x373C8);
+			return (::System::Threading::SynchronizationContext**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0xD888);
+		}
+
+		static ::Cysharp::Threading::Tasks::Internal::PlayerLoopRunner** StaticGet_ThrowMarkerPlayerLoopRunner()
+		{
+			return (::Cysharp::Threading::Tasks::Internal::PlayerLoopRunner**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0xD890);
+		}
+
+		static ::System::String** StaticGet_applicationDataPath()
+		{
+			return (::System::String**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0xD898);
+		}
+
+		static ::Cysharp::Threading::Tasks::Internal::ContinuationQueue** StaticGet_ThrowMarkerContinuationQueue()
+		{
+			return (::Cysharp::Threading::Tasks::Internal::ContinuationQueue**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0xD8A0);
+		}
+
+		static ::Il2CppArray<::Cysharp::Threading::Tasks::Internal::PlayerLoopRunner*>** StaticGet_runners()
+		{
+			return (::Il2CppArray<::Cysharp::Threading::Tasks::Internal::PlayerLoopRunner*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0xD8A8);
 		}
 
 		static ::System::Int32* StaticGet_mainThreadId()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0xBE50);
+			return (::System::Int32*)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0x5180);
 		}
 
 		static ::System::Boolean* StaticGet__IsEditorApplicationQuitting_k__BackingField()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0xBE54);
+			return (::System::Boolean*)UnitySDK::FromName("Cysharp.Threading.Tasks", "PlayerLoopHelper")->GetStaticField(0x5184);
 		}
 
 		static ::System::Void _cctor()

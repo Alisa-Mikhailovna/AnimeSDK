@@ -5,10 +5,10 @@ class LPHINGPIEAJ;
 class MJAOHLLPLGK;
 namespace Entitas { template <typename T> class IGroup_1; }
 
-#define NIKLMDELLJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC4DA8C0)
-#define NIKLMDELLJE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC4DA980)
+#define NIKLMDELLJE_CTOR_OFFSET UNITYSDK_OFFSET(0xCC87DC0)
+#define NIKLMDELLJE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCC87E80)
 
-inline static constexpr unsigned int NIKLMDELLJE_TypeDefinitionIndex = 80015;
+inline static constexpr unsigned int NIKLMDELLJE_TypeDefinitionIndex = 81596;
 
 	class NIKLMDELLJE : public ::System::Object
 	{

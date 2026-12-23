@@ -5,9 +5,9 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Linq::Expressions::Interpreter { class LabelScopeInfo; }
 
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_LABELINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200A7E30)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_LABELINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200A7E70)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_LABELINFO___C__VALIDATEJUMP_B__9_0_OFFSET UNITYSDK_OFFSET(0x200A7E80)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_LABELINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20FA3400)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_LABELINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20FA3440)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_LABELINFO___C__VALIDATEJUMP_B__9_0_OFFSET UNITYSDK_OFFSET(0x20FA3450)
 
 namespace System::Linq::Expressions::Interpreter
 {
@@ -18,12 +18,12 @@ namespace System::Linq::Expressions::Interpreter
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "<>c")->GetStaticField(0x42150);
+			return (::System::Object**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "<>c")->GetStaticField(0x52B10);
 		}
 
 		static ::System::Func_2<::System::Linq::Expressions::Interpreter::LabelScopeInfo*, ::System::Linq::Expressions::Interpreter::LabelScopeInfo*>** StaticGet___9__9_0()
 		{
-			return (::System::Func_2<::System::Linq::Expressions::Interpreter::LabelScopeInfo*, ::System::Linq::Expressions::Interpreter::LabelScopeInfo*>**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "<>c")->GetStaticField(0x42158);
+			return (::System::Func_2<::System::Linq::Expressions::Interpreter::LabelScopeInfo*, ::System::Linq::Expressions::Interpreter::LabelScopeInfo*>**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "<>c")->GetStaticField(0x52B18);
 		}
 
 		static ::System::Void _cctor()

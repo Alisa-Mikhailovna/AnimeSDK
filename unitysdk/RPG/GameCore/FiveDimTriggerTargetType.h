@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimTriggerTargetType_TypeDefinitionIndex = 18795;
+	inline static constexpr unsigned int FiveDimTriggerTargetType_TypeDefinitionIndex = 19415;
 
 	enum class FiveDimTriggerTargetType : ::System::UInt32
 	{

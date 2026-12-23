@@ -14,13 +14,13 @@ namespace RPG::GameCore { class FiveDimPhysicsConfig; }
 namespace RPG::GameCore { class FiveDimPlayerConfig; }
 namespace RPG::GameCore { class FiveDimScrollConfig; }
 
-#define RPG_GAMECORE_FIVEDIMGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8CC320)
-#define RPG_GAMECORE_FIVEDIMGAMECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8CC330)
-#define RPG_GAMECORE_FIVEDIMGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8CC2F0)
+#define RPG_GAMECORE_FIVEDIMGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F760090)
+#define RPG_GAMECORE_FIVEDIMGAMECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F7600A0)
+#define RPG_GAMECORE_FIVEDIMGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F760060)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimGameConfig_TypeDefinitionIndex = 16882;
+	inline static constexpr unsigned int FiveDimGameConfig_TypeDefinitionIndex = 17497;
 
 	class FiveDimGameConfig : public ::RPG::GameCore::LittleGameConstConfig
 	{

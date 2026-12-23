@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int FileDownloadErrorCode_TypeDefinitionIndex = 47320;
+	inline static constexpr unsigned int FileDownloadErrorCode_TypeDefinitionIndex = 48152;
 
 	enum class FileDownloadErrorCode : ::System::Int32
 	{

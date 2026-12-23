@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageExportGlobalData; }
 
-#define RPG_GAMECORE_STAGEEXPORTGLOBALDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED1F560)
-#define RPG_GAMECORE_STAGEEXPORTGLOBALDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED1F520)
+#define RPG_GAMECORE_STAGEEXPORTGLOBALDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC67350)
+#define RPG_GAMECORE_STAGEEXPORTGLOBALDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC67310)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageExportGlobalData_TypeDefinitionIndex = 19333;
+	inline static constexpr unsigned int StageExportGlobalData_TypeDefinitionIndex = 19960;
 
 	class StageExportGlobalData : public ::RPG::GameCore::JsonConfig
 	{

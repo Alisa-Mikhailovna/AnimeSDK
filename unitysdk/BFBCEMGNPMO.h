@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BFBCEMGNPMO_CTOR_OFFSET UNITYSDK_OFFSET(0xB7E7810)
+#define BFBCEMGNPMO_CTOR_OFFSET UNITYSDK_OFFSET(0xBF08520)
 
-inline static constexpr unsigned int BFBCEMGNPMO_TypeDefinitionIndex = 74956;
+inline static constexpr unsigned int BFBCEMGNPMO_TypeDefinitionIndex = 76182;
 
 	class BFBCEMGNPMO : public ::System::Object
 	{

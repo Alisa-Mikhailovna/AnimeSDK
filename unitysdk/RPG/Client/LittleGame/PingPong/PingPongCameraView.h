@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/LittleGame/PingPong/PingPongView.h"
 namespace Cinemachine { class CinemachineVirtualCamera; }
 
-#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGCAMERAVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDEE7A70)
+#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGCAMERAVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A8A90)
 
 namespace RPG::Client::LittleGame::PingPong
 {
-	inline static constexpr unsigned int PingPongCameraView_TypeDefinitionIndex = 79005;
+	inline static constexpr unsigned int PingPongCameraView_TypeDefinitionIndex = 80250;
 
 	class PingPongCameraView : public ::RPG::Client::LittleGame::PingPong::PingPongView
 	{

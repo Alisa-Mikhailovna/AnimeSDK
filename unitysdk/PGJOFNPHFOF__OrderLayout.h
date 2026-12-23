@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PGJOFNPHFOF__OrderLayout_TypeDefinitionIndex = 79826;
+inline static constexpr unsigned int PGJOFNPHFOF__OrderLayout_TypeDefinitionIndex = 81407;
 
 	enum class PGJOFNPHFOF__OrderLayout : ::System::Int32
 	{

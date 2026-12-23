@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridTypeEnum_TypeDefinitionIndex = 12660;
+	inline static constexpr unsigned int GridTypeEnum_TypeDefinitionIndex = 13025;
 
 	enum class GridTypeEnum : ::System::Int32
 	{

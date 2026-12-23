@@ -6,21 +6,21 @@ namespace MiHoYo::SDK { class AccountModel; }
 namespace MiHoYo::SDK::Win { class OverseaAccountList; }
 namespace UnityEngine { class GameObject; }
 
-#define MIHOYO_SDK_WIN_OVERSEAACCOUNTLIST___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF31A60)
-#define MIHOYO_SDK_WIN_OVERSEAACCOUNTLIST___C__DISPLAYCLASS49_0__DELETEACCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0x1CF31F10)
+#define MIHOYO_SDK_WIN_OVERSEAACCOUNTLIST___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD53190)
+#define MIHOYO_SDK_WIN_OVERSEAACCOUNTLIST___C__DISPLAYCLASS49_0__DELETEACCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0x1DD53760)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int OverseaAccountList___c__DisplayClass49_0_TypeDefinitionIndex = 9315;
+	inline static constexpr unsigned int OverseaAccountList___c__DisplayClass49_0_TypeDefinitionIndex = 9434;
 
 	class OverseaAccountList___c__DisplayClass49_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* gameObject; // 0x10
-		::MiHoYo::SDK::Win::OverseaAccountList* __4__this; // 0x18
-		::MiHoYo::SDK::AccountModel* account; // 0x20
-		::System::Int32 currentShowAccountIndex; // 0x28
-		::System::Int32 index; // 0x2C
+		::MiHoYo::SDK::Win::OverseaAccountList* __4__this; // 0x10
+		::MiHoYo::SDK::AccountModel* account; // 0x18
+		::UnityEngine::GameObject* gameObject; // 0x20
+		::System::Int32 index; // 0x28
+		::System::Int32 currentShowAccountIndex; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_OVERSEAACCOUNTLIST___C__DISPLAYCLASS49_0_CTOR_OFFSET))(this);

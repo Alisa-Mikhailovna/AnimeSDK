@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LoadingDescGroup_TypeDefinitionIndex = 14138;
+	inline static constexpr unsigned int LoadingDescGroup_TypeDefinitionIndex = 14504;
 
 	enum class LoadingDescGroup : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class GOOJIJDPKIP;
 namespace System { class Object; }
 
-#define GOOJIJDPKIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8078F0)
-#define GOOJIJDPKIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F807930)
-#define GOOJIJDPKIP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F807940)
+#define GOOJIJDPKIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206D84C0)
+#define GOOJIJDPKIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206D8500)
+#define GOOJIJDPKIP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206D8510)
 
-inline static constexpr unsigned int GOOJIJDPKIP___c_TypeDefinitionIndex = 28677;
+inline static constexpr unsigned int GOOJIJDPKIP___c_TypeDefinitionIndex = 29437;
 
 	class GOOJIJDPKIP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D570);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8B70);
 		}
 
 		static ::System::Void _cctor()

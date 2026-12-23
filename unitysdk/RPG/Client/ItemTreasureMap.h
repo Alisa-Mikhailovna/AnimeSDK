@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ItemCureInfoDataRow; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define RPG_CLIENT_ITEMTREASUREMAP_CTOR_OFFSET UNITYSDK_OFFSET(0xDDC2510)
-#define RPG_CLIENT_ITEMTREASUREMAP_GETPAGE_OFFSET UNITYSDK_OFFSET(0xDDC23A0)
-#define RPG_CLIENT_ITEMTREASUREMAP_GET_PAGECOUNT_OFFSET UNITYSDK_OFFSET(0xDDC2240)
+#define RPG_CLIENT_ITEMTREASUREMAP_CTOR_OFFSET UNITYSDK_OFFSET(0xE7677C0)
+#define RPG_CLIENT_ITEMTREASUREMAP_GETPAGE_OFFSET UNITYSDK_OFFSET(0xE767650)
+#define RPG_CLIENT_ITEMTREASUREMAP_GET_PAGECOUNT_OFFSET UNITYSDK_OFFSET(0xE7674F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemTreasureMap_TypeDefinitionIndex = 67671;
+	inline static constexpr unsigned int ItemTreasureMap_TypeDefinitionIndex = 68863;
 
 	class ItemTreasureMap : public ::System::Object
 	{

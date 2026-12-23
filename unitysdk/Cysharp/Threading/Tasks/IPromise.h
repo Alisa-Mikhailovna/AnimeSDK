@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int IPromise_TypeDefinitionIndex = 39320;
+	inline static constexpr unsigned int IPromise_TypeDefinitionIndex = 39979;
 
 	class IPromise
 	{

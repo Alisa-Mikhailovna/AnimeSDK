@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ApplyCacheCharacterAtlasFaceEmotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KELDPAPEFBM_CTOR_OFFSET UNITYSDK_OFFSET(0xBC073D0)
-#define KELDPAPEFBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC07400)
+#define KELDPAPEFBM_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F3DD0)
+#define KELDPAPEFBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2F3E00)
 
-inline static constexpr unsigned int KELDPAPEFBM_TypeDefinitionIndex = 57557;
+inline static constexpr unsigned int KELDPAPEFBM_TypeDefinitionIndex = 58688;
 
 	class KELDPAPEFBM
 	{

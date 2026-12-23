@@ -3,9 +3,9 @@
 #include "unitysdk/BatchAnimPlayState.h"
 #include "unitysdk/System/Object.h"
 
-#define BATCHANIMATIONGRAPHPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD8EBA0)
+#define BATCHANIMATIONGRAPHPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF5310)
 
-inline static constexpr unsigned int BatchAnimationGraphPlayable_TypeDefinitionIndex = 38388;
+inline static constexpr unsigned int BatchAnimationGraphPlayable_TypeDefinitionIndex = 39048;
 
 	class BatchAnimationGraphPlayable : public ::System::Object
 	{

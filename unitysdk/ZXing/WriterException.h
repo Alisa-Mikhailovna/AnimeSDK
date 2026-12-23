@@ -4,13 +4,13 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define ZXING_WRITEREXCEPTION_CTOR_1_OFFSET UNITYSDK_OFFSET(0x2097A600)
-#define ZXING_WRITEREXCEPTION_CTOR_2_OFFSET UNITYSDK_OFFSET(0x2097F260)
-#define ZXING_WRITEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x20986250)
+#define ZXING_WRITEREXCEPTION_CTOR_1_OFFSET UNITYSDK_OFFSET(0x21871A20)
+#define ZXING_WRITEREXCEPTION_CTOR_2_OFFSET UNITYSDK_OFFSET(0x21876680)
+#define ZXING_WRITEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x2187D790)
 
 namespace ZXing
 {
-	inline static constexpr unsigned int WriterException_TypeDefinitionIndex = 7001;
+	inline static constexpr unsigned int WriterException_TypeDefinitionIndex = 7014;
 
 	class WriterException : public ::System::Exception
 	{

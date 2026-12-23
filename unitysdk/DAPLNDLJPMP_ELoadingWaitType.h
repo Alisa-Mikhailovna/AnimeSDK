@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DAPLNDLJPMP_ELoadingWaitType_TypeDefinitionIndex = 60964;
+inline static constexpr unsigned int DAPLNDLJPMP_ELoadingWaitType_TypeDefinitionIndex = 62101;
 
 	enum class DAPLNDLJPMP_ELoadingWaitType : ::System::Int32
 	{

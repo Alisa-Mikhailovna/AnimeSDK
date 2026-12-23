@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MessageSituationType_TypeDefinitionIndex = 68358;
+	inline static constexpr unsigned int MessageSituationType_TypeDefinitionIndex = 69550;
 
 	enum class MessageSituationType : ::System::Int32
 	{

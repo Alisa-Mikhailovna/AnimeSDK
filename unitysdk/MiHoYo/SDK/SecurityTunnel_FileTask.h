@@ -5,19 +5,19 @@ namespace MiHoYo::SDK { class SecurityTunnel_FileHeader; }
 namespace MiHoYo::SDK { class SecurityTunnel_FilePart; }
 namespace MiHoYo::SDK { class SecurityTunnel_Packet; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL_FILETASK_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB6AC710)
-#define MIHOYO_SDK_SECURITYTUNNEL_FILETASK_CTOR_2_OFFSET UNITYSDK_OFFSET(0xB69E510)
-#define MIHOYO_SDK_SECURITYTUNNEL_FILETASK_CTOR_OFFSET UNITYSDK_OFFSET(0xB6A11F0)
+#define MIHOYO_SDK_SECURITYTUNNEL_FILETASK_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB9E9290)
+#define MIHOYO_SDK_SECURITYTUNNEL_FILETASK_CTOR_2_OFFSET UNITYSDK_OFFSET(0xB9DB010)
+#define MIHOYO_SDK_SECURITYTUNNEL_FILETASK_CTOR_OFFSET UNITYSDK_OFFSET(0xB9DDCE0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel_FileTask_TypeDefinitionIndex = 47402;
+	inline static constexpr unsigned int SecurityTunnel_FileTask_TypeDefinitionIndex = 48234;
 
 	class SecurityTunnel_FileTask : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::SecurityTunnel_FileHeader* Header; // 0x10
-		::MiHoYo::SDK::SecurityTunnel_FilePart* Part; // 0x18
+		::MiHoYo::SDK::SecurityTunnel_FilePart* Part; // 0x10
+		::MiHoYo::SDK::SecurityTunnel_FileHeader* Header; // 0x18
 		::System::Void _ctor(::MiHoYo::SDK::SecurityTunnel_FileHeader* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::SecurityTunnel_FileHeader*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_SECURITYTUNNEL_FILETASK_CTOR_OFFSET))(this, a1);

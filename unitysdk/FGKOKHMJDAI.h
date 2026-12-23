@@ -3,10 +3,10 @@
 class GCCMOKELOPB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FGKOKHMJDAI_CTOR_OFFSET UNITYSDK_OFFSET(0x16687C50)
-#define FGKOKHMJDAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16687C80)
+#define FGKOKHMJDAI_CTOR_OFFSET UNITYSDK_OFFSET(0x171B5CD0)
+#define FGKOKHMJDAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171B5D00)
 
-inline static constexpr unsigned int FGKOKHMJDAI_TypeDefinitionIndex = 55066;
+inline static constexpr unsigned int FGKOKHMJDAI_TypeDefinitionIndex = 56195;
 
 	class FGKOKHMJDAI
 	{

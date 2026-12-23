@@ -8,14 +8,14 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class RPGInstancedItemBlock; }
 
-#define RPG_CLIENT_IRIMANAGER_ADDVOLUME_OFFSET UNITYSDK_OFFSET(0xDD6F850)
-#define RPG_CLIENT_IRIMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xDD6FD40)
-#define RPG_CLIENT_IRIMANAGER_REMOVEVOLUME_OFFSET UNITYSDK_OFFSET(0xDD6FBC0)
-#define RPG_CLIENT_IRIMANAGER_SETVOLUMEVISIBLE_OFFSET UNITYSDK_OFFSET(0xDD6FCC0)
+#define RPG_CLIENT_IRIMANAGER_ADDVOLUME_OFFSET UNITYSDK_OFFSET(0xE714C90)
+#define RPG_CLIENT_IRIMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xE715180)
+#define RPG_CLIENT_IRIMANAGER_REMOVEVOLUME_OFFSET UNITYSDK_OFFSET(0xE715000)
+#define RPG_CLIENT_IRIMANAGER_SETVOLUMEVISIBLE_OFFSET UNITYSDK_OFFSET(0xE715100)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRIManager_TypeDefinitionIndex = 70843;
+	inline static constexpr unsigned int IRIManager_TypeDefinitionIndex = 72046;
 
 	class IRIManager : public ::UnityEngine::MonoBehaviour
 	{

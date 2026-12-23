@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfSpecialEventEffectType_TypeDefinitionIndex = 18655;
+	inline static constexpr unsigned int ElfSpecialEventEffectType_TypeDefinitionIndex = 19275;
 
 	enum class ElfSpecialEventEffectType : ::System::Int32
 	{

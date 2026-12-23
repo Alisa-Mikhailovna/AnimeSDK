@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LCOMENGIDGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB9270)
+#define LCOMENGIDGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E909470)
 
-inline static constexpr unsigned int LCOMENGIDGK_TypeDefinitionIndex = 44769;
+inline static constexpr unsigned int LCOMENGIDGK_TypeDefinitionIndex = 45466;
 
 	class LCOMENGIDGK : public ::System::Object
 	{

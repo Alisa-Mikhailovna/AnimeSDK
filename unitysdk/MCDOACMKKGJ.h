@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int MCDOACMKKGJ_TypeDefinitionIndex = 50980;
+inline static constexpr unsigned int MCDOACMKKGJ_TypeDefinitionIndex = 52020;
 
 	class MCDOACMKKGJ : public ::System::Object
 	{

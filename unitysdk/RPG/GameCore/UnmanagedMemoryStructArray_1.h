@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UnmanagedMemoryStructArray_1_TypeDefinitionIndex = 36112;
+	inline static constexpr unsigned int UnmanagedMemoryStructArray_1_TypeDefinitionIndex = 36870;
 
 	template <typename T>
 	class UnmanagedMemoryStructArray_1

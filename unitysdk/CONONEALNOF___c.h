@@ -4,18 +4,18 @@
 class CONONEALNOF;
 namespace System { class Object; }
 
-#define CONONEALNOF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F410430)
-#define CONONEALNOF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F410470)
-#define CONONEALNOF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F410480)
+#define CONONEALNOF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202DDD90)
+#define CONONEALNOF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202DDDD0)
+#define CONONEALNOF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x202DDDE0)
 
-inline static constexpr unsigned int CONONEALNOF___c_TypeDefinitionIndex = 29831;
+inline static constexpr unsigned int CONONEALNOF___c_TypeDefinitionIndex = 30591;
 
 	class CONONEALNOF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C800);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8B30);
 		}
 
 		static ::System::Void _cctor()

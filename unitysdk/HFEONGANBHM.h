@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class AvatarOutfit; }
 
-#define HFEONGANBHM_CTOR_OFFSET UNITYSDK_OFFSET(0x16BBD9F0)
-#define HFEONGANBHM_GET_OUTFIT_OFFSET UNITYSDK_OFFSET(0x16BBD9D0)
-#define HFEONGANBHM_SET_OUTFIT_OFFSET UNITYSDK_OFFSET(0x16BBD9E0)
+#define HFEONGANBHM_CTOR_OFFSET UNITYSDK_OFFSET(0x177301A0)
+#define HFEONGANBHM_GET_OUTFIT_OFFSET UNITYSDK_OFFSET(0x17730180)
+#define HFEONGANBHM_SET_OUTFIT_OFFSET UNITYSDK_OFFSET(0x17730190)
 
-inline static constexpr unsigned int HFEONGANBHM_TypeDefinitionIndex = 53005;
+inline static constexpr unsigned int HFEONGANBHM_TypeDefinitionIndex = 54117;
 
 	class HFEONGANBHM : public ::System::Object
 	{

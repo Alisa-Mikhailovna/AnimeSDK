@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasSpareTeamFormation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IODEFIMLAJO_CTOR_OFFSET UNITYSDK_OFFSET(0xB831F10)
-#define IODEFIMLAJO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB831F40)
+#define IODEFIMLAJO_CTOR_OFFSET UNITYSDK_OFFSET(0xBEBAD90)
+#define IODEFIMLAJO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEBADC0)
 
-inline static constexpr unsigned int IODEFIMLAJO_TypeDefinitionIndex = 56072;
+inline static constexpr unsigned int IODEFIMLAJO_TypeDefinitionIndex = 57201;
 
 	class IODEFIMLAJO
 	{

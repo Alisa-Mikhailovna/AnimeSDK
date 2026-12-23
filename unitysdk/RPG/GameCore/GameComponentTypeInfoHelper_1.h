@@ -4,7 +4,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameComponentTypeInfoHelper_1_TypeDefinitionIndex = 58815;
+	inline static constexpr unsigned int GameComponentTypeInfoHelper_1_TypeDefinitionIndex = 59946;
 
 	template <typename T>
 	class GameComponentTypeInfoHelper_1 : public ::System::Object

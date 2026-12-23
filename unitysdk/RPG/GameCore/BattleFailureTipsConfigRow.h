@@ -9,30 +9,30 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleFailureTipsConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEFAILURETIPSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E66F3A0)
-#define RPG_GAMECORE_BATTLEFAILURETIPSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E66EE20)
+#define RPG_GAMECORE_BATTLEFAILURETIPSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F51DD00)
+#define RPG_GAMECORE_BATTLEFAILURETIPSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F51D780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleFailureTipsConfigRow_TypeDefinitionIndex = 12937;
+	inline static constexpr unsigned int BattleFailureTipsConfigRow_TypeDefinitionIndex = 13303;
 
 	class BattleFailureTipsConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::StageType>* StageTypeForce; // 0x10
-		::Il2CppArray<::System::UInt32>* StageIDForce; // 0x18
-		::Il2CppArray<::System::UInt32>* MainMissionUnfinishForce; // 0x20
-		::Il2CppArray<::System::UInt32>* MainMissionFinishForce; // 0x28
-		::Il2CppArray<::System::UInt32>* MonsterTemplateIDList; // 0x30
-		::Il2CppArray<::System::UInt32>* PlayerLevel; // 0x38
-		::Il2CppArray<::RPG::GameCore::GameModeType>* GameModeList; // 0x40
-		::Il2CppArray<::System::UInt32>* MazebuffIDList; // 0x48
-		::Il2CppArray<::System::String*>* CustomStringList; // 0x50
-		::Il2CppArray<::System::UInt32>* WorldList; // 0x58
-		::Il2CppArray<::System::UInt32>* MainMissionTakenForce; // 0x60
-		::RPG::Client::TextID TipContent; // 0x68
-		::System::UInt32 BattleFailureTipID; // 0x78
-		::RPG::GameCore::BattleFailureTipType Type; // 0x7C
+		::Il2CppArray<::System::UInt32>* MazebuffIDList; // 0x10
+		::Il2CppArray<::System::UInt32>* PlayerLevel; // 0x18
+		::Il2CppArray<::System::UInt32>* StageIDForce; // 0x20
+		::Il2CppArray<::System::UInt32>* MainMissionUnfinishForce; // 0x28
+		::Il2CppArray<::System::UInt32>* WorldList; // 0x30
+		::Il2CppArray<::RPG::GameCore::StageType>* StageTypeForce; // 0x38
+		::Il2CppArray<::System::String*>* CustomStringList; // 0x40
+		::Il2CppArray<::RPG::GameCore::GameModeType>* GameModeList; // 0x48
+		::Il2CppArray<::System::UInt32>* MainMissionTakenForce; // 0x50
+		::Il2CppArray<::System::UInt32>* MonsterTemplateIDList; // 0x58
+		::Il2CppArray<::System::UInt32>* MainMissionFinishForce; // 0x60
+		::System::UInt32 BattleFailureTipID; // 0x68
+		::RPG::GameCore::BattleFailureTipType Type; // 0x6C
+		::RPG::Client::TextID TipContent; // 0x70
 		::System::UInt32 Priority; // 0x80
 		::System::Void _ctor()
 		{

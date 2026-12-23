@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::PC::OS::CXHandheld { class PayManagerBase; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERBASE___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D08E830)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERBASE___C__DISPLAYCLASS26_0__GETPRODUCTS_B__0_OFFSET UNITYSDK_OFFSET(0x1D090840)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERBASE___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DECEBB0)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_PAYMANAGERBASE___C__DISPLAYCLASS26_0__GETPRODUCTS_B__0_OFFSET UNITYSDK_OFFSET(0x1DED0BC0)
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int PayManagerBase___c__DisplayClass26_0_TypeDefinitionIndex = 8774;
+	inline static constexpr unsigned int PayManagerBase___c__DisplayClass26_0_TypeDefinitionIndex = 8872;
 
 	class PayManagerBase___c__DisplayClass26_0 : public ::System::Object
 	{

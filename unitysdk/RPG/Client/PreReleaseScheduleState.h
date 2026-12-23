@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PreReleaseScheduleState_TypeDefinitionIndex = 68641;
+	inline static constexpr unsigned int PreReleaseScheduleState_TypeDefinitionIndex = 69842;
 
 	enum class PreReleaseScheduleState : ::System::Int32
 	{

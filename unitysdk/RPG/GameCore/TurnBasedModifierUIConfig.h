@@ -9,12 +9,12 @@ namespace RPG::GameCore { class ModifierMonsterHPMarkConfig; }
 namespace RPG::GameCore { class TurnBasedModifierUIConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TURNBASEDMODIFIERUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE76890)
-#define RPG_GAMECORE_TURNBASEDMODIFIERUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE75E40)
+#define RPG_GAMECORE_TURNBASEDMODIFIERUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD20650)
+#define RPG_GAMECORE_TURNBASEDMODIFIERUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD1FC00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnBasedModifierUIConfig_TypeDefinitionIndex = 18411;
+	inline static constexpr unsigned int TurnBasedModifierUIConfig_TypeDefinitionIndex = 19031;
 
 	class TurnBasedModifierUIConfig : public ::RPG::GameCore::JsonConfig
 	{

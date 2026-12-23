@@ -5,11 +5,11 @@ namespace RPG::Client::Promises { class Promise; }
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraWorkLeave; }
 
-#define AJGHBKEKHNG_CTOR_OFFSET UNITYSDK_OFFSET(0x12D9AC30)
-#define AJGHBKEKHNG_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0x12D9AC70)
-#define AJGHBKEKHNG_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x12D9ACB0)
+#define AJGHBKEKHNG_CTOR_OFFSET UNITYSDK_OFFSET(0x12A515A0)
+#define AJGHBKEKHNG_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0x12A515E0)
+#define AJGHBKEKHNG_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x12A51620)
 
-inline static constexpr unsigned int AJGHBKEKHNG_TypeDefinitionIndex = 81157;
+inline static constexpr unsigned int AJGHBKEKHNG_TypeDefinitionIndex = 83062;
 
 	class AJGHBKEKHNG : public ::System::Object
 	{

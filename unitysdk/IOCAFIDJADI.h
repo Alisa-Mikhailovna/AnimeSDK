@@ -3,16 +3,16 @@
 #include "unitysdk/RPG/Client/LittleGame/Marble/MarbleActionSource.h"
 #include "unitysdk/System/Object.h"
 
-#define IOCAFIDJADI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD509E0)
+#define IOCAFIDJADI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC99E0)
 
-inline static constexpr unsigned int IOCAFIDJADI_TypeDefinitionIndex = 44046;
+inline static constexpr unsigned int IOCAFIDJADI_TypeDefinitionIndex = 44704;
 
 	class IOCAFIDJADI : public ::System::Object
 	{
 	public:
-		::System::UInt32 AOLDKFBGNKJ; // 0x10
+		::System::UInt32 ENJKAIJDPIP; // 0x10
 		::RPG::Client::LittleGame::Marble::MarbleActionSource MIAJNJNECOG; // 0x14
-		::System::UInt32 ENJKAIJDPIP; // 0x18
+		::System::UInt32 AOLDKFBGNKJ; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IOCAFIDJADI_CTOR_OFFSET))(this);

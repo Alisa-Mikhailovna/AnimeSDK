@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/LFPEEBKPEIO.h"
 
-#define MHBMAJKHALN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D63FC70)
+#define MHBMAJKHALN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E482D10)
 
-inline static constexpr unsigned int MHBMAJKHALN_TypeDefinitionIndex = 42413;
+inline static constexpr unsigned int MHBMAJKHALN_TypeDefinitionIndex = 43058;
 
 	class MHBMAJKHALN : public ::LFPEEBKPEIO
 	{

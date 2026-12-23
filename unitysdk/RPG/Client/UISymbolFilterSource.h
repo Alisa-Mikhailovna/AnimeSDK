@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UISymbolFilterSource_TypeDefinitionIndex = 75048;
+	inline static constexpr unsigned int UISymbolFilterSource_TypeDefinitionIndex = 76274;
 
 	enum class UISymbolFilterSource : ::System::Int32
 	{

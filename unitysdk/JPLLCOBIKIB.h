@@ -3,10 +3,10 @@
 class LODGEMFGOHI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JPLLCOBIKIB_CTOR_OFFSET UNITYSDK_OFFSET(0xBB4C600)
-#define JPLLCOBIKIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB4C630)
+#define JPLLCOBIKIB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E8AD0)
+#define JPLLCOBIKIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1E8B00)
 
-inline static constexpr unsigned int JPLLCOBIKIB_TypeDefinitionIndex = 56778;
+inline static constexpr unsigned int JPLLCOBIKIB_TypeDefinitionIndex = 57907;
 
 	class JPLLCOBIKIB
 	{

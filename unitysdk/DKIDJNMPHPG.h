@@ -3,9 +3,9 @@
 #include "unitysdk/HLFHMKMJNPK.h"
 class FDPALAEIHPB;
 
-#define DKIDJNMPHPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF21D0)
+#define DKIDJNMPHPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA62050)
 
-inline static constexpr unsigned int DKIDJNMPHPG_TypeDefinitionIndex = 43361;
+inline static constexpr unsigned int DKIDJNMPHPG_TypeDefinitionIndex = 44009;
 
 	class DKIDJNMPHPG : public ::HLFHMKMJNPK
 	{

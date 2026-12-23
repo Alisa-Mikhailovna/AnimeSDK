@@ -5,10 +5,10 @@ class AEKEIBNBMDJ;
 namespace System { class Object; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define LPMGEKOPLMP_CTOR_OFFSET UNITYSDK_OFFSET(0xC085C60)
-#define LPMGEKOPLMP_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xC085C00)
+#define LPMGEKOPLMP_CTOR_OFFSET UNITYSDK_OFFSET(0xC839910)
+#define LPMGEKOPLMP_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xC8398B0)
 
-inline static constexpr unsigned int LPMGEKOPLMP_TypeDefinitionIndex = 50622;
+inline static constexpr unsigned int LPMGEKOPLMP_TypeDefinitionIndex = 51479;
 
 	class LPMGEKOPLMP : public ::System::Object
 	{

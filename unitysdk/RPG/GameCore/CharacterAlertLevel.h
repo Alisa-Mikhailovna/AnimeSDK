@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterAlertLevel_TypeDefinitionIndex = 10456;
+	inline static constexpr unsigned int CharacterAlertLevel_TypeDefinitionIndex = 10747;
 
 	enum class CharacterAlertLevel : ::System::Int32
 	{

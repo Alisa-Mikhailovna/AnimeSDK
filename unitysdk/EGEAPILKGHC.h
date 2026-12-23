@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyCharacterFaceMaterial; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EGEAPILKGHC_CTOR_OFFSET UNITYSDK_OFFSET(0x152DD760)
-#define EGEAPILKGHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x152DD790)
+#define EGEAPILKGHC_CTOR_OFFSET UNITYSDK_OFFSET(0x16302640)
+#define EGEAPILKGHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16302670)
 
-inline static constexpr unsigned int EGEAPILKGHC_TypeDefinitionIndex = 54185;
+inline static constexpr unsigned int EGEAPILKGHC_TypeDefinitionIndex = 55314;
 
 	class EGEAPILKGHC
 	{

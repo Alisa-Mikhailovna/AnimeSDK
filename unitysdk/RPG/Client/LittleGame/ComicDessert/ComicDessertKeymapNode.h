@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertKeymapNode_TypeDefinitionIndex = 79910;
+	inline static constexpr unsigned int ComicDessertKeymapNode_TypeDefinitionIndex = 81491;
 
 	enum class ComicDessertKeymapNode : ::System::Int32
 	{

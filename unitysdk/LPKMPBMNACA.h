@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFloorSavedValueV2; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPKMPBMNACA_CTOR_OFFSET UNITYSDK_OFFSET(0xC084150)
-#define LPKMPBMNACA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC084180)
+#define LPKMPBMNACA_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F2FF0)
+#define LPKMPBMNACA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7F3020)
 
-inline static constexpr unsigned int LPKMPBMNACA_TypeDefinitionIndex = 53669;
+inline static constexpr unsigned int LPKMPBMNACA_TypeDefinitionIndex = 54797;
 
 	class LPKMPBMNACA
 	{

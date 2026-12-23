@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ReloadAttribute_Package_TypeDefinitionIndex = 36536;
+	inline static constexpr unsigned int ReloadAttribute_Package_TypeDefinitionIndex = 37294;
 
 	enum class ReloadAttribute_Package : ::System::Int32
 	{

@@ -5,16 +5,16 @@ class DFGDEHAHLHC;
 class OOIIMCDEJMM;
 namespace UnityEngine { class GameObject; }
 
-#define OOIIMCDEJMM___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC888C40)
-#define OOIIMCDEJMM___C__DISPLAYCLASS9_0__LOADASSETASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xC889510)
+#define OOIIMCDEJMM___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD08D7D0)
+#define OOIIMCDEJMM___C__DISPLAYCLASS9_0__LOADASSETASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xD08E0B0)
 
-inline static constexpr unsigned int OOIIMCDEJMM___c__DisplayClass9_0_TypeDefinitionIndex = 78882;
+inline static constexpr unsigned int OOIIMCDEJMM___c__DisplayClass9_0_TypeDefinitionIndex = 80127;
 
 	class OOIIMCDEJMM___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::DFGDEHAHLHC* entity; // 0x10
-		::OOIIMCDEJMM* __4__this; // 0x18
+		::OOIIMCDEJMM* __4__this; // 0x10
+		::DFGDEHAHLHC* entity; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OOIIMCDEJMM___C__DISPLAYCLASS9_0_CTOR_OFFSET))(this);

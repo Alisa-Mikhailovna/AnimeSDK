@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NBPKLKBFKIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB05430)
+#define NBPKLKBFKIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9579C0)
 
-inline static constexpr unsigned int NBPKLKBFKIG_TypeDefinitionIndex = 43322;
+inline static constexpr unsigned int NBPKLKBFKIG_TypeDefinitionIndex = 43970;
 
 	class NBPKLKBFKIG : public ::System::Object
 	{

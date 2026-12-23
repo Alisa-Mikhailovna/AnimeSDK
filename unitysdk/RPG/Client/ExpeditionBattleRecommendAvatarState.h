@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExpeditionBattleRecommendAvatarState_TypeDefinitionIndex = 65389;
+	inline static constexpr unsigned int ExpeditionBattleRecommendAvatarState_TypeDefinitionIndex = 66573;
 
 	enum class ExpeditionBattleRecommendAvatarState : ::System::Int32
 	{

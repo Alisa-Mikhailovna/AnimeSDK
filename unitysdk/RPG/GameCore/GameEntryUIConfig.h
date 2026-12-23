@@ -6,12 +6,12 @@ namespace RPG::GameCore { class GameEntryMenu; }
 namespace RPG::GameCore { class GameEntryStage; }
 namespace RPG::GameCore { class GameEntryUIConfig; }
 
-#define RPG_GAMECORE_GAMEENTRYUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E920DB0)
-#define RPG_GAMECORE_GAMEENTRYUICONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E90C560)
+#define RPG_GAMECORE_GAMEENTRYUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B13C0)
+#define RPG_GAMECORE_GAMEENTRYUICONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7A06A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameEntryUIConfig_TypeDefinitionIndex = 16624;
+	inline static constexpr unsigned int GameEntryUIConfig_TypeDefinitionIndex = 17059;
 
 	class GameEntryUIConfig : public ::RPG::GameCore::JsonConfig
 	{

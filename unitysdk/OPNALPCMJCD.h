@@ -6,25 +6,24 @@
 namespace RPG::Client { class AdventurePhase; }
 namespace System { class String; }
 
-#define OPNALPCMJCD_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0xC8B5B80)
-#define OPNALPCMJCD_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B6620)
+#define OPNALPCMJCD_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0xD0BF5A0)
+#define OPNALPCMJCD_CTOR_OFFSET UNITYSDK_OFFSET(0xD0C0050)
 
-inline static constexpr unsigned int OPNALPCMJCD_TypeDefinitionIndex = 62270;
+inline static constexpr unsigned int OPNALPCMJCD_TypeDefinitionIndex = 63431;
 
 	class OPNALPCMJCD : public ::System::Object
 	{
 	public:
-		::System::String* IFCEOHEAIGI; // 0x10
-		::System::String* BAHLDFMIJFG; // 0x18
-		::System::UInt32 MAFCGLEKCLI; // 0x20
-		::System::UInt32 MCEKAIHAODE; // 0x24
-		::System::Boolean OHLOEABKKME; // 0x28
-		::System::Boolean KCHFENMKNDO; // 0x29
-		::System::Byte _padding0[0x2];
-		::System::UInt32 IHBCONHLJGP; // 0x2C
+		::System::String* BAHLDFMIJFG; // 0x10
+		::System::String* IFCEOHEAIGI; // 0x18
+		::System::UInt32 MCEKAIHAODE; // 0x20
+		::UnityEngine::Vector3 LBJPPLGGBNN; // 0x24
 		::System::UInt32 MHLFGAGGIDA; // 0x30
-		::UnityEngine::Vector3 LBJPPLGGBNN; // 0x34
-		::UnityEngine::Quaternion POHDKIIOAJB; // 0x40
+		::UnityEngine::Quaternion POHDKIIOAJB; // 0x34
+		::System::UInt32 MAFCGLEKCLI; // 0x44
+		::System::UInt32 IHBCONHLJGP; // 0x48
+		::System::Boolean OHLOEABKKME; // 0x4C
+		::System::Boolean KCHFENMKNDO; // 0x4D
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OPNALPCMJCD_CTOR_OFFSET))(this);

@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class TrainPartyPerformanceDefineCharacter; }
 namespace System { class String; }
 
-#define GHNBPDKKBFE_MGKONMGHOKE_OFFSET UNITYSDK_OFFSET(0x16964C60)
+#define GHNBPDKKBFE_MGKONMGHOKE_OFFSET UNITYSDK_OFFSET(0x174B9810)
 
-inline static constexpr unsigned int GHNBPDKKBFE_TypeDefinitionIndex = 61517;
+inline static constexpr unsigned int GHNBPDKKBFE_TypeDefinitionIndex = 62671;
 
 	class GHNBPDKKBFE : public ::System::Object
 	{

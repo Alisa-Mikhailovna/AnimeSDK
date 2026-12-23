@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int Collision2DUpdateType_TypeDefinitionIndex = 54837;
+	inline static constexpr unsigned int Collision2DUpdateType_TypeDefinitionIndex = 55966;
 
 	enum class Collision2DUpdateType : ::System::Int32
 	{

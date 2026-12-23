@@ -1,34 +1,34 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class LJJHBNBIJFE_JGAENLBNJMM;
+class LJJHBNBIJFE_KNJAJNLLIAH;
 namespace RPG::Client { class ManaVideoPlayer; }
 namespace System { class Object; }
 namespace UnityEngine { class CanvasGroup; }
 namespace UnityEngine::UI { class AspectRatioFitter; }
 namespace UnityEngine::UI { class RawImage; }
 
-#define IGJMHKGCCNE_CTOR_OFFSET UNITYSDK_OFFSET(0x173BFD70)
-#define IGJMHKGCCNE_EJMNPFAHNBH_OFFSET UNITYSDK_OFFSET(0x173C0070)
-#define IGJMHKGCCNE_GET_PLAYER_OFFSET UNITYSDK_OFFSET(0x173BFDB0)
-#define IGJMHKGCCNE_JDEKJLHMPLG_OFFSET UNITYSDK_OFFSET(0x173BFDC0)
-#define IGJMHKGCCNE_KOCDBLKHPHA_OFFSET UNITYSDK_OFFSET(0x173C0120)
-#define IGJMHKGCCNE_MNAFBEIMKMK_OFFSET UNITYSDK_OFFSET(0x173BFF90)
-#define IGJMHKGCCNE_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0x173BFF20)
-#define IGJMHKGCCNE_PHBLGBNKNOF_OFFSET UNITYSDK_OFFSET(0x173C01C0)
+#define IGJMHKGCCNE_CTOR_OFFSET UNITYSDK_OFFSET(0xBD70A70)
+#define IGJMHKGCCNE_EJMNPFAHNBH_OFFSET UNITYSDK_OFFSET(0xBD70D70)
+#define IGJMHKGCCNE_GET_PLAYER_OFFSET UNITYSDK_OFFSET(0xBD70AB0)
+#define IGJMHKGCCNE_JDEKJLHMPLG_OFFSET UNITYSDK_OFFSET(0xBD70AC0)
+#define IGJMHKGCCNE_KOCDBLKHPHA_OFFSET UNITYSDK_OFFSET(0xBD70E20)
+#define IGJMHKGCCNE_MNAFBEIMKMK_OFFSET UNITYSDK_OFFSET(0xBD70C90)
+#define IGJMHKGCCNE_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0xBD70C20)
+#define IGJMHKGCCNE_PHBLGBNKNOF_OFFSET UNITYSDK_OFFSET(0xBD70EC0)
 
-inline static constexpr unsigned int IGJMHKGCCNE_TypeDefinitionIndex = 74964;
+inline static constexpr unsigned int IGJMHKGCCNE_TypeDefinitionIndex = 76190;
 
 	class IGJMHKGCCNE : public ::System::Object
 	{
 	public:
 		::RPG::Client::ManaVideoPlayer* _Player_k__BackingField; // 0x10
-		::UnityEngine::CanvasGroup* MLMFIEKIPHG; // 0x18
-		::UnityEngine::UI::RawImage* CCGHDFGDPGL; // 0x20
-		::UnityEngine::UI::AspectRatioFitter* JKLBPMJPLMF; // 0x28
-		::System::Void _ctor(::LJJHBNBIJFE_JGAENLBNJMM* a1)
+		::UnityEngine::UI::RawImage* CCGHDFGDPGL; // 0x18
+		::UnityEngine::UI::AspectRatioFitter* JKLBPMJPLMF; // 0x20
+		::UnityEngine::CanvasGroup* MLMFIEKIPHG; // 0x28
+		::System::Void _ctor(::LJJHBNBIJFE_KNJAJNLLIAH* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::LJJHBNBIJFE_JGAENLBNJMM*))((::PBYTE)hIl2Cpp + IGJMHKGCCNE_CTOR_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::LJJHBNBIJFE_KNJAJNLLIAH*))((::PBYTE)hIl2Cpp + IGJMHKGCCNE_CTOR_OFFSET))(this, a1);
 		}
 
 		::RPG::Client::ManaVideoPlayer* get_Player()

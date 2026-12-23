@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AssetState_TypeDefinitionIndex = 42358;
+	inline static constexpr unsigned int AssetState_TypeDefinitionIndex = 43003;
 
 	enum class AssetState : ::System::Int32
 	{

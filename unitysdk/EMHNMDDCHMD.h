@@ -4,10 +4,10 @@
 class NGHEPMFILPE;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define EMHNMDDCHMD_CTOR_OFFSET UNITYSDK_OFFSET(0x16485B90)
-#define EMHNMDDCHMD_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x16485BA0)
+#define EMHNMDDCHMD_CTOR_OFFSET UNITYSDK_OFFSET(0x16F4A640)
+#define EMHNMDDCHMD_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x16F4A650)
 
-inline static constexpr unsigned int EMHNMDDCHMD_TypeDefinitionIndex = 78594;
+inline static constexpr unsigned int EMHNMDDCHMD_TypeDefinitionIndex = 79839;
 
 	class EMHNMDDCHMD : public ::MLKDDLHNNHH
 	{

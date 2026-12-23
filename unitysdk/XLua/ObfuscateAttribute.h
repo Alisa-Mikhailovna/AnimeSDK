@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_OBFUSCATEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6650A0)
+#define XLUA_OBFUSCATEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A81B0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int ObfuscateAttribute_TypeDefinitionIndex = 5607;
+	inline static constexpr unsigned int ObfuscateAttribute_TypeDefinitionIndex = 5619;
 
 	class ObfuscateAttribute : public ::System::Attribute
 	{

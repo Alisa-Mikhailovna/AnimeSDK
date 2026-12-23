@@ -3,10 +3,10 @@
 class MCIIEMOJFLO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ICLPLGLLFDI_CTOR_OFFSET UNITYSDK_OFFSET(0x16DFF060)
-#define ICLPLGLLFDI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DFF090)
+#define ICLPLGLLFDI_CTOR_OFFSET UNITYSDK_OFFSET(0x179861B0)
+#define ICLPLGLLFDI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x179861E0)
 
-inline static constexpr unsigned int ICLPLGLLFDI_TypeDefinitionIndex = 53971;
+inline static constexpr unsigned int ICLPLGLLFDI_TypeDefinitionIndex = 55100;
 
 	class ICLPLGLLFDI
 	{

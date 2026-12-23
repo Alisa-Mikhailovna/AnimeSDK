@@ -5,32 +5,32 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define OJDAILDLEOE_CCTOR_OFFSET UNITYSDK_OFFSET(0xC7A45C0)
-#define OJDAILDLEOE_CLPJBFIGCGP_OFFSET UNITYSDK_OFFSET(0xC7A40B0)
-#define OJDAILDLEOE_HFMHIJEDBEH_OFFSET UNITYSDK_OFFSET(0xC7A3F90)
-#define OJDAILDLEOE_JHFOPOHKPFO_OFFSET UNITYSDK_OFFSET(0xC7A3E10)
-#define OJDAILDLEOE_JMGHOBDEPNL_OFFSET UNITYSDK_OFFSET(0xC7A4560)
-#define OJDAILDLEOE_NHKPAGBBPMD_OFFSET UNITYSDK_OFFSET(0xC7A3B00)
-#define OJDAILDLEOE_PDGGDANFDNN_OFFSET UNITYSDK_OFFSET(0xC7A42F0)
+#define OJDAILDLEOE_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF9A320)
+#define OJDAILDLEOE_CLPJBFIGCGP_OFFSET UNITYSDK_OFFSET(0xCF99E10)
+#define OJDAILDLEOE_HFMHIJEDBEH_OFFSET UNITYSDK_OFFSET(0xCF99CF0)
+#define OJDAILDLEOE_JHFOPOHKPFO_OFFSET UNITYSDK_OFFSET(0xCF99B70)
+#define OJDAILDLEOE_JMGHOBDEPNL_OFFSET UNITYSDK_OFFSET(0xCF9A2C0)
+#define OJDAILDLEOE_NHKPAGBBPMD_OFFSET UNITYSDK_OFFSET(0xCF99860)
+#define OJDAILDLEOE_PDGGDANFDNN_OFFSET UNITYSDK_OFFSET(0xCF9A050)
 
-inline static constexpr unsigned int OJDAILDLEOE_TypeDefinitionIndex = 76013;
+inline static constexpr unsigned int OJDAILDLEOE_TypeDefinitionIndex = 77245;
 
 	class OJDAILDLEOE : public ::System::Object
 	{
 	public:
+		static ::Il2CppArray<::System::Byte>** StaticGet_LOKGFJAEEOE()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("", "OJDAILDLEOE")->GetStaticField(0x69490);
+		}
+
 		static ::Il2CppArray<::System::Byte>** StaticGet_JMCIEONHDFF()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("", "OJDAILDLEOE")->GetStaticField(0x561C0);
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("", "OJDAILDLEOE")->GetStaticField(0x69498);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_HEBLLDLKNNO()
 		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "OJDAILDLEOE")->GetStaticField(0x561C8);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_LOKGFJAEEOE()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("", "OJDAILDLEOE")->GetStaticField(0x561D0);
+			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "OJDAILDLEOE")->GetStaticField(0x694A0);
 		}
 
 		// static const ::System::Object KIPGJDOMPBH; // 0x0

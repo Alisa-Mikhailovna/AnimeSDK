@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CommonEffectMatBlockType_TypeDefinitionIndex = 72632;
+	inline static constexpr unsigned int CommonEffectMatBlockType_TypeDefinitionIndex = 73847;
 
 	enum class CommonEffectMatBlockType : ::System::Int32
 	{

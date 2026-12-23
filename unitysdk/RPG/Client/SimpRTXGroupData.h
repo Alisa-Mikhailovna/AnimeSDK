@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client { class SimpRTXGroup; }
 
-#define RPG_CLIENT_SIMPRTXGROUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDEB0)
+#define RPG_CLIENT_SIMPRTXGROUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1038D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpRTXGroupData_TypeDefinitionIndex = 72153;
+	inline static constexpr unsigned int SimpRTXGroupData_TypeDefinitionIndex = 73366;
 
 	struct alignas(4) SimpRTXGroupData
 	{

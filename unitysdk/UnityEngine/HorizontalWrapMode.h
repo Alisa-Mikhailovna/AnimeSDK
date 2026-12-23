@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int HorizontalWrapMode_TypeDefinitionIndex = 5054;
+	inline static constexpr unsigned int HorizontalWrapMode_TypeDefinitionIndex = 5066;
 
 	enum class HorizontalWrapMode : ::System::Int32
 	{

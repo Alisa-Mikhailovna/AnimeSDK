@@ -7,27 +7,27 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CHHGDAFEKKD_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xD8B2DE0)
-#define CHHGDAFEKKD_AHBJHKPHOKC_OFFSET UNITYSDK_OFFSET(0xD8B2F10)
-#define CHHGDAFEKKD_CCTOR_OFFSET UNITYSDK_OFFSET(0xD8B3040)
-#define CHHGDAFEKKD_CTOR_OFFSET UNITYSDK_OFFSET(0xD8B3030)
-#define CHHGDAFEKKD_DBCJCOGGODF_OFFSET UNITYSDK_OFFSET(0xD8B2970)
-#define CHHGDAFEKKD_EGFCFCBHJJP_OFFSET UNITYSDK_OFFSET(0xD8B2410)
-#define CHHGDAFEKKD_KADJIDHNIEM_OFFSET UNITYSDK_OFFSET(0xD8B2780)
+#define CHHGDAFEKKD_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xE2A0640)
+#define CHHGDAFEKKD_AHBJHKPHOKC_OFFSET UNITYSDK_OFFSET(0xE2A0770)
+#define CHHGDAFEKKD_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2A08A0)
+#define CHHGDAFEKKD_CTOR_OFFSET UNITYSDK_OFFSET(0xE2A0890)
+#define CHHGDAFEKKD_DBCJCOGGODF_OFFSET UNITYSDK_OFFSET(0xE2A01D0)
+#define CHHGDAFEKKD_EGFCFCBHJJP_OFFSET UNITYSDK_OFFSET(0xE29FC70)
+#define CHHGDAFEKKD_KADJIDHNIEM_OFFSET UNITYSDK_OFFSET(0xE29FFE0)
 
-inline static constexpr unsigned int CHHGDAFEKKD_TypeDefinitionIndex = 49685;
+inline static constexpr unsigned int CHHGDAFEKKD_TypeDefinitionIndex = 50547;
 
 	class CHHGDAFEKKD : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>** StaticGet_DEIAMJBMIJC()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)UnitySDK::FromName("", "CHHGDAFEKKD")->GetStaticField(0x14F70);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)UnitySDK::FromName("", "CHHGDAFEKKD")->GetStaticField(0x77CF0);
 		}
 
 		static ::System::Int32* StaticGet_BJFDNCIIEJH()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "CHHGDAFEKKD")->GetStaticField(0x4640);
+			return (::System::Int32*)UnitySDK::FromName("", "CHHGDAFEKKD")->GetStaticField(0x163F0);
 		}
 
 		::System::Void _ctor()

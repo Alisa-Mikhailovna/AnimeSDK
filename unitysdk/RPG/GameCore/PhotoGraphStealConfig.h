@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphStealConfig; }
 
-#define RPG_GAMECORE_PHOTOGRAPHSTEALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2C9F0)
-#define RPG_GAMECORE_PHOTOGRAPHSTEALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2BE40)
+#define RPG_GAMECORE_PHOTOGRAPHSTEALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D6FD0)
+#define RPG_GAMECORE_PHOTOGRAPHSTEALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D6420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphStealConfig_TypeDefinitionIndex = 19244;
+	inline static constexpr unsigned int PhotoGraphStealConfig_TypeDefinitionIndex = 19865;
 
 	class PhotoGraphStealConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvSpawnMoney; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVSPAWNMONEY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C2000)
-#define RPG_GAMECORE_ADVSPAWNMONEY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5C20C0)
-#define RPG_GAMECORE_ADVSPAWNMONEY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5C1F20)
+#define RPG_GAMECORE_ADVSPAWNMONEY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F46DAF0)
+#define RPG_GAMECORE_ADVSPAWNMONEY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F46DBB0)
+#define RPG_GAMECORE_ADVSPAWNMONEY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F46DA10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvSpawnMoney_TypeDefinitionIndex = 22560;
+	inline static constexpr unsigned int AdvSpawnMoney_TypeDefinitionIndex = 23207;
 
 	class AdvSpawnMoney : public ::RPG::GameCore::TaskConfig
 	{

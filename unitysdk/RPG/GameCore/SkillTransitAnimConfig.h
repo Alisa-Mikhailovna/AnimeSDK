@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SkillTransitAnimConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SKILLTRANSITANIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED01FE0)
-#define RPG_GAMECORE_SKILLTRANSITANIMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED01DB0)
+#define RPG_GAMECORE_SKILLTRANSITANIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC49A20)
+#define RPG_GAMECORE_SKILLTRANSITANIMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC497F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillTransitAnimConfig_TypeDefinitionIndex = 16665;
+	inline static constexpr unsigned int SkillTransitAnimConfig_TypeDefinitionIndex = 17100;
 
 	class SkillTransitAnimConfig : public ::RPG::GameCore::JsonConfig
 	{

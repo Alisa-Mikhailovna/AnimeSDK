@@ -6,7 +6,7 @@ namespace UnityEngine::Timeline { class TrackAsset; }
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int BindInfo_BindReference_TypeDefinitionIndex = 49550;
+	inline static constexpr unsigned int BindInfo_BindReference_TypeDefinitionIndex = 50411;
 
 	struct alignas(8) BindInfo_BindReference
 	{

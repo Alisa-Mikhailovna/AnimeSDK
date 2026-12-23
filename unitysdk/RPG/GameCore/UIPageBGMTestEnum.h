@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UIPageBGMTestEnum_TypeDefinitionIndex = 15612;
+	inline static constexpr unsigned int UIPageBGMTestEnum_TypeDefinitionIndex = 15982;
 
 	enum class UIPageBGMTestEnum : ::System::Int32
 	{

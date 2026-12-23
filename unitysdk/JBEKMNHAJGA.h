@@ -4,10 +4,10 @@
 class MFKCHBKHKLO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JBEKMNHAJGA_CTOR_OFFSET UNITYSDK_OFFSET(0xB8A1FF0)
-#define JBEKMNHAJGA_GET_ENTRIES_OFFSET UNITYSDK_OFFSET(0xB8A1FE0)
+#define JBEKMNHAJGA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF76E80)
+#define JBEKMNHAJGA_GET_ENTRIES_OFFSET UNITYSDK_OFFSET(0xBF76E70)
 
-inline static constexpr unsigned int JBEKMNHAJGA_TypeDefinitionIndex = 83534;
+inline static constexpr unsigned int JBEKMNHAJGA_TypeDefinitionIndex = 85461;
 
 	class JBEKMNHAJGA : public ::System::Object
 	{

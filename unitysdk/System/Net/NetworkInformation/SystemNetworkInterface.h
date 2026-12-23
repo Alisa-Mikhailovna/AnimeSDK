@@ -4,8 +4,8 @@
 namespace System::Net::NetworkInformation { class NetworkInterface; }
 namespace System::Net::NetworkInformation { class NetworkInterfaceFactory; }
 
-#define SYSTEM_NET_NETWORKINFORMATION_SYSTEMNETWORKINTERFACE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20320AC0)
-#define SYSTEM_NET_NETWORKINFORMATION_SYSTEMNETWORKINTERFACE_GETNETWORKINTERFACES_OFFSET UNITYSDK_OFFSET(0x2031D550)
+#define SYSTEM_NET_NETWORKINFORMATION_SYSTEMNETWORKINTERFACE_CCTOR_OFFSET UNITYSDK_OFFSET(0x2121B8C0)
+#define SYSTEM_NET_NETWORKINFORMATION_SYSTEMNETWORKINTERFACE_GETNETWORKINTERFACES_OFFSET UNITYSDK_OFFSET(0x21218270)
 
 namespace System::Net::NetworkInformation
 {
@@ -16,7 +16,7 @@ namespace System::Net::NetworkInformation
 	public:
 		static ::System::Net::NetworkInformation::NetworkInterfaceFactory** StaticGet_nif()
 		{
-			return (::System::Net::NetworkInformation::NetworkInterfaceFactory**)UnitySDK::FromName("System.Net.NetworkInformation", "SystemNetworkInterface")->GetStaticField(0x32FC0);
+			return (::System::Net::NetworkInformation::NetworkInterfaceFactory**)UnitySDK::FromName("System.Net.NetworkInformation", "SystemNetworkInterface")->GetStaticField(0x451B0);
 		}
 
 		static ::System::Void _cctor()

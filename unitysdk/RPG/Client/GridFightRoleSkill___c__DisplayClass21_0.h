@@ -5,12 +5,12 @@
 namespace RPG::Client { class GridFightRoleSkillRemark; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTROLESKILL___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC61620)
-#define RPG_CLIENT_GRIDFIGHTROLESKILL___C__DISPLAYCLASS21_0__GET_SKILLREMARK_B__1_OFFSET UNITYSDK_OFFSET(0xDC61A00)
+#define RPG_CLIENT_GRIDFIGHTROLESKILL___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6033C0)
+#define RPG_CLIENT_GRIDFIGHTROLESKILL___C__DISPLAYCLASS21_0__GET_SKILLREMARK_B__1_OFFSET UNITYSDK_OFFSET(0xE6037F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRoleSkill___c__DisplayClass21_0_TypeDefinitionIndex = 66831;
+	inline static constexpr unsigned int GridFightRoleSkill___c__DisplayClass21_0_TypeDefinitionIndex = 68024;
 
 	class GridFightRoleSkill___c__DisplayClass21_0 : public ::System::Object
 	{

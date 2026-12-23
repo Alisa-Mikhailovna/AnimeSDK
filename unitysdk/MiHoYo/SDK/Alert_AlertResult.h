@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Alert_AlertResult_TypeDefinitionIndex = 8249;
+	inline static constexpr unsigned int Alert_AlertResult_TypeDefinitionIndex = 8296;
 
 	enum class Alert_AlertResult : ::System::Int32
 	{

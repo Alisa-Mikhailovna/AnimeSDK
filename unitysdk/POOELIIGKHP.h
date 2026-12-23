@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAnimatorParameterWithTransition; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define POOELIIGKHP_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA9CD0)
-#define POOELIIGKHP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA9D80)
+#define POOELIIGKHP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D5EB0)
+#define POOELIIGKHP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4D5F80)
 
-inline static constexpr unsigned int POOELIIGKHP_TypeDefinitionIndex = 56528;
+inline static constexpr unsigned int POOELIIGKHP_TypeDefinitionIndex = 57657;
 
 	class POOELIIGKHP
 	{

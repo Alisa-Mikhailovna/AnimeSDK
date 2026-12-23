@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define GOIJJIEHEOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC790A0)
+#define GOIJJIEHEOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEA060)
 
-inline static constexpr unsigned int GOIJJIEHEOF_TypeDefinitionIndex = 43139;
+inline static constexpr unsigned int GOIJJIEHEOF_TypeDefinitionIndex = 43787;
 
 	class GOIJJIEHEOF : public ::System::Object
 	{

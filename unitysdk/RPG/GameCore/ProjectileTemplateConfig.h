@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ProjectileTemplateConfig; }
 namespace RPG::GameCore { class ProjectileTemplateData; }
 
-#define RPG_GAMECORE_PROJECTILETEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB5D9D0)
-#define RPG_GAMECORE_PROJECTILETEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB5D8F0)
+#define RPG_GAMECORE_PROJECTILETEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA356D0)
+#define RPG_GAMECORE_PROJECTILETEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA355F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ProjectileTemplateConfig_TypeDefinitionIndex = 15812;
+	inline static constexpr unsigned int ProjectileTemplateConfig_TypeDefinitionIndex = 16182;
 
 	class ProjectileTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

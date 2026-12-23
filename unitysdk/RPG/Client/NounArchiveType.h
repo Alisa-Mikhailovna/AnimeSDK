@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NounArchiveType_TypeDefinitionIndex = 63845;
+	inline static constexpr unsigned int NounArchiveType_TypeDefinitionIndex = 65022;
 
 	enum class NounArchiveType : ::System::Int32
 	{

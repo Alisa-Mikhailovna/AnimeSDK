@@ -5,11 +5,11 @@ class HBFIBDGJLHE;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARFLOWINTERSECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D72B0)
+#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARFLOWINTERSECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDE126A0)
 
 namespace RPG::Client::CityCarFlow
 {
-	inline static constexpr unsigned int MonoCityCarFlowIntersection_TypeDefinitionIndex = 85100;
+	inline static constexpr unsigned int MonoCityCarFlowIntersection_TypeDefinitionIndex = 88459;
 
 	class MonoCityCarFlowIntersection : public ::UnityEngine::MonoBehaviour
 	{

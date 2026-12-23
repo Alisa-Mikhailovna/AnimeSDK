@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsInCustomTeamFormation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KEEPHLBBDCG_CTOR_OFFSET UNITYSDK_OFFSET(0xBBFFCA0)
-#define KEEPHLBBDCG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBBFFCD0)
+#define KEEPHLBBDCG_CTOR_OFFSET UNITYSDK_OFFSET(0xC2EB550)
+#define KEEPHLBBDCG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2EB580)
 
-inline static constexpr unsigned int KEEPHLBBDCG_TypeDefinitionIndex = 56078;
+inline static constexpr unsigned int KEEPHLBBDCG_TypeDefinitionIndex = 57207;
 
 	class KEEPHLBBDCG
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int ABTestManager_ABTestKind_TypeDefinitionIndex = 8497;
+	inline static constexpr unsigned int ABTestManager_ABTestKind_TypeDefinitionIndex = 8558;
 
 	enum class ABTestManager_ABTestKind : ::System::Int32
 	{

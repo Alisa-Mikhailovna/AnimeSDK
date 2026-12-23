@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByMazeSkillUseCheck; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KEBABKAOKNF_CTOR_OFFSET UNITYSDK_OFFSET(0xBBFA580)
-#define KEBABKAOKNF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBBFA5B0)
+#define KEBABKAOKNF_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E55C0)
+#define KEBABKAOKNF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2E55F0)
 
-inline static constexpr unsigned int KEBABKAOKNF_TypeDefinitionIndex = 55635;
+inline static constexpr unsigned int KEBABKAOKNF_TypeDefinitionIndex = 56764;
 
 	class KEBABKAOKNF
 	{

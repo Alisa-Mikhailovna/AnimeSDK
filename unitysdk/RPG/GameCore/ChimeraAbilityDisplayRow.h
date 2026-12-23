@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraAbilityDisplayRow; }
 
-#define RPG_GAMECORE_CHIMERAABILITYDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A6C80)
-#define RPG_GAMECORE_CHIMERAABILITYDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7A6A70)
+#define RPG_GAMECORE_CHIMERAABILITYDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6558D0)
+#define RPG_GAMECORE_CHIMERAABILITYDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6556C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraAbilityDisplayRow_TypeDefinitionIndex = 13089;
+	inline static constexpr unsigned int ChimeraAbilityDisplayRow_TypeDefinitionIndex = 13455;
 
 	class ChimeraAbilityDisplayRow : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class GFGPOLPKOLH;
 namespace System { class Object; }
 
-#define GFGPOLPKOLH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F759FF0)
-#define GFGPOLPKOLH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F75A030)
-#define GFGPOLPKOLH___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F75A040)
+#define GFGPOLPKOLH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2062AE20)
+#define GFGPOLPKOLH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2062AE60)
+#define GFGPOLPKOLH___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2062AE70)
 
-inline static constexpr unsigned int GFGPOLPKOLH___c_TypeDefinitionIndex = 28783;
+inline static constexpr unsigned int GFGPOLPKOLH___c_TypeDefinitionIndex = 29543;
 
 	class GFGPOLPKOLH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB700);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x692F0);
 		}
 
 		static ::System::Void _cctor()

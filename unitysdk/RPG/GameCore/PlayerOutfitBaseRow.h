@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerOutfitBaseRow; }
 
-#define RPG_GAMECORE_PLAYEROUTFITBASEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB4F730)
-#define RPG_GAMECORE_PLAYEROUTFITBASEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB4F5E0)
+#define RPG_GAMECORE_PLAYEROUTFITBASEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F9C90)
+#define RPG_GAMECORE_PLAYEROUTFITBASEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9F9B40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerOutfitBaseRow_TypeDefinitionIndex = 14664;
+	inline static constexpr unsigned int PlayerOutfitBaseRow_TypeDefinitionIndex = 15030;
 
 	class PlayerOutfitBaseRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::PlayerOutfitSlotType>* SlotTypeList; // 0x10
-		::System::UInt32 OutfitID; // 0x18
-		::System::UInt32 ItemID; // 0x1C
+		::System::UInt32 ItemID; // 0x18
+		::System::UInt32 OutfitID; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLAYEROUTFITBASEROW_CTOR_OFFSET))(this);

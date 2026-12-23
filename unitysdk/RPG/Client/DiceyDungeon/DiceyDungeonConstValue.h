@@ -1,0 +1,291 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KLLJMEIOCEA.h"
+#include "unitysdk/MENGLBIJAFM.h"
+#include "unitysdk/POHHCLONHCI.h"
+#include "unitysdk/RPG/Client/TextID.h"
+#include "unitysdk/System/Object.h"
+namespace RPG::GameCore { class DynamicValue; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
+
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_CCTOR_OFFSET UNITYSDK_OFFSET(0xDF40790)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETACTIVITYUNLOCKMISSIONID_OFFSET UNITYSDK_OFFSET(0xDF3E960)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETATTACKSKILLICONPATH_OFFSET UNITYSDK_OFFSET(0xDF3FD00)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETCHALLENGESTARPERCENT_OFFSET UNITYSDK_OFFSET(0xDF3ED50)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETCRITICALHITCOMBO_OFFSET UNITYSDK_OFFSET(0xDF3ECC0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETCRITICALHITDAMAGE_OFFSET UNITYSDK_OFFSET(0xDF3EC30)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDEFAULTDICENUM_OFFSET UNITYSDK_OFFSET(0xDF40570)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDICECOUNTPARAMETERLV1_OFFSET UNITYSDK_OFFSET(0xDF3FBE0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDICECOUNTPARAMETERLV2_OFFSET UNITYSDK_OFFSET(0xDF3FC70)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDICECOUNTSKILLEFFECTIDLV1_OFFSET UNITYSDK_OFFSET(0xDF3FAC0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDICECOUNTSKILLEFFECTIDLV2_OFFSET UNITYSDK_OFFSET(0xDF3FB50)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDYNAMICDAMAGESKILLEFFECTIDLIST_OFFSET UNITYSDK_OFFSET(0xDF3F450)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETFUNCTIONSKILLICONPATH_OFFSET UNITYSDK_OFFSET(0xDF3FE30)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETGIVEUPREWARDRECOVERHP_OFFSET UNITYSDK_OFFSET(0xDF40690)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETINTLIST_OFFSET UNITYSDK_OFFSET(0xDF3EE20)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMAXDICENUM_OFFSET UNITYSDK_OFFSET(0xDF40600)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMAXMIRACLENUMCHALLENGE_OFFSET UNITYSDK_OFFSET(0xDF3E8D0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMAXREROLLTIME_OFFSET UNITYSDK_OFFSET(0xDF3E9F0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMAXSKILLNUM_OFFSET UNITYSDK_OFFSET(0xDF3E790)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMINBATTLETIME_OFFSET UNITYSDK_OFFSET(0xDF3EA80)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETPOISONDAMAGEPERSTACK_OFFSET UNITYSDK_OFFSET(0xDF40330)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETPOISONX2SKILLEFFECTIDLV1_OFFSET UNITYSDK_OFFSET(0xDF3F9A0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETPOISONX2SKILLEFFECTIDLV2_OFFSET UNITYSDK_OFFSET(0xDF3FA30)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETPURIFYBUFFTAGLIST_OFFSET UNITYSDK_OFFSET(0xDF3EFC0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETQUESTREWARDACTIVITYREWARDID_OFFSET UNITYSDK_OFFSET(0xDF40720)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETRECOVERBTNUNLOCKNODE_OFFSET UNITYSDK_OFFSET(0xDF3EB10)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETREROLLBTNUNLOCKNODE_OFFSET UNITYSDK_OFFSET(0xDF3EBA0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETSKILLTYPEICONPATH_OFFSET UNITYSDK_OFFSET(0xDF3FEC0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETSLOTDESCRIPTIONFORMAT_OFFSET UNITYSDK_OFFSET(0xDF400F0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETSTRING_OFFSET UNITYSDK_OFFSET(0xDF3FD90)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETUINT_OFFSET UNITYSDK_OFFSET(0xDF3E820)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETVULNERABLEBASIC_OFFSET UNITYSDK_OFFSET(0xDF40210)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETVULNERABLEENHANCED_OFFSET UNITYSDK_OFFSET(0xDF402A0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GET_ENHANCEDRENDDAMAGEPERSTACK_OFFSET UNITYSDK_OFFSET(0xDF40450)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GET_RENDDAMAGEPERSTACK_OFFSET UNITYSDK_OFFSET(0xDF403C0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GET_RENDENHANCINGMIRACLEID_OFFSET UNITYSDK_OFFSET(0xDF404E0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_ISDYNAMICDAMAGESKILLEFFECT_OFFSET UNITYSDK_OFFSET(0xDF3F700)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE__REQUIREROW_OFFSET UNITYSDK_OFFSET(0xDF3F360)
+
+namespace RPG::Client::DiceyDungeon
+{
+	inline static constexpr unsigned int DiceyDungeonConstValue_TypeDefinitionIndex = 85992;
+
+	class DiceyDungeonConstValue : public ::System::Object
+	{
+	public:
+		static ::System::Collections::Generic::IReadOnlyList_1<::System::Int32>** StaticGet__ChallengeStarPercent()
+		{
+			return (::System::Collections::Generic::IReadOnlyList_1<::System::Int32>**)UnitySDK::FromName("RPG.Client.DiceyDungeon", "DiceyDungeonConstValue")->GetStaticField(0x31630);
+		}
+
+		static ::System::Collections::Generic::IReadOnlyList_1<::MENGLBIJAFM>** StaticGet__PurifyBuffTagList()
+		{
+			return (::System::Collections::Generic::IReadOnlyList_1<::MENGLBIJAFM>**)UnitySDK::FromName("RPG.Client.DiceyDungeon", "DiceyDungeonConstValue")->GetStaticField(0x31638);
+		}
+
+		static ::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>** StaticGet__DynamicDamageSkillEffectIDList()
+		{
+			return (::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>**)UnitySDK::FromName("RPG.Client.DiceyDungeon", "DiceyDungeonConstValue")->GetStaticField(0x31640);
+		}
+
+		static ::RPG::Client::TextID* StaticGet_CoreSkillLockedTextID()
+		{
+			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client.DiceyDungeon", "DiceyDungeonConstValue")->GetStaticField(0x9B30);
+		}
+
+		static ::RPG::Client::TextID* StaticGet_LoadoutCapacityReachedTextID()
+		{
+			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client.DiceyDungeon", "DiceyDungeonConstValue")->GetStaticField(0x9B40);
+		}
+
+		static ::RPG::Client::TextID* StaticGet_PairSkillTextID()
+		{
+			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client.DiceyDungeon", "DiceyDungeonConstValue")->GetStaticField(0x9B50);
+		}
+
+		// static const ::System::Object ActivityID; // 0x0
+		// static const ::System::Object ActivityPanelID; // 0x0
+		// static const ::System::Object ForgeSkillID; // 0x0
+		// static const ::System::String* AssignDiceSuccessCustomString; // 0x0
+		// static const ::System::String* PrepareEntranceTaskUnlockPrefix; // 0x0
+		// static const ::System::String* RoundStartTaskUnlockPrefix; // 0x0
+		// static const ::System::String* PlayerOperatingCustomString; // 0x0
+		// static const ::System::String* NoUsableSkillCustomString; // 0x0
+		// static const ::System::String* MiracleRewardObtainTaskUnlock; // 0x0
+		// static const ::System::String* SkillRewardObtainTaskUnlockPrefix; // 0x0
+		// static const ::System::String* BattleAttackItemAttackSfx; // 0x0
+		// static const ::System::String* CardItemActiveSfx; // 0x0
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_CCTOR_OFFSET))();
+		}
+
+		static ::System::UInt32 GetMaxSkillNum()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMAXSKILLNUM_OFFSET))();
+		}
+
+		static ::System::UInt32 GetMaxMiracleNumChallenge()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMAXMIRACLENUMCHALLENGE_OFFSET))();
+		}
+
+		static ::System::UInt32 GetActivityUnlockMissionID()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETACTIVITYUNLOCKMISSIONID_OFFSET))();
+		}
+
+		static ::System::UInt32 GetMaxRerollTime()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMAXREROLLTIME_OFFSET))();
+		}
+
+		static ::System::UInt32 GetMinBattleTime()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMINBATTLETIME_OFFSET))();
+		}
+
+		static ::System::UInt32 GetRecoverBtnUnlockNode()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETRECOVERBTNUNLOCKNODE_OFFSET))();
+		}
+
+		static ::System::UInt32 GetRerollBtnUnlockNode()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETREROLLBTNUNLOCKNODE_OFFSET))();
+		}
+
+		static ::System::UInt32 GetCriticalHitDamage()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETCRITICALHITDAMAGE_OFFSET))();
+		}
+
+		static ::System::UInt32 GetCriticalHitCombo()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETCRITICALHITCOMBO_OFFSET))();
+		}
+
+		static ::System::Collections::Generic::IReadOnlyList_1<::System::Int32>* GetChallengeStarPercent()
+		{
+			return ((::System::Collections::Generic::IReadOnlyList_1<::System::Int32>*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETCHALLENGESTARPERCENT_OFFSET))();
+		}
+
+		static ::System::Collections::Generic::IReadOnlyList_1<::MENGLBIJAFM>* GetPurifyBuffTagList()
+		{
+			return ((::System::Collections::Generic::IReadOnlyList_1<::MENGLBIJAFM>*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETPURIFYBUFFTAGLIST_OFFSET))();
+		}
+
+		static ::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>* GetDynamicDamageSkillEffectIDList()
+		{
+			return ((::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDYNAMICDAMAGESKILLEFFECTIDLIST_OFFSET))();
+		}
+
+		static ::System::Boolean IsDynamicDamageSkillEffect(::System::UInt32 a1)
+		{
+			return ((::System::Boolean(*)(::System::UInt32))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_ISDYNAMICDAMAGESKILLEFFECT_OFFSET))(a1);
+		}
+
+		static ::System::UInt32 GetPoisonx2SkillEffectIDLv1()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETPOISONX2SKILLEFFECTIDLV1_OFFSET))();
+		}
+
+		static ::System::UInt32 GetPoisonx2SkillEffectIDLv2()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETPOISONX2SKILLEFFECTIDLV2_OFFSET))();
+		}
+
+		static ::System::UInt32 GetDiceCountSkillEffectIDLv1()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDICECOUNTSKILLEFFECTIDLV1_OFFSET))();
+		}
+
+		static ::System::UInt32 GetDiceCountSkillEffectIDLv2()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDICECOUNTSKILLEFFECTIDLV2_OFFSET))();
+		}
+
+		static ::System::Int32 GetDiceCountParameterLv1()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDICECOUNTPARAMETERLV1_OFFSET))();
+		}
+
+		static ::System::Int32 GetDiceCountParameterLv2()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDICECOUNTPARAMETERLV2_OFFSET))();
+		}
+
+		static ::System::String* GetAttackSkillIconPath()
+		{
+			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETATTACKSKILLICONPATH_OFFSET))();
+		}
+
+		static ::System::String* GetFunctionSkillIconPath()
+		{
+			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETFUNCTIONSKILLICONPATH_OFFSET))();
+		}
+
+		static ::System::String* GetSkillTypeIconPath(::POHHCLONHCI a1)
+		{
+			return ((::System::String*(*)(::POHHCLONHCI))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETSKILLTYPEICONPATH_OFFSET))(a1);
+		}
+
+		static ::RPG::Client::TextID GetSlotDescriptionFormat(::KLLJMEIOCEA a1)
+		{
+			return ((::RPG::Client::TextID(*)(::KLLJMEIOCEA))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETSLOTDESCRIPTIONFORMAT_OFFSET))(a1);
+		}
+
+		static ::System::UInt32 GetVulnerableBasic()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETVULNERABLEBASIC_OFFSET))();
+		}
+
+		static ::System::UInt32 GetVulnerableEnhanced()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETVULNERABLEENHANCED_OFFSET))();
+		}
+
+		static ::System::Int32 GetPoisonDamagePerStack()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETPOISONDAMAGEPERSTACK_OFFSET))();
+		}
+
+		static ::System::Int32 get_RendDamagePerStack()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GET_RENDDAMAGEPERSTACK_OFFSET))();
+		}
+
+		static ::System::Int32 get_EnhancedRendDamagePerStack()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GET_ENHANCEDRENDDAMAGEPERSTACK_OFFSET))();
+		}
+
+		static ::System::UInt32 get_RendEnhancingMiracleID()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GET_RENDENHANCINGMIRACLEID_OFFSET))();
+		}
+
+		static ::System::Int32 GetDefaultDiceNum()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETDEFAULTDICENUM_OFFSET))();
+		}
+
+		static ::System::Int32 GetMaxDiceNum()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETMAXDICENUM_OFFSET))();
+		}
+
+		static ::System::UInt32 GetGiveUpRewardRecoverHP()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETGIVEUPREWARDRECOVERHP_OFFSET))();
+		}
+
+		static ::System::UInt32 GetQuestRewardActivityRewardID()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETQUESTREWARDACTIVITYREWARDID_OFFSET))();
+		}
+
+		static ::System::UInt32 GetUInt(::System::String* a1)
+		{
+			return ((::System::UInt32(*)(::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETUINT_OFFSET))(a1);
+		}
+
+		static ::System::String* GetString(::System::String* a1)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETSTRING_OFFSET))(a1);
+		}
+
+		static ::System::Collections::Generic::IReadOnlyList_1<::System::Int32>* GetIntList(::System::String* a1)
+		{
+			return ((::System::Collections::Generic::IReadOnlyList_1<::System::Int32>*(*)(::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE_GETINTLIST_OFFSET))(a1);
+		}
+
+		static ::RPG::GameCore::DynamicValue* _RequireRow(::System::String* a1)
+		{
+			return ((::RPG::GameCore::DynamicValue*(*)(::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCONSTVALUE__REQUIREROW_OFFSET))(a1);
+		}
+
+	};
+}

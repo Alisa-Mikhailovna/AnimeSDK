@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LevelPedestrianLineUpPointInfo; }
 namespace RPG::GameCore { class LevelPedestrianLineUpSourceInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANLINEUPPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA03200)
-#define RPG_GAMECORE_LEVELPEDESTRIANLINEUPPOINTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA02F10)
+#define RPG_GAMECORE_LEVELPEDESTRIANLINEUPPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8AFAE0)
+#define RPG_GAMECORE_LEVELPEDESTRIANLINEUPPOINTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8AF7F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianLineUpPointInfo_TypeDefinitionIndex = 17453;
+	inline static constexpr unsigned int LevelPedestrianLineUpPointInfo_TypeDefinitionIndex = 18072;
 
 	class LevelPedestrianLineUpPointInfo : public ::RPG::GameCore::JsonConfig
 	{

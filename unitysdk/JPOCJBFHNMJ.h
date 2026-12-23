@@ -5,10 +5,10 @@
 class ODOLBBHAKKB;
 namespace System { class String; }
 
-#define JPOCJBFHNMJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBB52620)
-#define JPOCJBFHNMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBB526B0)
+#define JPOCJBFHNMJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC1EEB80)
+#define JPOCJBFHNMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC1EEC10)
 
-inline static constexpr unsigned int JPOCJBFHNMJ_TypeDefinitionIndex = 64165;
+inline static constexpr unsigned int JPOCJBFHNMJ_TypeDefinitionIndex = 65343;
 
 	class JPOCJBFHNMJ : public ::System::Object
 	{

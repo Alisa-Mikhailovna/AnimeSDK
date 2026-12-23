@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KCEFGDCEJMD;
 
-#define PCEJNOLBNHI_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DB66DE0)
-#define PCEJNOLBNHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB66E40)
+#define PCEJNOLBNHI_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E9C2370)
+#define PCEJNOLBNHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C23F0)
 
-inline static constexpr unsigned int PCEJNOLBNHI_TypeDefinitionIndex = 44499;
+inline static constexpr unsigned int PCEJNOLBNHI_TypeDefinitionIndex = 45157;
 
 	class PCEJNOLBNHI : public ::System::Object
 	{

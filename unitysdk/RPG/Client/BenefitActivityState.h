@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BenefitActivityState_TypeDefinitionIndex = 62774;
+	inline static constexpr unsigned int BenefitActivityState_TypeDefinitionIndex = 63950;
 
 	enum class BenefitActivityState : ::System::UInt32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/CACNLLMKCPD.h"
 
-#define PNFHKPJGEHM_COMPARE_OFFSET UNITYSDK_OFFSET(0xCC6A950)
-#define PNFHKPJGEHM_CTOR_OFFSET UNITYSDK_OFFSET(0xCC6A9B0)
+#define PNFHKPJGEHM_COMPARE_OFFSET UNITYSDK_OFFSET(0xD495E70)
+#define PNFHKPJGEHM_CTOR_OFFSET UNITYSDK_OFFSET(0xD495ED0)
 
-inline static constexpr unsigned int PNFHKPJGEHM_TypeDefinitionIndex = 54031;
+inline static constexpr unsigned int PNFHKPJGEHM_TypeDefinitionIndex = 55160;
 
 	class PNFHKPJGEHM : public ::System::Object
 	{

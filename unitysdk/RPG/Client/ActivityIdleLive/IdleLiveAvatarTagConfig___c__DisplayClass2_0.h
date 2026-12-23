@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEAVATARTAGCONFIG___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCD9E7A0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEAVATARTAGCONFIG___C__DISPLAYCLASS2_0__GETTAGRANK_B__0_OFFSET UNITYSDK_OFFSET(0xCD9E810)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEAVATARTAGCONFIG___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD67FC20)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEAVATARTAGCONFIG___C__DISPLAYCLASS2_0__GETTAGRANK_B__0_OFFSET UNITYSDK_OFFSET(0xD67FC90)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveAvatarTagConfig___c__DisplayClass2_0_TypeDefinitionIndex = 77410;
+	inline static constexpr unsigned int IdleLiveAvatarTagConfig___c__DisplayClass2_0_TypeDefinitionIndex = 78654;
 
 	class IdleLiveAvatarTagConfig___c__DisplayClass2_0 : public ::System::Object
 	{

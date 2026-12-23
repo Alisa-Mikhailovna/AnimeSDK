@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define AKGAMEOBJPOSOFFSETDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x20847D60)
+#define AKGAMEOBJPOSOFFSETDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x2173E9D0)
 
-inline static constexpr unsigned int AkGameObjPosOffsetData_TypeDefinitionIndex = 46007;
+inline static constexpr unsigned int AkGameObjPosOffsetData_TypeDefinitionIndex = 46835;
 
 	class AkGameObjPosOffsetData : public ::UnityEngine::ScriptableObject
 	{

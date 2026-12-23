@@ -3,10 +3,10 @@
 class IBMOIBOMCGH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IAFPKHOMILL_CTOR_OFFSET UNITYSDK_OFFSET(0x16DB6BB0)
-#define IAFPKHOMILL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DB6BE0)
+#define IAFPKHOMILL_CTOR_OFFSET UNITYSDK_OFFSET(0x178F9740)
+#define IAFPKHOMILL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178F9770)
 
-inline static constexpr unsigned int IAFPKHOMILL_TypeDefinitionIndex = 54118;
+inline static constexpr unsigned int IAFPKHOMILL_TypeDefinitionIndex = 55247;
 
 	class IAFPKHOMILL
 	{

@@ -5,25 +5,25 @@ namespace RPG::Client { class ActivityReCollectionItemData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ACTIVITYRECOLLECTIONDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCEE0230)
-#define RPG_CLIENT_ACTIVITYRECOLLECTIONDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCEE0270)
-#define RPG_CLIENT_ACTIVITYRECOLLECTIONDATA___C___SORTLIST_B__7_0_OFFSET UNITYSDK_OFFSET(0xCEE0280)
+#define RPG_CLIENT_ACTIVITYRECOLLECTIONDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD77BD80)
+#define RPG_CLIENT_ACTIVITYRECOLLECTIONDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD77BDC0)
+#define RPG_CLIENT_ACTIVITYRECOLLECTIONDATA___C___SORTLIST_B__7_0_OFFSET UNITYSDK_OFFSET(0xD77BDD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityReCollectionData___c_TypeDefinitionIndex = 63307;
+	inline static constexpr unsigned int ActivityReCollectionData___c_TypeDefinitionIndex = 64485;
 
 	class ActivityReCollectionData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x30BC0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3F970);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::ActivityReCollectionItemData*>** StaticGet___9__7_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ActivityReCollectionItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x30BC8);
+			return (::System::Comparison_1<::RPG::Client::ActivityReCollectionItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3F978);
 		}
 
 		static ::System::Void _cctor()

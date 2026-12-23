@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JIICNENOIKD_CTOR_OFFSET UNITYSDK_OFFSET(0xBA1D570)
-#define JIICNENOIKD_OGDMAKFJMKA_OFFSET UNITYSDK_OFFSET(0xBA1D520)
+#define JIICNENOIKD_CTOR_OFFSET UNITYSDK_OFFSET(0xC1050E0)
+#define JIICNENOIKD_OGDMAKFJMKA_OFFSET UNITYSDK_OFFSET(0xC105090)
 
-inline static constexpr unsigned int JIICNENOIKD_TypeDefinitionIndex = 80173;
+inline static constexpr unsigned int JIICNENOIKD_TypeDefinitionIndex = 81754;
 
 	class JIICNENOIKD : public ::System::Object
 	{

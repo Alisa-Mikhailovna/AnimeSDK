@@ -4,18 +4,18 @@
 class ELGBFAEBOCN;
 namespace System { class Object; }
 
-#define ELGBFAEBOCN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5B3C10)
-#define ELGBFAEBOCN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5B3C50)
-#define ELGBFAEBOCN___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F5B3C60)
+#define ELGBFAEBOCN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20483B60)
+#define ELGBFAEBOCN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20483BA0)
+#define ELGBFAEBOCN___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20483BB0)
 
-inline static constexpr unsigned int ELGBFAEBOCN___c_TypeDefinitionIndex = 35218;
+inline static constexpr unsigned int ELGBFAEBOCN___c_TypeDefinitionIndex = 35976;
 
 	class ELGBFAEBOCN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49CF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3A890);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrimmedEmptyArray_1_TypeDefinitionIndex = 36261;
+	inline static constexpr unsigned int TrimmedEmptyArray_1_TypeDefinitionIndex = 37019;
 
 	template <typename T>
 	struct alignas(4) TrimmedEmptyArray_1

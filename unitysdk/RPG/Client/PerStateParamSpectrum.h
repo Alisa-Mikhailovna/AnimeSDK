@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_PERSTATEPARAMSPECTRUM_CTOR_OFFSET UNITYSDK_OFFSET(0xE4F1260)
+#define RPG_CLIENT_PERSTATEPARAMSPECTRUM_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA7F90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PerStateParamSpectrum_TypeDefinitionIndex = 72804;
+	inline static constexpr unsigned int PerStateParamSpectrum_TypeDefinitionIndex = 74019;
 
 	class PerStateParamSpectrum : public ::System::Object
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HeliobusPostImgRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HELIOBUSPOSTIMGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E976150)
-#define RPG_GAMECORE_HELIOBUSPOSTIMGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E975B60)
+#define RPG_GAMECORE_HELIOBUSPOSTIMGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F84FC00)
+#define RPG_GAMECORE_HELIOBUSPOSTIMGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F84F610)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeliobusPostImgRow_TypeDefinitionIndex = 13908;
+	inline static constexpr unsigned int HeliobusPostImgRow_TypeDefinitionIndex = 14274;
 
 	class HeliobusPostImgRow : public ::System::Object
 	{

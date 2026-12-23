@@ -4,10 +4,10 @@
 class DNFFEFPKDPC;
 namespace RPG::Client::LittleGame::FourRotateVoxel { class FourRotateVoxelStructGameView; }
 
-#define OEAKPLCANOI___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC6B1A40)
-#define OEAKPLCANOI___C__DISPLAYCLASS47_0___TRYRESTOREDIMENSIONUPGRADESTATE_B__0_OFFSET UNITYSDK_OFFSET(0xC6B4510)
+#define OEAKPLCANOI___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCECF660)
+#define OEAKPLCANOI___C__DISPLAYCLASS47_0___TRYRESTOREDIMENSIONUPGRADESTATE_B__0_OFFSET UNITYSDK_OFFSET(0xCED2160)
 
-inline static constexpr unsigned int OEAKPLCANOI___c__DisplayClass47_0_TypeDefinitionIndex = 61692;
+inline static constexpr unsigned int OEAKPLCANOI___c__DisplayClass47_0_TypeDefinitionIndex = 62846;
 
 	class OEAKPLCANOI___c__DisplayClass47_0 : public ::System::Object
 	{

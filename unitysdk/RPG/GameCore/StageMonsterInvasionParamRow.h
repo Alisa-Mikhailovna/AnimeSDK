@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageMonsterInvasionParamRow; }
 
-#define RPG_GAMECORE_STAGEMONSTERINVASIONPARAMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED22DF0)
-#define RPG_GAMECORE_STAGEMONSTERINVASIONPARAMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED22CA0)
+#define RPG_GAMECORE_STAGEMONSTERINVASIONPARAMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6ABE0)
+#define RPG_GAMECORE_STAGEMONSTERINVASIONPARAMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC6AA90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageMonsterInvasionParamRow_TypeDefinitionIndex = 15316;
+	inline static constexpr unsigned int StageMonsterInvasionParamRow_TypeDefinitionIndex = 15686;
 
 	class StageMonsterInvasionParamRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x10
-		::System::UInt32 MonsterID; // 0x18
-		::System::UInt32 InvasionID; // 0x1C
+		::System::UInt32 InvasionID; // 0x18
+		::System::UInt32 MonsterID; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_STAGEMONSTERINVASIONPARAMROW_CTOR_OFFSET))(this);

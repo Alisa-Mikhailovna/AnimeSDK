@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CUSTOMRP_CRPGRAPHICSSETTINGSDATA_ASTRAFXSETTINGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAA330)
+#define RPG_CUSTOMRP_CRPGRAPHICSSETTINGSDATA_ASTRAFXSETTINGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC10AD0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPGraphicsSettingsData_AstraFXSettingData_TypeDefinitionIndex = 38587;
+	inline static constexpr unsigned int CRPGraphicsSettingsData_AstraFXSettingData_TypeDefinitionIndex = 39247;
 
 	class CRPGraphicsSettingsData_AstraFXSettingData : public ::System::Object
 	{

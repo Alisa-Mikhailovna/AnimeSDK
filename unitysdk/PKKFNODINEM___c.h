@@ -4,18 +4,18 @@
 class PKKFNODINEM;
 namespace System { class Object; }
 
-#define PKKFNODINEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2457E0)
-#define PKKFNODINEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F245820)
-#define PKKFNODINEM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F245830)
+#define PKKFNODINEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2010E5B0)
+#define PKKFNODINEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2010E5F0)
+#define PKKFNODINEM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2010E600)
 
-inline static constexpr unsigned int PKKFNODINEM___c_TypeDefinitionIndex = 27473;
+inline static constexpr unsigned int PKKFNODINEM___c_TypeDefinitionIndex = 28191;
 
 	class PKKFNODINEM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CD90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22770);
 		}
 
 		static ::System::Void _cctor()

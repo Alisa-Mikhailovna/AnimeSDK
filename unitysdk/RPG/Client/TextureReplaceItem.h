@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_TEXTUREREPLACEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xECD3D50)
+#define RPG_CLIENT_TEXTUREREPLACEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xF6CC1B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TextureReplaceItem_TypeDefinitionIndex = 72715;
+	inline static constexpr unsigned int TextureReplaceItem_TypeDefinitionIndex = 73930;
 
 	class TextureReplaceItem : public ::System::Object
 	{

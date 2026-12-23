@@ -12,27 +12,27 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DKNFHBOHMAF_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xFFF03D0)
-#define DKNFHBOHMAF_CCTOR_OFFSET UNITYSDK_OFFSET(0xFFF05F0)
-#define DKNFHBOHMAF_CTOR_OFFSET UNITYSDK_OFFSET(0xFFEFF20)
-#define DKNFHBOHMAF_EXECUTE_OFFSET UNITYSDK_OFFSET(0xFFEFF30)
-#define DKNFHBOHMAF_LCCNFHFIGIM_OFFSET UNITYSDK_OFFSET(0xFFF0120)
-#define DKNFHBOHMAF_NFDHENMGIBA_OFFSET UNITYSDK_OFFSET(0xFFF0410)
-#define DKNFHBOHMAF_TICK_OFFSET UNITYSDK_OFFSET(0xFFF0360)
+#define DKNFHBOHMAF_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1165D420)
+#define DKNFHBOHMAF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1165D640)
+#define DKNFHBOHMAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1105EC50)
+#define DKNFHBOHMAF_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1165CF80)
+#define DKNFHBOHMAF_LCCNFHFIGIM_OFFSET UNITYSDK_OFFSET(0x1165D170)
+#define DKNFHBOHMAF_NFDHENMGIBA_OFFSET UNITYSDK_OFFSET(0x1165D460)
+#define DKNFHBOHMAF_TICK_OFFSET UNITYSDK_OFFSET(0x1165D3B0)
 
-inline static constexpr unsigned int DKNFHBOHMAF_TypeDefinitionIndex = 80389;
+inline static constexpr unsigned int DKNFHBOHMAF_TypeDefinitionIndex = 81970;
 
 	class DKNFHBOHMAF : public ::System::Object
 	{
 	public:
-		::AFNDGNFOAKC* HFOFIODMFGB; // 0x10
-		::KAKADGHNMFK* PFHKDKKPBMF; // 0x18
-		::HAJDFCHFBGN* JDANNEMAPJK; // 0x20
+		::HAJDFCHFBGN* JDANNEMAPJK; // 0x10
+		::AFNDGNFOAKC* HFOFIODMFGB; // 0x18
+		::KAKADGHNMFK* PFHKDKKPBMF; // 0x20
 		::System::Collections::Generic::List_1<::HBLDGJCDJPF*>* OJFECHILFHG; // 0x28
 		::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelMasterShowType DNANDLAPIFP; // 0x30
 		static ::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelMasterShowType, ::System::String*>** StaticGet_GDOCHLDOBPM()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelMasterShowType, ::System::String*>**)UnitySDK::FromName("", "DKNFHBOHMAF")->GetStaticField(0x68340);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelMasterShowType, ::System::String*>**)UnitySDK::FromName("", "DKNFHBOHMAF")->GetStaticField(0x40DE0);
 		}
 
 		::System::Void _ctor(::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelMasterShowType a1, ::KAKADGHNMFK* a2, ::HAJDFCHFBGN* a3)

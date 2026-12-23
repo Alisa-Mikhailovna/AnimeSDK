@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_DICECOMBAT_DICECOMBATPROGRESS_CTOR_OFFSET UNITYSDK_OFFSET(0xD5A4B40)
+#define RPG_CLIENT_DICECOMBAT_DICECOMBATPROGRESS_CTOR_OFFSET UNITYSDK_OFFSET(0xDEE92F0)
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatProgress_TypeDefinitionIndex = 78408;
+	inline static constexpr unsigned int DiceCombatProgress_TypeDefinitionIndex = 79653;
 
 	class DiceCombatProgress : public ::System::Object
 	{

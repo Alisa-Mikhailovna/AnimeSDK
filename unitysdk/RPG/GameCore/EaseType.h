@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EaseType_TypeDefinitionIndex = 10522;
+	inline static constexpr unsigned int EaseType_TypeDefinitionIndex = 10813;
 
 	enum class EaseType : ::System::Int32
 	{

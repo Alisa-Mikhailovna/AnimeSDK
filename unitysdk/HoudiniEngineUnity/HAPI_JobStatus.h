@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_JobStatus_TypeDefinitionIndex = 41423;
+	inline static constexpr unsigned int HAPI_JobStatus_TypeDefinitionIndex = 42081;
 
 	enum class HAPI_JobStatus : ::System::Int32
 	{

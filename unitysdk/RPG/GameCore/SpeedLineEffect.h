@@ -7,13 +7,13 @@ namespace RPG::GameCore { class SpeedLineEffect; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SPEEDLINEEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED13270)
-#define RPG_GAMECORE_SPEEDLINEEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED132F0)
-#define RPG_GAMECORE_SPEEDLINEEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED131D0)
+#define RPG_GAMECORE_SPEEDLINEEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5AC70)
+#define RPG_GAMECORE_SPEEDLINEEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC5ACF0)
+#define RPG_GAMECORE_SPEEDLINEEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5ABD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpeedLineEffect_TypeDefinitionIndex = 20597;
+	inline static constexpr unsigned int SpeedLineEffect_TypeDefinitionIndex = 21244;
 
 	class SpeedLineEffect : public ::RPG::GameCore::TaskConfig
 	{

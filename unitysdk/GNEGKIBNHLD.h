@@ -9,20 +9,20 @@ class JIHILNOBAPH;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GNEGKIBNHLD_BDFPECFMJAB_OFFSET UNITYSDK_OFFSET(0x1D7C9A30)
-#define GNEGKIBNHLD_CHCHMLMONJO_OFFSET UNITYSDK_OFFSET(0x1D79D620)
-#define GNEGKIBNHLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7C9960)
-#define GNEGKIBNHLD_PPCHPMFPHJA_OFFSET UNITYSDK_OFFSET(0x1D79C800)
+#define GNEGKIBNHLD_BDFPECFMJAB_OFFSET UNITYSDK_OFFSET(0x1E60CC40)
+#define GNEGKIBNHLD_CHCHMLMONJO_OFFSET UNITYSDK_OFFSET(0x1E5E06D0)
+#define GNEGKIBNHLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E60CB70)
+#define GNEGKIBNHLD_PPCHPMFPHJA_OFFSET UNITYSDK_OFFSET(0x1E5DF8B0)
 
-inline static constexpr unsigned int GNEGKIBNHLD_TypeDefinitionIndex = 37420;
+inline static constexpr unsigned int GNEGKIBNHLD_TypeDefinitionIndex = 38080;
 
 	class GNEGKIBNHLD : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::IJFIHJJPHNA*>* HAEOILBDBLB; // 0x10
-		::BPHJOOGJPKD* FLMODBLFAGD; // 0x18
+		::BPHJOOGJPKD* FLMODBLFAGD; // 0x10
+		::AIMNKMEFBKE* EEFMDEHLLFI; // 0x18
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::IJFIHJJPHNA*>* JCDFGOGAPCC; // 0x20
-		::AIMNKMEFBKE* EEFMDEHLLFI; // 0x28
+		::System::Collections::Generic::List_1<::IJFIHJJPHNA*>* HAEOILBDBLB; // 0x28
 		::System::Void _ctor(::BPHJOOGJPKD* a1, ::AIMNKMEFBKE* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::BPHJOOGJPKD*, ::AIMNKMEFBKE*))((::PBYTE)hIl2Cpp + GNEGKIBNHLD_CTOR_OFFSET))(this, a1, a2);

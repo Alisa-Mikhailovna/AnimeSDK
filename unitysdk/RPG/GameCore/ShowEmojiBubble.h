@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ShowEmojiBubble; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWEMOJIBUBBLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEC7E0)
-#define RPG_GAMECORE_SHOWEMOJIBUBBLE_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1ECEC800)
-#define RPG_GAMECORE_SHOWEMOJIBUBBLE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECEC7A0)
+#define RPG_GAMECORE_SHOWEMOJIBUBBLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC34160)
+#define RPG_GAMECORE_SHOWEMOJIBUBBLE_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1FC34180)
+#define RPG_GAMECORE_SHOWEMOJIBUBBLE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC34120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowEmojiBubble_TypeDefinitionIndex = 20744;
+	inline static constexpr unsigned int ShowEmojiBubble_TypeDefinitionIndex = 21391;
 
 	class ShowEmojiBubble : public ::RPG::GameCore::TaskConfig
 	{

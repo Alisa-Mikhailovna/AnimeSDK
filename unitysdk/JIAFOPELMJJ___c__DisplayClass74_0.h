@@ -11,20 +11,20 @@ class NBNLIDCJLHK;
 class PNFLEMCDMJD;
 namespace System { class Object; }
 
-#define JIAFOPELMJJ___C__DISPLAYCLASS74_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA048D0)
-#define JIAFOPELMJJ___C__DISPLAYCLASS74_0___MAKEPATCHPROGRESS_B__0_OFFSET UNITYSDK_OFFSET(0xBA0B860)
-#define JIAFOPELMJJ___C__DISPLAYCLASS74_0___MAKEPATCHPROGRESS_B__1_OFFSET UNITYSDK_OFFSET(0xBA0B8A0)
+#define JIAFOPELMJJ___C__DISPLAYCLASS74_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0EB810)
+#define JIAFOPELMJJ___C__DISPLAYCLASS74_0___MAKEPATCHPROGRESS_B__0_OFFSET UNITYSDK_OFFSET(0xC0F2BE0)
+#define JIAFOPELMJJ___C__DISPLAYCLASS74_0___MAKEPATCHPROGRESS_B__1_OFFSET UNITYSDK_OFFSET(0xC0F2C20)
 
-inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass74_0_TypeDefinitionIndex = 60803;
+inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass74_0_TypeDefinitionIndex = 61940;
 
 	class JIAFOPELMJJ___c__DisplayClass74_0 : public ::System::Object
 	{
 	public:
-		::CEOABLKMPKE* audioHPatch; // 0x10
-		::NBNLIDCJLHK* luaData; // 0x18
-		::KPNOBBFKNHA* designHPatch; // 0x20
-		::JIAFOPELMJJ* __4__this; // 0x28
-		::PNFLEMCDMJD* blockHPatch; // 0x30
+		::JIAFOPELMJJ* __4__this; // 0x10
+		::PNFLEMCDMJD* blockHPatch; // 0x18
+		::NBNLIDCJLHK* luaData; // 0x20
+		::KPNOBBFKNHA* designHPatch; // 0x28
+		::CEOABLKMPKE* audioHPatch; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JIAFOPELMJJ___C__DISPLAYCLASS74_0_CTOR_OFFSET))(this);

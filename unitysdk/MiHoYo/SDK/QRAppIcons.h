@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_QRAPPICONS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D147880)
+#define MIHOYO_SDK_QRAPPICONS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF91330)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int QRAppIcons_TypeDefinitionIndex = 7920;
+	inline static constexpr unsigned int QRAppIcons_TypeDefinitionIndex = 7963;
 
 	class QRAppIcons : public ::System::Object
 	{

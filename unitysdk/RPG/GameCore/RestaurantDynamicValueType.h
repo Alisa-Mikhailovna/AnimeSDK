@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantDynamicValueType_TypeDefinitionIndex = 11399;
+	inline static constexpr unsigned int RestaurantDynamicValueType_TypeDefinitionIndex = 11762;
 
 	enum class RestaurantDynamicValueType : ::System::Int32
 	{

@@ -6,12 +6,12 @@ class BLFLMBHILEO;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeV2TipsRow; }
 
-#define RPG_GAMECORE_MATCHTHREEV2TIPSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA78470)
-#define RPG_GAMECORE_MATCHTHREEV2TIPSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA78260)
+#define RPG_GAMECORE_MATCHTHREEV2TIPSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9228D0)
+#define RPG_GAMECORE_MATCHTHREEV2TIPSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9226C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeV2TipsRow_TypeDefinitionIndex = 11995;
+	inline static constexpr unsigned int MatchThreeV2TipsRow_TypeDefinitionIndex = 12358;
 
 	class MatchThreeV2TipsRow : public ::System::Object
 	{

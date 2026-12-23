@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RegionBlockVisibilityStatus_TypeDefinitionIndex = 24903;
+	inline static constexpr unsigned int RegionBlockVisibilityStatus_TypeDefinitionIndex = 25555;
 
 	enum class RegionBlockVisibilityStatus : ::System::Int32
 	{

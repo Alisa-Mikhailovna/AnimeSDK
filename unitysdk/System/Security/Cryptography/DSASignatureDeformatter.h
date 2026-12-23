@@ -3,7 +3,7 @@
 #include "unitysdk/System/Security/Cryptography/AsymmetricSignatureDeformatter.h"
 namespace System { class String; }
 
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_DSASIGNATUREDEFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4DF6E0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_DSASIGNATUREDEFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E31F0F0)
 
 namespace System::Security::Cryptography
 {

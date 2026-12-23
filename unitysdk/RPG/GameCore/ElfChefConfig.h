@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ElfChefConfig; }
 namespace RPG::GameCore { class ElfFoodEventConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELFCHEFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E872330)
-#define RPG_GAMECORE_ELFCHEFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E872160)
+#define RPG_GAMECORE_ELFCHEFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7071B0)
+#define RPG_GAMECORE_ELFCHEFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F706FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfChefConfig_TypeDefinitionIndex = 18631;
+	inline static constexpr unsigned int ElfChefConfig_TypeDefinitionIndex = 19251;
 
 	class ElfChefConfig : public ::RPG::GameCore::JsonConfig
 	{

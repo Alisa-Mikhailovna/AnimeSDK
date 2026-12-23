@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchElationTimeAllTargets; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ADEDPLANPOA_CTOR_OFFSET UNITYSDK_OFFSET(0xB79CD50)
-#define ADEDPLANPOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB79CDA0)
+#define ADEDPLANPOA_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEA800)
+#define ADEDPLANPOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAEA850)
 
-inline static constexpr unsigned int ADEDPLANPOA_TypeDefinitionIndex = 60465;
+inline static constexpr unsigned int ADEDPLANPOA_TypeDefinitionIndex = 61601;
 
 	class ADEDPLANPOA
 	{

@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class RuntimeAnimatorController; }
 
-#define RPG_CLIENT_OVERRIDECONTROLLERSWITCHER_CONTROLLERWITHNAME_CTOR_OFFSET UNITYSDK_OFFSET(0xE4B2420)
+#define RPG_CLIENT_OVERRIDECONTROLLERSWITCHER_CONTROLLERWITHNAME_CTOR_OFFSET UNITYSDK_OFFSET(0xEE69210)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OverrideControllerSwitcher_ControllerWithName_TypeDefinitionIndex = 70584;
+	inline static constexpr unsigned int OverrideControllerSwitcher_ControllerWithName_TypeDefinitionIndex = 71786;
 
 	class OverrideControllerSwitcher_ControllerWithName : public ::System::Object
 	{

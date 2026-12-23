@@ -4,18 +4,18 @@
 class CFDHDBNIHPL;
 namespace System { class Object; }
 
-#define CFDHDBNIHPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3651C0)
-#define CFDHDBNIHPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3651F0)
-#define CFDHDBNIHPL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F365200)
+#define CFDHDBNIHPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20232710)
+#define CFDHDBNIHPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20232740)
+#define CFDHDBNIHPL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20232750)
 
-inline static constexpr unsigned int CFDHDBNIHPL___c_TypeDefinitionIndex = 25935;
+inline static constexpr unsigned int CFDHDBNIHPL___c_TypeDefinitionIndex = 26593;
 
 	class CFDHDBNIHPL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F100);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57490);
 		}
 
 		static ::System::Void _cctor()

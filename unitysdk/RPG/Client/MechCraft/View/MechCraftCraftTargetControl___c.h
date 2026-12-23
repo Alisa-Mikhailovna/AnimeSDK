@@ -1,75 +1,76 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/R3/Unit.h"
 #include "unitysdk/System/Object.h"
 class ACHNEAMCCEC;
 class BJDBKICFGAM;
-class CEEGMMCFCBG;
 namespace R3 { template <typename T> class Observable_1; }
+namespace R3 { template <typename T> class Observer_1; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE0C7920)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE0C7960)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_0_OFFSET UNITYSDK_OFFSET(0xE0C7990)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_1_OFFSET UNITYSDK_OFFSET(0xE0C79B0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_2_OFFSET UNITYSDK_OFFSET(0xE0C79D0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_3_OFFSET UNITYSDK_OFFSET(0xE0C79F0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_4_OFFSET UNITYSDK_OFFSET(0xE0C7A10)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDCOMMANDS_B__7_0_OFFSET UNITYSDK_OFFSET(0xE0C7970)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDTRAITS_B__9_0_OFFSET UNITYSDK_OFFSET(0xE0C7A30)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDTRAITS_B__9_1_OFFSET UNITYSDK_OFFSET(0xE0C7A50)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA4C1E0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA4C220)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_0_OFFSET UNITYSDK_OFFSET(0xEA4C250)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_1_OFFSET UNITYSDK_OFFSET(0xEA4C270)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_2_OFFSET UNITYSDK_OFFSET(0xEA4C290)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_3_OFFSET UNITYSDK_OFFSET(0xEA4C2B0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDATTRIBUTES_B__8_4_OFFSET UNITYSDK_OFFSET(0xEA4C2D0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDBUTTONS_B__7_0_OFFSET UNITYSDK_OFFSET(0xEA4C230)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDTRAITS_B__9_0_OFFSET UNITYSDK_OFFSET(0xEA4C2F0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDTRAITS_B__9_1_OFFSET UNITYSDK_OFFSET(0xEA4C310)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftCraftTargetControl___c_TypeDefinitionIndex = 82727;
+	inline static constexpr unsigned int MechCraftCraftTargetControl___c_TypeDefinitionIndex = 84637;
 
 	class MechCraftCraftTargetControl___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__8_1()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62210);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FE70);
 		}
 
 		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__9_1()
 		{
-			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62218);
-		}
-
-		static ::System::Func_2<::BJDBKICFGAM*, ::CEEGMMCFCBG*>** StaticGet___9__7_0()
-		{
-			return (::System::Func_2<::BJDBKICFGAM*, ::CEEGMMCFCBG*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62220);
-		}
-
-		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__8_3()
-		{
-			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62228);
-		}
-
-		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__8_0()
-		{
-			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62230);
-		}
-
-		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__9_0()
-		{
-			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62238);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62240);
+			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FE78);
 		}
 
 		static ::System::Func_2<::BJDBKICFGAM*, ::ACHNEAMCCEC*>** StaticGet___9__8_2()
 		{
-			return (::System::Func_2<::BJDBKICFGAM*, ::ACHNEAMCCEC*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62248);
+			return (::System::Func_2<::BJDBKICFGAM*, ::ACHNEAMCCEC*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FE80);
+		}
+
+		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__8_0()
+		{
+			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FE88);
 		}
 
 		static ::System::Func_2<::BJDBKICFGAM*, ::ACHNEAMCCEC*>** StaticGet___9__8_4()
 		{
-			return (::System::Func_2<::BJDBKICFGAM*, ::ACHNEAMCCEC*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x62250);
+			return (::System::Func_2<::BJDBKICFGAM*, ::ACHNEAMCCEC*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FE90);
+		}
+
+		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__8_3()
+		{
+			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FE98);
+		}
+
+		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__8_1()
+		{
+			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FEA0);
+		}
+
+		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__9_0()
+		{
+			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FEA8);
+		}
+
+		static ::System::Func_2<::BJDBKICFGAM*, ::R3::Observer_1<::R3::Unit>*>** StaticGet___9__7_0()
+		{
+			return (::System::Func_2<::BJDBKICFGAM*, ::R3::Observer_1<::R3::Unit>*>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x5FEB0);
 		}
 
 		static ::System::Void _cctor()
@@ -82,9 +83,9 @@ namespace RPG::Client::MechCraft::View
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C_CTOR_OFFSET))(this);
 		}
 
-		::CEEGMMCFCBG* __BindCommands_b__7_0(::BJDBKICFGAM* a1)
+		::R3::Observer_1<::R3::Unit>* __BindButtons_b__7_0(::BJDBKICFGAM* a1)
 		{
-			return ((::CEEGMMCFCBG*(*)(::PVOID, ::BJDBKICFGAM*))((::PBYTE)hIl2Cpp + RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDCOMMANDS_B__7_0_OFFSET))(this, a1);
+			return ((::R3::Observer_1<::R3::Unit>*(*)(::PVOID, ::BJDBKICFGAM*))((::PBYTE)hIl2Cpp + RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETCONTROL___C___BINDBUTTONS_B__7_0_OFFSET))(this, a1);
 		}
 
 		::R3::Observable_1<::System::Boolean>* __BindAttributes_b__8_0(::BJDBKICFGAM* a1)

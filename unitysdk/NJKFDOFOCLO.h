@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define NJKFDOFOCLO_CTOR_OFFSET UNITYSDK_OFFSET(0xC4FDF70)
+#define NJKFDOFOCLO_CTOR_OFFSET UNITYSDK_OFFSET(0xCCABF80)
 
-inline static constexpr unsigned int NJKFDOFOCLO_TypeDefinitionIndex = 57052;
+inline static constexpr unsigned int NJKFDOFOCLO_TypeDefinitionIndex = 58182;
 
 	class NJKFDOFOCLO : public ::System::Object
 	{

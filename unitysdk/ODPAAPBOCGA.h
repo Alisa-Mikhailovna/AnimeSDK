@@ -5,18 +5,18 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace Entitas { template <typename T> class IGroup_1; }
 
-#define ODPAAPBOCGA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D94DA00)
-#define ODPAAPBOCGA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1D94DAC0)
-#define ODPAAPBOCGA_GET_AOEGROUP_OFFSET UNITYSDK_OFFSET(0x1D94DB10)
-#define ODPAAPBOCGA_SET_AOEGROUP_OFFSET UNITYSDK_OFFSET(0x1D94DB20)
+#define ODPAAPBOCGA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E791420)
+#define ODPAAPBOCGA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E7914E0)
+#define ODPAAPBOCGA_GET_AOEGROUP_OFFSET UNITYSDK_OFFSET(0x1E791530)
+#define ODPAAPBOCGA_SET_AOEGROUP_OFFSET UNITYSDK_OFFSET(0x1E791540)
 
-inline static constexpr unsigned int ODPAAPBOCGA_TypeDefinitionIndex = 38205;
+inline static constexpr unsigned int ODPAAPBOCGA_TypeDefinitionIndex = 38865;
 
 	class ODPAAPBOCGA : public ::System::Object
 	{
 	public:
-		::Entitas::IGroup_1<::IFBFJDCECML*>* _AoeGroup_k__BackingField; // 0x10
-		::PBGNKMMDBGD* PDENFEFCAGN; // 0x18
+		::PBGNKMMDBGD* PDENFEFCAGN; // 0x10
+		::Entitas::IGroup_1<::IFBFJDCECML*>* _AoeGroup_k__BackingField; // 0x18
 		::System::Void _ctor(::PBGNKMMDBGD* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::PBGNKMMDBGD*))((::PBYTE)hIl2Cpp + ODPAAPBOCGA_CTOR_OFFSET))(this, a1);

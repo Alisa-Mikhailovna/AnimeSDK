@@ -7,31 +7,31 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NAEEIOFKCJN_CCTOR_OFFSET UNITYSDK_OFFSET(0xC31B510)
-#define NAEEIOFKCJN_CTOR_OFFSET UNITYSDK_OFFSET(0xC31A230)
-#define NAEEIOFKCJN_KBNJDPKPIKB_OFFSET UNITYSDK_OFFSET(0xC31B2A0)
-#define NAEEIOFKCJN_KDPEDNKCMEB_OFFSET UNITYSDK_OFFSET(0xC31AA40)
-#define NAEEIOFKCJN_KGJNPNLKCBF_OFFSET UNITYSDK_OFFSET(0xC31A690)
-#define NAEEIOFKCJN_MIJGMJAHHDO_OFFSET UNITYSDK_OFFSET(0xC31A390)
-#define NAEEIOFKCJN_NDGDDODNDMP_OFFSET UNITYSDK_OFFSET(0xC31A6D0)
-#define NAEEIOFKCJN_OJJPFMBLLDJ_OFFSET UNITYSDK_OFFSET(0xC31B3D0)
+#define NAEEIOFKCJN_CCTOR_OFFSET UNITYSDK_OFFSET(0xCABA290)
+#define NAEEIOFKCJN_CTOR_OFFSET UNITYSDK_OFFSET(0xCAB8FB0)
+#define NAEEIOFKCJN_KBNJDPKPIKB_OFFSET UNITYSDK_OFFSET(0xCABA020)
+#define NAEEIOFKCJN_KDPEDNKCMEB_OFFSET UNITYSDK_OFFSET(0xCAB97C0)
+#define NAEEIOFKCJN_KGJNPNLKCBF_OFFSET UNITYSDK_OFFSET(0xCAB9410)
+#define NAEEIOFKCJN_MIJGMJAHHDO_OFFSET UNITYSDK_OFFSET(0xCAB9110)
+#define NAEEIOFKCJN_NDGDDODNDMP_OFFSET UNITYSDK_OFFSET(0xCAB9450)
+#define NAEEIOFKCJN_OJJPFMBLLDJ_OFFSET UNITYSDK_OFFSET(0xCABA150)
 
-inline static constexpr unsigned int NAEEIOFKCJN_TypeDefinitionIndex = 76132;
+inline static constexpr unsigned int NAEEIOFKCJN_TypeDefinitionIndex = 77364;
 
 	class NAEEIOFKCJN : public ::OOINNCPHPNP
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* JEMKJCPLAFN; // 0x28
-		::System::String* LJJECANBODH; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Single>* PDOCODHPJBF; // 0x38
-		static ::System::Collections::Generic::List_1<::System::UInt16>** StaticGet_EONODDHDKGG()
-		{
-			return (::System::Collections::Generic::List_1<::System::UInt16>**)UnitySDK::FromName("", "NAEEIOFKCJN")->GetStaticField(0x14730);
-		}
-
+		::System::String* LJJECANBODH; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Single>* PDOCODHPJBF; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>* JEMKJCPLAFN; // 0x38
 		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_PCDBJHPOANE()
 		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "NAEEIOFKCJN")->GetStaticField(0x14738);
+			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "NAEEIOFKCJN")->GetStaticField(0x19FA0);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::UInt16>** StaticGet_EONODDHDKGG()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt16>**)UnitySDK::FromName("", "NAEEIOFKCJN")->GetStaticField(0x19FA8);
 		}
 
 		::System::Void _ctor()

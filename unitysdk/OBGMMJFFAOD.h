@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MemberToMemberEntityDataAdapter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OBGMMJFFAOD_CTOR_OFFSET UNITYSDK_OFFSET(0xC644270)
-#define OBGMMJFFAOD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6442A0)
+#define OBGMMJFFAOD_CTOR_OFFSET UNITYSDK_OFFSET(0xCE5BB10)
+#define OBGMMJFFAOD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE5BB40)
 
-inline static constexpr unsigned int OBGMMJFFAOD_TypeDefinitionIndex = 54178;
+inline static constexpr unsigned int OBGMMJFFAOD_TypeDefinitionIndex = 55307;
 
 	class OBGMMJFFAOD
 	{

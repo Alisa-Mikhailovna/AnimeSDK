@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/MCLHMGFGEFK.h"
 
-#define LJFHKAJPFNE___C__DISPLAYCLASS46_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF83F10)
-#define LJFHKAJPFNE___C__DISPLAYCLASS46_0__LOADUNIFIEDBATTLEAREA_B__0_OFFSET UNITYSDK_OFFSET(0xBFADEC0)
+#define LJFHKAJPFNE___C__DISPLAYCLASS46_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC70DBF0)
+#define LJFHKAJPFNE___C__DISPLAYCLASS46_0__LOADUNIFIEDBATTLEAREA_B__0_OFFSET UNITYSDK_OFFSET(0xC70DC00)
 
-inline static constexpr unsigned int LJFHKAJPFNE___c__DisplayClass46_0_TypeDefinitionIndex = 75988;
+inline static constexpr unsigned int LJFHKAJPFNE___c__DisplayClass46_0_TypeDefinitionIndex = 77220;
 
 	class LJFHKAJPFNE___c__DisplayClass46_0 : public ::System::Object
 	{

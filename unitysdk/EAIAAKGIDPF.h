@@ -7,23 +7,23 @@ namespace RPG::GameCore { class LittleGameLevelConfig; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define EAIAAKGIDPF_CTOR_OFFSET UNITYSDK_OFFSET(0x1346B170)
-#define EAIAAKGIDPF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1346B180)
-#define EAIAAKGIDPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1346B1C0)
-#define EAIAAKGIDPF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1346B640)
-#define EAIAAKGIDPF_TICK_OFFSET UNITYSDK_OFFSET(0x1346B5E0)
-#define EAIAAKGIDPF__ONTASKBEGIN_B__2_0_OFFSET UNITYSDK_OFFSET(0x1346B690)
+#define EAIAAKGIDPF_CTOR_OFFSET UNITYSDK_OFFSET(0x14B07920)
+#define EAIAAKGIDPF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14B07930)
+#define EAIAAKGIDPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B07970)
+#define EAIAAKGIDPF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x14B07DF0)
+#define EAIAAKGIDPF_TICK_OFFSET UNITYSDK_OFFSET(0x14B07D90)
+#define EAIAAKGIDPF__ONTASKBEGIN_B__2_0_OFFSET UNITYSDK_OFFSET(0x14B07E40)
 
-inline static constexpr unsigned int EAIAAKGIDPF_TypeDefinitionIndex = 54116;
+inline static constexpr unsigned int EAIAAKGIDPF_TypeDefinitionIndex = 55245;
 
 	class EAIAAKGIDPF : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::GameEntity* ICHEDAEHEBG; // 0x20
+		::RPG::GameCore::LittleGameLevelConfig* CLKEPOJFDPD; // 0x18
+		::System::String* BFDFFDNCBCA; // 0x20
 		::BJEKBEMLPCH* OFKGLJOAMLD; // 0x28
-		::RPG::GameCore::LittleGameLevelConfig* CLKEPOJFDPD; // 0x30
-		::System::String* BFDFFDNCBCA; // 0x38
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x30
+		::RPG::GameCore::GameEntity* ICHEDAEHEBG; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::BJEKBEMLPCH* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::BJEKBEMLPCH*))((::PBYTE)hIl2Cpp + EAIAAKGIDPF_CTOR_OFFSET))(this, a1, a2);

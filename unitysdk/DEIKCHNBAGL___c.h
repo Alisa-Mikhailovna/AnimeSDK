@@ -4,18 +4,18 @@
 class DEIKCHNBAGL;
 namespace System { class Object; }
 
-#define DEIKCHNBAGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F46EF30)
-#define DEIKCHNBAGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F46EF70)
-#define DEIKCHNBAGL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F46EF80)
+#define DEIKCHNBAGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2033CAF0)
+#define DEIKCHNBAGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2033CB30)
+#define DEIKCHNBAGL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2033CB40)
 
-inline static constexpr unsigned int DEIKCHNBAGL___c_TypeDefinitionIndex = 26858;
+inline static constexpr unsigned int DEIKCHNBAGL___c_TypeDefinitionIndex = 27516;
 
 	class DEIKCHNBAGL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B2A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x18A50);
 		}
 
 		static ::System::Void _cctor()

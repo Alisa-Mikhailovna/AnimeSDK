@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JGELBFOBKAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D876A00)
-#define JGELBFOBKAK_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1D8769C0)
+#define JGELBFOBKAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B9DD0)
+#define JGELBFOBKAK_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1E6B9D90)
 
-inline static constexpr unsigned int JGELBFOBKAK_TypeDefinitionIndex = 37398;
+inline static constexpr unsigned int JGELBFOBKAK_TypeDefinitionIndex = 38058;
 
 	class JGELBFOBKAK : public ::System::Object
 	{

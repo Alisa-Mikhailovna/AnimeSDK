@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class GGJFAFONDHN;
 
-#define PNEJMMLABMD_BAPELIFOAID_OFFSET UNITYSDK_OFFSET(0xCC68360)
-#define PNEJMMLABMD_GDGOFPCGLIH_OFFSET UNITYSDK_OFFSET(0xCC68490)
+#define PNEJMMLABMD_BAPELIFOAID_OFFSET UNITYSDK_OFFSET(0xD493890)
+#define PNEJMMLABMD_GDGOFPCGLIH_OFFSET UNITYSDK_OFFSET(0xD4939C0)
 
-inline static constexpr unsigned int PNEJMMLABMD_TypeDefinitionIndex = 50440;
+inline static constexpr unsigned int PNEJMMLABMD_TypeDefinitionIndex = 51297;
 
 	class PNEJMMLABMD : public ::System::Object
 	{

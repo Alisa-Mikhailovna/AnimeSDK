@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ActiveActionCountDown; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BOEIKFCGKLI_CTOR_OFFSET UNITYSDK_OFFSET(0xC76F8B0)
-#define BOEIKFCGKLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC76F8E0)
+#define BOEIKFCGKLI_CTOR_OFFSET UNITYSDK_OFFSET(0xD13F2B0)
+#define BOEIKFCGKLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD13F2E0)
 
-inline static constexpr unsigned int BOEIKFCGKLI_TypeDefinitionIndex = 55969;
+inline static constexpr unsigned int BOEIKFCGKLI_TypeDefinitionIndex = 57098;
 
 	class BOEIKFCGKLI
 	{

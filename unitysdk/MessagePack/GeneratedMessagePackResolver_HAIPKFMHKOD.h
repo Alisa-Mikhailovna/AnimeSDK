@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MESSAGEPACK_GENERATEDMESSAGEPACKRESOLVER_HAIPKFMHKOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8DE3D0)
+#define MESSAGEPACK_GENERATEDMESSAGEPACKRESOLVER_HAIPKFMHKOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E721DB0)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int GeneratedMessagePackResolver_HAIPKFMHKOD_TypeDefinitionIndex = 37024;
+	inline static constexpr unsigned int GeneratedMessagePackResolver_HAIPKFMHKOD_TypeDefinitionIndex = 37684;
 
 	class GeneratedMessagePackResolver_HAIPKFMHKOD : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvBlockRewardToast; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MIONMHDMGNH_CTOR_OFFSET UNITYSDK_OFFSET(0xC216BB0)
-#define MIONMHDMGNH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC216BE0)
+#define MIONMHDMGNH_CTOR_OFFSET UNITYSDK_OFFSET(0xC9A5080)
+#define MIONMHDMGNH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9A50B0)
 
-inline static constexpr unsigned int MIONMHDMGNH_TypeDefinitionIndex = 59107;
+inline static constexpr unsigned int MIONMHDMGNH_TypeDefinitionIndex = 60239;
 
 	class MIONMHDMGNH
 	{

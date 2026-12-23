@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int OldPayPlat_TypeDefinitionIndex = 8109;
+	inline static constexpr unsigned int OldPayPlat_TypeDefinitionIndex = 8153;
 
 	enum class OldPayPlat : ::System::Int32
 	{

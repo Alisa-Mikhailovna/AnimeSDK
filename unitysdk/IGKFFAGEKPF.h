@@ -5,17 +5,17 @@ class DHCNDENHLGO;
 class PEOKJEOOOJD;
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceSessionStageResultBase; }
 
-#define IGKFFAGEKPF_CTOR_OFFSET UNITYSDK_OFFSET(0x173C0BB0)
-#define IGKFFAGEKPF_GET_NEWRESULT_OFFSET UNITYSDK_OFFSET(0x173C0BA0)
-#define IGKFFAGEKPF_GET_OLDRESULT_OFFSET UNITYSDK_OFFSET(0x173C0B90)
+#define IGKFFAGEKPF_CTOR_OFFSET UNITYSDK_OFFSET(0xBD718B0)
+#define IGKFFAGEKPF_GET_NEWRESULT_OFFSET UNITYSDK_OFFSET(0xBD718A0)
+#define IGKFFAGEKPF_GET_OLDRESULT_OFFSET UNITYSDK_OFFSET(0xBD71890)
 
-inline static constexpr unsigned int IGKFFAGEKPF_TypeDefinitionIndex = 84232;
+inline static constexpr unsigned int IGKFFAGEKPF_TypeDefinitionIndex = 86905;
 
 	class IGKFFAGEKPF : public ::System::Object
 	{
 	public:
-		::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase* _NewResult_k__BackingField; // 0x10
-		::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase* _OldResult_k__BackingField; // 0x18
+		::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase* _OldResult_k__BackingField; // 0x10
+		::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase* _NewResult_k__BackingField; // 0x18
 		::System::Void _ctor(::DHCNDENHLGO* a1, ::PEOKJEOOOJD* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::DHCNDENHLGO*, ::PEOKJEOOOJD*))((::PBYTE)hIl2Cpp + IGKFFAGEKPF_CTOR_OFFSET))(this, a1, a2);

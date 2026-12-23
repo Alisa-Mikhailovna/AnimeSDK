@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropSetupHitBoxGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DDFGKAPAFJI_CTOR_OFFSET UNITYSDK_OFFSET(0xEE1D580)
-#define DDFGKAPAFJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE1D5B0)
+#define DDFGKAPAFJI_CTOR_OFFSET UNITYSDK_OFFSET(0xFB62260)
+#define DDFGKAPAFJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB62290)
 
-inline static constexpr unsigned int DDFGKAPAFJI_TypeDefinitionIndex = 59607;
+inline static constexpr unsigned int DDFGKAPAFJI_TypeDefinitionIndex = 60741;
 
 	class DDFGKAPAFJI
 	{

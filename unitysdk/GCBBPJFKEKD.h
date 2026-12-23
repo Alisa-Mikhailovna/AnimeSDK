@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PillarPuzzleInteract; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GCBBPJFKEKD_CTOR_OFFSET UNITYSDK_OFFSET(0x16895000)
-#define GCBBPJFKEKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16895030)
+#define GCBBPJFKEKD_CTOR_OFFSET UNITYSDK_OFFSET(0x173D97D0)
+#define GCBBPJFKEKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173D9800)
 
-inline static constexpr unsigned int GCBBPJFKEKD_TypeDefinitionIndex = 59510;
+inline static constexpr unsigned int GCBBPJFKEKD_TypeDefinitionIndex = 60644;
 
 	class GCBBPJFKEKD
 	{

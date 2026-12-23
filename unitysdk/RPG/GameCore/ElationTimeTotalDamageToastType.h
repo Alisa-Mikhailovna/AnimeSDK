@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationTimeTotalDamageToastType_TypeDefinitionIndex = 25105;
+	inline static constexpr unsigned int ElationTimeTotalDamageToastType_TypeDefinitionIndex = 25762;
 
 	enum class ElationTimeTotalDamageToastType : ::System::Int32
 	{

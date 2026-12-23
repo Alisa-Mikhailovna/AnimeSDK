@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace HoudiniEngineUnity { class HEU_TOPNodeData; }
 
-#define HOUDINIENGINEUNITY_HEU_PDGCOOKEDEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1CADE140)
+#define HOUDINIENGINEUNITY_HEU_PDGCOOKEDEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8F9AC0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PDGCookedEventData_TypeDefinitionIndex = 41506;
+	inline static constexpr unsigned int HEU_PDGCookedEventData_TypeDefinitionIndex = 42164;
 
 	class HEU_PDGCookedEventData : public ::System::Object
 	{

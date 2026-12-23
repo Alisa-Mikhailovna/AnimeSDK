@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FOPGGMEFEKC_CTOR_OFFSET UNITYSDK_OFFSET(0x16838320)
+#define FOPGGMEFEKC_CTOR_OFFSET UNITYSDK_OFFSET(0x173341D0)
 
-inline static constexpr unsigned int FOPGGMEFEKC_TypeDefinitionIndex = 77889;
+inline static constexpr unsigned int FOPGGMEFEKC_TypeDefinitionIndex = 79133;
 
 	class FOPGGMEFEKC : public ::System::Object
 	{

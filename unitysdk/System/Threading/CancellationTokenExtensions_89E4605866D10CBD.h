@@ -6,11 +6,11 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define SYSTEM_THREADING_CANCELLATIONTOKENEXTENSIONS_89E4605866D10CBD_UNSAFEREGISTER_OFFSET UNITYSDK_OFFSET(0x1D5A4EA0)
+#define SYSTEM_THREADING_CANCELLATIONTOKENEXTENSIONS_89E4605866D10CBD_UNSAFEREGISTER_OFFSET UNITYSDK_OFFSET(0x1E3E41F0)
 
 namespace System::Threading
 {
-	inline static constexpr unsigned int CancellationTokenExtensions_89E4605866D10CBD_TypeDefinitionIndex = 42337;
+	inline static constexpr unsigned int CancellationTokenExtensions_89E4605866D10CBD_TypeDefinitionIndex = 37560;
 
 	class CancellationTokenExtensions_89E4605866D10CBD : public ::System::Object
 	{

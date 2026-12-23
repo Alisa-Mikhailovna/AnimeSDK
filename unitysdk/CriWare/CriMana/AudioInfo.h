@@ -4,7 +4,7 @@
 
 namespace CriWare::CriMana
 {
-	inline static constexpr unsigned int AudioInfo_TypeDefinitionIndex = 41184;
+	inline static constexpr unsigned int AudioInfo_TypeDefinitionIndex = 41842;
 
 	struct alignas(4) AudioInfo
 	{

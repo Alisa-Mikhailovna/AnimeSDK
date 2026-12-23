@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_NAMEDCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xE3C43C0)
-#define RPG_CLIENT_NAMEDCURVE_GET_NAMEHASH_OFFSET UNITYSDK_OFFSET(0xE3C43A0)
-#define RPG_CLIENT_NAMEDCURVE_SET_NAMEHASH_OFFSET UNITYSDK_OFFSET(0xE3C43B0)
+#define RPG_CLIENT_NAMEDCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xED38480)
+#define RPG_CLIENT_NAMEDCURVE_GET_NAMEHASH_OFFSET UNITYSDK_OFFSET(0xED38460)
+#define RPG_CLIENT_NAMEDCURVE_SET_NAMEHASH_OFFSET UNITYSDK_OFFSET(0xED38470)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NamedCurve_TypeDefinitionIndex = 61329;
+	inline static constexpr unsigned int NamedCurve_TypeDefinitionIndex = 62466;
 
 	class NamedCurve : public ::UnityEngine::ScriptableObject
 	{

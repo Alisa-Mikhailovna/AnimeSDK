@@ -6,11 +6,11 @@ class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceTopRankedCatSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define FODDPICLKHI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1D7A7090)
-#define FODDPICLKHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7A7130)
-#define FODDPICLKHI_IMBNGHDBDLJ_OFFSET UNITYSDK_OFFSET(0x1D7A7160)
+#define FODDPICLKHI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E5EA170)
+#define FODDPICLKHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5EA210)
+#define FODDPICLKHI_IMBNGHDBDLJ_OFFSET UNITYSDK_OFFSET(0x1E5EA240)
 
-inline static constexpr unsigned int FODDPICLKHI_TypeDefinitionIndex = 38361;
+inline static constexpr unsigned int FODDPICLKHI_TypeDefinitionIndex = 39021;
 
 	class FODDPICLKHI
 	{

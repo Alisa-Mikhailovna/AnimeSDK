@@ -4,10 +4,10 @@
 namespace RPG::Client { class ChimeraDuelChimeraData; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define BPKHHEBKEOH___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB49420)
-#define BPKHHEBKEOH___C__DISPLAYCLASS5_0___TRYAPPLY_B__0_OFFSET UNITYSDK_OFFSET(0xCB49580)
+#define BPKHHEBKEOH___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD15EA30)
+#define BPKHHEBKEOH___C__DISPLAYCLASS5_0___TRYAPPLY_B__0_OFFSET UNITYSDK_OFFSET(0xD15EB90)
 
-inline static constexpr unsigned int BPKHHEBKEOH___c__DisplayClass5_0_TypeDefinitionIndex = 80186;
+inline static constexpr unsigned int BPKHHEBKEOH___c__DisplayClass5_0_TypeDefinitionIndex = 81767;
 
 	class BPKHHEBKEOH___c__DisplayClass5_0 : public ::System::Object
 	{

@@ -45,118 +45,118 @@ namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_ADDDYNAMICBLOCKLIGHT_OFFSET UNITYSDK_OFFSET(0xD7C28A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_ADJUSTTEMPTEXTURESIZE_OFFSET UNITYSDK_OFFSET(0xD7C1F20)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_APPLYPATCHTOACTIVEPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C4E60)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CANCELASYNCINIT_OFFSET UNITYSDK_OFFSET(0xD7C4000)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CANCELTRANSITION_OFFSET UNITYSDK_OFFSET(0xD7C4F00)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CCTOR_OFFSET UNITYSDK_OFFSET(0xD7C6950)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CLEARENVIROPATCH_OFFSET UNITYSDK_OFFSET(0xD7C40B0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CLEARLOCALVOLUMEOVERRIDEPOSITION_OFFSET UNITYSDK_OFFSET(0xD7C5370)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CLEARPERLEVEL_OFFSET UNITYSDK_OFFSET(0xD7C41D0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CLEAR_OFFSET UNITYSDK_OFFSET(0xD7C4150)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CREATEENVIRONMENTSYSTEM_OFFSET UNITYSDK_OFFSET(0xD7C30C0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD7C68B0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_DISABLEENVGPUPARTICLE_OFFSET UNITYSDK_OFFSET(0xD7C42F0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_DISABLEENVPARTICLE_OFFSET UNITYSDK_OFFSET(0xD7C4330)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_EXTRACTFILENAME_OFFSET UNITYSDK_OFFSET(0xD7C2310)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_FINISHALLTRANSITIONS_OFFSET UNITYSDK_OFFSET(0xD7C5060)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_FINISHTRANSITION_OFFSET UNITYSDK_OFFSET(0xD7C45B0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_FORCEINITPPEFFECTMANAGER_OFFSET UNITYSDK_OFFSET(0xD7C4810)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_FORCEUPDATESHADOWCACHE_OFFSET UNITYSDK_OFFSET(0xD7C3FB0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETACTIVESCENELIGHTVOLUME_OFFSET UNITYSDK_OFFSET(0xD7C2700)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETCAPSULEAOMANAGER_OFFSET UNITYSDK_OFFSET(0xD7C4770)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETCURRENTACTIVEPROFILENAME_OFFSET UNITYSDK_OFFSET(0xD7C2110)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETDATA_OFFSET UNITYSDK_OFFSET(0xD7C51A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETENVTRANSITMANAGER_OFFSET UNITYSDK_OFFSET(0xD7C4730)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETFRAMECAPTUREMANAGER_OFFSET UNITYSDK_OFFSET(0xD7C4570)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETGBUFFERLIGHTINGMATNAME_OFFSET UNITYSDK_OFFSET(0xD7C5470)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETINSTANCEBOTH_OFFSET UNITYSDK_OFFSET(0xD7C2470)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETISCURSWITCHWORK_OFFSET UNITYSDK_OFFSET(0xD7C4600)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETISVALID_OFFSET UNITYSDK_OFFSET(0xD7C4910)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETLIGHTQUALITYVERSION_OFFSET UNITYSDK_OFFSET(0xD7C50F0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETLOCALVOLUMEMANAGER_OFFSET UNITYSDK_OFFSET(0xD7C4040)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETMATERIALEFFECTMANAGER_OFFSET UNITYSDK_OFFSET(0xD7C4950)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETPPEFFECTMANAGER_OFFSET UNITYSDK_OFFSET(0xD7C4100)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETPROFILEASSETS_OFFSET UNITYSDK_OFFSET(0xD7C5400)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETTODPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C53C0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GET_ACTIVEPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C50E0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xD7C2050)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_HASPRIORITY_OFFSET UNITYSDK_OFFSET(0xD7C5010)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITENVIRONMENTSYSTEMASYNC_OFFSET UNITYSDK_OFFSET(0xD7C46A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITENVIRONMENTSYSTEM_OFFSET UNITYSDK_OFFSET(0xD7C4250)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITPERLEVEL_OFFSET UNITYSDK_OFFSET(0xD7C4190)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C50A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITSHADERKEYWORDPROPERTYSETTING_OFFSET UNITYSDK_OFFSET(0xD7C2DE0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_INIT_OFFSET UNITYSDK_OFFSET(0xD7C47C0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_ISNOTFULLENVSYS_OFFSET UNITYSDK_OFFSET(0xD7C3C50)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_ISPATCHUSEENVSYSTEMV2_OFFSET UNITYSDK_OFFSET(0xD7C2CB0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_LATETICK_OFFSET UNITYSDK_OFFSET(0xD7C4510)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOADBASECONFIG_OFFSET UNITYSDK_OFFSET(0xD7C2E40)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOADGLOBALRESOURCEONINITGAME_OFFSET UNITYSDK_OFFSET(0xD7C3CB0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOADPROFILESYNCSIMPLE_OFFSET UNITYSDK_OFFSET(0xD7C35C0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOADPROFILESYNC_OFFSET UNITYSDK_OFFSET(0xD7C39B0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOGFILTER_OFFSET UNITYSDK_OFFSET(0xD7C1DD0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_NOTIFYENVCHANGE_OFFSET UNITYSDK_OFFSET(0xD7C2400)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_ONSTAGETRANSLATE_OFFSET UNITYSDK_OFFSET(0xD7C3860)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RECORDMAINLIGHTDIR_OFFSET UNITYSDK_OFFSET(0xD7C38A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RELEASEGLOBALRESOURCEONUNINITGAME_OFFSET UNITYSDK_OFFSET(0xD7C3EC0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RELEASEPRIORITYWITHDURATION_OFFSET UNITYSDK_OFFSET(0xD7C4CA0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RELEASEPRIORITY_OFFSET UNITYSDK_OFFSET(0xD7C4EA0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RELEASEPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C3490)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_REMOVEDYNAMICBLOCKLIGHT_OFFSET UNITYSDK_OFFSET(0xD7C2A60)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RENDER_OFFSET UNITYSDK_OFFSET(0xD7C5240)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETACTIVEPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C4A30)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETLEVELMAINLIGHTROATATEOFFET_OFFSET UNITYSDK_OFFSET(0xD7C49A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETMAINLIGHTROATATEOFFET_OFFSET UNITYSDK_OFFSET(0xD7C48D0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETMAINLIGHT_OFFSET UNITYSDK_OFFSET(0xD7C46F0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETPOSTPROCESS_OFFSET UNITYSDK_OFFSET(0xD7C3970)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESTOREMAINLIGHTDIR_OFFSET UNITYSDK_OFFSET(0xD7C38E0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETACTIVEPROFILEASYNCWITHDURATION_OFFSET UNITYSDK_OFFSET(0xD7C4BE0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETACTIVEPROFILEASYNC_OFFSET UNITYSDK_OFFSET(0xD7C4A70)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETACTIVEPROFILEWITHDURATION_OFFSET UNITYSDK_OFFSET(0xD7C4B20)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETACTIVEPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C4AD0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETBOOLPATCH_OFFSET UNITYSDK_OFFSET(0xD7C4E00)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLECHARALIGHT_OFFSET UNITYSDK_OFFSET(0xD7C4410)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLELIGHTPRELOAD_OFFSET UNITYSDK_OFFSET(0xD7C3060)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLESCENELIGHT_OFFSET UNITYSDK_OFFSET(0xD7C4460)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLESHADOWLIGHT_OFFSET UNITYSDK_OFFSET(0xD7C43C0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLESKYBOX_OFFSET UNITYSDK_OFFSET(0xD7C42A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLEUPDATE_OFFSET UNITYSDK_OFFSET(0xD7C4370)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLE_OFFSET UNITYSDK_OFFSET(0xD7C3920)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENVLOCALVOLUMEOVERRIDEPOSITION_OFFSET UNITYSDK_OFFSET(0xD7C5290)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETFLOATPATCH_OFFSET UNITYSDK_OFFSET(0xD7C4D40)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETMAINLIGHTSWITCH_OFFSET UNITYSDK_OFFSET(0xD7C4650)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETMONSTERLIGHTBYCAMERADIR_OFFSET UNITYSDK_OFFSET(0xD7C49E0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETSTAGEVERSION_OFFSET UNITYSDK_OFFSET(0xD7C5140)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETTRANSITIONRATE_OFFSET UNITYSDK_OFFSET(0xD7C4F50)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETTRANSITIONTARGETPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C4FB0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETVECTORPATCH_OFFSET UNITYSDK_OFFSET(0xD7C4DA0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xD7C2080)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_SET_OFFSET UNITYSDK_OFFSET(0xD7C51F0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_TICK_OFFSET UNITYSDK_OFFSET(0xD7C44B0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_TRYGETSENVLOCALVOLUMEOVERRIDEPOSITION_OFFSET UNITYSDK_OFFSET(0xD7C5300)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_TRYONLYONCEINITPROFILE_OFFSET UNITYSDK_OFFSET(0xD7C3F70)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_UNINIT_OFFSET UNITYSDK_OFFSET(0xD7C4210)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_UPDATELIGHTMANAGER_OFFSET UNITYSDK_OFFSET(0xD7C2C20)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_VERSION_OFFSET UNITYSDK_OFFSET(0xD7C2690)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__APPLYPIPELINEASSETSETTINGSCOMMON_OFFSET UNITYSDK_OFFSET(0xD7C36E0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__APPLYPIPELINEQUALITYSETTINGSCOMMON_OFFSET UNITYSDK_OFFSET(0xD7C3760)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__APPLYPIPELINESHADOWSETTINGSCOMMON_OFFSET UNITYSDK_OFFSET(0xD7C3720)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__CAPTUREORIGINDEFERLIGHTINGMATANDSUBSCRIBE_OFFSET UNITYSDK_OFFSET(0xD7C6080)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__CLEANUPGBUFFERLIGHTINGMATERIAL_OFFSET UNITYSDK_OFFSET(0xD7C6340)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__GETMATERIALDEBUGINFO_OFFSET UNITYSDK_OFFSET(0xD7C5850)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__LOGGBUFFERLIGHTINGMATDEBUG_OFFSET UNITYSDK_OFFSET(0xD7C5B30)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__RELEASEGBUFFERLIGHTINGMATERIALONENVIRONMENTUNINIT_OFFSET UNITYSDK_OFFSET(0xD7C6850)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__RESTOREDEFERLIGHTINGMATERIALONDISPOSE_OFFSET UNITYSDK_OFFSET(0xD7C62E0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__SETGLOBALREFLECTIONPROBECOMMON_OFFSET UNITYSDK_OFFSET(0xD7C37A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__UPDATEENVIROCLIPSBYCOMPONENTCOMMON_OFFSET UNITYSDK_OFFSET(0xD7C37E0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__UPDATEENVIROLIGHTCOMMON_OFFSET UNITYSDK_OFFSET(0xD7C3820)
-#define RPG_CLIENT_ENVIRONMENTSYSTEM__UPDATEGBUFFERLIGHTINGMATBYKEYWORD_OFFSET UNITYSDK_OFFSET(0xD7C5B80)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_ADDDYNAMICBLOCKLIGHT_OFFSET UNITYSDK_OFFSET(0xE1598B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_ADJUSTTEMPTEXTURESIZE_OFFSET UNITYSDK_OFFSET(0xE158F30)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_APPLYPATCHTOACTIVEPROFILE_OFFSET UNITYSDK_OFFSET(0xE15BE70)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CANCELASYNCINIT_OFFSET UNITYSDK_OFFSET(0xE15B010)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CANCELTRANSITION_OFFSET UNITYSDK_OFFSET(0xE15BF10)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CCTOR_OFFSET UNITYSDK_OFFSET(0xE15D960)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CLEARENVIROPATCH_OFFSET UNITYSDK_OFFSET(0xE15B0C0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CLEARLOCALVOLUMEOVERRIDEPOSITION_OFFSET UNITYSDK_OFFSET(0xE15C380)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CLEARPERLEVEL_OFFSET UNITYSDK_OFFSET(0xE15B1E0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CLEAR_OFFSET UNITYSDK_OFFSET(0xE15B160)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CREATEENVIRONMENTSYSTEM_OFFSET UNITYSDK_OFFSET(0xE15A0D0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE15D8C0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_DISABLEENVGPUPARTICLE_OFFSET UNITYSDK_OFFSET(0xE15B300)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_DISABLEENVPARTICLE_OFFSET UNITYSDK_OFFSET(0xE15B340)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_EXTRACTFILENAME_OFFSET UNITYSDK_OFFSET(0xE159320)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_FINISHALLTRANSITIONS_OFFSET UNITYSDK_OFFSET(0xE15C070)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_FINISHTRANSITION_OFFSET UNITYSDK_OFFSET(0xE15B5C0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_FORCEINITPPEFFECTMANAGER_OFFSET UNITYSDK_OFFSET(0xE15B820)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_FORCEUPDATESHADOWCACHE_OFFSET UNITYSDK_OFFSET(0xE15AFC0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETACTIVESCENELIGHTVOLUME_OFFSET UNITYSDK_OFFSET(0xE159710)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETCAPSULEAOMANAGER_OFFSET UNITYSDK_OFFSET(0xE15B780)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETCURRENTACTIVEPROFILENAME_OFFSET UNITYSDK_OFFSET(0xE159120)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETDATA_OFFSET UNITYSDK_OFFSET(0xE15C1B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETENVTRANSITMANAGER_OFFSET UNITYSDK_OFFSET(0xE15B740)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETFRAMECAPTUREMANAGER_OFFSET UNITYSDK_OFFSET(0xE15B580)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETGBUFFERLIGHTINGMATNAME_OFFSET UNITYSDK_OFFSET(0xE15C480)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETINSTANCEBOTH_OFFSET UNITYSDK_OFFSET(0xE159480)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETISCURSWITCHWORK_OFFSET UNITYSDK_OFFSET(0xE15B610)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETISVALID_OFFSET UNITYSDK_OFFSET(0xE15B920)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETLIGHTQUALITYVERSION_OFFSET UNITYSDK_OFFSET(0xE15C100)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETLOCALVOLUMEMANAGER_OFFSET UNITYSDK_OFFSET(0xE15B050)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETMATERIALEFFECTMANAGER_OFFSET UNITYSDK_OFFSET(0xE15B960)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETPPEFFECTMANAGER_OFFSET UNITYSDK_OFFSET(0xE15B110)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETPROFILEASSETS_OFFSET UNITYSDK_OFFSET(0xE15C410)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GETTODPROFILE_OFFSET UNITYSDK_OFFSET(0xE15C3D0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GET_ACTIVEPROFILE_OFFSET UNITYSDK_OFFSET(0xE15C0F0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xE159060)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_HASPRIORITY_OFFSET UNITYSDK_OFFSET(0xE15C020)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITENVIRONMENTSYSTEMASYNC_OFFSET UNITYSDK_OFFSET(0xE15B6B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITENVIRONMENTSYSTEM_OFFSET UNITYSDK_OFFSET(0xE15B260)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITPERLEVEL_OFFSET UNITYSDK_OFFSET(0xE15B1A0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITPROFILE_OFFSET UNITYSDK_OFFSET(0xE15C0B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_INITSHADERKEYWORDPROPERTYSETTING_OFFSET UNITYSDK_OFFSET(0xE159DF0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_INIT_OFFSET UNITYSDK_OFFSET(0xE15B7D0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_ISNOTFULLENVSYS_OFFSET UNITYSDK_OFFSET(0xE15AC60)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_ISPATCHUSEENVSYSTEMV2_OFFSET UNITYSDK_OFFSET(0xE159CC0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_LATETICK_OFFSET UNITYSDK_OFFSET(0xE15B520)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOADBASECONFIG_OFFSET UNITYSDK_OFFSET(0xE159E50)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOADGLOBALRESOURCEONINITGAME_OFFSET UNITYSDK_OFFSET(0xE15ACC0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOADPROFILESYNCSIMPLE_OFFSET UNITYSDK_OFFSET(0xE15A5D0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOADPROFILESYNC_OFFSET UNITYSDK_OFFSET(0xE15A9C0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_LOGFILTER_OFFSET UNITYSDK_OFFSET(0xE158DE0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_NOTIFYENVCHANGE_OFFSET UNITYSDK_OFFSET(0xE159410)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_ONSTAGETRANSLATE_OFFSET UNITYSDK_OFFSET(0xE15A870)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RECORDMAINLIGHTDIR_OFFSET UNITYSDK_OFFSET(0xE15A8B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RELEASEGLOBALRESOURCEONUNINITGAME_OFFSET UNITYSDK_OFFSET(0xE15AED0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RELEASEPRIORITYWITHDURATION_OFFSET UNITYSDK_OFFSET(0xE15BCB0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RELEASEPRIORITY_OFFSET UNITYSDK_OFFSET(0xE15BEB0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RELEASEPROFILE_OFFSET UNITYSDK_OFFSET(0xE15A4A0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_REMOVEDYNAMICBLOCKLIGHT_OFFSET UNITYSDK_OFFSET(0xE159A70)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RENDER_OFFSET UNITYSDK_OFFSET(0xE15C250)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETACTIVEPROFILE_OFFSET UNITYSDK_OFFSET(0xE15BA40)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETLEVELMAINLIGHTROATATEOFFET_OFFSET UNITYSDK_OFFSET(0xE15B9B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETMAINLIGHTROATATEOFFET_OFFSET UNITYSDK_OFFSET(0xE15B8E0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETMAINLIGHT_OFFSET UNITYSDK_OFFSET(0xE15B700)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESETPOSTPROCESS_OFFSET UNITYSDK_OFFSET(0xE15A980)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_RESTOREMAINLIGHTDIR_OFFSET UNITYSDK_OFFSET(0xE15A8F0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETACTIVEPROFILEASYNCWITHDURATION_OFFSET UNITYSDK_OFFSET(0xE15BBF0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETACTIVEPROFILEASYNC_OFFSET UNITYSDK_OFFSET(0xE15BA80)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETACTIVEPROFILEWITHDURATION_OFFSET UNITYSDK_OFFSET(0xE15BB30)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETACTIVEPROFILE_OFFSET UNITYSDK_OFFSET(0xE15BAE0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETBOOLPATCH_OFFSET UNITYSDK_OFFSET(0xE15BE10)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLECHARALIGHT_OFFSET UNITYSDK_OFFSET(0xE15B420)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLELIGHTPRELOAD_OFFSET UNITYSDK_OFFSET(0xE15A070)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLESCENELIGHT_OFFSET UNITYSDK_OFFSET(0xE15B470)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLESHADOWLIGHT_OFFSET UNITYSDK_OFFSET(0xE15B3D0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLESKYBOX_OFFSET UNITYSDK_OFFSET(0xE15B2B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLEUPDATE_OFFSET UNITYSDK_OFFSET(0xE15B380)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENABLE_OFFSET UNITYSDK_OFFSET(0xE15A930)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETENVLOCALVOLUMEOVERRIDEPOSITION_OFFSET UNITYSDK_OFFSET(0xE15C2A0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETFLOATPATCH_OFFSET UNITYSDK_OFFSET(0xE15BD50)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETMAINLIGHTSWITCH_OFFSET UNITYSDK_OFFSET(0xE15B660)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETMONSTERLIGHTBYCAMERADIR_OFFSET UNITYSDK_OFFSET(0xE15B9F0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETSTAGEVERSION_OFFSET UNITYSDK_OFFSET(0xE15C150)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETTRANSITIONRATE_OFFSET UNITYSDK_OFFSET(0xE15BF60)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETTRANSITIONTARGETPROFILE_OFFSET UNITYSDK_OFFSET(0xE15BFC0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SETVECTORPATCH_OFFSET UNITYSDK_OFFSET(0xE15BDB0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xE159090)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_SET_OFFSET UNITYSDK_OFFSET(0xE15C200)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_TICK_OFFSET UNITYSDK_OFFSET(0xE15B4C0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_TRYGETSENVLOCALVOLUMEOVERRIDEPOSITION_OFFSET UNITYSDK_OFFSET(0xE15C310)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_TRYONLYONCEINITPROFILE_OFFSET UNITYSDK_OFFSET(0xE15AF80)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_UNINIT_OFFSET UNITYSDK_OFFSET(0xE15B220)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_UPDATELIGHTMANAGER_OFFSET UNITYSDK_OFFSET(0xE159C30)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_VERSION_OFFSET UNITYSDK_OFFSET(0xE1596A0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__APPLYPIPELINEASSETSETTINGSCOMMON_OFFSET UNITYSDK_OFFSET(0xE15A6F0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__APPLYPIPELINEQUALITYSETTINGSCOMMON_OFFSET UNITYSDK_OFFSET(0xE15A770)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__APPLYPIPELINESHADOWSETTINGSCOMMON_OFFSET UNITYSDK_OFFSET(0xE15A730)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__CAPTUREORIGINDEFERLIGHTINGMATANDSUBSCRIBE_OFFSET UNITYSDK_OFFSET(0xE15D090)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__CLEANUPGBUFFERLIGHTINGMATERIAL_OFFSET UNITYSDK_OFFSET(0xE15D350)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__GETMATERIALDEBUGINFO_OFFSET UNITYSDK_OFFSET(0xE15C860)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__LOGGBUFFERLIGHTINGMATDEBUG_OFFSET UNITYSDK_OFFSET(0xE15CB40)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__RELEASEGBUFFERLIGHTINGMATERIALONENVIRONMENTUNINIT_OFFSET UNITYSDK_OFFSET(0xE15D860)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__RESTOREDEFERLIGHTINGMATERIALONDISPOSE_OFFSET UNITYSDK_OFFSET(0xE15D2F0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__SETGLOBALREFLECTIONPROBECOMMON_OFFSET UNITYSDK_OFFSET(0xE15A7B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__UPDATEENVIROCLIPSBYCOMPONENTCOMMON_OFFSET UNITYSDK_OFFSET(0xE15A7F0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__UPDATEENVIROLIGHTCOMMON_OFFSET UNITYSDK_OFFSET(0xE15A830)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM__UPDATEGBUFFERLIGHTINGMATBYKEYWORD_OFFSET UNITYSDK_OFFSET(0xE15CB90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnvironmentSystem_TypeDefinitionIndex = 71741;
+	inline static constexpr unsigned int EnvironmentSystem_TypeDefinitionIndex = 72952;
 
 	class EnvironmentSystem : public ::UnityEngine::MonoBehaviour
 	{
@@ -243,244 +243,244 @@ namespace RPG::Client
 		::System::String* cur_GbufferLighingMatPath; // 0x230
 		::System::String* cur_GbufferLighingMatName; // 0x238
 		::System::String* cur_ReplacedGbufferLightingMatPath; // 0x240
-		static ::System::String** StaticGet_lastLog()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA920);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_keyword_Fog()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA928);
-		}
-
-		static ::RPG::Client::EnvironmentSystem** StaticGet_instance()
-		{
-			return (::RPG::Client::EnvironmentSystem**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA930);
-		}
-
-		static ::System::String** StaticGet__ReplacedGbufferLightingMatName()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA938);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_keyword_AdjRefHSV()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA940);
-		}
-
-		static ::UnityEngine::Mesh** StaticGet_GpuParticleMesh()
-		{
-			return (::UnityEngine::Mesh**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA948);
-		}
-
-		static ::UnityEngine::Camera** StaticGet_s_Camera()
-		{
-			return (::UnityEngine::Camera**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA950);
-		}
-
-		static ::UnityEngine::Material** StaticGet__ReplacedGbufferLightingMat()
-		{
-			return (::UnityEngine::Material**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA958);
-		}
-
-		static ::UnityEngine::Mesh** StaticGet_QuadMesh()
-		{
-			return (::UnityEngine::Mesh**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA960);
-		}
-
 		static ::Il2CppArray<::System::Object*>** StaticGet_keywordGroups()
 		{
-			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA968);
-		}
-
-		static ::UnityEngine::Transform** StaticGet_s_ParticleRoot()
-		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA970);
-		}
-
-		static ::RPG::CustomRP::CustomAdditionalCameraData** StaticGet_s_CameraData()
-		{
-			return (::RPG::CustomRP::CustomAdditionalCameraData**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA978);
+			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x49E0);
 		}
 
 		static ::UnityEngine::Transform** StaticGet_s_RefProbesSceneRoot()
 		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA980);
+			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x49E8);
 		}
 
-		static ::System::Text::StringBuilder** StaticGet_localGBufferLightingMatNameSB()
+		static ::System::String** StaticGet_lastLog()
 		{
-			return (::System::Text::StringBuilder**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA988);
-		}
-
-		static ::System::String** StaticGet_GbufferLighingMatPath()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA990);
-		}
-
-		static ::UnityEngine::Transform** StaticGet_s_EnviromentSystemRoot()
-		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA998);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x49F0);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateEnvironmentSystemMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA9A0);
-		}
-
-		static ::UnityEngine::Material** StaticGet__OldReplacedGbufferLightingMat()
-		{
-			return (::UnityEngine::Material**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA9A8);
-		}
-
-		static ::UnityEngine::Transform** StaticGet_s_Special_GpuParticleStencilClear()
-		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA9B0);
-		}
-
-		static ::UnityEngine::Transform** StaticGet_s_GpuParticleRoot()
-		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA9B8);
-		}
-
-		static ::UnityEngine::Transform** StaticGet_s_PointLightsRoot()
-		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA9C0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEnvironmentSystemMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA9C8);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x49F8);
 		}
 
 		static ::UnityEngine::Material** StaticGet__OriginPiplineMat()
 		{
-			return (::UnityEngine::Material**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA9D0);
+			return (::UnityEngine::Material**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A00);
+		}
+
+		static ::UnityEngine::Transform** StaticGet_s_ParticleRoot()
+		{
+			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A08);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEnvironmentSystemMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A10);
+		}
+
+		static ::System::Text::StringBuilder** StaticGet_localGBufferLightingMatNameSB()
+		{
+			return (::System::Text::StringBuilder**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A18);
+		}
+
+		static ::UnityEngine::Mesh** StaticGet_QuadMesh()
+		{
+			return (::UnityEngine::Mesh**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A20);
+		}
+
+		static ::System::String** StaticGet__ReplacedGbufferLightingMatName()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A28);
+		}
+
+		static ::UnityEngine::Mesh** StaticGet_GpuParticleMesh()
+		{
+			return (::UnityEngine::Mesh**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A30);
+		}
+
+		static ::UnityEngine::Material** StaticGet__OldReplacedGbufferLightingMat()
+		{
+			return (::UnityEngine::Material**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A38);
+		}
+
+		static ::RPG::Client::EnvironmentSystem** StaticGet_instance()
+		{
+			return (::RPG::Client::EnvironmentSystem**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A40);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_keyword_AdjRefHSV()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A48);
+		}
+
+		static ::System::String** StaticGet_GbufferLighingMatPath()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A50);
+		}
+
+		static ::UnityEngine::Transform** StaticGet_s_GpuParticleRoot()
+		{
+			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A58);
+		}
+
+		static ::UnityEngine::Material** StaticGet__ReplacedGbufferLightingMat()
+		{
+			return (::UnityEngine::Material**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A60);
+		}
+
+		static ::UnityEngine::Transform** StaticGet_s_EnviromentSystemRoot()
+		{
+			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A68);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_keyword_Fog()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A70);
+		}
+
+		static ::UnityEngine::Camera** StaticGet_s_Camera()
+		{
+			return (::UnityEngine::Camera**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A78);
+		}
+
+		static ::RPG::CustomRP::CustomAdditionalCameraData** StaticGet_s_CameraData()
+		{
+			return (::RPG::CustomRP::CustomAdditionalCameraData**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A80);
 		}
 
 		static ::UnityEngine::ComputeShader** StaticGet_GpuParticleCS()
 		{
-			return (::UnityEngine::ComputeShader**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0xA9D8);
+			return (::UnityEngine::ComputeShader**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A88);
 		}
 
-		static ::System::Int32* StaticGet_IndootShaderID()
+		static ::UnityEngine::Transform** StaticGet_s_PointLightsRoot()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1150);
+			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A90);
 		}
 
-		static ::System::Int32* StaticGet_ESGradientColorID()
+		static ::UnityEngine::Transform** StaticGet_s_Special_GpuParticleStencilClear()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1154);
-		}
-
-		static ::System::Int32* StaticGet_EnvShaderQualityLowID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1158);
-		}
-
-		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet_ADJUST_REFLECTION_HSV()
-		{
-			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x115C);
-		}
-
-		static ::System::Nullable_1<::System::Boolean>* StaticGet__IsPatchUseEnvSystemV2()
-		{
-			return (::System::Nullable_1<::System::Boolean>*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1160);
-		}
-
-		static ::System::Boolean* StaticGet_UseSDRReflectionCube()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1162);
-		}
-
-		static ::System::Boolean* StaticGet_s_GlobalSwitchEnableOPT()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1163);
-		}
-
-		static ::System::Boolean* StaticGet__OldReplacedGbufferLightingMatOwnedByCache()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1164);
-		}
-
-		static ::System::Int32* StaticGet_ESRandom01ID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1168);
-		}
-
-		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet__ES_SIMP_RTX()
-		{
-			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x116C);
+			return (::UnityEngine::Transform**)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x4A98);
 		}
 
 		static ::System::Int32* StaticGet_ESPlayerPosID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1170);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x3380);
+		}
+
+		static ::System::Int32* StaticGet_IndootShaderID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x3384);
+		}
+
+		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet__ES_SIMP_RTX()
+		{
+			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x3388);
 		}
 
 		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet_CRP_FOG_V2()
 		{
-			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1174);
+			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x338C);
 		}
 
-		static ::System::Boolean* StaticGet_s_UnloadLight()
+		static ::System::Int32* StaticGet_EnvShaderQualityLowID()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1178);
-		}
-
-		static ::System::Boolean* StaticGet_configLoaded()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1179);
-		}
-
-		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet__MATERIAL_LUT_DEBUG()
-		{
-			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x117C);
-		}
-
-		static ::System::Int32* StaticGet__GBufferLightingMatLifecycleVersion()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1180);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x3390);
 		}
 
 		static ::System::Int32* StaticGet_ESGradientAtlasID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1184);
-		}
-
-		static ::System::Int32* StaticGet_ESWispTexID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1188);
-		}
-
-		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet__ENABLE_AO_REFLECTION()
-		{
-			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x118C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x3394);
 		}
 
 		static ::System::Boolean* StaticGet__IsLoadingInitFinish()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1190);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x3398);
 		}
 
-		static ::System::Boolean* StaticGet__IsLoadingGbufferLightingMat()
+		static ::System::Boolean* StaticGet__OldReplacedGbufferLightingMatOwnedByCache()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1191);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x3399);
+		}
+
+		static ::System::Boolean* StaticGet_UseSDRReflectionCube()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x339A);
 		}
 
 		static ::System::Boolean* StaticGet__ReplacedGbufferLightingMatOwnedByCache()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1192);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x339B);
 		}
 
-		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet_CRP_FOG_ATMO()
+		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet__MATERIAL_LUT_DEBUG()
 		{
-			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1194);
+			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x339C);
 		}
 
 		static ::System::Int32* StaticGet_ESMultiWindowCharacterLightDirID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x1198);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33A0);
+		}
+
+		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet_CRP_FOG_ATMO()
+		{
+			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33A4);
+		}
+
+		static ::System::Int32* StaticGet_ESWispTexID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33A8);
+		}
+
+		static ::System::Int32* StaticGet_ESRandom01ID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33AC);
+		}
+
+		static ::System::Boolean* StaticGet_s_GlobalSwitchEnableOPT()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33B0);
+		}
+
+		static ::System::Boolean* StaticGet__IsLoadingGbufferLightingMat()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33B1);
+		}
+
+		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet_ADJUST_REFLECTION_HSV()
+		{
+			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33B4);
+		}
+
+		static ::System::Boolean* StaticGet_configLoaded()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33B8);
+		}
+
+		static ::System::Nullable_1<::System::Boolean>* StaticGet__IsPatchUseEnvSystemV2()
+		{
+			return (::System::Nullable_1<::System::Boolean>*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33B9);
+		}
+
+		static ::System::Boolean* StaticGet_s_UnloadLight()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33BB);
+		}
+
+		static ::System::Int32* StaticGet_ESGradientColorID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33BC);
+		}
+
+		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet__ENABLE_AO_REFLECTION()
+		{
+			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33C0);
+		}
+
+		static ::System::Int32* StaticGet__GBufferLightingMatLifecycleVersion()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "EnvironmentSystem")->GetStaticField(0x33C4);
 		}
 
 		// static const ::System::String* ENV_SYS_PREFAB_PATH; // 0x0

@@ -3,7 +3,7 @@
 #include "unitysdk/AEGAELKIHBI.h"
 #include "unitysdk/RPG/GameCore/LightningStrikeAreaMode.h"
 
-inline static constexpr unsigned int HIOAHEHPEAE_TypeDefinitionIndex = 54663;
+inline static constexpr unsigned int HIOAHEHPEAE_TypeDefinitionIndex = 55792;
 
 	struct alignas(4) HIOAHEHPEAE
 	{

@@ -6,7 +6,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TextFormat_TypeDefinitionIndex = 5061;
+	inline static constexpr unsigned int TextFormat_TypeDefinitionIndex = 5073;
 
 	struct alignas(4) TextFormat
 	{

@@ -6,11 +6,11 @@ namespace RPG::GameCore { class BaseLittleGameAbilityTargetSelectorConfig; }
 namespace RPG::GameCore { class LittleGameAbilityTargetSelectorLaserTargetConfig; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define DAADMLLEADB_ABHMCPCPPPP_OFFSET UNITYSDK_OFFSET(0xE91D130)
-#define DAADMLLEADB_CTOR_OFFSET UNITYSDK_OFFSET(0xE91D2B0)
-#define DAADMLLEADB_HPMHPJIJAPB_OFFSET UNITYSDK_OFFSET(0xE91D1F0)
+#define DAADMLLEADB_ABHMCPCPPPP_OFFSET UNITYSDK_OFFSET(0xF5A4410)
+#define DAADMLLEADB_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A4590)
+#define DAADMLLEADB_HPMHPJIJAPB_OFFSET UNITYSDK_OFFSET(0xF5A44D0)
 
-inline static constexpr unsigned int DAADMLLEADB_TypeDefinitionIndex = 79721;
+inline static constexpr unsigned int DAADMLLEADB_TypeDefinitionIndex = 81302;
 
 	class DAADMLLEADB : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_LIGHTCONTROLTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xF3E5C70)
-#define RPGTOOLS_TIMELINE_LIGHTCONTROLTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3E62D0)
+#define RPGTOOLS_TIMELINE_LIGHTCONTROLTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xFDBB3D0)
+#define RPGTOOLS_TIMELINE_LIGHTCONTROLTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDBBA30)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int LightControlTrack_TypeDefinitionIndex = 49484;
+	inline static constexpr unsigned int LightControlTrack_TypeDefinitionIndex = 50345;
 
 	class LightControlTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

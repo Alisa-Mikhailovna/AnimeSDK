@@ -4,21 +4,21 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroStunTargetArchive; }
 
-#define NGJHGAIOPGP_CTOR_OFFSET UNITYSDK_OFFSET(0xC4857B0)
-#define NGJHGAIOPGP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC4857C0)
-#define NGJHGAIOPGP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC485810)
-#define NGJHGAIOPGP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC485BD0)
-#define NGJHGAIOPGP_TICK_OFFSET UNITYSDK_OFFSET(0xC485C20)
+#define NGJHGAIOPGP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC2E640)
+#define NGJHGAIOPGP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC2E650)
+#define NGJHGAIOPGP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC2E6A0)
+#define NGJHGAIOPGP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC2EA70)
+#define NGJHGAIOPGP_TICK_OFFSET UNITYSDK_OFFSET(0xCC2EAC0)
 
-inline static constexpr unsigned int NGJHGAIOPGP_TypeDefinitionIndex = 60238;
+inline static constexpr unsigned int NGJHGAIOPGP_TypeDefinitionIndex = 61374;
 
 	class NGJHGAIOPGP : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
 		::RPG::GameCore::WolfBroStunTargetArchive* OFKGLJOAMLD; // 0x20
-		::System::UInt32 LIOBGEKEABI; // 0x28
-		::System::UInt32 BCAGKLKAFCF; // 0x2C
+		::System::UInt32 BCAGKLKAFCF; // 0x28
+		::System::UInt32 LIOBGEKEABI; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WolfBroStunTargetArchive* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WolfBroStunTargetArchive*))((::PBYTE)hIl2Cpp + NGJHGAIOPGP_CTOR_OFFSET))(this, a1, a2);

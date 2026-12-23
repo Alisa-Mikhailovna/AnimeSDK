@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetColliderCenterFollowAttachPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LJMEICBNDJL_CTOR_OFFSET UNITYSDK_OFFSET(0xBFBDD60)
-#define LJMEICBNDJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFBDD90)
+#define LJMEICBNDJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC720BF0)
+#define LJMEICBNDJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC720C20)
 
-inline static constexpr unsigned int LJMEICBNDJL_TypeDefinitionIndex = 56558;
+inline static constexpr unsigned int LJMEICBNDJL_TypeDefinitionIndex = 57687;
 
 	class LJMEICBNDJL
 	{

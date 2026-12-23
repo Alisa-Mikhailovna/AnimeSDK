@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_HOYOUI_SERIALIZABLEDICTIONARYBASE_STORAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xB611760)
+#define MIHOYO_SDK_HOYOUI_SERIALIZABLEDICTIONARYBASE_STORAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xB94D2C0)
 
 namespace MiHoYo::SDK::HoYoUI
 {
-	inline static constexpr unsigned int SerializableDictionaryBase_Storage_TypeDefinitionIndex = 47758;
+	inline static constexpr unsigned int SerializableDictionaryBase_Storage_TypeDefinitionIndex = 48601;
 
 	class SerializableDictionaryBase_Storage : public ::System::Object
 	{

@@ -6,9 +6,9 @@ class HLJNBBHKKMI;
 class LPHINGPIEAJ;
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define EKCCLPOBNLB_CTOR_OFFSET UNITYSDK_OFFSET(0x25080)
+#define EKCCLPOBNLB_CTOR_OFFSET UNITYSDK_OFFSET(0x194F0)
 
-inline static constexpr unsigned int EKCCLPOBNLB_TypeDefinitionIndex = 79911;
+inline static constexpr unsigned int EKCCLPOBNLB_TypeDefinitionIndex = 81492;
 
 	struct alignas(8) EKCCLPOBNLB
 	{

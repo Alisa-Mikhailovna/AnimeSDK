@@ -3,7 +3,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int ObstacleAvoidanceType_TypeDefinitionIndex = 5650;
+	inline static constexpr unsigned int ObstacleAvoidanceType_TypeDefinitionIndex = 5663;
 
 	enum class ObstacleAvoidanceType : ::System::Int32
 	{

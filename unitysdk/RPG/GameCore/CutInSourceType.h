@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CutInSourceType_TypeDefinitionIndex = 25150;
+	inline static constexpr unsigned int CutInSourceType_TypeDefinitionIndex = 25807;
 
 	enum class CutInSourceType : ::System::Int32
 	{

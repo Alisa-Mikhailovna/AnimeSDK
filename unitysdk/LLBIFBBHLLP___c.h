@@ -4,23 +4,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define LLBIFBBHLLP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBFFDAF0)
-#define LLBIFBBHLLP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBFFDB30)
-#define LLBIFBBHLLP___C__ONTASKBEGIN_B__1_0_OFFSET UNITYSDK_OFFSET(0xBFFDB40)
+#define LLBIFBBHLLP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC764BC0)
+#define LLBIFBBHLLP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC764C00)
+#define LLBIFBBHLLP___C__ONTASKBEGIN_B__1_0_OFFSET UNITYSDK_OFFSET(0xC764C10)
 
-inline static constexpr unsigned int LLBIFBBHLLP___c_TypeDefinitionIndex = 53790;
+inline static constexpr unsigned int LLBIFBBHLLP___c_TypeDefinitionIndex = 54918;
 
 	class LLBIFBBHLLP___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Int32, ::System::Single>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68EC0);
+			return (::System::Func_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E190);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68EC8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E198);
 		}
 
 		static ::System::Void _cctor()

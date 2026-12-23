@@ -202,227 +202,227 @@ namespace System { class Object; }
 namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_MODULEMANAGER_ASYNCINIT_OFFSET UNITYSDK_OFFSET(0xE1BBB10)
-#define RPG_CLIENT_MODULEMANAGER_CLEARMODULEINITREQUEST_OFFSET UNITYSDK_OFFSET(0xE1BBE20)
-#define RPG_CLIENT_MODULEMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BA7D0)
-#define RPG_CLIENT_MODULEMANAGER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE1BBB80)
-#define RPG_CLIENT_MODULEMANAGER_GET_ISINITED_OFFSET UNITYSDK_OFFSET(0xE1BA780)
-#define RPG_CLIENT_MODULEMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0xE1BB960)
-#define RPG_CLIENT_MODULEMANAGER_ISLUAMODULEINITED_OFFSET UNITYSDK_OFFSET(0xE1BC2F0)
-#define RPG_CLIENT_MODULEMANAGER_ONLOGINFINISH_OFFSET UNITYSDK_OFFSET(0xE1BC150)
-#define RPG_CLIENT_MODULEMANAGER_ONNETWORKRECONNECTED_OFFSET UNITYSDK_OFFSET(0xE1BBFB0)
-#define RPG_CLIENT_MODULEMANAGER_PREINIT_OFFSET UNITYSDK_OFFSET(0xE1BB920)
-#define RPG_CLIENT_MODULEMANAGER_REGISTERMODULEINITREQUEST_OFFSET UNITYSDK_OFFSET(0xE18DF90)
-#define RPG_CLIENT_MODULEMANAGER_SENDMODULEINITREQUEST_OFFSET UNITYSDK_OFFSET(0xE1BBED0)
+#define RPG_CLIENT_MODULEMANAGER_ASYNCINIT_OFFSET UNITYSDK_OFFSET(0xEB6E8D0)
+#define RPG_CLIENT_MODULEMANAGER_CLEARMODULEINITREQUEST_OFFSET UNITYSDK_OFFSET(0xEB6EBF0)
+#define RPG_CLIENT_MODULEMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xEB6D590)
+#define RPG_CLIENT_MODULEMANAGER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEB6E940)
+#define RPG_CLIENT_MODULEMANAGER_GET_ISINITED_OFFSET UNITYSDK_OFFSET(0xEB6D540)
+#define RPG_CLIENT_MODULEMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0xEB6E720)
+#define RPG_CLIENT_MODULEMANAGER_ISLUAMODULEINITED_OFFSET UNITYSDK_OFFSET(0xEB6F0C0)
+#define RPG_CLIENT_MODULEMANAGER_ONLOGINFINISH_OFFSET UNITYSDK_OFFSET(0xEB6EF20)
+#define RPG_CLIENT_MODULEMANAGER_ONNETWORKRECONNECTED_OFFSET UNITYSDK_OFFSET(0xEB6ED80)
+#define RPG_CLIENT_MODULEMANAGER_PREINIT_OFFSET UNITYSDK_OFFSET(0xEB6E6E0)
+#define RPG_CLIENT_MODULEMANAGER_REGISTERMODULEINITREQUEST_OFFSET UNITYSDK_OFFSET(0xEB3FEA0)
+#define RPG_CLIENT_MODULEMANAGER_SENDMODULEINITREQUEST_OFFSET UNITYSDK_OFFSET(0xEB6ECA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ModuleManager_TypeDefinitionIndex = 68146;
+	inline static constexpr unsigned int ModuleManager_TypeDefinitionIndex = 69338;
 
 	class ModuleManager : public ::System::Object
 	{
 	public:
-		::RPG::Client::MultiFloorConflictModule* MultiFloorConflictModule; // 0x10
-		::RPG::Client::SwitchHandModule* SwitchHandModule; // 0x18
-		::DLNCBOGAMFG* MapRotationModule; // 0x20
-		::RPG::Client::MultiplayerGameModule* MultiplayerGameModule; // 0x28
-		::RPG::Client::ActivityPhotoExhibitionModule* ActivityPhotoExhibitionModule; // 0x30
-		::RPG::Client::NavMap::NavMapModule* NavMapModule; // 0x38
-		::RPG::Client::ChallengeModule* ChallengeModule; // 0x40
-		::RPG::Client::ChallengePeakModule* ChallengePeakModule; // 0x48
-		::HCLLJDKFLCA* EraFlipperModule; // 0x50
-		::RPG::Client::MissionChronicleModule* MissionChronicleModule; // 0x58
-		::FIPLKKFOAFD* AntiAddictionModule; // 0x60
-		::RPG::Client::SystemOpenModule* SystemOpenModule; // 0x68
-		::RPG::Client::ActivitySummonModule* ActivitySummonModule; // 0x70
-		::RPG::Client::AnniversaryAvatarDeliverModule* AnniversaryAvatarDeliverModule; // 0x78
-		::RPG::Client::MatchThreeModule* MatchThreeModule; // 0x80
-		::RPG::Client::BoxingClubModule* BoxingClubModule; // 0x88
-		::RPG::Client::BlindBox::Trade::BlindBoxTradeModule* BlindBoxTradeModule; // 0x90
-		::RPG::Client::PerformanceRecallModule* PerformanceRecallModule; // 0x98
-		::RPG::Client::PingPongModule* PingPongModule; // 0xA0
-		::RPG::Client::ExpeditionBattleModule* ExpeditionBattleModule; // 0xA8
-		::RPG::Client::AdventureModule* AdventureModule; // 0xB0
-		::RPG::Client::HeartDialModule* HeartDialModule; // 0xB8
-		::BANPFFNEHCP* UnreleasedBlockModule; // 0xC0
-		::RPG::Client::RaidModule* RaidModule; // 0xC8
-		::RPG::Client::ArchiveModule* ArchiveModule; // 0xD0
-		::RPG::Client::ChimeraModule* ChimeraModule; // 0xD8
-		::RPG::Client::RelicModule* RelicModule; // 0xE0
-		::RPG::Client::MaterialSubmissionModule* MaterialSubmissionModule; // 0xE8
-		::RPG::Client::ActivityLocalLegendModule* ActivityLocalLegendModule; // 0xF0
-		::RPG::Client::MuseumModule* MuseumModule; // 0xF8
-		::RPG::Client::TarotBookModule* TarotBookModule; // 0x100
-		::RPG::Client::NovelModule* NovelModule; // 0x108
-		::RPG::Client::MultipleDropModule* MultipleDropModule; // 0x110
-		::RPG::Client::OperationModule* OperationModule; // 0x118
-		::RPG::Client::BattleCollegeModule* BattleCollegeModule; // 0x120
-		::KNNMGDNOHAG* EntityTimeRewindModule; // 0x128
-		::RPG::Client::RogueArcadeModule* RogueArcadeModule; // 0x130
-		::RPG::Client::PlayerForbidModule* PlayerForbidModule; // 0x138
-		::RPG::Client::NavMap::MapConnectivityModule* MapConnectivityModule; // 0x140
-		::RPG::Client::MonopolyModule* MonopolyModule; // 0x148
-		::RPG::Client::ActivityFeverTimeModule* ActivityFeverTimeModule; // 0x150
-		::RPG::Client::TransferModule* TransferModule; // 0x158
-		::RPG::Client::FateModule* FateModule; // 0x160
-		::RPG::Client::DrinkMakerModule* DrinkMakerModule; // 0x168
-		::RPG::Client::ChimeraDuelModule* ChimeraDuelModule; // 0x170
-		::RPG::Client::Recommend::RecommendModule* RecommendModule; // 0x178
-		::RPG::Client::MessageModule* MessageModule; // 0x180
-		::RPG::Client::QteCatchGhostModule* CatchGhostModule; // 0x188
-		::RPG::Client::TitanAtlasModule* TitanAtlasModule; // 0x190
-		::RPG::Client::GamePlayLockModule* GamePlayLockModule; // 0x198
-		::RPG::Client::ComicDessert::ComicDessertModule* ComicDessertModule; // 0x1A0
-		::RPG::Client::CakeRaceModule* CakeRaceModule; // 0x1A8
-		::RPG::Client::ActivityPlayerReturnModule* ActivityPlayerReturnModule; // 0x1B0
-		::RPG::Client::DifficultyAdjustModule* DifficultyAdjustModule; // 0x1B8
-		::AMAGEEBFDBG* ActivityBenefitV2Module; // 0x1C0
-		::RPG::Client::ChenLingBattleModule* ChenLingBattleModule; // 0x1C8
-		::RPG::Client::ActivityActiveModule* ActivityActiveModule; // 0x1D0
-		::ECNIGIDPNGJ* WhiteListInteractUploadModule; // 0x1D8
-		::RPG::Client::ToastQueueModule* ToastQueueModule; // 0x1E0
-		::RPG::Client::LobbyModule* LobbyModule; // 0x1E8
-		::RPG::Client::ShopModule* ShopModule; // 0x1F0
-		::RPG::Client::GachaModule* GachaModule; // 0x1F8
-		::FOBOPNHIHMC* CocoonModule; // 0x200
-		::RPG::Client::ActivityTelevisionModule* ActivityTelevisionModule; // 0x208
-		::RPG::Client::MovieRacingModule* MovieRacingModule; // 0x210
-		::RPG::Client::CompanionMissionActivityModule* CompanionMissionActivityModule; // 0x218
-		::RPG::Client::RollShopModule* RollShopModule; // 0x220
-		::RPG::Client::RogueAdventureModule* RogueAdventureModule; // 0x228
-		::RPG::Client::ActivityBenefitModule* ActivityBenefitModule; // 0x230
-		::RPG::Client::ActivityTrackPhotoModule* ActivityTrackPhotoModule; // 0x238
-		::RPG::Client::TalkModule* TalkModule; // 0x240
-		::RPG::Client::RoleTrialModule* RoleTrialModule; // 0x248
-		::EIGOOJIBGJG* BattleEventModule; // 0x250
-		::RPG::Client::FriendModule* FriendModule; // 0x258
-		::RPG::Client::TreasureDungeonModule* TreasureDungeonModule; // 0x260
-		::RPG::Client::EarlyAccessModule* EarlyAccessModule; // 0x268
-		::RPG::Client::ActivityIdleLiveModule* ActivityIdleLiveModule; // 0x270
-		::RPG::Client::FateRin::FateRinSupportModule* FateRinSupportModule; // 0x278
-		::RPG::Client::WolfBroShootingModule* WolfBroShootingModule; // 0x280
-		::RPG::Client::FiveDimModule* FiveDimModule; // 0x288
-		::RPG::Client::MissionReplayModule* MissionReplayModule; // 0x290
-		::RPG::Client::ActivityQuestTimeLimitModule* ActivityQuestTimeLimitModule; // 0x298
-		::RPG::Client::DiceCombatModule* DiceCombatModule; // 0x2A0
-		::FHCPFILAKNC* ServerPrefsModule; // 0x2A8
-		::RPG::Client::ElfRestaurantModule* ElfRestaurantModule; // 0x2B0
-		::RPG::Client::LoginModule* LoginModule; // 0x2B8
-		::RPG::Client::FightActivityModule* FightActivityModule; // 0x2C0
-		::RPG::Client::FantasticStoryActivityModule* FantasticStoryActivityModule; // 0x2C8
-		::FKIGFFMPCML* FloorConnectivityModule; // 0x2D0
-		::PPEFOOCOJED* BattleTipsModule; // 0x2D8
-		::RPG::Client::RelicBox::RelicBoxModule* RelicBoxModule; // 0x2E0
-		::RPG::Client::CumulativeConsumptionModule* CumulativeConsumptionModule; // 0x2E8
-		::RPG::Client::MarbleModule* MarbleModule; // 0x2F0
-		::RPG::Client::TextJoinModule* TextJoinModule; // 0x2F8
-		::RPG::Client::PixAir::PixAirModule* PixAirModule; // 0x300
-		::RPG::Client::MatchThreeV2Module* MatchThreeV2Module; // 0x308
-		::RPG::Client::WorldShop4ThModule* WorldShop4ThModule; // 0x310
-		::RPG::Client::PlanetFesModule* PlanetFesModule; // 0x318
-		::JGHHFLKCEDA* GameStateServiceModule; // 0x320
-		::RPG::Client::TrainModule* TrainModule; // 0x328
-		::RPG::Client::ActivityParkourModule* ActivityParkourModule; // 0x330
-		::RPG::Client::TrainPartyModule* TrainPartyModule; // 0x338
-		::RPG::Client::BigMapModule* BigMapModule; // 0x340
-		::RPG::Client::MultiPlayerActivityModule* MultiPlayerActivityModule; // 0x348
-		::RPG::Client::CakeCatchModule* CakeCatchModule; // 0x350
-		::AFELFDLNCMM* MapPropOverrideConditionModule; // 0x358
-		::RPG::Client::LimaoNews::LimaoNewsModule* LimaoNewsModule; // 0x360
-		::RPG::Client::ActivityHotModule* ActivityHotModule; // 0x368
-		::RPG::Client::PayModule* PayModule; // 0x370
-		::RPG::Client::MissionTimelineModule* MissionTimelineModule; // 0x378
-		::RPG::Client::BlindBox::Pool::BlindBoxPoolModule* BlindBoxPoolModule; // 0x380
-		::RPG::Client::MissionModule* MissionModule; // 0x388
-		::RPG::Client::PamSkinModule* PamSkinModule; // 0x390
-		::RPG::Client::PetMarble::PetMarbleModule* PetMarbleModule; // 0x398
-		::RPG::Client::PersonalizeModule* PersonalizeModule; // 0x3A0
-		::RPG::Client::FindChestModule* FindChestModule; // 0x3A8
-		::RPG::Client::SilverWolfModule* SilverWolfModule; // 0x3B0
-		::RPG::Client::HeliobusModule* HeliobusModule; // 0x3B8
-		::CBJNAJBBBJC* StoryTokenModule; // 0x3C0
-		::RPG::Client::RechargeShopModule* RechargeShopModule; // 0x3C8
-		::RPG::Client::ActivityHipplenModule* ActivityHipplenModule; // 0x3D0
-		::RPG::Client::ShareModule* ShareModule; // 0x3D8
-		::RPG::Client::SpaceZooModule* SpaceZooModule; // 0x3E0
-		::RPG::Client::FateSupportModule* FateSupportModule; // 0x3E8
-		::KAOBNMGLDPB* EntityScoreModule; // 0x3F0
-		::RPG::Client::PlayerModule* PlayerModule; // 0x3F8
-		::RPG::Client::ExpeditionModule* ExpeditionModule; // 0x400
-		::RPG::Client::GridFightModule* GridFightModule; // 0x408
-		::RPG::Client::ActivityElationModule* ActivityElationModule; // 0x410
-		::RPG::Client::TravelShipModule* TravelShipModule; // 0x418
-		::RPG::Client::TeamModule* TeamModule; // 0x420
-		::RPG::Client::TutorialSupportModule* TutorialSupportModule; // 0x428
-		::RPG::Client::AssistantModule* AssistantModule; // 0x430
-		::RPG::Client::StarFightModule* StarFightModule; // 0x438
-		::OJFPIAPCFPF* PamModule; // 0x440
-		::RPG::Client::BattlePassModule* BattlePassModule; // 0x448
-		::RPG::Client::AlleyModule* AlleyModule; // 0x450
-		::RPG::Client::Badge::BadgeModule* BadgeModule; // 0x458
-		::RPG::Client::ScheduleModule* ScheduleModule; // 0x460
-		::OAABGNOFOOC* ActivityRebateModule; // 0x468
-		::RPG::Client::GrowthModule* GrowthModule; // 0x470
-		::RPG::Client::PunkLordModule* PunkLordModule; // 0x478
-		::BBPLEEHHEDH* WorldShopModule; // 0x480
-		::RPG::Client::SwitchMascotModule* SwitchMascotModule; // 0x488
-		::RPG::Client::VoracityInvasionModule* VoracityInvasionModule; // 0x490
-		::RPG::Client::AnniversaryCollectionModule* AnniversaryCollectionModule; // 0x498
-		::RPG::Client::QuestModule* QuestModule; // 0x4A0
-		::System::Collections::Generic::List_1<::RPG::Client::BaseModule*>* modules; // 0x4A8
-		::RPG::Client::FightFestModule* FightFestModule; // 0x4B0
-		::RPG::Client::ActivityModule* ActivityModule; // 0x4B8
-		::RPG::Client::DirectDeliveryNoticeModule* DirectDeliveryNoticeModule; // 0x4C0
-		::RPG::Client::RaidCollectionModule* RaidCollectionModule; // 0x4C8
-		::RPG::Client::Pet::PetModule* PetModule; // 0x4D0
-		::RPG::Client::ChatModule* ChatModule; // 0x4D8
-		::RPG::Client::AchievementModule* AchievementModule; // 0x4E0
-		::RPG::Client::RogueHandbookModule* RogueHandbookModule; // 0x4E8
-		::RPG::Client::RogueModule* RogueModule; // 0x4F0
-		::RPG::Client::ActivityAetherDivideModule* ActivityAetherDivideModule; // 0x4F8
-		::RPG::Client::ActivityClockParkModule* ActivityClockParkModule; // 0x500
-		::RPG::Client::EvolveBuildModule* EvolveBuildModule; // 0x508
-		::RPG::Client::OfferingModule* OfferingModule; // 0x510
-		::RPG::Client::RogueTournModule* RogueTournModule; // 0x518
-		::RPG::Client::ChooseDeliveryModule* ChooseDeliveryModule; // 0x520
-		::RPG::Client::OnlinePlayRoomModule* OnlinePlayRoomModule; // 0x528
-		::RPG::Client::ChenLingFesModule* ChenLingFesModule; // 0x530
-		::RPG::Client::DepletablePool::DepletablePoolModule* DepletablePoolModule; // 0x538
-		::RPG::Client::DialogueModule* DialogueModule; // 0x540
-		::RPG::Client::RPGDemoModule* RPGDemoModule; // 0x548
-		::RPG::Client::StoryLineModule* StoryLineModule; // 0x550
-		::RPG::Client::Compliance::ComplianceModule* ComplianceModule; // 0x558
-		::RPG::Client::FeatureSwitchModule* FeatureSwitchModule; // 0x560
-		::RPG::Client::MusicAlbumModule* MusicAlbumModule; // 0x568
-		::RPG::Client::ActivitySwordTrainingModule* ActivitySwordTrainingModule; // 0x570
-		::RPG::Client::ActivityGuessTheSilhouetteModule* ActivityGuessTheSilhouetteModule; // 0x578
-		::RPG::Client::AetherDivideModule* AetherDivideModule; // 0x580
-		::RPG::Client::PhotoGraphModule* PhotoGraphModule; // 0x588
-		::RPG::Client::FateRin::FateRinModule* FateRinModule; // 0x590
-		::RPG::Client::LoadingTipsModule* LoadingTipsModule; // 0x598
-		::FCNJLLIIOBD* ColonyCollectionPuzzleModule; // 0x5A0
-		::RPG::Client::BattleModule* BattleModule; // 0x5A8
-		::RPG::Client::TravelBrochureModule* TravelBrochureModule; // 0x5B0
-		::RPG::Client::ActivityStartHintModule* ActivityStartHintModule; // 0x5B8
-		::RPG::Client::ChessRogueModule* ChessRogueModule; // 0x5C0
-		::RPG::Client::ActivityStrongChallengeModule* ActivityStrongChallengeModule; // 0x5C8
-		::RPG::Client::FarmModule* FarmModule; // 0x5D0
-		::RPG::Client::MultiplayerCareerDataModule* MultiplayerCareerDataModule; // 0x5D8
-		::RPG::Client::ItemComposeModule* ItemComposeModule; // 0x5E0
-		::LPCANKBCPBD* LuaDataModule; // 0x5E8
-		::RPG::Client::RogueMagicModule* RogueMagicModule; // 0x5F0
-		::RPG::Client::ActivityReCollectionModule* ActivityReCollectionModule; // 0x5F8
-		::IINEFJLAJIM* FormationMoveModule; // 0x600
-		::RPG::Client::InventoryModule* InventoryModule; // 0x608
-		::RPG::Client::ActivityMusicRhythmModule* ActivityMusicRhythmModule; // 0x610
-		::System::Collections::Generic::List_1<::System::Object*>* _ModuleInitRequestList; // 0x618
-		::RPG::Client::BlindBox::Recycle::BlindBoxRecycleModule* BlindBoxRecycleModule; // 0x620
-		::HJKBCBHNDEN* GameManagedQuitModule; // 0x628
-		::RPG::Client::HandbookModule* HandbookModule; // 0x630
+		::RPG::Client::SilverWolfModule* SilverWolfModule; // 0x10
+		::HCLLJDKFLCA* EraFlipperModule; // 0x18
+		::RPG::Client::PetMarble::PetMarbleModule* PetMarbleModule; // 0x20
+		::RPG::Client::PlayerForbidModule* PlayerForbidModule; // 0x28
+		::RPG::Client::DiceCombatModule* DiceCombatModule; // 0x30
+		::RPG::Client::CompanionMissionActivityModule* CompanionMissionActivityModule; // 0x38
+		::RPG::Client::RaidModule* RaidModule; // 0x40
+		::RPG::Client::AnniversaryAvatarDeliverModule* AnniversaryAvatarDeliverModule; // 0x48
+		::RPG::Client::ActivityActiveModule* ActivityActiveModule; // 0x50
+		::RPG::Client::LoginModule* LoginModule; // 0x58
+		::RPG::Client::ChimeraModule* ChimeraModule; // 0x60
+		::JGHHFLKCEDA* GameStateServiceModule; // 0x68
+		::RPG::Client::TreasureDungeonModule* TreasureDungeonModule; // 0x70
+		::RPG::Client::StoryLineModule* StoryLineModule; // 0x78
+		::FIPLKKFOAFD* AntiAddictionModule; // 0x80
+		::RPG::Client::MissionTimelineModule* MissionTimelineModule; // 0x88
+		::RPG::Client::ChallengePeakModule* ChallengePeakModule; // 0x90
+		::RPG::Client::TravelShipModule* TravelShipModule; // 0x98
+		::RPG::Client::SwitchHandModule* SwitchHandModule; // 0xA0
+		::RPG::Client::MissionChronicleModule* MissionChronicleModule; // 0xA8
+		::RPG::Client::DifficultyAdjustModule* DifficultyAdjustModule; // 0xB0
+		::RPG::Client::FindChestModule* FindChestModule; // 0xB8
+		::RPG::Client::ActivityAetherDivideModule* ActivityAetherDivideModule; // 0xC0
+		::RPG::Client::BlindBox::Recycle::BlindBoxRecycleModule* BlindBoxRecycleModule; // 0xC8
+		::OJFPIAPCFPF* PamModule; // 0xD0
+		::FHCPFILAKNC* ServerPrefsModule; // 0xD8
+		::RPG::Client::ChatModule* ChatModule; // 0xE0
+		::RPG::Client::LoadingTipsModule* LoadingTipsModule; // 0xE8
+		::FCNJLLIIOBD* ColonyCollectionPuzzleModule; // 0xF0
+		::RPG::Client::MusicAlbumModule* MusicAlbumModule; // 0xF8
+		::RPG::Client::StarFightModule* StarFightModule; // 0x100
+		::BBPLEEHHEDH* WorldShopModule; // 0x108
+		::LPCANKBCPBD* LuaDataModule; // 0x110
+		::FKIGFFMPCML* FloorConnectivityModule; // 0x118
+		::RPG::Client::BlindBox::Trade::BlindBoxTradeModule* BlindBoxTradeModule; // 0x120
+		::RPG::Client::BattleModule* BattleModule; // 0x128
+		::RPG::Client::TravelBrochureModule* TravelBrochureModule; // 0x130
+		::RPG::Client::NovelModule* NovelModule; // 0x138
+		::RPG::Client::ActivitySummonModule* ActivitySummonModule; // 0x140
+		::RPG::Client::FateModule* FateModule; // 0x148
+		::RPG::Client::TrainPartyModule* TrainPartyModule; // 0x150
+		::RPG::Client::RogueHandbookModule* RogueHandbookModule; // 0x158
+		::RPG::Client::GachaModule* GachaModule; // 0x160
+		::RPG::Client::AchievementModule* AchievementModule; // 0x168
+		::RPG::Client::ToastQueueModule* ToastQueueModule; // 0x170
+		::RPG::Client::RechargeShopModule* RechargeShopModule; // 0x178
+		::RPG::Client::PlanetFesModule* PlanetFesModule; // 0x180
+		::RPG::Client::TalkModule* TalkModule; // 0x188
+		::OAABGNOFOOC* ActivityRebateModule; // 0x190
+		::RPG::Client::RogueTournModule* RogueTournModule; // 0x198
+		::CBJNAJBBBJC* StoryTokenModule; // 0x1A0
+		::RPG::Client::PersonalizeModule* PersonalizeModule; // 0x1A8
+		::RPG::Client::EvolveBuildModule* EvolveBuildModule; // 0x1B0
+		::System::Collections::Generic::List_1<::System::Object*>* _ModuleInitRequestList; // 0x1B8
+		::RPG::Client::PingPongModule* PingPongModule; // 0x1C0
+		::ECNIGIDPNGJ* WhiteListInteractUploadModule; // 0x1C8
+		::RPG::Client::PayModule* PayModule; // 0x1D0
+		::RPG::Client::Recommend::RecommendModule* RecommendModule; // 0x1D8
+		::RPG::Client::MaterialSubmissionModule* MaterialSubmissionModule; // 0x1E0
+		::RPG::Client::ShareModule* ShareModule; // 0x1E8
+		::RPG::Client::OnlinePlayRoomModule* OnlinePlayRoomModule; // 0x1F0
+		::RPG::Client::ActivityMusicRhythmModule* ActivityMusicRhythmModule; // 0x1F8
+		::RPG::Client::AdventureModule* AdventureModule; // 0x200
+		::RPG::Client::DrinkMakerModule* DrinkMakerModule; // 0x208
+		::KNNMGDNOHAG* EntityTimeRewindModule; // 0x210
+		::RPG::Client::DepletablePool::DepletablePoolModule* DepletablePoolModule; // 0x218
+		::RPG::Client::CakeCatchModule* CakeCatchModule; // 0x220
+		::IINEFJLAJIM* FormationMoveModule; // 0x228
+		::System::Collections::Generic::List_1<::RPG::Client::BaseModule*>* modules; // 0x230
+		::RPG::Client::MissionModule* MissionModule; // 0x238
+		::RPG::Client::ChallengeModule* ChallengeModule; // 0x240
+		::RPG::Client::TrainModule* TrainModule; // 0x248
+		::RPG::Client::ActivityTelevisionModule* ActivityTelevisionModule; // 0x250
+		::RPG::Client::PerformanceRecallModule* PerformanceRecallModule; // 0x258
+		::RPG::Client::RogueArcadeModule* RogueArcadeModule; // 0x260
+		::RPG::Client::Pet::PetModule* PetModule; // 0x268
+		::RPG::Client::GridFightModule* GridFightModule; // 0x270
+		::RPG::Client::ActivityModule* ActivityModule; // 0x278
+		::AMAGEEBFDBG* ActivityBenefitV2Module; // 0x280
+		::RPG::Client::DirectDeliveryNoticeModule* DirectDeliveryNoticeModule; // 0x288
+		::RPG::Client::ChimeraDuelModule* ChimeraDuelModule; // 0x290
+		::RPG::Client::OfferingModule* OfferingModule; // 0x298
+		::RPG::Client::BattlePassModule* BattlePassModule; // 0x2A0
+		::RPG::Client::FantasticStoryActivityModule* FantasticStoryActivityModule; // 0x2A8
+		::RPG::Client::RelicBox::RelicBoxModule* RelicBoxModule; // 0x2B0
+		::RPG::Client::FarmModule* FarmModule; // 0x2B8
+		::RPG::Client::ChessRogueModule* ChessRogueModule; // 0x2C0
+		::RPG::Client::FriendModule* FriendModule; // 0x2C8
+		::BANPFFNEHCP* UnreleasedBlockModule; // 0x2D0
+		::RPG::Client::ComicDessert::ComicDessertModule* ComicDessertModule; // 0x2D8
+		::RPG::Client::MessageModule* MessageModule; // 0x2E0
+		::RPG::Client::TutorialSupportModule* TutorialSupportModule; // 0x2E8
+		::RPG::Client::MultipleDropModule* MultipleDropModule; // 0x2F0
+		::RPG::Client::PlayerModule* PlayerModule; // 0x2F8
+		::RPG::Client::TitanAtlasModule* TitanAtlasModule; // 0x300
+		::RPG::Client::PunkLordModule* PunkLordModule; // 0x308
+		::RPG::Client::ActivityPlayerReturnModule* ActivityPlayerReturnModule; // 0x310
+		::RPG::Client::HeartDialModule* HeartDialModule; // 0x318
+		::AFELFDLNCMM* MapPropOverrideConditionModule; // 0x320
+		::RPG::Client::MonopolyModule* MonopolyModule; // 0x328
+		::RPG::Client::ShopModule* ShopModule; // 0x330
+		::RPG::Client::MatchThreeModule* MatchThreeModule; // 0x338
+		::RPG::Client::ExpeditionBattleModule* ExpeditionBattleModule; // 0x340
+		::RPG::Client::ActivityClockParkModule* ActivityClockParkModule; // 0x348
+		::RPG::Client::BigMapModule* BigMapModule; // 0x350
+		::RPG::Client::ActivityReCollectionModule* ActivityReCollectionModule; // 0x358
+		::RPG::Client::QteCatchGhostModule* CatchGhostModule; // 0x360
+		::EIGOOJIBGJG* BattleEventModule; // 0x368
+		::RPG::Client::LobbyModule* LobbyModule; // 0x370
+		::RPG::Client::ActivityTrackPhotoModule* ActivityTrackPhotoModule; // 0x378
+		::RPG::Client::RogueModule* RogueModule; // 0x380
+		::RPG::Client::RaidCollectionModule* RaidCollectionModule; // 0x388
+		::RPG::Client::RogueMagicModule* RogueMagicModule; // 0x390
+		::RPG::Client::RelicModule* RelicModule; // 0x398
+		::RPG::Client::ActivityStartHintModule* ActivityStartHintModule; // 0x3A0
+		::RPG::Client::ActivityHotModule* ActivityHotModule; // 0x3A8
+		::RPG::Client::BlindBox::Pool::BlindBoxPoolModule* BlindBoxPoolModule; // 0x3B0
+		::RPG::Client::MultiPlayerActivityModule* MultiPlayerActivityModule; // 0x3B8
+		::RPG::Client::PhotoGraphModule* PhotoGraphModule; // 0x3C0
+		::RPG::Client::RPGDemoModule* RPGDemoModule; // 0x3C8
+		::RPG::Client::InventoryModule* InventoryModule; // 0x3D0
+		::RPG::Client::ActivityPhotoExhibitionModule* ActivityPhotoExhibitionModule; // 0x3D8
+		::RPG::Client::ExpeditionModule* ExpeditionModule; // 0x3E0
+		::RPG::Client::MarbleModule* MarbleModule; // 0x3E8
+		::RPG::Client::OperationModule* OperationModule; // 0x3F0
+		::KAOBNMGLDPB* EntityScoreModule; // 0x3F8
+		::RPG::Client::ChenLingFesModule* ChenLingFesModule; // 0x400
+		::PPEFOOCOJED* BattleTipsModule; // 0x408
+		::RPG::Client::MissionReplayModule* MissionReplayModule; // 0x410
+		::RPG::Client::ItemComposeModule* ItemComposeModule; // 0x418
+		::RPG::Client::TransferModule* TransferModule; // 0x420
+		::RPG::Client::TarotBookModule* TarotBookModule; // 0x428
+		::RPG::Client::FeatureSwitchModule* FeatureSwitchModule; // 0x430
+		::RPG::Client::FateRin::FateRinModule* FateRinModule; // 0x438
+		::RPG::Client::AlleyModule* AlleyModule; // 0x440
+		::RPG::Client::Badge::BadgeModule* BadgeModule; // 0x448
+		::RPG::Client::GamePlayLockModule* GamePlayLockModule; // 0x450
+		::RPG::Client::AssistantModule* AssistantModule; // 0x458
+		::RPG::Client::WolfBroShootingModule* WolfBroShootingModule; // 0x460
+		::RPG::Client::ArchiveModule* ArchiveModule; // 0x468
+		::RPG::Client::EarlyAccessModule* EarlyAccessModule; // 0x470
+		::RPG::Client::FiveDimModule* FiveDimModule; // 0x478
+		::RPG::Client::ActivitySwordTrainingModule* ActivitySwordTrainingModule; // 0x480
+		::RPG::Client::ActivityLocalLegendModule* ActivityLocalLegendModule; // 0x488
+		::RPG::Client::ActivityParkourModule* ActivityParkourModule; // 0x490
+		::RPG::Client::ActivityHipplenModule* ActivityHipplenModule; // 0x498
+		::RPG::Client::RollShopModule* RollShopModule; // 0x4A0
+		::RPG::Client::AetherDivideModule* AetherDivideModule; // 0x4A8
+		::RPG::Client::MovieRacingModule* MovieRacingModule; // 0x4B0
+		::RPG::Client::ActivityQuestTimeLimitModule* ActivityQuestTimeLimitModule; // 0x4B8
+		::RPG::Client::SystemOpenModule* SystemOpenModule; // 0x4C0
+		::RPG::Client::QuestModule* QuestModule; // 0x4C8
+		::RPG::Client::CakeRaceModule* CakeRaceModule; // 0x4D0
+		::RPG::Client::VoracityInvasionModule* VoracityInvasionModule; // 0x4D8
+		::RPG::Client::NavMap::MapConnectivityModule* MapConnectivityModule; // 0x4E0
+		::RPG::Client::ActivityBenefitModule* ActivityBenefitModule; // 0x4E8
+		::RPG::Client::PixAir::PixAirModule* PixAirModule; // 0x4F0
+		::RPG::Client::TeamModule* TeamModule; // 0x4F8
+		::DLNCBOGAMFG* MapRotationModule; // 0x500
+		::FOBOPNHIHMC* CocoonModule; // 0x508
+		::RPG::Client::MuseumModule* MuseumModule; // 0x510
+		::RPG::Client::FightFestModule* FightFestModule; // 0x518
+		::RPG::Client::ScheduleModule* ScheduleModule; // 0x520
+		::RPG::Client::BoxingClubModule* BoxingClubModule; // 0x528
+		::RPG::Client::SwitchMascotModule* SwitchMascotModule; // 0x530
+		::RPG::Client::TextJoinModule* TextJoinModule; // 0x538
+		::RPG::Client::FightActivityModule* FightActivityModule; // 0x540
+		::RPG::Client::MultiplayerGameModule* MultiplayerGameModule; // 0x548
+		::RPG::Client::RoleTrialModule* RoleTrialModule; // 0x550
+		::RPG::Client::ActivityGuessTheSilhouetteModule* ActivityGuessTheSilhouetteModule; // 0x558
+		::RPG::Client::ElfRestaurantModule* ElfRestaurantModule; // 0x560
+		::RPG::Client::MatchThreeV2Module* MatchThreeV2Module; // 0x568
+		::RPG::Client::WorldShop4ThModule* WorldShop4ThModule; // 0x570
+		::RPG::Client::DialogueModule* DialogueModule; // 0x578
+		::RPG::Client::MultiFloorConflictModule* MultiFloorConflictModule; // 0x580
+		::RPG::Client::MultiplayerCareerDataModule* MultiplayerCareerDataModule; // 0x588
+		::RPG::Client::HeliobusModule* HeliobusModule; // 0x590
+		::RPG::Client::PamSkinModule* PamSkinModule; // 0x598
+		::RPG::Client::ChooseDeliveryModule* ChooseDeliveryModule; // 0x5A0
+		::HJKBCBHNDEN* GameManagedQuitModule; // 0x5A8
+		::RPG::Client::ActivityIdleLiveModule* ActivityIdleLiveModule; // 0x5B0
+		::RPG::Client::ActivityElationModule* ActivityElationModule; // 0x5B8
+		::RPG::Client::FateSupportModule* FateSupportModule; // 0x5C0
+		::RPG::Client::GrowthModule* GrowthModule; // 0x5C8
+		::RPG::Client::SpaceZooModule* SpaceZooModule; // 0x5D0
+		::RPG::Client::NavMap::NavMapModule* NavMapModule; // 0x5D8
+		::RPG::Client::ActivityStrongChallengeModule* ActivityStrongChallengeModule; // 0x5E0
+		::RPG::Client::ActivityFeverTimeModule* ActivityFeverTimeModule; // 0x5E8
+		::RPG::Client::Compliance::ComplianceModule* ComplianceModule; // 0x5F0
+		::RPG::Client::CumulativeConsumptionModule* CumulativeConsumptionModule; // 0x5F8
+		::RPG::Client::BattleCollegeModule* BattleCollegeModule; // 0x600
+		::RPG::Client::HandbookModule* HandbookModule; // 0x608
+		::RPG::Client::LimaoNews::LimaoNewsModule* LimaoNewsModule; // 0x610
+		::RPG::Client::AnniversaryCollectionModule* AnniversaryCollectionModule; // 0x618
+		::RPG::Client::RogueAdventureModule* RogueAdventureModule; // 0x620
+		::RPG::Client::FateRin::FateRinSupportModule* FateRinSupportModule; // 0x628
+		::RPG::Client::ChenLingBattleModule* ChenLingBattleModule; // 0x630
 		::System::Boolean isInited; // 0x638
 		static ::System::Boolean* StaticGet_IsInModuleCheck()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "ModuleManager")->GetStaticField(0x14520);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "ModuleManager")->GetStaticField(0x160A0);
 		}
 
 		::System::Void _ctor()

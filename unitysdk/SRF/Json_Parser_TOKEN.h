@@ -3,7 +3,7 @@
 
 namespace SRF
 {
-	inline static constexpr unsigned int Json_Parser_TOKEN_TypeDefinitionIndex = 36285;
+	inline static constexpr unsigned int Json_Parser_TOKEN_TypeDefinitionIndex = 37043;
 
 	enum class Json_Parser_TOKEN : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityDynamicFloatInjection_TypeDefinitionIndex = 55562;
+	inline static constexpr unsigned int AbilityDynamicFloatInjection_TypeDefinitionIndex = 56691;
 
 	struct alignas(4) AbilityDynamicFloatInjection
 	{

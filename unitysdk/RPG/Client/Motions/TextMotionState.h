@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Motions
 {
-	inline static constexpr unsigned int TextMotionState_TypeDefinitionIndex = 75665;
+	inline static constexpr unsigned int TextMotionState_TypeDefinitionIndex = 76896;
 
 	enum class TextMotionState : ::System::Int32
 	{

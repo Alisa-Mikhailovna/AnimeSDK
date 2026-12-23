@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Texture; }
 
-#define ENVIROMENTSYSTEMV2SPACE_GRADIENTCURVEASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x16566D70)
+#define ENVIROMENTSYSTEMV2SPACE_GRADIENTCURVEASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x17040950)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int GradientCurveAsset_TypeDefinitionIndex = 50558;
+	inline static constexpr unsigned int GradientCurveAsset_TypeDefinitionIndex = 51415;
 
 	class GradientCurveAsset : public ::UnityEngine::ScriptableObject
 	{

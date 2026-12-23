@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FiveDimRemoveGlobalTimeScale; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FKMMHDKNBJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1677E350)
-#define FKMMHDKNBJO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1677E380)
+#define FKMMHDKNBJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1726D570)
+#define FKMMHDKNBJO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1726D5A0)
 
-inline static constexpr unsigned int FKMMHDKNBJO_TypeDefinitionIndex = 54012;
+inline static constexpr unsigned int FKMMHDKNBJO_TypeDefinitionIndex = 55141;
 
 	class FKMMHDKNBJO
 	{

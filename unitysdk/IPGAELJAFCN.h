@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define IPGAELJAFCN_CTOR_OFFSET UNITYSDK_OFFSET(0xB854440)
+#define IPGAELJAFCN_CTOR_OFFSET UNITYSDK_OFFSET(0xBF27890)
 
-inline static constexpr unsigned int IPGAELJAFCN_TypeDefinitionIndex = 62659;
+inline static constexpr unsigned int IPGAELJAFCN_TypeDefinitionIndex = 63820;
 
 	class IPGAELJAFCN : public ::System::Exception
 	{

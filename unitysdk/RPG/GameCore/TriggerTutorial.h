@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TriggerTutorial; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRIGGERTUTORIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE71D50)
-#define RPG_GAMECORE_TRIGGERTUTORIAL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE71D60)
-#define RPG_GAMECORE_TRIGGERTUTORIAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE71D10)
+#define RPG_GAMECORE_TRIGGERTUTORIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD1BB10)
+#define RPG_GAMECORE_TRIGGERTUTORIAL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD1BB20)
+#define RPG_GAMECORE_TRIGGERTUTORIAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD1BAD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerTutorial_TypeDefinitionIndex = 24832;
+	inline static constexpr unsigned int TriggerTutorial_TypeDefinitionIndex = 25484;
 
 	class TriggerTutorial : public ::RPG::GameCore::TaskConfig
 	{

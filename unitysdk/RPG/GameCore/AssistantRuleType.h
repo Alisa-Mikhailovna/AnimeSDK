@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AssistantRuleType_TypeDefinitionIndex = 12740;
+	inline static constexpr unsigned int AssistantRuleType_TypeDefinitionIndex = 13105;
 
 	enum class AssistantRuleType : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CreateObj_1_TypeDefinitionIndex = 36428;
+	inline static constexpr unsigned int CreateObj_1_TypeDefinitionIndex = 37186;
 
 	template <typename T>
 	class CreateObj_1 : public ::System::MulticastDelegate

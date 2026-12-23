@@ -4,18 +4,18 @@
 class DOMKCMJFAID;
 namespace System { class Object; }
 
-#define DOMKCMJFAID___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4E38B0)
-#define DOMKCMJFAID___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E38F0)
-#define DOMKCMJFAID___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F4E3900)
+#define DOMKCMJFAID___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203B2780)
+#define DOMKCMJFAID___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203B27C0)
+#define DOMKCMJFAID___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203B27D0)
 
-inline static constexpr unsigned int DOMKCMJFAID___c_TypeDefinitionIndex = 29962;
+inline static constexpr unsigned int DOMKCMJFAID___c_TypeDefinitionIndex = 30722;
 
 	class DOMKCMJFAID___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F0B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25730);
 		}
 
 		static ::System::Void _cctor()

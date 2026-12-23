@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 class IDBNLIKLDKJ;
 namespace RPG::GameCore { class StageInvasionConfigRow; }
 
-#define RPG_GAMECORE_STAGEINVASIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED215D0)
-#define RPG_GAMECORE_STAGEINVASIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED21470)
+#define RPG_GAMECORE_STAGEINVASIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC693C0)
+#define RPG_GAMECORE_STAGEINVASIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC69260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageInvasionConfigRow_TypeDefinitionIndex = 15312;
+	inline static constexpr unsigned int StageInvasionConfigRow_TypeDefinitionIndex = 15682;
 
 	class StageInvasionConfigRow : public ::System::Object
 	{

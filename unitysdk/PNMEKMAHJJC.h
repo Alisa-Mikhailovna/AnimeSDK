@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RogueAdvRoomCandyCrashPropEvent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PNMEKMAHJJC_CTOR_OFFSET UNITYSDK_OFFSET(0xCC80EC0)
-#define PNMEKMAHJJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC80EF0)
+#define PNMEKMAHJJC_CTOR_OFFSET UNITYSDK_OFFSET(0xD4ACCD0)
+#define PNMEKMAHJJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4ACD00)
 
-inline static constexpr unsigned int PNMEKMAHJJC_TypeDefinitionIndex = 59697;
+inline static constexpr unsigned int PNMEKMAHJJC_TypeDefinitionIndex = 60831;
 
 	class PNMEKMAHJJC
 	{

@@ -6,12 +6,12 @@ namespace RPG::GameCore { class CharacterCameraConfig; }
 namespace RPG::GameCore { class VCameraConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E77AE90)
-#define RPG_GAMECORE_CHARACTERCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E77AD80)
+#define RPG_GAMECORE_CHARACTERCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F629AB0)
+#define RPG_GAMECORE_CHARACTERCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6299A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterCameraConfig_TypeDefinitionIndex = 16666;
+	inline static constexpr unsigned int CharacterCameraConfig_TypeDefinitionIndex = 17101;
 
 	class CharacterCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

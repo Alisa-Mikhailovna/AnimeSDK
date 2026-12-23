@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFSVwithGP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGPFAFAHMLO_CTOR_OFFSET UNITYSDK_OFFSET(0xD63AC70)
-#define CGPFAFAHMLO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD63ACA0)
+#define CGPFAFAHMLO_CTOR_OFFSET UNITYSDK_OFFSET(0xE02DC00)
+#define CGPFAFAHMLO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE02DC30)
 
-inline static constexpr unsigned int CGPFAFAHMLO_TypeDefinitionIndex = 53662;
+inline static constexpr unsigned int CGPFAFAHMLO_TypeDefinitionIndex = 54790;
 
 	class CGPFAFAHMLO
 	{

@@ -6,17 +6,17 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define BJEKBEMLPCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C0E70)
-#define BJEKBEMLPCH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E9C0EA0)
-#define BJEKBEMLPCH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9C0E20)
+#define BJEKBEMLPCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8185C0)
+#define BJEKBEMLPCH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8185F0)
+#define BJEKBEMLPCH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F818570)
 
-inline static constexpr unsigned int BJEKBEMLPCH_TypeDefinitionIndex = 21326;
+inline static constexpr unsigned int BJEKBEMLPCH_TypeDefinitionIndex = 21973;
 
 	class BJEKBEMLPCH : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* NNGEIAMONGD; // 0x18
-		::RPG::GameCore::DynamicString* JPEOGNFHEGO; // 0x20
+		::RPG::GameCore::DynamicString* JPEOGNFHEGO; // 0x18
+		::RPG::GameCore::TargetEvaluator* NNGEIAMONGD; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BJEKBEMLPCH_CTOR_OFFSET))(this);

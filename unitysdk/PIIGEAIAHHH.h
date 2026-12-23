@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByContainBehaviorFlag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PIIGEAIAHHH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB91210)
-#define PIIGEAIAHHH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB91240)
+#define PIIGEAIAHHH_CTOR_OFFSET UNITYSDK_OFFSET(0xD3AE520)
+#define PIIGEAIAHHH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD3AE550)
 
-inline static constexpr unsigned int PIIGEAIAHHH_TypeDefinitionIndex = 55617;
+inline static constexpr unsigned int PIIGEAIAHHH_TypeDefinitionIndex = 56746;
 
 	class PIIGEAIAHHH
 	{

@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HFKMPIEIIOI_CCTOR_OFFSET UNITYSDK_OFFSET(0x16BCFFC0)
-#define HFKMPIEIIOI_CTOR_OFFSET UNITYSDK_OFFSET(0x16BCFFB0)
-#define HFKMPIEIIOI_OKCEBMECNGL_1_OFFSET UNITYSDK_OFFSET(0x16BCFEA0)
-#define HFKMPIEIIOI_OKCEBMECNGL_OFFSET UNITYSDK_OFFSET(0x16BCFD60)
-#define HFKMPIEIIOI_PKKGONHEFGN_OFFSET UNITYSDK_OFFSET(0x16BCFD50)
+#define HFKMPIEIIOI_CCTOR_OFFSET UNITYSDK_OFFSET(0x17743FA0)
+#define HFKMPIEIIOI_CTOR_OFFSET UNITYSDK_OFFSET(0x17743F90)
+#define HFKMPIEIIOI_OKCEBMECNGL_1_OFFSET UNITYSDK_OFFSET(0x17743E80)
+#define HFKMPIEIIOI_OKCEBMECNGL_OFFSET UNITYSDK_OFFSET(0x17743D40)
+#define HFKMPIEIIOI_PKKGONHEFGN_OFFSET UNITYSDK_OFFSET(0x17743D30)
 
-inline static constexpr unsigned int HFKMPIEIIOI_TypeDefinitionIndex = 62596;
+inline static constexpr unsigned int HFKMPIEIIOI_TypeDefinitionIndex = 63757;
 
 	class HFKMPIEIIOI : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_EOOMOFHGOBI()
 		{
-			return (::System::String**)UnitySDK::FromName("", "HFKMPIEIIOI")->GetStaticField(0x73880);
+			return (::System::String**)UnitySDK::FromName("", "HFKMPIEIIOI")->GetStaticField(0x77BF0);
 		}
 
 		// static const ::System::String* NGGKBANBKEO; // 0x0

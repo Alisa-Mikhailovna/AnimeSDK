@@ -5,12 +5,12 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define AHDJACCHDCE_CTOR_OFFSET UNITYSDK_OFFSET(0x102A70)
-#define AHDJACCHDCE_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x102A80)
-#define AHDJACCHDCE_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0xF860)
-#define AHDJACCHDCE_LOPMAMIJKDA_OFFSET UNITYSDK_OFFSET(0x102A90)
+#define AHDJACCHDCE_CTOR_OFFSET UNITYSDK_OFFSET(0x104110)
+#define AHDJACCHDCE_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x104120)
+#define AHDJACCHDCE_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x13080)
+#define AHDJACCHDCE_LOPMAMIJKDA_OFFSET UNITYSDK_OFFSET(0x104130)
 
-inline static constexpr unsigned int AHDJACCHDCE_TypeDefinitionIndex = 55937;
+inline static constexpr unsigned int AHDJACCHDCE_TypeDefinitionIndex = 57066;
 
 	struct alignas(8) AHDJACCHDCE
 	{

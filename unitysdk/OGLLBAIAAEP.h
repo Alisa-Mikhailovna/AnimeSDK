@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int OGLLBAIAAEP_TypeDefinitionIndex = 79842;
+inline static constexpr unsigned int OGLLBAIAAEP_TypeDefinitionIndex = 81423;
 
 	class OGLLBAIAAEP : public ::System::Object
 	{

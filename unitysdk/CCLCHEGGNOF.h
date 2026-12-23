@@ -3,9 +3,9 @@
 #include "unitysdk/HLHIKGINAHB.h"
 namespace RPG::GameCore { class ICharacterRowData; }
 
-#define CCLCHEGGNOF_CTOR_OFFSET UNITYSDK_OFFSET(0xD0B7C60)
+#define CCLCHEGGNOF_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD2230)
 
-inline static constexpr unsigned int CCLCHEGGNOF_TypeDefinitionIndex = 58892;
+inline static constexpr unsigned int CCLCHEGGNOF_TypeDefinitionIndex = 60023;
 
 	class CCLCHEGGNOF : public ::HLHIKGINAHB
 	{

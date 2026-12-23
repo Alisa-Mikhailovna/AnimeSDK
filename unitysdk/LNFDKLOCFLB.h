@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Camera; }
 
-#define LNFDKLOCFLB_HOGBJMPBIFA_OFFSET UNITYSDK_OFFSET(0xC03ABB0)
+#define LNFDKLOCFLB_HOGBJMPBIFA_OFFSET UNITYSDK_OFFSET(0xC7A8140)
 
-inline static constexpr unsigned int LNFDKLOCFLB_TypeDefinitionIndex = 71566;
+inline static constexpr unsigned int LNFDKLOCFLB_TypeDefinitionIndex = 72772;
 
 	class LNFDKLOCFLB : public ::System::Object
 	{

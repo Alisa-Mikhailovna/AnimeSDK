@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DefineTutorialDynamicValue; }
 namespace RPG::GameCore { class TutorialDynamicParamBase; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DEFINETUTORIALDYNAMICVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E80D140)
-#define RPG_GAMECORE_DEFINETUTORIALDYNAMICVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E80D150)
-#define RPG_GAMECORE_DEFINETUTORIALDYNAMICVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E80D110)
+#define RPG_GAMECORE_DEFINETUTORIALDYNAMICVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CCDE0)
+#define RPG_GAMECORE_DEFINETUTORIALDYNAMICVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6CCDF0)
+#define RPG_GAMECORE_DEFINETUTORIALDYNAMICVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6CCDB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DefineTutorialDynamicValue_TypeDefinitionIndex = 24841;
+	inline static constexpr unsigned int DefineTutorialDynamicValue_TypeDefinitionIndex = 25493;
 
 	class DefineTutorialDynamicValue : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByCheckWindowInSlot; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GDMCDPJMLKN_CTOR_OFFSET UNITYSDK_OFFSET(0x168DDA80)
-#define GDMCDPJMLKN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x168DDAB0)
+#define GDMCDPJMLKN_CTOR_OFFSET UNITYSDK_OFFSET(0x1742C370)
+#define GDMCDPJMLKN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1742C3A0)
 
-inline static constexpr unsigned int GDMCDPJMLKN_TypeDefinitionIndex = 53963;
+inline static constexpr unsigned int GDMCDPJMLKN_TypeDefinitionIndex = 55092;
 
 	class GDMCDPJMLKN
 	{

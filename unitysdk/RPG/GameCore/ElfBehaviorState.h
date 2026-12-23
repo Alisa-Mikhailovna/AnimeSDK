@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ElfBehaviorStateItem; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ELFBEHAVIORSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E871520)
-#define RPG_GAMECORE_ELFBEHAVIORSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E871420)
+#define RPG_GAMECORE_ELFBEHAVIORSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7063A0)
+#define RPG_GAMECORE_ELFBEHAVIORSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7062A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfBehaviorState_TypeDefinitionIndex = 18661;
+	inline static constexpr unsigned int ElfBehaviorState_TypeDefinitionIndex = 19281;
 
 	class ElfBehaviorState : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,17 +3,17 @@
 #include "unitysdk/System/Object.h"
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define HFALFOEAKOM_CCTOR_OFFSET UNITYSDK_OFFSET(0x16BABE10)
-#define HFALFOEAKOM_CTOR_OFFSET UNITYSDK_OFFSET(0x16BABE00)
+#define HFALFOEAKOM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1771CAA0)
+#define HFALFOEAKOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1771CA90)
 
-inline static constexpr unsigned int HFALFOEAKOM_TypeDefinitionIndex = 69505;
+inline static constexpr unsigned int HFALFOEAKOM_TypeDefinitionIndex = 70706;
 
 	class HFALFOEAKOM : public ::System::Object
 	{
 	public:
 		static ::System::Text::RegularExpressions::Regex** StaticGet_ONFNBJHEIBB()
 		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "HFALFOEAKOM")->GetStaticField(0x71540);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "HFALFOEAKOM")->GetStaticField(0x76860);
 		}
 
 		// static const ::System::String* EGGIIFLGBJO; // 0x0

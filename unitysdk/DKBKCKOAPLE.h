@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareAliveEnemyNumber; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DKBKCKOAPLE_CTOR_OFFSET UNITYSDK_OFFSET(0xFFD7D90)
-#define DKBKCKOAPLE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xFFD7DC0)
+#define DKBKCKOAPLE_CTOR_OFFSET UNITYSDK_OFFSET(0x11046670)
+#define DKBKCKOAPLE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x110466A0)
 
-inline static constexpr unsigned int DKBKCKOAPLE_TypeDefinitionIndex = 55677;
+inline static constexpr unsigned int DKBKCKOAPLE_TypeDefinitionIndex = 56806;
 
 	class DKBKCKOAPLE
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FullBody
 {
-	inline static constexpr unsigned int IKSolverLimb_BendModifier_TypeDefinitionIndex = 76414;
+	inline static constexpr unsigned int IKSolverLimb_BendModifier_TypeDefinitionIndex = 77658;
 
 	enum class IKSolverLimb_BendModifier : ::System::Int32
 	{

@@ -3,24 +3,24 @@
 #include "unitysdk/System/Object.h"
 namespace MessagePack { class IFormatterResolver; }
 
-#define MESSAGEPACK_UNITY_UNITYRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF0F90)
-#define MESSAGEPACK_UNITY_UNITYRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF0F80)
+#define MESSAGEPACK_UNITY_UNITYRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB0CAD0)
+#define MESSAGEPACK_UNITY_UNITYRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB0CAC0)
 
 namespace MessagePack::Unity
 {
-	inline static constexpr unsigned int UnityResolver_TypeDefinitionIndex = 10150;
+	inline static constexpr unsigned int UnityResolver_TypeDefinitionIndex = 10279;
 
 	class UnityResolver : public ::System::Object
 	{
 	public:
-		static ::MessagePack::IFormatterResolver** StaticGet_Instance()
-		{
-			return (::MessagePack::IFormatterResolver**)UnitySDK::FromName("MessagePack.Unity", "UnityResolver")->GetStaticField(0x750);
-		}
-
 		static ::MessagePack::IFormatterResolver** StaticGet_InstanceWithStandardResolver()
 		{
-			return (::MessagePack::IFormatterResolver**)UnitySDK::FromName("MessagePack.Unity", "UnityResolver")->GetStaticField(0x758);
+			return (::MessagePack::IFormatterResolver**)UnitySDK::FromName("MessagePack.Unity", "UnityResolver")->GetStaticField(0x780);
+		}
+
+		static ::MessagePack::IFormatterResolver** StaticGet_Instance()
+		{
+			return (::MessagePack::IFormatterResolver**)UnitySDK::FromName("MessagePack.Unity", "UnityResolver")->GetStaticField(0x788);
 		}
 
 		::System::Void _ctor()

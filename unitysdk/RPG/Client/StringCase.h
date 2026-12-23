@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StringCase_TypeDefinitionIndex = 36145;
+	inline static constexpr unsigned int StringCase_TypeDefinitionIndex = 36903;
 
 	enum class StringCase : ::System::Int32
 	{

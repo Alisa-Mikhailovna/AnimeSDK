@@ -3,10 +3,10 @@
 class ECLEGOCKEHD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PHHMHDKGOCP_CTOR_OFFSET UNITYSDK_OFFSET(0xCB70F70)
-#define PHHMHDKGOCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB70FA0)
+#define PHHMHDKGOCP_CTOR_OFFSET UNITYSDK_OFFSET(0xD38DF80)
+#define PHHMHDKGOCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD38DFB0)
 
-inline static constexpr unsigned int PHHMHDKGOCP_TypeDefinitionIndex = 53956;
+inline static constexpr unsigned int PHHMHDKGOCP_TypeDefinitionIndex = 55085;
 
 	class PHHMHDKGOCP
 	{

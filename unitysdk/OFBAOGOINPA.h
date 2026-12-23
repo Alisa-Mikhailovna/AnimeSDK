@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OFBAOGOINPA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E46AF90)
-#define OFBAOGOINPA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E46B590)
-#define OFBAOGOINPA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E46B100)
-#define OFBAOGOINPA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E46A9C0)
-#define OFBAOGOINPA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E46AC50)
-#define OFBAOGOINPA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E46B1A0)
-#define OFBAOGOINPA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E46B1F0)
-#define OFBAOGOINPA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E46AFD0)
-#define OFBAOGOINPA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E46ABF0)
-#define OFBAOGOINPA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E46ADC0)
-#define OFBAOGOINPA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E46B060)
-#define OFBAOGOINPA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E46A940)
+#define OFBAOGOINPA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F301EA0)
+#define OFBAOGOINPA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3024A0)
+#define OFBAOGOINPA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F302010)
+#define OFBAOGOINPA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F3018D0)
+#define OFBAOGOINPA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F301B60)
+#define OFBAOGOINPA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F3020B0)
+#define OFBAOGOINPA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F302100)
+#define OFBAOGOINPA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F301EE0)
+#define OFBAOGOINPA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F301B00)
+#define OFBAOGOINPA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F301CD0)
+#define OFBAOGOINPA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F301F70)
+#define OFBAOGOINPA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F301850)
 
-inline static constexpr unsigned int OFBAOGOINPA_TypeDefinitionIndex = 11094;
+inline static constexpr unsigned int OFBAOGOINPA_TypeDefinitionIndex = 11426;
 
 	class OFBAOGOINPA : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChenLingEnemyMaterialMapRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChenLingEnemyMaterialMapRow*>**)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0x4F4B0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0x4F370);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0x4F4B8);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0x4F378);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChenLingEnemyMaterialMapRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0x4F4C0);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0xFCF0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChenLingEnemyMaterialMapRow*>**)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0x4F380);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0xFCF1);
+			return (::System::Byte*)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0x11DD0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "OFBAOGOINPA")->GetStaticField(0x11DD1);
 		}
 
 		static ::System::Void _cctor()

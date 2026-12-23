@@ -9,14 +9,14 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PIHPLDBMJIL_GJNMEHNIJLD_1_OFFSET UNITYSDK_OFFSET(0x1E4FCEB0)
-#define PIHPLDBMJIL_GJNMEHNIJLD_2_OFFSET UNITYSDK_OFFSET(0x1E4E8F60)
-#define PIHPLDBMJIL_GJNMEHNIJLD_3_OFFSET UNITYSDK_OFFSET(0x1E4FD0E0)
-#define PIHPLDBMJIL_GJNMEHNIJLD_OFFSET UNITYSDK_OFFSET(0x1E4FCC80)
-#define PIHPLDBMJIL_HLFIGAFJGEC_OFFSET UNITYSDK_OFFSET(0x1E4FCAC0)
-#define PIHPLDBMJIL_LKGJFIMPCPD_OFFSET UNITYSDK_OFFSET(0x1E4D6050)
+#define PIHPLDBMJIL_GJNMEHNIJLD_1_OFFSET UNITYSDK_OFFSET(0x1F3957A0)
+#define PIHPLDBMJIL_GJNMEHNIJLD_2_OFFSET UNITYSDK_OFFSET(0x1F3819A0)
+#define PIHPLDBMJIL_GJNMEHNIJLD_3_OFFSET UNITYSDK_OFFSET(0x1F395960)
+#define PIHPLDBMJIL_GJNMEHNIJLD_OFFSET UNITYSDK_OFFSET(0x1F3955E0)
+#define PIHPLDBMJIL_HLFIGAFJGEC_OFFSET UNITYSDK_OFFSET(0x1F395420)
+#define PIHPLDBMJIL_LKGJFIMPCPD_OFFSET UNITYSDK_OFFSET(0x1F36CC10)
 
-inline static constexpr unsigned int PIHPLDBMJIL_TypeDefinitionIndex = 10844;
+inline static constexpr unsigned int PIHPLDBMJIL_TypeDefinitionIndex = 11134;
 
 	class PIHPLDBMJIL : public ::System::Object
 	{
@@ -26,29 +26,29 @@ inline static constexpr unsigned int PIHPLDBMJIL_TypeDefinitionIndex = 10844;
 			return ((::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>*(*)(::System::String*))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_HLFIGAFJGEC_OFFSET))(a1);
 		}
 
-		static ::System::Byte LKGJFIMPCPD(::System::String* a1, ::System::Action_1<::FCOEMCEDLNL*>* a2, ::System::Boolean a3, ::System::Boolean a4)
+		static ::System::Byte LKGJFIMPCPD(::System::String* a1, ::System::Action_1<::FCOEMCEDLNL*>* a2, ::System::Boolean a3)
 		{
-			return ((::System::Byte(*)(::System::String*, ::System::Action_1<::FCOEMCEDLNL*>*, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_LKGJFIMPCPD_OFFSET))(a1, a2, a3, a4);
+			return ((::System::Byte(*)(::System::String*, ::System::Action_1<::FCOEMCEDLNL*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_LKGJFIMPCPD_OFFSET))(a1, a2, a3);
 		}
 
-		static ::System::Void GJNMEHNIJLD(::System::Boolean a1, ::System::String* a2, ::System::Object* a3, ::System::Boolean a4)
+		static ::System::Void GJNMEHNIJLD(::System::Boolean a1, ::System::String* a2, ::System::Object* a3)
 		{
-			return ((::System::Void(*)(::System::Boolean, ::System::String*, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_GJNMEHNIJLD_OFFSET))(a1, a2, a3, a4);
+			return ((::System::Void(*)(::System::Boolean, ::System::String*, ::System::Object*))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_GJNMEHNIJLD_OFFSET))(a1, a2, a3);
 		}
 
-		static ::System::Void GJNMEHNIJLD_1(::System::Boolean a1, ::System::String* a2, ::System::Object* a3, ::System::Boolean a4)
+		static ::System::Void GJNMEHNIJLD_1(::System::Boolean a1, ::System::String* a2, ::System::Object* a3)
 		{
-			return ((::System::Void(*)(::System::Boolean, ::System::String*, ::System::Object*, ::System::Boolean))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_GJNMEHNIJLD_1_OFFSET))(a1, a2, a3, a4);
+			return ((::System::Void(*)(::System::Boolean, ::System::String*, ::System::Object*))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_GJNMEHNIJLD_1_OFFSET))(a1, a2, a3);
 		}
 
-		static ::System::Void GJNMEHNIJLD_2(::System::Boolean a1, ::System::String* a2, ::OFLIAAOJPJC* a3, ::System::Boolean a4)
+		static ::System::Void GJNMEHNIJLD_2(::System::Boolean a1, ::System::String* a2, ::OFLIAAOJPJC* a3)
 		{
-			return ((::System::Void(*)(::System::Boolean, ::System::String*, ::OFLIAAOJPJC*, ::System::Boolean))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_GJNMEHNIJLD_2_OFFSET))(a1, a2, a3, a4);
+			return ((::System::Void(*)(::System::Boolean, ::System::String*, ::OFLIAAOJPJC*))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_GJNMEHNIJLD_2_OFFSET))(a1, a2, a3);
 		}
 
-		static ::System::Void GJNMEHNIJLD_3(::System::Boolean a1, ::System::String* a2, ::POGMNKLPKGM* a3, ::System::Boolean a4)
+		static ::System::Void GJNMEHNIJLD_3(::System::Boolean a1, ::System::String* a2, ::POGMNKLPKGM* a3)
 		{
-			return ((::System::Void(*)(::System::Boolean, ::System::String*, ::POGMNKLPKGM*, ::System::Boolean))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_GJNMEHNIJLD_3_OFFSET))(a1, a2, a3, a4);
+			return ((::System::Void(*)(::System::Boolean, ::System::String*, ::POGMNKLPKGM*))((::PBYTE)hIl2Cpp + PIHPLDBMJIL_GJNMEHNIJLD_3_OFFSET))(a1, a2, a3);
 		}
 
 	};

@@ -9,19 +9,19 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DGMEMEIIMEE_CACDLKIPHHB_OFFSET UNITYSDK_OFFSET(0xF425B50)
-#define DGMEMEIIMEE_CCTOR_OFFSET UNITYSDK_OFFSET(0xF4268C0)
-#define DGMEMEIIMEE_EDCECJADAHE_OFFSET UNITYSDK_OFFSET(0xF426390)
-#define DGMEMEIIMEE_FODBNKINJEC_OFFSET UNITYSDK_OFFSET(0xF425D10)
+#define DGMEMEIIMEE_CACDLKIPHHB_OFFSET UNITYSDK_OFFSET(0x1036BC60)
+#define DGMEMEIIMEE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1036C9D0)
+#define DGMEMEIIMEE_EDCECJADAHE_OFFSET UNITYSDK_OFFSET(0x1036C4A0)
+#define DGMEMEIIMEE_FODBNKINJEC_OFFSET UNITYSDK_OFFSET(0x1036BE20)
 
-inline static constexpr unsigned int DGMEMEIIMEE_TypeDefinitionIndex = 61397;
+inline static constexpr unsigned int DGMEMEIIMEE_TypeDefinitionIndex = 62551;
 
 	class DGMEMEIIMEE : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>** StaticGet_JEBACNHEEPO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "DGMEMEIIMEE")->GetStaticField(0x4E200);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "DGMEMEIIMEE")->GetStaticField(0x25490);
 		}
 
 		static ::System::Void _cctor()

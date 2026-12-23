@@ -3,13 +3,13 @@
 #include "unitysdk/RPG/Client/TrackPhotoShotTargetResult.h"
 namespace RPG::GameCore { class TrackPhotoTrashCanConfigRow; }
 
-#define RPG_CLIENT_TRACKPHOTOSHOTPARAM_CREATE_OFFSET UNITYSDK_OFFSET(0xED21460)
-#define RPG_CLIENT_TRACKPHOTOSHOTPARAM_GET_EXTRASCORE_OFFSET UNITYSDK_OFFSET(0xFEE80)
-#define RPG_CLIENT_TRACKPHOTOSHOTPARAM_GET_SCORE_OFFSET UNITYSDK_OFFSET(0xFEE20)
+#define RPG_CLIENT_TRACKPHOTOSHOTPARAM_CREATE_OFFSET UNITYSDK_OFFSET(0xF719E30)
+#define RPG_CLIENT_TRACKPHOTOSHOTPARAM_GET_EXTRASCORE_OFFSET UNITYSDK_OFFSET(0x105850)
+#define RPG_CLIENT_TRACKPHOTOSHOTPARAM_GET_SCORE_OFFSET UNITYSDK_OFFSET(0x1057F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrackPhotoShotParam_TypeDefinitionIndex = 62301;
+	inline static constexpr unsigned int TrackPhotoShotParam_TypeDefinitionIndex = 63462;
 
 	struct alignas(8) TrackPhotoShotParam
 	{

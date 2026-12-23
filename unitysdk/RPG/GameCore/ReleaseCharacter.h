@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ReleaseCharacter; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RELEASECHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8FEB0)
-#define RPG_GAMECORE_RELEASECHARACTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB8FEC0)
-#define RPG_GAMECORE_RELEASECHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB8FE80)
+#define RPG_GAMECORE_RELEASECHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA67F20)
+#define RPG_GAMECORE_RELEASECHARACTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA67F30)
+#define RPG_GAMECORE_RELEASECHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA67EF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ReleaseCharacter_TypeDefinitionIndex = 21158;
+	inline static constexpr unsigned int ReleaseCharacter_TypeDefinitionIndex = 21805;
 
 	class ReleaseCharacter : public ::RPG::GameCore::TaskConfig
 	{

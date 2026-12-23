@@ -5,10 +5,10 @@
 namespace RPG::GameCore { class FiveDimEntryConfig; }
 namespace System { class String; }
 
-#define KOMIPKHNEII_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB76E0)
-#define KOMIPKHNEII_NOLLGGBACGD_OFFSET UNITYSDK_OFFSET(0x1DAB76A0)
+#define KOMIPKHNEII_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9078F0)
+#define KOMIPKHNEII_NOLLGGBACGD_OFFSET UNITYSDK_OFFSET(0x1E9078B0)
 
-inline static constexpr unsigned int KOMIPKHNEII_TypeDefinitionIndex = 44325;
+inline static constexpr unsigned int KOMIPKHNEII_TypeDefinitionIndex = 44983;
 
 	class KOMIPKHNEII : public ::System::Object
 	{

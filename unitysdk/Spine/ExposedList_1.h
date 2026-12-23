@@ -4,7 +4,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int ExposedList_1_TypeDefinitionIndex = 40599;
+	inline static constexpr unsigned int ExposedList_1_TypeDefinitionIndex = 41258;
 
 	template <typename T>
 	class ExposedList_1 : public ::System::Object

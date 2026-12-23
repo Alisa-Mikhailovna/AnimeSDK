@@ -7,20 +7,20 @@ class KKHNFGNFJFD;
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define KKHNFGNFJFD___C__DISPLAYCLASS82_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBD11B20)
-#define KKHNFGNFJFD___C__DISPLAYCLASS82_0__ONCASTERMODIFIERPREVIEWAFFECTTARGETS_B__0_OFFSET UNITYSDK_OFFSET(0xBD14DC0)
+#define KKHNFGNFJFD___C__DISPLAYCLASS82_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC412740)
+#define KKHNFGNFJFD___C__DISPLAYCLASS82_0__ONCASTERMODIFIERPREVIEWAFFECTTARGETS_B__0_OFFSET UNITYSDK_OFFSET(0xC415AD0)
 
-inline static constexpr unsigned int KKHNFGNFJFD___c__DisplayClass82_0_TypeDefinitionIndex = 73283;
+inline static constexpr unsigned int KKHNFGNFJFD___c__DisplayClass82_0_TypeDefinitionIndex = 74494;
 
 	class KKHNFGNFJFD___c__DisplayClass82_0 : public ::System::Object
 	{
 	public:
-		::KKHNFGNFJFD* __4__this; // 0x10
-		::RPG::GameCore::GameEntity* curActionEntity; // 0x18
-		::GEDMHFPPBHN* curBarItem; // 0x20
-		::RPG::GameCore::GameEntity* pCaster; // 0x28
-		::System::Int32 priority; // 0x30
-		::RPG::GameCore::SkillType skillType; // 0x34
+		::GEDMHFPPBHN* curBarItem; // 0x10
+		::RPG::GameCore::GameEntity* pCaster; // 0x18
+		::KKHNFGNFJFD* __4__this; // 0x20
+		::RPG::GameCore::GameEntity* curActionEntity; // 0x28
+		::RPG::GameCore::SkillType skillType; // 0x30
+		::System::Int32 priority; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KKHNFGNFJFD___C__DISPLAYCLASS82_0_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsFakeSkillBySlot; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NKGCDFFAEPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC517A70)
-#define NKGCDFFAEPJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC517AA0)
+#define NKGCDFFAEPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC6350)
+#define NKGCDFFAEPJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCCC6380)
 
-inline static constexpr unsigned int NKGCDFFAEPJ_TypeDefinitionIndex = 55823;
+inline static constexpr unsigned int NKGCDFFAEPJ_TypeDefinitionIndex = 56952;
 
 	class NKGCDFFAEPJ
 	{

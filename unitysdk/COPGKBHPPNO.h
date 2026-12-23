@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define COPGKBHPPNO_CTOR_OFFSET UNITYSDK_OFFSET(0xE613510)
+#define COPGKBHPPNO_CTOR_OFFSET UNITYSDK_OFFSET(0xF2F5920)
 
-inline static constexpr unsigned int COPGKBHPPNO_TypeDefinitionIndex = 75788;
+inline static constexpr unsigned int COPGKBHPPNO_TypeDefinitionIndex = 77019;
 
 	class COPGKBHPPNO : public ::System::Attribute
 	{

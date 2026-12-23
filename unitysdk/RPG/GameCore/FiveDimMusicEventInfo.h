@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimMusicEventInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMMUSICEVENTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DA480)
-#define RPG_GAMECORE_FIVEDIMMUSICEVENTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DA2E0)
+#define RPG_GAMECORE_FIVEDIMMUSICEVENTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F76F2F0)
+#define RPG_GAMECORE_FIVEDIMMUSICEVENTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F76F150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimMusicEventInfo_TypeDefinitionIndex = 18978;
+	inline static constexpr unsigned int FiveDimMusicEventInfo_TypeDefinitionIndex = 19598;
 
 	class FiveDimMusicEventInfo : public ::RPG::GameCore::JsonConfig
 	{

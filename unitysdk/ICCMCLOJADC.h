@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyAdventureCharacterCollider; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ICCMCLOJADC_CTOR_OFFSET UNITYSDK_OFFSET(0x16DF7910)
-#define ICCMCLOJADC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DF7940)
+#define ICCMCLOJADC_CTOR_OFFSET UNITYSDK_OFFSET(0x1793BA60)
+#define ICCMCLOJADC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1793BA90)
 
-inline static constexpr unsigned int ICCMCLOJADC_TypeDefinitionIndex = 57082;
+inline static constexpr unsigned int ICCMCLOJADC_TypeDefinitionIndex = 58212;
 
 	class ICCMCLOJADC
 	{

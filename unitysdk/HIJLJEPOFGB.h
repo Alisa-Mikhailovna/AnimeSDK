@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetupCustomTaskTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HIJLJEPOFGB_CTOR_OFFSET UNITYSDK_OFFSET(0x16C3AC60)
-#define HIJLJEPOFGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C3AC90)
+#define HIJLJEPOFGB_CTOR_OFFSET UNITYSDK_OFFSET(0x177B5190)
+#define HIJLJEPOFGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177B51C0)
 
-inline static constexpr unsigned int HIJLJEPOFGB_TypeDefinitionIndex = 53613;
+inline static constexpr unsigned int HIJLJEPOFGB_TypeDefinitionIndex = 54726;
 
 	class HIJLJEPOFGB
 	{

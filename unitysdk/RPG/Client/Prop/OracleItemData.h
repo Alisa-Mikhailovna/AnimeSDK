@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/Prop/OracleItemColor.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PROP_ORACLEITEMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE7ACAE0)
+#define RPG_CLIENT_PROP_ORACLEITEMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF162220)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OracleItemData_TypeDefinitionIndex = 81466;
+	inline static constexpr unsigned int OracleItemData_TypeDefinitionIndex = 83371;
 
 	class OracleItemData : public ::System::Object
 	{

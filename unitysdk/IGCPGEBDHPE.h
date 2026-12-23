@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define IGCPGEBDHPE_CTOR_OFFSET UNITYSDK_OFFSET(0x173B1940)
+#define IGCPGEBDHPE_CTOR_OFFSET UNITYSDK_OFFSET(0xBD62190)
 
-inline static constexpr unsigned int IGCPGEBDHPE_TypeDefinitionIndex = 57579;
+inline static constexpr unsigned int IGCPGEBDHPE_TypeDefinitionIndex = 58710;
 
 	class IGCPGEBDHPE : public ::System::Object
 	{

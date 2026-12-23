@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class DBNPGNPNJFE;
 
-#define HFAKEDNDJAH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC8C000)
+#define HFAKEDNDJAH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFCFD0)
 
-inline static constexpr unsigned int HFAKEDNDJAH_TypeDefinitionIndex = 43002;
+inline static constexpr unsigned int HFAKEDNDJAH_TypeDefinitionIndex = 43648;
 
 	class HFAKEDNDJAH : public ::System::Object
 	{

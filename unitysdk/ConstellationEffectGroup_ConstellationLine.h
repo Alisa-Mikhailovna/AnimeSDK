@@ -4,9 +4,9 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Gradient; }
 
-#define CONSTELLATIONEFFECTGROUP_CONSTELLATIONLINE_CTOR_OFFSET UNITYSDK_OFFSET(0xE916AB0)
+#define CONSTELLATIONEFFECTGROUP_CONSTELLATIONLINE_CTOR_OFFSET UNITYSDK_OFFSET(0xF59E210)
 
-inline static constexpr unsigned int ConstellationEffectGroup_ConstellationLine_TypeDefinitionIndex = 48358;
+inline static constexpr unsigned int ConstellationEffectGroup_ConstellationLine_TypeDefinitionIndex = 49204;
 
 	class ConstellationEffectGroup_ConstellationLine : public ::System::Object
 	{

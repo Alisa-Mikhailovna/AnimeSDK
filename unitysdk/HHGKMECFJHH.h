@@ -4,16 +4,16 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_SetConfirmDiceCountToModifierMap; }
 
-#define HHGKMECFJHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E88C0)
-#define HHGKMECFJHH_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D7E88D0)
+#define HHGKMECFJHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62B8F0)
+#define HHGKMECFJHH_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E62B900)
 
-inline static constexpr unsigned int HHGKMECFJHH_TypeDefinitionIndex = 37228;
+inline static constexpr unsigned int HHGKMECFJHH_TypeDefinitionIndex = 37888;
 
 	class HHGKMECFJHH : public ::AJBKGPOEBFG
 	{
 	public:
-		::EHMBINMCDGN* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::DiceCombatTaskConfig_SetConfirmDiceCountToModifierMap* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::DiceCombatTaskConfig_SetConfirmDiceCountToModifierMap* IGHAHBNLIJA; // 0x18
+		::EHMBINMCDGN* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::DiceCombatTaskConfig_SetConfirmDiceCountToModifierMap* a1, ::EHMBINMCDGN* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatTaskConfig_SetConfirmDiceCountToModifierMap*, ::EHMBINMCDGN*))((::PBYTE)hIl2Cpp + HHGKMECFJHH_CTOR_OFFSET))(this, a1, a2);

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define EIHFPMIDMGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF5D120)
+#define EIHFPMIDMGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDD8100)
 
-inline static constexpr unsigned int EIHFPMIDMGP_TypeDefinitionIndex = 25505;
+inline static constexpr unsigned int EIHFPMIDMGP_TypeDefinitionIndex = 26163;
 
 	class EIHFPMIDMGP : public ::System::Attribute
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RotateRubikCube; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDJDDLIKIAD_CTOR_OFFSET UNITYSDK_OFFSET(0x140DE140)
-#define EDJDDLIKIAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140DE170)
+#define EDJDDLIKIAD_CTOR_OFFSET UNITYSDK_OFFSET(0x15D09A90)
+#define EDJDDLIKIAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15D09AC0)
 
-inline static constexpr unsigned int EDJDDLIKIAD_TypeDefinitionIndex = 59765;
+inline static constexpr unsigned int EDJDDLIKIAD_TypeDefinitionIndex = 60899;
 
 	class EDJDDLIKIAD
 	{

@@ -3,14 +3,14 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-inline static constexpr unsigned int GDEDACIDEMA___O_TypeDefinitionIndex = 59339;
+inline static constexpr unsigned int GDEDACIDEMA___O_TypeDefinitionIndex = 60473;
 
 	class GDEDACIDEMA___O : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet__0____OnUIExit()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5F220);
+			return (::System::Action**)UnitySDK::FromName("", "<>O")->GetStaticField(0x55500);
 		}
 
 	};

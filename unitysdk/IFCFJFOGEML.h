@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define IFCFJFOGEML_CTOR_OFFSET UNITYSDK_OFFSET(0x16E78420)
+#define IFCFJFOGEML_CTOR_OFFSET UNITYSDK_OFFSET(0x17A059F0)
 
-inline static constexpr unsigned int IFCFJFOGEML_TypeDefinitionIndex = 49285;
+inline static constexpr unsigned int IFCFJFOGEML_TypeDefinitionIndex = 50145;
 
 	class IFCFJFOGEML : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelStatusType_TypeDefinitionIndex = 16144;
+	inline static constexpr unsigned int ChimeraDuelStatusType_TypeDefinitionIndex = 16514;
 
 	enum class ChimeraDuelStatusType : ::System::Int32
 	{

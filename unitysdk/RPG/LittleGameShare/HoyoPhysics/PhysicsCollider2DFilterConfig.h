@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_PHYSICSCOLLIDER2DFILTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F8450)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_PHYSICSCOLLIDER2DFILTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83C3B0)
 
 namespace RPG::LittleGameShare::HoyoPhysics
 {
-	inline static constexpr unsigned int PhysicsCollider2DFilterConfig_TypeDefinitionIndex = 37494;
+	inline static constexpr unsigned int PhysicsCollider2DFilterConfig_TypeDefinitionIndex = 38154;
 
 	class PhysicsCollider2DFilterConfig : public ::System::Object
 	{

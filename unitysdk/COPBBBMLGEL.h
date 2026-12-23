@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int COPBBBMLGEL_TypeDefinitionIndex = 61894;
+inline static constexpr unsigned int COPBBBMLGEL_TypeDefinitionIndex = 63051;
 
 	class COPBBBMLGEL
 	{

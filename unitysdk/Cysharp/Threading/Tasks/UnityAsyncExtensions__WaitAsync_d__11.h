@@ -7,23 +7,22 @@
 #include "unitysdk/Unity/Jobs/JobHandle.h"
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define CYSHARP_THREADING_TASKS_UNITYASYNCEXTENSIONS__WAITASYNC_D__11_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x3EAE680)
+#define CYSHARP_THREADING_TASKS_UNITYASYNCEXTENSIONS__WAITASYNC_D__11_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x3EFD3C0)
 #define CYSHARP_THREADING_TASKS_UNITYASYNCEXTENSIONS__WAITASYNC_D__11_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x10B0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UnityAsyncExtensions__WaitAsync_d__11_TypeDefinitionIndex = 39400;
+	inline static constexpr unsigned int UnityAsyncExtensions__WaitAsync_d__11_TypeDefinitionIndex = 40059;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11>
 	struct alignas(4) UnityAsyncExtensions__WaitAsync_d__11
 	{
 		::System::Threading::CancellationToken cancellationToken; // 0x10
 		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x18
-		::Cysharp::Threading::Tasks::YieldAwaitable_Awaiter __u__1; // 0x28
-		::Cysharp::Threading::Tasks::PlayerLoopTiming waitTiming; // 0x2C
-		::System::Int32 __1__state; // 0x30
+		::Cysharp::Threading::Tasks::PlayerLoopTiming waitTiming; // 0x28
 		::System::Byte _padding0[0x4];
-		::Unity::Jobs::JobHandle jobHandle; // 0x38
+		::Unity::Jobs::JobHandle jobHandle; // 0x30
+		::Cysharp::Threading::Tasks::YieldAwaitable_Awaiter __u__1; // 0x40
+		::System::Int32 __1__state; // 0x44
 		::System::Void MoveNext()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CYSHARP_THREADING_TASKS_UNITYASYNCEXTENSIONS__WAITASYNC_D__11_MOVENEXT_OFFSET))(this);

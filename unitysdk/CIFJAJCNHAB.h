@@ -3,10 +3,10 @@
 class FMJLHIPCIPJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CIFJAJCNHAB_CTOR_OFFSET UNITYSDK_OFFSET(0xD8DBD00)
-#define CIFJAJCNHAB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD8DBD30)
+#define CIFJAJCNHAB_CTOR_OFFSET UNITYSDK_OFFSET(0xE2CE1B0)
+#define CIFJAJCNHAB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE2CE1E0)
 
-inline static constexpr unsigned int CIFJAJCNHAB_TypeDefinitionIndex = 56216;
+inline static constexpr unsigned int CIFJAJCNHAB_TypeDefinitionIndex = 57345;
 
 	class CIFJAJCNHAB
 	{

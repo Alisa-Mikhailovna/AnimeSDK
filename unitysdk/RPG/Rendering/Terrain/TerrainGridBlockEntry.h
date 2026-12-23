@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::Rendering::Terrain
 {
-	inline static constexpr unsigned int TerrainGridBlockEntry_TypeDefinitionIndex = 52885;
+	inline static constexpr unsigned int TerrainGridBlockEntry_TypeDefinitionIndex = 53997;
 
 	struct alignas(8) TerrainGridBlockEntry
 	{

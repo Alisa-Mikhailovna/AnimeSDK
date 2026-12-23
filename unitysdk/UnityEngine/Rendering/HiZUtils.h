@@ -2,9 +2,8 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_HIZUTILS_SETOCBUFFERCOUNT_OFFSET UNITYSDK_OFFSET(0x206D4DD0)
-#define UNITYENGINE_RENDERING_HIZUTILS_SETOCBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x206D4DE0)
-#define UNITYENGINE_RENDERING_HIZUTILS_SETPARTIALREADBACK_OFFSET UNITYSDK_OFFSET(0x206D4DF0)
+#define UNITYENGINE_RENDERING_HIZUTILS_SETOCBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x215CB480)
+#define UNITYENGINE_RENDERING_HIZUTILS_SETPARTIALREADBACK_OFFSET UNITYSDK_OFFSET(0x215CB490)
 
 namespace UnityEngine::Rendering
 {
@@ -13,11 +12,6 @@ namespace UnityEngine::Rendering
 	class HiZUtils : public ::System::Object
 	{
 	public:
-		static ::System::Boolean SetOCBufferCount(::System::Int32 a1)
-		{
-			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_HIZUTILS_SETOCBUFFERCOUNT_OFFSET))(a1);
-		}
-
 		static ::System::Void SetOCBufferSize(::System::Int32 a1, ::System::Int32 a2)
 		{
 			return ((::System::Void(*)(::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_HIZUTILS_SETOCBUFFERSIZE_OFFSET))(a1, a2);

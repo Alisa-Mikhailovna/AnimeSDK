@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MESSAGEPACK_IGNOREMEMBERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCE9EC0)
+#define MESSAGEPACK_IGNOREMEMBERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB05A00)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int IgnoreMemberAttribute_TypeDefinitionIndex = 6175;
+	inline static constexpr unsigned int IgnoreMemberAttribute_TypeDefinitionIndex = 6188;
 
 	class IgnoreMemberAttribute : public ::System::Attribute
 	{

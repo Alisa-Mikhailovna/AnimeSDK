@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_Task_TaskStatus_TypeDefinitionIndex = 41575;
+	inline static constexpr unsigned int HEU_Task_TaskStatus_TypeDefinitionIndex = 42233;
 
 	enum class HEU_Task_TaskStatus : ::System::Int32
 	{

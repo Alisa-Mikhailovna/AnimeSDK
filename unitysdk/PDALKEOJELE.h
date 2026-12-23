@@ -5,23 +5,23 @@ class FCOEMCEDLNL;
 class PDALKEOJELE;
 namespace System { class String; }
 
-#define PDALKEOJELE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4D7D00)
-#define PDALKEOJELE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4D7930)
+#define PDALKEOJELE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3703E0)
+#define PDALKEOJELE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F370010)
 
-inline static constexpr unsigned int PDALKEOJELE_TypeDefinitionIndex = 20457;
+inline static constexpr unsigned int PDALKEOJELE_TypeDefinitionIndex = 21104;
 
 	class PDALKEOJELE : public ::RPG::GameCore::JsonConfig
 	{
 	public:
 		::Il2CppArray<::System::String*>* KKAAENBGDKI; // 0x10
-		::System::Single NAPCGLPKPGN; // 0x18
-		::System::Single OKIJCIDLMDD; // 0x1C
-		::System::Single IDCIEMGLMDP; // 0x20
-		::System::Single NIGKPPNPBOA; // 0x24
-		::System::Single IDHLPHBPOBK; // 0x28
-		::System::Single MKIEEKHILOI; // 0x2C
-		::System::Boolean LPBOONOCHMD; // 0x30
-		::System::Boolean OGCDIADPCGJ; // 0x31
+		::System::Single MKIEEKHILOI; // 0x18
+		::System::Single NAPCGLPKPGN; // 0x1C
+		::System::Single NIGKPPNPBOA; // 0x20
+		::System::Single IDCIEMGLMDP; // 0x24
+		::System::Single OKIJCIDLMDD; // 0x28
+		::System::Single IDHLPHBPOBK; // 0x2C
+		::System::Boolean OGCDIADPCGJ; // 0x30
+		::System::Boolean LPBOONOCHMD; // 0x31
 		::System::Byte _padding0[0x2];
 		::System::Single CLIBJAPJEFI; // 0x34
 		::System::Void _ctor()

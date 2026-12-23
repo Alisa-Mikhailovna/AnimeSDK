@@ -6,11 +6,11 @@ namespace RPG::GameCore { class RtTargetMapEmptyGridNearby; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CNAAFFOBOJE_CTOR_OFFSET UNITYSDK_OFFSET(0xE386CF0)
-#define CNAAFFOBOJE_EBIDFEGMEAO_OFFSET UNITYSDK_OFFSET(0xE387790)
-#define CNAAFFOBOJE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xE386D10)
+#define CNAAFFOBOJE_CTOR_OFFSET UNITYSDK_OFFSET(0xEFE6970)
+#define CNAAFFOBOJE_EBIDFEGMEAO_OFFSET UNITYSDK_OFFSET(0xEFE7410)
+#define CNAAFFOBOJE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xEFE6990)
 
-inline static constexpr unsigned int CNAAFFOBOJE_TypeDefinitionIndex = 54975;
+inline static constexpr unsigned int CNAAFFOBOJE_TypeDefinitionIndex = 56104;
 
 	class CNAAFFOBOJE
 	{

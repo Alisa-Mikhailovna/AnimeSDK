@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertTimePhase_TypeDefinitionIndex = 80123;
+	inline static constexpr unsigned int ComicDessertTimePhase_TypeDefinitionIndex = 81704;
 
 	enum class ComicDessertTimePhase : ::System::Int32
 	{

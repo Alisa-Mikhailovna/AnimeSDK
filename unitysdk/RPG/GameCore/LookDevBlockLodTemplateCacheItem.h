@@ -6,12 +6,12 @@ namespace RPG::GameCore { class LookDevBlockLodTemplateCacheItem; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_LOOKDEVBLOCKLODTEMPLATECACHEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA37280)
-#define RPG_GAMECORE_LOOKDEVBLOCKLODTEMPLATECACHEITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA37190)
+#define RPG_GAMECORE_LOOKDEVBLOCKLODTEMPLATECACHEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E1790)
+#define RPG_GAMECORE_LOOKDEVBLOCKLODTEMPLATECACHEITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E16A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LookDevBlockLodTemplateCacheItem_TypeDefinitionIndex = 19398;
+	inline static constexpr unsigned int LookDevBlockLodTemplateCacheItem_TypeDefinitionIndex = 20025;
 
 	class LookDevBlockLodTemplateCacheItem : public ::RPG::GameCore::JsonConfig
 	{

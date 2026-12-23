@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareBaseTypeCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EKKBGEEBILA_CTOR_OFFSET UNITYSDK_OFFSET(0x16454D90)
-#define EKKBGEEBILA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16454DC0)
+#define EKKBGEEBILA_CTOR_OFFSET UNITYSDK_OFFSET(0x16F17CC0)
+#define EKKBGEEBILA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F17CF0)
 
-inline static constexpr unsigned int EKKBGEEBILA_TypeDefinitionIndex = 56596;
+inline static constexpr unsigned int EKKBGEEBILA_TypeDefinitionIndex = 57725;
 
 	class EKKBGEEBILA
 	{

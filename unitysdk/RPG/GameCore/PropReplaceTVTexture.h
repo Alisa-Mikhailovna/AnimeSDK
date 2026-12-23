@@ -7,13 +7,13 @@ namespace RPG::GameCore { class PropReplaceTVTexture; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPREPLACETVTEXTURE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB6B4C0)
-#define RPG_GAMECORE_PROPREPLACETVTEXTURE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB6B510)
-#define RPG_GAMECORE_PROPREPLACETVTEXTURE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB6B450)
+#define RPG_GAMECORE_PROPREPLACETVTEXTURE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA43220)
+#define RPG_GAMECORE_PROPREPLACETVTEXTURE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA43270)
+#define RPG_GAMECORE_PROPREPLACETVTEXTURE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA431B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropReplaceTVTexture_TypeDefinitionIndex = 22477;
+	inline static constexpr unsigned int PropReplaceTVTexture_TypeDefinitionIndex = 23124;
 
 	class PropReplaceTVTexture : public ::RPG::GameCore::TaskConfig
 	{

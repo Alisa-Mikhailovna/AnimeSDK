@@ -4,18 +4,18 @@
 class ALLNMAAOELO;
 namespace System { class Object; }
 
-#define ALLNMAAOELO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7CCFD0)
-#define ALLNMAAOELO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CD010)
-#define ALLNMAAOELO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7CD020)
+#define ALLNMAAOELO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206935C0)
+#define ALLNMAAOELO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20693600)
+#define ALLNMAAOELO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20693610)
 
-inline static constexpr unsigned int ALLNMAAOELO___c_TypeDefinitionIndex = 28816;
+inline static constexpr unsigned int ALLNMAAOELO___c_TypeDefinitionIndex = 29576;
 
 	class ALLNMAAOELO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E3E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F150);
 		}
 
 		static ::System::Void _cctor()

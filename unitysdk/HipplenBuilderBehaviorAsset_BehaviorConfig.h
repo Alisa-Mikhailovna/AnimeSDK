@@ -6,9 +6,9 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HIPPLENBUILDERBEHAVIORASSET_BEHAVIORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D87600)
+#define HIPPLENBUILDERBEHAVIORASSET_BEHAVIORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x178C99D0)
 
-inline static constexpr unsigned int HipplenBuilderBehaviorAsset_BehaviorConfig_TypeDefinitionIndex = 48252;
+inline static constexpr unsigned int HipplenBuilderBehaviorAsset_BehaviorConfig_TypeDefinitionIndex = 49098;
 
 	class HipplenBuilderBehaviorAsset_BehaviorConfig : public ::System::Object
 	{

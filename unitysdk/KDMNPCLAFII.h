@@ -6,22 +6,21 @@
 namespace RPG::GameCore { class EntityPosAdaptionConfig; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define KDMNPCLAFII_CONHCMOGADH_OFFSET UNITYSDK_OFFSET(0xBBF1FA0)
-#define KDMNPCLAFII_CTOR_OFFSET UNITYSDK_OFFSET(0xBBF1FB0)
-#define KDMNPCLAFII_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBBF1C10)
-#define KDMNPCLAFII_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBBF1AD0)
+#define KDMNPCLAFII_CONHCMOGADH_OFFSET UNITYSDK_OFFSET(0xC2D9990)
+#define KDMNPCLAFII_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D99A0)
+#define KDMNPCLAFII_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC2D9600)
+#define KDMNPCLAFII_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC2D94C0)
 
-inline static constexpr unsigned int KDMNPCLAFII_TypeDefinitionIndex = 59849;
+inline static constexpr unsigned int KDMNPCLAFII_TypeDefinitionIndex = 60983;
 
 	class KDMNPCLAFII : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::EntityPosAdaptionConfig* PFPMMIEEOMI; // 0x10
-		::RPG::GameCore::GameEntity* JOIPPIKNILC; // 0x18
-		::System::Single NMCJLENIEFC; // 0x20
-		::System::Boolean LFJHKGPGMKN; // 0x24
-		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector3 OANHAILGOIG; // 0x28
+		::RPG::GameCore::GameEntity* JOIPPIKNILC; // 0x10
+		::RPG::GameCore::EntityPosAdaptionConfig* PFPMMIEEOMI; // 0x18
+		::UnityEngine::Vector3 OANHAILGOIG; // 0x20
+		::System::Single NMCJLENIEFC; // 0x2C
+		::System::Boolean LFJHKGPGMKN; // 0x30
 		// static const ::System::Object ACJCPLPFJKI; // 0x0
 		::System::Void _ctor()
 		{

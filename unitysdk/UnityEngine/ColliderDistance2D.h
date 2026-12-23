@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ColliderDistance2D_TypeDefinitionIndex = 5815;
+	inline static constexpr unsigned int ColliderDistance2D_TypeDefinitionIndex = 5828;
 
 	struct alignas(4) ColliderDistance2D
 	{

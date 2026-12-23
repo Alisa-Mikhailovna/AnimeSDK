@@ -8,18 +8,18 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HLJHGONOFIH_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB83E0)
-#define HLJHGONOFIH_LEEPJIGMNDK_OFFSET UNITYSDK_OFFSET(0x16CBC150)
-#define HLJHGONOFIH_NODPBIKOJCF_OFFSET UNITYSDK_OFFSET(0x16CBBAB0)
-#define HLJHGONOFIH_OCABBBNJKLD_OFFSET UNITYSDK_OFFSET(0x16CBBB70)
+#define HLJHGONOFIH_CTOR_OFFSET UNITYSDK_OFFSET(0x178356E0)
+#define HLJHGONOFIH_LEEPJIGMNDK_OFFSET UNITYSDK_OFFSET(0x17839650)
+#define HLJHGONOFIH_NODPBIKOJCF_OFFSET UNITYSDK_OFFSET(0x17838FB0)
+#define HLJHGONOFIH_OCABBBNJKLD_OFFSET UNITYSDK_OFFSET(0x17839070)
 
-inline static constexpr unsigned int HLJHGONOFIH_TypeDefinitionIndex = 80375;
+inline static constexpr unsigned int HLJHGONOFIH_TypeDefinitionIndex = 81956;
 
 	class HLJHGONOFIH : public ::OCFMCBFNLND
 	{
 	public:
-		::KAKADGHNMFK* GDCCJFKJGPD; // 0x30
-		::OMFDCMJIAHG* LJCOKIPHCCN; // 0x38
+		::OMFDCMJIAHG* LJCOKIPHCCN; // 0x30
+		::KAKADGHNMFK* GDCCJFKJGPD; // 0x38
 		::System::Void _ctor(::KAKADGHNMFK* a1, ::OMFDCMJIAHG* a2, ::HAJDFCHFBGN* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::KAKADGHNMFK*, ::OMFDCMJIAHG*, ::HAJDFCHFBGN*))((::PBYTE)hIl2Cpp + HLJHGONOFIH_CTOR_OFFSET))(this, a1, a2, a3);

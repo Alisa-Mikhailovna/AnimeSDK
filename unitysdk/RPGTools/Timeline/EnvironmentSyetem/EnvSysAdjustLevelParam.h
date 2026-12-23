@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPGTOOLS_TIMELINE_ENVIRONMENTSYETEM_ENVSYSADJUSTLEVELPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x104D00)
+#define RPGTOOLS_TIMELINE_ENVIRONMENTSYETEM_ENVSYSADJUSTLEVELPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x10AC40)
 
 namespace RPGTools::Timeline::EnvironmentSyetem
 {
-	inline static constexpr unsigned int EnvSysAdjustLevelParam_TypeDefinitionIndex = 49674;
+	inline static constexpr unsigned int EnvSysAdjustLevelParam_TypeDefinitionIndex = 50536;
 
 	struct alignas(4) EnvSysAdjustLevelParam
 	{

@@ -12,19 +12,19 @@ namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_APPLY_OFFSET UNITYSDK_OFFSET(0x1654B850)
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1654CF90)
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1654CF50)
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_INIT_OFFSET UNITYSDK_OFFSET(0x1654C4B0)
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_ONFADINGBEGIN_OFFSET UNITYSDK_OFFSET(0x1654AF30)
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_ONFADINGEND_OFFSET UNITYSDK_OFFSET(0x1654AFF0)
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_ONFADING_OFFSET UNITYSDK_OFFSET(0x1654AE50)
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_RELEASE_OFFSET UNITYSDK_OFFSET(0x1654C420)
-#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_TICK_OFFSET UNITYSDK_OFFSET(0x1654B0B0)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_APPLY_OFFSET UNITYSDK_OFFSET(0x17025460)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_CCTOR_OFFSET UNITYSDK_OFFSET(0x17026BA0)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_CTOR_OFFSET UNITYSDK_OFFSET(0x17026B60)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_INIT_OFFSET UNITYSDK_OFFSET(0x170260C0)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_ONFADINGBEGIN_OFFSET UNITYSDK_OFFSET(0x17024B40)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_ONFADINGEND_OFFSET UNITYSDK_OFFSET(0x17024C00)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_ONFADING_OFFSET UNITYSDK_OFFSET(0x17024A60)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_RELEASE_OFFSET UNITYSDK_OFFSET(0x17026030)
+#define ENVIROMENTSYSTEMV2SPACE_ES_GPUPARTICLECOMPONENT_TICK_OFFSET UNITYSDK_OFFSET(0x17024CC0)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int ES_GPUParticleComponent_TypeDefinitionIndex = 50377;
+	inline static constexpr unsigned int ES_GPUParticleComponent_TypeDefinitionIndex = 51234;
 
 	class ES_GPUParticleComponent : public ::EnviromentSystemV2Space::PrefabPropertyComponent
 	{
@@ -51,109 +51,109 @@ namespace EnviromentSystemV2Space
 		::System::Boolean DOFJLCMOJML; // 0xA8
 		::System::Byte _padding3[0x7];
 		::System::Collections::Generic::List_1<::UnityEngine::Material*>* JMHEKAAEOPB; // 0xB0
-		static ::System::Int32* StaticGet_KLBOPOKAPNL()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD260);
-		}
-
-		static ::System::Int32* StaticGet_DOFHONMAMLA()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD264);
-		}
-
-		static ::System::Int32* StaticGet_LECMCDEBBHA()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD268);
-		}
-
 		static ::System::Int32* StaticGet_EHKJHMDOOOC()
 		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD26C);
-		}
-
-		static ::System::Int32* StaticGet_AHELBELLIDM()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD270);
-		}
-
-		static ::System::Int32* StaticGet_CHDFDHFNOBE()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD274);
-		}
-
-		static ::System::Int32* StaticGet_MLDDPJFBOBL()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD278);
-		}
-
-		static ::System::Int32* StaticGet_HGBAIEPJAGF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD27C);
-		}
-
-		static ::System::Int32* StaticGet_IsTransitionTargetID()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD280);
-		}
-
-		static ::System::Int32* StaticGet_JCKILNLNDJO()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD284);
-		}
-
-		static ::System::Int32* StaticGet_PIGBKOJJDAI()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD288);
-		}
-
-		static ::System::Int32* StaticGet_JOIHPCGIGCN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD28C);
-		}
-
-		static ::System::Int32* StaticGet_DKCAJJGMLAP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD290);
-		}
-
-		static ::System::Int32* StaticGet_PLAGCLBBDAB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD294);
-		}
-
-		static ::System::Int32* StaticGet_BNDIEPGIJNO()
-		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD298);
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F40);
 		}
 
 		static ::System::Int32* StaticGet_HMNAHOPLJFH()
 		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD29C);
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F44);
+		}
+
+		static ::System::Int32* StaticGet_DKCAJJGMLAP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F48);
+		}
+
+		static ::System::Int32* StaticGet_IsTransitionTargetID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F4C);
 		}
 
 		static ::System::Int32* StaticGet_ALDNKFOBOIF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD2A0);
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F50);
+		}
+
+		static ::System::Int32* StaticGet_JOIHPCGIGCN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F54);
+		}
+
+		static ::System::Int32* StaticGet_KLBOPOKAPNL()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F58);
+		}
+
+		static ::System::Int32* StaticGet_HGBAIEPJAGF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F5C);
+		}
+
+		static ::System::Int32* StaticGet_PIGBKOJJDAI()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F60);
+		}
+
+		static ::System::Int32* StaticGet_MLDDPJFBOBL()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F64);
 		}
 
 		static ::System::Int32* StaticGet_JJJEAOMNLHP()
 		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD2A4);
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F68);
 		}
 
-		static ::System::Int32* StaticGet_LINLNENIKAH()
+		static ::System::Int32* StaticGet_DOFHONMAMLA()
 		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD2A8);
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F6C);
 		}
 
-		static ::System::Int32* StaticGet_PCDJHNDMNOG()
+		static ::System::Int32* StaticGet_LECMCDEBBHA()
 		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD2AC);
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F70);
 		}
 
 		static ::System::Int32* StaticGet_FKFKILFFPLI()
 		{
-			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0xD2B0);
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F74);
+		}
+
+		static ::System::Int32* StaticGet_PLAGCLBBDAB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F78);
+		}
+
+		static ::System::Int32* StaticGet_JCKILNLNDJO()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F7C);
+		}
+
+		static ::System::Int32* StaticGet_PCDJHNDMNOG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F80);
+		}
+
+		static ::System::Int32* StaticGet_BNDIEPGIJNO()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F84);
+		}
+
+		static ::System::Int32* StaticGet_LINLNENIKAH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F88);
+		}
+
+		static ::System::Int32* StaticGet_AHELBELLIDM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F8C);
+		}
+
+		static ::System::Int32* StaticGet_CHDFDHFNOBE()
+		{
+			return (::System::Int32*)UnitySDK::FromName("EnviromentSystemV2Space", "ES_GPUParticleComponent")->GetStaticField(0x5F90);
 		}
 
 		::System::Void _ctor()

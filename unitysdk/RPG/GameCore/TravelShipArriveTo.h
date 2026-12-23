@@ -8,13 +8,13 @@ namespace RPG::GameCore { class DynamicJson; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TravelShipArriveTo; }
 
-#define RPG_GAMECORE_TRAVELSHIPARRIVETO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE4ED70)
-#define RPG_GAMECORE_TRAVELSHIPARRIVETO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE4EDC0)
-#define RPG_GAMECORE_TRAVELSHIPARRIVETO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE4ED00)
+#define RPG_GAMECORE_TRAVELSHIPARRIVETO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF8BC0)
+#define RPG_GAMECORE_TRAVELSHIPARRIVETO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCF8C10)
+#define RPG_GAMECORE_TRAVELSHIPARRIVETO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCF8B50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TravelShipArriveTo_TypeDefinitionIndex = 21312;
+	inline static constexpr unsigned int TravelShipArriveTo_TypeDefinitionIndex = 21959;
 
 	class TravelShipArriveTo : public ::RPG::GameCore::TaskConfig
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OOIAGHIMPDJ_ClimbSegmentPassType_TypeDefinitionIndex = 55908;
+inline static constexpr unsigned int OOIAGHIMPDJ_ClimbSegmentPassType_TypeDefinitionIndex = 57037;
 
 	enum class OOIAGHIMPDJ_ClimbSegmentPassType : ::System::Int32
 	{

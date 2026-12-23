@@ -4,13 +4,13 @@
 namespace UnityEngine { class Rigidbody; }
 namespace UnityEngine { class Transform; }
 
-#define SPINE_UNITY_FOLLOWLOCATIONRIGIDBODY_AWAKE_OFFSET UNITYSDK_OFFSET(0x1FFB6160)
-#define SPINE_UNITY_FOLLOWLOCATIONRIGIDBODY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFB62B0)
-#define SPINE_UNITY_FOLLOWLOCATIONRIGIDBODY_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x1FFB61D0)
+#define SPINE_UNITY_FOLLOWLOCATIONRIGIDBODY_AWAKE_OFFSET UNITYSDK_OFFSET(0x20EB1630)
+#define SPINE_UNITY_FOLLOWLOCATIONRIGIDBODY_CTOR_OFFSET UNITYSDK_OFFSET(0x20EB1780)
+#define SPINE_UNITY_FOLLOWLOCATIONRIGIDBODY_FIXEDUPDATE_OFFSET UNITYSDK_OFFSET(0x20EB16A0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int FollowLocationRigidbody_TypeDefinitionIndex = 46132;
+	inline static constexpr unsigned int FollowLocationRigidbody_TypeDefinitionIndex = 46960;
 
 	class FollowLocationRigidbody : public ::UnityEngine::MonoBehaviour
 	{

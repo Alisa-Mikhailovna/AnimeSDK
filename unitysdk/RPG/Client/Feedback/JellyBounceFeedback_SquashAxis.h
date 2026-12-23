@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Feedback
 {
-	inline static constexpr unsigned int JellyBounceFeedback_SquashAxis_TypeDefinitionIndex = 78544;
+	inline static constexpr unsigned int JellyBounceFeedback_SquashAxis_TypeDefinitionIndex = 79789;
 
 	enum class JellyBounceFeedback_SquashAxis : ::System::Int32
 	{

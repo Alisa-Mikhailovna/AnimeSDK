@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define BJBNBNDOHCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C0D20)
+#define BJBNBNDOHCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F818470)
 
-inline static constexpr unsigned int BJBNBNDOHCA_TypeDefinitionIndex = 25481;
+inline static constexpr unsigned int BJBNBNDOHCA_TypeDefinitionIndex = 26139;
 
 	class BJBNBNDOHCA : public ::System::Attribute
 	{

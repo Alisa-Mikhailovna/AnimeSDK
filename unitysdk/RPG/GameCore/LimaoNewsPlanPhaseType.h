@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LimaoNewsPlanPhaseType_TypeDefinitionIndex = 14115;
+	inline static constexpr unsigned int LimaoNewsPlanPhaseType_TypeDefinitionIndex = 14481;
 
 	enum class LimaoNewsPlanPhaseType : ::System::Int32
 	{

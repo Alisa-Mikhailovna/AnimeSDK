@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class MiniGameHundredFloorBlockConfig; }
 
-#define CBNFPLDINOK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5DA50)
+#define CBNFPLDINOK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA30DE0)
 
-inline static constexpr unsigned int CBNFPLDINOK_TypeDefinitionIndex = 44374;
+inline static constexpr unsigned int CBNFPLDINOK_TypeDefinitionIndex = 45032;
 
 	class CBNFPLDINOK : public ::System::Object
 	{

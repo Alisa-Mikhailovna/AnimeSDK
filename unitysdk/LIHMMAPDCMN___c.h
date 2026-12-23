@@ -4,18 +4,18 @@
 class LIHMMAPDCMN;
 namespace System { class Object; }
 
-#define LIHMMAPDCMN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC8EE40)
-#define LIHMMAPDCMN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC8EE70)
-#define LIHMMAPDCMN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FC8EE80)
+#define LIHMMAPDCMN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B6E900)
+#define LIHMMAPDCMN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B6E930)
+#define LIHMMAPDCMN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20B6E940)
 
-inline static constexpr unsigned int LIHMMAPDCMN___c_TypeDefinitionIndex = 33543;
+inline static constexpr unsigned int LIHMMAPDCMN___c_TypeDefinitionIndex = 34301;
 
 	class LIHMMAPDCMN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x367D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F0D0);
 		}
 
 		static ::System::Void _cctor()

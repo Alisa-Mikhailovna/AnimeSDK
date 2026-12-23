@@ -3,10 +3,10 @@
 class HGHNFLIFOGP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CKHEJEMDAEC_CTOR_OFFSET UNITYSDK_OFFSET(0xE095F80)
-#define CKHEJEMDAEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE095FB0)
+#define CKHEJEMDAEC_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA4910)
+#define CKHEJEMDAEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEAA4940)
 
-inline static constexpr unsigned int CKHEJEMDAEC_TypeDefinitionIndex = 56571;
+inline static constexpr unsigned int CKHEJEMDAEC_TypeDefinitionIndex = 57700;
 
 	class CKHEJEMDAEC
 	{

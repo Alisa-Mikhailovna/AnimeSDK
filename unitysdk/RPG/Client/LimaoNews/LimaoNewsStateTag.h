@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsStateTag_TypeDefinitionIndex = 83077;
+	inline static constexpr unsigned int LimaoNewsStateTag_TypeDefinitionIndex = 84985;
 
 	enum class LimaoNewsStateTag : ::System::Int32
 	{

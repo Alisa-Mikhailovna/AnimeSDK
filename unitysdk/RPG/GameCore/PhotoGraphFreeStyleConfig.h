@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphFreeStyleConfig; }
 namespace RPG::GameCore { class PhotoGraphFreeStyleDataConfig; }
 
-#define RPG_GAMECORE_PHOTOGRAPHFREESTYLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2A0D0)
-#define RPG_GAMECORE_PHOTOGRAPHFREESTYLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2A010)
+#define RPG_GAMECORE_PHOTOGRAPHFREESTYLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D4530)
+#define RPG_GAMECORE_PHOTOGRAPHFREESTYLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D4470)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphFreeStyleConfig_TypeDefinitionIndex = 19236;
+	inline static constexpr unsigned int PhotoGraphFreeStyleConfig_TypeDefinitionIndex = 19857;
 
 	class PhotoGraphFreeStyleConfig : public ::RPG::GameCore::JsonConfig
 	{

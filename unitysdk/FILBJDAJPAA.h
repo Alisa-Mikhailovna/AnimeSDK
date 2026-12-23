@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FILBJDAJPAA_TypeDefinitionIndex = 32244;
+inline static constexpr unsigned int FILBJDAJPAA_TypeDefinitionIndex = 33002;
 
 	enum class FILBJDAJPAA : ::System::Int32
 	{

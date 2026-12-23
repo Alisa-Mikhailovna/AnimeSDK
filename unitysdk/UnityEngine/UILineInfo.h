@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int UILineInfo_TypeDefinitionIndex = 5059;
+	inline static constexpr unsigned int UILineInfo_TypeDefinitionIndex = 5071;
 
 	struct alignas(4) UILineInfo
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityTypeMask_TypeDefinitionIndex = 10448;
+	inline static constexpr unsigned int EntityTypeMask_TypeDefinitionIndex = 10739;
 
 	enum class EntityTypeMask : ::System::UInt64
 	{

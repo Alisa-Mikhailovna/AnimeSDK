@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class BLNHAGFEPKF;
 
-#define BLNHAGFEPKF___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC410710)
-#define BLNHAGFEPKF___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xC410DA0)
+#define BLNHAGFEPKF___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCAEB2A0)
+#define BLNHAGFEPKF___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xCAEB930)
 
-inline static constexpr unsigned int BLNHAGFEPKF___c__DisplayClass2_0_TypeDefinitionIndex = 54239;
+inline static constexpr unsigned int BLNHAGFEPKF___c__DisplayClass2_0_TypeDefinitionIndex = 55368;
 
 	class BLNHAGFEPKF___c__DisplayClass2_0 : public ::System::Object
 	{

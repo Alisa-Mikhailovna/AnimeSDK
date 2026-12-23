@@ -7,10 +7,10 @@ class JKHPCAILNPD;
 class NKIJFPHFJCO;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define JKHPCAILNPD___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6EB120)
-#define JKHPCAILNPD___C__DISPLAYCLASS26_0___REFRESHFULLLINEBUFFEFFECT_B__2_OFFSET UNITYSDK_OFFSET(0x1D6EB600)
+#define JKHPCAILNPD___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E52E0A0)
+#define JKHPCAILNPD___C__DISPLAYCLASS26_0___REFRESHFULLLINEBUFFEFFECT_B__2_OFFSET UNITYSDK_OFFSET(0x1E52E580)
 
-inline static constexpr unsigned int JKHPCAILNPD___c__DisplayClass26_0_TypeDefinitionIndex = 42732;
+inline static constexpr unsigned int JKHPCAILNPD___c__DisplayClass26_0_TypeDefinitionIndex = 43377;
 
 	class JKHPCAILNPD___c__DisplayClass26_0 : public ::System::Object
 	{

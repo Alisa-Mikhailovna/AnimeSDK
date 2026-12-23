@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareLineupAvatarHpRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGHOAENDCPM_CTOR_OFFSET UNITYSDK_OFFSET(0xC483730)
-#define NGHOAENDCPM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC483760)
+#define NGHOAENDCPM_CTOR_OFFSET UNITYSDK_OFFSET(0xCC2C470)
+#define NGHOAENDCPM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC2C4A0)
 
-inline static constexpr unsigned int NGHOAENDCPM_TypeDefinitionIndex = 53191;
+inline static constexpr unsigned int NGHOAENDCPM_TypeDefinitionIndex = 54304;
 
 	class NGHOAENDCPM
 	{

@@ -3,10 +3,10 @@
 class FGMDCIDDILA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EEKCJKKMJDH_CTOR_OFFSET UNITYSDK_OFFSET(0x147F2290)
-#define EEKCJKKMJDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x147F22C0)
+#define EEKCJKKMJDH_CTOR_OFFSET UNITYSDK_OFFSET(0x15D42070)
+#define EEKCJKKMJDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15D420A0)
 
-inline static constexpr unsigned int EEKCJKKMJDH_TypeDefinitionIndex = 54514;
+inline static constexpr unsigned int EEKCJKKMJDH_TypeDefinitionIndex = 55643;
 
 	class EEKCJKKMJDH
 	{

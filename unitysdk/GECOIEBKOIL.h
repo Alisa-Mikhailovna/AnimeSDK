@@ -4,7 +4,7 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/GamepadFocusKind.h"
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-inline static constexpr unsigned int GECOIEBKOIL_TypeDefinitionIndex = 79823;
+inline static constexpr unsigned int GECOIEBKOIL_TypeDefinitionIndex = 81404;
 
 	struct alignas(8) GECOIEBKOIL
 	{

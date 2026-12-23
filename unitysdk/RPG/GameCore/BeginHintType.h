@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BeginHintType_TypeDefinitionIndex = 10589;
+	inline static constexpr unsigned int BeginHintType_TypeDefinitionIndex = 10880;
 
 	enum class BeginHintType : ::System::Int32
 	{

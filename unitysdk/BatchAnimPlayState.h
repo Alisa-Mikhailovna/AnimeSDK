@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BatchAnimPlayState_TypeDefinitionIndex = 38399;
+inline static constexpr unsigned int BatchAnimPlayState_TypeDefinitionIndex = 39059;
 
 	enum class BatchAnimPlayState : ::System::Int32
 	{

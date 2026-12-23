@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvRegisterPet; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CMDPFGKEABE_CTOR_OFFSET UNITYSDK_OFFSET(0xE367F50)
-#define CMDPFGKEABE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE367F80)
+#define CMDPFGKEABE_CTOR_OFFSET UNITYSDK_OFFSET(0xED712F0)
+#define CMDPFGKEABE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xED71320)
 
-inline static constexpr unsigned int CMDPFGKEABE_TypeDefinitionIndex = 59121;
+inline static constexpr unsigned int CMDPFGKEABE_TypeDefinitionIndex = 60253;
 
 	class CMDPFGKEABE
 	{

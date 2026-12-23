@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NPCMonstersVisibleInfo; }
 
-#define RPG_GAMECORE_NPCMONSTERSVISIBLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEC2D0)
-#define RPG_GAMECORE_NPCMONSTERSVISIBLEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAEC1B0)
+#define RPG_GAMECORE_NPCMONSTERSVISIBLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9968B0)
+#define RPG_GAMECORE_NPCMONSTERSVISIBLEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F996790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCMonstersVisibleInfo_TypeDefinitionIndex = 20656;
+	inline static constexpr unsigned int NPCMonstersVisibleInfo_TypeDefinitionIndex = 21303;
 
 	class NPCMonstersVisibleInfo : public ::RPG::GameCore::JsonConfig
 	{

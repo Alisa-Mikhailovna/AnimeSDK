@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define OOCFHHENHIH_CTOR_OFFSET UNITYSDK_OFFSET(0xC86EB80)
-#define OOCFHHENHIH_POINTERPOSITION_OFFSET UNITYSDK_OFFSET(0xC86EAF0)
+#define OOCFHHENHIH_CTOR_OFFSET UNITYSDK_OFFSET(0xD072870)
+#define OOCFHHENHIH_POINTERPOSITION_OFFSET UNITYSDK_OFFSET(0xD0727E0)
 
-inline static constexpr unsigned int OOCFHHENHIH_TypeDefinitionIndex = 75067;
+inline static constexpr unsigned int OOCFHHENHIH_TypeDefinitionIndex = 76294;
 
 	class OOCFHHENHIH : public ::System::Object
 	{

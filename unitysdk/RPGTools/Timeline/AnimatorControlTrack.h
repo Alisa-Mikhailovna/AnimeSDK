@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_ANIMATORCONTROLTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF387C90)
-#define RPGTOOLS_TIMELINE_ANIMATORCONTROLTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF388030)
+#define RPGTOOLS_TIMELINE_ANIMATORCONTROLTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD5B7F0)
+#define RPGTOOLS_TIMELINE_ANIMATORCONTROLTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD5BB90)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AnimatorControlTrack_TypeDefinitionIndex = 48885;
+	inline static constexpr unsigned int AnimatorControlTrack_TypeDefinitionIndex = 49734;
 
 	class AnimatorControlTrack : public ::RPGTools::Timeline::CharacterTrack
 	{

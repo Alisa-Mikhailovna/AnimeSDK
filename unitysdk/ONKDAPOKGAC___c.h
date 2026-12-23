@@ -4,18 +4,18 @@
 class ONKDAPOKGAC;
 namespace System { class Object; }
 
-#define ONKDAPOKGAC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F190E60)
-#define ONKDAPOKGAC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F190EA0)
-#define ONKDAPOKGAC___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F190EB0)
+#define ONKDAPOKGAC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20058F40)
+#define ONKDAPOKGAC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20058F80)
+#define ONKDAPOKGAC___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20058F90)
 
-inline static constexpr unsigned int ONKDAPOKGAC___c_TypeDefinitionIndex = 25788;
+inline static constexpr unsigned int ONKDAPOKGAC___c_TypeDefinitionIndex = 26446;
 
 	class ONKDAPOKGAC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26300);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9E40);
 		}
 
 		static ::System::Void _cctor()

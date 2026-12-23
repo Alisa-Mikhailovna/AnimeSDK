@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckIsLimboRevivable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GBBCBOFNMMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1687BA60)
-#define GBBCBOFNMMC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1687BA90)
+#define GBBCBOFNMMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1737BE40)
+#define GBBCBOFNMMC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1737BE70)
 
-inline static constexpr unsigned int GBBCBOFNMMC_TypeDefinitionIndex = 55664;
+inline static constexpr unsigned int GBBCBOFNMMC_TypeDefinitionIndex = 56793;
 
 	class GBBCBOFNMMC
 	{

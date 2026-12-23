@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FGHBKHHINFP_TravelState_TypeDefinitionIndex = 71116;
+inline static constexpr unsigned int FGHBKHHINFP_TravelState_TypeDefinitionIndex = 72322;
 
 	enum class FGHBKHHINFP_TravelState : ::System::Int32
 	{

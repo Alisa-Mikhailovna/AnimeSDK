@@ -5,13 +5,13 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelLeaderboardResult; }
 namespace MiHoYo::SDK::PC::OS { class XboxLeaderboardExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELLEADERBOARDRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B7870)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELLEADERBOARDRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7830)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELLEADERBOARDRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7820)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELLEADERBOARDRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEFBD30)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELLEADERBOARDRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1DEFBCF0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELLEADERBOARDRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFBCE0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelLeaderboardResult_TypeDefinitionIndex = 8643;
+	inline static constexpr unsigned int HoYoChannelLeaderboardResult_TypeDefinitionIndex = 8716;
 
 	class HoYoChannelLeaderboardResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

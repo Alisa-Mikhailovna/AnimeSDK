@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionStatus_TypeDefinitionIndex = 13326;
+	inline static constexpr unsigned int ExpeditionStatus_TypeDefinitionIndex = 13692;
 
 	enum class ExpeditionStatus : ::System::Int32
 	{

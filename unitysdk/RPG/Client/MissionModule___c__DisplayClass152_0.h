@@ -4,12 +4,12 @@
 namespace RPG::Client { class SubMissionData; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS152_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE178720)
-#define RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS152_0___UNREGISTERSINGLEMISSIONCUSTOMVALUECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xE198320)
+#define RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS152_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEB28C60)
+#define RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS152_0___REGISTERSINGLEMISSIONCUSTOMVALUECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xEB4AB60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionModule___c__DisplayClass152_0_TypeDefinitionIndex = 68088;
+	inline static constexpr unsigned int MissionModule___c__DisplayClass152_0_TypeDefinitionIndex = 69279;
 
 	class MissionModule___c__DisplayClass152_0 : public ::System::Object
 	{
@@ -21,9 +21,9 @@ namespace RPG::Client
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS152_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean __UnRegisterSingleMissionCustomValueCallback_b__0(::RPG::Client::SubMissionData* a1)
+		::System::Boolean __RegisterSingleMissionCustomValueCallback_b__0(::RPG::Client::SubMissionData* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::SubMissionData*))((::PBYTE)hIl2Cpp + RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS152_0___UNREGISTERSINGLEMISSIONCUSTOMVALUECALLBACK_B__0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::SubMissionData*))((::PBYTE)hIl2Cpp + RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS152_0___REGISTERSINGLEMISSIONCUSTOMVALUECALLBACK_B__0_OFFSET))(this, a1);
 		}
 
 	};

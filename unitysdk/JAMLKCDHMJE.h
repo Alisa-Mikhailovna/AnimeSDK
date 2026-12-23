@@ -4,9 +4,9 @@
 class HJMFDDMHOJC;
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define JAMLKCDHMJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD51050)
+#define JAMLKCDHMJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCA060)
 
-inline static constexpr unsigned int JAMLKCDHMJE_TypeDefinitionIndex = 44667;
+inline static constexpr unsigned int JAMLKCDHMJE_TypeDefinitionIndex = 45364;
 
 	class JAMLKCDHMJE : public ::System::Object
 	{

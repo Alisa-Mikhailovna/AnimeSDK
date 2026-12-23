@@ -8,11 +8,11 @@ namespace RPG::Client { class RoadRashGameAbilityTargetSelector_SlamTargetConfig
 namespace RPG::GameCore { class BaseLittleGameAbilityTargetSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define CEGKBGOLKIP_ABHMCPCPPPP_OFFSET UNITYSDK_OFFSET(0xD0F7950)
-#define CEGKBGOLKIP_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F7AB0)
-#define CEGKBGOLKIP_PMEMJPBAKNO_OFFSET UNITYSDK_OFFSET(0xD0F6EE0)
+#define CEGKBGOLKIP_ABHMCPCPPPP_OFFSET UNITYSDK_OFFSET(0xDD46ED0)
+#define CEGKBGOLKIP_CTOR_OFFSET UNITYSDK_OFFSET(0xDD47030)
+#define CEGKBGOLKIP_PMEMJPBAKNO_OFFSET UNITYSDK_OFFSET(0xDD46460)
 
-inline static constexpr unsigned int CEGKBGOLKIP_TypeDefinitionIndex = 79741;
+inline static constexpr unsigned int CEGKBGOLKIP_TypeDefinitionIndex = 81322;
 
 	class CEGKBGOLKIP : public ::System::Object
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BaseChimeraDuelNode; }
 namespace RPG::GameCore { class ChimeraDuelBranchNode; }
 namespace RPG::GameCore { class ChimeraDuelPredicateBase; }
 
-#define RPG_GAMECORE_CHIMERADUELBRANCHNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7ABE30)
-#define RPG_GAMECORE_CHIMERADUELBRANCHNODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7ABE40)
-#define RPG_GAMECORE_CHIMERADUELBRANCHNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7ABDE0)
+#define RPG_GAMECORE_CHIMERADUELBRANCHNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F65A650)
+#define RPG_GAMECORE_CHIMERADUELBRANCHNODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F65A660)
+#define RPG_GAMECORE_CHIMERADUELBRANCHNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F65A600)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelBranchNode_TypeDefinitionIndex = 16137;
+	inline static constexpr unsigned int ChimeraDuelBranchNode_TypeDefinitionIndex = 16507;
 
 	class ChimeraDuelBranchNode : public ::RPG::GameCore::BaseChimeraDuelNode
 	{

@@ -4,11 +4,11 @@
 namespace RPG::Client { class ItemDisplayData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_BOXINGCLUBWININFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD22C4D0)
+#define RPG_CLIENT_BOXINGCLUBWININFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDB56640)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BoxingClubWinInfo_TypeDefinitionIndex = 64397;
+	inline static constexpr unsigned int BoxingClubWinInfo_TypeDefinitionIndex = 65575;
 
 	class BoxingClubWinInfo : public ::System::Object
 	{

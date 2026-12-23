@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/ComicDessertGamePhase.h"
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/ComicDessertToastType.h"
 
-#define DPFEPCCHCND_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
-#define DPFEPCCHCND_GET_NEXTPHASE_OFFSET UNITYSDK_OFFSET(0x12B10)
-#define DPFEPCCHCND_GET_TOASTTYPE_OFFSET UNITYSDK_OFFSET(0xE600)
+#define DPFEPCCHCND_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
+#define DPFEPCCHCND_GET_NEXTPHASE_OFFSET UNITYSDK_OFFSET(0xEE50)
+#define DPFEPCCHCND_GET_TOASTTYPE_OFFSET UNITYSDK_OFFSET(0xEC20)
 
-inline static constexpr unsigned int DPFEPCCHCND_TypeDefinitionIndex = 79816;
+inline static constexpr unsigned int DPFEPCCHCND_TypeDefinitionIndex = 81397;
 
 	struct alignas(4) DPFEPCCHCND
 	{

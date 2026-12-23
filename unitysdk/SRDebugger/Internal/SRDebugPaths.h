@@ -4,7 +4,7 @@
 
 namespace SRDebugger::Internal
 {
-	inline static constexpr unsigned int SRDebugPaths_TypeDefinitionIndex = 39034;
+	inline static constexpr unsigned int SRDebugPaths_TypeDefinitionIndex = 39693;
 
 	class SRDebugPaths : public ::System::Object
 	{

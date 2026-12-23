@@ -4,18 +4,18 @@
 class LIFMGAFOBPC;
 namespace System { class Object; }
 
-#define LIFMGAFOBPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC8E670)
-#define LIFMGAFOBPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC8E6B0)
-#define LIFMGAFOBPC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FC8E6C0)
+#define LIFMGAFOBPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B6E130)
+#define LIFMGAFOBPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B6E170)
+#define LIFMGAFOBPC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20B6E180)
 
-inline static constexpr unsigned int LIFMGAFOBPC___c_TypeDefinitionIndex = 31862;
+inline static constexpr unsigned int LIFMGAFOBPC___c_TypeDefinitionIndex = 32620;
 
 	class LIFMGAFOBPC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36660);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1EFB0);
 		}
 
 		static ::System::Void _cctor()

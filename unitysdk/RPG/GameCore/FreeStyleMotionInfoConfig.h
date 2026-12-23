@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FreeStyleMotionInfoConfig; }
 
-#define RPG_GAMECORE_FREESTYLEMOTIONINFOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FEA10)
-#define RPG_GAMECORE_FREESTYLEMOTIONINFOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FE8C0)
+#define RPG_GAMECORE_FREESTYLEMOTIONINFOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F794300)
+#define RPG_GAMECORE_FREESTYLEMOTIONINFOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7941B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleMotionInfoConfig_TypeDefinitionIndex = 16465;
+	inline static constexpr unsigned int FreeStyleMotionInfoConfig_TypeDefinitionIndex = 16896;
 
 	class FreeStyleMotionInfoConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -10,12 +10,12 @@ namespace RPG::GameCore { class BattleLineupSkillTreePoint; }
 namespace RPG::GameCore { class LineupAvatarDynamicParamItem; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_BATTLELINEUPAVATARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E66FAC0)
-#define RPG_GAMECORE_BATTLELINEUPAVATARCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E66F550)
+#define RPG_GAMECORE_BATTLELINEUPAVATARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F51E420)
+#define RPG_GAMECORE_BATTLELINEUPAVATARCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F51DEB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleLineupAvatarConfig_TypeDefinitionIndex = 18288;
+	inline static constexpr unsigned int BattleLineupAvatarConfig_TypeDefinitionIndex = 18908;
 
 	class BattleLineupAvatarConfig : public ::RPG::GameCore::JsonConfig
 	{

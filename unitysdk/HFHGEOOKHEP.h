@@ -5,18 +5,18 @@ class FCOEMCEDLNL;
 class HFHGEOOKHEP;
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define HFHGEOOKHEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E07DA00)
-#define HFHGEOOKHEP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E07DA10)
-#define HFHGEOOKHEP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E07D9C0)
+#define HFHGEOOKHEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF01810)
+#define HFHGEOOKHEP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF01820)
+#define HFHGEOOKHEP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF017D0)
 
-inline static constexpr unsigned int HFHGEOOKHEP_TypeDefinitionIndex = 20872;
+inline static constexpr unsigned int HFHGEOOKHEP_TypeDefinitionIndex = 21519;
 
 	class HFHGEOOKHEP : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::DynamicFloat* IEHPFADHJFD; // 0x18
-		::System::Boolean BEEAINAPMNE; // 0x20
-		::System::Boolean GNDCCBNILML; // 0x21
+		::System::Boolean GNDCCBNILML; // 0x20
+		::System::Boolean BEEAINAPMNE; // 0x21
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HFHGEOOKHEP_CTOR_OFFSET))(this);

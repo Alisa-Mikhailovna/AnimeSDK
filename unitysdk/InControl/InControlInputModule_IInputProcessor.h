@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int InControlInputModule_IInputProcessor_TypeDefinitionIndex = 41827;
+	inline static constexpr unsigned int InControlInputModule_IInputProcessor_TypeDefinitionIndex = 42485;
 
 	class InControlInputModule_IInputProcessor
 	{

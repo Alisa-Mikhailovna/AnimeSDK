@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveEmojiRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVEEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98D780)
-#define RPG_GAMECORE_IDLELIVEEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98D650)
+#define RPG_GAMECORE_IDLELIVEEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F867140)
+#define RPG_GAMECORE_IDLELIVEEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F867010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveEmojiRow_TypeDefinitionIndex = 11873;
+	inline static constexpr unsigned int IdleLiveEmojiRow_TypeDefinitionIndex = 12236;
 
 	class IdleLiveEmojiRow : public ::System::Object
 	{

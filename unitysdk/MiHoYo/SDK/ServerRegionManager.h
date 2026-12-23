@@ -10,63 +10,63 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::Networking { class UnityWebRequest; }
 
-#define MIHOYO_SDK_SERVERREGIONMANAGER_ADDREGIONURLSTOHOSTS_OFFSET UNITYSDK_OFFSET(0x1D166A20)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D166E50)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1646C0)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_GETREGIONSUPPORTKEY_OFFSET UNITYSDK_OFFSET(0x1D164B10)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_GETREGIONURLSET_OFFSET UNITYSDK_OFFSET(0x1D1666D0)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_GETSERVERREGIONCOOKIE_OFFSET UNITYSDK_OFFSET(0x1D1657F0)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_GET_CURRENTREGION_OFFSET UNITYSDK_OFFSET(0x1D1648C0)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_GET_DOMAINREGIONENABLE_OFFSET UNITYSDK_OFFSET(0x1D164AF0)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1D164600)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_LOADCONFIGURL_OFFSET UNITYSDK_OFFSET(0x1D164E20)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_NEEDSETREGIONCOOKIE_OFFSET UNITYSDK_OFFSET(0x1D166C50)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_PROCESSREQUESTHEADERS_OFFSET UNITYSDK_OFFSET(0x1D166120)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_PROCESSRESPONSEHEADERS_OFFSET UNITYSDK_OFFSET(0x1D1661A0)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_PROCESSURL_OFFSET UNITYSDK_OFFSET(0x1D165B40)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_SETREGIONBYCOUNTRYCODE_OFFSET UNITYSDK_OFFSET(0x1D166CB0)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_SET_CURRENTREGION_OFFSET UNITYSDK_OFFSET(0x1D1648D0)
-#define MIHOYO_SDK_SERVERREGIONMANAGER_UPDATEPASSPORTREGION_OFFSET UNITYSDK_OFFSET(0x1D166520)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_ADDREGIONURLSTOHOSTS_OFFSET UNITYSDK_OFFSET(0x1DFB1200)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFB1630)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFAEE50)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_GETREGIONSUPPORTKEY_OFFSET UNITYSDK_OFFSET(0x1DFAF2A0)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_GETREGIONURLSET_OFFSET UNITYSDK_OFFSET(0x1DFB0EB0)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_GETSERVERREGIONCOOKIE_OFFSET UNITYSDK_OFFSET(0x1DFAFFA0)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_GET_CURRENTREGION_OFFSET UNITYSDK_OFFSET(0x1DFAF050)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_GET_DOMAINREGIONENABLE_OFFSET UNITYSDK_OFFSET(0x1DFAF280)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1DFAED90)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_LOADCONFIGURL_OFFSET UNITYSDK_OFFSET(0x1DFAF5B0)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_NEEDSETREGIONCOOKIE_OFFSET UNITYSDK_OFFSET(0x1DFB1430)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_PROCESSREQUESTHEADERS_OFFSET UNITYSDK_OFFSET(0x1DFB0900)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_PROCESSRESPONSEHEADERS_OFFSET UNITYSDK_OFFSET(0x1DFB0980)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_PROCESSURL_OFFSET UNITYSDK_OFFSET(0x1DFB02F0)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_SETREGIONBYCOUNTRYCODE_OFFSET UNITYSDK_OFFSET(0x1DFB1490)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_SET_CURRENTREGION_OFFSET UNITYSDK_OFFSET(0x1DFAF060)
+#define MIHOYO_SDK_SERVERREGIONMANAGER_UPDATEPASSPORTREGION_OFFSET UNITYSDK_OFFSET(0x1DFB0D00)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ServerRegionManager_TypeDefinitionIndex = 7972;
+	inline static constexpr unsigned int ServerRegionManager_TypeDefinitionIndex = 8015;
 
 	class ServerRegionManager : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* serverRegionUrls; // 0x10
-		::System::String* _currentRegion; // 0x18
-		::MiHoYo::SDK::LazyUtil_1<::System::Boolean>* domainRegionEnable; // 0x20
+		::System::String* _currentRegion; // 0x10
+		::MiHoYo::SDK::LazyUtil_1<::System::Boolean>* domainRegionEnable; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* serverRegionUrls; // 0x20
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* supportedUrls; // 0x28
-		static ::System::String** StaticGet_RESPONSE_HEADER_KEY()
-		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x1E990);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet_webDomainWhiteList()
-		{
-			return (::System::Collections::Generic::List_1<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x1E998);
-		}
-
-		static ::MiHoYo::SDK::ServerRegionManager** StaticGet__instance()
-		{
-			return (::MiHoYo::SDK::ServerRegionManager**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x1E9A0);
-		}
-
 		static ::System::String** StaticGet_WEB_COOKIE_KEY()
 		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x1E9A8);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x5910);
 		}
 
-		static ::System::String** StaticGet_REQUEST_HEADER_KEY()
+		static ::System::String** StaticGet_RESPONSE_HEADER_KEY()
 		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x1E9B0);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x5918);
 		}
 
 		static ::System::String** StaticGet_WEB_COOKIE_ENABLE_KEY()
 		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x1E9B8);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x5920);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::String*>** StaticGet_webDomainWhiteList()
+		{
+			return (::System::Collections::Generic::List_1<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x5928);
+		}
+
+		static ::MiHoYo::SDK::ServerRegionManager** StaticGet__instance()
+		{
+			return (::MiHoYo::SDK::ServerRegionManager**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x5930);
+		}
+
+		static ::System::String** StaticGet_REQUEST_HEADER_KEY()
+		{
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ServerRegionManager")->GetStaticField(0x5938);
 		}
 
 		::System::Void _ctor()

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchAdvFakeAvatarPlayerStub; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CCIKCPMLHEI_CTOR_OFFSET UNITYSDK_OFFSET(0xCE30890)
-#define CCIKCPMLHEI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE30900)
+#define CCIKCPMLHEI_CTOR_OFFSET UNITYSDK_OFFSET(0xD7ED2C0)
+#define CCIKCPMLHEI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD7ED330)
 
-inline static constexpr unsigned int CCIKCPMLHEI_TypeDefinitionIndex = 60365;
+inline static constexpr unsigned int CCIKCPMLHEI_TypeDefinitionIndex = 61501;
 
 	class CCIKCPMLHEI
 	{

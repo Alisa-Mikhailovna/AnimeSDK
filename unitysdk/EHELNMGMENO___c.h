@@ -4,18 +4,18 @@
 class EHELNMGMENO;
 namespace System { class Object; }
 
-#define EHELNMGMENO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5821D0)
-#define EHELNMGMENO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F582210)
-#define EHELNMGMENO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F582220)
+#define EHELNMGMENO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204521A0)
+#define EHELNMGMENO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204521E0)
+#define EHELNMGMENO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x204521F0)
 
-inline static constexpr unsigned int EHELNMGMENO___c_TypeDefinitionIndex = 34245;
+inline static constexpr unsigned int EHELNMGMENO___c_TypeDefinitionIndex = 35003;
 
 	class EHELNMGMENO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41770);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33F30);
 		}
 
 		static ::System::Void _cctor()

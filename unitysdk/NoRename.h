@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define NORENAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1D664F90)
+#define NORENAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A80A0)
 
-inline static constexpr unsigned int NoRename_TypeDefinitionIndex = 5601;
+inline static constexpr unsigned int NoRename_TypeDefinitionIndex = 5613;
 
 	class NoRename : public ::System::Attribute
 	{

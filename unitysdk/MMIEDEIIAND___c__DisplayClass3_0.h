@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define MMIEDEIIAND___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC28C210)
-#define MMIEDEIIAND___C__DISPLAYCLASS3_0__GETAVATARBYACTIVITYAVATARID_B__0_OFFSET UNITYSDK_OFFSET(0xC28C860)
+#define MMIEDEIIAND___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCA1E430)
+#define MMIEDEIIAND___C__DISPLAYCLASS3_0__GETAVATARBYACTIVITYAVATARID_B__0_OFFSET UNITYSDK_OFFSET(0xCA1EA80)
 
-inline static constexpr unsigned int MMIEDEIIAND___c__DisplayClass3_0_TypeDefinitionIndex = 84000;
+inline static constexpr unsigned int MMIEDEIIAND___c__DisplayClass3_0_TypeDefinitionIndex = 85927;
 
 	class MMIEDEIIAND___c__DisplayClass3_0 : public ::System::Object
 	{

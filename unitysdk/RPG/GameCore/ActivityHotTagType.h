@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHotTagType_TypeDefinitionIndex = 11733;
+	inline static constexpr unsigned int ActivityHotTagType_TypeDefinitionIndex = 12096;
 
 	enum class ActivityHotTagType : ::System::Int32
 	{

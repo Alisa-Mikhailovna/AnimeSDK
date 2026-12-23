@@ -6,7 +6,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoBodyControlIK_LimbData_TypeDefinitionIndex = 70480;
+	inline static constexpr unsigned int MonoBodyControlIK_LimbData_TypeDefinitionIndex = 71682;
 
 	struct alignas(8) MonoBodyControlIK_LimbData
 	{

@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 class IACGHDENOPA;
 
-inline static constexpr unsigned int IACGHDENOPA_KeyCollection_TypeDefinitionIndex = 6336;
+inline static constexpr unsigned int IACGHDENOPA_KeyCollection_TypeDefinitionIndex = 6349;
 
 	class IACGHDENOPA_KeyCollection : public ::System::Object
 	{

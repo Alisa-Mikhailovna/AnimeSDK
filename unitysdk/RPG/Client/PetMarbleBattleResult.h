@@ -10,16 +10,16 @@ namespace RPG::Client::PetMarble { class PetMarblePlayer; }
 namespace RPG::Client::PetMarble::Level { class IPetMarbleLevelMode; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PETMARBLEBATTLERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xE5419A0)
-#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET_CURSTARCOUNT_OFFSET UNITYSDK_OFFSET(0xE541720)
-#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET_GAMEMODE_OFFSET UNITYSDK_OFFSET(0xE5416D0)
-#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET_MATCHCONTEXT_OFFSET UNITYSDK_OFFSET(0xE541630)
-#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET_MAXSTARCOUNT_OFFSET UNITYSDK_OFFSET(0xE541940)
-#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET__LEVELMODEDATA_OFFSET UNITYSDK_OFFSET(0xE5417A0)
+#define RPG_CLIENT_PETMARBLEBATTLERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xEEF8E80)
+#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET_CURSTARCOUNT_OFFSET UNITYSDK_OFFSET(0xEEF8C00)
+#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET_GAMEMODE_OFFSET UNITYSDK_OFFSET(0xEEF8BB0)
+#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET_MATCHCONTEXT_OFFSET UNITYSDK_OFFSET(0xEEF8B10)
+#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET_MAXSTARCOUNT_OFFSET UNITYSDK_OFFSET(0xEEF8E20)
+#define RPG_CLIENT_PETMARBLEBATTLERESULT_GET__LEVELMODEDATA_OFFSET UNITYSDK_OFFSET(0xEEF8C80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PetMarbleBattleResult_TypeDefinitionIndex = 67750;
+	inline static constexpr unsigned int PetMarbleBattleResult_TypeDefinitionIndex = 68942;
 
 	class PetMarbleBattleResult : public ::System::Object
 	{
@@ -28,9 +28,10 @@ namespace RPG::Client
 		::RPG::Client::PetMarble::PetMarblePlayer* CoopPlayer; // 0x18
 		::RPG::Client::PetMarble::PetMarblePlayer* SelfPlayer; // 0x20
 		::RPG::Client::AddFriendData* AddFriendData; // 0x28
-		::System::UInt32 LastStarCount; // 0x30
-		::RPG::GameCore::PetMarbleLevelMode LevelMode; // 0x34
-		::System::Boolean IsWin; // 0x38
+		::System::Boolean IsWin; // 0x30
+		::System::Byte _padding0[0x3];
+		::System::UInt32 LastStarCount; // 0x34
+		::RPG::GameCore::PetMarbleLevelMode LevelMode; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PETMARBLEBATTLERESULT_CTOR_OFFSET))(this);

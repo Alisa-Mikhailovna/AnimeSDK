@@ -1,0 +1,22 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define IPOPGAAKKAD_PIIJBHEHFLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6ACE50)
+
+inline static constexpr unsigned int IPOPGAAKKAD_PIIJBHEHFLO_TypeDefinitionIndex = 38894;
+
+	class IPOPGAAKKAD_PIIJBHEHFLO : public ::System::Object
+	{
+	public:
+		::System::UInt32 ALIKFDCKGJB; // 0x10
+		::System::Int32 ODMPMJCAHPN; // 0x14
+		::System::UInt32 MOFEHOKGEJE; // 0x18
+		::System::Int32 EBJKJAGJGPK; // 0x1C
+		::System::UInt32 COAHIIONDBG; // 0x20
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IPOPGAAKKAD_PIIJBHEHFLO_CTOR_OFFSET))(this);
+		}
+
+	};

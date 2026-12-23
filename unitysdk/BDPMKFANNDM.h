@@ -7,19 +7,19 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define BDPMKFANNDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEA7FD0)
-#define BDPMKFANNDM_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1DEA8240)
-#define BDPMKFANNDM_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1DEA81E0)
-#define BDPMKFANNDM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DEA8010)
-#define BDPMKFANNDM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEA7F70)
+#define BDPMKFANNDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED13470)
+#define BDPMKFANNDM_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1ED136E0)
+#define BDPMKFANNDM_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1ED13680)
+#define BDPMKFANNDM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED134B0)
+#define BDPMKFANNDM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED13410)
 
-inline static constexpr unsigned int BDPMKFANNDM_TypeDefinitionIndex = 24547;
+inline static constexpr unsigned int BDPMKFANNDM_TypeDefinitionIndex = 25197;
 
 	class BDPMKFANNDM : public ::RPG::GameCore::PredicateConfig
 	{
 	public:
-		::Il2CppArray<::System::String*>* BILPBCJAANO; // 0x20
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::Il2CppArray<::System::String*>* BILPBCJAANO; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BDPMKFANNDM_CTOR_OFFSET))(this);

@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleSetNextScoreDelta; }
 
-#define ACBOOOPNFEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F9150)
-#define ACBOOOPNFEC_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1D9F9160)
+#define ACBOOOPNFEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83D0C0)
+#define ACBOOOPNFEC_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E83D0D0)
 
-inline static constexpr unsigned int ACBOOOPNFEC_TypeDefinitionIndex = 44106;
+inline static constexpr unsigned int ACBOOOPNFEC_TypeDefinitionIndex = 44764;
 
 	class ACBOOOPNFEC : public ::BKABEBEPPJK
 	{

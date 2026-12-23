@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int Quality_TypeDefinitionIndex = 38465;
+	inline static constexpr unsigned int Quality_TypeDefinitionIndex = 39125;
 
 	enum class Quality : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/EntitasException.h"
 
-#define ENTITAS_SINGLEENTITYEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759CA90)
+#define ENTITAS_SINGLEENTITYEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96530)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int SingleEntityException_TypeDefinitionIndex = 10032;
+	inline static constexpr unsigned int SingleEntityException_TypeDefinitionIndex = 10161;
 
 	class SingleEntityException : public ::Entitas::EntitasException
 	{

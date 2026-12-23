@@ -7,12 +7,12 @@ namespace RPG::GameCore { class PerformanceAudioEventConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_PERFORMANCEAUDIOEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB0FFB0)
-#define RPG_GAMECORE_PERFORMANCEAUDIOEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB0FD30)
+#define RPG_GAMECORE_PERFORMANCEAUDIOEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9BA560)
+#define RPG_GAMECORE_PERFORMANCEAUDIOEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9BA2E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceAudioEventConfig_TypeDefinitionIndex = 16554;
+	inline static constexpr unsigned int PerformanceAudioEventConfig_TypeDefinitionIndex = 16985;
 
 	class PerformanceAudioEventConfig : public ::RPG::GameCore::JsonConfig
 	{

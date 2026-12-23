@@ -5,22 +5,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TreasureDungeonAvatarConfigRow; }
 
-#define RPG_GAMECORE_TREASUREDUNGEONAVATARCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE52040)
-#define RPG_GAMECORE_TREASUREDUNGEONAVATARCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE51800)
+#define RPG_GAMECORE_TREASUREDUNGEONAVATARCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCFBE90)
+#define RPG_GAMECORE_TREASUREDUNGEONAVATARCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCFB650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TreasureDungeonAvatarConfigRow_TypeDefinitionIndex = 12605;
+	inline static constexpr unsigned int TreasureDungeonAvatarConfigRow_TypeDefinitionIndex = 12970;
 
 	class TreasureDungeonAvatarConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Single>* FigureDiff; // 0x10
-		::System::UInt32 AvatarPickID; // 0x18
-		::System::Single FigureScale; // 0x1C
-		::RPG::Client::TextID Dialogue3; // 0x20
-		::RPG::Client::TextID Dialogue1; // 0x30
-		::RPG::Client::TextID Dialogue2; // 0x40
+		::RPG::Client::TextID Dialogue3; // 0x18
+		::RPG::Client::TextID Dialogue2; // 0x28
+		::RPG::Client::TextID Dialogue1; // 0x38
+		::System::UInt32 AvatarPickID; // 0x48
+		::System::Single FigureScale; // 0x4C
 		::System::UInt32 SpecialAvataID; // 0x50
 		::System::Void _ctor()
 		{

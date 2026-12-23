@@ -5,25 +5,25 @@ namespace RPG::Client { class FiveDimStaffRollUISlot; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_FIVEDIMSTAFFROLLUISLOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD9BE5E0)
-#define RPG_CLIENT_FIVEDIMSTAFFROLLUISLOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD9BE620)
-#define RPG_CLIENT_FIVEDIMSTAFFROLLUISLOT___C___ENSUREINITIALIZED_B__13_0_OFFSET UNITYSDK_OFFSET(0xD9BE630)
+#define RPG_CLIENT_FIVEDIMSTAFFROLLUISLOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE349B40)
+#define RPG_CLIENT_FIVEDIMSTAFFROLLUISLOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE349B80)
+#define RPG_CLIENT_FIVEDIMSTAFFROLLUISLOT___C___ENSUREINITIALIZED_B__13_0_OFFSET UNITYSDK_OFFSET(0xE349B90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FiveDimStaffRollUISlot___c_TypeDefinitionIndex = 61687;
+	inline static constexpr unsigned int FiveDimStaffRollUISlot___c_TypeDefinitionIndex = 62841;
 
 	class FiveDimStaffRollUISlot___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68A60);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6A610);
 		}
 
 		static ::System::Action_1<::RPG::Client::FiveDimStaffRollUISlot*>** StaticGet___9__13_0()
 		{
-			return (::System::Action_1<::RPG::Client::FiveDimStaffRollUISlot*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68A68);
+			return (::System::Action_1<::RPG::Client::FiveDimStaffRollUISlot*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6A618);
 		}
 
 		static ::System::Void _cctor()

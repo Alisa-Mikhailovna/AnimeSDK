@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int FadingEntryResolveResult_TypeDefinitionIndex = 76083;
+	inline static constexpr unsigned int FadingEntryResolveResult_TypeDefinitionIndex = 77315;
 
 	enum class FadingEntryResolveResult : ::System::Int32
 	{

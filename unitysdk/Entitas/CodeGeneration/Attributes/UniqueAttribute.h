@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define ENTITAS_CODEGENERATION_ATTRIBUTES_UNIQUEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1759C8F0)
+#define ENTITAS_CODEGENERATION_ATTRIBUTES_UNIQUEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96390)
 
 namespace Entitas::CodeGeneration::Attributes
 {
-	inline static constexpr unsigned int UniqueAttribute_TypeDefinitionIndex = 10097;
+	inline static constexpr unsigned int UniqueAttribute_TypeDefinitionIndex = 10226;
 
 	class UniqueAttribute : public ::System::Attribute
 	{

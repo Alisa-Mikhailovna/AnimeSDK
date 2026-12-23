@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialGuideUIContextType_TypeDefinitionIndex = 25301;
+	inline static constexpr unsigned int TutorialGuideUIContextType_TypeDefinitionIndex = 25958;
 
 	enum class TutorialGuideUIContextType : ::System::Int32
 	{

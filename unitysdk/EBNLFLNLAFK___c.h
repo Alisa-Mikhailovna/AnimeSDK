@@ -4,18 +4,18 @@
 class EBNLFLNLAFK;
 namespace System { class Object; }
 
-#define EBNLFLNLAFK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F542600)
-#define EBNLFLNLAFK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F542640)
-#define EBNLFLNLAFK___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F542650)
+#define EBNLFLNLAFK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20411DC0)
+#define EBNLFLNLAFK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20411E00)
+#define EBNLFLNLAFK___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20411E10)
 
-inline static constexpr unsigned int EBNLFLNLAFK___c_TypeDefinitionIndex = 33202;
+inline static constexpr unsigned int EBNLFLNLAFK___c_TypeDefinitionIndex = 33960;
 
 	class EBNLFLNLAFK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4C410);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BC20);
 		}
 
 		static ::System::Void _cctor()

@@ -6,21 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTalkNameConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUETALKNAMECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC437C0)
-#define RPG_GAMECORE_ROGUETALKNAMECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC430E0)
+#define RPG_GAMECORE_ROGUETALKNAMECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAEA950)
+#define RPG_GAMECORE_ROGUETALKNAMECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAEA270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTalkNameConfigRow_TypeDefinitionIndex = 14965;
+	inline static constexpr unsigned int RogueTalkNameConfigRow_TypeDefinitionIndex = 15333;
 
 	class RogueTalkNameConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::System::UInt32 TalkNameID; // 0x18
-		::System::UInt32 ImageID; // 0x1C
-		::RPG::Client::TextID Name; // 0x20
-		::RPG::Client::TextID SubName; // 0x30
+		::RPG::Client::TextID Name; // 0x18
+		::RPG::Client::TextID SubName; // 0x28
+		::System::UInt32 TalkNameID; // 0x38
+		::System::UInt32 ImageID; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUETALKNAMECONFIGROW_CTOR_OFFSET))(this);

@@ -7,12 +7,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NBEPIIGJDKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAF6290)
-#define NBEPIIGJDKP_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DAF6530)
-#define NBEPIIGJDKP_FILTER_OFFSET UNITYSDK_OFFSET(0x1DAF6430)
-#define NBEPIIGJDKP_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1DAF6310)
+#define NBEPIIGJDKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9488F0)
+#define NBEPIIGJDKP_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E948BA0)
+#define NBEPIIGJDKP_FILTER_OFFSET UNITYSDK_OFFSET(0x1E948A90)
+#define NBEPIIGJDKP_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1E948970)
 
-inline static constexpr unsigned int NBEPIIGJDKP_TypeDefinitionIndex = 43855;
+inline static constexpr unsigned int NBEPIIGJDKP_TypeDefinitionIndex = 44513;
 
 	class NBEPIIGJDKP
 	{

@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BEIJEMIDDMF_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DEAB030)
-#define BEIJEMIDDMF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DEAB630)
-#define BEIJEMIDDMF_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DEAB1A0)
-#define BEIJEMIDDMF_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DEAAA60)
-#define BEIJEMIDDMF_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DEAACF0)
-#define BEIJEMIDDMF_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DEAB240)
-#define BEIJEMIDDMF_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DEAB290)
-#define BEIJEMIDDMF_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DEAB070)
-#define BEIJEMIDDMF_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DEAAC90)
-#define BEIJEMIDDMF_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DEAAE60)
-#define BEIJEMIDDMF_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DEAB100)
-#define BEIJEMIDDMF_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DEAA9E0)
+#define BEIJEMIDDMF_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ED164D0)
+#define BEIJEMIDDMF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED16AD0)
+#define BEIJEMIDDMF_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ED16640)
+#define BEIJEMIDDMF_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ED15F00)
+#define BEIJEMIDDMF_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ED16190)
+#define BEIJEMIDDMF_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ED166E0)
+#define BEIJEMIDDMF_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ED16730)
+#define BEIJEMIDDMF_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ED16510)
+#define BEIJEMIDDMF_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ED16130)
+#define BEIJEMIDDMF_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ED16300)
+#define BEIJEMIDDMF_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ED165A0)
+#define BEIJEMIDDMF_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ED15E80)
 
-inline static constexpr unsigned int BEIJEMIDDMF_TypeDefinitionIndex = 11695;
+inline static constexpr unsigned int BEIJEMIDDMF_TypeDefinitionIndex = 12058;
 
 	class BEIJEMIDDMF : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0x32D10);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::FKMKAAOPIKF*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::FKMKAAOPIKF*>**)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0x32D18);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::FKMKAAOPIKF*>**)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0x39720);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0x32D20);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0x39728);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0x39730);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0xAC00);
+			return (::System::Boolean*)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0xD710);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0xAC01);
+			return (::System::Byte*)UnitySDK::FromName("", "BEIJEMIDDMF")->GetStaticField(0xD711);
 		}
 
 		static ::System::Void _cctor()

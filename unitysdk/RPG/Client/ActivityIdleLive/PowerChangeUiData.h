@@ -4,7 +4,7 @@
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int PowerChangeUiData_TypeDefinitionIndex = 77758;
+	inline static constexpr unsigned int PowerChangeUiData_TypeDefinitionIndex = 79002;
 
 	struct alignas(4) PowerChangeUiData
 	{

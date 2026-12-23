@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class SmellPropConfig; }
 
-#define RPG_GAMECORE_SMELLPROPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED030B0)
-#define RPG_GAMECORE_SMELLPROPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED02F00)
+#define RPG_GAMECORE_SMELLPROPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4AB00)
+#define RPG_GAMECORE_SMELLPROPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC4A970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SmellPropConfig_TypeDefinitionIndex = 20848;
+	inline static constexpr unsigned int SmellPropConfig_TypeDefinitionIndex = 21495;
 
 	class SmellPropConfig : public ::RPG::GameCore::JsonConfig
 	{

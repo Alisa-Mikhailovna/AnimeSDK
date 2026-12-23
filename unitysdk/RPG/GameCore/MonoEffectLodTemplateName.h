@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonoEffectLodTemplateName_TypeDefinitionIndex = 10503;
+	inline static constexpr unsigned int MonoEffectLodTemplateName_TypeDefinitionIndex = 10794;
 
 	enum class MonoEffectLodTemplateName : ::System::Int32
 	{

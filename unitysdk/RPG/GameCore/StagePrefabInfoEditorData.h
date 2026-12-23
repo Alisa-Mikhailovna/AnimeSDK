@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StagePrefabInfoEditorData; }
 
-#define RPG_GAMECORE_STAGEPREFABINFOEDITORDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED25270)
-#define RPG_GAMECORE_STAGEPREFABINFOEDITORDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED25230)
+#define RPG_GAMECORE_STAGEPREFABINFOEDITORDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6D060)
+#define RPG_GAMECORE_STAGEPREFABINFOEDITORDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6D020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StagePrefabInfoEditorData_TypeDefinitionIndex = 19303;
+	inline static constexpr unsigned int StagePrefabInfoEditorData_TypeDefinitionIndex = 19930;
 
 	class StagePrefabInfoEditorData : public ::RPG::GameCore::JsonConfig
 	{

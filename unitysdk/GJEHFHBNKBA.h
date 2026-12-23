@@ -6,21 +6,21 @@ class KFELGAIGHAP;
 namespace RPG::GameCore { class PredicateToMakeFail; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GJEHFHBNKBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1699D810)
-#define GJEHFHBNKBA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1699D970)
-#define GJEHFHBNKBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1699DAD0)
-#define GJEHFHBNKBA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1699DD30)
-#define GJEHFHBNKBA_TICK_OFFSET UNITYSDK_OFFSET(0x1699DF80)
+#define GJEHFHBNKBA_CTOR_OFFSET UNITYSDK_OFFSET(0x174F7370)
+#define GJEHFHBNKBA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174F74D0)
+#define GJEHFHBNKBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174F7630)
+#define GJEHFHBNKBA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x174F7890)
+#define GJEHFHBNKBA_TICK_OFFSET UNITYSDK_OFFSET(0x174F7AE0)
 
-inline static constexpr unsigned int GJEHFHBNKBA_TypeDefinitionIndex = 56446;
+inline static constexpr unsigned int GJEHFHBNKBA_TypeDefinitionIndex = 57575;
 
 	class GJEHFHBNKBA : public ::GELIALJDFBL
 	{
 	public:
-		::KFELGAIGHAP* CHOOMNGLJHI; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::RPG::GameCore::PredicateToMakeFail* OFKGLJOAMLD; // 0x28
-		::GELIALJDFBL* LLHKOFLJFCH; // 0x30
+		::GELIALJDFBL* LLHKOFLJFCH; // 0x18
+		::RPG::GameCore::PredicateToMakeFail* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::KFELGAIGHAP* CHOOMNGLJHI; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PredicateToMakeFail* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PredicateToMakeFail*))((::PBYTE)hIl2Cpp + GJEHFHBNKBA_CTOR_OFFSET))(this, a1, a2);

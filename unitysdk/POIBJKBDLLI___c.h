@@ -4,18 +4,18 @@
 class POIBJKBDLLI;
 namespace System { class Object; }
 
-#define POIBJKBDLLI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F27E340)
-#define POIBJKBDLLI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F27E380)
-#define POIBJKBDLLI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F27E390)
+#define POIBJKBDLLI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201473B0)
+#define POIBJKBDLLI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201473F0)
+#define POIBJKBDLLI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20147400)
 
-inline static constexpr unsigned int POIBJKBDLLI___c_TypeDefinitionIndex = 30414;
+inline static constexpr unsigned int POIBJKBDLLI___c_TypeDefinitionIndex = 31172;
 
 	class POIBJKBDLLI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x466B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28BD0);
 		}
 
 		static ::System::Void _cctor()

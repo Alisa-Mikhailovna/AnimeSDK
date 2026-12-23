@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MiniMapZone; }
 
-#define RPG_CLIENT_UNLOCKSECTIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEECF4F0)
+#define RPG_CLIENT_UNLOCKSECTIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF8C2970)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UnlockSectionInfo_TypeDefinitionIndex = 62028;
+	inline static constexpr unsigned int UnlockSectionInfo_TypeDefinitionIndex = 63189;
 
 	class UnlockSectionInfo : public ::System::Object
 	{

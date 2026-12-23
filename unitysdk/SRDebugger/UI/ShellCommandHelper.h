@@ -5,11 +5,11 @@ namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class InputField; }
 namespace UnityEngine::UI { class ScrollRect; }
 
-#define SRDEBUGGER_UI_SHELLCOMMANDHELPER_CTOR_OFFSET UNITYSDK_OFFSET(0xF47D530)
+#define SRDEBUGGER_UI_SHELLCOMMANDHELPER_CTOR_OFFSET UNITYSDK_OFFSET(0xFE51D30)
 
 namespace SRDebugger::UI
 {
-	inline static constexpr unsigned int ShellCommandHelper_TypeDefinitionIndex = 48737;
+	inline static constexpr unsigned int ShellCommandHelper_TypeDefinitionIndex = 49586;
 
 	class ShellCommandHelper : public ::UnityEngine::MonoBehaviour
 	{

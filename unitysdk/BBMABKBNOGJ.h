@@ -7,16 +7,16 @@ class NDDFLGNNMDK;
 class PEEDLCHFAFL;
 namespace Entitas { template <typename T> class IGroup_1; }
 
-#define BBMABKBNOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1708B680)
-#define BBMABKBNOGJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1708B720)
+#define BBMABKBNOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17978B00)
+#define BBMABKBNOGJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0x17978BA0)
 
-inline static constexpr unsigned int BBMABKBNOGJ_TypeDefinitionIndex = 79282;
+inline static constexpr unsigned int BBMABKBNOGJ_TypeDefinitionIndex = 80527;
 
 	class BBMABKBNOGJ : public ::System::Object
 	{
 	public:
-		::Entitas::IGroup_1<::HIOEAKHGILF*>* GJMDKJKKCKE; // 0x10
-		::PEEDLCHFAFL* PDENFEFCAGN; // 0x18
+		::PEEDLCHFAFL* PDENFEFCAGN; // 0x10
+		::Entitas::IGroup_1<::HIOEAKHGILF*>* GJMDKJKKCKE; // 0x18
 		::EFODGECFLLC* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::NDDFLGNNMDK* a1, ::PEEDLCHFAFL* a2)
 		{

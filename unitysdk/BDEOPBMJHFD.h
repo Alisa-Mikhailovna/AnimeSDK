@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define BDEOPBMJHFD_CTOR_OFFSET UNITYSDK_OFFSET(0x170BDD60)
-#define BDEOPBMJHFD_GGNBOEIMEPM_OFFSET UNITYSDK_OFFSET(0x170BDCB0)
+#define BDEOPBMJHFD_CTOR_OFFSET UNITYSDK_OFFSET(0xBB282C0)
+#define BDEOPBMJHFD_GGNBOEIMEPM_OFFSET UNITYSDK_OFFSET(0xBB28210)
 
-inline static constexpr unsigned int BDEOPBMJHFD_TypeDefinitionIndex = 70656;
+inline static constexpr unsigned int BDEOPBMJHFD_TypeDefinitionIndex = 71858;
 
 	class BDEOPBMJHFD
 	{

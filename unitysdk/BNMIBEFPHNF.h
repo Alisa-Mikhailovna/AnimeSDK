@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NFBGGNPFODM.h"
 
-#define BNMIBEFPHNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6C2550)
+#define BNMIBEFPHNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E505630)
 
-inline static constexpr unsigned int BNMIBEFPHNF_TypeDefinitionIndex = 42736;
+inline static constexpr unsigned int BNMIBEFPHNF_TypeDefinitionIndex = 43381;
 
 	class BNMIBEFPHNF : public ::NFBGGNPFODM
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimAnimatorListenType_TypeDefinitionIndex = 18803;
+	inline static constexpr unsigned int FiveDimAnimatorListenType_TypeDefinitionIndex = 19423;
 
 	enum class FiveDimAnimatorListenType : ::System::Int32
 	{

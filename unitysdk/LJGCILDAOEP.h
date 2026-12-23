@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LJGCILDAOEP_TypeDefinitionIndex = 12077;
+inline static constexpr unsigned int LJGCILDAOEP_TypeDefinitionIndex = 12440;
 
 	enum class LJGCILDAOEP : ::System::Int32
 	{

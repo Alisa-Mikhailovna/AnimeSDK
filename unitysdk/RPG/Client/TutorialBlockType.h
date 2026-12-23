@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TutorialBlockType_TypeDefinitionIndex = 70194;
+	inline static constexpr unsigned int TutorialBlockType_TypeDefinitionIndex = 71396;
 
 	enum class TutorialBlockType : ::System::Int32
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define OKPOIJDJFFD___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6FC6C0)
-#define OKPOIJDJFFD___C__DISPLAYCLASS0_0__APPLY_B__0_OFFSET UNITYSDK_OFFSET(0x1D6FC980)
+#define OKPOIJDJFFD___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E53F5E0)
+#define OKPOIJDJFFD___C__DISPLAYCLASS0_0__APPLY_B__0_OFFSET UNITYSDK_OFFSET(0x1E53F8A0)
 
-inline static constexpr unsigned int OKPOIJDJFFD___c__DisplayClass0_0_TypeDefinitionIndex = 42637;
+inline static constexpr unsigned int OKPOIJDJFFD___c__DisplayClass0_0_TypeDefinitionIndex = 43282;
 
 	class OKPOIJDJFFD___c__DisplayClass0_0 : public ::System::Object
 	{

@@ -6,10 +6,10 @@ class KAKADGHNMFK;
 namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define NKFCMOANIOI_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xC516D00)
-#define NKFCMOANIOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC516DC0)
+#define NKFCMOANIOI_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xCCC5160)
+#define NKFCMOANIOI_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC5220)
 
-inline static constexpr unsigned int NKFCMOANIOI_TypeDefinitionIndex = 80254;
+inline static constexpr unsigned int NKFCMOANIOI_TypeDefinitionIndex = 81835;
 
 	class NKFCMOANIOI : public ::System::Object
 	{

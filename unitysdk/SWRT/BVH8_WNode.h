@@ -3,24 +3,24 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define SWRT_BVH8_WNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE28C50)
+#define SWRT_BVH8_WNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC90620)
 
 namespace SWRT
 {
-	inline static constexpr unsigned int BVH8_WNode_TypeDefinitionIndex = 38427;
+	inline static constexpr unsigned int BVH8_WNode_TypeDefinitionIndex = 39087;
 
 	class BVH8_WNode : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Int32>* CPrimIndex; // 0x10
-		::Il2CppArray<::System::Int32>* CNodeIndex; // 0x18
-		::Il2CppArray<::UnityEngine::Vector3>* CAABBMax; // 0x20
-		::Il2CppArray<::UnityEngine::Vector3>* CAABBMin; // 0x28
-		::Il2CppArray<::System::Int32>* CPrimCount; // 0x30
-		::Il2CppArray<::System::Int32>* CType; // 0x38
-		::UnityEngine::Vector3 AABBMin; // 0x40
-		::System::Int32 CNodeBaseIndex; // 0x4C
-		::System::Int32 CPrimBaseIndex; // 0x50
+		::Il2CppArray<::UnityEngine::Vector3>* CAABBMin; // 0x18
+		::Il2CppArray<::System::Int32>* CPrimCount; // 0x20
+		::Il2CppArray<::System::Int32>* CType; // 0x28
+		::Il2CppArray<::System::Int32>* CNodeIndex; // 0x30
+		::Il2CppArray<::UnityEngine::Vector3>* CAABBMax; // 0x38
+		::System::Int32 CNodeBaseIndex; // 0x40
+		::System::Int32 CPrimBaseIndex; // 0x44
+		::UnityEngine::Vector3 AABBMin; // 0x48
 		::UnityEngine::Vector3 AABBMax; // 0x54
 		::System::Void _ctor()
 		{

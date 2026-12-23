@@ -2,18 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define NGIOCFNJNKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC4855F0)
-#define NGIOCFNJNKB_GET_CMDID_OFFSET UNITYSDK_OFFSET(0xC4855D0)
-#define NGIOCFNJNKB_GET_TIMEOUTMS_OFFSET UNITYSDK_OFFSET(0xC4855E0)
+#define NGIOCFNJNKB_CTOR_OFFSET UNITYSDK_OFFSET(0xCC2E4A0)
+#define NGIOCFNJNKB_GET_CMDID_OFFSET UNITYSDK_OFFSET(0xCC2E480)
+#define NGIOCFNJNKB_GET_TIMEOUTMS_OFFSET UNITYSDK_OFFSET(0xCC2E490)
 
-inline static constexpr unsigned int NGIOCFNJNKB_TypeDefinitionIndex = 71358;
+inline static constexpr unsigned int NGIOCFNJNKB_TypeDefinitionIndex = 72564;
 
 	class NGIOCFNJNKB : public ::System::Exception
 	{
 	public:
-		::System::UInt16 _CmdID_k__BackingField; // 0x88
-		::System::Byte _padding0[0x2];
-		::System::Int32 _TimeoutMs_k__BackingField; // 0x8C
+		::System::Int32 _TimeoutMs_k__BackingField; // 0x88
+		::System::UInt16 _CmdID_k__BackingField; // 0x8C
 		::System::Void _ctor(::System::UInt16 a1, ::System::Int32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt16, ::System::Int32))((::PBYTE)hIl2Cpp + NGIOCFNJNKB_CTOR_OFFSET))(this, a1, a2);

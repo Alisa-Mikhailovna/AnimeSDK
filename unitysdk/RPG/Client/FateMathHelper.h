@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define RPG_CLIENT_FATEMATHHELPER_FIXPOINT2PERCENTAGEINT_OFFSET UNITYSDK_OFFSET(0xD86D240)
+#define RPG_CLIENT_FATEMATHHELPER_FIXPOINT2PERCENTAGEINT_OFFSET UNITYSDK_OFFSET(0xE204750)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateMathHelper_TypeDefinitionIndex = 65470;
+	inline static constexpr unsigned int FateMathHelper_TypeDefinitionIndex = 66658;
 
 	class FateMathHelper : public ::System::Object
 	{

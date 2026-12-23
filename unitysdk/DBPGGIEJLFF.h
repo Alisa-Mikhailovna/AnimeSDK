@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimTrampolineConfig; }
 
-#define DBPGGIEJLFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBDDEE0)
+#define DBPGGIEJLFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4B440)
 
-inline static constexpr unsigned int DBPGGIEJLFF_TypeDefinitionIndex = 44432;
+inline static constexpr unsigned int DBPGGIEJLFF_TypeDefinitionIndex = 45090;
 
 	class DBPGGIEJLFF : public ::System::Object
 	{

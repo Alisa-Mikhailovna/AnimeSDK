@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EndReShaSceneSelection; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KIJKNAILHBA_CTOR_OFFSET UNITYSDK_OFFSET(0xBCC8930)
-#define KIJKNAILHBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCC8960)
+#define KIJKNAILHBA_CTOR_OFFSET UNITYSDK_OFFSET(0xC3BE8A0)
+#define KIJKNAILHBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3BE8D0)
 
-inline static constexpr unsigned int KIJKNAILHBA_TypeDefinitionIndex = 53893;
+inline static constexpr unsigned int KIJKNAILHBA_TypeDefinitionIndex = 55022;
 
 	class KIJKNAILHBA
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int SmoothMask_Type_TypeDefinitionIndex = 6859;
+	inline static constexpr unsigned int SmoothMask_Type_TypeDefinitionIndex = 6872;
 
 	enum class SmoothMask_Type : ::System::Int32
 	{

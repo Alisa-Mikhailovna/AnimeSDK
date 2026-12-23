@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 class GDBCOMIAEDD;
 
-#define BANMMCONAFC___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D01470)
-#define BANMMCONAFC___C__DISPLAYCLASS11_0___DOSPLIT_B__0_OFFSET UNITYSDK_OFFSET(0x16D01E80)
+#define BANMMCONAFC___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1795ECC0)
+#define BANMMCONAFC___C__DISPLAYCLASS11_0___DOSPLIT_B__0_OFFSET UNITYSDK_OFFSET(0x1795F6D0)
 
-inline static constexpr unsigned int BANMMCONAFC___c__DisplayClass11_0_TypeDefinitionIndex = 80634;
+inline static constexpr unsigned int BANMMCONAFC___c__DisplayClass11_0_TypeDefinitionIndex = 82215;
 
 	class BANMMCONAFC___c__DisplayClass11_0 : public ::System::Object
 	{

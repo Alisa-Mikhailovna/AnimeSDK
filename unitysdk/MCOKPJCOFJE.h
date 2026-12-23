@@ -3,10 +3,10 @@
 class NKGIHJEMCDA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MCOKPJCOFJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC137290)
-#define MCOKPJCOFJE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1372C0)
+#define MCOKPJCOFJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B7CF0)
+#define MCOKPJCOFJE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8B7D20)
 
-inline static constexpr unsigned int MCOKPJCOFJE_TypeDefinitionIndex = 55052;
+inline static constexpr unsigned int MCOKPJCOFJE_TypeDefinitionIndex = 56181;
 
 	class MCOKPJCOFJE
 	{

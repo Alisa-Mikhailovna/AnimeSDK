@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FLIMHAFFHCE_CTOR_OFFSET UNITYSDK_OFFSET(0x167A4CC0)
-#define FLIMHAFFHCE_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x167A4BF0)
+#define FLIMHAFFHCE_CTOR_OFFSET UNITYSDK_OFFSET(0x17297B20)
+#define FLIMHAFFHCE_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x17297A50)
 
-inline static constexpr unsigned int FLIMHAFFHCE_TypeDefinitionIndex = 63859;
+inline static constexpr unsigned int FLIMHAFFHCE_TypeDefinitionIndex = 65036;
 
 	class FLIMHAFFHCE : public ::System::Object
 	{

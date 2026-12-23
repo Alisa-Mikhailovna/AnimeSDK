@@ -9,12 +9,12 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace ZXing::Common { class BitMatrix; }
 namespace ZXing::OneD { class EAN13Writer; }
 
-#define ZXING_ONED_UPCAWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x20966AB0)
-#define ZXING_ONED_UPCAWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x209769B0)
+#define ZXING_ONED_UPCAWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x2185DE60)
+#define ZXING_ONED_UPCAWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x2186DDB0)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int UPCAWriter_TypeDefinitionIndex = 7017;
+	inline static constexpr unsigned int UPCAWriter_TypeDefinitionIndex = 7030;
 
 	class UPCAWriter : public ::System::Object
 	{

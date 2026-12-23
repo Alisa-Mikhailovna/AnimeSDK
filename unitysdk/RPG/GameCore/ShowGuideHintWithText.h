@@ -13,13 +13,13 @@ namespace RPG::GameCore { class TutorialGuideShowConfig; }
 namespace RPG::GameCore { class TutorialGuideUIContextConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWGUIDEHINTWITHTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF0850)
-#define RPG_GAMECORE_SHOWGUIDEHINTWITHTEXT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF0870)
-#define RPG_GAMECORE_SHOWGUIDEHINTWITHTEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF0810)
+#define RPG_GAMECORE_SHOWGUIDEHINTWITHTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC381D0)
+#define RPG_GAMECORE_SHOWGUIDEHINTWITHTEXT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC381F0)
+#define RPG_GAMECORE_SHOWGUIDEHINTWITHTEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC38190)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowGuideHintWithText_TypeDefinitionIndex = 24787;
+	inline static constexpr unsigned int ShowGuideHintWithText_TypeDefinitionIndex = 25439;
 
 	class ShowGuideHintWithText : public ::RPG::GameCore::TaskConfig
 	{

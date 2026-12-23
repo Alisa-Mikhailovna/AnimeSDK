@@ -4,20 +4,20 @@
 namespace Proto { class UpdateFeatureSwitchScNotify; }
 namespace System { class Object; }
 
-#define PROTO_UPDATEFEATURESWITCHSCNOTIFY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2EC3F0)
-#define PROTO_UPDATEFEATURESWITCHSCNOTIFY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2EC420)
-#define PROTO_UPDATEFEATURESWITCHSCNOTIFY___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F2EC430)
+#define PROTO_UPDATEFEATURESWITCHSCNOTIFY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201B4EB0)
+#define PROTO_UPDATEFEATURESWITCHSCNOTIFY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201B4EE0)
+#define PROTO_UPDATEFEATURESWITCHSCNOTIFY___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x201B4EF0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int UpdateFeatureSwitchScNotify___c_TypeDefinitionIndex = 33010;
+	inline static constexpr unsigned int UpdateFeatureSwitchScNotify___c_TypeDefinitionIndex = 33768;
 
 	class UpdateFeatureSwitchScNotify___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x53400);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x30FB0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityBeModelChargeHint_TypeDefinitionIndex = 57232;
+	inline static constexpr unsigned int ActivityBeModelChargeHint_TypeDefinitionIndex = 58363;
 
 	enum class ActivityBeModelChargeHint : ::System::Int32
 	{

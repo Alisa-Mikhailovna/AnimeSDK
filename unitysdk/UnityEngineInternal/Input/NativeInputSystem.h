@@ -8,28 +8,28 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngineInternal::Input { class NativeUpdateCallback; }
 
-#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_CCTOR_OFFSET UNITYSDK_OFFSET(0x20722000)
-#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_NOTIFYBEFOREUPDATE_OFFSET UNITYSDK_OFFSET(0x20722020)
-#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_NOTIFYDEVICEDISCOVERED_OFFSET UNITYSDK_OFFSET(0x20722110)
-#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_NOTIFYUPDATE_OFFSET UNITYSDK_OFFSET(0x20722080)
-#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_SET_HASDEVICEDISCOVEREDCALLBACK_OFFSET UNITYSDK_OFFSET(0x20722010)
-#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_SHOULDRUNUPDATE_OFFSET UNITYSDK_OFFSET(0x20722180)
+#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_CCTOR_OFFSET UNITYSDK_OFFSET(0x216182B0)
+#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_NOTIFYBEFOREUPDATE_OFFSET UNITYSDK_OFFSET(0x216182D0)
+#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_NOTIFYDEVICEDISCOVERED_OFFSET UNITYSDK_OFFSET(0x216183C0)
+#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_NOTIFYUPDATE_OFFSET UNITYSDK_OFFSET(0x21618330)
+#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_SET_HASDEVICEDISCOVEREDCALLBACK_OFFSET UNITYSDK_OFFSET(0x216182C0)
+#define UNITYENGINEINTERNAL_INPUT_NATIVEINPUTSYSTEM_SHOULDRUNUPDATE_OFFSET UNITYSDK_OFFSET(0x21618430)
 
 namespace UnityEngineInternal::Input
 {
-	inline static constexpr unsigned int NativeInputSystem_TypeDefinitionIndex = 5801;
+	inline static constexpr unsigned int NativeInputSystem_TypeDefinitionIndex = 5814;
 
 	class NativeInputSystem : public ::System::Object
 	{
 	public:
-		static ::System::Action_2<::System::Int32, ::System::String*>** StaticGet_s_OnDeviceDiscoveredCallback()
-		{
-			return (::System::Action_2<::System::Int32, ::System::String*>**)UnitySDK::FromName("UnityEngineInternal.Input", "NativeInputSystem")->GetStaticField(0x380);
-		}
-
 		static ::System::Action_1<::UnityEngineInternal::Input::NativeInputUpdateType>** StaticGet_onBeforeUpdate()
 		{
-			return (::System::Action_1<::UnityEngineInternal::Input::NativeInputUpdateType>**)UnitySDK::FromName("UnityEngineInternal.Input", "NativeInputSystem")->GetStaticField(0x388);
+			return (::System::Action_1<::UnityEngineInternal::Input::NativeInputUpdateType>**)UnitySDK::FromName("UnityEngineInternal.Input", "NativeInputSystem")->GetStaticField(0x380);
+		}
+
+		static ::UnityEngineInternal::Input::NativeUpdateCallback** StaticGet_onUpdate()
+		{
+			return (::UnityEngineInternal::Input::NativeUpdateCallback**)UnitySDK::FromName("UnityEngineInternal.Input", "NativeInputSystem")->GetStaticField(0x388);
 		}
 
 		static ::System::Func_2<::UnityEngineInternal::Input::NativeInputUpdateType, ::System::Boolean>** StaticGet_onShouldRunUpdate()
@@ -37,9 +37,9 @@ namespace UnityEngineInternal::Input
 			return (::System::Func_2<::UnityEngineInternal::Input::NativeInputUpdateType, ::System::Boolean>**)UnitySDK::FromName("UnityEngineInternal.Input", "NativeInputSystem")->GetStaticField(0x390);
 		}
 
-		static ::UnityEngineInternal::Input::NativeUpdateCallback** StaticGet_onUpdate()
+		static ::System::Action_2<::System::Int32, ::System::String*>** StaticGet_s_OnDeviceDiscoveredCallback()
 		{
-			return (::UnityEngineInternal::Input::NativeUpdateCallback**)UnitySDK::FromName("UnityEngineInternal.Input", "NativeInputSystem")->GetStaticField(0x398);
+			return (::System::Action_2<::System::Int32, ::System::String*>**)UnitySDK::FromName("UnityEngineInternal.Input", "NativeInputSystem")->GetStaticField(0x398);
 		}
 
 		static ::System::Void _cctor()

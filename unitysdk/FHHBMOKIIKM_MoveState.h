@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FHHBMOKIIKM_MoveState_TypeDefinitionIndex = 54772;
+inline static constexpr unsigned int FHHBMOKIIKM_MoveState_TypeDefinitionIndex = 55901;
 
 	enum class FHHBMOKIIKM_MoveState : ::System::Int32
 	{

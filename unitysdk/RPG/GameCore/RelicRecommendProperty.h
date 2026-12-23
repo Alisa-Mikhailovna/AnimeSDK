@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RelicRecommendProperty; }
 
-#define RPG_GAMECORE_RELICRECOMMENDPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB98280)
-#define RPG_GAMECORE_RELICRECOMMENDPROPERTY_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB98160)
+#define RPG_GAMECORE_RELICRECOMMENDPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA702F0)
+#define RPG_GAMECORE_RELICRECOMMENDPROPERTY_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA701D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RelicRecommendProperty_TypeDefinitionIndex = 12830;
+	inline static constexpr unsigned int RelicRecommendProperty_TypeDefinitionIndex = 13193;
 
 	class RelicRecommendProperty : public ::System::Object
 	{

@@ -7,12 +7,12 @@ namespace RPG::Client::Pet { class IPetLineup; }
 namespace System { template <typename T> class WeakReference_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define OKJEPNABOFA_AGHCACKCDAM_OFFSET UNITYSDK_OFFSET(0xC7D5280)
-#define OKJEPNABOFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D5160)
-#define OKJEPNABOFA_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xC7D5230)
-#define OKJEPNABOFA_JIFPIGBJFEH_OFFSET UNITYSDK_OFFSET(0xC7D52D0)
+#define OKJEPNABOFA_AGHCACKCDAM_OFFSET UNITYSDK_OFFSET(0xCFCEDA0)
+#define OKJEPNABOFA_CTOR_OFFSET UNITYSDK_OFFSET(0xCFCEC80)
+#define OKJEPNABOFA_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xCFCED50)
+#define OKJEPNABOFA_JIFPIGBJFEH_OFFSET UNITYSDK_OFFSET(0xCFCEDF0)
 
-inline static constexpr unsigned int OKJEPNABOFA_TypeDefinitionIndex = 78039;
+inline static constexpr unsigned int OKJEPNABOFA_TypeDefinitionIndex = 79284;
 
 	class OKJEPNABOFA : public ::System::Object
 	{

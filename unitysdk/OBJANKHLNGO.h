@@ -7,12 +7,12 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define OBJANKHLNGO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF3B0B0)
-#define OBJANKHLNGO_IKLFLLHAODA_OFFSET UNITYSDK_OFFSET(0x1FF3AEE0)
-#define OBJANKHLNGO_JFIAEFHJCEP_OFFSET UNITYSDK_OFFSET(0x1FF3A740)
-#define OBJANKHLNGO_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x1FF3AF20)
+#define OBJANKHLNGO_CTOR_OFFSET UNITYSDK_OFFSET(0x20E2B7A0)
+#define OBJANKHLNGO_IKLFLLHAODA_OFFSET UNITYSDK_OFFSET(0x20E2B5D0)
+#define OBJANKHLNGO_JFIAEFHJCEP_OFFSET UNITYSDK_OFFSET(0x20E2AE10)
+#define OBJANKHLNGO_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x20E2B610)
 
-inline static constexpr unsigned int OBJANKHLNGO_TypeDefinitionIndex = 45339;
+inline static constexpr unsigned int OBJANKHLNGO_TypeDefinitionIndex = 46163;
 
 	class OBJANKHLNGO : public ::System::Object
 	{

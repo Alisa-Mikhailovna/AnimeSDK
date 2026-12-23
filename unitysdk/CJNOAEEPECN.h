@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define CJNOAEEPECN_CTOR_OFFSET UNITYSDK_OFFSET(0xE08AD10)
+#define CJNOAEEPECN_CTOR_OFFSET UNITYSDK_OFFSET(0xEA97060)
 
-inline static constexpr unsigned int CJNOAEEPECN_TypeDefinitionIndex = 62521;
+inline static constexpr unsigned int CJNOAEEPECN_TypeDefinitionIndex = 63682;
 
 	class CJNOAEEPECN : public ::System::Exception
 	{

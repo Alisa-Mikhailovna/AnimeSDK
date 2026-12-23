@@ -9,13 +9,13 @@ namespace UnityEngine::Events { class UnityAction; }
 namespace UnityEngine::UI { class GridLayoutGroup; }
 namespace UnityEngine::UI { class ScrollRect; }
 
-#define RPG_CLIENT_MONOSCROLLVIEW_BINDVIEW_OFFSET UNITYSDK_OFFSET(0xE2B5DF0)
-#define RPG_CLIENT_MONOSCROLLVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE2B6050)
-#define RPG_CLIENT_MONOSCROLLVIEW_ONENDDRAG_OFFSET UNITYSDK_OFFSET(0xE2B5FE0)
+#define RPG_CLIENT_MONOSCROLLVIEW_BINDVIEW_OFFSET UNITYSDK_OFFSET(0xEC6AC90)
+#define RPG_CLIENT_MONOSCROLLVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xEC6AEF0)
+#define RPG_CLIENT_MONOSCROLLVIEW_ONENDDRAG_OFFSET UNITYSDK_OFFSET(0xEC6AE80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoScrollView_TypeDefinitionIndex = 74683;
+	inline static constexpr unsigned int MonoScrollView_TypeDefinitionIndex = 75897;
 
 	class MonoScrollView : public ::UnityEngine::MonoBehaviour
 	{

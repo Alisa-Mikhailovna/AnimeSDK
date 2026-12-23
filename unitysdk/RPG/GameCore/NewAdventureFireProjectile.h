@@ -6,13 +6,13 @@ namespace RPG::GameCore { class NewAdventureFireProjectile; }
 namespace RPG::GameCore { class NewProjectileConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_NEWADVENTUREFIREPROJECTILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEFB10)
-#define RPG_GAMECORE_NEWADVENTUREFIREPROJECTILE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAEFB20)
-#define RPG_GAMECORE_NEWADVENTUREFIREPROJECTILE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAEFAE0)
+#define RPG_GAMECORE_NEWADVENTUREFIREPROJECTILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99A120)
+#define RPG_GAMECORE_NEWADVENTUREFIREPROJECTILE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F99A130)
+#define RPG_GAMECORE_NEWADVENTUREFIREPROJECTILE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99A0F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NewAdventureFireProjectile_TypeDefinitionIndex = 20546;
+	inline static constexpr unsigned int NewAdventureFireProjectile_TypeDefinitionIndex = 21193;
 
 	class NewAdventureFireProjectile : public ::RPG::GameCore::AdventureFireProjectileBase
 	{

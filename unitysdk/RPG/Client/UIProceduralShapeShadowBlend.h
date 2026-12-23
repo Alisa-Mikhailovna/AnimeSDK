@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIProceduralShapeShadowBlend_TypeDefinitionIndex = 74782;
+	inline static constexpr unsigned int UIProceduralShapeShadowBlend_TypeDefinitionIndex = 76003;
 
 	enum class UIProceduralShapeShadowBlend : ::System::Int32
 	{

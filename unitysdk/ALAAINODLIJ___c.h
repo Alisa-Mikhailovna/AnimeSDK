@@ -4,18 +4,18 @@
 class ALAAINODLIJ;
 namespace System { class Object; }
 
-#define ALAAINODLIJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F68EDA0)
-#define ALAAINODLIJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F68EDE0)
-#define ALAAINODLIJ___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F68EDF0)
+#define ALAAINODLIJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20559630)
+#define ALAAINODLIJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20559670)
+#define ALAAINODLIJ___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20559680)
 
-inline static constexpr unsigned int ALAAINODLIJ___c_TypeDefinitionIndex = 34415;
+inline static constexpr unsigned int ALAAINODLIJ___c_TypeDefinitionIndex = 35173;
 
 	class ALAAINODLIJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DCE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D3D0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesBtnUnlockType_TypeDefinitionIndex = 12331;
+	inline static constexpr unsigned int PlanetFesBtnUnlockType_TypeDefinitionIndex = 12694;
 
 	enum class PlanetFesBtnUnlockType : ::System::Int32
 	{

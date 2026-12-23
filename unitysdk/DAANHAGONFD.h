@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFloorCustomStringV2; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DAANHAGONFD_CTOR_OFFSET UNITYSDK_OFFSET(0xE91D670)
-#define DAANHAGONFD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE91D6A0)
+#define DAANHAGONFD_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A4950)
+#define DAANHAGONFD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5A4980)
 
-inline static constexpr unsigned int DAANHAGONFD_TypeDefinitionIndex = 53667;
+inline static constexpr unsigned int DAANHAGONFD_TypeDefinitionIndex = 54795;
 
 	class DAANHAGONFD
 	{

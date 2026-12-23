@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightBonfireEventPoolConfig; }
 
-#define RPG_GAMECORE_GRIDFIGHTBONFIREEVENTPOOLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E931960)
-#define RPG_GAMECORE_GRIDFIGHTBONFIREEVENTPOOLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E931920)
+#define RPG_GAMECORE_GRIDFIGHTBONFIREEVENTPOOLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C1B70)
+#define RPG_GAMECORE_GRIDFIGHTBONFIREEVENTPOOLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7C1B30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightBonfireEventPoolConfig_TypeDefinitionIndex = 19781;
+	inline static constexpr unsigned int GridFightBonfireEventPoolConfig_TypeDefinitionIndex = 20408;
 
 	class GridFightBonfireEventPoolConfig : public ::RPG::GameCore::JsonConfig
 	{

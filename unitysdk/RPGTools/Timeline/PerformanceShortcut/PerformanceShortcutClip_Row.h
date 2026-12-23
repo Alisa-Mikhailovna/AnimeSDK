@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_PERFORMANCESHORTCUT_PERFORMANCESHORTCUTCLIP_ROW_CTOR_OFFSET UNITYSDK_OFFSET(0xF3EF880)
+#define RPGTOOLS_TIMELINE_PERFORMANCESHORTCUT_PERFORMANCESHORTCUTCLIP_ROW_CTOR_OFFSET UNITYSDK_OFFSET(0xFDC54E0)
 
 namespace RPGTools::Timeline::PerformanceShortcut
 {
-	inline static constexpr unsigned int PerformanceShortcutClip_Row_TypeDefinitionIndex = 49691;
+	inline static constexpr unsigned int PerformanceShortcutClip_Row_TypeDefinitionIndex = 50553;
 
 	class PerformanceShortcutClip_Row : public ::System::Object
 	{

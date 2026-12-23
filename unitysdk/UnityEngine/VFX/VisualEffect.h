@@ -4,7 +4,7 @@
 
 namespace UnityEngine::VFX
 {
-	inline static constexpr unsigned int VisualEffect_TypeDefinitionIndex = 6053;
+	inline static constexpr unsigned int VisualEffect_TypeDefinitionIndex = 6066;
 
 	class VisualEffect : public ::UnityEngine::Behaviour
 	{

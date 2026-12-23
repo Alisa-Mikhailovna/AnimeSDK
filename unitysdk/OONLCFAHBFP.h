@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/Prop/SnowballPuzzleBlockType.h"
 
-#define OONLCFAHBFP_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x2BBD0)
+#define OONLCFAHBFP_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x306C0)
 
-inline static constexpr unsigned int OONLCFAHBFP_TypeDefinitionIndex = 81639;
+inline static constexpr unsigned int OONLCFAHBFP_TypeDefinitionIndex = 83544;
 
 	struct alignas(4) OONLCFAHBFP
 	{

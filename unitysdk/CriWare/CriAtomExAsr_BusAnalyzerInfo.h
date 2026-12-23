@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CRIWARE_CRIATOMEXASR_BUSANALYZERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x305E7B0)
+#define CRIWARE_CRIATOMEXASR_BUSANALYZERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3086EB0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAsr_BusAnalyzerInfo_TypeDefinitionIndex = 40980;
+	inline static constexpr unsigned int CriAtomExAsr_BusAnalyzerInfo_TypeDefinitionIndex = 41638;
 
 	struct alignas(8) CriAtomExAsr_BusAnalyzerInfo
 	{

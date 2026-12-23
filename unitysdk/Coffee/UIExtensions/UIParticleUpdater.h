@@ -7,42 +7,42 @@ namespace Coffee::UIExtensions { class UIParticleRenderer; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_CCTOR_OFFSET UNITYSDK_OFFSET(0x17507980)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETGROUPEDRENDERERS_OFFSET UNITYSDK_OFFSET(0x175068E0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETPRIMARY_OFFSET UNITYSDK_OFFSET(0x17507820)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GET_UIPARTICLECOUNT_OFFSET UNITYSDK_OFFSET(0x17507170)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_INITIALIZEONLOAD_OFFSET UNITYSDK_OFFSET(0x175071C0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESH_OFFSET UNITYSDK_OFFSET(0x175072F0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REGISTER_1_OFFSET UNITYSDK_OFFSET(0x174FFFA0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REGISTER_OFFSET UNITYSDK_OFFSET(0x174FC370)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_UNREGISTER_1_OFFSET UNITYSDK_OFFSET(0x17500140)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x174FC720)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_CCTOR_OFFSET UNITYSDK_OFFSET(0x17E01990)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETGROUPEDRENDERERS_OFFSET UNITYSDK_OFFSET(0x17E008F0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GETPRIMARY_OFFSET UNITYSDK_OFFSET(0x17E01830)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_GET_UIPARTICLECOUNT_OFFSET UNITYSDK_OFFSET(0x17E01180)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_INITIALIZEONLOAD_OFFSET UNITYSDK_OFFSET(0x17E011D0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REFRESH_OFFSET UNITYSDK_OFFSET(0x17E01300)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REGISTER_1_OFFSET UNITYSDK_OFFSET(0x17DF9FB0)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_REGISTER_OFFSET UNITYSDK_OFFSET(0x17DF6380)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_UNREGISTER_1_OFFSET UNITYSDK_OFFSET(0x17DFA150)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEUPDATER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x17DF6730)
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleUpdater_TypeDefinitionIndex = 40875;
+	inline static constexpr unsigned int UIParticleUpdater_TypeDefinitionIndex = 41533;
 
 	class UIParticleUpdater : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleAttractor*>** StaticGet_s_ActiveAttractors()
-		{
-			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleAttractor*>**)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleUpdater")->GetStaticField(0xB80);
-		}
-
 		static ::System::Collections::Generic::HashSet_1<::System::UInt64>** StaticGet_s_UpdatedGroupIds()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt64>**)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleUpdater")->GetStaticField(0xB88);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt64>**)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleUpdater")->GetStaticField(0xC00);
+		}
+
+		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleAttractor*>** StaticGet_s_ActiveAttractors()
+		{
+			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticleAttractor*>**)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleUpdater")->GetStaticField(0xC08);
 		}
 
 		static ::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticle*>** StaticGet_s_ActiveParticles()
 		{
-			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticle*>**)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleUpdater")->GetStaticField(0xB90);
+			return (::System::Collections::Generic::List_1<::Coffee::UIExtensions::UIParticle*>**)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleUpdater")->GetStaticField(0xC10);
 		}
 
 		static ::System::Int32* StaticGet_s_FrameCount()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleUpdater")->GetStaticField(0x630);
+			return (::System::Int32*)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleUpdater")->GetStaticField(0x660);
 		}
 
 		static ::System::Void _cctor()

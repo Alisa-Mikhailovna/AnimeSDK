@@ -13,48 +13,48 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define DMDDINNHIOE_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F4C6D30)
-#define DMDDINNHIOE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4C6FD0)
-#define DMDDINNHIOE_CLONE_OFFSET UNITYSDK_OFFSET(0x1F4C68E0)
-#define DMDDINNHIOE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F4C67F0)
-#define DMDDINNHIOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C6770)
-#define DMDDINNHIOE_EBJBACCEBED_OFFSET UNITYSDK_OFFSET(0x1F4C6920)
-#define DMDDINNHIOE_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F4C6960)
-#define DMDDINNHIOE_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F4C6930)
-#define DMDDINNHIOE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F4C6AB0)
-#define DMDDINNHIOE_HAFHDJEKMKH_OFFSET UNITYSDK_OFFSET(0x1F4C6910)
-#define DMDDINNHIOE_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1F4C6730)
-#define DMDDINNHIOE_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F4C6EC0)
-#define DMDDINNHIOE_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F4C6E10)
-#define DMDDINNHIOE_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F4C6760)
-#define DMDDINNHIOE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F4C6BF0)
-#define DMDDINNHIOE_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F4C6C50)
+#define DMDDINNHIOE_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20395B10)
+#define DMDDINNHIOE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20395DB0)
+#define DMDDINNHIOE_CLONE_OFFSET UNITYSDK_OFFSET(0x203956B0)
+#define DMDDINNHIOE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x203955C0)
+#define DMDDINNHIOE_CTOR_OFFSET UNITYSDK_OFFSET(0x20395540)
+#define DMDDINNHIOE_EBJBACCEBED_OFFSET UNITYSDK_OFFSET(0x203956E0)
+#define DMDDINNHIOE_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20395730)
+#define DMDDINNHIOE_EQUALS_OFFSET UNITYSDK_OFFSET(0x20395700)
+#define DMDDINNHIOE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20395880)
+#define DMDDINNHIOE_HAFHDJEKMKH_OFFSET UNITYSDK_OFFSET(0x203956F0)
+#define DMDDINNHIOE_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20395500)
+#define DMDDINNHIOE_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20395CA0)
+#define DMDDINNHIOE_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20395BF0)
+#define DMDDINNHIOE_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20395530)
+#define DMDDINNHIOE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x203959D0)
+#define DMDDINNHIOE_WRITETO_OFFSET UNITYSDK_OFFSET(0x20395A30)
 
-inline static constexpr unsigned int DMDDINNHIOE_TypeDefinitionIndex = 31090;
+inline static constexpr unsigned int DMDDINNHIOE_TypeDefinitionIndex = 31848;
 
 	class DMDDINNHIOE : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* MLAMAIECMNO; // 0x18
-		::Google::Protobuf::Collections::RepeatedField_1<::FHLEKKNDBBE>* GNDEMCPPPFH; // 0x20
+		::Google::Protobuf::Collections::RepeatedField_1<::FHLEKKNDBBE>* GNDEMCPPPFH; // 0x18
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* MLAMAIECMNO; // 0x20
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_HCGFOHIGGAH()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "DMDDINNHIOE")->GetStaticField(0x39CA0);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "DMDDINNHIOE")->GetStaticField(0x21C90);
 		}
 
 		static ::Google::Protobuf::MessageParser_1<::DMDDINNHIOE*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::DMDDINNHIOE*>**)UnitySDK::FromName("", "DMDDINNHIOE")->GetStaticField(0x39CA8);
+			return (::Google::Protobuf::MessageParser_1<::DMDDINNHIOE*>**)UnitySDK::FromName("", "DMDDINNHIOE")->GetStaticField(0x21C98);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::FHLEKKNDBBE>** StaticGet_BPIOIMJKEEH()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::FHLEKKNDBBE>**)UnitySDK::FromName("", "DMDDINNHIOE")->GetStaticField(0x39CB0);
+			return (::Google::Protobuf::FieldCodec_1<::FHLEKKNDBBE>**)UnitySDK::FromName("", "DMDDINNHIOE")->GetStaticField(0x21CA0);
 		}
 
-		// static const ::System::Object NIMFFEFPEOF; // 0x0
 		// static const ::System::Object JIPMBLKFILM; // 0x0
+		// static const ::System::Object NIMFFEFPEOF; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DMDDINNHIOE_CTOR_OFFSET))(this);
@@ -85,14 +85,14 @@ inline static constexpr unsigned int DMDDINNHIOE_TypeDefinitionIndex = 31090;
 			return ((::DMDDINNHIOE*(*)(::PVOID))((::PBYTE)hIl2Cpp + DMDDINNHIOE_CLONE_OFFSET))(this);
 		}
 
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* HAFHDJEKMKH()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + DMDDINNHIOE_HAFHDJEKMKH_OFFSET))(this);
-		}
-
 		::Google::Protobuf::Collections::RepeatedField_1<::FHLEKKNDBBE>* EBJBACCEBED()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::FHLEKKNDBBE>*(*)(::PVOID))((::PBYTE)hIl2Cpp + DMDDINNHIOE_EBJBACCEBED_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* HAFHDJEKMKH()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + DMDDINNHIOE_HAFHDJEKMKH_OFFSET))(this);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

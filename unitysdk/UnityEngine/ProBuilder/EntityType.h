@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int EntityType_TypeDefinitionIndex = 45465;
+	inline static constexpr unsigned int EntityType_TypeDefinitionIndex = 46293;
 
 	enum class EntityType : ::System::Int32
 	{

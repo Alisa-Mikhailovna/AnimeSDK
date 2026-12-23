@@ -4,18 +4,18 @@
 class AJGFHIIBNGP;
 namespace System { class Object; }
 
-#define AJGFHIIBNGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F67D780)
-#define AJGFHIIBNGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F67D7C0)
-#define AJGFHIIBNGP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F67D7D0)
+#define AJGFHIIBNGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20547E40)
+#define AJGFHIIBNGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20547E80)
+#define AJGFHIIBNGP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20547E90)
 
-inline static constexpr unsigned int AJGFHIIBNGP___c_TypeDefinitionIndex = 35836;
+inline static constexpr unsigned int AJGFHIIBNGP___c_TypeDefinitionIndex = 36594;
 
 	class AJGFHIIBNGP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D9E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BE60);
 		}
 
 		static ::System::Void _cctor()

@@ -5,11 +5,11 @@ namespace System { class String; }
 namespace System::Text::RegularExpressions { class CaptureCollection; }
 namespace System::Text::RegularExpressions { class Group; }
 
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_CCTOR_OFFSET UNITYSDK_OFFSET(0x20367EE0)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20367F60)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x20367DF0)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_GET_CAPTURES_OFFSET UNITYSDK_OFFSET(0x20367E80)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_GET_SUCCESS_OFFSET UNITYSDK_OFFSET(0x20367E70)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_CCTOR_OFFSET UNITYSDK_OFFSET(0x21261A50)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x21261AD0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x21261960)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_GET_CAPTURES_OFFSET UNITYSDK_OFFSET(0x212619F0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_GROUP_GET_SUCCESS_OFFSET UNITYSDK_OFFSET(0x212619E0)
 
 namespace System::Text::RegularExpressions
 {
@@ -18,13 +18,13 @@ namespace System::Text::RegularExpressions
 	class Group : public ::System::Text::RegularExpressions::Capture
 	{
 	public:
-		::Il2CppArray<::System::Int32>* _caps; // 0x20
+		::System::Text::RegularExpressions::CaptureCollection* _capcoll; // 0x20
 		::System::String* _name; // 0x28
-		::System::Text::RegularExpressions::CaptureCollection* _capcoll; // 0x30
+		::Il2CppArray<::System::Int32>* _caps; // 0x30
 		::System::Int32 _capcount; // 0x38
 		static ::System::Text::RegularExpressions::Group** StaticGet__emptygroup()
 		{
-			return (::System::Text::RegularExpressions::Group**)UnitySDK::FromName("System.Text.RegularExpressions", "Group")->GetStaticField(0x39560);
+			return (::System::Text::RegularExpressions::Group**)UnitySDK::FromName("System.Text.RegularExpressions", "Group")->GetStaticField(0x490A0);
 		}
 
 		::System::Void _ctor(::System::String* a1, ::Il2CppArray<::System::Int32>* a2, ::System::Int32 a3, ::System::String* a4)

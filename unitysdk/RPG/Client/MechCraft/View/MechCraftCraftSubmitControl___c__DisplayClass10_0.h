@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class IKNPMFDGADK;
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTSUBMITCONTROL___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0C5AA0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTSUBMITCONTROL___C__DISPLAYCLASS10_0___BIND_B__0_OFFSET UNITYSDK_OFFSET(0xE0C6080)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTSUBMITCONTROL___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA4A230)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTSUBMITCONTROL___C__DISPLAYCLASS10_0___BIND_B__0_OFFSET UNITYSDK_OFFSET(0xEA4A810)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftCraftSubmitControl___c__DisplayClass10_0_TypeDefinitionIndex = 82722;
+	inline static constexpr unsigned int MechCraftCraftSubmitControl___c__DisplayClass10_0_TypeDefinitionIndex = 84632;
 
 	class MechCraftCraftSubmitControl___c__DisplayClass10_0 : public ::System::Object
 	{

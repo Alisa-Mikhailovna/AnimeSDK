@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UseAbilityOption_TypeDefinitionIndex = 55565;
+	inline static constexpr unsigned int UseAbilityOption_TypeDefinitionIndex = 56694;
 
 	enum class UseAbilityOption : ::System::UInt32
 	{

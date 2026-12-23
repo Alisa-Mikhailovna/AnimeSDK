@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class WhiteListInteractReportItem; }
 
-#define RPG_GAMECORE_WHITELISTINTERACTREPORTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEBA0B0)
-#define RPG_GAMECORE_WHITELISTINTERACTREPORTITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB9F40)
+#define RPG_GAMECORE_WHITELISTINTERACTREPORTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD64020)
+#define RPG_GAMECORE_WHITELISTINTERACTREPORTITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD63EB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WhiteListInteractReportItem_TypeDefinitionIndex = 17805;
+	inline static constexpr unsigned int WhiteListInteractReportItem_TypeDefinitionIndex = 18425;
 
 	class WhiteListInteractReportItem : public ::RPG::GameCore::JsonConfig
 	{

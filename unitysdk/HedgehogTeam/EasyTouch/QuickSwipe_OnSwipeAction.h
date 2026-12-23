@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HEDGEHOGTEAM_EASYTOUCH_QUICKSWIPE_ONSWIPEACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759A870)
+#define HEDGEHOGTEAM_EASYTOUCH_QUICKSWIPE_ONSWIPEACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E94320)
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int QuickSwipe_OnSwipeAction_TypeDefinitionIndex = 41245;
+	inline static constexpr unsigned int QuickSwipe_OnSwipeAction_TypeDefinitionIndex = 41903;
 
 	class QuickSwipe_OnSwipeAction
 	{

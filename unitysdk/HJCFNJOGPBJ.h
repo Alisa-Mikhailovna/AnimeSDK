@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HJCFNJOGPBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB1030)
+#define HJCFNJOGPBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23040)
 
-inline static constexpr unsigned int HJCFNJOGPBJ_TypeDefinitionIndex = 44721;
+inline static constexpr unsigned int HJCFNJOGPBJ_TypeDefinitionIndex = 45418;
 
 	class HJCFNJOGPBJ : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ITEMDISPLAYDATAEXTRAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDDBBE30)
+#define RPG_CLIENT_ITEMDISPLAYDATAEXTRAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE761CF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemDisplayDataExtraInfo_TypeDefinitionIndex = 67637;
+	inline static constexpr unsigned int ItemDisplayDataExtraInfo_TypeDefinitionIndex = 68829;
 
 	class ItemDisplayDataExtraInfo : public ::System::Object
 	{

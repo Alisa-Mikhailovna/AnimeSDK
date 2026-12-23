@@ -5,20 +5,20 @@ class KDJNAAOFMMJ;
 namespace RPG::GameCore { class PropStateExecute; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HKEDANCIGMG_CTOR_OFFSET UNITYSDK_OFFSET(0x16C929D0)
-#define HKEDANCIGMG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16C929E0)
-#define HKEDANCIGMG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C92A40)
-#define HKEDANCIGMG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16C92BB0)
-#define HKEDANCIGMG_TICK_OFFSET UNITYSDK_OFFSET(0x16C92C10)
+#define HKEDANCIGMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1780E0A0)
+#define HKEDANCIGMG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1780E0B0)
+#define HKEDANCIGMG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1780E110)
+#define HKEDANCIGMG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1780E280)
+#define HKEDANCIGMG_TICK_OFFSET UNITYSDK_OFFSET(0x1780E2E0)
 
-inline static constexpr unsigned int HKEDANCIGMG_TypeDefinitionIndex = 54346;
+inline static constexpr unsigned int HKEDANCIGMG_TypeDefinitionIndex = 55475;
 
 	class HKEDANCIGMG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::PropStateExecute* OFKGLJOAMLD; // 0x18
-		::KDJNAAOFMMJ* KPDELFCJIIA; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::PropStateExecute* OFKGLJOAMLD; // 0x20
+		::KDJNAAOFMMJ* KPDELFCJIIA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropStateExecute* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PropStateExecute*))((::PBYTE)hIl2Cpp + HKEDANCIGMG_CTOR_OFFSET))(this, a1, a2);

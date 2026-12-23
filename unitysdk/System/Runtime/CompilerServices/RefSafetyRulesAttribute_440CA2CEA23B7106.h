@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_REFSAFETYRULESATTRIBUTE_440CA2CEA23B7106_CTOR_OFFSET UNITYSDK_OFFSET(0x2001F970)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_REFSAFETYRULESATTRIBUTE_440CA2CEA23B7106_CTOR_OFFSET UNITYSDK_OFFSET(0x20F1B030)
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int RefSafetyRulesAttribute_440CA2CEA23B7106_TypeDefinitionIndex = 38874;
+	inline static constexpr unsigned int RefSafetyRulesAttribute_440CA2CEA23B7106_TypeDefinitionIndex = 39533;
 
 	class RefSafetyRulesAttribute_440CA2CEA23B7106 : public ::System::Attribute
 	{

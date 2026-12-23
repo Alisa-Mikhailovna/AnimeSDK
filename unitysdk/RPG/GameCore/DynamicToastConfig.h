@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicToastConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_DYNAMICTOASTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E867F70)
-#define RPG_GAMECORE_DYNAMICTOASTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E867E00)
+#define RPG_GAMECORE_DYNAMICTOASTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FCDF0)
+#define RPG_GAMECORE_DYNAMICTOASTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6FCC80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicToastConfig_TypeDefinitionIndex = 24296;
+	inline static constexpr unsigned int DynamicToastConfig_TypeDefinitionIndex = 24946;
 
 	class DynamicToastConfig : public ::RPG::GameCore::JsonConfig
 	{

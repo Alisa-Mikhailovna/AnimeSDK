@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft
 {
-	inline static constexpr unsigned int MechCraftBanCellAxesDirectionType_TypeDefinitionIndex = 42620;
+	inline static constexpr unsigned int MechCraftBanCellAxesDirectionType_TypeDefinitionIndex = 43265;
 
 	enum class MechCraftBanCellAxesDirectionType : ::System::Int32
 	{

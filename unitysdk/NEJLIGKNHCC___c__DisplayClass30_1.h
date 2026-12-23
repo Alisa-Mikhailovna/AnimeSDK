@@ -3,20 +3,19 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/JOGBIBJLPJB.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-class NEJLIGKNHCC_GONOHDPNHKO;
+class NEJLIGKNHCC_LMPJOGKAGJD;
 namespace System { class Object; }
 
-#define NEJLIGKNHCC___C__DISPLAYCLASS30_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC3EF530)
-#define NEJLIGKNHCC___C__DISPLAYCLASS30_1___BUILDPOINTLAYOUT_B__0_OFFSET UNITYSDK_OFFSET(0xC3F0FF0)
+#define NEJLIGKNHCC___C__DISPLAYCLASS30_1_CTOR_OFFSET UNITYSDK_OFFSET(0xCBE2950)
+#define NEJLIGKNHCC___C__DISPLAYCLASS30_1___BUILDPOINTLAYOUT_B__0_OFFSET UNITYSDK_OFFSET(0xCBE4400)
 
-inline static constexpr unsigned int NEJLIGKNHCC___c__DisplayClass30_1_TypeDefinitionIndex = 71252;
+inline static constexpr unsigned int NEJLIGKNHCC___c__DisplayClass30_1_TypeDefinitionIndex = 72458;
 
-	template <typename T>
 	class NEJLIGKNHCC___c__DisplayClass30_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::NEJLIGKNHCC_GONOHDPNHKO* emitterCandidatePool; // 0x18
+		::NEJLIGKNHCC_LMPJOGKAGJD* emitterCandidatePool; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NEJLIGKNHCC___C__DISPLAYCLASS30_1_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TargetUnMuteModifierEventSource; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AGGEJKHFDMO_CTOR_OFFSET UNITYSDK_OFFSET(0xD5E6740)
-#define AGGEJKHFDMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5E6770)
+#define AGGEJKHFDMO_CTOR_OFFSET UNITYSDK_OFFSET(0xF5650E0)
+#define AGGEJKHFDMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF565110)
 
-inline static constexpr unsigned int AGGEJKHFDMO_TypeDefinitionIndex = 56362;
+inline static constexpr unsigned int AGGEJKHFDMO_TypeDefinitionIndex = 57491;
 
 	class AGGEJKHFDMO
 	{

@@ -5,25 +5,24 @@
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 namespace System { class String; }
 
-#define JMGOLPMLNIO_CTOR_OFFSET UNITYSDK_OFFSET(0xBA90700)
-#define JMGOLPMLNIO_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xBA90480)
-#define JMGOLPMLNIO_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xBA904C0)
-#define JMGOLPMLNIO_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xBA90110)
-#define JMGOLPMLNIO_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xBA90120)
+#define JMGOLPMLNIO_CTOR_OFFSET UNITYSDK_OFFSET(0xC180F90)
+#define JMGOLPMLNIO_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC180D10)
+#define JMGOLPMLNIO_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC180D50)
+#define JMGOLPMLNIO_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC1809A0)
+#define JMGOLPMLNIO_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xC1809B0)
 
-inline static constexpr unsigned int JMGOLPMLNIO_TypeDefinitionIndex = 57336;
+inline static constexpr unsigned int JMGOLPMLNIO_TypeDefinitionIndex = 58466;
 
 	class JMGOLPMLNIO : public ::DBGDNLLDPFI
 	{
 	public:
 		::System::String* IFNAGLOMHBK; // 0x10
-		::System::String* DINBCKPJJEL; // 0x18
-		::System::String* BBMMBAKDJBC; // 0x20
-		::RPG::GameCore::FixPoint IHJPJGJDHNN; // 0x28
-		::RPG::GameCore::FixPoint CEIFPNFFBPK; // 0x30
-		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x38
-		::System::Byte _padding0[0x4];
-		::RPG::GameCore::FixPoint PIDECKOBKIJ; // 0x40
+		::System::String* BBMMBAKDJBC; // 0x18
+		::System::String* DINBCKPJJEL; // 0x20
+		::RPG::GameCore::FixPoint CEIFPNFFBPK; // 0x28
+		::RPG::GameCore::FixPoint IHJPJGJDHNN; // 0x30
+		::RPG::GameCore::FixPoint PIDECKOBKIJ; // 0x38
+		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JMGOLPMLNIO_CTOR_OFFSET))(this);

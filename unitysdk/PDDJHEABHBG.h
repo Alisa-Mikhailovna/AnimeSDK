@@ -1,34 +1,34 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class PDDJHEABHBG_EEEMIKBONLN;
-class PDDJHEABHBG_OFGJIFKNJCA;
+class PDDJHEABHBG_FHBAKCKPANN;
+class PDDJHEABHBG_PCIKKNJFNMC;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PDDJHEABHBG_BCKGEKNAHPN_OFFSET UNITYSDK_OFFSET(0xC914F80)
-#define PDDJHEABHBG_CCTOR_OFFSET UNITYSDK_OFFSET(0xC9154D0)
-#define PDDJHEABHBG_CEPLNGBLDIB_OFFSET UNITYSDK_OFFSET(0xC914430)
-#define PDDJHEABHBG_CGCPPMMNFDI_OFFSET UNITYSDK_OFFSET(0xC9151F0)
-#define PDDJHEABHBG_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xC914190)
-#define PDDJHEABHBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC915430)
-#define PDDJHEABHBG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC914030)
-#define PDDJHEABHBG_OHNELECFBCJ_OFFSET UNITYSDK_OFFSET(0xC914D90)
+#define PDDJHEABHBG_BCKGEKNAHPN_OFFSET UNITYSDK_OFFSET(0xD125C30)
+#define PDDJHEABHBG_CCTOR_OFFSET UNITYSDK_OFFSET(0xD126180)
+#define PDDJHEABHBG_CEPLNGBLDIB_OFFSET UNITYSDK_OFFSET(0xD1250E0)
+#define PDDJHEABHBG_CGCPPMMNFDI_OFFSET UNITYSDK_OFFSET(0xD125EA0)
+#define PDDJHEABHBG_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xD124E40)
+#define PDDJHEABHBG_CTOR_OFFSET UNITYSDK_OFFSET(0xD1260E0)
+#define PDDJHEABHBG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xD124CE0)
+#define PDDJHEABHBG_OHNELECFBCJ_OFFSET UNITYSDK_OFFSET(0xD125A40)
 
-inline static constexpr unsigned int PDDJHEABHBG_TypeDefinitionIndex = 62317;
+inline static constexpr unsigned int PDDJHEABHBG_TypeDefinitionIndex = 63478;
 
 	class PDDJHEABHBG : public ::System::Object
 	{
 	public:
 		::System::Object* DCOPELFHOLO; // 0x10
-		::PDDJHEABHBG_EEEMIKBONLN* MMJEMDOJACA; // 0x18
+		::PDDJHEABHBG_FHBAKCKPANN* MMJEMDOJACA; // 0x18
 		::System::Collections::Generic::List_1<::System::Int32>* BAAFDIGBNJD; // 0x20
 		::System::Collections::Generic::List_1<::System::Object*>* DJODFPFFEPA; // 0x28
-		::System::Int32 HDHPNOOMAGE; // 0x30
-		::System::Int32 BPKKKMOCFIP; // 0x34
+		::System::Int32 BPKKKMOCFIP; // 0x30
+		::System::Int32 HDHPNOOMAGE; // 0x34
 		static ::System::Int32* StaticGet_NEAJAFLCGCP()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PDDJHEABHBG")->GetStaticField(0x14850);
+			return (::System::Int32*)UnitySDK::FromName("", "PDDJHEABHBG")->GetStaticField(0x16220);
 		}
 
 		::System::Void _ctor()
@@ -56,9 +56,9 @@ inline static constexpr unsigned int PDDJHEABHBG_TypeDefinitionIndex = 62317;
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + PDDJHEABHBG_CEPLNGBLDIB_OFFSET))(this, a1);
 		}
 
-		::System::Void BCKGEKNAHPN(::PDDJHEABHBG_OFGJIFKNJCA* a1)
+		::System::Void BCKGEKNAHPN(::PDDJHEABHBG_PCIKKNJFNMC* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::PDDJHEABHBG_OFGJIFKNJCA*))((::PBYTE)hIl2Cpp + PDDJHEABHBG_BCKGEKNAHPN_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::PDDJHEABHBG_PCIKKNJFNMC*))((::PBYTE)hIl2Cpp + PDDJHEABHBG_BCKGEKNAHPN_OFFSET))(this, a1);
 		}
 
 		::System::Collections::Generic::List_1<::System::Int32>* CGCPPMMNFDI(::System::Int32 a1, ::System::Single a2)

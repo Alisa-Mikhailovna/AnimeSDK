@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageParamEntry; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STAGEPARAMENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED25110)
-#define RPG_GAMECORE_STAGEPARAMENTRY_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED24FD0)
+#define RPG_GAMECORE_STAGEPARAMENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6CF00)
+#define RPG_GAMECORE_STAGEPARAMENTRY_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC6CDC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageParamEntry_TypeDefinitionIndex = 15299;
+	inline static constexpr unsigned int StageParamEntry_TypeDefinitionIndex = 15669;
 
 	class StageParamEntry : public ::System::Object
 	{

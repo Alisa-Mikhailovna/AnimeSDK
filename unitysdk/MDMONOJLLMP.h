@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MDMONOJLLMP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E34B430)
-#define MDMONOJLLMP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E34BA00)
-#define MDMONOJLLMP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E34B5A0)
-#define MDMONOJLLMP_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1E34B220)
-#define MDMONOJLLMP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E34AE20)
-#define MDMONOJLLMP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E34B0B0)
-#define MDMONOJLLMP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E34B640)
-#define MDMONOJLLMP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E34B690)
-#define MDMONOJLLMP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E34B470)
-#define MDMONOJLLMP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E34B050)
-#define MDMONOJLLMP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E34B2A0)
-#define MDMONOJLLMP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E34B500)
-#define MDMONOJLLMP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E34ADA0)
+#define MDMONOJLLMP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1DE510)
+#define MDMONOJLLMP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1DEAE0)
+#define MDMONOJLLMP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1DE680)
+#define MDMONOJLLMP_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1F1DE300)
+#define MDMONOJLLMP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1DDF00)
+#define MDMONOJLLMP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1DE190)
+#define MDMONOJLLMP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1DE720)
+#define MDMONOJLLMP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1DE770)
+#define MDMONOJLLMP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1DE550)
+#define MDMONOJLLMP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1DE130)
+#define MDMONOJLLMP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1DE380)
+#define MDMONOJLLMP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1DE5E0)
+#define MDMONOJLLMP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1DDE80)
 
-inline static constexpr unsigned int MDMONOJLLMP_TypeDefinitionIndex = 11299;
+inline static constexpr unsigned int MDMONOJLLMP_TypeDefinitionIndex = 11631;
 
 	class MDMONOJLLMP : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityDiceCombatShopGoodsRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityDiceCombatShopGoodsRow*>**)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0x43030);
+		}
+
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0x393F0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0x43038);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0x393F8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityDiceCombatShopGoodsRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityDiceCombatShopGoodsRow*>**)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0x39400);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0xC860);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0x43040);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0xC861);
+			return (::System::Byte*)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0xF750);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "MDMONOJLLMP")->GetStaticField(0xF751);
 		}
 
 		static ::System::Void _cctor()

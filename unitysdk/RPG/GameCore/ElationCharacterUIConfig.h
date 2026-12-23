@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElationCharacterUIConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELATIONCHARACTERUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86FB90)
-#define RPG_GAMECORE_ELATIONCHARACTERUICONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E86F930)
+#define RPG_GAMECORE_ELATIONCHARACTERUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F704A10)
+#define RPG_GAMECORE_ELATIONCHARACTERUICONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7047B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationCharacterUIConfig_TypeDefinitionIndex = 16710;
+	inline static constexpr unsigned int ElationCharacterUIConfig_TypeDefinitionIndex = 17145;
 
 	class ElationCharacterUIConfig : public ::RPG::GameCore::JsonConfig
 	{

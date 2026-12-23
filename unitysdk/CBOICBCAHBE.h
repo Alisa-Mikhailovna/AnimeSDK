@@ -4,8 +4,8 @@
 class BatchAnimationClipGroup;
 class BatchAnimationGraph;
 class BatchAnimationInstPropManager;
-class CBOICBCAHBE_CPHFNDGDBOH;
-class CBOICBCAHBE_NJGEHICPCNO;
+class CBOICBCAHBE_HGMGGFOLNCI;
+class CBOICBCAHBE_HICDDPLIPBJ;
 namespace RPG::Client { class AssemNPC; }
 namespace RPG::Client { class BAPartVariantRes; }
 namespace RPG::Client { class BatchAnimationAttachPointMapping; }
@@ -23,84 +23,84 @@ namespace UnityEngine::Rendering { class BatchAnimationBoneMask; }
 namespace UnityEngine::Rendering { class BatchAnimationClip; }
 namespace UnityEngine::Rendering { class BatchAnimationInstance; }
 
-#define CBOICBCAHBE_AGDHCICNIKF_OFFSET UNITYSDK_OFFSET(0xCE1C2C0)
-#define CBOICBCAHBE_ANCIPDEJJCH_OFFSET UNITYSDK_OFFSET(0xCE1DCA0)
-#define CBOICBCAHBE_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0xCE1E190)
-#define CBOICBCAHBE_CCNFDKAJCGB_OFFSET UNITYSDK_OFFSET(0xCE1D9A0)
-#define CBOICBCAHBE_CCTOR_OFFSET UNITYSDK_OFFSET(0xCE1E5E0)
-#define CBOICBCAHBE_CHABEKHDAAL_OFFSET UNITYSDK_OFFSET(0xCE1E3B0)
-#define CBOICBCAHBE_CTOR_OFFSET UNITYSDK_OFFSET(0xCE193E0)
-#define CBOICBCAHBE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCE19A90)
-#define CBOICBCAHBE_DKPDJEECFFK_OFFSET UNITYSDK_OFFSET(0xCE1A030)
-#define CBOICBCAHBE_DMDLJHPCOGD_OFFSET UNITYSDK_OFFSET(0xCE1B7E0)
-#define CBOICBCAHBE_FGGHAECFPHN_OFFSET UNITYSDK_OFFSET(0xCE1A130)
-#define CBOICBCAHBE_GET_ATTACHPOINTMAPPING_OFFSET UNITYSDK_OFFSET(0xCE1E570)
-#define CBOICBCAHBE_GET_BAGRAPH_OFFSET UNITYSDK_OFFSET(0xCE1E5B0)
-#define CBOICBCAHBE_GET_BATCHANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0xCE1E590)
-#define CBOICBCAHBE_GET_BATCHANIMATION_OFFSET UNITYSDK_OFFSET(0xCE1E530)
-#define CBOICBCAHBE_GET_CLIPGROUPS_OFFSET UNITYSDK_OFFSET(0xCE1E5D0)
-#define CBOICBCAHBE_GET_VARIANTASSET_OFFSET UNITYSDK_OFFSET(0xCE1E550)
-#define CBOICBCAHBE_GLKHJEFKBHL_OFFSET UNITYSDK_OFFSET(0xCE1D080)
-#define CBOICBCAHBE_HBLALOAJKAN_OFFSET UNITYSDK_OFFSET(0xCE1C010)
-#define CBOICBCAHBE_INFEKPNHANE_OFFSET UNITYSDK_OFFSET(0xCE1D010)
-#define CBOICBCAHBE_JABJAAOAJNK_1_OFFSET UNITYSDK_OFFSET(0xCE19790)
-#define CBOICBCAHBE_JABJAAOAJNK_OFFSET UNITYSDK_OFFSET(0xCE19720)
-#define CBOICBCAHBE_KEGGOLNKCBP_OFFSET UNITYSDK_OFFSET(0xCE1B900)
-#define CBOICBCAHBE_KEHHIJPAAOD_OFFSET UNITYSDK_OFFSET(0xCE1B000)
-#define CBOICBCAHBE_KLPJHIJMFLF_OFFSET UNITYSDK_OFFSET(0xCE1AF50)
-#define CBOICBCAHBE_LAHAKCMPEJA_OFFSET UNITYSDK_OFFSET(0xCE1B610)
-#define CBOICBCAHBE_LGJMKOPCGKB_OFFSET UNITYSDK_OFFSET(0xCE1E490)
-#define CBOICBCAHBE_MAJDJIGMCOH_OFFSET UNITYSDK_OFFSET(0xCE1B850)
-#define CBOICBCAHBE_MBEADAFPPHM_OFFSET UNITYSDK_OFFSET(0xCE1BE80)
-#define CBOICBCAHBE_MCNEDCMAHKI_OFFSET UNITYSDK_OFFSET(0xCE1BF70)
-#define CBOICBCAHBE_NJKFAMIOGOG_OFFSET UNITYSDK_OFFSET(0xCE1C570)
-#define CBOICBCAHBE_OIJGFFFGLGC_1_OFFSET UNITYSDK_OFFSET(0xCE19970)
-#define CBOICBCAHBE_OIJGFFFGLGC_OFFSET UNITYSDK_OFFSET(0xCE19850)
-#define CBOICBCAHBE_PMCCNMCMELO_OFFSET UNITYSDK_OFFSET(0xCE1E0A0)
-#define CBOICBCAHBE_SET_ATTACHPOINTMAPPING_OFFSET UNITYSDK_OFFSET(0xCE1E580)
-#define CBOICBCAHBE_SET_BAGRAPH_OFFSET UNITYSDK_OFFSET(0xCE1E5C0)
-#define CBOICBCAHBE_SET_BATCHANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0xCE1E5A0)
-#define CBOICBCAHBE_SET_BATCHANIMATION_OFFSET UNITYSDK_OFFSET(0xCE1E540)
-#define CBOICBCAHBE_SET_VARIANTASSET_OFFSET UNITYSDK_OFFSET(0xCE1E560)
+#define CBOICBCAHBE_AGDHCICNIKF_OFFSET UNITYSDK_OFFSET(0xD7D5280)
+#define CBOICBCAHBE_ANCIPDEJJCH_OFFSET UNITYSDK_OFFSET(0xD7D6D60)
+#define CBOICBCAHBE_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0xD7D7280)
+#define CBOICBCAHBE_CCNFDKAJCGB_OFFSET UNITYSDK_OFFSET(0xD7D6A50)
+#define CBOICBCAHBE_CCTOR_OFFSET UNITYSDK_OFFSET(0xD7D7760)
+#define CBOICBCAHBE_CHABEKHDAAL_OFFSET UNITYSDK_OFFSET(0xD7D74D0)
+#define CBOICBCAHBE_CTOR_OFFSET UNITYSDK_OFFSET(0xD7D2120)
+#define CBOICBCAHBE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD7D2850)
+#define CBOICBCAHBE_DKPDJEECFFK_OFFSET UNITYSDK_OFFSET(0xD7D2E50)
+#define CBOICBCAHBE_DMDLJHPCOGD_OFFSET UNITYSDK_OFFSET(0xD7D46F0)
+#define CBOICBCAHBE_FGGHAECFPHN_OFFSET UNITYSDK_OFFSET(0xD7D2F50)
+#define CBOICBCAHBE_GET_ATTACHPOINTMAPPING_OFFSET UNITYSDK_OFFSET(0xD7D76F0)
+#define CBOICBCAHBE_GET_BAGRAPH_OFFSET UNITYSDK_OFFSET(0xD7D7730)
+#define CBOICBCAHBE_GET_BATCHANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0xD7D7710)
+#define CBOICBCAHBE_GET_BATCHANIMATION_OFFSET UNITYSDK_OFFSET(0xD7D76B0)
+#define CBOICBCAHBE_GET_CLIPGROUPS_OFFSET UNITYSDK_OFFSET(0xD7D7750)
+#define CBOICBCAHBE_GET_VARIANTASSET_OFFSET UNITYSDK_OFFSET(0xD7D76D0)
+#define CBOICBCAHBE_GLKHJEFKBHL_OFFSET UNITYSDK_OFFSET(0xD7D6100)
+#define CBOICBCAHBE_HBLALOAJKAN_OFFSET UNITYSDK_OFFSET(0xD7D4FA0)
+#define CBOICBCAHBE_INFEKPNHANE_OFFSET UNITYSDK_OFFSET(0xD7D6090)
+#define CBOICBCAHBE_JABJAAOAJNK_1_OFFSET UNITYSDK_OFFSET(0xD7D2510)
+#define CBOICBCAHBE_JABJAAOAJNK_OFFSET UNITYSDK_OFFSET(0xD7D24A0)
+#define CBOICBCAHBE_KEGGOLNKCBP_OFFSET UNITYSDK_OFFSET(0xD7D4810)
+#define CBOICBCAHBE_KEHHIJPAAOD_OFFSET UNITYSDK_OFFSET(0xD7D3E80)
+#define CBOICBCAHBE_KLPJHIJMFLF_OFFSET UNITYSDK_OFFSET(0xD7D3DB0)
+#define CBOICBCAHBE_LAHAKCMPEJA_OFFSET UNITYSDK_OFFSET(0xD7D44B0)
+#define CBOICBCAHBE_LGJMKOPCGKB_OFFSET UNITYSDK_OFFSET(0xD7D75E0)
+#define CBOICBCAHBE_MAJDJIGMCOH_OFFSET UNITYSDK_OFFSET(0xD7D4760)
+#define CBOICBCAHBE_MBEADAFPPHM_OFFSET UNITYSDK_OFFSET(0xD7D4DB0)
+#define CBOICBCAHBE_MCNEDCMAHKI_OFFSET UNITYSDK_OFFSET(0xD7D4F00)
+#define CBOICBCAHBE_NJKFAMIOGOG_OFFSET UNITYSDK_OFFSET(0xD7D5560)
+#define CBOICBCAHBE_OIJGFFFGLGC_1_OFFSET UNITYSDK_OFFSET(0xD7D2730)
+#define CBOICBCAHBE_OIJGFFFGLGC_OFFSET UNITYSDK_OFFSET(0xD7D25D0)
+#define CBOICBCAHBE_PMCCNMCMELO_OFFSET UNITYSDK_OFFSET(0xD7D7190)
+#define CBOICBCAHBE_SET_ATTACHPOINTMAPPING_OFFSET UNITYSDK_OFFSET(0xD7D7700)
+#define CBOICBCAHBE_SET_BAGRAPH_OFFSET UNITYSDK_OFFSET(0xD7D7740)
+#define CBOICBCAHBE_SET_BATCHANIMATIONEVENT_OFFSET UNITYSDK_OFFSET(0xD7D7720)
+#define CBOICBCAHBE_SET_BATCHANIMATION_OFFSET UNITYSDK_OFFSET(0xD7D76C0)
+#define CBOICBCAHBE_SET_VARIANTASSET_OFFSET UNITYSDK_OFFSET(0xD7D76E0)
 
-inline static constexpr unsigned int CBOICBCAHBE_TypeDefinitionIndex = 71223;
+inline static constexpr unsigned int CBOICBCAHBE_TypeDefinitionIndex = 72429;
 
 	class CBOICBCAHBE : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* GOMFDOBCENJ; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::IAssetOperation*>* AOCDPNCHBEM; // 0x18
-		::RPG::Client::NPCPedestrianV2BatchAnimationEvent* _BatchAnimationEvent_k__BackingField; // 0x20
-		::System::Collections::Generic::List_1<::BatchAnimationClipGroup*>* _ClipGroups_k__BackingField; // 0x28
-		::RPG::Client::BatchAnimationAttachPointMapping* _AttachPointMapping_k__BackingField; // 0x30
-		::RPG::Client::BatchAnimationVariantAsset* _VariantAsset_k__BackingField; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::System::Single>*>* BAEMAIHFIHI; // 0x40
-		::UnityEngine::Rendering::BatchAnimation* _BatchAnimation_k__BackingField; // 0x48
-		::BatchAnimationGraph* _BAGraph_k__BackingField; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::List_1<::System::Single>*>* BAEMAIHFIHI; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* GOMFDOBCENJ; // 0x18
+		::BatchAnimationGraph* _BAGraph_k__BackingField; // 0x20
+		::RPG::Client::BatchAnimationVariantAsset* _VariantAsset_k__BackingField; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::Client::IAssetOperation*>* AOCDPNCHBEM; // 0x30
+		::RPG::Client::NPCPedestrianV2BatchAnimationEvent* _BatchAnimationEvent_k__BackingField; // 0x38
+		::RPG::Client::BatchAnimationAttachPointMapping* _AttachPointMapping_k__BackingField; // 0x40
+		::System::Collections::Generic::List_1<::BatchAnimationClipGroup*>* _ClipGroups_k__BackingField; // 0x48
+		::UnityEngine::Rendering::BatchAnimation* _BatchAnimation_k__BackingField; // 0x50
 		::BatchAnimationInstPropManager* HIAODGJBHKJ; // 0x58
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_CMBKEALBLIE()
+		static ::Il2CppArray<::System::String*>** StaticGet_FGEOMKJKDFB()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x736D0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x6E870);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_NLCGMJEFGOK()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x736D8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x6E878);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_KCDCOMMBCAG()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_CMBKEALBLIE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x736E0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x6E880);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_NNMAMFDLHBN()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x736E8);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x6E888);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_FGEOMKJKDFB()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_KCDCOMMBCAG()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x736F0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("", "CBOICBCAHBE")->GetStaticField(0x6E890);
 		}
 
 		// static const ::System::String* ILANFFPHIDO; // 0x0
@@ -212,14 +212,14 @@ inline static constexpr unsigned int CBOICBCAHBE_TypeDefinitionIndex = 71223;
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::BAPartVariantRes*))((::PBYTE)hIl2Cpp + CBOICBCAHBE_INFEKPNHANE_OFFSET))(this, a1);
 		}
 
-		::System::Void GLKHJEFKBHL(::System::String* a1, ::CBOICBCAHBE_CPHFNDGDBOH* a2)
+		::System::Void GLKHJEFKBHL(::System::String* a1, ::CBOICBCAHBE_HGMGGFOLNCI* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::CBOICBCAHBE_CPHFNDGDBOH*))((::PBYTE)hIl2Cpp + CBOICBCAHBE_GLKHJEFKBHL_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::CBOICBCAHBE_HGMGGFOLNCI*))((::PBYTE)hIl2Cpp + CBOICBCAHBE_GLKHJEFKBHL_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void CCNFDKAJCGB(::System::String* a1, ::CBOICBCAHBE_CPHFNDGDBOH* a2)
+		::System::Void CCNFDKAJCGB(::System::String* a1, ::CBOICBCAHBE_HGMGGFOLNCI* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::CBOICBCAHBE_CPHFNDGDBOH*))((::PBYTE)hIl2Cpp + CBOICBCAHBE_CCNFDKAJCGB_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::CBOICBCAHBE_HGMGGFOLNCI*))((::PBYTE)hIl2Cpp + CBOICBCAHBE_CCNFDKAJCGB_OFFSET))(this, a1, a2);
 		}
 
 		::System::Boolean ANCIPDEJJCH(::RPG::Client::IAssetOperation* a1)
@@ -237,9 +237,9 @@ inline static constexpr unsigned int CBOICBCAHBE_TypeDefinitionIndex = 71223;
 			return ((::UnityEngine::Rendering::BatchAnimationInstance*(*)(::PVOID, ::BatchAnimationClipGroup*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + CBOICBCAHBE_BKJGMFOKKKN_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void CHABEKHDAAL(::UnityEngine::Rendering::BatchAnimationInstance* a1, ::CBOICBCAHBE_NJGEHICPCNO* a2)
+		::System::Void CHABEKHDAAL(::UnityEngine::Rendering::BatchAnimationInstance* a1, ::CBOICBCAHBE_HICDDPLIPBJ* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::BatchAnimationInstance*, ::CBOICBCAHBE_NJGEHICPCNO*))((::PBYTE)hIl2Cpp + CBOICBCAHBE_CHABEKHDAAL_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::BatchAnimationInstance*, ::CBOICBCAHBE_HICDDPLIPBJ*))((::PBYTE)hIl2Cpp + CBOICBCAHBE_CHABEKHDAAL_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void LGJMKOPCGKB(::UnityEngine::Rendering::BatchAnimationInstance* a1)

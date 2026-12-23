@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierValueBindType_TypeDefinitionIndex = 18393;
+	inline static constexpr unsigned int ModifierValueBindType_TypeDefinitionIndex = 19013;
 
 	enum class ModifierValueBindType : ::System::Int32
 	{

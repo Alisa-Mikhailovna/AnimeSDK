@@ -6,21 +6,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerRoomSlotConfigRow; }
 
-#define RPG_GAMECORE_PLAYERROOMSLOTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB54E80)
-#define RPG_GAMECORE_PLAYERROOMSLOTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB54BA0)
+#define RPG_GAMECORE_PLAYERROOMSLOTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FF3D0)
+#define RPG_GAMECORE_PLAYERROOMSLOTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9FF110)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerRoomSlotConfigRow_TypeDefinitionIndex = 14700;
+	inline static constexpr unsigned int PlayerRoomSlotConfigRow_TypeDefinitionIndex = 15066;
 
 	class PlayerRoomSlotConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* TagList; // 0x10
-		::Il2CppArray<::RPG::GameCore::SlotDisplayType>* TypeList; // 0x18
-		::System::UInt32 SubArea; // 0x20
-		::System::UInt32 SortID; // 0x24
-		::RPG::Client::TextID Name; // 0x28
+		::Il2CppArray<::RPG::GameCore::SlotDisplayType>* TypeList; // 0x10
+		::Il2CppArray<::System::UInt32>* TagList; // 0x18
+		::RPG::Client::TextID Name; // 0x20
+		::System::UInt32 SubArea; // 0x30
+		::System::UInt32 SortID; // 0x34
 		::System::UInt32 ID; // 0x38
 		::System::UInt32 CameraStaticID; // 0x3C
 		::System::Void _ctor()

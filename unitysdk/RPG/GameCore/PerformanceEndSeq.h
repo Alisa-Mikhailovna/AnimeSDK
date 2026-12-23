@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PerformanceEndSeq; }
 namespace RPG::GameCore { class PerformanceResultCase; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PERFORMANCEENDSEQ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB15430)
-#define RPG_GAMECORE_PERFORMANCEENDSEQ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB15440)
-#define RPG_GAMECORE_PERFORMANCEENDSEQ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB15400)
+#define RPG_GAMECORE_PERFORMANCEENDSEQ_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9BF9E0)
+#define RPG_GAMECORE_PERFORMANCEENDSEQ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9BF9F0)
+#define RPG_GAMECORE_PERFORMANCEENDSEQ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9BF9B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceEndSeq_TypeDefinitionIndex = 21587;
+	inline static constexpr unsigned int PerformanceEndSeq_TypeDefinitionIndex = 22234;
 
 	class PerformanceEndSeq : public ::RPG::GameCore::TaskConfig
 	{

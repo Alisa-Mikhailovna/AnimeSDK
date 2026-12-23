@@ -3,10 +3,10 @@
 class AMFOHIEODIH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FMKLFLPLBBA_CTOR_OFFSET UNITYSDK_OFFSET(0x167D1A00)
-#define FMKLFLPLBBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167D1A30)
+#define FMKLFLPLBBA_CTOR_OFFSET UNITYSDK_OFFSET(0x172C9040)
+#define FMKLFLPLBBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172C9070)
 
-inline static constexpr unsigned int FMKLFLPLBBA_TypeDefinitionIndex = 59799;
+inline static constexpr unsigned int FMKLFLPLBBA_TypeDefinitionIndex = 60933;
 
 	class FMKLFLPLBBA
 	{

@@ -12,7 +12,7 @@ namespace UnityEngine { class RenderTexture; }
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CaptureContext_TypeDefinitionIndex = 38545;
+	inline static constexpr unsigned int CaptureContext_TypeDefinitionIndex = 39205;
 
 	struct alignas(8) CaptureContext
 	{

@@ -4,10 +4,10 @@
 namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class Object; }
 
-#define LOCALFOGSPHEREINSTANCE___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC09E190)
-#define LOCALFOGSPHEREINSTANCE___C__DISPLAYCLASS41_0__ONOBJECTCREATEDASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xC09E670)
+#define LOCALFOGSPHEREINSTANCE___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC854D10)
+#define LOCALFOGSPHEREINSTANCE___C__DISPLAYCLASS41_0__ONOBJECTCREATEDASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xC8551F0)
 
-inline static constexpr unsigned int LocalFogSphereInstance___c__DisplayClass41_0_TypeDefinitionIndex = 48501;
+inline static constexpr unsigned int LocalFogSphereInstance___c__DisplayClass41_0_TypeDefinitionIndex = 49347;
 
 	class LocalFogSphereInstance___c__DisplayClass41_0 : public ::System::Object
 	{

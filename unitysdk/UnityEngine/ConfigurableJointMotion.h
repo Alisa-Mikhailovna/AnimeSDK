@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ConfigurableJointMotion_TypeDefinitionIndex = 5315;
+	inline static constexpr unsigned int ConfigurableJointMotion_TypeDefinitionIndex = 5327;
 
 	enum class ConfigurableJointMotion : ::System::Int32
 	{

@@ -6,21 +6,21 @@ namespace RPG::GameCore { class CharacterReplaceMaterialRenderList; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define IONFMLHCJFJ_AFOBEGOJDFA_OFFSET UNITYSDK_OFFSET(0xB847E30)
-#define IONFMLHCJFJ_BHMGHNIBDKE_OFFSET UNITYSDK_OFFSET(0xB848530)
-#define IONFMLHCJFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB847990)
-#define IONFMLHCJFJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB848950)
-#define IONFMLHCJFJ_NMPJEJADONK_OFFSET UNITYSDK_OFFSET(0xB8481B0)
-#define IONFMLHCJFJ_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xB847A40)
+#define IONFMLHCJFJ_AFOBEGOJDFA_OFFSET UNITYSDK_OFFSET(0xBF19BB0)
+#define IONFMLHCJFJ_BHMGHNIBDKE_OFFSET UNITYSDK_OFFSET(0xBF1A2B0)
+#define IONFMLHCJFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBF19710)
+#define IONFMLHCJFJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBF1A6D0)
+#define IONFMLHCJFJ_NMPJEJADONK_OFFSET UNITYSDK_OFFSET(0xBF19F30)
+#define IONFMLHCJFJ_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xBF197C0)
 
-inline static constexpr unsigned int IONFMLHCJFJ_TypeDefinitionIndex = 71092;
+inline static constexpr unsigned int IONFMLHCJFJ_TypeDefinitionIndex = 72298;
 
 	class IONFMLHCJFJ : public ::System::Object
 	{
 	public:
-		::MOEMPPDFFLE* EDLCJHNBKDN; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>* OIKPPAFNOEJ; // 0x18
-		::RPG::GameCore::CharacterReplaceMaterialRenderList* NHBNDJGDKDA; // 0x20
+		::RPG::GameCore::CharacterReplaceMaterialRenderList* NHBNDJGDKDA; // 0x10
+		::MOEMPPDFFLE* EDLCJHNBKDN; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::UInt32>* OIKPPAFNOEJ; // 0x20
 		::System::Void _ctor(::MOEMPPDFFLE* a1, ::RPG::GameCore::CharacterReplaceMaterialRenderList* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::MOEMPPDFFLE*, ::RPG::GameCore::CharacterReplaceMaterialRenderList*))((::PBYTE)hIl2Cpp + IONFMLHCJFJ_CTOR_OFFSET))(this, a1, a2);

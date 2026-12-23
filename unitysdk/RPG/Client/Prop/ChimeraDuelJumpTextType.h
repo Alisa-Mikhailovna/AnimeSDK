@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraDuelJumpTextType_TypeDefinitionIndex = 81007;
+	inline static constexpr unsigned int ChimeraDuelJumpTextType_TypeDefinitionIndex = 82912;
 
 	enum class ChimeraDuelJumpTextType : ::System::Int32
 	{

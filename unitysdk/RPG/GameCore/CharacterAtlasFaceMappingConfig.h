@@ -7,12 +7,12 @@ namespace RPG::GameCore { class CharacterAtlasFaceSet; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHARACTERATLASFACEMAPPINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E77ABB0)
-#define RPG_GAMECORE_CHARACTERATLASFACEMAPPINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E77AAD0)
+#define RPG_GAMECORE_CHARACTERATLASFACEMAPPINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6297D0)
+#define RPG_GAMECORE_CHARACTERATLASFACEMAPPINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6296F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterAtlasFaceMappingConfig_TypeDefinitionIndex = 17625;
+	inline static constexpr unsigned int CharacterAtlasFaceMappingConfig_TypeDefinitionIndex = 18245;
 
 	class CharacterAtlasFaceMappingConfig : public ::RPG::GameCore::JsonConfig
 	{

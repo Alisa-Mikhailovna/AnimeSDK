@@ -4,16 +4,16 @@
 class FCOEMCEDLNL;
 class HADNKOIDKKF;
 
-#define HADNKOIDKKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0590F0)
-#define HADNKOIDKKF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E059000)
+#define HADNKOIDKKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEDC2D0)
+#define HADNKOIDKKF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEDC1E0)
 
-inline static constexpr unsigned int HADNKOIDKKF_TypeDefinitionIndex = 15034;
+inline static constexpr unsigned int HADNKOIDKKF_TypeDefinitionIndex = 15402;
 
 	class HADNKOIDKKF : public ::System::Object
 	{
 	public:
-		::System::UInt32 GDDPJLJKGEO; // 0x10
-		::System::UInt32 LPCBFACBGAE; // 0x14
+		::System::UInt32 LPCBFACBGAE; // 0x10
+		::System::UInt32 GDDPJLJKGEO; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HADNKOIDKKF_CTOR_OFFSET))(this);

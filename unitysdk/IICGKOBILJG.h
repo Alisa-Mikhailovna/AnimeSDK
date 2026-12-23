@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IICGKOBILJG_TypeDefinitionIndex = 70350;
+inline static constexpr unsigned int IICGKOBILJG_TypeDefinitionIndex = 71552;
 
 	class IICGKOBILJG
 	{

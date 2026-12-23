@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AJPBKMBIGNC.h"
 
-#define GMBOMEHJPDA_CTOR_OFFSET UNITYSDK_OFFSET(0x16A4CCE0)
+#define GMBOMEHJPDA_CTOR_OFFSET UNITYSDK_OFFSET(0x17569BB0)
 
-inline static constexpr unsigned int GMBOMEHJPDA_TypeDefinitionIndex = 84453;
+inline static constexpr unsigned int GMBOMEHJPDA_TypeDefinitionIndex = 87125;
 
 	class GMBOMEHJPDA : public ::AJPBKMBIGNC
 	{

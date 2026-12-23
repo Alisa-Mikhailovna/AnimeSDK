@@ -3,7 +3,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int UpdateFlags_TypeDefinitionIndex = 5671;
+	inline static constexpr unsigned int UpdateFlags_TypeDefinitionIndex = 5684;
 
 	enum class UpdateFlags : ::System::Int32
 	{

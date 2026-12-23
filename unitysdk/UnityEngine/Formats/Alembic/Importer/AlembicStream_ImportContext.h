@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Formats/Alembic/Sdk/aiSampleSelector.h"
 namespace UnityEngine::Formats::Alembic::Importer { class AlembicTreeNode; }
 
-#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_ALEMBICSTREAM_IMPORTCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x20424D90)
+#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_ALEMBICSTREAM_IMPORTCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x2131C2F0)
 
 namespace UnityEngine::Formats::Alembic::Importer
 {
-	inline static constexpr unsigned int AlembicStream_ImportContext_TypeDefinitionIndex = 46894;
+	inline static constexpr unsigned int AlembicStream_ImportContext_TypeDefinitionIndex = 47722;
 
 	class AlembicStream_ImportContext : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ChimeraDuelRankData; }
 
-#define POBNHFMGBMO___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCC8A5A0)
-#define POBNHFMGBMO___C__DISPLAYCLASS2_0__GETRANKDATABYSCORE_B__0_OFFSET UNITYSDK_OFFSET(0xCC8A7D0)
+#define POBNHFMGBMO___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD4B64B0)
+#define POBNHFMGBMO___C__DISPLAYCLASS2_0__GETRANKDATABYSCORE_B__0_OFFSET UNITYSDK_OFFSET(0xD4B66E0)
 
-inline static constexpr unsigned int POBNHFMGBMO___c__DisplayClass2_0_TypeDefinitionIndex = 64818;
+inline static constexpr unsigned int POBNHFMGBMO___c__DisplayClass2_0_TypeDefinitionIndex = 66002;
 
 	class POBNHFMGBMO___c__DisplayClass2_0 : public ::System::Object
 	{

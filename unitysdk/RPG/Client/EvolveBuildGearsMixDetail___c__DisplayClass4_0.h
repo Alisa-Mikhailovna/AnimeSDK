@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class EvolveBuildTypeGearsDetail; }
 
-#define RPG_CLIENT_EVOLVEBUILDGEARSMIXDETAIL___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7F10C0)
-#define RPG_CLIENT_EVOLVEBUILDGEARSMIXDETAIL___C__DISPLAYCLASS4_0___REFRESHMIXDETAILS_B__0_OFFSET UNITYSDK_OFFSET(0xD7F13B0)
+#define RPG_CLIENT_EVOLVEBUILDGEARSMIXDETAIL___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1870A0)
+#define RPG_CLIENT_EVOLVEBUILDGEARSMIXDETAIL___C__DISPLAYCLASS4_0___REFRESHMIXDETAILS_B__0_OFFSET UNITYSDK_OFFSET(0xE187160)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EvolveBuildGearsMixDetail___c__DisplayClass4_0_TypeDefinitionIndex = 65222;
+	inline static constexpr unsigned int EvolveBuildGearsMixDetail___c__DisplayClass4_0_TypeDefinitionIndex = 66406;
 
 	class EvolveBuildGearsMixDetail___c__DisplayClass4_0 : public ::System::Object
 	{

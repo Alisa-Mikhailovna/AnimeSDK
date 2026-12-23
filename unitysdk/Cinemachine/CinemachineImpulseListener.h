@@ -5,12 +5,12 @@
 #include "unitysdk/Cinemachine/CameraState.h"
 namespace Cinemachine { class CinemachineVirtualCameraBase; }
 
-#define CINEMACHINE_CINEMACHINEIMPULSELISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x174D40D0)
-#define CINEMACHINE_CINEMACHINEIMPULSELISTENER_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0x174D3A10)
+#define CINEMACHINE_CINEMACHINEIMPULSELISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x17DCE200)
+#define CINEMACHINE_CINEMACHINEIMPULSELISTENER_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0x17DCDB10)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineImpulseListener_TypeDefinitionIndex = 40798;
+	inline static constexpr unsigned int CinemachineImpulseListener_TypeDefinitionIndex = 41457;
 
 	class CinemachineImpulseListener : public ::Cinemachine::CinemachineExtension
 	{

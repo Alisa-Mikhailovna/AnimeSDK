@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TRFPlayerAnim_TypeDefinitionIndex = 43405;
+	inline static constexpr unsigned int TRFPlayerAnim_TypeDefinitionIndex = 44053;
 
 	enum class TRFPlayerAnim : ::System::Int32
 	{

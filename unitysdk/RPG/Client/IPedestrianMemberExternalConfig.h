@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_IPEDESTRIANMEMBEREXTERNALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDD6F840)
+#define RPG_CLIENT_IPEDESTRIANMEMBEREXTERNALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE714C80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IPedestrianMemberExternalConfig_TypeDefinitionIndex = 71200;
+	inline static constexpr unsigned int IPedestrianMemberExternalConfig_TypeDefinitionIndex = 72406;
 
 	class IPedestrianMemberExternalConfig : public ::System::Object
 	{

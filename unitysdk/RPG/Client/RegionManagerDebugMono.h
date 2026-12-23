@@ -5,11 +5,11 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_REGIONMANAGERDEBUGMONO_CTOR_OFFSET UNITYSDK_OFFSET(0xE8CE060)
+#define RPG_CLIENT_REGIONMANAGERDEBUGMONO_CTOR_OFFSET UNITYSDK_OFFSET(0xF2851D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RegionManagerDebugMono_TypeDefinitionIndex = 63597;
+	inline static constexpr unsigned int RegionManagerDebugMono_TypeDefinitionIndex = 64774;
 
 	class RegionManagerDebugMono : public ::UnityEngine::MonoBehaviour
 	{

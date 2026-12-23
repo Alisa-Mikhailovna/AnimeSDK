@@ -3,10 +3,10 @@
 class PAPOPANPGIJ;
 namespace RPG::Client::LittleGameShare { class ST_CakeRaceByIsAIState; }
 
-#define BKHKDBEJBDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D741310)
-#define BKHKDBEJBDJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D741330)
+#define BKHKDBEJBDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5842E0)
+#define BKHKDBEJBDJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1E584300)
 
-inline static constexpr unsigned int BKHKDBEJBDJ_TypeDefinitionIndex = 37906;
+inline static constexpr unsigned int BKHKDBEJBDJ_TypeDefinitionIndex = 38566;
 
 	class BKHKDBEJBDJ
 	{

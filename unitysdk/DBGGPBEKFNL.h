@@ -6,19 +6,18 @@ class DBGGPBEKFNL;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define DBGGPBEKFNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEF3AC0)
-#define DBGGPBEKFNL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEF38C0)
+#define DBGGPBEKFNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED200F0)
+#define DBGGPBEKFNL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED1FEF0)
 
-inline static constexpr unsigned int DBGGPBEKFNL_TypeDefinitionIndex = 21797;
+inline static constexpr unsigned int DBGGPBEKFNL_TypeDefinitionIndex = 22444;
 
 	class DBGGPBEKFNL : public ::RPG::GameCore::JsonConfig
 	{
 	public:
 		::System::String* BAHLDFMIJFG; // 0x10
-		::System::Boolean PAHCFELAJPB; // 0x18
-		::System::Boolean CEFGAPLELBN; // 0x19
-		::System::Byte _padding0[0x2];
-		::RPG::MVector3 JBIKFECEIIJ; // 0x1C
+		::RPG::MVector3 JBIKFECEIIJ; // 0x18
+		::System::Boolean PAHCFELAJPB; // 0x24
+		::System::Boolean CEFGAPLELBN; // 0x25
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBGGPBEKFNL_CTOR_OFFSET))(this);

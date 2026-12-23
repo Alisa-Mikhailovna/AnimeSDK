@@ -11,7 +11,7 @@ namespace UnityEngine::Rendering
 	{
 		static ::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::BatchAnimEventObjCB>* StaticGet_eventObjectsCache()
 		{
-			return (::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::BatchAnimEventObjCB>*)UnitySDK::FromName("UnityEngine.Rendering", "BatchAnimEventObjCBCache")->GetStaticField(0x3470);
+			return (::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::BatchAnimEventObjCB>*)UnitySDK::FromName("UnityEngine.Rendering", "BatchAnimEventObjCBCache")->GetStaticField(0x3FC0);
 		}
 
 	};

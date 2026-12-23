@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RenderSelectMode_TypeDefinitionIndex = 61537;
+	inline static constexpr unsigned int RenderSelectMode_TypeDefinitionIndex = 62691;
 
 	enum class RenderSelectMode : ::System::Int32
 	{

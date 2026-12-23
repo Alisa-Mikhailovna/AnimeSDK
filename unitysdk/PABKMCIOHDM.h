@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class DialogueGroupRow; }
 
-#define PABKMCIOHDM_DGJNFLPHEJM_OFFSET UNITYSDK_OFFSET(0xC8C6070)
-#define PABKMCIOHDM_DMLIGFEFINN_OFFSET UNITYSDK_OFFSET(0xC8C63A0)
+#define PABKMCIOHDM_DGJNFLPHEJM_OFFSET UNITYSDK_OFFSET(0xD0D16E0)
+#define PABKMCIOHDM_DMLIGFEFINN_OFFSET UNITYSDK_OFFSET(0xD0D1A10)
 
-inline static constexpr unsigned int PABKMCIOHDM_TypeDefinitionIndex = 57716;
+inline static constexpr unsigned int PABKMCIOHDM_TypeDefinitionIndex = 58847;
 
 	class PABKMCIOHDM : public ::System::Object
 	{

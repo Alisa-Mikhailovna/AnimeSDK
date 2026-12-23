@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TeamTowersBossBrickEntryConfig; }
 
-#define RPG_GAMECORE_TEAMTOWERSBOSSBRICKENTRYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2B7B0)
-#define RPG_GAMECORE_TEAMTOWERSBOSSBRICKENTRYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2B630)
+#define RPG_GAMECORE_TEAMTOWERSBOSSBRICKENTRYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD5790)
+#define RPG_GAMECORE_TEAMTOWERSBOSSBRICKENTRYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD5610)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersBossBrickEntryConfig_TypeDefinitionIndex = 19144;
+	inline static constexpr unsigned int TeamTowersBossBrickEntryConfig_TypeDefinitionIndex = 19765;
 
 	class TeamTowersBossBrickEntryConfig : public ::RPG::GameCore::JsonConfig
 	{

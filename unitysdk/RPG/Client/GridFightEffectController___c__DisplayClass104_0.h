@@ -5,12 +5,12 @@ namespace RPG::Client { class GridFightEffectController; }
 namespace RPG::Client { class GridFightRoleTraitEffect; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS104_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB6800)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS104_0___PLAYMEMBERLINKROLETRAITEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDAB6810)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS104_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE43EBA0)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS104_0___PLAYMEMBERLINKROLETRAITEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE440340)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass104_0_TypeDefinitionIndex = 65968;
+	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass104_0_TypeDefinitionIndex = 67156;
 
 	class GridFightEffectController___c__DisplayClass104_0 : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightPrepTutorialSetGoldNumParam; }
 
-#define RPG_GAMECORE_GRIDFIGHTPREPTUTORIALSETGOLDNUMPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94B9C0)
-#define RPG_GAMECORE_GRIDFIGHTPREPTUTORIALSETGOLDNUMPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E94B700)
+#define RPG_GAMECORE_GRIDFIGHTPREPTUTORIALSETGOLDNUMPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DBC30)
+#define RPG_GAMECORE_GRIDFIGHTPREPTUTORIALSETGOLDNUMPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7DB970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPrepTutorialSetGoldNumParam_TypeDefinitionIndex = 20299;
+	inline static constexpr unsigned int GridFightPrepTutorialSetGoldNumParam_TypeDefinitionIndex = 20946;
 
 	class GridFightPrepTutorialSetGoldNumParam : public ::RPG::GameCore::JsonConfig
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/VFX/VisualEffectObject.h"
 
-#define UNITYENGINE_VFX_VISUALEFFECTASSET_CCTOR_OFFSET UNITYSDK_OFFSET(0x2081B350)
+#define UNITYENGINE_VFX_VISUALEFFECTASSET_CCTOR_OFFSET UNITYSDK_OFFSET(0x21711F30)
 
 namespace UnityEngine::VFX
 {
-	inline static constexpr unsigned int VisualEffectAsset_TypeDefinitionIndex = 6052;
+	inline static constexpr unsigned int VisualEffectAsset_TypeDefinitionIndex = 6065;
 
 	class VisualEffectAsset : public ::UnityEngine::VFX::VisualEffectObject
 	{

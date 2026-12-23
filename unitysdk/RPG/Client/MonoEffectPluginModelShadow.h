@@ -5,13 +5,13 @@
 #include "unitysdk/UnityEngine/Color.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOEFFECTPLUGINMODELSHADOW_CCTOR_OFFSET UNITYSDK_OFFSET(0xE253DD0)
-#define RPG_CLIENT_MONOEFFECTPLUGINMODELSHADOW_CTOR_OFFSET UNITYSDK_OFFSET(0xE253CF0)
-#define RPG_CLIENT_MONOEFFECTPLUGINMODELSHADOW_IFOEAAAKONL_OFFSET UNITYSDK_OFFSET(0xE253630)
+#define RPG_CLIENT_MONOEFFECTPLUGINMODELSHADOW_CCTOR_OFFSET UNITYSDK_OFFSET(0xEC085B0)
+#define RPG_CLIENT_MONOEFFECTPLUGINMODELSHADOW_CTOR_OFFSET UNITYSDK_OFFSET(0xEC084D0)
+#define RPG_CLIENT_MONOEFFECTPLUGINMODELSHADOW_IFOEAAAKONL_OFFSET UNITYSDK_OFFSET(0xEC07DE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginModelShadow_TypeDefinitionIndex = 71970;
+	inline static constexpr unsigned int MonoEffectPluginModelShadow_TypeDefinitionIndex = 73183;
 
 	class MonoEffectPluginModelShadow : public ::RPG::Client::MonoEffectPluginCharaOverlayMatBase
 	{
@@ -24,17 +24,17 @@ namespace RPG::Client
 		::System::Single PlaneOffset; // 0x248
 		static ::System::Int32* StaticGet_JIKKAIGMFCN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginModelShadow")->GetStaticField(0x13A20);
-		}
-
-		static ::System::Int32* StaticGet_CMOJKJNNGPI()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginModelShadow")->GetStaticField(0x13A24);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginModelShadow")->GetStaticField(0x15950);
 		}
 
 		static ::System::Int32* StaticGet_FIEHEFNCGLD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginModelShadow")->GetStaticField(0x13A28);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginModelShadow")->GetStaticField(0x15954);
+		}
+
+		static ::System::Int32* StaticGet_CMOJKJNNGPI()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoEffectPluginModelShadow")->GetStaticField(0x15958);
 		}
 
 		// static const ::System::Object ANELBKOGFHA; // 0x0

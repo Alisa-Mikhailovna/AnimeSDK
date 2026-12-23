@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleDisableGhostFire; }
 
-#define DAFJOEJKKEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD76A0)
-#define DAFJOEJKKEO_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DBD76B0)
+#define DAFJOEJKKEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA44E30)
+#define DAFJOEJKKEO_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA44E40)
 
-inline static constexpr unsigned int DAFJOEJKKEO_TypeDefinitionIndex = 44100;
+inline static constexpr unsigned int DAFJOEJKKEO_TypeDefinitionIndex = 44758;
 
 	class DAFJOEJKKEO : public ::BKABEBEPPJK
 	{

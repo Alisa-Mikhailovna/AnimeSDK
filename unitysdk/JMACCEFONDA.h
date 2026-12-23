@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JMACCEFONDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD71350)
+#define JMACCEFONDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A18F0)
 
-inline static constexpr unsigned int JMACCEFONDA_TypeDefinitionIndex = 43517;
+inline static constexpr unsigned int JMACCEFONDA_TypeDefinitionIndex = 44165;
 
 	class JMACCEFONDA : public ::System::Object
 	{

@@ -5,12 +5,11 @@
 namespace RPG::Client::Promises { class IPromise; }
 namespace System { class Object; }
 
-#define CJGNCPIDGNH___C__DISPLAYCLASS13_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDB862F0)
-#define CJGNCPIDGNH___C__DISPLAYCLASS13_1__CHECKRECONNECTTOFIGHT_B__2_OFFSET UNITYSDK_OFFSET(0xDB863B0)
+#define CJGNCPIDGNH___C__DISPLAYCLASS13_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE584350)
+#define CJGNCPIDGNH___C__DISPLAYCLASS13_1__CHECKRECONNECTTOFIGHT_B__2_OFFSET UNITYSDK_OFFSET(0xE584410)
 
-inline static constexpr unsigned int CJGNCPIDGNH___c__DisplayClass13_1_TypeDefinitionIndex = 83045;
+inline static constexpr unsigned int CJGNCPIDGNH___c__DisplayClass13_1_TypeDefinitionIndex = 84953;
 
-	template <typename T>
 	class CJGNCPIDGNH___c__DisplayClass13_1 : public ::System::Object
 	{
 	public:

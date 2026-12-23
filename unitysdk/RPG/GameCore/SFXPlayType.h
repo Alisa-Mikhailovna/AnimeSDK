@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SFXPlayType_TypeDefinitionIndex = 15588;
+	inline static constexpr unsigned int SFXPlayType_TypeDefinitionIndex = 15958;
 
 	enum class SFXPlayType : ::System::Int32
 	{

@@ -9,9 +9,9 @@ class IOGNBKGNPFD;
 namespace Entitas { class IEntity; }
 namespace System { class String; }
 
-#define EJFODPGBAGO_HGOCMAKIHBC_OFFSET UNITYSDK_OFFSET(0x16419970)
+#define EJFODPGBAGO_HGOCMAKIHBC_OFFSET UNITYSDK_OFFSET(0x16ED8500)
 
-inline static constexpr unsigned int EJFODPGBAGO_TypeDefinitionIndex = 79684;
+inline static constexpr unsigned int EJFODPGBAGO_TypeDefinitionIndex = 81265;
 
 	class EJFODPGBAGO : public ::System::Object
 	{

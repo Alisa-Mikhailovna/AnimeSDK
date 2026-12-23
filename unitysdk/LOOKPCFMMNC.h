@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DisableBattleTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LOOKPCFMMNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0729A0)
-#define LOOKPCFMMNC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0729D0)
+#define LOOKPCFMMNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E1D20)
+#define LOOKPCFMMNC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7E1D50)
 
-inline static constexpr unsigned int LOOKPCFMMNC_TypeDefinitionIndex = 59321;
+inline static constexpr unsigned int LOOKPCFMMNC_TypeDefinitionIndex = 60455;
 
 	class LOOKPCFMMNC
 	{

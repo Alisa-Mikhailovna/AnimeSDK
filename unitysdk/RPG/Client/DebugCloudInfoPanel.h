@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_DEBUGCLOUDINFOPANEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD55E120)
+#define RPG_CLIENT_DEBUGCLOUDINFOPANEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDE9F9C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DebugCloudInfoPanel_TypeDefinitionIndex = 74812;
+	inline static constexpr unsigned int DebugCloudInfoPanel_TypeDefinitionIndex = 76038;
 
 	class DebugCloudInfoPanel : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int FieldOptions_Types_JSType_TypeDefinitionIndex = 36721;
+	inline static constexpr unsigned int FieldOptions_Types_JSType_TypeDefinitionIndex = 37479;
 
 	enum class FieldOptions_Types_JSType : ::System::Int32
 	{

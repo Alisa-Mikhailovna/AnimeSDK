@@ -3,7 +3,7 @@
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatV2UIType_TypeDefinitionIndex = 78518;
+	inline static constexpr unsigned int DiceCombatV2UIType_TypeDefinitionIndex = 79763;
 
 	enum class DiceCombatV2UIType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GroupCbType_TypeDefinitionIndex = 71772;
+	inline static constexpr unsigned int GroupCbType_TypeDefinitionIndex = 72983;
 
 	enum class GroupCbType : ::System::Int32
 	{

@@ -9,33 +9,33 @@ namespace RPG::GameCore { class GameEntity; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class Transform; }
 
-#define PMMJMFOEBPN_AEDGJNNBGEN_OFFSET UNITYSDK_OFFSET(0xCC56CD0)
-#define PMMJMFOEBPN_CTOR_OFFSET UNITYSDK_OFFSET(0xCC56FC0)
-#define PMMJMFOEBPN_JINBNAIKBKK_OFFSET UNITYSDK_OFFSET(0xCC56F10)
-#define PMMJMFOEBPN_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCC56E90)
-#define PMMJMFOEBPN__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xCC56AF0)
-#define PMMJMFOEBPN__ONBIND_OFFSET UNITYSDK_OFFSET(0xCC566F0)
-#define PMMJMFOEBPN__ONDISPOSE_OFFSET UNITYSDK_OFFSET(0xCC56C80)
-#define PMMJMFOEBPN__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xCC56A30)
+#define PMMJMFOEBPN_AEDGJNNBGEN_OFFSET UNITYSDK_OFFSET(0xD4817A0)
+#define PMMJMFOEBPN_CTOR_OFFSET UNITYSDK_OFFSET(0xD481A90)
+#define PMMJMFOEBPN_JINBNAIKBKK_OFFSET UNITYSDK_OFFSET(0xD4819E0)
+#define PMMJMFOEBPN_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xD481960)
+#define PMMJMFOEBPN__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xD4815C0)
+#define PMMJMFOEBPN__ONBIND_OFFSET UNITYSDK_OFFSET(0xD4811D0)
+#define PMMJMFOEBPN__ONDISPOSE_OFFSET UNITYSDK_OFFSET(0xD481750)
+#define PMMJMFOEBPN__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xD481500)
 
-inline static constexpr unsigned int PMMJMFOEBPN_TypeDefinitionIndex = 73274;
+inline static constexpr unsigned int PMMJMFOEBPN_TypeDefinitionIndex = 74485;
 
 	class PMMJMFOEBPN : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* AMJPKCBOLEK; // 0x60
-		::UnityEngine::Transform* MDBBPBBMCEG; // 0x68
-		::EBCNJEFOMCG* FGPADGFFLIC; // 0x70
-		::MADHNHEMBOJ* PKIGHMIMJLF; // 0x78
-		::UnityEngine::Animation* MBONPFHGDFB; // 0x80
-		::UnityEngine::Transform* KMHLHECIMOF; // 0x88
-		::UnityEngine::Transform* PGLBOIHNJPJ; // 0x90
-		::UnityEngine::Transform* HLADPKLGPEI; // 0x98
-		::UnityEngine::Transform* DFKPFBCFOJJ; // 0xA0
-		::GJPBCNIIEOB_Mode BHJDJDPLCLP; // 0xA8
-		::System::Boolean JIEJLKLFJOL; // 0xAC
+		::UnityEngine::Transform* PGLBOIHNJPJ; // 0x68
+		::UnityEngine::Transform* MDBBPBBMCEG; // 0x70
+		::EBCNJEFOMCG* FGPADGFFLIC; // 0x78
+		::UnityEngine::Transform* HLADPKLGPEI; // 0x80
+		::UnityEngine::Transform* DFKPFBCFOJJ; // 0x88
+		::UnityEngine::Transform* AMJPKCBOLEK; // 0x90
+		::MADHNHEMBOJ* PKIGHMIMJLF; // 0x98
+		::UnityEngine::Transform* KMHLHECIMOF; // 0xA0
+		::UnityEngine::Animation* MBONPFHGDFB; // 0xA8
+		::GJPBCNIIEOB_Mode BHJDJDPLCLP; // 0xB0
+		::System::Boolean JIEJLKLFJOL; // 0xB4
 		::System::Byte _padding0[0x3];
-		::System::Single DPLDFNFHAJL; // 0xB0
+		::System::Single DPLDFNFHAJL; // 0xB8
 		// static const ::System::String* NFENFKACJNL; // 0x0
 		::System::Void _ctor()
 		{

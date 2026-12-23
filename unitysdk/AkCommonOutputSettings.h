@@ -6,10 +6,10 @@ class AkCommonOutputSettings_ChannelConfiguration;
 class AkOutputSettings;
 namespace System { class String; }
 
-#define AKCOMMONOUTPUTSETTINGS_COPYTO_OFFSET UNITYSDK_OFFSET(0x20836180)
-#define AKCOMMONOUTPUTSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x20822540)
+#define AKCOMMONOUTPUTSETTINGS_COPYTO_OFFSET UNITYSDK_OFFSET(0x2172CE40)
+#define AKCOMMONOUTPUTSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x21719120)
 
-inline static constexpr unsigned int AkCommonOutputSettings_TypeDefinitionIndex = 45907;
+inline static constexpr unsigned int AkCommonOutputSettings_TypeDefinitionIndex = 46735;
 
 	class AkCommonOutputSettings : public ::System::Object
 	{

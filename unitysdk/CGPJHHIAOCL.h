@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterPartsVisibility; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGPJHHIAOCL_CTOR_OFFSET UNITYSDK_OFFSET(0xD63BCA0)
-#define CGPJHHIAOCL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD63BCD0)
+#define CGPJHHIAOCL_CTOR_OFFSET UNITYSDK_OFFSET(0xE02EC30)
+#define CGPJHHIAOCL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE02EC60)
 
-inline static constexpr unsigned int CGPJHHIAOCL_TypeDefinitionIndex = 57094;
+inline static constexpr unsigned int CGPJHHIAOCL_TypeDefinitionIndex = 58224;
 
 	class CGPJHHIAOCL
 	{

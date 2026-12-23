@@ -7,11 +7,11 @@ class LMJPODEEGKK;
 namespace RPG::GameCore { class ChimeraDuelEffectConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BAFEJLMCGDP_CTOR_OFFSET UNITYSDK_OFFSET(0x16CE67A0)
-#define BAFEJLMCGDP_GICABFLDIPA_OFFSET UNITYSDK_OFFSET(0x16CE6500)
-#define BAFEJLMCGDP_JKAJCDHLOPO_OFFSET UNITYSDK_OFFSET(0x16CE64B0)
+#define BAFEJLMCGDP_CTOR_OFFSET UNITYSDK_OFFSET(0x17943DC0)
+#define BAFEJLMCGDP_GICABFLDIPA_OFFSET UNITYSDK_OFFSET(0x17943B20)
+#define BAFEJLMCGDP_JKAJCDHLOPO_OFFSET UNITYSDK_OFFSET(0x17943AD0)
 
-inline static constexpr unsigned int BAFEJLMCGDP_TypeDefinitionIndex = 80212;
+inline static constexpr unsigned int BAFEJLMCGDP_TypeDefinitionIndex = 81793;
 
 	class BAFEJLMCGDP : public ::FJNNEOKOCJD
 	{

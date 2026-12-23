@@ -4,18 +4,18 @@
 class HEGGPIEGBIN;
 namespace System { class Object; }
 
-#define HEGGPIEGBIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F853E50)
-#define HEGGPIEGBIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F853E90)
-#define HEGGPIEGBIN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F853EA0)
+#define HEGGPIEGBIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207279B0)
+#define HEGGPIEGBIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207279F0)
+#define HEGGPIEGBIN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20727A00)
 
-inline static constexpr unsigned int HEGGPIEGBIN___c_TypeDefinitionIndex = 36009;
+inline static constexpr unsigned int HEGGPIEGBIN___c_TypeDefinitionIndex = 36767;
 
 	class HEGGPIEGBIN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28340);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12190);
 		}
 
 		static ::System::Void _cctor()

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvSetWavingBlockControl; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVSETWAVINGBLOCKCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C0F80)
-#define RPG_GAMECORE_ADVSETWAVINGBLOCKCONTROL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5C0F90)
-#define RPG_GAMECORE_ADVSETWAVINGBLOCKCONTROL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5C0F50)
+#define RPG_GAMECORE_ADVSETWAVINGBLOCKCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F46CA70)
+#define RPG_GAMECORE_ADVSETWAVINGBLOCKCONTROL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F46CA80)
+#define RPG_GAMECORE_ADVSETWAVINGBLOCKCONTROL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F46CA40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvSetWavingBlockControl_TypeDefinitionIndex = 22638;
+	inline static constexpr unsigned int AdvSetWavingBlockControl_TypeDefinitionIndex = 23285;
 
 	class AdvSetWavingBlockControl : public ::RPG::GameCore::TaskConfig
 	{

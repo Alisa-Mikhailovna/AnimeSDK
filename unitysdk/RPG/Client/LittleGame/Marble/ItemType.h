@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Marble
 {
-	inline static constexpr unsigned int ItemType_TypeDefinitionIndex = 44067;
+	inline static constexpr unsigned int ItemType_TypeDefinitionIndex = 44725;
 
 	enum class ItemType : ::System::Int32
 	{

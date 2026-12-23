@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SwordTrainingSetDynamicValueByEnemyRank; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CEPBFKNPBKD_CTOR_OFFSET UNITYSDK_OFFSET(0xD35D600)
-#define CEPBFKNPBKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD35D6E0)
+#define CEPBFKNPBKD_CTOR_OFFSET UNITYSDK_OFFSET(0xDD645A0)
+#define CEPBFKNPBKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDD64680)
 
-inline static constexpr unsigned int CEPBFKNPBKD_TypeDefinitionIndex = 56902;
+inline static constexpr unsigned int CEPBFKNPBKD_TypeDefinitionIndex = 58031;
 
 	class CEPBFKNPBKD
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimDoorConfig; }
 
-#define BILGPEFHNCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3BC20)
+#define BILGPEFHNCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889BB0)
 
-inline static constexpr unsigned int BILGPEFHNCE_TypeDefinitionIndex = 44458;
+inline static constexpr unsigned int BILGPEFHNCE_TypeDefinitionIndex = 45116;
 
 	class BILGPEFHNCE : public ::System::Object
 	{

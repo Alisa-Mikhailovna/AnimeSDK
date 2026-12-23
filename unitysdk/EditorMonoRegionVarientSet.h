@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define EDITORMONOREGIONVARIENTSET_CTOR_OFFSET UNITYSDK_OFFSET(0x164F2A60)
+#define EDITORMONOREGIONVARIENTSET_CTOR_OFFSET UNITYSDK_OFFSET(0x16FCC930)
 
-inline static constexpr unsigned int EditorMonoRegionVarientSet_TypeDefinitionIndex = 48427;
+inline static constexpr unsigned int EditorMonoRegionVarientSet_TypeDefinitionIndex = 49273;
 
 	class EditorMonoRegionVarientSet : public ::UnityEngine::MonoBehaviour
 	{

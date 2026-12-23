@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HONIFDCKPFM_CTOR_OFFSET UNITYSDK_OFFSET(0x16D60DC0)
-#define HONIFDCKPFM_INTERP_OFFSET UNITYSDK_OFFSET(0x16D60E30)
+#define HONIFDCKPFM_CTOR_OFFSET UNITYSDK_OFFSET(0x178A34D0)
+#define HONIFDCKPFM_INTERP_OFFSET UNITYSDK_OFFSET(0x178A3540)
 
-inline static constexpr unsigned int HONIFDCKPFM_TypeDefinitionIndex = 76142;
+inline static constexpr unsigned int HONIFDCKPFM_TypeDefinitionIndex = 77374;
 
 	class HONIFDCKPFM
 	{

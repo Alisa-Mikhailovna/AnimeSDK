@@ -13,33 +13,33 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class UITextNode; }
 namespace System { class String; }
 
-#define FFLBMMLNLGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFC3550)
-#define FFLBMMLNLGC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DFC35C0)
-#define FFLBMMLNLGC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFC34C0)
+#define FFLBMMLNLGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE40530)
+#define FFLBMMLNLGC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE405A0)
+#define FFLBMMLNLGC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE404A0)
 
-inline static constexpr unsigned int FFLBMMLNLGC_TypeDefinitionIndex = 24569;
+inline static constexpr unsigned int FFLBMMLNLGC_TypeDefinitionIndex = 25219;
 
 	class FFLBMMLNLGC : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::UITextNode*>* KDIAKCHPLMN; // 0x18
-		::System::String* OLOIFNNLKJP; // 0x20
-		::System::String* JKMABBEGEAH; // 0x28
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x30
-		::System::String* ECLCEDOLOBG; // 0x38
-		::RPG::GameCore::DynamicFloat* JADMAPDKLKL; // 0x40
-		::RPG::GameCore::MonsterEnergyBarCustomColor* OCHLDEHBDOL; // 0x48
-		::Il2CppArray<::System::String*>* PKKDIAENBEK; // 0x50
-		::System::String* KOOOKCNNPFE; // 0x58
-		::System::String* FCAHMLGMDMN; // 0x60
-		::RPG::GameCore::DynamicFloat* OFBPKCNCGFG; // 0x68
-		::RPG::GameCore::DynamicFloat* HOCMHABKLGJ; // 0x70
+		::System::String* OLOIFNNLKJP; // 0x18
+		::System::String* FCAHMLGMDMN; // 0x20
+		::Il2CppArray<::System::String*>* PKKDIAENBEK; // 0x28
+		::System::String* ECLCEDOLOBG; // 0x30
+		::System::String* KOOOKCNNPFE; // 0x38
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x40
+		::RPG::GameCore::DynamicFloat* HOCMHABKLGJ; // 0x48
+		::RPG::GameCore::DynamicFloat* OFBPKCNCGFG; // 0x50
+		::Il2CppArray<::RPG::GameCore::UITextNode*>* KDIAKCHPLMN; // 0x58
+		::System::String* JKMABBEGEAH; // 0x60
+		::RPG::GameCore::MonsterEnergyBarCustomColor* OCHLDEHBDOL; // 0x68
+		::RPG::GameCore::DynamicFloat* JADMAPDKLKL; // 0x70
 		::RPG::GameCore::MonsterEnergyBarType OPFMFGGBAKC; // 0x78
-		::RPG::GameCore::MonsterEnergyBarNumColor IBNBFBBNBBH; // 0x7C
-		::RPG::GameCore::BoolEx IOBJFEJFLJP; // 0x80
-		::System::Int32 EIADCADKKDN; // 0x84
+		::RPG::GameCore::BoolEx IOBJFEJFLJP; // 0x7C
+		::System::Int32 EIADCADKKDN; // 0x80
+		::RPG::GameCore::EnergyBarState MEPFOEEGBEA; // 0x84
 		::System::Int32 EOIHOACNHDH; // 0x88
-		::RPG::GameCore::EnergyBarState MEPFOEEGBEA; // 0x8C
+		::RPG::GameCore::MonsterEnergyBarNumColor IBNBFBBNBBH; // 0x8C
 		::System::Int32 IMPAJLCMHFP; // 0x90
 		::RPG::GameCore::BoolEx BGCEFKAHBDE; // 0x94
 		::System::Void _ctor()

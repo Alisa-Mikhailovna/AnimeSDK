@@ -4,16 +4,16 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_ChangeLimitedDiceAvailableCount; }
 
-#define BHHOILNDPND_CTOR_OFFSET UNITYSDK_OFFSET(0x1D740AA0)
-#define BHHOILNDPND_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D740AB0)
+#define BHHOILNDPND_CTOR_OFFSET UNITYSDK_OFFSET(0x1E583A80)
+#define BHHOILNDPND_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E583A90)
 
-inline static constexpr unsigned int BHHOILNDPND_TypeDefinitionIndex = 37246;
+inline static constexpr unsigned int BHHOILNDPND_TypeDefinitionIndex = 37906;
 
 	class BHHOILNDPND : public ::AJBKGPOEBFG
 	{
 	public:
-		::RPG::GameCore::DiceCombatTaskConfig_ChangeLimitedDiceAvailableCount* IGHAHBNLIJA; // 0x18
-		::EHMBINMCDGN* EEFMDEHLLFI; // 0x20
+		::EHMBINMCDGN* EEFMDEHLLFI; // 0x18
+		::RPG::GameCore::DiceCombatTaskConfig_ChangeLimitedDiceAvailableCount* IGHAHBNLIJA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::DiceCombatTaskConfig_ChangeLimitedDiceAvailableCount* a1, ::EHMBINMCDGN* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatTaskConfig_ChangeLimitedDiceAvailableCount*, ::EHMBINMCDGN*))((::PBYTE)hIl2Cpp + BHHOILNDPND_CTOR_OFFSET))(this, a1, a2);

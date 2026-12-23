@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FiveDimExitType_TypeDefinitionIndex = 44542;
+	inline static constexpr unsigned int FiveDimExitType_TypeDefinitionIndex = 45200;
 
 	enum class FiveDimExitType : ::System::Int32
 	{

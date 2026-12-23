@@ -4,18 +4,18 @@
 class PNHBCBIDFBE;
 namespace System { class Object; }
 
-#define PNHBCBIDFBE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F26AF70)
-#define PNHBCBIDFBE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F26AFB0)
-#define PNHBCBIDFBE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F26AFC0)
+#define PNHBCBIDFBE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20133EF0)
+#define PNHBCBIDFBE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20133F30)
+#define PNHBCBIDFBE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20133F40)
 
-inline static constexpr unsigned int PNHBCBIDFBE___c_TypeDefinitionIndex = 29159;
+inline static constexpr unsigned int PNHBCBIDFBE___c_TypeDefinitionIndex = 29919;
 
 	class PNHBCBIDFBE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42CB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26EB0);
 		}
 
 		static ::System::Void _cctor()

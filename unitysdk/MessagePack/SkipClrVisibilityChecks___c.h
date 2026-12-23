@@ -4,20 +4,20 @@
 namespace System { class Object; }
 namespace System::Reflection { class ConstructorInfo; }
 
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD609A0)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD609E0)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS___C___CCTOR_B__15_0_OFFSET UNITYSDK_OFFSET(0x1CD609F0)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB7C450)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7C490)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS___C___CCTOR_B__15_0_OFFSET UNITYSDK_OFFSET(0x1DB7C4A0)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int SkipClrVisibilityChecks___c_TypeDefinitionIndex = 7249;
+	inline static constexpr unsigned int SkipClrVisibilityChecks___c_TypeDefinitionIndex = 7262;
 
 	class SkipClrVisibilityChecks___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MessagePack", "<>c")->GetStaticField(0x4FAF0);
+			return (::System::Object**)UnitySDK::FromName("MessagePack", "<>c")->GetStaticField(0x393D0);
 		}
 
 		static ::System::Void _cctor()

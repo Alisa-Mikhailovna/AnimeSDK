@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int MeshSyncState_TypeDefinitionIndex = 45474;
+	inline static constexpr unsigned int MeshSyncState_TypeDefinitionIndex = 46302;
 
 	enum class MeshSyncState : ::System::Int32
 	{

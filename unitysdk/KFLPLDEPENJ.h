@@ -3,16 +3,16 @@
 #include "unitysdk/GJPBCNIIEOB.h"
 namespace RPG::Client { class BattleSilverWolf999CustomUIData; }
 
-#define KFLPLDEPENJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBC55A70)
-#define KFLPLDEPENJ__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xBC558B0)
-#define KFLPLDEPENJ__ONBIND_OFFSET UNITYSDK_OFFSET(0xBC559C0)
+#define KFLPLDEPENJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC342030)
+#define KFLPLDEPENJ__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xC341E60)
+#define KFLPLDEPENJ__ONBIND_OFFSET UNITYSDK_OFFSET(0xC341F80)
 
-inline static constexpr unsigned int KFLPLDEPENJ_TypeDefinitionIndex = 73273;
+inline static constexpr unsigned int KFLPLDEPENJ_TypeDefinitionIndex = 74484;
 
 	class KFLPLDEPENJ : public ::GJPBCNIIEOB
 	{
 	public:
-		::RPG::Client::BattleSilverWolf999CustomUIData* JNEALEEMIIF; // 0x168
+		::RPG::Client::BattleSilverWolf999CustomUIData* JNEALEEMIIF; // 0x170
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

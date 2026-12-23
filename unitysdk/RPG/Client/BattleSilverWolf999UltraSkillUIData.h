@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/SilverWolf999UltraSkillUIState.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_BATTLESILVERWOLF999ULTRASKILLUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD1C4CD0)
+#define RPG_CLIENT_BATTLESILVERWOLF999ULTRASKILLUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDA66E10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleSilverWolf999UltraSkillUIData_TypeDefinitionIndex = 73450;
+	inline static constexpr unsigned int BattleSilverWolf999UltraSkillUIData_TypeDefinitionIndex = 74661;
 
 	class BattleSilverWolf999UltraSkillUIData : public ::System::Object
 	{

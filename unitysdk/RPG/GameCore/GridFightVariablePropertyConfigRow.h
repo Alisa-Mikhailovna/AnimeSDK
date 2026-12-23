@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightVariablePropertyConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTVARIABLEPROPERTYCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95D130)
-#define RPG_GAMECORE_GRIDFIGHTVARIABLEPROPERTYCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95CF20)
+#define RPG_GAMECORE_GRIDFIGHTVARIABLEPROPERTYCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F836D70)
+#define RPG_GAMECORE_GRIDFIGHTVARIABLEPROPERTYCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F836B60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightVariablePropertyConfigRow_TypeDefinitionIndex = 13666;
+	inline static constexpr unsigned int GridFightVariablePropertyConfigRow_TypeDefinitionIndex = 14032;
 
 	class GridFightVariablePropertyConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* VariableName; // 0x10
-		::System::String* MiniIconPath; // 0x18
+		::System::String* MiniIconPath; // 0x10
+		::System::String* VariableName; // 0x18
 		::System::String* IconPath; // 0x20
 		::RPG::Client::TextID Name; // 0x28
 		::System::Void _ctor()

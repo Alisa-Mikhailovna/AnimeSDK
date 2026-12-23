@@ -4,12 +4,12 @@
 #include "unitysdk/System/Threading/CancellationToken.h"
 #include "unitysdk/Cysharp/Threading/Tasks/ReturnToMainThread_Awaiter.h"
 
-#define CYSHARP_THREADING_TASKS_RETURNTOMAINTHREAD_CTOR_OFFSET UNITYSDK_OFFSET(0xE590)
-#define CYSHARP_THREADING_TASKS_RETURNTOMAINTHREAD_DISPOSEASYNC_OFFSET UNITYSDK_OFFSET(0x3EADC10)
+#define CYSHARP_THREADING_TASKS_RETURNTOMAINTHREAD_CTOR_OFFSET UNITYSDK_OFFSET(0xEB90)
+#define CYSHARP_THREADING_TASKS_RETURNTOMAINTHREAD_DISPOSEASYNC_OFFSET UNITYSDK_OFFSET(0x3EFCBC0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int ReturnToMainThread_TypeDefinitionIndex = 39294;
+	inline static constexpr unsigned int ReturnToMainThread_TypeDefinitionIndex = 39953;
 
 	struct alignas(4) ReturnToMainThread
 	{

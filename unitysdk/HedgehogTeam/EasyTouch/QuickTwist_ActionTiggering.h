@@ -3,7 +3,7 @@
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int QuickTwist_ActionTiggering_TypeDefinitionIndex = 41257;
+	inline static constexpr unsigned int QuickTwist_ActionTiggering_TypeDefinitionIndex = 41915;
 
 	enum class QuickTwist_ActionTiggering : ::System::Int32
 	{

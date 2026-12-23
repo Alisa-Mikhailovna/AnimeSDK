@@ -6,10 +6,10 @@ class HFLKAOHICMK;
 class KDKHADGLIPJ;
 namespace RPG::GameCore { class ChimeraAbility; }
 
-#define GLHEIAMBBCL_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0x16A36500)
-#define GLHEIAMBBCL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16A35FF0)
+#define GLHEIAMBBCL_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0x17553060)
+#define GLHEIAMBBCL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17552B40)
 
-inline static constexpr unsigned int GLHEIAMBBCL_TypeDefinitionIndex = 78954;
+inline static constexpr unsigned int GLHEIAMBBCL_TypeDefinitionIndex = 80199;
 
 	class GLHEIAMBBCL : public ::System::Object
 	{

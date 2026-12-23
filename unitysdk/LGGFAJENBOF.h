@@ -5,11 +5,11 @@ class MMBKDDEKHGM;
 namespace System { class Version; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LGGFAJENBOF_BALGOAEMBDM_OFFSET UNITYSDK_OFFSET(0xBF2B630)
-#define LGGFAJENBOF_CABKEIBGPLJ_OFFSET UNITYSDK_OFFSET(0xBF2B990)
-#define LGGFAJENBOF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2BA70)
+#define LGGFAJENBOF_BALGOAEMBDM_OFFSET UNITYSDK_OFFSET(0xC688C40)
+#define LGGFAJENBOF_CABKEIBGPLJ_OFFSET UNITYSDK_OFFSET(0xC688FA0)
+#define LGGFAJENBOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC689080)
 
-inline static constexpr unsigned int LGGFAJENBOF_TypeDefinitionIndex = 85117;
+inline static constexpr unsigned int LGGFAJENBOF_TypeDefinitionIndex = 88476;
 
 	class LGGFAJENBOF : public ::System::Object
 	{

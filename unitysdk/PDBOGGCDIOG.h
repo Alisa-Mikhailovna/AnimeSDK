@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/IEAMIIFFDKL.h"
 
-#define PDBOGGCDIOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4D7D30)
+#define PDBOGGCDIOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F370410)
 
-inline static constexpr unsigned int PDBOGGCDIOG_TypeDefinitionIndex = 25491;
+inline static constexpr unsigned int PDBOGGCDIOG_TypeDefinitionIndex = 26149;
 
 	class PDBOGGCDIOG : public ::IEAMIIFFDKL
 	{

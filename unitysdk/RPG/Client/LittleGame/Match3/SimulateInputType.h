@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int SimulateInputType_TypeDefinitionIndex = 44010;
+	inline static constexpr unsigned int SimulateInputType_TypeDefinitionIndex = 44668;
 
 	enum class SimulateInputType : ::System::Int32
 	{

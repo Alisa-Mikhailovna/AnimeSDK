@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace MessagePack::ImmutableCollection { class ImmutableCollectionResolver; }
 
-#define MESSAGEPACK_IMMUTABLECOLLECTION_IMMUTABLECOLLECTIONRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD0B9A0)
-#define MESSAGEPACK_IMMUTABLECOLLECTION_IMMUTABLECOLLECTIONRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD0B990)
+#define MESSAGEPACK_IMMUTABLECOLLECTION_IMMUTABLECOLLECTIONRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB274E0)
+#define MESSAGEPACK_IMMUTABLECOLLECTION_IMMUTABLECOLLECTIONRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB274D0)
 
 namespace MessagePack::ImmutableCollection
 {
-	inline static constexpr unsigned int ImmutableCollectionResolver_TypeDefinitionIndex = 7379;
+	inline static constexpr unsigned int ImmutableCollectionResolver_TypeDefinitionIndex = 7392;
 
 	class ImmutableCollectionResolver : public ::System::Object
 	{
 	public:
 		static ::MessagePack::ImmutableCollection::ImmutableCollectionResolver** StaticGet_Instance()
 		{
-			return (::MessagePack::ImmutableCollection::ImmutableCollectionResolver**)UnitySDK::FromName("MessagePack.ImmutableCollection", "ImmutableCollectionResolver")->GetStaticField(0x47EE0);
+			return (::MessagePack::ImmutableCollection::ImmutableCollectionResolver**)UnitySDK::FromName("MessagePack.ImmutableCollection", "ImmutableCollectionResolver")->GetStaticField(0x35110);
 		}
 
 		::System::Void _ctor()

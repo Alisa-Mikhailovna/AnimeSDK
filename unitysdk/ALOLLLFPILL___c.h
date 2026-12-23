@@ -4,18 +4,18 @@
 class ALOLLLFPILL;
 namespace System { class Object; }
 
-#define ALOLLLFPILL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7D0070)
-#define ALOLLLFPILL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D00B0)
-#define ALOLLLFPILL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7D00C0)
+#define ALOLLLFPILL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20696660)
+#define ALOLLLFPILL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206966A0)
+#define ALOLLLFPILL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206966B0)
 
-inline static constexpr unsigned int ALOLLLFPILL___c_TypeDefinitionIndex = 33110;
+inline static constexpr unsigned int ALOLLLFPILL___c_TypeDefinitionIndex = 33868;
 
 	class ALOLLLFPILL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E730);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F510);
 		}
 
 		static ::System::Void _cctor()

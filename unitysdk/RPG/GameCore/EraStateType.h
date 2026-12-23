@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EraStateType_TypeDefinitionIndex = 25085;
+	inline static constexpr unsigned int EraStateType_TypeDefinitionIndex = 25741;
 
 	enum class EraStateType : ::System::Int32
 	{

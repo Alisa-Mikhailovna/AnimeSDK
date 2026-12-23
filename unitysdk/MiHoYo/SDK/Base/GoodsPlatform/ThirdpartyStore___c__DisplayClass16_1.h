@@ -4,14 +4,13 @@
 #include "unitysdk/MiHoYo/SDK/Console/ConsoleProduct.h"
 namespace MiHoYo::SDK { class JSONNode; }
 
-#define MIHOYO_SDK_BASE_GOODSPLATFORM_THIRDPARTYSTORE___C__DISPLAYCLASS16_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDC4430)
-#define MIHOYO_SDK_BASE_GOODSPLATFORM_THIRDPARTYSTORE___C__DISPLAYCLASS16_1__EXCHANGESONYSTOREITEMINFO_B__1_OFFSET UNITYSDK_OFFSET(0x1CDC4450)
+#define MIHOYO_SDK_BASE_GOODSPLATFORM_THIRDPARTYSTORE___C__DISPLAYCLASS16_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE0620)
+#define MIHOYO_SDK_BASE_GOODSPLATFORM_THIRDPARTYSTORE___C__DISPLAYCLASS16_1__EXCHANGESONYSTOREITEMINFO_B__1_OFFSET UNITYSDK_OFFSET(0x1DBE0640)
 
 namespace MiHoYo::SDK::Base::GoodsPlatform
 {
-	inline static constexpr unsigned int ThirdpartyStore___c__DisplayClass16_1_TypeDefinitionIndex = 8861;
+	inline static constexpr unsigned int ThirdpartyStore___c__DisplayClass16_1_TypeDefinitionIndex = 8968;
 
-	template <typename T>
 	class ThirdpartyStore___c__DisplayClass16_1 : public ::System::Object
 	{
 	public:

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CLJKHOCGNOO_FadeInOutState_TypeDefinitionIndex = 62181;
+inline static constexpr unsigned int CLJKHOCGNOO_FadeInOutState_TypeDefinitionIndex = 63342;
 
 	enum class CLJKHOCGNOO_FadeInOutState : ::System::Int32
 	{

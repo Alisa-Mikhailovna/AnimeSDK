@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowBattleQTEUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBDHJHMKPFC_CTOR_OFFSET UNITYSDK_OFFSET(0xC8E5E00)
-#define PBDHJHMKPFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8E5E30)
+#define PBDHJHMKPFC_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F31B0)
+#define PBDHJHMKPFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0F31E0)
 
-inline static constexpr unsigned int PBDHJHMKPFC_TypeDefinitionIndex = 59876;
+inline static constexpr unsigned int PBDHJHMKPFC_TypeDefinitionIndex = 61010;
 
 	class PBDHJHMKPFC
 	{

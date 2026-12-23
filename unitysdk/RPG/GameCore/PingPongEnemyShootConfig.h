@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PingPongEnemyShootConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PINGPONGENEMYSHOOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2FE50)
-#define RPG_GAMECORE_PINGPONGENEMYSHOOTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2FC70)
+#define RPG_GAMECORE_PINGPONGENEMYSHOOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DA430)
+#define RPG_GAMECORE_PINGPONGENEMYSHOOTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9DA250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongEnemyShootConfig_TypeDefinitionIndex = 17161;
+	inline static constexpr unsigned int PingPongEnemyShootConfig_TypeDefinitionIndex = 17776;
 
 	class PingPongEnemyShootConfig : public ::RPG::GameCore::JsonConfig
 	{

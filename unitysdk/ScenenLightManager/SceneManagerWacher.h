@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 class MEIGMBOLDOF;
 
-#define SCENENLIGHTMANAGER_SCENEMANAGERWACHER_CTOR_OFFSET UNITYSDK_OFFSET(0xF484F00)
-#define SCENENLIGHTMANAGER_SCENEMANAGERWACHER_GET_SLIGHT_OFFSET UNITYSDK_OFFSET(0xF484EF0)
+#define SCENENLIGHTMANAGER_SCENEMANAGERWACHER_CTOR_OFFSET UNITYSDK_OFFSET(0xFE59740)
+#define SCENENLIGHTMANAGER_SCENEMANAGERWACHER_GET_SLIGHT_OFFSET UNITYSDK_OFFSET(0xFE59730)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int SceneManagerWacher_TypeDefinitionIndex = 50261;
+	inline static constexpr unsigned int SceneManagerWacher_TypeDefinitionIndex = 51118;
 
 	class SceneManagerWacher : public ::UnityEngine::MonoBehaviour
 	{

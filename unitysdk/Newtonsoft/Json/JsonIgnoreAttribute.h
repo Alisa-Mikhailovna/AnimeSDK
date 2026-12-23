@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define NEWTONSOFT_JSON_JSONIGNOREATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D51E7B0)
+#define NEWTONSOFT_JSON_JSONIGNOREATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E35D920)
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonIgnoreAttribute_TypeDefinitionIndex = 9618;
+	inline static constexpr unsigned int JsonIgnoreAttribute_TypeDefinitionIndex = 9747;
 
 	class JsonIgnoreAttribute : public ::System::Attribute
 	{

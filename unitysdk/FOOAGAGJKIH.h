@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class PedestrianMemberExternalConfig_Floating; }
 
-#define FOOAGAGJKIH_CTOR_OFFSET UNITYSDK_OFFSET(0x1682E080)
-#define FOOAGAGJKIH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1682E0E0)
-#define FOOAGAGJKIH_ELGGMMHMOEE_OFFSET UNITYSDK_OFFSET(0x1682E1B0)
-#define FOOAGAGJKIH_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1682E130)
+#define FOOAGAGJKIH_CTOR_OFFSET UNITYSDK_OFFSET(0x17329F70)
+#define FOOAGAGJKIH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17329FD0)
+#define FOOAGAGJKIH_ELGGMMHMOEE_OFFSET UNITYSDK_OFFSET(0x1732A0A0)
+#define FOOAGAGJKIH_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1732A020)
 
-inline static constexpr unsigned int FOOAGAGJKIH_TypeDefinitionIndex = 71214;
+inline static constexpr unsigned int FOOAGAGJKIH_TypeDefinitionIndex = 72420;
 
 	class FOOAGAGJKIH : public ::System::Object
 	{
 	public:
 		::RPG::Client::PedestrianMemberExternalConfig_Floating* IGHAHBNLIJA; // 0x10
-		::System::Int32 FFNBLDFFMCN; // 0x18
-		::System::Single NPINECOCALC; // 0x1C
+		::System::Single NPINECOCALC; // 0x18
+		::System::Int32 FFNBLDFFMCN; // 0x1C
 		::System::Void _ctor(::RPG::Client::PedestrianMemberExternalConfig_Floating* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::PedestrianMemberExternalConfig_Floating*))((::PBYTE)hIl2Cpp + FOOAGAGJKIH_CTOR_OFFSET))(this, a1);

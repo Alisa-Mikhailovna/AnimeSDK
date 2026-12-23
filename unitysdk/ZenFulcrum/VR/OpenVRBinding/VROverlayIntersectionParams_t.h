@@ -5,7 +5,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VROverlayIntersectionParams_t_TypeDefinitionIndex = 40242;
+	inline static constexpr unsigned int VROverlayIntersectionParams_t_TypeDefinitionIndex = 40901;
 
 	struct alignas(4) VROverlayIntersectionParams_t
 	{

@@ -4,21 +4,21 @@
 #include "unitysdk/RPG/GameCore/RelicType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF6040)
-#define RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_GET_RELICID_OFFSET UNITYSDK_OFFSET(0xCFF6050)
-#define RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_GET_RELICTYPE_OFFSET UNITYSDK_OFFSET(0xCFF6060)
-#define RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_GET_TYPENAME_OFFSET UNITYSDK_OFFSET(0xCFF6070)
+#define RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E6990)
+#define RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_GET_RELICID_OFFSET UNITYSDK_OFFSET(0xD8E69A0)
+#define RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_GET_RELICTYPE_OFFSET UNITYSDK_OFFSET(0xD8E69B0)
+#define RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_GET_TYPENAME_OFFSET UNITYSDK_OFFSET(0xD8E69C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AsatPramadDiceItemRelicTypeOption_TypeDefinitionIndex = 68796;
+	inline static constexpr unsigned int AsatPramadDiceItemRelicTypeOption_TypeDefinitionIndex = 69997;
 
 	class AsatPramadDiceItemRelicTypeOption : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID _TypeName_k__BackingField; // 0x10
-		::System::UInt32 _RelicID_k__BackingField; // 0x20
-		::RPG::GameCore::RelicType _RelicType_k__BackingField; // 0x24
+		::RPG::GameCore::RelicType _RelicType_k__BackingField; // 0x20
+		::System::UInt32 _RelicID_k__BackingField; // 0x24
 		::System::Void _ctor(::System::UInt32 a1, ::RPG::GameCore::RelicType a2, ::RPG::Client::TextID a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::RPG::GameCore::RelicType, ::RPG::Client::TextID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ASATPRAMADDICEITEMRELICTYPEOPTION_CTOR_OFFSET))(this, a1, a2, a3);

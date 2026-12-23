@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MThreadRunState_TypeDefinitionIndex = 60719;
+	inline static constexpr unsigned int MThreadRunState_TypeDefinitionIndex = 61856;
 
 	enum class MThreadRunState : ::System::Int32
 	{

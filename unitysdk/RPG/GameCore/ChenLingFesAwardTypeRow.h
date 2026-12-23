@@ -7,19 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingFesAwardTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHENLINGFESAWARDTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79D2B0)
-#define RPG_GAMECORE_CHENLINGFESAWARDTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E79D0D0)
+#define RPG_GAMECORE_CHENLINGFESAWARDTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64C710)
+#define RPG_GAMECORE_CHENLINGFESAWARDTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F64C530)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesAwardTypeRow_TypeDefinitionIndex = 11125;
+	inline static constexpr unsigned int ChenLingFesAwardTypeRow_TypeDefinitionIndex = 11457;
 
 	class ChenLingFesAwardTypeRow : public ::System::Object
 	{
 	public:
 		::System::String* AwardIconPath; // 0x10
-		::RPG::Client::TextID AwardDesc; // 0x18
-		::RPG::GameCore::ChenLingFesAwardTypeEnum AwardType; // 0x28
+		::RPG::GameCore::ChenLingFesAwardTypeEnum AwardType; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID AwardDesc; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHENLINGFESAWARDTYPEROW_CTOR_OFFSET))(this);

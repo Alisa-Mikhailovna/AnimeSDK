@@ -5,26 +5,26 @@
 namespace RPG::Client { class MapNpcDef; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CALHMLAJPKJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xCDF1100)
-#define CALHMLAJPKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCDF10F0)
-#define CALHMLAJPKJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCDF0DD0)
-#define CALHMLAJPKJ_EMGMJJGLNEH_OFFSET UNITYSDK_OFFSET(0xCDF0E60)
-#define CALHMLAJPKJ_FJFMLMCMAEL_OFFSET UNITYSDK_OFFSET(0xCDF0E10)
-#define CALHMLAJPKJ_IJDALCCMPFK_OFFSET UNITYSDK_OFFSET(0xCDF0F60)
-#define CALHMLAJPKJ_JDGPBEJKFLD_OFFSET UNITYSDK_OFFSET(0xCDF0ED0)
-#define CALHMLAJPKJ_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xCDF0D50)
+#define CALHMLAJPKJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xD539E40)
+#define CALHMLAJPKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD539E30)
+#define CALHMLAJPKJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD539B10)
+#define CALHMLAJPKJ_EMGMJJGLNEH_OFFSET UNITYSDK_OFFSET(0xD539BA0)
+#define CALHMLAJPKJ_FJFMLMCMAEL_OFFSET UNITYSDK_OFFSET(0xD539B50)
+#define CALHMLAJPKJ_IJDALCCMPFK_OFFSET UNITYSDK_OFFSET(0xD539CA0)
+#define CALHMLAJPKJ_JDGPBEJKFLD_OFFSET UNITYSDK_OFFSET(0xD539C10)
+#define CALHMLAJPKJ_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xD539A90)
 
-inline static constexpr unsigned int CALHMLAJPKJ_TypeDefinitionIndex = 75423;
+inline static constexpr unsigned int CALHMLAJPKJ_TypeDefinitionIndex = 76657;
 
 	class CALHMLAJPKJ : public ::RPG::GameCore::GameComponentBase
 	{
 	public:
-		::System::Int32 GIGGAMCGNHL; // 0x18
-		::System::Single OMPINHODDNK; // 0x1C
+		::System::Single OMPINHODDNK; // 0x18
+		::System::Int32 GIGGAMCGNHL; // 0x1C
 		::System::Boolean BFCNAEAPOEJ; // 0x20
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Single>** StaticGet_ADFEOKGIOKB()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Single>**)UnitySDK::FromName("", "CALHMLAJPKJ")->GetStaticField(0x73510);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Single>**)UnitySDK::FromName("", "CALHMLAJPKJ")->GetStaticField(0x6DA30);
 		}
 
 		::System::Void _ctor()

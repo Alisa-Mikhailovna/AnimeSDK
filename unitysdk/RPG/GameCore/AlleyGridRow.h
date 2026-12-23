@@ -7,24 +7,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AlleyGridRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ALLEYGRIDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E605C30)
-#define RPG_GAMECORE_ALLEYGRIDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E605410)
+#define RPG_GAMECORE_ALLEYGRIDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4A06E0)
+#define RPG_GAMECORE_ALLEYGRIDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F49FEC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlleyGridRow_TypeDefinitionIndex = 12661;
+	inline static constexpr unsigned int AlleyGridRow_TypeDefinitionIndex = 13026;
 
 	class AlleyGridRow : public ::System::Object
 	{
 	public:
-		::System::String* GridIcon; // 0x10
-		::System::String* ShopInfoIcon; // 0x18
+		::System::String* ShopInfoIcon; // 0x10
+		::System::String* GridIcon; // 0x18
 		::System::UInt32 RelatedEventID; // 0x20
-		::System::UInt32 GridID; // 0x24
-		::System::UInt32 RelatedMainMission; // 0x28
-		::RPG::GameCore::GridTypeEnum GridType; // 0x2C
-		::RPG::Client::TextID GridTitle; // 0x30
-		::RPG::Client::TextID GridDesc; // 0x40
+		::RPG::GameCore::GridTypeEnum GridType; // 0x24
+		::System::UInt32 GridID; // 0x28
+		::System::UInt32 RelatedMainMission; // 0x2C
+		::RPG::Client::TextID GridDesc; // 0x30
+		::RPG::Client::TextID GridTitle; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ALLEYGRIDROW_CTOR_OFFSET))(this);

@@ -4,12 +4,12 @@
 namespace HedgehogTeam::EasyTouch { class EasyTouchTrigger_EasyTouchReceiver; }
 namespace System { class String; }
 
-#define HEDGEHOGTEAM_EASYTOUCH_EASYTOUCHTRIGGER___C__DISPLAYCLASS52_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17595010)
-#define HEDGEHOGTEAM_EASYTOUCH_EASYTOUCHTRIGGER___C__DISPLAYCLASS52_0__GETTRIGGER_B__0_OFFSET UNITYSDK_OFFSET(0x17595090)
+#define HEDGEHOGTEAM_EASYTOUCH_EASYTOUCHTRIGGER___C__DISPLAYCLASS52_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17E8EAF0)
+#define HEDGEHOGTEAM_EASYTOUCH_EASYTOUCHTRIGGER___C__DISPLAYCLASS52_0__GETTRIGGER_B__0_OFFSET UNITYSDK_OFFSET(0x17E8EB70)
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int EasyTouchTrigger___c__DisplayClass52_0_TypeDefinitionIndex = 41224;
+	inline static constexpr unsigned int EasyTouchTrigger___c__DisplayClass52_0_TypeDefinitionIndex = 41882;
 
 	class EasyTouchTrigger___c__DisplayClass52_0 : public ::System::Object
 	{

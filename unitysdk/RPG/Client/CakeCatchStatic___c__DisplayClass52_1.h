@@ -4,14 +4,13 @@
 namespace RPG::GameCore { class LevelGraphComponent; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_CAKECATCHSTATIC___C__DISPLAYCLASS52_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD253A60)
-#define RPG_CLIENT_CAKECATCHSTATIC___C__DISPLAYCLASS52_1__STARTCAKEPERFORMANCE_B__0_OFFSET UNITYSDK_OFFSET(0xD254DD0)
+#define RPG_CLIENT_CAKECATCHSTATIC___C__DISPLAYCLASS52_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDB8A820)
+#define RPG_CLIENT_CAKECATCHSTATIC___C__DISPLAYCLASS52_1__STARTCAKEPERFORMANCE_B__0_OFFSET UNITYSDK_OFFSET(0xDB8C010)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeCatchStatic___c__DisplayClass52_1_TypeDefinitionIndex = 64412;
+	inline static constexpr unsigned int CakeCatchStatic___c__DisplayClass52_1_TypeDefinitionIndex = 65594;
 
-	template <typename T>
 	class CakeCatchStatic___c__DisplayClass52_1 : public ::System::Object
 	{
 	public:

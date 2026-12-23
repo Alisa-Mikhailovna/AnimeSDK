@@ -6,97 +6,97 @@ class LACLKDPNNLH;
 namespace RPG::Client { class MonsterHPBarStyle; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_CLIENT_MONSTERHPBARSTYLE_CREATE_OFFSET UNITYSDK_OFFSET(0xE310810)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_CTOR_OFFSET UNITYSDK_OFFSET(0xE310440)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_GETPLURALITYBACKCOLOR_OFFSET UNITYSDK_OFFSET(0xE310E20)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_GETPLURALITYFRONTCOLOR_OFFSET UNITYSDK_OFFSET(0xE310C20)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_GET_COLORL_OFFSET UNITYSDK_OFFSET(0xE310390)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_GET_COLORR_OFFSET UNITYSDK_OFFSET(0xE3103B0)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_GET_ISDAMAGEUPSTYLE_OFFSET UNITYSDK_OFFSET(0xE3103D0)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_GET_SHOULDAPPLYMAINCOLOR_OFFSET UNITYSDK_OFFSET(0xE3103F0)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_REFRESH_OFFSET UNITYSDK_OFFSET(0xE310930)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_SETGAMEENTITY_OFFSET UNITYSDK_OFFSET(0xE3108E0)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_SETNORMALCOLOR_OFFSET UNITYSDK_OFFSET(0xE310AB0)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_SETSUPERARMORBREAK_OFFSET UNITYSDK_OFFSET(0xE310A10)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_SETTOTALPLURALITYNUM_OFFSET UNITYSDK_OFFSET(0xE310A60)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_SET_COLORL_OFFSET UNITYSDK_OFFSET(0xE3103A0)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_SET_COLORR_OFFSET UNITYSDK_OFFSET(0xE3103C0)
-#define RPG_CLIENT_MONSTERHPBARSTYLE_SET_ISDAMAGEUPSTYLE_OFFSET UNITYSDK_OFFSET(0xE3103E0)
-#define RPG_CLIENT_MONSTERHPBARSTYLE__ENSURECOLORS_OFFSET UNITYSDK_OFFSET(0xE310490)
-#define RPG_CLIENT_MONSTERHPBARSTYLE__ENSURESTAGEINVASIONMODULE_OFFSET UNITYSDK_OFFSET(0xE310F80)
-#define RPG_CLIENT_MONSTERHPBARSTYLE__GETPLURALITYCOLORINDEX_OFFSET UNITYSDK_OFFSET(0xE310D90)
-#define RPG_CLIENT_MONSTERHPBARSTYLE__SHOULDUSEINVASIONCOLOR_OFFSET UNITYSDK_OFFSET(0xE310B20)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_CREATE_OFFSET UNITYSDK_OFFSET(0xECC54C0)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_CTOR_OFFSET UNITYSDK_OFFSET(0xECC50F0)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_GETPLURALITYBACKCOLOR_OFFSET UNITYSDK_OFFSET(0xECC5AD0)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_GETPLURALITYFRONTCOLOR_OFFSET UNITYSDK_OFFSET(0xECC58D0)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_GET_COLORL_OFFSET UNITYSDK_OFFSET(0xECC5040)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_GET_COLORR_OFFSET UNITYSDK_OFFSET(0xECC5060)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_GET_ISDAMAGEUPSTYLE_OFFSET UNITYSDK_OFFSET(0xECC5080)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_GET_SHOULDAPPLYMAINCOLOR_OFFSET UNITYSDK_OFFSET(0xECC50A0)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_REFRESH_OFFSET UNITYSDK_OFFSET(0xECC55E0)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_SETGAMEENTITY_OFFSET UNITYSDK_OFFSET(0xECC5590)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_SETNORMALCOLOR_OFFSET UNITYSDK_OFFSET(0xECC5760)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_SETSUPERARMORBREAK_OFFSET UNITYSDK_OFFSET(0xECC56C0)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_SETTOTALPLURALITYNUM_OFFSET UNITYSDK_OFFSET(0xECC5710)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_SET_COLORL_OFFSET UNITYSDK_OFFSET(0xECC5050)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_SET_COLORR_OFFSET UNITYSDK_OFFSET(0xECC5070)
+#define RPG_CLIENT_MONSTERHPBARSTYLE_SET_ISDAMAGEUPSTYLE_OFFSET UNITYSDK_OFFSET(0xECC5090)
+#define RPG_CLIENT_MONSTERHPBARSTYLE__ENSURECOLORS_OFFSET UNITYSDK_OFFSET(0xECC5140)
+#define RPG_CLIENT_MONSTERHPBARSTYLE__ENSURESTAGEINVASIONMODULE_OFFSET UNITYSDK_OFFSET(0xECC5C30)
+#define RPG_CLIENT_MONSTERHPBARSTYLE__GETPLURALITYCOLORINDEX_OFFSET UNITYSDK_OFFSET(0xECC5A40)
+#define RPG_CLIENT_MONSTERHPBARSTYLE__SHOULDUSEINVASIONCOLOR_OFFSET UNITYSDK_OFFSET(0xECC57D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonsterHPBarStyle_TypeDefinitionIndex = 73668;
+	inline static constexpr unsigned int MonsterHPBarStyle_TypeDefinitionIndex = 74879;
 
 	class MonsterHPBarStyle : public ::System::Object
 	{
 	public:
-		::LACLKDPNNLH* _StageInvasionModule; // 0x10
-		::RPG::GameCore::GameEntity* _Entity; // 0x18
-		::UnityEngine::Color _ColorL_k__BackingField; // 0x20
+		::RPG::GameCore::GameEntity* _Entity; // 0x10
+		::LACLKDPNNLH* _StageInvasionModule; // 0x18
+		::UnityEngine::Color _NormalColorR; // 0x20
 		::System::Int32 _TotalPluralityNum; // 0x30
-		::UnityEngine::Color _ColorR_k__BackingField; // 0x34
-		::UnityEngine::Color _NormalColorR; // 0x44
-		::System::Boolean _IsDamageUpStyle_k__BackingField; // 0x54
-		::System::Boolean _IsSuperArmorBreak; // 0x55
+		::System::Boolean _IsSuperArmorBreak; // 0x34
+		::System::Boolean _IsDamageUpStyle_k__BackingField; // 0x35
 		::System::Byte _padding0[0x2];
+		::UnityEngine::Color _ColorL_k__BackingField; // 0x38
+		::UnityEngine::Color _ColorR_k__BackingField; // 0x48
 		::UnityEngine::Color _NormalColorL; // 0x58
-		static ::Il2CppArray<::UnityEngine::Color>** StaticGet_s_PluralityLeft()
-		{
-			return (::Il2CppArray<::UnityEngine::Color>**)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x67D70);
-		}
-
 		static ::Il2CppArray<::UnityEngine::Color>** StaticGet_s_PluralityRight()
 		{
-			return (::Il2CppArray<::UnityEngine::Color>**)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x67D78);
+			return (::Il2CppArray<::UnityEngine::Color>**)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0xC590);
 		}
 
-		static ::UnityEngine::Color* StaticGet_s_LastBarR()
+		static ::Il2CppArray<::UnityEngine::Color>** StaticGet_s_PluralityLeft()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14DA0);
-		}
-
-		static ::UnityEngine::Color* StaticGet_s_InvasionActivatedL()
-		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14DB0);
-		}
-
-		static ::System::Boolean* StaticGet_s_ColorsLoaded()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14DC0);
-		}
-
-		static ::UnityEngine::Color* StaticGet_s_NormalR()
-		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14DC4);
-		}
-
-		static ::UnityEngine::Color* StaticGet_s_DamageUpR()
-		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14DD4);
+			return (::Il2CppArray<::UnityEngine::Color>**)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0xC598);
 		}
 
 		static ::UnityEngine::Color* StaticGet_s_DamageUpL()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14DE4);
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4C40);
 		}
 
-		static ::UnityEngine::Color* StaticGet_s_NormalL()
+		static ::UnityEngine::Color* StaticGet_s_DamageUpR()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14DF4);
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4C50);
+		}
+
+		static ::System::Boolean* StaticGet_s_ColorsLoaded()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4C60);
 		}
 
 		static ::UnityEngine::Color* StaticGet_s_InvasionActivatedR()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14E04);
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4C64);
 		}
 
 		static ::UnityEngine::Color* StaticGet_s_LastBarL()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x14E14);
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4C74);
+		}
+
+		static ::UnityEngine::Color* StaticGet_s_NormalL()
+		{
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4C84);
+		}
+
+		static ::UnityEngine::Color* StaticGet_s_LastBarR()
+		{
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4C94);
+		}
+
+		static ::UnityEngine::Color* StaticGet_s_NormalR()
+		{
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4CA4);
+		}
+
+		static ::UnityEngine::Color* StaticGet_s_InvasionActivatedL()
+		{
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "MonsterHPBarStyle")->GetStaticField(0x4CB4);
 		}
 
 		// static const ::System::Object _PLURALITY_COLOR_NUM; // 0x0

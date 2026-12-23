@@ -4,7 +4,7 @@ class BJHMBGLPOLB;
 class KOIACJAJFEC;
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int OILICJACMFA_TypeDefinitionIndex = 57194;
+inline static constexpr unsigned int OILICJACMFA_TypeDefinitionIndex = 58325;
 
 	struct alignas(8) OILICJACMFA
 	{

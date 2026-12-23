@@ -3,7 +3,7 @@
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int IBufferWriter_1_TypeDefinitionIndex = 4999;
+	inline static constexpr unsigned int IBufferWriter_1_TypeDefinitionIndex = 5011;
 
 	template <typename T>
 	class IBufferWriter_1

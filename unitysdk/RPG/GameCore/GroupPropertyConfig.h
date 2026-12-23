@@ -7,13 +7,13 @@ namespace RPG::GameCore { class GroupPropertyConfig; }
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GROUPPROPERTYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95FA30)
-#define RPG_GAMECORE_GROUPPROPERTYCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E95FA40)
-#define RPG_GAMECORE_GROUPPROPERTYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E95F7B0)
+#define RPG_GAMECORE_GROUPPROPERTYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8396C0)
+#define RPG_GAMECORE_GROUPPROPERTYCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F8396D0)
+#define RPG_GAMECORE_GROUPPROPERTYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F839440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupPropertyConfig_TypeDefinitionIndex = 18451;
+	inline static constexpr unsigned int GroupPropertyConfig_TypeDefinitionIndex = 19071;
 
 	class GroupPropertyConfig : public ::RPG::GameCore::JsonConfig
 	{

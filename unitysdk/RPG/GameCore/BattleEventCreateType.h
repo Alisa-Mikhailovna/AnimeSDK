@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleEventCreateType_TypeDefinitionIndex = 58111;
+	inline static constexpr unsigned int BattleEventCreateType_TypeDefinitionIndex = 59243;
 
 	enum class BattleEventCreateType : ::System::Int32
 	{

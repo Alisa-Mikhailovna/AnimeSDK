@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildProtductType_TypeDefinitionIndex = 11475;
+	inline static constexpr unsigned int EvolveBuildProtductType_TypeDefinitionIndex = 11838;
 
 	enum class EvolveBuildProtductType : ::System::Int32
 	{

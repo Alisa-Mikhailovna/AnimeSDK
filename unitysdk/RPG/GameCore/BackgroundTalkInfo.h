@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BackgroundTalkInfo; }
 namespace RPG::GameCore { class SimpleTalkStyle; }
 
-#define RPG_GAMECORE_BACKGROUNDTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E659200)
-#define RPG_GAMECORE_BACKGROUNDTALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E659020)
+#define RPG_GAMECORE_BACKGROUNDTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4F3B00)
+#define RPG_GAMECORE_BACKGROUNDTALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4F3900)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BackgroundTalkInfo_TypeDefinitionIndex = 23827;
+	inline static constexpr unsigned int BackgroundTalkInfo_TypeDefinitionIndex = 24477;
 
 	class BackgroundTalkInfo : public ::RPG::GameCore::JsonConfig
 	{

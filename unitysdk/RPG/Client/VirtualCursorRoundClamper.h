@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define RPG_CLIENT_VIRTUALCURSORROUNDCLAMPER_CLAMP_OFFSET UNITYSDK_OFFSET(0xEF16F60)
-#define RPG_CLIENT_VIRTUALCURSORROUNDCLAMPER_CTOR_OFFSET UNITYSDK_OFFSET(0xEF16F50)
+#define RPG_CLIENT_VIRTUALCURSORROUNDCLAMPER_CLAMP_OFFSET UNITYSDK_OFFSET(0xF90D8B0)
+#define RPG_CLIENT_VIRTUALCURSORROUNDCLAMPER_CTOR_OFFSET UNITYSDK_OFFSET(0xF90D8A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VirtualCursorRoundClamper_TypeDefinitionIndex = 75357;
+	inline static constexpr unsigned int VirtualCursorRoundClamper_TypeDefinitionIndex = 76591;
 
 	class VirtualCursorRoundClamper : public ::System::Object
 	{
 	public:
-		::UnityEngine::Vector2 _Center; // 0x10
-		::System::Single _Radius; // 0x18
+		::System::Single _Radius; // 0x10
+		::UnityEngine::Vector2 _Center; // 0x14
 		::System::Void _ctor(::UnityEngine::Vector2 a1, ::System::Single a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::System::Single))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORROUNDCLAMPER_CTOR_OFFSET))(this, a1, a2);

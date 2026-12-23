@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChimeraDuelShopGuideDragUpgrade; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MAKOKEMJAFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B3A90)
-#define MAKOKEMJAFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0B3AC0)
+#define MAKOKEMJAFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC86F2A0)
+#define MAKOKEMJAFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC86F2D0)
 
-inline static constexpr unsigned int MAKOKEMJAFD_TypeDefinitionIndex = 54332;
+inline static constexpr unsigned int MAKOKEMJAFD_TypeDefinitionIndex = 55461;
 
 	class MAKOKEMJAFD
 	{

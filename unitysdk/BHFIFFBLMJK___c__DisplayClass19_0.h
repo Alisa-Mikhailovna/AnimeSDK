@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class BHFIFFBLMJK;
 
-#define BHFIFFBLMJK___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB2F570)
-#define BHFIFFBLMJK___C__DISPLAYCLASS19_0__SETVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0xBB30020)
+#define BHFIFFBLMJK___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC2428C0)
+#define BHFIFFBLMJK___C__DISPLAYCLASS19_0__SETVISIBLE_B__0_OFFSET UNITYSDK_OFFSET(0xC243390)
 
-inline static constexpr unsigned int BHFIFFBLMJK___c__DisplayClass19_0_TypeDefinitionIndex = 74400;
+inline static constexpr unsigned int BHFIFFBLMJK___c__DisplayClass19_0_TypeDefinitionIndex = 75611;
 
 	class BHFIFFBLMJK___c__DisplayClass19_0 : public ::System::Object
 	{

@@ -9,11 +9,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OLPDEGLCFHO_KIGEEELHLML_OFFSET UNITYSDK_OFFSET(0xC815540)
-#define OLPDEGLCFHO_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0xC8150C0)
-#define OLPDEGLCFHO_NJDDHHLFALN_OFFSET UNITYSDK_OFFSET(0xC8152D0)
+#define OLPDEGLCFHO_KIGEEELHLML_OFFSET UNITYSDK_OFFSET(0xD0125D0)
+#define OLPDEGLCFHO_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0xD012150)
+#define OLPDEGLCFHO_NJDDHHLFALN_OFFSET UNITYSDK_OFFSET(0xD012360)
 
-inline static constexpr unsigned int OLPDEGLCFHO_TypeDefinitionIndex = 73797;
+inline static constexpr unsigned int OLPDEGLCFHO_TypeDefinitionIndex = 75008;
 
 	class OLPDEGLCFHO : public ::System::Object
 	{

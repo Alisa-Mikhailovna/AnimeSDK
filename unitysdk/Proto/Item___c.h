@@ -4,20 +4,20 @@
 namespace Proto { class Item; }
 namespace System { class Object; }
 
-#define PROTO_ITEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2AFDF0)
-#define PROTO_ITEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2AFE20)
-#define PROTO_ITEM___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x1F2AFE30)
+#define PROTO_ITEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20196F60)
+#define PROTO_ITEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20196F90)
+#define PROTO_ITEM___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x20196FA0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int Item___c_TypeDefinitionIndex = 28360;
+	inline static constexpr unsigned int Item___c_TypeDefinitionIndex = 29078;
 
 	class Item___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4F420);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2D900);
 		}
 
 		static ::System::Void _cctor()

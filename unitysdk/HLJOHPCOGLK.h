@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByGridFightCharacterIsPreset; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HLJOHPCOGLK_CTOR_OFFSET UNITYSDK_OFFSET(0x16CBE190)
-#define HLJOHPCOGLK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16CBE1C0)
+#define HLJOHPCOGLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1783B680)
+#define HLJOHPCOGLK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1783B6B0)
 
-inline static constexpr unsigned int HLJOHPCOGLK_TypeDefinitionIndex = 55770;
+inline static constexpr unsigned int HLJOHPCOGLK_TypeDefinitionIndex = 56899;
 
 	class HLJOHPCOGLK
 	{

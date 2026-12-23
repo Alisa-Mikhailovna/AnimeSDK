@@ -8,13 +8,13 @@ namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_SHIFTCAMERALOOKATCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF455800)
-#define RPGTOOLS_TIMELINE_SHIFTCAMERALOOKATCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF455990)
-#define RPGTOOLS_TIMELINE_SHIFTCAMERALOOKATCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF4557F0)
+#define RPGTOOLS_TIMELINE_SHIFTCAMERALOOKATCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDE99D0)
+#define RPGTOOLS_TIMELINE_SHIFTCAMERALOOKATCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE9B30)
+#define RPGTOOLS_TIMELINE_SHIFTCAMERALOOKATCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDE99C0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ShiftCameraLookAtClip_TypeDefinitionIndex = 48853;
+	inline static constexpr unsigned int ShiftCameraLookAtClip_TypeDefinitionIndex = 49702;
 
 	class ShiftCameraLookAtClip : public ::UnityEngine::Playables::PlayableAsset
 	{

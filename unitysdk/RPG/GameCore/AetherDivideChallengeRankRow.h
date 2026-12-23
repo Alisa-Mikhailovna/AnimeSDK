@@ -6,24 +6,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AetherDivideChallengeRankRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AETHERDIVIDECHALLENGERANKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5E21D0)
-#define RPG_GAMECORE_AETHERDIVIDECHALLENGERANKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5E1A20)
+#define RPG_GAMECORE_AETHERDIVIDECHALLENGERANKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F48DF70)
+#define RPG_GAMECORE_AETHERDIVIDECHALLENGERANKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F48D800)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AetherDivideChallengeRankRow_TypeDefinitionIndex = 10932;
+	inline static constexpr unsigned int AetherDivideChallengeRankRow_TypeDefinitionIndex = 11224;
 
 	class AetherDivideChallengeRankRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::System::Boolean IsHard; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::UInt32 ChallengeRank; // 0x1C
+		::System::UInt32 FunctionUnlockID; // 0x18
+		::System::UInt32 TrainerLevel; // 0x1C
 		::RPG::Client::TextID UnlockText; // 0x20
 		::System::UInt32 ActivityModuleID; // 0x30
-		::System::UInt32 TrainerLevel; // 0x34
-		::System::UInt32 FunctionUnlockID; // 0x38
+		::System::UInt32 ChallengeRank; // 0x34
+		::System::Boolean IsHard; // 0x38
+		::System::Byte _padding0[0x3];
 		::System::UInt32 PreRank; // 0x3C
 		::System::Void _ctor()
 		{

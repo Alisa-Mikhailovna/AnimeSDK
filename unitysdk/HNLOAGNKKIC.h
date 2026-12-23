@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HNLOAGNKKIC_CTOR_OFFSET UNITYSDK_OFFSET(0x16D411F0)
+#define HNLOAGNKKIC_CTOR_OFFSET UNITYSDK_OFFSET(0x17881C90)
 
-inline static constexpr unsigned int HNLOAGNKKIC_TypeDefinitionIndex = 84046;
+inline static constexpr unsigned int HNLOAGNKKIC_TypeDefinitionIndex = 86706;
 
 	class HNLOAGNKKIC : public ::System::Object
 	{

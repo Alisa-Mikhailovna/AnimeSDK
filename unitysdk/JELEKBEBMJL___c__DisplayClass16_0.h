@@ -4,10 +4,10 @@
 class ALMFLCJCHKP;
 class JELEKBEBMJL;
 
-#define JELEKBEBMJL___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB989050)
-#define JELEKBEBMJL___C__DISPLAYCLASS16_0___DOSPLIT_B__0_OFFSET UNITYSDK_OFFSET(0xB989940)
+#define JELEKBEBMJL___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC06D120)
+#define JELEKBEBMJL___C__DISPLAYCLASS16_0___DOSPLIT_B__0_OFFSET UNITYSDK_OFFSET(0xC06DA10)
 
-inline static constexpr unsigned int JELEKBEBMJL___c__DisplayClass16_0_TypeDefinitionIndex = 80651;
+inline static constexpr unsigned int JELEKBEBMJL___c__DisplayClass16_0_TypeDefinitionIndex = 82232;
 
 	class JELEKBEBMJL___c__DisplayClass16_0 : public ::System::Object
 	{

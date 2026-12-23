@@ -4,16 +4,16 @@
 class FCOEMCEDLNL;
 class NJDGKKDBAMH;
 
-#define NJDGKKDBAMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E42AEC0)
-#define NJDGKKDBAMH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E42ADA0)
+#define NJDGKKDBAMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2C1010)
+#define NJDGKKDBAMH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2C0EF0)
 
-inline static constexpr unsigned int NJDGKKDBAMH_TypeDefinitionIndex = 14786;
+inline static constexpr unsigned int NJDGKKDBAMH_TypeDefinitionIndex = 15154;
 
 	class NJDGKKDBAMH : public ::System::Object
 	{
 	public:
-		::System::UInt32 PIDHMKCOFAE; // 0x10
-		::System::UInt32 APAKCBFMCAB; // 0x14
+		::System::UInt32 APAKCBFMCAB; // 0x10
+		::System::UInt32 PIDHMKCOFAE; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NJDGKKDBAMH_CTOR_OFFSET))(this);

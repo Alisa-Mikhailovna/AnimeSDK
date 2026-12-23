@@ -4,12 +4,11 @@
 #include "unitysdk/UnityEngine/Playables/PlayableBinding.h"
 class EKAFJOGBCFA;
 
-#define HPPNAAGGAMP___C__DISPLAYCLASS9_1_CTOR_OFFSET UNITYSDK_OFFSET(0x16D82DB0)
-#define HPPNAAGGAMP___C__DISPLAYCLASS9_1__PLAYTIMELINE_B__1_OFFSET UNITYSDK_OFFSET(0x16D86010)
+#define HPPNAAGGAMP___C__DISPLAYCLASS9_1_CTOR_OFFSET UNITYSDK_OFFSET(0x178C50D0)
+#define HPPNAAGGAMP___C__DISPLAYCLASS9_1__PLAYTIMELINE_B__1_OFFSET UNITYSDK_OFFSET(0x178C8400)
 
-inline static constexpr unsigned int HPPNAAGGAMP___c__DisplayClass9_1_TypeDefinitionIndex = 49530;
+inline static constexpr unsigned int HPPNAAGGAMP___c__DisplayClass9_1_TypeDefinitionIndex = 50391;
 
-	template <typename T>
 	class HPPNAAGGAMP___c__DisplayClass9_1 : public ::System::Object
 	{
 	public:

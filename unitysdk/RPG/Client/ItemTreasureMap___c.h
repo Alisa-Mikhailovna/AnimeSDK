@@ -6,25 +6,25 @@ namespace RPG::GameCore { class ItemCureInfoDataRow; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ITEMTREASUREMAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDDC2660)
-#define RPG_CLIENT_ITEMTREASUREMAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDDC26A0)
-#define RPG_CLIENT_ITEMTREASUREMAP___C___CTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0xDDC26B0)
+#define RPG_CLIENT_ITEMTREASUREMAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE767910)
+#define RPG_CLIENT_ITEMTREASUREMAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE767950)
+#define RPG_CLIENT_ITEMTREASUREMAP___C___CTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0xE767960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemTreasureMap___c_TypeDefinitionIndex = 67672;
+	inline static constexpr unsigned int ItemTreasureMap___c_TypeDefinitionIndex = 68864;
 
 	class ItemTreasureMap___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::GameCore::ItemCureInfoDataRow*, ::RPG::Client::ItemTreasureMapPage*>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::ItemCureInfoDataRow*, ::RPG::Client::ItemTreasureMapPage*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x27C20);
+			return (::System::Func_2<::RPG::GameCore::ItemCureInfoDataRow*, ::RPG::Client::ItemTreasureMapPage*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2FC50);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x27C28);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2FC58);
 		}
 
 		static ::System::Void _cctor()

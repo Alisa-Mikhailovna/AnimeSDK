@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AOLFFJBIPLD_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DA26710)
-#define AOLFFJBIPLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA26760)
+#define AOLFFJBIPLD_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E86BB70)
+#define AOLFFJBIPLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86BBC0)
 
-inline static constexpr unsigned int AOLFFJBIPLD_TypeDefinitionIndex = 43090;
+inline static constexpr unsigned int AOLFFJBIPLD_TypeDefinitionIndex = 43738;
 
 	class AOLFFJBIPLD : public ::System::Object
 	{

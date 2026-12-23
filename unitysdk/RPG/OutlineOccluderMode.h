@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int OutlineOccluderMode_TypeDefinitionIndex = 52804;
+	inline static constexpr unsigned int OutlineOccluderMode_TypeDefinitionIndex = 53887;
 
 	enum class OutlineOccluderMode : ::System::Int32
 	{

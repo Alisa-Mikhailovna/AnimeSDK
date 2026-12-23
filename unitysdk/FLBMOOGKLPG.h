@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ST_ByInAttackDistance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FLBMOOGKLPG_CTOR_OFFSET UNITYSDK_OFFSET(0x16798AF0)
-#define FLBMOOGKLPG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16798BE0)
+#define FLBMOOGKLPG_CTOR_OFFSET UNITYSDK_OFFSET(0x17288D20)
+#define FLBMOOGKLPG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17288E10)
 
-inline static constexpr unsigned int FLBMOOGKLPG_TypeDefinitionIndex = 53305;
+inline static constexpr unsigned int FLBMOOGKLPG_TypeDefinitionIndex = 54418;
 
 	class FLBMOOGKLPG
 	{

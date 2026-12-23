@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FDICDBOLAPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC29E50)
+#define FDICDBOLAPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9A700)
 
-inline static constexpr unsigned int FDICDBOLAPC_TypeDefinitionIndex = 44774;
+inline static constexpr unsigned int FDICDBOLAPC_TypeDefinitionIndex = 45471;
 
 	class FDICDBOLAPC : public ::System::Object
 	{

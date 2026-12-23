@@ -10,7 +10,7 @@ namespace System::Text { class StringBuilder; }
 
 namespace Entitas
 {
-	inline static constexpr unsigned int Collector_1_TypeDefinitionIndex = 9987;
+	inline static constexpr unsigned int Collector_1_TypeDefinitionIndex = 10116;
 
 	template <typename T>
 	class Collector_1 : public ::System::Object

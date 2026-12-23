@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelStartSequeceConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_LEVELSTARTSEQUECECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0FE40)
-#define RPG_GAMECORE_LEVELSTARTSEQUECECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA0FC90)
+#define RPG_GAMECORE_LEVELSTARTSEQUECECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B9860)
+#define RPG_GAMECORE_LEVELSTARTSEQUECECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B96B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelStartSequeceConfig_TypeDefinitionIndex = 18462;
+	inline static constexpr unsigned int LevelStartSequeceConfig_TypeDefinitionIndex = 19082;
 
 	class LevelStartSequeceConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,16 +5,16 @@ class FCOEMCEDLNL;
 class PJECBIOOJKI;
 namespace System { class String; }
 
-#define PJECBIOOJKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E500FF0)
-#define PJECBIOOJKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E500EE0)
+#define PJECBIOOJKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F399D30)
+#define PJECBIOOJKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F399C20)
 
-inline static constexpr unsigned int PJECBIOOJKI_TypeDefinitionIndex = 13136;
+inline static constexpr unsigned int PJECBIOOJKI_TypeDefinitionIndex = 13502;
 
 	class PJECBIOOJKI : public ::System::Object
 	{
 	public:
-		::System::String* MNDFOPKBHKP; // 0x10
-		::System::String* BFLIFKBEOPJ; // 0x18
+		::System::String* BFLIFKBEOPJ; // 0x10
+		::System::String* MNDFOPKBHKP; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PJECBIOOJKI_CTOR_OFFSET))(this);

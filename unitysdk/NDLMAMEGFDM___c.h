@@ -4,18 +4,18 @@
 class NDLMAMEGFDM;
 namespace System { class Object; }
 
-#define NDLMAMEGFDM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE2C320)
-#define NDLMAMEGFDM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE2C350)
-#define NDLMAMEGFDM___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1FE2C360)
+#define NDLMAMEGFDM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D12EB0)
+#define NDLMAMEGFDM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D12EE0)
+#define NDLMAMEGFDM___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x20D12EF0)
 
-inline static constexpr unsigned int NDLMAMEGFDM___c_TypeDefinitionIndex = 35655;
+inline static constexpr unsigned int NDLMAMEGFDM___c_TypeDefinitionIndex = 36413;
 
 	class NDLMAMEGFDM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x688E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48710);
 		}
 
 		static ::System::Void _cctor()

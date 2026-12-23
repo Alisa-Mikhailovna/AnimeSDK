@@ -3,10 +3,10 @@
 class HBCJLHBBDAB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHOAJKPABPB_CTOR_OFFSET UNITYSDK_OFFSET(0x16C22630)
-#define HHOAJKPABPB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C22660)
+#define HHOAJKPABPB_CTOR_OFFSET UNITYSDK_OFFSET(0x17796640)
+#define HHOAJKPABPB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17796670)
 
-inline static constexpr unsigned int HHOAJKPABPB_TypeDefinitionIndex = 55027;
+inline static constexpr unsigned int HHOAJKPABPB_TypeDefinitionIndex = 56156;
 
 	class HHOAJKPABPB
 	{

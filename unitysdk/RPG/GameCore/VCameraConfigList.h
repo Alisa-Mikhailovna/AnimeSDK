@@ -7,12 +7,12 @@ namespace RPG::GameCore { class VCameraConfigList; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_VCAMERACONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE909A0)
-#define RPG_GAMECORE_VCAMERACONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE908C0)
+#define RPG_GAMECORE_VCAMERACONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD3A9B0)
+#define RPG_GAMECORE_VCAMERACONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD3A8D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraConfigList_TypeDefinitionIndex = 16608;
+	inline static constexpr unsigned int VCameraConfigList_TypeDefinitionIndex = 17042;
 
 	class VCameraConfigList : public ::RPG::GameCore::JsonConfig
 	{

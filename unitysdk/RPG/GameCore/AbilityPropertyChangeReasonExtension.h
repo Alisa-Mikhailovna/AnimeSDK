@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_GAMECORE_ABILITYPROPERTYCHANGEREASONEXTENSION_TOPARAMSTRING_OFFSET UNITYSDK_OFFSET(0xEF7A550)
+#define RPG_GAMECORE_ABILITYPROPERTYCHANGEREASONEXTENSION_TOPARAMSTRING_OFFSET UNITYSDK_OFFSET(0xF9718D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityPropertyChangeReasonExtension_TypeDefinitionIndex = 58959;
+	inline static constexpr unsigned int AbilityPropertyChangeReasonExtension_TypeDefinitionIndex = 60090;
 
 	class AbilityPropertyChangeReasonExtension : public ::System::Object
 	{

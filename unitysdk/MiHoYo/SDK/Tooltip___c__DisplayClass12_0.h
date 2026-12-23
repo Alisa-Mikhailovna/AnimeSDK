@@ -5,12 +5,12 @@ namespace MiHoYo::SDK { class Tooltip; }
 namespace System { class String; }
 namespace UnityEngine { class RectTransform; }
 
-#define MIHOYO_SDK_TOOLTIP___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D16C4B0)
-#define MIHOYO_SDK_TOOLTIP___C__DISPLAYCLASS12_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1D16C510)
+#define MIHOYO_SDK_TOOLTIP___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB8270)
+#define MIHOYO_SDK_TOOLTIP___C__DISPLAYCLASS12_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1DFB8350)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Tooltip___c__DisplayClass12_0_TypeDefinitionIndex = 8027;
+	inline static constexpr unsigned int Tooltip___c__DisplayClass12_0_TypeDefinitionIndex = 8070;
 
 	class Tooltip___c__DisplayClass12_0 : public ::System::Object
 	{

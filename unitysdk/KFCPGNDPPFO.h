@@ -4,10 +4,10 @@
 class FJJPDJAEJHC;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define KFCPGNDPPFO_CTOR_OFFSET UNITYSDK_OFFSET(0xBC1DB80)
-#define KFCPGNDPPFO_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xBC1DA40)
+#define KFCPGNDPPFO_CTOR_OFFSET UNITYSDK_OFFSET(0xC30A0B0)
+#define KFCPGNDPPFO_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC309F70)
 
-inline static constexpr unsigned int KFCPGNDPPFO_TypeDefinitionIndex = 78598;
+inline static constexpr unsigned int KFCPGNDPPFO_TypeDefinitionIndex = 79843;
 
 	class KFCPGNDPPFO : public ::MLKDDLHNNHH
 	{

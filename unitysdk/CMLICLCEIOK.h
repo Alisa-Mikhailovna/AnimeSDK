@@ -4,10 +4,10 @@
 #include "unitysdk/DGMNKINFKFH.h"
 namespace RPG::AvatarSystem { class AvatarExEidolon; }
 
-#define CMLICLCEIOK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xE37B610)
-#define CMLICLCEIOK_CTOR_OFFSET UNITYSDK_OFFSET(0xE37B740)
+#define CMLICLCEIOK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xEFDB0B0)
+#define CMLICLCEIOK_CTOR_OFFSET UNITYSDK_OFFSET(0xEFDB1E0)
 
-inline static constexpr unsigned int CMLICLCEIOK_TypeDefinitionIndex = 63984;
+inline static constexpr unsigned int CMLICLCEIOK_TypeDefinitionIndex = 65161;
 
 	class CMLICLCEIOK : public ::System::Object
 	{

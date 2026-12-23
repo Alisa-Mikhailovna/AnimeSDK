@@ -8,25 +8,25 @@ namespace RPG::LittleGameShare::HoyoPhysics::Box2D { class B2ContactSim; }
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D { class B2IslandSim; }
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D { class B2JointSim; }
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SOLVERSET_CLEAR_OFFSET UNITYSDK_OFFSET(0x1D9DA0E0)
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SOLVERSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9DA110)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SOLVERSET_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E81DDA0)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SOLVERSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1E81DDD0)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SolverSet_TypeDefinitionIndex = 37706;
+	inline static constexpr unsigned int B2SolverSet_TypeDefinitionIndex = 38366;
 
 	class B2SolverSet : public ::System::Object
 	{
 	public:
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BodySim*> bodySims; // 0x10
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2ContactSim*> contactSims; // 0x10
 		::System::Byte _padding0[0x8];
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2ContactSim*> contactSims; // 0x20
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BodySim*> bodySims; // 0x20
 		::System::Byte _padding1[0x8];
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BodyState*> bodyStates; // 0x30
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2IslandSim*> islandSims; // 0x30
 		::System::Byte _padding2[0x8];
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2JointSim*> jointSims; // 0x40
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BodyState*> bodyStates; // 0x40
 		::System::Byte _padding3[0x8];
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2IslandSim*> islandSims; // 0x50
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2JointSim*> jointSims; // 0x50
 		::System::Byte _padding4[0x8];
 		::System::Int32 setIndex; // 0x60
 		::System::Void _ctor()

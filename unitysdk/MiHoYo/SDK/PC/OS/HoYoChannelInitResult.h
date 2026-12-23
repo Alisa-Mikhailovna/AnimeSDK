@@ -1,22 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MiHoYo/SDK/PC/OS/HoYoChannelBaseResult.h"
+namespace MiHoYo::SDK::PC::OS { class DiscordInitExtension; }
 namespace MiHoYo::SDK::PC::OS { class EpicInitExtension; }
 namespace MiHoYo::SDK::PC::OS { class SteamInitExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELINITRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B7760)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELINITRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7750)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELINITRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEE8F20)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELINITRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFBC70)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelInitResult_TypeDefinitionIndex = 8603;
+	inline static constexpr unsigned int HoYoChannelInitResult_TypeDefinitionIndex = 8676;
 
 	class HoYoChannelInitResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{
 	public:
 		::MiHoYo::SDK::PC::OS::SteamInitExtension* steam; // 0x30
 		::MiHoYo::SDK::PC::OS::EpicInitExtension* epic; // 0x38
+		::MiHoYo::SDK::PC::OS::DiscordInitExtension* discord; // 0x40
 		// static const ::System::Object CHANNEL_SHUTDOWN_REQUIRED; // 0x0
 		// static const ::System::Object CHANNEL_NO_CLIENT; // 0x0
 		// static const ::System::Object CHANNEL_VERSION_MISMATCH; // 0x0

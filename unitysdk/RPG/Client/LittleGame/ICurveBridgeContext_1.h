@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ICurveBridgeContext_1_TypeDefinitionIndex = 43683;
+	inline static constexpr unsigned int ICurveBridgeContext_1_TypeDefinitionIndex = 44337;
 
 	template <typename T>
 	class ICurveBridgeContext_1

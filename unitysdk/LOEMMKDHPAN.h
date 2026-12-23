@@ -5,10 +5,10 @@
 class OKBLBLPOENO;
 namespace RPG::Client { class IRogueMiracleInfo; }
 
-#define LOEMMKDHPAN_CTOR_OFFSET UNITYSDK_OFFSET(0xC05E690)
-#define LOEMMKDHPAN_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xC05E6A0)
+#define LOEMMKDHPAN_CTOR_OFFSET UNITYSDK_OFFSET(0xC7CC210)
+#define LOEMMKDHPAN_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xC7CC220)
 
-inline static constexpr unsigned int LOEMMKDHPAN_TypeDefinitionIndex = 69039;
+inline static constexpr unsigned int LOEMMKDHPAN_TypeDefinitionIndex = 70240;
 
 	class LOEMMKDHPAN : public ::DOLNICOMJJM
 	{

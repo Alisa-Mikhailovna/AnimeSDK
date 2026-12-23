@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleBuffEffect_TypeDefinitionIndex = 17070;
+	inline static constexpr unsigned int MarbleBuffEffect_TypeDefinitionIndex = 17685;
 
 	enum class MarbleBuffEffect : ::System::Int32
 	{

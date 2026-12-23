@@ -7,20 +7,20 @@ namespace UnityEngine { class BinaryPrefabAsset; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA5120)
-#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS17_0___ASYNCLOADPREFABIMPL_B__0_OFFSET UNITYSDK_OFFSET(0xEEA5280)
-#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS17_0___ASYNCLOADPREFABIMPL_B__1_OFFSET UNITYSDK_OFFSET(0xEEA5300)
+#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF894CB0)
+#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS17_0___ASYNCLOADPREFABIMPL_B__0_OFFSET UNITYSDK_OFFSET(0xF894F80)
+#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS17_0___ASYNCLOADPREFABIMPL_B__1_OFFSET UNITYSDK_OFFSET(0xF895000)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIPrefabLoader___c__DisplayClass17_0_TypeDefinitionIndex = 75213;
+	inline static constexpr unsigned int UIPrefabLoader___c__DisplayClass17_0_TypeDefinitionIndex = 76445;
 
 	class UIPrefabLoader___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* parent; // 0x10
-		::System::Action_1<::System::Object*>* callback; // 0x18
-		::UnityEngine::GameObject* gameObject; // 0x20
+		::System::Action_1<::System::Object*>* callback; // 0x10
+		::UnityEngine::GameObject* gameObject; // 0x18
+		::UnityEngine::Transform* parent; // 0x20
 		::System::Boolean active; // 0x28
 		::System::Void _ctor()
 		{

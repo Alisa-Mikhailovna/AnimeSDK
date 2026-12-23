@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_PENACONYENDMOSTCHRONICLEMISSIONBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0xE4EE6F0)
+#define RPG_CLIENT_PENACONYENDMOSTCHRONICLEMISSIONBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA5420)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PenaconyEndmostChronicleMissionBinder_TypeDefinitionIndex = 68040;
+	inline static constexpr unsigned int PenaconyEndmostChronicleMissionBinder_TypeDefinitionIndex = 69232;
 
 	class PenaconyEndmostChronicleMissionBinder : public ::UnityEngine::MonoBehaviour
 	{

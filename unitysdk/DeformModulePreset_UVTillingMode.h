@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DeformModulePreset_UVTillingMode_TypeDefinitionIndex = 48189;
+inline static constexpr unsigned int DeformModulePreset_UVTillingMode_TypeDefinitionIndex = 49035;
 
 	enum class DeformModulePreset_UVTillingMode : ::System::Int32
 	{

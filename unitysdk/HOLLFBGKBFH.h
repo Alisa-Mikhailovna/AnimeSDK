@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HPLHPBMJHGD;
 
-#define HOLLFBGKBFH_HDLKAKOGGAN_OFFSET UNITYSDK_OFFSET(0x16D5D670)
+#define HOLLFBGKBFH_HDLKAKOGGAN_OFFSET UNITYSDK_OFFSET(0x1789F880)
 
-inline static constexpr unsigned int HOLLFBGKBFH_TypeDefinitionIndex = 69106;
+inline static constexpr unsigned int HOLLFBGKBFH_TypeDefinitionIndex = 70307;
 
 	class HOLLFBGKBFH : public ::System::Object
 	{

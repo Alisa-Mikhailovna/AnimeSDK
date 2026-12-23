@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define NEWTONSOFT_JSON_SHIMS_PRESERVEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D58C5A0)
+#define NEWTONSOFT_JSON_SHIMS_PRESERVEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3CB850)
 
 namespace Newtonsoft::Json::Shims
 {
-	inline static constexpr unsigned int PreserveAttribute_TypeDefinitionIndex = 9695;
+	inline static constexpr unsigned int PreserveAttribute_TypeDefinitionIndex = 9824;
 
 	class PreserveAttribute : public ::System::Attribute
 	{

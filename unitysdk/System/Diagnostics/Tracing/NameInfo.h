@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Diagnostics::Tracing { class NameInfo; }
 
-#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D385B10)
-#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_COMPARE_1_OFFSET UNITYSDK_OFFSET(0x1D385AF0)
-#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_COMPARE_2_OFFSET UNITYSDK_OFFSET(0x1D3859F0)
-#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_COMPARE_OFFSET UNITYSDK_OFFSET(0x1D3859C0)
-#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D385880)
-#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_RESERVEEVENTIDSBELOW_OFFSET UNITYSDK_OFFSET(0x1D37CB80)
+#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E1C42E0)
+#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_COMPARE_1_OFFSET UNITYSDK_OFFSET(0x1E1C42C0)
+#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_COMPARE_2_OFFSET UNITYSDK_OFFSET(0x1E1C41C0)
+#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_COMPARE_OFFSET UNITYSDK_OFFSET(0x1E1C4190)
+#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E1C4050)
+#define SYSTEM_DIAGNOSTICS_TRACING_NAMEINFO_RESERVEEVENTIDSBELOW_OFFSET UNITYSDK_OFFSET(0x1E1BB380)
 
 namespace System::Diagnostics::Tracing
 {
@@ -19,13 +19,13 @@ namespace System::Diagnostics::Tracing
 	class NameInfo
 	{
 	public:
-		::System::String* name; // 0x10
-		::Il2CppArray<::System::Byte>* nameMetadata; // 0x18
-		::System::Int32 identity; // 0x20
-		::System::Diagnostics::Tracing::EventTags tags; // 0x24
+		::Il2CppArray<::System::Byte>* nameMetadata; // 0x10
+		::System::String* name; // 0x18
+		::System::Diagnostics::Tracing::EventTags tags; // 0x20
+		::System::Int32 identity; // 0x24
 		static ::System::Int32* StaticGet_lastIdentity()
 		{
-			return (::System::Int32*)UnitySDK::FromName("System.Diagnostics.Tracing", "NameInfo")->GetStaticField(0x3AE0);
+			return (::System::Int32*)UnitySDK::FromName("System.Diagnostics.Tracing", "NameInfo")->GetStaticField(0x5190);
 		}
 
 		::System::Void _ctor(::System::String* a1, ::System::Diagnostics::Tracing::EventTags a2, ::System::Int32 a3)

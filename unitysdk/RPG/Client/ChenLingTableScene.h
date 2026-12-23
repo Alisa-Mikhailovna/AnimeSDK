@@ -7,11 +7,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_CHENLINGTABLESCENE_CTOR_OFFSET UNITYSDK_OFFSET(0xD4422C0)
+#define RPG_CLIENT_CHENLINGTABLESCENE_CTOR_OFFSET UNITYSDK_OFFSET(0xDD2F4B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChenLingTableScene_TypeDefinitionIndex = 74549;
+	inline static constexpr unsigned int ChenLingTableScene_TypeDefinitionIndex = 75760;
 
 	class ChenLingTableScene : public ::UnityEngine::MonoBehaviour
 	{

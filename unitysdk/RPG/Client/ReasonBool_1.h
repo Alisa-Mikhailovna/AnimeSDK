@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ReasonBool_1_TypeDefinitionIndex = 61247;
+	inline static constexpr unsigned int ReasonBool_1_TypeDefinitionIndex = 62384;
 
 	template <typename T>
 	struct alignas(4) ReasonBool_1

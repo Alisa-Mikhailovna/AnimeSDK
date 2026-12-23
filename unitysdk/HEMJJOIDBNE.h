@@ -13,10 +13,10 @@ namespace RPG::GameCore { class RtCollision2DShapeConfig; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define HEMJJOIDBNE_EHPNGOKGEBI_OFFSET UNITYSDK_OFFSET(0x16B9FDA0)
-#define HEMJJOIDBNE_OAEAMNGDKCO_OFFSET UNITYSDK_OFFSET(0x16B9FB40)
+#define HEMJJOIDBNE_EHPNGOKGEBI_OFFSET UNITYSDK_OFFSET(0x17710A30)
+#define HEMJJOIDBNE_OAEAMNGDKCO_OFFSET UNITYSDK_OFFSET(0x177107D0)
 
-inline static constexpr unsigned int HEMJJOIDBNE_TypeDefinitionIndex = 55144;
+inline static constexpr unsigned int HEMJJOIDBNE_TypeDefinitionIndex = 56273;
 
 	class HEMJJOIDBNE : public ::System::Object
 	{

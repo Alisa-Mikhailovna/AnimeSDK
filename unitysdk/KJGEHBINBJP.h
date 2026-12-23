@@ -5,7 +5,7 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class AnimationCurve; }
 
-inline static constexpr unsigned int KJGEHBINBJP_TypeDefinitionIndex = 70443;
+inline static constexpr unsigned int KJGEHBINBJP_TypeDefinitionIndex = 71645;
 
 	struct alignas(8) KJGEHBINBJP
 	{

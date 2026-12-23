@@ -5,18 +5,18 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class NJGDIEAIHPD;
 
-#define PCPELFNPBHI_ANOGKEGBNJE_OFFSET UNITYSDK_OFFSET(0xC910620)
-#define PCPELFNPBHI_CTOR_OFFSET UNITYSDK_OFFSET(0xC9102C0)
-#define PCPELFNPBHI_IIHFPKJNAHP_OFFSET UNITYSDK_OFFSET(0xC9102D0)
+#define PCPELFNPBHI_ANOGKEGBNJE_OFFSET UNITYSDK_OFFSET(0xD121270)
+#define PCPELFNPBHI_CTOR_OFFSET UNITYSDK_OFFSET(0xD120F10)
+#define PCPELFNPBHI_IIHFPKJNAHP_OFFSET UNITYSDK_OFFSET(0xD120F20)
 
-inline static constexpr unsigned int PCPELFNPBHI_TypeDefinitionIndex = 63927;
+inline static constexpr unsigned int PCPELFNPBHI_TypeDefinitionIndex = 65104;
 
 	class PCPELFNPBHI : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::AvatarPropertyType ANPAHODBCOB; // 0x10
-		::RPG::GameCore::AvatarPropertyType BFPOCEDAOMA; // 0x14
-		::RPG::GameCore::AvatarPropertyType GGKLKCAMNJK; // 0x18
+		::RPG::GameCore::AvatarPropertyType GGKLKCAMNJK; // 0x14
+		::RPG::GameCore::AvatarPropertyType BFPOCEDAOMA; // 0x18
 		::System::Void _ctor(::RPG::GameCore::AvatarPropertyType a1, ::RPG::GameCore::AvatarPropertyType a2, ::RPG::GameCore::AvatarPropertyType a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::AvatarPropertyType, ::RPG::GameCore::AvatarPropertyType, ::RPG::GameCore::AvatarPropertyType))((::PBYTE)hIl2Cpp + PCPELFNPBHI_CTOR_OFFSET))(this, a1, a2, a3);

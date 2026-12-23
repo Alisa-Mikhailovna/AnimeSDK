@@ -4,20 +4,20 @@
 namespace Proto { class GetMailScRsp; }
 namespace System { class Object; }
 
-#define PROTO_GETMAILSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2A8030)
-#define PROTO_GETMAILSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2A8060)
-#define PROTO_GETMAILSCRSP___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1F2A8070)
+#define PROTO_GETMAILSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2018F170)
+#define PROTO_GETMAILSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2018F1A0)
+#define PROTO_GETMAILSCRSP___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x2018F1B0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int GetMailScRsp___c_TypeDefinitionIndex = 31393;
+	inline static constexpr unsigned int GetMailScRsp___c_TypeDefinitionIndex = 32151;
 
 	class GetMailScRsp___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4D800);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2C860);
 		}
 
 		static ::System::Void _cctor()

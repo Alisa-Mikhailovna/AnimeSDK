@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTransformDelRoleRuleSet; }
 
-#define RPG_GAMECORE_GRIDFIGHTTRANSFORMDELROLERULESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95C230)
-#define RPG_GAMECORE_GRIDFIGHTTRANSFORMDELROLERULESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E95C1F0)
+#define RPG_GAMECORE_GRIDFIGHTTRANSFORMDELROLERULESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F835E70)
+#define RPG_GAMECORE_GRIDFIGHTTRANSFORMDELROLERULESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F835E30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTransformDelRoleRuleSet_TypeDefinitionIndex = 19701;
+	inline static constexpr unsigned int GridFightTransformDelRoleRuleSet_TypeDefinitionIndex = 20328;
 
 	class GridFightTransformDelRoleRuleSet : public ::RPG::GameCore::JsonConfig
 	{

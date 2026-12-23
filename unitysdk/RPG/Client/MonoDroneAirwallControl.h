@@ -8,16 +8,16 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class MeshCollider; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_AWAKE_OFFSET UNITYSDK_OFFSET(0xE1E6080)
-#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0xE1E6940)
-#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xE1E6930)
-#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_ISCLOSETPOINT_OFFSET UNITYSDK_OFFSET(0xE1E6700)
-#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_UPDATETARGET_OFFSET UNITYSDK_OFFSET(0xE1E6400)
-#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xE1E6230)
+#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_AWAKE_OFFSET UNITYSDK_OFFSET(0xEB99410)
+#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB99CD0)
+#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xEB99CC0)
+#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_ISCLOSETPOINT_OFFSET UNITYSDK_OFFSET(0xEB99A90)
+#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_UPDATETARGET_OFFSET UNITYSDK_OFFSET(0xEB99790)
+#define RPG_CLIENT_MONODRONEAIRWALLCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xEB995C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoDroneAirwallControl_TypeDefinitionIndex = 70531;
+	inline static constexpr unsigned int MonoDroneAirwallControl_TypeDefinitionIndex = 71733;
 
 	class MonoDroneAirwallControl : public ::UnityEngine::MonoBehaviour
 	{
@@ -35,22 +35,22 @@ namespace RPG::Client
 		::UnityEngine::MaterialPropertyBlock* KHFINMBNGBE; // 0x58
 		static ::System::Int32* StaticGet_ADBBBDDPDGJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDroneAirwallControl")->GetStaticField(0x15760);
-		}
-
-		static ::System::Int32* StaticGet_NPPGCBMJHFJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDroneAirwallControl")->GetStaticField(0x15764);
-		}
-
-		static ::System::Int32* StaticGet_JKDBJLDGGLP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDroneAirwallControl")->GetStaticField(0x15768);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDroneAirwallControl")->GetStaticField(0x155D0);
 		}
 
 		static ::System::Int32* StaticGet_LMDKDABEFEH()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDroneAirwallControl")->GetStaticField(0x1576C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDroneAirwallControl")->GetStaticField(0x155D4);
+		}
+
+		static ::System::Int32* StaticGet_JKDBJLDGGLP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDroneAirwallControl")->GetStaticField(0x155D8);
+		}
+
+		static ::System::Int32* StaticGet_NPPGCBMJHFJ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDroneAirwallControl")->GetStaticField(0x155DC);
 		}
 
 		::System::Void _ctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkDynamicSequenceType_TypeDefinitionIndex = 45813;
+inline static constexpr unsigned int AkDynamicSequenceType_TypeDefinitionIndex = 46641;
 
 	enum class AkDynamicSequenceType : ::System::Int32
 	{

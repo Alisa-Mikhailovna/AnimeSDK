@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RollerCoasterPuzzleBoard_InitializationPhase_TypeDefinitionIndex = 81562;
+	inline static constexpr unsigned int RollerCoasterPuzzleBoard_InitializationPhase_TypeDefinitionIndex = 83467;
 
 	enum class RollerCoasterPuzzleBoard_InitializationPhase : ::System::Int32
 	{

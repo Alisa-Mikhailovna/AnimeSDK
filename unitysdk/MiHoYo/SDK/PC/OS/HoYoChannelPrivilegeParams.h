@@ -4,17 +4,17 @@
 namespace MiHoYo::SDK::PC::OS { class XboxPrivilegeParam; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRIVILEGEPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B79C0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRIVILEGEPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B79B0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRIVILEGEPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEDF560)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRIVILEGEPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFBF90)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelPrivilegeParams_TypeDefinitionIndex = 8615;
+	inline static constexpr unsigned int HoYoChannelPrivilegeParams_TypeDefinitionIndex = 8688;
 
 	class HoYoChannelPrivilegeParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{
 	public:
-		::MiHoYo::SDK::PC::OS::XboxPrivilegeParam* xbox; // 0x18
+		::MiHoYo::SDK::PC::OS::XboxPrivilegeParam* xbox; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELPRIVILEGEPARAMS_CTOR_OFFSET))(this);

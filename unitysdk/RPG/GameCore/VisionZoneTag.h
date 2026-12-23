@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VisionZoneTag_TypeDefinitionIndex = 16442;
+	inline static constexpr unsigned int VisionZoneTag_TypeDefinitionIndex = 16873;
 
 	enum class VisionZoneTag : ::System::Int32
 	{

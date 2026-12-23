@@ -9,20 +9,20 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace SimpleJSON { class JSONNode; }
 
-#define BJMLCLKHBJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C3F70)
-#define BJMLCLKHBJN_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1E9C4330)
-#define BJMLCLKHBJN_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E9C42B0)
-#define BJMLCLKHBJN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E9C3FD0)
-#define BJMLCLKHBJN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9C3EF0)
+#define BJMLCLKHBJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F81C470)
+#define BJMLCLKHBJN_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1F81C830)
+#define BJMLCLKHBJN_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F81C7B0)
+#define BJMLCLKHBJN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F81C4D0)
+#define BJMLCLKHBJN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F81C3F0)
 
-inline static constexpr unsigned int BJMLCLKHBJN_TypeDefinitionIndex = 23419;
+inline static constexpr unsigned int BJMLCLKHBJN_TypeDefinitionIndex = 24067;
 
 	class BJMLCLKHBJN : public ::RPG::GameCore::PredicateConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* DPICNGBHFAC; // 0x20
+		::RPG::GameCore::DynamicFloat* CKFBELANALF; // 0x20
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
-		::RPG::GameCore::DynamicFloat* CKFBELANALF; // 0x30
+		::RPG::GameCore::DynamicFloat* DPICNGBHFAC; // 0x30
 		::RPG::GameCore::HPDetailParamType IMOPHAJMIFO; // 0x38
 		::RPG::GameCore::CompareType EHCHAPPGJDJ; // 0x3C
 		::System::Void _ctor()

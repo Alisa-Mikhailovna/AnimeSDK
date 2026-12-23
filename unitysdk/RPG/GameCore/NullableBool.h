@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NullableBool_TypeDefinitionIndex = 10416;
+	inline static constexpr unsigned int NullableBool_TypeDefinitionIndex = 10707;
 
 	enum class NullableBool : ::System::Int32
 	{

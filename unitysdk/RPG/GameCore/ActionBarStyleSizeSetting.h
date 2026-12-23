@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActionBarStyleSizeSetting; }
 
-#define RPG_GAMECORE_ACTIONBARSTYLESIZESETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E552520)
-#define RPG_GAMECORE_ACTIONBARSTYLESIZESETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E551A50)
+#define RPG_GAMECORE_ACTIONBARSTYLESIZESETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3ECED0)
+#define RPG_GAMECORE_ACTIONBARSTYLESIZESETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3EC400)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActionBarStyleSizeSetting_TypeDefinitionIndex = 17319;
+	inline static constexpr unsigned int ActionBarStyleSizeSetting_TypeDefinitionIndex = 17936;
 
 	class ActionBarStyleSizeSetting : public ::RPG::GameCore::JsonConfig
 	{

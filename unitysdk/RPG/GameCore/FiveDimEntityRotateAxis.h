@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimEntityRotateAxis_TypeDefinitionIndex = 18912;
+	inline static constexpr unsigned int FiveDimEntityRotateAxis_TypeDefinitionIndex = 19532;
 
 	enum class FiveDimEntityRotateAxis : ::System::Int32
 	{

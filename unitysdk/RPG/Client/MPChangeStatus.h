@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MPChangeStatus_TypeDefinitionIndex = 70081;
+	inline static constexpr unsigned int MPChangeStatus_TypeDefinitionIndex = 71283;
 
 	enum class MPChangeStatus : ::System::Int32
 	{

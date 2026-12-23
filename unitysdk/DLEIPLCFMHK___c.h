@@ -4,18 +4,18 @@
 class DLEIPLCFMHK;
 namespace System { class Object; }
 
-#define DLEIPLCFMHK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4C26B0)
-#define DLEIPLCFMHK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C26F0)
-#define DLEIPLCFMHK___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x1F4C2700)
+#define DLEIPLCFMHK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203913E0)
+#define DLEIPLCFMHK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20391420)
+#define DLEIPLCFMHK___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x20391430)
 
-inline static constexpr unsigned int DLEIPLCFMHK___c_TypeDefinitionIndex = 25601;
+inline static constexpr unsigned int DLEIPLCFMHK___c_TypeDefinitionIndex = 26259;
 
 	class DLEIPLCFMHK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x395E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21460);
 		}
 
 		static ::System::Void _cctor()

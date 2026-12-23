@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowRogueSelectMainPageMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NHHCCDPAMMC_CTOR_OFFSET UNITYSDK_OFFSET(0xC4A2E50)
-#define NHHCCDPAMMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4A2E80)
+#define NHHCCDPAMMC_CTOR_OFFSET UNITYSDK_OFFSET(0xCC4BCE0)
+#define NHHCCDPAMMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC4BD10)
 
-inline static constexpr unsigned int NHHCCDPAMMC_TypeDefinitionIndex = 59953;
+inline static constexpr unsigned int NHHCCDPAMMC_TypeDefinitionIndex = 61089;
 
 	class NHHCCDPAMMC
 	{

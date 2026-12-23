@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class ByCompareTargetCountClientOnly; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOFFLBMJLEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E84C0)
+#define MOFFLBMJLEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7FBD0)
 
-inline static constexpr unsigned int MOFFLBMJLEL_TypeDefinitionIndex = 55745;
+inline static constexpr unsigned int MOFFLBMJLEL_TypeDefinitionIndex = 56874;
 
 	class MOFFLBMJLEL : public ::BIHNGLPOMOG
 	{

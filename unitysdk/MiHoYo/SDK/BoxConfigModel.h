@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_BOXCONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDC5120)
+#define MIHOYO_SDK_BOXCONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE1310)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BoxConfigModel_TypeDefinitionIndex = 7876;
+	inline static constexpr unsigned int BoxConfigModel_TypeDefinitionIndex = 7920;
 
 	class BoxConfigModel : public ::System::Object
 	{

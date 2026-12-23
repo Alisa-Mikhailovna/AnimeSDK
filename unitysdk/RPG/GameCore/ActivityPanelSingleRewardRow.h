@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityPanelSingleRewardRow; }
 
-#define RPG_GAMECORE_ACTIVITYPANELSINGLEREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E57E540)
-#define RPG_GAMECORE_ACTIVITYPANELSINGLEREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E57E3A0)
+#define RPG_GAMECORE_ACTIVITYPANELSINGLEREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F418F10)
+#define RPG_GAMECORE_ACTIVITYPANELSINGLEREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F418D70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityPanelSingleRewardRow_TypeDefinitionIndex = 11274;
+	inline static constexpr unsigned int ActivityPanelSingleRewardRow_TypeDefinitionIndex = 11606;
 
 	class ActivityPanelSingleRewardRow : public ::System::Object
 	{

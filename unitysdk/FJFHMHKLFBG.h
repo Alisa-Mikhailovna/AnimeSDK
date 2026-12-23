@@ -3,10 +3,10 @@
 class INBHPLNBIOC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FJFHMHKLFBG_CTOR_OFFSET UNITYSDK_OFFSET(0x166E5BC0)
-#define FJFHMHKLFBG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166E5BF0)
+#define FJFHMHKLFBG_CTOR_OFFSET UNITYSDK_OFFSET(0x17217940)
+#define FJFHMHKLFBG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17217970)
 
-inline static constexpr unsigned int FJFHMHKLFBG_TypeDefinitionIndex = 56983;
+inline static constexpr unsigned int FJFHMHKLFBG_TypeDefinitionIndex = 58112;
 
 	class FJFHMHKLFBG
 	{

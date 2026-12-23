@@ -6,9 +6,9 @@ class IOGNBKGNPFD;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define FLNNDOOCHNF_JIHDMDMDPHG_OFFSET UNITYSDK_OFFSET(0x167B2110)
+#define FLNNDOOCHNF_JIHDMDMDPHG_OFFSET UNITYSDK_OFFSET(0x172A4FF0)
 
-inline static constexpr unsigned int FLNNDOOCHNF_TypeDefinitionIndex = 79722;
+inline static constexpr unsigned int FLNNDOOCHNF_TypeDefinitionIndex = 81303;
 
 	class FLNNDOOCHNF : public ::System::Object
 	{

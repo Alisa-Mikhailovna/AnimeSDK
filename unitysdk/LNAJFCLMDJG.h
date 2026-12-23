@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LNAJFCLMDJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8C2730)
+#define LNAJFCLMDJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E706040)
 
-inline static constexpr unsigned int LNAJFCLMDJG_TypeDefinitionIndex = 37378;
+inline static constexpr unsigned int LNAJFCLMDJG_TypeDefinitionIndex = 38038;
 
 	class LNAJFCLMDJG : public ::System::Object
 	{

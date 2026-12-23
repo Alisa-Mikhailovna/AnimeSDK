@@ -5,18 +5,18 @@
 namespace RPG::Client { class RechargeShopModule; }
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 
-#define RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE8C27F0)
-#define RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_0__BUYGIFT_B__0_OFFSET UNITYSDK_OFFSET(0xE8C3380)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF278D00)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_0__BUYGIFT_B__0_OFFSET UNITYSDK_OFFSET(0xF279890)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RechargeShopModule___c__DisplayClass34_0_TypeDefinitionIndex = 68735;
+	inline static constexpr unsigned int RechargeShopModule___c__DisplayClass34_0_TypeDefinitionIndex = 69936;
 
 	class RechargeShopModule___c__DisplayClass34_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::Promises::Promise_1<::System::Boolean>* promise; // 0x10
-		::RPG::Client::RechargeShopModule* __4__this; // 0x18
+		::RPG::Client::RechargeShopModule* __4__this; // 0x10
+		::RPG::Client::Promises::Promise_1<::System::Boolean>* promise; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_0_CTOR_OFFSET))(this);

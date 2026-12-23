@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ShowBossInfoBar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DPINEFIMELG_CTOR_OFFSET UNITYSDK_OFFSET(0x12E05B10)
-#define DPINEFIMELG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x12E05B20)
-#define DPINEFIMELG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12E05B60)
-#define DPINEFIMELG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x12E05C80)
-#define DPINEFIMELG_TICK_OFFSET UNITYSDK_OFFSET(0x12E05CD0)
+#define DPINEFIMELG_CTOR_OFFSET UNITYSDK_OFFSET(0x144CDF40)
+#define DPINEFIMELG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x144CDF50)
+#define DPINEFIMELG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x144CDF90)
+#define DPINEFIMELG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x144CE0B0)
+#define DPINEFIMELG_TICK_OFFSET UNITYSDK_OFFSET(0x144CE100)
 
-inline static constexpr unsigned int DPINEFIMELG_TypeDefinitionIndex = 57669;
+inline static constexpr unsigned int DPINEFIMELG_TypeDefinitionIndex = 58800;
 
 	class DPINEFIMELG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowBossInfoBar* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowBossInfoBar* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowBossInfoBar* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowBossInfoBar*))((::PBYTE)hIl2Cpp + DPINEFIMELG_CTOR_OFFSET))(this, a1, a2);

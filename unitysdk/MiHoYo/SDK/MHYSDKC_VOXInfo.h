@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_VOXInfo_TypeDefinitionIndex = 47271;
+	inline static constexpr unsigned int MHYSDKC_VOXInfo_TypeDefinitionIndex = 48103;
 
 	class MHYSDKC_VOXInfo : public ::System::Object
 	{

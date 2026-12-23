@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define OLKIGNMJDMA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC80C3E0)
-#define OLKIGNMJDMA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC80C420)
-#define OLKIGNMJDMA___C___GETSELECTORDER_B__7_0_OFFSET UNITYSDK_OFFSET(0xC80C430)
+#define OLKIGNMJDMA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD008EC0)
+#define OLKIGNMJDMA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD008F00)
+#define OLKIGNMJDMA___C___GETSELECTORDER_B__7_0_OFFSET UNITYSDK_OFFSET(0xD008F10)
 
-inline static constexpr unsigned int OLKIGNMJDMA___c_TypeDefinitionIndex = 77087;
+inline static constexpr unsigned int OLKIGNMJDMA___c_TypeDefinitionIndex = 78331;
 
 	class OLKIGNMJDMA___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x563F0);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::ComicDessert::ComicDessertDeviceId>** StaticGet___9__7_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ComicDessert::ComicDessertDeviceId>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x563F8);
+			return (::System::Comparison_1<::RPG::Client::ComicDessert::ComicDessertDeviceId>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C980);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C988);
 		}
 
 		static ::System::Void _cctor()

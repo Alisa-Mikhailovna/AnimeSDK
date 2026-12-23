@@ -3,9 +3,9 @@
 #include "unitysdk/FIEBGAGBELM.h"
 #include "unitysdk/System/Exception.h"
 
-#define GOJOAIGGHJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF1FBC0)
+#define GOJOAIGGHJB_CTOR_OFFSET UNITYSDK_OFFSET(0x20E08CB0)
 
-inline static constexpr unsigned int GOJOAIGGHJB_TypeDefinitionIndex = 45375;
+inline static constexpr unsigned int GOJOAIGGHJB_TypeDefinitionIndex = 46199;
 
 	class GOJOAIGGHJB : public ::System::Exception
 	{

@@ -7,25 +7,25 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define JENCIPCOCGL_BJMNKLGEMPM_1_OFFSET UNITYSDK_OFFSET(0xB98A810)
-#define JENCIPCOCGL_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xB98A0F0)
-#define JENCIPCOCGL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xB989EC0)
-#define JENCIPCOCGL_CTOR_OFFSET UNITYSDK_OFFSET(0xB98A010)
-#define JENCIPCOCGL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB98A150)
-#define JENCIPCOCGL_EBHNJMPEILL_OFFSET UNITYSDK_OFFSET(0xB98A8C0)
-#define JENCIPCOCGL_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xB989EB0)
+#define JENCIPCOCGL_BJMNKLGEMPM_1_OFFSET UNITYSDK_OFFSET(0xC06E8E0)
+#define JENCIPCOCGL_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xC06E1C0)
+#define JENCIPCOCGL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC06DF90)
+#define JENCIPCOCGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC06E0E0)
+#define JENCIPCOCGL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC06E220)
+#define JENCIPCOCGL_EBHNJMPEILL_OFFSET UNITYSDK_OFFSET(0xC06E990)
+#define JENCIPCOCGL_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xC06DF80)
 
-inline static constexpr unsigned int JENCIPCOCGL_TypeDefinitionIndex = 61076;
+inline static constexpr unsigned int JENCIPCOCGL_TypeDefinitionIndex = 62213;
 
 	class JENCIPCOCGL : public ::System::Object
 	{
 	public:
 		::UnityEngine::Transform* GKNBCPMJHMN; // 0x10
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::Object*, ::System::Collections::Generic::List_1<::UnityEngine::Object*>*>* MFJBNMLBBCF; // 0x18
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::Object*, ::UnityEngine::Object*>* NDDIONPOBHK; // 0x20
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Object*, ::UnityEngine::Object*>* NDDIONPOBHK; // 0x18
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Object*, ::System::Collections::Generic::List_1<::UnityEngine::Object*>*>* MFJBNMLBBCF; // 0x20
 		static ::JENCIPCOCGL** StaticGet_FLMODBLFAGD()
 		{
-			return (::JENCIPCOCGL**)UnitySDK::FromName("", "JENCIPCOCGL")->GetStaticField(0x11010);
+			return (::JENCIPCOCGL**)UnitySDK::FromName("", "JENCIPCOCGL")->GetStaticField(0x1AED0);
 		}
 
 		// static const ::System::Object ONGMFGCACEH; // 0x0

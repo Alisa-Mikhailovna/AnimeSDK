@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirNodeTypeConfigRow; }
 
-#define RPG_GAMECORE_PIXAIRNODETYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB35FD0)
-#define RPG_GAMECORE_PIXAIRNODETYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB35E50)
+#define RPG_GAMECORE_PIXAIRNODETYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E05B0)
+#define RPG_GAMECORE_PIXAIRNODETYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E0430)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirNodeTypeConfigRow_TypeDefinitionIndex = 12190;
+	inline static constexpr unsigned int PixAirNodeTypeConfigRow_TypeDefinitionIndex = 12553;
 
 	class PixAirNodeTypeConfigRow : public ::System::Object
 	{

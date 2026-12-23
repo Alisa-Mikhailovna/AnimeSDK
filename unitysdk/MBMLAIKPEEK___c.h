@@ -4,18 +4,18 @@
 class MBMLAIKPEEK;
 namespace System { class Object; }
 
-#define MBMLAIKPEEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD34900)
-#define MBMLAIKPEEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD34940)
-#define MBMLAIKPEEK___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x1FD34950)
+#define MBMLAIKPEEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C15480)
+#define MBMLAIKPEEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C154C0)
+#define MBMLAIKPEEK___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x20C154D0)
 
-inline static constexpr unsigned int MBMLAIKPEEK___c_TypeDefinitionIndex = 28070;
+inline static constexpr unsigned int MBMLAIKPEEK___c_TypeDefinitionIndex = 28788;
 
 	class MBMLAIKPEEK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BE90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2C110);
 		}
 
 		static ::System::Void _cctor()

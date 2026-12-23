@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PipelineDebugCamera_TypeDefinitionIndex = 38502;
+	inline static constexpr unsigned int PipelineDebugCamera_TypeDefinitionIndex = 39162;
 
 	enum class PipelineDebugCamera : ::System::Int32
 	{

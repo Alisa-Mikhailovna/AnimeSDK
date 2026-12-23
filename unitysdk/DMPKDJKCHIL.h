@@ -8,18 +8,18 @@ class OFAKEFLLHNP;
 namespace RPG::Client { class GridFightRole; }
 namespace RPG::Client { class GridFightTraitElationLaughPointEffect; }
 
-#define DMPKDJKCHIL_CTOR_OFFSET UNITYSDK_OFFSET(0x10C3BCA0)
-#define DMPKDJKCHIL_ENBIKBNMNMO_OFFSET UNITYSDK_OFFSET(0x10C3BE10)
-#define DMPKDJKCHIL_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0x10C3BD70)
-#define DMPKDJKCHIL_PFBNDKLPNKF_OFFSET UNITYSDK_OFFSET(0x10C3C6F0)
+#define DMPKDJKCHIL_CTOR_OFFSET UNITYSDK_OFFSET(0x11CD1DA0)
+#define DMPKDJKCHIL_ENBIKBNMNMO_OFFSET UNITYSDK_OFFSET(0x11CD1F10)
+#define DMPKDJKCHIL_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0x11CD1E70)
+#define DMPKDJKCHIL_PFBNDKLPNKF_OFFSET UNITYSDK_OFFSET(0x11CD27F0)
 
-inline static constexpr unsigned int DMPKDJKCHIL_TypeDefinitionIndex = 67192;
+inline static constexpr unsigned int DMPKDJKCHIL_TypeDefinitionIndex = 68384;
 
 	class DMPKDJKCHIL : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightTraitElationLaughPointEffect* LBNBPMIFDHI; // 0x10
-		::CIEEHMBGEIF* IAFNNMFIMOI; // 0x18
+		::CIEEHMBGEIF* IAFNNMFIMOI; // 0x10
+		::RPG::Client::GridFightTraitElationLaughPointEffect* LBNBPMIFDHI; // 0x18
 		::System::Void _ctor(::RPG::Client::GridFightTraitElationLaughPointEffect* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::GridFightTraitElationLaughPointEffect*))((::PBYTE)hIl2Cpp + DMPKDJKCHIL_CTOR_OFFSET))(this, a1);

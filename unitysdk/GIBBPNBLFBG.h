@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define GIBBPNBLFBG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E028810)
+#define GIBBPNBLFBG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAA020)
 
-inline static constexpr unsigned int GIBBPNBLFBG_TypeDefinitionIndex = 25513;
+inline static constexpr unsigned int GIBBPNBLFBG_TypeDefinitionIndex = 26171;
 
 	class GIBBPNBLFBG : public ::System::Attribute
 	{

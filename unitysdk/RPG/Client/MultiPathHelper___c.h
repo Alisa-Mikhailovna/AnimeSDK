@@ -6,25 +6,25 @@ class PEDNMPONAAO;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MULTIPATHHELPER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE32FA40)
-#define RPG_CLIENT_MULTIPATHHELPER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE32FA70)
-#define RPG_CLIENT_MULTIPATHHELPER___C__GETMULTIPATHAVATARTYPESBYROLE_B__13_0_OFFSET UNITYSDK_OFFSET(0xE32FA80)
+#define RPG_CLIENT_MULTIPATHHELPER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xECE46F0)
+#define RPG_CLIENT_MULTIPATHHELPER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xECE4720)
+#define RPG_CLIENT_MULTIPATHHELPER___C__GETMULTIPATHAVATARTYPESBYROLE_B__13_0_OFFSET UNITYSDK_OFFSET(0xECE4730)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MultiPathHelper___c_TypeDefinitionIndex = 64083;
+	inline static constexpr unsigned int MultiPathHelper___c_TypeDefinitionIndex = 65261;
 
 	class MultiPathHelper___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::PEDNMPONAAO*, ::HNOHHOEPFHC>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::PEDNMPONAAO*, ::HNOHHOEPFHC>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68550);
+			return (::System::Func_2<::PEDNMPONAAO*, ::HNOHHOEPFHC>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xDB60);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68558);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xDB68);
 		}
 
 		static ::System::Void _cctor()

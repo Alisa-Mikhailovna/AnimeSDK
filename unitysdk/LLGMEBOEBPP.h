@@ -6,10 +6,10 @@ class FCOEMCEDLNL;
 class LLGMEBOEBPP;
 namespace System { class String; }
 
-#define LLGMEBOEBPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E30ABE0)
-#define LLGMEBOEBPP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E30A9D0)
+#define LLGMEBOEBPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F19B470)
+#define LLGMEBOEBPP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F19B260)
 
-inline static constexpr unsigned int LLGMEBOEBPP_TypeDefinitionIndex = 12047;
+inline static constexpr unsigned int LLGMEBOEBPP_TypeDefinitionIndex = 12410;
 
 	class LLGMEBOEBPP : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class POBLGKIGINE;
 namespace System { class Object; }
 
-#define POBLGKIGINE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F276090)
-#define POBLGKIGINE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2760D0)
-#define POBLGKIGINE___C___CCTOR_B__47_0_OFFSET UNITYSDK_OFFSET(0x1F2760E0)
+#define POBLGKIGINE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2013EF90)
+#define POBLGKIGINE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2013EFD0)
+#define POBLGKIGINE___C___CCTOR_B__47_0_OFFSET UNITYSDK_OFFSET(0x2013EFE0)
 
-inline static constexpr unsigned int POBLGKIGINE___c_TypeDefinitionIndex = 26423;
+inline static constexpr unsigned int POBLGKIGINE___c_TypeDefinitionIndex = 27081;
 
 	class POBLGKIGINE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x454B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27E30);
 		}
 
 		static ::System::Void _cctor()

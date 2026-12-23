@@ -4,11 +4,11 @@
 class JEPGAKKOHLE;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define BKEGIIJENMI_CTOR_OFFSET UNITYSDK_OFFSET(0xC106430)
-#define BKEGIIJENMI_GET_CACHEKEY_OFFSET UNITYSDK_OFFSET(0xC1063E0)
-#define BKEGIIJENMI_GET_PLACEDCHIPS_OFFSET UNITYSDK_OFFSET(0xC106420)
+#define BKEGIIJENMI_CTOR_OFFSET UNITYSDK_OFFSET(0xC817760)
+#define BKEGIIJENMI_GET_CACHEKEY_OFFSET UNITYSDK_OFFSET(0xC817710)
+#define BKEGIIJENMI_GET_PLACEDCHIPS_OFFSET UNITYSDK_OFFSET(0xC817750)
 
-inline static constexpr unsigned int BKEGIIJENMI_TypeDefinitionIndex = 82914;
+inline static constexpr unsigned int BKEGIIJENMI_TypeDefinitionIndex = 84822;
 
 	class BKEGIIJENMI : public ::System::Object
 	{

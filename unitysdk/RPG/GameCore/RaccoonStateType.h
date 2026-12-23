@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RaccoonStateType_TypeDefinitionIndex = 11468;
+	inline static constexpr unsigned int RaccoonStateType_TypeDefinitionIndex = 11831;
 
 	enum class RaccoonStateType : ::System::Int32
 	{

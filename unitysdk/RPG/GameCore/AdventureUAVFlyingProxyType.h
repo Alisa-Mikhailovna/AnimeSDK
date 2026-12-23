@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureUAVFlyingProxyType_TypeDefinitionIndex = 58334;
+	inline static constexpr unsigned int AdventureUAVFlyingProxyType_TypeDefinitionIndex = 59466;
 
 	enum class AdventureUAVFlyingProxyType : ::System::Int32
 	{

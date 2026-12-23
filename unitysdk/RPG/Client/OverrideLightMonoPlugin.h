@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Space.h"
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_OVERRIDELIGHTMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE4B2AB0)
+#define RPG_CLIENT_OVERRIDELIGHTMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEE698A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OverrideLightMonoPlugin_TypeDefinitionIndex = 72262;
+	inline static constexpr unsigned int OverrideLightMonoPlugin_TypeDefinitionIndex = 73475;
 
 	class OverrideLightMonoPlugin
 	{

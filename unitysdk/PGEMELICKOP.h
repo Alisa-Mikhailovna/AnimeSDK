@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class CCLFKMFJLPB;
 
-#define PGEMELICKOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBABAA0)
+#define PGEMELICKOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA05EC0)
 
-inline static constexpr unsigned int PGEMELICKOP_TypeDefinitionIndex = 43907;
+inline static constexpr unsigned int PGEMELICKOP_TypeDefinitionIndex = 44565;
 
 	class PGEMELICKOP : public ::System::Object
 	{

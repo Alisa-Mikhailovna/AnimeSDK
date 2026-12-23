@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LockHoyoGroupRule_TypeDefinitionIndex = 63488;
+	inline static constexpr unsigned int LockHoyoGroupRule_TypeDefinitionIndex = 64666;
 
 	enum class LockHoyoGroupRule : ::System::Int32
 	{

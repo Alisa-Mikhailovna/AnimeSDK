@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageHarmonyPlayerPosSignalMonoPlugin_SignalType_TypeDefinitionIndex = 72949;
+	inline static constexpr unsigned int StageHarmonyPlayerPosSignalMonoPlugin_SignalType_TypeDefinitionIndex = 74160;
 
 	enum class StageHarmonyPlayerPosSignalMonoPlugin_SignalType : ::System::Int32
 	{

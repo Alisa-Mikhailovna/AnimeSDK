@@ -4,7 +4,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2ExplosionDef_TypeDefinitionIndex = 37594;
+	inline static constexpr unsigned int B2ExplosionDef_TypeDefinitionIndex = 38254;
 
 	struct alignas(4) B2ExplosionDef
 	{

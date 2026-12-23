@@ -4,18 +4,18 @@
 class AKGFMPCFOOK;
 namespace System { class Object; }
 
-#define AKGFMPCFOOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6887F0)
-#define AKGFMPCFOOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F688830)
-#define AKGFMPCFOOK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F688840)
+#define AKGFMPCFOOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20553160)
+#define AKGFMPCFOOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205531A0)
+#define AKGFMPCFOOK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x205531B0)
 
-inline static constexpr unsigned int AKGFMPCFOOK___c_TypeDefinitionIndex = 35879;
+inline static constexpr unsigned int AKGFMPCFOOK___c_TypeDefinitionIndex = 36637;
 
 	class AKGFMPCFOOK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DBE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2CBD0);
 		}
 
 		static ::System::Void _cctor()

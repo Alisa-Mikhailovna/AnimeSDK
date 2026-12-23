@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define CYSHARP_THREADING_TASKS_COMPILERSERVICES_STATEMACHINEUTILITY_GETSTATE_OFFSET UNITYSDK_OFFSET(0x203C7CA0)
+#define CYSHARP_THREADING_TASKS_COMPILERSERVICES_STATEMACHINEUTILITY_GETSTATE_OFFSET UNITYSDK_OFFSET(0x212C1230)
 
 namespace Cysharp::Threading::Tasks::CompilerServices
 {
-	inline static constexpr unsigned int StateMachineUtility_TypeDefinitionIndex = 39637;
+	inline static constexpr unsigned int StateMachineUtility_TypeDefinitionIndex = 40296;
 
 	class StateMachineUtility : public ::System::Object
 	{

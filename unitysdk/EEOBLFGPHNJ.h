@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class EEOBLFGPHNJ_FEEPBLJDDFI;
+class EEOBLFGPHNJ_MOBFOIBPJIJ;
 class HAPKJCJOJLF;
 namespace RPG::GameCore { class PropSoundAttenuation; }
 namespace RPG::GameCore { class TransformComponent; }
@@ -9,15 +9,15 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EEOBLFGPHNJ_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x148015B0)
-#define EEOBLFGPHNJ_AMCDMLNBPPH_OFFSET UNITYSDK_OFFSET(0x148012A0)
-#define EEOBLFGPHNJ_BCFDMAKEBGB_OFFSET UNITYSDK_OFFSET(0x14801B90)
-#define EEOBLFGPHNJ_BGOMKDMBLKK_OFFSET UNITYSDK_OFFSET(0x14800F40)
-#define EEOBLFGPHNJ_CTOR_OFFSET UNITYSDK_OFFSET(0x14801DB0)
-#define EEOBLFGPHNJ_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x14801490)
-#define EEOBLFGPHNJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x148018A0)
+#define EEOBLFGPHNJ_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x162D9970)
+#define EEOBLFGPHNJ_AMCDMLNBPPH_OFFSET UNITYSDK_OFFSET(0x162D9660)
+#define EEOBLFGPHNJ_BCFDMAKEBGB_OFFSET UNITYSDK_OFFSET(0x162D9F50)
+#define EEOBLFGPHNJ_BGOMKDMBLKK_OFFSET UNITYSDK_OFFSET(0x162D9300)
+#define EEOBLFGPHNJ_CTOR_OFFSET UNITYSDK_OFFSET(0x162DA170)
+#define EEOBLFGPHNJ_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x162D9850)
+#define EEOBLFGPHNJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x162D9C60)
 
-inline static constexpr unsigned int EEOBLFGPHNJ_TypeDefinitionIndex = 61037;
+inline static constexpr unsigned int EEOBLFGPHNJ_TypeDefinitionIndex = 62174;
 
 	class EEOBLFGPHNJ : public ::System::Object
 	{
@@ -50,9 +50,9 @@ inline static constexpr unsigned int EEOBLFGPHNJ_TypeDefinitionIndex = 61037;
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TransformComponent*))((::PBYTE)hIl2Cpp + EEOBLFGPHNJ_JLANKNHFKCN_OFFSET))(this, a1);
 		}
 
-		::EEOBLFGPHNJ_FEEPBLJDDFI* AMCDMLNBPPH(::System::String* a1)
+		::EEOBLFGPHNJ_MOBFOIBPJIJ* AMCDMLNBPPH(::System::String* a1)
 		{
-			return ((::EEOBLFGPHNJ_FEEPBLJDDFI*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + EEOBLFGPHNJ_AMCDMLNBPPH_OFFSET))(this, a1);
+			return ((::EEOBLFGPHNJ_MOBFOIBPJIJ*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + EEOBLFGPHNJ_AMCDMLNBPPH_OFFSET))(this, a1);
 		}
 
 		static ::System::Single BCFDMAKEBGB(::RPG::GameCore::TransformComponent* a1, ::RPG::GameCore::PropSoundAttenuation* a2, ::HAPKJCJOJLF* a3)

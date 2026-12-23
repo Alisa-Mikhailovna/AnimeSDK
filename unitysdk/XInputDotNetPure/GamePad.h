@@ -4,13 +4,13 @@
 #include "unitysdk/XInputDotNetPure/PlayerIndex.h"
 #include "unitysdk/XInputDotNetPure/GamePadState.h"
 
-#define XINPUTDOTNETPURE_GAMEPAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCE99E0)
-#define XINPUTDOTNETPURE_GAMEPAD_GETSTATE_OFFSET UNITYSDK_OFFSET(0x1CCE90D0)
-#define XINPUTDOTNETPURE_GAMEPAD_SETVIBRATION_OFFSET UNITYSDK_OFFSET(0x1CCE7B90)
+#define XINPUTDOTNETPURE_GAMEPAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB05520)
+#define XINPUTDOTNETPURE_GAMEPAD_GETSTATE_OFFSET UNITYSDK_OFFSET(0x1DB04C10)
+#define XINPUTDOTNETPURE_GAMEPAD_SETVIBRATION_OFFSET UNITYSDK_OFFSET(0x1DB036D0)
 
 namespace XInputDotNetPure
 {
-	inline static constexpr unsigned int GamePad_TypeDefinitionIndex = 41766;
+	inline static constexpr unsigned int GamePad_TypeDefinitionIndex = 42424;
 
 	class GamePad : public ::System::Object
 	{

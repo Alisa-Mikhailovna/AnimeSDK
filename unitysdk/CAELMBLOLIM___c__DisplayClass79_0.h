@@ -4,17 +4,17 @@
 class CAELMBLOLIM;
 namespace System { class Action; }
 
-#define CAELMBLOLIM___C__DISPLAYCLASS79_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB65A80)
-#define CAELMBLOLIM___C__DISPLAYCLASS79_0__OPENSCREENTRANSFER_B__0_OFFSET UNITYSDK_OFFSET(0xCB65DB0)
-#define CAELMBLOLIM___C__DISPLAYCLASS79_0__OPENSCREENTRANSFER_B__1_OFFSET UNITYSDK_OFFSET(0xCB65EE0)
+#define CAELMBLOLIM___C__DISPLAYCLASS79_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD526CF0)
+#define CAELMBLOLIM___C__DISPLAYCLASS79_0__OPENSCREENTRANSFER_B__0_OFFSET UNITYSDK_OFFSET(0xD527020)
+#define CAELMBLOLIM___C__DISPLAYCLASS79_0__OPENSCREENTRANSFER_B__1_OFFSET UNITYSDK_OFFSET(0xD527150)
 
-inline static constexpr unsigned int CAELMBLOLIM___c__DisplayClass79_0_TypeDefinitionIndex = 61851;
+inline static constexpr unsigned int CAELMBLOLIM___c__DisplayClass79_0_TypeDefinitionIndex = 63005;
 
 	class CAELMBLOLIM___c__DisplayClass79_0 : public ::System::Object
 	{
 	public:
-		::System::Action* onReady; // 0x10
-		::CAELMBLOLIM* __4__this; // 0x18
+		::CAELMBLOLIM* __4__this; // 0x10
+		::System::Action* onReady; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CAELMBLOLIM___C__DISPLAYCLASS79_0_CTOR_OFFSET))(this);

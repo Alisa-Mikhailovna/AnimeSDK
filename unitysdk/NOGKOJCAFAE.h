@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NOGKOJCAFAE_TypeDefinitionIndex = 33545;
+inline static constexpr unsigned int NOGKOJCAFAE_TypeDefinitionIndex = 34303;
 
 	enum class NOGKOJCAFAE : ::System::Int32
 	{

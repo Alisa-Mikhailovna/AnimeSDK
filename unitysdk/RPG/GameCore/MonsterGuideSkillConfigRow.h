@@ -6,23 +6,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonsterGuideSkillConfigRow; }
 
-#define RPG_GAMECORE_MONSTERGUIDESKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EACFF10)
-#define RPG_GAMECORE_MONSTERGUIDESKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EACFC50)
+#define RPG_GAMECORE_MONSTERGUIDESKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F97A560)
+#define RPG_GAMECORE_MONSTERGUIDESKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F97A2A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterGuideSkillConfigRow_TypeDefinitionIndex = 14361;
+	inline static constexpr unsigned int MonsterGuideSkillConfigRow_TypeDefinitionIndex = 14727;
 
 	class MonsterGuideSkillConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* SkillTextIDList; // 0x10
-		::RPG::Client::TextID SkillAnswer; // 0x18
-		::System::UInt32 SkillID; // 0x28
-		::System::UInt32 Difficulty; // 0x2C
-		::RPG::GameCore::MonsterGuideSkillType Type; // 0x30
+		::System::UInt32 Difficulty; // 0x18
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID SkillName; // 0x38
+		::RPG::Client::TextID SkillName; // 0x20
+		::RPG::Client::TextID SkillAnswer; // 0x30
+		::RPG::GameCore::MonsterGuideSkillType Type; // 0x40
+		::System::UInt32 SkillID; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MONSTERGUIDESKILLCONFIGROW_CTOR_OFFSET))(this);

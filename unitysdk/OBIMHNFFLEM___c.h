@@ -4,18 +4,18 @@
 class OBIMHNFFLEM;
 namespace System { class Object; }
 
-#define OBIMHNFFLEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0A4A60)
-#define OBIMHNFFLEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0A4AA0)
-#define OBIMHNFFLEM___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F0A4AB0)
+#define OBIMHNFFLEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF69860)
+#define OBIMHNFFLEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF698A0)
+#define OBIMHNFFLEM___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FF698B0)
 
-inline static constexpr unsigned int OBIMHNFFLEM___c_TypeDefinitionIndex = 26129;
+inline static constexpr unsigned int OBIMHNFFLEM___c_TypeDefinitionIndex = 26787;
 
 	class OBIMHNFFLEM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB3B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62280);
 		}
 
 		static ::System::Void _cctor()

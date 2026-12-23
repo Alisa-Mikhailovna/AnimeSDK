@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFiveDimContainerDynamicFloat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LKNLDILMLHM_CTOR_OFFSET UNITYSDK_OFFSET(0xBFF9610)
-#define LKNLDILMLHM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFF9640)
+#define LKNLDILMLHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC75D0C0)
+#define LKNLDILMLHM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC75D0F0)
 
-inline static constexpr unsigned int LKNLDILMLHM_TypeDefinitionIndex = 53965;
+inline static constexpr unsigned int LKNLDILMLHM_TypeDefinitionIndex = 55094;
 
 	class LKNLDILMLHM
 	{

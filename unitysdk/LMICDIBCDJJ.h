@@ -5,29 +5,29 @@ namespace System { class String; }
 namespace UnityEngine { class ComputeShader; }
 namespace UnityEngine { class Object; }
 
-#define LMICDIBCDJJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xC024A60)
-#define LMICDIBCDJJ_FHJFAACBEPM_OFFSET UNITYSDK_OFFSET(0xC024B00)
-#define LMICDIBCDJJ_GPIDPKOBNIJ_OFFSET UNITYSDK_OFFSET(0xC024A80)
-#define LMICDIBCDJJ_KJMDJMBNCPE_OFFSET UNITYSDK_OFFSET(0xC024B60)
+#define LMICDIBCDJJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xC791420)
+#define LMICDIBCDJJ_FHJFAACBEPM_OFFSET UNITYSDK_OFFSET(0xC7914C0)
+#define LMICDIBCDJJ_GPIDPKOBNIJ_OFFSET UNITYSDK_OFFSET(0xC791440)
+#define LMICDIBCDJJ_KJMDJMBNCPE_OFFSET UNITYSDK_OFFSET(0xC791520)
 
-inline static constexpr unsigned int LMICDIBCDJJ_TypeDefinitionIndex = 75836;
+inline static constexpr unsigned int LMICDIBCDJJ_TypeDefinitionIndex = 77067;
 
 	class LMICDIBCDJJ : public ::System::Object
 	{
 	public:
-		static ::System::Boolean* StaticGet_GKNCPKCLMPJ()
+		static ::System::Int32* StaticGet_LIPHEJCBPBD()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LMICDIBCDJJ")->GetStaticField(0xC710);
+			return (::System::Int32*)UnitySDK::FromName("", "LMICDIBCDJJ")->GetStaticField(0x6E60);
 		}
 
 		static ::System::Boolean* StaticGet_DFKKLPMLNGH()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LMICDIBCDJJ")->GetStaticField(0xC711);
+			return (::System::Boolean*)UnitySDK::FromName("", "LMICDIBCDJJ")->GetStaticField(0x6E64);
 		}
 
-		static ::System::Int32* StaticGet_LIPHEJCBPBD()
+		static ::System::Boolean* StaticGet_GKNCPKCLMPJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "LMICDIBCDJJ")->GetStaticField(0xC714);
+			return (::System::Boolean*)UnitySDK::FromName("", "LMICDIBCDJJ")->GetStaticField(0x6E65);
 		}
 
 		// static const ::System::Object HEFNCMFOKLG; // 0x0

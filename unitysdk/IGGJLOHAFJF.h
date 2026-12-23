@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvGameplayCounterRecover; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IGGJLOHAFJF_CTOR_OFFSET UNITYSDK_OFFSET(0x173BD8A0)
-#define IGGJLOHAFJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173BD8D0)
+#define IGGJLOHAFJF_CTOR_OFFSET UNITYSDK_OFFSET(0xBD6E120)
+#define IGGJLOHAFJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD6E150)
 
-inline static constexpr unsigned int IGGJLOHAFJF_TypeDefinitionIndex = 53483;
+inline static constexpr unsigned int IGGJLOHAFJF_TypeDefinitionIndex = 54596;
 
 	class IGGJLOHAFJF
 	{

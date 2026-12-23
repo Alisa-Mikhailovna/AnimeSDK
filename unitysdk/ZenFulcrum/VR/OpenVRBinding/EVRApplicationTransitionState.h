@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRApplicationTransitionState_TypeDefinitionIndex = 40173;
+	inline static constexpr unsigned int EVRApplicationTransitionState_TypeDefinitionIndex = 40832;
 
 	enum class EVRApplicationTransitionState : ::System::Int32
 	{

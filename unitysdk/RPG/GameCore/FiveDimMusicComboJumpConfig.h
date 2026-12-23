@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimMusicComboJumpConfig; }
 namespace RPG::GameCore { class LittleGameEvent; }
 
-#define RPG_GAMECORE_FIVEDIMMUSICCOMBOJUMPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D9AC0)
-#define RPG_GAMECORE_FIVEDIMMUSICCOMBOJUMPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8D9920)
+#define RPG_GAMECORE_FIVEDIMMUSICCOMBOJUMPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F76E890)
+#define RPG_GAMECORE_FIVEDIMMUSICCOMBOJUMPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F76E6D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimMusicComboJumpConfig_TypeDefinitionIndex = 18990;
+	inline static constexpr unsigned int FiveDimMusicComboJumpConfig_TypeDefinitionIndex = 19610;
 
 	class FiveDimMusicComboJumpConfig : public ::RPG::GameCore::JsonConfig
 	{

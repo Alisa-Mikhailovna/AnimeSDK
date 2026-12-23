@@ -4,9 +4,9 @@
 class NEMIDPFEJFL;
 namespace RPG::Client { class MonopolyContentTrigger; }
 
-#define BCNOEFECEHG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x170AF9E0)
+#define BCNOEFECEHG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBB19BE0)
 
-inline static constexpr unsigned int BCNOEFECEHG_TypeDefinitionIndex = 68216;
+inline static constexpr unsigned int BCNOEFECEHG_TypeDefinitionIndex = 69408;
 
 	class BCNOEFECEHG : public ::System::Object
 	{

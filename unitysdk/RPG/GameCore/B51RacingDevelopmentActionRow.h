@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class B51RacingDevelopmentActionRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_B51RACINGDEVELOPMENTACTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E654520)
-#define RPG_GAMECORE_B51RACINGDEVELOPMENTACTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E654340)
+#define RPG_GAMECORE_B51RACINGDEVELOPMENTACTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EEDC0)
+#define RPG_GAMECORE_B51RACINGDEVELOPMENTACTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4EEBE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int B51RacingDevelopmentActionRow_TypeDefinitionIndex = 10986;
+	inline static constexpr unsigned int B51RacingDevelopmentActionRow_TypeDefinitionIndex = 11278;
 
 	class B51RacingDevelopmentActionRow : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddGridFightDropData; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HAJCBGMOBHL_CTOR_OFFSET UNITYSDK_OFFSET(0x16AFF8F0)
-#define HAJCBGMOBHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AFF920)
+#define HAJCBGMOBHL_CTOR_OFFSET UNITYSDK_OFFSET(0x17628E50)
+#define HAJCBGMOBHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17628E80)
 
-inline static constexpr unsigned int HAJCBGMOBHL_TypeDefinitionIndex = 55983;
+inline static constexpr unsigned int HAJCBGMOBHL_TypeDefinitionIndex = 57112;
 
 	class HAJCBGMOBHL
 	{

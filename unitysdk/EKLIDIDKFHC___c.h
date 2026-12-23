@@ -4,18 +4,18 @@
 class EKLIDIDKFHC;
 namespace System { class Object; }
 
-#define EKLIDIDKFHC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5A9160)
-#define EKLIDIDKFHC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5A91A0)
-#define EKLIDIDKFHC___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F5A91B0)
+#define EKLIDIDKFHC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20478FE0)
+#define EKLIDIDKFHC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20479020)
+#define EKLIDIDKFHC___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20479030)
 
-inline static constexpr unsigned int EKLIDIDKFHC___c_TypeDefinitionIndex = 26942;
+inline static constexpr unsigned int EKLIDIDKFHC___c_TypeDefinitionIndex = 27600;
 
 	class EKLIDIDKFHC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47EC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39390);
 		}
 
 		static ::System::Void _cctor()

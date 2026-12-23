@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int EObjectFeature_TypeDefinitionIndex = 38577;
+	inline static constexpr unsigned int EObjectFeature_TypeDefinitionIndex = 39237;
 
 	enum class EObjectFeature : ::System::Int32
 	{

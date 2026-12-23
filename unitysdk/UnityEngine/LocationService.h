@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_LOCATIONSERVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x20720660)
+#define UNITYENGINE_LOCATIONSERVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x21616910)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int LocationService_TypeDefinitionIndex = 5791;
+	inline static constexpr unsigned int LocationService_TypeDefinitionIndex = 5804;
 
 	class LocationService : public ::System::Object
 	{

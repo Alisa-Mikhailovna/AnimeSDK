@@ -10,11 +10,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_PIPELINECAMERAMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE584420)
+#define RPG_CLIENT_PIPELINECAMERAMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEF3B780)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PipelineCameraModuleConfig_TypeDefinitionIndex = 71687;
+	inline static constexpr unsigned int PipelineCameraModuleConfig_TypeDefinitionIndex = 72898;
 
 	class PipelineCameraModuleConfig : public ::UnityEngine::ScriptableObject
 	{

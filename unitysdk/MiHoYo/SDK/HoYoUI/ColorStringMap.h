@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MiHoYo/SDK/JSONObject.h"
 
-#define MIHOYO_SDK_HOYOUI_COLORSTRINGMAP_CTOR_OFFSET UNITYSDK_OFFSET(0xB60CCE0)
+#define MIHOYO_SDK_HOYOUI_COLORSTRINGMAP_CTOR_OFFSET UNITYSDK_OFFSET(0xB948840)
 
 namespace MiHoYo::SDK::HoYoUI
 {
-	inline static constexpr unsigned int ColorStringMap_TypeDefinitionIndex = 47756;
+	inline static constexpr unsigned int ColorStringMap_TypeDefinitionIndex = 48599;
 
 	class ColorStringMap : public ::MiHoYo::SDK::JSONObject
 	{

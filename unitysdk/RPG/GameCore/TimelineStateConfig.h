@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TimelineStateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TIMELINESTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE39030)
-#define RPG_GAMECORE_TIMELINESTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE38E90)
+#define RPG_GAMECORE_TIMELINESTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE2FE0)
+#define RPG_GAMECORE_TIMELINESTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE2E40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimelineStateConfig_TypeDefinitionIndex = 16775;
+	inline static constexpr unsigned int TimelineStateConfig_TypeDefinitionIndex = 17390;
 
 	class TimelineStateConfig : public ::RPG::GameCore::JsonConfig
 	{

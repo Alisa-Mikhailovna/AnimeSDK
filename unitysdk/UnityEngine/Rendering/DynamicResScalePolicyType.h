@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DynamicResScalePolicyType_TypeDefinitionIndex = 36410;
+	inline static constexpr unsigned int DynamicResScalePolicyType_TypeDefinitionIndex = 37168;
 
 	enum class DynamicResScalePolicyType : ::System::Int32
 	{

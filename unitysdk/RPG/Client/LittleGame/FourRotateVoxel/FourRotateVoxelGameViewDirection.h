@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FourRotateVoxel
 {
-	inline static constexpr unsigned int FourRotateVoxelGameViewDirection_TypeDefinitionIndex = 44154;
+	inline static constexpr unsigned int FourRotateVoxelGameViewDirection_TypeDefinitionIndex = 44812;
 
 	enum class FourRotateVoxelGameViewDirection : ::System::Int32
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DiceCombatSkillAIEffectConfig; }
 namespace RPG::GameCore { class DiceCombatTaskConfig; }
 
-#define RPG_GAMECORE_DICECOMBATSKILLAIEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E84E450)
-#define RPG_GAMECORE_DICECOMBATSKILLAIEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E84E360)
+#define RPG_GAMECORE_DICECOMBATSKILLAIEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E3380)
+#define RPG_GAMECORE_DICECOMBATSKILLAIEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6E3290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatSkillAIEffectConfig_TypeDefinitionIndex = 16282;
+	inline static constexpr unsigned int DiceCombatSkillAIEffectConfig_TypeDefinitionIndex = 16652;
 
 	class DiceCombatSkillAIEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

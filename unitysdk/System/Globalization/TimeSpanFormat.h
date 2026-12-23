@@ -8,11 +8,11 @@ namespace System { class IFormatProvider; }
 namespace System { class String; }
 namespace System::Globalization { class DateTimeFormatInfo; }
 
-#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D3C3C10)
-#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_FORMATCUSTOMIZED_OFFSET UNITYSDK_OFFSET(0x1D3C29F0)
-#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_FORMATSTANDARD_OFFSET UNITYSDK_OFFSET(0x1D3C2460)
-#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_FORMAT_OFFSET UNITYSDK_OFFSET(0x1D3C2230)
-#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_INTTOSTRING_OFFSET UNITYSDK_OFFSET(0x1D3C2200)
+#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E202440)
+#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_FORMATCUSTOMIZED_OFFSET UNITYSDK_OFFSET(0x1E201220)
+#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_FORMATSTANDARD_OFFSET UNITYSDK_OFFSET(0x1E200C90)
+#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_FORMAT_OFFSET UNITYSDK_OFFSET(0x1E200A60)
+#define SYSTEM_GLOBALIZATION_TIMESPANFORMAT_INTTOSTRING_OFFSET UNITYSDK_OFFSET(0x1E200A30)
 
 namespace System::Globalization
 {
@@ -23,12 +23,12 @@ namespace System::Globalization
 	public:
 		static ::System::Globalization::TimeSpanFormat_FormatLiterals* StaticGet_PositiveInvariantFormatLiterals()
 		{
-			return (::System::Globalization::TimeSpanFormat_FormatLiterals*)UnitySDK::FromName("System.Globalization", "TimeSpanFormat")->GetStaticField(0x16120);
+			return (::System::Globalization::TimeSpanFormat_FormatLiterals*)UnitySDK::FromName("System.Globalization", "TimeSpanFormat")->GetStaticField(0x10C00);
 		}
 
 		static ::System::Globalization::TimeSpanFormat_FormatLiterals* StaticGet_NegativeInvariantFormatLiterals()
 		{
-			return (::System::Globalization::TimeSpanFormat_FormatLiterals*)UnitySDK::FromName("System.Globalization", "TimeSpanFormat")->GetStaticField(0x16148);
+			return (::System::Globalization::TimeSpanFormat_FormatLiterals*)UnitySDK::FromName("System.Globalization", "TimeSpanFormat")->GetStaticField(0x10C28);
 		}
 
 		static ::System::Void _cctor()

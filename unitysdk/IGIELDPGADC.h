@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IGIELDPGADC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3CB40)
+#define IGIELDPGADC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB2440)
 
-inline static constexpr unsigned int IGIELDPGADC_TypeDefinitionIndex = 44726;
+inline static constexpr unsigned int IGIELDPGADC_TypeDefinitionIndex = 45423;
 
 	class IGIELDPGADC : public ::System::Object
 	{

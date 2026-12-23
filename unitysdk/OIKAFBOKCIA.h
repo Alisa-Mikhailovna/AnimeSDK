@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define OIKAFBOKCIA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB56FF0)
+#define OIKAFBOKCIA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9AA0F0)
 
-inline static constexpr unsigned int OIKAFBOKCIA_TypeDefinitionIndex = 43194;
+inline static constexpr unsigned int OIKAFBOKCIA_TypeDefinitionIndex = 43842;
 
 	class OIKAFBOKCIA : public ::System::Object
 	{

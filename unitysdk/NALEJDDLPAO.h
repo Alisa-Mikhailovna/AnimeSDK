@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowDamageText; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NALEJDDLPAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC32B320)
-#define NALEJDDLPAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC32B350)
+#define NALEJDDLPAO_CTOR_OFFSET UNITYSDK_OFFSET(0xCB0BB50)
+#define NALEJDDLPAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB0BB80)
 
-inline static constexpr unsigned int NALEJDDLPAO_TypeDefinitionIndex = 56806;
+inline static constexpr unsigned int NALEJDDLPAO_TypeDefinitionIndex = 57935;
 
 	class NALEJDDLPAO
 	{

@@ -6,18 +6,18 @@ class FOMHINEDOIA;
 namespace RPG::AvatarSystem { class AvatarServant; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define EOANFGCEPDB_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x164CA300)
-#define EOANFGCEPDB_CTOR_OFFSET UNITYSDK_OFFSET(0x164CA450)
-#define EOANFGCEPDB_GET_FACTORY_OFFSET UNITYSDK_OFFSET(0x164CA2E0)
-#define EOANFGCEPDB_SET_FACTORY_OFFSET UNITYSDK_OFFSET(0x164CA2F0)
+#define EOANFGCEPDB_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x16F93330)
+#define EOANFGCEPDB_CTOR_OFFSET UNITYSDK_OFFSET(0x16F93480)
+#define EOANFGCEPDB_GET_FACTORY_OFFSET UNITYSDK_OFFSET(0x16F93310)
+#define EOANFGCEPDB_SET_FACTORY_OFFSET UNITYSDK_OFFSET(0x16F93320)
 
-inline static constexpr unsigned int EOANFGCEPDB_TypeDefinitionIndex = 64177;
+inline static constexpr unsigned int EOANFGCEPDB_TypeDefinitionIndex = 65355;
 
 	class EOANFGCEPDB : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::LNNEBLLJHPC, ::RPG::AvatarSystem::AvatarServant*>* PMOBKALDENA; // 0x10
-		::FOMHINEDOIA* _Factory_k__BackingField; // 0x18
+		::FOMHINEDOIA* _Factory_k__BackingField; // 0x10
+		::System::Collections::Generic::Dictionary_2<::LNNEBLLJHPC, ::RPG::AvatarSystem::AvatarServant*>* PMOBKALDENA; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EOANFGCEPDB_CTOR_OFFSET))(this);

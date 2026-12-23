@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int AutoUnwrapSettings_Fill_TypeDefinitionIndex = 45409;
+	inline static constexpr unsigned int AutoUnwrapSettings_Fill_TypeDefinitionIndex = 46237;
 
 	enum class AutoUnwrapSettings_Fill : ::System::Int32
 	{

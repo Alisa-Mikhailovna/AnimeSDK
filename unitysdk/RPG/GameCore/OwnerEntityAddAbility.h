@@ -8,13 +8,13 @@ namespace RPG::GameCore { class OwnerEntityAddAbility; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_OWNERENTITYADDABILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB02790)
-#define RPG_GAMECORE_OWNERENTITYADDABILITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB027A0)
-#define RPG_GAMECORE_OWNERENTITYADDABILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB02760)
+#define RPG_GAMECORE_OWNERENTITYADDABILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9ACD60)
+#define RPG_GAMECORE_OWNERENTITYADDABILITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9ACD70)
+#define RPG_GAMECORE_OWNERENTITYADDABILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9ACD30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OwnerEntityAddAbility_TypeDefinitionIndex = 22884;
+	inline static constexpr unsigned int OwnerEntityAddAbility_TypeDefinitionIndex = 23532;
 
 	class OwnerEntityAddAbility : public ::RPG::GameCore::TaskConfig
 	{

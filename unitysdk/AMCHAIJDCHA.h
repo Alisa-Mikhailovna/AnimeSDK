@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareCarryMazebuff; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AMCHAIJDCHA_CTOR_OFFSET UNITYSDK_OFFSET(0x163E6570)
-#define AMCHAIJDCHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x163E65A0)
+#define AMCHAIJDCHA_CTOR_OFFSET UNITYSDK_OFFSET(0x17091580)
+#define AMCHAIJDCHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170915B0)
 
-inline static constexpr unsigned int AMCHAIJDCHA_TypeDefinitionIndex = 55682;
+inline static constexpr unsigned int AMCHAIJDCHA_TypeDefinitionIndex = 56811;
 
 	class AMCHAIJDCHA
 	{

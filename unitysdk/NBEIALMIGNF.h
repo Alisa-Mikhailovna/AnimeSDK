@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchMonsterByID; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NBEIALMIGNF_CTOR_OFFSET UNITYSDK_OFFSET(0xC343E20)
-#define NBEIALMIGNF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC343E70)
+#define NBEIALMIGNF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB259C0)
+#define NBEIALMIGNF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB25A10)
 
-inline static constexpr unsigned int NBEIALMIGNF_TypeDefinitionIndex = 60512;
+inline static constexpr unsigned int NBEIALMIGNF_TypeDefinitionIndex = 61648;
 
 	class NBEIALMIGNF
 	{

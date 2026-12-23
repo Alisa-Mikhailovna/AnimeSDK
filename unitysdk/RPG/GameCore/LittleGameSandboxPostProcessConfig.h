@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameSandboxPostProcessConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXPOSTPROCESSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA284C0)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXPOSTPROCESSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA282B0)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXPOSTPROCESSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D2BC0)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXPOSTPROCESSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D29B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxPostProcessConfig_TypeDefinitionIndex = 19111;
+	inline static constexpr unsigned int LittleGameSandboxPostProcessConfig_TypeDefinitionIndex = 19732;
 
 	class LittleGameSandboxPostProcessConfig : public ::RPG::GameCore::JsonConfig
 	{

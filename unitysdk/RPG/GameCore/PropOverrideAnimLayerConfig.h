@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropOverrideAnimLayerConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPOVERRIDEANIMLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB697C0)
-#define RPG_GAMECORE_PROPOVERRIDEANIMLAYERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB696B0)
+#define RPG_GAMECORE_PROPOVERRIDEANIMLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA41550)
+#define RPG_GAMECORE_PROPOVERRIDEANIMLAYERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA41440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropOverrideAnimLayerConfig_TypeDefinitionIndex = 17752;
+	inline static constexpr unsigned int PropOverrideAnimLayerConfig_TypeDefinitionIndex = 18372;
 
 	class PropOverrideAnimLayerConfig : public ::RPG::GameCore::JsonConfig
 	{

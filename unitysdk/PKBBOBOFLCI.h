@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HipplenSetEntityPositionByAnchor; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKBBOBOFLCI_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD5340)
-#define PKBBOBOFLCI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBD5370)
+#define PKBBOBOFLCI_CTOR_OFFSET UNITYSDK_OFFSET(0xD3F3010)
+#define PKBBOBOFLCI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3F3040)
 
-inline static constexpr unsigned int PKBBOBOFLCI_TypeDefinitionIndex = 53386;
+inline static constexpr unsigned int PKBBOBOFLCI_TypeDefinitionIndex = 54499;
 
 	class PKBBOBOFLCI
 	{

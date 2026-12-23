@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroGunEnableBulletTime; }
 
-#define HFJIKJGELJD_CTOR_OFFSET UNITYSDK_OFFSET(0x16BC4A20)
-#define HFJIKJGELJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BC4A50)
+#define HFJIKJGELJD_CTOR_OFFSET UNITYSDK_OFFSET(0x17738890)
+#define HFJIKJGELJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177388C0)
 
-inline static constexpr unsigned int HFJIKJGELJD_TypeDefinitionIndex = 60226;
+inline static constexpr unsigned int HFJIKJGELJD_TypeDefinitionIndex = 61362;
 
 	class HFJIKJGELJD
 	{

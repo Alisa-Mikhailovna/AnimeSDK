@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/ProBuilder/Poly2Tri/TriangulationConstraint.h"
 namespace UnityEngine::ProBuilder::Poly2Tri { class TriangulationPoint; }
 
-#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPCONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0x2043FE60)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPCONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0x213373D0)
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int DTSweepConstraint_TypeDefinitionIndex = 39671;
+	inline static constexpr unsigned int DTSweepConstraint_TypeDefinitionIndex = 40330;
 
 	class DTSweepConstraint : public ::UnityEngine::ProBuilder::Poly2Tri::TriangulationConstraint
 	{

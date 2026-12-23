@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MHCOBFJNNJB.h"
 
-inline static constexpr unsigned int LDIMIJBHBPB_TypeDefinitionIndex = 43266;
+inline static constexpr unsigned int LDIMIJBHBPB_TypeDefinitionIndex = 43914;
 
 	struct alignas(4) LDIMIJBHBPB
 	{

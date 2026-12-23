@@ -12,18 +12,18 @@ namespace RPG::GameCore { class RtModifierConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RTMODIFIERCONFIG_AHMHJEBHFLE_OFFSET UNITYSDK_OFFSET(0x1EC74750)
-#define RPG_GAMECORE_RTMODIFIERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC73F90)
-#define RPG_GAMECORE_RTMODIFIERCONFIG_GKOKGHOCPOA_1_OFFSET UNITYSDK_OFFSET(0x1EC74640)
-#define RPG_GAMECORE_RTMODIFIERCONFIG_GKOKGHOCPOA_OFFSET UNITYSDK_OFFSET(0x1EC745A0)
-#define RPG_GAMECORE_RTMODIFIERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC73FD0)
-#define RPG_GAMECORE_RTMODIFIERCONFIG_OHHMDHPILFB_OFFSET UNITYSDK_OFFSET(0x1EC74800)
-#define RPG_GAMECORE_RTMODIFIERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC73F30)
-#define RPG_GAMECORE_RTMODIFIERCONFIG_PDOJECDDPAA_OFFSET UNITYSDK_OFFSET(0x1EC747A0)
+#define RPG_GAMECORE_RTMODIFIERCONFIG_AHMHJEBHFLE_OFFSET UNITYSDK_OFFSET(0x1FB1BCC0)
+#define RPG_GAMECORE_RTMODIFIERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1B500)
+#define RPG_GAMECORE_RTMODIFIERCONFIG_GKOKGHOCPOA_1_OFFSET UNITYSDK_OFFSET(0x1FB1BBB0)
+#define RPG_GAMECORE_RTMODIFIERCONFIG_GKOKGHOCPOA_OFFSET UNITYSDK_OFFSET(0x1FB1BB10)
+#define RPG_GAMECORE_RTMODIFIERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB1B540)
+#define RPG_GAMECORE_RTMODIFIERCONFIG_OHHMDHPILFB_OFFSET UNITYSDK_OFFSET(0x1FB1BD70)
+#define RPG_GAMECORE_RTMODIFIERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1B4A0)
+#define RPG_GAMECORE_RTMODIFIERCONFIG_PDOJECDDPAA_OFFSET UNITYSDK_OFFSET(0x1FB1BD10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtModifierConfig_TypeDefinitionIndex = 17827;
+	inline static constexpr unsigned int RtModifierConfig_TypeDefinitionIndex = 18447;
 
 	class RtModifierConfig : public ::RPG::GameCore::ModifierConfig
 	{
@@ -38,14 +38,14 @@ namespace RPG::GameCore
 		::Il2CppArray<::RPG::GameCore::RtDynamicValueRangeGroup*>* OnDynamicValueChange; // 0x68
 		::Il2CppArray<::RPG::GameCore::RtAbilityPropertyRangeGroup*>* OnAbilityPropertyChange; // 0x70
 		::System::Boolean IsGlobalModifier; // 0x78
-		static ::Il2CppArray<::System::String*>** StaticGet__RtModifierEventNameList()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.GameCore", "RtModifierConfig")->GetStaticField(0x73DE0);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet__RtModifierEventPriorityNameList()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.GameCore", "RtModifierConfig")->GetStaticField(0x73DE8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.GameCore", "RtModifierConfig")->GetStaticField(0x78EF0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet__RtModifierEventNameList()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.GameCore", "RtModifierConfig")->GetStaticField(0x78EF8);
 		}
 
 		::System::Void _ctor()

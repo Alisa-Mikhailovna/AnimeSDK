@@ -5,7 +5,7 @@ class NANIIDINPPM;
 class PFGOPNAFOBH;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-inline static constexpr unsigned int CGGNPJHJKAC_TypeDefinitionIndex = 45127;
+inline static constexpr unsigned int CGGNPJHJKAC_TypeDefinitionIndex = 45855;
 
 	class CGGNPJHJKAC : public ::System::Object
 	{

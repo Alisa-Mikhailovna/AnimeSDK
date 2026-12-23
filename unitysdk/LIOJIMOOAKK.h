@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LIOJIMOOAKK_TypeDefinitionIndex = 35210;
+inline static constexpr unsigned int LIOJIMOOAKK_TypeDefinitionIndex = 35968;
 
 	enum class LIOJIMOOAKK : ::System::Int32
 	{

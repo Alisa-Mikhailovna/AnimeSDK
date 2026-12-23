@@ -6,13 +6,13 @@ namespace RPG::GameCore { class HipplenGameWaitEvent; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HIPPLENGAMEWAITEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97FE40)
-#define RPG_GAMECORE_HIPPLENGAMEWAITEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E97FE50)
-#define RPG_GAMECORE_HIPPLENGAMEWAITEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97FE10)
+#define RPG_GAMECORE_HIPPLENGAMEWAITEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F859870)
+#define RPG_GAMECORE_HIPPLENGAMEWAITEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F859880)
+#define RPG_GAMECORE_HIPPLENGAMEWAITEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F859840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenGameWaitEvent_TypeDefinitionIndex = 21663;
+	inline static constexpr unsigned int HipplenGameWaitEvent_TypeDefinitionIndex = 22310;
 
 	class HipplenGameWaitEvent : public ::RPG::GameCore::TaskConfig
 	{

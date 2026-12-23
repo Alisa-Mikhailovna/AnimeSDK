@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int TeleportGateInfo_TypeDefinitionIndex = 81667;
+	inline static constexpr unsigned int TeleportGateInfo_TypeDefinitionIndex = 83572;
 
 	struct alignas(8) TeleportGateInfo
 	{

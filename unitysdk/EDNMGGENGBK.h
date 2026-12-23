@@ -3,10 +3,10 @@
 class LILLBBELBKO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDNMGGENGBK_CTOR_OFFSET UNITYSDK_OFFSET(0x140EA140)
-#define EDNMGGENGBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140EA170)
+#define EDNMGGENGBK_CTOR_OFFSET UNITYSDK_OFFSET(0x15D16510)
+#define EDNMGGENGBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15D16540)
 
-inline static constexpr unsigned int EDNMGGENGBK_TypeDefinitionIndex = 54022;
+inline static constexpr unsigned int EDNMGGENGBK_TypeDefinitionIndex = 55151;
 
 	class EDNMGGENGBK
 	{

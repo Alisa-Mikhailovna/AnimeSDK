@@ -7,11 +7,11 @@
 class SpineSkeletonFlipBehaviour;
 namespace UnityEngine { class GameObject; }
 
-#define SPINESKELETONFLIPCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x1FFA6790)
-#define SPINESKELETONFLIPCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA6820)
-#define SPINESKELETONFLIPCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x1FFA6780)
+#define SPINESKELETONFLIPCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x20EA1CA0)
+#define SPINESKELETONFLIPCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0x20EA1D30)
+#define SPINESKELETONFLIPCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0x20EA1C90)
 
-inline static constexpr unsigned int SpineSkeletonFlipClip_TypeDefinitionIndex = 46931;
+inline static constexpr unsigned int SpineSkeletonFlipClip_TypeDefinitionIndex = 47759;
 
 	class SpineSkeletonFlipClip : public ::UnityEngine::Playables::PlayableAsset
 	{

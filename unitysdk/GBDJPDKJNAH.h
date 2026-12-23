@@ -7,10 +7,10 @@
 class CCDMGPLMKHJ;
 namespace RPG::GameCore { class AvatarRelicRecommendRow; }
 
-#define GBDJPDKJNAH_HJOODJOOHCG_OFFSET UNITYSDK_OFFSET(0x1687FBF0)
-#define GBDJPDKJNAH_JCOPJGBOOKG_OFFSET UNITYSDK_OFFSET(0x1687FAF0)
+#define GBDJPDKJNAH_HJOODJOOHCG_OFFSET UNITYSDK_OFFSET(0x1737FF70)
+#define GBDJPDKJNAH_JCOPJGBOOKG_OFFSET UNITYSDK_OFFSET(0x1737FE70)
 
-inline static constexpr unsigned int GBDJPDKJNAH_TypeDefinitionIndex = 64306;
+inline static constexpr unsigned int GBDJPDKJNAH_TypeDefinitionIndex = 65484;
 
 	class GBDJPDKJNAH : public ::System::Object
 	{

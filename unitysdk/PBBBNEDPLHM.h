@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByAvatarBaseType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBBBNEDPLHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC8E3F40)
-#define PBBBNEDPLHM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8E3F70)
+#define PBBBNEDPLHM_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F12F0)
+#define PBBBNEDPLHM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0F1320)
 
-inline static constexpr unsigned int PBBBNEDPLHM_TypeDefinitionIndex = 55650;
+inline static constexpr unsigned int PBBBNEDPLHM_TypeDefinitionIndex = 56779;
 
 	class PBBBNEDPLHM
 	{

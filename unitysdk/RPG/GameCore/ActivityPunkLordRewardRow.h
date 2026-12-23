@@ -5,21 +5,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityPunkLordRewardRow; }
 
-#define RPG_GAMECORE_ACTIVITYPUNKLORDREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E581180)
-#define RPG_GAMECORE_ACTIVITYPUNKLORDREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E580AC0)
+#define RPG_GAMECORE_ACTIVITYPUNKLORDREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F41BB90)
+#define RPG_GAMECORE_ACTIVITYPUNKLORDREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F41B490)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityPunkLordRewardRow_TypeDefinitionIndex = 12348;
+	inline static constexpr unsigned int ActivityPunkLordRewardRow_TypeDefinitionIndex = 12713;
 
 	class ActivityPunkLordRewardRow : public ::System::Object
 	{
 	public:
 		::System::UInt32 RewardLevel; // 0x10
-		::System::UInt32 RewardPoint; // 0x14
-		::System::UInt32 RewardID; // 0x18
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID RewardLevelName; // 0x20
+		::RPG::Client::TextID RewardLevelName; // 0x18
+		::System::UInt32 RewardID; // 0x28
+		::System::UInt32 RewardPoint; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYPUNKLORDREWARDROW_CTOR_OFFSET))(this);

@@ -4,17 +4,17 @@
 class CIOOKOJCOAA;
 namespace System { template <typename T> class Action_1; }
 
-#define HFGEKEIELBI_CTOR_OFFSET UNITYSDK_OFFSET(0x16BC0850)
-#define HFGEKEIELBI_NECEALBHFAB_OFFSET UNITYSDK_OFFSET(0x16BC0A50)
-#define HFGEKEIELBI_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0x16BC08A0)
+#define HFGEKEIELBI_CTOR_OFFSET UNITYSDK_OFFSET(0x177330E0)
+#define HFGEKEIELBI_NECEALBHFAB_OFFSET UNITYSDK_OFFSET(0x177332E0)
+#define HFGEKEIELBI_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0x17733130)
 
-inline static constexpr unsigned int HFGEKEIELBI_TypeDefinitionIndex = 84692;
+inline static constexpr unsigned int HFGEKEIELBI_TypeDefinitionIndex = 87364;
 
 	class HFGEKEIELBI : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Boolean>* EPHKMPOGBBL; // 0x10
-		::CIOOKOJCOAA* IJLEOHJJHCM; // 0x18
+		::CIOOKOJCOAA* IJLEOHJJHCM; // 0x10
+		::System::Action_1<::System::Boolean>* EPHKMPOGBBL; // 0x18
 		::System::Boolean NFOCONIIKIF; // 0x20
 		::System::Void _ctor(::System::Action_1<::System::Boolean>* a1)
 		{

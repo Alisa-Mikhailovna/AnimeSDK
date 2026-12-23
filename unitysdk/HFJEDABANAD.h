@@ -4,9 +4,9 @@
 namespace RPG::Client::RelicSmartSuit { class RelicSmartSuitResultRelicInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HFJEDABANAD_CTOR_OFFSET UNITYSDK_OFFSET(0x16BC4410)
+#define HFJEDABANAD_CTOR_OFFSET UNITYSDK_OFFSET(0x17738280)
 
-inline static constexpr unsigned int HFJEDABANAD_TypeDefinitionIndex = 76541;
+inline static constexpr unsigned int HFJEDABANAD_TypeDefinitionIndex = 77785;
 
 	class HFJEDABANAD : public ::System::Object
 	{

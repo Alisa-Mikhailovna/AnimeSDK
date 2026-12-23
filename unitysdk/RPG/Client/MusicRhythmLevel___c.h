@@ -5,25 +5,25 @@ namespace RPG::Client { class MusicRhythmTrack; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_MUSICRHYTHMLEVEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE3A69E0)
-#define RPG_CLIENT_MUSICRHYTHMLEVEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE3A6A20)
-#define RPG_CLIENT_MUSICRHYTHMLEVEL___C__GETTRACKS_B__6_0_OFFSET UNITYSDK_OFFSET(0xE3A6A30)
+#define RPG_CLIENT_MUSICRHYTHMLEVEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xED1A790)
+#define RPG_CLIENT_MUSICRHYTHMLEVEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xED1A7D0)
+#define RPG_CLIENT_MUSICRHYTHMLEVEL___C__GETTRACKS_B__6_0_OFFSET UNITYSDK_OFFSET(0xED1A7E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MusicRhythmLevel___c_TypeDefinitionIndex = 63224;
+	inline static constexpr unsigned int MusicRhythmLevel___c_TypeDefinitionIndex = 64402;
 
 	class MusicRhythmLevel___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::MusicRhythmTrack*>** StaticGet___9__6_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::MusicRhythmTrack*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69430);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69438);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x125B0);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::MusicRhythmTrack*>** StaticGet___9__6_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::MusicRhythmTrack*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x125B8);
 		}
 
 		static ::System::Void _cctor()

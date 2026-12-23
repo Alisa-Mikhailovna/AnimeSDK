@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define IFIX_CORE_XIDATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB6E750)
+#define IFIX_CORE_XIDATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D989E70)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int XIDAttribute_TypeDefinitionIndex = 7112;
+	inline static constexpr unsigned int XIDAttribute_TypeDefinitionIndex = 7125;
 
 	class XIDAttribute : public ::System::Attribute
 	{

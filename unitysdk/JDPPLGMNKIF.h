@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StartPropSceneSelection; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JDPPLGMNKIF_CTOR_OFFSET UNITYSDK_OFFSET(0xB95AD30)
-#define JDPPLGMNKIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB95AD60)
+#define JDPPLGMNKIF_CTOR_OFFSET UNITYSDK_OFFSET(0xC03BE00)
+#define JDPPLGMNKIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC03BE30)
 
-inline static constexpr unsigned int JDPPLGMNKIF_TypeDefinitionIndex = 59995;
+inline static constexpr unsigned int JDPPLGMNKIF_TypeDefinitionIndex = 61131;
 
 	class JDPPLGMNKIF
 	{

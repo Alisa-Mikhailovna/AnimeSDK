@@ -4,18 +4,18 @@
 class ELJIHLDPDDF;
 namespace System { class Object; }
 
-#define ELJIHLDPDDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5B8930)
-#define ELJIHLDPDDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5B8970)
-#define ELJIHLDPDDF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F5B8980)
+#define ELJIHLDPDDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20488870)
+#define ELJIHLDPDDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204888B0)
+#define ELJIHLDPDDF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x204888C0)
 
-inline static constexpr unsigned int ELJIHLDPDDF___c_TypeDefinitionIndex = 34710;
+inline static constexpr unsigned int ELJIHLDPDDF___c_TypeDefinitionIndex = 35468;
 
 	class ELJIHLDPDDF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4AE20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3AFA0);
 		}
 
 		static ::System::Void _cctor()

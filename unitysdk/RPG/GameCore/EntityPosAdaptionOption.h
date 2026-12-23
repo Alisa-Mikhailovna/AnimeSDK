@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityPosAdaptionOption_TypeDefinitionIndex = 24958;
+	inline static constexpr unsigned int EntityPosAdaptionOption_TypeDefinitionIndex = 25613;
 
 	enum class EntityPosAdaptionOption : ::System::UInt32
 	{

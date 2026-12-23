@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_EFFECTPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B71A0)
+#define RPGTOOLS_TIMELINE_EFFECTPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0xFD8D080)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int EffectParameter_TypeDefinitionIndex = 49463;
+	inline static constexpr unsigned int EffectParameter_TypeDefinitionIndex = 50324;
 
 	class EffectParameter : public ::System::Object
 	{

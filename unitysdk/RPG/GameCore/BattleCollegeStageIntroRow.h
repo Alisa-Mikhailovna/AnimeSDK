@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleCollegeStageIntroRow; }
 
-#define RPG_GAMECORE_BATTLECOLLEGESTAGEINTROROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6641E0)
-#define RPG_GAMECORE_BATTLECOLLEGESTAGEINTROROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E664020)
+#define RPG_GAMECORE_BATTLECOLLEGESTAGEINTROROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5126B0)
+#define RPG_GAMECORE_BATTLECOLLEGESTAGEINTROROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F5124F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleCollegeStageIntroRow_TypeDefinitionIndex = 12910;
+	inline static constexpr unsigned int BattleCollegeStageIntroRow_TypeDefinitionIndex = 13276;
 
 	class BattleCollegeStageIntroRow : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID Introduction; // 0x10
-		::System::UInt32 Index; // 0x20
-		::System::UInt32 StageIntroDescID; // 0x24
+		::System::UInt32 StageIntroDescID; // 0x20
+		::System::UInt32 Index; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BATTLECOLLEGESTAGEINTROROW_CTOR_OFFSET))(this);

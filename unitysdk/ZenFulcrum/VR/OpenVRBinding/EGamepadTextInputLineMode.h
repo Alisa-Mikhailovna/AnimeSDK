@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EGamepadTextInputLineMode_TypeDefinitionIndex = 40183;
+	inline static constexpr unsigned int EGamepadTextInputLineMode_TypeDefinitionIndex = 40842;
 
 	enum class EGamepadTextInputLineMode : ::System::Int32
 	{

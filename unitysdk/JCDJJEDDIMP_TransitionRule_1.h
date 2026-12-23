@@ -5,7 +5,7 @@ class JCDJJEDDIMP_IFlowState;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-inline static constexpr unsigned int JCDJJEDDIMP_TransitionRule_1_TypeDefinitionIndex = 66139;
+inline static constexpr unsigned int JCDJJEDDIMP_TransitionRule_1_TypeDefinitionIndex = 67327;
 
 	template <typename T>
 	class JCDJJEDDIMP_TransitionRule_1 : public ::System::Object

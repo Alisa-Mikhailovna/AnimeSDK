@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureTriggerTargetAbility; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CBMPNJHKPNN_CTOR_OFFSET UNITYSDK_OFFSET(0xCE18B20)
-#define CBMPNJHKPNN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE18B50)
+#define CBMPNJHKPNN_CTOR_OFFSET UNITYSDK_OFFSET(0xD7D1830)
+#define CBMPNJHKPNN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD7D1860)
 
-inline static constexpr unsigned int CBMPNJHKPNN_TypeDefinitionIndex = 59167;
+inline static constexpr unsigned int CBMPNJHKPNN_TypeDefinitionIndex = 60299;
 
 	class CBMPNJHKPNN
 	{

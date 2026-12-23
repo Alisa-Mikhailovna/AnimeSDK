@@ -4,18 +4,18 @@
 class GBDPDGAHPNK;
 namespace System { class Object; }
 
-#define GBDPDGAHPNK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F717330)
-#define GBDPDGAHPNK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F717370)
-#define GBDPDGAHPNK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F717380)
+#define GBDPDGAHPNK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205E8D90)
+#define GBDPDGAHPNK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205E8DD0)
+#define GBDPDGAHPNK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x205E8DE0)
 
-inline static constexpr unsigned int GBDPDGAHPNK___c_TypeDefinitionIndex = 27901;
+inline static constexpr unsigned int GBDPDGAHPNK___c_TypeDefinitionIndex = 28619;
 
 	class GBDPDGAHPNK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55470);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61B00);
 		}
 
 		static ::System::Void _cctor()

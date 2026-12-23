@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class IronTombNormalModeThresholdConfig; }
 
-#define RPG_GAMECORE_IRONTOMBNORMALMODETHRESHOLDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A0B30)
-#define RPG_GAMECORE_IRONTOMBNORMALMODETHRESHOLDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9A0910)
+#define RPG_GAMECORE_IRONTOMBNORMALMODETHRESHOLDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F87A4B0)
+#define RPG_GAMECORE_IRONTOMBNORMALMODETHRESHOLDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F87A290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IronTombNormalModeThresholdConfig_TypeDefinitionIndex = 23225;
+	inline static constexpr unsigned int IronTombNormalModeThresholdConfig_TypeDefinitionIndex = 23873;
 
 	class IronTombNormalModeThresholdConfig : public ::RPG::GameCore::JsonConfig
 	{

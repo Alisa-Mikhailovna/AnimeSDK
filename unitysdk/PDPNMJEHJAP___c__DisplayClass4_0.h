@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { class Promise; }
 
-#define PDPNMJEHJAP___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC929990)
-#define PDPNMJEHJAP___C__DISPLAYCLASS4_0___SHOWCHESSROGUENEWLEVELDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xC929AA0)
+#define PDPNMJEHJAP___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD178310)
+#define PDPNMJEHJAP___C__DISPLAYCLASS4_0___SHOWCHESSROGUENEWLEVELDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xD178420)
 
-inline static constexpr unsigned int PDPNMJEHJAP___c__DisplayClass4_0_TypeDefinitionIndex = 68909;
+inline static constexpr unsigned int PDPNMJEHJAP___c__DisplayClass4_0_TypeDefinitionIndex = 70110;
 
 	class PDPNMJEHJAP___c__DisplayClass4_0 : public ::System::Object
 	{

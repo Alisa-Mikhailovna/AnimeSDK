@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtMoveStopReason_TypeDefinitionIndex = 55199;
+	inline static constexpr unsigned int RtMoveStopReason_TypeDefinitionIndex = 56328;
 
 	enum class RtMoveStopReason : ::System::Int32
 	{

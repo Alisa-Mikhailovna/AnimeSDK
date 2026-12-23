@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK::Windows::OS { class AgeGateManager; }
 
-#define MIHOYO_SDK_WINDOWS_OS_AGEGATEMANAGER___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF93120)
-#define MIHOYO_SDK_WINDOWS_OS_AGEGATEMANAGER___C__DISPLAYCLASS40_0__TRYLOADTICKET_B__3_OFFSET UNITYSDK_OFFSET(0x1CF93A50)
+#define MIHOYO_SDK_WINDOWS_OS_AGEGATEMANAGER___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDB4200)
+#define MIHOYO_SDK_WINDOWS_OS_AGEGATEMANAGER___C__DISPLAYCLASS40_0__TRYLOADTICKET_B__3_OFFSET UNITYSDK_OFFSET(0x1DDB4B30)
 
 namespace MiHoYo::SDK::Windows::OS
 {
-	inline static constexpr unsigned int AgeGateManager___c__DisplayClass40_0_TypeDefinitionIndex = 8366;
+	inline static constexpr unsigned int AgeGateManager___c__DisplayClass40_0_TypeDefinitionIndex = 8415;
 
 	class AgeGateManager___c__DisplayClass40_0 : public ::System::Object
 	{

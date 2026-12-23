@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ForceMakeCharacterActionable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGAHPBDADIH_CTOR_OFFSET UNITYSDK_OFFSET(0xC47BD40)
-#define NGAHPBDADIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC47BD70)
+#define NGAHPBDADIH_CTOR_OFFSET UNITYSDK_OFFSET(0xCC227C0)
+#define NGAHPBDADIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC227F0)
 
-inline static constexpr unsigned int NGAHPBDADIH_TypeDefinitionIndex = 56250;
+inline static constexpr unsigned int NGAHPBDADIH_TypeDefinitionIndex = 57379;
 
 	class NGAHPBDADIH
 	{

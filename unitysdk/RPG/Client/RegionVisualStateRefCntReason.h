@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RegionVisualStateRefCntReason_TypeDefinitionIndex = 63596;
+	inline static constexpr unsigned int RegionVisualStateRefCntReason_TypeDefinitionIndex = 64773;
 
 	enum class RegionVisualStateRefCntReason : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int RewardFlyType_TypeDefinitionIndex = 77637;
+	inline static constexpr unsigned int RewardFlyType_TypeDefinitionIndex = 78881;
 
 	enum class RewardFlyType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define BJBKCMFCJMG_CTOR_OFFSET UNITYSDK_OFFSET(0xBE59C20)
-#define BJBKCMFCJMG_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xBE59B20)
+#define BJBKCMFCJMG_CTOR_OFFSET UNITYSDK_OFFSET(0xC571160)
+#define BJBKCMFCJMG_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xC571060)
 
-inline static constexpr unsigned int BJBKCMFCJMG_TypeDefinitionIndex = 81974;
+inline static constexpr unsigned int BJBKCMFCJMG_TypeDefinitionIndex = 83885;
 
 	class BJBKCMFCJMG : public ::System::Object
 	{

@@ -5,23 +5,23 @@ namespace RPG::Client { class GridFightRole; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define NDIAIOGCDEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3D31E0)
-#define NDIAIOGCDEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC3D3220)
-#define NDIAIOGCDEL___C___CHECKACTIVE_B__1_0_OFFSET UNITYSDK_OFFSET(0xC3D3230)
+#define NDIAIOGCDEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBC2EA0)
+#define NDIAIOGCDEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC2EE0)
+#define NDIAIOGCDEL___C___CHECKACTIVE_B__1_0_OFFSET UNITYSDK_OFFSET(0xCBC2EF0)
 
-inline static constexpr unsigned int NDIAIOGCDEL___c_TypeDefinitionIndex = 67404;
+inline static constexpr unsigned int NDIAIOGCDEL___c_TypeDefinitionIndex = 68596;
 
 	class NDIAIOGCDEL___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x265D0);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28120);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x265D8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28128);
 		}
 
 		static ::System::Void _cctor()

@@ -5,18 +5,18 @@ namespace RPG::Client { class ShowAttackTimeParam; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Text; }
 
-#define FLLAGHIOFMD_CTOR_OFFSET UNITYSDK_OFFSET(0x167AD500)
-#define FLLAGHIOFMD_KGJAMKFPOAB_OFFSET UNITYSDK_OFFSET(0x167AD4B0)
-#define FLLAGHIOFMD_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x167AD3C0)
-#define FLLAGHIOFMD__ONBIND_OFFSET UNITYSDK_OFFSET(0x167AD290)
+#define FLLAGHIOFMD_CTOR_OFFSET UNITYSDK_OFFSET(0x172A03E0)
+#define FLLAGHIOFMD_KGJAMKFPOAB_OFFSET UNITYSDK_OFFSET(0x172A0390)
+#define FLLAGHIOFMD_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x172A02A0)
+#define FLLAGHIOFMD__ONBIND_OFFSET UNITYSDK_OFFSET(0x172A0170)
 
-inline static constexpr unsigned int FLLAGHIOFMD_TypeDefinitionIndex = 73211;
+inline static constexpr unsigned int FLLAGHIOFMD_TypeDefinitionIndex = 74422;
 
 	class FLLAGHIOFMD : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Text* GEPFFDDHPAI; // 0x60
-		::UnityEngine::UI::Image* LPMHMLOGPPN; // 0x68
+		::UnityEngine::UI::Text* GEPFFDDHPAI; // 0x68
+		::UnityEngine::UI::Image* LPMHMLOGPPN; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FLLAGHIOFMD_CTOR_OFFSET))(this);

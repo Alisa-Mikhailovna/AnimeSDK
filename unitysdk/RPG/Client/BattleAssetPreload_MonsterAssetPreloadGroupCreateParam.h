@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/BattleAssetPreload_AssetPreloadGroupCreateParam.h"
 
-#define RPG_CLIENT_BATTLEASSETPRELOAD_MONSTERASSETPRELOADGROUPCREATEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xD15ADD0)
+#define RPG_CLIENT_BATTLEASSETPRELOAD_MONSTERASSETPRELOADGROUPCREATEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xDA0F9D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleAssetPreload_MonsterAssetPreloadGroupCreateParam_TypeDefinitionIndex = 60929;
+	inline static constexpr unsigned int BattleAssetPreload_MonsterAssetPreloadGroupCreateParam_TypeDefinitionIndex = 62066;
 
 	class BattleAssetPreload_MonsterAssetPreloadGroupCreateParam : public ::RPG::Client::BattleAssetPreload_AssetPreloadGroupCreateParam
 	{

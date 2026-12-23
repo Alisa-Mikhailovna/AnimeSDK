@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define NEEIEEMHECI_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E4910)
+#define NEEIEEMHECI_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD6DA0)
 
-inline static constexpr unsigned int NEEIEEMHECI_TypeDefinitionIndex = 56706;
+inline static constexpr unsigned int NEEIEEMHECI_TypeDefinitionIndex = 57835;
 
 	class NEEIEEMHECI : public ::System::Object
 	{

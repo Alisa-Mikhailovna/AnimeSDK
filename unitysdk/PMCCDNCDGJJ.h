@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class VCameraConfigChange; }
 
-#define PMCCDNCDGJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCC44980)
+#define PMCCDNCDGJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD46F740)
 
-inline static constexpr unsigned int PMCCDNCDGJJ_TypeDefinitionIndex = 71520;
+inline static constexpr unsigned int PMCCDNCDGJJ_TypeDefinitionIndex = 72726;
 
 	class PMCCDNCDGJJ : public ::System::Object
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityActiveConfigRow; }
 namespace RPG::GameCore { class DisplayItemConfig; }
 
-#define RPG_GAMECORE_ACTIVITYACTIVECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E55BC70)
-#define RPG_GAMECORE_ACTIVITYACTIVECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E55B9F0)
+#define RPG_GAMECORE_ACTIVITYACTIVECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3F6680)
+#define RPG_GAMECORE_ACTIVITYACTIVECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3F6400)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityActiveConfigRow_TypeDefinitionIndex = 10911;
+	inline static constexpr unsigned int ActivityActiveConfigRow_TypeDefinitionIndex = 11203;
 
 	class ActivityActiveConfigRow : public ::System::Object
 	{
@@ -18,10 +18,10 @@ namespace RPG::GameCore
 		::Il2CppArray<::System::UInt32>* BenefitIDList; // 0x10
 		::Il2CppArray<::RPG::GameCore::DisplayItemConfig*>* GiftShowList; // 0x18
 		::System::UInt32 ActiveItemID; // 0x20
-		::System::UInt32 ItemLimit; // 0x24
-		::System::UInt32 ID; // 0x28
+		::System::UInt32 ID; // 0x24
+		::System::UInt32 ActivityModuleID; // 0x28
 		::System::UInt32 PowerConsume; // 0x2C
-		::System::UInt32 ActivityModuleID; // 0x30
+		::System::UInt32 ItemLimit; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYACTIVECONFIGROW_CTOR_OFFSET))(this);

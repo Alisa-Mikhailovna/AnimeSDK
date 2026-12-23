@@ -5,23 +5,23 @@ class HKAJMEMCBLC;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define AALFFOGEHMJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB7305E0)
-#define AALFFOGEHMJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB730620)
-#define AALFFOGEHMJ___C___ONCARDUNLOCKSYNC_B__3_2_OFFSET UNITYSDK_OFFSET(0xB730630)
+#define AALFFOGEHMJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA7A400)
+#define AALFFOGEHMJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBA7A440)
+#define AALFFOGEHMJ___C___ONCARDUNLOCKSYNC_B__3_2_OFFSET UNITYSDK_OFFSET(0xBA7A450)
 
-inline static constexpr unsigned int AALFFOGEHMJ___c_TypeDefinitionIndex = 83858;
+inline static constexpr unsigned int AALFFOGEHMJ___c_TypeDefinitionIndex = 85785;
 
 	class AALFFOGEHMJ___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36840);
-		}
-
 		static ::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>** StaticGet___9__3_2()
 		{
-			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36848);
+			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14A10);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14A18);
 		}
 
 		static ::System::Void _cctor()

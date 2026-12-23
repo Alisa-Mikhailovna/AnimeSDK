@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FormationMoveResume; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EAOPCGANEOG_CTOR_OFFSET UNITYSDK_OFFSET(0x13A95590)
-#define EAOPCGANEOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13A955C0)
+#define EAOPCGANEOG_CTOR_OFFSET UNITYSDK_OFFSET(0x14B1D110)
+#define EAOPCGANEOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B1D140)
 
-inline static constexpr unsigned int EAOPCGANEOG_TypeDefinitionIndex = 59371;
+inline static constexpr unsigned int EAOPCGANEOG_TypeDefinitionIndex = 60505;
 
 	class EAOPCGANEOG
 	{

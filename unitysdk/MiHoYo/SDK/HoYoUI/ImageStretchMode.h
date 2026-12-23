@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::HoYoUI
 {
-	inline static constexpr unsigned int ImageStretchMode_TypeDefinitionIndex = 47749;
+	inline static constexpr unsigned int ImageStretchMode_TypeDefinitionIndex = 48592;
 
 	enum class ImageStretchMode : ::System::Int32
 	{

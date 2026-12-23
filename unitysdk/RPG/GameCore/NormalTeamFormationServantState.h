@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NormalTeamFormationServantState_TypeDefinitionIndex = 25141;
+	inline static constexpr unsigned int NormalTeamFormationServantState_TypeDefinitionIndex = 25798;
 
 	enum class NormalTeamFormationServantState : ::System::Int32
 	{

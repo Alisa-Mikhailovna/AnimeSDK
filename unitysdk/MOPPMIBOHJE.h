@@ -4,10 +4,10 @@
 class HBFNLNPLILA;
 namespace RPG::GameCore { class GameWorld; }
 
-#define MOPPMIBOHJE_KCPOCEODDCN_1_OFFSET UNITYSDK_OFFSET(0xC2F66D0)
-#define MOPPMIBOHJE_KDKAGPALKBM_OFFSET UNITYSDK_OFFSET(0xC2F6640)
+#define MOPPMIBOHJE_KCPOCEODDCN_1_OFFSET UNITYSDK_OFFSET(0xCA94520)
+#define MOPPMIBOHJE_KDKAGPALKBM_OFFSET UNITYSDK_OFFSET(0xCA94490)
 
-inline static constexpr unsigned int MOPPMIBOHJE_TypeDefinitionIndex = 75364;
+inline static constexpr unsigned int MOPPMIBOHJE_TypeDefinitionIndex = 76598;
 
 	class MOPPMIBOHJE : public ::System::Object
 	{

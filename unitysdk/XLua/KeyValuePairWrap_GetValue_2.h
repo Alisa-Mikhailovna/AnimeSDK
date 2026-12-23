@@ -4,7 +4,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int KeyValuePairWrap_GetValue_2_TypeDefinitionIndex = 51275;
+	inline static constexpr unsigned int KeyValuePairWrap_GetValue_2_TypeDefinitionIndex = 52354;
 
 	template <typename T1, typename T2>
 	class KeyValuePairWrap_GetValue_2 : public ::XLua::OverloadMethodWrap

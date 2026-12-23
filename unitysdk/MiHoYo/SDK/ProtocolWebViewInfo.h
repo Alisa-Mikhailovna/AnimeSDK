@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolWebViewInfo_TypeDefinitionIndex = 7602;
+	inline static constexpr unsigned int ProtocolWebViewInfo_TypeDefinitionIndex = 7617;
 
 	class ProtocolWebViewInfo : public ::System::Object
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_PAGELISTDOTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C0E30)
-#define RPG_CLIENT_PAGELISTDOTITEM_SETSELECTED_OFFSET UNITYSDK_OFFSET(0xE4C0C70)
+#define RPG_CLIENT_PAGELISTDOTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEE77C10)
+#define RPG_CLIENT_PAGELISTDOTITEM_SETSELECTED_OFFSET UNITYSDK_OFFSET(0xEE77A50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PageListDotItem_TypeDefinitionIndex = 74701;
+	inline static constexpr unsigned int PageListDotItem_TypeDefinitionIndex = 75915;
 
 	class PageListDotItem : public ::UnityEngine::MonoBehaviour
 	{

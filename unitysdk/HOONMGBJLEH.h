@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapCreatedBattleEvent; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOONMGBJLEH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D623C0)
-#define HOONMGBJLEH_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x16D623E0)
+#define HOONMGBJLEH_CTOR_OFFSET UNITYSDK_OFFSET(0x178A4AB0)
+#define HOONMGBJLEH_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x178A4AD0)
 
-inline static constexpr unsigned int HOONMGBJLEH_TypeDefinitionIndex = 60509;
+inline static constexpr unsigned int HOONMGBJLEH_TypeDefinitionIndex = 61645;
 
 	class HOONMGBJLEH
 	{

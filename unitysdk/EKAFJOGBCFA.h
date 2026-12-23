@@ -5,19 +5,19 @@ namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TrackAsset; }
 
-#define EKAFJOGBCFA_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16442590)
-#define EKAFJOGBCFA_CTOR_OFFSET UNITYSDK_OFFSET(0x16442580)
+#define EKAFJOGBCFA_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16F01CB0)
+#define EKAFJOGBCFA_CTOR_OFFSET UNITYSDK_OFFSET(0x16F01CA0)
 
-inline static constexpr unsigned int EKAFJOGBCFA_TypeDefinitionIndex = 49542;
+inline static constexpr unsigned int EKAFJOGBCFA_TypeDefinitionIndex = 50403;
 
 	class EKAFJOGBCFA : public ::System::Object
 	{
 	public:
-		::System::String* NLCHJCDAKCB; // 0x10
-		::UnityEngine::Timeline::TrackAsset* CIBMFKKGFGN; // 0x18
-		::UnityEngine::GameObject* CGMNHAEFLEP; // 0x20
-		::UnityEngine::GameObject* BNOMDLCNPMN; // 0x28
-		::System::String* KNAPCKONKFE; // 0x30
+		::UnityEngine::Timeline::TrackAsset* CIBMFKKGFGN; // 0x10
+		::UnityEngine::GameObject* BNOMDLCNPMN; // 0x18
+		::System::String* KNAPCKONKFE; // 0x20
+		::System::String* NLCHJCDAKCB; // 0x28
+		::UnityEngine::GameObject* CGMNHAEFLEP; // 0x30
 		::System::Void _ctor(::System::String* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + EKAFJOGBCFA_CTOR_OFFSET))(this, a1);

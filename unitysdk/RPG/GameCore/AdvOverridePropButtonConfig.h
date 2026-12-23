@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvOverridePropButtonConfig; }
 namespace RPG::GameCore { class PropButtonConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVOVERRIDEPROPBUTTONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B92F0)
-#define RPG_GAMECORE_ADVOVERRIDEPROPBUTTONCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5B9300)
-#define RPG_GAMECORE_ADVOVERRIDEPROPBUTTONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5B92C0)
+#define RPG_GAMECORE_ADVOVERRIDEPROPBUTTONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F464DD0)
+#define RPG_GAMECORE_ADVOVERRIDEPROPBUTTONCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F464DE0)
+#define RPG_GAMECORE_ADVOVERRIDEPROPBUTTONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F464DA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvOverridePropButtonConfig_TypeDefinitionIndex = 20877;
+	inline static constexpr unsigned int AdvOverridePropButtonConfig_TypeDefinitionIndex = 21524;
 
 	class AdvOverridePropButtonConfig : public ::RPG::GameCore::TaskConfig
 	{

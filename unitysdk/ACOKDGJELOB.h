@@ -5,20 +5,20 @@
 #include "unitysdk/UnityEngine/Vector2Int.h"
 class MKADHMMGGNA;
 
-#define ACOKDGJELOB_CTOR_OFFSET UNITYSDK_OFFSET(0xB790EC0)
-#define ACOKDGJELOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB790D80)
-#define ACOKDGJELOB_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xB790E00)
+#define ACOKDGJELOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBADC8A0)
+#define ACOKDGJELOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBADC760)
+#define ACOKDGJELOB_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xBADC7E0)
 
-inline static constexpr unsigned int ACOKDGJELOB_TypeDefinitionIndex = 81286;
+inline static constexpr unsigned int ACOKDGJELOB_TypeDefinitionIndex = 83191;
 
 	class ACOKDGJELOB : public ::System::Object
 	{
 	public:
 		::MKADHMMGGNA* MIOJKIMPHLL; // 0x10
-		::UnityEngine::Vector2Int BBFOLEOPPPL; // 0x18
-		::UnityEngine::Vector2Int ANDBJNJOHDD; // 0x20
-		::System::Int32 DDKCJIPLMFO; // 0x28
-		::RPG::Client::Prop::DestroyRootPuzzleBlockType CFGEJHAOKED; // 0x2C
+		::RPG::Client::Prop::DestroyRootPuzzleBlockType CFGEJHAOKED; // 0x18
+		::UnityEngine::Vector2Int BBFOLEOPPPL; // 0x1C
+		::System::Int32 DDKCJIPLMFO; // 0x24
+		::UnityEngine::Vector2Int ANDBJNJOHDD; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ACOKDGJELOB_CTOR_OFFSET))(this);

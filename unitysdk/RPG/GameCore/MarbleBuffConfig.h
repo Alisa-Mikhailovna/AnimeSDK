@@ -10,12 +10,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleBuffConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MARBLEBUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA524A0)
-#define RPG_GAMECORE_MARBLEBUFFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA52080)
+#define RPG_GAMECORE_MARBLEBUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8FC900)
+#define RPG_GAMECORE_MARBLEBUFFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8FC4E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleBuffConfig_TypeDefinitionIndex = 17071;
+	inline static constexpr unsigned int MarbleBuffConfig_TypeDefinitionIndex = 17686;
 
 	class MarbleBuffConfig : public ::RPG::GameCore::JsonConfig
 	{

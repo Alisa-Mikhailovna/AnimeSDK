@@ -6,43 +6,43 @@ class APAMFCKFHLL;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE0195F0)
-#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE019630)
-#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C__SYNCARENASTATISTICS_B__19_0_OFFSET UNITYSDK_OFFSET(0xE019680)
-#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C__SYNCARENASTATISTICS_B__19_1_OFFSET UNITYSDK_OFFSET(0xE0196A0)
-#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C__SYNCSOLOSTATISTICS_B__18_0_OFFSET UNITYSDK_OFFSET(0xE019640)
-#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C__SYNCSOLOSTATISTICS_B__18_1_OFFSET UNITYSDK_OFFSET(0xE019660)
+#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9DA9F0)
+#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9DAA30)
+#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C__SYNCARENASTATISTICS_B__19_0_OFFSET UNITYSDK_OFFSET(0xE9DAA80)
+#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C__SYNCARENASTATISTICS_B__19_1_OFFSET UNITYSDK_OFFSET(0xE9DAAA0)
+#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C__SYNCSOLOSTATISTICS_B__18_0_OFFSET UNITYSDK_OFFSET(0xE9DAA40)
+#define RPG_CLIENT_MATCHTHREEV2PLAYERPVPCAREER___C__SYNCSOLOSTATISTICS_B__18_1_OFFSET UNITYSDK_OFFSET(0xE9DAA60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeV2PlayerPvpCareer___c_TypeDefinitionIndex = 67945;
+	inline static constexpr unsigned int MatchThreeV2PlayerPvpCareer___c_TypeDefinitionIndex = 69137;
 
 	class MatchThreeV2PlayerPvpCareer___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::APAMFCKFHLL*, ::JHGPKBIJHDE>** StaticGet___9__19_0()
-		{
-			return (::System::Func_2<::APAMFCKFHLL*, ::JHGPKBIJHDE>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D210);
-		}
-
 		static ::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>** StaticGet___9__19_1()
 		{
-			return (::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D218);
+			return (::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x58DC0);
 		}
 
 		static ::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>** StaticGet___9__18_1()
 		{
-			return (::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D220);
-		}
-
-		static ::System::Func_2<::APAMFCKFHLL*, ::JHGPKBIJHDE>** StaticGet___9__18_0()
-		{
-			return (::System::Func_2<::APAMFCKFHLL*, ::JHGPKBIJHDE>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D228);
+			return (::System::Func_2<::APAMFCKFHLL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x58DC8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D230);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x58DD0);
+		}
+
+		static ::System::Func_2<::APAMFCKFHLL*, ::JHGPKBIJHDE>** StaticGet___9__18_0()
+		{
+			return (::System::Func_2<::APAMFCKFHLL*, ::JHGPKBIJHDE>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x58DD8);
+		}
+
+		static ::System::Func_2<::APAMFCKFHLL*, ::JHGPKBIJHDE>** StaticGet___9__19_0()
+		{
+			return (::System::Func_2<::APAMFCKFHLL*, ::JHGPKBIJHDE>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x58DE0);
 		}
 
 		static ::System::Void _cctor()

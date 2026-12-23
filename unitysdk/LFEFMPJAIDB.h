@@ -7,12 +7,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LFEFMPJAIDB_CTOR_OFFSET UNITYSDK_OFFSET(0xBEFE000)
-#define LFEFMPJAIDB_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBEFE2C0)
-#define LFEFMPJAIDB_FILTER_OFFSET UNITYSDK_OFFSET(0xBEFE270)
-#define LFEFMPJAIDB_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xBEFE060)
+#define LFEFMPJAIDB_CTOR_OFFSET UNITYSDK_OFFSET(0xC64DE90)
+#define LFEFMPJAIDB_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC64E150)
+#define LFEFMPJAIDB_FILTER_OFFSET UNITYSDK_OFFSET(0xC64E100)
+#define LFEFMPJAIDB_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC64DEF0)
 
-inline static constexpr unsigned int LFEFMPJAIDB_TypeDefinitionIndex = 79981;
+inline static constexpr unsigned int LFEFMPJAIDB_TypeDefinitionIndex = 81562;
 
 	class LFEFMPJAIDB
 	{

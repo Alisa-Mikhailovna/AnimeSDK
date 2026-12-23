@@ -5,18 +5,18 @@ class DPOAHFJILKN;
 class IJEFCGNGHBD;
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define MFFOAHKGEGD_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A6B20)
-#define MFFOAHKGEGD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1A6B90)
-#define MFFOAHKGEGD_GET_ICON_OFFSET UNITYSDK_OFFSET(0xC1A6B00)
-#define MFFOAHKGEGD_GET_LACKEQUIP_OFFSET UNITYSDK_OFFSET(0xC1A6B10)
+#define MFFOAHKGEGD_CTOR_OFFSET UNITYSDK_OFFSET(0xC9296D0)
+#define MFFOAHKGEGD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC929740)
+#define MFFOAHKGEGD_GET_ICON_OFFSET UNITYSDK_OFFSET(0xC9296B0)
+#define MFFOAHKGEGD_GET_LACKEQUIP_OFFSET UNITYSDK_OFFSET(0xC9296C0)
 
-inline static constexpr unsigned int MFFOAHKGEGD_TypeDefinitionIndex = 84203;
+inline static constexpr unsigned int MFFOAHKGEGD_TypeDefinitionIndex = 86876;
 
 	class MFFOAHKGEGD : public ::System::Object
 	{
 	public:
-		::DPOAHFJILKN* _LackEquip_k__BackingField; // 0x10
-		::IJEFCGNGHBD* _Icon_k__BackingField; // 0x18
+		::IJEFCGNGHBD* _Icon_k__BackingField; // 0x10
+		::DPOAHFJILKN* _LackEquip_k__BackingField; // 0x18
 		::System::Void _ctor(::RPG::AvatarSystem::IAvatar* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::AvatarSystem::IAvatar*))((::PBYTE)hIl2Cpp + MFFOAHKGEGD_CTOR_OFFSET))(this, a1);

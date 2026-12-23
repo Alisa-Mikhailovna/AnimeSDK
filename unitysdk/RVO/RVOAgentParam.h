@@ -4,7 +4,7 @@
 
 namespace RVO
 {
-	inline static constexpr unsigned int RVOAgentParam_TypeDefinitionIndex = 47064;
+	inline static constexpr unsigned int RVOAgentParam_TypeDefinitionIndex = 47893;
 
 	struct alignas(4) RVOAgentParam
 	{

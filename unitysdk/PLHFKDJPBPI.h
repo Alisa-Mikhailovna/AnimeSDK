@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class CheckAvatarSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PLHFKDJPBPI_CTOR_OFFSET UNITYSDK_OFFSET(0xCC353C0)
-#define PLHFKDJPBPI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC353D0)
-#define PLHFKDJPBPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC35410)
-#define PLHFKDJPBPI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC35460)
-#define PLHFKDJPBPI_TICK_OFFSET UNITYSDK_OFFSET(0xCC354B0)
+#define PLHFKDJPBPI_CTOR_OFFSET UNITYSDK_OFFSET(0xD45D970)
+#define PLHFKDJPBPI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD45D980)
+#define PLHFKDJPBPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD45D9C0)
+#define PLHFKDJPBPI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD45DA10)
+#define PLHFKDJPBPI_TICK_OFFSET UNITYSDK_OFFSET(0xD45DA60)
 
-inline static constexpr unsigned int PLHFKDJPBPI_TypeDefinitionIndex = 59253;
+inline static constexpr unsigned int PLHFKDJPBPI_TypeDefinitionIndex = 60385;
 
 	class PLHFKDJPBPI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::CheckAvatarSkill* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::CheckAvatarSkill* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CheckAvatarSkill* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::CheckAvatarSkill*))((::PBYTE)hIl2Cpp + PLHFKDJPBPI_CTOR_OFFSET))(this, a1, a2);

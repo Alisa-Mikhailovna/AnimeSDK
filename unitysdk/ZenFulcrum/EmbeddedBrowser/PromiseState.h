@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int PromiseState_TypeDefinitionIndex = 40445;
+	inline static constexpr unsigned int PromiseState_TypeDefinitionIndex = 41104;
 
 	enum class PromiseState : ::System::Int32
 	{

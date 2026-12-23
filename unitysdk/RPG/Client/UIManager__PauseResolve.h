@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIManager__PauseResolve_TypeDefinitionIndex = 75192;
+	inline static constexpr unsigned int UIManager__PauseResolve_TypeDefinitionIndex = 76424;
 
 	enum class UIManager__PauseResolve : ::System::Int32
 	{

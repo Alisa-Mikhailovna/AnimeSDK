@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightEquipTrackQuickCraftParam; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__DISPLAYCLASS42_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDAEF9A0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__DISPLAYCLASS42_1___UPDATEQUICKDRESSANDCRAFTPARAMS_B__1_OFFSET UNITYSDK_OFFSET(0xDAEF9B0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__DISPLAYCLASS42_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE478F30)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__DISPLAYCLASS42_1___UPDATEQUICKDRESSANDCRAFTPARAMS_B__1_OFFSET UNITYSDK_OFFSET(0xE479F00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipTrackData___c__DisplayClass42_1_TypeDefinitionIndex = 67106;
+	inline static constexpr unsigned int GridFightEquipTrackData___c__DisplayClass42_1_TypeDefinitionIndex = 68298;
 
-	template <typename T>
 	class GridFightEquipTrackData___c__DisplayClass42_1 : public ::System::Object
 	{
 	public:

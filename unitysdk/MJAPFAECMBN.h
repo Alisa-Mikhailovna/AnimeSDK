@@ -4,18 +4,18 @@
 class MJAPFAECMBN_VirtualCameraConfig;
 namespace Cinemachine { class CinemachineVirtualCamera; }
 
-#define MJAPFAECMBN_BKJEHMFHBEH_OFFSET UNITYSDK_OFFSET(0xC218D60)
-#define MJAPFAECMBN_CTOR_OFFSET UNITYSDK_OFFSET(0xC218E00)
-#define MJAPFAECMBN_KGNOLLBFAAH_OFFSET UNITYSDK_OFFSET(0xC218610)
-#define MJAPFAECMBN_LGJGKIBHGAN_OFFSET UNITYSDK_OFFSET(0xC218AB0)
+#define MJAPFAECMBN_BKJEHMFHBEH_OFFSET UNITYSDK_OFFSET(0xC9A7250)
+#define MJAPFAECMBN_CTOR_OFFSET UNITYSDK_OFFSET(0xC9A72F0)
+#define MJAPFAECMBN_KGNOLLBFAAH_OFFSET UNITYSDK_OFFSET(0xC9A6B00)
+#define MJAPFAECMBN_LGJGKIBHGAN_OFFSET UNITYSDK_OFFSET(0xC9A6FA0)
 
-inline static constexpr unsigned int MJAPFAECMBN_TypeDefinitionIndex = 81210;
+inline static constexpr unsigned int MJAPFAECMBN_TypeDefinitionIndex = 83115;
 
 	class MJAPFAECMBN : public ::System::Object
 	{
 	public:
-		::Cinemachine::CinemachineVirtualCamera* GLKOKAONKDI; // 0x10
-		::MJAPFAECMBN_VirtualCameraConfig* LMAGNOACOGP; // 0x18
+		::MJAPFAECMBN_VirtualCameraConfig* LMAGNOACOGP; // 0x10
+		::Cinemachine::CinemachineVirtualCamera* GLKOKAONKDI; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MJAPFAECMBN_CTOR_OFFSET))(this);

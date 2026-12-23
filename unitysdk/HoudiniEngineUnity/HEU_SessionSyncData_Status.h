@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_SessionSyncData_Status_TypeDefinitionIndex = 41566;
+	inline static constexpr unsigned int HEU_SessionSyncData_Status_TypeDefinitionIndex = 42224;
 
 	enum class HEU_SessionSyncData_Status : ::System::Int32
 	{

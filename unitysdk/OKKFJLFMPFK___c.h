@@ -6,29 +6,29 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define OKKFJLFMPFK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC7E21F0)
-#define OKKFJLFMPFK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E2230)
-#define OKKFJLFMPFK___C___CUTSCENEAUDIOBEGIN_B__30_0_OFFSET UNITYSDK_OFFSET(0xC7E2240)
-#define OKKFJLFMPFK___C___INITCUTSCENEINFO_B__51_0_OFFSET UNITYSDK_OFFSET(0xC7E2250)
+#define OKKFJLFMPFK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCFDBD60)
+#define OKKFJLFMPFK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCFDBDA0)
+#define OKKFJLFMPFK___C___CUTSCENEAUDIOBEGIN_B__30_0_OFFSET UNITYSDK_OFFSET(0xCFDBDB0)
+#define OKKFJLFMPFK___C___INITCUTSCENEINFO_B__51_0_OFFSET UNITYSDK_OFFSET(0xCFDBDC0)
 
-inline static constexpr unsigned int OKKFJLFMPFK___c_TypeDefinitionIndex = 57584;
+inline static constexpr unsigned int OKKFJLFMPFK___c_TypeDefinitionIndex = 58715;
 
 	class OKKFJLFMPFK___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56260);
-		}
-
 		static ::System::Comparison_1<::RPG::GameCore::CutSceneSFXItem*>** StaticGet___9__51_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::CutSceneSFXItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56268);
+			return (::System::Comparison_1<::RPG::GameCore::CutSceneSFXItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6BA20);
 		}
 
 		static ::System::Action_1<::System::UInt32>** StaticGet___9__30_0()
 		{
-			return (::System::Action_1<::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56270);
+			return (::System::Action_1<::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6BA28);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6BA30);
 		}
 
 		static ::System::Void _cctor()

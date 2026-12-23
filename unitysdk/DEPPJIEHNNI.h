@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DEPPJIEHNNI_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1DEDFDB0)
+#define DEPPJIEHNNI_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1ED57380)
 
-inline static constexpr unsigned int DEPPJIEHNNI_TypeDefinitionIndex = 10704;
+inline static constexpr unsigned int DEPPJIEHNNI_TypeDefinitionIndex = 10995;
 
 	class DEPPJIEHNNI : public ::System::Object
 	{

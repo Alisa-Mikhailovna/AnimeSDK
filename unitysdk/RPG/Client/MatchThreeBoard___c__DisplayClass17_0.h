@@ -4,18 +4,18 @@
 namespace RPG::Client { class MatchThreeBoard; }
 namespace RPG::Client { class MatchThreeTimedEffect; }
 
-#define RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDFD6590)
-#define RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS17_0__DOPLAYREFRESHEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDFE0E00)
+#define RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE997A70)
+#define RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS17_0__DOPLAYREFRESHEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE9A2780)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeBoard___c__DisplayClass17_0_TypeDefinitionIndex = 67836;
+	inline static constexpr unsigned int MatchThreeBoard___c__DisplayClass17_0_TypeDefinitionIndex = 69028;
 
 	class MatchThreeBoard___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::MatchThreeBoard* __4__this; // 0x10
-		::RPG::Client::MatchThreeTimedEffect* effect; // 0x18
+		::RPG::Client::MatchThreeTimedEffect* effect; // 0x10
+		::RPG::Client::MatchThreeBoard* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MATCHTHREEBOARD___C__DISPLAYCLASS17_0_CTOR_OFFSET))(this);

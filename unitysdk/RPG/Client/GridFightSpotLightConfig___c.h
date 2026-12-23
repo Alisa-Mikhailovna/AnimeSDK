@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightSpotlightTagConfig; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTCONFIG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC81DA0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTCONFIG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC81DE0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTCONFIG___C___CTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xDC81DF0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTCONFIG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6224E0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTCONFIG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE622520)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTCONFIG___C___CTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0xE622530)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightConfig___c_TypeDefinitionIndex = 66960;
+	inline static constexpr unsigned int GridFightSpotLightConfig___c_TypeDefinitionIndex = 68153;
 
 	class GridFightSpotLightConfig___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightSpotlightTagConfig*>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightSpotlightTagConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE5B0);
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightSpotlightTagConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D110);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE5B8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D118);
 		}
 
 		static ::System::Void _cctor()

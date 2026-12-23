@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelAudienceInfo; }
 namespace RPG::GameCore { class LevelAudienceMemberInfo; }
 
-#define RPG_GAMECORE_LEVELAUDIENCEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E87B0)
-#define RPG_GAMECORE_LEVELAUDIENCEINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1E9E87C0)
-#define RPG_GAMECORE_LEVELAUDIENCEINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9E8760)
+#define RPG_GAMECORE_LEVELAUDIENCEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F892460)
+#define RPG_GAMECORE_LEVELAUDIENCEINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F892470)
+#define RPG_GAMECORE_LEVELAUDIENCEINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F892410)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelAudienceInfo_TypeDefinitionIndex = 17496;
+	inline static constexpr unsigned int LevelAudienceInfo_TypeDefinitionIndex = 18115;
 
 	class LevelAudienceInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

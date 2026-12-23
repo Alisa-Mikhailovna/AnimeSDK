@@ -4,10 +4,10 @@ class NOEBJBDLNGN;
 namespace RPG::GameCore { class ST_ByHasAbnormalState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NMFACIJFNPI_CTOR_OFFSET UNITYSDK_OFFSET(0xC56A780)
-#define NMFACIJFNPI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC56A840)
+#define NMFACIJFNPI_CTOR_OFFSET UNITYSDK_OFFSET(0xCD1E7E0)
+#define NMFACIJFNPI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCD1E8A0)
 
-inline static constexpr unsigned int NMFACIJFNPI_TypeDefinitionIndex = 53298;
+inline static constexpr unsigned int NMFACIJFNPI_TypeDefinitionIndex = 54411;
 
 	class NMFACIJFNPI
 	{

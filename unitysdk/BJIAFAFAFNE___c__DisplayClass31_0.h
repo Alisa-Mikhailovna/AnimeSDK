@@ -9,26 +9,26 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define BJIAFAFAFNE___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0EF900)
-#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__0_OFFSET UNITYSDK_OFFSET(0xC0EFB20)
-#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__1_OFFSET UNITYSDK_OFFSET(0xC0EFC80)
-#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__2_OFFSET UNITYSDK_OFFSET(0xC0EFCE0)
-#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__3_OFFSET UNITYSDK_OFFSET(0xC0EFD00)
-#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__4_OFFSET UNITYSDK_OFFSET(0xC0EFC40)
-#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__5_OFFSET UNITYSDK_OFFSET(0xC0EFC60)
+#define BJIAFAFAFNE___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC8009A0)
+#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__0_OFFSET UNITYSDK_OFFSET(0xC800BC0)
+#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__1_OFFSET UNITYSDK_OFFSET(0xC800D20)
+#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__2_OFFSET UNITYSDK_OFFSET(0xC800D80)
+#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__3_OFFSET UNITYSDK_OFFSET(0xC800DA0)
+#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__4_OFFSET UNITYSDK_OFFSET(0xC800CE0)
+#define BJIAFAFAFNE___C__DISPLAYCLASS31_0___ASYNCSWITCHSECTIONUI_B__5_OFFSET UNITYSDK_OFFSET(0xC800D00)
 
-inline static constexpr unsigned int BJIAFAFAFNE___c__DisplayClass31_0_TypeDefinitionIndex = 78790;
+inline static constexpr unsigned int BJIAFAFAFNE___c__DisplayClass31_0_TypeDefinitionIndex = 80035;
 
 	class BJIAFAFAFNE___c__DisplayClass31_0 : public ::System::Object
 	{
 	public:
-		::System::Action* __9__4; // 0x10
-		::RPG::Client::LuaUIGameFlowContext* lastUIContext; // 0x18
+		::System::Action_1<::System::Exception*>* __9__5; // 0x10
+		::RPG::Client::Promises::Promise* result; // 0x18
 		::RPG::Client::LuaUIGameFlowContext* nextUIContext; // 0x20
-		::System::String* uiName; // 0x28
-		::Il2CppArray<::System::Object*>* args; // 0x30
-		::RPG::Client::Promises::Promise* result; // 0x38
-		::System::Action_1<::System::Exception*>* __9__5; // 0x40
+		::Il2CppArray<::System::Object*>* args; // 0x28
+		::RPG::Client::LuaUIGameFlowContext* lastUIContext; // 0x30
+		::System::String* uiName; // 0x38
+		::System::Action* __9__4; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BJIAFAFAFNE___C__DISPLAYCLASS31_0_CTOR_OFFSET))(this);

@@ -5,20 +5,20 @@
 class HMCMKKFLJBM;
 namespace System { class Object; }
 
-#define HMCMKKFLJBM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8C7FC0)
-#define HMCMKKFLJBM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C8000)
-#define HMCMKKFLJBM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F8C8010)
-#define HMCMKKFLJBM___C___CCTOR_B__23_1_OFFSET UNITYSDK_OFFSET(0x1F8C8070)
-#define HMCMKKFLJBM___C___CCTOR_B__23_2_OFFSET UNITYSDK_OFFSET(0x1F8C8080)
+#define HMCMKKFLJBM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2079DCE0)
+#define HMCMKKFLJBM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2079DD20)
+#define HMCMKKFLJBM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2079DD30)
+#define HMCMKKFLJBM___C___CCTOR_B__23_1_OFFSET UNITYSDK_OFFSET(0x2079DD90)
+#define HMCMKKFLJBM___C___CCTOR_B__23_2_OFFSET UNITYSDK_OFFSET(0x2079DDA0)
 
-inline static constexpr unsigned int HMCMKKFLJBM___c_TypeDefinitionIndex = 26928;
+inline static constexpr unsigned int HMCMKKFLJBM___c_TypeDefinitionIndex = 27586;
 
 	class HMCMKKFLJBM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3AE90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x239E0);
 		}
 
 		static ::System::Void _cctor()

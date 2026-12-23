@@ -4,18 +4,18 @@
 class DEPIILNKIPE;
 namespace System { class Object; }
 
-#define DEPIILNKIPE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4728F0)
-#define DEPIILNKIPE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F472930)
-#define DEPIILNKIPE___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x1F472940)
+#define DEPIILNKIPE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203404C0)
+#define DEPIILNKIPE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20340500)
+#define DEPIILNKIPE___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x20340510)
 
-inline static constexpr unsigned int DEPIILNKIPE___c_TypeDefinitionIndex = 26744;
+inline static constexpr unsigned int DEPIILNKIPE___c_TypeDefinitionIndex = 27402;
 
 	class DEPIILNKIPE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B7C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x18E30);
 		}
 
 		static ::System::Void _cctor()

@@ -8,7 +8,7 @@ namespace ZXing::Rendering { template <typename T> class IBarcodeRenderer_1; }
 
 namespace ZXing
 {
-	inline static constexpr unsigned int BarcodeWriterGeneric_1_TypeDefinitionIndex = 6981;
+	inline static constexpr unsigned int BarcodeWriterGeneric_1_TypeDefinitionIndex = 6994;
 
 	template <typename T>
 	class BarcodeWriterGeneric_1 : public ::System::Object

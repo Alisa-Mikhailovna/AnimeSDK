@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByFastDeliverFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AMEFCOBBBLD_CTOR_OFFSET UNITYSDK_OFFSET(0x163EB250)
-#define AMEFCOBBBLD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x163EB280)
+#define AMEFCOBBBLD_CTOR_OFFSET UNITYSDK_OFFSET(0x170963A0)
+#define AMEFCOBBBLD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170963D0)
 
-inline static constexpr unsigned int AMEFCOBBBLD_TypeDefinitionIndex = 54275;
+inline static constexpr unsigned int AMEFCOBBBLD_TypeDefinitionIndex = 55404;
 
 	class AMEFCOBBBLD
 	{

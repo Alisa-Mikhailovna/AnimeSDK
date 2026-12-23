@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitParamSource_TypeDefinitionIndex = 13783;
+	inline static constexpr unsigned int GridFightTraitParamSource_TypeDefinitionIndex = 14149;
 
 	enum class GridFightTraitParamSource : ::System::Int32
 	{

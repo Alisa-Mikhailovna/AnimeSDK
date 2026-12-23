@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class WorldEarlyUnlockData; }
 
-#define RPG_CLIENT_EARLYACCESSMODULE___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD6CD3B0)
-#define RPG_CLIENT_EARLYACCESSMODULE___C__DISPLAYCLASS22_0__GETWORLDEARLYUNLOCKDATA_B__0_OFFSET UNITYSDK_OFFSET(0xD6CF8D0)
+#define RPG_CLIENT_EARLYACCESSMODULE___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0622A0)
+#define RPG_CLIENT_EARLYACCESSMODULE___C__DISPLAYCLASS22_0__GETWORLDEARLYUNLOCKDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE0647D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EarlyAccessModule___c__DisplayClass22_0_TypeDefinitionIndex = 65092;
+	inline static constexpr unsigned int EarlyAccessModule___c__DisplayClass22_0_TypeDefinitionIndex = 66276;
 
 	class EarlyAccessModule___c__DisplayClass22_0 : public ::System::Object
 	{

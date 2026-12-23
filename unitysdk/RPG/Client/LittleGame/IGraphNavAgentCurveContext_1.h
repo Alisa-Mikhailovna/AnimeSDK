@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IGraphNavAgentCurveContext_1_TypeDefinitionIndex = 43703;
+	inline static constexpr unsigned int IGraphNavAgentCurveContext_1_TypeDefinitionIndex = 44357;
 
 	template <typename T>
 	class IGraphNavAgentCurveContext_1

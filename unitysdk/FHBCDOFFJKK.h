@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FHBCDOFFJKK_TypeDefinitionIndex = 25741;
+inline static constexpr unsigned int FHBCDOFFJKK_TypeDefinitionIndex = 26399;
 
 	enum class FHBCDOFFJKK : ::System::Int32
 	{

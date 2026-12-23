@@ -4,18 +4,18 @@
 namespace System { class String; }
 namespace ZenFulcrum::EmbeddedBrowser { class Browser; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS251_0_CTOR_OFFSET UNITYSDK_OFFSET(0x208F4D80)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS251_0__CB_NAVSTATEFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x208F8370)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS251_0_CTOR_OFFSET UNITYSDK_OFFSET(0x217EB750)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS251_0__CB_NAVSTATEFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x217EED40)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass251_0_TypeDefinitionIndex = 40292;
+	inline static constexpr unsigned int Browser___c__DisplayClass251_0_TypeDefinitionIndex = 40951;
 
 	class Browser___c__DisplayClass251_0 : public ::System::Object
 	{
 	public:
-		::System::String* url; // 0x10
-		::ZenFulcrum::EmbeddedBrowser::Browser* browser; // 0x18
+		::ZenFulcrum::EmbeddedBrowser::Browser* browser; // 0x10
+		::System::String* url; // 0x18
 		::System::Boolean canGoBack; // 0x20
 		::System::Boolean canGoForward; // 0x21
 		::System::Boolean lodaing; // 0x22

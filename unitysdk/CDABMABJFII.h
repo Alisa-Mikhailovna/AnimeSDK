@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CDABMABJFII_TypeDefinitionIndex = 30803;
+inline static constexpr unsigned int CDABMABJFII_TypeDefinitionIndex = 31561;
 
 	enum class CDABMABJFII : ::System::Int32
 	{

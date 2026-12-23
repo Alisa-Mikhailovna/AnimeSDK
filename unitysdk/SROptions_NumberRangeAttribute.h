@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/SRDebugger/NumberRangeAttribute.h"
 
-#define SROPTIONS_NUMBERRANGEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB71FD70)
+#define SROPTIONS_NUMBERRANGEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA68C90)
 
-inline static constexpr unsigned int SROptions_NumberRangeAttribute_TypeDefinitionIndex = 46954;
+inline static constexpr unsigned int SROptions_NumberRangeAttribute_TypeDefinitionIndex = 47783;
 
 	class SROptions_NumberRangeAttribute : public ::SRDebugger::NumberRangeAttribute
 	{

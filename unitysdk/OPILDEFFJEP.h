@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class NotifyDeadPartSelected; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OPILDEFFJEP_CTOR_OFFSET UNITYSDK_OFFSET(0xC8AF250)
-#define OPILDEFFJEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8AF280)
+#define OPILDEFFJEP_CTOR_OFFSET UNITYSDK_OFFSET(0xD0B8C20)
+#define OPILDEFFJEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0B8C50)
 
-inline static constexpr unsigned int OPILDEFFJEP_TypeDefinitionIndex = 57580;
+inline static constexpr unsigned int OPILDEFFJEP_TypeDefinitionIndex = 58711;
 
 	class OPILDEFFJEP
 	{

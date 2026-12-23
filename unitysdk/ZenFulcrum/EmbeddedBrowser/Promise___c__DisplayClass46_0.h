@@ -6,20 +6,20 @@ namespace System { class Exception; }
 namespace System { template <typename T> class Action_1; }
 namespace ZenFulcrum::EmbeddedBrowser { class Promise; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_PROMISE___C__DISPLAYCLASS46_0_CTOR_OFFSET UNITYSDK_OFFSET(0x2091B990)
-#define ZENFULCRUM_EMBEDDEDBROWSER_PROMISE___C__DISPLAYCLASS46_0__THEN_B__0_OFFSET UNITYSDK_OFFSET(0x2091CD80)
-#define ZENFULCRUM_EMBEDDEDBROWSER_PROMISE___C__DISPLAYCLASS46_0__THEN_B__1_OFFSET UNITYSDK_OFFSET(0x2091CDC0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_PROMISE___C__DISPLAYCLASS46_0_CTOR_OFFSET UNITYSDK_OFFSET(0x218124E0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_PROMISE___C__DISPLAYCLASS46_0__THEN_B__0_OFFSET UNITYSDK_OFFSET(0x218138D0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_PROMISE___C__DISPLAYCLASS46_0__THEN_B__1_OFFSET UNITYSDK_OFFSET(0x21813910)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Promise___c__DisplayClass46_0_TypeDefinitionIndex = 40482;
+	inline static constexpr unsigned int Promise___c__DisplayClass46_0_TypeDefinitionIndex = 41141;
 
 	class Promise___c__DisplayClass46_0 : public ::System::Object
 	{
 	public:
-		::System::Action* onResolved; // 0x10
-		::System::Action_1<::System::Exception*>* onRejected; // 0x18
-		::ZenFulcrum::EmbeddedBrowser::Promise* resultPromise; // 0x20
+		::ZenFulcrum::EmbeddedBrowser::Promise* resultPromise; // 0x10
+		::System::Action* onResolved; // 0x18
+		::System::Action_1<::System::Exception*>* onRejected; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ZENFULCRUM_EMBEDDEDBROWSER_PROMISE___C__DISPLAYCLASS46_0_CTOR_OFFSET))(this);

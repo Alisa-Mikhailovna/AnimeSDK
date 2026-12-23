@@ -4,18 +4,18 @@
 class BANELIGFLCO;
 namespace System { class Object; }
 
-#define BANELIGFLCO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA77FF0)
-#define BANELIGFLCO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA78030)
-#define BANELIGFLCO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FA78040)
+#define BANELIGFLCO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20944820)
+#define BANELIGFLCO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20944860)
+#define BANELIGFLCO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20944870)
 
-inline static constexpr unsigned int BANELIGFLCO___c_TypeDefinitionIndex = 32081;
+inline static constexpr unsigned int BANELIGFLCO___c_TypeDefinitionIndex = 32839;
 
 	class BANELIGFLCO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F3B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37800);
 		}
 
 		static ::System::Void _cctor()

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace TMPro { class KerningPair; }
 
-#define TMPRO_KERNINGTABLE___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x20597130)
-#define TMPRO_KERNINGTABLE___C__DISPLAYCLASS3_0__ADDKERNINGPAIR_B__0_OFFSET UNITYSDK_OFFSET(0x20597880)
+#define TMPRO_KERNINGTABLE___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x2148E5A0)
+#define TMPRO_KERNINGTABLE___C__DISPLAYCLASS3_0__ADDKERNINGPAIR_B__0_OFFSET UNITYSDK_OFFSET(0x2148ECF0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int KerningTable___c__DisplayClass3_0_TypeDefinitionIndex = 45656;
+	inline static constexpr unsigned int KerningTable___c__DisplayClass3_0_TypeDefinitionIndex = 46484;
 
 	class KerningTable___c__DisplayClass3_0 : public ::System::Object
 	{

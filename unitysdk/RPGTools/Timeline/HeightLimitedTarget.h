@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int HeightLimitedTarget_TypeDefinitionIndex = 49469;
+	inline static constexpr unsigned int HeightLimitedTarget_TypeDefinitionIndex = 50330;
 
 	enum class HeightLimitedTarget : ::System::Int32
 	{

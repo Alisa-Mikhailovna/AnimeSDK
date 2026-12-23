@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Console_MemberType_TypeDefinitionIndex = 47191;
+	inline static constexpr unsigned int MHYSDKC_Console_MemberType_TypeDefinitionIndex = 48020;
 
 	enum class MHYSDKC_Console_MemberType : ::System::Int32
 	{

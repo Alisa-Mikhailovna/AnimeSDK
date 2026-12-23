@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define MFIAGMDJIBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8CC8B0)
+#define MFIAGMDJIBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E710240)
 
-inline static constexpr unsigned int MFIAGMDJIBP_TypeDefinitionIndex = 37782;
+inline static constexpr unsigned int MFIAGMDJIBP_TypeDefinitionIndex = 38442;
 
 	class MFIAGMDJIBP : public ::System::Attribute
 	{

@@ -7,23 +7,23 @@ namespace RPG::GameCore { class SceneGachaListener; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define DFDOGNBKHGL_CTOR_OFFSET UNITYSDK_OFFSET(0xF185540)
-#define DFDOGNBKHGL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF185630)
-#define DFDOGNBKHGL_JGEFLDPCOBH_OFFSET UNITYSDK_OFFSET(0xF185D40)
-#define DFDOGNBKHGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF185BA0)
-#define DFDOGNBKHGL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF185900)
-#define DFDOGNBKHGL_TICK_OFFSET UNITYSDK_OFFSET(0xF185AB0)
+#define DFDOGNBKHGL_CTOR_OFFSET UNITYSDK_OFFSET(0xFE10EB0)
+#define DFDOGNBKHGL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFE10FA0)
+#define DFDOGNBKHGL_JGEFLDPCOBH_OFFSET UNITYSDK_OFFSET(0xFE116B0)
+#define DFDOGNBKHGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE11510)
+#define DFDOGNBKHGL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xFE11270)
+#define DFDOGNBKHGL_TICK_OFFSET UNITYSDK_OFFSET(0xFE11420)
 
-inline static constexpr unsigned int DFDOGNBKHGL_TypeDefinitionIndex = 59770;
+inline static constexpr unsigned int DFDOGNBKHGL_TypeDefinitionIndex = 60904;
 
 	class DFDOGNBKHGL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SceneGachaListener* OFKGLJOAMLD; // 0x18
-		::KFELGAIGHAP* GLNNENJGEJC; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::KFELGAIGHAP* GAOBOFDMIDO; // 0x20
 		::RPG::GameCore::GameEntity* KCKEHDGBGGG; // 0x28
-		::KFELGAIGHAP* GAOBOFDMIDO; // 0x30
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x38
+		::RPG::GameCore::SceneGachaListener* OFKGLJOAMLD; // 0x30
+		::KFELGAIGHAP* GLNNENJGEJC; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SceneGachaListener* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SceneGachaListener*))((::PBYTE)hIl2Cpp + DFDOGNBKHGL_CTOR_OFFSET))(this, a1, a2);

@@ -20,11 +20,11 @@ namespace CriWare { class CriAtomConfig_VitaManaVoicePoolConfig; }
 namespace CriWare { class CriAtomConfig_WebGLWebAudioVoicePoolConfig; }
 namespace System { class String; }
 
-#define CRIWARE_CRIATOMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17511710)
+#define CRIWARE_CRIATOMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17E0B660)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomConfig_TypeDefinitionIndex = 41127;
+	inline static constexpr unsigned int CriAtomConfig_TypeDefinitionIndex = 41785;
 
 	class CriAtomConfig : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideSkillTargetInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LEDMLKMJFOM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEE5410)
-#define LEDMLKMJFOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEE5440)
+#define LEDMLKMJFOM_CTOR_OFFSET UNITYSDK_OFFSET(0xC634680)
+#define LEDMLKMJFOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6346B0)
 
-inline static constexpr unsigned int LEDMLKMJFOM_TypeDefinitionIndex = 56429;
+inline static constexpr unsigned int LEDMLKMJFOM_TypeDefinitionIndex = 57558;
 
 	class LEDMLKMJFOM
 	{

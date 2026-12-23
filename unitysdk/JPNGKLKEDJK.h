@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideMonsterRankScore; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JPNGKLKEDJK_CTOR_OFFSET UNITYSDK_OFFSET(0xBB50520)
-#define JPNGKLKEDJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB50550)
+#define JPNGKLKEDJK_CTOR_OFFSET UNITYSDK_OFFSET(0xC1ECA70)
+#define JPNGKLKEDJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1ECAA0)
 
-inline static constexpr unsigned int JPNGKLKEDJK_TypeDefinitionIndex = 56422;
+inline static constexpr unsigned int JPNGKLKEDJK_TypeDefinitionIndex = 57551;
 
 	class JPNGKLKEDJK
 	{

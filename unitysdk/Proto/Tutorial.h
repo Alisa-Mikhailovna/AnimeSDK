@@ -11,42 +11,42 @@ namespace Proto { class Tutorial; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PROTO_TUTORIAL_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F2E9610)
-#define PROTO_TUTORIAL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2E9920)
-#define PROTO_TUTORIAL_CLONE_OFFSET UNITYSDK_OFFSET(0x1F2E9250)
-#define PROTO_TUTORIAL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F2E9220)
-#define PROTO_TUTORIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2E9210)
-#define PROTO_TUTORIAL_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F2E93C0)
-#define PROTO_TUTORIAL_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F2E92E0)
-#define PROTO_TUTORIAL_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F2E9490)
-#define PROTO_TUTORIAL_GET_ID_OFFSET UNITYSDK_OFFSET(0x1F2E92A0)
-#define PROTO_TUTORIAL_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x1F2E91D0)
-#define PROTO_TUTORIAL_GET_STATUS_OFFSET UNITYSDK_OFFSET(0x1F2E92C0)
-#define PROTO_TUTORIAL_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F2E97A0)
-#define PROTO_TUTORIAL_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F2E9760)
-#define PROTO_TUTORIAL_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F2E9200)
-#define PROTO_TUTORIAL_SET_ID_OFFSET UNITYSDK_OFFSET(0x1F2E92B0)
-#define PROTO_TUTORIAL_SET_STATUS_OFFSET UNITYSDK_OFFSET(0x1F2E92D0)
-#define PROTO_TUTORIAL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F2E94C0)
-#define PROTO_TUTORIAL_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F2E9520)
+#define PROTO_TUTORIAL_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x201B20A0)
+#define PROTO_TUTORIAL_CCTOR_OFFSET UNITYSDK_OFFSET(0x201B23B0)
+#define PROTO_TUTORIAL_CLONE_OFFSET UNITYSDK_OFFSET(0x201B1CE0)
+#define PROTO_TUTORIAL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x201B1CB0)
+#define PROTO_TUTORIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x201B1CA0)
+#define PROTO_TUTORIAL_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x201B1E50)
+#define PROTO_TUTORIAL_EQUALS_OFFSET UNITYSDK_OFFSET(0x201B1D70)
+#define PROTO_TUTORIAL_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x201B1F20)
+#define PROTO_TUTORIAL_GET_ID_OFFSET UNITYSDK_OFFSET(0x201B1D50)
+#define PROTO_TUTORIAL_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x201B1C60)
+#define PROTO_TUTORIAL_GET_STATUS_OFFSET UNITYSDK_OFFSET(0x201B1D30)
+#define PROTO_TUTORIAL_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x201B2230)
+#define PROTO_TUTORIAL_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x201B21F0)
+#define PROTO_TUTORIAL_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x201B1C90)
+#define PROTO_TUTORIAL_SET_ID_OFFSET UNITYSDK_OFFSET(0x201B1D60)
+#define PROTO_TUTORIAL_SET_STATUS_OFFSET UNITYSDK_OFFSET(0x201B1D40)
+#define PROTO_TUTORIAL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x201B1F50)
+#define PROTO_TUTORIAL_WRITETO_OFFSET UNITYSDK_OFFSET(0x201B1FB0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int Tutorial_TypeDefinitionIndex = 35964;
+	inline static constexpr unsigned int Tutorial_TypeDefinitionIndex = 36722;
 
 	class Tutorial : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::UnknownFieldSet* _unknownFields; // 0x10
-		::System::UInt32 id_; // 0x18
-		::HHJGMFEALEB status_; // 0x1C
+		::HHJGMFEALEB status_; // 0x18
+		::System::UInt32 id_; // 0x1C
 		static ::Google::Protobuf::MessageParser_1<::Proto::Tutorial*>** StaticGet__parser()
 		{
-			return (::Google::Protobuf::MessageParser_1<::Proto::Tutorial*>**)UnitySDK::FromName("Proto", "Tutorial")->GetStaticField(0x3CD40);
+			return (::Google::Protobuf::MessageParser_1<::Proto::Tutorial*>**)UnitySDK::FromName("Proto", "Tutorial")->GetStaticField(0x2D2C0);
 		}
 
-		// static const ::System::Object IdFieldNumber; // 0x0
 		// static const ::System::Object StatusFieldNumber; // 0x0
+		// static const ::System::Object IdFieldNumber; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TUTORIAL_CTOR_OFFSET))(this);
@@ -77,16 +77,6 @@ namespace Proto
 			return ((::Proto::Tutorial*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TUTORIAL_CLONE_OFFSET))(this);
 		}
 
-		::System::UInt32 get_Id()
-		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TUTORIAL_GET_ID_OFFSET))(this);
-		}
-
-		::System::Void set_Id(::System::UInt32 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_TUTORIAL_SET_ID_OFFSET))(this, a1);
-		}
-
 		::HHJGMFEALEB get_Status()
 		{
 			return ((::HHJGMFEALEB(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TUTORIAL_GET_STATUS_OFFSET))(this);
@@ -95,6 +85,16 @@ namespace Proto
 		::System::Void set_Status(::HHJGMFEALEB a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::HHJGMFEALEB))((::PBYTE)hIl2Cpp + PROTO_TUTORIAL_SET_STATUS_OFFSET))(this, a1);
+		}
+
+		::System::UInt32 get_Id()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_TUTORIAL_GET_ID_OFFSET))(this);
+		}
+
+		::System::Void set_Id(::System::UInt32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_TUTORIAL_SET_ID_OFFSET))(this, a1);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

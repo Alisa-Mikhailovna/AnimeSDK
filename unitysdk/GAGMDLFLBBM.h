@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_Heal; }
 
-#define GAGMDLFLBBM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7A94E0)
-#define GAGMDLFLBBM_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D7A94F0)
+#define GAGMDLFLBBM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5EC5D0)
+#define GAGMDLFLBBM_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E5EC5E0)
 
-inline static constexpr unsigned int GAGMDLFLBBM_TypeDefinitionIndex = 37242;
+inline static constexpr unsigned int GAGMDLFLBBM_TypeDefinitionIndex = 37902;
 
 	class GAGMDLFLBBM : public ::AJBKGPOEBFG
 	{

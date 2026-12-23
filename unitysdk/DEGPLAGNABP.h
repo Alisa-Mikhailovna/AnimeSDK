@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define DEGPLAGNABP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEDC6F0)
+#define DEGPLAGNABP_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED53E10)
 
-inline static constexpr unsigned int DEGPLAGNABP_TypeDefinitionIndex = 10382;
+inline static constexpr unsigned int DEGPLAGNABP_TypeDefinitionIndex = 10673;
 
 	class DEGPLAGNABP : public ::System::Object
 	{

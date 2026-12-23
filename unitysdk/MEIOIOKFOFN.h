@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class AMKKNLEFDPP;
 
-#define MEIOIOKFOFN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAE68C0)
-#define MEIOIOKFOFN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE6920)
+#define MEIOIOKFOFN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E937460)
+#define MEIOIOKFOFN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9374C0)
 
-inline static constexpr unsigned int MEIOIOKFOFN_TypeDefinitionIndex = 44306;
+inline static constexpr unsigned int MEIOIOKFOFN_TypeDefinitionIndex = 44964;
 
 	class MEIOIOKFOFN : public ::System::Object
 	{

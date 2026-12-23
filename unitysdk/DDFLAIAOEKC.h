@@ -5,10 +5,10 @@ class LOCGLAAGEFC;
 namespace RPG { template <typename T1, typename T2> class PoolDictionary_2; }
 namespace System { class String; }
 
-#define DDFLAIAOEKC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBDF390)
-#define DDFLAIAOEKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBDF420)
+#define DDFLAIAOEKC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA4C910)
+#define DDFLAIAOEKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4C9A0)
 
-inline static constexpr unsigned int DDFLAIAOEKC_TypeDefinitionIndex = 44384;
+inline static constexpr unsigned int DDFLAIAOEKC_TypeDefinitionIndex = 45042;
 
 	class DDFLAIAOEKC : public ::System::Object
 	{

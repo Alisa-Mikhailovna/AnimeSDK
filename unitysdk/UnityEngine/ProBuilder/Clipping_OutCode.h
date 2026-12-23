@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int Clipping_OutCode_TypeDefinitionIndex = 45419;
+	inline static constexpr unsigned int Clipping_OutCode_TypeDefinitionIndex = 46247;
 
 	enum class Clipping_OutCode : ::System::Int32
 	{

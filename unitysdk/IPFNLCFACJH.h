@@ -6,18 +6,18 @@ class BALLHPKKDDH;
 class CNEJPIDOOAL;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define IPFNLCFACJH_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xB8542A0)
-#define IPFNLCFACJH_CTOR_OFFSET UNITYSDK_OFFSET(0xB8543C0)
-#define IPFNLCFACJH_GET_FACTORY_OFFSET UNITYSDK_OFFSET(0xB854280)
-#define IPFNLCFACJH_SET_FACTORY_OFFSET UNITYSDK_OFFSET(0xB854290)
+#define IPFNLCFACJH_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xBF27500)
+#define IPFNLCFACJH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF27620)
+#define IPFNLCFACJH_GET_FACTORY_OFFSET UNITYSDK_OFFSET(0xBF274E0)
+#define IPFNLCFACJH_SET_FACTORY_OFFSET UNITYSDK_OFFSET(0xBF274F0)
 
-inline static constexpr unsigned int IPFNLCFACJH_TypeDefinitionIndex = 64176;
+inline static constexpr unsigned int IPFNLCFACJH_TypeDefinitionIndex = 65354;
 
 	class IPFNLCFACJH : public ::System::Object
 	{
 	public:
-		::CNEJPIDOOAL* _Factory_k__BackingField; // 0x10
-		::System::Collections::Generic::Dictionary_2<::APCGKBOPGJL, ::BALLHPKKDDH*>* EGMLIDBLHBC; // 0x18
+		::System::Collections::Generic::Dictionary_2<::APCGKBOPGJL, ::BALLHPKKDDH*>* EGMLIDBLHBC; // 0x10
+		::CNEJPIDOOAL* _Factory_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IPFNLCFACJH_CTOR_OFFSET))(this);

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_EDITOR_EDITORDICECOMBATREFERENCES_CTOR_OFFSET UNITYSDK_OFFSET(0xEF69CA0)
+#define RPG_EDITOR_EDITORDICECOMBATREFERENCES_CTOR_OFFSET UNITYSDK_OFFSET(0xF961120)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int EditorDiceCombatReferences_TypeDefinitionIndex = 53154;
+	inline static constexpr unsigned int EditorDiceCombatReferences_TypeDefinitionIndex = 54266;
 
 	class EditorDiceCombatReferences : public ::UnityEngine::MonoBehaviour
 	{

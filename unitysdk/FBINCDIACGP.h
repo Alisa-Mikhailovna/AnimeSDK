@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StackSkillDesc; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FBINCDIACGP_CTOR_OFFSET UNITYSDK_OFFSET(0x165B8C90)
-#define FBINCDIACGP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165B8CC0)
+#define FBINCDIACGP_CTOR_OFFSET UNITYSDK_OFFSET(0x170D5F70)
+#define FBINCDIACGP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170D5FA0)
 
-inline static constexpr unsigned int FBINCDIACGP_TypeDefinitionIndex = 56849;
+inline static constexpr unsigned int FBINCDIACGP_TypeDefinitionIndex = 57978;
 
 	class FBINCDIACGP
 	{

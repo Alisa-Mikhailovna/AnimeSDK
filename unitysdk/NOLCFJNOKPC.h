@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NOLCFJNOKPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D94B4A0)
+#define NOLCFJNOKPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78EE90)
 
-inline static constexpr unsigned int NOLCFJNOKPC_TypeDefinitionIndex = 38265;
+inline static constexpr unsigned int NOLCFJNOKPC_TypeDefinitionIndex = 38925;
 
 	class NOLCFJNOKPC : public ::System::Object
 	{

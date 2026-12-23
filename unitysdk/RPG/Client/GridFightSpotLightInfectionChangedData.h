@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTINFECTIONCHANGEDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDC82020)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTINFECTIONCHANGEDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE622720)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightInfectionChangedData_TypeDefinitionIndex = 66983;
+	inline static constexpr unsigned int GridFightSpotLightInfectionChangedData_TypeDefinitionIndex = 68175;
 
 	class GridFightSpotLightInfectionChangedData : public ::System::Object
 	{

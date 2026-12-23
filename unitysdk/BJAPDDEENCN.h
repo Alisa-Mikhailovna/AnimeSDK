@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BJAPDDEENCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D741160)
-#define BJAPDDEENCN_FKIFAEOAGLL_OFFSET UNITYSDK_OFFSET(0x1D741180)
+#define BJAPDDEENCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E584140)
+#define BJAPDDEENCN_FKIFAEOAGLL_OFFSET UNITYSDK_OFFSET(0x1E584150)
 
-inline static constexpr unsigned int BJAPDDEENCN_TypeDefinitionIndex = 37121;
+inline static constexpr unsigned int BJAPDDEENCN_TypeDefinitionIndex = 37781;
 
 	class BJAPDDEENCN : public ::System::Object
 	{
 	public:
-		::System::Int32 FEALKLFAHMI; // 0x10
-		::System::Int32 DKFDAEFMFHJ; // 0x14
+		::System::Int32 DKFDAEFMFHJ; // 0x10
+		::System::Int32 FEALKLFAHMI; // 0x14
 		::System::UInt32 ENIGCOLMILF; // 0x18
 		::System::Void _ctor(::System::Int32 a1)
 		{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class NGFHCJIAOLH;
 
-#define DLCCMDJFHPE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x10600940)
-#define DLCCMDJFHPE___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x10600BE0)
+#define DLCCMDJFHPE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x11667160)
+#define DLCCMDJFHPE___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x11667430)
 
-inline static constexpr unsigned int DLCCMDJFHPE___c__DisplayClass1_0_TypeDefinitionIndex = 53778;
+inline static constexpr unsigned int DLCCMDJFHPE___c__DisplayClass1_0_TypeDefinitionIndex = 54906;
 
 	class DLCCMDJFHPE___c__DisplayClass1_0 : public ::System::Object
 	{

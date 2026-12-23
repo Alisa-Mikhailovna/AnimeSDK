@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterEyeCtrlConfig; }
 
-#define RPG_GAMECORE_CHARACTEREYECTRLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E781F20)
-#define RPG_GAMECORE_CHARACTEREYECTRLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E781B90)
+#define RPG_GAMECORE_CHARACTEREYECTRLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F630950)
+#define RPG_GAMECORE_CHARACTEREYECTRLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6305C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterEyeCtrlConfig_TypeDefinitionIndex = 17616;
+	inline static constexpr unsigned int CharacterEyeCtrlConfig_TypeDefinitionIndex = 18236;
 
 	class CharacterEyeCtrlConfig : public ::RPG::GameCore::JsonConfig
 	{

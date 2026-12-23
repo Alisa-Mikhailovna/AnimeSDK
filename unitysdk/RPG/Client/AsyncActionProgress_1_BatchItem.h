@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AsyncActionProgress_1_BatchItem_TypeDefinitionIndex = 60820;
+	inline static constexpr unsigned int AsyncActionProgress_1_BatchItem_TypeDefinitionIndex = 61957;
 
 	template <typename T>
 	class AsyncActionProgress_1_BatchItem : public ::System::Object

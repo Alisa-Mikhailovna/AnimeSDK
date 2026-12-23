@@ -4,18 +4,18 @@
 class KEBEGGLAPLF;
 namespace System { class Object; }
 
-#define KEBEGGLAPLF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB1FD90)
-#define KEBEGGLAPLF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1FDC0)
-#define KEBEGGLAPLF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FB1FDD0)
+#define KEBEGGLAPLF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209FAC10)
+#define KEBEGGLAPLF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209FAC50)
+#define KEBEGGLAPLF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x209FAC60)
 
-inline static constexpr unsigned int KEBEGGLAPLF___c_TypeDefinitionIndex = 35464;
+inline static constexpr unsigned int KEBEGGLAPLF___c_TypeDefinitionIndex = 36222;
 
 	class KEBEGGLAPLF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9E50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x609E0);
 		}
 
 		static ::System::Void _cctor()

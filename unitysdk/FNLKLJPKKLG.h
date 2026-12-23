@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ResetFloorDefaultEmotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FNLKLJPKKLG_CTOR_OFFSET UNITYSDK_OFFSET(0x167F19F0)
-#define FNLKLJPKKLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167F1A20)
+#define FNLKLJPKKLG_CTOR_OFFSET UNITYSDK_OFFSET(0x172EA6A0)
+#define FNLKLJPKKLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172EA6D0)
 
-inline static constexpr unsigned int FNLKLJPKKLG_TypeDefinitionIndex = 59651;
+inline static constexpr unsigned int FNLKLJPKKLG_TypeDefinitionIndex = 60785;
 
 	class FNLKLJPKKLG
 	{

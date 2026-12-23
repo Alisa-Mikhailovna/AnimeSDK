@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ODBFDIJFEKD_FloatPackingPrecision_TypeDefinitionIndex = 50078;
+inline static constexpr unsigned int ODBFDIJFEKD_FloatPackingPrecision_TypeDefinitionIndex = 50942;
 
 	enum class ODBFDIJFEKD_FloatPackingPrecision : ::System::Int32
 	{

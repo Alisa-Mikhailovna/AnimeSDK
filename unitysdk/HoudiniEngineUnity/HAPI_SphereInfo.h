@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HOUDINIENGINEUNITY_HAPI_SPHEREINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x322CCF0)
+#define HOUDINIENGINEUNITY_HAPI_SPHEREINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x325A6F0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_SphereInfo_TypeDefinitionIndex = 41492;
+	inline static constexpr unsigned int HAPI_SphereInfo_TypeDefinitionIndex = 42150;
 
 	struct alignas(8) HAPI_SphereInfo
 	{

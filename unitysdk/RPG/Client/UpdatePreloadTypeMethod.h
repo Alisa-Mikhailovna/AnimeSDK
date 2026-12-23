@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UpdatePreloadTypeMethod_TypeDefinitionIndex = 60974;
+	inline static constexpr unsigned int UpdatePreloadTypeMethod_TypeDefinitionIndex = 62111;
 
 	enum class UpdatePreloadTypeMethod : ::System::Int32
 	{

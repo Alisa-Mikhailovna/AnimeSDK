@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowBillboardInStoryMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AEMJAIDINKE_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B47C0)
-#define AEMJAIDINKE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5B47F0)
+#define AEMJAIDINKE_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8EC90)
+#define AEMJAIDINKE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDA8ECC0)
 
-inline static constexpr unsigned int AEMJAIDINKE_TypeDefinitionIndex = 59886;
+inline static constexpr unsigned int AEMJAIDINKE_TypeDefinitionIndex = 61022;
 
 	class AEMJAIDINKE
 	{

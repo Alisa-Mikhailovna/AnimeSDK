@@ -4,9 +4,9 @@
 class KLJLODIBPDF;
 namespace RPG::GameCore { class BossInfoBarCustomizedBaseClickConfig; }
 
-#define INBBPKBIGCM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xB8155E0)
+#define INBBPKBIGCM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBE9E120)
 
-inline static constexpr unsigned int INBBPKBIGCM_TypeDefinitionIndex = 73742;
+inline static constexpr unsigned int INBBPKBIGCM_TypeDefinitionIndex = 74953;
 
 	class INBBPKBIGCM : public ::System::Object
 	{

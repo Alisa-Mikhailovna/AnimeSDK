@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvForceNpcGoBack; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EJLAFOHOJGM_CTOR_OFFSET UNITYSDK_OFFSET(0x164287D0)
-#define EJLAFOHOJGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16428800)
+#define EJLAFOHOJGM_CTOR_OFFSET UNITYSDK_OFFSET(0x16EE72E0)
+#define EJLAFOHOJGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16EE7310)
 
-inline static constexpr unsigned int EJLAFOHOJGM_TypeDefinitionIndex = 53528;
+inline static constexpr unsigned int EJLAFOHOJGM_TypeDefinitionIndex = 54641;
 
 	class EJLAFOHOJGM
 	{

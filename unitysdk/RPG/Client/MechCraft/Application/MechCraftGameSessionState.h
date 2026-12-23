@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::Application
 {
-	inline static constexpr unsigned int MechCraftGameSessionState_TypeDefinitionIndex = 83005;
+	inline static constexpr unsigned int MechCraftGameSessionState_TypeDefinitionIndex = 84913;
 
 	enum class MechCraftGameSessionState : ::System::Int32
 	{

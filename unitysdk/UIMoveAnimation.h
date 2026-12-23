@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class RectTransform; }
 
-#define UIMOVEANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0xF4FBE50)
-#define UIMOVEANIMATION_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xF4FBBC0)
-#define UIMOVEANIMATION_START_OFFSET UNITYSDK_OFFSET(0xF4FB9E0)
+#define UIMOVEANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0xFED3820)
+#define UIMOVEANIMATION_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xFED3590)
+#define UIMOVEANIMATION_START_OFFSET UNITYSDK_OFFSET(0xFED33B0)
 
-inline static constexpr unsigned int UIMoveAnimation_TypeDefinitionIndex = 48312;
+inline static constexpr unsigned int UIMoveAnimation_TypeDefinitionIndex = 49158;
 
 	class UIMoveAnimation : public ::UnityEngine::MonoBehaviour
 	{

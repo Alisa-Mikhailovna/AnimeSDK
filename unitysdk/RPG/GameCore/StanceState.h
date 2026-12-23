@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StanceState_TypeDefinitionIndex = 58981;
+	inline static constexpr unsigned int StanceState_TypeDefinitionIndex = 60112;
 
 	enum class StanceState : ::System::Int32
 	{

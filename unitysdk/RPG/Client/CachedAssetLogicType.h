@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CachedAssetLogicType_TypeDefinitionIndex = 42381;
+	inline static constexpr unsigned int CachedAssetLogicType_TypeDefinitionIndex = 43026;
 
 	enum class CachedAssetLogicType : ::System::Int32
 	{

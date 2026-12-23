@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChimePuzzleLitBoard; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BAHMCDJDGNH_CTOR_OFFSET UNITYSDK_OFFSET(0x16CEEC40)
-#define BAHMCDJDGNH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CEEC70)
+#define BAHMCDJDGNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1794C330)
+#define BAHMCDJDGNH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1794C360)
 
-inline static constexpr unsigned int BAHMCDJDGNH_TypeDefinitionIndex = 59258;
+inline static constexpr unsigned int BAHMCDJDGNH_TypeDefinitionIndex = 60390;
 
 	class BAHMCDJDGNH
 	{

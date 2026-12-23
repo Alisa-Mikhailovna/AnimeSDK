@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareLittleGameLevelVarFixPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PAHPNDELELN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CC920)
-#define PAHPNDELELN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8CC950)
+#define PAHPNDELELN_CTOR_OFFSET UNITYSDK_OFFSET(0xD0DB260)
+#define PAHPNDELELN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0DB290)
 
-inline static constexpr unsigned int PAHPNDELELN_TypeDefinitionIndex = 54129;
+inline static constexpr unsigned int PAHPNDELELN_TypeDefinitionIndex = 55258;
 
 	class PAHPNDELELN
 	{

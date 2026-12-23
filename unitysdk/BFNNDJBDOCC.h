@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BFNNDJBDOCC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3ADA0)
+#define BFNNDJBDOCC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E888D30)
 
-inline static constexpr unsigned int BFNNDJBDOCC_TypeDefinitionIndex = 44872;
+inline static constexpr unsigned int BFNNDJBDOCC_TypeDefinitionIndex = 45569;
 
 	class BFNNDJBDOCC : public ::System::Object
 	{

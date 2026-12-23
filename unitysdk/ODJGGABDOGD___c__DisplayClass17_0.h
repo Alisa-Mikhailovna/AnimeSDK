@@ -4,16 +4,16 @@
 class BGIKFIJNAED;
 class ODJGGABDOGD;
 
-#define ODJGGABDOGD___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC69C000)
-#define ODJGGABDOGD___C__DISPLAYCLASS17_0___ONBATTLESETSKILLADDITIONALSTATUS_B__0_OFFSET UNITYSDK_OFFSET(0xC69C150)
+#define ODJGGABDOGD___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCEB9660)
+#define ODJGGABDOGD___C__DISPLAYCLASS17_0___ONBATTLESETSKILLADDITIONALSTATUS_B__0_OFFSET UNITYSDK_OFFSET(0xCEB97F0)
 
-inline static constexpr unsigned int ODJGGABDOGD___c__DisplayClass17_0_TypeDefinitionIndex = 74026;
+inline static constexpr unsigned int ODJGGABDOGD___c__DisplayClass17_0_TypeDefinitionIndex = 75237;
 
 	class ODJGGABDOGD___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::ODJGGABDOGD* __4__this; // 0x10
-		::BGIKFIJNAED* ntf; // 0x18
+		::BGIKFIJNAED* ntf; // 0x10
+		::ODJGGABDOGD* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ODJGGABDOGD___C__DISPLAYCLASS17_0_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByDamageSourceContainBehaviorFlag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PNOIGOKKNDP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC885F0)
-#define PNOIGOKKNDP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC88620)
+#define PNOIGOKKNDP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4B44F0)
+#define PNOIGOKKNDP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD4B4520)
 
-inline static constexpr unsigned int PNOIGOKKNDP_TypeDefinitionIndex = 55767;
+inline static constexpr unsigned int PNOIGOKKNDP_TypeDefinitionIndex = 56896;
 
 	class PNOIGOKKNDP
 	{

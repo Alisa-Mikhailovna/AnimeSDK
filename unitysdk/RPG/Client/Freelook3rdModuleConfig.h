@@ -9,12 +9,12 @@ namespace RPG::Client { class Freelook3rdRigParams; }
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_FREELOOK3RDMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD9D85F0)
-#define RPG_CLIENT_FREELOOK3RDMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xD9D85A0)
+#define RPG_CLIENT_FREELOOK3RDMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE363450)
+#define RPG_CLIENT_FREELOOK3RDMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xE363400)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Freelook3rdModuleConfig_TypeDefinitionIndex = 71637;
+	inline static constexpr unsigned int Freelook3rdModuleConfig_TypeDefinitionIndex = 72848;
 
 	class Freelook3rdModuleConfig : public ::RPG::Client::CameraModuleConfigBase
 	{

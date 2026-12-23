@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEntityForceVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KALBGDAPAIG_CTOR_OFFSET UNITYSDK_OFFSET(0xBB62E20)
-#define KALBGDAPAIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB62E50)
+#define KALBGDAPAIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1FF050)
+#define KALBGDAPAIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1FF080)
 
-inline static constexpr unsigned int KALBGDAPAIG_TypeDefinitionIndex = 57626;
+inline static constexpr unsigned int KALBGDAPAIG_TypeDefinitionIndex = 58757;
 
 	class KALBGDAPAIG
 	{

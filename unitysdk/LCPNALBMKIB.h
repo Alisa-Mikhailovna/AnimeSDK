@@ -5,11 +5,11 @@ class GMPLIFIKJGC;
 namespace RPG::Client { class MainMissionData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LCPNALBMKIB_CTOR_OFFSET UNITYSDK_OFFSET(0xBEAF890)
-#define LCPNALBMKIB_DANKHPIIDOH_OFFSET UNITYSDK_OFFSET(0xBEAFB00)
-#define LCPNALBMKIB_HDILBJHMBMF_OFFSET UNITYSDK_OFFSET(0xBEAF930)
+#define LCPNALBMKIB_CTOR_OFFSET UNITYSDK_OFFSET(0xC5F8D10)
+#define LCPNALBMKIB_DANKHPIIDOH_OFFSET UNITYSDK_OFFSET(0xC5F8F80)
+#define LCPNALBMKIB_HDILBJHMBMF_OFFSET UNITYSDK_OFFSET(0xC5F8DB0)
 
-inline static constexpr unsigned int LCPNALBMKIB_TypeDefinitionIndex = 68107;
+inline static constexpr unsigned int LCPNALBMKIB_TypeDefinitionIndex = 69299;
 
 	class LCPNALBMKIB : public ::System::Object
 	{

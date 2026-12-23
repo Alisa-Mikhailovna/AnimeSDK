@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ActivityElationShowCutIn; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NDMHBKDLPFM_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DACC0)
-#define NDMHBKDLPFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3DACF0)
+#define NDMHBKDLPFM_CTOR_OFFSET UNITYSDK_OFFSET(0xCBCD190)
+#define NDMHBKDLPFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBCD1C0)
 
-inline static constexpr unsigned int NDMHBKDLPFM_TypeDefinitionIndex = 57555;
+inline static constexpr unsigned int NDMHBKDLPFM_TypeDefinitionIndex = 58686;
 
 	class NDMHBKDLPFM
 	{

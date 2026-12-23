@@ -3,16 +3,16 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define OAPFEGCKDNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC632C70)
-#define OAPFEGCKDNG_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC632BF0)
+#define OAPFEGCKDNG_CTOR_OFFSET UNITYSDK_OFFSET(0xCDF8C90)
+#define OAPFEGCKDNG_TOSTRING_OFFSET UNITYSDK_OFFSET(0xCDF8C10)
 
-inline static constexpr unsigned int OAPFEGCKDNG_TypeDefinitionIndex = 60901;
+inline static constexpr unsigned int OAPFEGCKDNG_TypeDefinitionIndex = 62038;
 
 	class OAPFEGCKDNG : public ::System::Object
 	{
 	public:
-		::System::String* AOPFJFGGHOL; // 0x10
-		::System::String* EGFJKADNLPO; // 0x18
+		::System::String* EGFJKADNLPO; // 0x10
+		::System::String* AOPFJFGGHOL; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OAPFEGCKDNG_CTOR_OFFSET))(this);

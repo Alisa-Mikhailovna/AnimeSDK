@@ -3,17 +3,17 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_GAMECORE_NOTIFYOVERRIDEFUNCBTNPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF215C60)
+#define RPG_GAMECORE_NOTIFYOVERRIDEFUNCBTNPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFBDD5F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NotifyOverrideFuncBtnParam_TypeDefinitionIndex = 54398;
+	inline static constexpr unsigned int NotifyOverrideFuncBtnParam_TypeDefinitionIndex = 55527;
 
 	class NotifyOverrideFuncBtnParam : public ::System::Object
 	{
 	public:
-		::System::String* IconPath; // 0x10
-		::System::String* CustomEvent; // 0x18
+		::System::String* CustomEvent; // 0x10
+		::System::String* IconPath; // 0x18
 		::System::Boolean ShowBtnEffect; // 0x20
 		::System::Void _ctor()
 		{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeCampDataRow; }
 
-#define RPG_GAMECORE_MAZECAMPDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA7E820)
-#define RPG_GAMECORE_MAZECAMPDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA7DE30)
+#define RPG_GAMECORE_MAZECAMPDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F928C90)
+#define RPG_GAMECORE_MAZECAMPDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9282A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeCampDataRow_TypeDefinitionIndex = 14208;
+	inline static constexpr unsigned int MazeCampDataRow_TypeDefinitionIndex = 14574;
 
 	class MazeCampDataRow : public ::System::Object
 	{

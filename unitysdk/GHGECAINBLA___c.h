@@ -4,18 +4,18 @@
 class GHGECAINBLA;
 namespace System { class Object; }
 
-#define GHGECAINBLA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F77A300)
-#define GHGECAINBLA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F77A340)
-#define GHGECAINBLA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F77A350)
+#define GHGECAINBLA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2064B050)
+#define GHGECAINBLA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2064B090)
+#define GHGECAINBLA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2064B0A0)
 
-inline static constexpr unsigned int GHGECAINBLA___c_TypeDefinitionIndex = 31350;
+inline static constexpr unsigned int GHGECAINBLA___c_TypeDefinitionIndex = 32108;
 
 	class GHGECAINBLA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFB40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AFA0);
 		}
 
 		static ::System::Void _cctor()

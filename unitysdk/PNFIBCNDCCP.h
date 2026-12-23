@@ -3,10 +3,10 @@
 class LHOKPKHEBIK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PNFIBCNDCCP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC6A9C0)
-#define PNFIBCNDCCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC6A9F0)
+#define PNFIBCNDCCP_CTOR_OFFSET UNITYSDK_OFFSET(0xD495EE0)
+#define PNFIBCNDCCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD495F10)
 
-inline static constexpr unsigned int PNFIBCNDCCP_TypeDefinitionIndex = 59860;
+inline static constexpr unsigned int PNFIBCNDCCP_TypeDefinitionIndex = 60994;
 
 	class PNFIBCNDCCP
 	{

@@ -8,13 +8,13 @@ namespace HoudiniEngineUnity { class HEU_InputObjectPreset; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOUDINIENGINEUNITY_HEU_INPUTPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA95BD0)
-#define HOUDINIENGINEUNITY_HEU_INPUTPRESET_GET_INPUTOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x1CACD220)
-#define HOUDINIENGINEUNITY_HEU_INPUTPRESET_SET_INPUTOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x1CACD240)
+#define HOUDINIENGINEUNITY_HEU_INPUTPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8B1570)
+#define HOUDINIENGINEUNITY_HEU_INPUTPRESET_GET_INPUTOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x1D8E8BC0)
+#define HOUDINIENGINEUNITY_HEU_INPUTPRESET_SET_INPUTOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x1D8E8BE0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_InputPreset_TypeDefinitionIndex = 41341;
+	inline static constexpr unsigned int HEU_InputPreset_TypeDefinitionIndex = 41999;
 
 	class HEU_InputPreset : public ::System::Object
 	{

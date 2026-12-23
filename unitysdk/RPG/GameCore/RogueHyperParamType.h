@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueHyperParamType_TypeDefinitionIndex = 14857;
+	inline static constexpr unsigned int RogueHyperParamType_TypeDefinitionIndex = 15225;
 
 	enum class RogueHyperParamType : ::System::Int32
 	{

@@ -5,13 +5,13 @@ namespace MessagePack { class IFormatterResolver; }
 namespace MessagePack::Resolvers { class GlobalFormatterResolver; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MESSAGEPACK_RESOLVERS_GLOBALFORMATTERRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD5E1D0)
-#define MESSAGEPACK_RESOLVERS_GLOBALFORMATTERRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD5E040)
-#define MESSAGEPACK_RESOLVERS_GLOBALFORMATTERRESOLVER_REGISTERRESOLVER_OFFSET UNITYSDK_OFFSET(0x1CD5E080)
+#define MESSAGEPACK_RESOLVERS_GLOBALFORMATTERRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB79C90)
+#define MESSAGEPACK_RESOLVERS_GLOBALFORMATTERRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB79B00)
+#define MESSAGEPACK_RESOLVERS_GLOBALFORMATTERRESOLVER_REGISTERRESOLVER_OFFSET UNITYSDK_OFFSET(0x1DB79B40)
 
 namespace MessagePack::Resolvers
 {
-	inline static constexpr unsigned int GlobalFormatterResolver_TypeDefinitionIndex = 7280;
+	inline static constexpr unsigned int GlobalFormatterResolver_TypeDefinitionIndex = 7293;
 
 	class GlobalFormatterResolver : public ::System::Object
 	{
@@ -19,7 +19,7 @@ namespace MessagePack::Resolvers
 		::System::Collections::Generic::List_1<::MessagePack::IFormatterResolver*>* registeredResolvers; // 0x10
 		static ::MessagePack::Resolvers::GlobalFormatterResolver** StaticGet_Instance()
 		{
-			return (::MessagePack::Resolvers::GlobalFormatterResolver**)UnitySDK::FromName("MessagePack.Resolvers", "GlobalFormatterResolver")->GetStaticField(0x4AFC0);
+			return (::MessagePack::Resolvers::GlobalFormatterResolver**)UnitySDK::FromName("MessagePack.Resolvers", "GlobalFormatterResolver")->GetStaticField(0x36EC0);
 		}
 
 		::System::Void _ctor()

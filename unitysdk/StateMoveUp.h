@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 namespace UnityEngine { class Animator; }
 
-#define STATEMOVEUP_CTOR_OFFSET UNITYSDK_OFFSET(0xF4ADE20)
-#define STATEMOVEUP_NIJCGEIOIII_OFFSET UNITYSDK_OFFSET(0xF4ADD50)
-#define STATEMOVEUP_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xF4AD910)
-#define STATEMOVEUP_ONSTATEUPDATE_OFFSET UNITYSDK_OFFSET(0xF4AD9C0)
+#define STATEMOVEUP_CTOR_OFFSET UNITYSDK_OFFSET(0xFE83F80)
+#define STATEMOVEUP_NIJCGEIOIII_OFFSET UNITYSDK_OFFSET(0xFE83EB0)
+#define STATEMOVEUP_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xFE83A70)
+#define STATEMOVEUP_ONSTATEUPDATE_OFFSET UNITYSDK_OFFSET(0xFE83B20)
 
-inline static constexpr unsigned int StateMoveUp_TypeDefinitionIndex = 48302;
+inline static constexpr unsigned int StateMoveUp_TypeDefinitionIndex = 49148;
 
 	class StateMoveUp : public ::UnityEngine::StateMachineBehaviour
 	{

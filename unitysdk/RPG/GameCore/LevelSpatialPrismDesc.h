@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelSpatialPrismDesc; }
 
-#define RPG_GAMECORE_LEVELSPATIALPRISMDESC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0FC80)
-#define RPG_GAMECORE_LEVELSPATIALPRISMDESC_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA0FC40)
+#define RPG_GAMECORE_LEVELSPATIALPRISMDESC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B96A0)
+#define RPG_GAMECORE_LEVELSPATIALPRISMDESC_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B9660)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelSpatialPrismDesc_TypeDefinitionIndex = 17371;
+	inline static constexpr unsigned int LevelSpatialPrismDesc_TypeDefinitionIndex = 17988;
 
 	class LevelSpatialPrismDesc : public ::RPG::GameCore::JsonConfig
 	{

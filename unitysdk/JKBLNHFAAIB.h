@@ -2,29 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/IELMGLNMLFN.h"
-class AIDNGNILOAF;
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
+namespace RPG::Client { class TextCompileMetadata; }
 namespace System { class String; }
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define JKBLNHFAAIB_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA3A210)
-#define JKBLNHFAAIB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA3A200)
-#define JKBLNHFAAIB_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xBA39CE0)
-#define JKBLNHFAAIB_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xBA39C70)
+#define JKBLNHFAAIB_CCTOR_OFFSET UNITYSDK_OFFSET(0xC126A80)
+#define JKBLNHFAAIB_CTOR_OFFSET UNITYSDK_OFFSET(0xC126A70)
+#define JKBLNHFAAIB_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xC126550)
+#define JKBLNHFAAIB_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xC1264E0)
 
-inline static constexpr unsigned int JKBLNHFAAIB_TypeDefinitionIndex = 75475;
+inline static constexpr unsigned int JKBLNHFAAIB_TypeDefinitionIndex = 76709;
 
 	class JKBLNHFAAIB : public ::System::Object
 	{
 	public:
 		static ::System::Text::RegularExpressions::Regex** StaticGet_ELEDGDBNMNL()
 		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "JKBLNHFAAIB")->GetStaticField(0x10ED0);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "JKBLNHFAAIB")->GetStaticField(0x4CE0);
 		}
 
 		static ::System::Text::RegularExpressions::Regex** StaticGet_JPLECFMABNF()
 		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "JKBLNHFAAIB")->GetStaticField(0x10ED8);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("", "JKBLNHFAAIB")->GetStaticField(0x4CE8);
 		}
 
 		::System::Void _ctor()
@@ -42,9 +42,9 @@ inline static constexpr unsigned int JKBLNHFAAIB_TypeDefinitionIndex = 75475;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + JKBLNHFAAIB_MLMGEFIOION_OFFSET))(this);
 		}
 
-		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::DMGLFMNEJGL* a3, ::AIDNGNILOAF* a4)
+		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::RPG::Client::ITextProcessorContextProvider* a3, ::RPG::Client::TextCompileMetadata* a4)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::DMGLFMNEJGL*, ::AIDNGNILOAF*))((::PBYTE)hIl2Cpp + JKBLNHFAAIB_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::RPG::Client::ITextProcessorContextProvider*, ::RPG::Client::TextCompileMetadata*))((::PBYTE)hIl2Cpp + JKBLNHFAAIB_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 	};

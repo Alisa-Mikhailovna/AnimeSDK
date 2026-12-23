@@ -3,7 +3,7 @@
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int DeviceUtils_WifiState_TypeDefinitionIndex = 47949;
+	inline static constexpr unsigned int DeviceUtils_WifiState_TypeDefinitionIndex = 48795;
 
 	enum class DeviceUtils_WifiState : ::System::Int32
 	{

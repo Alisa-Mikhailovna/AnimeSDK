@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int SWRTAsset_RTTriangle_TypeDefinitionIndex = 38412;
+inline static constexpr unsigned int SWRTAsset_RTTriangle_TypeDefinitionIndex = 39072;
 
 	struct alignas(4) SWRTAsset_RTTriangle
 	{

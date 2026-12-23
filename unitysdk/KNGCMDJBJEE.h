@@ -7,28 +7,28 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine::UI { class Image; }
 
-#define KNGCMDJBJEE_CTOR_OFFSET UNITYSDK_OFFSET(0xBDD1890)
-#define KNGCMDJBJEE_JDDAEOBDBNK_OFFSET UNITYSDK_OFFSET(0xBDD16B0)
-#define KNGCMDJBJEE_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xBDD1450)
-#define KNGCMDJBJEE_PFJDLLGFCOD_OFFSET UNITYSDK_OFFSET(0xBDD15C0)
-#define KNGCMDJBJEE__ONBIND_OFFSET UNITYSDK_OFFSET(0xBDD1760)
+#define KNGCMDJBJEE_CTOR_OFFSET UNITYSDK_OFFSET(0xC4DA310)
+#define KNGCMDJBJEE_JDDAEOBDBNK_OFFSET UNITYSDK_OFFSET(0xC4DA130)
+#define KNGCMDJBJEE_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC4D9EC0)
+#define KNGCMDJBJEE_PFJDLLGFCOD_OFFSET UNITYSDK_OFFSET(0xC4DA040)
+#define KNGCMDJBJEE__ONBIND_OFFSET UNITYSDK_OFFSET(0xC4DA1E0)
 
-inline static constexpr unsigned int KNGCMDJBJEE_TypeDefinitionIndex = 74407;
+inline static constexpr unsigned int KNGCMDJBJEE_TypeDefinitionIndex = 75618;
 
 	class KNGCMDJBJEE : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::UIStateCtrl* LOPDDKFEJEH; // 0x60
 		::UnityEngine::UI::Image* BHMFMBBLADC; // 0x68
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>* FDPNCEAAMII; // 0x70
+		::RPG::Client::UIStateCtrl* LOPDDKFEJEH; // 0x70
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>* FDPNCEAAMII; // 0x78
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNGCMDJBJEE_CTOR_OFFSET))(this);
 		}
 
-		::System::Void NKPPGDENJAE(::System::Int32 a1, ::System::Int32 a2, ::System::Int32 a3, ::RPG::GameCore::JsonConfig* a4)
+		::System::Void NKPPGDENJAE(::System::Int32 a1, ::System::Int32 a2, ::System::Int32 a3, ::System::Int32 a4, ::RPG::GameCore::JsonConfig* a5)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::RPG::GameCore::JsonConfig*))((::PBYTE)hIl2Cpp + KNGCMDJBJEE_NKPPGDENJAE_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Int32, ::System::Int32, ::RPG::GameCore::JsonConfig*))((::PBYTE)hIl2Cpp + KNGCMDJBJEE_NKPPGDENJAE_OFFSET))(this, a1, a2, a3, a4, a5);
 		}
 
 		::System::Void PFJDLLGFCOD(::System::Int32 a1, ::System::Int32 a2)

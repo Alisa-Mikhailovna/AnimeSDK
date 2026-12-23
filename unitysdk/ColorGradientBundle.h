@@ -5,9 +5,9 @@
 #include "unitysdk/UnityEngine/Color.h"
 namespace UnityEngine { class Gradient; }
 
-#define COLORGRADIENTBUNDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE70EE0)
+#define COLORGRADIENTBUNDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20D3DA90)
 
-inline static constexpr unsigned int ColorGradientBundle_TypeDefinitionIndex = 45053;
+inline static constexpr unsigned int ColorGradientBundle_TypeDefinitionIndex = 45776;
 
 	class ColorGradientBundle : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::BlindBox::Trade { class IBlindBoxTradeOrder; }
 
-#define BDICPJIOMEP_MPGGAADKOOC_OFFSET UNITYSDK_OFFSET(0x170C2DD0)
-#define BDICPJIOMEP_PDMMLIOBDOB_OFFSET UNITYSDK_OFFSET(0x170C2AD0)
+#define BDICPJIOMEP_MPGGAADKOOC_OFFSET UNITYSDK_OFFSET(0xBB2E5C0)
+#define BDICPJIOMEP_PDMMLIOBDOB_OFFSET UNITYSDK_OFFSET(0xBB2E2C0)
 
-inline static constexpr unsigned int BDICPJIOMEP_TypeDefinitionIndex = 77194;
+inline static constexpr unsigned int BDICPJIOMEP_TypeDefinitionIndex = 78438;
 
 	class BDICPJIOMEP : public ::System::Object
 	{

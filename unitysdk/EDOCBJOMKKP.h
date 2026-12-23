@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEffectAnimatorTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDOCBJOMKKP_CTOR_OFFSET UNITYSDK_OFFSET(0x140EAA60)
-#define EDOCBJOMKKP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140EAA90)
+#define EDOCBJOMKKP_CTOR_OFFSET UNITYSDK_OFFSET(0x15D16E30)
+#define EDOCBJOMKKP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15D16E60)
 
-inline static constexpr unsigned int EDOCBJOMKKP_TypeDefinitionIndex = 56678;
+inline static constexpr unsigned int EDOCBJOMKKP_TypeDefinitionIndex = 57807;
 
 	class EDOCBJOMKKP
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/RtSkillConditionMask.h"
 #include "unitysdk/System/Object.h"
 
-#define BCMNMFBNPIH_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x170A9D90)
+#define BCMNMFBNPIH_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xBB127A0)
 
-inline static constexpr unsigned int BCMNMFBNPIH_TypeDefinitionIndex = 55218;
+inline static constexpr unsigned int BCMNMFBNPIH_TypeDefinitionIndex = 56347;
 
 	class BCMNMFBNPIH : public ::System::Object
 	{

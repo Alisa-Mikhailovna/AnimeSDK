@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfGlobalSkillType_TypeDefinitionIndex = 18644;
+	inline static constexpr unsigned int ElfGlobalSkillType_TypeDefinitionIndex = 19264;
 
 	enum class ElfGlobalSkillType : ::System::Int32
 	{

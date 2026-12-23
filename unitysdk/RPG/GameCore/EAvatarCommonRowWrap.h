@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAvatarCommonRowWrap_TypeDefinitionIndex = 57758;
+	inline static constexpr unsigned int EAvatarCommonRowWrap_TypeDefinitionIndex = 58889;
 
 	enum class EAvatarCommonRowWrap : ::System::Byte
 	{

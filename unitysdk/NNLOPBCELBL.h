@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NNLOPBCELBL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB36530)
+#define NNLOPBCELBL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E988F40)
 
-inline static constexpr unsigned int NNLOPBCELBL_TypeDefinitionIndex = 43308;
+inline static constexpr unsigned int NNLOPBCELBL_TypeDefinitionIndex = 43956;
 
 	class NNLOPBCELBL : public ::System::Object
 	{

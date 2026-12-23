@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NJGKOJBIJHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB2F150)
+#define NJGKOJBIJHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E981B60)
 
-inline static constexpr unsigned int NJGKOJBIJHE_TypeDefinitionIndex = 43096;
+inline static constexpr unsigned int NJGKOJBIJHE_TypeDefinitionIndex = 43744;
 
 	class NJGKOJBIJHE : public ::System::Object
 	{

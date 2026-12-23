@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetMonsterHPTotalSeg; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETMONSTERHPTOTALSEG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECCDC80)
-#define RPG_GAMECORE_SETMONSTERHPTOTALSEG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECCDCC0)
-#define RPG_GAMECORE_SETMONSTERHPTOTALSEG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECCDC20)
+#define RPG_GAMECORE_SETMONSTERHPTOTALSEG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB752D0)
+#define RPG_GAMECORE_SETMONSTERHPTOTALSEG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB75310)
+#define RPG_GAMECORE_SETMONSTERHPTOTALSEG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB75270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetMonsterHPTotalSeg_TypeDefinitionIndex = 23572;
+	inline static constexpr unsigned int SetMonsterHPTotalSeg_TypeDefinitionIndex = 24220;
 
 	class SetMonsterHPTotalSeg : public ::RPG::GameCore::TaskConfig
 	{

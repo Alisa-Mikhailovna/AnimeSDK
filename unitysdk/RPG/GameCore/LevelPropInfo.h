@@ -25,13 +25,13 @@ namespace RPG::GameCore { class TriggerValidGuestConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_LEVELPROPINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0A7B0)
-#define RPG_GAMECORE_LEVELPROPINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA0A880)
-#define RPG_GAMECORE_LEVELPROPINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA0A6C0)
+#define RPG_GAMECORE_LEVELPROPINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8AD640)
+#define RPG_GAMECORE_LEVELPROPINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8AD710)
+#define RPG_GAMECORE_LEVELPROPINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B6020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPropInfo_TypeDefinitionIndex = 17429;
+	inline static constexpr unsigned int LevelPropInfo_TypeDefinitionIndex = 18046;
 
 	class LevelPropInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

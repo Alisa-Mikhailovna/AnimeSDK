@@ -3,10 +3,10 @@
 class HCBPOFFBEOH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NHJGOICCKOH_CTOR_OFFSET UNITYSDK_OFFSET(0xC4A4680)
-#define NHJGOICCKOH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4A46B0)
+#define NHJGOICCKOH_CTOR_OFFSET UNITYSDK_OFFSET(0xCC4D490)
+#define NHJGOICCKOH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC4D4C0)
 
-inline static constexpr unsigned int NHJGOICCKOH_TypeDefinitionIndex = 56882;
+inline static constexpr unsigned int NHJGOICCKOH_TypeDefinitionIndex = 58011;
 
 	class NHJGOICCKOH
 	{

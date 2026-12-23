@@ -13,24 +13,24 @@ class JIAFOPELMJJ;
 class NICDGKAKNJJ;
 class PNFLEMCDMJD;
 
-#define JIAFOPELMJJ___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9F31B0)
-#define JIAFOPELMJJ___C__DISPLAYCLASS17_0__STARTFORPREDOWNLOAD_B__0_OFFSET UNITYSDK_OFFSET(0xBA07E80)
-#define JIAFOPELMJJ___C__DISPLAYCLASS17_0__STARTFORPREDOWNLOAD_B__1_OFFSET UNITYSDK_OFFSET(0xBA07F40)
+#define JIAFOPELMJJ___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0DA0A0)
+#define JIAFOPELMJJ___C__DISPLAYCLASS17_0__STARTFORPREDOWNLOAD_B__0_OFFSET UNITYSDK_OFFSET(0xC0EEE60)
+#define JIAFOPELMJJ___C__DISPLAYCLASS17_0__STARTFORPREDOWNLOAD_B__1_OFFSET UNITYSDK_OFFSET(0xC0EEF20)
 
-inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass17_0_TypeDefinitionIndex = 60784;
+inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass17_0_TypeDefinitionIndex = 61921;
 
 	class JIAFOPELMJJ___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::PNFLEMCDMJD* blockHPatch; // 0x10
-		::AODPGPILMKK* archiveData; // 0x18
-		::HPLHOPDDJCM* blockData; // 0x20
-		::JIAFOPELMJJ* __4__this; // 0x28
-		::EBGMOALCIEA* rawData; // 0x30
-		::NICDGKAKNJJ* videoData; // 0x38
-		::CEOABLKMPKE* audioHPatch; // 0x40
-		::EJLIOMPMHHI* queue; // 0x48
-		::CCKEHNGDJJF* audioData; // 0x50
+		::JIAFOPELMJJ* __4__this; // 0x10
+		::CCKEHNGDJJF* audioData; // 0x18
+		::AODPGPILMKK* archiveData; // 0x20
+		::EJLIOMPMHHI* queue; // 0x28
+		::CEOABLKMPKE* audioHPatch; // 0x30
+		::PNFLEMCDMJD* blockHPatch; // 0x38
+		::NICDGKAKNJJ* videoData; // 0x40
+		::EBGMOALCIEA* rawData; // 0x48
+		::HPLHOPDDJCM* blockData; // 0x50
 		::RPG::Client::TextID progressDescText; // 0x58
 		::System::Void _ctor()
 		{

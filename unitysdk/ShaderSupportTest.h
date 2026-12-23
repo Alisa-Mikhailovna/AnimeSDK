@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class Shader; }
 
-#define SHADERSUPPORTTEST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE9C130)
+#define SHADERSUPPORTTEST_CTOR_OFFSET UNITYSDK_OFFSET(0x20D6B640)
 
-inline static constexpr unsigned int ShaderSupportTest_TypeDefinitionIndex = 45059;
+inline static constexpr unsigned int ShaderSupportTest_TypeDefinitionIndex = 45782;
 
 	class ShaderSupportTest : public ::UnityEngine::MonoBehaviour
 	{

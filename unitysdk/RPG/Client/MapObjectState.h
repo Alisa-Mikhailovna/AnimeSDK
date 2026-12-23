@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MapObjectState_TypeDefinitionIndex = 62237;
+	inline static constexpr unsigned int MapObjectState_TypeDefinitionIndex = 63398;
 
 	enum class MapObjectState : ::System::Int32
 	{

@@ -4,9 +4,9 @@
 class INBJBBGLCKJ;
 namespace System { class String; }
 
-#define LHFKLMFLAME_ECIAEOJIOKI_OFFSET UNITYSDK_OFFSET(0xBF48A70)
+#define LHFKLMFLAME_ECIAEOJIOKI_OFFSET UNITYSDK_OFFSET(0xC6A7710)
 
-inline static constexpr unsigned int LHFKLMFLAME_TypeDefinitionIndex = 76722;
+inline static constexpr unsigned int LHFKLMFLAME_TypeDefinitionIndex = 77966;
 
 	class LHFKLMFLAME : public ::System::Object
 	{

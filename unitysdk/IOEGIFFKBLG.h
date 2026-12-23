@@ -6,20 +6,20 @@ class GIPELBHHIHI;
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define IOEGIFFKBLG_CTOR_OFFSET UNITYSDK_OFFSET(0xB833740)
-#define IOEGIFFKBLG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB833840)
-#define IOEGIFFKBLG_DOONENTER_OFFSET UNITYSDK_OFFSET(0xB8338E0)
-#define IOEGIFFKBLG_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xB833960)
+#define IOEGIFFKBLG_CTOR_OFFSET UNITYSDK_OFFSET(0xBEBDEA0)
+#define IOEGIFFKBLG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBEBDFA0)
+#define IOEGIFFKBLG_DOONENTER_OFFSET UNITYSDK_OFFSET(0xBEBE040)
+#define IOEGIFFKBLG_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xBEBE0C0)
 
-inline static constexpr unsigned int IOEGIFFKBLG_TypeDefinitionIndex = 61970;
+inline static constexpr unsigned int IOEGIFFKBLG_TypeDefinitionIndex = 63131;
 
 	class IOEGIFFKBLG : public ::EDLDHDMLJDH
 	{
 	public:
-		::GIPELBHHIHI* NLOIFCLPHAC; // 0xA0
-		::System::String* LOHNGOHDLEK; // 0xA8
-		::System::UInt32 PEEFHNHDBMF; // 0xB0
-		::System::UInt32 JGGDKOCIEGH; // 0xB4
+		::System::String* LOHNGOHDLEK; // 0xA0
+		::GIPELBHHIHI* NLOIFCLPHAC; // 0xA8
+		::System::UInt32 JGGDKOCIEGH; // 0xB0
+		::System::UInt32 PEEFHNHDBMF; // 0xB4
 		::System::UInt32 JAGLDFFBENK; // 0xB8
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::System::UInt32 a2, ::System::UInt32 a3, ::System::String* a4, ::System::UInt32 a5)
 		{

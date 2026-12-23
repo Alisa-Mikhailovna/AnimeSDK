@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindRaycastType_TypeDefinitionIndex = 62222;
+	inline static constexpr unsigned int TimeRewindRaycastType_TypeDefinitionIndex = 63383;
 
 	enum class TimeRewindRaycastType : ::System::Int32
 	{

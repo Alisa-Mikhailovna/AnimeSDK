@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GOCHIGFLNID_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E04BF60)
-#define GOCHIGFLNID_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E04C560)
-#define GOCHIGFLNID_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E04C0D0)
-#define GOCHIGFLNID_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E04B990)
-#define GOCHIGFLNID_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E04BC20)
-#define GOCHIGFLNID_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E04C170)
-#define GOCHIGFLNID_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E04C1C0)
-#define GOCHIGFLNID_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E04BFA0)
-#define GOCHIGFLNID_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E04BBC0)
-#define GOCHIGFLNID_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E04BD90)
-#define GOCHIGFLNID_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E04C030)
-#define GOCHIGFLNID_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E04B910)
+#define GOCHIGFLNID_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EECE1A0)
+#define GOCHIGFLNID_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EECE7A0)
+#define GOCHIGFLNID_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EECE310)
+#define GOCHIGFLNID_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EECDBD0)
+#define GOCHIGFLNID_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EECDE60)
+#define GOCHIGFLNID_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EECE3B0)
+#define GOCHIGFLNID_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EECE400)
+#define GOCHIGFLNID_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EECE1E0)
+#define GOCHIGFLNID_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EECDE00)
+#define GOCHIGFLNID_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EECDFD0)
+#define GOCHIGFLNID_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EECE270)
+#define GOCHIGFLNID_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EECDB50)
 
-inline static constexpr unsigned int GOCHIGFLNID_TypeDefinitionIndex = 14123;
+inline static constexpr unsigned int GOCHIGFLNID_TypeDefinitionIndex = 14489;
 
 	class GOCHIGFLNID : public ::System::Object
 	{
 	public:
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x3D00);
+		}
+
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x12580);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x3D08);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::DANPOJMKNAP*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::DANPOJMKNAP*>**)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x12588);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x12590);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::DANPOJMKNAP*>**)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x3D10);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x3BA0);
+			return (::System::Boolean*)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x2EC0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x3BA1);
+			return (::System::Byte*)UnitySDK::FromName("", "GOCHIGFLNID")->GetStaticField(0x2EC1);
 		}
 
 		static ::System::Void _cctor()

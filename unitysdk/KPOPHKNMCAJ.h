@@ -5,10 +5,10 @@ class FOACJPEHDKO;
 namespace RPG::Client::MechCraft::ViewModel { class MechCraftTalentPointViewModel; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define KPOPHKNMCAJ_CCCKHPAJFEA_OFFSET UNITYSDK_OFFSET(0xBE63510)
-#define KPOPHKNMCAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE65340)
+#define KPOPHKNMCAJ_CCCKHPAJFEA_OFFSET UNITYSDK_OFFSET(0xC595CB0)
+#define KPOPHKNMCAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC597AE0)
 
-inline static constexpr unsigned int KPOPHKNMCAJ_TypeDefinitionIndex = 82472;
+inline static constexpr unsigned int KPOPHKNMCAJ_TypeDefinitionIndex = 84382;
 
 	class KPOPHKNMCAJ : public ::System::Object
 	{

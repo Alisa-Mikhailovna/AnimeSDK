@@ -3,10 +3,10 @@
 class DANFCLODJNK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GONKPJFKLAP_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC2270)
-#define GONKPJFKLAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AC22A0)
+#define GONKPJFKLAP_CTOR_OFFSET UNITYSDK_OFFSET(0x175E38F0)
+#define GONKPJFKLAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175E3920)
 
-inline static constexpr unsigned int GONKPJFKLAP_TypeDefinitionIndex = 55990;
+inline static constexpr unsigned int GONKPJFKLAP_TypeDefinitionIndex = 57119;
 
 	class GONKPJFKLAP
 	{

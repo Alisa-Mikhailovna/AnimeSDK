@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TABehaviorBase.h"
 
-#define CFABNEAPFPG_CTOR_OFFSET UNITYSDK_OFFSET(0xD35F1A0)
-#define CFABNEAPFPG_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xD35F120)
-#define CFABNEAPFPG_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xD35F160)
+#define CFABNEAPFPG_CTOR_OFFSET UNITYSDK_OFFSET(0xDD66220)
+#define CFABNEAPFPG_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xDD661A0)
+#define CFABNEAPFPG_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xDD661E0)
 
-inline static constexpr unsigned int CFABNEAPFPG_TypeDefinitionIndex = 73015;
+inline static constexpr unsigned int CFABNEAPFPG_TypeDefinitionIndex = 74226;
 
 	class CFABNEAPFPG : public ::RPG::Client::TABehaviorBase
 	{

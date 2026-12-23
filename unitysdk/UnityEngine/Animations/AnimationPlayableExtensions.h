@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Playables/PlayableHandle.h"
 namespace UnityEngine { class AnimationClip; }
 
-#define UNITYENGINE_ANIMATIONS_ANIMATIONPLAYABLEEXTENSIONS_SETANIMATEDPROPERTIESINTERNAL_OFFSET UNITYSDK_OFFSET(0x20669270)
+#define UNITYENGINE_ANIMATIONS_ANIMATIONPLAYABLEEXTENSIONS_SETANIMATEDPROPERTIESINTERNAL_OFFSET UNITYSDK_OFFSET(0x21560B80)
 
 namespace UnityEngine::Animations
 {
-	inline static constexpr unsigned int AnimationPlayableExtensions_TypeDefinitionIndex = 5759;
+	inline static constexpr unsigned int AnimationPlayableExtensions_TypeDefinitionIndex = 5772;
 
 	class AnimationPlayableExtensions : public ::System::Object
 	{

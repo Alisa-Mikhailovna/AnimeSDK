@@ -4,12 +4,12 @@
 namespace RPG::GameCore { class ItemConfig; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define RPG_CLIENT_GROWTHMODULE___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD135B0)
-#define RPG_CLIENT_GROWTHMODULE___C__DISPLAYCLASS34_0___SORTANDCLEAN_B__0_OFFSET UNITYSDK_OFFSET(0xDD165F0)
+#define RPG_CLIENT_GROWTHMODULE___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6B5C40)
+#define RPG_CLIENT_GROWTHMODULE___C__DISPLAYCLASS34_0___SORTANDCLEAN_B__0_OFFSET UNITYSDK_OFFSET(0xE6B8CD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GrowthModule___c__DisplayClass34_0_TypeDefinitionIndex = 67522;
+	inline static constexpr unsigned int GrowthModule___c__DisplayClass34_0_TypeDefinitionIndex = 68714;
 
 	class GrowthModule___c__DisplayClass34_0 : public ::System::Object
 	{

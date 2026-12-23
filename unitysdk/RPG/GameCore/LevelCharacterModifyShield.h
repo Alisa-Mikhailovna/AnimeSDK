@@ -7,21 +7,21 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class LevelCharacterModifyShield; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define RPG_GAMECORE_LEVELCHARACTERMODIFYSHIELD_CTOR_OFFSET UNITYSDK_OFFSET(0xF1E5640)
-#define RPG_GAMECORE_LEVELCHARACTERMODIFYSHIELD_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF1E55F0)
-#define RPG_GAMECORE_LEVELCHARACTERMODIFYSHIELD_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF1E55A0)
-#define RPG_GAMECORE_LEVELCHARACTERMODIFYSHIELD_INIT_OFFSET UNITYSDK_OFFSET(0xF1E5520)
+#define RPG_GAMECORE_LEVELCHARACTERMODIFYSHIELD_CTOR_OFFSET UNITYSDK_OFFSET(0xFBACF20)
+#define RPG_GAMECORE_LEVELCHARACTERMODIFYSHIELD_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xFBACED0)
+#define RPG_GAMECORE_LEVELCHARACTERMODIFYSHIELD_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xFBACE80)
+#define RPG_GAMECORE_LEVELCHARACTERMODIFYSHIELD_INIT_OFFSET UNITYSDK_OFFSET(0xFBACE00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelCharacterModifyShield_TypeDefinitionIndex = 58014;
+	inline static constexpr unsigned int LevelCharacterModifyShield_TypeDefinitionIndex = 59145;
 
 	class LevelCharacterModifyShield : public ::CMPGEAFHHDC
 	{
 	public:
 		::RPG::GameCore::GameEntity* Caster; // 0x18
-		::RPG::GameCore::TaskContext* Context; // 0x20
-		::RPG::GameCore::GameEntity* Target; // 0x28
+		::RPG::GameCore::GameEntity* Target; // 0x20
+		::RPG::GameCore::TaskContext* Context; // 0x28
 		::RPG::GameCore::FixPoint Shield; // 0x30
 		::System::Void _ctor()
 		{

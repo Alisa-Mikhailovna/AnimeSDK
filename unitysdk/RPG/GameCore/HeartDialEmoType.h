@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeartDialEmoType_TypeDefinitionIndex = 10529;
+	inline static constexpr unsigned int HeartDialEmoType_TypeDefinitionIndex = 10820;
 
 	enum class HeartDialEmoType : ::System::Int32
 	{

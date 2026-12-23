@@ -4,14 +4,13 @@
 class OGEIHMPCFKA;
 namespace RPG::Client { class GridFightSpotLightTrack; }
 
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS45_2_CTOR_OFFSET UNITYSDK_OFFSET(0xDC83040)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS45_2___SYNCTRACKS_B__4_OFFSET UNITYSDK_OFFSET(0xDC8D4A0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS45_2_CTOR_OFFSET UNITYSDK_OFFSET(0xE62E4D0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS45_2___SYNCTRACKS_B__4_OFFSET UNITYSDK_OFFSET(0xE62E4E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightManager___c__DisplayClass45_2_TypeDefinitionIndex = 66968;
+	inline static constexpr unsigned int GridFightSpotLightManager___c__DisplayClass45_2_TypeDefinitionIndex = 68160;
 
-	template <typename T1, typename T2>
 	class GridFightSpotLightManager___c__DisplayClass45_2 : public ::System::Object
 	{
 	public:

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PropInstanceManageBehavior_RenderType_TypeDefinitionIndex = 72728;
+	inline static constexpr unsigned int PropInstanceManageBehavior_RenderType_TypeDefinitionIndex = 73943;
 
 	enum class PropInstanceManageBehavior_RenderType : ::System::Int32
 	{

@@ -9,20 +9,20 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define EMHHFLMIMKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7CC80)
-#define EMHHFLMIMKI_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1DF7CF10)
-#define EMHHFLMIMKI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF7CCC0)
-#define EMHHFLMIMKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF7CC20)
+#define EMHHFLMIMKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF8E70)
+#define EMHHFLMIMKI_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1EDF9100)
+#define EMHHFLMIMKI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDF8EB0)
+#define EMHHFLMIMKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDF8E10)
 
-inline static constexpr unsigned int EMHHFLMIMKI_TypeDefinitionIndex = 24561;
+inline static constexpr unsigned int EMHHFLMIMKI_TypeDefinitionIndex = 25211;
 
 	class EMHHFLMIMKI : public ::RPG::GameCore::SetDynamicValueBase
 	{
 	public:
-		::System::String* FHLJGDGMMHK; // 0x18
-		::RPG::GameCore::DynamicFloat* PMJKDMDOEDE; // 0x20
-		::RPG::GameCore::TargetEvaluator* MKMCENPANNO; // 0x28
-		::RPG::GameCore::TargetEvaluator* AAHOJJJPFLD; // 0x30
+		::RPG::GameCore::TargetEvaluator* MKMCENPANNO; // 0x18
+		::RPG::GameCore::TargetEvaluator* AAHOJJJPFLD; // 0x20
+		::System::String* FHLJGDGMMHK; // 0x28
+		::RPG::GameCore::DynamicFloat* PMJKDMDOEDE; // 0x30
 		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x38
 		::System::Void _ctor()
 		{

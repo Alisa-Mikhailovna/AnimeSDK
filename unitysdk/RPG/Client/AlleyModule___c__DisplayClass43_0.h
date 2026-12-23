@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ALLEYMODULE___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCFB6F30)
-#define RPG_CLIENT_ALLEYMODULE___C__DISPLAYCLASS43_0___ONFINISHSTAGEMAINMISSION_B__0_OFFSET UNITYSDK_OFFSET(0xCFCF380)
+#define RPG_CLIENT_ALLEYMODULE___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8A7400)
+#define RPG_CLIENT_ALLEYMODULE___C__DISPLAYCLASS43_0___ONFINISHSTAGEMAINMISSION_B__0_OFFSET UNITYSDK_OFFSET(0xD8BF8C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AlleyModule___c__DisplayClass43_0_TypeDefinitionIndex = 63667;
+	inline static constexpr unsigned int AlleyModule___c__DisplayClass43_0_TypeDefinitionIndex = 64844;
 
 	class AlleyModule___c__DisplayClass43_0 : public ::System::Object
 	{

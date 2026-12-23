@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class IJKJDMEMJND;
 
-#define DICAKOGDNAD_BEDEBOCHANL_OFFSET UNITYSDK_OFFSET(0xF962380)
+#define DICAKOGDNAD_BEDEBOCHANL_OFFSET UNITYSDK_OFFSET(0x109D7490)
 
-inline static constexpr unsigned int DICAKOGDNAD_TypeDefinitionIndex = 61355;
+inline static constexpr unsigned int DICAKOGDNAD_TypeDefinitionIndex = 62492;
 
 	class DICAKOGDNAD : public ::System::Object
 	{

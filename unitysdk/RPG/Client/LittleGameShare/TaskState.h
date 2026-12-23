@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int TaskState_TypeDefinitionIndex = 37935;
+	inline static constexpr unsigned int TaskState_TypeDefinitionIndex = 38595;
 
 	enum class TaskState : ::System::Int32
 	{

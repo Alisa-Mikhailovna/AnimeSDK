@@ -4,12 +4,12 @@
 namespace RPG::Client { class PlanetFesActiveBuff; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS48_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE641300)
-#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS48_0___FINDACTIVEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0xE65B0E0)
+#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS48_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEFB5020)
+#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS48_0___FINDACTIVEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0xEFCE8E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesModule___c__DisplayClass48_0_TypeDefinitionIndex = 68593;
+	inline static constexpr unsigned int PlanetFesModule___c__DisplayClass48_0_TypeDefinitionIndex = 69785;
 
 	class PlanetFesModule___c__DisplayClass48_0 : public ::System::Object
 	{

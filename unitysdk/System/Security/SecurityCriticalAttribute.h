@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_SECURITY_SECURITYCRITICALATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D276150)
+#define SYSTEM_SECURITY_SECURITYCRITICALATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0B4BD0)
 
 namespace System::Security
 {

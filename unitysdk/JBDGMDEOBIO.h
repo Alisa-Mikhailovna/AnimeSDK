@@ -7,20 +7,19 @@ namespace RPG::Client { class CameraNormalConfigData; }
 namespace RPG::GameCore { class VCameraConfig; }
 namespace RPG::GameCore { class VCameraNoiseChange; }
 
-#define JBDGMDEOBIO_CTOR_OFFSET UNITYSDK_OFFSET(0xB8A02A0)
-#define JBDGMDEOBIO_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0xB8A01F0)
+#define JBDGMDEOBIO_CTOR_OFFSET UNITYSDK_OFFSET(0xBF75130)
+#define JBDGMDEOBIO_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0xBF75080)
 
-inline static constexpr unsigned int JBDGMDEOBIO_TypeDefinitionIndex = 71519;
+inline static constexpr unsigned int JBDGMDEOBIO_TypeDefinitionIndex = 72725;
 
 	class JBDGMDEOBIO : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::VCameraConfig* FABCCDICDLO; // 0x10
-		::RPG::GameCore::VCameraNoiseChange* LBGILPDAFBN; // 0x18
-		::RPG::Client::CameraNormalConfigData* GKBIFKOLEJF; // 0x20
-		::System::Boolean EDNMLBJKFEA; // 0x28
-		::System::Byte _padding0[0x3];
-		::RPG::GameCore::TurnState FFNOGLPGGIO; // 0x2C
+		::RPG::GameCore::VCameraNoiseChange* LBGILPDAFBN; // 0x10
+		::RPG::Client::CameraNormalConfigData* GKBIFKOLEJF; // 0x18
+		::RPG::GameCore::VCameraConfig* FABCCDICDLO; // 0x20
+		::RPG::GameCore::TurnState FFNOGLPGGIO; // 0x28
+		::System::Boolean EDNMLBJKFEA; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JBDGMDEOBIO_CTOR_OFFSET))(this);

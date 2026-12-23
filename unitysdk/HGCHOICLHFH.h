@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AbortTargetSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HGCHOICLHFH_CTOR_OFFSET UNITYSDK_OFFSET(0x16BDB400)
-#define HGCHOICLHFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BDB430)
+#define HGCHOICLHFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1774F530)
+#define HGCHOICLHFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1774F560)
 
-inline static constexpr unsigned int HGCHOICLHFH_TypeDefinitionIndex = 53370;
+inline static constexpr unsigned int HGCHOICLHFH_TypeDefinitionIndex = 54483;
 
 	class HGCHOICLHFH
 	{

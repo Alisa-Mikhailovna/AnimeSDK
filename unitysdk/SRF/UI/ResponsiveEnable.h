@@ -3,12 +3,12 @@
 #include "unitysdk/SRF/UI/ResponsiveBase.h"
 namespace System { class Object; }
 
-#define SRF_UI_RESPONSIVEENABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20030270)
-#define SRF_UI_RESPONSIVEENABLE_REFRESH_OFFSET UNITYSDK_OFFSET(0x2002FFF0)
+#define SRF_UI_RESPONSIVEENABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20F2B8B0)
+#define SRF_UI_RESPONSIVEENABLE_REFRESH_OFFSET UNITYSDK_OFFSET(0x20F2B630)
 
 namespace SRF::UI
 {
-	inline static constexpr unsigned int ResponsiveEnable_TypeDefinitionIndex = 36312;
+	inline static constexpr unsigned int ResponsiveEnable_TypeDefinitionIndex = 37070;
 
 	class ResponsiveEnable : public ::SRF::UI::ResponsiveBase
 	{

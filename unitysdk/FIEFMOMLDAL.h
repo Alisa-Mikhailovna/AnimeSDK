@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterStealthState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FIEFMOMLDAL_CTOR_OFFSET UNITYSDK_OFFSET(0x166C6470)
-#define FIEFMOMLDAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166C64A0)
+#define FIEFMOMLDAL_CTOR_OFFSET UNITYSDK_OFFSET(0x171F7A40)
+#define FIEFMOMLDAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171F7A70)
 
-inline static constexpr unsigned int FIEFMOMLDAL_TypeDefinitionIndex = 54387;
+inline static constexpr unsigned int FIEFMOMLDAL_TypeDefinitionIndex = 55516;
 
 	class FIEFMOMLDAL
 	{

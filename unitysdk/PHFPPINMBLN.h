@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/PlayerHitReason.h"
 #include "unitysdk/System/Object.h"
 
-#define PHFPPINMBLN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBAC4D0)
+#define PHFPPINMBLN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA068F0)
 
-inline static constexpr unsigned int PHFPPINMBLN_TypeDefinitionIndex = 43333;
+inline static constexpr unsigned int PHFPPINMBLN_TypeDefinitionIndex = 43981;
 
 	class PHFPPINMBLN : public ::System::Object
 	{

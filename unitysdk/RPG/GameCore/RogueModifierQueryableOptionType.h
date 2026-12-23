@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueModifierQueryableOptionType_TypeDefinitionIndex = 18121;
+	inline static constexpr unsigned int RogueModifierQueryableOptionType_TypeDefinitionIndex = 18741;
 
 	enum class RogueModifierQueryableOptionType : ::System::Int32
 	{

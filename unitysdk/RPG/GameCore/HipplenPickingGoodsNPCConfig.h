@@ -8,12 +8,12 @@ namespace RPG::GameCore { class HipplenRequireGoodsConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HIPPLENPICKINGGOODSNPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E982E80)
-#define RPG_GAMECORE_HIPPLENPICKINGGOODSNPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E982B30)
+#define RPG_GAMECORE_HIPPLENPICKINGGOODSNPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85C8B0)
+#define RPG_GAMECORE_HIPPLENPICKINGGOODSNPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85C560)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenPickingGoodsNPCConfig_TypeDefinitionIndex = 16965;
+	inline static constexpr unsigned int HipplenPickingGoodsNPCConfig_TypeDefinitionIndex = 17580;
 
 	class HipplenPickingGoodsNPCConfig : public ::RPG::GameCore::JsonConfig
 	{

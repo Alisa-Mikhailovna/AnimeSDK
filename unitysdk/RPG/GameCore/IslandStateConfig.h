@@ -7,13 +7,13 @@ namespace RPG::GameCore { class IslandStateConditionSet; }
 namespace RPG::GameCore { class IslandStateConfig; }
 namespace SimpleJSON { class JSONNode; }
 
-#define RPG_GAMECORE_ISLANDSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A10C0)
-#define RPG_GAMECORE_ISLANDSTATECONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E9A10D0)
-#define RPG_GAMECORE_ISLANDSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9A0F90)
+#define RPG_GAMECORE_ISLANDSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F87AA40)
+#define RPG_GAMECORE_ISLANDSTATECONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F87AA50)
+#define RPG_GAMECORE_ISLANDSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F87A910)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IslandStateConfig_TypeDefinitionIndex = 19321;
+	inline static constexpr unsigned int IslandStateConfig_TypeDefinitionIndex = 19948;
 
 	class IslandStateConfig : public ::RPG::GameCore::JsonConfig
 	{

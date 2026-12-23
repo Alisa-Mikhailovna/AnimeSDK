@@ -6,12 +6,12 @@
 namespace RPG::GameCore { class GameWorld; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_YCORRECTIONENABLEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF47ADD0)
-#define RPGTOOLS_TIMELINE_YCORRECTIONENABLEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xF47AD50)
+#define RPGTOOLS_TIMELINE_YCORRECTIONENABLEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4F560)
+#define RPGTOOLS_TIMELINE_YCORRECTIONENABLEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xFE4F4E0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int YCorrectionEnableBehaviour_TypeDefinitionIndex = 49458;
+	inline static constexpr unsigned int YCorrectionEnableBehaviour_TypeDefinitionIndex = 50319;
 
 	class YCorrectionEnableBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

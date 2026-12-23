@@ -5,11 +5,11 @@ namespace RPG::GameCore { class GroupInitMemberEntityAnimParameter; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NJINMHEDJEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F5070)
-#define NJINMHEDJEJ_MFPDHJLPHFA_OFFSET UNITYSDK_OFFSET(0xC4F5490)
-#define NJINMHEDJEJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4F50A0)
+#define NJINMHEDJEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA2C50)
+#define NJINMHEDJEJ_MFPDHJLPHFA_OFFSET UNITYSDK_OFFSET(0xCCA3070)
+#define NJINMHEDJEJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA2C80)
 
-inline static constexpr unsigned int NJINMHEDJEJ_TypeDefinitionIndex = 54073;
+inline static constexpr unsigned int NJINMHEDJEJ_TypeDefinitionIndex = 55202;
 
 	class NJINMHEDJEJ
 	{

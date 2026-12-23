@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DeployBoardState_TypeDefinitionIndex = 24959;
+	inline static constexpr unsigned int DeployBoardState_TypeDefinitionIndex = 25614;
 
 	enum class DeployBoardState : ::System::Int32
 	{

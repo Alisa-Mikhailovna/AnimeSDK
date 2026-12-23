@@ -6,10 +6,10 @@ class KNFCEJEJINK;
 namespace RPG::Client::Prop { class ChimeraDuelShopViewEffectBase; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GDAACOIKPFC_CTOR_OFFSET UNITYSDK_OFFSET(0x168C74C0)
-#define GDAACOIKPFC_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0x168C7440)
+#define GDAACOIKPFC_CTOR_OFFSET UNITYSDK_OFFSET(0x1740F140)
+#define GDAACOIKPFC_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0x1740F0C0)
 
-inline static constexpr unsigned int GDAACOIKPFC_TypeDefinitionIndex = 81091;
+inline static constexpr unsigned int GDAACOIKPFC_TypeDefinitionIndex = 82996;
 
 	class GDAACOIKPFC : public ::HBLDGJCDJPF
 	{

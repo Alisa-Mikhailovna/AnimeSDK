@@ -3,7 +3,7 @@
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int IImmutableDictionary_2_TypeDefinitionIndex = 6602;
+	inline static constexpr unsigned int IImmutableDictionary_2_TypeDefinitionIndex = 6615;
 
 	template <typename T1, typename T2>
 	class IImmutableDictionary_2

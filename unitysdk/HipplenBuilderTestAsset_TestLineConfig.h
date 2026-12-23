@@ -5,9 +5,9 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HIPPLENBUILDERTESTASSET_TESTLINECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D8FB90)
+#define HIPPLENBUILDERTESTASSET_TESTLINECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x178D8800)
 
-inline static constexpr unsigned int HipplenBuilderTestAsset_TestLineConfig_TypeDefinitionIndex = 48262;
+inline static constexpr unsigned int HipplenBuilderTestAsset_TestLineConfig_TypeDefinitionIndex = 49108;
 
 	class HipplenBuilderTestAsset_TestLineConfig : public ::System::Object
 	{

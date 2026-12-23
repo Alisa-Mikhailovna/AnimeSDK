@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-inline static constexpr unsigned int MBLNDHDDPPD___c__DisplayClass18_0_TypeDefinitionIndex = 55520;
+inline static constexpr unsigned int MBLNDHDDPPD___c__DisplayClass18_0_TypeDefinitionIndex = 56649;
 
 	struct alignas(8) MBLNDHDDPPD___c__DisplayClass18_0
 	{

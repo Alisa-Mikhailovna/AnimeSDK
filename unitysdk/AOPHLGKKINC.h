@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int AOPHLGKKINC_TypeDefinitionIndex = 44563;
+inline static constexpr unsigned int AOPHLGKKINC_TypeDefinitionIndex = 45221;
 
 	class AOPHLGKKINC : public ::System::Object
 	{

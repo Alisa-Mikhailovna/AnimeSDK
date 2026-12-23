@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterAdventureSomatoType_TypeDefinitionIndex = 16721;
+	inline static constexpr unsigned int CharacterAdventureSomatoType_TypeDefinitionIndex = 17156;
 
 	enum class CharacterAdventureSomatoType : ::System::Int32
 	{

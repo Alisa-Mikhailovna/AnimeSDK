@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnCountCalcMethod_TypeDefinitionIndex = 18455;
+	inline static constexpr unsigned int TurnCountCalcMethod_TypeDefinitionIndex = 19075;
 
 	enum class TurnCountCalcMethod : ::System::Int32
 	{

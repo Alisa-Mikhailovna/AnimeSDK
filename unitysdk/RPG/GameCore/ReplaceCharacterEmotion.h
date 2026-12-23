@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class ReplaceCharacterEmotion; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_REPLACECHARACTEREMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBA00B0)
-#define RPG_GAMECORE_REPLACECHARACTEREMOTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBA00C0)
-#define RPG_GAMECORE_REPLACECHARACTEREMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBA0080)
+#define RPG_GAMECORE_REPLACECHARACTEREMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA781A0)
+#define RPG_GAMECORE_REPLACECHARACTEREMOTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA781B0)
+#define RPG_GAMECORE_REPLACECHARACTEREMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA78170)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ReplaceCharacterEmotion_TypeDefinitionIndex = 22822;
+	inline static constexpr unsigned int ReplaceCharacterEmotion_TypeDefinitionIndex = 23470;
 
 	class ReplaceCharacterEmotion : public ::RPG::GameCore::TaskConfig
 	{

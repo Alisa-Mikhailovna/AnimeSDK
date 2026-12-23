@@ -7,7 +7,7 @@ class BMNBIGCFJJB;
 class CONGPILMBPA;
 class KKPJOMHOLPJ;
 class MHHGNECMODJ;
-class MIADGHGEBPJ_MFPPNLHPEND;
+class MIADGHGEBPJ_FOPMNOHCCFG;
 namespace RPG::Client { template <typename T1, typename T2, typename T3> class TwoKeyDictionary_3; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class PlayNPCBubbleTalk; }
@@ -16,52 +16,52 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class LinkedList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIADGHGEBPJ_AKPPGEJAGKG_OFFSET UNITYSDK_OFFSET(0xC1EDDB0)
-#define MIADGHGEBPJ_BBPGLNALNNN_OFFSET UNITYSDK_OFFSET(0xC1FF590)
-#define MIADGHGEBPJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xC200200)
-#define MIADGHGEBPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC1EE740)
-#define MIADGHGEBPJ_DBNNNGCPMPM_OFFSET UNITYSDK_OFFSET(0xC1FEA40)
-#define MIADGHGEBPJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1ECA20)
-#define MIADGHGEBPJ_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xC1EE430)
-#define MIADGHGEBPJ_DLEKKNLMCHC_OFFSET UNITYSDK_OFFSET(0xC1FFFA0)
-#define MIADGHGEBPJ_FCENOKKCPNE_OFFSET UNITYSDK_OFFSET(0xC1FEFD0)
-#define MIADGHGEBPJ_FMLAGEANDLM_OFFSET UNITYSDK_OFFSET(0xC1FF1A0)
-#define MIADGHGEBPJ_GET_UNIQUENAME_OFFSET UNITYSDK_OFFSET(0xC2001F0)
-#define MIADGHGEBPJ_IFGBLJFKAMN_OFFSET UNITYSDK_OFFSET(0xC1EEDF0)
-#define MIADGHGEBPJ_INIJCJJLPKM_OFFSET UNITYSDK_OFFSET(0xC1ED3D0)
-#define MIADGHGEBPJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC1ECD80)
-#define MIADGHGEBPJ_JLFABLDDFNN_OFFSET UNITYSDK_OFFSET(0xC1FED70)
-#define MIADGHGEBPJ_MODHBCKPJPB_OFFSET UNITYSDK_OFFSET(0xC1FF9B0)
-#define MIADGHGEBPJ_NKAHOBJOGNE_OFFSET UNITYSDK_OFFSET(0xC1FE920)
-#define MIADGHGEBPJ_OOENBABOOMK_OFFSET UNITYSDK_OFFSET(0xC1EDE90)
-#define MIADGHGEBPJ_PKDJLGFKJKM_OFFSET UNITYSDK_OFFSET(0xC1FF290)
+#define MIADGHGEBPJ_AKPPGEJAGKG_OFFSET UNITYSDK_OFFSET(0xC98AD10)
+#define MIADGHGEBPJ_BBPGLNALNNN_OFFSET UNITYSDK_OFFSET(0xC98A2A0)
+#define MIADGHGEBPJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xC98B840)
+#define MIADGHGEBPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC9888D0)
+#define MIADGHGEBPJ_DBNNNGCPMPM_OFFSET UNITYSDK_OFFSET(0xC989080)
+#define MIADGHGEBPJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC9889D0)
+#define MIADGHGEBPJ_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xC98AE20)
+#define MIADGHGEBPJ_DLEKKNLMCHC_OFFSET UNITYSDK_OFFSET(0xC98B5E0)
+#define MIADGHGEBPJ_FCENOKKCPNE_OFFSET UNITYSDK_OFFSET(0xC989610)
+#define MIADGHGEBPJ_FMLAGEANDLM_OFFSET UNITYSDK_OFFSET(0xC9897E0)
+#define MIADGHGEBPJ_GET_UNIQUENAME_OFFSET UNITYSDK_OFFSET(0xC98B830)
+#define MIADGHGEBPJ_IFGBLJFKAMN_OFFSET UNITYSDK_OFFSET(0xC98AF50)
+#define MIADGHGEBPJ_INIJCJJLPKM_OFFSET UNITYSDK_OFFSET(0xC9898D0)
+#define MIADGHGEBPJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC988C60)
+#define MIADGHGEBPJ_JLFABLDDFNN_OFFSET UNITYSDK_OFFSET(0xC9893B0)
+#define MIADGHGEBPJ_MODHBCKPJPB_OFFSET UNITYSDK_OFFSET(0xC98A6C0)
+#define MIADGHGEBPJ_NKAHOBJOGNE_OFFSET UNITYSDK_OFFSET(0xC988B40)
+#define MIADGHGEBPJ_OOENBABOOMK_OFFSET UNITYSDK_OFFSET(0xC98AD70)
+#define MIADGHGEBPJ_PKDJLGFKJKM_OFFSET UNITYSDK_OFFSET(0xC989FA0)
 
-inline static constexpr unsigned int MIADGHGEBPJ_TypeDefinitionIndex = 58674;
+inline static constexpr unsigned int MIADGHGEBPJ_TypeDefinitionIndex = 59805;
 
 	class MIADGHGEBPJ : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::LinkedList_1<::System::Object*>* OMDOJLJEJEM; // 0x10
-		::RPG::Client::TwoKeyDictionary_3<::System::Int32, ::System::Int32, ::System::Int32>* HFPAMFHJJMG; // 0x18
-		::System::String* _UniqueName_k__BackingField; // 0x20
-		::System::Collections::Generic::List_1<::KKPJOMHOLPJ*>* GFFAGJOELCH; // 0x28
-		::System::Collections::Generic::LinkedList_1<::System::Object*>* NMHGPOINNDE; // 0x30
-		::RPG::GameCore::GameEntity* CFKHNPGEAJA; // 0x38
-		::MHHGNECMODJ* JHFKOHNKLMH; // 0x40
-		::System::Single HBDJCFFDGDD; // 0x48
-		::System::Single BDDGMAOMCPI; // 0x4C
-		::System::Boolean DKLMKMCGGPC; // 0x50
-		::System::Byte _padding0[0x3];
+		::System::Collections::Generic::LinkedList_1<::System::Object*>* NMHGPOINNDE; // 0x10
+		::MHHGNECMODJ* JHFKOHNKLMH; // 0x18
+		::System::Collections::Generic::LinkedList_1<::System::Object*>* OMDOJLJEJEM; // 0x20
+		::RPG::GameCore::GameEntity* CFKHNPGEAJA; // 0x28
+		::System::String* _UniqueName_k__BackingField; // 0x30
+		::System::Collections::Generic::List_1<::KKPJOMHOLPJ*>* GFFAGJOELCH; // 0x38
+		::RPG::Client::TwoKeyDictionary_3<::System::Int32, ::System::Int32, ::System::Int32>* HFPAMFHJJMG; // 0x40
+		::System::Single IKPGEMHGIME; // 0x48
+		::System::Single BHHHGKKOFAK; // 0x4C
+		::System::Single HBDJCFFDGDD; // 0x50
 		::System::Single LAMPDMCDDLF; // 0x54
-		::System::Single BPAIDCADMDO; // 0x58
-		::System::Single FNKPBGKLFED; // 0x5C
-		::System::Single BHHHGKKOFAK; // 0x60
-		::System::Single IKPGEMHGIME; // 0x64
-		::System::Single OIKOMNFPCDD; // 0x68
-		::System::Single FGFCCDEBKJA; // 0x6C
+		::System::Single BDDGMAOMCPI; // 0x58
+		::System::Boolean DKLMKMCGGPC; // 0x5C
+		::System::Byte _padding0[0x3];
+		::System::Single FNKPBGKLFED; // 0x60
+		::System::Single FGFCCDEBKJA; // 0x64
+		::System::Single BPAIDCADMDO; // 0x68
+		::System::Single OIKOMNFPCDD; // 0x6C
 		static ::Il2CppArray<::System::Int32>** StaticGet_EMFIHCCMNII()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("", "MIADGHGEBPJ")->GetStaticField(0x73440);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("", "MIADGHGEBPJ")->GetStaticField(0x787B0);
 		}
 
 		// static const ::System::Object OBJJKPKOLKM; // 0x0
@@ -126,9 +126,9 @@ inline static constexpr unsigned int MIADGHGEBPJ_TypeDefinitionIndex = 58674;
 			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Object*))((::PBYTE)hIl2Cpp + MIADGHGEBPJ_FMLAGEANDLM_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void MODHBCKPJPB(::MIADGHGEBPJ_MFPPNLHPEND* a1)
+		::System::Void MODHBCKPJPB(::MIADGHGEBPJ_FOPMNOHCCFG* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::MIADGHGEBPJ_MFPPNLHPEND*))((::PBYTE)hIl2Cpp + MIADGHGEBPJ_MODHBCKPJPB_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::MIADGHGEBPJ_FOPMNOHCCFG*))((::PBYTE)hIl2Cpp + MIADGHGEBPJ_MODHBCKPJPB_OFFSET))(this, a1);
 		}
 
 		::System::Void NKAHOBJOGNE()

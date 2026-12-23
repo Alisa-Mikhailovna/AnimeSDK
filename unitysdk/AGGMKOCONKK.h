@@ -4,9 +4,9 @@
 class CBOAHKAAECG;
 class KGMBGMIGHOE;
 
-#define AGGMKOCONKK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD5E6B00)
+#define AGGMKOCONKK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xF5654A0)
 
-inline static constexpr unsigned int AGGMKOCONKK_TypeDefinitionIndex = 78122;
+inline static constexpr unsigned int AGGMKOCONKK_TypeDefinitionIndex = 79367;
 
 	class AGGMKOCONKK : public ::System::Object
 	{

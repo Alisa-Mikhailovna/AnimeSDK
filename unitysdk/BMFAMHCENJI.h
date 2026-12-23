@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BMFAMHCENJI_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1EBAB110)
+#define BMFAMHCENJI_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1FA0B460)
 
-inline static constexpr unsigned int BMFAMHCENJI_TypeDefinitionIndex = 10701;
+inline static constexpr unsigned int BMFAMHCENJI_TypeDefinitionIndex = 10992;
 
 	class BMFAMHCENJI : public ::System::Object
 	{

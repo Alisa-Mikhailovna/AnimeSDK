@@ -4,10 +4,10 @@
 class KAAMFILLIND;
 namespace RPG::GameCore { class DiceCombatAIEffectEvaluatorConfig_DiceOddOrEvenCount; }
 
-#define ENBFGOGFELD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D786900)
-#define ENBFGOGFELD_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D786910)
+#define ENBFGOGFELD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C9910)
+#define ENBFGOGFELD_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E5C9920)
 
-inline static constexpr unsigned int ENBFGOGFELD_TypeDefinitionIndex = 37138;
+inline static constexpr unsigned int ENBFGOGFELD_TypeDefinitionIndex = 37798;
 
 	class ENBFGOGFELD : public ::PNECKGBKMEL
 	{

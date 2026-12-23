@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class HoyoTag; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define OIDDJJLHGKO_CLEAR_OFFSET UNITYSDK_OFFSET(0xC731A90)
-#define OIDDJJLHGKO_CTOR_OFFSET UNITYSDK_OFFSET(0xC731B20)
+#define OIDDJJLHGKO_CLEAR_OFFSET UNITYSDK_OFFSET(0xCF60510)
+#define OIDDJJLHGKO_CTOR_OFFSET UNITYSDK_OFFSET(0xCF605A0)
 
-inline static constexpr unsigned int OIDDJJLHGKO_TypeDefinitionIndex = 75943;
+inline static constexpr unsigned int OIDDJJLHGKO_TypeDefinitionIndex = 77175;
 
 	class OIDDJJLHGKO : public ::System::Object
 	{

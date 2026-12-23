@@ -7,19 +7,19 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::ObjectModel { template <typename T> class ReadOnlyCollection_1; }
 
-#define RPG_CLIENT_FATERIN_CARD_FATERINCARDKEYWORDLISTVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD9026A0)
-#define RPG_CLIENT_FATERIN_CARD_FATERINCARDKEYWORDLISTVIEWMODEL_GET_HASKEYWORDS_OFFSET UNITYSDK_OFFSET(0xD902B30)
-#define RPG_CLIENT_FATERIN_CARD_FATERINCARDKEYWORDLISTVIEWMODEL_GET_KEYWORDS_OFFSET UNITYSDK_OFFSET(0xD902AF0)
+#define RPG_CLIENT_FATERIN_CARD_FATERINCARDKEYWORDLISTVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE2449A0)
+#define RPG_CLIENT_FATERIN_CARD_FATERINCARDKEYWORDLISTVIEWMODEL_GET_HASKEYWORDS_OFFSET UNITYSDK_OFFSET(0xE247D10)
+#define RPG_CLIENT_FATERIN_CARD_FATERINCARDKEYWORDLISTVIEWMODEL_GET_KEYWORDS_OFFSET UNITYSDK_OFFSET(0xE247CD0)
 
 namespace RPG::Client::FateRin::Card
 {
-	inline static constexpr unsigned int FateRinCardKeywordListViewModel_TypeDefinitionIndex = 83920;
+	inline static constexpr unsigned int FateRinCardKeywordListViewModel_TypeDefinitionIndex = 85847;
 
 	class FateRinCardKeywordListViewModel : public ::RPG::Client::FateRin::BaseViewModel
 	{
 	public:
-		::System::Collections::ObjectModel::ReadOnlyCollection_1<::RPG::Client::FateRin::Card::IFateRinCardKeywordViewModel*>* _Keywords_ReadOnly; // 0x20
-		::Il2CppArray<::RPG::Client::FateRin::Card::IFateRinCardKeywordViewModel*>* _Keywords; // 0x28
+		::Il2CppArray<::RPG::Client::FateRin::Card::IFateRinCardKeywordViewModel*>* _Keywords; // 0x20
+		::System::Collections::ObjectModel::ReadOnlyCollection_1<::RPG::Client::FateRin::Card::IFateRinCardKeywordViewModel*>* _Keywords_ReadOnly; // 0x28
 		::System::Void _ctor(::System::Collections::Generic::IEnumerable_1<::KMGFDBOANJO*>* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IEnumerable_1<::KMGFDBOANJO*>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_FATERIN_CARD_FATERINCARDKEYWORDLISTVIEWMODEL_CTOR_OFFSET))(this, a1);

@@ -3,18 +3,18 @@
 #include "unitysdk/MiHoYo/SDK/PC/OS/HoYoChannelAsyncParams.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B7AE0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYPARAMS_TOJSONWITHREQUESTID_OFFSET UNITYSDK_OFFSET(0x1D0B7AD0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7AC0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEEA490)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYPARAMS_TOJSONWITHREQUESTID_OFFSET UNITYSDK_OFFSET(0x1DEFC0A0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFC090)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelQueryParams_TypeDefinitionIndex = 8614;
+	inline static constexpr unsigned int HoYoChannelQueryParams_TypeDefinitionIndex = 8687;
 
 	class HoYoChannelQueryParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{
 	public:
-		::System::String* key; // 0x18
+		::System::String* key; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELQUERYPARAMS_CTOR_OFFSET))(this);

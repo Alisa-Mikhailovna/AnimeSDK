@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EEOMEIAMNMB_TypeDefinitionIndex = 27789;
+inline static constexpr unsigned int EEOMEIAMNMB_TypeDefinitionIndex = 28507;
 
 	enum class EEOMEIAMNMB : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 class KKGGBIEDPKJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOMOCIDLCDM_CTOR_OFFSET UNITYSDK_OFFSET(0xC890780)
-#define OOMOCIDLCDM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8907B0)
+#define OOMOCIDLCDM_CTOR_OFFSET UNITYSDK_OFFSET(0xD095BA0)
+#define OOMOCIDLCDM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD095BD0)
 
-inline static constexpr unsigned int OOMOCIDLCDM_TypeDefinitionIndex = 56069;
+inline static constexpr unsigned int OOMOCIDLCDM_TypeDefinitionIndex = 57198;
 
 	class OOMOCIDLCDM
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int HoYoSDKWebView_JoyPadCloseBtn_TypeDefinitionIndex = 47807;
+	inline static constexpr unsigned int HoYoSDKWebView_JoyPadCloseBtn_TypeDefinitionIndex = 48650;
 
 	class HoYoSDKWebView_JoyPadCloseBtn : public ::System::Object
 	{

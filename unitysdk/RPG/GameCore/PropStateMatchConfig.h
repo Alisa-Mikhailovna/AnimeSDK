@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropStateMatchConfig; }
 
-#define RPG_GAMECORE_PROPSTATEMATCHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB71E80)
-#define RPG_GAMECORE_PROPSTATEMATCHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB71D60)
+#define RPG_GAMECORE_PROPSTATEMATCHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA49C10)
+#define RPG_GAMECORE_PROPSTATEMATCHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA49AF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropStateMatchConfig_TypeDefinitionIndex = 22439;
+	inline static constexpr unsigned int PropStateMatchConfig_TypeDefinitionIndex = 23086;
 
 	class PropStateMatchConfig : public ::RPG::GameCore::JsonConfig
 	{

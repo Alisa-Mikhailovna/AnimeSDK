@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchMascotSetHudActive; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DGGPLJEDHGH_CTOR_OFFSET UNITYSDK_OFFSET(0xF41BFE0)
-#define DGGPLJEDHGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF41C010)
+#define DGGPLJEDHGH_CTOR_OFFSET UNITYSDK_OFFSET(0x103620B0)
+#define DGGPLJEDHGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x103620E0)
 
-inline static constexpr unsigned int DGGPLJEDHGH_TypeDefinitionIndex = 60017;
+inline static constexpr unsigned int DGGPLJEDHGH_TypeDefinitionIndex = 61153;
 
 	class DGGPLJEDHGH
 	{

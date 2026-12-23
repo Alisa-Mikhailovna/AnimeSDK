@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_STAGEHARMONYVELOCITYSIGNALMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEBC9D00)
+#define RPG_CLIENT_STAGEHARMONYVELOCITYSIGNALMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF540820)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageHarmonyVelocitySignalMonoPlugin_TypeDefinitionIndex = 72984;
+	inline static constexpr unsigned int StageHarmonyVelocitySignalMonoPlugin_TypeDefinitionIndex = 74195;
 
 	class StageHarmonyVelocitySignalMonoPlugin
 	{

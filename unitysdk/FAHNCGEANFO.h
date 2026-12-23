@@ -4,9 +4,9 @@
 class HKOEAOPNEAC;
 namespace RPG::Client { class RogueGambleBaseFunc; }
 
-#define FAHNCGEANFO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1658F9D0)
+#define FAHNCGEANFO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17069770)
 
-inline static constexpr unsigned int FAHNCGEANFO_TypeDefinitionIndex = 69169;
+inline static constexpr unsigned int FAHNCGEANFO_TypeDefinitionIndex = 70370;
 
 	class FAHNCGEANFO : public ::System::Object
 	{

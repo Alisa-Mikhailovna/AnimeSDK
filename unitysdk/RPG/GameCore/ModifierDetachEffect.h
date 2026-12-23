@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ModifierDetachEffect; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MODIFIERDETACHEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA8320)
-#define RPG_GAMECORE_MODIFIERDETACHEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAA8330)
-#define RPG_GAMECORE_MODIFIERDETACHEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA82E0)
+#define RPG_GAMECORE_MODIFIERDETACHEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F952890)
+#define RPG_GAMECORE_MODIFIERDETACHEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9528A0)
+#define RPG_GAMECORE_MODIFIERDETACHEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F952850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierDetachEffect_TypeDefinitionIndex = 23913;
+	inline static constexpr unsigned int ModifierDetachEffect_TypeDefinitionIndex = 24563;
 
 	class ModifierDetachEffect : public ::RPG::GameCore::TaskConfig
 	{

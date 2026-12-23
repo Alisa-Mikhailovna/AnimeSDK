@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EAMOLJFMKHM_TypeDefinitionIndex = 25772;
+inline static constexpr unsigned int EAMOLJFMKHM_TypeDefinitionIndex = 26430;
 
 	enum class EAMOLJFMKHM : ::System::Int32
 	{

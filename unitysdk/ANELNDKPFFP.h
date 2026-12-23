@@ -4,11 +4,11 @@ namespace RPG::Client { class MemberData; }
 namespace RPG::GameCore { class AdventureModifyTeamPlayerSP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ANELNDKPFFP_CTOR_OFFSET UNITYSDK_OFFSET(0x166FE830)
-#define ANELNDKPFFP_NHPGBFLLCCH_OFFSET UNITYSDK_OFFSET(0x166FEE90)
-#define ANELNDKPFFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166FE860)
+#define ANELNDKPFFP_CTOR_OFFSET UNITYSDK_OFFSET(0x170B2EC0)
+#define ANELNDKPFFP_NHPGBFLLCCH_OFFSET UNITYSDK_OFFSET(0x170B3520)
+#define ANELNDKPFFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170B2EF0)
 
-inline static constexpr unsigned int ANELNDKPFFP_TypeDefinitionIndex = 59142;
+inline static constexpr unsigned int ANELNDKPFFP_TypeDefinitionIndex = 60274;
 
 	class ANELNDKPFFP
 	{

@@ -4,18 +4,18 @@
 class OGIFJNIGHBO;
 namespace System { class Object; }
 
-#define OGIFJNIGHBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0FCEF0)
-#define OGIFJNIGHBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0FCF30)
-#define OGIFJNIGHBO___C___CCTOR_B__128_0_OFFSET UNITYSDK_OFFSET(0x1F0FCF40)
+#define OGIFJNIGHBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFC3650)
+#define OGIFJNIGHBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFC3690)
+#define OGIFJNIGHBO___C___CCTOR_B__128_0_OFFSET UNITYSDK_OFFSET(0x1FFC36A0)
 
-inline static constexpr unsigned int OGIFJNIGHBO___c_TypeDefinitionIndex = 26914;
+inline static constexpr unsigned int OGIFJNIGHBO___c_TypeDefinitionIndex = 27572;
 
 	class OGIFJNIGHBO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14840);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AD10);
 		}
 
 		static ::System::Void _cctor()

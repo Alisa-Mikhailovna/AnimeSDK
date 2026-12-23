@@ -7,25 +7,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GameplayGuideTabConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GAMEPLAYGUIDETABCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E927C30)
-#define RPG_GAMECORE_GAMEPLAYGUIDETABCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E926D80)
+#define RPG_GAMECORE_GAMEPLAYGUIDETABCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B8220)
+#define RPG_GAMECORE_GAMEPLAYGUIDETABCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7B7390)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameplayGuideTabConfigRow_TypeDefinitionIndex = 13451;
+	inline static constexpr unsigned int GameplayGuideTabConfigRow_TypeDefinitionIndex = 13817;
 
 	class GameplayGuideTabConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
 		::System::String* ResBarKey; // 0x18
-		::RPG::Client::TextID Name; // 0x20
+		::System::UInt32 UnlockID; // 0x20
+		::RPG::GameCore::GuideType GuideType; // 0x24
+		::System::UInt32 Priority; // 0x28
+		::System::UInt32 ID; // 0x2C
 		::System::UInt32 IntroDataID; // 0x30
-		::System::UInt32 ID; // 0x34
-		::System::UInt32 UnlockID; // 0x38
-		::RPG::GameCore::GuideType GuideType; // 0x3C
-		::System::UInt32 Priority; // 0x40
 		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Name; // 0x38
 		::RPG::Client::TextID Desc; // 0x48
 		::System::Void _ctor()
 		{

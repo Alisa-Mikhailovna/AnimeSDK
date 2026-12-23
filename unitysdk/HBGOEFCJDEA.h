@@ -6,10 +6,10 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define HBGOEFCJDEA_LANOLKHFINM_OFFSET UNITYSDK_OFFSET(0x16B44EF0)
-#define HBGOEFCJDEA_LHJIOHBEHEG_OFFSET UNITYSDK_OFFSET(0x16B452D0)
+#define HBGOEFCJDEA_LANOLKHFINM_OFFSET UNITYSDK_OFFSET(0x17666AA0)
+#define HBGOEFCJDEA_LHJIOHBEHEG_OFFSET UNITYSDK_OFFSET(0x17666E80)
 
-inline static constexpr unsigned int HBGOEFCJDEA_TypeDefinitionIndex = 53839;
+inline static constexpr unsigned int HBGOEFCJDEA_TypeDefinitionIndex = 54967;
 
 	class HBGOEFCJDEA : public ::System::Object
 	{

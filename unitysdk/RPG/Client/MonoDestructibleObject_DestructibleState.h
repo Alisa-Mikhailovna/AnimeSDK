@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoDestructibleObject_DestructibleState_TypeDefinitionIndex = 70529;
+	inline static constexpr unsigned int MonoDestructibleObject_DestructibleState_TypeDefinitionIndex = 71731;
 
 	enum class MonoDestructibleObject_DestructibleState : ::System::Int32
 	{

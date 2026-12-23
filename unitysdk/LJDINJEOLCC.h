@@ -4,9 +4,9 @@
 class PMDPEENJIHC;
 namespace System { class String; }
 
-#define LJDINJEOLCC_CTOR_OFFSET UNITYSDK_OFFSET(0xBF7C9E0)
+#define LJDINJEOLCC_CTOR_OFFSET UNITYSDK_OFFSET(0xC6DD1D0)
 
-inline static constexpr unsigned int LJDINJEOLCC_TypeDefinitionIndex = 66326;
+inline static constexpr unsigned int LJDINJEOLCC_TypeDefinitionIndex = 67514;
 
 	class LJDINJEOLCC : public ::System::Object
 	{

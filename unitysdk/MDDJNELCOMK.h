@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MDDJNELCOMK_CTOR_OFFSET UNITYSDK_OFFSET(0xC14CCA0)
+#define MDDJNELCOMK_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CD7C0)
 
-inline static constexpr unsigned int MDDJNELCOMK_TypeDefinitionIndex = 56732;
+inline static constexpr unsigned int MDDJNELCOMK_TypeDefinitionIndex = 57861;
 
 	class MDDJNELCOMK : public ::System::Object
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MLFHPHBDOEE_CTOR_OFFSET UNITYSDK_OFFSET(0xC269180)
+#define MLFHPHBDOEE_CTOR_OFFSET UNITYSDK_OFFSET(0xC9FAD60)
 
-inline static constexpr unsigned int MLFHPHBDOEE_TypeDefinitionIndex = 84045;
+inline static constexpr unsigned int MLFHPHBDOEE_TypeDefinitionIndex = 86705;
 
 	class MLFHPHBDOEE : public ::System::Object
 	{

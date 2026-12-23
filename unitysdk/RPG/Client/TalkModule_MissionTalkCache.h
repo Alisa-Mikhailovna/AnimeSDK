@@ -4,21 +4,21 @@
 namespace RPG::GameCore { class PlayMissionTalk; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_TALKMODULE_MISSIONTALKCACHE_CACHE_OFFSET UNITYSDK_OFFSET(0xEC4A2A0)
-#define RPG_CLIENT_TALKMODULE_MISSIONTALKCACHE_CLEAR_OFFSET UNITYSDK_OFFSET(0xEC4A080)
-#define RPG_CLIENT_TALKMODULE_MISSIONTALKCACHE_CREATEPLAYMISSIONTALKCONFIG_OFFSET UNITYSDK_OFFSET(0xEC55D40)
-#define RPG_CLIENT_TALKMODULE_MISSIONTALKCACHE_CTOR_OFFSET UNITYSDK_OFFSET(0xEC4A240)
+#define RPG_CLIENT_TALKMODULE_MISSIONTALKCACHE_CACHE_OFFSET UNITYSDK_OFFSET(0xF641F50)
+#define RPG_CLIENT_TALKMODULE_MISSIONTALKCACHE_CLEAR_OFFSET UNITYSDK_OFFSET(0xF641D30)
+#define RPG_CLIENT_TALKMODULE_MISSIONTALKCACHE_CREATEPLAYMISSIONTALKCONFIG_OFFSET UNITYSDK_OFFSET(0xF64DA30)
+#define RPG_CLIENT_TALKMODULE_MISSIONTALKCACHE_CTOR_OFFSET UNITYSDK_OFFSET(0xF641EF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TalkModule_MissionTalkCache_TypeDefinitionIndex = 69979;
+	inline static constexpr unsigned int TalkModule_MissionTalkCache_TypeDefinitionIndex = 71181;
 
 	class TalkModule_MissionTalkCache : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::System::UInt32>* TalkSentenceIDs; // 0x10
-		::System::UInt32 CurIndex; // 0x18
-		::System::UInt32 SubMissionID; // 0x1C
+		::System::UInt32 SubMissionID; // 0x18
+		::System::UInt32 CurIndex; // 0x1C
 		::System::UInt32 CurFloorID; // 0x20
 		::System::Void _ctor()
 		{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KIHPGEJOMHC_MemberFrontRouteBuildResult_TypeDefinitionIndex = 54248;
+inline static constexpr unsigned int KIHPGEJOMHC_MemberFrontRouteBuildResult_TypeDefinitionIndex = 55377;
 
 	enum class KIHPGEJOMHC_MemberFrontRouteBuildResult : ::System::Int32
 	{

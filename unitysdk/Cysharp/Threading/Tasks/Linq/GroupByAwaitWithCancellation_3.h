@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int GroupByAwaitWithCancellation_3_TypeDefinitionIndex = 46413;
+	inline static constexpr unsigned int GroupByAwaitWithCancellation_3_TypeDefinitionIndex = 47241;
 
 	template <typename T1, typename T2, typename T3>
 	class GroupByAwaitWithCancellation_3 : public ::System::Object

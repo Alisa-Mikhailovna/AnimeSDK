@@ -16,81 +16,81 @@ namespace System::Text::RegularExpressions { class Regex; }
 namespace UnityEngine { class TextGenerator; }
 namespace UnityEngine::UI { class Text; }
 
-#define RPG_CLIENT_UITEXTUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0xEEBE800)
-#define RPG_CLIENT_UITEXTUTILS_CONVERTCHINESECH_OFFSET UNITYSDK_OFFSET(0xEEBC7C0)
-#define RPG_CLIENT_UITEXTUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0xEEBE7F0)
-#define RPG_CLIENT_UITEXTUTILS_DOSEARCHSTRING_OFFSET UNITYSDK_OFFSET(0xEEBC700)
-#define RPG_CLIENT_UITEXTUTILS_GETREMAINTIMETEXTWITHATMOSTTWOFULLNAMEUNITS_OFFSET UNITYSDK_OFFSET(0xEEBCC70)
-#define RPG_CLIENT_UITEXTUTILS_GETREMAINTIMETEXT_OFFSET UNITYSDK_OFFSET(0xEEBC800)
-#define RPG_CLIENT_UITEXTUTILS_GETROMANNUMBERTEXTID_OFFSET UNITYSDK_OFFSET(0xEEBCD20)
-#define RPG_CLIENT_UITEXTUTILS_WRAP_OFFSET UNITYSDK_OFFSET(0xEEBBFF0)
-#define RPG_CLIENT_UITEXTUTILS__GENERATESTRINGINDEXTOBODYHEADINDEXMAP_OFFSET UNITYSDK_OFFSET(0xEEBD480)
-#define RPG_CLIENT_UITEXTUTILS__GETNEWLINEINDEXWITHCOMPLETEBODY_OFFSET UNITYSDK_OFFSET(0xEEBE0B0)
-#define RPG_CLIENT_UITEXTUTILS__GETNEWLINEINDEXWITHLEGALHEAD_OFFSET UNITYSDK_OFFSET(0xEEBE160)
-#define RPG_CLIENT_UITEXTUTILS__GETWRAPPEDTEXTCONTENT_OFFSET UNITYSDK_OFFSET(0xEEBDA60)
-#define RPG_CLIENT_UITEXTUTILS__INITTEXTADJUSTEDCONFIG_OFFSET UNITYSDK_OFFSET(0xEEBC1E0)
-#define RPG_CLIENT_UITEXTUTILS__ISHEADOFBODY_OFFSET UNITYSDK_OFFSET(0xEEBE700)
-#define RPG_CLIENT_UITEXTUTILS__POPULATENEWLINES_OFFSET UNITYSDK_OFFSET(0xEEBE410)
-#define RPG_CLIENT_UITEXTUTILS__RESETTEXTCOLOR_OFFSET UNITYSDK_OFFSET(0xEEBD250)
-#define RPG_CLIENT_UITEXTUTILS__SETSTRINGINDEXTOBODYHEADINDEXMAP_OFFSET UNITYSDK_OFFSET(0xEEBE5E0)
-#define RPG_CLIENT_UITEXTUTILS__SETTEXTINVISIBLE_OFFSET UNITYSDK_OFFSET(0xEEBC500)
-#define RPG_CLIENT_UITEXTUTILS__SETTEXTWRAPPED_OFFSET UNITYSDK_OFFSET(0xEEBCDD0)
+#define RPG_CLIENT_UITEXTUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0xF8B2BD0)
+#define RPG_CLIENT_UITEXTUTILS_CONVERTCHINESECH_OFFSET UNITYSDK_OFFSET(0xF8B0C90)
+#define RPG_CLIENT_UITEXTUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0xF8B2BC0)
+#define RPG_CLIENT_UITEXTUTILS_DOSEARCHSTRING_OFFSET UNITYSDK_OFFSET(0xF8B0BD0)
+#define RPG_CLIENT_UITEXTUTILS_GETREMAINTIMETEXTWITHATMOSTTWOFULLNAMEUNITS_OFFSET UNITYSDK_OFFSET(0xF8B1140)
+#define RPG_CLIENT_UITEXTUTILS_GETREMAINTIMETEXT_OFFSET UNITYSDK_OFFSET(0xF8B0CD0)
+#define RPG_CLIENT_UITEXTUTILS_GETROMANNUMBERTEXTID_OFFSET UNITYSDK_OFFSET(0xF8B11F0)
+#define RPG_CLIENT_UITEXTUTILS_WRAP_OFFSET UNITYSDK_OFFSET(0xF8B04C0)
+#define RPG_CLIENT_UITEXTUTILS__GENERATESTRINGINDEXTOBODYHEADINDEXMAP_OFFSET UNITYSDK_OFFSET(0xF8B1950)
+#define RPG_CLIENT_UITEXTUTILS__GETNEWLINEINDEXWITHCOMPLETEBODY_OFFSET UNITYSDK_OFFSET(0xF8B2480)
+#define RPG_CLIENT_UITEXTUTILS__GETNEWLINEINDEXWITHLEGALHEAD_OFFSET UNITYSDK_OFFSET(0xF8B2530)
+#define RPG_CLIENT_UITEXTUTILS__GETWRAPPEDTEXTCONTENT_OFFSET UNITYSDK_OFFSET(0xF8B1E30)
+#define RPG_CLIENT_UITEXTUTILS__INITTEXTADJUSTEDCONFIG_OFFSET UNITYSDK_OFFSET(0xF8B06B0)
+#define RPG_CLIENT_UITEXTUTILS__ISHEADOFBODY_OFFSET UNITYSDK_OFFSET(0xF8B2AD0)
+#define RPG_CLIENT_UITEXTUTILS__POPULATENEWLINES_OFFSET UNITYSDK_OFFSET(0xF8B27E0)
+#define RPG_CLIENT_UITEXTUTILS__RESETTEXTCOLOR_OFFSET UNITYSDK_OFFSET(0xF8B1720)
+#define RPG_CLIENT_UITEXTUTILS__SETSTRINGINDEXTOBODYHEADINDEXMAP_OFFSET UNITYSDK_OFFSET(0xF8B29B0)
+#define RPG_CLIENT_UITEXTUTILS__SETTEXTINVISIBLE_OFFSET UNITYSDK_OFFSET(0xF8B09D0)
+#define RPG_CLIENT_UITEXTUTILS__SETTEXTWRAPPED_OFFSET UNITYSDK_OFFSET(0xF8B12A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UITextUtils_TypeDefinitionIndex = 75297;
+	inline static constexpr unsigned int UITextUtils_TypeDefinitionIndex = 76529;
 
 	class UITextUtils : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::TextGenerationSettings* StaticGet__TextSetting()
+		static ::UnityEngine::TextGenerator** StaticGet__TextGenerator()
 		{
-			return (::UnityEngine::TextGenerationSettings*)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x4BDE0);
+			return (::UnityEngine::TextGenerator**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x43C30);
 		}
 
 		static ::System::String** StaticGet__AvoidAtStartLineCharacters()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x4BE48);
-		}
-
-		static ::Il2CppArray<::System::Text::RegularExpressions::Regex*>** StaticGet__Regexs()
-		{
-			return (::Il2CppArray<::System::Text::RegularExpressions::Regex*>**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x4BE50);
-		}
-
-		static ::UnityEngine::TextGenerator** StaticGet__TextGenerator()
-		{
-			return (::UnityEngine::TextGenerator**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x4BE58);
-		}
-
-		static ::System::Collections::BitArray** StaticGet__StringIndexToBodyHeadIndex()
-		{
-			return (::System::Collections::BitArray**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x4BE60);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::Color>** StaticGet__OriginalColors()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Color>**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x4BE68);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x43C38);
 		}
 
 		static ::System::Text::StringBuilder** StaticGet__TextStringBuilder()
 		{
-			return (::System::Text::StringBuilder**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x4BE70);
+			return (::System::Text::StringBuilder**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x43C40);
 		}
 
-		static ::System::Int32* StaticGet__Offset()
+		static ::Il2CppArray<::System::Text::RegularExpressions::Regex*>** StaticGet__Regexs()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0xF670);
+			return (::Il2CppArray<::System::Text::RegularExpressions::Regex*>**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x43C48);
 		}
 
-		static ::System::Int32* StaticGet__BitmapLenth()
+		static ::System::Collections::BitArray** StaticGet__StringIndexToBodyHeadIndex()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0xF674);
+			return (::System::Collections::BitArray**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x43C50);
+		}
+
+		static ::UnityEngine::TextGenerationSettings* StaticGet__TextSetting()
+		{
+			return (::UnityEngine::TextGenerationSettings*)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x43C58);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Color>** StaticGet__OriginalColors()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Color>**)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0x43CC0);
 		}
 
 		static ::UnityEngine::Color* StaticGet__INVISIBLE_COLOR()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0xF678);
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0xFAA0);
+		}
+
+		static ::System::Int32* StaticGet__BitmapLenth()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0xFAB0);
+		}
+
+		static ::System::Int32* StaticGet__Offset()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "UITextUtils")->GetStaticField(0xFAB4);
 		}
 
 		// static const ::System::Object _NEWLINE_CHARACTER; // 0x0

@@ -4,10 +4,10 @@
 class PBLPDPEOBCB;
 namespace System { template <typename T> class Action_1; }
 
-#define EIHNABCCIIJ___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1640C370)
-#define EIHNABCCIIJ___C__DISPLAYCLASS10_0__ADDCHANGECYCLEHANDLER_B__0_OFFSET UNITYSDK_OFFSET(0x1640C620)
+#define EIHNABCCIIJ___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16EC1C80)
+#define EIHNABCCIIJ___C__DISPLAYCLASS10_0__ADDCHANGECYCLEHANDLER_B__0_OFFSET UNITYSDK_OFFSET(0x16EC1F30)
 
-inline static constexpr unsigned int EIHNABCCIIJ___c__DisplayClass10_0_TypeDefinitionIndex = 77165;
+inline static constexpr unsigned int EIHNABCCIIJ___c__DisplayClass10_0_TypeDefinitionIndex = 78409;
 
 	class EIHNABCCIIJ___c__DisplayClass10_0 : public ::System::Object
 	{

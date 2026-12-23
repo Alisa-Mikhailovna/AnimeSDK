@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::InputSystem
 {
-	inline static constexpr unsigned int KeyType_TypeDefinitionIndex = 10110;
+	inline static constexpr unsigned int KeyType_TypeDefinitionIndex = 10239;
 
 	enum class KeyType : ::System::Int32
 	{

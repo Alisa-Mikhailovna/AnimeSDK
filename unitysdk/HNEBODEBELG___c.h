@@ -4,18 +4,18 @@
 class HNEBODEBELG;
 namespace System { class Object; }
 
-#define HNEBODEBELG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8D84F0)
-#define HNEBODEBELG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D8530)
-#define HNEBODEBELG___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F8D8540)
+#define HNEBODEBELG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207AE190)
+#define HNEBODEBELG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207AE1D0)
+#define HNEBODEBELG___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x207AE1E0)
 
-inline static constexpr unsigned int HNEBODEBELG___c_TypeDefinitionIndex = 28388;
+inline static constexpr unsigned int HNEBODEBELG___c_TypeDefinitionIndex = 29106;
 
 	class HNEBODEBELG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C8D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25D90);
 		}
 
 		static ::System::Void _cctor()

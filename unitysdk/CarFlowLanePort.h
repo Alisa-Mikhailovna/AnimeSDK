@@ -4,10 +4,10 @@
 class CarFlowRoad;
 class Lane;
 
-#define CARFLOWLANEPORT_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F8030)
-#define CARFLOWLANEPORT_KCDJIIKNLMI_OFFSET UNITYSDK_OFFSET(0xE8F7AB0)
+#define CARFLOWLANEPORT_CTOR_OFFSET UNITYSDK_OFFSET(0xF315420)
+#define CARFLOWLANEPORT_KCDJIIKNLMI_OFFSET UNITYSDK_OFFSET(0xF314EA0)
 
-inline static constexpr unsigned int CarFlowLanePort_TypeDefinitionIndex = 48099;
+inline static constexpr unsigned int CarFlowLanePort_TypeDefinitionIndex = 48945;
 
 	class CarFlowLanePort : public ::System::Object
 	{

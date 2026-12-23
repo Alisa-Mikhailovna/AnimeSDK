@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::Client { class MiniMapZone; }
 
-#define RPG_CLIENT_UIADVENTUREMINIMAP_SECTIONHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x18D10)
+#define RPG_CLIENT_UIADVENTUREMINIMAP_SECTIONHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x115C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIAdventureMinimap_SectionHandle_TypeDefinitionIndex = 71021;
+	inline static constexpr unsigned int UIAdventureMinimap_SectionHandle_TypeDefinitionIndex = 72227;
 
 	struct alignas(8) UIAdventureMinimap_SectionHandle
 	{

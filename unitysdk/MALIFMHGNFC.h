@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/GroupCategory.h"
 #include "unitysdk/System/Object.h"
 
-#define MALIFMHGNFC_AOBBAOPIHHB_OFFSET UNITYSDK_OFFSET(0xC0B44B0)
+#define MALIFMHGNFC_AOBBAOPIHHB_OFFSET UNITYSDK_OFFSET(0xC86FCC0)
 
-inline static constexpr unsigned int MALIFMHGNFC_TypeDefinitionIndex = 63608;
+inline static constexpr unsigned int MALIFMHGNFC_TypeDefinitionIndex = 64785;
 
 	class MALIFMHGNFC : public ::System::Object
 	{

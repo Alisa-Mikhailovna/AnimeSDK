@@ -10,21 +10,21 @@ namespace RPG::Client::FateRin::Logging { class ILogger; }
 namespace RPG::Client::FateRin::Logging { class ILoggerFactory; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MMIEDEIIAND_CTOR_OFFSET UNITYSDK_OFFSET(0xC28B140)
-#define MMIEDEIIAND_DDGKJNMINPL_1_OFFSET UNITYSDK_OFFSET(0xC28BBB0)
-#define MMIEDEIIAND_DDGKJNMINPL_OFFSET UNITYSDK_OFFSET(0xC28B5B0)
-#define MMIEDEIIAND_HIPMAGHGNBK_OFFSET UNITYSDK_OFFSET(0xC28BEE0)
-#define MMIEDEIIAND_OOCGNGDBNNN_1_OFFSET UNITYSDK_OFFSET(0xC28B830)
-#define MMIEDEIIAND_OOCGNGDBNNN_OFFSET UNITYSDK_OFFSET(0xC28B220)
-#define MMIEDEIIAND_PGCJBDEHIHO_OFFSET UNITYSDK_OFFSET(0xC28C220)
+#define MMIEDEIIAND_CTOR_OFFSET UNITYSDK_OFFSET(0xCA1D360)
+#define MMIEDEIIAND_DDGKJNMINPL_1_OFFSET UNITYSDK_OFFSET(0xCA1DDD0)
+#define MMIEDEIIAND_DDGKJNMINPL_OFFSET UNITYSDK_OFFSET(0xCA1D7D0)
+#define MMIEDEIIAND_HIPMAGHGNBK_OFFSET UNITYSDK_OFFSET(0xCA1E100)
+#define MMIEDEIIAND_OOCGNGDBNNN_1_OFFSET UNITYSDK_OFFSET(0xCA1DA50)
+#define MMIEDEIIAND_OOCGNGDBNNN_OFFSET UNITYSDK_OFFSET(0xCA1D440)
+#define MMIEDEIIAND_PGCJBDEHIHO_OFFSET UNITYSDK_OFFSET(0xCA1E440)
 
-inline static constexpr unsigned int MMIEDEIIAND_TypeDefinitionIndex = 83997;
+inline static constexpr unsigned int MMIEDEIIAND_TypeDefinitionIndex = 85924;
 
 	class MMIEDEIIAND : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::AvatarSystem::IAvatar*>* JKMKALIDPJH; // 0x10
-		::RPG::Client::FateRin::Logging::ILogger* JKCNFDEAMDJ; // 0x18
+		::RPG::Client::FateRin::Logging::ILogger* JKCNFDEAMDJ; // 0x10
+		::System::Collections::Generic::List_1<::RPG::AvatarSystem::IAvatar*>* JKMKALIDPJH; // 0x18
 		::JJNNAGMLCIC* HEJEGOGBFMP; // 0x20
 		::System::Void _ctor(::JJNNAGMLCIC* a1, ::RPG::Client::FateRin::Logging::ILoggerFactory* a2)
 		{

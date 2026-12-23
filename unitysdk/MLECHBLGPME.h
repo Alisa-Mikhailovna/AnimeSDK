@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MLECHBLGPME_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE41F0)
+#define MLECHBLGPME_CTOR_OFFSET UNITYSDK_OFFSET(0x1E934CD0)
 
-inline static constexpr unsigned int MLECHBLGPME_TypeDefinitionIndex = 44720;
+inline static constexpr unsigned int MLECHBLGPME_TypeDefinitionIndex = 45417;
 
 	class MLECHBLGPME : public ::System::Object
 	{

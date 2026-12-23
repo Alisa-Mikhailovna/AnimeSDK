@@ -5,11 +5,11 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define NCHLFBCBAEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC398520)
-#define NCHLFBCBAEF_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0xC398490)
-#define NCHLFBCBAEF_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0xC398410)
+#define NCHLFBCBAEF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB81DD0)
+#define NCHLFBCBAEF_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0xCB81D40)
+#define NCHLFBCBAEF_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0xCB81CC0)
 
-inline static constexpr unsigned int NCHLFBCBAEF_TypeDefinitionIndex = 71786;
+inline static constexpr unsigned int NCHLFBCBAEF_TypeDefinitionIndex = 72997;
 
 	class NCHLFBCBAEF : public ::System::Object
 	{

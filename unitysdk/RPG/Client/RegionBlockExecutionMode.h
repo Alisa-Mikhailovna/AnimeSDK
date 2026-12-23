@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RegionBlockExecutionMode_TypeDefinitionIndex = 63566;
+	inline static constexpr unsigned int RegionBlockExecutionMode_TypeDefinitionIndex = 64744;
 
 	enum class RegionBlockExecutionMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrashSummonPeriodState_TypeDefinitionIndex = 25192;
+	inline static constexpr unsigned int TrashSummonPeriodState_TypeDefinitionIndex = 25849;
 
 	enum class TrashSummonPeriodState : ::System::Int32
 	{

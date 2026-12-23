@@ -6,13 +6,13 @@ namespace RPG::GameCore { class SetDitherGroup; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETDITHERGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECB0FC0)
-#define RPG_GAMECORE_SETDITHERGROUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECB0FD0)
-#define RPG_GAMECORE_SETDITHERGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECB0F90)
+#define RPG_GAMECORE_SETDITHERGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB58640)
+#define RPG_GAMECORE_SETDITHERGROUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB58650)
+#define RPG_GAMECORE_SETDITHERGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB58610)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetDitherGroup_TypeDefinitionIndex = 23337;
+	inline static constexpr unsigned int SetDitherGroup_TypeDefinitionIndex = 23985;
 
 	class SetDitherGroup : public ::RPG::GameCore::TaskConfig
 	{

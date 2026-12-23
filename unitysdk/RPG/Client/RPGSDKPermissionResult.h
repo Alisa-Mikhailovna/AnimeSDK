@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGSDKPermissionResult_TypeDefinitionIndex = 62470;
+	inline static constexpr unsigned int RPGSDKPermissionResult_TypeDefinitionIndex = 63631;
 
 	enum class RPGSDKPermissionResult : ::System::Int32
 	{

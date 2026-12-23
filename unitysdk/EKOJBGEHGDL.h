@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/Prop/BoxmanCoord.h"
 #include "unitysdk/System/Object.h"
 
-#define EKOJBGEHGDL_CTOR_OFFSET UNITYSDK_OFFSET(0x164606F0)
+#define EKOJBGEHGDL_CTOR_OFFSET UNITYSDK_OFFSET(0x16F23820)
 
-inline static constexpr unsigned int EKOJBGEHGDL_TypeDefinitionIndex = 81619;
+inline static constexpr unsigned int EKOJBGEHGDL_TypeDefinitionIndex = 83524;
 
 	class EKOJBGEHGDL : public ::System::Object
 	{

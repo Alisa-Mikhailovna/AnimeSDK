@@ -4,21 +4,21 @@
 #include "unitysdk/System/RuntimeTypeHandle.h"
 namespace System { class String; }
 
-#define IEICLAAGDJN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DCCD080)
+#define IEICLAAGDJN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB406B0)
 
-inline static constexpr unsigned int IEICLAAGDJN_TypeDefinitionIndex = 43766;
+inline static constexpr unsigned int IEICLAAGDJN_TypeDefinitionIndex = 44421;
 
 	class IEICLAAGDJN : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_MLFGMEBDJLD()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "IEICLAAGDJN")->GetStaticField(0x1F2C0);
-		}
-
 		static ::Il2CppArray<::System::RuntimeTypeHandle>** StaticGet_FJFMMIIMAGL()
 		{
-			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "IEICLAAGDJN")->GetStaticField(0x1F2C8);
+			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "IEICLAAGDJN")->GetStaticField(0x110F0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_MLFGMEBDJLD()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "IEICLAAGDJN")->GetStaticField(0x110F8);
 		}
 
 		// static const ::System::Object ODFIAHONDOC; // 0x0

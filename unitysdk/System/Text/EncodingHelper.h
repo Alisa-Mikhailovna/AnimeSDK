@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Reflection { class Assembly; }
 namespace System::Text { class Encoding; }
 
-#define SYSTEM_TEXT_ENCODINGHELPER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2A9410)
-#define SYSTEM_TEXT_ENCODINGHELPER_GETDEFAULTENCODING_OFFSET UNITYSDK_OFFSET(0x1D2A6A40)
-#define SYSTEM_TEXT_ENCODINGHELPER_GET_UTF8UNMARKED_OFFSET UNITYSDK_OFFSET(0x1D2A9110)
-#define SYSTEM_TEXT_ENCODINGHELPER_INTERNALCODEPAGE_OFFSET UNITYSDK_OFFSET(0x1D2A9400)
-#define SYSTEM_TEXT_ENCODINGHELPER_INVOKEI18N_OFFSET UNITYSDK_OFFSET(0x1D2A3B70)
+#define SYSTEM_TEXT_ENCODINGHELPER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E0E7D10)
+#define SYSTEM_TEXT_ENCODINGHELPER_GETDEFAULTENCODING_OFFSET UNITYSDK_OFFSET(0x1E0E52F0)
+#define SYSTEM_TEXT_ENCODINGHELPER_GET_UTF8UNMARKED_OFFSET UNITYSDK_OFFSET(0x1E0E7A10)
+#define SYSTEM_TEXT_ENCODINGHELPER_INTERNALCODEPAGE_OFFSET UNITYSDK_OFFSET(0x1E0E7D00)
+#define SYSTEM_TEXT_ENCODINGHELPER_INVOKEI18N_OFFSET UNITYSDK_OFFSET(0x1E0E2420)
 
 namespace System::Text
 {
@@ -19,24 +19,24 @@ namespace System::Text
 	class EncodingHelper : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet_lockobj()
+		static ::System::Reflection::Assembly** StaticGet_i18nAssembly()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Text", "EncodingHelper")->GetStaticField(0x25140);
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("System.Text", "EncodingHelper")->GetStaticField(0x27C10);
 		}
 
 		static ::System::Text::Encoding** StaticGet_utf8EncodingWithoutMarkers()
 		{
-			return (::System::Text::Encoding**)UnitySDK::FromName("System.Text", "EncodingHelper")->GetStaticField(0x25148);
+			return (::System::Text::Encoding**)UnitySDK::FromName("System.Text", "EncodingHelper")->GetStaticField(0x27C18);
 		}
 
-		static ::System::Reflection::Assembly** StaticGet_i18nAssembly()
+		static ::System::Object** StaticGet_lockobj()
 		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("System.Text", "EncodingHelper")->GetStaticField(0x25150);
+			return (::System::Object**)UnitySDK::FromName("System.Text", "EncodingHelper")->GetStaticField(0x27C20);
 		}
 
 		static ::System::Boolean* StaticGet_i18nDisabled()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("System.Text", "EncodingHelper")->GetStaticField(0x70D0);
+			return (::System::Boolean*)UnitySDK::FromName("System.Text", "EncodingHelper")->GetStaticField(0x8630);
 		}
 
 		static ::System::Void _cctor()

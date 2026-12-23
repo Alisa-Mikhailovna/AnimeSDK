@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeCharacterSomatoType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CKAIJIBHKLF_CTOR_OFFSET UNITYSDK_OFFSET(0xE08CB00)
-#define CKAIJIBHKLF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE08CB30)
+#define CKAIJIBHKLF_CTOR_OFFSET UNITYSDK_OFFSET(0xEA98E40)
+#define CKAIJIBHKLF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEA98E70)
 
-inline static constexpr unsigned int CKAIJIBHKLF_TypeDefinitionIndex = 56089;
+inline static constexpr unsigned int CKAIJIBHKLF_TypeDefinitionIndex = 57218;
 
 	class CKAIJIBHKLF
 	{

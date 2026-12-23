@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByEntityTimeScaleZero; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOIDFENGNJG_CTOR_OFFSET UNITYSDK_OFFSET(0xC8878E0)
-#define OOIDFENGNJG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC887910)
+#define OOIDFENGNJG_CTOR_OFFSET UNITYSDK_OFFSET(0xD08C540)
+#define OOIDFENGNJG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD08C570)
 
-inline static constexpr unsigned int OOIDFENGNJG_TypeDefinitionIndex = 54305;
+inline static constexpr unsigned int OOIDFENGNJG_TypeDefinitionIndex = 55434;
 
 	class OOIDFENGNJG
 	{

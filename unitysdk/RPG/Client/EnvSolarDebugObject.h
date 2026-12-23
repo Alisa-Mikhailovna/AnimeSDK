@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ENVSOLARDEBUGOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0xD7BC4A0)
+#define RPG_CLIENT_ENVSOLARDEBUGOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0xE1534B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnvSolarDebugObject_TypeDefinitionIndex = 71747;
+	inline static constexpr unsigned int EnvSolarDebugObject_TypeDefinitionIndex = 72958;
 
 	class EnvSolarDebugObject : public ::UnityEngine::MonoBehaviour
 	{

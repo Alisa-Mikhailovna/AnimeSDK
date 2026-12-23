@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapCameraType_TypeDefinitionIndex = 17340;
+	inline static constexpr unsigned int MapCameraType_TypeDefinitionIndex = 17957;
 
 	enum class MapCameraType : ::System::Int32
 	{

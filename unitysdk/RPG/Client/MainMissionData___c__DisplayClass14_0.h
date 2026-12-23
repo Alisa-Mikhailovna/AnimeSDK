@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class DMGNMNNDEDE;
 
-#define RPG_CLIENT_MAINMISSIONDATA___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDF4CCC0)
-#define RPG_CLIENT_MAINMISSIONDATA___C__DISPLAYCLASS14_0__ONHOYOGROUPACTIVECHANGE_B__0_OFFSET UNITYSDK_OFFSET(0xDF5B130)
+#define RPG_CLIENT_MAINMISSIONDATA___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE90E060)
+#define RPG_CLIENT_MAINMISSIONDATA___C__DISPLAYCLASS14_0__ONHOYOGROUPACTIVECHANGE_B__0_OFFSET UNITYSDK_OFFSET(0xE91C580)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MainMissionData___c__DisplayClass14_0_TypeDefinitionIndex = 68065;
+	inline static constexpr unsigned int MainMissionData___c__DisplayClass14_0_TypeDefinitionIndex = 69257;
 
 	class MainMissionData___c__DisplayClass14_0 : public ::System::Object
 	{

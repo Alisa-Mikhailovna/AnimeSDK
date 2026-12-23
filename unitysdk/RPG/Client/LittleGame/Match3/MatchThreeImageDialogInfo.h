@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_LITTLEGAME_MATCH3_MATCHTHREEIMAGEDIALOGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCC320)
+#define RPG_CLIENT_LITTLEGAME_MATCH3_MATCHTHREEIMAGEDIALOGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA26890)
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int MatchThreeImageDialogInfo_TypeDefinitionIndex = 43996;
+	inline static constexpr unsigned int MatchThreeImageDialogInfo_TypeDefinitionIndex = 44654;
 
 	class MatchThreeImageDialogInfo : public ::System::Object
 	{

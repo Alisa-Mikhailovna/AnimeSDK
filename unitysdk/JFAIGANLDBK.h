@@ -4,9 +4,9 @@
 class FKIAHEEJGKH;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define JFAIGANLDBK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D876490)
+#define JFAIGANLDBK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B9860)
 
-inline static constexpr unsigned int JFAIGANLDBK_TypeDefinitionIndex = 38094;
+inline static constexpr unsigned int JFAIGANLDBK_TypeDefinitionIndex = 38754;
 
 	class JFAIGANLDBK : public ::System::Object
 	{

@@ -6,25 +6,25 @@ namespace RPG::Client::Promises { class IPromise; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_STORYLINEMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEBF32B0)
-#define RPG_CLIENT_STORYLINEMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEBF32E0)
-#define RPG_CLIENT_STORYLINEMODULE___C__SENDSTORYLINEDATA_B__7_0_OFFSET UNITYSDK_OFFSET(0xEBF32F0)
+#define RPG_CLIENT_STORYLINEMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF5EAED0)
+#define RPG_CLIENT_STORYLINEMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF5EAF00)
+#define RPG_CLIENT_STORYLINEMODULE___C__SENDSTORYLINEDATA_B__7_0_OFFSET UNITYSDK_OFFSET(0xF5EAF10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StoryLineModule___c_TypeDefinitionIndex = 69939;
+	inline static constexpr unsigned int StoryLineModule___c_TypeDefinitionIndex = 71141;
 
 	class StoryLineModule___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::StoryLineData*, ::RPG::Client::Promises::IPromise*>** StaticGet___9__7_0()
 		{
-			return (::System::Func_2<::RPG::Client::StoryLineData*, ::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEB00);
+			return (::System::Func_2<::RPG::Client::StoryLineData*, ::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1A0C0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEB08);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1A0C8);
 		}
 
 		static ::System::Void _cctor()

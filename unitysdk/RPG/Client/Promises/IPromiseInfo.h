@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Promises
 {
-	inline static constexpr unsigned int IPromiseInfo_TypeDefinitionIndex = 9917;
+	inline static constexpr unsigned int IPromiseInfo_TypeDefinitionIndex = 10046;
 
 	class IPromiseInfo
 	{

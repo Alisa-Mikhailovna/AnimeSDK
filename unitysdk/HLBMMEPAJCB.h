@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PAPOPANPGIJ;
 namespace RPG::Client::LittleGameShare { class ST_CakeRaceByIsSkillCD; }
 
-#define HLBMMEPAJCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E99F0)
-#define HLBMMEPAJCB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D7E9AD0)
+#define HLBMMEPAJCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62CA00)
+#define HLBMMEPAJCB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1E62CAE0)
 
-inline static constexpr unsigned int HLBMMEPAJCB_TypeDefinitionIndex = 37913;
+inline static constexpr unsigned int HLBMMEPAJCB_TypeDefinitionIndex = 38573;
 
 	class HLBMMEPAJCB
 	{

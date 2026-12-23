@@ -4,18 +4,18 @@
 class EOBJKAMNNPI;
 namespace System { class Object; }
 
-#define EOBJKAMNNPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5DC8D0)
-#define EOBJKAMNNPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5DC910)
-#define EOBJKAMNNPI___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F5DC920)
+#define EOBJKAMNNPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204AC700)
+#define EOBJKAMNNPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204AC740)
+#define EOBJKAMNNPI___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x204AC750)
 
-inline static constexpr unsigned int EOBJKAMNNPI___c_TypeDefinitionIndex = 31135;
+inline static constexpr unsigned int EOBJKAMNNPI___c_TypeDefinitionIndex = 31893;
 
 	class EOBJKAMNNPI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51240);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3ECE0);
 		}
 
 		static ::System::Void _cctor()

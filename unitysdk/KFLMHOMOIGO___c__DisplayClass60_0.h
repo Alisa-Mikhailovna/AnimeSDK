@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class KFLMHOMOIGO;
 
-#define KFLMHOMOIGO___C__DISPLAYCLASS60_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBC535E0)
-#define KFLMHOMOIGO___C__DISPLAYCLASS60_0___ONBATTLETOGGLEBACKENDUITOP_B__0_OFFSET UNITYSDK_OFFSET(0xBC54FB0)
+#define KFLMHOMOIGO___C__DISPLAYCLASS60_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC33FB60)
+#define KFLMHOMOIGO___C__DISPLAYCLASS60_0___ONBATTLETOGGLEBACKENDUITOP_B__0_OFFSET UNITYSDK_OFFSET(0xC341550)
 
-inline static constexpr unsigned int KFLMHOMOIGO___c__DisplayClass60_0_TypeDefinitionIndex = 74333;
+inline static constexpr unsigned int KFLMHOMOIGO___c__DisplayClass60_0_TypeDefinitionIndex = 75543;
 
 	class KFLMHOMOIGO___c__DisplayClass60_0 : public ::System::Object
 	{

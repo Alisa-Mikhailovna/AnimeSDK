@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ModifySP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BMLKCANIDOP_CTOR_OFFSET UNITYSDK_OFFSET(0xC73CF80)
-#define BMLKCANIDOP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC73CF90)
-#define BMLKCANIDOP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC73CFD0)
-#define BMLKCANIDOP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC73D580)
-#define BMLKCANIDOP_TICK_OFFSET UNITYSDK_OFFSET(0xC73D5D0)
+#define BMLKCANIDOP_CTOR_OFFSET UNITYSDK_OFFSET(0xCE28F50)
+#define BMLKCANIDOP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCE28F60)
+#define BMLKCANIDOP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE28FA0)
+#define BMLKCANIDOP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCE29550)
+#define BMLKCANIDOP_TICK_OFFSET UNITYSDK_OFFSET(0xCE295A0)
 
-inline static constexpr unsigned int BMLKCANIDOP_TypeDefinitionIndex = 56389;
+inline static constexpr unsigned int BMLKCANIDOP_TypeDefinitionIndex = 57518;
 
 	class BMLKCANIDOP : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::ModifySP* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::ModifySP* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ModifySP* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ModifySP*))((::PBYTE)hIl2Cpp + BMLKCANIDOP_CTOR_OFFSET))(this, a1, a2);

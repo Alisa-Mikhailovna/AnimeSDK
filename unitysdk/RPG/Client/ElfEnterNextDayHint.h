@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ELFENTERNEXTDAYHINT_CTOR_OFFSET UNITYSDK_OFFSET(0xD74DCD0)
+#define RPG_CLIENT_ELFENTERNEXTDAYHINT_CTOR_OFFSET UNITYSDK_OFFSET(0xE0E4C00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfEnterNextDayHint_TypeDefinitionIndex = 65132;
+	inline static constexpr unsigned int ElfEnterNextDayHint_TypeDefinitionIndex = 66316;
 
 	class ElfEnterNextDayHint : public ::System::Object
 	{

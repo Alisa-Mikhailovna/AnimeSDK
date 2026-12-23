@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IceEffectMode_TypeDefinitionIndex = 16252;
+	inline static constexpr unsigned int IceEffectMode_TypeDefinitionIndex = 16622;
 
 	enum class IceEffectMode : ::System::Int32
 	{

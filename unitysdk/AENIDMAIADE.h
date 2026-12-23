@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareStance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AENIDMAIADE_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B4E90)
-#define AENIDMAIADE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD5B4EC0)
+#define AENIDMAIADE_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8F330)
+#define AENIDMAIADE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xDA8F360)
 
-inline static constexpr unsigned int AENIDMAIADE_TypeDefinitionIndex = 55739;
+inline static constexpr unsigned int AENIDMAIADE_TypeDefinitionIndex = 56868;
 
 	class AENIDMAIADE
 	{

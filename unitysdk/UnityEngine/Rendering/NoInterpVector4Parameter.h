@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define UNITYENGINE_RENDERING_NOINTERPVECTOR4PARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x20577080)
+#define UNITYENGINE_RENDERING_NOINTERPVECTOR4PARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2146E5D0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int NoInterpVector4Parameter_TypeDefinitionIndex = 36578;
+	inline static constexpr unsigned int NoInterpVector4Parameter_TypeDefinitionIndex = 37336;
 
 	class NoInterpVector4Parameter
 	{

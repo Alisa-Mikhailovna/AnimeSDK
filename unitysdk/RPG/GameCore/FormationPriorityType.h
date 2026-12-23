@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FormationPriorityType_TypeDefinitionIndex = 17298;
+	inline static constexpr unsigned int FormationPriorityType_TypeDefinitionIndex = 17915;
 
 	enum class FormationPriorityType : ::System::Int32
 	{

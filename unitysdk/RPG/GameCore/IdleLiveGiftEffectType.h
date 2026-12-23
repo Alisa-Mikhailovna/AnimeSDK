@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveGiftEffectType_TypeDefinitionIndex = 11860;
+	inline static constexpr unsigned int IdleLiveGiftEffectType_TypeDefinitionIndex = 12223;
 
 	enum class IdleLiveGiftEffectType : ::System::Int32
 	{

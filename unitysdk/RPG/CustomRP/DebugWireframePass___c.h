@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class Collider; }
 
-#define RPG_CUSTOMRP_DEBUGWIREFRAMEPASS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDD5130)
-#define RPG_CUSTOMRP_DEBUGWIREFRAMEPASS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDD5170)
-#define RPG_CUSTOMRP_DEBUGWIREFRAMEPASS___C__INNEREXECUTE_B__5_0_OFFSET UNITYSDK_OFFSET(0x1DDD5180)
+#define RPG_CUSTOMRP_DEBUGWIREFRAMEPASS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC3CE40)
+#define RPG_CUSTOMRP_DEBUGWIREFRAMEPASS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC3CE80)
+#define RPG_CUSTOMRP_DEBUGWIREFRAMEPASS___C__INNEREXECUTE_B__5_0_OFFSET UNITYSDK_OFFSET(0x1EC3CE90)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DebugWireframePass___c_TypeDefinitionIndex = 38494;
+	inline static constexpr unsigned int DebugWireframePass___c_TypeDefinitionIndex = 39154;
 
 	class DebugWireframePass___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x2A3C0);
-		}
-
 		static ::System::Func_2<::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x2A3C8);
+			return (::System::Func_2<::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x2130);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x2138);
 		}
 
 		static ::System::Void _cctor()

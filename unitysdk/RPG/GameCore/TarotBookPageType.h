@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotBookPageType_TypeDefinitionIndex = 25086;
+	inline static constexpr unsigned int TarotBookPageType_TypeDefinitionIndex = 25742;
 
 	enum class TarotBookPageType : ::System::Int32
 	{

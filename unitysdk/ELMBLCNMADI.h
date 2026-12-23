@@ -3,31 +3,31 @@
 #include "unitysdk/RPG/GameCore/HipplenGameGradeType.h"
 #include "unitysdk/RPG/GameCore/HipplenMiniGameType.h"
 #include "unitysdk/System/Object.h"
-class DNKAAIFEKNP_JJEMALOPEDJ;
+class DNKAAIFEKNP_GPEALJAPHFO;
 namespace RPG::Client::ActivityHipplen { class ActivityHipplenGameInstance; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define ELMBLCNMADI_CTOR_OFFSET UNITYSDK_OFFSET(0x16471450)
-#define ELMBLCNMADI_DLGFMPNEHGO_OFFSET UNITYSDK_OFFSET(0x16471810)
-#define ELMBLCNMADI_GJEIDKMCGDO_OFFSET UNITYSDK_OFFSET(0x164719C0)
-#define ELMBLCNMADI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x16471730)
-#define ELMBLCNMADI_HDBKOPOBFLG_OFFSET UNITYSDK_OFFSET(0x16471F90)
-#define ELMBLCNMADI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x16471780)
-#define ELMBLCNMADI_KBPINNLBCBA_OFFSET UNITYSDK_OFFSET(0x164718B0)
-#define ELMBLCNMADI_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x16471860)
+#define ELMBLCNMADI_CTOR_OFFSET UNITYSDK_OFFSET(0x16F34EA0)
+#define ELMBLCNMADI_DLGFMPNEHGO_OFFSET UNITYSDK_OFFSET(0x16F35260)
+#define ELMBLCNMADI_GJEIDKMCGDO_OFFSET UNITYSDK_OFFSET(0x16F35410)
+#define ELMBLCNMADI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x16F35180)
+#define ELMBLCNMADI_HDBKOPOBFLG_OFFSET UNITYSDK_OFFSET(0x16F359E0)
+#define ELMBLCNMADI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x16F351D0)
+#define ELMBLCNMADI_KBPINNLBCBA_OFFSET UNITYSDK_OFFSET(0x16F35300)
+#define ELMBLCNMADI_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x16F352B0)
 
-inline static constexpr unsigned int ELMBLCNMADI_TypeDefinitionIndex = 77801;
+inline static constexpr unsigned int ELMBLCNMADI_TypeDefinitionIndex = 79045;
 
 	class ELMBLCNMADI : public ::System::Object
 	{
 	public:
-		::RPG::Client::ActivityHipplen::ActivityHipplenGameInstance* MFFELPGKEMH; // 0x10
-		::DNKAAIFEKNP_JJEMALOPEDJ* LPMGGBGJJCE; // 0x18
-		::System::UInt32 IKGIHJHAKLD; // 0x20
-		::System::Single NPINECOCALC; // 0x24
-		::System::UInt32 HEKMDEJINNJ; // 0x28
+		::DNKAAIFEKNP_GPEALJAPHFO* LPMGGBGJJCE; // 0x10
+		::RPG::Client::ActivityHipplen::ActivityHipplenGameInstance* MFFELPGKEMH; // 0x18
+		::System::UInt32 HEKMDEJINNJ; // 0x20
+		::System::UInt32 IKGIHJHAKLD; // 0x24
+		::System::UInt32 DCJIHBBCKBF; // 0x28
 		::System::UInt32 ENBPBGBKCHG; // 0x2C
-		::System::UInt32 DCJIHBBCKBF; // 0x30
+		::System::Single NPINECOCALC; // 0x30
 		::System::Void _ctor(::RPG::Client::ActivityHipplen::ActivityHipplenGameInstance* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ActivityHipplen::ActivityHipplenGameInstance*))((::PBYTE)hIl2Cpp + ELMBLCNMADI_CTOR_OFFSET))(this, a1);
@@ -58,9 +58,9 @@ inline static constexpr unsigned int ELMBLCNMADI_TypeDefinitionIndex = 77801;
 			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::RPG::GameCore::HipplenMiniGameType, ::RPG::GameCore::HipplenGameGradeType, ::System::Boolean, ::System::UInt32))((::PBYTE)hIl2Cpp + ELMBLCNMADI_HDBKOPOBFLG_OFFSET))(this, a1, a2, a3, a4, a5);
 		}
 
-		::DNKAAIFEKNP_JJEMALOPEDJ* GJEIDKMCGDO()
+		::DNKAAIFEKNP_GPEALJAPHFO* GJEIDKMCGDO()
 		{
-			return ((::DNKAAIFEKNP_JJEMALOPEDJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + ELMBLCNMADI_GJEIDKMCGDO_OFFSET))(this);
+			return ((::DNKAAIFEKNP_GPEALJAPHFO*(*)(::PVOID))((::PBYTE)hIl2Cpp + ELMBLCNMADI_GJEIDKMCGDO_OFFSET))(this);
 		}
 
 		::System::Boolean DLGFMPNEHGO()

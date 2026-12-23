@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchMascotTriggerUIShootEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GALAMNFNOMN_CTOR_OFFSET UNITYSDK_OFFSET(0x168750B0)
-#define GALAMNFNOMN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168750E0)
+#define GALAMNFNOMN_CTOR_OFFSET UNITYSDK_OFFSET(0x17374CB0)
+#define GALAMNFNOMN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17374CE0)
 
-inline static constexpr unsigned int GALAMNFNOMN_TypeDefinitionIndex = 60020;
+inline static constexpr unsigned int GALAMNFNOMN_TypeDefinitionIndex = 61156;
 
 	class GALAMNFNOMN
 	{

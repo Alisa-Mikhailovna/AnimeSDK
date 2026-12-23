@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UI_INPUTFIELD_SUBMITEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x207BEE20)
+#define UNITYENGINE_UI_INPUTFIELD_SUBMITEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x216B5C80)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int InputField_SubmitEvent_TypeDefinitionIndex = 6756;
+	inline static constexpr unsigned int InputField_SubmitEvent_TypeDefinitionIndex = 6769;
 
 	class InputField_SubmitEvent
 	{

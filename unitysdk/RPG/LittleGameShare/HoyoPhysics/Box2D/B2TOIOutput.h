@@ -5,7 +5,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2TOIOutput_TypeDefinitionIndex = 37716;
+	inline static constexpr unsigned int B2TOIOutput_TypeDefinitionIndex = 38376;
 
 	struct alignas(4) B2TOIOutput
 	{

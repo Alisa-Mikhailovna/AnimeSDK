@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_UGC_TypeDefinitionIndex = 47213;
+	inline static constexpr unsigned int MHYSDKC_UGC_TypeDefinitionIndex = 48042;
 
 	class MHYSDKC_UGC : public ::System::Object
 	{

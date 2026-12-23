@@ -1,27 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/RPG/GameCore/AttackType.h"
 #include "unitysdk/RPG/GameCore/AvatarPropertyType.h"
+#include "unitysdk/RPG/GameCore/SkillCategory.h"
 #include "unitysdk/System/Object.h"
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarServantPropertyOverrideRow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_AVATARSERVANTPROPERTYOVERRIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E644520)
-#define RPG_GAMECORE_AVATARSERVANTPROPERTYOVERRIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E643E10)
+#define RPG_GAMECORE_AVATARSERVANTPROPERTYOVERRIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DECD0)
+#define RPG_GAMECORE_AVATARSERVANTPROPERTYOVERRIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4DE5C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarServantPropertyOverrideRow_TypeDefinitionIndex = 12882;
+	inline static constexpr unsigned int AvatarServantPropertyOverrideRow_TypeDefinitionIndex = 13245;
 
 	class AvatarServantPropertyOverrideRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::AvatarPropertyType>* SecretPropertyList; // 0x10
-		::Il2CppArray<::RPG::GameCore::AvatarPropertyType>* HidePropertyList; // 0x18
-		::Il2CppArray<::RPG::GameCore::AvatarPropertyType>* HidePropertyInBattleList; // 0x20
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AttackType, ::System::String*>* SkillPointIconSourceTriggerKey; // 0x28
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::SkillCategory, ::System::String*>* SkillPointIconSourceTriggerKey; // 0x10
+		::Il2CppArray<::RPG::GameCore::AvatarPropertyType>* SecretPropertyList; // 0x18
+		::Il2CppArray<::RPG::GameCore::AvatarPropertyType>* HidePropertyList; // 0x20
+		::Il2CppArray<::RPG::GameCore::AvatarPropertyType>* HidePropertyInBattleList; // 0x28
 		::System::UInt32 ServantID; // 0x30
 		::System::Void _ctor()
 		{

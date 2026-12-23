@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine::Playables { class PlayableDirector; }
 
-#define RPG_CLIENT_AUTOPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0xD022380)
-#define RPG_CLIENT_AUTOPLAYABLE_ONLIGHTWEIGHTACTIVATE_OFFSET UNITYSDK_OFFSET(0xD0222A0)
-#define RPG_CLIENT_AUTOPLAYABLE_ONLIGHTWEIGHTDEACTIVATE_OFFSET UNITYSDK_OFFSET(0xD022310)
+#define RPG_CLIENT_AUTOPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0xD912E10)
+#define RPG_CLIENT_AUTOPLAYABLE_ONLIGHTWEIGHTACTIVATE_OFFSET UNITYSDK_OFFSET(0xD912D30)
+#define RPG_CLIENT_AUTOPLAYABLE_ONLIGHTWEIGHTDEACTIVATE_OFFSET UNITYSDK_OFFSET(0xD912DA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AutoPlayable_TypeDefinitionIndex = 74583;
+	inline static constexpr unsigned int AutoPlayable_TypeDefinitionIndex = 75795;
 
 	class AutoPlayable : public ::UnityEngine::MonoBehaviour
 	{

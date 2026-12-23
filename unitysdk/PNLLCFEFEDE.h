@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class MNCOPNHONHO;
 
-#define PNLLCFEFEDE_CTOR_OFFSET UNITYSDK_OFFSET(0xCC804F0)
-#define PNLLCFEFEDE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCC80500)
+#define PNLLCFEFEDE_CTOR_OFFSET UNITYSDK_OFFSET(0xD4AC300)
+#define PNLLCFEFEDE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD4AC310)
 
-inline static constexpr unsigned int PNLLCFEFEDE_TypeDefinitionIndex = 79156;
+inline static constexpr unsigned int PNLLCFEFEDE_TypeDefinitionIndex = 80401;
 
 	class PNLLCFEFEDE : public ::System::Object
 	{

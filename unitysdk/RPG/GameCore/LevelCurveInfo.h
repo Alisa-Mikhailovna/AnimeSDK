@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelCurveInfo; }
 namespace RPG::GameCore { class LevelCurvePointInfo; }
 
-#define RPG_GAMECORE_LEVELCURVEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9EB510)
-#define RPG_GAMECORE_LEVELCURVEINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1E9EB520)
-#define RPG_GAMECORE_LEVELCURVEINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9EB4E0)
+#define RPG_GAMECORE_LEVELCURVEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8951C0)
+#define RPG_GAMECORE_LEVELCURVEINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F8951D0)
+#define RPG_GAMECORE_LEVELCURVEINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F895190)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelCurveInfo_TypeDefinitionIndex = 17544;
+	inline static constexpr unsigned int LevelCurveInfo_TypeDefinitionIndex = 18163;
 
 	class LevelCurveInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

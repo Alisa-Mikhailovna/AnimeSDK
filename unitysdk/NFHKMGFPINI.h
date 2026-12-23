@@ -3,21 +3,21 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NFHKMGFPINI_CTOR_OFFSET UNITYSDK_OFFSET(0xC46D4A0)
-#define NFHKMGFPINI_GET_ACTIVEACTIONIDLIST_OFFSET UNITYSDK_OFFSET(0xC46D480)
-#define NFHKMGFPINI_GET_ACTIVEPARTIDLIST_OFFSET UNITYSDK_OFFSET(0xC46D460)
-#define NFHKMGFPINI_GET_FINISHEDACTIONNUM_OFFSET UNITYSDK_OFFSET(0xC46D440)
-#define NFHKMGFPINI_SET_ACTIVEACTIONIDLIST_OFFSET UNITYSDK_OFFSET(0xC46D490)
-#define NFHKMGFPINI_SET_ACTIVEPARTIDLIST_OFFSET UNITYSDK_OFFSET(0xC46D470)
-#define NFHKMGFPINI_SET_FINISHEDACTIONNUM_OFFSET UNITYSDK_OFFSET(0xC46D450)
+#define NFHKMGFPINI_CTOR_OFFSET UNITYSDK_OFFSET(0xCC13D30)
+#define NFHKMGFPINI_GET_ACTIVEACTIONIDLIST_OFFSET UNITYSDK_OFFSET(0xCC13D10)
+#define NFHKMGFPINI_GET_ACTIVEPARTIDLIST_OFFSET UNITYSDK_OFFSET(0xCC13CF0)
+#define NFHKMGFPINI_GET_FINISHEDACTIONNUM_OFFSET UNITYSDK_OFFSET(0xCC13CD0)
+#define NFHKMGFPINI_SET_ACTIVEACTIONIDLIST_OFFSET UNITYSDK_OFFSET(0xCC13D20)
+#define NFHKMGFPINI_SET_ACTIVEPARTIDLIST_OFFSET UNITYSDK_OFFSET(0xCC13D00)
+#define NFHKMGFPINI_SET_FINISHEDACTIONNUM_OFFSET UNITYSDK_OFFSET(0xCC13CE0)
 
-inline static constexpr unsigned int NFHKMGFPINI_TypeDefinitionIndex = 84446;
+inline static constexpr unsigned int NFHKMGFPINI_TypeDefinitionIndex = 87118;
 
 	class NFHKMGFPINI : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* _ActiveActionIDList_k__BackingField; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* _ActivePartIDList_k__BackingField; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* _ActivePartIDList_k__BackingField; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* _ActiveActionIDList_k__BackingField; // 0x18
 		::System::UInt32 _FinishedActionNum_k__BackingField; // 0x20
 		::System::Void _ctor()
 		{

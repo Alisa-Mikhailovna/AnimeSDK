@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideAllEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EEGDINIPPBN_CTOR_OFFSET UNITYSDK_OFFSET(0x147EC340)
-#define EEGDINIPPBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x147EC370)
+#define EEGDINIPPBN_CTOR_OFFSET UNITYSDK_OFFSET(0x15D3C1C0)
+#define EEGDINIPPBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15D3C1F0)
 
-inline static constexpr unsigned int EEGDINIPPBN_TypeDefinitionIndex = 56267;
+inline static constexpr unsigned int EEGDINIPPBN_TypeDefinitionIndex = 57396;
 
 	class EEGDINIPPBN
 	{

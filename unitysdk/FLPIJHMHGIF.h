@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FLPIJHMHGIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34C40)
+#define FLPIJHMHGIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA4E80)
 
-inline static constexpr unsigned int FLPIJHMHGIF_TypeDefinitionIndex = 43202;
+inline static constexpr unsigned int FLPIJHMHGIF_TypeDefinitionIndex = 43850;
 
 	class FLPIJHMHGIF : public ::System::Object
 	{

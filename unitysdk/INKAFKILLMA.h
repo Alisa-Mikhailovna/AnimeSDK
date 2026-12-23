@@ -5,10 +5,10 @@ class CIIKBJFOKHL;
 class JNALBIEDNLH;
 namespace RPG::GameCore { class BaseChenLingBattleAbilityNodeConfig; }
 
-#define INKAFKILLMA_CTOR_OFFSET UNITYSDK_OFFSET(0xB826290)
-#define INKAFKILLMA_HGAKLHFPKKF_OFFSET UNITYSDK_OFFSET(0xB825A80)
+#define INKAFKILLMA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEAEF60)
+#define INKAFKILLMA_HGAKLHFPKKF_OFFSET UNITYSDK_OFFSET(0xBEAE750)
 
-inline static constexpr unsigned int INKAFKILLMA_TypeDefinitionIndex = 80597;
+inline static constexpr unsigned int INKAFKILLMA_TypeDefinitionIndex = 82178;
 
 	class INKAFKILLMA : public ::System::Object
 	{

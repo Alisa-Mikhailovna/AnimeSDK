@@ -5,12 +5,12 @@ namespace RPG::GameCore { class SkillConfig; }
 namespace RPG::GameCore { class TurnBasedAbilityComponent; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF1B61D0)
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS40_0__PRECHECKSKILLFORCESTANCEDAMAGE_B__0_OFFSET UNITYSDK_OFFSET(0xF1C3030)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFB35220)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS40_0__PRECHECKSKILLFORCESTANCEDAMAGE_B__0_OFFSET UNITYSDK_OFFSET(0xFB42070)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GamePlayStatic___c__DisplayClass40_0_TypeDefinitionIndex = 60293;
+	inline static constexpr unsigned int GamePlayStatic___c__DisplayClass40_0_TypeDefinitionIndex = 61429;
 
 	class GamePlayStatic___c__DisplayClass40_0 : public ::System::Object
 	{

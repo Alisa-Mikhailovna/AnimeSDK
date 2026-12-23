@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ActionResult_Status_TypeDefinitionIndex = 45402;
+	inline static constexpr unsigned int ActionResult_Status_TypeDefinitionIndex = 46230;
 
 	enum class ActionResult_Status : ::System::Int32
 	{

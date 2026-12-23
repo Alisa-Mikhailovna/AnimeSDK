@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournClassicGameLevelRoom_TypeDefinitionIndex = 69577;
+	inline static constexpr unsigned int IRogueTournClassicGameLevelRoom_TypeDefinitionIndex = 70778;
 
 	class IRogueTournClassicGameLevelRoom
 	{

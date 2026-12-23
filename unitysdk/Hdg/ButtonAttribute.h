@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define HDG_BUTTONATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB58A740)
+#define HDG_BUTTONATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C17A0)
 
 namespace Hdg
 {
-	inline static constexpr unsigned int ButtonAttribute_TypeDefinitionIndex = 47964;
+	inline static constexpr unsigned int ButtonAttribute_TypeDefinitionIndex = 48810;
 
 	class ButtonAttribute : public ::System::Attribute
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int COPKPNCABFO_AtlasResolutionMode_TypeDefinitionIndex = 52839;
+inline static constexpr unsigned int COPKPNCABFO_AtlasResolutionMode_TypeDefinitionIndex = 53930;
 
 	enum class COPKPNCABFO_AtlasResolutionMode : ::System::Int32
 	{

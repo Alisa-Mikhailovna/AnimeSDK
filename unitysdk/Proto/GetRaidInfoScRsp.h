@@ -14,62 +14,62 @@ namespace Proto { class GetRaidInfoScRsp; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PROTO_GETRAIDINFOSCRSP_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F2A9CE0)
-#define PROTO_GETRAIDINFOSCRSP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2AA0E0)
-#define PROTO_GETRAIDINFOSCRSP_CLONE_OFFSET UNITYSDK_OFFSET(0x1F2A9740)
-#define PROTO_GETRAIDINFOSCRSP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F2A9600)
-#define PROTO_GETRAIDINFOSCRSP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2A9560)
-#define PROTO_GETRAIDINFOSCRSP_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F2A97F0)
-#define PROTO_GETRAIDINFOSCRSP_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F2A97C0)
-#define PROTO_GETRAIDINFOSCRSP_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F2A9970)
-#define PROTO_GETRAIDINFOSCRSP_GET_CHALLENGERAIDLIST_OFFSET UNITYSDK_OFFSET(0x1F2A97B0)
-#define PROTO_GETRAIDINFOSCRSP_GET_CHALLENGETAKENREWARDIDLIST_OFFSET UNITYSDK_OFFSET(0x1F2A97A0)
-#define PROTO_GETRAIDINFOSCRSP_GET_FINISHEDRAIDINFOLIST_OFFSET UNITYSDK_OFFSET(0x1F2A9790)
-#define PROTO_GETRAIDINFOSCRSP_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x1F2A9520)
-#define PROTO_GETRAIDINFOSCRSP_GET_RETCODE_OFFSET UNITYSDK_OFFSET(0x1F2A9770)
-#define PROTO_GETRAIDINFOSCRSP_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F2A9F70)
-#define PROTO_GETRAIDINFOSCRSP_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F2A9E50)
-#define PROTO_GETRAIDINFOSCRSP_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F2A9550)
-#define PROTO_GETRAIDINFOSCRSP_SET_RETCODE_OFFSET UNITYSDK_OFFSET(0x1F2A9780)
-#define PROTO_GETRAIDINFOSCRSP_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F2A9AE0)
-#define PROTO_GETRAIDINFOSCRSP_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F2A9B40)
+#define PROTO_GETRAIDINFOSCRSP_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20190E50)
+#define PROTO_GETRAIDINFOSCRSP_CCTOR_OFFSET UNITYSDK_OFFSET(0x20191290)
+#define PROTO_GETRAIDINFOSCRSP_CLONE_OFFSET UNITYSDK_OFFSET(0x201908B0)
+#define PROTO_GETRAIDINFOSCRSP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20190770)
+#define PROTO_GETRAIDINFOSCRSP_CTOR_OFFSET UNITYSDK_OFFSET(0x201906D0)
+#define PROTO_GETRAIDINFOSCRSP_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20190960)
+#define PROTO_GETRAIDINFOSCRSP_EQUALS_OFFSET UNITYSDK_OFFSET(0x20190930)
+#define PROTO_GETRAIDINFOSCRSP_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20190AE0)
+#define PROTO_GETRAIDINFOSCRSP_GET_CHALLENGERAIDLIST_OFFSET UNITYSDK_OFFSET(0x201908E0)
+#define PROTO_GETRAIDINFOSCRSP_GET_CHALLENGETAKENREWARDIDLIST_OFFSET UNITYSDK_OFFSET(0x201908F0)
+#define PROTO_GETRAIDINFOSCRSP_GET_FINISHEDRAIDINFOLIST_OFFSET UNITYSDK_OFFSET(0x20190920)
+#define PROTO_GETRAIDINFOSCRSP_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x20190690)
+#define PROTO_GETRAIDINFOSCRSP_GET_RETCODE_OFFSET UNITYSDK_OFFSET(0x20190900)
+#define PROTO_GETRAIDINFOSCRSP_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20191120)
+#define PROTO_GETRAIDINFOSCRSP_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20191000)
+#define PROTO_GETRAIDINFOSCRSP_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x201906C0)
+#define PROTO_GETRAIDINFOSCRSP_SET_RETCODE_OFFSET UNITYSDK_OFFSET(0x20190910)
+#define PROTO_GETRAIDINFOSCRSP_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20190C50)
+#define PROTO_GETRAIDINFOSCRSP_WRITETO_OFFSET UNITYSDK_OFFSET(0x20190CB0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int GetRaidInfoScRsp_TypeDefinitionIndex = 33303;
+	inline static constexpr unsigned int GetRaidInfoScRsp_TypeDefinitionIndex = 34061;
 
 	class GetRaidInfoScRsp : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* challengeTakenRewardIdList_; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::KBONOPFLPDJ*>* challengeRaidList_; // 0x18
-		::Google::Protobuf::Collections::RepeatedField_1<::CHKKOLCPBOH*>* finishedRaidInfoList_; // 0x20
-		::Google::Protobuf::UnknownFieldSet* _unknownFields; // 0x28
+		::Google::Protobuf::Collections::RepeatedField_1<::KBONOPFLPDJ*>* challengeRaidList_; // 0x10
+		::Google::Protobuf::UnknownFieldSet* _unknownFields; // 0x18
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* challengeTakenRewardIdList_; // 0x20
+		::Google::Protobuf::Collections::RepeatedField_1<::CHKKOLCPBOH*>* finishedRaidInfoList_; // 0x28
 		::System::UInt32 retcode_; // 0x30
-		static ::Google::Protobuf::MessageParser_1<::Proto::GetRaidInfoScRsp*>** StaticGet__parser()
+		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet__repeated_challengeTakenRewardIdList_codec()
 		{
-			return (::Google::Protobuf::MessageParser_1<::Proto::GetRaidInfoScRsp*>**)UnitySDK::FromName("Proto", "GetRaidInfoScRsp")->GetStaticField(0x4DC50);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("Proto", "GetRaidInfoScRsp")->GetStaticField(0x2CB80);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::KBONOPFLPDJ*>** StaticGet__repeated_challengeRaidList_codec()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::KBONOPFLPDJ*>**)UnitySDK::FromName("Proto", "GetRaidInfoScRsp")->GetStaticField(0x4DC58);
+			return (::Google::Protobuf::FieldCodec_1<::KBONOPFLPDJ*>**)UnitySDK::FromName("Proto", "GetRaidInfoScRsp")->GetStaticField(0x2CB88);
 		}
 
-		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet__repeated_challengeTakenRewardIdList_codec()
+		static ::Google::Protobuf::MessageParser_1<::Proto::GetRaidInfoScRsp*>** StaticGet__parser()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("Proto", "GetRaidInfoScRsp")->GetStaticField(0x4DC60);
+			return (::Google::Protobuf::MessageParser_1<::Proto::GetRaidInfoScRsp*>**)UnitySDK::FromName("Proto", "GetRaidInfoScRsp")->GetStaticField(0x2CB90);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::CHKKOLCPBOH*>** StaticGet__repeated_finishedRaidInfoList_codec()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::CHKKOLCPBOH*>**)UnitySDK::FromName("Proto", "GetRaidInfoScRsp")->GetStaticField(0x4DC68);
+			return (::Google::Protobuf::FieldCodec_1<::CHKKOLCPBOH*>**)UnitySDK::FromName("Proto", "GetRaidInfoScRsp")->GetStaticField(0x2CB98);
 		}
 
+		// static const ::System::Object ChallengeRaidListFieldNumber; // 0x0
+		// static const ::System::Object ChallengeTakenRewardIdListFieldNumber; // 0x0
 		// static const ::System::Object RetcodeFieldNumber; // 0x0
 		// static const ::System::Object FinishedRaidInfoListFieldNumber; // 0x0
-		// static const ::System::Object ChallengeTakenRewardIdListFieldNumber; // 0x0
-		// static const ::System::Object ChallengeRaidListFieldNumber; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETRAIDINFOSCRSP_CTOR_OFFSET))(this);
@@ -100,6 +100,16 @@ namespace Proto
 			return ((::Proto::GetRaidInfoScRsp*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETRAIDINFOSCRSP_CLONE_OFFSET))(this);
 		}
 
+		::Google::Protobuf::Collections::RepeatedField_1<::KBONOPFLPDJ*>* get_ChallengeRaidList()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::KBONOPFLPDJ*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETRAIDINFOSCRSP_GET_CHALLENGERAIDLIST_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* get_ChallengeTakenRewardIdList()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETRAIDINFOSCRSP_GET_CHALLENGETAKENREWARDIDLIST_OFFSET))(this);
+		}
+
 		::System::UInt32 get_Retcode()
 		{
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETRAIDINFOSCRSP_GET_RETCODE_OFFSET))(this);
@@ -113,16 +123,6 @@ namespace Proto
 		::Google::Protobuf::Collections::RepeatedField_1<::CHKKOLCPBOH*>* get_FinishedRaidInfoList()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::CHKKOLCPBOH*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETRAIDINFOSCRSP_GET_FINISHEDRAIDINFOLIST_OFFSET))(this);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* get_ChallengeTakenRewardIdList()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETRAIDINFOSCRSP_GET_CHALLENGETAKENREWARDIDLIST_OFFSET))(this);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::KBONOPFLPDJ*>* get_ChallengeRaidList()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::KBONOPFLPDJ*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GETRAIDINFOSCRSP_GET_CHALLENGERAIDLIST_OFFSET))(this);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

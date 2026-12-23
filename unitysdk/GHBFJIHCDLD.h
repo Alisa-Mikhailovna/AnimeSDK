@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByValueReach; }
 
-#define GHBFJIHCDLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC65760)
-#define GHBFJIHCDLD_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DC65780)
+#define GHBFJIHCDLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD64F0)
+#define GHBFJIHCDLD_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1EAD6510)
 
-inline static constexpr unsigned int GHBFJIHCDLD_TypeDefinitionIndex = 44129;
+inline static constexpr unsigned int GHBFJIHCDLD_TypeDefinitionIndex = 44787;
 
 	class GHBFJIHCDLD : public ::LHJPMDPJPEC
 	{

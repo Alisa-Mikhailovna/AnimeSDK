@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AADOCJDBAGC___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB725670)
-#define AADOCJDBAGC___C__DISPLAYCLASS3_0___WOULDCAUSEHIPPLENMINIDEATH_B__0_OFFSET UNITYSDK_OFFSET(0xB725750)
+#define AADOCJDBAGC___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA6E6B0)
+#define AADOCJDBAGC___C__DISPLAYCLASS3_0___WOULDCAUSEHIPPLENMINIDEATH_B__0_OFFSET UNITYSDK_OFFSET(0xBA6E790)
 
-inline static constexpr unsigned int AADOCJDBAGC___c__DisplayClass3_0_TypeDefinitionIndex = 80338;
+inline static constexpr unsigned int AADOCJDBAGC___c__DisplayClass3_0_TypeDefinitionIndex = 81919;
 
 	class AADOCJDBAGC___c__DisplayClass3_0 : public ::System::Object
 	{

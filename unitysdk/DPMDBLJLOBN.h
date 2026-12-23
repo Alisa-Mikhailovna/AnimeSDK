@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByGridFightHasSameTrait; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DPMDBLJLOBN_CTOR_OFFSET UNITYSDK_OFFSET(0x1344B530)
-#define DPMDBLJLOBN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1344B560)
+#define DPMDBLJLOBN_CTOR_OFFSET UNITYSDK_OFFSET(0x144ED630)
+#define DPMDBLJLOBN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x144ED660)
 
-inline static constexpr unsigned int DPMDBLJLOBN_TypeDefinitionIndex = 55773;
+inline static constexpr unsigned int DPMDBLJLOBN_TypeDefinitionIndex = 56902;
 
 	class DPMDBLJLOBN
 	{

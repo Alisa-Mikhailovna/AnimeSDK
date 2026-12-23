@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerEffectOnAnchor; }
 
-#define GPBKFDAJCHM_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC3EF0)
-#define GPBKFDAJCHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AC3F20)
+#define GPBKFDAJCHM_CTOR_OFFSET UNITYSDK_OFFSET(0x175EC050)
+#define GPBKFDAJCHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175EC080)
 
-inline static constexpr unsigned int GPBKFDAJCHM_TypeDefinitionIndex = 60050;
+inline static constexpr unsigned int GPBKFDAJCHM_TypeDefinitionIndex = 61186;
 
 	class GPBKFDAJCHM
 	{

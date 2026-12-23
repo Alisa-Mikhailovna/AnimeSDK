@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class EvolveBuildGearEquipInfo; }
 
-#define BMBCAILHNBB___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC41BE70)
-#define BMBCAILHNBB___C__DISPLAYCLASS11_0___GETRESONANCEINDEX_B__0_OFFSET UNITYSDK_OFFSET(0xC41C240)
+#define BMBCAILHNBB___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF8850)
+#define BMBCAILHNBB___C__DISPLAYCLASS11_0___GETRESONANCEINDEX_B__0_OFFSET UNITYSDK_OFFSET(0xCAF8C20)
 
-inline static constexpr unsigned int BMBCAILHNBB___c__DisplayClass11_0_TypeDefinitionIndex = 54743;
+inline static constexpr unsigned int BMBCAILHNBB___c__DisplayClass11_0_TypeDefinitionIndex = 55872;
 
 	class BMBCAILHNBB___c__DisplayClass11_0 : public ::System::Object
 	{

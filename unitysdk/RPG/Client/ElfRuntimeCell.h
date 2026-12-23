@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::Client { class ElfFarmCellData; }
 
-#define RPG_CLIENT_ELFRUNTIMECELL_CTOR_OFFSET UNITYSDK_OFFSET(0xD7A7BA0)
+#define RPG_CLIENT_ELFRUNTIMECELL_CTOR_OFFSET UNITYSDK_OFFSET(0xE13F6B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfRuntimeCell_TypeDefinitionIndex = 70617;
+	inline static constexpr unsigned int ElfRuntimeCell_TypeDefinitionIndex = 71819;
 
 	class ElfRuntimeCell : public ::UnityEngine::MonoBehaviour
 	{

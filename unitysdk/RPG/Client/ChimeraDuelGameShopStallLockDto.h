@@ -2,18 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_CHIMERADUELGAMESHOPSTALLLOCKDTO_CTOR_OFFSET UNITYSDK_OFFSET(0xD491270)
+#define RPG_CLIENT_CHIMERADUELGAMESHOPSTALLLOCKDTO_CTOR_OFFSET UNITYSDK_OFFSET(0xDDCD150)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraDuelGameShopStallLockDto_TypeDefinitionIndex = 64772;
+	inline static constexpr unsigned int ChimeraDuelGameShopStallLockDto_TypeDefinitionIndex = 65956;
 
 	class ChimeraDuelGameShopStallLockDto : public ::System::Object
 	{
 	public:
-		::System::Boolean IsLocked; // 0x10
-		::System::Byte _padding0[0x3];
-		::System::UInt32 UniqueID; // 0x14
+		::System::UInt32 UniqueID; // 0x10
+		::System::Boolean IsLocked; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHIMERADUELGAMESHOPSTALLLOCKDTO_CTOR_OFFSET))(this);

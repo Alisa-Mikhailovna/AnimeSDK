@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EntityColliderHeightCameraConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_ENTITYCOLLIDERHEIGHTCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E883420)
-#define RPG_GAMECORE_ENTITYCOLLIDERHEIGHTCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8832C0)
+#define RPG_GAMECORE_ENTITYCOLLIDERHEIGHTCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F718570)
+#define RPG_GAMECORE_ENTITYCOLLIDERHEIGHTCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F718410)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityColliderHeightCameraConfig_TypeDefinitionIndex = 16595;
+	inline static constexpr unsigned int EntityColliderHeightCameraConfig_TypeDefinitionIndex = 17029;
 
 	class EntityColliderHeightCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

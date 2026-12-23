@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int LimaoMemberState_TypeDefinitionIndex = 79919;
+	inline static constexpr unsigned int LimaoMemberState_TypeDefinitionIndex = 81500;
 
 	enum class LimaoMemberState : ::System::Int32
 	{

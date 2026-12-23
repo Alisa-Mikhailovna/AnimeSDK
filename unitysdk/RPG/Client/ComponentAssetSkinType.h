@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ComponentAssetSkinType_TypeDefinitionIndex = 70348;
+	inline static constexpr unsigned int ComponentAssetSkinType_TypeDefinitionIndex = 71550;
 
 	enum class ComponentAssetSkinType : ::System::Int32
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class LEILONLGEGA_KOMDKENHMPE;
+class LEILONLGEGA_JCECLDCNMOH;
 namespace RPG::GameCore { class BattlePerformCaptureActor; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class GameEntityList; }
@@ -11,31 +11,31 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LEILONLGEGA_ADBDMDJKLND_OFFSET UNITYSDK_OFFSET(0xBEEC760)
-#define LEILONLGEGA_CLEAR_OFFSET UNITYSDK_OFFSET(0xBEED5B0)
-#define LEILONLGEGA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEED8E0)
-#define LEILONLGEGA_DEMIKBNMHJG_OFFSET UNITYSDK_OFFSET(0xBEED330)
-#define LEILONLGEGA_EBJPFAKICOF_OFFSET UNITYSDK_OFFSET(0xBEEC6B0)
-#define LEILONLGEGA_ECEBJNPGCNN_OFFSET UNITYSDK_OFFSET(0xBEECA80)
-#define LEILONLGEGA_FFAOFNAEINL_OFFSET UNITYSDK_OFFSET(0xBEECF60)
-#define LEILONLGEGA_FMHOFHNDOBN_OFFSET UNITYSDK_OFFSET(0xBEECC30)
-#define LEILONLGEGA_GOCIKOKJLGM_OFFSET UNITYSDK_OFFSET(0xBEEC290)
-#define LEILONLGEGA_HDIFOIOHCLK_OFFSET UNITYSDK_OFFSET(0xBEED3F0)
-#define LEILONLGEGA_IHDKIJKMKMN_OFFSET UNITYSDK_OFFSET(0xBEED700)
-#define LEILONLGEGA_KEBDKGNMBDL_OFFSET UNITYSDK_OFFSET(0xBEED000)
-#define LEILONLGEGA_LEODENEDNIE_OFFSET UNITYSDK_OFFSET(0xBEED820)
-#define LEILONLGEGA_PABAGIKEDFI_OFFSET UNITYSDK_OFFSET(0xBEEC2F0)
+#define LEILONLGEGA_ADBDMDJKLND_OFFSET UNITYSDK_OFFSET(0xC63B9E0)
+#define LEILONLGEGA_CLEAR_OFFSET UNITYSDK_OFFSET(0xC63C870)
+#define LEILONLGEGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC63CBD0)
+#define LEILONLGEGA_DEMIKBNMHJG_OFFSET UNITYSDK_OFFSET(0xC63C5F0)
+#define LEILONLGEGA_EBJPFAKICOF_OFFSET UNITYSDK_OFFSET(0xC63B930)
+#define LEILONLGEGA_ECEBJNPGCNN_OFFSET UNITYSDK_OFFSET(0xC63BD00)
+#define LEILONLGEGA_FFAOFNAEINL_OFFSET UNITYSDK_OFFSET(0xC63C200)
+#define LEILONLGEGA_FMHOFHNDOBN_OFFSET UNITYSDK_OFFSET(0xC63BEB0)
+#define LEILONLGEGA_GOCIKOKJLGM_OFFSET UNITYSDK_OFFSET(0xC63B510)
+#define LEILONLGEGA_HDIFOIOHCLK_OFFSET UNITYSDK_OFFSET(0xC63C6B0)
+#define LEILONLGEGA_IHDKIJKMKMN_OFFSET UNITYSDK_OFFSET(0xC63C9F0)
+#define LEILONLGEGA_KEBDKGNMBDL_OFFSET UNITYSDK_OFFSET(0xC63C2A0)
+#define LEILONLGEGA_LEODENEDNIE_OFFSET UNITYSDK_OFFSET(0xC63CB10)
+#define LEILONLGEGA_PABAGIKEDFI_OFFSET UNITYSDK_OFFSET(0xC63B570)
 
-inline static constexpr unsigned int LEILONLGEGA_TypeDefinitionIndex = 58579;
+inline static constexpr unsigned int LEILONLGEGA_TypeDefinitionIndex = 59710;
 
 	class LEILONLGEGA : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* GDGDFMKAKIK; // 0x10
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* FMIHBOFPJOC; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* NCCCMKEBMLC; // 0x10
+		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* GDGDFMKAKIK; // 0x18
 		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* BAFHGOPEJNE; // 0x20
-		::System::Collections::Generic::List_1<::System::Object*>* NCCCMKEBMLC; // 0x28
-		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* IJBJLOKNAOJ; // 0x30
+		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* IJBJLOKNAOJ; // 0x28
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* FMIHBOFPJOC; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LEILONLGEGA_CTOR_OFFSET))(this);
@@ -66,9 +66,9 @@ inline static constexpr unsigned int LEILONLGEGA_TypeDefinitionIndex = 58579;
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>*, ::System::Object*))((::PBYTE)hIl2Cpp + LEILONLGEGA_ECEBJNPGCNN_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void FMHOFHNDOBN(::RPG::GameCore::BattlePerformCaptureActor* a1, ::LEILONLGEGA_KOMDKENHMPE* a2, ::System::Boolean a3)
+		::System::Void FMHOFHNDOBN(::RPG::GameCore::BattlePerformCaptureActor* a1, ::LEILONLGEGA_JCECLDCNMOH* a2, ::System::Boolean a3)
 		{
-			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::BattlePerformCaptureActor*, ::LEILONLGEGA_KOMDKENHMPE*, ::System::Boolean))((::PBYTE)hIl2Cpp + LEILONLGEGA_FMHOFHNDOBN_OFFSET))(this, a1, a2, a3);
+			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::BattlePerformCaptureActor*, ::LEILONLGEGA_JCECLDCNMOH*, ::System::Boolean))((::PBYTE)hIl2Cpp + LEILONLGEGA_FMHOFHNDOBN_OFFSET))(this, a1, a2, a3);
 		}
 
 		::System::Void KEBDKGNMBDL(::RPG::GameCore::BattlePerformCaptureActor* a1, ::System::Action_2<::RPG::GameCore::BattlePerformCaptureActor*, ::RPG::GameCore::GameEntity*>* a2, ::System::Boolean a3)

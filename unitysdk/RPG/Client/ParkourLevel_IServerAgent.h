@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParkourLevel_IServerAgent_TypeDefinitionIndex = 63260;
+	inline static constexpr unsigned int ParkourLevel_IServerAgent_TypeDefinitionIndex = 64438;
 
 	class ParkourLevel_IServerAgent
 	{

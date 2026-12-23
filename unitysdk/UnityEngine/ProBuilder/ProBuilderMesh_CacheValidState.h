@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ProBuilderMesh_CacheValidState_TypeDefinitionIndex = 45480;
+	inline static constexpr unsigned int ProBuilderMesh_CacheValidState_TypeDefinitionIndex = 46308;
 
 	enum class ProBuilderMesh_CacheValidState : ::System::Byte
 	{

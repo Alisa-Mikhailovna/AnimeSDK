@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/SyncCheckItemBase.h"
 namespace System { class String; }
 
-#define MIGOHEFGMLH_CTOR_OFFSET UNITYSDK_OFFSET(0xC20D4D0)
-#define MIGOHEFGMLH_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC20D480)
+#define MIGOHEFGMLH_CTOR_OFFSET UNITYSDK_OFFSET(0xC99B570)
+#define MIGOHEFGMLH_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC99B520)
 
-inline static constexpr unsigned int MIGOHEFGMLH_TypeDefinitionIndex = 61162;
+inline static constexpr unsigned int MIGOHEFGMLH_TypeDefinitionIndex = 62299;
 
 	class MIGOHEFGMLH : public ::RPG::Client::SyncCheckItemBase
 	{

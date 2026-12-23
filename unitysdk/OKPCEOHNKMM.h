@@ -5,24 +5,24 @@ class MOGBNBGMIHF;
 class ODCELNBAEIB;
 namespace UnityEngine { class Transform; }
 
-#define OKPCEOHNKMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F5A20)
-#define OKPCEOHNKMM_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC7F5E20)
-#define OKPCEOHNKMM_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC7F5C50)
-#define OKPCEOHNKMM_KAGICIAJEEA_OFFSET UNITYSDK_OFFSET(0xC7F5D40)
-#define OKPCEOHNKMM_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC7F5A50)
+#define OKPCEOHNKMM_CTOR_OFFSET UNITYSDK_OFFSET(0xCFEF9E0)
+#define OKPCEOHNKMM_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xCFEFDE0)
+#define OKPCEOHNKMM_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xCFEFC10)
+#define OKPCEOHNKMM_KAGICIAJEEA_OFFSET UNITYSDK_OFFSET(0xCFEFD00)
+#define OKPCEOHNKMM_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xCFEFA10)
 
-inline static constexpr unsigned int OKPCEOHNKMM_TypeDefinitionIndex = 81868;
+inline static constexpr unsigned int OKPCEOHNKMM_TypeDefinitionIndex = 83773;
 
 	class OKPCEOHNKMM : public ::System::Object
 	{
 	public:
-		::MOGBNBGMIHF* EPKIDMNCGAA; // 0x10
-		::UnityEngine::Transform* OJAHLJGABMJ; // 0x18
-		::System::Single BKMLJMADLGL; // 0x20
-		::System::Single MDALIGIMJLE; // 0x24
-		::System::Single JGLKOOAFOBO; // 0x28
-		::System::Single AJILPHGIIKO; // 0x2C
-		::System::Single HBDJCFFDGDD; // 0x30
+		::UnityEngine::Transform* OJAHLJGABMJ; // 0x10
+		::MOGBNBGMIHF* EPKIDMNCGAA; // 0x18
+		::System::Single HBDJCFFDGDD; // 0x20
+		::System::Single BKMLJMADLGL; // 0x24
+		::System::Single AJILPHGIIKO; // 0x28
+		::System::Single JGLKOOAFOBO; // 0x2C
+		::System::Single MDALIGIMJLE; // 0x30
 		::System::Void _ctor(::UnityEngine::Transform* a1, ::System::Single a2, ::System::Single a3, ::System::Single a4, ::System::Single a5, ::System::Single a6)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::System::Single, ::System::Single, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + OKPCEOHNKMM_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6);

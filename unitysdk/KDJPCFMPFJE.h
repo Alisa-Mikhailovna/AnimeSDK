@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearActionBarHighlightEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KDJPCFMPFJE_CTOR_OFFSET UNITYSDK_OFFSET(0xBBEF6A0)
-#define KDJPCFMPFJE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBEF6D0)
+#define KDJPCFMPFJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D6510)
+#define KDJPCFMPFJE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2D6540)
 
-inline static constexpr unsigned int KDJPCFMPFJE_TypeDefinitionIndex = 56279;
+inline static constexpr unsigned int KDJPCFMPFJE_TypeDefinitionIndex = 57408;
 
 	class KDJPCFMPFJE
 	{

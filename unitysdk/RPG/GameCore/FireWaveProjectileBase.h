@@ -8,13 +8,13 @@ namespace RPG::GameCore { class FireWaveProjectileBase; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_FIREWAVEPROJECTILEBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B9540)
-#define RPG_GAMECORE_FIREWAVEPROJECTILEBASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8B9860)
-#define RPG_GAMECORE_FIREWAVEPROJECTILEBASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8B95A0)
+#define RPG_GAMECORE_FIREWAVEPROJECTILEBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F74E360)
+#define RPG_GAMECORE_FIREWAVEPROJECTILEBASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F74E680)
+#define RPG_GAMECORE_FIREWAVEPROJECTILEBASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F74E3C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FireWaveProjectileBase_TypeDefinitionIndex = 22997;
+	inline static constexpr unsigned int FireWaveProjectileBase_TypeDefinitionIndex = 23645;
 
 	class FireWaveProjectileBase : public ::RPG::GameCore::TaskConfig
 	{

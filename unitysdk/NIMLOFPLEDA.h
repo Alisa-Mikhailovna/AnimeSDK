@@ -3,10 +3,10 @@
 #include "unitysdk/MKADHMMGGNA.h"
 #include "unitysdk/RPG/Client/Prop/DestroyRootPuzzleChessType.h"
 
-#define NIMLOFPLEDA_CIGPLCIKPLE_OFFSET UNITYSDK_OFFSET(0xC4E0E30)
-#define NIMLOFPLEDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E0E80)
+#define NIMLOFPLEDA_CIGPLCIKPLE_OFFSET UNITYSDK_OFFSET(0xCC8E050)
+#define NIMLOFPLEDA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC8E0A0)
 
-inline static constexpr unsigned int NIMLOFPLEDA_TypeDefinitionIndex = 81291;
+inline static constexpr unsigned int NIMLOFPLEDA_TypeDefinitionIndex = 83196;
 
 	class NIMLOFPLEDA : public ::MKADHMMGGNA
 	{

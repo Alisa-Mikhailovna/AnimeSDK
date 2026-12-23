@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareQuestProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JMCJPBCHONI_CTOR_OFFSET UNITYSDK_OFFSET(0xBA89700)
-#define JMCJPBCHONI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA89730)
+#define JMCJPBCHONI_CTOR_OFFSET UNITYSDK_OFFSET(0xC179DA0)
+#define JMCJPBCHONI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC179DD0)
 
-inline static constexpr unsigned int JMCJPBCHONI_TypeDefinitionIndex = 54298;
+inline static constexpr unsigned int JMCJPBCHONI_TypeDefinitionIndex = 55427;
 
 	class JMCJPBCHONI
 	{

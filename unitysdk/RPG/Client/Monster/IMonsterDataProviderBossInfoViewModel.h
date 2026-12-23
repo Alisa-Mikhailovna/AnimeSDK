@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Monster
 {
-	inline static constexpr unsigned int IMonsterDataProviderBossInfoViewModel_TypeDefinitionIndex = 82185;
+	inline static constexpr unsigned int IMonsterDataProviderBossInfoViewModel_TypeDefinitionIndex = 84096;
 
 	class IMonsterDataProviderBossInfoViewModel
 	{

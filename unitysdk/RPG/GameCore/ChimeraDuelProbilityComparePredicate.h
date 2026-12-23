@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BaseChimeraDuelValueGetter; }
 namespace RPG::GameCore { class ChimeraDuelProbilityComparePredicate; }
 
-#define RPG_GAMECORE_CHIMERADUELPROBILITYCOMPAREPREDICATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B83C0)
-#define RPG_GAMECORE_CHIMERADUELPROBILITYCOMPAREPREDICATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7B8290)
+#define RPG_GAMECORE_CHIMERADUELPROBILITYCOMPAREPREDICATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F666BA0)
+#define RPG_GAMECORE_CHIMERADUELPROBILITYCOMPAREPREDICATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F666A70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelProbilityComparePredicate_TypeDefinitionIndex = 16136;
+	inline static constexpr unsigned int ChimeraDuelProbilityComparePredicate_TypeDefinitionIndex = 16506;
 
 	class ChimeraDuelProbilityComparePredicate : public ::RPG::GameCore::JsonConfig
 	{

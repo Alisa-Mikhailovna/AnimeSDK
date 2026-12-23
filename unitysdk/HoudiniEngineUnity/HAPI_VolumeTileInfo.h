@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_VolumeTileInfo_TypeDefinitionIndex = 41487;
+	inline static constexpr unsigned int HAPI_VolumeTileInfo_TypeDefinitionIndex = 42145;
 
 	struct alignas(4) HAPI_VolumeTileInfo
 	{

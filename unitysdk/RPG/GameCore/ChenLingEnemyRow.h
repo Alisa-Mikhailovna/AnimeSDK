@@ -6,28 +6,29 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingEnemyRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHENLINGENEMYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79CBA0)
-#define RPG_GAMECORE_CHENLINGENEMYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E79C6B0)
+#define RPG_GAMECORE_CHENLINGENEMYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64B940)
+#define RPG_GAMECORE_CHENLINGENEMYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F64B450)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingEnemyRow_TypeDefinitionIndex = 11098;
+	inline static constexpr unsigned int ChenLingEnemyRow_TypeDefinitionIndex = 11430;
 
 	class ChenLingEnemyRow : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* EnchantList; // 0x10
-		::System::UInt32 ID; // 0x18
-		::System::UInt32 GridIndex; // 0x1C
-		::RPG::GameCore::FixPoint AtkSpdRatio; // 0x20
-		::RPG::GameCore::FixPoint AtkRatio; // 0x28
-		::RPG::GameCore::FixPoint HpRatio; // 0x30
-		::RPG::GameCore::FixPoint CrtRatio; // 0x38
-		::RPG::GameCore::FixPoint CrtDMGRatio; // 0x40
-		::System::Boolean IsPromotion; // 0x48
+		::RPG::GameCore::FixPoint CrtDMGRatio; // 0x18
+		::RPG::GameCore::FixPoint AtkRatio; // 0x20
+		::RPG::GameCore::FixPoint AtkSpdRatio; // 0x28
+		::RPG::GameCore::FixPoint CrtRatio; // 0x30
+		::System::Boolean IsPromotion; // 0x38
 		::System::Byte _padding0[0x3];
-		::System::UInt32 Level; // 0x4C
-		::System::UInt32 SoldierID; // 0x50
+		::System::UInt32 SoldierID; // 0x3C
+		::System::UInt32 Level; // 0x40
+		::System::UInt32 ID; // 0x44
+		::System::UInt32 GridIndex; // 0x48
+		::System::Byte _padding1[0x4];
+		::RPG::GameCore::FixPoint HpRatio; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHENLINGENEMYROW_CTOR_OFFSET))(this);

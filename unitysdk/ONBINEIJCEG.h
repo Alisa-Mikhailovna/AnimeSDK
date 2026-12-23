@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/TeamType.h"
 #include "unitysdk/System/Object.h"
 
-#define ONBINEIJCEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC847D00)
+#define ONBINEIJCEG_CTOR_OFFSET UNITYSDK_OFFSET(0xD04B490)
 
-inline static constexpr unsigned int ONBINEIJCEG_TypeDefinitionIndex = 55480;
+inline static constexpr unsigned int ONBINEIJCEG_TypeDefinitionIndex = 56609;
 
 	class ONBINEIJCEG : public ::System::Object
 	{

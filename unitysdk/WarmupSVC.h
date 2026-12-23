@@ -4,9 +4,9 @@
 class WarmupShaderVariant;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define WARMUPSVC_CTOR_OFFSET UNITYSDK_OFFSET(0xF50DE60)
+#define WARMUPSVC_CTOR_OFFSET UNITYSDK_OFFSET(0xFEE57F0)
 
-inline static constexpr unsigned int WarmupSVC_TypeDefinitionIndex = 48460;
+inline static constexpr unsigned int WarmupSVC_TypeDefinitionIndex = 49306;
 
 	class WarmupSVC : public ::System::Object
 	{

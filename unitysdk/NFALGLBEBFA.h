@@ -4,9 +4,9 @@
 class DAIBEBMKCDC;
 class GIDHOABFFFP;
 
-#define NFALGLBEBFA_CCNNHMNAMIP_OFFSET UNITYSDK_OFFSET(0xC451C70)
+#define NFALGLBEBFA_CCNNHMNAMIP_OFFSET UNITYSDK_OFFSET(0xCBF4C80)
 
-inline static constexpr unsigned int NFALGLBEBFA_TypeDefinitionIndex = 64135;
+inline static constexpr unsigned int NFALGLBEBFA_TypeDefinitionIndex = 65313;
 
 	class NFALGLBEBFA : public ::System::Object
 	{

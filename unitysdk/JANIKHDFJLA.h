@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class LevelCurveInstance; }
 
-#define JANIKHDFJLA_CTOR_OFFSET UNITYSDK_OFFSET(0xB894760)
+#define JANIKHDFJLA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF69C20)
 
-inline static constexpr unsigned int JANIKHDFJLA_TypeDefinitionIndex = 65684;
+inline static constexpr unsigned int JANIKHDFJLA_TypeDefinitionIndex = 66872;
 
 	class JANIKHDFJLA : public ::System::Object
 	{

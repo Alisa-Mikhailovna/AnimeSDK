@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IGridFightPreparationIndicatorProvider_TypeDefinitionIndex = 67359;
+	inline static constexpr unsigned int IGridFightPreparationIndicatorProvider_TypeDefinitionIndex = 68551;
 
 	class IGridFightPreparationIndicatorProvider
 	{

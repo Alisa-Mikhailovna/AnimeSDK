@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class OptionTriggerInfo; }
 namespace System { class String; }
 
-#define RPG_CLIENT_PROP_ROTATESELECTPARAMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE7FF0D0)
+#define RPG_CLIENT_PROP_ROTATESELECTPARAMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF1B4CC0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RotateSelectParamData_TypeDefinitionIndex = 81583;
+	inline static constexpr unsigned int RotateSelectParamData_TypeDefinitionIndex = 83488;
 
 	class RotateSelectParamData : public ::System::Object
 	{

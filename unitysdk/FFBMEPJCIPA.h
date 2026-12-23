@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MuteTargetTimeSlow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FFBMEPJCIPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1664B990)
-#define FFBMEPJCIPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1664B9C0)
+#define FFBMEPJCIPA_CTOR_OFFSET UNITYSDK_OFFSET(0x171742B0)
+#define FFBMEPJCIPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171742E0)
 
-inline static constexpr unsigned int FFBMEPJCIPA_TypeDefinitionIndex = 56411;
+inline static constexpr unsigned int FFBMEPJCIPA_TypeDefinitionIndex = 57540;
 
 	class FFBMEPJCIPA
 	{

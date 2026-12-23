@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ModifySpecialSP; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFYSPECIALSP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB4850)
-#define RPG_GAMECORE_MODIFYSPECIALSP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB4860)
-#define RPG_GAMECORE_MODIFYSPECIALSP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB4810)
+#define RPG_GAMECORE_MODIFYSPECIALSP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95EE00)
+#define RPG_GAMECORE_MODIFYSPECIALSP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95EE10)
+#define RPG_GAMECORE_MODIFYSPECIALSP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95EDC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifySpecialSP_TypeDefinitionIndex = 23498;
+	inline static constexpr unsigned int ModifySpecialSP_TypeDefinitionIndex = 24146;
 
 	class ModifySpecialSP : public ::RPG::GameCore::TaskConfig
 	{

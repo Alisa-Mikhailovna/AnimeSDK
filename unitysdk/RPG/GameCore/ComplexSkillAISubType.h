@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComplexSkillAISubType_TypeDefinitionIndex = 55548;
+	inline static constexpr unsigned int ComplexSkillAISubType_TypeDefinitionIndex = 56677;
 
 	enum class ComplexSkillAISubType : ::System::Int32
 	{

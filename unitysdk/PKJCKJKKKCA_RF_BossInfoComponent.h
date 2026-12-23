@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PKJCKJKKKCA_RF_BossInfoComponent_TypeDefinitionIndex = 38000;
+inline static constexpr unsigned int PKJCKJKKKCA_RF_BossInfoComponent_TypeDefinitionIndex = 38660;
 
 	enum class PKJCKJKKKCA_RF_BossInfoComponent : ::System::Byte
 	{

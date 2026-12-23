@@ -6,16 +6,16 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AJOGKBGIPGN_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA7720)
+#define AJOGKBGIPGN_CTOR_OFFSET UNITYSDK_OFFSET(0x16D14E20)
 
-inline static constexpr unsigned int AJOGKBGIPGN_TypeDefinitionIndex = 57660;
+inline static constexpr unsigned int AJOGKBGIPGN_TypeDefinitionIndex = 58791;
 
 	class AJOGKBGIPGN : public ::System::Object
 	{
 	public:
 		::System::String* MGJPIILDPMF; // 0x10
-		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x18
-		::System::Collections::Generic::List_1<::BCLNOMLHKEI*>* BNCNCFMAMIG; // 0x20
+		::System::Collections::Generic::List_1<::BCLNOMLHKEI*>* BNCNCFMAMIG; // 0x18
+		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AJOGKBGIPGN_CTOR_OFFSET))(this);

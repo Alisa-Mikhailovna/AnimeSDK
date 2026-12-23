@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AULinePointMod_TypeDefinitionIndex = 74571;
+	inline static constexpr unsigned int AULinePointMod_TypeDefinitionIndex = 75782;
 
 	enum class AULinePointMod : ::System::Int32
 	{

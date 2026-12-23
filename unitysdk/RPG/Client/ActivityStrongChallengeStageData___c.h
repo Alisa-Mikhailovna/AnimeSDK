@@ -6,37 +6,37 @@ namespace RPG::Client { class ActivityStrongChallengeBossDetailData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF00490)
-#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF004C0)
-#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C__GETTRIALAVATARS_B__36_0_OFFSET UNITYSDK_OFFSET(0xCF00520)
-#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C__GET_ISCHALLENGED_B__54_0_OFFSET UNITYSDK_OFFSET(0xCF00530)
-#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xCF004D0)
+#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD79BCB0)
+#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD79BCE0)
+#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C__GETTRIALAVATARS_B__36_0_OFFSET UNITYSDK_OFFSET(0xD79BD40)
+#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C__GET_ISCHALLENGED_B__54_0_OFFSET UNITYSDK_OFFSET(0xD79BD50)
+#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGESTAGEDATA___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xD79BCF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityStrongChallengeStageData___c_TypeDefinitionIndex = 63329;
+	inline static constexpr unsigned int ActivityStrongChallengeStageData___c_TypeDefinitionIndex = 64507;
 
 	class ActivityStrongChallengeStageData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34600);
-		}
-
-		static ::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Boolean>** StaticGet___9__54_0()
-		{
-			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34608);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x40D60);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::RPG::Client::ActivityStrongChallengeBossDetailData*>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::ActivityStrongChallengeBossDetailData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34610);
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::ActivityStrongChallengeBossDetailData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x40D68);
+		}
+
+		static ::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Boolean>** StaticGet___9__54_0()
+		{
+			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x40D70);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::RPG::AvatarSystem::IAvatar*>** StaticGet___9__36_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::AvatarSystem::IAvatar*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34618);
+			return (::System::Func_2<::System::UInt32, ::RPG::AvatarSystem::IAvatar*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x40D78);
 		}
 
 		static ::System::Void _cctor()

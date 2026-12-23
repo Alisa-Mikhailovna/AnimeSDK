@@ -8,59 +8,59 @@ namespace System { template <typename T1, typename T2, typename T3> class Action
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class Transform; }
 
-#define FPEICPLLKIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16849200)
-#define FPEICPLLKIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16849240)
-#define FPEICPLLKIP___C__CREATECELLENTITYANDVIEW_B__21_0_OFFSET UNITYSDK_OFFSET(0x16849290)
-#define FPEICPLLKIP___C__CREATECHENLINGENTITYANDVIEW_B__26_0_OFFSET UNITYSDK_OFFSET(0x168492F0)
-#define FPEICPLLKIP___C__CREATEITEMENTITYANDVIEW_B__18_0_OFFSET UNITYSDK_OFFSET(0x16849250)
-#define FPEICPLLKIP___C__CREATEITEMENTITYANDVIEW_B__18_1_OFFSET UNITYSDK_OFFSET(0x16849260)
-#define FPEICPLLKIP___C__LEVELUPCHENLINGENTITYANDVIEW_B__28_0_OFFSET UNITYSDK_OFFSET(0x16849350)
-#define FPEICPLLKIP___C__TRYCREATESUMMONCHENLINGENTITYANDVIEW_B__27_0_OFFSET UNITYSDK_OFFSET(0x16849320)
-#define FPEICPLLKIP___C__UNLOCKCELL_B__22_0_OFFSET UNITYSDK_OFFSET(0x168492C0)
+#define FPEICPLLKIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17345590)
+#define FPEICPLLKIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x173455D0)
+#define FPEICPLLKIP___C__CREATECELLENTITYANDVIEW_B__21_0_OFFSET UNITYSDK_OFFSET(0x17345620)
+#define FPEICPLLKIP___C__CREATECHENLINGENTITYANDVIEW_B__26_0_OFFSET UNITYSDK_OFFSET(0x17345680)
+#define FPEICPLLKIP___C__CREATEITEMENTITYANDVIEW_B__18_0_OFFSET UNITYSDK_OFFSET(0x173455E0)
+#define FPEICPLLKIP___C__CREATEITEMENTITYANDVIEW_B__18_1_OFFSET UNITYSDK_OFFSET(0x173455F0)
+#define FPEICPLLKIP___C__LEVELUPCHENLINGENTITYANDVIEW_B__28_0_OFFSET UNITYSDK_OFFSET(0x173456E0)
+#define FPEICPLLKIP___C__TRYCREATESUMMONCHENLINGENTITYANDVIEW_B__27_0_OFFSET UNITYSDK_OFFSET(0x173456B0)
+#define FPEICPLLKIP___C__UNLOCKCELL_B__22_0_OFFSET UNITYSDK_OFFSET(0x17345650)
 
-inline static constexpr unsigned int FPEICPLLKIP___c_TypeDefinitionIndex = 80500;
+inline static constexpr unsigned int FPEICPLLKIP___c_TypeDefinitionIndex = 82081;
 
 	class FPEICPLLKIP___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__18_1()
-		{
-			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x550B0);
-		}
-
-		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__21_0()
-		{
-			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x550B8);
-		}
-
-		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__28_0()
-		{
-			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x550C0);
-		}
-
 		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__27_0()
 		{
-			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x550C8);
-		}
-
-		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__22_0()
-		{
-			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x550D0);
-		}
-
-		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__26_0()
-		{
-			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x550D8);
-		}
-
-		static ::System::Func_2<::System::Int32, ::System::Single>** StaticGet___9__18_0()
-		{
-			return (::System::Func_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x550E0);
+			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49D90);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x550E8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49D98);
+		}
+
+		static ::System::Func_2<::System::Int32, ::System::Single>** StaticGet___9__18_0()
+		{
+			return (::System::Func_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49DA0);
+		}
+
+		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__21_0()
+		{
+			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49DA8);
+		}
+
+		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__18_1()
+		{
+			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49DB0);
+		}
+
+		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__22_0()
+		{
+			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49DB8);
+		}
+
+		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__26_0()
+		{
+			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49DC0);
+		}
+
+		static ::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>** StaticGet___9__28_0()
+		{
+			return (::System::Action_3<::FPEICPLLKIP*, ::NGFHCJIAOLH*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49DC8);
 		}
 
 		static ::System::Void _cctor()

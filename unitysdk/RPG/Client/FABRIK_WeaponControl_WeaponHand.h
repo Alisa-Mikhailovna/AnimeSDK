@@ -7,12 +7,12 @@ namespace RPG::Client { class FABRIK; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_FABRIK_WEAPONCONTROL_WEAPONHAND_CTOR_OFFSET UNITYSDK_OFFSET(0xD8260F0)
-#define RPG_CLIENT_FABRIK_WEAPONCONTROL_WEAPONHAND_MKLKPDIMHNJ_OFFSET UNITYSDK_OFFSET(0xD826210)
+#define RPG_CLIENT_FABRIK_WEAPONCONTROL_WEAPONHAND_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BD100)
+#define RPG_CLIENT_FABRIK_WEAPONCONTROL_WEAPONHAND_MKLKPDIMHNJ_OFFSET UNITYSDK_OFFSET(0xE1BD220)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FABRIK_WeaponControl_WeaponHand_TypeDefinitionIndex = 70368;
+	inline static constexpr unsigned int FABRIK_WeaponControl_WeaponHand_TypeDefinitionIndex = 71570;
 
 	class FABRIK_WeaponControl_WeaponHand : public ::System::Object
 	{

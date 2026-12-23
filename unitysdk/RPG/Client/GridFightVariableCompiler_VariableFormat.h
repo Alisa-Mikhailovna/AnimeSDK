@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightVariableCompiler_VariableFormat_TypeDefinitionIndex = 67072;
+	inline static constexpr unsigned int GridFightVariableCompiler_VariableFormat_TypeDefinitionIndex = 68264;
 
 	enum class GridFightVariableCompiler_VariableFormat : ::System::Int32
 	{

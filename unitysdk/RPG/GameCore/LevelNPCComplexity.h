@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNPCComplexity_TypeDefinitionIndex = 17444;
+	inline static constexpr unsigned int LevelNPCComplexity_TypeDefinitionIndex = 18063;
 
 	enum class LevelNPCComplexity : ::System::Int32
 	{

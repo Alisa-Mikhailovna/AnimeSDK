@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int BlockHideReason_TypeDefinitionIndex = 76056;
+	inline static constexpr unsigned int BlockHideReason_TypeDefinitionIndex = 77288;
 
 	enum class BlockHideReason : ::System::Int32
 	{

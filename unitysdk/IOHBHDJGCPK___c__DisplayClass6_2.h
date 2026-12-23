@@ -4,12 +4,11 @@
 class CIDKLLMAIGP;
 namespace System { class Object; }
 
-#define IOHBHDJGCPK___C__DISPLAYCLASS6_2_CTOR_OFFSET UNITYSDK_OFFSET(0xB8374D0)
-#define IOHBHDJGCPK___C__DISPLAYCLASS6_2__RETRYLEVEL_B__3_OFFSET UNITYSDK_OFFSET(0xB837530)
+#define IOHBHDJGCPK___C__DISPLAYCLASS6_2_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC7CB0)
+#define IOHBHDJGCPK___C__DISPLAYCLASS6_2__RETRYLEVEL_B__3_OFFSET UNITYSDK_OFFSET(0xBEC7D10)
 
-inline static constexpr unsigned int IOHBHDJGCPK___c__DisplayClass6_2_TypeDefinitionIndex = 77133;
+inline static constexpr unsigned int IOHBHDJGCPK___c__DisplayClass6_2_TypeDefinitionIndex = 78377;
 
-	template <typename T1, typename T2>
 	class IOHBHDJGCPK___c__DisplayClass6_2 : public ::System::Object
 	{
 	public:

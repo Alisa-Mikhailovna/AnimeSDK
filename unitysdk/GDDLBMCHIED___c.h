@@ -4,18 +4,18 @@
 class GDDLBMCHIED;
 namespace System { class Object; }
 
-#define GDDLBMCHIED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F733AA0)
-#define GDDLBMCHIED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F733AE0)
-#define GDDLBMCHIED___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F733AF0)
+#define GDDLBMCHIED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20605500)
+#define GDDLBMCHIED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20605540)
+#define GDDLBMCHIED___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20605550)
 
-inline static constexpr unsigned int GDDLBMCHIED___c_TypeDefinitionIndex = 27597;
+inline static constexpr unsigned int GDDLBMCHIED___c_TypeDefinitionIndex = 28315;
 
 	class GDDLBMCHIED___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56CF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63C40);
 		}
 
 		static ::System::Void _cctor()

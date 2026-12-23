@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HBFIBDGJLHE_EIntersectionSignRuleExecuteType_TypeDefinitionIndex = 85064;
+inline static constexpr unsigned int HBFIBDGJLHE_EIntersectionSignRuleExecuteType_TypeDefinitionIndex = 88423;
 
 	enum class HBFIBDGJLHE_EIntersectionSignRuleExecuteType : ::System::Int32
 	{

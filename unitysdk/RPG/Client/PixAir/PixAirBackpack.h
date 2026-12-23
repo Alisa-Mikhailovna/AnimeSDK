@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PIXAIR_PIXAIRBACKPACK_CTOR_OFFSET UNITYSDK_OFFSET(0xE585C50)
+#define RPG_CLIENT_PIXAIR_PIXAIRBACKPACK_CTOR_OFFSET UNITYSDK_OFFSET(0xEF3D060)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirBackpack_TypeDefinitionIndex = 82098;
+	inline static constexpr unsigned int PixAirBackpack_TypeDefinitionIndex = 84009;
 
 	class PixAirBackpack : public ::System::Object
 	{

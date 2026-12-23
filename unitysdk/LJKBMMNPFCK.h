@@ -4,16 +4,16 @@
 class KAAMFILLIND;
 namespace RPG::GameCore { class DiceCombatAIEffectEvaluatorConfig_DiceNOfAKindCount; }
 
-#define LJKBMMNPFCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8BE440)
-#define LJKBMMNPFCK_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D8BE450)
+#define LJKBMMNPFCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E701C60)
+#define LJKBMMNPFCK_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E701C70)
 
-inline static constexpr unsigned int LJKBMMNPFCK_TypeDefinitionIndex = 37142;
+inline static constexpr unsigned int LJKBMMNPFCK_TypeDefinitionIndex = 37802;
 
 	class LJKBMMNPFCK : public ::PNECKGBKMEL
 	{
 	public:
-		::KAAMFILLIND* EEFMDEHLLFI; // 0x10
-		::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DiceNOfAKindCount* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DiceNOfAKindCount* IGHAHBNLIJA; // 0x10
+		::KAAMFILLIND* EEFMDEHLLFI; // 0x18
 		::System::Void _ctor(::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DiceNOfAKindCount* a1, ::KAAMFILLIND* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DiceNOfAKindCount*, ::KAAMFILLIND*))((::PBYTE)hIl2Cpp + LJKBMMNPFCK_CTOR_OFFSET))(this, a1, a2);

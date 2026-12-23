@@ -1,86 +1,32 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/UnityEngine/MonoBehaviour.h"
-class DPOAHFJILKN;
-class IJEFCGNGHBD;
-class MFFOAHKGEGD;
-namespace RPG::AvatarSystem { class IAvatar; }
+class COHEDOBMELI;
+class HIKAAGHELPH;
 namespace RPG::Client { class AnimatorButton; }
+namespace RPG::Client::Challenge { class ChallengeAvatarLineupSlotOccupiedControl; }
 namespace UnityEngine { class RectTransform; }
-namespace UnityEngine::UI { class Image; }
 
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_AKMGALBKAGP_OFFSET UNITYSDK_OFFSET(0xD2A3820)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD2A3950)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_FFMJEACIDGO_OFFSET UNITYSDK_OFFSET(0xD2A3680)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_GET_AVATAR_OFFSET UNITYSDK_OFFSET(0xD2A3250)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_GET_BTNROOT_OFFSET UNITYSDK_OFFSET(0xD2A34B0)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_JFAKEMMEMHJ_OFFSET UNITYSDK_OFFSET(0xD2A3420)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_KOECDIEMNPN_OFFSET UNITYSDK_OFFSET(0xD2A38E0)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_LADPOCCLDFH_OFFSET UNITYSDK_OFFSET(0xD2A3550)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xD2A34F0)
-#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_SET_AVATAR_OFFSET UNITYSDK_OFFSET(0xD2A3290)
+#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xDBDA100)
+#define RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xDBD9990)
 
 namespace RPG::Client::Challenge
 {
-	inline static constexpr unsigned int ChallengeAvatarLineupSlotControl_TypeDefinitionIndex = 84192;
+	inline static constexpr unsigned int ChallengeAvatarLineupSlotControl_TypeDefinitionIndex = 86852;
 
-	class ChallengeAvatarLineupSlotControl : public ::UnityEngine::MonoBehaviour
+	class ChallengeAvatarLineupSlotControl
 	{
 	public:
-		::RPG::AvatarSystem::IAvatar* BBBMGEAKHEB; // 0x18
-		::MFFOAHKGEGD* JJCDDPEOFLM; // 0x20
-		::RPG::Client::AnimatorButton* _BtnRoot; // 0x28
-		::UnityEngine::RectTransform* _NodeHead; // 0x30
-		::UnityEngine::UI::Image* _IconHead; // 0x38
-		::UnityEngine::RectTransform* _HintLackEquip; // 0x40
+		::RPG::Client::AnimatorButton* _BtnRoot; // 0x60
+		::UnityEngine::RectTransform* _NodeOccupied; // 0x68
+		::RPG::Client::Challenge::ChallengeAvatarLineupSlotOccupiedControl* _Occupied; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_CTOR_OFFSET))(this);
 		}
 
-		::RPG::AvatarSystem::IAvatar* get_Avatar()
+		::System::Void _Binding(::HIKAAGHELPH* a1)
 		{
-			return ((::RPG::AvatarSystem::IAvatar*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_GET_AVATAR_OFFSET))(this);
-		}
-
-		::System::Void set_Avatar(::RPG::AvatarSystem::IAvatar* a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::RPG::AvatarSystem::IAvatar*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_SET_AVATAR_OFFSET))(this, a1);
-		}
-
-		::RPG::Client::AnimatorButton* get_BtnRoot()
-		{
-			return ((::RPG::Client::AnimatorButton*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_GET_BTNROOT_OFFSET))(this);
-		}
-
-		::System::Void OnDestroy()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_ONDESTROY_OFFSET))(this);
-		}
-
-		::System::Void JFAKEMMEMHJ(::MFFOAHKGEGD* a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::MFFOAHKGEGD*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_JFAKEMMEMHJ_OFFSET))(this, a1);
-		}
-
-		::System::Void LADPOCCLDFH(::IJEFCGNGHBD* a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::IJEFCGNGHBD*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_LADPOCCLDFH_OFFSET))(this, a1);
-		}
-
-		::System::Void FFMJEACIDGO(::DPOAHFJILKN* a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::DPOAHFJILKN*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_FFMJEACIDGO_OFFSET))(this, a1);
-		}
-
-		::System::Void AKMGALBKAGP(::IJEFCGNGHBD* a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::IJEFCGNGHBD*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_AKMGALBKAGP_OFFSET))(this, a1);
-		}
-
-		::System::Void KOECDIEMNPN(::DPOAHFJILKN* a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::DPOAHFJILKN*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL_KOECDIEMNPN_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGEAVATARLINEUPSLOTCONTROL__BINDING_OFFSET))(this, a1);
 		}
 
 	};

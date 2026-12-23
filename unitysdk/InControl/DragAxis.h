@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int DragAxis_TypeDefinitionIndex = 41852;
+	inline static constexpr unsigned int DragAxis_TypeDefinitionIndex = 42510;
 
 	enum class DragAxis : ::System::Int32
 	{

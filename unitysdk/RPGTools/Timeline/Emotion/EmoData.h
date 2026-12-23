@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_EMOTION_EMODATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3C7530)
+#define RPGTOOLS_TIMELINE_EMOTION_EMODATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD9CE80)
 
 namespace RPGTools::Timeline::Emotion
 {
-	inline static constexpr unsigned int EmoData_TypeDefinitionIndex = 49786;
+	inline static constexpr unsigned int EmoData_TypeDefinitionIndex = 50648;
 
 	class EmoData : public ::System::Object
 	{

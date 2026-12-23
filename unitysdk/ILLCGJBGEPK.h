@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ComicDessertForumCommentRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ILLCGJBGEPK_AEFACGHJOOA_OFFSET UNITYSDK_OFFSET(0x1749CCA0)
-#define ILLCGJBGEPK_CMDKBLLNMIB_OFFSET UNITYSDK_OFFSET(0x1749D360)
-#define ILLCGJBGEPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1749D4E0)
-#define ILLCGJBGEPK_HHNFFFMBIKD_OFFSET UNITYSDK_OFFSET(0x1749CDB0)
+#define ILLCGJBGEPK_AEFACGHJOOA_OFFSET UNITYSDK_OFFSET(0xBE71CC0)
+#define ILLCGJBGEPK_CMDKBLLNMIB_OFFSET UNITYSDK_OFFSET(0xBE72380)
+#define ILLCGJBGEPK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE72500)
+#define ILLCGJBGEPK_HHNFFFMBIKD_OFFSET UNITYSDK_OFFSET(0xBE71DD0)
 
-inline static constexpr unsigned int ILLCGJBGEPK_TypeDefinitionIndex = 77156;
+inline static constexpr unsigned int ILLCGJBGEPK_TypeDefinitionIndex = 78400;
 
 	class ILLCGJBGEPK : public ::System::Object
 	{

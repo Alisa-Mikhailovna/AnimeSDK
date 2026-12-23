@@ -6,12 +6,12 @@ namespace RPG::Client::ActivityAlley { class AlleyPackGroupData; }
 namespace RPG::Client::ActivityAlley { class AlleyPackShipData; }
 namespace RPG::Client::ActivityAlley { class ClientAlleyPlacingShip; }
 
-#define PHJOLLEAHIJ_BFPGOJLHFNL_OFFSET UNITYSDK_OFFSET(0xCB78390)
-#define PHJOLLEAHIJ_CEOGIAPOHKP_OFFSET UNITYSDK_OFFSET(0xCB768E0)
-#define PHJOLLEAHIJ_DPCNJNKHHHM_OFFSET UNITYSDK_OFFSET(0xCB78270)
-#define PHJOLLEAHIJ_HLBKLCMEFFP_OFFSET UNITYSDK_OFFSET(0xCB77820)
+#define PHJOLLEAHIJ_BFPGOJLHFNL_OFFSET UNITYSDK_OFFSET(0xD395350)
+#define PHJOLLEAHIJ_CEOGIAPOHKP_OFFSET UNITYSDK_OFFSET(0xD3938A0)
+#define PHJOLLEAHIJ_DPCNJNKHHHM_OFFSET UNITYSDK_OFFSET(0xD395230)
+#define PHJOLLEAHIJ_HLBKLCMEFFP_OFFSET UNITYSDK_OFFSET(0xD3947E0)
 
-inline static constexpr unsigned int PHJOLLEAHIJ_TypeDefinitionIndex = 76259;
+inline static constexpr unsigned int PHJOLLEAHIJ_TypeDefinitionIndex = 77503;
 
 	class PHJOLLEAHIJ : public ::System::Object
 	{

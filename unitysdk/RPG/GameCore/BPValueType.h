@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BPValueType_TypeDefinitionIndex = 25163;
+	inline static constexpr unsigned int BPValueType_TypeDefinitionIndex = 25820;
 
 	enum class BPValueType : ::System::Int32
 	{

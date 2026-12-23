@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class GroupToMemberEntityDataAdapter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ODLAFLIANHL_CTOR_OFFSET UNITYSDK_OFFSET(0xC69F9F0)
-#define ODLAFLIANHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC69FA20)
+#define ODLAFLIANHL_CTOR_OFFSET UNITYSDK_OFFSET(0xCEBD4E0)
+#define ODLAFLIANHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCEBD510)
 
-inline static constexpr unsigned int ODLAFLIANHL_TypeDefinitionIndex = 54077;
+inline static constexpr unsigned int ODLAFLIANHL_TypeDefinitionIndex = 55206;
 
 	class ODLAFLIANHL
 	{

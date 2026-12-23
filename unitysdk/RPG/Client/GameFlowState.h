@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GameFlowState_TypeDefinitionIndex = 65774;
+	inline static constexpr unsigned int GameFlowState_TypeDefinitionIndex = 66962;
 
 	enum class GameFlowState : ::System::Int32
 	{

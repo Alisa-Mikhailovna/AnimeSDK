@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PNNDFBADNJJ_PointState_TypeDefinitionIndex = 84704;
+inline static constexpr unsigned int PNNDFBADNJJ_PointState_TypeDefinitionIndex = 87376;
 
 	enum class PNNDFBADNJJ_PointState : ::System::Int32
 	{

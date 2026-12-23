@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightTraitConfig; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTSHOPPROJECTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC7DD60)
-#define RPG_CLIENT_GRIDFIGHTSHOPPROJECTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC7DDA0)
-#define RPG_CLIENT_GRIDFIGHTSHOPPROJECTION___C__GET_TRAITS_B__16_0_OFFSET UNITYSDK_OFFSET(0xDC7DDB0)
+#define RPG_CLIENT_GRIDFIGHTSHOPPROJECTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE61EE40)
+#define RPG_CLIENT_GRIDFIGHTSHOPPROJECTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE61EE80)
+#define RPG_CLIENT_GRIDFIGHTSHOPPROJECTION___C__GET_TRAITS_B__16_0_OFFSET UNITYSDK_OFFSET(0xE61EE90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightShopProjection___c_TypeDefinitionIndex = 66951;
+	inline static constexpr unsigned int GridFightShopProjection___c_TypeDefinitionIndex = 68144;
 
 	class GridFightShopProjection___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightTraitConfig*>** StaticGet___9__16_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightTraitConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE4C0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE4C8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1CDC0);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightTraitConfig*>** StaticGet___9__16_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightTraitConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1CDC8);
 		}
 
 		static ::System::Void _cctor()

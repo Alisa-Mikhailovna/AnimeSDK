@@ -4,7 +4,7 @@
 
 namespace ZLinq
 {
-	inline static constexpr unsigned int GC_TypeDefinitionIndex = 6097;
+	inline static constexpr unsigned int GC_TypeDefinitionIndex = 6110;
 
 	class GC : public ::System::Object
 	{

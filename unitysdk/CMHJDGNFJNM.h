@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleDebug; }
 
-#define CMHJDGNFJNM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD69C0)
-#define CMHJDGNFJNM_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DBD69D0)
+#define CMHJDGNFJNM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA44120)
+#define CMHJDGNFJNM_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA44130)
 
-inline static constexpr unsigned int CMHJDGNFJNM_TypeDefinitionIndex = 44114;
+inline static constexpr unsigned int CMHJDGNFJNM_TypeDefinitionIndex = 44772;
 
 	class CMHJDGNFJNM : public ::BKABEBEPPJK
 	{

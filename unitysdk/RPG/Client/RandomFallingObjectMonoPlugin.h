@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_RANDOMFALLINGOBJECTMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE8B8440)
-#define RPG_CLIENT_RANDOMFALLINGOBJECTMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE8B83F0)
+#define RPG_CLIENT_RANDOMFALLINGOBJECTMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF26E890)
+#define RPG_CLIENT_RANDOMFALLINGOBJECTMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xF26E840)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RandomFallingObjectMonoPlugin_TypeDefinitionIndex = 72918;
+	inline static constexpr unsigned int RandomFallingObjectMonoPlugin_TypeDefinitionIndex = 74133;
 
 	class RandomFallingObjectMonoPlugin
 	{

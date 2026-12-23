@@ -4,16 +4,16 @@
 class EFCGFNDLBGK;
 class FCOEMCEDLNL;
 
-#define EFCGFNDLBGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF492D0)
-#define EFCGFNDLBGK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF491E0)
+#define EFCGFNDLBGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC4130)
+#define EFCGFNDLBGK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDC4040)
 
-inline static constexpr unsigned int EFCGFNDLBGK_TypeDefinitionIndex = 11474;
+inline static constexpr unsigned int EFCGFNDLBGK_TypeDefinitionIndex = 11837;
 
 	class EFCGFNDLBGK : public ::System::Object
 	{
 	public:
-		::System::UInt32 KDKPDJNMMCM; // 0x10
-		::System::UInt32 MDBPDAJJLMG; // 0x14
+		::System::UInt32 MDBPDAJJLMG; // 0x10
+		::System::UInt32 KDKPDJNMMCM; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EFCGFNDLBGK_CTOR_OFFSET))(this);

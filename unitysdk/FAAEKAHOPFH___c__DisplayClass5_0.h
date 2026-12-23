@@ -5,17 +5,17 @@ class BCLKDMAHONE;
 class FAAEKAHOPFH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FAAEKAHOPFH___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1656F090)
-#define FAAEKAHOPFH___C__DISPLAYCLASS5_0___FIREMISSLE_B__0_OFFSET UNITYSDK_OFFSET(0x1656F8D0)
+#define FAAEKAHOPFH___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17048C80)
+#define FAAEKAHOPFH___C__DISPLAYCLASS5_0___FIREMISSLE_B__0_OFFSET UNITYSDK_OFFSET(0x170494C0)
 
-inline static constexpr unsigned int FAAEKAHOPFH___c__DisplayClass5_0_TypeDefinitionIndex = 59447;
+inline static constexpr unsigned int FAAEKAHOPFH___c__DisplayClass5_0_TypeDefinitionIndex = 60581;
 
 	class FAAEKAHOPFH___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::FAAEKAHOPFH* __4__this; // 0x10
-		::RPG::GameCore::TaskContext* context; // 0x18
-		::BCLKDMAHONE* casterEntity; // 0x20
+		::BCLKDMAHONE* casterEntity; // 0x10
+		::FAAEKAHOPFH* __4__this; // 0x18
+		::RPG::GameCore::TaskContext* context; // 0x20
 		::System::Int32 targetRuntimeID; // 0x28
 		::System::Void _ctor()
 		{

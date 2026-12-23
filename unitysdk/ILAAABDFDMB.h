@@ -5,11 +5,11 @@ class FACKIAAMEHD;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ILAAABDFDMB_CTOR_OFFSET UNITYSDK_OFFSET(0x174755A0)
-#define ILAAABDFDMB_JLLPNPBPKIJ_OFFSET UNITYSDK_OFFSET(0x17475500)
-#define ILAAABDFDMB_LPNPFLLAJCK_OFFSET UNITYSDK_OFFSET(0x17475450)
+#define ILAAABDFDMB_CTOR_OFFSET UNITYSDK_OFFSET(0xBE48D50)
+#define ILAAABDFDMB_JLLPNPBPKIJ_OFFSET UNITYSDK_OFFSET(0xBE48CB0)
+#define ILAAABDFDMB_LPNPFLLAJCK_OFFSET UNITYSDK_OFFSET(0xBE48C00)
 
-inline static constexpr unsigned int ILAAABDFDMB_TypeDefinitionIndex = 73836;
+inline static constexpr unsigned int ILAAABDFDMB_TypeDefinitionIndex = 75047;
 
 	class ILAAABDFDMB : public ::System::Object
 	{

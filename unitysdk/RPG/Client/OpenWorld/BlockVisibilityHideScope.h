@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int BlockVisibilityHideScope_TypeDefinitionIndex = 76049;
+	inline static constexpr unsigned int BlockVisibilityHideScope_TypeDefinitionIndex = 77281;
 
 	enum class BlockVisibilityHideScope : ::System::Int32
 	{

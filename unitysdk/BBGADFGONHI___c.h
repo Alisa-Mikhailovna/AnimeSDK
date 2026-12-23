@@ -4,18 +4,18 @@
 class BBGADFGONHI;
 namespace System { class Object; }
 
-#define BBGADFGONHI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBBEA90)
-#define BBGADFGONHI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBBEAD0)
-#define BBGADFGONHI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FBBEAE0)
+#define BBGADFGONHI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A8B090)
+#define BBGADFGONHI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A8B0D0)
+#define BBGADFGONHI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20A8B0E0)
 
-inline static constexpr unsigned int BBGADFGONHI___c_TypeDefinitionIndex = 32852;
+inline static constexpr unsigned int BBGADFGONHI___c_TypeDefinitionIndex = 33610;
 
 	class BBGADFGONHI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x417E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x384F0);
 		}
 
 		static ::System::Void _cctor()

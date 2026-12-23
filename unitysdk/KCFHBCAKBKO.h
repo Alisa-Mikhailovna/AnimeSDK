@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableDynamicSkillTargetSelection; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCFHBCAKBKO_CTOR_OFFSET UNITYSDK_OFFSET(0xBBBF160)
-#define KCFHBCAKBKO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBBF190)
+#define KCFHBCAKBKO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A38F0)
+#define KCFHBCAKBKO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2A3920)
 
-inline static constexpr unsigned int KCFHBCAKBKO_TypeDefinitionIndex = 56187;
+inline static constexpr unsigned int KCFHBCAKBKO_TypeDefinitionIndex = 57316;
 
 	class KCFHBCAKBKO
 	{

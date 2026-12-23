@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtTargetFormationPosConfig; }
 
-#define RPG_GAMECORE_RTTARGETFORMATIONPOSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC7B2A0)
-#define RPG_GAMECORE_RTTARGETFORMATIONPOSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC77660)
+#define RPG_GAMECORE_RTTARGETFORMATIONPOSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB224F0)
+#define RPG_GAMECORE_RTTARGETFORMATIONPOSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB223E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtTargetFormationPosConfig_TypeDefinitionIndex = 24684;
+	inline static constexpr unsigned int RtTargetFormationPosConfig_TypeDefinitionIndex = 25334;
 
 	class RtTargetFormationPosConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityMarble
 {
-	inline static constexpr unsigned int IMarbleRepository_TypeDefinitionIndex = 78287;
+	inline static constexpr unsigned int IMarbleRepository_TypeDefinitionIndex = 79532;
 
 	class IMarbleRepository
 	{

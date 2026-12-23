@@ -4,14 +4,14 @@
 #include "unitysdk/UnityEngine/Vector2Int.h"
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-inline static constexpr unsigned int KHHHOLADJBF___O_TypeDefinitionIndex = 42667;
+inline static constexpr unsigned int KHHHOLADJBF___O_TypeDefinitionIndex = 43312;
 
 	class KHHHOLADJBF___O : public ::System::Object
 	{
 	public:
 		static ::System::Func_3<::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int>** StaticGet__0___Max()
 		{
-			return (::System::Func_3<::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x10670);
+			return (::System::Func_3<::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x556F0);
 		}
 
 	};

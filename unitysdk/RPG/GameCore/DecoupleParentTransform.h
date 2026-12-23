@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DecoupleParentTransform; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DECOUPLEPARENTTRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E80C3B0)
-#define RPG_GAMECORE_DECOUPLEPARENTTRANSFORM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E80C3C0)
-#define RPG_GAMECORE_DECOUPLEPARENTTRANSFORM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E80C380)
+#define RPG_GAMECORE_DECOUPLEPARENTTRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CC050)
+#define RPG_GAMECORE_DECOUPLEPARENTTRANSFORM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6CC060)
+#define RPG_GAMECORE_DECOUPLEPARENTTRANSFORM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6CC020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DecoupleParentTransform_TypeDefinitionIndex = 23273;
+	inline static constexpr unsigned int DecoupleParentTransform_TypeDefinitionIndex = 23921;
 
 	class DecoupleParentTransform : public ::RPG::GameCore::TaskConfig
 	{

@@ -5,19 +5,19 @@
 namespace RPGTools::Timeline { class LifeCycleEventArgument; }
 namespace System { class String; }
 
-#define OLBKHCNLBGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC7FB260)
-#define OLBKHCNLBGJ_FNHGCHHJJLL_OFFSET UNITYSDK_OFFSET(0xC7FB0E0)
-#define OLBKHCNLBGJ_KHIDIKCNPFK_OFFSET UNITYSDK_OFFSET(0xC7FAFC0)
+#define OLBKHCNLBGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF5390)
+#define OLBKHCNLBGJ_FNHGCHHJJLL_OFFSET UNITYSDK_OFFSET(0xCFF5210)
+#define OLBKHCNLBGJ_KHIDIKCNPFK_OFFSET UNITYSDK_OFFSET(0xCFF50F0)
 
-inline static constexpr unsigned int OLBKHCNLBGJ_TypeDefinitionIndex = 49185;
+inline static constexpr unsigned int OLBKHCNLBGJ_TypeDefinitionIndex = 50042;
 
 	class OLBKHCNLBGJ : public ::System::Object
 	{
 	public:
 		::System::String* KNAPCKONKFE; // 0x10
-		::UnityEngine::Color AALKAGBOONM; // 0x18
-		::UnityEngine::Color ILBNGMLDGJG; // 0x28
-		::System::Single DIJAPAFKAIC; // 0x38
+		::UnityEngine::Color ILBNGMLDGJG; // 0x18
+		::System::Single DIJAPAFKAIC; // 0x28
+		::UnityEngine::Color AALKAGBOONM; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OLBKHCNLBGJ_CTOR_OFFSET))(this);

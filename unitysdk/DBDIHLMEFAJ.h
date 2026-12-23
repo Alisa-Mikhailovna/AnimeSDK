@@ -5,15 +5,15 @@
 class JFDPLMMJDJD;
 namespace System { class String; }
 
-#define DBDIHLMEFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xEB7EEB0)
-#define DBDIHLMEFAJ_GET_CMT_OFFSET UNITYSDK_OFFSET(0xEB7EE80)
-#define DBDIHLMEFAJ_GET_HEADICON_OFFSET UNITYSDK_OFFSET(0xEB7EE60)
-#define DBDIHLMEFAJ_GET_ID_OFFSET UNITYSDK_OFFSET(0xEB7EE50)
-#define DBDIHLMEFAJ_GET_ISPOSTER_OFFSET UNITYSDK_OFFSET(0xEB7EEA0)
-#define DBDIHLMEFAJ_GET_NAME_OFFSET UNITYSDK_OFFSET(0xEB7EE70)
-#define DBDIHLMEFAJ_GET_PARENT_OFFSET UNITYSDK_OFFSET(0xEB7EE90)
+#define DBDIHLMEFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF5CC9F0)
+#define DBDIHLMEFAJ_GET_CMT_OFFSET UNITYSDK_OFFSET(0xF5CC9C0)
+#define DBDIHLMEFAJ_GET_HEADICON_OFFSET UNITYSDK_OFFSET(0xF5CC9A0)
+#define DBDIHLMEFAJ_GET_ID_OFFSET UNITYSDK_OFFSET(0xF5CC990)
+#define DBDIHLMEFAJ_GET_ISPOSTER_OFFSET UNITYSDK_OFFSET(0xF5CC9E0)
+#define DBDIHLMEFAJ_GET_NAME_OFFSET UNITYSDK_OFFSET(0xF5CC9B0)
+#define DBDIHLMEFAJ_GET_PARENT_OFFSET UNITYSDK_OFFSET(0xF5CC9D0)
 
-inline static constexpr unsigned int DBDIHLMEFAJ_TypeDefinitionIndex = 82919;
+inline static constexpr unsigned int DBDIHLMEFAJ_TypeDefinitionIndex = 84827;
 
 	class DBDIHLMEFAJ : public ::System::Object
 	{
@@ -22,10 +22,10 @@ inline static constexpr unsigned int DBDIHLMEFAJ_TypeDefinitionIndex = 82919;
 		::System::Boolean _IsPoster_k__BackingField; // 0x18
 		::System::Byte _padding0[0x3];
 		::System::UInt32 _Parent_k__BackingField; // 0x1C
-		::RPG::Client::TextID _Cmt_k__BackingField; // 0x20
-		::System::UInt32 _ID_k__BackingField; // 0x30
+		::System::UInt32 _ID_k__BackingField; // 0x20
 		::System::Byte _padding1[0x4];
-		::RPG::Client::TextID _Name_k__BackingField; // 0x38
+		::RPG::Client::TextID _Name_k__BackingField; // 0x28
+		::RPG::Client::TextID _Cmt_k__BackingField; // 0x38
 		::System::Void _ctor(::JFDPLMMJDJD* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::JFDPLMMJDJD*))((::PBYTE)hIl2Cpp + DBDIHLMEFAJ_CTOR_OFFSET))(this, a1);

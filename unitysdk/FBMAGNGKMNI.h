@@ -5,11 +5,11 @@ class KAKADGHNMFK;
 namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define FBMAGNGKMNI_CTOR_OFFSET UNITYSDK_OFFSET(0x165BCFA0)
-#define FBMAGNGKMNI_LEEPJIGMNDK_OFFSET UNITYSDK_OFFSET(0x165BD0E0)
-#define FBMAGNGKMNI_NODPBIKOJCF_OFFSET UNITYSDK_OFFSET(0x165BD020)
+#define FBMAGNGKMNI_CTOR_OFFSET UNITYSDK_OFFSET(0x170DA290)
+#define FBMAGNGKMNI_LEEPJIGMNDK_OFFSET UNITYSDK_OFFSET(0x170DA3D0)
+#define FBMAGNGKMNI_NODPBIKOJCF_OFFSET UNITYSDK_OFFSET(0x170DA310)
 
-inline static constexpr unsigned int FBMAGNGKMNI_TypeDefinitionIndex = 80368;
+inline static constexpr unsigned int FBMAGNGKMNI_TypeDefinitionIndex = 81949;
 
 	class FBMAGNGKMNI : public ::OCFMCBFNLND
 	{

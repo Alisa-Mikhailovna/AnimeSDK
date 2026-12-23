@@ -5,10 +5,10 @@ class KLGICPNPKIC;
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define LABDKICOOHL_CTOR_1_OFFSET UNITYSDK_OFFSET(0xBE667E0)
-#define LABDKICOOHL_CTOR_OFFSET UNITYSDK_OFFSET(0xBE667D0)
+#define LABDKICOOHL_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC59C240)
+#define LABDKICOOHL_CTOR_OFFSET UNITYSDK_OFFSET(0xC59C230)
 
-inline static constexpr unsigned int LABDKICOOHL_TypeDefinitionIndex = 75545;
+inline static constexpr unsigned int LABDKICOOHL_TypeDefinitionIndex = 76779;
 
 	class LABDKICOOHL : public ::System::Exception
 	{

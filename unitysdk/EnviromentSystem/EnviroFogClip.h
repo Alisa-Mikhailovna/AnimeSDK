@@ -6,13 +6,13 @@ namespace EnviromentSystem { class EnviroProperty; }
 namespace EnviromentSystem { class EnviromentProfile; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ENVIROMENTSYSTEM_ENVIROFOGCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0x16500DC0)
-#define ENVIROMENTSYSTEM_ENVIROFOGCLIP_LNNPIBBDGNM_OFFSET UNITYSDK_OFFSET(0x16500D20)
-#define ENVIROMENTSYSTEM_ENVIROFOGCLIP_PFIGNLEBGEH_OFFSET UNITYSDK_OFFSET(0x16500DD0)
+#define ENVIROMENTSYSTEM_ENVIROFOGCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0x16FDB520)
+#define ENVIROMENTSYSTEM_ENVIROFOGCLIP_LNNPIBBDGNM_OFFSET UNITYSDK_OFFSET(0x16FDB480)
+#define ENVIROMENTSYSTEM_ENVIROFOGCLIP_PFIGNLEBGEH_OFFSET UNITYSDK_OFFSET(0x16FDB530)
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroFogClip_TypeDefinitionIndex = 50651;
+	inline static constexpr unsigned int EnviroFogClip_TypeDefinitionIndex = 51508;
 
 	class EnviroFogClip : public ::EnviromentSystem::EnviromentClip
 	{

@@ -12,48 +12,48 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define LICMNPOKCMB_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FC8C770)
-#define LICMNPOKCMB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC8C9B0)
-#define LICMNPOKCMB_CJEMIBHIAFA_OFFSET UNITYSDK_OFFSET(0x1FC8C2D0)
-#define LICMNPOKCMB_CLMHHFDHNBJ_OFFSET UNITYSDK_OFFSET(0x1FC8C300)
-#define LICMNPOKCMB_CLONE_OFFSET UNITYSDK_OFFSET(0x1FC8C2A0)
-#define LICMNPOKCMB_COMIFJEKJGO_OFFSET UNITYSDK_OFFSET(0x1FC8C2F0)
-#define LICMNPOKCMB_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FC8C200)
-#define LICMNPOKCMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC8C1B0)
-#define LICMNPOKCMB_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FC8C3B0)
-#define LICMNPOKCMB_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FC8C320)
-#define LICMNPOKCMB_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FC8C4B0)
-#define LICMNPOKCMB_GIHJKPBNKEP_OFFSET UNITYSDK_OFFSET(0x1FC8C2E0)
-#define LICMNPOKCMB_JIMHOBGKOAJ_OFFSET UNITYSDK_OFFSET(0x1FC8C310)
-#define LICMNPOKCMB_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FC8C170)
-#define LICMNPOKCMB_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FC8C8C0)
-#define LICMNPOKCMB_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FC8C860)
-#define LICMNPOKCMB_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FC8C1A0)
-#define LICMNPOKCMB_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FC8C5B0)
-#define LICMNPOKCMB_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FC8C610)
+#define LICMNPOKCMB_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20B6B730)
+#define LICMNPOKCMB_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B6B970)
+#define LICMNPOKCMB_CJEMIBHIAFA_OFFSET UNITYSDK_OFFSET(0x20B6B2C0)
+#define LICMNPOKCMB_CLMHHFDHNBJ_OFFSET UNITYSDK_OFFSET(0x20B6B290)
+#define LICMNPOKCMB_CLONE_OFFSET UNITYSDK_OFFSET(0x20B6B260)
+#define LICMNPOKCMB_COMIFJEKJGO_OFFSET UNITYSDK_OFFSET(0x20B6B2B0)
+#define LICMNPOKCMB_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20B6B1C0)
+#define LICMNPOKCMB_CTOR_OFFSET UNITYSDK_OFFSET(0x20B6B170)
+#define LICMNPOKCMB_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20B6B370)
+#define LICMNPOKCMB_EQUALS_OFFSET UNITYSDK_OFFSET(0x20B6B2E0)
+#define LICMNPOKCMB_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20B6B470)
+#define LICMNPOKCMB_GIHJKPBNKEP_OFFSET UNITYSDK_OFFSET(0x20B6B2D0)
+#define LICMNPOKCMB_JIMHOBGKOAJ_OFFSET UNITYSDK_OFFSET(0x20B6B2A0)
+#define LICMNPOKCMB_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20B6B130)
+#define LICMNPOKCMB_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20B6B880)
+#define LICMNPOKCMB_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20B6B820)
+#define LICMNPOKCMB_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20B6B160)
+#define LICMNPOKCMB_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20B6B570)
+#define LICMNPOKCMB_WRITETO_OFFSET UNITYSDK_OFFSET(0x20B6B5D0)
 
-inline static constexpr unsigned int LICMNPOKCMB_TypeDefinitionIndex = 32307;
+inline static constexpr unsigned int LICMNPOKCMB_TypeDefinitionIndex = 33065;
 
 	class LICMNPOKCMB : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* JLCEBANGOGI; // 0x10
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* JLCEBANGOGI; // 0x18
 		::System::UInt32 EKCHCJMBPFB; // 0x20
 		::System::Boolean LPNEHPBAMPI; // 0x24
 		static ::Google::Protobuf::MessageParser_1<::LICMNPOKCMB*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::LICMNPOKCMB*>**)UnitySDK::FromName("", "LICMNPOKCMB")->GetStaticField(0x35FE0);
+			return (::Google::Protobuf::MessageParser_1<::LICMNPOKCMB*>**)UnitySDK::FromName("", "LICMNPOKCMB")->GetStaticField(0x1E8D0);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_HPECBGKNPGH()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "LICMNPOKCMB")->GetStaticField(0x35FE8);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "LICMNPOKCMB")->GetStaticField(0x1E8D8);
 		}
 
-		// static const ::System::Object GIEKFJNOOHK; // 0x0
-		// static const ::System::Object BIEDPMPJFBN; // 0x0
 		// static const ::System::Object EPMOLGOAKCJ; // 0x0
+		// static const ::System::Object BIEDPMPJFBN; // 0x0
+		// static const ::System::Object GIEKFJNOOHK; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LICMNPOKCMB_CTOR_OFFSET))(this);
@@ -84,21 +84,6 @@ inline static constexpr unsigned int LICMNPOKCMB_TypeDefinitionIndex = 32307;
 			return ((::LICMNPOKCMB*(*)(::PVOID))((::PBYTE)hIl2Cpp + LICMNPOKCMB_CLONE_OFFSET))(this);
 		}
 
-		::System::Boolean CJEMIBHIAFA()
-		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LICMNPOKCMB_CJEMIBHIAFA_OFFSET))(this);
-		}
-
-		::System::Void GIHJKPBNKEP(::System::Boolean a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + LICMNPOKCMB_GIHJKPBNKEP_OFFSET))(this, a1);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* COMIFJEKJGO()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + LICMNPOKCMB_COMIFJEKJGO_OFFSET))(this);
-		}
-
 		::System::UInt32 CLMHHFDHNBJ()
 		{
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + LICMNPOKCMB_CLMHHFDHNBJ_OFFSET))(this);
@@ -107,6 +92,21 @@ inline static constexpr unsigned int LICMNPOKCMB_TypeDefinitionIndex = 32307;
 		::System::Void JIMHOBGKOAJ(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + LICMNPOKCMB_JIMHOBGKOAJ_OFFSET))(this, a1);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* COMIFJEKJGO()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + LICMNPOKCMB_COMIFJEKJGO_OFFSET))(this);
+		}
+
+		::System::Boolean CJEMIBHIAFA()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LICMNPOKCMB_CJEMIBHIAFA_OFFSET))(this);
+		}
+
+		::System::Void GIHJKPBNKEP(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + LICMNPOKCMB_GIHJKPBNKEP_OFFSET))(this, a1);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

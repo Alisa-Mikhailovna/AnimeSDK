@@ -4,12 +4,12 @@
 #include "unitysdk/Cysharp/Threading/Tasks/SwitchToSynchronizationContextAwaitable_Awaiter.h"
 namespace System::Threading { class SynchronizationContext; }
 
-#define CYSHARP_THREADING_TASKS_SWITCHTOSYNCHRONIZATIONCONTEXTAWAITABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x13290)
-#define CYSHARP_THREADING_TASKS_SWITCHTOSYNCHRONIZATIONCONTEXTAWAITABLE_GETAWAITER_OFFSET UNITYSDK_OFFSET(0xEABF0)
+#define CYSHARP_THREADING_TASKS_SWITCHTOSYNCHRONIZATIONCONTEXTAWAITABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x15A90)
+#define CYSHARP_THREADING_TASKS_SWITCHTOSYNCHRONIZATIONCONTEXTAWAITABLE_GETAWAITER_OFFSET UNITYSDK_OFFSET(0xEF1E0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int SwitchToSynchronizationContextAwaitable_TypeDefinitionIndex = 39300;
+	inline static constexpr unsigned int SwitchToSynchronizationContextAwaitable_TypeDefinitionIndex = 39959;
 
 	struct alignas(8) SwitchToSynchronizationContextAwaitable
 	{

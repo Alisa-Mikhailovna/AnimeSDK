@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/OECNOHOLGPP_IFNIHBGFAOH.h"
+#include "unitysdk/OECNOHOLGPP_NDGMFFOEKKI.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define OECNOHOLGPP___C__DISPLAYCLASS35_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6F7BE0)
-#define OECNOHOLGPP___C__DISPLAYCLASS35_0__MOVE_B__0_OFFSET UNITYSDK_OFFSET(0x1D6F9B50)
-#define OECNOHOLGPP___C__DISPLAYCLASS35_0__MOVE_B__1_OFFSET UNITYSDK_OFFSET(0x1D6F9B70)
+#define OECNOHOLGPP___C__DISPLAYCLASS35_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E53AB50)
+#define OECNOHOLGPP___C__DISPLAYCLASS35_0__MOVE_B__0_OFFSET UNITYSDK_OFFSET(0x1E53CAB0)
+#define OECNOHOLGPP___C__DISPLAYCLASS35_0__MOVE_B__1_OFFSET UNITYSDK_OFFSET(0x1E53CAD0)
 
-inline static constexpr unsigned int OECNOHOLGPP___c__DisplayClass35_0_TypeDefinitionIndex = 42771;
+inline static constexpr unsigned int OECNOHOLGPP___c__DisplayClass35_0_TypeDefinitionIndex = 43416;
 
 	class OECNOHOLGPP___c__DisplayClass35_0 : public ::System::Object
 	{
@@ -19,14 +19,14 @@ inline static constexpr unsigned int OECNOHOLGPP___c__DisplayClass35_0_TypeDefin
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OECNOHOLGPP___C__DISPLAYCLASS35_0_CTOR_OFFSET))(this);
 		}
 
-		::OECNOHOLGPP_IFNIHBGFAOH _Move_b__0(::UnityEngine::Vector2Int a1)
+		::OECNOHOLGPP_NDGMFFOEKKI _Move_b__0(::UnityEngine::Vector2Int a1)
 		{
-			return ((::OECNOHOLGPP_IFNIHBGFAOH(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + OECNOHOLGPP___C__DISPLAYCLASS35_0__MOVE_B__0_OFFSET))(this, a1);
+			return ((::OECNOHOLGPP_NDGMFFOEKKI(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + OECNOHOLGPP___C__DISPLAYCLASS35_0__MOVE_B__0_OFFSET))(this, a1);
 		}
 
-		::OECNOHOLGPP_IFNIHBGFAOH _Move_b__1(::UnityEngine::Vector2Int a1)
+		::OECNOHOLGPP_NDGMFFOEKKI _Move_b__1(::UnityEngine::Vector2Int a1)
 		{
-			return ((::OECNOHOLGPP_IFNIHBGFAOH(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + OECNOHOLGPP___C__DISPLAYCLASS35_0__MOVE_B__1_OFFSET))(this, a1);
+			return ((::OECNOHOLGPP_NDGMFFOEKKI(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + OECNOHOLGPP___C__DISPLAYCLASS35_0__MOVE_B__1_OFFSET))(this, a1);
 		}
 
 	};

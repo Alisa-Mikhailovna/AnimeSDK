@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersPlayerSkillType_TypeDefinitionIndex = 12535;
+	inline static constexpr unsigned int TeamTowersPlayerSkillType_TypeDefinitionIndex = 12900;
 
 	enum class TeamTowersPlayerSkillType : ::System::Int32
 	{

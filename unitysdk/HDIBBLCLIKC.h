@@ -4,10 +4,10 @@
 namespace RPG::Client { class ActivityData; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define HDIBBLCLIKC_CTOR_OFFSET UNITYSDK_OFFSET(0x16B78810)
-#define HDIBBLCLIKC_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x16B78970)
+#define HDIBBLCLIKC_CTOR_OFFSET UNITYSDK_OFFSET(0x176E4D80)
+#define HDIBBLCLIKC_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x176E4EE0)
 
-inline static constexpr unsigned int HDIBBLCLIKC_TypeDefinitionIndex = 63124;
+inline static constexpr unsigned int HDIBBLCLIKC_TypeDefinitionIndex = 64302;
 
 	class HDIBBLCLIKC : public ::System::Object
 	{

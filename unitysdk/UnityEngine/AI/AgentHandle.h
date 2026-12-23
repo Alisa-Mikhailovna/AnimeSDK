@@ -3,7 +3,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int AgentHandle_TypeDefinitionIndex = 5672;
+	inline static constexpr unsigned int AgentHandle_TypeDefinitionIndex = 5685;
 
 	struct alignas(4) AgentHandle
 	{

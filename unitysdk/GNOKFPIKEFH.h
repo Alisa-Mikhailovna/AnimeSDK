@@ -5,10 +5,10 @@ class JMDAIKOHCAE;
 namespace RPG::GameCore { class AIPathwayInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GNOKFPIKEFH_CTOR_OFFSET UNITYSDK_OFFSET(0x16AA45E0)
-#define GNOKFPIKEFH_PPKPOMGIKEP_OFFSET UNITYSDK_OFFSET(0x16AA4530)
+#define GNOKFPIKEFH_CTOR_OFFSET UNITYSDK_OFFSET(0x175C5620)
+#define GNOKFPIKEFH_PPKPOMGIKEP_OFFSET UNITYSDK_OFFSET(0x175C5570)
 
-inline static constexpr unsigned int GNOKFPIKEFH_TypeDefinitionIndex = 58787;
+inline static constexpr unsigned int GNOKFPIKEFH_TypeDefinitionIndex = 59918;
 
 	class GNOKFPIKEFH : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideSelectDarkTeamEntityCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LIKFMMIKIFP_CTOR_OFFSET UNITYSDK_OFFSET(0xBF70020)
-#define LIKFMMIKIFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF70050)
+#define LIKFMMIKIFP_CTOR_OFFSET UNITYSDK_OFFSET(0xC6CF550)
+#define LIKFMMIKIFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6CF580)
 
-inline static constexpr unsigned int LIKFMMIKIFP_TypeDefinitionIndex = 56423;
+inline static constexpr unsigned int LIKFMMIKIFP_TypeDefinitionIndex = 57552;
 
 	class LIKFMMIKIFP
 	{

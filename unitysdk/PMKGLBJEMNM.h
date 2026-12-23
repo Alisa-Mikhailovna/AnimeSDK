@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PMKGLBJEMNM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBC560)
+#define PMKGLBJEMNM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA16780)
 
-inline static constexpr unsigned int PMKGLBJEMNM_TypeDefinitionIndex = 43925;
+inline static constexpr unsigned int PMKGLBJEMNM_TypeDefinitionIndex = 44583;
 
 	class PMKGLBJEMNM : public ::System::Object
 	{

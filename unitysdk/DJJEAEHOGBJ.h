@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 namespace System { class String; }
 
-#define DJJEAEHOGBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEFC7D0)
+#define DJJEAEHOGBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED75D10)
 
-inline static constexpr unsigned int DJJEAEHOGBJ_TypeDefinitionIndex = 25521;
+inline static constexpr unsigned int DJJEAEHOGBJ_TypeDefinitionIndex = 26179;
 
 	class DJJEAEHOGBJ : public ::UnityEngine::PropertyAttribute
 	{

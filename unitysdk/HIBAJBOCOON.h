@@ -4,10 +4,10 @@
 class KAAMFILLIND;
 namespace RPG::GameCore { class DiceCombatAIEffectEvaluatorConfig_DicePointInSpecificRange; }
 
-#define HIBAJBOCOON_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E9100)
-#define HIBAJBOCOON_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D7E9110)
+#define HIBAJBOCOON_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62C130)
+#define HIBAJBOCOON_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E62C140)
 
-inline static constexpr unsigned int HIBAJBOCOON_TypeDefinitionIndex = 37146;
+inline static constexpr unsigned int HIBAJBOCOON_TypeDefinitionIndex = 37806;
 
 	class HIBAJBOCOON : public ::PNECKGBKMEL
 	{

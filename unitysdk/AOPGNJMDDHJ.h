@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_AddModifier; }
 
-#define AOPGNJMDDHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D723CB0)
-#define AOPGNJMDDHJ_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D723CC0)
+#define AOPGNJMDDHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E566B50)
+#define AOPGNJMDDHJ_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E566B60)
 
-inline static constexpr unsigned int AOPGNJMDDHJ_TypeDefinitionIndex = 37226;
+inline static constexpr unsigned int AOPGNJMDDHJ_TypeDefinitionIndex = 37886;
 
 	class AOPGNJMDDHJ : public ::AJBKGPOEBFG
 	{

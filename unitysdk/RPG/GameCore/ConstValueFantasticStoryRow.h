@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ConstValueFantasticStoryRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONSTVALUEFANTASTICSTORYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7EBCB0)
-#define RPG_GAMECORE_CONSTVALUEFANTASTICSTORYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7EB730)
+#define RPG_GAMECORE_CONSTVALUEFANTASTICSTORYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6AB870)
+#define RPG_GAMECORE_CONSTVALUEFANTASTICSTORYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6AB2F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConstValueFantasticStoryRow_TypeDefinitionIndex = 11522;
+	inline static constexpr unsigned int ConstValueFantasticStoryRow_TypeDefinitionIndex = 11885;
 
 	class ConstValueFantasticStoryRow : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonUnitTaskSeqType_TypeDefinitionIndex = 58687;
+	inline static constexpr unsigned int SummonUnitTaskSeqType_TypeDefinitionIndex = 59818;
 
 	enum class SummonUnitTaskSeqType : ::System::Int32
 	{

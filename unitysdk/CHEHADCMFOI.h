@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/FiveDimCardinalDirection.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int CHEHADCMFOI_TypeDefinitionIndex = 44414;
+inline static constexpr unsigned int CHEHADCMFOI_TypeDefinitionIndex = 45072;
 
 	struct alignas(4) CHEHADCMFOI
 	{

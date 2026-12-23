@@ -3,14 +3,14 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::LowLevel { class PlayerLoopSystem_UpdateFunction; }
 
-inline static constexpr unsigned int ComponentDestroyManager___O_TypeDefinitionIndex = 48270;
+inline static constexpr unsigned int ComponentDestroyManager___O_TypeDefinitionIndex = 49116;
 
 	class ComponentDestroyManager___O : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::LowLevel::PlayerLoopSystem_UpdateFunction** StaticGet__0___ProcessPendingDestroy()
 		{
-			return (::UnityEngine::LowLevel::PlayerLoopSystem_UpdateFunction**)UnitySDK::FromName("", "<>O")->GetStaticField(0x43F50);
+			return (::UnityEngine::LowLevel::PlayerLoopSystem_UpdateFunction**)UnitySDK::FromName("", "<>O")->GetStaticField(0x1B000);
 		}
 
 	};

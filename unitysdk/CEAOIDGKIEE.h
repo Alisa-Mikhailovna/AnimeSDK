@@ -5,10 +5,10 @@
 class GNLBCCHFILK;
 namespace RPG::Client { class RogueTournPersonaRoomCardDeckInfo; }
 
-#define CEAOIDGKIEE_CTOR_OFFSET UNITYSDK_OFFSET(0xD0E5610)
-#define CEAOIDGKIEE_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xD0E5620)
+#define CEAOIDGKIEE_CTOR_OFFSET UNITYSDK_OFFSET(0xDB044F0)
+#define CEAOIDGKIEE_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xDB04500)
 
-inline static constexpr unsigned int CEAOIDGKIEE_TypeDefinitionIndex = 69050;
+inline static constexpr unsigned int CEAOIDGKIEE_TypeDefinitionIndex = 70251;
 
 	class CEAOIDGKIEE : public ::OBDGDODGFAM
 	{

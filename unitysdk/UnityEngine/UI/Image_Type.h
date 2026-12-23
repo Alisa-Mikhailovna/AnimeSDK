@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Image_Type_TypeDefinitionIndex = 6740;
+	inline static constexpr unsigned int Image_Type_TypeDefinitionIndex = 6753;
 
 	enum class Image_Type : ::System::Int32
 	{

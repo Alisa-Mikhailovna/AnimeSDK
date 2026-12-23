@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class NEGNFCCGONN;
 
-#define MGGBLGPPJGD_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAEBCF0)
-#define MGGBLGPPJGD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEBD70)
+#define MGGBLGPPJGD_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E93C750)
+#define MGGBLGPPJGD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93C7D0)
 
-inline static constexpr unsigned int MGGBLGPPJGD_TypeDefinitionIndex = 44484;
+inline static constexpr unsigned int MGGBLGPPJGD_TypeDefinitionIndex = 45142;
 
 	class MGGBLGPPJGD : public ::System::Object
 	{

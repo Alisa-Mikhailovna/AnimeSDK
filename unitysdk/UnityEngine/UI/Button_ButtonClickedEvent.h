@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Events/UnityEvent.h"
 
-#define UNITYENGINE_UI_BUTTON_BUTTONCLICKEDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2078F5C0)
+#define UNITYENGINE_UI_BUTTON_BUTTONCLICKEDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x216864A0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Button_ButtonClickedEvent_TypeDefinitionIndex = 6703;
+	inline static constexpr unsigned int Button_ButtonClickedEvent_TypeDefinitionIndex = 6716;
 
 	class Button_ButtonClickedEvent : public ::UnityEngine::Events::UnityEvent
 	{

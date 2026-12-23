@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonerType_TypeDefinitionIndex = 15595;
+	inline static constexpr unsigned int SummonerType_TypeDefinitionIndex = 15965;
 
 	enum class SummonerType : ::System::Int32
 	{

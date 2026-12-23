@@ -5,18 +5,18 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class Action; }
 
-#define CCEGMAMFLLK_CTOR_OFFSET UNITYSDK_OFFSET(0xCE295C0)
-#define CCEGMAMFLLK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCE29650)
-#define CCEGMAMFLLK_DOONENTER_OFFSET UNITYSDK_OFFSET(0xCE296F0)
-#define CCEGMAMFLLK_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xCE29760)
+#define CCEGMAMFLLK_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E36A0)
+#define CCEGMAMFLLK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD7E3730)
+#define CCEGMAMFLLK_DOONENTER_OFFSET UNITYSDK_OFFSET(0xD7E37D0)
+#define CCEGMAMFLLK_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xD7E3840)
 
-inline static constexpr unsigned int CCEGMAMFLLK_TypeDefinitionIndex = 58715;
+inline static constexpr unsigned int CCEGMAMFLLK_TypeDefinitionIndex = 59846;
 
 	class CCEGMAMFLLK : public ::EDLDHDMLJDH
 	{
 	public:
-		::System::Action* CKAEKHBNBHN; // 0xA0
-		::System::Action* DPNPDPDPMCL; // 0xA8
+		::System::Action* DPNPDPDPMCL; // 0xA0
+		::System::Action* CKAEKHBNBHN; // 0xA8
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::System::Action* a2, ::System::Action* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::GameEntity*, ::System::Action*, ::System::Action*))((::PBYTE)hIl2Cpp + CCEGMAMFLLK_CTOR_OFFSET))(this, a1, a2, a3);

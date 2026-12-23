@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightBonusResultData; }
 
-#define KNLHLEHEODM_CTOR_OFFSET UNITYSDK_OFFSET(0xBDDA4A0)
-#define KNLHLEHEODM_DISTRIBUTE_OFFSET UNITYSDK_OFFSET(0xBDDA4B0)
+#define KNLHLEHEODM_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E45D0)
+#define KNLHLEHEODM_DISTRIBUTE_OFFSET UNITYSDK_OFFSET(0xC4E45E0)
 
-inline static constexpr unsigned int KNLHLEHEODM_TypeDefinitionIndex = 65876;
+inline static constexpr unsigned int KNLHLEHEODM_TypeDefinitionIndex = 67064;
 
 	class KNLHLEHEODM : public ::System::Object
 	{

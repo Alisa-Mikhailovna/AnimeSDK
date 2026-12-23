@@ -3,7 +3,7 @@
 
 namespace Hdg
 {
-	inline static constexpr unsigned int RemoteDebugServer_State_TypeDefinitionIndex = 47969;
+	inline static constexpr unsigned int RemoteDebugServer_State_TypeDefinitionIndex = 48815;
 
 	enum class RemoteDebugServer_State : ::System::Int32
 	{

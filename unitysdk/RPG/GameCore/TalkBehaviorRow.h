@@ -6,23 +6,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TalkBehaviorRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TALKBEHAVIORROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE04060)
-#define RPG_GAMECORE_TALKBEHAVIORROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE03DD0)
+#define RPG_GAMECORE_TALKBEHAVIORROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCADDF0)
+#define RPG_GAMECORE_TALKBEHAVIORROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCADB60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TalkBehaviorRow_TypeDefinitionIndex = 15369;
+	inline static constexpr unsigned int TalkBehaviorRow_TypeDefinitionIndex = 15739;
 
 	class TalkBehaviorRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* ParaList; // 0x10
-		::System::String* CustomString; // 0x18
-		::System::UInt32 CurrencyItem; // 0x20
-		::System::UInt32 BehaviorType; // 0x24
-		::System::UInt32 ID; // 0x28
-		::System::UInt32 ParaInt; // 0x2C
-		::RPG::GameCore::ParaType ParaType; // 0x30
+		::System::String* CustomString; // 0x10
+		::Il2CppArray<::System::UInt32>* ParaList; // 0x18
+		::System::UInt32 ParaInt; // 0x20
+		::System::UInt32 CurrencyItem; // 0x24
+		::RPG::GameCore::ParaType ParaType; // 0x28
+		::System::UInt32 ID; // 0x2C
+		::System::UInt32 BehaviorType; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TALKBEHAVIORROW_CTOR_OFFSET))(this);

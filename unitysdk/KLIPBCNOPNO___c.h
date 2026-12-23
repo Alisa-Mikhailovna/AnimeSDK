@@ -4,18 +4,18 @@
 class KLIPBCNOPNO;
 namespace System { class Object; }
 
-#define KLIPBCNOPNO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBA8CC0)
-#define KLIPBCNOPNO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBA8CF0)
-#define KLIPBCNOPNO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FBA8D00)
+#define KLIPBCNOPNO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A840C0)
+#define KLIPBCNOPNO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A840F0)
+#define KLIPBCNOPNO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20A84100)
 
-inline static constexpr unsigned int KLIPBCNOPNO___c_TypeDefinitionIndex = 31148;
+inline static constexpr unsigned int KLIPBCNOPNO___c_TypeDefinitionIndex = 31906;
 
 	class KLIPBCNOPNO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19480);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C2B0);
 		}
 
 		static ::System::Void _cctor()

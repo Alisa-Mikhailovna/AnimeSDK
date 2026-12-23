@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeartDialFinishType_TypeDefinitionIndex = 10531;
+	inline static constexpr unsigned int HeartDialFinishType_TypeDefinitionIndex = 10822;
 
 	enum class HeartDialFinishType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournPersonaStyleGiftInGame_TypeDefinitionIndex = 69692;
+	inline static constexpr unsigned int IRogueTournPersonaStyleGiftInGame_TypeDefinitionIndex = 70893;
 
 	class IRogueTournPersonaStyleGiftInGame
 	{

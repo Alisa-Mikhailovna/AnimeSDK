@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim::MiniGameNotify
 {
-	inline static constexpr unsigned int ScoreType_TypeDefinitionIndex = 79578;
+	inline static constexpr unsigned int ScoreType_TypeDefinitionIndex = 80823;
 
 	enum class ScoreType : ::System::Int32
 	{

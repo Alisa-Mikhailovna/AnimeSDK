@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/NativeDeviceProfiles/SDLControllerNativeProfile.h"
 
-#define INCONTROL_NATIVEDEVICEPROFILES_SDLXBOX360NATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CBD68F0)
-#define INCONTROL_NATIVEDEVICEPROFILES_SDLXBOX360NATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CBD54B0)
+#define INCONTROL_NATIVEDEVICEPROFILES_SDLXBOX360NATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F20F0)
+#define INCONTROL_NATIVEDEVICEPROFILES_SDLXBOX360NATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1D9F0CB0)
 
 namespace InControl::NativeDeviceProfiles
 {
-	inline static constexpr unsigned int SDLXbox360NativeProfile_TypeDefinitionIndex = 42265;
+	inline static constexpr unsigned int SDLXbox360NativeProfile_TypeDefinitionIndex = 42923;
 
 	class SDLXbox360NativeProfile : public ::InControl::NativeDeviceProfiles::SDLControllerNativeProfile
 	{

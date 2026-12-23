@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightSupplyDropConfig; }
 
-#define RPG_GAMECORE_GRIDFIGHTSUPPLYDROPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9585C0)
-#define RPG_GAMECORE_GRIDFIGHTSUPPLYDROPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E958450)
+#define RPG_GAMECORE_GRIDFIGHTSUPPLYDROPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F832210)
+#define RPG_GAMECORE_GRIDFIGHTSUPPLYDROPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8320A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightSupplyDropConfig_TypeDefinitionIndex = 10566;
+	inline static constexpr unsigned int GridFightSupplyDropConfig_TypeDefinitionIndex = 10857;
 
 	class GridFightSupplyDropConfig : public ::RPG::GameCore::JsonConfig
 	{

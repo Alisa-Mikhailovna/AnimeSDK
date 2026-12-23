@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_EDITOR_BGCURVEPCG_MULTSUBMESH_GEOMETRYSETTING_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF678C0)
+#define RPG_EDITOR_BGCURVEPCG_MULTSUBMESH_GEOMETRYSETTING_CCTOR_OFFSET UNITYSDK_OFFSET(0xF95ED40)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int BGCurvePCG_MultSubMesh_GeometrySetting_TypeDefinitionIndex = 53138;
+	inline static constexpr unsigned int BGCurvePCG_MultSubMesh_GeometrySetting_TypeDefinitionIndex = 54250;
 
 	struct alignas(8) BGCurvePCG_MultSubMesh_GeometrySetting
 	{
@@ -25,7 +25,7 @@ namespace RPG::Editor
 		::System::Collections::Generic::List_1<::System::Object*>* SingleMeshConfigs; // 0x38
 		static ::RPG::Editor::BGCurvePCG_MultSubMesh_GeometrySetting* StaticGet_init()
 		{
-			return (::RPG::Editor::BGCurvePCG_MultSubMesh_GeometrySetting*)UnitySDK::FromName("RPG.Editor", "GeometrySetting")->GetStaticField(0x5A120);
+			return (::RPG::Editor::BGCurvePCG_MultSubMesh_GeometrySetting*)UnitySDK::FromName("RPG.Editor", "GeometrySetting")->GetStaticField(0x4E940);
 		}
 
 		static ::System::Void _cctor()

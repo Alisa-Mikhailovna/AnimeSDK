@@ -4,9 +4,9 @@
 #include "unitysdk/RPG/GameCore/FateRinSwitchDayTalker.h"
 #include "unitysdk/System/Object.h"
 
-#define LHEHAAABGHN_NIEPBFAFELJ_OFFSET UNITYSDK_OFFSET(0xBF454A0)
+#define LHEHAAABGHN_NIEPBFAFELJ_OFFSET UNITYSDK_OFFSET(0xC6A2D90)
 
-inline static constexpr unsigned int LHEHAAABGHN_TypeDefinitionIndex = 83844;
+inline static constexpr unsigned int LHEHAAABGHN_TypeDefinitionIndex = 85771;
 
 	class LHEHAAABGHN : public ::System::Object
 	{

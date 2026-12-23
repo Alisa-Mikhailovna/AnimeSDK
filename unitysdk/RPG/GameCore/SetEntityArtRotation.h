@@ -7,13 +7,13 @@ namespace RPG::GameCore { class SetEntityArtRotation; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETENTITYARTROTATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC2520)
-#define RPG_GAMECORE_SETENTITYARTROTATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC2650)
-#define RPG_GAMECORE_SETENTITYARTROTATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC24E0)
+#define RPG_GAMECORE_SETENTITYARTROTATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB69B40)
+#define RPG_GAMECORE_SETENTITYARTROTATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB69C70)
+#define RPG_GAMECORE_SETENTITYARTROTATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB69B00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetEntityArtRotation_TypeDefinitionIndex = 24212;
+	inline static constexpr unsigned int SetEntityArtRotation_TypeDefinitionIndex = 24862;
 
 	class SetEntityArtRotation : public ::RPG::GameCore::TaskConfig
 	{

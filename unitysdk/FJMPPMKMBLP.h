@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareResistChance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FJMPPMKMBLP_CTOR_OFFSET UNITYSDK_OFFSET(0x16745B30)
-#define FJMPPMKMBLP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16745B60)
+#define FJMPPMKMBLP_CTOR_OFFSET UNITYSDK_OFFSET(0x17233BE0)
+#define FJMPPMKMBLP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17233C10)
 
-inline static constexpr unsigned int FJMPPMKMBLP_TypeDefinitionIndex = 55725;
+inline static constexpr unsigned int FJMPPMKMBLP_TypeDefinitionIndex = 56854;
 
 	class FJMPPMKMBLP
 	{

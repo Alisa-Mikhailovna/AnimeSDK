@@ -7,12 +7,12 @@ namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define RPG_CLIENT_EFFECT_PARTICLEPATHFLOW_CTOR_OFFSET UNITYSDK_OFFSET(0xD71FDC0)
-#define RPG_CLIENT_EFFECT_PARTICLEPATHFLOW_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xD71FD70)
+#define RPG_CLIENT_EFFECT_PARTICLEPATHFLOW_CTOR_OFFSET UNITYSDK_OFFSET(0xE0B6BE0)
+#define RPG_CLIENT_EFFECT_PARTICLEPATHFLOW_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE0B6B90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_ParticlePathFlow_TypeDefinitionIndex = 72496;
+	inline static constexpr unsigned int Effect_ParticlePathFlow_TypeDefinitionIndex = 73711;
 
 	class Effect_ParticlePathFlow
 	{

@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraTeamTalkRow; }
 
-#define RPG_GAMECORE_CHIMERATEAMTALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C0660)
-#define RPG_GAMECORE_CHIMERATEAMTALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7C04B0)
+#define RPG_GAMECORE_CHIMERATEAMTALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66F040)
+#define RPG_GAMECORE_CHIMERATEAMTALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F66EE90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraTeamTalkRow_TypeDefinitionIndex = 13102;
+	inline static constexpr unsigned int ChimeraTeamTalkRow_TypeDefinitionIndex = 13468;
 
 	class ChimeraTeamTalkRow : public ::System::Object
 	{

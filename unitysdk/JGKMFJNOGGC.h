@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByCompareValue; }
 
-#define JGKMFJNOGGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD5AB70)
-#define JGKMFJNOGGC_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DD5AB90)
+#define JGKMFJNOGGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD3A60)
+#define JGKMFJNOGGC_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1EBD3A80)
 
-inline static constexpr unsigned int JGKMFJNOGGC_TypeDefinitionIndex = 44127;
+inline static constexpr unsigned int JGKMFJNOGGC_TypeDefinitionIndex = 44785;
 
 	class JGKMFJNOGGC : public ::LHJPMDPJPEC
 	{

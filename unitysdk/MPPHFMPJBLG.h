@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetBattleTargetProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MPPHFMPJBLG_CTOR_OFFSET UNITYSDK_OFFSET(0xC305530)
-#define MPPHFMPJBLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC305560)
+#define MPPHFMPJBLG_CTOR_OFFSET UNITYSDK_OFFSET(0xCAA3CD0)
+#define MPPHFMPJBLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAA3D00)
 
-inline static constexpr unsigned int MPPHFMPJBLG_TypeDefinitionIndex = 59792;
+inline static constexpr unsigned int MPPHFMPJBLG_TypeDefinitionIndex = 60926;
 
 	class MPPHFMPJBLG
 	{

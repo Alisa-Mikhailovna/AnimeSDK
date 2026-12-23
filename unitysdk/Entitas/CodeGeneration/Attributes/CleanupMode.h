@@ -3,7 +3,7 @@
 
 namespace Entitas::CodeGeneration::Attributes
 {
-	inline static constexpr unsigned int CleanupMode_TypeDefinitionIndex = 10078;
+	inline static constexpr unsigned int CleanupMode_TypeDefinitionIndex = 10207;
 
 	enum class CleanupMode : ::System::Int32
 	{

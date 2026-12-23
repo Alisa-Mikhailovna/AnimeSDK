@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/MonsterHUDType.h"
 #include "unitysdk/System/Object.h"
 
-#define KJFKDANBPFA_CTOR_OFFSET UNITYSDK_OFFSET(0xBCE08A0)
+#define KJFKDANBPFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DAD70)
 
-inline static constexpr unsigned int KJFKDANBPFA_TypeDefinitionIndex = 56734;
+inline static constexpr unsigned int KJFKDANBPFA_TypeDefinitionIndex = 57863;
 
 	class KJFKDANBPFA : public ::System::Object
 	{

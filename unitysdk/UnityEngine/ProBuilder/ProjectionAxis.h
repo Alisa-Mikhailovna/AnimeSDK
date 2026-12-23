@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ProjectionAxis_TypeDefinitionIndex = 45467;
+	inline static constexpr unsigned int ProjectionAxis_TypeDefinitionIndex = 46295;
 
 	enum class ProjectionAxis : ::System::Int32
 	{

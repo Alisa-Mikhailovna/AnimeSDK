@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasSkillTag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JECABBBBNIG_CTOR_OFFSET UNITYSDK_OFFSET(0xB962230)
-#define JECABBBBNIG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB962260)
+#define JECABBBBNIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC045410)
+#define JECABBBBNIG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC045440)
 
-inline static constexpr unsigned int JECABBBBNIG_TypeDefinitionIndex = 55785;
+inline static constexpr unsigned int JECABBBBNIG_TypeDefinitionIndex = 56914;
 
 	class JECABBBBNIG
 	{

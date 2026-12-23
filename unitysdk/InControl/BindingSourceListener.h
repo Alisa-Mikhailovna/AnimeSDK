@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int BindingSourceListener_TypeDefinitionIndex = 41769;
+	inline static constexpr unsigned int BindingSourceListener_TypeDefinitionIndex = 42427;
 
 	class BindingSourceListener
 	{

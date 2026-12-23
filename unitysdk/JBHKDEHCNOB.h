@@ -3,10 +3,10 @@
 class EGAIKBNEPOG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JBHKDEHCNOB_CTOR_OFFSET UNITYSDK_OFFSET(0xB8A8BB0)
-#define JBHKDEHCNOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8A8BE0)
+#define JBHKDEHCNOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBF7E100)
+#define JBHKDEHCNOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF7E130)
 
-inline static constexpr unsigned int JBHKDEHCNOB_TypeDefinitionIndex = 55989;
+inline static constexpr unsigned int JBHKDEHCNOB_TypeDefinitionIndex = 57118;
 
 	class JBHKDEHCNOB
 	{

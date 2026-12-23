@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_PROP_OPTICALILLUSIONCAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0xE791B90)
+#define RPG_CLIENT_PROP_OPTICALILLUSIONCAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0xF147470)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OpticalIllusionCamera_TypeDefinitionIndex = 81436;
+	inline static constexpr unsigned int OpticalIllusionCamera_TypeDefinitionIndex = 83341;
 
 	class OpticalIllusionCamera : public ::System::Object
 	{

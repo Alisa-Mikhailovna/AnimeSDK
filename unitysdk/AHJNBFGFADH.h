@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class UIMonopolyWaitMainPage; }
 
-#define AHJNBFGFADH_CTOR_OFFSET UNITYSDK_OFFSET(0xF1440B0)
-#define AHJNBFGFADH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF1443F0)
-#define AHJNBFGFADH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF1440C0)
-#define AHJNBFGFADH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF144360)
-#define AHJNBFGFADH_TICK_OFFSET UNITYSDK_OFFSET(0xF144110)
+#define AHJNBFGFADH_CTOR_OFFSET UNITYSDK_OFFSET(0xF58D6D0)
+#define AHJNBFGFADH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF58DA10)
+#define AHJNBFGFADH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF58D6E0)
+#define AHJNBFGFADH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF58D980)
+#define AHJNBFGFADH_TICK_OFFSET UNITYSDK_OFFSET(0xF58D730)
 
-inline static constexpr unsigned int AHJNBFGFADH_TypeDefinitionIndex = 60104;
+inline static constexpr unsigned int AHJNBFGFADH_TypeDefinitionIndex = 61240;
 
 	class AHJNBFGFADH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::UIMonopolyWaitMainPage* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::UIMonopolyWaitMainPage* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::UIMonopolyWaitMainPage* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::UIMonopolyWaitMainPage*))((::PBYTE)hIl2Cpp + AHJNBFGFADH_CTOR_OFFSET))(this, a1, a2);

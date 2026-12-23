@@ -4,20 +4,20 @@
 namespace System { class Object; }
 namespace UnityEngine::Rendering { class VolumeManager; }
 
-#define UNITYENGINE_RENDERING_VOLUMEMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20593BB0)
-#define UNITYENGINE_RENDERING_VOLUMEMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20593BE0)
-#define UNITYENGINE_RENDERING_VOLUMEMANAGER___C___CCTOR_B__45_0_OFFSET UNITYSDK_OFFSET(0x20593BF0)
+#define UNITYENGINE_RENDERING_VOLUMEMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2148B020)
+#define UNITYENGINE_RENDERING_VOLUMEMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2148B050)
+#define UNITYENGINE_RENDERING_VOLUMEMANAGER___C___CCTOR_B__45_0_OFFSET UNITYSDK_OFFSET(0x2148B060)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int VolumeManager___c_TypeDefinitionIndex = 36548;
+	inline static constexpr unsigned int VolumeManager___c_TypeDefinitionIndex = 37306;
 
 	class VolumeManager___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x5BF10);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x3D710);
 		}
 
 		static ::System::Void _cctor()

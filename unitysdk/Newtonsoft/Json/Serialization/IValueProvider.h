@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int IValueProvider_TypeDefinitionIndex = 9726;
+	inline static constexpr unsigned int IValueProvider_TypeDefinitionIndex = 9855;
 
 	class IValueProvider
 	{

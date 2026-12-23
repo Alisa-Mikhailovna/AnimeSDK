@@ -5,12 +5,12 @@ namespace MiHoYo::SDK { class NetworkResponseModel; }
 namespace MiHoYo::SDK::Win { class ComboManager; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CEA3EF0)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS24_0__REQUESTCOMBOLOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1CEB9380)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCCFE0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS24_0__REQUESTCOMBOLOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1DCE29B0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass24_0_TypeDefinitionIndex = 9430;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass24_0_TypeDefinitionIndex = 9543;
 
 	class ComboManager___c__DisplayClass24_0 : public ::System::Object
 	{

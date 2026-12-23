@@ -4,12 +4,12 @@
 namespace RPG::Client { class MatchThreeGameOpponent; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS44_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE8360)
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS44_0___REFRESHLOCALRANKDATA_B__3_OFFSET UNITYSDK_OFFSET(0xDFEFCC0)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS44_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE9A9CB0)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS44_0___REFRESHLOCALRANKDATA_B__3_OFFSET UNITYSDK_OFFSET(0xE9B15C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass44_0_TypeDefinitionIndex = 67873;
+	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass44_0_TypeDefinitionIndex = 69065;
 
 	class MatchThreeGame___c__DisplayClass44_0 : public ::System::Object
 	{

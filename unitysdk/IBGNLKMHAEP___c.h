@@ -5,23 +5,23 @@ namespace RPG::GameCore { class FollowByPlayerCustomRoutePoint; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define IBGNLKMHAEP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16DDF670)
-#define IBGNLKMHAEP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16DDF6B0)
-#define IBGNLKMHAEP___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0x16DDF6C0)
+#define IBGNLKMHAEP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17923220)
+#define IBGNLKMHAEP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17923260)
+#define IBGNLKMHAEP___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0x17923270)
 
-inline static constexpr unsigned int IBGNLKMHAEP___c_TypeDefinitionIndex = 53514;
+inline static constexpr unsigned int IBGNLKMHAEP___c_TypeDefinitionIndex = 54627;
 
 	class IBGNLKMHAEP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x305E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14AA0);
 		}
 
 		static ::System::Comparison_1<::RPG::GameCore::FollowByPlayerCustomRoutePoint*>** StaticGet___9__0_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::FollowByPlayerCustomRoutePoint*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x305E8);
+			return (::System::Comparison_1<::RPG::GameCore::FollowByPlayerCustomRoutePoint*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14AA8);
 		}
 
 		static ::System::Void _cctor()

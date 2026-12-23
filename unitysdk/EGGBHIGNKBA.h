@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/JPALBBKCNHE.h"
 
-#define EGGBHIGNKBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5F07D0)
+#define EGGBHIGNKBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E433700)
 
-inline static constexpr unsigned int EGGBHIGNKBA_TypeDefinitionIndex = 42412;
+inline static constexpr unsigned int EGGBHIGNKBA_TypeDefinitionIndex = 43057;
 
 	class EGGBHIGNKBA : public ::JPALBBKCNHE
 	{

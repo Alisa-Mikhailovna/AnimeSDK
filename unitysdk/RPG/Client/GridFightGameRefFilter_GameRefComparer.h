@@ -5,13 +5,13 @@ namespace RPG::Client { class GridFightGameRefData; }
 namespace RPG::Client { class GridFightGameRefFilter_GameRefComparer; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREFFILTER_GAMEREFCOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0xDB3F3E0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFFILTER_GAMEREFCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0xDB3F3D0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFFILTER_GAMEREFCOMPARER_GETCOMPARER_OFFSET UNITYSDK_OFFSET(0xDB3AFC0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFFILTER_GAMEREFCOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0xE4C7B70)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFFILTER_GAMEREFCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C7B60)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFFILTER_GAMEREFCOMPARER_GETCOMPARER_OFFSET UNITYSDK_OFFSET(0xE4C3740)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRefFilter_GameRefComparer_TypeDefinitionIndex = 66300;
+	inline static constexpr unsigned int GridFightGameRefFilter_GameRefComparer_TypeDefinitionIndex = 67488;
 
 	class GridFightGameRefFilter_GameRefComparer : public ::System::Object
 	{

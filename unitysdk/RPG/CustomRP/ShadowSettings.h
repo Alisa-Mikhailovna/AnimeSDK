@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/CustomRP/ShadowSettings_MainLightShadow.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CUSTOMRP_SHADOWSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE1FB40)
+#define RPG_CUSTOMRP_SHADOWSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC876A0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ShadowSettings_TypeDefinitionIndex = 38499;
+	inline static constexpr unsigned int ShadowSettings_TypeDefinitionIndex = 39159;
 
 	class ShadowSettings : public ::System::Object
 	{

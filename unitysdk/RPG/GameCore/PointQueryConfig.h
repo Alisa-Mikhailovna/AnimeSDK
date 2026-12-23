@@ -6,12 +6,12 @@ namespace RPG::GameCore { class PointEvaluatorConfig; }
 namespace RPG::GameCore { class PointGeneratorConfig; }
 namespace RPG::GameCore { class PointQueryConfig; }
 
-#define RPG_GAMECORE_POINTQUERYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB56EC0)
-#define RPG_GAMECORE_POINTQUERYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB56E00)
+#define RPG_GAMECORE_POINTQUERYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA2E9E0)
+#define RPG_GAMECORE_POINTQUERYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA2E920)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PointQueryConfig_TypeDefinitionIndex = 15782;
+	inline static constexpr unsigned int PointQueryConfig_TypeDefinitionIndex = 16152;
 
 	class PointQueryConfig : public ::RPG::GameCore::JsonConfig
 	{

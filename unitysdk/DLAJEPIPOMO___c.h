@@ -4,18 +4,18 @@
 class DLAJEPIPOMO;
 namespace System { class Object; }
 
-#define DLAJEPIPOMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4B9270)
-#define DLAJEPIPOMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4B92B0)
-#define DLAJEPIPOMO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F4B92C0)
+#define DLAJEPIPOMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20387850)
+#define DLAJEPIPOMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20387890)
+#define DLAJEPIPOMO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x203878A0)
 
-inline static constexpr unsigned int DLAJEPIPOMO___c_TypeDefinitionIndex = 35609;
+inline static constexpr unsigned int DLAJEPIPOMO___c_TypeDefinitionIndex = 36367;
 
 	class DLAJEPIPOMO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37270);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x203D0);
 		}
 
 		static ::System::Void _cctor()

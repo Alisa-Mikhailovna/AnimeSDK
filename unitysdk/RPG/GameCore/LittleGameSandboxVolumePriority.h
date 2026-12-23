@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxVolumePriority_TypeDefinitionIndex = 19093;
+	inline static constexpr unsigned int LittleGameSandboxVolumePriority_TypeDefinitionIndex = 19713;
 
 	enum class LittleGameSandboxVolumePriority : ::System::Int32
 	{

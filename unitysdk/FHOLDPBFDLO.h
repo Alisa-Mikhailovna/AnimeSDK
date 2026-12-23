@@ -6,9 +6,9 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FHOLDPBFDLO_CTOR_OFFSET UNITYSDK_OFFSET(0x166B4910)
+#define FHOLDPBFDLO_CTOR_OFFSET UNITYSDK_OFFSET(0x171E5DB0)
 
-inline static constexpr unsigned int FHOLDPBFDLO_TypeDefinitionIndex = 71181;
+inline static constexpr unsigned int FHOLDPBFDLO_TypeDefinitionIndex = 72387;
 
 	class FHOLDPBFDLO : public ::System::Object
 	{

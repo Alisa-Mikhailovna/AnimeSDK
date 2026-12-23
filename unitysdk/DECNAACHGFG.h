@@ -5,20 +5,20 @@ class KFELGAIGHAP;
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggeBattleLoadFinishPerformance; }
 
-#define DECNAACHGFG_CTOR_OFFSET UNITYSDK_OFFSET(0xEE491B0)
-#define DECNAACHGFG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEE491C0)
-#define DECNAACHGFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE49370)
-#define DECNAACHGFG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xEE49290)
-#define DECNAACHGFG_TICK_OFFSET UNITYSDK_OFFSET(0xEE49960)
+#define DECNAACHGFG_CTOR_OFFSET UNITYSDK_OFFSET(0xFB90F10)
+#define DECNAACHGFG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFB90F20)
+#define DECNAACHGFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB910D0)
+#define DECNAACHGFG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xFB90FF0)
+#define DECNAACHGFG_TICK_OFFSET UNITYSDK_OFFSET(0xFB916C0)
 
-inline static constexpr unsigned int DECNAACHGFG_TypeDefinitionIndex = 56912;
+inline static constexpr unsigned int DECNAACHGFG_TypeDefinitionIndex = 58041;
 
 	class DECNAACHGFG : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TriggeBattleLoadFinishPerformance* OFKGLJOAMLD; // 0x20
-		::KFELGAIGHAP* ECAHDDPJIAE; // 0x28
+		::KFELGAIGHAP* ECAHDDPJIAE; // 0x20
+		::RPG::GameCore::TriggeBattleLoadFinishPerformance* OFKGLJOAMLD; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggeBattleLoadFinishPerformance* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggeBattleLoadFinishPerformance*))((::PBYTE)hIl2Cpp + DECNAACHGFG_CTOR_OFFSET))(this, a1, a2);

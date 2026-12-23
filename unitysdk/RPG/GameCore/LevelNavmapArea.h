@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelMinimapVolume; }
 namespace RPG::GameCore { class LevelNavmapArea; }
 
-#define RPG_GAMECORE_LEVELNAVMAPAREA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA00C80)
-#define RPG_GAMECORE_LEVELNAVMAPAREA_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA00810)
+#define RPG_GAMECORE_LEVELNAVMAPAREA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8AB180)
+#define RPG_GAMECORE_LEVELNAVMAPAREA_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8AAD10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNavmapArea_TypeDefinitionIndex = 17391;
+	inline static constexpr unsigned int LevelNavmapArea_TypeDefinitionIndex = 18008;
 
 	class LevelNavmapArea : public ::RPG::GameCore::JsonConfig
 	{

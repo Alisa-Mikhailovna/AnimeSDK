@@ -3,8 +3,8 @@
 #include "unitysdk/System/Security/Cryptography/SymmetricAlgorithm.h"
 namespace System::Security::Cryptography { class KeySizes; }
 
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_AES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D4DD990)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_AES_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4DD900)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_AES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E31D3F0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_AES_CTOR_OFFSET UNITYSDK_OFFSET(0x1E31D360)
 
 namespace System::Security::Cryptography
 {
@@ -15,12 +15,12 @@ namespace System::Security::Cryptography
 	public:
 		static ::Il2CppArray<::System::Security::Cryptography::KeySizes*>** StaticGet_s_legalBlockSizes()
 		{
-			return (::Il2CppArray<::System::Security::Cryptography::KeySizes*>**)UnitySDK::FromName("System.Security.Cryptography", "Aes")->GetStaticField(0x203D0);
+			return (::Il2CppArray<::System::Security::Cryptography::KeySizes*>**)UnitySDK::FromName("System.Security.Cryptography", "Aes")->GetStaticField(0x214F0);
 		}
 
 		static ::Il2CppArray<::System::Security::Cryptography::KeySizes*>** StaticGet_s_legalKeySizes()
 		{
-			return (::Il2CppArray<::System::Security::Cryptography::KeySizes*>**)UnitySDK::FromName("System.Security.Cryptography", "Aes")->GetStaticField(0x203D8);
+			return (::Il2CppArray<::System::Security::Cryptography::KeySizes*>**)UnitySDK::FromName("System.Security.Cryptography", "Aes")->GetStaticField(0x214F8);
 		}
 
 		::System::Void _ctor()

@@ -6,18 +6,18 @@ class FNFAEAEOFAN;
 namespace RPG::Client { class MonoEffect; }
 namespace UnityEngine { class GameObject; }
 
-#define FNFAEAEOFAN___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0x167DFDC0)
-#define FNFAEAEOFAN___C__DISPLAYCLASS22_0___FIRETRAILEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0x167E0370)
+#define FNFAEAEOFAN___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0x172D8920)
+#define FNFAEAEOFAN___C__DISPLAYCLASS22_0___FIRETRAILEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0x172D8ED0)
 
-inline static constexpr unsigned int FNFAEAEOFAN___c__DisplayClass22_0_TypeDefinitionIndex = 61987;
+inline static constexpr unsigned int FNFAEAEOFAN___c__DisplayClass22_0_TypeDefinitionIndex = 63148;
 
 	class FNFAEAEOFAN___c__DisplayClass22_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* transitGo; // 0x10
-		::UnityEngine::GameObject* targetGo; // 0x18
-		::FNFAEAEOFAN* __4__this; // 0x20
-		::RPG::Client::MonoEffect* energyEffect; // 0x28
+		::UnityEngine::GameObject* targetGo; // 0x10
+		::RPG::Client::MonoEffect* energyEffect; // 0x18
+		::UnityEngine::GameObject* transitGo; // 0x20
+		::FNFAEAEOFAN* __4__this; // 0x28
 		::System::Int32 energyNum; // 0x30
 		::System::Void _ctor()
 		{

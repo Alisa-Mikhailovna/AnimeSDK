@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define NIOFJNPDHPI_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E8AD0)
-#define NIOFJNPDHPI_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xC4E8A20)
+#define NIOFJNPDHPI_CTOR_OFFSET UNITYSDK_OFFSET(0xCC95CD0)
+#define NIOFJNPDHPI_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xCC95C20)
 
-inline static constexpr unsigned int NIOFJNPDHPI_TypeDefinitionIndex = 83028;
+inline static constexpr unsigned int NIOFJNPDHPI_TypeDefinitionIndex = 84936;
 
 	class NIOFJNPDHPI : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 #include "unitysdk/System/Runtime/CompilerServices/StateMachineAttribute.h"
 namespace System { class Type; }
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCSTATEMACHINEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D44D960)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCSTATEMACHINEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E28D1A0)
 
 namespace System::Runtime::CompilerServices
 {

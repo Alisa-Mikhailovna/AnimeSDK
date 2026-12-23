@@ -4,18 +4,18 @@
 class PCBOLEAFMDN;
 namespace System { class Object; }
 
-#define PCBOLEAFMDN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1CF790)
-#define PCBOLEAFMDN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1CF7C0)
-#define PCBOLEAFMDN___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x1F1CF7D0)
+#define PCBOLEAFMDN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200977C0)
+#define PCBOLEAFMDN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200977F0)
+#define PCBOLEAFMDN___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x20097800)
 
-inline static constexpr unsigned int PCBOLEAFMDN___c_TypeDefinitionIndex = 28085;
+inline static constexpr unsigned int PCBOLEAFMDN___c_TypeDefinitionIndex = 28803;
 
 	class PCBOLEAFMDN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2C3E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11B70);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class CADOMBICGJI;
 namespace System { class Object; }
 
-#define CADOMBICGJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F318C30)
-#define CADOMBICGJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F318C60)
-#define CADOMBICGJI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F318C70)
+#define CADOMBICGJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201E4370)
+#define CADOMBICGJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201E43A0)
+#define CADOMBICGJI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x201E43B0)
 
-inline static constexpr unsigned int CADOMBICGJI___c_TypeDefinitionIndex = 26659;
+inline static constexpr unsigned int CADOMBICGJI___c_TypeDefinitionIndex = 27317;
 
 	class CADOMBICGJI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57A30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D780);
 		}
 
 		static ::System::Void _cctor()

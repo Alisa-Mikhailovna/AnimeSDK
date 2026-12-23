@@ -6,21 +6,21 @@ namespace RPG::Client { class AetherMonsterAvatarData; }
 namespace RPG::Client { class AetherMonsterAvatarSkillSingleData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCF89920)
-#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_GETPROPERTYMODIFIER_OFFSET UNITYSDK_OFFSET(0xCF8D2D0)
-#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_GET_SKILLDATALIST_OFFSET UNITYSDK_OFFSET(0xCF8E180)
-#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_SET_SKILLDATALIST_OFFSET UNITYSDK_OFFSET(0xCF8E190)
-#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_SYNCSKILLDATA_OFFSET UNITYSDK_OFFSET(0xCF8CE80)
+#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD8793F0)
+#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_GETPROPERTYMODIFIER_OFFSET UNITYSDK_OFFSET(0xD87CDB0)
+#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_GET_SKILLDATALIST_OFFSET UNITYSDK_OFFSET(0xD87DC60)
+#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_SET_SKILLDATALIST_OFFSET UNITYSDK_OFFSET(0xD87DC70)
+#define RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_SYNCSKILLDATA_OFFSET UNITYSDK_OFFSET(0xD87C960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AetherMonsterAvatarSkillData_TypeDefinitionIndex = 63641;
+	inline static constexpr unsigned int AetherMonsterAvatarSkillData_TypeDefinitionIndex = 64818;
 
 	class AetherMonsterAvatarSkillData : public ::System::Object
 	{
 	public:
-		::RPG::Client::AetherMonsterAvatarData* _AetherMonsterAvatarData; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::AetherMonsterAvatarSkillSingleData*>* _SkillDataList_k__BackingField; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::AetherMonsterAvatarSkillSingleData*>* _SkillDataList_k__BackingField; // 0x10
+		::RPG::Client::AetherMonsterAvatarData* _AetherMonsterAvatarData; // 0x18
 		::System::Void _ctor(::RPG::Client::AetherMonsterAvatarData* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::AetherMonsterAvatarData*))((::PBYTE)hIl2Cpp + RPG_CLIENT_AETHERMONSTERAVATARSKILLDATA_CTOR_OFFSET))(this, a1);

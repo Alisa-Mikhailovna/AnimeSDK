@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeBattleEventOwner; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DFBGNKFFMPM_CTOR_OFFSET UNITYSDK_OFFSET(0xF1838E0)
-#define DFBGNKFFMPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF183910)
+#define DFBGNKFFMPM_CTOR_OFFSET UNITYSDK_OFFSET(0xFE0F190)
+#define DFBGNKFFMPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE0F1C0)
 
-inline static constexpr unsigned int DFBGNKFFMPM_TypeDefinitionIndex = 59237;
+inline static constexpr unsigned int DFBGNKFFMPM_TypeDefinitionIndex = 60369;
 
 	class DFBGNKFFMPM
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelEffectType_TypeDefinitionIndex = 16143;
+	inline static constexpr unsigned int ChimeraDuelEffectType_TypeDefinitionIndex = 16513;
 
 	enum class ChimeraDuelEffectType : ::System::Int32
 	{

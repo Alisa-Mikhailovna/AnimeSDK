@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class PlayMazeButtonEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPALDMPADBF_CTOR_OFFSET UNITYSDK_OFFSET(0xC0773A0)
-#define LPALDMPADBF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC0773B0)
-#define LPALDMPADBF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0773F0)
-#define LPALDMPADBF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC077450)
-#define LPALDMPADBF_TICK_OFFSET UNITYSDK_OFFSET(0xC0774A0)
+#define LPALDMPADBF_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E65E0)
+#define LPALDMPADBF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7E65F0)
+#define LPALDMPADBF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7E6630)
+#define LPALDMPADBF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC7E6690)
+#define LPALDMPADBF_TICK_OFFSET UNITYSDK_OFFSET(0xC7E66E0)
 
-inline static constexpr unsigned int LPALDMPADBF_TypeDefinitionIndex = 54258;
+inline static constexpr unsigned int LPALDMPADBF_TypeDefinitionIndex = 55387;
 
 	class LPALDMPADBF : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::PlayMazeButtonEffect* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::PlayMazeButtonEffect* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PlayMazeButtonEffect* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PlayMazeButtonEffect*))((::PBYTE)hIl2Cpp + LPALDMPADBF_CTOR_OFFSET))(this, a1, a2);

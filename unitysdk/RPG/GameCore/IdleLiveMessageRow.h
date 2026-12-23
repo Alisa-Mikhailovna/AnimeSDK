@@ -4,21 +4,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveMessageRow; }
 
-#define RPG_GAMECORE_IDLELIVEMESSAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9907A0)
-#define RPG_GAMECORE_IDLELIVEMESSAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9905B0)
+#define RPG_GAMECORE_IDLELIVEMESSAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86A160)
+#define RPG_GAMECORE_IDLELIVEMESSAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F869F70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveMessageRow_TypeDefinitionIndex = 11845;
+	inline static constexpr unsigned int IdleLiveMessageRow_TypeDefinitionIndex = 12208;
 
 	class IdleLiveMessageRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 TriggerID; // 0x10
-		::System::UInt32 StartContentID; // 0x14
-		::System::UInt32 UnlockID; // 0x18
-		::System::UInt32 RewardID; // 0x1C
-		::System::UInt32 MessageID; // 0x20
+		::System::UInt32 StartContentID; // 0x10
+		::System::UInt32 UnlockID; // 0x14
+		::System::UInt32 TriggerID; // 0x18
+		::System::UInt32 MessageID; // 0x1C
+		::System::UInt32 RewardID; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVEMESSAGEROW_CTOR_OFFSET))(this);

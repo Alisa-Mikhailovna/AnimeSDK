@@ -13,12 +13,12 @@ namespace RPG::GameCore { class FourRotateVoxelLevelEnvConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELLEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F9C80)
-#define RPG_GAMECORE_FOURROTATEVOXELLEVELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F90B0)
+#define RPG_GAMECORE_FOURROTATEVOXELLEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78F4C0)
+#define RPG_GAMECORE_FOURROTATEVOXELLEVELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78E8A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelLevelConfig_TypeDefinitionIndex = 16909;
+	inline static constexpr unsigned int FourRotateVoxelLevelConfig_TypeDefinitionIndex = 17524;
 
 	class FourRotateVoxelLevelConfig : public ::RPG::GameCore::JsonConfig
 	{

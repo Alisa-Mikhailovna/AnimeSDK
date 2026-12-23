@@ -5,37 +5,37 @@ namespace RPG::Client { class PlanetFesTradingCardExchangeHistoryItem; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE676800)
-#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE676840)
-#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C__GETOFFERHISTORY_B__15_0_OFFSET UNITYSDK_OFFSET(0xE6768F0)
-#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C__GETPRESENTHISTORY_B__14_0_OFFSET UNITYSDK_OFFSET(0xE676850)
-#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C___CREATEEXCHANGEHISTORYLIST_B__18_0_OFFSET UNITYSDK_OFFSET(0xE676990)
+#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF02C110)
+#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF02C150)
+#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C__GETOFFERHISTORY_B__15_0_OFFSET UNITYSDK_OFFSET(0xF02C200)
+#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C__GETPRESENTHISTORY_B__14_0_OFFSET UNITYSDK_OFFSET(0xF02C160)
+#define RPG_CLIENT_PLANETFESTRADINGCARDPERSONALDATA___C___CREATEEXCHANGEHISTORYLIST_B__18_0_OFFSET UNITYSDK_OFFSET(0xF02C2A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesTradingCardPersonalData___c_TypeDefinitionIndex = 68523;
+	inline static constexpr unsigned int PlanetFesTradingCardPersonalData___c_TypeDefinitionIndex = 69715;
 
 	class PlanetFesTradingCardPersonalData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x43DF0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42340);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>** StaticGet___9__15_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x43DF8);
+			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42348);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>** StaticGet___9__14_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x43E00);
+			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42350);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>** StaticGet___9__18_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x43E08);
+			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardExchangeHistoryItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42358);
 		}
 
 		static ::System::Void _cctor()

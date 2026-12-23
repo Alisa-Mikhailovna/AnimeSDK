@@ -5,11 +5,11 @@ namespace HoudiniEngineUnity { class HEU_InputPreset; }
 namespace HoudiniEngineUnity { class HEU_VolumeCachePreset; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOUDINIENGINEUNITY_HEU_RECOOKPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB04BD0)
+#define HOUDINIENGINEUNITY_HEU_RECOOKPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9204F0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_RecookPreset_TypeDefinitionIndex = 41346;
+	inline static constexpr unsigned int HEU_RecookPreset_TypeDefinitionIndex = 42004;
 
 	class HEU_RecookPreset : public ::System::Object
 	{

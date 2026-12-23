@@ -5,25 +5,25 @@ namespace RPG::GameCore { class AvatarPropertyValue; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTROLESTARCONFIG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC64940)
-#define RPG_CLIENT_GRIDFIGHTROLESTARCONFIG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC64980)
-#define RPG_CLIENT_GRIDFIGHTROLESTARCONFIG___C__GET_HPADDEDRATIO2_B__32_0_OFFSET UNITYSDK_OFFSET(0xDC64990)
+#define RPG_CLIENT_GRIDFIGHTROLESTARCONFIG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE607370)
+#define RPG_CLIENT_GRIDFIGHTROLESTARCONFIG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE6073B0)
+#define RPG_CLIENT_GRIDFIGHTROLESTARCONFIG___C__GET_HPADDEDRATIO2_B__32_0_OFFSET UNITYSDK_OFFSET(0xE6073C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRoleStarConfig___c_TypeDefinitionIndex = 66804;
+	inline static constexpr unsigned int GridFightRoleStarConfig___c_TypeDefinitionIndex = 67997;
 
 	class GridFightRoleStarConfig___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xBBB0);
-		}
-
 		static ::System::Func_2<::RPG::GameCore::AvatarPropertyValue*, ::System::Boolean>** StaticGet___9__32_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::AvatarPropertyValue*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xBBB8);
+			return (::System::Func_2<::RPG::GameCore::AvatarPropertyValue*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BBE0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BBE8);
 		}
 
 		static ::System::Void _cctor()

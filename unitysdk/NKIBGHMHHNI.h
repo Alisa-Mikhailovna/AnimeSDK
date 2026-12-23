@@ -8,20 +8,20 @@
 #include "unitysdk/RPG/GameCore/PauseAbilityReason.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define NKIBGHMHHNI_ADALJLPBDOE_OFFSET UNITYSDK_OFFSET(0xC5199F0)
-#define NKIBGHMHHNI_BBGDOBDNAOB_OFFSET UNITYSDK_OFFSET(0xC5199A0)
-#define NKIBGHMHHNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC5198E0)
-#define NKIBGHMHHNI_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xC519A40)
-#define NKIBGHMHHNI_GET__PAUSEMOVEMENTREASON_OFFSET UNITYSDK_OFFSET(0xC519A50)
-#define NKIBGHMHHNI_IDPLOFEJCMD_OFFSET UNITYSDK_OFFSET(0xC519950)
+#define NKIBGHMHHNI_ADALJLPBDOE_OFFSET UNITYSDK_OFFSET(0xCCC82D0)
+#define NKIBGHMHHNI_BBGDOBDNAOB_OFFSET UNITYSDK_OFFSET(0xCCC8280)
+#define NKIBGHMHHNI_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC81C0)
+#define NKIBGHMHHNI_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xCCC8320)
+#define NKIBGHMHHNI_GET__PAUSEMOVEMENTREASON_OFFSET UNITYSDK_OFFSET(0xCCC8330)
+#define NKIBGHMHHNI_IDPLOFEJCMD_OFFSET UNITYSDK_OFFSET(0xCCC8230)
 
-inline static constexpr unsigned int NKIBGHMHHNI_TypeDefinitionIndex = 58259;
+inline static constexpr unsigned int NKIBGHMHHNI_TypeDefinitionIndex = 59391;
 
 	class NKIBGHMHHNI : public ::CMJCPMOPHJJ
 	{
 	public:
-		::RPG::GameCore::AdvPauseMovementFloatingAndRotationReason __PauseMovementReason_k__BackingField; // 0x80
-		::RPG::GameCore::AdventureModifierBehaviorFlag _Flag_k__BackingField; // 0x84
+		::RPG::GameCore::AdventureModifierBehaviorFlag _Flag_k__BackingField; // 0x80
+		::RPG::GameCore::AdvPauseMovementFloatingAndRotationReason __PauseMovementReason_k__BackingField; // 0x84
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + NKIBGHMHHNI_CTOR_OFFSET))(this, a1);

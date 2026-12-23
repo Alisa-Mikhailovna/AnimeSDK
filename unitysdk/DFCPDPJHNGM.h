@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class BattleGridFightEquipData; }
 
-#define DFCPDPJHNGM_CTOR_OFFSET UNITYSDK_OFFSET(0xF184DB0)
-#define DFCPDPJHNGM_DJKCKOEBPLF_OFFSET UNITYSDK_OFFSET(0xF184DC0)
+#define DFCPDPJHNGM_CTOR_OFFSET UNITYSDK_OFFSET(0xFE10720)
+#define DFCPDPJHNGM_DJKCKOEBPLF_OFFSET UNITYSDK_OFFSET(0xFE10730)
 
-inline static constexpr unsigned int DFCPDPJHNGM_TypeDefinitionIndex = 66558;
+inline static constexpr unsigned int DFCPDPJHNGM_TypeDefinitionIndex = 67750;
 
 	class DFCPDPJHNGM : public ::System::Object
 	{

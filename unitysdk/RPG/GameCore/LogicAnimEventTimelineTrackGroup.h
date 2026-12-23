@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LogicAnimEventTimelineTrackGroup; }
 
-#define RPG_GAMECORE_LOGICANIMEVENTTIMELINETRACKGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA36A20)
-#define RPG_GAMECORE_LOGICANIMEVENTTIMELINETRACKGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA369E0)
+#define RPG_GAMECORE_LOGICANIMEVENTTIMELINETRACKGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E0F30)
+#define RPG_GAMECORE_LOGICANIMEVENTTIMELINETRACKGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E0EF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LogicAnimEventTimelineTrackGroup_TypeDefinitionIndex = 16460;
+	inline static constexpr unsigned int LogicAnimEventTimelineTrackGroup_TypeDefinitionIndex = 16891;
 
 	class LogicAnimEventTimelineTrackGroup : public ::RPG::GameCore::JsonConfig
 	{

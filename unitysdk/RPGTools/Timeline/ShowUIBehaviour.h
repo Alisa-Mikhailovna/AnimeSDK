@@ -3,12 +3,12 @@
 #include "unitysdk/RPGTools/Timeline/CustomEventBehaviour.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_SHOWUIBEHAVIOUR_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xF4580D0)
-#define RPGTOOLS_TIMELINE_SHOWUIBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF458140)
+#define RPGTOOLS_TIMELINE_SHOWUIBEHAVIOUR_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xFDEC220)
+#define RPGTOOLS_TIMELINE_SHOWUIBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFDEC290)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ShowUIBehaviour_TypeDefinitionIndex = 49449;
+	inline static constexpr unsigned int ShowUIBehaviour_TypeDefinitionIndex = 50310;
 
 	class ShowUIBehaviour : public ::RPGTools::Timeline::CustomEventBehaviour
 	{

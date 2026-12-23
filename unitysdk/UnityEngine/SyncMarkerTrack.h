@@ -6,7 +6,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SyncMarkerTrack_TypeDefinitionIndex = 5739;
+	inline static constexpr unsigned int SyncMarkerTrack_TypeDefinitionIndex = 5752;
 
 	class SyncMarkerTrack : public ::System::Object
 	{

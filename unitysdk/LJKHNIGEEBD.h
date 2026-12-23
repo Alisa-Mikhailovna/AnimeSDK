@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define LJKHNIGEEBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A7D50)
+#define LJKHNIGEEBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E70A0)
 
-inline static constexpr unsigned int LJKHNIGEEBD_TypeDefinitionIndex = 5088;
+inline static constexpr unsigned int LJKHNIGEEBD_TypeDefinitionIndex = 5100;
 
 	class LJKHNIGEEBD : public ::System::Attribute
 	{

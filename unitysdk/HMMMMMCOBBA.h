@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ShowGuide; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HMMMMMCOBBA_CTOR_OFFSET UNITYSDK_OFFSET(0x16D282F0)
-#define HMMMMMCOBBA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16D28300)
-#define HMMMMMCOBBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D28340)
-#define HMMMMMCOBBA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16D28490)
-#define HMMMMMCOBBA_TICK_OFFSET UNITYSDK_OFFSET(0x16D284E0)
+#define HMMMMMCOBBA_CTOR_OFFSET UNITYSDK_OFFSET(0x17866000)
+#define HMMMMMCOBBA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17866010)
+#define HMMMMMCOBBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17866050)
+#define HMMMMMCOBBA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x178661A0)
+#define HMMMMMCOBBA_TICK_OFFSET UNITYSDK_OFFSET(0x178661F0)
 
-inline static constexpr unsigned int HMMMMMCOBBA_TypeDefinitionIndex = 59926;
+inline static constexpr unsigned int HMMMMMCOBBA_TypeDefinitionIndex = 61062;
 
 	class HMMMMMCOBBA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowGuide* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowGuide* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowGuide* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowGuide*))((::PBYTE)hIl2Cpp + HMMMMMCOBBA_CTOR_OFFSET))(this, a1, a2);

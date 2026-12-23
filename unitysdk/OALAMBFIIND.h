@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int OALAMBFIIND_TypeDefinitionIndex = 75921;
+inline static constexpr unsigned int OALAMBFIIND_TypeDefinitionIndex = 77153;
 
 	class OALAMBFIIND : public ::System::Object
 	{

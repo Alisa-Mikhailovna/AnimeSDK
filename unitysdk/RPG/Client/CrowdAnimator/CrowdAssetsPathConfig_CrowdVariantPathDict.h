@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::Client::CrowdAnimator
 {
-	inline static constexpr unsigned int CrowdAssetsPathConfig_CrowdVariantPathDict_TypeDefinitionIndex = 75840;
+	inline static constexpr unsigned int CrowdAssetsPathConfig_CrowdVariantPathDict_TypeDefinitionIndex = 77071;
 
 	struct alignas(8) CrowdAssetsPathConfig_CrowdVariantPathDict
 	{

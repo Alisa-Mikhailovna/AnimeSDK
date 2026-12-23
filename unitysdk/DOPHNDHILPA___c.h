@@ -4,18 +4,18 @@
 class DOPHNDHILPA;
 namespace System { class Object; }
 
-#define DOPHNDHILPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4E7470)
-#define DOPHNDHILPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E74B0)
-#define DOPHNDHILPA___C___CCTOR_B__44_0_OFFSET UNITYSDK_OFFSET(0x1F4E74C0)
+#define DOPHNDHILPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203B6330)
+#define DOPHNDHILPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203B6370)
+#define DOPHNDHILPA___C___CCTOR_B__44_0_OFFSET UNITYSDK_OFFSET(0x203B6380)
 
-inline static constexpr unsigned int DOPHNDHILPA___c_TypeDefinitionIndex = 27502;
+inline static constexpr unsigned int DOPHNDHILPA___c_TypeDefinitionIndex = 28220;
 
 	class DOPHNDHILPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F570);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25C50);
 		}
 
 		static ::System::Void _cctor()

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeCharacterMoveConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_MAZECHARACTERMOVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA7E960)
-#define RPG_GAMECORE_MAZECHARACTERMOVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA7E830)
+#define RPG_GAMECORE_MAZECHARACTERMOVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F928DD0)
+#define RPG_GAMECORE_MAZECHARACTERMOVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F928CA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeCharacterMoveConfig_TypeDefinitionIndex = 17801;
+	inline static constexpr unsigned int MazeCharacterMoveConfig_TypeDefinitionIndex = 18421;
 
 	class MazeCharacterMoveConfig : public ::RPG::GameCore::JsonConfig
 	{

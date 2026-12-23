@@ -6,18 +6,18 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define PDMJAIFPCJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6FEE50)
-#define PDMJAIFPCJE_EDBDAAKMDFI_OFFSET UNITYSDK_OFFSET(0x1D6FF160)
-#define PDMJAIFPCJE_FIGLOLHCHHL_OFFSET UNITYSDK_OFFSET(0x1D6FEDF0)
-#define PDMJAIFPCJE_NCLOMPDLJPB_OFFSET UNITYSDK_OFFSET(0x1D6FEF70)
+#define PDMJAIFPCJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E541D70)
+#define PDMJAIFPCJE_EDBDAAKMDFI_OFFSET UNITYSDK_OFFSET(0x1E542080)
+#define PDMJAIFPCJE_FIGLOLHCHHL_OFFSET UNITYSDK_OFFSET(0x1E541D10)
+#define PDMJAIFPCJE_NCLOMPDLJPB_OFFSET UNITYSDK_OFFSET(0x1E541E90)
 
-inline static constexpr unsigned int PDMJAIFPCJE_TypeDefinitionIndex = 42743;
+inline static constexpr unsigned int PDMJAIFPCJE_TypeDefinitionIndex = 43388;
 
 	class PDMJAIFPCJE : public ::MFPKNIHJJDI
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* FPHIDLKGMDD; // 0x18
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* EMMGFCKKBPK; // 0x20
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* EMMGFCKKBPK; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* FPHIDLKGMDD; // 0x20
 		::System::Void _ctor(::System::Collections::Generic::IEnumerable_1<::System::UInt32>* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IEnumerable_1<::System::UInt32>*))((::PBYTE)hIl2Cpp + PDMJAIFPCJE_CTOR_OFFSET))(this, a1);

@@ -10,280 +10,280 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_ADDINGREDIENT_OFFSET UNITYSDK_OFFSET(0xF0B6E70)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_BINDPHYICE_OFFSET UNITYSDK_OFFSET(0xF0B90E0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_CCTOR_OFFSET UNITYSDK_OFFSET(0xF0B92F0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_CLEARINGREDIENTS_OFFSET UNITYSDK_OFFSET(0xF0B81C0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xF0B6450)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETCURRENTCUPMODEL_OFFSET UNITYSDK_OFFSET(0xF0B8370)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETDRINKMAKERGLOBALCONFIG_OFFSET UNITYSDK_OFFSET(0xF0B6670)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETLIQUIDLOCALHEIGHT_OFFSET UNITYSDK_OFFSET(0xF0B9030)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETLIQUIDTOTALHEIGHT_OFFSET UNITYSDK_OFFSET(0xF0B9090)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETLIQUIDWORLDHEIGHT_OFFSET UNITYSDK_OFFSET(0xF0B8F90)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETMAXCAPACITY_OFFSET UNITYSDK_OFFSET(0xF0B6C30)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GET_ADDINGINGREDIENT_OFFSET UNITYSDK_OFFSET(0xF0B6600)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GET_INGREDIENTLIST_OFFSET UNITYSDK_OFFSET(0xF0B65C0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GET_MIXLAYER_OFFSET UNITYSDK_OFFSET(0xF0B65E0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GET__OPERATING_OFFSET UNITYSDK_OFFSET(0xF0B6610)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_MIX_OFFSET UNITYSDK_OFFSET(0xF0B7770)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_PREVIEW_OFFSET UNITYSDK_OFFSET(0xF0B91D0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_RESET_OFFSET UNITYSDK_OFFSET(0xF0B6510)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SELECTCUP_OFFSET UNITYSDK_OFFSET(0xF0B67D0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SETMEASURINGCUPEFF_OFFSET UNITYSDK_OFFSET(0xF0B7130)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SET_INGREDIENTLIST_OFFSET UNITYSDK_OFFSET(0xF0B65D0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SET_MIXLAYER_OFFSET UNITYSDK_OFFSET(0xF0B65F0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SWITCHDECORATION_OFFSET UNITYSDK_OFFSET(0xF0B6DB0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SWITCHICE_OFFSET UNITYSDK_OFFSET(0xF0B6CF0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_TICKADDINGREDIENTHEIGHT_OFFSET UNITYSDK_OFFSET(0xF0B8DE0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_TICKANIMATION_OFFSET UNITYSDK_OFFSET(0xF0B83B0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__ONADDINGREDIENTEND_OFFSET UNITYSDK_OFFSET(0xF0B8EF0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__ONMIXEND_OFFSET UNITYSDK_OFFSET(0xF0B8F40)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__PREVIEWTICKANIMATION_OFFSET UNITYSDK_OFFSET(0xF0B8D40)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__REFRESHLIQUIDCOLOR_OFFSET UNITYSDK_OFFSET(0xF0B78F0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__REFRESHLIQUIDHEIGHT_OFFSET UNITYSDK_OFFSET(0xF0B7CF0)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__REFRESHLIQUID_OFFSET UNITYSDK_OFFSET(0xF0B6C80)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__REFRESHMIXFACTOR_OFFSET UNITYSDK_OFFSET(0xF0B8040)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__RESETMIXFACTOR_OFFSET UNITYSDK_OFFSET(0xF0B8270)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__TICKADDINGREDIENT_OFFSET UNITYSDK_OFFSET(0xF0B8940)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__TICKDEFAULTMIXING_OFFSET UNITYSDK_OFFSET(0xF0B8450)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__TICKMIXING_OFFSET UNITYSDK_OFFSET(0xF0B8A30)
-#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__TICKSURFACEDISTRIBEDSTATE_OFFSET UNITYSDK_OFFSET(0xF0B86D0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_ADDINGREDIENT_OFFSET UNITYSDK_OFFSET(0xFAB1210)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_BINDPHYICE_OFFSET UNITYSDK_OFFSET(0xFAB3490)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_CCTOR_OFFSET UNITYSDK_OFFSET(0xFAB36A0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_CLEARINGREDIENTS_OFFSET UNITYSDK_OFFSET(0xFAB2570)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xFAB07F0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETCURRENTCUPMODEL_OFFSET UNITYSDK_OFFSET(0xFAB2720)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETDRINKMAKERGLOBALCONFIG_OFFSET UNITYSDK_OFFSET(0xFAB0A10)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETLIQUIDLOCALHEIGHT_OFFSET UNITYSDK_OFFSET(0xFAB33E0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETLIQUIDTOTALHEIGHT_OFFSET UNITYSDK_OFFSET(0xFAB3440)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETLIQUIDWORLDHEIGHT_OFFSET UNITYSDK_OFFSET(0xFAB3340)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GETMAXCAPACITY_OFFSET UNITYSDK_OFFSET(0xFAB0FD0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GET_ADDINGINGREDIENT_OFFSET UNITYSDK_OFFSET(0xFAB09A0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GET_INGREDIENTLIST_OFFSET UNITYSDK_OFFSET(0xFAB0960)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GET_MIXLAYER_OFFSET UNITYSDK_OFFSET(0xFAB0980)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_GET__OPERATING_OFFSET UNITYSDK_OFFSET(0xFAB09B0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_MIX_OFFSET UNITYSDK_OFFSET(0xFAB1B20)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_PREVIEW_OFFSET UNITYSDK_OFFSET(0xFAB3580)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_RESET_OFFSET UNITYSDK_OFFSET(0xFAB08B0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SELECTCUP_OFFSET UNITYSDK_OFFSET(0xFAB0B70)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SETMEASURINGCUPEFF_OFFSET UNITYSDK_OFFSET(0xFAB14E0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SET_INGREDIENTLIST_OFFSET UNITYSDK_OFFSET(0xFAB0970)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SET_MIXLAYER_OFFSET UNITYSDK_OFFSET(0xFAB0990)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SWITCHDECORATION_OFFSET UNITYSDK_OFFSET(0xFAB1150)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_SWITCHICE_OFFSET UNITYSDK_OFFSET(0xFAB1090)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_TICKADDINGREDIENTHEIGHT_OFFSET UNITYSDK_OFFSET(0xFAB3190)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE_TICKANIMATION_OFFSET UNITYSDK_OFFSET(0xFAB2760)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__ONADDINGREDIENTEND_OFFSET UNITYSDK_OFFSET(0xFAB32A0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__ONMIXEND_OFFSET UNITYSDK_OFFSET(0xFAB32F0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__PREVIEWTICKANIMATION_OFFSET UNITYSDK_OFFSET(0xFAB30F0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__REFRESHLIQUIDCOLOR_OFFSET UNITYSDK_OFFSET(0xFAB1CA0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__REFRESHLIQUIDHEIGHT_OFFSET UNITYSDK_OFFSET(0xFAB20A0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__REFRESHLIQUID_OFFSET UNITYSDK_OFFSET(0xFAB1020)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__REFRESHMIXFACTOR_OFFSET UNITYSDK_OFFSET(0xFAB23F0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__RESETMIXFACTOR_OFFSET UNITYSDK_OFFSET(0xFAB2620)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__TICKADDINGREDIENT_OFFSET UNITYSDK_OFFSET(0xFAB2CF0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__TICKDEFAULTMIXING_OFFSET UNITYSDK_OFFSET(0xFAB2800)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__TICKMIXING_OFFSET UNITYSDK_OFFSET(0xFAB2DE0)
+#define RPG_GAMECORE_DRINKMAKERDRINKSTATE__TICKSURFACEDISTRIBEDSTATE_OFFSET UNITYSDK_OFFSET(0xFAB2A80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DrinkMakerDrinkState_TypeDefinitionIndex = 53881;
+	inline static constexpr unsigned int DrinkMakerDrinkState_TypeDefinitionIndex = 55010;
 
 	class DrinkMakerDrinkState : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* _CurrentCupModel; // 0x10
-		::UnityEngine::Transform* _IceSimParentNode; // 0x18
-		::RPG::Client::DrinkMakerGlobalConfig* _GlobalConfig; // 0x20
-		::UnityEngine::Material* _CurrentLiquidMaterial; // 0x28
-		::System::Collections::Generic::List_1<::HMHOLKLMKLP*>* _MixFactor; // 0x30
+		::System::Collections::Generic::List_1<::HMHOLKLMKLP*>* _MixFactor; // 0x10
+		::RPG::Client::DrinkMakerGlobalConfig* _GlobalConfig; // 0x18
+		::RPG::GameCore::DrinkMakerCupRow* _CurrentCupRow; // 0x20
+		::UnityEngine::GameObject* _CurrentCupModel; // 0x28
+		::UnityEngine::Material* _CurrentLiquidMaterial; // 0x30
 		::System::Collections::Generic::List_1<::System::UInt32>* _IngredientList_k__BackingField; // 0x38
-		::RPG::GameCore::DrinkMakerCupRow* _CurrentCupRow; // 0x40
-		::System::Single _SurfaceDistribedStateTimer; // 0x48
-		::System::Single _AddIngredientTime; // 0x4C
+		::UnityEngine::Transform* _IceSimParentNode; // 0x40
+		::System::Int32 _MixLayer_k__BackingField; // 0x48
+		::System::Single LastMixTime; // 0x4C
 		::System::Single _LastLayerHeight; // 0x50
 		::System::Single _LiquidMeshHighestPoint; // 0x54
-		::System::Boolean _Mixing; // 0x58
-		::System::Boolean _AddingIngredient; // 0x59
-		::System::Byte _padding0[0x2];
-		::System::Single _LiquidMeshLowestPoint; // 0x5C
-		::System::Single _MixTime; // 0x60
+		::System::Single _LiquidMeshLowestPoint; // 0x58
+		::System::Single _AddIngredientTime; // 0x5C
+		::System::Single _TotalLiquidHeightRatio; // 0x60
 		::System::Int32 _SurfaceDistribedState; // 0x64
-		::System::Single _TotalLiquidHeightRatio; // 0x68
-		::System::Single LastMixTime; // 0x6C
-		::System::Int32 _MixLayer_k__BackingField; // 0x70
-		static ::Il2CppArray<::System::Int32>** StaticGet__SP_Layer1()
-		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x6A420);
-		}
-
-		static ::Il2CppArray<::System::Int32>** StaticGet__SP_Mix()
-		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x6A428);
-		}
-
+		::System::Single _MixTime; // 0x68
+		::System::Boolean _Mixing; // 0x6C
+		::System::Boolean _AddingIngredient; // 0x6D
+		::System::Byte _padding0[0x2];
+		::System::Single _SurfaceDistribedStateTimer; // 0x70
 		static ::Il2CppArray<::System::Int32>** StaticGet__SP_Layer4()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x6A430);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x67BE0);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet__SP_Layer2()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x6A438);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x67BE8);
 		}
 
-		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet__SP_Liquid()
+		static ::Il2CppArray<::System::Int32>** StaticGet__SP_Layer1()
 		{
-			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x6A440);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x67BF0);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet__SP_Layer5()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x6A448);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x67BF8);
+		}
+
+		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet__SP_Liquid()
+		{
+			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x67C00);
+		}
+
+		static ::Il2CppArray<::System::Int32>** StaticGet__SP_Mix()
+		{
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x67C08);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet__SP_Layer3()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x6A450);
-		}
-
-		static ::System::Int32* StaticGet__SP_Mix_12()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15510);
-		}
-
-		static ::System::Int32* StaticGet__SP_Surface_DisturbedState_Mix()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15514);
-		}
-
-		static ::System::Int32* StaticGet__SP_Mix_45()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15518);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer4_Attr1()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x1551C);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer2_On()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15520);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x67C10);
 		}
 
 		static ::System::Int32* StaticGet__SP_Layer3_Color()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15524);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer4_Attr2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15528);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer1_Attr2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x1552C);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer2_Attr2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15530);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer5_On()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15534);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer3_Attr1()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15538);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer2_Height()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x1553C);
-		}
-
-		static ::System::Int32* StaticGet__SP_Liquid_HeightFactor()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15540);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer1_Height()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15544);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer1_On()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15548);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer4_On()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x1554C);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer5_Attr2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15550);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer1_Color()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15554);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer3_On()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15558);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer2_Attr1()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x1555C);
-		}
-
-		static ::System::Int32* StaticGet__SP_Surface_DisturbedState_Mode()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15560);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer3_Height()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15564);
-		}
-
-		static ::System::Int32* StaticGet__SP_Mix_23()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15568);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer2_Color()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x1556C);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer3_Attr2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15570);
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E30);
 		}
 
 		static ::System::Int32* StaticGet__SP_Liquid_MaxHeight()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15574);
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E34);
 		}
 
-		static ::System::Int32* StaticGet__SP_Mix_34()
+		static ::System::Int32* StaticGet__SP_Layer2_On()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15578);
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E38);
 		}
 
-		static ::System::Int32* StaticGet__SP_Liquid_MinHeight()
+		static ::System::Int32* StaticGet__SP_Layer5_Attr2()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x1557C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E3C);
 		}
 
-		static ::System::Int32* StaticGet__SP_Layer1_Attr1()
+		static ::System::Int32* StaticGet__SP_Surface_DisturbedState_Mode()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15580);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer5_Height()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15584);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer4_Color()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15588);
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E40);
 		}
 
 		static ::System::Int32* StaticGet__SP_Layer4_Height()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x1558C);
-		}
-
-		static ::System::Int32* StaticGet__SP_Layer5_Attr1()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15590);
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E44);
 		}
 
 		static ::System::Int32* StaticGet__SP_Surface_DisturbedState_AddLiquid()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15594);
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E48);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer4_Attr1()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E4C);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer1_On()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E50);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer1_Height()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E54);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer2_Attr2()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E58);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer1_Attr2()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E5C);
+		}
+
+		static ::System::Int32* StaticGet__SP_Mix_34()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E60);
+		}
+
+		static ::System::Int32* StaticGet__SP_Mix_12()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E64);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer5_On()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E68);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer3_On()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E6C);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer4_On()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E70);
+		}
+
+		static ::System::Int32* StaticGet__SP_Liquid_MinHeight()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E74);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer1_Color()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E78);
+		}
+
+		static ::System::Int32* StaticGet__SP_Mix_23()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E7C);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer2_Height()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E80);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer2_Color()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E84);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer5_Attr1()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E88);
+		}
+
+		static ::System::Int32* StaticGet__SP_Surface_DisturbedState_Mix()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E8C);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer4_Attr2()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E90);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer3_Height()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E94);
+		}
+
+		static ::System::Int32* StaticGet__SP_Mix_45()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E98);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer3_Attr2()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14E9C);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer5_Height()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14EA0);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer4_Color()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14EA4);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer3_Attr1()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14EA8);
 		}
 
 		static ::System::Int32* StaticGet__SP_Layer5_Color()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x15598);
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14EAC);
+		}
+
+		static ::System::Int32* StaticGet__SP_Liquid_HeightFactor()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14EB0);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer1_Attr1()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14EB4);
+		}
+
+		static ::System::Int32* StaticGet__SP_Layer2_Attr1()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.GameCore", "DrinkMakerDrinkState")->GetStaticField(0x14EB8);
 		}
 
 		::System::Void _ctor()

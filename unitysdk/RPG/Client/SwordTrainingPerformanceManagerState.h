@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SwordTrainingPerformanceManagerState_TypeDefinitionIndex = 63401;
+	inline static constexpr unsigned int SwordTrainingPerformanceManagerState_TypeDefinitionIndex = 64579;
 
 	enum class SwordTrainingPerformanceManagerState : ::System::Int32
 	{

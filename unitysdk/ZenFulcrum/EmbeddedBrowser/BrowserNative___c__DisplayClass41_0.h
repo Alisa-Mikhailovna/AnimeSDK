@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0x208FB810)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS41_0__LOGTHREADSAFE_B__0_OFFSET UNITYSDK_OFFSET(0x208FEBB0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0x217F2200)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__DISPLAYCLASS41_0__LOGTHREADSAFE_B__0_OFFSET UNITYSDK_OFFSET(0x217F5550)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative___c__DisplayClass41_0_TypeDefinitionIndex = 40392;
+	inline static constexpr unsigned int BrowserNative___c__DisplayClass41_0_TypeDefinitionIndex = 41051;
 
 	class BrowserNative___c__DisplayClass41_0 : public ::System::Object
 	{

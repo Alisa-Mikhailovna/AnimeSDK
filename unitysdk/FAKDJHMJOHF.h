@@ -8,19 +8,19 @@ namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 namespace System { class Object; }
 
-#define FAKDJHMJOHF_CTOR_OFFSET UNITYSDK_OFFSET(0x16596CD0)
-#define FAKDJHMJOHF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16596FA0)
-#define FAKDJHMJOHF_LLHHMDJOJLA_OFFSET UNITYSDK_OFFSET(0x16596D50)
-#define FAKDJHMJOHF_LMKNFOBJMMK_OFFSET UNITYSDK_OFFSET(0x16596EB0)
+#define FAKDJHMJOHF_CTOR_OFFSET UNITYSDK_OFFSET(0x17071750)
+#define FAKDJHMJOHF_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17071A20)
+#define FAKDJHMJOHF_LLHHMDJOJLA_OFFSET UNITYSDK_OFFSET(0x170717D0)
+#define FAKDJHMJOHF_LMKNFOBJMMK_OFFSET UNITYSDK_OFFSET(0x17071930)
 
-inline static constexpr unsigned int FAKDJHMJOHF_TypeDefinitionIndex = 77688;
+inline static constexpr unsigned int FAKDJHMJOHF_TypeDefinitionIndex = 78932;
 
 	class FAKDJHMJOHF : public ::System::Object
 	{
 	public:
 		::RPG::Client::Promises::Promise_1<::System::ValueTuple_2<::Proto::ItemList*, ::LPPKGHJGOCC>>* DACMHFNGKCG; // 0x10
-		::System::UInt32 ANOPNMFJLMI; // 0x18
-		::LPPKGHJGOCC GMCNLFICNOB; // 0x1C
+		::LPPKGHJGOCC GMCNLFICNOB; // 0x18
+		::System::UInt32 ANOPNMFJLMI; // 0x1C
 		::System::Void _ctor(::System::UInt32 a1, ::LPPKGHJGOCC a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::LPPKGHJGOCC))((::PBYTE)hIl2Cpp + FAKDJHMJOHF_CTOR_OFFSET))(this, a1, a2);

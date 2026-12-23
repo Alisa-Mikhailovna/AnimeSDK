@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class ALFGDDOFIIJ;
 
-#define DKMGHOMEDGP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBF21E0)
-#define DKMGHOMEDGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF2260)
+#define DKMGHOMEDGP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA62060)
+#define DKMGHOMEDGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA620E0)
 
-inline static constexpr unsigned int DKMGHOMEDGP_TypeDefinitionIndex = 44380;
+inline static constexpr unsigned int DKMGHOMEDGP_TypeDefinitionIndex = 45038;
 
 	class DKMGHOMEDGP : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int QuestFinishType_TypeDefinitionIndex = 10434;
+	inline static constexpr unsigned int QuestFinishType_TypeDefinitionIndex = 10725;
 
 	enum class QuestFinishType : ::System::Int32
 	{
@@ -1037,5 +1037,15 @@ namespace RPG::GameCore
 		GridFightAdditionalTraitRoleChoose = 470037,
 		GridFightSettleWithClaraEnhanceNum = 470038,
 		GridFightSettleWithDressElationLaughPointEquipNum = 470039,
+		BangbooLevelFinish = 480500,
+		BangbooReadPost = 480501,
+		BangbooDeployCount = 480502,
+		BangbooMaxDeployCountInLevel = 480503,
+		BangbooFinishNpcGroupPerformance = 480504,
+		BangbooTacticsKillCount = 480505,
+		BangbooMaxEnergyAtWin = 480506,
+		BangbooMaxSimultaneousIdCount = 480507,
+		DiceyDungeonNodeFinish = 480600,
+		DiceyDungeonLevelFinish = 480601,
 	};
 }

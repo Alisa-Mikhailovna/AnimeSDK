@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineDialogueShot_GKNCLALBPAF_TypeDefinitionIndex = 50717;
+	inline static constexpr unsigned int CinemachineDialogueShot_GKNCLALBPAF_TypeDefinitionIndex = 51574;
 
 	struct alignas(4) CinemachineDialogueShot_GKNCLALBPAF
 	{

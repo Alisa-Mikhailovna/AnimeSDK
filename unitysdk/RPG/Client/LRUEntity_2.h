@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LRUEntity_2_TypeDefinitionIndex = 36214;
+	inline static constexpr unsigned int LRUEntity_2_TypeDefinitionIndex = 36972;
 
 	template <typename T1, typename T2>
 	class LRUEntity_2 : public ::System::Object

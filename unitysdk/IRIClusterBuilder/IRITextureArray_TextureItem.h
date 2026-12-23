@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Texture2D; }
 
-#define IRICLUSTERBUILDER_IRITEXTUREARRAY_TEXTUREITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xB861B40)
+#define IRICLUSTERBUILDER_IRITEXTUREARRAY_TEXTUREITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF36080)
 
 namespace IRIClusterBuilder
 {
-	inline static constexpr unsigned int IRITextureArray_TextureItem_TypeDefinitionIndex = 48782;
+	inline static constexpr unsigned int IRITextureArray_TextureItem_TypeDefinitionIndex = 49631;
 
 	class IRITextureArray_TextureItem : public ::System::Object
 	{

@@ -8,24 +8,24 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitEntityArtLoad; }
 namespace System { template <typename T> class Action_1; }
 
-#define NBBCNHGCNAM_BKPGNCBNMGP_OFFSET UNITYSDK_OFFSET(0xC3426F0)
-#define NBBCNHGCNAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC342410)
-#define NBBCNHGCNAM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC342470)
-#define NBBCNHGCNAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3425B0)
-#define NBBCNHGCNAM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC3424C0)
-#define NBBCNHGCNAM_PBAAICNFJJO_OFFSET UNITYSDK_OFFSET(0xC342740)
-#define NBBCNHGCNAM_TICK_OFFSET UNITYSDK_OFFSET(0xC342690)
+#define NBBCNHGCNAM_BKPGNCBNMGP_OFFSET UNITYSDK_OFFSET(0xCB24290)
+#define NBBCNHGCNAM_CTOR_OFFSET UNITYSDK_OFFSET(0xCB23FB0)
+#define NBBCNHGCNAM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB24010)
+#define NBBCNHGCNAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB24150)
+#define NBBCNHGCNAM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB24060)
+#define NBBCNHGCNAM_PBAAICNFJJO_OFFSET UNITYSDK_OFFSET(0xCB242E0)
+#define NBBCNHGCNAM_TICK_OFFSET UNITYSDK_OFFSET(0xCB24230)
 
-inline static constexpr unsigned int NBBCNHGCNAM_TypeDefinitionIndex = 60159;
+inline static constexpr unsigned int NBBCNHGCNAM_TypeDefinitionIndex = 61295;
 
 	class NBBCNHGCNAM : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::GameEntity* POPNDPJELNO; // 0x20
-		::RPG::GameCore::WaitEntityArtLoad* OFKGLJOAMLD; // 0x28
-		::System::Action_1<::RPG::GameCore::GameEntity*>* MNGIAJPCOCG; // 0x30
-		::GELIALJDFBL* JLMAKNFAEBH; // 0x38
+		::System::Action_1<::RPG::GameCore::GameEntity*>* MNGIAJPCOCG; // 0x18
+		::GELIALJDFBL* JLMAKNFAEBH; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::GameCore::GameEntity* POPNDPJELNO; // 0x30
+		::RPG::GameCore::WaitEntityArtLoad* OFKGLJOAMLD; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitEntityArtLoad* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WaitEntityArtLoad*))((::PBYTE)hIl2Cpp + NBBCNHGCNAM_CTOR_OFFSET))(this, a1, a2);

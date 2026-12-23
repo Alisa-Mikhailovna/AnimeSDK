@@ -7,17 +7,17 @@ namespace RPG::GameCore { class OptionTriggerInfo; }
 namespace System { class Action; }
 namespace System { template <typename T> class Func_1; }
 
-#define HPHANBGPCFH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D6B0D0)
-#define HPHANBGPCFH_DOONENTER_OFFSET UNITYSDK_OFFSET(0x16D6B140)
-#define HPHANBGPCFH_DOONEXIT_OFFSET UNITYSDK_OFFSET(0x16D6B1C0)
+#define HPHANBGPCFH_CTOR_OFFSET UNITYSDK_OFFSET(0x178AD2C0)
+#define HPHANBGPCFH_DOONENTER_OFFSET UNITYSDK_OFFSET(0x178AD330)
+#define HPHANBGPCFH_DOONEXIT_OFFSET UNITYSDK_OFFSET(0x178AD3B0)
 
-inline static constexpr unsigned int HPHANBGPCFH_TypeDefinitionIndex = 81408;
+inline static constexpr unsigned int HPHANBGPCFH_TypeDefinitionIndex = 83313;
 
 	class HPHANBGPCFH : public ::FKHGEDHCPHJ
 	{
 	public:
-		::System::Action* MAPEJKHFNHA; // 0xC8
-		::System::Action* ENDGBKNJKKG; // 0xD0
+		::System::Action* ENDGBKNJKKG; // 0xC8
+		::System::Action* MAPEJKHFNHA; // 0xD0
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::System::Int32 a2, ::Il2CppArray<::RPG::GameCore::OptionTriggerInfo*>* a3, ::Il2CppArray<::System::Action*>* a4, ::System::Func_1<::System::Boolean>* a5)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::GameEntity*, ::System::Int32, ::Il2CppArray<::RPG::GameCore::OptionTriggerInfo*>*, ::Il2CppArray<::System::Action*>*, ::System::Func_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + HPHANBGPCFH_CTOR_OFFSET))(this, a1, a2, a3, a4, a5);

@@ -6,11 +6,11 @@ namespace IRIClusterBuilder { class IRI2VolumeTemplate; }
 namespace RPG::Client::CityCarFlow { class MonoCityCarControl; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_CITYCARFLOW_MONOCITYCAR_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D5C80)
+#define RPG_CLIENT_CITYCARFLOW_MONOCITYCAR_CTOR_OFFSET UNITYSDK_OFFSET(0xDE10F70)
 
 namespace RPG::Client::CityCarFlow
 {
-	inline static constexpr unsigned int MonoCityCar_TypeDefinitionIndex = 85091;
+	inline static constexpr unsigned int MonoCityCar_TypeDefinitionIndex = 88450;
 
 	class MonoCityCar : public ::UnityEngine::MonoBehaviour
 	{

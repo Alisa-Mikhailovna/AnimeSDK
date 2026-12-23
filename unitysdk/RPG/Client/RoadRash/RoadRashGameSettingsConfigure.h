@@ -10,11 +10,11 @@ namespace RPG::Client::RoadRash { class MonoRoadRashGameCar; }
 namespace RPG::Client::RoadRash { class RoadRashGameSettingsConfigure_AICarConfig; }
 namespace RPG::Client::RoadRash { class RoadRashGameSettingsConfigure_RoadRashTREventDetectorConfig; }
 
-#define RPG_CLIENT_ROADRASH_ROADRASHGAMESETTINGSCONFIGURE_CTOR_OFFSET UNITYSDK_OFFSET(0xE996C50)
+#define RPG_CLIENT_ROADRASH_ROADRASHGAMESETTINGSCONFIGURE_CTOR_OFFSET UNITYSDK_OFFSET(0xF353E40)
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int RoadRashGameSettingsConfigure_TypeDefinitionIndex = 78222;
+	inline static constexpr unsigned int RoadRashGameSettingsConfigure_TypeDefinitionIndex = 79467;
 
 	class RoadRashGameSettingsConfigure : public ::UnityEngine::ScriptableObject
 	{

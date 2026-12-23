@@ -4,18 +4,18 @@
 class NLCOGNLAJLF;
 namespace System { class String; }
 
-#define NLCOGNLAJLF_CCTOR_OFFSET UNITYSDK_OFFSET(0xC548F30)
-#define NLCOGNLAJLF_CTOR_OFFSET UNITYSDK_OFFSET(0xC548ED0)
-#define NLCOGNLAJLF_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xC548EE0)
+#define NLCOGNLAJLF_CCTOR_OFFSET UNITYSDK_OFFSET(0xCCFAD10)
+#define NLCOGNLAJLF_CTOR_OFFSET UNITYSDK_OFFSET(0xCCFACB0)
+#define NLCOGNLAJLF_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xCCFACC0)
 
-inline static constexpr unsigned int NLCOGNLAJLF_TypeDefinitionIndex = 69207;
+inline static constexpr unsigned int NLCOGNLAJLF_TypeDefinitionIndex = 70408;
 
 	class NLCOGNLAJLF : public ::GOGCDNMNIKF
 	{
 	public:
 		static ::NLCOGNLAJLF** StaticGet_FMJPMFEDIJL()
 		{
-			return (::NLCOGNLAJLF**)UnitySDK::FromName("", "NLCOGNLAJLF")->GetStaticField(0x48650);
+			return (::NLCOGNLAJLF**)UnitySDK::FromName("", "NLCOGNLAJLF")->GetStaticField(0x3E460);
 		}
 
 		::System::Void _ctor()

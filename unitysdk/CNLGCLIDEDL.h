@@ -7,11 +7,11 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TurnBasedGameMode; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CNLGCLIDEDL_CTOR_OFFSET UNITYSDK_OFFSET(0xE5F16D0)
-#define CNLGCLIDEDL_DNNPCEPCFFM_OFFSET UNITYSDK_OFFSET(0xE5F1A30)
-#define CNLGCLIDEDL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE5F1720)
+#define CNLGCLIDEDL_CTOR_OFFSET UNITYSDK_OFFSET(0xEFFBCB0)
+#define CNLGCLIDEDL_DNNPCEPCFFM_OFFSET UNITYSDK_OFFSET(0xEFFC010)
+#define CNLGCLIDEDL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEFFBD00)
 
-inline static constexpr unsigned int CNLGCLIDEDL_TypeDefinitionIndex = 60463;
+inline static constexpr unsigned int CNLGCLIDEDL_TypeDefinitionIndex = 61599;
 
 	class CNLGCLIDEDL
 	{

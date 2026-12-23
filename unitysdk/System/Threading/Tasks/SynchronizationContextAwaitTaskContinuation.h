@@ -9,11 +9,11 @@ namespace System::Threading { class SendOrPostCallback; }
 namespace System::Threading { class SynchronizationContext; }
 namespace System::Threading::Tasks { class Task; }
 
-#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2D74B0)
-#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2D7080)
-#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_GETPOSTACTIONCALLBACK_OFFSET UNITYSDK_OFFSET(0x1D2D73F0)
-#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_POSTACTION_OFFSET UNITYSDK_OFFSET(0x1D2D7300)
-#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_RUN_OFFSET UNITYSDK_OFFSET(0x1D2D70D0)
+#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E115E40)
+#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E115A20)
+#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_GETPOSTACTIONCALLBACK_OFFSET UNITYSDK_OFFSET(0x1E115D80)
+#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_POSTACTION_OFFSET UNITYSDK_OFFSET(0x1E115C90)
+#define SYSTEM_THREADING_TASKS_SYNCHRONIZATIONCONTEXTAWAITTASKCONTINUATION_RUN_OFFSET UNITYSDK_OFFSET(0x1E115A70)
 
 namespace System::Threading::Tasks
 {
@@ -25,12 +25,12 @@ namespace System::Threading::Tasks
 		::System::Threading::SynchronizationContext* m_syncContext; // 0x20
 		static ::System::Threading::ContextCallback** StaticGet_s_postActionCallback()
 		{
-			return (::System::Threading::ContextCallback**)UnitySDK::FromName("System.Threading.Tasks", "SynchronizationContextAwaitTaskContinuation")->GetStaticField(0x27360);
+			return (::System::Threading::ContextCallback**)UnitySDK::FromName("System.Threading.Tasks", "SynchronizationContextAwaitTaskContinuation")->GetStaticField(0x2A200);
 		}
 
 		static ::System::Threading::SendOrPostCallback** StaticGet_s_postCallback()
 		{
-			return (::System::Threading::SendOrPostCallback**)UnitySDK::FromName("System.Threading.Tasks", "SynchronizationContextAwaitTaskContinuation")->GetStaticField(0x27368);
+			return (::System::Threading::SendOrPostCallback**)UnitySDK::FromName("System.Threading.Tasks", "SynchronizationContextAwaitTaskContinuation")->GetStaticField(0x2A208);
 		}
 
 		::System::Void _ctor(::System::Threading::SynchronizationContext* a1, ::System::Action* a2, ::System::Boolean a3, ::System::Threading::StackCrawlMark a4)

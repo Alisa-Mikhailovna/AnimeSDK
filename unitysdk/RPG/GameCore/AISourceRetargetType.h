@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AISourceRetargetType_TypeDefinitionIndex = 15696;
+	inline static constexpr unsigned int AISourceRetargetType_TypeDefinitionIndex = 16066;
 
 	enum class AISourceRetargetType : ::System::Int32
 	{

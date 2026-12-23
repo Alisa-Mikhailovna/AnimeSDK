@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class HKAJMEMCBLC;
 
-#define MODJFJKGCFB___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E6F20)
-#define MODJFJKGCFB___C__DISPLAYCLASS6_0__GETACQUIREDBYOWNERTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xC2E8090)
+#define MODJFJKGCFB___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7E630)
+#define MODJFJKGCFB___C__DISPLAYCLASS6_0__GETACQUIREDBYOWNERTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xCA7F7A0)
 
-inline static constexpr unsigned int MODJFJKGCFB___c__DisplayClass6_0_TypeDefinitionIndex = 83875;
+inline static constexpr unsigned int MODJFJKGCFB___c__DisplayClass6_0_TypeDefinitionIndex = 85802;
 
 	class MODJFJKGCFB___c__DisplayClass6_0 : public ::System::Object
 	{

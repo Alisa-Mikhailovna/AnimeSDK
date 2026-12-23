@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 namespace System { class String; }
 
-#define CLFCBOPOKJO_CTOR_OFFSET UNITYSDK_OFFSET(0xE0B7550)
-#define CLFCBOPOKJO_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0xE0B7500)
+#define CLFCBOPOKJO_CTOR_OFFSET UNITYSDK_OFFSET(0xED4B590)
+#define CLFCBOPOKJO_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0xED4B540)
 
-inline static constexpr unsigned int CLFCBOPOKJO_TypeDefinitionIndex = 67066;
+inline static constexpr unsigned int CLFCBOPOKJO_TypeDefinitionIndex = 68258;
 
 	class CLFCBOPOKJO : public ::System::Object
 	{

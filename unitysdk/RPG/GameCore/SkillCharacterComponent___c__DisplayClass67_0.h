@@ -4,12 +4,12 @@
 namespace RPG::GameCore { class CommonSkill; }
 namespace RPG::GameCore { class ICharacterSkillRowData; }
 
-#define RPG_GAMECORE_SKILLCHARACTERCOMPONENT___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF25DD20)
-#define RPG_GAMECORE_SKILLCHARACTERCOMPONENT___C__DISPLAYCLASS67_0__ADDSKILLFROMCOMMONSKILLPOOL_B__1_OFFSET UNITYSDK_OFFSET(0xF268E70)
+#define RPG_GAMECORE_SKILLCHARACTERCOMPONENT___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFC24DC0)
+#define RPG_GAMECORE_SKILLCHARACTERCOMPONENT___C__DISPLAYCLASS67_0__ADDSKILLFROMCOMMONSKILLPOOL_B__1_OFFSET UNITYSDK_OFFSET(0xFC2FE10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillCharacterComponent___c__DisplayClass67_0_TypeDefinitionIndex = 56037;
+	inline static constexpr unsigned int SkillCharacterComponent___c__DisplayClass67_0_TypeDefinitionIndex = 57166;
 
 	class SkillCharacterComponent___c__DisplayClass67_0 : public ::System::Object
 	{

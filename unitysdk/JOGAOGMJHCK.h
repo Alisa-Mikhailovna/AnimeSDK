@@ -5,16 +5,16 @@ class JOGAOGMJHCK;
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class Text; }
 
-#define JOGAOGMJHCK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBACC050)
-#define JOGAOGMJHCK_CTOR_OFFSET UNITYSDK_OFFSET(0xBACC0E0)
+#define JOGAOGMJHCK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC1BCF90)
+#define JOGAOGMJHCK_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BD020)
 
-inline static constexpr unsigned int JOGAOGMJHCK_TypeDefinitionIndex = 73913;
+inline static constexpr unsigned int JOGAOGMJHCK_TypeDefinitionIndex = 75124;
 
 	class JOGAOGMJHCK : public ::System::Object
 	{
 	public:
-		::UnityEngine::UI::Text* KBEPAIAFLHL; // 0x10
-		::UnityEngine::RectTransform* DAGCPBPCOFE; // 0x18
+		::UnityEngine::RectTransform* DAGCPBPCOFE; // 0x10
+		::UnityEngine::UI::Text* KBEPAIAFLHL; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JOGAOGMJHCK_CTOR_OFFSET))(this);

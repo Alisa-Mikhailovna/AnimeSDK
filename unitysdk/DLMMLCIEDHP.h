@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvFireStimulus; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DLMMLCIEDHP_CTOR_OFFSET UNITYSDK_OFFSET(0x106228E0)
-#define DLMMLCIEDHP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10622910)
+#define DLMMLCIEDHP_CTOR_OFFSET UNITYSDK_OFFSET(0x11689C90)
+#define DLMMLCIEDHP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11689CC0)
 
-inline static constexpr unsigned int DLMMLCIEDHP_TypeDefinitionIndex = 53480;
+inline static constexpr unsigned int DLMMLCIEDHP_TypeDefinitionIndex = 54593;
 
 	class DLMMLCIEDHP
 	{

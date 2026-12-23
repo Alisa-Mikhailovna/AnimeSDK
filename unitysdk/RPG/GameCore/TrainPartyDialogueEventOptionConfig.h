@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyDialogueEventOptionConfig; }
 
-#define RPG_GAMECORE_TRAINPARTYDIALOGUEEVENTOPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE43E90)
-#define RPG_GAMECORE_TRAINPARTYDIALOGUEEVENTOPTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE43DD0)
+#define RPG_GAMECORE_TRAINPARTYDIALOGUEEVENTOPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCEDCE0)
+#define RPG_GAMECORE_TRAINPARTYDIALOGUEEVENTOPTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCEDC20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyDialogueEventOptionConfig_TypeDefinitionIndex = 18253;
+	inline static constexpr unsigned int TrainPartyDialogueEventOptionConfig_TypeDefinitionIndex = 18873;
 
 	class TrainPartyDialogueEventOptionConfig : public ::RPG::GameCore::JsonConfig
 	{

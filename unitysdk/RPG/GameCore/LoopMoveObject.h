@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LoopMoveObject; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LOOPMOVEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38D10)
-#define RPG_GAMECORE_LOOPMOVEOBJECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA38A80)
+#define RPG_GAMECORE_LOOPMOVEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E3190)
+#define RPG_GAMECORE_LOOPMOVEOBJECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E2F00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LoopMoveObject_TypeDefinitionIndex = 20764;
+	inline static constexpr unsigned int LoopMoveObject_TypeDefinitionIndex = 21411;
 
 	class LoopMoveObject : public ::RPG::GameCore::JsonConfig
 	{

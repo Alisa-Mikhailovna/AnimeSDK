@@ -3,7 +3,7 @@
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int EasyTouch_EvtType_TypeDefinitionIndex = 41308;
+	inline static constexpr unsigned int EasyTouch_EvtType_TypeDefinitionIndex = 41966;
 
 	enum class EasyTouch_EvtType : ::System::Int32
 	{

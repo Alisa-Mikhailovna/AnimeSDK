@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IIAOGEIADGA_TypeDefinitionIndex = 34539;
+inline static constexpr unsigned int IIAOGEIADGA_TypeDefinitionIndex = 35297;
 
 	enum class IIAOGEIADGA : ::System::Int32
 	{

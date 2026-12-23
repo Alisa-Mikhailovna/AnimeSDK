@@ -3,51 +3,51 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/LogType.h"
 class JNLPFBDFNIJ;
-class KPNDPCFELMN_IDGMFOKGLAO;
+class KPNDPCFELMN_BMNJNIOCEFB;
 namespace System { class String; }
 namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KPNDPCFELMN_AMNHHBMIOCP_OFFSET UNITYSDK_OFFSET(0xBE17640)
-#define KPNDPCFELMN_AOHGNELBJOB_OFFSET UNITYSDK_OFFSET(0xBE17810)
-#define KPNDPCFELMN_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE19B50)
-#define KPNDPCFELMN_CPEOBNEKNLJ_OFFSET UNITYSDK_OFFSET(0xBE19580)
-#define KPNDPCFELMN_FFOEODHPHNB_OFFSET UNITYSDK_OFFSET(0xBE19010)
-#define KPNDPCFELMN_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBE18310)
-#define KPNDPCFELMN_NBIDLMOCPNF_OFFSET UNITYSDK_OFFSET(0xBE18920)
-#define KPNDPCFELMN_OGBLIEJNNPJ_OFFSET UNITYSDK_OFFSET(0xBE18440)
-#define KPNDPCFELMN_OLFHAEHKEKG_OFFSET UNITYSDK_OFFSET(0xBE176C0)
+#define KPNDPCFELMN_AMNHHBMIOCP_OFFSET UNITYSDK_OFFSET(0xC586480)
+#define KPNDPCFELMN_AOHGNELBJOB_OFFSET UNITYSDK_OFFSET(0xC586650)
+#define KPNDPCFELMN_CCTOR_OFFSET UNITYSDK_OFFSET(0xC588990)
+#define KPNDPCFELMN_CPEOBNEKNLJ_OFFSET UNITYSDK_OFFSET(0xC5883C0)
+#define KPNDPCFELMN_FFOEODHPHNB_OFFSET UNITYSDK_OFFSET(0xC587E50)
+#define KPNDPCFELMN_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC587150)
+#define KPNDPCFELMN_NBIDLMOCPNF_OFFSET UNITYSDK_OFFSET(0xC587760)
+#define KPNDPCFELMN_OGBLIEJNNPJ_OFFSET UNITYSDK_OFFSET(0xC587280)
+#define KPNDPCFELMN_OLFHAEHKEKG_OFFSET UNITYSDK_OFFSET(0xC586500)
 
-inline static constexpr unsigned int KPNDPCFELMN_TypeDefinitionIndex = 71440;
+inline static constexpr unsigned int KPNDPCFELMN_TypeDefinitionIndex = 72646;
 
 	class KPNDPCFELMN : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_EHNDHPCDNEH()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x4FA00);
+		}
+
+		static ::KPNDPCFELMN_BMNJNIOCEFB** StaticGet_LKGHPDODGDI()
+		{
+			return (::KPNDPCFELMN_BMNJNIOCEFB**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x4FA08);
+		}
+
 		static ::System::String** StaticGet_FGIHAOPOACK()
 		{
-			return (::System::String**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x5F640);
+			return (::System::String**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x4FA10);
 		}
 
 		static ::System::String** StaticGet_DHICLHDHNDN()
 		{
-			return (::System::String**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x5F648);
+			return (::System::String**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x4FA18);
 		}
 
 		static ::System::String** StaticGet_LGFBAECDFID()
 		{
-			return (::System::String**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x5F650);
-		}
-
-		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet_EHNDHPCDNEH()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x5F658);
-		}
-
-		static ::KPNDPCFELMN_IDGMFOKGLAO** StaticGet_LKGHPDODGDI()
-		{
-			return (::KPNDPCFELMN_IDGMFOKGLAO**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x5F660);
+			return (::System::String**)UnitySDK::FromName("", "KPNDPCFELMN")->GetStaticField(0x4FA20);
 		}
 
 		static ::System::Void _cctor()

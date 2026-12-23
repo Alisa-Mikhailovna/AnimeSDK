@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ISmartObjectAgentContext_1_TypeDefinitionIndex = 43706;
+	inline static constexpr unsigned int ISmartObjectAgentContext_1_TypeDefinitionIndex = 44360;
 
 	template <typename T>
 	class ISmartObjectAgentContext_1

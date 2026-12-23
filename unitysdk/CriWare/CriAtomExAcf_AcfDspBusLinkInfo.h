@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CriWare/CriAtomExAcf_AcfDspBusLinkType.h"
 
-#define CRIWARE_CRIATOMEXACF_ACFDSPBUSLINKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x305BEC0)
+#define CRIWARE_CRIATOMEXACF_ACFDSPBUSLINKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x30845C0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAcf_AcfDspBusLinkInfo_TypeDefinitionIndex = 41004;
+	inline static constexpr unsigned int CriAtomExAcf_AcfDspBusLinkInfo_TypeDefinitionIndex = 41662;
 
 	struct alignas(4) CriAtomExAcf_AcfDspBusLinkInfo
 	{

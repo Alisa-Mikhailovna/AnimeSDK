@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleSealGroupConfigRow; }
 
-#define RPG_GAMECORE_MARBLESEALGROUPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA61960)
-#define RPG_GAMECORE_MARBLESEALGROUPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA61820)
+#define RPG_GAMECORE_MARBLESEALGROUPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F90BDB0)
+#define RPG_GAMECORE_MARBLESEALGROUPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F90BC70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleSealGroupConfigRow_TypeDefinitionIndex = 11918;
+	inline static constexpr unsigned int MarbleSealGroupConfigRow_TypeDefinitionIndex = 12281;
 
 	class MarbleSealGroupConfigRow : public ::System::Object
 	{

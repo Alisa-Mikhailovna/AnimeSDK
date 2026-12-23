@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HKKFDLCOIBD_CTOR_OFFSET UNITYSDK_OFFSET(0x16CA1580)
+#define HKKFDLCOIBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1781E7D0)
 
-inline static constexpr unsigned int HKKFDLCOIBD_TypeDefinitionIndex = 59884;
+inline static constexpr unsigned int HKKFDLCOIBD_TypeDefinitionIndex = 61018;
 
 	class HKKFDLCOIBD : public ::System::Object
 	{

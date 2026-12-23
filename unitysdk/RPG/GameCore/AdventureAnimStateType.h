@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureAnimStateType_TypeDefinitionIndex = 24940;
+	inline static constexpr unsigned int AdventureAnimStateType_TypeDefinitionIndex = 25594;
 
 	enum class AdventureAnimStateType : ::System::Int32
 	{

@@ -4,10 +4,10 @@ class HJCOLAEIJFM;
 namespace RPG::GameCore { class ST_ByForceExitCombat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCBJFNMOPKI_CTOR_OFFSET UNITYSDK_OFFSET(0x165C7B90)
-#define FCBJFNMOPKI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165C7C50)
+#define FCBJFNMOPKI_CTOR_OFFSET UNITYSDK_OFFSET(0x170E55D0)
+#define FCBJFNMOPKI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170E5690)
 
-inline static constexpr unsigned int FCBJFNMOPKI_TypeDefinitionIndex = 53296;
+inline static constexpr unsigned int FCBJFNMOPKI_TypeDefinitionIndex = 54409;
 
 	class FCBJFNMOPKI
 	{

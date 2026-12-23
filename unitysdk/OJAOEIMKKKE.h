@@ -4,20 +4,21 @@
 namespace RPG::GameCore { class SkillCharacterComponent; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define OJAOEIMKKKE_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A0310)
-#define OJAOEIMKKKE_OLKJENDHKDF_OFFSET UNITYSDK_OFFSET(0xC7A02B0)
+#define OJAOEIMKKKE_CTOR_OFFSET UNITYSDK_OFFSET(0xCF95AE0)
+#define OJAOEIMKKKE_OLKJENDHKDF_OFFSET UNITYSDK_OFFSET(0xCF95A80)
 
-inline static constexpr unsigned int OJAOEIMKKKE_TypeDefinitionIndex = 57435;
+inline static constexpr unsigned int OJAOEIMKKKE_TypeDefinitionIndex = 58567;
 
 	class OJAOEIMKKKE : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::SkillCharacterComponent* DGFJFGGIACL; // 0x10
 		::RPG::GameCore::TurnBasedModifierInstance* PCIDMHBGICL; // 0x18
-		::System::Single HKNFNCGOING; // 0x20
+		::System::Boolean FPFAFHLNPED; // 0x20
+		::System::Boolean BKPFBCADFCC; // 0x21
+		::System::Byte _padding0[0x2];
 		::System::Single FOMHLJBMINK; // 0x24
-		::System::Boolean FPFAFHLNPED; // 0x28
-		::System::Boolean BKPFBCADFCC; // 0x29
+		::System::Single HKNFNCGOING; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OJAOEIMKKKE_CTOR_OFFSET))(this);

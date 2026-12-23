@@ -4,11 +4,11 @@
 namespace Newtonsoft::Json::Utilities { class PropertyNameTable_Entry; }
 namespace System { class String; }
 
-#define NEWTONSOFT_JSON_UTILITIES_PROPERTYNAMETABLE_ENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5994E0)
+#define NEWTONSOFT_JSON_UTILITIES_PROPERTYNAMETABLE_ENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3D8830)
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int PropertyNameTable_Entry_TypeDefinitionIndex = 9642;
+	inline static constexpr unsigned int PropertyNameTable_Entry_TypeDefinitionIndex = 9771;
 
 	class PropertyNameTable_Entry : public ::System::Object
 	{

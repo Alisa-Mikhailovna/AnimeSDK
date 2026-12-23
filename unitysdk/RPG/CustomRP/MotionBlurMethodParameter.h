@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CUSTOMRP_MOTIONBLURMETHODPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDF250)
+#define RPG_CUSTOMRP_MOTIONBLURMETHODPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC46F40)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MotionBlurMethodParameter_TypeDefinitionIndex = 38759;
+	inline static constexpr unsigned int MotionBlurMethodParameter_TypeDefinitionIndex = 39419;
 
 	class MotionBlurMethodParameter
 	{

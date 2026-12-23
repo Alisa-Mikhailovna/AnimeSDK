@@ -4,18 +4,18 @@
 class LAHKEHALABO;
 namespace System { class Object; }
 
-#define LAHKEHALABO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC09660)
-#define LAHKEHALABO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC096A0)
-#define LAHKEHALABO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FC096B0)
+#define LAHKEHALABO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AE70D0)
+#define LAHKEHALABO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AE7110)
+#define LAHKEHALABO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20AE7120)
 
-inline static constexpr unsigned int LAHKEHALABO___c_TypeDefinitionIndex = 35495;
+inline static constexpr unsigned int LAHKEHALABO___c_TypeDefinitionIndex = 36253;
 
 	class LAHKEHALABO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25DE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB8E0);
 		}
 
 		static ::System::Void _cctor()

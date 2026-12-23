@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BaseChenLingBattleAbilityNodeConfig; }
 namespace RPG::GameCore { class BaseChenLingBattleTargetEvaluator; }
 namespace RPG::GameCore { class ChenLingBattleAbility_Dash; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_DASH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E790F40)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_DASH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E790F50)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_DASH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E790EF0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_DASH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63FB90)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_DASH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F63FBA0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_DASH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63FB40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAbility_Dash_TypeDefinitionIndex = 15890;
+	inline static constexpr unsigned int ChenLingBattleAbility_Dash_TypeDefinitionIndex = 16260;
 
 	class ChenLingBattleAbility_Dash : public ::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig
 	{

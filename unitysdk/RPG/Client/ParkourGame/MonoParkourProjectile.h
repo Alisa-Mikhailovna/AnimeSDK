@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PARKOURGAME_MONOPARKOURPROJECTILE_CTOR_OFFSET UNITYSDK_OFFSET(0xE4CC060)
+#define RPG_CLIENT_PARKOURGAME_MONOPARKOURPROJECTILE_CTOR_OFFSET UNITYSDK_OFFSET(0xEE82E20)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int MonoParkourProjectile_TypeDefinitionIndex = 76302;
+	inline static constexpr unsigned int MonoParkourProjectile_TypeDefinitionIndex = 77546;
 
 	class MonoParkourProjectile : public ::UnityEngine::MonoBehaviour
 	{

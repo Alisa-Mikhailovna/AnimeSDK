@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSplineMoveControlMode_TypeDefinitionIndex = 18725;
+	inline static constexpr unsigned int FiveDimSplineMoveControlMode_TypeDefinitionIndex = 19345;
 
 	enum class FiveDimSplineMoveControlMode : ::System::Int32
 	{

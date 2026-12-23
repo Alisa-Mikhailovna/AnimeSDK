@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ChronicleCustomShowCondition; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KFHHLFDEOGK_IBBEEFBALIH_OFFSET UNITYSDK_OFFSET(0xBC306E0)
-#define KFHHLFDEOGK_IBCLLIJNJIB_OFFSET UNITYSDK_OFFSET(0xBC30570)
-#define KFHHLFDEOGK_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBC30530)
-#define KFHHLFDEOGK_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xBC30630)
+#define KFHHLFDEOGK_IBBEEFBALIH_OFFSET UNITYSDK_OFFSET(0xC31CBB0)
+#define KFHHLFDEOGK_IBCLLIJNJIB_OFFSET UNITYSDK_OFFSET(0xC31CA40)
+#define KFHHLFDEOGK_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC31CA00)
+#define KFHHLFDEOGK_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xC31CB00)
 
-inline static constexpr unsigned int KFHHLFDEOGK_TypeDefinitionIndex = 68027;
+inline static constexpr unsigned int KFHHLFDEOGK_TypeDefinitionIndex = 69219;
 
 	class KFHHLFDEOGK : public ::System::Object
 	{

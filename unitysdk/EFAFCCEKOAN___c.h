@@ -4,18 +4,18 @@
 class EFAFCCEKOAN;
 namespace System { class Object; }
 
-#define EFAFCCEKOAN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F56D6C0)
-#define EFAFCCEKOAN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F56D700)
-#define EFAFCCEKOAN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F56D710)
+#define EFAFCCEKOAN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2043D780)
+#define EFAFCCEKOAN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2043D7C0)
+#define EFAFCCEKOAN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2043D7D0)
 
-inline static constexpr unsigned int EFAFCCEKOAN___c_TypeDefinitionIndex = 31307;
+inline static constexpr unsigned int EFAFCCEKOAN___c_TypeDefinitionIndex = 32065;
 
 	class EFAFCCEKOAN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x520C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31710);
 		}
 
 		static ::System::Void _cctor()

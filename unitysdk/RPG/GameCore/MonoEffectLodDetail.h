@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonoEffectLodDetail; }
 
-#define RPG_GAMECORE_MONOEFFECTLODDETAIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB60B0)
-#define RPG_GAMECORE_MONOEFFECTLODDETAIL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB5F70)
+#define RPG_GAMECORE_MONOEFFECTLODDETAIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F960660)
+#define RPG_GAMECORE_MONOEFFECTLODDETAIL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F960520)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonoEffectLodDetail_TypeDefinitionIndex = 19292;
+	inline static constexpr unsigned int MonoEffectLodDetail_TypeDefinitionIndex = 19919;
 
 	class MonoEffectLodDetail : public ::RPG::GameCore::JsonConfig
 	{

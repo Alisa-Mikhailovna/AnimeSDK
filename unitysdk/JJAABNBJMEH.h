@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class Object; }
 
-#define JJAABNBJMEH_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1E225600)
+#define JJAABNBJMEH_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1F0B0F40)
 
-inline static constexpr unsigned int JJAABNBJMEH_TypeDefinitionIndex = 10374;
+inline static constexpr unsigned int JJAABNBJMEH_TypeDefinitionIndex = 10665;
 
 	struct alignas(8) JJAABNBJMEH
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MessageItemRaidEntranceRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MESSAGEITEMRAIDENTRANCEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA96420)
-#define RPG_GAMECORE_MESSAGEITEMRAIDENTRANCEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA957C0)
+#define RPG_GAMECORE_MESSAGEITEMRAIDENTRANCEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F940240)
+#define RPG_GAMECORE_MESSAGEITEMRAIDENTRANCEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F93F5E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MessageItemRaidEntranceRow_TypeDefinitionIndex = 14636;
+	inline static constexpr unsigned int MessageItemRaidEntranceRow_TypeDefinitionIndex = 15002;
 
 	class MessageItemRaidEntranceRow : public ::System::Object
 	{

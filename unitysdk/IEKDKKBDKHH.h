@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionFieldTransportLastCat; }
 
-#define IEKDKKBDKHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1D814650)
-#define IEKDKKBDKHH_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D814660)
+#define IEKDKKBDKHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E657830)
+#define IEKDKKBDKHH_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E657840)
 
-inline static constexpr unsigned int IEKDKKBDKHH_TypeDefinitionIndex = 38313;
+inline static constexpr unsigned int IEKDKKBDKHH_TypeDefinitionIndex = 38973;
 
 	class IEKDKKBDKHH : public ::GPLOFONGBGI
 	{

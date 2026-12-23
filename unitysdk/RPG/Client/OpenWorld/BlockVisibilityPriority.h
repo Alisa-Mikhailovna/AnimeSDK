@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int BlockVisibilityPriority_TypeDefinitionIndex = 76048;
+	inline static constexpr unsigned int BlockVisibilityPriority_TypeDefinitionIndex = 77280;
 
 	enum class BlockVisibilityPriority : ::System::Int32
 	{

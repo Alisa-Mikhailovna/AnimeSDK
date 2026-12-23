@@ -1,0 +1,27 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int OINGMPMHDKF_JEKOGDKGHLL_TypeDefinitionIndex = 33818;
+
+	enum class OINGMPMHDKF_JEKOGDKGHLL : ::System::Int32
+	{
+		NLCDGIPGFDJ = 0,
+		AACOEHCFNDB = 4,
+		DGCNHMIHFJB = 14,
+		FDHEPCKLCAM = 9,
+		DCJECFMMIBC = 10,
+		IOJEAOCOBBF = 8,
+		PFBHGAHAFMD = 12,
+		GNFDDPEMMFN = 13,
+		MAKOLELFLFH = 2,
+		NJAKOMDMFJD = 1,
+		OJPAODIHAJE = 3,
+		BOMGNMDOGLM = 1600,
+		BBEEBBIDJHE = 649,
+		HGPFFGKNPFB = 463,
+		LNGHIJGFDKP = 135,
+		GOKFNGFFMOB = 1720,
+		CMFCOOEEECB = 382,
+		EGLOIFDIDPK = 900,
+		ANKIDJJINEI = 981,
+	};

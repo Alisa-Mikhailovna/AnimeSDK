@@ -6,22 +6,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RelicDataInfoRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RELICDATAINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB940F0)
-#define RPG_GAMECORE_RELICDATAINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB93930)
+#define RPG_GAMECORE_RELICDATAINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA6C160)
+#define RPG_GAMECORE_RELICDATAINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA6B9A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RelicDataInfoRow_TypeDefinitionIndex = 14804;
+	inline static constexpr unsigned int RelicDataInfoRow_TypeDefinitionIndex = 15172;
 
 	class RelicDataInfoRow : public ::System::Object
 	{
 	public:
 		::System::String* RelicName; // 0x10
-		::System::String* BGStoryTitle; // 0x18
+		::System::String* IconPath; // 0x18
 		::System::String* BGStoryContent; // 0x20
-		::System::String* ItemBGDesc; // 0x28
-		::System::String* ItemFigureIconPath; // 0x30
-		::System::String* IconPath; // 0x38
+		::System::String* ItemFigureIconPath; // 0x28
+		::System::String* ItemBGDesc; // 0x30
+		::System::String* BGStoryTitle; // 0x38
 		::RPG::GameCore::RelicType Type; // 0x40
 		::System::UInt32 SetID; // 0x44
 		::System::Void _ctor()

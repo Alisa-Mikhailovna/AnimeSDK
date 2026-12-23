@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define JMJKLAJDMMA_CTOR_OFFSET UNITYSDK_OFFSET(0xBA93E90)
+#define JMJKLAJDMMA_CTOR_OFFSET UNITYSDK_OFFSET(0xC184300)
 
-inline static constexpr unsigned int JMJKLAJDMMA_TypeDefinitionIndex = 76649;
+inline static constexpr unsigned int JMJKLAJDMMA_TypeDefinitionIndex = 77893;
 
 	class JMJKLAJDMMA : public ::System::Attribute
 	{

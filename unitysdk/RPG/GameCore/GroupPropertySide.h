@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupPropertySide_TypeDefinitionIndex = 18450;
+	inline static constexpr unsigned int GroupPropertySide_TypeDefinitionIndex = 19070;
 
 	enum class GroupPropertySide : ::System::Int32
 	{

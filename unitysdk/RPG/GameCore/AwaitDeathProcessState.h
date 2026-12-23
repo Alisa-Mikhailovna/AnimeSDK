@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AwaitDeathProcessState_TypeDefinitionIndex = 57444;
+	inline static constexpr unsigned int AwaitDeathProcessState_TypeDefinitionIndex = 58576;
 
 	enum class AwaitDeathProcessState : ::System::Int32
 	{

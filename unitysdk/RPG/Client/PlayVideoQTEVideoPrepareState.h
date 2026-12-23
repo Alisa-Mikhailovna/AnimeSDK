@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayVideoQTEVideoPrepareState_TypeDefinitionIndex = 74963;
+	inline static constexpr unsigned int PlayVideoQTEVideoPrepareState_TypeDefinitionIndex = 76189;
 
 	enum class PlayVideoQTEVideoPrepareState : ::System::Int32
 	{

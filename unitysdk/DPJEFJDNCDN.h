@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class TurnBasedModifierConfig; }
 
-#define DPJEFJDNCDN_ILODFDMLENI_OFFSET UNITYSDK_OFFSET(0x12E05D30)
+#define DPJEFJDNCDN_ILODFDMLENI_OFFSET UNITYSDK_OFFSET(0x144CE160)
 
-inline static constexpr unsigned int DPJEFJDNCDN_TypeDefinitionIndex = 57721;
+inline static constexpr unsigned int DPJEFJDNCDN_TypeDefinitionIndex = 58852;
 
 	class DPJEFJDNCDN : public ::System::Object
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ChimeraDuelPredicateBase; }
 namespace RPG::GameCore { class ChimeraDuelProbabilityNode; }
 namespace RPG::GameCore { class ChimeraDuelProbilityComparePredicate; }
 
-#define RPG_GAMECORE_CHIMERADUELPROBABILITYNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B8090)
-#define RPG_GAMECORE_CHIMERADUELPROBABILITYNODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7B80A0)
-#define RPG_GAMECORE_CHIMERADUELPROBABILITYNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7B8040)
+#define RPG_GAMECORE_CHIMERADUELPROBABILITYNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F666870)
+#define RPG_GAMECORE_CHIMERADUELPROBABILITYNODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F666880)
+#define RPG_GAMECORE_CHIMERADUELPROBABILITYNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F666820)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelProbabilityNode_TypeDefinitionIndex = 16138;
+	inline static constexpr unsigned int ChimeraDuelProbabilityNode_TypeDefinitionIndex = 16508;
 
 	class ChimeraDuelProbabilityNode : public ::RPG::GameCore::BaseChimeraDuelNode
 	{

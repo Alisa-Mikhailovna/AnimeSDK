@@ -5,10 +5,10 @@ class JCMJBMIKIFO;
 class KKGMHJNMOID;
 namespace System { class String; }
 
-#define OANDMBIDHKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC62E110)
-#define OANDMBIDHKM_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC62DB70)
+#define OANDMBIDHKM_CTOR_OFFSET UNITYSDK_OFFSET(0xCDF4DB0)
+#define OANDMBIDHKM_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xCDF4810)
 
-inline static constexpr unsigned int OANDMBIDHKM_TypeDefinitionIndex = 82480;
+inline static constexpr unsigned int OANDMBIDHKM_TypeDefinitionIndex = 84390;
 
 	class OANDMBIDHKM : public ::System::Object
 	{

@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ENDBIELFKCP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DF80C00)
-#define ENDBIELFKCP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF81180)
-#define ENDBIELFKCP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DF80D70)
-#define ENDBIELFKCP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DF806F0)
-#define ENDBIELFKCP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DF80980)
-#define ENDBIELFKCP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DF80E10)
-#define ENDBIELFKCP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DF80E60)
-#define ENDBIELFKCP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DF80C40)
-#define ENDBIELFKCP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DF80920)
-#define ENDBIELFKCP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DF80AB0)
-#define ENDBIELFKCP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DF80CD0)
-#define ENDBIELFKCP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DF80670)
+#define ENDBIELFKCP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EDFCDF0)
+#define ENDBIELFKCP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EDFD370)
+#define ENDBIELFKCP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EDFCF60)
+#define ENDBIELFKCP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EDFC8E0)
+#define ENDBIELFKCP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EDFCB70)
+#define ENDBIELFKCP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EDFD000)
+#define ENDBIELFKCP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EDFD050)
+#define ENDBIELFKCP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EDFCE30)
+#define ENDBIELFKCP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EDFCB10)
+#define ENDBIELFKCP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EDFCCA0)
+#define ENDBIELFKCP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EDFCEC0)
+#define ENDBIELFKCP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EDFC860)
 
-inline static constexpr unsigned int ENDBIELFKCP_TypeDefinitionIndex = 12114;
+inline static constexpr unsigned int ENDBIELFKCP_TypeDefinitionIndex = 12477;
 
 	class ENDBIELFKCP : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0x3AA70);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0x5ADE0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonopolyGameConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonopolyGameConfigRow*>**)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0x3AA78);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MonopolyGameConfigRow*>**)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0x5ADE8);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0x3AA80);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0xCE40);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0x5ADF0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0xCE41);
+			return (::System::Boolean*)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0x139B0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "ENDBIELFKCP")->GetStaticField(0x139B1);
 		}
 
 		static ::System::Void _cctor()

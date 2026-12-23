@@ -5,26 +5,26 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define INCONTROL_REFLECTOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CBFFEF0)
-#define INCONTROL_REFLECTOR_GETALLASSEMBLYTYPES_OFFSET UNITYSDK_OFFSET(0x1CBFFC50)
-#define INCONTROL_REFLECTOR_GET_ALLASSEMBLYTYPES_OFFSET UNITYSDK_OFFSET(0x1CBFFBB0)
-#define INCONTROL_REFLECTOR_IGNOREASSEMBLYWITHNAME_OFFSET UNITYSDK_OFFSET(0x1CBFFDD0)
+#define INCONTROL_REFLECTOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DA1B9B0)
+#define INCONTROL_REFLECTOR_GETALLASSEMBLYTYPES_OFFSET UNITYSDK_OFFSET(0x1DA1B710)
+#define INCONTROL_REFLECTOR_GET_ALLASSEMBLYTYPES_OFFSET UNITYSDK_OFFSET(0x1DA1B670)
+#define INCONTROL_REFLECTOR_IGNOREASSEMBLYWITHNAME_OFFSET UNITYSDK_OFFSET(0x1DA1B890)
 
 namespace InControl
 {
-	inline static constexpr unsigned int Reflector_TypeDefinitionIndex = 41888;
+	inline static constexpr unsigned int Reflector_TypeDefinitionIndex = 42546;
 
 	class Reflector : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::IEnumerable_1<::System::Type*>** StaticGet_assemblyTypes()
 		{
-			return (::System::Collections::Generic::IEnumerable_1<::System::Type*>**)UnitySDK::FromName("InControl", "Reflector")->GetStaticField(0x6AAD0);
+			return (::System::Collections::Generic::IEnumerable_1<::System::Type*>**)UnitySDK::FromName("InControl", "Reflector")->GetStaticField(0x3F800);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_ignoreAssemblies()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("InControl", "Reflector")->GetStaticField(0x6AAD8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("InControl", "Reflector")->GetStaticField(0x3F808);
 		}
 
 		static ::System::Void _cctor()

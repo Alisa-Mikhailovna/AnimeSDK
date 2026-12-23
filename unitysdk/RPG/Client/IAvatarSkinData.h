@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IAvatarSkinData_TypeDefinitionIndex = 63897;
+	inline static constexpr unsigned int IAvatarSkinData_TypeDefinitionIndex = 65074;
 
 	class IAvatarSkinData
 	{

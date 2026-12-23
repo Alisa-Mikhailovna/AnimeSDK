@@ -4,10 +4,10 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 
-#define BDONFOMPGAO_CTOR_OFFSET UNITYSDK_OFFSET(0xB7BBBD0)
-#define BDONFOMPGAO_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xB7BBD40)
+#define BDONFOMPGAO_CTOR_OFFSET UNITYSDK_OFFSET(0xBB40150)
+#define BDONFOMPGAO_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xBB402C0)
 
-inline static constexpr unsigned int BDONFOMPGAO_TypeDefinitionIndex = 85151;
+inline static constexpr unsigned int BDONFOMPGAO_TypeDefinitionIndex = 88510;
 
 	class BDONFOMPGAO : public ::KAANKGHDHCB
 	{

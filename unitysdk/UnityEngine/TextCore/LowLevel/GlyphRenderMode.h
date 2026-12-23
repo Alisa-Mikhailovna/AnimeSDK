@@ -3,7 +3,7 @@
 
 namespace UnityEngine::TextCore::LowLevel
 {
-	inline static constexpr unsigned int GlyphRenderMode_TypeDefinitionIndex = 5856;
+	inline static constexpr unsigned int GlyphRenderMode_TypeDefinitionIndex = 5869;
 
 	enum class GlyphRenderMode : ::System::Int32
 	{

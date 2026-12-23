@@ -3,7 +3,7 @@
 
 namespace CriWare::CriMana
 {
-	inline static constexpr unsigned int ColorSpaceConversionType_TypeDefinitionIndex = 41183;
+	inline static constexpr unsigned int ColorSpaceConversionType_TypeDefinitionIndex = 41841;
 
 	enum class ColorSpaceConversionType : ::System::Int32
 	{

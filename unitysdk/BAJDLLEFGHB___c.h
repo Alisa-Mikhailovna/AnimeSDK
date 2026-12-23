@@ -4,18 +4,18 @@
 class BAJDLLEFGHB;
 namespace System { class Object; }
 
-#define BAJDLLEFGHB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA74E80)
-#define BAJDLLEFGHB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA74EC0)
-#define BAJDLLEFGHB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FA74ED0)
+#define BAJDLLEFGHB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209416B0)
+#define BAJDLLEFGHB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209416F0)
+#define BAJDLLEFGHB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20941700)
 
-inline static constexpr unsigned int BAJDLLEFGHB___c_TypeDefinitionIndex = 34221;
+inline static constexpr unsigned int BAJDLLEFGHB___c_TypeDefinitionIndex = 34979;
 
 	class BAJDLLEFGHB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3EFF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37190);
 		}
 
 		static ::System::Void _cctor()

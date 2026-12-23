@@ -6,17 +6,17 @@ namespace RPG::GameCore { class SwitchCaseByAttackDamageType; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define IPOLHCLEBED_CTOR_OFFSET UNITYSDK_OFFSET(0xB85AB20)
-#define IPOLHCLEBED_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB85AD80)
-#define IPOLHCLEBED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB85B030)
+#define IPOLHCLEBED_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2EC50)
+#define IPOLHCLEBED_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBF2EEB0)
+#define IPOLHCLEBED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF2F160)
 
-inline static constexpr unsigned int IPOLHCLEBED_TypeDefinitionIndex = 56874;
+inline static constexpr unsigned int IPOLHCLEBED_TypeDefinitionIndex = 58003;
 
 	class IPOLHCLEBED
 	{
 	public:
-		::KFELGAIGHAP* IHPPIJOMNAP; // 0x28
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AttackDamageType, ::KFELGAIGHAP*>* ILPALCPKGHE; // 0x30
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AttackDamageType, ::KFELGAIGHAP*>* ILPALCPKGHE; // 0x28
+		::KFELGAIGHAP* IHPPIJOMNAP; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SwitchCaseByAttackDamageType* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SwitchCaseByAttackDamageType*))((::PBYTE)hIl2Cpp + IPOLHCLEBED_CTOR_OFFSET))(this, a1, a2);

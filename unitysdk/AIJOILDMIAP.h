@@ -4,9 +4,9 @@
 class GIJPBMMNJKO;
 namespace System { class String; }
 
-#define AIJOILDMIAP_ECIAEOJIOKI_OFFSET UNITYSDK_OFFSET(0x12D806C0)
+#define AIJOILDMIAP_ECIAEOJIOKI_OFFSET UNITYSDK_OFFSET(0x12A36E70)
 
-inline static constexpr unsigned int AIJOILDMIAP_TypeDefinitionIndex = 76756;
+inline static constexpr unsigned int AIJOILDMIAP_TypeDefinitionIndex = 78000;
 
 	class AIJOILDMIAP : public ::System::Object
 	{

@@ -5,10 +5,10 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DGEPFHILKPM_CTOR_OFFSET UNITYSDK_OFFSET(0xF4180A0)
-#define DGEPFHILKPM_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xF418050)
+#define DGEPFHILKPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1035DEE0)
+#define DGEPFHILKPM_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x1035DE90)
 
-inline static constexpr unsigned int DGEPFHILKPM_TypeDefinitionIndex = 82890;
+inline static constexpr unsigned int DGEPFHILKPM_TypeDefinitionIndex = 84798;
 
 	class DGEPFHILKPM : public ::System::Object
 	{

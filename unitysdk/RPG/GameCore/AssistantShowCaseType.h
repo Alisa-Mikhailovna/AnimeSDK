@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AssistantShowCaseType_TypeDefinitionIndex = 12739;
+	inline static constexpr unsigned int AssistantShowCaseType_TypeDefinitionIndex = 13104;
 
 	enum class AssistantShowCaseType : ::System::Int32
 	{

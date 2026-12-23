@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AAMBFEDPLIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F8D10)
+#define AAMBFEDPLIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83CC70)
 
-inline static constexpr unsigned int AAMBFEDPLIK_TypeDefinitionIndex = 43329;
+inline static constexpr unsigned int AAMBFEDPLIK_TypeDefinitionIndex = 43977;
 
 	class AAMBFEDPLIK : public ::System::Object
 	{

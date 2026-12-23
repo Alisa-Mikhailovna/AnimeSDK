@@ -4,14 +4,14 @@
 namespace RPG::GameCore { class MarbleSealPlayAnim; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFCKMILLNAF_CCTOR_OFFSET UNITYSDK_OFFSET(0xB98F9D0)
-#define JFCKMILLNAF_CTOR_OFFSET UNITYSDK_OFFSET(0xB98F6D0)
-#define JFCKMILLNAF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB98F930)
-#define JFCKMILLNAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB98F6E0)
-#define JFCKMILLNAF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB98F8E0)
-#define JFCKMILLNAF_TICK_OFFSET UNITYSDK_OFFSET(0xB98F970)
+#define JFCKMILLNAF_CCTOR_OFFSET UNITYSDK_OFFSET(0xC0735E0)
+#define JFCKMILLNAF_CTOR_OFFSET UNITYSDK_OFFSET(0xC0732E0)
+#define JFCKMILLNAF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC073540)
+#define JFCKMILLNAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0732F0)
+#define JFCKMILLNAF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC0734F0)
+#define JFCKMILLNAF_TICK_OFFSET UNITYSDK_OFFSET(0xC073580)
 
-inline static constexpr unsigned int JFCKMILLNAF_TypeDefinitionIndex = 54169;
+inline static constexpr unsigned int JFCKMILLNAF_TypeDefinitionIndex = 55298;
 
 	class JFCKMILLNAF : public ::GELIALJDFBL
 	{
@@ -20,7 +20,7 @@ inline static constexpr unsigned int JFCKMILLNAF_TypeDefinitionIndex = 54169;
 		::RPG::GameCore::MarbleSealPlayAnim* IGHAHBNLIJA; // 0x20
 		static ::System::Int32* StaticGet_IILGJJADJCK()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JFCKMILLNAF")->GetStaticField(0x150A0);
+			return (::System::Int32*)UnitySDK::FromName("", "JFCKMILLNAF")->GetStaticField(0x16800);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::MarbleSealPlayAnim* a2)

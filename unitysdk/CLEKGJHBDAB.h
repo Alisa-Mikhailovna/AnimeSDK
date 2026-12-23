@@ -6,16 +6,16 @@ class CFINHCPMLBB;
 class JIDKACGCHMA;
 namespace RPG::Client { class Freelook3rdRigParams; }
 
-#define CLEKGJHBDAB_CTOR_OFFSET UNITYSDK_OFFSET(0xE0B74F0)
-#define CLEKGJHBDAB_IIGINGICOLL_OFFSET UNITYSDK_OFFSET(0xE0B73E0)
+#define CLEKGJHBDAB_CTOR_OFFSET UNITYSDK_OFFSET(0xED4B530)
+#define CLEKGJHBDAB_IIGINGICOLL_OFFSET UNITYSDK_OFFSET(0xED4B420)
 
-inline static constexpr unsigned int CLEKGJHBDAB_TypeDefinitionIndex = 71635;
+inline static constexpr unsigned int CLEKGJHBDAB_TypeDefinitionIndex = 72846;
 
 	class CLEKGJHBDAB : public ::System::Object
 	{
 	public:
-		::CFINHCPMLBB* OKDKLBDEKHC; // 0x10
-		::JIDKACGCHMA* MBJHFKGGHKP; // 0x18
+		::JIDKACGCHMA* MBJHFKGGHKP; // 0x10
+		::CFINHCPMLBB* OKDKLBDEKHC; // 0x18
 		::Il2CppArray<::RPG::Client::Freelook3rdRigParams*>* GACLJJDFHIK; // 0x20
 		::UnityEngine::Vector2 NCKPDKAOMFG; // 0x28
 		::System::Void _ctor()

@@ -5,10 +5,10 @@
 namespace Entitas { class ICleanupSystem; }
 namespace Entitas { class ISystem; }
 
-#define JJHADOIAEOG_CLEANUP_OFFSET UNITYSDK_OFFSET(0xBA28380)
-#define JJHADOIAEOG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA28290)
+#define JJHADOIAEOG_CLEANUP_OFFSET UNITYSDK_OFFSET(0xC110E00)
+#define JJHADOIAEOG_CTOR_OFFSET UNITYSDK_OFFSET(0xC110D10)
 
-inline static constexpr unsigned int JJHADOIAEOG_TypeDefinitionIndex = 79106;
+inline static constexpr unsigned int JJHADOIAEOG_TypeDefinitionIndex = 80351;
 
 	class JJHADOIAEOG : public ::System::Object
 	{

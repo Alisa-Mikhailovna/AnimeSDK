@@ -5,55 +5,55 @@
 namespace Coffee::UIParticleInternal { class FastAction; }
 namespace System { class Action; }
 
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ADD_ONAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17507290)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ADD_ONBEFORECANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x1750A930)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ADD_ONLATEAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17509010)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ADD_ONSCREENSIZECHANGED_OFFSET UNITYSDK_OFFSET(0x1750AAB0)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1750A4C0)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_INITIALIZEAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x1750ABA0)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_INITIALIZEONLOAD_OFFSET UNITYSDK_OFFSET(0x1750AD40)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ONAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x1750AF80)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ONBEFORECANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x1750AE40)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_REMOVE_ONAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x1750AA20)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_REMOVE_ONBEFORECANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x1750A990)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_REMOVE_ONLATEAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x1750A8A0)
-#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_REMOVE_ONSCREENSIZECHANGED_OFFSET UNITYSDK_OFFSET(0x1750AB10)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ADD_ONAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E012A0)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ADD_ONBEFORECANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E04930)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ADD_ONLATEAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E03020)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ADD_ONSCREENSIZECHANGED_OFFSET UNITYSDK_OFFSET(0x17E04AB0)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_CCTOR_OFFSET UNITYSDK_OFFSET(0x17E044C0)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_INITIALIZEAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E04BA0)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_INITIALIZEONLOAD_OFFSET UNITYSDK_OFFSET(0x17E04D40)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ONAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E04F80)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_ONBEFORECANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E04E40)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_REMOVE_ONAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E04A20)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_REMOVE_ONBEFORECANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E04990)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_REMOVE_ONLATEAFTERCANVASREBUILD_OFFSET UNITYSDK_OFFSET(0x17E048A0)
+#define COFFEE_UIPARTICLEINTERNAL_UIEXTRACALLBACKS_REMOVE_ONSCREENSIZECHANGED_OFFSET UNITYSDK_OFFSET(0x17E04B10)
 
 namespace Coffee::UIParticleInternal
 {
-	inline static constexpr unsigned int UIExtraCallbacks_TypeDefinitionIndex = 40857;
+	inline static constexpr unsigned int UIExtraCallbacks_TypeDefinitionIndex = 41515;
 
 	class UIExtraCallbacks : public ::System::Object
 	{
 	public:
-		static ::Coffee::UIParticleInternal::FastAction** StaticGet_s_BeforeCanvasRebuildAction()
-		{
-			return (::Coffee::UIParticleInternal::FastAction**)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0xC30);
-		}
-
 		static ::Coffee::UIParticleInternal::FastAction** StaticGet_s_AfterCanvasRebuildAction()
 		{
-			return (::Coffee::UIParticleInternal::FastAction**)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0xC38);
-		}
-
-		static ::Coffee::UIParticleInternal::FastAction** StaticGet_s_OnScreenSizeChangedAction()
-		{
-			return (::Coffee::UIParticleInternal::FastAction**)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0xC40);
+			return (::Coffee::UIParticleInternal::FastAction**)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0xCB0);
 		}
 
 		static ::Coffee::UIParticleInternal::FastAction** StaticGet_s_LateAfterCanvasRebuildAction()
 		{
-			return (::Coffee::UIParticleInternal::FastAction**)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0xC48);
+			return (::Coffee::UIParticleInternal::FastAction**)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0xCB8);
+		}
+
+		static ::Coffee::UIParticleInternal::FastAction** StaticGet_s_BeforeCanvasRebuildAction()
+		{
+			return (::Coffee::UIParticleInternal::FastAction**)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0xCC0);
+		}
+
+		static ::Coffee::UIParticleInternal::FastAction** StaticGet_s_OnScreenSizeChangedAction()
+		{
+			return (::Coffee::UIParticleInternal::FastAction**)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0xCC8);
 		}
 
 		static ::System::Boolean* StaticGet_s_IsInitializedAfterCanvasRebuild()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0x640);
+			return (::System::Boolean*)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0x670);
 		}
 
 		static ::UnityEngine::Vector2Int* StaticGet_s_LastScreenSize()
 		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0x644);
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("Coffee.UIParticleInternal", "UIExtraCallbacks")->GetStaticField(0x674);
 		}
 
 		static ::System::Void _cctor()

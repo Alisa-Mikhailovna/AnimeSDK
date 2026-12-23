@@ -7,9 +7,9 @@ class LBGIDBFBHEF;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceAbilityConfig; }
 
-#define KBONBHCLIHC_GOKHKDEIIEH_OFFSET UNITYSDK_OFFSET(0x1D88D5A0)
+#define KBONBHCLIHC_GOKHKDEIIEH_OFFSET UNITYSDK_OFFSET(0x1E6D09B0)
 
-inline static constexpr unsigned int KBONBHCLIHC_TypeDefinitionIndex = 38286;
+inline static constexpr unsigned int KBONBHCLIHC_TypeDefinitionIndex = 38946;
 
 	class KBONBHCLIHC : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EffectMutexResult_TypeDefinitionIndex = 71881;
+	inline static constexpr unsigned int EffectMutexResult_TypeDefinitionIndex = 73094;
 
 	enum class EffectMutexResult : ::System::Int32
 	{

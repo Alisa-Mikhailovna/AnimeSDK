@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_SharePlatform_TypeDefinitionIndex = 47231;
+	inline static constexpr unsigned int MHYSDKC_SharePlatform_TypeDefinitionIndex = 48060;
 
 	class MHYSDKC_SharePlatform : public ::System::Object
 	{
@@ -38,5 +38,6 @@ namespace MiHoYo::SDK
 		// static const ::System::String* KUAISHOU_IM; // 0x0
 		// static const ::System::String* LINE; // 0x0
 		// static const ::System::String* DISCORD; // 0x0
+		// static const ::System::String* PINTEREST; // 0x0
 	};
 }

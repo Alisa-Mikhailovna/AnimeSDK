@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinSwitchDayTalker_TypeDefinitionIndex = 11633;
+	inline static constexpr unsigned int FateRinSwitchDayTalker_TypeDefinitionIndex = 11996;
 
 	enum class FateRinSwitchDayTalker : ::System::Int32
 	{

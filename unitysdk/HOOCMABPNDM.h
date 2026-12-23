@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareControlSkillEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOOCMABPNDM_CTOR_OFFSET UNITYSDK_OFFSET(0x16D61390)
-#define HOOCMABPNDM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D613C0)
+#define HOOCMABPNDM_CTOR_OFFSET UNITYSDK_OFFSET(0x178A3A80)
+#define HOOCMABPNDM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x178A3AB0)
 
-inline static constexpr unsigned int HOOCMABPNDM_TypeDefinitionIndex = 55689;
+inline static constexpr unsigned int HOOCMABPNDM_TypeDefinitionIndex = 56818;
 
 	class HOOCMABPNDM
 	{

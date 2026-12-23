@@ -3,15 +3,15 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define OFNKILCEOMO_CTOR_OFFSET UNITYSDK_OFFSET(0xC703150)
+#define OFNKILCEOMO_CTOR_OFFSET UNITYSDK_OFFSET(0xCF28490)
 
-inline static constexpr unsigned int OFNKILCEOMO_TypeDefinitionIndex = 69733;
+inline static constexpr unsigned int OFNKILCEOMO_TypeDefinitionIndex = 70934;
 
 	class OFNKILCEOMO : public ::System::Object
 	{
 	public:
-		::System::String* IsLikeStr; // 0x10
-		::System::String* BuildRefID; // 0x18
+		::System::String* BuildRefID; // 0x10
+		::System::String* IsLikeStr; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OFNKILCEOMO_CTOR_OFFSET))(this);

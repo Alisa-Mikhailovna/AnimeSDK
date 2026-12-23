@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ReduceStanceRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJLPDFFKDBD_CTOR_OFFSET UNITYSDK_OFFSET(0xBA2BD70)
-#define JJLPDFFKDBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA2BDA0)
+#define JJLPDFFKDBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC114800)
+#define JJLPDFFKDBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC114830)
 
-inline static constexpr unsigned int JJLPDFFKDBD_TypeDefinitionIndex = 56470;
+inline static constexpr unsigned int JJLPDFFKDBD_TypeDefinitionIndex = 57599;
 
 	class JJLPDFFKDBD
 	{

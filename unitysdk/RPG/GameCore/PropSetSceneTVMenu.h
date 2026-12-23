@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropSetSceneTVMenu; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPSETSCENETVMENU_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB6CEC0)
-#define RPG_GAMECORE_PROPSETSCENETVMENU_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB6CEF0)
-#define RPG_GAMECORE_PROPSETSCENETVMENU_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB6CE70)
+#define RPG_GAMECORE_PROPSETSCENETVMENU_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA44C10)
+#define RPG_GAMECORE_PROPSETSCENETVMENU_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA44C40)
+#define RPG_GAMECORE_PROPSETSCENETVMENU_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA44BC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSetSceneTVMenu_TypeDefinitionIndex = 22365;
+	inline static constexpr unsigned int PropSetSceneTVMenu_TypeDefinitionIndex = 23012;
 
 	class PropSetSceneTVMenu : public ::RPG::GameCore::TaskConfig
 	{

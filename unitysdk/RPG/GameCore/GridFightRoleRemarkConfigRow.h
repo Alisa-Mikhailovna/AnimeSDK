@@ -6,20 +6,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightRoleRemarkConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTROLEREMARKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94F880)
-#define RPG_GAMECORE_GRIDFIGHTROLEREMARKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E94F660)
+#define RPG_GAMECORE_GRIDFIGHTROLEREMARKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DFAF0)
+#define RPG_GAMECORE_GRIDFIGHTROLEREMARKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7DF8D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleRemarkConfigRow_TypeDefinitionIndex = 13639;
+	inline static constexpr unsigned int GridFightRoleRemarkConfigRow_TypeDefinitionIndex = 14005;
 
 	class GridFightRoleRemarkConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ParamList; // 0x10
 		::RPG::Client::TextID RoleRemark; // 0x18
-		::System::UInt32 RoleID; // 0x28
-		::RPG::GameCore::GridFightRoleRemarkParamSource SkillType; // 0x2C
+		::RPG::GameCore::GridFightRoleRemarkParamSource SkillType; // 0x28
+		::System::UInt32 RoleID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTROLEREMARKCONFIGROW_CTOR_OFFSET))(this);

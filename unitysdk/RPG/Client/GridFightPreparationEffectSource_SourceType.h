@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPreparationEffectSource_SourceType_TypeDefinitionIndex = 66024;
+	inline static constexpr unsigned int GridFightPreparationEffectSource_SourceType_TypeDefinitionIndex = 67212;
 
 	enum class GridFightPreparationEffectSource_SourceType : ::System::Int32
 	{

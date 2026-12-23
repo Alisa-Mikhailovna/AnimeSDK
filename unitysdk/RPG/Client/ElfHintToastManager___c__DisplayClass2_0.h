@@ -4,19 +4,19 @@
 namespace RPG::Client { class UserPrefs; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD76D3C0)
-#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS2_0__CHECKFARMHINTS_B__0_OFFSET UNITYSDK_OFFSET(0xD76D850)
-#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS2_0__CHECKFARMHINTS_B__1_OFFSET UNITYSDK_OFFSET(0xD76DA40)
+#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE103E40)
+#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS2_0__CHECKFARMHINTS_B__0_OFFSET UNITYSDK_OFFSET(0xE103EF0)
+#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS2_0__CHECKFARMHINTS_B__1_OFFSET UNITYSDK_OFFSET(0xE1040E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfHintToastManager___c__DisplayClass2_0_TypeDefinitionIndex = 65141;
+	inline static constexpr unsigned int ElfHintToastManager___c__DisplayClass2_0_TypeDefinitionIndex = 66325;
 
 	class ElfHintToastManager___c__DisplayClass2_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* unlockedUnpurchasedFieldIDs; // 0x10
-		::RPG::Client::UserPrefs* userPrefs; // 0x18
+		::RPG::Client::UserPrefs* userPrefs; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* unlockedUnpurchasedFieldIDs; // 0x18
 		::System::Collections::Generic::List_1<::System::UInt32>* unlockedSeedIDs; // 0x20
 		::System::Void _ctor()
 		{

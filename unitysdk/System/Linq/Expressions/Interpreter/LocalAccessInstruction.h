@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Linq/Expressions/Interpreter/Instruction.h"
 
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_LOCALACCESSINSTRUCTION_CTOR_OFFSET UNITYSDK_OFFSET(0x200C7920)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_LOCALACCESSINSTRUCTION_CTOR_OFFSET UNITYSDK_OFFSET(0x20FC2ED0)
 
 namespace System::Linq::Expressions::Interpreter
 {

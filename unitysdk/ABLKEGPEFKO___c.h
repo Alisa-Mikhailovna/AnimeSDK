@@ -5,23 +5,23 @@ namespace RPG::Client { class SubMissionData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define ABLKEGPEFKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB76A290)
-#define ABLKEGPEFKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB76A2D0)
-#define ABLKEGPEFKO___C__SETTRACKINGSUBMISSION_B__4_0_OFFSET UNITYSDK_OFFSET(0xB76A2E0)
+#define ABLKEGPEFKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBAB58F0)
+#define ABLKEGPEFKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB5930)
+#define ABLKEGPEFKO___C__SETTRACKINGSUBMISSION_B__4_0_OFFSET UNITYSDK_OFFSET(0xBAB5940)
 
-inline static constexpr unsigned int ABLKEGPEFKO___c_TypeDefinitionIndex = 82954;
+inline static constexpr unsigned int ABLKEGPEFKO___c_TypeDefinitionIndex = 84862;
 
 	class ABLKEGPEFKO___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39F60);
-		}
-
 		static ::System::Action_1<::RPG::Client::SubMissionData*>** StaticGet___9__4_0()
 		{
-			return (::System::Action_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39F68);
+			return (::System::Action_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1AD60);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1AD68);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int StoryLightCharacterGroup_StoryLightCharacterGroupType_TypeDefinitionIndex = 49385;
+	inline static constexpr unsigned int StoryLightCharacterGroup_StoryLightCharacterGroupType_TypeDefinitionIndex = 50245;
 
 	enum class StoryLightCharacterGroup_StoryLightCharacterGroupType : ::System::Int32
 	{

@@ -7,20 +7,20 @@ namespace RPG::GameCore { class BattleGridFightTeamTraitData; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Text; }
 
-#define IJIJMJNMIIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1743C2E0)
-#define IJIJMJNMIIN_NKPPGDENJAE_1_OFFSET UNITYSDK_OFFSET(0x1743BEA0)
-#define IJIJMJNMIIN_NKPPGDENJAE_2_OFFSET UNITYSDK_OFFSET(0x1743C160)
-#define IJIJMJNMIIN_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x1743BE10)
-#define IJIJMJNMIIN__ONBIND_OFFSET UNITYSDK_OFFSET(0x1743BC30)
+#define IJIJMJNMIIN_CTOR_OFFSET UNITYSDK_OFFSET(0xBE06A40)
+#define IJIJMJNMIIN_NKPPGDENJAE_1_OFFSET UNITYSDK_OFFSET(0xBE06600)
+#define IJIJMJNMIIN_NKPPGDENJAE_2_OFFSET UNITYSDK_OFFSET(0xBE068C0)
+#define IJIJMJNMIIN_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xBE06570)
+#define IJIJMJNMIIN__ONBIND_OFFSET UNITYSDK_OFFSET(0xBE06390)
 
-inline static constexpr unsigned int IJIJMJNMIIN_TypeDefinitionIndex = 74342;
+inline static constexpr unsigned int IJIJMJNMIIN_TypeDefinitionIndex = 75552;
 
 	class IJIJMJNMIIN : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Text* CJKKKGDDKHC; // 0x60
-		::UnityEngine::UI::Image* LEFBNCHKJIG; // 0x68
+		::UnityEngine::UI::Text* CJKKKGDDKHC; // 0x68
 		::RPG::Client::MonoUIColorSwitcher* MIALHNKKOED; // 0x70
+		::UnityEngine::UI::Image* LEFBNCHKJIG; // 0x78
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

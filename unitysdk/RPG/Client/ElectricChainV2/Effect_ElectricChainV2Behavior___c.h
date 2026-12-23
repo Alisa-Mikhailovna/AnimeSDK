@@ -5,25 +5,25 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ELECTRICCHAINV2_EFFECT_ELECTRICCHAINV2BEHAVIOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD748FE0)
-#define RPG_CLIENT_ELECTRICCHAINV2_EFFECT_ELECTRICCHAINV2BEHAVIOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD749020)
-#define RPG_CLIENT_ELECTRICCHAINV2_EFFECT_ELECTRICCHAINV2BEHAVIOR___C___INITIALIZESUBCHAINS_B__13_0_OFFSET UNITYSDK_OFFSET(0xD749030)
+#define RPG_CLIENT_ELECTRICCHAINV2_EFFECT_ELECTRICCHAINV2BEHAVIOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE0DFE70)
+#define RPG_CLIENT_ELECTRICCHAINV2_EFFECT_ELECTRICCHAINV2BEHAVIOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE0DFEB0)
+#define RPG_CLIENT_ELECTRICCHAINV2_EFFECT_ELECTRICCHAINV2BEHAVIOR___C___INITIALIZESUBCHAINS_B__13_0_OFFSET UNITYSDK_OFFSET(0xE0DFEC0)
 
 namespace RPG::Client::ElectricChainV2
 {
-	inline static constexpr unsigned int Effect_ElectricChainV2Behavior___c_TypeDefinitionIndex = 75709;
+	inline static constexpr unsigned int Effect_ElectricChainV2Behavior___c_TypeDefinitionIndex = 76940;
 
 	class Effect_ElectricChainV2Behavior___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("RPG.Client.ElectricChainV2", "<>c")->GetStaticField(0x3B5B0);
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("RPG.Client.ElectricChainV2", "<>c")->GetStaticField(0x47340);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.ElectricChainV2", "<>c")->GetStaticField(0x3B5B8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.ElectricChainV2", "<>c")->GetStaticField(0x47348);
 		}
 
 		static ::System::Void _cctor()

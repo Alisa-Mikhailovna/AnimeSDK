@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChimeraDuel
 {
-	inline static constexpr unsigned int ChimeraDuelLogLevel_TypeDefinitionIndex = 80294;
+	inline static constexpr unsigned int ChimeraDuelLogLevel_TypeDefinitionIndex = 81875;
 
 	enum class ChimeraDuelLogLevel : ::System::Int32
 	{

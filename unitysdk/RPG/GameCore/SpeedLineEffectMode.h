@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpeedLineEffectMode_TypeDefinitionIndex = 18376;
+	inline static constexpr unsigned int SpeedLineEffectMode_TypeDefinitionIndex = 18996;
 
 	enum class SpeedLineEffectMode : ::System::Int32
 	{

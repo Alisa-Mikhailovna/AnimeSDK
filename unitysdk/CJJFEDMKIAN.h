@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class DestroyUnstageCharacter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CJJFEDMKIAN_CTOR_OFFSET UNITYSDK_OFFSET(0xDB8C2B0)
-#define CJJFEDMKIAN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDB8C2C0)
-#define CJJFEDMKIAN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDB8C300)
-#define CJJFEDMKIAN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xDB8C530)
-#define CJJFEDMKIAN_TICK_OFFSET UNITYSDK_OFFSET(0xDB8C580)
+#define CJJFEDMKIAN_CTOR_OFFSET UNITYSDK_OFFSET(0xE58A340)
+#define CJJFEDMKIAN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE58A350)
+#define CJJFEDMKIAN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE58A390)
+#define CJJFEDMKIAN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xE58A5C0)
+#define CJJFEDMKIAN_TICK_OFFSET UNITYSDK_OFFSET(0xE58A610)
 
-inline static constexpr unsigned int CJJFEDMKIAN_TypeDefinitionIndex = 56175;
+inline static constexpr unsigned int CJJFEDMKIAN_TypeDefinitionIndex = 57304;
 
 	class CJJFEDMKIAN : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::DestroyUnstageCharacter* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::DestroyUnstageCharacter* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::DestroyUnstageCharacter* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::DestroyUnstageCharacter*))((::PBYTE)hIl2Cpp + CJJFEDMKIAN_CTOR_OFFSET))(this, a1, a2);

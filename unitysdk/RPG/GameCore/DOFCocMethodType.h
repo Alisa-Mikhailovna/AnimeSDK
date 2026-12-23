@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DOFCocMethodType_TypeDefinitionIndex = 16588;
+	inline static constexpr unsigned int DOFCocMethodType_TypeDefinitionIndex = 17022;
 
 	enum class DOFCocMethodType : ::System::Int32
 	{

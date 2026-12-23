@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchAvatarAssistant; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NAIHAFHMPKO_CTOR_OFFSET UNITYSDK_OFFSET(0xC321320)
-#define NAIHAFHMPKO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC321370)
+#define NAIHAFHMPKO_CTOR_OFFSET UNITYSDK_OFFSET(0xCABFE40)
+#define NAIHAFHMPKO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCABFE90)
 
-inline static constexpr unsigned int NAIHAFHMPKO_TypeDefinitionIndex = 60423;
+inline static constexpr unsigned int NAIHAFHMPKO_TypeDefinitionIndex = 61559;
 
 	class NAIHAFHMPKO
 	{

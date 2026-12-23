@@ -4,19 +4,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T> class Action_1; }
 
-#define DGHNGKJMLLL_ADD_ONFIRE_OFFSET UNITYSDK_OFFSET(0xF41C860)
-#define DGHNGKJMLLL_LIPLDNMOLHE_OFFSET UNITYSDK_OFFSET(0xF41CA50)
-#define DGHNGKJMLLL_PFGGLMDPPHB_OFFSET UNITYSDK_OFFSET(0xF41C9C0)
-#define DGHNGKJMLLL_REMOVE_ONFIRE_OFFSET UNITYSDK_OFFSET(0xF41C910)
+#define DGHNGKJMLLL_ADD_ONFIRE_OFFSET UNITYSDK_OFFSET(0x10362930)
+#define DGHNGKJMLLL_LIPLDNMOLHE_OFFSET UNITYSDK_OFFSET(0x10362B20)
+#define DGHNGKJMLLL_PFGGLMDPPHB_OFFSET UNITYSDK_OFFSET(0x10362A90)
+#define DGHNGKJMLLL_REMOVE_ONFIRE_OFFSET UNITYSDK_OFFSET(0x103629E0)
 
-inline static constexpr unsigned int DGHNGKJMLLL_TypeDefinitionIndex = 50037;
+inline static constexpr unsigned int DGHNGKJMLLL_TypeDefinitionIndex = 50901;
 
 	class DGHNGKJMLLL : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::NEGONDHAJFG>** StaticGet_OnFire()
 		{
-			return (::System::Action_1<::NEGONDHAJFG>**)UnitySDK::FromName("", "DGHNGKJMLLL")->GetStaticField(0x5C4E0);
+			return (::System::Action_1<::NEGONDHAJFG>**)UnitySDK::FromName("", "DGHNGKJMLLL")->GetStaticField(0x31BC0);
 		}
 
 		static ::System::Void add_OnFire(::System::Action_1<::NEGONDHAJFG>* a1)

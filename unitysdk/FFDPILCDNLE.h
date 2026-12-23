@@ -5,9 +5,9 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FFDPILCDNLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1664EB70)
+#define FFDPILCDNLE_CTOR_OFFSET UNITYSDK_OFFSET(0x17177E40)
 
-inline static constexpr unsigned int FFDPILCDNLE_TypeDefinitionIndex = 69731;
+inline static constexpr unsigned int FFDPILCDNLE_TypeDefinitionIndex = 70932;
 
 	class FFDPILCDNLE : public ::System::Object
 	{

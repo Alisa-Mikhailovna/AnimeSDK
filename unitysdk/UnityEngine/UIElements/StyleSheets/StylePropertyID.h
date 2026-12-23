@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements::StyleSheets
 {
-	inline static constexpr unsigned int StylePropertyID_TypeDefinitionIndex = 6024;
+	inline static constexpr unsigned int StylePropertyID_TypeDefinitionIndex = 6037;
 
 	enum class StylePropertyID : ::System::Int32
 	{

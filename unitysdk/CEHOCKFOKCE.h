@@ -4,22 +4,21 @@
 namespace RPG { template <typename T> class PoolHashSet_1; }
 namespace RPG::GameCore { class LevelTriggerInfo; }
 
-#define CEHOCKFOKCE_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DA5E6F0)
-#define CEHOCKFOKCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5E890)
-#define CEHOCKFOKCE_ONALLOC_OFFSET UNITYSDK_OFFSET(0x1DA5E760)
-#define CEHOCKFOKCE_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0x1DA5E7F0)
+#define CEHOCKFOKCE_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA31A90)
+#define CEHOCKFOKCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA31C20)
+#define CEHOCKFOKCE_ONALLOC_OFFSET UNITYSDK_OFFSET(0x1EA31B00)
+#define CEHOCKFOKCE_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0x1EA31B90)
 
-inline static constexpr unsigned int CEHOCKFOKCE_TypeDefinitionIndex = 44502;
+inline static constexpr unsigned int CEHOCKFOKCE_TypeDefinitionIndex = 45160;
 
 	class CEHOCKFOKCE : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::LevelTriggerInfo* NEKELDEHMEE; // 0x10
-		::RPG::PoolHashSet_1<::System::Int32>* CJEDAPMNOPA; // 0x18
-		::System::Boolean PENJBKKNLEA; // 0x20
-		::System::Boolean NOOJOFHAIAA; // 0x21
-		::System::Byte _padding0[0x2];
-		::System::Single CBFDCMECCEJ; // 0x24
+		::RPG::PoolHashSet_1<::System::Int32>* CJEDAPMNOPA; // 0x10
+		::RPG::GameCore::LevelTriggerInfo* NEKELDEHMEE; // 0x18
+		::System::Single CBFDCMECCEJ; // 0x20
+		::System::Boolean NOOJOFHAIAA; // 0x24
+		::System::Boolean PENJBKKNLEA; // 0x25
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CEHOCKFOKCE_CTOR_OFFSET))(this);

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_UNITYDEVICEPROFILES_ANDROIDTVUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CC14C20)
-#define INCONTROL_UNITYDEVICEPROFILES_ANDROIDTVUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CC13970)
+#define INCONTROL_UNITYDEVICEPROFILES_ANDROIDTVUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA306D0)
+#define INCONTROL_UNITYDEVICEPROFILES_ANDROIDTVUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1DA2F420)
 
 namespace InControl::UnityDeviceProfiles
 {
-	inline static constexpr unsigned int AndroidTVUnityProfile_TypeDefinitionIndex = 41913;
+	inline static constexpr unsigned int AndroidTVUnityProfile_TypeDefinitionIndex = 42571;
 
 	class AndroidTVUnityProfile : public ::InControl::InputDeviceProfile
 	{

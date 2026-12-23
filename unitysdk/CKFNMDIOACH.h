@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearFormationFaceDeltaRecord; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CKFNMDIOACH_CTOR_OFFSET UNITYSDK_OFFSET(0xE0943F0)
-#define CKFNMDIOACH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE094420)
+#define CKFNMDIOACH_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA2D80)
+#define CKFNMDIOACH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEAA2DB0)
 
-inline static constexpr unsigned int CKFNMDIOACH_TypeDefinitionIndex = 56093;
+inline static constexpr unsigned int CKFNMDIOACH_TypeDefinitionIndex = 57222;
 
 	class CKFNMDIOACH
 	{

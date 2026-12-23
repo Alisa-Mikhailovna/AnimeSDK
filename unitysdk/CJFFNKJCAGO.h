@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class JKDLIBFIHAB;
 
-#define CJFFNKJCAGO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCD0E0)
+#define CJFFNKJCAGO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38E60)
 
-inline static constexpr unsigned int CJFFNKJCAGO_TypeDefinitionIndex = 43929;
+inline static constexpr unsigned int CJFFNKJCAGO_TypeDefinitionIndex = 44587;
 
 	class CJFFNKJCAGO : public ::System::Object
 	{

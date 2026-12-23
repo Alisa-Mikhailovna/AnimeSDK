@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SpecialMappingInfoRow; }
 
-#define RPG_GAMECORE_SPECIALMAPPINGINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED10CA0)
-#define RPG_GAMECORE_SPECIALMAPPINGINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED10630)
+#define RPG_GAMECORE_SPECIALMAPPINGINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC586D0)
+#define RPG_GAMECORE_SPECIALMAPPINGINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC58060)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpecialMappingInfoRow_TypeDefinitionIndex = 12627;
+	inline static constexpr unsigned int SpecialMappingInfoRow_TypeDefinitionIndex = 12992;
 
 	class SpecialMappingInfoRow : public ::System::Object
 	{

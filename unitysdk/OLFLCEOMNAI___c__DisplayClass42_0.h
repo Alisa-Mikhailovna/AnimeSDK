@@ -5,10 +5,10 @@
 class HFCOGLIEHFB;
 namespace System { class String; }
 
-#define OLFLCEOMNAI___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC802850)
-#define OLFLCEOMNAI___C__DISPLAYCLASS42_0__GETASYNCOPERATION_B__0_OFFSET UNITYSDK_OFFSET(0xC803820)
+#define OLFLCEOMNAI___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCFFC930)
+#define OLFLCEOMNAI___C__DISPLAYCLASS42_0__GETASYNCOPERATION_B__0_OFFSET UNITYSDK_OFFSET(0xCFFD900)
 
-inline static constexpr unsigned int OLFLCEOMNAI___c__DisplayClass42_0_TypeDefinitionIndex = 85136;
+inline static constexpr unsigned int OLFLCEOMNAI___c__DisplayClass42_0_TypeDefinitionIndex = 88495;
 
 	class OLFLCEOMNAI___c__DisplayClass42_0 : public ::System::Object
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_CAMERASHAKETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF39D770)
-#define RPGTOOLS_TIMELINE_CAMERASHAKETRACK_ONCREATECLIP_OFFSET UNITYSDK_OFFSET(0xF39D670)
+#define RPGTOOLS_TIMELINE_CAMERASHAKETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD71920)
+#define RPGTOOLS_TIMELINE_CAMERASHAKETRACK_ONCREATECLIP_OFFSET UNITYSDK_OFFSET(0xFD71820)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CameraShakeTrack_TypeDefinitionIndex = 48842;
+	inline static constexpr unsigned int CameraShakeTrack_TypeDefinitionIndex = 49691;
 
 	class CameraShakeTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

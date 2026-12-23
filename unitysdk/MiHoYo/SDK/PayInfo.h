@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PayInfo_TypeDefinitionIndex = 7598;
+	inline static constexpr unsigned int PayInfo_TypeDefinitionIndex = 7613;
 
 	class PayInfo : public ::System::Object
 	{

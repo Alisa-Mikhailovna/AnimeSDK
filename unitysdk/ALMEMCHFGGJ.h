@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCurrentRogueShopHasStage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ALMEMCHFGGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x163DFA10)
-#define ALMEMCHFGGJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x163DFA40)
+#define ALMEMCHFGGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17089190)
+#define ALMEMCHFGGJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170891C0)
 
-inline static constexpr unsigned int ALMEMCHFGGJ_TypeDefinitionIndex = 54303;
+inline static constexpr unsigned int ALMEMCHFGGJ_TypeDefinitionIndex = 55432;
 
 	class ALMEMCHFGGJ
 	{

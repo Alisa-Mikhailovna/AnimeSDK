@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierDispelFilterType_TypeDefinitionIndex = 25157;
+	inline static constexpr unsigned int ModifierDispelFilterType_TypeDefinitionIndex = 25814;
 
 	enum class ModifierDispelFilterType : ::System::Int32
 	{

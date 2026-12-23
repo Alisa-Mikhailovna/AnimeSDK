@@ -7,13 +7,13 @@ namespace RPG::Client { class RoadRashGameAbilityValueModifer; }
 namespace RPG::Client { class RoadRashGameModifier_SpeedBoost; }
 namespace System { class String; }
 
-#define RPG_CLIENT_ROADRASHGAMEMODIFIER_SPEEDBOOST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5427F0)
-#define RPG_CLIENT_ROADRASHGAMEMODIFIER_SPEEDBOOST_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E542800)
-#define RPG_CLIENT_ROADRASHGAMEMODIFIER_SPEEDBOOST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5427B0)
+#define RPG_CLIENT_ROADRASHGAMEMODIFIER_SPEEDBOOST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DD090)
+#define RPG_CLIENT_ROADRASHGAMEMODIFIER_SPEEDBOOST_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F3DD0A0)
+#define RPG_CLIENT_ROADRASHGAMEMODIFIER_SPEEDBOOST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3DD050)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RoadRashGameModifier_SpeedBoost_TypeDefinitionIndex = 10320;
+	inline static constexpr unsigned int RoadRashGameModifier_SpeedBoost_TypeDefinitionIndex = 10611;
 
 	class RoadRashGameModifier_SpeedBoost : public ::RPG::GameCore::BaseLittleGameAbilityTaskConfig
 	{

@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_WEBRESOURCES_RESPONSEPREAMBLE_CTOR_OFFSET UNITYSDK_OFFSET(0x2091F590)
+#define ZENFULCRUM_EMBEDDEDBROWSER_WEBRESOURCES_RESPONSEPREAMBLE_CTOR_OFFSET UNITYSDK_OFFSET(0x218160E0)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int WebResources_ResponsePreamble_TypeDefinitionIndex = 40502;
+	inline static constexpr unsigned int WebResources_ResponsePreamble_TypeDefinitionIndex = 41161;
 
 	class WebResources_ResponsePreamble : public ::System::Object
 	{

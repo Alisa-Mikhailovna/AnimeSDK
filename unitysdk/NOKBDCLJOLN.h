@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int NOKBDCLJOLN_TypeDefinitionIndex = 80885;
+inline static constexpr unsigned int NOKBDCLJOLN_TypeDefinitionIndex = 82466;
 
 	class NOKBDCLJOLN : public ::System::Object
 	{

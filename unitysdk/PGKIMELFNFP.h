@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerUINotifyWithTarget; }
 
-#define PGKIMELFNFP_CTOR_OFFSET UNITYSDK_OFFSET(0xCB0D8B0)
-#define PGKIMELFNFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB0D8E0)
+#define PGKIMELFNFP_CTOR_OFFSET UNITYSDK_OFFSET(0xD3617C0)
+#define PGKIMELFNFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3617F0)
 
-inline static constexpr unsigned int PGKIMELFNFP_TypeDefinitionIndex = 57699;
+inline static constexpr unsigned int PGKIMELFNFP_TypeDefinitionIndex = 58830;
 
 	class PGKIMELFNFP
 	{

@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_MATTEXITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xDFCEB70)
+#define RPG_CLIENT_MATTEXITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE98FF60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatTexItem_TypeDefinitionIndex = 72102;
+	inline static constexpr unsigned int MatTexItem_TypeDefinitionIndex = 73315;
 
 	class MatTexItem : public ::System::Object
 	{

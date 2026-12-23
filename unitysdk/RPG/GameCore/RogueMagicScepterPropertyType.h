@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicScepterPropertyType_TypeDefinitionIndex = 10630;
+	inline static constexpr unsigned int RogueMagicScepterPropertyType_TypeDefinitionIndex = 10921;
 
 	enum class RogueMagicScepterPropertyType : ::System::Int32
 	{

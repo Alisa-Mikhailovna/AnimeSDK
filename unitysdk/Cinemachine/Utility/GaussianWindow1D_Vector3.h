@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CINEMACHINE_UTILITY_GAUSSIANWINDOW1D_VECTOR3_COMPUTE_OFFSET UNITYSDK_OFFSET(0x174F5AF0)
-#define CINEMACHINE_UTILITY_GAUSSIANWINDOW1D_VECTOR3_CTOR_OFFSET UNITYSDK_OFFSET(0x174F5AA0)
+#define CINEMACHINE_UTILITY_GAUSSIANWINDOW1D_VECTOR3_COMPUTE_OFFSET UNITYSDK_OFFSET(0x17DEFB10)
+#define CINEMACHINE_UTILITY_GAUSSIANWINDOW1D_VECTOR3_CTOR_OFFSET UNITYSDK_OFFSET(0x17DEFAC0)
 
 namespace Cinemachine::Utility
 {
-	inline static constexpr unsigned int GaussianWindow1D_Vector3_TypeDefinitionIndex = 40818;
+	inline static constexpr unsigned int GaussianWindow1D_Vector3_TypeDefinitionIndex = 41477;
 
 	class GaussianWindow1D_Vector3
 	{

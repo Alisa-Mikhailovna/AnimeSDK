@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingStageWaveType_TypeDefinitionIndex = 11095;
+	inline static constexpr unsigned int ChenLingStageWaveType_TypeDefinitionIndex = 11427;
 
 	enum class ChenLingStageWaveType : ::System::Int32
 	{

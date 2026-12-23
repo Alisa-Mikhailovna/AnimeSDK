@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UI_SLIDER_SLIDEREVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x207FE4B0)
+#define UNITYENGINE_UI_SLIDER_SLIDEREVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x216F5210)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Slider_SliderEvent_TypeDefinitionIndex = 6856;
+	inline static constexpr unsigned int Slider_SliderEvent_TypeDefinitionIndex = 6869;
 
 	class Slider_SliderEvent
 	{

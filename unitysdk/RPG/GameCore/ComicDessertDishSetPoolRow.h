@@ -4,21 +4,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComicDessertDishSetPoolRow; }
 
-#define RPG_GAMECORE_COMICDESSERTDISHSETPOOLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DBD60)
-#define RPG_GAMECORE_COMICDESSERTDISHSETPOOLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7DBB70)
+#define RPG_GAMECORE_COMICDESSERTDISHSETPOOLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69B810)
+#define RPG_GAMECORE_COMICDESSERTDISHSETPOOLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F69B620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertDishSetPoolRow_TypeDefinitionIndex = 11231;
+	inline static constexpr unsigned int ComicDessertDishSetPoolRow_TypeDefinitionIndex = 11563;
 
 	class ComicDessertDishSetPoolRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Complexity; // 0x10
-		::System::UInt32 ID; // 0x14
-		::System::UInt32 CostAdjustment; // 0x18
-		::System::UInt32 DishSetID; // 0x1C
-		::System::UInt32 DishSetWeight; // 0x20
+		::System::UInt32 DishSetWeight; // 0x10
+		::System::UInt32 CostAdjustment; // 0x14
+		::System::UInt32 Complexity; // 0x18
+		::System::UInt32 ID; // 0x1C
+		::System::UInt32 DishSetID; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_COMICDESSERTDISHSETPOOLROW_CTOR_OFFSET))(this);

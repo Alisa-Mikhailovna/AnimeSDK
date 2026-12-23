@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildTreasureType_TypeDefinitionIndex = 25093;
+	inline static constexpr unsigned int EvolveBuildTreasureType_TypeDefinitionIndex = 25749;
 
 	enum class EvolveBuildTreasureType : ::System::Int32
 	{

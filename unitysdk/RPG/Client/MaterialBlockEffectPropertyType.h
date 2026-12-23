@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialBlockEffectPropertyType_TypeDefinitionIndex = 72629;
+	inline static constexpr unsigned int MaterialBlockEffectPropertyType_TypeDefinitionIndex = 73844;
 
 	enum class MaterialBlockEffectPropertyType : ::System::Int32
 	{

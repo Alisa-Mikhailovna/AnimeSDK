@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPTerrainPalette_GroupInfoData_TypeDefinitionIndex = 38654;
+	inline static constexpr unsigned int CRPTerrainPalette_GroupInfoData_TypeDefinitionIndex = 39314;
 
 	struct alignas(4) CRPTerrainPalette_GroupInfoData
 	{

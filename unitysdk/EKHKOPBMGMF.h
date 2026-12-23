@@ -5,9 +5,9 @@ class GKDAANCFPGO;
 class PAPOPANPGIJ;
 namespace RPG::GameCore { class StateTreeStateConfig; }
 
-#define EKHKOPBMGMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D784700)
+#define EKHKOPBMGMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C7770)
 
-inline static constexpr unsigned int EKHKOPBMGMF_TypeDefinitionIndex = 37897;
+inline static constexpr unsigned int EKHKOPBMGMF_TypeDefinitionIndex = 38557;
 
 	class EKHKOPBMGMF : public ::GKDAANCFPGO
 	{

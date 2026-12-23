@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SurfaceType_TypeDefinitionIndex = 10818;
+	inline static constexpr unsigned int SurfaceType_TypeDefinitionIndex = 11109;
 
 	enum class SurfaceType : ::System::Int32
 	{

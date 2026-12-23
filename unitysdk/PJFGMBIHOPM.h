@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByMonsterCharmAvailable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PJFGMBIHOPM_CTOR_OFFSET UNITYSDK_OFFSET(0xCBAC370)
-#define PJFGMBIHOPM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBAC3A0)
+#define PJFGMBIHOPM_CTOR_OFFSET UNITYSDK_OFFSET(0xD3C9810)
+#define PJFGMBIHOPM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD3C9840)
 
-inline static constexpr unsigned int PJFGMBIHOPM_TypeDefinitionIndex = 56122;
+inline static constexpr unsigned int PJFGMBIHOPM_TypeDefinitionIndex = 57251;
 
 	class PJFGMBIHOPM
 	{

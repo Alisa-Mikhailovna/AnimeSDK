@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BoolVariableConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BOOLVARIABLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E685B50)
-#define RPG_GAMECORE_BOOLVARIABLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6859F0)
+#define RPG_GAMECORE_BOOLVARIABLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5345E0)
+#define RPG_GAMECORE_BOOLVARIABLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F534480)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BoolVariableConfig_TypeDefinitionIndex = 15648;
+	inline static constexpr unsigned int BoolVariableConfig_TypeDefinitionIndex = 16018;
 
 	class BoolVariableConfig : public ::RPG::GameCore::JsonConfig
 	{

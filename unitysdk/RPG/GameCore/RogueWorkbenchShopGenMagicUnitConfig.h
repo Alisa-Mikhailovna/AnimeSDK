@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueWorkbenchShopGenMagicUnitConfig; }
 
-#define RPG_GAMECORE_ROGUEWORKBENCHSHOPGENMAGICUNITCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC58A20)
-#define RPG_GAMECORE_ROGUEWORKBENCHSHOPGENMAGICUNITCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC589E0)
+#define RPG_GAMECORE_ROGUEWORKBENCHSHOPGENMAGICUNITCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFFB80)
+#define RPG_GAMECORE_ROGUEWORKBENCHSHOPGENMAGICUNITCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAFFB40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueWorkbenchShopGenMagicUnitConfig_TypeDefinitionIndex = 18195;
+	inline static constexpr unsigned int RogueWorkbenchShopGenMagicUnitConfig_TypeDefinitionIndex = 18815;
 
 	class RogueWorkbenchShopGenMagicUnitConfig : public ::RPG::GameCore::JsonConfig
 	{

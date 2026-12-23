@@ -4,10 +4,10 @@
 class FKMBGNOKAFF;
 namespace RPG::GameCore { class FreeStyleAnimGroupEventConfig; }
 
-#define ELIICJFAPLL___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1646B4B0)
-#define ELIICJFAPLL___C__DISPLAYCLASS9_0__GENERATECLIPGROUPEVENTS_B__0_OFFSET UNITYSDK_OFFSET(0x1646B500)
+#define ELIICJFAPLL___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16F2EEF0)
+#define ELIICJFAPLL___C__DISPLAYCLASS9_0__GENERATECLIPGROUPEVENTS_B__0_OFFSET UNITYSDK_OFFSET(0x16F2EF40)
 
-inline static constexpr unsigned int ELIICJFAPLL___c__DisplayClass9_0_TypeDefinitionIndex = 58492;
+inline static constexpr unsigned int ELIICJFAPLL___c__DisplayClass9_0_TypeDefinitionIndex = 59623;
 
 	class ELIICJFAPLL___c__DisplayClass9_0 : public ::System::Object
 	{

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetShuffle; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NLNFHPIOCHF_CTOR_OFFSET UNITYSDK_OFFSET(0xC53BA20)
-#define NLNFHPIOCHF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC55E0D0)
+#define NLNFHPIOCHF_CTOR_OFFSET UNITYSDK_OFFSET(0xCCED7F0)
+#define NLNFHPIOCHF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCD123B0)
 
-inline static constexpr unsigned int NLNFHPIOCHF_TypeDefinitionIndex = 60482;
+inline static constexpr unsigned int NLNFHPIOCHF_TypeDefinitionIndex = 61618;
 
 	class NLNFHPIOCHF
 	{

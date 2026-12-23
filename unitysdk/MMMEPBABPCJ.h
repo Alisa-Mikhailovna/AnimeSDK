@@ -3,21 +3,21 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/ConsoleVariableBoolProperty.h"
 
-#define MMMEPBABPCJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xC2952A0)
+#define MMMEPBABPCJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xCA2A620)
 
-inline static constexpr unsigned int MMMEPBABPCJ_TypeDefinitionIndex = 51106;
+inline static constexpr unsigned int MMMEPBABPCJ_TypeDefinitionIndex = 52185;
 
 	class MMMEPBABPCJ : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::ConsoleVariableBoolProperty* StaticGet_LHGHGMBIIFO()
 		{
-			return (::UnityEngine::ConsoleVariableBoolProperty*)UnitySDK::FromName("", "MMMEPBABPCJ")->GetStaticField(0xA500);
+			return (::UnityEngine::ConsoleVariableBoolProperty*)UnitySDK::FromName("", "MMMEPBABPCJ")->GetStaticField(0xAD90);
 		}
 
 		static ::UnityEngine::ConsoleVariableBoolProperty* StaticGet_FNHMMANMDHK()
 		{
-			return (::UnityEngine::ConsoleVariableBoolProperty*)UnitySDK::FromName("", "MMMEPBABPCJ")->GetStaticField(0xA510);
+			return (::UnityEngine::ConsoleVariableBoolProperty*)UnitySDK::FromName("", "MMMEPBABPCJ")->GetStaticField(0xADA0);
 		}
 
 		static ::System::Void _cctor()

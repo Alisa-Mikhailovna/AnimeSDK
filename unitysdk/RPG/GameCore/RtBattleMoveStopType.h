@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleMoveStopType_TypeDefinitionIndex = 25281;
+	inline static constexpr unsigned int RtBattleMoveStopType_TypeDefinitionIndex = 25938;
 
 	enum class RtBattleMoveStopType : ::System::Int32
 	{

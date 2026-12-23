@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/UI3DCameraStateBase.h"
 
-#define RPG_GAMECORE_UI3DCAMERASTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xF32D650)
+#define RPG_GAMECORE_UI3DCAMERASTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xFCF53B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UI3DCameraState_TypeDefinitionIndex = 58768;
+	inline static constexpr unsigned int UI3DCameraState_TypeDefinitionIndex = 59899;
 
 	class UI3DCameraState : public ::RPG::GameCore::UI3DCameraStateBase
 	{

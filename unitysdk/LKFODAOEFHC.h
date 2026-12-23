@@ -4,30 +4,29 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define LKFODAOEFHC_CLEAR_OFFSET UNITYSDK_OFFSET(0xBFD0B90)
-#define LKFODAOEFHC_CTOR_OFFSET UNITYSDK_OFFSET(0xBFD0C10)
-#define LKFODAOEFHC_GET_ISPROPAGATEATTACK_OFFSET UNITYSDK_OFFSET(0xBFD0B70)
-#define LKFODAOEFHC_GET_LOCKDAMAGEZERO_OFFSET UNITYSDK_OFFSET(0xBFD0B50)
-#define LKFODAOEFHC_SET_ISPROPAGATEATTACK_OFFSET UNITYSDK_OFFSET(0xBFD0B80)
-#define LKFODAOEFHC_SET_LOCKDAMAGEZERO_OFFSET UNITYSDK_OFFSET(0xBFD0B60)
+#define LKFODAOEFHC_CLEAR_OFFSET UNITYSDK_OFFSET(0xC734220)
+#define LKFODAOEFHC_CTOR_OFFSET UNITYSDK_OFFSET(0xC7342A0)
+#define LKFODAOEFHC_GET_ISPROPAGATEATTACK_OFFSET UNITYSDK_OFFSET(0xC734200)
+#define LKFODAOEFHC_GET_LOCKDAMAGEZERO_OFFSET UNITYSDK_OFFSET(0xC7341E0)
+#define LKFODAOEFHC_SET_ISPROPAGATEATTACK_OFFSET UNITYSDK_OFFSET(0xC734210)
+#define LKFODAOEFHC_SET_LOCKDAMAGEZERO_OFFSET UNITYSDK_OFFSET(0xC7341F0)
 
-inline static constexpr unsigned int LKFODAOEFHC_TypeDefinitionIndex = 56153;
+inline static constexpr unsigned int LKFODAOEFHC_TypeDefinitionIndex = 57282;
 
 	class LKFODAOEFHC : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* OBGGPEHLPBG; // 0x10
-		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x18
-		::RPG::GameCore::GameEntity* GNOCBLOMLAC; // 0x20
-		::System::Boolean KFHFGGIGAKK; // 0x28
-		::System::Boolean LBAFIMAMNPL; // 0x29
-		::System::Boolean _IsPropagateAttack_k__BackingField; // 0x2A
-		::System::Boolean GNIKNANDLNH; // 0x2B
-		::System::Boolean _LockDamageZero_k__BackingField; // 0x2C
-		::System::Boolean BPKFCCGIEPH; // 0x2D
-		::System::Byte _padding0[0x2];
+		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x10
+		::RPG::GameCore::GameEntity* GNOCBLOMLAC; // 0x18
+		::RPG::GameCore::GameEntity* OBGGPEHLPBG; // 0x20
+		::RPG::GameCore::FixPoint GBCIHEMICFM; // 0x28
 		::RPG::GameCore::FixPoint HDKGKHCCEGI; // 0x30
-		::RPG::GameCore::FixPoint GBCIHEMICFM; // 0x38
+		::System::Boolean _IsPropagateAttack_k__BackingField; // 0x38
+		::System::Boolean LBAFIMAMNPL; // 0x39
+		::System::Boolean _LockDamageZero_k__BackingField; // 0x3A
+		::System::Boolean GNIKNANDLNH; // 0x3B
+		::System::Boolean BPKFCCGIEPH; // 0x3C
+		::System::Boolean KFHFGGIGAKK; // 0x3D
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LKFODAOEFHC_CTOR_OFFSET))(this);

@@ -8,12 +8,12 @@ namespace RPG::GameCore { class ElfBuff; }
 namespace RPG::GameCore { class ElfPropertyModifier; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELFBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E872040)
-#define RPG_GAMECORE_ELFBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E871DB0)
+#define RPG_GAMECORE_ELFBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F706EC0)
+#define RPG_GAMECORE_ELFBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F706C30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfBuff_TypeDefinitionIndex = 18645;
+	inline static constexpr unsigned int ElfBuff_TypeDefinitionIndex = 19265;
 
 	class ElfBuff : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LockFov; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EONGANALJKG_CTOR_OFFSET UNITYSDK_OFFSET(0x164DADF0)
-#define EONGANALJKG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164DAE20)
+#define EONGANALJKG_CTOR_OFFSET UNITYSDK_OFFSET(0x16FAB3D0)
+#define EONGANALJKG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16FAB400)
 
-inline static constexpr unsigned int EONGANALJKG_TypeDefinitionIndex = 54145;
+inline static constexpr unsigned int EONGANALJKG_TypeDefinitionIndex = 55274;
 
 	class EONGANALJKG
 	{

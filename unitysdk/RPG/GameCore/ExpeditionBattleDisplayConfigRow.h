@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ExpeditionBattleDisplayConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EXPEDITIONBATTLEDISPLAYCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E89B1F0)
-#define RPG_GAMECORE_EXPEDITIONBATTLEDISPLAYCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E89AED0)
+#define RPG_GAMECORE_EXPEDITIONBATTLEDISPLAYCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F72FFE0)
+#define RPG_GAMECORE_EXPEDITIONBATTLEDISPLAYCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F72FCC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionBattleDisplayConfigRow_TypeDefinitionIndex = 11505;
+	inline static constexpr unsigned int ExpeditionBattleDisplayConfigRow_TypeDefinitionIndex = 11868;
 
 	class ExpeditionBattleDisplayConfigRow : public ::System::Object
 	{
@@ -20,9 +20,9 @@ namespace RPG::GameCore
 		::System::String* BattleEmojiPath; // 0x18
 		::System::UInt32 AvatarID; // 0x20
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID VictoryTalk; // 0x28
+		::RPG::Client::TextID StartTalk; // 0x28
 		::RPG::Client::TextID CommonTalk; // 0x38
-		::RPG::Client::TextID StartTalk; // 0x48
+		::RPG::Client::TextID VictoryTalk; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_EXPEDITIONBATTLEDISPLAYCONFIGROW_CTOR_OFFSET))(this);

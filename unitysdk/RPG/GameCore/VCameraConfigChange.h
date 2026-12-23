@@ -8,13 +8,13 @@ namespace RPG::GameCore { class VCameraConfig; }
 namespace RPG::GameCore { class VCameraConfigChange; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_VCAMERACONFIGCHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE90630)
-#define RPG_GAMECORE_VCAMERACONFIGCHANGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE90640)
-#define RPG_GAMECORE_VCAMERACONFIGCHANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE904E0)
+#define RPG_GAMECORE_VCAMERACONFIGCHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD3A640)
+#define RPG_GAMECORE_VCAMERACONFIGCHANGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD3A650)
+#define RPG_GAMECORE_VCAMERACONFIGCHANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD3A4F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraConfigChange_TypeDefinitionIndex = 24182;
+	inline static constexpr unsigned int VCameraConfigChange_TypeDefinitionIndex = 24832;
 
 	class VCameraConfigChange : public ::RPG::GameCore::TaskConfig
 	{

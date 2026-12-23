@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LMFOOOLDECA;
 
-#define DNMDEIEANLA_CTOR_OFFSET UNITYSDK_OFFSET(0x12DD1D60)
-#define DNMDEIEANLA_EXECUTE_OFFSET UNITYSDK_OFFSET(0x12DD1D70)
+#define DNMDEIEANLA_CTOR_OFFSET UNITYSDK_OFFSET(0x13E872A0)
+#define DNMDEIEANLA_EXECUTE_OFFSET UNITYSDK_OFFSET(0x13E872B0)
 
-inline static constexpr unsigned int DNMDEIEANLA_TypeDefinitionIndex = 80687;
+inline static constexpr unsigned int DNMDEIEANLA_TypeDefinitionIndex = 82268;
 
 	class DNMDEIEANLA : public ::System::Object
 	{

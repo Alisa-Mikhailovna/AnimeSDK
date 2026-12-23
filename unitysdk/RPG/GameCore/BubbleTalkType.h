@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BubbleTalkType_TypeDefinitionIndex = 24963;
+	inline static constexpr unsigned int BubbleTalkType_TypeDefinitionIndex = 25618;
 
 	enum class BubbleTalkType : ::System::Int32
 	{

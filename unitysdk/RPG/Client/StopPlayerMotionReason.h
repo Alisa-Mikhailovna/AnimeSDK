@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StopPlayerMotionReason_TypeDefinitionIndex = 62288;
+	inline static constexpr unsigned int StopPlayerMotionReason_TypeDefinitionIndex = 63449;
 
 	enum class StopPlayerMotionReason : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_EnchantTargetDistanceType_TypeDefinitionIndex = 24925;
+	inline static constexpr unsigned int ST_EnchantTargetDistanceType_TypeDefinitionIndex = 25579;
 
 	enum class ST_EnchantTargetDistanceType : ::System::Int32
 	{

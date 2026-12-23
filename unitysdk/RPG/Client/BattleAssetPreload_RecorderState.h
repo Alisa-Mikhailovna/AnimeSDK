@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleAssetPreload_RecorderState_TypeDefinitionIndex = 60937;
+	inline static constexpr unsigned int BattleAssetPreload_RecorderState_TypeDefinitionIndex = 62074;
 
 	enum class BattleAssetPreload_RecorderState : ::System::Int32
 	{

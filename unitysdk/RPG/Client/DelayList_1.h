@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DelayList_1_TypeDefinitionIndex = 60893;
+	inline static constexpr unsigned int DelayList_1_TypeDefinitionIndex = 62030;
 
 	template <typename T>
 	class DelayList_1 : public ::System::Object

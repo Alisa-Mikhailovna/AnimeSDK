@@ -6,23 +6,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwordTrainingPowerRankConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SWORDTRAININGPOWERRANKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFBA50)
-#define RPG_GAMECORE_SWORDTRAININGPOWERRANKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDFB6A0)
+#define RPG_GAMECORE_SWORDTRAININGPOWERRANKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA56B0)
+#define RPG_GAMECORE_SWORDTRAININGPOWERRANKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCA5300)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingPowerRankConfigRow_TypeDefinitionIndex = 12502;
+	inline static constexpr unsigned int SwordTrainingPowerRankConfigRow_TypeDefinitionIndex = 12867;
 
 	class SwordTrainingPowerRankConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* RankIcon; // 0x10
-		::System::UInt32 RankGroupID; // 0x18
-		::System::UInt32 PowerRequire; // 0x1C
-		::RPG::Client::TextID RankProgressName; // 0x20
-		::RPG::Client::TextID RankGroupName; // 0x30
+		::System::UInt32 UnlockID; // 0x18
+		::System::UInt32 RankGroupID; // 0x1C
+		::RPG::Client::TextID RankGroupName; // 0x20
+		::RPG::Client::TextID RankProgressName; // 0x30
 		::RPG::Client::TextID RankSubName; // 0x40
-		::System::UInt32 UnlockID; // 0x50
+		::System::UInt32 PowerRequire; // 0x50
 		::System::UInt32 RankID; // 0x54
 		::System::Void _ctor()
 		{

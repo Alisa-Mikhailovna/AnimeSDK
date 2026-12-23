@@ -3,10 +3,10 @@
 class NMFDMKMIDKB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKMLIDEHDIM_CTOR_OFFSET UNITYSDK_OFFSET(0xBD1F1E0)
-#define KKMLIDEHDIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD1F210)
+#define KKMLIDEHDIM_CTOR_OFFSET UNITYSDK_OFFSET(0xC41FF20)
+#define KKMLIDEHDIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC41FF50)
 
-inline static constexpr unsigned int KKMLIDEHDIM_TypeDefinitionIndex = 56190;
+inline static constexpr unsigned int KKMLIDEHDIM_TypeDefinitionIndex = 57319;
 
 	class KKMLIDEHDIM
 	{

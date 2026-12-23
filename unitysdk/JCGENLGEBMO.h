@@ -4,11 +4,11 @@ namespace RPG::GameCore { class RogueTournCollectionLoadedPostProcess; }
 namespace RPG::GameCore { class TaskContext; }
 namespace UnityEngine { class GameObject; }
 
-#define JCGENLGEBMO_CTOR_OFFSET UNITYSDK_OFFSET(0xB8CC960)
-#define JCGENLGEBMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8CC990)
-#define JCGENLGEBMO_PEEIPEHPOII_OFFSET UNITYSDK_OFFSET(0xB8CCA80)
+#define JCGENLGEBMO_CTOR_OFFSET UNITYSDK_OFFSET(0xBFA9E10)
+#define JCGENLGEBMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFA9E40)
+#define JCGENLGEBMO_PEEIPEHPOII_OFFSET UNITYSDK_OFFSET(0xBFA9F30)
 
-inline static constexpr unsigned int JCGENLGEBMO_TypeDefinitionIndex = 59731;
+inline static constexpr unsigned int JCGENLGEBMO_TypeDefinitionIndex = 60865;
 
 	class JCGENLGEBMO
 	{

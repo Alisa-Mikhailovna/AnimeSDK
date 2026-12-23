@@ -4,23 +4,23 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 
-#define BHKGNNLLPHD_CTOR_OFFSET UNITYSDK_OFFSET(0xBB46E00)
-#define BHKGNNLLPHD_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xBB46BD0)
-#define BHKGNNLLPHD_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xBB46C10)
-#define BHKGNNLLPHD_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xBB468A0)
-#define BHKGNNLLPHD_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xBB468B0)
+#define BHKGNNLLPHD_CTOR_OFFSET UNITYSDK_OFFSET(0xC537EC0)
+#define BHKGNNLLPHD_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC537C90)
+#define BHKGNNLLPHD_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC537CD0)
+#define BHKGNNLLPHD_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC537960)
+#define BHKGNNLLPHD_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xC537970)
 
-inline static constexpr unsigned int BHKGNNLLPHD_TypeDefinitionIndex = 57359;
+inline static constexpr unsigned int BHKGNNLLPHD_TypeDefinitionIndex = 58489;
 
 	class BHKGNNLLPHD : public ::DBGDNLLDPFI
 	{
 	public:
-		::System::UInt32 BNCODJLHDMN; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::GameCore::FixPoint KHBBNDBJAFK; // 0x18
+		::RPG::GameCore::FixPoint IFLBAAABKAI; // 0x10
+		::System::UInt32 BNCODJLHDMN; // 0x18
+		::System::UInt32 AIMGACMOMDD; // 0x1C
 		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x20
-		::System::UInt32 AIMGACMOMDD; // 0x24
-		::RPG::GameCore::FixPoint IFLBAAABKAI; // 0x28
+		::System::Byte _padding0[0x4];
+		::RPG::GameCore::FixPoint KHBBNDBJAFK; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BHKGNNLLPHD_CTOR_OFFSET))(this);

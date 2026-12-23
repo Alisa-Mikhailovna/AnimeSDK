@@ -4,10 +4,10 @@
 namespace RPG::Client { class MusicRhythmGroup; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define INEKEGFOFFE_CTOR_OFFSET UNITYSDK_OFFSET(0xB818E80)
-#define INEKEGFOFFE_HONPOEGJHFN_OFFSET UNITYSDK_OFFSET(0xB818880)
+#define INEKEGFOFFE_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA1A00)
+#define INEKEGFOFFE_HONPOEGJHFN_OFFSET UNITYSDK_OFFSET(0xBEA1400)
 
-inline static constexpr unsigned int INEKEGFOFFE_TypeDefinitionIndex = 63213;
+inline static constexpr unsigned int INEKEGFOFFE_TypeDefinitionIndex = 64391;
 
 	class INEKEGFOFFE : public ::System::Object
 	{

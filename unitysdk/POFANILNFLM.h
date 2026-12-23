@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CKFDNGOHNPC.h"
 
-#define POFANILNFLM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCB30)
-#define POFANILNFLM_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1DBBCB40)
+#define POFANILNFLM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA16D50)
+#define POFANILNFLM_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1EA16D60)
 
-inline static constexpr unsigned int POFANILNFLM_TypeDefinitionIndex = 43180;
+inline static constexpr unsigned int POFANILNFLM_TypeDefinitionIndex = 43828;
 
 	class POFANILNFLM : public ::CKFDNGOHNPC
 	{

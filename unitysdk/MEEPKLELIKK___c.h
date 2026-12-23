@@ -4,18 +4,18 @@
 class MEEPKLELIKK;
 namespace System { class Object; }
 
-#define MEEPKLELIKK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD55720)
-#define MEEPKLELIKK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD55760)
-#define MEEPKLELIKK___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FD55770)
+#define MEEPKLELIKK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C367A0)
+#define MEEPKLELIKK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C367E0)
+#define MEEPKLELIKK___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20C367F0)
 
-inline static constexpr unsigned int MEEPKLELIKK___c_TypeDefinitionIndex = 35875;
+inline static constexpr unsigned int MEEPKLELIKK___c_TypeDefinitionIndex = 36633;
 
 	class MEEPKLELIKK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51590);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2FB70);
 		}
 
 		static ::System::Void _cctor()

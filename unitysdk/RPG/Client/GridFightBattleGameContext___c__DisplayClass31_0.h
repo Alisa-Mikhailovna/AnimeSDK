@@ -1,27 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-namespace RPG::Client { class GridFightRole; }
+namespace RPG::Client { class GridFightGridMember; }
 
-#define RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDA6F0D0)
-#define RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS31_0__GETROLEBYUID_B__0_OFFSET UNITYSDK_OFFSET(0xDA71340)
+#define RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE3FA0B0)
+#define RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS31_0__GETMEMBERSBYTRAITID_B__0_OFFSET UNITYSDK_OFFSET(0xE3FE1E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBattleGameContext___c__DisplayClass31_0_TypeDefinitionIndex = 65850;
+	inline static constexpr unsigned int GridFightBattleGameContext___c__DisplayClass31_0_TypeDefinitionIndex = 67036;
 
 	class GridFightBattleGameContext___c__DisplayClass31_0 : public ::System::Object
 	{
 	public:
-		::System::UInt32 uid; // 0x10
+		::System::UInt32 traitID; // 0x10
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS31_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _GetRoleByUID_b__0(::RPG::Client::GridFightRole* a1)
+		::System::Boolean _GetMembersByTraitID_b__0(::RPG::Client::GridFightGridMember* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::GridFightRole*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS31_0__GETROLEBYUID_B__0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::GridFightGridMember*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS31_0__GETMEMBERSBYTRAITID_B__0_OFFSET))(this, a1);
 		}
 
 	};

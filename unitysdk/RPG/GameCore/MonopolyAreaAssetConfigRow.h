@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyAreaAssetConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MONOPOLYAREAASSETCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB63F0)
-#define RPG_GAMECORE_MONOPOLYAREAASSETCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAB61D0)
+#define RPG_GAMECORE_MONOPOLYAREAASSETCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9609A0)
+#define RPG_GAMECORE_MONOPOLYAREAASSETCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F960780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyAreaAssetConfigRow_TypeDefinitionIndex = 12102;
+	inline static constexpr unsigned int MonopolyAreaAssetConfigRow_TypeDefinitionIndex = 12465;
 
 	class MonopolyAreaAssetConfigRow : public ::System::Object
 	{

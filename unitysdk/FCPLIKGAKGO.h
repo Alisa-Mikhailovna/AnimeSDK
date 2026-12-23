@@ -1,91 +1,87 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/R3/Unit.h"
 #include "unitysdk/System/Object.h"
-class CEEGMMCFCBG;
+class CNBNDIABOEF;
+namespace R3 { template <typename T> class Observable_1; }
+namespace R3 { template <typename T> class Observer_1; }
 namespace R3 { template <typename T> class ReactiveProperty_1; }
-namespace Sofa::Core { class SimpleCommand; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define FCPLIKGAKGO_COPGACEDIEI_OFFSET UNITYSDK_OFFSET(0x165EA360)
-#define FCPLIKGAKGO_CTOR_OFFSET UNITYSDK_OFFSET(0x165E9AC0)
-#define FCPLIKGAKGO_DEMDIHFEGLH_OFFSET UNITYSDK_OFFSET(0x165EA0F0)
-#define FCPLIKGAKGO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x165EA290)
-#define FCPLIKGAKGO_GET_COUNTTEXT_OFFSET UNITYSDK_OFFSET(0x165E99A0)
-#define FCPLIKGAKGO_GET_CURRENCYID_OFFSET UNITYSDK_OFFSET(0x165E9980)
-#define FCPLIKGAKGO_GET_ENABLENAVIGATION_OFFSET UNITYSDK_OFFSET(0x165E99F0)
-#define FCPLIKGAKGO_GET_ICONPATH_OFFSET UNITYSDK_OFFSET(0x165E9990)
-#define FCPLIKGAKGO_GET_SHOWMAX_OFFSET UNITYSDK_OFFSET(0x165E99E0)
-#define FCPLIKGAKGO_GET_SHOWPLUSBUTTON_OFFSET UNITYSDK_OFFSET(0x165E99B0)
-#define FCPLIKGAKGO_GET_SHOWTOTALNUM_OFFSET UNITYSDK_OFFSET(0x165E99C0)
-#define FCPLIKGAKGO_GET_TOTALNUMTEXT_OFFSET UNITYSDK_OFFSET(0x165E99D0)
-#define FCPLIKGAKGO_JLCGDPMCIGE_OFFSET UNITYSDK_OFFSET(0x165EA0A0)
-#define FCPLIKGAKGO_LCJNBFLNDOI_OFFSET UNITYSDK_OFFSET(0x165E9A00)
-#define FCPLIKGAKGO_OKMAEFDNKJL_OFFSET UNITYSDK_OFFSET(0x165EA310)
+#define FCPLIKGAKGO_AKFEOCEIABJ_OFFSET UNITYSDK_OFFSET(0x1710D240)
+#define FCPLIKGAKGO_COPGACEDIEI_OFFSET UNITYSDK_OFFSET(0x1710DF40)
+#define FCPLIKGAKGO_CTOR_OFFSET UNITYSDK_OFFSET(0x1710D380)
+#define FCPLIKGAKGO_DEMDIHFEGLH_OFFSET UNITYSDK_OFFSET(0x1710DA90)
+#define FCPLIKGAKGO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1710DC30)
+#define FCPLIKGAKGO_FEJKIPBHHHG_OFFSET UNITYSDK_OFFSET(0x1710D300)
+#define FCPLIKGAKGO_IHEFFDKFAOA_OFFSET UNITYSDK_OFFSET(0x1710D180)
+#define FCPLIKGAKGO_JDABNIDDIGD_OFFSET UNITYSDK_OFFSET(0x1710D2C0)
+#define FCPLIKGAKGO_JLCGDPMCIGE_OFFSET UNITYSDK_OFFSET(0x1710DA40)
+#define FCPLIKGAKGO_NPOFFJBFGMA_OFFSET UNITYSDK_OFFSET(0x1710D340)
+#define FCPLIKGAKGO_OEDMDAMGKBK_OFFSET UNITYSDK_OFFSET(0x1710D280)
+#define FCPLIKGAKGO_OKMAEFDNKJL_OFFSET UNITYSDK_OFFSET(0x1710DEF0)
+#define FCPLIKGAKGO_OODJOHHNMAE_OFFSET UNITYSDK_OFFSET(0x1710D1C0)
+#define FCPLIKGAKGO_PJGJOEEHFJI_OFFSET UNITYSDK_OFFSET(0x1710D200)
 
-inline static constexpr unsigned int FCPLIKGAKGO_TypeDefinitionIndex = 81923;
+inline static constexpr unsigned int FCPLIKGAKGO_TypeDefinitionIndex = 83830;
 
 	class FCPLIKGAKGO : public ::System::Object
 	{
 	public:
-		::R3::ReactiveProperty_1<::System::Boolean>* _EnableNavigation_k__BackingField; // 0x10
-		::Sofa::Core::SimpleCommand* EAGJDPFNCPF; // 0x18
-		::R3::ReactiveProperty_1<::System::String*>* _TotalNumText_k__BackingField; // 0x20
-		::R3::ReactiveProperty_1<::System::String*>* _CountText_k__BackingField; // 0x28
-		::R3::ReactiveProperty_1<::System::Boolean>* _ShowTotalNum_k__BackingField; // 0x30
-		::R3::ReactiveProperty_1<::System::Boolean>* _ShowPlusButton_k__BackingField; // 0x38
-		::R3::ReactiveProperty_1<::System::String*>* _IconPath_k__BackingField; // 0x40
-		::R3::ReactiveProperty_1<::System::Boolean>* _ShowMax_k__BackingField; // 0x48
-		::System::UInt32 IDMKFFMGJJJ; // 0x50
-		::System::UInt32 _CurrencyID_k__BackingField; // 0x54
+		::CNBNDIABOEF* IDIBOGDPJDP; // 0x10
+		::R3::ReactiveProperty_1<::System::String*>* DOHKKAAKNMC; // 0x18
+		::R3::ReactiveProperty_1<::System::Boolean>* ACDDBICKOEF; // 0x20
+		::R3::ReactiveProperty_1<::System::String*>* FADILKPGCEM; // 0x28
+		::R3::ReactiveProperty_1<::System::Boolean>* GMFEDAIACMM; // 0x30
+		::R3::ReactiveProperty_1<::System::Boolean>* IDCHGLAFHFD; // 0x38
+		::R3::ReactiveProperty_1<::System::Boolean>* EHPIOONINEC; // 0x40
+		::R3::ReactiveProperty_1<::System::String*>* GKELCEIPBPB; // 0x48
+		::System::UInt32 PILFEGOFPKC; // 0x50
+		::System::UInt32 IDMKFFMGJJJ; // 0x54
 		::System::Void _ctor(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_CTOR_OFFSET))(this, a1);
 		}
 
-		::System::UInt32 get_CurrencyID()
+		::R3::Observable_1<::System::String*>* IHEFFDKFAOA()
 		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_GET_CURRENCYID_OFFSET))(this);
+			return ((::R3::Observable_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_IHEFFDKFAOA_OFFSET))(this);
 		}
 
-		::R3::ReactiveProperty_1<::System::String*>* get_IconPath()
+		::R3::Observable_1<::System::String*>* OODJOHHNMAE()
 		{
-			return ((::R3::ReactiveProperty_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_GET_ICONPATH_OFFSET))(this);
+			return ((::R3::Observable_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_OODJOHHNMAE_OFFSET))(this);
 		}
 
-		::R3::ReactiveProperty_1<::System::String*>* get_CountText()
+		::R3::Observable_1<::System::Boolean>* PJGJOEEHFJI()
 		{
-			return ((::R3::ReactiveProperty_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_GET_COUNTTEXT_OFFSET))(this);
+			return ((::R3::Observable_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_PJGJOEEHFJI_OFFSET))(this);
 		}
 
-		::R3::ReactiveProperty_1<::System::Boolean>* get_ShowPlusButton()
+		::R3::Observable_1<::System::Boolean>* AKFEOCEIABJ()
 		{
-			return ((::R3::ReactiveProperty_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_GET_SHOWPLUSBUTTON_OFFSET))(this);
+			return ((::R3::Observable_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_AKFEOCEIABJ_OFFSET))(this);
 		}
 
-		::R3::ReactiveProperty_1<::System::Boolean>* get_ShowTotalNum()
+		::R3::Observable_1<::System::String*>* OEDMDAMGKBK()
 		{
-			return ((::R3::ReactiveProperty_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_GET_SHOWTOTALNUM_OFFSET))(this);
+			return ((::R3::Observable_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_OEDMDAMGKBK_OFFSET))(this);
 		}
 
-		::R3::ReactiveProperty_1<::System::String*>* get_TotalNumText()
+		::R3::Observable_1<::System::Boolean>* JDABNIDDIGD()
 		{
-			return ((::R3::ReactiveProperty_1<::System::String*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_GET_TOTALNUMTEXT_OFFSET))(this);
+			return ((::R3::Observable_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_JDABNIDDIGD_OFFSET))(this);
 		}
 
-		::R3::ReactiveProperty_1<::System::Boolean>* get_ShowMax()
+		::R3::Observable_1<::System::Boolean>* FEJKIPBHHHG()
 		{
-			return ((::R3::ReactiveProperty_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_GET_SHOWMAX_OFFSET))(this);
+			return ((::R3::Observable_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_FEJKIPBHHHG_OFFSET))(this);
 		}
 
-		::R3::ReactiveProperty_1<::System::Boolean>* get_EnableNavigation()
+		::R3::Observer_1<::R3::Unit>* NPOFFJBFGMA()
 		{
-			return ((::R3::ReactiveProperty_1<::System::Boolean>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_GET_ENABLENAVIGATION_OFFSET))(this);
-		}
-
-		::CEEGMMCFCBG* LCJNBFLNDOI()
-		{
-			return ((::CEEGMMCFCBG*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_LCJNBFLNDOI_OFFSET))(this);
+			return ((::R3::Observer_1<::R3::Unit>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FCPLIKGAKGO_NPOFFJBFGMA_OFFSET))(this);
 		}
 
 		::System::Void Dispose()

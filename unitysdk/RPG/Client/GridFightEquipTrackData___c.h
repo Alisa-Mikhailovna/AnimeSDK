@@ -9,55 +9,55 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDAEF260)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDAEF2A0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__UPDATEEQUIPTRACKFROMSERVER_B__17_0_OFFSET UNITYSDK_OFFSET(0xDAEF2B0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___ADDTRACKTOLASTANDSEND_B__35_0_OFFSET UNITYSDK_OFFSET(0xDAEF350)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___GETMAXPRIORITY_B__30_0_OFFSET UNITYSDK_OFFSET(0xDAEF2D0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___GETMINPRIORITY_B__31_0_OFFSET UNITYSDK_OFFSET(0xDAEF2F0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___RESETALLTRACKSPRIORITYANDSEND_B__34_0_OFFSET UNITYSDK_OFFSET(0xDAEF310)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___RESETALLTRACKSPRIORITYANDSEND_B__34_1_OFFSET UNITYSDK_OFFSET(0xDAEF330)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE479800)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE479840)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__UPDATEEQUIPTRACKFROMSERVER_B__17_0_OFFSET UNITYSDK_OFFSET(0xE479850)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___ADDTRACKTOLASTANDSEND_B__35_0_OFFSET UNITYSDK_OFFSET(0xE4798F0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___GETMAXPRIORITY_B__30_0_OFFSET UNITYSDK_OFFSET(0xE479870)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___GETMINPRIORITY_B__31_0_OFFSET UNITYSDK_OFFSET(0xE479890)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___RESETALLTRACKSPRIORITYANDSEND_B__34_0_OFFSET UNITYSDK_OFFSET(0xE4798B0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C___RESETALLTRACKSPRIORITYANDSEND_B__34_1_OFFSET UNITYSDK_OFFSET(0xE4798D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipTrackData___c_TypeDefinitionIndex = 67094;
+	inline static constexpr unsigned int GridFightEquipTrackData___c_TypeDefinitionIndex = 68286;
 
 	class GridFightEquipTrackData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DEA0);
-		}
-
 		static ::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::UInt32>** StaticGet___9__31_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DEA8);
+			return (::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3150);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::UInt32>** StaticGet___9__30_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DEB0);
-		}
-
-		static ::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>** StaticGet___9__34_0()
-		{
-			return (::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DEB8);
-		}
-
-		static ::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>** StaticGet___9__34_1()
-		{
-			return (::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DEC0);
+			return (::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3158);
 		}
 
 		static ::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>** StaticGet___9__35_0()
 		{
-			return (::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DEC8);
+			return (::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3160);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3168);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::Int64>** StaticGet___9__17_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::Int64>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DED0);
+			return (::System::Func_2<::RPG::Client::GridFightEquipTrack*, ::System::Int64>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3170);
+		}
+
+		static ::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>** StaticGet___9__34_0()
+		{
+			return (::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3178);
+		}
+
+		static ::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>** StaticGet___9__34_1()
+		{
+			return (::System::Comparison_1<::System::ValueTuple_5<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*, ::System::Collections::Generic::List_1<::System::UInt32>*, ::IHMJHLGKLHP, ::System::UInt32>>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3180);
 		}
 
 		static ::System::Void _cctor()

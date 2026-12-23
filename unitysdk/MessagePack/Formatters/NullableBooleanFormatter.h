@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class NullableBooleanFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_NULLABLEBOOLEANFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD03D60)
-#define MESSAGEPACK_FORMATTERS_NULLABLEBOOLEANFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD03C80)
-#define MESSAGEPACK_FORMATTERS_NULLABLEBOOLEANFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD03CB0)
-#define MESSAGEPACK_FORMATTERS_NULLABLEBOOLEANFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD03C90)
+#define MESSAGEPACK_FORMATTERS_NULLABLEBOOLEANFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB1F8A0)
+#define MESSAGEPACK_FORMATTERS_NULLABLEBOOLEANFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB1F7C0)
+#define MESSAGEPACK_FORMATTERS_NULLABLEBOOLEANFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB1F7F0)
+#define MESSAGEPACK_FORMATTERS_NULLABLEBOOLEANFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB1F7D0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int NullableBooleanFormatter_TypeDefinitionIndex = 7480;
+	inline static constexpr unsigned int NullableBooleanFormatter_TypeDefinitionIndex = 7493;
 
 	class NullableBooleanFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::NullableBooleanFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::NullableBooleanFormatter**)UnitySDK::FromName("MessagePack.Formatters", "NullableBooleanFormatter")->GetStaticField(0x47590);
+			return (::MessagePack::Formatters::NullableBooleanFormatter**)UnitySDK::FromName("MessagePack.Formatters", "NullableBooleanFormatter")->GetStaticField(0x34A80);
 		}
 
 		::System::Void _ctor()

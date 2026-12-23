@@ -4,10 +4,10 @@
 #include "unitysdk/AHHNGJGLOKA.h"
 class IDELJGCBBGK;
 
-#define OBBHHEFPEHP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC63A7D0)
-#define OBBHHEFPEHP_CTOR_OFFSET UNITYSDK_OFFSET(0xC63A840)
+#define OBBHHEFPEHP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCE4FFC0)
+#define OBBHHEFPEHP_CTOR_OFFSET UNITYSDK_OFFSET(0xCE50030)
 
-inline static constexpr unsigned int OBBHHEFPEHP_TypeDefinitionIndex = 64041;
+inline static constexpr unsigned int OBBHHEFPEHP_TypeDefinitionIndex = 65218;
 
 	class OBBHHEFPEHP : public ::System::Object
 	{

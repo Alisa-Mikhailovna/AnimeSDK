@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableEmotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IDBPANIOMLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16E17410)
-#define IDBPANIOMLJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E17440)
+#define IDBPANIOMLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1799E680)
+#define IDBPANIOMLJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1799E6B0)
 
-inline static constexpr unsigned int IDBPANIOMLJ_TypeDefinitionIndex = 57079;
+inline static constexpr unsigned int IDBPANIOMLJ_TypeDefinitionIndex = 58209;
 
 	class IDBPANIOMLJ
 	{

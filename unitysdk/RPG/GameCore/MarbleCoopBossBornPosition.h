@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleCoopBossBornPosition; }
 
-#define RPG_GAMECORE_MARBLECOOPBOSSBORNPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA56DC0)
-#define RPG_GAMECORE_MARBLECOOPBOSSBORNPOSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA56C80)
+#define RPG_GAMECORE_MARBLECOOPBOSSBORNPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F901210)
+#define RPG_GAMECORE_MARBLECOOPBOSSBORNPOSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9010D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleCoopBossBornPosition_TypeDefinitionIndex = 19077;
+	inline static constexpr unsigned int MarbleCoopBossBornPosition_TypeDefinitionIndex = 19697;
 
 	class MarbleCoopBossBornPosition : public ::RPG::GameCore::JsonConfig
 	{

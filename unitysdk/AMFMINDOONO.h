@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CKFDNGOHNPC.h"
 
-#define AMFMINDOONO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA1F880)
-#define AMFMINDOONO_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1DA1F700)
+#define AMFMINDOONO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E864CA0)
+#define AMFMINDOONO_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1E864B20)
 
-inline static constexpr unsigned int AMFMINDOONO_TypeDefinitionIndex = 43176;
+inline static constexpr unsigned int AMFMINDOONO_TypeDefinitionIndex = 43824;
 
 	class AMFMINDOONO : public ::CKFDNGOHNPC
 	{

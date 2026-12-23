@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleTraceConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLETRACECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E679A60)
-#define RPG_GAMECORE_BATTLETRACECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E679900)
+#define RPG_GAMECORE_BATTLETRACECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F528A30)
+#define RPG_GAMECORE_BATTLETRACECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F5288D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleTraceConfig_TypeDefinitionIndex = 18310;
+	inline static constexpr unsigned int BattleTraceConfig_TypeDefinitionIndex = 18930;
 
 	class BattleTraceConfig : public ::RPG::GameCore::JsonConfig
 	{

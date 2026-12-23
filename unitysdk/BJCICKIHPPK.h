@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BJCICKIHPPK_TypeDefinitionIndex = 35514;
+inline static constexpr unsigned int BJCICKIHPPK_TypeDefinitionIndex = 36272;
 
 	enum class BJCICKIHPPK : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		AHBAGOLHOKD = 9966,
-		GHNJNKLLAAA = 9978,
-		PHIIDKGBFLO = 9958,
-		CLNPCBKKIHF = 9959,
-		MANKOBADGIF = 9972,
+		GHNJNKLLAAA = 9974,
+		AHBAGOLHOKD = 9973,
+		PHIIDKGBFLO = 9961,
+		MANKOBADGIF = 9971,
+		CLNPCBKKIHF = 9958,
 	};

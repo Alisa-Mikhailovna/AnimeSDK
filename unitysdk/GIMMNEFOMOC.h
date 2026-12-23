@@ -13,49 +13,49 @@ namespace System::Collections::Concurrent { template <typename T1, typename T2> 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define GIMMNEFOMOC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E02CF30)
-#define GIMMNEFOMOC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E02D500)
-#define GIMMNEFOMOC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E02D0A0)
-#define GIMMNEFOMOC_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1E02CA80)
-#define GIMMNEFOMOC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E02C680)
-#define GIMMNEFOMOC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E02C910)
-#define GIMMNEFOMOC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E02D140)
-#define GIMMNEFOMOC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E02D190)
-#define GIMMNEFOMOC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E02CF70)
-#define GIMMNEFOMOC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E02C8B0)
-#define GIMMNEFOMOC_LKIOBOCENNO_OFFSET UNITYSDK_OFFSET(0x1E02CC90)
-#define GIMMNEFOMOC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E02CB00)
-#define GIMMNEFOMOC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E02D000)
-#define GIMMNEFOMOC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E02C600)
+#define GIMMNEFOMOC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EEAF820)
+#define GIMMNEFOMOC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EEAFDF0)
+#define GIMMNEFOMOC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EEAF990)
+#define GIMMNEFOMOC_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1EEAF370)
+#define GIMMNEFOMOC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EEAEF70)
+#define GIMMNEFOMOC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EEAF200)
+#define GIMMNEFOMOC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EEAFA30)
+#define GIMMNEFOMOC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EEAFA80)
+#define GIMMNEFOMOC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EEAF860)
+#define GIMMNEFOMOC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EEAF1A0)
+#define GIMMNEFOMOC_LKIOBOCENNO_OFFSET UNITYSDK_OFFSET(0x1EEAF580)
+#define GIMMNEFOMOC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EEAF3F0)
+#define GIMMNEFOMOC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EEAF8F0)
+#define GIMMNEFOMOC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EEAEEF0)
 
-inline static constexpr unsigned int GIMMNEFOMOC_TypeDefinitionIndex = 14557;
+inline static constexpr unsigned int GIMMNEFOMOC_TypeDefinitionIndex = 14923;
 
 	class GIMMNEFOMOC : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0x10320);
-		}
-
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0x10328);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0x2030);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0x2038);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::JAENDDMAHNP*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::JAENDDMAHNP*>**)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0x10330);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::JAENDDMAHNP*>**)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0x2040);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0x3480);
+			return (::System::Byte*)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0xD30);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0x3481);
+			return (::System::Boolean*)UnitySDK::FromName("", "GIMMNEFOMOC")->GetStaticField(0xD31);
 		}
 
 		static ::System::Void _cctor()

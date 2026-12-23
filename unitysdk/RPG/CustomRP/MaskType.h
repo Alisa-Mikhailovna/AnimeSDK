@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MaskType_TypeDefinitionIndex = 38746;
+	inline static constexpr unsigned int MaskType_TypeDefinitionIndex = 39406;
 
 	enum class MaskType : ::System::Int32
 	{

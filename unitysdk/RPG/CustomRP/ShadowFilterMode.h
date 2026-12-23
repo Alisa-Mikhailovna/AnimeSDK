@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ShadowFilterMode_TypeDefinitionIndex = 38498;
+	inline static constexpr unsigned int ShadowFilterMode_TypeDefinitionIndex = 39158;
 
 	enum class ShadowFilterMode : ::System::Int32
 	{

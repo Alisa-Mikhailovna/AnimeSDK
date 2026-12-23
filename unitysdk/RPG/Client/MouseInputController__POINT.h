@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MouseInputController__POINT_TypeDefinitionIndex = 62714;
+	inline static constexpr unsigned int MouseInputController__POINT_TypeDefinitionIndex = 63875;
 
 	struct alignas(4) MouseInputController__POINT
 	{

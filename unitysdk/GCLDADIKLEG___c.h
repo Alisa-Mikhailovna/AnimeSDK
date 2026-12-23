@@ -4,18 +4,18 @@
 class GCLDADIKLEG;
 namespace System { class Object; }
 
-#define GCLDADIKLEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F72F150)
-#define GCLDADIKLEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F72F190)
-#define GCLDADIKLEG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F72F1A0)
+#define GCLDADIKLEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20600B90)
+#define GCLDADIKLEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20600BD0)
+#define GCLDADIKLEG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20600BE0)
 
-inline static constexpr unsigned int GCLDADIKLEG___c_TypeDefinitionIndex = 30750;
+inline static constexpr unsigned int GCLDADIKLEG___c_TypeDefinitionIndex = 31508;
 
 	class GCLDADIKLEG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56830);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x637A0);
 		}
 
 		static ::System::Void _cctor()

@@ -2,48 +2,48 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Rendering/BlendMode.h"
-class IMCPKODGAEO_FLFPOKJBPOI;
+class IMCPKODGAEO_NNHDDGKCKPP;
 namespace System::Collections { class Hashtable; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define IMCPKODGAEO_CCTOR_OFFSET UNITYSDK_OFFSET(0xB8014E0)
-#define IMCPKODGAEO_FHJHGEHOBFG_OFFSET UNITYSDK_OFFSET(0xB800C10)
-#define IMCPKODGAEO_HEAEPCJDABF_OFFSET UNITYSDK_OFFSET(0xB800A80)
+#define IMCPKODGAEO_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE85CB0)
+#define IMCPKODGAEO_FHJHGEHOBFG_OFFSET UNITYSDK_OFFSET(0xBE853E0)
+#define IMCPKODGAEO_HEAEPCJDABF_OFFSET UNITYSDK_OFFSET(0xBE85250)
 
-inline static constexpr unsigned int IMCPKODGAEO_TypeDefinitionIndex = 50067;
+inline static constexpr unsigned int IMCPKODGAEO_TypeDefinitionIndex = 50931;
 
 	class IMCPKODGAEO : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Hashtable** StaticGet_FBGDGOIHNGC()
+		static ::Il2CppArray<::UnityEngine::Rendering::BlendMode>** StaticGet_AJDNIEDBIBP()
 		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x17AC0);
-		}
-
-		static ::Il2CppArray<::UnityEngine::Rendering::BlendMode>** StaticGet_DHLANOMILKH()
-		{
-			return (::Il2CppArray<::UnityEngine::Rendering::BlendMode>**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x17AC8);
-		}
-
-		static ::Il2CppArray<::System::Boolean>** StaticGet_EMFNLMMBGFI()
-		{
-			return (::Il2CppArray<::System::Boolean>**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x17AD0);
+			return (::Il2CppArray<::UnityEngine::Rendering::BlendMode>**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x1F700);
 		}
 
 		static ::UnityEngine::MaterialPropertyBlock** StaticGet_IKLBJPKGKGP()
 		{
-			return (::UnityEngine::MaterialPropertyBlock**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x17AD8);
+			return (::UnityEngine::MaterialPropertyBlock**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x1F708);
 		}
 
-		static ::Il2CppArray<::UnityEngine::Rendering::BlendMode>** StaticGet_AJDNIEDBIBP()
+		static ::Il2CppArray<::System::Boolean>** StaticGet_EMFNLMMBGFI()
 		{
-			return (::Il2CppArray<::UnityEngine::Rendering::BlendMode>**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x17AE0);
+			return (::Il2CppArray<::System::Boolean>**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x1F710);
+		}
+
+		static ::Il2CppArray<::UnityEngine::Rendering::BlendMode>** StaticGet_DHLANOMILKH()
+		{
+			return (::Il2CppArray<::UnityEngine::Rendering::BlendMode>**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x1F718);
+		}
+
+		static ::System::Collections::Hashtable** StaticGet_FBGDGOIHNGC()
+		{
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x1F720);
 		}
 
 		static ::System::Int32* StaticGet_HJJGGMLHFFF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x4F30);
+			return (::System::Int32*)UnitySDK::FromName("", "IMCPKODGAEO")->GetStaticField(0x7A50);
 		}
 
 		static ::System::Void _cctor()
@@ -56,9 +56,9 @@ inline static constexpr unsigned int IMCPKODGAEO_TypeDefinitionIndex = 50067;
 			return ((::UnityEngine::Material*(*)(::System::Boolean))((::PBYTE)hIl2Cpp + IMCPKODGAEO_HEAEPCJDABF_OFFSET))(a1);
 		}
 
-		static ::UnityEngine::Material* FHJHGEHOBFG(::System::UInt32 a1, ::IMCPKODGAEO_FLFPOKJBPOI* a2)
+		static ::UnityEngine::Material* FHJHGEHOBFG(::System::UInt32 a1, ::IMCPKODGAEO_NNHDDGKCKPP* a2)
 		{
-			return ((::UnityEngine::Material*(*)(::System::UInt32, ::IMCPKODGAEO_FLFPOKJBPOI*))((::PBYTE)hIl2Cpp + IMCPKODGAEO_FHJHGEHOBFG_OFFSET))(a1, a2);
+			return ((::UnityEngine::Material*(*)(::System::UInt32, ::IMCPKODGAEO_NNHDDGKCKPP*))((::PBYTE)hIl2Cpp + IMCPKODGAEO_FHJHGEHOBFG_OFFSET))(a1, a2);
 		}
 
 	};

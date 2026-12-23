@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define UNITYENGINE_RENDERING_VOLUMECOMPONENTMENU_CTOR_OFFSET UNITYSDK_OFFSET(0x20590830)
+#define UNITYENGINE_RENDERING_VOLUMECOMPONENTMENU_CTOR_OFFSET UNITYSDK_OFFSET(0x21487CA0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int VolumeComponentMenu_TypeDefinitionIndex = 36543;
+	inline static constexpr unsigned int VolumeComponentMenu_TypeDefinitionIndex = 37301;
 
 	class VolumeComponentMenu : public ::System::Attribute
 	{

@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
 namespace RPG::Client::TrainParty
 {
-	inline static constexpr unsigned int TrainPartyCacheDataList_1_TypeDefinitionIndex = 76508;
+	inline static constexpr unsigned int TrainPartyCacheDataList_1_TypeDefinitionIndex = 77752;
 
 	template <typename T>
 	class TrainPartyCacheDataList_1 : public ::System::Object

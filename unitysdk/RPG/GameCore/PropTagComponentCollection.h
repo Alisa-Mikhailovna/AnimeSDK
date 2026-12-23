@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropTagComponent; }
 namespace RPG::GameCore { class PropTagComponentCollection; }
 
-#define RPG_GAMECORE_PROPTAGCOMPONENTCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB737B0)
-#define RPG_GAMECORE_PROPTAGCOMPONENTCOLLECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB5FC20)
+#define RPG_GAMECORE_PROPTAGCOMPONENTCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4B5B0)
+#define RPG_GAMECORE_PROPTAGCOMPONENTCOLLECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA37900)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropTagComponentCollection_TypeDefinitionIndex = 17751;
+	inline static constexpr unsigned int PropTagComponentCollection_TypeDefinitionIndex = 18371;
 
 	class PropTagComponentCollection : public ::RPG::GameCore::JsonConfig
 	{

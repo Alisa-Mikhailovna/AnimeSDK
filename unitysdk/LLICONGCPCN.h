@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByBossLeftHP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LLICONGCPCN_CTOR_OFFSET UNITYSDK_OFFSET(0xC00F790)
-#define LLICONGCPCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC00F870)
+#define LLICONGCPCN_CTOR_OFFSET UNITYSDK_OFFSET(0xC778600)
+#define LLICONGCPCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7786E0)
 
-inline static constexpr unsigned int LLICONGCPCN_TypeDefinitionIndex = 56600;
+inline static constexpr unsigned int LLICONGCPCN_TypeDefinitionIndex = 57729;
 
 	class LLICONGCPCN
 	{

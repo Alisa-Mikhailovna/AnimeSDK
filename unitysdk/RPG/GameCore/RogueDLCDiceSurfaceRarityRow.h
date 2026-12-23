@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCDiceSurfaceRarityRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEDLCDICESURFACERARITYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC09F90)
-#define RPG_GAMECORE_ROGUEDLCDICESURFACERARITYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC09950)
+#define RPG_GAMECORE_ROGUEDLCDICESURFACERARITYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB1230)
+#define RPG_GAMECORE_ROGUEDLCDICESURFACERARITYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAB0BF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCDiceSurfaceRarityRow_TypeDefinitionIndex = 14901;
+	inline static constexpr unsigned int RogueDLCDiceSurfaceRarityRow_TypeDefinitionIndex = 15269;
 
 	class RogueDLCDiceSurfaceRarityRow : public ::System::Object
 	{

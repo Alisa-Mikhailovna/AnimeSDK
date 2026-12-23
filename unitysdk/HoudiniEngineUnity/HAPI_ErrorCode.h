@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_ErrorCode_TypeDefinitionIndex = 41425;
+	inline static constexpr unsigned int HAPI_ErrorCode_TypeDefinitionIndex = 42083;
 
 	enum class HAPI_ErrorCode : ::System::Int32
 	{

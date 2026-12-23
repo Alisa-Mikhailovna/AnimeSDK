@@ -4,9 +4,9 @@
 #include "unitysdk/RPG/GameCore/TurnState.h"
 #include "unitysdk/System/Object.h"
 
-#define EPEGJBOCNCN_CTOR_OFFSET UNITYSDK_OFFSET(0x164E4B00)
+#define EPEGJBOCNCN_CTOR_OFFSET UNITYSDK_OFFSET(0x16FBA960)
 
-inline static constexpr unsigned int EPEGJBOCNCN_TypeDefinitionIndex = 83361;
+inline static constexpr unsigned int EPEGJBOCNCN_TypeDefinitionIndex = 85288;
 
 	class EPEGJBOCNCN : public ::System::Object
 	{

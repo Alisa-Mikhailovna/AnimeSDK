@@ -5,16 +5,16 @@ class GLPPDCIBMIH;
 class GPDLKLOEOJG;
 class IFLICGOLBIG;
 
-#define GPDLKLOEOJG___C__DISPLAYCLASS62_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16AD05A0)
-#define GPDLKLOEOJG___C__DISPLAYCLASS62_0__REFRESHHOLDEDDICESDATA_B__0_OFFSET UNITYSDK_OFFSET(0x16AD4BE0)
+#define GPDLKLOEOJG___C__DISPLAYCLASS62_0_CTOR_OFFSET UNITYSDK_OFFSET(0x175F8930)
+#define GPDLKLOEOJG___C__DISPLAYCLASS62_0__REFRESHHOLDEDDICESDATA_B__0_OFFSET UNITYSDK_OFFSET(0x175FCD90)
 
-inline static constexpr unsigned int GPDLKLOEOJG___c__DisplayClass62_0_TypeDefinitionIndex = 61606;
+inline static constexpr unsigned int GPDLKLOEOJG___c__DisplayClass62_0_TypeDefinitionIndex = 62760;
 
 	class GPDLKLOEOJG___c__DisplayClass62_0 : public ::System::Object
 	{
 	public:
-		::IFLICGOLBIG* dice; // 0x10
-		::GPDLKLOEOJG* __4__this; // 0x18
+		::GPDLKLOEOJG* __4__this; // 0x10
+		::IFLICGOLBIG* dice; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GPDLKLOEOJG___C__DISPLAYCLASS62_0_CTOR_OFFSET))(this);

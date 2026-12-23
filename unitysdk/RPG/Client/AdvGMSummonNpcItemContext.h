@@ -5,11 +5,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Text; }
 
-#define RPG_CLIENT_ADVGMSUMMONNPCITEMCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0xCF247F0)
+#define RPG_CLIENT_ADVGMSUMMONNPCITEMCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0xD814750)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdvGMSummonNpcItemContext_TypeDefinitionIndex = 74809;
+	inline static constexpr unsigned int AdvGMSummonNpcItemContext_TypeDefinitionIndex = 76035;
 
 	class AdvGMSummonNpcItemContext : public ::UnityEngine::MonoBehaviour
 	{

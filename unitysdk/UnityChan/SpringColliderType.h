@@ -3,7 +3,7 @@
 
 namespace UnityChan
 {
-	inline static constexpr unsigned int SpringColliderType_TypeDefinitionIndex = 48713;
+	inline static constexpr unsigned int SpringColliderType_TypeDefinitionIndex = 49561;
 
 	enum class SpringColliderType : ::System::Int32
 	{

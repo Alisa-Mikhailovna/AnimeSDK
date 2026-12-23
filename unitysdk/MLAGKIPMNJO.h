@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define MLAGKIPMNJO_CTOR_OFFSET UNITYSDK_OFFSET(0xC25FDC0)
+#define MLAGKIPMNJO_CTOR_OFFSET UNITYSDK_OFFSET(0xC9F1930)
 
-inline static constexpr unsigned int MLAGKIPMNJO_TypeDefinitionIndex = 56135;
+inline static constexpr unsigned int MLAGKIPMNJO_TypeDefinitionIndex = 57264;
 
 	class MLAGKIPMNJO : public ::System::Object
 	{

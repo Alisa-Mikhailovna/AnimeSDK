@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvRestartGatheredRegion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PFOHOCBECAG_CTOR_OFFSET UNITYSDK_OFFSET(0xCAFB770)
-#define PFOHOCBECAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAFB7A0)
+#define PFOHOCBECAG_CTOR_OFFSET UNITYSDK_OFFSET(0xD34D430)
+#define PFOHOCBECAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD34D460)
 
-inline static constexpr unsigned int PFOHOCBECAG_TypeDefinitionIndex = 59122;
+inline static constexpr unsigned int PFOHOCBECAG_TypeDefinitionIndex = 60254;
 
 	class PFOHOCBECAG
 	{

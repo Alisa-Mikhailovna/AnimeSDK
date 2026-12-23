@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int CaretPosition_TypeDefinitionIndex = 45744;
+	inline static constexpr unsigned int CaretPosition_TypeDefinitionIndex = 46572;
 
 	enum class CaretPosition : ::System::Int32
 	{

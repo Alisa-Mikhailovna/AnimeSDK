@@ -5,7 +5,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IKHitReactionChainEnd_TypeDefinitionIndex = 70402;
+	inline static constexpr unsigned int IKHitReactionChainEnd_TypeDefinitionIndex = 71604;
 
 	struct alignas(8) IKHitReactionChainEnd
 	{

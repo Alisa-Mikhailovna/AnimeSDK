@@ -4,7 +4,7 @@
 
 namespace Google::Protobuf::Collections
 {
-	inline static constexpr unsigned int Lists_TypeDefinitionIndex = 5583;
+	inline static constexpr unsigned int Lists_TypeDefinitionIndex = 5595;
 
 	class Lists : public ::System::Object
 	{

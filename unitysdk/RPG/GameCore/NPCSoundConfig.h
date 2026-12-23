@@ -7,12 +7,12 @@ namespace RPG::GameCore { class NPCTriggerSound; }
 namespace RPG::GameCore { class PropSoundAttenuation; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NPCSOUNDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEC590)
-#define RPG_GAMECORE_NPCSOUNDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAEC3B0)
+#define RPG_GAMECORE_NPCSOUNDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F996B70)
+#define RPG_GAMECORE_NPCSOUNDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F996990)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCSoundConfig_TypeDefinitionIndex = 17638;
+	inline static constexpr unsigned int NPCSoundConfig_TypeDefinitionIndex = 18258;
 
 	class NPCSoundConfig : public ::RPG::GameCore::JsonConfig
 	{

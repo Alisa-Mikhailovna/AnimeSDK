@@ -3,10 +3,10 @@
 class BAEIFJIHOCE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EAEMGNIAMML_CTOR_OFFSET UNITYSDK_OFFSET(0x134651D0)
-#define EAEMGNIAMML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13465200)
+#define EAEMGNIAMML_CTOR_OFFSET UNITYSDK_OFFSET(0x14B01970)
+#define EAEMGNIAMML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B019A0)
 
-inline static constexpr unsigned int EAEMGNIAMML_TypeDefinitionIndex = 59284;
+inline static constexpr unsigned int EAEMGNIAMML_TypeDefinitionIndex = 60416;
 
 	class EAEMGNIAMML
 	{

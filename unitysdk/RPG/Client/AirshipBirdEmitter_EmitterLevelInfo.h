@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_AIRSHIPBIRDEMITTER_EMITTERLEVELINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCFA8790)
+#define RPG_CLIENT_AIRSHIPBIRDEMITTER_EMITTERLEVELINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD8988E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AirshipBirdEmitter_EmitterLevelInfo_TypeDefinitionIndex = 61085;
+	inline static constexpr unsigned int AirshipBirdEmitter_EmitterLevelInfo_TypeDefinitionIndex = 62222;
 
 	class AirshipBirdEmitter_EmitterLevelInfo : public ::System::Object
 	{

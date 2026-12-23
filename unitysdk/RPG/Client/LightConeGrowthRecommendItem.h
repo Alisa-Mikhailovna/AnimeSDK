@@ -6,23 +6,23 @@ namespace RPG::Client { class EquipmentItemData; }
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define RPG_CLIENT_LIGHTCONEGROWTHRECOMMENDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xDDCB9C0)
-#define RPG_CLIENT_LIGHTCONEGROWTHRECOMMENDITEM_GET_CANACQUIRE_OFFSET UNITYSDK_OFFSET(0xDDCB8E0)
-#define RPG_CLIENT_LIGHTCONEGROWTHRECOMMENDITEM_GET_CANEQUIP_OFFSET UNITYSDK_OFFSET(0xDDCB950)
+#define RPG_CLIENT_LIGHTCONEGROWTHRECOMMENDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE770C80)
+#define RPG_CLIENT_LIGHTCONEGROWTHRECOMMENDITEM_GET_CANACQUIRE_OFFSET UNITYSDK_OFFSET(0xE770BA0)
+#define RPG_CLIENT_LIGHTCONEGROWTHRECOMMENDITEM_GET_CANEQUIP_OFFSET UNITYSDK_OFFSET(0xE770C10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeGrowthRecommendItem_TypeDefinitionIndex = 67470;
+	inline static constexpr unsigned int LightConeGrowthRecommendItem_TypeDefinitionIndex = 68662;
 
 	class LightConeGrowthRecommendItem : public ::RPG::Client::BaseLightConeRecommendGuideItem
 	{
 	public:
-		::System::String* MarkIconPath; // 0x28
-		::RPG::Client::EquipmentItemData* LightConeData; // 0x30
+		::RPG::Client::EquipmentItemData* LightConeData; // 0x28
+		::System::String* MarkIconPath; // 0x30
 		::System::Func_1<::System::String*>* GetGuideDesc; // 0x38
-		::RPG::Client::LightConeRecommendType Type; // 0x40
-		::System::Single UsageRate; // 0x44
-		::System::UInt32 EquippedAvatarID; // 0x48
+		::System::UInt32 EquippedAvatarID; // 0x40
+		::RPG::Client::LightConeRecommendType Type; // 0x44
+		::System::Single UsageRate; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LIGHTCONEGROWTHRECOMMENDITEM_CTOR_OFFSET))(this);

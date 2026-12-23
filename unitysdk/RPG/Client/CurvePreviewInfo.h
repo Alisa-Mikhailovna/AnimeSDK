@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CurvePreviewInfo_TypeDefinitionIndex = 72105;
+	inline static constexpr unsigned int CurvePreviewInfo_TypeDefinitionIndex = 73318;
 
 	struct alignas(8) CurvePreviewInfo
 	{

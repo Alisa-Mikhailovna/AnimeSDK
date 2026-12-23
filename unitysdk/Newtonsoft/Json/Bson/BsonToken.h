@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace Newtonsoft::Json::Bson { class BsonToken; }
 
-#define NEWTONSOFT_JSON_BSON_BSONTOKEN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4FD150)
-#define NEWTONSOFT_JSON_BSON_BSONTOKEN_SET_PARENT_OFFSET UNITYSDK_OFFSET(0x1D4FFDD0)
+#define NEWTONSOFT_JSON_BSON_BSONTOKEN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E33C180)
+#define NEWTONSOFT_JSON_BSON_BSONTOKEN_SET_PARENT_OFFSET UNITYSDK_OFFSET(0x1E33EDD0)
 
 namespace Newtonsoft::Json::Bson
 {
-	inline static constexpr unsigned int BsonToken_TypeDefinitionIndex = 9859;
+	inline static constexpr unsigned int BsonToken_TypeDefinitionIndex = 9988;
 
 	class BsonToken : public ::System::Object
 	{

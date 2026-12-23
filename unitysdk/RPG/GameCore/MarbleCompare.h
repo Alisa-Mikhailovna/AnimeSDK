@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleCompare_TypeDefinitionIndex = 16993;
+	inline static constexpr unsigned int MarbleCompare_TypeDefinitionIndex = 17608;
 
 	enum class MarbleCompare : ::System::Int32
 	{

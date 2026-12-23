@@ -4,12 +4,12 @@
 namespace EnviromentSystem { class EnviroPointLightProperty; }
 namespace EnviromentSystem { class EnviromentProfile; }
 
-#define ENVIROMENTSYSTEM_ENVIROPOINTLIGHTPROPERTY_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16526530)
-#define ENVIROMENTSYSTEM_ENVIROPOINTLIGHTPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x16526340)
+#define ENVIROMENTSYSTEM_ENVIROPOINTLIGHTPROPERTY_CTOR_1_OFFSET UNITYSDK_OFFSET(0x17002BB0)
+#define ENVIROMENTSYSTEM_ENVIROPOINTLIGHTPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x16FFAC20)
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroPointLightProperty_TypeDefinitionIndex = 50686;
+	inline static constexpr unsigned int EnviroPointLightProperty_TypeDefinitionIndex = 51543;
 
 	class EnviroPointLightProperty : public ::EnviromentSystem::EnviroProperty
 	{

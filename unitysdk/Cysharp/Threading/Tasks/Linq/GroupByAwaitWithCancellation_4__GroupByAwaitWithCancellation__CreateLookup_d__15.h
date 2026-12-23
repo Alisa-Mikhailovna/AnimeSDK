@@ -5,9 +5,9 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int GroupByAwaitWithCancellation_4__GroupByAwaitWithCancellation__CreateLookup_d__15_TypeDefinitionIndex = 46418;
+	inline static constexpr unsigned int GroupByAwaitWithCancellation_4__GroupByAwaitWithCancellation__CreateLookup_d__15_TypeDefinitionIndex = 47246;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13, typename T14, typename T15>
+	template <typename T1, typename T2, typename T3, typename T4>
 	struct alignas(8) GroupByAwaitWithCancellation_4__GroupByAwaitWithCancellation__CreateLookup_d__15
 	{
 		::System::Int32 __1__state; // 0x0

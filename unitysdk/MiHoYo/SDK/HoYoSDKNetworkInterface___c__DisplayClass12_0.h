@@ -8,30 +8,30 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_HOYOSDKNETWORKINTERFACE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB609400)
-#define MIHOYO_SDK_HOYOSDKNETWORKINTERFACE___C__DISPLAYCLASS12_0__HTTPDNSHTTPREQUESTWITHCUSTOMHANDLER_B__0_OFFSET UNITYSDK_OFFSET(0xB609590)
-#define MIHOYO_SDK_HOYOSDKNETWORKINTERFACE___C__DISPLAYCLASS12_0__HTTPDNSHTTPREQUESTWITHCUSTOMHANDLER_B__1_OFFSET UNITYSDK_OFFSET(0xB6099F0)
+#define MIHOYO_SDK_HOYOSDKNETWORKINTERFACE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB944EC0)
+#define MIHOYO_SDK_HOYOSDKNETWORKINTERFACE___C__DISPLAYCLASS12_0__HTTPDNSHTTPREQUESTWITHCUSTOMHANDLER_B__0_OFFSET UNITYSDK_OFFSET(0xB945050)
+#define MIHOYO_SDK_HOYOSDKNETWORKINTERFACE___C__DISPLAYCLASS12_0__HTTPDNSHTTPREQUESTWITHCUSTOMHANDLER_B__1_OFFSET UNITYSDK_OFFSET(0xB9454D0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoSDKNetworkInterface___c__DisplayClass12_0_TypeDefinitionIndex = 47141;
+	inline static constexpr unsigned int HoYoSDKNetworkInterface___c__DisplayClass12_0_TypeDefinitionIndex = 47970;
 
 	class HoYoSDKNetworkInterface___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* dicHeaders; // 0x10
-		::System::String* strUrl; // 0x18
-		::System::Action* __9__1; // 0x20
-		::Il2CppArray<::System::Byte>* arraBody; // 0x28
-		::System::String* strMethod; // 0x30
-		::MiHoYo::SDK::HoYoSDKNetworkInterface_CustomHttpRequestHandler* customHttpRequestHander; // 0x38
-		::System::Action* timeoutExternalCallback; // 0x40
-		::System::Action_1<::System::String*>* completeCallback; // 0x48
-		::System::String* strExtraOptions; // 0x50
-		::MiHoYo::SDK::HoYoSDKNetworkInterface* __4__this; // 0x58
+		::System::String* strMethod; // 0x10
+		::System::Action_1<::System::String*>* completeCallback; // 0x18
+		::MiHoYo::SDK::HoYoSDKNetworkInterface_CustomHttpRequestHandler* customHttpRequestHander; // 0x20
+		::System::Action* timeoutExternalCallback; // 0x28
+		::System::String* strExtraOptions; // 0x30
+		::MiHoYo::SDK::HoYoSDKNetworkInterface* __4__this; // 0x38
+		::System::String* strUrl; // 0x40
+		::System::Action* __9__1; // 0x48
+		::Il2CppArray<::System::Byte>* arraBody; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* dicHeaders; // 0x58
 		::System::Int32 nRecvTimeout; // 0x60
-		::System::Int32 nPort; // 0x64
-		::System::Int32 nConnectTimeout; // 0x68
+		::System::Int32 nConnectTimeout; // 0x64
+		::System::Int32 nPort; // 0x68
 		::System::Boolean bIsSkipBox; // 0x6C
 		::System::Void _ctor()
 		{

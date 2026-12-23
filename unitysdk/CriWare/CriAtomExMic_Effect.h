@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CRIWARE_CRIATOMEXMIC_EFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x175338A0)
-#define CRIWARE_CRIATOMEXMIC_EFFECT_GET_AFXINSTANCE_OFFSET UNITYSDK_OFFSET(0x17533880)
-#define CRIWARE_CRIATOMEXMIC_EFFECT_GET_HANDLE_OFFSET UNITYSDK_OFFSET(0x17533860)
-#define CRIWARE_CRIATOMEXMIC_EFFECT_SET_AFXINSTANCE_OFFSET UNITYSDK_OFFSET(0x17533890)
-#define CRIWARE_CRIATOMEXMIC_EFFECT_SET_HANDLE_OFFSET UNITYSDK_OFFSET(0x17533870)
+#define CRIWARE_CRIATOMEXMIC_EFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x17E2D7F0)
+#define CRIWARE_CRIATOMEXMIC_EFFECT_GET_AFXINSTANCE_OFFSET UNITYSDK_OFFSET(0x17E2D7D0)
+#define CRIWARE_CRIATOMEXMIC_EFFECT_GET_HANDLE_OFFSET UNITYSDK_OFFSET(0x17E2D7B0)
+#define CRIWARE_CRIATOMEXMIC_EFFECT_SET_AFXINSTANCE_OFFSET UNITYSDK_OFFSET(0x17E2D7E0)
+#define CRIWARE_CRIATOMEXMIC_EFFECT_SET_HANDLE_OFFSET UNITYSDK_OFFSET(0x17E2D7C0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExMic_Effect_TypeDefinitionIndex = 41019;
+	inline static constexpr unsigned int CriAtomExMic_Effect_TypeDefinitionIndex = 41677;
 
 	class CriAtomExMic_Effect : public ::System::Object
 	{
 	public:
-		::System::IntPtr _handle_k__BackingField; // 0x10
-		::System::IntPtr _afxInstance_k__BackingField; // 0x18
+		::System::IntPtr _afxInstance_k__BackingField; // 0x10
+		::System::IntPtr _handle_k__BackingField; // 0x18
 		::System::Void _ctor(::System::IntPtr a1, ::System::IntPtr a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::IntPtr, ::System::IntPtr))((::PBYTE)hIl2Cpp + CRIWARE_CRIATOMEXMIC_EFFECT_CTOR_OFFSET))(this, a1, a2);

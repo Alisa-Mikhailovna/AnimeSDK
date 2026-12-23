@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int LogLevel_TypeDefinitionIndex = 45444;
+	inline static constexpr unsigned int LogLevel_TypeDefinitionIndex = 46272;
 
 	enum class LogLevel : ::System::Int32
 	{

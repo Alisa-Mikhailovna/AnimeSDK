@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/Match3/GridTag.h"
 #include "unitysdk/System/Object.h"
 
-#define JDIDJHLDOMN_CTOR_OFFSET UNITYSDK_OFFSET(0xB8F9380)
+#define JDIDJHLDOMN_CTOR_OFFSET UNITYSDK_OFFSET(0xBFD9250)
 
-inline static constexpr unsigned int JDIDJHLDOMN_TypeDefinitionIndex = 67884;
+inline static constexpr unsigned int JDIDJHLDOMN_TypeDefinitionIndex = 69076;
 
 	class JDIDJHLDOMN : public ::System::Object
 	{

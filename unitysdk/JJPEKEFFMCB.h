@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByWeaknessCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJPEKEFFMCB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA31FB0)
-#define JJPEKEFFMCB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA32090)
+#define JJPEKEFFMCB_CTOR_OFFSET UNITYSDK_OFFSET(0xC11E830)
+#define JJPEKEFFMCB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC11E910)
 
-inline static constexpr unsigned int JJPEKEFFMCB_TypeDefinitionIndex = 56668;
+inline static constexpr unsigned int JJPEKEFFMCB_TypeDefinitionIndex = 57797;
 
 	class JJPEKEFFMCB
 	{

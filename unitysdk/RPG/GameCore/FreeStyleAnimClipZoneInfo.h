@@ -7,12 +7,12 @@ namespace RPG::GameCore { class AnimationZone; }
 namespace RPG::GameCore { class FreeStyleAnimClipZoneInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FREESTYLEANIMCLIPZONEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FD350)
-#define RPG_GAMECORE_FREESTYLEANIMCLIPZONEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FD1C0)
+#define RPG_GAMECORE_FREESTYLEANIMCLIPZONEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F792C40)
+#define RPG_GAMECORE_FREESTYLEANIMCLIPZONEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F792AB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleAnimClipZoneInfo_TypeDefinitionIndex = 16468;
+	inline static constexpr unsigned int FreeStyleAnimClipZoneInfo_TypeDefinitionIndex = 16899;
 
 	class FreeStyleAnimClipZoneInfo : public ::RPG::GameCore::JsonConfig
 	{

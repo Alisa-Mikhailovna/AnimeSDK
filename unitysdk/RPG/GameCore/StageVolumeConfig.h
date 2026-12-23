@@ -9,13 +9,13 @@ namespace RPG::GameCore { class StreamingSceneObjLodScaleVolumeComponentData; }
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STAGEVOLUMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED27EA0)
-#define RPG_GAMECORE_STAGEVOLUMECONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1ED27EB0)
-#define RPG_GAMECORE_STAGEVOLUMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED27C10)
+#define RPG_GAMECORE_STAGEVOLUMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC70870)
+#define RPG_GAMECORE_STAGEVOLUMECONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1FC708B0)
+#define RPG_GAMECORE_STAGEVOLUMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC705E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageVolumeConfig_TypeDefinitionIndex = 19339;
+	inline static constexpr unsigned int StageVolumeConfig_TypeDefinitionIndex = 19966;
 
 	class StageVolumeConfig : public ::RPG::GameCore::JsonConfig
 	{

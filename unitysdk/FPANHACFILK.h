@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckModifierCallBackModifierValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPANHACFILK_CTOR_OFFSET UNITYSDK_OFFSET(0x1683A8D0)
-#define FPANHACFILK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1683A900)
+#define FPANHACFILK_CTOR_OFFSET UNITYSDK_OFFSET(0x17336770)
+#define FPANHACFILK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x173367A0)
 
-inline static constexpr unsigned int FPANHACFILK_TypeDefinitionIndex = 55670;
+inline static constexpr unsigned int FPANHACFILK_TypeDefinitionIndex = 56799;
 
 	class FPANHACFILK
 	{

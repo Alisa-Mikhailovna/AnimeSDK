@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PetDiy
 {
-	inline static constexpr unsigned int PetDiyStatus_TypeDefinitionIndex = 76631;
+	inline static constexpr unsigned int PetDiyStatus_TypeDefinitionIndex = 77875;
 
 	enum class PetDiyStatus : ::System::Int32
 	{

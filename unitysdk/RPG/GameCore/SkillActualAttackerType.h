@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillActualAttackerType_TypeDefinitionIndex = 18358;
+	inline static constexpr unsigned int SkillActualAttackerType_TypeDefinitionIndex = 18978;
 
 	enum class SkillActualAttackerType : ::System::Int32
 	{

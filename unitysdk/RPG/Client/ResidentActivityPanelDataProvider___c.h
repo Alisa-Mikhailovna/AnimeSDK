@@ -6,31 +6,31 @@ namespace RPG::Client { class ActivityPanelDataResidentAdaptor; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_RESIDENTACTIVITYPANELDATAPROVIDER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE96D6F0)
-#define RPG_CLIENT_RESIDENTACTIVITYPANELDATAPROVIDER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE96D720)
-#define RPG_CLIENT_RESIDENTACTIVITYPANELDATAPROVIDER___C__GETDISPLAYRESIDENTACTIVITIES_B__0_0_OFFSET UNITYSDK_OFFSET(0xE96D730)
-#define RPG_CLIENT_RESIDENTACTIVITYPANELDATAPROVIDER___C__GETDISPLAYRESIDENTACTIVITIES_B__0_1_OFFSET UNITYSDK_OFFSET(0xE96D7D0)
+#define RPG_CLIENT_RESIDENTACTIVITYPANELDATAPROVIDER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF2E26E0)
+#define RPG_CLIENT_RESIDENTACTIVITYPANELDATAPROVIDER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF2E2710)
+#define RPG_CLIENT_RESIDENTACTIVITYPANELDATAPROVIDER___C__GETDISPLAYRESIDENTACTIVITIES_B__0_0_OFFSET UNITYSDK_OFFSET(0xF2E2720)
+#define RPG_CLIENT_RESIDENTACTIVITYPANELDATAPROVIDER___C__GETDISPLAYRESIDENTACTIVITIES_B__0_1_OFFSET UNITYSDK_OFFSET(0xF2E27C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ResidentActivityPanelDataProvider___c_TypeDefinitionIndex = 63179;
+	inline static constexpr unsigned int ResidentActivityPanelDataProvider___c_TypeDefinitionIndex = 64357;
 
 	class ResidentActivityPanelDataProvider___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AC70);
-		}
-
 		static ::System::Func_2<::RPG::Client::ActivityPanelData*, ::System::Boolean>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::RPG::Client::ActivityPanelData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AC78);
+			return (::System::Func_2<::RPG::Client::ActivityPanelData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B4A0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B4A8);
 		}
 
 		static ::System::Func_2<::RPG::Client::ActivityPanelData*, ::RPG::Client::ActivityPanelDataResidentAdaptor*>** StaticGet___9__0_1()
 		{
-			return (::System::Func_2<::RPG::Client::ActivityPanelData*, ::RPG::Client::ActivityPanelDataResidentAdaptor*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AC80);
+			return (::System::Func_2<::RPG::Client::ActivityPanelData*, ::RPG::Client::ActivityPanelDataResidentAdaptor*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B4B0);
 		}
 
 		static ::System::Void _cctor()

@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HideWaypoint; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_HIDEWAYPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97D810)
-#define RPG_GAMECORE_HIDEWAYPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E97D820)
-#define RPG_GAMECORE_HIDEWAYPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97D7D0)
+#define RPG_GAMECORE_HIDEWAYPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F857240)
+#define RPG_GAMECORE_HIDEWAYPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F857250)
+#define RPG_GAMECORE_HIDEWAYPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F857200)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HideWaypoint_TypeDefinitionIndex = 21208;
+	inline static constexpr unsigned int HideWaypoint_TypeDefinitionIndex = 21855;
 
 	class HideWaypoint : public ::RPG::GameCore::TaskConfig
 	{

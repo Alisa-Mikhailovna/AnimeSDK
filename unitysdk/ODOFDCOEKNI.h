@@ -6,12 +6,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ODOFDCOEKNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A70C0)
-#define ODOFDCOEKNI_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC6A72E0)
-#define ODOFDCOEKNI_FILTER_OFFSET UNITYSDK_OFFSET(0xC6A7230)
-#define ODOFDCOEKNI_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC6A7110)
+#define ODOFDCOEKNI_CTOR_OFFSET UNITYSDK_OFFSET(0xCEC4BC0)
+#define ODOFDCOEKNI_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCEC4DE0)
+#define ODOFDCOEKNI_FILTER_OFFSET UNITYSDK_OFFSET(0xCEC4D30)
+#define ODOFDCOEKNI_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xCEC4C10)
 
-inline static constexpr unsigned int ODOFDCOEKNI_TypeDefinitionIndex = 79982;
+inline static constexpr unsigned int ODOFDCOEKNI_TypeDefinitionIndex = 81563;
 
 	class ODOFDCOEKNI
 	{

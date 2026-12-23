@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class JCAOAPBEMJD;
 namespace System { class String; }
 
-#define JCAOAPBEMJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E202830)
-#define JCAOAPBEMJD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2026C0)
+#define JCAOAPBEMJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F08FA20)
+#define JCAOAPBEMJD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F08F8B0)
 
-inline static constexpr unsigned int JCAOAPBEMJD_TypeDefinitionIndex = 11625;
+inline static constexpr unsigned int JCAOAPBEMJD_TypeDefinitionIndex = 11988;
 
 	class JCAOAPBEMJD : public ::System::Object
 	{

@@ -6,9 +6,9 @@
 namespace R3 { template <typename T> class Observable_1; }
 namespace UnityEngine::Events { class UnityEvent; }
 
-#define AGEJMDMLAKO_PLNDEPCFOFE_OFFSET UNITYSDK_OFFSET(0xD5DE360)
+#define AGEJMDMLAKO_PLNDEPCFOFE_OFFSET UNITYSDK_OFFSET(0xF55CBD0)
 
-inline static constexpr unsigned int AGEJMDMLAKO_TypeDefinitionIndex = 51031;
+inline static constexpr unsigned int AGEJMDMLAKO_TypeDefinitionIndex = 52104;
 
 	class AGEJMDMLAKO : public ::System::Object
 	{

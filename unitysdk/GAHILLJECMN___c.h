@@ -4,18 +4,18 @@
 class GAHILLJECMN;
 namespace System { class Object; }
 
-#define GAHILLJECMN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F70A570)
-#define GAHILLJECMN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70A5B0)
-#define GAHILLJECMN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F70A5C0)
+#define GAHILLJECMN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205DC070)
+#define GAHILLJECMN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205DC0B0)
+#define GAHILLJECMN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205DC0C0)
 
-inline static constexpr unsigned int GAHILLJECMN___c_TypeDefinitionIndex = 28633;
+inline static constexpr unsigned int GAHILLJECMN___c_TypeDefinitionIndex = 29393;
 
 	class GAHILLJECMN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x546B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60990);
 		}
 
 		static ::System::Void _cctor()

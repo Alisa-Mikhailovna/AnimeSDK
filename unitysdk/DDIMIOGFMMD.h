@@ -4,10 +4,10 @@
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class GridFightRole; }
 
-#define DDIMIOGFMMD_CTOR_OFFSET UNITYSDK_OFFSET(0xEE25EE0)
-#define DDIMIOGFMMD_DPJAHBLOBOM_OFFSET UNITYSDK_OFFSET(0xEE25E90)
+#define DDIMIOGFMMD_CTOR_OFFSET UNITYSDK_OFFSET(0xFB6B880)
+#define DDIMIOGFMMD_DPJAHBLOBOM_OFFSET UNITYSDK_OFFSET(0xFB6B830)
 
-inline static constexpr unsigned int DDIMIOGFMMD_TypeDefinitionIndex = 66886;
+inline static constexpr unsigned int DDIMIOGFMMD_TypeDefinitionIndex = 68079;
 
 	class DDIMIOGFMMD : public ::DLKIJPKFOFO
 	{

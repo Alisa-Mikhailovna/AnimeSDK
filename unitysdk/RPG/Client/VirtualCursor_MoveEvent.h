@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_VIRTUALCURSOR_MOVEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xEF15F90)
+#define RPG_CLIENT_VIRTUALCURSOR_MOVEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xF90BAE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VirtualCursor_MoveEvent_TypeDefinitionIndex = 75349;
+	inline static constexpr unsigned int VirtualCursor_MoveEvent_TypeDefinitionIndex = 76583;
 
 	class VirtualCursor_MoveEvent
 	{

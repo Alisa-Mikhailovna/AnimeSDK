@@ -3,16 +3,16 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HLFHEENBEPJ___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB80F0)
-#define HLFHEENBEPJ___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x16CB8100)
+#define HLFHEENBEPJ___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x178353F0)
+#define HLFHEENBEPJ___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x17835400)
 
-inline static constexpr unsigned int HLFHEENBEPJ___c__DisplayClass1_0_TypeDefinitionIndex = 53973;
+inline static constexpr unsigned int HLFHEENBEPJ___c__DisplayClass1_0_TypeDefinitionIndex = 55102;
 
 	class HLFHEENBEPJ___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::System::String* ownerToken; // 0x10
-		::System::String* uniqueName; // 0x18
+		::System::String* uniqueName; // 0x10
+		::System::String* ownerToken; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HLFHEENBEPJ___C__DISPLAYCLASS1_0_CTOR_OFFSET))(this);

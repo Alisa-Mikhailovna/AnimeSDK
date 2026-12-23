@@ -5,7 +5,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RPG
 {
-	inline static constexpr unsigned int PriorityLinkableNodeList_1_TypeDefinitionIndex = 6404;
+	inline static constexpr unsigned int PriorityLinkableNodeList_1_TypeDefinitionIndex = 6417;
 
 	template <typename T>
 	class PriorityLinkableNodeList_1 : public ::System::Object

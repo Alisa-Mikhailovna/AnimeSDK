@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureSubmitSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ALGDMNMOPPK_CTOR_OFFSET UNITYSDK_OFFSET(0x163D69D0)
-#define ALGDMNMOPPK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163D6A00)
+#define ALGDMNMOPPK_CTOR_OFFSET UNITYSDK_OFFSET(0x16D4CA10)
+#define ALGDMNMOPPK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D4CA40)
 
-inline static constexpr unsigned int ALGDMNMOPPK_TypeDefinitionIndex = 59152;
+inline static constexpr unsigned int ALGDMNMOPPK_TypeDefinitionIndex = 60284;
 
 	class ALGDMNMOPPK
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/EventType.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define KANBIAICKPI_CTOR_OFFSET UNITYSDK_OFFSET(0xBB4DF00)
-#define KANBIAICKPI_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xBB63B10)
+#define KANBIAICKPI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1EA450)
+#define KANBIAICKPI_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC1FFD40)
 
-inline static constexpr unsigned int KANBIAICKPI_TypeDefinitionIndex = 57860;
+inline static constexpr unsigned int KANBIAICKPI_TypeDefinitionIndex = 58991;
 
 	class KANBIAICKPI : public ::HMFOPIJNNDI
 	{

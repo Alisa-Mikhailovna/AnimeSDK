@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_AUDIORECORDINGANNOTATOR_AUDIONODE_CTOR_OFFSET UNITYSDK_OFFSET(0xF36B750)
+#define RPGTOOLS_AUDIORECORDINGANNOTATOR_AUDIONODE_CTOR_OFFSET UNITYSDK_OFFSET(0xFD3E3B0)
 
 namespace RPGTools::AudioRecordingAnnotator
 {
-	inline static constexpr unsigned int AudioNode_TypeDefinitionIndex = 50040;
+	inline static constexpr unsigned int AudioNode_TypeDefinitionIndex = 50904;
 
 	class AudioNode : public ::System::Object
 	{

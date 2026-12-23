@@ -4,18 +4,18 @@
 class NOPOBDIIFIA;
 namespace System { class Object; }
 
-#define NOPOBDIIFIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F086930)
-#define NOPOBDIIFIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F086960)
-#define NOPOBDIIFIA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F086970)
+#define NOPOBDIIFIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF4AD10)
+#define NOPOBDIIFIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF4AD40)
+#define NOPOBDIIFIA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FF4AD50)
 
-inline static constexpr unsigned int NOPOBDIIFIA___c_TypeDefinitionIndex = 35076;
+inline static constexpr unsigned int NOPOBDIIFIA___c_TypeDefinitionIndex = 35834;
 
 	class NOPOBDIIFIA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72C10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FA50);
 		}
 
 		static ::System::Void _cctor()

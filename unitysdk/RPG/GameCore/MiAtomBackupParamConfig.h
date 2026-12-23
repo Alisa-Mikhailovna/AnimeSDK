@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MiAtomBackupParamConfig; }
 
-#define RPG_GAMECORE_MIATOMBACKUPPARAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA99750)
-#define RPG_GAMECORE_MIATOMBACKUPPARAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA99710)
+#define RPG_GAMECORE_MIATOMBACKUPPARAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F943910)
+#define RPG_GAMECORE_MIATOMBACKUPPARAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9438D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MiAtomBackupParamConfig_TypeDefinitionIndex = 17225;
+	inline static constexpr unsigned int MiAtomBackupParamConfig_TypeDefinitionIndex = 17840;
 
 	class MiAtomBackupParamConfig : public ::RPG::GameCore::JsonConfig
 	{

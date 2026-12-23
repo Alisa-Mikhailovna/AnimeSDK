@@ -6,12 +6,12 @@ namespace RPG::GameCore { class StageLodMapConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_STAGELODMAPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED22C90)
-#define RPG_GAMECORE_STAGELODMAPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED22B50)
+#define RPG_GAMECORE_STAGELODMAPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6AA80)
+#define RPG_GAMECORE_STAGELODMAPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6A940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageLodMapConfig_TypeDefinitionIndex = 19394;
+	inline static constexpr unsigned int StageLodMapConfig_TypeDefinitionIndex = 20021;
 
 	class StageLodMapConfig : public ::RPG::GameCore::JsonConfig
 	{

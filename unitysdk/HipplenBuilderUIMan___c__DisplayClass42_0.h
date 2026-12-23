@@ -4,10 +4,10 @@
 class HipplenBuilderBuffAsset_BuffConfig;
 class HipplenBuilderUIMan;
 
-#define HIPPLENBUILDERUIMAN___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D94D50)
-#define HIPPLENBUILDERUIMAN___C__DISPLAYCLASS42_0__OPENBUFFSELECTIONPANEL_B__0_OFFSET UNITYSDK_OFFSET(0x16D9A0F0)
+#define HIPPLENBUILDERUIMAN___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0x178DADC0)
+#define HIPPLENBUILDERUIMAN___C__DISPLAYCLASS42_0__OPENBUFFSELECTIONPANEL_B__0_OFFSET UNITYSDK_OFFSET(0x178DC5E0)
 
-inline static constexpr unsigned int HipplenBuilderUIMan___c__DisplayClass42_0_TypeDefinitionIndex = 48246;
+inline static constexpr unsigned int HipplenBuilderUIMan___c__DisplayClass42_0_TypeDefinitionIndex = 49092;
 
 	class HipplenBuilderUIMan___c__DisplayClass42_0 : public ::System::Object
 	{

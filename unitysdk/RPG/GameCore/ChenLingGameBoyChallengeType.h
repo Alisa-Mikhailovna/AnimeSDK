@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingGameBoyChallengeType_TypeDefinitionIndex = 14257;
+	inline static constexpr unsigned int ChenLingGameBoyChallengeType_TypeDefinitionIndex = 14623;
 
 	enum class ChenLingGameBoyChallengeType : ::System::Int32
 	{

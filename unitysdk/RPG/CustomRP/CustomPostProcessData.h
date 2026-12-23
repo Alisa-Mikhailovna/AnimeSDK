@@ -5,12 +5,12 @@ namespace RPG::CustomRP { class CustomPostProcessData_CustomShaderResources; }
 namespace RPG::CustomRP { class CustomPostProcessData_CustomTextureResources; }
 namespace RPG::CustomRP { class CustomPostProcessData_CustomUIShaderResources; }
 
-#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDCA1C0)
-#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSDATA_RELOADRES_OFFSET UNITYSDK_OFFSET(0x1DDCA1B0)
+#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC31E20)
+#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSDATA_RELOADRES_OFFSET UNITYSDK_OFFSET(0x1EC31E10)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CustomPostProcessData_TypeDefinitionIndex = 38698;
+	inline static constexpr unsigned int CustomPostProcessData_TypeDefinitionIndex = 39358;
 
 	class CustomPostProcessData : public ::UnityEngine::ScriptableObject
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class LockStepStatus; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EBBJLKPNGLL_CTOR_OFFSET UNITYSDK_OFFSET(0x13A99500)
-#define EBBJLKPNGLL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x13A99510)
-#define EBBJLKPNGLL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13A99550)
-#define EBBJLKPNGLL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x13A99650)
-#define EBBJLKPNGLL_TICK_OFFSET UNITYSDK_OFFSET(0x13A996A0)
+#define EBBJLKPNGLL_CTOR_OFFSET UNITYSDK_OFFSET(0x14B210D0)
+#define EBBJLKPNGLL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14B210E0)
+#define EBBJLKPNGLL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B21120)
+#define EBBJLKPNGLL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x14B21220)
+#define EBBJLKPNGLL_TICK_OFFSET UNITYSDK_OFFSET(0x14B21270)
 
-inline static constexpr unsigned int EBBJLKPNGLL_TypeDefinitionIndex = 56331;
+inline static constexpr unsigned int EBBJLKPNGLL_TypeDefinitionIndex = 57460;
 
 	class EBBJLKPNGLL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::LockStepStatus* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::LockStepStatus* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::LockStepStatus* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::LockStepStatus*))((::PBYTE)hIl2Cpp + EBBJLKPNGLL_CTOR_OFFSET))(this, a1, a2);

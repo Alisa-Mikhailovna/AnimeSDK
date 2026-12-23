@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ShowHalfScreenPage; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWHALFSCREENPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF22C0)
-#define RPG_GAMECORE_SHOWHALFSCREENPAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF22D0)
-#define RPG_GAMECORE_SHOWHALFSCREENPAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF2280)
+#define RPG_GAMECORE_SHOWHALFSCREENPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC39C40)
+#define RPG_GAMECORE_SHOWHALFSCREENPAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC39C50)
+#define RPG_GAMECORE_SHOWHALFSCREENPAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC39C00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowHalfScreenPage_TypeDefinitionIndex = 20803;
+	inline static constexpr unsigned int ShowHalfScreenPage_TypeDefinitionIndex = 21450;
 
 	class ShowHalfScreenPage : public ::RPG::GameCore::TaskConfig
 	{

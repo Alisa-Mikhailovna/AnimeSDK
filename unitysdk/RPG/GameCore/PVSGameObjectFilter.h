@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PVSGameObjectFilter; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PVSGAMEOBJECTFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB03A00)
-#define RPG_GAMECORE_PVSGAMEOBJECTFILTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB03840)
+#define RPG_GAMECORE_PVSGAMEOBJECTFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9ADFD0)
+#define RPG_GAMECORE_PVSGAMEOBJECTFILTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9ADE10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PVSGameObjectFilter_TypeDefinitionIndex = 19366;
+	inline static constexpr unsigned int PVSGameObjectFilter_TypeDefinitionIndex = 19993;
 
 	class PVSGameObjectFilter : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DebateSpecialItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DEBATESPECIALITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E807D00)
-#define RPG_GAMECORE_DEBATESPECIALITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E807BD0)
+#define RPG_GAMECORE_DEBATESPECIALITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C79A0)
+#define RPG_GAMECORE_DEBATESPECIALITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6C7870)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DebateSpecialItem_TypeDefinitionIndex = 22319;
+	inline static constexpr unsigned int DebateSpecialItem_TypeDefinitionIndex = 22966;
 
 	class DebateSpecialItem : public ::RPG::GameCore::JsonConfig
 	{

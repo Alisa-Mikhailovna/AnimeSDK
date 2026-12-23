@@ -3,10 +3,10 @@
 class NJACMDCJMBH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define AFPCAOHNFFE_CTOR_OFFSET UNITYSDK_OFFSET(0xD5D4730)
-#define AFPCAOHNFFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5D4760)
+#define AFPCAOHNFFE_CTOR_OFFSET UNITYSDK_OFFSET(0xDABEAE0)
+#define AFPCAOHNFFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDABEB10)
 
-inline static constexpr unsigned int AFPCAOHNFFE_TypeDefinitionIndex = 54023;
+inline static constexpr unsigned int AFPCAOHNFFE_TypeDefinitionIndex = 55152;
 
 	class AFPCAOHNFFE
 	{

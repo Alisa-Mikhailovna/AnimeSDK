@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_FULLBODYIKLIMBCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDA13680)
+#define RPG_CLIENT_FULLBODYIKLIMBCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE39E620)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FullBodyIKLimbConfig_TypeDefinitionIndex = 70551;
+	inline static constexpr unsigned int FullBodyIKLimbConfig_TypeDefinitionIndex = 71753;
 
 	class FullBodyIKLimbConfig : public ::System::Object
 	{

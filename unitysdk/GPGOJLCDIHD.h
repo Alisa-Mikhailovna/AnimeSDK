@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/DesignDataShortNameHash.h"
 
-#define GPGOJLCDIHD_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x3E767B0)
+#define GPGOJLCDIHD_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x3EC4530)
 
-inline static constexpr unsigned int GPGOJLCDIHD_TypeDefinitionIndex = 42401;
+inline static constexpr unsigned int GPGOJLCDIHD_TypeDefinitionIndex = 43046;
 
 	struct alignas(4) GPGOJLCDIHD
 	{

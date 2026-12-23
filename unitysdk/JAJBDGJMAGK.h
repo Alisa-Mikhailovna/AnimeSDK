@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/AvatarCreateType.h"
 namespace RPG::GameCore { class AvatarDataComponent; }
 
-#define JAJBDGJMAGK_CTOR_OFFSET UNITYSDK_OFFSET(0xB88BAD0)
-#define JAJBDGJMAGK_KFHCMJCFINH_OFFSET UNITYSDK_OFFSET(0xB88BAE0)
+#define JAJBDGJMAGK_CTOR_OFFSET UNITYSDK_OFFSET(0xBF60D80)
+#define JAJBDGJMAGK_KFHCMJCFINH_OFFSET UNITYSDK_OFFSET(0xBF60D90)
 
-inline static constexpr unsigned int JAJBDGJMAGK_TypeDefinitionIndex = 58100;
+inline static constexpr unsigned int JAJBDGJMAGK_TypeDefinitionIndex = 59232;
 
 	class JAJBDGJMAGK : public ::ADILGMDJEJF
 	{

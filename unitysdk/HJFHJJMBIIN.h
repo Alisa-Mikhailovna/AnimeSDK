@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsRotatableTimeRewindTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HJFHJJMBIIN_CTOR_OFFSET UNITYSDK_OFFSET(0x16C6F920)
-#define HJFHJJMBIIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C6F950)
+#define HJFHJJMBIIN_CTOR_OFFSET UNITYSDK_OFFSET(0x177EB7B0)
+#define HJFHJJMBIIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x177EB7E0)
 
-inline static constexpr unsigned int HJFHJJMBIIN_TypeDefinitionIndex = 54529;
+inline static constexpr unsigned int HJFHJJMBIIN_TypeDefinitionIndex = 55658;
 
 	class HJFHJJMBIIN
 	{

@@ -4,18 +4,18 @@
 class KEKEOMIMNFI;
 namespace System { class Object; }
 
-#define KEKEOMIMNFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB23780)
-#define KEKEOMIMNFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB237C0)
-#define KEKEOMIMNFI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FB237D0)
+#define KEKEOMIMNFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209FE650)
+#define KEKEOMIMNFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209FE690)
+#define KEKEOMIMNFI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x209FE6A0)
 
-inline static constexpr unsigned int KEKEOMIMNFI___c_TypeDefinitionIndex = 27237;
+inline static constexpr unsigned int KEKEOMIMNFI___c_TypeDefinitionIndex = 27955;
 
 	class KEKEOMIMNFI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA520);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60E20);
 		}
 
 		static ::System::Void _cctor()

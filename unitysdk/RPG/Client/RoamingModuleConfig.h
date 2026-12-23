@@ -6,12 +6,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_ROAMINGMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE996D40)
-#define RPG_CLIENT_ROAMINGMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xE996CF0)
+#define RPG_CLIENT_ROAMINGMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF353F30)
+#define RPG_CLIENT_ROAMINGMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xF353EE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RoamingModuleConfig_TypeDefinitionIndex = 71642;
+	inline static constexpr unsigned int RoamingModuleConfig_TypeDefinitionIndex = 72853;
 
 	class RoamingModuleConfig : public ::RPG::Client::CameraModuleConfigBase
 	{

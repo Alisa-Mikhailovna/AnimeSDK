@@ -3,10 +3,10 @@
 #include "unitysdk/JNOCOHFFHCP.h"
 namespace RPG::GameCore { class PropComponent; }
 
-#define IONBAHLIGMI_CTOR_OFFSET UNITYSDK_OFFSET(0xB847980)
-#define IONBAHLIGMI_GET_ICONID_OFFSET UNITYSDK_OFFSET(0xB8478C0)
+#define IONBAHLIGMI_CTOR_OFFSET UNITYSDK_OFFSET(0xBF19700)
+#define IONBAHLIGMI_GET_ICONID_OFFSET UNITYSDK_OFFSET(0xBF19640)
 
-inline static constexpr unsigned int IONBAHLIGMI_TypeDefinitionIndex = 62022;
+inline static constexpr unsigned int IONBAHLIGMI_TypeDefinitionIndex = 63183;
 
 	class IONBAHLIGMI : public ::JNOCOHFFHCP
 	{

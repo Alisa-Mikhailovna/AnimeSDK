@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Marble
 {
-	inline static constexpr unsigned int ShapeType_TypeDefinitionIndex = 44066;
+	inline static constexpr unsigned int ShapeType_TypeDefinitionIndex = 44724;
 
 	enum class ShapeType : ::System::Int32
 	{

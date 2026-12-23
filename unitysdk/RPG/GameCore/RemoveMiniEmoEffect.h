@@ -6,13 +6,13 @@ namespace RPG::GameCore { class RemoveMiniEmoEffect; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_REMOVEMINIEMOEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB9E190)
-#define RPG_GAMECORE_REMOVEMINIEMOEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB9E1D0)
-#define RPG_GAMECORE_REMOVEMINIEMOEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB9E130)
+#define RPG_GAMECORE_REMOVEMINIEMOEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA76280)
+#define RPG_GAMECORE_REMOVEMINIEMOEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA762C0)
+#define RPG_GAMECORE_REMOVEMINIEMOEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA76220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RemoveMiniEmoEffect_TypeDefinitionIndex = 22255;
+	inline static constexpr unsigned int RemoveMiniEmoEffect_TypeDefinitionIndex = 22902;
 
 	class RemoveMiniEmoEffect : public ::RPG::GameCore::TaskConfig
 	{

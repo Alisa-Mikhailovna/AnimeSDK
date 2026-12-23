@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TeamModule_TeleportState_TypeDefinitionIndex = 70076;
+	inline static constexpr unsigned int TeamModule_TeleportState_TypeDefinitionIndex = 71278;
 
 	enum class TeamModule_TeleportState : ::System::Int32
 	{

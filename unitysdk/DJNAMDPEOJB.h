@@ -4,21 +4,21 @@
 #include "unitysdk/System/RuntimeTypeHandle.h"
 namespace System { class String; }
 
-#define DJNAMDPEOJB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBEF4E0)
+#define DJNAMDPEOJB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA5F300)
 
-inline static constexpr unsigned int DJNAMDPEOJB_TypeDefinitionIndex = 43775;
+inline static constexpr unsigned int DJNAMDPEOJB_TypeDefinitionIndex = 44431;
 
 	class DJNAMDPEOJB : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::RuntimeTypeHandle>** StaticGet_FJFMMIIMAGL()
 		{
-			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "DJNAMDPEOJB")->GetStaticField(0x1AD50);
+			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "DJNAMDPEOJB")->GetStaticField(0x1E870);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_MLFGMEBDJLD()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DJNAMDPEOJB")->GetStaticField(0x1AD58);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DJNAMDPEOJB")->GetStaticField(0x1E878);
 		}
 
 		// static const ::System::Object KGNLOJIHHAD; // 0x0

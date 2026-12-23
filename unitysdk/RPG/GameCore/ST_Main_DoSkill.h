@@ -7,13 +7,13 @@ namespace RPG::GameCore { class PointQueryConfig; }
 namespace RPG::GameCore { class ST_Main_DoSkill; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ST_MAIN_DOSKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC8DEC0)
-#define RPG_GAMECORE_ST_MAIN_DOSKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC8DED0)
-#define RPG_GAMECORE_ST_MAIN_DOSKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC8DE90)
+#define RPG_GAMECORE_ST_MAIN_DOSKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB35170)
+#define RPG_GAMECORE_ST_MAIN_DOSKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB35180)
+#define RPG_GAMECORE_ST_MAIN_DOSKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB35140)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_Main_DoSkill_TypeDefinitionIndex = 20430;
+	inline static constexpr unsigned int ST_Main_DoSkill_TypeDefinitionIndex = 21077;
 
 	class ST_Main_DoSkill : public ::RPG::GameCore::STTaskConfig
 	{

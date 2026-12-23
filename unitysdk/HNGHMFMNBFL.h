@@ -3,10 +3,10 @@
 #include "unitysdk/DBGIKHLJJMH.h"
 #include "unitysdk/System/Object.h"
 
-#define HNGHMFMNBFL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DCB7A80)
-#define HNGHMFMNBFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB7AE0)
+#define HNGHMFMNBFL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EB2A930)
+#define HNGHMFMNBFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2A990)
 
-inline static constexpr unsigned int HNGHMFMNBFL_TypeDefinitionIndex = 43046;
+inline static constexpr unsigned int HNGHMFMNBFL_TypeDefinitionIndex = 43692;
 
 	class HNGHMFMNBFL : public ::System::Object
 	{

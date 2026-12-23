@@ -4,11 +4,11 @@
 #include "unitysdk/ScenenLightManager/LightTypeID.h"
 #include "unitysdk/System/Object.h"
 
-#define SCENENLIGHTMANAGER_MINIMALLIGHTIMPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF47F9D0)
+#define SCENENLIGHTMANAGER_MINIMALLIGHTIMPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE541D0)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int MinimalLightImportData_TypeDefinitionIndex = 50219;
+	inline static constexpr unsigned int MinimalLightImportData_TypeDefinitionIndex = 51076;
 
 	class MinimalLightImportData : public ::System::Object
 	{

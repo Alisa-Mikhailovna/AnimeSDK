@@ -11,44 +11,44 @@ namespace RPG::GameCore { class AvatarSkillTreeRow; }
 namespace RPG::GameCore { class ItemConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AVATARSKILLTREEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E64F760)
-#define RPG_GAMECORE_AVATARSKILLTREEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1E64D180)
-#define RPG_GAMECORE_AVATARSKILLTREEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E64D950)
-#define RPG_GAMECORE_AVATARSKILLTREEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1E64F6C0)
-#define RPG_GAMECORE_AVATARSKILLTREEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1E64F720)
+#define RPG_GAMECORE_AVATARSKILLTREEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EA0D0)
+#define RPG_GAMECORE_AVATARSKILLTREEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1F4E7AF0)
+#define RPG_GAMECORE_AVATARSKILLTREEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4E82C0)
+#define RPG_GAMECORE_AVATARSKILLTREEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1F4EA030)
+#define RPG_GAMECORE_AVATARSKILLTREEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1F4EA090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarSkillTreeRow_TypeDefinitionIndex = 12791;
+	inline static constexpr unsigned int AvatarSkillTreeRow_TypeDefinitionIndex = 13153;
 
 	class AvatarSkillTreeRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* PrePoint; // 0x10
-		::Il2CppArray<::RPG::GameCore::ItemConfig*>* MaterialList; // 0x18
+		::Il2CppArray<::System::UInt32>* SimpleExtraEffectIDList; // 0x10
+		::System::String* IconPath; // 0x18
 		::System::String* PointName; // 0x20
-		::System::String* SimplePointDesc; // 0x28
-		::System::String* IconPath; // 0x30
-		::Il2CppArray<::System::UInt32>* ExtraEffectIDList; // 0x38
-		::Il2CppArray<::RPG::GameCore::AvatarPropertyValue*>* StatusAddList; // 0x40
-		::System::String* PointDesc; // 0x48
-		::Il2CppArray<::System::UInt32>* SimpleExtraEffectIDList; // 0x50
-		::System::String* AbilityName; // 0x58
-		::Il2CppArray<::System::UInt32>* LevelUpSkillID; // 0x60
-		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x68
-		::System::Boolean DefaultUnlock; // 0x70
+		::System::String* PointDesc; // 0x28
+		::Il2CppArray<::RPG::GameCore::AvatarPropertyValue*>* StatusAddList; // 0x30
+		::Il2CppArray<::System::UInt32>* PrePoint; // 0x38
+		::Il2CppArray<::System::UInt32>* ExtraEffectIDList; // 0x40
+		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x48
+		::System::String* SimplePointDesc; // 0x50
+		::Il2CppArray<::System::UInt32>* LevelUpSkillID; // 0x58
+		::Il2CppArray<::RPG::GameCore::ItemConfig*>* MaterialList; // 0x60
+		::System::String* AbilityName; // 0x68
+		::RPG::GameCore::AvatarSkillTreeAnchorType AnchorType; // 0x70
+		::System::UInt32 AvatarPromotionLimit; // 0x74
+		::System::UInt32 Level; // 0x78
+		::System::UInt32 EnhancedID; // 0x7C
+		::System::UInt32 AvatarLevelLimit; // 0x80
+		::System::UInt32 PointType; // 0x84
+		::System::UInt32 AvatarID; // 0x88
+		::System::UInt32 PointID; // 0x8C
+		::System::UInt32 RecommendPriority; // 0x90
+		::System::Boolean DefaultUnlock; // 0x94
 		::System::Byte _padding0[0x3];
-		::System::UInt32 MaxLevel; // 0x74
-		::RPG::GameCore::AvatarSkillTreeAnchorType AnchorType; // 0x78
-		::System::UInt32 PointID; // 0x7C
-		::System::UInt32 AvatarPromotionLimit; // 0x80
-		::System::UInt32 EnhancedID; // 0x84
-		::System::UInt32 AvatarLevelLimit; // 0x88
-		::RPG::GameCore::AvatarSkillTreePointTriggerKey PointTriggerKey; // 0x8C
-		::System::UInt32 Level; // 0x90
-		::System::UInt32 PointType; // 0x94
-		::System::UInt32 AvatarID; // 0x98
-		::System::UInt32 RecommendPriority; // 0x9C
+		::RPG::GameCore::AvatarSkillTreePointTriggerKey PointTriggerKey; // 0x98
+		::System::UInt32 MaxLevel; // 0x9C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_AVATARSKILLTREEROW_CTOR_OFFSET))(this);

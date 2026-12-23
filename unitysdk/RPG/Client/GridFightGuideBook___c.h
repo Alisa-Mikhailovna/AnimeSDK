@@ -6,31 +6,31 @@ namespace RPG::GameCore { class GridFightSeasonGuideQuestConfigRow; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGUIDEBOOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDBCEA40)
-#define RPG_CLIENT_GRIDFIGHTGUIDEBOOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDBCEA70)
-#define RPG_CLIENT_GRIDFIGHTGUIDEBOOK___C__SYNC_B__35_0_OFFSET UNITYSDK_OFFSET(0xDBCEA80)
-#define RPG_CLIENT_GRIDFIGHTGUIDEBOOK___C__SYNC_B__35_1_OFFSET UNITYSDK_OFFSET(0xDBCEAC0)
+#define RPG_CLIENT_GRIDFIGHTGUIDEBOOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE4F0D00)
+#define RPG_CLIENT_GRIDFIGHTGUIDEBOOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE4F0D30)
+#define RPG_CLIENT_GRIDFIGHTGUIDEBOOK___C__SYNC_B__35_0_OFFSET UNITYSDK_OFFSET(0xE4F0D40)
+#define RPG_CLIENT_GRIDFIGHTGUIDEBOOK___C__SYNC_B__35_1_OFFSET UNITYSDK_OFFSET(0xE4F0D80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGuideBook___c_TypeDefinitionIndex = 66447;
+	inline static constexpr unsigned int GridFightGuideBook___c_TypeDefinitionIndex = 67637;
 
 	class GridFightGuideBook___c : public ::System::Object
 	{
 	public:
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xD6E0);
+		}
+
 		static ::System::Comparison_1<::RPG::GameCore::GridFightGuideQuestConfigRow*>** StaticGet___9__35_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::GridFightGuideQuestConfigRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72240);
+			return (::System::Comparison_1<::RPG::GameCore::GridFightGuideQuestConfigRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xD6E8);
 		}
 
 		static ::System::Comparison_1<::RPG::GameCore::GridFightSeasonGuideQuestConfigRow*>** StaticGet___9__35_1()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::GridFightSeasonGuideQuestConfigRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72248);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72250);
+			return (::System::Comparison_1<::RPG::GameCore::GridFightSeasonGuideQuestConfigRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xD6F0);
 		}
 
 		static ::System::Void _cctor()

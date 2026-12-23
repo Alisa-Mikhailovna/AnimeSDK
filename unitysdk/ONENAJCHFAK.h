@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByTeamRound; }
 
-#define ONENAJCHFAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB613C0)
-#define ONENAJCHFAK_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DB613E0)
+#define ONENAJCHFAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BC950)
+#define ONENAJCHFAK_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1E9BC970)
 
-inline static constexpr unsigned int ONENAJCHFAK_TypeDefinitionIndex = 44137;
+inline static constexpr unsigned int ONENAJCHFAK_TypeDefinitionIndex = 44795;
 
 	class ONENAJCHFAK : public ::LHJPMDPJPEC
 	{

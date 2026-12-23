@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightTrackRoleState_TypeDefinitionIndex = 66985;
+	inline static constexpr unsigned int GridFightSpotLightTrackRoleState_TypeDefinitionIndex = 68177;
 
 	enum class GridFightSpotLightTrackRoleState : ::System::Int32
 	{

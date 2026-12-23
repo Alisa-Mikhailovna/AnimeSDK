@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPamAnchorContinous; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PCINGGOAJCH_CTOR_OFFSET UNITYSDK_OFFSET(0xC906180)
-#define PCINGGOAJCH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC9061B0)
+#define PCINGGOAJCH_CTOR_OFFSET UNITYSDK_OFFSET(0xD116DC0)
+#define PCINGGOAJCH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD116DF0)
 
-inline static constexpr unsigned int PCINGGOAJCH_TypeDefinitionIndex = 54318;
+inline static constexpr unsigned int PCINGGOAJCH_TypeDefinitionIndex = 55447;
 
 	class PCINGGOAJCH
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int NormalsMode_TypeDefinitionIndex = 46830;
+	inline static constexpr unsigned int NormalsMode_TypeDefinitionIndex = 47658;
 
 	enum class NormalsMode : ::System::Int32
 	{

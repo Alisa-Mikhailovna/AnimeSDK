@@ -6,12 +6,12 @@ namespace System { class Action; }
 namespace System { class Exception; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_COROUTINEUTILS___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEF2B50)
-#define RPG_CLIENT_COROUTINEUTILS___C__DISPLAYCLASS22_0__INVOKEAFTERFRAMESPROMISE_B__0_OFFSET UNITYSDK_OFFSET(0x1FEF3030)
+#define RPG_CLIENT_COROUTINEUTILS___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0x20DC1E70)
+#define RPG_CLIENT_COROUTINEUTILS___C__DISPLAYCLASS22_0__INVOKEAFTERFRAMESPROMISE_B__0_OFFSET UNITYSDK_OFFSET(0x20DC2350)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CoroutineUtils___c__DisplayClass22_0_TypeDefinitionIndex = 36154;
+	inline static constexpr unsigned int CoroutineUtils___c__DisplayClass22_0_TypeDefinitionIndex = 36912;
 
 	class CoroutineUtils___c__DisplayClass22_0 : public ::System::Object
 	{

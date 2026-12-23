@@ -7,25 +7,25 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace UnityEngine::ProBuilder { class Vertex; }
 
-#define UNITYENGINE_PROBUILDER_MESHUTILITY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204FC300)
-#define UNITYENGINE_PROBUILDER_MESHUTILITY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204FC340)
-#define UNITYENGINE_PROBUILDER_MESHUTILITY___C__COLLAPSESHAREDVERTICES_B__10_0_OFFSET UNITYSDK_OFFSET(0x204FC350)
+#define UNITYENGINE_PROBUILDER_MESHUTILITY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x213F3840)
+#define UNITYENGINE_PROBUILDER_MESHUTILITY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x213F3880)
+#define UNITYENGINE_PROBUILDER_MESHUTILITY___C__COLLAPSESHAREDVERTICES_B__10_0_OFFSET UNITYSDK_OFFSET(0x213F3890)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int MeshUtility___c_TypeDefinitionIndex = 45453;
+	inline static constexpr unsigned int MeshUtility___c_TypeDefinitionIndex = 46281;
 
 	class MeshUtility___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Collections::Generic::Dictionary_2<::UnityEngine::ProBuilder::Vertex*, ::System::Int32>*, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ProBuilder::Vertex*>*>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::Dictionary_2<::UnityEngine::ProBuilder::Vertex*, ::System::Int32>*, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ProBuilder::Vertex*>*>**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x67FC0);
+			return (::System::Func_2<::System::Collections::Generic::Dictionary_2<::UnityEngine::ProBuilder::Vertex*, ::System::Int32>*, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::ProBuilder::Vertex*>*>**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x43060);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x67FC8);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x43068);
 		}
 
 		static ::System::Void _cctor()

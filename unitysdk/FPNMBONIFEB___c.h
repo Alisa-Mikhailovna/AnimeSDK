@@ -4,18 +4,18 @@
 class FPNMBONIFEB;
 namespace System { class Object; }
 
-#define FPNMBONIFEB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6FDEB0)
-#define FPNMBONIFEB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FDEF0)
-#define FPNMBONIFEB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F6FDF00)
+#define FPNMBONIFEB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205CFA40)
+#define FPNMBONIFEB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205CFA80)
+#define FPNMBONIFEB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x205CFA90)
 
-inline static constexpr unsigned int FPNMBONIFEB___c_TypeDefinitionIndex = 34251;
+inline static constexpr unsigned int FPNMBONIFEB___c_TypeDefinitionIndex = 35009;
 
 	class FPNMBONIFEB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52CF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F330);
 		}
 
 		static ::System::Void _cctor()

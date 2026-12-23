@@ -6,11 +6,11 @@ namespace HoudiniEngineUnity { class TOPNodeTags; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOUDINIENGINEUNITY_HEU_TOPNETWORKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB11280)
+#define HOUDINIENGINEUNITY_HEU_TOPNETWORKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D92CB60)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_TOPNetworkData_TypeDefinitionIndex = 41513;
+	inline static constexpr unsigned int HEU_TOPNetworkData_TypeDefinitionIndex = 42171;
 
 	class HEU_TOPNetworkData : public ::System::Object
 	{

@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class IAJGGEMFOMB;
-class JNLFJMBAKKA_DAGLEBBMHEF;
+class JNLFJMBAKKA_OFJILAALDAM;
 
-#define JNLFJMBAKKA___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB5EA0)
-#define JNLFJMBAKKA___C__DISPLAYCLASS16_0___ONWAITMOVEPIECEREQUEST_B__0_OFFSET UNITYSDK_OFFSET(0xBAB6050)
+#define JNLFJMBAKKA___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A6CD0)
+#define JNLFJMBAKKA___C__DISPLAYCLASS16_0___ONWAITMOVEPIECEREQUEST_B__0_OFFSET UNITYSDK_OFFSET(0xC1A6E80)
 
-inline static constexpr unsigned int JNLFJMBAKKA___c__DisplayClass16_0_TypeDefinitionIndex = 82314;
+inline static constexpr unsigned int JNLFJMBAKKA___c__DisplayClass16_0_TypeDefinitionIndex = 84225;
 
 	class JNLFJMBAKKA___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::JNLFJMBAKKA_DAGLEBBMHEF* message; // 0x10
+		::JNLFJMBAKKA_OFJILAALDAM* message; // 0x10
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JNLFJMBAKKA___C__DISPLAYCLASS16_0_CTOR_OFFSET))(this);

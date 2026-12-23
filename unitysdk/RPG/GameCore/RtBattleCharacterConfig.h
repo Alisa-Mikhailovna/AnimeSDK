@@ -6,13 +6,13 @@ namespace RPG::GameCore { class RtBattleCharacterCameraConfig; }
 namespace RPG::GameCore { class RtBattleCharacterConfig; }
 namespace RPG::GameCore { class ValueEvaluatorConfig; }
 
-#define RPG_GAMECORE_RTBATTLECHARACTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC5E7C0)
-#define RPG_GAMECORE_RTBATTLECHARACTERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC5E840)
-#define RPG_GAMECORE_RTBATTLECHARACTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC5E720)
+#define RPG_GAMECORE_RTBATTLECHARACTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB059B0)
+#define RPG_GAMECORE_RTBATTLECHARACTERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB05A30)
+#define RPG_GAMECORE_RTBATTLECHARACTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB05910)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleCharacterConfig_TypeDefinitionIndex = 18203;
+	inline static constexpr unsigned int RtBattleCharacterConfig_TypeDefinitionIndex = 18823;
 
 	class RtBattleCharacterConfig : public ::RPG::GameCore::RtCharacterConfig
 	{

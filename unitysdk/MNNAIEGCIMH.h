@@ -4,10 +4,10 @@
 class PCBNKBFHCMO;
 namespace RPG::Client { class IActivityQuestRewardTabGroupInfo; }
 
-#define MNNAIEGCIMH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC2D6200)
-#define MNNAIEGCIMH_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D61B0)
+#define MNNAIEGCIMH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCA6D700)
+#define MNNAIEGCIMH_CTOR_OFFSET UNITYSDK_OFFSET(0xCA6D6B0)
 
-inline static constexpr unsigned int MNNAIEGCIMH_TypeDefinitionIndex = 63141;
+inline static constexpr unsigned int MNNAIEGCIMH_TypeDefinitionIndex = 64319;
 
 	class MNNAIEGCIMH : public ::System::Object
 	{

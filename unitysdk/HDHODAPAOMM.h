@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class PropComponent; }
 
-#define HDHODAPAOMM_CTOR_OFFSET UNITYSDK_OFFSET(0x16B77690)
+#define HDHODAPAOMM_CTOR_OFFSET UNITYSDK_OFFSET(0x176E3C00)
 
-inline static constexpr unsigned int HDHODAPAOMM_TypeDefinitionIndex = 58610;
+inline static constexpr unsigned int HDHODAPAOMM_TypeDefinitionIndex = 59741;
 
 	class HDHODAPAOMM : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class PALAOPCBAPC;
 namespace System { class Object; }
 
-#define PALAOPCBAPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1B9240)
-#define PALAOPCBAPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1B9280)
-#define PALAOPCBAPC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F1B9290)
+#define PALAOPCBAPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200811A0)
+#define PALAOPCBAPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200811E0)
+#define PALAOPCBAPC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x200811F0)
 
-inline static constexpr unsigned int PALAOPCBAPC___c_TypeDefinitionIndex = 34688;
+inline static constexpr unsigned int PALAOPCBAPC___c_TypeDefinitionIndex = 35446;
 
 	class PALAOPCBAPC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x299F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xEC10);
 		}
 
 		static ::System::Void _cctor()

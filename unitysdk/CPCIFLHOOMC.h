@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 namespace UnityEngine { class AnimationCurve; }
 
-inline static constexpr unsigned int CPCIFLHOOMC_TypeDefinitionIndex = 43492;
+inline static constexpr unsigned int CPCIFLHOOMC_TypeDefinitionIndex = 44140;
 
 	struct alignas(8) CPCIFLHOOMC
 	{

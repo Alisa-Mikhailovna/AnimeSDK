@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_LITTLEGAME_WEIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCDB0)
+#define RPG_CLIENT_LITTLEGAME_WEIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA27290)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int WeightConfig_TypeDefinitionIndex = 43288;
+	inline static constexpr unsigned int WeightConfig_TypeDefinitionIndex = 43936;
 
 	class WeightConfig : public ::System::Object
 	{

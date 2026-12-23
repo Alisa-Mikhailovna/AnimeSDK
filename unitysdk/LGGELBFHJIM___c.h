@@ -5,23 +5,23 @@ namespace RPG::Client::TeamTowers { class TeamTowersDepartmentData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define LGGELBFHJIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF2B5A0)
-#define LGGELBFHJIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2B5E0)
-#define LGGELBFHJIM___C__GET_PVECOMPLETE_B__24_0_OFFSET UNITYSDK_OFFSET(0xBF2B5F0)
+#define LGGELBFHJIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC688BB0)
+#define LGGELBFHJIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC688BF0)
+#define LGGELBFHJIM___C__GET_PVECOMPLETE_B__24_0_OFFSET UNITYSDK_OFFSET(0xC688C00)
 
-inline static constexpr unsigned int LGGELBFHJIM___c_TypeDefinitionIndex = 81812;
+inline static constexpr unsigned int LGGELBFHJIM___c_TypeDefinitionIndex = 83717;
 
 	class LGGELBFHJIM___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5D580);
-		}
-
 		static ::System::Func_2<::RPG::Client::TeamTowers::TeamTowersDepartmentData*, ::System::Boolean>** StaticGet___9__24_0()
 		{
-			return (::System::Func_2<::RPG::Client::TeamTowers::TeamTowersDepartmentData*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5D588);
+			return (::System::Func_2<::RPG::Client::TeamTowers::TeamTowersDepartmentData*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x678F0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x678F8);
 		}
 
 		static ::System::Void _cctor()

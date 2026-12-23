@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class JSONNode; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MIHOYOSDKSERVER_LOGINRESULTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB640BF0)
+#define MIHOYO_SDK_MIHOYOSDKSERVER_LOGINRESULTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB974890)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKServer_LoginResultModel_TypeDefinitionIndex = 47345;
+	inline static constexpr unsigned int MiHoYoSDKServer_LoginResultModel_TypeDefinitionIndex = 48177;
 
 	class MiHoYoSDKServer_LoginResultModel : public ::System::Object
 	{

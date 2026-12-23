@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_SKILLRADIALBLURTIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF405EE0)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_SKILLRADIALBLURTIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDDBBA0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int SkillRadialBlurTimelineClip_TypeDefinitionIndex = 49654;
+	inline static constexpr unsigned int SkillRadialBlurTimelineClip_TypeDefinitionIndex = 50516;
 
 	class SkillRadialBlurTimelineClip
 	{

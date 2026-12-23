@@ -7,17 +7,17 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define PELKNPKGJJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E1DE0)
-#define PELKNPKGJJN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4E1E20)
-#define PELKNPKGJJN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4E1D80)
+#define PELKNPKGJJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F37A440)
+#define PELKNPKGJJN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F37A480)
+#define PELKNPKGJJN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F37A3E0)
 
-inline static constexpr unsigned int PELKNPKGJJN_TypeDefinitionIndex = 21418;
+inline static constexpr unsigned int PELKNPKGJJN_TypeDefinitionIndex = 22065;
 
 	class PELKNPKGJJN : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::System::String* GFNAPNFFGPJ; // 0x20
+		::System::String* GFNAPNFFGPJ; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
 		::Il2CppArray<::RPG::GameCore::TaskConfig*>* ABAEIEAEEAI; // 0x28
 		::System::Int32 NALMBOOCCIN; // 0x30
 		::System::Void _ctor()

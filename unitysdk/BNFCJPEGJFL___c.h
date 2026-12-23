@@ -4,18 +4,18 @@
 class BNFCJPEGJFL;
 namespace System { class Object; }
 
-#define BNFCJPEGJFL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2F3310)
-#define BNFCJPEGJFL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F3350)
-#define BNFCJPEGJFL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F2F3360)
+#define BNFCJPEGJFL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201BD6D0)
+#define BNFCJPEGJFL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201BD710)
+#define BNFCJPEGJFL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x201BD720)
 
-inline static constexpr unsigned int BNFCJPEGJFL___c_TypeDefinitionIndex = 28746;
+inline static constexpr unsigned int BNFCJPEGJFL___c_TypeDefinitionIndex = 29506;
 
 	class BNFCJPEGJFL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53A20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48910);
 		}
 
 		static ::System::Void _cctor()

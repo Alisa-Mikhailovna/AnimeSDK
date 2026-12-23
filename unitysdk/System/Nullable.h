@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Type; }
 
-#define SYSTEM_NULLABLE_GETUNDERLYINGTYPE_OFFSET UNITYSDK_OFFSET(0x1D407D40)
+#define SYSTEM_NULLABLE_GETUNDERLYINGTYPE_OFFSET UNITYSDK_OFFSET(0x1E2473B0)
 
 namespace System
 {

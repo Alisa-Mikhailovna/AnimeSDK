@@ -4,18 +4,18 @@
 namespace RPG::Client::ActivityIdleLive { class BaseSpEquipInventoryDisplayData; }
 namespace RPG::Client::ActivityIdleLive { class SpecialEquip; }
 
-#define PKLDHJLIFLI_AHMDGKINKML_OFFSET UNITYSDK_OFFSET(0xCBFFA50)
-#define PKLDHJLIFLI_BDJINPHIJIO_OFFSET UNITYSDK_OFFSET(0xCBFFB20)
-#define PKLDHJLIFLI_CTOR_OFFSET UNITYSDK_OFFSET(0xCBFFA40)
-#define PKLDHJLIFLI_KALLNOPDLHC_OFFSET UNITYSDK_OFFSET(0xCBFFBF0)
+#define PKLDHJLIFLI_AHMDGKINKML_OFFSET UNITYSDK_OFFSET(0xD425000)
+#define PKLDHJLIFLI_BDJINPHIJIO_OFFSET UNITYSDK_OFFSET(0xD4250D0)
+#define PKLDHJLIFLI_CTOR_OFFSET UNITYSDK_OFFSET(0xD424FF0)
+#define PKLDHJLIFLI_KALLNOPDLHC_OFFSET UNITYSDK_OFFSET(0xD4251A0)
 
-inline static constexpr unsigned int PKLDHJLIFLI_TypeDefinitionIndex = 77557;
+inline static constexpr unsigned int PKLDHJLIFLI_TypeDefinitionIndex = 78801;
 
 	class PKLDHJLIFLI : public ::System::Object
 	{
 	public:
-		::RPG::Client::ActivityIdleLive::SpecialEquip* AFOBIFOCBMD; // 0x10
-		::RPG::Client::ActivityIdleLive::BaseSpEquipInventoryDisplayData* GLBBINMGMDL; // 0x18
+		::RPG::Client::ActivityIdleLive::BaseSpEquipInventoryDisplayData* GLBBINMGMDL; // 0x10
+		::RPG::Client::ActivityIdleLive::SpecialEquip* AFOBIFOCBMD; // 0x18
 		::System::Void _ctor(::RPG::Client::ActivityIdleLive::BaseSpEquipInventoryDisplayData* a1, ::RPG::Client::ActivityIdleLive::SpecialEquip* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ActivityIdleLive::BaseSpEquipInventoryDisplayData*, ::RPG::Client::ActivityIdleLive::SpecialEquip*))((::PBYTE)hIl2Cpp + PKLDHJLIFLI_CTOR_OFFSET))(this, a1, a2);

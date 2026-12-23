@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_BLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD1EB0F0)
+#define RPG_CLIENT_BLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDB20A20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BlendConfig_TypeDefinitionIndex = 71658;
+	inline static constexpr unsigned int BlendConfig_TypeDefinitionIndex = 72869;
 
 	class BlendConfig : public ::System::Object
 	{

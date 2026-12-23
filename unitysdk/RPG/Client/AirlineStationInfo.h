@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class AirlineStation; }
 
-#define RPG_CLIENT_AIRLINESTATIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCF9B460)
+#define RPG_CLIENT_AIRLINESTATIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD88B500)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AirlineStationInfo_TypeDefinitionIndex = 61049;
+	inline static constexpr unsigned int AirlineStationInfo_TypeDefinitionIndex = 62186;
 
 	class AirlineStationInfo : public ::System::Object
 	{

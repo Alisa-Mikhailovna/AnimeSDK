@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DBKAAJAEGNM_TypeDefinitionIndex = 30801;
+inline static constexpr unsigned int DBKAAJAEGNM_TypeDefinitionIndex = 31559;
 
 	enum class DBKAAJAEGNM : ::System::Int32
 	{

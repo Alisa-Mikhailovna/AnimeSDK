@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IGridFightStageNode_TypeDefinitionIndex = 67003;
+	inline static constexpr unsigned int IGridFightStageNode_TypeDefinitionIndex = 68195;
 
 	class IGridFightStageNode
 	{

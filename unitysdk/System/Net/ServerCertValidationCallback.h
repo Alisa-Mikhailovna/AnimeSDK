@@ -8,9 +8,9 @@ namespace System::Security::Cryptography::X509Certificates { class X509Certifica
 namespace System::Security::Cryptography::X509Certificates { class X509Chain; }
 namespace System::Threading { class ExecutionContext; }
 
-#define SYSTEM_NET_SERVERCERTVALIDATIONCALLBACK_CALLBACK_OFFSET UNITYSDK_OFFSET(0x203261B0)
-#define SYSTEM_NET_SERVERCERTVALIDATIONCALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x20326170)
-#define SYSTEM_NET_SERVERCERTVALIDATIONCALLBACK_INVOKE_OFFSET UNITYSDK_OFFSET(0x20326240)
+#define SYSTEM_NET_SERVERCERTVALIDATIONCALLBACK_CALLBACK_OFFSET UNITYSDK_OFFSET(0x21220FB0)
+#define SYSTEM_NET_SERVERCERTVALIDATIONCALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x21220F70)
+#define SYSTEM_NET_SERVERCERTVALIDATIONCALLBACK_INVOKE_OFFSET UNITYSDK_OFFSET(0x21221040)
 
 namespace System::Net
 {
@@ -19,8 +19,8 @@ namespace System::Net
 	class ServerCertValidationCallback : public ::System::Object
 	{
 	public:
-		::System::Threading::ExecutionContext* m_Context; // 0x10
-		::System::Net::Security::RemoteCertificateValidationCallback* m_ValidationCallback; // 0x18
+		::System::Net::Security::RemoteCertificateValidationCallback* m_ValidationCallback; // 0x10
+		::System::Threading::ExecutionContext* m_Context; // 0x18
 		::System::Void _ctor(::System::Net::Security::RemoteCertificateValidationCallback* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Net::Security::RemoteCertificateValidationCallback*))((::PBYTE)hIl2Cpp + SYSTEM_NET_SERVERCERTVALIDATIONCALLBACK_CTOR_OFFSET))(this, a1);

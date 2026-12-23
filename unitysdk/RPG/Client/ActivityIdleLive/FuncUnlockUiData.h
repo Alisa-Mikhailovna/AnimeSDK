@@ -7,19 +7,20 @@ namespace RPG::Client::ActivityIdleLive { class FuncUnlockUiData; }
 namespace RPG::GameCore { class IdleLiveFuncUnlockHintRow; }
 namespace System { class String; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_FUNCUNLOCKUIDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xCD96F20)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_FUNCUNLOCKUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD96FE0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_FUNCUNLOCKUIDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xD6789D0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_FUNCUNLOCKUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD678A90)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int FuncUnlockUiData_TypeDefinitionIndex = 77751;
+	inline static constexpr unsigned int FuncUnlockUiData_TypeDefinitionIndex = 78995;
 
 	class FuncUnlockUiData : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::RPG::GameCore::IdleLiveFuncUnlockType Type; // 0x28
+		::RPG::GameCore::IdleLiveFuncUnlockType Type; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Name; // 0x20
 		::System::Void _ctor(::RPG::GameCore::IdleLiveFuncUnlockHintRow* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::IdleLiveFuncUnlockHintRow*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYIDLELIVE_FUNCUNLOCKUIDATA_CTOR_OFFSET))(this, a1);

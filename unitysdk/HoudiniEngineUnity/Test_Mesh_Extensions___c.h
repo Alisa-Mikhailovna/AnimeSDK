@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace UnityEngine { class Mesh; }
 
-#define HOUDINIENGINEUNITY_TEST_MESH_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB3DAB0)
-#define HOUDINIENGINEUNITY_TEST_MESH_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB3DAF0)
-#define HOUDINIENGINEUNITY_TEST_MESH_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1CB3DB00)
-#define HOUDINIENGINEUNITY_TEST_MESH_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1CB3DB40)
+#define HOUDINIENGINEUNITY_TEST_MESH_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D9590E0)
+#define HOUDINIENGINEUNITY_TEST_MESH_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D959120)
+#define HOUDINIENGINEUNITY_TEST_MESH_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D959130)
+#define HOUDINIENGINEUNITY_TEST_MESH_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D959170)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Mesh_Extensions___c_TypeDefinitionIndex = 41711;
+	inline static constexpr unsigned int Test_Mesh_Extensions___c_TypeDefinitionIndex = 42369;
 
 	class Test_Mesh_Extensions___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68DC0);
+			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39AF0);
 		}
 
 		static ::System::Converter_2<::UnityEngine::Mesh*, ::HoudiniEngineUnity::Test_Mesh*>** StaticGet___9__1_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Mesh*, ::HoudiniEngineUnity::Test_Mesh*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68DC8);
+			return (::System::Converter_2<::UnityEngine::Mesh*, ::HoudiniEngineUnity::Test_Mesh*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39AF8);
 		}
 
 		static ::System::Converter_2<::UnityEngine::Mesh*, ::HoudiniEngineUnity::Test_Mesh*>** StaticGet___9__2_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Mesh*, ::HoudiniEngineUnity::Test_Mesh*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68DD0);
+			return (::System::Converter_2<::UnityEngine::Mesh*, ::HoudiniEngineUnity::Test_Mesh*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39B00);
 		}
 
 		static ::System::Void _cctor()

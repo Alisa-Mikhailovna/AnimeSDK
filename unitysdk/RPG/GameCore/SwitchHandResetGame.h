@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class SwitchHandResetGame; }
 
-#define RPG_GAMECORE_SWITCHHANDRESETGAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF1F10)
-#define RPG_GAMECORE_SWITCHHANDRESETGAME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDF1F20)
-#define RPG_GAMECORE_SWITCHHANDRESETGAME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDF1EE0)
+#define RPG_GAMECORE_SWITCHHANDRESETGAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC9BBA0)
+#define RPG_GAMECORE_SWITCHHANDRESETGAME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC9BBB0)
+#define RPG_GAMECORE_SWITCHHANDRESETGAME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC9BB70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchHandResetGame_TypeDefinitionIndex = 21297;
+	inline static constexpr unsigned int SwitchHandResetGame_TypeDefinitionIndex = 21944;
 
 	class SwitchHandResetGame : public ::RPG::GameCore::TaskConfig
 	{

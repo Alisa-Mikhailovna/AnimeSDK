@@ -8,12 +8,12 @@ namespace RPG::GameCore { class SubModifierData; }
 namespace RPG::GameCore { class TurnBasedModifierAdditionConfig; }
 namespace RPG::GameCore { class TurnBasedModifierDependencyConfig; }
 
-#define RPG_GAMECORE_TURNBASEDMODIFIERADDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE74F20)
-#define RPG_GAMECORE_TURNBASEDMODIFIERADDITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE74CF0)
+#define RPG_GAMECORE_TURNBASEDMODIFIERADDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD1ECE0)
+#define RPG_GAMECORE_TURNBASEDMODIFIERADDITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD1EAB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnBasedModifierAdditionConfig_TypeDefinitionIndex = 18392;
+	inline static constexpr unsigned int TurnBasedModifierAdditionConfig_TypeDefinitionIndex = 19012;
 
 	class TurnBasedModifierAdditionConfig : public ::RPG::GameCore::JsonConfig
 	{

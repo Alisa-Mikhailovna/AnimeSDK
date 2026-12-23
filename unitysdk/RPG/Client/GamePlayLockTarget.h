@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GamePlayLockTarget_TypeDefinitionIndex = 10187;
+	inline static constexpr unsigned int GamePlayLockTarget_TypeDefinitionIndex = 10478;
 
 	enum class GamePlayLockTarget : ::System::Int32
 	{

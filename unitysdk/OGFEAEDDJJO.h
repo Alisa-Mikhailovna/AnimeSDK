@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::Client::Subway { class AirshipSubway; }
 
-inline static constexpr unsigned int OGFEAEDDJJO_TypeDefinitionIndex = 85077;
+inline static constexpr unsigned int OGFEAEDDJJO_TypeDefinitionIndex = 88436;
 
 	struct alignas(8) OGFEAEDDJJO
 	{

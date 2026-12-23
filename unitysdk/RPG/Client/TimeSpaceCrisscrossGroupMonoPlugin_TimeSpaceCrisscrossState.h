@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeSpaceCrisscrossGroupMonoPlugin_TimeSpaceCrisscrossState_TypeDefinitionIndex = 72190;
+	inline static constexpr unsigned int TimeSpaceCrisscrossGroupMonoPlugin_TimeSpaceCrisscrossState_TypeDefinitionIndex = 73403;
 
 	enum class TimeSpaceCrisscrossGroupMonoPlugin_TimeSpaceCrisscrossState : ::System::Int32
 	{

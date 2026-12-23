@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define GJEKJAJDBFF_CTOR_OFFSET UNITYSDK_OFFSET(0x3051EC0)
+#define GJEKJAJDBFF_CTOR_OFFSET UNITYSDK_OFFSET(0x307B0F0)
 
-inline static constexpr unsigned int GJEKJAJDBFF_TypeDefinitionIndex = 75684;
+inline static constexpr unsigned int GJEKJAJDBFF_TypeDefinitionIndex = 76915;
 
 	struct alignas(8) GJEKJAJDBFF
 	{

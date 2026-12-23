@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleExtraPropertyAddition_TypeDefinitionIndex = 25244;
+	inline static constexpr unsigned int BattleExtraPropertyAddition_TypeDefinitionIndex = 25901;
 
 	enum class BattleExtraPropertyAddition : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class Texture; }
 
-#define UNITYENGINE_RENDERING_NOINTERPTEXTUREPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x20576C80)
+#define UNITYENGINE_RENDERING_NOINTERPTEXTUREPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2146E1D0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int NoInterpTextureParameter_TypeDefinitionIndex = 36580;
+	inline static constexpr unsigned int NoInterpTextureParameter_TypeDefinitionIndex = 37338;
 
 	class NoInterpTextureParameter
 	{

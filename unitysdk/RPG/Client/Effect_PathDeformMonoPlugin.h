@@ -6,11 +6,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define RPG_CLIENT_EFFECT_PATHDEFORMMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD724330)
+#define RPG_CLIENT_EFFECT_PATHDEFORMMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE0BB1A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_PathDeformMonoPlugin_TypeDefinitionIndex = 72504;
+	inline static constexpr unsigned int Effect_PathDeformMonoPlugin_TypeDefinitionIndex = 73719;
 
 	class Effect_PathDeformMonoPlugin
 	{

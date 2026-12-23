@@ -5,16 +5,16 @@ class LJHCGAGNIKN;
 namespace System { class Type; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 
-#define JGNNDCJGPDA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE3A270)
+#define JGNNDCJGPDA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ECA1C40)
 
-inline static constexpr unsigned int JGNNDCJGPDA_TypeDefinitionIndex = 44958;
+inline static constexpr unsigned int JGNNDCJGPDA_TypeDefinitionIndex = 45681;
 
 	class JGNNDCJGPDA : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::LJHCGAGNIKN*>** StaticGet_HFDLNJKMNKI()
 		{
-			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::LJHCGAGNIKN*>**)UnitySDK::FromName("", "JGNNDCJGPDA")->GetStaticField(0x1080);
+			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::LJHCGAGNIKN*>**)UnitySDK::FromName("", "JGNNDCJGPDA")->GetStaticField(0x1100);
 		}
 
 		static ::System::Void _cctor()

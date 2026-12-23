@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int INODNHLENCN_TypeDefinitionIndex = 45291;
+inline static constexpr unsigned int INODNHLENCN_TypeDefinitionIndex = 46086;
 
 	class INODNHLENCN
 	{

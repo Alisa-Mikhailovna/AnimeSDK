@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_MONOHANDCATCHABLEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE287430)
+#define RPG_CLIENT_MONOHANDCATCHABLEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEC3BF00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoHandCatchableItem_TypeDefinitionIndex = 70729;
+	inline static constexpr unsigned int MonoHandCatchableItem_TypeDefinitionIndex = 71931;
 
 	class MonoHandCatchableItem : public ::UnityEngine::MonoBehaviour
 	{

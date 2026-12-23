@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsPropLockable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOODMOGDPOG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D61570)
-#define HOODMOGDPOG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D615A0)
+#define HOODMOGDPOG_CTOR_OFFSET UNITYSDK_OFFSET(0x178A3C60)
+#define HOODMOGDPOG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x178A3C90)
 
-inline static constexpr unsigned int HOODMOGDPOG_TypeDefinitionIndex = 53708;
+inline static constexpr unsigned int HOODMOGDPOG_TypeDefinitionIndex = 54836;
 
 	class HOODMOGDPOG
 	{

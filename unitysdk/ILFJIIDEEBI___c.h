@@ -4,18 +4,18 @@
 class ILFJIIDEEBI;
 namespace System { class Object; }
 
-#define ILFJIIDEEBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9B40A0)
-#define ILFJIIDEEBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B40E0)
-#define ILFJIIDEEBI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F9B40F0)
+#define ILFJIIDEEBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2088B9A0)
+#define ILFJIIDEEBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2088B9E0)
+#define ILFJIIDEEBI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2088B9F0)
 
-inline static constexpr unsigned int ILFJIIDEEBI___c_TypeDefinitionIndex = 27121;
+inline static constexpr unsigned int ILFJIIDEEBI___c_TypeDefinitionIndex = 27839;
 
 	class ILFJIIDEEBI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53780);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3A730);
 		}
 
 		static ::System::Void _cctor()

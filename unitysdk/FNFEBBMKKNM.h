@@ -6,10 +6,10 @@ class LPHINGPIEAJ;
 class MJAOHLLPLGK;
 namespace Entitas { template <typename T> class IGroup_1; }
 
-#define FNFEBBMKKNM_CTOR_OFFSET UNITYSDK_OFFSET(0x167E0500)
-#define FNFEBBMKKNM_EXECUTE_OFFSET UNITYSDK_OFFSET(0x167E07E0)
+#define FNFEBBMKKNM_CTOR_OFFSET UNITYSDK_OFFSET(0x172D9060)
+#define FNFEBBMKKNM_EXECUTE_OFFSET UNITYSDK_OFFSET(0x172D9340)
 
-inline static constexpr unsigned int FNFEBBMKKNM_TypeDefinitionIndex = 80024;
+inline static constexpr unsigned int FNFEBBMKKNM_TypeDefinitionIndex = 81605;
 
 	class FNFEBBMKKNM : public ::System::Object
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace Proto { class SceneEntityInfo; }
 
-inline static constexpr unsigned int NNKEBGPGKLB_TypeDefinitionIndex = 63428;
+inline static constexpr unsigned int NNKEBGPGKLB_TypeDefinitionIndex = 64606;
 
 	struct alignas(8) NNKEBGPGKLB
 	{

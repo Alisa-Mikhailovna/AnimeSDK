@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerEntityEventV2; }
 
-#define MIJNKDCGPGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC20FA90)
-#define MIJNKDCGPGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC20FAC0)
+#define MIJNKDCGPGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC99DEE0)
+#define MIJNKDCGPGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC99DF10)
 
-inline static constexpr unsigned int MIJNKDCGPGO_TypeDefinitionIndex = 53631;
+inline static constexpr unsigned int MIJNKDCGPGO_TypeDefinitionIndex = 54744;
 
 	class MIJNKDCGPGO
 	{

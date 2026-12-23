@@ -4,23 +4,23 @@
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 namespace System { class String; }
 
-#define JCACLNMIADA_CTOR_OFFSET UNITYSDK_OFFSET(0xB8B1030)
-#define JCACLNMIADA_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xB8B0E50)
-#define JCACLNMIADA_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xB8B0E90)
-#define JCACLNMIADA_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xB8B0B70)
-#define JCACLNMIADA_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xB8B0B80)
+#define JCACLNMIADA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF8D740)
+#define JCACLNMIADA_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xBF8D560)
+#define JCACLNMIADA_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xBF8D5A0)
+#define JCACLNMIADA_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xBF8D280)
+#define JCACLNMIADA_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xBF8D290)
 
-inline static constexpr unsigned int JCACLNMIADA_TypeDefinitionIndex = 57326;
+inline static constexpr unsigned int JCACLNMIADA_TypeDefinitionIndex = 58456;
 
 	class JCACLNMIADA : public ::DBGDNLLDPFI
 	{
 	public:
-		::System::String* EOBLJJBOBIN; // 0x10
-		::System::String* CJLKMGHEIGC; // 0x18
-		::System::String* CIDCEJCGOGB; // 0x20
-		::System::Byte JBCBONFABOM; // 0x28
+		::System::String* CJLKMGHEIGC; // 0x10
+		::System::String* CIDCEJCGOGB; // 0x18
+		::System::String* EOBLJJBOBIN; // 0x20
+		::System::Int32 KBAPBCNJHDB; // 0x28
+		::System::Byte JBCBONFABOM; // 0x2C
 		::System::Byte _padding0[0x3];
-		::System::Int32 KBAPBCNJHDB; // 0x2C
 		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x30
 		::System::Void _ctor()
 		{

@@ -3,9 +3,9 @@
 #include "unitysdk/OOMMPEPOGLL.h"
 #include "unitysdk/System/Object.h"
 
-#define HNCGINPEEHG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB1B40)
+#define HNCGINPEEHG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23F50)
 
-inline static constexpr unsigned int HNCGINPEEHG_TypeDefinitionIndex = 43269;
+inline static constexpr unsigned int HNCGINPEEHG_TypeDefinitionIndex = 43917;
 
 	class HNCGINPEEHG : public ::System::Object
 	{

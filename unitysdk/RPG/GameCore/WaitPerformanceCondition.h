@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitPerformanceCondition; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITPERFORMANCECONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAF760)
-#define RPG_GAMECORE_WAITPERFORMANCECONDITION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEAF7A0)
-#define RPG_GAMECORE_WAITPERFORMANCECONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEAF6F0)
+#define RPG_GAMECORE_WAITPERFORMANCECONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD596D0)
+#define RPG_GAMECORE_WAITPERFORMANCECONDITION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD59710)
+#define RPG_GAMECORE_WAITPERFORMANCECONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD59660)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitPerformanceCondition_TypeDefinitionIndex = 23822;
+	inline static constexpr unsigned int WaitPerformanceCondition_TypeDefinitionIndex = 24472;
 
 	class WaitPerformanceCondition : public ::RPG::GameCore::TaskConfig
 	{

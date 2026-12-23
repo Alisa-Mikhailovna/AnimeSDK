@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int IAutoReleaseReferenceObject_TypeDefinitionIndex = 5625;
+	inline static constexpr unsigned int IAutoReleaseReferenceObject_TypeDefinitionIndex = 5637;
 
 	class IAutoReleaseReferenceObject
 	{

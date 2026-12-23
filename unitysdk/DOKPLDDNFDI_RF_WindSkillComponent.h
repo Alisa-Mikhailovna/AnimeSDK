@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DOKPLDDNFDI_RF_WindSkillComponent_TypeDefinitionIndex = 38032;
+inline static constexpr unsigned int DOKPLDDNFDI_RF_WindSkillComponent_TypeDefinitionIndex = 38692;
 
 	enum class DOKPLDDNFDI_RF_WindSkillComponent : ::System::Byte
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PS_IssuerID_TypeDefinitionIndex = 8120;
+	inline static constexpr unsigned int PS_IssuerID_TypeDefinitionIndex = 8164;
 
 	enum class PS_IssuerID : ::System::Int32
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AMBFOIOOKMK_CTOR_OFFSET UNITYSDK_OFFSET(0x163E5D20)
+#define AMBFOIOOKMK_CTOR_OFFSET UNITYSDK_OFFSET(0x17090D30)
 
-inline static constexpr unsigned int AMBFOIOOKMK_TypeDefinitionIndex = 66329;
+inline static constexpr unsigned int AMBFOIOOKMK_TypeDefinitionIndex = 67517;
 
 	class AMBFOIOOKMK : public ::System::Object
 	{

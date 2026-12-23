@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IMultiPlayerActivityData_TypeDefinitionIndex = 63205;
+	inline static constexpr unsigned int IMultiPlayerActivityData_TypeDefinitionIndex = 64383;
 
 	class IMultiPlayerActivityData
 	{

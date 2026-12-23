@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class RogueShowSelectMainPage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AAONGKGABHE_CTOR_OFFSET UNITYSDK_OFFSET(0xB73C2A0)
-#define AAONGKGABHE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB73C2B0)
-#define AAONGKGABHE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB73C350)
-#define AAONGKGABHE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB73C3C0)
-#define AAONGKGABHE_TICK_OFFSET UNITYSDK_OFFSET(0xB73C2F0)
+#define AAONGKGABHE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA86C50)
+#define AAONGKGABHE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBA86C60)
+#define AAONGKGABHE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA86D00)
+#define AAONGKGABHE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBA86D70)
+#define AAONGKGABHE_TICK_OFFSET UNITYSDK_OFFSET(0xBA86CA0)
 
-inline static constexpr unsigned int AAONGKGABHE_TypeDefinitionIndex = 59728;
+inline static constexpr unsigned int AAONGKGABHE_TypeDefinitionIndex = 60862;
 
 	class AAONGKGABHE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::RogueShowSelectMainPage* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::RogueShowSelectMainPage* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RogueShowSelectMainPage* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RogueShowSelectMainPage*))((::PBYTE)hIl2Cpp + AAONGKGABHE_CTOR_OFFSET))(this, a1, a2);

@@ -4,21 +4,21 @@
 #include "unitysdk/System/RuntimeTypeHandle.h"
 namespace System { class String; }
 
-#define HCAOLBCMFEC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC797A0)
+#define HCAOLBCMFEC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EAEA7B0)
 
-inline static constexpr unsigned int HCAOLBCMFEC_TypeDefinitionIndex = 43763;
+inline static constexpr unsigned int HCAOLBCMFEC_TypeDefinitionIndex = 44418;
 
 	class HCAOLBCMFEC : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::RuntimeTypeHandle>** StaticGet_FJFMMIIMAGL()
 		{
-			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "HCAOLBCMFEC")->GetStaticField(0x2CC70);
+			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "HCAOLBCMFEC")->GetStaticField(0xA9A0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_MLFGMEBDJLD()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HCAOLBCMFEC")->GetStaticField(0x2CC78);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HCAOLBCMFEC")->GetStaticField(0xA9A8);
 		}
 
 		// static const ::System::Object HFLDHJHJNCF; // 0x0

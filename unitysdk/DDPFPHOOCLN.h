@@ -5,10 +5,10 @@
 class JNPKHNPNMFC;
 namespace UnityEngine { class Material; }
 
-#define DDPFPHOOCLN_CLEAR_OFFSET UNITYSDK_OFFSET(0xEE383D0)
-#define DDPFPHOOCLN_CTOR_OFFSET UNITYSDK_OFFSET(0xEE38420)
+#define DDPFPHOOCLN_CLEAR_OFFSET UNITYSDK_OFFSET(0xFB7F9E0)
+#define DDPFPHOOCLN_CTOR_OFFSET UNITYSDK_OFFSET(0xFB7FA30)
 
-inline static constexpr unsigned int DDPFPHOOCLN_TypeDefinitionIndex = 71801;
+inline static constexpr unsigned int DDPFPHOOCLN_TypeDefinitionIndex = 73012;
 
 	class DDPFPHOOCLN : public ::System::Object
 	{

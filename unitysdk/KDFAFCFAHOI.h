@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define KDFAFCFAHOI_CTOR_OFFSET UNITYSDK_OFFSET(0xBBD8720)
+#define KDFAFCFAHOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC2BFC90)
 
-inline static constexpr unsigned int KDFAFCFAHOI_TypeDefinitionIndex = 49393;
+inline static constexpr unsigned int KDFAFCFAHOI_TypeDefinitionIndex = 50253;
 
 	class KDFAFCFAHOI : public ::UnityEngine::Playables::PlayableBehaviour
 	{

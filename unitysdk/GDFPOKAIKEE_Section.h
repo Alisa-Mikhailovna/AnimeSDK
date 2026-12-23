@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GDFPOKAIKEE_Section_TypeDefinitionIndex = 42513;
+inline static constexpr unsigned int GDFPOKAIKEE_Section_TypeDefinitionIndex = 43158;
 
 	enum class GDFPOKAIKEE_Section : ::System::Int32
 	{

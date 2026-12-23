@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::PixAir
 {
-	inline static constexpr unsigned int PixAirProjectileType_TypeDefinitionIndex = 44674;
+	inline static constexpr unsigned int PixAirProjectileType_TypeDefinitionIndex = 45371;
 
 	enum class PixAirProjectileType : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_JoyPadType_TypeDefinitionIndex = 47235;
+	inline static constexpr unsigned int MHYSDKC_JoyPadType_TypeDefinitionIndex = 48064;
 
 	class MHYSDKC_JoyPadType : public ::System::Object
 	{

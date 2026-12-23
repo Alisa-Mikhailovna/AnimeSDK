@@ -5,22 +5,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TextJoinConfigRow; }
 
-#define RPG_GAMECORE_TEXTJOINCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE312E0)
-#define RPG_GAMECORE_TEXTJOINCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE310D0)
+#define RPG_GAMECORE_TEXTJOINCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCDB2E0)
+#define RPG_GAMECORE_TEXTJOINCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCDB0D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TextJoinConfigRow_TypeDefinitionIndex = 15439;
+	inline static constexpr unsigned int TextJoinConfigRow_TypeDefinitionIndex = 15809;
 
 	class TextJoinConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* TextJoinItemList; // 0x10
-		::System::UInt32 TextJoinID; // 0x18
-		::System::UInt32 DefaultItem; // 0x1C
-		::System::Boolean IsOverride; // 0x20
-		::System::Byte _padding0[0x3];
-		::RPG::GameCore::TextJoinOverrideType Type; // 0x24
+		::System::UInt32 DefaultItem; // 0x18
+		::RPG::GameCore::TextJoinOverrideType Type; // 0x1C
+		::System::UInt32 TextJoinID; // 0x20
+		::System::Boolean IsOverride; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TEXTJOINCONFIGROW_CTOR_OFFSET))(this);

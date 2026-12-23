@@ -5,12 +5,12 @@
 #include "unitysdk/System/Object.h"
 class FPNHGPEICOG;
 
-#define GFGGHEHEJKC_CLEAR_OFFSET UNITYSDK_OFFSET(0x169309D0)
-#define GFGGHEHEJKC_CTOR_OFFSET UNITYSDK_OFFSET(0x16930AD0)
-#define GFGGHEHEJKC_JKEONEEPIHH_OFFSET UNITYSDK_OFFSET(0x16930A80)
-#define GFGGHEHEJKC_NEACLNIKMHO_OFFSET UNITYSDK_OFFSET(0x16930A20)
+#define GFGGHEHEJKC_CLEAR_OFFSET UNITYSDK_OFFSET(0x17481040)
+#define GFGGHEHEJKC_CTOR_OFFSET UNITYSDK_OFFSET(0x17481140)
+#define GFGGHEHEJKC_JKEONEEPIHH_OFFSET UNITYSDK_OFFSET(0x174810F0)
+#define GFGGHEHEJKC_NEACLNIKMHO_OFFSET UNITYSDK_OFFSET(0x17481090)
 
-inline static constexpr unsigned int GFGGHEHEJKC_TypeDefinitionIndex = 54840;
+inline static constexpr unsigned int GFGGHEHEJKC_TypeDefinitionIndex = 55969;
 
 	class GFGGHEHEJKC : public ::System::Object
 	{
@@ -18,9 +18,8 @@ inline static constexpr unsigned int GFGGHEHEJKC_TypeDefinitionIndex = 54840;
 		::FPNHGPEICOG* LDLGPNDLDFN; // 0x10
 		::FPNHGPEICOG* MJPCDKHPGIJ; // 0x18
 		::RPG::GameCore::FixVec2 OBADDJMDKIP; // 0x20
-		::RPG::GameCore::Collision2DPairState MEPFOEEGBEA; // 0x30
-		::System::Byte _padding0[0x4];
-		::System::UInt64 BAMHHKAPJBG; // 0x38
+		::System::UInt64 BAMHHKAPJBG; // 0x30
+		::RPG::GameCore::Collision2DPairState MEPFOEEGBEA; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GFGGHEHEJKC_CTOR_OFFSET))(this);

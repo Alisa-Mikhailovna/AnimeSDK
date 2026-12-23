@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define GDCKNLDGDDI_CTOR_OFFSET UNITYSDK_OFFSET(0x168CCD70)
+#define GDCKNLDGDDI_CTOR_OFFSET UNITYSDK_OFFSET(0x17415990)
 
-inline static constexpr unsigned int GDCKNLDGDDI_TypeDefinitionIndex = 49767;
+inline static constexpr unsigned int GDCKNLDGDDI_TypeDefinitionIndex = 50629;
 
 	class GDCKNLDGDDI : public ::UnityEngine::Playables::PlayableBehaviour
 	{

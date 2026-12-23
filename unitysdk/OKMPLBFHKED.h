@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define OKMPLBFHKED_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3E76D40)
+#define OKMPLBFHKED_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3EC4AC0)
 
-inline static constexpr unsigned int OKMPLBFHKED_TypeDefinitionIndex = 42446;
+inline static constexpr unsigned int OKMPLBFHKED_TypeDefinitionIndex = 43091;
 
 	struct alignas(4) OKMPLBFHKED
 	{

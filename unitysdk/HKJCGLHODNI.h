@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HALHKJLBIKJ;
 
-#define HKJCGLHODNI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16C9D910)
+#define HKJCGLHODNI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1781AB60)
 
-inline static constexpr unsigned int HKJCGLHODNI_TypeDefinitionIndex = 78756;
+inline static constexpr unsigned int HKJCGLHODNI_TypeDefinitionIndex = 80001;
 
 	class HKJCGLHODNI : public ::System::Object
 	{

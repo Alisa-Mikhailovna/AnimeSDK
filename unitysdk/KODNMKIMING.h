@@ -9,18 +9,18 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KODNMKIMING_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1D891E00)
-#define KODNMKIMING_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D89E1F0)
-#define KODNMKIMING_FJCMHEKLOBD_OFFSET UNITYSDK_OFFSET(0x1D89E010)
+#define KODNMKIMING_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E6D5250)
+#define KODNMKIMING_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E6E1990)
+#define KODNMKIMING_FJCMHEKLOBD_OFFSET UNITYSDK_OFFSET(0x1E6E17B0)
 
-inline static constexpr unsigned int KODNMKIMING_TypeDefinitionIndex = 38335;
+inline static constexpr unsigned int KODNMKIMING_TypeDefinitionIndex = 38995;
 
 	class KODNMKIMING : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>** StaticGet_IMKPIEFOLHB()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "KODNMKIMING")->GetStaticField(0xB240);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "KODNMKIMING")->GetStaticField(0x61630);
 		}
 
 		static ::System::Void _cctor()

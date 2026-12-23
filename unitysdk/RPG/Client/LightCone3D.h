@@ -11,27 +11,27 @@ namespace UnityEngine { class Animator; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Sprite; }
 
-#define RPG_CLIENT_LIGHTCONE3D_ADD_UPDATEGYROEVENT_OFFSET UNITYSDK_OFFSET(0xDDC9150)
-#define RPG_CLIENT_LIGHTCONE3D_AWAKE_OFFSET UNITYSDK_OFFSET(0xDDC9210)
-#define RPG_CLIENT_LIGHTCONE3D_CCTOR_OFFSET UNITYSDK_OFFSET(0xDDC9980)
-#define RPG_CLIENT_LIGHTCONE3D_CTOR_OFFSET UNITYSDK_OFFSET(0xDDC9970)
-#define RPG_CLIENT_LIGHTCONE3D_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDDC8B50)
-#define RPG_CLIENT_LIGHTCONE3D_REMOVE_UPDATEGYROEVENT_OFFSET UNITYSDK_OFFSET(0xDDC91B0)
-#define RPG_CLIENT_LIGHTCONE3D_SETACRYLICSTARTEXTURE_OFFSET UNITYSDK_OFFSET(0xDDC86F0)
-#define RPG_CLIENT_LIGHTCONE3D_SETACRYLICTEXTURE_OFFSET UNITYSDK_OFFSET(0xDDC8470)
-#define RPG_CLIENT_LIGHTCONE3D_SETBACKFACETEXTURE_OFFSET UNITYSDK_OFFSET(0xDDC8F80)
-#define RPG_CLIENT_LIGHTCONE3D_SETBACKIMAGE_OFFSET UNITYSDK_OFFSET(0xDDC8DE0)
-#define RPG_CLIENT_LIGHTCONE3D_SETCOLORTYPE_OFFSET UNITYSDK_OFFSET(0xDDC8970)
-#define RPG_CLIENT_LIGHTCONE3D_SETGYROEVENT_OFFSET UNITYSDK_OFFSET(0xDDC8D90)
-#define RPG_CLIENT_LIGHTCONE3D_SETLIGHTCONE_OFFSET UNITYSDK_OFFSET(0xDDC80C0)
-#define RPG_CLIENT_LIGHTCONE3D_SETTEXTURE_OFFSET UNITYSDK_OFFSET(0xDDC8270)
-#define RPG_CLIENT_LIGHTCONE3D_SETUSEDIFFERENTBACKFACE_OFFSET UNITYSDK_OFFSET(0xDDC8E40)
-#define RPG_CLIENT_LIGHTCONE3D_START_OFFSET UNITYSDK_OFFSET(0xDDC9630)
-#define RPG_CLIENT_LIGHTCONE3D_UPDATE_OFFSET UNITYSDK_OFFSET(0xDDC98A0)
+#define RPG_CLIENT_LIGHTCONE3D_ADD_UPDATEGYROEVENT_OFFSET UNITYSDK_OFFSET(0xE76E410)
+#define RPG_CLIENT_LIGHTCONE3D_AWAKE_OFFSET UNITYSDK_OFFSET(0xE76E4D0)
+#define RPG_CLIENT_LIGHTCONE3D_CCTOR_OFFSET UNITYSDK_OFFSET(0xE76EC40)
+#define RPG_CLIENT_LIGHTCONE3D_CTOR_OFFSET UNITYSDK_OFFSET(0xE76EC30)
+#define RPG_CLIENT_LIGHTCONE3D_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE76DE10)
+#define RPG_CLIENT_LIGHTCONE3D_REMOVE_UPDATEGYROEVENT_OFFSET UNITYSDK_OFFSET(0xE76E470)
+#define RPG_CLIENT_LIGHTCONE3D_SETACRYLICSTARTEXTURE_OFFSET UNITYSDK_OFFSET(0xE76D9B0)
+#define RPG_CLIENT_LIGHTCONE3D_SETACRYLICTEXTURE_OFFSET UNITYSDK_OFFSET(0xE76D730)
+#define RPG_CLIENT_LIGHTCONE3D_SETBACKFACETEXTURE_OFFSET UNITYSDK_OFFSET(0xE76E240)
+#define RPG_CLIENT_LIGHTCONE3D_SETBACKIMAGE_OFFSET UNITYSDK_OFFSET(0xE76E0A0)
+#define RPG_CLIENT_LIGHTCONE3D_SETCOLORTYPE_OFFSET UNITYSDK_OFFSET(0xE76DC30)
+#define RPG_CLIENT_LIGHTCONE3D_SETGYROEVENT_OFFSET UNITYSDK_OFFSET(0xE76E050)
+#define RPG_CLIENT_LIGHTCONE3D_SETLIGHTCONE_OFFSET UNITYSDK_OFFSET(0xE76D380)
+#define RPG_CLIENT_LIGHTCONE3D_SETTEXTURE_OFFSET UNITYSDK_OFFSET(0xE76D530)
+#define RPG_CLIENT_LIGHTCONE3D_SETUSEDIFFERENTBACKFACE_OFFSET UNITYSDK_OFFSET(0xE76E100)
+#define RPG_CLIENT_LIGHTCONE3D_START_OFFSET UNITYSDK_OFFSET(0xE76E8F0)
+#define RPG_CLIENT_LIGHTCONE3D_UPDATE_OFFSET UNITYSDK_OFFSET(0xE76EB60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightCone3D_TypeDefinitionIndex = 75080;
+	inline static constexpr unsigned int LightCone3D_TypeDefinitionIndex = 76307;
 
 	class LightCone3D : public ::UnityEngine::MonoBehaviour
 	{
@@ -53,44 +53,44 @@ namespace RPG::Client
 		::System::Boolean _IsAntiAlias; // 0x81
 		::System::Byte _padding0[0x6];
 		::RPG::Client::GyroManager* _GyroManagerInstance; // 0x88
-		static ::System::Single* StaticGet_SmoothTime()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x82D0);
-		}
-
 		static ::System::Int32* StaticGet__StarTexPropertyID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x82D4);
-		}
-
-		static ::System::Single* StaticGet_GyroMaxRotX()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x82D8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x94E0);
 		}
 
 		static ::System::Int32* StaticGet__UseDifferentBackfacePropertyID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x82DC);
-		}
-
-		static ::System::Boolean* StaticGet_IsShowGyroInfo()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x82E0);
-		}
-
-		static ::System::UInt32* StaticGet_FrameCounter()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x82E4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x94E4);
 		}
 
 		static ::System::Int32* StaticGet__MainTexPropertyID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x82E8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x94E8);
+		}
+
+		static ::System::Single* StaticGet_SmoothTime()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x94EC);
+		}
+
+		static ::System::Single* StaticGet_GyroMaxRotX()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x94F0);
+		}
+
+		static ::System::UInt32* StaticGet_FrameCounter()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x94F4);
 		}
 
 		static ::System::Int32* StaticGet__BackfaceTexPropertyID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x82EC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x94F8);
+		}
+
+		static ::System::Boolean* StaticGet_IsShowGyroInfo()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "LightCone3D")->GetStaticField(0x94FC);
 		}
 
 		::System::Void _ctor()

@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByShield; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HPLCFJOIDAK_CTOR_OFFSET UNITYSDK_OFFSET(0x16D74FF0)
-#define HPLCFJOIDAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D750D0)
+#define HPLCFJOIDAK_CTOR_OFFSET UNITYSDK_OFFSET(0x178B7280)
+#define HPLCFJOIDAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178B7360)
 
-inline static constexpr unsigned int HPLCFJOIDAK_TypeDefinitionIndex = 56653;
+inline static constexpr unsigned int HPLCFJOIDAK_TypeDefinitionIndex = 57782;
 
 	class HPLCFJOIDAK
 	{

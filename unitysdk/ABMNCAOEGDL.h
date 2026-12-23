@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ABMNCAOEGDL_TypeDefinitionIndex = 81242;
+inline static constexpr unsigned int ABMNCAOEGDL_TypeDefinitionIndex = 83147;
 
 	class ABMNCAOEGDL
 	{

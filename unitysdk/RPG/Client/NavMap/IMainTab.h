@@ -3,7 +3,7 @@
 
 namespace RPG::Client::NavMap
 {
-	inline static constexpr unsigned int IMainTab_TypeDefinitionIndex = 76774;
+	inline static constexpr unsigned int IMainTab_TypeDefinitionIndex = 78018;
 
 	class IMainTab
 	{

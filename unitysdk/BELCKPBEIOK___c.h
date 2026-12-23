@@ -4,18 +4,18 @@
 class BELCKPBEIOK;
 namespace System { class Object; }
 
-#define BELCKPBEIOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD25210)
-#define BELCKPBEIOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD25250)
-#define BELCKPBEIOK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FD25260)
+#define BELCKPBEIOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BF1190)
+#define BELCKPBEIOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BF11D0)
+#define BELCKPBEIOK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20BF11E0)
 
-inline static constexpr unsigned int BELCKPBEIOK___c_TypeDefinitionIndex = 27676;
+inline static constexpr unsigned int BELCKPBEIOK___c_TypeDefinitionIndex = 28394;
 
 	class BELCKPBEIOK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40A00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D900);
 		}
 
 		static ::System::Void _cctor()

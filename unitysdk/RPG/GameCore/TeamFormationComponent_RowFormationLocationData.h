@@ -5,23 +5,24 @@
 class CJEEJFDPPNG;
 namespace System { class String; }
 
-#define RPG_GAMECORE_TEAMFORMATIONCOMPONENT_ROWFORMATIONLOCATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF2A91A0)
-#define RPG_GAMECORE_TEAMFORMATIONCOMPONENT_ROWFORMATIONLOCATIONDATA_RESET_OFFSET UNITYSDK_OFFSET(0xF2A9210)
-#define RPG_GAMECORE_TEAMFORMATIONCOMPONENT_ROWFORMATIONLOCATIONDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xF2A91B0)
+#define RPG_GAMECORE_TEAMFORMATIONCOMPONENT_ROWFORMATIONLOCATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFC713C0)
+#define RPG_GAMECORE_TEAMFORMATIONCOMPONENT_ROWFORMATIONLOCATIONDATA_RESET_OFFSET UNITYSDK_OFFSET(0xFC71430)
+#define RPG_GAMECORE_TEAMFORMATIONCOMPONENT_ROWFORMATIONLOCATIONDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xFC713D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamFormationComponent_RowFormationLocationData_TypeDefinitionIndex = 58938;
+	inline static constexpr unsigned int TeamFormationComponent_RowFormationLocationData_TypeDefinitionIndex = 60069;
 
 	class TeamFormationComponent_RowFormationLocationData : public ::System::Object
 	{
 	public:
 		::CJEEJFDPPNG* FormationComponent; // 0x10
-		::RPG::MVector3 LocalFormationOffset; // 0x18
+		::System::Single RandomZOffset; // 0x18
+		::System::Boolean IgnoreFormationRefresh; // 0x1C
+		::System::Byte _padding0[0x3];
+		::System::Single FixedZOffset; // 0x20
 		::System::Int32 RowIndex; // 0x24
-		::System::Single RandomZOffset; // 0x28
-		::System::Single FixedZOffset; // 0x2C
-		::System::Boolean IgnoreFormationRefresh; // 0x30
+		::RPG::MVector3 LocalFormationOffset; // 0x28
 		::System::Void _ctor(::System::Int32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TEAMFORMATIONCOMPONENT_ROWFORMATIONLOCATIONDATA_CTOR_OFFSET))(this, a1);

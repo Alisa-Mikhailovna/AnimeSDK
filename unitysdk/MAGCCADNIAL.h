@@ -8,21 +8,21 @@ namespace RPG::GameCore { class GameEntityList; }
 namespace RPG::GameCore { class GameWorld; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MAGCCADNIAL_CTOR_OFFSET UNITYSDK_OFFSET(0xC0AF300)
-#define MAGCCADNIAL_EJNBJPPGNJF_OFFSET UNITYSDK_OFFSET(0xC0AED10)
-#define MAGCCADNIAL_IGECCCCAJKG_OFFSET UNITYSDK_OFFSET(0xC0AED90)
-#define MAGCCADNIAL_MPLLJNAGDBA_OFFSET UNITYSDK_OFFSET(0xC0AF100)
-#define MAGCCADNIAL_ONPLUGININIT_OFFSET UNITYSDK_OFFSET(0xC0AEBB0)
-#define MAGCCADNIAL_ONPLUGINUNINIT_OFFSET UNITYSDK_OFFSET(0xC0AEC50)
+#define MAGCCADNIAL_CTOR_OFFSET UNITYSDK_OFFSET(0xC8661C0)
+#define MAGCCADNIAL_EJNBJPPGNJF_OFFSET UNITYSDK_OFFSET(0xC865BD0)
+#define MAGCCADNIAL_IGECCCCAJKG_OFFSET UNITYSDK_OFFSET(0xC865C50)
+#define MAGCCADNIAL_MPLLJNAGDBA_OFFSET UNITYSDK_OFFSET(0xC865FC0)
+#define MAGCCADNIAL_ONPLUGININIT_OFFSET UNITYSDK_OFFSET(0xC865A70)
+#define MAGCCADNIAL_ONPLUGINUNINIT_OFFSET UNITYSDK_OFFSET(0xC865B10)
 
-inline static constexpr unsigned int MAGCCADNIAL_TypeDefinitionIndex = 55296;
+inline static constexpr unsigned int MAGCCADNIAL_TypeDefinitionIndex = 56425;
 
 	class MAGCCADNIAL : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::CENEFPOMFKG*, ::RPG::GameCore::GameEntityList*>* EEBPGILKFFC; // 0x10
+		::RPG::GameCore::GameWorld* IMMBMILPPFB; // 0x10
 		::ILMMNCLCDIM* FIDOJLHKINO; // 0x18
-		::RPG::GameCore::GameWorld* IMMBMILPPFB; // 0x20
+		::System::Collections::Generic::Dictionary_2<::CENEFPOMFKG*, ::RPG::GameCore::GameEntityList*>* EEBPGILKFFC; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MAGCCADNIAL_CTOR_OFFSET))(this);

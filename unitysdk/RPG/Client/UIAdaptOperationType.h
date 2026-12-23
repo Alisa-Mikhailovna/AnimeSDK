@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIAdaptOperationType_TypeDefinitionIndex = 61363;
+	inline static constexpr unsigned int UIAdaptOperationType_TypeDefinitionIndex = 62500;
 
 	enum class UIAdaptOperationType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace CriWare::CriMana
 {
-	inline static constexpr unsigned int AlphaType_TypeDefinitionIndex = 41181;
+	inline static constexpr unsigned int AlphaType_TypeDefinitionIndex = 41839;
 
 	enum class AlphaType : ::System::Int32
 	{

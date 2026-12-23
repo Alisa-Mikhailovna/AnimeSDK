@@ -7,21 +7,20 @@ class MNOMFMNFDDH;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace System { class String; }
 
-#define MNOMFMNFDDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3EF760)
-#define MNOMFMNFDDH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E3EF770)
-#define MNOMFMNFDDH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3EF730)
+#define MNOMFMNFDDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2844E0)
+#define MNOMFMNFDDH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2844F0)
+#define MNOMFMNFDDH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2844B0)
 
-inline static constexpr unsigned int MNOMFMNFDDH_TypeDefinitionIndex = 22853;
+inline static constexpr unsigned int MNOMFMNFDDH_TypeDefinitionIndex = 23501;
 
 	class MNOMFMNFDDH : public ::RPG::GameCore::STTaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* NKAACMGNNPK; // 0x18
+		::RPG::GameCore::DynamicFloat* EFNAJMADAHM; // 0x18
 		::System::String* LLOBIMGOPOP; // 0x20
-		::RPG::GameCore::DynamicFloat* EFNAJMADAHM; // 0x28
-		::System::Boolean NPPFJMIBBMF; // 0x30
-		::System::Byte _padding0[0x3];
-		::RPG::GameCore::STTaskExecutePhase PPOIJHJIMLL; // 0x34
+		::RPG::GameCore::DynamicFloat* NKAACMGNNPK; // 0x28
+		::RPG::GameCore::STTaskExecutePhase PPOIJHJIMLL; // 0x30
+		::System::Boolean NPPFJMIBBMF; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNOMFMNFDDH_CTOR_OFFSET))(this);

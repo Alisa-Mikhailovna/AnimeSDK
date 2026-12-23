@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetDiySlotType_TypeDefinitionIndex = 14563;
+	inline static constexpr unsigned int PetDiySlotType_TypeDefinitionIndex = 14929;
 
 	enum class PetDiySlotType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/KKHEJKOOOKG.h"
 #include "unitysdk/RPG/Client/LittleGame/FiveDim/PropMoveState.h"
 
-#define BDPNIDCKBON_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xB7BE2E0)
-#define BDPNIDCKBON_CTOR_OFFSET UNITYSDK_OFFSET(0xB7BE570)
+#define BDPNIDCKBON_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xBED9820)
+#define BDPNIDCKBON_CTOR_OFFSET UNITYSDK_OFFSET(0xBED9A80)
 
-inline static constexpr unsigned int BDPNIDCKBON_TypeDefinitionIndex = 79373;
+inline static constexpr unsigned int BDPNIDCKBON_TypeDefinitionIndex = 80618;
 
 	class BDPNIDCKBON : public ::KKHEJKOOOKG
 	{

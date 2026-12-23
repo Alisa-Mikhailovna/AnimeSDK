@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION3MACNATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CBBA020)
-#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION3MACNATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CBB8DB0)
+#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION3MACNATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9D5820)
+#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION3MACNATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1D9D45B0)
 
 namespace InControl::NativeDeviceProfiles
 {
-	inline static constexpr unsigned int PlayStation3MacNativeProfile_TypeDefinitionIndex = 42238;
+	inline static constexpr unsigned int PlayStation3MacNativeProfile_TypeDefinitionIndex = 42896;
 
 	class PlayStation3MacNativeProfile : public ::InControl::InputDeviceProfile
 	{

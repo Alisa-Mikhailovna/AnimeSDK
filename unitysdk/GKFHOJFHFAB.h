@@ -3,18 +3,18 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define GKFHOJFHFAB_CTOR_OFFSET UNITYSDK_OFFSET(0x169D3350)
-#define GKFHOJFHFAB_GPFICMJHBOA_OFFSET UNITYSDK_OFFSET(0x169D32D0)
+#define GKFHOJFHFAB_CTOR_OFFSET UNITYSDK_OFFSET(0x17533560)
+#define GKFHOJFHFAB_GPFICMJHBOA_OFFSET UNITYSDK_OFFSET(0x175334E0)
 
-inline static constexpr unsigned int GKFHOJFHFAB_TypeDefinitionIndex = 57287;
+inline static constexpr unsigned int GKFHOJFHFAB_TypeDefinitionIndex = 58417;
 
 	class GKFHOJFHFAB : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::FixPoint NIADOIEAEIM; // 0x10
 		::RPG::GameCore::FixPoint KOBHALBKDLJ; // 0x18
-		::System::Boolean AHAELEIHCON; // 0x20
-		::System::Boolean LCGOLPNDHLJ; // 0x21
+		::System::Boolean LCGOLPNDHLJ; // 0x20
+		::System::Boolean AHAELEIHCON; // 0x21
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GKFHOJFHFAB_CTOR_OFFSET))(this);

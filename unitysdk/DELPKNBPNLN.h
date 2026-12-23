@@ -5,19 +5,20 @@
 class DPNEAKNHADE;
 namespace RPG { template <typename T> class PoolList_1; }
 
-#define DELPKNBPNLN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBE9050)
-#define DELPKNBPNLN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE91F0)
+#define DELPKNBPNLN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA565C0)
+#define DELPKNBPNLN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA567C0)
 
-inline static constexpr unsigned int DELPKNBPNLN_TypeDefinitionIndex = 44636;
+inline static constexpr unsigned int DELPKNBPNLN_TypeDefinitionIndex = 45333;
 
 	class DELPKNBPNLN : public ::System::Object
 	{
 	public:
-		::RPG::PoolList_1<::DPNEAKNHADE*>* JNKMGENNMDJ; // 0x10
-		::RPG::GCFreeClosure::FuncClosureR_1<::System::Boolean> PKDKLMCDLAE; // 0x18
+		::RPG::GCFreeClosure::FuncClosureR_1<::System::Boolean> PKDKLMCDLAE; // 0x10
 		::System::Byte _padding0[0x88];
-		::System::UInt32 OKEFEBGFHBB; // 0xA8
-		::System::Boolean BOECFAMLMEH; // 0xAC
+		::RPG::PoolList_1<::DPNEAKNHADE*>* JNKMGENNMDJ; // 0xA0
+		::System::Boolean BOECFAMLMEH; // 0xA8
+		::System::Byte _padding1[0x3];
+		::System::UInt32 OKEFEBGFHBB; // 0xAC
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DELPKNBPNLN_CTOR_OFFSET))(this);

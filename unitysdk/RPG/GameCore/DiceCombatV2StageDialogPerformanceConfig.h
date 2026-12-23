@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DiceCombatV2SingleDialogPerformance; }
 namespace RPG::GameCore { class DiceCombatV2StageDialogPerformanceConfig; }
 
-#define RPG_GAMECORE_DICECOMBATV2STAGEDIALOGPERFORMANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E854500)
-#define RPG_GAMECORE_DICECOMBATV2STAGEDIALOGPERFORMANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E854410)
+#define RPG_GAMECORE_DICECOMBATV2STAGEDIALOGPERFORMANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E9440)
+#define RPG_GAMECORE_DICECOMBATV2STAGEDIALOGPERFORMANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6E9350)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatV2StageDialogPerformanceConfig_TypeDefinitionIndex = 16346;
+	inline static constexpr unsigned int DiceCombatV2StageDialogPerformanceConfig_TypeDefinitionIndex = 16716;
 
 	class DiceCombatV2StageDialogPerformanceConfig : public ::RPG::GameCore::JsonConfig
 	{

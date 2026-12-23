@@ -5,23 +5,23 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define BJPKBDFIHKF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1009F0)
-#define BJPKBDFIHKF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC100A30)
-#define BJPKBDFIHKF___C__UPDATEREMOVEROLE_B__10_0_OFFSET UNITYSDK_OFFSET(0xC100A40)
+#define BJPKBDFIHKF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC811D10)
+#define BJPKBDFIHKF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC811D50)
+#define BJPKBDFIHKF___C__UPDATEREMOVEROLE_B__10_0_OFFSET UNITYSDK_OFFSET(0xC811D60)
 
-inline static constexpr unsigned int BJPKBDFIHKF___c_TypeDefinitionIndex = 66536;
+inline static constexpr unsigned int BJPKBDFIHKF___c_TypeDefinitionIndex = 67728;
 
 	class BJPKBDFIHKF___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>** StaticGet___9__10_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D980);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D988);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F4A0);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>** StaticGet___9__10_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F4A8);
 		}
 
 		static ::System::Void _cctor()

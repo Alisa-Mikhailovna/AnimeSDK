@@ -4,12 +4,12 @@
 namespace RPG::Client { class ChooseDeliveryModule; }
 namespace RPG::Client { class IChooseDeliveryToastEntry; }
 
-#define RPG_CLIENT_CHOOSEDELIVERYMODULE___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D38B0)
-#define RPG_CLIENT_CHOOSEDELIVERYMODULE___C__DISPLAYCLASS22_0___TRYENQUEUETOAST_B__0_OFFSET UNITYSDK_OFFSET(0xD4D4BA0)
+#define RPG_CLIENT_CHOOSEDELIVERYMODULE___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE0EBA0)
+#define RPG_CLIENT_CHOOSEDELIVERYMODULE___C__DISPLAYCLASS22_0___TRYENQUEUETOAST_B__0_OFFSET UNITYSDK_OFFSET(0xDE0FE90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChooseDeliveryModule___c__DisplayClass22_0_TypeDefinitionIndex = 64964;
+	inline static constexpr unsigned int ChooseDeliveryModule___c__DisplayClass22_0_TypeDefinitionIndex = 66148;
 
 	class ChooseDeliveryModule___c__DisplayClass22_0 : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class DLBNHDEFEHF;
 
-#define MLNLKIPJAAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEEC70)
+#define MLNLKIPJAAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93F900)
 
-inline static constexpr unsigned int MLNLKIPJAAK_TypeDefinitionIndex = 43520;
+inline static constexpr unsigned int MLNLKIPJAAK_TypeDefinitionIndex = 44168;
 
 	class MLNLKIPJAAK : public ::System::Object
 	{

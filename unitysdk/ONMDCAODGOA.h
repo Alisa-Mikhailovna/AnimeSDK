@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByTriggerFeature; }
 
-#define ONMDCAODGOA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB62940)
-#define ONMDCAODGOA_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DB62960)
+#define ONMDCAODGOA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BDED0)
+#define ONMDCAODGOA_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1E9BDEF0)
 
-inline static constexpr unsigned int ONMDCAODGOA_TypeDefinitionIndex = 44126;
+inline static constexpr unsigned int ONMDCAODGOA_TypeDefinitionIndex = 44784;
 
 	class ONMDCAODGOA : public ::LHJPMDPJPEC
 	{

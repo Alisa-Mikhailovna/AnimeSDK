@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class DynamicStringList; }
 namespace RPG::GameCore { class SetupMapRotationCharger; }
 
-#define RPG_GAMECORE_SETUPMAPROTATIONCHARGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECDF3A0)
-#define RPG_GAMECORE_SETUPMAPROTATIONCHARGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECDF3B0)
-#define RPG_GAMECORE_SETUPMAPROTATIONCHARGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECDF370)
+#define RPG_GAMECORE_SETUPMAPROTATIONCHARGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB86950)
+#define RPG_GAMECORE_SETUPMAPROTATIONCHARGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB86960)
+#define RPG_GAMECORE_SETUPMAPROTATIONCHARGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB86920)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetupMapRotationCharger_TypeDefinitionIndex = 22707;
+	inline static constexpr unsigned int SetupMapRotationCharger_TypeDefinitionIndex = 23354;
 
 	class SetupMapRotationCharger : public ::RPG::GameCore::TaskConfig
 	{

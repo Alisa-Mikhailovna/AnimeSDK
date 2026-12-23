@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHaveUniqueNameEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DOEBIKPKLBF_CTOR_OFFSET UNITYSDK_OFFSET(0x12DDAB40)
-#define DOEBIKPKLBF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12DDAB70)
+#define DOEBIKPKLBF_CTOR_OFFSET UNITYSDK_OFFSET(0x13E90CA0)
+#define DOEBIKPKLBF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x13E90CD0)
 
-inline static constexpr unsigned int DOEBIKPKLBF_TypeDefinitionIndex = 53705;
+inline static constexpr unsigned int DOEBIKPKLBF_TypeDefinitionIndex = 54833;
 
 	class DOEBIKPKLBF
 	{

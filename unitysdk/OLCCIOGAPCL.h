@@ -6,9 +6,9 @@ class FLKLJKIEEPM;
 class LEODIDNFCKO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OLCCIOGAPCL_LDKHGOAOLMI_OFFSET UNITYSDK_OFFSET(0x1D6FC9A0)
+#define OLCCIOGAPCL_LDKHGOAOLMI_OFFSET UNITYSDK_OFFSET(0x1E53F8C0)
 
-inline static constexpr unsigned int OLCCIOGAPCL_TypeDefinitionIndex = 42878;
+inline static constexpr unsigned int OLCCIOGAPCL_TypeDefinitionIndex = 43523;
 
 	class OLCCIOGAPCL : public ::System::Object
 	{

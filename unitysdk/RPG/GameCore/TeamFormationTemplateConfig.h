@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TeamFormationTemplateConfig; }
 namespace RPG::GameCore { class TeamFormationTemplateSingleConfig; }
 
-#define RPG_GAMECORE_TEAMFORMATIONTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE29630)
-#define RPG_GAMECORE_TEAMFORMATIONTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE29540)
+#define RPG_GAMECORE_TEAMFORMATIONTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD3530)
+#define RPG_GAMECORE_TEAMFORMATIONTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD3440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamFormationTemplateConfig_TypeDefinitionIndex = 16748;
+	inline static constexpr unsigned int TeamFormationTemplateConfig_TypeDefinitionIndex = 17183;
 
 	class TeamFormationTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

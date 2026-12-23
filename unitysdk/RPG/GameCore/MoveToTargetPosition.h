@@ -8,13 +8,13 @@ namespace RPG::GameCore { class MoveToTargetPosition; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MOVETOTARGETPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD7B60)
-#define RPG_GAMECORE_MOVETOTARGETPOSITION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAD7BF0)
-#define RPG_GAMECORE_MOVETOTARGETPOSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAD7AB0)
+#define RPG_GAMECORE_MOVETOTARGETPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F982140)
+#define RPG_GAMECORE_MOVETOTARGETPOSITION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9821D0)
+#define RPG_GAMECORE_MOVETOTARGETPOSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F982090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MoveToTargetPosition_TypeDefinitionIndex = 22870;
+	inline static constexpr unsigned int MoveToTargetPosition_TypeDefinitionIndex = 23518;
 
 	class MoveToTargetPosition : public ::RPG::GameCore::TaskConfig
 	{

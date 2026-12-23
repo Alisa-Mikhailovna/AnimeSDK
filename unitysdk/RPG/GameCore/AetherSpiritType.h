@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AetherSpiritType_TypeDefinitionIndex = 10917;
+	inline static constexpr unsigned int AetherSpiritType_TypeDefinitionIndex = 11209;
 
 	enum class AetherSpiritType : ::System::Int32
 	{

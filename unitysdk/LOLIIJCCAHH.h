@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropPuzzleViewEventSender; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LOLIIJCCAHH_CTOR_OFFSET UNITYSDK_OFFSET(0xC06DB20)
-#define LOLIIJCCAHH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC06DB50)
+#define LOLIIJCCAHH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7DB940)
+#define LOLIIJCCAHH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7DB970)
 
-inline static constexpr unsigned int LOLIIJCCAHH_TypeDefinitionIndex = 59596;
+inline static constexpr unsigned int LOLIIJCCAHH_TypeDefinitionIndex = 60730;
 
 	class LOLIIJCCAHH
 	{

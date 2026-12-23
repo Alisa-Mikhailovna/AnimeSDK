@@ -1,0 +1,29 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KFIKLIHGCCO_ELBGPENKEJB.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Vector3Int.h"
+namespace System { class Object; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
+
+#define KFIKLIHGCCO_KELPPDPNMOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC322CF0)
+
+inline static constexpr unsigned int KFIKLIHGCCO_KELPPDPNMOB_TypeDefinitionIndex = 53950;
+
+	class KFIKLIHGCCO_KELPPDPNMOB : public ::System::Object
+	{
+	public:
+		::System::Collections::Generic::List_1<::System::Object*>* AKLIJEBCDIJ; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* PKKGGHIKLND; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* DOKOCFILGBO; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* AGDOKFEICLM; // 0x28
+		::Il2CppArray<::UnityEngine::Vector3Int>* BKFEAIIJILJ; // 0x30
+		::System::Collections::Generic::List_1<::System::Object*>* OBIIGCEBNAL; // 0x38
+		::System::Collections::Generic::List_1<::System::Object*>* AMEEJLAEBDI; // 0x40
+		::KFIKLIHGCCO_ELBGPENKEJB ACEGBNIDDDK; // 0x48
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KFIKLIHGCCO_KELPPDPNMOB_CTOR_OFFSET))(this);
+		}
+
+	};

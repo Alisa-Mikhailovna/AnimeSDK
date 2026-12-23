@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DJPNKIANBFK_EJJIHPKCOFO_OFFSET UNITYSDK_OFFSET(0xFFD5F10)
-#define DJPNKIANBFK_GBFEODOEHHG_OFFSET UNITYSDK_OFFSET(0xFFD5EC0)
+#define DJPNKIANBFK_EJJIHPKCOFO_OFFSET UNITYSDK_OFFSET(0x110447F0)
+#define DJPNKIANBFK_GBFEODOEHHG_OFFSET UNITYSDK_OFFSET(0x110447A0)
 
-inline static constexpr unsigned int DJPNKIANBFK_TypeDefinitionIndex = 79847;
+inline static constexpr unsigned int DJPNKIANBFK_TypeDefinitionIndex = 81428;
 
 	class DJPNKIANBFK : public ::System::Object
 	{

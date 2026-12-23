@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EBFCKNGIMJC_TypeDefinitionIndex = 25770;
+inline static constexpr unsigned int EBFCKNGIMJC_TypeDefinitionIndex = 26428;
 
 	enum class EBFCKNGIMJC : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int IHEU_PartData_TypeDefinitionIndex = 41551;
+	inline static constexpr unsigned int IHEU_PartData_TypeDefinitionIndex = 42209;
 
 	class IHEU_PartData
 	{

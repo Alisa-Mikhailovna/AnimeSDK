@@ -6,12 +6,12 @@
 namespace RPG::CustomRP { class CapsuleOcclusion_CapsuleTransform; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CUSTOMRP_CAPSULEOCCLUSION_CAPSULETRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0xEF4CF60)
-#define RPG_CUSTOMRP_CAPSULEOCCLUSION_CAPSULETRANSFORM_EOCEFJFIJLK_OFFSET UNITYSDK_OFFSET(0xEF4CF90)
+#define RPG_CUSTOMRP_CAPSULEOCCLUSION_CAPSULETRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0xF944400)
+#define RPG_CUSTOMRP_CAPSULEOCCLUSION_CAPSULETRANSFORM_EOCEFJFIJLK_OFFSET UNITYSDK_OFFSET(0xF944430)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CapsuleOcclusion_CapsuleTransform_TypeDefinitionIndex = 52971;
+	inline static constexpr unsigned int CapsuleOcclusion_CapsuleTransform_TypeDefinitionIndex = 54083;
 
 	class CapsuleOcclusion_CapsuleTransform : public ::System::Object
 	{

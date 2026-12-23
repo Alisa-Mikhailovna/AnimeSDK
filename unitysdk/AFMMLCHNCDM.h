@@ -4,10 +4,10 @@
 class MIMMNOKEGBE;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AFMMLCHNCDM_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xD5CCE30)
-#define AFMMLCHNCDM_CTOR_OFFSET UNITYSDK_OFFSET(0xD5CCFF0)
+#define AFMMLCHNCDM_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xDAB64C0)
+#define AFMMLCHNCDM_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB6680)
 
-inline static constexpr unsigned int AFMMLCHNCDM_TypeDefinitionIndex = 62789;
+inline static constexpr unsigned int AFMMLCHNCDM_TypeDefinitionIndex = 63965;
 
 	class AFMMLCHNCDM : public ::System::Object
 	{

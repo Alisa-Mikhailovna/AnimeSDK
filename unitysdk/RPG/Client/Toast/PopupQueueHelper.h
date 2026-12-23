@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_TOAST_POPUPQUEUEHELPER_ISSOFAWINDOW_OFFSET UNITYSDK_OFFSET(0xED1B2F0)
+#define RPG_CLIENT_TOAST_POPUPQUEUEHELPER_ISSOFAWINDOW_OFFSET UNITYSDK_OFFSET(0xF713AC0)
 
 namespace RPG::Client::Toast
 {
-	inline static constexpr unsigned int PopupQueueHelper_TypeDefinitionIndex = 81779;
+	inline static constexpr unsigned int PopupQueueHelper_TypeDefinitionIndex = 83684;
 
 	class PopupQueueHelper : public ::System::Object
 	{

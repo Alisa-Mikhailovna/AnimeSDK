@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int ITweenValue_TypeDefinitionIndex = 45625;
+	inline static constexpr unsigned int ITweenValue_TypeDefinitionIndex = 46453;
 
 	class ITweenValue
 	{

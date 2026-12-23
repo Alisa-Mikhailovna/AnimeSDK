@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEntityRelationGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EEBLGFAFHCN_CTOR_OFFSET UNITYSDK_OFFSET(0x147E88B0)
-#define EEBLGFAFHCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x147E88E0)
+#define EEBLGFAFHCN_CTOR_OFFSET UNITYSDK_OFFSET(0x15D38150)
+#define EEBLGFAFHCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15D38180)
 
-inline static constexpr unsigned int EEBLGFAFHCN_TypeDefinitionIndex = 56194;
+inline static constexpr unsigned int EEBLGFAFHCN_TypeDefinitionIndex = 57323;
 
 	class EEBLGFAFHCN
 	{

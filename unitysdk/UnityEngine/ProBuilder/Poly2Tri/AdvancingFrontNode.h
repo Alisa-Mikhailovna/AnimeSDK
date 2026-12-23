@@ -5,21 +5,21 @@ namespace UnityEngine::ProBuilder::Poly2Tri { class AdvancingFrontNode; }
 namespace UnityEngine::ProBuilder::Poly2Tri { class DelaunayTriangle; }
 namespace UnityEngine::ProBuilder::Poly2Tri { class TriangulationPoint; }
 
-#define UNITYENGINE_PROBUILDER_POLY2TRI_ADVANCINGFRONTNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x20438470)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_ADVANCINGFRONTNODE_GET_HASNEXT_OFFSET UNITYSDK_OFFSET(0x204384A0)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_ADVANCINGFRONTNODE_GET_HASPREV_OFFSET UNITYSDK_OFFSET(0x204384B0)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_ADVANCINGFRONTNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x2132F9D0)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_ADVANCINGFRONTNODE_GET_HASNEXT_OFFSET UNITYSDK_OFFSET(0x2132FA00)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_ADVANCINGFRONTNODE_GET_HASPREV_OFFSET UNITYSDK_OFFSET(0x2132FA10)
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int AdvancingFrontNode_TypeDefinitionIndex = 39668;
+	inline static constexpr unsigned int AdvancingFrontNode_TypeDefinitionIndex = 40327;
 
 	class AdvancingFrontNode : public ::System::Object
 	{
 	public:
 		::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* Prev; // 0x10
-		::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* Point; // 0x18
+		::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* Triangle; // 0x18
 		::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* Next; // 0x20
-		::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* Triangle; // 0x28
+		::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* Point; // 0x28
 		::System::Double Value; // 0x30
 		::System::Void _ctor(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* a1)
 		{

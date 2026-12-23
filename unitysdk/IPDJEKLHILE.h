@@ -6,17 +6,17 @@
 class ENHOPAHGCMA;
 namespace System { class String; }
 
-#define IPDJEKLHILE_CTOR_OFFSET UNITYSDK_OFFSET(0xB853050)
-#define IPDJEKLHILE_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0xB852F00)
+#define IPDJEKLHILE_CTOR_OFFSET UNITYSDK_OFFSET(0xBF25460)
+#define IPDJEKLHILE_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0xBF25310)
 
-inline static constexpr unsigned int IPDJEKLHILE_TypeDefinitionIndex = 69953;
+inline static constexpr unsigned int IPDJEKLHILE_TypeDefinitionIndex = 71155;
 
 	class IPDJEKLHILE : public ::System::Object
 	{
 	public:
 		::System::String* EBCFEAHLKPM; // 0x10
-		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x18
-		::System::UInt32 MEPFOEEGBEA; // 0x24
+		::System::UInt32 MEPFOEEGBEA; // 0x18
+		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x1C
 		::UnityEngine::Quaternion NMELCPIOKNO; // 0x28
 		::System::Void _ctor()
 		{

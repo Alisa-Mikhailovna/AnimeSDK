@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_TIMEREWINDRAYCASTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xECF0CD0)
+#define RPG_CLIENT_TIMEREWINDRAYCASTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF6E93C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindRaycastInfo_TypeDefinitionIndex = 62224;
+	inline static constexpr unsigned int TimeRewindRaycastInfo_TypeDefinitionIndex = 63385;
 
 	class TimeRewindRaycastInfo : public ::System::Object
 	{

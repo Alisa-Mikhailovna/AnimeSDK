@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class GravityBallCondition; }
 
-#define RPG_GAMECORE_GRAVITYBALLCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E92CC90)
-#define RPG_GAMECORE_GRAVITYBALLCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E92CB50)
+#define RPG_GAMECORE_GRAVITYBALLCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7BCEA0)
+#define RPG_GAMECORE_GRAVITYBALLCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7BCD60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GravityBallCondition_TypeDefinitionIndex = 20716;
+	inline static constexpr unsigned int GravityBallCondition_TypeDefinitionIndex = 21363;
 
 	class GravityBallCondition : public ::RPG::GameCore::JsonConfig
 	{

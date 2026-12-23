@@ -11,11 +11,11 @@ namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define BLOODFLOWDRAWINSTANCE_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB570C0)
-#define BLOODFLOWDRAWINSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0xCB56BD0)
-#define BLOODFLOWDRAWINSTANCE_GET_MAXNUMINSTANCES_OFFSET UNITYSDK_OFFSET(0xCB56B80)
+#define BLOODFLOWDRAWINSTANCE_CCTOR_OFFSET UNITYSDK_OFFSET(0xD517600)
+#define BLOODFLOWDRAWINSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0xD517110)
+#define BLOODFLOWDRAWINSTANCE_GET_MAXNUMINSTANCES_OFFSET UNITYSDK_OFFSET(0xD5170C0)
 
-inline static constexpr unsigned int BloodFlowDrawInstance_TypeDefinitionIndex = 48479;
+inline static constexpr unsigned int BloodFlowDrawInstance_TypeDefinitionIndex = 49325;
 
 	class BloodFlowDrawInstance : public ::UnityEngine::MonoBehaviour
 	{
@@ -40,7 +40,7 @@ inline static constexpr unsigned int BloodFlowDrawInstance_TypeDefinitionIndex =
 		::UnityEngine::MaterialPropertyBlock* _OtherGOMB; // 0x80
 		static ::Il2CppArray<::UnityEngine::Keyframe>** StaticGet_frames()
 		{
-			return (::Il2CppArray<::UnityEngine::Keyframe>**)UnitySDK::FromName("", "BloodFlowDrawInstance")->GetStaticField(0x732F0);
+			return (::Il2CppArray<::UnityEngine::Keyframe>**)UnitySDK::FromName("", "BloodFlowDrawInstance")->GetStaticField(0x6CFE0);
 		}
 
 		::System::Void _ctor()

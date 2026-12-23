@@ -4,7 +4,7 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int GDMOMOEDLLO_TypeDefinitionIndex = 58951;
+inline static constexpr unsigned int GDMOMOEDLLO_TypeDefinitionIndex = 60082;
 
 	struct alignas(8) GDMOMOEDLLO
 	{

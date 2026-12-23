@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_AUTOGENTAGATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D664FE0)
+#define XLUA_AUTOGENTAGATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A80F0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int AutoGenTagAttribute_TypeDefinitionIndex = 5611;
+	inline static constexpr unsigned int AutoGenTagAttribute_TypeDefinitionIndex = 5623;
 
 	class AutoGenTagAttribute : public ::System::Attribute
 	{

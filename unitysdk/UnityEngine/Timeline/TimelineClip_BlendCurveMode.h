@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimelineClip_BlendCurveMode_TypeDefinitionIndex = 39717;
+	inline static constexpr unsigned int TimelineClip_BlendCurveMode_TypeDefinitionIndex = 40376;
 
 	enum class TimelineClip_BlendCurveMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_AssetEventType_TypeDefinitionIndex = 41330;
+	inline static constexpr unsigned int HEU_AssetEventType_TypeDefinitionIndex = 41988;
 
 	enum class HEU_AssetEventType : ::System::Int32
 	{

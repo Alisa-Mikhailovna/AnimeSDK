@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ActiveCommonSkillPool; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BMFJGGIGCPO_CTOR_OFFSET UNITYSDK_OFFSET(0xC43B020)
-#define BMFJGGIGCPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC43B050)
+#define BMFJGGIGCPO_CTOR_OFFSET UNITYSDK_OFFSET(0xCE14370)
+#define BMFJGGIGCPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE143A0)
 
-inline static constexpr unsigned int BMFJGGIGCPO_TypeDefinitionIndex = 55973;
+inline static constexpr unsigned int BMFJGGIGCPO_TypeDefinitionIndex = 57102;
 
 	class BMFJGGIGCPO
 	{

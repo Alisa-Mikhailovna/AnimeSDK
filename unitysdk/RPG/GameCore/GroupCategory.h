@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupCategory_TypeDefinitionIndex = 17336;
+	inline static constexpr unsigned int GroupCategory_TypeDefinitionIndex = 17953;
 
 	enum class GroupCategory : ::System::Int32
 	{

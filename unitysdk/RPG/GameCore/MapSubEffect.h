@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapSubEffect_TypeDefinitionIndex = 12668;
+	inline static constexpr unsigned int MapSubEffect_TypeDefinitionIndex = 13033;
 
 	enum class MapSubEffect : ::System::Int32
 	{

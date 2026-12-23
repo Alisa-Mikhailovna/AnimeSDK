@@ -4,16 +4,16 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define LPFJALKEAKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC080DD0)
+#define LPFJALKEAKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC7EFFB0)
 
-inline static constexpr unsigned int LPFJALKEAKI_TypeDefinitionIndex = 57047;
+inline static constexpr unsigned int LPFJALKEAKI_TypeDefinitionIndex = 58177;
 
 	class LPFJALKEAKI : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::GameEntity* EOBLJJBOBIN; // 0x10
-		::RPG::GameCore::AdventureAnimStateType LABNOBJEDBD; // 0x18
-		::RPG::GameCore::AdventureAnimStateType PGFKKJLJJDN; // 0x1C
+		::RPG::GameCore::AdventureAnimStateType PGFKKJLJJDN; // 0x18
+		::RPG::GameCore::AdventureAnimStateType LABNOBJEDBD; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LPFJALKEAKI_CTOR_OFFSET))(this);

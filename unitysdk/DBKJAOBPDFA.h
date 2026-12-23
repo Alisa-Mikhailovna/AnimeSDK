@@ -5,10 +5,10 @@
 class EGILMOEBHPN;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define DBKJAOBPDFA_CTOR_OFFSET UNITYSDK_OFFSET(0xEB89650)
-#define DBKJAOBPDFA_EMMPCNEIFGM_OFFSET UNITYSDK_OFFSET(0xEB89790)
+#define DBKJAOBPDFA_CTOR_OFFSET UNITYSDK_OFFSET(0xF8437D0)
+#define DBKJAOBPDFA_EMMPCNEIFGM_OFFSET UNITYSDK_OFFSET(0xF843910)
 
-inline static constexpr unsigned int DBKJAOBPDFA_TypeDefinitionIndex = 77253;
+inline static constexpr unsigned int DBKJAOBPDFA_TypeDefinitionIndex = 78497;
 
 	class DBKJAOBPDFA : public ::System::Object
 	{

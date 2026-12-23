@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinCardPileType_TypeDefinitionIndex = 24907;
+	inline static constexpr unsigned int FateRinCardPileType_TypeDefinitionIndex = 25561;
 
 	enum class FateRinCardPileType : ::System::UInt16
 	{

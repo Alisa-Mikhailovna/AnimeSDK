@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MARBLEWATERSURFACE_CTOR_OFFSET UNITYSDK_OFFSET(0xC30A590)
+#define MARBLEWATERSURFACE_CTOR_OFFSET UNITYSDK_OFFSET(0xCAA8D30)
 
-inline static constexpr unsigned int MarbleWaterSurface_TypeDefinitionIndex = 48168;
+inline static constexpr unsigned int MarbleWaterSurface_TypeDefinitionIndex = 49014;
 
 	class MarbleWaterSurface : public ::UnityEngine::MonoBehaviour
 	{

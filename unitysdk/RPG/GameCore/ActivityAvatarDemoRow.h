@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityAvatarDemoRow; }
 
-#define RPG_GAMECORE_ACTIVITYAVATARDEMOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E55C090)
-#define RPG_GAMECORE_ACTIVITYAVATARDEMOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E55BF80)
+#define RPG_GAMECORE_ACTIVITYAVATARDEMOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3F6AA0)
+#define RPG_GAMECORE_ACTIVITYAVATARDEMOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3F6990)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityAvatarDemoRow_TypeDefinitionIndex = 11278;
+	inline static constexpr unsigned int ActivityAvatarDemoRow_TypeDefinitionIndex = 11610;
 
 	class ActivityAvatarDemoRow : public ::System::Object
 	{

@@ -4,26 +4,26 @@
 class OKIPLLDOPCA;
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 
-#define EPDLHMAJPFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x164E45B0)
-#define EPDLHMAJPFD_CTOR_OFFSET UNITYSDK_OFFSET(0x164E45A0)
-#define EPDLHMAJPFD_ENMMKMCIEHB_OFFSET UNITYSDK_OFFSET(0x164E4390)
-#define EPDLHMAJPFD_FLJBINCFIOD_OFFSET UNITYSDK_OFFSET(0x164E44D0)
-#define EPDLHMAJPFD_HHFNCDMNHAC_OFFSET UNITYSDK_OFFSET(0x164E42E0)
-#define EPDLHMAJPFD_JBEAGPLPBAH_OFFSET UNITYSDK_OFFSET(0x164E4230)
+#define EPDLHMAJPFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x16FBA410)
+#define EPDLHMAJPFD_CTOR_OFFSET UNITYSDK_OFFSET(0x16FBA400)
+#define EPDLHMAJPFD_ENMMKMCIEHB_OFFSET UNITYSDK_OFFSET(0x16FBA1F0)
+#define EPDLHMAJPFD_FLJBINCFIOD_OFFSET UNITYSDK_OFFSET(0x16FBA330)
+#define EPDLHMAJPFD_HHFNCDMNHAC_OFFSET UNITYSDK_OFFSET(0x16FBA140)
+#define EPDLHMAJPFD_JBEAGPLPBAH_OFFSET UNITYSDK_OFFSET(0x16FBA090)
 
-inline static constexpr unsigned int EPDLHMAJPFD_TypeDefinitionIndex = 48723;
+inline static constexpr unsigned int EPDLHMAJPFD_TypeDefinitionIndex = 49571;
 
 	class EPDLHMAJPFD : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Concurrent::ConcurrentDictionary_2<::System::UInt32, ::OKIPLLDOPCA*>** StaticGet_CIMODNKAAPF()
 		{
-			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::UInt32, ::OKIPLLDOPCA*>**)UnitySDK::FromName("", "EPDLHMAJPFD")->GetStaticField(0x32F80);
+			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::UInt32, ::OKIPLLDOPCA*>**)UnitySDK::FromName("", "EPDLHMAJPFD")->GetStaticField(0xC0A0);
 		}
 
 		static ::System::UInt32* StaticGet_AEGGLFIFGML()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("", "EPDLHMAJPFD")->GetStaticField(0xACD0);
+			return (::System::UInt32*)UnitySDK::FromName("", "EPDLHMAJPFD")->GetStaticField(0x4AE0);
 		}
 
 		// static const ::System::Object PMIDCJIDKKD; // 0x0

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class LIDHGFLAJMF;
 
-#define BODHKELBMKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3E680)
+#define BODHKELBMKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88C640)
 
-inline static constexpr unsigned int BODHKELBMKA_TypeDefinitionIndex = 44208;
+inline static constexpr unsigned int BODHKELBMKA_TypeDefinitionIndex = 44866;
 
 	class BODHKELBMKA : public ::System::Object
 	{

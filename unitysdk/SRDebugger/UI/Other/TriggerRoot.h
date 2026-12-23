@@ -7,11 +7,11 @@ namespace SRF::UI { class LongPressButton; }
 namespace UnityEngine { class Canvas; }
 namespace UnityEngine { class RectTransform; }
 
-#define SRDEBUGGER_UI_OTHER_TRIGGERROOT_CTOR_OFFSET UNITYSDK_OFFSET(0x20014EF0)
+#define SRDEBUGGER_UI_OTHER_TRIGGERROOT_CTOR_OFFSET UNITYSDK_OFFSET(0x20F10500)
 
 namespace SRDebugger::UI::Other
 {
-	inline static constexpr unsigned int TriggerRoot_TypeDefinitionIndex = 38947;
+	inline static constexpr unsigned int TriggerRoot_TypeDefinitionIndex = 39606;
 
 	class TriggerRoot : public ::SRF::SRMonoBehaviourEx
 	{

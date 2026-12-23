@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByHadKillThisAction; }
 
-#define MGJJPBBADKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEBF00)
-#define MGJJPBBADKP_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DAEBF10)
+#define MGJJPBBADKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93C990)
+#define MGJJPBBADKP_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1E93C9A0)
 
-inline static constexpr unsigned int MGJJPBBADKP_TypeDefinitionIndex = 44125;
+inline static constexpr unsigned int MGJJPBBADKP_TypeDefinitionIndex = 44783;
 
 	class MGJJPBBADKP : public ::LHJPMDPJPEC
 	{

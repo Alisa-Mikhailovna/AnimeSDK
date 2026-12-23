@@ -5,13 +5,13 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Mesh; }
 
-#define UNITYCHAN_SPRINGCOLLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0xF4FE6C0)
-#define UNITYCHAN_SPRINGCOLLIDER_IMNFJGLHNDJ_OFFSET UNITYSDK_OFFSET(0xF4FD9D0)
-#define UNITYCHAN_SPRINGCOLLIDER_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0xF4FE400)
+#define UNITYCHAN_SPRINGCOLLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0xFED6090)
+#define UNITYCHAN_SPRINGCOLLIDER_IMNFJGLHNDJ_OFFSET UNITYSDK_OFFSET(0xFED53A0)
+#define UNITYCHAN_SPRINGCOLLIDER_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0xFED5DD0)
 
 namespace UnityChan
 {
-	inline static constexpr unsigned int SpringCollider_TypeDefinitionIndex = 48714;
+	inline static constexpr unsigned int SpringCollider_TypeDefinitionIndex = 49562;
 
 	class SpringCollider : public ::UnityEngine::MonoBehaviour
 	{

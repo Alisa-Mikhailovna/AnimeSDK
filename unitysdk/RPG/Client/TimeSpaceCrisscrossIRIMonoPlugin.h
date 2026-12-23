@@ -6,12 +6,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define RPG_CLIENT_TIMESPACECRISSCROSSIRIMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xED076B0)
-#define RPG_CLIENT_TIMESPACECRISSCROSSIRIMONOPLUGIN_SETSTATEANDTYPE_OFFSET UNITYSDK_OFFSET(0xECFBD00)
+#define RPG_CLIENT_TIMESPACECRISSCROSSIRIMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF6FFED0)
+#define RPG_CLIENT_TIMESPACECRISSCROSSIRIMONOPLUGIN_SETSTATEANDTYPE_OFFSET UNITYSDK_OFFSET(0xF6F4460)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeSpaceCrisscrossIRIMonoPlugin_TypeDefinitionIndex = 72193;
+	inline static constexpr unsigned int TimeSpaceCrisscrossIRIMonoPlugin_TypeDefinitionIndex = 73406;
 
 	class TimeSpaceCrisscrossIRIMonoPlugin
 	{

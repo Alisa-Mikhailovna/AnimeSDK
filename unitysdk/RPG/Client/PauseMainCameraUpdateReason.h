@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PauseMainCameraUpdateReason_TypeDefinitionIndex = 71675;
+	inline static constexpr unsigned int PauseMainCameraUpdateReason_TypeDefinitionIndex = 72886;
 
 	enum class PauseMainCameraUpdateReason : ::System::Int32
 	{

@@ -5,10 +5,10 @@ namespace Mono::Security { class ASN1_6C67A52C6BBD45E0; }
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 
-#define MONO_SECURITY_X509_X501_89242C4283F4DD76_APPENDENTRY_OFFSET UNITYSDK_OFFSET(0x1D1CF2C0)
-#define MONO_SECURITY_X509_X501_89242C4283F4DD76_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D1D08D0)
-#define MONO_SECURITY_X509_X501_89242C4283F4DD76_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x1D1D0590)
-#define MONO_SECURITY_X509_X501_89242C4283F4DD76_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D1CF090)
+#define MONO_SECURITY_X509_X501_89242C4283F4DD76_APPENDENTRY_OFFSET UNITYSDK_OFFSET(0x1E00D0D0)
+#define MONO_SECURITY_X509_X501_89242C4283F4DD76_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E00E6E0)
+#define MONO_SECURITY_X509_X501_89242C4283F4DD76_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x1E00E3A0)
+#define MONO_SECURITY_X509_X501_89242C4283F4DD76_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E00CEA0)
 
 namespace Mono::Security::X509
 {
@@ -17,79 +17,79 @@ namespace Mono::Security::X509
 	class X501_89242C4283F4DD76 : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Byte>** StaticGet_domainComponent()
+		static ::Il2CppArray<::System::Byte>** StaticGet_userid()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27830);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_surname()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27838);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_organizationName()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27840);
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C910);
 		}
 
 		static ::Il2CppArray<::System::Byte>** StaticGet_title()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27848);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_dnQualifier()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27850);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_givenName()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27858);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_commonName()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27860);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_localityName()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27868);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_email()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27870);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_streetAddress()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27878);
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C918);
 		}
 
 		static ::Il2CppArray<::System::Byte>** StaticGet_initial()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27880);
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C920);
 		}
 
-		static ::Il2CppArray<::System::Byte>** StaticGet_userid()
+		static ::Il2CppArray<::System::Byte>** StaticGet_email()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27888);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_stateOrProvinceName()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27890);
-		}
-
-		static ::Il2CppArray<::System::Byte>** StaticGet_organizationalUnitName()
-		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x27898);
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C928);
 		}
 
 		static ::Il2CppArray<::System::Byte>** StaticGet_countryName()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x278A0);
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C930);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_streetAddress()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C938);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_localityName()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C940);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_organizationalUnitName()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C948);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_commonName()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C950);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_surname()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C958);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_stateOrProvinceName()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C960);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_givenName()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C968);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_dnQualifier()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C970);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_organizationName()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C978);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_domainComponent()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("Mono.Security.X509", "X501")->GetStaticField(0x3C980);
 		}
 
 		static ::System::Void _cctor()

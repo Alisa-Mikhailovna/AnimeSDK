@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERSTOPFULLBODYCHAINDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A7020)
+#define RPGTOOLS_TIMELINE_CHARACTERSTOPFULLBODYCHAINDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD7B950)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterStopFullBodyChainData_TypeDefinitionIndex = 48999;
+	inline static constexpr unsigned int CharacterStopFullBodyChainData_TypeDefinitionIndex = 49848;
 
 	class CharacterStopFullBodyChainData : public ::System::Object
 	{

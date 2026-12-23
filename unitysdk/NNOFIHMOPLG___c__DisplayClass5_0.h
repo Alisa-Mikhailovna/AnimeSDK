@@ -4,10 +4,10 @@
 class KNOCJADNCOA;
 class NNOFIHMOPLG;
 
-#define NNOFIHMOPLG___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C49E0)
-#define NNOFIHMOPLG___C__DISPLAYCLASS5_0__SETUPVIEW_B__0_OFFSET UNITYSDK_OFFSET(0xC5C64F0)
+#define NNOFIHMOPLG___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCD808E0)
+#define NNOFIHMOPLG___C__DISPLAYCLASS5_0__SETUPVIEW_B__0_OFFSET UNITYSDK_OFFSET(0xCD823F0)
 
-inline static constexpr unsigned int NNOFIHMOPLG___c__DisplayClass5_0_TypeDefinitionIndex = 74016;
+inline static constexpr unsigned int NNOFIHMOPLG___c__DisplayClass5_0_TypeDefinitionIndex = 75227;
 
 	class NNOFIHMOPLG___c__DisplayClass5_0 : public ::System::Object
 	{

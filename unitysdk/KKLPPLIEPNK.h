@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define KKLPPLIEPNK_CTOR_OFFSET UNITYSDK_OFFSET(0xBD1C400)
-#define KKLPPLIEPNK_PIGEMAHNLKC_OFFSET UNITYSDK_OFFSET(0xBD1C410)
+#define KKLPPLIEPNK_CTOR_OFFSET UNITYSDK_OFFSET(0xC41D100)
+#define KKLPPLIEPNK_PIGEMAHNLKC_OFFSET UNITYSDK_OFFSET(0xC41D110)
 
-inline static constexpr unsigned int KKLPPLIEPNK_TypeDefinitionIndex = 67043;
+inline static constexpr unsigned int KKLPPLIEPNK_TypeDefinitionIndex = 68235;
 
 	class KKLPPLIEPNK : public ::GNJOFEPIMFN
 	{

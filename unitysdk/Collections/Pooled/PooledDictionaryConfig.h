@@ -4,14 +4,14 @@
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int PooledDictionaryConfig_TypeDefinitionIndex = 5114;
+	inline static constexpr unsigned int PooledDictionaryConfig_TypeDefinitionIndex = 5126;
 
 	class PooledDictionaryConfig : public ::System::Object
 	{
 	public:
 		static ::System::Boolean* StaticGet_PooledDictionary_Clear_Fix()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("Collections.Pooled", "PooledDictionaryConfig")->GetStaticField(0x10860);
+			return (::System::Boolean*)UnitySDK::FromName("Collections.Pooled", "PooledDictionaryConfig")->GetStaticField(0x155E0);
 		}
 
 	};

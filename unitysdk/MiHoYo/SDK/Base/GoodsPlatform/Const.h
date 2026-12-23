@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_BASE_GOODSPLATFORM_CONST_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDBD1B0)
+#define MIHOYO_SDK_BASE_GOODSPLATFORM_CONST_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD9260)
 
 namespace MiHoYo::SDK::Base::GoodsPlatform
 {
-	inline static constexpr unsigned int Const_TypeDefinitionIndex = 8850;
+	inline static constexpr unsigned int Const_TypeDefinitionIndex = 8957;
 
 	class Const : public ::System::Object
 	{

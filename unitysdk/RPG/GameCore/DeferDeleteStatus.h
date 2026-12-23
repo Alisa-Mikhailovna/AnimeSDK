@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DeferDeleteStatus_TypeDefinitionIndex = 59048;
+	inline static constexpr unsigned int DeferDeleteStatus_TypeDefinitionIndex = 60180;
 
 	enum class DeferDeleteStatus : ::System::Byte
 	{

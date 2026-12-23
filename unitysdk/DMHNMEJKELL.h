@@ -7,10 +7,10 @@ class DMHNMEJKELL;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define DMHNMEJKELL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF13540)
-#define DMHNMEJKELL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF13370)
+#define DMHNMEJKELL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED8CE00)
+#define DMHNMEJKELL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED8CC30)
 
-inline static constexpr unsigned int DMHNMEJKELL_TypeDefinitionIndex = 14088;
+inline static constexpr unsigned int DMHNMEJKELL_TypeDefinitionIndex = 14454;
 
 	class DMHNMEJKELL : public ::System::Object
 	{

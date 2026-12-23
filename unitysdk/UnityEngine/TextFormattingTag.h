@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TextFormattingTag_TypeDefinitionIndex = 5044;
+	inline static constexpr unsigned int TextFormattingTag_TypeDefinitionIndex = 5056;
 
 	enum class TextFormattingTag : ::System::Int32
 	{

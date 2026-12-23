@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleRecordDisplayType_TypeDefinitionIndex = 65704;
+	inline static constexpr unsigned int BattleRecordDisplayType_TypeDefinitionIndex = 66892;
 
 	enum class BattleRecordDisplayType : ::System::Int32
 	{

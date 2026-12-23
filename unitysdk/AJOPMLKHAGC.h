@@ -4,11 +4,11 @@
 #include "unitysdk/System/ValueTuple_2.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AJOPMLKHAGC_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA7B70)
-#define AJOPMLKHAGC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x12DA7730)
-#define AJOPMLKHAGC_GIBPGBDMHML_OFFSET UNITYSDK_OFFSET(0x12DA7770)
+#define AJOPMLKHAGC_CTOR_OFFSET UNITYSDK_OFFSET(0x16D152B0)
+#define AJOPMLKHAGC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16D14E30)
+#define AJOPMLKHAGC_GIBPGBDMHML_OFFSET UNITYSDK_OFFSET(0x16D14E70)
 
-inline static constexpr unsigned int AJOPMLKHAGC_TypeDefinitionIndex = 61597;
+inline static constexpr unsigned int AJOPMLKHAGC_TypeDefinitionIndex = 62751;
 
 	class AJOPMLKHAGC : public ::System::Object
 	{

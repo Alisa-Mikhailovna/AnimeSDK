@@ -4,18 +4,18 @@
 class HFJCGEMMPKB;
 namespace System { class Object; }
 
-#define HFJCGEMMPKB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F867200)
-#define HFJCGEMMPKB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F867240)
-#define HFJCGEMMPKB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F867250)
+#define HFJCGEMMPKB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2073AD90)
+#define HFJCGEMMPKB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2073ADD0)
+#define HFJCGEMMPKB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2073ADE0)
 
-inline static constexpr unsigned int HFJCGEMMPKB___c_TypeDefinitionIndex = 36064;
+inline static constexpr unsigned int HFJCGEMMPKB___c_TypeDefinitionIndex = 36822;
 
 	class HFJCGEMMPKB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B590);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14920);
 		}
 
 		static ::System::Void _cctor()

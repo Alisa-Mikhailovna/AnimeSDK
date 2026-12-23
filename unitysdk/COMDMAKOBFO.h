@@ -5,10 +5,10 @@
 class EDDEOKAIJAB;
 namespace RPG::Client { class RogueTournPersonaRoomCardDeckInfo; }
 
-#define COMDMAKOBFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE60B820)
-#define COMDMAKOBFO_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xE60B830)
+#define COMDMAKOBFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF2EDCF0)
+#define COMDMAKOBFO_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xF2EDD00)
 
-inline static constexpr unsigned int COMDMAKOBFO_TypeDefinitionIndex = 69051;
+inline static constexpr unsigned int COMDMAKOBFO_TypeDefinitionIndex = 70252;
 
 	class COMDMAKOBFO : public ::OBDGDODGFAM
 	{

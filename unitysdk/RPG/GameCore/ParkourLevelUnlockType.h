@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParkourLevelUnlockType_TypeDefinitionIndex = 12150;
+	inline static constexpr unsigned int ParkourLevelUnlockType_TypeDefinitionIndex = 12513;
 
 	enum class ParkourLevelUnlockType : ::System::Int32
 	{

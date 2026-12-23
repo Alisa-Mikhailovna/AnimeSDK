@@ -4,28 +4,28 @@
 namespace Google::Protobuf { class JsonFormatter_Settings; }
 namespace Google::Protobuf::Reflection { class TypeRegistry; }
 
-#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1C9E9600)
-#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1C9E99B0)
-#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_CTOR_2_OFFSET UNITYSDK_OFFSET(0x1C9E9A70)
-#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1C9E97D0)
-#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1C9E95A0)
-#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_GET_FORMATDEFAULTVALUES_OFFSET UNITYSDK_OFFSET(0x1C9E9980)
-#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_GET_FORMATENUMSASINTEGERS_OFFSET UNITYSDK_OFFSET(0x1C9E99A0)
-#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_GET_TYPEREGISTRY_OFFSET UNITYSDK_OFFSET(0x1C9E9990)
+#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8051E0)
+#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D805590)
+#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_CTOR_2_OFFSET UNITYSDK_OFFSET(0x1D805650)
+#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8053B0)
+#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1D805180)
+#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_GET_FORMATDEFAULTVALUES_OFFSET UNITYSDK_OFFSET(0x1D805560)
+#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_GET_FORMATENUMSASINTEGERS_OFFSET UNITYSDK_OFFSET(0x1D805580)
+#define GOOGLE_PROTOBUF_JSONFORMATTER_SETTINGS_GET_TYPEREGISTRY_OFFSET UNITYSDK_OFFSET(0x1D805570)
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int JsonFormatter_Settings_TypeDefinitionIndex = 5408;
+	inline static constexpr unsigned int JsonFormatter_Settings_TypeDefinitionIndex = 5420;
 
 	class JsonFormatter_Settings : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::Reflection::TypeRegistry* _TypeRegistry_k__BackingField; // 0x10
-		::System::Boolean _FormatEnumsAsIntegers_k__BackingField; // 0x18
-		::System::Boolean _FormatDefaultValues_k__BackingField; // 0x19
+		::System::Boolean _FormatDefaultValues_k__BackingField; // 0x18
+		::System::Boolean _FormatEnumsAsIntegers_k__BackingField; // 0x19
 		static ::Google::Protobuf::JsonFormatter_Settings** StaticGet__Default_k__BackingField()
 		{
-			return (::Google::Protobuf::JsonFormatter_Settings**)UnitySDK::FromName("Google.Protobuf", "Settings")->GetStaticField(0x1ACC0);
+			return (::Google::Protobuf::JsonFormatter_Settings**)UnitySDK::FromName("Google.Protobuf", "Settings")->GetStaticField(0x13660);
 		}
 
 		static ::System::Void _cctor()

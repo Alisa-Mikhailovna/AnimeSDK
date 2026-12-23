@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimDanmuTrackGroup; }
 
-#define RPG_GAMECORE_FIVEDIMDANMUTRACKGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C4AB0)
-#define RPG_GAMECORE_FIVEDIMDANMUTRACKGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C4970)
+#define RPG_GAMECORE_FIVEDIMDANMUTRACKGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7586B0)
+#define RPG_GAMECORE_FIVEDIMDANMUTRACKGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F758570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimDanmuTrackGroup_TypeDefinitionIndex = 18987;
+	inline static constexpr unsigned int FiveDimDanmuTrackGroup_TypeDefinitionIndex = 19607;
 
 	class FiveDimDanmuTrackGroup : public ::RPG::GameCore::JsonConfig
 	{

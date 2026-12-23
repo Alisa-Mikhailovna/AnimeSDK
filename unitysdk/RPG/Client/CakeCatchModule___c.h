@@ -5,25 +5,25 @@ namespace RPG::Client { class CakeCatchPerformanceData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_CAKECATCHMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD251AE0)
-#define RPG_CLIENT_CAKECATCHMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD251B20)
-#define RPG_CLIENT_CAKECATCHMODULE___C__GETALLPERFORMANCEDATA_B__42_0_OFFSET UNITYSDK_OFFSET(0xD251B30)
+#define RPG_CLIENT_CAKECATCHMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDB87F10)
+#define RPG_CLIENT_CAKECATCHMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDB87F50)
+#define RPG_CLIENT_CAKECATCHMODULE___C__GETALLPERFORMANCEDATA_B__42_0_OFFSET UNITYSDK_OFFSET(0xDB87F60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeCatchModule___c_TypeDefinitionIndex = 64405;
+	inline static constexpr unsigned int CakeCatchModule___c_TypeDefinitionIndex = 65585;
 
 	class CakeCatchModule___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::CakeCatchPerformanceData*>** StaticGet___9__42_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::CakeCatchPerformanceData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5A9D0);
+			return (::System::Comparison_1<::RPG::Client::CakeCatchPerformanceData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DAA0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5A9D8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DAA8);
 		}
 
 		static ::System::Void _cctor()

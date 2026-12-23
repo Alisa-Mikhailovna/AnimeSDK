@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetLevelFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFLPOEJJCGC_CTOR_OFFSET UNITYSDK_OFFSET(0xB9A0870)
-#define JFLPOEJJCGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9A08A0)
+#define JFLPOEJJCGC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0846D0)
+#define JFLPOEJJCGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC084700)
 
-inline static constexpr unsigned int JFLPOEJJCGC_TypeDefinitionIndex = 59816;
+inline static constexpr unsigned int JFLPOEJJCGC_TypeDefinitionIndex = 60950;
 
 	class JFLPOEJJCGC
 	{

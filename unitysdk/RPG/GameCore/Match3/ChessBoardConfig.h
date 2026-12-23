@@ -6,12 +6,12 @@ namespace RPG::GameCore::Match3 { class BombCreateConfig; }
 namespace RPG::GameCore::Match3 { class ChessBoardConfig; }
 namespace RPG::GameCore::Match3 { class PieceConfig; }
 
-#define RPG_GAMECORE_MATCH3_CHESSBOARDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA66070)
-#define RPG_GAMECORE_MATCH3_CHESSBOARDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA65ED0)
+#define RPG_GAMECORE_MATCH3_CHESSBOARDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9104D0)
+#define RPG_GAMECORE_MATCH3_CHESSBOARDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F910330)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int ChessBoardConfig_TypeDefinitionIndex = 25349;
+	inline static constexpr unsigned int ChessBoardConfig_TypeDefinitionIndex = 26007;
 
 	class ChessBoardConfig : public ::RPG::GameCore::JsonConfig
 	{

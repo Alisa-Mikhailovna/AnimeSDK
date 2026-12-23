@@ -8,12 +8,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelNavNodeConditionInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELNAVNODECONDITIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9FB6E0)
-#define RPG_GAMECORE_LEVELNAVNODECONDITIONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9FB4D0)
+#define RPG_GAMECORE_LEVELNAVNODECONDITIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8A5BE0)
+#define RPG_GAMECORE_LEVELNAVNODECONDITIONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8A59D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNavNodeConditionInfo_TypeDefinitionIndex = 17328;
+	inline static constexpr unsigned int LevelNavNodeConditionInfo_TypeDefinitionIndex = 17945;
 
 	class LevelNavNodeConditionInfo : public ::RPG::GameCore::JsonConfig
 	{

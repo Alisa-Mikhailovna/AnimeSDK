@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerReturnJourneyItemType_TypeDefinitionIndex = 14692;
+	inline static constexpr unsigned int PlayerReturnJourneyItemType_TypeDefinitionIndex = 15058;
 
 	enum class PlayerReturnJourneyItemType : ::System::Int32
 	{

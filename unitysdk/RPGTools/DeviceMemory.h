@@ -6,65 +6,64 @@
 namespace System { template <typename T> class Func_1; }
 namespace System::Threading::Tasks { template <typename T> class Task_1; }
 
-#define RPGTOOLS_DEVICEMEMORY_ASYNCGETMEMORYSIZEIMPL_OFFSET UNITYSDK_OFFSET(0xB6E50B0)
-#define RPGTOOLS_DEVICEMEMORY_ASYNCGETMEMORYSIZE_OFFSET UNITYSDK_OFFSET(0xB6E5140)
-#define RPGTOOLS_DEVICEMEMORY_CCTOR_OFFSET UNITYSDK_OFFSET(0xB6E5250)
-#define RPGTOOLS_DEVICEMEMORY_GETAPPMEMORYINKB_OFFSET UNITYSDK_OFFSET(0xB6E4FD0)
-#define RPGTOOLS_DEVICEMEMORY_GETAPPMEMORY_OFFSET UNITYSDK_OFFSET(0xB6E0830)
-#define RPGTOOLS_DEVICEMEMORY_GETCOMPRESSEDMEM_OFFSET UNITYSDK_OFFSET(0xB6E4F80)
-#define RPGTOOLS_DEVICEMEMORY_GETEXTERNALMEM_OFFSET UNITYSDK_OFFSET(0xB6E4F60)
-#define RPGTOOLS_DEVICEMEMORY_GETINTERNALMEM_OFFSET UNITYSDK_OFFSET(0xB6E4F50)
-#define RPGTOOLS_DEVICEMEMORY_GETOOMADJ_OFFSET UNITYSDK_OFFSET(0xB6E51C0)
-#define RPGTOOLS_DEVICEMEMORY_GETOOMSCOREADJ_OFFSET UNITYSDK_OFFSET(0xB6E51F0)
-#define RPGTOOLS_DEVICEMEMORY_GETOOMSCORE_OFFSET UNITYSDK_OFFSET(0xB6E5190)
-#define RPGTOOLS_DEVICEMEMORY_GETPHYSFOOTPRINTMEM_OFFSET UNITYSDK_OFFSET(0xB6E2900)
-#define RPGTOOLS_DEVICEMEMORY_GETPURGEABLEVOLATILEMEM_OFFSET UNITYSDK_OFFSET(0xB6E4F90)
-#define RPGTOOLS_DEVICEMEMORY_GETRESIDENTMEM_OFFSET UNITYSDK_OFFSET(0xB6E4F70)
-#define RPGTOOLS_DEVICEMEMORY_GETRUSAGE_OFFSET UNITYSDK_OFFSET(0xB6E4FA0)
-#define RPGTOOLS_DEVICEMEMORY_GETTASKVMINFO_OFFSET UNITYSDK_OFFSET(0xB6E5220)
-#define RPGTOOLS_DEVICEMEMORY_SETGCFREESPACEDIVISOR_OFFSET UNITYSDK_OFFSET(0xB6E50A0)
-#define RPGTOOLS_DEVICEMEMORY_UPDATEIOSVMINFO_OFFSET UNITYSDK_OFFSET(0xB6E5090)
+#define RPGTOOLS_DEVICEMEMORY_ASYNCGETMEMORYSIZEIMPL_OFFSET UNITYSDK_OFFSET(0xBA2E140)
+#define RPGTOOLS_DEVICEMEMORY_ASYNCGETMEMORYSIZE_OFFSET UNITYSDK_OFFSET(0xBA2E1D0)
+#define RPGTOOLS_DEVICEMEMORY_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA2E2E0)
+#define RPGTOOLS_DEVICEMEMORY_GETAPPMEMORYINKB_OFFSET UNITYSDK_OFFSET(0xBA2E070)
+#define RPGTOOLS_DEVICEMEMORY_GETAPPMEMORY_OFFSET UNITYSDK_OFFSET(0xBA29930)
+#define RPGTOOLS_DEVICEMEMORY_GETCOMPRESSEDMEM_OFFSET UNITYSDK_OFFSET(0xBA2E020)
+#define RPGTOOLS_DEVICEMEMORY_GETEXTERNALMEM_OFFSET UNITYSDK_OFFSET(0xBA2E000)
+#define RPGTOOLS_DEVICEMEMORY_GETINTERNALMEM_OFFSET UNITYSDK_OFFSET(0xBA2DFF0)
+#define RPGTOOLS_DEVICEMEMORY_GETOOMADJ_OFFSET UNITYSDK_OFFSET(0xBA2E250)
+#define RPGTOOLS_DEVICEMEMORY_GETOOMSCOREADJ_OFFSET UNITYSDK_OFFSET(0xBA2E280)
+#define RPGTOOLS_DEVICEMEMORY_GETOOMSCORE_OFFSET UNITYSDK_OFFSET(0xBA2E220)
+#define RPGTOOLS_DEVICEMEMORY_GETPHYSFOOTPRINTMEM_OFFSET UNITYSDK_OFFSET(0xBA2BA00)
+#define RPGTOOLS_DEVICEMEMORY_GETPURGEABLEVOLATILEMEM_OFFSET UNITYSDK_OFFSET(0xBA2E030)
+#define RPGTOOLS_DEVICEMEMORY_GETRESIDENTMEM_OFFSET UNITYSDK_OFFSET(0xBA2E010)
+#define RPGTOOLS_DEVICEMEMORY_GETRUSAGE_OFFSET UNITYSDK_OFFSET(0xBA2E040)
+#define RPGTOOLS_DEVICEMEMORY_GETTASKVMINFO_OFFSET UNITYSDK_OFFSET(0xBA2E2B0)
+#define RPGTOOLS_DEVICEMEMORY_UPDATEIOSVMINFO_OFFSET UNITYSDK_OFFSET(0xBA2E130)
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int DeviceMemory_TypeDefinitionIndex = 47955;
+	inline static constexpr unsigned int DeviceMemory_TypeDefinitionIndex = 48801;
 
 	class DeviceMemory : public ::System::Object
 	{
 	public:
 		static ::System::Func_1<::System::Int32>** StaticGet__asyncGetMemoryDelegate()
 		{
-			return (::System::Func_1<::System::Int32>**)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0x315A0);
-		}
-
-		static ::System::Int32* StaticGet_oom_score_adj()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0xA740);
-		}
-
-		static ::System::Int32* StaticGet_oom_adj()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0xA744);
-		}
-
-		static ::System::Int32* StaticGet_GetMode()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0xA748);
-		}
-
-		static ::System::Int32* StaticGet_currentFrame()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0xA74C);
+			return (::System::Func_1<::System::Int32>**)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0x10860);
 		}
 
 		static ::System::Int32* StaticGet_oom_score()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0xA750);
+			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0x59B0);
+		}
+
+		static ::System::Int32* StaticGet_oom_adj()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0x59B4);
+		}
+
+		static ::System::Int32* StaticGet_currentFrame()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0x59B8);
+		}
+
+		static ::System::Int32* StaticGet_oom_score_adj()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0x59BC);
+		}
+
+		static ::System::Int32* StaticGet_GetMode()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0x59C0);
 		}
 
 		static ::System::Boolean* StaticGet_DisableRecordMemory()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0xA754);
+			return (::System::Boolean*)UnitySDK::FromName("RPGTools", "DeviceMemory")->GetStaticField(0x59C4);
 		}
 
 		static ::System::Void _cctor()
@@ -120,11 +119,6 @@ namespace RPGTools
 		static ::System::Int32 GetAppMemoryInKB()
 		{
 			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPGTOOLS_DEVICEMEMORY_GETAPPMEMORYINKB_OFFSET))();
-		}
-
-		static ::System::Void SetGCFreeSpaceDivisor(::System::Int32 a1)
-		{
-			return ((::System::Void(*)(::System::Int32))((::PBYTE)hIl2Cpp + RPGTOOLS_DEVICEMEMORY_SETGCFREESPACEDIVISOR_OFFSET))(a1);
 		}
 
 		static ::System::Int32 AsyncGetMemorySizeImpl()

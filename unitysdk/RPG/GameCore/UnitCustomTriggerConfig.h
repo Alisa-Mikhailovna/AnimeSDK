@@ -11,12 +11,12 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class UnitCustomTriggerConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_UNITCUSTOMTRIGGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE868A0)
-#define RPG_GAMECORE_UNITCUSTOMTRIGGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE85BB0)
+#define RPG_GAMECORE_UNITCUSTOMTRIGGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD30810)
+#define RPG_GAMECORE_UNITCUSTOMTRIGGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD2FB20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UnitCustomTriggerConfig_TypeDefinitionIndex = 17769;
+	inline static constexpr unsigned int UnitCustomTriggerConfig_TypeDefinitionIndex = 18389;
 
 	class UnitCustomTriggerConfig : public ::RPG::GameCore::JsonConfig
 	{

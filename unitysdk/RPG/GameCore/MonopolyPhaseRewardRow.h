@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyPhaseRewardRow; }
 
-#define RPG_GAMECORE_MONOPOLYPHASEREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABEAF0)
-#define RPG_GAMECORE_MONOPOLYPHASEREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EABE480)
+#define RPG_GAMECORE_MONOPOLYPHASEREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F969020)
+#define RPG_GAMECORE_MONOPOLYPHASEREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9689F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyPhaseRewardRow_TypeDefinitionIndex = 12111;
+	inline static constexpr unsigned int MonopolyPhaseRewardRow_TypeDefinitionIndex = 12474;
 
 	class MonopolyPhaseRewardRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ProgressValue; // 0x10
-		::System::UInt32 RewardID; // 0x14
-		::System::UInt32 PhaseRewardID; // 0x18
+		::System::UInt32 RewardID; // 0x10
+		::System::UInt32 PhaseRewardID; // 0x14
+		::System::UInt32 ProgressValue; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MONOPOLYPHASEREWARDROW_CTOR_OFFSET))(this);

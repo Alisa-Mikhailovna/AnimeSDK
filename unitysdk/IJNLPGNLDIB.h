@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class EnterMap; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IJNLPGNLDIB_CTOR_OFFSET UNITYSDK_OFFSET(0x17444610)
-#define IJNLPGNLDIB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17444620)
-#define IJNLPGNLDIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17444660)
-#define IJNLPGNLDIB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x174448F0)
-#define IJNLPGNLDIB_TICK_OFFSET UNITYSDK_OFFSET(0x17444940)
+#define IJNLPGNLDIB_CTOR_OFFSET UNITYSDK_OFFSET(0xBE12EB0)
+#define IJNLPGNLDIB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE12EC0)
+#define IJNLPGNLDIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE12F00)
+#define IJNLPGNLDIB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE13190)
+#define IJNLPGNLDIB_TICK_OFFSET UNITYSDK_OFFSET(0xBE131E0)
 
-inline static constexpr unsigned int IJNLPGNLDIB_TypeDefinitionIndex = 53898;
+inline static constexpr unsigned int IJNLPGNLDIB_TypeDefinitionIndex = 55027;
 
 	class IJNLPGNLDIB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::EnterMap* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::EnterMap* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::EnterMap* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::EnterMap*))((::PBYTE)hIl2Cpp + IJNLPGNLDIB_CTOR_OFFSET))(this, a1, a2);

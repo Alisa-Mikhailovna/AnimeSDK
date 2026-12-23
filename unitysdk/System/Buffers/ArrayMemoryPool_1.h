@@ -3,7 +3,7 @@
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int ArrayMemoryPool_1_TypeDefinitionIndex = 4996;
+	inline static constexpr unsigned int ArrayMemoryPool_1_TypeDefinitionIndex = 5008;
 
 	template <typename T>
 	class ArrayMemoryPool_1

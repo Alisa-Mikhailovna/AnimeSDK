@@ -5,10 +5,10 @@ class OOAPDPLJFOJ;
 namespace System::Net { class IPEndPoint; }
 namespace System::Net { class ServicePoint; }
 
-#define KJHGBANLEIC___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBCE8480)
-#define KJHGBANLEIC___C__DISPLAYCLASS25_0___GETWEBRESPONSE_B__1_OFFSET UNITYSDK_OFFSET(0xBCED0D0)
+#define KJHGBANLEIC___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E29B0)
+#define KJHGBANLEIC___C__DISPLAYCLASS25_0___GETWEBRESPONSE_B__1_OFFSET UNITYSDK_OFFSET(0xC3E75A0)
 
-inline static constexpr unsigned int KJHGBANLEIC___c__DisplayClass25_0_TypeDefinitionIndex = 60872;
+inline static constexpr unsigned int KJHGBANLEIC___c__DisplayClass25_0_TypeDefinitionIndex = 62009;
 
 	class KJHGBANLEIC___c__DisplayClass25_0 : public ::System::Object
 	{

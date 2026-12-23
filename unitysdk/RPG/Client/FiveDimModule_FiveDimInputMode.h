@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FiveDimModule_FiveDimInputMode_TypeDefinitionIndex = 65655;
+	inline static constexpr unsigned int FiveDimModule_FiveDimInputMode_TypeDefinitionIndex = 66843;
 
 	enum class FiveDimModule_FiveDimInputMode : ::System::Int32
 	{

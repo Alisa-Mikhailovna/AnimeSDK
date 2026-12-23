@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IDKNPDPLAFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCC060)
+#define IDKNPDPLAFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3FA80)
 
-inline static constexpr unsigned int IDKNPDPLAFJ_TypeDefinitionIndex = 43240;
+inline static constexpr unsigned int IDKNPDPLAFJ_TypeDefinitionIndex = 43888;
 
 	class IDKNPDPLAFJ : public ::System::Object
 	{

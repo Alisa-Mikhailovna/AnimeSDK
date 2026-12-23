@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define DLBNHDEFEHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF22E0)
+#define DLBNHDEFEHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA62160)
 
-inline static constexpr unsigned int DLBNHDEFEHF_TypeDefinitionIndex = 43519;
+inline static constexpr unsigned int DLBNHDEFEHF_TypeDefinitionIndex = 44167;
 
 	class DLBNHDEFEHF : public ::System::Object
 	{

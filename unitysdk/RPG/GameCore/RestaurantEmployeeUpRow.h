@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RestaurantEmployeeUpRow; }
 
-#define RPG_GAMECORE_RESTAURANTEMPLOYEEUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD9E60)
-#define RPG_GAMECORE_RESTAURANTEMPLOYEEUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBD9CC0)
+#define RPG_GAMECORE_RESTAURANTEMPLOYEEUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA81130)
+#define RPG_GAMECORE_RESTAURANTEMPLOYEEUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA80F90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantEmployeeUpRow_TypeDefinitionIndex = 11397;
+	inline static constexpr unsigned int RestaurantEmployeeUpRow_TypeDefinitionIndex = 11760;
 
 	class RestaurantEmployeeUpRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* AbilityIDList; // 0x10
-		::System::UInt32 UpgradePrice; // 0x18
-		::System::UInt32 Level; // 0x1C
+		::System::UInt32 Level; // 0x18
+		::System::UInt32 UpgradePrice; // 0x1C
 		::System::UInt32 EmployeeID; // 0x20
 		::System::Void _ctor()
 		{

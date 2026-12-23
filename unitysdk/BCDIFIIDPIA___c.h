@@ -4,18 +4,18 @@
 class BCDIFIIDPIA;
 namespace System { class Object; }
 
-#define BCDIFIIDPIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBCB7B0)
-#define BCDIFIIDPIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBCB7F0)
-#define BCDIFIIDPIA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FBCB800)
+#define BCDIFIIDPIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A97D90)
+#define BCDIFIIDPIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A97DD0)
+#define BCDIFIIDPIA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20A97DE0)
 
-inline static constexpr unsigned int BCDIFIIDPIA___c_TypeDefinitionIndex = 31920;
+inline static constexpr unsigned int BCDIFIIDPIA___c_TypeDefinitionIndex = 32678;
 
 	class BCDIFIIDPIA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43F00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39D70);
 		}
 
 		static ::System::Void _cctor()

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define BGCGMCONOEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3ADB0)
+#define BGCGMCONOEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E888D40)
 
-inline static constexpr unsigned int BGCGMCONOEL_TypeDefinitionIndex = 43785;
+inline static constexpr unsigned int BGCGMCONOEL_TypeDefinitionIndex = 44441;
 
 	class BGCGMCONOEL : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

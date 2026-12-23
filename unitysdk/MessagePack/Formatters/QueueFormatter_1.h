@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int QueueFormatter_1_TypeDefinitionIndex = 7400;
+	inline static constexpr unsigned int QueueFormatter_1_TypeDefinitionIndex = 7413;
 
 	template <typename T>
 	class QueueFormatter_1

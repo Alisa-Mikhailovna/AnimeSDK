@@ -4,18 +4,18 @@
 class PMEANPGBPIN;
 namespace System { class Object; }
 
-#define PMEANPGBPIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F25B560)
-#define PMEANPGBPIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F25B590)
-#define PMEANPGBPIN___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F25B5A0)
+#define PMEANPGBPIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201242A0)
+#define PMEANPGBPIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201242D0)
+#define PMEANPGBPIN___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x201242E0)
 
-inline static constexpr unsigned int PMEANPGBPIN___c_TypeDefinitionIndex = 35074;
+inline static constexpr unsigned int PMEANPGBPIN___c_TypeDefinitionIndex = 35832;
 
 	class PMEANPGBPIN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FCB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x259E0);
 		}
 
 		static ::System::Void _cctor()

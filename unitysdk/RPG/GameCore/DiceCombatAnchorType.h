@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatAnchorType_TypeDefinitionIndex = 11306;
+	inline static constexpr unsigned int DiceCombatAnchorType_TypeDefinitionIndex = 11638;
 
 	enum class DiceCombatAnchorType : ::System::Int32
 	{

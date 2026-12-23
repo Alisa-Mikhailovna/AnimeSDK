@@ -4,18 +4,18 @@
 class PNOLLIAKGDB;
 namespace System { class Object; }
 
-#define PNOLLIAKGDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2726C0)
-#define PNOLLIAKGDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2726F0)
-#define PNOLLIAKGDB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F272700)
+#define PNOLLIAKGDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2013B5C0)
+#define PNOLLIAKGDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2013B5F0)
+#define PNOLLIAKGDB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2013B600)
 
-inline static constexpr unsigned int PNOLLIAKGDB___c_TypeDefinitionIndex = 32946;
+inline static constexpr unsigned int PNOLLIAKGDB___c_TypeDefinitionIndex = 33704;
 
 	class PNOLLIAKGDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44A70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27950);
 		}
 
 		static ::System::Void _cctor()

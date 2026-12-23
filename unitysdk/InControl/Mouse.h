@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int Mouse_TypeDefinitionIndex = 41778;
+	inline static constexpr unsigned int Mouse_TypeDefinitionIndex = 42436;
 
 	enum class Mouse : ::System::Int32
 	{

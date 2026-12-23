@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicValueRangeCallback; }
 namespace RPG::GameCore { class DynamicValueRangeGroup; }
 
-#define RPG_GAMECORE_DYNAMICVALUERANGEGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86AC00)
-#define RPG_GAMECORE_DYNAMICVALUERANGEGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86AA50)
+#define RPG_GAMECORE_DYNAMICVALUERANGEGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FFA80)
+#define RPG_GAMECORE_DYNAMICVALUERANGEGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6FF8D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicValueRangeGroup_TypeDefinitionIndex = 18388;
+	inline static constexpr unsigned int DynamicValueRangeGroup_TypeDefinitionIndex = 19008;
 
 	class DynamicValueRangeGroup : public ::RPG::GameCore::JsonConfig
 	{

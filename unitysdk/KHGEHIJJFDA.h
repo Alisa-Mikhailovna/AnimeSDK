@@ -5,49 +5,49 @@
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Transform; }
 
-#define KHGEHIJJFDA_CCTOR_OFFSET UNITYSDK_OFFSET(0xBC9C420)
-#define KHGEHIJJFDA_CHJAHLDFBKH_OFFSET UNITYSDK_OFFSET(0xBC9C200)
-#define KHGEHIJJFDA_CTOR_OFFSET UNITYSDK_OFFSET(0xBC9C3F0)
-#define KHGEHIJJFDA_GAAMEEKFMAO_OFFSET UNITYSDK_OFFSET(0xBC9C2C0)
-#define KHGEHIJJFDA_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xBC9BE90)
-#define KHGEHIJJFDA_PPJJJGMPBNM_OFFSET UNITYSDK_OFFSET(0xBC9C0F0)
-#define KHGEHIJJFDA__ONBIND_OFFSET UNITYSDK_OFFSET(0xBC9C340)
+#define KHGEHIJJFDA_CCTOR_OFFSET UNITYSDK_OFFSET(0xC38E440)
+#define KHGEHIJJFDA_CHJAHLDFBKH_OFFSET UNITYSDK_OFFSET(0xC38E200)
+#define KHGEHIJJFDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC38E410)
+#define KHGEHIJJFDA_GAAMEEKFMAO_OFFSET UNITYSDK_OFFSET(0xC38E2C0)
+#define KHGEHIJJFDA_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC38DE90)
+#define KHGEHIJJFDA_PPJJJGMPBNM_OFFSET UNITYSDK_OFFSET(0xC38E0F0)
+#define KHGEHIJJFDA__ONBIND_OFFSET UNITYSDK_OFFSET(0xC38E340)
 
-inline static constexpr unsigned int KHGEHIJJFDA_TypeDefinitionIndex = 73939;
+inline static constexpr unsigned int KHGEHIJJFDA_TypeDefinitionIndex = 75150;
 
 	class KHGEHIJJFDA : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animator* APPGGMLEPLN; // 0x60
-		::RPG::Client::CyreneSPPointState DLNIGFGLPLJ; // 0x68
-		static ::System::Int32* StaticGet_NNEDNCCBFGJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0xD7C0);
-		}
-
+		::UnityEngine::Animator* APPGGMLEPLN; // 0x68
+		::RPG::Client::CyreneSPPointState DLNIGFGLPLJ; // 0x70
 		static ::System::Int32* StaticGet_KGJMKFNLNJH()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0xD7C4);
-		}
-
-		static ::System::Int32* StaticGet_DNOPAFEDOEI()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0xD7C8);
+			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0x9DC0);
 		}
 
 		static ::System::Int32* StaticGet_BLKKJGAPANB()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0xD7CC);
+			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0x9DC4);
 		}
 
-		static ::System::Int32* StaticGet_DBPKOEBFFPN()
+		static ::System::Int32* StaticGet_NNEDNCCBFGJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0xD7D0);
+			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0x9DC8);
+		}
+
+		static ::System::Int32* StaticGet_DNOPAFEDOEI()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0x9DCC);
 		}
 
 		static ::System::Int32* StaticGet_MDFDDIKBIDN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0xD7D4);
+			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0x9DD0);
+		}
+
+		static ::System::Int32* StaticGet_DBPKOEBFFPN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "KHGEHIJJFDA")->GetStaticField(0x9DD4);
 		}
 
 		::System::Void _ctor()

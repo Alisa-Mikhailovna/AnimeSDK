@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KNGCMDJBJEE;
 
-#define KNGCMDJBJEE___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBDD15B0)
-#define KNGCMDJBJEE___C__DISPLAYCLASS0_0__SETUPVIEW_B__0_OFFSET UNITYSDK_OFFSET(0xBDD1AF0)
+#define KNGCMDJBJEE___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC4DA030)
+#define KNGCMDJBJEE___C__DISPLAYCLASS0_0__SETUPVIEW_B__0_OFFSET UNITYSDK_OFFSET(0xC4DA570)
 
-inline static constexpr unsigned int KNGCMDJBJEE___c__DisplayClass0_0_TypeDefinitionIndex = 74408;
+inline static constexpr unsigned int KNGCMDJBJEE___c__DisplayClass0_0_TypeDefinitionIndex = 75619;
 
 	class KNGCMDJBJEE___c__DisplayClass0_0 : public ::System::Object
 	{

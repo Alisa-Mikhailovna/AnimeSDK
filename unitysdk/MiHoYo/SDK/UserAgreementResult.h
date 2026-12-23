@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UserAgreementResult_TypeDefinitionIndex = 8118;
+	inline static constexpr unsigned int UserAgreementResult_TypeDefinitionIndex = 8162;
 
 	enum class UserAgreementResult : ::System::Int32
 	{

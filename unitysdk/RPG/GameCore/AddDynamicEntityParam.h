@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AddDynamicEntityParam; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADDDYNAMICENTITYPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5963F0)
-#define RPG_GAMECORE_ADDDYNAMICENTITYPARAM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E596400)
-#define RPG_GAMECORE_ADDDYNAMICENTITYPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5963C0)
+#define RPG_GAMECORE_ADDDYNAMICENTITYPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F430E70)
+#define RPG_GAMECORE_ADDDYNAMICENTITYPARAM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F430E80)
+#define RPG_GAMECORE_ADDDYNAMICENTITYPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F430E40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddDynamicEntityParam_TypeDefinitionIndex = 23093;
+	inline static constexpr unsigned int AddDynamicEntityParam_TypeDefinitionIndex = 23741;
 
 	class AddDynamicEntityParam : public ::RPG::GameCore::TaskConfig
 	{

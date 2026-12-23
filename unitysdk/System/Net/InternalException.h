@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/SystemException.h"
 
-#define SYSTEM_NET_INTERNALEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x20318430)
+#define SYSTEM_NET_INTERNALEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x212132F0)
 
 namespace System::Net
 {

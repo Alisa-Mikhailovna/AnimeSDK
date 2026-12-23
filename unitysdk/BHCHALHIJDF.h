@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvIsometricCameraSizeBlend; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BHCHALHIJDF_CTOR_OFFSET UNITYSDK_OFFSET(0xBB2B080)
-#define BHCHALHIJDF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB2B0B0)
+#define BHCHALHIJDF_CTOR_OFFSET UNITYSDK_OFFSET(0xC23E380)
+#define BHCHALHIJDF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC23E3B0)
 
-inline static constexpr unsigned int BHCHALHIJDF_TypeDefinitionIndex = 53492;
+inline static constexpr unsigned int BHCHALHIJDF_TypeDefinitionIndex = 54605;
 
 	class BHCHALHIJDF
 	{

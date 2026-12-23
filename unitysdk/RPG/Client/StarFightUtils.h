@@ -5,26 +5,26 @@ namespace RPG::Client { class MonsterData; }
 namespace RPG::Client { class StarFightRedDotFilter; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_STARFIGHTUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0xEBD7DD0)
-#define RPG_CLIENT_STARFIGHTUTILS_GETMONSTERDATALIST_OFFSET UNITYSDK_OFFSET(0xEBD7970)
-#define RPG_CLIENT_STARFIGHTUTILS_GET_NATIVEFILTER_OFFSET UNITYSDK_OFFSET(0xEBD3340)
-#define RPG_CLIENT_STARFIGHTUTILS_ISINSTARFIGHTACTIVITYBATTLE_OFFSET UNITYSDK_OFFSET(0xEBD7560)
+#define RPG_CLIENT_STARFIGHTUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0xF550E10)
+#define RPG_CLIENT_STARFIGHTUTILS_GETMONSTERDATALIST_OFFSET UNITYSDK_OFFSET(0xF5509C0)
+#define RPG_CLIENT_STARFIGHTUTILS_GET_NATIVEFILTER_OFFSET UNITYSDK_OFFSET(0xF54C3A0)
+#define RPG_CLIENT_STARFIGHTUTILS_ISINSTARFIGHTACTIVITYBATTLE_OFFSET UNITYSDK_OFFSET(0xF5505C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StarFightUtils_TypeDefinitionIndex = 69931;
+	inline static constexpr unsigned int StarFightUtils_TypeDefinitionIndex = 71133;
 
 	class StarFightUtils : public ::System::Object
 	{
 	public:
 		static ::RPG::Client::StarFightRedDotFilter** StaticGet__NativeFilter()
 		{
-			return (::RPG::Client::StarFightRedDotFilter**)UnitySDK::FromName("RPG.Client", "StarFightUtils")->GetStaticField(0xC0C0);
+			return (::RPG::Client::StarFightRedDotFilter**)UnitySDK::FromName("RPG.Client", "StarFightUtils")->GetStaticField(0x13FE0);
 		}
 
 		static ::System::UInt32* StaticGet_REWARD_ID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "StarFightUtils")->GetStaticField(0x15B0);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "StarFightUtils")->GetStaticField(0x6310);
 		}
 
 		static ::System::Void _cctor()

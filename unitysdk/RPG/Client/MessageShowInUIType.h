@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MessageShowInUIType_TypeDefinitionIndex = 68009;
+	inline static constexpr unsigned int MessageShowInUIType_TypeDefinitionIndex = 69201;
 
 	enum class MessageShowInUIType : ::System::Int32
 	{

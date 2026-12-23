@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int OKIBEPMJGMH_TypeDefinitionIndex = 55217;
+inline static constexpr unsigned int OKIBEPMJGMH_TypeDefinitionIndex = 56346;
 
 	struct alignas(8) OKIBEPMJGMH
 	{

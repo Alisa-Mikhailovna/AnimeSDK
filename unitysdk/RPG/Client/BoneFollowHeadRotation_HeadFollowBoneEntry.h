@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_BONEFOLLOWHEADROTATION_HEADFOLLOWBONEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xD2137C0)
+#define RPG_CLIENT_BONEFOLLOWHEADROTATION_HEADFOLLOWBONEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xDB490E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BoneFollowHeadRotation_HeadFollowBoneEntry_TypeDefinitionIndex = 70390;
+	inline static constexpr unsigned int BoneFollowHeadRotation_HeadFollowBoneEntry_TypeDefinitionIndex = 71592;
 
 	class BoneFollowHeadRotation_HeadFollowBoneEntry : public ::System::Object
 	{

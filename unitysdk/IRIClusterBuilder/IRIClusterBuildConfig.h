@@ -3,11 +3,11 @@
 #include "unitysdk/IRIClusterBuilder/VertexAttributeEncodeMode.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define IRICLUSTERBUILDER_IRICLUSTERBUILDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xB860D80)
+#define IRICLUSTERBUILDER_IRICLUSTERBUILDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xBF352C0)
 
 namespace IRIClusterBuilder
 {
-	inline static constexpr unsigned int IRIClusterBuildConfig_TypeDefinitionIndex = 48772;
+	inline static constexpr unsigned int IRIClusterBuildConfig_TypeDefinitionIndex = 49621;
 
 	class IRIClusterBuildConfig : public ::UnityEngine::ScriptableObject
 	{

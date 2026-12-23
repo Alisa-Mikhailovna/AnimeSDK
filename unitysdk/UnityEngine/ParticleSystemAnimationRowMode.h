@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemAnimationRowMode_TypeDefinitionIndex = 5268;
+	inline static constexpr unsigned int ParticleSystemAnimationRowMode_TypeDefinitionIndex = 5280;
 
 	enum class ParticleSystemAnimationRowMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Marble
 {
-	inline static constexpr unsigned int MarbleHpType_TypeDefinitionIndex = 44032;
+	inline static constexpr unsigned int MarbleHpType_TypeDefinitionIndex = 44690;
 
 	enum class MarbleHpType : ::System::Int32
 	{

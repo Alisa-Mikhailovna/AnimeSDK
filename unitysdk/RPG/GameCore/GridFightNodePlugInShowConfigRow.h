@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightNodePlugInShowConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTNODEPLUGINSHOWCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E945BE0)
-#define RPG_GAMECORE_GRIDFIGHTNODEPLUGINSHOWCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9458E0)
+#define RPG_GAMECORE_GRIDFIGHTNODEPLUGINSHOWCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D5E50)
+#define RPG_GAMECORE_GRIDFIGHTNODEPLUGINSHOWCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7D5B50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightNodePlugInShowConfigRow_TypeDefinitionIndex = 13762;
+	inline static constexpr unsigned int GridFightNodePlugInShowConfigRow_TypeDefinitionIndex = 14128;
 
 	class GridFightNodePlugInShowConfigRow : public ::System::Object
 	{

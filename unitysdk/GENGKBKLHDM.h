@@ -5,18 +5,18 @@ class JGLPONENAKN;
 class JPMCBFLFDIL;
 class PEEAINPOGLK;
 
-#define GENGKBKLHDM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE39ED0)
-#define GENGKBKLHDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE39EC0)
-#define GENGKBKLHDM_FHDGKNMLEJJ_OFFSET UNITYSDK_OFFSET(0x1DE37670)
+#define GENGKBKLHDM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ECA18A0)
+#define GENGKBKLHDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA1890)
+#define GENGKBKLHDM_FHDGKNMLEJJ_OFFSET UNITYSDK_OFFSET(0x1EC9F040)
 
-inline static constexpr unsigned int GENGKBKLHDM_TypeDefinitionIndex = 44953;
+inline static constexpr unsigned int GENGKBKLHDM_TypeDefinitionIndex = 45676;
 
 	class GENGKBKLHDM : public ::System::Object
 	{
 	public:
 		static ::PEEAINPOGLK** StaticGet_FMJPMFEDIJL()
 		{
-			return (::PEEAINPOGLK**)UnitySDK::FromName("", "GENGKBKLHDM")->GetStaticField(0x1070);
+			return (::PEEAINPOGLK**)UnitySDK::FromName("", "GENGKBKLHDM")->GetStaticField(0x10F0);
 		}
 
 		::System::Void _ctor()

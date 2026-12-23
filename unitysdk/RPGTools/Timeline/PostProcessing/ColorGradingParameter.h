@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/CustomRP/ColorGradingGradual.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_COLORGRADINGPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x105A70)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_COLORGRADINGPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10B9B0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int ColorGradingParameter_TypeDefinitionIndex = 49598;
+	inline static constexpr unsigned int ColorGradingParameter_TypeDefinitionIndex = 50460;
 
 	struct alignas(4) ColorGradingParameter
 	{

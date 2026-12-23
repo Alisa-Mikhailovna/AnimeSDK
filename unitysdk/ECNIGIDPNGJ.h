@@ -6,12 +6,12 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ECNIGIDPNGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x13AC8320)
-#define ECNIGIDPNGJ_FLKJFAFEPOM_OFFSET UNITYSDK_OFFSET(0x13AC8150)
-#define ECNIGIDPNGJ_LACLJCPCOEI_OFFSET UNITYSDK_OFFSET(0x13AC7800)
-#define ECNIGIDPNGJ_OLCJBIANECH_OFFSET UNITYSDK_OFFSET(0x13AC7730)
+#define ECNIGIDPNGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x152340D0)
+#define ECNIGIDPNGJ_FLKJFAFEPOM_OFFSET UNITYSDK_OFFSET(0x15233F00)
+#define ECNIGIDPNGJ_LACLJCPCOEI_OFFSET UNITYSDK_OFFSET(0x152335B0)
+#define ECNIGIDPNGJ_OLCJBIANECH_OFFSET UNITYSDK_OFFSET(0x152334D0)
 
-inline static constexpr unsigned int ECNIGIDPNGJ_TypeDefinitionIndex = 70223;
+inline static constexpr unsigned int ECNIGIDPNGJ_TypeDefinitionIndex = 71425;
 
 	class ECNIGIDPNGJ : public ::RPG::Client::BaseModule
 	{

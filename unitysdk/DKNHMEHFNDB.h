@@ -4,21 +4,21 @@
 class DKNHMEHFNDB;
 class FCOEMCEDLNL;
 
-#define DKNHMEHFNDB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF0AEC0)
-#define DKNHMEHFNDB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF0AC40)
+#define DKNHMEHFNDB_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED84850)
+#define DKNHMEHFNDB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED845D0)
 
-inline static constexpr unsigned int DKNHMEHFNDB_TypeDefinitionIndex = 14332;
+inline static constexpr unsigned int DKNHMEHFNDB_TypeDefinitionIndex = 14698;
 
 	class DKNHMEHFNDB : public ::System::Object
 	{
 	public:
 		::System::UInt32 GCAKGHCLCHI; // 0x10
-		::System::UInt32 HHPDHDGDLIB; // 0x14
-		::System::UInt32 OLGFKMDAELN; // 0x18
-		::System::UInt32 EBPBFHEJBJB; // 0x1C
-		::System::UInt32 PGGOELLGAIG; // 0x20
-		::System::UInt32 MNAHFIGOHML; // 0x24
-		::System::UInt32 AANLPEHOHLJ; // 0x28
+		::System::UInt32 AANLPEHOHLJ; // 0x14
+		::System::UInt32 PGGOELLGAIG; // 0x18
+		::System::UInt32 MNAHFIGOHML; // 0x1C
+		::System::UInt32 HHPDHDGDLIB; // 0x20
+		::System::UInt32 EBPBFHEJBJB; // 0x24
+		::System::UInt32 OLGFKMDAELN; // 0x28
 		::System::UInt32 ILGGFNPAOHH; // 0x2C
 		::System::Void _ctor()
 		{

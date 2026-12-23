@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/CustomRP/CustomVolumeComponent.h"
 
-#define RPG_CUSTOMRP_RPGLENSFLARE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDFF160)
+#define RPG_CUSTOMRP_RPGLENSFLARE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC66CB0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGLensFlare_TypeDefinitionIndex = 38749;
+	inline static constexpr unsigned int RPGLensFlare_TypeDefinitionIndex = 39409;
 
 	class RPGLensFlare : public ::RPG::CustomRP::CustomVolumeComponent
 	{

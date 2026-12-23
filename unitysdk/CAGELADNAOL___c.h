@@ -4,18 +4,18 @@
 class CAGELADNAOL;
 namespace System { class Object; }
 
-#define CAGELADNAOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F31C5F0)
-#define CAGELADNAOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F31C620)
-#define CAGELADNAOL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F31C630)
+#define CAGELADNAOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201E9B60)
+#define CAGELADNAOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201E9B90)
+#define CAGELADNAOL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x201E9BA0)
 
-inline static constexpr unsigned int CAGELADNAOL___c_TypeDefinitionIndex = 33294;
+inline static constexpr unsigned int CAGELADNAOL___c_TypeDefinitionIndex = 34052;
 
 	class CAGELADNAOL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58160);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4DBD0);
 		}
 
 		static ::System::Void _cctor()

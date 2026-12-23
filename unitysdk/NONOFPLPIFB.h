@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/IEAMIIFFDKL.h"
 
-#define NONOFPLPIFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E449520)
+#define NONOFPLPIFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2DFFA0)
 
-inline static constexpr unsigned int NONOFPLPIFB_TypeDefinitionIndex = 25489;
+inline static constexpr unsigned int NONOFPLPIFB_TypeDefinitionIndex = 26147;
 
 	class NONOFPLPIFB : public ::IEAMIIFFDKL
 	{

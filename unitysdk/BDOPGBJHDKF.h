@@ -7,20 +7,20 @@ namespace RPG::Client { class BattleMonsterCustomizedWeaknessSource; }
 namespace RPG::Client { template <typename T> class NodeListViewPanel_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BDOPGBJHDKF_CKCJMAHPDCK_OFFSET UNITYSDK_OFFSET(0xB7BC250)
-#define BDOPGBJHDKF_CTOR_OFFSET UNITYSDK_OFFSET(0xB7BC3B0)
-#define BDOPGBJHDKF_DLAILGNMFGI_OFFSET UNITYSDK_OFFSET(0xB7BBFB0)
-#define BDOPGBJHDKF_PACMHPGMNAM_OFFSET UNITYSDK_OFFSET(0xB7BC050)
-#define BDOPGBJHDKF__ONBIND_OFFSET UNITYSDK_OFFSET(0xB7BC190)
-#define BDOPGBJHDKF__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xB7BC1F0)
+#define BDOPGBJHDKF_CKCJMAHPDCK_OFFSET UNITYSDK_OFFSET(0xBB407D0)
+#define BDOPGBJHDKF_CTOR_OFFSET UNITYSDK_OFFSET(0xBB40930)
+#define BDOPGBJHDKF_DLAILGNMFGI_OFFSET UNITYSDK_OFFSET(0xBB40530)
+#define BDOPGBJHDKF_PACMHPGMNAM_OFFSET UNITYSDK_OFFSET(0xBB405D0)
+#define BDOPGBJHDKF__ONBIND_OFFSET UNITYSDK_OFFSET(0xBB40710)
+#define BDOPGBJHDKF__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xBB40770)
 
-inline static constexpr unsigned int BDOPGBJHDKF_TypeDefinitionIndex = 73792;
+inline static constexpr unsigned int BDOPGBJHDKF_TypeDefinitionIndex = 75003;
 
 	class BDOPGBJHDKF : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::BattleMonsterCustomizedWeaknessSource* BPKKKMOCFIP; // 0x60
-		::RPG::Client::NodeListViewPanel_1<::CKODJIFHIPI*>* HLMNPOPCCAG; // 0x68
+		::RPG::Client::BattleMonsterCustomizedWeaknessSource* BPKKKMOCFIP; // 0x68
+		::RPG::Client::NodeListViewPanel_1<::CKODJIFHIPI*>* HLMNPOPCCAG; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BDOPGBJHDKF_CTOR_OFFSET))(this);

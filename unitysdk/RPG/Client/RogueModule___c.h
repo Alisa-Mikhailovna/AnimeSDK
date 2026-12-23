@@ -6,31 +6,31 @@ namespace System { class Action; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROGUEMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA04CF0)
-#define RPG_CLIENT_ROGUEMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA04D30)
-#define RPG_CLIENT_ROGUEMODULE___C__HASROGUEENDLESSINDOING_B__25_0_OFFSET UNITYSDK_OFFSET(0xEA04D40)
-#define RPG_CLIENT_ROGUEMODULE___C___SHOWBUFFAEONFIRSTTALK_B__130_0_OFFSET UNITYSDK_OFFSET(0xEA04DA0)
+#define RPG_CLIENT_ROGUEMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF3C1F00)
+#define RPG_CLIENT_ROGUEMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF3C1F40)
+#define RPG_CLIENT_ROGUEMODULE___C__HASROGUEENDLESSINDOING_B__25_0_OFFSET UNITYSDK_OFFSET(0xF3C1F50)
+#define RPG_CLIENT_ROGUEMODULE___C___SHOWBUFFAEONFIRSTTALK_B__130_0_OFFSET UNITYSDK_OFFSET(0xF3C1FB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueModule___c_TypeDefinitionIndex = 69395;
+	inline static constexpr unsigned int RogueModule___c_TypeDefinitionIndex = 70596;
 
 	class RogueModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::RogueEndlessAreaData*, ::System::Boolean>** StaticGet___9__25_0()
-		{
-			return (::System::Func_2<::RPG::Client::RogueEndlessAreaData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DA60);
-		}
-
 		static ::System::Action** StaticGet___9__130_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DA68);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E620);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6DA70);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E628);
+		}
+
+		static ::System::Func_2<::RPG::Client::RogueEndlessAreaData*, ::System::Boolean>** StaticGet___9__25_0()
+		{
+			return (::System::Func_2<::RPG::Client::RogueEndlessAreaData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E630);
 		}
 
 		static ::System::Void _cctor()

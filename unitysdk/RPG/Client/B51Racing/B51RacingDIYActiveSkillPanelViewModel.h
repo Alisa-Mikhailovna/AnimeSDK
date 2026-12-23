@@ -4,11 +4,11 @@
 namespace RPG::Client::B51Racing { class B51RacingCarActiveSkillItemViewModel; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_B51RACING_B51RACINGDIYACTIVESKILLPANELVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD0938C0)
+#define RPG_CLIENT_B51RACING_B51RACINGDIYACTIVESKILLPANELVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD983C20)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingDIYActiveSkillPanelViewModel_TypeDefinitionIndex = 84771;
+	inline static constexpr unsigned int B51RacingDIYActiveSkillPanelViewModel_TypeDefinitionIndex = 87443;
 
 	class B51RacingDIYActiveSkillPanelViewModel : public ::System::Object
 	{

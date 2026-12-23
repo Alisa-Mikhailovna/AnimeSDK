@@ -4,9 +4,9 @@
 #include "unitysdk/NHHMEPILLHL.h"
 namespace RPG::Client { class RogueTournHexInfo; }
 
-#define JNDMECNAEDF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA59C0)
+#define JNDMECNAEDF_CTOR_OFFSET UNITYSDK_OFFSET(0xC196E70)
 
-inline static constexpr unsigned int JNDMECNAEDF_TypeDefinitionIndex = 69028;
+inline static constexpr unsigned int JNDMECNAEDF_TypeDefinitionIndex = 70229;
 
 	class JNDMECNAEDF : public ::EBIMENNAEIE
 	{

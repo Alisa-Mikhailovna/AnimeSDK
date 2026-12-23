@@ -10,13 +10,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerModifierCustomEvent; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRIGGERMODIFIERCUSTOMEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE697A0)
-#define RPG_GAMECORE_TRIGGERMODIFIERCUSTOMEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE69800)
-#define RPG_GAMECORE_TRIGGERMODIFIERCUSTOMEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE69720)
+#define RPG_GAMECORE_TRIGGERMODIFIERCUSTOMEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD13560)
+#define RPG_GAMECORE_TRIGGERMODIFIERCUSTOMEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD135C0)
+#define RPG_GAMECORE_TRIGGERMODIFIERCUSTOMEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD134E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerModifierCustomEvent_TypeDefinitionIndex = 23129;
+	inline static constexpr unsigned int TriggerModifierCustomEvent_TypeDefinitionIndex = 23777;
 
 	class TriggerModifierCustomEvent : public ::RPG::GameCore::TaskConfig
 	{

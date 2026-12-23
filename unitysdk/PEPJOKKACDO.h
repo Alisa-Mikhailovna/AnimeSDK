@@ -5,10 +5,10 @@ class EFHJJIGLPDL;
 namespace RPG::GameCore { class ByInVision; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PEPJOKKACDO_CTOR_OFFSET UNITYSDK_OFFSET(0xCADABF0)
-#define PEPJOKKACDO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCADAD50)
+#define PEPJOKKACDO_CTOR_OFFSET UNITYSDK_OFFSET(0xD32A870)
+#define PEPJOKKACDO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD32A9D0)
 
-inline static constexpr unsigned int PEPJOKKACDO_TypeDefinitionIndex = 55641;
+inline static constexpr unsigned int PEPJOKKACDO_TypeDefinitionIndex = 56770;
 
 	class PEPJOKKACDO
 	{

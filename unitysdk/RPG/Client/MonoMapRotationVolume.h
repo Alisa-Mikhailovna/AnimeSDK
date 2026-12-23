@@ -4,11 +4,11 @@
 namespace UnityEngine { class Collider; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOMAPROTATIONVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xE29DE60)
+#define RPG_CLIENT_MONOMAPROTATIONVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xEC52D00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoMapRotationVolume_TypeDefinitionIndex = 70557;
+	inline static constexpr unsigned int MonoMapRotationVolume_TypeDefinitionIndex = 71759;
 
 	class MonoMapRotationVolume : public ::UnityEngine::MonoBehaviour
 	{

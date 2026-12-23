@@ -1,41 +1,37 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DPJBOGJEJEF;
-class NPPNOGNDFMJ;
-namespace RPG::GameCore { class LittleGameSandboxPostProcessConfig; }
-namespace System { class IDisposable; }
+#include "unitysdk/UnityEngine/Vector3.h"
+namespace RPG::GameCore { class GameEntity; }
+namespace RPG::GameCore { class LittleGameSandboxStreamingConfig; }
+namespace System { class String; }
 
-#define NPPNOGNDFMJ___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC612210)
-#define NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRENDERING_B__0_OFFSET UNITYSDK_OFFSET(0xC612220)
-#define NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRENDERING_B__1_OFFSET UNITYSDK_OFFSET(0xC612350)
-#define NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRENDERING_B__2_OFFSET UNITYSDK_OFFSET(0xC612370)
+#define NPPNOGNDFMJ___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCDCF120)
+#define NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRESOURCEPLATFORMOPERATIONS_B__0_OFFSET UNITYSDK_OFFSET(0xCDD3E40)
+#define NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRESOURCEPLATFORMOPERATIONS_B__1_OFFSET UNITYSDK_OFFSET(0xCDD40C0)
 
-inline static constexpr unsigned int NPPNOGNDFMJ___c__DisplayClass86_0_TypeDefinitionIndex = 61890;
+inline static constexpr unsigned int NPPNOGNDFMJ___c__DisplayClass86_0_TypeDefinitionIndex = 63041;
 
 	class NPPNOGNDFMJ___c__DisplayClass86_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::LittleGameSandboxPostProcessConfig* postProcess; // 0x10
-		::NPPNOGNDFMJ* __4__this; // 0x18
+		::RPG::GameCore::GameEntity* ownerEntity; // 0x10
+		::System::String* sourceName; // 0x18
+		::RPG::GameCore::LittleGameSandboxStreamingConfig* streaming; // 0x20
+		::UnityEngine::Vector3 targetPosition; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPPNOGNDFMJ___C__DISPLAYCLASS86_0_CTOR_OFFSET))(this);
 		}
 
-		::System::IDisposable* __ApplyRendering_b__0(::DPJBOGJEJEF* a1)
+		::System::Void __ApplyResourcePlatformOperations_b__0()
 		{
-			return ((::System::IDisposable*(*)(::PVOID, ::DPJBOGJEJEF*))((::PBYTE)hIl2Cpp + NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRENDERING_B__0_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRESOURCEPLATFORMOPERATIONS_B__0_OFFSET))(this);
 		}
 
-		::System::Int32 __ApplyRendering_b__1()
+		::System::Void __ApplyResourcePlatformOperations_b__1()
 		{
-			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRENDERING_B__1_OFFSET))(this);
-		}
-
-		::System::Void __ApplyRendering_b__2(::System::Int32 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRENDERING_B__2_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NPPNOGNDFMJ___C__DISPLAYCLASS86_0___APPLYRESOURCEPLATFORMOPERATIONS_B__1_OFFSET))(this);
 		}
 
 	};

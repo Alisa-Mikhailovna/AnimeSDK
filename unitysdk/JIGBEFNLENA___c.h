@@ -11,89 +11,89 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define JIGBEFNLENA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA1BAE0)
-#define JIGBEFNLENA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBA1BB20)
-#define JIGBEFNLENA___C__GETALLAPPLYLIST_B__24_0_OFFSET UNITYSDK_OFFSET(0xBA1BE50)
-#define JIGBEFNLENA___C__GETAPPLYLIST_B__23_0_OFFSET UNITYSDK_OFFSET(0xBA1BDC0)
-#define JIGBEFNLENA___C__GETFREEAPPLYLIST_B__25_0_OFFSET UNITYSDK_OFFSET(0xBA1BEE0)
-#define JIGBEFNLENA___C__GETOFFERLIST_B__26_0_OFFSET UNITYSDK_OFFSET(0xBA1BF70)
-#define JIGBEFNLENA___C__GETPRESENTLIST_B__21_0_OFFSET UNITYSDK_OFFSET(0xBA1BCC0)
-#define JIGBEFNLENA___C__SYNC_B__11_0_OFFSET UNITYSDK_OFFSET(0xBA1BBF0)
-#define JIGBEFNLENA___C__SYNC_B__12_0_OFFSET UNITYSDK_OFFSET(0xBA1BC30)
-#define JIGBEFNLENA___C__SYNC_B__14_0_OFFSET UNITYSDK_OFFSET(0xBA1BC70)
-#define JIGBEFNLENA___C__SYNC_B__9_0_OFFSET UNITYSDK_OFFSET(0xBA1BB30)
-#define JIGBEFNLENA___C__SYNC_B__9_1_OFFSET UNITYSDK_OFFSET(0xBA1BB70)
-#define JIGBEFNLENA___C__SYNC_B__9_2_OFFSET UNITYSDK_OFFSET(0xBA1BBB0)
-#define JIGBEFNLENA___C___FLITERINVALIDITEM_B__42_0_OFFSET UNITYSDK_OFFSET(0xBA1C070)
+#define JIGBEFNLENA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC103410)
+#define JIGBEFNLENA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC103450)
+#define JIGBEFNLENA___C__GETALLAPPLYLIST_B__24_0_OFFSET UNITYSDK_OFFSET(0xC103780)
+#define JIGBEFNLENA___C__GETAPPLYLIST_B__23_0_OFFSET UNITYSDK_OFFSET(0xC1036F0)
+#define JIGBEFNLENA___C__GETFREEAPPLYLIST_B__25_0_OFFSET UNITYSDK_OFFSET(0xC103810)
+#define JIGBEFNLENA___C__GETOFFERLIST_B__26_0_OFFSET UNITYSDK_OFFSET(0xC1038A0)
+#define JIGBEFNLENA___C__GETPRESENTLIST_B__21_0_OFFSET UNITYSDK_OFFSET(0xC1035F0)
+#define JIGBEFNLENA___C__SYNC_B__11_0_OFFSET UNITYSDK_OFFSET(0xC103520)
+#define JIGBEFNLENA___C__SYNC_B__12_0_OFFSET UNITYSDK_OFFSET(0xC103560)
+#define JIGBEFNLENA___C__SYNC_B__14_0_OFFSET UNITYSDK_OFFSET(0xC1035A0)
+#define JIGBEFNLENA___C__SYNC_B__9_0_OFFSET UNITYSDK_OFFSET(0xC103460)
+#define JIGBEFNLENA___C__SYNC_B__9_1_OFFSET UNITYSDK_OFFSET(0xC1034A0)
+#define JIGBEFNLENA___C__SYNC_B__9_2_OFFSET UNITYSDK_OFFSET(0xC1034E0)
+#define JIGBEFNLENA___C___FLITERINVALIDITEM_B__42_0_OFFSET UNITYSDK_OFFSET(0xC1039A0)
 
-inline static constexpr unsigned int JIGBEFNLENA___c_TypeDefinitionIndex = 68525;
+inline static constexpr unsigned int JIGBEFNLENA___c_TypeDefinitionIndex = 69717;
 
 	class JIGBEFNLENA___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>** StaticGet___9__25_0()
+		static ::System::Comparison_1<::NIHBKNJHJGP*>** StaticGet___9__21_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD240);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::PlanetFesRankDataItem*>** StaticGet___9__14_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesRankDataItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD248);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardOfferItem*>** StaticGet___9__26_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardOfferItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD250);
-		}
-
-		static ::System::Action** StaticGet___9__11_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD258);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>** StaticGet___9__24_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD260);
+			return (::System::Comparison_1<::NIHBKNJHJGP*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E40);
 		}
 
 		static ::System::Action** StaticGet___9__12_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD268);
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E48);
 		}
 
-		static ::System::Action** StaticGet___9__9_2()
+		static ::System::Comparison_1<::RPG::Client::PlanetFesRankDataItem*>** StaticGet___9__14_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD270);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD278);
+			return (::System::Comparison_1<::RPG::Client::PlanetFesRankDataItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E50);
 		}
 
 		static ::System::Action** StaticGet___9__9_1()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD280);
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E58);
 		}
 
-		static ::System::Func_2<::APMMCOELKEP*, ::System::Boolean>** StaticGet___9__42_0()
+		static ::System::Action** StaticGet___9__11_0()
 		{
-			return (::System::Func_2<::APMMCOELKEP*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD288);
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E60);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E68);
 		}
 
 		static ::System::Action** StaticGet___9__9_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD290);
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E70);
 		}
 
-		static ::System::Comparison_1<::NIHBKNJHJGP*>** StaticGet___9__21_0()
+		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>** StaticGet___9__25_0()
 		{
-			return (::System::Comparison_1<::NIHBKNJHJGP*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD298);
+			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E78);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>** StaticGet___9__23_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD2A0);
+			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E80);
+		}
+
+		static ::System::Func_2<::APMMCOELKEP*, ::System::Boolean>** StaticGet___9__42_0()
+		{
+			return (::System::Func_2<::APMMCOELKEP*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E88);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>** StaticGet___9__24_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardApplyItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E90);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::PlanetFesTradingCardOfferItem*>** StaticGet___9__26_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::PlanetFesTradingCardOfferItem*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78E98);
+		}
+
+		static ::System::Action** StaticGet___9__9_2()
+		{
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78EA0);
 		}
 
 		static ::System::Void _cctor()

@@ -6,11 +6,11 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class RoguePickAvatarInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PHLECNJHFOM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCB7A2D0)
-#define PHLECNJHFOM_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7A320)
-#define PHLECNJHFOM_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xCB7A330)
+#define PHLECNJHFOM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD397290)
+#define PHLECNJHFOM_CTOR_OFFSET UNITYSDK_OFFSET(0xD3972E0)
+#define PHLECNJHFOM_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xD3972F0)
 
-inline static constexpr unsigned int PHLECNJHFOM_TypeDefinitionIndex = 63971;
+inline static constexpr unsigned int PHLECNJHFOM_TypeDefinitionIndex = 65148;
 
 	class PHLECNJHFOM : public ::System::Object
 	{

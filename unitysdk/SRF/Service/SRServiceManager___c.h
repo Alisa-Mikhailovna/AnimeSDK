@@ -6,25 +6,25 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define SRF_SERVICE_SRSERVICEMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20029560)
-#define SRF_SERVICE_SRSERVICEMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200295A0)
-#define SRF_SERVICE_SRSERVICEMANAGER___C__UPDATESTUBS_B__21_0_OFFSET UNITYSDK_OFFSET(0x200295B0)
+#define SRF_SERVICE_SRSERVICEMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20F24BA0)
+#define SRF_SERVICE_SRSERVICEMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20F24BE0)
+#define SRF_SERVICE_SRSERVICEMANAGER___C__UPDATESTUBS_B__21_0_OFFSET UNITYSDK_OFFSET(0x20F24BF0)
 
 namespace SRF::Service
 {
-	inline static constexpr unsigned int SRServiceManager___c_TypeDefinitionIndex = 36347;
+	inline static constexpr unsigned int SRServiceManager___c_TypeDefinitionIndex = 37105;
 
 	class SRServiceManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__21_0()
-		{
-			return (::System::Func_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("SRF.Service", "<>c")->GetStaticField(0x58170);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("SRF.Service", "<>c")->GetStaticField(0x58178);
+			return (::System::Object**)UnitySDK::FromName("SRF.Service", "<>c")->GetStaticField(0x38C30);
+		}
+
+		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__21_0()
+		{
+			return (::System::Func_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("SRF.Service", "<>c")->GetStaticField(0x38C38);
 		}
 
 		static ::System::Void _cctor()

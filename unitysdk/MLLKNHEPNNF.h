@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MLLKNHEPNNF_TypeDefinitionIndex = 71522;
+inline static constexpr unsigned int MLLKNHEPNNF_TypeDefinitionIndex = 72728;
 
 	struct alignas(4) MLLKNHEPNNF
 	{

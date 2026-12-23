@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMagicLayerEffectRow; }
 
-#define RPG_GAMECORE_ROGUEMAGICLAYEREFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC1E2F0)
-#define RPG_GAMECORE_ROGUEMAGICLAYEREFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC1E080)
+#define RPG_GAMECORE_ROGUEMAGICLAYEREFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC5490)
+#define RPG_GAMECORE_ROGUEMAGICLAYEREFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAC5220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicLayerEffectRow_TypeDefinitionIndex = 15014;
+	inline static constexpr unsigned int RogueMagicLayerEffectRow_TypeDefinitionIndex = 15382;
 
 	class RogueMagicLayerEffectRow : public ::System::Object
 	{

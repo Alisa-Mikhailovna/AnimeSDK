@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VREvent_Mouse_t_TypeDefinitionIndex = 40212;
+	inline static constexpr unsigned int VREvent_Mouse_t_TypeDefinitionIndex = 40871;
 
 	struct alignas(4) VREvent_Mouse_t
 	{

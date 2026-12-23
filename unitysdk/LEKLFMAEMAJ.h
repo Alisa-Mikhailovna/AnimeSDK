@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RA_ByDistance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LEKLFMAEMAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF0640)
-#define LEKLFMAEMAJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEF0670)
+#define LEKLFMAEMAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC63F9D0)
+#define LEKLFMAEMAJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC63FA00)
 
-inline static constexpr unsigned int LEKLFMAEMAJ_TypeDefinitionIndex = 53201;
+inline static constexpr unsigned int LEKLFMAEMAJ_TypeDefinitionIndex = 54314;
 
 	class LEKLFMAEMAJ
 	{

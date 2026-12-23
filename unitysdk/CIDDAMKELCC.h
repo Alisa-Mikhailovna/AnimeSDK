@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AITryInsertUltra; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CIDDAMKELCC_CTOR_OFFSET UNITYSDK_OFFSET(0xD8D32B0)
-#define CIDDAMKELCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD8D32E0)
+#define CIDDAMKELCC_CTOR_OFFSET UNITYSDK_OFFSET(0xE2C4E30)
+#define CIDDAMKELCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE2C4E60)
 
-inline static constexpr unsigned int CIDDAMKELCC_TypeDefinitionIndex = 55962;
+inline static constexpr unsigned int CIDDAMKELCC_TypeDefinitionIndex = 57091;
 
 	class CIDDAMKELCC
 	{

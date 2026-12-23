@@ -6,91 +6,91 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class Component; }
 namespace UnityEngine::UI { class ILayoutElement; }
 
-#define UNITYENGINE_UI_LAYOUTUTILITY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207D6DD0)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207D6E00)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETACTIVEENDENABLEDLAYOUTBEHAVIOURS_B__13_0_OFFSET UNITYSDK_OFFSET(0x207D6E10)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETACTIVEENDENABLEDLAYOUTBEHAVIOURS_B__13_1_OFFSET UNITYSDK_OFFSET(0x207D6EC0)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETFLEXIBLEHEIGHT_B__26_0_OFFSET UNITYSDK_OFFSET(0x207D7900)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETFLEXIBLEWIDTH_B__23_0_OFFSET UNITYSDK_OFFSET(0x207D73B0)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINHEIGHT_B__24_0_OFFSET UNITYSDK_OFFSET(0x207D74C0)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINWIDTH_B__21_0_OFFSET UNITYSDK_OFFSET(0x207D6F70)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__25_0_OFFSET UNITYSDK_OFFSET(0x207D75D0)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__25_1_OFFSET UNITYSDK_OFFSET(0x207D76E0)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__25_2_OFFSET UNITYSDK_OFFSET(0x207D77F0)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__22_0_OFFSET UNITYSDK_OFFSET(0x207D7080)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__22_1_OFFSET UNITYSDK_OFFSET(0x207D7190)
-#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__22_2_OFFSET UNITYSDK_OFFSET(0x207D72A0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x216CDC40)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x216CDC70)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETACTIVEENDENABLEDLAYOUTBEHAVIOURS_B__13_0_OFFSET UNITYSDK_OFFSET(0x216CDC80)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETACTIVEENDENABLEDLAYOUTBEHAVIOURS_B__13_1_OFFSET UNITYSDK_OFFSET(0x216CDD30)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETFLEXIBLEHEIGHT_B__26_0_OFFSET UNITYSDK_OFFSET(0x216CE770)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETFLEXIBLEWIDTH_B__23_0_OFFSET UNITYSDK_OFFSET(0x216CE220)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINHEIGHT_B__24_0_OFFSET UNITYSDK_OFFSET(0x216CE330)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETMINWIDTH_B__21_0_OFFSET UNITYSDK_OFFSET(0x216CDDE0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__25_0_OFFSET UNITYSDK_OFFSET(0x216CE440)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__25_1_OFFSET UNITYSDK_OFFSET(0x216CE550)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDHEIGHT_B__25_2_OFFSET UNITYSDK_OFFSET(0x216CE660)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__22_0_OFFSET UNITYSDK_OFFSET(0x216CDEF0)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__22_1_OFFSET UNITYSDK_OFFSET(0x216CE000)
+#define UNITYENGINE_UI_LAYOUTUTILITY___C__GETPREFERREDWIDTH_B__22_2_OFFSET UNITYSDK_OFFSET(0x216CE110)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int LayoutUtility___c_TypeDefinitionIndex = 6798;
+	inline static constexpr unsigned int LayoutUtility___c_TypeDefinitionIndex = 6811;
 
 	class LayoutUtility___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::Component*, ::System::Boolean>** StaticGet___9__13_0()
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__21_0()
 		{
-			return (::System::Func_2<::UnityEngine::Component*, ::System::Boolean>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC10);
-		}
-
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__26_0()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC18);
-		}
-
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__24_0()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC20);
-		}
-
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__25_0()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC28);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1A0);
 		}
 
 		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__25_2()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC30);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1A8);
 		}
 
 		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__22_0()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC38);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1B0);
 		}
 
 		static ::System::Func_2<::UnityEngine::Component*, ::System::Boolean>** StaticGet___9__13_1()
 		{
-			return (::System::Func_2<::UnityEngine::Component*, ::System::Boolean>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC40);
+			return (::System::Func_2<::UnityEngine::Component*, ::System::Boolean>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1B8);
 		}
 
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__21_0()
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__26_0()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC48);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1C0);
 		}
 
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__25_1()
+		static ::System::Func_2<::UnityEngine::Component*, ::System::Boolean>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC50);
-		}
-
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__22_2()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC58);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC60);
-		}
-
-		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__22_1()
-		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC68);
+			return (::System::Func_2<::UnityEngine::Component*, ::System::Boolean>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1C8);
 		}
 
 		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__23_0()
 		{
-			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3CC70);
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1D0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1D8);
+		}
+
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__22_1()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1E0);
+		}
+
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__24_0()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1E8);
+		}
+
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__25_0()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1F0);
+		}
+
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__22_2()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D1F8);
+		}
+
+		static ::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>** StaticGet___9__25_1()
+		{
+			return (::System::Func_2<::UnityEngine::UI::ILayoutElement*, ::System::Single>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x2D200);
 		}
 
 		static ::System::Void _cctor()

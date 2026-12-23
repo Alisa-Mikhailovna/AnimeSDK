@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChildSkillUILayoutType_TypeDefinitionIndex = 18338;
+	inline static constexpr unsigned int ChildSkillUILayoutType_TypeDefinitionIndex = 18958;
 
 	enum class ChildSkillUILayoutType : ::System::Int32
 	{

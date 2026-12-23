@@ -7,37 +7,37 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Diagnostics { class StackFrame; }
 namespace System::Reflection { class MethodBase; }
 
-#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD92CE50)
-#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD92CE90)
-#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C___FINDCALLERTYPE_B__1_0_OFFSET UNITYSDK_OFFSET(0xD92CEA0)
-#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C___FINDCALLERTYPE_B__1_1_OFFSET UNITYSDK_OFFSET(0xD92CF30)
-#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C___FINDCALLERTYPE_B__1_2_OFFSET UNITYSDK_OFFSET(0xD92CFC0)
+#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE271FD0)
+#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE272010)
+#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C___FINDCALLERTYPE_B__1_0_OFFSET UNITYSDK_OFFSET(0xE272020)
+#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C___FINDCALLERTYPE_B__1_1_OFFSET UNITYSDK_OFFSET(0xE2720B0)
+#define RPG_CLIENT_FATERIN_LOGGING_ILOGGERFACTORYEXTENSIONS___C___FINDCALLERTYPE_B__1_2_OFFSET UNITYSDK_OFFSET(0xE272140)
 
 namespace RPG::Client::FateRin::Logging
 {
-	inline static constexpr unsigned int ILoggerFactoryExtensions___c_TypeDefinitionIndex = 83818;
+	inline static constexpr unsigned int ILoggerFactoryExtensions___c_TypeDefinitionIndex = 85745;
 
 	class ILoggerFactoryExtensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Reflection::MethodBase*, ::System::Type*>** StaticGet___9__1_1()
+		static ::System::Func_2<::System::Diagnostics::StackFrame*, ::System::Reflection::MethodBase*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::System::Reflection::MethodBase*, ::System::Type*>**)UnitySDK::FromName("RPG.Client.FateRin.Logging", "<>c")->GetStaticField(0x5F6D0);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin.Logging", "<>c")->GetStaticField(0x5F6D8);
+			return (::System::Func_2<::System::Diagnostics::StackFrame*, ::System::Reflection::MethodBase*>**)UnitySDK::FromName("RPG.Client.FateRin.Logging", "<>c")->GetStaticField(0x628A0);
 		}
 
 		static ::System::Func_2<::System::Type*, ::System::Boolean>** StaticGet___9__1_2()
 		{
-			return (::System::Func_2<::System::Type*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.FateRin.Logging", "<>c")->GetStaticField(0x5F6E0);
+			return (::System::Func_2<::System::Type*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.FateRin.Logging", "<>c")->GetStaticField(0x628A8);
 		}
 
-		static ::System::Func_2<::System::Diagnostics::StackFrame*, ::System::Reflection::MethodBase*>** StaticGet___9__1_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::System::Diagnostics::StackFrame*, ::System::Reflection::MethodBase*>**)UnitySDK::FromName("RPG.Client.FateRin.Logging", "<>c")->GetStaticField(0x5F6E8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin.Logging", "<>c")->GetStaticField(0x628B0);
+		}
+
+		static ::System::Func_2<::System::Reflection::MethodBase*, ::System::Type*>** StaticGet___9__1_1()
+		{
+			return (::System::Func_2<::System::Reflection::MethodBase*, ::System::Type*>**)UnitySDK::FromName("RPG.Client.FateRin.Logging", "<>c")->GetStaticField(0x628B8);
 		}
 
 		static ::System::Void _cctor()

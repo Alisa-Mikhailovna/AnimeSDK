@@ -4,11 +4,11 @@
 namespace Sirenix::OdinInspector { class PropertyGroupAttribute; }
 namespace System { class String; }
 
-#define BBDIPDMEFDO_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x1DE9CD90)
-#define BBDIPDMEFDO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DE9CD20)
-#define BBDIPDMEFDO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE9CCB0)
+#define BBDIPDMEFDO_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x1ED07120)
+#define BBDIPDMEFDO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1ED070B0)
+#define BBDIPDMEFDO_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED07040)
 
-inline static constexpr unsigned int BBDIPDMEFDO_TypeDefinitionIndex = 25478;
+inline static constexpr unsigned int BBDIPDMEFDO_TypeDefinitionIndex = 26136;
 
 	class BBDIPDMEFDO : public ::Sirenix::OdinInspector::PropertyGroupAttribute
 	{

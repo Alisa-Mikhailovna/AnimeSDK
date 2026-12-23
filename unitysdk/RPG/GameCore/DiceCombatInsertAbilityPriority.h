@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatInsertAbilityPriority_TypeDefinitionIndex = 16278;
+	inline static constexpr unsigned int DiceCombatInsertAbilityPriority_TypeDefinitionIndex = 16648;
 
 	enum class DiceCombatInsertAbilityPriority : ::System::Int32
 	{

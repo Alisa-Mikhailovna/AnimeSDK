@@ -8,13 +8,13 @@ namespace RPG::GameCore { class SetEntityPosition; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETENTITYPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC3380)
-#define RPG_GAMECORE_SETENTITYPOSITION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC33C0)
-#define RPG_GAMECORE_SETENTITYPOSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC3320)
+#define RPG_GAMECORE_SETENTITYPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB6A9A0)
+#define RPG_GAMECORE_SETENTITYPOSITION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB6A9E0)
+#define RPG_GAMECORE_SETENTITYPOSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB6A940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetEntityPosition_TypeDefinitionIndex = 24211;
+	inline static constexpr unsigned int SetEntityPosition_TypeDefinitionIndex = 24861;
 
 	class SetEntityPosition : public ::RPG::GameCore::TaskConfig
 	{

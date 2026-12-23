@@ -8,29 +8,28 @@ class LBFNAJJGCBH;
 namespace RPG::Client { class PlanetFesModule; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE638800)
-#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_GET__MODULE_OFFSET UNITYSDK_OFFSET(0xE639AF0)
-#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_SYNCMINIGAMEINFO_1_OFFSET UNITYSDK_OFFSET(0xE639090)
-#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_SYNCMINIGAMEINFO_OFFSET UNITYSDK_OFFSET(0xE638BD0)
-#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_SYNCPLANETFESGAMEBINGOFLIPSCRSP_OFFSET UNITYSDK_OFFSET(0xE6392F0)
-#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_SYNCPLANETFESSTARTMINIGAMESCRSP_OFFSET UNITYSDK_OFFSET(0xE638980)
+#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEFAC530)
+#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_GET__MODULE_OFFSET UNITYSDK_OFFSET(0xEFAD820)
+#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_SYNCMINIGAMEINFO_1_OFFSET UNITYSDK_OFFSET(0xEFACDC0)
+#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_SYNCMINIGAMEINFO_OFFSET UNITYSDK_OFFSET(0xEFAC900)
+#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_SYNCPLANETFESGAMEBINGOFLIPSCRSP_OFFSET UNITYSDK_OFFSET(0xEFAD020)
+#define RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_SYNCPLANETFESSTARTMINIGAMESCRSP_OFFSET UNITYSDK_OFFSET(0xEFAC6B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesMiniGameBingoData_TypeDefinitionIndex = 68544;
+	inline static constexpr unsigned int PlanetFesMiniGameBingoData_TypeDefinitionIndex = 69736;
 
 	class PlanetFesMiniGameBingoData : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* DistributionList; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* MatchedList; // 0x18
-		::System::Boolean IsStart; // 0x20
-		::System::Boolean IsGameOver; // 0x21
-		::System::Byte _padding0[0x2];
-		::System::UInt32 Ratio; // 0x24
+		::System::Collections::Generic::List_1<::System::UInt32>* MatchedList; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* DistributionList; // 0x18
+		::System::UInt32 Ratio; // 0x20
+		::System::UInt32 FlipCount; // 0x24
 		::System::UInt32 MaxFlipCount; // 0x28
 		::System::UInt32 LastFlippedPos; // 0x2C
-		::System::UInt32 FlipCount; // 0x30
+		::System::Boolean IsGameOver; // 0x30
+		::System::Boolean IsStart; // 0x31
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PLANETFESMINIGAMEBINGODATA_CTOR_OFFSET))(this);

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JILIMBCCPKA_TypeDefinitionIndex = 68613;
+inline static constexpr unsigned int JILIMBCCPKA_TypeDefinitionIndex = 69805;
 
 	struct alignas(4) JILIMBCCPKA
 	{

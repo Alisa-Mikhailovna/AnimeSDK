@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD68BF50)
-#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD68BF90)
+#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDFCBE50)
+#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDFCBE90)
 
 namespace RPG::Client::DirectDeliveryNotice
 {
-	inline static constexpr unsigned int ActivityAvatarInfoControl___c_TypeDefinitionIndex = 84018;
+	inline static constexpr unsigned int ActivityAvatarInfoControl___c_TypeDefinitionIndex = 85945;
 
 	class ActivityAvatarInfoControl___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.DirectDeliveryNotice", "<>c")->GetStaticField(0x2BB30);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.DirectDeliveryNotice", "<>c")->GetStaticField(0x3C290);
 		}
 
 		static ::System::Void _cctor()

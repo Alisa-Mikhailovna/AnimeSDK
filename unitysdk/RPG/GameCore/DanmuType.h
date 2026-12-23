@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DanmuType_TypeDefinitionIndex = 15594;
+	inline static constexpr unsigned int DanmuType_TypeDefinitionIndex = 15964;
 
 	enum class DanmuType : ::System::Int32
 	{

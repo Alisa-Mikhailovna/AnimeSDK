@@ -7,10 +7,10 @@ class MBBEKGBEEFJ;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceAbilityConfig; }
 
-#define MBBEKGBEEFJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1D88D840)
-#define MBBEKGBEEFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8C9500)
+#define MBBEKGBEEFJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E6D0C50)
+#define MBBEKGBEEFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E70CE60)
 
-inline static constexpr unsigned int MBBEKGBEEFJ_TypeDefinitionIndex = 38290;
+inline static constexpr unsigned int MBBEKGBEEFJ_TypeDefinitionIndex = 38950;
 
 	class MBBEKGBEEFJ : public ::KIGLHBEPNOG
 	{

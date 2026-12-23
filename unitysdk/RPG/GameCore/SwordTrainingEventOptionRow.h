@@ -6,23 +6,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwordTrainingEventOptionRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SWORDTRAININGEVENTOPTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF9190)
-#define RPG_GAMECORE_SWORDTRAININGEVENTOPTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDF8EA0)
+#define RPG_GAMECORE_SWORDTRAININGEVENTOPTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA2E30)
+#define RPG_GAMECORE_SWORDTRAININGEVENTOPTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCA2B40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingEventOptionRow_TypeDefinitionIndex = 12531;
+	inline static constexpr unsigned int SwordTrainingEventOptionRow_TypeDefinitionIndex = 12896;
 
 	class SwordTrainingEventOptionRow : public ::System::Object
 	{
 	public:
-		::System::String* ResultImage; // 0x10
-		::Il2CppArray<::System::UInt32>* EffectIDList; // 0x18
-		::System::String* ResultAudio; // 0x20
-		::RPG::Client::TextID ResultDesc; // 0x28
+		::System::String* ResultAudio; // 0x10
+		::System::String* ResultImage; // 0x18
+		::Il2CppArray<::System::UInt32>* EffectIDList; // 0x20
+		::RPG::Client::TextID OptionDesc; // 0x28
 		::System::UInt32 OptionID; // 0x38
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID OptionDesc; // 0x40
+		::RPG::Client::TextID ResultDesc; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SWORDTRAININGEVENTOPTIONROW_CTOR_OFFSET))(this);

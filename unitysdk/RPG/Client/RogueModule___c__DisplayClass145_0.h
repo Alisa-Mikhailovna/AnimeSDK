@@ -4,12 +4,12 @@
 class KPDDKCNHJAB;
 namespace RPG::Client { class RogueAreaData; }
 
-#define RPG_CLIENT_ROGUEMODULE___C__DISPLAYCLASS145_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA02880)
-#define RPG_CLIENT_ROGUEMODULE___C__DISPLAYCLASS145_0___ONCMDSYNCROGUEAREAUNLOCKSCNOTIFY_B__0_OFFSET UNITYSDK_OFFSET(0xEA04DB0)
+#define RPG_CLIENT_ROGUEMODULE___C__DISPLAYCLASS145_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF3BFAA0)
+#define RPG_CLIENT_ROGUEMODULE___C__DISPLAYCLASS145_0___ONCMDSYNCROGUEAREAUNLOCKSCNOTIFY_B__0_OFFSET UNITYSDK_OFFSET(0xF3C1FC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueModule___c__DisplayClass145_0_TypeDefinitionIndex = 69396;
+	inline static constexpr unsigned int RogueModule___c__DisplayClass145_0_TypeDefinitionIndex = 70597;
 
 	class RogueModule___c__DisplayClass145_0 : public ::System::Object
 	{

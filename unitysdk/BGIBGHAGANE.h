@@ -3,10 +3,10 @@
 namespace RPG::Client { class ByPlantFesIsInSpineAnim; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BGIBGHAGANE_CTOR_OFFSET UNITYSDK_OFFSET(0xBB10EA0)
-#define BGIBGHAGANE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB10ED0)
+#define BGIBGHAGANE_CTOR_OFFSET UNITYSDK_OFFSET(0xC222B70)
+#define BGIBGHAGANE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC222BA0)
 
-inline static constexpr unsigned int BGIBGHAGANE_TypeDefinitionIndex = 59231;
+inline static constexpr unsigned int BGIBGHAGANE_TypeDefinitionIndex = 60363;
 
 	class BGIBGHAGANE
 	{

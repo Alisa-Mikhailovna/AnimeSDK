@@ -5,18 +5,18 @@ namespace RPG::Client { class ItemDisplayData; }
 namespace RPG::Client { class RewardDisplayData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_REWARDDISPLAYDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xE973E70)
-#define RPG_CLIENT_REWARDDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE973F00)
+#define RPG_CLIENT_REWARDDISPLAYDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xF2E95D0)
+#define RPG_CLIENT_REWARDDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF2E9660)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RewardDisplayData_TypeDefinitionIndex = 67638;
+	inline static constexpr unsigned int RewardDisplayData_TypeDefinitionIndex = 68830;
 
 	class RewardDisplayData : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::ItemDisplayData*>* ExtraRewards; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::ItemDisplayData*>* Rewards; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::ItemDisplayData*>* Rewards; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::ItemDisplayData*>* ExtraRewards; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_REWARDDISPLAYDATA_CTOR_OFFSET))(this);

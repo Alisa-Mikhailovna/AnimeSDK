@@ -5,26 +5,26 @@ namespace System { class String; }
 namespace UnityEngine { class Camera; }
 namespace UnityEngine::Rendering { class VolumeProfile; }
 
-#define RPG_CLIENT_UI3DCAMERACOPYUTIL_COPYCAMERACONFIG_OFFSET UNITYSDK_OFFSET(0xEDBE610)
-#define RPG_CLIENT_UI3DCAMERACOPYUTIL_CTOR_OFFSET UNITYSDK_OFFSET(0xEDBF2A0)
-#define RPG_CLIENT_UI3DCAMERACOPYUTIL_OVERRIDEDOFOFENVVOLUME_OFFSET UNITYSDK_OFFSET(0xEDBE970)
-#define RPG_CLIENT_UI3DCAMERACOPYUTIL_SWITCHVOLUMEPROFILE_OFFSET UNITYSDK_OFFSET(0xEDBF180)
+#define RPG_CLIENT_UI3DCAMERACOPYUTIL_COPYCAMERACONFIG_OFFSET UNITYSDK_OFFSET(0xF7B8600)
+#define RPG_CLIENT_UI3DCAMERACOPYUTIL_CTOR_OFFSET UNITYSDK_OFFSET(0xF7B9290)
+#define RPG_CLIENT_UI3DCAMERACOPYUTIL_OVERRIDEDOFOFENVVOLUME_OFFSET UNITYSDK_OFFSET(0xF7B8960)
+#define RPG_CLIENT_UI3DCAMERACOPYUTIL_SWITCHVOLUMEPROFILE_OFFSET UNITYSDK_OFFSET(0xF7B9170)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UI3DCameraCopyUtil_TypeDefinitionIndex = 75109;
+	inline static constexpr unsigned int UI3DCameraCopyUtil_TypeDefinitionIndex = 76336;
 
 	class UI3DCameraCopyUtil : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Rendering::VolumeProfile** StaticGet__3DUIInstanceVolumeProfile()
 		{
-			return (::UnityEngine::Rendering::VolumeProfile**)UnitySDK::FromName("RPG.Client", "UI3DCameraCopyUtil")->GetStaticField(0x3ABD0);
+			return (::UnityEngine::Rendering::VolumeProfile**)UnitySDK::FromName("RPG.Client", "UI3DCameraCopyUtil")->GetStaticField(0x394D0);
 		}
 
 		static ::UnityEngine::Rendering::VolumeProfile** StaticGet__DefaultVolumeProfile()
 		{
-			return (::UnityEngine::Rendering::VolumeProfile**)UnitySDK::FromName("RPG.Client", "UI3DCameraCopyUtil")->GetStaticField(0x3ABD8);
+			return (::UnityEngine::Rendering::VolumeProfile**)UnitySDK::FromName("RPG.Client", "UI3DCameraCopyUtil")->GetStaticField(0x394D8);
 		}
 
 		::System::Void _ctor()

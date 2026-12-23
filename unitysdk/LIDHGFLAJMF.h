@@ -5,9 +5,9 @@ class FAHDPPMNEEB;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LIDHGFLAJMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABB3C0)
+#define LIDHGFLAJMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90B5F0)
 
-inline static constexpr unsigned int LIDHGFLAJMF_TypeDefinitionIndex = 44207;
+inline static constexpr unsigned int LIDHGFLAJMF_TypeDefinitionIndex = 44865;
 
 	class LIDHGFLAJMF : public ::System::Object
 	{

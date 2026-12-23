@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchTurnOwnerEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AJJILPGNFBG_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA0670)
-#define AJJILPGNFBG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12DA06C0)
+#define AJJILPGNFBG_CTOR_OFFSET UNITYSDK_OFFSET(0x12A57610)
+#define AJJILPGNFBG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12A57660)
 
-inline static constexpr unsigned int AJJILPGNFBG_TypeDefinitionIndex = 60388;
+inline static constexpr unsigned int AJJILPGNFBG_TypeDefinitionIndex = 61524;
 
 	class AJJILPGNFBG
 	{

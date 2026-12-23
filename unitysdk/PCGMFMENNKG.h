@@ -8,12 +8,12 @@ namespace System { class IAsyncResult; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PCGMFMENNKG_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1D96CEC0)
-#define PCGMFMENNKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96CE20)
-#define PCGMFMENNKG_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1D96CF50)
-#define PCGMFMENNKG_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D96CE90)
+#define PCGMFMENNKG_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1E7B07A0)
+#define PCGMFMENNKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B0700)
+#define PCGMFMENNKG_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1E7B0830)
+#define PCGMFMENNKG_INVOKE_OFFSET UNITYSDK_OFFSET(0x1E7B0770)
 
-inline static constexpr unsigned int PCGMFMENNKG_TypeDefinitionIndex = 37172;
+inline static constexpr unsigned int PCGMFMENNKG_TypeDefinitionIndex = 37832;
 
 	class PCGMFMENNKG : public ::System::MulticastDelegate
 	{

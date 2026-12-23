@@ -3,10 +3,11 @@
 namespace RPG::GameCore { class AdvNpcRide; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GHEAPPDMEIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16952B90)
-#define GHEAPPDMEIJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16952BC0)
+#define GHEAPPDMEIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x174A5CB0)
+#define GHEAPPDMEIJ_ONFINISHIMMEDIATELYINPERFORMANCE_OFFSET UNITYSDK_OFFSET(0x174A6010)
+#define GHEAPPDMEIJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174A5CE0)
 
-inline static constexpr unsigned int GHEAPPDMEIJ_TypeDefinitionIndex = 53563;
+inline static constexpr unsigned int GHEAPPDMEIJ_TypeDefinitionIndex = 54676;
 
 	class GHEAPPDMEIJ
 	{
@@ -19,6 +20,11 @@ inline static constexpr unsigned int GHEAPPDMEIJ_TypeDefinitionIndex = 53563;
 		::System::Void OnTaskBegin()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GHEAPPDMEIJ_ONTASKBEGIN_OFFSET))(this);
+		}
+
+		::System::Void OnFinishImmediatelyInPerformance(::System::Single a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + GHEAPPDMEIJ_ONFINISHIMMEDIATELYINPERFORMANCE_OFFSET))(this, a1);
 		}
 
 	};

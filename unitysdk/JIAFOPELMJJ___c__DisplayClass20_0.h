@@ -9,18 +9,18 @@ class KGPCBBIOGLB;
 class PNFLEMCDMJD;
 namespace System { class Object; }
 
-#define JIAFOPELMJJ___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9F6060)
-#define JIAFOPELMJJ___C__DISPLAYCLASS20_0___MAKEPREDOWNLOADV2_B__0_OFFSET UNITYSDK_OFFSET(0xBA08AB0)
-#define JIAFOPELMJJ___C__DISPLAYCLASS20_0___MAKEPREDOWNLOADV2_B__1_OFFSET UNITYSDK_OFFSET(0xBA08AD0)
+#define JIAFOPELMJJ___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0DCF50)
+#define JIAFOPELMJJ___C__DISPLAYCLASS20_0___MAKEPREDOWNLOADV2_B__0_OFFSET UNITYSDK_OFFSET(0xC0EFA90)
+#define JIAFOPELMJJ___C__DISPLAYCLASS20_0___MAKEPREDOWNLOADV2_B__1_OFFSET UNITYSDK_OFFSET(0xC0EFAB0)
 
-inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass20_0_TypeDefinitionIndex = 60788;
+inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass20_0_TypeDefinitionIndex = 61925;
 
 	class JIAFOPELMJJ___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::PNFLEMCDMJD* blockHPatch; // 0x10
-		::JIAFOPELMJJ* __4__this; // 0x18
-		::CEOABLKMPKE* audioHPatch; // 0x20
+		::JIAFOPELMJJ* __4__this; // 0x10
+		::CEOABLKMPKE* audioHPatch; // 0x18
+		::PNFLEMCDMJD* blockHPatch; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JIAFOPELMJJ___C__DISPLAYCLASS20_0_CTOR_OFFSET))(this);

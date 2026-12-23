@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleAddBullet; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MARBLEADDBULLET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA513B0)
-#define RPG_GAMECORE_MARBLEADDBULLET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA513C0)
-#define RPG_GAMECORE_MARBLEADDBULLET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA51360)
+#define RPG_GAMECORE_MARBLEADDBULLET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8FB810)
+#define RPG_GAMECORE_MARBLEADDBULLET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8FB820)
+#define RPG_GAMECORE_MARBLEADDBULLET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8FB7C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleAddBullet_TypeDefinitionIndex = 17014;
+	inline static constexpr unsigned int MarbleAddBullet_TypeDefinitionIndex = 17629;
 
 	class MarbleAddBullet : public ::RPG::GameCore::MarbleTaskConfig
 	{

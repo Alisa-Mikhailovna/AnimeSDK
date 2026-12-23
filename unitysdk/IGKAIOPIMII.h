@@ -8,21 +8,21 @@ namespace RPG::GameCore { class AIDecisionUnitConfig; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IGKAIOPIMII_CTOR_OFFSET UNITYSDK_OFFSET(0x173C0570)
-#define IGKAIOPIMII_DLAILGNMFGI_OFFSET UNITYSDK_OFFSET(0x173C0580)
-#define IGKAIOPIMII_FHILIJNOGAJ_OFFSET UNITYSDK_OFFSET(0x173C0790)
-#define IGKAIOPIMII_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x173C07B0)
-#define IGKAIOPIMII_LNBBIGFDAEH_OFFSET UNITYSDK_OFFSET(0x173C0870)
+#define IGKAIOPIMII_CTOR_OFFSET UNITYSDK_OFFSET(0xBD71270)
+#define IGKAIOPIMII_DLAILGNMFGI_OFFSET UNITYSDK_OFFSET(0xBD71280)
+#define IGKAIOPIMII_FHILIJNOGAJ_OFFSET UNITYSDK_OFFSET(0xBD71490)
+#define IGKAIOPIMII_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xBD714B0)
+#define IGKAIOPIMII_LNBBIGFDAEH_OFFSET UNITYSDK_OFFSET(0xBD71570)
 
-inline static constexpr unsigned int IGKAIOPIMII_TypeDefinitionIndex = 58997;
+inline static constexpr unsigned int IGKAIOPIMII_TypeDefinitionIndex = 60128;
 
 	class IGKAIOPIMII : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::FixPoint>* APLHOPPLHBJ; // 0x10
-		::System::Collections::Generic::List_1<::EJFAHBINDIN*>* MJEPDDDKCEN; // 0x18
-		::RPG::GameCore::AIDecisionGroup* DDKJFDOFGLC; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::System::Collections::Generic::List_1<::EJFAHBINDIN*>* MJEPDDDKCEN; // 0x10
+		::RPG::GameCore::AIDecisionGroup* DDKJFDOFGLC; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::Il2CppArray<::RPG::GameCore::FixPoint>* APLHOPPLHBJ; // 0x28
 		::System::Void _ctor(::RPG::GameCore::AIDecisionGroup* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::AIDecisionGroup*))((::PBYTE)hIl2Cpp + IGKAIOPIMII_CTOR_OFFSET))(this, a1);

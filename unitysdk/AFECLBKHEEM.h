@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AFECLBKHEEM_TypeDefinitionIndex = 75055;
+inline static constexpr unsigned int AFECLBKHEEM_TypeDefinitionIndex = 76282;
 
 	struct alignas(4) AFECLBKHEEM
 	{

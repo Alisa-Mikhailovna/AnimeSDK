@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AIStatus_TypeDefinitionIndex = 24932;
+	inline static constexpr unsigned int AIStatus_TypeDefinitionIndex = 25586;
 
 	enum class AIStatus : ::System::Int32
 	{

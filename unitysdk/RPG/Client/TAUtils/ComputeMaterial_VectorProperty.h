@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_TAUTILS_COMPUTEMATERIAL_VECTORPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xEC3A0A0)
+#define RPG_CLIENT_TAUTILS_COMPUTEMATERIAL_VECTORPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xF631D40)
 
 namespace RPG::Client::TAUtils
 {
-	inline static constexpr unsigned int ComputeMaterial_VectorProperty_TypeDefinitionIndex = 75735;
+	inline static constexpr unsigned int ComputeMaterial_VectorProperty_TypeDefinitionIndex = 76966;
 
 	class ComputeMaterial_VectorProperty : public ::System::Object
 	{

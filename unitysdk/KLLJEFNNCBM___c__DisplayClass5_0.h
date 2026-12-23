@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class BANDDFEHONE;
 
-#define KLLJEFNNCBM___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBD79BC0)
-#define KLLJEFNNCBM___C__DISPLAYCLASS5_0__GETICONDATALIST_B__0_OFFSET UNITYSDK_OFFSET(0xBD79C70)
+#define KLLJEFNNCBM___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC47D0A0)
+#define KLLJEFNNCBM___C__DISPLAYCLASS5_0__GETICONDATALIST_B__0_OFFSET UNITYSDK_OFFSET(0xC47D150)
 
-inline static constexpr unsigned int KLLJEFNNCBM___c__DisplayClass5_0_TypeDefinitionIndex = 74236;
+inline static constexpr unsigned int KLLJEFNNCBM___c__DisplayClass5_0_TypeDefinitionIndex = 75446;
 
 	class KLLJEFNNCBM___c__DisplayClass5_0 : public ::System::Object
 	{

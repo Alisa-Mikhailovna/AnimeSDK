@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FuncUnlockHint; }
 
-#define AIPOJEMLGBJ___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0x12D8D830)
-#define AIPOJEMLGBJ___C__DISPLAYCLASS0_0__HANDLENOTIFYUNLOCKHINT_B__0_OFFSET UNITYSDK_OFFSET(0x12D8D840)
+#define AIPOJEMLGBJ___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0x12A441A0)
+#define AIPOJEMLGBJ___C__DISPLAYCLASS0_0__HANDLENOTIFYUNLOCKHINT_B__0_OFFSET UNITYSDK_OFFSET(0x12A441B0)
 
-inline static constexpr unsigned int AIPOJEMLGBJ___c__DisplayClass0_0_TypeDefinitionIndex = 69964;
+inline static constexpr unsigned int AIPOJEMLGBJ___c__DisplayClass0_0_TypeDefinitionIndex = 71166;
 
 	class AIPOJEMLGBJ___c__DisplayClass0_0 : public ::System::Object
 	{

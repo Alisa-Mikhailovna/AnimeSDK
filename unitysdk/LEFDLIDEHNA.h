@@ -5,10 +5,10 @@
 class DLNGPHPNPAN;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LEFDLIDEHNA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEE6500)
-#define LEFDLIDEHNA_IHCMPLNLICP_OFFSET UNITYSDK_OFFSET(0xBEE6510)
+#define LEFDLIDEHNA_CTOR_OFFSET UNITYSDK_OFFSET(0xC635770)
+#define LEFDLIDEHNA_IHCMPLNLICP_OFFSET UNITYSDK_OFFSET(0xC635780)
 
-inline static constexpr unsigned int LEFDLIDEHNA_TypeDefinitionIndex = 76931;
+inline static constexpr unsigned int LEFDLIDEHNA_TypeDefinitionIndex = 78175;
 
 	class LEFDLIDEHNA : public ::ONNMFEFHFMD
 	{

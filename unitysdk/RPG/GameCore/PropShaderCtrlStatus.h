@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropShaderCtrlStatus_TypeDefinitionIndex = 58646;
+	inline static constexpr unsigned int PropShaderCtrlStatus_TypeDefinitionIndex = 59777;
 
 	enum class PropShaderCtrlStatus : ::System::Int32
 	{

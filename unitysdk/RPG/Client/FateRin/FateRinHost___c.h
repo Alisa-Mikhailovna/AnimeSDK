@@ -5,26 +5,26 @@ class LBJLBMOOJGM;
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_FATERIN_FATERINHOST___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD9271B0)
-#define RPG_CLIENT_FATERIN_FATERINHOST___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD9271E0)
-#define RPG_CLIENT_FATERIN_FATERINHOST___C__TRANSFERANDAUTOSHOWHOUGUMAPPAGE_B__21_0_OFFSET UNITYSDK_OFFSET(0xD927220)
-#define RPG_CLIENT_FATERIN_FATERINHOST___C___CCTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xD9271F0)
+#define RPG_CLIENT_FATERIN_FATERINHOST___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE26C350)
+#define RPG_CLIENT_FATERIN_FATERINHOST___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE26C380)
+#define RPG_CLIENT_FATERIN_FATERINHOST___C__TRANSFERANDAUTOSHOWHOUGUMAPPAGE_B__21_0_OFFSET UNITYSDK_OFFSET(0xE26C3C0)
+#define RPG_CLIENT_FATERIN_FATERINHOST___C___CCTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xE26C390)
 
 namespace RPG::Client::FateRin
 {
-	inline static constexpr unsigned int FateRinHost___c_TypeDefinitionIndex = 83304;
+	inline static constexpr unsigned int FateRinHost___c_TypeDefinitionIndex = 85231;
 
 	class FateRinHost___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__21_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client.FateRin", "<>c")->GetStaticField(0x5F3B0);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client.FateRin", "<>c")->GetStaticField(0x62400);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin", "<>c")->GetStaticField(0x5F3B8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin", "<>c")->GetStaticField(0x62408);
 		}
 
 		static ::System::Void _cctor()

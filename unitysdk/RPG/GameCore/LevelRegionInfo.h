@@ -8,12 +8,12 @@ namespace RPG::GameCore { class LevelRegionInfo; }
 namespace RPG::GameCore { class LevelRegionStateConfig; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_LEVELREGIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0D280)
-#define RPG_GAMECORE_LEVELREGIONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA0D0A0)
+#define RPG_GAMECORE_LEVELREGIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B6FC0)
+#define RPG_GAMECORE_LEVELREGIONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B6DE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelRegionInfo_TypeDefinitionIndex = 17559;
+	inline static constexpr unsigned int LevelRegionInfo_TypeDefinitionIndex = 18178;
 
 	class LevelRegionInfo : public ::RPG::GameCore::JsonConfig
 	{

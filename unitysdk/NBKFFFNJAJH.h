@@ -7,20 +7,20 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class RectTransform; }
 
-#define NBKFFFNJAJH_AINEOFAFCNP_OFFSET UNITYSDK_OFFSET(0xC35FA60)
-#define NBKFFFNJAJH_BAIJCABAHAM_OFFSET UNITYSDK_OFFSET(0xC35F9D0)
-#define NBKFFFNJAJH_CTOR_OFFSET UNITYSDK_OFFSET(0xC35FB40)
-#define NBKFFFNJAJH_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC35F7C0)
-#define NBKFFFNJAJH_JNGBCLIPFBB_OFFSET UNITYSDK_OFFSET(0xC35F860)
-#define NBKFFFNJAJH_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC35F760)
+#define NBKFFFNJAJH_AINEOFAFCNP_OFFSET UNITYSDK_OFFSET(0xCB42D50)
+#define NBKFFFNJAJH_BAIJCABAHAM_OFFSET UNITYSDK_OFFSET(0xCB42CC0)
+#define NBKFFFNJAJH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB42E30)
+#define NBKFFFNJAJH_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xCB42AB0)
+#define NBKFFFNJAJH_JNGBCLIPFBB_OFFSET UNITYSDK_OFFSET(0xCB42B50)
+#define NBKFFFNJAJH_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCB42A50)
 
-inline static constexpr unsigned int NBKFFFNJAJH_TypeDefinitionIndex = 74101;
+inline static constexpr unsigned int NBKFFFNJAJH_TypeDefinitionIndex = 75312;
 
 	class NBKFFFNJAJH : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::LevelUIComponent* CFKHNPGEAJA; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::RectTransform*>* HADAMKNKPLI; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::RectTransform*>* HADAMKNKPLI; // 0x10
+		::RPG::GameCore::LevelUIComponent* CFKHNPGEAJA; // 0x18
 		::RPG::GameCore::BattleInstance* IFKCCHIFMOC; // 0x20
 		::System::Void _ctor()
 		{

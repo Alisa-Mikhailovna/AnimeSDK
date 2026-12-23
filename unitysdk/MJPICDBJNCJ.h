@@ -5,17 +5,17 @@ namespace RPG::Client::Promises { class Promise; }
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraBattleOverrideAttachPoint; }
 
-#define MJPICDBJNCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC235870)
-#define MJPICDBJNCJ_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xC235C50)
-#define MJPICDBJNCJ_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC2358D0)
+#define MJPICDBJNCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC9C5110)
+#define MJPICDBJNCJ_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xC9C53E0)
+#define MJPICDBJNCJ_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC9C5170)
 
-inline static constexpr unsigned int MJPICDBJNCJ_TypeDefinitionIndex = 81135;
+inline static constexpr unsigned int MJPICDBJNCJ_TypeDefinitionIndex = 83040;
 
 	class MJPICDBJNCJ : public ::System::Object
 	{
 	public:
-		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x10
-		::RPG::Client::Promises::Promise* KKHPFDBFKHH; // 0x18
+		::RPG::Client::Promises::Promise* KKHPFDBFKHH; // 0x10
+		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x18
 		::RPG::GameCore::ChimeraBattleOverrideAttachPoint* IGHAHBNLIJA; // 0x20
 		::System::UInt32 AJLJMGEEKOJ; // 0x28
 		::System::UInt32 LEKGODGIMCH; // 0x2C

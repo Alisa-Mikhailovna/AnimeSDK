@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MNPJOBGPDKA_TypeDefinitionIndex = 32458;
+inline static constexpr unsigned int MNPJOBGPDKA_TypeDefinitionIndex = 33216;
 
 	enum class MNPJOBGPDKA : ::System::Int32
 	{

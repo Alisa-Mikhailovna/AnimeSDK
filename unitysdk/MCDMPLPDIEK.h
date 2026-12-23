@@ -6,17 +6,17 @@ class LNJFHOIKPFK;
 class PBMPKABBHOO;
 namespace RPG::Client::Compliance::Ftc::DirectPurchase { class FtcDirectPurchase; }
 
-#define MCDMPLPDIEK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC0DE900)
-#define MCDMPLPDIEK_CTOR_OFFSET UNITYSDK_OFFSET(0xC0DE850)
+#define MCDMPLPDIEK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC8A1C90)
+#define MCDMPLPDIEK_CTOR_OFFSET UNITYSDK_OFFSET(0xC8A1BE0)
 
-inline static constexpr unsigned int MCDMPLPDIEK_TypeDefinitionIndex = 77004;
+inline static constexpr unsigned int MCDMPLPDIEK_TypeDefinitionIndex = 78248;
 
 	class MCDMPLPDIEK : public ::System::Object
 	{
 	public:
-		::CHAAEPHBCLP* ADHGPMBAAFG; // 0x10
+		::LNJFHOIKPFK* JMGMBCPMBBC; // 0x10
 		::PBMPKABBHOO* KKHDIBEHPJA; // 0x18
-		::LNJFHOIKPFK* JMGMBCPMBBC; // 0x20
+		::CHAAEPHBCLP* ADHGPMBAAFG; // 0x20
 		::System::Void _ctor(::CHAAEPHBCLP* a1, ::PBMPKABBHOO* a2, ::LNJFHOIKPFK* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::CHAAEPHBCLP*, ::PBMPKABBHOO*, ::LNJFHOIKPFK*))((::PBYTE)hIl2Cpp + MCDMPLPDIEK_CTOR_OFFSET))(this, a1, a2, a3);

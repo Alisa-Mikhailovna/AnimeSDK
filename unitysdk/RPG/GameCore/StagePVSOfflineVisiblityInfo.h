@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StagePVSOfflineVisiblityInfo; }
 
-#define RPG_GAMECORE_STAGEPVSOFFLINEVISIBLITYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED24AA0)
-#define RPG_GAMECORE_STAGEPVSOFFLINEVISIBLITYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED24640)
+#define RPG_GAMECORE_STAGEPVSOFFLINEVISIBLITYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6C890)
+#define RPG_GAMECORE_STAGEPVSOFFLINEVISIBLITYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6C430)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StagePVSOfflineVisiblityInfo_TypeDefinitionIndex = 19372;
+	inline static constexpr unsigned int StagePVSOfflineVisiblityInfo_TypeDefinitionIndex = 19999;
 
 	class StagePVSOfflineVisiblityInfo : public ::RPG::GameCore::JsonConfig
 	{

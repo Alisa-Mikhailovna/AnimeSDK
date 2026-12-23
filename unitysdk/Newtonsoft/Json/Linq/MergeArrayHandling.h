@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int MergeArrayHandling_TypeDefinitionIndex = 9764;
+	inline static constexpr unsigned int MergeArrayHandling_TypeDefinitionIndex = 9893;
 
 	enum class MergeArrayHandling : ::System::Int32
 	{

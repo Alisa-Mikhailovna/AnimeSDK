@@ -5,11 +5,11 @@ namespace RPG::Client { class GridFightGameSession; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NACNFDPHAAG_AFCPODEKOBG_OFFSET UNITYSDK_OFFSET(0xC318A60)
-#define NACNFDPHAAG_BPMPHNLFMFM_OFFSET UNITYSDK_OFFSET(0xC3189F0)
-#define NACNFDPHAAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC318CD0)
+#define NACNFDPHAAG_AFCPODEKOBG_OFFSET UNITYSDK_OFFSET(0xCAB7760)
+#define NACNFDPHAAG_BPMPHNLFMFM_OFFSET UNITYSDK_OFFSET(0xCAB76F0)
+#define NACNFDPHAAG_CTOR_OFFSET UNITYSDK_OFFSET(0xCAB79D0)
 
-inline static constexpr unsigned int NACNFDPHAAG_TypeDefinitionIndex = 66954;
+inline static constexpr unsigned int NACNFDPHAAG_TypeDefinitionIndex = 68147;
 
 	class NACNFDPHAAG : public ::CKHDLEHPOGJ
 	{

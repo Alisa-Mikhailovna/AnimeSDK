@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int RefreshState_TypeDefinitionIndex = 79954;
+	inline static constexpr unsigned int RefreshState_TypeDefinitionIndex = 81535;
 
 	enum class RefreshState : ::System::Int32
 	{

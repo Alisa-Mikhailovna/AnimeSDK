@@ -4,18 +4,18 @@
 class OCPHKBAPEGF;
 namespace System { class Object; }
 
-#define OCPHKBAPEGF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0BB210)
-#define OCPHKBAPEGF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0BB250)
-#define OCPHKBAPEGF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F0BB260)
+#define OCPHKBAPEGF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF80EF0)
+#define OCPHKBAPEGF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF80F30)
+#define OCPHKBAPEGF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FF80F40)
 
-inline static constexpr unsigned int OCPHKBAPEGF___c_TypeDefinitionIndex = 29468;
+inline static constexpr unsigned int OCPHKBAPEGF___c_TypeDefinitionIndex = 30228;
 
 	class OCPHKBAPEGF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xDFF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63C00);
 		}
 
 		static ::System::Void _cctor()

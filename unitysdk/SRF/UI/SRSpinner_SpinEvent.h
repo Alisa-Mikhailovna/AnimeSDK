@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Events/UnityEvent.h"
 
-#define SRF_UI_SRSPINNER_SPINEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20031630)
+#define SRF_UI_SRSPINNER_SPINEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20F2CC40)
 
 namespace SRF::UI
 {
-	inline static constexpr unsigned int SRSpinner_SpinEvent_TypeDefinitionIndex = 36322;
+	inline static constexpr unsigned int SRSpinner_SpinEvent_TypeDefinitionIndex = 37080;
 
 	class SRSpinner_SpinEvent : public ::UnityEngine::Events::UnityEvent
 	{

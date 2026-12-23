@@ -4,28 +4,28 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KOPOINICDPH_BKGOMALDIDH_OFFSET UNITYSDK_OFFSET(0x1FEE2F70)
-#define KOPOINICDPH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEE3690)
-#define KOPOINICDPH_HLHHCMCHBOO_OFFSET UNITYSDK_OFFSET(0x1FEE3330)
-#define KOPOINICDPH_IMBDJBBOLGF_OFFSET UNITYSDK_OFFSET(0x1FEE3560)
-#define KOPOINICDPH_JCEKFPNHOCB_OFFSET UNITYSDK_OFFSET(0x1FEE3460)
-#define KOPOINICDPH_KDCNBBIPNJL_OFFSET UNITYSDK_OFFSET(0x1FEE2E90)
-#define KOPOINICDPH_LKPHONPDJMK_OFFSET UNITYSDK_OFFSET(0x1FEE31A0)
-#define KOPOINICDPH_MCKJFEGPDHF_OFFSET UNITYSDK_OFFSET(0x1FEE30F0)
+#define KOPOINICDPH_BKGOMALDIDH_OFFSET UNITYSDK_OFFSET(0x20DB2310)
+#define KOPOINICDPH_CCTOR_OFFSET UNITYSDK_OFFSET(0x20DB2A30)
+#define KOPOINICDPH_HLHHCMCHBOO_OFFSET UNITYSDK_OFFSET(0x20DB26D0)
+#define KOPOINICDPH_IMBDJBBOLGF_OFFSET UNITYSDK_OFFSET(0x20DB2900)
+#define KOPOINICDPH_JCEKFPNHOCB_OFFSET UNITYSDK_OFFSET(0x20DB2800)
+#define KOPOINICDPH_KDCNBBIPNJL_OFFSET UNITYSDK_OFFSET(0x20DB2230)
+#define KOPOINICDPH_LKPHONPDJMK_OFFSET UNITYSDK_OFFSET(0x20DB2540)
+#define KOPOINICDPH_MCKJFEGPDHF_OFFSET UNITYSDK_OFFSET(0x20DB2490)
 
-inline static constexpr unsigned int KOPOINICDPH_TypeDefinitionIndex = 36099;
+inline static constexpr unsigned int KOPOINICDPH_TypeDefinitionIndex = 36857;
 
 	class KOPOINICDPH : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>** StaticGet_DLNBIKBHBDL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("", "KOPOINICDPH")->GetStaticField(0x55EB0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("", "KOPOINICDPH")->GetStaticField(0x35610);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>** StaticGet_EMHABLFBAEB()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("", "KOPOINICDPH")->GetStaticField(0x55EB8);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>**)UnitySDK::FromName("", "KOPOINICDPH")->GetStaticField(0x35618);
 		}
 
 		static ::System::Void _cctor()

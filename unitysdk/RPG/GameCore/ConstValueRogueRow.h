@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ConstValueRogueRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONSTVALUEROGUEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7ECCF0)
-#define RPG_GAMECORE_CONSTVALUEROGUEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7EC690)
+#define RPG_GAMECORE_CONSTVALUEROGUEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6AC8B0)
+#define RPG_GAMECORE_CONSTVALUEROGUEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6AC250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConstValueRogueRow_TypeDefinitionIndex = 14875;
+	inline static constexpr unsigned int ConstValueRogueRow_TypeDefinitionIndex = 15243;
 
 	class ConstValueRogueRow : public ::System::Object
 	{

@@ -4,15 +4,15 @@
 class KFJGDFIDKOI;
 class POHKBAILKGD;
 
-#define EMJIDLCDFMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC24E20)
+#define EMJIDLCDFMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA956F0)
 
-inline static constexpr unsigned int EMJIDLCDFMI_TypeDefinitionIndex = 43400;
+inline static constexpr unsigned int EMJIDLCDFMI_TypeDefinitionIndex = 44048;
 
 	class EMJIDLCDFMI : public ::System::Object
 	{
 	public:
-		::POHKBAILKGD* KMOPAAPMBOJ; // 0x10
-		::KFJGDFIDKOI* BBEOHEKDCKN; // 0x18
+		::KFJGDFIDKOI* BBEOHEKDCKN; // 0x10
+		::POHKBAILKGD* KMOPAAPMBOJ; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EMJIDLCDFMI_CTOR_OFFSET))(this);

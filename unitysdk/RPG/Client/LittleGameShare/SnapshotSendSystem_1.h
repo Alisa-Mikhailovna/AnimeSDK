@@ -16,7 +16,7 @@ namespace System::IO { class MemoryStream; }
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int SnapshotSendSystem_1_TypeDefinitionIndex = 37866;
+	inline static constexpr unsigned int SnapshotSendSystem_1_TypeDefinitionIndex = 38526;
 
 	template <typename T>
 	class SnapshotSendSystem_1 : public ::System::Object

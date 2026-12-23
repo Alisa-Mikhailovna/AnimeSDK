@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerMazeMiniMapUI; }
 
-#define PLBGNAEPIFA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1B780)
-#define PLBGNAEPIFA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC1B790)
-#define PLBGNAEPIFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC1B7D0)
-#define PLBGNAEPIFA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC1B850)
-#define PLBGNAEPIFA_TICK_OFFSET UNITYSDK_OFFSET(0xCC1B8A0)
+#define PLBGNAEPIFA_CTOR_OFFSET UNITYSDK_OFFSET(0xD441240)
+#define PLBGNAEPIFA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD441250)
+#define PLBGNAEPIFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD441290)
+#define PLBGNAEPIFA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD441310)
+#define PLBGNAEPIFA_TICK_OFFSET UNITYSDK_OFFSET(0xD441360)
 
-inline static constexpr unsigned int PLBGNAEPIFA_TypeDefinitionIndex = 54613;
+inline static constexpr unsigned int PLBGNAEPIFA_TypeDefinitionIndex = 55742;
 
 	class PLBGNAEPIFA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TriggerMazeMiniMapUI* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::TriggerMazeMiniMapUI* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerMazeMiniMapUI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerMazeMiniMapUI*))((::PBYTE)hIl2Cpp + PLBGNAEPIFA_CTOR_OFFSET))(this, a1, a2);

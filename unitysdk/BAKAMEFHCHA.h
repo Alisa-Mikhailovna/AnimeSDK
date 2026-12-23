@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class KPILLBAALJO;
 
-#define BAKAMEFHCHA_JOKCJKOHIAJ_OFFSET UNITYSDK_OFFSET(0x16CF5090)
+#define BAKAMEFHCHA_JOKCJKOHIAJ_OFFSET UNITYSDK_OFFSET(0x17952790)
 
-inline static constexpr unsigned int BAKAMEFHCHA_TypeDefinitionIndex = 79630;
+inline static constexpr unsigned int BAKAMEFHCHA_TypeDefinitionIndex = 81211;
 
 	class BAKAMEFHCHA : public ::System::Object
 	{

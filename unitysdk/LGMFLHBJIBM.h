@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropInitFarmElement; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGMFLHBJIBM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF33B90)
-#define LGMFLHBJIBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF33BC0)
+#define LGMFLHBJIBM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6912A0)
+#define LGMFLHBJIBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6912D0)
 
-inline static constexpr unsigned int LGMFLHBJIBM_TypeDefinitionIndex = 59584;
+inline static constexpr unsigned int LGMFLHBJIBM_TypeDefinitionIndex = 60718;
 
 	class LGMFLHBJIBM
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NABDFMIFKOI_TypeDefinitionIndex = 82559;
+inline static constexpr unsigned int NABDFMIFKOI_TypeDefinitionIndex = 84469;
 
 	class NABDFMIFKOI
 	{

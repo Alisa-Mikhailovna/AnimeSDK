@@ -8,21 +8,21 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define GDBOEBBNHLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E006D90)
-#define GDBOEBBNHLP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E006DA0)
-#define GDBOEBBNHLP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E006D50)
+#define GDBOEBBNHLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE87590)
+#define GDBOEBBNHLP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE875A0)
+#define GDBOEBBNHLP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE87550)
 
-inline static constexpr unsigned int GDBOEBBNHLP_TypeDefinitionIndex = 23208;
+inline static constexpr unsigned int GDBOEBBNHLP_TypeDefinitionIndex = 23856;
 
 	class GDBOEBBNHLP : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* NOEGKGICELO; // 0x18
+		::RPG::GameCore::DynamicFloat* AHCBJENOJHJ; // 0x18
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
 		::System::String* EMFAHIBNJMP; // 0x28
-		::RPG::GameCore::DynamicFloat* AHCBJENOJHJ; // 0x30
-		::System::Boolean OKFAGDPKBJA; // 0x38
-		::System::Boolean NLIAEJNBEKP; // 0x39
+		::System::String* NOEGKGICELO; // 0x30
+		::System::Boolean NLIAEJNBEKP; // 0x38
+		::System::Boolean OKFAGDPKBJA; // 0x39
 		::System::Byte _padding0[0x2];
 		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x3C
 		::System::Void _ctor()

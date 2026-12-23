@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LogSamplerParamDefine; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LOGSAMPLERPARAMDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA36510)
-#define RPG_GAMECORE_LOGSAMPLERPARAMDEFINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA36390)
+#define RPG_GAMECORE_LOGSAMPLERPARAMDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E0A20)
+#define RPG_GAMECORE_LOGSAMPLERPARAMDEFINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E08A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LogSamplerParamDefine_TypeDefinitionIndex = 18325;
+	inline static constexpr unsigned int LogSamplerParamDefine_TypeDefinitionIndex = 18945;
 
 	class LogSamplerParamDefine : public ::RPG::GameCore::JsonConfig
 	{

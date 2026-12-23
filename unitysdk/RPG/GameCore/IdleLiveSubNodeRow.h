@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveSubNodeRow; }
 
-#define RPG_GAMECORE_IDLELIVESUBNODEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E993C30)
-#define RPG_GAMECORE_IDLELIVESUBNODEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E993A80)
+#define RPG_GAMECORE_IDLELIVESUBNODEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86D5F0)
+#define RPG_GAMECORE_IDLELIVESUBNODEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86D440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveSubNodeRow_TypeDefinitionIndex = 11756;
+	inline static constexpr unsigned int IdleLiveSubNodeRow_TypeDefinitionIndex = 12119;
 
 	class IdleLiveSubNodeRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 StageID; // 0x10
-		::System::UInt32 SubNodeID; // 0x14
+		::System::UInt32 RewardID; // 0x10
+		::System::UInt32 StageID; // 0x14
 		::System::UInt32 EquipOrbDrop; // 0x18
-		::System::UInt32 RewardID; // 0x1C
+		::System::UInt32 SubNodeID; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVESUBNODEROW_CTOR_OFFSET))(this);

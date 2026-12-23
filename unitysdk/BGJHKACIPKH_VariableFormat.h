@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BGJHKACIPKH_VariableFormat_TypeDefinitionIndex = 67038;
+inline static constexpr unsigned int BGJHKACIPKH_VariableFormat_TypeDefinitionIndex = 68230;
 
 	enum class BGJHKACIPKH_VariableFormat : ::System::Int32
 	{

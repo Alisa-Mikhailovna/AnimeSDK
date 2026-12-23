@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_TCP_PortType_TypeDefinitionIndex = 41462;
+	inline static constexpr unsigned int HAPI_TCP_PortType_TypeDefinitionIndex = 42120;
 
 	enum class HAPI_TCP_PortType : ::System::Int32
 	{

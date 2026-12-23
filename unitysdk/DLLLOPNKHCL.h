@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int DLLLOPNKHCL_TypeDefinitionIndex = 77791;
+inline static constexpr unsigned int DLLLOPNKHCL_TypeDefinitionIndex = 79035;
 
 	class DLLLOPNKHCL : public ::System::Object
 	{

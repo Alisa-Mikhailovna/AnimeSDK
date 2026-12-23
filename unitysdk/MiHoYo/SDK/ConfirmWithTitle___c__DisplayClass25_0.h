@@ -5,22 +5,22 @@ namespace MiHoYo::SDK { class ConfirmWithTitle; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_CONFIRMWITHTITLE___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDEA5C0)
-#define MIHOYO_SDK_CONFIRMWITHTITLE___C__DISPLAYCLASS25_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1CDEA720)
+#define MIHOYO_SDK_CONFIRMWITHTITLE___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC09310)
+#define MIHOYO_SDK_CONFIRMWITHTITLE___C__DISPLAYCLASS25_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1DC09470)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfirmWithTitle___c__DisplayClass25_0_TypeDefinitionIndex = 8012;
+	inline static constexpr unsigned int ConfirmWithTitle___c__DisplayClass25_0_TypeDefinitionIndex = 8055;
 
 	class ConfirmWithTitle___c__DisplayClass25_0 : public ::System::Object
 	{
 	public:
-		::System::Action* confirmCallback; // 0x10
+		::System::String* titleText; // 0x10
 		::System::String* cancelButtonText; // 0x18
-		::System::String* titleText; // 0x20
-		::System::String* contentText; // 0x28
-		::System::Action* cancelCallback; // 0x30
-		::System::String* confirmButtonText; // 0x38
+		::System::Action* cancelCallback; // 0x20
+		::System::String* confirmButtonText; // 0x28
+		::System::String* contentText; // 0x30
+		::System::Action* confirmCallback; // 0x38
 		::System::Boolean bAutoHide; // 0x40
 		::System::Void _ctor()
 		{

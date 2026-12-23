@@ -4,11 +4,11 @@
 namespace Entitas { class IEntity; }
 namespace System::Collections::Generic { template <typename T> class ICollection_1; }
 
-#define ENTITAS_COLLECTIONEXTENSION_SINGLEENTITY_OFFSET UNITYSDK_OFFSET(0x1759C900)
+#define ENTITAS_COLLECTIONEXTENSION_SINGLEENTITY_OFFSET UNITYSDK_OFFSET(0x17E963A0)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int CollectionExtension_TypeDefinitionIndex = 10031;
+	inline static constexpr unsigned int CollectionExtension_TypeDefinitionIndex = 10160;
 
 	class CollectionExtension : public ::System::Object
 	{

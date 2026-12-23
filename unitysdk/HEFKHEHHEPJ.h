@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSPChangeTag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HEFKHEHHEPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16B92D60)
-#define HEFKHEHHEPJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16B92D90)
+#define HEFKHEHHEPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x177017E0)
+#define HEFKHEHHEPJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17701810)
 
-inline static constexpr unsigned int HEFKHEHHEPJ_TypeDefinitionIndex = 56058;
+inline static constexpr unsigned int HEFKHEHHEPJ_TypeDefinitionIndex = 57187;
 
 	class HEFKHEHHEPJ
 	{

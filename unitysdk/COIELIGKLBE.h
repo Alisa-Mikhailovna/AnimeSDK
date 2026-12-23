@@ -6,18 +6,18 @@ namespace RPG::GameCore { class TargetSortByPredicate; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define COIELIGKLBE_COMPARE_OFFSET UNITYSDK_OFFSET(0xE6046C0)
-#define COIELIGKLBE_CTOR_OFFSET UNITYSDK_OFFSET(0xE6046A0)
-#define COIELIGKLBE_JIGJDOFEJMI_OFFSET UNITYSDK_OFFSET(0xE604CE0)
-#define COIELIGKLBE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xE604A20)
+#define COIELIGKLBE_COMPARE_OFFSET UNITYSDK_OFFSET(0xF00F070)
+#define COIELIGKLBE_CTOR_OFFSET UNITYSDK_OFFSET(0xF00F050)
+#define COIELIGKLBE_JIGJDOFEJMI_OFFSET UNITYSDK_OFFSET(0xF00F690)
+#define COIELIGKLBE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xF00F3D0)
 
-inline static constexpr unsigned int COIELIGKLBE_TypeDefinitionIndex = 60441;
+inline static constexpr unsigned int COIELIGKLBE_TypeDefinitionIndex = 61577;
 
 	class COIELIGKLBE
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::GELIALJDFBL* LLHKOFLJFCH; // 0x20
+		::GELIALJDFBL* LLHKOFLJFCH; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TargetSortByPredicate* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TargetSortByPredicate*))((::PBYTE)hIl2Cpp + COIELIGKLBE_CTOR_OFFSET))(this, a1);

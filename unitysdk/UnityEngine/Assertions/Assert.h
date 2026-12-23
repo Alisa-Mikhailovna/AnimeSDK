@@ -4,21 +4,21 @@
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define UNITYENGINE_ASSERTIONS_ASSERT_AREEQUAL_2_OFFSET UNITYSDK_OFFSET(0x20682C40)
-#define UNITYENGINE_ASSERTIONS_ASSERT_AREEQUAL_3_OFFSET UNITYSDK_OFFSET(0x20682EF0)
-#define UNITYENGINE_ASSERTIONS_ASSERT_CCTOR_OFFSET UNITYSDK_OFFSET(0x20682FB0)
-#define UNITYENGINE_ASSERTIONS_ASSERT_FAIL_OFFSET UNITYSDK_OFFSET(0x20682A80)
+#define UNITYENGINE_ASSERTIONS_ASSERT_AREEQUAL_2_OFFSET UNITYSDK_OFFSET(0x2157A9C0)
+#define UNITYENGINE_ASSERTIONS_ASSERT_AREEQUAL_3_OFFSET UNITYSDK_OFFSET(0x2157AC70)
+#define UNITYENGINE_ASSERTIONS_ASSERT_CCTOR_OFFSET UNITYSDK_OFFSET(0x2157AD30)
+#define UNITYENGINE_ASSERTIONS_ASSERT_FAIL_OFFSET UNITYSDK_OFFSET(0x2157A800)
 
 namespace UnityEngine::Assertions
 {
-	inline static constexpr unsigned int Assert_TypeDefinitionIndex = 4959;
+	inline static constexpr unsigned int Assert_TypeDefinitionIndex = 4971;
 
 	class Assert : public ::System::Object
 	{
 	public:
 		static ::System::Boolean* StaticGet_raiseExceptions()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("UnityEngine.Assertions", "Assert")->GetStaticField(0x11F0);
+			return (::System::Boolean*)UnitySDK::FromName("UnityEngine.Assertions", "Assert")->GetStaticField(0x13A90);
 		}
 
 		static ::System::Void _cctor()

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PingPongAddPointConfig; }
 
-#define RPG_GAMECORE_PINGPONGADDPOINTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2E060)
-#define RPG_GAMECORE_PINGPONGADDPOINTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2DED0)
+#define RPG_GAMECORE_PINGPONGADDPOINTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D8640)
+#define RPG_GAMECORE_PINGPONGADDPOINTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D84B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongAddPointConfig_TypeDefinitionIndex = 17144;
+	inline static constexpr unsigned int PingPongAddPointConfig_TypeDefinitionIndex = 17759;
 
 	class PingPongAddPointConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_MODULEMANAGER_ONEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BBEC0)
+#define RPG_CLIENT_MODULEMANAGER_ONEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0xEB6EC90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ModuleManager_OneRequest_TypeDefinitionIndex = 68147;
+	inline static constexpr unsigned int ModuleManager_OneRequest_TypeDefinitionIndex = 69339;
 
 	class ModuleManager_OneRequest : public ::System::Object
 	{

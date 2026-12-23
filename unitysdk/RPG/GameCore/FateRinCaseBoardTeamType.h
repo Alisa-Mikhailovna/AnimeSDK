@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinCaseBoardTeamType_TypeDefinitionIndex = 10556;
+	inline static constexpr unsigned int FateRinCaseBoardTeamType_TypeDefinitionIndex = 10847;
 
 	enum class FateRinCaseBoardTeamType : ::System::Int32
 	{

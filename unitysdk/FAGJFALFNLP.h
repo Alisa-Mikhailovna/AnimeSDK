@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FAGJFALFNLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1658E7B0)
-#define FAGJFALFNLP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1658E650)
+#define FAGJFALFNLP_CTOR_OFFSET UNITYSDK_OFFSET(0x17068550)
+#define FAGJFALFNLP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170683F0)
 
-inline static constexpr unsigned int FAGJFALFNLP_TypeDefinitionIndex = 70546;
+inline static constexpr unsigned int FAGJFALFNLP_TypeDefinitionIndex = 71748;
 
 	class FAGJFALFNLP
 	{

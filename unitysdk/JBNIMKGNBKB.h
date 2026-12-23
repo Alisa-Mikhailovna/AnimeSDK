@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define JBNIMKGNBKB_CTOR_OFFSET UNITYSDK_OFFSET(0xB8AF330)
+#define JBNIMKGNBKB_CTOR_OFFSET UNITYSDK_OFFSET(0xBF8BA30)
 
-inline static constexpr unsigned int JBNIMKGNBKB_TypeDefinitionIndex = 53376;
+inline static constexpr unsigned int JBNIMKGNBKB_TypeDefinitionIndex = 54489;
 
 	class JBNIMKGNBKB : public ::System::Object
 	{

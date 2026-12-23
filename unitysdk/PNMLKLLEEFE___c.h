@@ -4,18 +4,18 @@
 class PNMLKLLEEFE;
 namespace System { class Object; }
 
-#define PNMLKLLEEFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F270470)
-#define PNMLKLLEEFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2704A0)
-#define PNMLKLLEEFE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F2704B0)
+#define PNMLKLLEEFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20139390)
+#define PNMLKLLEEFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201393C0)
+#define PNMLKLLEEFE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x201393D0)
 
-inline static constexpr unsigned int PNMLKLLEEFE___c_TypeDefinitionIndex = 35538;
+inline static constexpr unsigned int PNMLKLLEEFE___c_TypeDefinitionIndex = 36296;
 
 	class PNMLKLLEEFE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43740);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27680);
 		}
 
 		static ::System::Void _cctor()

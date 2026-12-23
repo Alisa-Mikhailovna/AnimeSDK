@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class ONBINEIJCEG;
 
-#define IBFOLDJOINN_CTOR_OFFSET UNITYSDK_OFFSET(0x16DDBFD0)
+#define IBFOLDJOINN_CTOR_OFFSET UNITYSDK_OFFSET(0x1791FBA0)
 
-inline static constexpr unsigned int IBFOLDJOINN_TypeDefinitionIndex = 55486;
+inline static constexpr unsigned int IBFOLDJOINN_TypeDefinitionIndex = 56615;
 
 	class IBFOLDJOINN : public ::System::Object
 	{

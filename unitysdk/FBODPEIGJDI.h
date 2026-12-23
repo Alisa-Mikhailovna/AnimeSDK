@@ -5,17 +5,17 @@ namespace RPG::GameCore { class TargetMapAllTeamMemberFromFirstEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FBODPEIGJDI_CTOR_OFFSET UNITYSDK_OFFSET(0x165C3760)
-#define FBODPEIGJDI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x165C3780)
+#define FBODPEIGJDI_CTOR_OFFSET UNITYSDK_OFFSET(0x170E1140)
+#define FBODPEIGJDI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x170E1160)
 
-inline static constexpr unsigned int FBODPEIGJDI_TypeDefinitionIndex = 60516;
+inline static constexpr unsigned int FBODPEIGJDI_TypeDefinitionIndex = 61652;
 
 	class FBODPEIGJDI
 	{
 	public:
 		static ::System::Boolean* StaticGet_NKNKCFCLHGE()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "FBODPEIGJDI")->GetStaticField(0xEB90);
+			return (::System::Boolean*)UnitySDK::FromName("", "FBODPEIGJDI")->GetStaticField(0x7AD0);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TargetMapAllTeamMemberFromFirstEntity* a1)

@@ -4,18 +4,18 @@
 class NALOLCLOBMG;
 namespace System { class Object; }
 
-#define NALOLCLOBMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE02710)
-#define NALOLCLOBMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE02750)
-#define NALOLCLOBMG___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FE02760)
+#define NALOLCLOBMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CE92F0)
+#define NALOLCLOBMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CE9330)
+#define NALOLCLOBMG___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20CE9340)
 
-inline static constexpr unsigned int NALOLCLOBMG___c_TypeDefinitionIndex = 28538;
+inline static constexpr unsigned int NALOLCLOBMG___c_TypeDefinitionIndex = 29298;
 
 	class NALOLCLOBMG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67060);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44390);
 		}
 
 		static ::System::Void _cctor()

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define SRDEBUGGER_CUSTOMOPTIONSATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE6330)
+#define SRDEBUGGER_CUSTOMOPTIONSATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE18B0)
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int CustomOptionsAttribute_TypeDefinitionIndex = 38893;
+	inline static constexpr unsigned int CustomOptionsAttribute_TypeDefinitionIndex = 39552;
 
 	class CustomOptionsAttribute : public ::System::Attribute
 	{

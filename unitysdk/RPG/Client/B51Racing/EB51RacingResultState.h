@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int EB51RacingResultState_TypeDefinitionIndex = 84465;
+	inline static constexpr unsigned int EB51RacingResultState_TypeDefinitionIndex = 87137;
 
 	enum class EB51RacingResultState : ::System::Int32
 	{

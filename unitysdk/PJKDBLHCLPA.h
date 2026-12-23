@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsElfRestaurantHasFarmer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PJKDBLHCLPA_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC1860)
-#define PJKDBLHCLPA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBC18A0)
+#define PJKDBLHCLPA_CTOR_OFFSET UNITYSDK_OFFSET(0xD3DEF30)
+#define PJKDBLHCLPA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD3DEF70)
 
-inline static constexpr unsigned int PJKDBLHCLPA_TypeDefinitionIndex = 55818;
+inline static constexpr unsigned int PJKDBLHCLPA_TypeDefinitionIndex = 56947;
 
 	class PJKDBLHCLPA
 	{

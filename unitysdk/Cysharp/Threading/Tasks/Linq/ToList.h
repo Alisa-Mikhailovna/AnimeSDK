@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToList_TypeDefinitionIndex = 46713;
+	inline static constexpr unsigned int ToList_TypeDefinitionIndex = 47541;
 
 	class ToList : public ::System::Object
 	{

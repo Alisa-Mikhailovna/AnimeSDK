@@ -6,19 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StoryCharacterRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STORYCHARACTERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED38FF0)
-#define RPG_GAMECORE_STORYCHARACTERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED385E0)
+#define RPG_GAMECORE_STORYCHARACTERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC81B20)
+#define RPG_GAMECORE_STORYCHARACTERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC81110)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StoryCharacterRow_TypeDefinitionIndex = 15339;
+	inline static constexpr unsigned int StoryCharacterRow_TypeDefinitionIndex = 15709;
 
 	class StoryCharacterRow : public ::System::Object
 	{
 	public:
-		::System::String* JsonPath; // 0x10
-		::System::String* StoryCharacterID; // 0x18
-		::System::String* ConfigEntityPath; // 0x20
+		::System::String* StoryCharacterID; // 0x10
+		::System::String* ConfigEntityPath; // 0x18
+		::System::String* JsonPath; // 0x20
 		::System::UInt32 CharacterID; // 0x28
 		::RPG::GameCore::NPCSubType SubType; // 0x2C
 		::System::Void _ctor()

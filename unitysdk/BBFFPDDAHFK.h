@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PauseToastQueue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BBFFPDDAHFK_CTOR_OFFSET UNITYSDK_OFFSET(0x16D0B610)
-#define BBFFPDDAHFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D0B640)
+#define BBFFPDDAHFK_CTOR_OFFSET UNITYSDK_OFFSET(0x17968EF0)
+#define BBFFPDDAHFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17968F20)
 
-inline static constexpr unsigned int BBFFPDDAHFK_TypeDefinitionIndex = 54221;
+inline static constexpr unsigned int BBFFPDDAHFK_TypeDefinitionIndex = 55350;
 
 	class BBFFPDDAHFK
 	{

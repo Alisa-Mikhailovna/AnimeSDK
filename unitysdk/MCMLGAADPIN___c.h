@@ -5,23 +5,23 @@ class KHKLHFALPEB;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MCMLGAADPIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC135B80)
-#define MCMLGAADPIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC135BC0)
-#define MCMLGAADPIN___C___ENSURECACHE_B__4_0_OFFSET UNITYSDK_OFFSET(0xC135BD0)
+#define MCMLGAADPIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8B65E0)
+#define MCMLGAADPIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B6620)
+#define MCMLGAADPIN___C___ENSURECACHE_B__4_0_OFFSET UNITYSDK_OFFSET(0xC8B6630)
 
-inline static constexpr unsigned int MCMLGAADPIN___c_TypeDefinitionIndex = 77159;
+inline static constexpr unsigned int MCMLGAADPIN___c_TypeDefinitionIndex = 78403;
 
 	class MCMLGAADPIN___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::KHKLHFALPEB*>** StaticGet___9__4_0()
-		{
-			return (::System::Comparison_1<::KHKLHFALPEB*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71260);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71268);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77A80);
+		}
+
+		static ::System::Comparison_1<::KHKLHFALPEB*>** StaticGet___9__4_0()
+		{
+			return (::System::Comparison_1<::KHKLHFALPEB*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77A88);
 		}
 
 		static ::System::Void _cctor()

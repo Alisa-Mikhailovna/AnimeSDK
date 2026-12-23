@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByBattleTargetID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MHOBCPOJDOD_CTOR_OFFSET UNITYSDK_OFFSET(0xC1FCE00)
-#define MHOBCPOJDOD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1FCEE0)
+#define MHOBCPOJDOD_CTOR_OFFSET UNITYSDK_OFFSET(0xC986D50)
+#define MHOBCPOJDOD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC986E30)
 
-inline static constexpr unsigned int MHOBCPOJDOD_TypeDefinitionIndex = 59802;
+inline static constexpr unsigned int MHOBCPOJDOD_TypeDefinitionIndex = 60936;
 
 	class MHOBCPOJDOD
 	{

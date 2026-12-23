@@ -3,11 +3,11 @@
 #include "unitysdk/Entitas/EntitasException.h"
 namespace System { class String; }
 
-#define ENTITAS_ENTITYISNOTENABLEDEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759F120)
+#define ENTITAS_ENTITYISNOTENABLEDEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E98BC0)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int EntityIsNotEnabledException_TypeDefinitionIndex = 10017;
+	inline static constexpr unsigned int EntityIsNotEnabledException_TypeDefinitionIndex = 10146;
 
 	class EntityIsNotEnabledException : public ::Entitas::EntitasException
 	{

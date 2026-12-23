@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByBattleHasCertainResult; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHKGIMNGEBE_CTOR_OFFSET UNITYSDK_OFFSET(0x16C1DCF0)
-#define HHKGIMNGEBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C1DD20)
+#define HHKGIMNGEBE_CTOR_OFFSET UNITYSDK_OFFSET(0x177917B0)
+#define HHKGIMNGEBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x177917E0)
 
-inline static constexpr unsigned int HHKGIMNGEBE_TypeDefinitionIndex = 55867;
+inline static constexpr unsigned int HHKGIMNGEBE_TypeDefinitionIndex = 56996;
 
 	class HHKGIMNGEBE
 	{

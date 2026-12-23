@@ -3,10 +3,10 @@
 class NOCPNPNNLOM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LJBKGDJHKHC_CTOR_OFFSET UNITYSDK_OFFSET(0xBF7BE40)
-#define LJBKGDJHKHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF7BE70)
+#define LJBKGDJHKHC_CTOR_OFFSET UNITYSDK_OFFSET(0xC6DC630)
+#define LJBKGDJHKHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6DC660)
 
-inline static constexpr unsigned int LJBKGDJHKHC_TypeDefinitionIndex = 54500;
+inline static constexpr unsigned int LJBKGDJHKHC_TypeDefinitionIndex = 55629;
 
 	class LJBKGDJHKHC
 	{

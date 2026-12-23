@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/Match3/MatchThreeGameMode.h"
 #include "unitysdk/System/Object.h"
 
-#define PAGMKBHNEEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB66B20)
+#define PAGMKBHNEEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C20C0)
 
-inline static constexpr unsigned int PAGMKBHNEEO_TypeDefinitionIndex = 43214;
+inline static constexpr unsigned int PAGMKBHNEEO_TypeDefinitionIndex = 43862;
 
 	class PAGMKBHNEEO : public ::System::Object
 	{

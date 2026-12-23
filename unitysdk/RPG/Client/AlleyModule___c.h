@@ -8,43 +8,43 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ALLEYMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCFCF170)
-#define RPG_CLIENT_ALLEYMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCFCF1A0)
-#define RPG_CLIENT_ALLEYMODULE___C___INITEVENTINFO_B__31_0_OFFSET UNITYSDK_OFFSET(0xCFCF1C0)
-#define RPG_CLIENT_ALLEYMODULE___C___INITRENOWNINFO_B__30_0_OFFSET UNITYSDK_OFFSET(0xCFCF1B0)
-#define RPG_CLIENT_ALLEYMODULE___C___ONALLEYEVENTCHANGENOTIFY_B__152_0_OFFSET UNITYSDK_OFFSET(0xCFCF200)
-#define RPG_CLIENT_ALLEYMODULE___C___TRYGENERATEALLEYMAPGRIDDATA_B__308_0_OFFSET UNITYSDK_OFFSET(0xCFCF210)
+#define RPG_CLIENT_ALLEYMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD8BF650)
+#define RPG_CLIENT_ALLEYMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD8BF680)
+#define RPG_CLIENT_ALLEYMODULE___C___INITEVENTINFO_B__31_0_OFFSET UNITYSDK_OFFSET(0xD8BF6A0)
+#define RPG_CLIENT_ALLEYMODULE___C___INITRENOWNINFO_B__30_0_OFFSET UNITYSDK_OFFSET(0xD8BF690)
+#define RPG_CLIENT_ALLEYMODULE___C___ONALLEYEVENTCHANGENOTIFY_B__152_0_OFFSET UNITYSDK_OFFSET(0xD8BF6E0)
+#define RPG_CLIENT_ALLEYMODULE___C___TRYGENERATEALLEYMAPGRIDDATA_B__308_0_OFFSET UNITYSDK_OFFSET(0xD8BF6F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AlleyModule___c_TypeDefinitionIndex = 63660;
+	inline static constexpr unsigned int AlleyModule___c_TypeDefinitionIndex = 64837;
 
 	class AlleyModule___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::AlleyGridItemData*>** StaticGet___9__308_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::AlleyGridItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x48320);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::AlleyEventInfo>** StaticGet___9__31_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::AlleyEventInfo>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x48328);
+			return (::System::Comparison_1<::RPG::Client::AlleyGridItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A2E0);
 		}
 
 		static ::System::Action** StaticGet___9__152_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x48330);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x48338);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A2E8);
 		}
 
 		static ::System::Func_2<::System::Int32, ::System::Boolean>** StaticGet___9__30_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x48340);
+			return (::System::Func_2<::System::Int32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A2F0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A2F8);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::AlleyEventInfo>** StaticGet___9__31_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::AlleyEventInfo>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A300);
 		}
 
 		static ::System::Void _cctor()

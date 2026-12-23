@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillType_TypeDefinitionIndex = 18336;
+	inline static constexpr unsigned int SkillType_TypeDefinitionIndex = 18956;
 
 	enum class SkillType : ::System::Int32
 	{

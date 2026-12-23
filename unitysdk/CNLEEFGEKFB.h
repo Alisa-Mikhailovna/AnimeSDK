@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/MVector3.h"
 
-#define CNLEEFGEKFB_CTOR_OFFSET UNITYSDK_OFFSET(0x3E78DC0)
-#define CNLEEFGEKFB_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x3E78DE0)
+#define CNLEEFGEKFB_CTOR_OFFSET UNITYSDK_OFFSET(0x3EC6B40)
+#define CNLEEFGEKFB_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x3EC6B60)
 
-inline static constexpr unsigned int CNLEEFGEKFB_TypeDefinitionIndex = 38202;
+inline static constexpr unsigned int CNLEEFGEKFB_TypeDefinitionIndex = 38862;
 
 	struct alignas(4) CNLEEFGEKFB
 	{

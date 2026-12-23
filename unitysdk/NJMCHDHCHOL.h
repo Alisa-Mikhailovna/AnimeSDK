@@ -8,22 +8,23 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace UnityEngine { class Transform; }
 
-#define NJMCHDHCHOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC4FEB30)
-#define NJMCHDHCHOL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC4FEBB0)
-#define NJMCHDHCHOL_DOONENTER_OFFSET UNITYSDK_OFFSET(0xC4FEC10)
-#define NJMCHDHCHOL_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xC4FEE90)
-#define NJMCHDHCHOL_KHILLALHDJC_OFFSET UNITYSDK_OFFSET(0xC4FED00)
+#define NJMCHDHCHOL_CTOR_OFFSET UNITYSDK_OFFSET(0xCCACB40)
+#define NJMCHDHCHOL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCCACBC0)
+#define NJMCHDHCHOL_DOONENTER_OFFSET UNITYSDK_OFFSET(0xCCACC20)
+#define NJMCHDHCHOL_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xCCACEA0)
+#define NJMCHDHCHOL_KHILLALHDJC_OFFSET UNITYSDK_OFFSET(0xCCACD10)
 
-inline static constexpr unsigned int NJMCHDHCHOL_TypeDefinitionIndex = 58726;
+inline static constexpr unsigned int NJMCHDHCHOL_TypeDefinitionIndex = 59857;
 
 	class NJMCHDHCHOL : public ::EDLDHDMLJDH
 	{
 	public:
-		::UnityEngine::Transform* MMIPMDKKPNN; // 0xA0
-		::UnityEngine::Transform* MELOKNOIJPA; // 0xA8
-		::System::Action_2<::System::Int32, ::RPG::GameCore::AirlockEvent>* ILEMLGEGLCC; // 0xB0
-		::System::Int32 KKPGNHCACEB; // 0xB8
-		::System::Boolean IBMOGFCHNBN; // 0xBC
+		::UnityEngine::Transform* MELOKNOIJPA; // 0xA0
+		::System::Action_2<::System::Int32, ::RPG::GameCore::AirlockEvent>* ILEMLGEGLCC; // 0xA8
+		::UnityEngine::Transform* MMIPMDKKPNN; // 0xB0
+		::System::Boolean IBMOGFCHNBN; // 0xB8
+		::System::Byte _padding0[0x3];
+		::System::Int32 KKPGNHCACEB; // 0xBC
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::System::Int32 a2, ::UnityEngine::Transform* a3, ::UnityEngine::Transform* a4, ::System::Action_2<::System::Int32, ::RPG::GameCore::AirlockEvent>* a5)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::GameEntity*, ::System::Int32, ::UnityEngine::Transform*, ::UnityEngine::Transform*, ::System::Action_2<::System::Int32, ::RPG::GameCore::AirlockEvent>*))((::PBYTE)hIl2Cpp + NJMCHDHCHOL_CTOR_OFFSET))(this, a1, a2, a3, a4, a5);

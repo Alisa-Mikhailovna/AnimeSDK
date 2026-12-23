@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightCampSeasonConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTCAMPSEASONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E932540)
-#define RPG_GAMECORE_GRIDFIGHTCAMPSEASONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9323C0)
+#define RPG_GAMECORE_GRIDFIGHTCAMPSEASONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C2750)
+#define RPG_GAMECORE_GRIDFIGHTCAMPSEASONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C25D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightCampSeasonConfigRow_TypeDefinitionIndex = 13749;
+	inline static constexpr unsigned int GridFightCampSeasonConfigRow_TypeDefinitionIndex = 14115;
 
 	class GridFightCampSeasonConfigRow : public ::System::Object
 	{

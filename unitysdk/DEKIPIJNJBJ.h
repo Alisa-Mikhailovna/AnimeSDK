@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DEKIPIJNJBJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF1790C0)
+#define DEKIPIJNJBJ_CTOR_OFFSET UNITYSDK_OFFSET(0xFE045E0)
 
-inline static constexpr unsigned int DEKIPIJNJBJ_TypeDefinitionIndex = 73177;
+inline static constexpr unsigned int DEKIPIJNJBJ_TypeDefinitionIndex = 74388;
 
 	class DEKIPIJNJBJ : public ::System::Object
 	{

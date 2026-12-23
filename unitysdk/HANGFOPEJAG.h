@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HANGFOPEJAG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E05C1C0)
-#define HANGFOPEJAG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E05C790)
-#define HANGFOPEJAG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E05C330)
-#define HANGFOPEJAG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E05BC30)
-#define HANGFOPEJAG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E05BEC0)
-#define HANGFOPEJAG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E05C3D0)
-#define HANGFOPEJAG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E05C420)
-#define HANGFOPEJAG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E05C200)
-#define HANGFOPEJAG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E05BE60)
-#define HANGFOPEJAG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E05C030)
-#define HANGFOPEJAG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E05C290)
-#define HANGFOPEJAG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E05BBB0)
+#define HANGFOPEJAG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EEDF4A0)
+#define HANGFOPEJAG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EEDFA70)
+#define HANGFOPEJAG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EEDF610)
+#define HANGFOPEJAG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EEDEF10)
+#define HANGFOPEJAG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EEDF1A0)
+#define HANGFOPEJAG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EEDF6B0)
+#define HANGFOPEJAG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EEDF700)
+#define HANGFOPEJAG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EEDF4E0)
+#define HANGFOPEJAG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EEDF140)
+#define HANGFOPEJAG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EEDF310)
+#define HANGFOPEJAG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EEDF570)
+#define HANGFOPEJAG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EEDEE90)
 
-inline static constexpr unsigned int HANGFOPEJAG_TypeDefinitionIndex = 11705;
+inline static constexpr unsigned int HANGFOPEJAG_TypeDefinitionIndex = 12068;
 
 	class HANGFOPEJAG : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x12DD0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x5770);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityHipplenSentenceRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityHipplenSentenceRow*>**)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x12DD8);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityHipplenSentenceRow*>**)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x5778);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x12DE0);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x3D00);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x5780);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x3D01);
+			return (::System::Boolean*)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x35F0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "HANGFOPEJAG")->GetStaticField(0x35F1);
 		}
 
 		static ::System::Void _cctor()

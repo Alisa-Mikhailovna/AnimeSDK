@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TalkSentenceImageRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TALKSENTENCEIMAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE073F0)
-#define RPG_GAMECORE_TALKSENTENCEIMAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE069C0)
+#define RPG_GAMECORE_TALKSENTENCEIMAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCB1150)
+#define RPG_GAMECORE_TALKSENTENCEIMAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCB0720)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TalkSentenceImageRow_TypeDefinitionIndex = 15378;
+	inline static constexpr unsigned int TalkSentenceImageRow_TypeDefinitionIndex = 15748;
 
 	class TalkSentenceImageRow : public ::System::Object
 	{
 	public:
-		::System::String* Speaker; // 0x10
+		::System::String* Comment; // 0x10
 		::System::String* ImagePath; // 0x18
-		::System::String* Comment; // 0x20
+		::System::String* Speaker; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TALKSENTENCEIMAGEROW_CTOR_OFFSET))(this);

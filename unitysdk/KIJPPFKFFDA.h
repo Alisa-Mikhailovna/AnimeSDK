@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class GJEAIHHLECO;
 
-#define KIJPPFKFFDA_CTOR_OFFSET UNITYSDK_OFFSET(0xBCC8B20)
-#define KIJPPFKFFDA_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xBCC8A90)
+#define KIJPPFKFFDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC3BEA90)
+#define KIJPPFKFFDA_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xC3BEA00)
 
-inline static constexpr unsigned int KIJPPFKFFDA_TypeDefinitionIndex = 84694;
+inline static constexpr unsigned int KIJPPFKFFDA_TypeDefinitionIndex = 87366;
 
 	class KIJPPFKFFDA : public ::System::Object
 	{

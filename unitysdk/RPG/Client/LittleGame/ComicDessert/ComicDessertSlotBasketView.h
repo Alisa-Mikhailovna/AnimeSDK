@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/ComicDessertDeviceView.h"
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTSLOTBASKETVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDE90540)
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTSLOTBASKETVIEW_SETSLOTVISIBLE_OFFSET UNITYSDK_OFFSET(0xDE90300)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTSLOTBASKETVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE849FF0)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTSLOTBASKETVIEW_SETSLOTVISIBLE_OFFSET UNITYSDK_OFFSET(0xE849DB0)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertSlotBasketView_TypeDefinitionIndex = 80100;
+	inline static constexpr unsigned int ComicDessertSlotBasketView_TypeDefinitionIndex = 81681;
 
 	class ComicDessertSlotBasketView : public ::RPG::Client::LittleGame::ComicDessert::ComicDessertDeviceView
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierBehaviorFlag_TypeDefinitionIndex = 10417;
+	inline static constexpr unsigned int ModifierBehaviorFlag_TypeDefinitionIndex = 10708;
 
 	enum class ModifierBehaviorFlag : ::System::Int32
 	{
@@ -146,6 +146,7 @@ namespace RPG::GameCore
 		STAT_ForceActionable = 142,
 		STAT_AITargetKeepActionDelay = 143,
 		STAT_MonsterChangePhase = 144,
+		STAT_ForceDisableAction = 151,
 		CustomEvent_InfiniteRefresh = 1000,
 		CustomEvent_MonsterChangePhaseTrigger = 1001,
 		CustomEvent_BattleScoreChange = 1002,

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class ToggleScoreCounterShow; }
 
-#define NOJPFKPHAHC_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DF210)
-#define NOJPFKPHAHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5DF240)
+#define NOJPFKPHAHC_CTOR_OFFSET UNITYSDK_OFFSET(0xCD9BC70)
+#define NOJPFKPHAHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD9BCA0)
 
-inline static constexpr unsigned int NOJPFKPHAHC_TypeDefinitionIndex = 48645;
+inline static constexpr unsigned int NOJPFKPHAHC_TypeDefinitionIndex = 49491;
 
 	class NOJPFKPHAHC
 	{

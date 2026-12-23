@@ -3,11 +3,11 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_JSEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x2090F080)
+#define ZENFULCRUM_EMBEDDEDBROWSER_JSEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x21805BB0)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int JSException_TypeDefinitionIndex = 40497;
+	inline static constexpr unsigned int JSException_TypeDefinitionIndex = 41156;
 
 	class JSException : public ::System::Exception
 	{

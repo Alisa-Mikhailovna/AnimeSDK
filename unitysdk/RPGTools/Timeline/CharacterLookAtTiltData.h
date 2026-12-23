@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERLOOKATTILTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A4670)
+#define RPGTOOLS_TIMELINE_CHARACTERLOOKATTILTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD78D30)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterLookAtTiltData_TypeDefinitionIndex = 49011;
+	inline static constexpr unsigned int CharacterLookAtTiltData_TypeDefinitionIndex = 49860;
 
 	class CharacterLookAtTiltData : public ::System::Object
 	{

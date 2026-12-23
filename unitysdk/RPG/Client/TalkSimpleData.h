@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class TalkSimpleData; }
 
-#define RPG_CLIENT_TALKSIMPLEDATA_CREATE_1_OFFSET UNITYSDK_OFFSET(0xEC56030)
-#define RPG_CLIENT_TALKSIMPLEDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xEC55F20)
-#define RPG_CLIENT_TALKSIMPLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEC56020)
+#define RPG_CLIENT_TALKSIMPLEDATA_CREATE_1_OFFSET UNITYSDK_OFFSET(0xF64DD20)
+#define RPG_CLIENT_TALKSIMPLEDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xF64DC10)
+#define RPG_CLIENT_TALKSIMPLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF64DD10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TalkSimpleData_TypeDefinitionIndex = 69989;
+	inline static constexpr unsigned int TalkSimpleData_TypeDefinitionIndex = 71191;
 
 	class TalkSimpleData : public ::System::Object
 	{
 	public:
-		::System::UInt32 VoiceID; // 0x10
-		::System::UInt32 TalkSentenceID; // 0x14
+		::System::UInt32 TalkSentenceID; // 0x10
+		::System::UInt32 VoiceID; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_TALKSIMPLEDATA_CTOR_OFFSET))(this);

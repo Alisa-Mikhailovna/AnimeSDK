@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PCRESOLUTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE4B3290)
+#define RPG_CLIENT_PCRESOLUTION_CTOR_OFFSET UNITYSDK_OFFSET(0xEE6A080)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PCResolution_TypeDefinitionIndex = 69871;
+	inline static constexpr unsigned int PCResolution_TypeDefinitionIndex = 71072;
 
 	class PCResolution : public ::System::Object
 	{

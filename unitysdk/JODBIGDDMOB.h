@@ -5,20 +5,20 @@ class EBMMGODFEEO;
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitTimeline; }
 
-#define JODBIGDDMOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBACAAD0)
-#define JODBIGDDMOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBACAAF0)
-#define JODBIGDDMOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBACAB30)
-#define JODBIGDDMOB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBACACF0)
-#define JODBIGDDMOB_TICK_OFFSET UNITYSDK_OFFSET(0xBACAD40)
+#define JODBIGDDMOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BBA20)
+#define JODBIGDDMOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1BBA40)
+#define JODBIGDDMOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1BBA80)
+#define JODBIGDDMOB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1BBC40)
+#define JODBIGDDMOB_TICK_OFFSET UNITYSDK_OFFSET(0xC1BBC90)
 
-inline static constexpr unsigned int JODBIGDDMOB_TypeDefinitionIndex = 57703;
+inline static constexpr unsigned int JODBIGDDMOB_TypeDefinitionIndex = 58834;
 
 	class JODBIGDDMOB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::WaitTimeline* OFKGLJOAMLD; // 0x18
-		::EBMMGODFEEO* BMHGECJDFGN; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::WaitTimeline* OFKGLJOAMLD; // 0x20
+		::EBMMGODFEEO* BMHGECJDFGN; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitTimeline* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WaitTimeline*))((::PBYTE)hIl2Cpp + JODBIGDDMOB_CTOR_OFFSET))(this, a1, a2);

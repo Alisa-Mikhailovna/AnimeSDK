@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnBasedAIDecisionResult_TypeDefinitionIndex = 58998;
+	inline static constexpr unsigned int TurnBasedAIDecisionResult_TypeDefinitionIndex = 60129;
 
 	enum class TurnBasedAIDecisionResult : ::System::Int32
 	{

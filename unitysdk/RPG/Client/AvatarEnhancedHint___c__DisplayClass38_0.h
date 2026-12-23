@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class AvatarSkillTreeRow; }
 
-#define RPG_CLIENT_AVATARENHANCEDHINT___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD033560)
-#define RPG_CLIENT_AVATARENHANCEDHINT___C__DISPLAYCLASS38_0__GETSKILLTREECHANGES_B__0_OFFSET UNITYSDK_OFFSET(0xD034A30)
+#define RPG_CLIENT_AVATARENHANCEDHINT___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD923D10)
+#define RPG_CLIENT_AVATARENHANCEDHINT___C__DISPLAYCLASS38_0__GETSKILLTREECHANGES_B__0_OFFSET UNITYSDK_OFFSET(0xD925100)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarEnhancedHint___c__DisplayClass38_0_TypeDefinitionIndex = 63904;
+	inline static constexpr unsigned int AvatarEnhancedHint___c__DisplayClass38_0_TypeDefinitionIndex = 65081;
 
 	class AvatarEnhancedHint___c__DisplayClass38_0 : public ::System::Object
 	{

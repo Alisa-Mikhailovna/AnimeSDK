@@ -5,23 +5,23 @@ namespace RPG::Client { class GpuParticleOccluder; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define HNHPHDLGHHB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D379F0)
-#define HNHPHDLGHHB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16D37A20)
-#define HNHPHDLGHHB___C__CALCULATEOBBAABBINTERSECTIONS_B__16_0_OFFSET UNITYSDK_OFFSET(0x16D37A30)
+#define HNHPHDLGHHB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17876870)
+#define HNHPHDLGHHB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x178768A0)
+#define HNHPHDLGHHB___C__CALCULATEOBBAABBINTERSECTIONS_B__16_0_OFFSET UNITYSDK_OFFSET(0x178768B0)
 
-inline static constexpr unsigned int HNHPHDLGHHB___c_TypeDefinitionIndex = 50393;
+inline static constexpr unsigned int HNHPHDLGHHB___c_TypeDefinitionIndex = 51250;
 
 	class HNHPHDLGHHB___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1CDA0);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::GpuParticleOccluder*>** StaticGet___9__16_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::GpuParticleOccluder*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1CDA8);
+			return (::System::Comparison_1<::RPG::Client::GpuParticleOccluder*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5510);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5518);
 		}
 
 		static ::System::Void _cctor()

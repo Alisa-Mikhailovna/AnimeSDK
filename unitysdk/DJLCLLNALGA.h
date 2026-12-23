@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class BJIACBNKCCJ;
 
-#define DJLCLLNALGA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEE420)
+#define DJLCLLNALGA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5E240)
 
-inline static constexpr unsigned int DJLCLLNALGA_TypeDefinitionIndex = 43910;
+inline static constexpr unsigned int DJLCLLNALGA_TypeDefinitionIndex = 44568;
 
 	class DJLCLLNALGA : public ::System::Object
 	{

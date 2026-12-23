@@ -5,11 +5,11 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightTemplateEquipTraitEffect; }
 namespace System { class String; }
 
-#define AJAPEEJGBNM_CLGMMGMMENL_OFFSET UNITYSDK_OFFSET(0x12D8F780)
-#define AJAPEEJGBNM_CTOR_OFFSET UNITYSDK_OFFSET(0x12D8FAB0)
-#define AJAPEEJGBNM_DNKJNPFDHBE_OFFSET UNITYSDK_OFFSET(0x12D8F870)
+#define AJAPEEJGBNM_CLGMMGMMENL_OFFSET UNITYSDK_OFFSET(0x12A46200)
+#define AJAPEEJGBNM_CTOR_OFFSET UNITYSDK_OFFSET(0x12A46530)
+#define AJAPEEJGBNM_DNKJNPFDHBE_OFFSET UNITYSDK_OFFSET(0x12A462F0)
 
-inline static constexpr unsigned int AJAPEEJGBNM_TypeDefinitionIndex = 66511;
+inline static constexpr unsigned int AJAPEEJGBNM_TypeDefinitionIndex = 67703;
 
 	class AJAPEEJGBNM : public ::System::Object
 	{

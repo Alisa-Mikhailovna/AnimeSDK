@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParticlePlaybackStatus_TypeDefinitionIndex = 72051;
+	inline static constexpr unsigned int ParticlePlaybackStatus_TypeDefinitionIndex = 73264;
 
 	enum class ParticlePlaybackStatus : ::System::Int32
 	{

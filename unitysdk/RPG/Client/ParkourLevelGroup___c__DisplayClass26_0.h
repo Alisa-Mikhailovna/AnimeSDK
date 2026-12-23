@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ParkourLevel; }
 
-#define RPG_CLIENT_PARKOURLEVELGROUP___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4DC330)
-#define RPG_CLIENT_PARKOURLEVELGROUP___C__DISPLAYCLASS26_0__CONTAINS_B__0_OFFSET UNITYSDK_OFFSET(0xE4DC510)
+#define RPG_CLIENT_PARKOURLEVELGROUP___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE930B0)
+#define RPG_CLIENT_PARKOURLEVELGROUP___C__DISPLAYCLASS26_0__CONTAINS_B__0_OFFSET UNITYSDK_OFFSET(0xEE93290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParkourLevelGroup___c__DisplayClass26_0_TypeDefinitionIndex = 63263;
+	inline static constexpr unsigned int ParkourLevelGroup___c__DisplayClass26_0_TypeDefinitionIndex = 64441;
 
 	class ParkourLevelGroup___c__DisplayClass26_0 : public ::System::Object
 	{

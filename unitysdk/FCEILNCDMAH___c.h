@@ -4,18 +4,18 @@
 class FCEILNCDMAH;
 namespace System { class Object; }
 
-#define FCEILNCDMAH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F62B530)
-#define FCEILNCDMAH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F62B560)
-#define FCEILNCDMAH___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F62B570)
+#define FCEILNCDMAH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204FAE10)
+#define FCEILNCDMAH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204FAE40)
+#define FCEILNCDMAH___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x204FAE50)
 
-inline static constexpr unsigned int FCEILNCDMAH___c_TypeDefinitionIndex = 30478;
+inline static constexpr unsigned int FCEILNCDMAH___c_TypeDefinitionIndex = 31236;
 
 	class FCEILNCDMAH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x583F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x479C0);
 		}
 
 		static ::System::Void _cctor()

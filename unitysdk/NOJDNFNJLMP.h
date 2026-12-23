@@ -5,16 +5,16 @@ class KMFDPCOPGGC;
 class OAAPOLANADH;
 namespace RPG::Client { class ActivitySwordTrainingExamData; }
 
-#define NOJDNFNJLMP_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DEF20)
+#define NOJDNFNJLMP_CTOR_OFFSET UNITYSDK_OFFSET(0xCD9B980)
 
-inline static constexpr unsigned int NOJDNFNJLMP_TypeDefinitionIndex = 63351;
+inline static constexpr unsigned int NOJDNFNJLMP_TypeDefinitionIndex = 64529;
 
 	class NOJDNFNJLMP : public ::System::Object
 	{
 	public:
-		::KMFDPCOPGGC* AHJAKPGEIKH; // 0x10
-		::OAAPOLANADH* PPBCGLJNFBL; // 0x18
-		::RPG::Client::ActivitySwordTrainingExamData* JLGMOEDGOEB; // 0x20
+		::RPG::Client::ActivitySwordTrainingExamData* JLGMOEDGOEB; // 0x10
+		::KMFDPCOPGGC* AHJAKPGEIKH; // 0x18
+		::OAAPOLANADH* PPBCGLJNFBL; // 0x20
 		::System::Boolean LAJOJDBILNI; // 0x28
 		::System::Void _ctor()
 		{

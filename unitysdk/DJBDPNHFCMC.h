@@ -5,18 +5,18 @@ class DJBDPNHFCMC;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TaskConfig; }
 
-#define DJBDPNHFCMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEF68B0)
-#define DJBDPNHFCMC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DEF68C0)
-#define DJBDPNHFCMC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEF6880)
+#define DJBDPNHFCMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED6FE30)
+#define DJBDPNHFCMC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED6FE40)
+#define DJBDPNHFCMC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED6FE00)
 
-inline static constexpr unsigned int DJBDPNHFCMC_TypeDefinitionIndex = 21937;
+inline static constexpr unsigned int DJBDPNHFCMC_TypeDefinitionIndex = 22584;
 
 	class DJBDPNHFCMC : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* PAHHNMLMNLN; // 0x18
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* OFCDELJJMNP; // 0x20
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* CMNGOEAKKEI; // 0x28
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* OFCDELJJMNP; // 0x18
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* CMNGOEAKKEI; // 0x20
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* PAHHNMLMNLN; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DJBDPNHFCMC_CTOR_OFFSET))(this);

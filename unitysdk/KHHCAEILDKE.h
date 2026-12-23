@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSwitchHandCatchItem; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KHHCAEILDKE_CTOR_OFFSET UNITYSDK_OFFSET(0xBC9E2E0)
-#define KHHCAEILDKE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBC9E310)
+#define KHHCAEILDKE_CTOR_OFFSET UNITYSDK_OFFSET(0xC390440)
+#define KHHCAEILDKE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC390470)
 
-inline static constexpr unsigned int KHHCAEILDKE_TypeDefinitionIndex = 54299;
+inline static constexpr unsigned int KHHCAEILDKE_TypeDefinitionIndex = 55428;
 
 	class KHHCAEILDKE
 	{

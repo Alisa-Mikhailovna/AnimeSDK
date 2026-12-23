@@ -5,16 +5,16 @@ class NEADDHNBPHB;
 namespace RPG::Client { class BattleUITeamBlockData; }
 namespace RPG::Client { class NullTeamBlockBattleBuffGroupViewData; }
 
-#define LGFFIJLEPGJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBF27410)
+#define LGFFIJLEPGJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC684A20)
 
-inline static constexpr unsigned int LGFFIJLEPGJ_TypeDefinitionIndex = 73508;
+inline static constexpr unsigned int LGFFIJLEPGJ_TypeDefinitionIndex = 74719;
 
 	class LGFFIJLEPGJ : public ::System::Object
 	{
 	public:
 		static ::RPG::Client::NullTeamBlockBattleBuffGroupViewData** StaticGet_KEBCHBEFDAE()
 		{
-			return (::RPG::Client::NullTeamBlockBattleBuffGroupViewData**)UnitySDK::FromName("", "LGFFIJLEPGJ")->GetStaticField(0x5D070);
+			return (::RPG::Client::NullTeamBlockBattleBuffGroupViewData**)UnitySDK::FromName("", "LGFFIJLEPGJ")->GetStaticField(0x64A10);
 		}
 
 		static ::NEADDHNBPHB* BPLPBPMEODA(::RPG::Client::BattleUITeamBlockData* a1)

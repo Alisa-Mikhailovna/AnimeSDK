@@ -6,29 +6,29 @@ namespace RPGTools::Timeline::Discussion { class SwitchAnchorData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define JABNLOAOIBH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB876240)
-#define JABNLOAOIBH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB876280)
-#define JABNLOAOIBH___C__GETCLIPANCHORINFO_B__12_0_OFFSET UNITYSDK_OFFSET(0xB876290)
-#define JABNLOAOIBH___C__GETCLIPANCHORINFO_B__12_1_OFFSET UNITYSDK_OFFSET(0xB8762B0)
+#define JABNLOAOIBH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF4A720)
+#define JABNLOAOIBH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBF4A760)
+#define JABNLOAOIBH___C__GETCLIPANCHORINFO_B__12_0_OFFSET UNITYSDK_OFFSET(0xBF4A770)
+#define JABNLOAOIBH___C__GETCLIPANCHORINFO_B__12_1_OFFSET UNITYSDK_OFFSET(0xBF4A790)
 
-inline static constexpr unsigned int JABNLOAOIBH___c_TypeDefinitionIndex = 49519;
+inline static constexpr unsigned int JABNLOAOIBH___c_TypeDefinitionIndex = 50380;
 
 	class JABNLOAOIBH___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPGTools::Timeline::Discussion::SwitchAnchorData*, ::System::Boolean>** StaticGet___9__12_0()
-		{
-			return (::System::Func_2<::RPGTools::Timeline::Discussion::SwitchAnchorData*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B940);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B948);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77DA0);
 		}
 
 		static ::System::Func_2<::RPGTools::Timeline::Discussion::RelativeTransform, ::System::Boolean>** StaticGet___9__12_1()
 		{
-			return (::System::Func_2<::RPGTools::Timeline::Discussion::RelativeTransform, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B950);
+			return (::System::Func_2<::RPGTools::Timeline::Discussion::RelativeTransform, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77DA8);
+		}
+
+		static ::System::Func_2<::RPGTools::Timeline::Discussion::SwitchAnchorData*, ::System::Boolean>** StaticGet___9__12_0()
+		{
+			return (::System::Func_2<::RPGTools::Timeline::Discussion::SwitchAnchorData*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77DB0);
 		}
 
 		static ::System::Void _cctor()

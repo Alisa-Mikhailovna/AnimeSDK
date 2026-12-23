@@ -6,47 +6,46 @@ class NINEMEMDNBK;
 namespace System { class Random; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define BBGMIOOFEOC_AAACJMLFNMM_OFFSET UNITYSDK_OFFSET(0x1D5BADC0)
-#define BBGMIOOFEOC_ABPFENDKAME_OFFSET UNITYSDK_OFFSET(0x1D5BB3B0)
-#define BBGMIOOFEOC_ADAJBOAFNNB_OFFSET UNITYSDK_OFFSET(0x1D5BAF30)
-#define BBGMIOOFEOC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5BBC70)
-#define BBGMIOOFEOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5BBC20)
-#define BBGMIOOFEOC_FGDKCJPMBEG_OFFSET UNITYSDK_OFFSET(0x1D5BB6A0)
-#define BBGMIOOFEOC_HCGIKFPKLOE_OFFSET UNITYSDK_OFFSET(0x1D5BADB0)
-#define BBGMIOOFEOC_LBNFHLPFFLD_OFFSET UNITYSDK_OFFSET(0x1D5BB980)
-#define BBGMIOOFEOC_OCNMECOOLON_OFFSET UNITYSDK_OFFSET(0x1D5BB5A0)
+#define BBGMIOOFEOC_AAACJMLFNMM_OFFSET UNITYSDK_OFFSET(0x1E3FDE40)
+#define BBGMIOOFEOC_ABPFENDKAME_OFFSET UNITYSDK_OFFSET(0x1E3FE430)
+#define BBGMIOOFEOC_ADAJBOAFNNB_OFFSET UNITYSDK_OFFSET(0x1E3FDFB0)
+#define BBGMIOOFEOC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3FECF0)
+#define BBGMIOOFEOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3FECA0)
+#define BBGMIOOFEOC_FGDKCJPMBEG_OFFSET UNITYSDK_OFFSET(0x1E3FE720)
+#define BBGMIOOFEOC_HCGIKFPKLOE_OFFSET UNITYSDK_OFFSET(0x1E3FDE30)
+#define BBGMIOOFEOC_LBNFHLPFFLD_OFFSET UNITYSDK_OFFSET(0x1E3FEA00)
+#define BBGMIOOFEOC_OCNMECOOLON_OFFSET UNITYSDK_OFFSET(0x1E3FE620)
 
-inline static constexpr unsigned int BBGMIOOFEOC_TypeDefinitionIndex = 42494;
+inline static constexpr unsigned int BBGMIOOFEOC_TypeDefinitionIndex = 43139;
 
 	class BBGMIOOFEOC : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* EMKFBDEACMI; // 0x10
-		::NINEMEMDNBK* DCOPELFHOLO; // 0x18
-		::System::Collections::Generic::IList_1<::System::UInt64>* GMIODKLGJHD; // 0x20
-		::System::UInt32 CMFNKDKKGGI; // 0x28
-		::System::Boolean BANLOOPBKLF; // 0x2C
-		::System::Boolean HKMGIBJNCFE; // 0x2D
-		::System::Byte _padding0[0x2];
-		::System::Double MDDJDEINLPM; // 0x30
+		::System::Collections::Generic::IList_1<::System::UInt64>* GMIODKLGJHD; // 0x10
+		::Il2CppArray<::System::UInt32>* EMKFBDEACMI; // 0x18
+		::NINEMEMDNBK* DCOPELFHOLO; // 0x20
+		::System::Double MDDJDEINLPM; // 0x28
+		::System::UInt32 CMFNKDKKGGI; // 0x30
+		::System::Boolean HKMGIBJNCFE; // 0x34
+		::System::Boolean BANLOOPBKLF; // 0x35
 		static ::System::Random** StaticGet_OLEEIPHBJKB()
 		{
-			return (::System::Random**)UnitySDK::FromName("", "BBGMIOOFEOC")->GetStaticField(0xC5A0);
-		}
-
-		static ::System::Boolean* StaticGet_FKDBKPHFEKF()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BBGMIOOFEOC")->GetStaticField(0x16E0);
-		}
-
-		static ::System::UInt32* StaticGet_MMIPPDHLFFC()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("", "BBGMIOOFEOC")->GetStaticField(0x16E4);
+			return (::System::Random**)UnitySDK::FromName("", "BBGMIOOFEOC")->GetStaticField(0x453A0);
 		}
 
 		static ::System::UInt32* StaticGet_PCJLEJGEGGD()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("", "BBGMIOOFEOC")->GetStaticField(0x16E8);
+			return (::System::UInt32*)UnitySDK::FromName("", "BBGMIOOFEOC")->GetStaticField(0xFF60);
+		}
+
+		static ::System::UInt32* StaticGet_MMIPPDHLFFC()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("", "BBGMIOOFEOC")->GetStaticField(0xFF64);
+		}
+
+		static ::System::Boolean* StaticGet_FKDBKPHFEKF()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "BBGMIOOFEOC")->GetStaticField(0xFF68);
 		}
 
 		// static const ::System::Object HAMBMFPEOOK; // 0x0

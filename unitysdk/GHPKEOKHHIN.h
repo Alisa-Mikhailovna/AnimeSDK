@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckAdvModifierCallBackBehaviorFlag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GHPKEOKHHIN_CTOR_OFFSET UNITYSDK_OFFSET(0x169685C0)
-#define GHPKEOKHHIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x169685F0)
+#define GHPKEOKHHIN_CTOR_OFFSET UNITYSDK_OFFSET(0x174BD1E0)
+#define GHPKEOKHHIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x174BD210)
 
-inline static constexpr unsigned int GHPKEOKHHIN_TypeDefinitionIndex = 55656;
+inline static constexpr unsigned int GHPKEOKHHIN_TypeDefinitionIndex = 56785;
 
 	class GHPKEOKHHIN
 	{

@@ -4,16 +4,16 @@
 class CDPCDCCGEJN;
 class HIAMBDKHMIJ;
 
-#define CDPCDCCGEJN___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD0E1CB0)
-#define CDPCDCCGEJN___C__DISPLAYCLASS4_0___ONITEMFAILEDBYTHREAD_B__0_OFFSET UNITYSDK_OFFSET(0xD0E2CB0)
+#define CDPCDCCGEJN___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAFF4D0)
+#define CDPCDCCGEJN___C__DISPLAYCLASS4_0___ONITEMFAILEDBYTHREAD_B__0_OFFSET UNITYSDK_OFFSET(0xDB004D0)
 
-inline static constexpr unsigned int CDPCDCCGEJN___c__DisplayClass4_0_TypeDefinitionIndex = 60853;
+inline static constexpr unsigned int CDPCDCCGEJN___c__DisplayClass4_0_TypeDefinitionIndex = 61990;
 
 	class CDPCDCCGEJN___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::CDPCDCCGEJN* __4__this; // 0x10
-		::HIAMBDKHMIJ* ax; // 0x18
+		::HIAMBDKHMIJ* ax; // 0x10
+		::CDPCDCCGEJN* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CDPCDCCGEJN___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);

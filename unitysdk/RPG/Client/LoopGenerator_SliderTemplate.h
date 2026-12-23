@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_LOOPGENERATOR_SLIDERTEMPLATE_GET_TARGETGO_OFFSET UNITYSDK_OFFSET(0x94D0)
-#define RPG_CLIENT_LOOPGENERATOR_SLIDERTEMPLATE_SET_TARGETGO_OFFSET UNITYSDK_OFFSET(0x94E0)
+#define RPG_CLIENT_LOOPGENERATOR_SLIDERTEMPLATE_GET_TARGETGO_OFFSET UNITYSDK_OFFSET(0x9AD0)
+#define RPG_CLIENT_LOOPGENERATOR_SLIDERTEMPLATE_SET_TARGETGO_OFFSET UNITYSDK_OFFSET(0x9AE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoopGenerator_SliderTemplate_TypeDefinitionIndex = 75084;
+	inline static constexpr unsigned int LoopGenerator_SliderTemplate_TypeDefinitionIndex = 76311;
 
 	struct alignas(8) LoopGenerator_SliderTemplate
 	{

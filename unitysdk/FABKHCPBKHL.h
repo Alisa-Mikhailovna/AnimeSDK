@@ -7,18 +7,18 @@ class HILBLEPGKKJ;
 namespace RPG::GameCore { class MarbleTaskConfig; }
 namespace System { class String; }
 
-#define FABKHCPBKHL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF9BD20)
-#define FABKHCPBKHL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF9BD30)
-#define FABKHCPBKHL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF9BCD0)
+#define FABKHCPBKHL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE18140)
+#define FABKHCPBKHL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE18150)
+#define FABKHCPBKHL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE180F0)
 
-inline static constexpr unsigned int FABKHCPBKHL_TypeDefinitionIndex = 17038;
+inline static constexpr unsigned int FABKHCPBKHL_TypeDefinitionIndex = 17653;
 
 	class FABKHCPBKHL : public ::RPG::GameCore::MarbleTaskConfig
 	{
 	public:
 		::System::String* KICLGMCEMNH; // 0x10
-		::Il2CppArray<::RPG::GameCore::MarbleTaskConfig*>* DLHHFOLGFLP; // 0x18
-		::Il2CppArray<::HILBLEPGKKJ*>* HFPHJBGAJOJ; // 0x20
+		::Il2CppArray<::HILBLEPGKKJ*>* HFPHJBGAJOJ; // 0x18
+		::Il2CppArray<::RPG::GameCore::MarbleTaskConfig*>* DLHHFOLGFLP; // 0x20
 		::System::Int32 KHFBFFHFOCA; // 0x28
 		::System::Boolean HNMFDELHIEK; // 0x2C
 		::System::Void _ctor()

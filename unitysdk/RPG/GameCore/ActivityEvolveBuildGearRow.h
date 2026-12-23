@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityEvolveBuildGearRow; }
 namespace RPG::GameCore { class MazeBuffRow; }
 
-#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E567880)
-#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E566AE0)
-#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_GETMAXLEVEL_OFFSET UNITYSDK_OFFSET(0x1E5678D0)
-#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_GETMAZEBUFF_OFFSET UNITYSDK_OFFSET(0x1E567890)
-#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_ISMATERIALOFFORGE_OFFSET UNITYSDK_OFFSET(0x1E567940)
+#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4022B0)
+#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F401510)
+#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_GETMAXLEVEL_OFFSET UNITYSDK_OFFSET(0x1F402300)
+#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_GETMAZEBUFF_OFFSET UNITYSDK_OFFSET(0x1F4022C0)
+#define RPG_GAMECORE_ACTIVITYEVOLVEBUILDGEARROW_ISMATERIALOFFORGE_OFFSET UNITYSDK_OFFSET(0x1F402370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityEvolveBuildGearRow_TypeDefinitionIndex = 11451;
+	inline static constexpr unsigned int ActivityEvolveBuildGearRow_TypeDefinitionIndex = 11814;
 
 	class ActivityEvolveBuildGearRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* DynamicIndexList; // 0x10
-		::Il2CppArray<::System::UInt32>* SimpIndexList; // 0x18
-		::Il2CppArray<::System::UInt32>* IndexList; // 0x20
-		::System::UInt32 GearID; // 0x28
+		::Il2CppArray<::System::UInt32>* SimpIndexList; // 0x10
+		::Il2CppArray<::System::UInt32>* IndexList; // 0x18
+		::Il2CppArray<::System::UInt32>* DynamicIndexList; // 0x20
+		::System::UInt32 MazeBuffID; // 0x28
 		::System::UInt32 Level; // 0x2C
-		::System::UInt32 MazeBuffID; // 0x30
+		::System::UInt32 GearID; // 0x30
 		::RPG::GameCore::EvolveGearType Type; // 0x34
 		::System::Void _ctor()
 		{

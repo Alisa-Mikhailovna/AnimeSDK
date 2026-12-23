@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtInsertSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKLCOOHLBEH_CTOR_OFFSET UNITYSDK_OFFSET(0xCBFF5C0)
-#define PKLCOOHLBEH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBFF5F0)
+#define PKLCOOHLBEH_CTOR_OFFSET UNITYSDK_OFFSET(0xD424B70)
+#define PKLCOOHLBEH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD424BA0)
 
-inline static constexpr unsigned int PKLCOOHLBEH_TypeDefinitionIndex = 55093;
+inline static constexpr unsigned int PKLCOOHLBEH_TypeDefinitionIndex = 56222;
 
 	class PKLCOOHLBEH
 	{

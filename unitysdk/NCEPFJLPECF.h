@@ -8,27 +8,27 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define NCEPFJLPECF_CTOR_OFFSET UNITYSDK_OFFSET(0xC391E70)
-#define NCEPFJLPECF_GOCEFNJACCM_OFFSET UNITYSDK_OFFSET(0xC391A20)
-#define NCEPFJLPECF_HPNKDJDJMLN_OFFSET UNITYSDK_OFFSET(0xC391960)
-#define NCEPFJLPECF_KHIJELCAOIO_OFFSET UNITYSDK_OFFSET(0xC391DB0)
-#define NCEPFJLPECF_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0xC391D50)
-#define NCEPFJLPECF_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC391870)
-#define NCEPFJLPECF__ONBIND_OFFSET UNITYSDK_OFFSET(0xC391430)
+#define NCEPFJLPECF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7B6C0)
+#define NCEPFJLPECF_GOCEFNJACCM_OFFSET UNITYSDK_OFFSET(0xCB7B270)
+#define NCEPFJLPECF_HPNKDJDJMLN_OFFSET UNITYSDK_OFFSET(0xCB7B1B0)
+#define NCEPFJLPECF_KHIJELCAOIO_OFFSET UNITYSDK_OFFSET(0xCB7B600)
+#define NCEPFJLPECF_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0xCB7B5A0)
+#define NCEPFJLPECF_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCB7B0C0)
+#define NCEPFJLPECF__ONBIND_OFFSET UNITYSDK_OFFSET(0xCB7AC80)
 
-inline static constexpr unsigned int NCEPFJLPECF_TypeDefinitionIndex = 74348;
+inline static constexpr unsigned int NCEPFJLPECF_TypeDefinitionIndex = 75558;
 
 	class NCEPFJLPECF : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::LocalizedText* OLMGOILGCKN; // 0x60
-		::UnityEngine::Transform* MGKMPLIICNA; // 0x68
-		::UnityEngine::Transform* EHHMNHMEFEB; // 0x70
-		::UnityEngine::Transform* IILLJBCGOOJ; // 0x78
-		::UnityEngine::Transform* PBAMNMKPJIN; // 0x80
-		::RPG::Client::UIStateCtrl* GIMAEGBDOBL; // 0x88
-		::UnityEngine::Transform* KICDAHDCBJI; // 0x90
-		::System::Boolean CNFNMLCNCCL; // 0x98
+		::UnityEngine::Transform* EHHMNHMEFEB; // 0x68
+		::UnityEngine::Transform* PBAMNMKPJIN; // 0x70
+		::UnityEngine::Transform* KICDAHDCBJI; // 0x78
+		::RPG::Client::UIStateCtrl* GIMAEGBDOBL; // 0x80
+		::UnityEngine::Transform* MGKMPLIICNA; // 0x88
+		::RPG::Client::LocalizedText* OLMGOILGCKN; // 0x90
+		::UnityEngine::Transform* IILLJBCGOOJ; // 0x98
+		::System::Boolean CNFNMLCNCCL; // 0xA0
 		// static const ::System::String* JFCMCPFPDFP; // 0x0
 		::System::Void _ctor()
 		{

@@ -6,23 +6,22 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::GameCore { class FiveDimPropSpawnerParam; }
 
-#define OKPFLOFNBJC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DB5FA20)
-#define OKPFLOFNBJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5FA90)
+#define OKPFLOFNBJC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E9BAF90)
+#define OKPFLOFNBJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BB020)
 
-inline static constexpr unsigned int OKPFLOFNBJC_TypeDefinitionIndex = 44512;
+inline static constexpr unsigned int OKPFLOFNBJC_TypeDefinitionIndex = 45170;
 
 	class OKPFLOFNBJC : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::FiveDimPropSpawnerParam* DFCFNEKCKBA; // 0x10
-		::System::Nullable_1<::UnityEngine::Vector3> FJFNEEJBAFK; // 0x18
-		::System::Byte _padding0[0x8];
-		::System::Single KBJJAMMPOMO; // 0x28
-		::System::Boolean DCKBLNHCLNG; // 0x2C
-		::System::Boolean CMBHFHCPJNH; // 0x2D
-		::System::Byte _padding1[0x2];
-		::KLNKLOMDIIC COCEIMLGHKB; // 0x30
-		::KLNKLOMDIIC LFBCMJEODKP; // 0x98
+		::KLNKLOMDIIC LFBCMJEODKP; // 0x18
+		::System::Boolean CMBHFHCPJNH; // 0x80
+		::System::Boolean DCKBLNHCLNG; // 0x81
+		::System::Byte _padding0[0x2];
+		::KLNKLOMDIIC COCEIMLGHKB; // 0x84
+		::System::Single KBJJAMMPOMO; // 0xEC
+		::System::Nullable_1<::UnityEngine::Vector3> FJFNEEJBAFK; // 0xF0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OKPFLOFNBJC_CTOR_OFFSET))(this);

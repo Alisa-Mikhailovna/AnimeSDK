@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_ParticlePathFlowBehavior_CLMHPGHKBMP_TypeDefinitionIndex = 72498;
+	inline static constexpr unsigned int Effect_ParticlePathFlowBehavior_CLMHPGHKBMP_TypeDefinitionIndex = 73713;
 
 	struct alignas(4) Effect_ParticlePathFlowBehavior_CLMHPGHKBMP
 	{

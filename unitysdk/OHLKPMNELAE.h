@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/IngredientKind.h"
 #include "unitysdk/System/Object.h"
 
-#define OHLKPMNELAE_JIDDKEFMPMH_OFFSET UNITYSDK_OFFSET(0x1DB55AB0)
-#define OHLKPMNELAE_PAABFBELEAO_OFFSET UNITYSDK_OFFSET(0x1DB55AF0)
+#define OHLKPMNELAE_JIDDKEFMPMH_OFFSET UNITYSDK_OFFSET(0x1E9A8BB0)
+#define OHLKPMNELAE_PAABFBELEAO_OFFSET UNITYSDK_OFFSET(0x1E9A8BF0)
 
-inline static constexpr unsigned int OHLKPMNELAE_TypeDefinitionIndex = 44689;
+inline static constexpr unsigned int OHLKPMNELAE_TypeDefinitionIndex = 45386;
 
 	class OHLKPMNELAE : public ::System::Object
 	{

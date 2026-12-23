@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtGridTransmitToPos; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GOPBFGHEJCH_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC2930)
-#define GOPBFGHEJCH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AC2960)
+#define GOPBFGHEJCH_CTOR_OFFSET UNITYSDK_OFFSET(0x175E9B00)
+#define GOPBFGHEJCH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175E9B30)
 
-inline static constexpr unsigned int GOPBFGHEJCH_TypeDefinitionIndex = 55341;
+inline static constexpr unsigned int GOPBFGHEJCH_TypeDefinitionIndex = 56470;
 
 	class GOPBFGHEJCH
 	{

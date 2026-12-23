@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OKINJFMEEPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5F9B0)
+#define OKINJFMEEPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BAF30)
 
-inline static constexpr unsigned int OKINJFMEEPC_TypeDefinitionIndex = 44731;
+inline static constexpr unsigned int OKINJFMEEPC_TypeDefinitionIndex = 45428;
 
 	class OKINJFMEEPC : public ::System::Object
 	{

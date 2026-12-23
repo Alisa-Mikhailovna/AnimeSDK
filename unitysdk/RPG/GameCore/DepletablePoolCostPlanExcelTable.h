@@ -10,49 +10,49 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E80E3E0)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_GETDATA_OFFSET UNITYSDK_OFFSET(0x1E80DAA0)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1E80D930)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_GET_DATADICT_OFFSET UNITYSDK_OFFSET(0x1E80D620)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_ISDATAEMPTY_OFFSET UNITYSDK_OFFSET(0x1E80D8D0)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_ISDATALOADED_OFFSET UNITYSDK_OFFSET(0x1E80DC70)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_LOADDATA_OFFSET UNITYSDK_OFFSET(0x1E80D6A0)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_UNLOADDATA_OFFSET UNITYSDK_OFFSET(0x1E80DCB0)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE__ADDITEMFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E80DE80)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE__ADDITEM_OFFSET UNITYSDK_OFFSET(0x1E80E040)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE__LOADDATAINCREMENTIAL_OFFSET UNITYSDK_OFFSET(0x1E80DDE0)
-#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE__LOADDATA_OFFSET UNITYSDK_OFFSET(0x1E80DD40)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6CE080)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_GETDATA_OFFSET UNITYSDK_OFFSET(0x1F6CD740)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1F6CD5D0)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_GET_DATADICT_OFFSET UNITYSDK_OFFSET(0x1F6CD2C0)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_ISDATAEMPTY_OFFSET UNITYSDK_OFFSET(0x1F6CD570)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_ISDATALOADED_OFFSET UNITYSDK_OFFSET(0x1F6CD910)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_LOADDATA_OFFSET UNITYSDK_OFFSET(0x1F6CD340)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE_UNLOADDATA_OFFSET UNITYSDK_OFFSET(0x1F6CD950)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE__ADDITEMFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6CDB20)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE__ADDITEM_OFFSET UNITYSDK_OFFSET(0x1F6CDCE0)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE__LOADDATAINCREMENTIAL_OFFSET UNITYSDK_OFFSET(0x1F6CDA80)
+#define RPG_GAMECORE_DEPLETABLEPOOLCOSTPLANEXCELTABLE__LOADDATA_OFFSET UNITYSDK_OFFSET(0x1F6CD9E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DepletablePoolCostPlanExcelTable_TypeDefinitionIndex = 13202;
+	inline static constexpr unsigned int DepletablePoolCostPlanExcelTable_TypeDefinitionIndex = 13568;
 
 	class DepletablePoolCostPlanExcelTable : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::DepletablePoolCostPlanRow*>** StaticGet_dataDict_()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::DepletablePoolCostPlanRow*>**)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0xC240);
+		}
+
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet__AddItemFromBinary_ActionInst()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0x15750);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0xC248);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_s_PathList()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0x15758);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::DepletablePoolCostPlanRow*>** StaticGet_dataDict_()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::DepletablePoolCostPlanRow*>**)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0x15760);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0xC250);
 		}
 
 		static ::System::Boolean* StaticGet_isDataLoaded()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0x47B0);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0x4B00);
 		}
 
 		static ::System::Byte* StaticGet_HashIndex()
 		{
-			return (::System::Byte*)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0x47B1);
+			return (::System::Byte*)UnitySDK::FromName("RPG.GameCore", "DepletablePoolCostPlanExcelTable")->GetStaticField(0x4B01);
 		}
 
 		static ::System::Void _cctor()

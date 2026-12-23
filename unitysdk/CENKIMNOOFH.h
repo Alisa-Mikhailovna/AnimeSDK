@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define CENKIMNOOFH_CTOR_OFFSET UNITYSDK_OFFSET(0xD350D70)
+#define CENKIMNOOFH_CTOR_OFFSET UNITYSDK_OFFSET(0xDD57B40)
 
-inline static constexpr unsigned int CENKIMNOOFH_TypeDefinitionIndex = 69727;
+inline static constexpr unsigned int CENKIMNOOFH_TypeDefinitionIndex = 70928;
 
 	class CENKIMNOOFH : public ::System::Object
 	{

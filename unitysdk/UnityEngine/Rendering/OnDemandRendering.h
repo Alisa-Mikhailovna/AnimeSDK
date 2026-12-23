@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_ONDEMANDRENDERING_CCTOR_OFFSET UNITYSDK_OFFSET(0x206D5100)
-#define UNITYENGINE_RENDERING_ONDEMANDRENDERING_GETRENDERFRAMEINTERVAL_OFFSET UNITYSDK_OFFSET(0x206D50B0)
-#define UNITYENGINE_RENDERING_ONDEMANDRENDERING_GET_RENDERFRAMEINTERVAL_OFFSET UNITYSDK_OFFSET(0x206D5080)
+#define UNITYENGINE_RENDERING_ONDEMANDRENDERING_CCTOR_OFFSET UNITYSDK_OFFSET(0x215CB7A0)
+#define UNITYENGINE_RENDERING_ONDEMANDRENDERING_GETRENDERFRAMEINTERVAL_OFFSET UNITYSDK_OFFSET(0x215CB750)
+#define UNITYENGINE_RENDERING_ONDEMANDRENDERING_GET_RENDERFRAMEINTERVAL_OFFSET UNITYSDK_OFFSET(0x215CB720)
 
 namespace UnityEngine::Rendering
 {
@@ -15,7 +15,7 @@ namespace UnityEngine::Rendering
 	public:
 		static ::System::Int32* StaticGet_m_RenderFrameInterval()
 		{
-			return (::System::Int32*)UnitySDK::FromName("UnityEngine.Rendering", "OnDemandRendering")->GetStaticField(0x38A0);
+			return (::System::Int32*)UnitySDK::FromName("UnityEngine.Rendering", "OnDemandRendering")->GetStaticField(0x4350);
 		}
 
 		static ::System::Void _cctor()

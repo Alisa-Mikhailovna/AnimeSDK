@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BNLCDPIPJBJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC75CC80)
-#define BNLCDPIPJBJ_DJIKKEKBCOM_OFFSET UNITYSDK_OFFSET(0xC75CE30)
-#define BNLCDPIPJBJ_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC75CD00)
-#define BNLCDPIPJBJ_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xC75CD90)
+#define BNLCDPIPJBJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD12C0F0)
+#define BNLCDPIPJBJ_DJIKKEKBCOM_OFFSET UNITYSDK_OFFSET(0xD12C2A0)
+#define BNLCDPIPJBJ_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD12C170)
+#define BNLCDPIPJBJ_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xD12C200)
 
-inline static constexpr unsigned int BNLCDPIPJBJ_TypeDefinitionIndex = 68960;
+inline static constexpr unsigned int BNLCDPIPJBJ_TypeDefinitionIndex = 70161;
 
 	class BNLCDPIPJBJ : public ::System::Object
 	{

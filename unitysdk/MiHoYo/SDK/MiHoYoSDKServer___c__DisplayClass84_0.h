@@ -5,21 +5,21 @@
 namespace MiHoYo::SDK { class MiHoYoSDKServer; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS84_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB63E620)
-#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS84_0__KIBANAREPORTKCPONMAINTHREAD_B__0_OFFSET UNITYSDK_OFFSET(0xB63E630)
+#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS84_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9765E0)
+#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS84_0__KIBANAREPORTKCPONMAINTHREAD_B__0_OFFSET UNITYSDK_OFFSET(0xB97B4D0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKServer___c__DisplayClass84_0_TypeDefinitionIndex = 47351;
+	inline static constexpr unsigned int MiHoYoSDKServer___c__DisplayClass84_0_TypeDefinitionIndex = 48183;
 
 	class MiHoYoSDKServer___c__DisplayClass84_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::MiHoYoSDKServer* __4__this; // 0x10
-		::System::String* eventStr; // 0x18
-		::System::String* msg; // 0x20
-		::System::Int32 code; // 0x28
-		::MiHoYo::SDK::MiHoYoSDKServer_LogLevel logLevel; // 0x2C
+		::System::String* eventStr; // 0x10
+		::System::String* msg; // 0x18
+		::MiHoYo::SDK::MiHoYoSDKServer* __4__this; // 0x20
+		::MiHoYo::SDK::MiHoYoSDKServer_LogLevel logLevel; // 0x28
+		::System::Int32 code; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS84_0_CTOR_OFFSET))(this);

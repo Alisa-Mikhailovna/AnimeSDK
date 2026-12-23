@@ -4,18 +4,18 @@
 class BDHDBGECGJA;
 namespace System { class Object; }
 
-#define BDHDBGECGJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBDB2C0)
-#define BDHDBGECGJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBDB300)
-#define BDHDBGECGJA___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FBDB310)
+#define BDHDBGECGJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AA79B0)
+#define BDHDBGECGJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AA79F0)
+#define BDHDBGECGJA___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x20AA7A00)
 
-inline static constexpr unsigned int BDHDBGECGJA___c_TypeDefinitionIndex = 31017;
+inline static constexpr unsigned int BDHDBGECGJA___c_TypeDefinitionIndex = 31775;
 
 	class BDHDBGECGJA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45F10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3B210);
 		}
 
 		static ::System::Void _cctor()

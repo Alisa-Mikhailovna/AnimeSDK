@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OBAFGJPCDOL_IdleLiveBossHPVisibilitySource_TypeDefinitionIndex = 73728;
+inline static constexpr unsigned int OBAFGJPCDOL_IdleLiveBossHPVisibilitySource_TypeDefinitionIndex = 74939;
 
 	enum class OBAFGJPCDOL_IdleLiveBossHPVisibilitySource : ::System::Int32
 	{

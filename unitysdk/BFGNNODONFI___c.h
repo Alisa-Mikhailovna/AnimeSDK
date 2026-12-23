@@ -4,18 +4,18 @@
 class BFGNNODONFI;
 namespace System { class Object; }
 
-#define BFGNNODONFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD2DC70)
-#define BFGNNODONFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2DCB0)
-#define BFGNNODONFI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FD2DCC0)
+#define BFGNNODONFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BF9B30)
+#define BFGNNODONFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BF9B70)
+#define BFGNNODONFI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20BF9B80)
 
-inline static constexpr unsigned int BFGNNODONFI___c_TypeDefinitionIndex = 27731;
+inline static constexpr unsigned int BFGNNODONFI___c_TypeDefinitionIndex = 28449;
 
 	class BFGNNODONFI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42580);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E3C0);
 		}
 
 		static ::System::Void _cctor()

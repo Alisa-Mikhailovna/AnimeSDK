@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BuildTimelineEntityState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HKPHPDLLGOB_CTOR_OFFSET UNITYSDK_OFFSET(0x16CAA3E0)
-#define HKPHPDLLGOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CAA410)
+#define HKPHPDLLGOB_CTOR_OFFSET UNITYSDK_OFFSET(0x17827640)
+#define HKPHPDLLGOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17827670)
 
-inline static constexpr unsigned int HKPHPDLLGOB_TypeDefinitionIndex = 54526;
+inline static constexpr unsigned int HKPHPDLLGOB_TypeDefinitionIndex = 55655;
 
 	class HKPHPDLLGOB
 	{

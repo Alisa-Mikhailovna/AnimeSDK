@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimPlayerEffectConfig; }
 namespace RPG::GameCore { class FourRotateVoxelPlayerEffectConfig; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELPLAYEREFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FB2C0)
-#define RPG_GAMECORE_FOURROTATEVOXELPLAYEREFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FB210)
+#define RPG_GAMECORE_FOURROTATEVOXELPLAYEREFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F790BA0)
+#define RPG_GAMECORE_FOURROTATEVOXELPLAYEREFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F790AF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelPlayerEffectConfig_TypeDefinitionIndex = 16902;
+	inline static constexpr unsigned int FourRotateVoxelPlayerEffectConfig_TypeDefinitionIndex = 17517;
 
 	class FourRotateVoxelPlayerEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

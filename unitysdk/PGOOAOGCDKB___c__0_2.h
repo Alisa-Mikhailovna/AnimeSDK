@@ -4,7 +4,7 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-inline static constexpr unsigned int PGOOAOGCDKB___c__0_2_TypeDefinitionIndex = 50886;
+inline static constexpr unsigned int PGOOAOGCDKB___c__0_2_TypeDefinitionIndex = 51830;
 
 	template <typename T1, typename T2>
 	class PGOOAOGCDKB___c__0_2 : public ::System::Object

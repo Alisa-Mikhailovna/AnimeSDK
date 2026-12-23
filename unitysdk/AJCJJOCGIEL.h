@@ -6,10 +6,10 @@ class AJCJJOCGIEL;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define AJCJJOCGIEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE758B0)
-#define AJCJJOCGIEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE757A0)
+#define AJCJJOCGIEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECDEAF0)
+#define AJCJJOCGIEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECDE9E0)
 
-inline static constexpr unsigned int AJCJJOCGIEL_TypeDefinitionIndex = 14858;
+inline static constexpr unsigned int AJCJJOCGIEL_TypeDefinitionIndex = 15226;
 
 	class AJCJJOCGIEL : public ::System::Object
 	{

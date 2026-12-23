@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EAGIGDPAHOB_TypeDefinitionIndex = 68233;
+inline static constexpr unsigned int EAGIGDPAHOB_TypeDefinitionIndex = 69425;
 
 	struct alignas(4) EAGIGDPAHOB
 	{

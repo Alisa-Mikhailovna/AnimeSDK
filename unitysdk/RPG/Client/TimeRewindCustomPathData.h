@@ -4,11 +4,11 @@
 namespace RPG::Client { class TimeRewindCustomPathNode; }
 namespace System { class String; }
 
-#define RPG_CLIENT_TIMEREWINDCUSTOMPATHDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xECE6F00)
+#define RPG_CLIENT_TIMEREWINDCUSTOMPATHDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF6DF540)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindCustomPathData_TypeDefinitionIndex = 65206;
+	inline static constexpr unsigned int TimeRewindCustomPathData_TypeDefinitionIndex = 66390;
 
 	class TimeRewindCustomPathData : public ::System::Object
 	{

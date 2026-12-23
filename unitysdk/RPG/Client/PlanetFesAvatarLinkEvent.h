@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PLANETFESAVATARLINKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE5D97B0)
+#define RPG_CLIENT_PLANETFESAVATARLINKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xEF90B40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesAvatarLinkEvent_TypeDefinitionIndex = 68560;
+	inline static constexpr unsigned int PlanetFesAvatarLinkEvent_TypeDefinitionIndex = 69752;
 
 	class PlanetFesAvatarLinkEvent : public ::System::Object
 	{

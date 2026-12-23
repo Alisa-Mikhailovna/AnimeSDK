@@ -4,18 +4,18 @@
 class MNFBAGBGMGN;
 namespace System { class Object; }
 
-#define MNFBAGBGMGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDCCFB0)
-#define MNFBAGBGMGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDCCFF0)
-#define MNFBAGBGMGN___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FDCD000)
+#define MNFBAGBGMGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CB1970)
+#define MNFBAGBGMGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CB19B0)
+#define MNFBAGBGMGN___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20CB19C0)
 
-inline static constexpr unsigned int MNFBAGBGMGN___c_TypeDefinitionIndex = 28241;
+inline static constexpr unsigned int MNFBAGBGMGN___c_TypeDefinitionIndex = 28959;
 
 	class MNFBAGBGMGN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F2B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E340);
 		}
 
 		static ::System::Void _cctor()

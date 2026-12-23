@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChronicleNodeType_TypeDefinitionIndex = 19156;
+	inline static constexpr unsigned int ChronicleNodeType_TypeDefinitionIndex = 19777;
 
 	enum class ChronicleNodeType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int IObjPool_TypeDefinitionIndex = 36432;
+	inline static constexpr unsigned int IObjPool_TypeDefinitionIndex = 37190;
 
 	class IObjPool
 	{

@@ -6,7 +6,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_WhenAllPromise_2_TypeDefinitionIndex = 39195;
+	inline static constexpr unsigned int UniTask_WhenAllPromise_2_TypeDefinitionIndex = 39854;
 
 	template <typename T1, typename T2>
 	class UniTask_WhenAllPromise_2 : public ::System::Object

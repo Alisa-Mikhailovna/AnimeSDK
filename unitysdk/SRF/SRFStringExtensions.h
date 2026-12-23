@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SRF_SRFSTRINGEXTENSIONS_FMT_OFFSET UNITYSDK_OFFSET(0x2001FB30)
+#define SRF_SRFSTRINGEXTENSIONS_FMT_OFFSET UNITYSDK_OFFSET(0x20F1B1F0)
 
 namespace SRF
 {
-	inline static constexpr unsigned int SRFStringExtensions_TypeDefinitionIndex = 36299;
+	inline static constexpr unsigned int SRFStringExtensions_TypeDefinitionIndex = 37057;
 
 	class SRFStringExtensions : public ::System::Object
 	{

@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define BPJOJLFMLED_FJPACJAEBDM_OFFSET UNITYSDK_OFFSET(0xE8F60)
-#define BPJOJLFMLED_OHKOLMODGMD_OFFSET UNITYSDK_OFFSET(0xE8FC0)
+#define BPJOJLFMLED_FJPACJAEBDM_OFFSET UNITYSDK_OFFSET(0x31AD0)
+#define BPJOJLFMLED_OHKOLMODGMD_OFFSET UNITYSDK_OFFSET(0x31B30)
 
-inline static constexpr unsigned int BPJOJLFMLED_TypeDefinitionIndex = 79955;
+inline static constexpr unsigned int BPJOJLFMLED_TypeDefinitionIndex = 81536;
 
 	struct alignas(4) BPJOJLFMLED
 	{

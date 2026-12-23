@@ -3,10 +3,10 @@
 class KGOPFEPDNAN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NKBIIOKNDFM_CTOR_OFFSET UNITYSDK_OFFSET(0xC512E20)
-#define NKBIIOKNDFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC512E50)
+#define NKBIIOKNDFM_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC0F20)
+#define NKBIIOKNDFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCC0F50)
 
-inline static constexpr unsigned int NKBIIOKNDFM_TypeDefinitionIndex = 56251;
+inline static constexpr unsigned int NKBIIOKNDFM_TypeDefinitionIndex = 57380;
 
 	class NKBIIOKNDFM
 	{

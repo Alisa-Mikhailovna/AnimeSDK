@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define HMGGAEKEMPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB1AD0)
+#define HMGGAEKEMPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23EE0)
 
-inline static constexpr unsigned int HMGGAEKEMPJ_TypeDefinitionIndex = 43791;
+inline static constexpr unsigned int HMGGAEKEMPJ_TypeDefinitionIndex = 44447;
 
 	class HMGGAEKEMPJ : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

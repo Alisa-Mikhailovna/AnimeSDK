@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPGTOOLS_TIMELINE_EMOEYECTRLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B9CB0)
+#define RPGTOOLS_TIMELINE_EMOEYECTRLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD8F7E0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int EmoEyeCtrlData_TypeDefinitionIndex = 49142;
+	inline static constexpr unsigned int EmoEyeCtrlData_TypeDefinitionIndex = 49999;
 
 	class EmoEyeCtrlData : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BlockFlag_TypeDefinitionIndex = 42461;
+	inline static constexpr unsigned int BlockFlag_TypeDefinitionIndex = 43106;
 
 	enum class BlockFlag : ::System::UInt16
 	{

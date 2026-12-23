@@ -5,25 +5,25 @@ class DJBLCIHABKP;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_TOASTQUEUEMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xED1CCB0)
-#define RPG_CLIENT_TOASTQUEUEMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xED1CCE0)
-#define RPG_CLIENT_TOASTQUEUEMODULE___C___DOACTIONS_B__8_0_OFFSET UNITYSDK_OFFSET(0xED1CCF0)
+#define RPG_CLIENT_TOASTQUEUEMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF7154B0)
+#define RPG_CLIENT_TOASTQUEUEMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF7154E0)
+#define RPG_CLIENT_TOASTQUEUEMODULE___C___DOACTIONS_B__8_0_OFFSET UNITYSDK_OFFSET(0xF7154F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ToastQueueModule___c_TypeDefinitionIndex = 70097;
+	inline static constexpr unsigned int ToastQueueModule___c_TypeDefinitionIndex = 71299;
 
 	class ToastQueueModule___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::DJBLCIHABKP*>** StaticGet___9__8_0()
 		{
-			return (::System::Comparison_1<::DJBLCIHABKP*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x293D0);
+			return (::System::Comparison_1<::DJBLCIHABKP*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2EBF0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x293D8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2EBF8);
 		}
 
 		static ::System::Void _cctor()

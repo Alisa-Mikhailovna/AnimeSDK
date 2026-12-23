@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define CIJDKICEOCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF2C280)
+#define CIJDKICEOCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDD35E0)
 
-inline static constexpr unsigned int CIJDKICEOCD_TypeDefinitionIndex = 6321;
+inline static constexpr unsigned int CIJDKICEOCD_TypeDefinitionIndex = 6334;
 
 	class CIJDKICEOCD : public ::System::Attribute
 	{

@@ -6,22 +6,22 @@
 namespace RPG::Client::Prop { class AlchemyItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KJNCJKBPOCP_BHFPNFDCFML_OFFSET UNITYSDK_OFFSET(0xBCF4C20)
-#define KJNCJKBPOCP_CTOR_OFFSET UNITYSDK_OFFSET(0xBCF4960)
-#define KJNCJKBPOCP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBCF4910)
-#define KJNCJKBPOCP_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xBCF49E0)
-#define KJNCJKBPOCP_LMKANOGIGIC_OFFSET UNITYSDK_OFFSET(0xBCF4B00)
-#define KJNCJKBPOCP_MOOHPGOJJNA_OFFSET UNITYSDK_OFFSET(0xBCF4D50)
-#define KJNCJKBPOCP_PKJHOCOCGPO_OFFSET UNITYSDK_OFFSET(0xBCF4DC0)
+#define KJNCJKBPOCP_BHFPNFDCFML_OFFSET UNITYSDK_OFFSET(0xC3EEE30)
+#define KJNCJKBPOCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC3EEB70)
+#define KJNCJKBPOCP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC3EEB20)
+#define KJNCJKBPOCP_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xC3EEBF0)
+#define KJNCJKBPOCP_LMKANOGIGIC_OFFSET UNITYSDK_OFFSET(0xC3EED10)
+#define KJNCJKBPOCP_MOOHPGOJJNA_OFFSET UNITYSDK_OFFSET(0xC3EEF60)
+#define KJNCJKBPOCP_PKJHOCOCGPO_OFFSET UNITYSDK_OFFSET(0xC3EEFD0)
 
-inline static constexpr unsigned int KJNCJKBPOCP_TypeDefinitionIndex = 80940;
+inline static constexpr unsigned int KJNCJKBPOCP_TypeDefinitionIndex = 82845;
 
 	class KJNCJKBPOCP : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::Client::Prop::AlchemyLogicType>* EANPEMBGMNC; // 0x10
-		::Il2CppArray<::System::Int32>* DENCGKDEAHM; // 0x18
-		::Il2CppArray<::System::Int32>* ICGHDHFLAKH; // 0x20
+		::Il2CppArray<::System::Int32>* ICGHDHFLAKH; // 0x10
+		::Il2CppArray<::RPG::Client::Prop::AlchemyLogicType>* EANPEMBGMNC; // 0x18
+		::Il2CppArray<::System::Int32>* DENCGKDEAHM; // 0x20
 		::System::Void _ctor(::System::Collections::Generic::List_1<::RPG::Client::Prop::AlchemyItem*>* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::RPG::Client::Prop::AlchemyItem*>*))((::PBYTE)hIl2Cpp + KJNCJKBPOCP_CTOR_OFFSET))(this, a1);

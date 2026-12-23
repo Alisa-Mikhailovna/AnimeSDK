@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OAOJJOCIOOA_SceneResourceMode_TypeDefinitionIndex = 61926;
+inline static constexpr unsigned int OAOJJOCIOOA_SceneResourceMode_TypeDefinitionIndex = 63087;
 
 	enum class OAOJJOCIOOA_SceneResourceMode : ::System::Int32
 	{

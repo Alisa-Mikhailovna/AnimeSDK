@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_SafePhoneVerifyEmailElements_TypeDefinitionIndex = 9228;
+	inline static constexpr unsigned int PluginUIConstants_SafePhoneVerifyEmailElements_TypeDefinitionIndex = 9347;
 
 	class PluginUIConstants_SafePhoneVerifyEmailElements : public ::System::Object
 	{

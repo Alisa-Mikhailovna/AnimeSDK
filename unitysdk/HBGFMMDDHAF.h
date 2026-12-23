@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapCharacterChangeTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HBGFMMDDHAF_CTOR_OFFSET UNITYSDK_OFFSET(0x16B44660)
-#define HBGFMMDDHAF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x16B44680)
+#define HBGFMMDDHAF_CTOR_OFFSET UNITYSDK_OFFSET(0x17666210)
+#define HBGFMMDDHAF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x17666230)
 
-inline static constexpr unsigned int HBGFMMDDHAF_TypeDefinitionIndex = 60461;
+inline static constexpr unsigned int HBGFMMDDHAF_TypeDefinitionIndex = 61597;
 
 	class HBGFMMDDHAF
 	{

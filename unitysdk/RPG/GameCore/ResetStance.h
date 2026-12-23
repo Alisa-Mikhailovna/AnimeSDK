@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ResetStance; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_RESETSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD4C00)
-#define RPG_GAMECORE_RESETSTANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBD4C10)
-#define RPG_GAMECORE_RESETSTANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBD4BC0)
+#define RPG_GAMECORE_RESETSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7BED0)
+#define RPG_GAMECORE_RESETSTANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA7BEE0)
+#define RPG_GAMECORE_RESETSTANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA7BE90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResetStance_TypeDefinitionIndex = 23050;
+	inline static constexpr unsigned int ResetStance_TypeDefinitionIndex = 23698;
 
 	class ResetStance : public ::RPG::GameCore::TaskConfig
 	{

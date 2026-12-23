@@ -6,28 +6,28 @@ namespace RPG::Client::LittleGame { class ElfRestaurantGameEntity; }
 namespace RPG::GameCore { class ST_Main_ElfWaiterPutdownFood; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IIAFEBHHBED_BJLJAHMLKIO_OFFSET UNITYSDK_OFFSET(0x173E6D80)
-#define IIAFEBHHBED_BNKIJBKGMNK_OFFSET UNITYSDK_OFFSET(0x173E6F00)
-#define IIAFEBHHBED_CTOR_OFFSET UNITYSDK_OFFSET(0x173E63F0)
-#define IIAFEBHHBED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173E6410)
-#define IIAFEBHHBED_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x173E7850)
-#define IIAFEBHHBED_TICK_OFFSET UNITYSDK_OFFSET(0x173E6A70)
+#define IIAFEBHHBED_BJLJAHMLKIO_OFFSET UNITYSDK_OFFSET(0xBDA3170)
+#define IIAFEBHHBED_BNKIJBKGMNK_OFFSET UNITYSDK_OFFSET(0xBDA32F0)
+#define IIAFEBHHBED_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA27D0)
+#define IIAFEBHHBED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDA27F0)
+#define IIAFEBHHBED_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBDA3C50)
+#define IIAFEBHHBED_TICK_OFFSET UNITYSDK_OFFSET(0xBDA2E50)
 
-inline static constexpr unsigned int IIAFEBHHBED_TypeDefinitionIndex = 53277;
+inline static constexpr unsigned int IIAFEBHHBED_TypeDefinitionIndex = 54390;
 
 	class IIAFEBHHBED
 	{
 	public:
-		::RPG::Client::LittleGame::ElfRestaurantGameEntity* ONBOKIHOBCA; // 0x28
-		::RPG::Client::ElfRestaurantGameInstance* MIJMIIENKAK; // 0x30
-		::RPG::Client::LittleGame::ElfRestaurantGameEntity* IJDCKBPPNMD; // 0x38
-		::RPG::Client::LittleGame::ElfRestaurantGameEntity* EHMJOACJLCG; // 0x40
-		::IMEFEGGEMIJ* CFLPIIGIFDM; // 0x48
-		::RPG::Client::LittleGame::ElfRestaurantGameEntity* GPONHMHCEDI; // 0x50
+		::IMEFEGGEMIJ* CFLPIIGIFDM; // 0x28
+		::RPG::Client::LittleGame::ElfRestaurantGameEntity* GPONHMHCEDI; // 0x30
+		::RPG::Client::LittleGame::ElfRestaurantGameEntity* ONBOKIHOBCA; // 0x38
+		::RPG::Client::ElfRestaurantGameInstance* MIJMIIENKAK; // 0x40
+		::RPG::Client::LittleGame::ElfRestaurantGameEntity* EHMJOACJLCG; // 0x48
+		::RPG::Client::LittleGame::ElfRestaurantGameEntity* IJDCKBPPNMD; // 0x50
 		::System::Boolean NINPJMDPDPO; // 0x58
 		::System::Byte _padding0[0x3];
-		::System::Single PGMIOKKLHIE; // 0x5C
-		::System::Int32 NOLLEHFIJHH; // 0x60
+		::System::Int32 NOLLEHFIJHH; // 0x5C
+		::System::Single PGMIOKKLHIE; // 0x60
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ST_Main_ElfWaiterPutdownFood* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ST_Main_ElfWaiterPutdownFood*))((::PBYTE)hIl2Cpp + IIAFEBHHBED_CTOR_OFFSET))(this, a1, a2);

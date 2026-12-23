@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureExtraMPCost; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HEGKOBPAEMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16B95030)
-#define HEGKOBPAEMJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B95060)
+#define HEGKOBPAEMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17703B00)
+#define HEGKOBPAEMJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17703B30)
 
-inline static constexpr unsigned int HEGKOBPAEMJ_TypeDefinitionIndex = 59134;
+inline static constexpr unsigned int HEGKOBPAEMJ_TypeDefinitionIndex = 60266;
 
 	class HEGKOBPAEMJ
 	{

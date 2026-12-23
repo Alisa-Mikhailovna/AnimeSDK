@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtSkillPauseTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AHFELBPOOAA_CTOR_OFFSET UNITYSDK_OFFSET(0xF13F980)
-#define AHFELBPOOAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF13F9B0)
+#define AHFELBPOOAA_CTOR_OFFSET UNITYSDK_OFFSET(0xF586F20)
+#define AHFELBPOOAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF586F50)
 
-inline static constexpr unsigned int AHFELBPOOAA_TypeDefinitionIndex = 55098;
+inline static constexpr unsigned int AHFELBPOOAA_TypeDefinitionIndex = 56227;
 
 	class AHFELBPOOAA
 	{

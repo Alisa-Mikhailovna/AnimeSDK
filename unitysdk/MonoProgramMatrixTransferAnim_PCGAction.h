@@ -3,9 +3,9 @@
 #include "unitysdk/MonoProgramMatrixTransferAnim_PCGAction_ActionType.h"
 #include "unitysdk/System/Object.h"
 
-#define MONOPROGRAMMATRIXTRANSFERANIM_PCGACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xC30F020)
+#define MONOPROGRAMMATRIXTRANSFERANIM_PCGACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xCAAD690)
 
-inline static constexpr unsigned int MonoProgramMatrixTransferAnim_PCGAction_TypeDefinitionIndex = 48540;
+inline static constexpr unsigned int MonoProgramMatrixTransferAnim_PCGAction_TypeDefinitionIndex = 49386;
 
 	class MonoProgramMatrixTransferAnim_PCGAction : public ::System::Object
 	{

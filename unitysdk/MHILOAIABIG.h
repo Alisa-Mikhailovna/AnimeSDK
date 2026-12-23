@@ -4,20 +4,20 @@
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 namespace System { class String; }
 
-#define MHILOAIABIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F8130)
-#define MHILOAIABIG_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC1F8030)
-#define MHILOAIABIG_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC1F8070)
-#define MHILOAIABIG_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC1F7E20)
-#define MHILOAIABIG_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xC1F7E30)
+#define MHILOAIABIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC980B60)
+#define MHILOAIABIG_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC980A60)
+#define MHILOAIABIG_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC980AA0)
+#define MHILOAIABIG_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC980850)
+#define MHILOAIABIG_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xC980860)
 
-inline static constexpr unsigned int MHILOAIABIG_TypeDefinitionIndex = 57340;
+inline static constexpr unsigned int MHILOAIABIG_TypeDefinitionIndex = 58470;
 
 	class MHILOAIABIG : public ::DBGDNLLDPFI
 	{
 	public:
 		::System::String* HCOAKLFBOCK; // 0x10
-		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x18
-		::System::UInt32 CEGOPEIKDLA; // 0x1C
+		::System::UInt32 CEGOPEIKDLA; // 0x18
+		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MHILOAIABIG_CTOR_OFFSET))(this);

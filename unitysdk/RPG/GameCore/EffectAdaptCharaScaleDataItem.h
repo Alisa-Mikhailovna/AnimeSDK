@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EffectAdaptCharaScaleDataItem; }
 
-#define RPG_GAMECORE_EFFECTADAPTCHARASCALEDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86C490)
-#define RPG_GAMECORE_EFFECTADAPTCHARASCALEDATAITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86C330)
+#define RPG_GAMECORE_EFFECTADAPTCHARASCALEDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F701310)
+#define RPG_GAMECORE_EFFECTADAPTCHARASCALEDATAITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7011B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectAdaptCharaScaleDataItem_TypeDefinitionIndex = 16656;
+	inline static constexpr unsigned int EffectAdaptCharaScaleDataItem_TypeDefinitionIndex = 17091;
 
 	class EffectAdaptCharaScaleDataItem : public ::RPG::GameCore::JsonConfig
 	{

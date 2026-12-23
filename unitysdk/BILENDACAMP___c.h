@@ -4,18 +4,18 @@
 class BILENDACAMP;
 namespace System { class Object; }
 
-#define BILENDACAMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1623B0)
-#define BILENDACAMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1623E0)
-#define BILENDACAMP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F1623F0)
+#define BILENDACAMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200093C0)
+#define BILENDACAMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200093F0)
+#define BILENDACAMP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20009400)
 
-inline static constexpr unsigned int BILENDACAMP___c_TypeDefinitionIndex = 28044;
+inline static constexpr unsigned int BILENDACAMP___c_TypeDefinitionIndex = 28762;
 
 	class BILENDACAMP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4AA60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42770);
 		}
 
 		static ::System::Void _cctor()

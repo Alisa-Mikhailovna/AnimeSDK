@@ -9,13 +9,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class SetModifierValue; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETMODIFIERVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECCCDD0)
-#define RPG_GAMECORE_SETMODIFIERVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECCCE60)
-#define RPG_GAMECORE_SETMODIFIERVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECCCD20)
+#define RPG_GAMECORE_SETMODIFIERVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB74420)
+#define RPG_GAMECORE_SETMODIFIERVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB744B0)
+#define RPG_GAMECORE_SETMODIFIERVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB74370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetModifierValue_TypeDefinitionIndex = 23091;
+	inline static constexpr unsigned int SetModifierValue_TypeDefinitionIndex = 23739;
 
 	class SetModifierValue : public ::RPG::GameCore::TaskConfig
 	{

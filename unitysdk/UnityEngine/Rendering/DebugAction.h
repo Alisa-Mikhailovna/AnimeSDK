@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugAction_TypeDefinitionIndex = 36442;
+	inline static constexpr unsigned int DebugAction_TypeDefinitionIndex = 37200;
 
 	enum class DebugAction : ::System::Int32
 	{

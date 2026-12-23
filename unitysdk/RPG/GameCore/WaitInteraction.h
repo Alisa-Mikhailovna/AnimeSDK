@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitInteraction; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITINTERACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAD1C0)
-#define RPG_GAMECORE_WAITINTERACTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEAD1D0)
-#define RPG_GAMECORE_WAITINTERACTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEAD180)
+#define RPG_GAMECORE_WAITINTERACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD57130)
+#define RPG_GAMECORE_WAITINTERACTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD57140)
+#define RPG_GAMECORE_WAITINTERACTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD570F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitInteraction_TypeDefinitionIndex = 20533;
+	inline static constexpr unsigned int WaitInteraction_TypeDefinitionIndex = 21180;
 
 	class WaitInteraction : public ::RPG::GameCore::TaskConfig
 	{

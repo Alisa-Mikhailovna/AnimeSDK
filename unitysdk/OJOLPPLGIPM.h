@@ -4,10 +4,10 @@
 class LCOKLOGEKEL;
 namespace RPG::Client { class IRogueTournGameSettleResultComposition; }
 
-#define OJOLPPLGIPM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC7C74A0)
-#define OJOLPPLGIPM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7C7580)
+#define OJOLPPLGIPM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCFBDA40)
+#define OJOLPPLGIPM_CTOR_OFFSET UNITYSDK_OFFSET(0xCFBDB20)
 
-inline static constexpr unsigned int OJOLPPLGIPM_TypeDefinitionIndex = 69795;
+inline static constexpr unsigned int OJOLPPLGIPM_TypeDefinitionIndex = 70996;
 
 	class OJOLPPLGIPM : public ::System::Object
 	{

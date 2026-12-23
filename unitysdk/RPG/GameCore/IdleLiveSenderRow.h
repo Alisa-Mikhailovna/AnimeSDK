@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveSenderRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVESENDERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E992680)
-#define RPG_GAMECORE_IDLELIVESENDERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E992460)
+#define RPG_GAMECORE_IDLELIVESENDERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86C040)
+#define RPG_GAMECORE_IDLELIVESENDERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86BE20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveSenderRow_TypeDefinitionIndex = 11847;
+	inline static constexpr unsigned int IdleLiveSenderRow_TypeDefinitionIndex = 12210;
 
 	class IdleLiveSenderRow : public ::System::Object
 	{

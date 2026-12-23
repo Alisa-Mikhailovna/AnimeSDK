@@ -5,11 +5,11 @@ namespace RPG::Client::FullBody { class Grounding_ODHIKODJAHF; }
 namespace RPG::Client::FullBody { class IKSolver; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_FULLBODY_GROUNDERQUADRUPED_HPFNMMMLOAG_CTOR_OFFSET UNITYSDK_OFFSET(0xF4390)
+#define RPG_CLIENT_FULLBODY_GROUNDERQUADRUPED_HPFNMMMLOAG_CTOR_OFFSET UNITYSDK_OFFSET(0xF97E0)
 
 namespace RPG::Client::FullBody
 {
-	inline static constexpr unsigned int GrounderQuadruped_HPFNMMMLOAG_TypeDefinitionIndex = 76383;
+	inline static constexpr unsigned int GrounderQuadruped_HPFNMMMLOAG_TypeDefinitionIndex = 77627;
 
 	struct alignas(8) GrounderQuadruped_HPFNMMMLOAG
 	{

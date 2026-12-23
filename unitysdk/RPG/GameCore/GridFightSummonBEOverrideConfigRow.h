@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightSummonBEOverrideConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTSUMMONBEOVERRIDECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E958440)
-#define RPG_GAMECORE_GRIDFIGHTSUMMONBEOVERRIDECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E958280)
+#define RPG_GAMECORE_GRIDFIGHTSUMMONBEOVERRIDECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F832090)
+#define RPG_GAMECORE_GRIDFIGHTSUMMONBEOVERRIDECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F831ED0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightSummonBEOverrideConfigRow_TypeDefinitionIndex = 13626;
+	inline static constexpr unsigned int GridFightSummonBEOverrideConfigRow_TypeDefinitionIndex = 13992;
 
 	class GridFightSummonBEOverrideConfigRow : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 class PNEBINMALON;
 namespace RPG::GameCore { class ItemConfig; }
 
-#define NPBNILHKEOD_CTOR_OFFSET UNITYSDK_OFFSET(0xC5E8FC0)
-#define NPBNILHKEOD_HNPPMLBBMEI_OFFSET UNITYSDK_OFFSET(0xC5E8F10)
+#define NPBNILHKEOD_CTOR_OFFSET UNITYSDK_OFFSET(0xCDA91E0)
+#define NPBNILHKEOD_HNPPMLBBMEI_OFFSET UNITYSDK_OFFSET(0xCDA9130)
 
-inline static constexpr unsigned int NPBNILHKEOD_TypeDefinitionIndex = 67630;
+inline static constexpr unsigned int NPBNILHKEOD_TypeDefinitionIndex = 68822;
 
 	class NPBNILHKEOD : public ::System::Object
 	{

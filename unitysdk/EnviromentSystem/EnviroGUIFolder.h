@@ -3,11 +3,11 @@
 #include "unitysdk/EnviromentSystem/EnviroProperty.h"
 namespace System { class String; }
 
-#define ENVIROMENTSYSTEM_ENVIROGUIFOLDER_CTOR_OFFSET UNITYSDK_OFFSET(0x16505B00)
+#define ENVIROMENTSYSTEM_ENVIROGUIFOLDER_CTOR_OFFSET UNITYSDK_OFFSET(0x16FE1960)
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroGUIFolder_TypeDefinitionIndex = 50698;
+	inline static constexpr unsigned int EnviroGUIFolder_TypeDefinitionIndex = 51555;
 
 	class EnviroGUIFolder : public ::EnviromentSystem::EnviroProperty
 	{

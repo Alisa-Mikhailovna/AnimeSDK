@@ -6,22 +6,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DrinkMakerCheersIngredientRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DRINKMAKERCHEERSINGREDIENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E85A310)
-#define RPG_GAMECORE_DRINKMAKERCHEERSINGREDIENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E859F50)
+#define RPG_GAMECORE_DRINKMAKERCHEERSINGREDIENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6EF2B0)
+#define RPG_GAMECORE_DRINKMAKERCHEERSINGREDIENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6EEEF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DrinkMakerCheersIngredientRow_TypeDefinitionIndex = 13277;
+	inline static constexpr unsigned int DrinkMakerCheersIngredientRow_TypeDefinitionIndex = 13643;
 
 	class DrinkMakerCheersIngredientRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* Color; // 0x10
-		::System::String* IconPath; // 0x18
-		::Il2CppArray<::System::Single>* EffParam; // 0x20
-		::Il2CppArray<::System::Single>* PhyParam; // 0x28
+		::Il2CppArray<::System::UInt32>* IncludeTagList; // 0x18
+		::System::String* IconPath; // 0x20
+		::Il2CppArray<::System::Single>* EffParam; // 0x28
 		::System::String* SmallIconPath; // 0x30
-		::Il2CppArray<::System::UInt32>* IncludeTagList; // 0x38
+		::Il2CppArray<::System::Single>* PhyParam; // 0x38
 		::System::UInt32 ID; // 0x40
 		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID IngredientDesc; // 0x48

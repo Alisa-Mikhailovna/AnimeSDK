@@ -6,43 +6,43 @@ namespace RPG::Client { class GridFightEquipItemConfig; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA9FD00)
-#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA9FD40)
-#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C__SYNCELATIONTEMPLATEID_B__3_0_OFFSET UNITYSDK_OFFSET(0xDA9FDB0)
-#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C__SYNC_B__0_0_OFFSET UNITYSDK_OFFSET(0xDA9FD50)
-#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C__SYNC_B__1_0_OFFSET UNITYSDK_OFFSET(0xDA9FD70)
-#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C__SYNC_B__2_0_OFFSET UNITYSDK_OFFSET(0xDA9FD90)
+#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE42AE50)
+#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE42AE90)
+#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C__SYNCELATIONTEMPLATEID_B__3_0_OFFSET UNITYSDK_OFFSET(0xE42AF00)
+#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C__SYNC_B__0_0_OFFSET UNITYSDK_OFFSET(0xE42AEA0)
+#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C__SYNC_B__1_0_OFFSET UNITYSDK_OFFSET(0xE42AEC0)
+#define RPG_CLIENT_GRIDFIGHTCONTEXTVALUE___C__SYNC_B__2_0_OFFSET UNITYSDK_OFFSET(0xE42AEE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightContextValue___c_TypeDefinitionIndex = 67434;
+	inline static constexpr unsigned int GridFightContextValue___c_TypeDefinitionIndex = 68626;
 
 	class GridFightContextValue___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>** StaticGet___9__1_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CDB0);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>** StaticGet___9__3_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CDB8);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>** StaticGet___9__0_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CDC0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CDC8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76310);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CDD0);
+			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76318);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>** StaticGet___9__3_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76320);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>** StaticGet___9__0_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76328);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>** StaticGet___9__1_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76330);
 		}
 
 		static ::System::Void _cctor()

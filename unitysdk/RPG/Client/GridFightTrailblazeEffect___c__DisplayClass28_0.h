@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightTrailblazeBoughtGood; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDCBA9E0)
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__DISPLAYCLASS28_0__GETMAZEBUFFBOUGHTGOODS_B__0_OFFSET UNITYSDK_OFFSET(0xDCBAE40)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE65BCB0)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__DISPLAYCLASS28_0__GETMAZEBUFFBOUGHTGOODS_B__0_OFFSET UNITYSDK_OFFSET(0xE65C110)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTrailblazeEffect___c__DisplayClass28_0_TypeDefinitionIndex = 67277;
+	inline static constexpr unsigned int GridFightTrailblazeEffect___c__DisplayClass28_0_TypeDefinitionIndex = 68469;
 
 	class GridFightTrailblazeEffect___c__DisplayClass28_0 : public ::System::Object
 	{

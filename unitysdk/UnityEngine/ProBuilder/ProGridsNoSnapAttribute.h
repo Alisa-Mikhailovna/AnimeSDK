@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_PROBUILDER_PROGRIDSNOSNAPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2050D7E0)
+#define UNITYENGINE_PROBUILDER_PROGRIDSNOSNAPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21404D10)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ProGridsNoSnapAttribute_TypeDefinitionIndex = 45486;
+	inline static constexpr unsigned int ProGridsNoSnapAttribute_TypeDefinitionIndex = 46314;
 
 	class ProGridsNoSnapAttribute : public ::System::Attribute
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_Transform_OffsetType_TypeDefinitionIndex = 72545;
+	inline static constexpr unsigned int Effect_Transform_OffsetType_TypeDefinitionIndex = 73760;
 
 	enum class Effect_Transform_OffsetType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CreateBattleTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FJDPLNHGOOI_CTOR_OFFSET UNITYSDK_OFFSET(0x166E5640)
-#define FJDPLNHGOOI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166E5670)
+#define FJDPLNHGOOI_CTOR_OFFSET UNITYSDK_OFFSET(0x17217440)
+#define FJDPLNHGOOI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17217470)
 
-inline static constexpr unsigned int FJDPLNHGOOI_TypeDefinitionIndex = 59283;
+inline static constexpr unsigned int FJDPLNHGOOI_TypeDefinitionIndex = 60415;
 
 	class FJDPLNHGOOI
 	{

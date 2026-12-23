@@ -3,10 +3,10 @@
 class MGNNDAHLACH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LIBCCMMAPLO_CTOR_OFFSET UNITYSDK_OFFSET(0xBF5A0C0)
-#define LIBCCMMAPLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF5A0F0)
+#define LIBCCMMAPLO_CTOR_OFFSET UNITYSDK_OFFSET(0xC6B8FB0)
+#define LIBCCMMAPLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6B8FE0)
 
-inline static constexpr unsigned int LIBCCMMAPLO_TypeDefinitionIndex = 55028;
+inline static constexpr unsigned int LIBCCMMAPLO_TypeDefinitionIndex = 56157;
 
 	class LIBCCMMAPLO
 	{

@@ -3,10 +3,10 @@
 namespace RPG::Client { class ByIsPlanetFesBusinessDayFinished; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FHAENILMBAB_CTOR_OFFSET UNITYSDK_OFFSET(0x16691890)
-#define FHAENILMBAB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x166918C0)
+#define FHAENILMBAB_CTOR_OFFSET UNITYSDK_OFFSET(0x171BFD70)
+#define FHAENILMBAB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x171BFDA0)
 
-inline static constexpr unsigned int FHAENILMBAB_TypeDefinitionIndex = 59221;
+inline static constexpr unsigned int FHAENILMBAB_TypeDefinitionIndex = 60353;
 
 	class FHAENILMBAB
 	{

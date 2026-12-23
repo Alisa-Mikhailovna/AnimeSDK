@@ -4,18 +4,18 @@
 class GEEMFDBDMDH;
 namespace System { class Object; }
 
-#define GEEMFDBDMDH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F743330)
-#define GEEMFDBDMDH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F743370)
-#define GEEMFDBDMDH___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F743380)
+#define GEEMFDBDMDH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20614130)
+#define GEEMFDBDMDH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20614170)
+#define GEEMFDBDMDH___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20614180)
 
-inline static constexpr unsigned int GEEMFDBDMDH___c_TypeDefinitionIndex = 30355;
+inline static constexpr unsigned int GEEMFDBDMDH___c_TypeDefinitionIndex = 31113;
 
 	class GEEMFDBDMDH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x584B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67A10);
 		}
 
 		static ::System::Void _cctor()

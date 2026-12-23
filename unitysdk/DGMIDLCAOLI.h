@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class UnlockMainStreamingSource; }
 
-#define DGMIDLCAOLI_CTOR_OFFSET UNITYSDK_OFFSET(0xF427030)
-#define DGMIDLCAOLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF427060)
+#define DGMIDLCAOLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1036D100)
+#define DGMIDLCAOLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1036D130)
 
-inline static constexpr unsigned int DGMIDLCAOLI_TypeDefinitionIndex = 60111;
+inline static constexpr unsigned int DGMIDLCAOLI_TypeDefinitionIndex = 61247;
 
 	class DGMIDLCAOLI
 	{

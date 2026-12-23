@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraShakeSpaceType_TypeDefinitionIndex = 16601;
+	inline static constexpr unsigned int VCameraShakeSpaceType_TypeDefinitionIndex = 17035;
 
 	enum class VCameraShakeSpaceType : ::System::Int32
 	{

@@ -5,11 +5,11 @@ namespace RPG::Client::NavMap { class ISubNavMap; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OGOGIDDNFOM_HINNOBMJGJA_OFFSET UNITYSDK_OFFSET(0xC717A90)
-#define OGOGIDDNFOM_NBOJEPKPDDF_OFFSET UNITYSDK_OFFSET(0xC718390)
-#define OGOGIDDNFOM_PAABEMLAHOL_OFFSET UNITYSDK_OFFSET(0xC717F00)
+#define OGOGIDDNFOM_HINNOBMJGJA_OFFSET UNITYSDK_OFFSET(0xCF40A80)
+#define OGOGIDDNFOM_NBOJEPKPDDF_OFFSET UNITYSDK_OFFSET(0xCF41380)
+#define OGOGIDDNFOM_PAABEMLAHOL_OFFSET UNITYSDK_OFFSET(0xCF40EF0)
 
-inline static constexpr unsigned int OGOGIDDNFOM_TypeDefinitionIndex = 76779;
+inline static constexpr unsigned int OGOGIDDNFOM_TypeDefinitionIndex = 78023;
 
 	class OGOGIDDNFOM : public ::System::Object
 	{

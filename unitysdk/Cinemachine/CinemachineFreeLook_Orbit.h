@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CINEMACHINE_CINEMACHINEFREELOOK_ORBIT_CTOR_OFFSET UNITYSDK_OFFSET(0xBA30)
+#define CINEMACHINE_CINEMACHINEFREELOOK_ORBIT_CTOR_OFFSET UNITYSDK_OFFSET(0xC030)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineFreeLook_Orbit_TypeDefinitionIndex = 40668;
+	inline static constexpr unsigned int CinemachineFreeLook_Orbit_TypeDefinitionIndex = 41327;
 
 	struct alignas(4) CinemachineFreeLook_Orbit
 	{

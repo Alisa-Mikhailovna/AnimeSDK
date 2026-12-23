@@ -3,10 +3,10 @@
 #include "unitysdk/ODLJOLJDLNI.h"
 namespace System { class String; }
 
-#define NEFPADIOLPB_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E6FD0)
-#define NEFPADIOLPB_HKILPOPCDPJ_OFFSET UNITYSDK_OFFSET(0xC3E6DA0)
+#define NEFPADIOLPB_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD9490)
+#define NEFPADIOLPB_HKILPOPCDPJ_OFFSET UNITYSDK_OFFSET(0xCBD9240)
 
-inline static constexpr unsigned int NEFPADIOLPB_TypeDefinitionIndex = 78682;
+inline static constexpr unsigned int NEFPADIOLPB_TypeDefinitionIndex = 79927;
 
 	class NEFPADIOLPB : public ::ODLJOLJDLNI
 	{

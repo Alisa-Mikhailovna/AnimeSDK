@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define INCONTROL_PRESERVEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CBFFBA0)
+#define INCONTROL_PRESERVEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA1B660)
 
 namespace InControl
 {
-	inline static constexpr unsigned int PreserveAttribute_TypeDefinitionIndex = 41887;
+	inline static constexpr unsigned int PreserveAttribute_TypeDefinitionIndex = 42545;
 
 	class PreserveAttribute : public ::System::Attribute
 	{

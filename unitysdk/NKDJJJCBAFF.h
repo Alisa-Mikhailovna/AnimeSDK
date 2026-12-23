@@ -6,18 +6,18 @@
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 
-#define NKDJJJCBAFF_CTOR_OFFSET UNITYSDK_OFFSET(0xC516720)
+#define NKDJJJCBAFF_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC48A0)
 
-inline static constexpr unsigned int NKDJJJCBAFF_TypeDefinitionIndex = 71622;
+inline static constexpr unsigned int NKDJJJCBAFF_TypeDefinitionIndex = 72832;
 
 	class NKDJJJCBAFF : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* NGOPIKCKJMA; // 0x10
-		::UnityEngine::RectTransform* NBJICLPDGFD; // 0x18
-		::UnityEngine::Vector3 BNGJDBHHMFO; // 0x20
-		::System::Single OLKEBGEMAOD; // 0x2C
-		::UnityEngine::Vector2 DPIJEOOFHIN; // 0x30
+		::UnityEngine::RectTransform* NBJICLPDGFD; // 0x10
+		::UnityEngine::Transform* NGOPIKCKJMA; // 0x18
+		::UnityEngine::Vector2 DPIJEOOFHIN; // 0x20
+		::System::Single OLKEBGEMAOD; // 0x28
+		::UnityEngine::Vector3 BNGJDBHHMFO; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NKDJJJCBAFF_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PauseRecordResetPositionReason_TypeDefinitionIndex = 44417;
+	inline static constexpr unsigned int PauseRecordResetPositionReason_TypeDefinitionIndex = 45075;
 
 	enum class PauseRecordResetPositionReason : ::System::Int32
 	{

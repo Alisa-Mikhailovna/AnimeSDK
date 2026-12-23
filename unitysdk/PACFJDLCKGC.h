@@ -4,11 +4,11 @@
 class GGHEGHCAIEH;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define PACFJDLCKGC_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC8C73F0)
-#define PACFJDLCKGC_CTOR_OFFSET UNITYSDK_OFFSET(0xC8C74B0)
-#define PACFJDLCKGC_LALPGEAJIHF_OFFSET UNITYSDK_OFFSET(0xC8C7350)
+#define PACFJDLCKGC_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD0D2A60)
+#define PACFJDLCKGC_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D2B20)
+#define PACFJDLCKGC_LALPGEAJIHF_OFFSET UNITYSDK_OFFSET(0xD0D29C0)
 
-inline static constexpr unsigned int PACFJDLCKGC_TypeDefinitionIndex = 82887;
+inline static constexpr unsigned int PACFJDLCKGC_TypeDefinitionIndex = 84795;
 
 	class PACFJDLCKGC : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 class PIILJCMOBLJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLLNMANFIPD_CTOR_OFFSET UNITYSDK_OFFSET(0x16A3F560)
-#define GLLNMANFIPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A3F590)
+#define GLLNMANFIPD_CTOR_OFFSET UNITYSDK_OFFSET(0x1755C080)
+#define GLLNMANFIPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1755C0B0)
 
-inline static constexpr unsigned int GLLNMANFIPD_TypeDefinitionIndex = 56888;
+inline static constexpr unsigned int GLLNMANFIPD_TypeDefinitionIndex = 58017;
 
 	class GLLNMANFIPD
 	{

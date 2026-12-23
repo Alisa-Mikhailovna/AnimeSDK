@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 class ADHIHGCOHME;
 class GHHJNCOAIJF;
-class GHHJNCOAIJF_KKHGKLOBDFN;
+class GHHJNCOAIJF_BEEPCBDDKNG;
 class IHGIENOHBMJ;
 namespace RPG::Client { class GridFightGameRef; }
 namespace RPG::Client { class GridFightGameRefData; }
@@ -12,23 +12,23 @@ namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB2B4B0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0__SENDGRIDFIGHTGETFAVOURLISTGAMEREFREQ_B__0_OFFSET UNITYSDK_OFFSET(0xDB2B4C0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0__SENDGRIDFIGHTGETFAVOURLISTGAMEREFREQ_B__1_OFFSET UNITYSDK_OFFSET(0xDB2B4F0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0__SENDGRIDFIGHTGETFAVOURLISTGAMEREFREQ_B__2_OFFSET UNITYSDK_OFFSET(0xDB2B5B0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0__SENDGRIDFIGHTGETFAVOURLISTGAMEREFREQ_B__3_OFFSET UNITYSDK_OFFSET(0xDB2B5F0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4AB760)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0__SENDGRIDFIGHTGETFAVOURLISTGAMEREFREQ_B__0_OFFSET UNITYSDK_OFFSET(0xE4B6B80)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0__SENDGRIDFIGHTGETFAVOURLISTGAMEREFREQ_B__1_OFFSET UNITYSDK_OFFSET(0xE4B6BB0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0__SENDGRIDFIGHTGETFAVOURLISTGAMEREFREQ_B__2_OFFSET UNITYSDK_OFFSET(0xE4B6C70)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0__SENDGRIDFIGHTGETFAVOURLISTGAMEREFREQ_B__3_OFFSET UNITYSDK_OFFSET(0xE4B6CB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRef___c__DisplayClass0_0_TypeDefinitionIndex = 66243;
+	inline static constexpr unsigned int GridFightGameRef___c__DisplayClass0_0_TypeDefinitionIndex = 67431;
 
 	class GridFightGameRef___c__DisplayClass0_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::GridFightGameRefData*>*>* callback; // 0x10
+		::RPG::Client::GridFightGameRef* __4__this; // 0x10
 		::GHHJNCOAIJF* req; // 0x18
-		::RPG::Client::GridFightGameRef* __4__this; // 0x20
-		::GHHJNCOAIJF_KKHGKLOBDFN* sendParams; // 0x28
+		::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::GridFightGameRefData*>*>* callback; // 0x20
+		::GHHJNCOAIJF_BEEPCBDDKNG* sendParams; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS0_0_CTOR_OFFSET))(this);

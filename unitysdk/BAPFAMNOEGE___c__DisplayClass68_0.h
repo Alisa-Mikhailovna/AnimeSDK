@@ -4,10 +4,10 @@
 class KNHCNPDALBB;
 class PJPPGJEDCOG;
 
-#define BAPFAMNOEGE___C__DISPLAYCLASS68_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D04CE0)
-#define BAPFAMNOEGE___C__DISPLAYCLASS68_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0x16D050F0)
+#define BAPFAMNOEGE___C__DISPLAYCLASS68_0_CTOR_OFFSET UNITYSDK_OFFSET(0x179624F0)
+#define BAPFAMNOEGE___C__DISPLAYCLASS68_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0x17962900)
 
-inline static constexpr unsigned int BAPFAMNOEGE___c__DisplayClass68_0_TypeDefinitionIndex = 82321;
+inline static constexpr unsigned int BAPFAMNOEGE___c__DisplayClass68_0_TypeDefinitionIndex = 84232;
 
 	class BAPFAMNOEGE___c__DisplayClass68_0 : public ::System::Object
 	{

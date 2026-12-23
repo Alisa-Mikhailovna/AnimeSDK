@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LMLNNHKJEIP;
 
-#define EFJKLLCCABF___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x14812730)
-#define EFJKLLCCABF___C__DISPLAYCLASS17_0___CREATEALLYPLAYER_B__0_OFFSET UNITYSDK_OFFSET(0x14812C10)
+#define EFJKLLCCABF___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x162EB970)
+#define EFJKLLCCABF___C__DISPLAYCLASS17_0___CREATEALLYPLAYER_B__0_OFFSET UNITYSDK_OFFSET(0x162EBE50)
 
-inline static constexpr unsigned int EFJKLLCCABF___c__DisplayClass17_0_TypeDefinitionIndex = 61700;
+inline static constexpr unsigned int EFJKLLCCABF___c__DisplayClass17_0_TypeDefinitionIndex = 62854;
 
 	class EFJKLLCCABF___c__DisplayClass17_0 : public ::System::Object
 	{

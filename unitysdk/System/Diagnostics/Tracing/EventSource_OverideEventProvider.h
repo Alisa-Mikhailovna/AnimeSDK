@@ -6,8 +6,8 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace System::Diagnostics::Tracing { class EventSource; }
 
-#define SYSTEM_DIAGNOSTICS_TRACING_EVENTSOURCE_OVERIDEEVENTPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D3710B0)
-#define SYSTEM_DIAGNOSTICS_TRACING_EVENTSOURCE_OVERIDEEVENTPROVIDER_ONCONTROLLERCOMMAND_OFFSET UNITYSDK_OFFSET(0x1D37D600)
+#define SYSTEM_DIAGNOSTICS_TRACING_EVENTSOURCE_OVERIDEEVENTPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E1AF870)
+#define SYSTEM_DIAGNOSTICS_TRACING_EVENTSOURCE_OVERIDEEVENTPROVIDER_ONCONTROLLERCOMMAND_OFFSET UNITYSDK_OFFSET(0x1E1BBE00)
 
 namespace System::Diagnostics::Tracing
 {
@@ -16,7 +16,7 @@ namespace System::Diagnostics::Tracing
 	class EventSource_OverideEventProvider : public ::System::Diagnostics::Tracing::EventProvider
 	{
 	public:
-		::System::Diagnostics::Tracing::EventSource* m_eventSource; // 0x50
+		::System::Diagnostics::Tracing::EventSource* m_eventSource; // 0x58
 		::System::Void _ctor(::System::Diagnostics::Tracing::EventSource* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Diagnostics::Tracing::EventSource*))((::PBYTE)hIl2Cpp + SYSTEM_DIAGNOSTICS_TRACING_EVENTSOURCE_OVERIDEEVENTPROVIDER_CTOR_OFFSET))(this, a1);

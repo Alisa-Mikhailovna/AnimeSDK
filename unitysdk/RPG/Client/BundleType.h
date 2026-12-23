@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BundleType_TypeDefinitionIndex = 42379;
+	inline static constexpr unsigned int BundleType_TypeDefinitionIndex = 43024;
 
 	enum class BundleType : ::System::Int32
 	{

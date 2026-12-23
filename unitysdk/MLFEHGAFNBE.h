@@ -4,7 +4,7 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-inline static constexpr unsigned int MLFEHGAFNBE_TypeDefinitionIndex = 76103;
+inline static constexpr unsigned int MLFEHGAFNBE_TypeDefinitionIndex = 77335;
 
 	struct alignas(8) MLFEHGAFNBE
 	{

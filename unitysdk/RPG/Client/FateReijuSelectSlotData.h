@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FateReijuDataItem; }
 
-#define RPG_CLIENT_FATEREIJUSELECTSLOTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD8757C0)
+#define RPG_CLIENT_FATEREIJUSELECTSLOTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE20D150)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateReijuSelectSlotData_TypeDefinitionIndex = 65566;
+	inline static constexpr unsigned int FateReijuSelectSlotData_TypeDefinitionIndex = 66754;
 
 	class FateReijuSelectSlotData : public ::System::Object
 	{

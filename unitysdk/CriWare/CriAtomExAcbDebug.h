@@ -5,12 +5,12 @@
 #include "unitysdk/CriWare/CriAtomExAcbDebug_AcbInfoForMarshaling.h"
 namespace CriWare { class CriAtomExAcb; }
 
-#define CRIWARE_CRIATOMEXACBDEBUG_CRIATOMEXACB_GETACBINFO_OFFSET UNITYSDK_OFFSET(0x1751F860)
-#define CRIWARE_CRIATOMEXACBDEBUG_GETACBINFO_OFFSET UNITYSDK_OFFSET(0x1751F7D0)
+#define CRIWARE_CRIATOMEXACBDEBUG_CRIATOMEXACB_GETACBINFO_OFFSET UNITYSDK_OFFSET(0x17E197B0)
+#define CRIWARE_CRIATOMEXACBDEBUG_GETACBINFO_OFFSET UNITYSDK_OFFSET(0x17E19720)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAcbDebug_TypeDefinitionIndex = 41166;
+	inline static constexpr unsigned int CriAtomExAcbDebug_TypeDefinitionIndex = 41824;
 
 	class CriAtomExAcbDebug : public ::System::Object
 	{

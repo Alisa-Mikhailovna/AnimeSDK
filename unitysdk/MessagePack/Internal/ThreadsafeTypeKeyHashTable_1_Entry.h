@@ -6,7 +6,7 @@ namespace System { class Type; }
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int ThreadsafeTypeKeyHashTable_1_Entry_TypeDefinitionIndex = 7312;
+	inline static constexpr unsigned int ThreadsafeTypeKeyHashTable_1_Entry_TypeDefinitionIndex = 7325;
 
 	template <typename T>
 	class ThreadsafeTypeKeyHashTable_1_Entry : public ::System::Object

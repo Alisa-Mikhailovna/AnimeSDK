@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define PVSSTAGEGRDHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD2800)
+#define PVSSTAGEGRDHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0xD501140)
 
-inline static constexpr unsigned int PvsStageGrdHandle_TypeDefinitionIndex = 48430;
+inline static constexpr unsigned int PvsStageGrdHandle_TypeDefinitionIndex = 49276;
 
 	class PvsStageGrdHandle : public ::UnityEngine::MonoBehaviour
 	{

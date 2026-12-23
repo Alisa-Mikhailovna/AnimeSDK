@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByHPSharedGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ANPEFPOPHJL_CTOR_OFFSET UNITYSDK_OFFSET(0x1671B3E0)
-#define ANPEFPOPHJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1671B4C0)
+#define ANPEFPOPHJL_CTOR_OFFSET UNITYSDK_OFFSET(0x1738B280)
+#define ANPEFPOPHJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1738B360)
 
-inline static constexpr unsigned int ANPEFPOPHJL_TypeDefinitionIndex = 56634;
+inline static constexpr unsigned int ANPEFPOPHJL_TypeDefinitionIndex = 57763;
 
 	class ANPEFPOPHJL
 	{

@@ -7,22 +7,22 @@ namespace Spine { class SkeletonData; }
 namespace Spine::Unity { class SkeletonDataAsset; }
 namespace System { class String; }
 
-#define SPINE_UNITY_SPINEATTACHMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE32C0)
-#define SPINE_UNITY_SPINEATTACHMENT_GETATTACHMENT_1_OFFSET UNITYSDK_OFFSET(0x1FFE35F0)
-#define SPINE_UNITY_SPINEATTACHMENT_GETATTACHMENT_OFFSET UNITYSDK_OFFSET(0x1FFE34E0)
-#define SPINE_UNITY_SPINEATTACHMENT_GETHIERARCHY_OFFSET UNITYSDK_OFFSET(0x1FFE3330)
+#define SPINE_UNITY_SPINEATTACHMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20EDE880)
+#define SPINE_UNITY_SPINEATTACHMENT_GETATTACHMENT_1_OFFSET UNITYSDK_OFFSET(0x20EDEBB0)
+#define SPINE_UNITY_SPINEATTACHMENT_GETATTACHMENT_OFFSET UNITYSDK_OFFSET(0x20EDEAA0)
+#define SPINE_UNITY_SPINEATTACHMENT_GETHIERARCHY_OFFSET UNITYSDK_OFFSET(0x20EDE8F0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SpineAttachment_TypeDefinitionIndex = 46174;
+	inline static constexpr unsigned int SpineAttachment_TypeDefinitionIndex = 47002;
 
 	class SpineAttachment : public ::Spine::Unity::SpineAttributeBase
 	{
 	public:
-		::System::String* skinField; // 0x28
-		::System::String* slotField; // 0x30
-		::System::Boolean currentSkinOnly; // 0x38
-		::System::Boolean placeholdersOnly; // 0x39
+		::System::String* slotField; // 0x28
+		::System::String* skinField; // 0x30
+		::System::Boolean placeholdersOnly; // 0x38
+		::System::Boolean currentSkinOnly; // 0x39
 		::System::Boolean returnAttachmentPath; // 0x3A
 		::System::Void _ctor(::System::Boolean a1, ::System::Boolean a2, ::System::Boolean a3, ::System::String* a4, ::System::String* a5, ::System::String* a6, ::System::Boolean a7, ::System::Boolean a8)
 		{

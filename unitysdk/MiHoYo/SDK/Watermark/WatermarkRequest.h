@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WATERMARK_WATERMARKREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x1D19EE20)
+#define MIHOYO_SDK_WATERMARK_WATERMARKREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC7C1B0)
 
 namespace MiHoYo::SDK::Watermark
 {
-	inline static constexpr unsigned int WatermarkRequest_TypeDefinitionIndex = 8885;
+	inline static constexpr unsigned int WatermarkRequest_TypeDefinitionIndex = 8992;
 
 	class WatermarkRequest : public ::System::Object
 	{
@@ -16,6 +16,7 @@ namespace MiHoYo::SDK::Watermark
 		::System::String* content; // 0x18
 		::System::Int32 height; // 0x20
 		::System::Int32 width; // 0x24
+		::System::Boolean tile_mode; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WATERMARK_WATERMARKREQUEST_CTOR_OFFSET))(this);

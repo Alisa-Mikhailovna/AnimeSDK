@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NVIDIA
 {
-	inline static constexpr unsigned int DLSSFeatureFlags_TypeDefinitionIndex = 5026;
+	inline static constexpr unsigned int DLSSFeatureFlags_TypeDefinitionIndex = 5038;
 
 	enum class DLSSFeatureFlags : ::System::Int32
 	{

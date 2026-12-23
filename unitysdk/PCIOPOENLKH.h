@@ -11,45 +11,45 @@ namespace RPG::Client { class ClockParkEffectDataItem; }
 namespace RPG::Client { class ClockParkEffectResult; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PCIOPOENLKH_BFFNDJAKKKP_OFFSET UNITYSDK_OFFSET(0xC906B70)
-#define PCIOPOENLKH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC907970)
-#define PCIOPOENLKH_CPJBOIAABOC_OFFSET UNITYSDK_OFFSET(0xC907230)
-#define PCIOPOENLKH_CTOR_OFFSET UNITYSDK_OFFSET(0xC907910)
-#define PCIOPOENLKH_EHMHKEJIHCB_OFFSET UNITYSDK_OFFSET(0xC906310)
-#define PCIOPOENLKH_EOAGNGPLECL_OFFSET UNITYSDK_OFFSET(0xC906620)
-#define PCIOPOENLKH_FGENHMAEACK_OFFSET UNITYSDK_OFFSET(0xC906280)
-#define PCIOPOENLKH_HFPGNPOPEDC_OFFSET UNITYSDK_OFFSET(0xC906960)
-#define PCIOPOENLKH_KJAEOCDLNDL_OFFSET UNITYSDK_OFFSET(0xC9075C0)
-#define PCIOPOENLKH_KNMKABAHANI_OFFSET UNITYSDK_OFFSET(0xC906F60)
-#define PCIOPOENLKH_LBBDMJFAENP_OFFSET UNITYSDK_OFFSET(0xC9067C0)
-#define PCIOPOENLKH_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xC9078C0)
+#define PCIOPOENLKH_BFFNDJAKKKP_OFFSET UNITYSDK_OFFSET(0xD1177B0)
+#define PCIOPOENLKH_CCTOR_OFFSET UNITYSDK_OFFSET(0xD1185B0)
+#define PCIOPOENLKH_CPJBOIAABOC_OFFSET UNITYSDK_OFFSET(0xD117E70)
+#define PCIOPOENLKH_CTOR_OFFSET UNITYSDK_OFFSET(0xD118550)
+#define PCIOPOENLKH_EHMHKEJIHCB_OFFSET UNITYSDK_OFFSET(0xD116F50)
+#define PCIOPOENLKH_EOAGNGPLECL_OFFSET UNITYSDK_OFFSET(0xD117260)
+#define PCIOPOENLKH_FGENHMAEACK_OFFSET UNITYSDK_OFFSET(0xD116EC0)
+#define PCIOPOENLKH_HFPGNPOPEDC_OFFSET UNITYSDK_OFFSET(0xD1175A0)
+#define PCIOPOENLKH_KJAEOCDLNDL_OFFSET UNITYSDK_OFFSET(0xD118200)
+#define PCIOPOENLKH_KNMKABAHANI_OFFSET UNITYSDK_OFFSET(0xD117BA0)
+#define PCIOPOENLKH_LBBDMJFAENP_OFFSET UNITYSDK_OFFSET(0xD117400)
+#define PCIOPOENLKH_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xD118500)
 
-inline static constexpr unsigned int PCIOPOENLKH_TypeDefinitionIndex = 62860;
+inline static constexpr unsigned int PCIOPOENLKH_TypeDefinitionIndex = 64036;
 
 	class PCIOPOENLKH : public ::System::Object
 	{
 	public:
-		::RPG::Client::ClockParkEffectResult* MCAKBCOEMNK; // 0x10
+		::RPG::Client::ClockParkEffectResult* DMEHDJIAAOF; // 0x10
 		::System::Collections::Generic::List_1<::RPG::Client::ClockParkActionDataItem*>* NAOBEKKJEAI; // 0x18
-		::RPG::Client::ClockParkEffectResult* DMEHDJIAAOF; // 0x20
-		static ::RPG::Client::ClockParkEffectResult** StaticGet_JGGFEMKMIFN()
-		{
-			return (::RPG::Client::ClockParkEffectResult**)UnitySDK::FromName("", "PCIOPOENLKH")->GetStaticField(0x65EF0);
-		}
-
+		::RPG::Client::ClockParkEffectResult* MCAKBCOEMNK; // 0x20
 		static ::RPG::Client::ClockParkEffectResult** StaticGet_LBOPBOPGLKH()
 		{
-			return (::RPG::Client::ClockParkEffectResult**)UnitySDK::FromName("", "PCIOPOENLKH")->GetStaticField(0x65EF8);
+			return (::RPG::Client::ClockParkEffectResult**)UnitySDK::FromName("", "PCIOPOENLKH")->GetStaticField(0x77680);
 		}
 
-		static ::RPG::Client::ClockParkEffectResult** StaticGet_GBMCOPHGNLH()
+		static ::RPG::Client::ClockParkEffectResult** StaticGet_JGGFEMKMIFN()
 		{
-			return (::RPG::Client::ClockParkEffectResult**)UnitySDK::FromName("", "PCIOPOENLKH")->GetStaticField(0x65F00);
+			return (::RPG::Client::ClockParkEffectResult**)UnitySDK::FromName("", "PCIOPOENLKH")->GetStaticField(0x77688);
 		}
 
 		static ::HDIHFIHMEIB** StaticGet_BMFCPIOJLPM()
 		{
-			return (::HDIHFIHMEIB**)UnitySDK::FromName("", "PCIOPOENLKH")->GetStaticField(0x65F08);
+			return (::HDIHFIHMEIB**)UnitySDK::FromName("", "PCIOPOENLKH")->GetStaticField(0x77690);
+		}
+
+		static ::RPG::Client::ClockParkEffectResult** StaticGet_GBMCOPHGNLH()
+		{
+			return (::RPG::Client::ClockParkEffectResult**)UnitySDK::FromName("", "PCIOPOENLKH")->GetStaticField(0x77698);
 		}
 
 		::System::Void _ctor()

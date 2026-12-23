@@ -6,16 +6,16 @@
 class ALDMDBEKHPL;
 class FJOADPKDFLC;
 
-#define ALDMDBEKHPL___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6C08E0)
-#define ALDMDBEKHPL___C__DISPLAYCLASS6_0__DETERMINEPRODUCTTRAITS_B__0_OFFSET UNITYSDK_OFFSET(0x1D6C0C30)
+#define ALDMDBEKHPL___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5039C0)
+#define ALDMDBEKHPL___C__DISPLAYCLASS6_0__DETERMINEPRODUCTTRAITS_B__0_OFFSET UNITYSDK_OFFSET(0x1E503D10)
 
-inline static constexpr unsigned int ALDMDBEKHPL___c__DisplayClass6_0_TypeDefinitionIndex = 42716;
+inline static constexpr unsigned int ALDMDBEKHPL___c__DisplayClass6_0_TypeDefinitionIndex = 43361;
 
 	class ALDMDBEKHPL___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::ALDMDBEKHPL* __4__this; // 0x10
-		::FJOADPKDFLC* targetTraitTypes; // 0x18
+		::FJOADPKDFLC* targetTraitTypes; // 0x10
+		::ALDMDBEKHPL* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ALDMDBEKHPL___C__DISPLAYCLASS6_0_CTOR_OFFSET))(this);

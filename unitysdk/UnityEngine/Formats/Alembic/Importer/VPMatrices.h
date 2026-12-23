@@ -5,31 +5,31 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Camera; }
 
-#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_VPMATRICES_CCTOR_OFFSET UNITYSDK_OFFSET(0x2042AF40)
-#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_VPMATRICES_GETPREVIOUS_OFFSET UNITYSDK_OFFSET(0x20421620)
-#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_VPMATRICES_GET_OFFSET UNITYSDK_OFFSET(0x204218F0)
-#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_VPMATRICES_SWAPMATRIXMAP_OFFSET UNITYSDK_OFFSET(0x2042AE50)
+#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_VPMATRICES_CCTOR_OFFSET UNITYSDK_OFFSET(0x213224A0)
+#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_VPMATRICES_GETPREVIOUS_OFFSET UNITYSDK_OFFSET(0x21318B80)
+#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_VPMATRICES_GET_OFFSET UNITYSDK_OFFSET(0x21318E50)
+#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_VPMATRICES_SWAPMATRIXMAP_OFFSET UNITYSDK_OFFSET(0x213223B0)
 
 namespace UnityEngine::Formats::Alembic::Importer
 {
-	inline static constexpr unsigned int VPMatrices_TypeDefinitionIndex = 46912;
+	inline static constexpr unsigned int VPMatrices_TypeDefinitionIndex = 47740;
 
 	class VPMatrices : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Camera*, ::UnityEngine::Matrix4x4>** StaticGet_s_currentVPMatrix()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Camera*, ::UnityEngine::Matrix4x4>**)UnitySDK::FromName("UnityEngine.Formats.Alembic.Importer", "VPMatrices")->GetStaticField(0x12160);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Camera*, ::UnityEngine::Matrix4x4>** StaticGet_s_previousVPMatrix()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Camera*, ::UnityEngine::Matrix4x4>**)UnitySDK::FromName("UnityEngine.Formats.Alembic.Importer", "VPMatrices")->GetStaticField(0x12168);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Camera*, ::UnityEngine::Matrix4x4>**)UnitySDK::FromName("UnityEngine.Formats.Alembic.Importer", "VPMatrices")->GetStaticField(0x61B90);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Camera*, ::UnityEngine::Matrix4x4>** StaticGet_s_currentVPMatrix()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Camera*, ::UnityEngine::Matrix4x4>**)UnitySDK::FromName("UnityEngine.Formats.Alembic.Importer", "VPMatrices")->GetStaticField(0x61B98);
 		}
 
 		static ::System::Int32* StaticGet_s_frameCount()
 		{
-			return (::System::Int32*)UnitySDK::FromName("UnityEngine.Formats.Alembic.Importer", "VPMatrices")->GetStaticField(0x3B20);
+			return (::System::Int32*)UnitySDK::FromName("UnityEngine.Formats.Alembic.Importer", "VPMatrices")->GetStaticField(0x14580);
 		}
 
 		static ::System::Void _cctor()

@@ -1,15 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GJALOMOKFKK_TypeDefinitionIndex = 28829;
+inline static constexpr unsigned int GJALOMOKFKK_TypeDefinitionIndex = 29589;
 
 	enum class GJALOMOKFKK : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		PIEIKABLBGP = 4971,
-		BLHBGPFPFGP = 4974,
-		KFNLNJMBIEL = 4931,
-		FBJCPGAIKEA = 4905,
-		ILFALHDGNGL = 4919,
-		KMIIDAOKIAL = 4987,
+		PIEIKABLBGP = 4933,
+		KMIIDAOKIAL = 4942,
+		ILFALHDGNGL = 4954,
+		KFNLNJMBIEL = 4996,
+		BLHBGPFPFGP = 4983,
+		FBJCPGAIKEA = 4973,
 	};

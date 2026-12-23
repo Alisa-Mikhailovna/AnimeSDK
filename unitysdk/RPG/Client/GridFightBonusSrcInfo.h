@@ -8,21 +8,21 @@ namespace RPG::Client { class GridFightPetPalConfig; }
 namespace RPG::Client { class GridFightPortalData; }
 namespace RPG::Client { class GridFightSpecialGoodConfig; }
 
-#define RPG_CLIENT_GRIDFIGHTBONUSSRCINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8DA70)
-#define RPG_CLIENT_GRIDFIGHTBONUSSRCINFO_GET_HASSRCNAME_OFFSET UNITYSDK_OFFSET(0xDA8D7D0)
-#define RPG_CLIENT_GRIDFIGHTBONUSSRCINFO_GET_SRCNAME_OFFSET UNITYSDK_OFFSET(0xDA8D860)
+#define RPG_CLIENT_GRIDFIGHTBONUSSRCINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE3EF0A0)
+#define RPG_CLIENT_GRIDFIGHTBONUSSRCINFO_GET_HASSRCNAME_OFFSET UNITYSDK_OFFSET(0xE4187E0)
+#define RPG_CLIENT_GRIDFIGHTBONUSSRCINFO_GET_SRCNAME_OFFSET UNITYSDK_OFFSET(0xE418870)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBonusSrcInfo_TypeDefinitionIndex = 65835;
+	inline static constexpr unsigned int GridFightBonusSrcInfo_TypeDefinitionIndex = 67023;
 
 	class GridFightBonusSrcInfo : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightSpecialGoodConfig* SpecialGood; // 0x10
-		::RPG::Client::GridFightAugmentConfig* Augment; // 0x18
-		::RPG::Client::GridFightPortalData* Portal; // 0x20
-		::RPG::Client::GridFightPetPalConfig* PetPal; // 0x28
+		::RPG::Client::GridFightAugmentConfig* Augment; // 0x10
+		::RPG::Client::GridFightSpecialGoodConfig* SpecialGood; // 0x18
+		::RPG::Client::GridFightPetPalConfig* PetPal; // 0x20
+		::RPG::Client::GridFightPortalData* Portal; // 0x28
 		::JJDFGMMMCMI SrcType; // 0x30
 		::System::Void _ctor()
 		{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BlockSetVisibility; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KJCNNFEBNCH_CTOR_OFFSET UNITYSDK_OFFSET(0xBCD7AC0)
-#define KJCNNFEBNCH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCD7AF0)
+#define KJCNNFEBNCH_CTOR_OFFSET UNITYSDK_OFFSET(0xC3D1B60)
+#define KJCNNFEBNCH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3D1B90)
 
-inline static constexpr unsigned int KJCNNFEBNCH_TypeDefinitionIndex = 57075;
+inline static constexpr unsigned int KJCNNFEBNCH_TypeDefinitionIndex = 58205;
 
 	class KJCNNFEBNCH
 	{

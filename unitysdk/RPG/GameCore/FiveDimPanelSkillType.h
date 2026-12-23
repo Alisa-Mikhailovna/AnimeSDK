@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPanelSkillType_TypeDefinitionIndex = 14277;
+	inline static constexpr unsigned int FiveDimPanelSkillType_TypeDefinitionIndex = 14643;
 
 	enum class FiveDimPanelSkillType : ::System::Int32
 	{

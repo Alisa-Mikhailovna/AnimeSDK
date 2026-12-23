@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class EquipmentItemData; }
 
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDDCFFC0)
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS49_0___COLLECTPILEEQUIPMENTS_B__0_OFFSET UNITYSDK_OFFSET(0xDDD06D0)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7751E0)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS49_0___COLLECTPILEEQUIPMENTS_B__0_OFFSET UNITYSDK_OFFSET(0xE7758F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeQuickGrowCalculator___c__DisplayClass49_0_TypeDefinitionIndex = 67655;
+	inline static constexpr unsigned int LightConeQuickGrowCalculator___c__DisplayClass49_0_TypeDefinitionIndex = 68847;
 
 	class LightConeQuickGrowCalculator___c__DisplayClass49_0 : public ::System::Object
 	{

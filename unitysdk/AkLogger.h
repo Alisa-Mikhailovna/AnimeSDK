@@ -5,17 +5,17 @@ class AkLogger;
 class AkLogger_ErrorLoggerInteropDelegate;
 namespace System { class String; }
 
-#define AKLOGGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2084CFF0)
-#define AKLOGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x2084C800)
-#define AKLOGGER_ERROR_OFFSET UNITYSDK_OFFSET(0x2084CE80)
-#define AKLOGGER_FINALIZE_OFFSET UNITYSDK_OFFSET(0x2084C9E0)
-#define AKLOGGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x2084C9B0)
-#define AKLOGGER_INIT_OFFSET UNITYSDK_OFFSET(0x2084CB60)
-#define AKLOGGER_MESSAGE_OFFSET UNITYSDK_OFFSET(0x2084CBA0)
-#define AKLOGGER_WARNING_OFFSET UNITYSDK_OFFSET(0x2084CD10)
-#define AKLOGGER_WWISEINTERNALLOGERROR_OFFSET UNITYSDK_OFFSET(0x2084C690)
+#define AKLOGGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x21743C60)
+#define AKLOGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x21743470)
+#define AKLOGGER_ERROR_OFFSET UNITYSDK_OFFSET(0x21743AF0)
+#define AKLOGGER_FINALIZE_OFFSET UNITYSDK_OFFSET(0x21743650)
+#define AKLOGGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x21743620)
+#define AKLOGGER_INIT_OFFSET UNITYSDK_OFFSET(0x217437D0)
+#define AKLOGGER_MESSAGE_OFFSET UNITYSDK_OFFSET(0x21743810)
+#define AKLOGGER_WARNING_OFFSET UNITYSDK_OFFSET(0x21743980)
+#define AKLOGGER_WWISEINTERNALLOGERROR_OFFSET UNITYSDK_OFFSET(0x21743300)
 
-inline static constexpr unsigned int AkLogger_TypeDefinitionIndex = 45921;
+inline static constexpr unsigned int AkLogger_TypeDefinitionIndex = 46749;
 
 	class AkLogger : public ::System::Object
 	{
@@ -23,7 +23,7 @@ inline static constexpr unsigned int AkLogger_TypeDefinitionIndex = 45921;
 		::AkLogger_ErrorLoggerInteropDelegate* errorLoggerDelegate; // 0x10
 		static ::AkLogger** StaticGet_ms_Instance()
 		{
-			return (::AkLogger**)UnitySDK::FromName("", "AkLogger")->GetStaticField(0x6DB80);
+			return (::AkLogger**)UnitySDK::FromName("", "AkLogger")->GetStaticField(0x52980);
 		}
 
 		::System::Void _ctor()

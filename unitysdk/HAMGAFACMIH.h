@@ -6,20 +6,20 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class ModifierAttachEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HAMGAFACMIH_CTOR_OFFSET UNITYSDK_OFFSET(0x16B19DB0)
-#define HAMGAFACMIH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B19DC0)
-#define HAMGAFACMIH_MKGEJPKAPLO_OFFSET UNITYSDK_OFFSET(0x16B1AE80)
-#define HAMGAFACMIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B19E00)
-#define HAMGAFACMIH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16B1AF80)
-#define HAMGAFACMIH_TICK_OFFSET UNITYSDK_OFFSET(0x16B1AFD0)
+#define HAMGAFACMIH_CTOR_OFFSET UNITYSDK_OFFSET(0x17639F50)
+#define HAMGAFACMIH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17639F60)
+#define HAMGAFACMIH_MKGEJPKAPLO_OFFSET UNITYSDK_OFFSET(0x1763B020)
+#define HAMGAFACMIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17639FA0)
+#define HAMGAFACMIH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1763B120)
+#define HAMGAFACMIH_TICK_OFFSET UNITYSDK_OFFSET(0x1763B170)
 
-inline static constexpr unsigned int HAMGAFACMIH_TypeDefinitionIndex = 56357;
+inline static constexpr unsigned int HAMGAFACMIH_TypeDefinitionIndex = 57486;
 
 	class HAMGAFACMIH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ModifierAttachEffect* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ModifierAttachEffect* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ModifierAttachEffect* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ModifierAttachEffect*))((::PBYTE)hIl2Cpp + HAMGAFACMIH_CTOR_OFFSET))(this, a1, a2);

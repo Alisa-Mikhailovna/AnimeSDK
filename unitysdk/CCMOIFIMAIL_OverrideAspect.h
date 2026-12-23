@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CCMOIFIMAIL_OverrideAspect_TypeDefinitionIndex = 75938;
+inline static constexpr unsigned int CCMOIFIMAIL_OverrideAspect_TypeDefinitionIndex = 77170;
 
 	enum class CCMOIFIMAIL_OverrideAspect : ::System::Int32
 	{

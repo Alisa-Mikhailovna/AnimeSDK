@@ -5,10 +5,10 @@
 namespace System { class Object; }
 namespace System { class TimeZone; }
 
-#define SYSTEM_TIMEZONE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2F1BC0)
-#define SYSTEM_TIMEZONE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2F1700)
-#define SYSTEM_TIMEZONE_GET_CURRENTTIMEZONE_OFFSET UNITYSDK_OFFSET(0x1D2F1710)
-#define SYSTEM_TIMEZONE_TOLOCALTIME_OFFSET UNITYSDK_OFFSET(0x1D2F18F0)
+#define SYSTEM_TIMEZONE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E130480)
+#define SYSTEM_TIMEZONE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E12FFC0)
+#define SYSTEM_TIMEZONE_GET_CURRENTTIMEZONE_OFFSET UNITYSDK_OFFSET(0x1E12FFD0)
+#define SYSTEM_TIMEZONE_TOLOCALTIME_OFFSET UNITYSDK_OFFSET(0x1E1301B0)
 
 namespace System
 {
@@ -17,19 +17,19 @@ namespace System
 	class TimeZone : public ::System::Object
 	{
 	public:
-		static ::System::TimeZone** StaticGet_currentTimeZone()
-		{
-			return (::System::TimeZone**)UnitySDK::FromName("System", "TimeZone")->GetStaticField(0x27DE0);
-		}
-
 		static ::System::Object** StaticGet_tz_lock()
 		{
-			return (::System::Object**)UnitySDK::FromName("System", "TimeZone")->GetStaticField(0x27DE8);
+			return (::System::Object**)UnitySDK::FromName("System", "TimeZone")->GetStaticField(0x2ABE0);
+		}
+
+		static ::System::TimeZone** StaticGet_currentTimeZone()
+		{
+			return (::System::TimeZone**)UnitySDK::FromName("System", "TimeZone")->GetStaticField(0x2ABE8);
 		}
 
 		static ::System::Int64* StaticGet_timezone_check()
 		{
-			return (::System::Int64*)UnitySDK::FromName("System", "TimeZone")->GetStaticField(0x81E0);
+			return (::System::Int64*)UnitySDK::FromName("System", "TimeZone")->GetStaticField(0x8D60);
 		}
 
 		::System::Void _ctor()

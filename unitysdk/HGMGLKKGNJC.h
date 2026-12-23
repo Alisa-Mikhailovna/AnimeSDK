@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByPreCalcStanceDamage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HGMGLKKGNJC_CTOR_OFFSET UNITYSDK_OFFSET(0x16BFB570)
-#define HGMGLKKGNJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BFB650)
+#define HGMGLKKGNJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1776F7A0)
+#define HGMGLKKGNJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1776F880)
 
-inline static constexpr unsigned int HGMGLKKGNJC_TypeDefinitionIndex = 56646;
+inline static constexpr unsigned int HGMGLKKGNJC_TypeDefinitionIndex = 57775;
 
 	class HGMGLKKGNJC
 	{

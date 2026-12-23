@@ -5,7 +5,7 @@ class IACMAMNKKNA;
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-inline static constexpr unsigned int IACMAMNKKNA___c__DisplayClass9_0_1_TypeDefinitionIndex = 50434;
+inline static constexpr unsigned int IACMAMNKKNA___c__DisplayClass9_0_1_TypeDefinitionIndex = 51291;
 
 	template <typename T>
 	class IACMAMNKKNA___c__DisplayClass9_0_1 : public ::System::Object

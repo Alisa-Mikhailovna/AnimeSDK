@@ -6,28 +6,28 @@ class GHHIAGDFMMN;
 namespace RPG::GameCore { class AdventureCharacterController; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define NCFKNKHGKKD_CCTOR_OFFSET UNITYSDK_OFFSET(0xC395DC0)
-#define NCFKNKHGKKD_CTOR_OFFSET UNITYSDK_OFFSET(0xC3956F0)
-#define NCFKNKHGKKD_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xC395DB0)
-#define NCFKNKHGKKD_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC395750)
-#define NCFKNKHGKKD_IEHGJKIODLM_OFFSET UNITYSDK_OFFSET(0xC3957A0)
+#define NCFKNKHGKKD_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB7F640)
+#define NCFKNKHGKKD_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7EF60)
+#define NCFKNKHGKKD_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xCB7F630)
+#define NCFKNKHGKKD_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xCB7EFC0)
+#define NCFKNKHGKKD_IEHGJKIODLM_OFFSET UNITYSDK_OFFSET(0xCB7F010)
 
-inline static constexpr unsigned int NCFKNKHGKKD_TypeDefinitionIndex = 58271;
+inline static constexpr unsigned int NCFKNKHGKKD_TypeDefinitionIndex = 59403;
 
 	class NCFKNKHGKKD : public ::BDENDNDOFLF
 	{
 	public:
-		::RPG::GameCore::AdventureCharacterController* CACEADPJLPB; // 0x68
-		::GHHIAGDFMMN* KCIMDDOEHJE; // 0x70
+		::GHHIAGDFMMN* KCIMDDOEHJE; // 0x68
+		::RPG::GameCore::AdventureCharacterController* CACEADPJLPB; // 0x70
 		::RPG::GameCore::AdventureModifierBehaviorFlag _Flag_k__BackingField; // 0x78
 		static ::System::Int32* StaticGet_GFHGDAAIKEL()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "NCFKNKHGKKD")->GetStaticField(0x6880);
+			return (::System::Int32*)UnitySDK::FromName("", "NCFKNKHGKKD")->GetStaticField(0x7EB0);
 		}
 
 		static ::System::Int32* StaticGet_EEFFFMLAANC()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "NCFKNKHGKKD")->GetStaticField(0x6884);
+			return (::System::Int32*)UnitySDK::FromName("", "NCFKNKHGKKD")->GetStaticField(0x7EB4);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1)

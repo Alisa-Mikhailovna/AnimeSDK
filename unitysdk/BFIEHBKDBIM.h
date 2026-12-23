@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetDamageSharedTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BFIEHBKDBIM_CTOR_OFFSET UNITYSDK_OFFSET(0xB7EE7D0)
-#define BFIEHBKDBIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7EE800)
+#define BFIEHBKDBIM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF0F4A0)
+#define BFIEHBKDBIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF0F4D0)
 
-inline static constexpr unsigned int BFIEHBKDBIM_TypeDefinitionIndex = 56569;
+inline static constexpr unsigned int BFIEHBKDBIM_TypeDefinitionIndex = 57698;
 
 	class BFIEHBKDBIM
 	{

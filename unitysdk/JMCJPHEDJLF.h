@@ -5,10 +5,10 @@
 class OECNJOAPCKO;
 namespace RPG::Client { class RogueTournPersonaStyleInfo; }
 
-#define JMCJPHEDJLF_CTOR_OFFSET UNITYSDK_OFFSET(0xBA89960)
-#define JMCJPHEDJLF_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xBA89970)
+#define JMCJPHEDJLF_CTOR_OFFSET UNITYSDK_OFFSET(0xC17A000)
+#define JMCJPHEDJLF_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xC17A010)
 
-inline static constexpr unsigned int JMCJPHEDJLF_TypeDefinitionIndex = 69055;
+inline static constexpr unsigned int JMCJPHEDJLF_TypeDefinitionIndex = 70256;
 
 	class JMCJPHEDJLF : public ::LIJALNGMHPK
 	{

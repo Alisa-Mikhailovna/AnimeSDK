@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KPDABHOKLNM_LineGlowBlendingMode_TypeDefinitionIndex = 72768;
+inline static constexpr unsigned int KPDABHOKLNM_LineGlowBlendingMode_TypeDefinitionIndex = 73983;
 
 	enum class KPDABHOKLNM_LineGlowBlendingMode : ::System::Int32
 	{

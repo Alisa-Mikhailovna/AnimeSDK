@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int ReplicationDormancy_TypeDefinitionIndex = 37804;
+	inline static constexpr unsigned int ReplicationDormancy_TypeDefinitionIndex = 38464;
 
 	enum class ReplicationDormancy : ::System::Byte
 	{

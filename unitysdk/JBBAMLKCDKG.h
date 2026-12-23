@@ -3,8 +3,8 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/Client/TextID.h"
 class AHDANEIIJML;
-class AHDANEIIJML_BBEEKLGNJLL;
-class FBECENEMLNO_ILIKDIHMNDH;
+class AHDANEIIJML_EFOONJMOFED;
+class FBECENEMLNO_IJABJLLPHJC;
 class FJFNJCPHFDM;
 class FOACJPEHDKO;
 namespace RPG::Client::MechCraft::ViewModel { class MechCraftTalentActorViewModel; }
@@ -16,26 +16,26 @@ namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JBBAMLKCDKG_BHKMCLHOILJ_OFFSET UNITYSDK_OFFSET(0xB898350)
-#define JBBAMLKCDKG_CTOR_OFFSET UNITYSDK_OFFSET(0xB897620)
-#define JBBAMLKCDKG_DMCGENFGCIP_OFFSET UNITYSDK_OFFSET(0xB897FC0)
-#define JBBAMLKCDKG_ENABKPNKLFO_OFFSET UNITYSDK_OFFSET(0xB898180)
-#define JBBAMLKCDKG_GPBOBBJFNKG_OFFSET UNITYSDK_OFFSET(0xB898470)
-#define JBBAMLKCDKG_MIOPHNALKFJ_OFFSET UNITYSDK_OFFSET(0xB898910)
-#define JBBAMLKCDKG_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xB897640)
+#define JBBAMLKCDKG_BHKMCLHOILJ_OFFSET UNITYSDK_OFFSET(0xBF6D870)
+#define JBBAMLKCDKG_CTOR_OFFSET UNITYSDK_OFFSET(0xBF6CB40)
+#define JBBAMLKCDKG_DMCGENFGCIP_OFFSET UNITYSDK_OFFSET(0xBF6D4E0)
+#define JBBAMLKCDKG_ENABKPNKLFO_OFFSET UNITYSDK_OFFSET(0xBF6D6A0)
+#define JBBAMLKCDKG_GPBOBBJFNKG_OFFSET UNITYSDK_OFFSET(0xBF6D990)
+#define JBBAMLKCDKG_MIOPHNALKFJ_OFFSET UNITYSDK_OFFSET(0xBF6DE30)
+#define JBBAMLKCDKG_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xBF6CB60)
 
-inline static constexpr unsigned int JBBAMLKCDKG_TypeDefinitionIndex = 82544;
+inline static constexpr unsigned int JBBAMLKCDKG_TypeDefinitionIndex = 84454;
 
 	class JBBAMLKCDKG : public ::System::Object
 	{
 	public:
-		::AHDANEIIJML_BBEEKLGNJLL* BAPFPEGJJHP; // 0x10
-		::FBECENEMLNO_ILIKDIHMNDH* NDEOLJBEHDM; // 0x18
-		::FJFNJCPHFDM* GKPHGLBPCKD; // 0x20
-		::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel_Factory* OOBELGDLFNK; // 0x28
-		::System::Void _ctor(::FJFNJCPHFDM* a1, ::AHDANEIIJML_BBEEKLGNJLL* a2, ::FBECENEMLNO_ILIKDIHMNDH* a3, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel_Factory* a4)
+		::FJFNJCPHFDM* GKPHGLBPCKD; // 0x10
+		::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel_Factory* OOBELGDLFNK; // 0x18
+		::AHDANEIIJML_EFOONJMOFED* BAPFPEGJJHP; // 0x20
+		::FBECENEMLNO_IJABJLLPHJC* NDEOLJBEHDM; // 0x28
+		::System::Void _ctor(::FJFNJCPHFDM* a1, ::AHDANEIIJML_EFOONJMOFED* a2, ::FBECENEMLNO_IJABJLLPHJC* a3, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel_Factory* a4)
 		{
-			return ((::System::Void(*)(::PVOID, ::FJFNJCPHFDM*, ::AHDANEIIJML_BBEEKLGNJLL*, ::FBECENEMLNO_ILIKDIHMNDH*, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel_Factory*))((::PBYTE)hIl2Cpp + JBBAMLKCDKG_CTOR_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::Void(*)(::PVOID, ::FJFNJCPHFDM*, ::AHDANEIIJML_EFOONJMOFED*, ::FBECENEMLNO_IJABJLLPHJC*, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel_Factory*))((::PBYTE)hIl2Cpp + JBBAMLKCDKG_CTOR_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::System::Void PKADDEPKJFN(::System::Func_1<::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel*>* a1, ::System::Action_1<::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel*>* a2, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointViewModel* a3, ::System::Collections::Generic::IReadOnlyList_1<::FOACJPEHDKO*>* a4, ::System::Collections::Generic::IReadOnlyList_1<::RPG::Client::MechCraft::ViewModel::MechCraftTalentActorViewModel*>* a5)

@@ -6,17 +6,17 @@ class INBHPLNBIOC;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define INBHPLNBIOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E10B5D0)
-#define INBHPLNBIOC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E10B610)
-#define INBHPLNBIOC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E10B570)
+#define INBHPLNBIOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF94E50)
+#define INBHPLNBIOC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF94E90)
+#define INBHPLNBIOC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF94DF0)
 
-inline static constexpr unsigned int INBHPLNBIOC_TypeDefinitionIndex = 23027;
+inline static constexpr unsigned int INBHPLNBIOC_TypeDefinitionIndex = 23675;
 
 	class INBHPLNBIOC : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::RPG::GameCore::DynamicFloat* KBAPBCNJHDB; // 0x20
+		::RPG::GameCore::DynamicFloat* KBAPBCNJHDB; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + INBHPLNBIOC_CTOR_OFFSET))(this);

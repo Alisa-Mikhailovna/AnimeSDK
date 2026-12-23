@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class Object; }
 
-#define MESSAGEPACK_MONOPROTECTIONDISPOSAL_CTOR_OFFSET UNITYSDK_OFFSET(0x3E5E3D0)
-#define MESSAGEPACK_MONOPROTECTIONDISPOSAL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x3E5E410)
+#define MESSAGEPACK_MONOPROTECTIONDISPOSAL_CTOR_OFFSET UNITYSDK_OFFSET(0x3EAB950)
+#define MESSAGEPACK_MONOPROTECTIONDISPOSAL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x3EAB990)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MonoProtectionDisposal_TypeDefinitionIndex = 7245;
+	inline static constexpr unsigned int MonoProtectionDisposal_TypeDefinitionIndex = 7258;
 
 	struct alignas(8) MonoProtectionDisposal
 	{

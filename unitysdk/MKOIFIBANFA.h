@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTriggeredBlockDamage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MKOIFIBANFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC25D110)
-#define MKOIFIBANFA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC25D140)
+#define MKOIFIBANFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC9EEBA0)
+#define MKOIFIBANFA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC9EEBD0)
 
-inline static constexpr unsigned int MKOIFIBANFA_TypeDefinitionIndex = 55863;
+inline static constexpr unsigned int MKOIFIBANFA_TypeDefinitionIndex = 56992;
 
 	class MKOIFIBANFA
 	{

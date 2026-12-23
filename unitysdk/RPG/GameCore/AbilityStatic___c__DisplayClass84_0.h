@@ -5,12 +5,12 @@
 #include "unitysdk/RPG/Client/TriggerEffectCallbackParams.h"
 namespace RPG::Client { class MonoEffect; }
 
-#define RPG_GAMECORE_ABILITYSTATIC___C__DISPLAYCLASS84_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEF89420)
-#define RPG_GAMECORE_ABILITYSTATIC___C__DISPLAYCLASS84_0__COMMONPROCESSADVENTUREHITEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xEFBBEC0)
+#define RPG_GAMECORE_ABILITYSTATIC___C__DISPLAYCLASS84_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF9807A0)
+#define RPG_GAMECORE_ABILITYSTATIC___C__DISPLAYCLASS84_0__COMMONPROCESSADVENTUREHITEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xF9B36C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityStatic___c__DisplayClass84_0_TypeDefinitionIndex = 55570;
+	inline static constexpr unsigned int AbilityStatic___c__DisplayClass84_0_TypeDefinitionIndex = 56699;
 
 	class AbilityStatic___c__DisplayClass84_0 : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class Camera; }
 
-#define RPG_CLIENT_TUTORIALRAYCASTFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0xEDAD8E0)
-#define RPG_CLIENT_TUTORIALRAYCASTFILTER_ISRAYCASTLOCATIONVALID_OFFSET UNITYSDK_OFFSET(0xEDAD790)
+#define RPG_CLIENT_TUTORIALRAYCASTFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0xF7A5ED0)
+#define RPG_CLIENT_TUTORIALRAYCASTFILTER_ISRAYCASTLOCATIONVALID_OFFSET UNITYSDK_OFFSET(0xF7A5D80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TutorialRaycastFilter_TypeDefinitionIndex = 70988;
+	inline static constexpr unsigned int TutorialRaycastFilter_TypeDefinitionIndex = 72194;
 
 	class TutorialRaycastFilter : public ::UnityEngine::MonoBehaviour
 	{

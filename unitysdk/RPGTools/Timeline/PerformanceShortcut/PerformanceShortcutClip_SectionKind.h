@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline::PerformanceShortcut
 {
-	inline static constexpr unsigned int PerformanceShortcutClip_SectionKind_TypeDefinitionIndex = 49690;
+	inline static constexpr unsigned int PerformanceShortcutClip_SectionKind_TypeDefinitionIndex = 50552;
 
 	enum class PerformanceShortcutClip_SectionKind : ::System::Int32
 	{

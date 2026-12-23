@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchBossHeadEffType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MPDFHGGCIKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F8DB0)
-#define MPDFHGGCIKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2F8DE0)
+#define MPDFHGGCIKB_CTOR_OFFSET UNITYSDK_OFFSET(0xCA972E0)
+#define MPDFHGGCIKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA97310)
 
-inline static constexpr unsigned int MPDFHGGCIKB_TypeDefinitionIndex = 56872;
+inline static constexpr unsigned int MPDFHGGCIKB_TypeDefinitionIndex = 58001;
 
 	class MPDFHGGCIKB
 	{

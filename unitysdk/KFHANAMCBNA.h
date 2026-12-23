@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KFHANAMCBNA_TypeDefinitionIndex = 55167;
+inline static constexpr unsigned int KFHANAMCBNA_TypeDefinitionIndex = 56296;
 
 	class KFHANAMCBNA
 	{

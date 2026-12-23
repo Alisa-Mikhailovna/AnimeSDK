@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ShotAnimMovementData; }
 
-#define GNBHHBLMAIM_CTOR_OFFSET UNITYSDK_OFFSET(0x16A7F130)
+#define GNBHHBLMAIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1759C820)
 
-inline static constexpr unsigned int GNBHHBLMAIM_TypeDefinitionIndex = 71605;
+inline static constexpr unsigned int GNBHHBLMAIM_TypeDefinitionIndex = 72811;
 
 	class GNBHHBLMAIM : public ::System::Object
 	{

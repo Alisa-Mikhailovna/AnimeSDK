@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BoomRobotGameplayState_TypeDefinitionIndex = 53649;
+	inline static constexpr unsigned int BoomRobotGameplayState_TypeDefinitionIndex = 54777;
 
 	enum class BoomRobotGameplayState : ::System::Int32
 	{

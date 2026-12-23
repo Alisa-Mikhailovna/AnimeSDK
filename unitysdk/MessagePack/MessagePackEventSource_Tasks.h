@@ -4,7 +4,7 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MessagePackEventSource_Tasks_TypeDefinitionIndex = 7181;
+	inline static constexpr unsigned int MessagePackEventSource_Tasks_TypeDefinitionIndex = 7194;
 
 	class MessagePackEventSource_Tasks : public ::System::Object
 	{

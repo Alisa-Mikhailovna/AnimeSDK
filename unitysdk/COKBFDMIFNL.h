@@ -4,10 +4,10 @@
 class PCPDHLJDDLH;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define COKBFDMIFNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD7170)
-#define COKBFDMIFNL_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x1DBD70D0)
+#define COKBFDMIFNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA448F0)
+#define COKBFDMIFNL_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x1EA44850)
 
-inline static constexpr unsigned int COKBFDMIFNL_TypeDefinitionIndex = 43073;
+inline static constexpr unsigned int COKBFDMIFNL_TypeDefinitionIndex = 43721;
 
 	class COKBFDMIFNL : public ::System::Object
 	{

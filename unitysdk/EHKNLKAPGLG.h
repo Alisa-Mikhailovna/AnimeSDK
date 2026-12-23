@@ -4,10 +4,10 @@
 #include "unitysdk/IGCJIEGAOLH.h"
 class KHDJLEELKHD;
 
-#define EHKNLKAPGLG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x163AD250)
-#define EHKNLKAPGLG_CTOR_OFFSET UNITYSDK_OFFSET(0x163AD3A0)
+#define EHKNLKAPGLG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16EA0560)
+#define EHKNLKAPGLG_CTOR_OFFSET UNITYSDK_OFFSET(0x16EA06A0)
 
-inline static constexpr unsigned int EHKNLKAPGLG_TypeDefinitionIndex = 64060;
+inline static constexpr unsigned int EHKNLKAPGLG_TypeDefinitionIndex = 65238;
 
 	class EHKNLKAPGLG : public ::System::Object
 	{

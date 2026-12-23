@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsFirstChallengeBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MPOJIDPOLHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC304C00)
-#define MPOJIDPOLHM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC304C30)
+#define MPOJIDPOLHM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAA33B0)
+#define MPOJIDPOLHM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCAA33E0)
 
-inline static constexpr unsigned int MPOJIDPOLHM_TypeDefinitionIndex = 55824;
+inline static constexpr unsigned int MPOJIDPOLHM_TypeDefinitionIndex = 56953;
 
 	class MPOJIDPOLHM
 	{

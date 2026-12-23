@@ -6,13 +6,13 @@ namespace RPG::GameCore { class FiveDimDanmuManagerConfig; }
 namespace RPG::GameCore { class FiveDimDanmuTrack; }
 namespace RPG::GameCore { class FiveDimDanmuTrackGroup; }
 
-#define RPG_GAMECORE_FIVEDIMDANMUMANAGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C4670)
-#define RPG_GAMECORE_FIVEDIMDANMUMANAGERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8C4680)
-#define RPG_GAMECORE_FIVEDIMDANMUMANAGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C4620)
+#define RPG_GAMECORE_FIVEDIMDANMUMANAGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F758270)
+#define RPG_GAMECORE_FIVEDIMDANMUMANAGERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F758280)
+#define RPG_GAMECORE_FIVEDIMDANMUMANAGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F758220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimDanmuManagerConfig_TypeDefinitionIndex = 18988;
+	inline static constexpr unsigned int FiveDimDanmuManagerConfig_TypeDefinitionIndex = 19608;
 
 	class FiveDimDanmuManagerConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

@@ -4,11 +4,11 @@
 namespace RPG::Client { class SwordTrainingGameInstance; }
 namespace RPG::GameCore { class SwordTrainingEffectRow; }
 
-#define JOGBPGMLEGO_CFINKMFANFE_OFFSET UNITYSDK_OFFSET(0xBACC4A0)
-#define JOGBPGMLEGO_CTOR_OFFSET UNITYSDK_OFFSET(0xBACC3C0)
-#define JOGBPGMLEGO_FMPJJHKCNGG_OFFSET UNITYSDK_OFFSET(0xBACC400)
+#define JOGBPGMLEGO_CFINKMFANFE_OFFSET UNITYSDK_OFFSET(0xC1BD3E0)
+#define JOGBPGMLEGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BD300)
+#define JOGBPGMLEGO_FMPJJHKCNGG_OFFSET UNITYSDK_OFFSET(0xC1BD340)
 
-inline static constexpr unsigned int JOGBPGMLEGO_TypeDefinitionIndex = 77356;
+inline static constexpr unsigned int JOGBPGMLEGO_TypeDefinitionIndex = 78600;
 
 	class JOGBPGMLEGO : public ::System::Object
 	{

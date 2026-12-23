@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableAdvEntityIgnoreAirshipCarCollision; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BKDCPJBCMEP_CTOR_OFFSET UNITYSDK_OFFSET(0xC103D40)
-#define BKDCPJBCMEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC103D70)
+#define BKDCPJBCMEP_CTOR_OFFSET UNITYSDK_OFFSET(0xC815030)
+#define BKDCPJBCMEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC815060)
 
-inline static constexpr unsigned int BKDCPJBCMEP_TypeDefinitionIndex = 53886;
+inline static constexpr unsigned int BKDCPJBCMEP_TypeDefinitionIndex = 55015;
 
 	class BKDCPJBCMEP
 	{

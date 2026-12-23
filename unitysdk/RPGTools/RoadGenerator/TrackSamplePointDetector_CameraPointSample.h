@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPGTOOLS_ROADGENERATOR_TRACKSAMPLEPOINTDETECTOR_CAMERAPOINTSAMPLE_CTOR_OFFSET UNITYSDK_OFFSET(0xF381D70)
+#define RPGTOOLS_ROADGENERATOR_TRACKSAMPLEPOINTDETECTOR_CAMERAPOINTSAMPLE_CTOR_OFFSET UNITYSDK_OFFSET(0xFD55A30)
 
 namespace RPGTools::RoadGenerator
 {
-	inline static constexpr unsigned int TrackSamplePointDetector_CameraPointSample_TypeDefinitionIndex = 49923;
+	inline static constexpr unsigned int TrackSamplePointDetector_CameraPointSample_TypeDefinitionIndex = 50785;
 
 	class TrackSamplePointDetector_CameraPointSample : public ::System::Object
 	{

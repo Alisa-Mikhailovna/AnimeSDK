@@ -6,17 +6,17 @@ class CLPDEPEIOOP;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define CLPDEPEIOOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EECE8E0)
-#define CLPDEPEIOOP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EECE920)
-#define CLPDEPEIOOP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EECE880)
+#define CLPDEPEIOOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD83CD0)
+#define CLPDEPEIOOP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD83D10)
+#define CLPDEPEIOOP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD83C70)
 
-inline static constexpr unsigned int CLPDEPEIOOP_TypeDefinitionIndex = 23628;
+inline static constexpr unsigned int CLPDEPEIOOP_TypeDefinitionIndex = 24276;
 
 	class CLPDEPEIOOP : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::Il2CppArray<::RPG::GameCore::TurnState>* DIFLOKJFCEO; // 0x20
+		::Il2CppArray<::RPG::GameCore::TurnState>* DIFLOKJFCEO; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
 		::System::Boolean GEOPPFCKACN; // 0x28
 		::System::Boolean ICADPILMFPK; // 0x29
 		::System::Void _ctor()

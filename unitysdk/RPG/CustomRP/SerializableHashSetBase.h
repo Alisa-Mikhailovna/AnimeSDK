@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CUSTOMRP_SERIALIZABLEHASHSETBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xEF53D80)
+#define RPG_CUSTOMRP_SERIALIZABLEHASHSETBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xF94B220)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int SerializableHashSetBase_TypeDefinitionIndex = 52965;
+	inline static constexpr unsigned int SerializableHashSetBase_TypeDefinitionIndex = 54077;
 
 	class SerializableHashSetBase : public ::System::Object
 	{

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class ByIsRogueTournCurRoomFinish; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GNCKJPIEAHL_CTOR_OFFSET UNITYSDK_OFFSET(0x16A80E70)
-#define GNCKJPIEAHL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16A80F50)
+#define GNCKJPIEAHL_CTOR_OFFSET UNITYSDK_OFFSET(0x1759E560)
+#define GNCKJPIEAHL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1759E640)
 
-inline static constexpr unsigned int GNCKJPIEAHL_TypeDefinitionIndex = 59224;
+inline static constexpr unsigned int GNCKJPIEAHL_TypeDefinitionIndex = 60356;
 
 	class GNCKJPIEAHL
 	{

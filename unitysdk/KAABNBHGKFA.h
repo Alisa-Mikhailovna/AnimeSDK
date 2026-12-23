@@ -3,10 +3,10 @@
 #include "unitysdk/BOIKIMJHDHK.h"
 #include "unitysdk/CAHKKMIFGGB.h"
 
-#define KAABNBHGKFA_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xBB53320)
-#define KAABNBHGKFA_CTOR_OFFSET UNITYSDK_OFFSET(0xBB53410)
+#define KAABNBHGKFA_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xC1EF8B0)
+#define KAABNBHGKFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1EF9A0)
 
-inline static constexpr unsigned int KAABNBHGKFA_TypeDefinitionIndex = 66505;
+inline static constexpr unsigned int KAABNBHGKFA_TypeDefinitionIndex = 67697;
 
 	class KAABNBHGKFA : public ::BOIKIMJHDHK
 	{

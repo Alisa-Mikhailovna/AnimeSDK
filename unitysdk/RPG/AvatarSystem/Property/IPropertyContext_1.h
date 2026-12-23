@@ -3,7 +3,7 @@
 
 namespace RPG::AvatarSystem::Property
 {
-	inline static constexpr unsigned int IPropertyContext_1_TypeDefinitionIndex = 53110;
+	inline static constexpr unsigned int IPropertyContext_1_TypeDefinitionIndex = 54222;
 
 	template <typename T>
 	class IPropertyContext_1

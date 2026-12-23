@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class OfferingLevelUnlockConfigRow; }
 
-#define RPG_GAMECORE_OFFERINGLEVELUNLOCKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF7A70)
-#define RPG_GAMECORE_OFFERINGLEVELUNLOCKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAF78F0)
+#define RPG_GAMECORE_OFFERINGLEVELUNLOCKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A2060)
+#define RPG_GAMECORE_OFFERINGLEVELUNLOCKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9A1EE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OfferingLevelUnlockConfigRow_TypeDefinitionIndex = 14452;
+	inline static constexpr unsigned int OfferingLevelUnlockConfigRow_TypeDefinitionIndex = 14818;
 
 	class OfferingLevelUnlockConfigRow : public ::System::Object
 	{

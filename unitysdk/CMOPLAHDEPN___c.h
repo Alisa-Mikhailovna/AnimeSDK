@@ -4,18 +4,18 @@
 class CMOPLAHDEPN;
 namespace System { class Object; }
 
-#define CMOPLAHDEPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3FDC70)
-#define CMOPLAHDEPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3FDCA0)
-#define CMOPLAHDEPN___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F3FDCB0)
+#define CMOPLAHDEPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202CB4F0)
+#define CMOPLAHDEPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202CB520)
+#define CMOPLAHDEPN___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x202CB530)
 
-inline static constexpr unsigned int CMOPLAHDEPN___c_TypeDefinitionIndex = 27506;
+inline static constexpr unsigned int CMOPLAHDEPN___c_TypeDefinitionIndex = 28224;
 
 	class CMOPLAHDEPN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A070);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CB0);
 		}
 
 		static ::System::Void _cctor()

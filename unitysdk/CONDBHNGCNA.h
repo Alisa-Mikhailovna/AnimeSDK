@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define CONDBHNGCNA_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
-#define CONDBHNGCNA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xFAA20)
+#define CONDBHNGCNA_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
+#define CONDBHNGCNA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x101A60)
 
-inline static constexpr unsigned int CONDBHNGCNA_TypeDefinitionIndex = 69372;
+inline static constexpr unsigned int CONDBHNGCNA_TypeDefinitionIndex = 70573;
 
 	struct alignas(4) CONDBHNGCNA
 	{

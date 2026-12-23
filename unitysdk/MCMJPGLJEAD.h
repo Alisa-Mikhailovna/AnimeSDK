@@ -8,11 +8,11 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class WWWForm; }
 
-#define MCMJPGLJEAD_HAHPHBCDJDL_OFFSET UNITYSDK_OFFSET(0xC134910)
-#define MCMJPGLJEAD_HPNALECGMKC_OFFSET UNITYSDK_OFFSET(0xC134B80)
-#define MCMJPGLJEAD_JMBFEFDBFNK_OFFSET UNITYSDK_OFFSET(0xC134A20)
+#define MCMJPGLJEAD_HAHPHBCDJDL_OFFSET UNITYSDK_OFFSET(0xC8B5360)
+#define MCMJPGLJEAD_HPNALECGMKC_OFFSET UNITYSDK_OFFSET(0xC8B55D0)
+#define MCMJPGLJEAD_JMBFEFDBFNK_OFFSET UNITYSDK_OFFSET(0xC8B5470)
 
-inline static constexpr unsigned int MCMJPGLJEAD_TypeDefinitionIndex = 50743;
+inline static constexpr unsigned int MCMJPGLJEAD_TypeDefinitionIndex = 51600;
 
 	class MCMJPGLJEAD : public ::System::Object
 	{

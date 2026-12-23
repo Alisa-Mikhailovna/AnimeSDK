@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/KeyCode.h"
 
-#define SRDEBUGGER_SETTINGS_KEYBOARDSHORTCUT_CTOR_OFFSET UNITYSDK_OFFSET(0x20002B20)
+#define SRDEBUGGER_SETTINGS_KEYBOARDSHORTCUT_CTOR_OFFSET UNITYSDK_OFFSET(0x20EFE040)
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int Settings_KeyboardShortcut_TypeDefinitionIndex = 38907;
+	inline static constexpr unsigned int Settings_KeyboardShortcut_TypeDefinitionIndex = 39566;
 
 	class Settings_KeyboardShortcut : public ::System::Object
 	{

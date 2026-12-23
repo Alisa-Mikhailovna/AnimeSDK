@@ -9,21 +9,21 @@ namespace RPG::Client { class PipelineCameraEngine; }
 namespace RPG::Client { class PipelineCameraGlobalConfig; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define MDILEMALGNC_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC15C120)
-#define MDILEMALGNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC15C110)
-#define MDILEMALGNC_FMLAODJELFJ_OFFSET UNITYSDK_OFFSET(0xC15C2C0)
-#define MDILEMALGNC_JBIKAAECIEL_OFFSET UNITYSDK_OFFSET(0xC15C270)
-#define MDILEMALGNC_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC15C1E0)
+#define MDILEMALGNC_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC8DE440)
+#define MDILEMALGNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC8DE430)
+#define MDILEMALGNC_FMLAODJELFJ_OFFSET UNITYSDK_OFFSET(0xC8DE5E0)
+#define MDILEMALGNC_JBIKAAECIEL_OFFSET UNITYSDK_OFFSET(0xC8DE590)
+#define MDILEMALGNC_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC8DE500)
 
-inline static constexpr unsigned int MDILEMALGNC_TypeDefinitionIndex = 71567;
+inline static constexpr unsigned int MDILEMALGNC_TypeDefinitionIndex = 72773;
 
 	class MDILEMALGNC : public ::System::Object
 	{
 	public:
-		::RPG::Client::PipelineCameraEngine* CFCHNJIKNCH; // 0x10
-		::RPG::Client::CameraModuleConfigCollection* OLJOLFIABHF; // 0x18
-		::RPG::Client::PipelineCameraGlobalConfig* LNJOKGMKCCH; // 0x20
-		::RPG::Client::CameraDataAndFlags* FJCAKOIDONG; // 0x28
+		::RPG::Client::CameraModuleConfigCollection* OLJOLFIABHF; // 0x10
+		::RPG::Client::PipelineCameraEngine* CFCHNJIKNCH; // 0x18
+		::RPG::Client::CameraDataAndFlags* FJCAKOIDONG; // 0x20
+		::RPG::Client::PipelineCameraGlobalConfig* LNJOKGMKCCH; // 0x28
 		::RPG::Client::CameraModuleType GMPGDEINODK; // 0x30
 		::System::Void _ctor()
 		{

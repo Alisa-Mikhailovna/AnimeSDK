@@ -7,11 +7,11 @@ class OPJIPMIPKNL;
 namespace RPG::Client::ComicDessert { class ComicDessertComicUnlockViewModel; }
 namespace System { class String; }
 
-#define GPNJIGCAGNO_CTOR_OFFSET UNITYSDK_OFFSET(0x16AE78F0)
-#define GPNJIGCAGNO_DPFOPKIHKNO_OFFSET UNITYSDK_OFFSET(0x16AE7B30)
-#define GPNJIGCAGNO_JMAEMEFEPHB_OFFSET UNITYSDK_OFFSET(0x16AE7970)
+#define GPNJIGCAGNO_CTOR_OFFSET UNITYSDK_OFFSET(0x17610A10)
+#define GPNJIGCAGNO_DPFOPKIHKNO_OFFSET UNITYSDK_OFFSET(0x17610C50)
+#define GPNJIGCAGNO_JMAEMEFEPHB_OFFSET UNITYSDK_OFFSET(0x17610A90)
 
-inline static constexpr unsigned int GPNJIGCAGNO_TypeDefinitionIndex = 77101;
+inline static constexpr unsigned int GPNJIGCAGNO_TypeDefinitionIndex = 78345;
 
 	class GPNJIGCAGNO : public ::System::Object
 	{

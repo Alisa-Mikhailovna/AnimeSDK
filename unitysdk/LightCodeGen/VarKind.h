@@ -3,7 +3,7 @@
 
 namespace LightCodeGen
 {
-	inline static constexpr unsigned int VarKind_TypeDefinitionIndex = 50113;
+	inline static constexpr unsigned int VarKind_TypeDefinitionIndex = 50970;
 
 	enum class VarKind : ::System::Int32
 	{

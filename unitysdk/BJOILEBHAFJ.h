@@ -4,10 +4,10 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BJOILEBHAFJ_GJCFNGNKFMG_OFFSET UNITYSDK_OFFSET(0xC0FA770)
-#define BJOILEBHAFJ_KFCEIGKPKBP_OFFSET UNITYSDK_OFFSET(0xC0FAB40)
+#define BJOILEBHAFJ_GJCFNGNKFMG_OFFSET UNITYSDK_OFFSET(0xC80B900)
+#define BJOILEBHAFJ_KFCEIGKPKBP_OFFSET UNITYSDK_OFFSET(0xC80BCA0)
 
-inline static constexpr unsigned int BJOILEBHAFJ_TypeDefinitionIndex = 60960;
+inline static constexpr unsigned int BJOILEBHAFJ_TypeDefinitionIndex = 62097;
 
 	class BJOILEBHAFJ : public ::System::Object
 	{

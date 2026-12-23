@@ -15,35 +15,36 @@ namespace Cysharp::Threading::Tasks { class UniTask_DelayRealtimePromise; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_CCTOR_OFFSET UNITYSDK_OFFSET(0x203F95D0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_CREATE_OFFSET UNITYSDK_OFFSET(0x203F28F0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_CTOR_OFFSET UNITYSDK_OFFSET(0x203F96D0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_GETRESULT_OFFSET UNITYSDK_OFFSET(0x203F96E0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0x203F98B0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_GET_NEXTNODE_OFFSET UNITYSDK_OFFSET(0x203F95C0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x203F9A20)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0x203F9A00)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_TRYRETURN_OFFSET UNITYSDK_OFFSET(0x203F9810)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_UNSAFEGETSTATUS_OFFSET UNITYSDK_OFFSET(0x203F9980)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_CCTOR_OFFSET UNITYSDK_OFFSET(0x212F1E60)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_CREATE_OFFSET UNITYSDK_OFFSET(0x212EB9F0)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_CTOR_OFFSET UNITYSDK_OFFSET(0x212F1F60)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_GETRESULT_OFFSET UNITYSDK_OFFSET(0x212F1F70)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0x212F2140)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_GET_NEXTNODE_OFFSET UNITYSDK_OFFSET(0x212F1E50)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x212F2240)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0x212F2220)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_TRYRETURN_OFFSET UNITYSDK_OFFSET(0x212F20A0)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYREALTIMEPROMISE_UNSAFEGETSTATUS_OFFSET UNITYSDK_OFFSET(0x212F21D0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_DelayRealtimePromise_TypeDefinitionIndex = 39169;
+	inline static constexpr unsigned int UniTask_DelayRealtimePromise_TypeDefinitionIndex = 39828;
 
 	class UniTask_DelayRealtimePromise : public ::System::Object
 	{
 	public:
-		::Cysharp::Threading::Tasks::UniTaskCompletionSourceCore_1<::Cysharp::Threading::Tasks::AsyncUnit> core; // 0x10
+		::System::Threading::CancellationTokenRegistration cancellationTokenRegistration; // 0x10
+		::Cysharp::Threading::Tasks::UniTask_DelayRealtimePromise* nextNode; // 0x28
+		::Cysharp::Threading::Tasks::UniTaskCompletionSourceCore_1<::Cysharp::Threading::Tasks::AsyncUnit> core; // 0x30
 		::System::Byte _padding0[0x18];
-		::Cysharp::Threading::Tasks::UniTask_DelayRealtimePromise* nextNode; // 0x30
-		::System::Threading::CancellationTokenRegistration cancellationTokenRegistration; // 0x38
 		::System::Threading::CancellationToken cancellationToken; // 0x50
 		::System::Int64 delayTimeSpanTicks; // 0x58
-		::Cysharp::Threading::Tasks::Internal::ValueStopwatch stopwatch; // 0x60
-		::System::Boolean cancelImmediately; // 0x68
+		::System::Boolean cancelImmediately; // 0x60
+		::System::Byte _padding1[0x7];
+		::Cysharp::Threading::Tasks::Internal::ValueStopwatch stopwatch; // 0x68
 		static ::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>* StaticGet_pool()
 		{
-			return (::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>*)UnitySDK::FromName("Cysharp.Threading.Tasks", "DelayRealtimePromise")->GetStaticField(0x3A1E0);
+			return (::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>*)UnitySDK::FromName("Cysharp.Threading.Tasks", "DelayRealtimePromise")->GetStaticField(0xEFC0);
 		}
 
 		static ::System::Void _cctor()

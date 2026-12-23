@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CoastinfoWaveMonoPlugin_TileMappingClipmapRings_TypeDefinitionIndex = 72909;
+	inline static constexpr unsigned int CoastinfoWaveMonoPlugin_TileMappingClipmapRings_TypeDefinitionIndex = 74124;
 
 	enum class CoastinfoWaveMonoPlugin_TileMappingClipmapRings : ::System::Int32
 	{

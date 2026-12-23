@@ -7,15 +7,15 @@ namespace System { class String; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigDataPoolDictionaryKeysStringKey_1__GetEnumerator_d__3_TypeDefinitionIndex = 10773;
+	inline static constexpr unsigned int ConfigDataPoolDictionaryKeysStringKey_1__GetEnumerator_d__3_TypeDefinitionIndex = 11064;
 
-	template <typename T1, typename T2, typename T3>
+	template <typename T>
 	class ConfigDataPoolDictionaryKeysStringKey_1__GetEnumerator_d__3 : public ::System::Object
 	{
 	public:
 		::System::Int32 __1__state; // 0x0
 		::System::String* __2__current; // 0x0
-		::RPG::GameCore::ConfigDataPoolDictionaryKeysStringKey_1<T1> __4__this; // 0x0
-		::RPG::GameCore::ConfigDataPoolDictionaryEnumeratorStringKey_1<T1> _e_5__2; // 0x0
+		::RPG::GameCore::ConfigDataPoolDictionaryKeysStringKey_1<T> __4__this; // 0x0
+		::RPG::GameCore::ConfigDataPoolDictionaryEnumeratorStringKey_1<T> _e_5__2; // 0x0
 	};
 }

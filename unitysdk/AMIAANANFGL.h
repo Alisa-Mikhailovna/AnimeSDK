@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DestroyPropTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AMIAANANFGL_CTOR_OFFSET UNITYSDK_OFFSET(0x163F0D50)
-#define AMIAANANFGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163F0D80)
+#define AMIAANANFGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1709C020)
+#define AMIAANANFGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1709C050)
 
-inline static constexpr unsigned int AMIAANANFGL_TypeDefinitionIndex = 59317;
+inline static constexpr unsigned int AMIAANANFGL_TypeDefinitionIndex = 60449;
 
 	class AMIAANANFGL
 	{

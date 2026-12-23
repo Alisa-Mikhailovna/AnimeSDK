@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int FocusType_TypeDefinitionIndex = 5177;
+	inline static constexpr unsigned int FocusType_TypeDefinitionIndex = 5189;
 
 	enum class FocusType : ::System::Int32
 	{

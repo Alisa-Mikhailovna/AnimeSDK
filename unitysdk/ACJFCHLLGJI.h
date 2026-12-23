@@ -4,11 +4,11 @@ namespace RPG::GameCore { class OpenFarmElement; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define ACJFCHLLGJI_CTOR_OFFSET UNITYSDK_OFFSET(0xB789700)
-#define ACJFCHLLGJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB789750)
-#define ACJFCHLLGJI__ONPAGECONFIRMCLOSE_OFFSET UNITYSDK_OFFSET(0xB789B00)
+#define ACJFCHLLGJI_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD3FA0)
+#define ACJFCHLLGJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAD3FF0)
+#define ACJFCHLLGJI__ONPAGECONFIRMCLOSE_OFFSET UNITYSDK_OFFSET(0xBAD43A0)
 
-inline static constexpr unsigned int ACJFCHLLGJI_TypeDefinitionIndex = 59496;
+inline static constexpr unsigned int ACJFCHLLGJI_TypeDefinitionIndex = 60630;
 
 	class ACJFCHLLGJI
 	{

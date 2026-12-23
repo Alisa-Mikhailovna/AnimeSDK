@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KOKEEMJDHNG_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xBDF3C50)
-#define KOKEEMJDHNG_CTOR_OFFSET UNITYSDK_OFFSET(0xBDF4290)
-#define KOKEEMJDHNG_HJHFDEPFEED_OFFSET UNITYSDK_OFFSET(0xBDF3CE0)
-#define KOKEEMJDHNG_PAOCHKMFNPI_OFFSET UNITYSDK_OFFSET(0xBDF3730)
+#define KOKEEMJDHNG_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xC508900)
+#define KOKEEMJDHNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC508F40)
+#define KOKEEMJDHNG_HJHFDEPFEED_OFFSET UNITYSDK_OFFSET(0xC508990)
+#define KOKEEMJDHNG_PAOCHKMFNPI_OFFSET UNITYSDK_OFFSET(0xC508410)
 
-inline static constexpr unsigned int KOKEEMJDHNG_TypeDefinitionIndex = 81953;
+inline static constexpr unsigned int KOKEEMJDHNG_TypeDefinitionIndex = 83864;
 
 	class KOKEEMJDHNG : public ::System::Object
 	{

@@ -8,12 +8,12 @@ namespace RPG::GameCore { class SkillCustomReadyConfig; }
 namespace RPG::GameCore { class VCameraConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SKILLCUSTOMREADYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED00F50)
-#define RPG_GAMECORE_SKILLCUSTOMREADYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED00C80)
+#define RPG_GAMECORE_SKILLCUSTOMREADYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC48930)
+#define RPG_GAMECORE_SKILLCUSTOMREADYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC48660)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillCustomReadyConfig_TypeDefinitionIndex = 18347;
+	inline static constexpr unsigned int SkillCustomReadyConfig_TypeDefinitionIndex = 18967;
 
 	class SkillCustomReadyConfig : public ::RPG::GameCore::JsonConfig
 	{

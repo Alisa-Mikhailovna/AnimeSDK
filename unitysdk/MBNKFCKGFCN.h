@@ -6,17 +6,17 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MBNKFCKGFCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE6060)
+#define MBNKFCKGFCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936BC0)
 
-inline static constexpr unsigned int MBNKFCKGFCN_TypeDefinitionIndex = 43228;
+inline static constexpr unsigned int MBNKFCKGFCN_TypeDefinitionIndex = 43876;
 
 	class MBNKFCKGFCN : public ::System::Object
 	{
 	public:
 		::GIDAHJNMBKE ODEPGMAFHKI; // 0x10
 		::System::String* EJAGLEMAIKI; // 0x18
-		::RPG::Client::LittleGame::Match3::Match3PVEGameResult JCHFCNFHCMM; // 0x20
-		::MHCOBFJNNJB AFNFLDNKCNP; // 0x24
+		::MHCOBFJNNJB AFNFLDNKCNP; // 0x20
+		::RPG::Client::LittleGame::Match3::Match3PVEGameResult JCHFCNFHCMM; // 0x5C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MBNKFCKGFCN_CTOR_OFFSET))(this);

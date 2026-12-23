@@ -7,27 +7,27 @@ class JPHLJKCLBIJ;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define JCLLCEJLODJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xB8EA8D0)
-#define JCLLCEJLODJ_DJGOFKCPNGH_OFFSET UNITYSDK_OFFSET(0xB8EA760)
-#define JCLLCEJLODJ_FPDKCDDLHEF_OFFSET UNITYSDK_OFFSET(0xB8EA860)
-#define JCLLCEJLODJ_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xB8EA510)
-#define JCLLCEJLODJ_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xB8EA3F0)
-#define JCLLCEJLODJ_LDHAAHGMOKF_OFFSET UNITYSDK_OFFSET(0xB8EA7D0)
-#define JCLLCEJLODJ_LHOPBHMPAPE_OFFSET UNITYSDK_OFFSET(0xB8EA630)
+#define JCLLCEJLODJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xBFC8960)
+#define JCLLCEJLODJ_DJGOFKCPNGH_OFFSET UNITYSDK_OFFSET(0xBFC87F0)
+#define JCLLCEJLODJ_FPDKCDDLHEF_OFFSET UNITYSDK_OFFSET(0xBFC88F0)
+#define JCLLCEJLODJ_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xBFC85A0)
+#define JCLLCEJLODJ_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBFC8480)
+#define JCLLCEJLODJ_LDHAAHGMOKF_OFFSET UNITYSDK_OFFSET(0xBFC8860)
+#define JCLLCEJLODJ_LHOPBHMPAPE_OFFSET UNITYSDK_OFFSET(0xBFC86C0)
 
-inline static constexpr unsigned int JCLLCEJLODJ_TypeDefinitionIndex = 63611;
+inline static constexpr unsigned int JCLLCEJLODJ_TypeDefinitionIndex = 64788;
 
 	class JCLLCEJLODJ : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Queue_1<::JPHLJKCLBIJ*>** StaticGet_HBBFNNKHKBE()
-		{
-			return (::System::Collections::Generic::Queue_1<::JPHLJKCLBIJ*>**)UnitySDK::FromName("", "JCLLCEJLODJ")->GetStaticField(0x65EC0);
-		}
-
 		static ::System::Collections::Generic::Queue_1<::JPHLJKCLBIJ*>** StaticGet_ILDGNOBOEOA()
 		{
-			return (::System::Collections::Generic::Queue_1<::JPHLJKCLBIJ*>**)UnitySDK::FromName("", "JCLLCEJLODJ")->GetStaticField(0x65EC8);
+			return (::System::Collections::Generic::Queue_1<::JPHLJKCLBIJ*>**)UnitySDK::FromName("", "JCLLCEJLODJ")->GetStaticField(0x785D0);
+		}
+
+		static ::System::Collections::Generic::Queue_1<::JPHLJKCLBIJ*>** StaticGet_HBBFNNKHKBE()
+		{
+			return (::System::Collections::Generic::Queue_1<::JPHLJKCLBIJ*>**)UnitySDK::FromName("", "JCLLCEJLODJ")->GetStaticField(0x785D8);
 		}
 
 		static ::System::Void _cctor()

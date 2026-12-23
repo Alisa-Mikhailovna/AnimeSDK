@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PIIJJEDBAAK_CTOR_OFFSET UNITYSDK_OFFSET(0xCB91430)
-#define PIIJJEDBAAK_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xCB91390)
+#define PIIJJEDBAAK_CTOR_OFFSET UNITYSDK_OFFSET(0xD3AE740)
+#define PIIJJEDBAAK_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xD3AE6A0)
 
-inline static constexpr unsigned int PIIJJEDBAAK_TypeDefinitionIndex = 63868;
+inline static constexpr unsigned int PIIJJEDBAAK_TypeDefinitionIndex = 65045;
 
 	class PIIJJEDBAAK : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_MONOABOVESWITCH_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BD5C0)
+#define RPG_CLIENT_MONOABOVESWITCH_CTOR_OFFSET UNITYSDK_OFFSET(0xEB70420)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoAboveSwitch_TypeDefinitionIndex = 75222;
+	inline static constexpr unsigned int MonoAboveSwitch_TypeDefinitionIndex = 76454;
 
 	class MonoAboveSwitch : public ::UnityEngine::MonoBehaviour
 	{

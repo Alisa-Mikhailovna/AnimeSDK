@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/AirshipCarDetectTrigger.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_AIRSHIPCARDETECTACCELTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xCFAB650)
-#define RPG_CLIENT_AIRSHIPCARDETECTACCELTRIGGER_TICK_OFFSET UNITYSDK_OFFSET(0xCFAB2C0)
+#define RPG_CLIENT_AIRSHIPCARDETECTACCELTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xD89BA60)
+#define RPG_CLIENT_AIRSHIPCARDETECTACCELTRIGGER_TICK_OFFSET UNITYSDK_OFFSET(0xD89B6A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AirshipCarDetectAccelTrigger_TypeDefinitionIndex = 61092;
+	inline static constexpr unsigned int AirshipCarDetectAccelTrigger_TypeDefinitionIndex = 62229;
 
 	class AirshipCarDetectAccelTrigger : public ::RPG::Client::AirshipCarDetectTrigger
 	{

@@ -7,13 +7,13 @@
 namespace RPGTools::Timeline { class AmbientTextData; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_AMBIENTTEXTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF385370)
-#define RPGTOOLS_TIMELINE_AMBIENTTEXTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF385500)
-#define RPGTOOLS_TIMELINE_AMBIENTTEXTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF385360)
+#define RPGTOOLS_TIMELINE_AMBIENTTEXTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD58F20)
+#define RPGTOOLS_TIMELINE_AMBIENTTEXTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD590B0)
+#define RPGTOOLS_TIMELINE_AMBIENTTEXTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD58F10)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AmbientTextClip_TypeDefinitionIndex = 48877;
+	inline static constexpr unsigned int AmbientTextClip_TypeDefinitionIndex = 49726;
 
 	class AmbientTextClip : public ::UnityEngine::Playables::PlayableAsset
 	{

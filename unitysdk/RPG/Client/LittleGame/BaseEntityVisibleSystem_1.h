@@ -15,7 +15,7 @@ namespace System { class String; }
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int BaseEntityVisibleSystem_1_TypeDefinitionIndex = 43060;
+	inline static constexpr unsigned int BaseEntityVisibleSystem_1_TypeDefinitionIndex = 43706;
 
 	template <typename T>
 	class BaseEntityVisibleSystem_1 : public ::System::Object

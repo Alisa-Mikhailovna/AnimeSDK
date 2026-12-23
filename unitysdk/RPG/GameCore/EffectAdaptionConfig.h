@@ -7,12 +7,12 @@ namespace RPG::GameCore { class EffectAdaptionConfig; }
 namespace RPG::GameCore { class MaterialPropertyAdaptionConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EFFECTADAPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86C730)
-#define RPG_GAMECORE_EFFECTADAPTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86C4B0)
+#define RPG_GAMECORE_EFFECTADAPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7015B0)
+#define RPG_GAMECORE_EFFECTADAPTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F701330)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectAdaptionConfig_TypeDefinitionIndex = 16671;
+	inline static constexpr unsigned int EffectAdaptionConfig_TypeDefinitionIndex = 17106;
 
 	class EffectAdaptionConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceAvatarTalkRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAKERACEAVATARTALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E75CF90)
-#define RPG_GAMECORE_CAKERACEAVATARTALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E75CD00)
+#define RPG_GAMECORE_CAKERACEAVATARTALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F60BBF0)
+#define RPG_GAMECORE_CAKERACEAVATARTALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F60B960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceAvatarTalkRow_TypeDefinitionIndex = 11043;
+	inline static constexpr unsigned int CakeRaceAvatarTalkRow_TypeDefinitionIndex = 11375;
 
 	class CakeRaceAvatarTalkRow : public ::System::Object
 	{

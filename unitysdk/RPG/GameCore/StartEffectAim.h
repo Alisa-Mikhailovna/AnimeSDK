@@ -6,13 +6,13 @@ namespace RPG::GameCore { class StartEffectAim; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STARTEFFECTAIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2E540)
-#define RPG_GAMECORE_STARTEFFECTAIM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED2E550)
-#define RPG_GAMECORE_STARTEFFECTAIM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED2E510)
+#define RPG_GAMECORE_STARTEFFECTAIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC76F00)
+#define RPG_GAMECORE_STARTEFFECTAIM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC76F10)
+#define RPG_GAMECORE_STARTEFFECTAIM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC76ED0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StartEffectAim_TypeDefinitionIndex = 22863;
+	inline static constexpr unsigned int StartEffectAim_TypeDefinitionIndex = 23511;
 
 	class StartEffectAim : public ::RPG::GameCore::TaskConfig
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MPJFIPNGENE_WorkProcessResult_TypeDefinitionIndex = 45105;
+inline static constexpr unsigned int MPJFIPNGENE_WorkProcessResult_TypeDefinitionIndex = 45828;
 
 	enum class MPJFIPNGENE_WorkProcessResult : ::System::Int32
 	{

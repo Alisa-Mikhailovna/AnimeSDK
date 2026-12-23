@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TAMonoPlugin_1_TypeDefinitionIndex = 72751;
+	inline static constexpr unsigned int TAMonoPlugin_1_TypeDefinitionIndex = 73966;
 
 	template <typename T>
 	class TAMonoPlugin_1 : public ::RPG::Client::TAMonoBase

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ForbidAdvCableReason_TypeDefinitionIndex = 58564;
+	inline static constexpr unsigned int ForbidAdvCableReason_TypeDefinitionIndex = 59695;
 
 	enum class ForbidAdvCableReason : ::System::Int32
 	{

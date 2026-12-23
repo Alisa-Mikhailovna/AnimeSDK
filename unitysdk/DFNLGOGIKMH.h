@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DFNLGOGIKMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6CF550)
+#define DFNLGOGIKMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E512580)
 
-inline static constexpr unsigned int DFNLGOGIKMH_TypeDefinitionIndex = 42884;
+inline static constexpr unsigned int DFNLGOGIKMH_TypeDefinitionIndex = 43529;
 
 	class DFNLGOGIKMH : public ::System::Object
 	{

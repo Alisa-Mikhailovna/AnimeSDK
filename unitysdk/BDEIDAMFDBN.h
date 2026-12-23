@@ -10,17 +10,17 @@ namespace RPG::Client::Prop { class RubikCubePuzzleCube; }
 namespace RPG::GameCore { class GameEntity; }
 namespace UnityEngine { class GameObject; }
 
-#define BDEIDAMFDBN_CTOR_OFFSET UNITYSDK_OFFSET(0x170BB500)
-#define BDEIDAMFDBN_PPEGOIODAKI_1_OFFSET UNITYSDK_OFFSET(0x170BB3D0)
-#define BDEIDAMFDBN_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0x170BB250)
+#define BDEIDAMFDBN_CTOR_OFFSET UNITYSDK_OFFSET(0xBB25A40)
+#define BDEIDAMFDBN_PPEGOIODAKI_1_OFFSET UNITYSDK_OFFSET(0xBB25910)
+#define BDEIDAMFDBN_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0xBB25790)
 
-inline static constexpr unsigned int BDEIDAMFDBN_TypeDefinitionIndex = 81603;
+inline static constexpr unsigned int BDEIDAMFDBN_TypeDefinitionIndex = 83508;
 
 	class BDEIDAMFDBN : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* DECBKALIAHF; // 0x10
-		::RPG::Client::Prop::RubikCubePuzzleBrick* IDMPPJCHPAM; // 0x18
+		::RPG::Client::Prop::RubikCubePuzzleBrick* IDMPPJCHPAM; // 0x10
+		::UnityEngine::GameObject* DECBKALIAHF; // 0x18
 		::System::Int32 DBBKDKFEKPP; // 0x20
 		::System::Void _ctor()
 		{

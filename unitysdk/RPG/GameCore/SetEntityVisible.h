@@ -7,13 +7,13 @@ namespace RPG::GameCore { class SetEntityVisible; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETENTITYVISIBLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC3DA0)
-#define RPG_GAMECORE_SETENTITYVISIBLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC3DB0)
-#define RPG_GAMECORE_SETENTITYVISIBLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC3D60)
+#define RPG_GAMECORE_SETENTITYVISIBLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB6B3F0)
+#define RPG_GAMECORE_SETENTITYVISIBLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB6B400)
+#define RPG_GAMECORE_SETENTITYVISIBLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB6B3B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetEntityVisible_TypeDefinitionIndex = 20937;
+	inline static constexpr unsigned int SetEntityVisible_TypeDefinitionIndex = 21584;
 
 	class SetEntityVisible : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,31 +4,31 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_TOAST___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D16BDE0)
-#define MIHOYO_SDK_TOAST___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D16BE20)
-#define MIHOYO_SDK_TOAST___C__SHOWPLUGINUI_B__7_0_OFFSET UNITYSDK_OFFSET(0x1D16BE30)
-#define MIHOYO_SDK_TOAST___C__SHOW_B__8_1_OFFSET UNITYSDK_OFFSET(0x1D16BED0)
+#define MIHOYO_SDK_TOAST___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFB7B20)
+#define MIHOYO_SDK_TOAST___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB7B60)
+#define MIHOYO_SDK_TOAST___C__SHOWPLUGINUI_B__7_0_OFFSET UNITYSDK_OFFSET(0x1DFB7B70)
+#define MIHOYO_SDK_TOAST___C__SHOW_B__8_1_OFFSET UNITYSDK_OFFSET(0x1DFB7C10)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Toast___c_TypeDefinitionIndex = 8238;
+	inline static constexpr unsigned int Toast___c_TypeDefinitionIndex = 8285;
 
 	class Toast___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__8_1()
-		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1EF10);
-		}
-
 		static ::System::Action** StaticGet___9__7_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1EF18);
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x122A0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1EF20);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x122A8);
+		}
+
+		static ::System::Action** StaticGet___9__8_1()
+		{
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x122B0);
 		}
 
 		static ::System::Void _cctor()

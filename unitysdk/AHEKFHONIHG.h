@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 
-#define AHEKFHONIHG_EANLBKFHHAP_OFFSET UNITYSDK_OFFSET(0xF13D5A0)
+#define AHEKFHONIHG_EANLBKFHHAP_OFFSET UNITYSDK_OFFSET(0xF584B40)
 
-inline static constexpr unsigned int AHEKFHONIHG_TypeDefinitionIndex = 79205;
+inline static constexpr unsigned int AHEKFHONIHG_TypeDefinitionIndex = 80450;
 
 	class AHEKFHONIHG : public ::System::Object
 	{

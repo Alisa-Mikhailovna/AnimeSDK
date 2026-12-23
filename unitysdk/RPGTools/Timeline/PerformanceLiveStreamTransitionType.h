@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int PerformanceLiveStreamTransitionType_TypeDefinitionIndex = 49210;
+	inline static constexpr unsigned int PerformanceLiveStreamTransitionType_TypeDefinitionIndex = 50067;
 
 	enum class PerformanceLiveStreamTransitionType : ::System::Int32
 	{

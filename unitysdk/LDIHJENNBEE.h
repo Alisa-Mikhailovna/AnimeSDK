@@ -7,10 +7,10 @@ namespace RPG::GameCore { class BaseLittleGameAbilityEffectConfig; }
 namespace RPG::GameCore { class BaseLittleGameAbilityTargetSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LDIHJENNBEE_BBBLNNFJFIB_OFFSET UNITYSDK_OFFSET(0x3E7AAF0)
-#define LDIHJENNBEE_CGIFAKIIDID_OFFSET UNITYSDK_OFFSET(0x3E7AA90)
+#define LDIHJENNBEE_BBBLNNFJFIB_OFFSET UNITYSDK_OFFSET(0x3EC89A0)
+#define LDIHJENNBEE_CGIFAKIIDID_OFFSET UNITYSDK_OFFSET(0x3EC8940)
 
-inline static constexpr unsigned int LDIHJENNBEE_TypeDefinitionIndex = 38063;
+inline static constexpr unsigned int LDIHJENNBEE_TypeDefinitionIndex = 38723;
 
 	struct alignas(8) LDIHJENNBEE
 	{

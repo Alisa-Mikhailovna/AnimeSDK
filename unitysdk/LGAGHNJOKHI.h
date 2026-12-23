@@ -5,18 +5,18 @@ class BICNOEEBFNC;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LGAGHNJOKHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB9AE0)
+#define LGAGHNJOKHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E909CF0)
 
-inline static constexpr unsigned int LGAGHNJOKHI_TypeDefinitionIndex = 44171;
+inline static constexpr unsigned int LGAGHNJOKHI_TypeDefinitionIndex = 44829;
 
 	class LGAGHNJOKHI : public ::System::Object
 	{
 	public:
-		::BICNOEEBFNC* MPBILLMIJFB; // 0x10
-		::BICNOEEBFNC* PACHKOJNGDM; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::BICNOEEBFNC*>* HJLNFLFCKJP; // 0x20
-		::BICNOEEBFNC* APIKHHFLDJE; // 0x28
-		::BICNOEEBFNC* MKOJHNDJAJC; // 0x30
+		::BICNOEEBFNC* PACHKOJNGDM; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::BICNOEEBFNC*>* HJLNFLFCKJP; // 0x18
+		::BICNOEEBFNC* MPBILLMIJFB; // 0x20
+		::BICNOEEBFNC* MKOJHNDJAJC; // 0x28
+		::BICNOEEBFNC* APIKHHFLDJE; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LGAGHNJOKHI_CTOR_OFFSET))(this);

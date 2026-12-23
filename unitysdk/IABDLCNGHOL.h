@@ -10,11 +10,11 @@ namespace RPG::GameCore { class BaseLittleGameAbilityEffectConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IABDLCNGHOL_CTOR_OFFSET UNITYSDK_OFFSET(0x16DA68B0)
-#define IABDLCNGHOL_EXECUTE_OFFSET UNITYSDK_OFFSET(0x16DA5EC0)
-#define IABDLCNGHOL_FPJMPMFGMII_OFFSET UNITYSDK_OFFSET(0x16DA6300)
+#define IABDLCNGHOL_CTOR_OFFSET UNITYSDK_OFFSET(0x178E9450)
+#define IABDLCNGHOL_EXECUTE_OFFSET UNITYSDK_OFFSET(0x178E8A50)
+#define IABDLCNGHOL_FPJMPMFGMII_OFFSET UNITYSDK_OFFSET(0x178E8E90)
 
-inline static constexpr unsigned int IABDLCNGHOL_TypeDefinitionIndex = 79679;
+inline static constexpr unsigned int IABDLCNGHOL_TypeDefinitionIndex = 81260;
 
 	class IABDLCNGHOL : public ::System::Object
 	{

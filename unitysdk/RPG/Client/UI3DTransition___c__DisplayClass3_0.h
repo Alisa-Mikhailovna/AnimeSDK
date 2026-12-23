@@ -4,12 +4,12 @@
 namespace RPG::Client { class IUI3DController; }
 namespace RPG::Client { class UI3DControllerConfig; }
 
-#define RPG_CLIENT_UI3DTRANSITION___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEDD50E0)
-#define RPG_CLIENT_UI3DTRANSITION___C__DISPLAYCLASS3_0__EXECUTESHOW_B__0_OFFSET UNITYSDK_OFFSET(0xEDD5B50)
+#define RPG_CLIENT_UI3DTRANSITION___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF7CF100)
+#define RPG_CLIENT_UI3DTRANSITION___C__DISPLAYCLASS3_0__EXECUTESHOW_B__0_OFFSET UNITYSDK_OFFSET(0xF7CFB90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UI3DTransition___c__DisplayClass3_0_TypeDefinitionIndex = 75123;
+	inline static constexpr unsigned int UI3DTransition___c__DisplayClass3_0_TypeDefinitionIndex = 76350;
 
 	class UI3DTransition___c__DisplayClass3_0 : public ::System::Object
 	{

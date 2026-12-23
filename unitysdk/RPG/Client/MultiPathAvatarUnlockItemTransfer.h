@@ -7,19 +7,19 @@ namespace Google::Protobuf::Collections { template <typename T> class RepeatedFi
 namespace RPG::Client { class ItemAutoConversionRecord; }
 namespace RPG::GameCore { class AvatarPathItemTransferRow; }
 
-#define RPG_CLIENT_MULTIPATHAVATARUNLOCKITEMTRANSFER_CTOR_OFFSET UNITYSDK_OFFSET(0xE32DDF0)
-#define RPG_CLIENT_MULTIPATHAVATARUNLOCKITEMTRANSFER_GET_TRANSFERDESC_OFFSET UNITYSDK_OFFSET(0xE32DF20)
-#define RPG_CLIENT_MULTIPATHAVATARUNLOCKITEMTRANSFER_GET_TRANSFERTITLE_OFFSET UNITYSDK_OFFSET(0xE32DEB0)
+#define RPG_CLIENT_MULTIPATHAVATARUNLOCKITEMTRANSFER_CTOR_OFFSET UNITYSDK_OFFSET(0xECE2AD0)
+#define RPG_CLIENT_MULTIPATHAVATARUNLOCKITEMTRANSFER_GET_TRANSFERDESC_OFFSET UNITYSDK_OFFSET(0xECE2C00)
+#define RPG_CLIENT_MULTIPATHAVATARUNLOCKITEMTRANSFER_GET_TRANSFERTITLE_OFFSET UNITYSDK_OFFSET(0xECE2B90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MultiPathAvatarUnlockItemTransfer_TypeDefinitionIndex = 68241;
+	inline static constexpr unsigned int MultiPathAvatarUnlockItemTransfer_TypeDefinitionIndex = 69433;
 
 	class MultiPathAvatarUnlockItemTransfer : public ::System::Object
 	{
 	public:
-		::RPG::Client::ItemAutoConversionRecord* ItemConversionRecord; // 0x10
-		::RPG::GameCore::AvatarPathItemTransferRow* _ConfigRow; // 0x18
+		::RPG::GameCore::AvatarPathItemTransferRow* _ConfigRow; // 0x10
+		::RPG::Client::ItemAutoConversionRecord* ItemConversionRecord; // 0x18
 		::System::UInt32 AvatarID; // 0x20
 		::System::Void _ctor(::System::UInt32 a1, ::Google::Protobuf::Collections::RepeatedField_1<::NKDNFDCFNCP*>* a2)
 		{

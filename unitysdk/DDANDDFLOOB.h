@@ -5,9 +5,9 @@
 #include "unitysdk/BPJOJLFMLED.h"
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define DDANDDFLOOB_GBOHAFPLGNH_OFFSET UNITYSDK_OFFSET(0xEE12230)
+#define DDANDDFLOOB_GBOHAFPLGNH_OFFSET UNITYSDK_OFFSET(0xF87AF70)
 
-inline static constexpr unsigned int DDANDDFLOOB_TypeDefinitionIndex = 79867;
+inline static constexpr unsigned int DDANDDFLOOB_TypeDefinitionIndex = 81448;
 
 	class DDANDDFLOOB : public ::System::Object
 	{

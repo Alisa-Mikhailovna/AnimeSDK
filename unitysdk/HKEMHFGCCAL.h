@@ -4,9 +4,9 @@
 class FBDDCJDENFP;
 class FENHFCCKGGJ;
 
-#define HKEMHFGCCAL_CTOR_OFFSET UNITYSDK_OFFSET(0x16C92ED0)
+#define HKEMHFGCCAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1780E5A0)
 
-inline static constexpr unsigned int HKEMHFGCCAL_TypeDefinitionIndex = 58094;
+inline static constexpr unsigned int HKEMHFGCCAL_TypeDefinitionIndex = 59226;
 
 	class HKEMHFGCCAL : public ::System::Object
 	{

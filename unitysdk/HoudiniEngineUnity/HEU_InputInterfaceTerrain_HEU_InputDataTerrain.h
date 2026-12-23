@@ -6,28 +6,28 @@ namespace System { class String; }
 namespace UnityEngine { class Terrain; }
 namespace UnityEngine { class TerrainData; }
 
-#define HOUDINIENGINEUNITY_HEU_INPUTINTERFACETERRAIN_HEU_INPUTDATATERRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1CAC33B0)
+#define HOUDINIENGINEUNITY_HEU_INPUTINTERFACETERRAIN_HEU_INPUTDATATERRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8DED50)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_InputInterfaceTerrain_HEU_InputDataTerrain_TypeDefinitionIndex = 41627;
+	inline static constexpr unsigned int HEU_InputInterfaceTerrain_HEU_InputDataTerrain_TypeDefinitionIndex = 42285;
 
 	class HEU_InputInterfaceTerrain_HEU_InputDataTerrain : public ::HoudiniEngineUnity::HEU_InputData
 	{
 	public:
-		::System::String* _heightFieldName; // 0x18
-		::UnityEngine::Terrain* _terrain; // 0x20
-		::UnityEngine::TerrainData* _terrainData; // 0x28
-		::HoudiniEngineUnity::HAPI_Transform _transform; // 0x30
-		::System::Int32 _maskNodeID; // 0x58
-		::System::Int32 _mergeNodeID; // 0x5C
-		::System::Int32 _heightfieldNodeID; // 0x60
-		::System::Int32 _heightNodeID; // 0x64
-		::System::Int32 _numPointsX; // 0x68
+		::UnityEngine::Terrain* _terrain; // 0x18
+		::HoudiniEngineUnity::HAPI_Transform _transform; // 0x20
+		::UnityEngine::TerrainData* _terrainData; // 0x48
+		::System::String* _heightFieldName; // 0x50
+		::System::Single _voxelSize; // 0x58
+		::System::Single _heightScale; // 0x5C
+		::System::Int32 _numPointsY; // 0x60
+		::System::Int32 _numPointsX; // 0x64
+		::System::Int32 _heightNodeID; // 0x68
 		::System::Int32 _parentNodeID; // 0x6C
-		::System::Int32 _numPointsY; // 0x70
-		::System::Single _voxelSize; // 0x74
-		::System::Single _heightScale; // 0x78
+		::System::Int32 _maskNodeID; // 0x70
+		::System::Int32 _heightfieldNodeID; // 0x74
+		::System::Int32 _mergeNodeID; // 0x78
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOUDINIENGINEUNITY_HEU_INPUTINTERFACETERRAIN_HEU_INPUTDATATERRAIN_CTOR_OFFSET))(this);

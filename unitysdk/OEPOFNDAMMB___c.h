@@ -4,18 +4,18 @@
 class OEPOFNDAMMB;
 namespace System { class Object; }
 
-#define OEPOFNDAMMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0D9C50)
-#define OEPOFNDAMMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D9C90)
-#define OEPOFNDAMMB___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x1F0D9CA0)
+#define OEPOFNDAMMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF9F820)
+#define OEPOFNDAMMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF9F860)
+#define OEPOFNDAMMB___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x1FF9F870)
 
-inline static constexpr unsigned int OEPOFNDAMMB___c_TypeDefinitionIndex = 30385;
+inline static constexpr unsigned int OEPOFNDAMMB___c_TypeDefinitionIndex = 31143;
 
 	class OEPOFNDAMMB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11560);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68FB0);
 		}
 
 		static ::System::Void _cctor()

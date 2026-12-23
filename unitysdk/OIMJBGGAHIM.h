@@ -3,10 +3,10 @@
 class CFEONGLOPGE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OIMJBGGAHIM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7976F0)
-#define OIMJBGGAHIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC797720)
+#define OIMJBGGAHIM_CTOR_OFFSET UNITYSDK_OFFSET(0xCF8CA10)
+#define OIMJBGGAHIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF8CA40)
 
-inline static constexpr unsigned int OIMJBGGAHIM_TypeDefinitionIndex = 59895;
+inline static constexpr unsigned int OIMJBGGAHIM_TypeDefinitionIndex = 61031;
 
 	class OIMJBGGAHIM
 	{

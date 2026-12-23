@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int aiCurvesData_TypeDefinitionIndex = 46849;
+	inline static constexpr unsigned int aiCurvesData_TypeDefinitionIndex = 47677;
 
 	struct alignas(4) aiCurvesData
 	{

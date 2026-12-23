@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DebateTestimonyType_TypeDefinitionIndex = 25058;
+	inline static constexpr unsigned int DebateTestimonyType_TypeDefinitionIndex = 25714;
 
 	enum class DebateTestimonyType : ::System::Int32
 	{

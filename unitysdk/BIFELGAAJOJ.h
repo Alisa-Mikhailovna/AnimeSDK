@@ -4,10 +4,10 @@
 namespace RPG::Client { class TalkOptionData; }
 namespace RPG::GameCore { class OptionTalkInfo; }
 
-#define BIFELGAAJOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE382F0)
-#define BIFELGAAJOJ_FMDIFLLEHCJ_OFFSET UNITYSDK_OFFSET(0xBE38230)
+#define BIFELGAAJOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC54F390)
+#define BIFELGAAJOJ_FMDIFLLEHCJ_OFFSET UNITYSDK_OFFSET(0xC54F2D0)
 
-inline static constexpr unsigned int BIFELGAAJOJ_TypeDefinitionIndex = 69972;
+inline static constexpr unsigned int BIFELGAAJOJ_TypeDefinitionIndex = 71174;
 
 	class BIFELGAAJOJ : public ::System::Object
 	{

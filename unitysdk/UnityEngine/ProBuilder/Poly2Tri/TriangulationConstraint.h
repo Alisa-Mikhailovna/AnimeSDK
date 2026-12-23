@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::ProBuilder::Poly2Tri { class TriangulationPoint; }
 
-#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONCONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0x2043FFA0)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONCONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0x21337510)
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int TriangulationConstraint_TypeDefinitionIndex = 39680;
+	inline static constexpr unsigned int TriangulationConstraint_TypeDefinitionIndex = 40339;
 
 	class TriangulationConstraint : public ::System::Object
 	{

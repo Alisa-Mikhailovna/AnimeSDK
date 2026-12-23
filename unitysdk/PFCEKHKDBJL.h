@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopMunicipalChat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PFCEKHKDBJL_CTOR_OFFSET UNITYSDK_OFFSET(0xCAE9AB0)
-#define PFCEKHKDBJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAE9AE0)
+#define PFCEKHKDBJL_CTOR_OFFSET UNITYSDK_OFFSET(0xD339810)
+#define PFCEKHKDBJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD339840)
 
-inline static constexpr unsigned int PFCEKHKDBJL_TypeDefinitionIndex = 60001;
+inline static constexpr unsigned int PFCEKHKDBJL_TypeDefinitionIndex = 61137;
 
 	class PFCEKHKDBJL
 	{

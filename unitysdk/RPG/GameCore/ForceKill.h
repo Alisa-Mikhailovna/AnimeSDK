@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ForceKill; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_FORCEKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F3670)
-#define RPG_GAMECORE_FORCEKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8F3680)
-#define RPG_GAMECORE_FORCEKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F3630)
+#define RPG_GAMECORE_FORCEKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F788D70)
+#define RPG_GAMECORE_FORCEKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F788D80)
+#define RPG_GAMECORE_FORCEKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F788D30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ForceKill_TypeDefinitionIndex = 23103;
+	inline static constexpr unsigned int ForceKill_TypeDefinitionIndex = 23751;
 
 	class ForceKill : public ::RPG::GameCore::TaskConfig
 	{

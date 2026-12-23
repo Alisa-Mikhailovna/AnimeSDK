@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_BOOKCONTENTCOMPONENT_BOOKCONTENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD213FB0)
+#define RPG_CLIENT_BOOKCONTENTCOMPONENT_BOOKCONTENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDB498D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BookContentComponent_BookContentData_TypeDefinitionIndex = 74589;
+	inline static constexpr unsigned int BookContentComponent_BookContentData_TypeDefinitionIndex = 75801;
 
 	class BookContentComponent_BookContentData : public ::System::Object
 	{

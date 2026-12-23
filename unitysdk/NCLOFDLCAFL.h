@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KAKADGHNMFK;
 
-#define NCLOFDLCAFL_CTOR_OFFSET UNITYSDK_OFFSET(0xC39EF60)
-#define NCLOFDLCAFL_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xC39EF00)
+#define NCLOFDLCAFL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB89260)
+#define NCLOFDLCAFL_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xCB89200)
 
-inline static constexpr unsigned int NCLOFDLCAFL_TypeDefinitionIndex = 80331;
+inline static constexpr unsigned int NCLOFDLCAFL_TypeDefinitionIndex = 81912;
 
 	class NCLOFDLCAFL : public ::System::Object
 	{

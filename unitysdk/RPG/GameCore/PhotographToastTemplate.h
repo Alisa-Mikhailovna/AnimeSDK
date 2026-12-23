@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotographToastTemplate; }
 
-#define RPG_GAMECORE_PHOTOGRAPHTOASTTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2DA20)
-#define RPG_GAMECORE_PHOTOGRAPHTOASTTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2D870)
+#define RPG_GAMECORE_PHOTOGRAPHTOASTTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D8000)
+#define RPG_GAMECORE_PHOTOGRAPHTOASTTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D7E50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotographToastTemplate_TypeDefinitionIndex = 19249;
+	inline static constexpr unsigned int PhotographToastTemplate_TypeDefinitionIndex = 19870;
 
 	class PhotographToastTemplate : public ::RPG::GameCore::JsonConfig
 	{

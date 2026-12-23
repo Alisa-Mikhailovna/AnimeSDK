@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesAnimComposite; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESANIMCOMPOSITE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB39720)
-#define RPG_GAMECORE_PLANETFESANIMCOMPOSITE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB39400)
+#define RPG_GAMECORE_PLANETFESANIMCOMPOSITE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E3CF0)
+#define RPG_GAMECORE_PLANETFESANIMCOMPOSITE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9E39D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesAnimComposite_TypeDefinitionIndex = 16411;
+	inline static constexpr unsigned int PlanetFesAnimComposite_TypeDefinitionIndex = 16842;
 
 	class PlanetFesAnimComposite : public ::RPG::GameCore::JsonConfig
 	{

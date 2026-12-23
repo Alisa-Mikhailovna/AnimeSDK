@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int PointerEventData_FramePressState_TypeDefinitionIndex = 6919;
+	inline static constexpr unsigned int PointerEventData_FramePressState_TypeDefinitionIndex = 6932;
 
 	enum class PointerEventData_FramePressState : ::System::Int32
 	{

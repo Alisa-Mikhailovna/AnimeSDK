@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int GridLayoutGroup_Constraint_TypeDefinitionIndex = 6782;
+	inline static constexpr unsigned int GridLayoutGroup_Constraint_TypeDefinitionIndex = 6795;
 
 	enum class GridLayoutGroup_Constraint : ::System::Int32
 	{

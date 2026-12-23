@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_BINDINGS_NOTNULLATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2074D090)
+#define UNITYENGINE_BINDINGS_NOTNULLATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21643E50)
 
 namespace UnityEngine::Bindings
 {

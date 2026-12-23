@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 class MOMHPBDOAJM;
 namespace System { class String; }
 
-#define MOMHPBDOAJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F0660)
-#define MOMHPBDOAJM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3F0400)
+#define MOMHPBDOAJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2853E0)
+#define MOMHPBDOAJM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F285180)
 
-inline static constexpr unsigned int MOMHPBDOAJM_TypeDefinitionIndex = 15550;
+inline static constexpr unsigned int MOMHPBDOAJM_TypeDefinitionIndex = 15920;
 
 	class MOMHPBDOAJM : public ::System::Object
 	{
 	public:
 		::System::String* FIFINLKGEAC; // 0x10
-		::RPG::Client::TextID OENAMINOLLF; // 0x18
-		::System::UInt32 LBJFALJAINI; // 0x28
-		::System::UInt32 OPFOHDKJNJI; // 0x2C
-		::System::UInt32 HBEDCNGOIMI; // 0x30
-		::System::UInt32 IECMJPALEOA; // 0x34
+		::System::UInt32 HBEDCNGOIMI; // 0x18
+		::System::UInt32 LBJFALJAINI; // 0x1C
+		::System::UInt32 IECMJPALEOA; // 0x20
+		::System::UInt32 OPFOHDKJNJI; // 0x24
+		::RPG::Client::TextID OENAMINOLLF; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MOMHPBDOAJM_CTOR_OFFSET))(this);

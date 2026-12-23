@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define STAGEBUDGETTOOL_DOOR_CTOR_OFFSET UNITYSDK_OFFSET(0xF49FAB0)
+#define STAGEBUDGETTOOL_DOOR_CTOR_OFFSET UNITYSDK_OFFSET(0xFE75C20)
 
 namespace StageBudgetTool
 {
-	inline static constexpr unsigned int Door_TypeDefinitionIndex = 48754;
+	inline static constexpr unsigned int Door_TypeDefinitionIndex = 49603;
 
 	class Door : public ::System::Object
 	{

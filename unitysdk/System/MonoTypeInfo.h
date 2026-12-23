@@ -4,7 +4,7 @@
 namespace System { class String; }
 namespace System::Reflection { class MonoCMethod; }
 
-#define SYSTEM_MONOTYPEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D406970)
+#define SYSTEM_MONOTYPEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E245FE0)
 
 namespace System
 {

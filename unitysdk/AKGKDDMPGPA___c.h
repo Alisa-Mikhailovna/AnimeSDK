@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define AKGKDDMPGPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x12DB7DE0)
-#define AKGKDDMPGPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x12DB7E20)
-#define AKGKDDMPGPA___C___CHOOSENEXTPOINT_B__16_0_OFFSET UNITYSDK_OFFSET(0x12DB7E30)
+#define AKGKDDMPGPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D2A7A0)
+#define AKGKDDMPGPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16D2A7E0)
+#define AKGKDDMPGPA___C___CHOOSENEXTPOINT_B__16_0_OFFSET UNITYSDK_OFFSET(0x16D2A7F0)
 
-inline static constexpr unsigned int AKGKDDMPGPA___c_TypeDefinitionIndex = 61438;
+inline static constexpr unsigned int AKGKDDMPGPA___c_TypeDefinitionIndex = 62592;
 
 	class AKGKDDMPGPA___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>** StaticGet___9__16_0()
-		{
-			return (::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BBA0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BBA8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32EB0);
+		}
+
+		static ::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>** StaticGet___9__16_0()
+		{
+			return (::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32EB8);
 		}
 
 		static ::System::Void _cctor()

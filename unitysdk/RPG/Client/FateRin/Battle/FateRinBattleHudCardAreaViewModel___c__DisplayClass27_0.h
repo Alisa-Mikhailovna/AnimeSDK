@@ -5,12 +5,12 @@ namespace RPG::Client::FateRin::Battle { class FateRinBattleHudCardAreaViewModel
 namespace RPG::Client::FateRin::Battle { class IFateRinBattleHudHandCardViewModel; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDCARDAREAVIEWMODEL___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8876B0)
-#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDCARDAREAVIEWMODEL___C__DISPLAYCLASS27_0___RAISEDIRECTANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0xD88CD40)
+#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDCARDAREAVIEWMODEL___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE21EA00)
+#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDCARDAREAVIEWMODEL___C__DISPLAYCLASS27_0___RAISEDIRECTANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0xE223F10)
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int FateRinBattleHudCardAreaViewModel___c__DisplayClass27_0_TypeDefinitionIndex = 83673;
+	inline static constexpr unsigned int FateRinBattleHudCardAreaViewModel___c__DisplayClass27_0_TypeDefinitionIndex = 85600;
 
 	class FateRinBattleHudCardAreaViewModel___c__DisplayClass27_0 : public ::System::Object
 	{

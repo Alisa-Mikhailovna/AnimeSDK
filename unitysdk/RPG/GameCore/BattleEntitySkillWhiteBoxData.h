@@ -11,12 +11,12 @@ namespace RPG::GameCore { class BattleEntitySkillLevelWhiteBoxData; }
 namespace RPG::GameCore { class BattleEntitySkillWhiteBoxData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEENTITYSKILLWHITEBOXDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E667400)
-#define RPG_GAMECORE_BATTLEENTITYSKILLWHITEBOXDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E666770)
+#define RPG_GAMECORE_BATTLEENTITYSKILLWHITEBOXDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F515C90)
+#define RPG_GAMECORE_BATTLEENTITYSKILLWHITEBOXDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F515000)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleEntitySkillWhiteBoxData_TypeDefinitionIndex = 23173;
+	inline static constexpr unsigned int BattleEntitySkillWhiteBoxData_TypeDefinitionIndex = 23821;
 
 	class BattleEntitySkillWhiteBoxData : public ::RPG::GameCore::JsonConfig
 	{

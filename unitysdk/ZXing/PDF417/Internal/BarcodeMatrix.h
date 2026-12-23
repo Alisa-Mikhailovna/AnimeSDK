@@ -3,22 +3,22 @@
 #include "unitysdk/System/Object.h"
 namespace ZXing::PDF417::Internal { class BarcodeRow; }
 
-#define ZXING_PDF417_INTERNAL_BARCODEMATRIX_CTOR_OFFSET UNITYSDK_OFFSET(0x209786D0)
-#define ZXING_PDF417_INTERNAL_BARCODEMATRIX_GETCURRENTROW_OFFSET UNITYSDK_OFFSET(0x20978810)
-#define ZXING_PDF417_INTERNAL_BARCODEMATRIX_GETSCALEDMATRIX_OFFSET UNITYSDK_OFFSET(0x20978840)
-#define ZXING_PDF417_INTERNAL_BARCODEMATRIX_STARTROW_OFFSET UNITYSDK_OFFSET(0x20978800)
+#define ZXING_PDF417_INTERNAL_BARCODEMATRIX_CTOR_OFFSET UNITYSDK_OFFSET(0x2186FAD0)
+#define ZXING_PDF417_INTERNAL_BARCODEMATRIX_GETCURRENTROW_OFFSET UNITYSDK_OFFSET(0x2186FC10)
+#define ZXING_PDF417_INTERNAL_BARCODEMATRIX_GETSCALEDMATRIX_OFFSET UNITYSDK_OFFSET(0x2186FC40)
+#define ZXING_PDF417_INTERNAL_BARCODEMATRIX_STARTROW_OFFSET UNITYSDK_OFFSET(0x2186FC00)
 
 namespace ZXing::PDF417::Internal
 {
-	inline static constexpr unsigned int BarcodeMatrix_TypeDefinitionIndex = 7033;
+	inline static constexpr unsigned int BarcodeMatrix_TypeDefinitionIndex = 7046;
 
 	class BarcodeMatrix : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::ZXing::PDF417::Internal::BarcodeRow*>* matrix; // 0x10
-		::System::Int32 height; // 0x18
+		::System::Int32 currentRow; // 0x18
 		::System::Int32 width; // 0x1C
-		::System::Int32 currentRow; // 0x20
+		::System::Int32 height; // 0x20
 		::System::Void _ctor(::System::Int32 a1, ::System::Int32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + ZXING_PDF417_INTERNAL_BARCODEMATRIX_CTOR_OFFSET))(this, a1, a2);

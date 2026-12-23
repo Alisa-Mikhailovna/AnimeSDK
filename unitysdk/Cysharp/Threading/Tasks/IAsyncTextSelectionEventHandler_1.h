@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int IAsyncTextSelectionEventHandler_1_TypeDefinitionIndex = 39405;
+	inline static constexpr unsigned int IAsyncTextSelectionEventHandler_1_TypeDefinitionIndex = 40064;
 
 	template <typename T>
 	class IAsyncTextSelectionEventHandler_1

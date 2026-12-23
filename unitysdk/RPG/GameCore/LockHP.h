@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class LockHP; }
 
-#define RPG_GAMECORE_LOCKHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA33C10)
-#define RPG_GAMECORE_LOCKHP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA33C20)
-#define RPG_GAMECORE_LOCKHP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA33BD0)
+#define RPG_GAMECORE_LOCKHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8DE0C0)
+#define RPG_GAMECORE_LOCKHP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8DE0D0)
+#define RPG_GAMECORE_LOCKHP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8DE080)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LockHP_TypeDefinitionIndex = 24064;
+	inline static constexpr unsigned int LockHP_TypeDefinitionIndex = 24714;
 
 	class LockHP : public ::RPG::GameCore::TaskConfig
 	{

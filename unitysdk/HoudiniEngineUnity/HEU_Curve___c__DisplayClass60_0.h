@@ -5,12 +5,12 @@
 namespace HoudiniEngineUnity { class CurveNodeData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOUDINIENGINEUNITY_HEU_CURVE___C__DISPLAYCLASS60_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA60550)
-#define HOUDINIENGINEUNITY_HEU_CURVE___C__DISPLAYCLASS60_0__GETALLPOINTS_B__0_OFFSET UNITYSDK_OFFSET(0x1CA69850)
+#define HOUDINIENGINEUNITY_HEU_CURVE___C__DISPLAYCLASS60_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D87BE80)
+#define HOUDINIENGINEUNITY_HEU_CURVE___C__DISPLAYCLASS60_0__GETALLPOINTS_B__0_OFFSET UNITYSDK_OFFSET(0x1D885180)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_Curve___c__DisplayClass60_0_TypeDefinitionIndex = 41359;
+	inline static constexpr unsigned int HEU_Curve___c__DisplayClass60_0_TypeDefinitionIndex = 42017;
 
 	class HEU_Curve___c__DisplayClass60_0 : public ::System::Object
 	{

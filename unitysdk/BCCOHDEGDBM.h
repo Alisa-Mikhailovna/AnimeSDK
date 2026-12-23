@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BCCOHDEGDBM_TypeDefinitionIndex = 70203;
+inline static constexpr unsigned int BCCOHDEGDBM_TypeDefinitionIndex = 71405;
 
 	class BCCOHDEGDBM
 	{

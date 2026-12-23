@@ -9,11 +9,11 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PHKKDKMNPFA_BDDDKINALPG_OFFSET UNITYSDK_OFFSET(0xCB792A0)
-#define PHKKDKMNPFA_CTOR_OFFSET UNITYSDK_OFFSET(0xCB79520)
-#define PHKKDKMNPFA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB79200)
+#define PHKKDKMNPFA_BDDDKINALPG_OFFSET UNITYSDK_OFFSET(0xD396260)
+#define PHKKDKMNPFA_CTOR_OFFSET UNITYSDK_OFFSET(0xD3964E0)
+#define PHKKDKMNPFA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD3961C0)
 
-inline static constexpr unsigned int PHKKDKMNPFA_TypeDefinitionIndex = 79665;
+inline static constexpr unsigned int PHKKDKMNPFA_TypeDefinitionIndex = 81246;
 
 	class PHKKDKMNPFA : public ::System::Object
 	{

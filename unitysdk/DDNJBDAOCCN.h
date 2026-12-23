@@ -3,10 +3,10 @@
 class MIIMPHDPKMC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DDNJBDAOCCN_CTOR_OFFSET UNITYSDK_OFFSET(0xEE37080)
-#define DDNJBDAOCCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE370B0)
+#define DDNJBDAOCCN_CTOR_OFFSET UNITYSDK_OFFSET(0xFB7E7A0)
+#define DDNJBDAOCCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB7E7D0)
 
-inline static constexpr unsigned int DDNJBDAOCCN_TypeDefinitionIndex = 56115;
+inline static constexpr unsigned int DDNJBDAOCCN_TypeDefinitionIndex = 57244;
 
 	class DDNJBDAOCCN
 	{

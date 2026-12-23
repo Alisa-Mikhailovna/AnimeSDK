@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateContentParamType_TypeDefinitionIndex = 10552;
+	inline static constexpr unsigned int FateContentParamType_TypeDefinitionIndex = 10843;
 
 	enum class FateContentParamType : ::System::Int32
 	{

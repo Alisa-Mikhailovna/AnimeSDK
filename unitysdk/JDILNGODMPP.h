@@ -3,10 +3,10 @@
 #include "unitysdk/BPOHEJCKEKJ.h"
 #include "unitysdk/RPG/Client/LittleGame/Move/MoveState.h"
 
-#define JDILNGODMPP_CTOR_OFFSET UNITYSDK_OFFSET(0xB9143B0)
-#define JDILNGODMPP_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0xB9143A0)
+#define JDILNGODMPP_CTOR_OFFSET UNITYSDK_OFFSET(0xBFF4CA0)
+#define JDILNGODMPP_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0xBFF4C90)
 
-inline static constexpr unsigned int JDILNGODMPP_TypeDefinitionIndex = 79121;
+inline static constexpr unsigned int JDILNGODMPP_TypeDefinitionIndex = 80366;
 
 	class JDILNGODMPP : public ::BPOHEJCKEKJ
 	{

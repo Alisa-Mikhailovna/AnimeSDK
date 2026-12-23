@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_UI3DFREELOOKCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xEDC4BE0)
+#define RPG_CLIENT_UI3DFREELOOKCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xF7BEE80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UI3DFreeLookController_TypeDefinitionIndex = 75115;
+	inline static constexpr unsigned int UI3DFreeLookController_TypeDefinitionIndex = 76342;
 
 	class UI3DFreeLookController : public ::UnityEngine::MonoBehaviour
 	{

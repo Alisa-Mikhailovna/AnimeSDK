@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BaseLittleGameAbilityTargetSelectorConfig; }
 namespace RPG::GameCore { class LittleGameAbilityPixAirFireLaser; }
 namespace RPG::GameCore { class PixAirLaserConfig; }
 
-#define RPG_GAMECORE_LITTLEGAMEABILITYPIXAIRFIRELASER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA1A900)
-#define RPG_GAMECORE_LITTLEGAMEABILITYPIXAIRFIRELASER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA1A910)
-#define RPG_GAMECORE_LITTLEGAMEABILITYPIXAIRFIRELASER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA1A8D0)
+#define RPG_GAMECORE_LITTLEGAMEABILITYPIXAIRFIRELASER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C4D50)
+#define RPG_GAMECORE_LITTLEGAMEABILITYPIXAIRFIRELASER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8C4D60)
+#define RPG_GAMECORE_LITTLEGAMEABILITYPIXAIRFIRELASER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C4D20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameAbilityPixAirFireLaser_TypeDefinitionIndex = 21741;
+	inline static constexpr unsigned int LittleGameAbilityPixAirFireLaser_TypeDefinitionIndex = 22388;
 
 	class LittleGameAbilityPixAirFireLaser : public ::RPG::GameCore::BaseLittleGameAbilityTaskConfig
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class EnableFreelookCameraBattleTransitionMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLEKIJEHOAL_CTOR_OFFSET UNITYSDK_OFFSET(0x16A31980)
-#define GLEKIJEHOAL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16A31990)
-#define GLEKIJEHOAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A319D0)
-#define GLEKIJEHOAL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16A328F0)
-#define GLEKIJEHOAL_TICK_OFFSET UNITYSDK_OFFSET(0x16A32940)
+#define GLEKIJEHOAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1754E280)
+#define GLEKIJEHOAL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1754E290)
+#define GLEKIJEHOAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1754E2D0)
+#define GLEKIJEHOAL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1754F1F0)
+#define GLEKIJEHOAL_TICK_OFFSET UNITYSDK_OFFSET(0x1754F240)
 
-inline static constexpr unsigned int GLEKIJEHOAL_TypeDefinitionIndex = 59344;
+inline static constexpr unsigned int GLEKIJEHOAL_TypeDefinitionIndex = 60478;
 
 	class GLEKIJEHOAL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::EnableFreelookCameraBattleTransitionMode* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::EnableFreelookCameraBattleTransitionMode* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::EnableFreelookCameraBattleTransitionMode* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::EnableFreelookCameraBattleTransitionMode*))((::PBYTE)hIl2Cpp + GLEKIJEHOAL_CTOR_OFFSET))(this, a1, a2);

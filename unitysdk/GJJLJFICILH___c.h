@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define GJJLJFICILH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x169A7310)
-#define GJJLJFICILH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x169A7340)
-#define GJJLJFICILH___C___ENSUREMODETYPESCACHE_B__3_0_OFFSET UNITYSDK_OFFSET(0x169A7350)
+#define GJJLJFICILH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17500F90)
+#define GJJLJFICILH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17500FC0)
+#define GJJLJFICILH___C___ENSUREMODETYPESCACHE_B__3_0_OFFSET UNITYSDK_OFFSET(0x17500FD0)
 
-inline static constexpr unsigned int GJJLJFICILH___c_TypeDefinitionIndex = 76892;
+inline static constexpr unsigned int GJJLJFICILH___c_TypeDefinitionIndex = 78136;
 
 	class GJJLJFICILH___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::PetMarble::Level::PetMarbleLevelModeType, ::System::Boolean>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::RPG::Client::PetMarble::Level::PetMarbleLevelModeType, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A530);
+			return (::System::Func_2<::RPG::Client::PetMarble::Level::PetMarbleLevelModeType, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67F60);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A538);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67F68);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkScriptType_TypeDefinitionIndex = 11171;
+	inline static constexpr unsigned int ClockParkScriptType_TypeDefinitionIndex = 11503;
 
 	enum class ClockParkScriptType : ::System::Int32
 	{

@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2, typename T3, typename T4>
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MappedStructArray_1_TypeDefinitionIndex = 36110;
+	inline static constexpr unsigned int MappedStructArray_1_TypeDefinitionIndex = 36868;
 
 	template <typename T>
 	class MappedStructArray_1

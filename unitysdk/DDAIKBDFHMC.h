@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetColliderLayerState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DDAIKBDFHMC_CTOR_OFFSET UNITYSDK_OFFSET(0xEE11AB0)
-#define DDAIKBDFHMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE11AE0)
+#define DDAIKBDFHMC_CTOR_OFFSET UNITYSDK_OFFSET(0xF87A840)
+#define DDAIKBDFHMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF87A870)
 
-inline static constexpr unsigned int DDAIKBDFHMC_TypeDefinitionIndex = 53598;
+inline static constexpr unsigned int DDAIKBDFHMC_TypeDefinitionIndex = 54711;
 
 	class DDAIKBDFHMC
 	{

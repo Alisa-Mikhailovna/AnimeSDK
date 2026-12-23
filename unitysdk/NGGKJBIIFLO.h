@@ -5,11 +5,11 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NGGKJBIIFLO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC482860)
-#define NGGKJBIIFLO_CTOR_OFFSET UNITYSDK_OFFSET(0xC481F70)
-#define NGGKJBIIFLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC481FA0)
+#define NGGKJBIIFLO_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC29EF0)
+#define NGGKJBIIFLO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC29600)
+#define NGGKJBIIFLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC29630)
 
-inline static constexpr unsigned int NGGKJBIIFLO_TypeDefinitionIndex = 57091;
+inline static constexpr unsigned int NGGKJBIIFLO_TypeDefinitionIndex = 58221;
 
 	class NGGKJBIIFLO
 	{
@@ -17,7 +17,7 @@ inline static constexpr unsigned int NGGKJBIIFLO_TypeDefinitionIndex = 57091;
 		::System::Boolean LEIGKHEMCGE; // 0x28
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>** StaticGet_OHOKHLEJHKA()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("", "NGGKJBIIFLO")->GetStaticField(0x308F0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("", "NGGKJBIIFLO")->GetStaticField(0x2F980);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetAttachmentVisibility* a2)

@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ProbeStencilMode_TypeDefinitionIndex = 38610;
+	inline static constexpr unsigned int ProbeStencilMode_TypeDefinitionIndex = 39270;
 
 	enum class ProbeStencilMode : ::System::Int32
 	{

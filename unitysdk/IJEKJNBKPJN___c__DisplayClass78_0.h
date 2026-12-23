@@ -6,10 +6,10 @@ class KLKMCNOECAL;
 namespace RPG::Client { class IAssetOperation; }
 namespace System { template <typename T> class Action_1; }
 
-#define IJEKJNBKPJN___C__DISPLAYCLASS78_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1742CB90)
-#define IJEKJNBKPJN___C__DISPLAYCLASS78_0__ASYNCLOADGAMEOBJECT_B__0_OFFSET UNITYSDK_OFFSET(0x1742E5E0)
+#define IJEKJNBKPJN___C__DISPLAYCLASS78_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBDF7220)
+#define IJEKJNBKPJN___C__DISPLAYCLASS78_0__ASYNCLOADGAMEOBJECT_B__0_OFFSET UNITYSDK_OFFSET(0xBDF8C10)
 
-inline static constexpr unsigned int IJEKJNBKPJN___c__DisplayClass78_0_TypeDefinitionIndex = 58379;
+inline static constexpr unsigned int IJEKJNBKPJN___c__DisplayClass78_0_TypeDefinitionIndex = 59510;
 
 	class IJEKJNBKPJN___c__DisplayClass78_0 : public ::System::Object
 	{

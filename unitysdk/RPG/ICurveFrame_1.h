@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int ICurveFrame_1_TypeDefinitionIndex = 6344;
+	inline static constexpr unsigned int ICurveFrame_1_TypeDefinitionIndex = 6357;
 
 	template <typename T>
 	class ICurveFrame_1

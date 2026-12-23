@@ -3,10 +3,10 @@
 class DJFPJDODLMB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HEDJOBLELCC_CTOR_OFFSET UNITYSDK_OFFSET(0x16B92610)
-#define HEDJOBLELCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B92640)
+#define HEDJOBLELCC_CTOR_OFFSET UNITYSDK_OFFSET(0x17701050)
+#define HEDJOBLELCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17701080)
 
-inline static constexpr unsigned int HEDJOBLELCC_TypeDefinitionIndex = 54009;
+inline static constexpr unsigned int HEDJOBLELCC_TypeDefinitionIndex = 55138;
 
 	class HEDJOBLELCC
 	{

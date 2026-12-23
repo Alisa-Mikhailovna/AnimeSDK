@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRightCutInQuality_TypeDefinitionIndex = 25197;
+	inline static constexpr unsigned int GridFightRightCutInQuality_TypeDefinitionIndex = 25854;
 
 	enum class GridFightRightCutInQuality : ::System::Int32
 	{

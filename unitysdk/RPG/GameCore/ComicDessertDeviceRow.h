@@ -6,21 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComicDessertDeviceRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_COMICDESSERTDEVICEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DB470)
-#define RPG_GAMECORE_COMICDESSERTDEVICEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7DB230)
+#define RPG_GAMECORE_COMICDESSERTDEVICEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69AF20)
+#define RPG_GAMECORE_COMICDESSERTDEVICEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F69ACE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertDeviceRow_TypeDefinitionIndex = 11233;
+	inline static constexpr unsigned int ComicDessertDeviceRow_TypeDefinitionIndex = 11565;
 
 	class ComicDessertDeviceRow : public ::System::Object
 	{
 	public:
 		::System::String* ModelPath; // 0x10
 		::System::String* IconPath; // 0x18
-		::RPG::Client::TextID DeviceName; // 0x20
-		::System::UInt32 ID; // 0x30
-		::System::UInt32 UnlockCycle; // 0x34
+		::System::UInt32 UnlockCycle; // 0x20
+		::System::UInt32 ID; // 0x24
+		::RPG::Client::TextID DeviceName; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_COMICDESSERTDEVICEROW_CTOR_OFFSET))(this);

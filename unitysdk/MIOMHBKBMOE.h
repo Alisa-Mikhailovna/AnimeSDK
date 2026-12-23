@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/Effect_PropScreenSpaceGPUParticleBehavior.h"
 
-#define MIOMHBKBMOE_CTOR_OFFSET UNITYSDK_OFFSET(0xC216A60)
-#define MIOMHBKBMOE_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC216710)
+#define MIOMHBKBMOE_CTOR_OFFSET UNITYSDK_OFFSET(0xC9A4F30)
+#define MIOMHBKBMOE_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC9A4BE0)
 
-inline static constexpr unsigned int MIOMHBKBMOE_TypeDefinitionIndex = 72447;
+inline static constexpr unsigned int MIOMHBKBMOE_TypeDefinitionIndex = 73662;
 
 	class MIOMHBKBMOE : public ::RPG::Client::Effect_PropScreenSpaceGPUParticleBehavior
 	{

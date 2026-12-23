@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int ReferenceLoopHandling_TypeDefinitionIndex = 9631;
+	inline static constexpr unsigned int ReferenceLoopHandling_TypeDefinitionIndex = 9760;
 
 	enum class ReferenceLoopHandling : ::System::Int32
 	{

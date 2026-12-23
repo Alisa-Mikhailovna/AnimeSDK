@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int VFXTearClip_EyeTearState_TypeDefinitionIndex = 49106;
+	inline static constexpr unsigned int VFXTearClip_EyeTearState_TypeDefinitionIndex = 49959;
 
 	enum class VFXTearClip_EyeTearState : ::System::Int32
 	{

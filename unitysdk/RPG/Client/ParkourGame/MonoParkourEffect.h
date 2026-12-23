@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/ParkourGame/EffectConfig.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_PARKOURGAME_MONOPARKOUREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C9EC0)
+#define RPG_CLIENT_PARKOURGAME_MONOPARKOUREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0xEE80C80)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int MonoParkourEffect_TypeDefinitionIndex = 76286;
+	inline static constexpr unsigned int MonoParkourEffect_TypeDefinitionIndex = 77530;
 
 	class MonoParkourEffect : public ::UnityEngine::MonoBehaviour
 	{

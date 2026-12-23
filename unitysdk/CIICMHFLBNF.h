@@ -5,11 +5,11 @@
 namespace RPG::Client { class ExpeditionBattleTeam; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CIICMHFLBNF_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E9550)
-#define CIICMHFLBNF_GET_TEAMS_OFFSET UNITYSDK_OFFSET(0xD8E9310)
-#define CIICMHFLBNF_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0xD8E9320)
+#define CIICMHFLBNF_CTOR_OFFSET UNITYSDK_OFFSET(0xE54B670)
+#define CIICMHFLBNF_GET_TEAMS_OFFSET UNITYSDK_OFFSET(0xE54B430)
+#define CIICMHFLBNF_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0xE54B440)
 
-inline static constexpr unsigned int CIICMHFLBNF_TypeDefinitionIndex = 65372;
+inline static constexpr unsigned int CIICMHFLBNF_TypeDefinitionIndex = 66556;
 
 	class CIICMHFLBNF : public ::System::Object
 	{

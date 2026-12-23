@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/LDLBMDMFIEE.h"
 
-#define DEBPMHGMEOH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBE8FD0)
-#define DEBPMHGMEOH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE9030)
+#define DEBPMHGMEOH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA56540)
+#define DEBPMHGMEOH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA565A0)
 
-inline static constexpr unsigned int DEBPMHGMEOH_TypeDefinitionIndex = 44519;
+inline static constexpr unsigned int DEBPMHGMEOH_TypeDefinitionIndex = 45177;
 
 	class DEBPMHGMEOH : public ::LDLBMDMFIEE
 	{
 	public:
 		::System::Int32 IGPBHPKILBB; // 0x400
-		::System::Boolean PBLNMNPELHN; // 0x404
-		::System::Boolean HAJKKJJKOFK; // 0x405
+		::System::Boolean HAJKKJJKOFK; // 0x404
+		::System::Boolean PBLNMNPELHN; // 0x405
 		::System::Boolean CODFDLLKPNJ; // 0x406
 		::System::Void _ctor()
 		{

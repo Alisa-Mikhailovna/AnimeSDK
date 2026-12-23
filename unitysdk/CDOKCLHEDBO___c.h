@@ -4,18 +4,18 @@
 class CDOKCLHEDBO;
 namespace System { class Object; }
 
-#define CDOKCLHEDBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F351CE0)
-#define CDOKCLHEDBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F351D20)
-#define CDOKCLHEDBO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F351D30)
+#define CDOKCLHEDBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2021F290)
+#define CDOKCLHEDBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2021F2D0)
+#define CDOKCLHEDBO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2021F2E0)
 
-inline static constexpr unsigned int CDOKCLHEDBO___c_TypeDefinitionIndex = 33680;
+inline static constexpr unsigned int CDOKCLHEDBO___c_TypeDefinitionIndex = 34438;
 
 	class CDOKCLHEDBO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5D3E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x554D0);
 		}
 
 		static ::System::Void _cctor()

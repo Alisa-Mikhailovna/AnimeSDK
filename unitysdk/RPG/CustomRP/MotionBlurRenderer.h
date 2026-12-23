@@ -6,23 +6,23 @@ namespace RPG::CustomRP { class MaterialLibrary; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define RPG_CUSTOMRP_MOTIONBLURRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDF2F0)
-#define RPG_CUSTOMRP_MOTIONBLURRENDERER_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1DDDF510)
-#define RPG_CUSTOMRP_MOTIONBLURRENDERER_INNEREXECUTE_OFFSET UNITYSDK_OFFSET(0x1DDDF680)
-#define RPG_CUSTOMRP_MOTIONBLURRENDERER_SETUPOUTPUTRT_OFFSET UNITYSDK_OFFSET(0x1DDDF4E0)
+#define RPG_CUSTOMRP_MOTIONBLURRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC46FE0)
+#define RPG_CUSTOMRP_MOTIONBLURRENDERER_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1EC47200)
+#define RPG_CUSTOMRP_MOTIONBLURRENDERER_INNEREXECUTE_OFFSET UNITYSDK_OFFSET(0x1EC47370)
+#define RPG_CUSTOMRP_MOTIONBLURRENDERER_SETUPOUTPUTRT_OFFSET UNITYSDK_OFFSET(0x1EC471D0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MotionBlurRenderer_TypeDefinitionIndex = 38762;
+	inline static constexpr unsigned int MotionBlurRenderer_TypeDefinitionIndex = 39422;
 
 	class MotionBlurRenderer : public ::RPG::CustomRP::CRPPostprocessSubPass2
 	{
 	public:
 		::UnityEngine::Material* _MotionBlurMaterial; // 0x28
-		::RPG::CustomRP::RTIDHandle _VelocityTileNeighborMax; // 0x30
+		::RPG::CustomRP::RTIDHandle _VelocityTileMax; // 0x30
 		::RPG::CustomRP::RTIDHandle _Veloctiy; // 0x68
 		::RPG::CustomRP::RTIDHandle _VelocityTileMaxHorizontal; // 0xA0
-		::RPG::CustomRP::RTIDHandle _VelocityTileMax; // 0xD8
+		::RPG::CustomRP::RTIDHandle _VelocityTileNeighborMax; // 0xD8
 		::System::Void _ctor(::RPG::CustomRP::MaterialLibrary* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::CustomRP::MaterialLibrary*))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_MOTIONBLURRENDERER_CTOR_OFFSET))(this, a1);

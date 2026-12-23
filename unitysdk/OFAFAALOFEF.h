@@ -5,11 +5,11 @@
 namespace RPG::Client { class RogueFormulaData; }
 namespace System { class Object; }
 
-#define OFAFAALOFEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F26F0)
-#define OFAFAALOFEF_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xC6F2700)
-#define OFAFAALOFEF_OKBIPDHEKHF_OFFSET UNITYSDK_OFFSET(0xC6F2810)
+#define OFAFAALOFEF_CTOR_OFFSET UNITYSDK_OFFSET(0xCF13CF0)
+#define OFAFAALOFEF_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xCF13D00)
+#define OFAFAALOFEF_OKBIPDHEKHF_OFFSET UNITYSDK_OFFSET(0xCF13E10)
 
-inline static constexpr unsigned int OFAFAALOFEF_TypeDefinitionIndex = 69196;
+inline static constexpr unsigned int OFAFAALOFEF_TypeDefinitionIndex = 70397;
 
 	class OFAFAALOFEF : public ::System::Object
 	{

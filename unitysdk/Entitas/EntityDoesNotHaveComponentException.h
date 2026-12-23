@@ -3,11 +3,11 @@
 #include "unitysdk/Entitas/EntitasException.h"
 namespace System { class String; }
 
-#define ENTITAS_ENTITYDOESNOTHAVECOMPONENTEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759F560)
+#define ENTITAS_ENTITYDOESNOTHAVECOMPONENTEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E99010)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int EntityDoesNotHaveComponentException_TypeDefinitionIndex = 10015;
+	inline static constexpr unsigned int EntityDoesNotHaveComponentException_TypeDefinitionIndex = 10144;
 
 	class EntityDoesNotHaveComponentException : public ::Entitas::EntitasException
 	{

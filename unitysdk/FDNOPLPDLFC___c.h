@@ -4,18 +4,18 @@
 class FDNOPLPDLFC;
 namespace System { class Object; }
 
-#define FDNOPLPDLFC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F646040)
-#define FDNOPLPDLFC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F646080)
-#define FDNOPLPDLFC___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x1F646090)
+#define FDNOPLPDLFC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20516050)
+#define FDNOPLPDLFC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20516090)
+#define FDNOPLPDLFC___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x205160A0)
 
-inline static constexpr unsigned int FDNOPLPDLFC___c_TypeDefinitionIndex = 25567;
+inline static constexpr unsigned int FDNOPLPDLFC___c_TypeDefinitionIndex = 26225;
 
 	class FDNOPLPDLFC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A530);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A340);
 		}
 
 		static ::System::Void _cctor()

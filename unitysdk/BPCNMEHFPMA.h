@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define BPCNMEHFPMA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5C750)
+#define BPCNMEHFPMA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2FB50)
 
-inline static constexpr unsigned int BPCNMEHFPMA_TypeDefinitionIndex = 43789;
+inline static constexpr unsigned int BPCNMEHFPMA_TypeDefinitionIndex = 44445;
 
 	class BPCNMEHFPMA : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

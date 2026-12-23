@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SDKRectAlignment_TypeDefinitionIndex = 8014;
+	inline static constexpr unsigned int SDKRectAlignment_TypeDefinitionIndex = 8057;
 
 	enum class SDKRectAlignment : ::System::Int32
 	{

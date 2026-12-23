@@ -10,13 +10,13 @@ namespace RPG::GameCore { class SetTeamFormation; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETTEAMFORMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD8970)
-#define RPG_GAMECORE_SETTEAMFORMATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECD89C0)
-#define RPG_GAMECORE_SETTEAMFORMATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD8900)
+#define RPG_GAMECORE_SETTEAMFORMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7FF20)
+#define RPG_GAMECORE_SETTEAMFORMATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB7FF70)
+#define RPG_GAMECORE_SETTEAMFORMATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB7FEB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetTeamFormation_TypeDefinitionIndex = 23339;
+	inline static constexpr unsigned int SetTeamFormation_TypeDefinitionIndex = 23987;
 
 	class SetTeamFormation : public ::RPG::GameCore::TaskConfig
 	{

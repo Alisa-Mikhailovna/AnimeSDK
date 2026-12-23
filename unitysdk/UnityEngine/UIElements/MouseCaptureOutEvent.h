@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_MOUSECAPTUREOUTEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2076A090)
+#define UNITYENGINE_UIELEMENTS_MOUSECAPTUREOUTEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x21660ED0)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int MouseCaptureOutEvent_TypeDefinitionIndex = 5922;
+	inline static constexpr unsigned int MouseCaptureOutEvent_TypeDefinitionIndex = 5935;
 
 	class MouseCaptureOutEvent
 	{

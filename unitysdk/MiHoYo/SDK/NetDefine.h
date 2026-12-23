@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_NETDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D02E100)
+#define MIHOYO_SDK_NETDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE68E30)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NetDefine_TypeDefinitionIndex = 7592;
+	inline static constexpr unsigned int NetDefine_TypeDefinitionIndex = 7607;
 
 	class NetDefine : public ::System::Object
 	{

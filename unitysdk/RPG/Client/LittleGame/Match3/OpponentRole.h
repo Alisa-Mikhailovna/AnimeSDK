@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int OpponentRole_TypeDefinitionIndex = 43986;
+	inline static constexpr unsigned int OpponentRole_TypeDefinitionIndex = 44644;
 
 	enum class OpponentRole : ::System::Int32
 	{

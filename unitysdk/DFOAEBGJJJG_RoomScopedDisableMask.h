@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DFOAEBGJJJG_RoomScopedDisableMask_TypeDefinitionIndex = 79052;
+inline static constexpr unsigned int DFOAEBGJJJG_RoomScopedDisableMask_TypeDefinitionIndex = 80297;
 
 	enum class DFOAEBGJJJG_RoomScopedDisableMask : ::System::Int32
 	{

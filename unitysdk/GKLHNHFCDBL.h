@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define GKLHNHFCDBL_CTOR_OFFSET UNITYSDK_OFFSET(0x169DE1A0)
+#define GKLHNHFCDBL_CTOR_OFFSET UNITYSDK_OFFSET(0x1753F990)
 
-inline static constexpr unsigned int GKLHNHFCDBL_TypeDefinitionIndex = 69723;
+inline static constexpr unsigned int GKLHNHFCDBL_TypeDefinitionIndex = 70924;
 
 	class GKLHNHFCDBL : public ::System::Object
 	{

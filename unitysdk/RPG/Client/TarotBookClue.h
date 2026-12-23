@@ -7,23 +7,23 @@ namespace RPG::Client { class TarotBookClue_IServerAgent; }
 namespace RPG::GameCore { class TarotBookClueRow; }
 namespace System { class String; }
 
-#define RPG_CLIENT_TAROTBOOKCLUE_CREATE_OFFSET UNITYSDK_OFFSET(0xEC5B6C0)
-#define RPG_CLIENT_TAROTBOOKCLUE_CTOR_OFFSET UNITYSDK_OFFSET(0xEC5B7D0)
-#define RPG_CLIENT_TAROTBOOKCLUE_GETSDFFONTASSETPATH_OFFSET UNITYSDK_OFFSET(0xEC5B7E0)
-#define RPG_CLIENT_TAROTBOOKCLUE_GET_COUNT_OFFSET UNITYSDK_OFFSET(0xEC5B560)
-#define RPG_CLIENT_TAROTBOOKCLUE_GET_ID_OFFSET UNITYSDK_OFFSET(0xEC5B510)
-#define RPG_CLIENT_TAROTBOOKCLUE_GET_NAME_OFFSET UNITYSDK_OFFSET(0xEC5B600)
-#define RPG_CLIENT_TAROTBOOKCLUE_GET_STYLE_OFFSET UNITYSDK_OFFSET(0xEC5B670)
+#define RPG_CLIENT_TAROTBOOKCLUE_CREATE_OFFSET UNITYSDK_OFFSET(0xF653CD0)
+#define RPG_CLIENT_TAROTBOOKCLUE_CTOR_OFFSET UNITYSDK_OFFSET(0xF653DE0)
+#define RPG_CLIENT_TAROTBOOKCLUE_GETSDFFONTASSETPATH_OFFSET UNITYSDK_OFFSET(0xF653DF0)
+#define RPG_CLIENT_TAROTBOOKCLUE_GET_COUNT_OFFSET UNITYSDK_OFFSET(0xF653B70)
+#define RPG_CLIENT_TAROTBOOKCLUE_GET_ID_OFFSET UNITYSDK_OFFSET(0xF653B20)
+#define RPG_CLIENT_TAROTBOOKCLUE_GET_NAME_OFFSET UNITYSDK_OFFSET(0xF653C10)
+#define RPG_CLIENT_TAROTBOOKCLUE_GET_STYLE_OFFSET UNITYSDK_OFFSET(0xF653C80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TarotBookClue_TypeDefinitionIndex = 70002;
+	inline static constexpr unsigned int TarotBookClue_TypeDefinitionIndex = 71204;
 
 	class TarotBookClue : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::TarotBookClueRow* _Meta; // 0x10
-		::RPG::Client::TarotBookClue_IServerAgent* _ServerAgent; // 0x18
+		::RPG::Client::TarotBookClue_IServerAgent* _ServerAgent; // 0x10
+		::RPG::GameCore::TarotBookClueRow* _Meta; // 0x18
 		::System::Void _ctor(::RPG::GameCore::TarotBookClueRow* a1, ::RPG::Client::TarotBookClue_IServerAgent* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TarotBookClueRow*, ::RPG::Client::TarotBookClue_IServerAgent*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TAROTBOOKCLUE_CTOR_OFFSET))(this, a1, a2);

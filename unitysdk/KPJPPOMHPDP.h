@@ -5,11 +5,11 @@ class FDPALAEIHPB;
 class KHPOKIKCOFO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KPJPPOMHPDP_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1DAB7C20)
-#define KPJPPOMHPDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB7C10)
-#define KPJPPOMHPDP_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1DAB8530)
+#define KPJPPOMHPDP_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1E907E40)
+#define KPJPPOMHPDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E907E30)
+#define KPJPPOMHPDP_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1E908740)
 
-inline static constexpr unsigned int KPJPPOMHPDP_TypeDefinitionIndex = 43064;
+inline static constexpr unsigned int KPJPPOMHPDP_TypeDefinitionIndex = 43710;
 
 	class KPJPPOMHPDP : public ::System::Object
 	{

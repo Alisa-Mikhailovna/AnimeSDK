@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimChildPresetItemConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMCHILDPRESETITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C19B0)
-#define RPG_GAMECORE_FIVEDIMCHILDPRESETITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C1780)
+#define RPG_GAMECORE_FIVEDIMCHILDPRESETITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F755240)
+#define RPG_GAMECORE_FIVEDIMCHILDPRESETITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F755010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimChildPresetItemConfig_TypeDefinitionIndex = 16884;
+	inline static constexpr unsigned int FiveDimChildPresetItemConfig_TypeDefinitionIndex = 17499;
 
 	class FiveDimChildPresetItemConfig : public ::RPG::GameCore::JsonConfig
 	{

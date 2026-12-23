@@ -3,10 +3,10 @@
 #include "unitysdk/WwiseObjectReference.h"
 #include "unitysdk/WwiseObjectType.h"
 
-#define WWISEACOUSTICTEXTUREREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x208E67B0)
-#define WWISEACOUSTICTEXTUREREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x208E67A0)
+#define WWISEACOUSTICTEXTUREREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x217DD320)
+#define WWISEACOUSTICTEXTUREREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x217DD310)
 
-inline static constexpr unsigned int WwiseAcousticTextureReference_TypeDefinitionIndex = 45956;
+inline static constexpr unsigned int WwiseAcousticTextureReference_TypeDefinitionIndex = 46784;
 
 	class WwiseAcousticTextureReference : public ::WwiseObjectReference
 	{

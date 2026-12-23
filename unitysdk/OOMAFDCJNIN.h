@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RemoveBehaviorFlagForModifier; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define OOMAFDCJNIN_CTOR_OFFSET UNITYSDK_OFFSET(0xC88D6F0)
-#define OOMAFDCJNIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC88D720)
+#define OOMAFDCJNIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD092B90)
+#define OOMAFDCJNIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD092BC0)
 
-inline static constexpr unsigned int OOMAFDCJNIN_TypeDefinitionIndex = 56359;
+inline static constexpr unsigned int OOMAFDCJNIN_TypeDefinitionIndex = 57488;
 
 	class OOMAFDCJNIN
 	{

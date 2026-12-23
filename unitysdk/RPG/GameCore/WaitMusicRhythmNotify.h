@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitMusicRhythmNotify; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITMUSICRHYTHMNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAF070)
-#define RPG_GAMECORE_WAITMUSICRHYTHMNOTIFY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEAF080)
-#define RPG_GAMECORE_WAITMUSICRHYTHMNOTIFY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEAF040)
+#define RPG_GAMECORE_WAITMUSICRHYTHMNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD58FE0)
+#define RPG_GAMECORE_WAITMUSICRHYTHMNOTIFY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD58FF0)
+#define RPG_GAMECORE_WAITMUSICRHYTHMNOTIFY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD58FB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitMusicRhythmNotify_TypeDefinitionIndex = 22469;
+	inline static constexpr unsigned int WaitMusicRhythmNotify_TypeDefinitionIndex = 23116;
 
 	class WaitMusicRhythmNotify : public ::RPG::GameCore::TaskConfig
 	{

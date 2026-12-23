@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckActionDelayEffectType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KNEMELCEFEB_CTOR_OFFSET UNITYSDK_OFFSET(0xBDCFE00)
-#define KNEMELCEFEB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBDCFE30)
+#define KNEMELCEFEB_CTOR_OFFSET UNITYSDK_OFFSET(0xC4D87E0)
+#define KNEMELCEFEB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4D8810)
 
-inline static constexpr unsigned int KNEMELCEFEB_TypeDefinitionIndex = 55655;
+inline static constexpr unsigned int KNEMELCEFEB_TypeDefinitionIndex = 56784;
 
 	class KNEMELCEFEB
 	{

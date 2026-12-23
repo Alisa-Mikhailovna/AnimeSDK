@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OBDNNGAILDC_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEEB9A0)
+#define OBDNNGAILDC_CTOR_OFFSET UNITYSDK_OFFSET(0x20DBACB0)
 
-inline static constexpr unsigned int OBDNNGAILDC_TypeDefinitionIndex = 36113;
+inline static constexpr unsigned int OBDNNGAILDC_TypeDefinitionIndex = 36871;
 
 	class OBDNNGAILDC : public ::System::Object
 	{

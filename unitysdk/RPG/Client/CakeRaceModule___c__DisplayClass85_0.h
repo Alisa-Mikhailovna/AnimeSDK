@@ -4,18 +4,18 @@
 namespace RPG::Client { class CakeRaceModule; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CAKERACEMODULE___C__DISPLAYCLASS85_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD288670)
-#define RPG_CLIENT_CAKERACEMODULE___C__DISPLAYCLASS85_0__TRYACCEPTINVITED_B__0_OFFSET UNITYSDK_OFFSET(0xD28AD70)
+#define RPG_CLIENT_CAKERACEMODULE___C__DISPLAYCLASS85_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBBEB10)
+#define RPG_CLIENT_CAKERACEMODULE___C__DISPLAYCLASS85_0__TRYACCEPTINVITED_B__0_OFFSET UNITYSDK_OFFSET(0xDBC1260)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceModule___c__DisplayClass85_0_TypeDefinitionIndex = 64448;
+	inline static constexpr unsigned int CakeRaceModule___c__DisplayClass85_0_TypeDefinitionIndex = 65630;
 
 	class CakeRaceModule___c__DisplayClass85_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* gameParamList; // 0x10
-		::RPG::Client::CakeRaceModule* __4__this; // 0x18
+		::RPG::Client::CakeRaceModule* __4__this; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* gameParamList; // 0x18
 		::System::UInt64 lobbyID; // 0x20
 		::System::Void _ctor()
 		{

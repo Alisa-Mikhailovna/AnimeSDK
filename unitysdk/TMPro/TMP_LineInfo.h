@@ -5,7 +5,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_LineInfo_TypeDefinitionIndex = 45684;
+	inline static constexpr unsigned int TMP_LineInfo_TypeDefinitionIndex = 46512;
 
 	struct alignas(4) TMP_LineInfo
 	{

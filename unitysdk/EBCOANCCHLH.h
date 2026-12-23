@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByCompareMP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EBCOANCCHLH_CTOR_OFFSET UNITYSDK_OFFSET(0x13A9DB10)
-#define EBCOANCCHLH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x13A9DB40)
+#define EBCOANCCHLH_CTOR_OFFSET UNITYSDK_OFFSET(0x14B25780)
+#define EBCOANCCHLH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x14B257B0)
 
-inline static constexpr unsigned int EBCOANCCHLH_TypeDefinitionIndex = 55622;
+inline static constexpr unsigned int EBCOANCCHLH_TypeDefinitionIndex = 56751;
 
 	class EBCOANCCHLH
 	{

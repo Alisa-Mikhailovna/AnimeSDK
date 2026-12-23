@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int FateRinBattleHudEnemyAggregatedStatusListViewModel___c__DisplayClass4_0_TypeDefinitionIndex = 83687;
+	inline static constexpr unsigned int FateRinBattleHudEnemyAggregatedStatusListViewModel___c__DisplayClass4_0_TypeDefinitionIndex = 85614;
 
 	struct alignas(8) FateRinBattleHudEnemyAggregatedStatusListViewModel___c__DisplayClass4_0
 	{

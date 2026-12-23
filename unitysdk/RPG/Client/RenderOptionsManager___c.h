@@ -5,31 +5,31 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 
-#define RPG_CLIENT_RENDEROPTIONSMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE94E300)
-#define RPG_CLIENT_RENDEROPTIONSMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE94E330)
-#define RPG_CLIENT_RENDEROPTIONSMANAGER___C___CTOR_B__1_0_OFFSET UNITYSDK_OFFSET(0xE94E340)
-#define RPG_CLIENT_RENDEROPTIONSMANAGER___C___CTOR_B__1_1_OFFSET UNITYSDK_OFFSET(0xE94E410)
+#define RPG_CLIENT_RENDEROPTIONSMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF2C31E0)
+#define RPG_CLIENT_RENDEROPTIONSMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF2C3210)
+#define RPG_CLIENT_RENDEROPTIONSMANAGER___C___CTOR_B__1_0_OFFSET UNITYSDK_OFFSET(0xF2C3220)
+#define RPG_CLIENT_RENDEROPTIONSMANAGER___C___CTOR_B__1_1_OFFSET UNITYSDK_OFFSET(0xF2C32F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RenderOptionsManager___c_TypeDefinitionIndex = 72138;
+	inline static constexpr unsigned int RenderOptionsManager___c_TypeDefinitionIndex = 73351;
 
 	class RenderOptionsManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_1<::System::Boolean>** StaticGet___9__1_0()
+		static ::System::Action_1<::System::Boolean>** StaticGet___9__1_1()
 		{
-			return (::System::Func_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6A690);
+			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AB80);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6A698);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AB88);
 		}
 
-		static ::System::Action_1<::System::Boolean>** StaticGet___9__1_1()
+		static ::System::Func_1<::System::Boolean>** StaticGet___9__1_0()
 		{
-			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6A6A0);
+			return (::System::Func_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AB90);
 		}
 
 		static ::System::Void _cctor()

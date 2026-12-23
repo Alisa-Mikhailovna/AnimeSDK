@@ -7,19 +7,19 @@ class MGFNHJEOCOC;
 namespace RPG::GameCore { class PetPartyNavigateDestination; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define MGFNHJEOCOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3649E0)
-#define MGFNHJEOCOC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E364A00)
-#define MGFNHJEOCOC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E364990)
+#define MGFNHJEOCOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1F8880)
+#define MGFNHJEOCOC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F1F88A0)
+#define MGFNHJEOCOC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1F8830)
 
-inline static constexpr unsigned int MGFNHJEOCOC_TypeDefinitionIndex = 21423;
+inline static constexpr unsigned int MGFNHJEOCOC_TypeDefinitionIndex = 22070;
 
 	class MGFNHJEOCOC : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
 		::RPG::GameCore::PetPartyNavigateDestination* FOLENHJBOFI; // 0x20
-		::System::Single FAKLGELEEAO; // 0x28
-		::RPG::GameCore::CharacterMotionFlag FPHBEHJJBIA; // 0x2C
+		::RPG::GameCore::CharacterMotionFlag FPHBEHJJBIA; // 0x28
+		::System::Single FAKLGELEEAO; // 0x2C
 		::System::Single EEOOODIPEBG; // 0x30
 		::System::Void _ctor()
 		{

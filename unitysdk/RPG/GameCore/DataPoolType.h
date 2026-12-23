@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DataPoolType_TypeDefinitionIndex = 10754;
+	inline static constexpr unsigned int DataPoolType_TypeDefinitionIndex = 11045;
 
 	enum class DataPoolType : ::System::Byte
 	{

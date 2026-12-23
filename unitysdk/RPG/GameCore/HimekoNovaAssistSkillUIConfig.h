@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HimekoNovaAssistSkillUIConfig; }
 
-#define RPG_GAMECORE_HIMEKONOVAASSISTSKILLUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97E0D0)
-#define RPG_GAMECORE_HIMEKONOVAASSISTSKILLUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97E030)
+#define RPG_GAMECORE_HIMEKONOVAASSISTSKILLUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F857B00)
+#define RPG_GAMECORE_HIMEKONOVAASSISTSKILLUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F857A60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HimekoNovaAssistSkillUIConfig_TypeDefinitionIndex = 18357;
+	inline static constexpr unsigned int HimekoNovaAssistSkillUIConfig_TypeDefinitionIndex = 18977;
 
 	class HimekoNovaAssistSkillUIConfig : public ::RPG::GameCore::JsonConfig
 	{

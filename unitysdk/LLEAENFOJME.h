@@ -3,10 +3,10 @@
 class JEBDGFNFEND;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LLEAENFOJME_CTOR_OFFSET UNITYSDK_OFFSET(0xC003EE0)
-#define LLEAENFOJME_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC003F10)
+#define LLEAENFOJME_CTOR_OFFSET UNITYSDK_OFFSET(0xC76CA00)
+#define LLEAENFOJME_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC76CA30)
 
-inline static constexpr unsigned int LLEAENFOJME_TypeDefinitionIndex = 55006;
+inline static constexpr unsigned int LLEAENFOJME_TypeDefinitionIndex = 56135;
 
 	class LLEAENFOJME
 	{

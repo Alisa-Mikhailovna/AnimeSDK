@@ -1,33 +1,33 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class EIEBEHJKOAG_PMHGHLKJPKA;
+class EIEBEHJKOAG_BKKJPHPIDLE;
 class SerializedWarmupPSO;
 namespace System { class String; }
 namespace System::Net { class HttpWebRequest; }
 namespace System::Net { class HttpWebResponse; }
 namespace System::Net { class WebException; }
 
-#define EIEBEHJKOAG_AMFEFIDDMDA_OFFSET UNITYSDK_OFFSET(0x163FEF80)
-#define EIEBEHJKOAG_APGPMMBLLNP_OFFSET UNITYSDK_OFFSET(0x163FE230)
-#define EIEBEHJKOAG_CCTOR_OFFSET UNITYSDK_OFFSET(0x163FF660)
-#define EIEBEHJKOAG_CFOLLMCLOBJ_OFFSET UNITYSDK_OFFSET(0x163FED20)
-#define EIEBEHJKOAG_CTOR_OFFSET UNITYSDK_OFFSET(0x163FF650)
-#define EIEBEHJKOAG_DCGCIEGDBJO_OFFSET UNITYSDK_OFFSET(0x163FE0C0)
-#define EIEBEHJKOAG_GHBGNOBACBI_OFFSET UNITYSDK_OFFSET(0x163FEB60)
-#define EIEBEHJKOAG_IEOKAEMPACM_OFFSET UNITYSDK_OFFSET(0x163FE750)
-#define EIEBEHJKOAG_JCINCNGPMMO_OFFSET UNITYSDK_OFFSET(0x163FEE30)
-#define EIEBEHJKOAG_MGMPKMBFILH_OFFSET UNITYSDK_OFFSET(0x163FE150)
-#define EIEBEHJKOAG_PGIBIIAJNKJ_OFFSET UNITYSDK_OFFSET(0x163FE030)
+#define EIEBEHJKOAG_AMFEFIDDMDA_OFFSET UNITYSDK_OFFSET(0x16EB3C70)
+#define EIEBEHJKOAG_APGPMMBLLNP_OFFSET UNITYSDK_OFFSET(0x16EB2EF0)
+#define EIEBEHJKOAG_CCTOR_OFFSET UNITYSDK_OFFSET(0x16EB4380)
+#define EIEBEHJKOAG_CFOLLMCLOBJ_OFFSET UNITYSDK_OFFSET(0x16EB3A10)
+#define EIEBEHJKOAG_CTOR_OFFSET UNITYSDK_OFFSET(0x16EB4370)
+#define EIEBEHJKOAG_DCGCIEGDBJO_OFFSET UNITYSDK_OFFSET(0x16EB2D50)
+#define EIEBEHJKOAG_GHBGNOBACBI_OFFSET UNITYSDK_OFFSET(0x16EB3850)
+#define EIEBEHJKOAG_IEOKAEMPACM_OFFSET UNITYSDK_OFFSET(0x16EB3410)
+#define EIEBEHJKOAG_JCINCNGPMMO_OFFSET UNITYSDK_OFFSET(0x16EB3B20)
+#define EIEBEHJKOAG_MGMPKMBFILH_OFFSET UNITYSDK_OFFSET(0x16EB2DE0)
+#define EIEBEHJKOAG_PGIBIIAJNKJ_OFFSET UNITYSDK_OFFSET(0x16EB2CC0)
 
-inline static constexpr unsigned int EIEBEHJKOAG_TypeDefinitionIndex = 48434;
+inline static constexpr unsigned int EIEBEHJKOAG_TypeDefinitionIndex = 49280;
 
 	class EIEBEHJKOAG : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_IPGDLIEPIJA()
 		{
-			return (::System::String**)UnitySDK::FromName("", "EIEBEHJKOAG")->GetStaticField(0x1A470);
+			return (::System::String**)UnitySDK::FromName("", "EIEBEHJKOAG")->GetStaticField(0x78830);
 		}
 
 		::System::Void _ctor()
@@ -70,9 +70,9 @@ inline static constexpr unsigned int EIEBEHJKOAG_TypeDefinitionIndex = 48434;
 			return ((::System::Net::HttpWebRequest*(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + EIEBEHJKOAG_AMFEFIDDMDA_OFFSET))(this, a1, a2, a3);
 		}
 
-		::System::Net::HttpWebRequest* IEOKAEMPACM(::System::String* a1, ::EIEBEHJKOAG_PMHGHLKJPKA* a2)
+		::System::Net::HttpWebRequest* IEOKAEMPACM(::System::String* a1, ::EIEBEHJKOAG_BKKJPHPIDLE* a2)
 		{
-			return ((::System::Net::HttpWebRequest*(*)(::PVOID, ::System::String*, ::EIEBEHJKOAG_PMHGHLKJPKA*))((::PBYTE)hIl2Cpp + EIEBEHJKOAG_IEOKAEMPACM_OFFSET))(this, a1, a2);
+			return ((::System::Net::HttpWebRequest*(*)(::PVOID, ::System::String*, ::EIEBEHJKOAG_BKKJPHPIDLE*))((::PBYTE)hIl2Cpp + EIEBEHJKOAG_IEOKAEMPACM_OFFSET))(this, a1, a2);
 		}
 
 		::System::String* GHBGNOBACBI(::System::Net::HttpWebResponse* a1)

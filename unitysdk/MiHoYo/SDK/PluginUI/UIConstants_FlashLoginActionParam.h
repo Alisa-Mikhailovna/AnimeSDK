@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_FlashLoginActionParam_TypeDefinitionIndex = 47840;
+	inline static constexpr unsigned int UIConstants_FlashLoginActionParam_TypeDefinitionIndex = 48683;
 
 	class UIConstants_FlashLoginActionParam : public ::System::Object
 	{

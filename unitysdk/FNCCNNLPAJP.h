@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddTimeRewindBtnCD; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FNCCNNLPAJP_CTOR_OFFSET UNITYSDK_OFFSET(0x167DC3D0)
-#define FNCCNNLPAJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167DC400)
+#define FNCCNNLPAJP_CTOR_OFFSET UNITYSDK_OFFSET(0x172D4F60)
+#define FNCCNNLPAJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172D4F90)
 
-inline static constexpr unsigned int FNCCNNLPAJP_TypeDefinitionIndex = 54521;
+inline static constexpr unsigned int FNCCNNLPAJP_TypeDefinitionIndex = 55650;
 
 	class FNCCNNLPAJP
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginSyncTargetNormalizedTime_SyncAnimatorTimeRange_TypeDefinitionIndex = 72083;
+	inline static constexpr unsigned int MonoEffectPluginSyncTargetNormalizedTime_SyncAnimatorTimeRange_TypeDefinitionIndex = 73296;
 
 	struct alignas(4) MonoEffectPluginSyncTargetNormalizedTime_SyncAnimatorTimeRange
 	{

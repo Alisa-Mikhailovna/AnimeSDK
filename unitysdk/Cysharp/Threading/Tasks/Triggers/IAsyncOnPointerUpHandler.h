@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnPointerUpHandler_TypeDefinitionIndex = 39571;
+	inline static constexpr unsigned int IAsyncOnPointerUpHandler_TypeDefinitionIndex = 40230;
 
 	class IAsyncOnPointerUpHandler
 	{

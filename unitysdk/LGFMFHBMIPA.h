@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByInSkillRange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGFMFHBMIPA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF281D0)
-#define LGFMFHBMIPA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF28200)
+#define LGFMFHBMIPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC6857D0)
+#define LGFMFHBMIPA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC685800)
 
-inline static constexpr unsigned int LGFMFHBMIPA_TypeDefinitionIndex = 55088;
+inline static constexpr unsigned int LGFMFHBMIPA_TypeDefinitionIndex = 56217;
 
 	class LGFMFHBMIPA
 	{

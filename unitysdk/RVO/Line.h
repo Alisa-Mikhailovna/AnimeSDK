@@ -4,7 +4,7 @@
 
 namespace RVO
 {
-	inline static constexpr unsigned int Line_TypeDefinitionIndex = 47060;
+	inline static constexpr unsigned int Line_TypeDefinitionIndex = 47889;
 
 	struct alignas(4) Line
 	{

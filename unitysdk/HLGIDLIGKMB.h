@@ -4,9 +4,9 @@
 class FFKHFDJFAGM;
 class KGNMOPCCKCB;
 
-#define HLGIDLIGKMB_GOKNKIJGKIA_OFFSET UNITYSDK_OFFSET(0x16CB8E00)
+#define HLGIDLIGKMB_GOKNKIJGKIA_OFFSET UNITYSDK_OFFSET(0x17836100)
 
-inline static constexpr unsigned int HLGIDLIGKMB_TypeDefinitionIndex = 82071;
+inline static constexpr unsigned int HLGIDLIGKMB_TypeDefinitionIndex = 83982;
 
 	class HLGIDLIGKMB : public ::System::Object
 	{

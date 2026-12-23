@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class EFPPMIHCBAA;
 
-#define EFPPMIHCBAA___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB6E20)
-#define EFPPMIHCBAA___C__DISPLAYCLASS10_0__GETACTION_B__0_OFFSET UNITYSDK_OFFSET(0x1FEB7130)
+#define EFPPMIHCBAA___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x20D86270)
+#define EFPPMIHCBAA___C__DISPLAYCLASS10_0__GETACTION_B__0_OFFSET UNITYSDK_OFFSET(0x20D86580)
 
-inline static constexpr unsigned int EFPPMIHCBAA___c__DisplayClass10_0_TypeDefinitionIndex = 36226;
+inline static constexpr unsigned int EFPPMIHCBAA___c__DisplayClass10_0_TypeDefinitionIndex = 36984;
 
 	class EFPPMIHCBAA___c__DisplayClass10_0 : public ::System::Object
 	{

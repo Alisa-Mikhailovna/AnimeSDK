@@ -5,10 +5,10 @@ class CKHCKLBELFK;
 namespace RPG::Client { class VoracityInvasionProgressBuffData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EEDKHIFBBDM_CTOR_OFFSET UNITYSDK_OFFSET(0x147EA040)
-#define EEDKHIFBBDM_DILPNAHOJJE_OFFSET UNITYSDK_OFFSET(0x147E9CC0)
+#define EEDKHIFBBDM_CTOR_OFFSET UNITYSDK_OFFSET(0x15D39960)
+#define EEDKHIFBBDM_DILPNAHOJJE_OFFSET UNITYSDK_OFFSET(0x15D395E0)
 
-inline static constexpr unsigned int EEDKHIFBBDM_TypeDefinitionIndex = 70214;
+inline static constexpr unsigned int EEDKHIFBBDM_TypeDefinitionIndex = 71416;
 
 	class EEDKHIFBBDM : public ::System::Object
 	{

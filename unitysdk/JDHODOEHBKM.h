@@ -5,23 +5,23 @@ namespace RPG::Client { class MockAnimator; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animator; }
 
-#define JDHODOEHBKM_LACCACBOACA_OFFSET UNITYSDK_OFFSET(0xB9127A0)
-#define JDHODOEHBKM_MFICHELGPFA_OFFSET UNITYSDK_OFFSET(0xB912570)
-#define JDHODOEHBKM_PEIAGNIBNNN_OFFSET UNITYSDK_OFFSET(0xB912600)
+#define JDHODOEHBKM_LACCACBOACA_OFFSET UNITYSDK_OFFSET(0xBFF3090)
+#define JDHODOEHBKM_MFICHELGPFA_OFFSET UNITYSDK_OFFSET(0xBFF2E60)
+#define JDHODOEHBKM_PEIAGNIBNNN_OFFSET UNITYSDK_OFFSET(0xBFF2EF0)
 
-inline static constexpr unsigned int JDHODOEHBKM_TypeDefinitionIndex = 75449;
+inline static constexpr unsigned int JDHODOEHBKM_TypeDefinitionIndex = 76683;
 
 	class JDHODOEHBKM : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::RPG::Client::MockAnimator*>** StaticGet_GEINKILMOFD()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::Client::MockAnimator*>**)UnitySDK::FromName("", "JDHODOEHBKM")->GetStaticField(0x66ED0);
+			return (::System::Collections::Generic::List_1<::RPG::Client::MockAnimator*>**)UnitySDK::FromName("", "JDHODOEHBKM")->GetStaticField(0x787C0);
 		}
 
 		static ::System::Int32* StaticGet_CDEGBHMDMNI()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDHODOEHBKM")->GetStaticField(0x149B0);
+			return (::System::Int32*)UnitySDK::FromName("", "JDHODOEHBKM")->GetStaticField(0x166F0);
 		}
 
 		static ::RPG::Client::MockAnimator* MFICHELGPFA(::UnityEngine::Animator* a1)

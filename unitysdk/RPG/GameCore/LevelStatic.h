@@ -4,7 +4,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelStatic_TypeDefinitionIndex = 59085;
+	inline static constexpr unsigned int LevelStatic_TypeDefinitionIndex = 60217;
 
 	class LevelStatic : public ::System::Object
 	{

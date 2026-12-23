@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TriggerSound; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_MONOCURVEAUDIOMANAGER_AWAKE_OFFSET UNITYSDK_OFFSET(0xE1CE820)
-#define RPG_CLIENT_MONOCURVEAUDIOMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xE1CEDA0)
-#define RPG_CLIENT_MONOCURVEAUDIOMANAGER_POSTEVENT_OFFSET UNITYSDK_OFFSET(0xE1CE4F0)
+#define RPG_CLIENT_MONOCURVEAUDIOMANAGER_AWAKE_OFFSET UNITYSDK_OFFSET(0xEB815D0)
+#define RPG_CLIENT_MONOCURVEAUDIOMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xEB81B50)
+#define RPG_CLIENT_MONOCURVEAUDIOMANAGER_POSTEVENT_OFFSET UNITYSDK_OFFSET(0xEB812A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoCurveAudioManager_TypeDefinitionIndex = 70486;
+	inline static constexpr unsigned int MonoCurveAudioManager_TypeDefinitionIndex = 71688;
 
 	class MonoCurveAudioManager : public ::UnityEngine::MonoBehaviour
 	{

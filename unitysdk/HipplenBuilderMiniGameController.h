@@ -7,11 +7,11 @@ namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define HIPPLENBUILDERMINIGAMECONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0x16D8BA70)
-#define HIPPLENBUILDERMINIGAMECONTROLLER_ECGDEPCBAAD_OFFSET UNITYSDK_OFFSET(0x16D8B9E0)
-#define HIPPLENBUILDERMINIGAMECONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0x16D8A8F0)
+#define HIPPLENBUILDERMINIGAMECONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0x178D43F0)
+#define HIPPLENBUILDERMINIGAMECONTROLLER_ECGDEPCBAAD_OFFSET UNITYSDK_OFFSET(0x178D4360)
+#define HIPPLENBUILDERMINIGAMECONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0x178D3270)
 
-inline static constexpr unsigned int HipplenBuilderMiniGameController_TypeDefinitionIndex = 48230;
+inline static constexpr unsigned int HipplenBuilderMiniGameController_TypeDefinitionIndex = 49076;
 
 	class HipplenBuilderMiniGameController : public ::UnityEngine::MonoBehaviour
 	{

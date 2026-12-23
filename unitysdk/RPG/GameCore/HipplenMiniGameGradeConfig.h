@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HipplenMiniGameGradeConfig; }
 
-#define RPG_GAMECORE_HIPPLENMINIGAMEGRADECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E981F20)
-#define RPG_GAMECORE_HIPPLENMINIGAMEGRADECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E981DF0)
+#define RPG_GAMECORE_HIPPLENMINIGAMEGRADECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85B950)
+#define RPG_GAMECORE_HIPPLENMINIGAMEGRADECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85B820)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenMiniGameGradeConfig_TypeDefinitionIndex = 16953;
+	inline static constexpr unsigned int HipplenMiniGameGradeConfig_TypeDefinitionIndex = 17568;
 
 	class HipplenMiniGameGradeConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -11,12 +11,12 @@ namespace RPG::GameCore::Match3 { class MatchThreePropSystemConfig; }
 namespace RPG::GameCore::Match3 { class OneOnOneConfig; }
 namespace RPG::GameCore::Match3 { class TagBehaviourConfig; }
 
-#define RPG_GAMECORE_MATCH3_MATCH3CONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA68810)
-#define RPG_GAMECORE_MATCH3_MATCH3CONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA68670)
+#define RPG_GAMECORE_MATCH3_MATCH3CONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F912C70)
+#define RPG_GAMECORE_MATCH3_MATCH3CONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F912AD0)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int Match3Config_TypeDefinitionIndex = 25433;
+	inline static constexpr unsigned int Match3Config_TypeDefinitionIndex = 26091;
 
 	class Match3Config : public ::RPG::GameCore::JsonConfig
 	{

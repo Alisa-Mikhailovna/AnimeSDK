@@ -3,7 +3,7 @@
 
 namespace IRIClusterBuilder::Test
 {
-	inline static constexpr unsigned int IRICarTestManager_HotReloadCommand_TypeDefinitionIndex = 48789;
+	inline static constexpr unsigned int IRICarTestManager_HotReloadCommand_TypeDefinitionIndex = 49638;
 
 	enum class IRICarTestManager_HotReloadCommand : ::System::Int32
 	{

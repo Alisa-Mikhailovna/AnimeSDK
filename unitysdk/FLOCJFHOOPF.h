@@ -3,10 +3,10 @@
 class FPONDLFPJHM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FLOCJFHOOPF_CTOR_OFFSET UNITYSDK_OFFSET(0x167B2460)
-#define FLOCJFHOOPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167B2490)
+#define FLOCJFHOOPF_CTOR_OFFSET UNITYSDK_OFFSET(0x172A5340)
+#define FLOCJFHOOPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172A5370)
 
-inline static constexpr unsigned int FLOCJFHOOPF_TypeDefinitionIndex = 54360;
+inline static constexpr unsigned int FLOCJFHOOPF_TypeDefinitionIndex = 55489;
 
 	class FLOCJFHOOPF
 	{

@@ -4,12 +4,12 @@
 class CGMCMAKMJDK;
 namespace RPG::Client { class ChessRogueBoardCellDataItem; }
 
-#define RPG_CLIENT_CHESSROGUEMODULE___C__DISPLAYCLASS77_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD464880)
-#define RPG_CLIENT_CHESSROGUEMODULE___C__DISPLAYCLASS77_0___ONCMDCHESSROGUECELLUPDATENOTIFY_B__0_OFFSET UNITYSDK_OFFSET(0xD467150)
+#define RPG_CLIENT_CHESSROGUEMODULE___C__DISPLAYCLASS77_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD9F6E0)
+#define RPG_CLIENT_CHESSROGUEMODULE___C__DISPLAYCLASS77_0___ONCMDCHESSROGUECELLUPDATENOTIFY_B__0_OFFSET UNITYSDK_OFFSET(0xDDA2030)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChessRogueModule___c__DisplayClass77_0_TypeDefinitionIndex = 68878;
+	inline static constexpr unsigned int ChessRogueModule___c__DisplayClass77_0_TypeDefinitionIndex = 70079;
 
 	class ChessRogueModule___c__DisplayClass77_0 : public ::System::Object
 	{

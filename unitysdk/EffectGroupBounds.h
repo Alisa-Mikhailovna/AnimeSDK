@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define EFFECTGROUPBOUNDS_CTOR_OFFSET UNITYSDK_OFFSET(0x164F2A70)
+#define EFFECTGROUPBOUNDS_CTOR_OFFSET UNITYSDK_OFFSET(0x16FCC940)
 
-inline static constexpr unsigned int EffectGroupBounds_TypeDefinitionIndex = 48321;
+inline static constexpr unsigned int EffectGroupBounds_TypeDefinitionIndex = 49167;
 
 	class EffectGroupBounds : public ::UnityEngine::MonoBehaviour
 	{

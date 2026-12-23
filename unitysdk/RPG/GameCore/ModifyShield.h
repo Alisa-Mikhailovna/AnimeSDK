@@ -10,13 +10,13 @@ namespace RPG::GameCore { class ModifyShield; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MODIFYSHIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB35E0)
-#define RPG_GAMECORE_MODIFYSHIELD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB35F0)
-#define RPG_GAMECORE_MODIFYSHIELD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB35A0)
+#define RPG_GAMECORE_MODIFYSHIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95DB90)
+#define RPG_GAMECORE_MODIFYSHIELD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95DBA0)
+#define RPG_GAMECORE_MODIFYSHIELD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95DB50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifyShield_TypeDefinitionIndex = 23547;
+	inline static constexpr unsigned int ModifyShield_TypeDefinitionIndex = 24195;
 
 	class ModifyShield : public ::RPG::GameCore::TaskConfig
 	{

@@ -9,35 +9,35 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System { template <typename T> class Func_1; }
 
-#define EAKHEENLDKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBF58E0)
-#define EAKHEENLDKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF5920)
-#define EAKHEENLDKM___C__GETSORTEDCHIMERATEAM_B__1_0_OFFSET UNITYSDK_OFFSET(0x1DBF5930)
-#define EAKHEENLDKM___C___CTOR_B__45_0_OFFSET UNITYSDK_OFFSET(0x1DBF5990)
-#define EAKHEENLDKM___C___CTOR_B__45_1_OFFSET UNITYSDK_OFFSET(0x1DBF59C0)
+#define EAKHEENLDKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA657C0)
+#define EAKHEENLDKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA65800)
+#define EAKHEENLDKM___C__GETSORTEDCHIMERATEAM_B__1_0_OFFSET UNITYSDK_OFFSET(0x1EA65810)
+#define EAKHEENLDKM___C___CTOR_B__45_0_OFFSET UNITYSDK_OFFSET(0x1EA65870)
+#define EAKHEENLDKM___C___CTOR_B__45_1_OFFSET UNITYSDK_OFFSET(0x1EA658A0)
 
-inline static constexpr unsigned int EAKHEENLDKM___c_TypeDefinitionIndex = 42956;
+inline static constexpr unsigned int EAKHEENLDKM___c_TypeDefinitionIndex = 43602;
 
 	class EAKHEENLDKM___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_1<::KDKHADGLIPJ*>** StaticGet___9__45_1()
+		{
+			return (::System::Func_1<::KDKHADGLIPJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61ED0);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B070);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61ED8);
 		}
 
 		static ::System::Comparison_1<::KDKHADGLIPJ*>** StaticGet___9__1_0()
 		{
-			return (::System::Comparison_1<::KDKHADGLIPJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B078);
+			return (::System::Comparison_1<::KDKHADGLIPJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61EE0);
 		}
 
 		static ::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>** StaticGet___9__45_0()
 		{
-			return (::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B080);
-		}
-
-		static ::System::Func_1<::KDKHADGLIPJ*>** StaticGet___9__45_1()
-		{
-			return (::System::Func_1<::KDKHADGLIPJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B088);
+			return (::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61EE8);
 		}
 
 		static ::System::Void _cctor()

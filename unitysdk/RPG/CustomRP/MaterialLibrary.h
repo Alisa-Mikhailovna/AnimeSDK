@@ -5,26 +5,26 @@ namespace RPG::CustomRP { class CustomPostProcessData; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Shader; }
 
-#define RPG_CUSTOMRP_MATERIALLIBRARY_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1DDDE670)
-#define RPG_CUSTOMRP_MATERIALLIBRARY_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDE440)
-#define RPG_CUSTOMRP_MATERIALLIBRARY_LOAD_OFFSET UNITYSDK_OFFSET(0x1DDDE550)
+#define RPG_CUSTOMRP_MATERIALLIBRARY_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1EC46310)
+#define RPG_CUSTOMRP_MATERIALLIBRARY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC460E0)
+#define RPG_CUSTOMRP_MATERIALLIBRARY_LOAD_OFFSET UNITYSDK_OFFSET(0x1EC461F0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MaterialLibrary_TypeDefinitionIndex = 38702;
+	inline static constexpr unsigned int MaterialLibrary_TypeDefinitionIndex = 39362;
 
 	class MaterialLibrary : public ::System::Object
 	{
 	public:
-		::UnityEngine::Material* PPPatern; // 0x10
-		::UnityEngine::Material* PPLensGlitch; // 0x18
-		::UnityEngine::Material* smaa; // 0x20
-		::UnityEngine::Material* PPLensGlitch2; // 0x28
-		::UnityEngine::Material* motionBlur; // 0x30
-		::UnityEngine::Material* lensFlare; // 0x38
-		::UnityEngine::Material* uber; // 0x40
-		::UnityEngine::Material* lut2DBaker; // 0x48
-		::UnityEngine::Material* fxaa; // 0x50
+		::UnityEngine::Material* motionBlur; // 0x10
+		::UnityEngine::Material* uber; // 0x18
+		::UnityEngine::Material* lensFlare; // 0x20
+		::UnityEngine::Material* PPLensGlitch; // 0x28
+		::UnityEngine::Material* smaa; // 0x30
+		::UnityEngine::Material* fxaa; // 0x38
+		::UnityEngine::Material* lut2DBaker; // 0x40
+		::UnityEngine::Material* PPPatern; // 0x48
+		::UnityEngine::Material* PPLensGlitch2; // 0x50
 		::System::Void _ctor(::RPG::CustomRP::CustomPostProcessData* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::CustomRP::CustomPostProcessData*))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_MATERIALLIBRARY_CTOR_OFFSET))(this, a1);

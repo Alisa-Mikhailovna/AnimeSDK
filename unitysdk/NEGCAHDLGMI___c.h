@@ -4,18 +4,18 @@
 class NEGCAHDLGMI;
 namespace System { class Object; }
 
-#define NEGCAHDLGMI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE35CE0)
-#define NEGCAHDLGMI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE35D10)
-#define NEGCAHDLGMI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FE35D20)
+#define NEGCAHDLGMI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D1C760)
+#define NEGCAHDLGMI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D1C790)
+#define NEGCAHDLGMI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20D1C7A0)
 
-inline static constexpr unsigned int NEGCAHDLGMI___c_TypeDefinitionIndex = 26558;
+inline static constexpr unsigned int NEGCAHDLGMI___c_TypeDefinitionIndex = 27216;
 
 	class NEGCAHDLGMI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68E30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49700);
 		}
 
 		static ::System::Void _cctor()

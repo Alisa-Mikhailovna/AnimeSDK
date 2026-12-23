@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Cast_1_TypeDefinitionIndex = 46302;
+	inline static constexpr unsigned int Cast_1_TypeDefinitionIndex = 47130;
 
 	template <typename T>
 	class Cast_1 : public ::System::Object

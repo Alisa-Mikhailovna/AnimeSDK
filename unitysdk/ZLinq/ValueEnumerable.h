@@ -7,12 +7,12 @@
 namespace System { class Object; }
 namespace System::Collections { class IEnumerable; }
 
-#define ZLINQ_VALUEENUMERABLE_ASVALUEENUMERABLE_OFFSET UNITYSDK_OFFSET(0x20941E20)
-#define ZLINQ_VALUEENUMERABLE_RANGE_OFFSET UNITYSDK_OFFSET(0x20941E90)
+#define ZLINQ_VALUEENUMERABLE_ASVALUEENUMERABLE_OFFSET UNITYSDK_OFFSET(0x21838DC0)
+#define ZLINQ_VALUEENUMERABLE_RANGE_OFFSET UNITYSDK_OFFSET(0x21838E30)
 
 namespace ZLinq
 {
-	inline static constexpr unsigned int ValueEnumerable_TypeDefinitionIndex = 6099;
+	inline static constexpr unsigned int ValueEnumerable_TypeDefinitionIndex = 6112;
 
 	class ValueEnumerable : public ::System::Object
 	{

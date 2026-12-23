@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BookSeries_CollectStateEnum_TypeDefinitionIndex = 68314;
+	inline static constexpr unsigned int BookSeries_CollectStateEnum_TypeDefinitionIndex = 69506;
 
 	enum class BookSeries_CollectStateEnum : ::System::Int32
 	{

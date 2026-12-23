@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 
-#define MESSAGEPACK_FORMATTERS_BIGINTEGERFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF7440)
-#define MESSAGEPACK_FORMATTERS_BIGINTEGERFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF72D0)
-#define MESSAGEPACK_FORMATTERS_BIGINTEGERFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF73A0)
-#define MESSAGEPACK_FORMATTERS_BIGINTEGERFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF72E0)
+#define MESSAGEPACK_FORMATTERS_BIGINTEGERFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB12F80)
+#define MESSAGEPACK_FORMATTERS_BIGINTEGERFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB12E10)
+#define MESSAGEPACK_FORMATTERS_BIGINTEGERFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB12EE0)
+#define MESSAGEPACK_FORMATTERS_BIGINTEGERFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB12E20)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int BigIntegerFormatter_TypeDefinitionIndex = 7506;
+	inline static constexpr unsigned int BigIntegerFormatter_TypeDefinitionIndex = 7519;
 
 	class BigIntegerFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::BigInteger>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::BigInteger>**)UnitySDK::FromName("MessagePack.Formatters", "BigIntegerFormatter")->GetStaticField(0x46600);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::BigInteger>**)UnitySDK::FromName("MessagePack.Formatters", "BigIntegerFormatter")->GetStaticField(0x33F10);
 		}
 
 		::System::Void _ctor()

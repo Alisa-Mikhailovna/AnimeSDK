@@ -5,19 +5,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LockTargetActionDelay; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_LOCKTARGETACTIONDELAY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA34A40)
-#define RPG_GAMECORE_LOCKTARGETACTIONDELAY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA34A50)
-#define RPG_GAMECORE_LOCKTARGETACTIONDELAY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA34A00)
+#define RPG_GAMECORE_LOCKTARGETACTIONDELAY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8DEEF0)
+#define RPG_GAMECORE_LOCKTARGETACTIONDELAY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8DEF00)
+#define RPG_GAMECORE_LOCKTARGETACTIONDELAY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8DEEB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LockTargetActionDelay_TypeDefinitionIndex = 23920;
+	inline static constexpr unsigned int LockTargetActionDelay_TypeDefinitionIndex = 24570;
 
 	class LockTargetActionDelay : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::TargetEvaluator* TargetType; // 0x18
 		::System::Boolean Lock; // 0x20
+		::System::Boolean IncludeLimbo; // 0x21
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LOCKTARGETACTIONDELAY_CTOR_OFFSET))(this);

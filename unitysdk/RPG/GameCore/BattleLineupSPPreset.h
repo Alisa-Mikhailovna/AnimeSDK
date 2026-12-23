@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleLineupSPPreset_TypeDefinitionIndex = 18300;
+	inline static constexpr unsigned int BattleLineupSPPreset_TypeDefinitionIndex = 18920;
 
 	enum class BattleLineupSPPreset : ::System::Int32
 	{

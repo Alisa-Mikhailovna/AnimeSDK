@@ -4,9 +4,9 @@
 class DPEGLPPPAJJ;
 class INHBMHCJJCN;
 
-#define LJJAFMMPKAH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBFB5B30)
+#define LJJAFMMPKAH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC718890)
 
-inline static constexpr unsigned int LJJAFMMPKAH_TypeDefinitionIndex = 69013;
+inline static constexpr unsigned int LJJAFMMPKAH_TypeDefinitionIndex = 70214;
 
 	class LJJAFMMPKAH : public ::System::Object
 	{

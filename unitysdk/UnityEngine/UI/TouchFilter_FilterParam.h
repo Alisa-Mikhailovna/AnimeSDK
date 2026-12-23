@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UI_TOUCHFILTER_FILTERPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xBA30)
+#define UNITYENGINE_UI_TOUCHFILTER_FILTERPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC030)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int TouchFilter_FilterParam_TypeDefinitionIndex = 6884;
+	inline static constexpr unsigned int TouchFilter_FilterParam_TypeDefinitionIndex = 6897;
 
 	struct alignas(4) TouchFilter_FilterParam
 	{

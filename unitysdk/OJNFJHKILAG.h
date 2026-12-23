@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareBattleEventID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OJNFJHKILAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC7C35B0)
-#define OJNFJHKILAG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7C35E0)
+#define OJNFJHKILAG_CTOR_OFFSET UNITYSDK_OFFSET(0xCFB9B00)
+#define OJNFJHKILAG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCFB9B30)
 
-inline static constexpr unsigned int OJNFJHKILAG_TypeDefinitionIndex = 55681;
+inline static constexpr unsigned int OJNFJHKILAG_TypeDefinitionIndex = 56810;
 
 	class OJNFJHKILAG
 	{

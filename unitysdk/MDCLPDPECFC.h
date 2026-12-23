@@ -4,9 +4,9 @@
 class KHDKLIANAKD;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MDCLPDPECFC_CTOR_OFFSET UNITYSDK_OFFSET(0xC14B9B0)
+#define MDCLPDPECFC_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CC4C0)
 
-inline static constexpr unsigned int MDCLPDPECFC_TypeDefinitionIndex = 49986;
+inline static constexpr unsigned int MDCLPDPECFC_TypeDefinitionIndex = 50848;
 
 	class MDCLPDPECFC : public ::System::Object
 	{

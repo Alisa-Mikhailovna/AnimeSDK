@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FEALMIPFGDP_CTOR_OFFSET UNITYSDK_OFFSET(0x165FE600)
+#define FEALMIPFGDP_CTOR_OFFSET UNITYSDK_OFFSET(0x17124BC0)
 
-inline static constexpr unsigned int FEALMIPFGDP_TypeDefinitionIndex = 74484;
+inline static constexpr unsigned int FEALMIPFGDP_TypeDefinitionIndex = 75695;
 
 	class FEALMIPFGDP : public ::System::Object
 	{

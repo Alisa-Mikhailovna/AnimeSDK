@@ -3,9 +3,9 @@
 #include "unitysdk/PNELGBMHFFL.h"
 #include "unitysdk/System/Object.h"
 
-#define BIMGEEPNCHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3BC80)
+#define BIMGEEPNCHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889C10)
 
-inline static constexpr unsigned int BIMGEEPNCHP_TypeDefinitionIndex = 43197;
+inline static constexpr unsigned int BIMGEEPNCHP_TypeDefinitionIndex = 43845;
 
 	class BIMGEEPNCHP : public ::System::Object
 	{

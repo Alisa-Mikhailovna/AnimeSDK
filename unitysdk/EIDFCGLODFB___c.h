@@ -4,18 +4,18 @@
 class EIDFCGLODFB;
 namespace System { class Object; }
 
-#define EIDFCGLODFB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F58A480)
-#define EIDFCGLODFB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F58A4C0)
-#define EIDFCGLODFB___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F58A4D0)
+#define EIDFCGLODFB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2045A420)
+#define EIDFCGLODFB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2045A460)
+#define EIDFCGLODFB___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x2045A470)
 
-inline static constexpr unsigned int EIDFCGLODFB___c_TypeDefinitionIndex = 31932;
+inline static constexpr unsigned int EIDFCGLODFB___c_TypeDefinitionIndex = 32690;
 
 	class EIDFCGLODFB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x429F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35B70);
 		}
 
 		static ::System::Void _cctor()

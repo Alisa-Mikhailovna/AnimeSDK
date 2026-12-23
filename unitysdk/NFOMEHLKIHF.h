@@ -5,17 +5,18 @@
 class FCOEMCEDLNL;
 class NFOMEHLKIHF;
 
-#define NFOMEHLKIHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4197E0)
-#define NFOMEHLKIHF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4197F0)
-#define NFOMEHLKIHF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4197B0)
+#define NFOMEHLKIHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2AE890)
+#define NFOMEHLKIHF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2AE8A0)
+#define NFOMEHLKIHF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2AE860)
 
-inline static constexpr unsigned int NFOMEHLKIHF_TypeDefinitionIndex = 10323;
+inline static constexpr unsigned int NFOMEHLKIHF_TypeDefinitionIndex = 10614;
 
 	class NFOMEHLKIHF : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::FixPoint IEHPFADHJFD; // 0x18
-		::System::UInt32 ICJFBLNANEP; // 0x20
+		::System::UInt32 ICJFBLNANEP; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::GameCore::FixPoint IEHPFADHJFD; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NFOMEHLKIHF_CTOR_OFFSET))(this);

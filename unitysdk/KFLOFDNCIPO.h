@@ -6,14 +6,14 @@ class FMKEJLGKEMH;
 class KFLOFDNCIPO;
 namespace System { class String; }
 
-#define KFLOFDNCIPO_CCTOR_OFFSET UNITYSDK_OFFSET(0xBC556F0)
-#define KFLOFDNCIPO_COMPILE_OFFSET UNITYSDK_OFFSET(0xBC55170)
-#define KFLOFDNCIPO_CTOR_OFFSET UNITYSDK_OFFSET(0xBC556E0)
-#define KFLOFDNCIPO_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0xBC550B0)
-#define KFLOFDNCIPO_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0xBC55110)
-#define KFLOFDNCIPO_GET_TAG_OFFSET UNITYSDK_OFFSET(0xBC55040)
+#define KFLOFDNCIPO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC341CA0)
+#define KFLOFDNCIPO_COMPILE_OFFSET UNITYSDK_OFFSET(0xC341720)
+#define KFLOFDNCIPO_CTOR_OFFSET UNITYSDK_OFFSET(0xC341C90)
+#define KFLOFDNCIPO_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0xC341660)
+#define KFLOFDNCIPO_GET_EMPTY_OFFSET UNITYSDK_OFFSET(0xC3416C0)
+#define KFLOFDNCIPO_GET_TAG_OFFSET UNITYSDK_OFFSET(0xC3415F0)
 
-inline static constexpr unsigned int KFLOFDNCIPO_TypeDefinitionIndex = 67035;
+inline static constexpr unsigned int KFLOFDNCIPO_TypeDefinitionIndex = 68227;
 
 	class KFLOFDNCIPO : public ::RPG::Client::GridFightRichTextNodeCompiler
 	{
@@ -21,12 +21,12 @@ inline static constexpr unsigned int KFLOFDNCIPO_TypeDefinitionIndex = 67035;
 		::System::Boolean ONFKPBBCNLA; // 0x10
 		static ::KFLOFDNCIPO** StaticGet__Default_k__BackingField()
 		{
-			return (::KFLOFDNCIPO**)UnitySDK::FromName("", "KFLOFDNCIPO")->GetStaticField(0x38A40);
+			return (::KFLOFDNCIPO**)UnitySDK::FromName("", "KFLOFDNCIPO")->GetStaticField(0x2D4E0);
 		}
 
 		static ::KFLOFDNCIPO** StaticGet__Empty_k__BackingField()
 		{
-			return (::KFLOFDNCIPO**)UnitySDK::FromName("", "KFLOFDNCIPO")->GetStaticField(0x38A48);
+			return (::KFLOFDNCIPO**)UnitySDK::FromName("", "KFLOFDNCIPO")->GetStaticField(0x2D4E8);
 		}
 
 		::System::Void _ctor()

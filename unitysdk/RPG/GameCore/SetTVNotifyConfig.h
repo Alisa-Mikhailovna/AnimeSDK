@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SetTVNotifyConfig; }
 
-#define RPG_GAMECORE_SETTVNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD62C0)
-#define RPG_GAMECORE_SETTVNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD61E0)
+#define RPG_GAMECORE_SETTVNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7D870)
+#define RPG_GAMECORE_SETTVNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB7D790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetTVNotifyConfig_TypeDefinitionIndex = 17134;
+	inline static constexpr unsigned int SetTVNotifyConfig_TypeDefinitionIndex = 17749;
 
 	class SetTVNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

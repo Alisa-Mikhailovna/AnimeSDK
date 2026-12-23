@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PamChatConditionType_TypeDefinitionIndex = 14471;
+	inline static constexpr unsigned int PamChatConditionType_TypeDefinitionIndex = 14837;
 
 	enum class PamChatConditionType : ::System::Int32
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleBulletCommentItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEBULLETCOMMENTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E662A10)
-#define RPG_GAMECORE_BATTLEBULLETCOMMENTITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E662880)
+#define RPG_GAMECORE_BATTLEBULLETCOMMENTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F510EE0)
+#define RPG_GAMECORE_BATTLEBULLETCOMMENTITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F510D50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleBulletCommentItem_TypeDefinitionIndex = 23691;
+	inline static constexpr unsigned int BattleBulletCommentItem_TypeDefinitionIndex = 24339;
 
 	class BattleBulletCommentItem : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BackGroundMusicGroupType_TypeDefinitionIndex = 12886;
+	inline static constexpr unsigned int BackGroundMusicGroupType_TypeDefinitionIndex = 13252;
 
 	enum class BackGroundMusicGroupType : ::System::Int32
 	{

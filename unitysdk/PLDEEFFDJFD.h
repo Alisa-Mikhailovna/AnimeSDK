@@ -4,9 +4,9 @@
 #include "unitysdk/NHHMEPILLHL.h"
 namespace RPG::Client { class RogueKeywordInfo; }
 
-#define PLDEEFFDJFD_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1C230)
+#define PLDEEFFDJFD_CTOR_OFFSET UNITYSDK_OFFSET(0xD441CE0)
 
-inline static constexpr unsigned int PLDEEFFDJFD_TypeDefinitionIndex = 69032;
+inline static constexpr unsigned int PLDEEFFDJFD_TypeDefinitionIndex = 70233;
 
 	class PLDEEFFDJFD : public ::EBIMENNAEIE
 	{

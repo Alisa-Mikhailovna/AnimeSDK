@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/GameCore/PixAirNodeType.h"
 #include "unitysdk/Sofa/BaseViewModel.h"
 
-#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPROGRESSNODEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE5A6360)
-#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPROGRESSNODEVIEWMODEL_GET_PREFABINDEX_OFFSET UNITYSDK_OFFSET(0xE5A62B0)
+#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPROGRESSNODEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xEF5D610)
+#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPROGRESSNODEVIEWMODEL_GET_PREFABINDEX_OFFSET UNITYSDK_OFFSET(0xEF5D560)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirGameProgressNodeViewModel_TypeDefinitionIndex = 82034;
+	inline static constexpr unsigned int PixAirGameProgressNodeViewModel_TypeDefinitionIndex = 83945;
 
 	class PixAirGameProgressNodeViewModel : public ::Sofa::BaseViewModel
 	{

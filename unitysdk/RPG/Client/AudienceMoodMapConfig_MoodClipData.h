@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_AUDIENCEMOODMAPCONFIG_MOODCLIPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD00E3D0)
+#define RPG_CLIENT_AUDIENCEMOODMAPCONFIG_MOODCLIPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FF080)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudienceMoodMapConfig_MoodClipData_TypeDefinitionIndex = 71109;
+	inline static constexpr unsigned int AudienceMoodMapConfig_MoodClipData_TypeDefinitionIndex = 72315;
 
 	class AudienceMoodMapConfig_MoodClipData : public ::System::Object
 	{

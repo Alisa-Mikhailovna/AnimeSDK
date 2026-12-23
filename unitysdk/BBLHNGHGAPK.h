@@ -3,21 +3,21 @@
 #include "unitysdk/CKFDNGOHNPC.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BBLHNGHGAPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA32790)
-#define BBLHNGHGAPK_DKGIMAKIGML_OFFSET UNITYSDK_OFFSET(0x1DA323F0)
-#define BBLHNGHGAPK_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1DA31A60)
-#define BBLHNGHGAPK_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x1DA31C10)
+#define BBLHNGHGAPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E87E570)
+#define BBLHNGHGAPK_DKGIMAKIGML_OFFSET UNITYSDK_OFFSET(0x1E87E1D0)
+#define BBLHNGHGAPK_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1E87D830)
+#define BBLHNGHGAPK_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x1E87D9F0)
 
-inline static constexpr unsigned int BBLHNGHGAPK_TypeDefinitionIndex = 43173;
+inline static constexpr unsigned int BBLHNGHGAPK_TypeDefinitionIndex = 43821;
 
 	class BBLHNGHGAPK : public ::CKFDNGOHNPC
 	{
 	public:
 		::System::Collections::Generic::List_1<::System::UInt32>* GBOFILONLMO; // 0x18
-		::System::Single CPMLBDPGJAK; // 0x20
-		::System::Single PGMIOKKLHIE; // 0x24
-		::System::Int32 BJPJNEHNIML; // 0x28
-		::System::Int32 INAKMLFKHAM; // 0x2C
+		::System::Single PGMIOKKLHIE; // 0x20
+		::System::Single CPMLBDPGJAK; // 0x24
+		::System::Int32 INAKMLFKHAM; // 0x28
+		::System::Int32 BJPJNEHNIML; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BBLHNGHGAPK_CTOR_OFFSET))(this);

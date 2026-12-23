@@ -3,7 +3,7 @@
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int QuickLongTap_ActionTriggering_TypeDefinitionIndex = 41239;
+	inline static constexpr unsigned int QuickLongTap_ActionTriggering_TypeDefinitionIndex = 41897;
 
 	enum class QuickLongTap_ActionTriggering : ::System::Int32
 	{

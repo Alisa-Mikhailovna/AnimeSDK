@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK { class SecurityTunnel; }
 namespace MiHoYo::SDK { class SecurityTunnel_Packet; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB69DD10)
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS31_0__EXCHANGESECRETKEY_B__0_OFFSET UNITYSDK_OFFSET(0xB6A9F70)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9DA810)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS31_0__EXCHANGESECRETKEY_B__0_OFFSET UNITYSDK_OFFSET(0xB9E6B10)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass31_0_TypeDefinitionIndex = 47446;
+	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass31_0_TypeDefinitionIndex = 48278;
 
 	class SecurityTunnel___c__DisplayClass31_0 : public ::System::Object
 	{

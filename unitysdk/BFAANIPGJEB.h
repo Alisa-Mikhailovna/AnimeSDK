@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BFAANIPGJEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D738D20)
+#define BFAANIPGJEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E57BCC0)
 
-inline static constexpr unsigned int BFAANIPGJEB_TypeDefinitionIndex = 37134;
+inline static constexpr unsigned int BFAANIPGJEB_TypeDefinitionIndex = 37794;
 
 	class BFAANIPGJEB : public ::System::Object
 	{

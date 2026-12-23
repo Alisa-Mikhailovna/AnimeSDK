@@ -6,10 +6,10 @@ class LOHFIAOJHKN;
 namespace RPG::Client::LimaoNews { class LimaoNewsPlanData; }
 namespace RPG::Client::LimaoNews { class LimaoNewsPlanPhaseData; }
 
-#define LOHFIAOJHKN___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC063260)
-#define LOHFIAOJHKN___C__DISPLAYCLASS5_0___ONADVENTUREPHASEENTERED_B__0_OFFSET UNITYSDK_OFFSET(0xC0642A0)
+#define LOHFIAOJHKN___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D1010)
+#define LOHFIAOJHKN___C__DISPLAYCLASS5_0___ONADVENTUREPHASEENTERED_B__0_OFFSET UNITYSDK_OFFSET(0xC7D2050)
 
-inline static constexpr unsigned int LOHFIAOJHKN___c__DisplayClass5_0_TypeDefinitionIndex = 54093;
+inline static constexpr unsigned int LOHFIAOJHKN___c__DisplayClass5_0_TypeDefinitionIndex = 55222;
 
 	class LOHFIAOJHKN___c__DisplayClass5_0 : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define JNIAKLNCCCH_CTOR_OFFSET UNITYSDK_OFFSET(0xBAACD60)
-#define JNIAKLNCCCH_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0xBAACD10)
+#define JNIAKLNCCCH_CTOR_OFFSET UNITYSDK_OFFSET(0xC19E290)
+#define JNIAKLNCCCH_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0xC19E240)
 
-inline static constexpr unsigned int JNIAKLNCCCH_TypeDefinitionIndex = 58830;
+inline static constexpr unsigned int JNIAKLNCCCH_TypeDefinitionIndex = 59961;
 
 	class JNIAKLNCCCH : public ::System::Object
 	{

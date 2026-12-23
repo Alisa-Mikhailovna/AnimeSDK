@@ -4,7 +4,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int XLuaLogging_TypeDefinitionIndex = 51331;
+	inline static constexpr unsigned int XLuaLogging_TypeDefinitionIndex = 52410;
 
 	class XLuaLogging : public ::System::Object
 	{

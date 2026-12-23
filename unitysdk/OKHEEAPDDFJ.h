@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define OKHEEAPDDFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5F9A0)
+#define OKHEEAPDDFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9B2AC0)
 
-inline static constexpr unsigned int OKHEEAPDDFJ_TypeDefinitionIndex = 44678;
+inline static constexpr unsigned int OKHEEAPDDFJ_TypeDefinitionIndex = 45375;
 
 	class OKHEEAPDDFJ : public ::System::Object
 	{

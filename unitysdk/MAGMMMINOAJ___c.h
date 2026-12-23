@@ -4,18 +4,18 @@
 class MAGMMMINOAJ;
 namespace System { class Object; }
 
-#define MAGMMMINOAJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD01610)
-#define MAGMMMINOAJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD01650)
-#define MAGMMMINOAJ___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FD01660)
+#define MAGMMMINOAJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C01940)
+#define MAGMMMINOAJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C01980)
+#define MAGMMMINOAJ___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20C01990)
 
-inline static constexpr unsigned int MAGMMMINOAJ___c_TypeDefinitionIndex = 31202;
+inline static constexpr unsigned int MAGMMMINOAJ___c_TypeDefinitionIndex = 31960;
 
 	class MAGMMMINOAJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4AC60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2A7A0);
 		}
 
 		static ::System::Void _cctor()

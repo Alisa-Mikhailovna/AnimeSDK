@@ -7,30 +7,29 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KKIPKCDNPLE_CTOR_OFFSET UNITYSDK_OFFSET(0xBD16FF0)
-#define KKIPKCDNPLE_DJJJMLNDNHH_OFFSET UNITYSDK_OFFSET(0xBD16500)
-#define KKIPKCDNPLE_EOJLNDIPOHK_OFFSET UNITYSDK_OFFSET(0xBD169D0)
-#define KKIPKCDNPLE_GAMKJOEPBKO_OFFSET UNITYSDK_OFFSET(0xBD16A30)
-#define KKIPKCDNPLE_GET_ALLYCHIMERAS_OFFSET UNITYSDK_OFFSET(0xBD164C0)
-#define KKIPKCDNPLE_GET_ENEMYCHIMERAS_OFFSET UNITYSDK_OFFSET(0xBD164E0)
-#define KKIPKCDNPLE_MMFOLOJJFIA_OFFSET UNITYSDK_OFFSET(0xBD16D70)
-#define KKIPKCDNPLE_NAGCIEFMPGA_OFFSET UNITYSDK_OFFSET(0xBD16C70)
-#define KKIPKCDNPLE_PDMGEKCCJNK_OFFSET UNITYSDK_OFFSET(0xBD16560)
-#define KKIPKCDNPLE_SET_ALLYCHIMERAS_OFFSET UNITYSDK_OFFSET(0xBD164D0)
-#define KKIPKCDNPLE_SET_ENEMYCHIMERAS_OFFSET UNITYSDK_OFFSET(0xBD164F0)
+#define KKIPKCDNPLE_CTOR_OFFSET UNITYSDK_OFFSET(0xC417CE0)
+#define KKIPKCDNPLE_DJJJMLNDNHH_OFFSET UNITYSDK_OFFSET(0xC4171F0)
+#define KKIPKCDNPLE_EOJLNDIPOHK_OFFSET UNITYSDK_OFFSET(0xC4176C0)
+#define KKIPKCDNPLE_GAMKJOEPBKO_OFFSET UNITYSDK_OFFSET(0xC417720)
+#define KKIPKCDNPLE_GET_ALLYCHIMERAS_OFFSET UNITYSDK_OFFSET(0xC4171B0)
+#define KKIPKCDNPLE_GET_ENEMYCHIMERAS_OFFSET UNITYSDK_OFFSET(0xC4171D0)
+#define KKIPKCDNPLE_MMFOLOJJFIA_OFFSET UNITYSDK_OFFSET(0xC417A60)
+#define KKIPKCDNPLE_NAGCIEFMPGA_OFFSET UNITYSDK_OFFSET(0xC417960)
+#define KKIPKCDNPLE_PDMGEKCCJNK_OFFSET UNITYSDK_OFFSET(0xC417250)
+#define KKIPKCDNPLE_SET_ALLYCHIMERAS_OFFSET UNITYSDK_OFFSET(0xC4171C0)
+#define KKIPKCDNPLE_SET_ENEMYCHIMERAS_OFFSET UNITYSDK_OFFSET(0xC4171E0)
 
-inline static constexpr unsigned int KKIPKCDNPLE_TypeDefinitionIndex = 64750;
+inline static constexpr unsigned int KKIPKCDNPLE_TypeDefinitionIndex = 65934;
 
 	class KKIPKCDNPLE : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache*>* _AllyChimeras_k__BackingField; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache*>* _EnemyChimeras_k__BackingField; // 0x18
-		::System::Int32 IAKDNNCLGAN; // 0x20
-		::System::Boolean PAKNNEFOEON; // 0x24
-		::System::Byte _padding0[0x3];
+		::System::Collections::Generic::List_1<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache*>* _EnemyChimeras_k__BackingField; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache*>* _AllyChimeras_k__BackingField; // 0x18
+		::System::UInt32 MHOGLAHCCED; // 0x20
+		::System::Int32 IAKDNNCLGAN; // 0x24
 		::System::UInt32 ODNLKFEADMI; // 0x28
-		::System::UInt32 MHOGLAHCCED; // 0x2C
+		::System::Boolean PAKNNEFOEON; // 0x2C
 		// static const ::System::Object MMGGPJHNDNF; // 0x0
 		::System::Void _ctor()
 		{

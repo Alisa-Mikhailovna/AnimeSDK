@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define LEOMNDJDEEE_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF2E70)
+#define LEOMNDJDEEE_CTOR_OFFSET UNITYSDK_OFFSET(0xC642220)
 
-inline static constexpr unsigned int LEOMNDJDEEE_TypeDefinitionIndex = 53155;
+inline static constexpr unsigned int LEOMNDJDEEE_TypeDefinitionIndex = 54267;
 
 	class LEOMNDJDEEE : public ::System::Attribute
 	{

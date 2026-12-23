@@ -5,20 +5,20 @@
 class KNHKBNKAJAN;
 namespace System { class Object; }
 
-#define KNHKBNKAJAN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBDF4B0)
-#define KNHKBNKAJAN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBDF4F0)
-#define KNHKBNKAJAN___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FBDF500)
-#define KNHKBNKAJAN___C___CCTOR_B__38_1_OFFSET UNITYSDK_OFFSET(0x1FBDF550)
-#define KNHKBNKAJAN___C___CCTOR_B__38_2_OFFSET UNITYSDK_OFFSET(0x1FBDF560)
+#define KNHKBNKAJAN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20ABB410)
+#define KNHKBNKAJAN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20ABB450)
+#define KNHKBNKAJAN___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20ABB460)
+#define KNHKBNKAJAN___C___CCTOR_B__38_1_OFFSET UNITYSDK_OFFSET(0x20ABB4B0)
+#define KNHKBNKAJAN___C___CCTOR_B__38_2_OFFSET UNITYSDK_OFFSET(0x20ABB4C0)
 
-inline static constexpr unsigned int KNHKBNKAJAN___c_TypeDefinitionIndex = 26906;
+inline static constexpr unsigned int KNHKBNKAJAN___c_TypeDefinitionIndex = 27564;
 
 	class KNHKBNKAJAN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1CDB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B40);
 		}
 
 		static ::System::Void _cctor()

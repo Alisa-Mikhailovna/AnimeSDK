@@ -7,10 +7,10 @@ class HIOEAKHGILF;
 namespace RPG::GameCore { class FiveDimTriggerEventEmitterConfig; }
 namespace UnityEngine { class Collider; }
 
-#define AJJCKLMCOMM___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0x12D9F920)
-#define AJJCKLMCOMM___C__DISPLAYCLASS14_0___CREATEONTRIGGERENTERCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x12DA04C0)
+#define AJJCKLMCOMM___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0x12A566E0)
+#define AJJCKLMCOMM___C__DISPLAYCLASS14_0___CREATEONTRIGGERENTERCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x12A572A0)
 
-inline static constexpr unsigned int AJJCKLMCOMM___c__DisplayClass14_0_TypeDefinitionIndex = 79426;
+inline static constexpr unsigned int AJJCKLMCOMM___c__DisplayClass14_0_TypeDefinitionIndex = 80671;
 
 	class AJJCKLMCOMM___c__DisplayClass14_0 : public ::System::Object
 	{

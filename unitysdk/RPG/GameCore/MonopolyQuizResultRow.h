@@ -5,20 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyQuizResultRow; }
 
-#define RPG_GAMECORE_MONOPOLYQUIZRESULTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAC3860)
-#define RPG_GAMECORE_MONOPOLYQUIZRESULTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAC3150)
+#define RPG_GAMECORE_MONOPOLYQUIZRESULTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F96DD10)
+#define RPG_GAMECORE_MONOPOLYQUIZRESULTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F96D640)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyQuizResultRow_TypeDefinitionIndex = 12122;
+	inline static constexpr unsigned int MonopolyQuizResultRow_TypeDefinitionIndex = 12485;
 
 	class MonopolyQuizResultRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* PlayerIDList; // 0x10
 		::RPG::Client::TextID Desc; // 0x18
-		::System::UInt32 QuizID; // 0x28
-		::System::UInt32 ID; // 0x2C
+		::System::UInt32 ID; // 0x28
+		::System::UInt32 QuizID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MONOPOLYQUIZRESULTROW_CTOR_OFFSET))(this);

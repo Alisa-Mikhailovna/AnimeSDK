@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PlayVideoSequence; }
 namespace RPG::GameCore { class VideoSequenceItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYVIDEOSEQUENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB4BE80)
-#define RPG_GAMECORE_PLAYVIDEOSEQUENCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB4BE90)
-#define RPG_GAMECORE_PLAYVIDEOSEQUENCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB4BE50)
+#define RPG_GAMECORE_PLAYVIDEOSEQUENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F63E0)
+#define RPG_GAMECORE_PLAYVIDEOSEQUENCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F63F0)
+#define RPG_GAMECORE_PLAYVIDEOSEQUENCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F63B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayVideoSequence_TypeDefinitionIndex = 22314;
+	inline static constexpr unsigned int PlayVideoSequence_TypeDefinitionIndex = 22961;
 
 	class PlayVideoSequence : public ::RPG::GameCore::TaskConfig
 	{

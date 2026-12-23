@@ -5,10 +5,10 @@
 class OONGDLIDJJJ;
 namespace RPG::GameCore { class CheckRandomChanceAxis; }
 
-#define DGNPPOHLACE_CTOR_OFFSET UNITYSDK_OFFSET(0xF42AD90)
-#define DGNPPOHLACE_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xF42ADA0)
+#define DGNPPOHLACE_CTOR_OFFSET UNITYSDK_OFFSET(0x103739F0)
+#define DGNPPOHLACE_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0x10373A00)
 
-inline static constexpr unsigned int DGNPPOHLACE_TypeDefinitionIndex = 55533;
+inline static constexpr unsigned int DGNPPOHLACE_TypeDefinitionIndex = 56662;
 
 	class DGNPPOHLACE : public ::BEMKNPIFMBI
 	{

@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PBFCMNEMBDI_CTOR_OFFSET UNITYSDK_OFFSET(0xC8EFCA0)
-#define PBFCMNEMBDI_DJIKKEKBCOM_OFFSET UNITYSDK_OFFSET(0xC8EFE50)
-#define PBFCMNEMBDI_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC8EFD20)
-#define PBFCMNEMBDI_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xC8EFDB0)
+#define PBFCMNEMBDI_CTOR_OFFSET UNITYSDK_OFFSET(0xD0FECC0)
+#define PBFCMNEMBDI_DJIKKEKBCOM_OFFSET UNITYSDK_OFFSET(0xD0FEE70)
+#define PBFCMNEMBDI_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD0FED40)
+#define PBFCMNEMBDI_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xD0FEDD0)
 
-inline static constexpr unsigned int PBFCMNEMBDI_TypeDefinitionIndex = 68968;
+inline static constexpr unsigned int PBFCMNEMBDI_TypeDefinitionIndex = 70169;
 
 	class PBFCMNEMBDI : public ::System::Object
 	{

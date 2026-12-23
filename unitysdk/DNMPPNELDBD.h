@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetIsBetweenCameraAndAnother; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNMPPNELDBD_CTOR_OFFSET UNITYSDK_OFFSET(0x12DD3E00)
-#define DNMPPNELDBD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12DD3E30)
+#define DNMPPNELDBD_CTOR_OFFSET UNITYSDK_OFFSET(0x13E89350)
+#define DNMPPNELDBD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x13E89380)
 
-inline static constexpr unsigned int DNMPPNELDBD_TypeDefinitionIndex = 55886;
+inline static constexpr unsigned int DNMPPNELDBD_TypeDefinitionIndex = 57015;
 
 	class DNMPPNELDBD
 	{

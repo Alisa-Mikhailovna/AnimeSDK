@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleChooseTarget; }
 
-#define CIJFBBIKMFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCD040)
-#define CIJFBBIKMFJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DBCD050)
+#define CIJFBBIKMFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38BF0)
+#define CIJFBBIKMFJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA38C00)
 
-inline static constexpr unsigned int CIJFBBIKMFJ_TypeDefinitionIndex = 44089;
+inline static constexpr unsigned int CIJFBBIKMFJ_TypeDefinitionIndex = 44747;
 
 	class CIJFBBIKMFJ : public ::BKABEBEPPJK
 	{

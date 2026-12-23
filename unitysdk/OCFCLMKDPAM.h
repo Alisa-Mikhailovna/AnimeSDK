@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ForceRefreshCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OCFCLMKDPAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6642B0)
-#define OCFCLMKDPAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6642E0)
+#define OCFCLMKDPAM_CTOR_OFFSET UNITYSDK_OFFSET(0xCE7D560)
+#define OCFCLMKDPAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE7D590)
 
-inline static constexpr unsigned int OCFCLMKDPAM_TypeDefinitionIndex = 54057;
+inline static constexpr unsigned int OCFCLMKDPAM_TypeDefinitionIndex = 55186;
 
 	class OCFCLMKDPAM
 	{

@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int JSONNodeType_TypeDefinitionIndex = 41641;
+	inline static constexpr unsigned int JSONNodeType_TypeDefinitionIndex = 42299;
 
 	enum class JSONNodeType : ::System::Int32
 	{

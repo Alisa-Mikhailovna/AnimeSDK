@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MICROSOFT_CODEANALYSIS_EMBEDDEDATTRIBUTE_F1C72C2CFE187164_CTOR_OFFSET UNITYSDK_OFFSET(0x20437E90)
+#define MICROSOFT_CODEANALYSIS_EMBEDDEDATTRIBUTE_F1C72C2CFE187164_CTOR_OFFSET UNITYSDK_OFFSET(0x2132F3F0)
 
 namespace Microsoft::CodeAnalysis
 {
-	inline static constexpr unsigned int EmbeddedAttribute_F1C72C2CFE187164_TypeDefinitionIndex = 46924;
+	inline static constexpr unsigned int EmbeddedAttribute_F1C72C2CFE187164_TypeDefinitionIndex = 47752;
 
 	class EmbeddedAttribute_F1C72C2CFE187164 : public ::System::Attribute
 	{

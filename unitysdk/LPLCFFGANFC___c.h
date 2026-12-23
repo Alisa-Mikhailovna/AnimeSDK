@@ -4,18 +4,18 @@
 class LPLCFFGANFC;
 namespace System { class Object; }
 
-#define LPLCFFGANFC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCF9C10)
-#define LPLCFFGANFC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF9C50)
-#define LPLCFFGANFC___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x1FCF9C60)
+#define LPLCFFGANFC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BD95F0)
+#define LPLCFFGANFC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BD9630)
+#define LPLCFFGANFC___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x20BD9640)
 
-inline static constexpr unsigned int LPLCFFGANFC___c_TypeDefinitionIndex = 28324;
+inline static constexpr unsigned int LPLCFFGANFC___c_TypeDefinitionIndex = 29042;
 
 	class LPLCFFGANFC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49C90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29B10);
 		}
 
 		static ::System::Void _cctor()

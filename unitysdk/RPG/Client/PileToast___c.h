@@ -5,25 +5,25 @@ namespace RPG::Client { class ToastHintItem; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_PILETOAST___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE57D680)
-#define RPG_CLIENT_PILETOAST___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE57D6C0)
-#define RPG_CLIENT_PILETOAST___C___NORMALIZETRANSIENTITEMPOSITIONS_B__24_0_OFFSET UNITYSDK_OFFSET(0xE57D6D0)
+#define RPG_CLIENT_PILETOAST___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF34980)
+#define RPG_CLIENT_PILETOAST___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEF349C0)
+#define RPG_CLIENT_PILETOAST___C___NORMALIZETRANSIENTITEMPOSITIONS_B__24_0_OFFSET UNITYSDK_OFFSET(0xEF349D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PileToast___c_TypeDefinitionIndex = 75063;
+	inline static constexpr unsigned int PileToast___c_TypeDefinitionIndex = 76290;
 
 	class PileToast___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::ToastHintItem*>** StaticGet___9__24_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::ToastHintItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2FF00);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2FF08);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x37300);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::ToastHintItem*>** StaticGet___9__24_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::ToastHintItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x37308);
 		}
 
 		static ::System::Void _cctor()

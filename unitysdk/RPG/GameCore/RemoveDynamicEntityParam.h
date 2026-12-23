@@ -6,13 +6,13 @@ namespace RPG::GameCore { class RemoveDynamicEntityParam; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_REMOVEDYNAMICENTITYPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB9CBE0)
-#define RPG_GAMECORE_REMOVEDYNAMICENTITYPARAM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB9CBF0)
-#define RPG_GAMECORE_REMOVEDYNAMICENTITYPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB9CBB0)
+#define RPG_GAMECORE_REMOVEDYNAMICENTITYPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA74C90)
+#define RPG_GAMECORE_REMOVEDYNAMICENTITYPARAM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA74CA0)
+#define RPG_GAMECORE_REMOVEDYNAMICENTITYPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA74C60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RemoveDynamicEntityParam_TypeDefinitionIndex = 23094;
+	inline static constexpr unsigned int RemoveDynamicEntityParam_TypeDefinitionIndex = 23742;
 
 	class RemoveDynamicEntityParam : public ::RPG::GameCore::TaskConfig
 	{

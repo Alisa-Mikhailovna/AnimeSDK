@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IActivityLightConeRewardData_TypeDefinitionIndex = 63090;
+	inline static constexpr unsigned int IActivityLightConeRewardData_TypeDefinitionIndex = 64268;
 
 	class IActivityLightConeRewardData
 	{

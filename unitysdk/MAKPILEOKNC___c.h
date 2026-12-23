@@ -4,18 +4,18 @@
 class MAKPILEOKNC;
 namespace System { class Object; }
 
-#define MAKPILEOKNC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD02EF0)
-#define MAKPILEOKNC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD02F30)
-#define MAKPILEOKNC___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FD02F40)
+#define MAKPILEOKNC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C03390)
+#define MAKPILEOKNC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C033D0)
+#define MAKPILEOKNC___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x20C033E0)
 
-inline static constexpr unsigned int MAKPILEOKNC___c_TypeDefinitionIndex = 29763;
+inline static constexpr unsigned int MAKPILEOKNC___c_TypeDefinitionIndex = 30523;
 
 	class MAKPILEOKNC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B150);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2A9A0);
 		}
 
 		static ::System::Void _cctor()
@@ -28,9 +28,9 @@ inline static constexpr unsigned int MAKPILEOKNC___c_TypeDefinitionIndex = 29763
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MAKPILEOKNC___C_CTOR_OFFSET))(this);
 		}
 
-		::MAKPILEOKNC* __cctor_b__43_0()
+		::MAKPILEOKNC* __cctor_b__48_0()
 		{
-			return ((::MAKPILEOKNC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MAKPILEOKNC___C___CCTOR_B__43_0_OFFSET))(this);
+			return ((::MAKPILEOKNC*(*)(::PVOID))((::PBYTE)hIl2Cpp + MAKPILEOKNC___C___CCTOR_B__48_0_OFFSET))(this);
 		}
 
 	};

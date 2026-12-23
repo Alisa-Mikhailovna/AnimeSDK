@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ISourceAnchorCandidateProvider_1_TypeDefinitionIndex = 80040;
+	inline static constexpr unsigned int ISourceAnchorCandidateProvider_1_TypeDefinitionIndex = 81621;
 
 	template <typename T>
 	class ISourceAnchorCandidateProvider_1

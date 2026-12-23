@@ -8,11 +8,11 @@ namespace UnityEngine::Rendering { class TextureParameter; }
 namespace UnityEngine::Rendering { class Vector2Parameter; }
 namespace UnityEngine::Rendering { class Vector4Parameter; }
 
-#define RPG_CUSTOMRP_RPGLENSDISTORTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDFEEE0)
+#define RPG_CUSTOMRP_RPGLENSDISTORTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC66A30)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGLensDistortion_TypeDefinitionIndex = 38748;
+	inline static constexpr unsigned int RPGLensDistortion_TypeDefinitionIndex = 39408;
 
 	class RPGLensDistortion : public ::RPG::CustomRP::CustomVolumeComponent
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::B51Racing { class B51RacingDevelopValueIconItemViewModel; }
 
-#define RPG_CLIENT_B51RACING_B51RACINGDEVELOPVALUEICONLISTVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD0A3570)
+#define RPG_CLIENT_B51RACING_B51RACINGDEVELOPVALUEICONLISTVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD994880)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingDevelopValueIconListViewModel_TypeDefinitionIndex = 84807;
+	inline static constexpr unsigned int B51RacingDevelopValueIconListViewModel_TypeDefinitionIndex = 87479;
 
 	class B51RacingDevelopValueIconListViewModel : public ::System::Object
 	{

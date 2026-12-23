@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/ActivityPanelData.h"
 
-#define RPG_CLIENT_FATERINTIMERACTIVITYPANELDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xD952EC0)
-#define RPG_CLIENT_FATERINTIMERACTIVITYPANELDATA_CHECKANDMARKMISSINGVIDEO_OFFSET UNITYSDK_OFFSET(0xD952DE0)
-#define RPG_CLIENT_FATERINTIMERACTIVITYPANELDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD9529B0)
-#define RPG_CLIENT_FATERINTIMERACTIVITYPANELDATA_GETVIDEOIDCURRENTLANGUAGE_OFFSET UNITYSDK_OFFSET(0xD9529C0)
+#define RPG_CLIENT_FATERINTIMERACTIVITYPANELDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2DD590)
+#define RPG_CLIENT_FATERINTIMERACTIVITYPANELDATA_CHECKANDMARKMISSINGVIDEO_OFFSET UNITYSDK_OFFSET(0xE2DD4B0)
+#define RPG_CLIENT_FATERINTIMERACTIVITYPANELDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE2DD080)
+#define RPG_CLIENT_FATERINTIMERACTIVITYPANELDATA_GETVIDEOIDCURRENTLANGUAGE_OFFSET UNITYSDK_OFFSET(0xE2DD090)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateRinTimerActivityPanelData_TypeDefinitionIndex = 63021;
+	inline static constexpr unsigned int FateRinTimerActivityPanelData_TypeDefinitionIndex = 64199;
 
 	class FateRinTimerActivityPanelData : public ::RPG::Client::ActivityPanelData
 	{
 	public:
 		static ::System::UInt32* StaticGet_ActivityID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "FateRinTimerActivityPanelData")->GetStaticField(0x14320);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "FateRinTimerActivityPanelData")->GetStaticField(0x14C40);
 		}
 
 		::System::Void _ctor(::System::UInt32 a1)

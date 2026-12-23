@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Tween
 {
-	inline static constexpr unsigned int Ease_TypeDefinitionIndex = 75610;
+	inline static constexpr unsigned int Ease_TypeDefinitionIndex = 76841;
 
 	enum class Ease : ::System::Int32
 	{

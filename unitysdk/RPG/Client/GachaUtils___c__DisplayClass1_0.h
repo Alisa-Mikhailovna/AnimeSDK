@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GachaModule; }
 
-#define RPG_CLIENT_GACHAUTILS___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDA28400)
-#define RPG_CLIENT_GACHAUTILS___C__DISPLAYCLASS1_0__GOTOCUMULATIVECONSUMPTIONEXEIDOLONRECOMMENDPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xDA28410)
+#define RPG_CLIENT_GACHAUTILS___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE3B3430)
+#define RPG_CLIENT_GACHAUTILS___C__DISPLAYCLASS1_0__GOTOCUMULATIVECONSUMPTIONEXEIDOLONRECOMMENDPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xE3B3440)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GachaUtils___c__DisplayClass1_0_TypeDefinitionIndex = 65771;
+	inline static constexpr unsigned int GachaUtils___c__DisplayClass1_0_TypeDefinitionIndex = 66959;
 
 	class GachaUtils___c__DisplayClass1_0 : public ::System::Object
 	{

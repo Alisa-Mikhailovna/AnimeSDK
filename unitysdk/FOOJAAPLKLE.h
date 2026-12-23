@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAvatarDetachableEnable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FOOJAAPLKLE_CTOR_OFFSET UNITYSDK_OFFSET(0x16837D40)
-#define FOOJAAPLKLE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16837D70)
+#define FOOJAAPLKLE_CTOR_OFFSET UNITYSDK_OFFSET(0x17333BF0)
+#define FOOJAAPLKLE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17333C20)
 
-inline static constexpr unsigned int FOOJAAPLKLE_TypeDefinitionIndex = 59777;
+inline static constexpr unsigned int FOOJAAPLKLE_TypeDefinitionIndex = 60911;
 
 	class FOOJAAPLKLE
 	{

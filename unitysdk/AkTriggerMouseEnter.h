@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AkTriggerBase.h"
 
-#define AKTRIGGERMOUSEENTER_CTOR_OFFSET UNITYSDK_OFFSET(0x208C9090)
+#define AKTRIGGERMOUSEENTER_CTOR_OFFSET UNITYSDK_OFFSET(0x217BFC10)
 
-inline static constexpr unsigned int AkTriggerMouseEnter_TypeDefinitionIndex = 46045;
+inline static constexpr unsigned int AkTriggerMouseEnter_TypeDefinitionIndex = 46873;
 
 	class AkTriggerMouseEnter : public ::AkTriggerBase
 	{

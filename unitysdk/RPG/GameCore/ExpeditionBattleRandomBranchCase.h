@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BaseExpeditionBattleNode; }
 namespace RPG::GameCore { class ExpeditionBattleRandomBranchCase; }
 
-#define RPG_GAMECORE_EXPEDITIONBATTLERANDOMBRANCHCASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E89C580)
-#define RPG_GAMECORE_EXPEDITIONBATTLERANDOMBRANCHCASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E89C3F0)
+#define RPG_GAMECORE_EXPEDITIONBATTLERANDOMBRANCHCASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F731370)
+#define RPG_GAMECORE_EXPEDITIONBATTLERANDOMBRANCHCASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7311E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionBattleRandomBranchCase_TypeDefinitionIndex = 16361;
+	inline static constexpr unsigned int ExpeditionBattleRandomBranchCase_TypeDefinitionIndex = 16792;
 
 	class ExpeditionBattleRandomBranchCase : public ::RPG::GameCore::JsonConfig
 	{

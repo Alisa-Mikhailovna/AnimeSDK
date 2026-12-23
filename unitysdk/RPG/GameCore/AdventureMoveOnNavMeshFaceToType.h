@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureMoveOnNavMeshFaceToType_TypeDefinitionIndex = 24942;
+	inline static constexpr unsigned int AdventureMoveOnNavMeshFaceToType_TypeDefinitionIndex = 25596;
 
 	enum class AdventureMoveOnNavMeshFaceToType : ::System::Int32
 	{

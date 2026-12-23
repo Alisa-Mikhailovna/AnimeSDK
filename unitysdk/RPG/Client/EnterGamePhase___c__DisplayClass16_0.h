@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MissionModule_MissionResState; }
 
-#define RPG_CLIENT_ENTERGAMEPHASE___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7B67E0)
-#define RPG_CLIENT_ENTERGAMEPHASE___C__DISPLAYCLASS16_0___CHECKMISSIONRES_B__0_OFFSET UNITYSDK_OFFSET(0xD7B8960)
+#define RPG_CLIENT_ENTERGAMEPHASE___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE14D7C0)
+#define RPG_CLIENT_ENTERGAMEPHASE___C__DISPLAYCLASS16_0___CHECKMISSIONRES_B__0_OFFSET UNITYSDK_OFFSET(0xE14F940)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnterGamePhase___c__DisplayClass16_0_TypeDefinitionIndex = 62532;
+	inline static constexpr unsigned int EnterGamePhase___c__DisplayClass16_0_TypeDefinitionIndex = 63693;
 
 	class EnterGamePhase___c__DisplayClass16_0 : public ::System::Object
 	{

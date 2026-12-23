@@ -3,28 +3,28 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK { class InputSystemDelegate_DelegateGetKeyEvent; }
 
-#define MIHOYO_SDK_INPUTSYSTEMDELEGATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D007CD0)
+#define MIHOYO_SDK_INPUTSYSTEMDELEGATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE40370)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int InputSystemDelegate_TypeDefinitionIndex = 7568;
+	inline static constexpr unsigned int InputSystemDelegate_TypeDefinitionIndex = 7581;
 
 	class InputSystemDelegate : public ::System::Object
 	{
 	public:
 		static ::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent** StaticGet_KeyHandler()
 		{
-			return (::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent**)UnitySDK::FromName("MiHoYo.SDK", "InputSystemDelegate")->GetStaticField(0x1FFE0);
+			return (::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent**)UnitySDK::FromName("MiHoYo.SDK", "InputSystemDelegate")->GetStaticField(0x49A40);
 		}
 
 		static ::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent** StaticGet_KeyUpHandler()
 		{
-			return (::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent**)UnitySDK::FromName("MiHoYo.SDK", "InputSystemDelegate")->GetStaticField(0x1FFE8);
+			return (::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent**)UnitySDK::FromName("MiHoYo.SDK", "InputSystemDelegate")->GetStaticField(0x49A48);
 		}
 
 		static ::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent** StaticGet_KeyDownHandler()
 		{
-			return (::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent**)UnitySDK::FromName("MiHoYo.SDK", "InputSystemDelegate")->GetStaticField(0x1FFF0);
+			return (::MiHoYo::SDK::InputSystemDelegate_DelegateGetKeyEvent**)UnitySDK::FromName("MiHoYo.SDK", "InputSystemDelegate")->GetStaticField(0x49A50);
 		}
 
 		::System::Void _ctor()

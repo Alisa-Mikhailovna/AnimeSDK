@@ -5,25 +5,25 @@ namespace System { class Exception; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEGAMEFLOW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCDD5C80)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEGAMEFLOW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCDD5CC0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEGAMEFLOW___C___SHOWDIALOGSONBATTLEBEGIN_B__123_0_OFFSET UNITYSDK_OFFSET(0xCDD5CD0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEGAMEFLOW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD6B73F0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEGAMEFLOW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD6B7430)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEGAMEFLOW___C___SHOWDIALOGSONBATTLEBEGIN_B__123_0_OFFSET UNITYSDK_OFFSET(0xD6B7440)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveGameFlow___c_TypeDefinitionIndex = 77625;
+	inline static constexpr unsigned int IdleLiveGameFlow___c_TypeDefinitionIndex = 78869;
 
 	class IdleLiveGameFlow___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Exception*>** StaticGet___9__123_0()
-		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x1F610);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x1F618);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x326C0);
+		}
+
+		static ::System::Action_1<::System::Exception*>** StaticGet___9__123_0()
+		{
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x326C8);
 		}
 
 		static ::System::Void _cctor()

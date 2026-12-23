@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BlockGrassData; }
 namespace RPG::GameCore { class GrassData; }
 
-#define RPG_GAMECORE_BLOCKGRASSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E67E420)
-#define RPG_GAMECORE_BLOCKGRASSDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E67E2A0)
+#define RPG_GAMECORE_BLOCKGRASSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F52CEB0)
+#define RPG_GAMECORE_BLOCKGRASSDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F52CD30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BlockGrassData_TypeDefinitionIndex = 19305;
+	inline static constexpr unsigned int BlockGrassData_TypeDefinitionIndex = 19932;
 
 	class BlockGrassData : public ::RPG::GameCore::JsonConfig
 	{

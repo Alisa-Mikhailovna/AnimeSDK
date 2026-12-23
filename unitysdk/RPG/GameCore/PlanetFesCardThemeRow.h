@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesCardThemeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESCARDTHEMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3E640)
-#define RPG_GAMECORE_PLANETFESCARDTHEMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3E440)
+#define RPG_GAMECORE_PLANETFESCARDTHEMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E8C10)
+#define RPG_GAMECORE_PLANETFESCARDTHEMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E8A10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesCardThemeRow_TypeDefinitionIndex = 12266;
+	inline static constexpr unsigned int PlanetFesCardThemeRow_TypeDefinitionIndex = 12629;
 
 	class PlanetFesCardThemeRow : public ::System::Object
 	{
 	public:
-		::System::String* IconPath; // 0x10
-		::Il2CppArray<::System::UInt32>* CardIDList; // 0x18
+		::Il2CppArray<::System::UInt32>* CardIDList; // 0x10
+		::System::String* IconPath; // 0x18
 		::RPG::Client::TextID Name; // 0x20
 		::System::UInt32 ThemeID; // 0x30
 		::System::Void _ctor()

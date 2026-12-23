@@ -3,7 +3,7 @@
 
 namespace ZLinq
 {
-	inline static constexpr unsigned int PooledArray_1_TypeDefinitionIndex = 6100;
+	inline static constexpr unsigned int PooledArray_1_TypeDefinitionIndex = 6113;
 
 	template <typename T>
 	struct alignas(8) PooledArray_1

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitEffectType_TypeDefinitionIndex = 13784;
+	inline static constexpr unsigned int GridFightTraitEffectType_TypeDefinitionIndex = 14150;
 
 	enum class GridFightTraitEffectType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareWaveCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BMFHBJKLPEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC433400)
-#define BMFHBJKLPEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC433430)
+#define BMFHBJKLPEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCE0C750)
+#define BMFHBJKLPEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE0C780)
 
-inline static constexpr unsigned int BMFHBJKLPEL_TypeDefinitionIndex = 55754;
+inline static constexpr unsigned int BMFHBJKLPEL_TypeDefinitionIndex = 56883;
 
 	class BMFHBJKLPEL
 	{

@@ -5,29 +5,29 @@ class DIFMKJMFKOK;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define IAFKDONMBFH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16DB5900)
-#define IAFKDONMBFH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16DB5930)
-#define IAFKDONMBFH___C__CALCULATESTREAMINGTASK_B__17_0_OFFSET UNITYSDK_OFFSET(0x16DB5940)
-#define IAFKDONMBFH___C__SOLVECALCULATELODTASK_B__19_0_OFFSET UNITYSDK_OFFSET(0x16DB5990)
+#define IAFKDONMBFH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x178F8490)
+#define IAFKDONMBFH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x178F84C0)
+#define IAFKDONMBFH___C__CALCULATESTREAMINGTASK_B__17_0_OFFSET UNITYSDK_OFFSET(0x178F84D0)
+#define IAFKDONMBFH___C__SOLVECALCULATELODTASK_B__19_0_OFFSET UNITYSDK_OFFSET(0x178F8520)
 
-inline static constexpr unsigned int IAFKDONMBFH___c_TypeDefinitionIndex = 75914;
+inline static constexpr unsigned int IAFKDONMBFH___c_TypeDefinitionIndex = 77146;
 
 	class IAFKDONMBFH___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::DIFMKJMFKOK*>** StaticGet___9__19_0()
 		{
-			return (::System::Comparison_1<::DIFMKJMFKOK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B430);
+			return (::System::Comparison_1<::DIFMKJMFKOK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11510);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B438);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11518);
 		}
 
 		static ::System::Comparison_1<::DIFMKJMFKOK*>** StaticGet___9__17_0()
 		{
-			return (::System::Comparison_1<::DIFMKJMFKOK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B440);
+			return (::System::Comparison_1<::DIFMKJMFKOK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11520);
 		}
 
 		static ::System::Void _cctor()

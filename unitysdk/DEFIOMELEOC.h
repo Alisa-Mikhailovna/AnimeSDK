@@ -6,18 +6,18 @@
 #include "unitysdk/UnityEngine/Vector3Int.h"
 namespace System { class Object; }
 
-#define DEFIOMELEOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE9040)
+#define DEFIOMELEOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA565B0)
 
-inline static constexpr unsigned int DEFIOMELEOC_TypeDefinitionIndex = 44861;
+inline static constexpr unsigned int DEFIOMELEOC_TypeDefinitionIndex = 45558;
 
 	class DEFIOMELEOC : public ::System::Object
 	{
 	public:
 		::System::Object* AKEHPNKLMEK; // 0x10
-		::System::Int32 AHGIENEMKFI; // 0x18
-		::RPG::MVector3 LJDHGFECMHJ; // 0x1C
-		::RPG::GameCore::CakeRaceCellType GDIGGOLJIBJ; // 0x28
-		::UnityEngine::Vector3Int GOOAMHHLHPJ; // 0x2C
+		::UnityEngine::Vector3Int GOOAMHHLHPJ; // 0x18
+		::RPG::GameCore::CakeRaceCellType GDIGGOLJIBJ; // 0x24
+		::RPG::MVector3 LJDHGFECMHJ; // 0x28
+		::System::Int32 AHGIENEMKFI; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DEFIOMELEOC_CTOR_OFFSET))(this);

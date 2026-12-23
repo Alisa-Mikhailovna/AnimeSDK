@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AILeadWayState_TypeDefinitionIndex = 53593;
+	inline static constexpr unsigned int AILeadWayState_TypeDefinitionIndex = 54706;
 
 	enum class AILeadWayState : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCurrentAudioLanguage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HENKNGAHMNO_CTOR_OFFSET UNITYSDK_OFFSET(0x16BA2D10)
-#define HENKNGAHMNO_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16BA2D40)
+#define HENKNGAHMNO_CTOR_OFFSET UNITYSDK_OFFSET(0x17713990)
+#define HENKNGAHMNO_EVALUATE_OFFSET UNITYSDK_OFFSET(0x177139C0)
 
-inline static constexpr unsigned int HENKNGAHMNO_TypeDefinitionIndex = 53702;
+inline static constexpr unsigned int HENKNGAHMNO_TypeDefinitionIndex = 54830;
 
 	class HENKNGAHMNO
 	{

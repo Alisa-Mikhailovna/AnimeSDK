@@ -4,17 +4,17 @@
 class DBCNNLBBPGM;
 class FCOEMCEDLNL;
 
-#define DBCNNLBBPGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEF1B40)
-#define DBCNNLBBPGM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEF1B50)
-#define DBCNNLBBPGM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEF1B10)
+#define DBCNNLBBPGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED1E170)
+#define DBCNNLBBPGM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED1E180)
+#define DBCNNLBBPGM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED1E140)
 
-inline static constexpr unsigned int DBCNNLBBPGM_TypeDefinitionIndex = 21857;
+inline static constexpr unsigned int DBCNNLBBPGM_TypeDefinitionIndex = 22504;
 
 	class DBCNNLBBPGM : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* EEBEGPJMGPD; // 0x18
-		::Il2CppArray<::System::Single>* AEDJHCMLLND; // 0x20
+		::Il2CppArray<::System::Single>* AEDJHCMLLND; // 0x18
+		::Il2CppArray<::System::UInt32>* EEBEGPJMGPD; // 0x20
 		::System::UInt32 CMNOEFFFNPE; // 0x28
 		::System::Void _ctor()
 		{

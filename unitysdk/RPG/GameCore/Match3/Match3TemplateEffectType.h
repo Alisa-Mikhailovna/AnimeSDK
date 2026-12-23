@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int Match3TemplateEffectType_TypeDefinitionIndex = 25405;
+	inline static constexpr unsigned int Match3TemplateEffectType_TypeDefinitionIndex = 26063;
 
 	enum class Match3TemplateEffectType : ::System::Int32
 	{

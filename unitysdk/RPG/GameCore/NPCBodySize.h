@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCBodySize_TypeDefinitionIndex = 10459;
+	inline static constexpr unsigned int NPCBodySize_TypeDefinitionIndex = 10750;
 
 	enum class NPCBodySize : ::System::Int32
 	{

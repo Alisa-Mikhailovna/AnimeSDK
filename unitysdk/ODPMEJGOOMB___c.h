@@ -4,18 +4,18 @@
 class ODPMEJGOOMB;
 namespace System { class Object; }
 
-#define ODPMEJGOOMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0C3830)
-#define ODPMEJGOOMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0C3870)
-#define ODPMEJGOOMB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F0C3880)
+#define ODPMEJGOOMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF89420)
+#define ODPMEJGOOMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF89460)
+#define ODPMEJGOOMB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FF89470)
 
-inline static constexpr unsigned int ODPMEJGOOMB___c_TypeDefinitionIndex = 30389;
+inline static constexpr unsigned int ODPMEJGOOMB___c_TypeDefinitionIndex = 31147;
 
 	class ODPMEJGOOMB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xEB10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x64520);
 		}
 
 		static ::System::Void _cctor()

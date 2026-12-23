@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFloorSavedValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FEKJHPIHODA_CTOR_OFFSET UNITYSDK_OFFSET(0x1663F030)
-#define FEKJHPIHODA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1663F060)
+#define FEKJHPIHODA_CTOR_OFFSET UNITYSDK_OFFSET(0x17166320)
+#define FEKJHPIHODA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17166350)
 
-inline static constexpr unsigned int FEKJHPIHODA_TypeDefinitionIndex = 53668;
+inline static constexpr unsigned int FEKJHPIHODA_TypeDefinitionIndex = 54796;
 
 	class FEKJHPIHODA
 	{

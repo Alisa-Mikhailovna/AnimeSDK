@@ -1,0 +1,136 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+namespace System { class Action; }
+namespace System { class String; }
+namespace UnityEngine::UI { class Button; }
+
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_ADD_ONPRESSED_OFFSET UNITYSDK_OFFSET(0xF90C720)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_CTOR_OFFSET UNITYSDK_OFFSET(0xF90D500)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_DDCCGJFLHEM_OFFSET UNITYSDK_OFFSET(0xF90D290)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_FLLIKMLLOFE_OFFSET UNITYSDK_OFFSET(0xF90CFD0)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_FLMCOKEPNKE_OFFSET UNITYSDK_OFFSET(0xF90CED0)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_FNCKEADJMOO_OFFSET UNITYSDK_OFFSET(0xF90CB90)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_ACTIONHINTNAME_OFFSET UNITYSDK_OFFSET(0xF90A420)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_ACTIONNAME_OFFSET UNITYSDK_OFFSET(0xF90C7E0)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_BUTTON_OFFSET UNITYSDK_OFFSET(0xF90C9C0)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_ISAVAILABLE_OFFSET UNITYSDK_OFFSET(0xF909FF0)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_ISCURSORHOVERED_OFFSET UNITYSDK_OFFSET(0xF90CC20)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_NAPINLDBBAJ_OFFSET UNITYSDK_OFFSET(0xF90C8B0)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xF90CD40)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xF90CC30)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_REMOVE_ONPRESSED_OFFSET UNITYSDK_OFFSET(0xF90C780)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_SET_ACTIONHINTNAME_OFFSET UNITYSDK_OFFSET(0xF90C900)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_SET_ACTIONNAME_OFFSET UNITYSDK_OFFSET(0xF90C7F0)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_SET_BUTTON_OFFSET UNITYSDK_OFFSET(0xF90C9D0)
+#define RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_UPDATE_OFFSET UNITYSDK_OFFSET(0xF90CDB0)
+
+namespace RPG::Client
+{
+	inline static constexpr unsigned int VirtualCursorActionReceiver_TypeDefinitionIndex = 76588;
+
+	class VirtualCursorActionReceiver : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		::System::String* _ActionName; // 0x18
+		::System::String* _ActionHintName; // 0x20
+		::UnityEngine::UI::Button* _Button; // 0x28
+		::System::Action* OnPressed; // 0x30
+		::System::Boolean CLFDCONHOIN; // 0x38
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_CTOR_OFFSET))(this);
+		}
+
+		::System::Void add_OnPressed(::System::Action* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_ADD_ONPRESSED_OFFSET))(this, a1);
+		}
+
+		::System::Void remove_OnPressed(::System::Action* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_REMOVE_ONPRESSED_OFFSET))(this, a1);
+		}
+
+		::System::String* get_ActionName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_ACTIONNAME_OFFSET))(this);
+		}
+
+		::System::Void set_ActionName(::System::String* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_SET_ACTIONNAME_OFFSET))(this, a1);
+		}
+
+		::System::String* get_ActionHintName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_ACTIONHINTNAME_OFFSET))(this);
+		}
+
+		::System::Void set_ActionHintName(::System::String* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_SET_ACTIONHINTNAME_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::UI::Button* get_Button()
+		{
+			return ((::UnityEngine::UI::Button*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_BUTTON_OFFSET))(this);
+		}
+
+		::System::Void set_Button(::UnityEngine::UI::Button* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::UI::Button*))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_SET_BUTTON_OFFSET))(this, a1);
+		}
+
+		::System::Boolean get_IsCursorHovered()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_ISCURSORHOVERED_OFFSET))(this);
+		}
+
+		::System::Boolean get_IsAvailable()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_GET_ISAVAILABLE_OFFSET))(this);
+		}
+
+		::System::Void OnEnable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_ONENABLE_OFFSET))(this);
+		}
+
+		::System::Void OnDisable()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_ONDISABLE_OFFSET))(this);
+		}
+
+		::System::Void Update()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_UPDATE_OFFSET))(this);
+		}
+
+		::System::Void FLMCOKEPNKE()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_FLMCOKEPNKE_OFFSET))(this);
+		}
+
+		::System::Boolean FNCKEADJMOO()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_FNCKEADJMOO_OFFSET))(this);
+		}
+
+		::System::Void DDCCGJFLHEM()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_DDCCGJFLHEM_OFFSET))(this);
+		}
+
+		static ::System::Boolean FLLIKMLLOFE()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_FLLIKMLLOFE_OFFSET))();
+		}
+
+		::System::Void NAPINLDBBAJ()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VIRTUALCURSORACTIONRECEIVER_NAPINLDBBAJ_OFFSET))(this);
+		}
+
+	};
+}

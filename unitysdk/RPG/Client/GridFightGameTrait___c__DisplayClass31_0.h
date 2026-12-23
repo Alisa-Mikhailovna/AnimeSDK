@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightTrait; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB55F70)
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS31_0__CHECKHASTRAITBYEFFECTTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xDB599D0)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4E0310)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS31_0__CHECKHASTRAITBYEFFECTTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xE4E3E60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameTrait___c__DisplayClass31_0_TypeDefinitionIndex = 67304;
+	inline static constexpr unsigned int GridFightGameTrait___c__DisplayClass31_0_TypeDefinitionIndex = 68496;
 
 	class GridFightGameTrait___c__DisplayClass31_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Pet
 {
-	inline static constexpr unsigned int PetType_TypeDefinitionIndex = 78041;
+	inline static constexpr unsigned int PetType_TypeDefinitionIndex = 79286;
 
 	enum class PetType : ::System::Int32
 	{

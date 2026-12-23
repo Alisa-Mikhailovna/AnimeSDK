@@ -4,11 +4,11 @@
 namespace RPG::Client { class LoopSceneMoveObject; }
 namespace System { class String; }
 
-#define RPG_CLIENT_ATTACHMOVEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0xD003150)
+#define RPG_CLIENT_ATTACHMOVEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0xD8F3A80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AttachMoveObject_TypeDefinitionIndex = 70818;
+	inline static constexpr unsigned int AttachMoveObject_TypeDefinitionIndex = 72021;
 
 	class AttachMoveObject : public ::System::Object
 	{

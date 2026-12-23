@@ -8,15 +8,15 @@ namespace Spine { class Skeleton; }
 namespace Spine { template <typename T> class ExposedList_1; }
 namespace System { class String; }
 
-#define SPINE_DRAWORDERTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x1FF537F0)
-#define SPINE_DRAWORDERTIMELINE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF53A80)
-#define SPINE_DRAWORDERTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF536E0)
-#define SPINE_DRAWORDERTIMELINE_GET_DRAWORDERS_OFFSET UNITYSDK_OFFSET(0x1FF53740)
-#define SPINE_DRAWORDERTIMELINE_SETFRAME_OFFSET UNITYSDK_OFFSET(0x1FF53750)
+#define SPINE_DRAWORDERTIMELINE_APPLY_OFFSET UNITYSDK_OFFSET(0x20E4E140)
+#define SPINE_DRAWORDERTIMELINE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E4E3D0)
+#define SPINE_DRAWORDERTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x20E4E030)
+#define SPINE_DRAWORDERTIMELINE_GET_DRAWORDERS_OFFSET UNITYSDK_OFFSET(0x20E4E090)
+#define SPINE_DRAWORDERTIMELINE_SETFRAME_OFFSET UNITYSDK_OFFSET(0x20E4E0A0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int DrawOrderTimeline_TypeDefinitionIndex = 40550;
+	inline static constexpr unsigned int DrawOrderTimeline_TypeDefinitionIndex = 41209;
 
 	class DrawOrderTimeline : public ::Spine::Timeline
 	{
@@ -24,7 +24,7 @@ namespace Spine
 		::Il2CppArray<::Il2CppArray<::System::Int32>*>* drawOrders; // 0x20
 		static ::Il2CppArray<::System::String*>** StaticGet_propertyIds()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("Spine", "DrawOrderTimeline")->GetStaticField(0x4ED30);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("Spine", "DrawOrderTimeline")->GetStaticField(0x1DBD0);
 		}
 
 		::System::Void _ctor(::System::Int32 a1)

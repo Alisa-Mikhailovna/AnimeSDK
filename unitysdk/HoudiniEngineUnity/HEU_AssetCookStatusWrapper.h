@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_AssetCookStatusWrapper_TypeDefinitionIndex = 41531;
+	inline static constexpr unsigned int HEU_AssetCookStatusWrapper_TypeDefinitionIndex = 42189;
 
 	enum class HEU_AssetCookStatusWrapper : ::System::Int32
 	{

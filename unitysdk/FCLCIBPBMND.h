@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ST_ByHasTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCLCIBPBMND_CTOR_OFFSET UNITYSDK_OFFSET(0x165E46C0)
-#define FCLCIBPBMND_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165E46F0)
+#define FCLCIBPBMND_CTOR_OFFSET UNITYSDK_OFFSET(0x17102820)
+#define FCLCIBPBMND_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17102850)
 
-inline static constexpr unsigned int FCLCIBPBMND_TypeDefinitionIndex = 53302;
+inline static constexpr unsigned int FCLCIBPBMND_TypeDefinitionIndex = 54415;
 
 	class FCLCIBPBMND
 	{

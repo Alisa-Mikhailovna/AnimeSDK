@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ComplexSkillAIConfig; }
 namespace RPG::GameCore { class SkillExtensionComplexSkillAIConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SKILLEXTENSIONCOMPLEXSKILLAICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED016E0)
-#define RPG_GAMECORE_SKILLEXTENSIONCOMPLEXSKILLAICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED014F0)
+#define RPG_GAMECORE_SKILLEXTENSIONCOMPLEXSKILLAICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC490C0)
+#define RPG_GAMECORE_SKILLEXTENSIONCOMPLEXSKILLAICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC48ED0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillExtensionComplexSkillAIConfig_TypeDefinitionIndex = 15728;
+	inline static constexpr unsigned int SkillExtensionComplexSkillAIConfig_TypeDefinitionIndex = 16098;
 
 	class SkillExtensionComplexSkillAIConfig : public ::RPG::GameCore::JsonConfig
 	{

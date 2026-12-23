@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HKFAAEBFADK;
 
-#define FEAIMCFJJEN_MMKEDDICDHK_OFFSET UNITYSDK_OFFSET(0x165FE3F0)
+#define FEAIMCFJJEN_MMKEDDICDHK_OFFSET UNITYSDK_OFFSET(0x171249B0)
 
-inline static constexpr unsigned int FEAIMCFJJEN_TypeDefinitionIndex = 76803;
+inline static constexpr unsigned int FEAIMCFJJEN_TypeDefinitionIndex = 78047;
 
 	class FEAIMCFJJEN : public ::System::Object
 	{

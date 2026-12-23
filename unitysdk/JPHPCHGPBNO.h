@@ -3,10 +3,10 @@
 #include "unitysdk/EIDJMCKOHEK.h"
 namespace System { class Object; }
 
-#define JPHPCHGPBNO_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEC9D0)
-#define JPHPCHGPBNO_JMBFOHAMFGI_OFFSET UNITYSDK_OFFSET(0xBAEC980)
+#define JPHPCHGPBNO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1DE090)
+#define JPHPCHGPBNO_JMBFOHAMFGI_OFFSET UNITYSDK_OFFSET(0xC1DE040)
 
-inline static constexpr unsigned int JPHPCHGPBNO_TypeDefinitionIndex = 73756;
+inline static constexpr unsigned int JPHPCHGPBNO_TypeDefinitionIndex = 74967;
 
 	class JPHPCHGPBNO : public ::EIDJMCKOHEK
 	{

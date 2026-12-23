@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CachedType_TypeDefinitionIndex = 42352;
+	inline static constexpr unsigned int CachedType_TypeDefinitionIndex = 42997;
 
 	enum class CachedType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InitLittleGameWithLevelConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LCNAMEHEKPD_CTOR_OFFSET UNITYSDK_OFFSET(0xBEAC130)
-#define LCNAMEHEKPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEAC160)
+#define LCNAMEHEKPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC5F5640)
+#define LCNAMEHEKPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5F5670)
 
-inline static constexpr unsigned int LCNAMEHEKPD_TypeDefinitionIndex = 54117;
+inline static constexpr unsigned int LCNAMEHEKPD_TypeDefinitionIndex = 55246;
 
 	class LCNAMEHEKPD
 	{

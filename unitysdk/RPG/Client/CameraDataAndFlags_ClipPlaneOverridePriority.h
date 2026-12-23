@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraDataAndFlags_ClipPlaneOverridePriority_TypeDefinitionIndex = 71511;
+	inline static constexpr unsigned int CameraDataAndFlags_ClipPlaneOverridePriority_TypeDefinitionIndex = 72717;
 
 	enum class CameraDataAndFlags_ClipPlaneOverridePriority : ::System::Int32
 	{

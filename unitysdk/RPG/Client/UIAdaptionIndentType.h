@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIAdaptionIndentType_TypeDefinitionIndex = 61359;
+	inline static constexpr unsigned int UIAdaptionIndentType_TypeDefinitionIndex = 62496;
 
 	enum class UIAdaptionIndentType : ::System::Int32
 	{

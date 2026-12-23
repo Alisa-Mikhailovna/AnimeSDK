@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/UIController.h"
 class LBAMBIMMJKB;
 
-#define RPG_CLIENT_BASEPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xD1508D0)
+#define RPG_CLIENT_BASEPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xD9F1170)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BasePage_TypeDefinitionIndex = 73337;
+	inline static constexpr unsigned int BasePage_TypeDefinitionIndex = 74548;
 
 	class BasePage : public ::RPG::Client::UIController
 	{

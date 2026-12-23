@@ -1,20 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DHAFGMHPMHG_NNIFNAGDEHL;
+class DHAFGMHPMHG_MPLJCIFLIBO;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define DHAFGMHPMHG___C__DISPLAYCLASS2_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF4316B0)
-#define DHAFGMHPMHG___C__DISPLAYCLASS2_1___DOACTION_B__0_OFFSET UNITYSDK_OFFSET(0xF433650)
+#define DHAFGMHPMHG___C__DISPLAYCLASS2_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1037A2A0)
+#define DHAFGMHPMHG___C__DISPLAYCLASS2_1___DOACTION_B__0_OFFSET UNITYSDK_OFFSET(0x1037C170)
 
-inline static constexpr unsigned int DHAFGMHPMHG___c__DisplayClass2_1_TypeDefinitionIndex = 60860;
+inline static constexpr unsigned int DHAFGMHPMHG___c__DisplayClass2_1_TypeDefinitionIndex = 61997;
 
-	template <typename T>
 	class DHAFGMHPMHG___c__DisplayClass2_1 : public ::System::Object
 	{
 	public:
-		::DHAFGMHPMHG_NNIFNAGDEHL* item; // 0x10
+		::DHAFGMHPMHG_MPLJCIFLIBO* item; // 0x10
 		::System::Object* CS___8__locals1; // 0x18
 		::System::Int32 iProcess; // 0x20
 		::System::Int32 iItem; // 0x24

@@ -6,10 +6,10 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPGTools::Timeline { class CharacterStoryMoveSequenceData; }
 namespace UnityEngine { class Animator; }
 
-#define LKBJFIJPIIG_CTOR_OFFSET UNITYSDK_OFFSET(0xBFC5A10)
-#define LKBJFIJPIIG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBFC5A30)
+#define LKBJFIJPIIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC728A20)
+#define LKBJFIJPIIG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC728A40)
 
-inline static constexpr unsigned int LKBJFIJPIIG_TypeDefinitionIndex = 54782;
+inline static constexpr unsigned int LKBJFIJPIIG_TypeDefinitionIndex = 55911;
 
 	class LKBJFIJPIIG : public ::FCILKBLLCFJ
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPGTOOLS_OCTREE_GENERATION_OCTREEAREADATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF376BE0)
+#define RPGTOOLS_OCTREE_GENERATION_OCTREEAREADATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD4A510)
 
 namespace RPGTools::Octree::Generation
 {
-	inline static constexpr unsigned int OctreeAreaData_TypeDefinitionIndex = 49934;
+	inline static constexpr unsigned int OctreeAreaData_TypeDefinitionIndex = 50796;
 
 	class OctreeAreaData : public ::System::Object
 	{

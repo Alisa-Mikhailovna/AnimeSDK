@@ -6,22 +6,22 @@ class HMFMCGDHBIO;
 class PNBBKAAFIBK;
 namespace RPG::Client { class IGridFightEquipTrackTarget; }
 
-#define JLDBELHGIID_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBA62A00)
-#define JLDBELHGIID_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA62A90)
+#define JLDBELHGIID_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC150270)
+#define JLDBELHGIID_CCTOR_OFFSET UNITYSDK_OFFSET(0xC150300)
 
-inline static constexpr unsigned int JLDBELHGIID_TypeDefinitionIndex = 67112;
+inline static constexpr unsigned int JLDBELHGIID_TypeDefinitionIndex = 68304;
 
 	class JLDBELHGIID : public ::System::Object
 	{
 	public:
 		static ::HMFMCGDHBIO** StaticGet_JAEMLLJLFPP()
 		{
-			return (::HMFMCGDHBIO**)UnitySDK::FromName("", "JLDBELHGIID")->GetStaticField(0x12D90);
+			return (::HMFMCGDHBIO**)UnitySDK::FromName("", "JLDBELHGIID")->GetStaticField(0x9870);
 		}
 
 		static ::PNBBKAAFIBK** StaticGet_NCKHAPLPEEA()
 		{
-			return (::PNBBKAAFIBK**)UnitySDK::FromName("", "JLDBELHGIID")->GetStaticField(0x12D98);
+			return (::PNBBKAAFIBK**)UnitySDK::FromName("", "JLDBELHGIID")->GetStaticField(0x9878);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_AIEventType_TypeDefinitionIndex = 15647;
+	inline static constexpr unsigned int ST_AIEventType_TypeDefinitionIndex = 16017;
 
 	enum class ST_AIEventType : ::System::Int32
 	{

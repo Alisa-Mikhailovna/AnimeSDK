@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AnimatorStateCustomZoneBinding; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ANIMATORSTATECUSTOMZONEBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E614E90)
-#define RPG_GAMECORE_ANIMATORSTATECUSTOMZONEBINDING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E614D50)
+#define RPG_GAMECORE_ANIMATORSTATECUSTOMZONEBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AF8C0)
+#define RPG_GAMECORE_ANIMATORSTATECUSTOMZONEBINDING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4AF780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimatorStateCustomZoneBinding_TypeDefinitionIndex = 16496;
+	inline static constexpr unsigned int AnimatorStateCustomZoneBinding_TypeDefinitionIndex = 16927;
 
 	class AnimatorStateCustomZoneBinding : public ::RPG::GameCore::JsonConfig
 	{

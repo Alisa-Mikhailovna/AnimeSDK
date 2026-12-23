@@ -14,64 +14,64 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define ILAMAONBODN_BLACCIKIHLK_OFFSET UNITYSDK_OFFSET(0x1F9AC6D0)
-#define ILAMAONBODN_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F9ACC90)
-#define ILAMAONBODN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9AD0E0)
-#define ILAMAONBODN_CLONE_OFFSET UNITYSDK_OFFSET(0x1F9AC690)
-#define ILAMAONBODN_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F9AC4F0)
-#define ILAMAONBODN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AC410)
-#define ILAMAONBODN_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F9AC730)
-#define ILAMAONBODN_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F9AC700)
-#define ILAMAONBODN_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F9AC8D0)
-#define ILAMAONBODN_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1F9AC3D0)
-#define ILAMAONBODN_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F9ACF00)
-#define ILAMAONBODN_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F9ACDD0)
-#define ILAMAONBODN_OEEOEAFNMBE_OFFSET UNITYSDK_OFFSET(0x1F9AC6E0)
-#define ILAMAONBODN_OMCAHOCDDAG_OFFSET UNITYSDK_OFFSET(0x1F9AC6F0)
-#define ILAMAONBODN_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F9AC400)
-#define ILAMAONBODN_PCFCOBFKFKL_OFFSET UNITYSDK_OFFSET(0x1F9AC6C0)
-#define ILAMAONBODN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F9ACAF0)
-#define ILAMAONBODN_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F9ACB50)
+#define ILAMAONBODN_BLACCIKIHLK_OFFSET UNITYSDK_OFFSET(0x20883F90)
+#define ILAMAONBODN_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20884550)
+#define ILAMAONBODN_CCTOR_OFFSET UNITYSDK_OFFSET(0x208849A0)
+#define ILAMAONBODN_CLONE_OFFSET UNITYSDK_OFFSET(0x20883F50)
+#define ILAMAONBODN_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20883DB0)
+#define ILAMAONBODN_CTOR_OFFSET UNITYSDK_OFFSET(0x20883CD0)
+#define ILAMAONBODN_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20883FF0)
+#define ILAMAONBODN_EQUALS_OFFSET UNITYSDK_OFFSET(0x20883FC0)
+#define ILAMAONBODN_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20884190)
+#define ILAMAONBODN_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20883C90)
+#define ILAMAONBODN_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x208847C0)
+#define ILAMAONBODN_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20884690)
+#define ILAMAONBODN_OEEOEAFNMBE_OFFSET UNITYSDK_OFFSET(0x20883FB0)
+#define ILAMAONBODN_OMCAHOCDDAG_OFFSET UNITYSDK_OFFSET(0x20883FA0)
+#define ILAMAONBODN_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20883CC0)
+#define ILAMAONBODN_PCFCOBFKFKL_OFFSET UNITYSDK_OFFSET(0x20883F80)
+#define ILAMAONBODN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x208843B0)
+#define ILAMAONBODN_WRITETO_OFFSET UNITYSDK_OFFSET(0x20884410)
 
-inline static constexpr unsigned int ILAMAONBODN_TypeDefinitionIndex = 35436;
+inline static constexpr unsigned int ILAMAONBODN_TypeDefinitionIndex = 36194;
 
 	class ILAMAONBODN : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::Collections::RepeatedField_1<::BGFJBBFHHCJ*>* ACIMBLOIAAF; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* HPEANKKNGCN; // 0x18
-		::Google::Protobuf::Collections::RepeatedField_1<::BAHBMIKFGEF*>* EFPELKCNBDK; // 0x20
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* ELGBGEDGIKI; // 0x18
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* HPEANKKNGCN; // 0x20
 		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x28
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* ELGBGEDGIKI; // 0x30
+		::Google::Protobuf::Collections::RepeatedField_1<::BAHBMIKFGEF*>* EFPELKCNBDK; // 0x30
 		static ::Google::Protobuf::FieldCodec_1<::BGFJBBFHHCJ*>** StaticGet_GAOCKMEDLLG()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::BGFJBBFHHCJ*>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x527F0);
-		}
-
-		static ::Google::Protobuf::FieldCodec_1<::BAHBMIKFGEF*>** StaticGet_JBKBDNGGKGL()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::BAHBMIKFGEF*>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x527F8);
-		}
-
-		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_IKBIGFFPDJH()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x52800);
-		}
-
-		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_FBNINAOCKLA()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x52808);
+			return (::Google::Protobuf::FieldCodec_1<::BGFJBBFHHCJ*>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x399A0);
 		}
 
 		static ::Google::Protobuf::MessageParser_1<::ILAMAONBODN*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::ILAMAONBODN*>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x52810);
+			return (::Google::Protobuf::MessageParser_1<::ILAMAONBODN*>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x399A8);
+		}
+
+		static ::Google::Protobuf::FieldCodec_1<::BAHBMIKFGEF*>** StaticGet_JBKBDNGGKGL()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::BAHBMIKFGEF*>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x399B0);
+		}
+
+		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_IKBIGFFPDJH()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x399B8);
+		}
+
+		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_FBNINAOCKLA()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "ILAMAONBODN")->GetStaticField(0x399C0);
 		}
 
 		// static const ::System::Object LKCIOEFFFLD; // 0x0
 		// static const ::System::Object ILDLMCGJECJ; // 0x0
-		// static const ::System::Object ODGPLICNCFA; // 0x0
 		// static const ::System::Object MDHDCKOBPFJ; // 0x0
+		// static const ::System::Object ODGPLICNCFA; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ILAMAONBODN_CTOR_OFFSET))(this);
@@ -112,14 +112,14 @@ inline static constexpr unsigned int ILAMAONBODN_TypeDefinitionIndex = 35436;
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ILAMAONBODN_BLACCIKIHLK_OFFSET))(this);
 		}
 
-		::Google::Protobuf::Collections::RepeatedField_1<::BGFJBBFHHCJ*>* OEEOEAFNMBE()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::BGFJBBFHHCJ*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ILAMAONBODN_OEEOEAFNMBE_OFFSET))(this);
-		}
-
 		::Google::Protobuf::Collections::RepeatedField_1<::BAHBMIKFGEF*>* OMCAHOCDDAG()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::BAHBMIKFGEF*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ILAMAONBODN_OMCAHOCDDAG_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::BGFJBBFHHCJ*>* OEEOEAFNMBE()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::BGFJBBFHHCJ*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ILAMAONBODN_OEEOEAFNMBE_OFFSET))(this);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

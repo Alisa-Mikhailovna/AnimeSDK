@@ -7,36 +7,35 @@ namespace System { class Object; }
 namespace TMPro { class TMP_SpriteAnimator; }
 namespace TMPro { class TMP_SpriteAsset; }
 
-#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_CTOR_OFFSET UNITYSDK_OFFSET(0x205D0AC0)
-#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x205D0B40)
-#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x205D1920)
-#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x205D1980)
-#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x205D1930)
-#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x205D0B10)
+#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_CTOR_OFFSET UNITYSDK_OFFSET(0x214C8390)
+#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x214C8430)
+#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_OBJECT__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x214C9200)
+#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x214C9260)
+#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x214C9210)
+#define TMPRO_TMP_SPRITEANIMATOR__DOSPRITEANIMATIONINTERNAL_D__7_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x214C83E0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_SpriteAnimator__DoSpriteAnimationInternal_d__7_TypeDefinitionIndex = 45709;
+	inline static constexpr unsigned int TMP_SpriteAnimator__DoSpriteAnimationInternal_d__7_TypeDefinitionIndex = 46537;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7>
 	class TMP_SpriteAnimator__DoSpriteAnimationInternal_d__7 : public ::System::Object
 	{
 	public:
-		::TMPro::TMP_CharacterInfo _charInfo_5__3; // 0x10
-		::TMPro::TMP_MeshInfo _meshInfo_5__6; // 0x188
-		::System::Object* __2__current; // 0x1D8
-		::TMPro::TMP_SpriteAnimator* __4__this; // 0x1E0
-		::TMPro::TMP_SpriteAsset* spriteAsset; // 0x1E8
-		::System::Int32 _vertexIndex_5__5; // 0x1F0
-		::System::Int32 framerate; // 0x1F4
-		::System::Int32 currentCharacter; // 0x1F8
-		::System::Int32 __1__state; // 0x1FC
-		::System::Int32 _currentFrame_5__2; // 0x200
-		::System::Int32 start; // 0x204
-		::System::Single _targetTime_5__9; // 0x208
+		::System::Object* __2__current; // 0x10
+		::TMPro::TMP_CharacterInfo _charInfo_5__3; // 0x18
+		::TMPro::TMP_SpriteAsset* spriteAsset; // 0x190
+		::TMPro::TMP_MeshInfo _meshInfo_5__6; // 0x198
+		::TMPro::TMP_SpriteAnimator* __4__this; // 0x1E8
+		::System::Int32 currentCharacter; // 0x1F0
+		::System::Int32 start; // 0x1F4
+		::System::Single _targetTime_5__9; // 0x1F8
+		::System::Int32 _materialIndex_5__4; // 0x1FC
+		::System::Single _baseSpriteScale_5__7; // 0x200
+		::System::Int32 _currentFrame_5__2; // 0x204
+		::System::Int32 framerate; // 0x208
 		::System::Single _elapsedTime_5__8; // 0x20C
-		::System::Single _baseSpriteScale_5__7; // 0x210
-		::System::Int32 _materialIndex_5__4; // 0x214
+		::System::Int32 __1__state; // 0x210
+		::System::Int32 _vertexIndex_5__5; // 0x214
 		::System::Int32 end; // 0x218
 		::System::Void _ctor(::System::Int32 a1)
 		{

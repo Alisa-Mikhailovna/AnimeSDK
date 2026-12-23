@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int EALCEKGEPOE_TypeDefinitionIndex = 55209;
+inline static constexpr unsigned int EALCEKGEPOE_TypeDefinitionIndex = 56338;
 
 	class EALCEKGEPOE : public ::System::Object
 	{

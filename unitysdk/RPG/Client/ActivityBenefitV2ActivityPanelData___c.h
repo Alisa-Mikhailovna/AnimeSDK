@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_ACTIVITYBENEFITV2ACTIVITYPANELDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCD14A70)
-#define RPG_CLIENT_ACTIVITYBENEFITV2ACTIVITYPANELDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCD14AB0)
-#define RPG_CLIENT_ACTIVITYBENEFITV2ACTIVITYPANELDATA___C___ONINIT_B__3_1_OFFSET UNITYSDK_OFFSET(0xCD14AC0)
+#define RPG_CLIENT_ACTIVITYBENEFITV2ACTIVITYPANELDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD5F7190)
+#define RPG_CLIENT_ACTIVITYBENEFITV2ACTIVITYPANELDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD5F71D0)
+#define RPG_CLIENT_ACTIVITYBENEFITV2ACTIVITYPANELDATA___C___ONINIT_B__3_1_OFFSET UNITYSDK_OFFSET(0xD5F71E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityBenefitV2ActivityPanelData___c_TypeDefinitionIndex = 62975;
+	inline static constexpr unsigned int ActivityBenefitV2ActivityPanelData___c_TypeDefinitionIndex = 64151;
 
 	class ActivityBenefitV2ActivityPanelData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12530);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x28380);
 		}
 
 		static ::System::Action** StaticGet___9__3_1()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12538);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x28388);
 		}
 
 		static ::System::Void _cctor()

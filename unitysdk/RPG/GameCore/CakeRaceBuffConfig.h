@@ -8,12 +8,12 @@ namespace RPG::GameCore { class CakeRaceBuffConfig; }
 namespace RPG::GameCore { class CakeRaceEventHandler; }
 namespace RPG::GameCore { class CakeRacePropertyModifier; }
 
-#define RPG_GAMECORE_CAKERACEBUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E75EF00)
-#define RPG_GAMECORE_CAKERACEBUFFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E75EC70)
+#define RPG_GAMECORE_CAKERACEBUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F60DB60)
+#define RPG_GAMECORE_CAKERACEBUFFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F60D8D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceBuffConfig_TypeDefinitionIndex = 18529;
+	inline static constexpr unsigned int CakeRaceBuffConfig_TypeDefinitionIndex = 19149;
 
 	class CakeRaceBuffConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int Channel_TypeDefinitionIndex = 39068;
+	inline static constexpr unsigned int Channel_TypeDefinitionIndex = 39727;
 
 	class Channel : public ::System::Object
 	{

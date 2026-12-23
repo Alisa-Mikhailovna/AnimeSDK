@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AudioSetRTPCValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPCLNBOAAJF_CTOR_OFFSET UNITYSDK_OFFSET(0x16841490)
-#define FPCLNBOAAJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168414C0)
+#define FPCLNBOAAJF_CTOR_OFFSET UNITYSDK_OFFSET(0x1733D560)
+#define FPCLNBOAAJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1733D590)
 
-inline static constexpr unsigned int FPCLNBOAAJF_TypeDefinitionIndex = 57559;
+inline static constexpr unsigned int FPCLNBOAAJF_TypeDefinitionIndex = 58690;
 
 	class FPCLNBOAAJF
 	{

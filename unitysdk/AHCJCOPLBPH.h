@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PauseTimeRewindTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AHCJCOPLBPH_CTOR_OFFSET UNITYSDK_OFFSET(0xF139960)
-#define AHCJCOPLBPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF139990)
+#define AHCJCOPLBPH_CTOR_OFFSET UNITYSDK_OFFSET(0xF580EA0)
+#define AHCJCOPLBPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF580ED0)
 
-inline static constexpr unsigned int AHCJCOPLBPH_TypeDefinitionIndex = 54544;
+inline static constexpr unsigned int AHCJCOPLBPH_TypeDefinitionIndex = 55673;
 
 	class AHCJCOPLBPH
 	{

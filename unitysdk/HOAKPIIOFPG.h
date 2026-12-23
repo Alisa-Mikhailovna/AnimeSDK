@@ -4,11 +4,11 @@
 #include "unitysdk/RPGTools/Timeline/Emotion/EmoTrackType.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOAKPIIOFPG_AIOHKBDAGLD_OFFSET UNITYSDK_OFFSET(0x30552E0)
-#define HOAKPIIOFPG_CTOR_OFFSET UNITYSDK_OFFSET(0x30552D0)
-#define HOAKPIIOFPG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x3055330)
+#define HOAKPIIOFPG_AIOHKBDAGLD_OFFSET UNITYSDK_OFFSET(0x307F0C0)
+#define HOAKPIIOFPG_CTOR_OFFSET UNITYSDK_OFFSET(0x307F0B0)
+#define HOAKPIIOFPG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x307F110)
 
-inline static constexpr unsigned int HOAKPIIOFPG_TypeDefinitionIndex = 75686;
+inline static constexpr unsigned int HOAKPIIOFPG_TypeDefinitionIndex = 76917;
 
 	struct alignas(8) HOAKPIIOFPG
 	{

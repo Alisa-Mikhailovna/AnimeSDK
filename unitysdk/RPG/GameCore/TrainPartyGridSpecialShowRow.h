@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyGridSpecialShowRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRAINPARTYGRIDSPECIALSHOWROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE44C30)
-#define RPG_GAMECORE_TRAINPARTYGRIDSPECIALSHOWROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE44B00)
+#define RPG_GAMECORE_TRAINPARTYGRIDSPECIALSHOWROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCEEA80)
+#define RPG_GAMECORE_TRAINPARTYGRIDSPECIALSHOWROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCEE950)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyGridSpecialShowRow_TypeDefinitionIndex = 15467;
+	inline static constexpr unsigned int TrainPartyGridSpecialShowRow_TypeDefinitionIndex = 15837;
 
 	class TrainPartyGridSpecialShowRow : public ::System::Object
 	{

@@ -3,24 +3,24 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightTraitConfigBase; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDCD39C0)
-#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_ISDEACTIVATED_OFFSET UNITYSDK_OFFSET(0xDCDA490)
-#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_ISEXTRA_OFFSET UNITYSDK_OFFSET(0xDCDA480)
-#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_ISNOTCOUNT_OFFSET UNITYSDK_OFFSET(0xDCDA4A0)
-#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_ORIGINALINDEX_OFFSET UNITYSDK_OFFSET(0xDCDA4B0)
-#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_TRAITCONFIG_OFFSET UNITYSDK_OFFSET(0xDCDA470)
+#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE674FD0)
+#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_ISDEACTIVATED_OFFSET UNITYSDK_OFFSET(0xE67C0C0)
+#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_ISEXTRA_OFFSET UNITYSDK_OFFSET(0xE67C0B0)
+#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_ISNOTCOUNT_OFFSET UNITYSDK_OFFSET(0xE67C0D0)
+#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_ORIGINALINDEX_OFFSET UNITYSDK_OFFSET(0xE67C0E0)
+#define RPG_CLIENT_GRIDFIGHTTRAITDISPLAYDATA_GET_TRAITCONFIG_OFFSET UNITYSDK_OFFSET(0xE67C0A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitDisplayData_TypeDefinitionIndex = 67329;
+	inline static constexpr unsigned int GridFightTraitDisplayData_TypeDefinitionIndex = 68521;
 
 	class GridFightTraitDisplayData : public ::System::Object
 	{
 	public:
 		::RPG::Client::GridFightTraitConfigBase* _TraitConfig_k__BackingField; // 0x10
-		::System::Boolean _IsExtra_k__BackingField; // 0x18
-		::System::Boolean _IsDeactivated_k__BackingField; // 0x19
-		::System::Boolean _IsNotCount_k__BackingField; // 0x1A
+		::System::Boolean _IsDeactivated_k__BackingField; // 0x18
+		::System::Boolean _IsNotCount_k__BackingField; // 0x19
+		::System::Boolean _IsExtra_k__BackingField; // 0x1A
 		::System::Byte _padding0[0x1];
 		::System::Int32 _OriginalIndex_k__BackingField; // 0x1C
 		::System::Void _ctor(::RPG::Client::GridFightTraitConfigBase* a1, ::System::Boolean a2, ::System::Boolean a3, ::System::Boolean a4, ::System::Int32 a5)

@@ -3,22 +3,22 @@
 #include "unitysdk/RPG/GameCore/B51RacingContentType.h"
 #include "unitysdk/System/Object.h"
 
-#define HKHEDJKACGK_CTOR_OFFSET UNITYSDK_OFFSET(0x16C9A680)
-#define HKHEDJKACGK_GET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x16C9A660)
-#define HKHEDJKACGK_GET_CYCLEID_OFFSET UNITYSDK_OFFSET(0x16C9A620)
-#define HKHEDJKACGK_GET_DAY_OFFSET UNITYSDK_OFFSET(0x16C9A640)
-#define HKHEDJKACGK_SET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x16C9A670)
-#define HKHEDJKACGK_SET_CYCLEID_OFFSET UNITYSDK_OFFSET(0x16C9A630)
-#define HKHEDJKACGK_SET_DAY_OFFSET UNITYSDK_OFFSET(0x16C9A650)
+#define HKHEDJKACGK_CTOR_OFFSET UNITYSDK_OFFSET(0x17816730)
+#define HKHEDJKACGK_GET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x17816710)
+#define HKHEDJKACGK_GET_CYCLEID_OFFSET UNITYSDK_OFFSET(0x178166D0)
+#define HKHEDJKACGK_GET_DAY_OFFSET UNITYSDK_OFFSET(0x178166F0)
+#define HKHEDJKACGK_SET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x17816720)
+#define HKHEDJKACGK_SET_CYCLEID_OFFSET UNITYSDK_OFFSET(0x178166E0)
+#define HKHEDJKACGK_SET_DAY_OFFSET UNITYSDK_OFFSET(0x17816700)
 
-inline static constexpr unsigned int HKHEDJKACGK_TypeDefinitionIndex = 84443;
+inline static constexpr unsigned int HKHEDJKACGK_TypeDefinitionIndex = 87115;
 
 	class HKHEDJKACGK : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::B51RacingContentType _ContentType_k__BackingField; // 0x10
-		::System::UInt32 _Day_k__BackingField; // 0x14
-		::System::UInt32 _CycleID_k__BackingField; // 0x18
+		::System::UInt32 _CycleID_k__BackingField; // 0x10
+		::RPG::GameCore::B51RacingContentType _ContentType_k__BackingField; // 0x14
+		::System::UInt32 _Day_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HKHEDJKACGK_CTOR_OFFSET))(this);

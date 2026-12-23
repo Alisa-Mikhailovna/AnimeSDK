@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_SHOWSDFTEXTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF457E50)
+#define RPGTOOLS_TIMELINE_SHOWSDFTEXTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE0EC0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ShowSDFTextData_TypeDefinitionIndex = 49290;
+	inline static constexpr unsigned int ShowSDFTextData_TypeDefinitionIndex = 50150;
 
 	class ShowSDFTextData : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpaceZooQuestType_TypeDefinitionIndex = 12427;
+	inline static constexpr unsigned int SpaceZooQuestType_TypeDefinitionIndex = 12792;
 
 	enum class SpaceZooQuestType : ::System::Int32
 	{

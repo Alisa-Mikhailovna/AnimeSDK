@@ -4,18 +4,18 @@
 class ALOHJILIGNK;
 namespace RPG::Client::LimaoNews { class LimaoNewsEntityTrackService; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDDDBE30)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS2_0__BEGINTRACKENTITY_B__0_OFFSET UNITYSDK_OFFSET(0xDDDD8F0)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE781130)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS2_0__BEGINTRACKENTITY_B__0_OFFSET UNITYSDK_OFFSET(0xE782C20)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsEntityTrackService___c__DisplayClass2_0_TypeDefinitionIndex = 83097;
+	inline static constexpr unsigned int LimaoNewsEntityTrackService___c__DisplayClass2_0_TypeDefinitionIndex = 85005;
 
 	class LimaoNewsEntityTrackService___c__DisplayClass2_0 : public ::System::Object
 	{
 	public:
-		::ALOHJILIGNK* trackData; // 0x10
-		::RPG::Client::LimaoNews::LimaoNewsEntityTrackService* __4__this; // 0x18
+		::RPG::Client::LimaoNews::LimaoNewsEntityTrackService* __4__this; // 0x10
+		::ALOHJILIGNK* trackData; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS2_0_CTOR_OFFSET))(this);

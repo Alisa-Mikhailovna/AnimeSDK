@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ResetTeammateAttackPerform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MPLMEBDFEPK_CTOR_OFFSET UNITYSDK_OFFSET(0xC3012A0)
-#define MPLMEBDFEPK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3012D0)
+#define MPLMEBDFEPK_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9F990)
+#define MPLMEBDFEPK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA9F9C0)
 
-inline static constexpr unsigned int MPLMEBDFEPK_TypeDefinitionIndex = 57604;
+inline static constexpr unsigned int MPLMEBDFEPK_TypeDefinitionIndex = 58735;
 
 	class MPLMEBDFEPK
 	{

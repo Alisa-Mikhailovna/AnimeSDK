@@ -4,7 +4,7 @@
 #include "unitysdk/System/Runtime/ConstrainedExecution/Consistency.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_CONSTRAINEDEXECUTION_RELIABILITYCONTRACTATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D44ED50)
+#define SYSTEM_RUNTIME_CONSTRAINEDEXECUTION_RELIABILITYCONTRACTATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E28E570)
 
 namespace System::Runtime::ConstrainedExecution
 {

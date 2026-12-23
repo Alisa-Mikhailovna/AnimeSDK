@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_SECURITY_UNVERIFIABLECODEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D27B050)
+#define SYSTEM_SECURITY_UNVERIFIABLECODEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0B9AC0)
 
 namespace System::Security
 {

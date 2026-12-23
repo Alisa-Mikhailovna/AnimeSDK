@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphIdentifyState_TypeDefinitionIndex = 62302;
+	inline static constexpr unsigned int PhotoGraphIdentifyState_TypeDefinitionIndex = 63463;
 
 	enum class PhotoGraphIdentifyState : ::System::Int32
 	{

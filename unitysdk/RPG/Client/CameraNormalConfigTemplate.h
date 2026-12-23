@@ -4,11 +4,11 @@
 namespace RPG::Client { class CameraNormalConfigData; }
 namespace System { class String; }
 
-#define RPG_CLIENT_CAMERANORMALCONFIGTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0xD29E1D0)
+#define RPG_CLIENT_CAMERANORMALCONFIGTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0xDBD4A40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraNormalConfigTemplate_TypeDefinitionIndex = 71648;
+	inline static constexpr unsigned int CameraNormalConfigTemplate_TypeDefinitionIndex = 72859;
 
 	class CameraNormalConfigTemplate : public ::System::Object
 	{

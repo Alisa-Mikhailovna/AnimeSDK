@@ -5,12 +5,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTPOSEADJUSTER_CTOR_OFFSET UNITYSDK_OFFSET(0xE0E42B0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTPOSEADJUSTER_GETPOSEPOINT_OFFSET UNITYSDK_OFFSET(0xE0E41B0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTPOSEADJUSTER_CTOR_OFFSET UNITYSDK_OFFSET(0xEA68900)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTPOSEADJUSTER_GETPOSEPOINT_OFFSET UNITYSDK_OFFSET(0xEA68800)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftPoseAdjuster_TypeDefinitionIndex = 82749;
+	inline static constexpr unsigned int MechCraftPoseAdjuster_TypeDefinitionIndex = 84659;
 
 	class MechCraftPoseAdjuster : public ::UnityEngine::MonoBehaviour
 	{

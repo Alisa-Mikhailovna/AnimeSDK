@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupSpatialBoundingType_TypeDefinitionIndex = 17356;
+	inline static constexpr unsigned int LevelGroupSpatialBoundingType_TypeDefinitionIndex = 17973;
 
 	enum class LevelGroupSpatialBoundingType : ::System::Int32
 	{

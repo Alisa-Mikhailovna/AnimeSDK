@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamLocationIndexType_TypeDefinitionIndex = 18457;
+	inline static constexpr unsigned int TeamLocationIndexType_TypeDefinitionIndex = 19077;
 
 	enum class TeamLocationIndexType : ::System::Int32
 	{

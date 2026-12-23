@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtUnstackInvisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DDPBPCGFNCC_CTOR_OFFSET UNITYSDK_OFFSET(0xEE37EC0)
-#define DDPBPCGFNCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE37EF0)
+#define DDPBPCGFNCC_CTOR_OFFSET UNITYSDK_OFFSET(0xFB7F5E0)
+#define DDPBPCGFNCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB7F610)
 
-inline static constexpr unsigned int DDPBPCGFNCC_TypeDefinitionIndex = 55072;
+inline static constexpr unsigned int DDPBPCGFNCC_TypeDefinitionIndex = 56201;
 
 	class DDPBPCGFNCC
 	{

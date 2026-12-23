@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MONO_NET_CFRANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x3EA90F0)
+#define MONO_NET_CFRANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x3EF80D0)
 
 namespace Mono::Net
 {

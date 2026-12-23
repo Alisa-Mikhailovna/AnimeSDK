@@ -4,9 +4,9 @@
 class DOMHKLANPAI;
 namespace System { class String; }
 
-#define FGKBHGIIBDL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x166870E0)
+#define FGKBHGIIBDL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x171B51E0)
 
-inline static constexpr unsigned int FGKBHGIIBDL_TypeDefinitionIndex = 78847;
+inline static constexpr unsigned int FGKBHGIIBDL_TypeDefinitionIndex = 80092;
 
 	class FGKBHGIIBDL : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonsterBlackListConfigRow; }
 
-#define RPG_GAMECORE_MONSTERBLACKLISTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAC8C00)
-#define RPG_GAMECORE_MONSTERBLACKLISTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAC8AE0)
+#define RPG_GAMECORE_MONSTERBLACKLISTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F973070)
+#define RPG_GAMECORE_MONSTERBLACKLISTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F972F50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterBlackListConfigRow_TypeDefinitionIndex = 12971;
+	inline static constexpr unsigned int MonsterBlackListConfigRow_TypeDefinitionIndex = 13337;
 
 	class MonsterBlackListConfigRow : public ::System::Object
 	{

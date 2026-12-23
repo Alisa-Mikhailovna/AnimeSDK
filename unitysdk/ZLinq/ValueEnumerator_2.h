@@ -3,7 +3,7 @@
 
 namespace ZLinq
 {
-	inline static constexpr unsigned int ValueEnumerator_2_TypeDefinitionIndex = 6103;
+	inline static constexpr unsigned int ValueEnumerator_2_TypeDefinitionIndex = 6116;
 
 	template <typename T1, typename T2>
 	struct alignas(8) ValueEnumerator_2

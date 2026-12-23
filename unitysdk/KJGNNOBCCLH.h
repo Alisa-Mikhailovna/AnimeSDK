@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTriggerBattleAttacker; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KJGNNOBCCLH_CTOR_OFFSET UNITYSDK_OFFSET(0xBCE0C30)
-#define KJGNNOBCCLH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBCE0C60)
+#define KJGNNOBCCLH_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DB100)
+#define KJGNNOBCCLH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3DB130)
 
-inline static constexpr unsigned int KJGNNOBCCLH_TypeDefinitionIndex = 55862;
+inline static constexpr unsigned int KJGNNOBCCLH_TypeDefinitionIndex = 56991;
 
 	class KJGNNOBCCLH
 	{

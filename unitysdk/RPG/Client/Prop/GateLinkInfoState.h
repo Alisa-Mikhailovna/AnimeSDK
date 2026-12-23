@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int GateLinkInfoState_TypeDefinitionIndex = 81672;
+	inline static constexpr unsigned int GateLinkInfoState_TypeDefinitionIndex = 83577;
 
 	enum class GateLinkInfoState : ::System::Int32
 	{

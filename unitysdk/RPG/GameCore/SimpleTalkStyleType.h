@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SimpleTalkStyleType_TypeDefinitionIndex = 24999;
+	inline static constexpr unsigned int SimpleTalkStyleType_TypeDefinitionIndex = 25654;
 
 	enum class SimpleTalkStyleType : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int FIHMGKLCINA_TypeDefinitionIndex = 44418;
+inline static constexpr unsigned int FIHMGKLCINA_TypeDefinitionIndex = 45076;
 
 	struct alignas(4) FIHMGKLCINA
 	{

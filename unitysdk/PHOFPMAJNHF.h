@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PlayVideoSequence; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PHOFPMAJNHF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7D500)
-#define PHOFPMAJNHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB7D530)
+#define PHOFPMAJNHF_CTOR_OFFSET UNITYSDK_OFFSET(0xD39A4D0)
+#define PHOFPMAJNHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD39A500)
 
-inline static constexpr unsigned int PHOFPMAJNHF_TypeDefinitionIndex = 54267;
+inline static constexpr unsigned int PHOFPMAJNHF_TypeDefinitionIndex = 55396;
 
 	class PHOFPMAJNHF
 	{

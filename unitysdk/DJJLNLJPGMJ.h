@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System::IO { class Stream; }
 
-#define DJJLNLJPGMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D773FB0)
-#define DJJLNLJPGMJ_HMBFDGFCAFE_OFFSET UNITYSDK_OFFSET(0x1D773FC0)
+#define DJJLNLJPGMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B7010)
+#define DJJLNLJPGMJ_HMBFDGFCAFE_OFFSET UNITYSDK_OFFSET(0x1E5B7020)
 
-inline static constexpr unsigned int DJJLNLJPGMJ_TypeDefinitionIndex = 37815;
+inline static constexpr unsigned int DJJLNLJPGMJ_TypeDefinitionIndex = 38475;
 
 	class DJJLNLJPGMJ : public ::System::Object
 	{

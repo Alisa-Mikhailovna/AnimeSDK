@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceCurveType_TypeDefinitionIndex = 18569;
+	inline static constexpr unsigned int CakeRaceCurveType_TypeDefinitionIndex = 19189;
 
 	enum class CakeRaceCurveType : ::System::Int32
 	{

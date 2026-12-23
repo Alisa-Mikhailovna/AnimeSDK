@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace RPG::GameCore { class ChimeraDuelDeleteEffectNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERADUELDELETEEFFECTNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AF490)
-#define RPG_GAMECORE_CHIMERADUELDELETEEFFECTNODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7AF4A0)
-#define RPG_GAMECORE_CHIMERADUELDELETEEFFECTNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7AF440)
+#define RPG_GAMECORE_CHIMERADUELDELETEEFFECTNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F65DCB0)
+#define RPG_GAMECORE_CHIMERADUELDELETEEFFECTNODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F65DCC0)
+#define RPG_GAMECORE_CHIMERADUELDELETEEFFECTNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F65DC60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelDeleteEffectNode_TypeDefinitionIndex = 16113;
+	inline static constexpr unsigned int ChimeraDuelDeleteEffectNode_TypeDefinitionIndex = 16483;
 
 	class ChimeraDuelDeleteEffectNode : public ::RPG::GameCore::BaseChimeraDuelNode
 	{

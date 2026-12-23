@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 namespace System { class Type; }
 
-#define AKENUMFLAGATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2083F080)
+#define AKENUMFLAGATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21735D40)
 
-inline static constexpr unsigned int AkEnumFlagAttribute_TypeDefinitionIndex = 45919;
+inline static constexpr unsigned int AkEnumFlagAttribute_TypeDefinitionIndex = 46747;
 
 	class AkEnumFlagAttribute : public ::UnityEngine::PropertyAttribute
 	{

@@ -3,10 +3,10 @@
 class BALFAPGPFGA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MFONAJOKPNB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C2D70)
-#define MFONAJOKPNB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1C2DA0)
+#define MFONAJOKPNB_CTOR_OFFSET UNITYSDK_OFFSET(0xC946D40)
+#define MFONAJOKPNB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC946D70)
 
-inline static constexpr unsigned int MFONAJOKPNB_TypeDefinitionIndex = 56894;
+inline static constexpr unsigned int MFONAJOKPNB_TypeDefinitionIndex = 58023;
 
 	class MFONAJOKPNB
 	{

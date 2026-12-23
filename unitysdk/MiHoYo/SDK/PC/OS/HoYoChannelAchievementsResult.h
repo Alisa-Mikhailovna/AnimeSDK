@@ -5,13 +5,13 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelAchievementsResult; }
 namespace MiHoYo::SDK::PC::OS { class XboxAchievementsExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELACHIEVEMENTSRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0A8AA0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELACHIEVEMENTSRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1D0A8A60)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELACHIEVEMENTSRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0A8A50)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELACHIEVEMENTSRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEF0090)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELACHIEVEMENTSRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1DEF0050)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELACHIEVEMENTSRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEF0040)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelAchievementsResult_TypeDefinitionIndex = 8638;
+	inline static constexpr unsigned int HoYoChannelAchievementsResult_TypeDefinitionIndex = 8711;
 
 	class HoYoChannelAchievementsResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

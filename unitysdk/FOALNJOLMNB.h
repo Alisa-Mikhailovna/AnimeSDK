@@ -6,11 +6,11 @@ class FOALNJOLMNB;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define FOALNJOLMNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFEC290)
-#define FOALNJOLMNB_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DFEC2D0)
-#define FOALNJOLMNB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFEC230)
+#define FOALNJOLMNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE6B580)
+#define FOALNJOLMNB_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE6B5C0)
+#define FOALNJOLMNB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE6B520)
 
-inline static constexpr unsigned int FOALNJOLMNB_TypeDefinitionIndex = 24652;
+inline static constexpr unsigned int FOALNJOLMNB_TypeDefinitionIndex = 25302;
 
 	class FOALNJOLMNB : public ::RPG::GameCore::TaskConfig
 	{

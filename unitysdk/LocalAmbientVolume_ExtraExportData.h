@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define LOCALAMBIENTVOLUME_EXTRAEXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xC09C350)
+#define LOCALAMBIENTVOLUME_EXTRAEXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xC852F50)
 
-inline static constexpr unsigned int LocalAmbientVolume_ExtraExportData_TypeDefinitionIndex = 48495;
+inline static constexpr unsigned int LocalAmbientVolume_ExtraExportData_TypeDefinitionIndex = 49341;
 
 	class LocalAmbientVolume_ExtraExportData : public ::System::Object
 	{

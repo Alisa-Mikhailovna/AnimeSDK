@@ -5,10 +5,10 @@ class HFCOGLIEHFB;
 class KCICIGFLKIM;
 namespace RPG::Client { class IAssetOperation; }
 
-#define KCICIGFLKIM___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBBC2520)
-#define KCICIGFLKIM___C__DISPLAYCLASS5_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0xBBC2530)
+#define KCICIGFLKIM___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A6D30)
+#define KCICIGFLKIM___C__DISPLAYCLASS5_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0xC2A6D40)
 
-inline static constexpr unsigned int KCICIGFLKIM___c__DisplayClass5_0_TypeDefinitionIndex = 85149;
+inline static constexpr unsigned int KCICIGFLKIM___c__DisplayClass5_0_TypeDefinitionIndex = 88508;
 
 	class KCICIGFLKIM___c__DisplayClass5_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IGenericViewAssetContext_1_TypeDefinitionIndex = 43686;
+	inline static constexpr unsigned int IGenericViewAssetContext_1_TypeDefinitionIndex = 44340;
 
 	template <typename T>
 	class IGenericViewAssetContext_1

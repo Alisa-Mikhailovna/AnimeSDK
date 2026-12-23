@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class BDOHIOEMGCI;
 
-#define OOMJGNGJNKG___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC88FED0)
-#define OOMJGNGJNKG___C__DISPLAYCLASS11_0___CREATEITEMIFNEED_B__0_OFFSET UNITYSDK_OFFSET(0xC890510)
+#define OOMJGNGJNKG___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD095280)
+#define OOMJGNGJNKG___C__DISPLAYCLASS11_0___CREATEITEMIFNEED_B__0_OFFSET UNITYSDK_OFFSET(0xD095930)
 
-inline static constexpr unsigned int OOMJGNGJNKG___c__DisplayClass11_0_TypeDefinitionIndex = 73538;
+inline static constexpr unsigned int OOMJGNGJNKG___c__DisplayClass11_0_TypeDefinitionIndex = 74749;
 
 	class OOMJGNGJNKG___c__DisplayClass11_0 : public ::System::Object
 	{

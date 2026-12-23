@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SwordTrainingShowEndingPerformance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JOBECJELCHI_CTOR_OFFSET UNITYSDK_OFFSET(0xBAC9610)
-#define JOBECJELCHI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBAC9620)
-#define JOBECJELCHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAC9660)
-#define JOBECJELCHI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBAC9D40)
-#define JOBECJELCHI_TICK_OFFSET UNITYSDK_OFFSET(0xBAC9D90)
+#define JOBECJELCHI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BA4D0)
+#define JOBECJELCHI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1BA4E0)
+#define JOBECJELCHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1BA520)
+#define JOBECJELCHI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1BAC00)
+#define JOBECJELCHI_TICK_OFFSET UNITYSDK_OFFSET(0xC1BAC50)
 
-inline static constexpr unsigned int JOBECJELCHI_TypeDefinitionIndex = 60026;
+inline static constexpr unsigned int JOBECJELCHI_TypeDefinitionIndex = 61162;
 
 	class JOBECJELCHI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SwordTrainingShowEndingPerformance* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SwordTrainingShowEndingPerformance* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SwordTrainingShowEndingPerformance* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SwordTrainingShowEndingPerformance*))((::PBYTE)hIl2Cpp + JOBECJELCHI_CTOR_OFFSET))(this, a1, a2);

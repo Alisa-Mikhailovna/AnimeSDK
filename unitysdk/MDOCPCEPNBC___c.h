@@ -5,7 +5,7 @@ namespace System { class Exception; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-inline static constexpr unsigned int MDOCPCEPNBC___c_TypeDefinitionIndex = 50316;
+inline static constexpr unsigned int MDOCPCEPNBC___c_TypeDefinitionIndex = 51173;
 
 	class MDOCPCEPNBC___c : public ::System::Object
 	{

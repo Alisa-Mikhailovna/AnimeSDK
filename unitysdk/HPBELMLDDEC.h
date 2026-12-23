@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 class NOOHPODHIAA;
 
-#define HPBELMLDDEC_CTOR_OFFSET UNITYSDK_OFFSET(0x3E82100)
-#define HPBELMLDDEC_NPIIEBDOBAE_OFFSET UNITYSDK_OFFSET(0x3E82160)
+#define HPBELMLDDEC_CTOR_OFFSET UNITYSDK_OFFSET(0x3ED0130)
+#define HPBELMLDDEC_NPIIEBDOBAE_OFFSET UNITYSDK_OFFSET(0x3ED0190)
 
-inline static constexpr unsigned int HPBELMLDDEC_TypeDefinitionIndex = 44510;
+inline static constexpr unsigned int HPBELMLDDEC_TypeDefinitionIndex = 45168;
 
 	struct alignas(4) HPBELMLDDEC
 	{

@@ -7,12 +7,12 @@
 class PGJINBJDAHN;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PGJINBJDAHN_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB062B0)
-#define PGJINBJDAHN_CTOR_OFFSET UNITYSDK_OFFSET(0xCB06200)
-#define PGJINBJDAHN_MJEGIKKOGAF_OFFSET UNITYSDK_OFFSET(0xCB06000)
-#define PGJINBJDAHN_NBHCPBBGAKA_OFFSET UNITYSDK_OFFSET(0xCB06100)
+#define PGJINBJDAHN_CCTOR_OFFSET UNITYSDK_OFFSET(0xD359F00)
+#define PGJINBJDAHN_CTOR_OFFSET UNITYSDK_OFFSET(0xD359E50)
+#define PGJINBJDAHN_MJEGIKKOGAF_OFFSET UNITYSDK_OFFSET(0xD359C50)
+#define PGJINBJDAHN_NBHCPBBGAKA_OFFSET UNITYSDK_OFFSET(0xD359D50)
 
-inline static constexpr unsigned int PGJINBJDAHN_TypeDefinitionIndex = 55600;
+inline static constexpr unsigned int PGJINBJDAHN_TypeDefinitionIndex = 56729;
 
 	class PGJINBJDAHN : public ::System::Object
 	{
@@ -20,11 +20,11 @@ inline static constexpr unsigned int PGJINBJDAHN_TypeDefinitionIndex = 55600;
 		::System::Collections::Generic::List_1<::GODJKFFNCNI>* FDHBDIEIGKF; // 0x10
 		::System::Collections::Generic::List_1<::CFJJFFMMEAF>* CMHCFOMDBGM; // 0x18
 		::System::Nullable_1<::System::Int32> EAIBNKPIJBK; // 0x20
-		::System::Boolean PCDBKOKPOPG; // 0x28
-		::System::Boolean ICMOLOJEKDF; // 0x29
+		::System::Boolean ICMOLOJEKDF; // 0x28
+		::System::Boolean PCDBKOKPOPG; // 0x29
 		static ::PGJINBJDAHN** StaticGet_JNKBIGPJDNK()
 		{
-			return (::PGJINBJDAHN**)UnitySDK::FromName("", "PGJINBJDAHN")->GetStaticField(0x62180);
+			return (::PGJINBJDAHN**)UnitySDK::FromName("", "PGJINBJDAHN")->GetStaticField(0x58A20);
 		}
 
 		::System::Void _ctor()

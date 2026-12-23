@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LockMainStreamSourceToSwitchAnchorPos; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGBDAFPCCCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C6FB0)
-#define MGBDAFPCCCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1C6FE0)
+#define MGBDAFPCCCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC94AEE0)
+#define MGBDAFPCCCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC94AF10)
 
-inline static constexpr unsigned int MGBDAFPCCCM_TypeDefinitionIndex = 59460;
+inline static constexpr unsigned int MGBDAFPCCCM_TypeDefinitionIndex = 60594;
 
 	class MGBDAFPCCCM
 	{

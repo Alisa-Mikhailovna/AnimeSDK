@@ -6,13 +6,13 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_BATTLEPASSFAKELIGHT_CTOR_OFFSET UNITYSDK_OFFSET(0xD1AC7C0)
-#define RPG_CLIENT_BATTLEPASSFAKELIGHT_ONENABLE_OFFSET UNITYSDK_OFFSET(0xD1AC4E0)
-#define RPG_CLIENT_BATTLEPASSFAKELIGHT_UPDATE_OFFSET UNITYSDK_OFFSET(0xD1AC5C0)
+#define RPG_CLIENT_BATTLEPASSFAKELIGHT_CTOR_OFFSET UNITYSDK_OFFSET(0xDA4E710)
+#define RPG_CLIENT_BATTLEPASSFAKELIGHT_ONENABLE_OFFSET UNITYSDK_OFFSET(0xDA4E3F0)
+#define RPG_CLIENT_BATTLEPASSFAKELIGHT_UPDATE_OFFSET UNITYSDK_OFFSET(0xDA4E510)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattlePassFakeLight_TypeDefinitionIndex = 75066;
+	inline static constexpr unsigned int BattlePassFakeLight_TypeDefinitionIndex = 76293;
 
 	class BattlePassFakeLight : public ::UnityEngine::MonoBehaviour
 	{

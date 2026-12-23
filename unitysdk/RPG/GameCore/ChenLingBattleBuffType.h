@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleBuffType_TypeDefinitionIndex = 15859;
+	inline static constexpr unsigned int ChenLingBattleBuffType_TypeDefinitionIndex = 16229;
 
 	enum class ChenLingBattleBuffType : ::System::Int32
 	{

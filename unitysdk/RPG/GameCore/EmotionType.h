@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EmotionType_TypeDefinitionIndex = 58476;
+	inline static constexpr unsigned int EmotionType_TypeDefinitionIndex = 59607;
 
 	enum class EmotionType : ::System::Int32
 	{

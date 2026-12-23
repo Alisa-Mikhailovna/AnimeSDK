@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IBundleUpdatePostFileOpItem_TypeDefinitionIndex = 62609;
+	inline static constexpr unsigned int IBundleUpdatePostFileOpItem_TypeDefinitionIndex = 63770;
 
 	class IBundleUpdatePostFileOpItem
 	{

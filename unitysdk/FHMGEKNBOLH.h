@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int FHMGEKNBOLH_TypeDefinitionIndex = 44554;
+inline static constexpr unsigned int FHMGEKNBOLH_TypeDefinitionIndex = 45212;
 
 	class FHMGEKNBOLH : public ::System::Object
 	{

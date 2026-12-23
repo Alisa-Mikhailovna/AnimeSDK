@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RtTargetFetchPosWithMaxTargetCount; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FKNMDCOEFKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1677F850)
-#define FKNMDCOEFKI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1677F8C0)
+#define FKNMDCOEFKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1726EA30)
+#define FKNMDCOEFKI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1726EAA0)
 
-inline static constexpr unsigned int FKNMDCOEFKI_TypeDefinitionIndex = 54961;
+inline static constexpr unsigned int FKNMDCOEFKI_TypeDefinitionIndex = 56090;
 
 	class FKNMDCOEFKI
 	{

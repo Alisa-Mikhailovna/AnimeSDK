@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Events/UnityEvent.h"
 
-#define BANSHEEGZ_BGSPLINE_COMPONENTS_BGCCMATH_MATHCHANGEDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D672060)
+#define BANSHEEGZ_BGSPLINE_COMPONENTS_BGCCMATH_MATHCHANGEDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4B5120)
 
 namespace BansheeGz::BGSpline::Components
 {
-	inline static constexpr unsigned int BGCcMath_MathChangedEvent_TypeDefinitionIndex = 36974;
+	inline static constexpr unsigned int BGCcMath_MathChangedEvent_TypeDefinitionIndex = 37634;
 
 	class BGCcMath_MathChangedEvent : public ::UnityEngine::Events::UnityEvent
 	{

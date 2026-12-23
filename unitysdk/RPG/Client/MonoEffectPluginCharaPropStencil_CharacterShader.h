@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginCharaPropStencil_CharacterShader_TypeDefinitionIndex = 71942;
+	inline static constexpr unsigned int MonoEffectPluginCharaPropStencil_CharacterShader_TypeDefinitionIndex = 73155;
 
 	enum class MonoEffectPluginCharaPropStencil_CharacterShader : ::System::Int32
 	{

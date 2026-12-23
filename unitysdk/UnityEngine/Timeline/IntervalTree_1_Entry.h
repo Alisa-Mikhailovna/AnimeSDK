@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IntervalTree_1_Entry_TypeDefinitionIndex = 39750;
+	inline static constexpr unsigned int IntervalTree_1_Entry_TypeDefinitionIndex = 40409;
 
 	template <typename T>
 	struct alignas(8) IntervalTree_1_Entry

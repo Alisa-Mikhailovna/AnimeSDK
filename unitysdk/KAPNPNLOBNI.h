@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class GlobalVisibilityControl; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KAPNPNLOBNI_CTOR_OFFSET UNITYSDK_OFFSET(0xBB73780)
-#define KAPNPNLOBNI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB737B0)
+#define KAPNPNLOBNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC253DE0)
+#define KAPNPNLOBNI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC253E10)
 
-inline static constexpr unsigned int KAPNPNLOBNI_TypeDefinitionIndex = 56261;
+inline static constexpr unsigned int KAPNPNLOBNI_TypeDefinitionIndex = 57390;
 
 	class KAPNPNLOBNI
 	{

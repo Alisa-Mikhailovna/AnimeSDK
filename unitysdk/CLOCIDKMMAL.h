@@ -5,11 +5,11 @@ class ICCLDNDNHPD;
 namespace RPG::Client { class ChimeraDuelGameSessionChimera; }
 namespace System { class Action; }
 
-#define CLOCIDKMMAL_CTOR_OFFSET UNITYSDK_OFFSET(0xE35D910)
-#define CLOCIDKMMAL_EXECUTE_OFFSET UNITYSDK_OFFSET(0xE35D920)
-#define CLOCIDKMMAL_TICK_OFFSET UNITYSDK_OFFSET(0xE35D9D0)
+#define CLOCIDKMMAL_CTOR_OFFSET UNITYSDK_OFFSET(0xED65C40)
+#define CLOCIDKMMAL_EXECUTE_OFFSET UNITYSDK_OFFSET(0xED65C50)
+#define CLOCIDKMMAL_TICK_OFFSET UNITYSDK_OFFSET(0xED65D00)
 
-inline static constexpr unsigned int CLOCIDKMMAL_TypeDefinitionIndex = 81084;
+inline static constexpr unsigned int CLOCIDKMMAL_TypeDefinitionIndex = 82989;
 
 	class CLOCIDKMMAL : public ::System::Object
 	{

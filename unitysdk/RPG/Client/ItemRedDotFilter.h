@@ -7,28 +7,28 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ITEMREDDOTFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0xDDC12B0)
-#define RPG_CLIENT_ITEMREDDOTFILTER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDDC1140)
-#define RPG_CLIENT_ITEMREDDOTFILTER_INIT_OFFSET UNITYSDK_OFFSET(0xDDC05F0)
-#define RPG_CLIENT_ITEMREDDOTFILTER_UPDATEREDDOTS_OFFSET UNITYSDK_OFFSET(0xDDBF5A0)
-#define RPG_CLIENT_ITEMREDDOTFILTER__CLEARTABDICTSTATE_OFFSET UNITYSDK_OFFSET(0xDDBFF40)
-#define RPG_CLIENT_ITEMREDDOTFILTER__INITITEMTYPE2TABDIC_OFFSET UNITYSDK_OFFSET(0xDDC08D0)
-#define RPG_CLIENT_ITEMREDDOTFILTER__INITTABDICT_OFFSET UNITYSDK_OFFSET(0xDDC0650)
-#define RPG_CLIENT_ITEMREDDOTFILTER__UPDATEREDDOTTABKEYS_OFFSET UNITYSDK_OFFSET(0xDDC0410)
-#define RPG_CLIENT_ITEMREDDOTFILTER__UPDATEREDDOT_OFFSET UNITYSDK_OFFSET(0xDDC0050)
+#define RPG_CLIENT_ITEMREDDOTFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0xE766550)
+#define RPG_CLIENT_ITEMREDDOTFILTER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE7663E0)
+#define RPG_CLIENT_ITEMREDDOTFILTER_INIT_OFFSET UNITYSDK_OFFSET(0xE7658C0)
+#define RPG_CLIENT_ITEMREDDOTFILTER_UPDATEREDDOTS_OFFSET UNITYSDK_OFFSET(0xE764870)
+#define RPG_CLIENT_ITEMREDDOTFILTER__CLEARTABDICTSTATE_OFFSET UNITYSDK_OFFSET(0xE765210)
+#define RPG_CLIENT_ITEMREDDOTFILTER__INITITEMTYPE2TABDIC_OFFSET UNITYSDK_OFFSET(0xE765B70)
+#define RPG_CLIENT_ITEMREDDOTFILTER__INITTABDICT_OFFSET UNITYSDK_OFFSET(0xE765920)
+#define RPG_CLIENT_ITEMREDDOTFILTER__UPDATEREDDOTTABKEYS_OFFSET UNITYSDK_OFFSET(0xE7656E0)
+#define RPG_CLIENT_ITEMREDDOTFILTER__UPDATEREDDOT_OFFSET UNITYSDK_OFFSET(0xE765320)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemRedDotFilter_TypeDefinitionIndex = 68780;
+	inline static constexpr unsigned int ItemRedDotFilter_TypeDefinitionIndex = 69981;
 
 	class ItemRedDotFilter : public ::RPG::Client::BaseRedDotFilter
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* _TabIDs; // 0x10
+		::System::Collections::Generic::List_1<::System::String*>* RedDotItemKeys; // 0x10
 		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ItemSubType, ::Il2CppArray<::System::UInt32>*>* _SubType2TabDic; // 0x18
-		::System::Collections::Generic::List_1<::System::UInt32>* RedDotTabKeys; // 0x20
+		::System::Collections::Generic::List_1<::System::UInt32>* _TabIDs; // 0x20
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>* _TabDict; // 0x28
-		::System::Collections::Generic::List_1<::System::String*>* RedDotItemKeys; // 0x30
+		::System::Collections::Generic::List_1<::System::UInt32>* RedDotTabKeys; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ITEMREDDOTFILTER_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::TextCore::LowLevel
 {
-	inline static constexpr unsigned int GlyphPackingMode_TypeDefinitionIndex = 5857;
+	inline static constexpr unsigned int GlyphPackingMode_TypeDefinitionIndex = 5870;
 
 	enum class GlyphPackingMode : ::System::Int32
 	{

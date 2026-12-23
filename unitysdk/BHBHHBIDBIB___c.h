@@ -8,35 +8,35 @@ namespace System { template <typename T1, typename T2, typename T3> class Action
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace UnityEngine { class Collider; }
 
-#define BHBHHBIDBIB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBB28110)
-#define BHBHHBIDBIB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBB28140)
-#define BHBHHBIDBIB___C__GET__TRIGGERFILTER_B__8_0_OFFSET UNITYSDK_OFFSET(0xBB281A0)
-#define BHBHHBIDBIB___C___CREATETRIGGER_B__6_0_OFFSET UNITYSDK_OFFSET(0xBB28150)
-#define BHBHHBIDBIB___C___CREATETRIGGER_B__6_1_OFFSET UNITYSDK_OFFSET(0xBB28180)
+#define BHBHHBIDBIB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC23B420)
+#define BHBHHBIDBIB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC23B450)
+#define BHBHHBIDBIB___C__GET__TRIGGERFILTER_B__8_0_OFFSET UNITYSDK_OFFSET(0xC23B4B0)
+#define BHBHHBIDBIB___C___CREATETRIGGER_B__6_0_OFFSET UNITYSDK_OFFSET(0xC23B460)
+#define BHBHHBIDBIB___C___CREATETRIGGER_B__6_1_OFFSET UNITYSDK_OFFSET(0xC23B490)
 
-inline static constexpr unsigned int BHBHHBIDBIB___c_TypeDefinitionIndex = 79481;
+inline static constexpr unsigned int BHBHHBIDBIB___c_TypeDefinitionIndex = 80726;
 
 	class BHBHHBIDBIB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B170);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55A70);
 		}
 
 		static ::System::Func_3<::BHBHHBIDBIB*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__8_0()
 		{
-			return (::System::Func_3<::BHBHHBIDBIB*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B178);
+			return (::System::Func_3<::BHBHHBIDBIB*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55A78);
 		}
 
 		static ::System::Action_3<::BHBHHBIDBIB*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>** StaticGet___9__6_0()
 		{
-			return (::System::Action_3<::BHBHHBIDBIB*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B180);
+			return (::System::Action_3<::BHBHHBIDBIB*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55A80);
 		}
 
 		static ::System::Action_3<::BHBHHBIDBIB*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>** StaticGet___9__6_1()
 		{
-			return (::System::Action_3<::BHBHHBIDBIB*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B188);
+			return (::System::Action_3<::BHBHHBIDBIB*, ::HIOEAKHGILF*, ::UnityEngine::Collider*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55A88);
 		}
 
 		static ::System::Void _cctor()

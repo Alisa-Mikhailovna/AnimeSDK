@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int PatienceStage_TypeDefinitionIndex = 44755;
+	inline static constexpr unsigned int PatienceStage_TypeDefinitionIndex = 45452;
 
 	enum class PatienceStage : ::System::Int32
 	{

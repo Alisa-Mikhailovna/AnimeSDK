@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SpecialVisionUseType_TypeDefinitionIndex = 62313;
+	inline static constexpr unsigned int SpecialVisionUseType_TypeDefinitionIndex = 63474;
 
 	enum class SpecialVisionUseType : ::System::UInt32
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicLoadBlockData; }
 namespace RPG::GameCore { class DynamicLoadBlockDatas; }
 
-#define RPG_GAMECORE_DYNAMICLOADBLOCKDATAS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E867550)
-#define RPG_GAMECORE_DYNAMICLOADBLOCKDATAS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E867460)
+#define RPG_GAMECORE_DYNAMICLOADBLOCKDATAS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FC540)
+#define RPG_GAMECORE_DYNAMICLOADBLOCKDATAS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6FC480)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicLoadBlockDatas_TypeDefinitionIndex = 19350;
+	inline static constexpr unsigned int DynamicLoadBlockDatas_TypeDefinitionIndex = 19977;
 
 	class DynamicLoadBlockDatas : public ::RPG::GameCore::JsonConfig
 	{

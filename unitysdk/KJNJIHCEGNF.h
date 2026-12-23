@@ -5,10 +5,10 @@ class FGFGINEFBBK;
 namespace RPG::Client { class PunkLordData; }
 namespace RPG::Client { class SettledPunkLordData; }
 
-#define KJNJIHCEGNF_DBOCFDFIPGB_OFFSET UNITYSDK_OFFSET(0xBCF6140)
-#define KJNJIHCEGNF_GGEGEHBEFGN_OFFSET UNITYSDK_OFFSET(0xBCF61E0)
+#define KJNJIHCEGNF_DBOCFDFIPGB_OFFSET UNITYSDK_OFFSET(0xC3F0420)
+#define KJNJIHCEGNF_GGEGEHBEFGN_OFFSET UNITYSDK_OFFSET(0xC3F04C0)
 
-inline static constexpr unsigned int KJNJIHCEGNF_TypeDefinitionIndex = 68684;
+inline static constexpr unsigned int KJNJIHCEGNF_TypeDefinitionIndex = 69885;
 
 	class KJNJIHCEGNF : public ::System::Object
 	{

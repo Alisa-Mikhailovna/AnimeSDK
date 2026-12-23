@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/BFOGLEGJOLK.h"
-#include "unitysdk/OFFEJCGMAOP_CCLGICPHPFA.h"
+#include "unitysdk/OFFEJCGMAOP_NKNLFNJOHNN.h"
 #include "unitysdk/RPG/GameCore/AdapterEnumerator_2.h"
 #include "unitysdk/System/ValueTuple_3.h"
 class FCOEMCEDLNL;
@@ -15,71 +15,71 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OFFEJCGMAOP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E46DB30)
-#define OFFEJCGMAOP_BHDOMIGFBCJ_OFFSET UNITYSDK_OFFSET(0x1E46D2C0)
-#define OFFEJCGMAOP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E46E3A0)
-#define OFFEJCGMAOP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E46DE70)
-#define OFFEJCGMAOP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E46D3B0)
-#define OFFEJCGMAOP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E46D5D0)
-#define OFFEJCGMAOP_HLPLHCPAKNF_OFFSET UNITYSDK_OFFSET(0x1E46D210)
-#define OFFEJCGMAOP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E46DED0)
-#define OFFEJCGMAOP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E46DF20)
-#define OFFEJCGMAOP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E46DB70)
-#define OFFEJCGMAOP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E46D560)
-#define OFFEJCGMAOP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E46D820)
-#define OFFEJCGMAOP_MDDEBCEINEJ_OFFSET UNITYSDK_OFFSET(0x1E46DD60)
-#define OFFEJCGMAOP_OKONOOJEJMJ_OFFSET UNITYSDK_OFFSET(0x1E46D8B0)
-#define OFFEJCGMAOP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E46DD00)
-#define OFFEJCGMAOP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E46D330)
+#define OFFEJCGMAOP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F304A20)
+#define OFFEJCGMAOP_BHDOMIGFBCJ_OFFSET UNITYSDK_OFFSET(0x1F3041D0)
+#define OFFEJCGMAOP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F305280)
+#define OFFEJCGMAOP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F304D50)
+#define OFFEJCGMAOP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F3042C0)
+#define OFFEJCGMAOP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F3044E0)
+#define OFFEJCGMAOP_HLPLHCPAKNF_OFFSET UNITYSDK_OFFSET(0x1F304120)
+#define OFFEJCGMAOP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F304DB0)
+#define OFFEJCGMAOP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F304E00)
+#define OFFEJCGMAOP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F304A60)
+#define OFFEJCGMAOP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F304470)
+#define OFFEJCGMAOP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F304730)
+#define OFFEJCGMAOP_MDDEBCEINEJ_OFFSET UNITYSDK_OFFSET(0x1F304C50)
+#define OFFEJCGMAOP_OKONOOJEJMJ_OFFSET UNITYSDK_OFFSET(0x1F3047C0)
+#define OFFEJCGMAOP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F304BF0)
+#define OFFEJCGMAOP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F304240)
 
-inline static constexpr unsigned int OFFEJCGMAOP_TypeDefinitionIndex = 14529;
+inline static constexpr unsigned int OFFEJCGMAOP_TypeDefinitionIndex = 14895;
 
 	class OFFEJCGMAOP : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_PCJBKGCDGPO()
-		{
-			return (::System::String**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F710);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F718);
-		}
-
-		static ::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::PerformanceSkipCRow*>** StaticGet_LMHLKOHMNAL()
-		{
-			return (::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::PerformanceSkipCRow*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F720);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::PerformanceSkipCRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::PerformanceSkipCRow*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F728);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F730);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F5B0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_KGADENKPMFA()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F738);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F5B8);
 		}
 
 		static ::OFLIAAOJPJC** StaticGet_MLGLBKACPBD()
 		{
-			return (::OFLIAAOJPJC**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F740);
+			return (::OFLIAAOJPJC**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F5C0);
 		}
 
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0xFD50);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F5C8);
+		}
+
+		static ::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::PerformanceSkipCRow*>** StaticGet_LMHLKOHMNAL()
+		{
+			return (::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::PerformanceSkipCRow*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F5D0);
+		}
+
+		static ::System::String** StaticGet_PCJBKGCDGPO()
+		{
+			return (::System::String**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F5D8);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::PerformanceSkipCRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::PerformanceSkipCRow*>**)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x4F5E0);
 		}
 
 		static ::System::Boolean* StaticGet_GDOFOFOCOLC()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0xFD51);
+			return (::System::Boolean*)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x11E30);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "OFFEJCGMAOP")->GetStaticField(0x11E31);
 		}
 
 		static ::System::Void _cctor()
@@ -137,9 +137,9 @@ inline static constexpr unsigned int OFFEJCGMAOP_TypeDefinitionIndex = 14529;
 			return ((::System::Void(*)(::System::ValueTuple_3<::System::Int32, ::System::Int32, ::System::Byte>, ::RPG::GameCore::PerformanceSkipCRow*))((::PBYTE)hIl2Cpp + OFFEJCGMAOP_MDDEBCEINEJ_OFFSET))(a1, a2);
 		}
 
-		static ::System::Boolean OKONOOJEJMJ(::OFFEJCGMAOP_CCLGICPHPFA a1, ::RPG::GameCore::PerformanceSkipCRow* a2)
+		static ::System::Boolean OKONOOJEJMJ(::OFFEJCGMAOP_NKNLFNJOHNN a1, ::RPG::GameCore::PerformanceSkipCRow* a2)
 		{
-			return ((::System::Boolean(*)(::OFFEJCGMAOP_CCLGICPHPFA, ::RPG::GameCore::PerformanceSkipCRow*))((::PBYTE)hIl2Cpp + OFFEJCGMAOP_OKONOOJEJMJ_OFFSET))(a1, a2);
+			return ((::System::Boolean(*)(::OFFEJCGMAOP_NKNLFNJOHNN, ::RPG::GameCore::PerformanceSkipCRow*))((::PBYTE)hIl2Cpp + OFFEJCGMAOP_OKONOOJEJMJ_OFFSET))(a1, a2);
 		}
 
 		static ::System::Void PKPJFCDOFML(::System::String* a1)

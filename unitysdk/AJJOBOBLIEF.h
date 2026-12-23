@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AJJOBOBLIEF_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA0800)
+#define AJJOBOBLIEF_CTOR_OFFSET UNITYSDK_OFFSET(0x12A577A0)
 
-inline static constexpr unsigned int AJJOBOBLIEF_TypeDefinitionIndex = 76890;
+inline static constexpr unsigned int AJJOBOBLIEF_TypeDefinitionIndex = 78134;
 
 	class AJJOBOBLIEF : public ::System::Object
 	{
 	public:
-		::System::UInt32 BAHJPNIFCFO; // 0x10
-		::System::UInt32 JIJADBCBBGH; // 0x14
+		::System::UInt32 JIJADBCBBGH; // 0x10
+		::System::UInt32 BAHJPNIFCFO; // 0x14
 		::System::UInt32 JHJJDCKAKJE; // 0x18
 		::System::Void _ctor()
 		{

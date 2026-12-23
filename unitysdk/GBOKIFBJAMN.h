@@ -10,22 +10,22 @@ namespace RPG::Client::LittleGame::ChimeraDuel { class ChimeraDuelChimeraCache; 
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GBOKIFBJAMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1688A780)
-#define GBOKIFBJAMN_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1688B060)
-#define GBOKIFBJAMN_KGFJEKJDIGN_OFFSET UNITYSDK_OFFSET(0x1688A7E0)
-#define GBOKIFBJAMN_MCGOFFADONA_OFFSET UNITYSDK_OFFSET(0x1688AA40)
-#define GBOKIFBJAMN_NFDHENMGIBA_OFFSET UNITYSDK_OFFSET(0x1688AC50)
-#define GBOKIFBJAMN_TICK_OFFSET UNITYSDK_OFFSET(0x1688B230)
+#define GBOKIFBJAMN_CTOR_OFFSET UNITYSDK_OFFSET(0x173CF1F0)
+#define GBOKIFBJAMN_EXECUTE_OFFSET UNITYSDK_OFFSET(0x173CF790)
+#define GBOKIFBJAMN_KGFJEKJDIGN_OFFSET UNITYSDK_OFFSET(0x173CF250)
+#define GBOKIFBJAMN_MCGOFFADONA_OFFSET UNITYSDK_OFFSET(0x173CF4B0)
+#define GBOKIFBJAMN_NFDHENMGIBA_OFFSET UNITYSDK_OFFSET(0x173CF6C0)
+#define GBOKIFBJAMN_TICK_OFFSET UNITYSDK_OFFSET(0x173CF960)
 
-inline static constexpr unsigned int GBOKIFBJAMN_TypeDefinitionIndex = 80385;
+inline static constexpr unsigned int GBOKIFBJAMN_TypeDefinitionIndex = 81966;
 
 	class GBOKIFBJAMN : public ::System::Object
 	{
 	public:
-		::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache* HJLDCNBEMAO; // 0x10
-		::AFNDGNFOAKC* HFOFIODMFGB; // 0x18
-		::System::Collections::Generic::List_1<::HBLDGJCDJPF*>* OJFECHILFHG; // 0x20
-		::System::Collections::Generic::List_1<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache*>* OJKHNGNDDBI; // 0x28
+		::System::Collections::Generic::List_1<::HBLDGJCDJPF*>* OJFECHILFHG; // 0x10
+		::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache* HJLDCNBEMAO; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache*>* OJKHNGNDDBI; // 0x20
+		::AFNDGNFOAKC* HFOFIODMFGB; // 0x28
 		// static const ::System::String* NHLLEBHIHDE; // 0x0
 		::System::Void _ctor(::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelChimeraCache* a1)
 		{

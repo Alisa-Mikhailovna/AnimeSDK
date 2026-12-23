@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToArray_TypeDefinitionIndex = 46702;
+	inline static constexpr unsigned int ToArray_TypeDefinitionIndex = 47530;
 
 	class ToArray : public ::System::Object
 	{

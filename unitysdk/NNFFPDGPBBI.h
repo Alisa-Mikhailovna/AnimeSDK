@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class DynamicValue; }
 namespace System { class Object; }
 
-#define NNFFPDGPBBI_CONVERTBOXED_OFFSET UNITYSDK_OFFSET(0x1DE3B260)
-#define NNFFPDGPBBI_CONVERT_OFFSET UNITYSDK_OFFSET(0x1DE3B1C0)
-#define NNFFPDGPBBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE3B070)
+#define NNFFPDGPBBI_CONVERTBOXED_OFFSET UNITYSDK_OFFSET(0x1ECA2C30)
+#define NNFFPDGPBBI_CONVERT_OFFSET UNITYSDK_OFFSET(0x1ECA2B90)
+#define NNFFPDGPBBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA2A40)
 
-inline static constexpr unsigned int NNFFPDGPBBI_TypeDefinitionIndex = 44975;
+inline static constexpr unsigned int NNFFPDGPBBI_TypeDefinitionIndex = 45698;
 
 	class NNFFPDGPBBI : public ::System::Object
 	{

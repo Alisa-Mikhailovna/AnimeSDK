@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::Client::Mono { class FiveDimChildPresetItem; }
 
-#define RPG_CLIENT_MONO_FIVEDIMCHILDPRESETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BCCB0)
+#define RPG_CLIENT_MONO_FIVEDIMCHILDPRESETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEB6FB00)
 
 namespace RPG::Client::Mono
 {
-	inline static constexpr unsigned int FiveDimChildPresetInfo_TypeDefinitionIndex = 78350;
+	inline static constexpr unsigned int FiveDimChildPresetInfo_TypeDefinitionIndex = 79595;
 
 	class FiveDimChildPresetInfo : public ::UnityEngine::MonoBehaviour
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TarotBookConditionParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TAROTBOOKCONDITIONPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE25200)
-#define RPG_GAMECORE_TAROTBOOKCONDITIONPARAM_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE250F0)
+#define RPG_GAMECORE_TAROTBOOKCONDITIONPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCCF150)
+#define RPG_GAMECORE_TAROTBOOKCONDITIONPARAM_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCCF040)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotBookConditionParam_TypeDefinitionIndex = 15394;
+	inline static constexpr unsigned int TarotBookConditionParam_TypeDefinitionIndex = 15764;
 
 	class TarotBookConditionParam : public ::System::Object
 	{

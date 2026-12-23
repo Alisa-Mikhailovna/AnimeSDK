@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define CEBABLHBHEN_OACBGCFADMP_OFFSET UNITYSDK_OFFSET(0xD0E5A60)
+#define CEBABLHBHEN_OACBGCFADMP_OFFSET UNITYSDK_OFFSET(0xDB04960)
 
-inline static constexpr unsigned int CEBABLHBHEN_TypeDefinitionIndex = 75534;
+inline static constexpr unsigned int CEBABLHBHEN_TypeDefinitionIndex = 76768;
 
 	class CEBABLHBHEN : public ::System::Object
 	{

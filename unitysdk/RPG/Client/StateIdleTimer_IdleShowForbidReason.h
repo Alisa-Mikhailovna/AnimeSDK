@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StateIdleTimer_IdleShowForbidReason_TypeDefinitionIndex = 70780;
+	inline static constexpr unsigned int StateIdleTimer_IdleShowForbidReason_TypeDefinitionIndex = 71983;
 
 	enum class StateIdleTimer_IdleShowForbidReason : ::System::Int32
 	{

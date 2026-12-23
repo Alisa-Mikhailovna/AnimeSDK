@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetBattleTargetDialogOffset; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FGELGMIOMPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16679A50)
-#define FGELGMIOMPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16679A80)
+#define FGELGMIOMPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x171A3F30)
+#define FGELGMIOMPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171A3F60)
 
-inline static constexpr unsigned int FGELGMIOMPJ_TypeDefinitionIndex = 48637;
+inline static constexpr unsigned int FGELGMIOMPJ_TypeDefinitionIndex = 49483;
 
 	class FGELGMIOMPJ
 	{

@@ -4,10 +4,10 @@
 class HPOJGFBONKL;
 namespace RPG::GameCore { class TextDynamicParamBase; }
 
-#define DMJJMNFKIIL_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0x1063BFE0)
-#define DMJJMNFKIIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1063C0F0)
+#define DMJJMNFKIIL_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0x11CC3570)
+#define DMJJMNFKIIL_CTOR_OFFSET UNITYSDK_OFFSET(0x11CC3680)
 
-inline static constexpr unsigned int DMJJMNFKIIL_TypeDefinitionIndex = 65599;
+inline static constexpr unsigned int DMJJMNFKIIL_TypeDefinitionIndex = 66787;
 
 	class DMJJMNFKIIL : public ::System::Object
 	{

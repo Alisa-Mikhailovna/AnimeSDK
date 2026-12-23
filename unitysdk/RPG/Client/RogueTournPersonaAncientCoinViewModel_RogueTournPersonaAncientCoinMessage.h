@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournPersonaAncientCoinViewModel_RogueTournPersonaAncientCoinMessage_TypeDefinitionIndex = 74990;
+	inline static constexpr unsigned int RogueTournPersonaAncientCoinViewModel_RogueTournPersonaAncientCoinMessage_TypeDefinitionIndex = 76216;
 
 	enum class RogueTournPersonaAncientCoinViewModel_RogueTournPersonaAncientCoinMessage : ::System::Int32
 	{

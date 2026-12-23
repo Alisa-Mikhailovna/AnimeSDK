@@ -7,10 +7,10 @@ class AOIOJIPNOAL;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define AENHJIPFJPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE5C1F0)
-#define AENHJIPFJPA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE5C020)
+#define AENHJIPFJPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC52B0)
+#define AENHJIPFJPA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC50E0)
 
-inline static constexpr unsigned int AENHJIPFJPA_TypeDefinitionIndex = 11716;
+inline static constexpr unsigned int AENHJIPFJPA_TypeDefinitionIndex = 12079;
 
 	class AENHJIPFJPA : public ::System::Object
 	{

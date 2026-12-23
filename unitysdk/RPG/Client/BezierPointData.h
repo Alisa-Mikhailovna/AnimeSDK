@@ -5,7 +5,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BezierPointData_TypeDefinitionIndex = 37009;
+	inline static constexpr unsigned int BezierPointData_TypeDefinitionIndex = 37669;
 
 	struct alignas(4) BezierPointData
 	{

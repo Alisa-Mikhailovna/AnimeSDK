@@ -5,11 +5,11 @@ class ICCLDNDNHPD;
 namespace System { class Action; }
 namespace System { class String; }
 
-#define ABBNDLOOJJB_CTOR_OFFSET UNITYSDK_OFFSET(0xB74E6C0)
-#define ABBNDLOOJJB_EXECUTE_OFFSET UNITYSDK_OFFSET(0xB74E6D0)
-#define ABBNDLOOJJB_TICK_OFFSET UNITYSDK_OFFSET(0xB74E750)
+#define ABBNDLOOJJB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA98B80)
+#define ABBNDLOOJJB_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBA98B90)
+#define ABBNDLOOJJB_TICK_OFFSET UNITYSDK_OFFSET(0xBA98C10)
 
-inline static constexpr unsigned int ABBNDLOOJJB_TypeDefinitionIndex = 81080;
+inline static constexpr unsigned int ABBNDLOOJJB_TypeDefinitionIndex = 82985;
 
 	class ABBNDLOOJJB : public ::System::Object
 	{

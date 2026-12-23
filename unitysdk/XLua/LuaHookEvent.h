@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define XLUA_LUAHOOKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x15C82750)
+#define XLUA_LUAHOOKEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1667DCD0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaHookEvent_TypeDefinitionIndex = 51301;
+	inline static constexpr unsigned int LuaHookEvent_TypeDefinitionIndex = 52380;
 
 	class LuaHookEvent : public ::System::Object
 	{

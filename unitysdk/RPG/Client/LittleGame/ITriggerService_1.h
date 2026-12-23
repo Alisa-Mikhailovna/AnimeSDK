@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ITriggerService_1_TypeDefinitionIndex = 43399;
+	inline static constexpr unsigned int ITriggerService_1_TypeDefinitionIndex = 44047;
 
 	template <typename T>
 	class ITriggerService_1

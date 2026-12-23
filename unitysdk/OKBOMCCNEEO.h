@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureRemoveExtraMPCost; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OKBOMCCNEEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC7CAF20)
-#define OKBOMCCNEEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7CAF50)
+#define OKBOMCCNEEO_CTOR_OFFSET UNITYSDK_OFFSET(0xCFC1750)
+#define OKBOMCCNEEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCFC1780)
 
-inline static constexpr unsigned int OKBOMCCNEEO_TypeDefinitionIndex = 59147;
+inline static constexpr unsigned int OKBOMCCNEEO_TypeDefinitionIndex = 60279;
 
 	class OKBOMCCNEEO
 	{

@@ -3,10 +3,10 @@
 class CBAGOLHBJJH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NAPLPIMHECP_CTOR_OFFSET UNITYSDK_OFFSET(0xC33E230)
-#define NAPLPIMHECP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC33E260)
+#define NAPLPIMHECP_CTOR_OFFSET UNITYSDK_OFFSET(0xCB1EDD0)
+#define NAPLPIMHECP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB1EE00)
 
-inline static constexpr unsigned int NAPLPIMHECP_TypeDefinitionIndex = 54391;
+inline static constexpr unsigned int NAPLPIMHECP_TypeDefinitionIndex = 55520;
 
 	class NAPLPIMHECP
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeSpeakerPolicy_TypeDefinitionIndex = 13008;
+	inline static constexpr unsigned int CakeSpeakerPolicy_TypeDefinitionIndex = 13374;
 
 	enum class CakeSpeakerPolicy : ::System::Int32
 	{

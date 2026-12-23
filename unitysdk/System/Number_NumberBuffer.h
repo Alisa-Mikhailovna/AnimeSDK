@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define SYSTEM_NUMBER_NUMBERBUFFER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D40D180)
-#define SYSTEM_NUMBER_NUMBERBUFFER_CTOR_OFFSET UNITYSDK_OFFSET(0x3E71C50)
-#define SYSTEM_NUMBER_NUMBERBUFFER_PACKFORNATIVE_OFFSET UNITYSDK_OFFSET(0x3E71C70)
+#define SYSTEM_NUMBER_NUMBERBUFFER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E24C7F0)
+#define SYSTEM_NUMBER_NUMBERBUFFER_CTOR_OFFSET UNITYSDK_OFFSET(0x3EBF920)
+#define SYSTEM_NUMBER_NUMBERBUFFER_PACKFORNATIVE_OFFSET UNITYSDK_OFFSET(0x3EBF940)
 
 namespace System
 {
@@ -18,7 +18,7 @@ namespace System
 		::System::Boolean sign; // 0x28
 		static ::System::Int32* StaticGet_NumberBufferBytes()
 		{
-			return (::System::Int32*)UnitySDK::FromName("System", "NumberBuffer")->GetStaticField(0x56F0);
+			return (::System::Int32*)UnitySDK::FromName("System", "NumberBuffer")->GetStaticField(0x63C0);
 		}
 
 		::System::Void _ctor(::PVOID a1)

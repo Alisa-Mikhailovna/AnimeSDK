@@ -6,12 +6,12 @@ namespace RPG::GameCore { class CreatePlayerConfig; }
 namespace RPG::GameCore { class DOFConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CREATEPLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F6BF0)
-#define RPG_GAMECORE_CREATEPLAYERCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7F6AB0)
+#define RPG_GAMECORE_CREATEPLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B6850)
+#define RPG_GAMECORE_CREATEPLAYERCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6B6710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreatePlayerConfig_TypeDefinitionIndex = 24865;
+	inline static constexpr unsigned int CreatePlayerConfig_TypeDefinitionIndex = 25517;
 
 	class CreatePlayerConfig : public ::RPG::GameCore::JsonConfig
 	{

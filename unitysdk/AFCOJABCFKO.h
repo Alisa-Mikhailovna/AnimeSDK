@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class HFCPGANBGMI;
 
-#define AFCOJABCFKO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1D9FAB50)
-#define AFCOJABCFKO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9FAD20)
+#define AFCOJABCFKO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E83EAE0)
+#define AFCOJABCFKO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83ECB0)
 
-inline static constexpr unsigned int AFCOJABCFKO_TypeDefinitionIndex = 44426;
+inline static constexpr unsigned int AFCOJABCFKO_TypeDefinitionIndex = 45084;
 
 	class AFCOJABCFKO : public ::System::Object
 	{

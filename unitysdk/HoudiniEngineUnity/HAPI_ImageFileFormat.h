@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_ImageFileFormat_TypeDefinitionIndex = 41483;
+	inline static constexpr unsigned int HAPI_ImageFileFormat_TypeDefinitionIndex = 42141;
 
 	struct alignas(4) HAPI_ImageFileFormat
 	{

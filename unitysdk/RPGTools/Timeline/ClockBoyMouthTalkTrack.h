@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_CLOCKBOYMOUTHTALKTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3AD950)
-#define RPGTOOLS_TIMELINE_CLOCKBOYMOUTHTALKTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3ADA90)
+#define RPGTOOLS_TIMELINE_CLOCKBOYMOUTHTALKTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD83860)
+#define RPGTOOLS_TIMELINE_CLOCKBOYMOUTHTALKTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD83960)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ClockBoyMouthTalkTrack_TypeDefinitionIndex = 49067;
+	inline static constexpr unsigned int ClockBoyMouthTalkTrack_TypeDefinitionIndex = 49920;
 
 	class ClockBoyMouthTalkTrack : public ::RPGTools::Timeline::CharacterTrack
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class SetUltraSkillAssetPreload; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETULTRASKILLASSETPRELOAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECDAC20)
-#define RPG_GAMECORE_SETULTRASKILLASSETPRELOAD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECDACB0)
-#define RPG_GAMECORE_SETULTRASKILLASSETPRELOAD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECDAB70)
+#define RPG_GAMECORE_SETULTRASKILLASSETPRELOAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB821D0)
+#define RPG_GAMECORE_SETULTRASKILLASSETPRELOAD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB82260)
+#define RPG_GAMECORE_SETULTRASKILLASSETPRELOAD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB82120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetUltraSkillAssetPreload_TypeDefinitionIndex = 23228;
+	inline static constexpr unsigned int SetUltraSkillAssetPreload_TypeDefinitionIndex = 23876;
 
 	class SetUltraSkillAssetPreload : public ::RPG::GameCore::TaskConfig
 	{

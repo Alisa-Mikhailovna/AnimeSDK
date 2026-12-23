@@ -6,12 +6,12 @@ namespace RPG::AvatarSystem { class AvatarSkin; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IReadOnlyDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define BEOEOOMONGN_CCTOR_OFFSET UNITYSDK_OFFSET(0xB7E4910)
-#define BEOEOOMONGN_CTOR_OFFSET UNITYSDK_OFFSET(0xB7E4860)
-#define BEOEOOMONGN_GET_DRESSEDSKIN_OFFSET UNITYSDK_OFFSET(0xB7E4900)
-#define BEOEOOMONGN_GET_SKINIDS_OFFSET UNITYSDK_OFFSET(0xB7E4870)
+#define BEOEOOMONGN_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF05620)
+#define BEOEOOMONGN_CTOR_OFFSET UNITYSDK_OFFSET(0xBF05570)
+#define BEOEOOMONGN_GET_DRESSEDSKIN_OFFSET UNITYSDK_OFFSET(0xBF05610)
+#define BEOEOOMONGN_GET_SKINIDS_OFFSET UNITYSDK_OFFSET(0xBF05580)
 
-inline static constexpr unsigned int BEOEOOMONGN_TypeDefinitionIndex = 53095;
+inline static constexpr unsigned int BEOEOOMONGN_TypeDefinitionIndex = 54207;
 
 	class BEOEOOMONGN : public ::System::Object
 	{
@@ -19,7 +19,7 @@ inline static constexpr unsigned int BEOEOOMONGN_TypeDefinitionIndex = 53095;
 		::RPG::AvatarSystem::AvatarSkin* _DressedSkin_k__BackingField; // 0x10
 		static ::System::Collections::Generic::IReadOnlyDictionary_2<::RPG::GameCore::AvatarSkinType, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>*>** StaticGet_KHBPHNJPCMM()
 		{
-			return (::System::Collections::Generic::IReadOnlyDictionary_2<::RPG::GameCore::AvatarSkinType, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>*>**)UnitySDK::FromName("", "BEOEOOMONGN")->GetStaticField(0x69A50);
+			return (::System::Collections::Generic::IReadOnlyDictionary_2<::RPG::GameCore::AvatarSkinType, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>*>**)UnitySDK::FromName("", "BEOEOOMONGN")->GetStaticField(0x4E190);
 		}
 
 		::System::Void _ctor(::RPG::AvatarSystem::AvatarSkin* a1)

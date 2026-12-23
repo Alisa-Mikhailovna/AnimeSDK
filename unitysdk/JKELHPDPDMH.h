@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/PuzzleTutorialType.h"
 #include "unitysdk/System/Object.h"
 
-#define JKELHPDPDMH_OIBKPJEGPOK_OFFSET UNITYSDK_OFFSET(0xBA425A0)
+#define JKELHPDPDMH_OIBKPJEGPOK_OFFSET UNITYSDK_OFFSET(0xC12F3F0)
 
-inline static constexpr unsigned int JKELHPDPDMH_TypeDefinitionIndex = 81521;
+inline static constexpr unsigned int JKELHPDPDMH_TypeDefinitionIndex = 83426;
 
 	class JKELHPDPDMH : public ::System::Object
 	{

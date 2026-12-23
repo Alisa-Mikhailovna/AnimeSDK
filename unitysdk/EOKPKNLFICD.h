@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HMLFGDFLIBP;
 
-#define EOKPKNLFICD_CTOR_OFFSET UNITYSDK_OFFSET(0x164D6C60)
+#define EOKPKNLFICD_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA7200)
 
-inline static constexpr unsigned int EOKPKNLFICD_TypeDefinitionIndex = 82971;
+inline static constexpr unsigned int EOKPKNLFICD_TypeDefinitionIndex = 84879;
 
 	class EOKPKNLFICD : public ::System::Object
 	{

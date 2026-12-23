@@ -8,12 +8,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraBattleConditionEvaluator; }
 
-#define RPG_GAMECORE_CHIMERABATTLECONDITIONEVALUATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AA070)
-#define RPG_GAMECORE_CHIMERABATTLECONDITIONEVALUATOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7A6340)
+#define RPG_GAMECORE_CHIMERABATTLECONDITIONEVALUATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1F657F30)
+#define RPG_GAMECORE_CHIMERABATTLECONDITIONEVALUATOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F654F90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraBattleConditionEvaluator_TypeDefinitionIndex = 15994;
+	inline static constexpr unsigned int ChimeraBattleConditionEvaluator_TypeDefinitionIndex = 16364;
 
 	class ChimeraBattleConditionEvaluator : public ::RPG::GameCore::JsonConfig
 	{

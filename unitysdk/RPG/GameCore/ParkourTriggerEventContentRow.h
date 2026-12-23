@@ -7,20 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ParkourTriggerEventContentRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PARKOURTRIGGEREVENTCONTENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB09860)
-#define RPG_GAMECORE_PARKOURTRIGGEREVENTCONTENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB09650)
+#define RPG_GAMECORE_PARKOURTRIGGEREVENTCONTENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B3E30)
+#define RPG_GAMECORE_PARKOURTRIGGEREVENTCONTENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9B3C20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParkourTriggerEventContentRow_TypeDefinitionIndex = 12169;
+	inline static constexpr unsigned int ParkourTriggerEventContentRow_TypeDefinitionIndex = 12532;
 
 	class ParkourTriggerEventContentRow : public ::System::Object
 	{
 	public:
 		::System::String* SpritePath; // 0x10
-		::RPG::Client::TextID TextContent; // 0x18
-		::System::UInt32 ID; // 0x28
-		::RPG::GameCore::ParkourTalkType TriggerShowType; // 0x2C
+		::RPG::GameCore::ParkourTalkType TriggerShowType; // 0x18
+		::System::UInt32 ID; // 0x1C
+		::RPG::Client::TextID TextContent; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PARKOURTRIGGEREVENTCONTENTROW_CTOR_OFFSET))(this);

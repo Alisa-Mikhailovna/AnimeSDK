@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define ALMLIOBLFCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA1ECC0)
+#define ALMLIOBLFCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E864080)
 
-inline static constexpr unsigned int ALMLIOBLFCO_TypeDefinitionIndex = 43808;
+inline static constexpr unsigned int ALMLIOBLFCO_TypeDefinitionIndex = 44466;
 
 	class ALMLIOBLFCO
 	{

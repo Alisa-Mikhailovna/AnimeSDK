@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetNpcWaypath; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDBLDGDBLGI_CTOR_OFFSET UNITYSDK_OFFSET(0x140CB760)
-#define EDBLDGDBLGI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140CB790)
+#define EDBLDGDBLGI_CTOR_OFFSET UNITYSDK_OFFSET(0x152424B0)
+#define EDBLDGDBLGI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x152424E0)
 
-inline static constexpr unsigned int EDBLDGDBLGI_TypeDefinitionIndex = 54413;
+inline static constexpr unsigned int EDBLDGDBLGI_TypeDefinitionIndex = 55542;
 
 	class EDBLDGDBLGI
 	{

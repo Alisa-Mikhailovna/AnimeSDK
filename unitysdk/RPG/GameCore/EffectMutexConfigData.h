@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EffectMutexConfigData; }
 
-#define RPG_GAMECORE_EFFECTMUTEXCONFIGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86E940)
-#define RPG_GAMECORE_EFFECTMUTEXCONFIGDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86E7F0)
+#define RPG_GAMECORE_EFFECTMUTEXCONFIGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7037C0)
+#define RPG_GAMECORE_EFFECTMUTEXCONFIGDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F703670)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectMutexConfigData_TypeDefinitionIndex = 16652;
+	inline static constexpr unsigned int EffectMutexConfigData_TypeDefinitionIndex = 17087;
 
 	class EffectMutexConfigData : public ::RPG::GameCore::JsonConfig
 	{

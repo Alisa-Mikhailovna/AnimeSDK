@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_RPGPROFILERMARKERLEVEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE69DC0)
-#define RPG_CLIENT_RPGPROFILERMARKERLEVEL_ISINWORKINGLEVEL_OFFSET UNITYSDK_OFFSET(0x1FE6A490)
+#define RPG_CLIENT_RPGPROFILERMARKERLEVEL_CTOR_OFFSET UNITYSDK_OFFSET(0x20D36CB0)
+#define RPG_CLIENT_RPGPROFILERMARKERLEVEL_ISINWORKINGLEVEL_OFFSET UNITYSDK_OFFSET(0x20D37380)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGProfilerMarkerLevel_TypeDefinitionIndex = 36090;
+	inline static constexpr unsigned int RPGProfilerMarkerLevel_TypeDefinitionIndex = 36848;
 
 	class RPGProfilerMarkerLevel : public ::System::Object
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class GameObject; }
 
-#define RTS_NEWSYNTAXE_CTOR_OFFSET UNITYSDK_OFFSET(0x1759C290)
-#define RTS_NEWSYNTAXE_RESTECOLOR_OFFSET UNITYSDK_OFFSET(0x1759C1A0)
-#define RTS_NEWSYNTAXE_START_OFFSET UNITYSDK_OFFSET(0x1759BB90)
-#define RTS_NEWSYNTAXE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1759BBA0)
+#define RTS_NEWSYNTAXE_CTOR_OFFSET UNITYSDK_OFFSET(0x17E95D40)
+#define RTS_NEWSYNTAXE_RESTECOLOR_OFFSET UNITYSDK_OFFSET(0x17E95C50)
+#define RTS_NEWSYNTAXE_START_OFFSET UNITYSDK_OFFSET(0x17E95640)
+#define RTS_NEWSYNTAXE_UPDATE_OFFSET UNITYSDK_OFFSET(0x17E95650)
 
-inline static constexpr unsigned int RTS_NewSyntaxe_TypeDefinitionIndex = 41217;
+inline static constexpr unsigned int RTS_NewSyntaxe_TypeDefinitionIndex = 41875;
 
 	class RTS_NewSyntaxe : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int LifeCycleEventType_TypeDefinitionIndex = 49182;
+	inline static constexpr unsigned int LifeCycleEventType_TypeDefinitionIndex = 50039;
 
 	enum class LifeCycleEventType : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 #include "unitysdk/R3/Result.h"
 namespace System { class Object; }
 
-#define HAGLEMEGDCB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF1FD70)
-#define HAGLEMEGDCB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF1FDB0)
-#define HAGLEMEGDCB___C___CCTOR_B__2_0_OFFSET UNITYSDK_OFFSET(0x1FF1FDC0)
+#define HAGLEMEGDCB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E09840)
+#define HAGLEMEGDCB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20E09880)
+#define HAGLEMEGDCB___C___CCTOR_B__10_0_OFFSET UNITYSDK_OFFSET(0x20E09890)
 
-inline static constexpr unsigned int HAGLEMEGDCB___c_TypeDefinitionIndex = 45333;
+inline static constexpr unsigned int HAGLEMEGDCB___c_TypeDefinitionIndex = 46140;
 
 	class HAGLEMEGDCB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x620F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3AF30);
 		}
 
 		static ::System::Void _cctor()
@@ -28,9 +28,9 @@ inline static constexpr unsigned int HAGLEMEGDCB___c_TypeDefinitionIndex = 45333
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HAGLEMEGDCB___C_CTOR_OFFSET))(this);
 		}
 
-		::System::Void __cctor_b__2_0(::R3::Result a1)
+		::System::Void __cctor_b__10_0(::R3::Result a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::R3::Result))((::PBYTE)hIl2Cpp + HAGLEMEGDCB___C___CCTOR_B__2_0_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::R3::Result))((::PBYTE)hIl2Cpp + HAGLEMEGDCB___C___CCTOR_B__10_0_OFFSET))(this, a1);
 		}
 
 	};

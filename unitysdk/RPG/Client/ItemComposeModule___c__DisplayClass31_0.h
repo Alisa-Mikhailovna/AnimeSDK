@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ITEMCOMPOSEMODULE___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDDB6A20)
-#define RPG_CLIENT_ITEMCOMPOSEMODULE___C__DISPLAYCLASS31_0___REFRESHUNLOCKMAINTYPEVIEWED_B__0_OFFSET UNITYSDK_OFFSET(0xDDB6CB0)
+#define RPG_CLIENT_ITEMCOMPOSEMODULE___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE75CF20)
+#define RPG_CLIENT_ITEMCOMPOSEMODULE___C__DISPLAYCLASS31_0___REFRESHUNLOCKMAINTYPEVIEWED_B__0_OFFSET UNITYSDK_OFFSET(0xE75D1B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemComposeModule___c__DisplayClass31_0_TypeDefinitionIndex = 67686;
+	inline static constexpr unsigned int ItemComposeModule___c__DisplayClass31_0_TypeDefinitionIndex = 68878;
 
 	class ItemComposeModule___c__DisplayClass31_0 : public ::System::Object
 	{

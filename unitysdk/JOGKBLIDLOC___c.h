@@ -4,18 +4,18 @@
 class JOGKBLIDLOC;
 namespace System { class Object; }
 
-#define JOGKBLIDLOC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAD2AA0)
-#define JOGKBLIDLOC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD2AE0)
-#define JOGKBLIDLOC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FAD2AF0)
+#define JOGKBLIDLOC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209ADA40)
+#define JOGKBLIDLOC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209ADA80)
+#define JOGKBLIDLOC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x209ADA90)
 
-inline static constexpr unsigned int JOGKBLIDLOC___c_TypeDefinitionIndex = 35035;
+inline static constexpr unsigned int JOGKBLIDLOC___c_TypeDefinitionIndex = 35793;
 
 	class JOGKBLIDLOC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57C30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x576B0);
 		}
 
 		static ::System::Void _cctor()

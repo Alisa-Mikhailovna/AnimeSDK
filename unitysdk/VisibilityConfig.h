@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define VISIBILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF50DDB0)
+#define VISIBILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFEE5740)
 
-inline static constexpr unsigned int VisibilityConfig_TypeDefinitionIndex = 48336;
+inline static constexpr unsigned int VisibilityConfig_TypeDefinitionIndex = 49182;
 
 	class VisibilityConfig : public ::System::Object
 	{

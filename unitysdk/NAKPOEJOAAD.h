@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TutorialSetMonopolyToastPauseState; }
 
-#define NAKPOEJOAAD_CTOR_OFFSET UNITYSDK_OFFSET(0xC328580)
-#define NAKPOEJOAAD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC328660)
-#define NAKPOEJOAAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC328590)
-#define NAKPOEJOAAD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC328610)
-#define NAKPOEJOAAD_TICK_OFFSET UNITYSDK_OFFSET(0xC3286D0)
+#define NAKPOEJOAAD_CTOR_OFFSET UNITYSDK_OFFSET(0xCB08D70)
+#define NAKPOEJOAAD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB08E50)
+#define NAKPOEJOAAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB08D80)
+#define NAKPOEJOAAD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB08E00)
+#define NAKPOEJOAAD_TICK_OFFSET UNITYSDK_OFFSET(0xCB08EC0)
 
-inline static constexpr unsigned int NAKPOEJOAAD_TypeDefinitionIndex = 60098;
+inline static constexpr unsigned int NAKPOEJOAAD_TypeDefinitionIndex = 61234;
 
 	class NAKPOEJOAAD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TutorialSetMonopolyToastPauseState* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TutorialSetMonopolyToastPauseState* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TutorialSetMonopolyToastPauseState* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TutorialSetMonopolyToastPauseState*))((::PBYTE)hIl2Cpp + NAKPOEJOAAD_CTOR_OFFSET))(this, a1, a2);

@@ -8,12 +8,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Camera; }
 
-#define RPG_CLIENT_TRANSFORMSCREENADAPTER_CCMFJEKBGKI_OFFSET UNITYSDK_OFFSET(0xED7ACE0)
-#define RPG_CLIENT_TRANSFORMSCREENADAPTER_CTOR_OFFSET UNITYSDK_OFFSET(0xED7CBE0)
+#define RPG_CLIENT_TRANSFORMSCREENADAPTER_CCMFJEKBGKI_OFFSET UNITYSDK_OFFSET(0xF773660)
+#define RPG_CLIENT_TRANSFORMSCREENADAPTER_CTOR_OFFSET UNITYSDK_OFFSET(0xF775560)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TransformScreenAdapter_TypeDefinitionIndex = 72308;
+	inline static constexpr unsigned int TransformScreenAdapter_TypeDefinitionIndex = 73523;
 
 	class TransformScreenAdapter : public ::System::Object
 	{

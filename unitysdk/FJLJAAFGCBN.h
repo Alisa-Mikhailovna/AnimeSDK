@@ -6,17 +6,17 @@ class FCOEMCEDLNL;
 class FJLJAAFGCBN;
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define FJLJAAFGCBN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFD4170)
-#define FJLJAAFGCBN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DFD4220)
-#define FJLJAAFGCBN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFD4090)
+#define FJLJAAFGCBN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE53100)
+#define FJLJAAFGCBN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE531B0)
+#define FJLJAAFGCBN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE53020)
 
-inline static constexpr unsigned int FJLJAAFGCBN_TypeDefinitionIndex = 23226;
+inline static constexpr unsigned int FJLJAAFGCBN_TypeDefinitionIndex = 23874;
 
 	class FJLJAAFGCBN : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* LMJHJGDKOEM; // 0x18
-		::RPG::GameCore::DynamicFloat* PKKNIHPAHBD; // 0x20
+		::RPG::GameCore::DynamicFloat* PKKNIHPAHBD; // 0x18
+		::RPG::GameCore::DynamicFloat* LMJHJGDKOEM; // 0x20
 		::System::Boolean GNDCCBNILML; // 0x28
 		::System::Byte _padding0[0x3];
 		::RPG::GameCore::GluttonyProgressLeaderType CDNLLLFPEPG; // 0x2C

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FCBILBGBNMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC29C90)
+#define FCBILBGBNMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9A4C0)
 
-inline static constexpr unsigned int FCBILBGBNMN_TypeDefinitionIndex = 43969;
+inline static constexpr unsigned int FCBILBGBNMN_TypeDefinitionIndex = 44627;
 
 	class FCBILBGBNMN : public ::System::Object
 	{

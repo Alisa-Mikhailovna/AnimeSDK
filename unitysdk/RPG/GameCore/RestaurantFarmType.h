@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantFarmType_TypeDefinitionIndex = 11422;
+	inline static constexpr unsigned int RestaurantFarmType_TypeDefinitionIndex = 11785;
 
 	enum class RestaurantFarmType : ::System::Int32
 	{

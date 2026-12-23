@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/DHCNDENHLGO.h"
 
-#define CIBCPIJIJGH_CTOR_OFFSET UNITYSDK_OFFSET(0xD8CF110)
-#define CIBCPIJIJGH_GET_TOTALROUNDCOUNT_OFFSET UNITYSDK_OFFSET(0xD8CF100)
+#define CIBCPIJIJGH_CTOR_OFFSET UNITYSDK_OFFSET(0xE2C0D80)
+#define CIBCPIJIJGH_GET_TOTALROUNDCOUNT_OFFSET UNITYSDK_OFFSET(0xE2C0D70)
 
-inline static constexpr unsigned int CIBCPIJIJGH_TypeDefinitionIndex = 84227;
+inline static constexpr unsigned int CIBCPIJIJGH_TypeDefinitionIndex = 86900;
 
 	class CIBCPIJIJGH : public ::DHCNDENHLGO
 	{

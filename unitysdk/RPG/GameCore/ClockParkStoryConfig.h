@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ClockParkStoryCharacter; }
 namespace RPG::GameCore { class ClockParkStoryConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CLOCKPARKSTORYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7D45E0)
-#define RPG_GAMECORE_CLOCKPARKSTORYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7D43A0)
+#define RPG_GAMECORE_CLOCKPARKSTORYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F693F10)
+#define RPG_GAMECORE_CLOCKPARKSTORYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F693CD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkStoryConfig_TypeDefinitionIndex = 16189;
+	inline static constexpr unsigned int ClockParkStoryConfig_TypeDefinitionIndex = 16559;
 
 	class ClockParkStoryConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,18 +4,18 @@
 class JFFANDLFOGP;
 namespace System { class Object; }
 
-#define JFFANDLFOGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA38200)
-#define JFFANDLFOGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA38240)
-#define JFFANDLFOGP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FA38250)
+#define JFFANDLFOGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20912DA0)
+#define JFFANDLFOGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20912DE0)
+#define JFFANDLFOGP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20912DF0)
 
-inline static constexpr unsigned int JFFANDLFOGP___c_TypeDefinitionIndex = 31789;
+inline static constexpr unsigned int JFFANDLFOGP___c_TypeDefinitionIndex = 32547;
 
 	class JFFANDLFOGP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x658B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47BD0);
 		}
 
 		static ::System::Void _cctor()

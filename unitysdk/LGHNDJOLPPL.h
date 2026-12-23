@@ -5,11 +5,11 @@ namespace RPG::GameCore { class TargetFetchNpcMonsterWithMazeBuff; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LGHNDJOLPPL_BEPKHIKFAIG_OFFSET UNITYSDK_OFFSET(0xBF2EFC0)
-#define LGHNDJOLPPL_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2EE30)
-#define LGHNDJOLPPL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF2EEA0)
+#define LGHNDJOLPPL_BEPKHIKFAIG_OFFSET UNITYSDK_OFFSET(0xC68C670)
+#define LGHNDJOLPPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC68C4D0)
+#define LGHNDJOLPPL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC68C540)
 
-inline static constexpr unsigned int LGHNDJOLPPL_TypeDefinitionIndex = 60382;
+inline static constexpr unsigned int LGHNDJOLPPL_TypeDefinitionIndex = 61518;
 
 	class LGHNDJOLPPL
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/GameComponentBase.h"
 
-#define PDFGGJMMGIO_CTOR_OFFSET UNITYSDK_OFFSET(0xC9177D0)
-#define PDFGGJMMGIO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC917760)
-#define PDFGGJMMGIO_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xC917720)
+#define PDFGGJMMGIO_CTOR_OFFSET UNITYSDK_OFFSET(0xD128480)
+#define PDFGGJMMGIO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD128410)
+#define PDFGGJMMGIO_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xD1283D0)
 
-inline static constexpr unsigned int PDFGGJMMGIO_TypeDefinitionIndex = 58483;
+inline static constexpr unsigned int PDFGGJMMGIO_TypeDefinitionIndex = 59614;
 
 	class PDFGGJMMGIO : public ::RPG::GameCore::GameComponentBase
 	{

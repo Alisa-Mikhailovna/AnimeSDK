@@ -3,7 +3,7 @@
 #include "unitysdk/System/Globalization/HebrewNumber_HebrewToken.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_HEBREWVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D3BAEE0)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_HEBREWVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E1F9730)
 
 namespace System::Globalization
 {

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define MBLNDHDDPPD___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0CBFE0)
-#define MBLNDHDDPPD___C__DISPLAYCLASS14_0__EVALUATE_COMPLEXSKILLAISOURCEVALUE_B__0_OFFSET UNITYSDK_OFFSET(0xC0D29A0)
+#define MBLNDHDDPPD___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC88F3B0)
+#define MBLNDHDDPPD___C__DISPLAYCLASS14_0__EVALUATE_COMPLEXSKILLAISOURCEVALUE_B__0_OFFSET UNITYSDK_OFFSET(0xC895D90)
 
-inline static constexpr unsigned int MBLNDHDDPPD___c__DisplayClass14_0_TypeDefinitionIndex = 55519;
+inline static constexpr unsigned int MBLNDHDDPPD___c__DisplayClass14_0_TypeDefinitionIndex = 56648;
 
 	class MBLNDHDDPPD___c__DisplayClass14_0 : public ::System::Object
 	{

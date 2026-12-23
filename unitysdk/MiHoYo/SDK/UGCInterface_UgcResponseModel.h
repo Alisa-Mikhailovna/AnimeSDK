@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class NetworkResponseModel; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_UGCINTERFACE_UGCRESPONSEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB6BF1B0)
+#define MIHOYO_SDK_UGCINTERFACE_UGCRESPONSEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBA0D770)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UGCInterface_UgcResponseModel_TypeDefinitionIndex = 47459;
+	inline static constexpr unsigned int UGCInterface_UgcResponseModel_TypeDefinitionIndex = 48291;
 
 	class UGCInterface_UgcResponseModel : public ::System::Object
 	{

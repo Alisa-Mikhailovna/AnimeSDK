@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FOBHMADMEDF_State_TypeDefinitionIndex = 62111;
+inline static constexpr unsigned int FOBHMADMEDF_State_TypeDefinitionIndex = 63272;
 
 	enum class FOBHMADMEDF_State : ::System::Int32
 	{

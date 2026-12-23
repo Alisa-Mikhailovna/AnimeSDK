@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_GETREGIONTRANSLATIONERRORRESPONSE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFCD3F0)
+#define MIHOYO_SDK_GETREGIONTRANSLATIONERRORRESPONSE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE07AD0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int GetRegionTranslationErrorResponse_TypeDefinitionIndex = 7964;
+	inline static constexpr unsigned int GetRegionTranslationErrorResponse_TypeDefinitionIndex = 8007;
 
 	class GetRegionTranslationErrorResponse : public ::System::Object
 	{

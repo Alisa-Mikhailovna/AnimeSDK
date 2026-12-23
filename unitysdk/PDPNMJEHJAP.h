@@ -6,23 +6,24 @@ namespace RPG::Client { class UIController; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System { class Object; }
 
-#define PDPNMJEHJAP_AKOIFEHLGDO_OFFSET UNITYSDK_OFFSET(0xC9299A0)
-#define PDPNMJEHJAP_CTOR_OFFSET UNITYSDK_OFFSET(0xC9293D0)
-#define PDPNMJEHJAP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC9293E0)
-#define PDPNMJEHJAP_DMKJAJLNEBK_OFFSET UNITYSDK_OFFSET(0xC929470)
-#define PDPNMJEHJAP_EKGNMMMLKIL_OFFSET UNITYSDK_OFFSET(0xC929820)
-#define PDPNMJEHJAP_OOOHIHLDFPF_OFFSET UNITYSDK_OFFSET(0xC929550)
+#define PDPNMJEHJAP_AKOIFEHLGDO_OFFSET UNITYSDK_OFFSET(0xD178320)
+#define PDPNMJEHJAP_CTOR_OFFSET UNITYSDK_OFFSET(0xD177D60)
+#define PDPNMJEHJAP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD177D70)
+#define PDPNMJEHJAP_DMKJAJLNEBK_OFFSET UNITYSDK_OFFSET(0xD177E00)
+#define PDPNMJEHJAP_EKGNMMMLKIL_OFFSET UNITYSDK_OFFSET(0xD1781B0)
+#define PDPNMJEHJAP_OOOHIHLDFPF_OFFSET UNITYSDK_OFFSET(0xD177EE0)
 
-inline static constexpr unsigned int PDPNMJEHJAP_TypeDefinitionIndex = 68908;
+inline static constexpr unsigned int PDPNMJEHJAP_TypeDefinitionIndex = 70109;
 
 	class PDPNMJEHJAP : public ::System::Object
 	{
 	public:
-		::RPG::Client::UIController* KMNLKONEEGF; // 0x10
-		::RPG::Client::Promises::Promise* PJKEAFGNKDN; // 0x18
-		::RPG::GameCore::RogueSubMode FKNBPKADNPA; // 0x20
-		::System::Boolean GEMLLCNLHHM; // 0x24
-		::System::Boolean HAKNEFLPMAP; // 0x25
+		::RPG::Client::Promises::Promise* PJKEAFGNKDN; // 0x10
+		::RPG::Client::UIController* KMNLKONEEGF; // 0x18
+		::System::Boolean GEMLLCNLHHM; // 0x20
+		::System::Boolean HAKNEFLPMAP; // 0x21
+		::System::Byte _padding0[0x2];
+		::RPG::GameCore::RogueSubMode FKNBPKADNPA; // 0x24
 		::System::Void _ctor(::RPG::GameCore::RogueSubMode a1, ::System::Boolean a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::RogueSubMode, ::System::Boolean))((::PBYTE)hIl2Cpp + PDPNMJEHJAP_CTOR_OFFSET))(this, a1, a2);

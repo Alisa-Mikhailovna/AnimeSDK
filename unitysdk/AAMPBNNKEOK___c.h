@@ -4,18 +4,18 @@
 class AAMPBNNKEOK;
 namespace System { class Object; }
 
-#define AAMPBNNKEOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFC3C70)
-#define AAMPBNNKEOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFC3CB0)
-#define AAMPBNNKEOK___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1EFC3CC0)
+#define AAMPBNNKEOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE6AE60)
+#define AAMPBNNKEOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE6AEA0)
+#define AAMPBNNKEOK___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FE6AEB0)
 
-inline static constexpr unsigned int AAMPBNNKEOK___c_TypeDefinitionIndex = 31107;
+inline static constexpr unsigned int AAMPBNNKEOK___c_TypeDefinitionIndex = 31865;
 
 	class AAMPBNNKEOK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32810);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1FAB0);
 		}
 
 		static ::System::Void _cctor()

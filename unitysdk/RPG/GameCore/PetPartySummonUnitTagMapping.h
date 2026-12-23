@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PetPartySummonUnitTagMapping; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PETPARTYSUMMONUNITTAGMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB248F0)
-#define RPG_GAMECORE_PETPARTYSUMMONUNITTAGMAPPING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB247A0)
+#define RPG_GAMECORE_PETPARTYSUMMONUNITTAGMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CEF60)
+#define RPG_GAMECORE_PETPARTYSUMMONUNITTAGMAPPING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9CEE10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetPartySummonUnitTagMapping_TypeDefinitionIndex = 17709;
+	inline static constexpr unsigned int PetPartySummonUnitTagMapping_TypeDefinitionIndex = 18329;
 
 	class PetPartySummonUnitTagMapping : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,20 +6,20 @@ namespace System { class Object; }
 namespace System { template <typename T> class WeakReference_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KLEGPKKGFMN_BBJNNAEEOLO_OFFSET UNITYSDK_OFFSET(0xBD70020)
-#define KLEGPKKGFMN_CCTOR_OFFSET UNITYSDK_OFFSET(0xBD707C0)
-#define KLEGPKKGFMN_CEKCDHGFDAO_OFFSET UNITYSDK_OFFSET(0xBD70380)
-#define KLEGPKKGFMN_HGHCGAENJDJ_OFFSET UNITYSDK_OFFSET(0xBD6FEB0)
-#define KLEGPKKGFMN_KNHPNCLMKMD_OFFSET UNITYSDK_OFFSET(0xBD703E0)
+#define KLEGPKKGFMN_BBJNNAEEOLO_OFFSET UNITYSDK_OFFSET(0xC472FC0)
+#define KLEGPKKGFMN_CCTOR_OFFSET UNITYSDK_OFFSET(0xC473760)
+#define KLEGPKKGFMN_CEKCDHGFDAO_OFFSET UNITYSDK_OFFSET(0xC473320)
+#define KLEGPKKGFMN_HGHCGAENJDJ_OFFSET UNITYSDK_OFFSET(0xC472E50)
+#define KLEGPKKGFMN_KNHPNCLMKMD_OFFSET UNITYSDK_OFFSET(0xC473380)
 
-inline static constexpr unsigned int KLEGPKKGFMN_TypeDefinitionIndex = 62518;
+inline static constexpr unsigned int KLEGPKKGFMN_TypeDefinitionIndex = 63679;
 
 	class KLEGPKKGFMN : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::System::WeakReference_1<::System::Object*>*>** StaticGet_NPIPNPBCKGF()
 		{
-			return (::System::Collections::Generic::List_1<::System::WeakReference_1<::System::Object*>*>**)UnitySDK::FromName("", "KLEGPKKGFMN")->GetStaticField(0x55090);
+			return (::System::Collections::Generic::List_1<::System::WeakReference_1<::System::Object*>*>**)UnitySDK::FromName("", "KLEGPKKGFMN")->GetStaticField(0x420B0);
 		}
 
 		static ::System::Void _cctor()

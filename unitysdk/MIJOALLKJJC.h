@@ -3,10 +3,10 @@
 class PDKPLHGKFOI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MIJOALLKJJC_CTOR_OFFSET UNITYSDK_OFFSET(0xC20FF60)
-#define MIJOALLKJJC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC20FF90)
+#define MIJOALLKJJC_CTOR_OFFSET UNITYSDK_OFFSET(0xC99E3C0)
+#define MIJOALLKJJC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC99E3F0)
 
-inline static constexpr unsigned int MIJOALLKJJC_TypeDefinitionIndex = 55330;
+inline static constexpr unsigned int MIJOALLKJJC_TypeDefinitionIndex = 56459;
 
 	class MIJOALLKJJC
 	{

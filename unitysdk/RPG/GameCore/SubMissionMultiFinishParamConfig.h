@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SubMissionMultiFinishParamConfig; }
 
-#define RPG_GAMECORE_SUBMISSIONMULTIFINISHPARAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE6630)
-#define RPG_GAMECORE_SUBMISSIONMULTIFINISHPARAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE65F0)
+#define RPG_GAMECORE_SUBMISSIONMULTIFINISHPARAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC90460)
+#define RPG_GAMECORE_SUBMISSIONMULTIFINISHPARAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC90420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubMissionMultiFinishParamConfig_TypeDefinitionIndex = 19206;
+	inline static constexpr unsigned int SubMissionMultiFinishParamConfig_TypeDefinitionIndex = 19827;
 
 	class SubMissionMultiFinishParamConfig : public ::RPG::GameCore::JsonConfig
 	{

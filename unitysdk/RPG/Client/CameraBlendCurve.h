@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_CAMERABLENDCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xD2912D0)
+#define RPG_CLIENT_CAMERABLENDCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xDBC7F30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraBlendCurve_TypeDefinitionIndex = 71492;
+	inline static constexpr unsigned int CameraBlendCurve_TypeDefinitionIndex = 72698;
 
 	class CameraBlendCurve : public ::UnityEngine::ScriptableObject
 	{

@@ -4,9 +4,9 @@
 namespace HoudiniEngineUnity { class HEU_HoudiniAsset; }
 namespace UnityEngine { class GameObject; }
 
-#define HEU_SCRIPTPARAMETEREXAMPLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA4C490)
+#define HEU_SCRIPTPARAMETEREXAMPLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D867DE0)
 
-inline static constexpr unsigned int HEU_ScriptParameterExample_TypeDefinitionIndex = 41328;
+inline static constexpr unsigned int HEU_ScriptParameterExample_TypeDefinitionIndex = 41986;
 
 	class HEU_ScriptParameterExample : public ::UnityEngine::MonoBehaviour
 	{

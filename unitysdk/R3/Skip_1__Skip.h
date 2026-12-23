@@ -4,7 +4,7 @@ namespace R3 { template <typename T> class Observer_1; }
 
 namespace R3
 {
-	inline static constexpr unsigned int Skip_1__Skip_TypeDefinitionIndex = 36880;
+	inline static constexpr unsigned int Skip_1__Skip_TypeDefinitionIndex = 10433;
 
 	template <typename T>
 	class Skip_1__Skip

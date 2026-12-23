@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTDRAFTITEMDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDAA5DF0)
-#define RPG_CLIENT_GRIDFIGHTDRAFTITEMDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDAA5E30)
-#define RPG_CLIENT_GRIDFIGHTDRAFTITEMDATA___C__GET_ISTRAITTRACKED_B__13_0_OFFSET UNITYSDK_OFFSET(0xDAA5E40)
+#define RPG_CLIENT_GRIDFIGHTDRAFTITEMDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE430F00)
+#define RPG_CLIENT_GRIDFIGHTDRAFTITEMDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE430F40)
+#define RPG_CLIENT_GRIDFIGHTDRAFTITEMDATA___C__GET_ISTRAITTRACKED_B__13_0_OFFSET UNITYSDK_OFFSET(0xE430F50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightDraftItemData___c_TypeDefinitionIndex = 66076;
+	inline static constexpr unsigned int GridFightDraftItemData___c_TypeDefinitionIndex = 67264;
 
 	class GridFightDraftItemData___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CEA0);
+			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76410);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CEA8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76418);
 		}
 
 		static ::System::Void _cctor()

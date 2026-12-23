@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AbortInsertAbility; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ABORTINSERTABILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E54E8D0)
-#define RPG_GAMECORE_ABORTINSERTABILITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E54E8E0)
-#define RPG_GAMECORE_ABORTINSERTABILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E54E8A0)
+#define RPG_GAMECORE_ABORTINSERTABILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E9170)
+#define RPG_GAMECORE_ABORTINSERTABILITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F3E9180)
+#define RPG_GAMECORE_ABORTINSERTABILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3E9140)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbortInsertAbility_TypeDefinitionIndex = 23088;
+	inline static constexpr unsigned int AbortInsertAbility_TypeDefinitionIndex = 23736;
 
 	class AbortInsertAbility : public ::RPG::GameCore::TaskConfig
 	{

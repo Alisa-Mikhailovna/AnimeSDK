@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int AspectRatioFitter_AspectMode_TypeDefinitionIndex = 6762;
+	inline static constexpr unsigned int AspectRatioFitter_AspectMode_TypeDefinitionIndex = 6775;
 
 	enum class AspectRatioFitter_AspectMode : ::System::Int32
 	{

@@ -5,10 +5,10 @@ class HLJNBBHKKMI;
 class JMHHBMNIJJB;
 class MJAOHLLPLGK;
 
-#define CHDOKKAECDA_CTOR_OFFSET UNITYSDK_OFFSET(0xD640BE0)
-#define CHDOKKAECDA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD640C00)
+#define CHDOKKAECDA_CTOR_OFFSET UNITYSDK_OFFSET(0xE2951D0)
+#define CHDOKKAECDA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xE2951F0)
 
-inline static constexpr unsigned int CHDOKKAECDA_TypeDefinitionIndex = 79990;
+inline static constexpr unsigned int CHDOKKAECDA_TypeDefinitionIndex = 81571;
 
 	class CHDOKKAECDA : public ::System::Object
 	{

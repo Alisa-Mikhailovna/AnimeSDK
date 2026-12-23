@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EasingFunction_Ease_TypeDefinitionIndex = 46959;
+inline static constexpr unsigned int EasingFunction_Ease_TypeDefinitionIndex = 47788;
 
 	enum class EasingFunction_Ease : ::System::Int32
 	{

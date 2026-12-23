@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetAIStop; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGLHDJOKGGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC48AE70)
-#define NGLHDJOKGGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC48AEA0)
+#define NGLHDJOKGGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC33CC0)
+#define NGLHDJOKGGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC33CF0)
 
-inline static constexpr unsigned int NGLHDJOKGGL_TypeDefinitionIndex = 53596;
+inline static constexpr unsigned int NGLHDJOKGGL_TypeDefinitionIndex = 54709;
 
 	class NGLHDJOKGGL
 	{

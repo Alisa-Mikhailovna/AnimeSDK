@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_INCONTROLICONPATHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDD819F0)
+#define RPG_CLIENT_INCONTROLICONPATHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE726880)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int InControlIconPathConfig_TypeDefinitionIndex = 62731;
+	inline static constexpr unsigned int InControlIconPathConfig_TypeDefinitionIndex = 63892;
 
 	class InControlIconPathConfig : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 class NJGLADGCALF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HCNNJPHOKDK_CTOR_OFFSET UNITYSDK_OFFSET(0x16B6D530)
-#define HCNNJPHOKDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B6D560)
+#define HCNNJPHOKDK_CTOR_OFFSET UNITYSDK_OFFSET(0x176D8900)
+#define HCNNJPHOKDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176D8930)
 
-inline static constexpr unsigned int HCNNJPHOKDK_TypeDefinitionIndex = 59867;
+inline static constexpr unsigned int HCNNJPHOKDK_TypeDefinitionIndex = 61001;
 
 	class HCNNJPHOKDK
 	{

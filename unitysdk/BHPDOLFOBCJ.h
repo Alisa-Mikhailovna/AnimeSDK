@@ -4,11 +4,11 @@
 class MDJOFODHIMD;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BHPDOLFOBCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE25F70)
-#define BHPDOLFOBCJ_GET_STEPS_OFFSET UNITYSDK_OFFSET(0xBE25F50)
-#define BHPDOLFOBCJ_SET_STEPS_OFFSET UNITYSDK_OFFSET(0xBE25F60)
+#define BHPDOLFOBCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC53CDC0)
+#define BHPDOLFOBCJ_GET_STEPS_OFFSET UNITYSDK_OFFSET(0xC53CDA0)
+#define BHPDOLFOBCJ_SET_STEPS_OFFSET UNITYSDK_OFFSET(0xC53CDB0)
 
-inline static constexpr unsigned int BHPDOLFOBCJ_TypeDefinitionIndex = 74481;
+inline static constexpr unsigned int BHPDOLFOBCJ_TypeDefinitionIndex = 75692;
 
 	class BHPDOLFOBCJ : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FourRotateVoxelEntityStateConfig; }
 
-#define HMBIHENJNMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB18E0)
+#define HMBIHENJNMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23CF0)
 
-inline static constexpr unsigned int HMBIHENJNMJ_TypeDefinitionIndex = 44211;
+inline static constexpr unsigned int HMBIHENJNMJ_TypeDefinitionIndex = 44869;
 
 	class HMBIHENJNMJ : public ::System::Object
 	{

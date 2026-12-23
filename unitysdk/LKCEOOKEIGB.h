@@ -6,28 +6,28 @@ namespace System { class Action; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Transform; }
 
-#define LKCEOOKEIGB_CTOR_OFFSET UNITYSDK_OFFSET(0xBFC6DE0)
-#define LKCEOOKEIGB_GET_FINISH_OFFSET UNITYSDK_OFFSET(0xBFC6DC0)
-#define LKCEOOKEIGB_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBFC6A40)
-#define LKCEOOKEIGB_SET_FINISH_OFFSET UNITYSDK_OFFSET(0xBFC6DD0)
+#define LKCEOOKEIGB_CTOR_OFFSET UNITYSDK_OFFSET(0xC729DF0)
+#define LKCEOOKEIGB_GET_FINISH_OFFSET UNITYSDK_OFFSET(0xC729DD0)
+#define LKCEOOKEIGB_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC729A50)
+#define LKCEOOKEIGB_SET_FINISH_OFFSET UNITYSDK_OFFSET(0xC729DE0)
 
-inline static constexpr unsigned int LKCEOOKEIGB_TypeDefinitionIndex = 81262;
+inline static constexpr unsigned int LKCEOOKEIGB_TypeDefinitionIndex = 83167;
 
 	class LKCEOOKEIGB : public ::System::Object
 	{
 	public:
-		::System::Action* DPANHIICMLD; // 0x10
-		::RPG::Client::Prop::DeployPuzzleBoard* GAIENNLBCMM; // 0x18
-		::UnityEngine::AnimationCurve* LOHJNDDJAJE; // 0x20
-		::UnityEngine::Transform* MCLLALGABAB; // 0x28
-		::UnityEngine::AnimationCurve* EDPIEOEAIMF; // 0x30
-		::System::Single PMHMEGEJDGP; // 0x38
-		::System::Boolean _Finish_k__BackingField; // 0x3C
-		::System::Boolean GEMLHAGDHKA; // 0x3D
-		::System::Boolean EKOBCMPNOCP; // 0x3E
+		::UnityEngine::Transform* MCLLALGABAB; // 0x10
+		::UnityEngine::AnimationCurve* LOHJNDDJAJE; // 0x18
+		::UnityEngine::AnimationCurve* EDPIEOEAIMF; // 0x20
+		::System::Action* DPANHIICMLD; // 0x28
+		::RPG::Client::Prop::DeployPuzzleBoard* GAIENNLBCMM; // 0x30
+		::System::Single IEHPFADHJFD; // 0x38
+		::System::UInt32 AMGLFFNJGFN; // 0x3C
+		::System::Boolean GEMLHAGDHKA; // 0x40
+		::System::Boolean EKOBCMPNOCP; // 0x41
+		::System::Boolean _Finish_k__BackingField; // 0x42
 		::System::Byte _padding0[0x1];
-		::System::Single IEHPFADHJFD; // 0x40
-		::System::UInt32 AMGLFFNJGFN; // 0x44
+		::System::Single PMHMEGEJDGP; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LKCEOOKEIGB_CTOR_OFFSET))(this);

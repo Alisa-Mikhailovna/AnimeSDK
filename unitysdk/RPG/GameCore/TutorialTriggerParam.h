@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TutorialTriggerParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TUTORIALTRIGGERPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE816A0)
-#define RPG_GAMECORE_TUTORIALTRIGGERPARAM_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE81590)
+#define RPG_GAMECORE_TUTORIALTRIGGERPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2B620)
+#define RPG_GAMECORE_TUTORIALTRIGGERPARAM_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD2B510)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialTriggerParam_TypeDefinitionIndex = 15535;
+	inline static constexpr unsigned int TutorialTriggerParam_TypeDefinitionIndex = 15905;
 
 	class TutorialTriggerParam : public ::System::Object
 	{

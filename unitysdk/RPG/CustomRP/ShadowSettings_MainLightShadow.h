@@ -4,7 +4,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ShadowSettings_MainLightShadow_TypeDefinitionIndex = 38500;
+	inline static constexpr unsigned int ShadowSettings_MainLightShadow_TypeDefinitionIndex = 39160;
 
 	struct alignas(8) ShadowSettings_MainLightShadow
 	{

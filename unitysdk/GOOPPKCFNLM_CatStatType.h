@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GOOPPKCFNLM_CatStatType_TypeDefinitionIndex = 38256;
+inline static constexpr unsigned int GOOPPKCFNLM_CatStatType_TypeDefinitionIndex = 38916;
 
 	enum class GOOPPKCFNLM_CatStatType : ::System::Int32
 	{

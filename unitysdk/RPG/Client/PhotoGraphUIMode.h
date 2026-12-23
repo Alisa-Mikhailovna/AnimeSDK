@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphUIMode_TypeDefinitionIndex = 62303;
+	inline static constexpr unsigned int PhotoGraphUIMode_TypeDefinitionIndex = 63464;
 
 	enum class PhotoGraphUIMode : ::System::Int32
 	{

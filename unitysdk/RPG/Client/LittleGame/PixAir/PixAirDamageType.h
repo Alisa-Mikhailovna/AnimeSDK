@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::PixAir
 {
-	inline static constexpr unsigned int PixAirDamageType_TypeDefinitionIndex = 79640;
+	inline static constexpr unsigned int PixAirDamageType_TypeDefinitionIndex = 81221;
 
 	enum class PixAirDamageType : ::System::Int32
 	{

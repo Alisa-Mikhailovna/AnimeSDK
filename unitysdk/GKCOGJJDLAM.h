@@ -3,10 +3,10 @@
 class AIGHNCCAJPL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GKCOGJJDLAM_CTOR_OFFSET UNITYSDK_OFFSET(0x169CE520)
-#define GKCOGJJDLAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169CE550)
+#define GKCOGJJDLAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1752DB60)
+#define GKCOGJJDLAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1752DB90)
 
-inline static constexpr unsigned int GKCOGJJDLAM_TypeDefinitionIndex = 55960;
+inline static constexpr unsigned int GKCOGJJDLAM_TypeDefinitionIndex = 57089;
 
 	class GKCOGJJDLAM
 	{

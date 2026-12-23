@@ -9,11 +9,11 @@ class MDIMPDIOOIE;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define HBBPCHLNLBD_FCGIIIPNJAH_OFFSET UNITYSDK_OFFSET(0x1D60B220)
-#define HBBPCHLNLBD_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0x1D60B380)
-#define HBBPCHLNLBD_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x1D60A1E0)
+#define HBBPCHLNLBD_FCGIIIPNJAH_OFFSET UNITYSDK_OFFSET(0x1E44E210)
+#define HBBPCHLNLBD_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0x1E44E370)
+#define HBBPCHLNLBD_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x1E44D1D0)
 
-inline static constexpr unsigned int HBBPCHLNLBD_TypeDefinitionIndex = 42515;
+inline static constexpr unsigned int HBBPCHLNLBD_TypeDefinitionIndex = 43160;
 
 	class HBBPCHLNLBD : public ::System::Object
 	{

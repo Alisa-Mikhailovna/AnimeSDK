@@ -3,10 +3,10 @@
 class GPGGGPJOGID;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKCEDBLEKGB_CTOR_OFFSET UNITYSDK_OFFSET(0xCBDBE50)
-#define PKCEDBLEKGB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBDBE80)
+#define PKCEDBLEKGB_CTOR_OFFSET UNITYSDK_OFFSET(0xD3F9ED0)
+#define PKCEDBLEKGB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD3F9F00)
 
-inline static constexpr unsigned int PKCEDBLEKGB_TypeDefinitionIndex = 55036;
+inline static constexpr unsigned int PKCEDBLEKGB_TypeDefinitionIndex = 56165;
 
 	class PKCEDBLEKGB
 	{

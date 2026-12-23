@@ -5,20 +5,20 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class RogueDLCADVRoomHideDestruct; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FJONEGHJKPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1674EDC0)
-#define FJONEGHJKPK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1674EDD0)
-#define FJONEGHJKPK_FHEPIDNFOEF_OFFSET UNITYSDK_OFFSET(0x1674F090)
-#define FJONEGHJKPK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1674EE70)
-#define FJONEGHJKPK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1674F1E0)
-#define FJONEGHJKPK_TICK_OFFSET UNITYSDK_OFFSET(0x1674EE10)
+#define FJONEGHJKPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1723CE80)
+#define FJONEGHJKPK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1723CE90)
+#define FJONEGHJKPK_FHEPIDNFOEF_OFFSET UNITYSDK_OFFSET(0x1723D140)
+#define FJONEGHJKPK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1723CF30)
+#define FJONEGHJKPK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1723D290)
+#define FJONEGHJKPK_TICK_OFFSET UNITYSDK_OFFSET(0x1723CED0)
 
-inline static constexpr unsigned int FJONEGHJKPK_TypeDefinitionIndex = 59717;
+inline static constexpr unsigned int FJONEGHJKPK_TypeDefinitionIndex = 60851;
 
 	class FJONEGHJKPK : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::RogueDLCADVRoomHideDestruct* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::RogueDLCADVRoomHideDestruct* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RogueDLCADVRoomHideDestruct* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RogueDLCADVRoomHideDestruct*))((::PBYTE)hIl2Cpp + FJONEGHJKPK_CTOR_OFFSET))(this, a1, a2);

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int IEndDragHandler_TypeDefinitionIndex = 6930;
+	inline static constexpr unsigned int IEndDragHandler_TypeDefinitionIndex = 6943;
 
 	class IEndDragHandler
 	{

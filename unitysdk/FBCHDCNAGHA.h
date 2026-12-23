@@ -3,10 +3,10 @@
 namespace RPG::Client { class ST_Parkour_ByCompareRank; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FBCHDCNAGHA_CTOR_OFFSET UNITYSDK_OFFSET(0x165AC110)
-#define FBCHDCNAGHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165AC140)
+#define FBCHDCNAGHA_CTOR_OFFSET UNITYSDK_OFFSET(0x170C9290)
+#define FBCHDCNAGHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170C92C0)
 
-inline static constexpr unsigned int FBCHDCNAGHA_TypeDefinitionIndex = 53238;
+inline static constexpr unsigned int FBCHDCNAGHA_TypeDefinitionIndex = 54351;
 
 	class FBCHDCNAGHA
 	{

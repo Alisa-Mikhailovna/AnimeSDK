@@ -6,19 +6,19 @@ class FNPGGLMFPCN;
 namespace RPG::GameCore { class ComicDessertComplexityRestriction; }
 namespace System { class String; }
 
-#define FNPGGLMFPCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFEBFA0)
-#define FNPGGLMFPCN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DFEBFB0)
-#define FNPGGLMFPCN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFEBF70)
+#define FNPGGLMFPCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE6B290)
+#define FNPGGLMFPCN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE6B2A0)
+#define FNPGGLMFPCN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE6B260)
 
-inline static constexpr unsigned int FNPGGLMFPCN_TypeDefinitionIndex = 21896;
+inline static constexpr unsigned int FNPGGLMFPCN_TypeDefinitionIndex = 22543;
 
 	class FNPGGLMFPCN : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* DBNGDDIKHKO; // 0x18
-		::Il2CppArray<::RPG::GameCore::ComicDessertComplexityRestriction*>* MGDIFJEGDNG; // 0x20
-		::Il2CppArray<::System::String*>* KHJJIMHGMMM; // 0x28
-		::System::String* ABJMPKMHCBD; // 0x30
+		::Il2CppArray<::System::String*>* KHJJIMHGMMM; // 0x18
+		::System::String* ABJMPKMHCBD; // 0x20
+		::Il2CppArray<::System::UInt32>* DBNGDDIKHKO; // 0x28
+		::Il2CppArray<::RPG::GameCore::ComicDessertComplexityRestriction*>* MGDIFJEGDNG; // 0x30
 		::System::UInt32 CNBNIFAFMFD; // 0x38
 		::System::Void _ctor()
 		{

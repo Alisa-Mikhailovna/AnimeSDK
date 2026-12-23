@@ -5,11 +5,11 @@
 #include "unitysdk/RPG/Client/LittleGameSandboxCompletionResult.h"
 #include "unitysdk/System/Nullable_1.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/OAOJJOCIOOA_IBLPPDONBKE.h"
+#include "unitysdk/OAOJJOCIOOA_OHLLPMIBLAF.h"
 class DDNEPPOHKJN;
 class JDCHCLENBJE;
 class LJFHKAJPFNE;
-class OAOJJOCIOOA_CHHFPGOEEBA;
+class OAOJJOCIOOA_IONKPBFABEO;
 namespace RPG::Client { class LoadingManager; }
 namespace RPG::Client { class Stage; }
 namespace RPG::GameCore { class TemporarySubStageConfig; }
@@ -22,66 +22,65 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OAOJJOCIOOA_AAKCPEIHKGN_OFFSET UNITYSDK_OFFSET(0xC631E20)
-#define OAOJJOCIOOA_AJNGDGINNKC_OFFSET UNITYSDK_OFFSET(0xC631710)
-#define OAOJJOCIOOA_AOJBKILFLOK_OFFSET UNITYSDK_OFFSET(0xC632000)
-#define OAOJJOCIOOA_BEMFJABBJLA_OFFSET UNITYSDK_OFFSET(0xC631A50)
-#define OAOJJOCIOOA_BFAKBIFCEGC_OFFSET UNITYSDK_OFFSET(0xC631910)
-#define OAOJJOCIOOA_CKGOOONKIDK_OFFSET UNITYSDK_OFFSET(0xC631B60)
-#define OAOJJOCIOOA_CNFLEMDGKAB_OFFSET UNITYSDK_OFFSET(0xC62F500)
-#define OAOJJOCIOOA_COEBFGLMFHC_OFFSET UNITYSDK_OFFSET(0xC630B50)
-#define OAOJJOCIOOA_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC62E3F0)
-#define OAOJJOCIOOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC62E2E0)
-#define OAOJJOCIOOA_DAAGNOOLKGD_OFFSET UNITYSDK_OFFSET(0xC62EA90)
-#define OAOJJOCIOOA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC630050)
-#define OAOJJOCIOOA_EJFOEFEPDNE_OFFSET UNITYSDK_OFFSET(0xC630160)
-#define OAOJJOCIOOA_GICJEEDFOEO_OFFSET UNITYSDK_OFFSET(0xC62F290)
-#define OAOJJOCIOOA_GPLLONMEDAC_OFFSET UNITYSDK_OFFSET(0xC631320)
-#define OAOJJOCIOOA_HACNCDKHBAP_OFFSET UNITYSDK_OFFSET(0xC630CC0)
-#define OAOJJOCIOOA_IBCMLLAAGHF_OFFSET UNITYSDK_OFFSET(0xC62FDC0)
-#define OAOJJOCIOOA_IGHMCLKFFAF_OFFSET UNITYSDK_OFFSET(0xC62E690)
-#define OAOJJOCIOOA_IHBNOJDCHKA_OFFSET UNITYSDK_OFFSET(0xC6310D0)
-#define OAOJJOCIOOA_KJFBDKIHEME_OFFSET UNITYSDK_OFFSET(0xC631EB0)
-#define OAOJJOCIOOA_KLCNFEEDEND_OFFSET UNITYSDK_OFFSET(0xC6307C0)
-#define OAOJJOCIOOA_LBFJAIOHBFH_OFFSET UNITYSDK_OFFSET(0xC62F470)
-#define OAOJJOCIOOA_LILGBFJHDMI_OFFSET UNITYSDK_OFFSET(0xC62F0B0)
-#define OAOJJOCIOOA_LOKIHBFHPJO_OFFSET UNITYSDK_OFFSET(0xC6315C0)
-#define OAOJJOCIOOA_LPIODNAIAGG_OFFSET UNITYSDK_OFFSET(0xC62E9E0)
-#define OAOJJOCIOOA_MNABDOILNPF_OFFSET UNITYSDK_OFFSET(0xC62F620)
-#define OAOJJOCIOOA_OMAFCCNJANC_OFFSET UNITYSDK_OFFSET(0xC631C50)
-#define OAOJJOCIOOA_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC62FD60)
-#define OAOJJOCIOOA_PIJPIHOOFBA_OFFSET UNITYSDK_OFFSET(0xC630FA0)
-#define OAOJJOCIOOA_PJCPNHOGLDH_OFFSET UNITYSDK_OFFSET(0xC630D90)
-#define OAOJJOCIOOA_PLCOGBDKJGD_OFFSET UNITYSDK_OFFSET(0xC630BB0)
-#define OAOJJOCIOOA_PLKDFHBKINB_OFFSET UNITYSDK_OFFSET(0xC62F920)
-#define OAOJJOCIOOA_POKGAEBCLMA_OFFSET UNITYSDK_OFFSET(0xC62FC90)
+#define OAOJJOCIOOA_AAKCPEIHKGN_OFFSET UNITYSDK_OFFSET(0xCDF7E40)
+#define OAOJJOCIOOA_AJNGDGINNKC_OFFSET UNITYSDK_OFFSET(0xCDF7730)
+#define OAOJJOCIOOA_AOJBKILFLOK_OFFSET UNITYSDK_OFFSET(0xCDF8020)
+#define OAOJJOCIOOA_BEMFJABBJLA_OFFSET UNITYSDK_OFFSET(0xCDF7A70)
+#define OAOJJOCIOOA_BFAKBIFCEGC_OFFSET UNITYSDK_OFFSET(0xCDF7930)
+#define OAOJJOCIOOA_CKGOOONKIDK_OFFSET UNITYSDK_OFFSET(0xCDF7B80)
+#define OAOJJOCIOOA_CNFLEMDGKAB_OFFSET UNITYSDK_OFFSET(0xCDF5740)
+#define OAOJJOCIOOA_COEBFGLMFHC_OFFSET UNITYSDK_OFFSET(0xCDF6B60)
+#define OAOJJOCIOOA_CTOR_1_OFFSET UNITYSDK_OFFSET(0xCDF4F80)
+#define OAOJJOCIOOA_CTOR_OFFSET UNITYSDK_OFFSET(0xCDCA3C0)
+#define OAOJJOCIOOA_DAAGNOOLKGD_OFFSET UNITYSDK_OFFSET(0xCDD4660)
+#define OAOJJOCIOOA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCDCECE0)
+#define OAOJJOCIOOA_EJFOEFEPDNE_OFFSET UNITYSDK_OFFSET(0xCDF6170)
+#define OAOJJOCIOOA_GICJEEDFOEO_OFFSET UNITYSDK_OFFSET(0xCDF54D0)
+#define OAOJJOCIOOA_GPLLONMEDAC_OFFSET UNITYSDK_OFFSET(0xCDF7340)
+#define OAOJJOCIOOA_HACNCDKHBAP_OFFSET UNITYSDK_OFFSET(0xCDF6CD0)
+#define OAOJJOCIOOA_IBCMLLAAGHF_OFFSET UNITYSDK_OFFSET(0xCDF5EE0)
+#define OAOJJOCIOOA_IGHMCLKFFAF_OFFSET UNITYSDK_OFFSET(0xCDD41C0)
+#define OAOJJOCIOOA_IHBNOJDCHKA_OFFSET UNITYSDK_OFFSET(0xCDF70F0)
+#define OAOJJOCIOOA_KJFBDKIHEME_OFFSET UNITYSDK_OFFSET(0xCDF7ED0)
+#define OAOJJOCIOOA_KLCNFEEDEND_OFFSET UNITYSDK_OFFSET(0xCDF67D0)
+#define OAOJJOCIOOA_LBFJAIOHBFH_OFFSET UNITYSDK_OFFSET(0xCDF56B0)
+#define OAOJJOCIOOA_LILGBFJHDMI_OFFSET UNITYSDK_OFFSET(0xCDF52F0)
+#define OAOJJOCIOOA_LOKIHBFHPJO_OFFSET UNITYSDK_OFFSET(0xCDF75E0)
+#define OAOJJOCIOOA_LPIODNAIAGG_OFFSET UNITYSDK_OFFSET(0xCDF5230)
+#define OAOJJOCIOOA_MNABDOILNPF_OFFSET UNITYSDK_OFFSET(0xCDF5860)
+#define OAOJJOCIOOA_OMAFCCNJANC_OFFSET UNITYSDK_OFFSET(0xCDF7C70)
+#define OAOJJOCIOOA_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xCDCCC50)
+#define OAOJJOCIOOA_PIJPIHOOFBA_OFFSET UNITYSDK_OFFSET(0xCDF6FC0)
+#define OAOJJOCIOOA_PJCPNHOGLDH_OFFSET UNITYSDK_OFFSET(0xCDF6DA0)
+#define OAOJJOCIOOA_PLCOGBDKJGD_OFFSET UNITYSDK_OFFSET(0xCDF6BC0)
+#define OAOJJOCIOOA_PLKDFHBKINB_OFFSET UNITYSDK_OFFSET(0xCDF5B60)
+#define OAOJJOCIOOA_POKGAEBCLMA_OFFSET UNITYSDK_OFFSET(0xCDCCAD0)
 
-inline static constexpr unsigned int OAOJJOCIOOA_TypeDefinitionIndex = 61925;
+inline static constexpr unsigned int OAOJJOCIOOA_TypeDefinitionIndex = 63086;
 
 	class OAOJJOCIOOA : public ::System::Object
 	{
 	public:
-		::System::String* JKIHEPAEHLE; // 0x10
+		::System::Func_1<::DDNEPPOHKJN*>* DJMNDJNBNFK; // 0x10
 		::DDNEPPOHKJN* IPGILMHFEKJ; // 0x18
-		::System::Collections::Generic::List_1<::System::String*>* IBKENMBGKGF; // 0x20
-		::System::Func_1<::System::Boolean>* HDLGDLGHDPH; // 0x28
-		::System::Func_1<::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>>* MJPDCKMFIGN; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* EAOGHMPEKPO; // 0x38
-		::System::Func_1<::DDNEPPOHKJN*>* DJMNDJNBNFK; // 0x40
-		::RPG::Client::Stage* KNAHKNMDHHH; // 0x48
-		::RPG::Client::LoadingManager* PMFMHAFBIEC; // 0x50
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::HashSet_1<::System::Int64>*>* LNLPLMIGEHP; // 0x58
-		::RPG::GameCore::TemporarySubStageConfig* CJACDMMMGDD; // 0x60
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* ENELFGAEFPC; // 0x68
+		::RPG::GameCore::TemporarySubStageConfig* CJACDMMMGDD; // 0x20
+		::System::Func_1<::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>>* MJPDCKMFIGN; // 0x28
+		::System::Collections::Generic::List_1<::System::String*>* IBKENMBGKGF; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::HashSet_1<::System::Int64>*>* LNLPLMIGEHP; // 0x38
+		::System::Func_1<::System::Boolean>* HDLGDLGHDPH; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* EAOGHMPEKPO; // 0x48
+		::RPG::Client::Stage* KNAHKNMDHHH; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* ENELFGAEFPC; // 0x58
+		::System::String* JKIHEPAEHLE; // 0x60
+		::RPG::Client::LoadingManager* PMFMHAFBIEC; // 0x68
 		::System::Int64 OACBCHCIOCG; // 0x70
-		::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult> KOJLMDDNOHM; // 0x78
-		::System::Boolean DMPIFMGEKBO; // 0x80
-		::System::Boolean GFAMGLFOMGI; // 0x81
+		::System::Int64 OLNGMMADJKB; // 0x78
+		::System::Int32 HOFOHIFAJFN; // 0x80
+		::System::Boolean DMPIFMGEKBO; // 0x84
+		::System::Boolean GFAMGLFOMGI; // 0x85
 		::System::Byte _padding0[0x2];
-		::System::Int32 HOFOHIFAJFN; // 0x84
-		::OAOJJOCIOOA_SceneResourceMode BHJDJDPLCLP; // 0x88
-		::System::Byte _padding1[0x4];
-		::System::Int64 OLNGMMADJKB; // 0x90
+		::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult> KOJLMDDNOHM; // 0x88
+		::OAOJJOCIOOA_SceneResourceMode BHJDJDPLCLP; // 0x90
 		// static const ::System::String* FPLJJOIKIMI; // 0x0
 		::System::Void _ctor()
 		{
@@ -128,19 +127,19 @@ inline static constexpr unsigned int OAOJJOCIOOA_TypeDefinitionIndex = 61925;
 			return ((::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_PJCPNHOGLDH_OFFSET))(this, a1);
 		}
 
-		::System::Void MNABDOILNPF(::OAOJJOCIOOA_CHHFPGOEEBA* a1, ::System::Int64 a2)
+		::System::Void MNABDOILNPF(::OAOJJOCIOOA_IONKPBFABEO* a1, ::System::Int64 a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_CHHFPGOEEBA*, ::System::Int64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_MNABDOILNPF_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_IONKPBFABEO*, ::System::Int64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_MNABDOILNPF_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void LILGBFJHDMI(::OAOJJOCIOOA_IBLPPDONBKE a1, ::OAOJJOCIOOA_CHHFPGOEEBA* a2, ::System::Int64 a3)
+		::System::Void LILGBFJHDMI(::OAOJJOCIOOA_OHLLPMIBLAF a1, ::OAOJJOCIOOA_IONKPBFABEO* a2, ::System::Int64 a3)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_IBLPPDONBKE, ::OAOJJOCIOOA_CHHFPGOEEBA*, ::System::Int64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_LILGBFJHDMI_OFFSET))(this, a1, a2, a3);
+			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_OHLLPMIBLAF, ::OAOJJOCIOOA_IONKPBFABEO*, ::System::Int64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_LILGBFJHDMI_OFFSET))(this, a1, a2, a3);
 		}
 
-		::System::Func_1<::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>>* GPLLONMEDAC(::OAOJJOCIOOA_LeaseKind a1, ::System::Int64 a2, ::System::String* a3, ::OAOJJOCIOOA_IBLPPDONBKE a4)
+		::System::Func_1<::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>>* GPLLONMEDAC(::OAOJJOCIOOA_LeaseKind a1, ::System::Int64 a2, ::System::String* a3, ::OAOJJOCIOOA_OHLLPMIBLAF a4)
 		{
-			return ((::System::Func_1<::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>>*(*)(::PVOID, ::OAOJJOCIOOA_LeaseKind, ::System::Int64, ::System::String*, ::OAOJJOCIOOA_IBLPPDONBKE))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_GPLLONMEDAC_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::Func_1<::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>>*(*)(::PVOID, ::OAOJJOCIOOA_LeaseKind, ::System::Int64, ::System::String*, ::OAOJJOCIOOA_OHLLPMIBLAF))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_GPLLONMEDAC_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::System::Func_1<::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>>* EJFOEFEPDNE(::System::Int64 a1)
@@ -153,9 +152,9 @@ inline static constexpr unsigned int OAOJJOCIOOA_TypeDefinitionIndex = 61925;
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Int64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_PLKDFHBKINB_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void GICJEEDFOEO(::OAOJJOCIOOA_IBLPPDONBKE a1, ::System::Int64 a2)
+		::System::Void GICJEEDFOEO(::OAOJJOCIOOA_OHLLPMIBLAF a1, ::System::Int64 a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_IBLPPDONBKE, ::System::Int64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_GICJEEDFOEO_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_OHLLPMIBLAF, ::System::Int64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_GICJEEDFOEO_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void BEMFJABBJLA()
@@ -173,14 +172,14 @@ inline static constexpr unsigned int OAOJJOCIOOA_TypeDefinitionIndex = 61925;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_PIJPIHOOFBA_OFFSET))(this);
 		}
 
-		::System::Void IHBNOJDCHKA(::OAOJJOCIOOA_CHHFPGOEEBA* a1)
+		::System::Void IHBNOJDCHKA(::OAOJJOCIOOA_IONKPBFABEO* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_CHHFPGOEEBA*))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_IHBNOJDCHKA_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_IONKPBFABEO*))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_IHBNOJDCHKA_OFFSET))(this, a1);
 		}
 
-		::System::Void AJNGDGINNKC(::OAOJJOCIOOA_CHHFPGOEEBA* a1)
+		::System::Void AJNGDGINNKC(::OAOJJOCIOOA_IONKPBFABEO* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_CHHFPGOEEBA*))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_AJNGDGINNKC_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::OAOJJOCIOOA_IONKPBFABEO*))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_AJNGDGINNKC_OFFSET))(this, a1);
 		}
 
 		::RPG::Client::Stage* CKGOOONKIDK()
@@ -193,9 +192,9 @@ inline static constexpr unsigned int OAOJJOCIOOA_TypeDefinitionIndex = 61925;
 			return ((::RPG::Client::Stage*(*)(::PVOID))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_AAKCPEIHKGN_OFFSET))(this);
 		}
 
-		static ::System::Void OMAFCCNJANC(::RPG::Client::Stage* a1, ::OAOJJOCIOOA_CHHFPGOEEBA* a2)
+		static ::System::Void OMAFCCNJANC(::RPG::Client::Stage* a1, ::OAOJJOCIOOA_IONKPBFABEO* a2)
 		{
-			return ((::System::Void(*)(::RPG::Client::Stage*, ::OAOJJOCIOOA_CHHFPGOEEBA*))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_OMAFCCNJANC_OFFSET))(a1, a2);
+			return ((::System::Void(*)(::RPG::Client::Stage*, ::OAOJJOCIOOA_IONKPBFABEO*))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_OMAFCCNJANC_OFFSET))(a1, a2);
 		}
 
 		::System::Void LBFJAIOHBFH()
@@ -218,9 +217,9 @@ inline static constexpr unsigned int OAOJJOCIOOA_TypeDefinitionIndex = 61925;
 			return ((::System::Func_1<::System::Nullable_1<::RPG::Client::LittleGameSandboxCompletionResult>>*(*)(::PVOID, ::DDNEPPOHKJN*, ::RPG::Client::Stage*, ::LJFHKAJPFNE*, ::System::UInt64))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_LOKIHBFHPJO_OFFSET))(this, a1, a2, a3, a4);
 		}
 
-		static ::JDCHCLENBJE* CNFLEMDGKAB(::OAOJJOCIOOA_CHHFPGOEEBA* a1, ::System::Exception* a2)
+		static ::JDCHCLENBJE* CNFLEMDGKAB(::OAOJJOCIOOA_IONKPBFABEO* a1, ::System::Exception* a2)
 		{
-			return ((::JDCHCLENBJE*(*)(::OAOJJOCIOOA_CHHFPGOEEBA*, ::System::Exception*))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_CNFLEMDGKAB_OFFSET))(a1, a2);
+			return ((::JDCHCLENBJE*(*)(::OAOJJOCIOOA_IONKPBFABEO*, ::System::Exception*))((::PBYTE)hIl2Cpp + OAOJJOCIOOA_CNFLEMDGKAB_OFFSET))(a1, a2);
 		}
 
 		::System::Void PLCOGBDKJGD()

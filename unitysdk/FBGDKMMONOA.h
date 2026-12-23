@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckRoleTrialNormalWaveShowDetail; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FBGDKMMONOA_CTOR_OFFSET UNITYSDK_OFFSET(0x165B3C90)
-#define FBGDKMMONOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165B3CC0)
+#define FBGDKMMONOA_CTOR_OFFSET UNITYSDK_OFFSET(0x170D0EB0)
+#define FBGDKMMONOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170D0EE0)
 
-inline static constexpr unsigned int FBGDKMMONOA_TypeDefinitionIndex = 55673;
+inline static constexpr unsigned int FBGDKMMONOA_TypeDefinitionIndex = 56802;
 
 	class FBGDKMMONOA
 	{

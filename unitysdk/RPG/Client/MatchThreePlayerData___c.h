@@ -5,25 +5,25 @@ namespace RPG::Client { class MatchThreeBirdData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MATCHTHREEPLAYERDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDFFC690)
-#define RPG_CLIENT_MATCHTHREEPLAYERDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDFFC6D0)
-#define RPG_CLIENT_MATCHTHREEPLAYERDATA___C__GETALLBIRD_B__4_0_OFFSET UNITYSDK_OFFSET(0xDFFC6E0)
+#define RPG_CLIENT_MATCHTHREEPLAYERDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9BDFA0)
+#define RPG_CLIENT_MATCHTHREEPLAYERDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9BDFE0)
+#define RPG_CLIENT_MATCHTHREEPLAYERDATA___C__GETALLBIRD_B__4_0_OFFSET UNITYSDK_OFFSET(0xE9BDFF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreePlayerData___c_TypeDefinitionIndex = 67909;
+	inline static constexpr unsigned int MatchThreePlayerData___c_TypeDefinitionIndex = 69101;
 
 	class MatchThreePlayerData___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::MatchThreeBirdData*, ::System::Boolean>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::RPG::Client::MatchThreeBirdData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5B130);
+			return (::System::Func_2<::RPG::Client::MatchThreeBirdData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x57210);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5B138);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x57218);
 		}
 
 		static ::System::Void _cctor()

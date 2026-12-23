@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ResetHeadLookAt; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ABMHJIBELFF_CTOR_OFFSET UNITYSDK_OFFSET(0xB76C650)
-#define ABMHJIBELFF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB76C680)
+#define ABMHJIBELFF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB7CB0)
+#define ABMHJIBELFF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAB7CE0)
 
-inline static constexpr unsigned int ABMHJIBELFF_TypeDefinitionIndex = 57087;
+inline static constexpr unsigned int ABMHJIBELFF_TypeDefinitionIndex = 58217;
 
 	class ABMHJIBELFF
 	{

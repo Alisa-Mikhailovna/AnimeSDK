@@ -4,21 +4,21 @@
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 namespace System { class String; }
 
-#define KPHEEJFKGID_CTOR_OFFSET UNITYSDK_OFFSET(0xBE11AE0)
-#define KPHEEJFKGID_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xBE11920)
-#define KPHEEJFKGID_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xBE119E0)
-#define KPHEEJFKGID_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xBE11660)
-#define KPHEEJFKGID_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xBE11670)
+#define KPHEEJFKGID_CTOR_OFFSET UNITYSDK_OFFSET(0xC57D3C0)
+#define KPHEEJFKGID_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC57D200)
+#define KPHEEJFKGID_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC57D2C0)
+#define KPHEEJFKGID_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC57CF40)
+#define KPHEEJFKGID_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xC57CF50)
 
-inline static constexpr unsigned int KPHEEJFKGID_TypeDefinitionIndex = 57329;
+inline static constexpr unsigned int KPHEEJFKGID_TypeDefinitionIndex = 58459;
 
 	class KPHEEJFKGID : public ::DBGDNLLDPFI
 	{
 	public:
-		::System::String* PMGPFPNHJAA; // 0x10
-		::System::String* KBKOGLCAEKG; // 0x18
-		::System::String* BHLPBOBCJFK; // 0x20
-		::System::String* DINBCKPJJEL; // 0x28
+		::System::String* KBKOGLCAEKG; // 0x10
+		::System::String* PMGPFPNHJAA; // 0x18
+		::System::String* DINBCKPJJEL; // 0x20
+		::System::String* BHLPBOBCJFK; // 0x28
 		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x30
 		::System::Void _ctor()
 		{

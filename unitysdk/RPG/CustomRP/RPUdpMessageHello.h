@@ -5,21 +5,21 @@ namespace System { class String; }
 namespace System::IO { class BinaryReader; }
 namespace System::IO { class BinaryWriter; }
 
-#define RPG_CUSTOMRP_RPUDPMESSAGEHELLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE0CCC0)
-#define RPG_CUSTOMRP_RPUDPMESSAGEHELLO_GETMESSAGETYPE_OFFSET UNITYSDK_OFFSET(0x1DE0CC80)
-#define RPG_CUSTOMRP_RPUDPMESSAGEHELLO_READ_OFFSET UNITYSDK_OFFSET(0x1DE0CA90)
-#define RPG_CUSTOMRP_RPUDPMESSAGEHELLO_WRITE_OFFSET UNITYSDK_OFFSET(0x1DE0C870)
+#define RPG_CUSTOMRP_RPUDPMESSAGEHELLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC74830)
+#define RPG_CUSTOMRP_RPUDPMESSAGEHELLO_GETMESSAGETYPE_OFFSET UNITYSDK_OFFSET(0x1EC747F0)
+#define RPG_CUSTOMRP_RPUDPMESSAGEHELLO_READ_OFFSET UNITYSDK_OFFSET(0x1EC74600)
+#define RPG_CUSTOMRP_RPUDPMESSAGEHELLO_WRITE_OFFSET UNITYSDK_OFFSET(0x1EC743E0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPUdpMessageHello_TypeDefinitionIndex = 38846;
+	inline static constexpr unsigned int RPUdpMessageHello_TypeDefinitionIndex = 39505;
 
 	class RPUdpMessageHello : public ::System::Object
 	{
 	public:
-		::System::String* deviceName; // 0x10
-		::System::String* deviceType; // 0x18
-		::System::String* devicePlatform; // 0x20
+		::System::String* devicePlatform; // 0x10
+		::System::String* deviceName; // 0x18
+		::System::String* deviceType; // 0x20
 		::System::Int32 serverPort; // 0x28
 		::System::Void _ctor()
 		{

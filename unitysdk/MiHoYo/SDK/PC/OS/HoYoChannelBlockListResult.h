@@ -5,13 +5,13 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelBlockListResult; }
 namespace MiHoYo::SDK::PC::OS { class XboxBlockListExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0A8C40)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1D0A8C00)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0A8BF0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEF0220)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1DEF01E0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELBLOCKLISTRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEF01D0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelBlockListResult_TypeDefinitionIndex = 8632;
+	inline static constexpr unsigned int HoYoChannelBlockListResult_TypeDefinitionIndex = 8705;
 
 	class HoYoChannelBlockListResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

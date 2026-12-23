@@ -5,20 +5,20 @@ namespace RPG::GameCore { class PropEscalatorSetup; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define BIDKHENFCKA_CTOR_OFFSET UNITYSDK_OFFSET(0xBE37530)
-#define BIDKHENFCKA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE37540)
-#define BIDKHENFCKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE375E0)
-#define BIDKHENFCKA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE37590)
-#define BIDKHENFCKA_TICK_OFFSET UNITYSDK_OFFSET(0xBE37B50)
+#define BIDKHENFCKA_CTOR_OFFSET UNITYSDK_OFFSET(0xC54E5B0)
+#define BIDKHENFCKA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC54E5C0)
+#define BIDKHENFCKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC54E660)
+#define BIDKHENFCKA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC54E610)
+#define BIDKHENFCKA_TICK_OFFSET UNITYSDK_OFFSET(0xC54EC00)
 
-inline static constexpr unsigned int BIDKHENFCKA_TypeDefinitionIndex = 59578;
+inline static constexpr unsigned int BIDKHENFCKA_TypeDefinitionIndex = 60712;
 
 	class BIDKHENFCKA : public ::GELIALJDFBL
 	{
 	public:
 		::System::String* IJMGEMMNNPI; // 0x18
-		::RPG::GameCore::PropEscalatorSetup* OFKGLJOAMLD; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::PropEscalatorSetup* OFKGLJOAMLD; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropEscalatorSetup* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PropEscalatorSetup*))((::PBYTE)hIl2Cpp + BIDKHENFCKA_CTOR_OFFSET))(this, a1, a2);

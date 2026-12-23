@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Experimental/Rendering/GraphicsFormat.h"
 
-#define RPG_CUSTOMRP_CRPGRAPHICSSETTINGSDATA_RPDEBUGSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAA4D0)
+#define RPG_CUSTOMRP_CRPGRAPHICSSETTINGSDATA_RPDEBUGSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC10C70)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPGraphicsSettingsData_RPDebugSettings_TypeDefinitionIndex = 38592;
+	inline static constexpr unsigned int CRPGraphicsSettingsData_RPDebugSettings_TypeDefinitionIndex = 39252;
 
 	class CRPGraphicsSettingsData_RPDebugSettings : public ::System::Object
 	{

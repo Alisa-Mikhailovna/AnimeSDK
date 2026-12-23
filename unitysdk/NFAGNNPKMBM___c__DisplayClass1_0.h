@@ -4,16 +4,16 @@
 class BICOIIAPJKC;
 namespace System { class Object; }
 
-#define NFAGNNPKMBM___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC451B80)
-#define NFAGNNPKMBM___C__DISPLAYCLASS1_0__CLOSECOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xC451BC0)
+#define NFAGNNPKMBM___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCBF4B10)
+#define NFAGNNPKMBM___C__DISPLAYCLASS1_0__CLOSECOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xCBF4BA0)
 
-inline static constexpr unsigned int NFAGNNPKMBM___c__DisplayClass1_0_TypeDefinitionIndex = 83294;
+inline static constexpr unsigned int NFAGNNPKMBM___c__DisplayClass1_0_TypeDefinitionIndex = 85221;
 
 	class NFAGNNPKMBM___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::System::Object* viewModel; // 0x10
-		::BICOIIAPJKC* windowService; // 0x18
+		::BICOIIAPJKC* windowService; // 0x10
+		::System::Object* viewModel; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NFAGNNPKMBM___C__DISPLAYCLASS1_0_CTOR_OFFSET))(this);

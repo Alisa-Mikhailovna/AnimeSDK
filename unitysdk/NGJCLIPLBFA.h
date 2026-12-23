@@ -4,9 +4,9 @@
 #include "unitysdk/LNNEBLLJHPC.h"
 namespace RPG::GameCore { class IAvatarServantRowWrap; }
 
-#define NGJCLIPLBFA_KMAKLLEGBHI_OFFSET UNITYSDK_OFFSET(0xC4856F0)
+#define NGJCLIPLBFA_KMAKLLEGBHI_OFFSET UNITYSDK_OFFSET(0xCC2E5A0)
 
-inline static constexpr unsigned int NGJCLIPLBFA_TypeDefinitionIndex = 64078;
+inline static constexpr unsigned int NGJCLIPLBFA_TypeDefinitionIndex = 65256;
 
 	class NGJCLIPLBFA : public ::System::Object
 	{

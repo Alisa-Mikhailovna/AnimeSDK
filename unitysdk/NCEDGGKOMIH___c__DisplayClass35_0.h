@@ -4,10 +4,10 @@
 namespace RPGTools { class TimelineData; }
 namespace System { class String; }
 
-#define NCEDGGKOMIH___C__DISPLAYCLASS35_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC38FF70)
-#define NCEDGGKOMIH___C__DISPLAYCLASS35_0___GETTIMELINEPATH_B__0_OFFSET UNITYSDK_OFFSET(0xC38FFA0)
+#define NCEDGGKOMIH___C__DISPLAYCLASS35_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB797B0)
+#define NCEDGGKOMIH___C__DISPLAYCLASS35_0___GETTIMELINEPATH_B__0_OFFSET UNITYSDK_OFFSET(0xCB797E0)
 
-inline static constexpr unsigned int NCEDGGKOMIH___c__DisplayClass35_0_TypeDefinitionIndex = 49536;
+inline static constexpr unsigned int NCEDGGKOMIH___c__DisplayClass35_0_TypeDefinitionIndex = 50397;
 
 	class NCEDGGKOMIH___c__DisplayClass35_0 : public ::System::Object
 	{

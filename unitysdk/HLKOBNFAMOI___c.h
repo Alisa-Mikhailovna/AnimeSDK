@@ -8,41 +8,41 @@ class OLLEOCLINLN;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define HLKOBNFAMOI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16CBF1B0)
-#define HLKOBNFAMOI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16CBF1F0)
-#define HLKOBNFAMOI___C__EQUIPLIGHTCONE_B__2_0_OFFSET UNITYSDK_OFFSET(0x16CBF200)
-#define HLKOBNFAMOI___C__EQUIPRELICS_B__4_0_OFFSET UNITYSDK_OFFSET(0x16CBF220)
-#define HLKOBNFAMOI___C__TAKEOFFLIGHTCONE_B__3_0_OFFSET UNITYSDK_OFFSET(0x16CBF210)
-#define HLKOBNFAMOI___C__TAKEOFFRELICS_B__5_0_OFFSET UNITYSDK_OFFSET(0x16CBF230)
+#define HLKOBNFAMOI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1783C6A0)
+#define HLKOBNFAMOI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1783C6E0)
+#define HLKOBNFAMOI___C__EQUIPLIGHTCONE_B__2_0_OFFSET UNITYSDK_OFFSET(0x1783C6F0)
+#define HLKOBNFAMOI___C__EQUIPRELICS_B__4_0_OFFSET UNITYSDK_OFFSET(0x1783C710)
+#define HLKOBNFAMOI___C__TAKEOFFLIGHTCONE_B__3_0_OFFSET UNITYSDK_OFFSET(0x1783C700)
+#define HLKOBNFAMOI___C__TAKEOFFRELICS_B__5_0_OFFSET UNITYSDK_OFFSET(0x1783C720)
 
-inline static constexpr unsigned int HLKOBNFAMOI___c_TypeDefinitionIndex = 64201;
+inline static constexpr unsigned int HLKOBNFAMOI___c_TypeDefinitionIndex = 65379;
 
 	class HLKOBNFAMOI___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::OLLEOCLINLN*>** StaticGet___9__4_0()
+		static ::System::Action_1<::EEANCDFECGN*>** StaticGet___9__5_0()
 		{
-			return (::System::Action_1<::OLLEOCLINLN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x16EE0);
+			return (::System::Action_1<::EEANCDFECGN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78880);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Action_1<::OLLEOCLINLN*>** StaticGet___9__4_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x16EE8);
+			return (::System::Action_1<::OLLEOCLINLN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78888);
 		}
 
 		static ::System::Action_1<::DEIKCHNBAGL*>** StaticGet___9__2_0()
 		{
-			return (::System::Action_1<::DEIKCHNBAGL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x16EF0);
+			return (::System::Action_1<::DEIKCHNBAGL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78890);
 		}
 
 		static ::System::Action_1<::KEALONANBJO*>** StaticGet___9__3_0()
 		{
-			return (::System::Action_1<::KEALONANBJO*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x16EF8);
+			return (::System::Action_1<::KEALONANBJO*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78898);
 		}
 
-		static ::System::Action_1<::EEANCDFECGN*>** StaticGet___9__5_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Action_1<::EEANCDFECGN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x16F00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x788A0);
 		}
 
 		static ::System::Void _cctor()

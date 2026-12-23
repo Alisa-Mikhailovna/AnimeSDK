@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/EvolveGearType.h"
 #include "unitysdk/System/Object.h"
 
-#define ALBDKAIFIOI_FNKNLPMABLH_OFFSET UNITYSDK_OFFSET(0x163CA170)
+#define ALBDKAIFIOI_FNKNLPMABLH_OFFSET UNITYSDK_OFFSET(0x16D3FF20)
 
-inline static constexpr unsigned int ALBDKAIFIOI_TypeDefinitionIndex = 57296;
+inline static constexpr unsigned int ALBDKAIFIOI_TypeDefinitionIndex = 58426;
 
 	class ALBDKAIFIOI : public ::System::Object
 	{

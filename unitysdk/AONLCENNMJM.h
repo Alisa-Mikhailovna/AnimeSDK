@@ -9,10 +9,10 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::GameCore { class ConditionParam; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define AONLCENNMJM_CTOR_OFFSET UNITYSDK_OFFSET(0x169EB750)
-#define AONLCENNMJM_MBEGPPKOMIH_OFFSET UNITYSDK_OFFSET(0x169EB760)
+#define AONLCENNMJM_CTOR_OFFSET UNITYSDK_OFFSET(0x173AB600)
+#define AONLCENNMJM_MBEGPPKOMIH_OFFSET UNITYSDK_OFFSET(0x173AB610)
 
-inline static constexpr unsigned int AONLCENNMJM_TypeDefinitionIndex = 53022;
+inline static constexpr unsigned int AONLCENNMJM_TypeDefinitionIndex = 54134;
 
 	class AONLCENNMJM : public ::PICFNOPIMNB
 	{

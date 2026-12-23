@@ -8,13 +8,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class GroupEntityInfo; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_DESTROYPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E810380)
-#define RPG_GAMECORE_DESTROYPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8103B0)
-#define RPG_GAMECORE_DESTROYPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E810330)
+#define RPG_GAMECORE_DESTROYPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D0020)
+#define RPG_GAMECORE_DESTROYPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6D0050)
+#define RPG_GAMECORE_DESTROYPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6CFFD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DestroyProp_TypeDefinitionIndex = 22340;
+	inline static constexpr unsigned int DestroyProp_TypeDefinitionIndex = 22987;
 
 	class DestroyProp : public ::RPG::GameCore::TaskConfig
 	{

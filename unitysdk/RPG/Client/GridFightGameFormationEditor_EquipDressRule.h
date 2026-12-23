@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameFormationEditor_EquipDressRule_TypeDefinitionIndex = 66159;
+	inline static constexpr unsigned int GridFightGameFormationEditor_EquipDressRule_TypeDefinitionIndex = 67347;
 
 	class GridFightGameFormationEditor_EquipDressRule
 	{

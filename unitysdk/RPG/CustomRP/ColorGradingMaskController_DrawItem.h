@@ -5,12 +5,13 @@ namespace UnityEngine { class Renderer; }
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ColorGradingMaskController_DrawItem_TypeDefinitionIndex = 38695;
+	inline static constexpr unsigned int ColorGradingMaskController_DrawItem_TypeDefinitionIndex = 39355;
 
 	struct alignas(8) ColorGradingMaskController_DrawItem
 	{
 		::UnityEngine::Renderer* renderer; // 0x10
 		::UnityEngine::Material* material; // 0x18
 		::System::Int32 subMeshIndex; // 0x20
+		::System::Boolean drawOutline; // 0x24
 	};
 }

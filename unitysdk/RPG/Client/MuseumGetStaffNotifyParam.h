@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MuseumStaffData; }
 
-#define RPG_CLIENT_MUSEUMGETSTAFFNOTIFYPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE347770)
+#define RPG_CLIENT_MUSEUMGETSTAFFNOTIFYPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xECFC380)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MuseumGetStaffNotifyParam_TypeDefinitionIndex = 68278;
+	inline static constexpr unsigned int MuseumGetStaffNotifyParam_TypeDefinitionIndex = 69470;
 
 	class MuseumGetStaffNotifyParam : public ::System::Object
 	{

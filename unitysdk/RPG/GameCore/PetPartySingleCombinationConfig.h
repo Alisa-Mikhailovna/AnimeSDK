@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PetPartySingleCombinationConfig; }
 namespace RPG::GameCore { class PetPartySingleCombinationStartPattern; }
 
-#define RPG_GAMECORE_PETPARTYSINGLECOMBINATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB24130)
-#define RPG_GAMECORE_PETPARTYSINGLECOMBINATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB22960)
+#define RPG_GAMECORE_PETPARTYSINGLECOMBINATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CE7A0)
+#define RPG_GAMECORE_PETPARTYSINGLECOMBINATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9CCFD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetPartySingleCombinationConfig_TypeDefinitionIndex = 17716;
+	inline static constexpr unsigned int PetPartySingleCombinationConfig_TypeDefinitionIndex = 18336;
 
 	class PetPartySingleCombinationConfig : public ::RPG::GameCore::JsonConfig
 	{

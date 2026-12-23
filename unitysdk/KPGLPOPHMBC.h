@@ -5,30 +5,30 @@ namespace System { class String; }
 namespace UnityEngine { class TextAsset; }
 namespace UnityEngine { class Texture3D; }
 
-#define KPGLPOPHMBC_CKMHELNHGMF_OFFSET UNITYSDK_OFFSET(0xBE11100)
-#define KPGLPOPHMBC_KDDHHHCPACP_OFFSET UNITYSDK_OFFSET(0xBE113C0)
-#define KPGLPOPHMBC_LPDILFOEMKE_OFFSET UNITYSDK_OFFSET(0xBE11090)
-#define KPGLPOPHMBC_NLADOOHBMHD_OFFSET UNITYSDK_OFFSET(0xBE11160)
-#define KPGLPOPHMBC_PNAODHAHKKE_OFFSET UNITYSDK_OFFSET(0xBE11240)
+#define KPGLPOPHMBC_CKMHELNHGMF_OFFSET UNITYSDK_OFFSET(0xC57C9E0)
+#define KPGLPOPHMBC_KDDHHHCPACP_OFFSET UNITYSDK_OFFSET(0xC57CCA0)
+#define KPGLPOPHMBC_LPDILFOEMKE_OFFSET UNITYSDK_OFFSET(0xC57C970)
+#define KPGLPOPHMBC_NLADOOHBMHD_OFFSET UNITYSDK_OFFSET(0xC57CA40)
+#define KPGLPOPHMBC_PNAODHAHKKE_OFFSET UNITYSDK_OFFSET(0xC57CB20)
 
-inline static constexpr unsigned int KPGLPOPHMBC_TypeDefinitionIndex = 50076;
+inline static constexpr unsigned int KPGLPOPHMBC_TypeDefinitionIndex = 50940;
 
 	class KPGLPOPHMBC : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Texture3D** StaticGet_PBNHCEPGCAM()
 		{
-			return (::UnityEngine::Texture3D**)UnitySDK::FromName("", "KPGLPOPHMBC")->GetStaticField(0x5F320);
+			return (::UnityEngine::Texture3D**)UnitySDK::FromName("", "KPGLPOPHMBC")->GetStaticField(0x4F110);
 		}
 
 		static ::System::Boolean* StaticGet_KOBHDGPCPHB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "KPGLPOPHMBC")->GetStaticField(0x141C0);
+			return (::System::Boolean*)UnitySDK::FromName("", "KPGLPOPHMBC")->GetStaticField(0x11CB0);
 		}
 
 		static ::System::Boolean* StaticGet_AABOIJCDIGC()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "KPGLPOPHMBC")->GetStaticField(0x141C1);
+			return (::System::Boolean*)UnitySDK::FromName("", "KPGLPOPHMBC")->GetStaticField(0x11CB1);
 		}
 
 		// static const ::System::Object INFMLBGMGKH; // 0x0

@@ -5,11 +5,11 @@ namespace RPG::Client::Prop { class HintInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PROP_HINTCONFIGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE7559B0)
+#define RPG_CLIENT_PROP_HINTCONFIGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF10BB10)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int HintConfigInfo_TypeDefinitionIndex = 81258;
+	inline static constexpr unsigned int HintConfigInfo_TypeDefinitionIndex = 83163;
 
 	class HintConfigInfo : public ::System::Object
 	{

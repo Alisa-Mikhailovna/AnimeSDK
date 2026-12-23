@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK { class MiHoYoSDKServer; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS96_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB63E930)
-#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS96_0__ONGETLOGERROR_B__0_OFFSET UNITYSDK_OFFSET(0xB63E940)
+#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS96_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB978C40)
+#define MIHOYO_SDK_MIHOYOSDKSERVER___C__DISPLAYCLASS96_0__ONGETLOGERROR_B__0_OFFSET UNITYSDK_OFFSET(0xB97B7B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKServer___c__DisplayClass96_0_TypeDefinitionIndex = 47354;
+	inline static constexpr unsigned int MiHoYoSDKServer___c__DisplayClass96_0_TypeDefinitionIndex = 48186;
 
 	class MiHoYoSDKServer___c__DisplayClass96_0 : public ::System::Object
 	{

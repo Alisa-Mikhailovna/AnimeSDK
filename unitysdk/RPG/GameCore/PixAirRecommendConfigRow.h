@@ -6,20 +6,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirRecommendConfigRow; }
 
-#define RPG_GAMECORE_PIXAIRRECOMMENDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB36810)
-#define RPG_GAMECORE_PIXAIRRECOMMENDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB365A0)
+#define RPG_GAMECORE_PIXAIRRECOMMENDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E0DF0)
+#define RPG_GAMECORE_PIXAIRRECOMMENDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E0B80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirRecommendConfigRow_TypeDefinitionIndex = 12194;
+	inline static constexpr unsigned int PixAirRecommendConfigRow_TypeDefinitionIndex = 12557;
 
 	class PixAirRecommendConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::PixAirEquipTag>* CoreRecommendTags; // 0x10
-		::Il2CppArray<::System::UInt32>* EquipList; // 0x18
-		::System::UInt32 CoreID; // 0x20
-		::System::UInt32 ID; // 0x24
+		::Il2CppArray<::System::UInt32>* EquipList; // 0x10
+		::Il2CppArray<::RPG::GameCore::PixAirEquipTag>* CoreRecommendTags; // 0x18
+		::System::UInt32 ID; // 0x20
+		::System::UInt32 CoreID; // 0x24
 		::RPG::Client::TextID Title; // 0x28
 		::System::Void _ctor()
 		{

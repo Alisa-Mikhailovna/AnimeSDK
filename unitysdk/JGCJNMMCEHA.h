@@ -5,10 +5,10 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define JGCJNMMCEHA_AJJMOIHDCAO_OFFSET UNITYSDK_OFFSET(0x13E90)
-#define JGCJNMMCEHA_JDLKHAILEOF_OFFSET UNITYSDK_OFFSET(0x13EE0)
+#define JGCJNMMCEHA_AJJMOIHDCAO_OFFSET UNITYSDK_OFFSET(0x16740)
+#define JGCJNMMCEHA_JDLKHAILEOF_OFFSET UNITYSDK_OFFSET(0x16790)
 
-inline static constexpr unsigned int JGCJNMMCEHA_TypeDefinitionIndex = 54669;
+inline static constexpr unsigned int JGCJNMMCEHA_TypeDefinitionIndex = 55798;
 
 	struct alignas(4) JGCJNMMCEHA
 	{

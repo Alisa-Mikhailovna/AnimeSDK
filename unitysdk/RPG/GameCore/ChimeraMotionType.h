@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraMotionType_TypeDefinitionIndex = 13081;
+	inline static constexpr unsigned int ChimeraMotionType_TypeDefinitionIndex = 13447;
 
 	enum class ChimeraMotionType : ::System::Int32
 	{

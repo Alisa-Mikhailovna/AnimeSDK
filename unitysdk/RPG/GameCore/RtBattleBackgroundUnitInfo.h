@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtBattleBackgroundUnitInfo; }
 
-#define RPG_GAMECORE_RTBATTLEBACKGROUNDUNITINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC5E560)
-#define RPG_GAMECORE_RTBATTLEBACKGROUNDUNITINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC5E2F0)
+#define RPG_GAMECORE_RTBATTLEBACKGROUNDUNITINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB05750)
+#define RPG_GAMECORE_RTBATTLEBACKGROUNDUNITINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB054E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleBackgroundUnitInfo_TypeDefinitionIndex = 18220;
+	inline static constexpr unsigned int RtBattleBackgroundUnitInfo_TypeDefinitionIndex = 18840;
 
 	class RtBattleBackgroundUnitInfo : public ::RPG::GameCore::JsonConfig
 	{

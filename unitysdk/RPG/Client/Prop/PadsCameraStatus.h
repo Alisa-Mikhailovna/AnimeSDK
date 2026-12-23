@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PadsCameraStatus_TypeDefinitionIndex = 81485;
+	inline static constexpr unsigned int PadsCameraStatus_TypeDefinitionIndex = 83390;
 
 	enum class PadsCameraStatus : ::System::Int32
 	{

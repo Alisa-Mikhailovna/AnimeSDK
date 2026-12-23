@@ -5,12 +5,12 @@ namespace RPG::Client { class EntityTimelineControlTrackInfo; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_TIMELINEITEMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xED16590)
-#define RPG_CLIENT_TIMELINEITEMDATA_JGDGLJHILPD_OFFSET UNITYSDK_OFFSET(0xED163B0)
+#define RPG_CLIENT_TIMELINEITEMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF70ED60)
+#define RPG_CLIENT_TIMELINEITEMDATA_JGDGLJHILPD_OFFSET UNITYSDK_OFFSET(0xF70EB80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimelineItemData_TypeDefinitionIndex = 62233;
+	inline static constexpr unsigned int TimelineItemData_TypeDefinitionIndex = 63394;
 
 	class TimelineItemData : public ::UnityEngine::ScriptableObject
 	{

@@ -4,7 +4,7 @@
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int PooledExtensions_TypeDefinitionIndex = 5115;
+	inline static constexpr unsigned int PooledExtensions_TypeDefinitionIndex = 5127;
 
 	class PooledExtensions : public ::System::Object
 	{

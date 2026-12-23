@@ -13,37 +13,37 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_FLIPDEVICEPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xD9CAB50)
-#define RPG_CLIENT_FLIPDEVICEPOINT_GETPROPSTATE_OFFSET UNITYSDK_OFFSET(0xD9CB510)
-#define RPG_CLIENT_FLIPDEVICEPOINT_GET_ADDDISTANCE_OFFSET UNITYSDK_OFFSET(0xD9CB4F0)
-#define RPG_CLIENT_FLIPDEVICEPOINT_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xD9CBCD0)
-#define RPG_CLIENT_FLIPDEVICEPOINT_GET_PROPCOMPONENT_OFFSET UNITYSDK_OFFSET(0xD9CBCB0)
-#define RPG_CLIENT_FLIPDEVICEPOINT_GET_RADIUS_OFFSET UNITYSDK_OFFSET(0xD9CBE30)
-#define RPG_CLIENT_FLIPDEVICEPOINT_GET_UIWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0xD9CBD80)
-#define RPG_CLIENT_FLIPDEVICEPOINT_MAKESTATIC_OFFSET UNITYSDK_OFFSET(0xD9CB590)
-#define RPG_CLIENT_FLIPDEVICEPOINT_ONSTATECHANGE_OFFSET UNITYSDK_OFFSET(0xD9CB5E0)
-#define RPG_CLIENT_FLIPDEVICEPOINT_SET_ADDDISTANCE_OFFSET UNITYSDK_OFFSET(0xD9CB500)
-#define RPG_CLIENT_FLIPDEVICEPOINT_SET_PROPCOMPONENT_OFFSET UNITYSDK_OFFSET(0xD9CBCC0)
-#define RPG_CLIENT_FLIPDEVICEPOINT__REFRESHSTREAMINGINSTANCE_OFFSET UNITYSDK_OFFSET(0xD9CB980)
+#define RPG_CLIENT_FLIPDEVICEPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xE355350)
+#define RPG_CLIENT_FLIPDEVICEPOINT_GETPROPSTATE_OFFSET UNITYSDK_OFFSET(0xE355D10)
+#define RPG_CLIENT_FLIPDEVICEPOINT_GET_ADDDISTANCE_OFFSET UNITYSDK_OFFSET(0xE355CF0)
+#define RPG_CLIENT_FLIPDEVICEPOINT_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xE3565D0)
+#define RPG_CLIENT_FLIPDEVICEPOINT_GET_PROPCOMPONENT_OFFSET UNITYSDK_OFFSET(0xE3565B0)
+#define RPG_CLIENT_FLIPDEVICEPOINT_GET_RADIUS_OFFSET UNITYSDK_OFFSET(0xE356720)
+#define RPG_CLIENT_FLIPDEVICEPOINT_GET_UIWORLDPOSITION_OFFSET UNITYSDK_OFFSET(0xE356670)
+#define RPG_CLIENT_FLIPDEVICEPOINT_MAKESTATIC_OFFSET UNITYSDK_OFFSET(0xE355DA0)
+#define RPG_CLIENT_FLIPDEVICEPOINT_ONSTATECHANGE_OFFSET UNITYSDK_OFFSET(0xE355EE0)
+#define RPG_CLIENT_FLIPDEVICEPOINT_SET_ADDDISTANCE_OFFSET UNITYSDK_OFFSET(0xE355D00)
+#define RPG_CLIENT_FLIPDEVICEPOINT_SET_PROPCOMPONENT_OFFSET UNITYSDK_OFFSET(0xE3565C0)
+#define RPG_CLIENT_FLIPDEVICEPOINT__REFRESHSTREAMINGINSTANCE_OFFSET UNITYSDK_OFFSET(0xE356280)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FlipDevicePoint_TypeDefinitionIndex = 75434;
+	inline static constexpr unsigned int FlipDevicePoint_TypeDefinitionIndex = 76668;
 
 	class FlipDevicePoint : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* UIPointProxyPropEntity; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* AffectedGroups; // 0x18
-		::RPG::GameCore::PropComponent* _PropComponent_k__BackingField; // 0x20
-		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>>* MappingProps; // 0x28
-		::RPG::GameCore::GameEntity* GameEntity; // 0x30
-		::System::Collections::Generic::List_1<::System::ValueTuple_4<::System::String*, ::System::String*, ::System::String*, ::RPG::GameCore::EraStateType>>* AffectedStageItems; // 0x38
-		::System::Boolean _IsStatic; // 0x40
+		::RPG::GameCore::PropComponent* _PropComponent_k__BackingField; // 0x10
+		::RPG::GameCore::GameEntity* GameEntity; // 0x18
+		::System::Collections::Generic::List_1<::System::ValueTuple_4<::System::String*, ::System::String*, ::System::String*, ::RPG::GameCore::EraStateType>>* AffectedStageItems; // 0x20
+		::RPG::GameCore::GameEntity* UIPointProxyPropEntity; // 0x28
+		::System::Collections::Generic::List_1<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>>* MappingProps; // 0x30
+		::System::Collections::Generic::List_1<::System::UInt32>* AffectedGroups; // 0x38
+		::System::Single _Radius; // 0x40
+		::System::Single _AddDistance_k__BackingField; // 0x44
+		::UnityEngine::Vector3 _Position; // 0x48
+		::System::Boolean _IsStatic; // 0x54
 		::System::Byte _padding0[0x3];
-		::System::Single _Radius; // 0x44
-		::System::Single _AddDistance_k__BackingField; // 0x48
-		::UnityEngine::Vector3 _Position; // 0x4C
 		::UnityEngine::Vector3 _UIPosition; // 0x58
 		// static const ::System::String* AddDistanceKey; // 0x0
 		// static const ::System::String* UIPointProxyPropKey; // 0x0

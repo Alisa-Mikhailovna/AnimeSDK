@@ -5,7 +5,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int DronesDynamicCollider_DynamicCollider_TypeDefinitionIndex = 81298;
+	inline static constexpr unsigned int DronesDynamicCollider_DynamicCollider_TypeDefinitionIndex = 83203;
 
 	struct alignas(8) DronesDynamicCollider_DynamicCollider
 	{

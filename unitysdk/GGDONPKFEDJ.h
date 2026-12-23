@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class JsonEnum; }
 
-#define GGDONPKFEDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1693D7B0)
+#define GGDONPKFEDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1748F150)
 
-inline static constexpr unsigned int GGDONPKFEDJ_TypeDefinitionIndex = 58994;
+inline static constexpr unsigned int GGDONPKFEDJ_TypeDefinitionIndex = 60125;
 
 	class GGDONPKFEDJ : public ::System::Object
 	{

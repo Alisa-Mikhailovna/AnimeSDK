@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ShowGuideText; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PHOHNCEPCNK_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7D630)
-#define PHOHNCEPCNK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB7D640)
-#define PHOHNCEPCNK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB7D680)
-#define PHOHNCEPCNK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB7D8B0)
-#define PHOHNCEPCNK_TICK_OFFSET UNITYSDK_OFFSET(0xCB7D900)
+#define PHOHNCEPCNK_CTOR_OFFSET UNITYSDK_OFFSET(0xD39A600)
+#define PHOHNCEPCNK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD39A610)
+#define PHOHNCEPCNK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD39A650)
+#define PHOHNCEPCNK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD39A880)
+#define PHOHNCEPCNK_TICK_OFFSET UNITYSDK_OFFSET(0xD39A8D0)
 
-inline static constexpr unsigned int PHOHNCEPCNK_TypeDefinitionIndex = 59928;
+inline static constexpr unsigned int PHOHNCEPCNK_TypeDefinitionIndex = 61064;
 
 	class PHOHNCEPCNK : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowGuideText* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowGuideText* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowGuideText* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowGuideText*))((::PBYTE)hIl2Cpp + PHOHNCEPCNK_CTOR_OFFSET))(this, a1, a2);

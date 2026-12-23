@@ -4,12 +4,12 @@
 namespace RPG::Client { class ActivityRewardUtils_MultiIDCheckerFunc; }
 namespace RPG::Client { class ActivityRewardUtils_QuestCheckerFunc; }
 
-#define RPG_CLIENT_ACTIVITYREWARDUTILS___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCEF7C90)
-#define RPG_CLIENT_ACTIVITYREWARDUTILS___C__DISPLAYCLASS19_0___ISACTIVITYREWARDQUESTPASS_B__0_OFFSET UNITYSDK_OFFSET(0xCEF7E20)
+#define RPG_CLIENT_ACTIVITYREWARDUTILS___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7934B0)
+#define RPG_CLIENT_ACTIVITYREWARDUTILS___C__DISPLAYCLASS19_0___ISACTIVITYREWARDQUESTPASS_B__0_OFFSET UNITYSDK_OFFSET(0xD793640)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityRewardUtils___c__DisplayClass19_0_TypeDefinitionIndex = 63155;
+	inline static constexpr unsigned int ActivityRewardUtils___c__DisplayClass19_0_TypeDefinitionIndex = 64333;
 
 	class ActivityRewardUtils___c__DisplayClass19_0 : public ::System::Object
 	{

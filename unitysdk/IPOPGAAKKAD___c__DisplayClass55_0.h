@@ -4,16 +4,16 @@
 class IFBFJDCECML;
 class IPOPGAAKKAD;
 
-#define IPOPGAAKKAD___C__DISPLAYCLASS55_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D871B40)
-#define IPOPGAAKKAD___C__DISPLAYCLASS55_0__PREPARESPARKLEOCCUR_B__0_OFFSET UNITYSDK_OFFSET(0x1D872490)
+#define IPOPGAAKKAD___C__DISPLAYCLASS55_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B4D50)
+#define IPOPGAAKKAD___C__DISPLAYCLASS55_0__PREPARESPARKLEOCCUR_B__0_OFFSET UNITYSDK_OFFSET(0x1E6B56A0)
 
-inline static constexpr unsigned int IPOPGAAKKAD___c__DisplayClass55_0_TypeDefinitionIndex = 38237;
+inline static constexpr unsigned int IPOPGAAKKAD___c__DisplayClass55_0_TypeDefinitionIndex = 38897;
 
 	class IPOPGAAKKAD___c__DisplayClass55_0 : public ::System::Object
 	{
 	public:
-		::IPOPGAAKKAD* __4__this; // 0x10
-		::IFBFJDCECML* sparkleEntity; // 0x18
+		::IFBFJDCECML* sparkleEntity; // 0x10
+		::IPOPGAAKKAD* __4__this; // 0x18
 		::System::UInt64 nextWaitEndTime; // 0x20
 		::System::UInt32 transferFloatingUnits; // 0x28
 		::System::UInt32 sparkleOccurZ; // 0x2C

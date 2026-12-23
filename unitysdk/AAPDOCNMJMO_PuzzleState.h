@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AAPDOCNMJMO_PuzzleState_TypeDefinitionIndex = 54067;
+inline static constexpr unsigned int AAPDOCNMJMO_PuzzleState_TypeDefinitionIndex = 55196;
 
 	enum class AAPDOCNMJMO_PuzzleState : ::System::Int32
 	{

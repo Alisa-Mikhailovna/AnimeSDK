@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DistrictAreaSoundConfig; }
 namespace RPG::GameCore { class DistrictAreaSoundTransform; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DISTRICTAREASOUNDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8563F0)
-#define RPG_GAMECORE_DISTRICTAREASOUNDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8561C0)
+#define RPG_GAMECORE_DISTRICTAREASOUNDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6EB390)
+#define RPG_GAMECORE_DISTRICTAREASOUNDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6EB160)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DistrictAreaSoundConfig_TypeDefinitionIndex = 17432;
+	inline static constexpr unsigned int DistrictAreaSoundConfig_TypeDefinitionIndex = 18049;
 
 	class DistrictAreaSoundConfig : public ::RPG::GameCore::JsonConfig
 	{

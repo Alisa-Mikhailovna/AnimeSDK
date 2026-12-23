@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveChatContentRow; }
 
-#define RPG_GAMECORE_IDLELIVECHATCONTENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98C910)
-#define RPG_GAMECORE_IDLELIVECHATCONTENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98C700)
+#define RPG_GAMECORE_IDLELIVECHATCONTENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8662D0)
+#define RPG_GAMECORE_IDLELIVECHATCONTENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8660C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveChatContentRow_TypeDefinitionIndex = 11837;
+	inline static constexpr unsigned int IdleLiveChatContentRow_TypeDefinitionIndex = 12200;
 
 	class IdleLiveChatContentRow : public ::System::Object
 	{

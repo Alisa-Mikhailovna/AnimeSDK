@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelDifficulty_TypeDefinitionIndex = 11646;
+	inline static constexpr unsigned int LevelDifficulty_TypeDefinitionIndex = 12009;
 
 	enum class LevelDifficulty : ::System::Int32
 	{

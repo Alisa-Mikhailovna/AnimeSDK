@@ -5,11 +5,11 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define KNAGKABHGMH_CTOR_OFFSET UNITYSDK_OFFSET(0xBDC3D30)
-#define KNAGKABHGMH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBDC3D60)
-#define KNAGKABHGMH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDC3DC0)
+#define KNAGKABHGMH_CTOR_OFFSET UNITYSDK_OFFSET(0xC4CC700)
+#define KNAGKABHGMH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC4CC730)
+#define KNAGKABHGMH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4CC790)
 
-inline static constexpr unsigned int KNAGKABHGMH_TypeDefinitionIndex = 59287;
+inline static constexpr unsigned int KNAGKABHGMH_TypeDefinitionIndex = 60419;
 
 	class KNAGKABHGMH
 	{

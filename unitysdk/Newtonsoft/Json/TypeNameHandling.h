@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int TypeNameHandling_TypeDefinitionIndex = 9632;
+	inline static constexpr unsigned int TypeNameHandling_TypeDefinitionIndex = 9761;
 
 	enum class TypeNameHandling : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureSkillTriggerAbility; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KJDEGDLFIIN_CTOR_OFFSET UNITYSDK_OFFSET(0xBCD88D0)
-#define KJDEGDLFIIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCD8900)
+#define KJDEGDLFIIN_CTOR_OFFSET UNITYSDK_OFFSET(0xC3D2980)
+#define KJDEGDLFIIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3D29B0)
 
-inline static constexpr unsigned int KJDEGDLFIIN_TypeDefinitionIndex = 59151;
+inline static constexpr unsigned int KJDEGDLFIIN_TypeDefinitionIndex = 60283;
 
 	class KJDEGDLFIIN
 	{

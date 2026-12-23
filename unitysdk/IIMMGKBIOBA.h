@@ -5,20 +5,20 @@ namespace RPG::Client { class UIController; }
 namespace RPG::GameCore { class ShowEvolveBuildProgressInBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IIMMGKBIOBA_CTOR_OFFSET UNITYSDK_OFFSET(0x17418F80)
-#define IIMMGKBIOBA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17418F90)
-#define IIMMGKBIOBA_JNIKOAEAEHB_OFFSET UNITYSDK_OFFSET(0x174193E0)
-#define IIMMGKBIOBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17419030)
-#define IIMMGKBIOBA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17419390)
-#define IIMMGKBIOBA_TICK_OFFSET UNITYSDK_OFFSET(0x17418FD0)
+#define IIMMGKBIOBA_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE1890)
+#define IIMMGKBIOBA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBDE18A0)
+#define IIMMGKBIOBA_JNIKOAEAEHB_OFFSET UNITYSDK_OFFSET(0xBDE1CF0)
+#define IIMMGKBIOBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDE1940)
+#define IIMMGKBIOBA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBDE1CA0)
+#define IIMMGKBIOBA_TICK_OFFSET UNITYSDK_OFFSET(0xBDE18E0)
 
-inline static constexpr unsigned int IIMMGKBIOBA_TypeDefinitionIndex = 59911;
+inline static constexpr unsigned int IIMMGKBIOBA_TypeDefinitionIndex = 61047;
 
 	class IIMMGKBIOBA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowEvolveBuildProgressInBattle* OFKGLJOAMLD; // 0x18
-		::RPG::Client::UIController* OGOFNHAGOPO; // 0x20
+		::RPG::Client::UIController* OGOFNHAGOPO; // 0x18
+		::RPG::GameCore::ShowEvolveBuildProgressInBattle* OFKGLJOAMLD; // 0x20
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowEvolveBuildProgressInBattle* a2)
 		{

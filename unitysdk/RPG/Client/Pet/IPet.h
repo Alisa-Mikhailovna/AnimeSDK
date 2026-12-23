@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Pet
 {
-	inline static constexpr unsigned int IPet_TypeDefinitionIndex = 77971;
+	inline static constexpr unsigned int IPet_TypeDefinitionIndex = 79215;
 
 	class IPet
 	{

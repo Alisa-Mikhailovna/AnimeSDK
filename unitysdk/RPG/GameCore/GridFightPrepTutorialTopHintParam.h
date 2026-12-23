@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightPrepTutorialTopHintParam; }
 
-#define RPG_GAMECORE_GRIDFIGHTPREPTUTORIALTOPHINTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94B9F0)
-#define RPG_GAMECORE_GRIDFIGHTPREPTUTORIALTOPHINTPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E94B310)
+#define RPG_GAMECORE_GRIDFIGHTPREPTUTORIALTOPHINTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DBC60)
+#define RPG_GAMECORE_GRIDFIGHTPREPTUTORIALTOPHINTPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7DB580)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPrepTutorialTopHintParam_TypeDefinitionIndex = 20296;
+	inline static constexpr unsigned int GridFightPrepTutorialTopHintParam_TypeDefinitionIndex = 20943;
 
 	class GridFightPrepTutorialTopHintParam : public ::RPG::GameCore::JsonConfig
 	{

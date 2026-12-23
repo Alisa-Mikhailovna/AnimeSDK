@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonopolyEffectTriggerWayType_TypeDefinitionIndex = 68159;
+	inline static constexpr unsigned int MonopolyEffectTriggerWayType_TypeDefinitionIndex = 69351;
 
 	enum class MonopolyEffectTriggerWayType : ::System::Int32
 	{

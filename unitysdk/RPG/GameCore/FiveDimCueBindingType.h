@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimCueBindingType_TypeDefinitionIndex = 18976;
+	inline static constexpr unsigned int FiveDimCueBindingType_TypeDefinitionIndex = 19596;
 
 	enum class FiveDimCueBindingType : ::System::Int32
 	{

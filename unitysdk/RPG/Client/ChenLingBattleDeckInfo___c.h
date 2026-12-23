@@ -5,25 +5,25 @@ namespace RPG::Client { class ChenLingBattleDeckData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_CHENLINGBATTLEDECKINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3D21F0)
-#define RPG_CLIENT_CHENLINGBATTLEDECKINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3D2230)
-#define RPG_CLIENT_CHENLINGBATTLEDECKINFO___C__GETUNLOCKEDDECKS_B__9_0_OFFSET UNITYSDK_OFFSET(0xD3D2240)
+#define RPG_CLIENT_CHENLINGBATTLEDECKINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCBEE20)
+#define RPG_CLIENT_CHENLINGBATTLEDECKINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCBEE60)
+#define RPG_CLIENT_CHENLINGBATTLEDECKINFO___C__GETUNLOCKEDDECKS_B__9_0_OFFSET UNITYSDK_OFFSET(0xDCBEE70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChenLingBattleDeckInfo___c_TypeDefinitionIndex = 62814;
+	inline static constexpr unsigned int ChenLingBattleDeckInfo___c_TypeDefinitionIndex = 63990;
 
 	class ChenLingBattleDeckInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::ChenLingBattleDeckData*, ::System::Boolean>** StaticGet___9__9_0()
-		{
-			return (::System::Func_2<::RPG::Client::ChenLingBattleDeckData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69080);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69088);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x90A0);
+		}
+
+		static ::System::Func_2<::RPG::Client::ChenLingBattleDeckData*, ::System::Boolean>** StaticGet___9__9_0()
+		{
+			return (::System::Func_2<::RPG::Client::ChenLingBattleDeckData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x90A8);
 		}
 
 		static ::System::Void _cctor()

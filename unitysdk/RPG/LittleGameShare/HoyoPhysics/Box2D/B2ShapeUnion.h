@@ -8,7 +8,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2ShapeUnion_TypeDefinitionIndex = 37698;
+	inline static constexpr unsigned int B2ShapeUnion_TypeDefinitionIndex = 38358;
 
 	struct alignas(4) B2ShapeUnion
 	{

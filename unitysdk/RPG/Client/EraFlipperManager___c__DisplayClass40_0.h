@@ -4,12 +4,12 @@
 namespace RPG::Client { class ProxyEffectProp; }
 namespace RPG::GameCore { class PropComponent; }
 
-#define RPG_CLIENT_ERAFLIPPERMANAGER___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E3590)
-#define RPG_CLIENT_ERAFLIPPERMANAGER___C__DISPLAYCLASS40_0___INITGROUP_B__0_OFFSET UNITYSDK_OFFSET(0xD7E35A0)
+#define RPG_CLIENT_ERAFLIPPERMANAGER___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE17A2B0)
+#define RPG_CLIENT_ERAFLIPPERMANAGER___C__DISPLAYCLASS40_0___INITGROUP_B__0_OFFSET UNITYSDK_OFFSET(0xE17AA20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EraFlipperManager___c__DisplayClass40_0_TypeDefinitionIndex = 61801;
+	inline static constexpr unsigned int EraFlipperManager___c__DisplayClass40_0_TypeDefinitionIndex = 62955;
 
 	class EraFlipperManager___c__DisplayClass40_0 : public ::System::Object
 	{

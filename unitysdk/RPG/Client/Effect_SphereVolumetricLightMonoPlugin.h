@@ -14,14 +14,14 @@ namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture; }
 
-#define RPG_CLIENT_EFFECT_SPHEREVOLUMETRICLIGHTMONOPLUGIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xD732D80)
-#define RPG_CLIENT_EFFECT_SPHEREVOLUMETRICLIGHTMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD732B10)
-#define RPG_CLIENT_EFFECT_SPHEREVOLUMETRICLIGHTMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xD732AC0)
-#define RPG_CLIENT_EFFECT_SPHEREVOLUMETRICLIGHTMONOPLUGIN_GETVOLUMETRICLIGHTRESULTRT_OFFSET UNITYSDK_OFFSET(0xD732A40)
+#define RPG_CLIENT_EFFECT_SPHEREVOLUMETRICLIGHTMONOPLUGIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xE0C9D50)
+#define RPG_CLIENT_EFFECT_SPHEREVOLUMETRICLIGHTMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE0C9AE0)
+#define RPG_CLIENT_EFFECT_SPHEREVOLUMETRICLIGHTMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE0C9A90)
+#define RPG_CLIENT_EFFECT_SPHEREVOLUMETRICLIGHTMONOPLUGIN_GETVOLUMETRICLIGHTRESULTRT_OFFSET UNITYSDK_OFFSET(0xE0C9A10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_SphereVolumetricLightMonoPlugin_TypeDefinitionIndex = 72533;
+	inline static constexpr unsigned int Effect_SphereVolumetricLightMonoPlugin_TypeDefinitionIndex = 73748;
 
 	class Effect_SphereVolumetricLightMonoPlugin
 	{
@@ -59,7 +59,7 @@ namespace RPG::Client
 		::System::Single SharpingFactor; // 0xE4
 		static ::Il2CppArray<::System::Int32>** StaticGet_IAJGOMMCFBE()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.Client", "Effect_SphereVolumetricLightMonoPlugin")->GetStaticField(0x3A210);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("RPG.Client", "Effect_SphereVolumetricLightMonoPlugin")->GetStaticField(0x45B60);
 		}
 
 		::System::Void _ctor()

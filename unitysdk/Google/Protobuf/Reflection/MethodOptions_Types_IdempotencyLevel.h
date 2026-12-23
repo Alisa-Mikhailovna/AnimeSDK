@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int MethodOptions_Types_IdempotencyLevel_TypeDefinitionIndex = 5514;
+	inline static constexpr unsigned int MethodOptions_Types_IdempotencyLevel_TypeDefinitionIndex = 5526;
 
 	enum class MethodOptions_Types_IdempotencyLevel : ::System::Int32
 	{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LightningStrikeAreaAchievementConfig; }
 namespace RPG::GameCore { class LightningStrikeAreaGlobalConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_LIGHTNINGSTRIKEAREAGLOBALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA11CA0)
-#define RPG_GAMECORE_LIGHTNINGSTRIKEAREAGLOBALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA11B80)
+#define RPG_GAMECORE_LIGHTNINGSTRIKEAREAGLOBALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BB4F0)
+#define RPG_GAMECORE_LIGHTNINGSTRIKEAREAGLOBALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8BB3D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LightningStrikeAreaGlobalConfig_TypeDefinitionIndex = 16984;
+	inline static constexpr unsigned int LightningStrikeAreaGlobalConfig_TypeDefinitionIndex = 17599;
 
 	class LightningStrikeAreaGlobalConfig : public ::RPG::GameCore::JsonConfig
 	{

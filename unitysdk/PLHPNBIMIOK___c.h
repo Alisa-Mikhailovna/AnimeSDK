@@ -4,18 +4,18 @@
 class PLHPNBIMIOK;
 namespace System { class Object; }
 
-#define PLHPNBIMIOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F253050)
-#define PLHPNBIMIOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F253090)
-#define PLHPNBIMIOK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F2530A0)
+#define PLHPNBIMIOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2011BDF0)
+#define PLHPNBIMIOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2011BE30)
+#define PLHPNBIMIOK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2011BE40)
 
-inline static constexpr unsigned int PLHPNBIMIOK___c_TypeDefinitionIndex = 26194;
+inline static constexpr unsigned int PLHPNBIMIOK___c_TypeDefinitionIndex = 26852;
 
 	class PLHPNBIMIOK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D1C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24610);
 		}
 
 		static ::System::Void _cctor()

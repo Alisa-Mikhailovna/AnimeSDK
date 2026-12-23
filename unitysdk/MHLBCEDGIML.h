@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckMechanismBarPhase; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MHLBCEDGIML_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F9E20)
-#define MHLBCEDGIML_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1F9E50)
+#define MHLBCEDGIML_CTOR_OFFSET UNITYSDK_OFFSET(0xC982840)
+#define MHLBCEDGIML_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC982870)
 
-inline static constexpr unsigned int MHLBCEDGIML_TypeDefinitionIndex = 55665;
+inline static constexpr unsigned int MHLBCEDGIML_TypeDefinitionIndex = 56794;
 
 	class MHLBCEDGIML
 	{

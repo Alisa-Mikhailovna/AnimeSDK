@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VoicePlayType_TypeDefinitionIndex = 10647;
+	inline static constexpr unsigned int VoicePlayType_TypeDefinitionIndex = 10938;
 
 	enum class VoicePlayType : ::System::Int32
 	{

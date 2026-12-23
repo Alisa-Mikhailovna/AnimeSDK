@@ -4,18 +4,18 @@
 class MKMPGOFLAPA;
 namespace System { class Object; }
 
-#define MKMPGOFLAPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDADBF0)
-#define MKMPGOFLAPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDADC20)
-#define MKMPGOFLAPA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FDADC30)
+#define MKMPGOFLAPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C912F0)
+#define MKMPGOFLAPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C91320)
+#define MKMPGOFLAPA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20C91330)
 
-inline static constexpr unsigned int MKMPGOFLAPA___c_TypeDefinitionIndex = 33322;
+inline static constexpr unsigned int MKMPGOFLAPA___c_TypeDefinitionIndex = 34080;
 
 	class MKMPGOFLAPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5C0A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3B160);
 		}
 
 		static ::System::Void _cctor()

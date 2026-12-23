@@ -6,15 +6,15 @@ class GraphVisualizerClient;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GRAPHVISUALIZERCLIENT_CLEARGRAPHS_OFFSET UNITYSDK_OFFSET(0x20437E30)
-#define GRAPHVISUALIZERCLIENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20437B50)
-#define GRAPHVISUALIZERCLIENT_FINALIZE_OFFSET UNITYSDK_OFFSET(0x20437BF0)
-#define GRAPHVISUALIZERCLIENT_GETGRAPHS_OFFSET UNITYSDK_OFFSET(0x20437E70)
-#define GRAPHVISUALIZERCLIENT_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x20437A30)
-#define GRAPHVISUALIZERCLIENT_HIDE_OFFSET UNITYSDK_OFFSET(0x20437D50)
-#define GRAPHVISUALIZERCLIENT_SHOW_OFFSET UNITYSDK_OFFSET(0x20437C70)
+#define GRAPHVISUALIZERCLIENT_CLEARGRAPHS_OFFSET UNITYSDK_OFFSET(0x2132F390)
+#define GRAPHVISUALIZERCLIENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2132F0B0)
+#define GRAPHVISUALIZERCLIENT_FINALIZE_OFFSET UNITYSDK_OFFSET(0x2132F150)
+#define GRAPHVISUALIZERCLIENT_GETGRAPHS_OFFSET UNITYSDK_OFFSET(0x2132F3D0)
+#define GRAPHVISUALIZERCLIENT_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x2132EF90)
+#define GRAPHVISUALIZERCLIENT_HIDE_OFFSET UNITYSDK_OFFSET(0x2132F2B0)
+#define GRAPHVISUALIZERCLIENT_SHOW_OFFSET UNITYSDK_OFFSET(0x2132F1D0)
 
-inline static constexpr unsigned int GraphVisualizerClient_TypeDefinitionIndex = 46926;
+inline static constexpr unsigned int GraphVisualizerClient_TypeDefinitionIndex = 47754;
 
 	class GraphVisualizerClient : public ::System::Object
 	{
@@ -22,7 +22,7 @@ inline static constexpr unsigned int GraphVisualizerClient_TypeDefinitionIndex =
 		::System::Collections::Generic::List_1<::UnityEngine::Playables::PlayableGraph>* m_Graphs; // 0x10
 		static ::GraphVisualizerClient** StaticGet_s_Instance()
 		{
-			return (::GraphVisualizerClient**)UnitySDK::FromName("", "GraphVisualizerClient")->GetStaticField(0x1180);
+			return (::GraphVisualizerClient**)UnitySDK::FromName("", "GraphVisualizerClient")->GetStaticField(0x1200);
 		}
 
 		::System::Void _ctor()

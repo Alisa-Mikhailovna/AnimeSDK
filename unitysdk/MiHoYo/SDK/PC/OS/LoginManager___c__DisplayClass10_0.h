@@ -5,19 +5,19 @@ namespace MiHoYo::SDK { class AccountModel; }
 namespace MiHoYo::SDK::PC::OS { class LoginManager; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_LOGINMANAGER___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C70C0)
-#define MIHOYO_SDK_PC_OS_LOGINMANAGER___C__DISPLAYCLASS10_0__ONLOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1D0C7190)
-#define MIHOYO_SDK_PC_OS_LOGINMANAGER___C__DISPLAYCLASS10_0__ONLOGIN_B__1_OFFSET UNITYSDK_OFFSET(0x1D0C7250)
+#define MIHOYO_SDK_PC_OS_LOGINMANAGER___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF08DB0)
+#define MIHOYO_SDK_PC_OS_LOGINMANAGER___C__DISPLAYCLASS10_0__ONLOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1DF08E80)
+#define MIHOYO_SDK_PC_OS_LOGINMANAGER___C__DISPLAYCLASS10_0__ONLOGIN_B__1_OFFSET UNITYSDK_OFFSET(0x1DF08F40)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass10_0_TypeDefinitionIndex = 8722;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass10_0_TypeDefinitionIndex = 8801;
 
 	class LoginManager___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::MiHoYo::SDK::AccountModel* accountModel; // 0x10
-		::System::String* message; // 0x18
+		::System::String* message; // 0x10
+		::MiHoYo::SDK::AccountModel* accountModel; // 0x18
 		::MiHoYo::SDK::PC::OS::LoginManager* __4__this; // 0x20
 		::System::Int32 retcode; // 0x28
 		::System::Void _ctor()

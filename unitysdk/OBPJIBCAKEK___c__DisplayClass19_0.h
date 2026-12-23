@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class DFBAHCICJNE;
 
-#define OBPJIBCAKEK___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D64C7B0)
-#define OBPJIBCAKEK___C__DISPLAYCLASS19_0__GETBLOCKITEMBYNAMEORHASH_B__0_OFFSET UNITYSDK_OFFSET(0x1D64F840)
+#define OBPJIBCAKEK___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E48F8F0)
+#define OBPJIBCAKEK___C__DISPLAYCLASS19_0__GETBLOCKITEMBYNAMEORHASH_B__0_OFFSET UNITYSDK_OFFSET(0x1E492980)
 
-inline static constexpr unsigned int OBPJIBCAKEK___c__DisplayClass19_0_TypeDefinitionIndex = 42399;
+inline static constexpr unsigned int OBPJIBCAKEK___c__DisplayClass19_0_TypeDefinitionIndex = 43044;
 
 	class OBPJIBCAKEK___c__DisplayClass19_0 : public ::System::Object
 	{

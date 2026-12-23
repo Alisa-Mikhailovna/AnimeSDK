@@ -4,18 +4,18 @@
 class LENDBHPIOJK;
 namespace System { class Object; }
 
-#define LENDBHPIOJK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC55E50)
-#define LENDBHPIOJK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC55E90)
-#define LENDBHPIOJK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FC55EA0)
+#define LENDBHPIOJK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B34600)
+#define LENDBHPIOJK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B34640)
+#define LENDBHPIOJK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20B34650)
 
-inline static constexpr unsigned int LENDBHPIOJK___c_TypeDefinitionIndex = 26940;
+inline static constexpr unsigned int LENDBHPIOJK___c_TypeDefinitionIndex = 27598;
 
 	class LENDBHPIOJK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F300);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19490);
 		}
 
 		static ::System::Void _cctor()

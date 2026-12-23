@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define PDNIDGPCLMC_MLOJDNENGDC_OFFSET UNITYSDK_OFFSET(0xC927AC0)
+#define PDNIDGPCLMC_MLOJDNENGDC_OFFSET UNITYSDK_OFFSET(0xD176430)
 
-inline static constexpr unsigned int PDNIDGPCLMC_TypeDefinitionIndex = 56337;
+inline static constexpr unsigned int PDNIDGPCLMC_TypeDefinitionIndex = 57466;
 
 	struct alignas(4) PDNIDGPCLMC
 	{

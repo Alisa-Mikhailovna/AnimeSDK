@@ -6,35 +6,41 @@ namespace System { class Exception; }
 namespace System { class TimeProvider; }
 namespace System { template <typename T> class Action_1; }
 
-#define R3_OBSERVABLESYSTEM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5AA530)
-#define R3_OBSERVABLESYSTEM_DEFAULTUNHANDLEDEXCEPTIONHANDLER_OFFSET UNITYSDK_OFFSET(0x1D5AA440)
-#define R3_OBSERVABLESYSTEM_GETUNHANDLEDEXCEPTIONHANDLER_OFFSET UNITYSDK_OFFSET(0x1D5AA3E0)
+#define R3_OBSERVABLESYSTEM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3ED0A0)
+#define R3_OBSERVABLESYSTEM_DEFAULTUNHANDLEDEXCEPTIONHANDLER_OFFSET UNITYSDK_OFFSET(0x1E3ECFB0)
+#define R3_OBSERVABLESYSTEM_GETUNHANDLEDEXCEPTIONHANDLER_OFFSET UNITYSDK_OFFSET(0x1E3ECF80)
+#define R3_OBSERVABLESYSTEM_REGISTERUNHANDLEDEXCEPTIONHANDLER_OFFSET UNITYSDK_OFFSET(0x1E3ECF40)
 
 namespace R3
 {
-	inline static constexpr unsigned int ObservableSystem_TypeDefinitionIndex = 36852;
+	inline static constexpr unsigned int ObservableSystem_TypeDefinitionIndex = 10389;
 
 	class ObservableSystem : public ::System::Object
 	{
 	public:
-		static ::System::TimeProvider** StaticGet_defaultTimeProvider()
-		{
-			return (::System::TimeProvider**)UnitySDK::FromName("R3", "ObservableSystem")->GetStaticField(0x9F0);
-		}
-
 		static ::R3::FrameProvider** StaticGet_defaultFrameProvider()
 		{
-			return (::R3::FrameProvider**)UnitySDK::FromName("R3", "ObservableSystem")->GetStaticField(0x9F8);
+			return (::R3::FrameProvider**)UnitySDK::FromName("R3", "ObservableSystem")->GetStaticField(0x810);
 		}
 
 		static ::System::Action_1<::System::Exception*>** StaticGet_unhandledException()
 		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("R3", "ObservableSystem")->GetStaticField(0xA00);
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("R3", "ObservableSystem")->GetStaticField(0x818);
+		}
+
+		static ::System::TimeProvider** StaticGet_defaultTimeProvider()
+		{
+			return (::System::TimeProvider**)UnitySDK::FromName("R3", "ObservableSystem")->GetStaticField(0x820);
 		}
 
 		static ::System::Void _cctor()
 		{
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + R3_OBSERVABLESYSTEM_CCTOR_OFFSET))();
+		}
+
+		static ::System::Void RegisterUnhandledExceptionHandler(::System::Action_1<::System::Exception*>* a1)
+		{
+			return ((::System::Void(*)(::System::Action_1<::System::Exception*>*))((::PBYTE)hIl2Cpp + R3_OBSERVABLESYSTEM_REGISTERUNHANDLEDEXCEPTIONHANDLER_OFFSET))(a1);
 		}
 
 		static ::System::Action_1<::System::Exception*>* GetUnhandledExceptionHandler()

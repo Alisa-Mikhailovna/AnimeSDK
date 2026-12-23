@@ -1,15 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/FixPoint.h"
 class DCMCOOMJFNC;
-namespace RPG { template <typename T> class PoolList_1; }
-namespace RPG::GameCore { class GameEntity; }
+class JPBMKCEONNO;
+namespace RPG::GameCore { class GameEntityList; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GEBKNJHOMFD_AKEINJEDMBK_OFFSET UNITYSDK_OFFSET(0x168FFC40)
-#define GEBKNJHOMFD_CTOR_OFFSET UNITYSDK_OFFSET(0x168FF590)
-#define GEBKNJHOMFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168FF5C0)
+#define GEBKNJHOMFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1744EE60)
+#define GEBKNJHOMFD_GAOHMPDMDBJ_OFFSET UNITYSDK_OFFSET(0x1744F200)
+#define GEBKNJHOMFD_MLFNFMIBPFP_OFFSET UNITYSDK_OFFSET(0x1744F3E0)
+#define GEBKNJHOMFD_MNNFOIBHAAF_OFFSET UNITYSDK_OFFSET(0x1744F510)
+#define GEBKNJHOMFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1744EE90)
 
-inline static constexpr unsigned int GEBKNJHOMFD_TypeDefinitionIndex = 56405;
+inline static constexpr unsigned int GEBKNJHOMFD_TypeDefinitionIndex = 57534;
 
 	class GEBKNJHOMFD
 	{
@@ -24,9 +27,19 @@ inline static constexpr unsigned int GEBKNJHOMFD_TypeDefinitionIndex = 56405;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GEBKNJHOMFD_ONTASKBEGIN_OFFSET))(this);
 		}
 
-		static ::RPG::PoolList_1<::RPG::GameCore::GameEntity*>* AKEINJEDMBK(::RPG::GameCore::GameEntity* a1)
+		::System::Void MLFNFMIBPFP(::JPBMKCEONNO* a1, ::RPG::GameCore::GameEntityList* a2)
 		{
-			return ((::RPG::PoolList_1<::RPG::GameCore::GameEntity*>*(*)(::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + GEBKNJHOMFD_AKEINJEDMBK_OFFSET))(a1);
+			return ((::System::Void(*)(::PVOID, ::JPBMKCEONNO*, ::RPG::GameCore::GameEntityList*))((::PBYTE)hIl2Cpp + GEBKNJHOMFD_MLFNFMIBPFP_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void MNNFOIBHAAF(::JPBMKCEONNO* a1, ::RPG::GameCore::GameEntityList* a2, ::RPG::GameCore::FixPoint a3, ::RPG::GameCore::FixPoint a4)
+		{
+			return ((::System::Void(*)(::PVOID, ::JPBMKCEONNO*, ::RPG::GameCore::GameEntityList*, ::RPG::GameCore::FixPoint, ::RPG::GameCore::FixPoint))((::PBYTE)hIl2Cpp + GEBKNJHOMFD_MNNFOIBHAAF_OFFSET))(this, a1, a2, a3, a4);
+		}
+
+		::System::Void GAOHMPDMDBJ(::RPG::GameCore::GameEntityList* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::GameEntityList*))((::PBYTE)hIl2Cpp + GEBKNJHOMFD_GAOHMPDMDBJ_OFFSET))(this, a1);
 		}
 
 	};

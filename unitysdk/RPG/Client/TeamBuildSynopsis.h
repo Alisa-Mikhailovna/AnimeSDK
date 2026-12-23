@@ -4,13 +4,13 @@
 namespace RPG::Client { class TeamBuildSynopsis; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define RPG_CLIENT_TEAMBUILDSYNOPSIS_CREATE_OFFSET UNITYSDK_OFFSET(0xEC74A30)
-#define RPG_CLIENT_TEAMBUILDSYNOPSIS_CTOR_OFFSET UNITYSDK_OFFSET(0xEC79390)
-#define RPG_CLIENT_TEAMBUILDSYNOPSIS_GET_AVATARIDS_OFFSET UNITYSDK_OFFSET(0xEC79380)
+#define RPG_CLIENT_TEAMBUILDSYNOPSIS_CREATE_OFFSET UNITYSDK_OFFSET(0xF66C700)
+#define RPG_CLIENT_TEAMBUILDSYNOPSIS_CTOR_OFFSET UNITYSDK_OFFSET(0xF671050)
+#define RPG_CLIENT_TEAMBUILDSYNOPSIS_GET_AVATARIDS_OFFSET UNITYSDK_OFFSET(0xF671040)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TeamBuildSynopsis_TypeDefinitionIndex = 70043;
+	inline static constexpr unsigned int TeamBuildSynopsis_TypeDefinitionIndex = 71245;
 
 	class TeamBuildSynopsis : public ::System::Object
 	{

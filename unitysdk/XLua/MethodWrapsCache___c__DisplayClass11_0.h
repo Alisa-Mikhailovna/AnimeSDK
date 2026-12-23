@@ -7,22 +7,22 @@ namespace System::Reflection { class EventInfo; }
 namespace System::Reflection { class MethodInfo; }
 namespace XLua { class MethodWrapsCache; }
 
-#define XLUA_METHODWRAPSCACHE___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x15C886D0)
-#define XLUA_METHODWRAPSCACHE___C__DISPLAYCLASS11_0__GETEVENTWRAP_B__0_OFFSET UNITYSDK_OFFSET(0x15C88AB0)
+#define XLUA_METHODWRAPSCACHE___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16683C30)
+#define XLUA_METHODWRAPSCACHE___C__DISPLAYCLASS11_0__GETEVENTWRAP_B__0_OFFSET UNITYSDK_OFFSET(0x16684010)
 
 namespace XLua
 {
-	inline static constexpr unsigned int MethodWrapsCache___c__DisplayClass11_0_TypeDefinitionIndex = 51268;
+	inline static constexpr unsigned int MethodWrapsCache___c__DisplayClass11_0_TypeDefinitionIndex = 52347;
 
 	class MethodWrapsCache___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::System::String* eventName; // 0x10
-		::XLua::MethodWrapsCache* __4__this; // 0x18
-		::System::Reflection::MethodInfo* remove; // 0x20
-		::System::Reflection::EventInfo* eventInfo; // 0x28
-		::System::Reflection::MethodInfo* add; // 0x30
-		::System::Type* type; // 0x38
+		::XLua::MethodWrapsCache* __4__this; // 0x10
+		::System::Reflection::MethodInfo* remove; // 0x18
+		::System::String* eventName; // 0x20
+		::System::Type* type; // 0x28
+		::System::Reflection::EventInfo* eventInfo; // 0x30
+		::System::Reflection::MethodInfo* add; // 0x38
 		::System::Int32 start_idx; // 0x40
 		::System::Boolean is_static; // 0x44
 		::System::Void _ctor()

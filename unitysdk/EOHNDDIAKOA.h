@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/PamChatConditionType.h"
-class APDMIIEDMLI_CFHOMFLPNNO;
+class APDMIIEDMLI_CBCAJHAHHNI;
 namespace System { class String; }
 
-#define EOHNDDIAKOA_CTOR_OFFSET UNITYSDK_OFFSET(0x164D34C0)
-#define EOHNDDIAKOA_LJHBAAAIAFE_OFFSET UNITYSDK_OFFSET(0x164D3470)
-#define EOHNDDIAKOA__CREATECONDITION_OFFSET UNITYSDK_OFFSET(0x164D32D0)
+#define EOHNDDIAKOA_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA2450)
+#define EOHNDDIAKOA_LJHBAAAIAFE_OFFSET UNITYSDK_OFFSET(0x16FA2400)
+#define EOHNDDIAKOA__CREATECONDITION_OFFSET UNITYSDK_OFFSET(0x16FA2260)
 
-inline static constexpr unsigned int EOHNDDIAKOA_TypeDefinitionIndex = 64715;
+inline static constexpr unsigned int EOHNDDIAKOA_TypeDefinitionIndex = 65899;
 
 	class EOHNDDIAKOA
 	{
@@ -19,9 +19,9 @@ inline static constexpr unsigned int EOHNDDIAKOA_TypeDefinitionIndex = 64715;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EOHNDDIAKOA_CTOR_OFFSET))(this);
 		}
 
-		::APDMIIEDMLI_CFHOMFLPNNO* _CreateCondition(::RPG::GameCore::PamChatConditionType a1, ::System::String* a2)
+		::APDMIIEDMLI_CBCAJHAHHNI* _CreateCondition(::RPG::GameCore::PamChatConditionType a1, ::System::String* a2)
 		{
-			return ((::APDMIIEDMLI_CFHOMFLPNNO*(*)(::PVOID, ::RPG::GameCore::PamChatConditionType, ::System::String*))((::PBYTE)hIl2Cpp + EOHNDDIAKOA__CREATECONDITION_OFFSET))(this, a1, a2);
+			return ((::APDMIIEDMLI_CBCAJHAHHNI*(*)(::PVOID, ::RPG::GameCore::PamChatConditionType, ::System::String*))((::PBYTE)hIl2Cpp + EOHNDDIAKOA__CREATECONDITION_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void LJHBAAAIAFE(::System::UInt32 a1)

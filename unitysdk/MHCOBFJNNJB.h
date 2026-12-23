@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MHCOBFJNNJB_TypeDefinitionIndex = 43999;
+inline static constexpr unsigned int MHCOBFJNNJB_TypeDefinitionIndex = 44657;
 
 	struct alignas(4) MHCOBFJNNJB
 	{

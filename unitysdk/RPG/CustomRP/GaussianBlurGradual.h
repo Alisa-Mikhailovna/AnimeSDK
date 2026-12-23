@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int GaussianBlurGradual_TypeDefinitionIndex = 38742;
+	inline static constexpr unsigned int GaussianBlurGradual_TypeDefinitionIndex = 39402;
 
 	enum class GaussianBlurGradual : ::System::Int32
 	{

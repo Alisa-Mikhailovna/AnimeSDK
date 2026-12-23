@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GMPLIFIKJGC_TypeDefinitionIndex = 68117;
+inline static constexpr unsigned int GMPLIFIKJGC_TypeDefinitionIndex = 69309;
 
 	class GMPLIFIKJGC
 	{

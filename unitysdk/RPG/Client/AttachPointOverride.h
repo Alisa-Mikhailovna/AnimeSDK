@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_ATTACHPOINTOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0xD005B50)
+#define RPG_CLIENT_ATTACHPOINTOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0xD8F6430)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AttachPointOverride_TypeDefinitionIndex = 70308;
+	inline static constexpr unsigned int AttachPointOverride_TypeDefinitionIndex = 71510;
 
 	class AttachPointOverride : public ::System::Object
 	{

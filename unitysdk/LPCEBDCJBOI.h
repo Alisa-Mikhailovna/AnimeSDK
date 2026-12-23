@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LPCEBDCJBOI_TypeDefinitionIndex = 33736;
+inline static constexpr unsigned int LPCEBDCJBOI_TypeDefinitionIndex = 34494;
 
 	enum class LPCEBDCJBOI : ::System::Int32
 	{

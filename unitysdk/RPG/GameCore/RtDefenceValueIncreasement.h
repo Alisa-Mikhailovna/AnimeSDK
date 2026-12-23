@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtDefenceValueIncreasement; }
 
-#define RPG_GAMECORE_RTDEFENCEVALUEINCREASEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6EF90)
-#define RPG_GAMECORE_RTDEFENCEVALUEINCREASEMENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC6D560)
+#define RPG_GAMECORE_RTDEFENCEVALUEINCREASEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB16500)
+#define RPG_GAMECORE_RTDEFENCEVALUEINCREASEMENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB14AE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDefenceValueIncreasement_TypeDefinitionIndex = 18227;
+	inline static constexpr unsigned int RtDefenceValueIncreasement_TypeDefinitionIndex = 18847;
 
 	class RtDefenceValueIncreasement : public ::RPG::GameCore::JsonConfig
 	{

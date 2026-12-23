@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ST_Side_OverrideVision; }
 namespace RPG::GameCore { class VisionBaseConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ST_SIDE_OVERRIDEVISION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC98380)
-#define RPG_GAMECORE_ST_SIDE_OVERRIDEVISION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC98390)
-#define RPG_GAMECORE_ST_SIDE_OVERRIDEVISION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC98350)
+#define RPG_GAMECORE_ST_SIDE_OVERRIDEVISION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB3F630)
+#define RPG_GAMECORE_ST_SIDE_OVERRIDEVISION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB3F640)
+#define RPG_GAMECORE_ST_SIDE_OVERRIDEVISION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB3F600)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_Side_OverrideVision_TypeDefinitionIndex = 20440;
+	inline static constexpr unsigned int ST_Side_OverrideVision_TypeDefinitionIndex = 21087;
 
 	class ST_Side_OverrideVision : public ::RPG::GameCore::STTaskConfig
 	{

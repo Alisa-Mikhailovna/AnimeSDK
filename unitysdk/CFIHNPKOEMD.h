@@ -4,10 +4,10 @@
 #include "unitysdk/AKNEHPCANEM.h"
 class LCJIAMCDDFL;
 
-#define CFIHNPKOEMD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD5FC1F0)
-#define CFIHNPKOEMD_CTOR_OFFSET UNITYSDK_OFFSET(0xD5FC380)
+#define CFIHNPKOEMD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xDFE9070)
+#define CFIHNPKOEMD_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE9210)
 
-inline static constexpr unsigned int CFIHNPKOEMD_TypeDefinitionIndex = 64056;
+inline static constexpr unsigned int CFIHNPKOEMD_TypeDefinitionIndex = 65233;
 
 	class CFIHNPKOEMD : public ::System::Object
 	{

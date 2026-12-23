@@ -13,34 +13,34 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_CCTOR_OFFSET UNITYSDK_OFFSET(0x203FCD20)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_CREATE_OFFSET UNITYSDK_OFFSET(0x203F43D0)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_CTOR_OFFSET UNITYSDK_OFFSET(0x203FCE20)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_GETRESULT_OFFSET UNITYSDK_OFFSET(0x203FCE30)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0x203FD010)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_GET_NEXTNODE_OFFSET UNITYSDK_OFFSET(0x203FCD10)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x203FD1F0)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0x203FD190)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_TRYRETURN_OFFSET UNITYSDK_OFFSET(0x203FCF80)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_UNSAFEGETSTATUS_OFFSET UNITYSDK_OFFSET(0x203FD110)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_CCTOR_OFFSET UNITYSDK_OFFSET(0x212F4EE0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_CREATE_OFFSET UNITYSDK_OFFSET(0x212ED3B0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_CTOR_OFFSET UNITYSDK_OFFSET(0x212F4FE0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_GETRESULT_OFFSET UNITYSDK_OFFSET(0x212F4FF0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0x212F51A0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_GET_NEXTNODE_OFFSET UNITYSDK_OFFSET(0x212F4ED0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x212F52A0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0x212F5280)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_TRYRETURN_OFFSET UNITYSDK_OFFSET(0x212F5110)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITWHILEPROMISE_UNSAFEGETSTATUS_OFFSET UNITYSDK_OFFSET(0x212F5230)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_WaitWhilePromise_TypeDefinitionIndex = 39185;
+	inline static constexpr unsigned int UniTask_WaitWhilePromise_TypeDefinitionIndex = 39844;
 
 	class UniTask_WaitWhilePromise : public ::System::Object
 	{
 	public:
 		::System::Threading::CancellationTokenRegistration cancellationTokenRegistration; // 0x10
-		::Cysharp::Threading::Tasks::UniTaskCompletionSourceCore_1<::System::Object*> core; // 0x28
+		::Cysharp::Threading::Tasks::UniTask_WaitWhilePromise* nextNode; // 0x28
+		::System::Threading::CancellationToken cancellationToken; // 0x30
+		::System::Func_1<::System::Boolean>* predicate; // 0x38
+		::Cysharp::Threading::Tasks::UniTaskCompletionSourceCore_1<::System::Object*> core; // 0x40
 		::System::Byte _padding0[0x20];
-		::System::Threading::CancellationToken cancellationToken; // 0x50
-		::System::Func_1<::System::Boolean>* predicate; // 0x58
-		::Cysharp::Threading::Tasks::UniTask_WaitWhilePromise* nextNode; // 0x60
 		::System::Boolean cancelImmediately; // 0x68
 		static ::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>* StaticGet_pool()
 		{
-			return (::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>*)UnitySDK::FromName("Cysharp.Threading.Tasks", "WaitWhilePromise")->GetStaticField(0x3A520);
+			return (::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>*)UnitySDK::FromName("Cysharp.Threading.Tasks", "WaitWhilePromise")->GetStaticField(0xF2A0);
 		}
 
 		static ::System::Void _cctor()

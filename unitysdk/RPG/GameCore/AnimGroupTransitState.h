@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimGroupTransitState_TypeDefinitionIndex = 57110;
+	inline static constexpr unsigned int AnimGroupTransitState_TypeDefinitionIndex = 58241;
 
 	enum class AnimGroupTransitState : ::System::Byte
 	{

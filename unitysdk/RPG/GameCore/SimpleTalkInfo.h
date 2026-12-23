@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SimpleTalkInfo; }
 
-#define RPG_GAMECORE_SIMPLETALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFBBD0)
-#define RPG_GAMECORE_SIMPLETALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECFB9E0)
+#define RPG_GAMECORE_SIMPLETALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC43550)
+#define RPG_GAMECORE_SIMPLETALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC43360)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SimpleTalkInfo_TypeDefinitionIndex = 24850;
+	inline static constexpr unsigned int SimpleTalkInfo_TypeDefinitionIndex = 25502;
 
 	class SimpleTalkInfo : public ::RPG::GameCore::JsonConfig
 	{

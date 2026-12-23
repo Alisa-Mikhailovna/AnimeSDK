@@ -5,7 +5,7 @@ namespace System::Threading { class CancellationTokenSource; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToObservable_1_CancellationTokenDisposable_TypeDefinitionIndex = 46729;
+	inline static constexpr unsigned int ToObservable_1_CancellationTokenDisposable_TypeDefinitionIndex = 47557;
 
 	template <typename T>
 	class ToObservable_1_CancellationTokenDisposable : public ::System::Object

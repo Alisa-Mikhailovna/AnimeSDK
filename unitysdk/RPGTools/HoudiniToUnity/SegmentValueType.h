@@ -3,7 +3,7 @@
 
 namespace RPGTools::HoudiniToUnity
 {
-	inline static constexpr unsigned int SegmentValueType_TypeDefinitionIndex = 47959;
+	inline static constexpr unsigned int SegmentValueType_TypeDefinitionIndex = 48805;
 
 	enum class SegmentValueType : ::System::Int32
 	{

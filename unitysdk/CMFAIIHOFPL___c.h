@@ -8,29 +8,29 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define CMFAIIHOFPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE36E110)
-#define CMFAIIHOFPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE36E140)
-#define CMFAIIHOFPL___C___INITPOINTCONTROLCONTEXT_B__7_0_OFFSET UNITYSDK_OFFSET(0xE36E150)
-#define CMFAIIHOFPL___C___PROCESSLINETRACEONVISIBLECHANGEDCLOSURE_B__27_0_OFFSET UNITYSDK_OFFSET(0xE36E1B0)
+#define CMFAIIHOFPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xED77390)
+#define CMFAIIHOFPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xED773C0)
+#define CMFAIIHOFPL___C___INITPOINTCONTROLCONTEXT_B__7_0_OFFSET UNITYSDK_OFFSET(0xED773D0)
+#define CMFAIIHOFPL___C___PROCESSLINETRACEONVISIBLECHANGEDCLOSURE_B__27_0_OFFSET UNITYSDK_OFFSET(0xED77430)
 
-inline static constexpr unsigned int CMFAIIHOFPL___c_TypeDefinitionIndex = 79497;
+inline static constexpr unsigned int CMFAIIHOFPL___c_TypeDefinitionIndex = 80742;
 
 	class CMFAIIHOFPL___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_2<::CMFAIIHOFPL*, ::HIOEAKHGILF*>** StaticGet___9__27_0()
 		{
-			return (::System::Action_2<::CMFAIIHOFPL*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35130);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35138);
+			return (::System::Action_2<::CMFAIIHOFPL*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC740);
 		}
 
 		static ::System::Comparison_1<::KEHLFNHAMLA>** StaticGet___9__7_0()
 		{
-			return (::System::Comparison_1<::KEHLFNHAMLA>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35140);
+			return (::System::Comparison_1<::KEHLFNHAMLA>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC748);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC750);
 		}
 
 		static ::System::Void _cctor()

@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Return_1_TypeDefinitionIndex = 46575;
+	inline static constexpr unsigned int Return_1_TypeDefinitionIndex = 47403;
 
 	template <typename T>
 	class Return_1 : public ::System::Object

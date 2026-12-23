@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByComparePropPuzzleCreated; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JEJOPNGDFIM_CTOR_OFFSET UNITYSDK_OFFSET(0xB9743A0)
-#define JEJOPNGDFIM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9743D0)
+#define JEJOPNGDFIM_CTOR_OFFSET UNITYSDK_OFFSET(0xC058140)
+#define JEJOPNGDFIM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC058170)
 
-inline static constexpr unsigned int JEJOPNGDFIM_TypeDefinitionIndex = 54296;
+inline static constexpr unsigned int JEJOPNGDFIM_TypeDefinitionIndex = 55425;
 
 	class JEJOPNGDFIM
 	{

@@ -7,11 +7,11 @@ namespace RPGTools::Octree::Generation { class OctreeAreaData; }
 namespace RPGTools::Octree::Generation { class OctreeLinkData; }
 namespace System { class String; }
 
-#define RPGTOOLS_OCTREE_GENERATION_OCTREEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF376C00)
+#define RPGTOOLS_OCTREE_GENERATION_OCTREEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD4A530)
 
 namespace RPGTools::Octree::Generation
 {
-	inline static constexpr unsigned int OctreeData_TypeDefinitionIndex = 49935;
+	inline static constexpr unsigned int OctreeData_TypeDefinitionIndex = 50797;
 
 	class OctreeData : public ::System::Object
 	{

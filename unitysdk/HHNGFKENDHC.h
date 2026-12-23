@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimPlayerStateListenerConfig; }
 
-#define HHNGFKENDHC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC90B00)
+#define HHNGFKENDHC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB01AE0)
 
-inline static constexpr unsigned int HHNGFKENDHC_TypeDefinitionIndex = 44301;
+inline static constexpr unsigned int HHNGFKENDHC_TypeDefinitionIndex = 44959;
 
 	class HHNGFKENDHC : public ::System::Object
 	{

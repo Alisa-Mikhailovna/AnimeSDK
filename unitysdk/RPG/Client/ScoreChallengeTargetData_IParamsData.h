@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ScoreChallengeTargetData_IParamsData_TypeDefinitionIndex = 64554;
+	inline static constexpr unsigned int ScoreChallengeTargetData_IParamsData_TypeDefinitionIndex = 65736;
 
 	class ScoreChallengeTargetData_IParamsData
 	{

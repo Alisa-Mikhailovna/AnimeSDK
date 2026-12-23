@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DOFJEBICGJI_CTOR_OFFSET UNITYSDK_OFFSET(0x12DE05D0)
+#define DOFJEBICGJI_CTOR_OFFSET UNITYSDK_OFFSET(0x13E97840)
 
-inline static constexpr unsigned int DOFJEBICGJI_TypeDefinitionIndex = 84054;
+inline static constexpr unsigned int DOFJEBICGJI_TypeDefinitionIndex = 86714;
 
 	class DOFJEBICGJI : public ::System::Object
 	{

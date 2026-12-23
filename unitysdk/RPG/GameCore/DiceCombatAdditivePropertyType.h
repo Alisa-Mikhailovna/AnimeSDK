@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatAdditivePropertyType_TypeDefinitionIndex = 16244;
+	inline static constexpr unsigned int DiceCombatAdditivePropertyType_TypeDefinitionIndex = 16614;
 
 	enum class DiceCombatAdditivePropertyType : ::System::Int32
 	{

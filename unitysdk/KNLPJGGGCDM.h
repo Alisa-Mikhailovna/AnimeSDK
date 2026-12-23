@@ -5,10 +5,10 @@ namespace RPG::GameCore { class AIDecisionUnitConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KNLPJGGGCDM_DKHGHEEEOBD_OFFSET UNITYSDK_OFFSET(0xBDDB140)
-#define KNLPJGGGCDM_LPHILBLGOFN_OFFSET UNITYSDK_OFFSET(0xBDDADB0)
+#define KNLPJGGGCDM_DKHGHEEEOBD_OFFSET UNITYSDK_OFFSET(0xC4E5270)
+#define KNLPJGGGCDM_LPHILBLGOFN_OFFSET UNITYSDK_OFFSET(0xC4E4EE0)
 
-inline static constexpr unsigned int KNLPJGGGCDM_TypeDefinitionIndex = 58995;
+inline static constexpr unsigned int KNLPJGGGCDM_TypeDefinitionIndex = 60126;
 
 	struct alignas(4) KNLPJGGGCDM
 	{

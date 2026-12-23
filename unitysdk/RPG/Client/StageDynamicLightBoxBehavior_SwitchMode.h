@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageDynamicLightBoxBehavior_SwitchMode_TypeDefinitionIndex = 72934;
+	inline static constexpr unsigned int StageDynamicLightBoxBehavior_SwitchMode_TypeDefinitionIndex = 74145;
 
 	enum class StageDynamicLightBoxBehavior_SwitchMode : ::System::Int32
 	{

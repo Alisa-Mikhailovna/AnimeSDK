@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_EMOBLENDSHAPESCONFIG_BLENDSHAPESMOUTHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD7ACBC0)
+#define RPG_CLIENT_EMOBLENDSHAPESCONFIG_BLENDSHAPESMOUTHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE143B80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EmoBlendShapesConfig_BlendShapesMouthConfig_TypeDefinitionIndex = 61322;
+	inline static constexpr unsigned int EmoBlendShapesConfig_BlendShapesMouthConfig_TypeDefinitionIndex = 62459;
 
 	class EmoBlendShapesConfig_BlendShapesMouthConfig : public ::System::Object
 	{

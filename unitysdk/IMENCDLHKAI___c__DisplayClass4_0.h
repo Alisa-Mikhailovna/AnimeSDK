@@ -4,16 +4,16 @@
 class IMENCDLHKAI;
 namespace System { class Action; }
 
-#define IMENCDLHKAI___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB802210)
-#define IMENCDLHKAI___C__DISPLAYCLASS4_0__APPLYCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0xB802480)
+#define IMENCDLHKAI___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE86A50)
+#define IMENCDLHKAI___C__DISPLAYCLASS4_0__APPLYCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0xBE86CC0)
 
-inline static constexpr unsigned int IMENCDLHKAI___c__DisplayClass4_0_TypeDefinitionIndex = 59054;
+inline static constexpr unsigned int IMENCDLHKAI___c__DisplayClass4_0_TypeDefinitionIndex = 60186;
 
 	class IMENCDLHKAI___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::IMENCDLHKAI* __4__this; // 0x10
-		::System::Action* onSuccess; // 0x18
+		::System::Action* onSuccess; // 0x10
+		::IMENCDLHKAI* __4__this; // 0x18
 		::System::Int32 currentChangeIndex; // 0x20
 		::System::Void _ctor()
 		{

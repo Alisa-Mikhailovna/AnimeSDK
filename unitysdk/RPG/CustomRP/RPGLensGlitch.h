@@ -4,11 +4,11 @@
 namespace UnityEngine::Rendering { class FloatParameter; }
 namespace UnityEngine::Rendering { class Vector2Parameter; }
 
-#define RPG_CUSTOMRP_RPGLENSGLITCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE01680)
+#define RPG_CUSTOMRP_RPGLENSGLITCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC691D0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGLensGlitch_TypeDefinitionIndex = 38753;
+	inline static constexpr unsigned int RPGLensGlitch_TypeDefinitionIndex = 39413;
 
 	class RPGLensGlitch : public ::RPG::CustomRP::CustomVolumeComponent
 	{

@@ -8,13 +8,13 @@ namespace RPG::GameCore { class LittleGameDynamicVar; }
 namespace RPG::GameCore { class LittleGameEvent; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMCONVEYORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C2DE0)
-#define RPG_GAMECORE_FIVEDIMCONVEYORCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8C2DF0)
-#define RPG_GAMECORE_FIVEDIMCONVEYORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C2DB0)
+#define RPG_GAMECORE_FIVEDIMCONVEYORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7569E0)
+#define RPG_GAMECORE_FIVEDIMCONVEYORCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F7569F0)
+#define RPG_GAMECORE_FIVEDIMCONVEYORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7569B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimConveyorConfig_TypeDefinitionIndex = 18757;
+	inline static constexpr unsigned int FiveDimConveyorConfig_TypeDefinitionIndex = 19377;
 
 	class FiveDimConveyorConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

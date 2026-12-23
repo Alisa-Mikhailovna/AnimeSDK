@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DistrictAreaSoundTransform; }
 
-#define RPG_GAMECORE_DISTRICTAREASOUNDTRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E856550)
-#define RPG_GAMECORE_DISTRICTAREASOUNDTRANSFORM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E856400)
+#define RPG_GAMECORE_DISTRICTAREASOUNDTRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6EB4F0)
+#define RPG_GAMECORE_DISTRICTAREASOUNDTRANSFORM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6EB3A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DistrictAreaSoundTransform_TypeDefinitionIndex = 17431;
+	inline static constexpr unsigned int DistrictAreaSoundTransform_TypeDefinitionIndex = 18048;
 
 	class DistrictAreaSoundTransform : public ::RPG::GameCore::JsonConfig
 	{

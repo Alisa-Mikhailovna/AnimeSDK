@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int IColorState_TypeDefinitionIndex = 8029;
+	inline static constexpr unsigned int IColorState_TypeDefinitionIndex = 8072;
 
 	class IColorState
 	{

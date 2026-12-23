@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int PauseTimelineReason_TypeDefinitionIndex = 49541;
+	inline static constexpr unsigned int PauseTimelineReason_TypeDefinitionIndex = 50402;
 
 	enum class PauseTimelineReason : ::System::Int32
 	{

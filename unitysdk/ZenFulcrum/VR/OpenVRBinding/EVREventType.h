@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVREventType_TypeDefinitionIndex = 40154;
+	inline static constexpr unsigned int EVREventType_TypeDefinitionIndex = 40813;
 
 	enum class EVREventType : ::System::Int32
 	{

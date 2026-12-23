@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define TMPRO_TMP_TEXTELEMENT_LEGACY_CTOR_OFFSET UNITYSDK_OFFSET(0x205F5C10)
+#define TMPRO_TMP_TEXTELEMENT_LEGACY_CTOR_OFFSET UNITYSDK_OFFSET(0x214ED490)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_TextElement_Legacy_TypeDefinitionIndex = 45739;
+	inline static constexpr unsigned int TMP_TextElement_Legacy_TypeDefinitionIndex = 46567;
 
 	class TMP_TextElement_Legacy : public ::System::Object
 	{

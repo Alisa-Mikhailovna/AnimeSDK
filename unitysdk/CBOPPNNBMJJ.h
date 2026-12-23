@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StackStatusResistance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CBOPPNNBMJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCE1EE10)
-#define CBOPPNNBMJJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE1EE40)
+#define CBOPPNNBMJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD7D7F90)
+#define CBOPPNNBMJJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD7D7FC0)
 
-inline static constexpr unsigned int CBOPPNNBMJJ_TypeDefinitionIndex = 56852;
+inline static constexpr unsigned int CBOPPNNBMJJ_TypeDefinitionIndex = 57981;
 
 	class CBOPPNNBMJJ
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int Void_TypeDefinitionIndex = 38565;
+	inline static constexpr unsigned int Void_TypeDefinitionIndex = 39225;
 
 	struct alignas(4) Void
 	{

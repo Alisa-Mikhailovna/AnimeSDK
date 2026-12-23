@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 class FPHEGOFOLFM;
 namespace RPG::GameCore { class ActivityHipplenGameRow; }
 
-#define RPG_GAMECORE_ACTIVITYHIPPLENGAMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E575BE0)
-#define RPG_GAMECORE_ACTIVITYHIPPLENGAMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E575A90)
+#define RPG_GAMECORE_ACTIVITYHIPPLENGAMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F410610)
+#define RPG_GAMECORE_ACTIVITYHIPPLENGAMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4104C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHipplenGameRow_TypeDefinitionIndex = 11692;
+	inline static constexpr unsigned int ActivityHipplenGameRow_TypeDefinitionIndex = 12055;
 
 	class ActivityHipplenGameRow : public ::System::Object
 	{

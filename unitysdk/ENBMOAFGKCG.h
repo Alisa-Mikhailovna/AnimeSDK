@@ -5,17 +5,17 @@
 class ENBMOAFGKCG;
 class FCOEMCEDLNL;
 
-#define ENBMOAFGKCG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7F930)
-#define ENBMOAFGKCG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF7F730)
+#define ENBMOAFGKCG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFBB20)
+#define ENBMOAFGKCG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDFB920)
 
-inline static constexpr unsigned int ENBMOAFGKCG_TypeDefinitionIndex = 14079;
+inline static constexpr unsigned int ENBMOAFGKCG_TypeDefinitionIndex = 14445;
 
 	class ENBMOAFGKCG : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::LimaoNewsPostDisplayTag>* CNCKNJMHDIL; // 0x10
-		::System::UInt32 KMIBDJKKGDE; // 0x18
-		::System::UInt32 DGLJLJEHNNB; // 0x1C
+		::System::UInt32 DGLJLJEHNNB; // 0x18
+		::System::UInt32 KMIBDJKKGDE; // 0x1C
 		::System::UInt32 AEDOBNFDODI; // 0x20
 		::System::UInt32 KIFJECNOHDG; // 0x24
 		::System::Void _ctor()

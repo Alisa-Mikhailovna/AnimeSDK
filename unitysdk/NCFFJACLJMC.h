@@ -4,7 +4,7 @@ namespace RPG::GameCore { class FiveDimEffectItem; }
 namespace RPG::GameCore { class LittleGameEvent; }
 namespace System { class String; }
 
-inline static constexpr unsigned int NCFFJACLJMC_TypeDefinitionIndex = 44355;
+inline static constexpr unsigned int NCFFJACLJMC_TypeDefinitionIndex = 45013;
 
 	struct alignas(8) NCFFJACLJMC
 	{

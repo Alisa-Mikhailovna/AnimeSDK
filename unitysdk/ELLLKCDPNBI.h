@@ -6,9 +6,9 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ELLLKCDPNBI_HMENDFLGJHC_OFFSET UNITYSDK_OFFSET(0x1646FE50)
+#define ELLLKCDPNBI_HMENDFLGJHC_OFFSET UNITYSDK_OFFSET(0x16F338A0)
 
-inline static constexpr unsigned int ELLLKCDPNBI_TypeDefinitionIndex = 49216;
+inline static constexpr unsigned int ELLLKCDPNBI_TypeDefinitionIndex = 50073;
 
 	class ELLLKCDPNBI : public ::System::Object
 	{

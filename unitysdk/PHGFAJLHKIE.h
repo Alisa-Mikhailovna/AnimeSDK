@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/TextID.h"
 #include "unitysdk/System/Object.h"
 
-#define PHGFAJLHKIE_CTOR_OFFSET UNITYSDK_OFFSET(0xCB70A80)
+#define PHGFAJLHKIE_CTOR_OFFSET UNITYSDK_OFFSET(0xD38DA10)
 
-inline static constexpr unsigned int PHGFAJLHKIE_TypeDefinitionIndex = 83330;
+inline static constexpr unsigned int PHGFAJLHKIE_TypeDefinitionIndex = 85257;
 
 	class PHGFAJLHKIE : public ::System::Object
 	{

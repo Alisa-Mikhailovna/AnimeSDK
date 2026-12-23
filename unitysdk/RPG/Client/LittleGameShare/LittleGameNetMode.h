@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int LittleGameNetMode_TypeDefinitionIndex = 37792;
+	inline static constexpr unsigned int LittleGameNetMode_TypeDefinitionIndex = 38452;
 
 	enum class LittleGameNetMode : ::System::Byte
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueUnlockConfigRow; }
 
-#define RPG_GAMECORE_ROGUEUNLOCKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC57A80)
-#define RPG_GAMECORE_ROGUEUNLOCKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC57440)
+#define RPG_GAMECORE_ROGUEUNLOCKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFEBE0)
+#define RPG_GAMECORE_ROGUEUNLOCKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAFE5A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueUnlockConfigRow_TypeDefinitionIndex = 14873;
+	inline static constexpr unsigned int RogueUnlockConfigRow_TypeDefinitionIndex = 15241;
 
 	class RogueUnlockConfigRow : public ::System::Object
 	{

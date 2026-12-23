@@ -5,11 +5,11 @@ namespace HoudiniEngineUnity { class HEU_VolumeLayerPreset; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOUDINIENGINEUNITY_HEU_VOLUMECACHEPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB278A0)
+#define HOUDINIENGINEUNITY_HEU_VOLUMECACHEPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9431F0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_VolumeCachePreset_TypeDefinitionIndex = 41345;
+	inline static constexpr unsigned int HEU_VolumeCachePreset_TypeDefinitionIndex = 42003;
 
 	class HEU_VolumeCachePreset : public ::System::Object
 	{

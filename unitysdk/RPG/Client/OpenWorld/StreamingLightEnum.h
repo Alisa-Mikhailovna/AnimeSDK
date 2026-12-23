@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingLightEnum_TypeDefinitionIndex = 76169;
+	inline static constexpr unsigned int StreamingLightEnum_TypeDefinitionIndex = 77401;
 
 	enum class StreamingLightEnum : ::System::Int32
 	{

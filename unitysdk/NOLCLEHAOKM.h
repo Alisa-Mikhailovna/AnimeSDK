@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NOLCLEHAOKM_TypeDefinitionIndex = 32457;
+inline static constexpr unsigned int NOLCLEHAOKM_TypeDefinitionIndex = 33215;
 
 	enum class NOLCLEHAOKM : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		CEIKEGFHMJA = 10189,
-		CCBNDGAACKP = 10187,
-		MMIKOINKDMJ = 10186,
-		PDEGOAIKEMO = 10200,
-		BFBCFILMMGK = 10193,
-		CNHKENGIMIG = 10188,
-		JGDJDIAFBLD = 10184,
-		OBLIJPAEKKG = 10196,
-		FGFJDDIIPNL = 10195,
+		CCBNDGAACKP = 10197,
+		BFBCFILMMGK = 10185,
+		FGFJDDIIPNL = 10186,
+		OBLIJPAEKKG = 10194,
+		JGDJDIAFBLD = 10198,
+		PDEGOAIKEMO = 10192,
+		CEIKEGFHMJA = 10195,
+		MMIKOINKDMJ = 10196,
+		CNHKENGIMIG = 10199,
 	};

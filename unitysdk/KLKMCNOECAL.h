@@ -4,9 +4,9 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Object; }
 
-#define KLKMCNOECAL_CTOR_OFFSET UNITYSDK_OFFSET(0xBD77BD0)
+#define KLKMCNOECAL_CTOR_OFFSET UNITYSDK_OFFSET(0xC47B0C0)
 
-inline static constexpr unsigned int KLKMCNOECAL_TypeDefinitionIndex = 60574;
+inline static constexpr unsigned int KLKMCNOECAL_TypeDefinitionIndex = 61710;
 
 	class KLKMCNOECAL : public ::System::Object
 	{

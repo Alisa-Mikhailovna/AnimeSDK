@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DefineHPSharedGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IPPFDCPCMCD_CTOR_OFFSET UNITYSDK_OFFSET(0xB85B7A0)
-#define IPPFDCPCMCD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB85B7D0)
+#define IPPFDCPCMCD_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2F8D0)
+#define IPPFDCPCMCD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF2F900)
 
-inline static constexpr unsigned int IPPFDCPCMCD_TypeDefinitionIndex = 56264;
+inline static constexpr unsigned int IPPFDCPCMCD_TypeDefinitionIndex = 57393;
 
 	class IPPFDCPCMCD
 	{

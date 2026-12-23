@@ -3,7 +3,7 @@
 
 namespace VLB
 {
-	inline static constexpr unsigned int AttenuationEquation_TypeDefinitionIndex = 50057;
+	inline static constexpr unsigned int AttenuationEquation_TypeDefinitionIndex = 50921;
 
 	enum class AttenuationEquation : ::System::Int32
 	{

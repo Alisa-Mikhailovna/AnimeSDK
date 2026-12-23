@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerAutoLayoutTransferPerform; }
 
-#define AOHNNKDMBJA_CTOR_OFFSET UNITYSDK_OFFSET(0x16724890)
-#define AOHNNKDMBJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167248C0)
+#define AOHNNKDMBJA_CTOR_OFFSET UNITYSDK_OFFSET(0x17394720)
+#define AOHNNKDMBJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17394750)
 
-inline static constexpr unsigned int AOHNNKDMBJA_TypeDefinitionIndex = 56919;
+inline static constexpr unsigned int AOHNNKDMBJA_TypeDefinitionIndex = 58048;
 
 	class AOHNNKDMBJA
 	{

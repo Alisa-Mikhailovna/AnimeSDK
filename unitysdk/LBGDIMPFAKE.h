@@ -3,17 +3,17 @@
 #include "unitysdk/RPG/Client/LittleGameShare/CakeRaceCore/CakeRacePlayerState.h"
 #include "unitysdk/System/Object.h"
 
-#define LBGDIMPFAKE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A1A50)
+#define LBGDIMPFAKE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E51F0)
 
-inline static constexpr unsigned int LBGDIMPFAKE_TypeDefinitionIndex = 38159;
+inline static constexpr unsigned int LBGDIMPFAKE_TypeDefinitionIndex = 38819;
 
 	class LBGDIMPFAKE : public ::System::Object
 	{
 	public:
-		::System::Boolean KEOKEELBKHI; // 0x10
+		::System::UInt32 LJMNNBMALLL; // 0x10
+		::System::Boolean KEOKEELBKHI; // 0x14
 		::System::Byte _padding0[0x3];
-		::RPG::Client::LittleGameShare::CakeRaceCore::CakeRacePlayerState MEPFOEEGBEA; // 0x14
-		::System::UInt32 LJMNNBMALLL; // 0x18
+		::RPG::Client::LittleGameShare::CakeRaceCore::CakeRacePlayerState MEPFOEEGBEA; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LBGDIMPFAKE_CTOR_OFFSET))(this);

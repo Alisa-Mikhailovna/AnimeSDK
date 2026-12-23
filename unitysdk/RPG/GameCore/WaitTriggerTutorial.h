@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitTriggerTutorial; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITTRIGGERTUTORIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB65F0)
-#define RPG_GAMECORE_WAITTRIGGERTUTORIAL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB6600)
-#define RPG_GAMECORE_WAITTRIGGERTUTORIAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB65C0)
+#define RPG_GAMECORE_WAITTRIGGERTUTORIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD60560)
+#define RPG_GAMECORE_WAITTRIGGERTUTORIAL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD60570)
+#define RPG_GAMECORE_WAITTRIGGERTUTORIAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD60530)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitTriggerTutorial_TypeDefinitionIndex = 24833;
+	inline static constexpr unsigned int WaitTriggerTutorial_TypeDefinitionIndex = 25485;
 
 	class WaitTriggerTutorial : public ::RPG::GameCore::TaskConfig
 	{

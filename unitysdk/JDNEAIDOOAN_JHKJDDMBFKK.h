@@ -1,0 +1,32 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+class GDHCJAOOKDB;
+class HGGENLBDAPM;
+
+#define JDNEAIDOOAN_JHKJDDMBFKK_CTOR_OFFSET UNITYSDK_OFFSET(0x15A30)
+#define JDNEAIDOOAN_JHKJDDMBFKK_GDKGAGKKAJP_OFFSET UNITYSDK_OFFSET(0xC038130)
+
+inline static constexpr unsigned int JDNEAIDOOAN_JHKJDDMBFKK_TypeDefinitionIndex = 50861;
+
+	struct alignas(8) JDNEAIDOOAN_JHKJDDMBFKK
+	{
+		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x10
+		::System::Byte _padding0[0x4];
+		::HGGENLBDAPM* JCHFCNFHCMM; // 0x20
+		::System::Boolean CHIOEJFLMKD; // 0x28
+		::System::Byte _padding1[0x7];
+		::GDHCJAOOKDB* OLNAOJPNNGJ; // 0x30
+		::System::Void _ctor(::UnityEngine::Vector3 a1, ::HGGENLBDAPM* a2, ::System::Boolean a3, ::GDHCJAOOKDB* a4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::HGGENLBDAPM*, ::System::Boolean, ::GDHCJAOOKDB*))((::PBYTE)hIl2Cpp + JDNEAIDOOAN_JHKJDDMBFKK_CTOR_OFFSET))(this, a1, a2, a3, a4);
+		}
+
+		/*
+		static ::JDNEAIDOOAN_JHKJDDMBFKK GDKGAGKKAJP(::UnityEngine::Vector3 a1)
+		{
+			return ((::JDNEAIDOOAN_JHKJDDMBFKK(*)(::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + JDNEAIDOOAN_JHKJDDMBFKK_GDKGAGKKAJP_OFFSET))(a1);
+		}
+		*/
+
+	};

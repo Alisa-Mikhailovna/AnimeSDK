@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertOutlineDepthMode_TypeDefinitionIndex = 79928;
+	inline static constexpr unsigned int ComicDessertOutlineDepthMode_TypeDefinitionIndex = 81509;
 
 	enum class ComicDessertOutlineDepthMode : ::System::Int32
 	{

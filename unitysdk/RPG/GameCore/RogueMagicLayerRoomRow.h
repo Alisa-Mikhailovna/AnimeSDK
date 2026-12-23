@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMagicLayerRoomRow; }
 
-#define RPG_GAMECORE_ROGUEMAGICLAYERROOMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC1E420)
-#define RPG_GAMECORE_ROGUEMAGICLAYERROOMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC1E300)
+#define RPG_GAMECORE_ROGUEMAGICLAYERROOMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC55C0)
+#define RPG_GAMECORE_ROGUEMAGICLAYERROOMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAC54A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicLayerRoomRow_TypeDefinitionIndex = 15012;
+	inline static constexpr unsigned int RogueMagicLayerRoomRow_TypeDefinitionIndex = 15380;
 
 	class RogueMagicLayerRoomRow : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvAddAIHangUpInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CFNONEHHLAE_CTOR_OFFSET UNITYSDK_OFFSET(0xD606740)
-#define CFNONEHHLAE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD606770)
+#define CFNONEHHLAE_CTOR_OFFSET UNITYSDK_OFFSET(0xDFF79D0)
+#define CFNONEHHLAE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDFF7A00)
 
-inline static constexpr unsigned int CFNONEHHLAE_TypeDefinitionIndex = 53438;
+inline static constexpr unsigned int CFNONEHHLAE_TypeDefinitionIndex = 54551;
 
 	class CFNONEHHLAE
 	{

@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_NPCBODYEYECONFIG_EYETRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0xE472290)
+#define RPG_CLIENT_NPCBODYEYECONFIG_EYETRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0xEE28980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NpcBodyEyeConfig_EyeTransform_TypeDefinitionIndex = 61336;
+	inline static constexpr unsigned int NpcBodyEyeConfig_EyeTransform_TypeDefinitionIndex = 62473;
 
 	class NpcBodyEyeConfig_EyeTransform : public ::System::Object
 	{

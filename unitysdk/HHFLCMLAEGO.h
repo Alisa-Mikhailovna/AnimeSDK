@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureForbidAttackTriggerBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHFLCMLAEGO_CTOR_OFFSET UNITYSDK_OFFSET(0x16C17F90)
-#define HHFLCMLAEGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C17FC0)
+#define HHFLCMLAEGO_CTOR_OFFSET UNITYSDK_OFFSET(0x1778BA20)
+#define HHFLCMLAEGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1778BA50)
 
-inline static constexpr unsigned int HHFLCMLAEGO_TypeDefinitionIndex = 59136;
+inline static constexpr unsigned int HHFLCMLAEGO_TypeDefinitionIndex = 60268;
 
 	class HHFLCMLAEGO
 	{

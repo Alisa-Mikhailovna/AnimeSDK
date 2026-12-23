@@ -5,19 +5,19 @@ class IEIPFBGBBMH;
 namespace RPG::Client::NavMap::FiveDim { class CartographyFiveDim; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IEBPFGBHNGM_CPLDCCJBDOH_OFFSET UNITYSDK_OFFSET(0x16E58090)
-#define IEBPFGBHNGM_CTOR_OFFSET UNITYSDK_OFFSET(0x16E57940)
-#define IEBPFGBHNGM_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x16E580E0)
-#define IEBPFGBHNGM_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x16E57F00)
-#define IEBPFGBHNGM_SET_CURRENT_OFFSET UNITYSDK_OFFSET(0x16E580F0)
+#define IEBPFGBHNGM_CPLDCCJBDOH_OFFSET UNITYSDK_OFFSET(0x179DFC50)
+#define IEBPFGBHNGM_CTOR_OFFSET UNITYSDK_OFFSET(0x179DF500)
+#define IEBPFGBHNGM_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x179DFCA0)
+#define IEBPFGBHNGM_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x179DFAC0)
+#define IEBPFGBHNGM_SET_CURRENT_OFFSET UNITYSDK_OFFSET(0x179DFCB0)
 
-inline static constexpr unsigned int IEBPFGBHNGM_TypeDefinitionIndex = 76805;
+inline static constexpr unsigned int IEBPFGBHNGM_TypeDefinitionIndex = 78049;
 
 	class IEBPFGBHNGM : public ::System::Object
 	{
 	public:
-		::RPG::Client::NavMap::FiveDim::CartographyFiveDim* NJEIIMCMDFN; // 0x10
-		::System::Collections::Generic::List_1<::IEIPFBGBBMH*>* LFMPGKONJCH; // 0x18
+		::System::Collections::Generic::List_1<::IEIPFBGBBMH*>* LFMPGKONJCH; // 0x10
+		::RPG::Client::NavMap::FiveDim::CartographyFiveDim* NJEIIMCMDFN; // 0x18
 		::System::Int32 _Current_k__BackingField; // 0x20
 		::System::Void _ctor(::RPG::Client::NavMap::FiveDim::CartographyFiveDim* a1)
 		{

@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClockParkRaidRow; }
 
-#define RPG_GAMECORE_CLOCKPARKRAIDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7D0960)
-#define RPG_GAMECORE_CLOCKPARKRAIDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7D03B0)
+#define RPG_GAMECORE_CLOCKPARKRAIDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F690290)
+#define RPG_GAMECORE_CLOCKPARKRAIDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F68FCE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkRaidRow_TypeDefinitionIndex = 11208;
+	inline static constexpr unsigned int ClockParkRaidRow_TypeDefinitionIndex = 11540;
 
 	class ClockParkRaidRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 RaidMapinfo; // 0x10
-		::System::UInt32 RaidUnlockProgress; // 0x14
-		::System::UInt32 RaidID; // 0x18
+		::System::UInt32 RaidUnlockProgress; // 0x10
+		::System::UInt32 RaidID; // 0x14
+		::System::UInt32 RaidMapinfo; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CLOCKPARKRAIDROW_CTOR_OFFSET))(this);

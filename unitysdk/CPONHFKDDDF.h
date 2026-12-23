@@ -5,16 +5,16 @@
 class CPONHFKDDDF;
 class FCOEMCEDLNL;
 
-#define CPONHFKDDDF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEE8E80)
-#define CPONHFKDDDF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEE8D80)
+#define CPONHFKDDDF_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDA0040)
+#define CPONHFKDDDF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD9FF40)
 
-inline static constexpr unsigned int CPONHFKDDDF_TypeDefinitionIndex = 13874;
+inline static constexpr unsigned int CPONHFKDDDF_TypeDefinitionIndex = 14240;
 
 	class CPONHFKDDDF : public ::System::Object
 	{
 	public:
-		::System::UInt32 POAIHJCEKCF; // 0x10
-		::RPG::GameCore::HeartDialEmoType BNFEAFPEOIE; // 0x14
+		::RPG::GameCore::HeartDialEmoType BNFEAFPEOIE; // 0x10
+		::System::UInt32 POAIHJCEKCF; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CPONHFKDDDF_CTOR_OFFSET))(this);

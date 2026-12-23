@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define OOGENIBLDEB_CTOR_OFFSET UNITYSDK_OFFSET(0xC87D210)
-#define OOGENIBLDEB_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xC87D180)
+#define OOGENIBLDEB_CTOR_OFFSET UNITYSDK_OFFSET(0xD081E70)
+#define OOGENIBLDEB_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xD081DE0)
 
-inline static constexpr unsigned int OOGENIBLDEB_TypeDefinitionIndex = 84985;
+inline static constexpr unsigned int OOGENIBLDEB_TypeDefinitionIndex = 88344;
 
 	class OOGENIBLDEB : public ::System::Object
 	{

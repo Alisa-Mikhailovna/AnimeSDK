@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LELCKJPOPAO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2DD6D0)
+#define LELCKJPOPAO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F16DE80)
 
-inline static constexpr unsigned int LELCKJPOPAO_TypeDefinitionIndex = 10815;
+inline static constexpr unsigned int LELCKJPOPAO_TypeDefinitionIndex = 11106;
 
 	class LELCKJPOPAO : public ::System::Object
 	{

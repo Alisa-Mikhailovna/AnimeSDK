@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HLGICBNPGOO_LOFLKAKANFN_1_OFFSET UNITYSDK_OFFSET(0x16CB8DB0)
-#define HLGICBNPGOO_LOFLKAKANFN_OFFSET UNITYSDK_OFFSET(0x16CB8D70)
+#define HLGICBNPGOO_LOFLKAKANFN_1_OFFSET UNITYSDK_OFFSET(0x178360B0)
+#define HLGICBNPGOO_LOFLKAKANFN_OFFSET UNITYSDK_OFFSET(0x17836070)
 
-inline static constexpr unsigned int HLGICBNPGOO_TypeDefinitionIndex = 58389;
+inline static constexpr unsigned int HLGICBNPGOO_TypeDefinitionIndex = 59520;
 
 	struct alignas(4) HLGICBNPGOO
 	{

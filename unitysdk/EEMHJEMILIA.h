@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define EEMHJEMILIA_CTOR_OFFSET UNITYSDK_OFFSET(0x147FF070)
+#define EEMHJEMILIA_CTOR_OFFSET UNITYSDK_OFFSET(0x162D7420)
 
-inline static constexpr unsigned int EEMHJEMILIA_TypeDefinitionIndex = 49058;
+inline static constexpr unsigned int EEMHJEMILIA_TypeDefinitionIndex = 49911;
 
 	class EEMHJEMILIA : public ::UnityEngine::Playables::PlayableBehaviour
 	{

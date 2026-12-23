@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CIOAMNKJFGF_TypeDefinitionIndex = 25746;
+inline static constexpr unsigned int CIOAMNKJFGF_TypeDefinitionIndex = 26404;
 
 	enum class CIOAMNKJFGF : ::System::Int32
 	{

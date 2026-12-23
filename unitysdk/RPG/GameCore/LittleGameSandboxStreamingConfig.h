@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameSandboxStreamingConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXSTREAMINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA28B80)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXSTREAMINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA28940)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXSTREAMINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D3290)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXSTREAMINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D3040)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxStreamingConfig_TypeDefinitionIndex = 19099;
+	inline static constexpr unsigned int LittleGameSandboxStreamingConfig_TypeDefinitionIndex = 19719;
 
 	class LittleGameSandboxStreamingConfig : public ::RPG::GameCore::JsonConfig
 	{

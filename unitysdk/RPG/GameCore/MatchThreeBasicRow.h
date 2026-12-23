@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeBasicRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREEBASICROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA6EC60)
-#define RPG_GAMECORE_MATCHTHREEBASICROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA6E670)
+#define RPG_GAMECORE_MATCHTHREEBASICROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9190C0)
+#define RPG_GAMECORE_MATCHTHREEBASICROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F918AD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeBasicRow_TypeDefinitionIndex = 11968;
+	inline static constexpr unsigned int MatchThreeBasicRow_TypeDefinitionIndex = 12331;
 
 	class MatchThreeBasicRow : public ::System::Object
 	{

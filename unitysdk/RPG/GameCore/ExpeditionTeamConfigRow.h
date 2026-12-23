@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ExpeditionTeamConfigRow; }
 
-#define RPG_GAMECORE_EXPEDITIONTEAMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A0C60)
-#define RPG_GAMECORE_EXPEDITIONTEAMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8A0B40)
+#define RPG_GAMECORE_EXPEDITIONTEAMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F735A50)
+#define RPG_GAMECORE_EXPEDITIONTEAMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F735930)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionTeamConfigRow_TypeDefinitionIndex = 13327;
+	inline static constexpr unsigned int ExpeditionTeamConfigRow_TypeDefinitionIndex = 13693;
 
 	class ExpeditionTeamConfigRow : public ::System::Object
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FFMDBJLLDGD_TypeDefinitionIndex = 83425;
+inline static constexpr unsigned int FFMDBJLLDGD_TypeDefinitionIndex = 85352;
 
 	class FFMDBJLLDGD
 	{

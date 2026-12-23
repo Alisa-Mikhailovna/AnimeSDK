@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvRecoverTickValue; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVRECOVERTICKVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BB700)
-#define RPG_GAMECORE_ADVRECOVERTICKVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5BB740)
-#define RPG_GAMECORE_ADVRECOVERTICKVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BB6A0)
+#define RPG_GAMECORE_ADVRECOVERTICKVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4671E0)
+#define RPG_GAMECORE_ADVRECOVERTICKVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F467220)
+#define RPG_GAMECORE_ADVRECOVERTICKVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F467180)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvRecoverTickValue_TypeDefinitionIndex = 21364;
+	inline static constexpr unsigned int AdvRecoverTickValue_TypeDefinitionIndex = 22011;
 
 	class AdvRecoverTickValue : public ::RPG::GameCore::TaskConfig
 	{

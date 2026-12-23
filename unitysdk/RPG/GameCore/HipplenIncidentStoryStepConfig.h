@@ -6,13 +6,13 @@ namespace RPG::GameCore { class HipplenIncidentStepConfig; }
 namespace RPG::GameCore { class HipplenIncidentStoryStepConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HIPPLENINCIDENTSTORYSTEPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9816E0)
-#define RPG_GAMECORE_HIPPLENINCIDENTSTORYSTEPCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E9816F0)
-#define RPG_GAMECORE_HIPPLENINCIDENTSTORYSTEPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E981870)
+#define RPG_GAMECORE_HIPPLENINCIDENTSTORYSTEPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85B110)
+#define RPG_GAMECORE_HIPPLENINCIDENTSTORYSTEPCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F85B120)
+#define RPG_GAMECORE_HIPPLENINCIDENTSTORYSTEPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85B2A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenIncidentStoryStepConfig_TypeDefinitionIndex = 16971;
+	inline static constexpr unsigned int HipplenIncidentStoryStepConfig_TypeDefinitionIndex = 17586;
 
 	class HipplenIncidentStoryStepConfig : public ::RPG::GameCore::HipplenIncidentStepConfig
 	{

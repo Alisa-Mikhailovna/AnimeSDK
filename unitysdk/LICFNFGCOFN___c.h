@@ -4,18 +4,18 @@
 class LICFNFGCOFN;
 namespace System { class Object; }
 
-#define LICFNFGCOFN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC8C110)
-#define LICFNFGCOFN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC8C150)
-#define LICFNFGCOFN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FC8C160)
+#define LICFNFGCOFN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B6B0D0)
+#define LICFNFGCOFN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B6B110)
+#define LICFNFGCOFN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20B6B120)
 
-inline static constexpr unsigned int LICFNFGCOFN___c_TypeDefinitionIndex = 32978;
+inline static constexpr unsigned int LICFNFGCOFN___c_TypeDefinitionIndex = 33736;
 
 	class LICFNFGCOFN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35FB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E8C0);
 		}
 
 		static ::System::Void _cctor()

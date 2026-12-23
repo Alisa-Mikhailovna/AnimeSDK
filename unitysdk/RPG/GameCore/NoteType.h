@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NoteType_TypeDefinitionIndex = 17118;
+	inline static constexpr unsigned int NoteType_TypeDefinitionIndex = 17733;
 
 	enum class NoteType : ::System::Int32
 	{

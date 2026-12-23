@@ -3,9 +3,9 @@
 #include "unitysdk/FKNKNLGMACL.h"
 #include "unitysdk/System/Object.h"
 
-#define AOHCPPHPOLK_CTOR_OFFSET UNITYSDK_OFFSET(0x16724340)
+#define AOHCPPHPOLK_CTOR_OFFSET UNITYSDK_OFFSET(0x173941D0)
 
-inline static constexpr unsigned int AOHCPPHPOLK_TypeDefinitionIndex = 64664;
+inline static constexpr unsigned int AOHCPPHPOLK_TypeDefinitionIndex = 65848;
 
 	class AOHCPPHPOLK : public ::System::Object
 	{

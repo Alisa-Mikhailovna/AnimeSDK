@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKGOTOJUMPCOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xD522830)
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKGOTOJUMPCOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD522840)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKGOTOJUMPCOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xDE63820)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKGOTOJUMPCOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0xDE63830)
 
 namespace RPG::Client::Compliance::Ftc::DropLink
 {
-	inline static constexpr unsigned int FtcDropLinkGotoJumpCommand_TypeDefinitionIndex = 76991;
+	inline static constexpr unsigned int FtcDropLinkGotoJumpCommand_TypeDefinitionIndex = 78235;
 
 	class FtcDropLinkGotoJumpCommand : public ::System::Object
 	{

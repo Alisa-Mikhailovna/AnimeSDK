@@ -5,13 +5,13 @@
 class PAIJKCEOIJP;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HBBDEAKMAGA_CTOR_OFFSET UNITYSDK_OFFSET(0x16B27700)
-#define HBBDEAKMAGA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B27770)
-#define HBBDEAKMAGA_HLJACLAHEPH_OFFSET UNITYSDK_OFFSET(0x16B27910)
-#define HBBDEAKMAGA_MOOLLCMKOLP_OFFSET UNITYSDK_OFFSET(0x16B27B20)
-#define HBBDEAKMAGA_PHFNIBMMLAH_OFFSET UNITYSDK_OFFSET(0x16B27A10)
+#define HBBDEAKMAGA_CTOR_OFFSET UNITYSDK_OFFSET(0x17647FA0)
+#define HBBDEAKMAGA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17648010)
+#define HBBDEAKMAGA_HLJACLAHEPH_OFFSET UNITYSDK_OFFSET(0x176481B0)
+#define HBBDEAKMAGA_MOOLLCMKOLP_OFFSET UNITYSDK_OFFSET(0x176483C0)
+#define HBBDEAKMAGA_PHFNIBMMLAH_OFFSET UNITYSDK_OFFSET(0x176482B0)
 
-inline static constexpr unsigned int HBBDEAKMAGA_TypeDefinitionIndex = 81294;
+inline static constexpr unsigned int HBBDEAKMAGA_TypeDefinitionIndex = 83199;
 
 	class HBBDEAKMAGA : public ::System::Object
 	{
@@ -19,8 +19,8 @@ inline static constexpr unsigned int HBBDEAKMAGA_TypeDefinitionIndex = 81294;
 		::System::Collections::Generic::List_1<::PAIJKCEOIJP*>* IKMGNAONFMJ; // 0x10
 		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::PAIJKCEOIJP*>*>* IKLHJKCLHCF; // 0x18
 		::System::Int32 FLBNKDEDJPB; // 0x20
-		::System::Int32 GJENFEMGNAN; // 0x24
-		::System::Int32 EONBOLJMAIH; // 0x28
+		::System::Int32 EONBOLJMAIH; // 0x24
+		::System::Int32 GJENFEMGNAN; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HBBDEAKMAGA_CTOR_OFFSET))(this);

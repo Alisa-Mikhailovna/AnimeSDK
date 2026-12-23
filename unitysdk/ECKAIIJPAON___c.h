@@ -4,18 +4,18 @@
 class ECKAIIJPAON;
 namespace System { class Object; }
 
-#define ECKAIIJPAON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F551490)
-#define ECKAIIJPAON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5514D0)
-#define ECKAIIJPAON___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F5514E0)
+#define ECKAIIJPAON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20420DC0)
+#define ECKAIIJPAON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20420E00)
+#define ECKAIIJPAON___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20420E10)
 
-inline static constexpr unsigned int ECKAIIJPAON___c_TypeDefinitionIndex = 32771;
+inline static constexpr unsigned int ECKAIIJPAON___c_TypeDefinitionIndex = 33529;
 
 	class ECKAIIJPAON___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E760);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D560);
 		}
 
 		static ::System::Void _cctor()

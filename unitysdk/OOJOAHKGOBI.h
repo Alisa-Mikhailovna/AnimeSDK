@@ -5,19 +5,19 @@ namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Text; }
 
-#define OOJOAHKGOBI_CTOR_OFFSET UNITYSDK_OFFSET(0xC88CB30)
-#define OOJOAHKGOBI_JHKBGBMLBOI_OFFSET UNITYSDK_OFFSET(0xC88CA30)
+#define OOJOAHKGOBI_CTOR_OFFSET UNITYSDK_OFFSET(0xD091FD0)
+#define OOJOAHKGOBI_JHKBGBMLBOI_OFFSET UNITYSDK_OFFSET(0xD091ED0)
 
-inline static constexpr unsigned int OOJOAHKGOBI_TypeDefinitionIndex = 73628;
+inline static constexpr unsigned int OOJOAHKGOBI_TypeDefinitionIndex = 74839;
 
 	class OOJOAHKGOBI : public ::System::Object
 	{
 	public:
-		::UnityEngine::UI::Image* GBMPJLHLAJC; // 0x10
-		::UnityEngine::UI::Text* BJBIDNHJAMF; // 0x18
-		::UnityEngine::UI::Text* HOKNLLFPFNB; // 0x20
-		::UnityEngine::UI::Text* JHNKMEDDFLH; // 0x28
-		::UnityEngine::Transform* IEIDNLCEAJG; // 0x30
+		::UnityEngine::UI::Text* BJBIDNHJAMF; // 0x10
+		::UnityEngine::UI::Text* JHNKMEDDFLH; // 0x18
+		::UnityEngine::Transform* IEIDNLCEAJG; // 0x20
+		::UnityEngine::UI::Image* GBMPJLHLAJC; // 0x28
+		::UnityEngine::UI::Text* HOKNLLFPFNB; // 0x30
 		// static const ::System::String* BDACPPLKLGL; // 0x0
 		::System::Void _ctor()
 		{

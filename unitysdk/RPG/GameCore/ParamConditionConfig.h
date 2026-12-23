@@ -6,13 +6,13 @@ namespace RPG::GameCore { class MiConditionConfigBase; }
 namespace RPG::GameCore { class MiParameterConfigBase; }
 namespace RPG::GameCore { class ParamConditionConfig; }
 
-#define RPG_GAMECORE_PARAMCONDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB06F20)
-#define RPG_GAMECORE_PARAMCONDITIONCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB06F30)
-#define RPG_GAMECORE_PARAMCONDITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB06ED0)
+#define RPG_GAMECORE_PARAMCONDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B14F0)
+#define RPG_GAMECORE_PARAMCONDITIONCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9B1500)
+#define RPG_GAMECORE_PARAMCONDITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B14A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParamConditionConfig_TypeDefinitionIndex = 17258;
+	inline static constexpr unsigned int ParamConditionConfig_TypeDefinitionIndex = 17873;
 
 	class ParamConditionConfig : public ::RPG::GameCore::MiParameterConfigBase
 	{

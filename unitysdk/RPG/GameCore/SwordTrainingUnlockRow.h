@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwordTrainingUnlockRow; }
 
-#define RPG_GAMECORE_SWORDTRAININGUNLOCKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFF060)
-#define RPG_GAMECORE_SWORDTRAININGUNLOCKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDFEEA0)
+#define RPG_GAMECORE_SWORDTRAININGUNLOCKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA8C80)
+#define RPG_GAMECORE_SWORDTRAININGUNLOCKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCA8AC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingUnlockRow_TypeDefinitionIndex = 12529;
+	inline static constexpr unsigned int SwordTrainingUnlockRow_TypeDefinitionIndex = 12894;
 
 	class SwordTrainingUnlockRow : public ::System::Object
 	{

@@ -4,16 +4,16 @@
 namespace RPG::GameCore { class SetDynamicValueByBattleTargetProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LCGEGBAKGFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA7220)
-#define LCGEGBAKGFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEA73B0)
+#define LCGEGBAKGFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC5F0550)
+#define LCGEGBAKGFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5F06E0)
 
-inline static constexpr unsigned int LCGEGBAKGFJ_TypeDefinitionIndex = 59803;
+inline static constexpr unsigned int LCGEGBAKGFJ_TypeDefinitionIndex = 60937;
 
 	class LCGEGBAKGFJ
 	{
 	public:
-		::RPG::GameCore::StringHash IKPIIDMENNM; // 0x28
-		::RPG::GameCore::StringHash IOCKIKFGCLK; // 0x2C
+		::RPG::GameCore::StringHash IOCKIKFGCLK; // 0x28
+		::RPG::GameCore::StringHash IKPIIDMENNM; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetDynamicValueByBattleTargetProgress* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetDynamicValueByBattleTargetProgress*))((::PBYTE)hIl2Cpp + LCGEGBAKGFJ_CTOR_OFFSET))(this, a1, a2);

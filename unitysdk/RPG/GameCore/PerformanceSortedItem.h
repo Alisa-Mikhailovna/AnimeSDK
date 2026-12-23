@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceBackupConfig; }
 namespace RPG::GameCore { class PerformanceSortedItem; }
 
-#define RPG_GAMECORE_PERFORMANCESORTEDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB1FE70)
-#define RPG_GAMECORE_PERFORMANCESORTEDITEM_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB1FC10)
+#define RPG_GAMECORE_PERFORMANCESORTEDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CA4E0)
+#define RPG_GAMECORE_PERFORMANCESORTEDITEM_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9CA250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceSortedItem_TypeDefinitionIndex = 19222;
+	inline static constexpr unsigned int PerformanceSortedItem_TypeDefinitionIndex = 19843;
 
 	class PerformanceSortedItem : public ::RPG::GameCore::JsonConfig
 	{

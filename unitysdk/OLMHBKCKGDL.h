@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 class FFFELFKMJMN;
 
-inline static constexpr unsigned int OLMHBKCKGDL_TypeDefinitionIndex = 50565;
+inline static constexpr unsigned int OLMHBKCKGDL_TypeDefinitionIndex = 51422;
 
 	class OLMHBKCKGDL : public ::System::Object
 	{

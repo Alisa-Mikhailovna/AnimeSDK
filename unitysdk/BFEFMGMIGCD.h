@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterShaderSpeedEnable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BFEFMGMIGCD_CTOR_OFFSET UNITYSDK_OFFSET(0xB7EAF10)
-#define BFEFMGMIGCD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7EAF40)
+#define BFEFMGMIGCD_CTOR_OFFSET UNITYSDK_OFFSET(0xBF0BC20)
+#define BFEFMGMIGCD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF0BC50)
 
-inline static constexpr unsigned int BFEFMGMIGCD_TypeDefinitionIndex = 54385;
+inline static constexpr unsigned int BFEFMGMIGCD_TypeDefinitionIndex = 55514;
 
 	class BFEFMGMIGCD
 	{

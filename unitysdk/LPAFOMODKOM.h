@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CakeRaceBanDragCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPAFOMODKOM_CTOR_OFFSET UNITYSDK_OFFSET(0xC0772A0)
-#define LPAFOMODKOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0772D0)
+#define LPAFOMODKOM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E64E0)
+#define LPAFOMODKOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7E6510)
 
-inline static constexpr unsigned int LPAFOMODKOM_TypeDefinitionIndex = 53727;
+inline static constexpr unsigned int LPAFOMODKOM_TypeDefinitionIndex = 54855;
 
 	class LPAFOMODKOM
 	{

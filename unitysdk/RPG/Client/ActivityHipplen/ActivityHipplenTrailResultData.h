@@ -5,19 +5,19 @@
 namespace RPG::GameCore { class ActivityHipplenGameGradeRow; }
 namespace RPG::GameCore { class ActivityHipplenGrowthPhaseRow; }
 
-#define RPG_CLIENT_ACTIVITYHIPPLEN_ACTIVITYHIPPLENTRAILRESULTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD659C0)
-#define RPG_CLIENT_ACTIVITYHIPPLEN_ACTIVITYHIPPLENTRAILRESULTDATA_GET_GRADETEXT_OFFSET UNITYSDK_OFFSET(0xCD65B30)
-#define RPG_CLIENT_ACTIVITYHIPPLEN_ACTIVITYHIPPLENTRAILRESULTDATA_GET_PHASETEXT_OFFSET UNITYSDK_OFFSET(0xCD65AC0)
+#define RPG_CLIENT_ACTIVITYHIPPLEN_ACTIVITYHIPPLENTRAILRESULTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD647710)
+#define RPG_CLIENT_ACTIVITYHIPPLEN_ACTIVITYHIPPLENTRAILRESULTDATA_GET_GRADETEXT_OFFSET UNITYSDK_OFFSET(0xD647880)
+#define RPG_CLIENT_ACTIVITYHIPPLEN_ACTIVITYHIPPLENTRAILRESULTDATA_GET_PHASETEXT_OFFSET UNITYSDK_OFFSET(0xD647810)
 
 namespace RPG::Client::ActivityHipplen
 {
-	inline static constexpr unsigned int ActivityHipplenTrailResultData_TypeDefinitionIndex = 77833;
+	inline static constexpr unsigned int ActivityHipplenTrailResultData_TypeDefinitionIndex = 79077;
 
 	class ActivityHipplenTrailResultData : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ActivityHipplenGameGradeRow* _GradeRow; // 0x10
-		::RPG::GameCore::ActivityHipplenGrowthPhaseRow* _GrowthPhaseRow; // 0x18
+		::RPG::GameCore::ActivityHipplenGrowthPhaseRow* _GrowthPhaseRow; // 0x10
+		::RPG::GameCore::ActivityHipplenGameGradeRow* _GradeRow; // 0x18
 		::System::Void _ctor(::System::UInt32 a1, ::System::UInt32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYHIPPLEN_ACTIVITYHIPPLENTRAILRESULTDATA_CTOR_OFFSET))(this, a1, a2);

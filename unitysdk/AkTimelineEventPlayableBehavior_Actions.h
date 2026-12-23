@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkTimelineEventPlayableBehavior_Actions_TypeDefinitionIndex = 45950;
+inline static constexpr unsigned int AkTimelineEventPlayableBehavior_Actions_TypeDefinitionIndex = 46778;
 
 	enum class AkTimelineEventPlayableBehavior_Actions : ::System::Int32
 	{

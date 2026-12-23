@@ -6,23 +6,23 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class LevelCharacterLimbo; }
 
-#define RPG_GAMECORE_LEVELCHARACTERLIMBO_CLEAR_OFFSET UNITYSDK_OFFSET(0xF1E52D0)
-#define RPG_GAMECORE_LEVELCHARACTERLIMBO_CTOR_OFFSET UNITYSDK_OFFSET(0xF1E53C0)
-#define RPG_GAMECORE_LEVELCHARACTERLIMBO_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF1E5370)
-#define RPG_GAMECORE_LEVELCHARACTERLIMBO_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF1E5320)
-#define RPG_GAMECORE_LEVELCHARACTERLIMBO_INIT_OFFSET UNITYSDK_OFFSET(0xF1E5250)
+#define RPG_GAMECORE_LEVELCHARACTERLIMBO_CLEAR_OFFSET UNITYSDK_OFFSET(0xFBACBB0)
+#define RPG_GAMECORE_LEVELCHARACTERLIMBO_CTOR_OFFSET UNITYSDK_OFFSET(0xFBACCA0)
+#define RPG_GAMECORE_LEVELCHARACTERLIMBO_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xFBACC50)
+#define RPG_GAMECORE_LEVELCHARACTERLIMBO_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xFBACC00)
+#define RPG_GAMECORE_LEVELCHARACTERLIMBO_INIT_OFFSET UNITYSDK_OFFSET(0xFBACB30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelCharacterLimbo_TypeDefinitionIndex = 57990;
+	inline static constexpr unsigned int LevelCharacterLimbo_TypeDefinitionIndex = 59121;
 
 	class LevelCharacterLimbo : public ::CMPGEAFHHDC
 	{
 	public:
-		::RPG::GameCore::GameEntity* Attacker; // 0x18
-		::RPG::GameCore::GameEntity* Defender; // 0x20
-		::RPG::GameCore::FixPoint DefenderBeforeHP; // 0x28
-		::RPG::GameCore::FixPoint Damage; // 0x30
+		::RPG::GameCore::GameEntity* Defender; // 0x18
+		::RPG::GameCore::GameEntity* Attacker; // 0x20
+		::RPG::GameCore::FixPoint Damage; // 0x28
+		::RPG::GameCore::FixPoint DefenderBeforeHP; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LEVELCHARACTERLIMBO_CTOR_OFFSET))(this);

@@ -4,11 +4,11 @@
 namespace RPG::Client::ChenLingBattle { class Enchant; }
 namespace RPG::Client::ChenLingBattle { class Soldier; }
 
-#define RPG_CLIENT_CHENLINGBATTLE_SOLDIERENCHANTCHANGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD3C9AF0)
+#define RPG_CLIENT_CHENLINGBATTLE_SOLDIERENCHANTCHANGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDCB6730)
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int SoldierEnchantChangeData_TypeDefinitionIndex = 78576;
+	inline static constexpr unsigned int SoldierEnchantChangeData_TypeDefinitionIndex = 79821;
 
 	class SoldierEnchantChangeData : public ::System::Object
 	{

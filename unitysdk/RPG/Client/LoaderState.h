@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoaderState_TypeDefinitionIndex = 42359;
+	inline static constexpr unsigned int LoaderState_TypeDefinitionIndex = 43004;
 
 	enum class LoaderState : ::System::Int32
 	{

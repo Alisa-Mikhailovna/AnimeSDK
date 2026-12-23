@@ -4,18 +4,18 @@
 class DAEDLFEEGIB;
 namespace System { class Object; }
 
-#define DAEDLFEEGIB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F426B10)
-#define DAEDLFEEGIB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F426B50)
-#define DAEDLFEEGIB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F426B60)
+#define DAEDLFEEGIB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202F4510)
+#define DAEDLFEEGIB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202F4550)
+#define DAEDLFEEGIB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x202F4560)
 
-inline static constexpr unsigned int DAEDLFEEGIB___c_TypeDefinitionIndex = 35342;
+inline static constexpr unsigned int DAEDLFEEGIB___c_TypeDefinitionIndex = 36100;
 
 	class DAEDLFEEGIB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F160);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xBBB0);
 		}
 
 		static ::System::Void _cctor()

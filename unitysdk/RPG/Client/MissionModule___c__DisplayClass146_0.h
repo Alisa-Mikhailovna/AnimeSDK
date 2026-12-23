@@ -4,26 +4,26 @@
 namespace RPG::Client { class SubMissionData; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS146_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE177AC0)
-#define RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS146_0___REGISTERSINGLEFLOORCUSTOMVALUECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xE198140)
+#define RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS146_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEB27C20)
+#define RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS146_0___UNREGISTERSINGLEFLOORSAVEDVALUECALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xEB4A980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionModule___c__DisplayClass146_0_TypeDefinitionIndex = 68085;
+	inline static constexpr unsigned int MissionModule___c__DisplayClass146_0_TypeDefinitionIndex = 69276;
 
 	class MissionModule___c__DisplayClass146_0 : public ::System::Object
 	{
 	public:
-		::System::Predicate_1<::RPG::Client::SubMissionData*>* __9__0; // 0x10
-		::RPG::Client::SubMissionData* subMissionData; // 0x18
+		::RPG::Client::SubMissionData* subMissionData; // 0x10
+		::System::Predicate_1<::RPG::Client::SubMissionData*>* __9__0; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS146_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean __RegisterSingleFloorCustomValueCallback_b__0(::RPG::Client::SubMissionData* a1)
+		::System::Boolean __UnRegisterSingleFloorSavedValueCallback_b__0(::RPG::Client::SubMissionData* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::SubMissionData*))((::PBYTE)hIl2Cpp + RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS146_0___REGISTERSINGLEFLOORCUSTOMVALUECALLBACK_B__0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::SubMissionData*))((::PBYTE)hIl2Cpp + RPG_CLIENT_MISSIONMODULE___C__DISPLAYCLASS146_0___UNREGISTERSINGLEFLOORSAVEDVALUECALLBACK_B__0_OFFSET))(this, a1);
 		}
 
 	};

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class SummonUnitTriggerConfig; }
 namespace RPG::GameCore { class UnitCustomTriggerConfig; }
 namespace RPG::GameCore { class UnitHintTriggerConfig; }
 
-#define RPG_GAMECORE_SUMMONUNITTRIGGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEDFC0)
-#define RPG_GAMECORE_SUMMONUNITTRIGGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEBF60)
+#define RPG_GAMECORE_SUMMONUNITTRIGGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC97BC0)
+#define RPG_GAMECORE_SUMMONUNITTRIGGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC95B30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonUnitTriggerConfig_TypeDefinitionIndex = 17772;
+	inline static constexpr unsigned int SummonUnitTriggerConfig_TypeDefinitionIndex = 18392;
 
 	class SummonUnitTriggerConfig : public ::RPG::GameCore::JsonConfig
 	{

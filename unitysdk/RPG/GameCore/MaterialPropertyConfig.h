@@ -8,12 +8,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MaterialPropertyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATERIALPROPERTYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA78B80)
-#define RPG_GAMECORE_MATERIALPROPERTYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA78970)
+#define RPG_GAMECORE_MATERIALPROPERTYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F922FE0)
+#define RPG_GAMECORE_MATERIALPROPERTYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F922DD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MaterialPropertyConfig_TypeDefinitionIndex = 16673;
+	inline static constexpr unsigned int MaterialPropertyConfig_TypeDefinitionIndex = 17108;
 
 	class MaterialPropertyConfig : public ::RPG::GameCore::JsonConfig
 	{

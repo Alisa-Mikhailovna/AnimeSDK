@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Profile_TypeDefinitionIndex = 37659;
+	inline static constexpr unsigned int B2Profile_TypeDefinitionIndex = 38319;
 
 	struct alignas(4) B2Profile
 	{

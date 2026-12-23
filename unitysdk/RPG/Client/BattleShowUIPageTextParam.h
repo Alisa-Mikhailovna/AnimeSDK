@@ -6,18 +6,18 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_BATTLESHOWUIPAGETEXTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xD1C4390)
+#define RPG_CLIENT_BATTLESHOWUIPAGETEXTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xDA66400)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleShowUIPageTextParam_TypeDefinitionIndex = 73881;
+	inline static constexpr unsigned int BattleShowUIPageTextParam_TypeDefinitionIndex = 75092;
 
 	class BattleShowUIPageTextParam : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* ParamList; // 0x10
-		::System::String* SDFPath; // 0x18
-		::System::String* TextPath; // 0x20
+		::System::String* TextPath; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* ParamList; // 0x18
+		::System::String* SDFPath; // 0x20
 		::RPG::Client::TextID TextContent; // 0x28
 		::System::Void _ctor()
 		{

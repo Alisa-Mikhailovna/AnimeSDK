@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DepthBufferFormat_TypeDefinitionIndex = 36496;
+	inline static constexpr unsigned int DepthBufferFormat_TypeDefinitionIndex = 37254;
 
 	enum class DepthBufferFormat : ::System::Int32
 	{

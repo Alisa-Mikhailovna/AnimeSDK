@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ACTIVITYREWARDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xCEF67C0)
+#define RPG_CLIENT_ACTIVITYREWARDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD791FE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityRewardItem_TypeDefinitionIndex = 63105;
+	inline static constexpr unsigned int ActivityRewardItem_TypeDefinitionIndex = 64283;
 
 	class ActivityRewardItem : public ::System::Object
 	{

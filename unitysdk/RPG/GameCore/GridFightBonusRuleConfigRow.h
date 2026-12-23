@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightBonusRuleConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTBONUSRULECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E931FA0)
-#define RPG_GAMECORE_GRIDFIGHTBONUSRULECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E931E20)
+#define RPG_GAMECORE_GRIDFIGHTBONUSRULECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C21B0)
+#define RPG_GAMECORE_GRIDFIGHTBONUSRULECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C2030)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightBonusRuleConfigRow_TypeDefinitionIndex = 13741;
+	inline static constexpr unsigned int GridFightBonusRuleConfigRow_TypeDefinitionIndex = 14107;
 
 	class GridFightBonusRuleConfigRow : public ::System::Object
 	{

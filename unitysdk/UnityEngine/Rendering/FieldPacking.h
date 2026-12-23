@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int FieldPacking_TypeDefinitionIndex = 36500;
+	inline static constexpr unsigned int FieldPacking_TypeDefinitionIndex = 37258;
 
 	enum class FieldPacking : ::System::Int32
 	{

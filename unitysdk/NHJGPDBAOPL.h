@@ -4,9 +4,9 @@
 class OIBCPJPDBEF;
 namespace RPG::Client { class MapMappingInfoData; }
 
-#define NHJGPDBAOPL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC4A4730)
+#define NHJGPDBAOPL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCC4D560)
 
-inline static constexpr unsigned int NHJGPDBAOPL_TypeDefinitionIndex = 64372;
+inline static constexpr unsigned int NHJGPDBAOPL_TypeDefinitionIndex = 65550;
 
 	class NHJGPDBAOPL : public ::System::Object
 	{

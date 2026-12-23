@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GAANBJEPKKG_OINBDMGFFJL_OFFSET UNITYSDK_OFFSET(0x16867B10)
+#define GAANBJEPKKG_OINBDMGFFJL_OFFSET UNITYSDK_OFFSET(0x17366C30)
 
-inline static constexpr unsigned int GAANBJEPKKG_TypeDefinitionIndex = 50550;
+inline static constexpr unsigned int GAANBJEPKKG_TypeDefinitionIndex = 51407;
 
 	class GAANBJEPKKG : public ::System::Object
 	{

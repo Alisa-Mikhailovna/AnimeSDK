@@ -4,16 +4,16 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_AttackDamage; }
 
-#define JBHHMDOOLLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D872DA0)
-#define JBHHMDOOLLI_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D872DB0)
+#define JBHHMDOOLLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B5F90)
+#define JBHHMDOOLLI_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E6B5FA0)
 
-inline static constexpr unsigned int JBHHMDOOLLI_TypeDefinitionIndex = 37237;
+inline static constexpr unsigned int JBHHMDOOLLI_TypeDefinitionIndex = 37897;
 
 	class JBHHMDOOLLI : public ::AJBKGPOEBFG
 	{
 	public:
-		::EHMBINMCDGN* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::DiceCombatTaskConfig_AttackDamage* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::DiceCombatTaskConfig_AttackDamage* IGHAHBNLIJA; // 0x18
+		::EHMBINMCDGN* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::DiceCombatTaskConfig_AttackDamage* a1, ::EHMBINMCDGN* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatTaskConfig_AttackDamage*, ::EHMBINMCDGN*))((::PBYTE)hIl2Cpp + JBHHMDOOLLI_CTOR_OFFSET))(this, a1, a2);

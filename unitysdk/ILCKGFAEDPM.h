@@ -6,20 +6,20 @@
 namespace RPG::GameCore { class MatchThreeDragTutorial; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILCKGFAEDPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1747BDA0)
-#define ILCKGFAEDPM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1747BDB0)
-#define ILCKGFAEDPM_KKDPDKDICJN_OFFSET UNITYSDK_OFFSET(0x1747C250)
-#define ILCKGFAEDPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1747BE60)
-#define ILCKGFAEDPM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1747C2C0)
-#define ILCKGFAEDPM_TICK_OFFSET UNITYSDK_OFFSET(0x1747C310)
+#define ILCKGFAEDPM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE50380)
+#define ILCKGFAEDPM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE50390)
+#define ILCKGFAEDPM_KKDPDKDICJN_OFFSET UNITYSDK_OFFSET(0xBE50830)
+#define ILCKGFAEDPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE50440)
+#define ILCKGFAEDPM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE508A0)
+#define ILCKGFAEDPM_TICK_OFFSET UNITYSDK_OFFSET(0xBE508F0)
 
-inline static constexpr unsigned int ILCKGFAEDPM_TypeDefinitionIndex = 56356;
+inline static constexpr unsigned int ILCKGFAEDPM_TypeDefinitionIndex = 57485;
 
 	class ILCKGFAEDPM : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::MatchThreeDragTutorial* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::MatchThreeDragTutorial* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::MatchThreeDragTutorial* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::MatchThreeDragTutorial*))((::PBYTE)hIl2Cpp + ILCKGFAEDPM_CTOR_OFFSET))(this, a1, a2);

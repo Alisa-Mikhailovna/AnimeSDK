@@ -7,18 +7,18 @@ namespace RPG::GameCore { class AIDecisionBaseConfig; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JNABEFHEFAM_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9F8E0)
-#define JNABEFHEFAM_HOIEGOENFHG_OFFSET UNITYSDK_OFFSET(0xBA9FA70)
-#define JNABEFHEFAM_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xBA9FB40)
+#define JNABEFHEFAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC190470)
+#define JNABEFHEFAM_HOIEGOENFHG_OFFSET UNITYSDK_OFFSET(0xC190600)
+#define JNABEFHEFAM_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xC1906D0)
 
-inline static constexpr unsigned int JNABEFHEFAM_TypeDefinitionIndex = 55554;
+inline static constexpr unsigned int JNABEFHEFAM_TypeDefinitionIndex = 56683;
 
 	class JNABEFHEFAM : public ::JPEPPDMLPLG
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x10
+		::RPG::GameCore::AIDecisionBaseConfig* IGHAHBNLIJA; // 0x10
 		::System::Collections::Generic::List_1<::BEMKNPIFMBI*>* JGNOCCOBAGF; // 0x18
-		::RPG::GameCore::AIDecisionBaseConfig* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::AIDecisionBaseConfig* a1, ::RPG::GameCore::TaskContext* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::AIDecisionBaseConfig*, ::RPG::GameCore::TaskContext*))((::PBYTE)hIl2Cpp + JNABEFHEFAM_CTOR_OFFSET))(this, a1, a2);

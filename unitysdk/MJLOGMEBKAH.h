@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowPhaseUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MJLOGMEBKAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC228A60)
-#define MJLOGMEBKAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC228A90)
+#define MJLOGMEBKAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC9B7D30)
+#define MJLOGMEBKAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9B7D60)
 
-inline static constexpr unsigned int MJLOGMEBKAH_TypeDefinitionIndex = 48641;
+inline static constexpr unsigned int MJLOGMEBKAH_TypeDefinitionIndex = 49487;
 
 	class MJLOGMEBKAH
 	{

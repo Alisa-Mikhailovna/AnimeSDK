@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetFloorCustomBoolV2; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNCMCPBNBLL_CTOR_OFFSET UNITYSDK_OFFSET(0x126D20E0)
-#define DNCMCPBNBLL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x126D2110)
+#define DNCMCPBNBLL_CTOR_OFFSET UNITYSDK_OFFSET(0x137E5060)
+#define DNCMCPBNBLL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x137E5090)
 
-inline static constexpr unsigned int DNCMCPBNBLL_TypeDefinitionIndex = 54393;
+inline static constexpr unsigned int DNCMCPBNBLL_TypeDefinitionIndex = 55522;
 
 	class DNCMCPBNBLL
 	{

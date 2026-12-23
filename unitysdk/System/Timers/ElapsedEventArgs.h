@@ -3,7 +3,7 @@
 #include "unitysdk/System/DateTime.h"
 #include "unitysdk/System/EventArgs.h"
 
-#define SYSTEM_TIMERS_ELAPSEDEVENTARGS_CTOR_OFFSET UNITYSDK_OFFSET(0x2038ADE0)
+#define SYSTEM_TIMERS_ELAPSEDEVENTARGS_CTOR_OFFSET UNITYSDK_OFFSET(0x21284820)
 
 namespace System::Timers
 {

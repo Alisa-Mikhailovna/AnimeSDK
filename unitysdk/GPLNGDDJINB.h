@@ -5,17 +5,17 @@ namespace System { class String; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Text; }
 
-#define GPLNGDDJINB_CTOR_OFFSET UNITYSDK_OFFSET(0x16AE5E40)
-#define GPLNGDDJINB_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x16AE5D10)
-#define GPLNGDDJINB_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x16AE5D80)
+#define GPLNGDDJINB_CTOR_OFFSET UNITYSDK_OFFSET(0x1760EF50)
+#define GPLNGDDJINB_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x1760EE20)
+#define GPLNGDDJINB_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x1760EE90)
 
-inline static constexpr unsigned int GPLNGDDJINB_TypeDefinitionIndex = 74172;
+inline static constexpr unsigned int GPLNGDDJINB_TypeDefinitionIndex = 75382;
 
 	class GPLNGDDJINB : public ::LBAMBIMMJKB
 	{
 	public:
-		::UnityEngine::UI::Text* GPACJHAKGJJ; // 0x18
-		::UnityEngine::Transform* EAGKJGELBED; // 0x20
+		::UnityEngine::Transform* EAGKJGELBED; // 0x18
+		::UnityEngine::UI::Text* GPACJHAKGJJ; // 0x20
 		::UnityEngine::UI::Text* CMMFIGCPDIB; // 0x28
 		::System::Void _ctor()
 		{

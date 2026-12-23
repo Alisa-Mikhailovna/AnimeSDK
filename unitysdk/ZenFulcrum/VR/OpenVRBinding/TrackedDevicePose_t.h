@@ -6,7 +6,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int TrackedDevicePose_t_TypeDefinitionIndex = 40206;
+	inline static constexpr unsigned int TrackedDevicePose_t_TypeDefinitionIndex = 40865;
 
 	struct alignas(4) TrackedDevicePose_t
 	{

@@ -6,18 +6,18 @@ class FLGDGCPIHBP;
 class JAODHHPIKGJ;
 namespace UnityEngine { class GameObject; }
 
-#define DGMLPCOHFLK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBECF50)
-#define DGMLPCOHFLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBECFD0)
+#define DGMLPCOHFLK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA5CCF0)
+#define DGMLPCOHFLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5CDA0)
 
-inline static constexpr unsigned int DGMLPCOHFLK_TypeDefinitionIndex = 44176;
+inline static constexpr unsigned int DGMLPCOHFLK_TypeDefinitionIndex = 44834;
 
 	class DGMLPCOHFLK : public ::System::Object
 	{
 	public:
-		::JAODHHPIKGJ* MEALLCOMFFH; // 0x10
-		::UnityEngine::GameObject* HMFEPLJKFBA; // 0x18
-		::FLGDGCPIHBP* BKCDCIOHEJO; // 0x20
-		::GDJPCNLFDLN NMIOHOIPNKL; // 0x28
+		::UnityEngine::GameObject* HMFEPLJKFBA; // 0x10
+		::JAODHHPIKGJ* MEALLCOMFFH; // 0x18
+		::GDJPCNLFDLN NMIOHOIPNKL; // 0x20
+		::FLGDGCPIHBP* BKCDCIOHEJO; // 0x50
 		::System::Boolean LGLHFIKGEAH; // 0x58
 		::System::Void _ctor()
 		{

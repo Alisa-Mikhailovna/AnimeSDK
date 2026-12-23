@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetInCameraScreenScope; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KLEPNGEEKEN_CTOR_OFFSET UNITYSDK_OFFSET(0xBD70960)
-#define KLEPNGEEKEN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBD70990)
+#define KLEPNGEEKEN_CTOR_OFFSET UNITYSDK_OFFSET(0xC473900)
+#define KLEPNGEEKEN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC473930)
 
-inline static constexpr unsigned int KLEPNGEEKEN_TypeDefinitionIndex = 55885;
+inline static constexpr unsigned int KLEPNGEEKEN_TypeDefinitionIndex = 57014;
 
 	class KLEPNGEEKEN
 	{

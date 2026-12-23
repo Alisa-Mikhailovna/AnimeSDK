@@ -4,9 +4,9 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SCENEARTPREFABEXPORTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF47D550)
+#define SCENEARTPREFABEXPORTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFE51D50)
 
-inline static constexpr unsigned int SceneArtPrefabExportConfig_TypeDefinitionIndex = 48537;
+inline static constexpr unsigned int SceneArtPrefabExportConfig_TypeDefinitionIndex = 49383;
 
 	class SceneArtPrefabExportConfig : public ::UnityEngine::ScriptableObject
 	{

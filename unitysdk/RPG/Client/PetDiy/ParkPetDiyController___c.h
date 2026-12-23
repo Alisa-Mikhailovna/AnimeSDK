@@ -5,25 +5,25 @@ namespace RPG::Client::PetDiy { class PetDiyAreaInfo; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_PETDIY_PARKPETDIYCONTROLLER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE51AF30)
-#define RPG_CLIENT_PETDIY_PARKPETDIYCONTROLLER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE51AF60)
-#define RPG_CLIENT_PETDIY_PARKPETDIYCONTROLLER___C___INITAREAS_B__14_0_OFFSET UNITYSDK_OFFSET(0xE51AF70)
+#define RPG_CLIENT_PETDIY_PARKPETDIYCONTROLLER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEED2670)
+#define RPG_CLIENT_PETDIY_PARKPETDIYCONTROLLER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEED26A0)
+#define RPG_CLIENT_PETDIY_PARKPETDIYCONTROLLER___C___INITAREAS_B__14_0_OFFSET UNITYSDK_OFFSET(0xEED26B0)
 
 namespace RPG::Client::PetDiy
 {
-	inline static constexpr unsigned int ParkPetDiyController___c_TypeDefinitionIndex = 76626;
+	inline static constexpr unsigned int ParkPetDiyController___c_TypeDefinitionIndex = 77870;
 
 	class ParkPetDiyController___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::PetDiy::PetDiyAreaInfo*>** StaticGet___9__14_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PetDiy::PetDiyAreaInfo*>**)UnitySDK::FromName("RPG.Client.PetDiy", "<>c")->GetStaticField(0x28000);
+			return (::System::Comparison_1<::RPG::Client::PetDiy::PetDiyAreaInfo*>**)UnitySDK::FromName("RPG.Client.PetDiy", "<>c")->GetStaticField(0x30950);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.PetDiy", "<>c")->GetStaticField(0x28008);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.PetDiy", "<>c")->GetStaticField(0x30958);
 		}
 
 		static ::System::Void _cctor()

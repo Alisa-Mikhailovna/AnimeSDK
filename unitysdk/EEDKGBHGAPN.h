@@ -3,10 +3,10 @@
 #include "unitysdk/MMFOGJPOHGJ.h"
 namespace System { class String; }
 
-#define EEDKGBHGAPN_EMFHJDICJKL_OFFSET UNITYSDK_OFFSET(0x147E9B70)
-#define EEDKGBHGAPN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2DFF080)
+#define EEDKGBHGAPN_EMFHJDICJKL_OFFSET UNITYSDK_OFFSET(0x15D39490)
+#define EEDKGBHGAPN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2E25330)
 
-inline static constexpr unsigned int EEDKGBHGAPN_TypeDefinitionIndex = 69120;
+inline static constexpr unsigned int EEDKGBHGAPN_TypeDefinitionIndex = 70321;
 
 	struct alignas(4) EEDKGBHGAPN
 	{

@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 class LLPEOHPKGOM;
 namespace System { class String; }
 
-#define LLPEOHPKGOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E30D5B0)
-#define LLPEOHPKGOM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E30D5C0)
-#define LLPEOHPKGOM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E30D580)
+#define LLPEOHPKGOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F19DE30)
+#define LLPEOHPKGOM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F19DE40)
+#define LLPEOHPKGOM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F19DE00)
 
-inline static constexpr unsigned int LLPEOHPKGOM_TypeDefinitionIndex = 21641;
+inline static constexpr unsigned int LLPEOHPKGOM_TypeDefinitionIndex = 22288;
 
 	class LLPEOHPKGOM : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::System::String* BFLIFKBEOPJ; // 0x18
-		::System::UInt32 MNDFOPKBHKP; // 0x20
-		::RPG::GameCore::DesignerUserPrefsDomain POIELLDDNFM; // 0x24
+		::RPG::GameCore::DesignerUserPrefsDomain POIELLDDNFM; // 0x20
+		::System::UInt32 MNDFOPKBHKP; // 0x24
 		::System::Boolean JJODEAGKDOH; // 0x28
 		::System::Void _ctor()
 		{

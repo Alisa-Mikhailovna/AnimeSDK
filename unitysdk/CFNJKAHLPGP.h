@@ -4,16 +4,16 @@
 class CFNJKAHLPGP;
 class FCOEMCEDLNL;
 
-#define CFNJKAHLPGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC8A90)
-#define CFNJKAHLPGP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDC8970)
+#define CFNJKAHLPGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC2BAF0)
+#define CFNJKAHLPGP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC2B9D0)
 
-inline static constexpr unsigned int CFNJKAHLPGP_TypeDefinitionIndex = 15482;
+inline static constexpr unsigned int CFNJKAHLPGP_TypeDefinitionIndex = 15852;
 
 	class CFNJKAHLPGP : public ::System::Object
 	{
 	public:
-		::System::UInt32 ONJFGDGGKLG; // 0x10
-		::System::UInt32 FIJLEDEKBJP; // 0x14
+		::System::UInt32 FIJLEDEKBJP; // 0x10
+		::System::UInt32 ONJFGDGGKLG; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CFNJKAHLPGP_CTOR_OFFSET))(this);

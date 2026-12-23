@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesGameBingoSymbolRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESGAMEBINGOSYMBOLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3F6D0)
-#define RPG_GAMECORE_PLANETFESGAMEBINGOSYMBOLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3F5A0)
+#define RPG_GAMECORE_PLANETFESGAMEBINGOSYMBOLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E9CA0)
+#define RPG_GAMECORE_PLANETFESGAMEBINGOSYMBOLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E9B70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesGameBingoSymbolRow_TypeDefinitionIndex = 12305;
+	inline static constexpr unsigned int PlanetFesGameBingoSymbolRow_TypeDefinitionIndex = 12668;
 
 	class PlanetFesGameBingoSymbolRow : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCharacterDamageType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JDKEDADCOHB_CTOR_OFFSET UNITYSDK_OFFSET(0xB919BD0)
-#define JDKEDADCOHB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB919C00)
+#define JDKEDADCOHB_CTOR_OFFSET UNITYSDK_OFFSET(0xBFFAC90)
+#define JDKEDADCOHB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFFACC0)
 
-inline static constexpr unsigned int JDKEDADCOHB_TypeDefinitionIndex = 55652;
+inline static constexpr unsigned int JDKEDADCOHB_TypeDefinitionIndex = 56781;
 
 	class JDKEDADCOHB
 	{

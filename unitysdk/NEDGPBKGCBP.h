@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NEDGPBKGCBP_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3E2410)
-#define NEDGPBKGCBP_IAAOCKOEJEN_OFFSET UNITYSDK_OFFSET(0xC3E24B0)
-#define NEDGPBKGCBP_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xC3E2430)
+#define NEDGPBKGCBP_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBD4860)
+#define NEDGPBKGCBP_IAAOCKOEJEN_OFFSET UNITYSDK_OFFSET(0xCBD4900)
+#define NEDGPBKGCBP_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xCBD4880)
 
-inline static constexpr unsigned int NEDGPBKGCBP_TypeDefinitionIndex = 75452;
+inline static constexpr unsigned int NEDGPBKGCBP_TypeDefinitionIndex = 76686;
 
 	class NEDGPBKGCBP : public ::System::Object
 	{
 	public:
-		static ::System::UInt32* StaticGet_DDPPHNJFMIN()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("", "NEDGPBKGCBP")->GetStaticField(0x7DF0);
-		}
-
 		static ::System::UInt32* StaticGet_KMNAOJBJBNC()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("", "NEDGPBKGCBP")->GetStaticField(0x7DF4);
+			return (::System::UInt32*)UnitySDK::FromName("", "NEDGPBKGCBP")->GetStaticField(0x88D0);
+		}
+
+		static ::System::UInt32* StaticGet_DDPPHNJFMIN()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("", "NEDGPBKGCBP")->GetStaticField(0x88D4);
 		}
 
 		static ::System::Void _cctor()

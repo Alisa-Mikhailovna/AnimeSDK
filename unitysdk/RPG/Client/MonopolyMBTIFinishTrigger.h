@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/MonopolyEffectShowType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_MONOPOLYMBTIFINISHTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xE2DAEB0)
-#define RPG_CLIENT_MONOPOLYMBTIFINISHTRIGGER_TRIGGER_OFFSET UNITYSDK_OFFSET(0xE2F1110)
+#define RPG_CLIENT_MONOPOLYMBTIFINISHTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC8FCC0)
+#define RPG_CLIENT_MONOPOLYMBTIFINISHTRIGGER_TRIGGER_OFFSET UNITYSDK_OFFSET(0xECA5E70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonopolyMBTIFinishTrigger_TypeDefinitionIndex = 68174;
+	inline static constexpr unsigned int MonopolyMBTIFinishTrigger_TypeDefinitionIndex = 69366;
 
 	class MonopolyMBTIFinishTrigger : public ::System::Object
 	{

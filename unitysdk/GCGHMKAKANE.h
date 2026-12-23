@@ -5,10 +5,10 @@
 class GBKILNHHGLB;
 namespace RPG::Client { class RogueTournHexInfo; }
 
-#define GCGHMKAKANE_CTOR_OFFSET UNITYSDK_OFFSET(0x168A0F20)
-#define GCGHMKAKANE_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0x168A0F30)
+#define GCGHMKAKANE_CTOR_OFFSET UNITYSDK_OFFSET(0x173E71B0)
+#define GCGHMKAKANE_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0x173E71C0)
 
-inline static constexpr unsigned int GCGHMKAKANE_TypeDefinitionIndex = 69027;
+inline static constexpr unsigned int GCGHMKAKANE_TypeDefinitionIndex = 70228;
 
 	class GCGHMKAKANE : public ::JNDMECNAEDF
 	{

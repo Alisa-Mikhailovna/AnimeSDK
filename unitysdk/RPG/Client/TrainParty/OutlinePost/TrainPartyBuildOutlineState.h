@@ -3,7 +3,7 @@
 
 namespace RPG::Client::TrainParty::OutlinePost
 {
-	inline static constexpr unsigned int TrainPartyBuildOutlineState_TypeDefinitionIndex = 76518;
+	inline static constexpr unsigned int TrainPartyBuildOutlineState_TypeDefinitionIndex = 77762;
 
 	enum class TrainPartyBuildOutlineState : ::System::Int32
 	{

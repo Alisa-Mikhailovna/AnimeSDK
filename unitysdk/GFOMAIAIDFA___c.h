@@ -4,18 +4,18 @@
 class GFOMAIAIDFA;
 namespace System { class Object; }
 
-#define GFOMAIAIDFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7643C0)
-#define GFOMAIAIDFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F764400)
-#define GFOMAIAIDFA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F764410)
+#define GFOMAIAIDFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20635120)
+#define GFOMAIAIDFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20635160)
+#define GFOMAIAIDFA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20635170)
 
-inline static constexpr unsigned int GFOMAIAIDFA___c_TypeDefinitionIndex = 30012;
+inline static constexpr unsigned int GFOMAIAIDFA___c_TypeDefinitionIndex = 30772;
 
 	class GFOMAIAIDFA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD780);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69D10);
 		}
 
 		static ::System::Void _cctor()

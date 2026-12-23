@@ -5,12 +5,12 @@ namespace BansheeGz::BGSpline::Components { class BGCcMath; }
 namespace BansheeGz::BGSpline::Curve { class BGCurve; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARFLOWROAD_AWAKE_OFFSET UNITYSDK_OFFSET(0xD4D7310)
-#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARFLOWROAD_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D73C0)
+#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARFLOWROAD_AWAKE_OFFSET UNITYSDK_OFFSET(0xDE12710)
+#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARFLOWROAD_CTOR_OFFSET UNITYSDK_OFFSET(0xDE127F0)
 
 namespace RPG::Client::CityCarFlow
 {
-	inline static constexpr unsigned int MonoCityCarFlowRoad_TypeDefinitionIndex = 85106;
+	inline static constexpr unsigned int MonoCityCarFlowRoad_TypeDefinitionIndex = 88465;
 
 	class MonoCityCarFlowRoad : public ::UnityEngine::MonoBehaviour
 	{

@@ -8,21 +8,21 @@ class FCOEMCEDLNL;
 class LABIBNCBFCD;
 namespace System { class String; }
 
-#define LABIBNCBFCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2C39F0)
-#define LABIBNCBFCD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2C3760)
+#define LABIBNCBFCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F153CB0)
+#define LABIBNCBFCD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F153A20)
 
-inline static constexpr unsigned int LABIBNCBFCD_TypeDefinitionIndex = 11547;
+inline static constexpr unsigned int LABIBNCBFCD_TypeDefinitionIndex = 11910;
 
 	class LABIBNCBFCD : public ::System::Object
 	{
 	public:
 		::System::String* CIMMEBGNABD; // 0x10
 		::Il2CppArray<::System::String*>* FFCBLPDHCFO; // 0x18
-		::RPG::GameCore::FateEmergentBroadcastConditionType LOAGIPDPLFM; // 0x20
+		::System::UInt32 PKGJBPODCOG; // 0x20
+		::RPG::GameCore::FateEmergentBroadcastOverrideState BCNBKEAJDNG; // 0x24
+		::RPG::GameCore::FateEmergentBroadcastConditionType LOAGIPDPLFM; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID JGAICIJPHNO; // 0x28
-		::System::UInt32 PKGJBPODCOG; // 0x38
-		::RPG::GameCore::FateEmergentBroadcastOverrideState BCNBKEAJDNG; // 0x3C
+		::RPG::Client::TextID JGAICIJPHNO; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LABIBNCBFCD_CTOR_OFFSET))(this);

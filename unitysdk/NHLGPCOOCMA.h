@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NHLGPCOOCMA_TypeDefinitionIndex = 76744;
+inline static constexpr unsigned int NHLGPCOOCMA_TypeDefinitionIndex = 77988;
 
 	class NHLGPCOOCMA
 	{

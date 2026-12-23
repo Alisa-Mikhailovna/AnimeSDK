@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideEffectAutoLayout; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OCBDDGMOFNF_CTOR_OFFSET UNITYSDK_OFFSET(0xC65AB30)
-#define OCBDDGMOFNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC65AB60)
+#define OCBDDGMOFNF_CTOR_OFFSET UNITYSDK_OFFSET(0xCE73220)
+#define OCBDDGMOFNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE73250)
 
-inline static constexpr unsigned int OCBDDGMOFNF_TypeDefinitionIndex = 56269;
+inline static constexpr unsigned int OCBDDGMOFNF_TypeDefinitionIndex = 57398;
 
 	class OCBDDGMOFNF
 	{

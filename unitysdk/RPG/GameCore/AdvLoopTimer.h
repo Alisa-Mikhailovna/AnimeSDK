@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvLoopTimer; }
 namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_ADVLOOPTIMER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B2900)
-#define RPG_GAMECORE_ADVLOOPTIMER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5B2910)
-#define RPG_GAMECORE_ADVLOOPTIMER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5B28D0)
+#define RPG_GAMECORE_ADVLOOPTIMER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F45E3E0)
+#define RPG_GAMECORE_ADVLOOPTIMER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F45E3F0)
+#define RPG_GAMECORE_ADVLOOPTIMER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F45E3B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvLoopTimer_TypeDefinitionIndex = 21572;
+	inline static constexpr unsigned int AdvLoopTimer_TypeDefinitionIndex = 22219;
 
 	class AdvLoopTimer : public ::RPG::GameCore::TaskConfig
 	{

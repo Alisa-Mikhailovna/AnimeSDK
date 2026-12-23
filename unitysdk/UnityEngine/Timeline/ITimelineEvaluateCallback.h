@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ITimelineEvaluateCallback_TypeDefinitionIndex = 39799;
+	inline static constexpr unsigned int ITimelineEvaluateCallback_TypeDefinitionIndex = 40458;
 
 	class ITimelineEvaluateCallback
 	{

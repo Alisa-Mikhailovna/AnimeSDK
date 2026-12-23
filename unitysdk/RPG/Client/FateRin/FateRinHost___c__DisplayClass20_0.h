@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_FATERIN_FATERINHOST___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD925710)
-#define RPG_CLIENT_FATERIN_FATERINHOST___C__DISPLAYCLASS20_0__TRANSFERANDAUTOSHOWMAINPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xD927700)
+#define RPG_CLIENT_FATERIN_FATERINHOST___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE26A8B0)
+#define RPG_CLIENT_FATERIN_FATERINHOST___C__DISPLAYCLASS20_0__TRANSFERANDAUTOSHOWMAINPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xE26C8B0)
 
 namespace RPG::Client::FateRin
 {
-	inline static constexpr unsigned int FateRinHost___c__DisplayClass20_0_TypeDefinitionIndex = 83307;
+	inline static constexpr unsigned int FateRinHost___c__DisplayClass20_0_TypeDefinitionIndex = 85234;
 
 	class FateRinHost___c__DisplayClass20_0 : public ::System::Object
 	{

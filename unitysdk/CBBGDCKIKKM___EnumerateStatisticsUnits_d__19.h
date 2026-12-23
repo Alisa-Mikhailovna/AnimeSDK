@@ -1,0 +1,69 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KPICGJFBGHG.h"
+#include "unitysdk/System/Object.h"
+class CBBGDCKIKKM;
+namespace System { class Object; }
+namespace System::Collections { class IEnumerator; }
+namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
+
+#define CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_CTOR_OFFSET UNITYSDK_OFFSET(0xD7AF540)
+#define CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xD7BDAC0)
+#define CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGRUNTIMEUNITDATA__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xD7BDCE0)
+#define CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGRUNTIMEUNITDATA__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xD7BDBF0)
+#define CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xD7BDD60)
+#define CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xD7BDC70)
+#define CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xD7BDC20)
+#define CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD7BDAB0)
+
+inline static constexpr unsigned int CBBGDCKIKKM___EnumerateStatisticsUnits_d__19_TypeDefinitionIndex = 87776;
+
+	class CBBGDCKIKKM___EnumerateStatisticsUnits_d__19 : public ::System::Object
+	{
+	public:
+		::CBBGDCKIKKM* __4__this; // 0x10
+		::System::Int32 __l__initialThreadId; // 0x18
+		::System::Int32 _i_5__2; // 0x1C
+		::System::Int32 __1__state; // 0x20
+		::KPICGJFBGHG __2__current; // 0x24
+		::System::Void _ctor(::System::Int32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_CTOR_OFFSET))(this, a1);
+		}
+
+		::System::Void System_IDisposable_Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_MOVENEXT_OFFSET))(this);
+		}
+
+		::KPICGJFBGHG System_Collections_Generic_IEnumerator_RPG_Client_LittleGame_BangbooVsChenling_BangbooVsChenlingRuntimeUnitData__get_Current()
+		{
+			return ((::KPICGJFBGHG(*)(::PVOID))((::PBYTE)hIl2Cpp + CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGRUNTIMEUNITDATA__GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerator_1<::KPICGJFBGHG>* System_Collections_Generic_IEnumerable_RPG_Client_LittleGame_BangbooVsChenling_BangbooVsChenlingRuntimeUnitData__GetEnumerator()
+		{
+			return ((::System::Collections::Generic::IEnumerator_1<::KPICGJFBGHG>*(*)(::PVOID))((::PBYTE)hIl2Cpp + CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGRUNTIMEUNITDATA__GETENUMERATOR_OFFSET))(this);
+		}
+
+		::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator()
+		{
+			return ((::System::Collections::IEnumerator*(*)(::PVOID))((::PBYTE)hIl2Cpp + CBBGDCKIKKM___ENUMERATESTATISTICSUNITS_D__19_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET))(this);
+		}
+
+	};

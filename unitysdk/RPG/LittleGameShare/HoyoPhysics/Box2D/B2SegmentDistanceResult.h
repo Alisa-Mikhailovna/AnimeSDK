@@ -4,7 +4,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SegmentDistanceResult_TypeDefinitionIndex = 37674;
+	inline static constexpr unsigned int B2SegmentDistanceResult_TypeDefinitionIndex = 38334;
 
 	struct alignas(4) B2SegmentDistanceResult
 	{

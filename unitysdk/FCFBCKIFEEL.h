@@ -5,9 +5,9 @@
 class ENEIHJJPNPI;
 namespace RPG::GameCore { class ComplexSkillAISourcePropertyFormation; }
 
-#define FCFBCKIFEEL_CAJCCHOMCLC_OFFSET UNITYSDK_OFFSET(0x165D17A0)
+#define FCFBCKIFEEL_CAJCCHOMCLC_OFFSET UNITYSDK_OFFSET(0x170EF3B0)
 
-inline static constexpr unsigned int FCFBCKIFEEL_TypeDefinitionIndex = 55526;
+inline static constexpr unsigned int FCFBCKIFEEL_TypeDefinitionIndex = 56655;
 
 	class FCFBCKIFEEL : public ::System::Object
 	{

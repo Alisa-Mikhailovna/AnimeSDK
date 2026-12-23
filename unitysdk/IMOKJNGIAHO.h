@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class UnBindPropsCablelines; }
 
-#define IMOKJNGIAHO_CTOR_OFFSET UNITYSDK_OFFSET(0xB8133F0)
-#define IMOKJNGIAHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB813420)
+#define IMOKJNGIAHO_CTOR_OFFSET UNITYSDK_OFFSET(0xBE9A920)
+#define IMOKJNGIAHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE9A950)
 
-inline static constexpr unsigned int IMOKJNGIAHO_TypeDefinitionIndex = 60108;
+inline static constexpr unsigned int IMOKJNGIAHO_TypeDefinitionIndex = 61244;
 
 	class IMOKJNGIAHO
 	{

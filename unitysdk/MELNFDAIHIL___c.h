@@ -4,18 +4,18 @@
 class MELNFDAIHIL;
 namespace System { class Object; }
 
-#define MELNFDAIHIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD5B8B0)
-#define MELNFDAIHIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5B8F0)
-#define MELNFDAIHIL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FD5B900)
+#define MELNFDAIHIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C3C970)
+#define MELNFDAIHIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C3C9B0)
+#define MELNFDAIHIL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20C3C9C0)
 
-inline static constexpr unsigned int MELNFDAIHIL___c_TypeDefinitionIndex = 35767;
+inline static constexpr unsigned int MELNFDAIHIL___c_TypeDefinitionIndex = 36525;
 
 	class MELNFDAIHIL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52240);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30710);
 		}
 
 		static ::System::Void _cctor()

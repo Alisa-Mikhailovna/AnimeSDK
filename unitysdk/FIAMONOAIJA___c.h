@@ -4,18 +4,18 @@
 class FIAMONOAIJA;
 namespace System { class Object; }
 
-#define FIAMONOAIJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F69A500)
-#define FIAMONOAIJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69A540)
-#define FIAMONOAIJA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F69A550)
+#define FIAMONOAIJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2056B830)
+#define FIAMONOAIJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2056B870)
+#define FIAMONOAIJA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2056B880)
 
-inline static constexpr unsigned int FIAMONOAIJA___c_TypeDefinitionIndex = 30400;
+inline static constexpr unsigned int FIAMONOAIJA___c_TypeDefinitionIndex = 31158;
 
 	class FIAMONOAIJA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x443F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50F00);
 		}
 
 		static ::System::Void _cctor()

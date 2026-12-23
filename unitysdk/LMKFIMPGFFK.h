@@ -3,19 +3,19 @@
 #include "unitysdk/BCFDAHOHJEA.h"
 namespace System { class String; }
 
-#define LMKFIMPGFFK_CCTOR_OFFSET UNITYSDK_OFFSET(0xC02ABD0)
-#define LMKFIMPGFFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC02ABA0)
-#define LMKFIMPGFFK_FKDFBDLNOEK_OFFSET UNITYSDK_OFFSET(0xC02AB50)
-#define LMKFIMPGFFK__ONBIND_OFFSET UNITYSDK_OFFSET(0xC02A770)
+#define LMKFIMPGFFK_CCTOR_OFFSET UNITYSDK_OFFSET(0xC797670)
+#define LMKFIMPGFFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC797640)
+#define LMKFIMPGFFK_FKDFBDLNOEK_OFFSET UNITYSDK_OFFSET(0xC7975F0)
+#define LMKFIMPGFFK__ONBIND_OFFSET UNITYSDK_OFFSET(0xC797200)
 
-inline static constexpr unsigned int LMKFIMPGFFK_TypeDefinitionIndex = 73479;
+inline static constexpr unsigned int LMKFIMPGFFK_TypeDefinitionIndex = 74690;
 
 	class LMKFIMPGFFK : public ::BCFDAHOHJEA
 	{
 	public:
 		static ::System::String** StaticGet_JFCMCPFPDFP()
 		{
-			return (::System::String**)UnitySDK::FromName("", "LMKFIMPGFFK")->GetStaticField(0x17010);
+			return (::System::String**)UnitySDK::FromName("", "LMKFIMPGFFK")->GetStaticField(0x76360);
 		}
 
 		::System::Void _ctor()

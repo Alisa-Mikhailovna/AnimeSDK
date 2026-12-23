@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareMonsterUniqueID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KFMJEHPHGKF_CTOR_OFFSET UNITYSDK_OFFSET(0xBC55AA0)
-#define KFMJEHPHGKF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBC55AD0)
+#define KFMJEHPHGKF_CTOR_OFFSET UNITYSDK_OFFSET(0xC342060)
+#define KFMJEHPHGKF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC342090)
 
-inline static constexpr unsigned int KFMJEHPHGKF_TypeDefinitionIndex = 55711;
+inline static constexpr unsigned int KFMJEHPHGKF_TypeDefinitionIndex = 56840;
 
 	class KFMJEHPHGKF
 	{

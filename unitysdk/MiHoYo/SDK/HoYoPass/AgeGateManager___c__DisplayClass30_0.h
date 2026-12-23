@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK::UI::OS { class IAlertDialog; }
 namespace System { class Action; }
 
-#define MIHOYO_SDK_HOYOPASS_AGEGATEMANAGER___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFD29B0)
-#define MIHOYO_SDK_HOYOPASS_AGEGATEMANAGER___C__DISPLAYCLASS30_0__SHOWAGEGATEBLOCKINGDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0x1CFD3F50)
+#define MIHOYO_SDK_HOYOPASS_AGEGATEMANAGER___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE0C530)
+#define MIHOYO_SDK_HOYOPASS_AGEGATEMANAGER___C__DISPLAYCLASS30_0__SHOWAGEGATEBLOCKINGDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0x1DE0DAD0)
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int AgeGateManager___c__DisplayClass30_0_TypeDefinitionIndex = 8274;
+	inline static constexpr unsigned int AgeGateManager___c__DisplayClass30_0_TypeDefinitionIndex = 8323;
 
 	class AgeGateManager___c__DisplayClass30_0 : public ::System::Object
 	{

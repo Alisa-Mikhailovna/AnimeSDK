@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IBubbleInfoGroupProvider_TypeDefinitionIndex = 64383;
+	inline static constexpr unsigned int IBubbleInfoGroupProvider_TypeDefinitionIndex = 65561;
 
 	class IBubbleInfoGroupProvider
 	{

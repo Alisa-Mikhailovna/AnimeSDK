@@ -5,10 +5,10 @@ class BKHHFIJCHEP;
 class LBKDBJPNCGI;
 namespace RPG::Client::DiceCombat { class DiceCombatStartPVPGameParam; }
 
-#define LBKDBJPNCGI___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE97730)
-#define LBKDBJPNCGI___C__DISPLAYCLASS38_0__STARTPVPGAME_B__0_OFFSET UNITYSDK_OFFSET(0xBE99240)
+#define LBKDBJPNCGI___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D6450)
+#define LBKDBJPNCGI___C__DISPLAYCLASS38_0__STARTPVPGAME_B__0_OFFSET UNITYSDK_OFFSET(0xC5D7F60)
 
-inline static constexpr unsigned int LBKDBJPNCGI___c__DisplayClass38_0_TypeDefinitionIndex = 78442;
+inline static constexpr unsigned int LBKDBJPNCGI___c__DisplayClass38_0_TypeDefinitionIndex = 79687;
 
 	class LBKDBJPNCGI___c__DisplayClass38_0 : public ::System::Object
 	{

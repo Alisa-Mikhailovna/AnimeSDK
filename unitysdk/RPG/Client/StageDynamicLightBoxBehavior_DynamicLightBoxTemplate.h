@@ -5,16 +5,19 @@
 #include "unitysdk/RPG/Client/StageDynamicLightBoxBehavior_Layout.h"
 #include "unitysdk/RPG/Client/StageDynamicLightBoxBehavior_SwitchMode.h"
 #include "unitysdk/System/Object.h"
+#include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
+#include "unitysdk/UnityEngine/Vector4.h"
 namespace System { class String; }
 namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_STAGEDYNAMICLIGHTBOXBEHAVIOR_DYNAMICLIGHTBOXTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0xEBB8340)
+#define RPG_CLIENT_STAGEDYNAMICLIGHTBOXBEHAVIOR_DYNAMICLIGHTBOXTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0xF52E8A0)
+#define RPG_CLIENT_STAGEDYNAMICLIGHTBOXBEHAVIOR_DYNAMICLIGHTBOXTEMPLATE_DCDCPJADDMF_OFFSET UNITYSDK_OFFSET(0xF52C5A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageDynamicLightBoxBehavior_DynamicLightBoxTemplate_TypeDefinitionIndex = 72936;
+	inline static constexpr unsigned int StageDynamicLightBoxBehavior_DynamicLightBoxTemplate_TypeDefinitionIndex = 74147;
 
 	class StageDynamicLightBoxBehavior_DynamicLightBoxTemplate : public ::System::Object
 	{
@@ -42,9 +45,17 @@ namespace RPG::Client
 		::System::Byte _padding1[0x3];
 		::RPG::Client::StageDynamicLightBoxBehavior_FormationAdaptiveMode AdaptiveMode; // 0x78
 		::UnityEngine::Vector2Int FormationAdaptiveSize; // 0x7C
+		::System::Byte _padding2[0x4];
+		::Il2CppArray<::UnityEngine::Color>* GradientPixelCache; // 0x88
+		::UnityEngine::Vector4 GradientMetaCache; // 0x90
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_STAGEDYNAMICLIGHTBOXBEHAVIOR_DYNAMICLIGHTBOXTEMPLATE_CTOR_OFFSET))(this);
+		}
+
+		::System::Void DCDCPJADDMF()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_STAGEDYNAMICLIGHTBOXBEHAVIOR_DYNAMICLIGHTBOXTEMPLATE_DCDCPJADDMF_OFFSET))(this);
 		}
 
 	};

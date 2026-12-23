@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelPathwayInfo; }
 namespace RPG::GameCore { class LevelPathwayLinkInfo; }
 
-#define RPG_GAMECORE_LEVELPATHWAYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA01F80)
-#define RPG_GAMECORE_LEVELPATHWAYINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA01F90)
-#define RPG_GAMECORE_LEVELPATHWAYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA02B10)
+#define RPG_GAMECORE_LEVELPATHWAYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8AC480)
+#define RPG_GAMECORE_LEVELPATHWAYINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8AC490)
+#define RPG_GAMECORE_LEVELPATHWAYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8AF3F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPathwayInfo_TypeDefinitionIndex = 17420;
+	inline static constexpr unsigned int LevelPathwayInfo_TypeDefinitionIndex = 18037;
 
 	class LevelPathwayInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueInstanceCacheManager_4_TypeDefinitionIndex = 69327;
+	inline static constexpr unsigned int RogueInstanceCacheManager_4_TypeDefinitionIndex = 70528;
 
 	template <typename T1, typename T2, typename T3, typename T4>
 	class RogueInstanceCacheManager_4

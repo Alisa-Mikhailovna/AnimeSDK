@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_ThriftSharedMemoryBufferType_TypeDefinitionIndex = 41463;
+	inline static constexpr unsigned int HAPI_ThriftSharedMemoryBufferType_TypeDefinitionIndex = 42121;
 
 	enum class HAPI_ThriftSharedMemoryBufferType : ::System::Int32
 	{

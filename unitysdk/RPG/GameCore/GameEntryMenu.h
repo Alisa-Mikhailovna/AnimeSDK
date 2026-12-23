@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GameEntryMenu; }
 
-#define RPG_GAMECORE_GAMEENTRYMENU_CTOR_OFFSET UNITYSDK_OFFSET(0x1E920D90)
-#define RPG_GAMECORE_GAMEENTRYMENU_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E90C020)
+#define RPG_GAMECORE_GAMEENTRYMENU_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B13A0)
+#define RPG_GAMECORE_GAMEENTRYMENU_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7A01C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameEntryMenu_TypeDefinitionIndex = 16622;
+	inline static constexpr unsigned int GameEntryMenu_TypeDefinitionIndex = 17057;
 
 	class GameEntryMenu : public ::RPG::GameCore::JsonConfig
 	{

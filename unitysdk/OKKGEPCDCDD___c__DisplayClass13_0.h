@@ -5,16 +5,16 @@
 class OKKGEPCDCDD;
 namespace System { template <typename T> class Action_1; }
 
-#define OKKGEPCDCDD___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E4000)
-#define OKKGEPCDCDD___C__DISPLAYCLASS13_0__REGISTERSANDBOXGAMEINITFINISH_B__0_OFFSET UNITYSDK_OFFSET(0xC7E4610)
+#define OKKGEPCDCDD___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCFDDBA0)
+#define OKKGEPCDCDD___C__DISPLAYCLASS13_0__REGISTERSANDBOXGAMEINITFINISH_B__0_OFFSET UNITYSDK_OFFSET(0xCFDE200)
 
-inline static constexpr unsigned int OKKGEPCDCDD___c__DisplayClass13_0_TypeDefinitionIndex = 61916;
+inline static constexpr unsigned int OKKGEPCDCDD___c__DisplayClass13_0_TypeDefinitionIndex = 63073;
 
 	class OKKGEPCDCDD___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
-		::OKKGEPCDCDD* __4__this; // 0x10
-		::System::Action_1<::RPG::Client::LittleGameSandboxCompletionResult>* callback; // 0x18
+		::System::Action_1<::RPG::Client::LittleGameSandboxCompletionResult>* callback; // 0x10
+		::OKKGEPCDCDD* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OKKGEPCDCDD___C__DISPLAYCLASS13_0_CTOR_OFFSET))(this);

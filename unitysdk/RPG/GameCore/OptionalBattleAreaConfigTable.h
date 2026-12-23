@@ -7,12 +7,12 @@ namespace RPG::GameCore { class OptionalBattleAreaConfigTable; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_OPTIONALBATTLEAREACONFIGTABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFE1E0)
-#define RPG_GAMECORE_OPTIONALBATTLEAREACONFIGTABLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAFE0E0)
+#define RPG_GAMECORE_OPTIONALBATTLEAREACONFIGTABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A87D0)
+#define RPG_GAMECORE_OPTIONALBATTLEAREACONFIGTABLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A86D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OptionalBattleAreaConfigTable_TypeDefinitionIndex = 19354;
+	inline static constexpr unsigned int OptionalBattleAreaConfigTable_TypeDefinitionIndex = 19981;
 
 	class OptionalBattleAreaConfigTable : public ::RPG::GameCore::JsonConfig
 	{

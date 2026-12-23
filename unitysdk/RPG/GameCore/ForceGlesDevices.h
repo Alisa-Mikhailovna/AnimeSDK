@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DeviceModelInfo; }
 namespace RPG::GameCore { class ForceGlesDevices; }
 namespace RPG::GameCore { class GraphicDeviceInfo; }
 
-#define RPG_GAMECORE_FORCEGLESDEVICES_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F3620)
-#define RPG_GAMECORE_FORCEGLESDEVICES_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F34C0)
+#define RPG_GAMECORE_FORCEGLESDEVICES_CTOR_OFFSET UNITYSDK_OFFSET(0x1F788D20)
+#define RPG_GAMECORE_FORCEGLESDEVICES_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F788BC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ForceGlesDevices_TypeDefinitionIndex = 18434;
+	inline static constexpr unsigned int ForceGlesDevices_TypeDefinitionIndex = 19054;
 
 	class ForceGlesDevices : public ::RPG::GameCore::JsonConfig
 	{

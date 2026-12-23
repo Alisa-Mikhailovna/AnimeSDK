@@ -6,17 +6,17 @@ class AkEnvironment_AkEnvironment_CompareBySelectionAlgorithm;
 namespace AK::Wwise { class AuxBus; }
 namespace UnityEngine { class Collider; }
 
-#define AKENVIRONMENT_AWAKE_OFFSET UNITYSDK_OFFSET(0x2083F0B0)
-#define AKENVIRONMENT_CCTOR_OFFSET UNITYSDK_OFFSET(0x2083F3F0)
-#define AKENVIRONMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2083F3B0)
-#define AKENVIRONMENT_GETAUXBUSID_OFFSET UNITYSDK_OFFSET(0x2083F320)
-#define AKENVIRONMENT_GETCOLLIDER_OFFSET UNITYSDK_OFFSET(0x2083F370)
-#define AKENVIRONMENT_GET_COLLIDER_OFFSET UNITYSDK_OFFSET(0x2083F090)
-#define AKENVIRONMENT_GET_M_AUXBUSID_OFFSET UNITYSDK_OFFSET(0x2083F150)
-#define AKENVIRONMENT_GET_VALUEGUID_OFFSET UNITYSDK_OFFSET(0x2083F1B0)
-#define AKENVIRONMENT_SET_COLLIDER_OFFSET UNITYSDK_OFFSET(0x2083F0A0)
+#define AKENVIRONMENT_AWAKE_OFFSET UNITYSDK_OFFSET(0x21735D70)
+#define AKENVIRONMENT_CCTOR_OFFSET UNITYSDK_OFFSET(0x217360B0)
+#define AKENVIRONMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x21736070)
+#define AKENVIRONMENT_GETAUXBUSID_OFFSET UNITYSDK_OFFSET(0x21735FE0)
+#define AKENVIRONMENT_GETCOLLIDER_OFFSET UNITYSDK_OFFSET(0x21736030)
+#define AKENVIRONMENT_GET_COLLIDER_OFFSET UNITYSDK_OFFSET(0x21735D50)
+#define AKENVIRONMENT_GET_M_AUXBUSID_OFFSET UNITYSDK_OFFSET(0x21735E10)
+#define AKENVIRONMENT_GET_VALUEGUID_OFFSET UNITYSDK_OFFSET(0x21735E70)
+#define AKENVIRONMENT_SET_COLLIDER_OFFSET UNITYSDK_OFFSET(0x21735D60)
 
-inline static constexpr unsigned int AkEnvironment_TypeDefinitionIndex = 45992;
+inline static constexpr unsigned int AkEnvironment_TypeDefinitionIndex = 46820;
 
 	class AkEnvironment : public ::UnityEngine::MonoBehaviour
 	{
@@ -29,14 +29,14 @@ inline static constexpr unsigned int AkEnvironment_TypeDefinitionIndex = 45992;
 		::System::Int32 priority; // 0x30
 		::System::Int32 auxBusIdInternal; // 0x34
 		::Il2CppArray<::System::Byte>* valueGuidInternal; // 0x38
-		static ::AkEnvironment_AkEnvironment_CompareBySelectionAlgorithm** StaticGet_s_compareBySelectionAlgorithm()
-		{
-			return (::AkEnvironment_AkEnvironment_CompareBySelectionAlgorithm**)UnitySDK::FromName("", "AkEnvironment")->GetStaticField(0x6D780);
-		}
-
 		static ::AkEnvironment_AkEnvironment_CompareByPriority** StaticGet_s_compareByPriority()
 		{
-			return (::AkEnvironment_AkEnvironment_CompareByPriority**)UnitySDK::FromName("", "AkEnvironment")->GetStaticField(0x6D788);
+			return (::AkEnvironment_AkEnvironment_CompareByPriority**)UnitySDK::FromName("", "AkEnvironment")->GetStaticField(0x51920);
+		}
+
+		static ::AkEnvironment_AkEnvironment_CompareBySelectionAlgorithm** StaticGet_s_compareBySelectionAlgorithm()
+		{
+			return (::AkEnvironment_AkEnvironment_CompareBySelectionAlgorithm**)UnitySDK::FromName("", "AkEnvironment")->GetStaticField(0x51928);
 		}
 
 		// static const ::System::Object MAX_NB_ENVIRONMENTS; // 0x0

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LaneSpecialType_TypeDefinitionIndex = 48109;
+inline static constexpr unsigned int LaneSpecialType_TypeDefinitionIndex = 48955;
 
 	enum class LaneSpecialType : ::System::Int32
 	{

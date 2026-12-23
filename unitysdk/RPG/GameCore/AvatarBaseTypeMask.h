@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarBaseTypeMask_TypeDefinitionIndex = 10445;
+	inline static constexpr unsigned int AvatarBaseTypeMask_TypeDefinitionIndex = 10736;
 
 	enum class AvatarBaseTypeMask : ::System::UInt32
 	{

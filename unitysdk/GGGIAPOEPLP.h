@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GGGIAPOEPLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BE850)
+#define GGGIAPOEPLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E601A30)
 
-inline static constexpr unsigned int GGGIAPOEPLP_TypeDefinitionIndex = 37397;
+inline static constexpr unsigned int GGGIAPOEPLP_TypeDefinitionIndex = 38057;
 
 	class GGGIAPOEPLP : public ::System::Object
 	{

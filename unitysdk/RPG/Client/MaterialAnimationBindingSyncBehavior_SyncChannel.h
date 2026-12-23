@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace UnityEngine { class MaterialAnimationBinding; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_MATERIALANIMATIONBINDINGSYNCBEHAVIOR_SYNCCHANNEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE024960)
+#define RPG_CLIENT_MATERIALANIMATIONBINDINGSYNCBEHAVIOR_SYNCCHANNEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE9E5A10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialAnimationBindingSyncBehavior_SyncChannel_TypeDefinitionIndex = 72258;
+	inline static constexpr unsigned int MaterialAnimationBindingSyncBehavior_SyncChannel_TypeDefinitionIndex = 73471;
 
 	class MaterialAnimationBindingSyncBehavior_SyncChannel : public ::System::Object
 	{

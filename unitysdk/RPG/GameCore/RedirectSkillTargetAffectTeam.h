@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RedirectSkillTargetAffectTeam_TypeDefinitionIndex = 25243;
+	inline static constexpr unsigned int RedirectSkillTargetAffectTeam_TypeDefinitionIndex = 25900;
 
 	enum class RedirectSkillTargetAffectTeam : ::System::Int32
 	{

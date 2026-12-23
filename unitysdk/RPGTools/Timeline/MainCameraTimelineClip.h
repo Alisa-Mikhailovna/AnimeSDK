@@ -9,13 +9,13 @@ namespace RPGTools::Timeline { class CameraData; }
 namespace RPGTools::Timeline { class MainCameraTimelineBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_MAINCAMERATIMELINECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3E92E0)
-#define RPGTOOLS_TIMELINE_MAINCAMERATIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3E94F0)
-#define RPGTOOLS_TIMELINE_MAINCAMERATIMELINECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF3E92D0)
+#define RPGTOOLS_TIMELINE_MAINCAMERATIMELINECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDBEDB0)
+#define RPGTOOLS_TIMELINE_MAINCAMERATIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDBEFC0)
+#define RPGTOOLS_TIMELINE_MAINCAMERATIMELINECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDBEDA0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int MainCameraTimelineClip_TypeDefinitionIndex = 49490;
+	inline static constexpr unsigned int MainCameraTimelineClip_TypeDefinitionIndex = 50351;
 
 	class MainCameraTimelineClip : public ::UnityEngine::Playables::PlayableAsset
 	{

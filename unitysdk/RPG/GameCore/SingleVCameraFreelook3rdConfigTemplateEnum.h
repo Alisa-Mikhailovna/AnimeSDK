@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SingleVCameraFreelook3rdConfigTemplateEnum_TypeDefinitionIndex = 25073;
+	inline static constexpr unsigned int SingleVCameraFreelook3rdConfigTemplateEnum_TypeDefinitionIndex = 25729;
 
 	enum class SingleVCameraFreelook3rdConfigTemplateEnum : ::System::Int32
 	{

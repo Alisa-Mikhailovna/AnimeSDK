@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Console_ButtonId_TypeDefinitionIndex = 47193;
+	inline static constexpr unsigned int MHYSDKC_Console_ButtonId_TypeDefinitionIndex = 48022;
 
 	enum class MHYSDKC_Console_ButtonId : ::System::Int32
 	{

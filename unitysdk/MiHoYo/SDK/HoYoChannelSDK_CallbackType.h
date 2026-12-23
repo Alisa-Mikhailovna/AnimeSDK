@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelSDK_CallbackType_TypeDefinitionIndex = 47576;
+	inline static constexpr unsigned int HoYoChannelSDK_CallbackType_TypeDefinitionIndex = 48407;
 
 	enum class HoYoChannelSDK_CallbackType : ::System::Int32
 	{
@@ -12,5 +12,7 @@ namespace MiHoYo::SDK
 		AuthStatusChanged = 2,
 		SocialUpdate = 3,
 		InviteReceived = 4,
+		Loaded = 5,
+		Unloaded = 6,
 	};
 }

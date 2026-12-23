@@ -4,11 +4,11 @@
 namespace Spine { class Event; }
 namespace Spine { class TrackEntry; }
 
-#define SPINE_EVENTQUEUE_EVENTQUEUEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x3E793D0)
+#define SPINE_EVENTQUEUE_EVENTQUEUEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x3EC7150)
 
 namespace Spine
 {
-	inline static constexpr unsigned int EventQueue_EventQueueEntry_TypeDefinitionIndex = 40562;
+	inline static constexpr unsigned int EventQueue_EventQueueEntry_TypeDefinitionIndex = 41221;
 
 	struct alignas(8) EventQueue_EventQueueEntry
 	{

@@ -4,19 +4,19 @@
 #include "unitysdk/UnityEngine/Vector3Int.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define MCBAJHHJAMD_BJPOGNABBLE_OFFSET UNITYSDK_OFFSET(0xC0D8DF0)
-#define MCBAJHHJAMD_CTOR_OFFSET UNITYSDK_OFFSET(0xC0D8FA0)
-#define MCBAJHHJAMD_NINDHOGICJD_OFFSET UNITYSDK_OFFSET(0xC0D8EF0)
-#define MCBAJHHJAMD_PLFJCMLDIKG_OFFSET UNITYSDK_OFFSET(0xC0D8D10)
+#define MCBAJHHJAMD_BJPOGNABBLE_OFFSET UNITYSDK_OFFSET(0xC89C1E0)
+#define MCBAJHHJAMD_CTOR_OFFSET UNITYSDK_OFFSET(0xC89C390)
+#define MCBAJHHJAMD_NINDHOGICJD_OFFSET UNITYSDK_OFFSET(0xC89C2E0)
+#define MCBAJHHJAMD_PLFJCMLDIKG_OFFSET UNITYSDK_OFFSET(0xC89C100)
 
-inline static constexpr unsigned int MCBAJHHJAMD_TypeDefinitionIndex = 53164;
+inline static constexpr unsigned int MCBAJHHJAMD_TypeDefinitionIndex = 54276;
 
 	class MCBAJHHJAMD : public ::System::Object
 	{
 	public:
-		::System::Single HAHMJKDKEKC; // 0x10
-		::UnityEngine::Vector3Int OGPDIJFMIHM; // 0x14
-		::UnityEngine::Vector3Int BBFOLEOPPPL; // 0x20
+		::UnityEngine::Vector3Int BBFOLEOPPPL; // 0x10
+		::System::Single HAHMJKDKEKC; // 0x1C
+		::UnityEngine::Vector3Int OGPDIJFMIHM; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MCBAJHHJAMD_CTOR_OFFSET))(this);

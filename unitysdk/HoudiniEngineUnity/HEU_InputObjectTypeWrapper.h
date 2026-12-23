@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_InputObjectTypeWrapper_TypeDefinitionIndex = 41538;
+	inline static constexpr unsigned int HEU_InputObjectTypeWrapper_TypeDefinitionIndex = 42196;
 
 	enum class HEU_InputObjectTypeWrapper : ::System::Int32
 	{

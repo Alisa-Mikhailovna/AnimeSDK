@@ -8,41 +8,41 @@
 class FNBGPBCDDEB;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define BIIIEFAKFPF_CTOR_OFFSET UNITYSDK_OFFSET(0xBE3FCC0)
-#define BIIIEFAKFPF_GET_ASSISTRECOMMENDCHIPS_OFFSET UNITYSDK_OFFSET(0xBE3FCB0)
-#define BIIIEFAKFPF_GET_CACHEKEY_OFFSET UNITYSDK_OFFSET(0xBE3FBE0)
-#define BIIIEFAKFPF_GET_DIYMECHATRONID_OFFSET UNITYSDK_OFFSET(0xBE3FCA0)
-#define BIIIEFAKFPF_GET_ENDGAMEPLACECHIPSCHEMEID_OFFSET UNITYSDK_OFFSET(0xBE3FC30)
-#define BIIIEFAKFPF_GET_EXAMCMT_OFFSET UNITYSDK_OFFSET(0xBE3FC80)
-#define BIIIEFAKFPF_GET_EXAMDESC_OFFSET UNITYSDK_OFFSET(0xBE3FC70)
-#define BIIIEFAKFPF_GET_EXAMINERACTORID_OFFSET UNITYSDK_OFFSET(0xBE3FC40)
-#define BIIIEFAKFPF_GET_ID_OFFSET UNITYSDK_OFFSET(0xBE3FBF0)
-#define BIIIEFAKFPF_GET_ISRETURNTOMAZE_OFFSET UNITYSDK_OFFSET(0xBE3FC60)
-#define BIIIEFAKFPF_GET_NAME_OFFSET UNITYSDK_OFFSET(0xBE3FC50)
-#define BIIIEFAKFPF_GET_OVERRIDEBOARDSIZE_OFFSET UNITYSDK_OFFSET(0xBE3FC10)
-#define BIIIEFAKFPF_GET_REPORTID_OFFSET UNITYSDK_OFFSET(0xBE3FC90)
-#define BIIIEFAKFPF_GET_REQUIREMENTID_OFFSET UNITYSDK_OFFSET(0xBE3FC00)
+#define BIIIEFAKFPF_CTOR_OFFSET UNITYSDK_OFFSET(0xC556D00)
+#define BIIIEFAKFPF_GET_ASSISTRECOMMENDCHIPS_OFFSET UNITYSDK_OFFSET(0xC556CF0)
+#define BIIIEFAKFPF_GET_CACHEKEY_OFFSET UNITYSDK_OFFSET(0xC556C20)
+#define BIIIEFAKFPF_GET_DIYMECHATRONID_OFFSET UNITYSDK_OFFSET(0xC556CE0)
+#define BIIIEFAKFPF_GET_ENDGAMEPLACECHIPSCHEMEID_OFFSET UNITYSDK_OFFSET(0xC556C70)
+#define BIIIEFAKFPF_GET_EXAMCMT_OFFSET UNITYSDK_OFFSET(0xC556CC0)
+#define BIIIEFAKFPF_GET_EXAMDESC_OFFSET UNITYSDK_OFFSET(0xC556CB0)
+#define BIIIEFAKFPF_GET_EXAMINERACTORID_OFFSET UNITYSDK_OFFSET(0xC556C80)
+#define BIIIEFAKFPF_GET_ID_OFFSET UNITYSDK_OFFSET(0xC556C30)
+#define BIIIEFAKFPF_GET_ISRETURNTOMAZE_OFFSET UNITYSDK_OFFSET(0xC556CA0)
+#define BIIIEFAKFPF_GET_NAME_OFFSET UNITYSDK_OFFSET(0xC556C90)
+#define BIIIEFAKFPF_GET_OVERRIDEBOARDSIZE_OFFSET UNITYSDK_OFFSET(0xC556C50)
+#define BIIIEFAKFPF_GET_REPORTID_OFFSET UNITYSDK_OFFSET(0xC556CD0)
+#define BIIIEFAKFPF_GET_REQUIREMENTID_OFFSET UNITYSDK_OFFSET(0xC556C40)
 
-inline static constexpr unsigned int BIIIEFAKFPF_TypeDefinitionIndex = 82885;
+inline static constexpr unsigned int BIIIEFAKFPF_TypeDefinitionIndex = 84793;
 
 	class BIIIEFAKFPF : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::IReadOnlyList_1<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Int32>>* _AssistRecommendChips_k__BackingField; // 0x10
-		::System::UInt32 _DiyMechatronID_k__BackingField; // 0x18
-		::System::Boolean _IsReturnToMaze_k__BackingField; // 0x1C
-		::System::Byte _padding0[0x3];
-		::System::UInt32 _RequirementID_k__BackingField; // 0x20
-		::System::UInt32 _ExaminerActorID_k__BackingField; // 0x24
-		::System::Int32 _CacheKey_k__BackingField; // 0x28
+		::System::Nullable_1<::System::UInt32> _EndgamePlaceChipSchemeID_k__BackingField; // 0x18
+		::System::Nullable_1<::UnityEngine::Vector2Int> _OverrideBoardSize_k__BackingField; // 0x20
+		::System::Byte _padding0[0x4];
 		::System::UInt32 _ReportID_k__BackingField; // 0x2C
-		::System::UInt32 _ID_k__BackingField; // 0x30
-		::System::Nullable_1<::UnityEngine::Vector2Int> _OverrideBoardSize_k__BackingField; // 0x34
-		::System::Byte _padding1[0x4];
-		::System::Nullable_1<::System::UInt32> _EndgamePlaceChipSchemeID_k__BackingField; // 0x40
-		::RPG::Client::TextID _Name_k__BackingField; // 0x48
+		::System::UInt32 _DiyMechatronID_k__BackingField; // 0x30
+		::System::UInt32 _RequirementID_k__BackingField; // 0x34
+		::System::Boolean _IsReturnToMaze_k__BackingField; // 0x38
+		::System::Byte _padding1[0x3];
+		::System::UInt32 _ExaminerActorID_k__BackingField; // 0x3C
+		::RPG::Client::TextID _ExamCmt_k__BackingField; // 0x40
+		::System::UInt32 _ID_k__BackingField; // 0x50
+		::System::Int32 _CacheKey_k__BackingField; // 0x54
 		::RPG::Client::TextID _ExamDesc_k__BackingField; // 0x58
-		::RPG::Client::TextID _ExamCmt_k__BackingField; // 0x68
+		::RPG::Client::TextID _Name_k__BackingField; // 0x68
 		::System::Void _ctor(::FNBGPBCDDEB* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::FNBGPBCDDEB*))((::PBYTE)hIl2Cpp + BIIIEFAKFPF_CTOR_OFFSET))(this, a1);

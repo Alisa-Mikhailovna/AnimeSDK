@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveQuestionTeamRow; }
 
-#define RPG_GAMECORE_IDLELIVEQUESTIONTEAMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9922C0)
-#define RPG_GAMECORE_IDLELIVEQUESTIONTEAMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E992180)
+#define RPG_GAMECORE_IDLELIVEQUESTIONTEAMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86BC80)
+#define RPG_GAMECORE_IDLELIVEQUESTIONTEAMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86BB40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveQuestionTeamRow_TypeDefinitionIndex = 11888;
+	inline static constexpr unsigned int IdleLiveQuestionTeamRow_TypeDefinitionIndex = 12251;
 
 	class IdleLiveQuestionTeamRow : public ::System::Object
 	{

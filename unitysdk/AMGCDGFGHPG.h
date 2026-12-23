@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AMGCDGFGHPG_CTOR_OFFSET UNITYSDK_OFFSET(0x163EC040)
+#define AMGCDGFGHPG_CTOR_OFFSET UNITYSDK_OFFSET(0x17097190)
 
-inline static constexpr unsigned int AMGCDGFGHPG_TypeDefinitionIndex = 60946;
+inline static constexpr unsigned int AMGCDGFGHPG_TypeDefinitionIndex = 62083;
 
 	class AMGCDGFGHPG : public ::System::Object
 	{

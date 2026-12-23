@@ -5,33 +5,33 @@ namespace RPG::Client { class AdventurePhase; }
 namespace RPG::GameCore { class GameWorld; }
 namespace System::Reflection { class FieldInfo; }
 
-#define BMIHCODJHAL_AIOGOGINLHD_OFFSET UNITYSDK_OFFSET(0xC43DA00)
-#define BMIHCODJHAL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC43E130)
-#define BMIHCODJHAL_HCFJNBHPACH_OFFSET UNITYSDK_OFFSET(0xC43DE50)
+#define BMIHCODJHAL_AIOGOGINLHD_OFFSET UNITYSDK_OFFSET(0xCE16D40)
+#define BMIHCODJHAL_CCTOR_OFFSET UNITYSDK_OFFSET(0xCE17450)
+#define BMIHCODJHAL_HCFJNBHPACH_OFFSET UNITYSDK_OFFSET(0xCE17170)
 
-inline static constexpr unsigned int BMIHCODJHAL_TypeDefinitionIndex = 51074;
+inline static constexpr unsigned int BMIHCODJHAL_TypeDefinitionIndex = 52153;
 
 	class BMIHCODJHAL : public ::System::Object
 	{
 	public:
-		static ::System::Reflection::FieldInfo** StaticGet_JGPJDJLDDGG()
-		{
-			return (::System::Reflection::FieldInfo**)UnitySDK::FromName("", "BMIHCODJHAL")->GetStaticField(0x71DE0);
-		}
-
 		static ::RPG::GameCore::GameWorld** StaticGet_JEOADHBDKMO()
 		{
-			return (::RPG::GameCore::GameWorld**)UnitySDK::FromName("", "BMIHCODJHAL")->GetStaticField(0x71DE8);
+			return (::RPG::GameCore::GameWorld**)UnitySDK::FromName("", "BMIHCODJHAL")->GetStaticField(0x68500);
 		}
 
-		static ::System::Reflection::FieldInfo** StaticGet_NNGFOPLABOF()
+		static ::System::Reflection::FieldInfo** StaticGet_JGPJDJLDDGG()
 		{
-			return (::System::Reflection::FieldInfo**)UnitySDK::FromName("", "BMIHCODJHAL")->GetStaticField(0x71DF0);
+			return (::System::Reflection::FieldInfo**)UnitySDK::FromName("", "BMIHCODJHAL")->GetStaticField(0x68508);
 		}
 
 		static ::RPG::Client::AdventurePhase** StaticGet_NOHNKAIALPJ()
 		{
-			return (::RPG::Client::AdventurePhase**)UnitySDK::FromName("", "BMIHCODJHAL")->GetStaticField(0x71DF8);
+			return (::RPG::Client::AdventurePhase**)UnitySDK::FromName("", "BMIHCODJHAL")->GetStaticField(0x68510);
+		}
+
+		static ::System::Reflection::FieldInfo** StaticGet_NNGFOPLABOF()
+		{
+			return (::System::Reflection::FieldInfo**)UnitySDK::FromName("", "BMIHCODJHAL")->GetStaticField(0x68518);
 		}
 
 		static ::System::Void _cctor()

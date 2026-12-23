@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class FinishPerformance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GDNCGMHONIA_CTOR_OFFSET UNITYSDK_OFFSET(0x168F0130)
-#define GDNCGMHONIA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x168F0140)
-#define GDNCGMHONIA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168F0180)
-#define GDNCGMHONIA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x168F0230)
-#define GDNCGMHONIA_TICK_OFFSET UNITYSDK_OFFSET(0x168F0280)
+#define GDNCGMHONIA_CTOR_OFFSET UNITYSDK_OFFSET(0x1743ECE0)
+#define GDNCGMHONIA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1743ECF0)
+#define GDNCGMHONIA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1743ED30)
+#define GDNCGMHONIA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1743EDE0)
+#define GDNCGMHONIA_TICK_OFFSET UNITYSDK_OFFSET(0x1743EE30)
 
-inline static constexpr unsigned int GDNCGMHONIA_TypeDefinitionIndex = 60249;
+inline static constexpr unsigned int GDNCGMHONIA_TypeDefinitionIndex = 61385;
 
 	class GDNCGMHONIA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::FinishPerformance* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::FinishPerformance* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::FinishPerformance* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::FinishPerformance*))((::PBYTE)hIl2Cpp + GDNCGMHONIA_CTOR_OFFSET))(this, a1, a2);

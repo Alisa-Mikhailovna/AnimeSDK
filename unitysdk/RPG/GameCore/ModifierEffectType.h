@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierEffectType_TypeDefinitionIndex = 10601;
+	inline static constexpr unsigned int ModifierEffectType_TypeDefinitionIndex = 10892;
 
 	enum class ModifierEffectType : ::System::Int32
 	{

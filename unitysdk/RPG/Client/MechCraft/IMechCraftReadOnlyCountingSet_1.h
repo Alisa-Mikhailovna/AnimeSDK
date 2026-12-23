@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft
 {
-	inline static constexpr unsigned int IMechCraftReadOnlyCountingSet_1_TypeDefinitionIndex = 42702;
+	inline static constexpr unsigned int IMechCraftReadOnlyCountingSet_1_TypeDefinitionIndex = 43347;
 
 	template <typename T>
 	class IMechCraftReadOnlyCountingSet_1

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClockParkBuffTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CLOCKPARKBUFFTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7CA130)
-#define RPG_GAMECORE_CLOCKPARKBUFFTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7C9EC0)
+#define RPG_GAMECORE_CLOCKPARKBUFFTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F689AA0)
+#define RPG_GAMECORE_CLOCKPARKBUFFTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F689830)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkBuffTypeRow_TypeDefinitionIndex = 11202;
+	inline static constexpr unsigned int ClockParkBuffTypeRow_TypeDefinitionIndex = 11534;
 
 	class ClockParkBuffTypeRow : public ::System::Object
 	{
@@ -19,8 +19,8 @@ namespace RPG::GameCore
 		::System::String* IconPath; // 0x10
 		::RPG::GameCore::ClockParkBuffType BuffType; // 0x18
 		::System::Boolean BuffRelease; // 0x1C
-		::System::Boolean BuffJoint; // 0x1D
-		::System::Boolean BuffDisplay; // 0x1E
+		::System::Boolean BuffDisplay; // 0x1D
+		::System::Boolean BuffJoint; // 0x1E
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CLOCKPARKBUFFTYPEROW_CTOR_OFFSET))(this);

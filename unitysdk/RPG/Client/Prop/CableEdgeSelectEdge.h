@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int CableEdgeSelectEdge_TypeDefinitionIndex = 81341;
+	inline static constexpr unsigned int CableEdgeSelectEdge_TypeDefinitionIndex = 83246;
 
 	enum class CableEdgeSelectEdge : ::System::Int32
 	{

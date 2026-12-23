@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HHCCLOOMKPI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E087380)
-#define HHCCLOOMKPI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E087980)
-#define HHCCLOOMKPI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E0874F0)
-#define HHCCLOOMKPI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E086DB0)
-#define HHCCLOOMKPI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E087040)
-#define HHCCLOOMKPI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E087590)
-#define HHCCLOOMKPI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E0875E0)
-#define HHCCLOOMKPI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E0873C0)
-#define HHCCLOOMKPI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E086FE0)
-#define HHCCLOOMKPI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E0871B0)
-#define HHCCLOOMKPI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E087450)
-#define HHCCLOOMKPI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E086D30)
+#define HHCCLOOMKPI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EF0B150)
+#define HHCCLOOMKPI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF0B750)
+#define HHCCLOOMKPI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EF0B2C0)
+#define HHCCLOOMKPI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EF0AB80)
+#define HHCCLOOMKPI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EF0AE10)
+#define HHCCLOOMKPI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EF0B360)
+#define HHCCLOOMKPI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EF0B3B0)
+#define HHCCLOOMKPI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EF0B190)
+#define HHCCLOOMKPI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EF0ADB0)
+#define HHCCLOOMKPI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EF0AF80)
+#define HHCCLOOMKPI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EF0B220)
+#define HHCCLOOMKPI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EF0AB00)
 
-inline static constexpr unsigned int HHCCLOOMKPI_TypeDefinitionIndex = 11246;
+inline static constexpr unsigned int HHCCLOOMKPI_TypeDefinitionIndex = 11578;
 
 	class HHCCLOOMKPI : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ComicDessertDeviceUpgradeRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ComicDessertDeviceUpgradeRow*>**)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x157B0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x9110);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x157B8);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x9118);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ComicDessertDeviceUpgradeRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x157C0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ComicDessertDeviceUpgradeRow*>**)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x9120);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x47D0);
+			return (::System::Boolean*)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x4150);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x47D1);
+			return (::System::Byte*)UnitySDK::FromName("", "HHCCLOOMKPI")->GetStaticField(0x4151);
 		}
 
 		static ::System::Void _cctor()

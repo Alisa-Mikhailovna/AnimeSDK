@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT_SPEEDLINEEFFECTPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xF3818C0)
+#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT_SPEEDLINEEFFECTPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xFD554E0)
 
 namespace RPGTools::RoadGenerator
 {
-	inline static constexpr unsigned int FollowRoadMovement_SpeedLineEffectParams_TypeDefinitionIndex = 49919;
+	inline static constexpr unsigned int FollowRoadMovement_SpeedLineEffectParams_TypeDefinitionIndex = 50781;
 
 	class FollowRoadMovement_SpeedLineEffectParams : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleRemoveBuff; }
 
-#define LOIKPPMHNPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DACB020)
-#define LOIKPPMHNPJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DACB030)
+#define LOIKPPMHNPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E91B200)
+#define LOIKPPMHNPJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E91B210)
 
-inline static constexpr unsigned int LOIKPPMHNPJ_TypeDefinitionIndex = 44077;
+inline static constexpr unsigned int LOIKPPMHNPJ_TypeDefinitionIndex = 44735;
 
 	class LOIKPPMHNPJ : public ::BKABEBEPPJK
 	{

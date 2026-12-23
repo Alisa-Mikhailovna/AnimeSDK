@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define DECMMBGLMFD_CTOR_OFFSET UNITYSDK_OFFSET(0xEE491A0)
-#define DECMMBGLMFD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEE49160)
+#define DECMMBGLMFD_CTOR_OFFSET UNITYSDK_OFFSET(0xFB90F00)
+#define DECMMBGLMFD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFB90EC0)
 
-inline static constexpr unsigned int DECMMBGLMFD_TypeDefinitionIndex = 58567;
+inline static constexpr unsigned int DECMMBGLMFD_TypeDefinitionIndex = 59698;
 
 	class DECMMBGLMFD : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace SRF::UI
 {
-	inline static constexpr unsigned int ResponsiveEnable_Modes_TypeDefinitionIndex = 36313;
+	inline static constexpr unsigned int ResponsiveEnable_Modes_TypeDefinitionIndex = 37071;
 
 	enum class ResponsiveEnable_Modes : ::System::Int32
 	{

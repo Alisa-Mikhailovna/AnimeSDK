@@ -4,7 +4,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SensorOverlaps_TypeDefinitionIndex = 37680;
+	inline static constexpr unsigned int B2SensorOverlaps_TypeDefinitionIndex = 38340;
 
 	struct alignas(8) B2SensorOverlaps
 	{

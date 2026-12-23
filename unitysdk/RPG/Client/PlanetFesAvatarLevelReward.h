@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class PlanetFesReward; }
 
-#define RPG_CLIENT_PLANETFESAVATARLEVELREWARD_CTOR_OFFSET UNITYSDK_OFFSET(0xE5D7E20)
+#define RPG_CLIENT_PLANETFESAVATARLEVELREWARD_CTOR_OFFSET UNITYSDK_OFFSET(0xEF8F1A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesAvatarLevelReward_TypeDefinitionIndex = 68557;
+	inline static constexpr unsigned int PlanetFesAvatarLevelReward_TypeDefinitionIndex = 69749;
 
 	class PlanetFesAvatarLevelReward : public ::System::Object
 	{

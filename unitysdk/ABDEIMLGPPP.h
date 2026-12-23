@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/HGMMFJHJECA.h"
 
-#define ABDEIMLGPPP_CTOR_OFFSET UNITYSDK_OFFSET(0xB752EE0)
-#define ABDEIMLGPPP_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xB752DA0)
+#define ABDEIMLGPPP_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9D390)
+#define ABDEIMLGPPP_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xBA9D250)
 
-inline static constexpr unsigned int ABDEIMLGPPP_TypeDefinitionIndex = 65584;
+inline static constexpr unsigned int ABDEIMLGPPP_TypeDefinitionIndex = 66772;
 
 	class ABDEIMLGPPP : public ::HGMMFJHJECA
 	{

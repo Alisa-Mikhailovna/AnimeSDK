@@ -3,11 +3,11 @@
 #include "unitysdk/miHoYoEmotion/BaseMarker.h"
 #include "unitysdk/miHoYoEmotion/BaseMarker_POST_TYPE.h"
 
-#define MIHOYOEMOTION_EMOTIONMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB720490)
+#define MIHOYOEMOTION_EMOTIONMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0xBA693B0)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int EmotionMarker_TypeDefinitionIndex = 46992;
+	inline static constexpr unsigned int EmotionMarker_TypeDefinitionIndex = 47821;
 
 	class EmotionMarker : public ::miHoYoEmotion::BaseMarker
 	{

@@ -4,18 +4,18 @@
 class OJKDPIDOBEO;
 namespace System { class Object; }
 
-#define OJKDPIDOBEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F130840)
-#define OJKDPIDOBEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F130880)
-#define OJKDPIDOBEO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F130890)
+#define OJKDPIDOBEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFF7DB0)
+#define OJKDPIDOBEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF7DF0)
+#define OJKDPIDOBEO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FFF7E00)
 
-inline static constexpr unsigned int OJKDPIDOBEO___c_TypeDefinitionIndex = 33453;
+inline static constexpr unsigned int OJKDPIDOBEO___c_TypeDefinitionIndex = 34211;
 
 	class OJKDPIDOBEO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B5A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DC70);
 		}
 
 		static ::System::Void _cctor()

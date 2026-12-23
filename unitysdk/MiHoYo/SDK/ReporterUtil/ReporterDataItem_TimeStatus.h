@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::ReporterUtil
 {
-	inline static constexpr unsigned int ReporterDataItem_TimeStatus_TypeDefinitionIndex = 47675;
+	inline static constexpr unsigned int ReporterDataItem_TimeStatus_TypeDefinitionIndex = 48518;
 
 	enum class ReporterDataItem_TimeStatus : ::System::Int32
 	{

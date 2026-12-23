@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarDemoGuideGroupRow; }
 
-#define RPG_GAMECORE_AVATARDEMOGUIDEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E631420)
-#define RPG_GAMECORE_AVATARDEMOGUIDEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E630DE0)
+#define RPG_GAMECORE_AVATARDEMOGUIDEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CBE10)
+#define RPG_GAMECORE_AVATARDEMOGUIDEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4CB7D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarDemoGuideGroupRow_TypeDefinitionIndex = 12853;
+	inline static constexpr unsigned int AvatarDemoGuideGroupRow_TypeDefinitionIndex = 13216;
 
 	class AvatarDemoGuideGroupRow : public ::System::Object
 	{

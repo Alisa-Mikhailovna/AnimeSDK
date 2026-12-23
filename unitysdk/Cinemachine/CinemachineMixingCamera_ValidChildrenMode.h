@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineMixingCamera_ValidChildrenMode_TypeDefinitionIndex = 40672;
+	inline static constexpr unsigned int CinemachineMixingCamera_ValidChildrenMode_TypeDefinitionIndex = 41331;
 
 	enum class CinemachineMixingCamera_ValidChildrenMode : ::System::Int32
 	{

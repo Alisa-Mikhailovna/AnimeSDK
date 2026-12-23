@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingFesPosition; }
 namespace RPG::GameCore { class ChenLingFesRegionItemConfig; }
 
-#define RPG_GAMECORE_CHENLINGFESREGIONITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A0D20)
-#define RPG_GAMECORE_CHENLINGFESREGIONITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7A0BD0)
+#define RPG_GAMECORE_CHENLINGFESREGIONITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64FAC0)
+#define RPG_GAMECORE_CHENLINGFESREGIONITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F64F970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesRegionItemConfig_TypeDefinitionIndex = 18603;
+	inline static constexpr unsigned int ChenLingFesRegionItemConfig_TypeDefinitionIndex = 19223;
 
 	class ChenLingFesRegionItemConfig : public ::RPG::GameCore::JsonConfig
 	{

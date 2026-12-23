@@ -10,22 +10,22 @@ namespace System::Text { class Encoding; }
 namespace ZXing::Aztec::Internal { class AztecCode; }
 namespace ZXing::Common { class BitMatrix; }
 
-#define ZXING_AZTEC_AZTECWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2094A4B0)
-#define ZXING_AZTEC_AZTECWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x2094C480)
-#define ZXING_AZTEC_AZTECWRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x2094AD10)
-#define ZXING_AZTEC_AZTECWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x2094A560)
-#define ZXING_AZTEC_AZTECWRITER_RENDERRESULT_OFFSET UNITYSDK_OFFSET(0x2094C010)
+#define ZXING_AZTEC_AZTECWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x21841570)
+#define ZXING_AZTEC_AZTECWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x21843540)
+#define ZXING_AZTEC_AZTECWRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x21841DD0)
+#define ZXING_AZTEC_AZTECWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x21841620)
+#define ZXING_AZTEC_AZTECWRITER_RENDERRESULT_OFFSET UNITYSDK_OFFSET(0x218430D0)
 
 namespace ZXing::Aztec
 {
-	inline static constexpr unsigned int AztecWriter_TypeDefinitionIndex = 7050;
+	inline static constexpr unsigned int AztecWriter_TypeDefinitionIndex = 7063;
 
 	class AztecWriter : public ::System::Object
 	{
 	public:
 		static ::System::Text::Encoding** StaticGet_DEFAULT_CHARSET()
 		{
-			return (::System::Text::Encoding**)UnitySDK::FromName("ZXing.Aztec", "AztecWriter")->GetStaticField(0x40610);
+			return (::System::Text::Encoding**)UnitySDK::FromName("ZXing.Aztec", "AztecWriter")->GetStaticField(0x31030);
 		}
 
 		static ::System::Void _cctor()

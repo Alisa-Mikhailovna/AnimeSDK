@@ -5,13 +5,13 @@
 namespace RPG::Client { class Effect_GPUCrowdAnimation; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_CROWDUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0xD548130)
-#define RPG_CLIENT_CROWDUNIT_GET_UNITGROUPIDX_OFFSET UNITYSDK_OFFSET(0xD548110)
-#define RPG_CLIENT_CROWDUNIT_SET_UNITGROUPIDX_OFFSET UNITYSDK_OFFSET(0xD548120)
+#define RPG_CLIENT_CROWDUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0xDE89930)
+#define RPG_CLIENT_CROWDUNIT_GET_UNITGROUPIDX_OFFSET UNITYSDK_OFFSET(0xDE89910)
+#define RPG_CLIENT_CROWDUNIT_SET_UNITGROUPIDX_OFFSET UNITYSDK_OFFSET(0xDE89920)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CrowdUnit_TypeDefinitionIndex = 72453;
+	inline static constexpr unsigned int CrowdUnit_TypeDefinitionIndex = 73668;
 
 	class CrowdUnit : public ::System::Object
 	{

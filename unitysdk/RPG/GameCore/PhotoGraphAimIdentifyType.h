@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphAimIdentifyType_TypeDefinitionIndex = 19240;
+	inline static constexpr unsigned int PhotoGraphAimIdentifyType_TypeDefinitionIndex = 19861;
 
 	enum class PhotoGraphAimIdentifyType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VROverlayTransformType_TypeDefinitionIndex = 40179;
+	inline static constexpr unsigned int VROverlayTransformType_TypeDefinitionIndex = 40838;
 
 	enum class VROverlayTransformType : ::System::Int32
 	{

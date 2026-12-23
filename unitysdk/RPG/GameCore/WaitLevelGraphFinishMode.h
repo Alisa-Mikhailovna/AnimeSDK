@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitLevelGraphFinishMode_TypeDefinitionIndex = 25225;
+	inline static constexpr unsigned int WaitLevelGraphFinishMode_TypeDefinitionIndex = 25882;
 
 	enum class WaitLevelGraphFinishMode : ::System::Int32
 	{

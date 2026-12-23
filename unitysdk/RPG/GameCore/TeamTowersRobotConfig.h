@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TeamTowersRobotConfig; }
 
-#define RPG_GAMECORE_TEAMTOWERSROBOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2D750)
-#define RPG_GAMECORE_TEAMTOWERSROBOTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2C5B0)
+#define RPG_GAMECORE_TEAMTOWERSROBOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD7730)
+#define RPG_GAMECORE_TEAMTOWERSROBOTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD7440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersRobotConfig_TypeDefinitionIndex = 19131;
+	inline static constexpr unsigned int TeamTowersRobotConfig_TypeDefinitionIndex = 19752;
 
 	class TeamTowersRobotConfig : public ::RPG::GameCore::JsonConfig
 	{

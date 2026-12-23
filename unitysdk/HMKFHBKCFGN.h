@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class Material; }
 
-#define HMKFHBKCFGN_EQUALS_OFFSET UNITYSDK_OFFSET(0x3055250)
-#define HMKFHBKCFGN_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3055260)
+#define HMKFHBKCFGN_EQUALS_OFFSET UNITYSDK_OFFSET(0x307EFE0)
+#define HMKFHBKCFGN_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x307EFF0)
 
-inline static constexpr unsigned int HMKFHBKCFGN_TypeDefinitionIndex = 71798;
+inline static constexpr unsigned int HMKFHBKCFGN_TypeDefinitionIndex = 73009;
 
 	struct alignas(8) HMKFHBKCFGN
 	{

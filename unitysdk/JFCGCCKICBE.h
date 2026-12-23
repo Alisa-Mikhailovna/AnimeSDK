@@ -3,11 +3,11 @@
 namespace RPG::GameCore { class BattleChangeAvatar_PreEnterStage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFCGCCKICBE_CTOR_OFFSET UNITYSDK_OFFSET(0xB98F5C0)
-#define JFCGCCKICBE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB98F5F0)
-#define JFCGCCKICBE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB98F630)
+#define JFCGCCKICBE_CTOR_OFFSET UNITYSDK_OFFSET(0xC0731D0)
+#define JFCGCCKICBE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC073200)
+#define JFCGCCKICBE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC073240)
 
-inline static constexpr unsigned int JFCGCCKICBE_TypeDefinitionIndex = 56048;
+inline static constexpr unsigned int JFCGCCKICBE_TypeDefinitionIndex = 57177;
 
 	class JFCGCCKICBE
 	{

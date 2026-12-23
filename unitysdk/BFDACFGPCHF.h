@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BFDACFGPCHF_CTOR_OFFSET UNITYSDK_OFFSET(0xB7EA350)
+#define BFDACFGPCHF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF0B050)
 
-inline static constexpr unsigned int BFDACFGPCHF_TypeDefinitionIndex = 83217;
+inline static constexpr unsigned int BFDACFGPCHF_TypeDefinitionIndex = 85125;
 
 	class BFDACFGPCHF : public ::System::Object
 	{

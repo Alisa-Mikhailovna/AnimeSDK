@@ -1,98 +1,99 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/R3/Unit.h"
 #include "unitysdk/System/Object.h"
-class CEEGMMCFCBG;
 class MEAFKINAELF;
 namespace R3 { template <typename T> class Observable_1; }
+namespace R3 { template <typename T> class Observer_1; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE96B520)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE96B560)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_0_OFFSET UNITYSDK_OFFSET(0xE96B570)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_10_OFFSET UNITYSDK_OFFSET(0xE96B6B0)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_11_OFFSET UNITYSDK_OFFSET(0xE96B850)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_1_OFFSET UNITYSDK_OFFSET(0xE96B590)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_2_OFFSET UNITYSDK_OFFSET(0xE96B5B0)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_3_OFFSET UNITYSDK_OFFSET(0xE96B5D0)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_4_OFFSET UNITYSDK_OFFSET(0xE96B5F0)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_5_OFFSET UNITYSDK_OFFSET(0xE96B610)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_6_OFFSET UNITYSDK_OFFSET(0xE96B630)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_7_OFFSET UNITYSDK_OFFSET(0xE96B650)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_8_OFFSET UNITYSDK_OFFSET(0xE96B670)
-#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_9_OFFSET UNITYSDK_OFFSET(0xE96B690)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF2E0490)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF2E04D0)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_0_OFFSET UNITYSDK_OFFSET(0xF2E04E0)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_10_OFFSET UNITYSDK_OFFSET(0xF2E0800)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_11_OFFSET UNITYSDK_OFFSET(0xF2E09F0)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_1_OFFSET UNITYSDK_OFFSET(0xF2E0530)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_2_OFFSET UNITYSDK_OFFSET(0xF2E0580)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_3_OFFSET UNITYSDK_OFFSET(0xF2E05D0)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_4_OFFSET UNITYSDK_OFFSET(0xF2E0620)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_5_OFFSET UNITYSDK_OFFSET(0xF2E0670)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_6_OFFSET UNITYSDK_OFFSET(0xF2E06C0)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_7_OFFSET UNITYSDK_OFFSET(0xF2E0710)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_8_OFFSET UNITYSDK_OFFSET(0xF2E0760)
+#define RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_9_OFFSET UNITYSDK_OFFSET(0xF2E07B0)
 
 namespace RPG::Client::ResBar
 {
-	inline static constexpr unsigned int ResBarItemControl___c_TypeDefinitionIndex = 81919;
+	inline static constexpr unsigned int ResBarItemControl___c_TypeDefinitionIndex = 83826;
 
 	class ResBarItemControl___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_3()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6AB60);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B340);
 		}
 
 		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6AB68);
-		}
-
-		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__10_1()
-		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6AB70);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6AB78);
-		}
-
-		static ::System::Func_2<::MEAFKINAELF*, ::CEEGMMCFCBG*>** StaticGet___9__10_2()
-		{
-			return (::System::Func_2<::MEAFKINAELF*, ::CEEGMMCFCBG*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6AB80);
-		}
-
-		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__10_5()
-		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6AB88);
-		}
-
-		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_10()
-		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6AB90);
-		}
-
-		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_7()
-		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6AB98);
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B348);
 		}
 
 		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_6()
 		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6ABA0);
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B350);
+		}
+
+		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observer_1<::R3::Unit>*>** StaticGet___9__10_2()
+		{
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observer_1<::R3::Unit>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B358);
+		}
+
+		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_3()
+		{
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B360);
+		}
+
+		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__10_5()
+		{
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B368);
 		}
 
 		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_9()
 		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6ABA8);
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B370);
 		}
 
 		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_4()
 		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6ABB0);
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B378);
 		}
 
 		static ::System::Func_2<::System::Boolean, ::System::Boolean>** StaticGet___9__10_11()
 		{
-			return (::System::Func_2<::System::Boolean, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6ABB8);
+			return (::System::Func_2<::System::Boolean, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B380);
+		}
+
+		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_7()
+		{
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B388);
 		}
 
 		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_8()
 		{
-			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6ABC0);
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B390);
+		}
+
+		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__10_1()
+		{
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B398);
+		}
+
+		static ::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>** StaticGet___9__10_10()
+		{
+			return (::System::Func_2<::MEAFKINAELF*, ::R3::Observable_1<::System::Boolean>*>**)UnitySDK::FromName("RPG.Client.ResBar", "<>c")->GetStaticField(0x6B3A0);
 		}
 
 		static ::System::Void _cctor()
@@ -115,9 +116,9 @@ namespace RPG::Client::ResBar
 			return ((::R3::Observable_1<::System::String*>*(*)(::PVOID, ::MEAFKINAELF*))((::PBYTE)hIl2Cpp + RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_1_OFFSET))(this, a1);
 		}
 
-		::CEEGMMCFCBG* __Binding_b__10_2(::MEAFKINAELF* a1)
+		::R3::Observer_1<::R3::Unit>* __Binding_b__10_2(::MEAFKINAELF* a1)
 		{
-			return ((::CEEGMMCFCBG*(*)(::PVOID, ::MEAFKINAELF*))((::PBYTE)hIl2Cpp + RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_2_OFFSET))(this, a1);
+			return ((::R3::Observer_1<::R3::Unit>*(*)(::PVOID, ::MEAFKINAELF*))((::PBYTE)hIl2Cpp + RPG_CLIENT_RESBAR_RESBARITEMCONTROL___C___BINDING_B__10_2_OFFSET))(this, a1);
 		}
 
 		::R3::Observable_1<::System::Boolean>* __Binding_b__10_3(::MEAFKINAELF* a1)

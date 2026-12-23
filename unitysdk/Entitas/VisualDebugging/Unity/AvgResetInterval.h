@@ -3,7 +3,7 @@
 
 namespace Entitas::VisualDebugging::Unity
 {
-	inline static constexpr unsigned int AvgResetInterval_TypeDefinitionIndex = 10067;
+	inline static constexpr unsigned int AvgResetInterval_TypeDefinitionIndex = 10196;
 
 	enum class AvgResetInterval : ::System::Int32
 	{

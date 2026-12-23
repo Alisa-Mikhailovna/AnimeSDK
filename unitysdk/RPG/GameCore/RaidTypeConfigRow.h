@@ -8,12 +8,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RaidTypeConfigRow; }
 
-#define RPG_GAMECORE_RAIDTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB83890)
-#define RPG_GAMECORE_RAIDTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB83670)
+#define RPG_GAMECORE_RAIDTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5B700)
+#define RPG_GAMECORE_RAIDTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA5B4E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RaidTypeConfigRow_TypeDefinitionIndex = 14760;
+	inline static constexpr unsigned int RaidTypeConfigRow_TypeDefinitionIndex = 15128;
 
 	class RaidTypeConfigRow : public ::System::Object
 	{

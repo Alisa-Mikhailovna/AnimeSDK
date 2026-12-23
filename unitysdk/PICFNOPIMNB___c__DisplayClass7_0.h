@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/AvatarSystem/SeriesSkillConfig.h"
 
-#define PICFNOPIMNB___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB84340)
-#define PICFNOPIMNB___C__DISPLAYCLASS7_0___PICK_B__0_OFFSET UNITYSDK_OFFSET(0xCB84DF0)
+#define PICFNOPIMNB___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3A13A0)
+#define PICFNOPIMNB___C__DISPLAYCLASS7_0___PICK_B__0_OFFSET UNITYSDK_OFFSET(0xD3A1E50)
 
-inline static constexpr unsigned int PICFNOPIMNB___c__DisplayClass7_0_TypeDefinitionIndex = 53031;
+inline static constexpr unsigned int PICFNOPIMNB___c__DisplayClass7_0_TypeDefinitionIndex = 54143;
 
 	class PICFNOPIMNB___c__DisplayClass7_0 : public ::System::Object
 	{

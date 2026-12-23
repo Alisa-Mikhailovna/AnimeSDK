@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopWindowStage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GHFKHLHJPNA_CTOR_OFFSET UNITYSDK_OFFSET(0x16955770)
-#define GHFKHLHJPNA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169557A0)
+#define GHFKHLHJPNA_CTOR_OFFSET UNITYSDK_OFFSET(0x174A9DD0)
+#define GHFKHLHJPNA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174A9E00)
 
-inline static constexpr unsigned int GHFKHLHJPNA_TypeDefinitionIndex = 54049;
+inline static constexpr unsigned int GHFKHLHJPNA_TypeDefinitionIndex = 55178;
 
 	class GHFKHLHJPNA
 	{

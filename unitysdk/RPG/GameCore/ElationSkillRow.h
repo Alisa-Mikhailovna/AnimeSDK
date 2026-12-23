@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElationSkillRow; }
 
-#define RPG_GAMECORE_ELATIONSKILLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8712A0)
-#define RPG_GAMECORE_ELATIONSKILLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E870C20)
+#define RPG_GAMECORE_ELATIONSKILLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F706120)
+#define RPG_GAMECORE_ELATIONSKILLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F705AA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationSkillRow_TypeDefinitionIndex = 13293;
+	inline static constexpr unsigned int ElationSkillRow_TypeDefinitionIndex = 13659;
 
 	class ElationSkillRow : public ::System::Object
 	{

@@ -5,21 +5,21 @@ namespace System { class String; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class GameObject; }
 
-#define CHLNCCJDIDI_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xD8C7B60)
-#define CHLNCCJDIDI_CTOR_OFFSET UNITYSDK_OFFSET(0xD8C7DB0)
-#define CHLNCCJDIDI_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xD8C7AF0)
-#define CHLNCCJDIDI_KKHOMFOPFJA_OFFSET UNITYSDK_OFFSET(0xD8C7C20)
-#define CHLNCCJDIDI_NJBDJBHEBAN_OFFSET UNITYSDK_OFFSET(0xD8C7D10)
-#define CHLNCCJDIDI__ONBIND_OFFSET UNITYSDK_OFFSET(0xD8C7A50)
+#define CHLNCCJDIDI_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xE2B6550)
+#define CHLNCCJDIDI_CTOR_OFFSET UNITYSDK_OFFSET(0xE2B67A0)
+#define CHLNCCJDIDI_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xE2B64E0)
+#define CHLNCCJDIDI_KKHOMFOPFJA_OFFSET UNITYSDK_OFFSET(0xE2B6610)
+#define CHLNCCJDIDI_NJBDJBHEBAN_OFFSET UNITYSDK_OFFSET(0xE2B6700)
+#define CHLNCCJDIDI__ONBIND_OFFSET UNITYSDK_OFFSET(0xE2B6440)
 
-inline static constexpr unsigned int CHLNCCJDIDI_TypeDefinitionIndex = 74023;
+inline static constexpr unsigned int CHLNCCJDIDI_TypeDefinitionIndex = 75234;
 
 	class CHLNCCJDIDI : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::GameObject* ADBCGAPLGOL; // 0x60
-		::UnityEngine::Animation* PMOJILOJEPE; // 0x68
-		::System::Boolean FMNEEONAMNO; // 0x70
+		::UnityEngine::GameObject* ADBCGAPLGOL; // 0x68
+		::UnityEngine::Animation* PMOJILOJEPE; // 0x70
+		::System::Boolean FMNEEONAMNO; // 0x78
 		// static const ::System::String* AILCOOFIDPG; // 0x0
 		// static const ::System::String* IIPEBGKKNLC; // 0x0
 		// static const ::System::String* BIAMKKCKMLG; // 0x0

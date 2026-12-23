@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_DEVICEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFCAFB0)
+#define MIHOYO_SDK_DEVICEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE05680)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int DeviceInfo_TypeDefinitionIndex = 7883;
+	inline static constexpr unsigned int DeviceInfo_TypeDefinitionIndex = 7928;
 
 	class DeviceInfo : public ::System::Object
 	{

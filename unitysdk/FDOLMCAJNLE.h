@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByWaveStageCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FDOLMCAJNLE_CTOR_OFFSET UNITYSDK_OFFSET(0x165FAB00)
-#define FDOLMCAJNLE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165FABE0)
+#define FDOLMCAJNLE_CTOR_OFFSET UNITYSDK_OFFSET(0x171210B0)
+#define FDOLMCAJNLE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17121190)
 
-inline static constexpr unsigned int FDOLMCAJNLE_TypeDefinitionIndex = 59805;
+inline static constexpr unsigned int FDOLMCAJNLE_TypeDefinitionIndex = 60939;
 
 	class FDOLMCAJNLE
 	{

@@ -5,10 +5,10 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Transform; }
 
-#define BIMOMBLBMHN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DA3BC90)
-#define BIMOMBLBMHN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3BD20)
+#define BIMOMBLBMHN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E889C20)
+#define BIMOMBLBMHN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889CB0)
 
-inline static constexpr unsigned int BIMOMBLBMHN_TypeDefinitionIndex = 43949;
+inline static constexpr unsigned int BIMOMBLBMHN_TypeDefinitionIndex = 44607;
 
 	class BIMOMBLBMHN : public ::System::Object
 	{

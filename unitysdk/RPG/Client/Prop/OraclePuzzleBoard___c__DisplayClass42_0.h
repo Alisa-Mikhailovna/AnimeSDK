@@ -4,12 +4,12 @@
 namespace RPG::Client::Prop { class OraclePuzzleBoard; }
 namespace RPG::Client::Prop { class OraclePuzzleItem; }
 
-#define RPG_CLIENT_PROP_ORACLEPUZZLEBOARD___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7B3510)
-#define RPG_CLIENT_PROP_ORACLEPUZZLEBOARD___C__DISPLAYCLASS42_0__ONSELECTITEM_B__0_OFFSET UNITYSDK_OFFSET(0xE7B62F0)
+#define RPG_CLIENT_PROP_ORACLEPUZZLEBOARD___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF168CB0)
+#define RPG_CLIENT_PROP_ORACLEPUZZLEBOARD___C__DISPLAYCLASS42_0__ONSELECTITEM_B__0_OFFSET UNITYSDK_OFFSET(0xF16BA80)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OraclePuzzleBoard___c__DisplayClass42_0_TypeDefinitionIndex = 81459;
+	inline static constexpr unsigned int OraclePuzzleBoard___c__DisplayClass42_0_TypeDefinitionIndex = 83364;
 
 	class OraclePuzzleBoard___c__DisplayClass42_0 : public ::System::Object
 	{

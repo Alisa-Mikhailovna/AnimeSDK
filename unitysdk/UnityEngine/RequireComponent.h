@@ -3,8 +3,8 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define UNITYENGINE_REQUIRECOMPONENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x206DAE20)
-#define UNITYENGINE_REQUIRECOMPONENT_CTOR_OFFSET UNITYSDK_OFFSET(0x206DAE10)
+#define UNITYENGINE_REQUIRECOMPONENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x215D0E90)
+#define UNITYENGINE_REQUIRECOMPONENT_CTOR_OFFSET UNITYSDK_OFFSET(0x215D0E80)
 
 namespace UnityEngine
 {
@@ -14,8 +14,8 @@ namespace UnityEngine
 	{
 	public:
 		::System::Type* m_Type2; // 0x10
-		::System::Type* m_Type1; // 0x18
-		::System::Type* m_Type0; // 0x20
+		::System::Type* m_Type0; // 0x18
+		::System::Type* m_Type1; // 0x20
 		::System::Void _ctor(::System::Type* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Type*))((::PBYTE)hIl2Cpp + UNITYENGINE_REQUIRECOMPONENT_CTOR_OFFSET))(this, a1);

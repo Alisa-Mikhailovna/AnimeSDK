@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfBehaviorState; }
 namespace RPG::GameCore { class ElfBehaviorStateConfig; }
 
-#define RPG_GAMECORE_ELFBEHAVIORSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8715E0)
-#define RPG_GAMECORE_ELFBEHAVIORSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E871530)
+#define RPG_GAMECORE_ELFBEHAVIORSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F706460)
+#define RPG_GAMECORE_ELFBEHAVIORSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7063B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfBehaviorStateConfig_TypeDefinitionIndex = 18660;
+	inline static constexpr unsigned int ElfBehaviorStateConfig_TypeDefinitionIndex = 19280;
 
 	class ElfBehaviorStateConfig : public ::RPG::GameCore::JsonConfig
 	{

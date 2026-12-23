@@ -6,19 +6,19 @@ namespace MiHoYo::SDK { class SecurityTunnel; }
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB69A8F0)
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS21_0__RETRYCONNECT_B__0_OFFSET UNITYSDK_OFFSET(0xB6A96E0)
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS21_0__RETRYCONNECT_B__1_OFFSET UNITYSDK_OFFSET(0xB6A9DD0)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9D7390)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS21_0__RETRYCONNECT_B__0_OFFSET UNITYSDK_OFFSET(0xB9E6290)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS21_0__RETRYCONNECT_B__1_OFFSET UNITYSDK_OFFSET(0xB9E6970)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass21_0_TypeDefinitionIndex = 47444;
+	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass21_0_TypeDefinitionIndex = 48276;
 
 	class SecurityTunnel___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
-		::System::Predicate_1<::System::Object*>* __9__1; // 0x10
-		::MiHoYo::SDK::SecurityTunnel* __4__this; // 0x18
+		::MiHoYo::SDK::SecurityTunnel* __4__this; // 0x10
+		::System::Predicate_1<::System::Object*>* __9__1; // 0x18
 		::System::Boolean shouldRetryCurrent; // 0x20
 		::System::Void _ctor()
 		{

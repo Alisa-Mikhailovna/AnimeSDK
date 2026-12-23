@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyMapCellLayerType_TypeDefinitionIndex = 16393;
+	inline static constexpr unsigned int MonopolyMapCellLayerType_TypeDefinitionIndex = 16824;
 
 	enum class MonopolyMapCellLayerType : ::System::Int32
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropWaterWheelStopRotate; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPWATERWHEELSTOPROTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB74600)
-#define RPG_GAMECORE_PROPWATERWHEELSTOPROTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB74680)
-#define RPG_GAMECORE_PROPWATERWHEELSTOPROTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB74560)
+#define RPG_GAMECORE_PROPWATERWHEELSTOPROTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4C420)
+#define RPG_GAMECORE_PROPWATERWHEELSTOPROTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA4C4A0)
+#define RPG_GAMECORE_PROPWATERWHEELSTOPROTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA4C380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropWaterWheelStopRotate_TypeDefinitionIndex = 22559;
+	inline static constexpr unsigned int PropWaterWheelStopRotate_TypeDefinitionIndex = 23206;
 
 	class PropWaterWheelStopRotate : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,10 +3,10 @@
 class KCMEDJEKHAD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NHFHCNNEKAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC49C140)
-#define NHFHCNNEKAJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC49C170)
+#define NHFHCNNEKAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCC44FA0)
+#define NHFHCNNEKAJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC44FD0)
 
-inline static constexpr unsigned int NHFHCNNEKAJ_TypeDefinitionIndex = 48644;
+inline static constexpr unsigned int NHFHCNNEKAJ_TypeDefinitionIndex = 49490;
 
 	class NHFHCNNEKAJ
 	{

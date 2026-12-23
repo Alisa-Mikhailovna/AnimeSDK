@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeBoard_GameState_TypeDefinitionIndex = 67833;
+	inline static constexpr unsigned int MatchThreeBoard_GameState_TypeDefinitionIndex = 69025;
 
 	enum class MatchThreeBoard_GameState : ::System::Int32
 	{

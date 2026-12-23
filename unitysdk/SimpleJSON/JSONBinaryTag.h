@@ -3,7 +3,7 @@
 
 namespace SimpleJSON
 {
-	inline static constexpr unsigned int JSONBinaryTag_TypeDefinitionIndex = 9959;
+	inline static constexpr unsigned int JSONBinaryTag_TypeDefinitionIndex = 10086;
 
 	enum class JSONBinaryTag : ::System::Int32
 	{

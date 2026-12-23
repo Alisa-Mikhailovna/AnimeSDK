@@ -3,10 +3,10 @@
 class GHMHPIANEIG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFKLFCCLJNC_CTOR_OFFSET UNITYSDK_OFFSET(0xB999A00)
-#define JFKLFCCLJNC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB999A30)
+#define JFKLFCCLJNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC07D8A0)
+#define JFKLFCCLJNC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC07D8D0)
 
-inline static constexpr unsigned int JFKLFCCLJNC_TypeDefinitionIndex = 56066;
+inline static constexpr unsigned int JFKLFCCLJNC_TypeDefinitionIndex = 57195;
 
 	class JFKLFCCLJNC
 	{

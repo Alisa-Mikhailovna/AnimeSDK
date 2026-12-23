@@ -4,18 +4,18 @@
 class LPHPNIEAMLL;
 namespace System { class Object; }
 
-#define LPHPNIEAMLL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCF3DF0)
-#define LPHPNIEAMLL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF3E30)
-#define LPHPNIEAMLL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FCF3E40)
+#define LPHPNIEAMLL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BD38A0)
+#define LPHPNIEAMLL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BD38E0)
+#define LPHPNIEAMLL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20BD38F0)
 
-inline static constexpr unsigned int LPHPNIEAMLL___c_TypeDefinitionIndex = 30599;
+inline static constexpr unsigned int LPHPNIEAMLL___c_TypeDefinitionIndex = 31357;
 
 	class LPHPNIEAMLL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x486B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x292E0);
 		}
 
 		static ::System::Void _cctor()

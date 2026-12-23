@@ -6,25 +6,25 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROGUETOURNBUILDREFINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA36210)
-#define RPG_CLIENT_ROGUETOURNBUILDREFINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA36250)
-#define RPG_CLIENT_ROGUETOURNBUILDREFINFO___C__SYNCINTERACTDATA_B__5_0_OFFSET UNITYSDK_OFFSET(0xEA36260)
+#define RPG_CLIENT_ROGUETOURNBUILDREFINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF3F32E0)
+#define RPG_CLIENT_ROGUETOURNBUILDREFINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF3F3320)
+#define RPG_CLIENT_ROGUETOURNBUILDREFINFO___C__SYNCINTERACTDATA_B__5_0_OFFSET UNITYSDK_OFFSET(0xF3F3330)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournBuildRefInfo___c_TypeDefinitionIndex = 69472;
+	inline static constexpr unsigned int RogueTournBuildRefInfo___c_TypeDefinitionIndex = 70673;
 
 	class RogueTournBuildRefInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71320);
-		}
-
 		static ::System::Func_2<::System::String*, ::RPG::Client::MongoObjectId>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::System::String*, ::RPG::Client::MongoObjectId>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71328);
+			return (::System::Func_2<::System::String*, ::RPG::Client::MongoObjectId>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76680);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76688);
 		}
 
 		static ::System::Void _cctor()

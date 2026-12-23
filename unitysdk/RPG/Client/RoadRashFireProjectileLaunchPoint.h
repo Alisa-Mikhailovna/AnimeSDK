@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::Client { class RoadRashFireProjectileLaunchPoint; }
 
-#define RPG_CLIENT_ROADRASHFIREPROJECTILELAUNCHPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E539340)
-#define RPG_CLIENT_ROADRASHFIREPROJECTILELAUNCHPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E539190)
+#define RPG_CLIENT_ROADRASHFIREPROJECTILELAUNCHPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3D3BE0)
+#define RPG_CLIENT_ROADRASHFIREPROJECTILELAUNCHPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3D3A30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RoadRashFireProjectileLaunchPoint_TypeDefinitionIndex = 10297;
+	inline static constexpr unsigned int RoadRashFireProjectileLaunchPoint_TypeDefinitionIndex = 10588;
 
 	class RoadRashFireProjectileLaunchPoint : public ::RPG::GameCore::JsonConfig
 	{

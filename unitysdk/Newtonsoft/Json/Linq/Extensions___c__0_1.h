@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int Extensions___c__0_1_TypeDefinitionIndex = 9770;
+	inline static constexpr unsigned int Extensions___c__0_1_TypeDefinitionIndex = 9899;
 
 	template <typename T>
 	class Extensions___c__0_1 : public ::System::Object

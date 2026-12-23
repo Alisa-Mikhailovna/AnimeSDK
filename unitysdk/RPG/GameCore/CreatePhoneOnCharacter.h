@@ -7,13 +7,13 @@ namespace RPG::GameCore { class CreatePhoneOnCharacter; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CREATEPHONEONCHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F6780)
-#define RPG_GAMECORE_CREATEPHONEONCHARACTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F6790)
-#define RPG_GAMECORE_CREATEPHONEONCHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F6750)
+#define RPG_GAMECORE_CREATEPHONEONCHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B63E0)
+#define RPG_GAMECORE_CREATEPHONEONCHARACTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B63F0)
+#define RPG_GAMECORE_CREATEPHONEONCHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B63B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreatePhoneOnCharacter_TypeDefinitionIndex = 21214;
+	inline static constexpr unsigned int CreatePhoneOnCharacter_TypeDefinitionIndex = 21861;
 
 	class CreatePhoneOnCharacter : public ::RPG::GameCore::TaskConfig
 	{

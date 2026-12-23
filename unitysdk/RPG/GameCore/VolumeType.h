@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VolumeType_TypeDefinitionIndex = 24895;
+	inline static constexpr unsigned int VolumeType_TypeDefinitionIndex = 25547;
 
 	enum class VolumeType : ::System::Int32
 	{

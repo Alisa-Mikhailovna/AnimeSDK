@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HHCLFOHEKNM_OtherProp_TypeDefinitionIndex = 71929;
+inline static constexpr unsigned int HHCLFOHEKNM_OtherProp_TypeDefinitionIndex = 73142;
 
 	enum class HHCLFOHEKNM_OtherProp : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtStopMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LNPKOIJGLCB_CTOR_OFFSET UNITYSDK_OFFSET(0xC04C570)
-#define LNPKOIJGLCB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC04C5A0)
+#define LNPKOIJGLCB_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B9AD0)
+#define LNPKOIJGLCB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7B9B00)
 
-inline static constexpr unsigned int LNPKOIJGLCB_TypeDefinitionIndex = 55342;
+inline static constexpr unsigned int LNPKOIJGLCB_TypeDefinitionIndex = 56471;
 
 	class LNPKOIJGLCB
 	{

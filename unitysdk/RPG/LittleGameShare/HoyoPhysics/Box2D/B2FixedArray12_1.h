@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2FixedArray12_1_TypeDefinitionIndex = 37599;
+	inline static constexpr unsigned int B2FixedArray12_1_TypeDefinitionIndex = 38259;
 
 	template <typename T>
 	struct alignas(8) B2FixedArray12_1

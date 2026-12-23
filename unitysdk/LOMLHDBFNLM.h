@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DebateReturnTestimony; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LOMLHDBFNLM_CTOR_OFFSET UNITYSDK_OFFSET(0xC06F290)
-#define LOMLHDBFNLM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC06F2C0)
+#define LOMLHDBFNLM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7DD2A0)
+#define LOMLHDBFNLM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7DD2D0)
 
-inline static constexpr unsigned int LOMLHDBFNLM_TypeDefinitionIndex = 53871;
+inline static constexpr unsigned int LOMLHDBFNLM_TypeDefinitionIndex = 54999;
 
 	class LOMLHDBFNLM
 	{

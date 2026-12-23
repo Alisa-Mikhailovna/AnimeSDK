@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropLodTemplateName_TypeDefinitionIndex = 10502;
+	inline static constexpr unsigned int PropLodTemplateName_TypeDefinitionIndex = 10793;
 
 	enum class PropLodTemplateName : ::System::Int32
 	{

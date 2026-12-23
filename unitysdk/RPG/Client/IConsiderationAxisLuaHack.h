@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IConsiderationAxisLuaHack_TypeDefinitionIndex = 60675;
+	inline static constexpr unsigned int IConsiderationAxisLuaHack_TypeDefinitionIndex = 61812;
 
 	class IConsiderationAxisLuaHack
 	{

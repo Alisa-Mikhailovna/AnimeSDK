@@ -3,7 +3,7 @@
 
 namespace RPG::Client::AssetSystem
 {
-	inline static constexpr unsigned int MarkerType_TypeDefinitionIndex = 42566;
+	inline static constexpr unsigned int MarkerType_TypeDefinitionIndex = 43211;
 
 	enum class MarkerType : ::System::Int32
 	{

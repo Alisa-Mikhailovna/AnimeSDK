@@ -8,21 +8,21 @@ namespace RPG::Client::ActivityFinalityBattle::Level { class FinalityBattleBattl
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCD331F0)
-#define RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_GET_BATTLETARGETS_OFFSET UNITYSDK_OFFSET(0xCD36C70)
-#define RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_GET_ID_OFFSET UNITYSDK_OFFSET(0xCD36450)
-#define RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_GET_PREVIEWMONSTERS_OFFSET UNITYSDK_OFFSET(0xCD36D70)
+#define RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD616B70)
+#define RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_GET_BATTLETARGETS_OFFSET UNITYSDK_OFFSET(0xD617920)
+#define RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_GET_ID_OFFSET UNITYSDK_OFFSET(0xD6178D0)
+#define RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_GET_PREVIEWMONSTERS_OFFSET UNITYSDK_OFFSET(0xD617A20)
 
 namespace RPG::Client::ActivityFinalityBattle::Level
 {
-	inline static constexpr unsigned int FinalityBattleLevelInfoViewModel_TypeDefinitionIndex = 84966;
+	inline static constexpr unsigned int FinalityBattleLevelInfoViewModel_TypeDefinitionIndex = 87638;
 
 	class FinalityBattleLevelInfoViewModel : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleBattleTargetItem*>* _BattleTargets; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::MonsterData*>* _PreviewMonsters; // 0x10
 		::EONDIOOGHIA* _Model; // 0x18
-		::System::Collections::Generic::List_1<::RPG::Client::MonsterData*>* _PreviewMonsters; // 0x20
+		::System::Collections::Generic::List_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleBattleTargetItem*>* _BattleTargets; // 0x20
 		::System::Void _ctor(::EONDIOOGHIA* a1, ::EBGGEOGBOGN* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::EONDIOOGHIA*, ::EBGGEOGBOGN*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYFINALITYBATTLE_LEVEL_FINALITYBATTLELEVELINFOVIEWMODEL_CTOR_OFFSET))(this, a1, a2);

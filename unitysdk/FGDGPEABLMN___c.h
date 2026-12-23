@@ -5,23 +5,23 @@ class FKIODIMJPNA;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define FGDGPEABLMN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16677000)
-#define FGDGPEABLMN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16677040)
-#define FGDGPEABLMN___C___BUILDSLOTS_B__19_0_OFFSET UNITYSDK_OFFSET(0x16677050)
+#define FGDGPEABLMN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x171A14B0)
+#define FGDGPEABLMN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x171A14E0)
+#define FGDGPEABLMN___C___BUILDSLOTS_B__19_0_OFFSET UNITYSDK_OFFSET(0x171A14F0)
 
-inline static constexpr unsigned int FGDGPEABLMN___c_TypeDefinitionIndex = 61489;
+inline static constexpr unsigned int FGDGPEABLMN___c_TypeDefinitionIndex = 62643;
 
 	class FGDGPEABLMN___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::FKIODIMJPNA*>** StaticGet___9__19_0()
-		{
-			return (::System::Comparison_1<::FKIODIMJPNA*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x595A0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x595A8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B410);
+		}
+
+		static ::System::Comparison_1<::FKIODIMJPNA*>** StaticGet___9__19_0()
+		{
+			return (::System::Comparison_1<::FKIODIMJPNA*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B418);
 		}
 
 		static ::System::Void _cctor()

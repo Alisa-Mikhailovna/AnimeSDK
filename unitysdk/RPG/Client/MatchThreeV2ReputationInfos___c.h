@@ -5,25 +5,25 @@ namespace RPG::Client { class MatchThreeV2ReputationData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MATCHTHREEV2REPUTATIONINFOS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE01EE30)
-#define RPG_CLIENT_MATCHTHREEV2REPUTATIONINFOS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE01EE70)
-#define RPG_CLIENT_MATCHTHREEV2REPUTATIONINFOS___C__GETCHALLENGINGREPUTATIONDATALIST_B__6_0_OFFSET UNITYSDK_OFFSET(0xE01EE80)
+#define RPG_CLIENT_MATCHTHREEV2REPUTATIONINFOS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9E0200)
+#define RPG_CLIENT_MATCHTHREEV2REPUTATIONINFOS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9E0240)
+#define RPG_CLIENT_MATCHTHREEV2REPUTATIONINFOS___C__GETCHALLENGINGREPUTATIONDATALIST_B__6_0_OFFSET UNITYSDK_OFFSET(0xE9E0250)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeV2ReputationInfos___c_TypeDefinitionIndex = 67959;
+	inline static constexpr unsigned int MatchThreeV2ReputationInfos___c_TypeDefinitionIndex = 69151;
 
 	class MatchThreeV2ReputationInfos___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D6F0);
-		}
-
 		static ::System::Func_2<::RPG::Client::MatchThreeV2ReputationData*, ::System::Boolean>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::RPG::Client::MatchThreeV2ReputationData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D6F8);
+			return (::System::Func_2<::RPG::Client::MatchThreeV2ReputationData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x594A0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x594A8);
 		}
 
 		static ::System::Void _cctor()

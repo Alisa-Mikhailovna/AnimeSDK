@@ -5,31 +5,31 @@ namespace RPG::Client { class ChallengePeakTarget; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_CHALLENGEPEAKBOSS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD307130)
-#define RPG_CLIENT_CHALLENGEPEAKBOSS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD307170)
-#define RPG_CLIENT_CHALLENGEPEAKBOSS___C__GETCOUNTOFPASSEDTARGETSINEASYMODE_B__68_0_OFFSET UNITYSDK_OFFSET(0xD3071B0)
-#define RPG_CLIENT_CHALLENGEPEAKBOSS___C__GET_VORACITYINVASIONLEVEL_B__33_0_OFFSET UNITYSDK_OFFSET(0xD307180)
+#define RPG_CLIENT_CHALLENGEPEAKBOSS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC3ECF0)
+#define RPG_CLIENT_CHALLENGEPEAKBOSS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC3ED30)
+#define RPG_CLIENT_CHALLENGEPEAKBOSS___C__GETCOUNTOFPASSEDTARGETSINEASYMODE_B__68_0_OFFSET UNITYSDK_OFFSET(0xDC3ED70)
+#define RPG_CLIENT_CHALLENGEPEAKBOSS___C__GET_VORACITYINVASIONLEVEL_B__33_0_OFFSET UNITYSDK_OFFSET(0xDC3ED40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChallengePeakBoss___c_TypeDefinitionIndex = 64597;
+	inline static constexpr unsigned int ChallengePeakBoss___c_TypeDefinitionIndex = 65781;
 
 	class ChallengePeakBoss___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::UInt32, ::System::UInt32>** StaticGet___9__33_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x664D0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x664D8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x77000);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::System::UInt32>** StaticGet___9__33_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x77008);
 		}
 
 		static ::System::Func_2<::RPG::Client::ChallengePeakTarget*, ::System::Boolean>** StaticGet___9__68_0()
 		{
-			return (::System::Func_2<::RPG::Client::ChallengePeakTarget*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x664E0);
+			return (::System::Func_2<::RPG::Client::ChallengePeakTarget*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x77010);
 		}
 
 		static ::System::Void _cctor()

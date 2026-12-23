@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ST_RtMain_MoveToTarget; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ST_RTMAIN_MOVETOTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC94590)
-#define RPG_GAMECORE_ST_RTMAIN_MOVETOTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC945A0)
-#define RPG_GAMECORE_ST_RTMAIN_MOVETOTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC94560)
+#define RPG_GAMECORE_ST_RTMAIN_MOVETOTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB3B840)
+#define RPG_GAMECORE_ST_RTMAIN_MOVETOTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB3B850)
+#define RPG_GAMECORE_ST_RTMAIN_MOVETOTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB3B810)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_RtMain_MoveToTarget_TypeDefinitionIndex = 24535;
+	inline static constexpr unsigned int ST_RtMain_MoveToTarget_TypeDefinitionIndex = 25185;
 
 	class ST_RtMain_MoveToTarget : public ::RPG::GameCore::STTaskConfig
 	{

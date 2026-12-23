@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int JLDPOPHBEOA_TypeDefinitionIndex = 19887;
+inline static constexpr unsigned int JLDPOPHBEOA_TypeDefinitionIndex = 20515;
 
 	class JLDPOPHBEOA : public ::System::Object
 	{

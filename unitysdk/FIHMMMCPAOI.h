@@ -9,17 +9,17 @@ namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FIHMMMCPAOI_APDCCFBPCEF_OFFSET UNITYSDK_OFFSET(0x166C9A00)
-#define FIHMMMCPAOI_CCTOR_OFFSET UNITYSDK_OFFSET(0x166CA2F0)
-#define FIHMMMCPAOI_CTOR_OFFSET UNITYSDK_OFFSET(0x166C9420)
-#define FIHMMMCPAOI_DCPIGALKBBB_OFFSET UNITYSDK_OFFSET(0x166C9F20)
-#define FIHMMMCPAOI_HPPCGJDIFMO_OFFSET UNITYSDK_OFFSET(0x166CA000)
-#define FIHMMMCPAOI_JJJAGNBCLBJ_OFFSET UNITYSDK_OFFSET(0x166C9CF0)
-#define FIHMMMCPAOI_KOHOGMCJHBH_OFFSET UNITYSDK_OFFSET(0x166C9900)
-#define FIHMMMCPAOI_NINKGGDNLFJ_OFFSET UNITYSDK_OFFSET(0x166C9DC0)
-#define FIHMMMCPAOI___NOTIFYFLOWDISPOSE_B__5_0_OFFSET UNITYSDK_OFFSET(0x166CA440)
+#define FIHMMMCPAOI_APDCCFBPCEF_OFFSET UNITYSDK_OFFSET(0x171FAFC0)
+#define FIHMMMCPAOI_CCTOR_OFFSET UNITYSDK_OFFSET(0x171FB8B0)
+#define FIHMMMCPAOI_CTOR_OFFSET UNITYSDK_OFFSET(0x171FA9E0)
+#define FIHMMMCPAOI_DCPIGALKBBB_OFFSET UNITYSDK_OFFSET(0x171FB4E0)
+#define FIHMMMCPAOI_HPPCGJDIFMO_OFFSET UNITYSDK_OFFSET(0x171FB5C0)
+#define FIHMMMCPAOI_JJJAGNBCLBJ_OFFSET UNITYSDK_OFFSET(0x171FB2B0)
+#define FIHMMMCPAOI_KOHOGMCJHBH_OFFSET UNITYSDK_OFFSET(0x171FAEC0)
+#define FIHMMMCPAOI_NINKGGDNLFJ_OFFSET UNITYSDK_OFFSET(0x171FB380)
+#define FIHMMMCPAOI___NOTIFYFLOWDISPOSE_B__5_0_OFFSET UNITYSDK_OFFSET(0x171FBA00)
 
-inline static constexpr unsigned int FIHMMMCPAOI_TypeDefinitionIndex = 69581;
+inline static constexpr unsigned int FIHMMMCPAOI_TypeDefinitionIndex = 70782;
 
 	class FIHMMMCPAOI : public ::ODGEOHLNBIP
 	{
@@ -28,7 +28,7 @@ inline static constexpr unsigned int FIHMMMCPAOI_TypeDefinitionIndex = 69581;
 		::System::Collections::Generic::List_1<::HFEOGNAMHCG*>* BALPKNPJIMP; // 0x20
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::RogueFormulaCategory, ::System::UInt32>** StaticGet_BDPMEPMMHAA()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::RogueFormulaCategory, ::System::UInt32>**)UnitySDK::FromName("", "FIHMMMCPAOI")->GetStaticField(0x5E460);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::RogueFormulaCategory, ::System::UInt32>**)UnitySDK::FromName("", "FIHMMMCPAOI")->GetStaticField(0x343B0);
 		}
 
 		::System::Void _ctor(::System::Collections::Generic::List_1<::HFEOGNAMHCG*>* a1)

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FHKIKPOPLPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x166A2220)
-#define FHKIKPOPLPJ_MGPLPPLEMPK_OFFSET UNITYSDK_OFFSET(0x166A21C0)
+#define FHKIKPOPLPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x171D3400)
+#define FHKIKPOPLPJ_MGPLPPLEMPK_OFFSET UNITYSDK_OFFSET(0x171D33A0)
 
-inline static constexpr unsigned int FHKIKPOPLPJ_TypeDefinitionIndex = 58543;
+inline static constexpr unsigned int FHKIKPOPLPJ_TypeDefinitionIndex = 59674;
 
 	class FHKIKPOPLPJ : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelEntityRef; }
 
-#define RPG_GAMECORE_LEVELENTITYREF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9EF340)
-#define RPG_GAMECORE_LEVELENTITYREF_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9EF250)
+#define RPG_GAMECORE_LEVELENTITYREF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8992D0)
+#define RPG_GAMECORE_LEVELENTITYREF_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8991E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelEntityRef_TypeDefinitionIndex = 19061;
+	inline static constexpr unsigned int LevelEntityRef_TypeDefinitionIndex = 19681;
 
 	class LevelEntityRef : public ::RPG::GameCore::JsonConfig
 	{

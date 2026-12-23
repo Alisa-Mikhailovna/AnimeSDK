@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define MBGKOHOGJCL_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C0CF0)
+#define MBGKOHOGJCL_CTOR_OFFSET UNITYSDK_OFFSET(0xC883A20)
 
-inline static constexpr unsigned int MBGKOHOGJCL_TypeDefinitionIndex = 49162;
+inline static constexpr unsigned int MBGKOHOGJCL_TypeDefinitionIndex = 50019;
 
 	class MBGKOHOGJCL : public ::UnityEngine::Playables::PlayableBehaviour
 	{

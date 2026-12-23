@@ -4,17 +4,17 @@
 namespace MiHoYo::SDK::PC::OS { class XboxCheckPermissionParam; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELCHECKPERMISSIONPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D09CCE0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELCHECKPERMISSIONPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0A8C60)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELCHECKPERMISSIONPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEE2180)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELCHECKPERMISSIONPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEF0240)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelCheckPermissionParams_TypeDefinitionIndex = 8617;
+	inline static constexpr unsigned int HoYoChannelCheckPermissionParams_TypeDefinitionIndex = 8690;
 
 	class HoYoChannelCheckPermissionParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{
 	public:
-		::MiHoYo::SDK::PC::OS::XboxCheckPermissionParam* xbox; // 0x18
+		::MiHoYo::SDK::PC::OS::XboxCheckPermissionParam* xbox; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELCHECKPERMISSIONPARAMS_CTOR_OFFSET))(this);

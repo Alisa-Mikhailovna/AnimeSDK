@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OBGPJKCJIEC;
 
-#define HEOGGJHDOMP_CTOR_OFFSET UNITYSDK_OFFSET(0x16BA8150)
+#define HEOGGJHDOMP_CTOR_OFFSET UNITYSDK_OFFSET(0x17718EF0)
 
-inline static constexpr unsigned int HEOGGJHDOMP_TypeDefinitionIndex = 73541;
+inline static constexpr unsigned int HEOGGJHDOMP_TypeDefinitionIndex = 74752;
 
 	class HEOGGJHDOMP : public ::System::Object
 	{

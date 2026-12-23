@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PBFNHHEBGAI_TypeDefinitionIndex = 66542;
+inline static constexpr unsigned int PBFNHHEBGAI_TypeDefinitionIndex = 67734;
 
 	class PBFNHHEBGAI
 	{

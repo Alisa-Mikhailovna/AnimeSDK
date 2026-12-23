@@ -4,9 +4,9 @@
 class AkCallbackManager_BankCallback;
 namespace System { class Object; }
 
-#define AKCALLBACKMANAGER_BANKCALLBACKPACKAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x20831780)
+#define AKCALLBACKMANAGER_BANKCALLBACKPACKAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x21728440)
 
-inline static constexpr unsigned int AkCallbackManager_BankCallbackPackage_TypeDefinitionIndex = 45902;
+inline static constexpr unsigned int AkCallbackManager_BankCallbackPackage_TypeDefinitionIndex = 46730;
 
 	class AkCallbackManager_BankCallbackPackage : public ::System::Object
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DAPLNDLJPMP_EPoolCapacityModifierType_TypeDefinitionIndex = 60963;
+inline static constexpr unsigned int DAPLNDLJPMP_EPoolCapacityModifierType_TypeDefinitionIndex = 62100;
 
 	enum class DAPLNDLJPMP_EPoolCapacityModifierType : ::System::Int32
 	{

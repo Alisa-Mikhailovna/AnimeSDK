@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TRFCubeType_TypeDefinitionIndex = 19070;
+	inline static constexpr unsigned int TRFCubeType_TypeDefinitionIndex = 19690;
 
 	enum class TRFCubeType : ::System::Int32
 	{

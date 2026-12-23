@@ -4,10 +4,10 @@
 namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class Object; }
 
-#define PPEHOFBJEHE___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCCB59A0)
-#define PPEHOFBJEHE___C__DISPLAYCLASS8_0__ONOBJECTCREATEDASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xCCB6460)
+#define PPEHOFBJEHE___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD4E3390)
+#define PPEHOFBJEHE___C__DISPLAYCLASS8_0__ONOBJECTCREATEDASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xD4E3E50)
 
-inline static constexpr unsigned int PPEHOFBJEHE___c__DisplayClass8_0_TypeDefinitionIndex = 72766;
+inline static constexpr unsigned int PPEHOFBJEHE___c__DisplayClass8_0_TypeDefinitionIndex = 73981;
 
 	class PPEHOFBJEHE___c__DisplayClass8_0 : public ::System::Object
 	{

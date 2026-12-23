@@ -4,10 +4,10 @@
 class KCJNGDLDKFG;
 namespace System { class Action; }
 
-#define OIOIANPEAJK_CTOR_OFFSET UNITYSDK_OFFSET(0xC799AC0)
-#define OIOIANPEAJK_DMKJAJLNEBK_OFFSET UNITYSDK_OFFSET(0xC799AD0)
+#define OIOIANPEAJK_CTOR_OFFSET UNITYSDK_OFFSET(0xCF8EE00)
+#define OIOIANPEAJK_DMKJAJLNEBK_OFFSET UNITYSDK_OFFSET(0xCF8EE10)
 
-inline static constexpr unsigned int OIOIANPEAJK_TypeDefinitionIndex = 82484;
+inline static constexpr unsigned int OIOIANPEAJK_TypeDefinitionIndex = 84394;
 
 	class OIOIANPEAJK : public ::CKAAHMNPJPA
 	{

@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK { class ProtocolConfirm; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PROTOCOLCONFIRM___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D135680)
-#define MIHOYO_SDK_PROTOCOLCONFIRM___C__DISPLAYCLASS20_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1D136380)
+#define MIHOYO_SDK_PROTOCOLCONFIRM___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7E480)
+#define MIHOYO_SDK_PROTOCOLCONFIRM___C__DISPLAYCLASS20_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1DF7F120)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolConfirm___c__DisplayClass20_0_TypeDefinitionIndex = 8035;
+	inline static constexpr unsigned int ProtocolConfirm___c__DisplayClass20_0_TypeDefinitionIndex = 8078;
 
 	class ProtocolConfirm___c__DisplayClass20_0 : public ::System::Object
 	{

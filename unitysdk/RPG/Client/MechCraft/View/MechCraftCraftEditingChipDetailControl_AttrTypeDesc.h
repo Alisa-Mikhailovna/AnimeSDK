@@ -4,12 +4,12 @@
 #include "unitysdk/RPG/Client/TextID.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTEDITINGCHIPDETAILCONTROL_ATTRTYPEDESC_CTOR_1_OFFSET UNITYSDK_OFFSET(0xE0757A0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTEDITINGCHIPDETAILCONTROL_ATTRTYPEDESC_CTOR_OFFSET UNITYSDK_OFFSET(0xE0757E0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTEDITINGCHIPDETAILCONTROL_ATTRTYPEDESC_CTOR_1_OFFSET UNITYSDK_OFFSET(0xEA36810)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTEDITINGCHIPDETAILCONTROL_ATTRTYPEDESC_CTOR_OFFSET UNITYSDK_OFFSET(0xEA36850)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftCraftEditingChipDetailControl_AttrTypeDesc_TypeDefinitionIndex = 82664;
+	inline static constexpr unsigned int MechCraftCraftEditingChipDetailControl_AttrTypeDesc_TypeDefinitionIndex = 84574;
 
 	class MechCraftCraftEditingChipDetailControl_AttrTypeDesc : public ::System::Object
 	{

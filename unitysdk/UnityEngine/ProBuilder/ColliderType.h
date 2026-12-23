@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ColliderType_TypeDefinitionIndex = 45466;
+	inline static constexpr unsigned int ColliderType_TypeDefinitionIndex = 46294;
 
 	enum class ColliderType : ::System::Int32
 	{

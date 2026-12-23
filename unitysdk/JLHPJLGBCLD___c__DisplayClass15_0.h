@@ -6,18 +6,18 @@ namespace RPG::Client::Promises { class IPromise; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System { class Exception; }
 
-#define JLHPJLGBCLD___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA74F40)
-#define JLHPJLGBCLD___C__DISPLAYCLASS15_0__EXITSANDBOX_B__0_OFFSET UNITYSDK_OFFSET(0xBA765B0)
-#define JLHPJLGBCLD___C__DISPLAYCLASS15_0__EXITSANDBOX_B__1_OFFSET UNITYSDK_OFFSET(0xBA765E0)
-#define JLHPJLGBCLD___C__DISPLAYCLASS15_0__EXITSANDBOX_B__2_OFFSET UNITYSDK_OFFSET(0xBA76610)
+#define JLHPJLGBCLD___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC163120)
+#define JLHPJLGBCLD___C__DISPLAYCLASS15_0__EXITSANDBOX_B__0_OFFSET UNITYSDK_OFFSET(0xC164770)
+#define JLHPJLGBCLD___C__DISPLAYCLASS15_0__EXITSANDBOX_B__1_OFFSET UNITYSDK_OFFSET(0xC1647A0)
+#define JLHPJLGBCLD___C__DISPLAYCLASS15_0__EXITSANDBOX_B__2_OFFSET UNITYSDK_OFFSET(0xC1647D0)
 
-inline static constexpr unsigned int JLHPJLGBCLD___c__DisplayClass15_0_TypeDefinitionIndex = 77031;
+inline static constexpr unsigned int JLHPJLGBCLD___c__DisplayClass15_0_TypeDefinitionIndex = 78275;
 
 	class JLHPJLGBCLD___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
-		::JLHPJLGBCLD* __4__this; // 0x10
-		::RPG::Client::Promises::Promise* exitingPromise; // 0x18
+		::RPG::Client::Promises::Promise* exitingPromise; // 0x10
+		::JLHPJLGBCLD* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JLHPJLGBCLD___C__DISPLAYCLASS15_0_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaypointUnlockType_TypeDefinitionIndex = 10429;
+	inline static constexpr unsigned int WaypointUnlockType_TypeDefinitionIndex = 10720;
 
 	enum class WaypointUnlockType : ::System::Int32
 	{

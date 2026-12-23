@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareStageID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BCMCOLHLAHA_CTOR_OFFSET UNITYSDK_OFFSET(0x170A98F0)
-#define BCMCOLHLAHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170A9920)
+#define BCMCOLHLAHA_CTOR_OFFSET UNITYSDK_OFFSET(0xBB12300)
+#define BCMCOLHLAHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB12330)
 
-inline static constexpr unsigned int BCMCOLHLAHA_TypeDefinitionIndex = 55736;
+inline static constexpr unsigned int BCMCOLHLAHA_TypeDefinitionIndex = 56865;
 
 	class BCMCOLHLAHA
 	{

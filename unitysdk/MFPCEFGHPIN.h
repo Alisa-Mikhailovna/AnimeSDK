@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/Match3/BombType.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-inline static constexpr unsigned int MFPCEFGHPIN_TypeDefinitionIndex = 43200;
+inline static constexpr unsigned int MFPCEFGHPIN_TypeDefinitionIndex = 43848;
 
 	struct alignas(8) MFPCEFGHPIN
 	{

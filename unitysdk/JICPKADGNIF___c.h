@@ -5,41 +5,41 @@ class MIBEBGCMPOL;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define JICPKADGNIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DD6C6C0)
-#define JICPKADGNIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD6C700)
-#define JICPKADGNIF___C__GETAUXILIARYLINE_B__13_0_OFFSET UNITYSDK_OFFSET(0x1DD6C710)
-#define JICPKADGNIF___C__GETAUXILIARYLINE_B__13_1_OFFSET UNITYSDK_OFFSET(0x1DD6C750)
-#define JICPKADGNIF___C___SIMULATEONEFRAME_B__16_0_OFFSET UNITYSDK_OFFSET(0x1DD6C790)
-#define JICPKADGNIF___C___TESTCIRCLE2RECT_B__18_0_OFFSET UNITYSDK_OFFSET(0x1DD6C7D0)
+#define JICPKADGNIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBE54B0)
+#define JICPKADGNIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE54F0)
+#define JICPKADGNIF___C__GETAUXILIARYLINE_B__13_0_OFFSET UNITYSDK_OFFSET(0x1EBE5500)
+#define JICPKADGNIF___C__GETAUXILIARYLINE_B__13_1_OFFSET UNITYSDK_OFFSET(0x1EBE5540)
+#define JICPKADGNIF___C___SIMULATEONEFRAME_B__16_0_OFFSET UNITYSDK_OFFSET(0x1EBE5580)
+#define JICPKADGNIF___C___TESTCIRCLE2RECT_B__18_0_OFFSET UNITYSDK_OFFSET(0x1EBE55C0)
 
-inline static constexpr unsigned int JICPKADGNIF___c_TypeDefinitionIndex = 44065;
+inline static constexpr unsigned int JICPKADGNIF___c_TypeDefinitionIndex = 44723;
 
 	class JICPKADGNIF___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::MIBEBGCMPOL*>** StaticGet___9__13_1()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Comparison_1<::MIBEBGCMPOL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FA60);
-		}
-
-		static ::System::Comparison_1<::MIBEBGCMPOL*>** StaticGet___9__13_0()
-		{
-			return (::System::Comparison_1<::MIBEBGCMPOL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FA68);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D000);
 		}
 
 		static ::System::Comparison_1<::MIBEBGCMPOL*>** StaticGet___9__16_0()
 		{
-			return (::System::Comparison_1<::MIBEBGCMPOL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FA70);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FA78);
+			return (::System::Comparison_1<::MIBEBGCMPOL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D008);
 		}
 
 		static ::System::Comparison_1<::MIBEBGCMPOL*>** StaticGet___9__18_0()
 		{
-			return (::System::Comparison_1<::MIBEBGCMPOL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FA80);
+			return (::System::Comparison_1<::MIBEBGCMPOL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D010);
+		}
+
+		static ::System::Comparison_1<::MIBEBGCMPOL*>** StaticGet___9__13_0()
+		{
+			return (::System::Comparison_1<::MIBEBGCMPOL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D018);
+		}
+
+		static ::System::Comparison_1<::MIBEBGCMPOL*>** StaticGet___9__13_1()
+		{
+			return (::System::Comparison_1<::MIBEBGCMPOL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D020);
 		}
 
 		static ::System::Void _cctor()

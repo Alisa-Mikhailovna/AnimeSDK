@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByBehaviorFlagCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MMJHNAKGGCI_CTOR_OFFSET UNITYSDK_OFFSET(0xC28F630)
-#define MMJHNAKGGCI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC28F710)
+#define MMJHNAKGGCI_CTOR_OFFSET UNITYSDK_OFFSET(0xCA218B0)
+#define MMJHNAKGGCI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA21990)
 
-inline static constexpr unsigned int MMJHNAKGGCI_TypeDefinitionIndex = 56599;
+inline static constexpr unsigned int MMJHNAKGGCI_TypeDefinitionIndex = 57728;
 
 	class MMJHNAKGGCI
 	{

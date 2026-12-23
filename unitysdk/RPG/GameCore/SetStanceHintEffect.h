@@ -6,13 +6,13 @@ namespace RPG::GameCore { class SetStanceHintEffect; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETSTANCEHINTEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD4FB0)
-#define RPG_GAMECORE_SETSTANCEHINTEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECD4FF0)
-#define RPG_GAMECORE_SETSTANCEHINTEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD4F50)
+#define RPG_GAMECORE_SETSTANCEHINTEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7C590)
+#define RPG_GAMECORE_SETSTANCEHINTEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB7C5D0)
+#define RPG_GAMECORE_SETSTANCEHINTEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB7C530)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetStanceHintEffect_TypeDefinitionIndex = 24110;
+	inline static constexpr unsigned int SetStanceHintEffect_TypeDefinitionIndex = 24760;
 
 	class SetStanceHintEffect : public ::RPG::GameCore::TaskConfig
 	{

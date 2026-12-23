@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define NAKLLNKNLLD_ICACFJPGOJD_OFFSET UNITYSDK_OFFSET(0x239B0)
+#define NAKLLNKNLLD_ICACFJPGOJD_OFFSET UNITYSDK_OFFSET(0x279F0)
 
-inline static constexpr unsigned int NAKLLNKNLLD_TypeDefinitionIndex = 55608;
+inline static constexpr unsigned int NAKLLNKNLLD_TypeDefinitionIndex = 56737;
 
 	struct alignas(4) NAKLLNKNLLD
 	{

@@ -4,18 +4,18 @@
 class GHBJFLPLIGA;
 namespace System { class Object; }
 
-#define GHBJFLPLIGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F774470)
-#define GHBJFLPLIGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7744A0)
-#define GHBJFLPLIGA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7744B0)
+#define GHBJFLPLIGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206451A0)
+#define GHBJFLPLIGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206451D0)
+#define GHBJFLPLIGA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x206451E0)
 
-inline static constexpr unsigned int GHBJFLPLIGA___c_TypeDefinitionIndex = 26454;
+inline static constexpr unsigned int GHBJFLPLIGA___c_TypeDefinitionIndex = 27112;
 
 	class GHBJFLPLIGA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF280);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AAE0);
 		}
 
 		static ::System::Void _cctor()

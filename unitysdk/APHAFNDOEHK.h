@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PreloadMap; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define APHAFNDOEHK_CTOR_OFFSET UNITYSDK_OFFSET(0x16A0BCA0)
-#define APHAFNDOEHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A0BCD0)
+#define APHAFNDOEHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1768E9E0)
+#define APHAFNDOEHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1768EA10)
 
-inline static constexpr unsigned int APHAFNDOEHK_TypeDefinitionIndex = 59555;
+inline static constexpr unsigned int APHAFNDOEHK_TypeDefinitionIndex = 60689;
 
 	class APHAFNDOEHK
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS137_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE577D00)
-#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS137_0___ONREQUESTPERMISSION_B__0_OFFSET UNITYSDK_OFFSET(0xE578B50)
+#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS137_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEF2EF70)
+#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS137_0___ONREQUESTPERMISSION_B__0_OFFSET UNITYSDK_OFFSET(0xEF2FDC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphUtils___c__DisplayClass137_0_TypeDefinitionIndex = 71424;
+	inline static constexpr unsigned int PhotoGraphUtils___c__DisplayClass137_0_TypeDefinitionIndex = 72630;
 
 	class PhotoGraphUtils___c__DisplayClass137_0 : public ::System::Object
 	{

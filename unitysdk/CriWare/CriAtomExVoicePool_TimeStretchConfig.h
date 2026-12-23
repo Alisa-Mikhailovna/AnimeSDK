@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExVoicePool_TimeStretchConfig_TypeDefinitionIndex = 41052;
+	inline static constexpr unsigned int CriAtomExVoicePool_TimeStretchConfig_TypeDefinitionIndex = 41710;
 
 	struct alignas(4) CriAtomExVoicePool_TimeStretchConfig
 	{

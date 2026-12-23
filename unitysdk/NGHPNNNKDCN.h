@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_DiceAllSame; }
 
-#define NGHPNNNKDCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D917820)
-#define NGHPNNNKDCN_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D917840)
+#define NGHPNNNKDCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E75B1E0)
+#define NGHPNNNKDCN_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E75B200)
 
-inline static constexpr unsigned int NGHPNNNKDCN_TypeDefinitionIndex = 37272;
+inline static constexpr unsigned int NGHPNNNKDCN_TypeDefinitionIndex = 37932;
 
 	class NGHPNNNKDCN : public ::HHOHBHGLHHF
 	{

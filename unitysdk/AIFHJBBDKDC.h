@@ -11,33 +11,33 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AIFHJBBDKDC_CTOR_OFFSET UNITYSDK_OFFSET(0xF1628B0)
+#define AIFHJBBDKDC_CTOR_OFFSET UNITYSDK_OFFSET(0x12A296C0)
 
-inline static constexpr unsigned int AIFHJBBDKDC_TypeDefinitionIndex = 63450;
+inline static constexpr unsigned int AIFHJBBDKDC_TypeDefinitionIndex = 64628;
 
 	class AIFHJBBDKDC : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* GKJCOGFCMLL; // 0x10
-		::DLAONJFMHJP* HKAEGFDOEJF; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::ODAHABLMCHK*>* GBLIAHDPCGG; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* GFJNDJKNIEE; // 0x18
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::MapDef*>* EOPMGFBNCFF; // 0x20
-		::RPG::Client::MapDef* NGDKFLNHHIJ; // 0x28
-		::System::Collections::Generic::List_1<::System::UInt32>* GFJNDJKNIEE; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::ODAHABLMCHK*>* GBLIAHDPCGG; // 0x38
-		::System::Collections::Generic::List_1<::System::UInt32>* HPBFNAJGBCF; // 0x40
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::AJEAHAODOHJ*>* DNMMNAGMECL; // 0x48
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* EDABKLOONIM; // 0x50
-		::RPG::Client::RuntimeGroupManager_CustomPredicatorType NAJHNDDNALF; // 0x58
-		::System::Boolean AKPDPEOAOGJ; // 0x5C
-		::System::Boolean AGACAKJCMNI; // 0x5D
-		::System::Byte _padding0[0x2];
-		::System::UInt32 FIDIIIOBGFD; // 0x60
-		::System::UInt32 MLNFFHDIGIL; // 0x64
-		::RPG::Client::RuntimeGroupManager_GroupRefreshReason KDHPKOFLNFM; // 0x68
+		::System::Collections::Generic::List_1<::System::UInt32>* GKJCOGFCMLL; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::AJEAHAODOHJ*>* DNMMNAGMECL; // 0x30
+		::RPG::Client::MapDef* NGDKFLNHHIJ; // 0x38
+		::DLAONJFMHJP* HKAEGFDOEJF; // 0x40
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* EDABKLOONIM; // 0x48
+		::System::Collections::Generic::List_1<::System::UInt32>* HPBFNAJGBCF; // 0x50
+		::System::Boolean GABIMEHEFNO; // 0x58
+		::System::Boolean AKPDPEOAOGJ; // 0x59
+		::System::Boolean BJOMCBHJJLF; // 0x5A
+		::System::Boolean AGACAKJCMNI; // 0x5B
+		::RPG::Client::RuntimeGroupManager_GroupRefreshReason KDHPKOFLNFM; // 0x5C
+		::RPG::Client::RuntimeGroupManager_CustomPredicatorType NAJHNDDNALF; // 0x60
+		::System::UInt32 FIDIIIOBGFD; // 0x64
+		::System::UInt32 MLNFFHDIGIL; // 0x68
 		::System::Boolean OANGBLKPCNB; // 0x6C
-		::System::Boolean GABIMEHEFNO; // 0x6D
-		::System::Boolean BJOMCBHJJLF; // 0x6E
-		::System::Boolean PGABEFKAGKG; // 0x6F
+		::System::Boolean PGABEFKAGKG; // 0x6D
+		::System::Byte _padding0[0x2];
 		::System::UInt32 DDKKPFDPDIM; // 0x70
 		::System::Void _ctor()
 		{

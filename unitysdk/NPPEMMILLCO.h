@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NPPEMMILLCO_TypeDefinitionIndex = 26220;
+inline static constexpr unsigned int NPPEMMILLCO_TypeDefinitionIndex = 26878;
 
 	enum class NPPEMMILLCO : ::System::Int32
 	{

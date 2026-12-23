@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int StencilReplaceType_TypeDefinitionIndex = 38445;
+	inline static constexpr unsigned int StencilReplaceType_TypeDefinitionIndex = 39105;
 
 	enum class StencilReplaceType : ::System::Int32
 	{

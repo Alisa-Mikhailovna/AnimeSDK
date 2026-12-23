@@ -5,20 +5,20 @@ namespace MiHoYo::SDK { class PopupDialog; }
 namespace MiHoYo::SDK { class PopupDialog_OnSelectedDelegate; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_POPUPDIALOG___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D132AA0)
-#define MIHOYO_SDK_POPUPDIALOG___C__DISPLAYCLASS25_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1D133060)
+#define MIHOYO_SDK_POPUPDIALOG___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7B0D0)
+#define MIHOYO_SDK_POPUPDIALOG___C__DISPLAYCLASS25_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1DF7B670)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PopupDialog___c__DisplayClass25_0_TypeDefinitionIndex = 8020;
+	inline static constexpr unsigned int PopupDialog___c__DisplayClass25_0_TypeDefinitionIndex = 8063;
 
 	class PopupDialog___c__DisplayClass25_0 : public ::System::Object
 	{
 	public:
-		::System::String* bottomButtonTitle; // 0x10
+		::MiHoYo::SDK::PopupDialog_OnSelectedDelegate* callback; // 0x10
 		::System::String* topButtonTitle; // 0x18
 		::System::String* content; // 0x20
-		::MiHoYo::SDK::PopupDialog_OnSelectedDelegate* callback; // 0x28
+		::System::String* bottomButtonTitle; // 0x28
 		::System::Boolean isShowBottom; // 0x30
 		::System::Void _ctor()
 		{

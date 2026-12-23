@@ -9,31 +9,31 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define MFLOFDFNJLN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1BDB10)
-#define MFLOFDFNJLN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BDB50)
-#define MFLOFDFNJLN___C___BUILD_B__7_0_OFFSET UNITYSDK_OFFSET(0xC1BDD20)
-#define MFLOFDFNJLN___C___CCTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xC1BDB60)
-#define MFLOFDFNJLN___C___CCTOR_B__0_1_OFFSET UNITYSDK_OFFSET(0xC1BDC40)
-#define MFLOFDFNJLN___C___ONBATTLEMODEFINISH_B__22_0_OFFSET UNITYSDK_OFFSET(0xC1BDD50)
+#define MFLOFDFNJLN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC9410A0)
+#define MFLOFDFNJLN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC9410E0)
+#define MFLOFDFNJLN___C___BUILD_B__7_0_OFFSET UNITYSDK_OFFSET(0xC9412B0)
+#define MFLOFDFNJLN___C___CCTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xC9410F0)
+#define MFLOFDFNJLN___C___CCTOR_B__0_1_OFFSET UNITYSDK_OFFSET(0xC9411D0)
+#define MFLOFDFNJLN___C___ONBATTLEMODEFINISH_B__22_0_OFFSET UNITYSDK_OFFSET(0xC9412E0)
 
-inline static constexpr unsigned int MFLOFDFNJLN___c_TypeDefinitionIndex = 55422;
+inline static constexpr unsigned int MFLOFDFNJLN___c_TypeDefinitionIndex = 56551;
 
 	class MFLOFDFNJLN___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::JsonEnum*, ::System::String*>** StaticGet___9__7_0()
-		{
-			return (::System::Func_2<::RPG::GameCore::JsonEnum*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72B10);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72B18);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78250);
 		}
 
 		static ::System::Predicate_1<::RPG::GameCore::GameEntity*>** StaticGet___9__22_0()
 		{
-			return (::System::Predicate_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72B20);
+			return (::System::Predicate_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78258);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::JsonEnum*, ::System::String*>** StaticGet___9__7_0()
+		{
+			return (::System::Func_2<::RPG::GameCore::JsonEnum*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78260);
 		}
 
 		static ::System::Void _cctor()

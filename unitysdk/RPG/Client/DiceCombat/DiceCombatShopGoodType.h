@@ -3,7 +3,7 @@
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatShopGoodType_TypeDefinitionIndex = 78413;
+	inline static constexpr unsigned int DiceCombatShopGoodType_TypeDefinitionIndex = 79658;
 
 	enum class DiceCombatShopGoodType : ::System::Int32
 	{

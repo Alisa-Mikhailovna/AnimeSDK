@@ -4,18 +4,18 @@
 class NMEGIPHFFDA;
 namespace System { class Object; }
 
-#define NMEGIPHFFDA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0648C0)
-#define NMEGIPHFFDA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0648F0)
-#define NMEGIPHFFDA___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x1F064900)
+#define NMEGIPHFFDA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF27160)
+#define NMEGIPHFFDA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF27190)
+#define NMEGIPHFFDA___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x1FF271A0)
 
-inline static constexpr unsigned int NMEGIPHFFDA___c_TypeDefinitionIndex = 27167;
+inline static constexpr unsigned int NMEGIPHFFDA___c_TypeDefinitionIndex = 27885;
 
 	class NMEGIPHFFDA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71650);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A2B0);
 		}
 
 		static ::System::Void _cctor()

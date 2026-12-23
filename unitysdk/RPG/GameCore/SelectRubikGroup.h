@@ -8,13 +8,13 @@ namespace RPG::GameCore { class SelectRubikGroup; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SELECTRUBIKGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9ECB0)
-#define RPG_GAMECORE_SELECTRUBIKGROUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC9ECC0)
-#define RPG_GAMECORE_SELECTRUBIKGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9EC80)
+#define RPG_GAMECORE_SELECTRUBIKGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB46000)
+#define RPG_GAMECORE_SELECTRUBIKGROUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB46010)
+#define RPG_GAMECORE_SELECTRUBIKGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB45FD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SelectRubikGroup_TypeDefinitionIndex = 22549;
+	inline static constexpr unsigned int SelectRubikGroup_TypeDefinitionIndex = 23196;
 
 	class SelectRubikGroup : public ::RPG::GameCore::TaskConfig
 	{

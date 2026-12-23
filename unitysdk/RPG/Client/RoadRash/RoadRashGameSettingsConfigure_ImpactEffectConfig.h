@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int RoadRashGameSettingsConfigure_ImpactEffectConfig_TypeDefinitionIndex = 78223;
+	inline static constexpr unsigned int RoadRashGameSettingsConfigure_ImpactEffectConfig_TypeDefinitionIndex = 79468;
 
 	struct alignas(8) RoadRashGameSettingsConfigure_ImpactEffectConfig
 	{

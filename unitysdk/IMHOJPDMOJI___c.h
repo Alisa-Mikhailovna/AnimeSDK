@@ -4,18 +4,18 @@
 class IMHOJPDMOJI;
 namespace System { class Object; }
 
-#define IMHOJPDMOJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9BEF10)
-#define IMHOJPDMOJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9BEF50)
-#define IMHOJPDMOJI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F9BEF60)
+#define IMHOJPDMOJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20896920)
+#define IMHOJPDMOJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20896960)
+#define IMHOJPDMOJI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20896970)
 
-inline static constexpr unsigned int IMHOJPDMOJI___c_TypeDefinitionIndex = 32710;
+inline static constexpr unsigned int IMHOJPDMOJI___c_TypeDefinitionIndex = 33468;
 
 	class IMHOJPDMOJI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54750);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BCC0);
 		}
 
 		static ::System::Void _cctor()

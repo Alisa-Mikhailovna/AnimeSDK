@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsDamageLuckCritical; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KOECIJBNKCK_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE5500)
-#define KOECIJBNKCK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBDE5530)
+#define KOECIJBNKCK_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F6DC0)
+#define KOECIJBNKCK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4F6DF0)
 
-inline static constexpr unsigned int KOECIJBNKCK_TypeDefinitionIndex = 55814;
+inline static constexpr unsigned int KOECIJBNKCK_TypeDefinitionIndex = 56943;
 
 	class KOECIJBNKCK
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace BansheeGz::BGSpline::Curve { class BGCurve; }
 
-#define RPG_CLIENT_PARKOURGAME_MONOPARKOURMINIMAP_MINIROAD_CTOR_OFFSET UNITYSDK_OFFSET(0xE4CC050)
+#define RPG_CLIENT_PARKOURGAME_MONOPARKOURMINIMAP_MINIROAD_CTOR_OFFSET UNITYSDK_OFFSET(0xEE82E10)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int MonoParkourMinimap_MiniRoad_TypeDefinitionIndex = 76301;
+	inline static constexpr unsigned int MonoParkourMinimap_MiniRoad_TypeDefinitionIndex = 77545;
 
 	class MonoParkourMinimap_MiniRoad : public ::System::Object
 	{

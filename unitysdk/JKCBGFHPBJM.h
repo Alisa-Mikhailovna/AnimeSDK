@@ -4,10 +4,10 @@
 #include "unitysdk/DCMKIHKMBCF.h"
 class OADLFAMLGPP;
 
-#define JKCBGFHPBJM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBA3A2E0)
-#define JKCBGFHPBJM_CTOR_OFFSET UNITYSDK_OFFSET(0xBA3A470)
+#define JKCBGFHPBJM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC126B50)
+#define JKCBGFHPBJM_CTOR_OFFSET UNITYSDK_OFFSET(0xC126CE0)
 
-inline static constexpr unsigned int JKCBGFHPBJM_TypeDefinitionIndex = 63980;
+inline static constexpr unsigned int JKCBGFHPBJM_TypeDefinitionIndex = 65157;
 
 	class JKCBGFHPBJM : public ::System::Object
 	{

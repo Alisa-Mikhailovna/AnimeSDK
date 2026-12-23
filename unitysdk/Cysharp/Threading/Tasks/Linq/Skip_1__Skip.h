@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Skip_1__Skip_TypeDefinitionIndex = 46609;
+	inline static constexpr unsigned int Skip_1__Skip_TypeDefinitionIndex = 47437;
 
 	template <typename T>
 	class Skip_1__Skip

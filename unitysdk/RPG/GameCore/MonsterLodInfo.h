@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonsterLodInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MONSTERLODINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD0B50)
-#define RPG_GAMECORE_MONSTERLODINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAD0A30)
+#define RPG_GAMECORE_MONSTERLODINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F97B1A0)
+#define RPG_GAMECORE_MONSTERLODINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F97B080)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterLodInfo_TypeDefinitionIndex = 19294;
+	inline static constexpr unsigned int MonsterLodInfo_TypeDefinitionIndex = 19921;
 
 	class MonsterLodInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,22 +3,22 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::PixAir { class PixAirGameSession; }
 
-#define RPG_CLIENT_PIXAIR_PIXAIRSELLANDREFRESHLOCKER_CTOR_OFFSET UNITYSDK_OFFSET(0xE5C1930)
-#define RPG_CLIENT_PIXAIR_PIXAIRSELLANDREFRESHLOCKER_ISUNLOCKED_OFFSET UNITYSDK_OFFSET(0xE5C1AF0)
-#define RPG_CLIENT_PIXAIR_PIXAIRSELLANDREFRESHLOCKER__LOADCONFIG_OFFSET UNITYSDK_OFFSET(0xE5C1940)
+#define RPG_CLIENT_PIXAIR_PIXAIRSELLANDREFRESHLOCKER_CTOR_OFFSET UNITYSDK_OFFSET(0xEF78C90)
+#define RPG_CLIENT_PIXAIR_PIXAIRSELLANDREFRESHLOCKER_ISUNLOCKED_OFFSET UNITYSDK_OFFSET(0xEF78E50)
+#define RPG_CLIENT_PIXAIR_PIXAIRSELLANDREFRESHLOCKER__LOADCONFIG_OFFSET UNITYSDK_OFFSET(0xEF78CA0)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirSellAndRefreshLocker_TypeDefinitionIndex = 82123;
+	inline static constexpr unsigned int PixAirSellAndRefreshLocker_TypeDefinitionIndex = 84034;
 
 	class PixAirSellAndRefreshLocker : public ::System::Object
 	{
 	public:
 		::RPG::Client::PixAir::PixAirGameSession* _Session; // 0x10
-		::System::UInt32 _UnlockAreaID; // 0x18
-		::System::Boolean _HasConfig; // 0x1C
+		::System::Boolean _HasConfig; // 0x18
 		::System::Byte _padding0[0x3];
-		::System::UInt32 _UnlockNodeID; // 0x20
+		::System::UInt32 _UnlockNodeID; // 0x1C
+		::System::UInt32 _UnlockAreaID; // 0x20
 		::System::Void _ctor(::RPG::Client::PixAir::PixAirGameSession* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::PixAir::PixAirGameSession*))((::PBYTE)hIl2Cpp + RPG_CLIENT_PIXAIR_PIXAIRSELLANDREFRESHLOCKER_CTOR_OFFSET))(this, a1);

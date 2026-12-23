@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIController_ViewState_TypeDefinitionIndex = 75151;
+	inline static constexpr unsigned int UIController_ViewState_TypeDefinitionIndex = 76378;
 
 	enum class UIController_ViewState : ::System::Int32
 	{

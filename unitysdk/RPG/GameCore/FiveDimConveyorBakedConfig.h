@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimConveyorBakedConfig; }
 
-#define RPG_GAMECORE_FIVEDIMCONVEYORBAKEDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C2DA0)
-#define RPG_GAMECORE_FIVEDIMCONVEYORBAKEDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C2C90)
+#define RPG_GAMECORE_FIVEDIMCONVEYORBAKEDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7569A0)
+#define RPG_GAMECORE_FIVEDIMCONVEYORBAKEDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F756890)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimConveyorBakedConfig_TypeDefinitionIndex = 16823;
+	inline static constexpr unsigned int FiveDimConveyorBakedConfig_TypeDefinitionIndex = 17438;
 
 	class FiveDimConveyorBakedConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ChenLingBattleAbility_FireProjectile; }
 namespace RPG::GameCore { class ChenLingBattleBulletConfig; }
 namespace RPG::GameCore { class ChenLingBattleTriggerCallback; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_FIREPROJECTILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E791260)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_FIREPROJECTILE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E791270)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_FIREPROJECTILE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E791210)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_FIREPROJECTILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63FEB0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_FIREPROJECTILE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F63FEC0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_FIREPROJECTILE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63FE60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAbility_FireProjectile_TypeDefinitionIndex = 15867;
+	inline static constexpr unsigned int ChenLingBattleAbility_FireProjectile_TypeDefinitionIndex = 16237;
 
 	class ChenLingBattleAbility_FireProjectile : public ::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig
 	{

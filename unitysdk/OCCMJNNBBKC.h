@@ -5,18 +5,18 @@ class EAENAFJCEFD;
 class OCCMJNNBBKC;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OCCMJNNBBKC_CTOR_OFFSET UNITYSDK_OFFSET(0xC65EC70)
-#define OCCMJNNBBKC_HMPDCLHIPHI_OFFSET UNITYSDK_OFFSET(0xC65E990)
-#define OCCMJNNBBKC_JBELCOMAGAP_OFFSET UNITYSDK_OFFSET(0xC65ED20)
-#define OCCMJNNBBKC_JNHLNOCBDDK_OFFSET UNITYSDK_OFFSET(0xC65EAE0)
+#define OCCMJNNBBKC_CTOR_OFFSET UNITYSDK_OFFSET(0xCE77F70)
+#define OCCMJNNBBKC_HMPDCLHIPHI_OFFSET UNITYSDK_OFFSET(0xCE77C90)
+#define OCCMJNNBBKC_JBELCOMAGAP_OFFSET UNITYSDK_OFFSET(0xCE78020)
+#define OCCMJNNBBKC_JNHLNOCBDDK_OFFSET UNITYSDK_OFFSET(0xCE77DE0)
 
-inline static constexpr unsigned int OCCMJNNBBKC_TypeDefinitionIndex = 57291;
+inline static constexpr unsigned int OCCMJNNBBKC_TypeDefinitionIndex = 58421;
 
 	class OCCMJNNBBKC : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* BFNPNHDBPGF; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* HOPGIHHDFGF; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* HOPGIHHDFGF; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* BFNPNHDBPGF; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCCMJNNBBKC_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/MVector3.h"
 class FNHGDJOJACD;
 
-#define LNMFOJCBPLC_MHCCKABLLNJ_OFFSET UNITYSDK_OFFSET(0xE610)
-#define LNMFOJCBPLC_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x1F0B0)
+#define LNMFOJCBPLC_MHCCKABLLNJ_OFFSET UNITYSDK_OFFSET(0xEC30)
+#define LNMFOJCBPLC_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x226C0)
 
-inline static constexpr unsigned int LNMFOJCBPLC_TypeDefinitionIndex = 58180;
+inline static constexpr unsigned int LNMFOJCBPLC_TypeDefinitionIndex = 59312;
 
 	struct alignas(8) LNMFOJCBPLC
 	{

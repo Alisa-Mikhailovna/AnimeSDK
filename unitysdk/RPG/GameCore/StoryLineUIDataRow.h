@@ -7,25 +7,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StoryLineUIDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STORYLINEUIDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED3A610)
-#define RPG_GAMECORE_STORYLINEUIDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED39A40)
+#define RPG_GAMECORE_STORYLINEUIDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC83140)
+#define RPG_GAMECORE_STORYLINEUIDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC82570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StoryLineUIDataRow_TypeDefinitionIndex = 15358;
+	inline static constexpr unsigned int StoryLineUIDataRow_TypeDefinitionIndex = 15728;
 
 	class StoryLineUIDataRow : public ::System::Object
 	{
 	public:
-		::System::String* MediumImgPath; // 0x10
-		::System::String* FigurePath; // 0x18
-		::System::String* Color; // 0x20
-		::System::String* IconPath; // 0x28
-		::System::String* LargeImgPath; // 0x30
+		::System::String* Color; // 0x10
+		::System::String* MediumImgPath; // 0x18
+		::System::String* FigurePath; // 0x20
+		::System::String* LargeImgPath; // 0x28
+		::System::String* IconPath; // 0x30
 		::System::String* ChronicleIconPath; // 0x38
-		::RPG::Client::TextID Name; // 0x40
-		::RPG::GameCore::GenderType Gender; // 0x50
-		::System::UInt32 StoryLineID; // 0x54
+		::System::UInt32 StoryLineID; // 0x40
+		::RPG::GameCore::GenderType Gender; // 0x44
+		::RPG::Client::TextID Name; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_STORYLINEUIDATAROW_CTOR_OFFSET))(this);

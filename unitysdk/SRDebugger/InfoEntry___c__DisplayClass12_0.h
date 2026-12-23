@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define SRDEBUGGER_INFOENTRY___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE6940)
-#define SRDEBUGGER_INFOENTRY___C__DISPLAYCLASS12_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0x1FFE6950)
+#define SRDEBUGGER_INFOENTRY___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE1EC0)
+#define SRDEBUGGER_INFOENTRY___C__DISPLAYCLASS12_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0x20EE1ED0)
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int InfoEntry___c__DisplayClass12_0_TypeDefinitionIndex = 38898;
+	inline static constexpr unsigned int InfoEntry___c__DisplayClass12_0_TypeDefinitionIndex = 39557;
 
 	class InfoEntry___c__DisplayClass12_0 : public ::System::Object
 	{

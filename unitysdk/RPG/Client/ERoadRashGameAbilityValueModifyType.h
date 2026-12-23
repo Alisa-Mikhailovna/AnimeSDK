@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ERoadRashGameAbilityValueModifyType_TypeDefinitionIndex = 10336;
+	inline static constexpr unsigned int ERoadRashGameAbilityValueModifyType_TypeDefinitionIndex = 10627;
 
 	enum class ERoadRashGameAbilityValueModifyType : ::System::Int32
 	{

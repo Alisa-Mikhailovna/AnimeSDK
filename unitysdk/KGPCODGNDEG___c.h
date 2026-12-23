@@ -4,18 +4,18 @@
 class KGPCODGNDEG;
 namespace System { class Object; }
 
-#define KGPCODGNDEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB56D00)
-#define KGPCODGNDEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB56D30)
-#define KGPCODGNDEG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FB56D40)
+#define KGPCODGNDEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A31990)
+#define KGPCODGNDEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A319C0)
+#define KGPCODGNDEG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20A319D0)
 
-inline static constexpr unsigned int KGPCODGNDEG___c_TypeDefinitionIndex = 31697;
+inline static constexpr unsigned int KGPCODGNDEG___c_TypeDefinitionIndex = 32455;
 
 	class KGPCODGNDEG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFB70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x643C0);
 		}
 
 		static ::System::Void _cctor()

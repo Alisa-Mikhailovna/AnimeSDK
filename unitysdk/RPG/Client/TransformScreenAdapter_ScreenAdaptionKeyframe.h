@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_TRANSFORMSCREENADAPTER_SCREENADAPTIONKEYFRAME_GET_SCREENSCALE_OFFSET UNITYSDK_OFFSET(0xFEF00)
+#define RPG_CLIENT_TRANSFORMSCREENADAPTER_SCREENADAPTIONKEYFRAME_GET_SCREENSCALE_OFFSET UNITYSDK_OFFSET(0x1058D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TransformScreenAdapter_ScreenAdaptionKeyframe_TypeDefinitionIndex = 72311;
+	inline static constexpr unsigned int TransformScreenAdapter_ScreenAdaptionKeyframe_TypeDefinitionIndex = 73526;
 
 	struct alignas(4) TransformScreenAdapter_ScreenAdaptionKeyframe
 	{

@@ -8,88 +8,88 @@ class PEEEEGAPCOK;
 namespace RPG::Client { class MapDef; }
 namespace System { class String; }
 
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_CANGOTOONLINESESSIONMODE_OFFSET UNITYSDK_OFFSET(0xE489B90)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0xE48C540)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_GETMAPNAMEBYMAPTYPE_OFFSET UNITYSDK_OFFSET(0xE484060)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_GETOPERATIONRECORDTEXTWITHTIME_OFFSET UNITYSDK_OFFSET(0xE48BCE0)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_GETOPERATIONRECORDTEXT_OFFSET UNITYSDK_OFFSET(0xE488C60)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_GETPLAYTYPEBYROOMTYPE_OFFSET UNITYSDK_OFFSET(0xE48C480)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISINONLINESESSIONFLOOR_1_OFFSET UNITYSDK_OFFSET(0xE48C340)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISINONLINESESSIONFLOOR_OFFSET UNITYSDK_OFFSET(0xE48C280)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISINONLINESESSIONMAP_1_OFFSET UNITYSDK_OFFSET(0xE48C110)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISINONLINESESSIONMAP_OFFSET UNITYSDK_OFFSET(0xE48C050)
-#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISONLINEPLAYROOMVISITFUNCTIONUNLOCKED_OFFSET UNITYSDK_OFFSET(0xE48C4D0)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_CANGOTOONLINESESSIONMODE_OFFSET UNITYSDK_OFFSET(0xEE400D0)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE42A90)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_GETMAPNAMEBYMAPTYPE_OFFSET UNITYSDK_OFFSET(0xEE3EA70)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_GETOPERATIONRECORDTEXTWITHTIME_OFFSET UNITYSDK_OFFSET(0xEE42220)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_GETOPERATIONRECORDTEXT_OFFSET UNITYSDK_OFFSET(0xEE3F1A0)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_GETPLAYTYPEBYROOMTYPE_OFFSET UNITYSDK_OFFSET(0xEE429D0)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISINONLINESESSIONFLOOR_1_OFFSET UNITYSDK_OFFSET(0xEE42880)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISINONLINESESSIONFLOOR_OFFSET UNITYSDK_OFFSET(0xEE427C0)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISINONLINESESSIONMAP_1_OFFSET UNITYSDK_OFFSET(0xEE42650)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISINONLINESESSIONMAP_OFFSET UNITYSDK_OFFSET(0xEE42590)
+#define RPG_CLIENT_ONLINEPLAYROOMSTATIC_ISONLINEPLAYROOMVISITFUNCTIONUNLOCKED_OFFSET UNITYSDK_OFFSET(0xEE42A20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OnlinePlayRoomStatic_TypeDefinitionIndex = 68349;
+	inline static constexpr unsigned int OnlinePlayRoomStatic_TypeDefinitionIndex = 69541;
 
 	class OnlinePlayRoomStatic : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_OnlinePlayRoomChatGroupIconPath()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0xCC40);
-		}
-
-		static ::System::UInt32* StaticGet_OnlinePlayRoomJukeBoxMapIconID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1800);
-		}
-
-		static ::System::UInt32* StaticGet_PlayerRoomMappingInfoID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1804);
-		}
-
-		static ::System::UInt32* StaticGet_PlayerRoomGotoID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1808);
-		}
-
-		static ::System::UInt32* StaticGet_OnlinePlayRoomJukeBoxPropID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x180C);
-		}
-
-		static ::System::UInt32* StaticGet_OnlinePlayRoomAnchorMappingInfoID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1810);
-		}
-
-		static ::System::UInt32* StaticGet_OnlinePlayRoomFunctionEntranceListID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1814);
-		}
-
-		static ::System::UInt32* StaticGet_VisitingToastCountDownTime()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1818);
-		}
-
-		static ::System::UInt32* StaticGet_OnlinePlayRoomMaxPlayerCount()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x181C);
-		}
-
-		static ::System::UInt32* StaticGet_OnlinePlayRoomFuncEntranceID()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1820);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x2ED0);
 		}
 
 		static ::System::UInt32* StaticGet_PlayerRoomEntranceID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1824);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x28F0);
+		}
+
+		static ::System::UInt32* StaticGet_VisitingToastCountDownTime()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x28F4);
+		}
+
+		static ::System::UInt32* StaticGet_OnlinePlayRoomFuncEntranceID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x28F8);
+		}
+
+		static ::System::UInt32* StaticGet_PlayerRoomGotoID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x28FC);
+		}
+
+		static ::System::UInt32* StaticGet_OnlinePlayRoomJukeBoxMapIconID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x2900);
 		}
 
 		static ::System::UInt32* StaticGet_OnlinePlayRoomVisitFunctionUnlockID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x1828);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x2904);
+		}
+
+		static ::System::UInt32* StaticGet_PlayerRoomMappingInfoID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x2908);
+		}
+
+		static ::System::UInt32* StaticGet_OnlinePlayRoomJukeBoxPropID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x290C);
+		}
+
+		static ::System::UInt32* StaticGet_OnlinePlayRoomAnchorMappingInfoID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x2910);
 		}
 
 		static ::System::UInt32* StaticGet_OnlinePlayRoomJukeBoxMappingInfoID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x182C);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x2914);
+		}
+
+		static ::System::UInt32* StaticGet_OnlinePlayRoomFunctionEntranceListID()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x2918);
+		}
+
+		static ::System::UInt32* StaticGet_OnlinePlayRoomMaxPlayerCount()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "OnlinePlayRoomStatic")->GetStaticField(0x291C);
 		}
 
 		static ::System::Void _cctor()

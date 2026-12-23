@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnCollisionExitHandler_TypeDefinitionIndex = 39461;
+	inline static constexpr unsigned int IAsyncOnCollisionExitHandler_TypeDefinitionIndex = 40120;
 
 	class IAsyncOnCollisionExitHandler
 	{

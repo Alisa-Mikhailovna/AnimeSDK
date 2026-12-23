@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkConnectionType_TypeDefinitionIndex = 45805;
+inline static constexpr unsigned int AkConnectionType_TypeDefinitionIndex = 46633;
 
 	enum class AkConnectionType : ::System::Int32
 	{

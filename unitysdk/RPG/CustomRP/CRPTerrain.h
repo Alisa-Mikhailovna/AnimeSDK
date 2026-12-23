@@ -12,30 +12,30 @@ namespace UnityEngine { class ITerrainLayer; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CUSTOMRP_CRPTERRAIN_APPLYPALETTE_OFFSET UNITYSDK_OFFSET(0x1DDB0880)
-#define RPG_CUSTOMRP_CRPTERRAIN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDB0BE0)
-#define RPG_CUSTOMRP_CRPTERRAIN_CHECKSPLATRESOLUTIONUPDATE_OFFSET UNITYSDK_OFFSET(0x1DDB0590)
-#define RPG_CUSTOMRP_CRPTERRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDB0BB0)
-#define RPG_CUSTOMRP_CRPTERRAIN_ENSURETERRAINLAYERS_OFFSET UNITYSDK_OFFSET(0x1DDB0300)
-#define RPG_CUSTOMRP_CRPTERRAIN_GETACTIVELAYERS_OFFSET UNITYSDK_OFFSET(0x1DDAF3C0)
-#define RPG_CUSTOMRP_CRPTERRAIN_GETBLOCKCOUNT_OFFSET UNITYSDK_OFFSET(0x1DDAF3A0)
-#define RPG_CUSTOMRP_CRPTERRAIN_GETGROUPSELECTIONDROPDOWNITEMS_OFFSET UNITYSDK_OFFSET(0x1DDAF7E0)
-#define RPG_CUSTOMRP_CRPTERRAIN_GET_BLOCKCOUNT_OFFSET UNITYSDK_OFFSET(0x1DDAF380)
-#define RPG_CUSTOMRP_CRPTERRAIN_GET_GROUPIDMAP_OFFSET UNITYSDK_OFFSET(0x1DDB0090)
-#define RPG_CUSTOMRP_CRPTERRAIN_GET_GROUPIDS_OFFSET UNITYSDK_OFFSET(0x1DDB0040)
-#define RPG_CUSTOMRP_CRPTERRAIN_GET_MOUSEHOVERINGBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0x1DDB0970)
-#define RPG_CUSTOMRP_CRPTERRAIN_GET_SELECTEDGROUPCOLOR_OFFSET UNITYSDK_OFFSET(0x1DDAF860)
-#define RPG_CUSTOMRP_CRPTERRAIN_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1DDB0B10)
-#define RPG_CUSTOMRP_CRPTERRAIN_PALETTENOTASSIGNED_OFFSET UNITYSDK_OFFSET(0x1DDAF7C0)
-#define RPG_CUSTOMRP_CRPTERRAIN_SET_SELECTEDGROUPCOLOR_OFFSET UNITYSDK_OFFSET(0x1DDAF8E0)
-#define RPG_CUSTOMRP_CRPTERRAIN_START_OFFSET UNITYSDK_OFFSET(0x1DDB02A0)
-#define RPG_CUSTOMRP_CRPTERRAIN_UPDATEGROUPIDMAP_OFFSET UNITYSDK_OFFSET(0x1DDB00C0)
-#define RPG_CUSTOMRP_CRPTERRAIN_UPDATETERRAINMATERIAL_OFFSET UNITYSDK_OFFSET(0x1DDAFB10)
-#define RPG_CUSTOMRP_CRPTERRAIN_UPDATE_OFFSET UNITYSDK_OFFSET(0x1DDB0B40)
+#define RPG_CUSTOMRP_CRPTERRAIN_APPLYPALETTE_OFFSET UNITYSDK_OFFSET(0x1EC17040)
+#define RPG_CUSTOMRP_CRPTERRAIN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC173A0)
+#define RPG_CUSTOMRP_CRPTERRAIN_CHECKSPLATRESOLUTIONUPDATE_OFFSET UNITYSDK_OFFSET(0x1EC16D50)
+#define RPG_CUSTOMRP_CRPTERRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC17370)
+#define RPG_CUSTOMRP_CRPTERRAIN_ENSURETERRAINLAYERS_OFFSET UNITYSDK_OFFSET(0x1EC16AC0)
+#define RPG_CUSTOMRP_CRPTERRAIN_GETACTIVELAYERS_OFFSET UNITYSDK_OFFSET(0x1EC15B80)
+#define RPG_CUSTOMRP_CRPTERRAIN_GETBLOCKCOUNT_OFFSET UNITYSDK_OFFSET(0x1EC15B60)
+#define RPG_CUSTOMRP_CRPTERRAIN_GETGROUPSELECTIONDROPDOWNITEMS_OFFSET UNITYSDK_OFFSET(0x1EC15FA0)
+#define RPG_CUSTOMRP_CRPTERRAIN_GET_BLOCKCOUNT_OFFSET UNITYSDK_OFFSET(0x1EC15B40)
+#define RPG_CUSTOMRP_CRPTERRAIN_GET_GROUPIDMAP_OFFSET UNITYSDK_OFFSET(0x1EC16850)
+#define RPG_CUSTOMRP_CRPTERRAIN_GET_GROUPIDS_OFFSET UNITYSDK_OFFSET(0x1EC16800)
+#define RPG_CUSTOMRP_CRPTERRAIN_GET_MOUSEHOVERINGBLOCKINDEX_OFFSET UNITYSDK_OFFSET(0x1EC17130)
+#define RPG_CUSTOMRP_CRPTERRAIN_GET_SELECTEDGROUPCOLOR_OFFSET UNITYSDK_OFFSET(0x1EC16020)
+#define RPG_CUSTOMRP_CRPTERRAIN_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1EC172D0)
+#define RPG_CUSTOMRP_CRPTERRAIN_PALETTENOTASSIGNED_OFFSET UNITYSDK_OFFSET(0x1EC15F80)
+#define RPG_CUSTOMRP_CRPTERRAIN_SET_SELECTEDGROUPCOLOR_OFFSET UNITYSDK_OFFSET(0x1EC160A0)
+#define RPG_CUSTOMRP_CRPTERRAIN_START_OFFSET UNITYSDK_OFFSET(0x1EC16A60)
+#define RPG_CUSTOMRP_CRPTERRAIN_UPDATEGROUPIDMAP_OFFSET UNITYSDK_OFFSET(0x1EC16880)
+#define RPG_CUSTOMRP_CRPTERRAIN_UPDATETERRAINMATERIAL_OFFSET UNITYSDK_OFFSET(0x1EC162D0)
+#define RPG_CUSTOMRP_CRPTERRAIN_UPDATE_OFFSET UNITYSDK_OFFSET(0x1EC17300)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPTerrain_TypeDefinitionIndex = 38649;
+	inline static constexpr unsigned int CRPTerrain_TypeDefinitionIndex = 39309;
 
 	class CRPTerrain : public ::UnityEngine::TerrainAdditionalComponent
 	{
@@ -55,57 +55,57 @@ namespace RPG::CustomRP
 		::UnityEngine::Vector2 mouseHoveringUV; // 0x54
 		static ::RPG::CustomRP::CRPTerrain** StaticGet_currentTerrain()
 		{
-			return (::RPG::CustomRP::CRPTerrain**)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x262A0);
+			return (::RPG::CustomRP::CRPTerrain**)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x6E010);
 		}
 
 		static ::System::Int32* StaticGet_ShaderID_GroupDebugColorBuffer()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AA0);
-		}
-
-		static ::System::Int32* StaticGet_ShaderID_GroupIDMap()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AA4);
-		}
-
-		static ::System::Int32* StaticGet_ShaderID_MouseHoveringUV()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AA8);
-		}
-
-		static ::System::Int32* StaticGet_ShaderID_TerrainSize()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AAC);
-		}
-
-		static ::System::Int32* StaticGet_ShaderID_GroupInfoBuffer()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AB0);
-		}
-
-		static ::System::Int32* StaticGet_ShaderID_LayerInfoBuffer()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AB4);
-		}
-
-		static ::System::Int32* StaticGet_ShaderID_SplatTextureArrayDiffuse()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AB8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x15890);
 		}
 
 		static ::System::Int32* StaticGet_ShaderID_SplatTextureArrayNormalMap()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7ABC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x15894);
 		}
 
-		static ::System::Int32* StaticGet_ShaderID_DebugVizParams()
+		static ::System::Int32* StaticGet_ShaderID_SplatTextureArrayDiffuse()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AC0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x15898);
+		}
+
+		static ::System::Int32* StaticGet_ShaderID_TerrainSize()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x1589C);
+		}
+
+		static ::System::Int32* StaticGet_ShaderID_GroupIDMap()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x158A0);
 		}
 
 		static ::System::Int32* StaticGet_ShaderID_GlobalTintTexture()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x7AC4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x158A4);
+		}
+
+		static ::System::Int32* StaticGet_ShaderID_GroupInfoBuffer()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x158A8);
+		}
+
+		static ::System::Int32* StaticGet_ShaderID_DebugVizParams()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x158AC);
+		}
+
+		static ::System::Int32* StaticGet_ShaderID_MouseHoveringUV()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x158B0);
+		}
+
+		static ::System::Int32* StaticGet_ShaderID_LayerInfoBuffer()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CRPTerrain")->GetStaticField(0x158B4);
 		}
 
 		// static const ::System::Object SPLAT_BLOCK_RESOLUTION; // 0x0

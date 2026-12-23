@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ConditionParam; }
 namespace RPG::GameCore { class FuncUnlockConfigRow; }
 
-#define RPG_GAMECORE_FUNCUNLOCKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9025B0)
-#define RPG_GAMECORE_FUNCUNLOCKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9018D0)
+#define RPG_GAMECORE_FUNCUNLOCKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F797EA0)
+#define RPG_GAMECORE_FUNCUNLOCKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7971C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FuncUnlockConfigRow_TypeDefinitionIndex = 13389;
+	inline static constexpr unsigned int FuncUnlockConfigRow_TypeDefinitionIndex = 13755;
 
 	class FuncUnlockConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::ConditionParam*>* Conditions; // 0x10
-		::Il2CppArray<::RPG::GameCore::EntranceShowType>* ShowCondition; // 0x18
+		::Il2CppArray<::RPG::GameCore::EntranceShowType>* ShowCondition; // 0x10
+		::Il2CppArray<::RPG::GameCore::ConditionParam*>* Conditions; // 0x18
 		::System::UInt32 UnlockID; // 0x20
 		::System::Void _ctor()
 		{

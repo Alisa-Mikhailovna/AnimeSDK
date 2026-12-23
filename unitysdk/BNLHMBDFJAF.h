@@ -3,9 +3,9 @@
 #include "unitysdk/DJJKNHPLHDI.h"
 class FDPALAEIHPB;
 
-#define BNLHMBDFJAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3E3C0)
+#define BNLHMBDFJAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88C390)
 
-inline static constexpr unsigned int BNLHMBDFJAF_TypeDefinitionIndex = 43860;
+inline static constexpr unsigned int BNLHMBDFJAF_TypeDefinitionIndex = 44518;
 
 	class BNLHMBDFJAF : public ::DJJKNHPLHDI
 	{

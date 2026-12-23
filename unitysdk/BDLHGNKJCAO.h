@@ -7,13 +7,13 @@ namespace RPG::GameCore { class StageAutoGenConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BDLHGNKJCAO_CTOR_OFFSET UNITYSDK_OFFSET(0x170C56B0)
-#define BDLHGNKJCAO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x170C5730)
-#define BDLHGNKJCAO_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0x170C55D0)
-#define BDLHGNKJCAO_GINEJPKCMAN_OFFSET UNITYSDK_OFFSET(0x170C57D0)
-#define BDLHGNKJCAO_JEAMMEEKNKE_OFFSET UNITYSDK_OFFSET(0x170C58F0)
+#define BDLHGNKJCAO_CTOR_OFFSET UNITYSDK_OFFSET(0xBB37210)
+#define BDLHGNKJCAO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBB37290)
+#define BDLHGNKJCAO_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xBB37130)
+#define BDLHGNKJCAO_GINEJPKCMAN_OFFSET UNITYSDK_OFFSET(0xBB37330)
+#define BDLHGNKJCAO_JEAMMEEKNKE_OFFSET UNITYSDK_OFFSET(0xBB37450)
 
-inline static constexpr unsigned int BDLHGNKJCAO_TypeDefinitionIndex = 71458;
+inline static constexpr unsigned int BDLHGNKJCAO_TypeDefinitionIndex = 72664;
 
 	class BDLHGNKJCAO : public ::System::Object
 	{
@@ -21,7 +21,7 @@ inline static constexpr unsigned int BDLHGNKJCAO_TypeDefinitionIndex = 71458;
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::IRIFBXLodSizeConfig*>* JKEENOKCDGJ; // 0x10
 		static ::BDLHGNKJCAO** StaticGet_EMLNOINPICJ()
 		{
-			return (::BDLHGNKJCAO**)UnitySDK::FromName("", "BDLHGNKJCAO")->GetStaticField(0x67F70);
+			return (::BDLHGNKJCAO**)UnitySDK::FromName("", "BDLHGNKJCAO")->GetStaticField(0x4CEF0);
 		}
 
 		::System::Void _ctor()

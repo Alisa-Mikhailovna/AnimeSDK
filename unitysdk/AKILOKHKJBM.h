@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DestroyBattleCharacter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AKILOKHKJBM_CTOR_OFFSET UNITYSDK_OFFSET(0x12DBA090)
-#define AKILOKHKJBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DBA0C0)
+#define AKILOKHKJBM_CTOR_OFFSET UNITYSDK_OFFSET(0x16D2DFC0)
+#define AKILOKHKJBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D2DFF0)
 
-inline static constexpr unsigned int AKILOKHKJBM_TypeDefinitionIndex = 56174;
+inline static constexpr unsigned int AKILOKHKJBM_TypeDefinitionIndex = 57303;
 
 	class AKILOKHKJBM
 	{

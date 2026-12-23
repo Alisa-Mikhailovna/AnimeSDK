@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FiveDimSplineMovePoint.h"
 
-#define NFPFJHBOKFM_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E419A00)
-#define NFPFJHBOKFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E419A20)
+#define NFPFJHBOKFM_CLEAR_OFFSET UNITYSDK_OFFSET(0x1F2AEA30)
+#define NFPFJHBOKFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2AEA50)
 
-inline static constexpr unsigned int NFPFJHBOKFM_TypeDefinitionIndex = 25333;
+inline static constexpr unsigned int NFPFJHBOKFM_TypeDefinitionIndex = 25990;
 
 	class NFPFJHBOKFM : public ::RPG::GameCore::FiveDimSplineMovePoint
 	{

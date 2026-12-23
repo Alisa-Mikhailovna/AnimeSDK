@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define CRIWARE_CRIATOMEX_GAMEVARIABLEINFO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x28010)
-#define CRIWARE_CRIATOMEX_GAMEVARIABLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x305B2A0)
+#define CRIWARE_CRIATOMEX_GAMEVARIABLEINFO_CTOR_1_OFFSET UNITYSDK_OFFSET(0x2C3D0)
+#define CRIWARE_CRIATOMEX_GAMEVARIABLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x30839E0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_GameVariableInfo_TypeDefinitionIndex = 40946;
+	inline static constexpr unsigned int CriAtomEx_GameVariableInfo_TypeDefinitionIndex = 41604;
 
 	struct alignas(8) CriAtomEx_GameVariableInfo
 	{

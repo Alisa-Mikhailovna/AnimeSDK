@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel_TunnelState_TypeDefinitionIndex = 47419;
+	inline static constexpr unsigned int SecurityTunnel_TunnelState_TypeDefinitionIndex = 48251;
 
 	enum class SecurityTunnel_TunnelState : ::System::Int32
 	{

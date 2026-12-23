@@ -6,23 +6,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Tuple_2; }
 
-#define NPJKDMFBDFG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5FB750)
-#define NPJKDMFBDFG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC5FB780)
-#define NPJKDMFBDFG___C__INIT_B__40_0_OFFSET UNITYSDK_OFFSET(0xC5FB790)
+#define NPJKDMFBDFG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCDBC9F0)
+#define NPJKDMFBDFG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCDBCA20)
+#define NPJKDMFBDFG___C__INIT_B__40_0_OFFSET UNITYSDK_OFFSET(0xCDBCA30)
 
-inline static constexpr unsigned int NPJKDMFBDFG___c_TypeDefinitionIndex = 50505;
+inline static constexpr unsigned int NPJKDMFBDFG___c_TypeDefinitionIndex = 51362;
 
 	class NPJKDMFBDFG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9__40_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AC40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A060);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AC48);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A068);
 		}
 
 		static ::System::Void _cctor()

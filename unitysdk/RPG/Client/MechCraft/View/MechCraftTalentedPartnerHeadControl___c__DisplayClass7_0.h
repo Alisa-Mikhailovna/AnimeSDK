@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class FKKIAHNJCBC;
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTEDPARTNERHEADCONTROL___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE100C40)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTEDPARTNERHEADCONTROL___C__DISPLAYCLASS7_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xE100E80)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTEDPARTNERHEADCONTROL___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA855E0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTEDPARTNERHEADCONTROL___C__DISPLAYCLASS7_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xEA85820)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftTalentedPartnerHeadControl___c__DisplayClass7_0_TypeDefinitionIndex = 82609;
+	inline static constexpr unsigned int MechCraftTalentedPartnerHeadControl___c__DisplayClass7_0_TypeDefinitionIndex = 84519;
 
 	class MechCraftTalentedPartnerHeadControl___c__DisplayClass7_0 : public ::System::Object
 	{

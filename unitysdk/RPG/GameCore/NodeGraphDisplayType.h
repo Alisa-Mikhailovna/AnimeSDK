@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NodeGraphDisplayType_TypeDefinitionIndex = 10830;
+	inline static constexpr unsigned int NodeGraphDisplayType_TypeDefinitionIndex = 11120;
 
 	enum class NodeGraphDisplayType : ::System::Int32
 	{

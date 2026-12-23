@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeOfDayType_TypeDefinitionIndex = 14207;
+	inline static constexpr unsigned int TimeOfDayType_TypeDefinitionIndex = 14573;
 
 	enum class TimeOfDayType : ::System::Int32
 	{

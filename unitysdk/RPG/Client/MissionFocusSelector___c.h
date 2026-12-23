@@ -6,43 +6,43 @@ namespace RPG::Client { class MissionFocusSelector_MissionMatchPredicate; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE167750)
-#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE167790)
-#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C__GETMOSTRELEVANTSHOWNANDSTARTEDMISSIONIDTOFOCUS_B__2_2_OFFSET UNITYSDK_OFFSET(0xE1677A0)
-#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C__GETMOSTRELEVANTSHOWNANDSTARTEDMISSIONIDTOFOCUS_B__2_3_OFFSET UNITYSDK_OFFSET(0xE1677C0)
-#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C___GETALLSHOWNANDSTARTEDMAINMISSIONS_B__3_0_OFFSET UNITYSDK_OFFSET(0xE1677E0)
-#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C___TRYGETMOSTRELEVANTMAINMISSIONID_B__4_1_OFFSET UNITYSDK_OFFSET(0xE167820)
+#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB1A260)
+#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEB1A2A0)
+#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C__GETMOSTRELEVANTSHOWNANDSTARTEDMISSIONIDTOFOCUS_B__2_2_OFFSET UNITYSDK_OFFSET(0xEB1A2B0)
+#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C__GETMOSTRELEVANTSHOWNANDSTARTEDMISSIONIDTOFOCUS_B__2_3_OFFSET UNITYSDK_OFFSET(0xEB1A2D0)
+#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C___GETALLSHOWNANDSTARTEDMAINMISSIONS_B__3_0_OFFSET UNITYSDK_OFFSET(0xEB1A2F0)
+#define RPG_CLIENT_MISSIONFOCUSSELECTOR___C___TRYGETMOSTRELEVANTMAINMISSIONID_B__4_1_OFFSET UNITYSDK_OFFSET(0xEB1A330)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionFocusSelector___c_TypeDefinitionIndex = 68099;
+	inline static constexpr unsigned int MissionFocusSelector___c_TypeDefinitionIndex = 69291;
 
 	class MissionFocusSelector___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::MainMissionData*, ::System::UInt32>** StaticGet___9__4_1()
+		static ::System::Func_2<::RPG::Client::MainMissionData*, ::System::Boolean>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::RPG::Client::MainMissionData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x684F0);
-		}
-
-		static ::RPG::Client::MissionFocusSelector_MissionMatchPredicate** StaticGet___9__2_2()
-		{
-			return (::RPG::Client::MissionFocusSelector_MissionMatchPredicate**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x684F8);
+			return (::System::Func_2<::RPG::Client::MainMissionData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68240);
 		}
 
 		static ::RPG::Client::MissionFocusSelector_MissionMatchPredicate** StaticGet___9__2_3()
 		{
-			return (::RPG::Client::MissionFocusSelector_MissionMatchPredicate**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68500);
+			return (::RPG::Client::MissionFocusSelector_MissionMatchPredicate**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68248);
+		}
+
+		static ::RPG::Client::MissionFocusSelector_MissionMatchPredicate** StaticGet___9__2_2()
+		{
+			return (::RPG::Client::MissionFocusSelector_MissionMatchPredicate**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68250);
+		}
+
+		static ::System::Func_2<::RPG::Client::MainMissionData*, ::System::UInt32>** StaticGet___9__4_1()
+		{
+			return (::System::Func_2<::RPG::Client::MainMissionData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68258);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68508);
-		}
-
-		static ::System::Func_2<::RPG::Client::MainMissionData*, ::System::Boolean>** StaticGet___9__3_0()
-		{
-			return (::System::Func_2<::RPG::Client::MainMissionData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68510);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68260);
 		}
 
 		static ::System::Void _cctor()

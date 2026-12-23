@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvStartIsometric; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BGDOKCBDOHF_CTOR_OFFSET UNITYSDK_OFFSET(0xBB039A0)
-#define BGDOKCBDOHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB039D0)
+#define BGDOKCBDOHF_CTOR_OFFSET UNITYSDK_OFFSET(0xC2116B0)
+#define BGDOKCBDOHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2116E0)
 
-inline static constexpr unsigned int BGDOKCBDOHF_TypeDefinitionIndex = 53617;
+inline static constexpr unsigned int BGDOKCBDOHF_TypeDefinitionIndex = 54730;
 
 	class BGDOKCBDOHF
 	{

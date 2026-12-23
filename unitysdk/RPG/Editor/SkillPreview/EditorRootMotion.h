@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class Action; }
 
-#define RPG_EDITOR_SKILLPREVIEW_EDITORROOTMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6D030)
-#define RPG_EDITOR_SKILLPREVIEW_EDITORROOTMOTION_ONANIMATORMOVE_OFFSET UNITYSDK_OFFSET(0xEF6CFD0)
+#define RPG_EDITOR_SKILLPREVIEW_EDITORROOTMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0xF9644B0)
+#define RPG_EDITOR_SKILLPREVIEW_EDITORROOTMOTION_ONANIMATORMOVE_OFFSET UNITYSDK_OFFSET(0xF964450)
 
 namespace RPG::Editor::SkillPreview
 {
-	inline static constexpr unsigned int EditorRootMotion_TypeDefinitionIndex = 53172;
+	inline static constexpr unsigned int EditorRootMotion_TypeDefinitionIndex = 54285;
 
 	class EditorRootMotion : public ::UnityEngine::MonoBehaviour
 	{

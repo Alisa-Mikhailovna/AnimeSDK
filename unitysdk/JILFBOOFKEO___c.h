@@ -4,18 +4,18 @@
 class JILFBOOFKEO;
 namespace System { class Object; }
 
-#define JILFBOOFKEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA7D730)
-#define JILFBOOFKEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7D770)
-#define JILFBOOFKEO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FA7D780)
+#define JILFBOOFKEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20958260)
+#define JILFBOOFKEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209582A0)
+#define JILFBOOFKEO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x209582B0)
 
-inline static constexpr unsigned int JILFBOOFKEO___c_TypeDefinitionIndex = 27961;
+inline static constexpr unsigned int JILFBOOFKEO___c_TypeDefinitionIndex = 28679;
 
 	class JILFBOOFKEO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B910);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4AF50);
 		}
 
 		static ::System::Void _cctor()

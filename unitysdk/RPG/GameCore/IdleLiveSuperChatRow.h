@@ -5,23 +5,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveSuperChatRow; }
 
-#define RPG_GAMECORE_IDLELIVESUPERCHATROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E993F00)
-#define RPG_GAMECORE_IDLELIVESUPERCHATROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E993C40)
+#define RPG_GAMECORE_IDLELIVESUPERCHATROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86D8C0)
+#define RPG_GAMECORE_IDLELIVESUPERCHATROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86D600)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveSuperChatRow_TypeDefinitionIndex = 11855;
+	inline static constexpr unsigned int IdleLiveSuperChatRow_TypeDefinitionIndex = 12218;
 
 	class IdleLiveSuperChatRow : public ::System::Object
 	{
 	public:
 		::System::UInt32 RewardID; // 0x10
-		::System::UInt32 ScSenderID; // 0x14
+		::System::Single Duration; // 0x14
 		::RPG::Client::TextID MainText; // 0x18
-		::System::UInt32 UnlockID; // 0x28
-		::System::UInt32 TriggerID; // 0x2C
-		::System::Single Duration; // 0x30
-		::System::UInt32 ID; // 0x34
+		::System::UInt32 TriggerID; // 0x28
+		::System::UInt32 ScSenderID; // 0x2C
+		::System::UInt32 ID; // 0x30
+		::System::UInt32 UnlockID; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVESUPERCHATROW_CTOR_OFFSET))(this);

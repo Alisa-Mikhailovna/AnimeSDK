@@ -3,10 +3,10 @@
 class PIPIGCPDNBO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MAEFAIFDAEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC0AD740)
-#define MAEFAIFDAEF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0AD770)
+#define MAEFAIFDAEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC8643A0)
+#define MAEFAIFDAEF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8643D0)
 
-inline static constexpr unsigned int MAEFAIFDAEF_TypeDefinitionIndex = 55051;
+inline static constexpr unsigned int MAEFAIFDAEF_TypeDefinitionIndex = 56180;
 
 	class MAEFAIFDAEF
 	{

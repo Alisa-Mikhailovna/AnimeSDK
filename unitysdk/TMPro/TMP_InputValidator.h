@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define TMPRO_TMP_INPUTVALIDATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x205C6DC0)
+#define TMPRO_TMP_INPUTVALIDATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x214BE5F0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_InputValidator_TypeDefinitionIndex = 45683;
+	inline static constexpr unsigned int TMP_InputValidator_TypeDefinitionIndex = 46511;
 
 	class TMP_InputValidator : public ::UnityEngine::ScriptableObject
 	{

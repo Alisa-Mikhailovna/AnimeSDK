@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class BlockWheelItem; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IIIEILCAKKP_CTOR_OFFSET UNITYSDK_OFFSET(0x173F6630)
-#define IIIEILCAKKP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x173F6640)
-#define IIIEILCAKKP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173F6680)
-#define IIIEILCAKKP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x173F6810)
-#define IIIEILCAKKP_TICK_OFFSET UNITYSDK_OFFSET(0x173F6860)
+#define IIIEILCAKKP_CTOR_OFFSET UNITYSDK_OFFSET(0xBDBDF40)
+#define IIIEILCAKKP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBDBDF50)
+#define IIIEILCAKKP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDBDF90)
+#define IIIEILCAKKP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBDBE120)
+#define IIIEILCAKKP_TICK_OFFSET UNITYSDK_OFFSET(0xBDBE170)
 
-inline static constexpr unsigned int IIIEILCAKKP_TypeDefinitionIndex = 53645;
+inline static constexpr unsigned int IIIEILCAKKP_TypeDefinitionIndex = 54773;
 
 	class IIIEILCAKKP : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::BlockWheelItem* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::BlockWheelItem* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::BlockWheelItem* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::BlockWheelItem*))((::PBYTE)hIl2Cpp + IIIEILCAKKP_CTOR_OFFSET))(this, a1, a2);

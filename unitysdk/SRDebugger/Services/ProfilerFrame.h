@@ -3,7 +3,7 @@
 
 namespace SRDebugger::Services
 {
-	inline static constexpr unsigned int ProfilerFrame_TypeDefinitionIndex = 38998;
+	inline static constexpr unsigned int ProfilerFrame_TypeDefinitionIndex = 39657;
 
 	struct alignas(4) ProfilerFrame
 	{

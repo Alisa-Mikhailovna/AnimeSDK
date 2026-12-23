@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 class IFGHCMHLNNB;
 namespace System { class String; }
 
-#define IFGHCMHLNNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0E24C0)
-#define IFGHCMHLNNB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0E2260)
+#define IFGHCMHLNNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF6AC40)
+#define IFGHCMHLNNB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF6A9E0)
 
-inline static constexpr unsigned int IFGHCMHLNNB_TypeDefinitionIndex = 12073;
+inline static constexpr unsigned int IFGHCMHLNNB_TypeDefinitionIndex = 12436;
 
 	class IFGHCMHLNNB : public ::System::Object
 	{
 	public:
 		::System::String* FBKAMIHGLFK; // 0x10
 		::Il2CppArray<::System::UInt32>* BEEMLBPEGKH; // 0x18
-		::System::UInt32 PHFMCACHFIJ; // 0x20
-		::System::Single JONJKELPPAI; // 0x24
+		::System::Single JONJKELPPAI; // 0x20
+		::System::UInt32 PHFMCACHFIJ; // 0x24
 		::RPG::Client::TextID AABNPBGMOFN; // 0x28
 		::System::Void _ctor()
 		{

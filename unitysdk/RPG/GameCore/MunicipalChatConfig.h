@@ -7,12 +7,12 @@ namespace RPG::GameCore { class MunicipalChatNPCInfo; }
 namespace RPG::GameCore { class MunicipalChatNodeInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MUNICIPALCHATCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EADB400)
-#define RPG_GAMECORE_MUNICIPALCHATCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EADB1A0)
+#define RPG_GAMECORE_MUNICIPALCHATCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9859E0)
+#define RPG_GAMECORE_MUNICIPALCHATCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F985780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MunicipalChatConfig_TypeDefinitionIndex = 17101;
+	inline static constexpr unsigned int MunicipalChatConfig_TypeDefinitionIndex = 17716;
 
 	class MunicipalChatConfig : public ::RPG::GameCore::JsonConfig
 	{

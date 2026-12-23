@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 class AEHGMMGLPAB;
 
-#define MKEPJNNPDNP_CAIMHGNFNOF_OFFSET UNITYSDK_OFFSET(0xC24DA70)
-#define MKEPJNNPDNP_CTOR_OFFSET UNITYSDK_OFFSET(0xC24DB10)
+#define MKEPJNNPDNP_CAIMHGNFNOF_OFFSET UNITYSDK_OFFSET(0xC9DE240)
+#define MKEPJNNPDNP_CTOR_OFFSET UNITYSDK_OFFSET(0xC9DE2E0)
 
-inline static constexpr unsigned int MKEPJNNPDNP_TypeDefinitionIndex = 81654;
+inline static constexpr unsigned int MKEPJNNPDNP_TypeDefinitionIndex = 83559;
 
 	class MKEPJNNPDNP
 	{

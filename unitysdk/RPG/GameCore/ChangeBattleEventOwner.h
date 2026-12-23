@@ -8,13 +8,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHANGEBATTLEEVENTOWNER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7757D0)
-#define RPG_GAMECORE_CHANGEBATTLEEVENTOWNER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7757E0)
-#define RPG_GAMECORE_CHANGEBATTLEEVENTOWNER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7757A0)
+#define RPG_GAMECORE_CHANGEBATTLEEVENTOWNER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6243B0)
+#define RPG_GAMECORE_CHANGEBATTLEEVENTOWNER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6243C0)
+#define RPG_GAMECORE_CHANGEBATTLEEVENTOWNER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F624380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChangeBattleEventOwner_TypeDefinitionIndex = 23404;
+	inline static constexpr unsigned int ChangeBattleEventOwner_TypeDefinitionIndex = 24052;
 
 	class ChangeBattleEventOwner : public ::RPG::GameCore::TaskConfig
 	{

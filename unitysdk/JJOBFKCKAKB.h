@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class PlanetFesTradingCardExchangeCardItem; }
 
-#define JJOBFKCKAKB_COMPARE_OFFSET UNITYSDK_OFFSET(0xBA2CEA0)
-#define JJOBFKCKAKB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA2D0D0)
+#define JJOBFKCKAKB_COMPARE_OFFSET UNITYSDK_OFFSET(0xC115930)
+#define JJOBFKCKAKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC115B60)
 
-inline static constexpr unsigned int JJOBFKCKAKB_TypeDefinitionIndex = 68531;
+inline static constexpr unsigned int JJOBFKCKAKB_TypeDefinitionIndex = 69723;
 
 	class JJOBFKCKAKB : public ::System::Object
 	{

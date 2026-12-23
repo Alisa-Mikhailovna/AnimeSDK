@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_PERFORMANCESHORTCUT_PERFORMANCESHORTCUTTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xF3EF890)
-#define RPGTOOLS_TIMELINE_PERFORMANCESHORTCUT_PERFORMANCESHORTCUTTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3EF9B0)
+#define RPGTOOLS_TIMELINE_PERFORMANCESHORTCUT_PERFORMANCESHORTCUTTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xFDC54F0)
+#define RPGTOOLS_TIMELINE_PERFORMANCESHORTCUT_PERFORMANCESHORTCUTTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDC5610)
 
 namespace RPGTools::Timeline::PerformanceShortcut
 {
-	inline static constexpr unsigned int PerformanceShortcutTrack_TypeDefinitionIndex = 49692;
+	inline static constexpr unsigned int PerformanceShortcutTrack_TypeDefinitionIndex = 50554;
 
 	class PerformanceShortcutTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByAngle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGKMCKMPICF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF318D0)
-#define LGKMCKMPICF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF31900)
+#define LGKMCKMPICF_CTOR_OFFSET UNITYSDK_OFFSET(0xC68EF50)
+#define LGKMCKMPICF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC68EF80)
 
-inline static constexpr unsigned int LGKMCKMPICF_TypeDefinitionIndex = 55644;
+inline static constexpr unsigned int LGKMCKMPICF_TypeDefinitionIndex = 56773;
 
 	class LGKMCKMPICF
 	{

@@ -3,10 +3,10 @@
 class JLCGLIDLLFL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBPKEKBCECE_CTOR_OFFSET UNITYSDK_OFFSET(0xEB93FC0)
-#define DBPKEKBCECE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEB93FF0)
+#define DBPKEKBCECE_CTOR_OFFSET UNITYSDK_OFFSET(0xF84F040)
+#define DBPKEKBCECE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF84F070)
 
-inline static constexpr unsigned int DBPKEKBCECE_TypeDefinitionIndex = 53653;
+inline static constexpr unsigned int DBPKEKBCECE_TypeDefinitionIndex = 54781;
 
 	class DBPKEKBCECE
 	{

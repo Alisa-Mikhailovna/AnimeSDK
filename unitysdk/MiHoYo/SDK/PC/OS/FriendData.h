@@ -1,14 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
+namespace MiHoYo::SDK::PC::OS { class DiscordFriendExtension; }
 namespace MiHoYo::SDK::PC::OS { class XboxFriendExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_FRIENDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0974A0)
+#define MIHOYO_SDK_PC_OS_FRIENDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DED8540)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int FriendData_TypeDefinitionIndex = 8629;
+	inline static constexpr unsigned int FriendData_TypeDefinitionIndex = 8702;
 
 	class FriendData : public ::System::Object
 	{
@@ -18,6 +19,7 @@ namespace MiHoYo::SDK::PC::OS
 		::System::Int32 status; // 0x20
 		::System::Byte _padding0[0x4];
 		::MiHoYo::SDK::PC::OS::XboxFriendExtension* xbox; // 0x28
+		::MiHoYo::SDK::PC::OS::DiscordFriendExtension* discord; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_FRIENDDATA_CTOR_OFFSET))(this);

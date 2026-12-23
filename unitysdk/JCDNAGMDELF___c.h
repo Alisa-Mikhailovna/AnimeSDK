@@ -4,18 +4,18 @@
 class JCDNAGMDELF;
 namespace System { class Object; }
 
-#define JCDNAGMDELF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA0CD30)
-#define JCDNAGMDELF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA0CD60)
-#define JCDNAGMDELF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FA0CD70)
+#define JCDNAGMDELF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208E5D30)
+#define JCDNAGMDELF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208E5D60)
+#define JCDNAGMDELF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x208E5D70)
 
-inline static constexpr unsigned int JCDNAGMDELF___c_TypeDefinitionIndex = 35549;
+inline static constexpr unsigned int JCDNAGMDELF___c_TypeDefinitionIndex = 36307;
 
 	class JCDNAGMDELF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CF80);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x433E0);
 		}
 
 		static ::System::Void _cctor()

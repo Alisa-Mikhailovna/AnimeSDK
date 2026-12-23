@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattleEnemySingleSpecialMarkViewModel_TypeDefinitionIndex = 83650;
+	inline static constexpr unsigned int IFateRinBattleEnemySingleSpecialMarkViewModel_TypeDefinitionIndex = 85577;
 
 	class IFateRinBattleEnemySingleSpecialMarkViewModel
 	{

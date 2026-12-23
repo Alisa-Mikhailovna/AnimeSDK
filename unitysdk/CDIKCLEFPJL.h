@@ -6,11 +6,11 @@ class NHPAANINLPK;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CDIKCLEFPJL_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D3760)
-#define CDIKCLEFPJL_DCFAKMPMNFJ_OFFSET UNITYSDK_OFFSET(0xD0D37A0)
-#define CDIKCLEFPJL_LKFNNODKIIN_OFFSET UNITYSDK_OFFSET(0xD0D3B40)
+#define CDIKCLEFPJL_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF0120)
+#define CDIKCLEFPJL_DCFAKMPMNFJ_OFFSET UNITYSDK_OFFSET(0xDAF0160)
+#define CDIKCLEFPJL_LKFNNODKIIN_OFFSET UNITYSDK_OFFSET(0xDAF0500)
 
-inline static constexpr unsigned int CDIKCLEFPJL_TypeDefinitionIndex = 67509;
+inline static constexpr unsigned int CDIKCLEFPJL_TypeDefinitionIndex = 68701;
 
 	class CDIKCLEFPJL : public ::System::Object
 	{

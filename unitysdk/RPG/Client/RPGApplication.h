@@ -9,348 +9,347 @@ namespace System { class String; }
 namespace System::Collections { class IEnumerator; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_RPGAPPLICATION_CCTOR_OFFSET UNITYSDK_OFFSET(0xE87D060)
-#define RPG_CLIENT_RPGAPPLICATION_CTOR_OFFSET UNITYSDK_OFFSET(0xE879800)
-#define RPG_CLIENT_RPGAPPLICATION_DISPATCHANIMATORMOVEMENTJOBSCHEDULE_OFFSET UNITYSDK_OFFSET(0xE8789F0)
-#define RPG_CLIENT_RPGAPPLICATION_GET_APPLICATIONID_OFFSET UNITYSDK_OFFSET(0xE87CE50)
-#define RPG_CLIENT_RPGAPPLICATION_GET_APPLICATIONNAME_OFFSET UNITYSDK_OFFSET(0xE87CE40)
-#define RPG_CLIENT_RPGAPPLICATION_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xE879710)
-#define RPG_CLIENT_RPGAPPLICATION_GET_ISAPPLICATIONQUITING_OFFSET UNITYSDK_OFFSET(0xE87D040)
-#define RPG_CLIENT_RPGAPPLICATION_GET_ISFOCUS_OFFSET UNITYSDK_OFFSET(0xE87CE00)
-#define RPG_CLIENT_RPGAPPLICATION_GET_ISQUIT_OFFSET UNITYSDK_OFFSET(0xE87CE30)
-#define RPG_CLIENT_RPGAPPLICATION_GET_ISRECOVERFOCUS_OFFSET UNITYSDK_OFFSET(0xE87CE10)
-#define RPG_CLIENT_RPGAPPLICATION_GET_UPDATEFRAMECOUNT_OFFSET UNITYSDK_OFFSET(0xE8796B0)
-#define RPG_CLIENT_RPGAPPLICATION_GET_UPDATE_STEP_OFFSET UNITYSDK_OFFSET(0xE879680)
-#define RPG_CLIENT_RPGAPPLICATION_LIMITFRAMEMAXTIMESTEP_OFFSET UNITYSDK_OFFSET(0xE87CD60)
-#define RPG_CLIENT_RPGAPPLICATION_ONAPPLICATIONFOCUS_OFFSET UNITYSDK_OFFSET(0xE87A0F0)
-#define RPG_CLIENT_RPGAPPLICATION_ONAPPLICATIONPAUSE_OFFSET UNITYSDK_OFFSET(0xE87A250)
-#define RPG_CLIENT_RPGAPPLICATION_ONAPPLICATIONQUIT_OFFSET UNITYSDK_OFFSET(0xE87A5C0)
-#define RPG_CLIENT_RPGAPPLICATION_ONLATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE87B9F0)
-#define RPG_CLIENT_RPGAPPLICATION_ONSTARTLATER_OFFSET UNITYSDK_OFFSET(0xE879AA0)
-#define RPG_CLIENT_RPGAPPLICATION_ONSTARTNEXTFRAME_OFFSET UNITYSDK_OFFSET(0xE87C7A0)
-#define RPG_CLIENT_RPGAPPLICATION_ONSTART_OFFSET UNITYSDK_OFFSET(0xE879810)
-#define RPG_CLIENT_RPGAPPLICATION_ONUPDATE_OFFSET UNITYSDK_OFFSET(0xE87AAB0)
-#define RPG_CLIENT_RPGAPPLICATION_QUITAPP_OFFSET UNITYSDK_OFFSET(0xE87A8D0)
-#define RPG_CLIENT_RPGAPPLICATION_RESTARTAPPNEXTFRAME_OFFSET UNITYSDK_OFFSET(0xE87CA30)
-#define RPG_CLIENT_RPGAPPLICATION_RESTARTAPP_OFFSET UNITYSDK_OFFSET(0xE87C5F0)
-#define RPG_CLIENT_RPGAPPLICATION_RESTARTGAMEDEV_OFFSET UNITYSDK_OFFSET(0xE87C4B0)
-#define RPG_CLIENT_RPGAPPLICATION_RESTARTMAZEDEV_OFFSET UNITYSDK_OFFSET(0xE87C540)
-#define RPG_CLIENT_RPGAPPLICATION_SET_ISAPPLICATIONQUITING_OFFSET UNITYSDK_OFFSET(0xE87D050)
-#define RPG_CLIENT_RPGAPPLICATION_SET_ISRECOVERFOCUS_OFFSET UNITYSDK_OFFSET(0xE87CE20)
-#define RPG_CLIENT_RPGAPPLICATION_SET_UPDATEFRAMECOUNT_OFFSET UNITYSDK_OFFSET(0xE8796E0)
-#define RPG_CLIENT_RPGAPPLICATION_SET_UPDATE_STEP_OFFSET UNITYSDK_OFFSET(0xE878D30)
-#define RPG_CLIENT_RPGAPPLICATION_STARTNEXTFRAME_OFFSET UNITYSDK_OFFSET(0xE87C9A0)
-#define RPG_CLIENT_RPGAPPLICATION__AFTERLATEUPDATESCHEDULE_OFFSET UNITYSDK_OFFSET(0xE8792E0)
-#define RPG_CLIENT_RPGAPPLICATION__AFTERTICKSCHEDULE_OFFSET UNITYSDK_OFFSET(0xE878DB0)
-#define RPG_CLIENT_RPGAPPLICATION__BEFORELATEUPDATESCHEDULE_OFFSET UNITYSDK_OFFSET(0xE879030)
-#define RPG_CLIENT_RPGAPPLICATION__BEFORETICKSCHEDULE_OFFSET UNITYSDK_OFFSET(0xE878A80)
-#define RPG_CLIENT_RPGAPPLICATION__REGGLOBALNOTIFY_OFFSET UNITYSDK_OFFSET(0xE879D30)
-#define RPG_CLIENT_RPGAPPLICATION__TRYRECOVERCLOUDSAVEDATA_OFFSET UNITYSDK_OFFSET(0xE8799D0)
-#define RPG_CLIENT_RPGAPPLICATION__UPDATEINPUTLISTENER_OFFSET UNITYSDK_OFFSET(0xE87CE60)
+#define RPG_CLIENT_RPGAPPLICATION_CCTOR_OFFSET UNITYSDK_OFFSET(0xF232E80)
+#define RPG_CLIENT_RPGAPPLICATION_CTOR_OFFSET UNITYSDK_OFFSET(0xF22F620)
+#define RPG_CLIENT_RPGAPPLICATION_DISPATCHANIMATORMOVEMENTJOBSCHEDULE_OFFSET UNITYSDK_OFFSET(0xF22E810)
+#define RPG_CLIENT_RPGAPPLICATION_GET_APPLICATIONID_OFFSET UNITYSDK_OFFSET(0xF232C70)
+#define RPG_CLIENT_RPGAPPLICATION_GET_APPLICATIONNAME_OFFSET UNITYSDK_OFFSET(0xF232C60)
+#define RPG_CLIENT_RPGAPPLICATION_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xF22F530)
+#define RPG_CLIENT_RPGAPPLICATION_GET_ISAPPLICATIONQUITING_OFFSET UNITYSDK_OFFSET(0xF232E60)
+#define RPG_CLIENT_RPGAPPLICATION_GET_ISFOCUS_OFFSET UNITYSDK_OFFSET(0xF232C20)
+#define RPG_CLIENT_RPGAPPLICATION_GET_ISQUIT_OFFSET UNITYSDK_OFFSET(0xF232C50)
+#define RPG_CLIENT_RPGAPPLICATION_GET_ISRECOVERFOCUS_OFFSET UNITYSDK_OFFSET(0xF232C30)
+#define RPG_CLIENT_RPGAPPLICATION_GET_UPDATEFRAMECOUNT_OFFSET UNITYSDK_OFFSET(0xF22F4D0)
+#define RPG_CLIENT_RPGAPPLICATION_GET_UPDATE_STEP_OFFSET UNITYSDK_OFFSET(0xF22F4A0)
+#define RPG_CLIENT_RPGAPPLICATION_LIMITFRAMEMAXTIMESTEP_OFFSET UNITYSDK_OFFSET(0xF232B80)
+#define RPG_CLIENT_RPGAPPLICATION_ONAPPLICATIONFOCUS_OFFSET UNITYSDK_OFFSET(0xF22FF10)
+#define RPG_CLIENT_RPGAPPLICATION_ONAPPLICATIONPAUSE_OFFSET UNITYSDK_OFFSET(0xF230070)
+#define RPG_CLIENT_RPGAPPLICATION_ONAPPLICATIONQUIT_OFFSET UNITYSDK_OFFSET(0xF2303E0)
+#define RPG_CLIENT_RPGAPPLICATION_ONLATEUPDATE_OFFSET UNITYSDK_OFFSET(0xF231810)
+#define RPG_CLIENT_RPGAPPLICATION_ONSTARTLATER_OFFSET UNITYSDK_OFFSET(0xF22F8C0)
+#define RPG_CLIENT_RPGAPPLICATION_ONSTARTNEXTFRAME_OFFSET UNITYSDK_OFFSET(0xF2325C0)
+#define RPG_CLIENT_RPGAPPLICATION_ONSTART_OFFSET UNITYSDK_OFFSET(0xF22F630)
+#define RPG_CLIENT_RPGAPPLICATION_ONUPDATE_OFFSET UNITYSDK_OFFSET(0xF2308D0)
+#define RPG_CLIENT_RPGAPPLICATION_QUITAPP_OFFSET UNITYSDK_OFFSET(0xF2306F0)
+#define RPG_CLIENT_RPGAPPLICATION_RESTARTAPPNEXTFRAME_OFFSET UNITYSDK_OFFSET(0xF232850)
+#define RPG_CLIENT_RPGAPPLICATION_RESTARTAPP_OFFSET UNITYSDK_OFFSET(0xF232410)
+#define RPG_CLIENT_RPGAPPLICATION_RESTARTGAMEDEV_OFFSET UNITYSDK_OFFSET(0xF2322D0)
+#define RPG_CLIENT_RPGAPPLICATION_RESTARTMAZEDEV_OFFSET UNITYSDK_OFFSET(0xF232360)
+#define RPG_CLIENT_RPGAPPLICATION_SET_ISAPPLICATIONQUITING_OFFSET UNITYSDK_OFFSET(0xF232E70)
+#define RPG_CLIENT_RPGAPPLICATION_SET_ISRECOVERFOCUS_OFFSET UNITYSDK_OFFSET(0xF232C40)
+#define RPG_CLIENT_RPGAPPLICATION_SET_UPDATEFRAMECOUNT_OFFSET UNITYSDK_OFFSET(0xF22F500)
+#define RPG_CLIENT_RPGAPPLICATION_SET_UPDATE_STEP_OFFSET UNITYSDK_OFFSET(0xF22EB50)
+#define RPG_CLIENT_RPGAPPLICATION_STARTNEXTFRAME_OFFSET UNITYSDK_OFFSET(0xF2327C0)
+#define RPG_CLIENT_RPGAPPLICATION__AFTERLATEUPDATESCHEDULE_OFFSET UNITYSDK_OFFSET(0xF22F100)
+#define RPG_CLIENT_RPGAPPLICATION__AFTERTICKSCHEDULE_OFFSET UNITYSDK_OFFSET(0xF22EBD0)
+#define RPG_CLIENT_RPGAPPLICATION__BEFORELATEUPDATESCHEDULE_OFFSET UNITYSDK_OFFSET(0xF22EE50)
+#define RPG_CLIENT_RPGAPPLICATION__BEFORETICKSCHEDULE_OFFSET UNITYSDK_OFFSET(0xF22E8A0)
+#define RPG_CLIENT_RPGAPPLICATION__REGGLOBALNOTIFY_OFFSET UNITYSDK_OFFSET(0xF22FB50)
+#define RPG_CLIENT_RPGAPPLICATION__TRYRECOVERCLOUDSAVEDATA_OFFSET UNITYSDK_OFFSET(0xF22F7F0)
+#define RPG_CLIENT_RPGAPPLICATION__UPDATEINPUTLISTENER_OFFSET UNITYSDK_OFFSET(0xF232C80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGApplication_TypeDefinitionIndex = 71445;
+	inline static constexpr unsigned int RPGApplication_TypeDefinitionIndex = 72651;
 
 	class RPGApplication : public ::System::Object
 	{
 	public:
 		::UnityEngine::GameObject* _GameObject; // 0x10
-		::System::Int32 _LimitMaxTimeStep_LeftFrames; // 0x18
-		::System::Single _TimeElapsedAccumulate; // 0x1C
-		::System::Boolean _IsQuit; // 0x20
-		::System::Boolean _ApplicationStarted; // 0x21
-		::System::Boolean _isRecoverFocus; // 0x22
-		::System::Byte _padding0[0x1];
-		::System::Single _LimitMaxTimeStep_LeftTime; // 0x24
-		::System::Boolean _isFocus; // 0x28
-		::System::Boolean _IsApplicationQuiting_k__BackingField; // 0x29
-		::System::Byte _padding1[0x2];
+		::System::UInt64 _PauseApplicationTime; // 0x18
+		::System::Single _LimitMaxTimeStep_LeftTime; // 0x20
+		::System::Boolean _ApplicationStarted; // 0x24
+		::System::Boolean _isRecoverFocus; // 0x25
+		::System::Boolean _IsQuit; // 0x26
+		::System::Boolean _isFocus; // 0x27
+		::System::Boolean _IsApplicationQuiting_k__BackingField; // 0x28
+		::System::Byte _padding0[0x3];
 		::System::Single _LimitMaxTimeStep; // 0x2C
-		::System::UInt64 _PauseApplicationTime; // 0x30
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateLoadingManagerMarker()
+		::System::Single _TimeElapsedAccumulate; // 0x30
+		::System::Int32 _LimitMaxTimeStep_LeftFrames; // 0x34
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateTAMonoTickManagerMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B10);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateEntityTickLodManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B18);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateAudioManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B20);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateRendererMaterialCacheMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B28);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateBeforeTickScheduleMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B30);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateGamePhaseManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B38);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEffectPluginManagerEndOfLateTickMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B40);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateGamePhaseManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B48);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateMonoEffectManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B50);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateBattlePreloadPoolMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B58);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x568C0);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateAfterLateUpdateScheduleMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B60);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateVideoManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B68);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdatePrefsTickSaveMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B70);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateFollowPointMappingMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B78);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateAfterTickScheduleMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B80);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateStackCameraManagerTickMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B88);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdatePipelineCameraMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B90);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateGamePhaseManagerEndOfLateTickMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61B98);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateTimelineMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BA0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateCustomLateUpdateManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BA8);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateLuaSystemMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BB0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateAttachPointManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BB8);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateShaderWarmupManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BC0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEmotionLateUpdateManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BC8);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateGameObjectPoolMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BD0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateThreadProfileManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BD8);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateTimerWorkerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BE0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateProfilerManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BE8);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateTimerManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BF0);
-		}
-
-		static ::RPG::Client::RPGApplication** StaticGet__Instance()
-		{
-			return (::RPG::Client::RPGApplication**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61BF8);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateAndroidGameStateSeriviceManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C00);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateAsyncProcessorMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C08);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateCharacterEffectManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C10);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEffectPluginManagerRenderTickMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C18);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateQAManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C20);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateGameObjectPoolMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C28);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateLoadingManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C30);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateBeforeLateUpdateScheduleMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C38);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdatePlayGoManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C40);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateStackCameraManagerCollectMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C48);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateShaderPropertyTransitionManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C50);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateMaterialBlockEffectManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C58);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateEffectPluginManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C60);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateAssetMgrMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C68);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateNetworkMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C70);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateConfigDataPoolManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C78);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x568C8);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateMonoEffectManagerEndOfLateTickMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C80);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x568D0);
 		}
 
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdatePrefsAutoSaveMarker()
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateRendererMaterialCacheMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C88);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x568D8);
 		}
 
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateTAMonoTickManagerMarker()
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateEntityTickLodManagerMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C90);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateTAMonoTickManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61C98);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateShaderPropertyTransitionManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61CA0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEffectPluginManagerMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61CA8);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateRenderingCommonMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61CB0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateUIMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61CB8);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x568E0);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateDynamicOptimizeMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x61CC0);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x568E8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateRenderingCommonMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x568F0);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateProfilerManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x568F8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdatePlayGoManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56900);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateShaderWarmupManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56908);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateTimerWorkerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56910);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateLoadingManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56918);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateStackCameraManagerTickMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56920);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateAsyncProcessorMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56928);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEmotionLateUpdateManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56930);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateGameObjectPoolMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56938);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateShaderPropertyTransitionManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56940);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateAttachPointManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56948);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdatePrefsTickSaveMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56950);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateMaterialBlockEffectManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56958);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateLuaSystemMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56960);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateCustomLateUpdateManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56968);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateLoadingManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56970);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateTimelineMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56978);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEffectPluginManagerEndOfLateTickMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56980);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateTimerManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56988);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateGameObjectPoolMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56990);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateStackCameraManagerCollectMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56998);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateBattlePreloadPoolMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569A0);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateConfigDataPoolManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569A8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateCharacterEffectManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569B0);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdatePipelineCameraMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569B8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEffectPluginManagerRenderTickMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569C0);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateNetworkMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569C8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateTAMonoTickManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569D0);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateThreadProfileManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569D8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateEffectPluginManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569E0);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateAssetMgrMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569E8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateUIMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569F0);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateAndroidGameStateSeriviceManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x569F8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateGamePhaseManagerEndOfLateTickMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A00);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateMonoEffectManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A08);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateVideoManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A10);
+		}
+
+		static ::RPG::Client::RPGApplication** StaticGet__Instance()
+		{
+			return (::RPG::Client::RPGApplication**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A18);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateShaderPropertyTransitionManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A20);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateAfterTickScheduleMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A28);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateGamePhaseManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A30);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateGamePhaseManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A38);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateEffectPluginManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A40);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateBeforeLateUpdateScheduleMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A48);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LateUpdateFollowPointMappingMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A50);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateAudioManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A58);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdatePrefsAutoSaveMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A60);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateQAManagerMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A68);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_UpdateBeforeTickScheduleMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x56A70);
 		}
 
 		static ::RPG::Client::RPGApplication_UpdateStep* StaticGet__UpdateStep()
 		{
-			return (::RPG::Client::RPGApplication_UpdateStep*)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x14340);
+			return (::RPG::Client::RPGApplication_UpdateStep*)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x12B00);
 		}
 
 		static ::System::Int32* StaticGet__UpdateFrameCount_k__BackingField()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x14344);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "RPGApplication")->GetStaticField(0x12B04);
 		}
 
 		// static const ::System::Object DefaultFrameMaxTimeStep; // 0x0

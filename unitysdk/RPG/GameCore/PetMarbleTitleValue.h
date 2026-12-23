@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetMarbleTitleValue_TypeDefinitionIndex = 14604;
+	inline static constexpr unsigned int PetMarbleTitleValue_TypeDefinitionIndex = 14970;
 
 	enum class PetMarbleTitleValue : ::System::Int32
 	{

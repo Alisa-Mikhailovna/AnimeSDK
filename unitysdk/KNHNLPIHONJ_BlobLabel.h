@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KNHNLPIHONJ_BlobLabel_TypeDefinitionIndex = 10380;
+inline static constexpr unsigned int KNHNLPIHONJ_BlobLabel_TypeDefinitionIndex = 10671;
 
 	enum class KNHNLPIHONJ_BlobLabel : ::System::Int32
 	{

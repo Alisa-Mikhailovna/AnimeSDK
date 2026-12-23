@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingActionRow; }
 
-#define RPG_GAMECORE_CHENLINGACTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78EE90)
-#define RPG_GAMECORE_CHENLINGACTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E78ED50)
+#define RPG_GAMECORE_CHENLINGACTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63DAE0)
+#define RPG_GAMECORE_CHENLINGACTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F63D9A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingActionRow_TypeDefinitionIndex = 11107;
+	inline static constexpr unsigned int ChenLingActionRow_TypeDefinitionIndex = 11439;
 
 	class ChenLingActionRow : public ::System::Object
 	{

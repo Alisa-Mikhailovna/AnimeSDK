@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Rect.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define UNITYENGINE_SCROLLVIEWSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x20713940)
+#define UNITYENGINE_SCROLLVIEWSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x21609BF0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ScrollViewState_TypeDefinitionIndex = 5200;
+	inline static constexpr unsigned int ScrollViewState_TypeDefinitionIndex = 5212;
 
 	class ScrollViewState : public ::System::Object
 	{

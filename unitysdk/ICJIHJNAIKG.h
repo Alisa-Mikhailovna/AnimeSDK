@@ -3,17 +3,17 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define ICJIHJNAIKG_CTOR_OFFSET UNITYSDK_OFFSET(0x16DFC430)
-#define ICJIHJNAIKG_EKBLGBCCLIC_OFFSET UNITYSDK_OFFSET(0x16DFC440)
+#define ICJIHJNAIKG_CTOR_OFFSET UNITYSDK_OFFSET(0x179405F0)
+#define ICJIHJNAIKG_EKBLGBCCLIC_OFFSET UNITYSDK_OFFSET(0x17940600)
 
-inline static constexpr unsigned int ICJIHJNAIKG_TypeDefinitionIndex = 50348;
+inline static constexpr unsigned int ICJIHJNAIKG_TypeDefinitionIndex = 51205;
 
 	class ICJIHJNAIKG : public ::System::Object
 	{
 	public:
 		::System::Action* JKBNNHCAFMG; // 0x10
-		::System::Int32 DNMOKEDMNGD; // 0x18
-		::System::Int32 JLKLHLAPFMA; // 0x1C
+		::System::Int32 JLKLHLAPFMA; // 0x18
+		::System::Int32 DNMOKEDMNGD; // 0x1C
 		::System::Void _ctor(::System::Int32 a1, ::System::Action* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Action*))((::PBYTE)hIl2Cpp + ICJIHJNAIKG_CTOR_OFFSET))(this, a1, a2);

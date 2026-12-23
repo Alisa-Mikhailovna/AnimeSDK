@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByStatusResistance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GDGJIPCMLDA_CTOR_OFFSET UNITYSDK_OFFSET(0x168D2D40)
-#define GDGJIPCMLDA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168D2E20)
+#define GDGJIPCMLDA_CTOR_OFFSET UNITYSDK_OFFSET(0x174216D0)
+#define GDGJIPCMLDA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174217B0)
 
-inline static constexpr unsigned int GDGJIPCMLDA_TypeDefinitionIndex = 56659;
+inline static constexpr unsigned int GDGJIPCMLDA_TypeDefinitionIndex = 57788;
 
 	class GDGJIPCMLDA
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatWeatherShowType_TypeDefinitionIndex = 11319;
+	inline static constexpr unsigned int DiceCombatWeatherShowType_TypeDefinitionIndex = 11651;
 
 	enum class DiceCombatWeatherShowType : ::System::Int32
 	{

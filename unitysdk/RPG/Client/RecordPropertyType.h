@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RecordPropertyType_TypeDefinitionIndex = 74707;
+	inline static constexpr unsigned int RecordPropertyType_TypeDefinitionIndex = 75921;
 
 	enum class RecordPropertyType : ::System::Int32
 	{

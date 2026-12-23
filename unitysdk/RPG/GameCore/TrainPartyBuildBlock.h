@@ -6,12 +6,12 @@ namespace RPG::GameCore { class TrainPartyBuildBlock; }
 namespace RPG::GameCore { class TrainPartyBuildStaticItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRAINPARTYBUILDBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE41A90)
-#define RPG_GAMECORE_TRAINPARTYBUILDBLOCK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE41900)
+#define RPG_GAMECORE_TRAINPARTYBUILDBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCEBA10)
+#define RPG_GAMECORE_TRAINPARTYBUILDBLOCK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCEB8B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyBuildBlock_TypeDefinitionIndex = 16429;
+	inline static constexpr unsigned int TrainPartyBuildBlock_TypeDefinitionIndex = 16860;
 
 	class TrainPartyBuildBlock : public ::RPG::GameCore::JsonConfig
 	{

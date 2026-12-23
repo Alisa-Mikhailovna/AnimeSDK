@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define BBICCJAGCDL_CTOR_OFFSET UNITYSDK_OFFSET(0x16D122F0)
-#define BBICCJAGCDL_FGHLAGJJMKC_OFFSET UNITYSDK_OFFSET(0x16D12300)
+#define BBICCJAGCDL_CTOR_OFFSET UNITYSDK_OFFSET(0x1796FB60)
+#define BBICCJAGCDL_FGHLAGJJMKC_OFFSET UNITYSDK_OFFSET(0x1796FB70)
 
-inline static constexpr unsigned int BBICCJAGCDL_TypeDefinitionIndex = 60332;
+inline static constexpr unsigned int BBICCJAGCDL_TypeDefinitionIndex = 61468;
 
 	class BBICCJAGCDL
 	{

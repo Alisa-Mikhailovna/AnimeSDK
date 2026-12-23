@@ -7,20 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightAhaMaxStarConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTAHAMAXSTARCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E92F630)
-#define RPG_GAMECORE_GRIDFIGHTAHAMAXSTARCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E92F380)
+#define RPG_GAMECORE_GRIDFIGHTAHAMAXSTARCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7BF840)
+#define RPG_GAMECORE_GRIDFIGHTAHAMAXSTARCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7BF590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightAhaMaxStarConfigRow_TypeDefinitionIndex = 13674;
+	inline static constexpr unsigned int GridFightAhaMaxStarConfigRow_TypeDefinitionIndex = 14040;
 
 	class GridFightAhaMaxStarConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
 		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x18
-		::RPG::Client::TextID Desc; // 0x20
-		::RPG::Client::TextID Name; // 0x30
+		::RPG::Client::TextID Name; // 0x20
+		::RPG::Client::TextID Desc; // 0x30
 		::System::UInt32 ID; // 0x40
 		::System::Void _ctor()
 		{

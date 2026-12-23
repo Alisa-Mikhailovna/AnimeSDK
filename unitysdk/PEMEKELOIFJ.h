@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BFINOGCFBMJ.h"
 
-#define PEMEKELOIFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCAD3FD0)
+#define PEMEKELOIFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD323BF0)
 
-inline static constexpr unsigned int PEMEKELOIFJ_TypeDefinitionIndex = 55485;
+inline static constexpr unsigned int PEMEKELOIFJ_TypeDefinitionIndex = 56614;
 
 	class PEMEKELOIFJ : public ::BFINOGCFBMJ
 	{

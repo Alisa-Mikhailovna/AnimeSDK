@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveQuestionOptionType_TypeDefinitionIndex = 11883;
+	inline static constexpr unsigned int IdleLiveQuestionOptionType_TypeDefinitionIndex = 12246;
 
 	enum class IdleLiveQuestionOptionType : ::System::Int32
 	{

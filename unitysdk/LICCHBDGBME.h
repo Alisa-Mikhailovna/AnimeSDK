@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleActionAgain; }
 
-#define LICCHBDGBME_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABB250)
-#define LICCHBDGBME_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DABB260)
+#define LICCHBDGBME_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90B480)
+#define LICCHBDGBME_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E90B490)
 
-inline static constexpr unsigned int LICCHBDGBME_TypeDefinitionIndex = 44080;
+inline static constexpr unsigned int LICCHBDGBME_TypeDefinitionIndex = 44738;
 
 	class LICCHBDGBME : public ::BKABEBEPPJK
 	{

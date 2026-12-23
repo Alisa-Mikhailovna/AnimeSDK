@@ -8,25 +8,25 @@ namespace RPG::GameCore { class CommonBoardPuzzleInBoard; }
 namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGEICDIHIJN_CTOR_OFFSET UNITYSDK_OFFSET(0xD634880)
-#define CGEICDIHIJN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD634A70)
-#define CGEICDIHIJN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD634EA0)
-#define CGEICDIHIJN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD634EF0)
-#define CGEICDIHIJN_TICK_OFFSET UNITYSDK_OFFSET(0xD634BF0)
+#define CGEICDIHIJN_CTOR_OFFSET UNITYSDK_OFFSET(0xE0274A0)
+#define CGEICDIHIJN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE0276A0)
+#define CGEICDIHIJN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE027AD0)
+#define CGEICDIHIJN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xE027B20)
+#define CGEICDIHIJN_TICK_OFFSET UNITYSDK_OFFSET(0xE027820)
 
-inline static constexpr unsigned int CGEICDIHIJN_TypeDefinitionIndex = 59273;
+inline static constexpr unsigned int CGEICDIHIJN_TypeDefinitionIndex = 60405;
 
 	class CGEICDIHIJN : public ::GELIALJDFBL
 	{
 	public:
-		::KFELGAIGHAP* GBEAGJJBPAN; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
 		::KFELGAIGHAP* BHENBGMFOLJ; // 0x20
-		::RPG::Client::Prop::BlockPuzzleBase* CCAHGFIABKE; // 0x28
-		::RPG::GameCore::CommonBoardPuzzleInBoard* IGHAHBNLIJA; // 0x30
-		::RPG::GameCore::PropComponent* ALMDGNBNPLB; // 0x38
-		::KDJNAAOFMMJ* EEMAFOMJMEB; // 0x40
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x48
-		::KDJNAAOFMMJ* KLOAHJPKECK; // 0x50
+		::KDJNAAOFMMJ* EEMAFOMJMEB; // 0x28
+		::RPG::GameCore::PropComponent* ALMDGNBNPLB; // 0x30
+		::KDJNAAOFMMJ* KLOAHJPKECK; // 0x38
+		::KFELGAIGHAP* GBEAGJJBPAN; // 0x40
+		::RPG::Client::Prop::BlockPuzzleBase* CCAHGFIABKE; // 0x48
+		::RPG::GameCore::CommonBoardPuzzleInBoard* IGHAHBNLIJA; // 0x50
 		::System::Boolean OGIMPEPMDIL; // 0x58
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CommonBoardPuzzleInBoard* a2)
 		{

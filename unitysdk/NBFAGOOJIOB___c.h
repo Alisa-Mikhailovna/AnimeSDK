@@ -4,18 +4,18 @@
 class NBFAGOOJIOB;
 namespace System { class Object; }
 
-#define NBFAGOOJIOB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE0C7E0)
-#define NBFAGOOJIOB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE0C820)
-#define NBFAGOOJIOB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FE0C830)
+#define NBFAGOOJIOB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CF3440)
+#define NBFAGOOJIOB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CF3480)
+#define NBFAGOOJIOB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20CF3490)
 
-inline static constexpr unsigned int NBFAGOOJIOB___c_TypeDefinitionIndex = 34019;
+inline static constexpr unsigned int NBFAGOOJIOB___c_TypeDefinitionIndex = 34777;
 
 	class NBFAGOOJIOB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67940);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45150);
 		}
 
 		static ::System::Void _cctor()

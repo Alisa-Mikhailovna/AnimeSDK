@@ -3,14 +3,15 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitSourceMask_TypeDefinitionIndex = 57498;
+	inline static constexpr unsigned int GridFightTraitSourceMask_TypeDefinitionIndex = 25752;
 
 	enum class GridFightTraitSourceMask : ::System::Int32
 	{
-		None = 1,
+		None = 0,
 		Role = 2,
 		Equip = 4,
 		Dummy = 8,
-		AllType = 14,
+		Projection = 16,
+		All = 14,
 	};
 }

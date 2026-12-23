@@ -6,15 +6,14 @@ namespace MiHoYo::SDK { class ComboUserModel; }
 namespace MiHoYo::SDK { template <typename T> class CallbackModel_1; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3_CTOR_OFFSET UNITYSDK_OFFSET(0x1CEB8C80)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3__LOGIN_B__12_OFFSET UNITYSDK_OFFSET(0x1CEB9280)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3__LOGIN_B__13_OFFSET UNITYSDK_OFFSET(0x1CEB9220)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCDFD50)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3__LOGIN_B__7_OFFSET UNITYSDK_OFFSET(0x1DCE2760)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3__LOGIN_B__9_OFFSET UNITYSDK_OFFSET(0x1DCE26C0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass21_3_TypeDefinitionIndex = 9428;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass21_3_TypeDefinitionIndex = 9539;
 
-	template <typename T1, typename T2, typename T3>
 	class ComboManager___c__DisplayClass21_3 : public ::System::Object
 	{
 	public:
@@ -25,14 +24,14 @@ namespace MiHoYo::SDK::Win
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _Login_b__13()
+		::System::Void _Login_b__9()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3__LOGIN_B__13_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3__LOGIN_B__9_OFFSET))(this);
 		}
 
-		::System::Void _Login_b__12(::MiHoYo::SDK::Alert_AlertResult a1)
+		::System::Void _Login_b__7(::MiHoYo::SDK::Alert_AlertResult a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Alert_AlertResult))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3__LOGIN_B__12_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Alert_AlertResult))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS21_3__LOGIN_B__7_OFFSET))(this, a1);
 		}
 
 	};

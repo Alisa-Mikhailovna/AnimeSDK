@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetTargetTeamLocation; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETTARGETTEAMLOCATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD7F50)
-#define RPG_GAMECORE_SETTARGETTEAMLOCATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECD7F60)
-#define RPG_GAMECORE_SETTARGETTEAMLOCATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD7F10)
+#define RPG_GAMECORE_SETTARGETTEAMLOCATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7F500)
+#define RPG_GAMECORE_SETTARGETTEAMLOCATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB7F510)
+#define RPG_GAMECORE_SETTARGETTEAMLOCATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB7F4C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetTargetTeamLocation_TypeDefinitionIndex = 23341;
+	inline static constexpr unsigned int SetTargetTeamLocation_TypeDefinitionIndex = 23989;
 
 	class SetTargetTeamLocation : public ::RPG::GameCore::TaskConfig
 	{

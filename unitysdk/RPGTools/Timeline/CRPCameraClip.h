@@ -9,13 +9,13 @@ namespace RPGTools::Timeline { class CRPCameraFollowAndLookAt; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_CRPCAMERACLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF397A70)
-#define RPGTOOLS_TIMELINE_CRPCAMERACLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF397BD0)
-#define RPGTOOLS_TIMELINE_CRPCAMERACLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF397A60)
+#define RPGTOOLS_TIMELINE_CRPCAMERACLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD6BB80)
+#define RPGTOOLS_TIMELINE_CRPCAMERACLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD6BCE0)
+#define RPGTOOLS_TIMELINE_CRPCAMERACLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD6BB70)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CRPCameraClip_TypeDefinitionIndex = 48917;
+	inline static constexpr unsigned int CRPCameraClip_TypeDefinitionIndex = 49766;
 
 	class CRPCameraClip : public ::UnityEngine::Playables::PlayableAsset
 	{

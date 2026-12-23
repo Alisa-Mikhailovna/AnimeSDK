@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PedestrianState_TypeDefinitionIndex = 71168;
+	inline static constexpr unsigned int PedestrianState_TypeDefinitionIndex = 72374;
 
 	enum class PedestrianState : ::System::Int32
 	{

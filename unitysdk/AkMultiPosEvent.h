@@ -6,10 +6,10 @@ class AkAmbient;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AKMULTIPOSEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20856BD0)
-#define AKMULTIPOSEVENT_FINISHEDPLAYING_OFFSET UNITYSDK_OFFSET(0x20856B70)
+#define AKMULTIPOSEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2174D840)
+#define AKMULTIPOSEVENT_FINISHEDPLAYING_OFFSET UNITYSDK_OFFSET(0x2174D7E0)
 
-inline static constexpr unsigned int AkMultiPosEvent_TypeDefinitionIndex = 45983;
+inline static constexpr unsigned int AkMultiPosEvent_TypeDefinitionIndex = 46811;
 
 	class AkMultiPosEvent : public ::System::Object
 	{

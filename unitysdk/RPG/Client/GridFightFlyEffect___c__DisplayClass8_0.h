@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_GRIDFIGHTFLYEFFECT___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF63E0)
-#define RPG_CLIENT_GRIDFIGHTFLYEFFECT___C__DISPLAYCLASS8_0___PLAYFLYANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0xDAF6470)
+#define RPG_CLIENT_GRIDFIGHTFLYEFFECT___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE47F890)
+#define RPG_CLIENT_GRIDFIGHTFLYEFFECT___C__DISPLAYCLASS8_0___PLAYFLYANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0xE47F920)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightFlyEffect___c__DisplayClass8_0_TypeDefinitionIndex = 66013;
+	inline static constexpr unsigned int GridFightFlyEffect___c__DisplayClass8_0_TypeDefinitionIndex = 67201;
 
 	class GridFightFlyEffect___c__DisplayClass8_0 : public ::System::Object
 	{

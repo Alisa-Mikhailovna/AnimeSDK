@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_ChoiceListType_TypeDefinitionIndex = 41433;
+	inline static constexpr unsigned int HAPI_ChoiceListType_TypeDefinitionIndex = 42091;
 
 	enum class HAPI_ChoiceListType : ::System::Int32
 	{

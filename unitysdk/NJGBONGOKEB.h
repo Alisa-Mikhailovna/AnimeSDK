@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionApplyMoveStateInGridMoveDirection; }
 
-#define NJGBONGOKEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D91C820)
-#define NJGBONGOKEB_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D91C830)
+#define NJGBONGOKEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7601E0)
+#define NJGBONGOKEB_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E7601F0)
 
-inline static constexpr unsigned int NJGBONGOKEB_TypeDefinitionIndex = 38305;
+inline static constexpr unsigned int NJGBONGOKEB_TypeDefinitionIndex = 38965;
 
 	class NJGBONGOKEB : public ::GPLOFONGBGI
 	{

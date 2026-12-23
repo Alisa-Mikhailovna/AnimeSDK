@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KMJNPEMPNMC_TypeDefinitionIndex = 29699;
+inline static constexpr unsigned int KMJNPEMPNMC_TypeDefinitionIndex = 30459;
 
 	enum class KMJNPEMPNMC : ::System::Int32
 	{

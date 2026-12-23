@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GGLGDAMMLNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC65740)
+#define GGLGDAMMLNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD64D0)
 
-inline static constexpr unsigned int GGLGDAMMLNL_TypeDefinitionIndex = 43258;
+inline static constexpr unsigned int GGLGDAMMLNL_TypeDefinitionIndex = 43906;
 
 	class GGLGDAMMLNL : public ::System::Object
 	{

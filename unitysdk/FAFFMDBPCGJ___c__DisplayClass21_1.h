@@ -6,21 +6,20 @@ namespace RPG::GameCore { class FourRotateVoxelFinishPointConfig; }
 namespace RPG::GameCore { class FourRotateVoxelRevert2DVoxelConfig; }
 namespace System { class Object; }
 
-#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1658A320)
-#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1___ONVIEWLOAD_B__0_OFFSET UNITYSDK_OFFSET(0x1658A330)
-#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1___ONVIEWLOAD_B__1_OFFSET UNITYSDK_OFFSET(0x1658A420)
-#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1___ONVIEWLOAD_B__2_OFFSET UNITYSDK_OFFSET(0x1658A480)
-#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1___ONVIEWLOAD_B__3_OFFSET UNITYSDK_OFFSET(0x1658A500)
+#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1705FBC0)
+#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1___ONVIEWLOAD_B__0_OFFSET UNITYSDK_OFFSET(0x170669D0)
+#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1___ONVIEWLOAD_B__1_OFFSET UNITYSDK_OFFSET(0x17066AC0)
+#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1___ONVIEWLOAD_B__2_OFFSET UNITYSDK_OFFSET(0x17066B20)
+#define FAFFMDBPCGJ___C__DISPLAYCLASS21_1___ONVIEWLOAD_B__3_OFFSET UNITYSDK_OFFSET(0x17066BA0)
 
-inline static constexpr unsigned int FAFFMDBPCGJ___c__DisplayClass21_1_TypeDefinitionIndex = 79071;
+inline static constexpr unsigned int FAFFMDBPCGJ___c__DisplayClass21_1_TypeDefinitionIndex = 80316;
 
-	template <typename T>
 	class FAFFMDBPCGJ___c__DisplayClass21_1 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FourRotateVoxelRevert2DVoxelConfig* _revert2DVoxelConfig_5__2; // 0x10
+		::RPG::GameCore::FourRotateVoxelFinishPointConfig* _finishPropConfig_5__3; // 0x10
 		::System::Object* CS___8__locals3; // 0x18
-		::RPG::GameCore::FourRotateVoxelFinishPointConfig* _finishPropConfig_5__3; // 0x20
+		::RPG::GameCore::FourRotateVoxelRevert2DVoxelConfig* _revert2DVoxelConfig_5__2; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FAFFMDBPCGJ___C__DISPLAYCLASS21_1_CTOR_OFFSET))(this);

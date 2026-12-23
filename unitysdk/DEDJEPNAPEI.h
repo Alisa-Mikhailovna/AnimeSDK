@@ -3,10 +3,10 @@
 class BIAJADAIBND;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DEDJEPNAPEI_CTOR_OFFSET UNITYSDK_OFFSET(0xEE4B740)
-#define DEDJEPNAPEI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE4B770)
+#define DEDJEPNAPEI_CTOR_OFFSET UNITYSDK_OFFSET(0xFB934C0)
+#define DEDJEPNAPEI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB934F0)
 
-inline static constexpr unsigned int DEDJEPNAPEI_TypeDefinitionIndex = 53990;
+inline static constexpr unsigned int DEDJEPNAPEI_TypeDefinitionIndex = 55119;
 
 	class DEDJEPNAPEI
 	{

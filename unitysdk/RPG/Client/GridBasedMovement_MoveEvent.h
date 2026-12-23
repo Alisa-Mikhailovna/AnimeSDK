@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_GRIDBASEDMOVEMENT_MOVEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDA51420)
+#define RPG_CLIENT_GRIDBASEDMOVEMENT_MOVEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE3DC370)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridBasedMovement_MoveEvent_TypeDefinitionIndex = 74615;
+	inline static constexpr unsigned int GridBasedMovement_MoveEvent_TypeDefinitionIndex = 75827;
 
 	class GridBasedMovement_MoveEvent
 	{

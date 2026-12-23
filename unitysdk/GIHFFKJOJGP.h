@@ -5,10 +5,10 @@ namespace RPG::AvatarSystem::Property { template <typename T> class PropertyModi
 namespace RPG::Client::ActivityIdleLive { class IIdleLiveAvatarData; }
 namespace RPG::Client::ActivityIdleLive { class IdleLiveAvatarInfo; }
 
-#define GIHFFKJOJGP_BUILD_OFFSET UNITYSDK_OFFSET(0x16972120)
-#define GIHFFKJOJGP_CTOR_OFFSET UNITYSDK_OFFSET(0x16972100)
+#define GIHFFKJOJGP_BUILD_OFFSET UNITYSDK_OFFSET(0x174CAC40)
+#define GIHFFKJOJGP_CTOR_OFFSET UNITYSDK_OFFSET(0x174CAC20)
 
-inline static constexpr unsigned int GIHFFKJOJGP_TypeDefinitionIndex = 77462;
+inline static constexpr unsigned int GIHFFKJOJGP_TypeDefinitionIndex = 78706;
 
 	class GIHFFKJOJGP
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AnniversaryCollectionGroupConfigRow; }
 
-#define RPG_GAMECORE_ANNIVERSARYCOLLECTIONGROUPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E615F40)
-#define RPG_GAMECORE_ANNIVERSARYCOLLECTIONGROUPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E615DB0)
+#define RPG_GAMECORE_ANNIVERSARYCOLLECTIONGROUPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4B0970)
+#define RPG_GAMECORE_ANNIVERSARYCOLLECTIONGROUPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4B07E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnniversaryCollectionGroupConfigRow_TypeDefinitionIndex = 12735;
+	inline static constexpr unsigned int AnniversaryCollectionGroupConfigRow_TypeDefinitionIndex = 13100;
 
 	class AnniversaryCollectionGroupConfigRow : public ::System::Object
 	{

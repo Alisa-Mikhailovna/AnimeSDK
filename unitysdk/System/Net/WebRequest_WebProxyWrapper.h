@@ -3,7 +3,7 @@
 #include "unitysdk/System/Net/WebRequest_WebProxyWrapperOpaque.h"
 namespace System::Net { class WebProxy; }
 
-#define SYSTEM_NET_WEBREQUEST_WEBPROXYWRAPPER_GET_WEBPROXY_OFFSET UNITYSDK_OFFSET(0x20356240)
+#define SYSTEM_NET_WEBREQUEST_WEBPROXYWRAPPER_GET_WEBPROXY_OFFSET UNITYSDK_OFFSET(0x2124FD00)
 
 namespace System::Net
 {

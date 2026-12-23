@@ -4,18 +4,18 @@
 class AIKICHNEPKE;
 namespace System { class Object; }
 
-#define AIKICHNEPKE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F532CC0)
-#define AIKICHNEPKE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F532D00)
-#define AIKICHNEPKE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F532D10)
+#define AIKICHNEPKE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203FF3F0)
+#define AIKICHNEPKE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203FF430)
+#define AIKICHNEPKE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203FF440)
 
-inline static constexpr unsigned int AIKICHNEPKE___c_TypeDefinitionIndex = 29052;
+inline static constexpr unsigned int AIKICHNEPKE___c_TypeDefinitionIndex = 29812;
 
 	class AIKICHNEPKE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D780);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2ADB0);
 		}
 
 		static ::System::Void _cctor()

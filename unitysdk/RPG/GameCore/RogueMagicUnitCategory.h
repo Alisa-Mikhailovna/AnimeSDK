@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicUnitCategory_TypeDefinitionIndex = 10628;
+	inline static constexpr unsigned int RogueMagicUnitCategory_TypeDefinitionIndex = 10919;
 
 	enum class RogueMagicUnitCategory : ::System::Int32
 	{

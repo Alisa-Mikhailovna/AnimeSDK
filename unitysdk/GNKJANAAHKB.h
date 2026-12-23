@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableRootMotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GNKJANAAHKB_CTOR_OFFSET UNITYSDK_OFFSET(0x16A9A9D0)
-#define GNKJANAAHKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A9AA00)
+#define GNKJANAAHKB_CTOR_OFFSET UNITYSDK_OFFSET(0x175BA450)
+#define GNKJANAAHKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175BA480)
 
-inline static constexpr unsigned int GNKJANAAHKB_TypeDefinitionIndex = 57080;
+inline static constexpr unsigned int GNKJANAAHKB_TypeDefinitionIndex = 58210;
 
 	class GNKJANAAHKB
 	{

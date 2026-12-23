@@ -3,10 +3,10 @@
 class HDGLGNMBEKO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KDBEDHLMNPM_CTOR_OFFSET UNITYSDK_OFFSET(0xBBD1420)
-#define KDBEDHLMNPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBD1380)
+#define KDBEDHLMNPM_CTOR_OFFSET UNITYSDK_OFFSET(0xC2B8600)
+#define KDBEDHLMNPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2B8560)
 
-inline static constexpr unsigned int KDBEDHLMNPM_TypeDefinitionIndex = 54042;
+inline static constexpr unsigned int KDBEDHLMNPM_TypeDefinitionIndex = 55171;
 
 	class KDBEDHLMNPM
 	{

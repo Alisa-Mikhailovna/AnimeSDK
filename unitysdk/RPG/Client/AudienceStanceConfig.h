@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_AUDIENCESTANCECONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0xD00E590)
-#define RPG_CLIENT_AUDIENCESTANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD00E580)
+#define RPG_CLIENT_AUDIENCESTANCECONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0xD8FF2A0)
+#define RPG_CLIENT_AUDIENCESTANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FF290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudienceStanceConfig_TypeDefinitionIndex = 71110;
+	inline static constexpr unsigned int AudienceStanceConfig_TypeDefinitionIndex = 72316;
 
 	class AudienceStanceConfig : public ::UnityEngine::ScriptableObject
 	{
@@ -17,7 +17,7 @@ namespace RPG::Client
 		::Il2CppArray<::System::Object*>* cellConfigs; // 0x18
 		static ::UnityEngine::Vector2* StaticGet_RANDOM_OFFSET()
 		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("RPG.Client", "AudienceStanceConfig")->GetStaticField(0x10160);
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("RPG.Client", "AudienceStanceConfig")->GetStaticField(0x12380);
 		}
 
 		::System::Void _ctor()

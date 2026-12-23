@@ -7,24 +7,24 @@ class BAMaskLayerGraph;
 namespace UnityEngine::Rendering { class BAGraphAsset; }
 namespace UnityEngine::Rendering { class BatchAnimationInstance; }
 
-#define BAMASKLAYERGRAPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD8C220)
-#define BAMASKLAYERGRAPH_GETGRAPH_OFFSET UNITYSDK_OFFSET(0x1DD8C520)
-#define BAMASKLAYERGRAPH_GET_OFFSET UNITYSDK_OFFSET(0x1DD8C3C0)
-#define BAMASKLAYERGRAPH_INIT_OFFSET UNITYSDK_OFFSET(0x1DD8C230)
-#define BAMASKLAYERGRAPH_PLAYCLIP_OFFSET UNITYSDK_OFFSET(0x1DD8C3D0)
+#define BAMASKLAYERGRAPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF2130)
+#define BAMASKLAYERGRAPH_GETGRAPH_OFFSET UNITYSDK_OFFSET(0x1EBF2450)
+#define BAMASKLAYERGRAPH_GET_OFFSET UNITYSDK_OFFSET(0x1EBF22F0)
+#define BAMASKLAYERGRAPH_INIT_OFFSET UNITYSDK_OFFSET(0x1EBF2140)
+#define BAMASKLAYERGRAPH_PLAYCLIP_OFFSET UNITYSDK_OFFSET(0x1EBF2300)
 
-inline static constexpr unsigned int BAMaskLayerGraph_TypeDefinitionIndex = 38394;
+inline static constexpr unsigned int BAMaskLayerGraph_TypeDefinitionIndex = 39054;
 
 	class BAMaskLayerGraph : public ::System::Object
 	{
 	public:
 		::UnityEngine::Rendering::BAGraphAsset* _boneMaskGraph; // 0x10
-		::UnityEngine::Rendering::BANodeHash outputNode; // 0x18
+		::UnityEngine::Rendering::BANodeHash sampleMaskNode; // 0x18
 		::UnityEngine::Rendering::BANodeHash maskClipNode; // 0x20
-		::UnityEngine::Rendering::BANodeHash sampleMaskNode; // 0x28
+		::UnityEngine::Rendering::BANodeHash outputNode; // 0x28
 		static ::BAMaskLayerGraph** StaticGet__Graph()
 		{
-			return (::BAMaskLayerGraph**)UnitySDK::FromName("", "BAMaskLayerGraph")->GetStaticField(0x24BD0);
+			return (::BAMaskLayerGraph**)UnitySDK::FromName("", "BAMaskLayerGraph")->GetStaticField(0x6D720);
 		}
 
 		::System::Void _ctor()

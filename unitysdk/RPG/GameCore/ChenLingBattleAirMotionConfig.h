@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingBattleAirMotionConfig; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEAIRMOTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E792D70)
-#define RPG_GAMECORE_CHENLINGBATTLEAIRMOTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E792730)
+#define RPG_GAMECORE_CHENLINGBATTLEAIRMOTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6419C0)
+#define RPG_GAMECORE_CHENLINGBATTLEAIRMOTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F641380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAirMotionConfig_TypeDefinitionIndex = 15905;
+	inline static constexpr unsigned int ChenLingBattleAirMotionConfig_TypeDefinitionIndex = 16275;
 
 	class ChenLingBattleAirMotionConfig : public ::RPG::GameCore::JsonConfig
 	{

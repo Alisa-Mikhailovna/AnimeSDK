@@ -6,9 +6,9 @@ namespace RPG::Client { class IRogueTournPersonaStyle; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CHNIBOLCAKJ_MLPJKDKLOLM_OFFSET UNITYSDK_OFFSET(0xD8C9470)
+#define CHNIBOLCAKJ_MLPJKDKLOLM_OFFSET UNITYSDK_OFFSET(0xE2BB2D0)
 
-inline static constexpr unsigned int CHNIBOLCAKJ_TypeDefinitionIndex = 69190;
+inline static constexpr unsigned int CHNIBOLCAKJ_TypeDefinitionIndex = 70391;
 
 	class CHNIBOLCAKJ : public ::System::Object
 	{

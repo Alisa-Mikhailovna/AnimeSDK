@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetMuseumProjectorState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BHKCNNCGJLH_CTOR_OFFSET UNITYSDK_OFFSET(0xBB46710)
-#define BHKCNNCGJLH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB46740)
+#define BHKCNNCGJLH_CTOR_OFFSET UNITYSDK_OFFSET(0xC5377D0)
+#define BHKCNNCGJLH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC537800)
 
-inline static constexpr unsigned int BHKCNNCGJLH_TypeDefinitionIndex = 54408;
+inline static constexpr unsigned int BHKCNNCGJLH_TypeDefinitionIndex = 55537;
 
 	class BHKCNNCGJLH
 	{

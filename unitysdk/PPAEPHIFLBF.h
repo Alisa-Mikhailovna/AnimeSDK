@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PPAEPHIFLBF_CTOR_OFFSET UNITYSDK_OFFSET(0xCCACA20)
+#define PPAEPHIFLBF_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D9050)
 
-inline static constexpr unsigned int PPAEPHIFLBF_TypeDefinitionIndex = 74487;
+inline static constexpr unsigned int PPAEPHIFLBF_TypeDefinitionIndex = 75698;
 
 	class PPAEPHIFLBF : public ::System::Object
 	{

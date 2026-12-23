@@ -8,12 +8,12 @@ namespace RPG::GameCore { class PerformanceCommonConfig; }
 namespace RPG::GameCore { class PerformanceIDPair; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PERFORMANCECOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB122E0)
-#define RPG_GAMECORE_PERFORMANCECOMMONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB11B90)
+#define RPG_GAMECORE_PERFORMANCECOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9BC8C0)
+#define RPG_GAMECORE_PERFORMANCECOMMONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9BC170)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceCommonConfig_TypeDefinitionIndex = 19225;
+	inline static constexpr unsigned int PerformanceCommonConfig_TypeDefinitionIndex = 19846;
 
 	class PerformanceCommonConfig : public ::RPG::GameCore::JsonConfig
 	{

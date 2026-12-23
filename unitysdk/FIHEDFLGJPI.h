@@ -5,18 +5,18 @@ class FIHEDFLGJPI;
 namespace RPG::Client { class GridFightConsumableItemData; }
 namespace RPG::Client { class GridFightItemFrameInfo; }
 
-#define FIHEDFLGJPI_ABGHHBNCNLL_OFFSET UNITYSDK_OFFSET(0x166C9240)
-#define FIHEDFLGJPI_CCTOR_OFFSET UNITYSDK_OFFSET(0x166C93E0)
-#define FIHEDFLGJPI_CTOR_OFFSET UNITYSDK_OFFSET(0x166C9230)
+#define FIHEDFLGJPI_ABGHHBNCNLL_OFFSET UNITYSDK_OFFSET(0x171FA800)
+#define FIHEDFLGJPI_CCTOR_OFFSET UNITYSDK_OFFSET(0x171FA9A0)
+#define FIHEDFLGJPI_CTOR_OFFSET UNITYSDK_OFFSET(0x171FA7F0)
 
-inline static constexpr unsigned int FIHEDFLGJPI_TypeDefinitionIndex = 66465;
+inline static constexpr unsigned int FIHEDFLGJPI_TypeDefinitionIndex = 67655;
 
 	class FIHEDFLGJPI : public ::System::Object
 	{
 	public:
 		static ::FIHEDFLGJPI** StaticGet_FMJPMFEDIJL()
 		{
-			return (::FIHEDFLGJPI**)UnitySDK::FromName("", "FIHEDFLGJPI")->GetStaticField(0x5E1A0);
+			return (::FIHEDFLGJPI**)UnitySDK::FromName("", "FIHEDFLGJPI")->GetStaticField(0x34320);
 		}
 
 		::System::Void _ctor()

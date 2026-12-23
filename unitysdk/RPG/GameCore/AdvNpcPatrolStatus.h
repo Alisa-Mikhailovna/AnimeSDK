@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvNpcPatrolStatus_TypeDefinitionIndex = 53539;
+	inline static constexpr unsigned int AdvNpcPatrolStatus_TypeDefinitionIndex = 54652;
 
 	enum class AdvNpcPatrolStatus : ::System::Int32
 	{

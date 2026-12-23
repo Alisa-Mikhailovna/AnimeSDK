@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 class BJLOENPDAHE;
 
-inline static constexpr unsigned int NIDHNFECCKL_TypeDefinitionIndex = 63513;
+inline static constexpr unsigned int NIDHNFECCKL_TypeDefinitionIndex = 64691;
 
 	struct alignas(8) NIDHNFECCKL
 	{

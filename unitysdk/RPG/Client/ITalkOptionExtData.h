@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ITalkOptionExtData_TypeDefinitionIndex = 69985;
+	inline static constexpr unsigned int ITalkOptionExtData_TypeDefinitionIndex = 71187;
 
 	class ITalkOptionExtData
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EffectPluginManagerMode_TypeDefinitionIndex = 72382;
+	inline static constexpr unsigned int EffectPluginManagerMode_TypeDefinitionIndex = 73597;
 
 	enum class EffectPluginManagerMode : ::System::Int32
 	{

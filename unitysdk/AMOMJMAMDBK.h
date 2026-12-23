@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::Client::ActivityIdleLive { class IdleLiveAvatarConfig; }
 
-#define AMOMJMAMDBK_BHDNJEDHGMK_OFFSET UNITYSDK_OFFSET(0x166F5640)
-#define AMOMJMAMDBK_CTOR_OFFSET UNITYSDK_OFFSET(0x166F4890)
-#define AMOMJMAMDBK_LFIMGEAEBID_OFFSET UNITYSDK_OFFSET(0x166F4930)
-#define AMOMJMAMDBK__CHECKNEEDREBUILD_OFFSET UNITYSDK_OFFSET(0x166F5690)
-#define AMOMJMAMDBK__REBUILD_OFFSET UNITYSDK_OFFSET(0x166F4980)
+#define AMOMJMAMDBK_BHDNJEDHGMK_OFFSET UNITYSDK_OFFSET(0x170A8670)
+#define AMOMJMAMDBK_CTOR_OFFSET UNITYSDK_OFFSET(0x170A78C0)
+#define AMOMJMAMDBK_LFIMGEAEBID_OFFSET UNITYSDK_OFFSET(0x170A7960)
+#define AMOMJMAMDBK__CHECKNEEDREBUILD_OFFSET UNITYSDK_OFFSET(0x170A86C0)
+#define AMOMJMAMDBK__REBUILD_OFFSET UNITYSDK_OFFSET(0x170A79B0)
 
-inline static constexpr unsigned int AMOMJMAMDBK_TypeDefinitionIndex = 77446;
+inline static constexpr unsigned int AMOMJMAMDBK_TypeDefinitionIndex = 78690;
 
 	class AMOMJMAMDBK
 	{
 	public:
 		::RPG::Client::ActivityIdleLive::IdleLiveAvatarConfig* IGHAHBNLIJA; // 0x20
-		::System::Int32 IACHHFMCKMC; // 0x28
-		::System::Int32 CLPLIBODOGC; // 0x2C
+		::System::Int32 CLPLIBODOGC; // 0x28
+		::System::Int32 IACHHFMCKMC; // 0x2C
 		::System::Void _ctor(::RPG::Client::ActivityIdleLive::IdleLiveAvatarConfig* a1, ::System::Int32 a2, ::System::Int32 a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ActivityIdleLive::IdleLiveAvatarConfig*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + AMOMJMAMDBK_CTOR_OFFSET))(this, a1, a2, a3);

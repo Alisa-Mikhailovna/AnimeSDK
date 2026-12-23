@@ -4,18 +4,18 @@
 class LCOKLOGEKEL;
 namespace System { class Object; }
 
-#define LCOKLOGEKEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC2E450)
-#define LCOKLOGEKEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC2E490)
-#define LCOKLOGEKEL___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FC2E4A0)
+#define LCOKLOGEKEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B0CC10)
+#define LCOKLOGEKEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B0CC50)
+#define LCOKLOGEKEL___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x20B0CC60)
 
-inline static constexpr unsigned int LCOKLOGEKEL___c_TypeDefinitionIndex = 34748;
+inline static constexpr unsigned int LCOKLOGEKEL___c_TypeDefinitionIndex = 35506;
 
 	class LCOKLOGEKEL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x291C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFBF0);
 		}
 
 		static ::System::Void _cctor()

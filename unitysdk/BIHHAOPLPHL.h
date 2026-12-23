@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BIHHAOPLPHL_CEPDAOEBPJD_OFFSET UNITYSDK_OFFSET(0xBE3B800)
+#define BIHHAOPLPHL_CEPDAOEBPJD_OFFSET UNITYSDK_OFFSET(0xC5528A0)
 
-inline static constexpr unsigned int BIHHAOPLPHL_TypeDefinitionIndex = 64956;
+inline static constexpr unsigned int BIHHAOPLPHL_TypeDefinitionIndex = 66140;
 
 	class BIHHAOPLPHL : public ::System::Object
 	{

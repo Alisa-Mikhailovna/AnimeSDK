@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueWorkbenchFuncType_TypeDefinitionIndex = 10620;
+	inline static constexpr unsigned int RogueWorkbenchFuncType_TypeDefinitionIndex = 10911;
 
 	enum class RogueWorkbenchFuncType : ::System::Int32
 	{

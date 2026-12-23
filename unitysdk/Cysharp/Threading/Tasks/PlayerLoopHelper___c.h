@@ -6,37 +6,37 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203D42C0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203D42F0)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C__INSERTUNITASKSYNCHRONIZATIONCONTEXT_B__21_0_OFFSET UNITYSDK_OFFSET(0x203D4300)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C__INSERTUNITASKSYNCHRONIZATIONCONTEXT_B__21_1_OFFSET UNITYSDK_OFFSET(0x203D4340)
-#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C__INSERTUNITASKSYNCHRONIZATIONCONTEXT_B__21_2_OFFSET UNITYSDK_OFFSET(0x203D4400)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212CD520)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212CD550)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C__INSERTUNITASKSYNCHRONIZATIONCONTEXT_B__21_0_OFFSET UNITYSDK_OFFSET(0x212CD560)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C__INSERTUNITASKSYNCHRONIZATIONCONTEXT_B__21_1_OFFSET UNITYSDK_OFFSET(0x212CD5A0)
+#define CYSHARP_THREADING_TASKS_PLAYERLOOPHELPER___C__INSERTUNITASKSYNCHRONIZATIONCONTEXT_B__21_2_OFFSET UNITYSDK_OFFSET(0x212CD660)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int PlayerLoopHelper___c_TypeDefinitionIndex = 39138;
+	inline static constexpr unsigned int PlayerLoopHelper___c_TypeDefinitionIndex = 39797;
 
 	class PlayerLoopHelper___c : public ::System::Object
 	{
 	public:
-		static ::System::Predicate_1<::UnityEngine::LowLevel::PlayerLoopSystem>** StaticGet___9__21_1()
+		static ::System::Predicate_1<::UnityEngine::LowLevel::PlayerLoopSystem>** StaticGet___9__21_2()
 		{
-			return (::System::Predicate_1<::UnityEngine::LowLevel::PlayerLoopSystem>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x37460);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x37468);
+			return (::System::Predicate_1<::UnityEngine::LowLevel::PlayerLoopSystem>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xD8E0);
 		}
 
 		static ::System::Func_2<::UnityEngine::LowLevel::PlayerLoopSystem, ::System::Boolean>** StaticGet___9__21_0()
 		{
-			return (::System::Func_2<::UnityEngine::LowLevel::PlayerLoopSystem, ::System::Boolean>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x37470);
+			return (::System::Func_2<::UnityEngine::LowLevel::PlayerLoopSystem, ::System::Boolean>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xD8E8);
 		}
 
-		static ::System::Predicate_1<::UnityEngine::LowLevel::PlayerLoopSystem>** StaticGet___9__21_2()
+		static ::System::Predicate_1<::UnityEngine::LowLevel::PlayerLoopSystem>** StaticGet___9__21_1()
 		{
-			return (::System::Predicate_1<::UnityEngine::LowLevel::PlayerLoopSystem>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x37478);
+			return (::System::Predicate_1<::UnityEngine::LowLevel::PlayerLoopSystem>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xD8F0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xD8F8);
 		}
 
 		static ::System::Void _cctor()

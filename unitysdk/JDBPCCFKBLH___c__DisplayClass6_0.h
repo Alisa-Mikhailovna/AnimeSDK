@@ -7,16 +7,16 @@ class JDBPCCFKBLH;
 namespace RPG::Client::Promises { class IPromise; }
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 
-#define JDBPCCFKBLH___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB903C50)
-#define JDBPCCFKBLH___C__DISPLAYCLASS6_0___REQUESTRANKBOARD_B__0_OFFSET UNITYSDK_OFFSET(0xB904870)
+#define JDBPCCFKBLH___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE3920)
+#define JDBPCCFKBLH___C__DISPLAYCLASS6_0___REQUESTRANKBOARD_B__0_OFFSET UNITYSDK_OFFSET(0xBFE4540)
 
-inline static constexpr unsigned int JDBPCCFKBLH___c__DisplayClass6_0_TypeDefinitionIndex = 84873;
+inline static constexpr unsigned int JDBPCCFKBLH___c__DisplayClass6_0_TypeDefinitionIndex = 87545;
 
 	class JDBPCCFKBLH___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::Promises::Promise_1<::BJIKNDKJDLG*>* promise; // 0x10
-		::RPG::Client::Promises::IPromise* friendListReady; // 0x18
+		::RPG::Client::Promises::IPromise* friendListReady; // 0x10
+		::RPG::Client::Promises::Promise_1<::BJIKNDKJDLG*>* promise; // 0x18
 		::JDBPCCFKBLH* __4__this; // 0x20
 		::System::UInt32 challengeID; // 0x28
 		::System::Void _ctor()

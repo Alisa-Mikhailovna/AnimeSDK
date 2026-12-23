@@ -4,18 +4,18 @@
 class ABPLALCHNFA;
 namespace System { class Object; }
 
-#define ABPLALCHNFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFD78E0)
-#define ABPLALCHNFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFD7920)
-#define ABPLALCHNFA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1EFD7930)
+#define ABPLALCHNFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE801D0)
+#define ABPLALCHNFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE80210)
+#define ABPLALCHNFA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FE80220)
 
-inline static constexpr unsigned int ABPLALCHNFA___c_TypeDefinitionIndex = 30110;
+inline static constexpr unsigned int ABPLALCHNFA___c_TypeDefinitionIndex = 30870;
 
 	class ABPLALCHNFA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35480);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22240);
 		}
 
 		static ::System::Void _cctor()

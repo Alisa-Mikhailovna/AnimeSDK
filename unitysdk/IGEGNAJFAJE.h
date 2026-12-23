@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class FGAAFLAALBF;
 
-#define IGEGNAJFAJE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x173BACA0)
-#define IGEGNAJFAJE_CTOR_OFFSET UNITYSDK_OFFSET(0x173BAD90)
+#define IGEGNAJFAJE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBD6B500)
+#define IGEGNAJFAJE_CTOR_OFFSET UNITYSDK_OFFSET(0xBD6B5F0)
 
-inline static constexpr unsigned int IGEGNAJFAJE_TypeDefinitionIndex = 65305;
+inline static constexpr unsigned int IGEGNAJFAJE_TypeDefinitionIndex = 66489;
 
 	class IGEGNAJFAJE : public ::System::Object
 	{

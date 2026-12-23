@@ -6,18 +6,18 @@ namespace RPG::Client { class CurveUndirectedEdge; }
 namespace RPG::Client { class CurveUndirectedEdgeConnection; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_CURVEUNDIRECTEDEDGE___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD5518F0)
-#define RPG_CLIENT_CURVEUNDIRECTEDEDGE___C__DISPLAYCLASS25_0__SETCONNECTION_B__0_OFFSET UNITYSDK_OFFSET(0xD552450)
+#define RPG_CLIENT_CURVEUNDIRECTEDEDGE___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE93120)
+#define RPG_CLIENT_CURVEUNDIRECTEDEDGE___C__DISPLAYCLASS25_0__SETCONNECTION_B__0_OFFSET UNITYSDK_OFFSET(0xDE93C80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CurveUndirectedEdge___c__DisplayClass25_0_TypeDefinitionIndex = 70519;
+	inline static constexpr unsigned int CurveUndirectedEdge___c__DisplayClass25_0_TypeDefinitionIndex = 71721;
 
 	class CurveUndirectedEdge___c__DisplayClass25_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::CurveUndirectedEdge* __4__this; // 0x10
-		::System::Func_2<::RPG::Client::CurveUndirectedEdgeConnection*, ::System::Boolean>* __9__0; // 0x18
+		::System::Func_2<::RPG::Client::CurveUndirectedEdgeConnection*, ::System::Boolean>* __9__0; // 0x10
+		::RPG::Client::CurveUndirectedEdge* __4__this; // 0x18
 		::RPG::Client::ECurveEdgePoint point; // 0x20
 		::System::Void _ctor()
 		{

@@ -4,12 +4,12 @@
 class NMGLDNNFHFB;
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1295_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE467010)
-#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1295_0___REQUESTSERVERDISPATCH_B__0_OFFSET UNITYSDK_OFFSET(0xE467020)
+#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1295_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE1D4F0)
+#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1295_0___REQUESTSERVERDISPATCH_B__0_OFFSET UNITYSDK_OFFSET(0xEE1D500)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NetworkManager___c__DisplayClass1295_0_TypeDefinitionIndex = 71328;
+	inline static constexpr unsigned int NetworkManager___c__DisplayClass1295_0_TypeDefinitionIndex = 72534;
 
 	class NetworkManager___c__DisplayClass1295_0 : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 class MNCGPPIGLID;
 namespace RPG::Client::LittleGame::ChenLingFes { class ChenLingFesItemView; }
 
-#define MNCGPPIGLID___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A4EE0)
-#define MNCGPPIGLID___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xC2A50F0)
+#define MNCGPPIGLID___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCA3A6E0)
+#define MNCGPPIGLID___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xCA3A8F0)
 
-inline static constexpr unsigned int MNCGPPIGLID___c__DisplayClass1_0_TypeDefinitionIndex = 53768;
+inline static constexpr unsigned int MNCGPPIGLID___c__DisplayClass1_0_TypeDefinitionIndex = 54896;
 
 	class MNCGPPIGLID___c__DisplayClass1_0 : public ::System::Object
 	{

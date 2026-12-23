@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define TMPRO_TMP_TEXT_CHARACTERSUBSTITUTION_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
+#define TMPRO_TMP_TEXT_CHARACTERSUBSTITUTION_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_Text_CharacterSubstitution_TypeDefinitionIndex = 45731;
+	inline static constexpr unsigned int TMP_Text_CharacterSubstitution_TypeDefinitionIndex = 46559;
 
 	struct alignas(4) TMP_Text_CharacterSubstitution
 	{

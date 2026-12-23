@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByComparePhoneMessageItem; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ODAPDPAFMEA_CTOR_OFFSET UNITYSDK_OFFSET(0xC67DF60)
-#define ODAPDPAFMEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC67DF90)
+#define ODAPDPAFMEA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE99240)
+#define ODAPDPAFMEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE99270)
 
-inline static constexpr unsigned int ODAPDPAFMEA_TypeDefinitionIndex = 53690;
+inline static constexpr unsigned int ODAPDPAFMEA_TypeDefinitionIndex = 54818;
 
 	class ODAPDPAFMEA
 	{

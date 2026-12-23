@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class NetworkResponseModel; }
 namespace MiHoYo::SDK::PC::OS::CXHandheld { class LoginManagerCXHandheld; }
 
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_LOGINMANAGERCXHANDHELD___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D088910)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_LOGINMANAGERCXHANDHELD___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEC9610)
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int LoginManagerCXHandheld___c__DisplayClass5_0_TypeDefinitionIndex = 8769;
+	inline static constexpr unsigned int LoginManagerCXHandheld___c__DisplayClass5_0_TypeDefinitionIndex = 8867;
 
 	class LoginManagerCXHandheld___c__DisplayClass5_0 : public ::System::Object
 	{

@@ -7,12 +7,12 @@ namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class SmoothMask; }
 
-#define UNITYENGINE_UI_AUIPROGRESSBAR_CTOR_OFFSET UNITYSDK_OFFSET(0xF502410)
-#define UNITYENGINE_UI_AUIPROGRESSBAR_RESET_OFFSET UNITYSDK_OFFSET(0xF5023F0)
+#define UNITYENGINE_UI_AUIPROGRESSBAR_CTOR_OFFSET UNITYSDK_OFFSET(0xFED9DE0)
+#define UNITYENGINE_UI_AUIPROGRESSBAR_RESET_OFFSET UNITYSDK_OFFSET(0xFED9DC0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int AUiProgressBar_TypeDefinitionIndex = 48759;
+	inline static constexpr unsigned int AUiProgressBar_TypeDefinitionIndex = 49608;
 
 	class AUiProgressBar : public ::UnityEngine::EventSystems::UIBehaviour
 	{

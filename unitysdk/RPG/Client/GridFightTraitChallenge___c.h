@@ -5,43 +5,43 @@ namespace RPG::Client { class QuestData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCCA830)
-#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCCA870)
-#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C__GET_QUESTS_B__30_0_OFFSET UNITYSDK_OFFSET(0xDCCA880)
-#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C__GET_QUESTS_B__30_1_OFFSET UNITYSDK_OFFSET(0xDCCA8F0)
-#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C__GET_STANDARDQUESTS_B__32_0_OFFSET UNITYSDK_OFFSET(0xDCCA900)
-#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C__GET_STANDARDQUESTS_B__32_1_OFFSET UNITYSDK_OFFSET(0xDCCA970)
+#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE66B380)
+#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE66B3C0)
+#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C__GET_QUESTS_B__30_0_OFFSET UNITYSDK_OFFSET(0xE66B3D0)
+#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C__GET_QUESTS_B__30_1_OFFSET UNITYSDK_OFFSET(0xE66B440)
+#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C__GET_STANDARDQUESTS_B__32_0_OFFSET UNITYSDK_OFFSET(0xE66B450)
+#define RPG_CLIENT_GRIDFIGHTTRAITCHALLENGE___C__GET_STANDARDQUESTS_B__32_1_OFFSET UNITYSDK_OFFSET(0xE66B4C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitChallenge___c_TypeDefinitionIndex = 67328;
+	inline static constexpr unsigned int GridFightTraitChallenge___c_TypeDefinitionIndex = 68520;
 
 	class GridFightTraitChallenge___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>** StaticGet___9__30_1()
-		{
-			return (::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12A30);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12A38);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21990);
 		}
 
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::QuestData*>** StaticGet___9__32_0()
+		static ::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>** StaticGet___9__30_1()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::QuestData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12A40);
+			return (::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21998);
 		}
 
 		static ::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>** StaticGet___9__32_1()
 		{
-			return (::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12A48);
+			return (::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x219A0);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::RPG::Client::QuestData*>** StaticGet___9__30_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::QuestData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12A50);
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::QuestData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x219A8);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::QuestData*>** StaticGet___9__32_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::QuestData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x219B0);
 		}
 
 		static ::System::Void _cctor()

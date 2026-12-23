@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetResilience; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define APBEALFDNLA_CTOR_OFFSET UNITYSDK_OFFSET(0x169F3330)
-#define APBEALFDNLA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169F3360)
+#define APBEALFDNLA_CTOR_OFFSET UNITYSDK_OFFSET(0x173B4480)
+#define APBEALFDNLA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173B44B0)
 
-inline static constexpr unsigned int APBEALFDNLA_TypeDefinitionIndex = 57100;
+inline static constexpr unsigned int APBEALFDNLA_TypeDefinitionIndex = 58231;
 
 	class APBEALFDNLA
 	{

@@ -4,12 +4,12 @@
 namespace RPG::Client { class ChallengeGroupData; }
 namespace RPG::GameCore { class DynamicValue; }
 
-#define RPG_CLIENT_CHALLENGEWARNINGHINTHELPER___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD326E70)
-#define RPG_CLIENT_CHALLENGEWARNINGHINTHELPER___C__DISPLAYCLASS6_0___TRYGET5WEEKDURATION_B__0_OFFSET UNITYSDK_OFFSET(0xD327090)
+#define RPG_CLIENT_CHALLENGEWARNINGHINTHELPER___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC5E5F0)
+#define RPG_CLIENT_CHALLENGEWARNINGHINTHELPER___C__DISPLAYCLASS6_0___TRYGET5WEEKDURATION_B__0_OFFSET UNITYSDK_OFFSET(0xDC5E810)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChallengeWarningHintHelper___c__DisplayClass6_0_TypeDefinitionIndex = 64559;
+	inline static constexpr unsigned int ChallengeWarningHintHelper___c__DisplayClass6_0_TypeDefinitionIndex = 65741;
 
 	class ChallengeWarningHintHelper___c__DisplayClass6_0 : public ::System::Object
 	{

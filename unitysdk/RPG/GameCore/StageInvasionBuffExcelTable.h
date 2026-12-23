@@ -10,49 +10,49 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED21320)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_GETDATA_OFFSET UNITYSDK_OFFSET(0x1ED211D0)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1ED210A0)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_GET_DATADICT_OFFSET UNITYSDK_OFFSET(0x1ED20FC0)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_ISDATAEMPTY_OFFSET UNITYSDK_OFFSET(0x1ED21040)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_ISDATALOADED_OFFSET UNITYSDK_OFFSET(0x1ED20670)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_LOADDATA_OFFSET UNITYSDK_OFFSET(0x1ED206B0)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_UNLOADDATA_OFFSET UNITYSDK_OFFSET(0x1ED208E0)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE__ADDITEMFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED20AB0)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE__ADDITEM_OFFSET UNITYSDK_OFFSET(0x1ED20CA0)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE__LOADDATAINCREMENTIAL_OFFSET UNITYSDK_OFFSET(0x1ED20A10)
-#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE__LOADDATA_OFFSET UNITYSDK_OFFSET(0x1ED20970)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC69110)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_GETDATA_OFFSET UNITYSDK_OFFSET(0x1FC68FC0)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1FC68E90)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_GET_DATADICT_OFFSET UNITYSDK_OFFSET(0x1FC68DB0)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_ISDATAEMPTY_OFFSET UNITYSDK_OFFSET(0x1FC68E30)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_ISDATALOADED_OFFSET UNITYSDK_OFFSET(0x1FC68460)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_LOADDATA_OFFSET UNITYSDK_OFFSET(0x1FC684A0)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE_UNLOADDATA_OFFSET UNITYSDK_OFFSET(0x1FC686D0)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE__ADDITEMFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC688A0)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE__ADDITEM_OFFSET UNITYSDK_OFFSET(0x1FC68A90)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE__LOADDATAINCREMENTIAL_OFFSET UNITYSDK_OFFSET(0x1FC68800)
+#define RPG_GAMECORE_STAGEINVASIONBUFFEXCELTABLE__LOADDATA_OFFSET UNITYSDK_OFFSET(0x1FC68760)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageInvasionBuffExcelTable_TypeDefinitionIndex = 15320;
+	inline static constexpr unsigned int StageInvasionBuffExcelTable_TypeDefinitionIndex = 15690;
 
 	class StageInvasionBuffExcelTable : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::StageInvasionBuffRow*>** StaticGet_dataDict_()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::StageInvasionBuffRow*>**)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0x1C460);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet__AddItemFromBinary_ActionInst()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0x1C468);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::StageInvasionBuffRow*>**)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0xBA80);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_s_PathList()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0x1C470);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0xBA88);
 		}
 
-		static ::System::Boolean* StaticGet_isDataLoaded()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet__AddItemFromBinary_ActionInst()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0x5C70);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0xBA90);
 		}
 
 		static ::System::Byte* StaticGet_HashIndex()
 		{
-			return (::System::Byte*)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0x5C71);
+			return (::System::Byte*)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0x4930);
+		}
+
+		static ::System::Boolean* StaticGet_isDataLoaded()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.GameCore", "StageInvasionBuffExcelTable")->GetStaticField(0x4931);
 		}
 
 		static ::System::Void _cctor()

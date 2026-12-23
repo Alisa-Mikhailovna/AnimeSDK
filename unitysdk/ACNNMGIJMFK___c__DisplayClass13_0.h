@@ -5,10 +5,10 @@ class ACNNMGIJMFK;
 class CLDOIEGCNLD;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define ACNNMGIJMFK___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB78FA20)
-#define ACNNMGIJMFK___C__DISPLAYCLASS13_0___CHECKHAVEEQUIPMENTCONFLICT_B__0_OFFSET UNITYSDK_OFFSET(0xB790420)
+#define ACNNMGIJMFK___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBADB420)
+#define ACNNMGIJMFK___C__DISPLAYCLASS13_0___CHECKHAVEEQUIPMENTCONFLICT_B__0_OFFSET UNITYSDK_OFFSET(0xBADBE20)
 
-inline static constexpr unsigned int ACNNMGIJMFK___c__DisplayClass13_0_TypeDefinitionIndex = 84292;
+inline static constexpr unsigned int ACNNMGIJMFK___c__DisplayClass13_0_TypeDefinitionIndex = 86964;
 
 	class ACNNMGIJMFK___c__DisplayClass13_0 : public ::System::Object
 	{

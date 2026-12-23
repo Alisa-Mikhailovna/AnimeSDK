@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GlobalScheduleDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GLOBALSCHEDULEDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E929350)
-#define RPG_GAMECORE_GLOBALSCHEDULEDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E929170)
+#define RPG_GAMECORE_GLOBALSCHEDULEDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B9AE0)
+#define RPG_GAMECORE_GLOBALSCHEDULEDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7B9900)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GlobalScheduleDataRow_TypeDefinitionIndex = 15244;
+	inline static constexpr unsigned int GlobalScheduleDataRow_TypeDefinitionIndex = 15612;
 
 	class GlobalScheduleDataRow : public ::System::Object
 	{
 	public:
-		::System::String* BeginTime; // 0x10
+		::System::String* EndTime; // 0x10
 		::System::String* GlobalBeginTime; // 0x18
-		::System::String* EndTime; // 0x20
+		::System::String* BeginTime; // 0x20
 		::System::String* GlobalEndTime; // 0x28
 		::System::UInt32 ID; // 0x30
 		::System::Void _ctor()

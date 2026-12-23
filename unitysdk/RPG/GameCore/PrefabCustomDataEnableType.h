@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PrefabCustomDataEnableType_TypeDefinitionIndex = 24888;
+	inline static constexpr unsigned int PrefabCustomDataEnableType_TypeDefinitionIndex = 25540;
 
 	enum class PrefabCustomDataEnableType : ::System::Int32
 	{

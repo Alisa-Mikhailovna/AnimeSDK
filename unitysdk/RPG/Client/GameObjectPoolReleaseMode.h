@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GameObjectPoolReleaseMode_TypeDefinitionIndex = 60669;
+	inline static constexpr unsigned int GameObjectPoolReleaseMode_TypeDefinitionIndex = 61806;
 
 	enum class GameObjectPoolReleaseMode : ::System::Int32
 	{

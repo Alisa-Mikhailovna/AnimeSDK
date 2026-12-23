@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CCHBEOBCCCP_CTOR_OFFSET UNITYSDK_OFFSET(0xCE2E7E0)
+#define CCHBEOBCCCP_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E8B40)
 
-inline static constexpr unsigned int CCHBEOBCCCP_TypeDefinitionIndex = 49987;
+inline static constexpr unsigned int CCHBEOBCCCP_TypeDefinitionIndex = 50849;
 
 	class CCHBEOBCCCP : public ::System::Object
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MissionResConfig; }
 namespace RPG::GameCore { class MissionResConfigList; }
 
-#define RPG_GAMECORE_MISSIONRESCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA2230)
-#define RPG_GAMECORE_MISSIONRESCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA2100)
+#define RPG_GAMECORE_MISSIONRESCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F94C760)
+#define RPG_GAMECORE_MISSIONRESCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F94C630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionResConfigList_TypeDefinitionIndex = 19215;
+	inline static constexpr unsigned int MissionResConfigList_TypeDefinitionIndex = 19836;
 
 	class MissionResConfigList : public ::RPG::GameCore::JsonConfig
 	{

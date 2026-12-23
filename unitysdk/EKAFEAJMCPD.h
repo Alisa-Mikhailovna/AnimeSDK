@@ -6,15 +6,15 @@ class LPHINGPIEAJ;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EKAFEAJMCPD_CTOR_OFFSET UNITYSDK_OFFSET(0x16442570)
+#define EKAFEAJMCPD_CTOR_OFFSET UNITYSDK_OFFSET(0x16F01C90)
 
-inline static constexpr unsigned int EKAFEAJMCPD_TypeDefinitionIndex = 79870;
+inline static constexpr unsigned int EKAFEAJMCPD_TypeDefinitionIndex = 81451;
 
 	class EKAFEAJMCPD : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::GDCBKFDNOCL*>* JJJNPLOLJGE; // 0x10
-		::LPHINGPIEAJ* PBNIBHNFEPD; // 0x18
+		::LPHINGPIEAJ* PBNIBHNFEPD; // 0x10
+		::System::Collections::Generic::List_1<::GDCBKFDNOCL*>* JJJNPLOLJGE; // 0x18
 		::System::String* NHDGBMMIDII; // 0x20
 		::System::UInt32 KCJKOICLIOM; // 0x28
 		::System::Void _ctor()

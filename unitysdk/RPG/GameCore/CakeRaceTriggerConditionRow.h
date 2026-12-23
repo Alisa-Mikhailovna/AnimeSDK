@@ -6,19 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceTriggerConditionRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAKERACETRIGGERCONDITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E765910)
-#define RPG_GAMECORE_CAKERACETRIGGERCONDITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E765780)
+#define RPG_GAMECORE_CAKERACETRIGGERCONDITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F614570)
+#define RPG_GAMECORE_CAKERACETRIGGERCONDITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6143E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceTriggerConditionRow_TypeDefinitionIndex = 11036;
+	inline static constexpr unsigned int CakeRaceTriggerConditionRow_TypeDefinitionIndex = 11368;
 
 	class CakeRaceTriggerConditionRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::String*>* ParamList; // 0x10
-		::RPG::GameCore::CakeRaceTriggerConditionType ConditionType; // 0x18
-		::System::UInt32 ConditionID; // 0x1C
+		::System::UInt32 ConditionID; // 0x18
+		::RPG::GameCore::CakeRaceTriggerConditionType ConditionType; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CAKERACETRIGGERCONDITIONROW_CTOR_OFFSET))(this);

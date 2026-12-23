@@ -4,18 +4,18 @@
 class HDDBFAIFCGK;
 namespace System { class Object; }
 
-#define HDDBFAIFCGK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8402E0)
-#define HDDBFAIFCGK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F840310)
-#define HDDBFAIFCGK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F840320)
+#define HDDBFAIFCGK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20713DE0)
+#define HDDBFAIFCGK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20713E10)
+#define HDDBFAIFCGK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20713E20)
 
-inline static constexpr unsigned int HDDBFAIFCGK___c_TypeDefinitionIndex = 31176;
+inline static constexpr unsigned int HDDBFAIFCGK___c_TypeDefinitionIndex = 31934;
 
 	class HDDBFAIFCGK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26890);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF6C0);
 		}
 
 		static ::System::Void _cctor()

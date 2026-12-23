@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByContainsRedStance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FIFNJCFFPGH_CTOR_OFFSET UNITYSDK_OFFSET(0x166C7020)
-#define FIFNJCFFPGH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x166C7050)
+#define FIFNJCFFPGH_CTOR_OFFSET UNITYSDK_OFFSET(0x171F85F0)
+#define FIFNJCFFPGH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x171F8620)
 
-inline static constexpr unsigned int FIFNJCFFPGH_TypeDefinitionIndex = 55760;
+inline static constexpr unsigned int FIFNJCFFPGH_TypeDefinitionIndex = 56889;
 
 	class FIFNJCFFPGH
 	{

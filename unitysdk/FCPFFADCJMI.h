@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByActivityElation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCPFFADCJMI_CTOR_OFFSET UNITYSDK_OFFSET(0x165E9430)
-#define FCPFFADCJMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165E9510)
+#define FCPFFADCJMI_CTOR_OFFSET UNITYSDK_OFFSET(0x17109400)
+#define FCPFFADCJMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171094E0)
 
-inline static constexpr unsigned int FCPFFADCJMI_TypeDefinitionIndex = 55975;
+inline static constexpr unsigned int FCPFFADCJMI_TypeDefinitionIndex = 57104;
 
 	class FCPFFADCJMI
 	{

@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OOKBHBEAACI_TypeDefinitionIndex = 26509;
+inline static constexpr unsigned int OOKBHBEAACI_TypeDefinitionIndex = 27167;
 
 	enum class OOKBHBEAACI : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		CKINJLGLFND = 10795,
-		MNMFEABKNIF = 10786,
-		LDDACJKPAOE = 10784,
-		AFJIPEKMNGN = 10788,
-		EOCCJAGNLKJ = 10789,
-		IJPAHGIGFKL = 10800,
-		MHAFNILDDLH = 10796,
-		NGHJDGJDNDN = 10793,
-		AOLDKHELBCF = 10787,
+		LDDACJKPAOE = 10798,
+		MNMFEABKNIF = 10796,
+		NGHJDGJDNDN = 10785,
+		IJPAHGIGFKL = 10792,
+		AOLDKHELBCF = 10797,
+		CKINJLGLFND = 10786,
+		AFJIPEKMNGN = 10799,
+		EOCCJAGNLKJ = 10795,
+		MHAFNILDDLH = 10794,
 	};

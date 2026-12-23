@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace AK::Wwise { class AuxBus; }
 
-#define AKSPATIALAUDIOEMITTER_CTOR_OFFSET UNITYSDK_OFFSET(0x208B7130)
+#define AKSPATIALAUDIOEMITTER_CTOR_OFFSET UNITYSDK_OFFSET(0x217ADDB0)
 
-inline static constexpr unsigned int AkSpatialAudioEmitter_TypeDefinitionIndex = 46027;
+inline static constexpr unsigned int AkSpatialAudioEmitter_TypeDefinitionIndex = 46855;
 
 	class AkSpatialAudioEmitter : public ::UnityEngine::MonoBehaviour
 	{

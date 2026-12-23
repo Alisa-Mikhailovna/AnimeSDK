@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateBuffRarityType_TypeDefinitionIndex = 11569;
+	inline static constexpr unsigned int FateBuffRarityType_TypeDefinitionIndex = 11932;
 
 	enum class FateBuffRarityType : ::System::Int32
 	{

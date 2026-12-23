@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AttachSkillTypeDisable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IEPCBCAHDJP_CTOR_OFFSET UNITYSDK_OFFSET(0x16E75E60)
-#define IEPCBCAHDJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E75E90)
+#define IEPCBCAHDJP_CTOR_OFFSET UNITYSDK_OFFSET(0x17A008B0)
+#define IEPCBCAHDJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A008E0)
 
-inline static constexpr unsigned int IEPCBCAHDJP_TypeDefinitionIndex = 56038;
+inline static constexpr unsigned int IEPCBCAHDJP_TypeDefinitionIndex = 57167;
 
 	class IEPCBCAHDJP
 	{

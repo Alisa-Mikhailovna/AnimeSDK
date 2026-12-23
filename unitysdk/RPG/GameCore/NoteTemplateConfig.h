@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NoteTemplateConfig; }
 
-#define RPG_GAMECORE_NOTETEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF3430)
-#define RPG_GAMECORE_NOTETEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF33F0)
+#define RPG_GAMECORE_NOTETEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99DA40)
+#define RPG_GAMECORE_NOTETEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99DA00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NoteTemplateConfig_TypeDefinitionIndex = 17140;
+	inline static constexpr unsigned int NoteTemplateConfig_TypeDefinitionIndex = 17755;
 
 	class NoteTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

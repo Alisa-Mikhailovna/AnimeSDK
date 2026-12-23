@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 class SWRTAsset;
 
-#define SWRT_SWRT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE2B5B0)
-#define SWRT_SWRT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1DE2B4B0)
-#define SWRT_SWRT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1DE2B310)
+#define SWRT_SWRT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC92F80)
+#define SWRT_SWRT_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1EC92E80)
+#define SWRT_SWRT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1EC92CE0)
 
 namespace SWRT
 {
-	inline static constexpr unsigned int SWRT_TypeDefinitionIndex = 38439;
+	inline static constexpr unsigned int SWRT_TypeDefinitionIndex = 39099;
 
 	class SWRT : public ::UnityEngine::MonoBehaviour
 	{

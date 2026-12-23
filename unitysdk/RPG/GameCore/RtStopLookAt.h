@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtStopLookAt; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_RTSTOPLOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC78690)
-#define RPG_GAMECORE_RTSTOPLOOKAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC786D0)
-#define RPG_GAMECORE_RTSTOPLOOKAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC78630)
+#define RPG_GAMECORE_RTSTOPLOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1F7D0)
+#define RPG_GAMECORE_RTSTOPLOOKAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB1F810)
+#define RPG_GAMECORE_RTSTOPLOOKAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1F770)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtStopLookAt_TypeDefinitionIndex = 24594;
+	inline static constexpr unsigned int RtStopLookAt_TypeDefinitionIndex = 25244;
 
 	class RtStopLookAt : public ::RPG::GameCore::TaskConfig
 	{

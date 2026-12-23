@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkipTriggerSoundSource_TypeDefinitionIndex = 24983;
+	inline static constexpr unsigned int SkipTriggerSoundSource_TypeDefinitionIndex = 25638;
 
 	enum class SkipTriggerSoundSource : ::System::Int32
 	{

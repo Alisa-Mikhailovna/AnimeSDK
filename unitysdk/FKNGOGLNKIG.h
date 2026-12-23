@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FKNGOGLNKIG_TypeDefinitionIndex = 34540;
+inline static constexpr unsigned int FKNGOGLNKIG_TypeDefinitionIndex = 35298;
 
 	enum class FKNGOGLNKIG : ::System::Int32
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class NCDOCGFHEEL;
 
-#define OINNJLHINFG_NCJLIOPPOJB_OFFSET UNITYSDK_OFFSET(0xC798C00)
+#define OINNJLHINFG_NCJLIOPPOJB_OFFSET UNITYSDK_OFFSET(0xCF8DF50)
 
-inline static constexpr unsigned int OINNJLHINFG_TypeDefinitionIndex = 63853;
+inline static constexpr unsigned int OINNJLHINFG_TypeDefinitionIndex = 65030;
 
 	class OINNJLHINFG : public ::System::Object
 	{

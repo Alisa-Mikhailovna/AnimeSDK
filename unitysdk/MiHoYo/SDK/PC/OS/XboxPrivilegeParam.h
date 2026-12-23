@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PC_OS_XBOXPRIVILEGEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C9570)
+#define MIHOYO_SDK_PC_OS_XBOXPRIVILEGEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF12410)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxPrivilegeParam_TypeDefinitionIndex = 8698;
+	inline static constexpr unsigned int XboxPrivilegeParam_TypeDefinitionIndex = 8777;
 
 	class XboxPrivilegeParam : public ::System::Object
 	{

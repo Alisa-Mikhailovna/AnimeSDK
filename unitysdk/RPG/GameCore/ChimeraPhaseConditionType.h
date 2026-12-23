@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraPhaseConditionType_TypeDefinitionIndex = 16044;
+	inline static constexpr unsigned int ChimeraPhaseConditionType_TypeDefinitionIndex = 16414;
 
 	enum class ChimeraPhaseConditionType : ::System::Int32
 	{

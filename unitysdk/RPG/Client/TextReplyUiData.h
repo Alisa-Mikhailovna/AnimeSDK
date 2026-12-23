@@ -3,20 +3,19 @@
 #include "unitysdk/RPG/Client/TextID.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_TEXTREPLYUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xECC7340)
-#define RPG_CLIENT_TEXTREPLYUIDATA_GET_MAINTEXT_OFFSET UNITYSDK_OFFSET(0xECC7320)
-#define RPG_CLIENT_TEXTREPLYUIDATA_GET_NEXTCONTENTID_OFFSET UNITYSDK_OFFSET(0xECC7330)
+#define RPG_CLIENT_TEXTREPLYUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF6BF3F0)
+#define RPG_CLIENT_TEXTREPLYUIDATA_GET_MAINTEXT_OFFSET UNITYSDK_OFFSET(0xF6BF3D0)
+#define RPG_CLIENT_TEXTREPLYUIDATA_GET_NEXTCONTENTID_OFFSET UNITYSDK_OFFSET(0xF6BF3E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TextReplyUiData_TypeDefinitionIndex = 62949;
+	inline static constexpr unsigned int TextReplyUiData_TypeDefinitionIndex = 64125;
 
 	class TextReplyUiData : public ::System::Object
 	{
 	public:
-		::System::UInt32 _NextContentId_k__BackingField; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID _MainText_k__BackingField; // 0x18
+		::RPG::Client::TextID _MainText_k__BackingField; // 0x10
+		::System::UInt32 _NextContentId_k__BackingField; // 0x20
 		::System::Void _ctor(::System::UInt32 a1, ::RPG::Client::TextID a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::RPG::Client::TextID))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTREPLYUIDATA_CTOR_OFFSET))(this, a1, a2);

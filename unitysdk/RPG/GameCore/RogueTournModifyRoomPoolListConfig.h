@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournModifyRoomPoolListConfig; }
 
-#define RPG_GAMECORE_ROGUETOURNMODIFYROOMPOOLLISTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC52AE0)
-#define RPG_GAMECORE_ROGUETOURNMODIFYROOMPOOLLISTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC52AA0)
+#define RPG_GAMECORE_ROGUETOURNMODIFYROOMPOOLLISTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF9C40)
+#define RPG_GAMECORE_ROGUETOURNMODIFYROOMPOOLLISTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAF9C00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournModifyRoomPoolListConfig_TypeDefinitionIndex = 18181;
+	inline static constexpr unsigned int RogueTournModifyRoomPoolListConfig_TypeDefinitionIndex = 18801;
 
 	class RogueTournModifyRoomPoolListConfig : public ::RPG::GameCore::JsonConfig
 	{

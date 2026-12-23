@@ -7,12 +7,12 @@ namespace RPG::GameCore { class SpecialVisionConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_SPECIALVISIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED131C0)
-#define RPG_GAMECORE_SPECIALVISIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED12E50)
+#define RPG_GAMECORE_SPECIALVISIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5ABC0)
+#define RPG_GAMECORE_SPECIALVISIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5A870)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpecialVisionConfig_TypeDefinitionIndex = 17757;
+	inline static constexpr unsigned int SpecialVisionConfig_TypeDefinitionIndex = 18377;
 
 	class SpecialVisionConfig : public ::RPG::GameCore::JsonConfig
 	{

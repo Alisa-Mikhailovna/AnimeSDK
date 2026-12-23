@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace StageBudgetTool
 {
-	inline static constexpr unsigned int VolumeToRoomConnnectivity_TypeDefinitionIndex = 48749;
+	inline static constexpr unsigned int VolumeToRoomConnnectivity_TypeDefinitionIndex = 49598;
 
 	struct alignas(8) VolumeToRoomConnnectivity
 	{

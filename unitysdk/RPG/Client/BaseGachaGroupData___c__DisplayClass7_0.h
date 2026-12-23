@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class BaseGachaPoolData; }
 
-#define RPG_CLIENT_BASEGACHAGROUPDATA___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD147250)
-#define RPG_CLIENT_BASEGACHAGROUPDATA___C__DISPLAYCLASS7_0__HASGACHAPOOL_B__0_OFFSET UNITYSDK_OFFSET(0xD147560)
+#define RPG_CLIENT_BASEGACHAGROUPDATA___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD9E7B20)
+#define RPG_CLIENT_BASEGACHAGROUPDATA___C__DISPLAYCLASS7_0__HASGACHAPOOL_B__0_OFFSET UNITYSDK_OFFSET(0xD9E7E30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BaseGachaGroupData___c__DisplayClass7_0_TypeDefinitionIndex = 65754;
+	inline static constexpr unsigned int BaseGachaGroupData___c__DisplayClass7_0_TypeDefinitionIndex = 66942;
 
 	class BaseGachaGroupData___c__DisplayClass7_0 : public ::System::Object
 	{

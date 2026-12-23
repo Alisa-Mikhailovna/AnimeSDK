@@ -3,10 +3,10 @@
 namespace RPG::Client { class ByCanPlanetFesSkillLevelUp; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DAFPDCJOFBE_CTOR_OFFSET UNITYSDK_OFFSET(0xE925AF0)
-#define DAFPDCJOFBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE925B20)
+#define DAFPDCJOFBE_CTOR_OFFSET UNITYSDK_OFFSET(0xF5ACDC0)
+#define DAFPDCJOFBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5ACDF0)
 
-inline static constexpr unsigned int DAFPDCJOFBE_TypeDefinitionIndex = 59204;
+inline static constexpr unsigned int DAFPDCJOFBE_TypeDefinitionIndex = 60336;
 
 	class DAFPDCJOFBE
 	{

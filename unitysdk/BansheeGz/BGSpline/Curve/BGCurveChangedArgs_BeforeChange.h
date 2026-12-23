@@ -4,13 +4,13 @@
 namespace BansheeGz::BGSpline::Curve { class BGCurveChangedArgs_BeforeChange; }
 namespace System { class String; }
 
-#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECHANGEDARGS_BEFORECHANGE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D69CE30)
-#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECHANGEDARGS_BEFORECHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D69CE10)
-#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECHANGEDARGS_BEFORECHANGE_GETINSTANCE_OFFSET UNITYSDK_OFFSET(0x1D68C000)
+#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECHANGEDARGS_BEFORECHANGE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4DFFD0)
+#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECHANGEDARGS_BEFORECHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4DFFB0)
+#define BANSHEEGZ_BGSPLINE_CURVE_BGCURVECHANGEDARGS_BEFORECHANGE_GETINSTANCE_OFFSET UNITYSDK_OFFSET(0x1E4CF210)
 
 namespace BansheeGz::BGSpline::Curve
 {
-	inline static constexpr unsigned int BGCurveChangedArgs_BeforeChange_TypeDefinitionIndex = 36936;
+	inline static constexpr unsigned int BGCurveChangedArgs_BeforeChange_TypeDefinitionIndex = 37596;
 
 	class BGCurveChangedArgs_BeforeChange : public ::System::EventArgs
 	{
@@ -18,7 +18,7 @@ namespace BansheeGz::BGSpline::Curve
 		::System::String* Operation; // 0x10
 		static ::BansheeGz::BGSpline::Curve::BGCurveChangedArgs_BeforeChange** StaticGet_BeforeChangeInstance()
 		{
-			return (::BansheeGz::BGSpline::Curve::BGCurveChangedArgs_BeforeChange**)UnitySDK::FromName("BansheeGz.BGSpline.Curve", "BeforeChange")->GetStaticField(0x662C0);
+			return (::BansheeGz::BGSpline::Curve::BGCurveChangedArgs_BeforeChange**)UnitySDK::FromName("BansheeGz.BGSpline.Curve", "BeforeChange")->GetStaticField(0x43510);
 		}
 
 		::System::Void _ctor()

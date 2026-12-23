@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class BCNKFBPILLH;
 
-#define BCNKFBPILLH___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x170AF270)
-#define BCNKFBPILLH___C__DISPLAYCLASS8_0__SETPROGRESSFILL_B__0_OFFSET UNITYSDK_OFFSET(0x170AF5C0)
+#define BCNKFBPILLH___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB19460)
+#define BCNKFBPILLH___C__DISPLAYCLASS8_0__SETPROGRESSFILL_B__0_OFFSET UNITYSDK_OFFSET(0xBB197C0)
 
-inline static constexpr unsigned int BCNKFBPILLH___c__DisplayClass8_0_TypeDefinitionIndex = 73613;
+inline static constexpr unsigned int BCNKFBPILLH___c__DisplayClass8_0_TypeDefinitionIndex = 74824;
 
 	class BCNKFBPILLH___c__DisplayClass8_0 : public ::System::Object
 	{

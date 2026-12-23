@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattleEnemyEnergyBarViewModel_TypeDefinitionIndex = 83638;
+	inline static constexpr unsigned int IFateRinBattleEnemyEnergyBarViewModel_TypeDefinitionIndex = 85565;
 
 	class IFateRinBattleEnemyEnergyBarViewModel
 	{

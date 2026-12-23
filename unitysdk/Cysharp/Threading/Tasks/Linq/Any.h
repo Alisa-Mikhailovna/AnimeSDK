@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Any_TypeDefinitionIndex = 46247;
+	inline static constexpr unsigned int Any_TypeDefinitionIndex = 47075;
 
 	class Any : public ::System::Object
 	{

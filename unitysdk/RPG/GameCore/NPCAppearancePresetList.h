@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class NPCAppearancePreset; }
 namespace RPG::GameCore { class NPCAppearancePresetList; }
 
-#define RPG_GAMECORE_NPCAPPEARANCEPRESETLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE9B90)
-#define RPG_GAMECORE_NPCAPPEARANCEPRESETLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAE9AD0)
+#define RPG_GAMECORE_NPCAPPEARANCEPRESETLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9940F0)
+#define RPG_GAMECORE_NPCAPPEARANCEPRESETLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F994030)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCAppearancePresetList_TypeDefinitionIndex = 17628;
+	inline static constexpr unsigned int NPCAppearancePresetList_TypeDefinitionIndex = 18248;
 
 	class NPCAppearancePresetList : public ::RPG::GameCore::JsonConfig
 	{

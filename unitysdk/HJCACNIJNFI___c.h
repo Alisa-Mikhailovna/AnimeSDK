@@ -5,23 +5,23 @@ class LAJCPEFEOPN;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define HJCACNIJNFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16C53320)
-#define HJCACNIJNFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16C53360)
-#define HJCACNIJNFI___C__TRYEMITPLUSPEDESTRIAN_B__6_0_OFFSET UNITYSDK_OFFSET(0x16C53370)
+#define HJCACNIJNFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x177CF1F0)
+#define HJCACNIJNFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x177CF230)
+#define HJCACNIJNFI___C__TRYEMITPLUSPEDESTRIAN_B__6_0_OFFSET UNITYSDK_OFFSET(0x177CF240)
 
-inline static constexpr unsigned int HJCACNIJNFI___c_TypeDefinitionIndex = 71272;
+inline static constexpr unsigned int HJCACNIJNFI___c_TypeDefinitionIndex = 72478;
 
 	class HJCACNIJNFI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF9F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78440);
 		}
 
 		static ::System::Action_1<::LAJCPEFEOPN*>** StaticGet___9__6_0()
 		{
-			return (::System::Action_1<::LAJCPEFEOPN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF9F8);
+			return (::System::Action_1<::LAJCPEFEOPN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78448);
 		}
 
 		static ::System::Void _cctor()

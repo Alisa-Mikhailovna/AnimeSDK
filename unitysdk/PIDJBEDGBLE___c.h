@@ -4,18 +4,18 @@
 class PIDJBEDGBLE;
 namespace System { class Object; }
 
-#define PIDJBEDGBLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F215780)
-#define PIDJBEDGBLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2157C0)
-#define PIDJBEDGBLE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F2157D0)
+#define PIDJBEDGBLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200DD9E0)
+#define PIDJBEDGBLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200DDA20)
+#define PIDJBEDGBLE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x200DDA30)
 
-inline static constexpr unsigned int PIDJBEDGBLE___c_TypeDefinitionIndex = 27367;
+inline static constexpr unsigned int PIDJBEDGBLE___c_TypeDefinitionIndex = 28085;
 
 	class PIDJBEDGBLE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37D40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D930);
 		}
 
 		static ::System::Void _cctor()

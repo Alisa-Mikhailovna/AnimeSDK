@@ -13,7 +13,7 @@ namespace System { class Object; }
 
 namespace Codable
 {
-	inline static constexpr unsigned int JSONNode_KeyEnumerator_TypeDefinitionIndex = 47100;
+	inline static constexpr unsigned int JSONNode_KeyEnumerator_TypeDefinitionIndex = 47929;
 
 	struct alignas(4) JSONNode_KeyEnumerator
 	{

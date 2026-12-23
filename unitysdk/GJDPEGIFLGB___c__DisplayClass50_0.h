@@ -4,16 +4,16 @@
 class GJDPEGIFLGB;
 namespace RPG::GameCore { class AdventureCharacterController; }
 
-#define GJDPEGIFLGB___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1699D060)
-#define GJDPEGIFLGB___C__DISPLAYCLASS50_0___GETORCREATEENTITY_B__0_OFFSET UNITYSDK_OFFSET(0x1699D230)
+#define GJDPEGIFLGB___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0x174F6BB0)
+#define GJDPEGIFLGB___C__DISPLAYCLASS50_0___GETORCREATEENTITY_B__0_OFFSET UNITYSDK_OFFSET(0x174F6D80)
 
-inline static constexpr unsigned int GJDPEGIFLGB___c__DisplayClass50_0_TypeDefinitionIndex = 77867;
+inline static constexpr unsigned int GJDPEGIFLGB___c__DisplayClass50_0_TypeDefinitionIndex = 79111;
 
 	class GJDPEGIFLGB___c__DisplayClass50_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::AdventureCharacterController* characterCtrl; // 0x10
-		::GJDPEGIFLGB* __4__this; // 0x18
+		::GJDPEGIFLGB* __4__this; // 0x10
+		::RPG::GameCore::AdventureCharacterController* characterCtrl; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GJDPEGIFLGB___C__DISPLAYCLASS50_0_CTOR_OFFSET))(this);

@@ -5,23 +5,23 @@ class NAOKFLDEDBJ;
 namespace RPG::GameCore { class TraceWithDetectProjectileData; }
 namespace UnityEngine { class Collider; }
 
-#define ECPIKMPOLFL_CTOR_OFFSET UNITYSDK_OFFSET(0x140C9840)
-#define ECPIKMPOLFL_GOLCDGNLEKL_OFFSET UNITYSDK_OFFSET(0x140C9E70)
-#define ECPIKMPOLFL_KFLNENIGDIN_OFFSET UNITYSDK_OFFSET(0x140C9BC0)
-#define ECPIKMPOLFL_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0x140C98A0)
-#define ECPIKMPOLFL_PGKPGNJJMMB_OFFSET UNITYSDK_OFFSET(0x140C9D30)
+#define ECPIKMPOLFL_CTOR_OFFSET UNITYSDK_OFFSET(0x15240570)
+#define ECPIKMPOLFL_GOLCDGNLEKL_OFFSET UNITYSDK_OFFSET(0x15240BC0)
+#define ECPIKMPOLFL_KFLNENIGDIN_OFFSET UNITYSDK_OFFSET(0x15240900)
+#define ECPIKMPOLFL_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0x152405D0)
+#define ECPIKMPOLFL_PGKPGNJJMMB_OFFSET UNITYSDK_OFFSET(0x15240A80)
 
-inline static constexpr unsigned int ECPIKMPOLFL_TypeDefinitionIndex = 55928;
+inline static constexpr unsigned int ECPIKMPOLFL_TypeDefinitionIndex = 57057;
 
 	class ECPIKMPOLFL : public ::GGJEMEHMBNL
 	{
 	public:
-		::UnityEngine::Collider* PAKKIDHJAPI; // 0x48
-		::RPG::GameCore::TraceWithDetectProjectileData* FPGPHIEOMFL; // 0x50
+		::RPG::GameCore::TraceWithDetectProjectileData* FPGPHIEOMFL; // 0x48
+		::UnityEngine::Collider* PAKKIDHJAPI; // 0x50
 		::System::Int32 CCKPDMAHLNJ; // 0x58
-		::System::Boolean CDGGODAIMGN; // 0x5C
+		::System::Boolean GCFHHOLDLAB; // 0x5C
 		::System::Boolean CGPILFCEFGN; // 0x5D
-		::System::Boolean GCFHHOLDLAB; // 0x5E
+		::System::Boolean CDGGODAIMGN; // 0x5E
 		::System::Void _ctor(::NAOKFLDEDBJ* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::NAOKFLDEDBJ*))((::PBYTE)hIl2Cpp + ECPIKMPOLFL_CTOR_OFFSET))(this, a1);

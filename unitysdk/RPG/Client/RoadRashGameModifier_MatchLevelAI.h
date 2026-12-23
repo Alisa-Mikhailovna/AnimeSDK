@@ -7,13 +7,13 @@ namespace RPG::Client { class RoadRashGameModifier_MatchLevelAI; }
 namespace RPG::Client { class RoadRashGameModifier_MatchLevelAIConfig; }
 namespace RPG::Client { class RoadRashGameModifier_MatchLevelAIGlobalParams; }
 
-#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E53FA60)
-#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E53FA70)
-#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E53FA30)
+#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DA300)
+#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F3DA310)
+#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3DA2D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RoadRashGameModifier_MatchLevelAI_TypeDefinitionIndex = 10328;
+	inline static constexpr unsigned int RoadRashGameModifier_MatchLevelAI_TypeDefinitionIndex = 10619;
 
 	class RoadRashGameModifier_MatchLevelAI : public ::RPG::GameCore::BaseLittleGameAbilityTaskConfig
 	{

@@ -4,7 +4,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int Compositor_FrameTiming_TypeDefinitionIndex = 40240;
+	inline static constexpr unsigned int Compositor_FrameTiming_TypeDefinitionIndex = 40899;
 
 	struct alignas(4) Compositor_FrameTiming
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class KAKADGHNMFK;
 
-#define HAJDFCHFBGN___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16B00870)
-#define HAJDFCHFBGN___C__DISPLAYCLASS34_0__SELECTTEAMFIELD_B__0_OFFSET UNITYSDK_OFFSET(0x16B013E0)
+#define HAJDFCHFBGN___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17629DE0)
+#define HAJDFCHFBGN___C__DISPLAYCLASS34_0__SELECTTEAMFIELD_B__0_OFFSET UNITYSDK_OFFSET(0x1762A950)
 
-inline static constexpr unsigned int HAJDFCHFBGN___c__DisplayClass34_0_TypeDefinitionIndex = 80165;
+inline static constexpr unsigned int HAJDFCHFBGN___c__DisplayClass34_0_TypeDefinitionIndex = 81746;
 
 	class HAJDFCHFBGN___c__DisplayClass34_0 : public ::System::Object
 	{

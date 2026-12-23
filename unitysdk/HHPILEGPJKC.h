@@ -6,33 +6,32 @@ class HHPILEGPJKC;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define HHPILEGPJKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6B3CA0)
-#define HHPILEGPJKC_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1D6B3D80)
-#define HHPILEGPJKC_EQUALS_OFFSET UNITYSDK_OFFSET(0x1D6B3CE0)
-#define HHPILEGPJKC_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1D6B3F10)
-#define HHPILEGPJKC_GET_CATEGORY_OFFSET UNITYSDK_OFFSET(0x1D6B4060)
-#define HHPILEGPJKC_GET_DEFAULTSEVERITY_OFFSET UNITYSDK_OFFSET(0x1D6B4070)
-#define HHPILEGPJKC_GET_DESCRIPTION_OFFSET UNITYSDK_OFFSET(0x1D6B4030)
-#define HHPILEGPJKC_GET_HELPLINKURI_OFFSET UNITYSDK_OFFSET(0x1D6B4040)
-#define HHPILEGPJKC_GET_ID_OFFSET UNITYSDK_OFFSET(0x1D6B4010)
-#define HHPILEGPJKC_GET_ISENABLEDBYDEFAULT_OFFSET UNITYSDK_OFFSET(0x1D6B4080)
-#define HHPILEGPJKC_GET_MESSAGEFORMAT_OFFSET UNITYSDK_OFFSET(0x1D6B4050)
-#define HHPILEGPJKC_GET_TITLE_OFFSET UNITYSDK_OFFSET(0x1D6B4020)
+#define HHPILEGPJKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4F6DB0)
+#define HHPILEGPJKC_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1E4F6E90)
+#define HHPILEGPJKC_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E4F6DF0)
+#define HHPILEGPJKC_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1E4F7020)
+#define HHPILEGPJKC_GET_CATEGORY_OFFSET UNITYSDK_OFFSET(0x1E4F7170)
+#define HHPILEGPJKC_GET_DEFAULTSEVERITY_OFFSET UNITYSDK_OFFSET(0x1E4F7180)
+#define HHPILEGPJKC_GET_DESCRIPTION_OFFSET UNITYSDK_OFFSET(0x1E4F7140)
+#define HHPILEGPJKC_GET_HELPLINKURI_OFFSET UNITYSDK_OFFSET(0x1E4F7150)
+#define HHPILEGPJKC_GET_ID_OFFSET UNITYSDK_OFFSET(0x1E4F7120)
+#define HHPILEGPJKC_GET_ISENABLEDBYDEFAULT_OFFSET UNITYSDK_OFFSET(0x1E4F7190)
+#define HHPILEGPJKC_GET_MESSAGEFORMAT_OFFSET UNITYSDK_OFFSET(0x1E4F7160)
+#define HHPILEGPJKC_GET_TITLE_OFFSET UNITYSDK_OFFSET(0x1E4F7130)
 
-inline static constexpr unsigned int HHPILEGPJKC_TypeDefinitionIndex = 42585;
+inline static constexpr unsigned int HHPILEGPJKC_TypeDefinitionIndex = 43230;
 
 	class HHPILEGPJKC : public ::System::Object
 	{
 	public:
-		::System::String* _Title_k__BackingField; // 0x10
-		::System::String* _HelpLinkUri_k__BackingField; // 0x18
-		::System::String* _Category_k__BackingField; // 0x20
-		::System::String* _Description_k__BackingField; // 0x28
-		::System::String* _Id_k__BackingField; // 0x30
-		::System::String* _MessageFormat_k__BackingField; // 0x38
-		::System::Boolean _IsEnabledByDefault_k__BackingField; // 0x40
-		::System::Byte _padding0[0x3];
-		::RPG::Client::CompilerFramework::DiagnosticSeverity _DefaultSeverity_k__BackingField; // 0x44
+		::System::String* _Category_k__BackingField; // 0x10
+		::System::String* _Title_k__BackingField; // 0x18
+		::System::String* _Id_k__BackingField; // 0x20
+		::System::String* _MessageFormat_k__BackingField; // 0x28
+		::System::String* _HelpLinkUri_k__BackingField; // 0x30
+		::System::String* _Description_k__BackingField; // 0x38
+		::RPG::Client::CompilerFramework::DiagnosticSeverity _DefaultSeverity_k__BackingField; // 0x40
+		::System::Boolean _IsEnabledByDefault_k__BackingField; // 0x44
 		::System::Void _ctor(::System::String* a1, ::System::String* a2, ::System::String* a3, ::System::String* a4, ::RPG::Client::CompilerFramework::DiagnosticSeverity a5, ::System::Boolean a6, ::System::String* a7, ::System::String* a8)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::String*, ::System::String*, ::System::String*, ::RPG::Client::CompilerFramework::DiagnosticSeverity, ::System::Boolean, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + HHPILEGPJKC_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6, a7, a8);

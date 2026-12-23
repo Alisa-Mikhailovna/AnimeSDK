@@ -4,18 +4,18 @@
 class PPNADCDDNNP;
 namespace System { class Object; }
 
-#define PPNADCDDNNP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F290C10)
-#define PPNADCDDNNP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F290C50)
-#define PPNADCDDNNP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F290C60)
+#define PPNADCDDNNP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20178530)
+#define PPNADCDDNNP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20178570)
+#define PPNADCDDNNP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20178580)
 
-inline static constexpr unsigned int PPNADCDDNNP___c_TypeDefinitionIndex = 32131;
+inline static constexpr unsigned int PPNADCDDNNP___c_TypeDefinitionIndex = 32889;
 
 	class PPNADCDDNNP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49B80);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2AB20);
 		}
 
 		static ::System::Void _cctor()

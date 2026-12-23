@@ -6,12 +6,12 @@ namespace RPG::Client::FateRin::Talent { class FateRinTalentViewModel; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_FATERIN_TALENT_FATERINTALENTVIEWVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD933960)
-#define RPG_CLIENT_FATERIN_TALENT_FATERINTALENTVIEWVIEWMODEL_GET_TALENTS_OFFSET UNITYSDK_OFFSET(0xD933C20)
+#define RPG_CLIENT_FATERIN_TALENT_FATERINTALENTVIEWVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE2789F0)
+#define RPG_CLIENT_FATERIN_TALENT_FATERINTALENTVIEWVIEWMODEL_GET_TALENTS_OFFSET UNITYSDK_OFFSET(0xE278CB0)
 
 namespace RPG::Client::FateRin::Talent
 {
-	inline static constexpr unsigned int FateRinTalentViewViewModel_TypeDefinitionIndex = 83508;
+	inline static constexpr unsigned int FateRinTalentViewViewModel_TypeDefinitionIndex = 85435;
 
 	class FateRinTalentViewViewModel : public ::RPG::Client::FateRin::BaseViewModel
 	{

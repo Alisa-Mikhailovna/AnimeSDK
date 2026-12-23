@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LobbyState_TypeDefinitionIndex = 67707;
+	inline static constexpr unsigned int LobbyState_TypeDefinitionIndex = 68899;
 
 	enum class LobbyState : ::System::Int32
 	{

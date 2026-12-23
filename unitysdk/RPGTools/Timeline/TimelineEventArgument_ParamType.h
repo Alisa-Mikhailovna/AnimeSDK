@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int TimelineEventArgument_ParamType_TypeDefinitionIndex = 49473;
+	inline static constexpr unsigned int TimelineEventArgument_ParamType_TypeDefinitionIndex = 50334;
 
 	enum class TimelineEventArgument_ParamType : ::System::Int32
 	{

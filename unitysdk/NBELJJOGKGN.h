@@ -1,31 +1,31 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DMGLFMNEJGL;
 class NFDMDHCLEIN;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class Type; }
 
-#define NBELJJOGKGN_CLEAR_OFFSET UNITYSDK_OFFSET(0xC344760)
-#define NBELJJOGKGN_CTOR_OFFSET UNITYSDK_OFFSET(0xC344920)
-#define NBELJJOGKGN_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0xC3447B0)
-#define NBELJJOGKGN_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC344700)
+#define NBELJJOGKGN_CLEAR_OFFSET UNITYSDK_OFFSET(0xCB26300)
+#define NBELJJOGKGN_CTOR_OFFSET UNITYSDK_OFFSET(0xCB264C0)
+#define NBELJJOGKGN_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0xCB26350)
+#define NBELJJOGKGN_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCB262A0)
 
-inline static constexpr unsigned int NBELJJOGKGN_TypeDefinitionIndex = 75517;
+inline static constexpr unsigned int NBELJJOGKGN_TypeDefinitionIndex = 76751;
 
 	class NBELJJOGKGN : public ::System::Object
 	{
 	public:
-		::DMGLFMNEJGL* KPGKAMHEDNO; // 0x10
-		::NFDMDHCLEIN* NHKIFNKACMP; // 0x18
+		::NFDMDHCLEIN* NHKIFNKACMP; // 0x10
+		::RPG::Client::ITextProcessorContextProvider* KPGKAMHEDNO; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBELJJOGKGN_CTOR_OFFSET))(this);
 		}
 
-		::System::Void KPJGDHLENIP(::NFDMDHCLEIN* a1, ::DMGLFMNEJGL* a2)
+		::System::Void KPJGDHLENIP(::NFDMDHCLEIN* a1, ::RPG::Client::ITextProcessorContextProvider* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::NFDMDHCLEIN*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + NBELJJOGKGN_KPJGDHLENIP_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::NFDMDHCLEIN*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + NBELJJOGKGN_KPJGDHLENIP_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void Clear()

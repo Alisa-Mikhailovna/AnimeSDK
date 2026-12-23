@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MappingAttachPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HDCGGPEMCKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16B73860)
-#define HDCGGPEMCKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B73890)
+#define HDCGGPEMCKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x176DFDF0)
+#define HDCGGPEMCKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176DFE20)
 
-inline static constexpr unsigned int HDCGGPEMCKJ_TypeDefinitionIndex = 56351;
+inline static constexpr unsigned int HDCGGPEMCKJ_TypeDefinitionIndex = 57480;
 
 	class HDCGGPEMCKJ
 	{

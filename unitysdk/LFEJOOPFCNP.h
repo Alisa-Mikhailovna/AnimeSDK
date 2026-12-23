@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RandomSelectPropState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LFEJOOPFCNP_CTOR_OFFSET UNITYSDK_OFFSET(0xBEFE4F0)
-#define LFEJOOPFCNP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEFE520)
+#define LFEJOOPFCNP_CTOR_OFFSET UNITYSDK_OFFSET(0xC64E380)
+#define LFEJOOPFCNP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC64E3B0)
 
-inline static constexpr unsigned int LFEJOOPFCNP_TypeDefinitionIndex = 54357;
+inline static constexpr unsigned int LFEJOOPFCNP_TypeDefinitionIndex = 55486;
 
 	class LFEJOOPFCNP
 	{

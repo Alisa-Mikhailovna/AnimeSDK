@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OBPDPGDFKGA_TypeDefinitionIndex = 57229;
+inline static constexpr unsigned int OBPDPGDFKGA_TypeDefinitionIndex = 58360;
 
 	struct alignas(4) OBPDPGDFKGA
 	{

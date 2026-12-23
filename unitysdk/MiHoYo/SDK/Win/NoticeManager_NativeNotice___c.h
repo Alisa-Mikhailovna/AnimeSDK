@@ -5,25 +5,25 @@ namespace MiHoYo::SDK { class AccountPlatformPlugin_MessageHandler; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_NOTICEMANAGER_NATIVENOTICE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CF2D410)
-#define MIHOYO_SDK_WIN_NOTICEMANAGER_NATIVENOTICE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF2D440)
-#define MIHOYO_SDK_WIN_NOTICEMANAGER_NATIVENOTICE___C__TRYONSETSERVERID_B__9_0_OFFSET UNITYSDK_OFFSET(0x1CF2D450)
+#define MIHOYO_SDK_WIN_NOTICEMANAGER_NATIVENOTICE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DD4C780)
+#define MIHOYO_SDK_WIN_NOTICEMANAGER_NATIVENOTICE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD4C7B0)
+#define MIHOYO_SDK_WIN_NOTICEMANAGER_NATIVENOTICE___C__TRYONSETSERVERID_B__9_0_OFFSET UNITYSDK_OFFSET(0x1DD4C7C0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int NoticeManager_NativeNotice___c_TypeDefinitionIndex = 9405;
+	inline static constexpr unsigned int NoticeManager_NativeNotice___c_TypeDefinitionIndex = 9516;
 
 	class NoticeManager_NativeNotice___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x29DC0);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x23430);
 		}
 
 		static ::MiHoYo::SDK::AccountPlatformPlugin_MessageHandler** StaticGet___9__9_0()
 		{
-			return (::MiHoYo::SDK::AccountPlatformPlugin_MessageHandler**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x29DC8);
+			return (::MiHoYo::SDK::AccountPlatformPlugin_MessageHandler**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x23438);
 		}
 
 		static ::System::Void _cctor()

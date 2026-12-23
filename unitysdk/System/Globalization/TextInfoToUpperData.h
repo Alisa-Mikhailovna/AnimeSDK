@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_GLOBALIZATION_TEXTINFOTOUPPERDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D3C1E80)
+#define SYSTEM_GLOBALIZATION_TEXTINFOTOUPPERDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2006B0)
 
 namespace System::Globalization
 {
@@ -11,44 +11,44 @@ namespace System::Globalization
 	class TextInfoToUpperData : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Char>** StaticGet_range_2c30_2ce3()
+		static ::Il2CppArray<::System::Char>** StaticGet_range_2170_2184()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x16050);
-		}
-
-		static ::Il2CppArray<::System::Char>** StaticGet_range_2d00_2d25()
-		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x16058);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x10A80);
 		}
 
 		static ::Il2CppArray<::System::Char>** StaticGet_range_1e01_1ff3()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x16060);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x10A88);
 		}
 
 		static ::Il2CppArray<::System::Char>** StaticGet_range_00e0_0586()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x16068);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x10A90);
+		}
+
+		static ::Il2CppArray<::System::Char>** StaticGet_range_2c30_2ce3()
+		{
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x10A98);
 		}
 
 		static ::Il2CppArray<::System::Char>** StaticGet_range_24d0_24e9()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x16070);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x10AA0);
 		}
 
-		static ::Il2CppArray<::System::Char>** StaticGet_range_a641_a697()
+		static ::Il2CppArray<::System::Char>** StaticGet_range_2d00_2d25()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x16078);
-		}
-
-		static ::Il2CppArray<::System::Char>** StaticGet_range_2170_2184()
-		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x16080);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x10AA8);
 		}
 
 		static ::Il2CppArray<::System::Char>** StaticGet_range_a723_a78c()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x16088);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x10AB0);
+		}
+
+		static ::Il2CppArray<::System::Char>** StaticGet_range_a641_a697()
+		{
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Globalization", "TextInfoToUpperData")->GetStaticField(0x10AB8);
 		}
 
 		static ::System::Void _cctor()

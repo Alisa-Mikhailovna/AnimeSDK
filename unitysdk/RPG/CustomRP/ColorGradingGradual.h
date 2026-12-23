@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ColorGradingGradual_TypeDefinitionIndex = 38724;
+	inline static constexpr unsigned int ColorGradingGradual_TypeDefinitionIndex = 39384;
 
 	enum class ColorGradingGradual : ::System::Int32
 	{

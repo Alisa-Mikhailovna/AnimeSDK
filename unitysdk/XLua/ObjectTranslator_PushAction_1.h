@@ -4,7 +4,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int ObjectTranslator_PushAction_1_TypeDefinitionIndex = 51124;
+	inline static constexpr unsigned int ObjectTranslator_PushAction_1_TypeDefinitionIndex = 52203;
 
 	template <typename T>
 	class ObjectTranslator_PushAction_1 : public ::System::MulticastDelegate

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RealityShowBuffUpType_TypeDefinitionIndex = 12389;
+	inline static constexpr unsigned int RealityShowBuffUpType_TypeDefinitionIndex = 12754;
 
 	enum class RealityShowBuffUpType : ::System::Int32
 	{

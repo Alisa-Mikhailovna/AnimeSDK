@@ -5,21 +5,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LoopCGConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LOOPCGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA381A0)
-#define RPG_GAMECORE_LOOPCGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA37720)
+#define RPG_GAMECORE_LOOPCGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E2620)
+#define RPG_GAMECORE_LOOPCGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8E1C30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LoopCGConfigRow_TypeDefinitionIndex = 15571;
+	inline static constexpr unsigned int LoopCGConfigRow_TypeDefinitionIndex = 15941;
 
 	class LoopCGConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* VideoPath; // 0x10
-		::System::String* CaptionPath; // 0x18
-		::System::Boolean IsPlayerInvolved; // 0x20
-		::System::Byte _padding0[0x3];
-		::System::UInt32 VideoID; // 0x24
+		::System::String* CaptionPath; // 0x10
+		::System::String* VideoPath; // 0x18
+		::System::UInt32 VideoID; // 0x20
+		::System::Boolean IsPlayerInvolved; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LOOPCGCONFIGROW_CTOR_OFFSET))(this);

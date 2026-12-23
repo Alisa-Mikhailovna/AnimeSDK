@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByMuseumProjectorThemeNum; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGOGKOCDFON_CTOR_OFFSET UNITYSDK_OFFSET(0xD63A310)
-#define CGOGKOCDFON_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD63A340)
+#define CGOGKOCDFON_CTOR_OFFSET UNITYSDK_OFFSET(0xE02D2A0)
+#define CGOGKOCDFON_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE02D2D0)
 
-inline static constexpr unsigned int CGOGKOCDFON_TypeDefinitionIndex = 54316;
+inline static constexpr unsigned int CGOGKOCDFON_TypeDefinitionIndex = 55445;
 
 	class CGOGKOCDFON
 	{

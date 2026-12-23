@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByGameEntityNotCreated; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GHAELIMHEOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1694E340)
-#define GHAELIMHEOD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1694E370)
+#define GHAELIMHEOD_CTOR_OFFSET UNITYSDK_OFFSET(0x174A09F0)
+#define GHAELIMHEOD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x174A0A20)
 
-inline static constexpr unsigned int GHAELIMHEOD_TypeDefinitionIndex = 53704;
+inline static constexpr unsigned int GHAELIMHEOD_TypeDefinitionIndex = 54832;
 
 	class GHAELIMHEOD
 	{

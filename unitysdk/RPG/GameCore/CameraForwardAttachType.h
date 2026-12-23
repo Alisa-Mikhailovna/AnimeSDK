@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CameraForwardAttachType_TypeDefinitionIndex = 15830;
+	inline static constexpr unsigned int CameraForwardAttachType_TypeDefinitionIndex = 16200;
 
 	enum class CameraForwardAttachType : ::System::Int32
 	{

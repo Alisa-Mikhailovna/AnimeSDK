@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/TextID.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_B51RACING_B51RACINGPAUSEDIALOGVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD115690)
+#define RPG_CLIENT_B51RACING_B51RACINGPAUSEDIALOGVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD9B5740)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingPauseDialogViewModel_TypeDefinitionIndex = 84823;
+	inline static constexpr unsigned int B51RacingPauseDialogViewModel_TypeDefinitionIndex = 87495;
 
 	class B51RacingPauseDialogViewModel : public ::System::Object
 	{

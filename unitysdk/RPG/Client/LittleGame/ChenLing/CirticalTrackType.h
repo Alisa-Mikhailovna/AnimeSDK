@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChenLing
 {
-	inline static constexpr unsigned int CirticalTrackType_TypeDefinitionIndex = 80563;
+	inline static constexpr unsigned int CirticalTrackType_TypeDefinitionIndex = 82144;
 
 	enum class CirticalTrackType : ::System::Int32
 	{

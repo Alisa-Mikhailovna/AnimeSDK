@@ -4,10 +4,10 @@
 class LICCJOEFPLK;
 namespace RPG::GameCore { class AnchorInfo; }
 
-#define LICCJOEFPLK___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF5CD00)
-#define LICCJOEFPLK___C__DISPLAYCLASS21_0___ENTERENVIRONMENT_B__0_OFFSET UNITYSDK_OFFSET(0xBF5F090)
+#define LICCJOEFPLK___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC6BC030)
+#define LICCJOEFPLK___C__DISPLAYCLASS21_0___ENTERENVIRONMENT_B__0_OFFSET UNITYSDK_OFFSET(0xC6BDD00)
 
-inline static constexpr unsigned int LICCJOEFPLK___c__DisplayClass21_0_TypeDefinitionIndex = 84747;
+inline static constexpr unsigned int LICCJOEFPLK___c__DisplayClass21_0_TypeDefinitionIndex = 87419;
 
 	class LICCJOEFPLK___c__DisplayClass21_0 : public ::System::Object
 	{

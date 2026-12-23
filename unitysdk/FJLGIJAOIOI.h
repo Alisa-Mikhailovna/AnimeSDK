@@ -3,9 +3,9 @@
 namespace System { class String; }
 namespace UnityEngine { class Gradient; }
 
-#define FJLGIJAOIOI_TOSTRING_OFFSET UNITYSDK_OFFSET(0x304CEB0)
+#define FJLGIJAOIOI_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3074E60)
 
-inline static constexpr unsigned int FJLGIJAOIOI_TypeDefinitionIndex = 50351;
+inline static constexpr unsigned int FJLGIJAOIOI_TypeDefinitionIndex = 51208;
 
 	struct alignas(8) FJLGIJAOIOI
 	{

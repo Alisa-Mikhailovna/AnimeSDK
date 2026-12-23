@@ -5,25 +5,25 @@ namespace MiHoYo::SDK::UI::OS { class IAgeGateGeneralErrorDialog; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE3C080)
-#define MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE3C0C0)
-#define MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C__HANDLEAGEGATEFROMERRORCODE_B__8_0_OFFSET UNITYSDK_OFFSET(0x1CE3C0D0)
+#define MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC5CB40)
+#define MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC5CB80)
+#define MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C__HANDLEAGEGATEFROMERRORCODE_B__11_0_OFFSET UNITYSDK_OFFSET(0x1DC5CB90)
 
 namespace MiHoYo::SDK::Console::OS
 {
-	inline static constexpr unsigned int AgeGateManager___c_TypeDefinitionIndex = 9066;
+	inline static constexpr unsigned int AgeGateManager___c_TypeDefinitionIndex = 9181;
 
 	class AgeGateManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Action_1<::MiHoYo::SDK::UI::OS::IAgeGateGeneralErrorDialog*>** StaticGet___9__11_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Console.OS", "<>c")->GetStaticField(0x5A240);
+			return (::System::Action_1<::MiHoYo::SDK::UI::OS::IAgeGateGeneralErrorDialog*>**)UnitySDK::FromName("MiHoYo.SDK.Console.OS", "<>c")->GetStaticField(0x424D0);
 		}
 
-		static ::System::Action_1<::MiHoYo::SDK::UI::OS::IAgeGateGeneralErrorDialog*>** StaticGet___9__8_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Action_1<::MiHoYo::SDK::UI::OS::IAgeGateGeneralErrorDialog*>**)UnitySDK::FromName("MiHoYo.SDK.Console.OS", "<>c")->GetStaticField(0x5A248);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Console.OS", "<>c")->GetStaticField(0x424D8);
 		}
 
 		static ::System::Void _cctor()
@@ -36,9 +36,9 @@ namespace MiHoYo::SDK::Console::OS
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _HandleAgeGateFromErrorCode_b__8_0(::MiHoYo::SDK::UI::OS::IAgeGateGeneralErrorDialog* a1)
+		::System::Void _HandleAgeGateFromErrorCode_b__11_0(::MiHoYo::SDK::UI::OS::IAgeGateGeneralErrorDialog* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::UI::OS::IAgeGateGeneralErrorDialog*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C__HANDLEAGEGATEFROMERRORCODE_B__8_0_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::UI::OS::IAgeGateGeneralErrorDialog*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_CONSOLE_OS_AGEGATEMANAGER___C__HANDLEAGEGATEFROMERRORCODE_B__11_0_OFFSET))(this, a1);
 		}
 
 	};

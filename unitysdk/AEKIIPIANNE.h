@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BreakMunicipalChat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AEKIIPIANNE_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B29D0)
-#define AEKIIPIANNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5B2A00)
+#define AEKIIPIANNE_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8CE40)
+#define AEKIIPIANNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDA8CE70)
 
-inline static constexpr unsigned int AEKIIPIANNE_TypeDefinitionIndex = 59200;
+inline static constexpr unsigned int AEKIIPIANNE_TypeDefinitionIndex = 60332;
 
 	class AEKIIPIANNE
 	{

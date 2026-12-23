@@ -5,10 +5,10 @@ class CIIBMCPDOEG;
 class CMDIMAOAEIB;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define JNLGKNMDMKN_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xBAB61F0)
-#define JNLGKNMDMKN_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB61E0)
+#define JNLGKNMDMKN_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xC1A7020)
+#define JNLGKNMDMKN_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A7010)
 
-inline static constexpr unsigned int JNLGKNMDMKN_TypeDefinitionIndex = 77081;
+inline static constexpr unsigned int JNLGKNMDMKN_TypeDefinitionIndex = 78325;
 
 	class JNLGKNMDMKN : public ::System::Object
 	{

@@ -8,13 +8,13 @@ namespace RPG::GameCore { class SwitchCaseByTeammateCount; }
 namespace RPG::GameCore { class SwitchCaseTaskList; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SWITCHCASEBYTEAMMATECOUNT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEFA80)
-#define RPG_GAMECORE_SWITCHCASEBYTEAMMATECOUNT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDEFA90)
-#define RPG_GAMECORE_SWITCHCASEBYTEAMMATECOUNT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEFA40)
+#define RPG_GAMECORE_SWITCHCASEBYTEAMMATECOUNT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC996E0)
+#define RPG_GAMECORE_SWITCHCASEBYTEAMMATECOUNT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC996F0)
+#define RPG_GAMECORE_SWITCHCASEBYTEAMMATECOUNT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC996A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchCaseByTeammateCount_TypeDefinitionIndex = 24229;
+	inline static constexpr unsigned int SwitchCaseByTeammateCount_TypeDefinitionIndex = 24879;
 
 	class SwitchCaseByTeammateCount : public ::RPG::GameCore::TaskConfig
 	{

@@ -1,0 +1,33 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class IDIOHPHCEGC;
+class IMPIEEHBDPL;
+class OKIBCDEFAAM;
+class PFNOHLBEKPJ;
+
+#define OKGFKPCGAAB_BAIAJGBNCLP_OFFSET UNITYSDK_OFFSET(0xCFC7000)
+#define OKGFKPCGAAB_HKCONCPENCG_OFFSET UNITYSDK_OFFSET(0xCFC6E00)
+#define OKGFKPCGAAB_JGMEDMOGLGO_OFFSET UNITYSDK_OFFSET(0xCFC6B30)
+
+inline static constexpr unsigned int OKGFKPCGAAB_TypeDefinitionIndex = 81008;
+
+	class OKGFKPCGAAB : public ::System::Object
+	{
+	public:
+		static ::OKIBCDEFAAM* JGMEDMOGLGO(::PFNOHLBEKPJ* a1)
+		{
+			return ((::OKIBCDEFAAM*(*)(::PFNOHLBEKPJ*))((::PBYTE)hIl2Cpp + OKGFKPCGAAB_JGMEDMOGLGO_OFFSET))(a1);
+		}
+
+		static ::IDIOHPHCEGC* HKCONCPENCG(::PFNOHLBEKPJ* a1)
+		{
+			return ((::IDIOHPHCEGC*(*)(::PFNOHLBEKPJ*))((::PBYTE)hIl2Cpp + OKGFKPCGAAB_HKCONCPENCG_OFFSET))(a1);
+		}
+
+		static ::IMPIEEHBDPL* BAIAJGBNCLP(::PFNOHLBEKPJ* a1)
+		{
+			return ((::IMPIEEHBDPL*(*)(::PFNOHLBEKPJ*))((::PBYTE)hIl2Cpp + OKGFKPCGAAB_BAIAJGBNCLP_OFFSET))(a1);
+		}
+
+	};

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByDieAnimFinished; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DIPEJKFJFCH_CTOR_OFFSET UNITYSDK_OFFSET(0xF98C940)
-#define DIPEJKFJFCH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF98C970)
+#define DIPEJKFJFCH_CTOR_OFFSET UNITYSDK_OFFSET(0x10A03520)
+#define DIPEJKFJFCH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x10A03550)
 
-inline static constexpr unsigned int DIPEJKFJFCH_TypeDefinitionIndex = 56074;
+inline static constexpr unsigned int DIPEJKFJFCH_TypeDefinitionIndex = 57203;
 
 	class DIPEJKFJFCH
 	{

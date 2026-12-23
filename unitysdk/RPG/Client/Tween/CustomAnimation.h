@@ -5,7 +5,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace RPG::Client::Tween
 {
-	inline static constexpr unsigned int CustomAnimation_TypeDefinitionIndex = 75603;
+	inline static constexpr unsigned int CustomAnimation_TypeDefinitionIndex = 76834;
 
 	struct alignas(8) CustomAnimation
 	{

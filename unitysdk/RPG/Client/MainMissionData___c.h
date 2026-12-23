@@ -7,43 +7,43 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_MAINMISSIONDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDF5A070)
-#define RPG_CLIENT_MAINMISSIONDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDF5A0A0)
-#define RPG_CLIENT_MAINMISSIONDATA___C__ADDSUBMISSION_B__106_0_OFFSET UNITYSDK_OFFSET(0xDF5A0B0)
-#define RPG_CLIENT_MAINMISSIONDATA___C__GETSUBMISSIONGROUPS_B__108_0_OFFSET UNITYSDK_OFFSET(0xDF5A4F0)
-#define RPG_CLIENT_MAINMISSIONDATA___C__GETSUBMISSIONGROUPS_B__108_1_OFFSET UNITYSDK_OFFSET(0xDF5A7E0)
-#define RPG_CLIENT_MAINMISSIONDATA___C__INITMISSIONDATA_B__107_0_OFFSET UNITYSDK_OFFSET(0xDF5A2D0)
+#define RPG_CLIENT_MAINMISSIONDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE91B4C0)
+#define RPG_CLIENT_MAINMISSIONDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE91B4F0)
+#define RPG_CLIENT_MAINMISSIONDATA___C__ADDSUBMISSION_B__106_0_OFFSET UNITYSDK_OFFSET(0xE91B500)
+#define RPG_CLIENT_MAINMISSIONDATA___C__GETSUBMISSIONGROUPS_B__108_0_OFFSET UNITYSDK_OFFSET(0xE91B940)
+#define RPG_CLIENT_MAINMISSIONDATA___C__GETSUBMISSIONGROUPS_B__108_1_OFFSET UNITYSDK_OFFSET(0xE91BC30)
+#define RPG_CLIENT_MAINMISSIONDATA___C__INITMISSIONDATA_B__107_0_OFFSET UNITYSDK_OFFSET(0xE91B720)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MainMissionData___c_TypeDefinitionIndex = 68064;
+	inline static constexpr unsigned int MainMissionData___c_TypeDefinitionIndex = 69256;
 
 	class MainMissionData___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::SubMissionData*>** StaticGet___9__107_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4F850);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4F858);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::ISubMissionGroupData*>** StaticGet___9__108_1()
-		{
-			return (::System::Comparison_1<::RPG::Client::ISubMissionGroupData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4F860);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4AA90);
 		}
 
 		static ::System::Func_2<::RPG::Client::ISubMissionGroupData*, ::System::Boolean>** StaticGet___9__108_0()
 		{
-			return (::System::Func_2<::RPG::Client::ISubMissionGroupData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4F868);
+			return (::System::Func_2<::RPG::Client::ISubMissionGroupData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4AA98);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::SubMissionData*>** StaticGet___9__107_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4AAA0);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::ISubMissionGroupData*>** StaticGet___9__108_1()
+		{
+			return (::System::Comparison_1<::RPG::Client::ISubMissionGroupData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4AAA8);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::SubMissionData*>** StaticGet___9__106_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4F870);
+			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4AAB0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class LICMNPOKCMB;
 namespace System { class Object; }
 
-#define LICMNPOKCMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC8CB10)
-#define LICMNPOKCMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC8CB50)
-#define LICMNPOKCMB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FC8CB60)
+#define LICMNPOKCMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B6BAD0)
+#define LICMNPOKCMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B6BB10)
+#define LICMNPOKCMB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20B6BB20)
 
-inline static constexpr unsigned int LICMNPOKCMB___c_TypeDefinitionIndex = 32308;
+inline static constexpr unsigned int LICMNPOKCMB___c_TypeDefinitionIndex = 33066;
 
 	class LICMNPOKCMB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36190);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E970);
 		}
 
 		static ::System::Void _cctor()

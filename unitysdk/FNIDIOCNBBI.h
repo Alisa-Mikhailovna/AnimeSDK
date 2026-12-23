@@ -3,10 +3,10 @@
 #include "unitysdk/MLKDDLHNNHH.h"
 namespace RPG::Client { class MatchThreeBoard; }
 
-#define FNIDIOCNBBI_CLEAR_OFFSET UNITYSDK_OFFSET(0x167E3EB0)
-#define FNIDIOCNBBI_CTOR_OFFSET UNITYSDK_OFFSET(0x167E3F00)
+#define FNIDIOCNBBI_CLEAR_OFFSET UNITYSDK_OFFSET(0x172DCBB0)
+#define FNIDIOCNBBI_CTOR_OFFSET UNITYSDK_OFFSET(0x172DCC00)
 
-inline static constexpr unsigned int FNIDIOCNBBI_TypeDefinitionIndex = 67781;
+inline static constexpr unsigned int FNIDIOCNBBI_TypeDefinitionIndex = 68973;
 
 	class FNIDIOCNBBI : public ::MLKDDLHNNHH
 	{

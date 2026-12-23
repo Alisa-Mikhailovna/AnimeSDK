@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GKPDKBNFDGM;
 
-#define NDLAOBKMBNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC3D54B0)
-#define NDLAOBKMBNI_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xC3D5440)
+#define NDLAOBKMBNI_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC5170)
+#define NDLAOBKMBNI_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0xCBC5100)
 
-inline static constexpr unsigned int NDLAOBKMBNI_TypeDefinitionIndex = 63363;
+inline static constexpr unsigned int NDLAOBKMBNI_TypeDefinitionIndex = 64541;
 
 	class NDLAOBKMBNI : public ::System::Object
 	{

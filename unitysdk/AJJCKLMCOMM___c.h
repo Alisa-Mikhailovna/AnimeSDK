@@ -9,23 +9,23 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3, typename T4> class Func_4; }
 namespace UnityEngine { class Collider; }
 
-#define AJJCKLMCOMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x12DA0450)
-#define AJJCKLMCOMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA0480)
-#define AJJCKLMCOMM___C___CREATETARGETENTITYFILTER_B__16_0_OFFSET UNITYSDK_OFFSET(0x12DA0490)
+#define AJJCKLMCOMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x12A57230)
+#define AJJCKLMCOMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x12A57260)
+#define AJJCKLMCOMM___C___CREATETARGETENTITYFILTER_B__16_0_OFFSET UNITYSDK_OFFSET(0x12A57270)
 
-inline static constexpr unsigned int AJJCKLMCOMM___c_TypeDefinitionIndex = 79425;
+inline static constexpr unsigned int AJJCKLMCOMM___c_TypeDefinitionIndex = 80670;
 
 	class AJJCKLMCOMM___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A370);
-		}
-
 		static ::System::Func_4<::AJJCKLMCOMM*, ::System::ValueTuple_2<::HIOEAKHGILF*, ::RPG::GameCore::FiveDimTriggerTargetType>, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__16_0()
 		{
-			return (::System::Func_4<::AJJCKLMCOMM*, ::System::ValueTuple_2<::HIOEAKHGILF*, ::RPG::GameCore::FiveDimTriggerTargetType>, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A378);
+			return (::System::Func_4<::AJJCKLMCOMM*, ::System::ValueTuple_2<::HIOEAKHGILF*, ::RPG::GameCore::FiveDimTriggerTargetType>, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F560);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F568);
 		}
 
 		static ::System::Void _cctor()

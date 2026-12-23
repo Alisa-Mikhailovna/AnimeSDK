@@ -3,10 +3,10 @@
 class EGIOICBKPIE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PJOOOOMLGJP_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC8EA0)
-#define PJOOOOMLGJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBC8ED0)
+#define PJOOOOMLGJP_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E6B40)
+#define PJOOOOMLGJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3E6B70)
 
-inline static constexpr unsigned int PJOOOOMLGJP_TypeDefinitionIndex = 53955;
+inline static constexpr unsigned int PJOOOOMLGJP_TypeDefinitionIndex = 55084;
 
 	class PJOOOOMLGJP
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/RPG/GameCore/IngredientKind.h"
 #include "unitysdk/System/Object.h"
 
-#define JNFLODGJLIH_EFJNHEPHDJM_OFFSET UNITYSDK_OFFSET(0xBAA92E0)
+#define JNFLODGJLIH_EFJNHEPHDJM_OFFSET UNITYSDK_OFFSET(0xC19A830)
 
-inline static constexpr unsigned int JNFLODGJLIH_TypeDefinitionIndex = 79849;
+inline static constexpr unsigned int JNFLODGJLIH_TypeDefinitionIndex = 81430;
 
 	class JNFLODGJLIH : public ::System::Object
 	{

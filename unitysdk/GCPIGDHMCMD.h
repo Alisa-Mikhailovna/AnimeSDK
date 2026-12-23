@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetPhainonChargePoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GCPIGDHMCMD_CTOR_OFFSET UNITYSDK_OFFSET(0x168C7080)
-#define GCPIGDHMCMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168C70B0)
+#define GCPIGDHMCMD_CTOR_OFFSET UNITYSDK_OFFSET(0x1740ED00)
+#define GCPIGDHMCMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1740ED30)
 
-inline static constexpr unsigned int GCPIGDHMCMD_TypeDefinitionIndex = 56752;
+inline static constexpr unsigned int GCPIGDHMCMD_TypeDefinitionIndex = 57881;
 
 	class GCPIGDHMCMD
 	{

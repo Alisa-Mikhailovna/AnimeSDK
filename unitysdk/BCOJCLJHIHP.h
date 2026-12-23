@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/StringHash.h"
-#include "unitysdk/BCOJCLJHIHP_KBLBKFGCEOO.h"
+#include "unitysdk/BCOJCLJHIHP_BGCMJHCOADF.h"
 class KOCDIMHKAMH;
 class PJJEJBLIDHH;
 namespace Google::Protobuf::Collections { template <typename T> class RepeatedField_1; }
@@ -14,25 +14,25 @@ namespace System { class String; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BCOJCLJHIHP_CTOR_OFFSET UNITYSDK_OFFSET(0x170AFE80)
-#define BCOJCLJHIHP_IDODFDKIFEB_OFFSET UNITYSDK_OFFSET(0x170B10F0)
-#define BCOJCLJHIHP_ILCIPIBLPBM_OFFSET UNITYSDK_OFFSET(0x170B0CC0)
-#define BCOJCLJHIHP_KCHJNMPPFIP_OFFSET UNITYSDK_OFFSET(0x170B1030)
-#define BCOJCLJHIHP_MBHCNECCAKI_OFFSET UNITYSDK_OFFSET(0x170B0FA0)
-#define BCOJCLJHIHP_ODANKLKFABG_OFFSET UNITYSDK_OFFSET(0x170B0A60)
-#define BCOJCLJHIHP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170B0870)
+#define BCOJCLJHIHP_CTOR_OFFSET UNITYSDK_OFFSET(0xBB1A080)
+#define BCOJCLJHIHP_IDODFDKIFEB_OFFSET UNITYSDK_OFFSET(0xBB1B2E0)
+#define BCOJCLJHIHP_ILCIPIBLPBM_OFFSET UNITYSDK_OFFSET(0xBB1AEC0)
+#define BCOJCLJHIHP_KCHJNMPPFIP_OFFSET UNITYSDK_OFFSET(0xBB1B230)
+#define BCOJCLJHIHP_MBHCNECCAKI_OFFSET UNITYSDK_OFFSET(0xBB1B1A0)
+#define BCOJCLJHIHP_ODANKLKFABG_OFFSET UNITYSDK_OFFSET(0xBB1AC60)
+#define BCOJCLJHIHP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB1AA70)
 
-inline static constexpr unsigned int BCOJCLJHIHP_TypeDefinitionIndex = 56629;
+inline static constexpr unsigned int BCOJCLJHIHP_TypeDefinitionIndex = 57758;
 
 	class BCOJCLJHIHP
 	{
 	public:
 		::Il2CppArray<::System::String*>* LAMMOGGABKD; // 0x28
-		::System::Collections::Generic::List_1<::System::Object*>* MLDKIJFCBGF; // 0x30
+		::System::Comparison_1<::System::Object*>* OPOPFDFJIAE; // 0x30
 		::Il2CppArray<::RPG::GameCore::StringHash>* BJILIDMMDLD; // 0x38
-		::System::Comparison_1<::System::Object*>* OPOPFDFJIAE; // 0x40
-		::RPG::GameCore::StringHash ACHIMJEIALE; // 0x48
-		::System::UInt32 PIOGECOLFBA; // 0x4C
+		::System::Collections::Generic::List_1<::System::Object*>* MLDKIJFCBGF; // 0x40
+		::System::UInt32 PIOGECOLFBA; // 0x48
+		::RPG::GameCore::StringHash ACHIMJEIALE; // 0x4C
 		// static const ::System::Object BPDEBGHKKJL; // 0x0
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::PJJEJBLIDHH* a2)
 		{
@@ -59,9 +59,9 @@ inline static constexpr unsigned int BCOJCLJHIHP_TypeDefinitionIndex = 56629;
 			return ((::System::Boolean(*)(::PVOID, ::RPG::PoolList_1<::RPG::GameCore::BattleGridFightAvatarData*>*, ::System::UInt32))((::PBYTE)hIl2Cpp + BCOJCLJHIHP_KCHJNMPPFIP_OFFSET))(this, a1, a2);
 		}
 
-		::System::Int32 IDODFDKIFEB(::BCOJCLJHIHP_KBLBKFGCEOO a1, ::BCOJCLJHIHP_KBLBKFGCEOO a2)
+		::System::Int32 IDODFDKIFEB(::BCOJCLJHIHP_BGCMJHCOADF a1, ::BCOJCLJHIHP_BGCMJHCOADF a2)
 		{
-			return ((::System::Int32(*)(::PVOID, ::BCOJCLJHIHP_KBLBKFGCEOO, ::BCOJCLJHIHP_KBLBKFGCEOO))((::PBYTE)hIl2Cpp + BCOJCLJHIHP_IDODFDKIFEB_OFFSET))(this, a1, a2);
+			return ((::System::Int32(*)(::PVOID, ::BCOJCLJHIHP_BGCMJHCOADF, ::BCOJCLJHIHP_BGCMJHCOADF))((::PBYTE)hIl2Cpp + BCOJCLJHIHP_IDODFDKIFEB_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void ODANKLKFABG()

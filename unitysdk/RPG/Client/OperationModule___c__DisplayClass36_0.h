@@ -4,19 +4,19 @@
 class GHHJNCOAIJF;
 namespace System { class String; }
 
-#define RPG_CLIENT_OPERATIONMODULE___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4A9EA0)
-#define RPG_CLIENT_OPERATIONMODULE___C__DISPLAYCLASS36_0__SETUPHTTPAUTHKEYPROMISED_B__0_OFFSET UNITYSDK_OFFSET(0xE4AC6F0)
+#define RPG_CLIENT_OPERATIONMODULE___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE60C70)
+#define RPG_CLIENT_OPERATIONMODULE___C__DISPLAYCLASS36_0__SETUPHTTPAUTHKEYPROMISED_B__0_OFFSET UNITYSDK_OFFSET(0xEE634C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OperationModule___c__DisplayClass36_0_TypeDefinitionIndex = 68356;
+	inline static constexpr unsigned int OperationModule___c__DisplayClass36_0_TypeDefinitionIndex = 69548;
 
 	class OperationModule___c__DisplayClass36_0 : public ::System::Object
 	{
 	public:
 		::System::String* signType; // 0x10
-		::System::String* appID; // 0x18
-		::System::String* authKeyVer; // 0x20
+		::System::String* authKeyVer; // 0x18
+		::System::String* appID; // 0x20
 		::GHHJNCOAIJF* req; // 0x28
 		::System::Void _ctor()
 		{

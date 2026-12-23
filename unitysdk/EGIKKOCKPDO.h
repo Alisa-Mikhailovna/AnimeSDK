@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RecordEntityFormationIndex; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EGIKKOCKPDO_CTOR_OFFSET UNITYSDK_OFFSET(0x152F0550)
-#define EGIKKOCKPDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x152F0580)
+#define EGIKKOCKPDO_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE7E30)
+#define EGIKKOCKPDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BE7E60)
 
-inline static constexpr unsigned int EGIKKOCKPDO_TypeDefinitionIndex = 56465;
+inline static constexpr unsigned int EGIKKOCKPDO_TypeDefinitionIndex = 57594;
 
 	class EGIKKOCKPDO
 	{

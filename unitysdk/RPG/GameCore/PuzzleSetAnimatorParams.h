@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PuzzleAnimatorParam; }
 namespace RPG::GameCore { class PuzzleSetAnimatorParams; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PUZZLESETANIMATORPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB76550)
-#define RPG_GAMECORE_PUZZLESETANIMATORPARAMS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB76580)
-#define RPG_GAMECORE_PUZZLESETANIMATORPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB76500)
+#define RPG_GAMECORE_PUZZLESETANIMATORPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4E370)
+#define RPG_GAMECORE_PUZZLESETANIMATORPARAMS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA4E3A0)
+#define RPG_GAMECORE_PUZZLESETANIMATORPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA4E320)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PuzzleSetAnimatorParams_TypeDefinitionIndex = 22632;
+	inline static constexpr unsigned int PuzzleSetAnimatorParams_TypeDefinitionIndex = 23279;
 
 	class PuzzleSetAnimatorParams : public ::RPG::GameCore::TaskConfig
 	{

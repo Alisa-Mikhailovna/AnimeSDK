@@ -15,128 +15,129 @@ namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Texture3D; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define JKAPOEEJGNO_AIEKBLJLAEF_OFFSET UNITYSDK_OFFSET(0xBA36480)
-#define JKAPOEEJGNO_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA38830)
-#define JKAPOEEJGNO_CFNGGIMFDGA_OFFSET UNITYSDK_OFFSET(0xBA35A10)
-#define JKAPOEEJGNO_CIKBONOLELF_OFFSET UNITYSDK_OFFSET(0xBA37B50)
-#define JKAPOEEJGNO_CNKNPNOPPDI_OFFSET UNITYSDK_OFFSET(0xBA354D0)
-#define JKAPOEEJGNO_CTOR_OFFSET UNITYSDK_OFFSET(0xBA353B0)
-#define JKAPOEEJGNO_DIOEAJEHHND_OFFSET UNITYSDK_OFFSET(0xBA36050)
-#define JKAPOEEJGNO_DODKPEFHMKD_OFFSET UNITYSDK_OFFSET(0xBA35CF0)
-#define JKAPOEEJGNO_EGHIJHLMLPD_OFFSET UNITYSDK_OFFSET(0xBA358A0)
-#define JKAPOEEJGNO_EPNDKBCOFCB_OFFSET UNITYSDK_OFFSET(0xBA37C80)
-#define JKAPOEEJGNO_GFMMGCKHIGA_OFFSET UNITYSDK_OFFSET(0xBA37730)
-#define JKAPOEEJGNO_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xBA35270)
-#define JKAPOEEJGNO_GGHJOALJAAH_OFFSET UNITYSDK_OFFSET(0xBA35420)
-#define JKAPOEEJGNO_GPLLONMEDAC_OFFSET UNITYSDK_OFFSET(0xBA37610)
-#define JKAPOEEJGNO_HMLFLEPBAIM_OFFSET UNITYSDK_OFFSET(0xBA377F0)
-#define JKAPOEEJGNO_IAHHCHGCGLM_OFFSET UNITYSDK_OFFSET(0xBA355C0)
-#define JKAPOEEJGNO_KODAMGFMJPL_OFFSET UNITYSDK_OFFSET(0xBA35CA0)
-#define JKAPOEEJGNO_LLFMDAEMNJP_OFFSET UNITYSDK_OFFSET(0xBA359D0)
-#define JKAPOEEJGNO_MCGPMBKJPLA_OFFSET UNITYSDK_OFFSET(0xBA37970)
-#define JKAPOEEJGNO_NOPCLLMFHHG_OFFSET UNITYSDK_OFFSET(0xBA35B70)
+#define JKAPOEEJGNO_AIEKBLJLAEF_OFFSET UNITYSDK_OFFSET(0xC122D10)
+#define JKAPOEEJGNO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1250C0)
+#define JKAPOEEJGNO_CFNGGIMFDGA_OFFSET UNITYSDK_OFFSET(0xC1222B0)
+#define JKAPOEEJGNO_CIKBONOLELF_OFFSET UNITYSDK_OFFSET(0xC1243E0)
+#define JKAPOEEJGNO_CNKNPNOPPDI_OFFSET UNITYSDK_OFFSET(0xC121D70)
+#define JKAPOEEJGNO_CTOR_OFFSET UNITYSDK_OFFSET(0xC121C50)
+#define JKAPOEEJGNO_DIOEAJEHHND_OFFSET UNITYSDK_OFFSET(0xC1228E0)
+#define JKAPOEEJGNO_DODKPEFHMKD_OFFSET UNITYSDK_OFFSET(0xC122580)
+#define JKAPOEEJGNO_EGHIJHLMLPD_OFFSET UNITYSDK_OFFSET(0xC122140)
+#define JKAPOEEJGNO_EPNDKBCOFCB_OFFSET UNITYSDK_OFFSET(0xC124510)
+#define JKAPOEEJGNO_GFMMGCKHIGA_OFFSET UNITYSDK_OFFSET(0xC123FC0)
+#define JKAPOEEJGNO_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xC121B10)
+#define JKAPOEEJGNO_GGHJOALJAAH_OFFSET UNITYSDK_OFFSET(0xC121CC0)
+#define JKAPOEEJGNO_GPLLONMEDAC_OFFSET UNITYSDK_OFFSET(0xC123EA0)
+#define JKAPOEEJGNO_HMLFLEPBAIM_OFFSET UNITYSDK_OFFSET(0xC124080)
+#define JKAPOEEJGNO_IAHHCHGCGLM_OFFSET UNITYSDK_OFFSET(0xC121E60)
+#define JKAPOEEJGNO_KODAMGFMJPL_OFFSET UNITYSDK_OFFSET(0xC122530)
+#define JKAPOEEJGNO_LLFMDAEMNJP_OFFSET UNITYSDK_OFFSET(0xC122270)
+#define JKAPOEEJGNO_MCGPMBKJPLA_OFFSET UNITYSDK_OFFSET(0xC124200)
+#define JKAPOEEJGNO_NOPCLLMFHHG_OFFSET UNITYSDK_OFFSET(0xC122400)
 
-inline static constexpr unsigned int JKAPOEEJGNO_TypeDefinitionIndex = 50708;
+inline static constexpr unsigned int JKAPOEEJGNO_TypeDefinitionIndex = 51565;
 
 	class JKAPOEEJGNO : public ::System::Object
 	{
 	public:
-		::UnityEngine::ComputeBuffer* KKFHKKCCDIH; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::EnvWindTriggerBehavior*>* BHEKEAFCDHK; // 0x18
-		::UnityEngine::Texture3D* KJPKOMPGFBP; // 0x20
+		::System::Collections::Generic::List_1<::RPG::Client::EnvWindTriggerBehavior*>* BHEKEAFCDHK; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::EnvWindReceiverBehavior*>* HJMDECCDGCP; // 0x18
+		::UnityEngine::ComputeShader* KOECHKLKMLL; // 0x20
 		::UnityEngine::RenderTexture* HFKKKDIPMLI; // 0x28
-		::UnityEngine::ComputeShader* KOECHKLKMLL; // 0x30
-		::System::Collections::Generic::List_1<::RPG::Client::EnvWindReceiverBehavior*>* HJMDECCDGCP; // 0x38
-		::System::Int32 IFHNOFMLLPC; // 0x40
-		::UnityEngine::Vector3Int JHGMJEJDPOC; // 0x44
-		::UnityEngine::Vector4 GLJNDCGOANC; // 0x50
-		::UnityEngine::Vector3 FOALPCMNMOI; // 0x60
-		::UnityEngine::Vector3 CHNAOPLBFIB; // 0x6C
-		::System::Boolean POJPJLJPDEJ; // 0x78
-		::System::Boolean PFNKIIHONLI; // 0x79
+		::UnityEngine::Texture3D* KJPKOMPGFBP; // 0x30
+		::UnityEngine::ComputeBuffer* KKFHKKCCDIH; // 0x38
+		::UnityEngine::Vector3 CHNAOPLBFIB; // 0x40
+		::System::Int32 IFHNOFMLLPC; // 0x4C
+		::System::Boolean POJPJLJPDEJ; // 0x50
+		::System::Boolean PFNKIIHONLI; // 0x51
+		::System::Byte _padding0[0x2];
+		::UnityEngine::Vector3 FOALPCMNMOI; // 0x54
+		::UnityEngine::Vector4 GLJNDCGOANC; // 0x60
+		::UnityEngine::Vector3Int JHGMJEJDPOC; // 0x70
 		static ::JKAPOEEJGNO** StaticGet_FLMODBLFAGD()
 		{
-			return (::JKAPOEEJGNO**)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x10C70);
-		}
-
-		static ::System::Int32* StaticGet_LNFPGLEOBKP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x36F0);
-		}
-
-		static ::System::Int32* StaticGet_KPOLLAIGBMA()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x36F4);
-		}
-
-		static ::System::Int32* StaticGet_GCELPBDCIEH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x36F8);
-		}
-
-		static ::System::Int32* StaticGet_PFBMMNLMGJG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x36FC);
-		}
-
-		static ::System::Int32* StaticGet_DFGBCDBAFGH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3700);
-		}
-
-		static ::System::Int32* StaticGet_DPJKMHLAIPL()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3704);
-		}
-
-		static ::System::Int32* StaticGet_PDCBJLNLPHH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3708);
-		}
-
-		static ::System::Int32* StaticGet_ODIBIIFNFAJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x370C);
-		}
-
-		static ::System::Int32* StaticGet_MHBDOAPDKMM()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3710);
-		}
-
-		static ::System::Int32* StaticGet_ENBFKGFGKPG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3714);
-		}
-
-		static ::UnityEngine::Vector3Int* StaticGet_CMDKLBINEEG()
-		{
-			return (::UnityEngine::Vector3Int*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3718);
-		}
-
-		static ::System::Int32* StaticGet_EIOKMHMOBLN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3724);
-		}
-
-		static ::System::Int32* StaticGet_DCEDIGGAIMN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3728);
-		}
-
-		static ::UnityEngine::Vector3Int* StaticGet_LADHFHDECHH()
-		{
-			return (::UnityEngine::Vector3Int*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x372C);
+			return (::JKAPOEEJGNO**)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x4380);
 		}
 
 		static ::System::Int32* StaticGet_HLLGKCPBENO()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3738);
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3040);
+		}
+
+		static ::UnityEngine::Vector3Int* StaticGet_CMDKLBINEEG()
+		{
+			return (::UnityEngine::Vector3Int*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3044);
+		}
+
+		static ::System::Int32* StaticGet_ODIBIIFNFAJ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3050);
+		}
+
+		static ::System::Int32* StaticGet_MHBDOAPDKMM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3054);
+		}
+
+		static ::System::Int32* StaticGet_KPOLLAIGBMA()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3058);
+		}
+
+		static ::System::Int32* StaticGet_PDCBJLNLPHH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x305C);
+		}
+
+		static ::UnityEngine::Vector3Int* StaticGet_LADHFHDECHH()
+		{
+			return (::UnityEngine::Vector3Int*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3060);
+		}
+
+		static ::System::Int32* StaticGet_GCELPBDCIEH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x306C);
 		}
 
 		static ::System::Int32* StaticGet_NFBBNMPCEPN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x373C);
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3070);
+		}
+
+		static ::System::Int32* StaticGet_DPJKMHLAIPL()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3074);
+		}
+
+		static ::System::Int32* StaticGet_LNFPGLEOBKP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3078);
+		}
+
+		static ::System::Int32* StaticGet_DFGBCDBAFGH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x307C);
+		}
+
+		static ::System::Int32* StaticGet_EIOKMHMOBLN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3080);
+		}
+
+		static ::System::Int32* StaticGet_ENBFKGFGKPG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3084);
+		}
+
+		static ::System::Int32* StaticGet_PFBMMNLMGJG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x3088);
+		}
+
+		static ::System::Int32* StaticGet_DCEDIGGAIMN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JKAPOEEJGNO")->GetStaticField(0x308C);
 		}
 
 		::System::Void _ctor()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTargetValid; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EOFCKCECPCI_CTOR_OFFSET UNITYSDK_OFFSET(0x164CFFC0)
-#define EOFCKCECPCI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164CFFF0)
+#define EOFCKCECPCI_CTOR_OFFSET UNITYSDK_OFFSET(0x16F9EF50)
+#define EOFCKCECPCI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F9EF80)
 
-inline static constexpr unsigned int EOFCKCECPCI_TypeDefinitionIndex = 55858;
+inline static constexpr unsigned int EOFCKCECPCI_TypeDefinitionIndex = 56987;
 
 	class EOFCKCECPCI
 	{

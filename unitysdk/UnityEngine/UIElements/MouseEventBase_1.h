@@ -6,7 +6,7 @@ namespace UnityEngine::UIElements { class IPointerEvent; }
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int MouseEventBase_1_TypeDefinitionIndex = 5967;
+	inline static constexpr unsigned int MouseEventBase_1_TypeDefinitionIndex = 5980;
 
 	template <typename T>
 	class MouseEventBase_1

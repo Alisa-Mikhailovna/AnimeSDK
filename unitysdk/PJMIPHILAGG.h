@@ -7,21 +7,21 @@ class FCOEMCEDLNL;
 class PJMIPHILAGG;
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define PJMIPHILAGG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5025C0)
-#define PJMIPHILAGG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5025D0)
-#define PJMIPHILAGG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E502580)
+#define PJMIPHILAGG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F39B300)
+#define PJMIPHILAGG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F39B310)
+#define PJMIPHILAGG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F39B2C0)
 
-inline static constexpr unsigned int PJMIPHILAGG_TypeDefinitionIndex = 21873;
+inline static constexpr unsigned int PJMIPHILAGG_TypeDefinitionIndex = 22520;
 
 	class PJMIPHILAGG : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
 		::RPG::GameCore::ComicDessertLinearMoveMode HJKLGDDJDJP; // 0x20
-		::RPG::GameCore::CharacterMotionFlag FPHBEHJJBIA; // 0x24
-		::System::Single MLPAPEJNLGM; // 0x28
-		::System::Boolean AKBANOIOHDP; // 0x2C
-		::System::Boolean JPHFDCIAAGM; // 0x2D
+		::System::Single MLPAPEJNLGM; // 0x24
+		::RPG::GameCore::CharacterMotionFlag FPHBEHJJBIA; // 0x28
+		::System::Boolean JPHFDCIAAGM; // 0x2C
+		::System::Boolean AKBANOIOHDP; // 0x2D
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PJMIPHILAGG_CTOR_OFFSET))(this);

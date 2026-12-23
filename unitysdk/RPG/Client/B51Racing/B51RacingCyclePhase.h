@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingCyclePhase_TypeDefinitionIndex = 84487;
+	inline static constexpr unsigned int B51RacingCyclePhase_TypeDefinitionIndex = 87159;
 
 	enum class B51RacingCyclePhase : ::System::Int32
 	{

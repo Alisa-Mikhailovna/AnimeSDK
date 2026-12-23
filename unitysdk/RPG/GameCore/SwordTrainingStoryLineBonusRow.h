@@ -5,22 +5,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwordTrainingStoryLineBonusRow; }
 
-#define RPG_GAMECORE_SWORDTRAININGSTORYLINEBONUSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFE300)
-#define RPG_GAMECORE_SWORDTRAININGSTORYLINEBONUSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDFE020)
+#define RPG_GAMECORE_SWORDTRAININGSTORYLINEBONUSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA7F20)
+#define RPG_GAMECORE_SWORDTRAININGSTORYLINEBONUSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCA7C40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingStoryLineBonusRow_TypeDefinitionIndex = 12523;
+	inline static constexpr unsigned int SwordTrainingStoryLineBonusRow_TypeDefinitionIndex = 12888;
 
 	class SwordTrainingStoryLineBonusRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::Client::TextID>* EffectDescList; // 0x10
-		::RPG::Client::TextID EffectDesc1; // 0x18
-		::RPG::Client::TextID EffectDesc3; // 0x28
-		::System::UInt32 StoryLineNum; // 0x38
+		::RPG::Client::TextID EffectDesc2; // 0x18
+		::System::UInt32 StoryLineNum; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID EffectDesc2; // 0x40
+		::RPG::Client::TextID EffectDesc3; // 0x30
+		::RPG::Client::TextID EffectDesc1; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SWORDTRAININGSTORYLINEBONUSROW_CTOR_OFFSET))(this);

@@ -4,18 +4,18 @@
 class CGFMDMPCKDN;
 namespace System { class Object; }
 
-#define CGFMDMPCKDN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F376AD0)
-#define CGFMDMPCKDN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F376B10)
-#define CGFMDMPCKDN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F376B20)
+#define CGFMDMPCKDN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202441D0)
+#define CGFMDMPCKDN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20244210)
+#define CGFMDMPCKDN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20244220)
 
-inline static constexpr unsigned int CGFMDMPCKDN___c_TypeDefinitionIndex = 35187;
+inline static constexpr unsigned int CGFMDMPCKDN___c_TypeDefinitionIndex = 35945;
 
 	class CGFMDMPCKDN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB9B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59050);
 		}
 
 		static ::System::Void _cctor()

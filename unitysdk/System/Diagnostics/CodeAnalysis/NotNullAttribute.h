@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_DIAGNOSTICS_CODEANALYSIS_NOTNULLATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x209407E0)
+#define SYSTEM_DIAGNOSTICS_CODEANALYSIS_NOTNULLATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21837780)
 
 namespace System::Diagnostics::CodeAnalysis
 {
-	inline static constexpr unsigned int NotNullAttribute_TypeDefinitionIndex = 6085;
+	inline static constexpr unsigned int NotNullAttribute_TypeDefinitionIndex = 6098;
 
 	class NotNullAttribute : public ::System::Attribute
 	{

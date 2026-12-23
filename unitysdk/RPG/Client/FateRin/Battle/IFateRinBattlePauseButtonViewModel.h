@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattlePauseButtonViewModel_TypeDefinitionIndex = 83727;
+	inline static constexpr unsigned int IFateRinBattlePauseButtonViewModel_TypeDefinitionIndex = 85654;
 
 	class IFateRinBattlePauseButtonViewModel
 	{

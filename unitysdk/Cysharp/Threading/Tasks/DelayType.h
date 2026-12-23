@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int DelayType_TypeDefinitionIndex = 39288;
+	inline static constexpr unsigned int DelayType_TypeDefinitionIndex = 39947;
 
 	enum class DelayType : ::System::Int32
 	{

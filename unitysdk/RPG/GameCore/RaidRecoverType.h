@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RaidRecoverType_TypeDefinitionIndex = 14743;
+	inline static constexpr unsigned int RaidRecoverType_TypeDefinitionIndex = 15111;
 
 	enum class RaidRecoverType : ::System::Int32
 	{

@@ -6,12 +6,12 @@
 namespace RPG::GameCore { class AdventureSkillData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENTURESKILLSLOTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF002CE0)
-#define RPG_GAMECORE_ADVENTURESKILLSLOTDATA_GET_SKILLINDEX_OFFSET UNITYSDK_OFFSET(0xEFFD930)
+#define RPG_GAMECORE_ADVENTURESKILLSLOTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF9FB920)
+#define RPG_GAMECORE_ADVENTURESKILLSLOTDATA_GET_SKILLINDEX_OFFSET UNITYSDK_OFFSET(0xF9D8260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureSkillSlotData_TypeDefinitionIndex = 58085;
+	inline static constexpr unsigned int AdventureSkillSlotData_TypeDefinitionIndex = 59217;
 
 	class AdventureSkillSlotData : public ::System::Object
 	{

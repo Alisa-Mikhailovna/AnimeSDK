@@ -3,22 +3,22 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define HFBBHIFENPI_CTOR_OFFSET UNITYSDK_OFFSET(0x16BACD10)
-#define HFBBHIFENPI_GET_ADDSCORE_OFFSET UNITYSDK_OFFSET(0x16BACD30)
-#define HFBBHIFENPI_GET_SOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0x16BACD80)
-#define HFBBHIFENPI_GET_WORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x16BACD50)
-#define HFBBHIFENPI_SET_ADDSCORE_OFFSET UNITYSDK_OFFSET(0x16BACD40)
-#define HFBBHIFENPI_SET_SOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0x16BACD90)
-#define HFBBHIFENPI_SET_WORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x16BACD70)
+#define HFBBHIFENPI_CTOR_OFFSET UNITYSDK_OFFSET(0x1771DFF0)
+#define HFBBHIFENPI_GET_ADDSCORE_OFFSET UNITYSDK_OFFSET(0x1771E010)
+#define HFBBHIFENPI_GET_SOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0x1771E060)
+#define HFBBHIFENPI_GET_WORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x1771E030)
+#define HFBBHIFENPI_SET_ADDSCORE_OFFSET UNITYSDK_OFFSET(0x1771E020)
+#define HFBBHIFENPI_SET_SOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0x1771E070)
+#define HFBBHIFENPI_SET_WORLDPOSITION_OFFSET UNITYSDK_OFFSET(0x1771E050)
 
-inline static constexpr unsigned int HFBBHIFENPI_TypeDefinitionIndex = 84055;
+inline static constexpr unsigned int HFBBHIFENPI_TypeDefinitionIndex = 86715;
 
 	class HFBBHIFENPI : public ::System::Object
 	{
 	public:
-		::System::UInt32 _AddScore_k__BackingField; // 0x10
-		::System::Int32 _SourceRuntimeID_k__BackingField; // 0x14
-		::UnityEngine::Vector3 _WorldPosition_k__BackingField; // 0x18
+		::UnityEngine::Vector3 _WorldPosition_k__BackingField; // 0x10
+		::System::Int32 _SourceRuntimeID_k__BackingField; // 0x1C
+		::System::UInt32 _AddScore_k__BackingField; // 0x20
 		::System::Void _ctor(::System::UInt32 a1, ::UnityEngine::Vector3 a2, ::System::Int32 a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::UnityEngine::Vector3, ::System::Int32))((::PBYTE)hIl2Cpp + HFBBHIFENPI_CTOR_OFFSET))(this, a1, a2, a3);

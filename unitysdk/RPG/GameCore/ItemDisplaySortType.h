@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemDisplaySortType_TypeDefinitionIndex = 14044;
+	inline static constexpr unsigned int ItemDisplaySortType_TypeDefinitionIndex = 14410;
 
 	enum class ItemDisplaySortType : ::System::Int32
 	{

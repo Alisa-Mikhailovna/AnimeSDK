@@ -5,25 +5,25 @@ namespace RPG::Client { class MarbleSkill; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_MARBLEBALL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDFBAAC0)
-#define RPG_CLIENT_MARBLEBALL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDFBAB00)
-#define RPG_CLIENT_MARBLEBALL___C__GETSKILLS_B__28_0_OFFSET UNITYSDK_OFFSET(0xDFBAB10)
+#define RPG_CLIENT_MARBLEBALL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE97BFD0)
+#define RPG_CLIENT_MARBLEBALL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE97C010)
+#define RPG_CLIENT_MARBLEBALL___C__GETSKILLS_B__28_0_OFFSET UNITYSDK_OFFSET(0xE97C020)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MarbleBall___c_TypeDefinitionIndex = 67733;
+	inline static constexpr unsigned int MarbleBall___c_TypeDefinitionIndex = 68925;
 
 	class MarbleBall___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x59CC0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x518E0);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::MarbleSkill*>** StaticGet___9__28_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::MarbleSkill*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x59CC8);
+			return (::System::Comparison_1<::RPG::Client::MarbleSkill*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x518E8);
 		}
 
 		static ::System::Void _cctor()

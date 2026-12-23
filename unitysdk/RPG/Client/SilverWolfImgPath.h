@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_SILVERWOLFIMGPATH_CTOR_1_OFFSET UNITYSDK_OFFSET(0xEB2E970)
-#define RPG_CLIENT_SILVERWOLFIMGPATH_CTOR_OFFSET UNITYSDK_OFFSET(0xEB2F610)
+#define RPG_CLIENT_SILVERWOLFIMGPATH_CTOR_1_OFFSET UNITYSDK_OFFSET(0xF4E8AA0)
+#define RPG_CLIENT_SILVERWOLFIMGPATH_CTOR_OFFSET UNITYSDK_OFFSET(0xF4E9740)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SilverWolfImgPath_TypeDefinitionIndex = 69908;
+	inline static constexpr unsigned int SilverWolfImgPath_TypeDefinitionIndex = 71110;
 
 	class SilverWolfImgPath : public ::System::Object
 	{
 	public:
-		::System::String* FigurePath; // 0x10
-		::System::String* IconPath; // 0x18
+		::System::String* IconPath; // 0x10
+		::System::String* FigurePath; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_SILVERWOLFIMGPATH_CTOR_OFFSET))(this);

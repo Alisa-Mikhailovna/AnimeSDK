@@ -5,18 +5,19 @@
 class FCOEMCEDLNL;
 class IJKJKBNNMBO;
 
-#define IJKJKBNNMBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0FD6D0)
-#define IJKJKBNNMBO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E0FD6E0)
-#define IJKJKBNNMBO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0FD6A0)
+#define IJKJKBNNMBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF86780)
+#define IJKJKBNNMBO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF86790)
+#define IJKJKBNNMBO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF86750)
 
-inline static constexpr unsigned int IJKJKBNNMBO_TypeDefinitionIndex = 21832;
+inline static constexpr unsigned int IJKJKBNNMBO_TypeDefinitionIndex = 22479;
 
 	class IJKJKBNNMBO : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::Client::TextID ONLODCLDLIO; // 0x18
-		::RPG::Client::TextID EONCGACNBFG; // 0x28
-		::System::Boolean IOBCIMIPEOM; // 0x38
+		::System::Boolean IOBCIMIPEOM; // 0x28
+		::System::Byte _padding0[0x7];
+		::RPG::Client::TextID EONCGACNBFG; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IJKJKBNNMBO_CTOR_OFFSET))(this);

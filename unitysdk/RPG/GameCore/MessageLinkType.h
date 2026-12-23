@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MessageLinkType_TypeDefinitionIndex = 14625;
+	inline static constexpr unsigned int MessageLinkType_TypeDefinitionIndex = 14991;
 
 	enum class MessageLinkType : ::System::Int32
 	{

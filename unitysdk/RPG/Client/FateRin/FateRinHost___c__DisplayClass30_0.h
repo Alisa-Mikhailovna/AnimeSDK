@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_FATERIN_FATERINHOST___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD926410)
-#define RPG_CLIENT_FATERIN_FATERINHOST___C__DISPLAYCLASS30_0__PLAYEASTEREGGPERFORMANCE_B__0_OFFSET UNITYSDK_OFFSET(0xD927BA0)
+#define RPG_CLIENT_FATERIN_FATERINHOST___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE26B5B0)
+#define RPG_CLIENT_FATERIN_FATERINHOST___C__DISPLAYCLASS30_0__PLAYEASTEREGGPERFORMANCE_B__0_OFFSET UNITYSDK_OFFSET(0xE26CD50)
 
 namespace RPG::Client::FateRin
 {
-	inline static constexpr unsigned int FateRinHost___c__DisplayClass30_0_TypeDefinitionIndex = 83310;
+	inline static constexpr unsigned int FateRinHost___c__DisplayClass30_0_TypeDefinitionIndex = 85237;
 
 	class FateRinHost___c__DisplayClass30_0 : public ::System::Object
 	{

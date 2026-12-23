@@ -6,20 +6,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMiracleEffectRow; }
 
-#define RPG_GAMECORE_ROGUEMIRACLEEFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC25890)
-#define RPG_GAMECORE_ROGUEMIRACLEEFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC25640)
+#define RPG_GAMECORE_ROGUEMIRACLEEFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FACCA70)
+#define RPG_GAMECORE_ROGUEMIRACLEEFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FACC820)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMiracleEffectRow_TypeDefinitionIndex = 14855;
+	inline static constexpr unsigned int RogueMiracleEffectRow_TypeDefinitionIndex = 15223;
 
 	class RogueMiracleEffectRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x10
-		::System::UInt32 MiracleEffectID; // 0x18
+		::RPG::Client::TextID MiracleDesc; // 0x18
+		::System::UInt32 MiracleEffectID; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID MiracleDesc; // 0x20
 		::RPG::Client::TextID MiracleDynamicHint; // 0x30
 		::System::Void _ctor()
 		{

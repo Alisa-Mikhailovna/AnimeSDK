@@ -7,12 +7,12 @@ namespace RPG::GameCore::Match3 { class MatchThree1v1AILevelConfig; }
 namespace RPG::GameCore::Match3 { class MatchThree1v1AIPropPriorityConfig; }
 namespace RPG::GameCore::Match3 { class MatchThree1v1AIScoreAspectConfig; }
 
-#define RPG_GAMECORE_MATCH3_MATCHTHREE1V1AICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA69CF0)
-#define RPG_GAMECORE_MATCH3_MATCHTHREE1V1AICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA68DF0)
+#define RPG_GAMECORE_MATCH3_MATCHTHREE1V1AICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F914150)
+#define RPG_GAMECORE_MATCH3_MATCHTHREE1V1AICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F913250)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int MatchThree1v1AIConfig_TypeDefinitionIndex = 25431;
+	inline static constexpr unsigned int MatchThree1v1AIConfig_TypeDefinitionIndex = 26089;
 
 	class MatchThree1v1AIConfig : public ::RPG::GameCore::JsonConfig
 	{

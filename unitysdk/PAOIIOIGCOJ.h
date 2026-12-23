@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LJFHKAJPFNE;
 
-#define PAOIIOIGCOJ_AGMANDJBGJJ_OFFSET UNITYSDK_OFFSET(0xC8DD040)
-#define PAOIIOIGCOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CA040)
+#define PAOIIOIGCOJ_AGMANDJBGJJ_OFFSET UNITYSDK_OFFSET(0xD0EA400)
+#define PAOIIOIGCOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD0EA3F0)
 
-inline static constexpr unsigned int PAOIIOIGCOJ_TypeDefinitionIndex = 75908;
+inline static constexpr unsigned int PAOIIOIGCOJ_TypeDefinitionIndex = 77140;
 
 	class PAOIIOIGCOJ : public ::System::Object
 	{

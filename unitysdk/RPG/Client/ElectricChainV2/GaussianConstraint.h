@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/ElectricChainV2/Constraint.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define RPG_CLIENT_ELECTRICCHAINV2_GAUSSIANCONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0xD749130)
-#define RPG_CLIENT_ELECTRICCHAINV2_GAUSSIANCONSTRAINT_PKGJKCHPMJF_OFFSET UNITYSDK_OFFSET(0xD749040)
+#define RPG_CLIENT_ELECTRICCHAINV2_GAUSSIANCONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0xE0DFFC0)
+#define RPG_CLIENT_ELECTRICCHAINV2_GAUSSIANCONSTRAINT_PKGJKCHPMJF_OFFSET UNITYSDK_OFFSET(0xE0DFED0)
 
 namespace RPG::Client::ElectricChainV2
 {
-	inline static constexpr unsigned int GaussianConstraint_TypeDefinitionIndex = 75730;
+	inline static constexpr unsigned int GaussianConstraint_TypeDefinitionIndex = 76961;
 
 	class GaussianConstraint : public ::RPG::Client::ElectricChainV2::Constraint
 	{

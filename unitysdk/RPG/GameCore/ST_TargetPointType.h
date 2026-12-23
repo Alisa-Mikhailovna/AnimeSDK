@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_TargetPointType_TypeDefinitionIndex = 24924;
+	inline static constexpr unsigned int ST_TargetPointType_TypeDefinitionIndex = 25578;
 
 	enum class ST_TargetPointType : ::System::Int32
 	{

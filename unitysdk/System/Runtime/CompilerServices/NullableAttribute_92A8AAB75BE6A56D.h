@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_NULLABLEATTRIBUTE_92A8AAB75BE6A56D_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCEA010)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_NULLABLEATTRIBUTE_92A8AAB75BE6A56D_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB05B50)
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int NullableAttribute_92A8AAB75BE6A56D_TypeDefinitionIndex = 6170;
+	inline static constexpr unsigned int NullableAttribute_92A8AAB75BE6A56D_TypeDefinitionIndex = 6183;
 
 	class NullableAttribute_92A8AAB75BE6A56D : public ::System::Attribute
 	{

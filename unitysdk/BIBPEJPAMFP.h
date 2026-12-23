@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define BIBPEJPAMFP_CTOR_OFFSET UNITYSDK_OFFSET(0xBE28290)
+#define BIBPEJPAMFP_CTOR_OFFSET UNITYSDK_OFFSET(0xC53F2D0)
 
-inline static constexpr unsigned int BIBPEJPAMFP_TypeDefinitionIndex = 56791;
+inline static constexpr unsigned int BIBPEJPAMFP_TypeDefinitionIndex = 57920;
 
 	class BIBPEJPAMFP : public ::System::Object
 	{

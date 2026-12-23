@@ -4,12 +4,12 @@
 namespace RPG::GameCore { class SkillCharacterComponent; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS142_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF1C2770)
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS142_0__GETFIRSTALLOWCHARMSKILL_B__0_OFFSET UNITYSDK_OFFSET(0xF1C2BB0)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS142_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFB417B0)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS142_0__GETFIRSTALLOWCHARMSKILL_B__0_OFFSET UNITYSDK_OFFSET(0xFB41BF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GamePlayStatic___c__DisplayClass142_0_TypeDefinitionIndex = 60290;
+	inline static constexpr unsigned int GamePlayStatic___c__DisplayClass142_0_TypeDefinitionIndex = 61426;
 
 	class GamePlayStatic___c__DisplayClass142_0 : public ::System::Object
 	{

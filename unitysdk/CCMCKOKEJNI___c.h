@@ -4,18 +4,18 @@
 class CCMCKOKEJNI;
 namespace System { class Object; }
 
-#define CCMCKOKEJNI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F33F060)
-#define CCMCKOKEJNI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F33F0A0)
-#define CCMCKOKEJNI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F33F0B0)
+#define CCMCKOKEJNI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2020C530)
+#define CCMCKOKEJNI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2020C570)
+#define CCMCKOKEJNI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2020C580)
 
-inline static constexpr unsigned int CCMCKOKEJNI___c_TypeDefinitionIndex = 31924;
+inline static constexpr unsigned int CCMCKOKEJNI___c_TypeDefinitionIndex = 32682;
 
 	class CCMCKOKEJNI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B5C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50AF0);
 		}
 
 		static ::System::Void _cctor()

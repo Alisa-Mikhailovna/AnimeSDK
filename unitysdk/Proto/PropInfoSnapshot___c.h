@@ -4,20 +4,20 @@
 namespace Proto { class PropInfoSnapshot; }
 namespace System { class Object; }
 
-#define PROTO_PROPINFOSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2DDEE0)
-#define PROTO_PROPINFOSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2DDF20)
-#define PROTO_PROPINFOSNAPSHOT___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F2DDF30)
+#define PROTO_PROPINFOSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201A6700)
+#define PROTO_PROPINFOSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201A6740)
+#define PROTO_PROPINFOSNAPSHOT___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x201A6750)
 
 namespace Proto
 {
-	inline static constexpr unsigned int PropInfoSnapshot___c_TypeDefinitionIndex = 26319;
+	inline static constexpr unsigned int PropInfoSnapshot___c_TypeDefinitionIndex = 26977;
 
 	class PropInfoSnapshot___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x519B0);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2F4A0);
 		}
 
 		static ::System::Void _cctor()

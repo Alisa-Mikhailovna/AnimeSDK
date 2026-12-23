@@ -1,0 +1,232 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/Client/UISkillIndex.h"
+#include "unitysdk/System/Object.h"
+class JGNCIONCKNN;
+class MMHPBKNKBGP;
+class NMNIJNNFPGP;
+class PCFGMEAFAFD;
+namespace RPG::GameCore { class GameEntity; }
+namespace RPG::GameCore { class SkillData; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
+
+#define MMHPBKNKBGP_LFKLEKMDBOI_AFOCNOKBNBH_OFFSET UNITYSDK_OFFSET(0xCA19060)
+#define MMHPBKNKBGP_LFKLEKMDBOI_APMIMOJBKNC_OFFSET UNITYSDK_OFFSET(0xCA15080)
+#define MMHPBKNKBGP_LFKLEKMDBOI_BEMCNJKMKCI_OFFSET UNITYSDK_OFFSET(0xCA1AA40)
+#define MMHPBKNKBGP_LFKLEKMDBOI_CDPDHKCJCHK_OFFSET UNITYSDK_OFFSET(0xCA13E90)
+#define MMHPBKNKBGP_LFKLEKMDBOI_CTOR_OFFSET UNITYSDK_OFFSET(0xCA13310)
+#define MMHPBKNKBGP_LFKLEKMDBOI_DBJIDJAMDHD_OFFSET UNITYSDK_OFFSET(0xCA13D50)
+#define MMHPBKNKBGP_LFKLEKMDBOI_DBLJDELIPBL_OFFSET UNITYSDK_OFFSET(0xCA1B360)
+#define MMHPBKNKBGP_LFKLEKMDBOI_DFPDIGIDFEH_OFFSET UNITYSDK_OFFSET(0xCA1AC60)
+#define MMHPBKNKBGP_LFKLEKMDBOI_DLMFGKFPJMC_OFFSET UNITYSDK_OFFSET(0xCA13EE0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_EOGFGGNHPKE_OFFSET UNITYSDK_OFFSET(0xCA1B9E0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_FEPAKPKAAID_OFFSET UNITYSDK_OFFSET(0xCA1A220)
+#define MMHPBKNKBGP_LFKLEKMDBOI_FMKBCHLBNDO_OFFSET UNITYSDK_OFFSET(0xCA15680)
+#define MMHPBKNKBGP_LFKLEKMDBOI_FNFDCIKHAFN_OFFSET UNITYSDK_OFFSET(0xCA1A360)
+#define MMHPBKNKBGP_LFKLEKMDBOI_GFDOLJFGLFG_OFFSET UNITYSDK_OFFSET(0xCA17730)
+#define MMHPBKNKBGP_LFKLEKMDBOI_GKDPAJKKKOA_OFFSET UNITYSDK_OFFSET(0xCA19F00)
+#define MMHPBKNKBGP_LFKLEKMDBOI_GOGJEBNGFHM_OFFSET UNITYSDK_OFFSET(0xCA1A010)
+#define MMHPBKNKBGP_LFKLEKMDBOI_HOJMGEKCMPK_OFFSET UNITYSDK_OFFSET(0xCA19EA0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_JFDALFNGGNK_OFFSET UNITYSDK_OFFSET(0xCA1A780)
+#define MMHPBKNKBGP_LFKLEKMDBOI_JNKMGENNMDJ_OFFSET UNITYSDK_OFFSET(0xCA1A8A0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_KKBDOOCICDG_OFFSET UNITYSDK_OFFSET(0xCA19DE0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_KKCEGMBJHDC_OFFSET UNITYSDK_OFFSET(0xCA19D80)
+#define MMHPBKNKBGP_LFKLEKMDBOI_KKHOMFOPFJA_OFFSET UNITYSDK_OFFSET(0xCA1ADB0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_KNNMHJMMBMO_OFFSET UNITYSDK_OFFSET(0xCA19F60)
+#define MMHPBKNKBGP_LFKLEKMDBOI_KOAEKIBHMBJ_OFFSET UNITYSDK_OFFSET(0xCA19D20)
+#define MMHPBKNKBGP_LFKLEKMDBOI_LAMPLMCBCLK_OFFSET UNITYSDK_OFFSET(0xCA13E00)
+#define MMHPBKNKBGP_LFKLEKMDBOI_LJKADDJPNNP_OFFSET UNITYSDK_OFFSET(0xCA191B0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_LKEFCMNJDJI_OFFSET UNITYSDK_OFFSET(0xCA19FC0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_LOBOGBACKKI_OFFSET UNITYSDK_OFFSET(0xCA1AAD0)
+#define MMHPBKNKBGP_LFKLEKMDBOI_LOKMDDMCADE_OFFSET UNITYSDK_OFFSET(0xCA13F40)
+#define MMHPBKNKBGP_LFKLEKMDBOI_MHJPFNGFEJP_OFFSET UNITYSDK_OFFSET(0xCA19E40)
+#define MMHPBKNKBGP_LFKLEKMDBOI_NJBDJBHEBAN_OFFSET UNITYSDK_OFFSET(0xCA18740)
+#define MMHPBKNKBGP_LFKLEKMDBOI_OJCAJJMAGLK_OFFSET UNITYSDK_OFFSET(0xCA15810)
+#define MMHPBKNKBGP_LFKLEKMDBOI_OMBMEAGNBNL_OFFSET UNITYSDK_OFFSET(0xCA1A810)
+#define MMHPBKNKBGP_LFKLEKMDBOI_PNJKFOILFOB_OFFSET UNITYSDK_OFFSET(0xCA18110)
+
+inline static constexpr unsigned int MMHPBKNKBGP_LFKLEKMDBOI_TypeDefinitionIndex = 75133;
+
+	class MMHPBKNKBGP_LFKLEKMDBOI : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::NMNIJNNFPGP*>* IDHLHLDCCCJ; // 0x10
+		::MMHPBKNKBGP* KJMDDAHEODL; // 0x18
+		::JGNCIONCKNN* DNPGNHJDODF; // 0x20
+		::NMNIJNNFPGP* LLMBPJJGEKA; // 0x28
+		::NMNIJNNFPGP* KCLHLGCIDEO; // 0x30
+		::NMNIJNNFPGP* OFCKIDDMCJE; // 0x38
+		::NMNIJNNFPGP* DLKHHOAIDDK; // 0x40
+		::NMNIJNNFPGP* CHPBLINMICK; // 0x48
+		::System::Void _ctor(::MMHPBKNKBGP* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::MMHPBKNKBGP*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_CTOR_OFFSET))(this, a1);
+		}
+
+		::NMNIJNNFPGP* KOAEKIBHMBJ()
+		{
+			return ((::NMNIJNNFPGP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_KOAEKIBHMBJ_OFFSET))(this);
+		}
+
+		::NMNIJNNFPGP* KKCEGMBJHDC()
+		{
+			return ((::NMNIJNNFPGP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_KKCEGMBJHDC_OFFSET))(this);
+		}
+
+		::NMNIJNNFPGP* KKBDOOCICDG()
+		{
+			return ((::NMNIJNNFPGP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_KKBDOOCICDG_OFFSET))(this);
+		}
+
+		::NMNIJNNFPGP* MHJPFNGFEJP()
+		{
+			return ((::NMNIJNNFPGP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_MHJPFNGFEJP_OFFSET))(this);
+		}
+
+		::NMNIJNNFPGP* HOJMGEKCMPK()
+		{
+			return ((::NMNIJNNFPGP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_HOJMGEKCMPK_OFFSET))(this);
+		}
+
+		::NMNIJNNFPGP* GKDPAJKKKOA()
+		{
+			return ((::NMNIJNNFPGP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_GKDPAJKKKOA_OFFSET))(this);
+		}
+
+		::NMNIJNNFPGP* KNNMHJMMBMO()
+		{
+			return ((::NMNIJNNFPGP*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_KNNMHJMMBMO_OFFSET))(this);
+		}
+
+		::System::Int32 LKEFCMNJDJI()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_LKEFCMNJDJI_OFFSET))(this);
+		}
+
+		::NMNIJNNFPGP* GOGJEBNGFHM(::RPG::Client::UISkillIndex a1)
+		{
+			return ((::NMNIJNNFPGP*(*)(::PVOID, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_GOGJEBNGFHM_OFFSET))(this, a1);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>* OMBMEAGNBNL(::RPG::Client::UISkillIndex a1)
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>*(*)(::PVOID, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_OMBMEAGNBNL_OFFSET))(this, a1);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>* JNKMGENNMDJ(::RPG::Client::UISkillIndex a1)
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>*(*)(::PVOID, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_JNKMGENNMDJ_OFFSET))(this, a1);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>* BEMCNJKMKCI()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_BEMCNJKMKCI_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>* LOBOGBACKKI()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_LOBOGBACKKI_OFFSET))(this);
+		}
+
+		::System::Void DBJIDJAMDHD(::NMNIJNNFPGP* a1, ::RPG::Client::UISkillIndex a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::NMNIJNNFPGP*, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_DBJIDJAMDHD_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void LAMPLMCBCLK(::NMNIJNNFPGP* a1, ::RPG::Client::UISkillIndex a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::NMNIJNNFPGP*, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_LAMPLMCBCLK_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void CDPDHKCJCHK(::NMNIJNNFPGP* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::NMNIJNNFPGP*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_CDPDHKCJCHK_OFFSET))(this, a1);
+		}
+
+		::System::Void DLMFGKFPJMC(::PCFGMEAFAFD* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::PCFGMEAFAFD*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_DLMFGKFPJMC_OFFSET))(this, a1);
+		}
+
+		::System::Void LOKMDDMCADE(::JGNCIONCKNN* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::JGNCIONCKNN*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_LOKMDDMCADE_OFFSET))(this, a1);
+		}
+
+		::System::Void APMIMOJBKNC(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_APMIMOJBKNC_OFFSET))(this, a1);
+		}
+
+		::System::Boolean FMKBCHLBNDO(::RPG::Client::UISkillIndex a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_FMKBCHLBNDO_OFFSET))(this, a1);
+		}
+
+		::System::Void AFOCNOKBNBH(::RPG::Client::UISkillIndex a1, ::RPG::GameCore::GameEntity* a2, ::RPG::GameCore::SkillData* a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UISkillIndex, ::RPG::GameCore::GameEntity*, ::RPG::GameCore::SkillData*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_AFOCNOKBNBH_OFFSET))(this, a1, a2, a3);
+		}
+
+		::System::Void NJBDJBHEBAN(::RPG::Client::UISkillIndex a1, ::System::Boolean a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UISkillIndex, ::System::Boolean))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_NJBDJBHEBAN_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void LJKADDJPNNP(::RPG::Client::UISkillIndex a1, ::RPG::Client::UISkillIndex a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UISkillIndex, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_LJKADDJPNNP_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void DFPDIGIDFEH(::RPG::Client::UISkillIndex a1, ::System::String* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UISkillIndex, ::System::String*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_DFPDIGIDFEH_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void KKHOMFOPFJA(::RPG::Client::UISkillIndex a1, ::RPG::GameCore::GameEntity* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UISkillIndex, ::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_KKHOMFOPFJA_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void DBLJDELIPBL(::RPG::Client::UISkillIndex a1, ::System::Boolean a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UISkillIndex, ::System::Boolean))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_DBLJDELIPBL_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void EOGFGGNHPKE()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_EOGFGGNHPKE_OFFSET))(this);
+		}
+
+		::RPG::Client::UISkillIndex PNJKFOILFOB(::RPG::Client::UISkillIndex a1)
+		{
+			return ((::RPG::Client::UISkillIndex(*)(::PVOID, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_PNJKFOILFOB_OFFSET))(this, a1);
+		}
+
+		::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>* OJCAJJMAGLK()
+		{
+			return ((::System::Collections::Generic::IEnumerable_1<::NMNIJNNFPGP*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_OJCAJJMAGLK_OFFSET))(this);
+		}
+
+		::System::Void GFDOLJFGLFG(::RPG::Client::UISkillIndex a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UISkillIndex))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_GFDOLJFGLFG_OFFSET))(this, a1);
+		}
+
+		::RPG::GameCore::GameEntity* FEPAKPKAAID()
+		{
+			return ((::RPG::GameCore::GameEntity*(*)(::PVOID))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_FEPAKPKAAID_OFFSET))(this);
+		}
+
+		::System::Boolean FNFDCIKHAFN(::RPG::GameCore::GameEntity* a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_FNFDCIKHAFN_OFFSET))(this, a1);
+		}
+
+		::System::Boolean JFDALFNGGNK(::RPG::GameCore::GameEntity* a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + MMHPBKNKBGP_LFKLEKMDBOI_JFDALFNGGNK_OFFSET))(this, a1);
+		}
+
+	};

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_MONOWOLFBROBULLETPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xE2D2920)
+#define RPG_CLIENT_MONOWOLFBROBULLETPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xEC87750)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoWolfBroBulletPoint_TypeDefinitionIndex = 70672;
+	inline static constexpr unsigned int MonoWolfBroBulletPoint_TypeDefinitionIndex = 71874;
 
 	class MonoWolfBroBulletPoint : public ::UnityEngine::MonoBehaviour
 	{

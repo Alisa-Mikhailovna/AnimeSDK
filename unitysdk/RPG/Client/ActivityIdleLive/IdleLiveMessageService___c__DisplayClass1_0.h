@@ -7,18 +7,18 @@ class FAKDJHMJOHF;
 namespace Proto { class ItemList; }
 namespace RPG::Client::ActivityIdleLive { class IdleLiveMessageService; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCDDFE20)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE___C__DISPLAYCLASS1_0__TAKEMESSAGEREWARD_B__0_OFFSET UNITYSDK_OFFSET(0xCDDFE40)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD6C1490)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE___C__DISPLAYCLASS1_0__TAKEMESSAGEREWARD_B__0_OFFSET UNITYSDK_OFFSET(0xD6C14B0)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveMessageService___c__DisplayClass1_0_TypeDefinitionIndex = 77699;
+	inline static constexpr unsigned int IdleLiveMessageService___c__DisplayClass1_0_TypeDefinitionIndex = 78943;
 
 	class IdleLiveMessageService___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::FAKDJHMJOHF* contentRewardService; // 0x10
-		::RPG::Client::ActivityIdleLive::IdleLiveMessageService* __4__this; // 0x18
+		::RPG::Client::ActivityIdleLive::IdleLiveMessageService* __4__this; // 0x10
+		::FAKDJHMJOHF* contentRewardService; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEMESSAGESERVICE___C__DISPLAYCLASS1_0_CTOR_OFFSET))(this);

@@ -5,11 +5,11 @@ namespace RPG::Client::Motions { class MonoTextMotion; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_MONOSPINESTORYCONTROLLER_ASIDEDIALOG_ISVALID_OFFSET UNITYSDK_OFFSET(0xF86E0)
+#define RPG_CLIENT_MONOSPINESTORYCONTROLLER_ASIDEDIALOG_ISVALID_OFFSET UNITYSDK_OFFSET(0xFE2D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoSpineStoryController_AsideDialog_TypeDefinitionIndex = 61576;
+	inline static constexpr unsigned int MonoSpineStoryController_AsideDialog_TypeDefinitionIndex = 62730;
 
 	struct alignas(8) MonoSpineStoryController_AsideDialog
 	{

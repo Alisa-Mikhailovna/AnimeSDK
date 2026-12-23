@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleAddBullet; }
 
-#define CKGJLFPKCFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD60A0)
-#define CKGJLFPKCFD_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DBD60B0)
+#define CKGJLFPKCFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA41C10)
+#define CKGJLFPKCFD_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA41C20)
 
-inline static constexpr unsigned int CKGJLFPKCFD_TypeDefinitionIndex = 44092;
+inline static constexpr unsigned int CKGJLFPKCFD_TypeDefinitionIndex = 44750;
 
 	class CKGJLFPKCFD : public ::BKABEBEPPJK
 	{

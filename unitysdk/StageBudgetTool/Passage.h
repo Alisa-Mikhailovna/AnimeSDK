@@ -7,11 +7,11 @@ namespace StageBudgetTool { class Door; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define STAGEBUDGETTOOL_PASSAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xF49FAD0)
+#define STAGEBUDGETTOOL_PASSAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xFE75C40)
 
 namespace StageBudgetTool
 {
-	inline static constexpr unsigned int Passage_TypeDefinitionIndex = 48753;
+	inline static constexpr unsigned int Passage_TypeDefinitionIndex = 49602;
 
 	class Passage : public ::System::Object
 	{

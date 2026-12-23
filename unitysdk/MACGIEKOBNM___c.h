@@ -4,18 +4,18 @@
 class MACGIEKOBNM;
 namespace System { class Object; }
 
-#define MACGIEKOBNM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCFE5B0)
-#define MACGIEKOBNM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCFE5F0)
-#define MACGIEKOBNM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FCFE600)
+#define MACGIEKOBNM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BDDF70)
+#define MACGIEKOBNM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BDDFB0)
+#define MACGIEKOBNM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20BDDFC0)
 
-inline static constexpr unsigned int MACGIEKOBNM___c_TypeDefinitionIndex = 32491;
+inline static constexpr unsigned int MACGIEKOBNM___c_TypeDefinitionIndex = 33249;
 
 	class MACGIEKOBNM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A640);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29F30);
 		}
 
 		static ::System::Void _cctor()

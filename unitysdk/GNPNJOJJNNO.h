@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicString; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GNPNJOJJNNO_CTOR_OFFSET UNITYSDK_OFFSET(0x16AA5150)
-#define GNPNJOJJNNO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AA5230)
+#define GNPNJOJJNNO_CTOR_OFFSET UNITYSDK_OFFSET(0x175C6180)
+#define GNPNJOJJNNO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175C6260)
 
-inline static constexpr unsigned int GNPNJOJJNNO_TypeDefinitionIndex = 56588;
+inline static constexpr unsigned int GNPNJOJJNNO_TypeDefinitionIndex = 57717;
 
 	class GNPNJOJJNNO
 	{

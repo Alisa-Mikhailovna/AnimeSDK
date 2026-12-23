@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class GJBCDOPBIFG;
 
-#define MDHALJFJDHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE61E0)
+#define MDHALJFJDHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936D40)
 
-inline static constexpr unsigned int MDHALJFJDHM_TypeDefinitionIndex = 44392;
+inline static constexpr unsigned int MDHALJFJDHM_TypeDefinitionIndex = 45050;
 
 	class MDHALJFJDHM : public ::System::Object
 	{

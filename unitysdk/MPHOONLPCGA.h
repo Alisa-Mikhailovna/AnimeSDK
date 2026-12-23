@@ -3,9 +3,9 @@
 #include "unitysdk/MMNHKCPIGDD.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define MPHOONLPCGA_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x23110)
+#define MPHOONLPCGA_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x26D70)
 
-inline static constexpr unsigned int MPHOONLPCGA_TypeDefinitionIndex = 58902;
+inline static constexpr unsigned int MPHOONLPCGA_TypeDefinitionIndex = 60033;
 
 	struct alignas(4) MPHOONLPCGA
 	{

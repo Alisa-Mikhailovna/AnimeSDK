@@ -4,10 +4,10 @@
 class BIGECLNFJPJ;
 namespace System { class String; }
 
-#define BIGECLNFJPJ___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE38C70)
-#define BIGECLNFJPJ___C__DISPLAYCLASS8_0__SETTIMEOUT_B__0_OFFSET UNITYSDK_OFFSET(0xBE3A2E0)
+#define BIGECLNFJPJ___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC54FD10)
+#define BIGECLNFJPJ___C__DISPLAYCLASS8_0__SETTIMEOUT_B__0_OFFSET UNITYSDK_OFFSET(0xC551380)
 
-inline static constexpr unsigned int BIGECLNFJPJ___c__DisplayClass8_0_TypeDefinitionIndex = 50277;
+inline static constexpr unsigned int BIGECLNFJPJ___c__DisplayClass8_0_TypeDefinitionIndex = 51134;
 
 	class BIGECLNFJPJ___c__DisplayClass8_0 : public ::System::Object
 	{

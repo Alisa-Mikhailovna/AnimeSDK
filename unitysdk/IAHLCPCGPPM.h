@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ForcePlayerMoveForwardOnly; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IAHLCPCGPPM_CTOR_OFFSET UNITYSDK_OFFSET(0x16DB8DB0)
-#define IAHLCPCGPPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DB8DE0)
+#define IAHLCPCGPPM_CTOR_OFFSET UNITYSDK_OFFSET(0x178FBA10)
+#define IAHLCPCGPPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178FBA40)
 
-inline static constexpr unsigned int IAHLCPCGPPM_TypeDefinitionIndex = 59365;
+inline static constexpr unsigned int IAHLCPCGPPM_TypeDefinitionIndex = 60499;
 
 	class IAHLCPCGPPM
 	{

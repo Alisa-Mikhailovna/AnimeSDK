@@ -8,19 +8,19 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LIMAAJAJPKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBF74EC0)
-#define LIMAAJAJPKJ_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xBF74E70)
-#define LIMAAJAJPKJ_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xBF74E20)
-#define LIMAAJAJPKJ_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBF74D40)
+#define LIMAAJAJPKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC6D4430)
+#define LIMAAJAJPKJ_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC6D43E0)
+#define LIMAAJAJPKJ_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xC6D4390)
+#define LIMAAJAJPKJ_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC6D42B0)
 
-inline static constexpr unsigned int LIMAAJAJPKJ_TypeDefinitionIndex = 57820;
+inline static constexpr unsigned int LIMAAJAJPKJ_TypeDefinitionIndex = 58951;
 
 	class LIMAAJAJPKJ : public ::CMPGEAFHHDC
 	{
 	public:
 		::System::Collections::Generic::List_1<::System::Object*>* MAOOGNLNKIB; // 0x18
-		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x20
-		::RPG::GameCore::BaseModifierInstance* CEAGEFBHKDH; // 0x28
+		::RPG::GameCore::BaseModifierInstance* CEAGEFBHKDH; // 0x20
+		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LIMAAJAJPKJ_CTOR_OFFSET))(this);

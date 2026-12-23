@@ -7,18 +7,18 @@ class GFODFDCBFJF;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define GFODFDCBFJF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E019760)
-#define GFODFDCBFJF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E019770)
-#define GFODFDCBFJF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E019720)
+#define GFODFDCBFJF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE9AD20)
+#define GFODFDCBFJF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE9AD30)
+#define GFODFDCBFJF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE9ACE0)
 
-inline static constexpr unsigned int GFODFDCBFJF_TypeDefinitionIndex = 23718;
+inline static constexpr unsigned int GFODFDCBFJF_TypeDefinitionIndex = 24366;
 
 	class GFODFDCBFJF : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HKFBIPNCBII; // 0x18
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
-		::System::String* OEOMFBFJHDM; // 0x28
+		::System::String* OEOMFBFJHDM; // 0x18
+		::RPG::GameCore::TargetEvaluator* HKFBIPNCBII; // 0x20
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
 		::System::Boolean PBNJDHFCHHC; // 0x30
 		::System::Byte _padding0[0x1];
 		::RPG::GameCore::ActionDelayChangeTypeMask KHGGDOMNEJA; // 0x32

@@ -3,7 +3,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int GenFlag_TypeDefinitionIndex = 5603;
+	inline static constexpr unsigned int GenFlag_TypeDefinitionIndex = 5615;
 
 	enum class GenFlag : ::System::Int32
 	{

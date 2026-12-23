@@ -4,7 +4,7 @@
 
 namespace System
 {
-	inline static constexpr unsigned int ArraySortHelper_1_TypeDefinitionIndex = 6081;
+	inline static constexpr unsigned int ArraySortHelper_1_TypeDefinitionIndex = 6094;
 
 	template <typename T>
 	class ArraySortHelper_1 : public ::System::Object

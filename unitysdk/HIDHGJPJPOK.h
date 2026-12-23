@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvRemoveNpcVisionConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HIDHGJPJPOK_CTOR_OFFSET UNITYSDK_OFFSET(0x16C2F0B0)
-#define HIDHGJPJPOK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C2F0E0)
+#define HIDHGJPJPOK_CTOR_OFFSET UNITYSDK_OFFSET(0x177A7540)
+#define HIDHGJPJPOK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177A7570)
 
-inline static constexpr unsigned int HIDHGJPJPOK_TypeDefinitionIndex = 53588;
+inline static constexpr unsigned int HIDHGJPJPOK_TypeDefinitionIndex = 54701;
 
 	class HIDHGJPJPOK
 	{

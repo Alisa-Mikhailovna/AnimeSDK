@@ -4,9 +4,9 @@
 class AFLCPIBOOFO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LMJFHJOPEBG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAC0480)
+#define LMJFHJOPEBG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9106B0)
 
-inline static constexpr unsigned int LMJFHJOPEBG_TypeDefinitionIndex = 43822;
+inline static constexpr unsigned int LMJFHJOPEBG_TypeDefinitionIndex = 44480;
 
 	class LMJFHJOPEBG : public ::System::Object
 	{

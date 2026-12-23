@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class StartMissionCameraTemplate; }
 
-#define RPG_GAMECORE_STARTMISSIONCAMERATEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2EEA0)
-#define RPG_GAMECORE_STARTMISSIONCAMERATEMPLATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED2EF80)
-#define RPG_GAMECORE_STARTMISSIONCAMERATEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED2EDA0)
+#define RPG_GAMECORE_STARTMISSIONCAMERATEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC77860)
+#define RPG_GAMECORE_STARTMISSIONCAMERATEMPLATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC77940)
+#define RPG_GAMECORE_STARTMISSIONCAMERATEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC77760)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StartMissionCameraTemplate_TypeDefinitionIndex = 24265;
+	inline static constexpr unsigned int StartMissionCameraTemplate_TypeDefinitionIndex = 24915;
 
 	class StartMissionCameraTemplate : public ::RPG::GameCore::TaskConfig
 	{

@@ -6,13 +6,13 @@ namespace RPG::Client { class BezierCurve; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PATHANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0xE4E73B0)
-#define RPG_CLIENT_PATHANIMATION_INIT_OFFSET UNITYSDK_OFFSET(0xE4E6790)
-#define RPG_CLIENT_PATHANIMATION_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE4E6B80)
+#define RPG_CLIENT_PATHANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0xEE9E100)
+#define RPG_CLIENT_PATHANIMATION_INIT_OFFSET UNITYSDK_OFFSET(0xEE9D490)
+#define RPG_CLIENT_PATHANIMATION_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xEE9D8D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PathAnimation_TypeDefinitionIndex = 72671;
+	inline static constexpr unsigned int PathAnimation_TypeDefinitionIndex = 73886;
 
 	class PathAnimation : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Exception.h"
 namespace RPG::Client { class RogueTournBuildRefShareCodeDataItem; }
 
-#define PFDEKDHNKLM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAEA000)
+#define PFDEKDHNKLM_CTOR_OFFSET UNITYSDK_OFFSET(0xD339D50)
 
-inline static constexpr unsigned int PFDEKDHNKLM_TypeDefinitionIndex = 69452;
+inline static constexpr unsigned int PFDEKDHNKLM_TypeDefinitionIndex = 70653;
 
 	class PFDEKDHNKLM : public ::System::Exception
 	{

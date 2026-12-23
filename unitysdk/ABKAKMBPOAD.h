@@ -3,10 +3,10 @@
 namespace RPG::Client { class ST_Parkour_ByCompareHitFlyCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ABKAKMBPOAD_CTOR_OFFSET UNITYSDK_OFFSET(0xB7679F0)
-#define ABKAKMBPOAD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB767A20)
+#define ABKAKMBPOAD_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB1EF0)
+#define ABKAKMBPOAD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAB1F20)
 
-inline static constexpr unsigned int ABKAKMBPOAD_TypeDefinitionIndex = 53235;
+inline static constexpr unsigned int ABKAKMBPOAD_TypeDefinitionIndex = 54348;
 
 	class ABKAKMBPOAD
 	{

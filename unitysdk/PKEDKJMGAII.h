@@ -4,10 +4,10 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PKEDKJMGAII_CLONE_OFFSET UNITYSDK_OFFSET(0x1D96EF70)
-#define PKEDKJMGAII_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96EF10)
+#define PKEDKJMGAII_CLONE_OFFSET UNITYSDK_OFFSET(0x1E7B2850)
+#define PKEDKJMGAII_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B27F0)
 
-inline static constexpr unsigned int PKEDKJMGAII_TypeDefinitionIndex = 37216;
+inline static constexpr unsigned int PKEDKJMGAII_TypeDefinitionIndex = 37876;
 
 	class PKEDKJMGAII : public ::System::Object
 	{

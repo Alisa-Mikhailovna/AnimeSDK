@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AllowedAudioLanguageRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ALLOWEDAUDIOLANGUAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E60F260)
-#define RPG_GAMECORE_ALLOWEDAUDIOLANGUAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E60EC00)
+#define RPG_GAMECORE_ALLOWEDAUDIOLANGUAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4A9C90)
+#define RPG_GAMECORE_ALLOWEDAUDIOLANGUAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4A9630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AllowedAudioLanguageRow_TypeDefinitionIndex = 12715;
+	inline static constexpr unsigned int AllowedAudioLanguageRow_TypeDefinitionIndex = 13080;
 
 	class AllowedAudioLanguageRow : public ::System::Object
 	{

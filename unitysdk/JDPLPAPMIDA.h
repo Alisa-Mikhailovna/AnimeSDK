@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchAdvLockTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JDPLPAPMIDA_CTOR_OFFSET UNITYSDK_OFFSET(0xB95A920)
-#define JDPLPAPMIDA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB95A990)
+#define JDPLPAPMIDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC03B9F0)
+#define JDPLPAPMIDA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC03BA60)
 
-inline static constexpr unsigned int JDPLPAPMIDA_TypeDefinitionIndex = 60489;
+inline static constexpr unsigned int JDPLPAPMIDA_TypeDefinitionIndex = 61625;
 
 	class JDPLPAPMIDA
 	{

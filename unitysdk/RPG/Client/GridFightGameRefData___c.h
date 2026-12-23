@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class KKJMAOMDCAE_OPIGALIJPOP;
+class KKJMAOMDCAE_AEBBHPJDHAJ;
 namespace Newtonsoft::Json { class JsonReader; }
 namespace Newtonsoft::Json { class JsonSerializer; }
 namespace RPG::Client { class GridFightEquipItemConfig; }
@@ -14,177 +14,177 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDB379D0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDB37A10)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_ACTIVATEDTRAITS_B__12_0_OFFSET UNITYSDK_OFFSET(0xDB37A20)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_BASICEQUIPS_B__129_0_OFFSET UNITYSDK_OFFSET(0xDB37A70)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_BASICEQUIPS_B__129_1_OFFSET UNITYSDK_OFFSET(0xDB37A80)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_COREEQUIPS_B__131_0_OFFSET UNITYSDK_OFFSET(0xDB37A90)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_COREEQUIPS_B__131_1_OFFSET UNITYSDK_OFFSET(0xDB37AA0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_EMBLEMEQUIPS_B__133_0_OFFSET UNITYSDK_OFFSET(0xDB37AB0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_HASEMBLEM_B__163_0_OFFSET UNITYSDK_OFFSET(0xDB37AD0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___BUILDROLES_B__189_1_OFFSET UNITYSDK_OFFSET(0xDB37E10)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___BUILDSEASONROLES_B__190_1_OFFSET UNITYSDK_OFFSET(0xDB37ED0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___BUILDSEASONROLES_B__191_0_OFFSET UNITYSDK_OFFSET(0xDB381C0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_0_OFFSET UNITYSDK_OFFSET(0xDB38280)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_10_OFFSET UNITYSDK_OFFSET(0xDB38650)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_11_OFFSET UNITYSDK_OFFSET(0xDB38690)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_12_OFFSET UNITYSDK_OFFSET(0xDB386D0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_13_OFFSET UNITYSDK_OFFSET(0xDB38710)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_14_OFFSET UNITYSDK_OFFSET(0xDB387A0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_15_OFFSET UNITYSDK_OFFSET(0xDB38810)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_16_OFFSET UNITYSDK_OFFSET(0xDB38850)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_17_OFFSET UNITYSDK_OFFSET(0xDB38890)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_18_OFFSET UNITYSDK_OFFSET(0xDB388D0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_19_OFFSET UNITYSDK_OFFSET(0xDB38910)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_1_OFFSET UNITYSDK_OFFSET(0xDB382F0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_2_OFFSET UNITYSDK_OFFSET(0xDB38360)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_3_OFFSET UNITYSDK_OFFSET(0xDB383D0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_4_OFFSET UNITYSDK_OFFSET(0xDB38470)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_5_OFFSET UNITYSDK_OFFSET(0xDB384E0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_6_OFFSET UNITYSDK_OFFSET(0xDB38520)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_7_OFFSET UNITYSDK_OFFSET(0xDB38560)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_8_OFFSET UNITYSDK_OFFSET(0xDB385D0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_9_OFFSET UNITYSDK_OFFSET(0xDB38610)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CHECKISEXPERT_B__173_0_OFFSET UNITYSDK_OFFSET(0xDB37AF0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CHECKISEXPERT_B__173_1_OFFSET UNITYSDK_OFFSET(0xDB37C20)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_0_OFFSET UNITYSDK_OFFSET(0xDB38200)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_1_OFFSET UNITYSDK_OFFSET(0xDB38210)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_2_OFFSET UNITYSDK_OFFSET(0xDB38220)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_3_OFFSET UNITYSDK_OFFSET(0xDB38230)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_4_OFFSET UNITYSDK_OFFSET(0xDB38240)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_5_OFFSET UNITYSDK_OFFSET(0xDB38250)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_6_OFFSET UNITYSDK_OFFSET(0xDB38260)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_7_OFFSET UNITYSDK_OFFSET(0xDB38270)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___ISTRAITEXPIRED_B__177_0_OFFSET UNITYSDK_OFFSET(0xDB37D50)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___UPDATEEXPIREDTRAITLAYER_B__178_0_OFFSET UNITYSDK_OFFSET(0xDB37D70)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___UPDATETRAITLAYER_B__179_0_OFFSET UNITYSDK_OFFSET(0xDB37DC0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE4C0A40)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C0A80)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_ACTIVATEDTRAITS_B__12_0_OFFSET UNITYSDK_OFFSET(0xE4C0A90)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_BASICEQUIPS_B__129_0_OFFSET UNITYSDK_OFFSET(0xE4C0AE0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_BASICEQUIPS_B__129_1_OFFSET UNITYSDK_OFFSET(0xE4C0AF0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_COREEQUIPS_B__131_0_OFFSET UNITYSDK_OFFSET(0xE4C0B00)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_COREEQUIPS_B__131_1_OFFSET UNITYSDK_OFFSET(0xE4C0B10)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_EMBLEMEQUIPS_B__133_0_OFFSET UNITYSDK_OFFSET(0xE4C0B20)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_HASEMBLEM_B__163_0_OFFSET UNITYSDK_OFFSET(0xE4C0B40)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___BUILDROLES_B__189_1_OFFSET UNITYSDK_OFFSET(0xE4C0E80)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___BUILDSEASONROLES_B__190_1_OFFSET UNITYSDK_OFFSET(0xE4C0F40)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___BUILDSEASONROLES_B__191_0_OFFSET UNITYSDK_OFFSET(0xE4C1230)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_0_OFFSET UNITYSDK_OFFSET(0xE4C12F0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_10_OFFSET UNITYSDK_OFFSET(0xE4C16C0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_11_OFFSET UNITYSDK_OFFSET(0xE4C1700)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_12_OFFSET UNITYSDK_OFFSET(0xE4C1740)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_13_OFFSET UNITYSDK_OFFSET(0xE4C1780)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_14_OFFSET UNITYSDK_OFFSET(0xE4C1810)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_15_OFFSET UNITYSDK_OFFSET(0xE4C1880)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_16_OFFSET UNITYSDK_OFFSET(0xE4C18C0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_17_OFFSET UNITYSDK_OFFSET(0xE4C1910)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_18_OFFSET UNITYSDK_OFFSET(0xE4C1950)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_19_OFFSET UNITYSDK_OFFSET(0xE4C1990)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_1_OFFSET UNITYSDK_OFFSET(0xE4C1360)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_2_OFFSET UNITYSDK_OFFSET(0xE4C13D0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_3_OFFSET UNITYSDK_OFFSET(0xE4C1440)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_4_OFFSET UNITYSDK_OFFSET(0xE4C14E0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_5_OFFSET UNITYSDK_OFFSET(0xE4C1550)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_6_OFFSET UNITYSDK_OFFSET(0xE4C1590)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_7_OFFSET UNITYSDK_OFFSET(0xE4C15D0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_8_OFFSET UNITYSDK_OFFSET(0xE4C1640)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CCTOR_B__201_9_OFFSET UNITYSDK_OFFSET(0xE4C1680)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CHECKISEXPERT_B__173_0_OFFSET UNITYSDK_OFFSET(0xE4C0B60)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CHECKISEXPERT_B__173_1_OFFSET UNITYSDK_OFFSET(0xE4C0C90)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_0_OFFSET UNITYSDK_OFFSET(0xE4C1270)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_1_OFFSET UNITYSDK_OFFSET(0xE4C1280)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_2_OFFSET UNITYSDK_OFFSET(0xE4C1290)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_3_OFFSET UNITYSDK_OFFSET(0xE4C12A0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_4_OFFSET UNITYSDK_OFFSET(0xE4C12B0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_5_OFFSET UNITYSDK_OFFSET(0xE4C12C0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_6_OFFSET UNITYSDK_OFFSET(0xE4C12D0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___GETRECOMMENDS_B__192_7_OFFSET UNITYSDK_OFFSET(0xE4C12E0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___ISTRAITEXPIRED_B__177_0_OFFSET UNITYSDK_OFFSET(0xE4C0DC0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___UPDATEEXPIREDTRAITLAYER_B__178_0_OFFSET UNITYSDK_OFFSET(0xE4C0DE0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___UPDATETRAITLAYER_B__179_0_OFFSET UNITYSDK_OFFSET(0xE4C0E30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRefData___c_TypeDefinitionIndex = 66269;
+	inline static constexpr unsigned int GridFightGameRefData___c_TypeDefinitionIndex = 67457;
 
 	class GridFightGameRefData___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__192_0()
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__192_7()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x718D0);
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97A0);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightGameRefTrait*, ::System::Boolean>** StaticGet___9__12_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightGameRefTrait*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x718D8);
+			return (::System::Func_2<::RPG::Client::GridFightGameRefTrait*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97A8);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__131_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x718E0);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__192_2()
-		{
-			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x718E8);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>** StaticGet___9__178_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x718F0);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::GridFightRole*>** StaticGet___9__189_1()
-		{
-			return (::System::Comparison_1<::RPG::Client::GridFightRole*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x718F8);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__131_1()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71900);
-		}
-
-		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__173_0()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71908);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__129_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71910);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__192_5()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71918);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__192_7()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71920);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightEquipItemConfig*, ::System::Boolean>** StaticGet___9__163_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipItemConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71928);
-		}
-
-		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__173_1()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71930);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__129_1()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71938);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__192_6()
-		{
-			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71940);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightGameRefTrait*, ::System::UInt32>** StaticGet___9__177_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightGameRefTrait*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71948);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::GridFightSeasonRole*>** StaticGet___9__190_1()
-		{
-			return (::System::Comparison_1<::RPG::Client::GridFightSeasonRole*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71950);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>** StaticGet___9__179_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71958);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71960);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightEquipItemConfig*, ::System::Boolean>** StaticGet___9__133_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipItemConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71968);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::GridFightSeasonRole*>** StaticGet___9__191_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::GridFightSeasonRole*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71970);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__192_3()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71978);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__192_1()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71980);
+			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97B0);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__192_4()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71988);
+			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97B8);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__129_1()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97C0);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__192_1()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97C8);
+		}
+
+		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__173_1()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97D0);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::GridFightRole*>** StaticGet___9__189_1()
+		{
+			return (::System::Comparison_1<::RPG::Client::GridFightRole*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97D8);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__131_1()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97E0);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>** StaticGet___9__178_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97E8);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightGameRefTrait*, ::System::UInt32>** StaticGet___9__177_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightGameRefTrait*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97F0);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__192_5()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x97F8);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__192_3()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9800);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>** StaticGet___9__179_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9808);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::GridFightSeasonRole*>** StaticGet___9__191_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::GridFightSeasonRole*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9810);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__192_6()
+		{
+			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9818);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9820);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::GridFightSeasonRole*>** StaticGet___9__190_1()
+		{
+			return (::System::Comparison_1<::RPG::Client::GridFightSeasonRole*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9828);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightEquipItemConfig*, ::System::Boolean>** StaticGet___9__133_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightEquipItemConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9830);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__129_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9838);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__192_2()
+		{
+			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9840);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__192_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9848);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightEquipItemConfig*, ::System::Boolean>** StaticGet___9__163_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightEquipItemConfig*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9850);
+		}
+
+		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__173_0()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9858);
 		}
 
 		static ::System::Void _cctor()
@@ -232,14 +232,14 @@ namespace RPG::Client
 			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::GridFightEquipItemConfig*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__GET_HASEMBLEM_B__163_0_OFFSET))(this, a1);
 		}
 
-		::System::Boolean __CheckIsExpert_b__173_0(::KKJMAOMDCAE_OPIGALIJPOP* a1)
+		::System::Boolean __CheckIsExpert_b__173_0(::KKJMAOMDCAE_AEBBHPJDHAJ* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::KKJMAOMDCAE_OPIGALIJPOP*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CHECKISEXPERT_B__173_0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::KKJMAOMDCAE_AEBBHPJDHAJ*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CHECKISEXPERT_B__173_0_OFFSET))(this, a1);
 		}
 
-		::System::Boolean __CheckIsExpert_b__173_1(::KKJMAOMDCAE_OPIGALIJPOP* a1)
+		::System::Boolean __CheckIsExpert_b__173_1(::KKJMAOMDCAE_AEBBHPJDHAJ* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::KKJMAOMDCAE_OPIGALIJPOP*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CHECKISEXPERT_B__173_1_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::KKJMAOMDCAE_AEBBHPJDHAJ*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C___CHECKISEXPERT_B__173_1_OFFSET))(this, a1);
 		}
 
 		::System::UInt32 __IsTraitExpired_b__177_0(::RPG::Client::GridFightGameRefTrait* a1)

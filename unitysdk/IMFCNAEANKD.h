@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/LittleGame/Move/MoveState.h"
 
-inline static constexpr unsigned int IMFCNAEANKD_TypeDefinitionIndex = 44228;
+inline static constexpr unsigned int IMFCNAEANKD_TypeDefinitionIndex = 44886;
 
 	struct alignas(4) IMFCNAEANKD
 	{

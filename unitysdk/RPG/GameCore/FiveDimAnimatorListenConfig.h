@@ -7,12 +7,12 @@ namespace RPG::GameCore { class FiveDimAnimatorListenConfig; }
 namespace RPG::GameCore { class LittleGameEvent; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMANIMATORLISTENCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BB4C0)
-#define RPG_GAMECORE_FIVEDIMANIMATORLISTENCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8BB250)
+#define RPG_GAMECORE_FIVEDIMANIMATORLISTENCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7500B0)
+#define RPG_GAMECORE_FIVEDIMANIMATORLISTENCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F74FE40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimAnimatorListenConfig_TypeDefinitionIndex = 18802;
+	inline static constexpr unsigned int FiveDimAnimatorListenConfig_TypeDefinitionIndex = 19422;
 
 	class FiveDimAnimatorListenConfig : public ::RPG::GameCore::JsonConfig
 	{

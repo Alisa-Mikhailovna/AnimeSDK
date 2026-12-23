@@ -6,19 +6,19 @@ namespace System { class Object; }
 namespace System::Collections::Specialized { class NotifyCollectionChangedEventArgs; }
 namespace System::ComponentModel { class PropertyChangedEventArgs; }
 
-#define KLKKNCOCOAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBD77360)
-#define KLKKNCOCOAJ_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xBD772D0)
-#define KLKKNCOCOAJ_ONCOLLECTIONCHANGEDEVENTHANDLER_OFFSET UNITYSDK_OFFSET(0xBD773C0)
-#define KLKKNCOCOAJ_ONPROPERTYCHANGEDEVENTHANDLER_OFFSET UNITYSDK_OFFSET(0xBD77370)
+#define KLKKNCOCOAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC47A830)
+#define KLKKNCOCOAJ_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xC47A7A0)
+#define KLKKNCOCOAJ_ONCOLLECTIONCHANGEDEVENTHANDLER_OFFSET UNITYSDK_OFFSET(0xC47A890)
+#define KLKKNCOCOAJ_ONPROPERTYCHANGEDEVENTHANDLER_OFFSET UNITYSDK_OFFSET(0xC47A840)
 
-inline static constexpr unsigned int KLKKNCOCOAJ_TypeDefinitionIndex = 66079;
+inline static constexpr unsigned int KLKKNCOCOAJ_TypeDefinitionIndex = 67267;
 
 	class KLKKNCOCOAJ : public ::System::Object
 	{
 	public:
 		static ::KLKKNCOCOAJ** StaticGet_FLMODBLFAGD()
 		{
-			return (::KLKKNCOCOAJ**)UnitySDK::FromName("", "KLKKNCOCOAJ")->GetStaticField(0x55690);
+			return (::KLKKNCOCOAJ**)UnitySDK::FromName("", "KLKKNCOCOAJ")->GetStaticField(0x42780);
 		}
 
 		::System::Void _ctor()

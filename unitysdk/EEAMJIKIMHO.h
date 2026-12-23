@@ -3,10 +3,10 @@
 #include "unitysdk/KKPPDDOFADO.h"
 namespace RPG::Client { class GridFightRole; }
 
-#define EEAMJIKIMHO_CTOR_OFFSET UNITYSDK_OFFSET(0x147E7B00)
-#define EEAMJIKIMHO_LNEPAFGAPJH_OFFSET UNITYSDK_OFFSET(0x147E7B20)
+#define EEAMJIKIMHO_CTOR_OFFSET UNITYSDK_OFFSET(0x15D373A0)
+#define EEAMJIKIMHO_LNEPAFGAPJH_OFFSET UNITYSDK_OFFSET(0x15D373C0)
 
-inline static constexpr unsigned int EEAMJIKIMHO_TypeDefinitionIndex = 66820;
+inline static constexpr unsigned int EEAMJIKIMHO_TypeDefinitionIndex = 68013;
 
 	class EEAMJIKIMHO : public ::KKPPDDOFADO
 	{

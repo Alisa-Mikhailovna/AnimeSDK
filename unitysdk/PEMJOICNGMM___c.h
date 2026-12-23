@@ -4,18 +4,18 @@
 class PEMJOICNGMM;
 namespace System { class Object; }
 
-#define PEMJOICNGMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1EAD40)
-#define PEMJOICNGMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1EAD80)
-#define PEMJOICNGMM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F1EAD90)
+#define PEMJOICNGMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200B2E20)
+#define PEMJOICNGMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200B2E60)
+#define PEMJOICNGMM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200B2E70)
 
-inline static constexpr unsigned int PEMJOICNGMM___c_TypeDefinitionIndex = 32334;
+inline static constexpr unsigned int PEMJOICNGMM___c_TypeDefinitionIndex = 33092;
 
 	class PEMJOICNGMM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30D20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x18CB0);
 		}
 
 		static ::System::Void _cctor()

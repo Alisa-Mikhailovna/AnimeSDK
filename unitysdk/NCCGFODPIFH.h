@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class AddGlobalDynamicOffsetIgnoreEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCCGFODPIFH_CTOR_OFFSET UNITYSDK_OFFSET(0xC37EBA0)
-#define NCCGFODPIFH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC37EBB0)
-#define NCCGFODPIFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC37EBF0)
-#define NCCGFODPIFH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC37EE80)
-#define NCCGFODPIFH_TICK_OFFSET UNITYSDK_OFFSET(0xC37EED0)
+#define NCCGFODPIFH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB63BC0)
+#define NCCGFODPIFH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB63BD0)
+#define NCCGFODPIFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB63C10)
+#define NCCGFODPIFH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB63EA0)
+#define NCCGFODPIFH_TICK_OFFSET UNITYSDK_OFFSET(0xCB63EF0)
 
-inline static constexpr unsigned int NCCGFODPIFH_TypeDefinitionIndex = 59097;
+inline static constexpr unsigned int NCCGFODPIFH_TypeDefinitionIndex = 60229;
 
 	class NCCGFODPIFH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::AddGlobalDynamicOffsetIgnoreEntity* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::AddGlobalDynamicOffsetIgnoreEntity* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AddGlobalDynamicOffsetIgnoreEntity* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AddGlobalDynamicOffsetIgnoreEntity*))((::PBYTE)hIl2Cpp + NCCGFODPIFH_CTOR_OFFSET))(this, a1, a2);

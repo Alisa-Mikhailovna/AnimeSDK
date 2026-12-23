@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ProjectileState_TypeDefinitionIndex = 55921;
+	inline static constexpr unsigned int ProjectileState_TypeDefinitionIndex = 57050;
 
 	enum class ProjectileState : ::System::Int32
 	{

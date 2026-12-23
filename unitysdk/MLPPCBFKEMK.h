@@ -7,11 +7,11 @@ namespace RPG::Client::Pet { class IPet; }
 namespace RPG::Client::Pet { class IPetInstance; }
 namespace RPG::Client::Pet { class PetModule; }
 
-#define MLPPCBFKEMK_CCOMJBKFCNC_OFFSET UNITYSDK_OFFSET(0xC278A10)
-#define MLPPCBFKEMK_JJELHPOFJIH_OFFSET UNITYSDK_OFFSET(0xC2787E0)
-#define MLPPCBFKEMK_NIPDCHOJNHJ_OFFSET UNITYSDK_OFFSET(0xC278990)
+#define MLPPCBFKEMK_CCOMJBKFCNC_OFFSET UNITYSDK_OFFSET(0xCA0AAB0)
+#define MLPPCBFKEMK_JJELHPOFJIH_OFFSET UNITYSDK_OFFSET(0xCA0A880)
+#define MLPPCBFKEMK_NIPDCHOJNHJ_OFFSET UNITYSDK_OFFSET(0xCA0AA30)
 
-inline static constexpr unsigned int MLPPCBFKEMK_TypeDefinitionIndex = 78044;
+inline static constexpr unsigned int MLPPCBFKEMK_TypeDefinitionIndex = 79289;
 
 	class MLPPCBFKEMK : public ::System::Object
 	{

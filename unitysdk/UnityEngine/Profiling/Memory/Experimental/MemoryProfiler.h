@@ -9,11 +9,11 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::Profiling::Memory::Experimental { class MetaData; }
 
-#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_FINALIZESNAPSHOT_OFFSET UNITYSDK_OFFSET(0x206BFA40)
-#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_PREPAREMETADATA_OFFSET UNITYSDK_OFFSET(0x206BF5B0)
-#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_SAVESCREENSHOTTODISK_OFFSET UNITYSDK_OFFSET(0x206BFA80)
-#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_WRITEINTTOBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x206BF950)
-#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_WRITESTRINGTOBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x206BF9C0)
+#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_FINALIZESNAPSHOT_OFFSET UNITYSDK_OFFSET(0x215B7B30)
+#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_PREPAREMETADATA_OFFSET UNITYSDK_OFFSET(0x215B76A0)
+#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_SAVESCREENSHOTTODISK_OFFSET UNITYSDK_OFFSET(0x215B7B70)
+#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_WRITEINTTOBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x215B7A40)
+#define UNITYENGINE_PROFILING_MEMORY_EXPERIMENTAL_MEMORYPROFILER_WRITESTRINGTOBYTEARRAY_OFFSET UNITYSDK_OFFSET(0x215B7AB0)
 
 namespace UnityEngine::Profiling::Memory::Experimental
 {
@@ -22,19 +22,19 @@ namespace UnityEngine::Profiling::Memory::Experimental
 	class MemoryProfiler : public ::System::Object
 	{
 	public:
+		static ::System::Action_3<::System::String*, ::System::Boolean, ::UnityEngine::Profiling::Experimental::DebugScreenCapture>** StaticGet_m_SaveScreenshotToDisk()
+		{
+			return (::System::Action_3<::System::String*, ::System::Boolean, ::UnityEngine::Profiling::Experimental::DebugScreenCapture>**)UnitySDK::FromName("UnityEngine.Profiling.Memory.Experimental", "MemoryProfiler")->GetStaticField(0x7180);
+		}
+
 		static ::System::Action_2<::System::String*, ::System::Boolean>** StaticGet_m_SnapshotFinished()
 		{
-			return (::System::Action_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("UnityEngine.Profiling.Memory.Experimental", "MemoryProfiler")->GetStaticField(0xEFA0);
+			return (::System::Action_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("UnityEngine.Profiling.Memory.Experimental", "MemoryProfiler")->GetStaticField(0x7188);
 		}
 
 		static ::System::Action_1<::UnityEngine::Profiling::Memory::Experimental::MetaData*>** StaticGet_createMetaData()
 		{
-			return (::System::Action_1<::UnityEngine::Profiling::Memory::Experimental::MetaData*>**)UnitySDK::FromName("UnityEngine.Profiling.Memory.Experimental", "MemoryProfiler")->GetStaticField(0xEFA8);
-		}
-
-		static ::System::Action_3<::System::String*, ::System::Boolean, ::UnityEngine::Profiling::Experimental::DebugScreenCapture>** StaticGet_m_SaveScreenshotToDisk()
-		{
-			return (::System::Action_3<::System::String*, ::System::Boolean, ::UnityEngine::Profiling::Experimental::DebugScreenCapture>**)UnitySDK::FromName("UnityEngine.Profiling.Memory.Experimental", "MemoryProfiler")->GetStaticField(0xEFB0);
+			return (::System::Action_1<::UnityEngine::Profiling::Memory::Experimental::MetaData*>**)UnitySDK::FromName("UnityEngine.Profiling.Memory.Experimental", "MemoryProfiler")->GetStaticField(0x7190);
 		}
 
 		static ::Il2CppArray<::System::Byte>* PrepareMetadata()

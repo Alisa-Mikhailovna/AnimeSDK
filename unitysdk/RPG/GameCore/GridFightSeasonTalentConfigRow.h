@@ -7,30 +7,30 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightSeasonTalentConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTSEASONTALENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E952B90)
-#define RPG_GAMECORE_GRIDFIGHTSEASONTALENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E952690)
+#define RPG_GAMECORE_GRIDFIGHTSEASONTALENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7E2E00)
+#define RPG_GAMECORE_GRIDFIGHTSEASONTALENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7E2900)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightSeasonTalentConfigRow_TypeDefinitionIndex = 13682;
+	inline static constexpr unsigned int GridFightSeasonTalentConfigRow_TypeDefinitionIndex = 14048;
 
 	class GridFightSeasonTalentConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
 		::System::String* JsonPath; // 0x18
-		::Il2CppArray<::System::UInt32>* NextTalentIDList; // 0x20
-		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x28
-		::Il2CppArray<::System::UInt32>* PreTalentIDList; // 0x30
-		::System::UInt32 Cost; // 0x38
-		::System::UInt32 IsImportant; // 0x3C
-		::RPG::Client::TextID EffectDesc; // 0x40
-		::System::UInt32 SeasonID; // 0x50
+		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x20
+		::Il2CppArray<::System::UInt32>* PreTalentIDList; // 0x28
+		::Il2CppArray<::System::UInt32>* NextTalentIDList; // 0x30
+		::System::UInt32 IsOCEffective; // 0x38
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID EffectTitle; // 0x58
-		::System::UInt32 IsOCEffective; // 0x68
-		::System::UInt32 ID; // 0x6C
-		::RPG::Client::TextID EffectTag; // 0x70
+		::RPG::Client::TextID EffectTag; // 0x40
+		::RPG::Client::TextID EffectTitle; // 0x50
+		::System::UInt32 Cost; // 0x60
+		::System::UInt32 IsImportant; // 0x64
+		::RPG::Client::TextID EffectDesc; // 0x68
+		::System::UInt32 ID; // 0x78
+		::System::UInt32 SeasonID; // 0x7C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTSEASONTALENTCONFIGROW_CTOR_OFFSET))(this);

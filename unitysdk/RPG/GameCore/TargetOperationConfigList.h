@@ -7,12 +7,12 @@ namespace RPG::GameCore { class TargetSeqOperation; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_TARGETOPERATIONCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE1C990)
-#define RPG_GAMECORE_TARGETOPERATIONCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE1C8B0)
+#define RPG_GAMECORE_TARGETOPERATIONCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCC6930)
+#define RPG_GAMECORE_TARGETOPERATIONCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCC6850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetOperationConfigList_TypeDefinitionIndex = 24416;
+	inline static constexpr unsigned int TargetOperationConfigList_TypeDefinitionIndex = 25066;
 
 	class TargetOperationConfigList : public ::RPG::GameCore::JsonConfig
 	{

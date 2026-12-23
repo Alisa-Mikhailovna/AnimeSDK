@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChimeraDuel
 {
-	inline static constexpr unsigned int ChimeraDuelMasterShowType_TypeDefinitionIndex = 80390;
+	inline static constexpr unsigned int ChimeraDuelMasterShowType_TypeDefinitionIndex = 81971;
 
 	enum class ChimeraDuelMasterShowType : ::System::Int32
 	{

@@ -6,21 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraDuelRankRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERADUELRANKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B9400)
-#define RPG_GAMECORE_CHIMERADUELRANKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7B8D20)
+#define RPG_GAMECORE_CHIMERADUELRANKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F667BA0)
+#define RPG_GAMECORE_CHIMERADUELRANKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F667500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelRankRow_TypeDefinitionIndex = 11146;
+	inline static constexpr unsigned int ChimeraDuelRankRow_TypeDefinitionIndex = 11478;
 
 	class ChimeraDuelRankRow : public ::System::Object
 	{
 	public:
 		::System::String* RankIconPath; // 0x10
 		::System::String* RankIconPrefabPath; // 0x18
-		::System::UInt32 RankMinScore; // 0x20
-		::System::UInt32 RankLevel; // 0x24
-		::RPG::Client::TextID RankName; // 0x28
+		::RPG::Client::TextID RankName; // 0x20
+		::System::UInt32 RankLevel; // 0x30
+		::System::UInt32 RankMinScore; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHIMERADUELRANKROW_CTOR_OFFSET))(this);

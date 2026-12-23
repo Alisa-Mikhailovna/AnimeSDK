@@ -4,18 +4,18 @@
 class DLDPJEILCDB;
 namespace System { class Object; }
 
-#define DLDPJEILCDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4C0340)
-#define DLDPJEILCDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C0380)
-#define DLDPJEILCDB___C___CCTOR_B__103_0_OFFSET UNITYSDK_OFFSET(0x1F4C0390)
+#define DLDPJEILCDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2038F070)
+#define DLDPJEILCDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2038F0B0)
+#define DLDPJEILCDB___C___CCTOR_B__103_0_OFFSET UNITYSDK_OFFSET(0x2038F0C0)
 
-inline static constexpr unsigned int DLDPJEILCDB___c_TypeDefinitionIndex = 28220;
+inline static constexpr unsigned int DLDPJEILCDB___c_TypeDefinitionIndex = 28938;
 
 	class DLDPJEILCDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x38D00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x20EA0);
 		}
 
 		static ::System::Void _cctor()

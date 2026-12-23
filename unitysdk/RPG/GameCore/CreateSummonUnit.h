@@ -10,13 +10,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CREATESUMMONUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F8610)
-#define RPG_GAMECORE_CREATESUMMONUNIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F87D0)
-#define RPG_GAMECORE_CREATESUMMONUNIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F85D0)
+#define RPG_GAMECORE_CREATESUMMONUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B8270)
+#define RPG_GAMECORE_CREATESUMMONUNIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B8430)
+#define RPG_GAMECORE_CREATESUMMONUNIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B8230)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreateSummonUnit_TypeDefinitionIndex = 20694;
+	inline static constexpr unsigned int CreateSummonUnit_TypeDefinitionIndex = 21341;
 
 	class CreateSummonUnit : public ::RPG::GameCore::TaskConfig
 	{

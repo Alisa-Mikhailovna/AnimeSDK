@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AttachmentVisibilityNode; }
 namespace RPG::GameCore { class SetAttachmentVisibility; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETATTACHMENTVISIBILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA73E0)
-#define RPG_GAMECORE_SETATTACHMENTVISIBILITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECA73F0)
-#define RPG_GAMECORE_SETATTACHMENTVISIBILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECA7290)
+#define RPG_GAMECORE_SETATTACHMENTVISIBILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB4E900)
+#define RPG_GAMECORE_SETATTACHMENTVISIBILITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB4E910)
+#define RPG_GAMECORE_SETATTACHMENTVISIBILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB4E7B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetAttachmentVisibility_TypeDefinitionIndex = 22784;
+	inline static constexpr unsigned int SetAttachmentVisibility_TypeDefinitionIndex = 23431;
 
 	class SetAttachmentVisibility : public ::RPG::GameCore::TaskConfig
 	{

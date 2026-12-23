@@ -4,21 +4,21 @@
 #include "unitysdk/RPG/Client/ReasonBool_1.h"
 #include "unitysdk/System/Object.h"
 
-#define APMCNIMPELC_AEHBPGLMDAH_OFFSET UNITYSDK_OFFSET(0x16A155C0)
-#define APMCNIMPELC_CCTOR_OFFSET UNITYSDK_OFFSET(0x16A15610)
-#define APMCNIMPELC_CTOR_OFFSET UNITYSDK_OFFSET(0x16A15600)
-#define APMCNIMPELC_GET_STREAMINGNOTPAUSE_OFFSET UNITYSDK_OFFSET(0x16A15530)
-#define APMCNIMPELC_IGLLMOMBFKI_OFFSET UNITYSDK_OFFSET(0x16A15550)
-#define APMCNIMPELC_SET_STREAMINGNOTPAUSE_OFFSET UNITYSDK_OFFSET(0x16A15540)
+#define APMCNIMPELC_AEHBPGLMDAH_OFFSET UNITYSDK_OFFSET(0x1769AD90)
+#define APMCNIMPELC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1769ADE0)
+#define APMCNIMPELC_CTOR_OFFSET UNITYSDK_OFFSET(0x1769ADD0)
+#define APMCNIMPELC_GET_STREAMINGNOTPAUSE_OFFSET UNITYSDK_OFFSET(0x1769AD00)
+#define APMCNIMPELC_IGLLMOMBFKI_OFFSET UNITYSDK_OFFSET(0x1769AD20)
+#define APMCNIMPELC_SET_STREAMINGNOTPAUSE_OFFSET UNITYSDK_OFFSET(0x1769AD10)
 
-inline static constexpr unsigned int APMCNIMPELC_TypeDefinitionIndex = 75997;
+inline static constexpr unsigned int APMCNIMPELC_TypeDefinitionIndex = 77229;
 
 	class APMCNIMPELC : public ::System::Object
 	{
 	public:
 		static ::RPG::Client::ReasonBool_1<::RPG::Client::OpenWorld::StreamingPauseReason>* StaticGet__StreamingNotPause_k__BackingField()
 		{
-			return (::RPG::Client::ReasonBool_1<::RPG::Client::OpenWorld::StreamingPauseReason>*)UnitySDK::FromName("", "APMCNIMPELC")->GetStaticField(0x14110);
+			return (::RPG::Client::ReasonBool_1<::RPG::Client::OpenWorld::StreamingPauseReason>*)UnitySDK::FromName("", "APMCNIMPELC")->GetStaticField(0xF640);
 		}
 
 		::System::Void _ctor()

@@ -11,7 +11,7 @@ namespace RPG::GameCore { class MonsterEnergyBarCustomColor; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-inline static constexpr unsigned int HMJGCFJMEAH_TypeDefinitionIndex = 56731;
+inline static constexpr unsigned int HMJGCFJMEAH_TypeDefinitionIndex = 57860;
 
 	struct alignas(8) HMJGCFJMEAH
 	{

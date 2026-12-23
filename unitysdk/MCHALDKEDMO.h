@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class AddEntityToTeamFormation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MCHALDKEDMO_CTOR_OFFSET UNITYSDK_OFFSET(0xC0E35B0)
-#define MCHALDKEDMO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC0E35C0)
-#define MCHALDKEDMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0E3600)
-#define MCHALDKEDMO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC0E3830)
-#define MCHALDKEDMO_TICK_OFFSET UNITYSDK_OFFSET(0xC0E3880)
+#define MCHALDKEDMO_CTOR_OFFSET UNITYSDK_OFFSET(0xC8A6DC0)
+#define MCHALDKEDMO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC8A6DD0)
+#define MCHALDKEDMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8A6E10)
+#define MCHALDKEDMO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC8A7040)
+#define MCHALDKEDMO_TICK_OFFSET UNITYSDK_OFFSET(0xC8A7090)
 
-inline static constexpr unsigned int MCHALDKEDMO_TypeDefinitionIndex = 55980;
+inline static constexpr unsigned int MCHALDKEDMO_TypeDefinitionIndex = 57109;
 
 	class MCHALDKEDMO : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::AddEntityToTeamFormation* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::AddEntityToTeamFormation* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AddEntityToTeamFormation* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AddEntityToTeamFormation*))((::PBYTE)hIl2Cpp + MCHALDKEDMO_CTOR_OFFSET))(this, a1, a2);

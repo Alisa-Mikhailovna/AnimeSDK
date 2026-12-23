@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByGridFightTraitBonus; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BFMHEKHJPPC_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFB070)
-#define BFMHEKHJPPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAFB150)
+#define BFMHEKHJPPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC208AF0)
+#define BFMHEKHJPPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC208BD0)
 
-inline static constexpr unsigned int BFMHEKHJPPC_TypeDefinitionIndex = 56627;
+inline static constexpr unsigned int BFMHEKHJPPC_TypeDefinitionIndex = 57756;
 
 	class BFMHEKHJPPC
 	{

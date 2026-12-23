@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_REFLECTION_EMIT_UNMANAGEDMARSHAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D428800)
+#define SYSTEM_REFLECTION_EMIT_UNMANAGEDMARSHAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E267EA0)
 
 namespace System::Reflection::Emit
 {

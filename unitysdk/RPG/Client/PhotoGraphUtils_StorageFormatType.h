@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphUtils_StorageFormatType_TypeDefinitionIndex = 71415;
+	inline static constexpr unsigned int PhotoGraphUtils_StorageFormatType_TypeDefinitionIndex = 72621;
 
 	enum class PhotoGraphUtils_StorageFormatType : ::System::Int32
 	{

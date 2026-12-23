@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int MatchThree1v1AIScoreApsect_TypeDefinitionIndex = 25425;
+	inline static constexpr unsigned int MatchThree1v1AIScoreApsect_TypeDefinitionIndex = 26083;
 
 	enum class MatchThree1v1AIScoreApsect : ::System::Int32
 	{

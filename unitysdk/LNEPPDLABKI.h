@@ -4,10 +4,10 @@
 class NBHCDAEKHGJ;
 namespace RPG::GameCore { class GameEntity; }
 
-#define LNEPPDLABKI_FAFGAKLPDJA_OFFSET UNITYSDK_OFFSET(0x1EF00)
-#define LNEPPDLABKI_GBGALBKMCBN_OFFSET UNITYSDK_OFFSET(0x1EEB0)
+#define LNEPPDLABKI_FAFGAKLPDJA_OFFSET UNITYSDK_OFFSET(0x22510)
+#define LNEPPDLABKI_GBGALBKMCBN_OFFSET UNITYSDK_OFFSET(0x224C0)
 
-inline static constexpr unsigned int LNEPPDLABKI_TypeDefinitionIndex = 58932;
+inline static constexpr unsigned int LNEPPDLABKI_TypeDefinitionIndex = 60063;
 
 	struct alignas(8) LNEPPDLABKI
 	{

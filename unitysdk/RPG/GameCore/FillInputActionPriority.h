@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FillInputActionPriority_TypeDefinitionIndex = 60305;
+	inline static constexpr unsigned int FillInputActionPriority_TypeDefinitionIndex = 61441;
 
 	enum class FillInputActionPriority : ::System::Int32
 	{

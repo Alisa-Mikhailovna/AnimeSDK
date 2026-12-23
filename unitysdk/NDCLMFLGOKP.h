@@ -8,19 +8,19 @@ namespace Entitas { template <typename T> class IContext_1; }
 namespace Entitas { template <typename T> class IGroup_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NDCLMFLGOKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB054D0)
-#define NDCLMFLGOKP_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DB057D0)
-#define NDCLMFLGOKP_FILTER_OFFSET UNITYSDK_OFFSET(0x1DB05720)
-#define NDCLMFLGOKP_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1DB05600)
+#define NDCLMFLGOKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E957A80)
+#define NDCLMFLGOKP_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E957D80)
+#define NDCLMFLGOKP_FILTER_OFFSET UNITYSDK_OFFSET(0x1E957CD0)
+#define NDCLMFLGOKP_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1E957BB0)
 
-inline static constexpr unsigned int NDCLMFLGOKP_TypeDefinitionIndex = 43847;
+inline static constexpr unsigned int NDCLMFLGOKP_TypeDefinitionIndex = 44505;
 
 	class NDCLMFLGOKP
 	{
 	public:
-		::Entitas::IGroup_1<::KHPOKIKCOFO*>* PMBNNOOFAOM; // 0x28
-		::System::Collections::Generic::List_1<::PDADGGHNJKF*>* BGKHCJPFFLN; // 0x30
-		::System::Collections::Generic::List_1<::KHPOKIKCOFO*>* DBNOOEHAEAC; // 0x38
+		::System::Collections::Generic::List_1<::KHPOKIKCOFO*>* DBNOOEHAEAC; // 0x28
+		::Entitas::IGroup_1<::KHPOKIKCOFO*>* PMBNNOOFAOM; // 0x30
+		::System::Collections::Generic::List_1<::PDADGGHNJKF*>* BGKHCJPFFLN; // 0x38
 		::System::Void _ctor(::FDPALAEIHPB* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::FDPALAEIHPB*))((::PBYTE)hIl2Cpp + NDCLMFLGOKP_CTOR_OFFSET))(this, a1);

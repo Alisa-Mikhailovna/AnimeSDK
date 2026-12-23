@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingBlockType_TypeDefinitionIndex = 76057;
+	inline static constexpr unsigned int StreamingBlockType_TypeDefinitionIndex = 77289;
 
 	enum class StreamingBlockType : ::System::Int32
 	{

@@ -7,30 +7,30 @@
 namespace System { class String; }
 namespace UnityEngine::Rendering { class BatchAnimationInstance; }
 
-#define PKBGGDEPGDO_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD6B60)
-#define PKBGGDEPGDO_GET_BONEINDEX_OFFSET UNITYSDK_OFFSET(0xCBD6AE0)
-#define PKBGGDEPGDO_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xCBD6B40)
-#define PKBGGDEPGDO_GET_LOCALPOSITION_OFFSET UNITYSDK_OFFSET(0xCBD6AF0)
-#define PKBGGDEPGDO_GET_LOCALROTATION_OFFSET UNITYSDK_OFFSET(0xCBD6B10)
-#define PKBGGDEPGDO_GET_LOCALSCALE_OFFSET UNITYSDK_OFFSET(0xCBD6B20)
-#define PKBGGDEPGDO_GET_PREFABPATH_OFFSET UNITYSDK_OFFSET(0xCBD6AD0)
-#define PKBGGDEPGDO_HHPNEJMBACH_OFFSET UNITYSDK_OFFSET(0xCBD6DA0)
-#define PKBGGDEPGDO_JFIIFBJPHPC_OFFSET UNITYSDK_OFFSET(0xCBD6C80)
-#define PKBGGDEPGDO_MHFNJCLKNMG_OFFSET UNITYSDK_OFFSET(0xCBD6C30)
-#define PKBGGDEPGDO_NMBMEBMCJGE_OFFSET UNITYSDK_OFFSET(0xCBD6CC0)
-#define PKBGGDEPGDO_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xCBD6B50)
+#define PKBGGDEPGDO_CTOR_OFFSET UNITYSDK_OFFSET(0xD3F47D0)
+#define PKBGGDEPGDO_GET_BONEINDEX_OFFSET UNITYSDK_OFFSET(0xD3F4750)
+#define PKBGGDEPGDO_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xD3F47B0)
+#define PKBGGDEPGDO_GET_LOCALPOSITION_OFFSET UNITYSDK_OFFSET(0xD3F4760)
+#define PKBGGDEPGDO_GET_LOCALROTATION_OFFSET UNITYSDK_OFFSET(0xD3F4780)
+#define PKBGGDEPGDO_GET_LOCALSCALE_OFFSET UNITYSDK_OFFSET(0xD3F4790)
+#define PKBGGDEPGDO_GET_PREFABPATH_OFFSET UNITYSDK_OFFSET(0xD3F4740)
+#define PKBGGDEPGDO_HHPNEJMBACH_OFFSET UNITYSDK_OFFSET(0xD3F4A10)
+#define PKBGGDEPGDO_JFIIFBJPHPC_OFFSET UNITYSDK_OFFSET(0xD3F48F0)
+#define PKBGGDEPGDO_MHFNJCLKNMG_OFFSET UNITYSDK_OFFSET(0xD3F48A0)
+#define PKBGGDEPGDO_NMBMEBMCJGE_OFFSET UNITYSDK_OFFSET(0xD3F4930)
+#define PKBGGDEPGDO_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xD3F47C0)
 
-inline static constexpr unsigned int PKBGGDEPGDO_TypeDefinitionIndex = 85089;
+inline static constexpr unsigned int PKBGGDEPGDO_TypeDefinitionIndex = 88448;
 
 	class PKBGGDEPGDO : public ::FCFLKPABIOM
 	{
 	public:
 		::UnityEngine::Rendering::BatchAnimationInstance* _Instance_k__BackingField; // 0x20
 		::System::String* _PrefabPath_k__BackingField; // 0x28
-		::UnityEngine::Quaternion _LocalRotation_k__BackingField; // 0x30
-		::UnityEngine::Vector3 _LocalScale_k__BackingField; // 0x40
-		::UnityEngine::Vector3 _LocalPosition_k__BackingField; // 0x4C
-		::System::Int32 _BoneIndex_k__BackingField; // 0x58
+		::UnityEngine::Vector3 _LocalPosition_k__BackingField; // 0x30
+		::UnityEngine::Vector3 _LocalScale_k__BackingField; // 0x3C
+		::System::Int32 _BoneIndex_k__BackingField; // 0x48
+		::UnityEngine::Quaternion _LocalRotation_k__BackingField; // 0x4C
 		::System::Void _ctor(::UnityEngine::Rendering::BatchAnimationInstance* a1, ::System::Int32 a2, ::RPG::Client::Subway::AirlineSubwayWay_PossessionConfig a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::BatchAnimationInstance*, ::System::Int32, ::RPG::Client::Subway::AirlineSubwayWay_PossessionConfig))((::PBYTE)hIl2Cpp + PKBGGDEPGDO_CTOR_OFFSET))(this, a1, a2, a3);

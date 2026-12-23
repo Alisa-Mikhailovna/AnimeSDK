@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define HJPKGKGOAFP_CTOR_OFFSET UNITYSDK_OFFSET(0xAF40)
-#define HJPKGKGOAFP_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3054940)
+#define HJPKGKGOAFP_CTOR_OFFSET UNITYSDK_OFFSET(0xB540)
+#define HJPKGKGOAFP_TOSTRING_OFFSET UNITYSDK_OFFSET(0x307DF20)
 
-inline static constexpr unsigned int HJPKGKGOAFP_TypeDefinitionIndex = 69667;
+inline static constexpr unsigned int HJPKGKGOAFP_TypeDefinitionIndex = 70868;
 
 	struct alignas(4) HJPKGKGOAFP
 	{

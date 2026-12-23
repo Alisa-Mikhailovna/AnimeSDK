@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetBodySize_TypeDefinitionIndex = 10461;
+	inline static constexpr unsigned int PetBodySize_TypeDefinitionIndex = 10752;
 
 	enum class PetBodySize : ::System::Int32
 	{

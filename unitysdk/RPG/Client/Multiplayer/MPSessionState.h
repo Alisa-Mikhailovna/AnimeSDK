@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Multiplayer
 {
-	inline static constexpr unsigned int MPSessionState_TypeDefinitionIndex = 83041;
+	inline static constexpr unsigned int MPSessionState_TypeDefinitionIndex = 84949;
 
 	enum class MPSessionState : ::System::Int32
 	{

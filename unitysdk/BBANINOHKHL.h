@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define BBANINOHKHL_CTOR_OFFSET UNITYSDK_OFFSET(0x16D05210)
+#define BBANINOHKHL_CTOR_OFFSET UNITYSDK_OFFSET(0x17962B70)
 
-inline static constexpr unsigned int BBANINOHKHL_TypeDefinitionIndex = 68606;
+inline static constexpr unsigned int BBANINOHKHL_TypeDefinitionIndex = 69798;
 
 	class BBANINOHKHL : public ::System::Object
 	{

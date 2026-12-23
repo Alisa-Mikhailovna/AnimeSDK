@@ -9,29 +9,29 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB6BDF80)
-#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0__HTTPGETCARRYTOKENIMPL_B__0_OFFSET UNITYSDK_OFFSET(0xB6C25C0)
-#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0__HTTPGETCARRYTOKENIMPL_B__1_OFFSET UNITYSDK_OFFSET(0xB6C2700)
-#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0__HTTPGETCARRYTOKENIMPL_B__2_OFFSET UNITYSDK_OFFSET(0xB6C2770)
+#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA0AEF0)
+#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0__HTTPGETCARRYTOKENIMPL_B__0_OFFSET UNITYSDK_OFFSET(0xBA0AF00)
+#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0__HTTPGETCARRYTOKENIMPL_B__1_OFFSET UNITYSDK_OFFSET(0xBA0B120)
+#define MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0__HTTPGETCARRYTOKENIMPL_B__2_OFFSET UNITYSDK_OFFSET(0xBA0B190)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UGCInterface___c__DisplayClass16_0_TypeDefinitionIndex = 47467;
+	inline static constexpr unsigned int UGCInterface___c__DisplayClass16_0_TypeDefinitionIndex = 48299;
 
 	class UGCInterface___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::System::String* strUId; // 0x10
-		::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>* tokenFailedCallback; // 0x18
-		::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>* callback; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* headers; // 0x28
-		::System::String* strRegion; // 0x30
-		::System::String* strUrl; // 0x38
-		::MiHoYo::SDK::UGCInterface* __4__this; // 0x40
-		::System::Action_2<::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>*, ::System::String*>* __9__1; // 0x48
-		::System::Action* __9__2; // 0x50
-		::System::Int32 nRetryCount; // 0x58
-		::System::Single nTimeoutSeconds; // 0x5C
+		::MiHoYo::SDK::UGCInterface* __4__this; // 0x10
+		::System::Action_2<::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>*, ::System::String*>* __9__1; // 0x18
+		::System::String* strRegion; // 0x20
+		::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>* callback; // 0x28
+		::System::Action* __9__2; // 0x30
+		::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>* tokenFailedCallback; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* headers; // 0x40
+		::System::String* strUId; // 0x48
+		::System::String* strUrl; // 0x50
+		::System::Single nTimeoutSeconds; // 0x58
+		::System::Int32 nRetryCount; // 0x5C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_UGCINTERFACE___C__DISPLAYCLASS16_0_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BaseConfigHeader_1_NativeRowInfo_TypeDefinitionIndex = 10849;
+	inline static constexpr unsigned int BaseConfigHeader_1_NativeRowInfo_TypeDefinitionIndex = 11139;
 
 	template <typename T>
 	struct alignas(4) BaseConfigHeader_1_NativeRowInfo

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrackPhotoCanType_TypeDefinitionIndex = 12577;
+	inline static constexpr unsigned int TrackPhotoCanType_TypeDefinitionIndex = 12942;
 
 	enum class TrackPhotoCanType : ::System::Int32
 	{

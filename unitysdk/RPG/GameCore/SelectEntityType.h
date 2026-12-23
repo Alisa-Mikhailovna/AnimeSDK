@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SelectEntityType_TypeDefinitionIndex = 18548;
+	inline static constexpr unsigned int SelectEntityType_TypeDefinitionIndex = 19168;
 
 	enum class SelectEntityType : ::System::Int32
 	{

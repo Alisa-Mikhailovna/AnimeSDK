@@ -3,7 +3,7 @@
 
 namespace System::ComponentModel
 {
-	inline static constexpr unsigned int INotifyPropertyChanging_TypeDefinitionIndex = 9580;
+	inline static constexpr unsigned int INotifyPropertyChanging_TypeDefinitionIndex = 9709;
 
 	class INotifyPropertyChanging
 	{

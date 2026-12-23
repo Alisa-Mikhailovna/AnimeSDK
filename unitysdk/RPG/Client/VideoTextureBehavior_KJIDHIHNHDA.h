@@ -5,13 +5,13 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define RPG_CLIENT_VIDEOTEXTUREBEHAVIOR_KJIDHIHNHDA_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF0C800)
-#define RPG_CLIENT_VIDEOTEXTUREBEHAVIOR_KJIDHIHNHDA_GGINNOFDBFE_OFFSET UNITYSDK_OFFSET(0xEF0BB50)
-#define RPG_CLIENT_VIDEOTEXTUREBEHAVIOR_KJIDHIHNHDA_HLOHBPLAHDB_OFFSET UNITYSDK_OFFSET(0xEF0C540)
+#define RPG_CLIENT_VIDEOTEXTUREBEHAVIOR_KJIDHIHNHDA_CCTOR_OFFSET UNITYSDK_OFFSET(0xF9004E0)
+#define RPG_CLIENT_VIDEOTEXTUREBEHAVIOR_KJIDHIHNHDA_GGINNOFDBFE_OFFSET UNITYSDK_OFFSET(0xF8FF8C0)
+#define RPG_CLIENT_VIDEOTEXTUREBEHAVIOR_KJIDHIHNHDA_HLOHBPLAHDB_OFFSET UNITYSDK_OFFSET(0xF900250)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VideoTextureBehavior_KJIDHIHNHDA_TypeDefinitionIndex = 75339;
+	inline static constexpr unsigned int VideoTextureBehavior_KJIDHIHNHDA_TypeDefinitionIndex = 76572;
 
 	struct alignas(8) VideoTextureBehavior_KJIDHIHNHDA
 	{
@@ -26,7 +26,7 @@ namespace RPG::Client
 		::System::Action* ANAOOKCOBFJ; // 0x58
 		static ::RPG::Client::VideoTextureBehavior_KJIDHIHNHDA* StaticGet_NLCDGIPGFDJ()
 		{
-			return (::RPG::Client::VideoTextureBehavior_KJIDHIHNHDA*)UnitySDK::FromName("RPG.Client", "KJIDHIHNHDA")->GetStaticField(0x54610);
+			return (::RPG::Client::VideoTextureBehavior_KJIDHIHNHDA*)UnitySDK::FromName("RPG.Client", "KJIDHIHNHDA")->GetStaticField(0x48A60);
 		}
 
 		static ::System::Void _cctor()

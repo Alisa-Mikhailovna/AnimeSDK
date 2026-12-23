@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class KFELGAIGHAP;
 
-#define IGCBDPPGKMD_CTOR_OFFSET UNITYSDK_OFFSET(0x173A4D00)
+#define IGCBDPPGKMD_CTOR_OFFSET UNITYSDK_OFFSET(0xBD554C0)
 
-inline static constexpr unsigned int IGCBDPPGKMD_TypeDefinitionIndex = 55270;
+inline static constexpr unsigned int IGCBDPPGKMD_TypeDefinitionIndex = 56399;
 
 	class IGCBDPPGKMD : public ::System::Object
 	{

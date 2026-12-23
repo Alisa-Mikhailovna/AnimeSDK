@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK { class AccountPlatABTestInfo; }
 
-#define MIHOYO_SDK_ACCOUNTPLATCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDB21F0)
+#define MIHOYO_SDK_ACCOUNTPLATCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCE110)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AccountPlatConfig_TypeDefinitionIndex = 7912;
+	inline static constexpr unsigned int AccountPlatConfig_TypeDefinitionIndex = 7955;
 
 	class AccountPlatConfig : public ::System::Object
 	{

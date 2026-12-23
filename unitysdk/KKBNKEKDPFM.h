@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KKBNKEKDPFM_TypeDefinitionIndex = 31708;
+inline static constexpr unsigned int KKBNKEKDPFM_TypeDefinitionIndex = 32466;
 
 	enum class KKBNKEKDPFM : ::System::Int32
 	{

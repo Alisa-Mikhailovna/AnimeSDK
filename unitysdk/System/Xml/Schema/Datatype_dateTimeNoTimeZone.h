@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Xml/Schema/Datatype_dateTimeBase.h"
 
-#define SYSTEM_XML_SCHEMA_DATATYPE_DATETIMENOTIMEZONE_CTOR_OFFSET UNITYSDK_OFFSET(0x2015DF20)
+#define SYSTEM_XML_SCHEMA_DATATYPE_DATETIMENOTIMEZONE_CTOR_OFFSET UNITYSDK_OFFSET(0x21059450)
 
 namespace System::Xml::Schema
 {

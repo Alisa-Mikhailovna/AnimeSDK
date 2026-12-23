@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DrinkMakerCheersCancelMakerDrinkAfterPerformance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FKBEFELLLEF_CTOR_OFFSET UNITYSDK_OFFSET(0x16751E50)
-#define FKBEFELLLEF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16751E80)
+#define FKBEFELLLEF_CTOR_OFFSET UNITYSDK_OFFSET(0x172401D0)
+#define FKBEFELLLEF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17240200)
 
-inline static constexpr unsigned int FKBEFELLLEF_TypeDefinitionIndex = 59327;
+inline static constexpr unsigned int FKBEFELLLEF_TypeDefinitionIndex = 60461;
 
 	class FKBEFELLLEF
 	{

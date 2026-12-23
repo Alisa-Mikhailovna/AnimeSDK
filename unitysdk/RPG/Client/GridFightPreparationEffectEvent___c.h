@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightRole; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTPREPARATIONEFFECTEVENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC38B70)
-#define RPG_CLIENT_GRIDFIGHTPREPARATIONEFFECTEVENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC38BB0)
-#define RPG_CLIENT_GRIDFIGHTPREPARATIONEFFECTEVENT___C__CREATEROLECRAFTEQUIPAFTERBATTLE_B__2_0_OFFSET UNITYSDK_OFFSET(0xDC38BC0)
+#define RPG_CLIENT_GRIDFIGHTPREPARATIONEFFECTEVENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE5D9330)
+#define RPG_CLIENT_GRIDFIGHTPREPARATIONEFFECTEVENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE5D9370)
+#define RPG_CLIENT_GRIDFIGHTPREPARATIONEFFECTEVENT___C__CREATEROLECRAFTEQUIPAFTERBATTLE_B__2_0_OFFSET UNITYSDK_OFFSET(0xE5D9380)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPreparationEffectEvent___c_TypeDefinitionIndex = 66027;
+	inline static constexpr unsigned int GridFightPreparationEffectEvent___c_TypeDefinitionIndex = 67215;
 
 	class GridFightPreparationEffectEvent___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73240);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x18BA0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73248);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x18BA8);
 		}
 
 		static ::System::Void _cctor()

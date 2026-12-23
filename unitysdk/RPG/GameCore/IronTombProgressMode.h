@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IronTombProgressMode_TypeDefinitionIndex = 25131;
+	inline static constexpr unsigned int IronTombProgressMode_TypeDefinitionIndex = 25788;
 
 	enum class IronTombProgressMode : ::System::Int32
 	{

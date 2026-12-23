@@ -8,21 +8,21 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_CROSSLINK_OFFSET UNITYSDK_OFFSET(0x1C9FE290)
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1C9FE180)
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1C9FE080)
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_GET_UNORDEREDEXTENSIONS_OFFSET UNITYSDK_OFFSET(0x1C9FE280)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_CROSSLINK_OFFSET UNITYSDK_OFFSET(0x1D819E80)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D819D70)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D819C70)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_GET_UNORDEREDEXTENSIONS_OFFSET UNITYSDK_OFFSET(0x1D819E70)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int ExtensionCollection_TypeDefinitionIndex = 5541;
+	inline static constexpr unsigned int ExtensionCollection_TypeDefinitionIndex = 5553;
 
 	class ExtensionCollection : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::IDictionary_2<::Google::Protobuf::Reflection::MessageDescriptor*, ::System::Collections::Generic::IList_1<::Google::Protobuf::Reflection::FieldDescriptor*>*>* extensionsByTypeInDeclarationOrder; // 0x10
-		::System::Collections::Generic::IDictionary_2<::Google::Protobuf::Reflection::MessageDescriptor*, ::System::Collections::Generic::IList_1<::Google::Protobuf::Reflection::FieldDescriptor*>*>* extensionsByTypeInNumberOrder; // 0x18
-		::System::Collections::Generic::IList_1<::Google::Protobuf::Reflection::FieldDescriptor*>* _UnorderedExtensions_k__BackingField; // 0x20
+		::System::Collections::Generic::IList_1<::Google::Protobuf::Reflection::FieldDescriptor*>* _UnorderedExtensions_k__BackingField; // 0x18
+		::System::Collections::Generic::IDictionary_2<::Google::Protobuf::Reflection::MessageDescriptor*, ::System::Collections::Generic::IList_1<::Google::Protobuf::Reflection::FieldDescriptor*>*>* extensionsByTypeInNumberOrder; // 0x20
 		::System::Void _ctor(::Google::Protobuf::Reflection::FileDescriptor* a1, ::Il2CppArray<::Google::Protobuf::Extension*>* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::Reflection::FileDescriptor*, ::Il2CppArray<::Google::Protobuf::Extension*>*))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION_CTOR_OFFSET))(this, a1, a2);

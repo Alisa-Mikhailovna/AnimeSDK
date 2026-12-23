@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MJNIPBIIFND_SingleModeReason_TypeDefinitionIndex = 73802;
+inline static constexpr unsigned int MJNIPBIIFND_SingleModeReason_TypeDefinitionIndex = 75013;
 
 	enum class MJNIPBIIFND_SingleModeReason : ::System::Int32
 	{

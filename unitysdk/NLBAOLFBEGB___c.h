@@ -4,18 +4,18 @@
 class NLBAOLFBEGB;
 namespace System { class Object; }
 
-#define NLBAOLFBEGB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F051C60)
-#define NLBAOLFBEGB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F051C90)
-#define NLBAOLFBEGB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F051CA0)
+#define NLBAOLFBEGB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF14670)
+#define NLBAOLFBEGB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF146A0)
+#define NLBAOLFBEGB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FF146B0)
 
-inline static constexpr unsigned int NLBAOLFBEGB___c_TypeDefinitionIndex = 27212;
+inline static constexpr unsigned int NLBAOLFBEGB___c_TypeDefinitionIndex = 27930;
 
 	class NLBAOLFBEGB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E0E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x583E0);
 		}
 
 		static ::System::Void _cctor()

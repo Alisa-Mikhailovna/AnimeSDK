@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindCapsuleDirection_TypeDefinitionIndex = 62223;
+	inline static constexpr unsigned int TimeRewindCapsuleDirection_TypeDefinitionIndex = 63384;
 
 	enum class TimeRewindCapsuleDirection : ::System::Int32
 	{

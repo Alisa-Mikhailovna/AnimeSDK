@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/NihiluxElationUIType.h"
 #include "unitysdk/System/Object.h"
 
-#define NELKNNNEFLC_JCHIPKKOKAD_OFFSET UNITYSDK_OFFSET(0xC44BDE0)
+#define NELKNNNEFLC_JCHIPKKOKAD_OFFSET UNITYSDK_OFFSET(0xCBEEB60)
 
-inline static constexpr unsigned int NELKNNNEFLC_TypeDefinitionIndex = 73443;
+inline static constexpr unsigned int NELKNNNEFLC_TypeDefinitionIndex = 74654;
 
 	class NELKNNNEFLC : public ::System::Object
 	{

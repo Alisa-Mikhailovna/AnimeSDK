@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXACTIVITYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C9450)
+#define MIHOYO_SDK_PC_OS_XBOXACTIVITYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF11390)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxActivityInfo_TypeDefinitionIndex = 8694;
+	inline static constexpr unsigned int XboxActivityInfo_TypeDefinitionIndex = 8773;
 
 	class XboxActivityInfo : public ::System::Object
 	{

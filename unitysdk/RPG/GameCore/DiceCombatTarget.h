@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatTarget_TypeDefinitionIndex = 16190;
+	inline static constexpr unsigned int DiceCombatTarget_TypeDefinitionIndex = 16560;
 
 	enum class DiceCombatTarget : ::System::Int32
 	{

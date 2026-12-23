@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleHideAuxiliaryLine; }
 
-#define DALKKABIAGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD7910)
-#define DALKKABIAGJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DBD7920)
+#define DALKKABIAGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA450C0)
+#define DALKKABIAGJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA450D0)
 
-inline static constexpr unsigned int DALKKABIAGJ_TypeDefinitionIndex = 44104;
+inline static constexpr unsigned int DALKKABIAGJ_TypeDefinitionIndex = 44762;
 
 	class DALKKABIAGJ : public ::BKABEBEPPJK
 	{

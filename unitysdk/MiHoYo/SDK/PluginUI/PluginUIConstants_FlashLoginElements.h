@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_FlashLoginElements_TypeDefinitionIndex = 9197;
+	inline static constexpr unsigned int PluginUIConstants_FlashLoginElements_TypeDefinitionIndex = 9316;
 
 	class PluginUIConstants_FlashLoginElements : public ::System::Object
 	{

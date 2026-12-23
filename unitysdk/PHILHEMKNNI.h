@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PHILHEMKNNI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E4F3790)
-#define PHILHEMKNNI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4F3D60)
-#define PHILHEMKNNI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E4F3900)
-#define PHILHEMKNNI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E4F3200)
-#define PHILHEMKNNI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E4F3490)
-#define PHILHEMKNNI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E4F39A0)
-#define PHILHEMKNNI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E4F39F0)
-#define PHILHEMKNNI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E4F37D0)
-#define PHILHEMKNNI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E4F3430)
-#define PHILHEMKNNI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E4F3600)
-#define PHILHEMKNNI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E4F3860)
-#define PHILHEMKNNI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E4F3180)
+#define PHILHEMKNNI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F38C130)
+#define PHILHEMKNNI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F38C700)
+#define PHILHEMKNNI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F38C2A0)
+#define PHILHEMKNNI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F38BBA0)
+#define PHILHEMKNNI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F38BE30)
+#define PHILHEMKNNI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F38C340)
+#define PHILHEMKNNI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F38C390)
+#define PHILHEMKNNI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F38C170)
+#define PHILHEMKNNI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F38BDD0)
+#define PHILHEMKNNI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F38BFA0)
+#define PHILHEMKNNI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F38C200)
+#define PHILHEMKNNI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F38BB20)
 
-inline static constexpr unsigned int PHILHEMKNNI_TypeDefinitionIndex = 11880;
+inline static constexpr unsigned int PHILHEMKNNI_TypeDefinitionIndex = 12243;
 
 	class PHILHEMKNNI : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::IdleLiveSpineUnlockRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::IdleLiveSpineUnlockRow*>**)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0x38C90);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0x38C98);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::IdleLiveSpineUnlockRow*>**)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0x58BC0);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0x38CA0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0x58BC8);
 		}
 
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0xC570);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0x58BD0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0xC571);
+			return (::System::Byte*)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0x130F0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "PHILHEMKNNI")->GetStaticField(0x130F1);
 		}
 
 		static ::System::Void _cctor()

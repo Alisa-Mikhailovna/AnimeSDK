@@ -4,18 +4,18 @@
 class JGFPIJKOFCC;
 namespace System { class Object; }
 
-#define JGFPIJKOFCC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA47AE0)
-#define JGFPIJKOFCC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA47B20)
-#define JGFPIJKOFCC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FA47B30)
+#define JGFPIJKOFCC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209226B0)
+#define JGFPIJKOFCC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209226F0)
+#define JGFPIJKOFCC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20922700)
 
-inline static constexpr unsigned int JGFPIJKOFCC___c_TypeDefinitionIndex = 34686;
+inline static constexpr unsigned int JGFPIJKOFCC___c_TypeDefinitionIndex = 35444;
 
 	class JGFPIJKOFCC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47450);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48F70);
 		}
 
 		static ::System::Void _cctor()

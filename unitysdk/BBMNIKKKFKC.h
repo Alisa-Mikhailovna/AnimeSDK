@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BBMNIKKKFKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1708BD40)
-#define BBMNIKKKFKC_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0x1708BD50)
+#define BBMNIKKKFKC_CTOR_OFFSET UNITYSDK_OFFSET(0x179791E0)
+#define BBMNIKKKFKC_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0x179791F0)
 
-inline static constexpr unsigned int BBMNIKKKFKC_TypeDefinitionIndex = 68987;
+inline static constexpr unsigned int BBMNIKKKFKC_TypeDefinitionIndex = 70188;
 
 	class BBMNIKKKFKC : public ::System::Object
 	{

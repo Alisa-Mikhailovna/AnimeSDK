@@ -4,20 +4,20 @@
 namespace Proto { class DisplayAvatarDetailInfo; }
 namespace System { class Object; }
 
-#define PROTO_DISPLAYAVATARDETAILINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F29FC60)
-#define PROTO_DISPLAYAVATARDETAILINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F29FCA0)
-#define PROTO_DISPLAYAVATARDETAILINFO___C___CCTOR_B__83_0_OFFSET UNITYSDK_OFFSET(0x1F29FCB0)
+#define PROTO_DISPLAYAVATARDETAILINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20186D90)
+#define PROTO_DISPLAYAVATARDETAILINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20186DD0)
+#define PROTO_DISPLAYAVATARDETAILINFO___C___CCTOR_B__83_0_OFFSET UNITYSDK_OFFSET(0x20186DE0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int DisplayAvatarDetailInfo___c_TypeDefinitionIndex = 29476;
+	inline static constexpr unsigned int DisplayAvatarDetailInfo___c_TypeDefinitionIndex = 30236;
 
 	class DisplayAvatarDetailInfo___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4C3F0);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2BE50);
 		}
 
 		static ::System::Void _cctor()

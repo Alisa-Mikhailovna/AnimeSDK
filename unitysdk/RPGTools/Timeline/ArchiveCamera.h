@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPGTools/Timeline/ArchiveAsset.h"
 
-#define RPGTOOLS_TIMELINE_ARCHIVECAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0xF38A970)
+#define RPGTOOLS_TIMELINE_ARCHIVECAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD5E4D0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ArchiveCamera_TypeDefinitionIndex = 49543;
+	inline static constexpr unsigned int ArchiveCamera_TypeDefinitionIndex = 50404;
 
 	class ArchiveCamera : public ::RPGTools::Timeline::ArchiveAsset
 	{

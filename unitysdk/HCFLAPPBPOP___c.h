@@ -4,18 +4,18 @@
 class HCFLAPPBPOP;
 namespace System { class Object; }
 
-#define HCFLAPPBPOP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F831A00)
-#define HCFLAPPBPOP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F831A40)
-#define HCFLAPPBPOP___C___CCTOR_B__90_0_OFFSET UNITYSDK_OFFSET(0x1F831A50)
+#define HCFLAPPBPOP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20705510)
+#define HCFLAPPBPOP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20705550)
+#define HCFLAPPBPOP___C___CCTOR_B__90_0_OFFSET UNITYSDK_OFFSET(0x20705560)
 
-inline static constexpr unsigned int HCFLAPPBPOP___c_TypeDefinitionIndex = 29204;
+inline static constexpr unsigned int HCFLAPPBPOP___c_TypeDefinitionIndex = 29964;
 
 	class HCFLAPPBPOP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25040);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xDCC0);
 		}
 
 		static ::System::Void _cctor()

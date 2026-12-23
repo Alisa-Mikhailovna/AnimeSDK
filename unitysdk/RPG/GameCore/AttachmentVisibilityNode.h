@@ -6,12 +6,12 @@ namespace RPG::GameCore { class AttachmentVisibilityNode; }
 namespace RPG::GameCore { class DynamicString; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ATTACHMENTVISIBILITYNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E622D90)
-#define RPG_GAMECORE_ATTACHMENTVISIBILITYNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E622B50)
+#define RPG_GAMECORE_ATTACHMENTVISIBILITYNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4BD780)
+#define RPG_GAMECORE_ATTACHMENTVISIBILITYNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4BD540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AttachmentVisibilityNode_TypeDefinitionIndex = 22783;
+	inline static constexpr unsigned int AttachmentVisibilityNode_TypeDefinitionIndex = 23430;
 
 	class AttachmentVisibilityNode : public ::RPG::GameCore::JsonConfig
 	{

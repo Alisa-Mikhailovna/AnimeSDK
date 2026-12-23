@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetWaypointIgnoreLock; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILPGIBBDCDK_CTOR_OFFSET UNITYSDK_OFFSET(0xB7FA6C0)
-#define ILPGIBBDCDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7FA6F0)
+#define ILPGIBBDCDK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE7EBB0)
+#define ILPGIBBDCDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE7EBE0)
 
-inline static constexpr unsigned int ILPGIBBDCDK_TypeDefinitionIndex = 59856;
+inline static constexpr unsigned int ILPGIBBDCDK_TypeDefinitionIndex = 60990;
 
 	class ILPGIBBDCDK
 	{

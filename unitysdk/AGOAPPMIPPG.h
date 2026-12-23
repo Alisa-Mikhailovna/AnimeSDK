@@ -6,23 +6,23 @@ class IGJMHKGCCNE;
 namespace System { template <typename T> class Func_1; }
 namespace UnityEngine::UI { class Image; }
 
-#define AGOAPPMIPPG_CTOR_OFFSET UNITYSDK_OFFSET(0xF134D00)
-#define AGOAPPMIPPG_GET_LOOPSLOT_OFFSET UNITYSDK_OFFSET(0xF134D30)
-#define AGOAPPMIPPG_GET_MASKIMAGE_OFFSET UNITYSDK_OFFSET(0xF134D40)
-#define AGOAPPMIPPG_GET_MESSENGER_OFFSET UNITYSDK_OFFSET(0xF134D50)
-#define AGOAPPMIPPG_GET_STARTENDSLOT_OFFSET UNITYSDK_OFFSET(0xF134D20)
-#define AGOAPPMIPPG_OFCLOJDNOHA_OFFSET UNITYSDK_OFFSET(0xF134D60)
+#define AGOAPPMIPPG_CTOR_OFFSET UNITYSDK_OFFSET(0xF57C2E0)
+#define AGOAPPMIPPG_GET_LOOPSLOT_OFFSET UNITYSDK_OFFSET(0xF57C310)
+#define AGOAPPMIPPG_GET_MASKIMAGE_OFFSET UNITYSDK_OFFSET(0xF57C320)
+#define AGOAPPMIPPG_GET_MESSENGER_OFFSET UNITYSDK_OFFSET(0xF57C330)
+#define AGOAPPMIPPG_GET_STARTENDSLOT_OFFSET UNITYSDK_OFFSET(0xF57C300)
+#define AGOAPPMIPPG_OFCLOJDNOHA_OFFSET UNITYSDK_OFFSET(0xF57C340)
 
-inline static constexpr unsigned int AGOAPPMIPPG_TypeDefinitionIndex = 74950;
+inline static constexpr unsigned int AGOAPPMIPPG_TypeDefinitionIndex = 76176;
 
 	class AGOAPPMIPPG : public ::System::Object
 	{
 	public:
-		::BOJOBHMEEIH* _Messenger_k__BackingField; // 0x10
-		::IGJMHKGCCNE* _LoopSlot_k__BackingField; // 0x18
-		::IGJMHKGCCNE* _StartEndSlot_k__BackingField; // 0x20
-		::UnityEngine::UI::Image* _MaskImage_k__BackingField; // 0x28
-		::System::Func_1<::System::Boolean>* LEFLPBCAJFL; // 0x30
+		::System::Func_1<::System::Boolean>* LEFLPBCAJFL; // 0x10
+		::BOJOBHMEEIH* _Messenger_k__BackingField; // 0x18
+		::UnityEngine::UI::Image* _MaskImage_k__BackingField; // 0x20
+		::IGJMHKGCCNE* _StartEndSlot_k__BackingField; // 0x28
+		::IGJMHKGCCNE* _LoopSlot_k__BackingField; // 0x30
 		// static const ::System::Object MHOAEPIBBFH; // 0x0
 		::System::Void _ctor(::IGJMHKGCCNE* a1, ::IGJMHKGCCNE* a2, ::UnityEngine::UI::Image* a3, ::BOJOBHMEEIH* a4, ::System::Func_1<::System::Boolean>* a5)
 		{

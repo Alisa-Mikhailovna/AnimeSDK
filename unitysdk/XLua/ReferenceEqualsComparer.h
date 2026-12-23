@@ -3,13 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define XLUA_REFERENCEEQUALSCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x161A5C50)
-#define XLUA_REFERENCEEQUALSCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x161A5C30)
-#define XLUA_REFERENCEEQUALSCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x161A5C40)
+#define XLUA_REFERENCEEQUALSCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x16BA3330)
+#define XLUA_REFERENCEEQUALSCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x16BA3310)
+#define XLUA_REFERENCEEQUALSCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x16BA3320)
 
 namespace XLua
 {
-	inline static constexpr unsigned int ReferenceEqualsComparer_TypeDefinitionIndex = 51295;
+	inline static constexpr unsigned int ReferenceEqualsComparer_TypeDefinitionIndex = 52374;
 
 	class ReferenceEqualsComparer : public ::System::Object
 	{

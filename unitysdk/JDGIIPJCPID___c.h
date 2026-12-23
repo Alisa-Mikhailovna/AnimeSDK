@@ -18,131 +18,131 @@ namespace RPG::GameCore { class MazeBuffData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define JDGIIPJCPID___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB9117D0)
-#define JDGIIPJCPID___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB911800)
-#define JDGIIPJCPID___C__TOPROTO_B__12_0_OFFSET UNITYSDK_OFFSET(0xB911870)
-#define JDGIIPJCPID___C__TOPROTO_B__12_10_OFFSET UNITYSDK_OFFSET(0xB911A30)
-#define JDGIIPJCPID___C__TOPROTO_B__12_11_OFFSET UNITYSDK_OFFSET(0xB911A40)
-#define JDGIIPJCPID___C__TOPROTO_B__12_12_OFFSET UNITYSDK_OFFSET(0xB911A70)
-#define JDGIIPJCPID___C__TOPROTO_B__12_13_OFFSET UNITYSDK_OFFSET(0xB911AA0)
-#define JDGIIPJCPID___C__TOPROTO_B__12_14_OFFSET UNITYSDK_OFFSET(0xB911B30)
-#define JDGIIPJCPID___C__TOPROTO_B__12_15_OFFSET UNITYSDK_OFFSET(0xB911BC0)
-#define JDGIIPJCPID___C__TOPROTO_B__12_16_OFFSET UNITYSDK_OFFSET(0xB911C50)
-#define JDGIIPJCPID___C__TOPROTO_B__12_17_OFFSET UNITYSDK_OFFSET(0xB911CE0)
-#define JDGIIPJCPID___C__TOPROTO_B__12_1_OFFSET UNITYSDK_OFFSET(0xB9118E0)
-#define JDGIIPJCPID___C__TOPROTO_B__12_2_OFFSET UNITYSDK_OFFSET(0xB911910)
-#define JDGIIPJCPID___C__TOPROTO_B__12_3_OFFSET UNITYSDK_OFFSET(0xB911920)
-#define JDGIIPJCPID___C__TOPROTO_B__12_4_OFFSET UNITYSDK_OFFSET(0xB911950)
-#define JDGIIPJCPID___C__TOPROTO_B__12_5_OFFSET UNITYSDK_OFFSET(0xB911980)
-#define JDGIIPJCPID___C__TOPROTO_B__12_6_OFFSET UNITYSDK_OFFSET(0xB9119B0)
-#define JDGIIPJCPID___C__TOPROTO_B__12_7_OFFSET UNITYSDK_OFFSET(0xB9119C0)
-#define JDGIIPJCPID___C__TOPROTO_B__12_8_OFFSET UNITYSDK_OFFSET(0xB9119F0)
-#define JDGIIPJCPID___C__TOPROTO_B__12_9_OFFSET UNITYSDK_OFFSET(0xB911A00)
-#define JDGIIPJCPID___C___CTOR_B__1_0_OFFSET UNITYSDK_OFFSET(0xB911810)
+#define JDGIIPJCPID___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBFF1D00)
+#define JDGIIPJCPID___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBFF1D30)
+#define JDGIIPJCPID___C__TOPROTO_B__12_0_OFFSET UNITYSDK_OFFSET(0xBFF1DA0)
+#define JDGIIPJCPID___C__TOPROTO_B__12_10_OFFSET UNITYSDK_OFFSET(0xBFF1F60)
+#define JDGIIPJCPID___C__TOPROTO_B__12_11_OFFSET UNITYSDK_OFFSET(0xBFF1F70)
+#define JDGIIPJCPID___C__TOPROTO_B__12_12_OFFSET UNITYSDK_OFFSET(0xBFF1FA0)
+#define JDGIIPJCPID___C__TOPROTO_B__12_13_OFFSET UNITYSDK_OFFSET(0xBFF1FD0)
+#define JDGIIPJCPID___C__TOPROTO_B__12_14_OFFSET UNITYSDK_OFFSET(0xBFF2060)
+#define JDGIIPJCPID___C__TOPROTO_B__12_15_OFFSET UNITYSDK_OFFSET(0xBFF20F0)
+#define JDGIIPJCPID___C__TOPROTO_B__12_16_OFFSET UNITYSDK_OFFSET(0xBFF2180)
+#define JDGIIPJCPID___C__TOPROTO_B__12_17_OFFSET UNITYSDK_OFFSET(0xBFF2210)
+#define JDGIIPJCPID___C__TOPROTO_B__12_1_OFFSET UNITYSDK_OFFSET(0xBFF1E10)
+#define JDGIIPJCPID___C__TOPROTO_B__12_2_OFFSET UNITYSDK_OFFSET(0xBFF1E40)
+#define JDGIIPJCPID___C__TOPROTO_B__12_3_OFFSET UNITYSDK_OFFSET(0xBFF1E50)
+#define JDGIIPJCPID___C__TOPROTO_B__12_4_OFFSET UNITYSDK_OFFSET(0xBFF1E80)
+#define JDGIIPJCPID___C__TOPROTO_B__12_5_OFFSET UNITYSDK_OFFSET(0xBFF1EB0)
+#define JDGIIPJCPID___C__TOPROTO_B__12_6_OFFSET UNITYSDK_OFFSET(0xBFF1EE0)
+#define JDGIIPJCPID___C__TOPROTO_B__12_7_OFFSET UNITYSDK_OFFSET(0xBFF1EF0)
+#define JDGIIPJCPID___C__TOPROTO_B__12_8_OFFSET UNITYSDK_OFFSET(0xBFF1F20)
+#define JDGIIPJCPID___C__TOPROTO_B__12_9_OFFSET UNITYSDK_OFFSET(0xBFF1F30)
+#define JDGIIPJCPID___C___CTOR_B__1_0_OFFSET UNITYSDK_OFFSET(0xBFF1D40)
 
-inline static constexpr unsigned int JDGIIPJCPID___c_TypeDefinitionIndex = 60284;
+inline static constexpr unsigned int JDGIIPJCPID___c_TypeDefinitionIndex = 61420;
 
 	class JDGIIPJCPID___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::NIODADALNHA*, ::COMGNGLLCFN*>** StaticGet___9__12_15()
-		{
-			return (::System::Func_2<::NIODADALNHA*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66CF0);
-		}
-
-		static ::System::Func_2<::HIJGDJLAOKI*, ::LAOKFPFHBHH*>** StaticGet___9__12_3()
-		{
-			return (::System::Func_2<::HIJGDJLAOKI*, ::LAOKFPFHBHH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66CF8);
-		}
-
-		static ::System::Func_2<::OKGKPCLMCNC*, ::System::Boolean>** StaticGet___9__12_2()
-		{
-			return (::System::Func_2<::OKGKPCLMCNC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D00);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D08);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::OKGKPCLMCNC*>** StaticGet___9__12_1()
-		{
-			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::OKGKPCLMCNC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D10);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::MazeBuffData*, ::GMIIFDNHLFN*>** StaticGet___9__12_4()
-		{
-			return (::System::Func_2<::RPG::GameCore::MazeBuffData*, ::GMIIFDNHLFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D18);
-		}
-
-		static ::System::Func_2<::INGNCPPMOFG, ::EEFMAMCHOMN*>** StaticGet___9__12_0()
-		{
-			return (::System::Func_2<::INGNCPPMOFG, ::EEFMAMCHOMN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D20);
-		}
-
-		static ::System::Func_2<::HIJGDJLAOKI*, ::LAOKFPFHBHH*>** StaticGet___9__12_11()
-		{
-			return (::System::Func_2<::HIJGDJLAOKI*, ::LAOKFPFHBHH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D28);
-		}
-
-		static ::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>** StaticGet___9__12_10()
-		{
-			return (::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D30);
-		}
-
 		static ::System::Func_2<::EEFMAMCHOMN*, ::INGNCPPMOFG>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::EEFMAMCHOMN*, ::INGNCPPMOFG>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D38);
-		}
-
-		static ::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>** StaticGet___9__12_6()
-		{
-			return (::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D40);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>** StaticGet___9__12_5()
-		{
-			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D48);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::MazeBuffData*, ::GMIIFDNHLFN*>** StaticGet___9__12_12()
-		{
-			return (::System::Func_2<::RPG::GameCore::MazeBuffData*, ::GMIIFDNHLFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D50);
+			return (::System::Func_2<::EEFMAMCHOMN*, ::INGNCPPMOFG>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78710);
 		}
 
 		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>** StaticGet___9__12_7()
 		{
-			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D58);
+			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78718);
 		}
 
-		static ::System::Func_2<::PBNONKAIAMK*, ::COMGNGLLCFN*>** StaticGet___9__12_13()
+		static ::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>** StaticGet___9__12_6()
 		{
-			return (::System::Func_2<::PBNONKAIAMK*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D60);
+			return (::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78720);
 		}
 
-		static ::System::Func_2<::CCGFLDDDIPN*, ::COMGNGLLCFN*>** StaticGet___9__12_14()
+		static ::System::Func_2<::INGNCPPMOFG, ::EEFMAMCHOMN*>** StaticGet___9__12_0()
 		{
-			return (::System::Func_2<::CCGFLDDDIPN*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D68);
-		}
-
-		static ::System::Func_2<::HOIGPAEEAHD*, ::COMGNGLLCFN*>** StaticGet___9__12_17()
-		{
-			return (::System::Func_2<::HOIGPAEEAHD*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D70);
-		}
-
-		static ::System::Func_2<::PBNONKAIAMK*, ::COMGNGLLCFN*>** StaticGet___9__12_16()
-		{
-			return (::System::Func_2<::PBNONKAIAMK*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D78);
+			return (::System::Func_2<::INGNCPPMOFG, ::EEFMAMCHOMN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78728);
 		}
 
 		static ::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>** StaticGet___9__12_8()
 		{
-			return (::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D80);
+			return (::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78730);
+		}
+
+		static ::System::Func_2<::HIJGDJLAOKI*, ::LAOKFPFHBHH*>** StaticGet___9__12_11()
+		{
+			return (::System::Func_2<::HIJGDJLAOKI*, ::LAOKFPFHBHH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78738);
+		}
+
+		static ::System::Func_2<::HOIGPAEEAHD*, ::COMGNGLLCFN*>** StaticGet___9__12_17()
+		{
+			return (::System::Func_2<::HOIGPAEEAHD*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78740);
+		}
+
+		static ::System::Func_2<::NIODADALNHA*, ::COMGNGLLCFN*>** StaticGet___9__12_15()
+		{
+			return (::System::Func_2<::NIODADALNHA*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78748);
 		}
 
 		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>** StaticGet___9__12_9()
 		{
-			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66D88);
+			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78750);
+		}
+
+		static ::System::Func_2<::CCGFLDDDIPN*, ::COMGNGLLCFN*>** StaticGet___9__12_14()
+		{
+			return (::System::Func_2<::CCGFLDDDIPN*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78758);
+		}
+
+		static ::System::Func_2<::PBNONKAIAMK*, ::COMGNGLLCFN*>** StaticGet___9__12_16()
+		{
+			return (::System::Func_2<::PBNONKAIAMK*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78760);
+		}
+
+		static ::System::Func_2<::PBNONKAIAMK*, ::COMGNGLLCFN*>** StaticGet___9__12_13()
+		{
+			return (::System::Func_2<::PBNONKAIAMK*, ::COMGNGLLCFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78768);
+		}
+
+		static ::System::Func_2<::HIJGDJLAOKI*, ::LAOKFPFHBHH*>** StaticGet___9__12_3()
+		{
+			return (::System::Func_2<::HIJGDJLAOKI*, ::LAOKFPFHBHH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78770);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::OKGKPCLMCNC*>** StaticGet___9__12_1()
+		{
+			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::OKGKPCLMCNC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78778);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>** StaticGet___9__12_5()
+		{
+			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::PIOGCEBHNBF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78780);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78788);
+		}
+
+		static ::System::Func_2<::OKGKPCLMCNC*, ::System::Boolean>** StaticGet___9__12_2()
+		{
+			return (::System::Func_2<::OKGKPCLMCNC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78790);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::MazeBuffData*, ::GMIIFDNHLFN*>** StaticGet___9__12_4()
+		{
+			return (::System::Func_2<::RPG::GameCore::MazeBuffData*, ::GMIIFDNHLFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78798);
+		}
+
+		static ::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>** StaticGet___9__12_10()
+		{
+			return (::System::Func_2<::PIOGCEBHNBF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x787A0);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::MazeBuffData*, ::GMIIFDNHLFN*>** StaticGet___9__12_12()
+		{
+			return (::System::Func_2<::RPG::GameCore::MazeBuffData*, ::GMIIFDNHLFN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x787A8);
 		}
 
 		static ::System::Void _cctor()

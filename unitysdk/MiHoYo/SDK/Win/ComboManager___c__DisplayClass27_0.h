@@ -6,14 +6,13 @@ namespace MiHoYo::SDK { class ComboUserModel; }
 namespace MiHoYo::SDK { template <typename T> class CallbackModel_1; }
 namespace MiHoYo::SDK::Win { class ComboManager; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CEA63F0)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0__ONREQUESTCOMBOLOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1CEB9A60)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0__ONREQUESTCOMBOLOGIN_B__1_OFFSET UNITYSDK_OFFSET(0x1CEB94A0)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0__ONREQUESTCOMBOLOGIN_B__2_OFFSET UNITYSDK_OFFSET(0x1CEB9690)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCF5B0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0__ONREQUESTCOMBOLOGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1DCE2EA0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0__ONREQUESTCOMBOLOGIN_B__2_OFFSET UNITYSDK_OFFSET(0x1DCE2AD0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass27_0_TypeDefinitionIndex = 9432;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass27_0_TypeDefinitionIndex = 9545;
 
 	class ComboManager___c__DisplayClass27_0 : public ::System::Object
 	{
@@ -23,11 +22,6 @@ namespace MiHoYo::SDK::Win
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0_CTOR_OFFSET))(this);
-		}
-
-		::System::Void _OnRequestComboLogin_b__1()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS27_0__ONREQUESTCOMBOLOGIN_B__1_OFFSET))(this);
 		}
 
 		::System::Void _OnRequestComboLogin_b__2()

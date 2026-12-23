@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByTeamFormationRow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IHELLIBKJMC_CTOR_OFFSET UNITYSDK_OFFSET(0x173CE910)
-#define IHELLIBKJMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173CE9F0)
+#define IHELLIBKJMC_CTOR_OFFSET UNITYSDK_OFFSET(0xBD85D60)
+#define IHELLIBKJMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD85E40)
 
-inline static constexpr unsigned int IHELLIBKJMC_TypeDefinitionIndex = 57621;
+inline static constexpr unsigned int IHELLIBKJMC_TypeDefinitionIndex = 58752;
 
 	class IHELLIBKJMC
 	{

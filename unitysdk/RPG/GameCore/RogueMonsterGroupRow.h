@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMonsterGroupRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ROGUEMONSTERGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC2EC30)
-#define RPG_GAMECORE_ROGUEMONSTERGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC2E660)
+#define RPG_GAMECORE_ROGUEMONSTERGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD5E10)
+#define RPG_GAMECORE_ROGUEMONSTERGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAD5840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMonsterGroupRow_TypeDefinitionIndex = 14838;
+	inline static constexpr unsigned int RogueMonsterGroupRow_TypeDefinitionIndex = 15206;
 
 	class RogueMonsterGroupRow : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Single>* RogueMonsterListAndWeight; // 0x10
-		::System::UInt32 RogueMonsterGroupID; // 0x18
-		::System::UInt32 EliteGroup; // 0x1C
+		::System::UInt32 EliteGroup; // 0x18
+		::System::UInt32 RogueMonsterGroupID; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEMONSTERGROUPROW_CTOR_OFFSET))(this);

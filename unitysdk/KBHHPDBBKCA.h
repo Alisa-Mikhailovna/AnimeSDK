@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class UnlockTargetShield; }
 
-#define KBHHPDBBKCA_CTOR_OFFSET UNITYSDK_OFFSET(0xBB8A2B0)
-#define KBHHPDBBKCA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB8A2E0)
+#define KBHHPDBBKCA_CTOR_OFFSET UNITYSDK_OFFSET(0xC26C910)
+#define KBHHPDBBKCA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC26C940)
 
-inline static constexpr unsigned int KBHHPDBBKCA_TypeDefinitionIndex = 56336;
+inline static constexpr unsigned int KBHHPDBBKCA_TypeDefinitionIndex = 57465;
 
 	class KBHHPDBBKCA
 	{

@@ -5,7 +5,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviromentProfile_ELFMOJELKBJ_TypeDefinitionIndex = 50663;
+	inline static constexpr unsigned int EnviromentProfile_ELFMOJELKBJ_TypeDefinitionIndex = 51520;
 
 	struct alignas(8) EnviromentProfile_ELFMOJELKBJ
 	{

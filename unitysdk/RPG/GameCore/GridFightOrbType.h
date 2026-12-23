@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightOrbType_TypeDefinitionIndex = 10561;
+	inline static constexpr unsigned int GridFightOrbType_TypeDefinitionIndex = 10852;
 
 	enum class GridFightOrbType : ::System::Int32
 	{

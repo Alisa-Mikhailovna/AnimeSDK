@@ -6,23 +6,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightBackSkillExtraDescConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTBACKSKILLEXTRADESCCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9308E0)
-#define RPG_GAMECORE_GRIDFIGHTBACKSKILLEXTRADESCCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E930580)
+#define RPG_GAMECORE_GRIDFIGHTBACKSKILLEXTRADESCCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C0AF0)
+#define RPG_GAMECORE_GRIDFIGHTBACKSKILLEXTRADESCCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C0790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightBackSkillExtraDescConfigRow_TypeDefinitionIndex = 13637;
+	inline static constexpr unsigned int GridFightBackSkillExtraDescConfigRow_TypeDefinitionIndex = 14003;
 
 	class GridFightBackSkillExtraDescConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* SimpleParamList; // 0x10
-		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x18
-		::Il2CppArray<::System::UInt32>* ExtraEffectIDList; // 0x20
-		::Il2CppArray<::System::UInt32>* SimpleExtraEffectIDList; // 0x28
-		::RPG::Client::TextID ConditionDesc; // 0x30
-		::System::UInt32 SkillID; // 0x40
+		::Il2CppArray<::System::UInt32>* SimpleExtraEffectIDList; // 0x18
+		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x20
+		::Il2CppArray<::System::UInt32>* ExtraEffectIDList; // 0x28
+		::System::UInt32 SkillID; // 0x30
 		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID ConditionDesc; // 0x38
 		::RPG::Client::TextID ConditionSimpleDesc; // 0x48
 		::System::Void _ctor()
 		{

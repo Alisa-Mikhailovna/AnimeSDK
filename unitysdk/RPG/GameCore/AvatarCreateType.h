@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarCreateType_TypeDefinitionIndex = 58097;
+	inline static constexpr unsigned int AvatarCreateType_TypeDefinitionIndex = 59229;
 
 	enum class AvatarCreateType : ::System::Int32
 	{

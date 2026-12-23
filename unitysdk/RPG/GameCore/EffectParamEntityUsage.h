@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectParamEntityUsage_TypeDefinitionIndex = 24953;
+	inline static constexpr unsigned int EffectParamEntityUsage_TypeDefinitionIndex = 25607;
 
 	enum class EffectParamEntityUsage : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class ICBOAPKOBOH;
 namespace System { class Object; }
 
-#define ICBOAPKOBOH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F93A730)
-#define ICBOAPKOBOH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F93A770)
-#define ICBOAPKOBOH___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F93A780)
+#define ICBOAPKOBOH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20810180)
+#define ICBOAPKOBOH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208101C0)
+#define ICBOAPKOBOH___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x208101D0)
 
-inline static constexpr unsigned int ICBOAPKOBOH___c_TypeDefinitionIndex = 33473;
+inline static constexpr unsigned int ICBOAPKOBOH___c_TypeDefinitionIndex = 34231;
 
 	class ICBOAPKOBOH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A700);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B4E0);
 		}
 
 		static ::System::Void _cctor()

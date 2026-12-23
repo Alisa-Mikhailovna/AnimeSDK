@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/miHoYoEmotion/BaseMarker.h"
 
-#define MIHOYOEMOTION_EYECTRLMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB7204A0)
+#define MIHOYOEMOTION_EYECTRLMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0xBA693C0)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int EyeCtrlMarker_TypeDefinitionIndex = 46994;
+	inline static constexpr unsigned int EyeCtrlMarker_TypeDefinitionIndex = 47823;
 
 	class EyeCtrlMarker : public ::miHoYoEmotion::BaseMarker
 	{

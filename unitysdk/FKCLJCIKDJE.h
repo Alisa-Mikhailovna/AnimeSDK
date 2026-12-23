@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define FKCLJCIKDJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB8C50)
-#define FKCLJCIKDJE_SET_OFFSET UNITYSDK_OFFSET(0x1FEB8C00)
+#define FKCLJCIKDJE_CTOR_OFFSET UNITYSDK_OFFSET(0x20D880A0)
+#define FKCLJCIKDJE_SET_OFFSET UNITYSDK_OFFSET(0x20D88050)
 
-inline static constexpr unsigned int FKCLJCIKDJE_TypeDefinitionIndex = 36144;
+inline static constexpr unsigned int FKCLJCIKDJE_TypeDefinitionIndex = 36902;
 
 	class FKCLJCIKDJE : public ::System::Object
 	{

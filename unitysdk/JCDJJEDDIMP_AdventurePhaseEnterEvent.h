@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define JCDJJEDDIMP_ADVENTUREPHASEENTEREVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xB8BD0C0)
+#define JCDJJEDDIMP_ADVENTUREPHASEENTEREVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xBF9A8C0)
 
-inline static constexpr unsigned int JCDJJEDDIMP_AdventurePhaseEnterEvent_TypeDefinitionIndex = 66115;
+inline static constexpr unsigned int JCDJJEDDIMP_AdventurePhaseEnterEvent_TypeDefinitionIndex = 67303;
 
 	class JCDJJEDDIMP_AdventurePhaseEnterEvent
 	{

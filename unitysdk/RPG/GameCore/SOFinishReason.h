@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SOFinishReason_TypeDefinitionIndex = 58092;
+	inline static constexpr unsigned int SOFinishReason_TypeDefinitionIndex = 59224;
 
 	enum class SOFinishReason : ::System::Int32
 	{

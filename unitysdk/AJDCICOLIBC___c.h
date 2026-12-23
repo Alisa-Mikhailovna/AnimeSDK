@@ -4,18 +4,18 @@
 class AJDCICOLIBC;
 namespace System { class Object; }
 
-#define AJDCICOLIBC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F67B380)
-#define AJDCICOLIBC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F67B3B0)
-#define AJDCICOLIBC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F67B3C0)
+#define AJDCICOLIBC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20545A40)
+#define AJDCICOLIBC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20545A70)
+#define AJDCICOLIBC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20545A80)
 
-inline static constexpr unsigned int AJDCICOLIBC___c_TypeDefinitionIndex = 31509;
+inline static constexpr unsigned int AJDCICOLIBC___c_TypeDefinitionIndex = 32267;
 
 	class AJDCICOLIBC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D960);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BC10);
 		}
 
 		static ::System::Void _cctor()

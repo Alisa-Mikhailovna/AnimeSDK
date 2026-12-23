@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CRIWARE_CRIATOMCONFIG_VITAMANAVOICEPOOLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17511980)
+#define CRIWARE_CRIATOMCONFIG_VITAMANAVOICEPOOLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17E0B8D0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomConfig_VitaManaVoicePoolConfig_TypeDefinitionIndex = 41135;
+	inline static constexpr unsigned int CriAtomConfig_VitaManaVoicePoolConfig_TypeDefinitionIndex = 41793;
 
 	class CriAtomConfig_VitaManaVoicePoolConfig : public ::System::Object
 	{

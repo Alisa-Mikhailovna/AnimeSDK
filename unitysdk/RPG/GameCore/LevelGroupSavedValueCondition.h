@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelGroupSavedValueCondition; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELGROUPSAVEDVALUECONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F4BC0)
-#define RPG_GAMECORE_LEVELGROUPSAVEDVALUECONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9F4A40)
+#define RPG_GAMECORE_LEVELGROUPSAVEDVALUECONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89ECB0)
+#define RPG_GAMECORE_LEVELGROUPSAVEDVALUECONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F89EB30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupSavedValueCondition_TypeDefinitionIndex = 17377;
+	inline static constexpr unsigned int LevelGroupSavedValueCondition_TypeDefinitionIndex = 17994;
 
 	class LevelGroupSavedValueCondition : public ::RPG::GameCore::JsonConfig
 	{

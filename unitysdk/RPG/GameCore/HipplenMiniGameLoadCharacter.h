@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HipplenMiniGameLoadCharacter; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HIPPLENMINIGAMELOADCHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E982140)
-#define RPG_GAMECORE_HIPPLENMINIGAMELOADCHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E981F30)
+#define RPG_GAMECORE_HIPPLENMINIGAMELOADCHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85BB70)
+#define RPG_GAMECORE_HIPPLENMINIGAMELOADCHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85B960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenMiniGameLoadCharacter_TypeDefinitionIndex = 16958;
+	inline static constexpr unsigned int HipplenMiniGameLoadCharacter_TypeDefinitionIndex = 17573;
 
 	class HipplenMiniGameLoadCharacter : public ::RPG::GameCore::JsonConfig
 	{

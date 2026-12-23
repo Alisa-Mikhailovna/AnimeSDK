@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/Client/AvatarUpgradePart.h"
+#include "unitysdk/System/Object.h"
+class BKCGMKLGCGB;
+class GIDHOABFFFP;
+class PBIPFMHIGHO;
+class PBIPFMHIGHO_POGGMFFBHMO;
+
+#define PBIPFMHIGHO_POGGMFFBHMO_CTOR_OFFSET UNITYSDK_OFFSET(0xD103DE0)
+#define PBIPFMHIGHO_POGGMFFBHMO_DDKJIMBJBMH_OFFSET UNITYSDK_OFFSET(0xD104C70)
+#define PBIPFMHIGHO_POGGMFFBHMO_JGJGGEPMFPJ_OFFSET UNITYSDK_OFFSET(0xD103E30)
+#define PBIPFMHIGHO_POGGMFFBHMO_LCHLAAJDHHO_OFFSET UNITYSDK_OFFSET(0xD103F60)
+
+inline static constexpr unsigned int PBIPFMHIGHO_POGGMFFBHMO_TypeDefinitionIndex = 65449;
+
+	class PBIPFMHIGHO_POGGMFFBHMO : public ::System::Object
+	{
+	public:
+		::PBIPFMHIGHO* LIOJKFIGGIJ; // 0x10
+		::System::Void _ctor(::PBIPFMHIGHO* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::PBIPFMHIGHO*))((::PBYTE)hIl2Cpp + PBIPFMHIGHO_POGGMFFBHMO_CTOR_OFFSET))(this, a1);
+		}
+
+		::PBIPFMHIGHO_POGGMFFBHMO* JGJGGEPMFPJ(::RPG::Client::AvatarUpgradePart a1, ::BKCGMKLGCGB* a2)
+		{
+			return ((::PBIPFMHIGHO_POGGMFFBHMO*(*)(::PVOID, ::RPG::Client::AvatarUpgradePart, ::BKCGMKLGCGB*))((::PBYTE)hIl2Cpp + PBIPFMHIGHO_POGGMFFBHMO_JGJGGEPMFPJ_OFFSET))(this, a1, a2);
+		}
+
+		::PBIPFMHIGHO_POGGMFFBHMO* LCHLAAJDHHO(::GIDHOABFFFP* a1)
+		{
+			return ((::PBIPFMHIGHO_POGGMFFBHMO*(*)(::PVOID, ::GIDHOABFFFP*))((::PBYTE)hIl2Cpp + PBIPFMHIGHO_POGGMFFBHMO_LCHLAAJDHHO_OFFSET))(this, a1);
+		}
+
+		::System::Void DDKJIMBJBMH()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PBIPFMHIGHO_POGGMFFBHMO_DDKJIMBJBMH_OFFSET))(this);
+		}
+
+	};

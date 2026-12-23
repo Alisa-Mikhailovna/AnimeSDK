@@ -7,11 +7,11 @@ namespace MiHoYo::SDK { class JSONNode; }
 namespace MiHoYo::SDK { class ThirdLoginConfigs; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MDKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D01E320)
+#define MIHOYO_SDK_MDKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE58A30)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MDKConfig_TypeDefinitionIndex = 7918;
+	inline static constexpr unsigned int MDKConfig_TypeDefinitionIndex = 7961;
 
 	class MDKConfig : public ::System::Object
 	{
@@ -38,7 +38,8 @@ namespace MiHoYo::SDK
 		::System::Boolean fb; // 0x73
 		::System::Boolean tw; // 0x74
 		::System::Boolean tp; // 0x75
-		::System::Byte _padding4[0x2];
+		::System::Boolean dc; // 0x76
+		::System::Byte _padding4[0x1];
 		::System::String* name; // 0x78
 		::System::Boolean disable_mmt; // 0x80
 		::System::Boolean enable_ps_bind_account; // 0x81

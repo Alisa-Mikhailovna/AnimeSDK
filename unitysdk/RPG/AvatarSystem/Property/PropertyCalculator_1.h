@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace RPG::AvatarSystem::Property
 {
-	inline static constexpr unsigned int PropertyCalculator_1_TypeDefinitionIndex = 53105;
+	inline static constexpr unsigned int PropertyCalculator_1_TypeDefinitionIndex = 54217;
 
 	template <typename T>
 	class PropertyCalculator_1 : public ::System::Object

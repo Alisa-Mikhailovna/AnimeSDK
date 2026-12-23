@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class EAHCLJPMCIG;
 
-#define JNBPOOEIKAP_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA3D50)
+#define JNBPOOEIKAP_CTOR_OFFSET UNITYSDK_OFFSET(0xC1948F0)
 
-inline static constexpr unsigned int JNBPOOEIKAP_TypeDefinitionIndex = 83351;
+inline static constexpr unsigned int JNBPOOEIKAP_TypeDefinitionIndex = 85278;
 
 	class JNBPOOEIKAP : public ::System::Object
 	{

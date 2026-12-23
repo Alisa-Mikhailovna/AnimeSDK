@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ActionCountDownPreview; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PNJINEAOEGA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC6D520)
-#define PNJINEAOEGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC6D550)
+#define PNJINEAOEGA_CTOR_OFFSET UNITYSDK_OFFSET(0xD498A40)
+#define PNJINEAOEGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD498A70)
 
-inline static constexpr unsigned int PNJINEAOEGA_TypeDefinitionIndex = 55966;
+inline static constexpr unsigned int PNJINEAOEGA_TypeDefinitionIndex = 57095;
 
 	class PNJINEAOEGA
 	{

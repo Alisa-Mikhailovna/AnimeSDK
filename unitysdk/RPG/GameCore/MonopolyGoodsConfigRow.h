@@ -7,23 +7,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyGoodsConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MONOPOLYGOODSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABB8C0)
-#define RPG_GAMECORE_MONOPOLYGOODSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EABB560)
+#define RPG_GAMECORE_MONOPOLYGOODSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F965E30)
+#define RPG_GAMECORE_MONOPOLYGOODSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F965AD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyGoodsConfigRow_TypeDefinitionIndex = 12107;
+	inline static constexpr unsigned int MonopolyGoodsConfigRow_TypeDefinitionIndex = 12470;
 
 	class MonopolyGoodsConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::System::UInt32 GoodsID; // 0x18
-		::System::UInt32 TextDisplayParam2; // 0x1C
-		::System::UInt32 TextDisplayParam1; // 0x20
-		::RPG::GameCore::MonopolyGoodsType GoodsType; // 0x24
-		::RPG::Client::TextID Desc; // 0x28
-		::System::UInt32 Cost; // 0x38
+		::RPG::Client::TextID Desc; // 0x18
+		::System::UInt32 TextDisplayParam2; // 0x28
+		::System::UInt32 TextDisplayParam1; // 0x2C
+		::System::UInt32 Cost; // 0x30
+		::RPG::GameCore::MonopolyGoodsType GoodsType; // 0x34
+		::System::UInt32 GoodsID; // 0x38
 		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID Name; // 0x40
 		::System::Void _ctor()

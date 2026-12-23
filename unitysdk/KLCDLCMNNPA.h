@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapDamageChunkTargetList; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KLCDLCMNNPA_CTOR_OFFSET UNITYSDK_OFFSET(0xBD2A310)
-#define KLCDLCMNNPA_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xBD2A330)
+#define KLCDLCMNNPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC42BD10)
+#define KLCDLCMNNPA_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC42BD30)
 
-inline static constexpr unsigned int KLCDLCMNNPA_TypeDefinitionIndex = 60415;
+inline static constexpr unsigned int KLCDLCMNNPA_TypeDefinitionIndex = 61551;
 
 	class KLCDLCMNNPA
 	{

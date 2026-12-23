@@ -8,28 +8,28 @@ namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Collider; }
 namespace UnityEngine { class Transform; }
 
-#define HFBEIAEHLJB_CCTOR_OFFSET UNITYSDK_OFFSET(0x16BACEC0)
-#define HFBEIAEHLJB_CLEAR_OFFSET UNITYSDK_OFFSET(0x16BACE30)
-#define HFBEIAEHLJB_CTOR_OFFSET UNITYSDK_OFFSET(0x16BACEB0)
-#define HFBEIAEHLJB_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x16BACE80)
-#define HFBEIAEHLJB_OCDEKPOLHOM_OFFSET UNITYSDK_OFFSET(0x16BACDA0)
+#define HFBEIAEHLJB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1771E1A0)
+#define HFBEIAEHLJB_CLEAR_OFFSET UNITYSDK_OFFSET(0x1771E110)
+#define HFBEIAEHLJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1771E190)
+#define HFBEIAEHLJB_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1771E160)
+#define HFBEIAEHLJB_OCDEKPOLHOM_OFFSET UNITYSDK_OFFSET(0x1771E080)
 
-inline static constexpr unsigned int HFBEIAEHLJB_TypeDefinitionIndex = 60303;
+inline static constexpr unsigned int HFBEIAEHLJB_TypeDefinitionIndex = 61439;
 
 	class HFBEIAEHLJB : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* LLOJAIPHMJF; // 0x10
-		::RPG::GameCore::GameEntity* AMOFODFOLMI; // 0x18
-		::UnityEngine::Animator* GGGAOBEGLMF; // 0x20
-		::UnityEngine::Transform* LAJLLONHPIN; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnityEngine::Collider*>* HOMINEFDDAH; // 0x30
-		::System::Boolean AHCKLBHFBNF; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnityEngine::Collider*>* HOMINEFDDAH; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Int32>* LLOJAIPHMJF; // 0x18
+		::RPG::GameCore::GameEntity* AMOFODFOLMI; // 0x20
+		::UnityEngine::Animator* GGGAOBEGLMF; // 0x28
+		::UnityEngine::Transform* LAJLLONHPIN; // 0x30
+		::System::Boolean PGMGKJFDEBJ; // 0x38
 		::System::Boolean MDFJGHEHHJG; // 0x39
-		::System::Boolean PGMGKJFDEBJ; // 0x3A
+		::System::Boolean AHCKLBHFBNF; // 0x3A
 		static ::HFBEIAEHLJB** StaticGet__Default_k__BackingField()
 		{
-			return (::HFBEIAEHLJB**)UnitySDK::FromName("", "HFBEIAEHLJB")->GetStaticField(0x36BA0);
+			return (::HFBEIAEHLJB**)UnitySDK::FromName("", "HFBEIAEHLJB")->GetStaticField(0x1AF40);
 		}
 
 		::System::Void _ctor()

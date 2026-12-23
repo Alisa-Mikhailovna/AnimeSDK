@@ -4,18 +4,18 @@
 class DJALOMIEKNP;
 namespace System { class Object; }
 
-#define DJALOMIEKNP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4A1490)
-#define DJALOMIEKNP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4A14D0)
-#define DJALOMIEKNP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F4A14E0)
+#define DJALOMIEKNP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2036F230)
+#define DJALOMIEKNP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2036F270)
+#define DJALOMIEKNP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2036F280)
 
-inline static constexpr unsigned int DJALOMIEKNP___c_TypeDefinitionIndex = 33216;
+inline static constexpr unsigned int DJALOMIEKNP___c_TypeDefinitionIndex = 33974;
 
 	class DJALOMIEKNP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33130);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D470);
 		}
 
 		static ::System::Void _cctor()

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DABGOCJPFBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFA5900)
+#define DABGOCJPFBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE4CB70)
 
-inline static constexpr unsigned int DABGOCJPFBI_TypeDefinitionIndex = 45009;
+inline static constexpr unsigned int DABGOCJPFBI_TypeDefinitionIndex = 45732;
 
 	class DABGOCJPFBI : public ::System::Object
 	{

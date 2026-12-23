@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TutorialGuideShowConfig; }
 
-#define RPG_GAMECORE_TUTORIALGUIDESHOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE7DF30)
-#define RPG_GAMECORE_TUTORIALGUIDESHOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE7DD00)
+#define RPG_GAMECORE_TUTORIALGUIDESHOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD27EA0)
+#define RPG_GAMECORE_TUTORIALGUIDESHOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD27C70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialGuideShowConfig_TypeDefinitionIndex = 24785;
+	inline static constexpr unsigned int TutorialGuideShowConfig_TypeDefinitionIndex = 25437;
 
 	class TutorialGuideShowConfig : public ::RPG::GameCore::JsonConfig
 	{

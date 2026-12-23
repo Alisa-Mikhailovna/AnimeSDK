@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define INCONTROL_HEXADECIMALATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB711F0)
+#define INCONTROL_HEXADECIMALATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D98CA90)
 
 namespace InControl
 {
-	inline static constexpr unsigned int HexadecimalAttribute_TypeDefinitionIndex = 41817;
+	inline static constexpr unsigned int HexadecimalAttribute_TypeDefinitionIndex = 42475;
 
 	class HexadecimalAttribute : public ::UnityEngine::PropertyAttribute
 	{

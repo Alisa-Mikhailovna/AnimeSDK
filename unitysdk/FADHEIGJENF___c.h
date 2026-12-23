@@ -4,18 +4,18 @@
 class FADHEIGJENF;
 namespace System { class Object; }
 
-#define FADHEIGJENF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F603210)
-#define FADHEIGJENF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F603250)
-#define FADHEIGJENF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F603260)
+#define FADHEIGJENF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204D2A90)
+#define FADHEIGJENF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204D2AD0)
+#define FADHEIGJENF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x204D2AE0)
 
-inline static constexpr unsigned int FADHEIGJENF___c_TypeDefinitionIndex = 29903;
+inline static constexpr unsigned int FADHEIGJENF___c_TypeDefinitionIndex = 30663;
 
 	class FADHEIGJENF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54FE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x439E0);
 		}
 
 		static ::System::Void _cctor()

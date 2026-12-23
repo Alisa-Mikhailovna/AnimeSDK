@@ -6,10 +6,10 @@ class OODMOIBKGCP;
 namespace System { class Action; }
 namespace UnityEngine { class Transform; }
 
-#define OODMOIBKGCP___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC8744E0)
-#define OODMOIBKGCP___C__DISPLAYCLASS11_0__CREATEBOARD_B__0_OFFSET UNITYSDK_OFFSET(0xC878FB0)
+#define OODMOIBKGCP___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD0781C0)
+#define OODMOIBKGCP___C__DISPLAYCLASS11_0__CREATEBOARD_B__0_OFFSET UNITYSDK_OFFSET(0xD07CC80)
 
-inline static constexpr unsigned int OODMOIBKGCP___c__DisplayClass11_0_TypeDefinitionIndex = 78988;
+inline static constexpr unsigned int OODMOIBKGCP___c__DisplayClass11_0_TypeDefinitionIndex = 80233;
 
 	class OODMOIBKGCP___c__DisplayClass11_0 : public ::System::Object
 	{

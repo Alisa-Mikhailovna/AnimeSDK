@@ -6,10 +6,10 @@ class ICCLDNDNHPD;
 class KNFCEJEJINK;
 namespace RPG::GameCore { class ChimeraDuelNpcDitherInNode; }
 
-#define PPNBJAPBFHI_CTOR_OFFSET UNITYSDK_OFFSET(0xCCCB1B0)
-#define PPNBJAPBFHI_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xCCCB0D0)
+#define PPNBJAPBFHI_CTOR_OFFSET UNITYSDK_OFFSET(0xD4F9C30)
+#define PPNBJAPBFHI_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xD4F9B50)
 
-inline static constexpr unsigned int PPNBJAPBFHI_TypeDefinitionIndex = 80423;
+inline static constexpr unsigned int PPNBJAPBFHI_TypeDefinitionIndex = 82004;
 
 	class PPNBJAPBFHI : public ::HBLDGJCDJPF
 	{

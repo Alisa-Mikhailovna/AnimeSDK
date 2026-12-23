@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnumShoesType_TypeDefinitionIndex = 10819;
+	inline static constexpr unsigned int EnumShoesType_TypeDefinitionIndex = 11110;
 
 	enum class EnumShoesType : ::System::Int32
 	{

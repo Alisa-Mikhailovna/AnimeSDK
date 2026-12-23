@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ExpeditionBattleMap; }
 
-#define OPBLDAGPPFB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC8A1C80)
-#define OPBLDAGPPFB_CTOR_OFFSET UNITYSDK_OFFSET(0xC8A1E60)
+#define OPBLDAGPPFB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD0AA3E0)
+#define OPBLDAGPPFB_CTOR_OFFSET UNITYSDK_OFFSET(0xD0AA5D0)
 
-inline static constexpr unsigned int OPBLDAGPPFB_TypeDefinitionIndex = 65308;
+inline static constexpr unsigned int OPBLDAGPPFB_TypeDefinitionIndex = 66492;
 
 	class OPBLDAGPPFB : public ::System::Object
 	{

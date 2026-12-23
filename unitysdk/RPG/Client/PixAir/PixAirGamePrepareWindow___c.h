@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREWINDOW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE5A5B40)
-#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREWINDOW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE5A5B80)
+#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREWINDOW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF5CDF0)
+#define RPG_CLIENT_PIXAIR_PIXAIRGAMEPREPAREWINDOW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEF5CE30)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirGamePrepareWindow___c_TypeDefinitionIndex = 82010;
+	inline static constexpr unsigned int PixAirGamePrepareWindow___c_TypeDefinitionIndex = 83921;
 
 	class PixAirGamePrepareWindow___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x35540);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.PixAir", "<>c")->GetStaticField(0x3A320);
 		}
 
 		static ::System::Void _cctor()

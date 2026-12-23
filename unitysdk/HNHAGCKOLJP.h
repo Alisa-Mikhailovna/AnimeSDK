@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HNHAGCKOLJP_CTOR_OFFSET UNITYSDK_OFFSET(0x16D34D30)
-#define HNHAGCKOLJP_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x16D34920)
+#define HNHAGCKOLJP_CTOR_OFFSET UNITYSDK_OFFSET(0x17873A40)
+#define HNHAGCKOLJP_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x17873630)
 
-inline static constexpr unsigned int HNHAGCKOLJP_TypeDefinitionIndex = 63862;
+inline static constexpr unsigned int HNHAGCKOLJP_TypeDefinitionIndex = 65039;
 
 	class HNHAGCKOLJP : public ::System::Object
 	{

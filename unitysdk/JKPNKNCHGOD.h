@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::AvatarSystem::Property { template <typename T> class IPropertyModifier_1; }
 
-#define JKPNKNCHGOD_APPLY_OFFSET UNITYSDK_OFFSET(0xBA56D20)
-#define JKPNKNCHGOD_COMBINE_OFFSET UNITYSDK_OFFSET(0xBA56ED0)
-#define JKPNKNCHGOD_CTOR_OFFSET UNITYSDK_OFFSET(0xBA56D10)
-#define JKPNKNCHGOD_RESET_OFFSET UNITYSDK_OFFSET(0xBA57070)
+#define JKPNKNCHGOD_APPLY_OFFSET UNITYSDK_OFFSET(0xC1443E0)
+#define JKPNKNCHGOD_COMBINE_OFFSET UNITYSDK_OFFSET(0xC144590)
+#define JKPNKNCHGOD_CTOR_OFFSET UNITYSDK_OFFSET(0xC1443D0)
+#define JKPNKNCHGOD_RESET_OFFSET UNITYSDK_OFFSET(0xC144730)
 
-inline static constexpr unsigned int JKPNKNCHGOD_TypeDefinitionIndex = 77445;
+inline static constexpr unsigned int JKPNKNCHGOD_TypeDefinitionIndex = 78689;
 
 	class JKPNKNCHGOD : public ::System::Object
 	{

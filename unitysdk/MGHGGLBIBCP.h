@@ -6,22 +6,22 @@ namespace System { class Type; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MGHGGLBIBCP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE3A870)
-#define MGHGGLBIBCP_LBJEEAEJBCM_1_OFFSET UNITYSDK_OFFSET(0x1DE377D0)
+#define MGHGGLBIBCP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ECA2240)
+#define MGHGGLBIBCP_LBJEEAEJBCM_1_OFFSET UNITYSDK_OFFSET(0x1EC9F1A0)
 
-inline static constexpr unsigned int MGHGGLBIBCP_TypeDefinitionIndex = 44966;
+inline static constexpr unsigned int MGHGGLBIBCP_TypeDefinitionIndex = 45689;
 
 	class MGHGGLBIBCP : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::JEMEIPMCICA*>** StaticGet_JGJFFFJCBEF()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::JEMEIPMCICA*>**)UnitySDK::FromName("", "MGHGGLBIBCP")->GetStaticField(0x1090);
-		}
-
 		static ::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::JEMEIPMCICA*>** StaticGet_HNENBOGHDLL()
 		{
-			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::JEMEIPMCICA*>**)UnitySDK::FromName("", "MGHGGLBIBCP")->GetStaticField(0x1098);
+			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::JEMEIPMCICA*>**)UnitySDK::FromName("", "MGHGGLBIBCP")->GetStaticField(0x1110);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::JEMEIPMCICA*>** StaticGet_JGJFFFJCBEF()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::JEMEIPMCICA*>**)UnitySDK::FromName("", "MGHGGLBIBCP")->GetStaticField(0x1118);
 		}
 
 		static ::System::Void _cctor()

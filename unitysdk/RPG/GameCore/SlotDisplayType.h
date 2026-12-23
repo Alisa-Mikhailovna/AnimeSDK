@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SlotDisplayType_TypeDefinitionIndex = 14699;
+	inline static constexpr unsigned int SlotDisplayType_TypeDefinitionIndex = 15065;
 
 	enum class SlotDisplayType : ::System::Int32
 	{

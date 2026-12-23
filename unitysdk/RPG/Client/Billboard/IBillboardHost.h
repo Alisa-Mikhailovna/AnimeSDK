@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Billboard
 {
-	inline static constexpr unsigned int IBillboardHost_TypeDefinitionIndex = 77302;
+	inline static constexpr unsigned int IBillboardHost_TypeDefinitionIndex = 78546;
 
 	class IBillboardHost
 	{

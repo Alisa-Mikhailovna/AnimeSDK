@@ -3,10 +3,10 @@
 class MDCEMPKNOKN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GNIDFBBAMBM_CTOR_OFFSET UNITYSDK_OFFSET(0x16A94200)
-#define GNIDFBBAMBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16A94230)
+#define GNIDFBBAMBM_CTOR_OFFSET UNITYSDK_OFFSET(0x175B2BB0)
+#define GNIDFBBAMBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x175B2BE0)
 
-inline static constexpr unsigned int GNIDFBBAMBM_TypeDefinitionIndex = 56055;
+inline static constexpr unsigned int GNIDFBBAMBM_TypeDefinitionIndex = 57184;
 
 	class GNIDFBBAMBM
 	{

@@ -4,10 +4,10 @@
 class OLBAIJKEIBM;
 namespace RPG::Client::ActivityIdleLive { class IdleLiveAvatarPromotionPropertyData; }
 
-#define OLBAIJKEIBM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC7FAF10)
-#define OLBAIJKEIBM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7FAFB0)
+#define OLBAIJKEIBM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCFF5040)
+#define OLBAIJKEIBM_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF50E0)
 
-inline static constexpr unsigned int OLBAIJKEIBM_TypeDefinitionIndex = 77440;
+inline static constexpr unsigned int OLBAIJKEIBM_TypeDefinitionIndex = 78684;
 
 	class OLBAIJKEIBM : public ::System::Object
 	{

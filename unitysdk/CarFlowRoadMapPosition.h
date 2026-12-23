@@ -4,9 +4,9 @@
 class CarFlowIntersectionRule;
 class CarFlowRoad;
 
-#define CARFLOWROADMAPPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0xE8FAFB0)
+#define CARFLOWROADMAPPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0xF318390)
 
-inline static constexpr unsigned int CarFlowRoadMapPosition_TypeDefinitionIndex = 48105;
+inline static constexpr unsigned int CarFlowRoadMapPosition_TypeDefinitionIndex = 48951;
 
 	class CarFlowRoadMapPosition : public ::System::Object
 	{

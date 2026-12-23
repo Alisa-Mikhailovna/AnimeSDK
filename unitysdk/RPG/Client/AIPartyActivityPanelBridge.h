@@ -1,0 +1,146 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETAID_OFFSET UNITYSDK_OFFSET(0xD50BA90)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETEXPECTEDQUEUETIME_OFFSET UNITYSDK_OFFSET(0xD50B930)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETFPSTATUS_OFFSET UNITYSDK_OFFSET(0xD50B180)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETGAMESTARTTARGETTIMESTAMP_OFFSET UNITYSDK_OFFSET(0xD50AC60)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETH5URL_OFFSET UNITYSDK_OFFSET(0xD50BBF0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETNEXTPHASEREMAINSECONDS_OFFSET UNITYSDK_OFFSET(0xD50AE60)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETNEXTPHASETARGETTIMESTAMP_OFFSET UNITYSDK_OFFSET(0xD50AD60)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETPHASE_OFFSET UNITYSDK_OFFSET(0xD50AA00)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETQUEUELOAD_OFFSET UNITYSDK_OFFSET(0xD50B7D0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETQUEUEPOSITION_OFFSET UNITYSDK_OFFSET(0xD50B5B0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETREWARDAVATARITEMID_OFFSET UNITYSDK_OFFSET(0xD50A3D0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETTOTALQUEUECOUNT_OFFSET UNITYSDK_OFFSET(0xD50B6C0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_HASINDEXDATA_OFFSET UNITYSDK_OFFSET(0xD50A8B0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_ISACTIVITYSTARTED_OFFSET UNITYSDK_OFFSET(0xD50AB60)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_ISINQUEUE_OFFSET UNITYSDK_OFFSET(0xD50B2E0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_ISRELEASED_OFFSET UNITYSDK_OFFSET(0xD50B440)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_ISRESERVED_OFFSET UNITYSDK_OFFSET(0xD50B020)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_OPENH5_OFFSET UNITYSDK_OFFSET(0xD50BFD0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_REQINDEX_OFFSET UNITYSDK_OFFSET(0xD50A4B0)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_STARTAUTOREFRESH_OFFSET UNITYSDK_OFFSET(0xD50A630)
+#define RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_STOPAUTOREFRESH_OFFSET UNITYSDK_OFFSET(0xD50A730)
+
+namespace RPG::Client
+{
+	inline static constexpr unsigned int AIPartyActivityPanelBridge_TypeDefinitionIndex = 63903;
+
+	class AIPartyActivityPanelBridge : public ::System::Object
+	{
+	public:
+		// static const ::System::Object PanelID; // 0x0
+		// static const ::System::Object RewardAvatarItemIDMale; // 0x0
+		// static const ::System::Object RewardAvatarItemIDFemale; // 0x0
+		// static const ::System::Object FallbackGuideVideoID; // 0x0
+		static ::System::UInt32 GetRewardAvatarItemID()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETREWARDAVATARITEMID_OFFSET))();
+		}
+
+		static ::System::Void ReqIndex(::System::Action_1<::System::Boolean>* a1)
+		{
+			return ((::System::Void(*)(::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_REQINDEX_OFFSET))(a1);
+		}
+
+		static ::System::Void StartAutoRefresh(::System::Action_1<::System::Boolean>* a1)
+		{
+			return ((::System::Void(*)(::System::Action_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_STARTAUTOREFRESH_OFFSET))(a1);
+		}
+
+		static ::System::Void StopAutoRefresh()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_STOPAUTOREFRESH_OFFSET))();
+		}
+
+		static ::System::Boolean HasIndexData()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_HASINDEXDATA_OFFSET))();
+		}
+
+		static ::System::Int32 GetPhase()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETPHASE_OFFSET))();
+		}
+
+		static ::System::Boolean IsActivityStarted()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_ISACTIVITYSTARTED_OFFSET))();
+		}
+
+		static ::System::UInt32 GetGameStartTargetTimeStamp()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETGAMESTARTTARGETTIMESTAMP_OFFSET))();
+		}
+
+		static ::System::UInt32 GetNextPhaseTargetTimeStamp()
+		{
+			return ((::System::UInt32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETNEXTPHASETARGETTIMESTAMP_OFFSET))();
+		}
+
+		static ::System::Int64 GetNextPhaseRemainSeconds()
+		{
+			return ((::System::Int64(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETNEXTPHASEREMAINSECONDS_OFFSET))();
+		}
+
+		static ::System::Boolean IsReserved()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_ISRESERVED_OFFSET))();
+		}
+
+		static ::System::Int32 GetFPStatus()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETFPSTATUS_OFFSET))();
+		}
+
+		static ::System::Boolean IsInQueue()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_ISINQUEUE_OFFSET))();
+		}
+
+		static ::System::Boolean IsReleased()
+		{
+			return ((::System::Boolean(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_ISRELEASED_OFFSET))();
+		}
+
+		static ::System::Int64 GetQueuePosition()
+		{
+			return ((::System::Int64(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETQUEUEPOSITION_OFFSET))();
+		}
+
+		static ::System::Int64 GetTotalQueueCount()
+		{
+			return ((::System::Int64(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETTOTALQUEUECOUNT_OFFSET))();
+		}
+
+		static ::System::Int32 GetQueueLoad()
+		{
+			return ((::System::Int32(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETQUEUELOAD_OFFSET))();
+		}
+
+		static ::System::Int64 GetExpectedQueueTime()
+		{
+			return ((::System::Int64(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETEXPECTEDQUEUETIME_OFFSET))();
+		}
+
+		static ::System::Int64 GetAID()
+		{
+			return ((::System::Int64(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETAID_OFFSET))();
+		}
+
+		static ::System::String* GetH5URL()
+		{
+			return ((::System::String*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_GETH5URL_OFFSET))();
+		}
+
+		static ::System::Void OpenH5()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_AIPARTYACTIVITYPANELBRIDGE_OPENH5_OFFSET))();
+		}
+
+	};
+}

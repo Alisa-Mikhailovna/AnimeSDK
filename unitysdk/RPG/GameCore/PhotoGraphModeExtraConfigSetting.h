@@ -10,12 +10,12 @@ namespace RPG::GameCore { class PhotoGraphSetUniqueNameConfig; }
 namespace RPG::GameCore { class SimpleFreeStyleConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PHOTOGRAPHMODEEXTRACONFIGSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2AC60)
-#define RPG_GAMECORE_PHOTOGRAPHMODEEXTRACONFIGSETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2A910)
+#define RPG_GAMECORE_PHOTOGRAPHMODEEXTRACONFIGSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D50C0)
+#define RPG_GAMECORE_PHOTOGRAPHMODEEXTRACONFIGSETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D4D70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphModeExtraConfigSetting_TypeDefinitionIndex = 22020;
+	inline static constexpr unsigned int PhotoGraphModeExtraConfigSetting_TypeDefinitionIndex = 22667;
 
 	class PhotoGraphModeExtraConfigSetting : public ::RPG::GameCore::JsonConfig
 	{

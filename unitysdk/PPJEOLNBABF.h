@@ -5,13 +5,13 @@
 namespace UnityEngine { class LineRenderer; }
 namespace UnityEngine { class Material; }
 
-#define PPJEOLNBABF_CCTOR_OFFSET UNITYSDK_OFFSET(0xCCC19E0)
-#define PPJEOLNBABF_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC1620)
-#define PPJEOLNBABF_GET_FINISH_OFFSET UNITYSDK_OFFSET(0xCCC19C0)
-#define PPJEOLNBABF_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xCCC1790)
-#define PPJEOLNBABF_SET_FINISH_OFFSET UNITYSDK_OFFSET(0xCCC19D0)
+#define PPJEOLNBABF_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4F03C0)
+#define PPJEOLNBABF_CTOR_OFFSET UNITYSDK_OFFSET(0xD4F0000)
+#define PPJEOLNBABF_GET_FINISH_OFFSET UNITYSDK_OFFSET(0xD4F03A0)
+#define PPJEOLNBABF_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xD4F0170)
+#define PPJEOLNBABF_SET_FINISH_OFFSET UNITYSDK_OFFSET(0xD4F03B0)
 
-inline static constexpr unsigned int PPJEOLNBABF_TypeDefinitionIndex = 81263;
+inline static constexpr unsigned int PPJEOLNBABF_TypeDefinitionIndex = 83168;
 
 	class PPJEOLNBABF : public ::System::Object
 	{
@@ -26,7 +26,7 @@ inline static constexpr unsigned int PPJEOLNBABF_TypeDefinitionIndex = 81263;
 		::System::Single IEHPFADHJFD; // 0x34
 		static ::System::Int32* StaticGet_MFEFDCONKCC()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PPJEOLNBABF")->GetStaticField(0x1660);
+			return (::System::Int32*)UnitySDK::FromName("", "PPJEOLNBABF")->GetStaticField(0x6690);
 		}
 
 		::System::Void _ctor(::UnityEngine::LineRenderer* a1, ::System::Single a2, ::System::Single a3)

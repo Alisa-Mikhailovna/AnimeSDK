@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 class JNKPPLPLFOM;
 
-#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_MOVE_CTOR_OFFSET UNITYSDK_OFFSET(0xEF34C00)
-#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_MOVE_EINKGFCBAJI_OFFSET UNITYSDK_OFFSET(0xEF34B80)
+#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_MOVE_CTOR_OFFSET UNITYSDK_OFFSET(0xF92B570)
+#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_MOVE_EINKGFCBAJI_OFFSET UNITYSDK_OFFSET(0xF92B4F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WolfBroGunPlayTargetActionConfig_Move_TypeDefinitionIndex = 70660;
+	inline static constexpr unsigned int WolfBroGunPlayTargetActionConfig_Move_TypeDefinitionIndex = 71862;
 
 	class WolfBroGunPlayTargetActionConfig_Move : public ::RPG::Client::WolfBroGunPlayTargetActionConfig
 	{

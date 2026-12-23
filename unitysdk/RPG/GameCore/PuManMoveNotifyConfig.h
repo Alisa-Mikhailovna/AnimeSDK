@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PuManMoveNotifyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PUMANMOVENOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB754D0)
-#define RPG_GAMECORE_PUMANMOVENOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB75350)
+#define RPG_GAMECORE_PUMANMOVENOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4D320)
+#define RPG_GAMECORE_PUMANMOVENOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA4D1A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PuManMoveNotifyConfig_TypeDefinitionIndex = 17131;
+	inline static constexpr unsigned int PuManMoveNotifyConfig_TypeDefinitionIndex = 17746;
 
 	class PuManMoveNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

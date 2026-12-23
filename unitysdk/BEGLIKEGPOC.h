@@ -5,17 +5,17 @@
 class BEGLIKEGPOC;
 class FCOEMCEDLNL;
 
-#define BEGLIKEGPOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEAA220)
-#define BEGLIKEGPOC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEAA060)
+#define BEGLIKEGPOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED156C0)
+#define BEGLIKEGPOC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED15500)
 
-inline static constexpr unsigned int BEGLIKEGPOC_TypeDefinitionIndex = 12962;
+inline static constexpr unsigned int BEGLIKEGPOC_TypeDefinitionIndex = 13328;
 
 	class BEGLIKEGPOC : public ::System::Object
 	{
 	public:
-		::System::UInt32 LDGGEPJEKND; // 0x10
-		::System::UInt32 NBEKALMIDKH; // 0x14
-		::RPG::Client::TextID NMFBJOCJIBN; // 0x18
+		::RPG::Client::TextID NMFBJOCJIBN; // 0x10
+		::System::UInt32 NBEKALMIDKH; // 0x20
+		::System::UInt32 LDGGEPJEKND; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BEGLIKEGPOC_CTOR_OFFSET))(this);

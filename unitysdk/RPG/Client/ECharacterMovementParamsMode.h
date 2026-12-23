@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ECharacterMovementParamsMode_TypeDefinitionIndex = 70331;
+	inline static constexpr unsigned int ECharacterMovementParamsMode_TypeDefinitionIndex = 71533;
 
 	enum class ECharacterMovementParamsMode : ::System::Int32
 	{

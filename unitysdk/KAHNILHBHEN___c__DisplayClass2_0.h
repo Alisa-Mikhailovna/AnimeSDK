@@ -5,10 +5,10 @@ class FODPNNIJCJI;
 class KAHNILHBHEN;
 namespace RPG::GameCore { class LevelGraphComponent; }
 
-#define KAHNILHBHEN___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB5AE40)
-#define KAHNILHBHEN___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xBB5BD70)
+#define KAHNILHBHEN___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F75F0)
+#define KAHNILHBHEN___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xC1F8510)
 
-inline static constexpr unsigned int KAHNILHBHEN___c__DisplayClass2_0_TypeDefinitionIndex = 59940;
+inline static constexpr unsigned int KAHNILHBHEN___c__DisplayClass2_0_TypeDefinitionIndex = 61076;
 
 	class KAHNILHBHEN___c__DisplayClass2_0 : public ::System::Object
 	{

@@ -6,29 +6,29 @@ namespace RPG::GameCore { class DiceCombatV2SingleDialogPerformance; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define HNJJOFBLHCN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D7F8BA0)
-#define HNJJOFBLHCN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7F8BE0)
-#define HNJJOFBLHCN___C__SELECTDIALOGPERFORMANCETOPLAY_B__17_0_OFFSET UNITYSDK_OFFSET(0x1D7F8C30)
-#define HNJJOFBLHCN___C___ISGENDERMATCHED_B__10_0_OFFSET UNITYSDK_OFFSET(0x1D7F8BF0)
+#define HNJJOFBLHCN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E63BBC0)
+#define HNJJOFBLHCN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E63BC00)
+#define HNJJOFBLHCN___C__SELECTDIALOGPERFORMANCETOPLAY_B__17_0_OFFSET UNITYSDK_OFFSET(0x1E63BC50)
+#define HNJJOFBLHCN___C___ISGENDERMATCHED_B__10_0_OFFSET UNITYSDK_OFFSET(0x1E63BC10)
 
-inline static constexpr unsigned int HNJJOFBLHCN___c_TypeDefinitionIndex = 37403;
+inline static constexpr unsigned int HNJJOFBLHCN___c_TypeDefinitionIndex = 38063;
 
 	class HNJJOFBLHCN___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::IJFIHJJPHNA*, ::System::Boolean>** StaticGet___9__10_0()
-		{
-			return (::System::Func_2<::IJFIHJJPHNA*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B300);
-		}
-
 		static ::System::Func_2<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*, ::System::Int32>** StaticGet___9__17_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B308);
+			return (::System::Func_2<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56230);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B310);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56238);
+		}
+
+		static ::System::Func_2<::IJFIHJJPHNA*, ::System::Boolean>** StaticGet___9__10_0()
+		{
+			return (::System::Func_2<::IJFIHJJPHNA*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56240);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphSettingItemType_TypeDefinitionIndex = 19237;
+	inline static constexpr unsigned int PhotoGraphSettingItemType_TypeDefinitionIndex = 19858;
 
 	enum class PhotoGraphSettingItemType : ::System::Int32
 	{

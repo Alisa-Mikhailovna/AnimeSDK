@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/LittleGame/ChimeraDuelTurnBasedStageType.h"
 #include "unitysdk/System/Object.h"
 
-#define PPFDALKOLHC_AOKLJHMAIOG_OFFSET UNITYSDK_OFFSET(0x1DBBCCD0)
-#define PPFDALKOLHC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCCE0)
+#define PPFDALKOLHC_AOKLJHMAIOG_OFFSET UNITYSDK_OFFSET(0x1EA17020)
+#define PPFDALKOLHC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA17030)
 
-inline static constexpr unsigned int PPFDALKOLHC_TypeDefinitionIndex = 42946;
+inline static constexpr unsigned int PPFDALKOLHC_TypeDefinitionIndex = 43592;
 
 	class PPFDALKOLHC : public ::System::Object
 	{

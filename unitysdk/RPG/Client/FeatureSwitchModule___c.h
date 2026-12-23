@@ -5,25 +5,25 @@ class HBJLNKAFNAD;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_FEATURESWITCHMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD968900)
-#define RPG_CLIENT_FEATURESWITCHMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD968940)
-#define RPG_CLIENT_FEATURESWITCHMODULE___C___CHECKSHIELDEDOUTFITSCHANGED_B__24_0_OFFSET UNITYSDK_OFFSET(0xD968950)
+#define RPG_CLIENT_FEATURESWITCHMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2F2F30)
+#define RPG_CLIENT_FEATURESWITCHMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE2F2F70)
+#define RPG_CLIENT_FEATURESWITCHMODULE___C___CHECKSHIELDEDOUTFITSCHANGED_B__24_0_OFFSET UNITYSDK_OFFSET(0xE2F2F80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FeatureSwitchModule___c_TypeDefinitionIndex = 65613;
+	inline static constexpr unsigned int FeatureSwitchModule___c_TypeDefinitionIndex = 66801;
 
 	class FeatureSwitchModule___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x66490);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x64A50);
 		}
 
 		static ::System::Func_2<::HBJLNKAFNAD*, ::System::UInt32>** StaticGet___9__24_0()
 		{
-			return (::System::Func_2<::HBJLNKAFNAD*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x66498);
+			return (::System::Func_2<::HBJLNKAFNAD*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x64A58);
 		}
 
 		static ::System::Void _cctor()

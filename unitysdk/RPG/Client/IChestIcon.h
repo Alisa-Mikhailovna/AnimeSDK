@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IChestIcon_TypeDefinitionIndex = 64349;
+	inline static constexpr unsigned int IChestIcon_TypeDefinitionIndex = 65527;
 
 	class IChestIcon
 	{

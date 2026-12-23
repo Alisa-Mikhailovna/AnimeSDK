@@ -7,12 +7,12 @@ namespace RPG::GameCore { class HoyoTagContainer; }
 namespace RPG::GameCore { class WaterReflectionFoamShaderParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMLEVELGLOBALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D2710)
-#define RPG_GAMECORE_FIVEDIMLEVELGLOBALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8CCBC0)
+#define RPG_GAMECORE_FIVEDIMLEVELGLOBALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7673C0)
+#define RPG_GAMECORE_FIVEDIMLEVELGLOBALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F760A80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimLevelGlobalConfig_TypeDefinitionIndex = 16876;
+	inline static constexpr unsigned int FiveDimLevelGlobalConfig_TypeDefinitionIndex = 17491;
 
 	class FiveDimLevelGlobalConfig : public ::RPG::GameCore::JsonConfig
 	{

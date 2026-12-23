@@ -5,10 +5,10 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 class WaveFloating;
 
-#define INTERACTPROXY_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB86C570)
-#define INTERACTPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xB86C550)
+#define INTERACTPROXY_CTOR_1_OFFSET UNITYSDK_OFFSET(0xBF40A80)
+#define INTERACTPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xBF40A60)
 
-inline static constexpr unsigned int InteractProxy_TypeDefinitionIndex = 48522;
+inline static constexpr unsigned int InteractProxy_TypeDefinitionIndex = 49368;
 
 	class InteractProxy : public ::System::Object
 	{

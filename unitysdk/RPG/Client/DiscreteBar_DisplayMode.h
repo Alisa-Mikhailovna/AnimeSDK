@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DiscreteBar_DisplayMode_TypeDefinitionIndex = 74605;
+	inline static constexpr unsigned int DiscreteBar_DisplayMode_TypeDefinitionIndex = 75817;
 
 	enum class DiscreteBar_DisplayMode : ::System::Int32
 	{

@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HECKFHOJHFD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E076A00)
-#define HECKFHOJHFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E076F80)
-#define HECKFHOJHFD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E076B70)
-#define HECKFHOJHFD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E0764B0)
-#define HECKFHOJHFD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E076740)
-#define HECKFHOJHFD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E076C10)
-#define HECKFHOJHFD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E076C60)
-#define HECKFHOJHFD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E076A40)
-#define HECKFHOJHFD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E0766E0)
-#define HECKFHOJHFD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E076870)
-#define HECKFHOJHFD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E076AD0)
-#define HECKFHOJHFD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E076430)
+#define HECKFHOJHFD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EEFA750)
+#define HECKFHOJHFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EEFACD0)
+#define HECKFHOJHFD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EEFA8C0)
+#define HECKFHOJHFD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EEFA200)
+#define HECKFHOJHFD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EEFA490)
+#define HECKFHOJHFD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EEFA960)
+#define HECKFHOJHFD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EEFA9B0)
+#define HECKFHOJHFD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EEFA790)
+#define HECKFHOJHFD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EEFA430)
+#define HECKFHOJHFD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EEFA5C0)
+#define HECKFHOJHFD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EEFA820)
+#define HECKFHOJHFD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EEFA180)
 
-inline static constexpr unsigned int HECKFHOJHFD_TypeDefinitionIndex = 11373;
+inline static constexpr unsigned int HECKFHOJHFD_TypeDefinitionIndex = 11736;
 
 	class HECKFHOJHFD : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityElationStageRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x14100);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityElationStageRow*>**)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x8030);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x14108);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x8038);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityElationStageRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityElationStageRow*>**)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x14110);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x43D0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x8040);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x43D1);
+			return (::System::Byte*)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x3DD0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "HECKFHOJHFD")->GetStaticField(0x3DD1);
 		}
 
 		static ::System::Void _cctor()

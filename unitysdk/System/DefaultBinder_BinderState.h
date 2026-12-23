@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_DEFAULTBINDER_BINDERSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D34E7A0)
+#define SYSTEM_DEFAULTBINDER_BINDERSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E18CE10)
 
 namespace System
 {

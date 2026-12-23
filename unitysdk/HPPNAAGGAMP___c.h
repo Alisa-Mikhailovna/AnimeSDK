@@ -5,29 +5,29 @@ class EBMMGODFEEO;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define HPPNAAGGAMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D85CE0)
-#define HPPNAAGGAMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16D85D10)
-#define HPPNAAGGAMP___C__BORROW_B__4_1_OFFSET UNITYSDK_OFFSET(0x16D85D20)
-#define HPPNAAGGAMP___C___ONPRELOADTIMELINEASSETFINISH_B__33_0_OFFSET UNITYSDK_OFFSET(0x16D85D50)
+#define HPPNAAGGAMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x178C80D0)
+#define HPPNAAGGAMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x178C8100)
+#define HPPNAAGGAMP___C__BORROW_B__4_1_OFFSET UNITYSDK_OFFSET(0x178C8110)
+#define HPPNAAGGAMP___C___ONPRELOADTIMELINEASSETFINISH_B__33_0_OFFSET UNITYSDK_OFFSET(0x178C8140)
 
-inline static constexpr unsigned int HPPNAAGGAMP___c_TypeDefinitionIndex = 49521;
+inline static constexpr unsigned int HPPNAAGGAMP___c_TypeDefinitionIndex = 50382;
 
 	class HPPNAAGGAMP___c : public ::System::Object
 	{
 	public:
+		static ::System::Predicate_1<::EBMMGODFEEO*>** StaticGet___9__33_0()
+		{
+			return (::System::Predicate_1<::EBMMGODFEEO*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xE5F0);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26B20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xE5F8);
 		}
 
 		static ::System::Predicate_1<::EBMMGODFEEO*>** StaticGet___9__4_1()
 		{
-			return (::System::Predicate_1<::EBMMGODFEEO*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26B28);
-		}
-
-		static ::System::Predicate_1<::EBMMGODFEEO*>** StaticGet___9__33_0()
-		{
-			return (::System::Predicate_1<::EBMMGODFEEO*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26B30);
+			return (::System::Predicate_1<::EBMMGODFEEO*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xE600);
 		}
 
 		static ::System::Void _cctor()

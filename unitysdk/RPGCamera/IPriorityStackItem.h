@@ -3,7 +3,7 @@
 
 namespace RPGCamera
 {
-	inline static constexpr unsigned int IPriorityStackItem_TypeDefinitionIndex = 46983;
+	inline static constexpr unsigned int IPriorityStackItem_TypeDefinitionIndex = 47812;
 
 	class IPriorityStackItem
 	{

@@ -6,19 +6,19 @@
 namespace RPG::GameCore { class AdventureAbilityComponent; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define LCBHCKEMOBC_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA3720)
-#define LCBHCKEMOBC_FDKEHBDDNGC_OFFSET UNITYSDK_OFFSET(0xBEA37B0)
-#define LCBHCKEMOBC_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xBEA3910)
-#define LCBHCKEMOBC_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xBEA3760)
-#define LCBHCKEMOBC_IEHGJKIODLM_OFFSET UNITYSDK_OFFSET(0xBEA3810)
+#define LCBHCKEMOBC_CTOR_OFFSET UNITYSDK_OFFSET(0xC5E79E0)
+#define LCBHCKEMOBC_FDKEHBDDNGC_OFFSET UNITYSDK_OFFSET(0xC5E7A70)
+#define LCBHCKEMOBC_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xC5E7BD0)
+#define LCBHCKEMOBC_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC5E7A20)
+#define LCBHCKEMOBC_IEHGJKIODLM_OFFSET UNITYSDK_OFFSET(0xC5E7AD0)
 
-inline static constexpr unsigned int LCBHCKEMOBC_TypeDefinitionIndex = 58273;
+inline static constexpr unsigned int LCBHCKEMOBC_TypeDefinitionIndex = 59405;
 
 	class LCBHCKEMOBC : public ::BDENDNDOFLF
 	{
 	public:
-		::RPG::GameCore::GameEntity* GDCCJFKJGPD; // 0x68
-		::RPG::GameCore::AdventureAbilityComponent* NJFKODGGCFA; // 0x70
+		::RPG::GameCore::AdventureAbilityComponent* NJFKODGGCFA; // 0x68
+		::RPG::GameCore::GameEntity* GDCCJFKJGPD; // 0x70
 		::RPG::GameCore::AdventureModifierBehaviorFlag _Flag_k__BackingField; // 0x78
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1)
 		{

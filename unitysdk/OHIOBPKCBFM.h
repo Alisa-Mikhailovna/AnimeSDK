@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define OHIOBPKCBFM_CTOR_OFFSET UNITYSDK_OFFSET(0x27120)
+#define OHIOBPKCBFM_CTOR_OFFSET UNITYSDK_OFFSET(0x20EC0)
 
-inline static constexpr unsigned int OHIOBPKCBFM_TypeDefinitionIndex = 81393;
+inline static constexpr unsigned int OHIOBPKCBFM_TypeDefinitionIndex = 83298;
 
 	struct alignas(4) OHIOBPKCBFM
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::ChenLingBattle { class Building; }
 
-#define RPG_CLIENT_CHENLINGBATTLE_BUILDINGGETCOINDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD39F120)
+#define RPG_CLIENT_CHENLINGBATTLE_BUILDINGGETCOINDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDC8AFF0)
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int BuildingGetCoinData_TypeDefinitionIndex = 78573;
+	inline static constexpr unsigned int BuildingGetCoinData_TypeDefinitionIndex = 79818;
 
 	class BuildingGetCoinData : public ::System::Object
 	{

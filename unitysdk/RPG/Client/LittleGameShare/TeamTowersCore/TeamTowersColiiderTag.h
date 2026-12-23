@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::TeamTowersCore
 {
-	inline static constexpr unsigned int TeamTowersColiiderTag_TypeDefinitionIndex = 38085;
+	inline static constexpr unsigned int TeamTowersColiiderTag_TypeDefinitionIndex = 38745;
 
 	enum class TeamTowersColiiderTag : ::System::Byte
 	{

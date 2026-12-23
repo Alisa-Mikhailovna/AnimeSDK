@@ -7,20 +7,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PunkLordScoreTypeRow; }
 
-#define RPG_GAMECORE_PUNKLORDSCORETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB75F90)
-#define RPG_GAMECORE_PUNKLORDSCORETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB75D80)
+#define RPG_GAMECORE_PUNKLORDSCORETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4DDE0)
+#define RPG_GAMECORE_PUNKLORDSCORETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA4DBD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PunkLordScoreTypeRow_TypeDefinitionIndex = 12356;
+	inline static constexpr unsigned int PunkLordScoreTypeRow_TypeDefinitionIndex = 12721;
 
 	class PunkLordScoreTypeRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID FinishName; // 0x10
-		::RPG::GameCore::PunkLordMonsterRare FinishRare; // 0x20
-		::RPG::GameCore::PunkLordScoreFinishType FinishID; // 0x24
+		::RPG::GameCore::PunkLordMonsterRare FinishRare; // 0x10
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID FinishName; // 0x18
 		::System::UInt32 FinishPoint; // 0x28
+		::RPG::GameCore::PunkLordScoreFinishType FinishID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PUNKLORDSCORETYPEROW_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtSubPropertyType_TypeDefinitionIndex = 55159;
+	inline static constexpr unsigned int RtSubPropertyType_TypeDefinitionIndex = 56288;
 
 	enum class RtSubPropertyType : ::System::Int32
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageCaptureAliasData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STAGECAPTUREALIASDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED1B0A0)
-#define RPG_GAMECORE_STAGECAPTUREALIASDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED1AF00)
+#define RPG_GAMECORE_STAGECAPTUREALIASDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC62E80)
+#define RPG_GAMECORE_STAGECAPTUREALIASDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC62CE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageCaptureAliasData_TypeDefinitionIndex = 19355;
+	inline static constexpr unsigned int StageCaptureAliasData_TypeDefinitionIndex = 19982;
 
 	class StageCaptureAliasData : public ::RPG::GameCore::JsonConfig
 	{

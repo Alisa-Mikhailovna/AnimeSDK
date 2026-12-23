@@ -5,10 +5,10 @@ class LBKDBJPNCGI;
 namespace RPG::Client::DiceCombat { class DiceCombatTeamEditDialogMsgParam; }
 namespace RPG::Client::Promises { class IPromise; }
 
-#define LBKDBJPNCGI___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE94E00)
-#define LBKDBJPNCGI___C__DISPLAYCLASS17_0__HANDLESHOWTEAMEDITDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xBE98E80)
+#define LBKDBJPNCGI___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D3BE0)
+#define LBKDBJPNCGI___C__DISPLAYCLASS17_0__HANDLESHOWTEAMEDITDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xC5D7BA0)
 
-inline static constexpr unsigned int LBKDBJPNCGI___c__DisplayClass17_0_TypeDefinitionIndex = 78438;
+inline static constexpr unsigned int LBKDBJPNCGI___c__DisplayClass17_0_TypeDefinitionIndex = 79683;
 
 	class LBKDBJPNCGI___c__DisplayClass17_0 : public ::System::Object
 	{

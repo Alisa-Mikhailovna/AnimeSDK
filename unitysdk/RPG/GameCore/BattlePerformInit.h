@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BattlePerformCreateActor; }
 namespace RPG::GameCore { class BattlePerformInit; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEPERFORMINIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E674B80)
-#define RPG_GAMECORE_BATTLEPERFORMINIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E674B90)
-#define RPG_GAMECORE_BATTLEPERFORMINIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E674B50)
+#define RPG_GAMECORE_BATTLEPERFORMINIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F523580)
+#define RPG_GAMECORE_BATTLEPERFORMINIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F523590)
+#define RPG_GAMECORE_BATTLEPERFORMINIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F523550)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattlePerformInit_TypeDefinitionIndex = 23833;
+	inline static constexpr unsigned int BattlePerformInit_TypeDefinitionIndex = 24483;
 
 	class BattlePerformInit : public ::RPG::GameCore::TaskConfig
 	{

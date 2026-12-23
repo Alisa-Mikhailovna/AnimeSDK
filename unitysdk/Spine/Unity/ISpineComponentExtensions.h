@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace Spine::Unity { class ISpineComponent; }
 
-#define SPINE_UNITY_ISPINECOMPONENTEXTENSIONS_ISNULLORDESTROYED_OFFSET UNITYSDK_OFFSET(0x1FFB6E10)
+#define SPINE_UNITY_ISPINECOMPONENTEXTENSIONS_ISNULLORDESTROYED_OFFSET UNITYSDK_OFFSET(0x20EB22E0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int ISpineComponentExtensions_TypeDefinitionIndex = 46146;
+	inline static constexpr unsigned int ISpineComponentExtensions_TypeDefinitionIndex = 46974;
 
 	class ISpineComponentExtensions : public ::System::Object
 	{

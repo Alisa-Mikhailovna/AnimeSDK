@@ -5,13 +5,13 @@ namespace MiHoYo::SDK::PC::OS { class HoYoChannelStatisticsResult; }
 namespace MiHoYo::SDK::PC::OS { class XboxStatisticsExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B7E90)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7E50)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7E40)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEFC3F0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1DEFC3B0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSTATISTICSRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFC3A0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelStatisticsResult_TypeDefinitionIndex = 8641;
+	inline static constexpr unsigned int HoYoChannelStatisticsResult_TypeDefinitionIndex = 8714;
 
 	class HoYoChannelStatisticsResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

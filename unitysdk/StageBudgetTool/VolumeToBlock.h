@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace StageBudgetTool
 {
-	inline static constexpr unsigned int VolumeToBlock_TypeDefinitionIndex = 48748;
+	inline static constexpr unsigned int VolumeToBlock_TypeDefinitionIndex = 49597;
 
 	struct alignas(8) VolumeToBlock
 	{

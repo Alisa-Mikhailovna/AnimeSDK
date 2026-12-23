@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeBuffPoolType_TypeDefinitionIndex = 14189;
+	inline static constexpr unsigned int MazeBuffPoolType_TypeDefinitionIndex = 14555;
 
 	enum class MazeBuffPoolType : ::System::Int32
 	{

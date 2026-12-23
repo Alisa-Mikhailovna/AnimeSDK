@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CompatKey_TypeDefinitionIndex = 63600;
+	inline static constexpr unsigned int CompatKey_TypeDefinitionIndex = 64777;
 
 	enum class CompatKey : ::System::Int32
 	{

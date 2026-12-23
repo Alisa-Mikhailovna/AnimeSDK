@@ -5,14 +5,14 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ByIsCharacterWeaknessActivated___O_TypeDefinitionIndex = 23991;
+	inline static constexpr unsigned int ByIsCharacterWeaknessActivated___O_TypeDefinitionIndex = 24641;
 
 	class ByIsCharacterWeaknessActivated___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x56800);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6CCD0);
 		}
 
 	};

@@ -4,18 +4,18 @@
 class DDAPICMFDAB;
 namespace System { class Object; }
 
-#define DDAPICMFDAB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F453CE0)
-#define DDAPICMFDAB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F453D20)
-#define DDAPICMFDAB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F453D30)
+#define DDAPICMFDAB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203217C0)
+#define DDAPICMFDAB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20321800)
+#define DDAPICMFDAB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20321810)
 
-inline static constexpr unsigned int DDAPICMFDAB___c_TypeDefinitionIndex = 31245;
+inline static constexpr unsigned int DDAPICMFDAB___c_TypeDefinitionIndex = 32003;
 
 	class DDAPICMFDAB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27340);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11C40);
 		}
 
 		static ::System::Void _cctor()

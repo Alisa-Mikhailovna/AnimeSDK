@@ -4,18 +4,18 @@
 class PAMDEKPLLEL;
 namespace System { class Object; }
 
-#define PAMDEKPLLEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1B9E20)
-#define PAMDEKPLLEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1B9E60)
-#define PAMDEKPLLEL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F1B9E70)
+#define PAMDEKPLLEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20081D90)
+#define PAMDEKPLLEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20081DD0)
+#define PAMDEKPLLEL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20081DE0)
 
-inline static constexpr unsigned int PAMDEKPLLEL___c_TypeDefinitionIndex = 26517;
+inline static constexpr unsigned int PAMDEKPLLEL___c_TypeDefinitionIndex = 27175;
 
 	class PAMDEKPLLEL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29A10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xED40);
 		}
 
 		static ::System::Void _cctor()

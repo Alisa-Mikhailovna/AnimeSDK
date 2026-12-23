@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrainCakeCatchExhibitController_CatGroundType_TypeDefinitionIndex = 61501;
+	inline static constexpr unsigned int TrainCakeCatchExhibitController_CatGroundType_TypeDefinitionIndex = 62655;
 
 	enum class TrainCakeCatchExhibitController_CatGroundType : ::System::Int32
 	{

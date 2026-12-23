@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/GamepadPickupSource.h"
 
-inline static constexpr unsigned int ALBPAJGDCNK_TypeDefinitionIndex = 79822;
+inline static constexpr unsigned int ALBPAJGDCNK_TypeDefinitionIndex = 81403;
 
 	struct alignas(4) ALBPAJGDCNK
 	{

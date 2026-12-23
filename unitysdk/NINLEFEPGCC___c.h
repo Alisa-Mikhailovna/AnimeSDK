@@ -4,18 +4,18 @@
 class NINLEFEPGCC;
 namespace System { class Object; }
 
-#define NINLEFEPGCC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F021E50)
-#define NINLEFEPGCC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F021E90)
-#define NINLEFEPGCC___C___CCTOR_B__88_0_OFFSET UNITYSDK_OFFSET(0x1F021EA0)
+#define NINLEFEPGCC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEE47C0)
+#define NINLEFEPGCC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEE4800)
+#define NINLEFEPGCC___C___CCTOR_B__88_0_OFFSET UNITYSDK_OFFSET(0x1FEE4810)
 
-inline static constexpr unsigned int NINLEFEPGCC___c_TypeDefinitionIndex = 25571;
+inline static constexpr unsigned int NINLEFEPGCC___c_TypeDefinitionIndex = 26229;
 
 	class NINLEFEPGCC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D080);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51D20);
 		}
 
 		static ::System::Void _cctor()

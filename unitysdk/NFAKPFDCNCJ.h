@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define NFAKPFDCNCJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xC451C50)
-#define NFAKPFDCNCJ_HGKALNHGNKL_OFFSET UNITYSDK_OFFSET(0x25580)
+#define NFAKPFDCNCJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBF4C60)
+#define NFAKPFDCNCJ_HGKALNHGNKL_OFFSET UNITYSDK_OFFSET(0x293A0)
 
-inline static constexpr unsigned int NFAKPFDCNCJ_TypeDefinitionIndex = 75326;
+inline static constexpr unsigned int NFAKPFDCNCJ_TypeDefinitionIndex = 76558;
 
 	struct alignas(4) NFAKPFDCNCJ
 	{
@@ -13,7 +13,7 @@ inline static constexpr unsigned int NFAKPFDCNCJ_TypeDefinitionIndex = 75326;
 		::System::UInt64 MFGNBMNJPGP; // 0x20
 		static ::NFAKPFDCNCJ* StaticGet_NKHLMJGGKEM()
 		{
-			return (::NFAKPFDCNCJ*)UnitySDK::FromName("", "NFAKPFDCNCJ")->GetStaticField(0x9130);
+			return (::NFAKPFDCNCJ*)UnitySDK::FromName("", "NFAKPFDCNCJ")->GetStaticField(0x2CB0);
 		}
 
 		static ::System::Void _cctor()

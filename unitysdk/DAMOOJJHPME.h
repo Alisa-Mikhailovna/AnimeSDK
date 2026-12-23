@@ -4,10 +4,10 @@ class NGFHCJIAOLH;
 class NOLPNHJGAJG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DAMOOJJHPME_CTOR_OFFSET UNITYSDK_OFFSET(0xE929780)
-#define DAMOOJJHPME_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE929800)
+#define DAMOOJJHPME_CTOR_OFFSET UNITYSDK_OFFSET(0xF5B2920)
+#define DAMOOJJHPME_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5B29A0)
 
-inline static constexpr unsigned int DAMOOJJHPME_TypeDefinitionIndex = 53759;
+inline static constexpr unsigned int DAMOOJJHPME_TypeDefinitionIndex = 54887;
 
 	class DAMOOJJHPME
 	{

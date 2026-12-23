@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DiceCombatAttackConfig; }
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define RPG_GAMECORE_DICECOMBATATTACKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E843900)
-#define RPG_GAMECORE_DICECOMBATATTACKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8437A0)
+#define RPG_GAMECORE_DICECOMBATATTACKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D87F0)
+#define RPG_GAMECORE_DICECOMBATATTACKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D8690)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatAttackConfig_TypeDefinitionIndex = 16205;
+	inline static constexpr unsigned int DiceCombatAttackConfig_TypeDefinitionIndex = 16575;
 
 	class DiceCombatAttackConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsRogueTournLastRoom; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EGFDLCKECEM_CTOR_OFFSET UNITYSDK_OFFSET(0x152E1AD0)
-#define EGFDLCKECEM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x152E1B00)
+#define EGFDLCKECEM_CTOR_OFFSET UNITYSDK_OFFSET(0x163069F0)
+#define EGFDLCKECEM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16306A20)
 
-inline static constexpr unsigned int EGFDLCKECEM_TypeDefinitionIndex = 59225;
+inline static constexpr unsigned int EGFDLCKECEM_TypeDefinitionIndex = 60357;
 
 	class EGFDLCKECEM
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/OKPFLOFNBJC.h"
 #include "unitysdk/RPG/GameCore/FiveDimOrthoDirection.h"
 
-#define MPFEJOJKKFL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAEF820)
-#define MPFEJOJKKFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEF8C0)
+#define MPFEJOJKKFL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E940A30)
+#define MPFEJOJKKFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E940AF0)
 
-inline static constexpr unsigned int MPFEJOJKKFL_TypeDefinitionIndex = 44513;
+inline static constexpr unsigned int MPFEJOJKKFL_TypeDefinitionIndex = 45171;
 
 	class MPFEJOJKKFL : public ::OKPFLOFNBJC
 	{

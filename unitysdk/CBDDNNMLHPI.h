@@ -3,10 +3,10 @@
 class ECAGMOOFEAI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CBDDNNMLHPI_CTOR_OFFSET UNITYSDK_OFFSET(0xCE08410)
-#define CBDDNNMLHPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE08440)
+#define CBDDNNMLHPI_CTOR_OFFSET UNITYSDK_OFFSET(0xD7C0980)
+#define CBDDNNMLHPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD7C09B0)
 
-inline static constexpr unsigned int CBDDNNMLHPI_TypeDefinitionIndex = 54994;
+inline static constexpr unsigned int CBDDNNMLHPI_TypeDefinitionIndex = 56123;
 
 	class CBDDNNMLHPI
 	{

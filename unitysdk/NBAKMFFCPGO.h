@@ -5,14 +5,14 @@ class HLJNBBHKKMI;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NBAKMFFCPGO_CAAIIKNDGAF_OFFSET UNITYSDK_OFFSET(0xC340830)
-#define NBAKMFFCPGO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC340E00)
-#define NBAKMFFCPGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC340820)
-#define NBAKMFFCPGO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC340DC0)
-#define NBAKMFFCPGO_GLNPHBHJMNJ_OFFSET UNITYSDK_OFFSET(0xC340AC0)
-#define NBAKMFFCPGO_PPMFMFJBHHK_OFFSET UNITYSDK_OFFSET(0xC340B00)
+#define NBAKMFFCPGO_CAAIIKNDGAF_OFFSET UNITYSDK_OFFSET(0xCB222E0)
+#define NBAKMFFCPGO_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB228B0)
+#define NBAKMFFCPGO_CTOR_OFFSET UNITYSDK_OFFSET(0xCB222D0)
+#define NBAKMFFCPGO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB22870)
+#define NBAKMFFCPGO_GLNPHBHJMNJ_OFFSET UNITYSDK_OFFSET(0xCB22570)
+#define NBAKMFFCPGO_PPMFMFJBHHK_OFFSET UNITYSDK_OFFSET(0xCB225B0)
 
-inline static constexpr unsigned int NBAKMFFCPGO_TypeDefinitionIndex = 79941;
+inline static constexpr unsigned int NBAKMFFCPGO_TypeDefinitionIndex = 81522;
 
 	class NBAKMFFCPGO : public ::System::Object
 	{
@@ -21,12 +21,12 @@ inline static constexpr unsigned int NBAKMFFCPGO_TypeDefinitionIndex = 79941;
 		::System::Int32 KBDPMBDJIOF; // 0x18
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_FIIICPCKMGM()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "NBAKMFFCPGO")->GetStaticField(0x16430);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "NBAKMFFCPGO")->GetStaticField(0x1CD00);
 		}
 
 		static ::System::String** StaticGet_PPOCNNJIMAK()
 		{
-			return (::System::String**)UnitySDK::FromName("", "NBAKMFFCPGO")->GetStaticField(0x16438);
+			return (::System::String**)UnitySDK::FromName("", "NBAKMFFCPGO")->GetStaticField(0x1CD08);
 		}
 
 		::System::Void _ctor(::HLJNBBHKKMI* a1)

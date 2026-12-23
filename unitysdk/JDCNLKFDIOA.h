@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropUnloadHitBox; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JDCNLKFDIOA_CTOR_OFFSET UNITYSDK_OFFSET(0xB904E30)
-#define JDCNLKFDIOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB904E60)
+#define JDCNLKFDIOA_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE4AE0)
+#define JDCNLKFDIOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFE4B10)
 
-inline static constexpr unsigned int JDCNLKFDIOA_TypeDefinitionIndex = 59619;
+inline static constexpr unsigned int JDCNLKFDIOA_TypeDefinitionIndex = 60753;
 
 	class JDCNLKFDIOA
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class IdleLiveEventSentenceRow; }
 
-#define OCFKLJHADGF___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC664BE0)
-#define OCFKLJHADGF___C__DISPLAYCLASS2_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0xC664F60)
+#define OCFKLJHADGF___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE7DE90)
+#define OCFKLJHADGF___C__DISPLAYCLASS2_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0xCE7E210)
 
-inline static constexpr unsigned int OCFKLJHADGF___c__DisplayClass2_0_TypeDefinitionIndex = 77491;
+inline static constexpr unsigned int OCFKLJHADGF___c__DisplayClass2_0_TypeDefinitionIndex = 78735;
 
 	class OCFKLJHADGF___c__DisplayClass2_0 : public ::System::Object
 	{

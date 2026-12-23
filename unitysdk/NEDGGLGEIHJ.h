@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByComparePropFastDeliverCheckSimplifiedMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NEDGGLGEIHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E2380)
-#define NEDGGLGEIHJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3E23B0)
+#define NEDGGLGEIHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD47D0)
+#define NEDGGLGEIHJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBD4800)
 
-inline static constexpr unsigned int NEDGGLGEIHJ_TypeDefinitionIndex = 53692;
+inline static constexpr unsigned int NEDGGLGEIHJ_TypeDefinitionIndex = 54820;
 
 	class NEDGGLGEIHJ
 	{

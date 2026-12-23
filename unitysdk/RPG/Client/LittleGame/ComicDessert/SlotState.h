@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int SlotState_TypeDefinitionIndex = 44714;
+	inline static constexpr unsigned int SlotState_TypeDefinitionIndex = 45411;
 
 	enum class SlotState : ::System::Int32
 	{

@@ -6,19 +6,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class InventorySortRow; }
 
-#define RPG_GAMECORE_INVENTORYSORTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E99F860)
-#define RPG_GAMECORE_INVENTORYSORTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E99F220)
+#define RPG_GAMECORE_INVENTORYSORTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8791E0)
+#define RPG_GAMECORE_INVENTORYSORTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F878BA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InventorySortRow_TypeDefinitionIndex = 13988;
+	inline static constexpr unsigned int InventorySortRow_TypeDefinitionIndex = 14354;
 
 	class InventorySortRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::InventorySortType SortType; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID SortTypeName; // 0x18
+		::RPG::Client::TextID SortTypeName; // 0x10
+		::RPG::GameCore::InventorySortType SortType; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_INVENTORYSORTROW_CTOR_OFFSET))(this);

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SummonEntityPreloadConfig; }
 
-#define RPG_GAMECORE_SUMMONENTITYPRELOADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE9520)
-#define RPG_GAMECORE_SUMMONENTITYPRELOADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE9420)
+#define RPG_GAMECORE_SUMMONENTITYPRELOADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC92BE0)
+#define RPG_GAMECORE_SUMMONENTITYPRELOADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC92AE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonEntityPreloadConfig_TypeDefinitionIndex = 16505;
+	inline static constexpr unsigned int SummonEntityPreloadConfig_TypeDefinitionIndex = 16936;
 
 	class SummonEntityPreloadConfig : public ::RPG::GameCore::JsonConfig
 	{

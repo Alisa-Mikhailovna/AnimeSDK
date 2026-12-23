@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IBNJKFGBNGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16DEE0D0)
-#define IBNJKFGBNGJ_GET_ENABLED_OFFSET UNITYSDK_OFFSET(0x16DEE0E0)
+#define IBNJKFGBNGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17932320)
+#define IBNJKFGBNGJ_GET_ENABLED_OFFSET UNITYSDK_OFFSET(0x17932330)
 
-inline static constexpr unsigned int IBNJKFGBNGJ_TypeDefinitionIndex = 83496;
+inline static constexpr unsigned int IBNJKFGBNGJ_TypeDefinitionIndex = 85423;
 
 	class IBNJKFGBNGJ : public ::System::Object
 	{

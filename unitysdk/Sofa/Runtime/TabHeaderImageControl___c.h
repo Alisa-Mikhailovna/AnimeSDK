@@ -7,31 +7,31 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define SOFA_RUNTIME_TABHEADERIMAGECONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF494A50)
-#define SOFA_RUNTIME_TABHEADERIMAGECONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF494A90)
-#define SOFA_RUNTIME_TABHEADERIMAGECONTROL___C___BINDING_B__2_0_OFFSET UNITYSDK_OFFSET(0xF494AA0)
-#define SOFA_RUNTIME_TABHEADERIMAGECONTROL___C___BINDING_B__2_1_OFFSET UNITYSDK_OFFSET(0xF494AC0)
+#define SOFA_RUNTIME_TABHEADERIMAGECONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFE69A60)
+#define SOFA_RUNTIME_TABHEADERIMAGECONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFE69AA0)
+#define SOFA_RUNTIME_TABHEADERIMAGECONTROL___C___BINDING_B__2_0_OFFSET UNITYSDK_OFFSET(0xFE69AB0)
+#define SOFA_RUNTIME_TABHEADERIMAGECONTROL___C___BINDING_B__2_1_OFFSET UNITYSDK_OFFSET(0xFE69BC0)
 
 namespace Sofa::Runtime
 {
-	inline static constexpr unsigned int TabHeaderImageControl___c_TypeDefinitionIndex = 50779;
+	inline static constexpr unsigned int TabHeaderImageControl___c_TypeDefinitionIndex = 51642;
 
 	class TabHeaderImageControl___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::FDFGOEGFHMC*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__2_0()
+		{
+			return (::System::Func_2<::FDFGOEGFHMC*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("Sofa.Runtime", "<>c")->GetStaticField(0x14590);
+		}
+
 		static ::System::Func_2<::FDFGOEGFHMC*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__2_1()
 		{
-			return (::System::Func_2<::FDFGOEGFHMC*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("Sofa.Runtime", "<>c")->GetStaticField(0x121D0);
+			return (::System::Func_2<::FDFGOEGFHMC*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("Sofa.Runtime", "<>c")->GetStaticField(0x14598);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Sofa.Runtime", "<>c")->GetStaticField(0x121D8);
-		}
-
-		static ::System::Func_2<::FDFGOEGFHMC*, ::R3::Observable_1<::System::String*>*>** StaticGet___9__2_0()
-		{
-			return (::System::Func_2<::FDFGOEGFHMC*, ::R3::Observable_1<::System::String*>*>**)UnitySDK::FromName("Sofa.Runtime", "<>c")->GetStaticField(0x121E0);
+			return (::System::Object**)UnitySDK::FromName("Sofa.Runtime", "<>c")->GetStaticField(0x145A0);
 		}
 
 		static ::System::Void _cctor()

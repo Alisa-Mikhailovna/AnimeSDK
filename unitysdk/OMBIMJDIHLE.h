@@ -8,11 +8,11 @@ class OMBIMJDIHLE;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OMBIMJDIHLE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1DB5FB00)
-#define OMBIMJDIHLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5FBC0)
-#define OMBIMJDIHLE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1DB5FBD0)
+#define OMBIMJDIHLE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E9BB090)
+#define OMBIMJDIHLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BB150)
+#define OMBIMJDIHLE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E9BB160)
 
-inline static constexpr unsigned int OMBIMJDIHLE_TypeDefinitionIndex = 42973;
+inline static constexpr unsigned int OMBIMJDIHLE_TypeDefinitionIndex = 43619;
 
 	class OMBIMJDIHLE : public ::System::Object
 	{

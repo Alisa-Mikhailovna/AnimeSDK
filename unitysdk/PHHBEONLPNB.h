@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PHHBEONLPNB_CTOR_OFFSET UNITYSDK_OFFSET(0xCB70A90)
+#define PHHBEONLPNB_CTOR_OFFSET UNITYSDK_OFFSET(0xD38DA20)
 
-inline static constexpr unsigned int PHHBEONLPNB_TypeDefinitionIndex = 82429;
+inline static constexpr unsigned int PHHBEONLPNB_TypeDefinitionIndex = 84339;
 
 	class PHHBEONLPNB : public ::System::Object
 	{

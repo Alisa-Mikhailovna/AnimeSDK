@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class NNDJBGAGHLD;
 
-#define BKAJCAADCOG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DA3CF60)
-#define BKAJCAADCOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3CFE0)
+#define BKAJCAADCOG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E88AEF0)
+#define BKAJCAADCOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88AFA0)
 
-inline static constexpr unsigned int BKAJCAADCOG_TypeDefinitionIndex = 44529;
+inline static constexpr unsigned int BKAJCAADCOG_TypeDefinitionIndex = 45187;
 
 	class BKAJCAADCOG : public ::System::Object
 	{

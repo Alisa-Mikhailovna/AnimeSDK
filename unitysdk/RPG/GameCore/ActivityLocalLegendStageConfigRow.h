@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityLocalLegendStageConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYLOCALLEGENDSTAGECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E579AC0)
-#define RPG_GAMECORE_ACTIVITYLOCALLEGENDSTAGECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E579720)
+#define RPG_GAMECORE_ACTIVITYLOCALLEGENDSTAGECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4144F0)
+#define RPG_GAMECORE_ACTIVITYLOCALLEGENDSTAGECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F414150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityLocalLegendStageConfigRow_TypeDefinitionIndex = 11897;
+	inline static constexpr unsigned int ActivityLocalLegendStageConfigRow_TypeDefinitionIndex = 12260;
 
 	class ActivityLocalLegendStageConfigRow : public ::System::Object
 	{
@@ -22,11 +22,11 @@ namespace RPG::GameCore
 		::Il2CppArray<::System::UInt32>* TrialAvatarList; // 0x20
 		::Il2CppArray<::System::UInt32>* BattleTargetList; // 0x28
 		::RPG::Client::TextID FearlessStageMechanism; // 0x30
-		::System::UInt32 UnlockQuest; // 0x40
-		::RPG::GameCore::ActivityLocalLegendDifficulty DifficultyLevel; // 0x44
-		::System::UInt32 BattleAreaID; // 0x48
-		::System::UInt32 EventID; // 0x4C
-		::System::UInt32 GroupID; // 0x50
+		::System::UInt32 GroupID; // 0x40
+		::System::UInt32 UnlockQuest; // 0x44
+		::System::UInt32 EventID; // 0x48
+		::System::UInt32 BattleAreaID; // 0x4C
+		::RPG::GameCore::ActivityLocalLegendDifficulty DifficultyLevel; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYLOCALLEGENDSTAGECONFIGROW_CTOR_OFFSET))(this);

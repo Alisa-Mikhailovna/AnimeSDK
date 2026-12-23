@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetListIntersects; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GNMDFDAEPND_CTOR_OFFSET UNITYSDK_OFFSET(0x16A9F020)
-#define GNMDFDAEPND_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16A9F050)
+#define GNMDFDAEPND_CTOR_OFFSET UNITYSDK_OFFSET(0x175BEBE0)
+#define GNMDFDAEPND_EVALUATE_OFFSET UNITYSDK_OFFSET(0x175BEC10)
 
-inline static constexpr unsigned int GNMDFDAEPND_TypeDefinitionIndex = 55892;
+inline static constexpr unsigned int GNMDFDAEPND_TypeDefinitionIndex = 57021;
 
 	class GNMDFDAEPND
 	{

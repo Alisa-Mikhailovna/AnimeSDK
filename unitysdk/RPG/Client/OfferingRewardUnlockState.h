@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OfferingRewardUnlockState_TypeDefinitionIndex = 68320;
+	inline static constexpr unsigned int OfferingRewardUnlockState_TypeDefinitionIndex = 69512;
 
 	enum class OfferingRewardUnlockState : ::System::Int32
 	{

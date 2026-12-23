@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GJDKNDBDIGN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC738B0)
+#define GJDKNDBDIGN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE47D0)
 
-inline static constexpr unsigned int GJDKNDBDIGN_TypeDefinitionIndex = 43339;
+inline static constexpr unsigned int GJDKNDBDIGN_TypeDefinitionIndex = 43987;
 
 	class GJDKNDBDIGN : public ::System::Object
 	{

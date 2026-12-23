@@ -5,11 +5,11 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace UnityEngine::LowLevel { class PlayerLoopSystem_UpdateFunction; }
 
-#define EPOKLOCMNLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB8070)
-#define EPOKLOCMNLA_MCPMIODLBNL_OFFSET UNITYSDK_OFFSET(0x1FEB7CE0)
-#define EPOKLOCMNLA_NINEHEEGBEG_OFFSET UNITYSDK_OFFSET(0x1FEB7740)
+#define EPOKLOCMNLA_CTOR_OFFSET UNITYSDK_OFFSET(0x20D874C0)
+#define EPOKLOCMNLA_MCPMIODLBNL_OFFSET UNITYSDK_OFFSET(0x20D87130)
+#define EPOKLOCMNLA_NINEHEEGBEG_OFFSET UNITYSDK_OFFSET(0x20D86B90)
 
-inline static constexpr unsigned int EPOKLOCMNLA_TypeDefinitionIndex = 36102;
+inline static constexpr unsigned int EPOKLOCMNLA_TypeDefinitionIndex = 36860;
 
 	class EPOKLOCMNLA : public ::System::Object
 	{

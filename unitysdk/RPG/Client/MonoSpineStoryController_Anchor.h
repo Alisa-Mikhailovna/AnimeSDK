@@ -5,7 +5,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoSpineStoryController_Anchor_TypeDefinitionIndex = 61574;
+	inline static constexpr unsigned int MonoSpineStoryController_Anchor_TypeDefinitionIndex = 62728;
 
 	struct alignas(8) MonoSpineStoryController_Anchor
 	{

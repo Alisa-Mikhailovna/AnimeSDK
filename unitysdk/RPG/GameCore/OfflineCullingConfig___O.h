@@ -5,14 +5,14 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OfflineCullingConfig___O_TypeDefinitionIndex = 19362;
+	inline static constexpr unsigned int OfflineCullingConfig___O_TypeDefinitionIndex = 19989;
 
 	class OfflineCullingConfig___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x521F0);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x36580);
 		}
 
 	};

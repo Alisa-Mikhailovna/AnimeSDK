@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemCustomData_TypeDefinitionIndex = 5281;
+	inline static constexpr unsigned int ParticleSystemCustomData_TypeDefinitionIndex = 5293;
 
 	enum class ParticleSystemCustomData : ::System::Int32
 	{

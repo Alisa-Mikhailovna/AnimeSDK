@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DebugLog; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DEBUGLOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8081C0)
-#define RPG_GAMECORE_DEBUGLOG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8081D0)
-#define RPG_GAMECORE_DEBUGLOG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E808190)
+#define RPG_GAMECORE_DEBUGLOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C7E60)
+#define RPG_GAMECORE_DEBUGLOG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6C7E70)
+#define RPG_GAMECORE_DEBUGLOG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6C7E30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DebugLog_TypeDefinitionIndex = 24219;
+	inline static constexpr unsigned int DebugLog_TypeDefinitionIndex = 24869;
 
 	class DebugLog : public ::RPG::GameCore::TaskConfig
 	{

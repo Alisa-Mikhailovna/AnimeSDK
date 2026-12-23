@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VRMessageOverlayResponse_TypeDefinitionIndex = 40181;
+	inline static constexpr unsigned int VRMessageOverlayResponse_TypeDefinitionIndex = 40840;
 
 	enum class VRMessageOverlayResponse : ::System::Int32
 	{

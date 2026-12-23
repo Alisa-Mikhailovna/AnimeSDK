@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define NKKMILCOAJF_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
-#define NKKMILCOAJF_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x26C80)
+#define NKKMILCOAJF_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
+#define NKKMILCOAJF_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x2AC90)
 
-inline static constexpr unsigned int NKKMILCOAJF_TypeDefinitionIndex = 75936;
+inline static constexpr unsigned int NKKMILCOAJF_TypeDefinitionIndex = 77168;
 
 	struct alignas(4) NKKMILCOAJF
 	{

@@ -6,10 +6,10 @@ class JOOHEPGEHNK;
 class KKGMHJNMOID;
 namespace System { class String; }
 
-#define DBALLEOJHEP_CTOR_OFFSET UNITYSDK_OFFSET(0xEB76C50)
-#define DBALLEOJHEP_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xEB76C60)
+#define DBALLEOJHEP_CTOR_OFFSET UNITYSDK_OFFSET(0xF5C2720)
+#define DBALLEOJHEP_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xF5C2730)
 
-inline static constexpr unsigned int DBALLEOJHEP_TypeDefinitionIndex = 82477;
+inline static constexpr unsigned int DBALLEOJHEP_TypeDefinitionIndex = 84387;
 
 	class DBALLEOJHEP : public ::System::Object
 	{

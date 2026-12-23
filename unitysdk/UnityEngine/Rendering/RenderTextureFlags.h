@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int RenderTextureFlags_TypeDefinitionIndex = 36495;
+	inline static constexpr unsigned int RenderTextureFlags_TypeDefinitionIndex = 37253;
 
 	enum class RenderTextureFlags : ::System::Int32
 	{

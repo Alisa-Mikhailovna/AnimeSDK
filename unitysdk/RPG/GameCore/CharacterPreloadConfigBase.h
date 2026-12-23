@@ -10,13 +10,13 @@ namespace RPG::GameCore { class SummonEntityPreloadConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHARACTERPRELOADCONFIGBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E787FA0)
-#define RPG_GAMECORE_CHARACTERPRELOADCONFIGBASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7881F0)
-#define RPG_GAMECORE_CHARACTERPRELOADCONFIGBASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E787FB0)
+#define RPG_GAMECORE_CHARACTERPRELOADCONFIGBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6369C0)
+#define RPG_GAMECORE_CHARACTERPRELOADCONFIGBASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F636C10)
+#define RPG_GAMECORE_CHARACTERPRELOADCONFIGBASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6369D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterPreloadConfigBase_TypeDefinitionIndex = 16501;
+	inline static constexpr unsigned int CharacterPreloadConfigBase_TypeDefinitionIndex = 16932;
 
 	class CharacterPreloadConfigBase : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,7 +6,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int NotifyCollectionChangedEventArgs_1_TypeDefinitionIndex = 36809;
+	inline static constexpr unsigned int NotifyCollectionChangedEventArgs_1_TypeDefinitionIndex = 10318;
 
 	template <typename T>
 	struct alignas(8) NotifyCollectionChangedEventArgs_1

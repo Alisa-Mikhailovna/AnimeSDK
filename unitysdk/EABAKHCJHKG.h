@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define EABAKHCJHKG_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EF3AA70)
-#define EABAKHCJHKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF3AA20)
-#define EABAKHCJHKG_GET_ARGUMENTS_OFFSET UNITYSDK_OFFSET(0x1EF3AA80)
+#define EABAKHCJHKG_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FDE1E00)
+#define EABAKHCJHKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDE1DB0)
+#define EABAKHCJHKG_GET_ARGUMENTS_OFFSET UNITYSDK_OFFSET(0x1FDE1E10)
 
-inline static constexpr unsigned int EABAKHCJHKG_TypeDefinitionIndex = 6322;
+inline static constexpr unsigned int EABAKHCJHKG_TypeDefinitionIndex = 6335;
 
 	class EABAKHCJHKG : public ::System::Attribute
 	{

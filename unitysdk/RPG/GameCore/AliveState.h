@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AliveState_TypeDefinitionIndex = 59035;
+	inline static constexpr unsigned int AliveState_TypeDefinitionIndex = 60167;
 
 	enum class AliveState : ::System::Int32
 	{

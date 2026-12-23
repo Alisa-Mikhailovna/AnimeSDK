@@ -8,20 +8,20 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace UnityEngine::Events { class UnityEventBase; }
 
-#define FLPBCEFLDGH_AKMGNEMGGMD_OFFSET UNITYSDK_OFFSET(0x1FF1D0A0)
-#define FLPBCEFLDGH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF1D570)
-#define FLPBCEFLDGH_GCIDMDHKMEC_OFFSET UNITYSDK_OFFSET(0x1FF1C250)
-#define FLPBCEFLDGH_JFPIDHPFDCD_OFFSET UNITYSDK_OFFSET(0x1FF1CAB0)
-#define FLPBCEFLDGH_JNBFOGKPGPC_OFFSET UNITYSDK_OFFSET(0x1FF1C780)
+#define FLPBCEFLDGH_AKMGNEMGGMD_OFFSET UNITYSDK_OFFSET(0x20E05D60)
+#define FLPBCEFLDGH_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E06230)
+#define FLPBCEFLDGH_GCIDMDHKMEC_OFFSET UNITYSDK_OFFSET(0x20E04F10)
+#define FLPBCEFLDGH_JFPIDHPFDCD_OFFSET UNITYSDK_OFFSET(0x20E05770)
+#define FLPBCEFLDGH_JNBFOGKPGPC_OFFSET UNITYSDK_OFFSET(0x20E05440)
 
-inline static constexpr unsigned int FLPBCEFLDGH_TypeDefinitionIndex = 45151;
+inline static constexpr unsigned int FLPBCEFLDGH_TypeDefinitionIndex = 45879;
 
 	class FLPBCEFLDGH : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Type*>** StaticGet_KLABJMFDCCP()
 		{
-			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("", "FLPBCEFLDGH")->GetStaticField(0x62050);
+			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("", "FLPBCEFLDGH")->GetStaticField(0x3ACA0);
 		}
 
 		static ::System::Void _cctor()

@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_SKILLRADIALBLURTIMELINETRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF405F50)
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_SKILLRADIALBLURTIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF406000)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_SKILLRADIALBLURTIMELINETRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDDBC10)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_SKILLRADIALBLURTIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDDBCC0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int SkillRadialBlurTimelineTrack_TypeDefinitionIndex = 49655;
+	inline static constexpr unsigned int SkillRadialBlurTimelineTrack_TypeDefinitionIndex = 50517;
 
 	class SkillRadialBlurTimelineTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

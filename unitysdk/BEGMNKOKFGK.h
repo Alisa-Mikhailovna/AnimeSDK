@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TABehaviorBase.h"
 
-#define BEGMNKOKFGK_CTOR_OFFSET UNITYSDK_OFFSET(0xB7D2C70)
+#define BEGMNKOKFGK_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF0010)
 
-inline static constexpr unsigned int BEGMNKOKFGK_TypeDefinitionIndex = 75702;
+inline static constexpr unsigned int BEGMNKOKFGK_TypeDefinitionIndex = 76933;
 
 	class BEGMNKOKFGK : public ::RPG::Client::TABehaviorBase
 	{

@@ -6,35 +6,35 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define NNMPPHHHEIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5C12E0)
-#define NNMPPHHHEIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C1310)
-#define NNMPPHHHEIK___C__PLAYENTITYHITANIM_B__64_0_OFFSET UNITYSDK_OFFSET(0xC5C1320)
-#define NNMPPHHHEIK___C__PLAYENTITYHITANIM_B__64_1_OFFSET UNITYSDK_OFFSET(0xC5C1380)
-#define NNMPPHHHEIK___C__PLAYENTITYHITANIM_B__64_2_OFFSET UNITYSDK_OFFSET(0xC5C13E0)
+#define NNMPPHHHEIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCD7C480)
+#define NNMPPHHHEIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCD7C4B0)
+#define NNMPPHHHEIK___C__PLAYENTITYHITANIM_B__64_0_OFFSET UNITYSDK_OFFSET(0xCD7C4C0)
+#define NNMPPHHHEIK___C__PLAYENTITYHITANIM_B__64_1_OFFSET UNITYSDK_OFFSET(0xCD7C520)
+#define NNMPPHHHEIK___C__PLAYENTITYHITANIM_B__64_2_OFFSET UNITYSDK_OFFSET(0xCD7C580)
 
-inline static constexpr unsigned int NNMPPHHHEIK___c_TypeDefinitionIndex = 60313;
+inline static constexpr unsigned int NNMPPHHHEIK___c_TypeDefinitionIndex = 61449;
 
 	class NNMPPHHHEIK___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>** StaticGet___9__64_1()
-		{
-			return (::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x547D0);
-		}
-
 		static ::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>** StaticGet___9__64_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x547D8);
+			return (::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x467A0);
 		}
 
 		static ::System::Action_1<::RPG::GameCore::GameEntity*>** StaticGet___9__64_2()
 		{
-			return (::System::Action_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x547E0);
+			return (::System::Action_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x467A8);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>** StaticGet___9__64_1()
+		{
+			return (::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x467B0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x547E8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x467B8);
 		}
 
 		static ::System::Void _cctor()

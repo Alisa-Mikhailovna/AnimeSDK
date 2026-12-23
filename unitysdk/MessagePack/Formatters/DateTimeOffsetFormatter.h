@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 
-#define MESSAGEPACK_FORMATTERS_DATETIMEOFFSETFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF9C10)
-#define MESSAGEPACK_FORMATTERS_DATETIMEOFFSETFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF9940)
-#define MESSAGEPACK_FORMATTERS_DATETIMEOFFSETFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF9A40)
-#define MESSAGEPACK_FORMATTERS_DATETIMEOFFSETFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF9950)
+#define MESSAGEPACK_FORMATTERS_DATETIMEOFFSETFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB15750)
+#define MESSAGEPACK_FORMATTERS_DATETIMEOFFSETFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB15480)
+#define MESSAGEPACK_FORMATTERS_DATETIMEOFFSETFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB15580)
+#define MESSAGEPACK_FORMATTERS_DATETIMEOFFSETFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB15490)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int DateTimeOffsetFormatter_TypeDefinitionIndex = 7499;
+	inline static constexpr unsigned int DateTimeOffsetFormatter_TypeDefinitionIndex = 7512;
 
 	class DateTimeOffsetFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::DateTimeOffset>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::DateTimeOffset>**)UnitySDK::FromName("MessagePack.Formatters", "DateTimeOffsetFormatter")->GetStaticField(0x46B50);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::DateTimeOffset>**)UnitySDK::FromName("MessagePack.Formatters", "DateTimeOffsetFormatter")->GetStaticField(0x34220);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHotVersionType_TypeDefinitionIndex = 11732;
+	inline static constexpr unsigned int ActivityHotVersionType_TypeDefinitionIndex = 12095;
 
 	enum class ActivityHotVersionType : ::System::Int32
 	{

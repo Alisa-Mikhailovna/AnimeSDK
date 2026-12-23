@@ -4,15 +4,16 @@
 #include "unitysdk/RPG/GameCore/ControlSkillType.h"
 #include "unitysdk/System/Object.h"
 
-#define FDLCPHKGHME_CTOR_OFFSET UNITYSDK_OFFSET(0x165F7C90)
+#define FDLCPHKGHME_CTOR_OFFSET UNITYSDK_OFFSET(0x1711D500)
 
-inline static constexpr unsigned int FDLCPHKGHME_TypeDefinitionIndex = 74033;
+inline static constexpr unsigned int FDLCPHKGHME_TypeDefinitionIndex = 75244;
 
 	class FDLCPHKGHME : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID DKLKGHFLMDO; // 0x10
-		::RPG::GameCore::ControlSkillType GMLGNNPDCJG; // 0x20
+		::RPG::GameCore::ControlSkillType GMLGNNPDCJG; // 0x10
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID DKLKGHFLMDO; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FDLCPHKGHME_CTOR_OFFSET))(this);

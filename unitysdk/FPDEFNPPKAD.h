@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TravelShipHideDockMapIcon; }
 
-#define FPDEFNPPKAD_CTOR_OFFSET UNITYSDK_OFFSET(0x16841E10)
-#define FPDEFNPPKAD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16841E20)
-#define FPDEFNPPKAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16841EC0)
-#define FPDEFNPPKAD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16842230)
-#define FPDEFNPPKAD_TICK_OFFSET UNITYSDK_OFFSET(0x16841E60)
+#define FPDEFNPPKAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1733DF10)
+#define FPDEFNPPKAD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1733DF20)
+#define FPDEFNPPKAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1733DFC0)
+#define FPDEFNPPKAD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1733E330)
+#define FPDEFNPPKAD_TICK_OFFSET UNITYSDK_OFFSET(0x1733DF60)
 
-inline static constexpr unsigned int FPDEFNPPKAD_TypeDefinitionIndex = 54598;
+inline static constexpr unsigned int FPDEFNPPKAD_TypeDefinitionIndex = 55727;
 
 	class FPDEFNPPKAD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::TravelShipHideDockMapIcon* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::TravelShipHideDockMapIcon* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TravelShipHideDockMapIcon* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TravelShipHideDockMapIcon*))((::PBYTE)hIl2Cpp + FPDEFNPPKAD_CTOR_OFFSET))(this, a1, a2);

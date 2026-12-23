@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class WolfBroCartoonGunConfig; }
 namespace RPG::GameCore { class WolfBroConfig; }
 
-#define RPG_GAMECORE_WOLFBROCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEBA670)
-#define RPG_GAMECORE_WOLFBROCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEBA4B0)
+#define RPG_GAMECORE_WOLFBROCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD645E0)
+#define RPG_GAMECORE_WOLFBROCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD64420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WolfBroConfig_TypeDefinitionIndex = 17188;
+	inline static constexpr unsigned int WolfBroConfig_TypeDefinitionIndex = 17803;
 
 	class WolfBroConfig : public ::RPG::GameCore::JsonConfig
 	{

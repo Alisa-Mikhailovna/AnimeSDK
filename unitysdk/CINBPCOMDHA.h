@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsDamageType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CINBPCOMDHA_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FED00)
-#define CINBPCOMDHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD8FED30)
+#define CINBPCOMDHA_CTOR_OFFSET UNITYSDK_OFFSET(0xE561070)
+#define CINBPCOMDHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE5610A0)
 
-inline static constexpr unsigned int CINBPCOMDHA_TypeDefinitionIndex = 55815;
+inline static constexpr unsigned int CINBPCOMDHA_TypeDefinitionIndex = 56944;
 
 	class CINBPCOMDHA
 	{

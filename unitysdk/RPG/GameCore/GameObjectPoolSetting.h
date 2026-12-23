@@ -7,13 +7,13 @@ namespace RPG::GameCore { class GameObjectPoolSetting; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_GAMEOBJECTPOOLSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E922100)
-#define RPG_GAMECORE_GAMEOBJECTPOOLSETTING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E922110)
-#define RPG_GAMECORE_GAMEOBJECTPOOLSETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9220D0)
+#define RPG_GAMECORE_GAMEOBJECTPOOLSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B2740)
+#define RPG_GAMECORE_GAMEOBJECTPOOLSETTING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F7B2750)
+#define RPG_GAMECORE_GAMEOBJECTPOOLSETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7B2710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameObjectPoolSetting_TypeDefinitionIndex = 16627;
+	inline static constexpr unsigned int GameObjectPoolSetting_TypeDefinitionIndex = 17062;
 
 	class GameObjectPoolSetting : public ::RPG::GameCore::DeviceSettingConfigItemBase
 	{

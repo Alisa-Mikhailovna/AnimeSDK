@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class GameObject; }
 
-#define MONOTIMELINETEST_CTOR_OFFSET UNITYSDK_OFFSET(0xC30F810)
-#define MONOTIMELINETEST_UPDATE_OFFSET UNITYSDK_OFFSET(0xC30F4B0)
+#define MONOTIMELINETEST_CTOR_OFFSET UNITYSDK_OFFSET(0xCAADE80)
+#define MONOTIMELINETEST_UPDATE_OFFSET UNITYSDK_OFFSET(0xCAADB20)
 
-inline static constexpr unsigned int MonoTimelineTest_TypeDefinitionIndex = 48596;
+inline static constexpr unsigned int MonoTimelineTest_TypeDefinitionIndex = 49442;
 
 	class MonoTimelineTest : public ::UnityEngine::MonoBehaviour
 	{

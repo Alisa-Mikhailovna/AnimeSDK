@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_GIFTSENDERUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD98830)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_GIFTSENDERUIDATA_GETNAMESTR_OFFSET UNITYSDK_OFFSET(0xCD987B0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_GIFTSENDERUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD67A2E0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_GIFTSENDERUIDATA_GETNAMESTR_OFFSET UNITYSDK_OFFSET(0xD67A260)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int GiftSenderUiData_TypeDefinitionIndex = 77752;
+	inline static constexpr unsigned int GiftSenderUiData_TypeDefinitionIndex = 78996;
 
 	class GiftSenderUiData : public ::System::Object
 	{

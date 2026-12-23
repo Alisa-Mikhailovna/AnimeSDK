@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ShopGoodsPackConfigRow; }
 
-#define RPG_GAMECORE_SHOPGOODSPACKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE6BC0)
-#define RPG_GAMECORE_SHOPGOODSPACKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECE6A40)
+#define RPG_GAMECORE_SHOPGOODSPACKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB8E0F0)
+#define RPG_GAMECORE_SHOPGOODSPACKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB8DF70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShopGoodsPackConfigRow_TypeDefinitionIndex = 15260;
+	inline static constexpr unsigned int ShopGoodsPackConfigRow_TypeDefinitionIndex = 15630;
 
 	class ShopGoodsPackConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ID; // 0x10
-		::System::UInt32 BundleGoodsID; // 0x14
-		::System::UInt32 ComboGoodsID1; // 0x18
-		::System::UInt32 ComboGoodsID2; // 0x1C
+		::System::UInt32 BundleGoodsID; // 0x10
+		::System::UInt32 ID; // 0x14
+		::System::UInt32 ComboGoodsID2; // 0x18
+		::System::UInt32 ComboGoodsID1; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SHOPGOODSPACKCONFIGROW_CTOR_OFFSET))(this);

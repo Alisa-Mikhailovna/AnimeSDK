@@ -7,22 +7,22 @@
 class KPCDEJGJHBK;
 namespace UnityEngine { class Transform; }
 
-#define DNCOLDFBNMD_CGNOBOOCGNB_OFFSET UNITYSDK_OFFSET(0x126D2500)
-#define DNCOLDFBNMD_CTOR_OFFSET UNITYSDK_OFFSET(0x126D2840)
-#define DNCOLDFBNMD_IGKLKLJCMBI_OFFSET UNITYSDK_OFFSET(0x126D2380)
-#define DNCOLDFBNMD_LJOLGCNKIEH_OFFSET UNITYSDK_OFFSET(0x126D2550)
+#define DNCOLDFBNMD_CGNOBOOCGNB_OFFSET UNITYSDK_OFFSET(0x137E5480)
+#define DNCOLDFBNMD_CTOR_OFFSET UNITYSDK_OFFSET(0x137E57C0)
+#define DNCOLDFBNMD_IGKLKLJCMBI_OFFSET UNITYSDK_OFFSET(0x137E5300)
+#define DNCOLDFBNMD_LJOLGCNKIEH_OFFSET UNITYSDK_OFFSET(0x137E54D0)
 
-inline static constexpr unsigned int DNCOLDFBNMD_TypeDefinitionIndex = 78876;
+inline static constexpr unsigned int DNCOLDFBNMD_TypeDefinitionIndex = 80121;
 
 	class DNCOLDFBNMD : public ::MKHNMHOHEAK
 	{
 	public:
 		::UnityEngine::Transform* PDJGEDNLBKJ; // 0x18
-		::UnityEngine::Vector3 PGJJCGGBCKK; // 0x20
-		::UnityEngine::Quaternion NMBCMMJMIPA; // 0x2C
+		::UnityEngine::Quaternion NMBCMMJMIPA; // 0x20
+		::UnityEngine::Vector3 PIDMDPCMHKE; // 0x30
 		::RPG::Client::LittleGame::TransformInterpolateMode PHOKGMINOOB; // 0x3C
-		::System::Single GGBKHGGBIBA; // 0x40
-		::UnityEngine::Vector3 PIDMDPCMHKE; // 0x44
+		::UnityEngine::Vector3 PGJJCGGBCKK; // 0x40
+		::System::Single GGBKHGGBIBA; // 0x4C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DNCOLDFBNMD_CTOR_OFFSET))(this);

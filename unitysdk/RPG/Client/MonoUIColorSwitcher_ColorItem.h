@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_MONOUICOLORSWITCHER_COLORITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE2CD970)
+#define RPG_CLIENT_MONOUICOLORSWITCHER_COLORITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEC827C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoUIColorSwitcher_ColorItem_TypeDefinitionIndex = 70929;
+	inline static constexpr unsigned int MonoUIColorSwitcher_ColorItem_TypeDefinitionIndex = 72133;
 
 	class MonoUIColorSwitcher_ColorItem : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class CKPNGMLENFA;
 namespace System { class Object; }
 
-#define CKPNGMLENFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3C4550)
-#define CKPNGMLENFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3C4590)
-#define CKPNGMLENFA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3C45A0)
+#define CKPNGMLENFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202B5C20)
+#define CKPNGMLENFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202B5C60)
+#define CKPNGMLENFA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x202B5C70)
 
-inline static constexpr unsigned int CKPNGMLENFA___c_TypeDefinitionIndex = 35745;
+inline static constexpr unsigned int CKPNGMLENFA___c_TypeDefinitionIndex = 36503;
 
 	class CKPNGMLENFA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15570);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21A0);
 		}
 
 		static ::System::Void _cctor()

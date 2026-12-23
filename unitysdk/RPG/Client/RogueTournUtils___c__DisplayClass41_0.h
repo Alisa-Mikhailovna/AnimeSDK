@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_ROGUETOURNUTILS___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEAC01C0)
-#define RPG_CLIENT_ROGUETOURNUTILS___C__DISPLAYCLASS41_0__TRANSFERTOLAUNCHER_B__0_OFFSET UNITYSDK_OFFSET(0xEAC5380)
+#define RPG_CLIENT_ROGUETOURNUTILS___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF47D200)
+#define RPG_CLIENT_ROGUETOURNUTILS___C__DISPLAYCLASS41_0__TRANSFERTOLAUNCHER_B__0_OFFSET UNITYSDK_OFFSET(0xF4821F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournUtils___c__DisplayClass41_0_TypeDefinitionIndex = 69763;
+	inline static constexpr unsigned int RogueTournUtils___c__DisplayClass41_0_TypeDefinitionIndex = 70964;
 
 	class RogueTournUtils___c__DisplayClass41_0 : public ::System::Object
 	{

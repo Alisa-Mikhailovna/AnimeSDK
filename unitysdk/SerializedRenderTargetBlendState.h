@@ -5,10 +5,10 @@
 #include "unitysdk/UnityEngine/Rendering/ColorWriteMask.h"
 #include "unitysdk/UnityEngine/Rendering/RenderTargetBlendState.h"
 
-#define SERIALIZEDRENDERTARGETBLENDSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x106E20)
-#define SERIALIZEDRENDERTARGETBLENDSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x106EE0)
+#define SERIALIZEDRENDERTARGETBLENDSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x10CD30)
+#define SERIALIZEDRENDERTARGETBLENDSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x10CDF0)
 
-inline static constexpr unsigned int SerializedRenderTargetBlendState_TypeDefinitionIndex = 48443;
+inline static constexpr unsigned int SerializedRenderTargetBlendState_TypeDefinitionIndex = 49289;
 
 	struct alignas(4) SerializedRenderTargetBlendState
 	{

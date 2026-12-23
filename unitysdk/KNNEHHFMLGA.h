@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KNNEHHFMLGA_CTOR_OFFSET UNITYSDK_OFFSET(0xBDDC1B0)
+#define KNNEHHFMLGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E62E0)
 
-inline static constexpr unsigned int KNNEHHFMLGA_TypeDefinitionIndex = 77019;
+inline static constexpr unsigned int KNNEHHFMLGA_TypeDefinitionIndex = 78263;
 
 	class KNNEHHFMLGA : public ::System::Object
 	{

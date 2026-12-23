@@ -7,29 +7,29 @@ class CMDKPJLGEOB;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define CMDKPJLGEOB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EED1130)
-#define CMDKPJLGEOB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EED08F0)
+#define CMDKPJLGEOB_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD864D0)
+#define CMDKPJLGEOB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD85CA0)
 
-inline static constexpr unsigned int CMDKPJLGEOB_TypeDefinitionIndex = 11629;
+inline static constexpr unsigned int CMDKPJLGEOB_TypeDefinitionIndex = 11992;
 
 	class CMDKPJLGEOB : public ::System::Object
 	{
 	public:
-		::System::String* OLOIFNNLKJP; // 0x10
-		::System::String* IAOIMDKHPCG; // 0x18
-		::RPG::Client::TextID PDBNACBFHGN; // 0x20
-		::RPG::Client::TextID HKDMGOBJIMA; // 0x30
-		::RPG::Client::TextID CENPLDELHNG; // 0x40
-		::RPG::Client::TextID EEJPJOPLIFH; // 0x50
-		::RPG::Client::TextID ILEHHBEEDBP; // 0x60
-		::RPG::Client::TextID IIIOIGMEHGG; // 0x70
-		::RPG::Client::TextID OENAMINOLLF; // 0x80
-		::RPG::GameCore::FateRinCaseBoardAvatarType BEDFGGKCODK; // 0x90
-		::System::UInt32 GMCBNNKJAGJ; // 0x94
-		::RPG::Client::TextID NNLLEEHJHMK; // 0x98
-		::RPG::Client::TextID LEPNNKOAOJF; // 0xA8
-		::RPG::Client::TextID ENACPJCCIAP; // 0xB8
-		::RPG::Client::TextID FGKOGGMACBA; // 0xC8
+		::System::String* IAOIMDKHPCG; // 0x10
+		::System::String* OLOIFNNLKJP; // 0x18
+		::RPG::Client::TextID CENPLDELHNG; // 0x20
+		::RPG::Client::TextID IIIOIGMEHGG; // 0x30
+		::RPG::Client::TextID ENACPJCCIAP; // 0x40
+		::RPG::GameCore::FateRinCaseBoardAvatarType BEDFGGKCODK; // 0x50
+		::System::UInt32 GMCBNNKJAGJ; // 0x54
+		::RPG::Client::TextID HKDMGOBJIMA; // 0x58
+		::RPG::Client::TextID NNLLEEHJHMK; // 0x68
+		::RPG::Client::TextID OENAMINOLLF; // 0x78
+		::RPG::Client::TextID PDBNACBFHGN; // 0x88
+		::RPG::Client::TextID EEJPJOPLIFH; // 0x98
+		::RPG::Client::TextID ILEHHBEEDBP; // 0xA8
+		::RPG::Client::TextID FGKOGGMACBA; // 0xB8
+		::RPG::Client::TextID LEPNNKOAOJF; // 0xC8
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CMDKPJLGEOB_CTOR_OFFSET))(this);

@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleAddShield; }
 
-#define FMJHPHHKLHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34C90)
-#define FMJHPHHKLHJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DC34CA0)
+#define FMJHPHHKLHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA4ED0)
+#define FMJHPHHKLHJ_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EAA4EE0)
 
-inline static constexpr unsigned int FMJHPHHKLHJ_TypeDefinitionIndex = 44097;
+inline static constexpr unsigned int FMJHPHHKLHJ_TypeDefinitionIndex = 44755;
 
 	class FMJHPHHKLHJ : public ::BKABEBEPPJK
 	{

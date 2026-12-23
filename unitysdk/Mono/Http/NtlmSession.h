@@ -7,8 +7,8 @@ namespace System::Net { class Authorization; }
 namespace System::Net { class ICredentials; }
 namespace System::Net { class WebRequest; }
 
-#define MONO_HTTP_NTLMSESSION_AUTHENTICATE_OFFSET UNITYSDK_OFFSET(0x20269EA0)
-#define MONO_HTTP_NTLMSESSION_CTOR_OFFSET UNITYSDK_OFFSET(0x2026A530)
+#define MONO_HTTP_NTLMSESSION_AUTHENTICATE_OFFSET UNITYSDK_OFFSET(0x211653D0)
+#define MONO_HTTP_NTLMSESSION_CTOR_OFFSET UNITYSDK_OFFSET(0x21165A60)
 
 namespace Mono::Http
 {

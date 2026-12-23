@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UltraSkillAlertType_TypeDefinitionIndex = 25144;
+	inline static constexpr unsigned int UltraSkillAlertType_TypeDefinitionIndex = 25801;
 
 	enum class UltraSkillAlertType : ::System::Int32
 	{

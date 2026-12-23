@@ -6,17 +6,18 @@ class FCOEMCEDLNL;
 class FGIENDBFFFJ;
 namespace System { class String; }
 
-#define FGIENDBFFFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFC6780)
-#define FGIENDBFFFJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFC65E0)
+#define FGIENDBFFFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE43720)
+#define FGIENDBFFFJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE43580)
 
-inline static constexpr unsigned int FGIENDBFFFJ_TypeDefinitionIndex = 11591;
+inline static constexpr unsigned int FGIENDBFFFJ_TypeDefinitionIndex = 11954;
 
 	class FGIENDBFFFJ : public ::System::Object
 	{
 	public:
 		::System::String* OCBFMPOCBIK; // 0x10
-		::RPG::Client::TextID NHALJPDONCP; // 0x18
-		::System::UInt32 PHFMCACHFIJ; // 0x28
+		::System::UInt32 PHFMCACHFIJ; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID NHALJPDONCP; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FGIENDBFFFJ_CTOR_OFFSET))(this);

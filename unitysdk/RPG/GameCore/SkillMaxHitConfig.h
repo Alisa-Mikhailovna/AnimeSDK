@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SkillMaxHitConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SKILLMAXHITCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED01810)
-#define RPG_GAMECORE_SKILLMAXHITCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED016F0)
+#define RPG_GAMECORE_SKILLMAXHITCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC491F0)
+#define RPG_GAMECORE_SKILLMAXHITCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC490D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillMaxHitConfig_TypeDefinitionIndex = 16695;
+	inline static constexpr unsigned int SkillMaxHitConfig_TypeDefinitionIndex = 17130;
 
 	class SkillMaxHitConfig : public ::RPG::GameCore::JsonConfig
 	{

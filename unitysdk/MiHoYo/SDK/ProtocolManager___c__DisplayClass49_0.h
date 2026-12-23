@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK { class ProtocolManager; }
 namespace MiHoYo::SDK { class Web; }
 
-#define MIHOYO_SDK_PROTOCOLMANAGER___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D13DD10)
-#define MIHOYO_SDK_PROTOCOLMANAGER___C__DISPLAYCLASS49_0__SHOWUSERAGREEMENT_B__0_OFFSET UNITYSDK_OFFSET(0x1D142BB0)
+#define MIHOYO_SDK_PROTOCOLMANAGER___C__DISPLAYCLASS49_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF87120)
+#define MIHOYO_SDK_PROTOCOLMANAGER___C__DISPLAYCLASS49_0__SHOWUSERAGREEMENT_B__0_OFFSET UNITYSDK_OFFSET(0x1DF8C640)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolManager___c__DisplayClass49_0_TypeDefinitionIndex = 8059;
+	inline static constexpr unsigned int ProtocolManager___c__DisplayClass49_0_TypeDefinitionIndex = 8102;
 
 	class ProtocolManager___c__DisplayClass49_0 : public ::System::Object
 	{

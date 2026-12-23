@@ -10,12 +10,12 @@ namespace RPG::GameCore { class ParallelAbility; }
 namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PARALLELABILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB062D0)
-#define RPG_GAMECORE_PARALLELABILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB05FC0)
+#define RPG_GAMECORE_PARALLELABILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B08A0)
+#define RPG_GAMECORE_PARALLELABILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B0590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParallelAbility_TypeDefinitionIndex = 23111;
+	inline static constexpr unsigned int ParallelAbility_TypeDefinitionIndex = 23759;
 
 	class ParallelAbility : public ::RPG::GameCore::JsonConfig
 	{

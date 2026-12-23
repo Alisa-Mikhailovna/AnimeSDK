@@ -7,17 +7,17 @@ class IIFNNEDICFK;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class JsonEnum; }
 
-#define IIFNNEDICFK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0F4EE0)
-#define IIFNNEDICFK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E0F4EF0)
-#define IIFNNEDICFK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0F4EB0)
+#define IIFNNEDICFK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF7E720)
+#define IIFNNEDICFK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF7E730)
+#define IIFNNEDICFK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF7E6F0)
 
-inline static constexpr unsigned int IIFNNEDICFK_TypeDefinitionIndex = 23680;
+inline static constexpr unsigned int IIFNNEDICFK_TypeDefinitionIndex = 24328;
 
 	class IIFNNEDICFK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::JsonEnum* NOCCJLJPLKJ; // 0x18
-		::RPG::GameCore::DynamicFloat* MNDFOPKBHKP; // 0x20
+		::RPG::GameCore::DynamicFloat* MNDFOPKBHKP; // 0x18
+		::RPG::GameCore::JsonEnum* NOCCJLJPLKJ; // 0x20
 		::RPG::GameCore::PropertyModifyFunction FKCKKFALPBK; // 0x28
 		::System::Void _ctor()
 		{

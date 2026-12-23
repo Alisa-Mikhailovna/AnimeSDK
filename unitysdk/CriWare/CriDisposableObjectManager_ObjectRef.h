@@ -4,11 +4,11 @@
 #include "unitysdk/System/Guid.h"
 namespace CriWare { class CriDisposable; }
 
-#define CRIWARE_CRIDISPOSABLEOBJECTMANAGER_OBJECTREF_CTOR_OFFSET UNITYSDK_OFFSET(0x305FD80)
+#define CRIWARE_CRIDISPOSABLEOBJECTMANAGER_OBJECTREF_CTOR_OFFSET UNITYSDK_OFFSET(0x3088480)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriDisposableObjectManager_ObjectRef_TypeDefinitionIndex = 41173;
+	inline static constexpr unsigned int CriDisposableObjectManager_ObjectRef_TypeDefinitionIndex = 41831;
 
 	struct alignas(8) CriDisposableObjectManager_ObjectRef
 	{

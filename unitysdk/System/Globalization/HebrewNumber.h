@@ -6,10 +6,10 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D3B98C0)
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_ISDIGIT_OFFSET UNITYSDK_OFFSET(0x1D3ADF10)
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_PARSEBYCHAR_OFFSET UNITYSDK_OFFSET(0x1D3AE010)
-#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D3B9320)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E1F8110)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_ISDIGIT_OFFSET UNITYSDK_OFFSET(0x1E1EC740)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_PARSEBYCHAR_OFFSET UNITYSDK_OFFSET(0x1E1EC840)
+#define SYSTEM_GLOBALIZATION_HEBREWNUMBER_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E1F7B70)
 
 namespace System::Globalization
 {
@@ -18,19 +18,19 @@ namespace System::Globalization
 	class HebrewNumber : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::Il2CppArray<::System::Object*>*>** StaticGet_NumberPasingState()
-		{
-			return (::Il2CppArray<::Il2CppArray<::System::Object*>*>**)UnitySDK::FromName("System.Globalization", "HebrewNumber")->GetStaticField(0x15CD0);
-		}
-
 		static ::Il2CppArray<::System::Object*>** StaticGet_HebrewValues()
 		{
-			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("System.Globalization", "HebrewNumber")->GetStaticField(0x15CD8);
+			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("System.Globalization", "HebrewNumber")->GetStaticField(0x10280);
+		}
+
+		static ::Il2CppArray<::Il2CppArray<::System::Object*>*>** StaticGet_NumberPasingState()
+		{
+			return (::Il2CppArray<::Il2CppArray<::System::Object*>*>**)UnitySDK::FromName("System.Globalization", "HebrewNumber")->GetStaticField(0x10288);
 		}
 
 		static ::System::Char* StaticGet_maxHebrewNumberCh()
 		{
-			return (::System::Char*)UnitySDK::FromName("System.Globalization", "HebrewNumber")->GetStaticField(0x4860);
+			return (::System::Char*)UnitySDK::FromName("System.Globalization", "HebrewNumber")->GetStaticField(0x5920);
 		}
 
 		static ::System::Void _cctor()

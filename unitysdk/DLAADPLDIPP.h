@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DLAADPLDIPP_TypeDefinitionIndex = 55156;
+inline static constexpr unsigned int DLAADPLDIPP_TypeDefinitionIndex = 56285;
 
 	class DLAADPLDIPP
 	{

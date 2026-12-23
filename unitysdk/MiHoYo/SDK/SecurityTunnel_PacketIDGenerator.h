@@ -3,13 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL_PACKETIDGENERATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xB6AE2F0)
-#define MIHOYO_SDK_SECURITYTUNNEL_PACKETIDGENERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xB6A7420)
-#define MIHOYO_SDK_SECURITYTUNNEL_PACKETIDGENERATOR_NEXTID_OFFSET UNITYSDK_OFFSET(0xB6A4430)
+#define MIHOYO_SDK_SECURITYTUNNEL_PACKETIDGENERATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xB9EAEE0)
+#define MIHOYO_SDK_SECURITYTUNNEL_PACKETIDGENERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xB9E3FE0)
+#define MIHOYO_SDK_SECURITYTUNNEL_PACKETIDGENERATOR_NEXTID_OFFSET UNITYSDK_OFFSET(0xB9E0F40)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel_PacketIDGenerator_TypeDefinitionIndex = 47436;
+	inline static constexpr unsigned int SecurityTunnel_PacketIDGenerator_TypeDefinitionIndex = 48268;
 
 	class SecurityTunnel_PacketIDGenerator : public ::System::Object
 	{
@@ -18,7 +18,7 @@ namespace MiHoYo::SDK
 		::System::UInt64 current; // 0x18
 		static ::System::UInt64* StaticGet_AutomaticNextID()
 		{
-			return (::System::UInt64*)UnitySDK::FromName("MiHoYo.SDK", "PacketIDGenerator")->GetStaticField(0x8F70);
+			return (::System::UInt64*)UnitySDK::FromName("MiHoYo.SDK", "PacketIDGenerator")->GetStaticField(0x48F0);
 		}
 
 		::System::Void _ctor()

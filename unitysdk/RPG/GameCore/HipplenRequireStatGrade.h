@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HipplenRequireStatGrade; }
 
-#define RPG_GAMECORE_HIPPLENREQUIRESTATGRADE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E983060)
-#define RPG_GAMECORE_HIPPLENREQUIRESTATGRADE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E980160)
+#define RPG_GAMECORE_HIPPLENREQUIRESTATGRADE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85CA90)
+#define RPG_GAMECORE_HIPPLENREQUIRESTATGRADE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F859B90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenRequireStatGrade_TypeDefinitionIndex = 16954;
+	inline static constexpr unsigned int HipplenRequireStatGrade_TypeDefinitionIndex = 17569;
 
 	class HipplenRequireStatGrade : public ::RPG::GameCore::JsonConfig
 	{

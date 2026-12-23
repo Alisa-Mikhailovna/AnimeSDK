@@ -3,10 +3,10 @@
 class MPIPCMOAOGM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GGNEECAMFNG_CTOR_OFFSET UNITYSDK_OFFSET(0x1694B4B0)
-#define GGNEECAMFNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1694B4E0)
+#define GGNEECAMFNG_CTOR_OFFSET UNITYSDK_OFFSET(0x1749D610)
+#define GGNEECAMFNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1749D640)
 
-inline static constexpr unsigned int GGNEECAMFNG_TypeDefinitionIndex = 54462;
+inline static constexpr unsigned int GGNEECAMFNG_TypeDefinitionIndex = 55591;
 
 	class GGNEECAMFNG
 	{

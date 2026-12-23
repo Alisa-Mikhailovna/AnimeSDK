@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OrbitAreaState_TypeDefinitionIndex = 25138;
+	inline static constexpr unsigned int OrbitAreaState_TypeDefinitionIndex = 25795;
 
 	enum class OrbitAreaState : ::System::Int32
 	{

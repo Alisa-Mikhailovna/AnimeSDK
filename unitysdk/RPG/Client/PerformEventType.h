@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PerformEventType_TypeDefinitionIndex = 72058;
+	inline static constexpr unsigned int PerformEventType_TypeDefinitionIndex = 73271;
 
 	enum class PerformEventType : ::System::Int32
 	{

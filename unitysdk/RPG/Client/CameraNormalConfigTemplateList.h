@@ -5,12 +5,12 @@ namespace RPG::Client { class CameraNormalConfigTemplate; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CAMERANORMALCONFIGTEMPLATELIST_CTOR_OFFSET UNITYSDK_OFFSET(0xD29E310)
-#define RPG_CLIENT_CAMERANORMALCONFIGTEMPLATELIST_PBOLKOGPJJG_OFFSET UNITYSDK_OFFSET(0xD29E1E0)
+#define RPG_CLIENT_CAMERANORMALCONFIGTEMPLATELIST_CTOR_OFFSET UNITYSDK_OFFSET(0xDBD4A50)
+#define RPG_CLIENT_CAMERANORMALCONFIGTEMPLATELIST_PBOLKOGPJJG_OFFSET UNITYSDK_OFFSET(0xDBCC780)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraNormalConfigTemplateList_TypeDefinitionIndex = 71647;
+	inline static constexpr unsigned int CameraNormalConfigTemplateList_TypeDefinitionIndex = 72858;
 
 	class CameraNormalConfigTemplateList : public ::UnityEngine::ScriptableObject
 	{

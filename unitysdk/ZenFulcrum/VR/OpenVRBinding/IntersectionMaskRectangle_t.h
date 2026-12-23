@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int IntersectionMaskRectangle_t_TypeDefinitionIndex = 40244;
+	inline static constexpr unsigned int IntersectionMaskRectangle_t_TypeDefinitionIndex = 40903;
 
 	struct alignas(4) IntersectionMaskRectangle_t
 	{

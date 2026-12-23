@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtAIBehaviorState_TypeDefinitionIndex = 55253;
+	inline static constexpr unsigned int RtAIBehaviorState_TypeDefinitionIndex = 56382;
 
 	enum class RtAIBehaviorState : ::System::Int32
 	{

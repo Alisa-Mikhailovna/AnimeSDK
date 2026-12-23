@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckModifierCallBackIsSelf; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LNAAILNEKDE_CTOR_OFFSET UNITYSDK_OFFSET(0xC031620)
-#define LNAAILNEKDE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC031650)
+#define LNAAILNEKDE_CTOR_OFFSET UNITYSDK_OFFSET(0xC79E3E0)
+#define LNAAILNEKDE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC79E410)
 
-inline static constexpr unsigned int LNAAILNEKDE_TypeDefinitionIndex = 55669;
+inline static constexpr unsigned int LNAAILNEKDE_TypeDefinitionIndex = 56798;
 
 	class LNAAILNEKDE
 	{

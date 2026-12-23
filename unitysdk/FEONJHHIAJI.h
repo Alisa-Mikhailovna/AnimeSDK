@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetMapRotationVolumeInteractEnabled; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FEONJHHIAJI_CTOR_OFFSET UNITYSDK_OFFSET(0x16647B30)
-#define FEONJHHIAJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16647B60)
+#define FEONJHHIAJI_CTOR_OFFSET UNITYSDK_OFFSET(0x17170410)
+#define FEONJHHIAJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17170440)
 
-inline static constexpr unsigned int FEONJHHIAJI_TypeDefinitionIndex = 54159;
+inline static constexpr unsigned int FEONJHHIAJI_TypeDefinitionIndex = 55288;
 
 	class FEONJHHIAJI
 	{

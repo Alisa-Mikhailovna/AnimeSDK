@@ -4,14 +4,14 @@
 namespace Spine { class Attachment; }
 namespace System { class String; }
 
-#define SPINE_ATTACHMENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF4F330)
-#define SPINE_ATTACHMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF4F2E0)
-#define SPINE_ATTACHMENT_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1FF4F2D0)
-#define SPINE_ATTACHMENT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FF4F350)
+#define SPINE_ATTACHMENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20E49BB0)
+#define SPINE_ATTACHMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20E49B60)
+#define SPINE_ATTACHMENT_GET_NAME_OFFSET UNITYSDK_OFFSET(0x20E49B50)
+#define SPINE_ATTACHMENT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20E49BD0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Attachment_TypeDefinitionIndex = 40579;
+	inline static constexpr unsigned int Attachment_TypeDefinitionIndex = 41238;
 
 	class Attachment : public ::System::Object
 	{

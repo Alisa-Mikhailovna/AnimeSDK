@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EmptyModelControlMask_TypeDefinitionIndex = 58418;
+	inline static constexpr unsigned int EmptyModelControlMask_TypeDefinitionIndex = 59549;
 
 	enum class EmptyModelControlMask : ::System::Int32
 	{

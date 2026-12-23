@@ -4,10 +4,10 @@ class IFBFJDCECML;
 class PAPOPANPGIJ;
 namespace RPG::Client::LittleGameShare { class ST_CakeRaceByCanEnterLock; }
 
-#define FMKGOPLFPFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7A5C80)
-#define FMKGOPLFPFH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D7A5D00)
+#define FMKGOPLFPFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5E8D50)
+#define FMKGOPLFPFH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1E5E8DD0)
 
-inline static constexpr unsigned int FMKGOPLFPFH_TypeDefinitionIndex = 37907;
+inline static constexpr unsigned int FMKGOPLFPFH_TypeDefinitionIndex = 38567;
 
 	class FMKGOPLFPFH
 	{

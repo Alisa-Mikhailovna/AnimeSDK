@@ -8,30 +8,29 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
 
-#define HIKIBKBECKO__COLLECT_D__3_CTOR_OFFSET UNITYSDK_OFFSET(0x16C3FBE0)
-#define HIKIBKBECKO__COLLECT_D__3_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x16C414B0)
-#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_SYSTEM_STRING__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x16C41CC0)
-#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_STRING__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x16C41C50)
-#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x16C41D40)
-#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x16C41CB0)
-#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x16C41C60)
-#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16C411F0)
-#define HIKIBKBECKO__COLLECT_D__3___M__FINALLY1_OFFSET UNITYSDK_OFFSET(0x16C413B0)
-#define HIKIBKBECKO__COLLECT_D__3___M__FINALLY2_OFFSET UNITYSDK_OFFSET(0x16C412B0)
+#define HIKIBKBECKO__COLLECT_D__3_CTOR_OFFSET UNITYSDK_OFFSET(0x177BAD40)
+#define HIKIBKBECKO__COLLECT_D__3_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x177BC5F0)
+#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_SYSTEM_STRING__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x177BCE00)
+#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_SYSTEM_STRING__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x177BCD90)
+#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x177BCE80)
+#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x177BCDF0)
+#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x177BCDA0)
+#define HIKIBKBECKO__COLLECT_D__3_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x177BC330)
+#define HIKIBKBECKO__COLLECT_D__3___M__FINALLY1_OFFSET UNITYSDK_OFFSET(0x177BC4F0)
+#define HIKIBKBECKO__COLLECT_D__3___M__FINALLY2_OFFSET UNITYSDK_OFFSET(0x177BC3F0)
 
-inline static constexpr unsigned int HIKIBKBECKO__Collect_d__3_TypeDefinitionIndex = 78215;
+inline static constexpr unsigned int HIKIBKBECKO__Collect_d__3_TypeDefinitionIndex = 79460;
 
-	template <typename T1, typename T2, typename T3>
 	class HIKIBKBECKO__Collect_d__3 : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::IEnumerable_1<::RPG::Client::RoadRash::MonoEffectConfig>* __3__configs; // 0x10
-		::System::String* __2__current; // 0x18
-		::System::Collections::Generic::IEnumerator_1<::System::String*>* __7__wrap2; // 0x20
-		::System::Collections::Generic::IEnumerable_1<::RPG::Client::RoadRash::MonoEffectConfig>* configs; // 0x28
-		::System::Collections::Generic::IEnumerator_1<::RPG::Client::RoadRash::MonoEffectConfig>* __7__wrap1; // 0x30
-		::System::Int32 __l__initialThreadId; // 0x38
-		::System::Int32 __1__state; // 0x3C
+		::System::Collections::Generic::IEnumerator_1<::RPG::Client::RoadRash::MonoEffectConfig>* __7__wrap1; // 0x18
+		::System::Collections::Generic::IEnumerable_1<::RPG::Client::RoadRash::MonoEffectConfig>* configs; // 0x20
+		::System::String* __2__current; // 0x28
+		::System::Collections::Generic::IEnumerator_1<::System::String*>* __7__wrap2; // 0x30
+		::System::Int32 __1__state; // 0x38
+		::System::Int32 __l__initialThreadId; // 0x3C
 		::System::Void _ctor(::System::Int32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + HIKIBKBECKO__COLLECT_D__3_CTOR_OFFSET))(this, a1);

@@ -5,25 +5,25 @@ namespace RPGTools::Timeline::Discussion { class StandSlotUsageInfo; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPGTOOLS_TIMELINE_DISCUSSION_STANDTEMPLATEUSAGEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF3B5BE0)
-#define RPGTOOLS_TIMELINE_DISCUSSION_STANDTEMPLATEUSAGEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B5C20)
-#define RPGTOOLS_TIMELINE_DISCUSSION_STANDTEMPLATEUSAGEINFO___C__CLONE_B__11_0_OFFSET UNITYSDK_OFFSET(0xF3B5C30)
+#define RPGTOOLS_TIMELINE_DISCUSSION_STANDTEMPLATEUSAGEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFD8BAC0)
+#define RPGTOOLS_TIMELINE_DISCUSSION_STANDTEMPLATEUSAGEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFD8BB00)
+#define RPGTOOLS_TIMELINE_DISCUSSION_STANDTEMPLATEUSAGEINFO___C__CLONE_B__11_0_OFFSET UNITYSDK_OFFSET(0xFD8BB10)
 
 namespace RPGTools::Timeline::Discussion
 {
-	inline static constexpr unsigned int StandTemplateUsageInfo___c_TypeDefinitionIndex = 49826;
+	inline static constexpr unsigned int StandTemplateUsageInfo___c_TypeDefinitionIndex = 50688;
 
 	class StandTemplateUsageInfo___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPGTools::Timeline::Discussion::StandSlotUsageInfo*, ::RPGTools::Timeline::Discussion::StandSlotUsageInfo*>** StaticGet___9__11_0()
 		{
-			return (::System::Func_2<::RPGTools::Timeline::Discussion::StandSlotUsageInfo*, ::RPGTools::Timeline::Discussion::StandSlotUsageInfo*>**)UnitySDK::FromName("RPGTools.Timeline.Discussion", "<>c")->GetStaticField(0x73D30);
+			return (::System::Func_2<::RPGTools::Timeline::Discussion::StandSlotUsageInfo*, ::RPGTools::Timeline::Discussion::StandSlotUsageInfo*>**)UnitySDK::FromName("RPGTools.Timeline.Discussion", "<>c")->GetStaticField(0x8BE0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPGTools.Timeline.Discussion", "<>c")->GetStaticField(0x73D38);
+			return (::System::Object**)UnitySDK::FromName("RPGTools.Timeline.Discussion", "<>c")->GetStaticField(0x8BE8);
 		}
 
 		static ::System::Void _cctor()

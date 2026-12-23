@@ -5,30 +5,30 @@ namespace SWRT { class BVH2; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SWRT_BVH8_BUILD_OFFSET UNITYSDK_OFFSET(0x1DE295E0)
-#define SWRT_BVH8_CALCULATEDECISION_OFFSET UNITYSDK_OFFSET(0x1DE28CE0)
-#define SWRT_BVH8_CONVERTTOCWBVH_OFFSET UNITYSDK_OFFSET(0x1DE29FA0)
-#define SWRT_BVH8_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE28950)
-#define SWRT_BVH8_GATHERPRIMITIVES_OFFSET UNITYSDK_OFFSET(0x1DE2B180)
-#define SWRT_BVH8_GETCHILDREN_OFFSET UNITYSDK_OFFSET(0x1DE2A780)
-#define SWRT_BVH8_NEXTPOWEROFTWOFLOATUNSAFE_OFFSET UNITYSDK_OFFSET(0x1DE2B260)
-#define SWRT_BVH8_SORTCHILDREN_OFFSET UNITYSDK_OFFSET(0x1DE2A930)
+#define SWRT_BVH8_BUILD_OFFSET UNITYSDK_OFFSET(0x1EC90FB0)
+#define SWRT_BVH8_CALCULATEDECISION_OFFSET UNITYSDK_OFFSET(0x1EC906B0)
+#define SWRT_BVH8_CONVERTTOCWBVH_OFFSET UNITYSDK_OFFSET(0x1EC91970)
+#define SWRT_BVH8_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC90320)
+#define SWRT_BVH8_GATHERPRIMITIVES_OFFSET UNITYSDK_OFFSET(0x1EC92B50)
+#define SWRT_BVH8_GETCHILDREN_OFFSET UNITYSDK_OFFSET(0x1EC92150)
+#define SWRT_BVH8_NEXTPOWEROFTWOFLOATUNSAFE_OFFSET UNITYSDK_OFFSET(0x1EC92C30)
+#define SWRT_BVH8_SORTCHILDREN_OFFSET UNITYSDK_OFFSET(0x1EC92300)
 
 namespace SWRT
 {
-	inline static constexpr unsigned int BVH8_TypeDefinitionIndex = 38426;
+	inline static constexpr unsigned int BVH8_TypeDefinitionIndex = 39086;
 
 	class BVH8 : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Int32>* _Assignment; // 0x10
-		::System::Collections::Generic::List_1<::System::Int32>* _PrimIndices; // 0x18
+		::System::Object* _Cost; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* _WNodes; // 0x18
 		::Il2CppArray<::System::Boolean>* _SlotEmpty; // 0x20
 		::Il2CppArray<::System::Object*>* _Decisions; // 0x28
 		::System::Collections::Generic::List_1<::System::Object*>* _CWNodes; // 0x30
-		::System::Collections::Generic::List_1<::System::Object*>* _WNodes; // 0x38
-		::System::Object* _Cost; // 0x40
-		::Il2CppArray<::System::Int32>* _ChildrenCopy; // 0x48
+		::Il2CppArray<::System::Int32>* _ChildrenCopy; // 0x38
+		::System::Collections::Generic::List_1<::System::Int32>* _PrimIndices; // 0x40
+		::Il2CppArray<::System::Int32>* _Assignment; // 0x48
 		::System::Void _ctor(::SWRT::BVH2* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::SWRT::BVH2*))((::PBYTE)hIl2Cpp + SWRT_BVH8_CTOR_OFFSET))(this, a1);

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define KNOCJADNCOA_CTOR_OFFSET UNITYSDK_OFFSET(0xBDDCB90)
+#define KNOCJADNCOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E6CC0)
 
-inline static constexpr unsigned int KNOCJADNCOA_TypeDefinitionIndex = 74012;
+inline static constexpr unsigned int KNOCJADNCOA_TypeDefinitionIndex = 75223;
 
 	class KNOCJADNCOA : public ::System::Object
 	{

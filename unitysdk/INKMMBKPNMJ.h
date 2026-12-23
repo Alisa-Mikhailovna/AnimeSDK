@@ -4,7 +4,7 @@
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System { class String; }
 
-inline static constexpr unsigned int INKMMBKPNMJ_TypeDefinitionIndex = 58122;
+inline static constexpr unsigned int INKMMBKPNMJ_TypeDefinitionIndex = 59254;
 
 	struct alignas(8) INKMMBKPNMJ
 	{

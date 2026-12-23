@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int CableLightState_TypeDefinitionIndex = 81342;
+	inline static constexpr unsigned int CableLightState_TypeDefinitionIndex = 83247;
 
 	enum class CableLightState : ::System::Int32
 	{

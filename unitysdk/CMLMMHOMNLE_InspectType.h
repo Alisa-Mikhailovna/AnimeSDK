@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CMLMMHOMNLE_InspectType_TypeDefinitionIndex = 25518;
+inline static constexpr unsigned int CMLMMHOMNLE_InspectType_TypeDefinitionIndex = 26176;
 
 	enum class CMLMMHOMNLE_InspectType : ::System::Int32
 	{

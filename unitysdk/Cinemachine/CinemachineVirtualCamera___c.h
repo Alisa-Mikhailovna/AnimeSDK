@@ -5,25 +5,25 @@ namespace Cinemachine { class CinemachineComponentBase; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define CINEMACHINE_CINEMACHINEVIRTUALCAMERA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x174EDBD0)
-#define CINEMACHINE_CINEMACHINEVIRTUALCAMERA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x174EDC00)
-#define CINEMACHINE_CINEMACHINEVIRTUALCAMERA___C__UPDATECOMPONENTPIPELINE_B__46_0_OFFSET UNITYSDK_OFFSET(0x174EDC10)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17DE7BD0)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17DE7C00)
+#define CINEMACHINE_CINEMACHINEVIRTUALCAMERA___C__UPDATECOMPONENTPIPELINE_B__46_0_OFFSET UNITYSDK_OFFSET(0x17DE7C10)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineVirtualCamera___c_TypeDefinitionIndex = 40697;
+	inline static constexpr unsigned int CinemachineVirtualCamera___c_TypeDefinitionIndex = 41356;
 
 	class CinemachineVirtualCamera___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("Cinemachine", "<>c")->GetStaticField(0x55BA0);
-		}
-
 		static ::System::Comparison_1<::Cinemachine::CinemachineComponentBase*>** StaticGet___9__46_0()
 		{
-			return (::System::Comparison_1<::Cinemachine::CinemachineComponentBase*>**)UnitySDK::FromName("Cinemachine", "<>c")->GetStaticField(0x55BA8);
+			return (::System::Comparison_1<::Cinemachine::CinemachineComponentBase*>**)UnitySDK::FromName("Cinemachine", "<>c")->GetStaticField(0x23BD0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("Cinemachine", "<>c")->GetStaticField(0x23BD8);
 		}
 
 		static ::System::Void _cctor()

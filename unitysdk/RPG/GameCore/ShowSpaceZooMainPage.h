@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ShowSpaceZooMainPage; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWSPACEZOOMAINPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF7070)
-#define RPG_GAMECORE_SHOWSPACEZOOMAINPAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF7080)
-#define RPG_GAMECORE_SHOWSPACEZOOMAINPAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF7040)
+#define RPG_GAMECORE_SHOWSPACEZOOMAINPAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC3E9F0)
+#define RPG_GAMECORE_SHOWSPACEZOOMAINPAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC3EA00)
+#define RPG_GAMECORE_SHOWSPACEZOOMAINPAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC3E9C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowSpaceZooMainPage_TypeDefinitionIndex = 21245;
+	inline static constexpr unsigned int ShowSpaceZooMainPage_TypeDefinitionIndex = 21892;
 
 	class ShowSpaceZooMainPage : public ::RPG::GameCore::TaskConfig
 	{

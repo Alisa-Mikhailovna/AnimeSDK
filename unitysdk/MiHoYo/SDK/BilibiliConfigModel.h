@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_BILIBILICONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDC50C0)
+#define MIHOYO_SDK_BILIBILICONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE12B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BilibiliConfigModel_TypeDefinitionIndex = 7902;
+	inline static constexpr unsigned int BilibiliConfigModel_TypeDefinitionIndex = 7947;
 
 	class BilibiliConfigModel : public ::System::Object
 	{

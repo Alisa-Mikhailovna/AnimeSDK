@@ -9,12 +9,12 @@ namespace RPG::Client::MechCraft::ViewModel { class MechCraftObtainMechatronView
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DLKHNPDOOIC_BNLBKCICNHE_OFFSET UNITYSDK_OFFSET(0x10610E60)
-#define DLKHNPDOOIC_CTOR_OFFSET UNITYSDK_OFFSET(0x10610C60)
-#define DLKHNPDOOIC_DPGLDMBLBIL_OFFSET UNITYSDK_OFFSET(0x10610C70)
-#define DLKHNPDOOIC_NEDOKDOGAAO_OFFSET UNITYSDK_OFFSET(0x10610D60)
+#define DLKHNPDOOIC_BNLBKCICNHE_OFFSET UNITYSDK_OFFSET(0x11677CB0)
+#define DLKHNPDOOIC_CTOR_OFFSET UNITYSDK_OFFSET(0x11677AB0)
+#define DLKHNPDOOIC_DPGLDMBLBIL_OFFSET UNITYSDK_OFFSET(0x11677AC0)
+#define DLKHNPDOOIC_NEDOKDOGAAO_OFFSET UNITYSDK_OFFSET(0x11677BB0)
 
-inline static constexpr unsigned int DLKHNPDOOIC_TypeDefinitionIndex = 82432;
+inline static constexpr unsigned int DLKHNPDOOIC_TypeDefinitionIndex = 84342;
 
 	class DLKHNPDOOIC : public ::System::Object
 	{

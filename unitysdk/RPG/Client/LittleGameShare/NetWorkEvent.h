@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int NetWorkEvent_TypeDefinitionIndex = 37871;
+	inline static constexpr unsigned int NetWorkEvent_TypeDefinitionIndex = 38531;
 
 	enum class NetWorkEvent : ::System::Int32
 	{

@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D588530)
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D588570)
-#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C__GETJSONCONVERTERCREATOR_B__18_1_OFFSET UNITYSDK_OFFSET(0x1D588580)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3C77B0)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3C77F0)
+#define NEWTONSOFT_JSON_SERIALIZATION_JSONTYPEREFLECTOR___C__GETJSONCONVERTERCREATOR_B__18_1_OFFSET UNITYSDK_OFFSET(0x1E3C7800)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int JsonTypeReflector___c_TypeDefinitionIndex = 9753;
+	inline static constexpr unsigned int JsonTypeReflector___c_TypeDefinitionIndex = 9882;
 
 	class JsonTypeReflector___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Newtonsoft.Json.Serialization", "<>c")->GetStaticField(0x2FD00);
+			return (::System::Object**)UnitySDK::FromName("Newtonsoft.Json.Serialization", "<>c")->GetStaticField(0x2F7F0);
 		}
 
 		static ::System::Func_2<::System::Object*, ::System::Type*>** StaticGet___9__18_1()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Type*>**)UnitySDK::FromName("Newtonsoft.Json.Serialization", "<>c")->GetStaticField(0x2FD08);
+			return (::System::Func_2<::System::Object*, ::System::Type*>**)UnitySDK::FromName("Newtonsoft.Json.Serialization", "<>c")->GetStaticField(0x2F7F8);
 		}
 
 		static ::System::Void _cctor()

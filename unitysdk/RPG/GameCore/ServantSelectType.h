@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ServantSelectType_TypeDefinitionIndex = 18340;
+	inline static constexpr unsigned int ServantSelectType_TypeDefinitionIndex = 18960;
 
 	enum class ServantSelectType : ::System::Int32
 	{

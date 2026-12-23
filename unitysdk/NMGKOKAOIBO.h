@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FourRotateVoxelViewCtrlConfig; }
 
-#define NMGKOKAOIBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB34B60)
+#define NMGKOKAOIBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E987580)
 
-inline static constexpr unsigned int NMGKOKAOIBO_TypeDefinitionIndex = 44224;
+inline static constexpr unsigned int NMGKOKAOIBO_TypeDefinitionIndex = 44882;
 
 	class NMGKOKAOIBO : public ::System::Object
 	{

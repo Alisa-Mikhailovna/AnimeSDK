@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightAffixRule_TypeDefinitionIndex = 13469;
+	inline static constexpr unsigned int GridFightAffixRule_TypeDefinitionIndex = 13835;
 
 	enum class GridFightAffixRule : ::System::Int32
 	{

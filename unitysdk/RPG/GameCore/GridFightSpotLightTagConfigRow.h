@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightSpotLightTagConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTSPOTLIGHTTAGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E956070)
-#define RPG_GAMECORE_GRIDFIGHTSPOTLIGHTTAGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E955EA0)
+#define RPG_GAMECORE_GRIDFIGHTSPOTLIGHTTAGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F82FCC0)
+#define RPG_GAMECORE_GRIDFIGHTSPOTLIGHTTAGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F82FAF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightSpotLightTagConfigRow_TypeDefinitionIndex = 13719;
+	inline static constexpr unsigned int GridFightSpotLightTagConfigRow_TypeDefinitionIndex = 14085;
 
 	class GridFightSpotLightTagConfigRow : public ::System::Object
 	{

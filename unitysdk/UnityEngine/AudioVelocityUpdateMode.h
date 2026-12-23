@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AudioVelocityUpdateMode_TypeDefinitionIndex = 5145;
+	inline static constexpr unsigned int AudioVelocityUpdateMode_TypeDefinitionIndex = 5157;
 
 	enum class AudioVelocityUpdateMode : ::System::Int32
 	{

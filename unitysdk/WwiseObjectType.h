@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int WwiseObjectType_TypeDefinitionIndex = 45962;
+inline static constexpr unsigned int WwiseObjectType_TypeDefinitionIndex = 46790;
 
 	enum class WwiseObjectType : ::System::Int32
 	{

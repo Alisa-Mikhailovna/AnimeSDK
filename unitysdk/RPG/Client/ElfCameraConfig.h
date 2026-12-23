@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::Client { class CameraBlendCurve; }
 
-#define RPG_CLIENT_ELFCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD74C630)
+#define RPG_CLIENT_ELFCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE0E3550)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfCameraConfig_TypeDefinitionIndex = 65129;
+	inline static constexpr unsigned int ElfCameraConfig_TypeDefinitionIndex = 66313;
 
 	class ElfCameraConfig : public ::UnityEngine::MonoBehaviour
 	{

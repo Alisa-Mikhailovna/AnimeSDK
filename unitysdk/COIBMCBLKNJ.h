@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ArchiveWolfBroPuzzle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define COIBMCBLKNJ_CTOR_OFFSET UNITYSDK_OFFSET(0xE6042B0)
-#define COIBMCBLKNJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE604570)
-#define COIBMCBLKNJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE6042C0)
-#define COIBMCBLKNJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xE604520)
-#define COIBMCBLKNJ_TICK_OFFSET UNITYSDK_OFFSET(0xE6045B0)
+#define COIBMCBLKNJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF00EC50)
+#define COIBMCBLKNJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF00EF20)
+#define COIBMCBLKNJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF00EC60)
+#define COIBMCBLKNJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF00EED0)
+#define COIBMCBLKNJ_TICK_OFFSET UNITYSDK_OFFSET(0xF00EF60)
 
-inline static constexpr unsigned int COIBMCBLKNJ_TypeDefinitionIndex = 59172;
+inline static constexpr unsigned int COIBMCBLKNJ_TypeDefinitionIndex = 60304;
 
 	class COIBMCBLKNJ : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::ArchiveWolfBroPuzzle* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::ArchiveWolfBroPuzzle* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ArchiveWolfBroPuzzle* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ArchiveWolfBroPuzzle*))((::PBYTE)hIl2Cpp + COIBMCBLKNJ_CTOR_OFFSET))(this, a1, a2);

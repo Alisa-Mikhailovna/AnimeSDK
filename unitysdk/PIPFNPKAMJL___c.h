@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define PIPFNPKAMJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFB6100)
-#define PIPFNPKAMJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFB6130)
-#define PIPFNPKAMJL___C___CCTOR_B__49_0_OFFSET UNITYSDK_OFFSET(0x1EFB6140)
+#define PIPFNPKAMJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE5D370)
+#define PIPFNPKAMJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE5D3A0)
+#define PIPFNPKAMJL___C___CCTOR_B__49_0_OFFSET UNITYSDK_OFFSET(0x1FE5D3B0)
 
-inline static constexpr unsigned int PIPFNPKAMJL___c_TypeDefinitionIndex = 45032;
+inline static constexpr unsigned int PIPFNPKAMJL___c_TypeDefinitionIndex = 45755;
 
 	class PIPFNPKAMJL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5EDF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37AF0);
 		}
 
 		static ::System::Void _cctor()

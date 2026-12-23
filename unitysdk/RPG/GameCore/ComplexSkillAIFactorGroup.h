@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComplexSkillAIFactor; }
 namespace RPG::GameCore { class ComplexSkillAIFactorGroup; }
 
-#define RPG_GAMECORE_COMPLEXSKILLAIFACTORGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7E0390)
-#define RPG_GAMECORE_COMPLEXSKILLAIFACTORGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7E01F0)
+#define RPG_GAMECORE_COMPLEXSKILLAIFACTORGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69FE40)
+#define RPG_GAMECORE_COMPLEXSKILLAIFACTORGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F69FCA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComplexSkillAIFactorGroup_TypeDefinitionIndex = 15723;
+	inline static constexpr unsigned int ComplexSkillAIFactorGroup_TypeDefinitionIndex = 16093;
 
 	class ComplexSkillAIFactorGroup : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,12 +6,12 @@ namespace RPG::GameCore { class AdventureAnimationMoveRange; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVENTUREANIMATIONMOVERANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C6000)
-#define RPG_GAMECORE_ADVENTUREANIMATIONMOVERANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5C5A20)
+#define RPG_GAMECORE_ADVENTUREANIMATIONMOVERANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F471AF0)
+#define RPG_GAMECORE_ADVENTUREANIMATIONMOVERANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F471510)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureAnimationMoveRange_TypeDefinitionIndex = 20516;
+	inline static constexpr unsigned int AdventureAnimationMoveRange_TypeDefinitionIndex = 21163;
 
 	class AdventureAnimationMoveRange : public ::RPG::GameCore::JsonConfig
 	{

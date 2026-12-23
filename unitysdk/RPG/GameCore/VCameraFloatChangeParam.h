@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class VCameraFloatChangeParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_VCAMERAFLOATCHANGEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE90CC0)
-#define RPG_GAMECORE_VCAMERAFLOATCHANGEPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE909C0)
+#define RPG_GAMECORE_VCAMERAFLOATCHANGEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD3ACD0)
+#define RPG_GAMECORE_VCAMERAFLOATCHANGEPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD3A9D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraFloatChangeParam_TypeDefinitionIndex = 16571;
+	inline static constexpr unsigned int VCameraFloatChangeParam_TypeDefinitionIndex = 17002;
 
 	class VCameraFloatChangeParam : public ::RPG::GameCore::JsonConfig
 	{

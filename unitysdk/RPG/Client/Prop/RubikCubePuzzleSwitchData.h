@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_PROP_RUBIKCUBEPUZZLESWITCHDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE818AE0)
+#define RPG_CLIENT_PROP_RUBIKCUBEPUZZLESWITCHDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF1CE730)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RubikCubePuzzleSwitchData_TypeDefinitionIndex = 81610;
+	inline static constexpr unsigned int RubikCubePuzzleSwitchData_TypeDefinitionIndex = 83515;
 
 	class RubikCubePuzzleSwitchData : public ::System::Object
 	{

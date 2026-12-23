@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetingMode_TypeDefinitionIndex = 58690;
+	inline static constexpr unsigned int TargetingMode_TypeDefinitionIndex = 59821;
 
 	enum class TargetingMode : ::System::Int32
 	{

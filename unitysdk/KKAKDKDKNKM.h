@@ -8,60 +8,60 @@ class WaterInteractor;
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define KKAKDKDKNKM_CCTOR_OFFSET UNITYSDK_OFFSET(0xBCFB610)
-#define KKAKDKDKNKM_CLEAR_OFFSET UNITYSDK_OFFSET(0xBCFA360)
-#define KKAKDKDKNKM_CTOR_OFFSET UNITYSDK_OFFSET(0xBCFB600)
-#define KKAKDKDKNKM_EODFHGBDNEA_OFFSET UNITYSDK_OFFSET(0xBCFA7E0)
-#define KKAKDKDKNKM_FAEFAINILLC_OFFSET UNITYSDK_OFFSET(0xBCFB3A0)
-#define KKAKDKDKNKM_FFHLEIFNIPN_OFFSET UNITYSDK_OFFSET(0xBCF9F30)
-#define KKAKDKDKNKM_HDPIMCPNAJH_OFFSET UNITYSDK_OFFSET(0xBCF9DD0)
-#define KKAKDKDKNKM_IPJFEMIIAKI_OFFSET UNITYSDK_OFFSET(0xBCFACE0)
-#define KKAKDKDKNKM_LBLBHFKOCOK_OFFSET UNITYSDK_OFFSET(0xBCFA2D0)
-#define KKAKDKDKNKM_MDHPGMKIHPA_OFFSET UNITYSDK_OFFSET(0xBCFB560)
-#define KKAKDKDKNKM_NHFPEIJIILB_OFFSET UNITYSDK_OFFSET(0xBCFB120)
-#define KKAKDKDKNKM_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xBCFA640)
-#define KKAKDKDKNKM_OKFHEEFCPBI_OFFSET UNITYSDK_OFFSET(0xBCF9E10)
-#define KKAKDKDKNKM_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xBCFAA20)
-#define KKAKDKDKNKM_POMAEIJODAB_OFFSET UNITYSDK_OFFSET(0xBCFB0D0)
-#define KKAKDKDKNKM_PPGHECKLLLN_OFFSET UNITYSDK_OFFSET(0xBCFB320)
+#define KKAKDKDKNKM_CCTOR_OFFSET UNITYSDK_OFFSET(0xC3F71F0)
+#define KKAKDKDKNKM_CLEAR_OFFSET UNITYSDK_OFFSET(0xC3F5F50)
+#define KKAKDKDKNKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F71E0)
+#define KKAKDKDKNKM_EODFHGBDNEA_OFFSET UNITYSDK_OFFSET(0xC3F63D0)
+#define KKAKDKDKNKM_FAEFAINILLC_OFFSET UNITYSDK_OFFSET(0xC3F6F80)
+#define KKAKDKDKNKM_FFHLEIFNIPN_OFFSET UNITYSDK_OFFSET(0xC3F5B20)
+#define KKAKDKDKNKM_HDPIMCPNAJH_OFFSET UNITYSDK_OFFSET(0xC3F59C0)
+#define KKAKDKDKNKM_IPJFEMIIAKI_OFFSET UNITYSDK_OFFSET(0xC3F68D0)
+#define KKAKDKDKNKM_LBLBHFKOCOK_OFFSET UNITYSDK_OFFSET(0xC3F5EC0)
+#define KKAKDKDKNKM_MDHPGMKIHPA_OFFSET UNITYSDK_OFFSET(0xC3F7140)
+#define KKAKDKDKNKM_NHFPEIJIILB_OFFSET UNITYSDK_OFFSET(0xC3F6D10)
+#define KKAKDKDKNKM_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC3F6230)
+#define KKAKDKDKNKM_OKFHEEFCPBI_OFFSET UNITYSDK_OFFSET(0xC3F5A00)
+#define KKAKDKDKNKM_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC3F6610)
+#define KKAKDKDKNKM_POMAEIJODAB_OFFSET UNITYSDK_OFFSET(0xC3F6CC0)
+#define KKAKDKDKNKM_PPGHECKLLLN_OFFSET UNITYSDK_OFFSET(0xC3F6F00)
 
-inline static constexpr unsigned int KKAKDKDKNKM_TypeDefinitionIndex = 72844;
+inline static constexpr unsigned int KKAKDKDKNKM_TypeDefinitionIndex = 74059;
 
 	class KKAKDKDKNKM : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* GLFDLJONMLM; // 0x10
+		::UnityEngine::Transform* FGOBKIJPCIK; // 0x10
 		::UnityEngine::Transform* GKNBCPMJHMN; // 0x18
-		::WaterInteractor* CEODOONOFBM; // 0x20
-		::UnityEngine::Transform* FGOBKIJPCIK; // 0x28
-		::System::Boolean IHCNKCIBCGC; // 0x30
+		::UnityEngine::Transform* GLFDLJONMLM; // 0x20
+		::WaterInteractor* CEODOONOFBM; // 0x28
+		::System::UInt32 PIIDBIMBGPE; // 0x30
+		::System::Nullable_1<::System::Single> OLFJGCDNAOP; // 0x34
+		::System::Boolean IHCNKCIBCGC; // 0x3C
 		::System::Byte _padding0[0x3];
-		::System::UInt32 PIIDBIMBGPE; // 0x34
-		::System::Single NFKALJLCLNN; // 0x38
-		::System::Nullable_1<::System::Single> OLFJGCDNAOP; // 0x3C
+		::System::Single NFKALJLCLNN; // 0x40
 		static ::System::String** StaticGet_JNPGMADIPCD()
 		{
-			return (::System::String**)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0x49EC0);
+			return (::System::String**)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0x3AAC0);
 		}
 
 		static ::Il2CppArray<::System::Single>** StaticGet_MIJKLKKKOEP()
 		{
-			return (::Il2CppArray<::System::Single>**)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0x49EC8);
-		}
-
-		static ::System::Single* StaticGet_CPNHPGCFMBJ()
-		{
-			return (::System::Single*)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0xF160);
-		}
-
-		static ::System::Single* StaticGet_OGBKBJMKGFD()
-		{
-			return (::System::Single*)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0xF164);
+			return (::Il2CppArray<::System::Single>**)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0x3AAC8);
 		}
 
 		static ::System::Single* StaticGet_LBDDNMCBJFA()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0xF168);
+			return (::System::Single*)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0xDDB0);
+		}
+
+		static ::System::Single* StaticGet_OGBKBJMKGFD()
+		{
+			return (::System::Single*)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0xDDB4);
+		}
+
+		static ::System::Single* StaticGet_CPNHPGCFMBJ()
+		{
+			return (::System::Single*)UnitySDK::FromName("", "KKAKDKDKNKM")->GetStaticField(0xDDB8);
 		}
 
 		// static const ::System::Object BEGPGJHNADD; // 0x0

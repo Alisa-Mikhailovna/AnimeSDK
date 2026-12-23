@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RefreshAllTutorialNode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DODIGLBCINH_CTOR_OFFSET UNITYSDK_OFFSET(0x12DDA0B0)
-#define DODIGLBCINH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DDA0E0)
+#define DODIGLBCINH_CTOR_OFFSET UNITYSDK_OFFSET(0x13E90210)
+#define DODIGLBCINH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E90240)
 
-inline static constexpr unsigned int DODIGLBCINH_TypeDefinitionIndex = 59628;
+inline static constexpr unsigned int DODIGLBCINH_TypeDefinitionIndex = 60762;
 
 	class DODIGLBCINH
 	{

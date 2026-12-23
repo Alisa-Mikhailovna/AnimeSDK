@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterEffectMaterialBlock; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLDOCBPPCFG_CTOR_OFFSET UNITYSDK_OFFSET(0x16A31510)
-#define GLDOCBPPCFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A31540)
+#define GLDOCBPPCFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1754D3D0)
+#define GLDOCBPPCFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1754D400)
 
-inline static constexpr unsigned int GLDOCBPPCFG_TypeDefinitionIndex = 59796;
+inline static constexpr unsigned int GLDOCBPPCFG_TypeDefinitionIndex = 60930;
 
 	class GLDOCBPPCFG
 	{

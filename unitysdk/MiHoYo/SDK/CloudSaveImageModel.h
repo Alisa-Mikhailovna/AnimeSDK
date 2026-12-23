@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_CLOUDSAVEIMAGEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDC9730)
+#define MIHOYO_SDK_CLOUDSAVEIMAGEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE5C60)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int CloudSaveImageModel_TypeDefinitionIndex = 8077;
+	inline static constexpr unsigned int CloudSaveImageModel_TypeDefinitionIndex = 8121;
 
 	class CloudSaveImageModel : public ::System::Object
 	{
 	public:
 		::System::String* imageData; // 0x10
 		::System::String* imageName; // 0x18
-		::System::Int32 imageSize; // 0x20
-		::System::Int32 totalPart; // 0x24
-		::System::Int32 callbackIndex; // 0x28
+		::System::Int32 totalPart; // 0x20
+		::System::Int32 callbackIndex; // 0x24
+		::System::Int32 imageSize; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_CLOUDSAVEIMAGEMODEL_CTOR_OFFSET))(this);

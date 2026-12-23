@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/IELMGLNMLFN.h"
-class AIDNGNILOAF;
-class DMGLFMNEJGL;
 class DOKKNLCFGHK;
-class GKBDMGOMCFE;
+namespace RPG::Client { class ITextProcessorContextProvider; }
+namespace RPG::Client { class TextCompileMetadata; }
 namespace RPG::Client { class TextIcons; }
+namespace RPG::Client::Textmap { class TextProcessorManager; }
 namespace System { class IFormatProvider; }
 namespace System { class Object; }
 namespace System { class String; }
@@ -17,254 +17,254 @@ namespace System::Text::RegularExpressions { class Regex; }
 namespace UnityEngine { class TextGenerator; }
 namespace UnityEngine::UI { class Text; }
 
-#define RPG_CLIENT_TEXTMAPSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0xECD3400)
-#define RPG_CLIENT_TEXTMAPSTATIC_COMPILEACTIVITYNAME_OFFSET UNITYSDK_OFFSET(0xECD2D20)
-#define RPG_CLIENT_TEXTMAPSTATIC_COMPILELOCALIZEDTIME_OFFSET UNITYSDK_OFFSET(0xECD3090)
-#define RPG_CLIENT_TEXTMAPSTATIC_COMPILEMOTIONRUBY_OFFSET UNITYSDK_OFFSET(0xECCDAE0)
-#define RPG_CLIENT_TEXTMAPSTATIC_COMPILEREPEATUNIT_OFFSET UNITYSDK_OFFSET(0xECD2A30)
-#define RPG_CLIENT_TEXTMAPSTATIC_COMPILERUBY_OFFSET UNITYSDK_OFFSET(0xECCD2C0)
-#define RPG_CLIENT_TEXTMAPSTATIC_COMPILETEXTICONS_OFFSET UNITYSDK_OFFSET(0xECCFA70)
-#define RPG_CLIENT_TEXTMAPSTATIC_COMPILETEXT_1_OFFSET UNITYSDK_OFFSET(0xECD1F50)
-#define RPG_CLIENT_TEXTMAPSTATIC_GETANDCOMPILETEXT_OFFSET UNITYSDK_OFFSET(0xECD17B0)
-#define RPG_CLIENT_TEXTMAPSTATIC_GETFLOATFORMATSTR_OFFSET UNITYSDK_OFFSET(0xECD1D40)
-#define RPG_CLIENT_TEXTMAPSTATIC_GETNUMBERDECIMALSEPARATOR_OFFSET UNITYSDK_OFFSET(0xECD1DD0)
-#define RPG_CLIENT_TEXTMAPSTATIC_GETPERCENTSYMBOLSTR_OFFSET UNITYSDK_OFFSET(0xECD1BB0)
-#define RPG_CLIENT_TEXTMAPSTATIC_GETRUBYNBSPTEXT_OFFSET UNITYSDK_OFFSET(0xECCE320)
-#define RPG_CLIENT_TEXTMAPSTATIC_GETSIMPLETEXT_OFFSET UNITYSDK_OFFSET(0xECD0D00)
-#define RPG_CLIENT_TEXTMAPSTATIC_GETTEXTWITHCUSTOMSELECTPATTERN_OFFSET UNITYSDK_OFFSET(0xECB8330)
-#define RPG_CLIENT_TEXTMAPSTATIC_GETTEXT_OFFSET UNITYSDK_OFFSET(0xEC9D580)
-#define RPG_CLIENT_TEXTMAPSTATIC_GET_DEFAULTNONEPARAMPROCESSORMANAGER_OFFSET UNITYSDK_OFFSET(0xECD0AC0)
-#define RPG_CLIENT_TEXTMAPSTATIC_GET_DEFAULTPROCESSORMANAGER_OFFSET UNITYSDK_OFFSET(0xECD0850)
-#define RPG_CLIENT_TEXTMAPSTATIC_HASRUBY_OFFSET UNITYSDK_OFFSET(0xECCE250)
-#define RPG_CLIENT_TEXTMAPSTATIC_HASTEXTICON_OFFSET UNITYSDK_OFFSET(0xECD0780)
-#define RPG_CLIENT_TEXTMAPSTATIC_PROCESSMETRICPREFIX_OFFSET UNITYSDK_OFFSET(0xECD2000)
-#define RPG_CLIENT_TEXTMAPSTATIC_REMOVERUBY_OFFSET UNITYSDK_OFFSET(0xECCD7F0)
-#define RPG_CLIENT_TEXTMAPSTATIC_REMOVETEXTICONS_OFFSET UNITYSDK_OFFSET(0xECD0690)
-#define RPG_CLIENT_TEXTMAPSTATIC__CALCULATETEXTWIDTH_OFFSET UNITYSDK_OFFSET(0xECCF3E0)
-#define RPG_CLIENT_TEXTMAPSTATIC__CALCULATEWHITESPACETWIDTH_OFFSET UNITYSDK_OFFSET(0xECCE3B0)
-#define RPG_CLIENT_TEXTMAPSTATIC__COMBINECONTEXT_OFFSET UNITYSDK_OFFSET(0xECD2850)
-#define RPG_CLIENT_TEXTMAPSTATIC__COMPILERUBYPATTERNINTERNAL_OFFSET UNITYSDK_OFFSET(0xECCE600)
-#define RPG_CLIENT_TEXTMAPSTATIC__COMPILERUBYPATTERN_OFFSET UNITYSDK_OFFSET(0xECCD360)
-#define RPG_CLIENT_TEXTMAPSTATIC__COMPILETEXTICONSPATTERN_OFFSET UNITYSDK_OFFSET(0xECCFAF0)
-#define RPG_CLIENT_TEXTMAPSTATIC__COMPILE_OFFSET UNITYSDK_OFFSET(0xECD1A20)
-#define RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTNONEPARAMPROCESSORMANAGER_OFFSET UNITYSDK_OFFSET(0xECD0B60)
-#define RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTPARAMETERPROCESSOR_OFFSET UNITYSDK_OFFSET(0xECD0C80)
-#define RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTPROCESSORMANAGER_OFFSET UNITYSDK_OFFSET(0xECD08F0)
-#define RPG_CLIENT_TEXTMAPSTATIC__DOSELECTPATTERNPROCESS_OFFSET UNITYSDK_OFFSET(0xECCD890)
-#define RPG_CLIENT_TEXTMAPSTATIC__GENERATERUBYRESULT_OFFSET UNITYSDK_OFFSET(0xECCE990)
-#define RPG_CLIENT_TEXTMAPSTATIC__PROCESSCUSTOMSELECTPATTERN_OFFSET UNITYSDK_OFFSET(0xECD29B0)
-#define RPG_CLIENT_TEXTMAPSTATIC__PROCESSCUSTOMSELECTTEXT_OFFSET UNITYSDK_OFFSET(0xECD0F20)
+#define RPG_CLIENT_TEXTMAPSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0xF6CB980)
+#define RPG_CLIENT_TEXTMAPSTATIC_COMPILEACTIVITYNAME_OFFSET UNITYSDK_OFFSET(0xF6CB2A0)
+#define RPG_CLIENT_TEXTMAPSTATIC_COMPILELOCALIZEDTIME_OFFSET UNITYSDK_OFFSET(0xF6CB610)
+#define RPG_CLIENT_TEXTMAPSTATIC_COMPILEMOTIONRUBY_OFFSET UNITYSDK_OFFSET(0xF6C5FD0)
+#define RPG_CLIENT_TEXTMAPSTATIC_COMPILEREPEATUNIT_OFFSET UNITYSDK_OFFSET(0xF6CAFB0)
+#define RPG_CLIENT_TEXTMAPSTATIC_COMPILERUBY_OFFSET UNITYSDK_OFFSET(0xF6C57B0)
+#define RPG_CLIENT_TEXTMAPSTATIC_COMPILETEXTICONS_OFFSET UNITYSDK_OFFSET(0xF6C7EB0)
+#define RPG_CLIENT_TEXTMAPSTATIC_COMPILETEXT_1_OFFSET UNITYSDK_OFFSET(0xF6CA4D0)
+#define RPG_CLIENT_TEXTMAPSTATIC_GETANDCOMPILETEXT_OFFSET UNITYSDK_OFFSET(0xF6C9D30)
+#define RPG_CLIENT_TEXTMAPSTATIC_GETFLOATFORMATSTR_OFFSET UNITYSDK_OFFSET(0xF6CA2C0)
+#define RPG_CLIENT_TEXTMAPSTATIC_GETNUMBERDECIMALSEPARATOR_OFFSET UNITYSDK_OFFSET(0xF6CA350)
+#define RPG_CLIENT_TEXTMAPSTATIC_GETPERCENTSYMBOLSTR_OFFSET UNITYSDK_OFFSET(0xF6CA130)
+#define RPG_CLIENT_TEXTMAPSTATIC_GETRUBYNBSPTEXT_OFFSET UNITYSDK_OFFSET(0xF6C67D0)
+#define RPG_CLIENT_TEXTMAPSTATIC_GETSIMPLETEXT_OFFSET UNITYSDK_OFFSET(0xF6C9120)
+#define RPG_CLIENT_TEXTMAPSTATIC_GETTEXTWITHCUSTOMSELECTPATTERN_OFFSET UNITYSDK_OFFSET(0xF6C9340)
+#define RPG_CLIENT_TEXTMAPSTATIC_GETTEXT_OFFSET UNITYSDK_OFFSET(0xF6C9C50)
+#define RPG_CLIENT_TEXTMAPSTATIC_GET_DEFAULTNONEPARAMPROCESSORMANAGER_OFFSET UNITYSDK_OFFSET(0xF6C8EE0)
+#define RPG_CLIENT_TEXTMAPSTATIC_GET_DEFAULTPROCESSORMANAGER_OFFSET UNITYSDK_OFFSET(0xF6C8C70)
+#define RPG_CLIENT_TEXTMAPSTATIC_HASRUBY_OFFSET UNITYSDK_OFFSET(0xF6C6700)
+#define RPG_CLIENT_TEXTMAPSTATIC_HASTEXTICON_OFFSET UNITYSDK_OFFSET(0xF6C8B90)
+#define RPG_CLIENT_TEXTMAPSTATIC_PROCESSMETRICPREFIX_OFFSET UNITYSDK_OFFSET(0xF6CA580)
+#define RPG_CLIENT_TEXTMAPSTATIC_REMOVERUBY_OFFSET UNITYSDK_OFFSET(0xF6C5CE0)
+#define RPG_CLIENT_TEXTMAPSTATIC_REMOVETEXTICONS_OFFSET UNITYSDK_OFFSET(0xF6C8AD0)
+#define RPG_CLIENT_TEXTMAPSTATIC__CALCULATETEXTWIDTH_OFFSET UNITYSDK_OFFSET(0xF6C7820)
+#define RPG_CLIENT_TEXTMAPSTATIC__CALCULATEWHITESPACETWIDTH_OFFSET UNITYSDK_OFFSET(0xF6C6860)
+#define RPG_CLIENT_TEXTMAPSTATIC__COMBINECONTEXT_OFFSET UNITYSDK_OFFSET(0xF6CADD0)
+#define RPG_CLIENT_TEXTMAPSTATIC__COMPILERUBYPATTERNINTERNAL_OFFSET UNITYSDK_OFFSET(0xF6C6AB0)
+#define RPG_CLIENT_TEXTMAPSTATIC__COMPILERUBYPATTERN_OFFSET UNITYSDK_OFFSET(0xF6C5850)
+#define RPG_CLIENT_TEXTMAPSTATIC__COMPILETEXTICONSPATTERN_OFFSET UNITYSDK_OFFSET(0xF6C7F30)
+#define RPG_CLIENT_TEXTMAPSTATIC__COMPILE_OFFSET UNITYSDK_OFFSET(0xF6C9FA0)
+#define RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTNONEPARAMPROCESSORMANAGER_OFFSET UNITYSDK_OFFSET(0xF6C8F80)
+#define RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTPARAMETERPROCESSOR_OFFSET UNITYSDK_OFFSET(0xF6C90A0)
+#define RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTPROCESSORMANAGER_OFFSET UNITYSDK_OFFSET(0xF6C8D10)
+#define RPG_CLIENT_TEXTMAPSTATIC__DOSELECTPATTERNPROCESS_OFFSET UNITYSDK_OFFSET(0xF6C5D80)
+#define RPG_CLIENT_TEXTMAPSTATIC__GENERATERUBYRESULT_OFFSET UNITYSDK_OFFSET(0xF6C6E10)
+#define RPG_CLIENT_TEXTMAPSTATIC__PROCESSCUSTOMSELECTPATTERN_OFFSET UNITYSDK_OFFSET(0xF6CAF30)
+#define RPG_CLIENT_TEXTMAPSTATIC__PROCESSCUSTOMSELECTTEXT_OFFSET UNITYSDK_OFFSET(0xF6C9400)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TextmapStatic_TypeDefinitionIndex = 75056;
+	inline static constexpr unsigned int TextmapStatic_TypeDefinitionIndex = 76283;
 
 	class TextmapStatic : public ::System::Object
 	{
 	public:
-		static ::System::IFormatProvider** StaticGet_cultureProvider()
+		static ::System::String** StaticGet__RegexRubyPatten()
 		{
-			return (::System::IFormatProvider**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25E90);
-		}
-
-		static ::System::String** StaticGet__PattenTopStrBegin()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25E98);
-		}
-
-		static ::System::String** StaticGet_NickName()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EA0);
-		}
-
-		static ::System::String** StaticGet__PatternRubyEnd()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EA8);
-		}
-
-		static ::System::String** StaticGet__PattenRubyBegin()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EB0);
-		}
-
-		static ::System::Text::RegularExpressions::Regex** StaticGet__RegexRuby()
-		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EB8);
-		}
-
-		static ::System::String** StaticGet__PattenBtmStrEnd()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EC0);
-		}
-
-		static ::GKBDMGOMCFE** StaticGet__DefaultProcessorManager()
-		{
-			return (::GKBDMGOMCFE**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EC8);
-		}
-
-		static ::GKBDMGOMCFE** StaticGet__DefaultNoneParamProcessorManager()
-		{
-			return (::GKBDMGOMCFE**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25ED0);
-		}
-
-		static ::System::String** StaticGet__RegexSpritesPattern()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25ED8);
-		}
-
-		static ::System::Text::RegularExpressions::Regex** StaticGet_TEXT_ALL_CUSTOM_START()
-		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EE0);
-		}
-
-		static ::System::String** StaticGet__RegexPatten()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EE8);
-		}
-
-		static ::System::String** StaticGet__PatternRubyBegin()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EF0);
-		}
-
-		static ::System::String** StaticGet__PatternRubyEndAp()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25EF8);
-		}
-
-		static ::System::String** StaticGet__PattenRubyEnd()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F00);
-		}
-
-		static ::System::Text::RegularExpressions::Regex** StaticGet__RegexMotion()
-		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F08);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A060);
 		}
 
 		static ::System::String** StaticGet_BirthDate()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F10);
-		}
-
-		static ::System::String** StaticGet__PatternApRubyEnd()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F18);
-		}
-
-		static ::System::String** StaticGet__RegexRubyPatten()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F20);
-		}
-
-		static ::System::String** StaticGet__AnnoEnd()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F28);
-		}
-
-		static ::System::String** StaticGet_UNBREAK_RUNTIME_TAG_END()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F30);
-		}
-
-		static ::System::Text::RegularExpressions::Regex** StaticGet_TEXT_CUSTOM_START()
-		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F38);
-		}
-
-		static ::System::Text::RegularExpressions::Regex** StaticGet__RegexSprites()
-		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F40);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A068);
 		}
 
 		static ::System::String** StaticGet_UNBREAK_RUNTIME_TAG_BEGIN()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x25F48);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A070);
 		}
 
-		static ::RPG::Client::TextID* StaticGet_params2ID()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_TEXT_CUSTOM_START()
 		{
-			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x7990);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A078);
 		}
 
-		static ::RPG::Client::TextID* StaticGet_params3ID()
+		static ::System::IFormatProvider** StaticGet_cultureProvider()
 		{
-			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79A0);
+			return (::System::IFormatProvider**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A080);
 		}
 
-		static ::UnityEngine::Vector2* StaticGet__SettingSize()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_TEXT_ALL_CUSTOM_START()
 		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79B0);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A088);
 		}
 
-		static ::System::Int32* StaticGet__Length_PattenTopStrBegin()
+		static ::System::String** StaticGet__RegexPatten()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79B8);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A090);
 		}
 
-		static ::System::Single* StaticGet__WhiteSpaceWidth()
+		static ::System::String** StaticGet__RegexSpritesPattern()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79BC);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A098);
 		}
 
-		static ::System::Boolean* StaticGet__HoldSpaceForLongTopStr()
+		static ::System::String** StaticGet__PattenRubyBegin()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79C0);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0A0);
 		}
 
-		static ::System::Single* StaticGet__TopStrFontSizeRatio()
+		static ::System::String** StaticGet__PatternRubyEndAp()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79C4);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0A8);
 		}
 
-		static ::System::Int32* StaticGet__RubyFloatRoundDigits()
+		static ::RPG::Client::Textmap::TextProcessorManager** StaticGet__DefaultProcessorManager()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79C8);
+			return (::RPG::Client::Textmap::TextProcessorManager**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0B0);
 		}
 
-		static ::RPG::Client::TextID* StaticGet_params1ID()
+		static ::System::String** StaticGet__PatternRubyBegin()
 		{
-			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79D0);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0B8);
 		}
 
-		static ::System::Int32* StaticGet__Length_PattenRubyBegin()
+		static ::System::String** StaticGet_NickName()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79E0);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0C0);
+		}
+
+		static ::System::String** StaticGet_UNBREAK_RUNTIME_TAG_END()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0C8);
+		}
+
+		static ::System::Text::RegularExpressions::Regex** StaticGet__RegexMotion()
+		{
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0D0);
+		}
+
+		static ::System::String** StaticGet__PattenTopStrBegin()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0D8);
+		}
+
+		static ::System::String** StaticGet__PatternApRubyEnd()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0E0);
+		}
+
+		static ::System::Text::RegularExpressions::Regex** StaticGet__RegexRuby()
+		{
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0E8);
+		}
+
+		static ::System::Text::RegularExpressions::Regex** StaticGet__RegexSprites()
+		{
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0F0);
+		}
+
+		static ::System::String** StaticGet__PattenRubyEnd()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A0F8);
+		}
+
+		static ::System::String** StaticGet__AnnoEnd()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A100);
+		}
+
+		static ::System::String** StaticGet__PatternRubyEnd()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A108);
+		}
+
+		static ::RPG::Client::Textmap::TextProcessorManager** StaticGet__DefaultNoneParamProcessorManager()
+		{
+			return (::RPG::Client::Textmap::TextProcessorManager**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A110);
+		}
+
+		static ::System::String** StaticGet__PattenBtmStrEnd()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x2A118);
 		}
 
 		static ::System::Int32* StaticGet__Length_AnnoEnd()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79E4);
-		}
-
-		static ::System::Int32* StaticGet__Length_PattenBtmStrEnd()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79E8);
-		}
-
-		static ::System::Boolean* StaticGet__CalculateWidthWithResetScaleFactor()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79EC);
-		}
-
-		static ::System::Boolean* StaticGet__AddAddtionalTag()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79ED);
-		}
-
-		static ::System::Boolean* StaticGet_IsFemale()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79EE);
-		}
-
-		static ::System::Boolean* StaticGet_SimpleMode()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79EF);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B30);
 		}
 
 		static ::System::Int32* StaticGet__BottomStrFontSize()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x79F0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B34);
+		}
+
+		static ::UnityEngine::Vector2* StaticGet__SettingSize()
+		{
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B38);
+		}
+
+		static ::System::Boolean* StaticGet_IsFemale()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B40);
+		}
+
+		static ::System::Boolean* StaticGet__AddAddtionalTag()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B41);
+		}
+
+		static ::System::Boolean* StaticGet__CalculateWidthWithResetScaleFactor()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B42);
+		}
+
+		static ::System::Int32* StaticGet__Length_PattenRubyBegin()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B44);
+		}
+
+		static ::RPG::Client::TextID* StaticGet_params1ID()
+		{
+			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B48);
+		}
+
+		static ::System::Int32* StaticGet__Length_PattenTopStrBegin()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B58);
+		}
+
+		static ::System::Int32* StaticGet__RubyFloatRoundDigits()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B5C);
+		}
+
+		static ::RPG::Client::TextID* StaticGet_params2ID()
+		{
+			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B60);
+		}
+
+		static ::System::Single* StaticGet__WhiteSpaceWidth()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B70);
+		}
+
+		static ::System::Boolean* StaticGet_SimpleMode()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B74);
+		}
+
+		static ::System::Boolean* StaticGet__HoldSpaceForLongTopStr()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B75);
+		}
+
+		static ::System::Int32* StaticGet__Length_PattenBtmStrEnd()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B78);
+		}
+
+		static ::System::Single* StaticGet__TopStrFontSizeRatio()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B7C);
+		}
+
+		static ::RPG::Client::TextID* StaticGet_params3ID()
+		{
+			return (::RPG::Client::TextID*)UnitySDK::FromName("RPG.Client", "TextmapStatic")->GetStaticField(0x8B80);
 		}
 
 		// static const ::System::String* CUSTOM_START_FORMAT; // 0x0
@@ -350,24 +350,24 @@ namespace RPG::Client
 			return ((::System::String*(*)(::System::String*, ::RPG::Client::TextIcons*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__COMPILETEXTICONSPATTERN_OFFSET))(a1, a2);
 		}
 
-		static ::GKBDMGOMCFE* get_DefaultProcessorManager()
+		static ::RPG::Client::Textmap::TextProcessorManager* get_DefaultProcessorManager()
 		{
-			return ((::GKBDMGOMCFE*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GET_DEFAULTPROCESSORMANAGER_OFFSET))();
+			return ((::RPG::Client::Textmap::TextProcessorManager*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GET_DEFAULTPROCESSORMANAGER_OFFSET))();
 		}
 
-		static ::GKBDMGOMCFE* get_DefaultNoneParamProcessorManager()
+		static ::RPG::Client::Textmap::TextProcessorManager* get_DefaultNoneParamProcessorManager()
 		{
-			return ((::GKBDMGOMCFE*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GET_DEFAULTNONEPARAMPROCESSORMANAGER_OFFSET))();
+			return ((::RPG::Client::Textmap::TextProcessorManager*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GET_DEFAULTNONEPARAMPROCESSORMANAGER_OFFSET))();
 		}
 
-		static ::GKBDMGOMCFE* _CreateDefaultProcessorManager()
+		static ::RPG::Client::Textmap::TextProcessorManager* _CreateDefaultProcessorManager()
 		{
-			return ((::GKBDMGOMCFE*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTPROCESSORMANAGER_OFFSET))();
+			return ((::RPG::Client::Textmap::TextProcessorManager*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTPROCESSORMANAGER_OFFSET))();
 		}
 
-		static ::GKBDMGOMCFE* _CreateDefaultNoneParamProcessorManager()
+		static ::RPG::Client::Textmap::TextProcessorManager* _CreateDefaultNoneParamProcessorManager()
 		{
-			return ((::GKBDMGOMCFE*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTNONEPARAMPROCESSORMANAGER_OFFSET))();
+			return ((::RPG::Client::Textmap::TextProcessorManager*(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__CREATEDEFAULTNONEPARAMPROCESSORMANAGER_OFFSET))();
 		}
 
 		static ::DOKKNLCFGHK* _CreateDefaultParameterProcessor()
@@ -380,9 +380,9 @@ namespace RPG::Client
 			return ((::System::String*(*)(::RPG::Client::TextID, ::Il2CppArray<::System::Object*>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GETSIMPLETEXT_OFFSET))(a1, a2);
 		}
 
-		static ::System::String* GetTextWithCustomSelectPattern(::RPG::Client::TextID a1, ::System::Collections::Generic::List_1<::System::Boolean>* a2, ::AIDNGNILOAF* a3, ::Il2CppArray<::System::Object*>* a4)
+		static ::System::String* GetTextWithCustomSelectPattern(::RPG::Client::TextID a1, ::System::Collections::Generic::List_1<::System::Boolean>* a2, ::RPG::Client::TextCompileMetadata* a3, ::Il2CppArray<::System::Object*>* a4)
 		{
-			return ((::System::String*(*)(::RPG::Client::TextID, ::System::Collections::Generic::List_1<::System::Boolean>*, ::AIDNGNILOAF*, ::Il2CppArray<::System::Object*>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GETTEXTWITHCUSTOMSELECTPATTERN_OFFSET))(a1, a2, a3, a4);
+			return ((::System::String*(*)(::RPG::Client::TextID, ::System::Collections::Generic::List_1<::System::Boolean>*, ::RPG::Client::TextCompileMetadata*, ::Il2CppArray<::System::Object*>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GETTEXTWITHCUSTOMSELECTPATTERN_OFFSET))(a1, a2, a3, a4);
 		}
 
 		static ::System::String* GetText(::RPG::Client::TextID a1, ::Il2CppArray<::System::Object*>* a2)
@@ -390,9 +390,9 @@ namespace RPG::Client
 			return ((::System::String*(*)(::RPG::Client::TextID, ::Il2CppArray<::System::Object*>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GETTEXT_OFFSET))(a1, a2);
 		}
 
-		static ::System::String* GetAndCompileText(::RPG::Client::TextID a1, ::AIDNGNILOAF* a2, ::GKBDMGOMCFE* a3, ::DMGLFMNEJGL* a4)
+		static ::System::String* GetAndCompileText(::RPG::Client::TextID a1, ::RPG::Client::TextCompileMetadata* a2, ::RPG::Client::Textmap::TextProcessorManager* a3, ::RPG::Client::ITextProcessorContextProvider* a4)
 		{
-			return ((::System::String*(*)(::RPG::Client::TextID, ::AIDNGNILOAF*, ::GKBDMGOMCFE*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GETANDCOMPILETEXT_OFFSET))(a1, a2, a3, a4);
+			return ((::System::String*(*)(::RPG::Client::TextID, ::RPG::Client::TextCompileMetadata*, ::RPG::Client::Textmap::TextProcessorManager*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_GETANDCOMPILETEXT_OFFSET))(a1, a2, a3, a4);
 		}
 
 		static ::System::String* GetPercentSymbolStr()
@@ -420,14 +420,14 @@ namespace RPG::Client
 			return ((::System::String*(*)(::System::Single, ::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC_PROCESSMETRICPREFIX_OFFSET))(a1, a2);
 		}
 
-		static ::DMGLFMNEJGL* _CombineContext(::DMGLFMNEJGL* a1, ::DMGLFMNEJGL* a2)
+		static ::RPG::Client::ITextProcessorContextProvider* _CombineContext(::RPG::Client::ITextProcessorContextProvider* a1, ::RPG::Client::ITextProcessorContextProvider* a2)
 		{
-			return ((::DMGLFMNEJGL*(*)(::DMGLFMNEJGL*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__COMBINECONTEXT_OFFSET))(a1, a2);
+			return ((::RPG::Client::ITextProcessorContextProvider*(*)(::RPG::Client::ITextProcessorContextProvider*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__COMBINECONTEXT_OFFSET))(a1, a2);
 		}
 
-		static ::System::String* _Compile(::System::String* a1, ::IELMGLNMLFN a2, ::System::Boolean a3, ::DMGLFMNEJGL* a4, ::AIDNGNILOAF* a5, ::GKBDMGOMCFE* a6)
+		static ::System::String* _Compile(::System::String* a1, ::IELMGLNMLFN a2, ::System::Boolean a3, ::RPG::Client::ITextProcessorContextProvider* a4, ::RPG::Client::TextCompileMetadata* a5, ::RPG::Client::Textmap::TextProcessorManager* a6)
 		{
-			return ((::System::String*(*)(::System::String*, ::IELMGLNMLFN, ::System::Boolean, ::DMGLFMNEJGL*, ::AIDNGNILOAF*, ::GKBDMGOMCFE*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__COMPILE_OFFSET))(a1, a2, a3, a4, a5, a6);
+			return ((::System::String*(*)(::System::String*, ::IELMGLNMLFN, ::System::Boolean, ::RPG::Client::ITextProcessorContextProvider*, ::RPG::Client::TextCompileMetadata*, ::RPG::Client::Textmap::TextProcessorManager*))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEXTMAPSTATIC__COMPILE_OFFSET))(a1, a2, a3, a4, a5, a6);
 		}
 
 		static ::System::String* _ProcessCustomSelectText(::System::String* a1, ::System::Collections::Generic::List_1<::System::Boolean>* a2)

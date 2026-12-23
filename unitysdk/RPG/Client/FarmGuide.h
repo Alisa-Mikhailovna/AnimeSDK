@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class ItemConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_FARMGUIDE_CTOR_OFFSET UNITYSDK_OFFSET(0xD83C0B0)
+#define RPG_CLIENT_FARMGUIDE_CTOR_OFFSET UNITYSDK_OFFSET(0xE1D3E80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FarmGuide_TypeDefinitionIndex = 67523;
+	inline static constexpr unsigned int FarmGuide_TypeDefinitionIndex = 68715;
 
 	class FarmGuide : public ::System::Object
 	{

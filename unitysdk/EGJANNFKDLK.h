@@ -12,29 +12,29 @@ namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UI { class Text; }
 
-#define EGJANNFKDLK_BACEDNGHBFM_OFFSET UNITYSDK_OFFSET(0x152F1AC0)
-#define EGJANNFKDLK_CTOR_OFFSET UNITYSDK_OFFSET(0x152F1B10)
-#define EGJANNFKDLK_DAFOLEHPNND_OFFSET UNITYSDK_OFFSET(0x152F1610)
-#define EGJANNFKDLK_DDNGCAOBKNG_OFFSET UNITYSDK_OFFSET(0x152F1840)
-#define EGJANNFKDLK_HFJCENHHBGI_OFFSET UNITYSDK_OFFSET(0x152F16F0)
-#define EGJANNFKDLK_IMPHCKIMGAF_OFFSET UNITYSDK_OFFSET(0x152F1A20)
-#define EGJANNFKDLK_LCMCHGFKGNG_OFFSET UNITYSDK_OFFSET(0x152F1A70)
-#define EGJANNFKDLK_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x152F1560)
-#define EGJANNFKDLK__ONBIND_OFFSET UNITYSDK_OFFSET(0x152F1390)
+#define EGJANNFKDLK_BACEDNGHBFM_OFFSET UNITYSDK_OFFSET(0x16BE9370)
+#define EGJANNFKDLK_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE93C0)
+#define EGJANNFKDLK_DAFOLEHPNND_OFFSET UNITYSDK_OFFSET(0x16BE8EC0)
+#define EGJANNFKDLK_DDNGCAOBKNG_OFFSET UNITYSDK_OFFSET(0x16BE90F0)
+#define EGJANNFKDLK_HFJCENHHBGI_OFFSET UNITYSDK_OFFSET(0x16BE8FA0)
+#define EGJANNFKDLK_IMPHCKIMGAF_OFFSET UNITYSDK_OFFSET(0x16BE92D0)
+#define EGJANNFKDLK_LCMCHGFKGNG_OFFSET UNITYSDK_OFFSET(0x16BE9320)
+#define EGJANNFKDLK_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x16BE8E10)
+#define EGJANNFKDLK__ONBIND_OFFSET UNITYSDK_OFFSET(0x16BE8C40)
 
-inline static constexpr unsigned int EGJANNFKDLK_TypeDefinitionIndex = 73179;
+inline static constexpr unsigned int EGJANNFKDLK_TypeDefinitionIndex = 74390;
 
 	class EGJANNFKDLK : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::NodeListViewPanel_1<::DLLDHFAAHEP*>* JEGGMMIBIBN; // 0x60
 		::CGDPAMEHOKC* IJPIJOCCDOK; // 0x68
-		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* ADEOCFAAFDP; // 0x70
-		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* CAKCILOCMAC; // 0x78
-		::UnityEngine::UI::Text* PHOBDPAPHND; // 0x80
-		::UnityEngine::UI::Text* CAIFPFGECIN; // 0x88
-		::RPG::Client::BeneficialBuffViewData* DHHFNKNNACJ; // 0x90
-		::RPG::Client::NodeListViewPanel_1<::DLLDHFAAHEP*>* GIKDAFOHBJM; // 0x98
+		::UnityEngine::UI::Text* CAIFPFGECIN; // 0x70
+		::RPG::Client::NodeListViewPanel_1<::DLLDHFAAHEP*>* GIKDAFOHBJM; // 0x78
+		::RPG::Client::NodeListViewPanel_1<::DLLDHFAAHEP*>* JEGGMMIBIBN; // 0x80
+		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* CAKCILOCMAC; // 0x88
+		::UnityEngine::UI::Text* PHOBDPAPHND; // 0x90
+		::RPG::Client::BeneficialBuffViewData* DHHFNKNNACJ; // 0x98
+		::System::Collections::Generic::List_1<::RPG::GameCore::TurnBasedModifierInstance*>* ADEOCFAAFDP; // 0xA0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EGJANNFKDLK_CTOR_OFFSET))(this);

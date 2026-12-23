@@ -12,13 +12,13 @@ namespace RPG::GameCore { class LoseHPByRatio; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LOSEHPBYRATIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA3A020)
-#define RPG_GAMECORE_LOSEHPBYRATIO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA3A0D0)
-#define RPG_GAMECORE_LOSEHPBYRATIO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA39F50)
+#define RPG_GAMECORE_LOSEHPBYRATIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E44B0)
+#define RPG_GAMECORE_LOSEHPBYRATIO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8E4560)
+#define RPG_GAMECORE_LOSEHPBYRATIO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E43E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LoseHPByRatio_TypeDefinitionIndex = 23119;
+	inline static constexpr unsigned int LoseHPByRatio_TypeDefinitionIndex = 23767;
 
 	class LoseHPByRatio : public ::RPG::GameCore::TaskConfig
 	{

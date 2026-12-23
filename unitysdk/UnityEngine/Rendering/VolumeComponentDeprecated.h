@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_RENDERING_VOLUMECOMPONENTDEPRECATED_CTOR_OFFSET UNITYSDK_OFFSET(0x20590820)
+#define UNITYENGINE_RENDERING_VOLUMECOMPONENTDEPRECATED_CTOR_OFFSET UNITYSDK_OFFSET(0x21487C90)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int VolumeComponentDeprecated_TypeDefinitionIndex = 36544;
+	inline static constexpr unsigned int VolumeComponentDeprecated_TypeDefinitionIndex = 37302;
 
 	class VolumeComponentDeprecated : public ::System::Attribute
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Launch_TypeDefinitionIndex = 47200;
+	inline static constexpr unsigned int MHYSDKC_Launch_TypeDefinitionIndex = 48029;
 
 	class MHYSDKC_Launch : public ::System::Object
 	{

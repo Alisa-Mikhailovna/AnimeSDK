@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SingleBlockModifierConstKeys; }
 
-#define RPG_GAMECORE_SINGLEBLOCKMODIFIERCONSTKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFD090)
-#define RPG_GAMECORE_SINGLEBLOCKMODIFIERCONSTKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECFCE90)
+#define RPG_GAMECORE_SINGLEBLOCKMODIFIERCONSTKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC44A70)
+#define RPG_GAMECORE_SINGLEBLOCKMODIFIERCONSTKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC44870)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SingleBlockModifierConstKeys_TypeDefinitionIndex = 17272;
+	inline static constexpr unsigned int SingleBlockModifierConstKeys_TypeDefinitionIndex = 17889;
 
 	class SingleBlockModifierConstKeys : public ::RPG::GameCore::JsonConfig
 	{

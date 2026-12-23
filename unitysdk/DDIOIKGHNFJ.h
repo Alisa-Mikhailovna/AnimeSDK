@@ -3,16 +3,16 @@
 #include "unitysdk/DIELGJIPJDM.h"
 namespace RPG::Client { class UIProceduralShape; }
 
-#define DDIOIKGHNFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xEE26090)
-#define DDIOIKGHNFJ_PFJDLLGFCOD_OFFSET UNITYSDK_OFFSET(0xEE25FD0)
-#define DDIOIKGHNFJ__ONBIND_OFFSET UNITYSDK_OFFSET(0xEE25EF0)
+#define DDIOIKGHNFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xFB6BA30)
+#define DDIOIKGHNFJ_PFJDLLGFCOD_OFFSET UNITYSDK_OFFSET(0xFB6B970)
+#define DDIOIKGHNFJ__ONBIND_OFFSET UNITYSDK_OFFSET(0xFB6B890)
 
-inline static constexpr unsigned int DDIOIKGHNFJ_TypeDefinitionIndex = 73757;
+inline static constexpr unsigned int DDIOIKGHNFJ_TypeDefinitionIndex = 74968;
 
 	class DDIOIKGHNFJ : public ::DIELGJIPJDM
 	{
 	public:
-		::RPG::Client::UIProceduralShape* HJDDADAGCGH; // 0x150
+		::RPG::Client::UIProceduralShape* HJDDADAGCGH; // 0x158
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

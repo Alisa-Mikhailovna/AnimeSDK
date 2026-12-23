@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MHGLPLLMNBF_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E9650)
-#define MHGLPLLMNBF_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC1E9540)
+#define MHGLPLLMNBF_CTOR_OFFSET UNITYSDK_OFFSET(0xC971C20)
+#define MHGLPLLMNBF_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC971B10)
 
-inline static constexpr unsigned int MHGLPLLMNBF_TypeDefinitionIndex = 63863;
+inline static constexpr unsigned int MHGLPLLMNBF_TypeDefinitionIndex = 65040;
 
 	class MHGLPLLMNBF : public ::System::Object
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/AHLEKJMMLBA.h"
 namespace RPG::GameCore { class IAvatarPromotionCommonRowWrap; }
 
-#define LKEFMDGOHKL_KMAKLLEGBHI_OFFSET UNITYSDK_OFFSET(0xBFCBBC0)
+#define LKEFMDGOHKL_KMAKLLEGBHI_OFFSET UNITYSDK_OFFSET(0xC72F250)
 
-inline static constexpr unsigned int LKEFMDGOHKL_TypeDefinitionIndex = 64077;
+inline static constexpr unsigned int LKEFMDGOHKL_TypeDefinitionIndex = 65255;
 
 	class LKEFMDGOHKL : public ::System::Object
 	{

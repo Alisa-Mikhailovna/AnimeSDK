@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 namespace Cinemachine { class CinemachineVirtualCameraBase; }
 
-#define CINEMACHINE_TIMELINE_CINEMACHINESHOTPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x174F3C30)
-#define CINEMACHINE_TIMELINE_CINEMACHINESHOTPLAYABLE_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x174F3890)
+#define CINEMACHINE_TIMELINE_CINEMACHINESHOTPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x17DEDC50)
+#define CINEMACHINE_TIMELINE_CINEMACHINESHOTPLAYABLE_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x17DED8B0)
 
 namespace Cinemachine::Timeline
 {
-	inline static constexpr unsigned int CinemachineShotPlayable_TypeDefinitionIndex = 40811;
+	inline static constexpr unsigned int CinemachineShotPlayable_TypeDefinitionIndex = 41470;
 
 	class CinemachineShotPlayable : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleTargetStatus_TypeDefinitionIndex = 74061;
+	inline static constexpr unsigned int BattleTargetStatus_TypeDefinitionIndex = 75272;
 
 	enum class BattleTargetStatus : ::System::Int32
 	{

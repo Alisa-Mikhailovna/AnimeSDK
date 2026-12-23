@@ -5,16 +5,16 @@ class GGCJNDECBLC;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IJMLKBLCLGH_CTOR_OFFSET UNITYSDK_OFFSET(0x17441960)
+#define IJMLKBLCLGH_CTOR_OFFSET UNITYSDK_OFFSET(0xBE0E320)
 
-inline static constexpr unsigned int IJMLKBLCLGH_TypeDefinitionIndex = 49991;
+inline static constexpr unsigned int IJMLKBLCLGH_TypeDefinitionIndex = 50853;
 
 	class IJMLKBLCLGH : public ::System::Object
 	{
 	public:
-		::System::String* Name; // 0x10
-		::Il2CppArray<::System::String*>* ConnectedEndpoints; // 0x18
-		::System::Collections::Generic::List_1<::GGCJNDECBLC*>* Nodes; // 0x20
+		::System::Collections::Generic::List_1<::GGCJNDECBLC*>* Nodes; // 0x10
+		::System::String* Name; // 0x18
+		::Il2CppArray<::System::String*>* ConnectedEndpoints; // 0x20
 		::System::String* Id; // 0x28
 		::System::String* Description; // 0x30
 		::System::Single Width; // 0x38

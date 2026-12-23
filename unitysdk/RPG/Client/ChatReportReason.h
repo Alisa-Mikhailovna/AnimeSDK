@@ -5,20 +5,21 @@
 namespace RPG::GameCore { class PamChatFeedbackConfigRow; }
 namespace RPG::GameCore { class ReportTypeConfigRow; }
 
-#define RPG_CLIENT_CHATREPORTREASON_CTOR_1_OFFSET UNITYSDK_OFFSET(0xD399930)
-#define RPG_CLIENT_CHATREPORTREASON_CTOR_OFFSET UNITYSDK_OFFSET(0xD3944E0)
-#define RPG_CLIENT_CHATREPORTREASON_GET_ID_OFFSET UNITYSDK_OFFSET(0xD399960)
-#define RPG_CLIENT_CHATREPORTREASON_GET_NAME_OFFSET UNITYSDK_OFFSET(0xD399970)
+#define RPG_CLIENT_CHATREPORTREASON_CTOR_1_OFFSET UNITYSDK_OFFSET(0xDC859C0)
+#define RPG_CLIENT_CHATREPORTREASON_CTOR_OFFSET UNITYSDK_OFFSET(0xDC805D0)
+#define RPG_CLIENT_CHATREPORTREASON_GET_ID_OFFSET UNITYSDK_OFFSET(0xDC859F0)
+#define RPG_CLIENT_CHATREPORTREASON_GET_NAME_OFFSET UNITYSDK_OFFSET(0xDC85A00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChatReportReason_TypeDefinitionIndex = 64663;
+	inline static constexpr unsigned int ChatReportReason_TypeDefinitionIndex = 65847;
 
 	class ChatReportReason : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID _Name_k__BackingField; // 0x10
-		::System::UInt32 _ID_k__BackingField; // 0x20
+		::System::UInt32 _ID_k__BackingField; // 0x10
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID _Name_k__BackingField; // 0x18
 		::System::Void _ctor(::RPG::GameCore::ReportTypeConfigRow* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ReportTypeConfigRow*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHATREPORTREASON_CTOR_OFFSET))(this, a1);

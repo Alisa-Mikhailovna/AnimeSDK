@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ChimeraLockReason_TypeDefinitionIndex = 42967;
+	inline static constexpr unsigned int ChimeraLockReason_TypeDefinitionIndex = 43613;
 
 	enum class ChimeraLockReason : ::System::Int32
 	{

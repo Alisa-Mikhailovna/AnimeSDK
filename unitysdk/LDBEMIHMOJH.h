@@ -3,10 +3,10 @@
 class HKOACDGAJNO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LDBEMIHMOJH_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB0830)
-#define LDBEMIHMOJH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEB0860)
+#define LDBEMIHMOJH_CTOR_OFFSET UNITYSDK_OFFSET(0xC5FC4A0)
+#define LDBEMIHMOJH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5FC4D0)
 
-inline static constexpr unsigned int LDBEMIHMOJH_TypeDefinitionIndex = 56583;
+inline static constexpr unsigned int LDBEMIHMOJH_TypeDefinitionIndex = 57712;
 
 	class LDBEMIHMOJH
 	{

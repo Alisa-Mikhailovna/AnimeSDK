@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeRewardGotoStatus_TypeDefinitionIndex = 63089;
+	inline static constexpr unsigned int LightConeRewardGotoStatus_TypeDefinitionIndex = 64267;
 
 	enum class LightConeRewardGotoStatus : ::System::Int32
 	{

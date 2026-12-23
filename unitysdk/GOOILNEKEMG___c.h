@@ -4,18 +4,18 @@
 class GOOILNEKEMG;
 namespace System { class Object; }
 
-#define GOOILNEKEMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F807100)
-#define GOOILNEKEMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F807140)
-#define GOOILNEKEMG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F807150)
+#define GOOILNEKEMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206D7CD0)
+#define GOOILNEKEMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206D7D10)
+#define GOOILNEKEMG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206D7D20)
 
-inline static constexpr unsigned int GOOILNEKEMG___c_TypeDefinitionIndex = 34654;
+inline static constexpr unsigned int GOOILNEKEMG___c_TypeDefinitionIndex = 35412;
 
 	class GOOILNEKEMG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D4E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8A00);
 		}
 
 		static ::System::Void _cctor()

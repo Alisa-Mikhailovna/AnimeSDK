@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GBGOIAJBMBE_TypeDefinitionIndex = 25862;
+inline static constexpr unsigned int GBGOIAJBMBE_TypeDefinitionIndex = 26520;
 
 	enum class GBGOIAJBMBE : ::System::Int32
 	{

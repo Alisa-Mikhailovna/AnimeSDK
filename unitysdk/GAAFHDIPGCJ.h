@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByInMotionState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GAAFHDIPGCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16867870)
-#define GAAFHDIPGCJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x168678A0)
+#define GAAFHDIPGCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17366980)
+#define GAAFHDIPGCJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x173669B0)
 
-inline static constexpr unsigned int GAAFHDIPGCJ_TypeDefinitionIndex = 55626;
+inline static constexpr unsigned int GAAFHDIPGCJ_TypeDefinitionIndex = 56755;
 
 	class GAAFHDIPGCJ
 	{

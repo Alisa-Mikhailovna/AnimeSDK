@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_ThreadedTaskLoadGeo_HEU_LoadCallbackType_TypeDefinitionIndex = 41593;
+	inline static constexpr unsigned int HEU_ThreadedTaskLoadGeo_HEU_LoadCallbackType_TypeDefinitionIndex = 42251;
 
 	enum class HEU_ThreadedTaskLoadGeo_HEU_LoadCallbackType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 class DFDELJOIGBJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBJOONOGJKC_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F5ED0)
-#define PBJOONOGJKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8F5F00)
+#define PBJOONOGJKC_CTOR_OFFSET UNITYSDK_OFFSET(0xD104EB0)
+#define PBJOONOGJKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD104EE0)
 
-inline static constexpr unsigned int PBJOONOGJKC_TypeDefinitionIndex = 56170;
+inline static constexpr unsigned int PBJOONOGJKC_TypeDefinitionIndex = 57299;
 
 	class PBJOONOGJKC
 	{

@@ -4,8 +4,8 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_OBJECTMAPINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4A1D90)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_OBJECTMAPINFO_ISCOMPATIBLE_OFFSET UNITYSDK_OFFSET(0x1D4A1DB0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_OBJECTMAPINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2E12E0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_OBJECTMAPINFO_ISCOMPATIBLE_OFFSET UNITYSDK_OFFSET(0x1E2E1300)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -14,8 +14,8 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class ObjectMapInfo : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* memberNames; // 0x10
-		::Il2CppArray<::System::Type*>* memberTypes; // 0x18
+		::Il2CppArray<::System::Type*>* memberTypes; // 0x10
+		::Il2CppArray<::System::String*>* memberNames; // 0x18
 		::System::Int32 numMembers; // 0x20
 		::System::Int32 objectId; // 0x24
 		::System::Void _ctor(::System::Int32 a1, ::System::Int32 a2, ::Il2CppArray<::System::String*>* a3, ::Il2CppArray<::System::Type*>* a4)

@@ -4,18 +4,18 @@
 class CJLCPMDGIBO;
 namespace System { class Object; }
 
-#define CJLCPMDGIBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3B4DB0)
-#define CJLCPMDGIBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3B4DE0)
-#define CJLCPMDGIBO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3B4DF0)
+#define CJLCPMDGIBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20282500)
+#define CJLCPMDGIBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20282530)
+#define CJLCPMDGIBO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20282540)
 
-inline static constexpr unsigned int CJLCPMDGIBO___c_TypeDefinitionIndex = 25780;
+inline static constexpr unsigned int CJLCPMDGIBO___c_TypeDefinitionIndex = 26438;
 
 	class CJLCPMDGIBO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13290);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60A90);
 		}
 
 		static ::System::Void _cctor()

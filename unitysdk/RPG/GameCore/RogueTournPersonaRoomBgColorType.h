@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournPersonaRoomBgColorType_TypeDefinitionIndex = 10640;
+	inline static constexpr unsigned int RogueTournPersonaRoomBgColorType_TypeDefinitionIndex = 10931;
 
 	enum class RogueTournPersonaRoomBgColorType : ::System::Int32
 	{

@@ -8,29 +8,29 @@ namespace RPG::Client::FullBody { class Grounding_PLHFOJLFMGK; }
 
 namespace RPG::Client::FullBody
 {
-	inline static constexpr unsigned int Grounding___O_TypeDefinitionIndex = 76394;
+	inline static constexpr unsigned int Grounding___O_TypeDefinitionIndex = 77638;
 
 	class Grounding___O : public ::System::Object
 	{
 	public:
-		static ::RPG::Client::FullBody::Grounding_KEHPPILGEFG** StaticGet__3___BoxCast()
+		static ::RPG::Client::FullBody::Grounding_BELNPMHCADA** StaticGet__0___Raycast()
 		{
-			return (::RPG::Client::FullBody::Grounding_KEHPPILGEFG**)UnitySDK::FromName("RPG.Client.FullBody", "<>O")->GetStaticField(0x697A0);
+			return (::RPG::Client::FullBody::Grounding_BELNPMHCADA**)UnitySDK::FromName("RPG.Client.FullBody", "<>O")->GetStaticField(0x6C3F0);
 		}
 
 		static ::RPG::Client::FullBody::Grounding_FDIMCLFAMBM** StaticGet__2___SphereCast()
 		{
-			return (::RPG::Client::FullBody::Grounding_FDIMCLFAMBM**)UnitySDK::FromName("RPG.Client.FullBody", "<>O")->GetStaticField(0x697A8);
+			return (::RPG::Client::FullBody::Grounding_FDIMCLFAMBM**)UnitySDK::FromName("RPG.Client.FullBody", "<>O")->GetStaticField(0x6C3F8);
 		}
 
 		static ::RPG::Client::FullBody::Grounding_PLHFOJLFMGK** StaticGet__1___CapsuleCast()
 		{
-			return (::RPG::Client::FullBody::Grounding_PLHFOJLFMGK**)UnitySDK::FromName("RPG.Client.FullBody", "<>O")->GetStaticField(0x697B0);
+			return (::RPG::Client::FullBody::Grounding_PLHFOJLFMGK**)UnitySDK::FromName("RPG.Client.FullBody", "<>O")->GetStaticField(0x6C400);
 		}
 
-		static ::RPG::Client::FullBody::Grounding_BELNPMHCADA** StaticGet__0___Raycast()
+		static ::RPG::Client::FullBody::Grounding_KEHPPILGEFG** StaticGet__3___BoxCast()
 		{
-			return (::RPG::Client::FullBody::Grounding_BELNPMHCADA**)UnitySDK::FromName("RPG.Client.FullBody", "<>O")->GetStaticField(0x697B8);
+			return (::RPG::Client::FullBody::Grounding_KEHPPILGEFG**)UnitySDK::FromName("RPG.Client.FullBody", "<>O")->GetStaticField(0x6C408);
 		}
 
 	};

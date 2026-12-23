@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByContainsParamFlag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGIINKFJOJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D3FB0)
-#define MGIINKFJOJE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1D3FE0)
+#define MGIINKFJOJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC95A8E0)
+#define MGIINKFJOJE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC95A910)
 
-inline static constexpr unsigned int MGIINKFJOJE_TypeDefinitionIndex = 55759;
+inline static constexpr unsigned int MGIINKFJOJE_TypeDefinitionIndex = 56888;
 
 	class MGIINKFJOJE
 	{

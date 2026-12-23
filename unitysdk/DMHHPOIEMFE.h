@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DMHHPOIEMFE_TypeDefinitionIndex = 29710;
+inline static constexpr unsigned int DMHHPOIEMFE_TypeDefinitionIndex = 30470;
 
 	enum class DMHHPOIEMFE : ::System::Int32
 	{

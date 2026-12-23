@@ -3,9 +3,9 @@
 #include "unitysdk/EPCHCFOEJNL.h"
 #include "unitysdk/System/Object.h"
 
-#define JOMHKKNICMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD79430)
+#define JOMHKKNICMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A9D80)
 
-inline static constexpr unsigned int JOMHKKNICMN_TypeDefinitionIndex = 43893;
+inline static constexpr unsigned int JOMHKKNICMN_TypeDefinitionIndex = 44551;
 
 	class JOMHKKNICMN : public ::System::Object
 	{

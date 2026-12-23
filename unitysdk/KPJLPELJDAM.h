@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueCurrentSkillUseParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KPJLPELJDAM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE14D50)
-#define KPJLPELJDAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE14E30)
+#define KPJLPELJDAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC5823D0)
+#define KPJLPELJDAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5824B0)
 
-inline static constexpr unsigned int KPJLPELJDAM_TypeDefinitionIndex = 56670;
+inline static constexpr unsigned int KPJLPELJDAM_TypeDefinitionIndex = 57799;
 
 	class KPJLPELJDAM
 	{

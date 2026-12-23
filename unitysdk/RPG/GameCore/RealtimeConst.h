@@ -13,17 +13,17 @@ namespace RPG::GameCore { class RtBehaviorFlagListPair; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_REALTIMECONST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB87E50)
-#define RPG_GAMECORE_REALTIMECONST_GET_REVERSEDMODIFIERSTATUSTYPEIMMUNEMAP_OFFSET UNITYSDK_OFFSET(0x1EB87FC0)
-#define RPG_GAMECORE_REALTIMECONST_GET_REVERSEMODIFIERBEHAVIORFLAGIMMUNEMAP_OFFSET UNITYSDK_OFFSET(0x1EB883E0)
-#define RPG_GAMECORE_REALTIMECONST_HAELGOMHLKP_OFFSET UNITYSDK_OFFSET(0x1EB87F10)
-#define RPG_GAMECORE_REALTIMECONST_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0x1EB87E70)
-#define RPG_GAMECORE_REALTIMECONST_LMEAHGFFMIB_OFFSET UNITYSDK_OFFSET(0x1EB87EF0)
-#define RPG_GAMECORE_REALTIMECONST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB87AE0)
+#define RPG_GAMECORE_REALTIMECONST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5FCD0)
+#define RPG_GAMECORE_REALTIMECONST_GET_REVERSEDMODIFIERSTATUSTYPEIMMUNEMAP_OFFSET UNITYSDK_OFFSET(0x1FA5FE30)
+#define RPG_GAMECORE_REALTIMECONST_GET_REVERSEMODIFIERBEHAVIORFLAGIMMUNEMAP_OFFSET UNITYSDK_OFFSET(0x1FA60250)
+#define RPG_GAMECORE_REALTIMECONST_HAELGOMHLKP_OFFSET UNITYSDK_OFFSET(0x1FA5FD80)
+#define RPG_GAMECORE_REALTIMECONST_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0x1FA5FCF0)
+#define RPG_GAMECORE_REALTIMECONST_LMEAHGFFMIB_OFFSET UNITYSDK_OFFSET(0x1FA5FD60)
+#define RPG_GAMECORE_REALTIMECONST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA5F960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RealtimeConst_TypeDefinitionIndex = 17816;
+	inline static constexpr unsigned int RealtimeConst_TypeDefinitionIndex = 18436;
 
 	class RealtimeConst : public ::RPG::GameCore::JsonConfig
 	{
@@ -39,7 +39,7 @@ namespace RPG::GameCore
 		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::RtBehaviorFlag, ::System::Collections::Generic::List_1<::RPG::GameCore::RtBehaviorFlag>*>* _reverseModifierBehaviorFlagImmuneMap; // 0x48
 		static ::RPG::GameCore::RealtimeConst** StaticGet_Config()
 		{
-			return (::RPG::GameCore::RealtimeConst**)UnitySDK::FromName("RPG.GameCore", "RealtimeConst")->GetStaticField(0xB580);
+			return (::RPG::GameCore::RealtimeConst**)UnitySDK::FromName("RPG.GameCore", "RealtimeConst")->GetStaticField(0xBEB0);
 		}
 
 		::System::Void _ctor()

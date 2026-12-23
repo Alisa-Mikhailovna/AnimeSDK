@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LevelDirector_CaptureUsage_TypeDefinitionIndex = 60583;
+	inline static constexpr unsigned int LevelDirector_CaptureUsage_TypeDefinitionIndex = 61719;
 
 	enum class LevelDirector_CaptureUsage : ::System::Int32
 	{

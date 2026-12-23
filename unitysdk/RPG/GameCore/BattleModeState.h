@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleModeState_TypeDefinitionIndex = 54876;
+	inline static constexpr unsigned int BattleModeState_TypeDefinitionIndex = 56005;
 
 	enum class BattleModeState : ::System::Int32
 	{

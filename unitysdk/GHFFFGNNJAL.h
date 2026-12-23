@@ -5,19 +5,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TravelShipNavigateTo; }
 
-#define GHFFFGNNJAL_CTOR_OFFSET UNITYSDK_OFFSET(0x16953E80)
-#define GHFFFGNNJAL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16953E90)
-#define GHFFFGNNJAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16953FA0)
-#define GHFFFGNNJAL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x169542F0)
-#define GHFFFGNNJAL_TICK_OFFSET UNITYSDK_OFFSET(0x16953ED0)
+#define GHFFFGNNJAL_CTOR_OFFSET UNITYSDK_OFFSET(0x174A84D0)
+#define GHFFFGNNJAL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174A84E0)
+#define GHFFFGNNJAL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174A85F0)
+#define GHFFFGNNJAL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x174A8950)
+#define GHFFFGNNJAL_TICK_OFFSET UNITYSDK_OFFSET(0x174A8520)
 
-inline static constexpr unsigned int GHFFFGNNJAL_TypeDefinitionIndex = 54601;
+inline static constexpr unsigned int GHFFFGNNJAL_TypeDefinitionIndex = 55730;
 
 	class GHFFFGNNJAL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TravelShipNavigateTo* IGHAHBNLIJA; // 0x18
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
+		::RPG::GameCore::TravelShipNavigateTo* IGHAHBNLIJA; // 0x20
 		::UnityEngine::Vector3 MAJNABOELDH; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TravelShipNavigateTo* a2)
 		{

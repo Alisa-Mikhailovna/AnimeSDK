@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int FontStyle_TypeDefinitionIndex = 5042;
+	inline static constexpr unsigned int FontStyle_TypeDefinitionIndex = 5054;
 
 	enum class FontStyle : ::System::Int32
 	{

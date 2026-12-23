@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PLDJDAFKBNL_TypeDefinitionIndex = 84639;
+inline static constexpr unsigned int PLDJDAFKBNL_TypeDefinitionIndex = 87311;
 
 	class PLDJDAFKBNL
 	{

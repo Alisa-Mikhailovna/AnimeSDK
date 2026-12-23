@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetDeathDragonLinjian; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ACDNGBHCICF_CTOR_OFFSET UNITYSDK_OFFSET(0xB77E680)
-#define ACDNGBHCICF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB77E6B0)
+#define ACDNGBHCICF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAC8F00)
+#define ACDNGBHCICF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAC8F30)
 
-inline static constexpr unsigned int ACDNGBHCICF_TypeDefinitionIndex = 56579;
+inline static constexpr unsigned int ACDNGBHCICF_TypeDefinitionIndex = 57708;
 
 	class ACDNGBHCICF
 	{

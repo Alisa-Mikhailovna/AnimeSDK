@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesBuffDescOverrideRow; }
 
-#define RPG_GAMECORE_PLANETFESBUFFDESCOVERRIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3D080)
-#define RPG_GAMECORE_PLANETFESBUFFDESCOVERRIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3CF00)
+#define RPG_GAMECORE_PLANETFESBUFFDESCOVERRIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E7650)
+#define RPG_GAMECORE_PLANETFESBUFFDESCOVERRIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E74D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesBuffDescOverrideRow_TypeDefinitionIndex = 12337;
+	inline static constexpr unsigned int PlanetFesBuffDescOverrideRow_TypeDefinitionIndex = 12700;
 
 	class PlanetFesBuffDescOverrideRow : public ::System::Object
 	{

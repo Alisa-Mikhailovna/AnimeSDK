@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FrameSynchorType_TypeDefinitionIndex = 54816;
+	inline static constexpr unsigned int FrameSynchorType_TypeDefinitionIndex = 55945;
 
 	enum class FrameSynchorType : ::System::Int32
 	{

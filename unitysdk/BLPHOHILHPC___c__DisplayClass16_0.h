@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BLPHOHILHPC___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC4175B0)
-#define BLPHOHILHPC___C__DISPLAYCLASS16_0__ISTOOUNIFORM_B__1_OFFSET UNITYSDK_OFFSET(0xC4176D0)
+#define BLPHOHILHPC___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF3F50)
+#define BLPHOHILHPC___C__DISPLAYCLASS16_0__ISTOOUNIFORM_B__1_OFFSET UNITYSDK_OFFSET(0xCAF4070)
 
-inline static constexpr unsigned int BLPHOHILHPC___c__DisplayClass16_0_TypeDefinitionIndex = 80639;
+inline static constexpr unsigned int BLPHOHILHPC___c__DisplayClass16_0_TypeDefinitionIndex = 82220;
 
 	class BLPHOHILHPC___c__DisplayClass16_0 : public ::System::Object
 	{

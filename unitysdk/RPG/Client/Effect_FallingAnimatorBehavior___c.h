@@ -5,37 +5,37 @@ namespace RPG::Client { class Effect_FallingAnimatorBehavior_ParticleData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD6F15C0)
-#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD6F1600)
-#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C__INITDATA_B__6_0_OFFSET UNITYSDK_OFFSET(0xD6F1700)
-#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C__TICK_B__5_0_OFFSET UNITYSDK_OFFSET(0xD6F1610)
-#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C__TRYFILLJOBDATA_B__8_0_OFFSET UNITYSDK_OFFSET(0xD6F1720)
+#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE087A90)
+#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE087AD0)
+#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C__INITDATA_B__6_0_OFFSET UNITYSDK_OFFSET(0xE087BD0)
+#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C__TICK_B__5_0_OFFSET UNITYSDK_OFFSET(0xE087AE0)
+#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR___C__TRYFILLJOBDATA_B__8_0_OFFSET UNITYSDK_OFFSET(0xE087BF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_FallingAnimatorBehavior___c_TypeDefinitionIndex = 72443;
+	inline static constexpr unsigned int Effect_FallingAnimatorBehavior___c_TypeDefinitionIndex = 73658;
 
 	class Effect_FallingAnimatorBehavior___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__6_0()
+		{
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42CD0);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34F90);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42CD8);
 		}
 
 		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34F98);
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42CE0);
 		}
 
 		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34FA0);
-		}
-
-		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__6_0()
-		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34FA8);
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42CE8);
 		}
 
 		static ::System::Void _cctor()

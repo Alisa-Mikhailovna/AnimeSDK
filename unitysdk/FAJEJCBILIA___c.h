@@ -4,18 +4,18 @@
 class FAJEJCBILIA;
 namespace System { class Object; }
 
-#define FAJEJCBILIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F60CC40)
-#define FAJEJCBILIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F60CC80)
-#define FAJEJCBILIA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F60CC90)
+#define FAJEJCBILIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204DC410)
+#define FAJEJCBILIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204DC450)
+#define FAJEJCBILIA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x204DC460)
 
-inline static constexpr unsigned int FAJEJCBILIA___c_TypeDefinitionIndex = 30859;
+inline static constexpr unsigned int FAJEJCBILIA___c_TypeDefinitionIndex = 31617;
 
 	class FAJEJCBILIA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55880);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44920);
 		}
 
 		static ::System::Void _cctor()

@@ -7,12 +7,12 @@ namespace RPG::Client { class FontAssetConfig; }
 namespace RPGTools::Timeline { class AmbientTextItemConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPGTOOLS_TIMELINE_AMBIENTTEXTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF385650)
-#define RPGTOOLS_TIMELINE_AMBIENTTEXTDATA_GETENABLEDTEXTIDS_OFFSET UNITYSDK_OFFSET(0xF385510)
+#define RPGTOOLS_TIMELINE_AMBIENTTEXTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD59200)
+#define RPGTOOLS_TIMELINE_AMBIENTTEXTDATA_GETENABLEDTEXTIDS_OFFSET UNITYSDK_OFFSET(0xFD590C0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AmbientTextData_TypeDefinitionIndex = 48876;
+	inline static constexpr unsigned int AmbientTextData_TypeDefinitionIndex = 49725;
 
 	class AmbientTextData : public ::System::Object
 	{

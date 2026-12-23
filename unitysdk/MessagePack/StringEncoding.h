@@ -5,19 +5,19 @@
 namespace System { class String; }
 namespace System::Text { class Encoding; }
 
-#define MESSAGEPACK_STRINGENCODING_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD61320)
-#define MESSAGEPACK_STRINGENCODING_GETSTRING_OFFSET UNITYSDK_OFFSET(0x1CD454E0)
+#define MESSAGEPACK_STRINGENCODING_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB7CDD0)
+#define MESSAGEPACK_STRINGENCODING_GETSTRING_OFFSET UNITYSDK_OFFSET(0x1DB610B0)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int StringEncoding_TypeDefinitionIndex = 7257;
+	inline static constexpr unsigned int StringEncoding_TypeDefinitionIndex = 7270;
 
 	class StringEncoding : public ::System::Object
 	{
 	public:
 		static ::System::Text::Encoding** StaticGet_UTF8()
 		{
-			return (::System::Text::Encoding**)UnitySDK::FromName("MessagePack", "StringEncoding")->GetStaticField(0x48670);
+			return (::System::Text::Encoding**)UnitySDK::FromName("MessagePack", "StringEncoding")->GetStaticField(0x35510);
 		}
 
 		static ::System::Void _cctor()

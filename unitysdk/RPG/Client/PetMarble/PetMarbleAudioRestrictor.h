@@ -6,13 +6,13 @@ namespace RPG::Client::PetMarble { class PetMarbleData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_PETMARBLE_PETMARBLEAUDIORESTRICTOR_CREATE_OFFSET UNITYSDK_OFFSET(0xE526E00)
-#define RPG_CLIENT_PETMARBLE_PETMARBLEAUDIORESTRICTOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE526D80)
-#define RPG_CLIENT_PETMARBLE_PETMARBLEAUDIORESTRICTOR_REQUIREPLAYAUDIO_OFFSET UNITYSDK_OFFSET(0xE526EE0)
+#define RPG_CLIENT_PETMARBLE_PETMARBLEAUDIORESTRICTOR_CREATE_OFFSET UNITYSDK_OFFSET(0xEEDE4D0)
+#define RPG_CLIENT_PETMARBLE_PETMARBLEAUDIORESTRICTOR_CTOR_OFFSET UNITYSDK_OFFSET(0xEEDE450)
+#define RPG_CLIENT_PETMARBLE_PETMARBLEAUDIORESTRICTOR_REQUIREPLAYAUDIO_OFFSET UNITYSDK_OFFSET(0xEEDE5B0)
 
 namespace RPG::Client::PetMarble
 {
-	inline static constexpr unsigned int PetMarbleAudioRestrictor_TypeDefinitionIndex = 76870;
+	inline static constexpr unsigned int PetMarbleAudioRestrictor_TypeDefinitionIndex = 78114;
 
 	class PetMarbleAudioRestrictor : public ::System::Object
 	{

@@ -6,18 +6,18 @@ class JKHKKELCKDJ;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace System { class String; }
 
-#define JKHKKELCKDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E231AA0)
-#define JKHKKELCKDJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E231AB0)
-#define JKHKKELCKDJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E231A70)
+#define JKHKKELCKDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0BD4F0)
+#define JKHKKELCKDJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F0BD500)
+#define JKHKKELCKDJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F0BD4C0)
 
-inline static constexpr unsigned int JKHKKELCKDJ_TypeDefinitionIndex = 10196;
+inline static constexpr unsigned int JKHKKELCKDJ_TypeDefinitionIndex = 10487;
 
 	class JKHKKELCKDJ : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* PNDDBKCPCLC; // 0x18
-		::RPG::GameCore::DynamicFloat* FMLGGKAFMKC; // 0x20
-		::System::String* EHMHINHDGIA; // 0x28
+		::System::String* EHMHINHDGIA; // 0x18
+		::System::String* PNDDBKCPCLC; // 0x20
+		::RPG::GameCore::DynamicFloat* FMLGGKAFMKC; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JKHKKELCKDJ_CTOR_OFFSET))(this);

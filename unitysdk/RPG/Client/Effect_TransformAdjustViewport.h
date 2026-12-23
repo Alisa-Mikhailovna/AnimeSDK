@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_EFFECT_TRANSFORMADJUSTVIEWPORT_CTOR_OFFSET UNITYSDK_OFFSET(0xD7392F0)
+#define RPG_CLIENT_EFFECT_TRANSFORMADJUSTVIEWPORT_CTOR_OFFSET UNITYSDK_OFFSET(0xE0D02C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_TransformAdjustViewport_TypeDefinitionIndex = 72546;
+	inline static constexpr unsigned int Effect_TransformAdjustViewport_TypeDefinitionIndex = 73761;
 
 	class Effect_TransformAdjustViewport
 	{

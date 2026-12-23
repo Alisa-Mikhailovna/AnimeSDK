@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IWinChannelProtocolDialog_TypeDefinitionIndex = 8464;
+	inline static constexpr unsigned int IWinChannelProtocolDialog_TypeDefinitionIndex = 8527;
 
 	class IWinChannelProtocolDialog
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FarmTypeConfig_TypeDefinitionIndex = 12623;
+	inline static constexpr unsigned int FarmTypeConfig_TypeDefinitionIndex = 12988;
 
 	enum class FarmTypeConfig : ::System::Int32
 	{

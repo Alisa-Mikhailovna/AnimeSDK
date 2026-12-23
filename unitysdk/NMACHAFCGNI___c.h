@@ -4,18 +4,18 @@
 class NMACHAFCGNI;
 namespace System { class Object; }
 
-#define NMACHAFCGNI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F05B810)
-#define NMACHAFCGNI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F05B850)
-#define NMACHAFCGNI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F05B860)
+#define NMACHAFCGNI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF1E1B0)
+#define NMACHAFCGNI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF1E1F0)
+#define NMACHAFCGNI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FF1E200)
 
-inline static constexpr unsigned int NMACHAFCGNI___c_TypeDefinitionIndex = 32523;
+inline static constexpr unsigned int NMACHAFCGNI___c_TypeDefinitionIndex = 33281;
 
 	class NMACHAFCGNI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x712F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x598B0);
 		}
 
 		static ::System::Void _cctor()

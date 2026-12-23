@@ -5,10 +5,10 @@ class AkCallbackManager_EventCallback;
 class AkCallbackManager_EventCallbackPackage;
 namespace System { class Object; }
 
-#define AKCALLBACKMANAGER_EVENTCALLBACKPACKAGE_CREATE_OFFSET UNITYSDK_OFFSET(0x20831990)
-#define AKCALLBACKMANAGER_EVENTCALLBACKPACKAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x20831AF0)
+#define AKCALLBACKMANAGER_EVENTCALLBACKPACKAGE_CREATE_OFFSET UNITYSDK_OFFSET(0x21728650)
+#define AKCALLBACKMANAGER_EVENTCALLBACKPACKAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x217287B0)
 
-inline static constexpr unsigned int AkCallbackManager_EventCallbackPackage_TypeDefinitionIndex = 45901;
+inline static constexpr unsigned int AkCallbackManager_EventCallbackPackage_TypeDefinitionIndex = 46729;
 
 	class AkCallbackManager_EventCallbackPackage : public ::System::Object
 	{

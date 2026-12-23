@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CIAEECGNJGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCD020)
+#define CIAEECGNJGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38BD0)
 
-inline static constexpr unsigned int CIAEECGNJGB_TypeDefinitionIndex = 43192;
+inline static constexpr unsigned int CIAEECGNJGB_TypeDefinitionIndex = 43840;
 
 	class CIAEECGNJGB : public ::System::Object
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NLEAFLHJKMD_TypeDefinitionIndex = 28354;
+inline static constexpr unsigned int NLEAFLHJKMD_TypeDefinitionIndex = 29072;
 
 	enum class NLEAFLHJKMD : ::System::Int32
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LJLPAIMJJLE_TypeDefinitionIndex = 25776;
+inline static constexpr unsigned int LJLPAIMJJLE_TypeDefinitionIndex = 26434;
 
 	enum class LJLPAIMJJLE : ::System::Int32
 	{

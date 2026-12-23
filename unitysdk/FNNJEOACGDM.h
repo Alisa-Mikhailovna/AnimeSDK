@@ -10,13 +10,13 @@ class MBIMFJCHINA;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define FNNJEOACGDM_CCTOR_OFFSET UNITYSDK_OFFSET(0x167F9AF0)
-#define FNNJEOACGDM_CTOR_OFFSET UNITYSDK_OFFSET(0x167F8FE0)
-#define FNNJEOACGDM_FLFEAADPAPE_OFFSET UNITYSDK_OFFSET(0x167F96F0)
-#define FNNJEOACGDM_PCCKKGDHPHF_OFFSET UNITYSDK_OFFSET(0x167F93D0)
-#define FNNJEOACGDM_POSTPROCESS_OFFSET UNITYSDK_OFFSET(0x167F8FF0)
+#define FNNJEOACGDM_CCTOR_OFFSET UNITYSDK_OFFSET(0x172F2790)
+#define FNNJEOACGDM_CTOR_OFFSET UNITYSDK_OFFSET(0x172F1C30)
+#define FNNJEOACGDM_FLFEAADPAPE_OFFSET UNITYSDK_OFFSET(0x172F2390)
+#define FNNJEOACGDM_PCCKKGDHPHF_OFFSET UNITYSDK_OFFSET(0x172F2020)
+#define FNNJEOACGDM_POSTPROCESS_OFFSET UNITYSDK_OFFSET(0x172F1C40)
 
-inline static constexpr unsigned int FNNJEOACGDM_TypeDefinitionIndex = 67151;
+inline static constexpr unsigned int FNNJEOACGDM_TypeDefinitionIndex = 68343;
 
 	class FNNJEOACGDM : public ::System::Object
 	{
@@ -24,7 +24,7 @@ inline static constexpr unsigned int FNNJEOACGDM_TypeDefinitionIndex = 67151;
 		::Il2CppArray<::RPG::GameCore::FixPoint>* FBDCBFMFAOE; // 0x10
 		static ::RPG::Client::TextID* StaticGet_KFGOCGLJIAH()
 		{
-			return (::RPG::Client::TextID*)UnitySDK::FromName("", "FNNJEOACGDM")->GetStaticField(0x15470);
+			return (::RPG::Client::TextID*)UnitySDK::FromName("", "FNNJEOACGDM")->GetStaticField(0x100B0);
 		}
 
 		::System::Void _ctor(::Il2CppArray<::RPG::GameCore::FixPoint>* a1)

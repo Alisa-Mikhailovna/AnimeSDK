@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/Client/AssetSystem/Test/AsyncStatus.h"
 namespace RPG::Client { class IAssetOperation; }
 
-#define HFCOGLIEHFB_CTOR_OFFSET UNITYSDK_OFFSET(0x16BB4DF0)
-#define HFCOGLIEHFB_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x16BB4D60)
+#define HFCOGLIEHFB_CTOR_OFFSET UNITYSDK_OFFSET(0x177275C0)
+#define HFCOGLIEHFB_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x17727530)
 
-inline static constexpr unsigned int HFCOGLIEHFB_TypeDefinitionIndex = 85175;
+inline static constexpr unsigned int HFCOGLIEHFB_TypeDefinitionIndex = 88534;
 
 	class HFCOGLIEHFB : public ::IDHNPGBOIKD
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine::UIElements { class IPanel; }
 
-#define UNITYENGINE_UIELEMENTS_BLUREVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2075C700)
-#define UNITYENGINE_UIELEMENTS_BLUREVENT_PREDISPATCH_OFFSET UNITYSDK_OFFSET(0x2075C430)
+#define UNITYENGINE_UIELEMENTS_BLUREVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x21653540)
+#define UNITYENGINE_UIELEMENTS_BLUREVENT_PREDISPATCH_OFFSET UNITYSDK_OFFSET(0x21653270)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int BlurEvent_TypeDefinitionIndex = 5950;
+	inline static constexpr unsigned int BlurEvent_TypeDefinitionIndex = 5963;
 
 	class BlurEvent
 	{

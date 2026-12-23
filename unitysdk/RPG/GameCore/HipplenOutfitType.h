@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenOutfitType_TypeDefinitionIndex = 11678;
+	inline static constexpr unsigned int HipplenOutfitType_TypeDefinitionIndex = 12041;
 
 	enum class HipplenOutfitType : ::System::Int32
 	{

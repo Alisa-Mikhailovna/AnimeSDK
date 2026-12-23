@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define PARTICLESYSTEMPANEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD0F60)
+#define PARTICLESYSTEMPANEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD4FF8A0)
 
-inline static constexpr unsigned int ParticleSystemPanel_TypeDefinitionIndex = 48305;
+inline static constexpr unsigned int ParticleSystemPanel_TypeDefinitionIndex = 49151;
 
 	class ParticleSystemPanel : public ::UnityEngine::MonoBehaviour
 	{

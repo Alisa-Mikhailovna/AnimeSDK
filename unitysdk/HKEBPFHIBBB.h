@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsInAnimZone; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HKEBPFHIBBB_CTOR_OFFSET UNITYSDK_OFFSET(0x16C928A0)
-#define HKEBPFHIBBB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C928D0)
+#define HKEBPFHIBBB_CTOR_OFFSET UNITYSDK_OFFSET(0x1780DF70)
+#define HKEBPFHIBBB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1780DFA0)
 
-inline static constexpr unsigned int HKEBPFHIBBB_TypeDefinitionIndex = 54309;
+inline static constexpr unsigned int HKEBPFHIBBB_TypeDefinitionIndex = 55438;
 
 	class HKEBPFHIBBB
 	{

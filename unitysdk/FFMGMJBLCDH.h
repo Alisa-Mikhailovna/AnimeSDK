@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FFMGMJBLCDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7975A0)
+#define FFMGMJBLCDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5DA650)
 
-inline static constexpr unsigned int FFMGMJBLCDH_TypeDefinitionIndex = 37123;
+inline static constexpr unsigned int FFMGMJBLCDH_TypeDefinitionIndex = 37783;
 
 	class FFMGMJBLCDH : public ::System::Object
 	{
 	public:
-		::System::Int32 KFBIODICKGC; // 0x10
+		::System::Int32 AODJOHCACII; // 0x10
 		::System::Int32 DAJFDNAEDDB; // 0x14
-		::System::Int32 AODJOHCACII; // 0x18
+		::System::Int32 KFBIODICKGC; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFMGMJBLCDH_CTOR_OFFSET))(this);

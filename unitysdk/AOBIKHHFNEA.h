@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TextID.h"
 
-#define AOBIKHHFNEA_CTOR_OFFSET UNITYSDK_OFFSET(0xEBB60)
+#define AOBIKHHFNEA_CTOR_OFFSET UNITYSDK_OFFSET(0xF0C40)
 
-inline static constexpr unsigned int AOBIKHHFNEA_TypeDefinitionIndex = 74459;
+inline static constexpr unsigned int AOBIKHHFNEA_TypeDefinitionIndex = 75670;
 
 	struct alignas(4) AOBIKHHFNEA
 	{

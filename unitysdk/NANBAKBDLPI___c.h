@@ -4,18 +4,18 @@
 class NANBAKBDLPI;
 namespace System { class Object; }
 
-#define NANBAKBDLPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE03900)
-#define NANBAKBDLPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE03930)
-#define NANBAKBDLPI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FE03940)
+#define NANBAKBDLPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CEA540)
+#define NANBAKBDLPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CEA570)
+#define NANBAKBDLPI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20CEA580)
 
-inline static constexpr unsigned int NANBAKBDLPI___c_TypeDefinitionIndex = 32320;
+inline static constexpr unsigned int NANBAKBDLPI___c_TypeDefinitionIndex = 33078;
 
 	class NANBAKBDLPI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x670D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x444D0);
 		}
 
 		static ::System::Void _cctor()

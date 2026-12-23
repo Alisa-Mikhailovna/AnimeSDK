@@ -4,7 +4,7 @@ namespace UnityEngine { class RectTransform; }
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int LayoutUtility___c__DisplayClass17_0_TypeDefinitionIndex = 6801;
+	inline static constexpr unsigned int LayoutUtility___c__DisplayClass17_0_TypeDefinitionIndex = 6814;
 
 	struct alignas(8) LayoutUtility___c__DisplayClass17_0
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BaselineAvatarPreloadConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BASELINEAVATARPRELOADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E661260)
-#define RPG_GAMECORE_BASELINEAVATARPRELOADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6610A0)
+#define RPG_GAMECORE_BASELINEAVATARPRELOADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F50F730)
+#define RPG_GAMECORE_BASELINEAVATARPRELOADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F50F570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BaselineAvatarPreloadConfig_TypeDefinitionIndex = 16518;
+	inline static constexpr unsigned int BaselineAvatarPreloadConfig_TypeDefinitionIndex = 16949;
 
 	class BaselineAvatarPreloadConfig : public ::RPG::GameCore::JsonConfig
 	{

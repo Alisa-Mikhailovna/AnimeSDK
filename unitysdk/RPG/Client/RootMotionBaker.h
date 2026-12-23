@@ -8,11 +8,11 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_ROOTMOTIONBAKER_CTOR_OFFSET UNITYSDK_OFFSET(0xEAD7BE0)
+#define RPG_CLIENT_ROOTMOTIONBAKER_CTOR_OFFSET UNITYSDK_OFFSET(0xF494A90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RootMotionBaker_TypeDefinitionIndex = 70769;
+	inline static constexpr unsigned int RootMotionBaker_TypeDefinitionIndex = 71971;
 
 	class RootMotionBaker : public ::UnityEngine::MonoBehaviour
 	{

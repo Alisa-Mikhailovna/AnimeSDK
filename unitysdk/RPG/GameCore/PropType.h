@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropType_TypeDefinitionIndex = 10473;
+	inline static constexpr unsigned int PropType_TypeDefinitionIndex = 10764;
 
 	enum class PropType : ::System::Int32
 	{

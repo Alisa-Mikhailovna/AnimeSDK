@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_SKIRTIKCONFIG_TRANSFORMLUT_CTOR_OFFSET UNITYSDK_OFFSET(0xEB53B30)
+#define RPG_CLIENT_SKIRTIKCONFIG_TRANSFORMLUT_CTOR_OFFSET UNITYSDK_OFFSET(0xF50B970)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkirtIKConfig_TransformLUT_TypeDefinitionIndex = 70327;
+	inline static constexpr unsigned int SkirtIKConfig_TransformLUT_TypeDefinitionIndex = 71529;
 
 	class SkirtIKConfig_TransformLUT : public ::UnityEngine::ScriptableObject
 	{

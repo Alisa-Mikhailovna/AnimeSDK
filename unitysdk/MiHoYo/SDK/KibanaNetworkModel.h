@@ -3,11 +3,11 @@
 #include "unitysdk/MiHoYo/SDK/KibanaBaseModel.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_KIBANANETWORKMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D011260)
+#define MIHOYO_SDK_KIBANANETWORKMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE4AA00)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int KibanaNetworkModel_TypeDefinitionIndex = 7892;
+	inline static constexpr unsigned int KibanaNetworkModel_TypeDefinitionIndex = 7937;
 
 	class KibanaNetworkModel : public ::MiHoYo::SDK::KibanaBaseModel
 	{

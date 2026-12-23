@@ -4,18 +4,18 @@
 class KHOOCKLJEDE;
 namespace System { class Object; }
 
-#define KHOOCKLJEDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB68F00)
-#define KHOOCKLJEDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB68F40)
-#define KHOOCKLJEDE___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FB68F50)
+#define KHOOCKLJEDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A43C20)
+#define KHOOCKLJEDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A43C60)
+#define KHOOCKLJEDE___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20A43C70)
 
-inline static constexpr unsigned int KHOOCKLJEDE___c_TypeDefinitionIndex = 26866;
+inline static constexpr unsigned int KHOOCKLJEDE___c_TypeDefinitionIndex = 27524;
 
 	class KHOOCKLJEDE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11F90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68600);
 		}
 
 		static ::System::Void _cctor()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_LITTLEGAME_OPERATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCC3C0)
+#define RPG_CLIENT_LITTLEGAME_OPERATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA26930)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int OperationConfig_TypeDefinitionIndex = 43299;
+	inline static constexpr unsigned int OperationConfig_TypeDefinitionIndex = 43947;
 
 	class OperationConfig : public ::System::Object
 	{

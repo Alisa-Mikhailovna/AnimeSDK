@@ -9,13 +9,13 @@ namespace RPG::GameCore { class EffectConfig; }
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86CB40)
-#define RPG_GAMECORE_EFFECTCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E86CB60)
-#define RPG_GAMECORE_EFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86C740)
+#define RPG_GAMECORE_EFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7019C0)
+#define RPG_GAMECORE_EFFECTCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F7019E0)
+#define RPG_GAMECORE_EFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7015C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectConfig_TypeDefinitionIndex = 20612;
+	inline static constexpr unsigned int EffectConfig_TypeDefinitionIndex = 21259;
 
 	class EffectConfig : public ::RPG::GameCore::JsonConfig
 	{

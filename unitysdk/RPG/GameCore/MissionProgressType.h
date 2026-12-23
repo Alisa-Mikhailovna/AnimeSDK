@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionProgressType_TypeDefinitionIndex = 19205;
+	inline static constexpr unsigned int MissionProgressType_TypeDefinitionIndex = 19826;
 
 	enum class MissionProgressType : ::System::Int32
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkGlobalCallbackLocation_TypeDefinitionIndex = 45817;
+inline static constexpr unsigned int AkGlobalCallbackLocation_TypeDefinitionIndex = 46645;
 
 	enum class AkGlobalCallbackLocation : ::System::Int32
 	{

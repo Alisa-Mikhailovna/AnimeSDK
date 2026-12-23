@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_MAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDF75B80)
-#define RPG_CLIENT_MAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDF75BB0)
-#define RPG_CLIENT_MAP___C__LOADSTAGEONSTEP2_B__19_0_OFFSET UNITYSDK_OFFSET(0xDF75BC0)
+#define RPG_CLIENT_MAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9370F0)
+#define RPG_CLIENT_MAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE937120)
+#define RPG_CLIENT_MAP___C__LOADSTAGEONSTEP2_B__19_0_OFFSET UNITYSDK_OFFSET(0xE937130)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Map___c_TypeDefinitionIndex = 62251;
+	inline static constexpr unsigned int Map___c_TypeDefinitionIndex = 63412;
 
 	class Map___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__19_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x50C40);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4CCF0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x50C48);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4CCF8);
 		}
 
 		static ::System::Void _cctor()

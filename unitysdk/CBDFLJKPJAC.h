@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CBDFLJKPJAC_CTOR_OFFSET UNITYSDK_OFFSET(0xCE08780)
+#define CBDFLJKPJAC_CTOR_OFFSET UNITYSDK_OFFSET(0xD7C0CF0)
 
-inline static constexpr unsigned int CBDFLJKPJAC_TypeDefinitionIndex = 82975;
+inline static constexpr unsigned int CBDFLJKPJAC_TypeDefinitionIndex = 84883;
 
 	class CBDFLJKPJAC : public ::System::Object
 	{

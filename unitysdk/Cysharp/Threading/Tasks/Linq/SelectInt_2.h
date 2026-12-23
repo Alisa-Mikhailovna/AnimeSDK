@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2, typename T3> class Func_3
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int SelectInt_2_TypeDefinitionIndex = 46582;
+	inline static constexpr unsigned int SelectInt_2_TypeDefinitionIndex = 47410;
 
 	template <typename T1, typename T2>
 	class SelectInt_2 : public ::System::Object

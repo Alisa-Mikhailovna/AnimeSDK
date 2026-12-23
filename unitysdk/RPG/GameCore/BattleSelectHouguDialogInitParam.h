@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_BATTLESELECTHOUGUDIALOGINITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF04D6E0)
-#define RPG_GAMECORE_BATTLESELECTHOUGUDIALOGINITPARAM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF04D680)
+#define RPG_GAMECORE_BATTLESELECTHOUGUDIALOGINITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFA46900)
+#define RPG_GAMECORE_BATTLESELECTHOUGUDIALOGINITPARAM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFA468A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleSelectHouguDialogInitParam_TypeDefinitionIndex = 56800;
+	inline static constexpr unsigned int BattleSelectHouguDialogInitParam_TypeDefinitionIndex = 57929;
 
 	class BattleSelectHouguDialogInitParam : public ::System::Object
 	{

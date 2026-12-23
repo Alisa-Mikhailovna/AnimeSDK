@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder::KdTree
 {
-	inline static constexpr unsigned int HyperRect_1_TypeDefinitionIndex = 39648;
+	inline static constexpr unsigned int HyperRect_1_TypeDefinitionIndex = 40307;
 
 	template <typename T>
 	struct alignas(8) HyperRect_1

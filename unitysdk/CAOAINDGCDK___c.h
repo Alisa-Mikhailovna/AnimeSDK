@@ -4,18 +4,18 @@
 class CAOAINDGCDK;
 namespace System { class Object; }
 
-#define CAOAINDGCDK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F324430)
-#define CAOAINDGCDK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F324470)
-#define CAOAINDGCDK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F324480)
+#define CAOAINDGCDK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201F1970)
+#define CAOAINDGCDK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201F19B0)
+#define CAOAINDGCDK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x201F19C0)
 
-inline static constexpr unsigned int CAOAINDGCDK___c_TypeDefinitionIndex = 32121;
+inline static constexpr unsigned int CAOAINDGCDK___c_TypeDefinitionIndex = 32879;
 
 	class CAOAINDGCDK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58E60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E500);
 		}
 
 		static ::System::Void _cctor()

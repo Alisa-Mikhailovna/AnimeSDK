@@ -8,14 +8,14 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { class Type; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_BINDTOTYPE_OFFSET UNITYSDK_OFFSET(0x1D5658C0)
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5659C0)
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D565940)
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_GETTYPEFROMTYPENAMEKEY_OFFSET UNITYSDK_OFFSET(0x1D565470)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_BINDTOTYPE_OFFSET UNITYSDK_OFFSET(0x1E3A4B00)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3A4C00)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3A4B80)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_GETTYPEFROMTYPENAMEKEY_OFFSET UNITYSDK_OFFSET(0x1E3A4700)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int DefaultSerializationBinder_TypeDefinitionIndex = 9722;
+	inline static constexpr unsigned int DefaultSerializationBinder_TypeDefinitionIndex = 9851;
 
 	class DefaultSerializationBinder : public ::System::Runtime::Serialization::SerializationBinder
 	{
@@ -23,7 +23,7 @@ namespace Newtonsoft::Json::Serialization
 		::Newtonsoft::Json::Utilities::ThreadSafeStore_2<::System::Object*, ::System::Type*>* _typeCache; // 0x10
 		static ::Newtonsoft::Json::Serialization::DefaultSerializationBinder** StaticGet_Instance()
 		{
-			return (::Newtonsoft::Json::Serialization::DefaultSerializationBinder**)UnitySDK::FromName("Newtonsoft.Json.Serialization", "DefaultSerializationBinder")->GetStaticField(0x2AE40);
+			return (::Newtonsoft::Json::Serialization::DefaultSerializationBinder**)UnitySDK::FromName("Newtonsoft.Json.Serialization", "DefaultSerializationBinder")->GetStaticField(0x2AFF0);
 		}
 
 		::System::Void _ctor()

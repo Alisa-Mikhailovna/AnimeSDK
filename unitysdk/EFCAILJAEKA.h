@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EFCAILJAEKA_CTOR_OFFSET UNITYSDK_OFFSET(0x148081C0)
+#define EFCAILJAEKA_CTOR_OFFSET UNITYSDK_OFFSET(0x162E1370)
 
-inline static constexpr unsigned int EFCAILJAEKA_TypeDefinitionIndex = 84061;
+inline static constexpr unsigned int EFCAILJAEKA_TypeDefinitionIndex = 86721;
 
 	class EFCAILJAEKA : public ::System::Object
 	{

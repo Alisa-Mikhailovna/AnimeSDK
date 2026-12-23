@@ -5,14 +5,13 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MMTMANAGER___C__DISPLAYCLASS13_2_CTOR_OFFSET UNITYSDK_OFFSET(0x1D02C2B0)
-#define MIHOYO_SDK_MMTMANAGER___C__DISPLAYCLASS13_2__CREATEMMT_B__1_OFFSET UNITYSDK_OFFSET(0x1D02C400)
+#define MIHOYO_SDK_MMTMANAGER___C__DISPLAYCLASS13_2_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE66EF0)
+#define MIHOYO_SDK_MMTMANAGER___C__DISPLAYCLASS13_2__CREATEMMT_B__1_OFFSET UNITYSDK_OFFSET(0x1DE67040)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MmtManager___c__DisplayClass13_2_TypeDefinitionIndex = 8048;
+	inline static constexpr unsigned int MmtManager___c__DisplayClass13_2_TypeDefinitionIndex = 8091;
 
-	template <typename T1, typename T2>
 	class MmtManager___c__DisplayClass13_2 : public ::System::Object
 	{
 	public:

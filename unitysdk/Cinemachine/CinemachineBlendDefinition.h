@@ -3,13 +3,13 @@
 #include "unitysdk/Cinemachine/CinemachineBlendDefinition_Style.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define CINEMACHINE_CINEMACHINEBLENDDEFINITION_CREATESTANDARDCURVES_OFFSET UNITYSDK_OFFSET(0x3058B90)
-#define CINEMACHINE_CINEMACHINEBLENDDEFINITION_CTOR_OFFSET UNITYSDK_OFFSET(0x3058B70)
-#define CINEMACHINE_CINEMACHINEBLENDDEFINITION_GET_BLENDCURVE_OFFSET UNITYSDK_OFFSET(0x3058BA0)
+#define CINEMACHINE_CINEMACHINEBLENDDEFINITION_CREATESTANDARDCURVES_OFFSET UNITYSDK_OFFSET(0x3081320)
+#define CINEMACHINE_CINEMACHINEBLENDDEFINITION_CTOR_OFFSET UNITYSDK_OFFSET(0x3081300)
+#define CINEMACHINE_CINEMACHINEBLENDDEFINITION_GET_BLENDCURVE_OFFSET UNITYSDK_OFFSET(0x3081330)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineBlendDefinition_TypeDefinitionIndex = 40732;
+	inline static constexpr unsigned int CinemachineBlendDefinition_TypeDefinitionIndex = 41391;
 
 	struct alignas(8) CinemachineBlendDefinition
 	{
@@ -18,7 +18,7 @@ namespace Cinemachine
 		::UnityEngine::AnimationCurve* m_CustomCurve; // 0x18
 		static ::Il2CppArray<::UnityEngine::AnimationCurve*>** StaticGet_sStandardCurves()
 		{
-			return (::Il2CppArray<::UnityEngine::AnimationCurve*>**)UnitySDK::FromName("Cinemachine", "CinemachineBlendDefinition")->GetStaticField(0x53B40);
+			return (::Il2CppArray<::UnityEngine::AnimationCurve*>**)UnitySDK::FromName("Cinemachine", "CinemachineBlendDefinition")->GetStaticField(0x20B80);
 		}
 
 		::System::Void _ctor(::Cinemachine::CinemachineBlendDefinition_Style a1, ::System::Single a2)

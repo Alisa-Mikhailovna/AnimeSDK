@@ -6,10 +6,10 @@
 class HGGJJOGGCFG;
 class LAJCPEFEOPN;
 
-#define HGGJJOGGCFG___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE6B70)
-#define HGGJJOGGCFG___C__DISPLAYCLASS9_0___SPAWNMEMBER_B__0_OFFSET UNITYSDK_OFFSET(0x16BE8EB0)
+#define HGGJJOGGCFG___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1775ACA0)
+#define HGGJJOGGCFG___C__DISPLAYCLASS9_0___SPAWNMEMBER_B__0_OFFSET UNITYSDK_OFFSET(0x1775D0A0)
 
-inline static constexpr unsigned int HGGJJOGGCFG___c__DisplayClass9_0_TypeDefinitionIndex = 71293;
+inline static constexpr unsigned int HGGJJOGGCFG___c__DisplayClass9_0_TypeDefinitionIndex = 72499;
 
 	class HGGJJOGGCFG___c__DisplayClass9_0 : public ::System::Object
 	{

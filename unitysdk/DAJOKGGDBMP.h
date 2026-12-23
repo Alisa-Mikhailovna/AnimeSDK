@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define DAJOKGGDBMP_CTOR_OFFSET UNITYSDK_OFFSET(0xE9286E0)
+#define DAJOKGGDBMP_CTOR_OFFSET UNITYSDK_OFFSET(0xF5B17D0)
 
-inline static constexpr unsigned int DAJOKGGDBMP_TypeDefinitionIndex = 62529;
+inline static constexpr unsigned int DAJOKGGDBMP_TypeDefinitionIndex = 63690;
 
 	class DAJOKGGDBMP : public ::System::Exception
 	{

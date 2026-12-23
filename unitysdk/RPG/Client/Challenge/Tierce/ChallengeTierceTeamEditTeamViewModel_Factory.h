@@ -8,19 +8,19 @@ namespace RPG::Client::Challenge::Tierce { class ChallengeTierceStageViewModel_F
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceTeamEditTeamViewModel; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCETEAMEDITTEAMVIEWMODEL_FACTORY_CREATEALL_OFFSET UNITYSDK_OFFSET(0xD2D3CF0)
-#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCETEAMEDITTEAMVIEWMODEL_FACTORY_CREATEONE_OFFSET UNITYSDK_OFFSET(0xD2D3C20)
-#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCETEAMEDITTEAMVIEWMODEL_FACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xD2D3C10)
+#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCETEAMEDITTEAMVIEWMODEL_FACTORY_CREATEALL_OFFSET UNITYSDK_OFFSET(0xDC0BC80)
+#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCETEAMEDITTEAMVIEWMODEL_FACTORY_CREATEONE_OFFSET UNITYSDK_OFFSET(0xDC0BBB0)
+#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCETEAMEDITTEAMVIEWMODEL_FACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xDC0BBA0)
 
 namespace RPG::Client::Challenge::Tierce
 {
-	inline static constexpr unsigned int ChallengeTierceTeamEditTeamViewModel_Factory_TypeDefinitionIndex = 84408;
+	inline static constexpr unsigned int ChallengeTierceTeamEditTeamViewModel_Factory_TypeDefinitionIndex = 87080;
 
 	class ChallengeTierceTeamEditTeamViewModel_Factory : public ::System::Object
 	{
 	public:
-		::RPG::Client::Challenge::Tierce::ChallengeTierceStageViewModel_Factory* _StageFactory; // 0x10
-		::EFCKAAKHBKG* _AvatarQueryService; // 0x18
+		::EFCKAAKHBKG* _AvatarQueryService; // 0x10
+		::RPG::Client::Challenge::Tierce::ChallengeTierceStageViewModel_Factory* _StageFactory; // 0x18
 		::ACNNMGIJMFK* _TeamConflictCheckService; // 0x20
 		::System::Void _ctor(::EFCKAAKHBKG* a1, ::RPG::Client::Challenge::Tierce::ChallengeTierceStageViewModel_Factory* a2, ::ACNNMGIJMFK* a3)
 		{

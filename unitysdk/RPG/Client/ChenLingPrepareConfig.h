@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_CHENLINGPREPARECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD43DEE0)
+#define RPG_CLIENT_CHENLINGPREPARECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDD2B0D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChenLingPrepareConfig_TypeDefinitionIndex = 74546;
+	inline static constexpr unsigned int ChenLingPrepareConfig_TypeDefinitionIndex = 75757;
 
 	class ChenLingPrepareConfig : public ::UnityEngine::MonoBehaviour
 	{

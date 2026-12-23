@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComplexAIStrategy_TypeDefinitionIndex = 55497;
+	inline static constexpr unsigned int ComplexAIStrategy_TypeDefinitionIndex = 56626;
 
 	enum class ComplexAIStrategy : ::System::Byte
 	{

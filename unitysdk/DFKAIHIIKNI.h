@@ -5,10 +5,10 @@ class FKLECLLJCEH;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DFKAIHIIKNI_CTOR_OFFSET UNITYSDK_OFFSET(0xF191A50)
-#define DFKAIHIIKNI_GET_DESC_OFFSET UNITYSDK_OFFSET(0xF191740)
+#define DFKAIHIIKNI_CTOR_OFFSET UNITYSDK_OFFSET(0xFE1D3A0)
+#define DFKAIHIIKNI_GET_DESC_OFFSET UNITYSDK_OFFSET(0xFE1D090)
 
-inline static constexpr unsigned int DFKAIHIIKNI_TypeDefinitionIndex = 82443;
+inline static constexpr unsigned int DFKAIHIIKNI_TypeDefinitionIndex = 84353;
 
 	class DFKAIHIIKNI : public ::System::Object
 	{

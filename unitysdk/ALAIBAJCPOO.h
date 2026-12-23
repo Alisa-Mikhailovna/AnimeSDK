@@ -11,23 +11,23 @@ namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ALAIBAJCPOO_BKCPMPMKLFI_OFFSET UNITYSDK_OFFSET(0x163C6AE0)
-#define ALAIBAJCPOO_CTOR_OFFSET UNITYSDK_OFFSET(0x163C6410)
-#define ALAIBAJCPOO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x163C6740)
-#define ALAIBAJCPOO_DOONENTER_OFFSET UNITYSDK_OFFSET(0x163C6630)
-#define ALAIBAJCPOO_DOONEXIT_OFFSET UNITYSDK_OFFSET(0x163C66B0)
-#define ALAIBAJCPOO_JPLENOOFHJN_OFFSET UNITYSDK_OFFSET(0x163C6A80)
-#define ALAIBAJCPOO_LEGCGKADCBO_OFFSET UNITYSDK_OFFSET(0x163C6810)
+#define ALAIBAJCPOO_BKCPMPMKLFI_OFFSET UNITYSDK_OFFSET(0x16D3C890)
+#define ALAIBAJCPOO_CTOR_OFFSET UNITYSDK_OFFSET(0x16D3C1E0)
+#define ALAIBAJCPOO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16D3C510)
+#define ALAIBAJCPOO_DOONENTER_OFFSET UNITYSDK_OFFSET(0x16D3C400)
+#define ALAIBAJCPOO_DOONEXIT_OFFSET UNITYSDK_OFFSET(0x16D3C480)
+#define ALAIBAJCPOO_JPLENOOFHJN_OFFSET UNITYSDK_OFFSET(0x16D3C830)
+#define ALAIBAJCPOO_LEGCGKADCBO_OFFSET UNITYSDK_OFFSET(0x16D3C5E0)
 
-inline static constexpr unsigned int ALAIBAJCPOO_TypeDefinitionIndex = 81651;
+inline static constexpr unsigned int ALAIBAJCPOO_TypeDefinitionIndex = 83556;
 
 	class ALAIBAJCPOO : public ::FKHGEDHCPHJ
 	{
 	public:
-		::System::Action* FFKBFPKEPEN; // 0xC8
-		::System::Action* NMPLHCJKEOI; // 0xD0
-		::Il2CppArray<::RPG::GameCore::EntityType>* CCILDEPLEFF; // 0xD8
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>* DANLMFFLFLH; // 0xE0
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>* DANLMFFLFLH; // 0xC8
+		::Il2CppArray<::RPG::GameCore::EntityType>* CCILDEPLEFF; // 0xD0
+		::System::Action* NMPLHCJKEOI; // 0xD8
+		::System::Action* FFKBFPKEPEN; // 0xE0
 		::System::Boolean GFAMGLFOMGI; // 0xE8
 		::System::Boolean INNLLCMIDFK; // 0xE9
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::System::Int32 a2, ::Il2CppArray<::RPG::GameCore::OptionTriggerInfo*>* a3, ::Il2CppArray<::System::Action*>* a4, ::System::Func_1<::System::Boolean>* a5)

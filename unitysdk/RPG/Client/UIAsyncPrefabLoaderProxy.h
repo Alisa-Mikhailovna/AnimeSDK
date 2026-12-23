@@ -5,13 +5,13 @@ namespace RPG::Client { class IAssetOperation; }
 namespace RPG::Client { class UIAsyncPrefabLoaderProxy; }
 namespace RPG::Client { class UIPrefabLoader; }
 
-#define RPG_CLIENT_UIASYNCPREFABLOADERPROXY_CREATE_OFFSET UNITYSDK_OFFSET(0xEDED370)
-#define RPG_CLIENT_UIASYNCPREFABLOADERPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xEDED3E0)
-#define RPG_CLIENT_UIASYNCPREFABLOADERPROXY_TRYCANCELASYNCLOAD_OFFSET UNITYSDK_OFFSET(0xEDED3F0)
+#define RPG_CLIENT_UIASYNCPREFABLOADERPROXY_CREATE_OFFSET UNITYSDK_OFFSET(0xF7E7570)
+#define RPG_CLIENT_UIASYNCPREFABLOADERPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xF7E75E0)
+#define RPG_CLIENT_UIASYNCPREFABLOADERPROXY_TRYCANCELASYNCLOAD_OFFSET UNITYSDK_OFFSET(0xF7E75F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIAsyncPrefabLoaderProxy_TypeDefinitionIndex = 75136;
+	inline static constexpr unsigned int UIAsyncPrefabLoaderProxy_TypeDefinitionIndex = 76363;
 
 	class UIAsyncPrefabLoaderProxy : public ::System::Object
 	{

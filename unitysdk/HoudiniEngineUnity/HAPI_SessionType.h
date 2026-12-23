@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_SessionType_TypeDefinitionIndex = 41426;
+	inline static constexpr unsigned int HAPI_SessionType_TypeDefinitionIndex = 42084;
 
 	enum class HAPI_SessionType : ::System::Int32
 	{

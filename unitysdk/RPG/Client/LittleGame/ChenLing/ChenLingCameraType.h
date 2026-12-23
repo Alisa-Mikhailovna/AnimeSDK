@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChenLing
 {
-	inline static constexpr unsigned int ChenLingCameraType_TypeDefinitionIndex = 44813;
+	inline static constexpr unsigned int ChenLingCameraType_TypeDefinitionIndex = 45510;
 
 	enum class ChenLingCameraType : ::System::Int32
 	{

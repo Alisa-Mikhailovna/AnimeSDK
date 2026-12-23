@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NodeGraphCheckConfig; }
 
-#define RPG_GAMECORE_NODEGRAPHCHECKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF2090)
-#define RPG_GAMECORE_NODEGRAPHCHECKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF2050)
+#define RPG_GAMECORE_NODEGRAPHCHECKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99C6A0)
+#define RPG_GAMECORE_NODEGRAPHCHECKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99C660)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NodeGraphCheckConfig_TypeDefinitionIndex = 16614;
+	inline static constexpr unsigned int NodeGraphCheckConfig_TypeDefinitionIndex = 17049;
 
 	class NodeGraphCheckConfig : public ::RPG::GameCore::JsonConfig
 	{

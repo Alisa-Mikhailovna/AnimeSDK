@@ -5,9 +5,9 @@ class OCMIHMKBAAA;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PNDFLJFPBBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D652FE0)
+#define PNDFLJFPBBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E496120)
 
-inline static constexpr unsigned int PNDFLJFPBBE_TypeDefinitionIndex = 42375;
+inline static constexpr unsigned int PNDFLJFPBBE_TypeDefinitionIndex = 43020;
 
 	class PNDFLJFPBBE : public ::System::Object
 	{

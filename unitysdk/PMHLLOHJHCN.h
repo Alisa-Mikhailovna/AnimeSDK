@@ -5,12 +5,12 @@ namespace RPG::GameCore { class TargetSortByModifierStatusCount; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PMHLLOHJHCN_COMPARE_OFFSET UNITYSDK_OFFSET(0xCC4C520)
-#define PMHLLOHJHCN_CTOR_OFFSET UNITYSDK_OFFSET(0xCC4C500)
-#define PMHLLOHJHCN_JIGJDOFEJMI_OFFSET UNITYSDK_OFFSET(0xCC4C620)
-#define PMHLLOHJHCN_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCC4C670)
+#define PMHLLOHJHCN_COMPARE_OFFSET UNITYSDK_OFFSET(0xD4773E0)
+#define PMHLLOHJHCN_CTOR_OFFSET UNITYSDK_OFFSET(0xD4773C0)
+#define PMHLLOHJHCN_JIGJDOFEJMI_OFFSET UNITYSDK_OFFSET(0xD4774E0)
+#define PMHLLOHJHCN_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xD477530)
 
-inline static constexpr unsigned int PMHLLOHJHCN_TypeDefinitionIndex = 60452;
+inline static constexpr unsigned int PMHLLOHJHCN_TypeDefinitionIndex = 61588;
 
 	class PMHLLOHJHCN
 	{

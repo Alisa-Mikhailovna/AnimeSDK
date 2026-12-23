@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ToastHintItem_Status_TypeDefinitionIndex = 75065;
+	inline static constexpr unsigned int ToastHintItem_Status_TypeDefinitionIndex = 76292;
 
 	enum class ToastHintItem_Status : ::System::Int32
 	{

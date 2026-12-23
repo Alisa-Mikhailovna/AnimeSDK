@@ -4,13 +4,13 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_FULLBODY_IKSOLVER_NODE_CTOR_1_OFFSET UNITYSDK_OFFSET(0xDA05670)
-#define RPG_CLIENT_FULLBODY_IKSOLVER_NODE_CTOR_2_OFFSET UNITYSDK_OFFSET(0xDA05690)
-#define RPG_CLIENT_FULLBODY_IKSOLVER_NODE_CTOR_OFFSET UNITYSDK_OFFSET(0xDA05650)
+#define RPG_CLIENT_FULLBODY_IKSOLVER_NODE_CTOR_1_OFFSET UNITYSDK_OFFSET(0xE375740)
+#define RPG_CLIENT_FULLBODY_IKSOLVER_NODE_CTOR_2_OFFSET UNITYSDK_OFFSET(0xE390860)
+#define RPG_CLIENT_FULLBODY_IKSOLVER_NODE_CTOR_OFFSET UNITYSDK_OFFSET(0xE390840)
 
 namespace RPG::Client::FullBody
 {
-	inline static constexpr unsigned int IKSolver_Node_TypeDefinitionIndex = 76406;
+	inline static constexpr unsigned int IKSolver_Node_TypeDefinitionIndex = 77650;
 
 	class IKSolver_Node : public ::RPG::Client::FullBody::IKSolver_Point
 	{

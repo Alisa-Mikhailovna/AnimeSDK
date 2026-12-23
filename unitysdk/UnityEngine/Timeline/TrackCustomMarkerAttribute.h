@@ -3,12 +3,12 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define UNITYENGINE_TIMELINE_TRACKCUSTOMMARKERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20658D70)
-#define UNITYENGINE_TIMELINE_TRACKCUSTOMMARKERATTRIBUTE_SUPPORTTRACKTYPE_OFFSET UNITYSDK_OFFSET(0x20658D80)
+#define UNITYENGINE_TIMELINE_TRACKCUSTOMMARKERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21550680)
+#define UNITYENGINE_TIMELINE_TRACKCUSTOMMARKERATTRIBUTE_SUPPORTTRACKTYPE_OFFSET UNITYSDK_OFFSET(0x21550690)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TrackCustomMarkerAttribute_TypeDefinitionIndex = 39732;
+	inline static constexpr unsigned int TrackCustomMarkerAttribute_TypeDefinitionIndex = 40391;
 
 	class TrackCustomMarkerAttribute : public ::System::Attribute
 	{

@@ -4,12 +4,12 @@
 namespace RPG::Client::ChenLingFes { class ChenLingFesGameplayWindow; }
 namespace RPG::UINavigation { class UINavigationZone; }
 
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESGAMEPLAYWINDOW___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD41FC90)
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESGAMEPLAYWINDOW___C__DISPLAYCLASS67_0___TRYFOCUSOPERATEITEMNAVIGATION_B__0_OFFSET UNITYSDK_OFFSET(0xD420A90)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESGAMEPLAYWINDOW___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD0CBD0)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESGAMEPLAYWINDOW___C__DISPLAYCLASS67_0___TRYFOCUSOPERATEITEMNAVIGATION_B__0_OFFSET UNITYSDK_OFFSET(0xDD0D9E0)
 
 namespace RPG::Client::ChenLingFes
 {
-	inline static constexpr unsigned int ChenLingFesGameplayWindow___c__DisplayClass67_0_TypeDefinitionIndex = 84115;
+	inline static constexpr unsigned int ChenLingFesGameplayWindow___c__DisplayClass67_0_TypeDefinitionIndex = 86775;
 
 	class ChenLingFesGameplayWindow___c__DisplayClass67_0 : public ::System::Object
 	{

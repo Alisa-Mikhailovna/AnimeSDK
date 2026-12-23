@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CreateAttachPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HIJCNGFINFE_CTOR_OFFSET UNITYSDK_OFFSET(0x16C39DF0)
-#define HIJCNGFINFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C39E20)
+#define HIJCNGFINFE_CTOR_OFFSET UNITYSDK_OFFSET(0x177B23A0)
+#define HIJCNGFINFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177B23D0)
 
-inline static constexpr unsigned int HIJCNGFINFE_TypeDefinitionIndex = 56150;
+inline static constexpr unsigned int HIJCNGFINFE_TypeDefinitionIndex = 57279;
 
 	class HIJCNGFINFE
 	{

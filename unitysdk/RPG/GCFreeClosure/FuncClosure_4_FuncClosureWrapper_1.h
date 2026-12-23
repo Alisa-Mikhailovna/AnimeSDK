@@ -7,7 +7,7 @@ namespace RPG::GCFreeClosure { template <typename T1, typename T2, typename T3, 
 
 namespace RPG::GCFreeClosure
 {
-	inline static constexpr unsigned int FuncClosure_4_FuncClosureWrapper_1_TypeDefinitionIndex = 6483;
+	inline static constexpr unsigned int FuncClosure_4_FuncClosureWrapper_1_TypeDefinitionIndex = 6496;
 
 	template <typename T1, typename T2, typename T3, typename T4>
 	class FuncClosure_4_FuncClosureWrapper_1 : public ::System::Object

@@ -4,12 +4,12 @@
 namespace RPG::GameCore { class PhotoGraphLogoConfig; }
 namespace System { class String; }
 
-#define RPG_CLIENT_PHOTOGRAPHMODULE___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE5565F0)
-#define RPG_CLIENT_PHOTOGRAPHMODULE___C__DISPLAYCLASS11_0__GETLOGOCONFIG_B__0_OFFSET UNITYSDK_OFFSET(0xE557270)
+#define RPG_CLIENT_PHOTOGRAPHMODULE___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEF0DA60)
+#define RPG_CLIENT_PHOTOGRAPHMODULE___C__DISPLAYCLASS11_0__GETLOGOCONFIG_B__0_OFFSET UNITYSDK_OFFSET(0xEF0E680)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphModule___c__DisplayClass11_0_TypeDefinitionIndex = 68396;
+	inline static constexpr unsigned int PhotoGraphModule___c__DisplayClass11_0_TypeDefinitionIndex = 69588;
 
 	class PhotoGraphModule___c__DisplayClass11_0 : public ::System::Object
 	{

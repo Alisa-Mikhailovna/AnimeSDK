@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAcfDebug_CategoryInfo_TypeDefinitionIndex = 41153;
+	inline static constexpr unsigned int CriAtomExAcfDebug_CategoryInfo_TypeDefinitionIndex = 41811;
 
 	struct alignas(8) CriAtomExAcfDebug_CategoryInfo
 	{

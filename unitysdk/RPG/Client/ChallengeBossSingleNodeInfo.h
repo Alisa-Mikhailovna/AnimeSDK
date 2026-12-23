@@ -13,27 +13,27 @@ namespace RPG::Client { class ChallengeTeamInfo; }
 namespace RPG::Client { class MonsterData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_CREATE_OFFSET UNITYSDK_OFFSET(0xD2DA700)
-#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD2DEF90)
-#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_GETAVATARDATALIST_OFFSET UNITYSDK_OFFSET(0xD2DEFA0)
-#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_SYNC_OFFSET UNITYSDK_OFFSET(0xD2DB4E0)
-#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_TRYGETAVATARDATA_OFFSET UNITYSDK_OFFSET(0xD2DB700)
-#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_UPDATEBATTLERESULT_OFFSET UNITYSDK_OFFSET(0xD2DBA00)
+#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_CREATE_OFFSET UNITYSDK_OFFSET(0xDC11FC0)
+#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDC16670)
+#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_GETAVATARDATALIST_OFFSET UNITYSDK_OFFSET(0xDC16680)
+#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_SYNC_OFFSET UNITYSDK_OFFSET(0xDC12990)
+#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_TRYGETAVATARDATA_OFFSET UNITYSDK_OFFSET(0xDC12BB0)
+#define RPG_CLIENT_CHALLENGEBOSSSINGLENODEINFO_UPDATEBATTLERESULT_OFFSET UNITYSDK_OFFSET(0xDC12EB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChallengeBossSingleNodeInfo_TypeDefinitionIndex = 64519;
+	inline static constexpr unsigned int ChallengeBossSingleNodeInfo_TypeDefinitionIndex = 65701;
 
 	class ChallengeBossSingleNodeInfo : public ::System::Object
 	{
 	public:
-		::RPG::Client::ChallengeTeamInfo* TeamInfo; // 0x10
-		::RPG::Client::MonsterData* MonsterData; // 0x18
-		::System::UInt32 BuffID; // 0x20
-		::System::Boolean HasBeenChallenged; // 0x24
-		::System::Boolean IsPass; // 0x25
-		::System::Boolean HasTeamInfo; // 0x26
+		::RPG::Client::MonsterData* MonsterData; // 0x10
+		::RPG::Client::ChallengeTeamInfo* TeamInfo; // 0x18
+		::System::Boolean HasTeamInfo; // 0x20
+		::System::Boolean IsPass; // 0x21
+		::System::Boolean HasBeenChallenged; // 0x22
 		::System::Byte _padding0[0x1];
+		::System::UInt32 BuffID; // 0x24
 		::System::UInt32 MaxScore; // 0x28
 		::System::Void _ctor()
 		{

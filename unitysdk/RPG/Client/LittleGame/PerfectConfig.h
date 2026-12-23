@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_LITTLEGAME_PERFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCC3D0)
+#define RPG_CLIENT_LITTLEGAME_PERFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA26940)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int PerfectConfig_TypeDefinitionIndex = 43296;
+	inline static constexpr unsigned int PerfectConfig_TypeDefinitionIndex = 43944;
 
 	class PerfectConfig : public ::System::Object
 	{

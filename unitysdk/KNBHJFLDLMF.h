@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FinishTarotBookTalk; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KNBHJFLDLMF_CTOR_OFFSET UNITYSDK_OFFSET(0xBDC6830)
-#define KNBHJFLDLMF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDC6860)
+#define KNBHJFLDLMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC4CF210)
+#define KNBHJFLDLMF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4CF240)
 
-inline static constexpr unsigned int KNBHJFLDLMF_TypeDefinitionIndex = 59363;
+inline static constexpr unsigned int KNBHJFLDLMF_TypeDefinitionIndex = 60497;
 
 	class KNBHJFLDLMF
 	{

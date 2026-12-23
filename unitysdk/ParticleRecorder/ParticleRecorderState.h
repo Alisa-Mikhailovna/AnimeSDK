@@ -3,7 +3,7 @@
 
 namespace ParticleRecorder
 {
-	inline static constexpr unsigned int ParticleRecorderState_TypeDefinitionIndex = 38415;
+	inline static constexpr unsigned int ParticleRecorderState_TypeDefinitionIndex = 39075;
 
 	enum class ParticleRecorderState : ::System::Int32
 	{

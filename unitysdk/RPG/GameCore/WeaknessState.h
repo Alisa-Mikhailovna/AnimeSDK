@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WeaknessState_TypeDefinitionIndex = 58962;
+	inline static constexpr unsigned int WeaknessState_TypeDefinitionIndex = 60093;
 
 	enum class WeaknessState : ::System::Int32
 	{

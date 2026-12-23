@@ -4,23 +4,23 @@
 class KBDDNMNIHIG;
 namespace RPG::GameCore { class DeviceSettingConfig; }
 
-#define EDLEPBPAPDN_BEKDECABOKI_OFFSET UNITYSDK_OFFSET(0x140E7800)
-#define EDLEPBPAPDN_FFEDKCEDHIL_OFFSET UNITYSDK_OFFSET(0x140E77A0)
-#define EDLEPBPAPDN_ODPAPLIIDDD_OFFSET UNITYSDK_OFFSET(0x140E7500)
+#define EDLEPBPAPDN_BEKDECABOKI_OFFSET UNITYSDK_OFFSET(0x15D13BB0)
+#define EDLEPBPAPDN_FFEDKCEDHIL_OFFSET UNITYSDK_OFFSET(0x15D13B50)
+#define EDLEPBPAPDN_ODPAPLIIDDD_OFFSET UNITYSDK_OFFSET(0x15D138E0)
 
-inline static constexpr unsigned int EDLEPBPAPDN_TypeDefinitionIndex = 70231;
+inline static constexpr unsigned int EDLEPBPAPDN_TypeDefinitionIndex = 71433;
 
 	class EDLEPBPAPDN : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::DeviceSettingConfig** StaticGet_KGKBIIIAJCL()
 		{
-			return (::RPG::GameCore::DeviceSettingConfig**)UnitySDK::FromName("", "EDLEPBPAPDN")->GetStaticField(0x73330);
+			return (::RPG::GameCore::DeviceSettingConfig**)UnitySDK::FromName("", "EDLEPBPAPDN")->GetStaticField(0x6C870);
 		}
 
 		static ::KBDDNMNIHIG** StaticGet_HMPDKCFLOFJ()
 		{
-			return (::KBDDNMNIHIG**)UnitySDK::FromName("", "EDLEPBPAPDN")->GetStaticField(0x73338);
+			return (::KBDDNMNIHIG**)UnitySDK::FromName("", "EDLEPBPAPDN")->GetStaticField(0x6C878);
 		}
 
 		static ::System::Void ODPAPLIIDDD()

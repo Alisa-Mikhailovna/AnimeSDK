@@ -8,34 +8,34 @@ namespace System::Diagnostics { class StackTrace; }
 namespace System::Reflection { class MethodBase; }
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_APPENDHYPERLINK_OFFSET UNITYSDK_OFFSET(0x203CD430)
-#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_BEAUTIFYTYPE_OFFSET UNITYSDK_OFFSET(0x203CC950)
-#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_CCTOR_OFFSET UNITYSDK_OFFSET(0x203CD690)
-#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_CLEANUPASYNCSTACKTRACE_OFFSET UNITYSDK_OFFSET(0x203CAFA0)
-#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_IGNORELINE_OFFSET UNITYSDK_OFFSET(0x203CBD40)
-#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_ISASYNC_OFFSET UNITYSDK_OFFSET(0x203CC030)
-#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_TRYRESOLVESTATEMACHINEMETHOD_OFFSET UNITYSDK_OFFSET(0x203CC160)
+#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_APPENDHYPERLINK_OFFSET UNITYSDK_OFFSET(0x212C6710)
+#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_BEAUTIFYTYPE_OFFSET UNITYSDK_OFFSET(0x212C5C50)
+#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_CCTOR_OFFSET UNITYSDK_OFFSET(0x212C6970)
+#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_CLEANUPASYNCSTACKTRACE_OFFSET UNITYSDK_OFFSET(0x212C42A0)
+#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_IGNORELINE_OFFSET UNITYSDK_OFFSET(0x212C5040)
+#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_ISASYNC_OFFSET UNITYSDK_OFFSET(0x212C5330)
+#define CYSHARP_THREADING_TASKS_INTERNAL_DIAGNOSTICSEXTENSIONS_TRYRESOLVESTATEMACHINEMETHOD_OFFSET UNITYSDK_OFFSET(0x212C5460)
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int DiagnosticsExtensions_TypeDefinitionIndex = 39586;
+	inline static constexpr unsigned int DiagnosticsExtensions_TypeDefinitionIndex = 40245;
 
 	class DiagnosticsExtensions : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>** StaticGet_builtInTypeNames()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("Cysharp.Threading.Tasks.Internal", "DiagnosticsExtensions")->GetStaticField(0x36B10);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("Cysharp.Threading.Tasks.Internal", "DiagnosticsExtensions")->GetStaticField(0xD520);
 		}
 
 		static ::System::Text::RegularExpressions::Regex** StaticGet_typeBeautifyRegex()
 		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("Cysharp.Threading.Tasks.Internal", "DiagnosticsExtensions")->GetStaticField(0x36B18);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("Cysharp.Threading.Tasks.Internal", "DiagnosticsExtensions")->GetStaticField(0xD528);
 		}
 
 		static ::System::Boolean* StaticGet_displayFilenames()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("Cysharp.Threading.Tasks.Internal", "DiagnosticsExtensions")->GetStaticField(0xBB70);
+			return (::System::Boolean*)UnitySDK::FromName("Cysharp.Threading.Tasks.Internal", "DiagnosticsExtensions")->GetStaticField(0x50D0);
 		}
 
 		static ::System::Void _cctor()

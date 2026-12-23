@@ -4,10 +4,10 @@
 class ADDNEJFFFJB;
 namespace UnityEngine { class RectTransform; }
 
-#define DNLGLOEJLBN_CFEEHOEFHHO_OFFSET UNITYSDK_OFFSET(0x12DD0C90)
-#define DNLGLOEJLBN_IKNMBGBHGIJ_OFFSET UNITYSDK_OFFSET(0x12DD0DE0)
+#define DNLGLOEJLBN_CFEEHOEFHHO_OFFSET UNITYSDK_OFFSET(0x13E85A70)
+#define DNLGLOEJLBN_IKNMBGBHGIJ_OFFSET UNITYSDK_OFFSET(0x13E85BF0)
 
-inline static constexpr unsigned int DNLGLOEJLBN_TypeDefinitionIndex = 70939;
+inline static constexpr unsigned int DNLGLOEJLBN_TypeDefinitionIndex = 72143;
 
 	class DNLGLOEJLBN : public ::System::Object
 	{

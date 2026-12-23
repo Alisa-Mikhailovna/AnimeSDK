@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PayVendor_TypeDefinitionIndex = 8108;
+	inline static constexpr unsigned int PayVendor_TypeDefinitionIndex = 8152;
 
 	enum class PayVendor : ::System::Int32
 	{

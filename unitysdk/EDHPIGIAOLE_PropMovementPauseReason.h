@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EDHPIGIAOLE_PropMovementPauseReason_TypeDefinitionIndex = 58639;
+inline static constexpr unsigned int EDHPIGIAOLE_PropMovementPauseReason_TypeDefinitionIndex = 59770;
 
 	enum class EDHPIGIAOLE_PropMovementPauseReason : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace SRDebugger::UI::Other
 {
-	inline static constexpr unsigned int IEnableTab_TypeDefinitionIndex = 38936;
+	inline static constexpr unsigned int IEnableTab_TypeDefinitionIndex = 39595;
 
 	class IEnableTab
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinCardCasterSource_TypeDefinitionIndex = 18316;
+	inline static constexpr unsigned int FateRinCardCasterSource_TypeDefinitionIndex = 18936;
 
 	enum class FateRinCardCasterSource : ::System::Int32
 	{

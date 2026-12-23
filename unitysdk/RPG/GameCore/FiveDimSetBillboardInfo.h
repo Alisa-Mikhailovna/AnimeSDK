@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimSetBillboardInfo; }
 
-#define RPG_GAMECORE_FIVEDIMSETBILLBOARDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E3830)
-#define RPG_GAMECORE_FIVEDIMSETBILLBOARDINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8E3600)
+#define RPG_GAMECORE_FIVEDIMSETBILLBOARDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7780D0)
+#define RPG_GAMECORE_FIVEDIMSETBILLBOARDINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F777EA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSetBillboardInfo_TypeDefinitionIndex = 21824;
+	inline static constexpr unsigned int FiveDimSetBillboardInfo_TypeDefinitionIndex = 22471;
 
 	class FiveDimSetBillboardInfo : public ::RPG::GameCore::JsonConfig
 	{

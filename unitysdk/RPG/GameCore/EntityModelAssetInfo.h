@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EntityModelAssetInfo; }
 
-#define RPG_GAMECORE_ENTITYMODELASSETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E885670)
-#define RPG_GAMECORE_ENTITYMODELASSETINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E885630)
+#define RPG_GAMECORE_ENTITYMODELASSETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F71A7C0)
+#define RPG_GAMECORE_ENTITYMODELASSETINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F71A780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityModelAssetInfo_TypeDefinitionIndex = 19402;
+	inline static constexpr unsigned int EntityModelAssetInfo_TypeDefinitionIndex = 20029;
 
 	class EntityModelAssetInfo : public ::RPG::GameCore::JsonConfig
 	{

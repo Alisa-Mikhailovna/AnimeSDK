@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define SPINESKELETONFLIPBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA6770)
+#define SPINESKELETONFLIPBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x20EA1C80)
 
-inline static constexpr unsigned int SpineSkeletonFlipBehaviour_TypeDefinitionIndex = 46930;
+inline static constexpr unsigned int SpineSkeletonFlipBehaviour_TypeDefinitionIndex = 47758;
 
 	class SpineSkeletonFlipBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

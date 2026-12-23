@@ -5,11 +5,11 @@ namespace RPG::QA::ProfilePipeline::RPGLuaProfiler { class FrameSample; }
 namespace RPG::QA::ProfilePipeline::RPGLuaProfiler { class SampleResult; }
 namespace System::Collections { class Hashtable; }
 
-#define RPG_QA_PROFILEPIPELINE_RPGLUAPROFILER_FRAMERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xF348100)
+#define RPG_QA_PROFILEPIPELINE_RPGLUAPROFILER_FRAMERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xFD10AE0)
 
 namespace RPG::QA::ProfilePipeline::RPGLuaProfiler
 {
-	inline static constexpr unsigned int FrameResult_TypeDefinitionIndex = 52911;
+	inline static constexpr unsigned int FrameResult_TypeDefinitionIndex = 54023;
 
 	class FrameResult : public ::System::Object
 	{

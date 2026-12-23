@@ -5,23 +5,23 @@ namespace RPG::Client::RelicSmartSuit { class RelicSmartSuitResultRelicInfo; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PNLFNBPLLPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC80430)
-#define PNLFNBPLLPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCC80470)
-#define PNLFNBPLLPC___C___TRYUPDATECACHEDPLANRESULTRELICUID_B__14_0_OFFSET UNITYSDK_OFFSET(0xCC80480)
+#define PNLFNBPLLPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4AC240)
+#define PNLFNBPLLPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD4AC280)
+#define PNLFNBPLLPC___C___TRYUPDATECACHEDPLANRESULTRELICUID_B__14_0_OFFSET UNITYSDK_OFFSET(0xD4AC290)
 
-inline static constexpr unsigned int PNLFNBPLLPC___c_TypeDefinitionIndex = 76543;
+inline static constexpr unsigned int PNLFNBPLLPC___c_TypeDefinitionIndex = 77787;
 
 	class PNLFNBPLLPC___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::RelicSmartSuit::RelicSmartSuitResultRelicInfo*, ::System::UInt32>** StaticGet___9__14_0()
-		{
-			return (::System::Func_2<::RPG::Client::RelicSmartSuit::RelicSmartSuitResultRelicInfo*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73A90);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73A98);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x106D0);
+		}
+
+		static ::System::Func_2<::RPG::Client::RelicSmartSuit::RelicSmartSuitResultRelicInfo*, ::System::UInt32>** StaticGet___9__14_0()
+		{
+			return (::System::Func_2<::RPG::Client::RelicSmartSuit::RelicSmartSuitResultRelicInfo*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x106D8);
 		}
 
 		static ::System::Void _cctor()

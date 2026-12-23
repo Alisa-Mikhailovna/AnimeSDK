@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PFACHJFCILN_PreloadItemState_TypeDefinitionIndex = 60970;
+inline static constexpr unsigned int PFACHJFCILN_PreloadItemState_TypeDefinitionIndex = 62107;
 
 	enum class PFACHJFCILN_PreloadItemState : ::System::Int32
 	{

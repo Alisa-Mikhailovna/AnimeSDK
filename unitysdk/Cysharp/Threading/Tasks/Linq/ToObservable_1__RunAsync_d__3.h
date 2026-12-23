@@ -10,17 +10,17 @@ namespace System { template <typename T> class IObserver_1; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToObservable_1__RunAsync_d__3_TypeDefinitionIndex = 46730;
+	inline static constexpr unsigned int ToObservable_1__RunAsync_d__3_TypeDefinitionIndex = 47558;
 
-	template <typename T1, typename T2, typename T3>
+	template <typename T>
 	struct alignas(8) ToObservable_1__RunAsync_d__3
 	{
 		::System::Int32 __1__state; // 0x0
 		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskVoidMethodBuilder __t__builder; // 0x0
-		::Cysharp::Threading::Tasks::IUniTaskAsyncEnumerable_1<T1>* src; // 0x0
+		::Cysharp::Threading::Tasks::IUniTaskAsyncEnumerable_1<T>* src; // 0x0
 		::System::Threading::CancellationToken cancellationToken; // 0x0
-		::System::IObserver_1<T1>* observer; // 0x0
-		::Cysharp::Threading::Tasks::IUniTaskAsyncEnumerator_1<T1>* _e_5__2; // 0x0
+		::System::IObserver_1<T>* observer; // 0x0
+		::Cysharp::Threading::Tasks::IUniTaskAsyncEnumerator_1<T>* _e_5__2; // 0x0
 		::System::Object* __7__wrap2; // 0x0
 		::System::Int32 __7__wrap3; // 0x0
 		::System::Object* __u__1; // 0x0

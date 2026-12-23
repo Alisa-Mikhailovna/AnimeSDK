@@ -8,32 +8,32 @@ namespace System { template <typename T> class Action_1; }
 namespace WeLing::SDK { class PipeWrapper_OnReceiveData; }
 namespace WeLing::SDK { class PipeWrapper_OnSensorCallbackFun; }
 
-#define WELING_SDK_PIPEWRAPPER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF9E880)
-#define WELING_SDK_PIPEWRAPPER_INITGYRO_OFFSET UNITYSDK_OFFSET(0x1CF9E540)
-#define WELING_SDK_PIPEWRAPPER_INITPIPE_OFFSET UNITYSDK_OFFSET(0x1CF9E450)
-#define WELING_SDK_PIPEWRAPPER_INIT_OFFSET UNITYSDK_OFFSET(0x1CF9E2A0)
-#define WELING_SDK_PIPEWRAPPER_ONSENSORIMP_OFFSET UNITYSDK_OFFSET(0x1CF9E070)
-#define WELING_SDK_PIPEWRAPPER_SENDDATASTRING_OFFSET UNITYSDK_OFFSET(0x1CF9E6C0)
-#define WELING_SDK_PIPEWRAPPER_SENDDATATOPIPE_OFFSET UNITYSDK_OFFSET(0x1CF9E630)
-#define WELING_SDK_PIPEWRAPPER_SENDDATA_OFFSET UNITYSDK_OFFSET(0x1CF9E330)
-#define WELING_SDK_PIPEWRAPPER_SETONSENSORCALLBACK_OFFSET UNITYSDK_OFFSET(0x1CF9E3C0)
-#define WELING_SDK_PIPEWRAPPER_SIMPLECALLBACKIMP_OFFSET UNITYSDK_OFFSET(0x1CF9E100)
+#define WELING_SDK_PIPEWRAPPER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDC5440)
+#define WELING_SDK_PIPEWRAPPER_INITGYRO_OFFSET UNITYSDK_OFFSET(0x1DDC5100)
+#define WELING_SDK_PIPEWRAPPER_INITPIPE_OFFSET UNITYSDK_OFFSET(0x1DDC5010)
+#define WELING_SDK_PIPEWRAPPER_INIT_OFFSET UNITYSDK_OFFSET(0x1DDC4E60)
+#define WELING_SDK_PIPEWRAPPER_ONSENSORIMP_OFFSET UNITYSDK_OFFSET(0x1DDC4C30)
+#define WELING_SDK_PIPEWRAPPER_SENDDATASTRING_OFFSET UNITYSDK_OFFSET(0x1DDC5280)
+#define WELING_SDK_PIPEWRAPPER_SENDDATATOPIPE_OFFSET UNITYSDK_OFFSET(0x1DDC51F0)
+#define WELING_SDK_PIPEWRAPPER_SENDDATA_OFFSET UNITYSDK_OFFSET(0x1DDC4EF0)
+#define WELING_SDK_PIPEWRAPPER_SETONSENSORCALLBACK_OFFSET UNITYSDK_OFFSET(0x1DDC4F80)
+#define WELING_SDK_PIPEWRAPPER_SIMPLECALLBACKIMP_OFFSET UNITYSDK_OFFSET(0x1DDC4CC0)
 
 namespace WeLing::SDK
 {
-	inline static constexpr unsigned int PipeWrapper_TypeDefinitionIndex = 7548;
+	inline static constexpr unsigned int PipeWrapper_TypeDefinitionIndex = 7561;
 
 	class PipeWrapper : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::String*>** StaticGet_OnReceiveDataEvent()
-		{
-			return (::System::Action_1<::System::String*>**)UnitySDK::FromName("WeLing.SDK", "PipeWrapper")->GetStaticField(0x2A1C0);
-		}
-
 		static ::System::Action_2<::WeLing::SDK::GyroType, ::Il2CppArray<::System::Single>*>** StaticGet_OnSensorEvent()
 		{
-			return (::System::Action_2<::WeLing::SDK::GyroType, ::Il2CppArray<::System::Single>*>**)UnitySDK::FromName("WeLing.SDK", "PipeWrapper")->GetStaticField(0x2A1C8);
+			return (::System::Action_2<::WeLing::SDK::GyroType, ::Il2CppArray<::System::Single>*>**)UnitySDK::FromName("WeLing.SDK", "PipeWrapper")->GetStaticField(0x29B30);
+		}
+
+		static ::System::Action_1<::System::String*>** StaticGet_OnReceiveDataEvent()
+		{
+			return (::System::Action_1<::System::String*>**)UnitySDK::FromName("WeLing.SDK", "PipeWrapper")->GetStaticField(0x29B38);
 		}
 
 		::System::Void _ctor()

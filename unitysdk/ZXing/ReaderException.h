@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define ZXING_READEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x209659C0)
+#define ZXING_READEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x2185CD70)
 
 namespace ZXing
 {
-	inline static constexpr unsigned int ReaderException_TypeDefinitionIndex = 7008;
+	inline static constexpr unsigned int ReaderException_TypeDefinitionIndex = 7021;
 
 	class ReaderException : public ::System::Exception
 	{

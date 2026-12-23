@@ -3,10 +3,10 @@
 #include "unitysdk/ABLJFELHPOE.h"
 #include "unitysdk/System/Object.h"
 
-#define JGNANLCCPNN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DD5AE70)
-#define JGNANLCCPNN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD5AEC0)
+#define JGNANLCCPNN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EBD3BF0)
+#define JGNANLCCPNN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD3C40)
 
-inline static constexpr unsigned int JGNANLCCPNN_TypeDefinitionIndex = 44473;
+inline static constexpr unsigned int JGNANLCCPNN_TypeDefinitionIndex = 45131;
 
 	class JGNANLCCPNN : public ::System::Object
 	{

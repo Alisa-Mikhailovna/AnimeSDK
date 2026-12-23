@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int FloatParseHandling_TypeDefinitionIndex = 9591;
+	inline static constexpr unsigned int FloatParseHandling_TypeDefinitionIndex = 9720;
 
 	enum class FloatParseHandling : ::System::Int32
 	{

@@ -6,10 +6,10 @@ namespace RPG::GameCore { class TargetAlias; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BMEJGGGLJBO_CTOR_OFFSET UNITYSDK_OFFSET(0xC431B60)
-#define BMEJGGGLJBO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC431CC0)
+#define BMEJGGGLJBO_CTOR_OFFSET UNITYSDK_OFFSET(0xCE0AEB0)
+#define BMEJGGGLJBO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE0B010)
 
-inline static constexpr unsigned int BMEJGGGLJBO_TypeDefinitionIndex = 60474;
+inline static constexpr unsigned int BMEJGGGLJBO_TypeDefinitionIndex = 61610;
 
 	class BMEJGGGLJBO
 	{

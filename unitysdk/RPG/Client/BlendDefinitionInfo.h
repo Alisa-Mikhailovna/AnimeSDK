@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class CameraBlendCurve; }
 
-#define RPG_CLIENT_BLENDDEFINITIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD1EB120)
+#define RPG_CLIENT_BLENDDEFINITIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDB20A50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BlendDefinitionInfo_TypeDefinitionIndex = 71487;
+	inline static constexpr unsigned int BlendDefinitionInfo_TypeDefinitionIndex = 72693;
 
 	class BlendDefinitionInfo : public ::System::Object
 	{

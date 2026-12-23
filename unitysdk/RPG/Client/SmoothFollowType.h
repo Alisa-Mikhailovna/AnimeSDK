@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SmoothFollowType_TypeDefinitionIndex = 72030;
+	inline static constexpr unsigned int SmoothFollowType_TypeDefinitionIndex = 73243;
 
 	enum class SmoothFollowType : ::System::Int32
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ItemConfig; }
 
-#define RPG_CLIENT_FARMUTILS___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD840160)
-#define RPG_CLIENT_FARMUTILS___C__DISPLAYCLASS11_0__ISDROPPING_B__0_OFFSET UNITYSDK_OFFSET(0xD8402E0)
+#define RPG_CLIENT_FARMUTILS___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1D7F60)
+#define RPG_CLIENT_FARMUTILS___C__DISPLAYCLASS11_0__ISDROPPING_B__0_OFFSET UNITYSDK_OFFSET(0xE1D80E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FarmUtils___c__DisplayClass11_0_TypeDefinitionIndex = 65428;
+	inline static constexpr unsigned int FarmUtils___c__DisplayClass11_0_TypeDefinitionIndex = 66616;
 
 	class FarmUtils___c__DisplayClass11_0 : public ::System::Object
 	{

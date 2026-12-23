@@ -9,7 +9,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BookletContainer_1_TypeDefinitionIndex = 74465;
+	inline static constexpr unsigned int BookletContainer_1_TypeDefinitionIndex = 75676;
 
 	template <typename T>
 	class BookletContainer_1

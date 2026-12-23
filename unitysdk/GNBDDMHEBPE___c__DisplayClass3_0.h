@@ -5,17 +5,17 @@ class GNBDDMHEBPE;
 namespace System { class Exception; }
 namespace System { class Object; }
 
-#define GNBDDMHEBPE___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16A79000)
-#define GNBDDMHEBPE___C__DISPLAYCLASS3_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x16A79220)
-#define GNBDDMHEBPE___C__DISPLAYCLASS3_0__ONTASKBEGIN_B__1_OFFSET UNITYSDK_OFFSET(0x16A79260)
+#define GNBDDMHEBPE___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x175966B0)
+#define GNBDDMHEBPE___C__DISPLAYCLASS3_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x175968D0)
+#define GNBDDMHEBPE___C__DISPLAYCLASS3_0__ONTASKBEGIN_B__1_OFFSET UNITYSDK_OFFSET(0x17596910)
 
-inline static constexpr unsigned int GNBDDMHEBPE___c__DisplayClass3_0_TypeDefinitionIndex = 53843;
+inline static constexpr unsigned int GNBDDMHEBPE___c__DisplayClass3_0_TypeDefinitionIndex = 54971;
 
 	class GNBDDMHEBPE___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::System::Object* execution; // 0x10
-		::GNBDDMHEBPE* __4__this; // 0x18
+		::GNBDDMHEBPE* __4__this; // 0x10
+		::System::Object* execution; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GNBDDMHEBPE___C__DISPLAYCLASS3_0_CTOR_OFFSET))(this);

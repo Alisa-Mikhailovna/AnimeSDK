@@ -5,23 +5,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define AKLNIAEEONB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x163BDA30)
-#define AKLNIAEEONB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x163BDA70)
-#define AKLNIAEEONB___C__REMOVELAUCHERRECORD_B__7_0_OFFSET UNITYSDK_OFFSET(0x163BDA80)
+#define AKLNIAEEONB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D33780)
+#define AKLNIAEEONB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16D337C0)
+#define AKLNIAEEONB___C__REMOVELAUCHERRECORD_B__7_0_OFFSET UNITYSDK_OFFSET(0x16D337D0)
 
-inline static constexpr unsigned int AKLNIAEEONB___c_TypeDefinitionIndex = 62599;
+inline static constexpr unsigned int AKLNIAEEONB___c_TypeDefinitionIndex = 63760;
 
 	class AKLNIAEEONB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4F280);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33A70);
 		}
 
 		static ::System::Func_2<::System::String*, ::System::Boolean>** StaticGet___9__7_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4F288);
+			return (::System::Func_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33A78);
 		}
 
 		static ::System::Void _cctor()

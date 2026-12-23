@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightEquipItemData; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTUTILS___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD6020)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTUTILS___C__DISPLAYCLASS8_0__ISRECIPECANCRAFTINCLUDEDRESSED_B__0_OFFSET UNITYSDK_OFFSET(0xDAD78C0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTUTILS___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE45EA60)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTUTILS___C__DISPLAYCLASS8_0__ISRECIPECANCRAFTINCLUDEDRESSED_B__0_OFFSET UNITYSDK_OFFSET(0xE460360)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipCraftUtils___c__DisplayClass8_0_TypeDefinitionIndex = 66534;
+	inline static constexpr unsigned int GridFightEquipCraftUtils___c__DisplayClass8_0_TypeDefinitionIndex = 67726;
 
 	class GridFightEquipCraftUtils___c__DisplayClass8_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelCameraDirectionMask_TypeDefinitionIndex = 16899;
+	inline static constexpr unsigned int FourRotateVoxelCameraDirectionMask_TypeDefinitionIndex = 17514;
 
 	enum class FourRotateVoxelCameraDirectionMask : ::System::Int32
 	{

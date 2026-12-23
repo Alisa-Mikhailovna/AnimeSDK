@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ZXING_QRCODE_INTERNAL_BLOCKPAIR_CTOR_OFFSET UNITYSDK_OFFSET(0x20981710)
-#define ZXING_QRCODE_INTERNAL_BLOCKPAIR_GET_DATABYTES_OFFSET UNITYSDK_OFFSET(0x20981720)
-#define ZXING_QRCODE_INTERNAL_BLOCKPAIR_GET_ERRORCORRECTIONBYTES_OFFSET UNITYSDK_OFFSET(0x20981730)
+#define ZXING_QRCODE_INTERNAL_BLOCKPAIR_CTOR_OFFSET UNITYSDK_OFFSET(0x21878C20)
+#define ZXING_QRCODE_INTERNAL_BLOCKPAIR_GET_DATABYTES_OFFSET UNITYSDK_OFFSET(0x21878C30)
+#define ZXING_QRCODE_INTERNAL_BLOCKPAIR_GET_ERRORCORRECTIONBYTES_OFFSET UNITYSDK_OFFSET(0x21878C40)
 
 namespace ZXing::QrCode::Internal
 {
-	inline static constexpr unsigned int BlockPair_TypeDefinitionIndex = 7002;
+	inline static constexpr unsigned int BlockPair_TypeDefinitionIndex = 7015;
 
 	class BlockPair : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Byte>* dataBytes; // 0x10
-		::Il2CppArray<::System::Byte>* errorCorrectionBytes; // 0x18
+		::Il2CppArray<::System::Byte>* errorCorrectionBytes; // 0x10
+		::Il2CppArray<::System::Byte>* dataBytes; // 0x18
 		::System::Void _ctor(::Il2CppArray<::System::Byte>* a1, ::Il2CppArray<::System::Byte>* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Byte>*, ::Il2CppArray<::System::Byte>*))((::PBYTE)hIl2Cpp + ZXING_QRCODE_INTERNAL_BLOCKPAIR_CTOR_OFFSET))(this, a1, a2);

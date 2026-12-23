@@ -6,13 +6,13 @@ namespace RPG::GameCore { class FiveDimTriggerShape; }
 namespace RPG::GameCore { class LevelTriggerInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMTRIGGERSHAPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EC590)
-#define RPG_GAMECORE_FIVEDIMTRIGGERSHAPE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8EC5A0)
-#define RPG_GAMECORE_FIVEDIMTRIGGERSHAPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DD990)
+#define RPG_GAMECORE_FIVEDIMTRIGGERSHAPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F781A60)
+#define RPG_GAMECORE_FIVEDIMTRIGGERSHAPE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F781A70)
+#define RPG_GAMECORE_FIVEDIMTRIGGERSHAPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F77C500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimTriggerShape_TypeDefinitionIndex = 18693;
+	inline static constexpr unsigned int FiveDimTriggerShape_TypeDefinitionIndex = 19313;
 
 	class FiveDimTriggerShape : public ::RPG::GameCore::LittleGameComponentConfig
 	{

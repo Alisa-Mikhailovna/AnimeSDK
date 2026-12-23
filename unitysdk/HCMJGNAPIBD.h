@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class IKCOHFPIHIA;
 
-#define HCMJGNAPIBD_AOLKJHKOOMG_OFFSET UNITYSDK_OFFSET(0x16B6B720)
-#define HCMJGNAPIBD_CTOR_OFFSET UNITYSDK_OFFSET(0x16B6B710)
+#define HCMJGNAPIBD_AOLKJHKOOMG_OFFSET UNITYSDK_OFFSET(0x176D5590)
+#define HCMJGNAPIBD_CTOR_OFFSET UNITYSDK_OFFSET(0x176D5580)
 
-inline static constexpr unsigned int HCMJGNAPIBD_TypeDefinitionIndex = 65478;
+inline static constexpr unsigned int HCMJGNAPIBD_TypeDefinitionIndex = 66666;
 
 	class HCMJGNAPIBD : public ::System::Object
 	{

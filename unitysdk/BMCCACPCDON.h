@@ -9,23 +9,23 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client::FateRin::Logging { class ILogger; }
 namespace RPG::Client::FateRin::Logging { class ILoggerFactory; }
 
-#define BMCCACPCDON_AFBGILALDLD_OFFSET UNITYSDK_OFFSET(0xC41C770)
-#define BMCCACPCDON_CTOR_OFFSET UNITYSDK_OFFSET(0xC41C5E0)
-#define BMCCACPCDON_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC41CB50)
-#define BMCCACPCDON_EXPORTPROFILE_OFFSET UNITYSDK_OFFSET(0xC41CA10)
-#define BMCCACPCDON_GET_IDENTIFIER_OFFSET UNITYSDK_OFFSET(0xC41C620)
-#define BMCCACPCDON_GET_VERSION_OFFSET UNITYSDK_OFFSET(0xC41CB90)
+#define BMCCACPCDON_AFBGILALDLD_OFFSET UNITYSDK_OFFSET(0xCAF9150)
+#define BMCCACPCDON_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF8FC0)
+#define BMCCACPCDON_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCAF9530)
+#define BMCCACPCDON_EXPORTPROFILE_OFFSET UNITYSDK_OFFSET(0xCAF93F0)
+#define BMCCACPCDON_GET_IDENTIFIER_OFFSET UNITYSDK_OFFSET(0xCAF9000)
+#define BMCCACPCDON_GET_VERSION_OFFSET UNITYSDK_OFFSET(0xCAF9570)
 
-inline static constexpr unsigned int BMCCACPCDON_TypeDefinitionIndex = 84006;
+inline static constexpr unsigned int BMCCACPCDON_TypeDefinitionIndex = 85933;
 
 	class BMCCACPCDON : public ::System::Object
 	{
 	public:
-		::ICONDBACCHJ* LIIFJAEMFDP; // 0x10
+		::RPG::Client::FateRin::Logging::ILogger* JKCNFDEAMDJ; // 0x10
 		::KNOOGHJPPBL* CKHDGEHELHN; // 0x18
-		::RPG::Client::FateRin::Logging::ILogger* JKCNFDEAMDJ; // 0x20
-		::System::UInt32 OFEEMOCGHCA; // 0x28
-		::System::UInt32 EOLDMPDDFEB; // 0x2C
+		::ICONDBACCHJ* LIIFJAEMFDP; // 0x20
+		::System::UInt32 EOLDMPDDFEB; // 0x28
+		::System::UInt32 OFEEMOCGHCA; // 0x2C
 		::System::Void _ctor(::System::UInt32 a1, ::System::UInt32 a2, ::KNOOGHJPPBL* a3, ::ICONDBACCHJ* a4, ::RPG::Client::FateRin::Logging::ILoggerFactory* a5)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::KNOOGHJPPBL*, ::ICONDBACCHJ*, ::RPG::Client::FateRin::Logging::ILoggerFactory*))((::PBYTE)hIl2Cpp + BMCCACPCDON_CTOR_OFFSET))(this, a1, a2, a3, a4, a5);

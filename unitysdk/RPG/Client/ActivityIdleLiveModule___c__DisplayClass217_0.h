@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class BOBCDAJAKGC;
 
-#define RPG_CLIENT_ACTIVITYIDLELIVEMODULE___C__DISPLAYCLASS217_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE6A480)
-#define RPG_CLIENT_ACTIVITYIDLELIVEMODULE___C__DISPLAYCLASS217_0__ISCHAPTERFINALACTPLAYED_B__0_OFFSET UNITYSDK_OFFSET(0xCE6A490)
+#define RPG_CLIENT_ACTIVITYIDLELIVEMODULE___C__DISPLAYCLASS217_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7002D0)
+#define RPG_CLIENT_ACTIVITYIDLELIVEMODULE___C__DISPLAYCLASS217_0__ISCHAPTERFINALACTPLAYED_B__0_OFFSET UNITYSDK_OFFSET(0xD704BA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityIdleLiveModule___c__DisplayClass217_0_TypeDefinitionIndex = 62938;
+	inline static constexpr unsigned int ActivityIdleLiveModule___c__DisplayClass217_0_TypeDefinitionIndex = 64114;
 
 	class ActivityIdleLiveModule___c__DisplayClass217_0 : public ::System::Object
 	{

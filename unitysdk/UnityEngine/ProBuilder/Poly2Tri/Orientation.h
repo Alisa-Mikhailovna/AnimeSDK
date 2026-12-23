@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int Orientation_TypeDefinitionIndex = 39678;
+	inline static constexpr unsigned int Orientation_TypeDefinitionIndex = 40337;
 
 	enum class Orientation : ::System::Int32
 	{

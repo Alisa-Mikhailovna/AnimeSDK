@@ -7,31 +7,31 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPGTOOLS_HOUDINITOUNITY_CURVEATTRIBUTE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB6E77E0)
-#define RPGTOOLS_HOUDINITOUNITY_CURVEATTRIBUTE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB6E7820)
-#define RPGTOOLS_HOUDINITOUNITY_CURVEATTRIBUTE___C__ONAFTERDESERIALIZE_B__28_0_OFFSET UNITYSDK_OFFSET(0xB6E7890)
-#define RPGTOOLS_HOUDINITOUNITY_CURVEATTRIBUTE___C__SORTSPLITPOINTS_B__23_0_OFFSET UNITYSDK_OFFSET(0xB6E7830)
+#define RPGTOOLS_HOUDINITOUNITY_CURVEATTRIBUTE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA30880)
+#define RPGTOOLS_HOUDINITOUNITY_CURVEATTRIBUTE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBA308C0)
+#define RPGTOOLS_HOUDINITOUNITY_CURVEATTRIBUTE___C__ONAFTERDESERIALIZE_B__28_0_OFFSET UNITYSDK_OFFSET(0xBA30930)
+#define RPGTOOLS_HOUDINITOUNITY_CURVEATTRIBUTE___C__SORTSPLITPOINTS_B__23_0_OFFSET UNITYSDK_OFFSET(0xBA308D0)
 
 namespace RPGTools::HoudiniToUnity
 {
-	inline static constexpr unsigned int CurveAttribute___c_TypeDefinitionIndex = 47962;
+	inline static constexpr unsigned int CurveAttribute___c_TypeDefinitionIndex = 48808;
 
 	class CurveAttribute___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::System::ValueTuple_2<::System::Single, ::System::String*>>** StaticGet___9__23_0()
+		static ::System::Func_2<::System::Single, ::System::String*>** StaticGet___9__28_0()
 		{
-			return (::System::Comparison_1<::System::ValueTuple_2<::System::Single, ::System::String*>>**)UnitySDK::FromName("RPGTools.HoudiniToUnity", "<>c")->GetStaticField(0x319F0);
+			return (::System::Func_2<::System::Single, ::System::String*>**)UnitySDK::FromName("RPGTools.HoudiniToUnity", "<>c")->GetStaticField(0x11100);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPGTools.HoudiniToUnity", "<>c")->GetStaticField(0x319F8);
+			return (::System::Object**)UnitySDK::FromName("RPGTools.HoudiniToUnity", "<>c")->GetStaticField(0x11108);
 		}
 
-		static ::System::Func_2<::System::Single, ::System::String*>** StaticGet___9__28_0()
+		static ::System::Comparison_1<::System::ValueTuple_2<::System::Single, ::System::String*>>** StaticGet___9__23_0()
 		{
-			return (::System::Func_2<::System::Single, ::System::String*>**)UnitySDK::FromName("RPGTools.HoudiniToUnity", "<>c")->GetStaticField(0x31A00);
+			return (::System::Comparison_1<::System::ValueTuple_2<::System::Single, ::System::String*>>**)UnitySDK::FromName("RPGTools.HoudiniToUnity", "<>c")->GetStaticField(0x11110);
 		}
 
 		static ::System::Void _cctor()

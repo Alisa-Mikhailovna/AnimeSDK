@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicParam; }
 namespace RPG::GameCore { class LineupAvatarDynamicParamItem; }
 
-#define RPG_GAMECORE_LINEUPAVATARDYNAMICPARAMITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA168A0)
-#define RPG_GAMECORE_LINEUPAVATARDYNAMICPARAMITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA16750)
+#define RPG_GAMECORE_LINEUPAVATARDYNAMICPARAMITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C0CF0)
+#define RPG_GAMECORE_LINEUPAVATARDYNAMICPARAMITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C0BA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LineupAvatarDynamicParamItem_TypeDefinitionIndex = 18287;
+	inline static constexpr unsigned int LineupAvatarDynamicParamItem_TypeDefinitionIndex = 18907;
 
 	class LineupAvatarDynamicParamItem : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetGraphDynamicFloat; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETGRAPHDYNAMICFLOAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC6E30)
-#define RPG_GAMECORE_SETGRAPHDYNAMICFLOAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC6E40)
-#define RPG_GAMECORE_SETGRAPHDYNAMICFLOAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC6DF0)
+#define RPG_GAMECORE_SETGRAPHDYNAMICFLOAT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB6E480)
+#define RPG_GAMECORE_SETGRAPHDYNAMICFLOAT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB6E490)
+#define RPG_GAMECORE_SETGRAPHDYNAMICFLOAT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB6E440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetGraphDynamicFloat_TypeDefinitionIndex = 21047;
+	inline static constexpr unsigned int SetGraphDynamicFloat_TypeDefinitionIndex = 21694;
 
 	class SetGraphDynamicFloat : public ::RPG::GameCore::TaskConfig
 	{

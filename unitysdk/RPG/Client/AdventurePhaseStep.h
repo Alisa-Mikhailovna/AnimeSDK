@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventurePhaseStep_TypeDefinitionIndex = 61411;
+	inline static constexpr unsigned int AdventurePhaseStep_TypeDefinitionIndex = 62565;
 
 	enum class AdventurePhaseStep : ::System::Int32
 	{

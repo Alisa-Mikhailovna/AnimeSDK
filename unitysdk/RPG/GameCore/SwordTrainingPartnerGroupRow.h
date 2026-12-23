@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwordTrainingPartnerGroupRow; }
 
-#define RPG_GAMECORE_SWORDTRAININGPARTNERGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFB680)
-#define RPG_GAMECORE_SWORDTRAININGPARTNERGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDFB500)
+#define RPG_GAMECORE_SWORDTRAININGPARTNERGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA52E0)
+#define RPG_GAMECORE_SWORDTRAININGPARTNERGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCA5160)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingPartnerGroupRow_TypeDefinitionIndex = 12508;
+	inline static constexpr unsigned int SwordTrainingPartnerGroupRow_TypeDefinitionIndex = 12873;
 
 	class SwordTrainingPartnerGroupRow : public ::System::Object
 	{

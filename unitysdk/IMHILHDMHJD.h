@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CreateAirline; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IMHILHDMHJD_CTOR_OFFSET UNITYSDK_OFFSET(0xB804450)
-#define IMHILHDMHJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB804480)
+#define IMHILHDMHJD_CTOR_OFFSET UNITYSDK_OFFSET(0xBE88C70)
+#define IMHILHDMHJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE88CA0)
 
-inline static constexpr unsigned int IMHILHDMHJD_TypeDefinitionIndex = 59276;
+inline static constexpr unsigned int IMHILHDMHJD_TypeDefinitionIndex = 60408;
 
 	class IMHILHDMHJD
 	{

@@ -8,12 +8,12 @@ namespace RPG::GameCore { class TrackNameList; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_GACHATIMELINECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E907D90)
-#define RPG_GAMECORE_GACHATIMELINECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9053A0)
+#define RPG_GAMECORE_GACHATIMELINECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F79D6F0)
+#define RPG_GAMECORE_GACHATIMELINECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F79AC90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GachaTimelineConfig_TypeDefinitionIndex = 17264;
+	inline static constexpr unsigned int GachaTimelineConfig_TypeDefinitionIndex = 17881;
 
 	class GachaTimelineConfig : public ::RPG::GameCore::JsonConfig
 	{

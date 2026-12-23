@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PLODAOIFEJA_TypeDefinitionIndex = 55131;
+inline static constexpr unsigned int PLODAOIFEJA_TypeDefinitionIndex = 56260;
 
 	class PLODAOIFEJA
 	{

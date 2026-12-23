@@ -5,10 +5,10 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 
-#define JNLODJMGNJF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB68D0)
-#define JNLODJMGNJF_ELINOHABNCJ_OFFSET UNITYSDK_OFFSET(0xBAB68E0)
+#define JNLODJMGNJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A7700)
+#define JNLODJMGNJF_ELINOHABNCJ_OFFSET UNITYSDK_OFFSET(0xC1A7710)
 
-inline static constexpr unsigned int JNLODJMGNJF_TypeDefinitionIndex = 70951;
+inline static constexpr unsigned int JNLODJMGNJF_TypeDefinitionIndex = 72155;
 
 	class JNLODJMGNJF : public ::AAHOFEAIMFO
 	{

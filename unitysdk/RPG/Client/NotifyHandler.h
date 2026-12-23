@@ -5,14 +5,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_NOTIFYHANDLER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xE46B5C0)
-#define RPG_CLIENT_NOTIFYHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0xE46B4C0)
-#define RPG_CLIENT_NOTIFYHANDLER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xE46B5F0)
-#define RPG_CLIENT_NOTIFYHANDLER_INVOKE_OFFSET UNITYSDK_OFFSET(0xE46B5B0)
+#define RPG_CLIENT_NOTIFYHANDLER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xEE21C70)
+#define RPG_CLIENT_NOTIFYHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0xEE21B70)
+#define RPG_CLIENT_NOTIFYHANDLER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xEE21CA0)
+#define RPG_CLIENT_NOTIFYHANDLER_INVOKE_OFFSET UNITYSDK_OFFSET(0xEE21C60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NotifyHandler_TypeDefinitionIndex = 60561;
+	inline static constexpr unsigned int NotifyHandler_TypeDefinitionIndex = 61697;
 
 	class NotifyHandler : public ::System::MulticastDelegate
 	{

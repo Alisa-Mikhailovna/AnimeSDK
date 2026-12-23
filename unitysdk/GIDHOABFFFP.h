@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GIDHOABFFFP_TypeDefinitionIndex = 53102;
+inline static constexpr unsigned int GIDHOABFFFP_TypeDefinitionIndex = 54214;
 
 	class GIDHOABFFFP
 	{

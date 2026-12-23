@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE__EVERYUPDATE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203AF350)
-#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE__EVERYUPDATE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203AF390)
-#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE__EVERYUPDATE___C___CTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x203AF3A0)
+#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE__EVERYUPDATE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212A8E70)
+#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE__EVERYUPDATE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212A8EB0)
+#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE__EVERYUPDATE___C___CTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x212A8EC0)
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int EveryUpdate__EveryUpdate___c_TypeDefinitionIndex = 46743;
+	inline static constexpr unsigned int EveryUpdate__EveryUpdate___c_TypeDefinitionIndex = 47571;
 
 	class EveryUpdate__EveryUpdate___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks.Linq", "<>c")->GetStaticField(0x10C0);
+			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks.Linq", "<>c")->GetStaticField(0x1140);
 		}
 
 		static ::System::Action_1<::System::Object*>** StaticGet___9__4_0()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks.Linq", "<>c")->GetStaticField(0x10C8);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks.Linq", "<>c")->GetStaticField(0x1148);
 		}
 
 		static ::System::Void _cctor()

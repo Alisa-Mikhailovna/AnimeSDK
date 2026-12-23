@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/AdvEnterBattleSelectTargetType.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-class GCDKKPDHNEI_KBMMPFPMIDD;
+class GCDKKPDHNEI_BOEOPJIMEFH;
 namespace RPG::Client { class AdventurePhase; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class GameEntityList; }
@@ -15,63 +15,63 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 namespace UnityEngine { class Object; }
 
-#define GCDKKPDHNEI_AJGGAGILNFM_1_OFFSET UNITYSDK_OFFSET(0x1689EA00)
-#define GCDKKPDHNEI_AJGGAGILNFM_OFFSET UNITYSDK_OFFSET(0x1689E0A0)
-#define GCDKKPDHNEI_BCEIAOKJPKP_OFFSET UNITYSDK_OFFSET(0x1689ECA0)
-#define GCDKKPDHNEI_BNFJJLCIELH_OFFSET UNITYSDK_OFFSET(0x1689C020)
-#define GCDKKPDHNEI_BONDMMJCHAM_OFFSET UNITYSDK_OFFSET(0x1689CB70)
-#define GCDKKPDHNEI_BPMGNPADEIO_OFFSET UNITYSDK_OFFSET(0x1689E8E0)
-#define GCDKKPDHNEI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1689F540)
-#define GCDKKPDHNEI_CTOR_OFFSET UNITYSDK_OFFSET(0x1689BD30)
-#define GCDKKPDHNEI_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0x1689C400)
-#define GCDKKPDHNEI_DMCHBGPGKJK_OFFSET UNITYSDK_OFFSET(0x1689E100)
-#define GCDKKPDHNEI_EACHKMEPKJJ_OFFSET UNITYSDK_OFFSET(0x1689CD50)
-#define GCDKKPDHNEI_ENIPJAENIAF_OFFSET UNITYSDK_OFFSET(0x1689C650)
-#define GCDKKPDHNEI_EPNFGPMDMFE_OFFSET UNITYSDK_OFFSET(0x1689DE80)
-#define GCDKKPDHNEI_GLIAKBLLJAI_OFFSET UNITYSDK_OFFSET(0x1689E7D0)
-#define GCDKKPDHNEI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x1689C5A0)
-#define GCDKKPDHNEI_IGKMBKEEAPO_OFFSET UNITYSDK_OFFSET(0x1689F320)
-#define GCDKKPDHNEI_IIGDCLIJEJN_OFFSET UNITYSDK_OFFSET(0x1689F2B0)
-#define GCDKKPDHNEI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1689BED0)
-#define GCDKKPDHNEI_LEONKDAMEAC_1_OFFSET UNITYSDK_OFFSET(0x1689F000)
-#define GCDKKPDHNEI_LEONKDAMEAC_OFFSET UNITYSDK_OFFSET(0x1689D4F0)
-#define GCDKKPDHNEI_NBHEFANGHPM_OFFSET UNITYSDK_OFFSET(0x1689DFC0)
-#define GCDKKPDHNEI_NCIJCOPIPDB_OFFSET UNITYSDK_OFFSET(0x1689E950)
-#define GCDKKPDHNEI_NNOAMEDGDND_OFFSET UNITYSDK_OFFSET(0x1689EBC0)
-#define GCDKKPDHNEI_OEGIFHCJILO_OFFSET UNITYSDK_OFFSET(0x1689D350)
-#define GCDKKPDHNEI_PEDEGFEAIFF_OFFSET UNITYSDK_OFFSET(0x1689CBD0)
+#define GCDKKPDHNEI_AJGGAGILNFM_1_OFFSET UNITYSDK_OFFSET(0x173E4AF0)
+#define GCDKKPDHNEI_AJGGAGILNFM_OFFSET UNITYSDK_OFFSET(0x173E4290)
+#define GCDKKPDHNEI_BCEIAOKJPKP_OFFSET UNITYSDK_OFFSET(0x173E4D90)
+#define GCDKKPDHNEI_BNFJJLCIELH_OFFSET UNITYSDK_OFFSET(0x173E2210)
+#define GCDKKPDHNEI_BONDMMJCHAM_OFFSET UNITYSDK_OFFSET(0x173E2D60)
+#define GCDKKPDHNEI_BPMGNPADEIO_OFFSET UNITYSDK_OFFSET(0x173E49D0)
+#define GCDKKPDHNEI_CCTOR_OFFSET UNITYSDK_OFFSET(0x173E5630)
+#define GCDKKPDHNEI_CTOR_OFFSET UNITYSDK_OFFSET(0x173E1F20)
+#define GCDKKPDHNEI_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0x173E25F0)
+#define GCDKKPDHNEI_DMCHBGPGKJK_OFFSET UNITYSDK_OFFSET(0x173E42F0)
+#define GCDKKPDHNEI_EACHKMEPKJJ_OFFSET UNITYSDK_OFFSET(0x173E2F40)
+#define GCDKKPDHNEI_ENIPJAENIAF_OFFSET UNITYSDK_OFFSET(0x173E2840)
+#define GCDKKPDHNEI_EPNFGPMDMFE_OFFSET UNITYSDK_OFFSET(0x173E4070)
+#define GCDKKPDHNEI_GLIAKBLLJAI_OFFSET UNITYSDK_OFFSET(0x173E48C0)
+#define GCDKKPDHNEI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x173E2790)
+#define GCDKKPDHNEI_IGKMBKEEAPO_OFFSET UNITYSDK_OFFSET(0x173E5410)
+#define GCDKKPDHNEI_IIGDCLIJEJN_OFFSET UNITYSDK_OFFSET(0x173E53A0)
+#define GCDKKPDHNEI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x173E20C0)
+#define GCDKKPDHNEI_LEONKDAMEAC_1_OFFSET UNITYSDK_OFFSET(0x173E50F0)
+#define GCDKKPDHNEI_LEONKDAMEAC_OFFSET UNITYSDK_OFFSET(0x173E36E0)
+#define GCDKKPDHNEI_NBHEFANGHPM_OFFSET UNITYSDK_OFFSET(0x173E41B0)
+#define GCDKKPDHNEI_NCIJCOPIPDB_OFFSET UNITYSDK_OFFSET(0x173E4A40)
+#define GCDKKPDHNEI_NNOAMEDGDND_OFFSET UNITYSDK_OFFSET(0x173E4CB0)
+#define GCDKKPDHNEI_OEGIFHCJILO_OFFSET UNITYSDK_OFFSET(0x173E3540)
+#define GCDKKPDHNEI_PEDEGFEAIFF_OFFSET UNITYSDK_OFFSET(0x173E2DC0)
 
-inline static constexpr unsigned int GCDKKPDHNEI_TypeDefinitionIndex = 61783;
+inline static constexpr unsigned int GCDKKPDHNEI_TypeDefinitionIndex = 62937;
 
 	class GCDKKPDHNEI : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::Object*>*>* IOPDNECHGJH; // 0x10
+		::RPG::GameCore::GameEntity* ANEKNEEJELB; // 0x10
 		::System::Collections::Generic::Stack_1<::System::Collections::Generic::List_1<::System::Object*>*>* KHDJFOBNNAL; // 0x18
 		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* PKFPKINOFNJ; // 0x20
-		::System::Collections::Generic::Stack_1<::System::Object*>* KGPJODCJKKD; // 0x28
-		::RPG::GameCore::GameEntity* ANEKNEEJELB; // 0x30
-		::UnityEngine::Object* OPJDELFMLHG; // 0x38
-		::RPG::Client::AdventurePhase* EIOBKDBICHL; // 0x40
+		::UnityEngine::Object* OPJDELFMLHG; // 0x28
+		::RPG::Client::AdventurePhase* EIOBKDBICHL; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::Object*>*>* IOPDNECHGJH; // 0x38
+		::System::Collections::Generic::Stack_1<::System::Object*>* KGPJODCJKKD; // 0x40
 		::System::Boolean MHEAIOMEGCA; // 0x48
 		static ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>** StaticGet_FPEOFLNHOOL()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "GCDKKPDHNEI")->GetStaticField(0x5CC40);
+			return (::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "GCDKKPDHNEI")->GetStaticField(0x527B0);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_CALCENIINAM()
 		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "GCDKKPDHNEI")->GetStaticField(0x5CC48);
+			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "GCDKKPDHNEI")->GetStaticField(0x527B8);
 		}
 
 		static ::System::Comparison_1<::RPG::GameCore::GameEntity*>** StaticGet_MPENJHHKCDD()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "GCDKKPDHNEI")->GetStaticField(0x5CC50);
+			return (::System::Comparison_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "GCDKKPDHNEI")->GetStaticField(0x527C0);
 		}
 
 		static ::UnityEngine::Vector3* StaticGet_LBHFPDEFFEE()
 		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "GCDKKPDHNEI")->GetStaticField(0x13BA0);
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "GCDKKPDHNEI")->GetStaticField(0x12720);
 		}
 
 		::System::Void _ctor(::RPG::Client::AdventurePhase* a1)
@@ -194,9 +194,9 @@ inline static constexpr unsigned int GCDKKPDHNEI_TypeDefinitionIndex = 61783;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCDKKPDHNEI_ENIPJAENIAF_OFFSET))(this);
 		}
 
-		::GCDKKPDHNEI_KBMMPFPMIDD* IGKMBKEEAPO()
+		::GCDKKPDHNEI_BOEOPJIMEFH* IGKMBKEEAPO()
 		{
-			return ((::GCDKKPDHNEI_KBMMPFPMIDD*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCDKKPDHNEI_IGKMBKEEAPO_OFFSET))(this);
+			return ((::GCDKKPDHNEI_BOEOPJIMEFH*(*)(::PVOID))((::PBYTE)hIl2Cpp + GCDKKPDHNEI_IGKMBKEEAPO_OFFSET))(this);
 		}
 
 	};

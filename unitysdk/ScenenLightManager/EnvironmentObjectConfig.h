@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class GameObject; }
 
-#define SCENENLIGHTMANAGER_ENVIRONMENTOBJECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF482630)
+#define SCENENLIGHTMANAGER_ENVIRONMENTOBJECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFE56E30)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int EnvironmentObjectConfig_TypeDefinitionIndex = 50127;
+	inline static constexpr unsigned int EnvironmentObjectConfig_TypeDefinitionIndex = 50984;
 
 	class EnvironmentObjectConfig : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define DACBHHEMGHB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD7690)
+#define DACBHHEMGHB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA44E20)
 
-inline static constexpr unsigned int DACBHHEMGHB_TypeDefinitionIndex = 43193;
+inline static constexpr unsigned int DACBHHEMGHB_TypeDefinitionIndex = 43841;
 
 	class DACBHHEMGHB : public ::System::Object
 	{

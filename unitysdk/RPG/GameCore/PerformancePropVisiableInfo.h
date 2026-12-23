@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformancePropVisiableInfo; }
 
-#define RPG_GAMECORE_PERFORMANCEPROPVISIABLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB168E0)
-#define RPG_GAMECORE_PERFORMANCEPROPVISIABLEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB167F0)
+#define RPG_GAMECORE_PERFORMANCEPROPVISIABLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C0F50)
+#define RPG_GAMECORE_PERFORMANCEPROPVISIABLEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9C0E30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformancePropVisiableInfo_TypeDefinitionIndex = 22245;
+	inline static constexpr unsigned int PerformancePropVisiableInfo_TypeDefinitionIndex = 22892;
 
 	class PerformancePropVisiableInfo : public ::RPG::GameCore::JsonConfig
 	{

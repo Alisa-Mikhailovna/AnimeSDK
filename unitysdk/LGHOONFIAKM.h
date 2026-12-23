@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RewindTimeRewindTargetInRange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGHOONFIAKM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2F0A0)
-#define LGHOONFIAKM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF2F0D0)
+#define LGHOONFIAKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC68C750)
+#define LGHOONFIAKM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC68C780)
 
-inline static constexpr unsigned int LGHOONFIAKM_TypeDefinitionIndex = 54549;
+inline static constexpr unsigned int LGHOONFIAKM_TypeDefinitionIndex = 55678;
 
 	class LGHOONFIAKM
 	{

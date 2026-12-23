@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IStateTreeService_1_TypeDefinitionIndex = 43396;
+	inline static constexpr unsigned int IStateTreeService_1_TypeDefinitionIndex = 44044;
 
 	template <typename T>
 	class IStateTreeService_1

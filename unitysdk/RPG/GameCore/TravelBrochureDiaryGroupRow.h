@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TravelBrochureDiaryGroupRow; }
 
-#define RPG_GAMECORE_TRAVELBROCHUREDIARYGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE4ECF0)
-#define RPG_GAMECORE_TRAVELBROCHUREDIARYGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE4EAB0)
+#define RPG_GAMECORE_TRAVELBROCHUREDIARYGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF8B40)
+#define RPG_GAMECORE_TRAVELBROCHUREDIARYGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCF8900)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TravelBrochureDiaryGroupRow_TypeDefinitionIndex = 15528;
+	inline static constexpr unsigned int TravelBrochureDiaryGroupRow_TypeDefinitionIndex = 15898;
 
 	class TravelBrochureDiaryGroupRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* ChoiceIDList; // 0x10
-		::Il2CppArray<::System::UInt32>* TextIDList; // 0x18
+		::Il2CppArray<::System::UInt32>* TextIDList; // 0x10
+		::Il2CppArray<::System::UInt32>* ChoiceIDList; // 0x18
 		::RPG::Client::TextID DiaryDescription; // 0x20
 		::System::UInt32 RewardID; // 0x30
 		::System::UInt32 ID; // 0x34

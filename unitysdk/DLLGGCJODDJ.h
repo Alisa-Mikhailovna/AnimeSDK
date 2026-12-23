@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define DLLGGCJODDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1061B730)
+#define DLLGGCJODDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x116826E0)
 
-inline static constexpr unsigned int DLLGGCJODDJ_TypeDefinitionIndex = 49424;
+inline static constexpr unsigned int DLLGGCJODDJ_TypeDefinitionIndex = 50284;
 
 	class DLLGGCJODDJ : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -9,21 +9,21 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GAHENGLADAH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1686FD80)
-#define GAHENGLADAH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1686FFB0)
-#define GAHENGLADAH_CTOR_OFFSET UNITYSDK_OFFSET(0x16870380)
-#define GAHENGLADAH_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x16870080)
+#define GAHENGLADAH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1736EEE0)
+#define GAHENGLADAH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1736F110)
+#define GAHENGLADAH_CTOR_OFFSET UNITYSDK_OFFSET(0x1736F4E0)
+#define GAHENGLADAH_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x1736F1E0)
 
-inline static constexpr unsigned int GAHENGLADAH_TypeDefinitionIndex = 55145;
+inline static constexpr unsigned int GAHENGLADAH_TypeDefinitionIndex = 56274;
 
 	class GAHENGLADAH : public ::System::Object
 	{
 	public:
-		::GELIALJDFBL* LLHKOFLJFCH; // 0x10
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TeamTypeMask AILGGHMGLIN; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x10
+		::GELIALJDFBL* LLHKOFLJFCH; // 0x18
+		::RPG::GameCore::EntityTypeMask JKAGAKJELHA; // 0x20
 		::System::Byte _padding0[0x4];
-		::RPG::GameCore::EntityTypeMask JKAGAKJELHA; // 0x28
+		::RPG::GameCore::TeamTypeMask AILGGHMGLIN; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GAHENGLADAH_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InitIsometricRoadLinker; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FEOBHANILEG_CTOR_OFFSET UNITYSDK_OFFSET(0x16646D70)
-#define FEOBHANILEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16646DA0)
+#define FEOBHANILEG_CTOR_OFFSET UNITYSDK_OFFSET(0x1716F640)
+#define FEOBHANILEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1716F670)
 
-inline static constexpr unsigned int FEOBHANILEG_TypeDefinitionIndex = 54084;
+inline static constexpr unsigned int FEOBHANILEG_TypeDefinitionIndex = 55213;
 
 	class FEOBHANILEG
 	{

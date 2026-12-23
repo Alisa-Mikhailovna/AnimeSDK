@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int VertColFlipBookMode_TypeDefinitionIndex = 48143;
+inline static constexpr unsigned int VertColFlipBookMode_TypeDefinitionIndex = 48989;
 
 	enum class VertColFlipBookMode : ::System::Int32
 	{

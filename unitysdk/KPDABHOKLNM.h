@@ -4,7 +4,7 @@
 #include "unitysdk/ScenenLightManager/FadingState.h"
 #include "unitysdk/UnityEngine/Rendering/BlendMode.h"
 #include "unitysdk/UnityEngine/Color.h"
-class MLLBMBEIAAB_CNLBPFJAGJO;
+class MLLBMBEIAAB_CLMBAHMFGLB;
 namespace RPG::Client { class LineGlowLightMonoPlugin; }
 namespace ScenenLightManager { class BaseComponentExportData; }
 namespace UnityEngine { class Material; }
@@ -12,50 +12,50 @@ namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define KPDABHOKLNM_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE072D0)
-#define KPDABHOKLNM_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xBE06A30)
-#define KPDABHOKLNM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE072C0)
-#define KPDABHOKLNM_EKDDDCJHOKJ_OFFSET UNITYSDK_OFFSET(0xBE05920)
-#define KPDABHOKLNM_GBHABBKFLLB_OFFSET UNITYSDK_OFFSET(0xBE05A30)
-#define KPDABHOKLNM_GETTYPEID_OFFSET UNITYSDK_OFFSET(0xBE06CF0)
-#define KPDABHOKLNM_JJINILFDJOF_OFFSET UNITYSDK_OFFSET(0xBE058E0)
-#define KPDABHOKLNM_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBE053C0)
-#define KPDABHOKLNM_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xBE069D0)
-#define KPDABHOKLNM_ODFKNPGMJLF_OFFSET UNITYSDK_OFFSET(0xBE056D0)
-#define KPDABHOKLNM_OHADLECLLBC_OFFSET UNITYSDK_OFFSET(0xBE060A0)
-#define KPDABHOKLNM_ONBEGINSCENELIGHTFADING_OFFSET UNITYSDK_OFFSET(0xBE06FE0)
-#define KPDABHOKLNM_ONENDSCENELIGHTFADING_OFFSET UNITYSDK_OFFSET(0xBE07030)
-#define KPDABHOKLNM_ONOBJECTENABLE_OFFSET UNITYSDK_OFFSET(0xBE070C0)
-#define KPDABHOKLNM_ONSCENELIGHTFADING_OFFSET UNITYSDK_OFFSET(0xBE06F30)
-#define KPDABHOKLNM_ONUNSERIALIZEFINISH_OFFSET UNITYSDK_OFFSET(0xBE06EF0)
-#define KPDABHOKLNM_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xBE06700)
-#define KPDABHOKLNM_TICK_OFFSET UNITYSDK_OFFSET(0xBE06AE0)
-#define KPDABHOKLNM_UNSERIALIZEASYNC_OFFSET UNITYSDK_OFFSET(0xBE06D40)
+#define KPDABHOKLNM_CCTOR_OFFSET UNITYSDK_OFFSET(0xC51D060)
+#define KPDABHOKLNM_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xC51C7C0)
+#define KPDABHOKLNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC51D050)
+#define KPDABHOKLNM_EKDDDCJHOKJ_OFFSET UNITYSDK_OFFSET(0xC51B6B0)
+#define KPDABHOKLNM_GBHABBKFLLB_OFFSET UNITYSDK_OFFSET(0xC51B7C0)
+#define KPDABHOKLNM_GETTYPEID_OFFSET UNITYSDK_OFFSET(0xC51CA80)
+#define KPDABHOKLNM_JJINILFDJOF_OFFSET UNITYSDK_OFFSET(0xC51B670)
+#define KPDABHOKLNM_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC51B150)
+#define KPDABHOKLNM_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xC51C760)
+#define KPDABHOKLNM_ODFKNPGMJLF_OFFSET UNITYSDK_OFFSET(0xC51B460)
+#define KPDABHOKLNM_OHADLECLLBC_OFFSET UNITYSDK_OFFSET(0xC51BE30)
+#define KPDABHOKLNM_ONBEGINSCENELIGHTFADING_OFFSET UNITYSDK_OFFSET(0xC51CD70)
+#define KPDABHOKLNM_ONENDSCENELIGHTFADING_OFFSET UNITYSDK_OFFSET(0xC51CDC0)
+#define KPDABHOKLNM_ONOBJECTENABLE_OFFSET UNITYSDK_OFFSET(0xC51CE50)
+#define KPDABHOKLNM_ONSCENELIGHTFADING_OFFSET UNITYSDK_OFFSET(0xC51CCC0)
+#define KPDABHOKLNM_ONUNSERIALIZEFINISH_OFFSET UNITYSDK_OFFSET(0xC51CC80)
+#define KPDABHOKLNM_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xC51C490)
+#define KPDABHOKLNM_TICK_OFFSET UNITYSDK_OFFSET(0xC51C870)
+#define KPDABHOKLNM_UNSERIALIZEASYNC_OFFSET UNITYSDK_OFFSET(0xC51CAD0)
 
-inline static constexpr unsigned int KPDABHOKLNM_TypeDefinitionIndex = 72767;
+inline static constexpr unsigned int KPDABHOKLNM_TypeDefinitionIndex = 73982;
 
 	class KPDABHOKLNM : public ::ADKLKMMEEHH
 	{
 	public:
-		::UnityEngine::Material* IMOHCDHKBAJ; // 0x48
+		::UnityEngine::MeshFilter* FNDMMIEAEHF; // 0x48
 		::UnityEngine::MeshRenderer* GFEHCONCNCA; // 0x50
-		::UnityEngine::MeshFilter* FNDMMIEAEHF; // 0x58
+		::UnityEngine::Material* IMOHCDHKBAJ; // 0x58
 		::UnityEngine::Material* GGPCNBKCPDF; // 0x60
 		::UnityEngine::Mesh* BCHHLPKOMCK; // 0x68
 		::UnityEngine::Color AFBLDLHBDDM; // 0x70
 		static ::Il2CppArray<::UnityEngine::Rendering::BlendMode>** StaticGet_AJDNIEDBIBP()
 		{
-			return (::Il2CppArray<::UnityEngine::Rendering::BlendMode>**)UnitySDK::FromName("", "KPDABHOKLNM")->GetStaticField(0x5E800);
+			return (::Il2CppArray<::UnityEngine::Rendering::BlendMode>**)UnitySDK::FromName("", "KPDABHOKLNM")->GetStaticField(0x4D140);
 		}
 
 		static ::Il2CppArray<::UnityEngine::Rendering::BlendMode>** StaticGet_DHLANOMILKH()
 		{
-			return (::Il2CppArray<::UnityEngine::Rendering::BlendMode>**)UnitySDK::FromName("", "KPDABHOKLNM")->GetStaticField(0x5E808);
+			return (::Il2CppArray<::UnityEngine::Rendering::BlendMode>**)UnitySDK::FromName("", "KPDABHOKLNM")->GetStaticField(0x4D148);
 		}
 
 		static ::UnityEngine::Material** StaticGet_FNPPGFLOBDE()
 		{
-			return (::UnityEngine::Material**)UnitySDK::FromName("", "KPDABHOKLNM")->GetStaticField(0x5E810);
+			return (::UnityEngine::Material**)UnitySDK::FromName("", "KPDABHOKLNM")->GetStaticField(0x4D150);
 		}
 
 		::System::Void _ctor()
@@ -118,9 +118,9 @@ inline static constexpr unsigned int KPDABHOKLNM_TypeDefinitionIndex = 72767;
 			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + KPDABHOKLNM_GETTYPEID_OFFSET))(this);
 		}
 
-		::System::Void UnserializeAsync(::MLLBMBEIAAB_CNLBPFJAGJO* a1, ::ScenenLightManager::BaseComponentExportData* a2)
+		::System::Void UnserializeAsync(::MLLBMBEIAAB_CLMBAHMFGLB* a1, ::ScenenLightManager::BaseComponentExportData* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::MLLBMBEIAAB_CNLBPFJAGJO*, ::ScenenLightManager::BaseComponentExportData*))((::PBYTE)hIl2Cpp + KPDABHOKLNM_UNSERIALIZEASYNC_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::MLLBMBEIAAB_CLMBAHMFGLB*, ::ScenenLightManager::BaseComponentExportData*))((::PBYTE)hIl2Cpp + KPDABHOKLNM_UNSERIALIZEASYNC_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void OnUnserializeFinish()

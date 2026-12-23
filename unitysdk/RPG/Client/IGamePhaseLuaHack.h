@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IGamePhaseLuaHack_TypeDefinitionIndex = 60676;
+	inline static constexpr unsigned int IGamePhaseLuaHack_TypeDefinitionIndex = 61813;
 
 	class IGamePhaseLuaHack
 	{

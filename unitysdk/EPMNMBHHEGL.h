@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define EPMNMBHHEGL_CTOR_OFFSET UNITYSDK_OFFSET(0x164EBCF0)
-#define EPMNMBHHEGL_GMKENGMMLKP_OFFSET UNITYSDK_OFFSET(0x164EBCE0)
+#define EPMNMBHHEGL_CTOR_OFFSET UNITYSDK_OFFSET(0x16FC5BA0)
+#define EPMNMBHHEGL_GMKENGMMLKP_OFFSET UNITYSDK_OFFSET(0x16FC5B90)
 
-inline static constexpr unsigned int EPMNMBHHEGL_TypeDefinitionIndex = 56577;
+inline static constexpr unsigned int EPMNMBHHEGL_TypeDefinitionIndex = 57706;
 
 	class EPMNMBHHEGL : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define PPCEOBNEDEH_CTOR_OFFSET UNITYSDK_OFFSET(0xCCB0450)
-#define PPCEOBNEDEH_GET_MESSAGE_OFFSET UNITYSDK_OFFSET(0xCCB04C0)
+#define PPCEOBNEDEH_CTOR_OFFSET UNITYSDK_OFFSET(0xD4DCCA0)
+#define PPCEOBNEDEH_GET_MESSAGE_OFFSET UNITYSDK_OFFSET(0xD4DCD10)
 
-inline static constexpr unsigned int PPCEOBNEDEH_TypeDefinitionIndex = 51092;
+inline static constexpr unsigned int PPCEOBNEDEH_TypeDefinitionIndex = 52171;
 
 	class PPCEOBNEDEH : public ::System::Exception
 	{

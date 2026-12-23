@@ -5,14 +5,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_KCPOUTPUT_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xB61A6B0)
-#define MIHOYO_SDK_KCPOUTPUT_CTOR_OFFSET UNITYSDK_OFFSET(0xB61A610)
-#define MIHOYO_SDK_KCPOUTPUT_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xB61A760)
-#define MIHOYO_SDK_KCPOUTPUT_INVOKE_OFFSET UNITYSDK_OFFSET(0xB61A680)
+#define MIHOYO_SDK_KCPOUTPUT_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xB956230)
+#define MIHOYO_SDK_KCPOUTPUT_CTOR_OFFSET UNITYSDK_OFFSET(0xB956190)
+#define MIHOYO_SDK_KCPOUTPUT_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xB9562E0)
+#define MIHOYO_SDK_KCPOUTPUT_INVOKE_OFFSET UNITYSDK_OFFSET(0xB956200)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int KcpOutput_TypeDefinitionIndex = 47165;
+	inline static constexpr unsigned int KcpOutput_TypeDefinitionIndex = 47994;
 
 	class KcpOutput : public ::System::MulticastDelegate
 	{

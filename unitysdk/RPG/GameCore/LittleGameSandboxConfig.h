@@ -6,12 +6,12 @@ namespace RPG::GameCore { class LittleGameSandboxConfig; }
 namespace RPG::GameCore { class LittleGameSandboxNamedProfile; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA26F80)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA26D90)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D1480)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D1290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxConfig_TypeDefinitionIndex = 19095;
+	inline static constexpr unsigned int LittleGameSandboxConfig_TypeDefinitionIndex = 19715;
 
 	class LittleGameSandboxConfig : public ::RPG::GameCore::JsonConfig
 	{

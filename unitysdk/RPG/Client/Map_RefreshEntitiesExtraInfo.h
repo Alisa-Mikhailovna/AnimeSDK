@@ -4,11 +4,11 @@
 namespace RPG::Client { class Map_OnGroupEntitiesCreatedDelegate; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_MAP_REFRESHENTITIESEXTRAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDF7A810)
+#define RPG_CLIENT_MAP_REFRESHENTITIESEXTRAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE93BDC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Map_RefreshEntitiesExtraInfo_TypeDefinitionIndex = 62250;
+	inline static constexpr unsigned int Map_RefreshEntitiesExtraInfo_TypeDefinitionIndex = 63411;
 
 	class Map_RefreshEntitiesExtraInfo : public ::System::Object
 	{

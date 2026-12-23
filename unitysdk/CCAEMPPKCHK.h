@@ -1,23 +1,23 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define CCAEMPPKCHK_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xCE23300)
-#define CCAEMPPKCHK_CTOR_OFFSET UNITYSDK_OFFSET(0xCE237F0)
-#define CCAEMPPKCHK_HDNFGEPHDMK_OFFSET UNITYSDK_OFFSET(0xCE23600)
-#define CCAEMPPKCHK_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xCE232B0)
+#define CCAEMPPKCHK_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xD7DC510)
+#define CCAEMPPKCHK_CTOR_OFFSET UNITYSDK_OFFSET(0xD7DCA00)
+#define CCAEMPPKCHK_HDNFGEPHDMK_OFFSET UNITYSDK_OFFSET(0xD7DC810)
+#define CCAEMPPKCHK_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xD7DC4C0)
 
-inline static constexpr unsigned int CCAEMPPKCHK_TypeDefinitionIndex = 75496;
+inline static constexpr unsigned int CCAEMPPKCHK_TypeDefinitionIndex = 76730;
 
 	class CCAEMPPKCHK : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet_DOOBBAJLKME()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "CCAEMPPKCHK")->GetStaticField(0x162A0);
+			return (::System::Int32*)UnitySDK::FromName("", "CCAEMPPKCHK")->GetStaticField(0x15E70);
 		}
 
 		// static const ::System::Object CBKEDPIECBE; // 0x0
@@ -31,9 +31,9 @@ inline static constexpr unsigned int CCAEMPPKCHK_TypeDefinitionIndex = 75496;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CCAEMPPKCHK_JBIOGKPHKKC_OFFSET))(this);
 		}
 
-		::System::Object* BEJAJNEFHIB(::System::String* a1, ::DMGLFMNEJGL* a2)
+		::System::Object* BEJAJNEFHIB(::System::String* a1, ::RPG::Client::ITextProcessorContextProvider* a2)
 		{
-			return ((::System::Object*(*)(::PVOID, ::System::String*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + CCAEMPPKCHK_BEJAJNEFHIB_OFFSET))(this, a1, a2);
+			return ((::System::Object*(*)(::PVOID, ::System::String*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + CCAEMPPKCHK_BEJAJNEFHIB_OFFSET))(this, a1, a2);
 		}
 
 		static ::System::Boolean HDNFGEPHDMK(::System::String* a1, ::System::UInt32 a2, ::System::UInt32 a3, ::System::String* a4)

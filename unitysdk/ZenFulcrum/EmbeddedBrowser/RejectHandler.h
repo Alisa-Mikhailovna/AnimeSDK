@@ -6,7 +6,7 @@ namespace ZenFulcrum::EmbeddedBrowser { class IRejectable; }
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int RejectHandler_TypeDefinitionIndex = 40473;
+	inline static constexpr unsigned int RejectHandler_TypeDefinitionIndex = 41132;
 
 	struct alignas(8) RejectHandler
 	{

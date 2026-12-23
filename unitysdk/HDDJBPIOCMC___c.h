@@ -4,18 +4,18 @@
 class HDDJBPIOCMC;
 namespace System { class Object; }
 
-#define HDDJBPIOCMC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F841090)
-#define HDDJBPIOCMC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8410C0)
-#define HDDJBPIOCMC___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F8410D0)
+#define HDDJBPIOCMC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20714C10)
+#define HDDJBPIOCMC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20714C40)
+#define HDDJBPIOCMC___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20714C50)
 
-inline static constexpr unsigned int HDDJBPIOCMC___c_TypeDefinitionIndex = 34202;
+inline static constexpr unsigned int HDDJBPIOCMC___c_TypeDefinitionIndex = 34960;
 
 	class HDDJBPIOCMC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26A20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF820);
 		}
 
 		static ::System::Void _cctor()

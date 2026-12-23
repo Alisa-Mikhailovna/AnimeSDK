@@ -5,9 +5,9 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToUniTaskAsyncEnumerableUniTask_1__ToUniTaskAsyncEnumerableUniTask__MoveNextAsync_d__7_TypeDefinitionIndex = 46738;
+	inline static constexpr unsigned int ToUniTaskAsyncEnumerableUniTask_1__ToUniTaskAsyncEnumerableUniTask__MoveNextAsync_d__7_TypeDefinitionIndex = 47566;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7>
+	template <typename T>
 	struct alignas(8) ToUniTaskAsyncEnumerableUniTask_1__ToUniTaskAsyncEnumerableUniTask__MoveNextAsync_d__7
 	{
 		::System::Int32 __1__state; // 0x0

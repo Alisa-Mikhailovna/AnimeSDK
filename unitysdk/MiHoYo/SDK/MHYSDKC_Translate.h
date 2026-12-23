@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Translate_TypeDefinitionIndex = 47282;
+	inline static constexpr unsigned int MHYSDKC_Translate_TypeDefinitionIndex = 48114;
 
 	class MHYSDKC_Translate : public ::System::Object
 	{
@@ -14,5 +14,7 @@ namespace MiHoYo::SDK
 		// static const ::System::String* ADD_MESSAGE; // 0x0
 		// static const ::System::String* TRANSLATE; // 0x0
 		// static const ::System::String* CLEAR_CONTEXT; // 0x0
+		// static const ::System::String* LITE_TRANSLATE; // 0x0
+		// static const ::System::String* CLEAR_CACHE; // 0x0
 	};
 }

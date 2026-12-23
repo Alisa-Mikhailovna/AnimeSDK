@@ -7,23 +7,23 @@ namespace RPG::GameCore { class ChenLingCardRow; }
 namespace RPG::GameCore { class ChenLingGridOffset; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHENLINGCARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79B210)
-#define RPG_GAMECORE_CHENLINGCARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E79AEA0)
+#define RPG_GAMECORE_CHENLINGCARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F649FB0)
+#define RPG_GAMECORE_CHENLINGCARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F649C40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingCardRow_TypeDefinitionIndex = 11058;
+	inline static constexpr unsigned int ChenLingCardRow_TypeDefinitionIndex = 11390;
 
 	class ChenLingCardRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::ChenLingGridOffset*>* EffectGridPreShow; // 0x10
+		::Il2CppArray<::System::UInt32>* ParamList; // 0x10
 		::System::String* IconOutlinePath; // 0x18
 		::System::String* IconPath; // 0x20
-		::Il2CppArray<::System::UInt32>* ParamList; // 0x28
+		::Il2CppArray<::RPG::GameCore::ChenLingGridOffset*>* EffectGridPreShow; // 0x28
 		::RPG::GameCore::ChenLingCardType Type; // 0x30
-		::System::UInt32 Weight; // 0x34
-		::System::UInt32 TypeID; // 0x38
+		::System::UInt32 TypeID; // 0x34
+		::System::UInt32 Weight; // 0x38
 		::System::UInt32 ID; // 0x3C
 		::System::UInt32 ShopCost; // 0x40
 		::System::Boolean IsSpecialCard; // 0x44

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillUIPreShowType_TypeDefinitionIndex = 25251;
+	inline static constexpr unsigned int SkillUIPreShowType_TypeDefinitionIndex = 25908;
 
 	enum class SkillUIPreShowType : ::System::Int32
 	{

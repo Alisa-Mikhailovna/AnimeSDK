@@ -5,11 +5,11 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CUSTOMRP_VCMASKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE21DF0)
+#define RPG_CUSTOMRP_VCMASKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC89590)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int VCMaskConfig_TypeDefinitionIndex = 38617;
+	inline static constexpr unsigned int VCMaskConfig_TypeDefinitionIndex = 39277;
 
 	class VCMaskConfig : public ::System::Object
 	{

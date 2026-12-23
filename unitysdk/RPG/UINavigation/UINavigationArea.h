@@ -3,8 +3,9 @@
 #include "unitysdk/RPG/UINavigation/UINavigation.h"
 #include "unitysdk/RPG/UINavigation/UINavigationArea_StartCorner.h"
 #include "unitysdk/RPG/UINavigation/UINavigationDirection.h"
-#include "unitysdk/RPG/UINavigation/UINavigation_Rule.h"
 #include "unitysdk/EJOHEMFHNAH.h"
+#include "unitysdk/UnityEngine/Matrix4x4.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Rect.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
@@ -12,121 +13,117 @@ class FHENBGFPCCB;
 namespace RPG::UINavigation { class UINavigation; }
 namespace RPG::UINavigation { class UINavigationAreaConfig; }
 namespace RPG::UINavigation { class UINavigationArea_FirstSelectableDelegate; }
-namespace RPG::UINavigation { class UINavigationBoundaryConfig; }
 namespace RPG::UINavigation { class UINavigationExtension; }
+namespace System { class Action; }
+namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class GameObject; }
-namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_CALCULATENAVIGATIONSCORE_1_OFFSET UNITYSDK_OFFSET(0xF35E140)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_CALCULATENAVIGATIONSCORE_OFFSET UNITYSDK_OFFSET(0xF35DD50)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_CTOR_OFFSET UNITYSDK_OFFSET(0xF35E2A0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETBOUNDINGRECT_OFFSET UNITYSDK_OFFSET(0xF35C470)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETDEFAULTFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35B540)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35B380)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETGLOBALPOSONRECTEDGE_OFFSET UNITYSDK_OFFSET(0xF35D090)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETGLOBALPOSONTRANSFORMEDGE_OFFSET UNITYSDK_OFFSET(0xF35D7B0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETPOINTONRECTEDGE_OFFSET UNITYSDK_OFFSET(0xF35E050)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETSTARTCORNERDIR_OFFSET UNITYSDK_OFFSET(0xF35C230)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGAREA_OFFSET UNITYSDK_OFFSET(0xF35A720)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGDOWN_OFFSET UNITYSDK_OFFSET(0xF35A630)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGLEFT_OFFSET UNITYSDK_OFFSET(0xF35A570)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGNEXT_OFFSET UNITYSDK_OFFSET(0xF35A680)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGPREVIOUS_OFFSET UNITYSDK_OFFSET(0xF35A6D0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGRIGHT_OFFSET UNITYSDK_OFFSET(0xF35A5B0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGUP_OFFSET UNITYSDK_OFFSET(0xF35A5F0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_ONCHILDDESELECTED_OFFSET UNITYSDK_OFFSET(0xF35B070)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_ONCHILDSELECTED_OFFSET UNITYSDK_OFFSET(0xF35AF00)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_ONNAVIGATION_OFFSET UNITYSDK_OFFSET(0xF35AA50)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_RESET_OFFSET UNITYSDK_OFFSET(0xF35A770)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_SELECTFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35B1C0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_SETALLBOUNDARYESCAPE_OFFSET UNITYSDK_OFFSET(0xF35BFE0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_SETALLBOUNDARYSTOP_OFFSET UNITYSDK_OFFSET(0xF35BED0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_SETCUSTOMFIRSTSELECTABLEDELEGATE_OFFSET UNITYSDK_OFFSET(0xF35BE30)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_SETEXPLICITNAVIGATION_OFFSET UNITYSDK_OFFSET(0xF35C030)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA_SETEXTENSION_OFFSET UNITYSDK_OFFSET(0xF35BE80)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__DIRECTIONTOVECTOR_OFFSET UNITYSDK_OFFSET(0xF35BB90)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDCLOSESTSELECTABLE_1_OFFSET UNITYSDK_OFFSET(0xF35D1B0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDCLOSESTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35BCA0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLEAUTOMATIC_OFFSET UNITYSDK_OFFSET(0xF35CC00)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLECLOSESTTOCORNER_OFFSET UNITYSDK_OFFSET(0xF35B760)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLECLOSESTTOSOURCE_OFFSET UNITYSDK_OFFSET(0xF35B9D0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLEUNITYNATIVE_OFFSET UNITYSDK_OFFSET(0xF35CE70)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35AB60)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDWRAPAROUNDSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35C9E0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETCHILDRENBOUNDINGRECT_OFFSET UNITYSDK_OFFSET(0xF35C4E0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETCONFIG_OFFSET UNITYSDK_OFFSET(0xF35C0A0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETCORNERDIR_OFFSET UNITYSDK_OFFSET(0xF35C380)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETCUSTOMFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35B4E0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETRECIPIENTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35C900)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETRENDERCAMERA_OFFSET UNITYSDK_OFFSET(0xF35DC70)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETSAVEDFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xF35B5F0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETWRAPAROUNDSTARTGLOBALPOS_OFFSET UNITYSDK_OFFSET(0xF35D570)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__INVOKEEXTENSIONPOSTONCHILDDESELECTED_OFFSET UNITYSDK_OFFSET(0xF35B0C0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__INVOKEEXTENSIONPOSTONCHILDSELECTED_OFFSET UNITYSDK_OFFSET(0xF35AF70)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__INVOKEEXTENSIONPOSTONNAVIGATION_OFFSET UNITYSDK_OFFSET(0xF35ADF0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__ISCHILDNAVIGABLE_OFFSET UNITYSDK_OFFSET(0xF35D8D0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__MAPWORLDPOINTTOAREAPLANEIFNEEDED_OFFSET UNITYSDK_OFFSET(0xF35D9C0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__NAVIGATEBOUNDARY_OFFSET UNITYSDK_OFFSET(0xF35ABF0)
-#define RPG_UINAVIGATION_UINAVIGATIONAREA__SETALLBOUNDARYRULES_OFFSET UNITYSDK_OFFSET(0xF35BF20)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_ADD_ONCHILDRENINVALIDATED_OFFSET UNITYSDK_OFFSET(0xFD26150)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_CALCULATECHILDNAVIGATIONSCORE_OFFSET UNITYSDK_OFFSET(0xFD2A840)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_CALCULATENAVIGATIONSCORE_OFFSET UNITYSDK_OFFSET(0xFD2A8C0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD2AC70)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETBOUNDINGRECT_OFFSET UNITYSDK_OFFSET(0xFD27FA0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETDEFAULTFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD27420)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETDIRECTIONALSEARCH_OFFSET UNITYSDK_OFFSET(0xFD287B0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD26FA0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETNAVIGATIONPLANETOWORLDMATRIX_OFFSET UNITYSDK_OFFSET(0xFD28380)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETPOINTONRECTEDGE_OFFSET UNITYSDK_OFFSET(0xFD28DC0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETSTARTCORNERSEARCH_OFFSET UNITYSDK_OFFSET(0xFD28520)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETTRANSFORMCENTERGLOBALPOS_OFFSET UNITYSDK_OFFSET(0xFD2AB30)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GETTRANSFORMLOCALRECT_OFFSET UNITYSDK_OFFSET(0xFD29F40)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_ALLOWSELECTSELF_OFFSET UNITYSDK_OFFSET(0xFD26D70)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CHILDREN_OFFSET UNITYSDK_OFFSET(0xFD25E70)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGAREA_OFFSET UNITYSDK_OFFSET(0xFD25E20)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_ISSELECTIONALLOWED_OFFSET UNITYSDK_OFFSET(0xFD26EF0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_MARKSHOULDREBUILDCHILDREN_OFFSET UNITYSDK_OFFSET(0xFD24F60)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_MARKSHOULDUPDATENAVIGATIONZONE_OFFSET UNITYSDK_OFFSET(0xFD267F0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_ONCHILDDESELECTED_OFFSET UNITYSDK_OFFSET(0xFD26C20)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_ONCHILDSELECTED_OFFSET UNITYSDK_OFFSET(0xFD26AB0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_ONNAVIGATION_OFFSET UNITYSDK_OFFSET(0xFD26350)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_ONPARENTCHANGED_OFFSET UNITYSDK_OFFSET(0xFD26600)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_REMOVE_ONCHILDRENINVALIDATED_OFFSET UNITYSDK_OFFSET(0xFD261C0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_RESET_OFFSET UNITYSDK_OFFSET(0xFD26230)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_SETCUSTOMFIRSTSELECTABLEDELEGATE_OFFSET UNITYSDK_OFFSET(0xFD27F00)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_SETEXTENSION_OFFSET UNITYSDK_OFFSET(0xFD27F50)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA_SET_ALLOWSELECTSELF_OFFSET UNITYSDK_OFFSET(0xFD26DC0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__CALCULATECHILDNAVIGATIONSCORE_OFFSET UNITYSDK_OFFSET(0xFD2A770)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__DIRECTIONTOVECTOR_OFFSET UNITYSDK_OFFSET(0xFD27BF0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDCLOSESTSELECTABLELOCAL_OFFSET UNITYSDK_OFFSET(0xFD29880)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDCLOSESTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD27C90)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDFIRSTCANDIDATESELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD276D0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLEAUTOMATIC_OFFSET UNITYSDK_OFFSET(0xFD291F0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLECLOSESTTOCORNER_OFFSET UNITYSDK_OFFSET(0xFD27970)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLECLOSESTTOSOURCE_OFFSET UNITYSDK_OFFSET(0xFD27A80)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLEUNITYNATIVE_OFFSET UNITYSDK_OFFSET(0xFD29400)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD26460)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__FINDWRAPAROUNDSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD29C30)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETCORNERDIR_OFFSET UNITYSDK_OFFSET(0xFD28A20)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETCUSTOMFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD271D0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETDIRECTIONALSTART_OFFSET UNITYSDK_OFFSET(0xFD28980)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETFIRSTNAVIGABLECHILDSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD295F0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD27070)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETPLANERECT_OFFSET UNITYSDK_OFFSET(0xFD28AD0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETRENDERCAMERA_OFFSET UNITYSDK_OFFSET(0xFD28EB0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETSAVEDFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD27560)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETSTARTCORNERSEARCH_OFFSET UNITYSDK_OFFSET(0xFD285A0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETWORLDTOPLANEROTATION_OFFSET UNITYSDK_OFFSET(0xFD28050)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__GETWRAPAROUNDSTART_OFFSET UNITYSDK_OFFSET(0xFD29DC0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__INVALIDATEHIERARCHYCACHES_OFFSET UNITYSDK_OFFSET(0xFD26A30)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__INVOKEEXTENSIONPOSTONCHILDDESELECTED_OFFSET UNITYSDK_OFFSET(0xFD26C70)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__INVOKEEXTENSIONPOSTONCHILDSELECTED_OFFSET UNITYSDK_OFFSET(0xFD26B20)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__INVOKEEXTENSIONPOSTONNAVIGATION_OFFSET UNITYSDK_OFFSET(0xFD264F0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__ISCHILDNAVIGABLE_OFFSET UNITYSDK_OFFSET(0xFD27E10)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__ISUILAYER_OFFSET UNITYSDK_OFFSET(0xFD2A6B0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__MAPWORLDPOINTTOAREAPLANEIFNEEDED_OFFSET UNITYSDK_OFFSET(0xFD2A140)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__NODEPOINTTOPLANE_OFFSET UNITYSDK_OFFSET(0xFD29FE0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__NORMALIZEFIRSTSELECTABLE_OFFSET UNITYSDK_OFFSET(0xFD27230)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__REBUILDCHILDREN_OFFSET UNITYSDK_OFFSET(0xFD25ED0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__TRYGETCHILDRENBOUNDS_OFFSET UNITYSDK_OFFSET(0xFD28140)
+#define RPG_UINAVIGATION_UINAVIGATIONAREA__WORLDTOPLANE_OFFSET UNITYSDK_OFFSET(0xFD28FC0)
 
 namespace RPG::UINavigation
 {
-	inline static constexpr unsigned int UINavigationArea_TypeDefinitionIndex = 52814;
+	inline static constexpr unsigned int UINavigationArea_TypeDefinitionIndex = 53903;
 
 	class UINavigationArea : public ::RPG::UINavigation::UINavigation
 	{
 	public:
-		::RPG::UINavigation::UINavigationBoundaryConfig* _ConfigLeft; // 0x68
-		::RPG::UINavigation::UINavigationBoundaryConfig* _ConfigRight; // 0x70
-		::RPG::UINavigation::UINavigationBoundaryConfig* _ConfigUp; // 0x78
-		::RPG::UINavigation::UINavigationBoundaryConfig* _ConfigDown; // 0x80
-		::RPG::UINavigation::UINavigationBoundaryConfig* _ConfigNext; // 0x88
-		::RPG::UINavigation::UINavigationBoundaryConfig* _ConfigPrevious; // 0x90
-		::RPG::UINavigation::UINavigationAreaConfig* _ConfigArea; // 0x98
-		::RPG::UINavigation::UINavigationArea_FirstSelectableDelegate* _CustomFirstSelectableDelegate; // 0xA0
-		::RPG::UINavigation::UINavigation* _SavedNavigation; // 0xA8
-		::RPG::UINavigation::UINavigationExtension* _Extension; // 0xB0
+		::RPG::UINavigation::UINavigationAreaConfig* _ConfigArea; // 0x90
+		::RPG::UINavigation::UINavigationArea_FirstSelectableDelegate* _CustomFirstSelectableDelegate; // 0x98
+		::RPG::UINavigation::UINavigation* _SavedNavigation; // 0xA0
+		::RPG::UINavigation::UINavigationExtension* _Extension; // 0xA8
+		::System::Collections::Generic::List_1<::RPG::UINavigation::UINavigation*>* _Children; // 0xB0
+		::System::Boolean _ShouldUpdateChildren; // 0xB8
+		::System::Byte _padding0[0x7];
+		::System::Action* OnChildrenInvalidated; // 0xC0
+		::System::Boolean _AllowSelectSelf; // 0xC8
 		// static const ::System::Object _THE_BEST_SCORE; // 0x0
+		// static const ::System::Object _MIN_DIRECTION_COS; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_CTOR_OFFSET))(this);
 		}
 
-		::RPG::UINavigation::UINavigationBoundaryConfig* get_ConfigLeft()
-		{
-			return ((::RPG::UINavigation::UINavigationBoundaryConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGLEFT_OFFSET))(this);
-		}
-
-		::RPG::UINavigation::UINavigationBoundaryConfig* get_ConfigRight()
-		{
-			return ((::RPG::UINavigation::UINavigationBoundaryConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGRIGHT_OFFSET))(this);
-		}
-
-		::RPG::UINavigation::UINavigationBoundaryConfig* get_ConfigUp()
-		{
-			return ((::RPG::UINavigation::UINavigationBoundaryConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGUP_OFFSET))(this);
-		}
-
-		::RPG::UINavigation::UINavigationBoundaryConfig* get_ConfigDown()
-		{
-			return ((::RPG::UINavigation::UINavigationBoundaryConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGDOWN_OFFSET))(this);
-		}
-
-		::RPG::UINavigation::UINavigationBoundaryConfig* get_ConfigNext()
-		{
-			return ((::RPG::UINavigation::UINavigationBoundaryConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGNEXT_OFFSET))(this);
-		}
-
-		::RPG::UINavigation::UINavigationBoundaryConfig* get_ConfigPrevious()
-		{
-			return ((::RPG::UINavigation::UINavigationBoundaryConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGPREVIOUS_OFFSET))(this);
-		}
-
 		::RPG::UINavigation::UINavigationAreaConfig* get_ConfigArea()
 		{
 			return ((::RPG::UINavigation::UINavigationAreaConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CONFIGAREA_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::List_1<::RPG::UINavigation::UINavigation*>* get_Children()
+		{
+			return ((::System::Collections::Generic::List_1<::RPG::UINavigation::UINavigation*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_CHILDREN_OFFSET))(this);
+		}
+
+		::System::Void add_OnChildrenInvalidated(::System::Action* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_ADD_ONCHILDRENINVALIDATED_OFFSET))(this, a1);
+		}
+
+		::System::Void remove_OnChildrenInvalidated(::System::Action* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Action*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_REMOVE_ONCHILDRENINVALIDATED_OFFSET))(this, a1);
 		}
 
 		::System::Void Reset()
@@ -139,6 +136,26 @@ namespace RPG::UINavigation
 			return ((::EJOHEMFHNAH(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_ONNAVIGATION_OFFSET))(this, a1);
 		}
 
+		::System::Void OnParentChanged()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_ONPARENTCHANGED_OFFSET))(this);
+		}
+
+		::System::Void MarkShouldUpdateNavigationZone(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_MARKSHOULDUPDATENAVIGATIONZONE_OFFSET))(this, a1);
+		}
+
+		::System::Void MarkShouldRebuildChildren()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_MARKSHOULDREBUILDCHILDREN_OFFSET))(this);
+		}
+
+		::System::Void _InvalidateHierarchyCaches()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__INVALIDATEHIERARCHYCACHES_OFFSET))(this);
+		}
+
 		::System::Void OnChildSelected(::RPG::UINavigation::UINavigation* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::UINavigation::UINavigation*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_ONCHILDSELECTED_OFFSET))(this, a1);
@@ -149,14 +166,34 @@ namespace RPG::UINavigation
 			return ((::System::Void(*)(::PVOID, ::RPG::UINavigation::UINavigation*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_ONCHILDDESELECTED_OFFSET))(this, a1);
 		}
 
-		::System::Void SelectFirstSelectable()
+		::System::Boolean get_AllowSelectSelf()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_SELECTFIRSTSELECTABLE_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GET_ALLOWSELECTSELF_OFFSET))(this);
+		}
+
+		::System::Void set_AllowSelectSelf(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_SET_ALLOWSELECTSELF_OFFSET))(this, a1);
+		}
+
+		::System::Boolean IsSelectionAllowed()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_ISSELECTIONALLOWED_OFFSET))(this);
 		}
 
 		::UnityEngine::GameObject* GetFirstSelectable(::FHENBGFPCCB* a1)
 		{
 			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETFIRSTSELECTABLE_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::GameObject* _GetFirstSelectable(::FHENBGFPCCB* a1)
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETFIRSTSELECTABLE_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::GameObject* _NormalizeFirstSelectable(::UnityEngine::GameObject* a1)
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__NORMALIZEFIRSTSELECTABLE_OFFSET))(this, a1);
 		}
 
 		::UnityEngine::GameObject* GetDefaultFirstSelectable(::FHENBGFPCCB* a1)
@@ -174,6 +211,11 @@ namespace RPG::UINavigation
 			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETCUSTOMFIRSTSELECTABLE_OFFSET))(this);
 		}
 
+		::UnityEngine::GameObject* _FindFirstCandidateSelectable(::FHENBGFPCCB* a1)
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDFIRSTCANDIDATESELECTABLE_OFFSET))(this, a1);
+		}
+
 		::UnityEngine::GameObject* _GetSavedFirstSelectable(::FHENBGFPCCB* a1)
 		{
 			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETSAVEDFIRSTSELECTABLE_OFFSET))(this, a1);
@@ -189,34 +231,44 @@ namespace RPG::UINavigation
 			return ((::System::Void(*)(::PVOID, ::RPG::UINavigation::UINavigationExtension*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_SETEXTENSION_OFFSET))(this, a1);
 		}
 
-		::System::Void SetAllBoundaryStop()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_SETALLBOUNDARYSTOP_OFFSET))(this);
-		}
-
-		::System::Void SetAllBoundaryEscape()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_SETALLBOUNDARYESCAPE_OFFSET))(this);
-		}
-
-		::System::Void SetExplicitNavigation(::RPG::UINavigation::UINavigationDirection a1, ::RPG::UINavigation::UINavigation* a2)
-		{
-			return ((::System::Void(*)(::PVOID, ::RPG::UINavigation::UINavigationDirection, ::RPG::UINavigation::UINavigation*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_SETEXPLICITNAVIGATION_OFFSET))(this, a1, a2);
-		}
-
-		::UnityEngine::Vector3 GetStartCornerDir()
-		{
-			return ((::UnityEngine::Vector3(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETSTARTCORNERDIR_OFFSET))(this);
-		}
-
 		::UnityEngine::Rect GetBoundingRect()
 		{
 			return ((::UnityEngine::Rect(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETBOUNDINGRECT_OFFSET))(this);
 		}
 
-		::EJOHEMFHNAH _NavigateBoundary(::FHENBGFPCCB* a1)
+		::UnityEngine::Matrix4x4 GetNavigationPlaneToWorldMatrix()
 		{
-			return ((::EJOHEMFHNAH(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__NAVIGATEBOUNDARY_OFFSET))(this, a1);
+			return ((::UnityEngine::Matrix4x4(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETNAVIGATIONPLANETOWORLDMATRIX_OFFSET))(this);
+		}
+
+		::System::Void GetStartCornerSearch(::UnityEngine::Vector2 a1, ::UnityEngine::Vector2 a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETSTARTCORNERSEARCH_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void GetDirectionalSearch(::UnityEngine::Transform* a1, ::RPG::UINavigation::UINavigationDirection a2, ::UnityEngine::Vector2 a3, ::UnityEngine::Vector2 a4)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*, ::RPG::UINavigation::UINavigationDirection, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETDIRECTIONALSEARCH_OFFSET))(this, a1, a2, a3, a4);
+		}
+
+		::System::Void _GetStartCornerSearch(::UnityEngine::Quaternion a1, ::UnityEngine::Vector2 a2, ::UnityEngine::Vector2 a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Quaternion, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETSTARTCORNERSEARCH_OFFSET))(this, a1, a2, a3);
+		}
+
+		::UnityEngine::Vector2 _GetDirectionalStart(::UnityEngine::Transform* a1, ::UnityEngine::Vector2 a2, ::UnityEngine::Quaternion a3)
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Vector2, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETDIRECTIONALSTART_OFFSET))(this, a1, a2, a3);
+		}
+
+		::UnityEngine::Quaternion _GetWorldToPlaneRotation()
+		{
+			return ((::UnityEngine::Quaternion(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETWORLDTOPLANEROTATION_OFFSET))(this);
+		}
+
+		::UnityEngine::Vector2 _WorldToPlane(::UnityEngine::Vector3 a1, ::UnityEngine::Quaternion a2)
+		{
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__WORLDTOPLANE_OFFSET))(this, a1, a2);
 		}
 
 		::UnityEngine::GameObject* _FindSelectable(::FHENBGFPCCB* a1)
@@ -224,24 +276,24 @@ namespace RPG::UINavigation
 			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLE_OFFSET))(this, a1);
 		}
 
-		::RPG::UINavigation::UINavigationBoundaryConfig* _GetConfig(::RPG::UINavigation::UINavigationDirection a1)
-		{
-			return ((::RPG::UINavigation::UINavigationBoundaryConfig*(*)(::PVOID, ::RPG::UINavigation::UINavigationDirection))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETCONFIG_OFFSET))(this, a1);
-		}
-
 		::UnityEngine::GameObject* _FindSelectableClosestToCorner(::FHENBGFPCCB* a1)
 		{
 			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLECLOSESTTOCORNER_OFFSET))(this, a1);
 		}
 
-		::UnityEngine::Vector3 _GetCornerDir(::RPG::UINavigation::UINavigationArea_StartCorner a1)
+		::UnityEngine::GameObject* _GetFirstNavigableChildSelectable(::FHENBGFPCCB* a1)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::RPG::UINavigation::UINavigationArea_StartCorner))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETCORNERDIR_OFFSET))(this, a1);
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETFIRSTNAVIGABLECHILDSELECTABLE_OFFSET))(this, a1);
 		}
 
-		::UnityEngine::Vector3 _DirectionToVector(::RPG::UINavigation::UINavigationDirection a1)
+		::UnityEngine::Vector2 _GetCornerDir(::RPG::UINavigation::UINavigationArea_StartCorner a1)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::RPG::UINavigation::UINavigationDirection))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__DIRECTIONTOVECTOR_OFFSET))(this, a1);
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::RPG::UINavigation::UINavigationArea_StartCorner))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETCORNERDIR_OFFSET))(this, a1);
+		}
+
+		static ::UnityEngine::Vector2 _DirectionToVector(::RPG::UINavigation::UINavigationDirection a1)
+		{
+			return ((::UnityEngine::Vector2(*)(::RPG::UINavigation::UINavigationDirection))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__DIRECTIONTOVECTOR_OFFSET))(a1);
 		}
 
 		::UnityEngine::GameObject* _FindSelectableAutomatic(::FHENBGFPCCB* a1)
@@ -254,34 +306,39 @@ namespace RPG::UINavigation
 			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDSELECTABLEUNITYNATIVE_OFFSET))(this, a1);
 		}
 
-		::UnityEngine::GameObject* _GetRecipientSelectable(::RPG::UINavigation::UINavigation* a1, ::FHENBGFPCCB* a2)
-		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID, ::RPG::UINavigation::UINavigation*, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETRECIPIENTSELECTABLE_OFFSET))(this, a1, a2);
-		}
-
 		::UnityEngine::GameObject* _FindWrapAroundSelectable(::FHENBGFPCCB* a1)
 		{
 			return ((::UnityEngine::GameObject*(*)(::PVOID, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDWRAPAROUNDSELECTABLE_OFFSET))(this, a1);
 		}
 
-		::UnityEngine::Vector3 _GetWrapAroundStartGlobalPos(::UnityEngine::Transform* a1, ::UnityEngine::Vector3 a2)
+		::UnityEngine::Vector2 _GetWrapAroundStart(::UnityEngine::Transform* a1, ::UnityEngine::Vector2 a2, ::UnityEngine::Quaternion a3)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETWRAPAROUNDSTARTGLOBALPOS_OFFSET))(this, a1, a2);
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Vector2, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETWRAPAROUNDSTART_OFFSET))(this, a1, a2, a3);
 		}
 
-		::UnityEngine::Rect _GetChildrenBoundingRect()
+		::System::Boolean _TryGetChildrenBounds(::UnityEngine::Quaternion a1, ::UnityEngine::Vector2 a2, ::UnityEngine::Vector2 a3)
 		{
-			return ((::UnityEngine::Rect(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETCHILDRENBOUNDINGRECT_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::Quaternion, ::UnityEngine::Vector2, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__TRYGETCHILDRENBOUNDS_OFFSET))(this, a1, a2, a3);
 		}
 
-		::UnityEngine::GameObject* _FindClosestSelectable(::UnityEngine::Transform* a1, ::UnityEngine::Vector3 a2, ::FHENBGFPCCB* a3)
+		::UnityEngine::Rect _GetPlaneRect(::UnityEngine::Transform* a1, ::UnityEngine::Quaternion a2)
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Vector3, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDCLOSESTSELECTABLE_OFFSET))(this, a1, a2, a3);
+			return ((::UnityEngine::Rect(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETPLANERECT_OFFSET))(this, a1, a2);
 		}
 
-		::UnityEngine::Vector3 _MapWorldPointToAreaPlaneIfNeeded(::UnityEngine::Vector3 a1, ::UnityEngine::Transform* a2)
+		::UnityEngine::Vector2 _NodePointToPlane(::UnityEngine::Transform* a1, ::UnityEngine::Vector2 a2, ::UnityEngine::Quaternion a3, ::UnityEngine::Camera* a4, ::UnityEngine::Camera* a5)
 		{
-			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__MAPWORLDPOINTTOAREAPLANEIFNEEDED_OFFSET))(this, a1, a2);
+			return ((::UnityEngine::Vector2(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Vector2, ::UnityEngine::Quaternion, ::UnityEngine::Camera*, ::UnityEngine::Camera*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__NODEPOINTTOPLANE_OFFSET))(this, a1, a2, a3, a4, a5);
+		}
+
+		::UnityEngine::GameObject* _FindClosestSelectable(::UnityEngine::Transform* a1, ::UnityEngine::Vector2 a2, ::FHENBGFPCCB* a3)
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::UnityEngine::Transform*, ::UnityEngine::Vector2, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDCLOSESTSELECTABLE_OFFSET))(this, a1, a2, a3);
+		}
+
+		::UnityEngine::Vector3 _MapWorldPointToAreaPlaneIfNeeded(::UnityEngine::Vector3 a1, ::UnityEngine::Camera* a2, ::UnityEngine::Camera* a3)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Camera*, ::UnityEngine::Camera*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__MAPWORLDPOINTTOAREAPLANEIFNEEDED_OFFSET))(this, a1, a2, a3);
 		}
 
 		static ::UnityEngine::Camera* _GetRenderCamera(::UnityEngine::Transform* a1)
@@ -289,9 +346,14 @@ namespace RPG::UINavigation
 			return ((::UnityEngine::Camera*(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__GETRENDERCAMERA_OFFSET))(a1);
 		}
 
-		::UnityEngine::GameObject* _FindClosestSelectable_1(::UnityEngine::Vector3 a1, ::UnityEngine::Vector3 a2, ::FHENBGFPCCB* a3)
+		static ::System::Boolean _IsUILayer(::System::Int32 a1)
 		{
-			return ((::UnityEngine::GameObject*(*)(::PVOID, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDCLOSESTSELECTABLE_1_OFFSET))(this, a1, a2, a3);
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__ISUILAYER_OFFSET))(a1);
+		}
+
+		::UnityEngine::GameObject* _FindClosestSelectableLocal(::UnityEngine::Vector2 a1, ::UnityEngine::Vector2 a2, ::UnityEngine::Quaternion a3, ::FHENBGFPCCB* a4)
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Vector2, ::UnityEngine::Quaternion, ::FHENBGFPCCB*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__FINDCLOSESTSELECTABLELOCAL_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::System::Boolean _IsChildNavigable(::RPG::UINavigation::UINavigation* a1)
@@ -299,9 +361,9 @@ namespace RPG::UINavigation
 			return ((::System::Boolean(*)(::PVOID, ::RPG::UINavigation::UINavigation*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__ISCHILDNAVIGABLE_OFFSET))(this, a1);
 		}
 
-		::System::Void _SetAllBoundaryRules(::RPG::UINavigation::UINavigation_Rule a1)
+		::System::Void _RebuildChildren()
 		{
-			return ((::System::Void(*)(::PVOID, ::RPG::UINavigation::UINavigation_Rule))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__SETALLBOUNDARYRULES_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__REBUILDCHILDREN_OFFSET))(this);
 		}
 
 		::System::Void _InvokeExtensionPostOnNavigation(::FHENBGFPCCB* a1, ::EJOHEMFHNAH a2)
@@ -319,14 +381,24 @@ namespace RPG::UINavigation
 			return ((::System::Void(*)(::PVOID, ::RPG::UINavigation::UINavigation*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__INVOKEEXTENSIONPOSTONCHILDDESELECTED_OFFSET))(this, a1);
 		}
 
-		static ::UnityEngine::Vector3 GetGlobalPosOnTransformEdge(::UnityEngine::Transform* a1, ::UnityEngine::Vector3 a2)
+		::System::Single CalculateChildNavigationScore(::UnityEngine::Vector2 a1, ::UnityEngine::Transform* a2, ::UnityEngine::Vector2 a3)
 		{
-			return ((::UnityEngine::Vector3(*)(::UnityEngine::Transform*, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETGLOBALPOSONTRANSFORMEDGE_OFFSET))(a1, a2);
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Transform*, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_CALCULATECHILDNAVIGATIONSCORE_OFFSET))(this, a1, a2, a3);
 		}
 
-		static ::UnityEngine::Vector3 GetGlobalPosOnRectEdge(::UnityEngine::Transform* a1, ::UnityEngine::Rect a2, ::UnityEngine::Vector3 a3)
+		::System::Single _CalculateChildNavigationScore(::UnityEngine::Vector2 a1, ::UnityEngine::Transform* a2, ::UnityEngine::Vector2 a3, ::UnityEngine::Quaternion a4)
 		{
-			return ((::UnityEngine::Vector3(*)(::UnityEngine::Transform*, ::UnityEngine::Rect, ::UnityEngine::Vector3))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETGLOBALPOSONRECTEDGE_OFFSET))(a1, a2, a3);
+			return ((::System::Single(*)(::PVOID, ::UnityEngine::Vector2, ::UnityEngine::Transform*, ::UnityEngine::Vector2, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA__CALCULATECHILDNAVIGATIONSCORE_OFFSET))(this, a1, a2, a3, a4);
+		}
+
+		static ::UnityEngine::Vector3 GetTransformCenterGlobalPos(::UnityEngine::Transform* a1)
+		{
+			return ((::UnityEngine::Vector3(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETTRANSFORMCENTERGLOBALPOS_OFFSET))(a1);
+		}
+
+		static ::UnityEngine::Rect GetTransformLocalRect(::UnityEngine::Transform* a1)
+		{
+			return ((::UnityEngine::Rect(*)(::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETTRANSFORMLOCALRECT_OFFSET))(a1);
 		}
 
 		static ::UnityEngine::Vector3 GetPointOnRectEdge(::UnityEngine::Rect a1, ::UnityEngine::Vector2 a2)
@@ -334,14 +406,9 @@ namespace RPG::UINavigation
 			return ((::UnityEngine::Vector3(*)(::UnityEngine::Rect, ::UnityEngine::Vector2))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_GETPOINTONRECTEDGE_OFFSET))(a1, a2);
 		}
 
-		static ::System::Single CalculateNavigationScore(::UnityEngine::Vector3 a1, ::UnityEngine::RectTransform* a2, ::UnityEngine::Vector3 a3, ::System::Single a4)
+		static ::System::Single CalculateNavigationScore(::UnityEngine::Vector2 a1, ::UnityEngine::Rect a2, ::UnityEngine::Vector2 a3, ::System::Single a4)
 		{
-			return ((::System::Single(*)(::UnityEngine::Vector3, ::UnityEngine::RectTransform*, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_CALCULATENAVIGATIONSCORE_OFFSET))(a1, a2, a3, a4);
-		}
-
-		static ::System::Single CalculateNavigationScore_1(::UnityEngine::Vector3 a1, ::UnityEngine::Vector3 a2, ::UnityEngine::Vector3 a3, ::System::Single a4)
-		{
-			return ((::System::Single(*)(::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_CALCULATENAVIGATIONSCORE_1_OFFSET))(a1, a2, a3, a4);
+			return ((::System::Single(*)(::UnityEngine::Vector2, ::UnityEngine::Rect, ::UnityEngine::Vector2, ::System::Single))((::PBYTE)hIl2Cpp + RPG_UINAVIGATION_UINAVIGATIONAREA_CALCULATENAVIGATIONSCORE_OFFSET))(a1, a2, a3, a4);
 		}
 
 	};

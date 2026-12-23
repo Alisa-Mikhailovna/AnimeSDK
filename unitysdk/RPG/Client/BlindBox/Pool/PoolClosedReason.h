@@ -3,7 +3,7 @@
 
 namespace RPG::Client::BlindBox::Pool
 {
-	inline static constexpr unsigned int PoolClosedReason_TypeDefinitionIndex = 77250;
+	inline static constexpr unsigned int PoolClosedReason_TypeDefinitionIndex = 78494;
 
 	enum class PoolClosedReason : ::System::Int32
 	{

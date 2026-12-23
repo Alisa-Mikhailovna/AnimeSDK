@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int BlockVisionState_TypeDefinitionIndex = 76055;
+	inline static constexpr unsigned int BlockVisionState_TypeDefinitionIndex = 77287;
 
 	enum class BlockVisionState : ::System::Int32
 	{

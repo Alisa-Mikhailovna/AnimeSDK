@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/UltraDistanceGlobalDynamicOffsetMode.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define FLALMMMNNOG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x304D760)
+#define FLALMMMNNOG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x3075710)
 
-inline static constexpr unsigned int FLALMMMNNOG_TypeDefinitionIndex = 71530;
+inline static constexpr unsigned int FLALMMMNNOG_TypeDefinitionIndex = 72736;
 
 	struct alignas(4) FLALMMMNNOG
 	{

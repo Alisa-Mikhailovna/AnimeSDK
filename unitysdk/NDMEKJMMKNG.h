@@ -6,11 +6,11 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Reflection { class FieldInfo; }
 
-#define NDMEKJMMKNG_EEDONFDFLLP_OFFSET UNITYSDK_OFFSET(0xC3D9A90)
-#define NDMEKJMMKNG_INCJDJFELIK_OFFSET UNITYSDK_OFFSET(0xC3D91C0)
-#define NDMEKJMMKNG_PAKCJDAEPKN_OFFSET UNITYSDK_OFFSET(0xC3D90D0)
+#define NDMEKJMMKNG_EEDONFDFLLP_OFFSET UNITYSDK_OFFSET(0xCBCBE60)
+#define NDMEKJMMKNG_INCJDJFELIK_OFFSET UNITYSDK_OFFSET(0xCBCB590)
+#define NDMEKJMMKNG_PAKCJDAEPKN_OFFSET UNITYSDK_OFFSET(0xCBCB4A0)
 
-inline static constexpr unsigned int NDMEKJMMKNG_TypeDefinitionIndex = 50226;
+inline static constexpr unsigned int NDMEKJMMKNG_TypeDefinitionIndex = 51083;
 
 	class NDMEKJMMKNG : public ::System::Object
 	{

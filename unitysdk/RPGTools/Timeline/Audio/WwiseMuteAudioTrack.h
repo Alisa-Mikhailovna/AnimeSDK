@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_AUDIO_WWISEMUTEAUDIOTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF38D430)
-#define RPGTOOLS_TIMELINE_AUDIO_WWISEMUTEAUDIOTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF38D4E0)
+#define RPGTOOLS_TIMELINE_AUDIO_WWISEMUTEAUDIOTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD61050)
+#define RPGTOOLS_TIMELINE_AUDIO_WWISEMUTEAUDIOTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD61100)
 
 namespace RPGTools::Timeline::Audio
 {
-	inline static constexpr unsigned int WwiseMuteAudioTrack_TypeDefinitionIndex = 49901;
+	inline static constexpr unsigned int WwiseMuteAudioTrack_TypeDefinitionIndex = 50763;
 
 	class WwiseMuteAudioTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

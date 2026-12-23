@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace HoudiniEngineUnity { class HEU_HoudiniAsset; }
 
-#define HOUDINIENGINEUNITY_HEU_PREASSETEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB04B70)
+#define HOUDINIENGINEUNITY_HEU_PREASSETEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D920490)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PreAssetEventData_TypeDefinitionIndex = 41335;
+	inline static constexpr unsigned int HEU_PreAssetEventData_TypeDefinitionIndex = 41993;
 
 	class HEU_PreAssetEventData : public ::System::Object
 	{

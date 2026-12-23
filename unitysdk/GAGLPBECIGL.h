@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropSetupHitBox; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GAGLPBECIGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1686F5B0)
-#define GAGLPBECIGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1686F5E0)
+#define GAGLPBECIGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1736E710)
+#define GAGLPBECIGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1736E740)
 
-inline static constexpr unsigned int GAGLPBECIGL_TypeDefinitionIndex = 59608;
+inline static constexpr unsigned int GAGLPBECIGL_TypeDefinitionIndex = 60742;
 
 	class GAGLPBECIGL
 	{

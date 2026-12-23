@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimEntryConfig; }
 namespace RPG::GameCore { class FiveDimOneWayEntryConfig; }
 
-#define RPG_GAMECORE_FIVEDIMENTRYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C87C0)
-#define RPG_GAMECORE_FIVEDIMENTRYCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8C87D0)
-#define RPG_GAMECORE_FIVEDIMENTRYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C8790)
+#define RPG_GAMECORE_FIVEDIMENTRYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F75C470)
+#define RPG_GAMECORE_FIVEDIMENTRYCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F75C480)
+#define RPG_GAMECORE_FIVEDIMENTRYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F75C420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimEntryConfig_TypeDefinitionIndex = 18698;
+	inline static constexpr unsigned int FiveDimEntryConfig_TypeDefinitionIndex = 19318;
 
 	class FiveDimEntryConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

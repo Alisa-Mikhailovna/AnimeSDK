@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HGAOPNIIAKB_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1E080560)
+#define HGAOPNIIAKB_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1EF04370)
 
-inline static constexpr unsigned int HGAOPNIIAKB_TypeDefinitionIndex = 10719;
+inline static constexpr unsigned int HGAOPNIIAKB_TypeDefinitionIndex = 11010;
 
 	class HGAOPNIIAKB : public ::System::Object
 	{

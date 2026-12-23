@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_BASE_ABTESTPLATFORM_CONST_ABTESTGENERALPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDBAC00)
+#define MIHOYO_SDK_BASE_ABTESTPLATFORM_CONST_ABTESTGENERALPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6B30)
 
 namespace MiHoYo::SDK::Base::ABTestPlatform::Const
 {
-	inline static constexpr unsigned int ABTestGeneralParam_TypeDefinitionIndex = 8867;
+	inline static constexpr unsigned int ABTestGeneralParam_TypeDefinitionIndex = 8974;
 
 	class ABTestGeneralParam : public ::System::Object
 	{

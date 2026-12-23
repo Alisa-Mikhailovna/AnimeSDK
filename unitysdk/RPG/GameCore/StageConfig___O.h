@@ -5,19 +5,19 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageConfig___O_TypeDefinitionIndex = 19331;
+	inline static constexpr unsigned int StageConfig___O_TypeDefinitionIndex = 19958;
 
 	class StageConfig___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x1C020);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0xB840);
 		}
 
 		static ::System::Object** StaticGet__1___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x1C028);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0xB848);
 		}
 
 	};

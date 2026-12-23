@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DisableMazeLockTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BLJILHBNLOM_CTOR_OFFSET UNITYSDK_OFFSET(0xC40AC00)
-#define BLJILHBNLOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC40AC30)
+#define BLJILHBNLOM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAE5820)
+#define BLJILHBNLOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAE5850)
 
-inline static constexpr unsigned int BLJILHBNLOM_TypeDefinitionIndex = 53879;
+inline static constexpr unsigned int BLJILHBNLOM_TypeDefinitionIndex = 55008;
 
 	class BLJILHBNLOM
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/ComicDessertOutlineDepthMode.h"
 #include "unitysdk/System/Object.h"
 
-#define LDFFGBLGFDB_IFKFOFABJOC_OFFSET UNITYSDK_OFFSET(0xBEB5180)
+#define LDFFGBLGFDB_IFKFOFABJOC_OFFSET UNITYSDK_OFFSET(0xC6014C0)
 
-inline static constexpr unsigned int LDFFGBLGFDB_TypeDefinitionIndex = 79929;
+inline static constexpr unsigned int LDFFGBLGFDB_TypeDefinitionIndex = 81510;
 
 	class LDFFGBLGFDB : public ::System::Object
 	{

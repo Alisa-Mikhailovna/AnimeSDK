@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimLeverSwitchState_TypeDefinitionIndex = 18713;
+	inline static constexpr unsigned int FiveDimLeverSwitchState_TypeDefinitionIndex = 19333;
 
 	enum class FiveDimLeverSwitchState : ::System::Int32
 	{

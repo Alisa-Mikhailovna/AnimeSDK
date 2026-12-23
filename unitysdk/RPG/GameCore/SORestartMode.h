@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SORestartMode_TypeDefinitionIndex = 17535;
+	inline static constexpr unsigned int SORestartMode_TypeDefinitionIndex = 18154;
 
 	enum class SORestartMode : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FateShopGoodsGroupConfig; }
 
-#define RPG_GAMECORE_FATESHOPGOODSGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8AB600)
-#define RPG_GAMECORE_FATESHOPGOODSGROUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8AB5C0)
+#define RPG_GAMECORE_FATESHOPGOODSGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7403D0)
+#define RPG_GAMECORE_FATESHOPGOODSGROUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F740390)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateShopGoodsGroupConfig_TypeDefinitionIndex = 19451;
+	inline static constexpr unsigned int FateShopGoodsGroupConfig_TypeDefinitionIndex = 20078;
 
 	class FateShopGoodsGroupConfig : public ::RPG::GameCore::JsonConfig
 	{

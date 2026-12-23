@@ -7,21 +7,21 @@ class APANODGHDHP;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JMOFEOFNLDC_AJJMOIHDCAO_OFFSET UNITYSDK_OFFSET(0xBA9EC80)
-#define JMOFEOFNLDC_CTOR_OFFSET UNITYSDK_OFFSET(0xBA91A50)
-#define JMOFEOFNLDC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBA91B70)
-#define JMOFEOFNLDC_HDOLAAAFKHH_OFFSET UNITYSDK_OFFSET(0xBA9E9B0)
-#define JMOFEOFNLDC_JKHOBGMGIHJ_OFFSET UNITYSDK_OFFSET(0xBA9E3A0)
-#define JMOFEOFNLDC_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xBA9E680)
-#define JMOFEOFNLDC_OPEMCGDODLP_OFFSET UNITYSDK_OFFSET(0xBA9EA80)
+#define JMOFEOFNLDC_AJJMOIHDCAO_OFFSET UNITYSDK_OFFSET(0xC18F800)
+#define JMOFEOFNLDC_CTOR_OFFSET UNITYSDK_OFFSET(0xC18EC50)
+#define JMOFEOFNLDC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC18ED10)
+#define JMOFEOFNLDC_HDOLAAAFKHH_OFFSET UNITYSDK_OFFSET(0xC18F530)
+#define JMOFEOFNLDC_JKHOBGMGIHJ_OFFSET UNITYSDK_OFFSET(0xC18EF20)
+#define JMOFEOFNLDC_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xC18F200)
+#define JMOFEOFNLDC_OPEMCGDODLP_OFFSET UNITYSDK_OFFSET(0xC18F600)
 
-inline static constexpr unsigned int JMOFEOFNLDC_TypeDefinitionIndex = 71503;
+inline static constexpr unsigned int JMOFEOFNLDC_TypeDefinitionIndex = 72709;
 
 	class JMOFEOFNLDC : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::APANODGHDHP*>* DHMPCDDDJGK; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* CILADKCCENH; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* CILADKCCENH; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::APANODGHDHP*>* DHMPCDDDJGK; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JMOFEOFNLDC_CTOR_OFFSET))(this);

@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GOCPANCACGA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E04D080)
-#define GOCPANCACGA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E04D600)
-#define GOCPANCACGA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E04D1F0)
-#define GOCPANCACGA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E04CB10)
-#define GOCPANCACGA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E04CDA0)
-#define GOCPANCACGA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E04D290)
-#define GOCPANCACGA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E04D2E0)
-#define GOCPANCACGA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E04D0C0)
-#define GOCPANCACGA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E04CD40)
-#define GOCPANCACGA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E04CF10)
-#define GOCPANCACGA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E04D150)
-#define GOCPANCACGA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E04CA90)
+#define GOCPANCACGA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EECF2C0)
+#define GOCPANCACGA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EECF840)
+#define GOCPANCACGA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EECF430)
+#define GOCPANCACGA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EECED50)
+#define GOCPANCACGA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EECEFE0)
+#define GOCPANCACGA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EECF4D0)
+#define GOCPANCACGA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EECF520)
+#define GOCPANCACGA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EECF300)
+#define GOCPANCACGA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EECEF80)
+#define GOCPANCACGA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EECF150)
+#define GOCPANCACGA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EECF390)
+#define GOCPANCACGA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EECECD0)
 
-inline static constexpr unsigned int GOCPANCACGA_TypeDefinitionIndex = 13374;
+inline static constexpr unsigned int GOCPANCACGA_TypeDefinitionIndex = 13740;
 
 	class GOCPANCACGA : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::FreeStyleCharacterInfoConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::FreeStyleCharacterInfoConfigRow*>**)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x12640);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::FreeStyleCharacterInfoConfigRow*>**)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x3DB0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x12648);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x3DB8);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x12650);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x3BB0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x3DC0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x3BB1);
+			return (::System::Boolean*)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x2F10);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "GOCPANCACGA")->GetStaticField(0x2F11);
 		}
 
 		static ::System::Void _cctor()

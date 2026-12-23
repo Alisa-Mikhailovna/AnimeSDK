@@ -3,10 +3,10 @@
 class EGAMINIBAKN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DENAMJEOABK_CTOR_OFFSET UNITYSDK_OFFSET(0xF17DA40)
-#define DENAMJEOABK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF17DA70)
+#define DENAMJEOABK_CTOR_OFFSET UNITYSDK_OFFSET(0xFE09090)
+#define DENAMJEOABK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xFE090C0)
 
-inline static constexpr unsigned int DENAMJEOABK_TypeDefinitionIndex = 53712;
+inline static constexpr unsigned int DENAMJEOABK_TypeDefinitionIndex = 54840;
 
 	class DENAMJEOABK
 	{

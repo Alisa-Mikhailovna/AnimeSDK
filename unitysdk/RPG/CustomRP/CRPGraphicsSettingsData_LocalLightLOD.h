@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/CustomRP/LocalLightLod.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CUSTOMRP_CRPGRAPHICSSETTINGSDATA_LOCALLIGHTLOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAA4B0)
+#define RPG_CUSTOMRP_CRPGRAPHICSSETTINGSDATA_LOCALLIGHTLOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC10C50)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPGraphicsSettingsData_LocalLightLOD_TypeDefinitionIndex = 38588;
+	inline static constexpr unsigned int CRPGraphicsSettingsData_LocalLightLOD_TypeDefinitionIndex = 39248;
 
 	class CRPGraphicsSettingsData_LocalLightLOD : public ::System::Object
 	{

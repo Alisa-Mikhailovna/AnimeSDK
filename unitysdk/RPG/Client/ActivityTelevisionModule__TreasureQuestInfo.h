@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_ACTIVITYTELEVISIONMODULE__TREASUREQUESTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
+#define RPG_CLIENT_ACTIVITYTELEVISIONMODULE__TREASUREQUESTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityTelevisionModule__TreasureQuestInfo_TypeDefinitionIndex = 63411;
+	inline static constexpr unsigned int ActivityTelevisionModule__TreasureQuestInfo_TypeDefinitionIndex = 64589;
 
 	struct alignas(4) ActivityTelevisionModule__TreasureQuestInfo
 	{

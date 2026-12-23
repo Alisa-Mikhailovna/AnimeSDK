@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MunicipalQualitySetting; }
 
-#define RPG_GAMECORE_MUNICIPALQUALITYSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EADBBD0)
-#define RPG_GAMECORE_MUNICIPALQUALITYSETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EADB9D0)
+#define RPG_GAMECORE_MUNICIPALQUALITYSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9861B0)
+#define RPG_GAMECORE_MUNICIPALQUALITYSETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F985FB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MunicipalQualitySetting_TypeDefinitionIndex = 17085;
+	inline static constexpr unsigned int MunicipalQualitySetting_TypeDefinitionIndex = 17700;
 
 	class MunicipalQualitySetting : public ::RPG::GameCore::JsonConfig
 	{

@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HeartDialTraceConsumeRow; }
 namespace RPG::GameCore { class ItemConfig; }
 
-#define RPG_GAMECORE_HEARTDIALTRACECONSUMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E96CD10)
-#define RPG_GAMECORE_HEARTDIALTRACECONSUMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E96CA50)
+#define RPG_GAMECORE_HEARTDIALTRACECONSUMEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F846940)
+#define RPG_GAMECORE_HEARTDIALTRACECONSUMEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F846680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeartDialTraceConsumeRow_TypeDefinitionIndex = 13889;
+	inline static constexpr unsigned int HeartDialTraceConsumeRow_TypeDefinitionIndex = 14255;
 
 	class HeartDialTraceConsumeRow : public ::System::Object
 	{
@@ -22,8 +22,8 @@ namespace RPG::GameCore
 		::System::Int32 MiniMapID; // 0x1C
 		::RPG::GameCore::HeartDialEmoType HeartDialEmotion; // 0x20
 		::System::UInt32 MapInfoID; // 0x24
-		::System::UInt32 HeartDialTraceID; // 0x28
-		::RPG::GameCore::HeartDialStepType HeartDialStep; // 0x2C
+		::RPG::GameCore::HeartDialStepType HeartDialStep; // 0x28
+		::System::UInt32 HeartDialTraceID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_HEARTDIALTRACECONSUMEROW_CTOR_OFFSET))(this);

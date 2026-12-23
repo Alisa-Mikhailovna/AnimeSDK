@@ -3,10 +3,10 @@
 class LLPBGGCAJEI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MPHMIEENCEK_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FD760)
-#define MPHMIEENCEK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2FD790)
+#define MPHMIEENCEK_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9BC60)
+#define MPHMIEENCEK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA9BC90)
 
-inline static constexpr unsigned int MPHMIEENCEK_TypeDefinitionIndex = 53807;
+inline static constexpr unsigned int MPHMIEENCEK_TypeDefinitionIndex = 54935;
 
 	class MPHMIEENCEK
 	{

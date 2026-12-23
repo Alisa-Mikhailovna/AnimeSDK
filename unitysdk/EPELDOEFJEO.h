@@ -5,11 +5,11 @@ class NEEDINKCEHF;
 namespace RPG::Client { class ExpeditionBattleBuff; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define EPELDOEFJEO_CTOR_OFFSET UNITYSDK_OFFSET(0x164E5230)
-#define EPELDOEFJEO_GET_BUFFS_OFFSET UNITYSDK_OFFSET(0x164E5220)
-#define EPELDOEFJEO_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0x164E52B0)
+#define EPELDOEFJEO_CTOR_OFFSET UNITYSDK_OFFSET(0x16FBB090)
+#define EPELDOEFJEO_GET_BUFFS_OFFSET UNITYSDK_OFFSET(0x16FBB080)
+#define EPELDOEFJEO_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0x16FBB110)
 
-inline static constexpr unsigned int EPELDOEFJEO_TypeDefinitionIndex = 65364;
+inline static constexpr unsigned int EPELDOEFJEO_TypeDefinitionIndex = 66548;
 
 	class EPELDOEFJEO : public ::System::Object
 	{

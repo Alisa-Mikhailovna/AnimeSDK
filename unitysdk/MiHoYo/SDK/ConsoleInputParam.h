@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_CONSOLEINPUTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFC9860)
+#define MIHOYO_SDK_CONSOLEINPUTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE03DA0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConsoleInputParam_TypeDefinitionIndex = 7591;
+	inline static constexpr unsigned int ConsoleInputParam_TypeDefinitionIndex = 7606;
 
 	class ConsoleInputParam : public ::System::Object
 	{

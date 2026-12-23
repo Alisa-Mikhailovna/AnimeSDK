@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define IAPCIJPEMPB_CTOR_OFFSET UNITYSDK_OFFSET(0x16DCD790)
-#define IAPCIJPEMPB_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0x16DCD660)
+#define IAPCIJPEMPB_CTOR_OFFSET UNITYSDK_OFFSET(0x179109D0)
+#define IAPCIJPEMPB_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0x179108A0)
 
-inline static constexpr unsigned int IAPCIJPEMPB_TypeDefinitionIndex = 64728;
+inline static constexpr unsigned int IAPCIJPEMPB_TypeDefinitionIndex = 65912;
 
 	class IAPCIJPEMPB : public ::System::Object
 	{

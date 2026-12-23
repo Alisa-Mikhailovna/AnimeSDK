@@ -3,15 +3,15 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define UNITYENGINE_RENDERING_FREECAMERA_CCTOR_OFFSET UNITYSDK_OFFSET(0x20573740)
-#define UNITYENGINE_RENDERING_FREECAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0x20573720)
-#define UNITYENGINE_RENDERING_FREECAMERA_ONENABLE_OFFSET UNITYSDK_OFFSET(0x20572CC0)
-#define UNITYENGINE_RENDERING_FREECAMERA_REGISTERINPUTS_OFFSET UNITYSDK_OFFSET(0x20572CD0)
-#define UNITYENGINE_RENDERING_FREECAMERA_UPDATE_OFFSET UNITYSDK_OFFSET(0x20572CE0)
+#define UNITYENGINE_RENDERING_FREECAMERA_CCTOR_OFFSET UNITYSDK_OFFSET(0x2146ACE0)
+#define UNITYENGINE_RENDERING_FREECAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0x2146ACC0)
+#define UNITYENGINE_RENDERING_FREECAMERA_ONENABLE_OFFSET UNITYSDK_OFFSET(0x2146A260)
+#define UNITYENGINE_RENDERING_FREECAMERA_REGISTERINPUTS_OFFSET UNITYSDK_OFFSET(0x2146A270)
+#define UNITYENGINE_RENDERING_FREECAMERA_UPDATE_OFFSET UNITYSDK_OFFSET(0x2146A280)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int FreeCamera_TypeDefinitionIndex = 36397;
+	inline static constexpr unsigned int FreeCamera_TypeDefinitionIndex = 37155;
 
 	class FreeCamera : public ::UnityEngine::MonoBehaviour
 	{
@@ -21,44 +21,44 @@ namespace UnityEngine::Rendering
 		::System::Single m_MoveSpeed; // 0x20
 		::System::Single m_MoveSpeedIncrement; // 0x24
 		::System::Single m_Turbo; // 0x28
-		static ::System::String** StaticGet_kMouseX()
+		static ::System::String** StaticGet_kRightStickY()
 		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x5A7F0);
+			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x3B9F0);
 		}
 
 		static ::System::String** StaticGet_kHorizontal()
 		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x5A7F8);
-		}
-
-		static ::System::String** StaticGet_kRightStickY()
-		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x5A800);
-		}
-
-		static ::System::String** StaticGet_kVertical()
-		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x5A808);
-		}
-
-		static ::System::String** StaticGet_kMouseY()
-		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x5A810);
-		}
-
-		static ::System::String** StaticGet_kRightStickX()
-		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x5A818);
+			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x3B9F8);
 		}
 
 		static ::System::String** StaticGet_kYAxis()
 		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x5A820);
+			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x3BA00);
+		}
+
+		static ::System::String** StaticGet_kVertical()
+		{
+			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x3BA08);
+		}
+
+		static ::System::String** StaticGet_kMouseY()
+		{
+			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x3BA10);
+		}
+
+		static ::System::String** StaticGet_kRightStickX()
+		{
+			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x3BA18);
 		}
 
 		static ::System::String** StaticGet_kSpeedAxis()
 		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x5A828);
+			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x3BA20);
+		}
+
+		static ::System::String** StaticGet_kMouseX()
+		{
+			return (::System::String**)UnitySDK::FromName("UnityEngine.Rendering", "FreeCamera")->GetStaticField(0x3BA28);
 		}
 
 		::System::Void _ctor()

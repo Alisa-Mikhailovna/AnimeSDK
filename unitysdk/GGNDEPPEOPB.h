@@ -3,10 +3,10 @@
 class LNCKPENJCCC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GGNDEPPEOPB_CTOR_OFFSET UNITYSDK_OFFSET(0x1694B300)
-#define GGNDEPPEOPB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1694B330)
+#define GGNDEPPEOPB_CTOR_OFFSET UNITYSDK_OFFSET(0x1749D460)
+#define GGNDEPPEOPB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1749D490)
 
-inline static constexpr unsigned int GGNDEPPEOPB_TypeDefinitionIndex = 55003;
+inline static constexpr unsigned int GGNDEPPEOPB_TypeDefinitionIndex = 56132;
 
 	class GGNDEPPEOPB
 	{

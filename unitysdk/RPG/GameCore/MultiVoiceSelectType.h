@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MultiVoiceSelectType_TypeDefinitionIndex = 25011;
+	inline static constexpr unsigned int MultiVoiceSelectType_TypeDefinitionIndex = 25666;
 
 	enum class MultiVoiceSelectType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimScrollViewType_TypeDefinitionIndex = 18699;
+	inline static constexpr unsigned int FiveDimScrollViewType_TypeDefinitionIndex = 19319;
 
 	enum class FiveDimScrollViewType : ::System::Int32
 	{

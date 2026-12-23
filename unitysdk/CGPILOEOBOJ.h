@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/GameComponentBase.h"
 
-#define CGPILOEOBOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD63B4B0)
-#define CGPILOEOBOJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD63B0C0)
-#define CGPILOEOBOJ_NINEHEEGBEG_OFFSET UNITYSDK_OFFSET(0xD63B100)
+#define CGPILOEOBOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xE02E440)
+#define CGPILOEOBOJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE02E050)
+#define CGPILOEOBOJ_NINEHEEGBEG_OFFSET UNITYSDK_OFFSET(0xE02E090)
 
-inline static constexpr unsigned int CGPILOEOBOJ_TypeDefinitionIndex = 55197;
+inline static constexpr unsigned int CGPILOEOBOJ_TypeDefinitionIndex = 56326;
 
 	class CGPILOEOBOJ : public ::RPG::GameCore::GameComponentBase
 	{

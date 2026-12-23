@@ -6,10 +6,10 @@ class DGOJNLHKLBM;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define DGOJNLHKLBM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEED8A0)
-#define DGOJNLHKLBM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEED730)
+#define DGOJNLHKLBM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED650D0)
+#define DGOJNLHKLBM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED64F60)
 
-inline static constexpr unsigned int DGOJNLHKLBM_TypeDefinitionIndex = 13796;
+inline static constexpr unsigned int DGOJNLHKLBM_TypeDefinitionIndex = 14162;
 
 	class DGOJNLHKLBM : public ::System::Object
 	{

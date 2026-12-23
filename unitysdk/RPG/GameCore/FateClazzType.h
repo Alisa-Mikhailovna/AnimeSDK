@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateClazzType_TypeDefinitionIndex = 11531;
+	inline static constexpr unsigned int FateClazzType_TypeDefinitionIndex = 11894;
 
 	enum class FateClazzType : ::System::Int32
 	{

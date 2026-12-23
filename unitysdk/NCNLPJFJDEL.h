@@ -5,19 +5,19 @@
 namespace RPG::GameCore { class AddDynamicEntityParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCNLPJFJDEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC39FFB0)
-#define NCNLPJFJDEL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC3A0080)
-#define NCNLPJFJDEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3A00C0)
-#define NCNLPJFJDEL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC3A04F0)
-#define NCNLPJFJDEL_TICK_OFFSET UNITYSDK_OFFSET(0xC3A0540)
+#define NCNLPJFJDEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB8BCC0)
+#define NCNLPJFJDEL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB8BD90)
+#define NCNLPJFJDEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB8BDD0)
+#define NCNLPJFJDEL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB8C200)
+#define NCNLPJFJDEL_TICK_OFFSET UNITYSDK_OFFSET(0xCB8C250)
 
-inline static constexpr unsigned int NCNLPJFJDEL_TypeDefinitionIndex = 55979;
+inline static constexpr unsigned int NCNLPJFJDEL_TypeDefinitionIndex = 57108;
 
 	class NCNLPJFJDEL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::AddDynamicEntityParam* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::AddDynamicEntityParam* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::RPG::GameCore::StringHash IMCFADGAEIN; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AddDynamicEntityParam* a2)
 		{

@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDestroyPropConfigRow; }
 
-#define RPG_GAMECORE_ROGUEDESTROYPROPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC11140)
-#define RPG_GAMECORE_ROGUEDESTROYPROPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC10AC0)
+#define RPG_GAMECORE_ROGUEDESTROYPROPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB83E0)
+#define RPG_GAMECORE_ROGUEDESTROYPROPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAB7D60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDestroyPropConfigRow_TypeDefinitionIndex = 14822;
+	inline static constexpr unsigned int RogueDestroyPropConfigRow_TypeDefinitionIndex = 15190;
 
 	class RogueDestroyPropConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ScoreRange; // 0x10
-		::System::UInt32 GameTime; // 0x18
+		::System::UInt32 ParamGroupID; // 0x18
 		::System::UInt32 PrepareTime; // 0x1C
-		::System::UInt32 ParamGroupID; // 0x20
+		::System::UInt32 GameTime; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEDESTROYPROPCONFIGROW_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattleHudDeckTipViewModel_TypeDefinitionIndex = 83677;
+	inline static constexpr unsigned int IFateRinBattleHudDeckTipViewModel_TypeDefinitionIndex = 85604;
 
 	class IFateRinBattleHudDeckTipViewModel
 	{

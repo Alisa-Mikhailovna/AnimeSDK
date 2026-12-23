@@ -4,7 +4,7 @@ namespace System { class Object; }
 
 namespace R3
 {
-	inline static constexpr unsigned int Switch_1_SwitchObserver_TypeDefinitionIndex = 36883;
+	inline static constexpr unsigned int Switch_1_SwitchObserver_TypeDefinitionIndex = 10436;
 
 	template <typename T>
 	class Switch_1_SwitchObserver

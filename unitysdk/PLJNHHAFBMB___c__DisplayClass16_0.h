@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FightPlayer; }
 
-#define PLJNHHAFBMB___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCC379B0)
-#define PLJNHHAFBMB___C__DISPLAYCLASS16_0__GETPLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xCC37AB0)
+#define PLJNHHAFBMB___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD460570)
+#define PLJNHHAFBMB___C__DISPLAYCLASS16_0__GETPLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xD460670)
 
-inline static constexpr unsigned int PLJNHHAFBMB___c__DisplayClass16_0_TypeDefinitionIndex = 71316;
+inline static constexpr unsigned int PLJNHHAFBMB___c__DisplayClass16_0_TypeDefinitionIndex = 72522;
 
 	class PLJNHHAFBMB___c__DisplayClass16_0 : public ::System::Object
 	{

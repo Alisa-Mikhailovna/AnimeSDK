@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ColliderConfig; }
 namespace RPG::GameCore { class ProjectileTemplateData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROJECTILETEMPLATEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB5DB60)
-#define RPG_GAMECORE_PROJECTILETEMPLATEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB5D9F0)
+#define RPG_GAMECORE_PROJECTILETEMPLATEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA35860)
+#define RPG_GAMECORE_PROJECTILETEMPLATEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA356F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ProjectileTemplateData_TypeDefinitionIndex = 15811;
+	inline static constexpr unsigned int ProjectileTemplateData_TypeDefinitionIndex = 16181;
 
 	class ProjectileTemplateData : public ::RPG::GameCore::JsonConfig
 	{

@@ -13,49 +13,49 @@ namespace System::Collections::Concurrent { template <typename T1, typename T2> 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define DHMLPJHPEEK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DEEFE50)
-#define DHMLPJHPEEK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DEF03D0)
-#define DHMLPJHPEEK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DEEFFC0)
-#define DHMLPJHPEEK_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1DEEFA20)
-#define DHMLPJHPEEK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DEEF620)
-#define DHMLPJHPEEK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DEEF8B0)
-#define DHMLPJHPEEK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DEF0060)
-#define DHMLPJHPEEK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DEF00B0)
-#define DHMLPJHPEEK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DEEFE90)
-#define DHMLPJHPEEK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DEEF850)
-#define DHMLPJHPEEK_LGMMBCEOGDO_OFFSET UNITYSDK_OFFSET(0x1DEEFBF0)
-#define DHMLPJHPEEK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DEEFAA0)
-#define DHMLPJHPEEK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DEEFF20)
-#define DHMLPJHPEEK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DEEF5A0)
+#define DHMLPJHPEEK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ED68380)
+#define DHMLPJHPEEK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED68900)
+#define DHMLPJHPEEK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ED684F0)
+#define DHMLPJHPEEK_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1ED67F50)
+#define DHMLPJHPEEK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ED67B50)
+#define DHMLPJHPEEK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ED67DE0)
+#define DHMLPJHPEEK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ED68590)
+#define DHMLPJHPEEK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ED685E0)
+#define DHMLPJHPEEK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ED683C0)
+#define DHMLPJHPEEK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ED67D80)
+#define DHMLPJHPEEK_LGMMBCEOGDO_OFFSET UNITYSDK_OFFSET(0x1ED68120)
+#define DHMLPJHPEEK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ED67FD0)
+#define DHMLPJHPEEK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ED68450)
+#define DHMLPJHPEEK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ED67AD0)
 
-inline static constexpr unsigned int DHMLPJHPEEK_TypeDefinitionIndex = 14549;
+inline static constexpr unsigned int DHMLPJHPEEK_TypeDefinitionIndex = 14915;
 
 	class DHMLPJHPEEK : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::IMFPIFAMEHE*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::IMFPIFAMEHE*>**)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0x3BF10);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0x513F0);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0x3BF18);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0x513F8);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::IMFPIFAMEHE*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0x3BF20);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::IMFPIFAMEHE*>**)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0x51400);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0xD3A0);
+			return (::System::Boolean*)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0x12360);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0xD3A1);
+			return (::System::Byte*)UnitySDK::FromName("", "DHMLPJHPEEK")->GetStaticField(0x12361);
 		}
 
 		static ::System::Void _cctor()

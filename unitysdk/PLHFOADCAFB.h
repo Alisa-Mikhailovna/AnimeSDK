@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleRandomRevive; }
 
-#define PLHFOADCAFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBB9B10)
-#define PLHFOADCAFB_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DBB9B20)
+#define PLHFOADCAFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA13D80)
+#define PLHFOADCAFB_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA13D90)
 
-inline static constexpr unsigned int PLHFOADCAFB_TypeDefinitionIndex = 44101;
+inline static constexpr unsigned int PLHFOADCAFB_TypeDefinitionIndex = 44759;
 
 	class PLHFOADCAFB : public ::BKABEBEPPJK
 	{

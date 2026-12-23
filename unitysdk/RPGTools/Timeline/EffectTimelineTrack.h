@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define RPGTOOLS_TIMELINE_EFFECTTIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B78E0)
+#define RPGTOOLS_TIMELINE_EFFECTTIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD8D7C0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int EffectTimelineTrack_TypeDefinitionIndex = 49465;
+	inline static constexpr unsigned int EffectTimelineTrack_TypeDefinitionIndex = 50326;
 
 	class EffectTimelineTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

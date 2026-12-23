@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/BFOGLEGJOLK.h"
-#include "unitysdk/OGMCLIEEMHE_IGICEPNBHNK.h"
+#include "unitysdk/OGMCLIEEMHE_LOJFCDBINDO.h"
 #include "unitysdk/RPG/GameCore/AdapterEnumerator_2.h"
 #include "unitysdk/System/ValueTuple_3.h"
 class FCOEMCEDLNL;
@@ -15,71 +15,71 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OGMCLIEEMHE_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E4793D0)
-#define OGMCLIEEMHE_BHDOMIGFBCJ_OFFSET UNITYSDK_OFFSET(0x1E478B40)
-#define OGMCLIEEMHE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E479C40)
-#define OGMCLIEEMHE_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E479710)
-#define OGMCLIEEMHE_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E478C30)
-#define OGMCLIEEMHE_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E478E50)
-#define OGMCLIEEMHE_HLPLHCPAKNF_OFFSET UNITYSDK_OFFSET(0x1E478A90)
-#define OGMCLIEEMHE_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E479770)
-#define OGMCLIEEMHE_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E4797C0)
-#define OGMCLIEEMHE_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E479410)
-#define OGMCLIEEMHE_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E478DE0)
-#define OGMCLIEEMHE_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E4790A0)
-#define OGMCLIEEMHE_MDDEBCEINEJ_OFFSET UNITYSDK_OFFSET(0x1E479600)
-#define OGMCLIEEMHE_OKONOOJEJMJ_OFFSET UNITYSDK_OFFSET(0x1E479130)
-#define OGMCLIEEMHE_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E4795A0)
-#define OGMCLIEEMHE_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E478BB0)
+#define OGMCLIEEMHE_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F310290)
+#define OGMCLIEEMHE_BHDOMIGFBCJ_OFFSET UNITYSDK_OFFSET(0x1F30FA20)
+#define OGMCLIEEMHE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F310AF0)
+#define OGMCLIEEMHE_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F3105C0)
+#define OGMCLIEEMHE_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F30FB10)
+#define OGMCLIEEMHE_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F30FD30)
+#define OGMCLIEEMHE_HLPLHCPAKNF_OFFSET UNITYSDK_OFFSET(0x1F30F970)
+#define OGMCLIEEMHE_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F310620)
+#define OGMCLIEEMHE_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F310670)
+#define OGMCLIEEMHE_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F3102D0)
+#define OGMCLIEEMHE_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F30FCC0)
+#define OGMCLIEEMHE_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F30FF80)
+#define OGMCLIEEMHE_MDDEBCEINEJ_OFFSET UNITYSDK_OFFSET(0x1F3104C0)
+#define OGMCLIEEMHE_OKONOOJEJMJ_OFFSET UNITYSDK_OFFSET(0x1F310010)
+#define OGMCLIEEMHE_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F310460)
+#define OGMCLIEEMHE_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F30FA90)
 
-inline static constexpr unsigned int OGMCLIEEMHE_TypeDefinitionIndex = 14763;
+inline static constexpr unsigned int OGMCLIEEMHE_TypeDefinitionIndex = 15131;
 
 	class OGMCLIEEMHE : public ::System::Object
 	{
 	public:
+		static ::OFLIAAOJPJC** StaticGet_MLGLBKACPBD()
+		{
+			return (::OFLIAAOJPJC**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x4FA50);
+		}
+
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x502A0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x4FA58);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x502A8);
-		}
-
-		static ::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::RTGameplayEffectConfigRow*>** StaticGet_LMHLKOHMNAL()
-		{
-			return (::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::RTGameplayEffectConfigRow*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x502B0);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_KGADENKPMFA()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x502B8);
-		}
-
-		static ::OFLIAAOJPJC** StaticGet_MLGLBKACPBD()
-		{
-			return (::OFLIAAOJPJC**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x502C0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x4FA60);
 		}
 
 		static ::System::String** StaticGet_PCJBKGCDGPO()
 		{
-			return (::System::String**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x502C8);
+			return (::System::String**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x4FA68);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::RTGameplayEffectConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::RTGameplayEffectConfigRow*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x502D0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::RTGameplayEffectConfigRow*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x4FA70);
 		}
 
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		static ::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::RTGameplayEffectConfigRow*>** StaticGet_LMHLKOHMNAL()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0xFE90);
+			return (::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::RTGameplayEffectConfigRow*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x4FA78);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_KGADENKPMFA()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x4FA80);
 		}
 
 		static ::System::Boolean* StaticGet_GDOFOFOCOLC()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0xFE91);
+			return (::System::Boolean*)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x11F70);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "OGMCLIEEMHE")->GetStaticField(0x11F71);
 		}
 
 		static ::System::Void _cctor()
@@ -137,9 +137,9 @@ inline static constexpr unsigned int OGMCLIEEMHE_TypeDefinitionIndex = 14763;
 			return ((::System::Void(*)(::System::ValueTuple_3<::System::Int32, ::System::Int32, ::System::Byte>, ::RPG::GameCore::RTGameplayEffectConfigRow*))((::PBYTE)hIl2Cpp + OGMCLIEEMHE_MDDEBCEINEJ_OFFSET))(a1, a2);
 		}
 
-		static ::System::Boolean OKONOOJEJMJ(::OGMCLIEEMHE_IGICEPNBHNK a1, ::RPG::GameCore::RTGameplayEffectConfigRow* a2)
+		static ::System::Boolean OKONOOJEJMJ(::OGMCLIEEMHE_LOJFCDBINDO a1, ::RPG::GameCore::RTGameplayEffectConfigRow* a2)
 		{
-			return ((::System::Boolean(*)(::OGMCLIEEMHE_IGICEPNBHNK, ::RPG::GameCore::RTGameplayEffectConfigRow*))((::PBYTE)hIl2Cpp + OGMCLIEEMHE_OKONOOJEJMJ_OFFSET))(a1, a2);
+			return ((::System::Boolean(*)(::OGMCLIEEMHE_LOJFCDBINDO, ::RPG::GameCore::RTGameplayEffectConfigRow*))((::PBYTE)hIl2Cpp + OGMCLIEEMHE_OKONOOJEJMJ_OFFSET))(a1, a2);
 		}
 
 		static ::System::Void PKPJFCDOFML(::System::String* a1)

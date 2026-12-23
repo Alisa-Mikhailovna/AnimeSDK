@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCurrentSkillEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KAGBBGHGNJI_CTOR_OFFSET UNITYSDK_OFFSET(0xBB5A110)
-#define KAGBBGHGNJI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB5A140)
+#define KAGBBGHGNJI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F68C0)
+#define KAGBBGHGNJI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1F68F0)
 
-inline static constexpr unsigned int KAGBBGHGNJI_TypeDefinitionIndex = 55762;
+inline static constexpr unsigned int KAGBBGHGNJI_TypeDefinitionIndex = 56891;
 
 	class KAGBBGHGNJI
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define FAHDGLFOOAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC26B10)
+#define FAHDGLFOOAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA973E0)
 
-inline static constexpr unsigned int FAHDGLFOOAK_TypeDefinitionIndex = 44787;
+inline static constexpr unsigned int FAHDGLFOOAK_TypeDefinitionIndex = 45484;
 
 	class FAHDGLFOOAK : public ::System::Object
 	{

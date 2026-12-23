@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapDamageAttacker; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FKODDGCABAK_CTOR_OFFSET UNITYSDK_OFFSET(0x16781470)
-#define FKODDGCABAK_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x16781490)
+#define FKODDGCABAK_CTOR_OFFSET UNITYSDK_OFFSET(0x17271040)
+#define FKODDGCABAK_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x17271060)
 
-inline static constexpr unsigned int FKODDGCABAK_TypeDefinitionIndex = 60391;
+inline static constexpr unsigned int FKODDGCABAK_TypeDefinitionIndex = 61527;
 
 	class FKODDGCABAK
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Type; }
 
-#define GCCKJANNPAA_KGBKNGDFABK_OFFSET UNITYSDK_OFFSET(0x1689B990)
+#define GCCKJANNPAA_KGBKNGDFABK_OFFSET UNITYSDK_OFFSET(0x173E0190)
 
-inline static constexpr unsigned int GCCKJANNPAA_TypeDefinitionIndex = 61371;
+inline static constexpr unsigned int GCCKJANNPAA_TypeDefinitionIndex = 62508;
 
 	class GCCKJANNPAA : public ::System::Object
 	{

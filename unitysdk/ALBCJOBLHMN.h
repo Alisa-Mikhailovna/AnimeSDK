@@ -9,82 +9,82 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class Texture; }
 
-#define ALBCJOBLHMN_APEPOGHMCHJ_OFFSET UNITYSDK_OFFSET(0x163C8460)
-#define ALBCJOBLHMN_BKGBLACNHBC_OFFSET UNITYSDK_OFFSET(0x163C81E0)
-#define ALBCJOBLHMN_BMFNDAIAEHE_OFFSET UNITYSDK_OFFSET(0x163C8320)
-#define ALBCJOBLHMN_CCTOR_OFFSET UNITYSDK_OFFSET(0x163C9BA0)
-#define ALBCJOBLHMN_CJCPIPONNCA_OFFSET UNITYSDK_OFFSET(0x163C8B10)
-#define ALBCJOBLHMN_FJGGODFCDCJ_OFFSET UNITYSDK_OFFSET(0x163C8DD0)
-#define ALBCJOBLHMN_FMPAOKGPMNG_OFFSET UNITYSDK_OFFSET(0x163C8850)
-#define ALBCJOBLHMN_GIBIBHNGPMC_OFFSET UNITYSDK_OFFSET(0x163C7E10)
-#define ALBCJOBLHMN_IJDHKJHFOIO_OFFSET UNITYSDK_OFFSET(0x163C80A0)
-#define ALBCJOBLHMN_MAMMHHIGJGC_OFFSET UNITYSDK_OFFSET(0x163C7E90)
-#define ALBCJOBLHMN_NHDEGHHPLPN_OFFSET UNITYSDK_OFFSET(0x163C85A0)
-#define ALBCJOBLHMN_NHKAEONHIFF_OFFSET UNITYSDK_OFFSET(0x163C86E0)
+#define ALBCJOBLHMN_APEPOGHMCHJ_OFFSET UNITYSDK_OFFSET(0x16D3E210)
+#define ALBCJOBLHMN_BKGBLACNHBC_OFFSET UNITYSDK_OFFSET(0x16D3DF90)
+#define ALBCJOBLHMN_BMFNDAIAEHE_OFFSET UNITYSDK_OFFSET(0x16D3E0D0)
+#define ALBCJOBLHMN_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D3F950)
+#define ALBCJOBLHMN_CJCPIPONNCA_OFFSET UNITYSDK_OFFSET(0x16D3E8C0)
+#define ALBCJOBLHMN_FJGGODFCDCJ_OFFSET UNITYSDK_OFFSET(0x16D3EB80)
+#define ALBCJOBLHMN_FMPAOKGPMNG_OFFSET UNITYSDK_OFFSET(0x16D3E600)
+#define ALBCJOBLHMN_GIBIBHNGPMC_OFFSET UNITYSDK_OFFSET(0x16D3DBC0)
+#define ALBCJOBLHMN_IJDHKJHFOIO_OFFSET UNITYSDK_OFFSET(0x16D3DE50)
+#define ALBCJOBLHMN_MAMMHHIGJGC_OFFSET UNITYSDK_OFFSET(0x16D3DC40)
+#define ALBCJOBLHMN_NHDEGHHPLPN_OFFSET UNITYSDK_OFFSET(0x16D3E350)
+#define ALBCJOBLHMN_NHKAEONHIFF_OFFSET UNITYSDK_OFFSET(0x16D3E490)
 
-inline static constexpr unsigned int ALBCJOBLHMN_TypeDefinitionIndex = 50352;
+inline static constexpr unsigned int ALBCJOBLHMN_TypeDefinitionIndex = 51209;
 
 	class ALBCJOBLHMN : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Single, ::System::Int32>*>** StaticGet_IMPGKPJOLCD()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Boolean, ::System::Int32>*>** StaticGet_MBCJBHAGGMC()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Single, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x50190);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Int32, ::System::Int32>*>** StaticGet_JIICPOOGDKB()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Int32, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x50198);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Boolean, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x34960);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::FJLGIJAOIOI, ::System::Int32>*>** StaticGet_JBEPMMENIOP()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::FJLGIJAOIOI, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501A0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::FJLGIJAOIOI, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x34968);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Texture*, ::System::Int32>*>** StaticGet_JJIOFIMOFAF()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Texture*, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501A8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Single, ::System::Int32>*>** StaticGet_IOJOLJIDBLK()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Single, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501B0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Boolean, ::System::Int32>*>** StaticGet_MBCJBHAGGMC()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Boolean, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501B8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Texture*, ::System::Int32>*>** StaticGet_DJPPKAKIHGL()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Texture*, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501C0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::FJLGIJAOIOI, ::System::Int32>*>** StaticGet_KOGMONJGLKH()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::FJLGIJAOIOI, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501C8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Int32, ::System::Int32>*>** StaticGet_MADMNEKDHCD()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Int32, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501D0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Boolean, ::System::Int32>*>** StaticGet_FEFPFADCMLH()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Boolean, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501D8);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Texture*, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x34970);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Vector4, ::System::Int32>*>** StaticGet_IDNECHIOJPL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Vector4, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501E0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Vector4, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x34978);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Int32, ::System::Int32>*>** StaticGet_JIICPOOGDKB()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Int32, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x34980);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Int32, ::System::Int32>*>** StaticGet_MADMNEKDHCD()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Int32, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x34988);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Vector4, ::System::Int32>*>** StaticGet_HKHMCCODEFC()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Vector4, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x501E8);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Vector4, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x34990);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Texture*, ::System::Int32>*>** StaticGet_DJPPKAKIHGL()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::UnityEngine::Texture*, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x34998);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::FJLGIJAOIOI, ::System::Int32>*>** StaticGet_KOGMONJGLKH()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::FJLGIJAOIOI, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x349A0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Single, ::System::Int32>*>** StaticGet_IMPGKPJOLCD()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Single, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x349A8);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Boolean, ::System::Int32>*>** StaticGet_FEFPFADCMLH()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Boolean, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x349B0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Single, ::System::Int32>*>** StaticGet_IOJOLJIDBLK()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Tuple_2<::System::Single, ::System::Int32>*>**)UnitySDK::FromName("", "ALBCJOBLHMN")->GetStaticField(0x349B8);
 		}
 
 		static ::System::Void _cctor()

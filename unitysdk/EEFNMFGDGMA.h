@@ -4,9 +4,9 @@
 namespace RPG::Client { class ItemDisplayData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EEFNMFGDGMA_CTOR_OFFSET UNITYSDK_OFFSET(0x147EC330)
+#define EEFNMFGDGMA_CTOR_OFFSET UNITYSDK_OFFSET(0x15D3C1B0)
 
-inline static constexpr unsigned int EEFNMFGDGMA_TypeDefinitionIndex = 78797;
+inline static constexpr unsigned int EEFNMFGDGMA_TypeDefinitionIndex = 80042;
 
 	class EEFNMFGDGMA : public ::System::Object
 	{

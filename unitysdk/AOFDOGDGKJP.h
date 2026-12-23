@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AOFDOGDGKJP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA1FDF0)
+#define AOFDOGDGKJP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E865240)
 
-inline static constexpr unsigned int AOFDOGDGKJP_TypeDefinitionIndex = 43237;
+inline static constexpr unsigned int AOFDOGDGKJP_TypeDefinitionIndex = 43885;
 
 	class AOFDOGDGKJP : public ::System::Object
 	{

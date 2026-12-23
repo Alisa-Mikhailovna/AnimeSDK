@@ -3,7 +3,7 @@
 #include "unitysdk/System/Security/Cryptography/SignatureDescription.h"
 namespace System { class String; }
 
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_RSAPKCS1SIGNATUREDESCRIPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D25CE20)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_RSAPKCS1SIGNATUREDESCRIPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E09B810)
 
 namespace System::Security::Cryptography
 {

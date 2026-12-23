@@ -14,93 +14,92 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define JDFNPICGCGI_ABPBFNJCJLG_OFFSET UNITYSDK_OFFSET(0x1FA17FE0)
-#define JDFNPICGCGI_AHPGOGBHJAM_OFFSET UNITYSDK_OFFSET(0x1FA17FC0)
-#define JDFNPICGCGI_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FA18990)
-#define JDFNPICGCGI_CCLAEJNFGOE_OFFSET UNITYSDK_OFFSET(0x1FA17F90)
-#define JDFNPICGCGI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA19190)
-#define JDFNPICGCGI_CLONE_OFFSET UNITYSDK_OFFSET(0x1FA17F40)
-#define JDFNPICGCGI_CMEKFPOLLHJ_OFFSET UNITYSDK_OFFSET(0x1FA18030)
-#define JDFNPICGCGI_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FA17E40)
-#define JDFNPICGCGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA17D00)
-#define JDFNPICGCGI_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FA18090)
-#define JDFNPICGCGI_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FA18060)
-#define JDFNPICGCGI_FPFNLFEAEEL_OFFSET UNITYSDK_OFFSET(0x1FA18000)
-#define JDFNPICGCGI_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FA181E0)
-#define JDFNPICGCGI_GFGNJPFPPDB_OFFSET UNITYSDK_OFFSET(0x1FA17FD0)
-#define JDFNPICGCGI_HJHOLLBEINB_OFFSET UNITYSDK_OFFSET(0x1FA17F70)
-#define JDFNPICGCGI_IECDKJIIKEG_OFFSET UNITYSDK_OFFSET(0x1FA17FB0)
-#define JDFNPICGCGI_JIMKENJHJMC_OFFSET UNITYSDK_OFFSET(0x1FA18020)
-#define JDFNPICGCGI_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FA17CC0)
-#define JDFNPICGCGI_KAFFIJGOOOF_OFFSET UNITYSDK_OFFSET(0x1FA17FA0)
-#define JDFNPICGCGI_KAKFAIIGDDJ_OFFSET UNITYSDK_OFFSET(0x1FA18040)
-#define JDFNPICGCGI_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FA18E00)
-#define JDFNPICGCGI_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FA18C10)
-#define JDFNPICGCGI_MOFPHDFJNPI_OFFSET UNITYSDK_OFFSET(0x1FA17F80)
-#define JDFNPICGCGI_OBDGJEOCDCI_OFFSET UNITYSDK_OFFSET(0x1FA18010)
-#define JDFNPICGCGI_PBLOLBBAFGE_OFFSET UNITYSDK_OFFSET(0x1FA17FF0)
-#define JDFNPICGCGI_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FA17CF0)
-#define JDFNPICGCGI_PCLGEPPFJKG_OFFSET UNITYSDK_OFFSET(0x1FA18050)
-#define JDFNPICGCGI_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FA18590)
-#define JDFNPICGCGI_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FA185F0)
+#define JDFNPICGCGI_ABPBFNJCJLG_OFFSET UNITYSDK_OFFSET(0x208F20C0)
+#define JDFNPICGCGI_AHPGOGBHJAM_OFFSET UNITYSDK_OFFSET(0x208F2090)
+#define JDFNPICGCGI_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x208F2A30)
+#define JDFNPICGCGI_CCLAEJNFGOE_OFFSET UNITYSDK_OFFSET(0x208F2070)
+#define JDFNPICGCGI_CCTOR_OFFSET UNITYSDK_OFFSET(0x208F3250)
+#define JDFNPICGCGI_CLONE_OFFSET UNITYSDK_OFFSET(0x208F2020)
+#define JDFNPICGCGI_CMEKFPOLLHJ_OFFSET UNITYSDK_OFFSET(0x208F20A0)
+#define JDFNPICGCGI_CTOR_1_OFFSET UNITYSDK_OFFSET(0x208F1F10)
+#define JDFNPICGCGI_CTOR_OFFSET UNITYSDK_OFFSET(0x208F1DD0)
+#define JDFNPICGCGI_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x208F2170)
+#define JDFNPICGCGI_EQUALS_OFFSET UNITYSDK_OFFSET(0x208F2140)
+#define JDFNPICGCGI_FPFNLFEAEEL_OFFSET UNITYSDK_OFFSET(0x208F20F0)
+#define JDFNPICGCGI_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x208F22B0)
+#define JDFNPICGCGI_GFGNJPFPPDB_OFFSET UNITYSDK_OFFSET(0x208F20B0)
+#define JDFNPICGCGI_HJHOLLBEINB_OFFSET UNITYSDK_OFFSET(0x208F2100)
+#define JDFNPICGCGI_IECDKJIIKEG_OFFSET UNITYSDK_OFFSET(0x208F20D0)
+#define JDFNPICGCGI_JIMKENJHJMC_OFFSET UNITYSDK_OFFSET(0x208F2130)
+#define JDFNPICGCGI_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x208F1D90)
+#define JDFNPICGCGI_KAFFIJGOOOF_OFFSET UNITYSDK_OFFSET(0x208F2080)
+#define JDFNPICGCGI_KAKFAIIGDDJ_OFFSET UNITYSDK_OFFSET(0x208F2060)
+#define JDFNPICGCGI_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x208F2ED0)
+#define JDFNPICGCGI_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x208F2CE0)
+#define JDFNPICGCGI_MOFPHDFJNPI_OFFSET UNITYSDK_OFFSET(0x208F2110)
+#define JDFNPICGCGI_OBDGJEOCDCI_OFFSET UNITYSDK_OFFSET(0x208F2120)
+#define JDFNPICGCGI_PBLOLBBAFGE_OFFSET UNITYSDK_OFFSET(0x208F20E0)
+#define JDFNPICGCGI_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x208F1DC0)
+#define JDFNPICGCGI_PCLGEPPFJKG_OFFSET UNITYSDK_OFFSET(0x208F2050)
+#define JDFNPICGCGI_TOSTRING_OFFSET UNITYSDK_OFFSET(0x208F2630)
+#define JDFNPICGCGI_WRITETO_OFFSET UNITYSDK_OFFSET(0x208F2690)
 
-inline static constexpr unsigned int JDFNPICGCGI_TypeDefinitionIndex = 34038;
+inline static constexpr unsigned int JDFNPICGCGI_TypeDefinitionIndex = 34796;
 
 	class JDFNPICGCGI : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* BNBNGHGLEKP; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* MCHGNIOAPML; // 0x18
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* KJDCBIKMKII; // 0x20
-		::ODHJEDHKHOD* IIMPJMEEKAG; // 0x28
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x30
-		::Google::Protobuf::Collections::MapField_2<::System::UInt32, ::System::UInt32>* DDPPEMLDPOA; // 0x38
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* LLNAGCPGOOM; // 0x40
-		::System::Boolean PDEBKONENOO; // 0x48
-		::System::Boolean ABCBHHNADNM; // 0x49
-		::System::Byte _padding0[0x2];
-		::System::UInt32 IBNPLMBJINP; // 0x4C
-		::System::UInt32 KBDHJCIBIDA; // 0x50
-		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_LIKLBBKADBP()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x5DF00);
-		}
-
+		::Google::Protobuf::Collections::MapField_2<::System::UInt32, ::System::UInt32>* DDPPEMLDPOA; // 0x18
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* LLNAGCPGOOM; // 0x20
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* KJDCBIKMKII; // 0x28
+		::ODHJEDHKHOD* IIMPJMEEKAG; // 0x30
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x38
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* MCHGNIOAPML; // 0x40
+		::System::UInt32 IBNPLMBJINP; // 0x48
+		::System::UInt32 KBDHJCIBIDA; // 0x4C
+		::System::Boolean PDEBKONENOO; // 0x50
+		::System::Boolean ABCBHHNADNM; // 0x51
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_FHCPBHNNEAM()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x5DF08);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x447D0);
+		}
+
+		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_LIKLBBKADBP()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x447D8);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_KNDBKKEIIBN()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x5DF10);
-		}
-
-		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_DLMFOGMNJCL()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x5DF18);
-		}
-
-		static ::System::Object** StaticGet_LHCGFDONOGK()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x5DF20);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x447E0);
 		}
 
 		static ::Google::Protobuf::MessageParser_1<::JDFNPICGCGI*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::JDFNPICGCGI*>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x5DF28);
+			return (::Google::Protobuf::MessageParser_1<::JDFNPICGCGI*>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x447E8);
 		}
 
-		// static const ::System::Object HLFLFHGFFOE; // 0x0
-		// static const ::System::Object LCHGPEACDNL; // 0x0
-		// static const ::System::Object JFLMGOAFLGO; // 0x0
-		// static const ::System::Object NMGEFCKEMEB; // 0x0
-		// static const ::System::Object HGBKJPOCBBB; // 0x0
-		// static const ::System::Object HMFFKGJDCAC; // 0x0
-		// static const ::System::Object EFAHBBIPPKL; // 0x0
-		// static const ::System::Object GICKAPFEJNH; // 0x0
-		// static const ::System::Object JHMHBHBJECP; // 0x0
+		static ::System::Object** StaticGet_LHCGFDONOGK()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x447F0);
+		}
+
+		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_DLMFOGMNJCL()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JDFNPICGCGI")->GetStaticField(0x447F8);
+		}
+
 		// static const ::System::Object KCFEGGFJFAI; // 0x0
+		// static const ::System::Object JHMHBHBJECP; // 0x0
+		// static const ::System::Object LCHGPEACDNL; // 0x0
+		// static const ::System::Object NMGEFCKEMEB; // 0x0
+		// static const ::System::Object GICKAPFEJNH; // 0x0
+		// static const ::System::Object HGBKJPOCBBB; // 0x0
+		// static const ::System::Object JFLMGOAFLGO; // 0x0
+		// static const ::System::Object HMFFKGJDCAC; // 0x0
+		// static const ::System::Object HLFLFHGFFOE; // 0x0
+		// static const ::System::Object EFAHBBIPPKL; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_CTOR_OFFSET))(this);
@@ -131,14 +130,14 @@ inline static constexpr unsigned int JDFNPICGCGI_TypeDefinitionIndex = 34038;
 			return ((::JDFNPICGCGI*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_CLONE_OFFSET))(this);
 		}
 
-		::System::UInt32 HJHOLLBEINB()
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* PCLGEPPFJKG()
 		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_HJHOLLBEINB_OFFSET))(this);
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_PCLGEPPFJKG_OFFSET))(this);
 		}
 
-		::System::Void MOFPHDFJNPI(::System::UInt32 a1)
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* KAKFAIIGDDJ()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + JDFNPICGCGI_MOFPHDFJNPI_OFFSET))(this, a1);
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_KAKFAIIGDDJ_OFFSET))(this);
 		}
 
 		::System::UInt32 CCLAEJNFGOE()
@@ -151,14 +150,14 @@ inline static constexpr unsigned int JDFNPICGCGI_TypeDefinitionIndex = 34038;
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + JDFNPICGCGI_KAFFIJGOOOF_OFFSET))(this, a1);
 		}
 
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* IECDKJIIKEG()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_IECDKJIIKEG_OFFSET))(this);
-		}
-
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* AHPGOGBHJAM()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_AHPGOGBHJAM_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Collections::MapField_2<::System::UInt32, ::System::UInt32>* CMEKFPOLLHJ()
+		{
+			return ((::Google::Protobuf::Collections::MapField_2<::System::UInt32, ::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_CMEKFPOLLHJ_OFFSET))(this);
 		}
 
 		::System::Boolean GFGNJPFPPDB()
@@ -171,6 +170,11 @@ inline static constexpr unsigned int JDFNPICGCGI_TypeDefinitionIndex = 34038;
 			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + JDFNPICGCGI_ABPBFNJCJLG_OFFSET))(this, a1);
 		}
 
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* IECDKJIIKEG()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_IECDKJIIKEG_OFFSET))(this);
+		}
+
 		::System::Boolean PBLOLBBAFGE()
 		{
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_PBLOLBBAFGE_OFFSET))(this);
@@ -181,6 +185,16 @@ inline static constexpr unsigned int JDFNPICGCGI_TypeDefinitionIndex = 34038;
 			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + JDFNPICGCGI_FPFNLFEAEEL_OFFSET))(this, a1);
 		}
 
+		::System::UInt32 HJHOLLBEINB()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_HJHOLLBEINB_OFFSET))(this);
+		}
+
+		::System::Void MOFPHDFJNPI(::System::UInt32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + JDFNPICGCGI_MOFPHDFJNPI_OFFSET))(this, a1);
+		}
+
 		::ODHJEDHKHOD* OBDGJEOCDCI()
 		{
 			return ((::ODHJEDHKHOD*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_OBDGJEOCDCI_OFFSET))(this);
@@ -189,21 +203,6 @@ inline static constexpr unsigned int JDFNPICGCGI_TypeDefinitionIndex = 34038;
 		::System::Void JIMKENJHJMC(::ODHJEDHKHOD* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::ODHJEDHKHOD*))((::PBYTE)hIl2Cpp + JDFNPICGCGI_JIMKENJHJMC_OFFSET))(this, a1);
-		}
-
-		::Google::Protobuf::Collections::MapField_2<::System::UInt32, ::System::UInt32>* CMEKFPOLLHJ()
-		{
-			return ((::Google::Protobuf::Collections::MapField_2<::System::UInt32, ::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_CMEKFPOLLHJ_OFFSET))(this);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* KAKFAIIGDDJ()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_KAKFAIIGDDJ_OFFSET))(this);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* PCLGEPPFJKG()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JDFNPICGCGI_PCLGEPPFJKG_OFFSET))(this);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

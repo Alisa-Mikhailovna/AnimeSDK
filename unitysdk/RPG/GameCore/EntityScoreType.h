@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityScoreType_TypeDefinitionIndex = 16737;
+	inline static constexpr unsigned int EntityScoreType_TypeDefinitionIndex = 17172;
 
 	enum class EntityScoreType : ::System::Int32
 	{

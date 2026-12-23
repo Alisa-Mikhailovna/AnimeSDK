@@ -4,9 +4,9 @@
 class CIIKBJFOKHL;
 namespace RPG::GameCore { class BaseChenLingBattleEffect; }
 
-#define HPKDDKEBEMG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D74FD0)
+#define HPKDDKEBEMG_CTOR_OFFSET UNITYSDK_OFFSET(0x178B7260)
 
-inline static constexpr unsigned int HPKDDKEBEMG_TypeDefinitionIndex = 80594;
+inline static constexpr unsigned int HPKDDKEBEMG_TypeDefinitionIndex = 82175;
 
 	class HPKDDKEBEMG : public ::LKFPICOFNDF
 	{

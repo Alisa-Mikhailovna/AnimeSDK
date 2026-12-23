@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/LCPNALBMKIB.h"
 
-#define ABCKINEAAKC_CTOR_OFFSET UNITYSDK_OFFSET(0xB750760)
-#define ABCKINEAAKC_DANKHPIIDOH_OFFSET UNITYSDK_OFFSET(0xB750610)
+#define ABCKINEAAKC_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9AC10)
+#define ABCKINEAAKC_DANKHPIIDOH_OFFSET UNITYSDK_OFFSET(0xBA9AAC0)
 
-inline static constexpr unsigned int ABCKINEAAKC_TypeDefinitionIndex = 68122;
+inline static constexpr unsigned int ABCKINEAAKC_TypeDefinitionIndex = 69314;
 
 	class ABCKINEAAKC : public ::LCPNALBMKIB
 	{

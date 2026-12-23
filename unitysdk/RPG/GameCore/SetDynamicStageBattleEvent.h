@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetDynamicStageBattleEvent; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETDYNAMICSTAGEBATTLEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECB1B20)
-#define RPG_GAMECORE_SETDYNAMICSTAGEBATTLEEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECB1BC0)
-#define RPG_GAMECORE_SETDYNAMICSTAGEBATTLEEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECB1A60)
+#define RPG_GAMECORE_SETDYNAMICSTAGEBATTLEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB591A0)
+#define RPG_GAMECORE_SETDYNAMICSTAGEBATTLEEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB59240)
+#define RPG_GAMECORE_SETDYNAMICSTAGEBATTLEEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB590E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetDynamicStageBattleEvent_TypeDefinitionIndex = 23167;
+	inline static constexpr unsigned int SetDynamicStageBattleEvent_TypeDefinitionIndex = 23815;
 
 	class SetDynamicStageBattleEvent : public ::RPG::GameCore::TaskConfig
 	{

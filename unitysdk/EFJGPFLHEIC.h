@@ -3,10 +3,10 @@
 class OPBLGCPAKKI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EFJGPFLHEIC_CTOR_OFFSET UNITYSDK_OFFSET(0x14810170)
-#define EFJGPFLHEIC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x148101A0)
+#define EFJGPFLHEIC_CTOR_OFFSET UNITYSDK_OFFSET(0x162E93A0)
+#define EFJGPFLHEIC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x162E93D0)
 
-inline static constexpr unsigned int EFJGPFLHEIC_TypeDefinitionIndex = 56689;
+inline static constexpr unsigned int EFJGPFLHEIC_TypeDefinitionIndex = 57818;
 
 	class EFJGPFLHEIC
 	{

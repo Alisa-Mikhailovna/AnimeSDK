@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTimelineEntityState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GKMCHPOPKDB_CTOR_OFFSET UNITYSDK_OFFSET(0x169DF4E0)
-#define GKMCHPOPKDB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169DF510)
+#define GKMCHPOPKDB_CTOR_OFFSET UNITYSDK_OFFSET(0x17540CE0)
+#define GKMCHPOPKDB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17540D10)
 
-inline static constexpr unsigned int GKMCHPOPKDB_TypeDefinitionIndex = 54558;
+inline static constexpr unsigned int GKMCHPOPKDB_TypeDefinitionIndex = 55687;
 
 	class GKMCHPOPKDB
 	{

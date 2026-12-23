@@ -3,13 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define IEMCCEBKBLB_ACDGPABGIFE_OFFSET UNITYSDK_OFFSET(0x16E73330)
-#define IEMCCEBKBLB_CGIBGLLAKNO_OFFSET UNITYSDK_OFFSET(0x16E73970)
-#define IEMCCEBKBLB_CTOR_OFFSET UNITYSDK_OFFSET(0x16E731F0)
-#define IEMCCEBKBLB_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16E73380)
-#define IEMCCEBKBLB_PLNLPJIFPLJ_OFFSET UNITYSDK_OFFSET(0x16E73410)
+#define IEMCCEBKBLB_ACDGPABGIFE_OFFSET UNITYSDK_OFFSET(0x179FD570)
+#define IEMCCEBKBLB_CGIBGLLAKNO_OFFSET UNITYSDK_OFFSET(0x179FDA10)
+#define IEMCCEBKBLB_CTOR_OFFSET UNITYSDK_OFFSET(0x179ECE60)
+#define IEMCCEBKBLB_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x179FD5C0)
+#define IEMCCEBKBLB_PLNLPJIFPLJ_OFFSET UNITYSDK_OFFSET(0x179FD650)
 
-inline static constexpr unsigned int IEMCCEBKBLB_TypeDefinitionIndex = 71294;
+inline static constexpr unsigned int IEMCCEBKBLB_TypeDefinitionIndex = 72500;
 
 	class IEMCCEBKBLB : public ::System::Object
 	{
@@ -17,13 +17,13 @@ inline static constexpr unsigned int IEMCCEBKBLB_TypeDefinitionIndex = 71294;
 		::UnityEngine::AnimationCurve* LDDHEFEAABD; // 0x10
 		::UnityEngine::AnimationCurve* GJOCAPNAGJE; // 0x18
 		::System::Single AJEECMDPPMD; // 0x20
-		::System::Boolean GKIBGGINIOD; // 0x24
+		::System::Single DFFJJAANLCE; // 0x24
+		::System::Boolean GKIBGGINIOD; // 0x28
 		::System::Byte _padding0[0x3];
-		::System::Single DFFJJAANLCE; // 0x28
-		::System::Single FANGHNBBPDA; // 0x2C
-		::System::Single MNLKCLNDPEI; // 0x30
-		::System::Single LEPFDNGLCKB; // 0x34
-		::System::Single MGAANNGNDFJ; // 0x38
+		::System::Single MNLKCLNDPEI; // 0x2C
+		::System::Single MGAANNGNDFJ; // 0x30
+		::System::Single FANGHNBBPDA; // 0x34
+		::System::Single LEPFDNGLCKB; // 0x38
 		::System::Single ABKEJOMBJPO; // 0x3C
 		::System::Void _ctor(::UnityEngine::AnimationCurve* a1, ::UnityEngine::AnimationCurve* a2)
 		{

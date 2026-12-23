@@ -4,10 +4,10 @@ namespace RPG::GameCore { class AdventureCharacterController; }
 namespace RPG::GameCore { class ST_ByOnHit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ODPIOCLJMIA_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A7E80)
-#define ODPIOCLJMIA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC6A7F40)
+#define ODPIOCLJMIA_CTOR_OFFSET UNITYSDK_OFFSET(0xCEC59A0)
+#define ODPIOCLJMIA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCEC5A60)
 
-inline static constexpr unsigned int ODPIOCLJMIA_TypeDefinitionIndex = 53306;
+inline static constexpr unsigned int ODPIOCLJMIA_TypeDefinitionIndex = 54419;
 
 	class ODPIOCLJMIA
 	{

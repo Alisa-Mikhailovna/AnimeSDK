@@ -5,11 +5,11 @@ namespace RPG::Client { class NewsTickerItem; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define AAHOFEAIMFO_CREATE_OFFSET UNITYSDK_OFFSET(0xB728ED0)
-#define AAHOFEAIMFO_CTOR_OFFSET UNITYSDK_OFFSET(0xB728EC0)
-#define AAHOFEAIMFO_ONRECYCLEDITEMREUSED_OFFSET UNITYSDK_OFFSET(0xB729060)
+#define AAHOFEAIMFO_CREATE_OFFSET UNITYSDK_OFFSET(0xBA72550)
+#define AAHOFEAIMFO_CTOR_OFFSET UNITYSDK_OFFSET(0xBA72540)
+#define AAHOFEAIMFO_ONRECYCLEDITEMREUSED_OFFSET UNITYSDK_OFFSET(0xBA72710)
 
-inline static constexpr unsigned int AAHOFEAIMFO_TypeDefinitionIndex = 70949;
+inline static constexpr unsigned int AAHOFEAIMFO_TypeDefinitionIndex = 72153;
 
 	class AAHOFEAIMFO : public ::System::Object
 	{

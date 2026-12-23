@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int WindingOrder_TypeDefinitionIndex = 45470;
+	inline static constexpr unsigned int WindingOrder_TypeDefinitionIndex = 46298;
 
 	enum class WindingOrder : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/LittleGame/PingPong/PingPongView.h"
 
-#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGRACKETVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDEE7B30)
+#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGRACKETVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A8B50)
 
 namespace RPG::Client::LittleGame::PingPong
 {
-	inline static constexpr unsigned int PingPongRacketView_TypeDefinitionIndex = 79013;
+	inline static constexpr unsigned int PingPongRacketView_TypeDefinitionIndex = 80258;
 
 	class PingPongRacketView : public ::RPG::Client::LittleGame::PingPong::PingPongView
 	{

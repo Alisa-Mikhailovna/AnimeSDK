@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemData_ItemFlag_TypeDefinitionIndex = 67634;
+	inline static constexpr unsigned int ItemData_ItemFlag_TypeDefinitionIndex = 68826;
 
 	enum class ItemData_ItemFlag : ::System::Int32
 	{

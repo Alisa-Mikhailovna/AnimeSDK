@@ -5,7 +5,7 @@
 #include "unitysdk/UnityEngine/Rendering/LODParameters.h"
 #include "unitysdk/UnityEngine/Plane.h"
 
-#define UNITYENGINE_RENDERING_BATCHCULLINGCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x3EC2400)
+#define UNITYENGINE_RENDERING_BATCHCULLINGCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x3F10C50)
 
 namespace UnityEngine::Rendering
 {

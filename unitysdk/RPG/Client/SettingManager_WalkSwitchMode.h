@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SettingManager_WalkSwitchMode_TypeDefinitionIndex = 70254;
+	inline static constexpr unsigned int SettingManager_WalkSwitchMode_TypeDefinitionIndex = 71456;
 
 	enum class SettingManager_WalkSwitchMode : ::System::Int32
 	{

@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOTRAINPARTYBUILDITEM_SLOTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE2C1C50)
+#define RPG_CLIENT_MONOTRAINPARTYBUILDITEM_SLOTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEC76B00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoTrainPartyBuildItem_SlotInfo_TypeDefinitionIndex = 70828;
+	inline static constexpr unsigned int MonoTrainPartyBuildItem_SlotInfo_TypeDefinitionIndex = 72031;
 
 	class MonoTrainPartyBuildItem_SlotInfo : public ::System::Object
 	{

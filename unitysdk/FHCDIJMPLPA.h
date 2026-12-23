@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowSkillReadyCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FHCDIJMPLPA_CTOR_OFFSET UNITYSDK_OFFSET(0x16693010)
-#define FHCDIJMPLPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16693040)
+#define FHCDIJMPLPA_CTOR_OFFSET UNITYSDK_OFFSET(0x171C14F0)
+#define FHCDIJMPLPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171C1520)
 
-inline static constexpr unsigned int FHCDIJMPLPA_TypeDefinitionIndex = 56815;
+inline static constexpr unsigned int FHCDIJMPLPA_TypeDefinitionIndex = 57944;
 
 	class FHCDIJMPLPA
 	{

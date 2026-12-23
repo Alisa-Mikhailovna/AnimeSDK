@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElationCameraWhiteBoxConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELATIONCAMERAWHITEBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86F920)
-#define RPG_GAMECORE_ELATIONCAMERAWHITEBOXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86F790)
+#define RPG_GAMECORE_ELATIONCAMERAWHITEBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7047A0)
+#define RPG_GAMECORE_ELATIONCAMERAWHITEBOXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F704610)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationCameraWhiteBoxConfig_TypeDefinitionIndex = 16711;
+	inline static constexpr unsigned int ElationCameraWhiteBoxConfig_TypeDefinitionIndex = 17146;
 
 	class ElationCameraWhiteBoxConfig : public ::RPG::GameCore::JsonConfig
 	{

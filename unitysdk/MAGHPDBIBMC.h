@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MAGHPDBIBMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE4860)
+#define MAGHPDBIBMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9353B0)
 
-inline static constexpr unsigned int MAGHPDBIBMC_TypeDefinitionIndex = 44705;
+inline static constexpr unsigned int MAGHPDBIBMC_TypeDefinitionIndex = 45402;
 
 	class MAGHPDBIBMC : public ::System::Object
 	{

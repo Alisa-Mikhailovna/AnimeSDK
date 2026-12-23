@@ -6,23 +6,23 @@
 class BHLIKCMOLLK;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MGKHJKBPDMO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1D9620)
-#define MGKHJKBPDMO_KBMDPNFNKAC_1_OFFSET UNITYSDK_OFFSET(0xC1D9580)
-#define MGKHJKBPDMO_KBMDPNFNKAC_OFFSET UNITYSDK_OFFSET(0xC1D94B0)
+#define MGKHJKBPDMO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC960A20)
+#define MGKHJKBPDMO_KBMDPNFNKAC_1_OFFSET UNITYSDK_OFFSET(0xC960980)
+#define MGKHJKBPDMO_KBMDPNFNKAC_OFFSET UNITYSDK_OFFSET(0xC9608B0)
 
-inline static constexpr unsigned int MGKHJKBPDMO_TypeDefinitionIndex = 58814;
+inline static constexpr unsigned int MGKHJKBPDMO_TypeDefinitionIndex = 59945;
 
 	class MGKHJKBPDMO : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::BHOMIGDKHEB>** StaticGet_FLFFHLKOEJF()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::BHOMIGDKHEB>**)UnitySDK::FromName("", "MGKHJKBPDMO")->GetStaticField(0x6D6B0);
+			return (::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::BHOMIGDKHEB>**)UnitySDK::FromName("", "MGKHJKBPDMO")->GetStaticField(0x6C060);
 		}
 
 		static ::System::Int32* StaticGet_ENOKMMBIHKP()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "MGKHJKBPDMO")->GetStaticField(0x15BD0);
+			return (::System::Int32*)UnitySDK::FromName("", "MGKHJKBPDMO")->GetStaticField(0x15560);
 		}
 
 		static ::System::Void _cctor()

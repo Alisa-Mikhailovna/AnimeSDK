@@ -10,12 +10,12 @@ namespace RPG::Client { class LockTargetConfigList; }
 namespace RPG::Client { class LockTargetParam; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_GAMEPLAYLOCKMODULECONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E52EE40)
-#define RPG_CLIENT_GAMEPLAYLOCKMODULECONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E52EC80)
+#define RPG_CLIENT_GAMEPLAYLOCKMODULECONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3C96E0)
+#define RPG_CLIENT_GAMEPLAYLOCKMODULECONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3C9520)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GameplayLockModuleConfigList_TypeDefinitionIndex = 10192;
+	inline static constexpr unsigned int GameplayLockModuleConfigList_TypeDefinitionIndex = 10483;
 
 	class GameplayLockModuleConfigList : public ::RPG::GameCore::JsonConfig
 	{

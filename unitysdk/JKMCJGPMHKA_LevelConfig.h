@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define JKMCJGPMHKA_LEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
-#define JKMCJGPMHKA_LEVELCONFIG_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0xBA48C80)
+#define JKMCJGPMHKA_LEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
+#define JKMCJGPMHKA_LEVELCONFIG_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0xC135F10)
 
-inline static constexpr unsigned int JKMCJGPMHKA_LevelConfig_TypeDefinitionIndex = 52895;
+inline static constexpr unsigned int JKMCJGPMHKA_LevelConfig_TypeDefinitionIndex = 54007;
 
 	struct alignas(4) JKMCJGPMHKA_LevelConfig
 	{

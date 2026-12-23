@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildGearManager_IEvolveBuildTreasureStrategy_TypeDefinitionIndex = 57283;
+	inline static constexpr unsigned int EvolveBuildGearManager_IEvolveBuildTreasureStrategy_TypeDefinitionIndex = 58413;
 
 	class EvolveBuildGearManager_IEvolveBuildTreasureStrategy
 	{

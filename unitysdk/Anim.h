@@ -6,12 +6,12 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define ANIM_CHJKJPDBNAH_OFFSET UNITYSDK_OFFSET(0x16A25440)
-#define ANIM_CTOR_OFFSET UNITYSDK_OFFSET(0x16A25530)
-#define ANIM_JNMBPDMIEOL_OFFSET UNITYSDK_OFFSET(0x16A254E0)
-#define ANIM_MPFAHKMNKOM_OFFSET UNITYSDK_OFFSET(0x16A25490)
+#define ANIM_CHJKJPDBNAH_OFFSET UNITYSDK_OFFSET(0x176AB2C0)
+#define ANIM_CTOR_OFFSET UNITYSDK_OFFSET(0x176AB3B0)
+#define ANIM_JNMBPDMIEOL_OFFSET UNITYSDK_OFFSET(0x176AB360)
+#define ANIM_MPFAHKMNKOM_OFFSET UNITYSDK_OFFSET(0x176AB310)
 
-inline static constexpr unsigned int Anim_TypeDefinitionIndex = 48173;
+inline static constexpr unsigned int Anim_TypeDefinitionIndex = 49019;
 
 	class Anim : public ::System::Object
 	{

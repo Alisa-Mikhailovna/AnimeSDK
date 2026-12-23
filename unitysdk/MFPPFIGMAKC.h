@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MFPPFIGMAKC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E3621F0)
-#define MFPPFIGMAKC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3627C0)
-#define MFPPFIGMAKC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E362360)
-#define MFPPFIGMAKC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E361C60)
-#define MFPPFIGMAKC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E361EF0)
-#define MFPPFIGMAKC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E362400)
-#define MFPPFIGMAKC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E362450)
-#define MFPPFIGMAKC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E362230)
-#define MFPPFIGMAKC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E361E90)
-#define MFPPFIGMAKC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E362060)
-#define MFPPFIGMAKC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E3622C0)
-#define MFPPFIGMAKC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E361BE0)
+#define MFPPFIGMAKC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1F5F60)
+#define MFPPFIGMAKC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1F6530)
+#define MFPPFIGMAKC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1F60D0)
+#define MFPPFIGMAKC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1F59D0)
+#define MFPPFIGMAKC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1F5C60)
+#define MFPPFIGMAKC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1F6170)
+#define MFPPFIGMAKC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1F61C0)
+#define MFPPFIGMAKC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1F5FA0)
+#define MFPPFIGMAKC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1F5C00)
+#define MFPPFIGMAKC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1F5DD0)
+#define MFPPFIGMAKC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1F6030)
+#define MFPPFIGMAKC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1F5950)
 
-inline static constexpr unsigned int MFPPFIGMAKC_TypeDefinitionIndex = 11689;
+inline static constexpr unsigned int MFPPFIGMAKC_TypeDefinitionIndex = 12052;
 
 	class MFPPFIGMAKC : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityHipplenWorkRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityHipplenWorkRow*>**)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0x44250);
+		}
+
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0x3A390);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0x44258);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0x3A398);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityHipplenWorkRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityHipplenWorkRow*>**)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0x3A3A0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0x44260);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0xCC70);
+			return (::System::Byte*)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0xFBA0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0xCC71);
+			return (::System::Boolean*)UnitySDK::FromName("", "MFPPFIGMAKC")->GetStaticField(0xFBA1);
 		}
 
 		static ::System::Void _cctor()

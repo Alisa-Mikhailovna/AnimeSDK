@@ -4,18 +4,18 @@
 class DOLMCHMNEIL;
 namespace System { class Object; }
 
-#define DOLMCHMNEIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4E3040)
-#define DOLMCHMNEIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E3070)
-#define DOLMCHMNEIL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F4E3080)
+#define DOLMCHMNEIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203B1F10)
+#define DOLMCHMNEIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203B1F40)
+#define DOLMCHMNEIL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x203B1F50)
 
-inline static constexpr unsigned int DOLMCHMNEIL___c_TypeDefinitionIndex = 33368;
+inline static constexpr unsigned int DOLMCHMNEIL___c_TypeDefinitionIndex = 34126;
 
 	class DOLMCHMNEIL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F030);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25670);
 		}
 
 		static ::System::Void _cctor()

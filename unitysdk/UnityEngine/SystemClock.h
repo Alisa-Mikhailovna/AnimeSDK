@@ -3,8 +3,8 @@
 #include "unitysdk/System/DateTime.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_SYSTEMCLOCK_CCTOR_OFFSET UNITYSDK_OFFSET(0x206E3070)
-#define UNITYENGINE_SYSTEMCLOCK_GET_NOW_OFFSET UNITYSDK_OFFSET(0x206E2FE0)
+#define UNITYENGINE_SYSTEMCLOCK_CCTOR_OFFSET UNITYSDK_OFFSET(0x215D9200)
+#define UNITYENGINE_SYSTEMCLOCK_GET_NOW_OFFSET UNITYSDK_OFFSET(0x215D9170)
 
 namespace UnityEngine
 {
@@ -15,7 +15,7 @@ namespace UnityEngine
 	public:
 		static ::System::DateTime* StaticGet_s_Epoch()
 		{
-			return (::System::DateTime*)UnitySDK::FromName("UnityEngine", "SystemClock")->GetStaticField(0x3B90);
+			return (::System::DateTime*)UnitySDK::FromName("UnityEngine", "SystemClock")->GetStaticField(0x4800);
 		}
 
 		static ::System::Void _cctor()

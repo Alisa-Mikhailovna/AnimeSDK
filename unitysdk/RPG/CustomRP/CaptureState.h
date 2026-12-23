@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CaptureState_TypeDefinitionIndex = 38543;
+	inline static constexpr unsigned int CaptureState_TypeDefinitionIndex = 39203;
 
 	enum class CaptureState : ::System::Int32
 	{

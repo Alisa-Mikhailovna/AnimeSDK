@@ -3,7 +3,7 @@
 
 namespace MessagePack::ImmutableCollection
 {
-	inline static constexpr unsigned int InterfaceImmutableStackFormatter_1_TypeDefinitionIndex = 7377;
+	inline static constexpr unsigned int InterfaceImmutableStackFormatter_1_TypeDefinitionIndex = 7390;
 
 	template <typename T>
 	class InterfaceImmutableStackFormatter_1

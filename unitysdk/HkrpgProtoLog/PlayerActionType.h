@@ -3,7 +3,7 @@
 
 namespace HkrpgProtoLog
 {
-	inline static constexpr unsigned int PlayerActionType_TypeDefinitionIndex = 25527;
+	inline static constexpr unsigned int PlayerActionType_TypeDefinitionIndex = 26185;
 
 	enum class PlayerActionType : ::System::Int32
 	{

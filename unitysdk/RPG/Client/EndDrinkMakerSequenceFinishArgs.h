@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ENDDRINKMAKERSEQUENCEFINISHARGS_CTOR_OFFSET UNITYSDK_OFFSET(0xD7B3440)
+#define RPG_CLIENT_ENDDRINKMAKERSEQUENCEFINISHARGS_CTOR_OFFSET UNITYSDK_OFFSET(0xE14A430)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EndDrinkMakerSequenceFinishArgs_TypeDefinitionIndex = 65081;
+	inline static constexpr unsigned int EndDrinkMakerSequenceFinishArgs_TypeDefinitionIndex = 66265;
 
 	class EndDrinkMakerSequenceFinishArgs : public ::System::Object
 	{

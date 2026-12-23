@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SwitchByCommandType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GABBCLEJHGA_CTOR_OFFSET UNITYSDK_OFFSET(0x16869ED0)
-#define GABBCLEJHGA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16869EE0)
-#define GABBCLEJHGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16869F20)
-#define GABBCLEJHGA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1686A0E0)
-#define GABBCLEJHGA_TICK_OFFSET UNITYSDK_OFFSET(0x1686A130)
+#define GABBCLEJHGA_CTOR_OFFSET UNITYSDK_OFFSET(0x17368FF0)
+#define GABBCLEJHGA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17369000)
+#define GABBCLEJHGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17369040)
+#define GABBCLEJHGA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17369200)
+#define GABBCLEJHGA_TICK_OFFSET UNITYSDK_OFFSET(0x17369250)
 
-inline static constexpr unsigned int GABBCLEJHGA_TypeDefinitionIndex = 56873;
+inline static constexpr unsigned int GABBCLEJHGA_TypeDefinitionIndex = 58002;
 
 	class GABBCLEJHGA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::SwitchByCommandType* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::SwitchByCommandType* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SwitchByCommandType* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SwitchByCommandType*))((::PBYTE)hIl2Cpp + GABBCLEJHGA_CTOR_OFFSET))(this, a1, a2);

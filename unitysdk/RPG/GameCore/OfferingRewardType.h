@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OfferingRewardType_TypeDefinitionIndex = 14447;
+	inline static constexpr unsigned int OfferingRewardType_TypeDefinitionIndex = 14813;
 
 	enum class OfferingRewardType : ::System::Int32
 	{

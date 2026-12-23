@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfProperty_TypeDefinitionIndex = 18646;
+	inline static constexpr unsigned int ElfProperty_TypeDefinitionIndex = 19266;
 
 	enum class ElfProperty : ::System::Int32
 	{

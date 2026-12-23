@@ -6,12 +6,12 @@ namespace RPG::GameCore { class FiveDimMiscConfig; }
 namespace RPG::GameCore { class HoyoTagContainer; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMMISCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D52F0)
-#define RPG_GAMECORE_FIVEDIMMISCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8CD060)
+#define RPG_GAMECORE_FIVEDIMMISCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F76A000)
+#define RPG_GAMECORE_FIVEDIMMISCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F760F20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimMiscConfig_TypeDefinitionIndex = 16840;
+	inline static constexpr unsigned int FiveDimMiscConfig_TypeDefinitionIndex = 17455;
 
 	class FiveDimMiscConfig : public ::RPG::GameCore::JsonConfig
 	{

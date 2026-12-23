@@ -4,9 +4,9 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define OBOGIMMHBNP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE385A0)
+#define OBOGIMMHBNP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9FF70)
 
-inline static constexpr unsigned int OBOGIMMHBNP_TypeDefinitionIndex = 44950;
+inline static constexpr unsigned int OBOGIMMHBNP_TypeDefinitionIndex = 45673;
 
 	class OBOGIMMHBNP : public ::System::Exception
 	{

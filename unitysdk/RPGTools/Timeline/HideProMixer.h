@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 namespace System { class Object; }
 
-#define RPGTOOLS_TIMELINE_HIDEPROMIXER_CTOR_OFFSET UNITYSDK_OFFSET(0xF3DC2B0)
-#define RPGTOOLS_TIMELINE_HIDEPROMIXER_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0xF3DBD70)
+#define RPGTOOLS_TIMELINE_HIDEPROMIXER_CTOR_OFFSET UNITYSDK_OFFSET(0xFDB1B20)
+#define RPGTOOLS_TIMELINE_HIDEPROMIXER_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0xFDB15D0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int HideProMixer_TypeDefinitionIndex = 49170;
+	inline static constexpr unsigned int HideProMixer_TypeDefinitionIndex = 50027;
 
 	class HideProMixer : public ::UnityEngine::Playables::PlayableBehaviour
 	{

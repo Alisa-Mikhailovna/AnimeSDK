@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EOLDAGHJDPI_TypeDefinitionIndex = 42900;
+inline static constexpr unsigned int EOLDAGHJDPI_TypeDefinitionIndex = 43545;
 
 	class EOLDAGHJDPI
 	{

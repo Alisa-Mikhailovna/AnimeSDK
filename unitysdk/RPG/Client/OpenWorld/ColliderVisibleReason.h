@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int ColliderVisibleReason_TypeDefinitionIndex = 76065;
+	inline static constexpr unsigned int ColliderVisibleReason_TypeDefinitionIndex = 77297;
 
 	enum class ColliderVisibleReason : ::System::Int32
 	{

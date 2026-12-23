@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int IHasDefault_TypeDefinitionIndex = 45438;
+	inline static constexpr unsigned int IHasDefault_TypeDefinitionIndex = 46266;
 
 	class IHasDefault
 	{

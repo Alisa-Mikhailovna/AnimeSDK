@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_ImageDataFormat_TypeDefinitionIndex = 41453;
+	inline static constexpr unsigned int HAPI_ImageDataFormat_TypeDefinitionIndex = 42111;
 
 	enum class HAPI_ImageDataFormat : ::System::Int32
 	{

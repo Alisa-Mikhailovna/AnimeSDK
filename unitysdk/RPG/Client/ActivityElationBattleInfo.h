@@ -5,21 +5,21 @@ class DBDOIJGPJJG;
 namespace RPG::Client { class ActivityElationAvatarData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCD22A90)
-#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_GETMODIFIEDAVATARDATALIST_OFFSET UNITYSDK_OFFSET(0xCD22650)
-#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_GET_FIXEDAVATARLIST_OFFSET UNITYSDK_OFFSET(0xCD225D0)
-#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_GET_PLAYERSELECTEDAVATARLIST_OFFSET UNITYSDK_OFFSET(0xCD22610)
-#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_GET_STAGEID_OFFSET UNITYSDK_OFFSET(0xCD22590)
+#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD605170)
+#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_GETMODIFIEDAVATARDATALIST_OFFSET UNITYSDK_OFFSET(0xD604D30)
+#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_GET_FIXEDAVATARLIST_OFFSET UNITYSDK_OFFSET(0xD604CB0)
+#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_GET_PLAYERSELECTEDAVATARLIST_OFFSET UNITYSDK_OFFSET(0xD604CF0)
+#define RPG_CLIENT_ACTIVITYELATIONBATTLEINFO_GET_STAGEID_OFFSET UNITYSDK_OFFSET(0xD604C70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityElationBattleInfo_TypeDefinitionIndex = 62891;
+	inline static constexpr unsigned int ActivityElationBattleInfo_TypeDefinitionIndex = 64067;
 
 	class ActivityElationBattleInfo : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::DBDOIJGPJJG*>* _FixedAvatarList; // 0x10
-		::System::Collections::Generic::List_1<::DBDOIJGPJJG*>* _PlayerSelectedAvatarList; // 0x18
+		::System::Collections::Generic::List_1<::DBDOIJGPJJG*>* _PlayerSelectedAvatarList; // 0x10
+		::System::Collections::Generic::List_1<::DBDOIJGPJJG*>* _FixedAvatarList; // 0x18
 		::System::UInt32 _StageID; // 0x20
 		::System::Void _ctor(::System::UInt32 a1, ::System::Collections::Generic::List_1<::DBDOIJGPJJG*>* a2, ::System::Collections::Generic::List_1<::DBDOIJGPJJG*>* a3)
 		{

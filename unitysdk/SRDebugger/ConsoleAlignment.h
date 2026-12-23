@@ -3,7 +3,7 @@
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int ConsoleAlignment_TypeDefinitionIndex = 38901;
+	inline static constexpr unsigned int ConsoleAlignment_TypeDefinitionIndex = 39560;
 
 	enum class ConsoleAlignment : ::System::Int32
 	{

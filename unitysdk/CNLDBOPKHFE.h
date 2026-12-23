@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class UsePassiveSkill; }
 
-#define CNLDBOPKHFE_CTOR_OFFSET UNITYSDK_OFFSET(0xE5F0AB0)
-#define CNLDBOPKHFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE5F0AE0)
+#define CNLDBOPKHFE_CTOR_OFFSET UNITYSDK_OFFSET(0xEFFB080)
+#define CNLDBOPKHFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEFFB0B0)
 
-inline static constexpr unsigned int CNLDBOPKHFE_TypeDefinitionIndex = 60113;
+inline static constexpr unsigned int CNLDBOPKHFE_TypeDefinitionIndex = 61249;
 
 	class CNLDBOPKHFE
 	{

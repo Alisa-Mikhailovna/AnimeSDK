@@ -4,10 +4,10 @@ class HCKGHEOLECJ;
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define JCHHGLJBDGF_CTOR_OFFSET UNITYSDK_OFFSET(0xB8D71A0)
-#define JCHHGLJBDGF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8D71D0)
+#define JCHHGLJBDGF_CTOR_OFFSET UNITYSDK_OFFSET(0xBFB4CE0)
+#define JCHHGLJBDGF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFB4D10)
 
-inline static constexpr unsigned int JCHHGLJBDGF_TypeDefinitionIndex = 56012;
+inline static constexpr unsigned int JCHHGLJBDGF_TypeDefinitionIndex = 57141;
 
 	class JCHHGLJBDGF
 	{

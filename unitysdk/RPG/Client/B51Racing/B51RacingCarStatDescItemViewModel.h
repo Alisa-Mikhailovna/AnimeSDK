@@ -4,18 +4,19 @@
 #include "unitysdk/RPG/GameCore/B51RacingStatType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_B51RACING_B51RACINGCARSTATDESCITEMVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD08EC30)
+#define RPG_CLIENT_B51RACING_B51RACINGCARSTATDESCITEMVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD97EF90)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingCarStatDescItemViewModel_TypeDefinitionIndex = 84799;
+	inline static constexpr unsigned int B51RacingCarStatDescItemViewModel_TypeDefinitionIndex = 87471;
 
 	class B51RacingCarStatDescItemViewModel : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID Name; // 0x10
-		::RPG::Client::TextID Desc; // 0x20
-		::RPG::GameCore::B51RacingStatType Type; // 0x30
+		::RPG::Client::TextID Desc; // 0x10
+		::RPG::GameCore::B51RacingStatType Type; // 0x20
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Name; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_B51RACING_B51RACINGCARSTATDESCITEMVIEWMODEL_CTOR_OFFSET))(this);

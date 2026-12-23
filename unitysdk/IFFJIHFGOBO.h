@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IFFJIHFGOBO_TypeDefinitionIndex = 44024;
+inline static constexpr unsigned int IFFJIHFGOBO_TypeDefinitionIndex = 44682;
 
 	class IFFJIHFGOBO
 	{

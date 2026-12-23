@@ -6,14 +6,14 @@ namespace System { template <typename T> class Predicate_1; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GamePlayStatic___O_TypeDefinitionIndex = 60288;
+	inline static constexpr unsigned int GamePlayStatic___O_TypeDefinitionIndex = 61424;
 
 	class GamePlayStatic___O : public ::System::Object
 	{
 	public:
 		static ::System::Predicate_1<::RPG::GameCore::GameEntity*>** StaticGet__0___IsBackendRoleBE()
 		{
-			return (::System::Predicate_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6D890);
+			return (::System::Predicate_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6C380);
 		}
 
 	};

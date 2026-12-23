@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Type; }
 
-#define UNITYENGINE_FORMATS_ALEMBIC_UTIL_ALEMBICRECORDER_CAPTURERRECORD_CTOR_OFFSET UNITYSDK_OFFSET(0x20431740)
+#define UNITYENGINE_FORMATS_ALEMBIC_UTIL_ALEMBICRECORDER_CAPTURERRECORD_CTOR_OFFSET UNITYSDK_OFFSET(0x21328CA0)
 
 namespace UnityEngine::Formats::Alembic::Util
 {
-	inline static constexpr unsigned int AlembicRecorder_CapturerRecord_TypeDefinitionIndex = 46805;
+	inline static constexpr unsigned int AlembicRecorder_CapturerRecord_TypeDefinitionIndex = 47633;
 
 	class AlembicRecorder_CapturerRecord : public ::System::Object
 	{

@@ -8,21 +8,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RestaurantEventRewardRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RESTAURANTEVENTREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBDA150)
-#define RPG_GAMECORE_RESTAURANTEVENTREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBD9E70)
+#define RPG_GAMECORE_RESTAURANTEVENTREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA81420)
+#define RPG_GAMECORE_RESTAURANTEVENTREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA81140)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantEventRewardRow_TypeDefinitionIndex = 11381;
+	inline static constexpr unsigned int RestaurantEventRewardRow_TypeDefinitionIndex = 11744;
 
 	class RestaurantEventRewardRow : public ::System::Object
 	{
 	public:
 		::System::String* BuffName; // 0x10
 		::Il2CppArray<::System::Single>* DynamicValues; // 0x18
-		::System::UInt32 RewardID; // 0x20
-		::RPG::GameCore::RestaurantNormalEventType EventType; // 0x24
-		::RPG::Client::TextID EventDsc; // 0x28
+		::RPG::Client::TextID EventDsc; // 0x20
+		::System::UInt32 RewardID; // 0x30
+		::RPG::GameCore::RestaurantNormalEventType EventType; // 0x34
 		::RPG::GameCore::RestaurantSuperEventType SuperEventType; // 0x38
 		::System::UInt32 ID; // 0x3C
 		::System::Void _ctor()

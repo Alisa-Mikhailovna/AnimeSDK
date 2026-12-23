@@ -3,9 +3,9 @@
 #include "unitysdk/LDIMIJBHBPB.h"
 #include "unitysdk/System/Object.h"
 
-#define EPPDPBEBKBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC268A0)
+#define EPPDPBEBKBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA97250)
 
-inline static constexpr unsigned int EPPDPBEBKBO_TypeDefinitionIndex = 43267;
+inline static constexpr unsigned int EPPDPBEBKBO_TypeDefinitionIndex = 43915;
 
 	class EPPDPBEBKBO : public ::System::Object
 	{

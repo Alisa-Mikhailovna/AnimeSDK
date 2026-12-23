@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/IAJLELNJPEA.h"
 
-#define MPCKAGIBIBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F8030)
-#define MPCKAGIBIBD_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xC2F7F70)
+#define MPCKAGIBIBD_CTOR_OFFSET UNITYSDK_OFFSET(0xCA95E90)
+#define MPCKAGIBIBD_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xCA95DD0)
 
-inline static constexpr unsigned int MPCKAGIBIBD_TypeDefinitionIndex = 77169;
+inline static constexpr unsigned int MPCKAGIBIBD_TypeDefinitionIndex = 78413;
 
 	class MPCKAGIBIBD : public ::IAJLELNJPEA
 	{

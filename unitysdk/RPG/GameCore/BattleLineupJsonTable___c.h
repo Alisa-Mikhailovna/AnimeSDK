@@ -5,25 +5,25 @@ namespace RPG::GameCore { class AvatarLineupKeyLevelConfig; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_GAMECORE_BATTLELINEUPJSONTABLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF04C730)
-#define RPG_GAMECORE_BATTLELINEUPJSONTABLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF04C770)
-#define RPG_GAMECORE_BATTLELINEUPJSONTABLE___C__LOADAVATARPRESETCONFIG_B__4_0_OFFSET UNITYSDK_OFFSET(0xF04C780)
+#define RPG_GAMECORE_BATTLELINEUPJSONTABLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFA458E0)
+#define RPG_GAMECORE_BATTLELINEUPJSONTABLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFA45920)
+#define RPG_GAMECORE_BATTLELINEUPJSONTABLE___C__LOADAVATARPRESETCONFIG_B__4_0_OFFSET UNITYSDK_OFFSET(0xFA45930)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleLineupJsonTable___c_TypeDefinitionIndex = 57708;
+	inline static constexpr unsigned int BattleLineupJsonTable___c_TypeDefinitionIndex = 58839;
 
 	class BattleLineupJsonTable___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::GameCore::AvatarLineupKeyLevelConfig*>** StaticGet___9__4_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::AvatarLineupKeyLevelConfig*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x675E0);
+			return (::System::Comparison_1<::RPG::GameCore::AvatarLineupKeyLevelConfig*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x5FFC0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x675E8);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x5FFC8);
 		}
 
 		static ::System::Void _cctor()

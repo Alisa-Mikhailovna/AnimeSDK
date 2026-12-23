@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class OptionTalkInfo; }
 
-#define BLKBIDEPAMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC40ADB0)
-#define BLKBIDEPAMM_LEICGLBOIDL_OFFSET UNITYSDK_OFFSET(0xC40AD50)
+#define BLKBIDEPAMM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAE59D0)
+#define BLKBIDEPAMM_LEICGLBOIDL_OFFSET UNITYSDK_OFFSET(0xCAE5970)
 
-inline static constexpr unsigned int BLKBIDEPAMM_TypeDefinitionIndex = 69974;
+inline static constexpr unsigned int BLKBIDEPAMM_TypeDefinitionIndex = 71176;
 
 	class BLKBIDEPAMM : public ::System::Object
 	{

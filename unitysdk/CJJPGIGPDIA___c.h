@@ -4,18 +4,18 @@
 class CJJPGIGPDIA;
 namespace System { class Object; }
 
-#define CJJPGIGPDIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3B3970)
-#define CJJPGIGPDIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3B39B0)
-#define CJJPGIGPDIA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3B39C0)
+#define CJJPGIGPDIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20281090)
+#define CJJPGIGPDIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202810D0)
+#define CJJPGIGPDIA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x202810E0)
 
-inline static constexpr unsigned int CJJPGIGPDIA___c_TypeDefinitionIndex = 31067;
+inline static constexpr unsigned int CJJPGIGPDIA___c_TypeDefinitionIndex = 31825;
 
 	class CJJPGIGPDIA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13070);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60720);
 		}
 
 		static ::System::Void _cctor()

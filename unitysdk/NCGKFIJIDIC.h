@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int NCGKFIJIDIC_TypeDefinitionIndex = 24308;
+inline static constexpr unsigned int NCGKFIJIDIC_TypeDefinitionIndex = 24958;
 
 	class NCGKFIJIDIC : public ::System::Object
 	{

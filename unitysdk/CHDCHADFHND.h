@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CHDCHADFHND_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA65410)
+#define CHDCHADFHND_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38940)
 
-inline static constexpr unsigned int CHDCHADFHND_TypeDefinitionIndex = 43926;
+inline static constexpr unsigned int CHDCHADFHND_TypeDefinitionIndex = 44584;
 
 	class CHDCHADFHND : public ::System::Object
 	{

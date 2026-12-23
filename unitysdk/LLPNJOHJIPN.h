@@ -2,37 +2,36 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/ScreenTransferReason.h"
 #include "unitysdk/System/Object.h"
-class LLPNJOHJIPN_ADCKFGEMBDH;
+class LLPNJOHJIPN_PNPPIEILJHP;
 namespace RPG::Client { class UIManager; }
 namespace System { class Action; }
 namespace System { class Object; }
 namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LLPNJOHJIPN_ALBLEHNEGIE_OFFSET UNITYSDK_OFFSET(0xC018B40)
-#define LLPNJOHJIPN_BAOENBILKPB_OFFSET UNITYSDK_OFFSET(0xC019310)
-#define LLPNJOHJIPN_BECKPOEECIA_OFFSET UNITYSDK_OFFSET(0xC018F80)
-#define LLPNJOHJIPN_CTOR_OFFSET UNITYSDK_OFFSET(0xC018320)
-#define LLPNJOHJIPN_FGFBOKNOLPK_OFFSET UNITYSDK_OFFSET(0xC0192A0)
-#define LLPNJOHJIPN_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC0183A0)
-#define LLPNJOHJIPN_HDAFJHLJJED_OFFSET UNITYSDK_OFFSET(0xC018E10)
-#define LLPNJOHJIPN_IBNFLPOJPCH_OFFSET UNITYSDK_OFFSET(0xC018D10)
-#define LLPNJOHJIPN_IOCMLLELJGM_OFFSET UNITYSDK_OFFSET(0xC018B60)
-#define LLPNJOHJIPN_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC018560)
-#define LLPNJOHJIPN_ODKJBDIKJNB_OFFSET UNITYSDK_OFFSET(0xC018C00)
-#define LLPNJOHJIPN_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xC018400)
+#define LLPNJOHJIPN_ALBLEHNEGIE_OFFSET UNITYSDK_OFFSET(0xC782920)
+#define LLPNJOHJIPN_BAOENBILKPB_OFFSET UNITYSDK_OFFSET(0xC7830F0)
+#define LLPNJOHJIPN_BECKPOEECIA_OFFSET UNITYSDK_OFFSET(0xC782D60)
+#define LLPNJOHJIPN_CTOR_OFFSET UNITYSDK_OFFSET(0xC782100)
+#define LLPNJOHJIPN_FGFBOKNOLPK_OFFSET UNITYSDK_OFFSET(0xC783080)
+#define LLPNJOHJIPN_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC782180)
+#define LLPNJOHJIPN_HDAFJHLJJED_OFFSET UNITYSDK_OFFSET(0xC782BF0)
+#define LLPNJOHJIPN_IBNFLPOJPCH_OFFSET UNITYSDK_OFFSET(0xC782AF0)
+#define LLPNJOHJIPN_IOCMLLELJGM_OFFSET UNITYSDK_OFFSET(0xC782940)
+#define LLPNJOHJIPN_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC782340)
+#define LLPNJOHJIPN_ODKJBDIKJNB_OFFSET UNITYSDK_OFFSET(0xC7829E0)
+#define LLPNJOHJIPN_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xC7821E0)
 
-inline static constexpr unsigned int LLPNJOHJIPN_TypeDefinitionIndex = 62148;
+inline static constexpr unsigned int LLPNJOHJIPN_TypeDefinitionIndex = 63309;
 
 	class LLPNJOHJIPN : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* OMKCCADAKDC; // 0x10
-		::RPG::Client::UIManager* IGGHFMJPHHH; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* IFMDBDJCCCI; // 0x20
-		::System::Boolean FKBCNNMKDNE; // 0x28
-		::System::Byte _padding0[0x3];
-		::RPG::GameCore::ScreenTransferReason HBOPBCMODIE; // 0x2C
+		::RPG::Client::UIManager* IGGHFMJPHHH; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* IFMDBDJCCCI; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* OMKCCADAKDC; // 0x20
+		::RPG::GameCore::ScreenTransferReason HBOPBCMODIE; // 0x28
+		::System::Boolean FKBCNNMKDNE; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::ScreenTransferReason a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ScreenTransferReason))((::PBYTE)hIl2Cpp + LLPNJOHJIPN_CTOR_OFFSET))(this, a1);
@@ -58,9 +57,9 @@ inline static constexpr unsigned int LLPNJOHJIPN_TypeDefinitionIndex = 62148;
 			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single, ::System::Action*, ::System::Func_1<::System::Boolean>*))((::PBYTE)hIl2Cpp + LLPNJOHJIPN_HDAFJHLJJED_OFFSET))(this, a1, a2, a3, a4, a5);
 		}
 
-		::System::Void IBNFLPOJPCH(::LLPNJOHJIPN_ADCKFGEMBDH* a1)
+		::System::Void IBNFLPOJPCH(::LLPNJOHJIPN_PNPPIEILJHP* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::LLPNJOHJIPN_ADCKFGEMBDH*))((::PBYTE)hIl2Cpp + LLPNJOHJIPN_IBNFLPOJPCH_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::LLPNJOHJIPN_PNPPIEILJHP*))((::PBYTE)hIl2Cpp + LLPNJOHJIPN_IBNFLPOJPCH_OFFSET))(this, a1);
 		}
 
 		::System::Void BECKPOEECIA()
@@ -78,9 +77,9 @@ inline static constexpr unsigned int LLPNJOHJIPN_TypeDefinitionIndex = 62148;
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + LLPNJOHJIPN_FGFBOKNOLPK_OFFSET))(this);
 		}
 
-		::System::Boolean IOCMLLELJGM(::LLPNJOHJIPN_ADCKFGEMBDH* a1)
+		::System::Boolean IOCMLLELJGM(::LLPNJOHJIPN_PNPPIEILJHP* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::LLPNJOHJIPN_ADCKFGEMBDH*))((::PBYTE)hIl2Cpp + LLPNJOHJIPN_IOCMLLELJGM_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::LLPNJOHJIPN_PNPPIEILJHP*))((::PBYTE)hIl2Cpp + LLPNJOHJIPN_IOCMLLELJGM_OFFSET))(this, a1);
 		}
 
 		::System::Boolean ALBLEHNEGIE()

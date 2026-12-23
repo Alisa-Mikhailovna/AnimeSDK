@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int EProbeResOverride_TypeDefinitionIndex = 38575;
+	inline static constexpr unsigned int EProbeResOverride_TypeDefinitionIndex = 39235;
 
 	enum class EProbeResOverride : ::System::Int32
 	{

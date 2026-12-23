@@ -5,9 +5,9 @@
 class BAPEECBHOID;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ACALPIDPOOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F9140)
+#define ACALPIDPOOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83D0B0)
 
-inline static constexpr unsigned int ACALPIDPOOP_TypeDefinitionIndex = 44849;
+inline static constexpr unsigned int ACALPIDPOOP_TypeDefinitionIndex = 45546;
 
 	class ACALPIDPOOP : public ::System::Object
 	{

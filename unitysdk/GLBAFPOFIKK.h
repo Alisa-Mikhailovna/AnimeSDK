@@ -5,18 +5,18 @@ class FCOEMCEDLNL;
 class GLBAFPOFIKK;
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define GLBAFPOFIKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E03B510)
-#define GLBAFPOFIKK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E03B5B0)
-#define GLBAFPOFIKK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E03B450)
+#define GLBAFPOFIKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEBDEF0)
+#define GLBAFPOFIKK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEBDF90)
+#define GLBAFPOFIKK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEBDE30)
 
-inline static constexpr unsigned int GLBAFPOFIKK_TypeDefinitionIndex = 23812;
+inline static constexpr unsigned int GLBAFPOFIKK_TypeDefinitionIndex = 24462;
 
 	class GLBAFPOFIKK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* KBFAHKBJHBN; // 0x18
+		::RPG::GameCore::DynamicFloat* MOHHAFINOHJ; // 0x18
 		::RPG::GameCore::DynamicFloat* JLEJBKOKIHD; // 0x20
-		::RPG::GameCore::DynamicFloat* MOHHAFINOHJ; // 0x28
+		::RPG::GameCore::DynamicFloat* KBFAHKBJHBN; // 0x28
 		::System::Boolean MOKNCFJICIC; // 0x30
 		::System::Void _ctor()
 		{

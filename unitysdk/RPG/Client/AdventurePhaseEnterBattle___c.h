@@ -4,31 +4,31 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_ADVENTUREPHASEENTERBATTLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF7BF00)
-#define RPG_CLIENT_ADVENTUREPHASEENTERBATTLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF7BF30)
-#define RPG_CLIENT_ADVENTUREPHASEENTERBATTLE___C___ONLOADINGBATTLESCENE_B__69_1_OFFSET UNITYSDK_OFFSET(0xCF7BF40)
-#define RPG_CLIENT_ADVENTUREPHASEENTERBATTLE___C___ONLOADINGBATTLESCENE_B__69_3_OFFSET UNITYSDK_OFFSET(0xCF7C040)
+#define RPG_CLIENT_ADVENTUREPHASEENTERBATTLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD86B9C0)
+#define RPG_CLIENT_ADVENTUREPHASEENTERBATTLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD86B9F0)
+#define RPG_CLIENT_ADVENTUREPHASEENTERBATTLE___C___ONLOADINGBATTLESCENE_B__69_1_OFFSET UNITYSDK_OFFSET(0xD86BA00)
+#define RPG_CLIENT_ADVENTUREPHASEENTERBATTLE___C___ONLOADINGBATTLESCENE_B__69_3_OFFSET UNITYSDK_OFFSET(0xD86BB00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventurePhaseEnterBattle___c_TypeDefinitionIndex = 61423;
+	inline static constexpr unsigned int AdventurePhaseEnterBattle___c_TypeDefinitionIndex = 62577;
 
 	class AdventurePhaseEnterBattle___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Single>** StaticGet___9__69_1()
-		{
-			return (::System::Action_1<::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x415A0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x415A8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x474C0);
 		}
 
 		static ::System::Action_1<::System::Single>** StaticGet___9__69_3()
 		{
-			return (::System::Action_1<::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x415B0);
+			return (::System::Action_1<::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x474C8);
+		}
+
+		static ::System::Action_1<::System::Single>** StaticGet___9__69_1()
+		{
+			return (::System::Action_1<::System::Single>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x474D0);
 		}
 
 		static ::System::Void _cctor()

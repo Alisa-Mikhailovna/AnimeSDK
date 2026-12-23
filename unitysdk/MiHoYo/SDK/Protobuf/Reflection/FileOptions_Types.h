@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int FileOptions_Types_TypeDefinitionIndex = 36713;
+	inline static constexpr unsigned int FileOptions_Types_TypeDefinitionIndex = 37471;
 
 	class FileOptions_Types : public ::System::Object
 	{

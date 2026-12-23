@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PushHexColor_TypeDefinitionIndex = 81355;
+	inline static constexpr unsigned int PushHexColor_TypeDefinitionIndex = 83260;
 
 	enum class PushHexColor : ::System::Int32
 	{

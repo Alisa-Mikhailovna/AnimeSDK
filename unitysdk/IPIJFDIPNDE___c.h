@@ -4,18 +4,18 @@
 class IPIJFDIPNDE;
 namespace System { class Object; }
 
-#define IPIJFDIPNDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9EE1E0)
-#define IPIJFDIPNDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9EE220)
-#define IPIJFDIPNDE___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F9EE230)
+#define IPIJFDIPNDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208C71D0)
+#define IPIJFDIPNDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208C7210)
+#define IPIJFDIPNDE___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x208C7220)
 
-inline static constexpr unsigned int IPIJFDIPNDE___c_TypeDefinitionIndex = 26254;
+inline static constexpr unsigned int IPIJFDIPNDE___c_TypeDefinitionIndex = 26912;
 
 	class IPIJFDIPNDE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59C40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40290);
 		}
 
 		static ::System::Void _cctor()

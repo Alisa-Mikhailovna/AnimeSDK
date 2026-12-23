@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Playables
 {
-	inline static constexpr unsigned int DirectorWrapMode_TypeDefinitionIndex = 4915;
+	inline static constexpr unsigned int DirectorWrapMode_TypeDefinitionIndex = 4927;
 
 	enum class DirectorWrapMode : ::System::Int32
 	{

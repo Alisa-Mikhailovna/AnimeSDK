@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterMovementTiming_TypeDefinitionIndex = 58172;
+	inline static constexpr unsigned int CharacterMovementTiming_TypeDefinitionIndex = 59304;
 
 	enum class CharacterMovementTiming : ::System::Int32
 	{

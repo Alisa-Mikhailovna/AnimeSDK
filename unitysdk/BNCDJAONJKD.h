@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TutorialTaskUnlock; }
 
-#define BNCDJAONJKD_CTOR_OFFSET UNITYSDK_OFFSET(0xC745F20)
-#define BNCDJAONJKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC745F50)
+#define BNCDJAONJKD_CTOR_OFFSET UNITYSDK_OFFSET(0xCE361B0)
+#define BNCDJAONJKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE361E0)
 
-inline static constexpr unsigned int BNCDJAONJKD_TypeDefinitionIndex = 60100;
+inline static constexpr unsigned int BNCDJAONJKD_TypeDefinitionIndex = 61236;
 
 	class BNCDJAONJKD
 	{

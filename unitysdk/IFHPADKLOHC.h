@@ -5,11 +5,11 @@ namespace RPG::Client::Promises { class Promise; }
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraPostSoundEvent; }
 
-#define IFHPADKLOHC_CTOR_OFFSET UNITYSDK_OFFSET(0x16E868F0)
-#define IFHPADKLOHC_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0x16E86940)
-#define IFHPADKLOHC_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x16E86980)
+#define IFHPADKLOHC_CTOR_OFFSET UNITYSDK_OFFSET(0x17A13200)
+#define IFHPADKLOHC_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0x17A13250)
+#define IFHPADKLOHC_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x17A13290)
 
-inline static constexpr unsigned int IFHPADKLOHC_TypeDefinitionIndex = 81150;
+inline static constexpr unsigned int IFHPADKLOHC_TypeDefinitionIndex = 83055;
 
 	class IFHPADKLOHC : public ::System::Object
 	{

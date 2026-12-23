@@ -4,7 +4,7 @@
 namespace System { class String; }
 namespace System::Xml { class NameTable_Entry; }
 
-#define SYSTEM_XML_NAMETABLE_ENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x20155260)
+#define SYSTEM_XML_NAMETABLE_ENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x21050790)
 
 namespace System::Xml
 {
@@ -13,8 +13,8 @@ namespace System::Xml
 	class NameTable_Entry : public ::System::Object
 	{
 	public:
-		::System::String* str; // 0x10
-		::System::Xml::NameTable_Entry* next; // 0x18
+		::System::Xml::NameTable_Entry* next; // 0x10
+		::System::String* str; // 0x18
 		::System::Int32 hashCode; // 0x20
 		::System::Void _ctor(::System::String* a1, ::System::Int32 a2, ::System::Xml::NameTable_Entry* a3)
 		{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PluralityStanceBarSetting; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLURALITYSTANCEBARSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB55E60)
-#define RPG_GAMECORE_PLURALITYSTANCEBARSETTING_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB55C40)
+#define RPG_GAMECORE_PLURALITYSTANCEBARSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA2D980)
+#define RPG_GAMECORE_PLURALITYSTANCEBARSETTING_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA2D760)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PluralityStanceBarSetting_TypeDefinitionIndex = 17317;
+	inline static constexpr unsigned int PluralityStanceBarSetting_TypeDefinitionIndex = 17934;
 
 	class PluralityStanceBarSetting : public ::RPG::GameCore::JsonConfig
 	{

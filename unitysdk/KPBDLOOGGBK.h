@@ -16,163 +16,163 @@ namespace UnityEngine { class Shader; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine { class Texture3D; }
 
-#define KPBDLOOGGBK_ACPEBJJPILP_OFFSET UNITYSDK_OFFSET(0xBDFB380)
-#define KPBDLOOGGBK_AIANMJMABNL_OFFSET UNITYSDK_OFFSET(0xBE00E40)
-#define KPBDLOOGGBK_AMGFJNKKBOD_OFFSET UNITYSDK_OFFSET(0xBE02110)
-#define KPBDLOOGGBK_BGBABAHKBNL_OFFSET UNITYSDK_OFFSET(0xBE01BB0)
-#define KPBDLOOGGBK_BJKDFJCDMIM_OFFSET UNITYSDK_OFFSET(0xBE016B0)
-#define KPBDLOOGGBK_BOOGDAEMDEO_OFFSET UNITYSDK_OFFSET(0xBE00EA0)
-#define KPBDLOOGGBK_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE03310)
-#define KPBDLOOGGBK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE03300)
-#define KPBDLOOGGBK_DLEPECFFLOJ_OFFSET UNITYSDK_OFFSET(0xBDFEAD0)
-#define KPBDLOOGGBK_ECCBGLFNEIA_OFFSET UNITYSDK_OFFSET(0xBDFF080)
-#define KPBDLOOGGBK_ECNNJKGBDJJ_OFFSET UNITYSDK_OFFSET(0xBE00D60)
-#define KPBDLOOGGBK_EFFBPCOJJGP_OFFSET UNITYSDK_OFFSET(0xBE02FC0)
-#define KPBDLOOGGBK_EJJOMHNMLFG_1_OFFSET UNITYSDK_OFFSET(0xBDFE8F0)
-#define KPBDLOOGGBK_EJJOMHNMLFG_2_OFFSET UNITYSDK_OFFSET(0xBDFEE70)
-#define KPBDLOOGGBK_EJJOMHNMLFG_OFFSET UNITYSDK_OFFSET(0xBDFE780)
-#define KPBDLOOGGBK_FCAJEMLNODI_OFFSET UNITYSDK_OFFSET(0xBDFB480)
-#define KPBDLOOGGBK_FCJPALOBKOH_1_OFFSET UNITYSDK_OFFSET(0xBDFDAD0)
-#define KPBDLOOGGBK_FCJPALOBKOH_2_OFFSET UNITYSDK_OFFSET(0xBDFE550)
-#define KPBDLOOGGBK_FCJPALOBKOH_OFFSET UNITYSDK_OFFSET(0xBDFD960)
-#define KPBDLOOGGBK_GET_NAMEPREFIX_OFFSET UNITYSDK_OFFSET(0xBDFB2C0)
-#define KPBDLOOGGBK_GJDBOPHICFC_OFFSET UNITYSDK_OFFSET(0xBE01360)
-#define KPBDLOOGGBK_HJMNKNMBGPG_1_OFFSET UNITYSDK_OFFSET(0xBDFB920)
-#define KPBDLOOGGBK_HJMNKNMBGPG_2_OFFSET UNITYSDK_OFFSET(0xBDFD740)
-#define KPBDLOOGGBK_HJMNKNMBGPG_OFFSET UNITYSDK_OFFSET(0xBDFB7B0)
-#define KPBDLOOGGBK_INDCOPIHODG_OFFSET UNITYSDK_OFFSET(0xBE005F0)
-#define KPBDLOOGGBK_JIGKPMKKFGC_OFFSET UNITYSDK_OFFSET(0xBE02210)
-#define KPBDLOOGGBK_JLDCGMDKLHF_OFFSET UNITYSDK_OFFSET(0xBDFC1D0)
-#define KPBDLOOGGBK_KEEEJIFKGGF_OFFSET UNITYSDK_OFFSET(0xBE00DD0)
-#define KPBDLOOGGBK_KFNJKKKOBFI_OFFSET UNITYSDK_OFFSET(0xBDFF9E0)
-#define KPBDLOOGGBK_KPHOIGLJBIM_OFFSET UNITYSDK_OFFSET(0xBE00910)
-#define KPBDLOOGGBK_LIFHNOGONKG_OFFSET UNITYSDK_OFFSET(0xBE00F00)
-#define KPBDLOOGGBK_LPLHPHJJPNB_OFFSET UNITYSDK_OFFSET(0xBDFBB30)
-#define KPBDLOOGGBK_MPLCGOHBIAL_OFFSET UNITYSDK_OFFSET(0xBDFB260)
-#define KPBDLOOGGBK_NMALIBEFDHB_OFFSET UNITYSDK_OFFSET(0xBDFD110)
-#define KPBDLOOGGBK_NOCNEGECGMN_OFFSET UNITYSDK_OFFSET(0xBDFDCD0)
-#define KPBDLOOGGBK_PHHAKCBNKON_OFFSET UNITYSDK_OFFSET(0xBDFB400)
-#define KPBDLOOGGBK_PIBBPFDIDLN_OFFSET UNITYSDK_OFFSET(0xBDFB500)
-#define KPBDLOOGGBK_SET_NAMEPREFIX_OFFSET UNITYSDK_OFFSET(0xBDFB320)
+#define KPBDLOOGGBK_ACPEBJJPILP_OFFSET UNITYSDK_OFFSET(0xC510B80)
+#define KPBDLOOGGBK_AIANMJMABNL_OFFSET UNITYSDK_OFFSET(0xC516630)
+#define KPBDLOOGGBK_AMGFJNKKBOD_OFFSET UNITYSDK_OFFSET(0xC517860)
+#define KPBDLOOGGBK_BGBABAHKBNL_OFFSET UNITYSDK_OFFSET(0xC517300)
+#define KPBDLOOGGBK_BJKDFJCDMIM_OFFSET UNITYSDK_OFFSET(0xC516E00)
+#define KPBDLOOGGBK_BOOGDAEMDEO_OFFSET UNITYSDK_OFFSET(0xC516690)
+#define KPBDLOOGGBK_CCTOR_OFFSET UNITYSDK_OFFSET(0xC518A60)
+#define KPBDLOOGGBK_CTOR_OFFSET UNITYSDK_OFFSET(0xC518A50)
+#define KPBDLOOGGBK_DLEPECFFLOJ_OFFSET UNITYSDK_OFFSET(0xC5142C0)
+#define KPBDLOOGGBK_ECCBGLFNEIA_OFFSET UNITYSDK_OFFSET(0xC514870)
+#define KPBDLOOGGBK_ECNNJKGBDJJ_OFFSET UNITYSDK_OFFSET(0xC516550)
+#define KPBDLOOGGBK_EFFBPCOJJGP_OFFSET UNITYSDK_OFFSET(0xC518710)
+#define KPBDLOOGGBK_EJJOMHNMLFG_1_OFFSET UNITYSDK_OFFSET(0xC5140E0)
+#define KPBDLOOGGBK_EJJOMHNMLFG_2_OFFSET UNITYSDK_OFFSET(0xC514660)
+#define KPBDLOOGGBK_EJJOMHNMLFG_OFFSET UNITYSDK_OFFSET(0xC513F70)
+#define KPBDLOOGGBK_FCAJEMLNODI_OFFSET UNITYSDK_OFFSET(0xC510C80)
+#define KPBDLOOGGBK_FCJPALOBKOH_1_OFFSET UNITYSDK_OFFSET(0xC5132C0)
+#define KPBDLOOGGBK_FCJPALOBKOH_2_OFFSET UNITYSDK_OFFSET(0xC513D40)
+#define KPBDLOOGGBK_FCJPALOBKOH_OFFSET UNITYSDK_OFFSET(0xC513150)
+#define KPBDLOOGGBK_GET_NAMEPREFIX_OFFSET UNITYSDK_OFFSET(0xC510AC0)
+#define KPBDLOOGGBK_GJDBOPHICFC_OFFSET UNITYSDK_OFFSET(0xC516B50)
+#define KPBDLOOGGBK_HJMNKNMBGPG_1_OFFSET UNITYSDK_OFFSET(0xC511110)
+#define KPBDLOOGGBK_HJMNKNMBGPG_2_OFFSET UNITYSDK_OFFSET(0xC512F30)
+#define KPBDLOOGGBK_HJMNKNMBGPG_OFFSET UNITYSDK_OFFSET(0xC510FA0)
+#define KPBDLOOGGBK_INDCOPIHODG_OFFSET UNITYSDK_OFFSET(0xC515DE0)
+#define KPBDLOOGGBK_JIGKPMKKFGC_OFFSET UNITYSDK_OFFSET(0xC517960)
+#define KPBDLOOGGBK_JLDCGMDKLHF_OFFSET UNITYSDK_OFFSET(0xC5119C0)
+#define KPBDLOOGGBK_KEEEJIFKGGF_OFFSET UNITYSDK_OFFSET(0xC5165C0)
+#define KPBDLOOGGBK_KFNJKKKOBFI_OFFSET UNITYSDK_OFFSET(0xC5151D0)
+#define KPBDLOOGGBK_KPHOIGLJBIM_OFFSET UNITYSDK_OFFSET(0xC516100)
+#define KPBDLOOGGBK_LIFHNOGONKG_OFFSET UNITYSDK_OFFSET(0xC5166F0)
+#define KPBDLOOGGBK_LPLHPHJJPNB_OFFSET UNITYSDK_OFFSET(0xC511320)
+#define KPBDLOOGGBK_MPLCGOHBIAL_OFFSET UNITYSDK_OFFSET(0xC510A60)
+#define KPBDLOOGGBK_NMALIBEFDHB_OFFSET UNITYSDK_OFFSET(0xC512900)
+#define KPBDLOOGGBK_NOCNEGECGMN_OFFSET UNITYSDK_OFFSET(0xC5134C0)
+#define KPBDLOOGGBK_PHHAKCBNKON_OFFSET UNITYSDK_OFFSET(0xC510C00)
+#define KPBDLOOGGBK_PIBBPFDIDLN_OFFSET UNITYSDK_OFFSET(0xC510D00)
+#define KPBDLOOGGBK_SET_NAMEPREFIX_OFFSET UNITYSDK_OFFSET(0xC510B20)
 
-inline static constexpr unsigned int KPBDLOOGGBK_TypeDefinitionIndex = 48508;
+inline static constexpr unsigned int KPBDLOOGGBK_TypeDefinitionIndex = 49354;
 
 	class KPBDLOOGGBK : public ::System::Object
 	{
 	public:
+		static ::CFNALNFLBIN** StaticGet_JOOGPAFFGNM()
+		{
+			return (::CFNALNFLBIN**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C920);
+		}
+
 		static ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>** StaticGet_EIKALCLPBII()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::GameObject*>**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DE60);
-		}
-
-		static ::System::String** StaticGet_KBMCPCFJCGC()
-		{
-			return (::System::String**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DE68);
-		}
-
-		static ::UnityEngine::GameObject** StaticGet_GFCPIDAPCDA()
-		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DE70);
+			return (::System::Collections::Generic::List_1<::UnityEngine::GameObject*>**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C928);
 		}
 
 		static ::UnityEngine::Cubemap** StaticGet_DKOIHLOONGC()
 		{
-			return (::UnityEngine::Cubemap**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DE78);
-		}
-
-		static ::UnityEngine::Texture2D** StaticGet_DAJDFLBAFID()
-		{
-			return (::UnityEngine::Texture2D**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DE80);
-		}
-
-		static ::UnityEngine::GameObject** StaticGet_PJBHBLKMMCA()
-		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DE88);
+			return (::UnityEngine::Cubemap**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C930);
 		}
 
 		static ::UnityEngine::GameObject** StaticGet_GBOMGICCGFD()
 		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DE90);
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C938);
 		}
 
-		static ::RPG::Client::IRIManager** StaticGet_KJEGMPNCGEH()
+		static ::UnityEngine::GameObject** StaticGet_PJBHBLKMMCA()
 		{
-			return (::RPG::Client::IRIManager**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DE98);
-		}
-
-		static ::UnityEngine::Texture3D** StaticGet_DOPMFGCCPHN()
-		{
-			return (::UnityEngine::Texture3D**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DEA0);
-		}
-
-		static ::UnityEngine::Material** StaticGet_OLFGMFHAFOH()
-		{
-			return (::UnityEngine::Material**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DEA8);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>** StaticGet_NCIGENDIFEM()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::GameObject*>**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DEB0);
-		}
-
-		static ::UnityEngine::GameObject** StaticGet_JIIHDNLJMLH()
-		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DEB8);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>** StaticGet_MHGKHFDKJNF()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::GameObject*>**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DEC0);
-		}
-
-		static ::CFNALNFLBIN** StaticGet_JOOGPAFFGNM()
-		{
-			return (::CFNALNFLBIN**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DEC8);
-		}
-
-		static ::UnityEngine::GameObject** StaticGet_ELGBEFHDFFJ()
-		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DED0);
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C940);
 		}
 
 		static ::UnityEngine::GameObject** StaticGet_EPAFDKJAIJM()
 		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DED8);
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C948);
 		}
 
-		static ::UnityEngine::GameObject** StaticGet_IEOHDABDBNH()
+		static ::UnityEngine::GameObject** StaticGet_ELGBEFHDFFJ()
 		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DEE0);
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C950);
+		}
+
+		static ::RPG::Client::IRIManager** StaticGet_KJEGMPNCGEH()
+		{
+			return (::RPG::Client::IRIManager**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C958);
+		}
+
+		static ::UnityEngine::Texture2D** StaticGet_DAJDFLBAFID()
+		{
+			return (::UnityEngine::Texture2D**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C960);
 		}
 
 		static ::System::String** StaticGet__NamePrefix_k__BackingField()
 		{
-			return (::System::String**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x5DEE8);
+			return (::System::String**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C968);
+		}
+
+		static ::UnityEngine::Material** StaticGet_OLFGMFHAFOH()
+		{
+			return (::UnityEngine::Material**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C970);
+		}
+
+		static ::UnityEngine::GameObject** StaticGet_JIIHDNLJMLH()
+		{
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C978);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>** StaticGet_NCIGENDIFEM()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::GameObject*>**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C980);
+		}
+
+		static ::System::String** StaticGet_KBMCPCFJCGC()
+		{
+			return (::System::String**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C988);
+		}
+
+		static ::UnityEngine::GameObject** StaticGet_IEOHDABDBNH()
+		{
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C990);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>** StaticGet_MHGKHFDKJNF()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::GameObject*>**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C998);
+		}
+
+		static ::UnityEngine::Texture3D** StaticGet_DOPMFGCCPHN()
+		{
+			return (::UnityEngine::Texture3D**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C9A0);
+		}
+
+		static ::UnityEngine::GameObject** StaticGet_GFCPIDAPCDA()
+		{
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x4C9A8);
 		}
 
 		static ::System::Single* StaticGet_CMEOMFPMDMD()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x13E40);
-		}
-
-		static ::System::Int32* StaticGet_JJBLNIPFIOG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x13E44);
-		}
-
-		static ::UnityEngine::Bounds* StaticGet_BMKHMEDKICK()
-		{
-			return (::UnityEngine::Bounds*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x13E48);
-		}
-
-		static ::UnityEngine::Vector3* StaticGet_MMAPJAOMPAC()
-		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x13E60);
+			return (::System::Single*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x11340);
 		}
 
 		static ::System::Int32* StaticGet_OJLGNPNFEDM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x13E6C);
+			return (::System::Int32*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x11344);
+		}
+
+		static ::UnityEngine::Bounds* StaticGet_BMKHMEDKICK()
+		{
+			return (::UnityEngine::Bounds*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x11348);
+		}
+
+		static ::System::Int32* StaticGet_JJBLNIPFIOG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x11360);
+		}
+
+		static ::UnityEngine::Vector3* StaticGet_MMAPJAOMPAC()
+		{
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "KPBDLOOGGBK")->GetStaticField(0x11364);
 		}
 
 		::System::Void _ctor()

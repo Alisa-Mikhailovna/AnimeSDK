@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComicDessertComplexityRestriction; }
 
-#define RPG_GAMECORE_COMICDESSERTCOMPLEXITYRESTRICTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DAB10)
-#define RPG_GAMECORE_COMICDESSERTCOMPLEXITYRESTRICTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7DA9F0)
+#define RPG_GAMECORE_COMICDESSERTCOMPLEXITYRESTRICTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69A5C0)
+#define RPG_GAMECORE_COMICDESSERTCOMPLEXITYRESTRICTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F69A4A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertComplexityRestriction_TypeDefinitionIndex = 21875;
+	inline static constexpr unsigned int ComicDessertComplexityRestriction_TypeDefinitionIndex = 22522;
 
 	class ComicDessertComplexityRestriction : public ::RPG::GameCore::JsonConfig
 	{

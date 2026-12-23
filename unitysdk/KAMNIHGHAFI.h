@@ -6,18 +6,18 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define KAMNIHGHAFI_CTOR_OFFSET UNITYSDK_OFFSET(0xBB63B00)
-#define KAMNIHGHAFI_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xBB63AB0)
-#define KAMNIHGHAFI_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xBB63A60)
+#define KAMNIHGHAFI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1FFD30)
+#define KAMNIHGHAFI_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC1FFCE0)
+#define KAMNIHGHAFI_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xC1FFC90)
 
-inline static constexpr unsigned int KAMNIHGHAFI_TypeDefinitionIndex = 57896;
+inline static constexpr unsigned int KAMNIHGHAFI_TypeDefinitionIndex = 59027;
 
 	class KAMNIHGHAFI : public ::System::Object
 	{
 	public:
 		::System::Object* LBJJPCCEHLF; // 0x10
-		::RPG::GameCore::GameEntity* BDHFPPIGIAH; // 0x18
-		::System::String* DHMDAEKJENF; // 0x20
+		::System::String* DHMDAEKJENF; // 0x18
+		::RPG::GameCore::GameEntity* BDHFPPIGIAH; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KAMNIHGHAFI_CTOR_OFFSET))(this);

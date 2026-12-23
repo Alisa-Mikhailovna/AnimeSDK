@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PEHAHLCHHEH_LocalInputMoveState_TypeDefinitionIndex = 54001;
+inline static constexpr unsigned int PEHAHLCHHEH_LocalInputMoveState_TypeDefinitionIndex = 55130;
 
 	enum class PEHAHLCHHEH_LocalInputMoveState : ::System::Int32
 	{

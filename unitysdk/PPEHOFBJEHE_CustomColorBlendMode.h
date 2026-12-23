@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PPEHOFBJEHE_CustomColorBlendMode_TypeDefinitionIndex = 72765;
+inline static constexpr unsigned int PPEHOFBJEHE_CustomColorBlendMode_TypeDefinitionIndex = 73980;
 
 	enum class PPEHOFBJEHE_CustomColorBlendMode : ::System::Int32
 	{

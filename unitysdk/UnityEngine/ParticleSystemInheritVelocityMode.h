@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemInheritVelocityMode_TypeDefinitionIndex = 5278;
+	inline static constexpr unsigned int ParticleSystemInheritVelocityMode_TypeDefinitionIndex = 5290;
 
 	enum class ParticleSystemInheritVelocityMode : ::System::Int32
 	{

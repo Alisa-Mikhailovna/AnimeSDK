@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define NOIJCJDEABA_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DCF90)
+#define NOIJCJDEABA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD99980)
 
-inline static constexpr unsigned int NOIJCJDEABA_TypeDefinitionIndex = 83375;
+inline static constexpr unsigned int NOIJCJDEABA_TypeDefinitionIndex = 85302;
 
 	class NOIJCJDEABA : public ::System::Object
 	{

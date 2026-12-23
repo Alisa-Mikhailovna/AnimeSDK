@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int DropRateType_TypeDefinitionIndex = 77476;
+	inline static constexpr unsigned int DropRateType_TypeDefinitionIndex = 78720;
 
 	enum class DropRateType : ::System::Int32
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/LNOGLCJCKEI.h"
 class LPHINGPIEAJ;
 
-#define KDKIMNGKHKM_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xBBEFB40)
+#define KDKIMNGKHKM_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xC2D75A0)
 
-inline static constexpr unsigned int KDKIMNGKHKM_TypeDefinitionIndex = 79812;
+inline static constexpr unsigned int KDKIMNGKHKM_TypeDefinitionIndex = 81393;
 
 	class KDKIMNGKHKM : public ::System::Object
 	{

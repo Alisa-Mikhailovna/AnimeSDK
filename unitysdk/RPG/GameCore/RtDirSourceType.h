@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDirSourceType_TypeDefinitionIndex = 25292;
+	inline static constexpr unsigned int RtDirSourceType_TypeDefinitionIndex = 25949;
 
 	enum class RtDirSourceType : ::System::Int32
 	{

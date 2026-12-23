@@ -14,38 +14,38 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define NHAHLGJIHLP_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xC4960A0)
-#define NHAHLGJIHLP_CTOR_OFFSET UNITYSDK_OFFSET(0xC491B20)
-#define NHAHLGJIHLP_EHKBCGNPFMJ_OFFSET UNITYSDK_OFFSET(0xC491CD0)
-#define NHAHLGJIHLP_GLKPIJNDKMM_OFFSET UNITYSDK_OFFSET(0xC492230)
-#define NHAHLGJIHLP_HBMBFKNFPOO_OFFSET UNITYSDK_OFFSET(0xC496100)
-#define NHAHLGJIHLP_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xC491C40)
-#define NHAHLGJIHLP_IKMDGEHMGJG_OFFSET UNITYSDK_OFFSET(0xC495DD0)
-#define NHAHLGJIHLP_JGCFGHLLODI_OFFSET UNITYSDK_OFFSET(0xC495FF0)
-#define NHAHLGJIHLP_LEJPDLFCNEL_OFFSET UNITYSDK_OFFSET(0xC495C20)
-#define NHAHLGJIHLP_LKIPNECLBBN_OFFSET UNITYSDK_OFFSET(0xC496140)
-#define NHAHLGJIHLP_MENLHFEFIMJ_OFFSET UNITYSDK_OFFSET(0xC491E70)
-#define NHAHLGJIHLP_NJOBMENFBFJ_OFFSET UNITYSDK_OFFSET(0xC495CE0)
+#define NHAHLGJIHLP_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xCC3EF80)
+#define NHAHLGJIHLP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC3A9A0)
+#define NHAHLGJIHLP_EHKBCGNPFMJ_OFFSET UNITYSDK_OFFSET(0xCC3AB60)
+#define NHAHLGJIHLP_GLKPIJNDKMM_OFFSET UNITYSDK_OFFSET(0xCC3B0D0)
+#define NHAHLGJIHLP_HBMBFKNFPOO_OFFSET UNITYSDK_OFFSET(0xCC3EFE0)
+#define NHAHLGJIHLP_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xCC3AAC0)
+#define NHAHLGJIHLP_IKMDGEHMGJG_OFFSET UNITYSDK_OFFSET(0xCC3ECB0)
+#define NHAHLGJIHLP_JGCFGHLLODI_OFFSET UNITYSDK_OFFSET(0xCC3EED0)
+#define NHAHLGJIHLP_LEJPDLFCNEL_OFFSET UNITYSDK_OFFSET(0xCC3EB00)
+#define NHAHLGJIHLP_LKIPNECLBBN_OFFSET UNITYSDK_OFFSET(0xCC3F020)
+#define NHAHLGJIHLP_MENLHFEFIMJ_OFFSET UNITYSDK_OFFSET(0xCC3AD10)
+#define NHAHLGJIHLP_NJOBMENFBFJ_OFFSET UNITYSDK_OFFSET(0xCC3EBC0)
 
-inline static constexpr unsigned int NHAHLGJIHLP_TypeDefinitionIndex = 71453;
+inline static constexpr unsigned int NHAHLGJIHLP_TypeDefinitionIndex = 72659;
 
 	class NHAHLGJIHLP : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* KJMDDAHEODL; // 0x10
-		::RPG::Client::Stage* FODBAAPMJNJ; // 0x18
-		::RPG::GameCore::BlockNodeConfig* EPNIOAKAJGJ; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::RPG::GameCore::StageCaptureAliasData*>*>* NDENELAPDLF; // 0x28
-		::System::String* OENAMINOLLF; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::GameObject*>* HAMLLHEKAPA; // 0x38
-		::System::Collections::Generic::List_1<::UnityEngine::Object*>* NPENGFBHFJN; // 0x40
-		::UnityEngine::GameObject* LIPOLMIEDOH; // 0x48
-		::UnityEngine::GameObject* MKDBPGHLNJJ; // 0x50
-		::UnityEngine::Object* NBOLCONKFKG; // 0x58
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* BCHJDKAMFCG; // 0x60
-		::System::Int32 GMDBHJKEAEI; // 0x68
-		::NHAHLGJIHLP_State CNOFAABNBEG; // 0x6C
-		::UnityEngine::Bounds KILJOCNJLPC; // 0x70
+		::UnityEngine::GameObject* MKDBPGHLNJJ; // 0x10
+		::System::Collections::Generic::List_1<::UnityEngine::Object*>* NPENGFBHFJN; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::List_1<::RPG::GameCore::StageCaptureAliasData*>*>* NDENELAPDLF; // 0x20
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* BCHJDKAMFCG; // 0x28
+		::RPG::Client::Stage* FODBAAPMJNJ; // 0x30
+		::RPG::GameCore::BlockNodeConfig* EPNIOAKAJGJ; // 0x38
+		::UnityEngine::Object* NBOLCONKFKG; // 0x40
+		::UnityEngine::Transform* KJMDDAHEODL; // 0x48
+		::System::String* OENAMINOLLF; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::GameObject*>* HAMLLHEKAPA; // 0x58
+		::UnityEngine::GameObject* LIPOLMIEDOH; // 0x60
+		::UnityEngine::Bounds KILJOCNJLPC; // 0x68
+		::System::Int32 GMDBHJKEAEI; // 0x80
+		::NHAHLGJIHLP_State CNOFAABNBEG; // 0x84
 		// static const ::System::Object BLDDLJCACAE; // 0x0
 		::System::Void _ctor()
 		{

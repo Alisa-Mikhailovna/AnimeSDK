@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class MNLLCNFNKKP;
 
-#define IDOADBDBBMH_CTOR_OFFSET UNITYSDK_OFFSET(0x16E4AD00)
+#define IDOADBDBBMH_CTOR_OFFSET UNITYSDK_OFFSET(0x179D2610)
 
-inline static constexpr unsigned int IDOADBDBBMH_TypeDefinitionIndex = 67752;
+inline static constexpr unsigned int IDOADBDBBMH_TypeDefinitionIndex = 68944;
 
 	class IDOADBDBBMH : public ::System::Object
 	{

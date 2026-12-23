@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle::HoverBrainStates
 {
-	inline static constexpr unsigned int FateRinHoverPointerEventKind_TypeDefinitionIndex = 83778;
+	inline static constexpr unsigned int FateRinHoverPointerEventKind_TypeDefinitionIndex = 85705;
 
 	enum class FateRinHoverPointerEventKind : ::System::Int32
 	{

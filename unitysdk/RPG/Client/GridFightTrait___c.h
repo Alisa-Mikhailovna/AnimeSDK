@@ -9,49 +9,49 @@ namespace RPG::Client { class IGridFightTraitShowEffect; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAIT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCC3DC0)
-#define RPG_CLIENT_GRIDFIGHTTRAIT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCC3E00)
-#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GETEDITEFFECTLIST_B__16_0_OFFSET UNITYSDK_OFFSET(0xDCC3EE0)
-#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GETEDITEFFECTLIST_B__16_1_OFFSET UNITYSDK_OFFSET(0xDCC3F40)
-#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GETMEMBERSONBOARD_B__14_0_OFFSET UNITYSDK_OFFSET(0xDCC3E10)
-#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GETSHOWNEFFECTLIST_B__15_0_OFFSET UNITYSDK_OFFSET(0xDCC3E80)
-#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GET_TRAITPROJECTION_B__34_0_OFFSET UNITYSDK_OFFSET(0xDCC3FA0)
+#define RPG_CLIENT_GRIDFIGHTTRAIT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE663240)
+#define RPG_CLIENT_GRIDFIGHTTRAIT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE663280)
+#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GETEDITEFFECTLIST_B__16_0_OFFSET UNITYSDK_OFFSET(0xE663360)
+#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GETEDITEFFECTLIST_B__16_1_OFFSET UNITYSDK_OFFSET(0xE6633C0)
+#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GETMEMBERSONBOARD_B__14_0_OFFSET UNITYSDK_OFFSET(0xE663290)
+#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GETSHOWNEFFECTLIST_B__15_0_OFFSET UNITYSDK_OFFSET(0xE663300)
+#define RPG_CLIENT_GRIDFIGHTTRAIT___C__GET_TRAITPROJECTION_B__34_0_OFFSET UNITYSDK_OFFSET(0xE663420)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTrait___c_TypeDefinitionIndex = 67324;
+	inline static constexpr unsigned int GridFightTrait___c_TypeDefinitionIndex = 68516;
 
 	class GridFightTrait___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::Boolean>** StaticGet___9__14_0()
+		static ::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::RPG::Client::IGridFightTraitShowEffect*>** StaticGet___9__15_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12550);
+			return (::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::RPG::Client::IGridFightTraitShowEffect*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x206E0);
 		}
 
 		static ::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::System::Boolean>** StaticGet___9__16_0()
 		{
-			return (::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12558);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12560);
+			return (::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x206E8);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__34_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12568);
-		}
-
-		static ::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::RPG::Client::IGridFightTraitShowEffect*>** StaticGet___9__15_0()
-		{
-			return (::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::RPG::Client::IGridFightTraitShowEffect*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12570);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x206F0);
 		}
 
 		static ::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::RPG::Client::IGridFightTraitEditEffect*>** StaticGet___9__16_1()
 		{
-			return (::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::RPG::Client::IGridFightTraitEditEffect*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12578);
+			return (::System::Func_2<::RPG::Client::IGridFightTraitEffect*, ::RPG::Client::IGridFightTraitEditEffect*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x206F8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x20700);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::Boolean>** StaticGet___9__14_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x20708);
 		}
 
 		static ::System::Void _cctor()

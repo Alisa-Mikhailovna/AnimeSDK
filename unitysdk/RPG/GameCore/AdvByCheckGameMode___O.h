@@ -5,14 +5,14 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvByCheckGameMode___O_TypeDefinitionIndex = 21117;
+	inline static constexpr unsigned int AdvByCheckGameMode___O_TypeDefinitionIndex = 21764;
 
 	class AdvByCheckGameMode___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x3B2D0);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x61F00);
 		}
 
 	};

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CocoonType_TypeDefinitionIndex = 12629;
+	inline static constexpr unsigned int CocoonType_TypeDefinitionIndex = 12994;
 
 	enum class CocoonType : ::System::Int32
 	{

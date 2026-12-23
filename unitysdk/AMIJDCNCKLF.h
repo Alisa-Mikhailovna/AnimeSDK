@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define AMIJDCNCKLF_BGGIFMCPKBB_OFFSET UNITYSDK_OFFSET(0x163F0E80)
+#define AMIJDCNCKLF_BGGIFMCPKBB_OFFSET UNITYSDK_OFFSET(0x1709C150)
 
-inline static constexpr unsigned int AMIJDCNCKLF_TypeDefinitionIndex = 57424;
+inline static constexpr unsigned int AMIJDCNCKLF_TypeDefinitionIndex = 58556;
 
 	class AMIJDCNCKLF : public ::System::Object
 	{

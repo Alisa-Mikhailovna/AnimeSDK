@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KNEBGJFMJDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB5A60)
+#define KNEBGJFMJDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E905C40)
 
-inline static constexpr unsigned int KNEBGJFMJDK_TypeDefinitionIndex = 43111;
+inline static constexpr unsigned int KNEBGJFMJDK_TypeDefinitionIndex = 43759;
 
 	class KNEBGJFMJDK : public ::System::Object
 	{

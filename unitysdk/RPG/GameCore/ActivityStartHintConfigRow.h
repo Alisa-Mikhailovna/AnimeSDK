@@ -6,19 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityStartHintConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYSTARTHINTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E58FD10)
-#define RPG_GAMECORE_ACTIVITYSTARTHINTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E58F6C0)
+#define RPG_GAMECORE_ACTIVITYSTARTHINTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42A750)
+#define RPG_GAMECORE_ACTIVITYSTARTHINTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F42A100)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityStartHintConfigRow_TypeDefinitionIndex = 11260;
+	inline static constexpr unsigned int ActivityStartHintConfigRow_TypeDefinitionIndex = 11592;
 
 	class ActivityStartHintConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* UIPrefab; // 0x10
-		::System::UInt32 ActivityStartHintID; // 0x18
-		::System::UInt32 ActivityModuleID; // 0x1C
+		::System::UInt32 ActivityModuleID; // 0x18
+		::System::UInt32 ActivityStartHintID; // 0x1C
 		::RPG::Client::TextID ToastDesc; // 0x20
 		::System::Void _ctor()
 		{

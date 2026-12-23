@@ -5,23 +5,23 @@ class ECNEEKNHIOE;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define LDMBNFAMCOI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBED3B80)
-#define LDMBNFAMCOI___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBED3BC0)
-#define LDMBNFAMCOI___C__GETBOSSENEMY_B__5_0_OFFSET UNITYSDK_OFFSET(0xBED3BD0)
+#define LDMBNFAMCOI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC620CB0)
+#define LDMBNFAMCOI___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC620CF0)
+#define LDMBNFAMCOI___C__GETBOSSENEMY_B__5_0_OFFSET UNITYSDK_OFFSET(0xC620D00)
 
-inline static constexpr unsigned int LDMBNFAMCOI___c_TypeDefinitionIndex = 83782;
+inline static constexpr unsigned int LDMBNFAMCOI___c_TypeDefinitionIndex = 85709;
 
 	class LDMBNFAMCOI___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55E50);
-		}
-
 		static ::System::Predicate_1<::ECNEEKNHIOE*>** StaticGet___9__5_0()
 		{
-			return (::System::Predicate_1<::ECNEEKNHIOE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55E58);
+			return (::System::Predicate_1<::ECNEEKNHIOE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F350);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F358);
 		}
 
 		static ::System::Void _cctor()

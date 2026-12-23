@@ -6,29 +6,28 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityDiceCombatDiceContentRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYDICECOMBATDICECONTENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E560360)
-#define RPG_GAMECORE_ACTIVITYDICECOMBATDICECONTENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E55FEC0)
+#define RPG_GAMECORE_ACTIVITYDICECOMBATDICECONTENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3FAD70)
+#define RPG_GAMECORE_ACTIVITYDICECOMBATDICECONTENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3FA8D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityDiceCombatDiceContentRow_TypeDefinitionIndex = 11294;
+	inline static constexpr unsigned int ActivityDiceCombatDiceContentRow_TypeDefinitionIndex = 11626;
 
 	class ActivityDiceCombatDiceContentRow : public ::System::Object
 	{
 	public:
-		::System::String* SKillImagePathSmall; // 0x10
-		::System::String* DiceSkillJsonPath; // 0x18
-		::System::String* SKillImgPath; // 0x20
+		::System::String* DiceSkillJsonPath; // 0x10
+		::System::String* SKillImgPath; // 0x18
+		::System::String* ImgPath; // 0x20
 		::System::String* SKillImgPathUI3D; // 0x28
 		::Il2CppArray<::System::UInt32>* GlossaryIDList; // 0x30
-		::System::String* ImgPath; // 0x38
-		::Il2CppArray<::System::UInt32>* SkillParam; // 0x40
-		::System::Single AIEffectWeight; // 0x48
-		::System::UInt32 Content; // 0x4C
-		::System::UInt32 ContentID; // 0x50
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID SKillDesc; // 0x58
-		::RPG::Client::TextID ImageTextmap; // 0x68
+		::Il2CppArray<::System::UInt32>* SkillParam; // 0x38
+		::System::String* SKillImagePathSmall; // 0x40
+		::RPG::Client::TextID SKillDesc; // 0x48
+		::RPG::Client::TextID ImageTextmap; // 0x58
+		::System::UInt32 ContentID; // 0x68
+		::System::Single AIEffectWeight; // 0x6C
+		::System::UInt32 Content; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYDICECOMBATDICECONTENTROW_CTOR_OFFSET))(this);

@@ -5,12 +5,12 @@ namespace RPG::Client { class SceneTV; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MODFAMJCMAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E55E0)
-#define MODFAMJCMAH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC2E58C0)
-#define MODFAMJCMAH_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC2E5660)
-#define MODFAMJCMAH_PDOKCIFFKIC_OFFSET UNITYSDK_OFFSET(0xC2E5A50)
+#define MODFAMJCMAH_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7CCC0)
+#define MODFAMJCMAH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCA7CFA0)
+#define MODFAMJCMAH_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCA7CD40)
+#define MODFAMJCMAH_PDOKCIFFKIC_OFFSET UNITYSDK_OFFSET(0xCA7D130)
 
-inline static constexpr unsigned int MODFAMJCMAH_TypeDefinitionIndex = 58589;
+inline static constexpr unsigned int MODFAMJCMAH_TypeDefinitionIndex = 59720;
 
 	class MODFAMJCMAH : public ::RPG::GameCore::GameComponentBase
 	{

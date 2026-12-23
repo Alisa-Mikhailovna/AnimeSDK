@@ -4,18 +4,18 @@
 class HPGIGMPBIBO;
 namespace System { class Object; }
 
-#define HPGIGMPBIBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8F2E90)
-#define HPGIGMPBIBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F2ED0)
-#define HPGIGMPBIBO___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F8F2EE0)
+#define HPGIGMPBIBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207C8C20)
+#define HPGIGMPBIBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207C8C60)
+#define HPGIGMPBIBO___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x207C8C70)
 
-inline static constexpr unsigned int HPGIGMPBIBO___c_TypeDefinitionIndex = 32174;
+inline static constexpr unsigned int HPGIGMPBIBO___c_TypeDefinitionIndex = 32932;
 
 	class HPGIGMPBIBO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x422D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27C40);
 		}
 
 		static ::System::Void _cctor()

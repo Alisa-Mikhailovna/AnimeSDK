@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirEnchantmentType_TypeDefinitionIndex = 10408;
+	inline static constexpr unsigned int PixAirEnchantmentType_TypeDefinitionIndex = 10699;
 
 	enum class PixAirEnchantmentType : ::System::Int32
 	{

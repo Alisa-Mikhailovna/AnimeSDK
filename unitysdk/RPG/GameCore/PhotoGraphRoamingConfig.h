@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphRoamingConfig; }
 
-#define RPG_GAMECORE_PHOTOGRAPHROAMINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2B960)
-#define RPG_GAMECORE_PHOTOGRAPHROAMINGCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB2B7C0)
+#define RPG_GAMECORE_PHOTOGRAPHROAMINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D5CD0)
+#define RPG_GAMECORE_PHOTOGRAPHROAMINGCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9D5B30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphRoamingConfig_TypeDefinitionIndex = 19243;
+	inline static constexpr unsigned int PhotoGraphRoamingConfig_TypeDefinitionIndex = 19864;
 
 	class PhotoGraphRoamingConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPGTools::LDWhiteBox
 {
-	inline static constexpr unsigned int WhiteBoxValidationSeverity_TypeDefinitionIndex = 50008;
+	inline static constexpr unsigned int WhiteBoxValidationSeverity_TypeDefinitionIndex = 50870;
 
 	enum class WhiteBoxValidationSeverity : ::System::Int32
 	{

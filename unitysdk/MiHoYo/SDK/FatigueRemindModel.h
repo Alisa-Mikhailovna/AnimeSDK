@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_FATIGUEREMINDMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFCC230)
+#define MIHOYO_SDK_FATIGUEREMINDMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE06A80)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int FatigueRemindModel_TypeDefinitionIndex = 7880;
+	inline static constexpr unsigned int FatigueRemindModel_TypeDefinitionIndex = 7925;
 
 	class FatigueRemindModel : public ::System::Object
 	{

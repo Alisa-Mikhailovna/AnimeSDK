@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerRoomSlotOffsetRow; }
 
-#define RPG_GAMECORE_PLAYERROOMSLOTOFFSETROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB54FD0)
-#define RPG_GAMECORE_PLAYERROOMSLOTOFFSETROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB54E90)
+#define RPG_GAMECORE_PLAYERROOMSLOTOFFSETROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FF4F0)
+#define RPG_GAMECORE_PLAYERROOMSLOTOFFSETROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9FF3E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerRoomSlotOffsetRow_TypeDefinitionIndex = 14706;
+	inline static constexpr unsigned int PlayerRoomSlotOffsetRow_TypeDefinitionIndex = 15072;
 
 	class PlayerRoomSlotOffsetRow : public ::System::Object
 	{

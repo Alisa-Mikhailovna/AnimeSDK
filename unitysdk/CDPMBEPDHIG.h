@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define CDPMBEPDHIG_BJLDMFEPHJG_OFFSET UNITYSDK_OFFSET(0xD0E3730)
-#define CDPMBEPDHIG_CLEAR_OFFSET UNITYSDK_OFFSET(0xD0E36E0)
-#define CDPMBEPDHIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD0E3840)
+#define CDPMBEPDHIG_BJLDMFEPHJG_OFFSET UNITYSDK_OFFSET(0xDB00FD0)
+#define CDPMBEPDHIG_CLEAR_OFFSET UNITYSDK_OFFSET(0xDB00F80)
+#define CDPMBEPDHIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDB010E0)
 
-inline static constexpr unsigned int CDPMBEPDHIG_TypeDefinitionIndex = 55288;
+inline static constexpr unsigned int CDPMBEPDHIG_TypeDefinitionIndex = 56417;
 
 	class CDPMBEPDHIG : public ::System::Object
 	{

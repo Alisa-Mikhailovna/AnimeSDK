@@ -5,11 +5,11 @@
 class ConstellationEffectGroup_ConstellationAnchor;
 namespace UnityEngine { class GameObject; }
 
-#define CONSTELLATIONEFFECTGROUP_GODNOHNNEDA_CTOR_OFFSET UNITYSDK_OFFSET(0xE916580)
-#define CONSTELLATIONEFFECTGROUP_GODNOHNNEDA_IGHHHOJGNAH_OFFSET UNITYSDK_OFFSET(0xE916590)
-#define CONSTELLATIONEFFECTGROUP_GODNOHNNEDA_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xE9160E0)
+#define CONSTELLATIONEFFECTGROUP_GODNOHNNEDA_CTOR_OFFSET UNITYSDK_OFFSET(0xF59DCE0)
+#define CONSTELLATIONEFFECTGROUP_GODNOHNNEDA_IGHHHOJGNAH_OFFSET UNITYSDK_OFFSET(0xF59DCF0)
+#define CONSTELLATIONEFFECTGROUP_GODNOHNNEDA_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xF59D840)
 
-inline static constexpr unsigned int ConstellationEffectGroup_GODNOHNNEDA_TypeDefinitionIndex = 48360;
+inline static constexpr unsigned int ConstellationEffectGroup_GODNOHNNEDA_TypeDefinitionIndex = 49206;
 
 	class ConstellationEffectGroup_GODNOHNNEDA : public ::System::Object
 	{
@@ -17,10 +17,10 @@ inline static constexpr unsigned int ConstellationEffectGroup_GODNOHNNEDA_TypeDe
 		::ConstellationEffectGroup_ConstellationAnchor* OEOOFDAGECM; // 0x10
 		::UnityEngine::GameObject* NCKJLELFNMM; // 0x18
 		::System::Single JJBOJONHNHJ; // 0x20
-		::UnityEngine::Vector3 DLKMKNFJLIK; // 0x24
-		::UnityEngine::Vector3 PGJJCGGBCKK; // 0x30
-		::UnityEngine::Vector3 NIHLNAFJGLE; // 0x3C
-		::System::Single JODPHBJFOPL; // 0x48
+		::System::Single JODPHBJFOPL; // 0x24
+		::UnityEngine::Vector3 NIHLNAFJGLE; // 0x28
+		::UnityEngine::Vector3 DLKMKNFJLIK; // 0x34
+		::UnityEngine::Vector3 PGJJCGGBCKK; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CONSTELLATIONEFFECTGROUP_GODNOHNNEDA_CTOR_OFFSET))(this);

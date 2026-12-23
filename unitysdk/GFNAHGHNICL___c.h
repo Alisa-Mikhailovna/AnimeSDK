@@ -5,23 +5,23 @@ class DCKGNOHECDC;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define GFNAHGHNICL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16938D90)
-#define GFNAHGHNICL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16938DD0)
-#define GFNAHGHNICL___C__ISEMPTY_B__14_0_OFFSET UNITYSDK_OFFSET(0x16938DE0)
+#define GFNAHGHNICL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1748A6C0)
+#define GFNAHGHNICL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1748A700)
+#define GFNAHGHNICL___C__ISEMPTY_B__14_0_OFFSET UNITYSDK_OFFSET(0x1748A710)
 
-inline static constexpr unsigned int GFNAHGHNICL___c_TypeDefinitionIndex = 84259;
+inline static constexpr unsigned int GFNAHGHNICL___c_TypeDefinitionIndex = 86932;
 
 	class GFNAHGHNICL___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67DC0);
-		}
-
 		static ::System::Func_2<::DCKGNOHECDC*, ::System::Boolean>** StaticGet___9__14_0()
 		{
-			return (::System::Func_2<::DCKGNOHECDC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67DC8);
+			return (::System::Func_2<::DCKGNOHECDC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ECC0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ECC8);
 		}
 
 		static ::System::Void _cctor()

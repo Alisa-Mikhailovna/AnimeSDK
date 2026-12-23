@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int CLFHEIEILIN_TypeDefinitionIndex = 44556;
+inline static constexpr unsigned int CLFHEIEILIN_TypeDefinitionIndex = 45214;
 
 	class CLFHEIEILIN : public ::System::Object
 	{

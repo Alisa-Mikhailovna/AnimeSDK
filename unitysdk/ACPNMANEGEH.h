@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/EventType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define ACPNMANEGEH_CTOR_OFFSET UNITYSDK_OFFSET(0xB79A230)
+#define ACPNMANEGEH_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE5C60)
 
-inline static constexpr unsigned int ACPNMANEGEH_TypeDefinitionIndex = 72206;
+inline static constexpr unsigned int ACPNMANEGEH_TypeDefinitionIndex = 73419;
 
 	class ACPNMANEGEH : public ::System::Attribute
 	{

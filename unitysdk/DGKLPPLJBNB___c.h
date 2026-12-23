@@ -4,18 +4,18 @@
 class DGKLPPLJBNB;
 namespace System { class Object; }
 
-#define DGKLPPLJBNB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F48C0C0)
-#define DGKLPPLJBNB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F48C0F0)
-#define DGKLPPLJBNB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F48C100)
+#define DGKLPPLJBNB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20359DA0)
+#define DGKLPPLJBNB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20359DD0)
+#define DGKLPPLJBNB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20359DE0)
 
-inline static constexpr unsigned int DGKLPPLJBNB___c_TypeDefinitionIndex = 34292;
+inline static constexpr unsigned int DGKLPPLJBNB___c_TypeDefinitionIndex = 35050;
 
 	class DGKLPPLJBNB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2FD40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B090);
 		}
 
 		static ::System::Void _cctor()

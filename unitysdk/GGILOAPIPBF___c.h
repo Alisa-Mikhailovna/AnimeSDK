@@ -4,18 +4,18 @@
 class GGILOAPIPBF;
 namespace System { class Object; }
 
-#define GGILOAPIPBF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F76DE80)
-#define GGILOAPIPBF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F76DEC0)
-#define GGILOAPIPBF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F76DED0)
+#define GGILOAPIPBF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2063EC90)
+#define GGILOAPIPBF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2063ECD0)
+#define GGILOAPIPBF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2063ECE0)
 
-inline static constexpr unsigned int GGILOAPIPBF___c_TypeDefinitionIndex = 32276;
+inline static constexpr unsigned int GGILOAPIPBF___c_TypeDefinitionIndex = 33034;
 
 	class GGILOAPIPBF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xE6B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A700);
 		}
 
 		static ::System::Void _cctor()

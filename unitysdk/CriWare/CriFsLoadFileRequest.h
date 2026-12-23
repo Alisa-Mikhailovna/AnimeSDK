@@ -7,34 +7,35 @@ namespace CriWare { class CriFsLoader; }
 namespace CriWare { class CriFsRequest_DoneDelegate; }
 namespace System { class String; }
 
-#define CRIWARE_CRIFSLOADFILEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x175584E0)
-#define CRIWARE_CRIFSLOADFILEREQUEST_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17558770)
-#define CRIWARE_CRIFSLOADFILEREQUEST_GET_BYTES_OFFSET UNITYSDK_OFFSET(0x175584C0)
-#define CRIWARE_CRIFSLOADFILEREQUEST_GET_PATH_OFFSET UNITYSDK_OFFSET(0x175584A0)
-#define CRIWARE_CRIFSLOADFILEREQUEST_ONERROR_OFFSET UNITYSDK_OFFSET(0x17558DA0)
-#define CRIWARE_CRIFSLOADFILEREQUEST_SET_BYTES_OFFSET UNITYSDK_OFFSET(0x175584D0)
-#define CRIWARE_CRIFSLOADFILEREQUEST_SET_PATH_OFFSET UNITYSDK_OFFSET(0x175584B0)
-#define CRIWARE_CRIFSLOADFILEREQUEST_STOP_OFFSET UNITYSDK_OFFSET(0x17558840)
-#define CRIWARE_CRIFSLOADFILEREQUEST_UPDATEBINDER_OFFSET UNITYSDK_OFFSET(0x17558920)
-#define CRIWARE_CRIFSLOADFILEREQUEST_UPDATELOADER_OFFSET UNITYSDK_OFFSET(0x17558B60)
-#define CRIWARE_CRIFSLOADFILEREQUEST_UPDATE_OFFSET UNITYSDK_OFFSET(0x175588D0)
+#define CRIWARE_CRIFSLOADFILEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x17E52430)
+#define CRIWARE_CRIFSLOADFILEREQUEST_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17E526C0)
+#define CRIWARE_CRIFSLOADFILEREQUEST_GET_BYTES_OFFSET UNITYSDK_OFFSET(0x17E52410)
+#define CRIWARE_CRIFSLOADFILEREQUEST_GET_PATH_OFFSET UNITYSDK_OFFSET(0x17E523F0)
+#define CRIWARE_CRIFSLOADFILEREQUEST_ONERROR_OFFSET UNITYSDK_OFFSET(0x17E52CF0)
+#define CRIWARE_CRIFSLOADFILEREQUEST_SET_BYTES_OFFSET UNITYSDK_OFFSET(0x17E52420)
+#define CRIWARE_CRIFSLOADFILEREQUEST_SET_PATH_OFFSET UNITYSDK_OFFSET(0x17E52400)
+#define CRIWARE_CRIFSLOADFILEREQUEST_STOP_OFFSET UNITYSDK_OFFSET(0x17E52790)
+#define CRIWARE_CRIFSLOADFILEREQUEST_UPDATEBINDER_OFFSET UNITYSDK_OFFSET(0x17E52870)
+#define CRIWARE_CRIFSLOADFILEREQUEST_UPDATELOADER_OFFSET UNITYSDK_OFFSET(0x17E52AB0)
+#define CRIWARE_CRIFSLOADFILEREQUEST_UPDATE_OFFSET UNITYSDK_OFFSET(0x17E52820)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsLoadFileRequest_TypeDefinitionIndex = 41083;
+	inline static constexpr unsigned int CriFsLoadFileRequest_TypeDefinitionIndex = 41741;
 
 	class CriFsLoadFileRequest : public ::CriWare::CriFsRequest
 	{
 	public:
-		::System::String* _path_k__BackingField; // 0x38
-		::CriWare::CriFsBinder* refBinder; // 0x40
-		::CriWare::CriFsBinder* newBinder; // 0x48
-		::Il2CppArray<::System::Byte>* _bytes_k__BackingField; // 0x50
-		::CriWare::CriFsLoader* loader; // 0x58
-		::System::Int64 fileSize; // 0x60
+		::CriWare::CriFsBinder* refBinder; // 0x38
+		::CriWare::CriFsBinder* newBinder; // 0x40
+		::CriWare::CriFsLoader* loader; // 0x48
+		::System::String* _path_k__BackingField; // 0x50
+		::Il2CppArray<::System::Byte>* _bytes_k__BackingField; // 0x58
+		::System::Int32 readUnitSize; // 0x60
+		::System::UInt32 bindId; // 0x64
 		::CriWare::CriFsLoadFileRequest_Phase phase; // 0x68
-		::System::UInt32 bindId; // 0x6C
-		::System::Int32 readUnitSize; // 0x70
+		::System::Byte _padding0[0x4];
+		::System::Int64 fileSize; // 0x70
 		::System::Void _ctor(::CriWare::CriFsBinder* a1, ::System::String* a2, ::CriWare::CriFsRequest_DoneDelegate* a3, ::System::Int32 a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::CriWare::CriFsBinder*, ::System::String*, ::CriWare::CriFsRequest_DoneDelegate*, ::System::Int32))((::PBYTE)hIl2Cpp + CRIWARE_CRIFSLOADFILEREQUEST_CTOR_OFFSET))(this, a1, a2, a3, a4);

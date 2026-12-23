@@ -7,25 +7,25 @@ namespace RPG::GameCore { class CharacterReplaceMaterialRenderList; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FDFBEIDIPJF_CCTOR_OFFSET UNITYSDK_OFFSET(0x165EED90)
-#define FDFBEIDIPJF_EPKJNIPJJDL_OFFSET UNITYSDK_OFFSET(0x165EEB90)
-#define FDFBEIDIPJF_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0x165EE8A0)
-#define FDFBEIDIPJF_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0x165EE7A0)
-#define FDFBEIDIPJF_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0x165EE7E0)
+#define FDFBEIDIPJF_CCTOR_OFFSET UNITYSDK_OFFSET(0x17112980)
+#define FDFBEIDIPJF_EPKJNIPJJDL_OFFSET UNITYSDK_OFFSET(0x171127B0)
+#define FDFBEIDIPJF_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0x171124E0)
+#define FDFBEIDIPJF_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0x171123E0)
+#define FDFBEIDIPJF_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0x17112420)
 
-inline static constexpr unsigned int FDFBEIDIPJF_TypeDefinitionIndex = 75413;
+inline static constexpr unsigned int FDFBEIDIPJF_TypeDefinitionIndex = 76647;
 
 	class FDFBEIDIPJF : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::CharacterReplaceMaterialConfig*>** StaticGet_JOJNHBFJNNH()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::CharacterReplaceMaterialConfig*>**)UnitySDK::FromName("", "FDFBEIDIPJF")->GetStaticField(0x4C4E0);
-		}
-
 		static ::RPG::GameCore::CharacterReplaceMaterialConfig** StaticGet_APBJIFNJEEA()
 		{
-			return (::RPG::GameCore::CharacterReplaceMaterialConfig**)UnitySDK::FromName("", "FDFBEIDIPJF")->GetStaticField(0x4C4E8);
+			return (::RPG::GameCore::CharacterReplaceMaterialConfig**)UnitySDK::FromName("", "FDFBEIDIPJF")->GetStaticField(0x23F40);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::CharacterReplaceMaterialConfig*>** StaticGet_JOJNHBFJNNH()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::CharacterReplaceMaterialConfig*>**)UnitySDK::FromName("", "FDFBEIDIPJF")->GetStaticField(0x23F48);
 		}
 
 		static ::System::Void _cctor()

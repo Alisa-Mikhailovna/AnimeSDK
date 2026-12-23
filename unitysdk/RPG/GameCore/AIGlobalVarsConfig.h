@@ -7,12 +7,12 @@ namespace RPG::GameCore { class AIGlobalVarsConfig; }
 namespace RPG::GameCore { class AIVariable; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AIGLOBALVARSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E549530)
-#define RPG_GAMECORE_AIGLOBALVARSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5493C0)
+#define RPG_GAMECORE_AIGLOBALVARSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E3DD0)
+#define RPG_GAMECORE_AIGLOBALVARSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3E3C60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AIGlobalVarsConfig_TypeDefinitionIndex = 15636;
+	inline static constexpr unsigned int AIGlobalVarsConfig_TypeDefinitionIndex = 16006;
 
 	class AIGlobalVarsConfig : public ::RPG::GameCore::JsonConfig
 	{

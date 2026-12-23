@@ -7,11 +7,11 @@ namespace RPG::GameCore { class BaseChenLingBattleEffect; }
 namespace RPG::GameCore { class BaseChenLingBattleResource; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DMBMPINDIPC_CFGOIGELNBN_OFFSET UNITYSDK_OFFSET(0x106308E0)
-#define DMBMPINDIPC_CTOR_OFFSET UNITYSDK_OFFSET(0x10630C40)
-#define DMBMPINDIPC_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x10630540)
+#define DMBMPINDIPC_CFGOIGELNBN_OFFSET UNITYSDK_OFFSET(0x11697BB0)
+#define DMBMPINDIPC_CTOR_OFFSET UNITYSDK_OFFSET(0x11697F10)
+#define DMBMPINDIPC_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x11697810)
 
-inline static constexpr unsigned int DMBMPINDIPC_TypeDefinitionIndex = 80619;
+inline static constexpr unsigned int DMBMPINDIPC_TypeDefinitionIndex = 82200;
 
 	class DMBMPINDIPC : public ::System::Object
 	{

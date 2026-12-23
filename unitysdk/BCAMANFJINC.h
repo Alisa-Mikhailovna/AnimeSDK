@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BCAMANFJINC_TypeDefinitionIndex = 27560;
+inline static constexpr unsigned int BCAMANFJINC_TypeDefinitionIndex = 28278;
 
 	enum class BCAMANFJINC : ::System::Int32
 	{

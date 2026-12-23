@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ScoreRaceType_TypeDefinitionIndex = 13346;
+	inline static constexpr unsigned int ScoreRaceType_TypeDefinitionIndex = 13712;
 
 	enum class ScoreRaceType : ::System::Int32
 	{

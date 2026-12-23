@@ -3,7 +3,7 @@
 
 namespace AstraFX::Fireworks
 {
-	inline static constexpr unsigned int LaunchMode_TypeDefinitionIndex = 50095;
+	inline static constexpr unsigned int LaunchMode_TypeDefinitionIndex = 50958;
 
 	enum class LaunchMode : ::System::Int32
 	{

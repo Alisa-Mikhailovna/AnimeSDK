@@ -9,11 +9,11 @@ namespace RPG::GameCore { class BaseLittleGameAbilityEffectConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CINGNLEGNFM_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FFCA0)
-#define CINGNLEGNFM_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD8FF0A0)
-#define CINGNLEGNFM_FPJMPMFGMII_OFFSET UNITYSDK_OFFSET(0xD8FF4E0)
+#define CINGNLEGNFM_CTOR_OFFSET UNITYSDK_OFFSET(0xE562020)
+#define CINGNLEGNFM_EXECUTE_OFFSET UNITYSDK_OFFSET(0xE561410)
+#define CINGNLEGNFM_FPJMPMFGMII_OFFSET UNITYSDK_OFFSET(0xE561850)
 
-inline static constexpr unsigned int CINGNLEGNFM_TypeDefinitionIndex = 79681;
+inline static constexpr unsigned int CINGNLEGNFM_TypeDefinitionIndex = 81262;
 
 	class CINGNLEGNFM : public ::System::Object
 	{

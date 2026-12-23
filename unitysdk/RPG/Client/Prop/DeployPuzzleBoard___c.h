@@ -5,31 +5,31 @@ class HCAOKGHPNLA;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_PROP_DEPLOYPUZZLEBOARD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE7303D0)
-#define RPG_CLIENT_PROP_DEPLOYPUZZLEBOARD___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE730410)
-#define RPG_CLIENT_PROP_DEPLOYPUZZLEBOARD___C___CHECKPUZZLEFINISH_B__31_0_OFFSET UNITYSDK_OFFSET(0xE7304A0)
-#define RPG_CLIENT_PROP_DEPLOYPUZZLEBOARD___C___SETPUZZLEANSWER_B__23_0_OFFSET UNITYSDK_OFFSET(0xE730420)
+#define RPG_CLIENT_PROP_DEPLOYPUZZLEBOARD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF0E63E0)
+#define RPG_CLIENT_PROP_DEPLOYPUZZLEBOARD___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF0E6420)
+#define RPG_CLIENT_PROP_DEPLOYPUZZLEBOARD___C___CHECKPUZZLEFINISH_B__31_0_OFFSET UNITYSDK_OFFSET(0xF0E64B0)
+#define RPG_CLIENT_PROP_DEPLOYPUZZLEBOARD___C___SETPUZZLEANSWER_B__23_0_OFFSET UNITYSDK_OFFSET(0xF0E6430)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int DeployPuzzleBoard___c_TypeDefinitionIndex = 81265;
+	inline static constexpr unsigned int DeployPuzzleBoard___c_TypeDefinitionIndex = 83170;
 
 	class DeployPuzzleBoard___c : public ::System::Object
 	{
 	public:
+		static ::System::Comparison_1<::HCAOKGHPNLA*>** StaticGet___9__23_0()
+		{
+			return (::System::Comparison_1<::HCAOKGHPNLA*>**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x4CBF0);
+		}
+
 		static ::System::Comparison_1<::HCAOKGHPNLA*>** StaticGet___9__31_0()
 		{
-			return (::System::Comparison_1<::HCAOKGHPNLA*>**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x56D50);
+			return (::System::Comparison_1<::HCAOKGHPNLA*>**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x4CBF8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x56D58);
-		}
-
-		static ::System::Comparison_1<::HCAOKGHPNLA*>** StaticGet___9__23_0()
-		{
-			return (::System::Comparison_1<::HCAOKGHPNLA*>**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x56D60);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x4CC00);
 		}
 
 		static ::System::Void _cctor()

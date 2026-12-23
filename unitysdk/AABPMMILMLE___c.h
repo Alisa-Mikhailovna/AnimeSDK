@@ -4,18 +4,18 @@
 class AABPMMILMLE;
 namespace System { class Object; }
 
-#define AABPMMILMLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFB9DD0)
-#define AABPMMILMLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFB9E10)
-#define AABPMMILMLE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1EFB9E20)
+#define AABPMMILMLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE61060)
+#define AABPMMILMLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE610A0)
+#define AABPMMILMLE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FE610B0)
 
-inline static constexpr unsigned int AABPMMILMLE___c_TypeDefinitionIndex = 35138;
+inline static constexpr unsigned int AABPMMILMLE___c_TypeDefinitionIndex = 35896;
 
 	class AABPMMILMLE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31480);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E960);
 		}
 
 		static ::System::Void _cctor()

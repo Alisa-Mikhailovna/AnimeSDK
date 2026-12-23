@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/CustomRP/GaussianBlurGradual.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_GAUSSIANBLURPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x105D10)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_GAUSSIANBLURPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10BC50)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int GaussianBlurParameter_TypeDefinitionIndex = 49613;
+	inline static constexpr unsigned int GaussianBlurParameter_TypeDefinitionIndex = 50475;
 
 	struct alignas(4) GaussianBlurParameter
 	{

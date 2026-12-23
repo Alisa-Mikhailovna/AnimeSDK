@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OpenURLWebViewType_TypeDefinitionIndex = 13402;
+	inline static constexpr unsigned int OpenURLWebViewType_TypeDefinitionIndex = 13768;
 
 	enum class OpenURLWebViewType : ::System::Int32
 	{

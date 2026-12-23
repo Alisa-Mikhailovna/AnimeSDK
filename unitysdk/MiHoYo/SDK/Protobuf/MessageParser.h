@@ -5,12 +5,12 @@ namespace MiHoYo::SDK::Protobuf { class ByteString; }
 namespace MiHoYo::SDK::Protobuf { class IMessage; }
 namespace System { template <typename T> class Func_1; }
 
-#define MIHOYO_SDK_PROTOBUF_MESSAGEPARSER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD76820)
-#define MIHOYO_SDK_PROTOBUF_MESSAGEPARSER_PARSEFROM_OFFSET UNITYSDK_OFFSET(0x1CD755D0)
+#define MIHOYO_SDK_PROTOBUF_MESSAGEPARSER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB92830)
+#define MIHOYO_SDK_PROTOBUF_MESSAGEPARSER_PARSEFROM_OFFSET UNITYSDK_OFFSET(0x1DB915E0)
 
 namespace MiHoYo::SDK::Protobuf
 {
-	inline static constexpr unsigned int MessageParser_TypeDefinitionIndex = 36658;
+	inline static constexpr unsigned int MessageParser_TypeDefinitionIndex = 37416;
 
 	class MessageParser : public ::System::Object
 	{

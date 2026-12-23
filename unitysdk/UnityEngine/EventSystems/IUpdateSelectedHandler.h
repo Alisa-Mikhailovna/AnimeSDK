@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int IUpdateSelectedHandler_TypeDefinitionIndex = 6933;
+	inline static constexpr unsigned int IUpdateSelectedHandler_TypeDefinitionIndex = 6946;
 
 	class IUpdateSelectedHandler
 	{

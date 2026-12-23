@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define EHNPADGDEKI_CTOR_OFFSET UNITYSDK_OFFSET(0x163B8210)
+#define EHNPADGDEKI_CTOR_OFFSET UNITYSDK_OFFSET(0x16EAB700)
 
-inline static constexpr unsigned int EHNPADGDEKI_TypeDefinitionIndex = 51096;
+inline static constexpr unsigned int EHNPADGDEKI_TypeDefinitionIndex = 52175;
 
 	class EHNPADGDEKI : public ::System::Attribute
 	{

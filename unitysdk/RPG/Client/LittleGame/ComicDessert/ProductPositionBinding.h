@@ -5,7 +5,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ProductPositionBinding_TypeDefinitionIndex = 80093;
+	inline static constexpr unsigned int ProductPositionBinding_TypeDefinitionIndex = 81674;
 
 	struct alignas(8) ProductPositionBinding
 	{

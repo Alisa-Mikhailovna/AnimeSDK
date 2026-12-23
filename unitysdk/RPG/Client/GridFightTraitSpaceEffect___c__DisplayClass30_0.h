@@ -5,12 +5,12 @@
 namespace RPG::Client { class GridFightTraitBonusConfig; }
 namespace RPG::Client { class GridFightTraitSpaceEffect; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAITSPACEEFFECT___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDCEFCD0)
-#define RPG_CLIENT_GRIDFIGHTTRAITSPACEEFFECT___C__DISPLAYCLASS30_0__GETCURRENTBONUSCONFIG_B__0_OFFSET UNITYSDK_OFFSET(0xDCF0C40)
+#define RPG_CLIENT_GRIDFIGHTTRAITSPACEEFFECT___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE691BD0)
+#define RPG_CLIENT_GRIDFIGHTTRAITSPACEEFFECT___C__DISPLAYCLASS30_0__GETCURRENTBONUSCONFIG_B__0_OFFSET UNITYSDK_OFFSET(0xE692B40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitSpaceEffect___c__DisplayClass30_0_TypeDefinitionIndex = 65879;
+	inline static constexpr unsigned int GridFightTraitSpaceEffect___c__DisplayClass30_0_TypeDefinitionIndex = 67067;
 
 	class GridFightTraitSpaceEffect___c__DisplayClass30_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IKHitReaction_HIOGNCEAINF_TypeDefinitionIndex = 70409;
+	inline static constexpr unsigned int IKHitReaction_HIOGNCEAINF_TypeDefinitionIndex = 71611;
 
 	struct alignas(4) IKHitReaction_HIOGNCEAINF
 	{

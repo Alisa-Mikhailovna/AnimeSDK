@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXCHECKPERMISSIONPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C94C0)
+#define MIHOYO_SDK_PC_OS_XBOXCHECKPERMISSIONPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF11400)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxCheckPermissionParam_TypeDefinitionIndex = 8699;
+	inline static constexpr unsigned int XboxCheckPermissionParam_TypeDefinitionIndex = 8778;
 
 	class XboxCheckPermissionParam : public ::System::Object
 	{

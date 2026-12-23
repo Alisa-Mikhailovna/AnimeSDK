@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PACOKBGKCBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4C8720)
+#define PACOKBGKCBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F360CC0)
 
-inline static constexpr unsigned int PACOKBGKCBA_TypeDefinitionIndex = 25470;
+inline static constexpr unsigned int PACOKBGKCBA_TypeDefinitionIndex = 26128;
 
 	class PACOKBGKCBA : public ::System::Attribute
 	{

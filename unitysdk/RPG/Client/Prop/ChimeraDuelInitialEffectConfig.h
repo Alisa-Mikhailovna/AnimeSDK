@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PROP_CHIMERADUELINITIALEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE6FD870)
+#define RPG_CLIENT_PROP_CHIMERADUELINITIALEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF0B3A60)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraDuelInitialEffectConfig_TypeDefinitionIndex = 81057;
+	inline static constexpr unsigned int ChimeraDuelInitialEffectConfig_TypeDefinitionIndex = 82962;
 
 	class ChimeraDuelInitialEffectConfig : public ::System::Object
 	{

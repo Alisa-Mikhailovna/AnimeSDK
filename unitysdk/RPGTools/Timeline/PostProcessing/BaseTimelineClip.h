@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Playables/PlayableAsset.h"
 namespace UnityEngine::Timeline { class TrackAsset; }
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_BASETIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3F61C0)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_BASETIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDCBE50)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int BaseTimelineClip_TypeDefinitionIndex = 49575;
+	inline static constexpr unsigned int BaseTimelineClip_TypeDefinitionIndex = 50437;
 
 	class BaseTimelineClip : public ::UnityEngine::Playables::PlayableAsset
 	{

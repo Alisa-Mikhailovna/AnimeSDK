@@ -2,44 +2,44 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HDG_SETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0xB59B190)
-#define HDG_SETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xB59B180)
+#define HDG_SETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0xB8D2140)
+#define HDG_SETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xB8D2130)
 
 namespace Hdg
 {
-	inline static constexpr unsigned int Settings_TypeDefinitionIndex = 47974;
+	inline static constexpr unsigned int Settings_TypeDefinitionIndex = 48820;
 
 	class Settings : public ::System::Object
 	{
 	public:
-		static ::System::Single* StaticGet_GAMEOBJECT_UPDATE_TIME()
-		{
-			return (::System::Single*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x4780);
-		}
-
 		static ::System::Single* StaticGet_COMPONENT_UPDATE_TIME()
 		{
-			return (::System::Single*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x4784);
+			return (::System::Single*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x14B20);
 		}
 
 		static ::System::Int32* StaticGet_BROADCAST_TIME()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x4788);
-		}
-
-		static ::System::Int32* StaticGet_DEFAULT_SERVER_PORT()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x478C);
+			return (::System::Int32*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x14B24);
 		}
 
 		static ::System::Int32* StaticGet_SERVER_PORT_MASK()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x4790);
+			return (::System::Int32*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x14B28);
+		}
+
+		static ::System::Int32* StaticGet_DEFAULT_SERVER_PORT()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x14B2C);
 		}
 
 		static ::System::Int32* StaticGet_DEFAULT_BROADCAST_PORT()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x4794);
+			return (::System::Int32*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x14B30);
+		}
+
+		static ::System::Single* StaticGet_GAMEOBJECT_UPDATE_TIME()
+		{
+			return (::System::Single*)UnitySDK::FromName("Hdg", "Settings")->GetStaticField(0x14B34);
 		}
 
 		::System::Void _ctor()

@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class OpenFarmRelic; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_OPENFARMRELIC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF9DA0)
-#define RPG_GAMECORE_OPENFARMRELIC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAF9DB0)
-#define RPG_GAMECORE_OPENFARMRELIC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF9D70)
+#define RPG_GAMECORE_OPENFARMRELIC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A4390)
+#define RPG_GAMECORE_OPENFARMRELIC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9A43A0)
+#define RPG_GAMECORE_OPENFARMRELIC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A4360)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OpenFarmRelic_TypeDefinitionIndex = 22498;
+	inline static constexpr unsigned int OpenFarmRelic_TypeDefinitionIndex = 23145;
 
 	class OpenFarmRelic : public ::RPG::GameCore::TaskConfig
 	{

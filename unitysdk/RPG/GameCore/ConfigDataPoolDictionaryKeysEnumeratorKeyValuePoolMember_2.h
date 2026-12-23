@@ -4,7 +4,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigDataPoolDictionaryKeysEnumeratorKeyValuePoolMember_2_TypeDefinitionIndex = 10805;
+	inline static constexpr unsigned int ConfigDataPoolDictionaryKeysEnumeratorKeyValuePoolMember_2_TypeDefinitionIndex = 11096;
 
 	template <typename T1, typename T2>
 	struct alignas(8) ConfigDataPoolDictionaryKeysEnumeratorKeyValuePoolMember_2

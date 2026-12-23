@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityDestroyWaitReason_TypeDefinitionIndex = 59036;
+	inline static constexpr unsigned int EntityDestroyWaitReason_TypeDefinitionIndex = 60168;
 
 	enum class EntityDestroyWaitReason : ::System::Int32
 	{

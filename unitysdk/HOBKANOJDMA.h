@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HOBKANOJDMA_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
-#define HOBKANOJDMA_MJLLHMGLOHL_OFFSET UNITYSDK_OFFSET(0x3055340)
+#define HOBKANOJDMA_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
+#define HOBKANOJDMA_MJLLHMGLOHL_OFFSET UNITYSDK_OFFSET(0x307F120)
 
-inline static constexpr unsigned int HOBKANOJDMA_TypeDefinitionIndex = 63462;
+inline static constexpr unsigned int HOBKANOJDMA_TypeDefinitionIndex = 64640;
 
 	struct alignas(4) HOBKANOJDMA
 	{

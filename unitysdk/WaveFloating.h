@@ -7,10 +7,10 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define WAVEFLOATING_CTOR_OFFSET UNITYSDK_OFFSET(0xF50E030)
-#define WAVEFLOATING_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xF50DFE0)
+#define WAVEFLOATING_CTOR_OFFSET UNITYSDK_OFFSET(0xFEE59C0)
+#define WAVEFLOATING_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xFEE5970)
 
-inline static constexpr unsigned int WaveFloating_TypeDefinitionIndex = 48516;
+inline static constexpr unsigned int WaveFloating_TypeDefinitionIndex = 49362;
 
 	class WaveFloating
 	{

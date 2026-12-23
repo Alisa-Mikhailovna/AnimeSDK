@@ -5,10 +5,10 @@
 class NBFAGOOJIOB;
 namespace RPG::Client { class RogueTournTitanBlessInfo; }
 
-#define CLPCAIJLEJB_CTOR_OFFSET UNITYSDK_OFFSET(0xE361550)
-#define CLPCAIJLEJB_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xE361560)
+#define CLPCAIJLEJB_CTOR_OFFSET UNITYSDK_OFFSET(0xED6A1F0)
+#define CLPCAIJLEJB_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xED6A200)
 
-inline static constexpr unsigned int CLPCAIJLEJB_TypeDefinitionIndex = 69067;
+inline static constexpr unsigned int CLPCAIJLEJB_TypeDefinitionIndex = 70268;
 
 	class CLPCAIJLEJB : public ::DBJKFNLCOJI
 	{

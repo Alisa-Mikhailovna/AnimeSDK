@@ -10,17 +10,17 @@ namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Texture2D; }
 
-#define LOCALENVIROVOLUME_AWAKE_OFFSET UNITYSDK_OFFSET(0xC09C360)
-#define LOCALENVIROVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xC09D0A0)
-#define LOCALENVIROVOLUME_GHFBBHJMMEC_OFFSET UNITYSDK_OFFSET(0xC09C470)
-#define LOCALENVIROVOLUME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xC09CD30)
-#define LOCALENVIROVOLUME_ONENABLE_OFFSET UNITYSDK_OFFSET(0xC09CCB0)
-#define LOCALENVIROVOLUME_ONLIGHTWEIGHTACTIVATE_OFFSET UNITYSDK_OFFSET(0xC09CDB0)
-#define LOCALENVIROVOLUME_ONLIGHTWEIGHTDEACTIVATE_OFFSET UNITYSDK_OFFSET(0xC09CE50)
-#define LOCALENVIROVOLUME_START_OFFSET UNITYSDK_OFFSET(0xC09C3F0)
-#define LOCALENVIROVOLUME_UPDATE_OFFSET UNITYSDK_OFFSET(0xC09CEE0)
+#define LOCALENVIROVOLUME_AWAKE_OFFSET UNITYSDK_OFFSET(0xC852F60)
+#define LOCALENVIROVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xC853C20)
+#define LOCALENVIROVOLUME_GHFBBHJMMEC_OFFSET UNITYSDK_OFFSET(0xC853040)
+#define LOCALENVIROVOLUME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xC8538B0)
+#define LOCALENVIROVOLUME_ONENABLE_OFFSET UNITYSDK_OFFSET(0xC853830)
+#define LOCALENVIROVOLUME_ONLIGHTWEIGHTACTIVATE_OFFSET UNITYSDK_OFFSET(0xC853930)
+#define LOCALENVIROVOLUME_ONLIGHTWEIGHTDEACTIVATE_OFFSET UNITYSDK_OFFSET(0xC8539D0)
+#define LOCALENVIROVOLUME_START_OFFSET UNITYSDK_OFFSET(0xC852FC0)
+#define LOCALENVIROVOLUME_UPDATE_OFFSET UNITYSDK_OFFSET(0xC853A60)
 
-inline static constexpr unsigned int LocalEnviroVolume_TypeDefinitionIndex = 48497;
+inline static constexpr unsigned int LocalEnviroVolume_TypeDefinitionIndex = 49343;
 
 	class LocalEnviroVolume : public ::UnityEngine::MonoBehaviour
 	{
@@ -54,14 +54,14 @@ inline static constexpr unsigned int LocalEnviroVolume_TypeDefinitionIndex = 484
 		::UnityEngine::Vector4 DEPBHNDLAFI; // 0xA0
 		::System::String* PresetEnviroAsset; // 0xB0
 		::System::Boolean ICDEHEBKGJJ; // 0xB8
-		static ::System::Int32* StaticGet_AHCEMNHINFE()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "LocalEnviroVolume")->GetStaticField(0x159A0);
-		}
-
 		static ::UnityEngine::Rendering::ShaderKeyword* StaticGet_POFPNDIOHGK()
 		{
-			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("", "LocalEnviroVolume")->GetStaticField(0x159A4);
+			return (::UnityEngine::Rendering::ShaderKeyword*)UnitySDK::FromName("", "LocalEnviroVolume")->GetStaticField(0x161D0);
+		}
+
+		static ::System::Int32* StaticGet_AHCEMNHINFE()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "LocalEnviroVolume")->GetStaticField(0x161D4);
 		}
 
 		::System::Void _ctor()

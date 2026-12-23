@@ -8,34 +8,34 @@ class LAEINKGACID;
 namespace RPG::Client::BlindBox::Pool { class BlindBoxPool; }
 namespace System { class String; }
 
-#define ENFFIJPJHKN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x164BB130)
-#define ENFFIJPJHKN_CCTOR_OFFSET UNITYSDK_OFFSET(0x164BBA40)
-#define ENFFIJPJHKN_CTOR_OFFSET UNITYSDK_OFFSET(0x164BB0A0)
-#define ENFFIJPJHKN_EHECHGPMPHM_OFFSET UNITYSDK_OFFSET(0x164BB8D0)
+#define ENFFIJPJHKN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16F80E00)
+#define ENFFIJPJHKN_CCTOR_OFFSET UNITYSDK_OFFSET(0x16F81710)
+#define ENFFIJPJHKN_CTOR_OFFSET UNITYSDK_OFFSET(0x16F80D70)
+#define ENFFIJPJHKN_EHECHGPMPHM_OFFSET UNITYSDK_OFFSET(0x16F815A0)
 
-inline static constexpr unsigned int ENFFIJPJHKN_TypeDefinitionIndex = 77237;
+inline static constexpr unsigned int ENFFIJPJHKN_TypeDefinitionIndex = 78481;
 
 	class ENFFIJPJHKN : public ::System::Object
 	{
 	public:
-		::LAEINKGACID* KHNOPFEHCBP; // 0x10
-		::KCFOLLEKPGG* POKJONGDBGC; // 0x18
-		::System::UInt32 NFMDGJAEEFD; // 0x20
-		::System::UInt32 KCBFECAKIFD; // 0x24
-		::System::UInt32 LOHKJHKONCO; // 0x28
+		::KCFOLLEKPGG* POKJONGDBGC; // 0x10
+		::LAEINKGACID* KHNOPFEHCBP; // 0x18
+		::System::UInt32 LOHKJHKONCO; // 0x20
+		::System::UInt32 NFMDGJAEEFD; // 0x24
+		::System::UInt32 KCBFECAKIFD; // 0x28
 		static ::RPG::Client::TextID* StaticGet_FLAIOKFKFEJ()
 		{
-			return (::RPG::Client::TextID*)UnitySDK::FromName("", "ENFFIJPJHKN")->GetStaticField(0x93C0);
+			return (::RPG::Client::TextID*)UnitySDK::FromName("", "ENFFIJPJHKN")->GetStaticField(0x37D0);
 		}
 
 		static ::RPG::Client::TextID* StaticGet_HCINJBEFNIA()
 		{
-			return (::RPG::Client::TextID*)UnitySDK::FromName("", "ENFFIJPJHKN")->GetStaticField(0x93D0);
+			return (::RPG::Client::TextID*)UnitySDK::FromName("", "ENFFIJPJHKN")->GetStaticField(0x37E0);
 		}
 
 		static ::RPG::Client::TextID* StaticGet_FDKPMNKMEBE()
 		{
-			return (::RPG::Client::TextID*)UnitySDK::FromName("", "ENFFIJPJHKN")->GetStaticField(0x93E0);
+			return (::RPG::Client::TextID*)UnitySDK::FromName("", "ENFFIJPJHKN")->GetStaticField(0x37F0);
 		}
 
 		::System::Void _ctor(::System::UInt32 a1, ::System::UInt32 a2, ::System::UInt32 a3, ::KCFOLLEKPGG* a4, ::LAEINKGACID* a5)

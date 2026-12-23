@@ -4,12 +4,12 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_STAGEDYNAMICLIGHTBOXMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEBB8440)
-#define RPG_CLIENT_STAGEDYNAMICLIGHTBOXMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xEBB83F0)
+#define RPG_CLIENT_STAGEDYNAMICLIGHTBOXMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF52E9B0)
+#define RPG_CLIENT_STAGEDYNAMICLIGHTBOXMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xF52E960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageDynamicLightBoxMonoPlugin_TypeDefinitionIndex = 72937;
+	inline static constexpr unsigned int StageDynamicLightBoxMonoPlugin_TypeDefinitionIndex = 74148;
 
 	class StageDynamicLightBoxMonoPlugin
 	{

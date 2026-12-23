@@ -6,20 +6,20 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class ModifierReattachEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LCFENDCIAPO_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA68C0)
-#define LCFENDCIAPO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBEA68D0)
-#define LCFENDCIAPO_MKGEJPKAPLO_OFFSET UNITYSDK_OFFSET(0xBEA6C90)
-#define LCFENDCIAPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEA6910)
-#define LCFENDCIAPO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBEA6D60)
-#define LCFENDCIAPO_TICK_OFFSET UNITYSDK_OFFSET(0xBEA6DB0)
+#define LCFENDCIAPO_CTOR_OFFSET UNITYSDK_OFFSET(0xC5EFBF0)
+#define LCFENDCIAPO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC5EFC00)
+#define LCFENDCIAPO_MKGEJPKAPLO_OFFSET UNITYSDK_OFFSET(0xC5EFFC0)
+#define LCFENDCIAPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5EFC40)
+#define LCFENDCIAPO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC5F0090)
+#define LCFENDCIAPO_TICK_OFFSET UNITYSDK_OFFSET(0xC5F00E0)
 
-inline static constexpr unsigned int LCFENDCIAPO_TypeDefinitionIndex = 56366;
+inline static constexpr unsigned int LCFENDCIAPO_TypeDefinitionIndex = 57495;
 
 	class LCFENDCIAPO : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::ModifierReattachEffect* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::ModifierReattachEffect* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ModifierReattachEffect* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ModifierReattachEffect*))((::PBYTE)hIl2Cpp + LCFENDCIAPO_CTOR_OFFSET))(this, a1, a2);

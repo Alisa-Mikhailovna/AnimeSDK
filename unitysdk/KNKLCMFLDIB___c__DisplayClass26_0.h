@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class KNKLCMFLDIB;
 
-#define KNKLCMFLDIB___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBDD9130)
+#define KNKLCMFLDIB___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E23C0)
 
-inline static constexpr unsigned int KNKLCMFLDIB___c__DisplayClass26_0_TypeDefinitionIndex = 81569;
+inline static constexpr unsigned int KNKLCMFLDIB___c__DisplayClass26_0_TypeDefinitionIndex = 83474;
 
 	class KNKLCMFLDIB___c__DisplayClass26_0 : public ::System::Object
 	{

@@ -5,10 +5,10 @@
 class KAKADGHNMFK;
 namespace RPG::GameCore { class ChimeraDuelEntityAttributeComparer; }
 
-#define PMHKIJACOHP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC4C410)
-#define PMHKIJACOHP_DDAIPDEDJBK_OFFSET UNITYSDK_OFFSET(0xCC4C440)
+#define PMHKIJACOHP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4772D0)
+#define PMHKIJACOHP_DDAIPDEDJBK_OFFSET UNITYSDK_OFFSET(0xD477300)
 
-inline static constexpr unsigned int PMHKIJACOHP_TypeDefinitionIndex = 80177;
+inline static constexpr unsigned int PMHKIJACOHP_TypeDefinitionIndex = 81758;
 
 	class PMHKIJACOHP : public ::MKINHDIFEBD
 	{

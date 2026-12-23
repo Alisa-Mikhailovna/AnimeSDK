@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_PS_LOGINMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D0DE6B0)
-#define MIHOYO_SDK_PS_LOGINMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0DE6F0)
-#define MIHOYO_SDK_PS_LOGINMANAGER___C__OPENUSERCENTER_B__20_0_OFFSET UNITYSDK_OFFSET(0x1D0DE700)
+#define MIHOYO_SDK_PS_LOGINMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF281C0)
+#define MIHOYO_SDK_PS_LOGINMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF28200)
+#define MIHOYO_SDK_PS_LOGINMANAGER___C__OPENUSERCENTER_B__20_0_OFFSET UNITYSDK_OFFSET(0x1DF28210)
 
 namespace MiHoYo::SDK::PS
 {
-	inline static constexpr unsigned int LoginManager___c_TypeDefinitionIndex = 8917;
+	inline static constexpr unsigned int LoginManager___c_TypeDefinitionIndex = 9024;
 
 	class LoginManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__20_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x15470);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x15478);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x94D0);
+		}
+
+		static ::System::Action** StaticGet___9__20_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x94D8);
 		}
 
 		static ::System::Void _cctor()

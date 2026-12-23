@@ -9,27 +9,27 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FFGPIHAHBAD_COAEMMEJAIM_OFFSET UNITYSDK_OFFSET(0x16659190)
-#define FFGPIHAHBAD_COGELOEIOOO_OFFSET UNITYSDK_OFFSET(0x16659060)
-#define FFGPIHAHBAD_CTOR_OFFSET UNITYSDK_OFFSET(0x16658880)
-#define FFGPIHAHBAD_DDCFCGPIDFL_OFFSET UNITYSDK_OFFSET(0x16658A70)
-#define FFGPIHAHBAD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16658E70)
-#define FFGPIHAHBAD_DKCKCGPAEHK_OFFSET UNITYSDK_OFFSET(0x16658E20)
-#define FFGPIHAHBAD_FBNIPFMJHKD_OFFSET UNITYSDK_OFFSET(0x16658AC0)
-#define FFGPIHAHBAD_GCDCKFOMLIK_OFFSET UNITYSDK_OFFSET(0x16658C40)
-#define FFGPIHAHBAD_HHHJELHJNEA_OFFSET UNITYSDK_OFFSET(0x16658F10)
-#define FFGPIHAHBAD_LDKABPKGHDG_OFFSET UNITYSDK_OFFSET(0x16659110)
+#define FFGPIHAHBAD_COAEMMEJAIM_OFFSET UNITYSDK_OFFSET(0x171831E0)
+#define FFGPIHAHBAD_COGELOEIOOO_OFFSET UNITYSDK_OFFSET(0x171830B0)
+#define FFGPIHAHBAD_CTOR_OFFSET UNITYSDK_OFFSET(0x171828D0)
+#define FFGPIHAHBAD_DDCFCGPIDFL_OFFSET UNITYSDK_OFFSET(0x17182AC0)
+#define FFGPIHAHBAD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17182EC0)
+#define FFGPIHAHBAD_DKCKCGPAEHK_OFFSET UNITYSDK_OFFSET(0x17182E70)
+#define FFGPIHAHBAD_FBNIPFMJHKD_OFFSET UNITYSDK_OFFSET(0x17182B10)
+#define FFGPIHAHBAD_GCDCKFOMLIK_OFFSET UNITYSDK_OFFSET(0x17182C90)
+#define FFGPIHAHBAD_HHHJELHJNEA_OFFSET UNITYSDK_OFFSET(0x17182F60)
+#define FFGPIHAHBAD_LDKABPKGHDG_OFFSET UNITYSDK_OFFSET(0x17183160)
 
-inline static constexpr unsigned int FFGPIHAHBAD_TypeDefinitionIndex = 81681;
+inline static constexpr unsigned int FFGPIHAHBAD_TypeDefinitionIndex = 83586;
 
 	class FFGPIHAHBAD : public ::System::Object
 	{
 	public:
-		::RPG::Client::Prop::TimeRewindParterrePuzzleBoard* COAMCKILKPH; // 0x10
-		::RPG::GameCore::GameEntity* BJIIHGMHHBE; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* MAIMBGHPIIJ; // 0x20
-		::DHAEANMEFLE* PCGKMHCKMDL; // 0x28
-		::RPG::Client::TimeRewindContainerAndSeedTarget* GFKOKFOHJBI; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* MAIMBGHPIIJ; // 0x10
+		::DHAEANMEFLE* PCGKMHCKMDL; // 0x18
+		::RPG::Client::Prop::TimeRewindParterrePuzzleBoard* COAMCKILKPH; // 0x20
+		::RPG::Client::TimeRewindContainerAndSeedTarget* GFKOKFOHJBI; // 0x28
+		::RPG::GameCore::GameEntity* BJIIHGMHHBE; // 0x30
 		::System::Void _ctor(::RPG::GameCore::EntityTimeRewindComponent* a1, ::RPG::Client::Prop::TimeRewindParterrePuzzleBoard* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::EntityTimeRewindComponent*, ::RPG::Client::Prop::TimeRewindParterrePuzzleBoard*))((::PBYTE)hIl2Cpp + FFGPIHAHBAD_CTOR_OFFSET))(this, a1, a2);

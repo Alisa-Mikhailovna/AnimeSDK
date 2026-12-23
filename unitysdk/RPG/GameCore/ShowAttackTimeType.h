@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowAttackTimeType_TypeDefinitionIndex = 25145;
+	inline static constexpr unsigned int ShowAttackTimeType_TypeDefinitionIndex = 25802;
 
 	enum class ShowAttackTimeType : ::System::Int32
 	{

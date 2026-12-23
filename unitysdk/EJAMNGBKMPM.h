@@ -13,29 +13,29 @@ namespace RPG::GameCore { class TurnBasedModifierConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EJAMNGBKMPM_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x16416D80)
-#define EJAMNGBKMPM_AGMJFFJOIAJ_OFFSET UNITYSDK_OFFSET(0x164180F0)
-#define EJAMNGBKMPM_AJHCKJPACGB_OFFSET UNITYSDK_OFFSET(0x16417FC0)
-#define EJAMNGBKMPM_CTOR_OFFSET UNITYSDK_OFFSET(0x16418150)
-#define EJAMNGBKMPM_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0x16416EE0)
-#define EJAMNGBKMPM_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x164163F0)
+#define EJAMNGBKMPM_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x16ED58D0)
+#define EJAMNGBKMPM_AGMJFFJOIAJ_OFFSET UNITYSDK_OFFSET(0x16ED6C80)
+#define EJAMNGBKMPM_AJHCKJPACGB_OFFSET UNITYSDK_OFFSET(0x16ED6B50)
+#define EJAMNGBKMPM_CTOR_OFFSET UNITYSDK_OFFSET(0x16ED6CE0)
+#define EJAMNGBKMPM_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0x16ED5A20)
+#define EJAMNGBKMPM_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x16ED4FB0)
 
-inline static constexpr unsigned int EJAMNGBKMPM_TypeDefinitionIndex = 58197;
+inline static constexpr unsigned int EJAMNGBKMPM_TypeDefinitionIndex = 59329;
 
 	class EJAMNGBKMPM : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::AvatarEnergyBarState* OKBLGLLJGPO; // 0x10
-		::System::Collections::Generic::List_1<::PCPJDDKFJHJ>* HFGCJNINKJH; // 0x18
-		::KCMGAIFFBPL* DFGDPDPNPPL; // 0x20
-		::System::String* MKGLDELKOJF; // 0x28
-		::RPG::GameCore::SaveCharacterStateMask BHLJCGNGLMI; // 0x30
+		::System::Collections::Generic::List_1<::PCPJDDKFJHJ>* HFGCJNINKJH; // 0x10
+		::System::String* MKGLDELKOJF; // 0x18
+		::RPG::GameCore::AvatarEnergyBarState* OKBLGLLJGPO; // 0x20
+		::KCMGAIFFBPL* DFGDPDPNPPL; // 0x28
+		::System::Int32 PKICDFAEPKE; // 0x30
 		::RPG::GameCore::EnumStatusTypeMask JAPDAFFPAOE; // 0x34
 		::RPG::GameCore::FixPoint DLBPEEGBIBA; // 0x38
-		::System::Int32 EDGGKIMJPOM; // 0x40
-		::System::Int32 PKICDFAEPKE; // 0x44
-		::RPG::GameCore::FixPoint EMFGEFNHOIB; // 0x48
-		::RPG::GameCore::FixPoint LCPFMGPBMMG; // 0x50
+		::RPG::GameCore::FixPoint LCPFMGPBMMG; // 0x40
+		::System::Int32 EDGGKIMJPOM; // 0x48
+		::RPG::GameCore::SaveCharacterStateMask BHLJCGNGLMI; // 0x4C
+		::RPG::GameCore::FixPoint EMFGEFNHOIB; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EJAMNGBKMPM_CTOR_OFFSET))(this);

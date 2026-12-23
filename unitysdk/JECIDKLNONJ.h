@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LockVersusBar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JECIDKLNONJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB962EA0)
-#define JECIDKLNONJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB962ED0)
+#define JECIDKLNONJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC0469E0)
+#define JECIDKLNONJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC046A10)
 
-inline static constexpr unsigned int JECIDKLNONJ_TypeDefinitionIndex = 57006;
+inline static constexpr unsigned int JECIDKLNONJ_TypeDefinitionIndex = 58135;
 
 	class JECIDKLNONJ
 	{

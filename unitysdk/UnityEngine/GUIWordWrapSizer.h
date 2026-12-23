@@ -5,13 +5,13 @@ namespace UnityEngine { class GUIContent; }
 namespace UnityEngine { class GUILayoutOption; }
 namespace UnityEngine { class GUIStyle; }
 
-#define UNITYENGINE_GUIWORDWRAPSIZER_CALCHEIGHT_OFFSET UNITYSDK_OFFSET(0x20713760)
-#define UNITYENGINE_GUIWORDWRAPSIZER_CALCWIDTH_OFFSET UNITYSDK_OFFSET(0x207136B0)
-#define UNITYENGINE_GUIWORDWRAPSIZER_CTOR_OFFSET UNITYSDK_OFFSET(0x2070DA30)
+#define UNITYENGINE_GUIWORDWRAPSIZER_CALCHEIGHT_OFFSET UNITYSDK_OFFSET(0x21609A10)
+#define UNITYENGINE_GUIWORDWRAPSIZER_CALCWIDTH_OFFSET UNITYSDK_OFFSET(0x21609960)
+#define UNITYENGINE_GUIWORDWRAPSIZER_CTOR_OFFSET UNITYSDK_OFFSET(0x21603CE0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int GUIWordWrapSizer_TypeDefinitionIndex = 5196;
+	inline static constexpr unsigned int GUIWordWrapSizer_TypeDefinitionIndex = 5208;
 
 	class GUIWordWrapSizer : public ::UnityEngine::GUILayoutEntry
 	{

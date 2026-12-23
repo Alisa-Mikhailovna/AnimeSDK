@@ -3,10 +3,10 @@
 class PHKIDNKGPOH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FJIMLAHGACA_CTOR_OFFSET UNITYSDK_OFFSET(0x1673B270)
-#define FJIMLAHGACA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1673B2A0)
+#define FJIMLAHGACA_CTOR_OFFSET UNITYSDK_OFFSET(0x17229340)
+#define FJIMLAHGACA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17229370)
 
-inline static constexpr unsigned int FJIMLAHGACA_TypeDefinitionIndex = 54132;
+inline static constexpr unsigned int FJIMLAHGACA_TypeDefinitionIndex = 55261;
 
 	class FJIMLAHGACA
 	{

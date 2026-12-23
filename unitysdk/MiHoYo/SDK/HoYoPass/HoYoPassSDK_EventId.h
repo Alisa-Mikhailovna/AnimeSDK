@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int HoYoPassSDK_EventId_TypeDefinitionIndex = 8291;
+	inline static constexpr unsigned int HoYoPassSDK_EventId_TypeDefinitionIndex = 8340;
 
 	enum class HoYoPassSDK_EventId : ::System::Int32
 	{

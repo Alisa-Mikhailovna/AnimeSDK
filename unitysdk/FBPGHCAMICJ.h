@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FBPGHCAMICJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC29B90)
+#define FBPGHCAMICJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9A3C0)
 
-inline static constexpr unsigned int FBPGHCAMICJ_TypeDefinitionIndex = 44238;
+inline static constexpr unsigned int FBPGHCAMICJ_TypeDefinitionIndex = 44896;
 
 	class FBPGHCAMICJ : public ::System::Object
 	{

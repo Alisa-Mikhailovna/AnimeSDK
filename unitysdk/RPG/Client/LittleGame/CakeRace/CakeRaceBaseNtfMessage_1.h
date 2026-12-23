@@ -4,7 +4,7 @@
 
 namespace RPG::Client::LittleGame::CakeRace
 {
-	inline static constexpr unsigned int CakeRaceBaseNtfMessage_1_TypeDefinitionIndex = 80791;
+	inline static constexpr unsigned int CakeRaceBaseNtfMessage_1_TypeDefinitionIndex = 82372;
 
 	template <typename T>
 	class CakeRaceBaseNtfMessage_1 : public ::CJCEALHIAMM

@@ -5,23 +5,23 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define LMIACDNCFJN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC0238F0)
-#define LMIACDNCFJN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC023930)
-#define LMIACDNCFJN___C__IMPORTCURGAMESESSIONDATA_B__10_0_OFFSET UNITYSDK_OFFSET(0xC023940)
+#define LMIACDNCFJN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC7902B0)
+#define LMIACDNCFJN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC7902F0)
+#define LMIACDNCFJN___C__IMPORTCURGAMESESSIONDATA_B__10_0_OFFSET UNITYSDK_OFFSET(0xC790300)
 
-inline static constexpr unsigned int LMIACDNCFJN___c_TypeDefinitionIndex = 66239;
+inline static constexpr unsigned int LMIACDNCFJN___c_TypeDefinitionIndex = 67427;
 
 	class LMIACDNCFJN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69A40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76270);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69A48);
+			return (::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76278);
 		}
 
 		static ::System::Void _cctor()

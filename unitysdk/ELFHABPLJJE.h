@@ -4,10 +4,10 @@
 namespace RPG::Client { class ActivityData; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define ELFHABPLJJE_CTOR_OFFSET UNITYSDK_OFFSET(0x16467CA0)
-#define ELFHABPLJJE_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x16467E00)
+#define ELFHABPLJJE_CTOR_OFFSET UNITYSDK_OFFSET(0x16F2B210)
+#define ELFHABPLJJE_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x16F2B370)
 
-inline static constexpr unsigned int ELFHABPLJJE_TypeDefinitionIndex = 63125;
+inline static constexpr unsigned int ELFHABPLJJE_TypeDefinitionIndex = 64303;
 
 	class ELFHABPLJJE : public ::System::Object
 	{

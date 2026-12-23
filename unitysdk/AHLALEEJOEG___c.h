@@ -5,20 +5,20 @@
 class AHLALEEJOEG;
 namespace System { class Object; }
 
-#define AHLALEEJOEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F528F70)
-#define AHLALEEJOEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F528FA0)
-#define AHLALEEJOEG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F528FB0)
-#define AHLALEEJOEG___C___CCTOR_B__23_1_OFFSET UNITYSDK_OFFSET(0x1F529000)
-#define AHLALEEJOEG___C___CCTOR_B__23_2_OFFSET UNITYSDK_OFFSET(0x1F529010)
+#define AHLALEEJOEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203F56C0)
+#define AHLALEEJOEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203F56F0)
+#define AHLALEEJOEG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203F5700)
+#define AHLALEEJOEG___C___CCTOR_B__23_1_OFFSET UNITYSDK_OFFSET(0x203F5750)
+#define AHLALEEJOEG___C___CCTOR_B__23_2_OFFSET UNITYSDK_OFFSET(0x203F5760)
 
-inline static constexpr unsigned int AHLALEEJOEG___c_TypeDefinitionIndex = 34156;
+inline static constexpr unsigned int AHLALEEJOEG___c_TypeDefinitionIndex = 34914;
 
 	class AHLALEEJOEG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D570);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2A3A0);
 		}
 
 		static ::System::Void _cctor()

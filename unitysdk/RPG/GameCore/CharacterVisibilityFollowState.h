@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterVisibilityFollowState_TypeDefinitionIndex = 58449;
+	inline static constexpr unsigned int CharacterVisibilityFollowState_TypeDefinitionIndex = 59580;
 
 	enum class CharacterVisibilityFollowState : ::System::Int32
 	{

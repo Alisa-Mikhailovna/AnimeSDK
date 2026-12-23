@@ -4,10 +4,10 @@
 class BPJGFDAOCKG;
 namespace System { class String; }
 
-#define APNOMCNDKBJ_BHAFIIMIFNK_OFFSET UNITYSDK_OFFSET(0x16A202E0)
-#define APNOMCNDKBJ_FBGEOJGDFPL_OFFSET UNITYSDK_OFFSET(0x16A203C0)
+#define APNOMCNDKBJ_BHAFIIMIFNK_OFFSET UNITYSDK_OFFSET(0x176A5D90)
+#define APNOMCNDKBJ_FBGEOJGDFPL_OFFSET UNITYSDK_OFFSET(0x176A5E70)
 
-inline static constexpr unsigned int APNOMCNDKBJ_TypeDefinitionIndex = 84968;
+inline static constexpr unsigned int APNOMCNDKBJ_TypeDefinitionIndex = 87640;
 
 	class APNOMCNDKBJ : public ::System::Object
 	{

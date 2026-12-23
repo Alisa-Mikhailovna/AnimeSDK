@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class ECNEEKNHIOE;
 
-#define HDMMDHABKGN_CTOR_OFFSET UNITYSDK_OFFSET(0x16B827E0)
+#define HDMMDHABKGN_CTOR_OFFSET UNITYSDK_OFFSET(0x176EF780)
 
-inline static constexpr unsigned int HDMMDHABKGN_TypeDefinitionIndex = 83348;
+inline static constexpr unsigned int HDMMDHABKGN_TypeDefinitionIndex = 85275;
 
 	class HDMMDHABKGN : public ::System::Object
 	{

@@ -6,9 +6,9 @@ class GELIALJDFBL;
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define FNALLJBLNEI_EGNOMFBOLKG_OFFSET UNITYSDK_OFFSET(0x304DE00)
+#define FNALLJBLNEI_EGNOMFBOLKG_OFFSET UNITYSDK_OFFSET(0x3076040)
 
-inline static constexpr unsigned int FNALLJBLNEI_TypeDefinitionIndex = 56841;
+inline static constexpr unsigned int FNALLJBLNEI_TypeDefinitionIndex = 57970;
 
 	struct alignas(8) FNALLJBLNEI
 	{

@@ -8,37 +8,37 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_RECHARGEGIFTDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE8BF5A0)
-#define RPG_CLIENT_RECHARGEGIFTDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE8BF5D0)
-#define RPG_CLIENT_RECHARGEGIFTDATA___C__GET_STATUS_B__25_0_OFFSET UNITYSDK_OFFSET(0xE8BF5E0)
-#define RPG_CLIENT_RECHARGEGIFTDATA___C__GET_STATUS_B__25_1_OFFSET UNITYSDK_OFFSET(0xE8BF600)
-#define RPG_CLIENT_RECHARGEGIFTDATA___C___CTOR_B__56_0_OFFSET UNITYSDK_OFFSET(0xE8BF620)
+#define RPG_CLIENT_RECHARGEGIFTDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF275AE0)
+#define RPG_CLIENT_RECHARGEGIFTDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF275B10)
+#define RPG_CLIENT_RECHARGEGIFTDATA___C__GET_STATUS_B__25_0_OFFSET UNITYSDK_OFFSET(0xF275B20)
+#define RPG_CLIENT_RECHARGEGIFTDATA___C__GET_STATUS_B__25_1_OFFSET UNITYSDK_OFFSET(0xF275B40)
+#define RPG_CLIENT_RECHARGEGIFTDATA___C___CTOR_B__56_0_OFFSET UNITYSDK_OFFSET(0xF275B60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RechargeGiftData___c_TypeDefinitionIndex = 68729;
+	inline static constexpr unsigned int RechargeGiftData___c_TypeDefinitionIndex = 69930;
 
 	class RechargeGiftData___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::RechargeGiftRewardData*>, ::System::Boolean>** StaticGet___9__25_1()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::RechargeGiftRewardData*>, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69010);
-		}
-
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::RechargeGiftRewardData*>, ::System::Boolean>** StaticGet___9__25_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::RechargeGiftRewardData*>, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69018);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::RechargeGiftRewardData*>, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68070);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69020);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68078);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::RechargeGiftRewardData*>, ::System::Boolean>** StaticGet___9__25_1()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::RechargeGiftRewardData*>, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68080);
 		}
 
 		static ::System::Func_2<::RPG::Client::RechargeGiftRewardData*, ::System::Collections::Generic::IEnumerable_1<::RPG::GameCore::ItemConfig*>*>** StaticGet___9__56_0()
 		{
-			return (::System::Func_2<::RPG::Client::RechargeGiftRewardData*, ::System::Collections::Generic::IEnumerable_1<::RPG::GameCore::ItemConfig*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69028);
+			return (::System::Func_2<::RPG::Client::RechargeGiftRewardData*, ::System::Collections::Generic::IEnumerable_1<::RPG::GameCore::ItemConfig*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68088);
 		}
 
 		static ::System::Void _cctor()

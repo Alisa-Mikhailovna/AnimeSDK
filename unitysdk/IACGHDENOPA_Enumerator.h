@@ -3,7 +3,7 @@
 #include "unitysdk/System/Collections/Generic/KeyValuePair_2.h"
 class IACGHDENOPA;
 
-inline static constexpr unsigned int IACGHDENOPA_Enumerator_TypeDefinitionIndex = 6335;
+inline static constexpr unsigned int IACGHDENOPA_Enumerator_TypeDefinitionIndex = 6348;
 
 	struct alignas(8) IACGHDENOPA_Enumerator
 	{

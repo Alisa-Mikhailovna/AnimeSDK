@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StimulusItemConfig; }
 
-#define RPG_GAMECORE_STIMULUSITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED35C70)
-#define RPG_GAMECORE_STIMULUSITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED35BC0)
+#define RPG_GAMECORE_STIMULUSITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC7E7A0)
+#define RPG_GAMECORE_STIMULUSITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC7E6F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StimulusItemConfig_TypeDefinitionIndex = 15795;
+	inline static constexpr unsigned int StimulusItemConfig_TypeDefinitionIndex = 16165;
 
 	class StimulusItemConfig : public ::RPG::GameCore::JsonConfig
 	{

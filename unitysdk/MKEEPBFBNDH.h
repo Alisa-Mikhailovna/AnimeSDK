@@ -5,18 +5,18 @@ namespace RPG::Client { class UIController; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System { class String; }
 
-#define MKEEPBFBNDH_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC24A610)
-#define MKEEPBFBNDH_CTOR_OFFSET UNITYSDK_OFFSET(0xC24A600)
-#define MKEEPBFBNDH_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xC24A620)
-#define MKEEPBFBNDH_OMMPJHHHIHA_OFFSET UNITYSDK_OFFSET(0xC24A940)
+#define MKEEPBFBNDH_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC9DB7D0)
+#define MKEEPBFBNDH_CTOR_OFFSET UNITYSDK_OFFSET(0xC9DB7C0)
+#define MKEEPBFBNDH_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xC9DB7E0)
+#define MKEEPBFBNDH_OMMPJHHHIHA_OFFSET UNITYSDK_OFFSET(0xC9DBB00)
 
-inline static constexpr unsigned int MKEEPBFBNDH_TypeDefinitionIndex = 75232;
+inline static constexpr unsigned int MKEEPBFBNDH_TypeDefinitionIndex = 76464;
 
 	class MKEEPBFBNDH : public ::System::Object
 	{
 	public:
-		::RPG::Client::UIController* HKJLKMCDMGB; // 0x10
-		::RPG::Client::UIController* IBLBKLNHKLL; // 0x18
+		::RPG::Client::UIController* IBLBKLNHKLL; // 0x10
+		::RPG::Client::UIController* HKJLKMCDMGB; // 0x18
 		::System::Void _ctor(::RPG::Client::UIController* a1, ::RPG::Client::UIController* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::UIController*, ::RPG::Client::UIController*))((::PBYTE)hIl2Cpp + MKEEPBFBNDH_CTOR_OFFSET))(this, a1, a2);

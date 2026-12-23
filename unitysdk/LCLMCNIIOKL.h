@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LCLMCNIIOKL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1FF35BB0)
+#define LCLMCNIIOKL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x20E23680)
 
-inline static constexpr unsigned int LCLMCNIIOKL_TypeDefinitionIndex = 45152;
+inline static constexpr unsigned int LCLMCNIIOKL_TypeDefinitionIndex = 45880;
 
 	class LCLMCNIIOKL : public ::System::Object
 	{

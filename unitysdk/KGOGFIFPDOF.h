@@ -3,10 +3,10 @@
 class OHPBLENCFAK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KGOGFIFPDOF_CTOR_OFFSET UNITYSDK_OFFSET(0xBC8C890)
-#define KGOGFIFPDOF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC8C8C0)
+#define KGOGFIFPDOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC37D7A0)
+#define KGOGFIFPDOF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC37D7D0)
 
-inline static constexpr unsigned int KGOGFIFPDOF_TypeDefinitionIndex = 56887;
+inline static constexpr unsigned int KGOGFIFPDOF_TypeDefinitionIndex = 58016;
 
 	class KGOGFIFPDOF
 	{

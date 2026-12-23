@@ -4,10 +4,10 @@
 class FNJPHLBBNBC;
 namespace RPG::Client { class ConditionChecker; }
 
-#define MCCGEALKBBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC0DB3C0)
-#define MCCGEALKBBD_LNGKNPJIOML_OFFSET UNITYSDK_OFFSET(0xC0DB3D0)
+#define MCCGEALKBBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC89E750)
+#define MCCGEALKBBD_LNGKNPJIOML_OFFSET UNITYSDK_OFFSET(0xC89E760)
 
-inline static constexpr unsigned int MCCGEALKBBD_TypeDefinitionIndex = 61190;
+inline static constexpr unsigned int MCCGEALKBBD_TypeDefinitionIndex = 62327;
 
 	class MCCGEALKBBD : public ::System::Object
 	{

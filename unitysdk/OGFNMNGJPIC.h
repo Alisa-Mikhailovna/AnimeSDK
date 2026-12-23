@@ -4,28 +4,29 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define OGFNMNGJPIC_CTOR_OFFSET UNITYSDK_OFFSET(0xC7112E0)
-#define OGFNMNGJPIC_FKBJLLOAHGC_OFFSET UNITYSDK_OFFSET(0xC7111C0)
-#define OGFNMNGJPIC_GET_DAMAGEFP_OFFSET UNITYSDK_OFFSET(0xC7111A0)
-#define OGFNMNGJPIC_GET_TOTALDAMAGE_OFFSET UNITYSDK_OFFSET(0xC711180)
-#define OGFNMNGJPIC_JEPJNAFFDKF_OFFSET UNITYSDK_OFFSET(0xC711260)
-#define OGFNMNGJPIC_SET_DAMAGEFP_OFFSET UNITYSDK_OFFSET(0xC7111B0)
-#define OGFNMNGJPIC_SET_TOTALDAMAGE_OFFSET UNITYSDK_OFFSET(0xC711190)
+#define OGFNMNGJPIC_CTOR_OFFSET UNITYSDK_OFFSET(0xCF371C0)
+#define OGFNMNGJPIC_FKBJLLOAHGC_OFFSET UNITYSDK_OFFSET(0xCF370A0)
+#define OGFNMNGJPIC_GET_DAMAGEFP_OFFSET UNITYSDK_OFFSET(0xCF37080)
+#define OGFNMNGJPIC_GET_TOTALDAMAGE_OFFSET UNITYSDK_OFFSET(0xCF37060)
+#define OGFNMNGJPIC_JEPJNAFFDKF_OFFSET UNITYSDK_OFFSET(0xCF37140)
+#define OGFNMNGJPIC_SET_DAMAGEFP_OFFSET UNITYSDK_OFFSET(0xCF37090)
+#define OGFNMNGJPIC_SET_TOTALDAMAGE_OFFSET UNITYSDK_OFFSET(0xCF37070)
 
-inline static constexpr unsigned int OGFNMNGJPIC_TypeDefinitionIndex = 58838;
+inline static constexpr unsigned int OGFNMNGJPIC_TypeDefinitionIndex = 59969;
 
 	class OGFNMNGJPIC : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::GameEntity* GCBMADOEPOA; // 0x10
-		::System::Double _TotalDamage_k__BackingField; // 0x18
-		::RPG::GameCore::FixPoint _DamageFP_k__BackingField; // 0x20
+		::RPG::GameCore::FixPoint _DamageFP_k__BackingField; // 0x18
+		::System::Double FMABLBJLKBJ; // 0x20
 		::System::UInt32 BCMEPPEAKFD; // 0x28
-		::System::UInt32 OKMHKBOJBOB; // 0x2C
-		::System::Double FMABLBJLKBJ; // 0x30
-		::System::UInt32 BNCKFPAGOMF; // 0x38
-		::System::UInt32 ACCJKGEKHKP; // 0x3C
-		::System::UInt32 GAJICDKPHPA; // 0x40
+		::System::UInt32 GAJICDKPHPA; // 0x2C
+		::System::UInt32 BNCKFPAGOMF; // 0x30
+		::System::UInt32 OKMHKBOJBOB; // 0x34
+		::System::UInt32 ACCJKGEKHKP; // 0x38
+		::System::Byte _padding0[0x4];
+		::System::Double _TotalDamage_k__BackingField; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OGFNMNGJPIC_CTOR_OFFSET))(this);

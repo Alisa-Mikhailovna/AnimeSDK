@@ -5,7 +5,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionModule_FinishPerformance_TypeDefinitionIndex = 68073;
+	inline static constexpr unsigned int MissionModule_FinishPerformance_TypeDefinitionIndex = 69265;
 
 	struct alignas(4) MissionModule_FinishPerformance
 	{

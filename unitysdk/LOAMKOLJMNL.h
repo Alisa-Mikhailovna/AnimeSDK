@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LOAMKOLJMNL_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1E31E650)
+#define LOAMKOLJMNL_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1F1AFBD0)
 
-inline static constexpr unsigned int LOAMKOLJMNL_TypeDefinitionIndex = 10751;
+inline static constexpr unsigned int LOAMKOLJMNL_TypeDefinitionIndex = 11042;
 
 	class LOAMKOLJMNL : public ::System::Object
 	{

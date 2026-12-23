@@ -5,20 +5,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AchievementLevelRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACHIEVEMENTLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5503D0)
-#define RPG_GAMECORE_ACHIEVEMENTLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E54FD60)
+#define RPG_GAMECORE_ACHIEVEMENTLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3EAD80)
+#define RPG_GAMECORE_ACHIEVEMENTLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3EA710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AchievementLevelRow_TypeDefinitionIndex = 10909;
+	inline static constexpr unsigned int AchievementLevelRow_TypeDefinitionIndex = 11199;
 
 	class AchievementLevelRow : public ::System::Object
 	{
 	public:
 		::System::String* LevelIconPath; // 0x10
-		::System::UInt32 Count; // 0x18
-		::System::UInt32 Reward; // 0x1C
-		::System::UInt32 Level; // 0x20
+		::System::UInt32 Reward; // 0x18
+		::System::UInt32 Level; // 0x1C
+		::System::UInt32 Count; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACHIEVEMENTLEVELROW_CTOR_OFFSET))(this);

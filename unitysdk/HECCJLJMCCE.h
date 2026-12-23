@@ -6,22 +6,22 @@
 class FCOEMCEDLNL;
 class HECCJLJMCCE;
 
-#define HECCJLJMCCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E076420)
-#define HECCJLJMCCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0760C0)
+#define HECCJLJMCCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEFA170)
+#define HECCJLJMCCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEF9E10)
 
-inline static constexpr unsigned int HECCJLJMCCE_TypeDefinitionIndex = 11554;
+inline static constexpr unsigned int HECCJLJMCCE_TypeDefinitionIndex = 11917;
 
 	class HECCJLJMCCE : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* BIFDDEDBGAL; // 0x10
 		::Il2CppArray<::System::UInt32>* NFIKBPNJGDG; // 0x18
-		::RPG::Client::TextID HHDKOKBHBCA; // 0x20
-		::System::UInt32 LJPJOPFFGGF; // 0x30
-		::System::UInt32 MGNIIAODKMF; // 0x34
-		::RPG::GameCore::FateMasterTalkSituation KLAGNGDGAIC; // 0x38
+		::RPG::Client::TextID OKHNDIGJMIG; // 0x20
+		::RPG::GameCore::FateMasterTalkSituation KLAGNGDGAIC; // 0x30
+		::System::UInt32 LJPJOPFFGGF; // 0x34
+		::System::UInt32 MGNIIAODKMF; // 0x38
 		::System::UInt32 NNDOABPFDMI; // 0x3C
-		::RPG::Client::TextID OKHNDIGJMIG; // 0x40
+		::RPG::Client::TextID HHDKOKBHBCA; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HECCJLJMCCE_CTOR_OFFSET))(this);

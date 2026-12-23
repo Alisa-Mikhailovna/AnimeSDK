@@ -4,21 +4,22 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF6080)
-#define RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_GET_DESCRIPTION_OFFSET UNITYSDK_OFFSET(0xCFF60B0)
-#define RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_GET_DISPLAYITEMID_OFFSET UNITYSDK_OFFSET(0xCFF60A0)
-#define RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_GET_SETNAME_OFFSET UNITYSDK_OFFSET(0xCFF6090)
+#define RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E69D0)
+#define RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_GET_DESCRIPTION_OFFSET UNITYSDK_OFFSET(0xD8E6A00)
+#define RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_GET_DISPLAYITEMID_OFFSET UNITYSDK_OFFSET(0xD8E69F0)
+#define RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_GET_SETNAME_OFFSET UNITYSDK_OFFSET(0xD8E69E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AsatPramadDiceItemSetDetail_TypeDefinitionIndex = 68795;
+	inline static constexpr unsigned int AsatPramadDiceItemSetDetail_TypeDefinitionIndex = 69996;
 
 	class AsatPramadDiceItemSetDetail : public ::System::Object
 	{
 	public:
 		::System::String* _Description_k__BackingField; // 0x10
-		::RPG::Client::TextID _SetName_k__BackingField; // 0x18
-		::System::UInt32 _DisplayItemID_k__BackingField; // 0x28
+		::System::UInt32 _DisplayItemID_k__BackingField; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID _SetName_k__BackingField; // 0x20
 		::System::Void _ctor(::RPG::Client::TextID a1, ::System::UInt32 a2, ::System::String* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::TextID, ::System::UInt32, ::System::String*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ASATPRAMADDICEITEMSETDETAIL_CTOR_OFFSET))(this, a1, a2, a3);

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetLayerWeight; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETLAYERWEIGHT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC9880)
-#define RPG_GAMECORE_SETLAYERWEIGHT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC98F0)
-#define RPG_GAMECORE_SETLAYERWEIGHT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC97F0)
+#define RPG_GAMECORE_SETLAYERWEIGHT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB70ED0)
+#define RPG_GAMECORE_SETLAYERWEIGHT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB70F40)
+#define RPG_GAMECORE_SETLAYERWEIGHT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB70E40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetLayerWeight_TypeDefinitionIndex = 23518;
+	inline static constexpr unsigned int SetLayerWeight_TypeDefinitionIndex = 24166;
 
 	class SetLayerWeight : public ::RPG::GameCore::TaskConfig
 	{

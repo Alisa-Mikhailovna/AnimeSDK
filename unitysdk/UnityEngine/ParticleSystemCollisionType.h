@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemCollisionType_TypeDefinitionIndex = 5269;
+	inline static constexpr unsigned int ParticleSystemCollisionType_TypeDefinitionIndex = 5281;
 
 	enum class ParticleSystemCollisionType : ::System::Int32
 	{

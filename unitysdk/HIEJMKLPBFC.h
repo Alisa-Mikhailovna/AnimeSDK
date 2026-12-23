@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/RoadRash/AICarRuntimeState.h"
 #include "unitysdk/System/Object.h"
 
-#define HIEJMKLPBFC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC90C20)
+#define HIEJMKLPBFC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB01C00)
 
-inline static constexpr unsigned int HIEJMKLPBFC_TypeDefinitionIndex = 43878;
+inline static constexpr unsigned int HIEJMKLPBFC_TypeDefinitionIndex = 44536;
 
 	class HIEJMKLPBFC : public ::System::Object
 	{

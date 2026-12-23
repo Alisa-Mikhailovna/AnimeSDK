@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define STAGEBUDGETTOOL_ROOM_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A0370)
-#define STAGEBUDGETTOOL_ROOM_EBJDDPFCJIH_OFFSET UNITYSDK_OFFSET(0xF4A0210)
+#define STAGEBUDGETTOOL_ROOM_CTOR_OFFSET UNITYSDK_OFFSET(0xFE764E0)
+#define STAGEBUDGETTOOL_ROOM_EBJDDPFCJIH_OFFSET UNITYSDK_OFFSET(0xFE76380)
 
 namespace StageBudgetTool
 {
-	inline static constexpr unsigned int Room_TypeDefinitionIndex = 48752;
+	inline static constexpr unsigned int Room_TypeDefinitionIndex = 49601;
 
 	class Room : public ::System::Object
 	{

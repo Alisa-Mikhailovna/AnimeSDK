@@ -4,10 +4,10 @@
 class GJEMBJDCAPG;
 class JEFCCHAPOLA;
 
-#define GJEMBJDCAPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1699FFF0)
-#define GJEMBJDCAPG_EQUALS_OFFSET UNITYSDK_OFFSET(0x1699FF30)
+#define GJEMBJDCAPG_CTOR_OFFSET UNITYSDK_OFFSET(0x174F9B50)
+#define GJEMBJDCAPG_EQUALS_OFFSET UNITYSDK_OFFSET(0x174F9A90)
 
-inline static constexpr unsigned int GJEMBJDCAPG_TypeDefinitionIndex = 55439;
+inline static constexpr unsigned int GJEMBJDCAPG_TypeDefinitionIndex = 56568;
 
 	class GJEMBJDCAPG : public ::System::Object
 	{

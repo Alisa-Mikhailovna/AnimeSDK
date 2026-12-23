@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/PreReleaseScheduleState.h"
 #include "unitysdk/System/Object.h"
 
-#define JMADFKOEEJM_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xBA83A70)
+#define JMADFKOEEJM_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xC173B50)
 
-inline static constexpr unsigned int JMADFKOEEJM_TypeDefinitionIndex = 68644;
+inline static constexpr unsigned int JMADFKOEEJM_TypeDefinitionIndex = 69845;
 
 	class JMADFKOEEJM : public ::System::Object
 	{

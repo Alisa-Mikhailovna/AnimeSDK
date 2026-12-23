@@ -4,20 +4,20 @@
 namespace Google::Protobuf::Reflection { class EnumValueOptions; }
 namespace System { class Object; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEOPTIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1C9FDCD0)
-#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEOPTIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1C9FDD10)
-#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEOPTIONS___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1C9FDD20)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEOPTIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8198C0)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEOPTIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D819900)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEOPTIONS___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1D819910)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int EnumValueOptions___c_TypeDefinitionIndex = 5509;
+	inline static constexpr unsigned int EnumValueOptions___c_TypeDefinitionIndex = 5521;
 
 	class EnumValueOptions___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Google.Protobuf.Reflection", "<>c")->GetStaticField(0x1C8F0);
+			return (::System::Object**)UnitySDK::FromName("Google.Protobuf.Reflection", "<>c")->GetStaticField(0x14A60);
 		}
 
 		static ::System::Void _cctor()

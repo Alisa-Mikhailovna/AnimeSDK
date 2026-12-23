@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterVisibilityFollow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOPLKONEICN_CTOR_OFFSET UNITYSDK_OFFSET(0xC899270)
-#define OOPLKONEICN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8992A0)
+#define OOPLKONEICN_CTOR_OFFSET UNITYSDK_OFFSET(0xD0A1820)
+#define OOPLKONEICN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0A1850)
 
-inline static constexpr unsigned int OOPLKONEICN_TypeDefinitionIndex = 56556;
+inline static constexpr unsigned int OOPLKONEICN_TypeDefinitionIndex = 57685;
 
 	class OOPLKONEICN
 	{

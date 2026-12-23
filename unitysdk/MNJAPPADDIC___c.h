@@ -4,18 +4,18 @@
 class MNJAPPADDIC;
 namespace System { class Object; }
 
-#define MNJAPPADDIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDD3AE0)
-#define MNJAPPADDIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDD3B20)
-#define MNJAPPADDIC___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x1FDD3B30)
+#define MNJAPPADDIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CB8550)
+#define MNJAPPADDIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CB8590)
+#define MNJAPPADDIC___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x20CB85A0)
 
-inline static constexpr unsigned int MNJAPPADDIC___c_TypeDefinitionIndex = 29725;
+inline static constexpr unsigned int MNJAPPADDIC___c_TypeDefinitionIndex = 30485;
 
 	class MNJAPPADDIC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61D80);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3ECC0);
 		}
 
 		static ::System::Void _cctor()

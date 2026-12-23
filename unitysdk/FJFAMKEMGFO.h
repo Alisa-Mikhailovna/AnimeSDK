@@ -5,9 +5,9 @@ class AGCPAMNLCGN;
 class BLLEONBDOMJ;
 class ENFDMFGIJDC;
 
-#define FJFAMKEMGFO_NKCKKFAHKNN_OFFSET UNITYSDK_OFFSET(0x166E5AA0)
+#define FJFAMKEMGFO_NKCKKFAHKNN_OFFSET UNITYSDK_OFFSET(0x17217820)
 
-inline static constexpr unsigned int FJFAMKEMGFO_TypeDefinitionIndex = 80722;
+inline static constexpr unsigned int FJFAMKEMGFO_TypeDefinitionIndex = 82303;
 
 	class FJFAMKEMGFO : public ::System::Object
 	{

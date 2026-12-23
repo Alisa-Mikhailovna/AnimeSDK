@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class KELDADFDNPO;
 
-#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCEBADGENOTICECONTROL___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD2A86A0)
-#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCEBADGENOTICECONTROL___C__DISPLAYCLASS15_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xD2A86C0)
+#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCEBADGENOTICECONTROL___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBDFEC0)
+#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCEBADGENOTICECONTROL___C__DISPLAYCLASS15_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xDBDFEE0)
 
 namespace RPG::Client::Challenge::Tierce
 {
-	inline static constexpr unsigned int ChallengeTierceBadgeNoticeControl___c__DisplayClass15_0_TypeDefinitionIndex = 84300;
+	inline static constexpr unsigned int ChallengeTierceBadgeNoticeControl___c__DisplayClass15_0_TypeDefinitionIndex = 86972;
 
 	class ChallengeTierceBadgeNoticeControl___c__DisplayClass15_0 : public ::System::Object
 	{

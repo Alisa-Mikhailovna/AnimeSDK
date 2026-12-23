@@ -3,7 +3,7 @@
 #include "unitysdk/DIFEEJPHMJC.h"
 #include "unitysdk/RPG/GameCore/TargetAliasTokenType.h"
 
-inline static constexpr unsigned int CFLDNBDNJFP_TypeDefinitionIndex = 60352;
+inline static constexpr unsigned int CFLDNBDNJFP_TypeDefinitionIndex = 61488;
 
 	struct alignas(4) CFLDNBDNJFP
 	{

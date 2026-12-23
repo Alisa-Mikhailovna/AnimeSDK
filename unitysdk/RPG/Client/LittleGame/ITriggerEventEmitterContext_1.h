@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ITriggerEventEmitterContext_1_TypeDefinitionIndex = 43725;
+	inline static constexpr unsigned int ITriggerEventEmitterContext_1_TypeDefinitionIndex = 44379;
 
 	template <typename T>
 	class ITriggerEventEmitterContext_1

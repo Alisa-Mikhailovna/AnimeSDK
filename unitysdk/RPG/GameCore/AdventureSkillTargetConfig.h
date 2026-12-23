@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdventureSkillTargetConfig; }
 
-#define RPG_GAMECORE_ADVENTURESKILLTARGETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5DC930)
-#define RPG_GAMECORE_ADVENTURESKILLTARGETCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5DC7D0)
+#define RPG_GAMECORE_ADVENTURESKILLTARGETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4886E0)
+#define RPG_GAMECORE_ADVENTURESKILLTARGETCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F488580)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureSkillTargetConfig_TypeDefinitionIndex = 17674;
+	inline static constexpr unsigned int AdventureSkillTargetConfig_TypeDefinitionIndex = 18294;
 
 	class AdventureSkillTargetConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_MESHSHOWHIDEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF3E98F0)
-#define RPGTOOLS_TIMELINE_MESHSHOWHIDEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xF3E9640)
+#define RPGTOOLS_TIMELINE_MESHSHOWHIDEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFDBF3C0)
+#define RPGTOOLS_TIMELINE_MESHSHOWHIDEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xFDBF110)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int MeshShowHideBehaviour_TypeDefinitionIndex = 49223;
+	inline static constexpr unsigned int MeshShowHideBehaviour_TypeDefinitionIndex = 50083;
 
 	class MeshShowHideBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

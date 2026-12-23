@@ -11,32 +11,32 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PPMNNDCCGIP_CCTOR_OFFSET UNITYSDK_OFFSET(0xCCCB090)
-#define PPMNNDCCGIP_CTOR_OFFSET UNITYSDK_OFFSET(0xCCCA5E0)
-#define PPMNNDCCGIP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCCCA700)
-#define PPMNNDCCGIP_DOONENTER_OFFSET UNITYSDK_OFFSET(0xCCCA8E0)
-#define PPMNNDCCGIP_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xCCCAAF0)
-#define PPMNNDCCGIP_FLELNHONPHB_OFFSET UNITYSDK_OFFSET(0xCCCAC40)
-#define PPMNNDCCGIP_KDAMHPHLBKK_OFFSET UNITYSDK_OFFSET(0xCCCA950)
-#define PPMNNDCCGIP_MGOMLAEAIAC_OFFSET UNITYSDK_OFFSET(0xCCCA7E0)
-#define PPMNNDCCGIP_ONTRIGGEREDLOGICFINISH_OFFSET UNITYSDK_OFFSET(0xCCCAB50)
-#define PPMNNDCCGIP__TICKCD_OFFSET UNITYSDK_OFFSET(0xCCCAB90)
+#define PPMNNDCCGIP_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4F9B10)
+#define PPMNNDCCGIP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4F9080)
+#define PPMNNDCCGIP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD4F91A0)
+#define PPMNNDCCGIP_DOONENTER_OFFSET UNITYSDK_OFFSET(0xD4F9370)
+#define PPMNNDCCGIP_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xD4F9580)
+#define PPMNNDCCGIP_FLELNHONPHB_OFFSET UNITYSDK_OFFSET(0xD4F96D0)
+#define PPMNNDCCGIP_KDAMHPHLBKK_OFFSET UNITYSDK_OFFSET(0xD4F93E0)
+#define PPMNNDCCGIP_MGOMLAEAIAC_OFFSET UNITYSDK_OFFSET(0xD4F9270)
+#define PPMNNDCCGIP_ONTRIGGEREDLOGICFINISH_OFFSET UNITYSDK_OFFSET(0xD4F95E0)
+#define PPMNNDCCGIP__TICKCD_OFFSET UNITYSDK_OFFSET(0xD4F9620)
 
-inline static constexpr unsigned int PPMNNDCCGIP_TypeDefinitionIndex = 58753;
+inline static constexpr unsigned int PPMNNDCCGIP_TypeDefinitionIndex = 59884;
 
 	class PPMNNDCCGIP : public ::RPG::GameCore::PropInteractionTrigger
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* IJLODCCJMFH; // 0xD0
-		::RPG::GameCore::PropInteractionTrigger_ButtonParam* PJDOOHMAJEJ; // 0xD8
+		::RPG::GameCore::PropInteractionTrigger_ButtonParam* PNCCMJKGPAK; // 0xD0
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* IJLODCCJMFH; // 0xD8
 		::Il2CppArray<::RPG::GameCore::TaskConfig*>* KIIOOGNDFPM; // 0xE0
-		::RPG::GameCore::PropInteractionTrigger_ButtonParam* PNCCMJKGPAK; // 0xE8
-		::System::Single KLADNOMNBJJ; // 0xF0
-		::System::Single MIFCMKJDOOM; // 0xF4
-		::System::UInt32 JJBOPOPCOCH; // 0xF8
+		::RPG::GameCore::PropInteractionTrigger_ButtonParam* PJDOOHMAJEJ; // 0xE8
+		::System::Single MIFCMKJDOOM; // 0xF0
+		::System::UInt32 JJBOPOPCOCH; // 0xF4
+		::System::Single KLADNOMNBJJ; // 0xF8
 		static ::System::String** StaticGet_JKMABBEGEAH()
 		{
-			return (::System::String**)UnitySDK::FromName("", "PPMNNDCCGIP")->GetStaticField(0xD6E0);
+			return (::System::String**)UnitySDK::FromName("", "PPMNNDCCGIP")->GetStaticField(0x1A7F0);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::PropComponent* a1, ::RPG::GameCore::TaskContext* a2, ::IINMGKKBIME* a3, ::IINMGKKBIME* a4, ::Il2CppArray<::RPG::GameCore::TaskConfig*>* a5, ::Il2CppArray<::RPG::GameCore::TaskConfig*>* a6, ::System::Single a7)

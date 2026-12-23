@@ -3,46 +3,45 @@
 #include "unitysdk/BCIFDHMKADE_CameraState.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-class BCIFDHMKADE_OPCKNPGJDLN;
+class BCIFDHMKADE_MOLGFOGEGHP;
 namespace RPG::GameCore { class AnchorInfo; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BCIFDHMKADE_CTOR_OFFSET UNITYSDK_OFFSET(0x170A0A30)
-#define BCIFDHMKADE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x170A0C50)
-#define BCIFDHMKADE_EAILPILLKJH_OFFSET UNITYSDK_OFFSET(0x170A0A40)
-#define BCIFDHMKADE_GMBOBBFIBJO_OFFSET UNITYSDK_OFFSET(0x170A1920)
-#define BCIFDHMKADE_HFKFNFKIEON_OFFSET UNITYSDK_OFFSET(0x170A18A0)
-#define BCIFDHMKADE_HPNKDJDJMLN_OFFSET UNITYSDK_OFFSET(0x170A1810)
-#define BCIFDHMKADE_JKEONEEPIHH_OFFSET UNITYSDK_OFFSET(0x170A1C70)
-#define BCIFDHMKADE_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x170A0C90)
-#define BCIFDHMKADE_KMNNKNOAIHL_OFFSET UNITYSDK_OFFSET(0x170A0D80)
-#define BCIFDHMKADE_KOGELKDGAGK_OFFSET UNITYSDK_OFFSET(0x170A1B30)
-#define BCIFDHMKADE_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x170A14B0)
+#define BCIFDHMKADE_CTOR_OFFSET UNITYSDK_OFFSET(0xBB09080)
+#define BCIFDHMKADE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBB092A0)
+#define BCIFDHMKADE_EAILPILLKJH_OFFSET UNITYSDK_OFFSET(0xBB09090)
+#define BCIFDHMKADE_GMBOBBFIBJO_OFFSET UNITYSDK_OFFSET(0xBB09F70)
+#define BCIFDHMKADE_HFKFNFKIEON_OFFSET UNITYSDK_OFFSET(0xBB09EF0)
+#define BCIFDHMKADE_HPNKDJDJMLN_OFFSET UNITYSDK_OFFSET(0xBB09E60)
+#define BCIFDHMKADE_JKEONEEPIHH_OFFSET UNITYSDK_OFFSET(0xBB0A2C0)
+#define BCIFDHMKADE_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBB092E0)
+#define BCIFDHMKADE_KMNNKNOAIHL_OFFSET UNITYSDK_OFFSET(0xBB093D0)
+#define BCIFDHMKADE_KOGELKDGAGK_OFFSET UNITYSDK_OFFSET(0xBB0A180)
+#define BCIFDHMKADE_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xBB09B00)
 
-inline static constexpr unsigned int BCIFDHMKADE_TypeDefinitionIndex = 81372;
+inline static constexpr unsigned int BCIFDHMKADE_TypeDefinitionIndex = 83277;
 
 	class BCIFDHMKADE : public ::System::Object
 	{
 	public:
-		::BCIFDHMKADE_OPCKNPGJDLN* JJBOPOPCOCH; // 0x10
-		::RPG::GameCore::AnchorInfo* GNMKMIGAIMA; // 0x18
+		::RPG::GameCore::AnchorInfo* GNMKMIGAIMA; // 0x10
+		::BCIFDHMKADE_MOLGFOGEGHP* JJBOPOPCOCH; // 0x18
 		::RPG::GameCore::AnchorInfo* GBGDOEEJLNI; // 0x20
 		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* IAIHPPPOMFD; // 0x28
 		::System::Single EJCFJMAHAKP; // 0x30
-		::System::Boolean FMNEEONAMNO; // 0x34
-		::System::Byte _padding0[0x3];
-		::System::Single ANMLBOLKEBM; // 0x38
-		::System::Single CHMOCJPBCHG; // 0x3C
-		::System::Single MKNNIHBDLPL; // 0x40
-		::UnityEngine::Vector3 NPHFNMFEGMH; // 0x44
-		::System::Single KOAOMFNCHFD; // 0x50
-		::System::Single LDLLKKKKPAG; // 0x54
-		::System::Single BDPIFEPCHFC; // 0x58
-		::System::Single ECODDBJCIJJ; // 0x5C
-		::System::Single JADAJLJPNCG; // 0x60
-		::System::Single HADOIOBDNIO; // 0x64
-		::System::Single IGMMDOHEMOH; // 0x68
+		::System::Single HADOIOBDNIO; // 0x34
+		::System::Single KOAOMFNCHFD; // 0x38
+		::System::Single JADAJLJPNCG; // 0x3C
+		::System::Single ANMLBOLKEBM; // 0x40
+		::System::Single ECODDBJCIJJ; // 0x44
+		::System::Single LDLLKKKKPAG; // 0x48
+		::UnityEngine::Vector3 NPHFNMFEGMH; // 0x4C
+		::System::Single MKNNIHBDLPL; // 0x58
+		::System::Single IGMMDOHEMOH; // 0x5C
+		::System::Single CHMOCJPBCHG; // 0x60
+		::System::Single BDPIFEPCHFC; // 0x64
+		::System::Boolean FMNEEONAMNO; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCIFDHMKADE_CTOR_OFFSET))(this);
@@ -73,9 +72,9 @@ inline static constexpr unsigned int BCIFDHMKADE_TypeDefinitionIndex = 81372;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCIFDHMKADE_EAILPILLKJH_OFFSET))(this);
 		}
 
-		::BCIFDHMKADE_OPCKNPGJDLN* HPNKDJDJMLN(::BCIFDHMKADE_CameraState a1)
+		::BCIFDHMKADE_MOLGFOGEGHP* HPNKDJDJMLN(::BCIFDHMKADE_CameraState a1)
 		{
-			return ((::BCIFDHMKADE_OPCKNPGJDLN*(*)(::PVOID, ::BCIFDHMKADE_CameraState))((::PBYTE)hIl2Cpp + BCIFDHMKADE_HPNKDJDJMLN_OFFSET))(this, a1);
+			return ((::BCIFDHMKADE_MOLGFOGEGHP*(*)(::PVOID, ::BCIFDHMKADE_CameraState))((::PBYTE)hIl2Cpp + BCIFDHMKADE_HPNKDJDJMLN_OFFSET))(this, a1);
 		}
 
 		::System::Void GMBOBBFIBJO(::BCIFDHMKADE_CameraState a1)

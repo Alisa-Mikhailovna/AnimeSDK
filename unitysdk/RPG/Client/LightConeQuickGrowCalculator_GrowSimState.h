@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeQuickGrowCalculator_GrowSimState_TypeDefinitionIndex = 67646;
+	inline static constexpr unsigned int LightConeQuickGrowCalculator_GrowSimState_TypeDefinitionIndex = 68838;
 
 	struct alignas(4) LightConeQuickGrowCalculator_GrowSimState
 	{

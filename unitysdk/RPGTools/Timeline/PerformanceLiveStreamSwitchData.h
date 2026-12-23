@@ -5,11 +5,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_PERFORMANCELIVESTREAMSWITCHDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3EF680)
+#define RPGTOOLS_TIMELINE_PERFORMANCELIVESTREAMSWITCHDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDC52E0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int PerformanceLiveStreamSwitchData_TypeDefinitionIndex = 49211;
+	inline static constexpr unsigned int PerformanceLiveStreamSwitchData_TypeDefinitionIndex = 50068;
 
 	class PerformanceLiveStreamSwitchData : public ::System::Object
 	{

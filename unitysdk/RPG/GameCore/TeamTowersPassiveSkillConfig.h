@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 class GOOGNAIABBN;
 namespace RPG::GameCore { class TeamTowersPassiveSkillConfig; }
 
-#define RPG_GAMECORE_TEAMTOWERSPASSIVESKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2D310)
-#define RPG_GAMECORE_TEAMTOWERSPASSIVESKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2D240)
+#define RPG_GAMECORE_TEAMTOWERSPASSIVESKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD6F10)
+#define RPG_GAMECORE_TEAMTOWERSPASSIVESKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD6E40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersPassiveSkillConfig_TypeDefinitionIndex = 21750;
+	inline static constexpr unsigned int TeamTowersPassiveSkillConfig_TypeDefinitionIndex = 22397;
 
 	class TeamTowersPassiveSkillConfig : public ::RPG::GameCore::JsonConfig
 	{

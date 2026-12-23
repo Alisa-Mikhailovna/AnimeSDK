@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsEvolveBuildCountDownItemShow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBDLGGJAJNK_CTOR_OFFSET UNITYSDK_OFFSET(0xEB7EEF0)
-#define DBDLGGJAJNK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEB7EF20)
+#define DBDLGGJAJNK_CTOR_OFFSET UNITYSDK_OFFSET(0xF5CCA30)
+#define DBDLGGJAJNK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5CCA60)
 
-inline static constexpr unsigned int DBDLGGJAJNK_TypeDefinitionIndex = 55821;
+inline static constexpr unsigned int DBDLGGJAJNK_TypeDefinitionIndex = 56950;
 
 	class DBDLGGJAJNK
 	{

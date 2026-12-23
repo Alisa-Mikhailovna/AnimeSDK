@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DistrictSoundUsage_TypeDefinitionIndex = 17352;
+	inline static constexpr unsigned int DistrictSoundUsage_TypeDefinitionIndex = 17969;
 
 	enum class DistrictSoundUsage : ::System::Int32
 	{

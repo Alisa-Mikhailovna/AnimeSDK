@@ -6,13 +6,13 @@ namespace RPG::Client { class NpcBodySizeInfo; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_NPCBODYSIZECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE472620)
-#define RPG_CLIENT_NPCBODYSIZECONFIG_GKGBNLAOFLE_OFFSET UNITYSDK_OFFSET(0xE4722A0)
-#define RPG_CLIENT_NPCBODYSIZECONFIG_HLCEJINBJKL_OFFSET UNITYSDK_OFFSET(0xE472520)
+#define RPG_CLIENT_NPCBODYSIZECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEE28D10)
+#define RPG_CLIENT_NPCBODYSIZECONFIG_GKGBNLAOFLE_OFFSET UNITYSDK_OFFSET(0xEE28990)
+#define RPG_CLIENT_NPCBODYSIZECONFIG_HLCEJINBJKL_OFFSET UNITYSDK_OFFSET(0xEE28C10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NpcBodySizeConfig_TypeDefinitionIndex = 61331;
+	inline static constexpr unsigned int NpcBodySizeConfig_TypeDefinitionIndex = 62468;
 
 	class NpcBodySizeConfig : public ::UnityEngine::ScriptableObject
 	{

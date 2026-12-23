@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TRFOperate_TypeDefinitionIndex = 43403;
+	inline static constexpr unsigned int TRFOperate_TypeDefinitionIndex = 44051;
 
 	enum class TRFOperate : ::System::Int32
 	{

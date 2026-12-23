@@ -7,26 +7,25 @@ namespace Cinemachine { class CinemachineBrain; }
 namespace Cinemachine::Timeline { class CinemachineMixer_MasterDirectorDelegate; }
 namespace System { class Object; }
 
-#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_CTOR_OFFSET UNITYSDK_OFFSET(0x174F3910)
-#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_GETDELTATIME_OFFSET UNITYSDK_OFFSET(0x174F38B0)
-#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x174F2EA0)
-#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_PREPAREFRAME_OFFSET UNITYSDK_OFFSET(0x174F2ED0)
-#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x174F2EE0)
+#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_CTOR_OFFSET UNITYSDK_OFFSET(0x17DED930)
+#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_GETDELTATIME_OFFSET UNITYSDK_OFFSET(0x17DED8D0)
+#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x17DECEC0)
+#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_PREPAREFRAME_OFFSET UNITYSDK_OFFSET(0x17DECEF0)
+#define CINEMACHINE_TIMELINE_CINEMACHINEMIXER_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x17DECF00)
 
 namespace Cinemachine::Timeline
 {
-	inline static constexpr unsigned int CinemachineMixer_TypeDefinitionIndex = 40808;
+	inline static constexpr unsigned int CinemachineMixer_TypeDefinitionIndex = 41467;
 
 	class CinemachineMixer : public ::UnityEngine::Playables::PlayableBehaviour
 	{
 	public:
 		::Cinemachine::CinemachineBrain* mBrain; // 0x10
-		::System::Boolean mPreviewPlay; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::Int32 mBrainOverrideId; // 0x1C
+		::System::Int32 mBrainOverrideId; // 0x18
+		::System::Boolean mPreviewPlay; // 0x1C
 		static ::Cinemachine::Timeline::CinemachineMixer_MasterDirectorDelegate** StaticGet_GetMasterPlayableDirector()
 		{
-			return (::Cinemachine::Timeline::CinemachineMixer_MasterDirectorDelegate**)UnitySDK::FromName("Cinemachine.Timeline", "CinemachineMixer")->GetStaticField(0x73DF0);
+			return (::Cinemachine::Timeline::CinemachineMixer_MasterDirectorDelegate**)UnitySDK::FromName("Cinemachine.Timeline", "CinemachineMixer")->GetStaticField(0x78F00);
 		}
 
 		::System::Void _ctor()

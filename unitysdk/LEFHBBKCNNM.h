@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEntityForbidCameraDither; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LEFHBBKCNNM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEE6560)
-#define LEFHBBKCNNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEE6590)
+#define LEFHBBKCNNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6357D0)
+#define LEFHBBKCNNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC635800)
 
-inline static constexpr unsigned int LEFHBBKCNNM_TypeDefinitionIndex = 57627;
+inline static constexpr unsigned int LEFHBBKCNNM_TypeDefinitionIndex = 58758;
 
 	class LEFHBBKCNNM
 	{

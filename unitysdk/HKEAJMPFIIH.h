@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/BoolEx.h"
 #include "unitysdk/System/Object.h"
 
-#define HKEAJMPFIIH_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0x16C92700)
+#define HKEAJMPFIIH_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0x1780DDD0)
 
-inline static constexpr unsigned int HKEAJMPFIIH_TypeDefinitionIndex = 57549;
+inline static constexpr unsigned int HKEAJMPFIIH_TypeDefinitionIndex = 58680;
 
 	class HKEAJMPFIIH : public ::System::Object
 	{

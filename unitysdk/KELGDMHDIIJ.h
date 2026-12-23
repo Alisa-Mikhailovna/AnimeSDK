@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAvatarDepart; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KELGDMHDIIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBC085F0)
-#define KELGDMHDIIJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC08620)
+#define KELGDMHDIIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F5010)
+#define KELGDMHDIIJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2F5040)
 
-inline static constexpr unsigned int KELGDMHDIIJ_TypeDefinitionIndex = 56530;
+inline static constexpr unsigned int KELGDMHDIIJ_TypeDefinitionIndex = 57659;
 
 	class KELGDMHDIIJ
 	{

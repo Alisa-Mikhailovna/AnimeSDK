@@ -6,12 +6,12 @@ namespace RPG::Client { class IRogueFormulaBuffCountItem; }
 namespace RPG::GameCore { class RogueTournFormulaRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 
-#define HGANHABDFLB_CTOR_OFFSET UNITYSDK_OFFSET(0x16BD8A40)
-#define HGANHABDFLB_GET_ISACTIVATED_OFFSET UNITYSDK_OFFSET(0x16BD8D30)
-#define HGANHABDFLB_GET_MAINITEM_OFFSET UNITYSDK_OFFSET(0x16BD8D10)
-#define HGANHABDFLB_GET_SUBITEM_OFFSET UNITYSDK_OFFSET(0x16BD8D20)
+#define HGANHABDFLB_CTOR_OFFSET UNITYSDK_OFFSET(0x1774CB80)
+#define HGANHABDFLB_GET_ISACTIVATED_OFFSET UNITYSDK_OFFSET(0x1774CE70)
+#define HGANHABDFLB_GET_MAINITEM_OFFSET UNITYSDK_OFFSET(0x1774CE50)
+#define HGANHABDFLB_GET_SUBITEM_OFFSET UNITYSDK_OFFSET(0x1774CE60)
 
-inline static constexpr unsigned int HGANHABDFLB_TypeDefinitionIndex = 69151;
+inline static constexpr unsigned int HGANHABDFLB_TypeDefinitionIndex = 70352;
 
 	class HGANHABDFLB : public ::System::Object
 	{

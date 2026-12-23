@@ -4,7 +4,7 @@
 
 namespace SRF::Components
 {
-	inline static constexpr unsigned int SRAutoSingleton_1_TypeDefinitionIndex = 36360;
+	inline static constexpr unsigned int SRAutoSingleton_1_TypeDefinitionIndex = 37118;
 
 	template <typename T>
 	class SRAutoSingleton_1 : public ::SRF::SRMonoBehaviour

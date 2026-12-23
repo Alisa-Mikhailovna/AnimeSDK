@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RenderTestCameraConfig; }
 
-#define RPG_GAMECORE_RENDERTESTCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB9FCF0)
-#define RPG_GAMECORE_RENDERTESTCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB9F800)
+#define RPG_GAMECORE_RENDERTESTCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA77DE0)
+#define RPG_GAMECORE_RENDERTESTCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA778F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RenderTestCameraConfig_TypeDefinitionIndex = 24859;
+	inline static constexpr unsigned int RenderTestCameraConfig_TypeDefinitionIndex = 25511;
 
 	class RenderTestCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

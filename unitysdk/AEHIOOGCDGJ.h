@@ -6,25 +6,25 @@ namespace RPG::GameCore { class AdvCharacterSteerToInputDir; }
 namespace RPG::GameCore { class AdventureCharacterController; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AEHIOOGCDGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD5AD470)
-#define AEHIOOGCDGJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD5AD4C0)
-#define AEHIOOGCDGJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5AD500)
-#define AEHIOOGCDGJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD5ADDC0)
-#define AEHIOOGCDGJ_TICK_OFFSET UNITYSDK_OFFSET(0xD5AD7E0)
+#define AEHIOOGCDGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xDA87870)
+#define AEHIOOGCDGJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDA878C0)
+#define AEHIOOGCDGJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDA87900)
+#define AEHIOOGCDGJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xDA881D0)
+#define AEHIOOGCDGJ_TICK_OFFSET UNITYSDK_OFFSET(0xDA87BF0)
 
-inline static constexpr unsigned int AEHIOOGCDGJ_TypeDefinitionIndex = 53446;
+inline static constexpr unsigned int AEHIOOGCDGJ_TypeDefinitionIndex = 54559;
 
 	class AEHIOOGCDGJ : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::AdvCharacterSteerToInputDir* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::RPG::GameCore::AdventureCharacterController* CPIIOIPAAKK; // 0x28
-		::UnityEngine::Vector3 BGNACBGBMHG; // 0x30
-		::System::Single JFNDPOLHLNK; // 0x3C
-		::System::Boolean NICGJCKBCEB; // 0x40
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::AdventureCharacterController* CPIIOIPAAKK; // 0x20
+		::RPG::GameCore::AdvCharacterSteerToInputDir* OFKGLJOAMLD; // 0x28
+		::System::Boolean NICGJCKBCEB; // 0x30
 		::System::Byte _padding0[0x3];
-		::System::Int32 APNGJPMPMOB; // 0x44
+		::System::Int32 APNGJPMPMOB; // 0x34
+		::UnityEngine::Vector3 BGNACBGBMHG; // 0x38
+		::System::Single JFNDPOLHLNK; // 0x44
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdvCharacterSteerToInputDir* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AdvCharacterSteerToInputDir*))((::PBYTE)hIl2Cpp + AEHIOOGCDGJ_CTOR_OFFSET))(this, a1, a2);

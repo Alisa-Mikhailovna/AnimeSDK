@@ -8,11 +8,11 @@ namespace RPG::Client { class CurveObjectLoadTrigger; }
 namespace System { class String; }
 namespace UnityEngine { class Collider; }
 
-#define RPG_CLIENT_CURVEOBJECTLOGICTRIGGERSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0xD550950)
+#define RPG_CLIENT_CURVEOBJECTLOGICTRIGGERSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0xDE92180)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CurveObjectLogicTriggerSetting_TypeDefinitionIndex = 70504;
+	inline static constexpr unsigned int CurveObjectLogicTriggerSetting_TypeDefinitionIndex = 71706;
 
 	class CurveObjectLogicTriggerSetting : public ::System::Object
 	{

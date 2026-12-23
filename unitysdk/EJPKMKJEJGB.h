@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RA_SetAIVariableBool; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EJPKMKJEJGB_CTOR_OFFSET UNITYSDK_OFFSET(0x16441CD0)
-#define EJPKMKJEJGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16441D00)
+#define EJPKMKJEJGB_CTOR_OFFSET UNITYSDK_OFFSET(0x16F013C0)
+#define EJPKMKJEJGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F013F0)
 
-inline static constexpr unsigned int EJPKMKJEJGB_TypeDefinitionIndex = 53206;
+inline static constexpr unsigned int EJPKMKJEJGB_TypeDefinitionIndex = 54319;
 
 	class EJPKMKJEJGB
 	{

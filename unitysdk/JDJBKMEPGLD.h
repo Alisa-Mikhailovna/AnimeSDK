@@ -6,9 +6,9 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceBuffConfig; }
 
-#define JDJBKMEPGLD_JCEMLMIABIP_OFFSET UNITYSDK_OFFSET(0x1D876070)
+#define JDJBKMEPGLD_JCEMLMIABIP_OFFSET UNITYSDK_OFFSET(0x1E6B9440)
 
-inline static constexpr unsigned int JDJBKMEPGLD_TypeDefinitionIndex = 38331;
+inline static constexpr unsigned int JDJBKMEPGLD_TypeDefinitionIndex = 38991;
 
 	class JDJBKMEPGLD : public ::System::Object
 	{

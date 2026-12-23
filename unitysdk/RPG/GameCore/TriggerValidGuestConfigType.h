@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerValidGuestConfigType_TypeDefinitionIndex = 25273;
+	inline static constexpr unsigned int TriggerValidGuestConfigType_TypeDefinitionIndex = 25930;
 
 	enum class TriggerValidGuestConfigType : ::System::Int32
 	{

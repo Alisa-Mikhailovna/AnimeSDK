@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MuseumAreaConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MUSEUMAREACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EADCDB0)
-#define RPG_GAMECORE_MUSEUMAREACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EADC610)
+#define RPG_GAMECORE_MUSEUMAREACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F987390)
+#define RPG_GAMECORE_MUSEUMAREACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F986BF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MuseumAreaConfigRow_TypeDefinitionIndex = 14371;
+	inline static constexpr unsigned int MuseumAreaConfigRow_TypeDefinitionIndex = 14737;
 
 	class MuseumAreaConfigRow : public ::System::Object
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class StackProperty; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_STACKPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED15260)
-#define RPG_GAMECORE_STACKPROPERTY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED15270)
-#define RPG_GAMECORE_STACKPROPERTY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED15230)
+#define RPG_GAMECORE_STACKPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5CE20)
+#define RPG_GAMECORE_STACKPROPERTY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC5CE30)
+#define RPG_GAMECORE_STACKPROPERTY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5CDF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StackProperty_TypeDefinitionIndex = 24007;
+	inline static constexpr unsigned int StackProperty_TypeDefinitionIndex = 24657;
 
 	class StackProperty : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDefenceCharacterType_TypeDefinitionIndex = 18225;
+	inline static constexpr unsigned int RtDefenceCharacterType_TypeDefinitionIndex = 18845;
 
 	enum class RtDefenceCharacterType : ::System::Int32
 	{

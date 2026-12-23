@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CMIMHAHPAOC_TypeDefinitionIndex = 57538;
+inline static constexpr unsigned int CMIMHAHPAOC_TypeDefinitionIndex = 58669;
 
 	struct alignas(4) CMIMHAHPAOC
 	{

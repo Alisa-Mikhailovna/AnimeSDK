@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Rendering/StencilOp.h"
 namespace UnityEngine { class Material; }
 
-#define UNITYENGINE_UI_STENCILMATERIAL_MATENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x20806160)
+#define UNITYENGINE_UI_STENCILMATERIAL_MATENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x216FCD00)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int StencilMaterial_MatEntry_TypeDefinitionIndex = 6873;
+	inline static constexpr unsigned int StencilMaterial_MatEntry_TypeDefinitionIndex = 6886;
 
 	class StencilMaterial_MatEntry : public ::System::Object
 	{

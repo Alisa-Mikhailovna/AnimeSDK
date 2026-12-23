@@ -7,18 +7,18 @@ class OHIAJFJDKAO;
 namespace RPG::GameCore { class ActivityDiceCombatRankConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYDICECOMBATRANKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E561510)
-#define RPG_GAMECORE_ACTIVITYDICECOMBATRANKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E560D70)
+#define RPG_GAMECORE_ACTIVITYDICECOMBATRANKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3FBF20)
+#define RPG_GAMECORE_ACTIVITYDICECOMBATRANKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3FB780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityDiceCombatRankConfigRow_TypeDefinitionIndex = 11328;
+	inline static constexpr unsigned int ActivityDiceCombatRankConfigRow_TypeDefinitionIndex = 11660;
 
 	class ActivityDiceCombatRankConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* IconSmallPath; // 0x10
-		::Il2CppArray<::OHIAJFJDKAO*>* RuleGroupMapList; // 0x18
+		::Il2CppArray<::OHIAJFJDKAO*>* RuleGroupMapList; // 0x10
+		::System::String* IconSmallPath; // 0x18
 		::System::String* IconPath; // 0x20
 		::RPG::Client::TextID Name; // 0x28
 		::System::UInt32 RankMaxScore; // 0x38

@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace HoudiniEngineUnity { class Test_HAPI_AssetInfo; }
 
-#define HOUDINIENGINEUNITY_TEST_HAPI_ASSETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB39EC0)
-#define HOUDINIENGINEUNITY_TEST_HAPI_ASSETINFO_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CB39EE0)
+#define HOUDINIENGINEUNITY_TEST_HAPI_ASSETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9554F0)
+#define HOUDINIENGINEUNITY_TEST_HAPI_ASSETINFO_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D955510)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_HAPI_AssetInfo_TypeDefinitionIndex = 41669;
+	inline static constexpr unsigned int Test_HAPI_AssetInfo_TypeDefinitionIndex = 42327;
 
 	class Test_HAPI_AssetInfo : public ::System::Object
 	{

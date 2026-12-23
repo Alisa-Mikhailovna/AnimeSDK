@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightExpertRestrictConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTEXPERTRESTRICTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93CAD0)
-#define RPG_GAMECORE_GRIDFIGHTEXPERTRESTRICTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E93C8E0)
+#define RPG_GAMECORE_GRIDFIGHTEXPERTRESTRICTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CCCE0)
+#define RPG_GAMECORE_GRIDFIGHTEXPERTRESTRICTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7CCAF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightExpertRestrictConfigRow_TypeDefinitionIndex = 13547;
+	inline static constexpr unsigned int GridFightExpertRestrictConfigRow_TypeDefinitionIndex = 13913;
 
 	class GridFightExpertRestrictConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 OCSection; // 0x10
+		::System::UInt32 OCChapter; // 0x10
 		::System::UInt32 Cost; // 0x14
-		::System::UInt32 Chapter; // 0x18
-		::System::UInt32 OCChapter; // 0x1C
+		::System::UInt32 OCSection; // 0x18
+		::System::UInt32 Chapter; // 0x1C
 		::System::UInt32 Section; // 0x20
 		::System::Void _ctor()
 		{

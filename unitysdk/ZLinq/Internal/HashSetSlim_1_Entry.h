@@ -3,7 +3,7 @@
 
 namespace ZLinq::Internal
 {
-	inline static constexpr unsigned int HashSetSlim_1_Entry_TypeDefinitionIndex = 6157;
+	inline static constexpr unsigned int HashSetSlim_1_Entry_TypeDefinitionIndex = 6170;
 
 	template <typename T>
 	struct alignas(8) HashSetSlim_1_Entry

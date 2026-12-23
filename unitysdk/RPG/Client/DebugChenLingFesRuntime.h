@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::Client { class ChenLingFesGameInstance; }
 
-#define RPG_CLIENT_DEBUGCHENLINGFESRUNTIME_CTOR_OFFSET UNITYSDK_OFFSET(0xD55E110)
+#define RPG_CLIENT_DEBUGCHENLINGFESRUNTIME_CTOR_OFFSET UNITYSDK_OFFSET(0xDE9F9B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DebugChenLingFesRuntime_TypeDefinitionIndex = 61598;
+	inline static constexpr unsigned int DebugChenLingFesRuntime_TypeDefinitionIndex = 62752;
 
 	class DebugChenLingFesRuntime : public ::UnityEngine::MonoBehaviour
 	{

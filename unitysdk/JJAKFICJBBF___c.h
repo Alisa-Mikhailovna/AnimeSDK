@@ -6,29 +6,29 @@ class IFBFJDCECML;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define JJAKFICJBBF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D87DC00)
-#define JJAKFICJBBF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D87DC40)
-#define JJAKFICJBBF___C__COMPUTENOWFIGHTCATRANKSWITHENTITY_B__8_0_OFFSET UNITYSDK_OFFSET(0x1D87DC50)
-#define JJAKFICJBBF___C__COMPUTENOWFIGHTCATRANKSWITHENTITY_B__8_1_OFFSET UNITYSDK_OFFSET(0x1D87DC60)
+#define JJAKFICJBBF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E6C1000)
+#define JJAKFICJBBF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6C1040)
+#define JJAKFICJBBF___C__COMPUTENOWFIGHTCATRANKSWITHENTITY_B__8_0_OFFSET UNITYSDK_OFFSET(0x1E6C1050)
+#define JJAKFICJBBF___C__COMPUTENOWFIGHTCATRANKSWITHENTITY_B__8_1_OFFSET UNITYSDK_OFFSET(0x1E6C1060)
 
-inline static constexpr unsigned int JJAKFICJBBF___c_TypeDefinitionIndex = 38208;
+inline static constexpr unsigned int JJAKFICJBBF___c_TypeDefinitionIndex = 38868;
 
 	class JJAKFICJBBF___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::ValueTuple_2<::System::Single, ::IFBFJDCECML*>, ::System::Single>** StaticGet___9__8_0()
+		static ::System::Func_2<::System::ValueTuple_2<::System::Single, ::IFBFJDCECML*>, ::IFBFJDCECML*>** StaticGet___9__8_1()
 		{
-			return (::System::Func_2<::System::ValueTuple_2<::System::Single, ::IFBFJDCECML*>, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71100);
+			return (::System::Func_2<::System::ValueTuple_2<::System::Single, ::IFBFJDCECML*>, ::IFBFJDCECML*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FD50);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71108);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FD58);
 		}
 
-		static ::System::Func_2<::System::ValueTuple_2<::System::Single, ::IFBFJDCECML*>, ::IFBFJDCECML*>** StaticGet___9__8_1()
+		static ::System::Func_2<::System::ValueTuple_2<::System::Single, ::IFBFJDCECML*>, ::System::Single>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::System::ValueTuple_2<::System::Single, ::IFBFJDCECML*>, ::IFBFJDCECML*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71110);
+			return (::System::Func_2<::System::ValueTuple_2<::System::Single, ::IFBFJDCECML*>, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FD60);
 		}
 
 		static ::System::Void _cctor()

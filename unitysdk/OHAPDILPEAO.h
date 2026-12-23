@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OHAPDILPEAO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC718A50)
-#define OHAPDILPEAO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC718EB0)
+#define OHAPDILPEAO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCF42590)
+#define OHAPDILPEAO_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF429F0)
 
-inline static constexpr unsigned int OHAPDILPEAO_TypeDefinitionIndex = 77659;
+inline static constexpr unsigned int OHAPDILPEAO_TypeDefinitionIndex = 78903;
 
 	struct alignas(8) OHAPDILPEAO
 	{
@@ -23,7 +23,7 @@ inline static constexpr unsigned int OHAPDILPEAO_TypeDefinitionIndex = 77659;
 		::RPG::Client::ActivityIdleLive::IdleLiveDecimal PKFJKABCKFB; // 0x58
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::OHAPDILPEAO>** StaticGet_HGOEHHJCCIC()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::OHAPDILPEAO>**)UnitySDK::FromName("", "OHAPDILPEAO")->GetStaticField(0x69580);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::OHAPDILPEAO>**)UnitySDK::FromName("", "OHAPDILPEAO")->GetStaticField(0x63600);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NotificationType_TypeDefinitionIndex = 8127;
+	inline static constexpr unsigned int NotificationType_TypeDefinitionIndex = 8171;
 
 	enum class NotificationType : ::System::Int32
 	{

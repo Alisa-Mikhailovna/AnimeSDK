@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define CRIWARE_CRIMANAVP9INITIALIZER_AWAKE_OFFSET UNITYSDK_OFFSET(0x17576990)
-#define CRIWARE_CRIMANAVP9INITIALIZER_CTOR_OFFSET UNITYSDK_OFFSET(0x17576DF0)
-#define CRIWARE_CRIMANAVP9INITIALIZER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x17576DE0)
+#define CRIWARE_CRIMANAVP9INITIALIZER_AWAKE_OFFSET UNITYSDK_OFFSET(0x17E703E0)
+#define CRIWARE_CRIMANAVP9INITIALIZER_CTOR_OFFSET UNITYSDK_OFFSET(0x17E70840)
+#define CRIWARE_CRIMANAVP9INITIALIZER_ONENABLE_OFFSET UNITYSDK_OFFSET(0x17E70830)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriManaVP9Initializer_TypeDefinitionIndex = 41176;
+	inline static constexpr unsigned int CriManaVP9Initializer_TypeDefinitionIndex = 41834;
 
 	class CriManaVP9Initializer : public ::UnityEngine::MonoBehaviour
 	{

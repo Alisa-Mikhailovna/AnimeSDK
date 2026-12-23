@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchProjectileHitEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FAJECHLNBBA_CTOR_OFFSET UNITYSDK_OFFSET(0x16595920)
-#define FAJECHLNBBA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16595970)
+#define FAJECHLNBBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1706F7B0)
+#define FAJECHLNBBA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1706F800)
 
-inline static constexpr unsigned int FAJECHLNBBA_TypeDefinitionIndex = 60501;
+inline static constexpr unsigned int FAJECHLNBBA_TypeDefinitionIndex = 61637;
 
 	class FAJECHLNBBA
 	{

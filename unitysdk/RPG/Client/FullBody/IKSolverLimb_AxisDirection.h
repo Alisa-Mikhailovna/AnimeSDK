@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_FULLBODY_IKSOLVERLIMB_AXISDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xCF50)
+#define RPG_CLIENT_FULLBODY_IKSOLVERLIMB_AXISDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD550)
 
 namespace RPG::Client::FullBody
 {
-	inline static constexpr unsigned int IKSolverLimb_AxisDirection_TypeDefinitionIndex = 76415;
+	inline static constexpr unsigned int IKSolverLimb_AxisDirection_TypeDefinitionIndex = 77659;
 
 	struct alignas(4) IKSolverLimb_AxisDirection
 	{

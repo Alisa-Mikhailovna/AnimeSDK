@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIPriority_TypeDefinitionIndex = 75155;
+	inline static constexpr unsigned int UIPriority_TypeDefinitionIndex = 76382;
 
 	enum class UIPriority : ::System::Int32
 	{

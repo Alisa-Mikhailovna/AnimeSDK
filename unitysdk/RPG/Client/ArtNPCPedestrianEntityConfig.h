@@ -6,13 +6,13 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_ARTNPCPEDESTRIANENTITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF44F0)
-#define RPG_CLIENT_ARTNPCPEDESTRIANENTITYCONFIG_GKGBNLAOFLE_OFFSET UNITYSDK_OFFSET(0xCFF3EF0)
-#define RPG_CLIENT_ARTNPCPEDESTRIANENTITYCONFIG_PAABEMLAHOL_OFFSET UNITYSDK_OFFSET(0xCFF3B20)
+#define RPG_CLIENT_ARTNPCPEDESTRIANENTITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E4E20)
+#define RPG_CLIENT_ARTNPCPEDESTRIANENTITYCONFIG_GKGBNLAOFLE_OFFSET UNITYSDK_OFFSET(0xD8E47B0)
+#define RPG_CLIENT_ARTNPCPEDESTRIANENTITYCONFIG_PAABEMLAHOL_OFFSET UNITYSDK_OFFSET(0xD8E4360)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ArtNPCPedestrianEntityConfig_TypeDefinitionIndex = 71188;
+	inline static constexpr unsigned int ArtNPCPedestrianEntityConfig_TypeDefinitionIndex = 72394;
 
 	class ArtNPCPedestrianEntityConfig : public ::UnityEngine::ScriptableObject
 	{

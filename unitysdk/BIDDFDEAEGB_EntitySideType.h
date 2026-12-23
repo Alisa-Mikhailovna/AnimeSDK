@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BIDDFDEAEGB_EntitySideType_TypeDefinitionIndex = 63523;
+inline static constexpr unsigned int BIDDFDEAEGB_EntitySideType_TypeDefinitionIndex = 64701;
 
 	enum class BIDDFDEAEGB_EntitySideType : ::System::Int32
 	{

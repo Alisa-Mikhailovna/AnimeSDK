@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsStageBuffAffectCurrentWave; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DKHHOJMBHJO_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE61E0)
-#define DKHHOJMBHJO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xFFE6210)
+#define DKHHOJMBHJO_CTOR_OFFSET UNITYSDK_OFFSET(0x11054AA0)
+#define DKHHOJMBHJO_EVALUATE_OFFSET UNITYSDK_OFFSET(0x11054AD0)
 
-inline static constexpr unsigned int DKHHOJMBHJO_TypeDefinitionIndex = 55851;
+inline static constexpr unsigned int DKHHOJMBHJO_TypeDefinitionIndex = 56980;
 
 	class DKHHOJMBHJO
 	{

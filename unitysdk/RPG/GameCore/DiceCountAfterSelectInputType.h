@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCountAfterSelectInputType_TypeDefinitionIndex = 16234;
+	inline static constexpr unsigned int DiceCountAfterSelectInputType_TypeDefinitionIndex = 16604;
 
 	enum class DiceCountAfterSelectInputType : ::System::Int32
 	{

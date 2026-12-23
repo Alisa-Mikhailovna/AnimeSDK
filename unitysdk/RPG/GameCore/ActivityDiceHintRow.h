@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityDiceHintRow; }
 
-#define RPG_GAMECORE_ACTIVITYDICEHINTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E562420)
-#define RPG_GAMECORE_ACTIVITYDICEHINTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5622A0)
+#define RPG_GAMECORE_ACTIVITYDICEHINTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3FCE50)
+#define RPG_GAMECORE_ACTIVITYDICEHINTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3FCCD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityDiceHintRow_TypeDefinitionIndex = 11326;
+	inline static constexpr unsigned int ActivityDiceHintRow_TypeDefinitionIndex = 11658;
 
 	class ActivityDiceHintRow : public ::System::Object
 	{

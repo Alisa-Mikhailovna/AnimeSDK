@@ -1,0 +1,63 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+namespace IFix { class ILFixDynamicMethodWrapper_5CA30D1E0F823CE7; }
+namespace IFix::Core { class AnonymousStorey; }
+namespace IFix::Core { class VirtualMachine; }
+namespace System { class Delegate; }
+namespace System { class Object; }
+namespace System { class Type; }
+
+#define IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_CREATEBRIDGE_OFFSET UNITYSDK_OFFSET(0x20E147E0)
+#define IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_CREATEDELEGATE_OFFSET UNITYSDK_OFFSET(0x20E146F0)
+#define IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_CREATEWRAPPER_OFFSET UNITYSDK_OFFSET(0x20E14780)
+#define IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_CTOR_OFFSET UNITYSDK_OFFSET(0x20E146A0)
+#define IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_GETPATCH_OFFSET UNITYSDK_OFFSET(0x20DE6B30)
+#define IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_INITWRAPPERARRAY_OFFSET UNITYSDK_OFFSET(0x20E147B0)
+#define IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_ISPATCHED_OFFSET UNITYSDK_OFFSET(0x20E146B0)
+
+namespace IFix
+{
+	inline static constexpr unsigned int WrappersManagerImpl_0A4997E6D3DFCAD8_TypeDefinitionIndex = 46224;
+
+	class WrappersManagerImpl_0A4997E6D3DFCAD8 : public ::System::Object
+	{
+	public:
+		::IFix::Core::VirtualMachine* virtualMachine; // 0x10
+		::System::Void _ctor(::IFix::Core::VirtualMachine* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::IFix::Core::VirtualMachine*))((::PBYTE)hIl2Cpp + IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_CTOR_OFFSET))(this, a1);
+		}
+
+		static ::IFix::ILFixDynamicMethodWrapper_5CA30D1E0F823CE7* GetPatch(::System::Int32 a1)
+		{
+			return ((::IFix::ILFixDynamicMethodWrapper_5CA30D1E0F823CE7*(*)(::System::Int32))((::PBYTE)hIl2Cpp + IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_GETPATCH_OFFSET))(a1);
+		}
+
+		static ::System::Boolean IsPatched(::System::Int32 a1)
+		{
+			return ((::System::Boolean(*)(::System::Int32))((::PBYTE)hIl2Cpp + IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_ISPATCHED_OFFSET))(a1);
+		}
+
+		::System::Delegate* CreateDelegate(::System::Type* a1, ::System::Int32 a2, ::System::Object* a3)
+		{
+			return ((::System::Delegate*(*)(::PVOID, ::System::Type*, ::System::Int32, ::System::Object*))((::PBYTE)hIl2Cpp + IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_CREATEDELEGATE_OFFSET))(this, a1, a2, a3);
+		}
+
+		::System::Object* CreateWrapper(::System::Int32 a1)
+		{
+			return ((::System::Object*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_CREATEWRAPPER_OFFSET))(this, a1);
+		}
+
+		::System::Object* InitWrapperArray(::System::Int32 a1)
+		{
+			return ((::System::Object*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_INITWRAPPERARRAY_OFFSET))(this, a1);
+		}
+
+		::IFix::Core::AnonymousStorey* CreateBridge(::System::Int32 a1, ::Il2CppArray<::System::Int32>* a2, ::System::Int32 a3, ::Il2CppArray<::System::Int32>* a4, ::Il2CppArray<::System::Int32>* a5, ::IFix::Core::VirtualMachine* a6)
+		{
+			return ((::IFix::Core::AnonymousStorey*(*)(::PVOID, ::System::Int32, ::Il2CppArray<::System::Int32>*, ::System::Int32, ::Il2CppArray<::System::Int32>*, ::Il2CppArray<::System::Int32>*, ::IFix::Core::VirtualMachine*))((::PBYTE)hIl2Cpp + IFIX_WRAPPERSMANAGERIMPL_0A4997E6D3DFCAD8_CREATEBRIDGE_OFFSET))(this, a1, a2, a3, a4, a5, a6);
+		}
+
+	};
+}

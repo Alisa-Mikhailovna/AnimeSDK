@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int PerformanceLiveStreamAudienceControlData_AudienceControlMode_TypeDefinitionIndex = 49195;
+	inline static constexpr unsigned int PerformanceLiveStreamAudienceControlData_AudienceControlMode_TypeDefinitionIndex = 50052;
 
 	enum class PerformanceLiveStreamAudienceControlData_AudienceControlMode : ::System::Int32
 	{

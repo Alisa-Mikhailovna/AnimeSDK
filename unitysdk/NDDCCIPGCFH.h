@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleSwallow; }
 
-#define NDDCCIPGCFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAF13E0)
-#define NDDCCIPGCFH_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DB05D70)
+#define NDDCCIPGCFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E958330)
+#define NDDCCIPGCFH_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E958340)
 
-inline static constexpr unsigned int NDDCCIPGCFH_TypeDefinitionIndex = 44102;
+inline static constexpr unsigned int NDDCCIPGCFH_TypeDefinitionIndex = 44760;
 
 	class NDDCCIPGCFH : public ::BKABEBEPPJK
 	{

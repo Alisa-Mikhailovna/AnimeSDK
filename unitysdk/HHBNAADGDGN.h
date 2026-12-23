@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtSkillFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHBNAADGDGN_CTOR_OFFSET UNITYSDK_OFFSET(0x16C00470)
-#define HHBNAADGDGN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C004A0)
+#define HHBNAADGDGN_CTOR_OFFSET UNITYSDK_OFFSET(0x177742E0)
+#define HHBNAADGDGN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17774310)
 
-inline static constexpr unsigned int HHBNAADGDGN_TypeDefinitionIndex = 55097;
+inline static constexpr unsigned int HHBNAADGDGN_TypeDefinitionIndex = 56226;
 
 	class HHBNAADGDGN
 	{

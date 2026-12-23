@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OHFECKKADEK_TypeDefinitionIndex = 32382;
+inline static constexpr unsigned int OHFECKKADEK_TypeDefinitionIndex = 33140;
 
 	enum class OHFECKKADEK : ::System::Int32
 	{

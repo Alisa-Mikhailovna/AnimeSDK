@@ -3,7 +3,7 @@
 
 namespace RPG::Client::BAT
 {
-	inline static constexpr unsigned int BATControllerBase_DrawMode_TypeDefinitionIndex = 75790;
+	inline static constexpr unsigned int BATControllerBase_DrawMode_TypeDefinitionIndex = 77021;
 
 	enum class BATControllerBase_DrawMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatAvatarInfoType_TypeDefinitionIndex = 78419;
+	inline static constexpr unsigned int DiceCombatAvatarInfoType_TypeDefinitionIndex = 79664;
 
 	enum class DiceCombatAvatarInfoType : ::System::Int32
 	{

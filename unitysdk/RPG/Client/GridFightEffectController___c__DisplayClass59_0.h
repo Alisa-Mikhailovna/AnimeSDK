@@ -4,18 +4,18 @@
 namespace RPG::Client { class GridFightEffectController; }
 namespace RPG::Client { class GridFightGridPutDownEffect; }
 
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS59_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB7180)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS59_0__PLAYGRIDPUTDOWNEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDAB7190)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS59_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE439000)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS59_0__PLAYGRIDPUTDOWNEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE440B70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass59_0_TypeDefinitionIndex = 65989;
+	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass59_0_TypeDefinitionIndex = 67177;
 
 	class GridFightEffectController___c__DisplayClass59_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightEffectController* __4__this; // 0x10
-		::RPG::Client::GridFightGridPutDownEffect* effect; // 0x18
+		::RPG::Client::GridFightGridPutDownEffect* effect; // 0x10
+		::RPG::Client::GridFightEffectController* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS59_0_CTOR_OFFSET))(this);

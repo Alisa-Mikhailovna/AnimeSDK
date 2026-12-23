@@ -4,7 +4,7 @@
 
 namespace ZLinq::Internal
 {
-	inline static constexpr unsigned int SingleSpan_TypeDefinitionIndex = 6162;
+	inline static constexpr unsigned int SingleSpan_TypeDefinitionIndex = 6175;
 
 	class SingleSpan : public ::System::Object
 	{

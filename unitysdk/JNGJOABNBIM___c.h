@@ -4,18 +4,18 @@
 class JNGJOABNBIM;
 namespace System { class Object; }
 
-#define JNGJOABNBIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAC5F50)
-#define JNGJOABNBIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC5F80)
-#define JNGJOABNBIM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FAC5F90)
+#define JNGJOABNBIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209A0D10)
+#define JNGJOABNBIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209A0D40)
+#define JNGJOABNBIM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x209A0D50)
 
-inline static constexpr unsigned int JNGJOABNBIM___c_TypeDefinitionIndex = 33364;
+inline static constexpr unsigned int JNGJOABNBIM___c_TypeDefinitionIndex = 34122;
 
 	class JNGJOABNBIM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56EC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55C70);
 		}
 
 		static ::System::Void _cctor()

@@ -4,11 +4,11 @@
 #include "unitysdk/miHoYoEmotion/TransitionType.h"
 namespace System { class String; }
 
-#define MIHOYOEMOTION_SEQUENCEBAKEDATA_BAKEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xB720920)
+#define MIHOYOEMOTION_SEQUENCEBAKEDATA_BAKEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xBA698C0)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int SequenceBakeData_BakeData_TypeDefinitionIndex = 46996;
+	inline static constexpr unsigned int SequenceBakeData_BakeData_TypeDefinitionIndex = 47825;
 
 	class SequenceBakeData_BakeData : public ::System::Object
 	{

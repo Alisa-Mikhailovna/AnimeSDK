@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int MonopolyGameState_TypeDefinitionIndex = 43524;
+	inline static constexpr unsigned int MonopolyGameState_TypeDefinitionIndex = 44172;
 
 	enum class MonopolyGameState : ::System::Int32
 	{

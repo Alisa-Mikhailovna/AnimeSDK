@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RequestPassByValueSourceType_TypeDefinitionIndex = 24972;
+	inline static constexpr unsigned int RequestPassByValueSourceType_TypeDefinitionIndex = 25627;
 
 	enum class RequestPassByValueSourceType : ::System::Int32
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define EGFGHEMHLCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC13B90)
+#define EGFGHEMHLCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA84420)
 
-inline static constexpr unsigned int EGFGHEMHLCO_TypeDefinitionIndex = 44857;
+inline static constexpr unsigned int EGFGHEMHLCO_TypeDefinitionIndex = 45554;
 
 	class EGFGHEMHLCO : public ::System::Object
 	{

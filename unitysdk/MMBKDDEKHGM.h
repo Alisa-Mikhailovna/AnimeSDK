@@ -4,9 +4,9 @@
 class EFJCOMHLIDO;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MMBKDDEKHGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC27AF70)
+#define MMBKDDEKHGM_CTOR_OFFSET UNITYSDK_OFFSET(0xCA0D030)
 
-inline static constexpr unsigned int MMBKDDEKHGM_TypeDefinitionIndex = 85114;
+inline static constexpr unsigned int MMBKDDEKHGM_TypeDefinitionIndex = 88473;
 
 	class MMBKDDEKHGM : public ::NPEJPBFILIP
 	{

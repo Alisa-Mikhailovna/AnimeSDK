@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PeiPeiChallengeUpdateCheckPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JKPLAOOHMOG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA56A40)
-#define JKPLAOOHMOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA56A70)
+#define JKPLAOOHMOG_CTOR_OFFSET UNITYSDK_OFFSET(0xC144100)
+#define JKPLAOOHMOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC144130)
 
-inline static constexpr unsigned int JKPLAOOHMOG_TypeDefinitionIndex = 54224;
+inline static constexpr unsigned int JKPLAOOHMOG_TypeDefinitionIndex = 55353;
 
 	class JKPLAOOHMOG
 	{

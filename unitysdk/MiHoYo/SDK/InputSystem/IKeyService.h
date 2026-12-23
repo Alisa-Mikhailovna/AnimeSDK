@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::InputSystem
 {
-	inline static constexpr unsigned int IKeyService_TypeDefinitionIndex = 10115;
+	inline static constexpr unsigned int IKeyService_TypeDefinitionIndex = 10244;
 
 	class IKeyService
 	{

@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace UnityEngine { class Transform; }
 
-#define HOUDINIENGINEUNITY_TEST_TRANSFORM_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB40550)
-#define HOUDINIENGINEUNITY_TEST_TRANSFORM_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB40590)
-#define HOUDINIENGINEUNITY_TEST_TRANSFORM_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1CB405A0)
-#define HOUDINIENGINEUNITY_TEST_TRANSFORM_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1CB405E0)
+#define HOUDINIENGINEUNITY_TEST_TRANSFORM_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D95BB80)
+#define HOUDINIENGINEUNITY_TEST_TRANSFORM_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D95BBC0)
+#define HOUDINIENGINEUNITY_TEST_TRANSFORM_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D95BBD0)
+#define HOUDINIENGINEUNITY_TEST_TRANSFORM_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D95BC10)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Transform_Extensions___c_TypeDefinitionIndex = 41690;
+	inline static constexpr unsigned int Test_Transform_Extensions___c_TypeDefinitionIndex = 42348;
 
 	class Test_Transform_Extensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Converter_2<::UnityEngine::Transform*, ::HoudiniEngineUnity::Test_Transform*>** StaticGet___9__1_0()
+		static ::System::Converter_2<::UnityEngine::Transform*, ::HoudiniEngineUnity::Test_Transform*>** StaticGet___9__2_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Transform*, ::HoudiniEngineUnity::Test_Transform*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68EF0);
+			return (::System::Converter_2<::UnityEngine::Transform*, ::HoudiniEngineUnity::Test_Transform*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39D50);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68EF8);
+			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39D58);
 		}
 
-		static ::System::Converter_2<::UnityEngine::Transform*, ::HoudiniEngineUnity::Test_Transform*>** StaticGet___9__2_0()
+		static ::System::Converter_2<::UnityEngine::Transform*, ::HoudiniEngineUnity::Test_Transform*>** StaticGet___9__1_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Transform*, ::HoudiniEngineUnity::Test_Transform*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68F00);
+			return (::System::Converter_2<::UnityEngine::Transform*, ::HoudiniEngineUnity::Test_Transform*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39D60);
 		}
 
 		static ::System::Void _cctor()

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_SYSTEMMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D168FD0)
+#define MIHOYO_SDK_SYSTEMMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB3850)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SystemModel_TypeDefinitionIndex = 7899;
+	inline static constexpr unsigned int SystemModel_TypeDefinitionIndex = 7944;
 
 	class SystemModel : public ::System::Object
 	{

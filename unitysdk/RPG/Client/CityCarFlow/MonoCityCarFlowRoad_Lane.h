@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARFLOWROAD_LANE_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D73D0)
+#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARFLOWROAD_LANE_CTOR_OFFSET UNITYSDK_OFFSET(0xDE12800)
 
 namespace RPG::Client::CityCarFlow
 {
-	inline static constexpr unsigned int MonoCityCarFlowRoad_Lane_TypeDefinitionIndex = 85107;
+	inline static constexpr unsigned int MonoCityCarFlowRoad_Lane_TypeDefinitionIndex = 88466;
 
 	class MonoCityCarFlowRoad_Lane : public ::System::Object
 	{

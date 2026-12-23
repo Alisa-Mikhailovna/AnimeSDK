@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NKKEFCINGAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC51D830)
+#define NKKEFCINGAA_CTOR_OFFSET UNITYSDK_OFFSET(0xCCCC150)
 
-inline static constexpr unsigned int NKKEFCINGAA_TypeDefinitionIndex = 77088;
+inline static constexpr unsigned int NKKEFCINGAA_TypeDefinitionIndex = 78332;
 
 	class NKKEFCINGAA : public ::System::Object
 	{

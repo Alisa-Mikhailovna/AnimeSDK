@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OICubeType_TypeDefinitionIndex = 81448;
+	inline static constexpr unsigned int OICubeType_TypeDefinitionIndex = 83353;
 
 	enum class OICubeType : ::System::UInt32
 	{

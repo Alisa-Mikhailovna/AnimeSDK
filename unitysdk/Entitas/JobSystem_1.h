@@ -6,7 +6,7 @@ namespace Entitas { template <typename T> class Job_1; }
 
 namespace Entitas
 {
-	inline static constexpr unsigned int JobSystem_1_TypeDefinitionIndex = 10059;
+	inline static constexpr unsigned int JobSystem_1_TypeDefinitionIndex = 10188;
 
 	template <typename T>
 	class JobSystem_1 : public ::System::Object

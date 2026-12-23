@@ -8,13 +8,13 @@ namespace RPG::GameCore { class LittleGameCustomVisibilityConfig; }
 namespace RPG::GameCore { class LittleGameDynamicVar; }
 namespace RPG::GameCore { class LittleGameLevelVarCondition; }
 
-#define RPG_GAMECORE_LITTLEGAMECUSTOMVISIBILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA21240)
-#define RPG_GAMECORE_LITTLEGAMECUSTOMVISIBILITYCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA21280)
-#define RPG_GAMECORE_LITTLEGAMECUSTOMVISIBILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA210A0)
+#define RPG_GAMECORE_LITTLEGAMECUSTOMVISIBILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8CB6F0)
+#define RPG_GAMECORE_LITTLEGAMECUSTOMVISIBILITYCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8CB730)
+#define RPG_GAMECORE_LITTLEGAMECUSTOMVISIBILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CB550)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameCustomVisibilityConfig_TypeDefinitionIndex = 19032;
+	inline static constexpr unsigned int LittleGameCustomVisibilityConfig_TypeDefinitionIndex = 19652;
 
 	class LittleGameCustomVisibilityConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

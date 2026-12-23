@@ -4,7 +4,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int AComponentUpdateHandler_1_TypeDefinitionIndex = 37781;
+	inline static constexpr unsigned int AComponentUpdateHandler_1_TypeDefinitionIndex = 38441;
 
 	template <typename T>
 	class AComponentUpdateHandler_1 : public ::System::Object

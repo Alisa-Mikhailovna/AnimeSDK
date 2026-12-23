@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int IHLAMPEMMMC_TypeDefinitionIndex = 60286;
+inline static constexpr unsigned int IHLAMPEMMMC_TypeDefinitionIndex = 61422;
 
 	struct alignas(8) IHLAMPEMMMC
 	{

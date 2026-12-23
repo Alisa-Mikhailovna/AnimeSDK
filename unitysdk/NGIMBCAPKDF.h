@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define NGIMBCAPKDF_CTOR_OFFSET UNITYSDK_OFFSET(0xC4855B0)
-#define NGIMBCAPKDF_GET_CONFIGTYPE_OFFSET UNITYSDK_OFFSET(0xC4855C0)
+#define NGIMBCAPKDF_CTOR_OFFSET UNITYSDK_OFFSET(0xCC2E460)
+#define NGIMBCAPKDF_GET_CONFIGTYPE_OFFSET UNITYSDK_OFFSET(0xCC2E470)
 
-inline static constexpr unsigned int NGIMBCAPKDF_TypeDefinitionIndex = 85029;
+inline static constexpr unsigned int NGIMBCAPKDF_TypeDefinitionIndex = 88388;
 
 	class NGIMBCAPKDF : public ::System::Attribute
 	{

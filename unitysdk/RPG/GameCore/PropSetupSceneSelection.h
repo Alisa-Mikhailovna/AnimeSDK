@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PropSetupSceneSelection; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PROPSETUPSCENESELECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB6E100)
-#define RPG_GAMECORE_PROPSETUPSCENESELECTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB6E130)
-#define RPG_GAMECORE_PROPSETUPSCENESELECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB6E0B0)
+#define RPG_GAMECORE_PROPSETUPSCENESELECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA45E50)
+#define RPG_GAMECORE_PROPSETUPSCENESELECTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA45E80)
+#define RPG_GAMECORE_PROPSETUPSCENESELECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA45E00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSetupSceneSelection_TypeDefinitionIndex = 22428;
+	inline static constexpr unsigned int PropSetupSceneSelection_TypeDefinitionIndex = 23075;
 
 	class PropSetupSceneSelection : public ::RPG::GameCore::TaskConfig
 	{

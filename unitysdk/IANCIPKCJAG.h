@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByUsedFiveDimHoldDash; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IANCIPKCJAG_CTOR_OFFSET UNITYSDK_OFFSET(0x16DC9210)
-#define IANCIPKCJAG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16DC9240)
+#define IANCIPKCJAG_CTOR_OFFSET UNITYSDK_OFFSET(0x1790C3D0)
+#define IANCIPKCJAG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1790C400)
 
-inline static constexpr unsigned int IANCIPKCJAG_TypeDefinitionIndex = 53968;
+inline static constexpr unsigned int IANCIPKCJAG_TypeDefinitionIndex = 55097;
 
 	class IANCIPKCJAG
 	{

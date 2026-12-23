@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraSettleCommandType_TypeDefinitionIndex = 64894;
+	inline static constexpr unsigned int ChimeraSettleCommandType_TypeDefinitionIndex = 66078;
 
 	enum class ChimeraSettleCommandType : ::System::Int32
 	{

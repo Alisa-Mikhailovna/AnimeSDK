@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_CharacterEncoding_TypeDefinitionIndex = 40924;
+	inline static constexpr unsigned int CriAtomEx_CharacterEncoding_TypeDefinitionIndex = 41582;
 
 	enum class CriAtomEx_CharacterEncoding : ::System::Int32
 	{

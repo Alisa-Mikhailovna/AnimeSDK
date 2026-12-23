@@ -11,7 +11,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AbsDownloadData_1_TypeDefinitionIndex = 60722;
+	inline static constexpr unsigned int AbsDownloadData_1_TypeDefinitionIndex = 61859;
 
 	template <typename T>
 	class AbsDownloadData_1 : public ::System::Object

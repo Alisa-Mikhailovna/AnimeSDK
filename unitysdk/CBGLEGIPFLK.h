@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CBGLEGIPFLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEAB040)
-#define CBGLEGIPFLK_ODBILIAKBFD_OFFSET UNITYSDK_OFFSET(0x1FEAAE20)
+#define CBGLEGIPFLK_CTOR_OFFSET UNITYSDK_OFFSET(0x20D7A490)
+#define CBGLEGIPFLK_ODBILIAKBFD_OFFSET UNITYSDK_OFFSET(0x20D7A270)
 
-inline static constexpr unsigned int CBGLEGIPFLK_TypeDefinitionIndex = 36100;
+inline static constexpr unsigned int CBGLEGIPFLK_TypeDefinitionIndex = 36858;
 
 	class CBGLEGIPFLK : public ::System::Object
 	{

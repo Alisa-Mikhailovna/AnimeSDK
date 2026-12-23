@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PunkLordGroupType_TypeDefinitionIndex = 12342;
+	inline static constexpr unsigned int PunkLordGroupType_TypeDefinitionIndex = 12707;
 
 	enum class PunkLordGroupType : ::System::Int32
 	{

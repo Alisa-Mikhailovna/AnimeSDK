@@ -4,10 +4,10 @@
 class FHFCJKKKNLP;
 class OJLEPBKHELL;
 
-#define OJLEPBKHELL___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B5720)
-#define OJLEPBKHELL___C__DISPLAYCLASS3_0__ENTERGAME_B__0_OFFSET UNITYSDK_OFFSET(0xC7B5B60)
+#define OJLEPBKHELL___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCFAB8C0)
+#define OJLEPBKHELL___C__DISPLAYCLASS3_0__ENTERGAME_B__0_OFFSET UNITYSDK_OFFSET(0xCFABD00)
 
-inline static constexpr unsigned int OJLEPBKHELL___c__DisplayClass3_0_TypeDefinitionIndex = 77612;
+inline static constexpr unsigned int OJLEPBKHELL___c__DisplayClass3_0_TypeDefinitionIndex = 78856;
 
 	class OJLEPBKHELL___c__DisplayClass3_0 : public ::System::Object
 	{

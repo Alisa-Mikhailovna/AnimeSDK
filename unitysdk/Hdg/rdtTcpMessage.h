@@ -3,7 +3,7 @@
 
 namespace Hdg
 {
-	inline static constexpr unsigned int rdtTcpMessage_TypeDefinitionIndex = 48004;
+	inline static constexpr unsigned int rdtTcpMessage_TypeDefinitionIndex = 48850;
 
 	class rdtTcpMessage
 	{

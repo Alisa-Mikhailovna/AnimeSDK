@@ -4,18 +4,17 @@
 class LJGBFOPABCB;
 namespace RPG::GameCore { class BossInfoBarCustomizedTutorialConfig; }
 
-#define LJGBFOPABCB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBFB3F50)
-#define LJGBFOPABCB_CTOR_OFFSET UNITYSDK_OFFSET(0xBFB3FE0)
-#define LJGBFOPABCB_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xBFB3FF0)
+#define LJGBFOPABCB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC714D00)
+#define LJGBFOPABCB_CTOR_OFFSET UNITYSDK_OFFSET(0xC714D90)
+#define LJGBFOPABCB_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xC714DA0)
 
-inline static constexpr unsigned int LJGBFOPABCB_TypeDefinitionIndex = 73744;
+inline static constexpr unsigned int LJGBFOPABCB_TypeDefinitionIndex = 74955;
 
 	class LJGBFOPABCB : public ::System::Object
 	{
 	public:
-		::System::Boolean JAJEFDODIIM; // 0x10
-		::System::Byte _padding0[0x3];
-		::System::UInt32 LKGLNFBMHOG; // 0x14
+		::System::UInt32 LKGLNFBMHOG; // 0x10
+		::System::Boolean JAJEFDODIIM; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LJGBFOPABCB_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class BCFAKEGJPKN;
 
-#define LGOMFCCFGFF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBF34C70)
-#define LGOMFCCFGFF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF34D30)
+#define LGOMFCCFGFF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC693670)
+#define LGOMFCCFGFF_CTOR_OFFSET UNITYSDK_OFFSET(0xC693730)
 
-inline static constexpr unsigned int LGOMFCCFGFF_TypeDefinitionIndex = 82861;
+inline static constexpr unsigned int LGOMFCCFGFF_TypeDefinitionIndex = 84769;
 
 	class LGOMFCCFGFF : public ::System::Object
 	{

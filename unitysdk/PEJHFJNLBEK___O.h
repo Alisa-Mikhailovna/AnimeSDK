@@ -1,61 +1,61 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class PEJHFJNLBEK_GBPFHEABKPE;
+class PEJHFJNLBEK_GNDAMKPDCHI;
 
-inline static constexpr unsigned int PEJHFJNLBEK___O_TypeDefinitionIndex = 51372;
+inline static constexpr unsigned int PEJHFJNLBEK___O_TypeDefinitionIndex = 52451;
 
 	class PEJHFJNLBEK___O : public ::System::Object
 	{
 	public:
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__8___Version()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__8___Version()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x692C0);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F30);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__7___SendLuaData()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__0___Init()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x692C8);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F38);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__3___OnLuaInvoke()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__2___OnDownloadNewData()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x692D0);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F40);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__5___RunLuaBattleCheck()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__9___IsLuaRunEnable()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x692D8);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F48);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__0___Init()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__1___InvokeTick()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x692E0);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F50);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__4___RunLocalLuashellTask()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__4___RunLocalLuashellTask()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x692E8);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F58);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__1___InvokeTick()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__7___SendLuaData()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x692F0);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F60);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__2___OnDownloadNewData()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__6___RunLuaTickCheck()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x692F8);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F68);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__9___IsLuaRunEnable()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__5___RunLuaBattleCheck()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x69300);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F70);
 		}
 
-		static ::PEJHFJNLBEK_GBPFHEABKPE** StaticGet__6___RunLuaTickCheck()
+		static ::PEJHFJNLBEK_GNDAMKPDCHI** StaticGet__3___OnLuaInvoke()
 		{
-			return (::PEJHFJNLBEK_GBPFHEABKPE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x69308);
+			return (::PEJHFJNLBEK_GNDAMKPDCHI**)UnitySDK::FromName("", "<>O")->GetStaticField(0x77F78);
 		}
 
 	};

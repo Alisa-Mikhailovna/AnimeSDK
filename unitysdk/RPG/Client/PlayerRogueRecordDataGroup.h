@@ -8,21 +8,21 @@ namespace RPG::Client { class PlayerNousChessRogueRecordData; }
 namespace RPG::Client { class PlayerRogueRecordDataGroup; }
 namespace RPG::Client { class PlayerRogueTournRecordData; }
 
-#define RPG_CLIENT_PLAYERROGUERECORDDATAGROUP_CREATE_OFFSET UNITYSDK_OFFSET(0xE699B60)
-#define RPG_CLIENT_PLAYERROGUERECORDDATAGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0xE699BD0)
-#define RPG_CLIENT_PLAYERROGUERECORDDATAGROUP_SYNCDATA_OFFSET UNITYSDK_OFFSET(0xE6998A0)
+#define RPG_CLIENT_PLAYERROGUERECORDDATAGROUP_CREATE_OFFSET UNITYSDK_OFFSET(0xF04FE60)
+#define RPG_CLIENT_PLAYERROGUERECORDDATAGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0xF04FED0)
+#define RPG_CLIENT_PLAYERROGUERECORDDATAGROUP_SYNCDATA_OFFSET UNITYSDK_OFFSET(0xF04FBB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayerRogueRecordDataGroup_TypeDefinitionIndex = 65730;
+	inline static constexpr unsigned int PlayerRogueRecordDataGroup_TypeDefinitionIndex = 66918;
 
 	class PlayerRogueRecordDataGroup : public ::System::Object
 	{
 	public:
-		::RPG::Client::PlayerNousChessRogueRecordData* NousChessRogueRecordData; // 0x10
-		::RPG::Client::PlayerRogueTournRecordData* TournRogueRecordData; // 0x18
-		::RPG::Client::PlayerChessRogueRecordData* ChessRogueRecordData; // 0x20
-		::RPG::Client::PlayerMagicRogueRecordData* MagicRogueRecordData; // 0x28
+		::RPG::Client::PlayerRogueTournRecordData* TournRogueRecordData; // 0x10
+		::RPG::Client::PlayerChessRogueRecordData* ChessRogueRecordData; // 0x18
+		::RPG::Client::PlayerMagicRogueRecordData* MagicRogueRecordData; // 0x20
+		::RPG::Client::PlayerNousChessRogueRecordData* NousChessRogueRecordData; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PLAYERROGUERECORDDATAGROUP_CTOR_OFFSET))(this);

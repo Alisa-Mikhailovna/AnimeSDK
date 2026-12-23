@@ -8,12 +8,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ANEIICCDCHI_CTOR_OFFSET UNITYSDK_OFFSET(0x166FDC30)
-#define ANEIICCDCHI_EXECUTE_OFFSET UNITYSDK_OFFSET(0x166FDF00)
-#define ANEIICCDCHI_FILTER_OFFSET UNITYSDK_OFFSET(0x166FDEB0)
-#define ANEIICCDCHI_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x166FDCA0)
+#define ANEIICCDCHI_CTOR_OFFSET UNITYSDK_OFFSET(0x170B2220)
+#define ANEIICCDCHI_EXECUTE_OFFSET UNITYSDK_OFFSET(0x170B24F0)
+#define ANEIICCDCHI_FILTER_OFFSET UNITYSDK_OFFSET(0x170B24A0)
+#define ANEIICCDCHI_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x170B2290)
 
-inline static constexpr unsigned int ANEIICCDCHI_TypeDefinitionIndex = 80023;
+inline static constexpr unsigned int ANEIICCDCHI_TypeDefinitionIndex = 81604;
 
 	class ANEIICCDCHI
 	{

@@ -4,7 +4,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2RotW_TypeDefinitionIndex = 37670;
+	inline static constexpr unsigned int B2RotW_TypeDefinitionIndex = 38330;
 
 	struct alignas(4) B2RotW
 	{

@@ -5,11 +5,11 @@
 namespace RPG::Client::OpenWorld { class StreamingLodSetting; }
 namespace System { class String; }
 
-#define RPG_CLIENT_OPENWORLD_STREAMINGLAYERDETAIL_CTOR_OFFSET UNITYSDK_OFFSET(0xE4A3400)
+#define RPG_CLIENT_OPENWORLD_STREAMINGLAYERDETAIL_CTOR_OFFSET UNITYSDK_OFFSET(0xEE5A0C0)
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingLayerDetail_TypeDefinitionIndex = 75886;
+	inline static constexpr unsigned int StreamingLayerDetail_TypeDefinitionIndex = 77118;
 
 	class StreamingLayerDetail : public ::System::Object
 	{

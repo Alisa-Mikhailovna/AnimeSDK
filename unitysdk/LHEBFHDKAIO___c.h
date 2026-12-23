@@ -4,18 +4,18 @@
 class LHEBFHDKAIO;
 namespace System { class Object; }
 
-#define LHEBFHDKAIO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC7F3F0)
-#define LHEBFHDKAIO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC7F430)
-#define LHEBFHDKAIO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FC7F440)
+#define LHEBFHDKAIO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B5E2A0)
+#define LHEBFHDKAIO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B5E2E0)
+#define LHEBFHDKAIO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20B5E2F0)
 
-inline static constexpr unsigned int LHEBFHDKAIO___c_TypeDefinitionIndex = 29149;
+inline static constexpr unsigned int LHEBFHDKAIO___c_TypeDefinitionIndex = 29909;
 
 	class LHEBFHDKAIO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34340);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D120);
 		}
 
 		static ::System::Void _cctor()

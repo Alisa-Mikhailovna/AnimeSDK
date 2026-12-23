@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SceneTransformAnim_RotateType_TypeDefinitionIndex = 72920;
+	inline static constexpr unsigned int SceneTransformAnim_RotateType_TypeDefinitionIndex = 74135;
 
 	enum class SceneTransformAnim_RotateType : ::System::Int32
 	{

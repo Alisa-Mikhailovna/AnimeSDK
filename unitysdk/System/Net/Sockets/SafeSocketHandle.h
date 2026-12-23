@@ -6,11 +6,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Diagnostics { class StackTrace; }
 namespace System::Threading { class Thread; }
 
-#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x2032FB00)
-#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x2032EB60)
-#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_REGISTERFORBLOCKINGSYSCALL_OFFSET UNITYSDK_OFFSET(0x2032F450)
-#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_RELEASEHANDLE_OFFSET UNITYSDK_OFFSET(0x2032EC80)
-#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_UNREGISTERFORBLOCKINGSYSCALL_OFFSET UNITYSDK_OFFSET(0x2032F900)
+#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x2122A380)
+#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x212294C0)
+#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_REGISTERFORBLOCKINGSYSCALL_OFFSET UNITYSDK_OFFSET(0x21229D90)
+#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_RELEASEHANDLE_OFFSET UNITYSDK_OFFSET(0x212295E0)
+#define SYSTEM_NET_SOCKETS_SAFESOCKETHANDLE_UNREGISTERFORBLOCKINGSYSCALL_OFFSET UNITYSDK_OFFSET(0x2122A180)
 
 namespace System::Net::Sockets
 {
@@ -19,12 +19,12 @@ namespace System::Net::Sockets
 	class SafeSocketHandle : public ::Microsoft::Win32::SafeHandles::SafeHandleZeroOrMinusOneIsInvalid
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Threading::Thread*>* blocking_threads; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::Threading::Thread*, ::System::Diagnostics::StackTrace*>* threads_stacktraces; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::Threading::Thread*, ::System::Diagnostics::StackTrace*>* threads_stacktraces; // 0x20
+		::System::Collections::Generic::List_1<::System::Threading::Thread*>* blocking_threads; // 0x28
 		::System::Boolean in_cleanup; // 0x30
 		static ::System::Boolean* StaticGet_THROW_ON_ABORT_RETRIES()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("System.Net.Sockets", "SafeSocketHandle")->GetStaticField(0xB260);
+			return (::System::Boolean*)UnitySDK::FromName("System.Net.Sockets", "SafeSocketHandle")->GetStaticField(0x10270);
 		}
 
 		::System::Void _ctor(::System::IntPtr a1, ::System::Boolean a2)

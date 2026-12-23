@@ -4,18 +4,18 @@
 class MLAENDOFBCK;
 namespace System { class Object; }
 
-#define MLAENDOFBCK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDB2510)
-#define MLAENDOFBCK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB2550)
-#define MLAENDOFBCK___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x1FDB2560)
+#define MLAENDOFBCK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C95C00)
+#define MLAENDOFBCK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C95C40)
+#define MLAENDOFBCK___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x20C95C50)
 
-inline static constexpr unsigned int MLAENDOFBCK___c_TypeDefinitionIndex = 30624;
+inline static constexpr unsigned int MLAENDOFBCK___c_TypeDefinitionIndex = 31382;
 
 	class MLAENDOFBCK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5C670);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3B970);
 		}
 
 		static ::System::Void _cctor()

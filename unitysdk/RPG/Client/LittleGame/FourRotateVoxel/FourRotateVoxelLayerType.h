@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FourRotateVoxel
 {
-	inline static constexpr unsigned int FourRotateVoxelLayerType_TypeDefinitionIndex = 44161;
+	inline static constexpr unsigned int FourRotateVoxelLayerType_TypeDefinitionIndex = 44819;
 
 	enum class FourRotateVoxelLayerType : ::System::Int32
 	{

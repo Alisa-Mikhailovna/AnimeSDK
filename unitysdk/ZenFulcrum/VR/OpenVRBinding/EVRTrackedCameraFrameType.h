@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRTrackedCameraFrameType_TypeDefinitionIndex = 40170;
+	inline static constexpr unsigned int EVRTrackedCameraFrameType_TypeDefinitionIndex = 40829;
 
 	enum class EVRTrackedCameraFrameType : ::System::Int32
 	{

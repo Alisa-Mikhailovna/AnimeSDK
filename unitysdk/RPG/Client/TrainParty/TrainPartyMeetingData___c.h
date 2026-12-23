@@ -5,31 +5,31 @@ namespace RPG::Client::TrainParty { class TrainPartyMeetingPassengerCardInfo; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_TRAINPARTY_TRAINPARTYMEETINGDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xED5BBA0)
-#define RPG_CLIENT_TRAINPARTY_TRAINPARTYMEETINGDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xED5BBE0)
-#define RPG_CLIENT_TRAINPARTY_TRAINPARTYMEETINGDATA___C__ONCONFIRM_B__8_0_OFFSET UNITYSDK_OFFSET(0xED5BC10)
-#define RPG_CLIENT_TRAINPARTY_TRAINPARTYMEETINGDATA___C__REROLL_B__7_0_OFFSET UNITYSDK_OFFSET(0xED5BBF0)
+#define RPG_CLIENT_TRAINPARTY_TRAINPARTYMEETINGDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF754AA0)
+#define RPG_CLIENT_TRAINPARTY_TRAINPARTYMEETINGDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF754AE0)
+#define RPG_CLIENT_TRAINPARTY_TRAINPARTYMEETINGDATA___C__ONCONFIRM_B__8_0_OFFSET UNITYSDK_OFFSET(0xF754B10)
+#define RPG_CLIENT_TRAINPARTY_TRAINPARTYMEETINGDATA___C__REROLL_B__7_0_OFFSET UNITYSDK_OFFSET(0xF754AF0)
 
 namespace RPG::Client::TrainParty
 {
-	inline static constexpr unsigned int TrainPartyMeetingData___c_TypeDefinitionIndex = 76481;
+	inline static constexpr unsigned int TrainPartyMeetingData___c_TypeDefinitionIndex = 77725;
 
 	class TrainPartyMeetingData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::RPG::Client::TrainParty::TrainPartyMeetingPassengerCardInfo*, ::System::UInt32>** StaticGet___9__7_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.TrainParty", "<>c")->GetStaticField(0x31390);
+			return (::System::Func_2<::RPG::Client::TrainParty::TrainPartyMeetingPassengerCardInfo*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.TrainParty", "<>c")->GetStaticField(0x32EC0);
 		}
 
 		static ::System::Func_2<::RPG::Client::TrainParty::TrainPartyMeetingPassengerCardInfo*, ::System::UInt32>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::RPG::Client::TrainParty::TrainPartyMeetingPassengerCardInfo*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.TrainParty", "<>c")->GetStaticField(0x31398);
+			return (::System::Func_2<::RPG::Client::TrainParty::TrainPartyMeetingPassengerCardInfo*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.TrainParty", "<>c")->GetStaticField(0x32EC8);
 		}
 
-		static ::System::Func_2<::RPG::Client::TrainParty::TrainPartyMeetingPassengerCardInfo*, ::System::UInt32>** StaticGet___9__7_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::RPG::Client::TrainParty::TrainPartyMeetingPassengerCardInfo*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.TrainParty", "<>c")->GetStaticField(0x313A0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.TrainParty", "<>c")->GetStaticField(0x32ED0);
 		}
 
 		static ::System::Void _cctor()

@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define IJHOJHBEJGL_HADLEOMNCJC_OFFSET UNITYSDK_OFFSET(0x3E82320)
+#define IJHOJHBEJGL_HADLEOMNCJC_OFFSET UNITYSDK_OFFSET(0x3ED0330)
 
-inline static constexpr unsigned int IJHOJHBEJGL_TypeDefinitionIndex = 44362;
+inline static constexpr unsigned int IJHOJHBEJGL_TypeDefinitionIndex = 45020;
 
 	struct alignas(4) IJHOJHBEJGL
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define AAHPFGHKBOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB729380)
+#define AAHPFGHKBOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBA72A30)
 
-inline static constexpr unsigned int AAHPFGHKBOJ_TypeDefinitionIndex = 58142;
+inline static constexpr unsigned int AAHPFGHKBOJ_TypeDefinitionIndex = 59274;
 
 	class AAHPFGHKBOJ : public ::System::Object
 	{

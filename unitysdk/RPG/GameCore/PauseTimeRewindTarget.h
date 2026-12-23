@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class PauseTimeRewindTarget; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PAUSETIMEREWINDTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB0C980)
-#define RPG_GAMECORE_PAUSETIMEREWINDTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB0C990)
-#define RPG_GAMECORE_PAUSETIMEREWINDTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB0C940)
+#define RPG_GAMECORE_PAUSETIMEREWINDTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B6F30)
+#define RPG_GAMECORE_PAUSETIMEREWINDTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9B6F40)
+#define RPG_GAMECORE_PAUSETIMEREWINDTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B6EF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PauseTimeRewindTarget_TypeDefinitionIndex = 20996;
+	inline static constexpr unsigned int PauseTimeRewindTarget_TypeDefinitionIndex = 21643;
 
 	class PauseTimeRewindTarget : public ::RPG::GameCore::TaskConfig
 	{

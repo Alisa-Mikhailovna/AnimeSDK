@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define PAIBIGAADMI_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CCD40)
-#define PAIBIGAADMI_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xC8CCB80)
+#define PAIBIGAADMI_CTOR_OFFSET UNITYSDK_OFFSET(0xD0DB680)
+#define PAIBIGAADMI_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xD0DB4C0)
 
-inline static constexpr unsigned int PAIBIGAADMI_TypeDefinitionIndex = 68811;
+inline static constexpr unsigned int PAIBIGAADMI_TypeDefinitionIndex = 70012;
 
 	class PAIBIGAADMI : public ::System::Object
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ModifySkillPropertyBySlot; }
 namespace RPG::GameCore { class SkillDataPropertyModifyItem; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYSLOT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB43A0)
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYSLOT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB43E0)
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYSLOT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB4340)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYSLOT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95E950)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYSLOT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95E990)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYSLOT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95E8F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifySkillPropertyBySlot_TypeDefinitionIndex = 24003;
+	inline static constexpr unsigned int ModifySkillPropertyBySlot_TypeDefinitionIndex = 24653;
 
 	class ModifySkillPropertyBySlot : public ::RPG::GameCore::TaskConfig
 	{

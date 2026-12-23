@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerTeamEditUI; }
 
-#define GEAHBKJKJHA_CTOR_OFFSET UNITYSDK_OFFSET(0x168FF2E0)
-#define GEAHBKJKJHA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168FF310)
+#define GEAHBKJKJHA_CTOR_OFFSET UNITYSDK_OFFSET(0x1744EBB0)
+#define GEAHBKJKJHA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1744EBE0)
 
-inline static constexpr unsigned int GEAHBKJKJHA_TypeDefinitionIndex = 60069;
+inline static constexpr unsigned int GEAHBKJKJHA_TypeDefinitionIndex = 61205;
 
 	class GEAHBKJKJHA
 	{

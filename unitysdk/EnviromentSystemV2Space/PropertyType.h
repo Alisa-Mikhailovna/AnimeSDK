@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int PropertyType_TypeDefinitionIndex = 50588;
+	inline static constexpr unsigned int PropertyType_TypeDefinitionIndex = 51445;
 
 	enum class PropertyType : ::System::Int32
 	{

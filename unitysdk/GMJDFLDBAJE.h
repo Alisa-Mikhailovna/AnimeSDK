@@ -3,7 +3,7 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector3.h"
 
-inline static constexpr unsigned int GMJDFLDBAJE_TypeDefinitionIndex = 6252;
+inline static constexpr unsigned int GMJDFLDBAJE_TypeDefinitionIndex = 6265;
 
 	struct alignas(4) GMJDFLDBAJE
 	{

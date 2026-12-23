@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine::UI { class Image; }
 
-#define RPG_CLIENT_MONOVIDEOALPHACONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xE2D21F0)
-#define RPG_CLIENT_MONOVIDEOALPHACONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE2D2070)
-#define RPG_CLIENT_MONOVIDEOALPHACONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0xE2D2140)
+#define RPG_CLIENT_MONOVIDEOALPHACONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC87060)
+#define RPG_CLIENT_MONOVIDEOALPHACONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xEC86EE0)
+#define RPG_CLIENT_MONOVIDEOALPHACONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0xEC86FB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoVideoAlphaController_TypeDefinitionIndex = 75323;
+	inline static constexpr unsigned int MonoVideoAlphaController_TypeDefinitionIndex = 76555;
 
 	class MonoVideoAlphaController : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,18 +4,18 @@
 class OGBKODNDKEN;
 namespace System { class Object; }
 
-#define OGBKODNDKEN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0F43D0)
-#define OGBKODNDKEN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0F4400)
-#define OGBKODNDKEN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F0F4410)
+#define OGBKODNDKEN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFBA050)
+#define OGBKODNDKEN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBA080)
+#define OGBKODNDKEN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FFBA090)
 
-inline static constexpr unsigned int OGBKODNDKEN___c_TypeDefinitionIndex = 35848;
+inline static constexpr unsigned int OGBKODNDKEN___c_TypeDefinitionIndex = 36606;
 
 	class OGBKODNDKEN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x133B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A400);
 		}
 
 		static ::System::Void _cctor()

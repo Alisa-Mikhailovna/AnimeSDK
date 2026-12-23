@@ -6,26 +6,26 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChallengeStoryGroupExtraConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHALLENGESTORYGROUPEXTRACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E774D00)
-#define RPG_GAMECORE_CHALLENGESTORYGROUPEXTRACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E774540)
+#define RPG_GAMECORE_CHALLENGESTORYGROUPEXTRACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6238E0)
+#define RPG_GAMECORE_CHALLENGESTORYGROUPEXTRACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F623120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengeStoryGroupExtraConfigRow_TypeDefinitionIndex = 13059;
+	inline static constexpr unsigned int ChallengeStoryGroupExtraConfigRow_TypeDefinitionIndex = 13425;
 
 	class ChallengeStoryGroupExtraConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* ThemePosterBgPicPath; // 0x10
-		::System::String* ThemeToastPicPath; // 0x18
+		::Il2CppArray<::System::UInt32>* BuffList; // 0x10
+		::System::String* ThemePosterBgPicPath; // 0x18
 		::System::String* ThemePosterTabPicPath; // 0x20
-		::System::String* ThemePosterEffectPrefabPath; // 0x28
-		::Il2CppArray<::System::UInt32>* BuffList; // 0x30
-		::Il2CppArray<::System::UInt32>* SubMazeBuffList; // 0x38
-		::System::String* ThemeIconPicPath; // 0x40
-		::System::UInt32 ThemeID; // 0x48
+		::Il2CppArray<::System::UInt32>* SubMazeBuffList; // 0x28
+		::System::String* ThemeIconPicPath; // 0x30
+		::System::String* ThemePosterEffectPrefabPath; // 0x38
+		::System::String* ThemeToastPicPath; // 0x40
+		::System::UInt32 GroupID; // 0x48
 		::RPG::GameCore::ChallengeStoryType StoryType; // 0x4C
-		::System::UInt32 GroupID; // 0x50
+		::System::UInt32 ThemeID; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHALLENGESTORYGROUPEXTRACONFIGROW_CTOR_OFFSET))(this);

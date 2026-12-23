@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ResetAbilityStartTimeStamp; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AMJLINJJKDD_CTOR_OFFSET UNITYSDK_OFFSET(0x163F2A70)
-#define AMJLINJJKDD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163F2AA0)
+#define AMJLINJJKDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1709E110)
+#define AMJLINJJKDD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1709E140)
 
-inline static constexpr unsigned int AMJLINJJKDD_TypeDefinitionIndex = 60120;
+inline static constexpr unsigned int AMJLINJJKDD_TypeDefinitionIndex = 61256;
 
 	class AMJLINJJKDD
 	{

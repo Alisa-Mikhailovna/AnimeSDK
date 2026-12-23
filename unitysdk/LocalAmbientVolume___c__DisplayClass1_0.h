@@ -4,10 +4,10 @@
 namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class Object; }
 
-#define LOCALAMBIENTVOLUME___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC099C00)
-#define LOCALAMBIENTVOLUME___C__DISPLAYCLASS1_0__UNSERIALIZEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xC09C280)
+#define LOCALAMBIENTVOLUME___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC850840)
+#define LOCALAMBIENTVOLUME___C__DISPLAYCLASS1_0__UNSERIALIZEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xC852E80)
 
-inline static constexpr unsigned int LocalAmbientVolume___c__DisplayClass1_0_TypeDefinitionIndex = 48496;
+inline static constexpr unsigned int LocalAmbientVolume___c__DisplayClass1_0_TypeDefinitionIndex = 49342;
 
 	class LocalAmbientVolume___c__DisplayClass1_0 : public ::System::Object
 	{

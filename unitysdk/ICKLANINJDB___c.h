@@ -4,18 +4,18 @@
 class ICKLANINJDB;
 namespace System { class Object; }
 
-#define ICKLANINJDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F93F8D0)
-#define ICKLANINJDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F93F910)
-#define ICKLANINJDB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F93F920)
+#define ICKLANINJDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20815320)
+#define ICKLANINJDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20815360)
+#define ICKLANINJDB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20815370)
 
-inline static constexpr unsigned int ICKLANINJDB___c_TypeDefinitionIndex = 29095;
+inline static constexpr unsigned int ICKLANINJDB___c_TypeDefinitionIndex = 29855;
 
 	class ICKLANINJDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B940);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B7E0);
 		}
 
 		static ::System::Void _cctor()

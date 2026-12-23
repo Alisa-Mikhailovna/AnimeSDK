@@ -3,10 +3,10 @@
 class EDFBEHBEDED;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HNEFJBBLEHA_CTOR_OFFSET UNITYSDK_OFFSET(0x16D32100)
-#define HNEFJBBLEHA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D32130)
+#define HNEFJBBLEHA_CTOR_OFFSET UNITYSDK_OFFSET(0x1786FE50)
+#define HNEFJBBLEHA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1786FE80)
 
-inline static constexpr unsigned int HNEFJBBLEHA_TypeDefinitionIndex = 54126;
+inline static constexpr unsigned int HNEFJBBLEHA_TypeDefinitionIndex = 55255;
 
 	class HNEFJBBLEHA
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define BILNKKBKIAN_CTOR_OFFSET UNITYSDK_OFFSET(0xBE48AF0)
+#define BILNKKBKIAN_CTOR_OFFSET UNITYSDK_OFFSET(0xC55FCE0)
 
-inline static constexpr unsigned int BILNKKBKIAN_TypeDefinitionIndex = 73560;
+inline static constexpr unsigned int BILNKKBKIAN_TypeDefinitionIndex = 74771;
 
 	class BILNKKBKIAN : public ::System::Object
 	{

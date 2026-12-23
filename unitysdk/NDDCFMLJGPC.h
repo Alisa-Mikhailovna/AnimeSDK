@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionChangeRobinRadiusByVote; }
 
-#define NDDCFMLJGPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D907F50)
-#define NDDCFMLJGPC_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D907F60)
+#define NDDCFMLJGPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E74B910)
+#define NDDCFMLJGPC_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E74B920)
 
-inline static constexpr unsigned int NDDCFMLJGPC_TypeDefinitionIndex = 38309;
+inline static constexpr unsigned int NDDCFMLJGPC_TypeDefinitionIndex = 38969;
 
 	class NDDCFMLJGPC : public ::GPLOFONGBGI
 	{

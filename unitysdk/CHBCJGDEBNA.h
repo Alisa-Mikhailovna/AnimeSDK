@@ -3,10 +3,10 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class Action; }
 
-#define CHBCJGDEBNA_CTOR_OFFSET UNITYSDK_OFFSET(0xD63E2E0)
-#define CHBCJGDEBNA_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0xD63E340)
+#define CHBCJGDEBNA_CTOR_OFFSET UNITYSDK_OFFSET(0xE2925A0)
+#define CHBCJGDEBNA_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0xE292600)
 
-inline static constexpr unsigned int CHBCJGDEBNA_TypeDefinitionIndex = 62528;
+inline static constexpr unsigned int CHBCJGDEBNA_TypeDefinitionIndex = 63689;
 
 	class CHBCJGDEBNA : public ::System::Exception
 	{

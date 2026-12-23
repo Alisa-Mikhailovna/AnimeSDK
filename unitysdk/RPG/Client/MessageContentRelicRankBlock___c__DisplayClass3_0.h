@@ -4,12 +4,12 @@
 namespace RPG::Client { class MessageContentRelicRankBlock; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_MESSAGECONTENTRELICRANKBLOCK___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE130990)
-#define RPG_CLIENT_MESSAGECONTENTRELICRANKBLOCK___C__DISPLAYCLASS3_0__REQUESTRELICRANKDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE130BE0)
+#define RPG_CLIENT_MESSAGECONTENTRELICRANKBLOCK___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEAE3470)
+#define RPG_CLIENT_MESSAGECONTENTRELICRANKBLOCK___C__DISPLAYCLASS3_0__REQUESTRELICRANKDATA_B__0_OFFSET UNITYSDK_OFFSET(0xEAE36C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MessageContentRelicRankBlock___c__DisplayClass3_0_TypeDefinitionIndex = 64699;
+	inline static constexpr unsigned int MessageContentRelicRankBlock___c__DisplayClass3_0_TypeDefinitionIndex = 65883;
 
 	class MessageContentRelicRankBlock___c__DisplayClass3_0 : public ::System::Object
 	{

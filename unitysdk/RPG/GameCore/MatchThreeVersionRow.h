@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeVersionRow; }
 
-#define RPG_GAMECORE_MATCHTHREEVERSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA78620)
-#define RPG_GAMECORE_MATCHTHREEVERSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA78480)
+#define RPG_GAMECORE_MATCHTHREEVERSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F922A80)
+#define RPG_GAMECORE_MATCHTHREEVERSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9228E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeVersionRow_TypeDefinitionIndex = 11952;
+	inline static constexpr unsigned int MatchThreeVersionRow_TypeDefinitionIndex = 12315;
 
 	class MatchThreeVersionRow : public ::System::Object
 	{

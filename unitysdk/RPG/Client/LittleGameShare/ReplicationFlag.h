@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int ReplicationFlag_TypeDefinitionIndex = 37803;
+	inline static constexpr unsigned int ReplicationFlag_TypeDefinitionIndex = 38463;
 
 	enum class ReplicationFlag : ::System::Byte
 	{

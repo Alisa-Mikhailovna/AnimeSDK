@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ISubsystemDescriptor_TypeDefinitionIndex = 5833;
+	inline static constexpr unsigned int ISubsystemDescriptor_TypeDefinitionIndex = 5846;
 
 	class ISubsystemDescriptor
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DebugLogLevel_TypeDefinitionIndex = 25261;
+	inline static constexpr unsigned int DebugLogLevel_TypeDefinitionIndex = 25918;
 
 	enum class DebugLogLevel : ::System::Int32
 	{

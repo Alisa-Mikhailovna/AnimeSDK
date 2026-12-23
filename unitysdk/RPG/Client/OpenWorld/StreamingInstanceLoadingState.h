@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingInstanceLoadingState_TypeDefinitionIndex = 76069;
+	inline static constexpr unsigned int StreamingInstanceLoadingState_TypeDefinitionIndex = 77301;
 
 	enum class StreamingInstanceLoadingState : ::System::Int16
 	{

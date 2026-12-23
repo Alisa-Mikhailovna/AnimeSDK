@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GFOGJOBKNLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC65710)
+#define GFOGJOBKNLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD64A0)
 
-inline static constexpr unsigned int GFOGJOBKNLO_TypeDefinitionIndex = 44840;
+inline static constexpr unsigned int GFOGJOBKNLO_TypeDefinitionIndex = 45537;
 
 	class GFOGJOBKNLO : public ::System::Object
 	{

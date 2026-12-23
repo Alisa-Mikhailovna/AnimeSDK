@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersStageType_TypeDefinitionIndex = 12540;
+	inline static constexpr unsigned int TeamTowersStageType_TypeDefinitionIndex = 12905;
 
 	enum class TeamTowersStageType : ::System::Int32
 	{

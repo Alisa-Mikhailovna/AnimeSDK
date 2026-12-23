@@ -4,18 +4,18 @@
 namespace System { class String; }
 namespace ZenFulcrum::EmbeddedBrowser { class Browser; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS245_0_CTOR_OFFSET UNITYSDK_OFFSET(0x208F4D10)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS245_0__CB_FORWARDJSCALLFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x208F7370)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS245_0_CTOR_OFFSET UNITYSDK_OFFSET(0x217EB6E0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS245_0__CB_FORWARDJSCALLFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x217EDD40)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass245_0_TypeDefinitionIndex = 40286;
+	inline static constexpr unsigned int Browser___c__DisplayClass245_0_TypeDefinitionIndex = 40945;
 
 	class Browser___c__DisplayClass245_0 : public ::System::Object
 	{
 	public:
-		::System::String* data; // 0x10
-		::ZenFulcrum::EmbeddedBrowser::Browser* browser; // 0x18
+		::ZenFulcrum::EmbeddedBrowser::Browser* browser; // 0x10
+		::System::String* data; // 0x18
 		::System::Int32 callbackId; // 0x20
 		::System::Void _ctor()
 		{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_PROBUILDER_PROGRIDSCONDITIONALSNAPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2050D7D0)
+#define UNITYENGINE_PROBUILDER_PROGRIDSCONDITIONALSNAPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21404D00)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ProGridsConditionalSnapAttribute_TypeDefinitionIndex = 45487;
+	inline static constexpr unsigned int ProGridsConditionalSnapAttribute_TypeDefinitionIndex = 46315;
 
 	class ProGridsConditionalSnapAttribute : public ::System::Attribute
 	{

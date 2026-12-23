@@ -6,31 +6,31 @@ namespace System { class EventArgs; }
 namespace System { class EventHandler; }
 namespace System { class Object; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208FEA10)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208FEA50)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__INITWEBVIEWASYNC_B__45_1_OFFSET UNITYSDK_OFFSET(0x208FEA60)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__LOADNATIVECORE_B__50_0_OFFSET UNITYSDK_OFFSET(0x208FEB80)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x217F53B0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x217F53F0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__INITWEBVIEWASYNC_B__45_1_OFFSET UNITYSDK_OFFSET(0x217F5400)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE___C__LOADNATIVECORE_B__50_0_OFFSET UNITYSDK_OFFSET(0x217F5520)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative___c_TypeDefinitionIndex = 40391;
+	inline static constexpr unsigned int BrowserNative___c_TypeDefinitionIndex = 41050;
 
 	class BrowserNative___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__45_1()
-		{
-			return (::System::Action**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "<>c")->GetStaticField(0x46990);
-		}
-
 		static ::System::EventHandler** StaticGet___9__50_0()
 		{
-			return (::System::EventHandler**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "<>c")->GetStaticField(0x46998);
+			return (::System::EventHandler**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "<>c")->GetStaticField(0x18CE0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "<>c")->GetStaticField(0x469A0);
+			return (::System::Object**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "<>c")->GetStaticField(0x18CE8);
+		}
+
+		static ::System::Action** StaticGet___9__45_1()
+		{
+			return (::System::Action**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "<>c")->GetStaticField(0x18CF0);
 		}
 
 		static ::System::Void _cctor()

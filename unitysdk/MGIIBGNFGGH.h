@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowFiveDimBillboardChestIcon; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGIIBGNFGGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D3E40)
-#define MGIIBGNFGGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1D3E70)
+#define MGIIBGNFGGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC95A770)
+#define MGIIBGNFGGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC95A7A0)
 
-inline static constexpr unsigned int MGIIBGNFGGH_TypeDefinitionIndex = 54047;
+inline static constexpr unsigned int MGIIBGNFGGH_TypeDefinitionIndex = 55176;
 
 	class MGIIBGNFGGH
 	{

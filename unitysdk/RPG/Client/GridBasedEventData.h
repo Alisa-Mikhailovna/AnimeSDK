@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define RPG_CLIENT_GRIDBASEDEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDA50860)
+#define RPG_CLIENT_GRIDBASEDEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE3DB7A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridBasedEventData_TypeDefinitionIndex = 74613;
+	inline static constexpr unsigned int GridBasedEventData_TypeDefinitionIndex = 75825;
 
 	class GridBasedEventData : public ::System::Object
 	{

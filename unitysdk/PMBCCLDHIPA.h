@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByNPCStatus; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PMBCCLDHIPA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC431E0)
-#define PMBCCLDHIPA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC43210)
+#define PMBCCLDHIPA_CTOR_OFFSET UNITYSDK_OFFSET(0xD46BD90)
+#define PMBCCLDHIPA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD46BDC0)
 
-inline static constexpr unsigned int PMBCCLDHIPA_TypeDefinitionIndex = 55869;
+inline static constexpr unsigned int PMBCCLDHIPA_TypeDefinitionIndex = 56998;
 
 	class PMBCCLDHIPA
 	{

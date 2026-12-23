@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareChallengeGroupType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BJDFENLMNHO_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5BAC0)
-#define BJDFENLMNHO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE5BAF0)
+#define BJDFENLMNHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F81B0)
+#define BJDFENLMNHO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7F81E0)
 
-inline static constexpr unsigned int BJDFENLMNHO_TypeDefinitionIndex = 55683;
+inline static constexpr unsigned int BJDFENLMNHO_TypeDefinitionIndex = 56812;
 
 	class BJDFENLMNHO
 	{

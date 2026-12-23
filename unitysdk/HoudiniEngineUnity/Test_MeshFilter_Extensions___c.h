@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace UnityEngine { class MeshFilter; }
 
-#define HOUDINIENGINEUNITY_TEST_MESHFILTER_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB3D2C0)
-#define HOUDINIENGINEUNITY_TEST_MESHFILTER_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB3D300)
-#define HOUDINIENGINEUNITY_TEST_MESHFILTER_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1CB3D310)
-#define HOUDINIENGINEUNITY_TEST_MESHFILTER_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1CB3D350)
+#define HOUDINIENGINEUNITY_TEST_MESHFILTER_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D9588F0)
+#define HOUDINIENGINEUNITY_TEST_MESHFILTER_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D958930)
+#define HOUDINIENGINEUNITY_TEST_MESHFILTER_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D958940)
+#define HOUDINIENGINEUNITY_TEST_MESHFILTER_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D958980)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_MeshFilter_Extensions___c_TypeDefinitionIndex = 41717;
+	inline static constexpr unsigned int Test_MeshFilter_Extensions___c_TypeDefinitionIndex = 42375;
 
 	class Test_MeshFilter_Extensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Converter_2<::UnityEngine::MeshFilter*, ::HoudiniEngineUnity::Test_MeshFilter*>** StaticGet___9__1_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Converter_2<::UnityEngine::MeshFilter*, ::HoudiniEngineUnity::Test_MeshFilter*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68C70);
+			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39A40);
 		}
 
 		static ::System::Converter_2<::UnityEngine::MeshFilter*, ::HoudiniEngineUnity::Test_MeshFilter*>** StaticGet___9__2_0()
 		{
-			return (::System::Converter_2<::UnityEngine::MeshFilter*, ::HoudiniEngineUnity::Test_MeshFilter*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68C78);
+			return (::System::Converter_2<::UnityEngine::MeshFilter*, ::HoudiniEngineUnity::Test_MeshFilter*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39A48);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Converter_2<::UnityEngine::MeshFilter*, ::HoudiniEngineUnity::Test_MeshFilter*>** StaticGet___9__1_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68C80);
+			return (::System::Converter_2<::UnityEngine::MeshFilter*, ::HoudiniEngineUnity::Test_MeshFilter*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39A50);
 		}
 
 		static ::System::Void _cctor()

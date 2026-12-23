@@ -3,7 +3,7 @@
 
 namespace RPGTools::RoadGenerator
 {
-	inline static constexpr unsigned int FollowRoadMovement_EndBehavior_TypeDefinitionIndex = 49920;
+	inline static constexpr unsigned int FollowRoadMovement_EndBehavior_TypeDefinitionIndex = 50782;
 
 	enum class FollowRoadMovement_EndBehavior : ::System::Int32
 	{

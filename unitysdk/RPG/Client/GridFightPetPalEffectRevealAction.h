@@ -6,24 +6,24 @@ namespace RPG::Client { class GridFightPetPalEffectConfig; }
 namespace RPG::Client { class LuaUIController; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDC1DAF0)
-#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION_GET_PETPALCONFIG_OFFSET UNITYSDK_OFFSET(0xDC26350)
-#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION_GET_PETPALEFFECTCONFIG_OFFSET UNITYSDK_OFFSET(0xDC26360)
-#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION_REGISTERBEFOREFINISHACTION_OFFSET UNITYSDK_OFFSET(0xDC264F0)
-#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION__ONFINISH_OFFSET UNITYSDK_OFFSET(0xDC26480)
-#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION__ONSTART_OFFSET UNITYSDK_OFFSET(0xDC26380)
+#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE5C6640)
+#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION_GET_PETPALCONFIG_OFFSET UNITYSDK_OFFSET(0xE5C6620)
+#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION_GET_PETPALEFFECTCONFIG_OFFSET UNITYSDK_OFFSET(0xE5C6630)
+#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION_REGISTERBEFOREFINISHACTION_OFFSET UNITYSDK_OFFSET(0xE5C67D0)
+#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION__ONFINISH_OFFSET UNITYSDK_OFFSET(0xE5C6760)
+#define RPG_CLIENT_GRIDFIGHTPETPALEFFECTREVEALACTION__ONSTART_OFFSET UNITYSDK_OFFSET(0xE5C6660)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPetPalEffectRevealAction_TypeDefinitionIndex = 66729;
+	inline static constexpr unsigned int GridFightPetPalEffectRevealAction_TypeDefinitionIndex = 67922;
 
 	class GridFightPetPalEffectRevealAction : public ::RPG::Client::GridFightPreparationPendingAction
 	{
 	public:
-		::RPG::Client::GridFightPetPalEffectConfig* _PetPalEffectConfig_k__BackingField; // 0x20
-		::System::Action* _BeforeFinishAction; // 0x28
-		::RPG::Client::LuaUIController* _HandleUI; // 0x30
-		::RPG::Client::GridFightPetPalConfig* _PetPalConfig_k__BackingField; // 0x38
+		::RPG::Client::GridFightPetPalConfig* _PetPalConfig_k__BackingField; // 0x20
+		::RPG::Client::LuaUIController* _HandleUI; // 0x28
+		::System::Action* _BeforeFinishAction; // 0x30
+		::RPG::Client::GridFightPetPalEffectConfig* _PetPalEffectConfig_k__BackingField; // 0x38
 		// static const ::System::String* _SCRIPT_PATH; // 0x0
 		::System::Void _ctor(::RPG::Client::GridFightPetPalConfig* a1, ::RPG::Client::GridFightPetPalEffectConfig* a2)
 		{

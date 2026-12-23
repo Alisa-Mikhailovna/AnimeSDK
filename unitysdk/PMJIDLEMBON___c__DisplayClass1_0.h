@@ -5,10 +5,10 @@ class PMJIDLEMBON;
 namespace RPG::Client { class EquipmentItemData; }
 namespace System { class String; }
 
-#define PMJIDLEMBON___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCC52940)
-#define PMJIDLEMBON___C__DISPLAYCLASS1_0__CREATEITEM_B__0_OFFSET UNITYSDK_OFFSET(0xCC52960)
+#define PMJIDLEMBON___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD47D890)
+#define PMJIDLEMBON___C__DISPLAYCLASS1_0__CREATEITEM_B__0_OFFSET UNITYSDK_OFFSET(0xD47D8B0)
 
-inline static constexpr unsigned int PMJIDLEMBON___c__DisplayClass1_0_TypeDefinitionIndex = 67487;
+inline static constexpr unsigned int PMJIDLEMBON___c__DisplayClass1_0_TypeDefinitionIndex = 68679;
 
 	class PMJIDLEMBON___c__DisplayClass1_0 : public ::System::Object
 	{

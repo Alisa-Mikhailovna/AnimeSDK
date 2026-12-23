@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtStackProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HJJHKENLFDM_CTOR_OFFSET UNITYSDK_OFFSET(0x16C76610)
-#define HJJHKENLFDM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C76640)
+#define HJJHKENLFDM_CTOR_OFFSET UNITYSDK_OFFSET(0x177F3670)
+#define HJJHKENLFDM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177F36A0)
 
-inline static constexpr unsigned int HJJHKENLFDM_TypeDefinitionIndex = 55081;
+inline static constexpr unsigned int HJJHKENLFDM_TypeDefinitionIndex = 56210;
 
 	class HJJHKENLFDM
 	{

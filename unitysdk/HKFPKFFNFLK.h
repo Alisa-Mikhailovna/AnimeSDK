@@ -1,0 +1,149 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/AAHCFLAFJAK.h"
+#include "unitysdk/OAAHPONNBNJ.h"
+class AOPFJGOELGI;
+class BMKBCAEIOIJ;
+class PAOIOEJOHEJ;
+namespace RPG::GameCore { class BangbooVsChenlingProjectileConfig; }
+
+#define HKFPKFFNFLK_ANNGEIHALOD_OFFSET UNITYSDK_OFFSET(0x307E660)
+#define HKFPKFFNFLK_CCFIMAAPLID_OFFSET UNITYSDK_OFFSET(0x307E150)
+#define HKFPKFFNFLK_CTOR_OFFSET UNITYSDK_OFFSET(0x307E0E0)
+#define HKFPKFFNFLK_DJMOOLAIGEO_OFFSET UNITYSDK_OFFSET(0x307E020)
+#define HKFPKFFNFLK_GEMLHAGDHKA_OFFSET UNITYSDK_OFFSET(0x307E7B0)
+#define HKFPKFFNFLK_GET_ACTIONBLACKBOARD_OFFSET UNITYSDK_OFFSET(0xEF830)
+#define HKFPKFFNFLK_GET_DAMAGE_OFFSET UNITYSDK_OFFSET(0x13740)
+#define HKFPKFFNFLK_GET_EXECUTORCONTAINER_OFFSET UNITYSDK_OFFSET(0x9AD0)
+#define HKFPKFFNFLK_GET_PROJECTILE_OFFSET UNITYSDK_OFFSET(0xEF850)
+#define HKFPKFFNFLK_GET_SOURCECONTAINER_OFFSET UNITYSDK_OFFSET(0x1D30)
+#define HKFPKFFNFLK_GET_TARGETCONTAINER_OFFSET UNITYSDK_OFFSET(0x1D40)
+#define HKFPKFFNFLK_GET_TARGETPOINT_OFFSET UNITYSDK_OFFSET(0x307DFA0)
+#define HKFPKFFNFLK_GKIDEPMPFHJ_OFFSET UNITYSDK_OFFSET(0x17813D70)
+#define HKFPKFFNFLK_IOIFPHAMFDF_OFFSET UNITYSDK_OFFSET(0x307DFC0)
+#define HKFPKFFNFLK_JGOEOHLKBCL_OFFSET UNITYSDK_OFFSET(0x307E080)
+#define HKFPKFFNFLK_KKEGOPAGPEN_OFFSET UNITYSDK_OFFSET(0x307E8F0)
+#define HKFPKFFNFLK_LEPPENKBKIP_OFFSET UNITYSDK_OFFSET(0x307E510)
+#define HKFPKFFNFLK_LIPOJOOLNIF_OFFSET UNITYSDK_OFFSET(0x307E3D0)
+#define HKFPKFFNFLK_PDCOAMKOPAH_OFFSET UNITYSDK_OFFSET(0x307E290)
+
+inline static constexpr unsigned int HKFPKFFNFLK_TypeDefinitionIndex = 82499;
+
+	struct alignas(8) HKFPKFFNFLK
+	{
+		::PAOIOEJOHEJ* _SourceContainer_k__BackingField; // 0x10
+		::PAOIOEJOHEJ* _TargetContainer_k__BackingField; // 0x18
+		::PAOIOEJOHEJ* _ExecutorContainer_k__BackingField; // 0x20
+		::OAAHPONNBNJ _Damage_k__BackingField; // 0x28
+		::AAHCFLAFJAK _TargetPoint_k__BackingField; // 0x40
+		::System::Byte _padding0[0x4];
+		::BMKBCAEIOIJ* _ActionBlackboard_k__BackingField; // 0x58
+		::RPG::GameCore::BangbooVsChenlingProjectileConfig* _Projectile_k__BackingField; // 0x60
+		::System::Void _ctor(::PAOIOEJOHEJ* a1, ::PAOIOEJOHEJ* a2, ::PAOIOEJOHEJ* a3, ::OAAHPONNBNJ a4, ::AAHCFLAFJAK a5, ::BMKBCAEIOIJ* a6, ::RPG::GameCore::BangbooVsChenlingProjectileConfig* a7)
+		{
+			return ((::System::Void(*)(::PVOID, ::PAOIOEJOHEJ*, ::PAOIOEJOHEJ*, ::PAOIOEJOHEJ*, ::OAAHPONNBNJ, ::AAHCFLAFJAK, ::BMKBCAEIOIJ*, ::RPG::GameCore::BangbooVsChenlingProjectileConfig*))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6, a7);
+		}
+
+		::PAOIOEJOHEJ* get_SourceContainer()
+		{
+			return ((::PAOIOEJOHEJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GET_SOURCECONTAINER_OFFSET))(this);
+		}
+
+		::PAOIOEJOHEJ* get_TargetContainer()
+		{
+			return ((::PAOIOEJOHEJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GET_TARGETCONTAINER_OFFSET))(this);
+		}
+
+		::PAOIOEJOHEJ* get_ExecutorContainer()
+		{
+			return ((::PAOIOEJOHEJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GET_EXECUTORCONTAINER_OFFSET))(this);
+		}
+
+		::OAAHPONNBNJ get_Damage()
+		{
+			return ((::OAAHPONNBNJ(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GET_DAMAGE_OFFSET))(this);
+		}
+
+		::AAHCFLAFJAK get_TargetPoint()
+		{
+			return ((::AAHCFLAFJAK(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GET_TARGETPOINT_OFFSET))(this);
+		}
+
+		::BMKBCAEIOIJ* get_ActionBlackboard()
+		{
+			return ((::BMKBCAEIOIJ*(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GET_ACTIONBLACKBOARD_OFFSET))(this);
+		}
+
+		::RPG::GameCore::BangbooVsChenlingProjectileConfig* get_Projectile()
+		{
+			return ((::RPG::GameCore::BangbooVsChenlingProjectileConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GET_PROJECTILE_OFFSET))(this);
+		}
+
+		::AOPFJGOELGI* IOIFPHAMFDF()
+		{
+			return ((::AOPFJGOELGI*(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_IOIFPHAMFDF_OFFSET))(this);
+		}
+
+		::AOPFJGOELGI* DJMOOLAIGEO()
+		{
+			return ((::AOPFJGOELGI*(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_DJMOOLAIGEO_OFFSET))(this);
+		}
+
+		::AOPFJGOELGI* JGOEOHLKBCL()
+		{
+			return ((::AOPFJGOELGI*(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_JGOEOHLKBCL_OFFSET))(this);
+		}
+
+		/*
+		::HKFPKFFNFLK CCFIMAAPLID(::PAOIOEJOHEJ* a1)
+		{
+			return ((::HKFPKFFNFLK(*)(::PVOID, ::PAOIOEJOHEJ*))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_CCFIMAAPLID_OFFSET))(this, a1);
+		}
+		*/
+
+		/*
+		::HKFPKFFNFLK PDCOAMKOPAH(::PAOIOEJOHEJ* a1)
+		{
+			return ((::HKFPKFFNFLK(*)(::PVOID, ::PAOIOEJOHEJ*))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_PDCOAMKOPAH_OFFSET))(this, a1);
+		}
+		*/
+
+		/*
+		::HKFPKFFNFLK LIPOJOOLNIF(::OAAHPONNBNJ a1)
+		{
+			return ((::HKFPKFFNFLK(*)(::PVOID, ::OAAHPONNBNJ))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_LIPOJOOLNIF_OFFSET))(this, a1);
+		}
+		*/
+
+		/*
+		::HKFPKFFNFLK LEPPENKBKIP(::AAHCFLAFJAK a1)
+		{
+			return ((::HKFPKFFNFLK(*)(::PVOID, ::AAHCFLAFJAK))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_LEPPENKBKIP_OFFSET))(this, a1);
+		}
+		*/
+
+		/*
+		::HKFPKFFNFLK ANNGEIHALOD(::BMKBCAEIOIJ* a1)
+		{
+			return ((::HKFPKFFNFLK(*)(::PVOID, ::BMKBCAEIOIJ*))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_ANNGEIHALOD_OFFSET))(this, a1);
+		}
+		*/
+
+		/*
+		::HKFPKFFNFLK GEMLHAGDHKA()
+		{
+			return ((::HKFPKFFNFLK(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GEMLHAGDHKA_OFFSET))(this);
+		}
+		*/
+
+		::System::Boolean KKEGOPAGPEN()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_KKEGOPAGPEN_OFFSET))(this);
+		}
+
+		static ::System::Boolean GKIDEPMPFHJ(::PAOIOEJOHEJ* a1)
+		{
+			return ((::System::Boolean(*)(::PAOIOEJOHEJ*))((::PBYTE)hIl2Cpp + HKFPKFFNFLK_GKIDEPMPFHJ_OFFSET))(a1);
+		}
+
+	};

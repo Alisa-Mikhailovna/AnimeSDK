@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Xml::Schema { class ContentValidator; }
 
-#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x20158650)
-#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20158610)
-#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x20158600)
-#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_GET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x20158620)
-#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_GET_ISOPEN_OFFSET UNITYSDK_OFFSET(0x20158630)
+#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x21053B80)
+#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_CTOR_1_OFFSET UNITYSDK_OFFSET(0x21053B40)
+#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x21053B30)
+#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_GET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x21053B50)
+#define SYSTEM_XML_SCHEMA_CONTENTVALIDATOR_GET_ISOPEN_OFFSET UNITYSDK_OFFSET(0x21053B60)
 
 namespace System::Xml::Schema
 {
@@ -17,28 +17,27 @@ namespace System::Xml::Schema
 	class ContentValidator : public ::System::Object
 	{
 	public:
-		::System::Boolean isEmptiable; // 0x10
-		::System::Boolean isOpen; // 0x11
-		::System::Byte _padding0[0x2];
-		::System::Xml::Schema::XmlSchemaContentType contentType; // 0x14
-		static ::System::Xml::Schema::ContentValidator** StaticGet_Mixed()
-		{
-			return (::System::Xml::Schema::ContentValidator**)UnitySDK::FromName("System.Xml.Schema", "ContentValidator")->GetStaticField(0x2AD70);
-		}
-
+		::System::Xml::Schema::XmlSchemaContentType contentType; // 0x10
+		::System::Boolean isOpen; // 0x14
+		::System::Boolean isEmptiable; // 0x15
 		static ::System::Xml::Schema::ContentValidator** StaticGet_Any()
 		{
-			return (::System::Xml::Schema::ContentValidator**)UnitySDK::FromName("System.Xml.Schema", "ContentValidator")->GetStaticField(0x2AD78);
-		}
-
-		static ::System::Xml::Schema::ContentValidator** StaticGet_Empty()
-		{
-			return (::System::Xml::Schema::ContentValidator**)UnitySDK::FromName("System.Xml.Schema", "ContentValidator")->GetStaticField(0x2AD80);
+			return (::System::Xml::Schema::ContentValidator**)UnitySDK::FromName("System.Xml.Schema", "ContentValidator")->GetStaticField(0x2D220);
 		}
 
 		static ::System::Xml::Schema::ContentValidator** StaticGet_TextOnly()
 		{
-			return (::System::Xml::Schema::ContentValidator**)UnitySDK::FromName("System.Xml.Schema", "ContentValidator")->GetStaticField(0x2AD88);
+			return (::System::Xml::Schema::ContentValidator**)UnitySDK::FromName("System.Xml.Schema", "ContentValidator")->GetStaticField(0x2D228);
+		}
+
+		static ::System::Xml::Schema::ContentValidator** StaticGet_Empty()
+		{
+			return (::System::Xml::Schema::ContentValidator**)UnitySDK::FromName("System.Xml.Schema", "ContentValidator")->GetStaticField(0x2D230);
+		}
+
+		static ::System::Xml::Schema::ContentValidator** StaticGet_Mixed()
+		{
+			return (::System::Xml::Schema::ContentValidator**)UnitySDK::FromName("System.Xml.Schema", "ContentValidator")->GetStaticField(0x2D238);
 		}
 
 		::System::Void _ctor(::System::Xml::Schema::XmlSchemaContentType a1)

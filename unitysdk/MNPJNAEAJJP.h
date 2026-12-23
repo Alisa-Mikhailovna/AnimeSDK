@@ -8,22 +8,22 @@ namespace RPG::GameCore { class GameWorld; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MNPJNAEAJJP_AALCFBOGFKP_OFFSET UNITYSDK_OFFSET(0xC2D8300)
-#define MNPJNAEAJJP_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xC2D8470)
-#define MNPJNAEAJJP_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D85A0)
-#define MNPJNAEAJJP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC2D8150)
-#define MNPJNAEAJJP_OFGFCCPIOAJ_OFFSET UNITYSDK_OFFSET(0xC2D8550)
-#define MNPJNAEAJJP_ONPLUGININIT_OFFSET UNITYSDK_OFFSET(0xC2D8050)
-#define MNPJNAEAJJP_ONPLUGINUNINIT_OFFSET UNITYSDK_OFFSET(0xC2D8100)
+#define MNPJNAEAJJP_AALCFBOGFKP_OFFSET UNITYSDK_OFFSET(0xCA6F900)
+#define MNPJNAEAJJP_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xCA6FA70)
+#define MNPJNAEAJJP_CTOR_OFFSET UNITYSDK_OFFSET(0xCA6FBA0)
+#define MNPJNAEAJJP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCA6F750)
+#define MNPJNAEAJJP_OFGFCCPIOAJ_OFFSET UNITYSDK_OFFSET(0xCA6FB50)
+#define MNPJNAEAJJP_ONPLUGININIT_OFFSET UNITYSDK_OFFSET(0xCA6F650)
+#define MNPJNAEAJJP_ONPLUGINUNINIT_OFFSET UNITYSDK_OFFSET(0xCA6F700)
 
-inline static constexpr unsigned int MNPJNAEAJJP_TypeDefinitionIndex = 59052;
+inline static constexpr unsigned int MNPJNAEAJJP_TypeDefinitionIndex = 60184;
 
 	class MNPJNAEAJJP : public ::System::Object
 	{
 	public:
 		::System::Action_1<::RPG::GameCore::GameEntity*>* DGAAGLAGFID; // 0x10
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::IMENCDLHKAI*>* HAGAFPFAONA; // 0x18
-		::RPG::GameCore::GameWorld* IMMBMILPPFB; // 0x20
+		::RPG::GameCore::GameWorld* IMMBMILPPFB; // 0x18
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::IMENCDLHKAI*>* HAGAFPFAONA; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNPJNAEAJJP_CTOR_OFFSET))(this);

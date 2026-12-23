@@ -11,17 +11,17 @@ namespace System
 	public:
 		static ::System::Boolean* StaticGet_SetActorAsReferenceWhenCopyingClaimsIdentity()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("System", "AppContextSwitches")->GetStaticField(0x3A10);
+			return (::System::Boolean*)UnitySDK::FromName("System", "AppContextSwitches")->GetStaticField(0x4F10);
 		}
 
 		static ::System::Boolean* StaticGet_ThrowExceptionIfDisposedCancellationTokenSource()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("System", "AppContextSwitches")->GetStaticField(0x3A11);
+			return (::System::Boolean*)UnitySDK::FromName("System", "AppContextSwitches")->GetStaticField(0x4F11);
 		}
 
 		static ::System::Boolean* StaticGet_PreserveEventListnerObjectIdentity()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("System", "AppContextSwitches")->GetStaticField(0x3A12);
+			return (::System::Boolean*)UnitySDK::FromName("System", "AppContextSwitches")->GetStaticField(0x4F12);
 		}
 
 	};

@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ReflectionRenderPass_TypeDefinitionIndex = 38562;
+	inline static constexpr unsigned int ReflectionRenderPass_TypeDefinitionIndex = 39222;
 
 	enum class ReflectionRenderPass : ::System::Int32
 	{

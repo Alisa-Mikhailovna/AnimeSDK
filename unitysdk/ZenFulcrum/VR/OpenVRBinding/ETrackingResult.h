@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int ETrackingResult_TypeDefinitionIndex = 40146;
+	inline static constexpr unsigned int ETrackingResult_TypeDefinitionIndex = 40805;
 
 	enum class ETrackingResult : ::System::Int32
 	{

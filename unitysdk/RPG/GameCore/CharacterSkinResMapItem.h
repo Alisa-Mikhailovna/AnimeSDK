@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterSkinResMapItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERSKINRESMAPITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78A180)
-#define RPG_GAMECORE_CHARACTERSKINRESMAPITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E78A070)
+#define RPG_GAMECORE_CHARACTERSKINRESMAPITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F638BB0)
+#define RPG_GAMECORE_CHARACTERSKINRESMAPITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F638AA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterSkinResMapItem_TypeDefinitionIndex = 16706;
+	inline static constexpr unsigned int CharacterSkinResMapItem_TypeDefinitionIndex = 17141;
 
 	class CharacterSkinResMapItem : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetMissionAudioState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AGLMAHIDEOB_CTOR_OFFSET UNITYSDK_OFFSET(0xF12E940)
-#define AGLMAHIDEOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF12E970)
+#define AGLMAHIDEOB_CTOR_OFFSET UNITYSDK_OFFSET(0xF575E80)
+#define AGLMAHIDEOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF575EB0)
 
-inline static constexpr unsigned int AGLMAHIDEOB_TypeDefinitionIndex = 59823;
+inline static constexpr unsigned int AGLMAHIDEOB_TypeDefinitionIndex = 60957;
 
 	class AGLMAHIDEOB
 	{

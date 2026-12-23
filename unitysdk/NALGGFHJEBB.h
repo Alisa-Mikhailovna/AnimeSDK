@@ -4,19 +4,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define NALGGFHJEBB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D63D8F0)
-#define NALGGFHJEBB_NOIBFOCJMDB_OFFSET UNITYSDK_OFFSET(0x1D63D900)
-#define NALGGFHJEBB_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D649AF0)
+#define NALGGFHJEBB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E480960)
+#define NALGGFHJEBB_NOIBFOCJMDB_OFFSET UNITYSDK_OFFSET(0x1E480970)
+#define NALGGFHJEBB_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E48CC20)
 
-inline static constexpr unsigned int NALGGFHJEBB_TypeDefinitionIndex = 42534;
+inline static constexpr unsigned int NALGGFHJEBB_TypeDefinitionIndex = 43179;
 
 	class NALGGFHJEBB : public ::System::Object
 	{
 	public:
-		::System::UInt32 JFAGECNFHJL; // 0x10
-		::RPG::Client::SectionType GMPGDEINODK; // 0x14
-		::System::UInt32 ELFDDLBMMPC; // 0x18
-		::System::UInt32 DEFBCHJCDGL; // 0x1C
+		::System::UInt32 DEFBCHJCDGL; // 0x10
+		::System::UInt32 ELFDDLBMMPC; // 0x14
+		::RPG::Client::SectionType GMPGDEINODK; // 0x18
+		::System::UInt32 JFAGECNFHJL; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NALGGFHJEBB_CTOR_OFFSET))(this);

@@ -4,21 +4,21 @@
 #include "unitysdk/System/RuntimeTypeHandle.h"
 namespace System { class String; }
 
-#define NINEAIEIIOB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB2E6B0)
+#define NINEAIEIIOB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9810C0)
 
-inline static constexpr unsigned int NINEAIEIIOB_TypeDefinitionIndex = 43769;
+inline static constexpr unsigned int NINEAIEIIOB_TypeDefinitionIndex = 44424;
 
 	class NINEAIEIIOB : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::RuntimeTypeHandle>** StaticGet_FJFMMIIMAGL()
-		{
-			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "NINEAIEIIOB")->GetStaticField(0x1FAA0);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_MLFGMEBDJLD()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NINEAIEIIOB")->GetStaticField(0x1FAA8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NINEAIEIIOB")->GetStaticField(0x2B770);
+		}
+
+		static ::Il2CppArray<::System::RuntimeTypeHandle>** StaticGet_FJFMMIIMAGL()
+		{
+			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "NINEAIEIIOB")->GetStaticField(0x2B778);
 		}
 
 		// static const ::System::Object BMDGOBBDEMM; // 0x0

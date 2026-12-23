@@ -2,34 +2,34 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ONEMIJCPBEO_BNAEHOCIGGG_OFFSET UNITYSDK_OFFSET(0xC84F340)
-#define ONEMIJCPBEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC84F440)
-#define ONEMIJCPBEO_EKMPDLILAGK_OFFSET UNITYSDK_OFFSET(0xC84F2C0)
-#define ONEMIJCPBEO_IJKKJGNGHNC_OFFSET UNITYSDK_OFFSET(0xC84F3F0)
-#define ONEMIJCPBEO_JGGEPNNADOO_OFFSET UNITYSDK_OFFSET(0xC84F330)
-#define ONEMIJCPBEO_LCIJNBGNABG_OFFSET UNITYSDK_OFFSET(0xC84F3A0)
-#define ONEMIJCPBEO_MJGKNFEILLI_OFFSET UNITYSDK_OFFSET(0xC84F2B0)
+#define ONEMIJCPBEO_BNAEHOCIGGG_OFFSET UNITYSDK_OFFSET(0xD052C40)
+#define ONEMIJCPBEO_CTOR_OFFSET UNITYSDK_OFFSET(0xD052D40)
+#define ONEMIJCPBEO_EKMPDLILAGK_OFFSET UNITYSDK_OFFSET(0xD052BC0)
+#define ONEMIJCPBEO_IJKKJGNGHNC_OFFSET UNITYSDK_OFFSET(0xD052CF0)
+#define ONEMIJCPBEO_JGGEPNNADOO_OFFSET UNITYSDK_OFFSET(0xD052C30)
+#define ONEMIJCPBEO_LCIJNBGNABG_OFFSET UNITYSDK_OFFSET(0xD052CA0)
+#define ONEMIJCPBEO_MJGKNFEILLI_OFFSET UNITYSDK_OFFSET(0xD052BB0)
 
-inline static constexpr unsigned int ONEMIJCPBEO_TypeDefinitionIndex = 50197;
+inline static constexpr unsigned int ONEMIJCPBEO_TypeDefinitionIndex = 51054;
 
 	class ONEMIJCPBEO : public ::System::Object
 	{
 	public:
-		::System::Int32 MAHFJJMKBMD; // 0x10
-		::System::Single HJMKPJNKOEF; // 0x14
+		::System::Single FOFNHNJJPCL; // 0x10
+		::System::Single DNEAPBILMFH; // 0x14
 		::System::Single HBMCBCNLHCK; // 0x18
-		::System::Single DNEAPBILMFH; // 0x1C
-		::System::Int32 IGCDCFGJMCL; // 0x20
-		::System::Single FOFNHNJJPCL; // 0x24
-		::System::Int32 CJGOBPIKNMO; // 0x28
-		::System::Boolean ODLCMPKIAGE; // 0x2C
-		::System::Boolean NLGLAJFFIEH; // 0x2D
-		::System::Boolean GOLPOPGEFNA; // 0x2E
+		::System::Int32 IGCDCFGJMCL; // 0x1C
+		::System::Single FLJGBFNPAEI; // 0x20
+		::System::Boolean ODLCMPKIAGE; // 0x24
+		::System::Boolean GOLPOPGEFNA; // 0x25
+		::System::Boolean NLGLAJFFIEH; // 0x26
 		::System::Byte _padding0[0x1];
-		::System::Single FLJGBFNPAEI; // 0x30
+		::System::Int32 MAHFJJMKBMD; // 0x28
+		::System::Single HJMKPJNKOEF; // 0x2C
+		::System::Int32 CJGOBPIKNMO; // 0x30
 		static ::System::Int32* StaticGet_FMLJMOCHKNN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "ONEMIJCPBEO")->GetStaticField(0x10890);
+			return (::System::Int32*)UnitySDK::FromName("", "ONEMIJCPBEO")->GetStaticField(0x15940);
 		}
 
 		::System::Void _ctor()

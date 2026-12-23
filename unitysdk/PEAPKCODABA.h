@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTargetTeamLocation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PEAPKCODABA_CTOR_OFFSET UNITYSDK_OFFSET(0xC92B6B0)
-#define PEAPKCODABA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC92B6E0)
+#define PEAPKCODABA_CTOR_OFFSET UNITYSDK_OFFSET(0xD17A060)
+#define PEAPKCODABA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD17A090)
 
-inline static constexpr unsigned int PEAPKCODABA_TypeDefinitionIndex = 57648;
+inline static constexpr unsigned int PEAPKCODABA_TypeDefinitionIndex = 58779;
 
 	class PEAPKCODABA
 	{

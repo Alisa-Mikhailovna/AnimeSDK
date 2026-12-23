@@ -7,13 +7,13 @@ namespace RPG::GameCore { class LevelDimensionFilter; }
 namespace RPG::GameCore { class LevelGroupInstanceInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELGROUPINSTANCEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F4050)
-#define RPG_GAMECORE_LEVELGROUPINSTANCEINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E9F4060)
-#define RPG_GAMECORE_LEVELGROUPINSTANCEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9F4000)
+#define RPG_GAMECORE_LEVELGROUPINSTANCEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89E120)
+#define RPG_GAMECORE_LEVELGROUPINSTANCEINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F89E130)
+#define RPG_GAMECORE_LEVELGROUPINSTANCEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F89E0D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupInstanceInfo_TypeDefinitionIndex = 17410;
+	inline static constexpr unsigned int LevelGroupInstanceInfo_TypeDefinitionIndex = 18027;
 
 	class LevelGroupInstanceInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

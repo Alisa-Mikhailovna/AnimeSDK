@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerWaveEffect; }
 
-#define ALCEMGIGLEE_CTOR_OFFSET UNITYSDK_OFFSET(0x163CFB60)
-#define ALCEMGIGLEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163CFB90)
+#define ALCEMGIGLEE_CTOR_OFFSET UNITYSDK_OFFSET(0x16D45910)
+#define ALCEMGIGLEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D45940)
 
-inline static constexpr unsigned int ALCEMGIGLEE_TypeDefinitionIndex = 56974;
+inline static constexpr unsigned int ALCEMGIGLEE_TypeDefinitionIndex = 58103;
 
 	class ALCEMGIGLEE
 	{

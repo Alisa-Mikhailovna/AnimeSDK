@@ -4,18 +4,18 @@
 class BLPLICDMFEL;
 namespace System { class Object; }
 
-#define BLPLICDMFEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2C0ED0)
-#define BLPLICDMFEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2C0F10)
-#define BLPLICDMFEL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F2C0F20)
+#define BLPLICDMFEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20165440)
+#define BLPLICDMFEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20165480)
+#define BLPLICDMFEL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20165490)
 
-inline static constexpr unsigned int BLPLICDMFEL___c_TypeDefinitionIndex = 31759;
+inline static constexpr unsigned int BLPLICDMFEL___c_TypeDefinitionIndex = 32517;
 
 	class BLPLICDMFEL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50760);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46890);
 		}
 
 		static ::System::Void _cctor()

@@ -5,25 +5,25 @@ namespace RPG::GameCore { class DynamicValue; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_HIPPLENACTIVITYDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD64880)
-#define RPG_CLIENT_HIPPLENACTIVITYDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDD648C0)
-#define RPG_CLIENT_HIPPLENACTIVITYDATA___C___HASRESIDENTREWARDSTOTAKE_B__5_0_OFFSET UNITYSDK_OFFSET(0xDD648D0)
+#define RPG_CLIENT_HIPPLENACTIVITYDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE707370)
+#define RPG_CLIENT_HIPPLENACTIVITYDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE7073B0)
+#define RPG_CLIENT_HIPPLENACTIVITYDATA___C___HASRESIDENTREWARDSTOTAKE_B__5_0_OFFSET UNITYSDK_OFFSET(0xE7073C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HipplenActivityData___c_TypeDefinitionIndex = 62916;
+	inline static constexpr unsigned int HipplenActivityData___c_TypeDefinitionIndex = 64092;
 
 	class HipplenActivityData___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1ECF0);
+			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2A690);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1ECF8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2A698);
 		}
 
 		static ::System::Void _cctor()

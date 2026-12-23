@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SO_PositionType_TypeDefinitionIndex = 24922;
+	inline static constexpr unsigned int SO_PositionType_TypeDefinitionIndex = 25576;
 
 	enum class SO_PositionType : ::System::Int32
 	{

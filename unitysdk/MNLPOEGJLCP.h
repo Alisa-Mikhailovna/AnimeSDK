@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MNLPOEGJLCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D61A0)
+#define MNLPOEGJLCP_CTOR_OFFSET UNITYSDK_OFFSET(0xCA6D6A0)
 
-inline static constexpr unsigned int MNLPOEGJLCP_TypeDefinitionIndex = 74953;
+inline static constexpr unsigned int MNLPOEGJLCP_TypeDefinitionIndex = 76179;
 
 	class MNLPOEGJLCP : public ::System::Object
 	{

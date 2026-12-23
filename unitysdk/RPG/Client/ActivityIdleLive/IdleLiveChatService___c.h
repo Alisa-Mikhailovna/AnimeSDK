@@ -5,25 +5,25 @@ class GDCJNKCNJDL;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVECHATSERVICE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCDAD930)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVECHATSERVICE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCDAD970)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVECHATSERVICE___C___CLEARINVALIDSPECIALCHATS_B__9_0_OFFSET UNITYSDK_OFFSET(0xCDAD980)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVECHATSERVICE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD68ED30)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVECHATSERVICE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD68ED70)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVECHATSERVICE___C___CLEARINVALIDSPECIALCHATS_B__9_0_OFFSET UNITYSDK_OFFSET(0xD68ED80)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveChatService___c_TypeDefinitionIndex = 77609;
+	inline static constexpr unsigned int IdleLiveChatService___c_TypeDefinitionIndex = 78853;
 
 	class IdleLiveChatService___c : public ::System::Object
 	{
 	public:
-		static ::System::Predicate_1<::GDCJNKCNJDL*>** StaticGet___9__9_0()
-		{
-			return (::System::Predicate_1<::GDCJNKCNJDL*>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x1B430);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x1B438);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x30C10);
+		}
+
+		static ::System::Predicate_1<::GDCJNKCNJDL*>** StaticGet___9__9_0()
+		{
+			return (::System::Predicate_1<::GDCJNKCNJDL*>**)UnitySDK::FromName("RPG.Client.ActivityIdleLive", "<>c")->GetStaticField(0x30C18);
 		}
 
 		static ::System::Void _cctor()

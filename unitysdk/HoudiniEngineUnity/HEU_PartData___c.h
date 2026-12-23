@@ -5,25 +5,25 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define HOUDINIENGINEUNITY_HEU_PARTDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CAF8390)
-#define HOUDINIENGINEUNITY_HEU_PARTDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CAF83D0)
-#define HOUDINIENGINEUNITY_HEU_PARTDATA___C__COPYGAMEOBJECTCOMPONENTS_B__96_0_OFFSET UNITYSDK_OFFSET(0x1CAF83E0)
+#define HOUDINIENGINEUNITY_HEU_PARTDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D913D20)
+#define HOUDINIENGINEUNITY_HEU_PARTDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D913D60)
+#define HOUDINIENGINEUNITY_HEU_PARTDATA___C__COPYGAMEOBJECTCOMPONENTS_B__96_0_OFFSET UNITYSDK_OFFSET(0x1D913D70)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PartData___c_TypeDefinitionIndex = 41393;
+	inline static constexpr unsigned int HEU_PartData___c_TypeDefinitionIndex = 42051;
 
 	class HEU_PartData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x66E40);
-		}
-
 		static ::System::Comparison_1<::UnityEngine::LOD>** StaticGet___9__96_0()
 		{
-			return (::System::Comparison_1<::UnityEngine::LOD>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x66E48);
+			return (::System::Comparison_1<::UnityEngine::LOD>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x35030);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x35038);
 		}
 
 		static ::System::Void _cctor()

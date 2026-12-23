@@ -10,12 +10,12 @@ namespace RPG::GameCore { class MunicipalQualitySetting; }
 namespace RPG::GameCore { class NpcWalkStyleWeightInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONFIGMUNICIPAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7E83D0)
-#define RPG_GAMECORE_CONFIGMUNICIPAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7E81A0)
+#define RPG_GAMECORE_CONFIGMUNICIPAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A7FA0)
+#define RPG_GAMECORE_CONFIGMUNICIPAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6A7D70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigMunicipal_TypeDefinitionIndex = 17084;
+	inline static constexpr unsigned int ConfigMunicipal_TypeDefinitionIndex = 17699;
 
 	class ConfigMunicipal : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class StackAIUpperGroup; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STACKAIUPPERGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED14130)
-#define RPG_GAMECORE_STACKAIUPPERGROUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED14140)
-#define RPG_GAMECORE_STACKAIUPPERGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED140F0)
+#define RPG_GAMECORE_STACKAIUPPERGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5BCB0)
+#define RPG_GAMECORE_STACKAIUPPERGROUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC5BCC0)
+#define RPG_GAMECORE_STACKAIUPPERGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5BC70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StackAIUpperGroup_TypeDefinitionIndex = 24173;
+	inline static constexpr unsigned int StackAIUpperGroup_TypeDefinitionIndex = 24823;
 
 	class StackAIUpperGroup : public ::RPG::GameCore::TaskConfig
 	{

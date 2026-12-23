@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_UIADVENTUREMINIMAP_ICONLAYERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEDE7680)
+#define RPG_CLIENT_UIADVENTUREMINIMAP_ICONLAYERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF7E1870)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIAdventureMinimap_IconLayerInfo_TypeDefinitionIndex = 71015;
+	inline static constexpr unsigned int UIAdventureMinimap_IconLayerInfo_TypeDefinitionIndex = 72221;
 
 	class UIAdventureMinimap_IconLayerInfo : public ::System::Object
 	{

@@ -7,10 +7,10 @@ namespace System { class Action; }
 namespace System { class Object; }
 namespace System::Reflection { class MethodInfo; }
 
-#define BOOCGPLOMGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB3A320)
-#define BOOCGPLOMGL_INTERNALINVOKE_OFFSET UNITYSDK_OFFSET(0xCB3A3A0)
+#define BOOCGPLOMGL_CTOR_OFFSET UNITYSDK_OFFSET(0xD14EB20)
+#define BOOCGPLOMGL_INTERNALINVOKE_OFFSET UNITYSDK_OFFSET(0xD14EBA0)
 
-inline static constexpr unsigned int BOOCGPLOMGL_TypeDefinitionIndex = 75262;
+inline static constexpr unsigned int BOOCGPLOMGL_TypeDefinitionIndex = 76494;
 
 	class BOOCGPLOMGL : public ::DGCNFOOAFPO
 	{

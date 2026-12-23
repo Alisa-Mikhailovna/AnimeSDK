@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/Client/TextIcons_OPCDCEBBCHA.h"
 
-#define RPG_CLIENT_TEXTICONS___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xECBFF10)
-#define RPG_CLIENT_TEXTICONS___C__DISPLAYCLASS13_0__BUILDICONATLAS_B__2_OFFSET UNITYSDK_OFFSET(0xECBFFB0)
+#define RPG_CLIENT_TEXTICONS___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF6B7FC0)
+#define RPG_CLIENT_TEXTICONS___C__DISPLAYCLASS13_0__BUILDICONATLAS_B__2_OFFSET UNITYSDK_OFFSET(0xF6B8060)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TextIcons___c__DisplayClass13_0_TypeDefinitionIndex = 74763;
+	inline static constexpr unsigned int TextIcons___c__DisplayClass13_0_TypeDefinitionIndex = 75983;
 
 	class TextIcons___c__DisplayClass13_0 : public ::System::Object
 	{

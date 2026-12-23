@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/TimelineControlGameWorld_LevelCellDrop.h"
 #include "unitysdk/System/Object.h"
 
-#define KMFBGLJHGLG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB4C20)
+#define KMFBGLJHGLG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E904E00)
 
-inline static constexpr unsigned int KMFBGLJHGLG_TypeDefinitionIndex = 43477;
+inline static constexpr unsigned int KMFBGLJHGLG_TypeDefinitionIndex = 44125;
 
 	class KMFBGLJHGLG : public ::System::Object
 	{

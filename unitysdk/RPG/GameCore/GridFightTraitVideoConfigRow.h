@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTraitVideoConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTTRAITVIDEOCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95C140)
-#define RPG_GAMECORE_GRIDFIGHTTRAITVIDEOCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95BF80)
+#define RPG_GAMECORE_GRIDFIGHTTRAITVIDEOCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F835D80)
+#define RPG_GAMECORE_GRIDFIGHTTRAITVIDEOCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F835BC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitVideoConfigRow_TypeDefinitionIndex = 13828;
+	inline static constexpr unsigned int GridFightTraitVideoConfigRow_TypeDefinitionIndex = 14194;
 
 	class GridFightTraitVideoConfigRow : public ::System::Object
 	{

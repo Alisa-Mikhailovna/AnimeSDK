@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IgnoreBlockCMDReason_TypeDefinitionIndex = 71349;
+	inline static constexpr unsigned int IgnoreBlockCMDReason_TypeDefinitionIndex = 72555;
 
 	enum class IgnoreBlockCMDReason : ::System::Int32
 	{

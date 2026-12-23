@@ -5,25 +5,25 @@ class HPOLEHHMMIC;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE569740)
-#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE569780)
-#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C__STARTTRACKPHOTO_B__14_0_OFFSET UNITYSDK_OFFSET(0xE569790)
+#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF20900)
+#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEF20940)
+#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C__STARTTRACKPHOTO_B__14_0_OFFSET UNITYSDK_OFFSET(0xEF20950)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphSystem___c_TypeDefinitionIndex = 62294;
+	inline static constexpr unsigned int PhotoGraphSystem___c_TypeDefinitionIndex = 63455;
 
 	class PhotoGraphSystem___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2E0F0);
-		}
-
 		static ::System::Comparison_1<::HPOLEHHMMIC*>** StaticGet___9__14_0()
 		{
-			return (::System::Comparison_1<::HPOLEHHMMIC*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2E0F8);
+			return (::System::Comparison_1<::HPOLEHHMMIC*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34C30);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34C38);
 		}
 
 		static ::System::Void _cctor()

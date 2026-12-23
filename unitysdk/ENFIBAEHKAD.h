@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ENFIBAEHKAD_TypeDefinitionIndex = 25766;
+inline static constexpr unsigned int ENFIBAEHKAD_TypeDefinitionIndex = 26424;
 
 	enum class ENFIBAEHKAD : ::System::Int32
 	{

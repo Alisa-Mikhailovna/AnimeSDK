@@ -4,11 +4,11 @@ namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class PropSetupTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HFPACJHAJFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16BD5870)
-#define HFPACJHAJFJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16BD58A0)
-#define HFPACJHAJFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BD5930)
+#define HFPACJHAJFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x177499E0)
+#define HFPACJHAJFJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17749A10)
+#define HFPACJHAJFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17749AA0)
 
-inline static constexpr unsigned int HFPACJHAJFJ_TypeDefinitionIndex = 59610;
+inline static constexpr unsigned int HFPACJHAJFJ_TypeDefinitionIndex = 60744;
 
 	class HFPACJHAJFJ
 	{

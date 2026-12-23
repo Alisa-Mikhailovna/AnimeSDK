@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IDCOKMGFCGJ_ForceEntityLodReason_TypeDefinitionIndex = 58480;
+inline static constexpr unsigned int IDCOKMGFCGJ_ForceEntityLodReason_TypeDefinitionIndex = 59611;
 
 	enum class IDCOKMGFCGJ_ForceEntityLodReason : ::System::Int32
 	{

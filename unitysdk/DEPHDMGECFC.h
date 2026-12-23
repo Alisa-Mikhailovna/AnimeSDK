@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropCurveMoveModifySpeed; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DEPHDMGECFC_CTOR_OFFSET UNITYSDK_OFFSET(0xF1823F0)
-#define DEPHDMGECFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF182420)
+#define DEPHDMGECFC_CTOR_OFFSET UNITYSDK_OFFSET(0xFE0DB70)
+#define DEPHDMGECFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE0DBA0)
 
-inline static constexpr unsigned int DEPHDMGECFC_TypeDefinitionIndex = 59562;
+inline static constexpr unsigned int DEPHDMGECFC_TypeDefinitionIndex = 60696;
 
 	class DEPHDMGECFC
 	{

@@ -4,10 +4,10 @@ namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class PropDestructReset; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KEDFKGDAMFB_CTOR_OFFSET UNITYSDK_OFFSET(0xBBFF6E0)
-#define KEDFKGDAMFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBFF710)
+#define KEDFKGDAMFB_CTOR_OFFSET UNITYSDK_OFFSET(0xC2EA700)
+#define KEDFKGDAMFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2EA730)
 
-inline static constexpr unsigned int KEDFKGDAMFB_TypeDefinitionIndex = 54335;
+inline static constexpr unsigned int KEDFKGDAMFB_TypeDefinitionIndex = 55464;
 
 	class KEDFKGDAMFB
 	{

@@ -4,26 +4,26 @@
 class BJPKCHPDJBO;
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 
-#define DBBPKLDLOIN_ANGADOLNKHO_OFFSET UNITYSDK_OFFSET(0xEB78FA0)
-#define DBBPKLDLOIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB790D0)
-#define DBBPKLDLOIN_ENMMKMCIEHB_OFFSET UNITYSDK_OFFSET(0xEB78D40)
-#define DBBPKLDLOIN_FLJBINCFIOD_OFFSET UNITYSDK_OFFSET(0xEB78EE0)
-#define DBBPKLDLOIN_HHFNCDMNHAC_OFFSET UNITYSDK_OFFSET(0xEB78E50)
-#define DBBPKLDLOIN_JBEAGPLPBAH_OFFSET UNITYSDK_OFFSET(0xEB78C90)
+#define DBBPKLDLOIN_ANGADOLNKHO_OFFSET UNITYSDK_OFFSET(0xF5C6950)
+#define DBBPKLDLOIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xF5C6A80)
+#define DBBPKLDLOIN_ENMMKMCIEHB_OFFSET UNITYSDK_OFFSET(0xF5C66F0)
+#define DBBPKLDLOIN_FLJBINCFIOD_OFFSET UNITYSDK_OFFSET(0xF5C6890)
+#define DBBPKLDLOIN_HHFNCDMNHAC_OFFSET UNITYSDK_OFFSET(0xF5C6800)
+#define DBBPKLDLOIN_JBEAGPLPBAH_OFFSET UNITYSDK_OFFSET(0xF5C6640)
 
-inline static constexpr unsigned int DBBPKLDLOIN_TypeDefinitionIndex = 70412;
+inline static constexpr unsigned int DBBPKLDLOIN_TypeDefinitionIndex = 71614;
 
 	class DBBPKLDLOIN : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Concurrent::ConcurrentDictionary_2<::System::UInt32, ::BJPKCHPDJBO*>** StaticGet_CIMODNKAAPF()
 		{
-			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::UInt32, ::BJPKCHPDJBO*>**)UnitySDK::FromName("", "DBBPKLDLOIN")->GetStaticField(0x4BC10);
+			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::UInt32, ::BJPKCHPDJBO*>**)UnitySDK::FromName("", "DBBPKLDLOIN")->GetStaticField(0x1F070);
 		}
 
 		static ::System::UInt32* StaticGet_AEGGLFIFGML()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("", "DBBPKLDLOIN")->GetStaticField(0xF620);
+			return (::System::UInt32*)UnitySDK::FromName("", "DBBPKLDLOIN")->GetStaticField(0x79F0);
 		}
 
 		// static const ::System::Object PMIDCJIDKKD; // 0x0

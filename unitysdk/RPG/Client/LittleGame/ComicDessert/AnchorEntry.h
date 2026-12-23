@@ -5,7 +5,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int AnchorEntry_TypeDefinitionIndex = 80086;
+	inline static constexpr unsigned int AnchorEntry_TypeDefinitionIndex = 81667;
 
 	struct alignas(8) AnchorEntry
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PMFKHDGJIPF_CTOR_OFFSET UNITYSDK_OFFSET(0xCC49F60)
-#define PMFKHDGJIPF_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xCC49F90)
+#define PMFKHDGJIPF_CTOR_OFFSET UNITYSDK_OFFSET(0xD474DE0)
+#define PMFKHDGJIPF_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xD474E10)
 
-inline static constexpr unsigned int PMFKHDGJIPF_TypeDefinitionIndex = 63870;
+inline static constexpr unsigned int PMFKHDGJIPF_TypeDefinitionIndex = 65047;
 
 	class PMFKHDGJIPF : public ::System::Object
 	{

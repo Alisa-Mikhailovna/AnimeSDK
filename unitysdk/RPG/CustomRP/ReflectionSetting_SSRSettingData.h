@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CUSTOMRP_REFLECTIONSETTING_SSRSETTINGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE14030)
+#define RPG_CUSTOMRP_REFLECTIONSETTING_SSRSETTINGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC7BBF0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ReflectionSetting_SSRSettingData_TypeDefinitionIndex = 38782;
+	inline static constexpr unsigned int ReflectionSetting_SSRSettingData_TypeDefinitionIndex = 39442;
 
 	class ReflectionSetting_SSRSettingData : public ::System::Object
 	{

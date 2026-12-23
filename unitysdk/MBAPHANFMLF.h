@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int MBAPHANFMLF_TypeDefinitionIndex = 19267;
+inline static constexpr unsigned int MBAPHANFMLF_TypeDefinitionIndex = 19894;
 
 	class MBAPHANFMLF : public ::System::Object
 	{

@@ -6,17 +6,16 @@ namespace RPG::GameCore { class FiveDimEffectItem; }
 namespace System { class Object; }
 namespace UnityEngine { class GameObject; }
 
-#define JEKAHBPEMCH___C__DISPLAYCLASS54_1_CTOR_OFFSET UNITYSDK_OFFSET(0xB97F650)
-#define JEKAHBPEMCH___C__DISPLAYCLASS54_1___FIREPLAYEREFFECTWITHGLOBALEFFECTNAME_B__0_OFFSET UNITYSDK_OFFSET(0xB980C20)
+#define JEKAHBPEMCH___C__DISPLAYCLASS54_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC063490)
+#define JEKAHBPEMCH___C__DISPLAYCLASS54_1___FIREPLAYEREFFECTWITHGLOBALEFFECTNAME_B__0_OFFSET UNITYSDK_OFFSET(0xC064A60)
 
-inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass54_1_TypeDefinitionIndex = 79046;
+inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass54_1_TypeDefinitionIndex = 80291;
 
-	template <typename T>
 	class JEKAHBPEMCH___c__DisplayClass54_1 : public ::System::Object
 	{
 	public:
-		::System::Object* CS___8__locals1; // 0x10
-		::RPG::GameCore::FiveDimEffectItem* effectItem; // 0x18
+		::RPG::GameCore::FiveDimEffectItem* effectItem; // 0x10
+		::System::Object* CS___8__locals1; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JEKAHBPEMCH___C__DISPLAYCLASS54_1_CTOR_OFFSET))(this);

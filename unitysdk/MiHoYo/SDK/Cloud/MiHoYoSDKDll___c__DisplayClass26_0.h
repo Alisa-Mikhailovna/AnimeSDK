@@ -5,18 +5,18 @@ namespace MiHoYo::SDK { class InvokeResponseModel; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_CLOUD_MIHOYOSDKDLL___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDCD5E0)
-#define MIHOYO_SDK_CLOUD_MIHOYOSDKDLL___C__DISPLAYCLASS26_0__ONGETINVOKERESPONSE_B__0_OFFSET UNITYSDK_OFFSET(0x1CDD02B0)
+#define MIHOYO_SDK_CLOUD_MIHOYOSDKDLL___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE9B10)
+#define MIHOYO_SDK_CLOUD_MIHOYOSDKDLL___C__DISPLAYCLASS26_0__ONGETINVOKERESPONSE_B__0_OFFSET UNITYSDK_OFFSET(0x1DBEC7C0)
 
 namespace MiHoYo::SDK::Cloud
 {
-	inline static constexpr unsigned int MiHoYoSDKDll___c__DisplayClass26_0_TypeDefinitionIndex = 8901;
+	inline static constexpr unsigned int MiHoYoSDKDll___c__DisplayClass26_0_TypeDefinitionIndex = 9008;
 
 	class MiHoYoSDKDll___c__DisplayClass26_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::String*>* callback; // 0x10
-		::MiHoYo::SDK::InvokeResponseModel* resp; // 0x18
+		::MiHoYo::SDK::InvokeResponseModel* resp; // 0x10
+		::System::Action_1<::System::String*>* callback; // 0x18
 		::System::Int32 indexResp; // 0x20
 		::System::Void _ctor()
 		{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MDBCOLDGIKO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE61D0)
+#define MDBCOLDGIKO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936D30)
 
-inline static constexpr unsigned int MDBCOLDGIKO_TypeDefinitionIndex = 43340;
+inline static constexpr unsigned int MDBCOLDGIKO_TypeDefinitionIndex = 43988;
 
 	class MDBCOLDGIKO : public ::System::Object
 	{

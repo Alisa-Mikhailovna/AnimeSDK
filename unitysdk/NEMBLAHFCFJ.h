@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InitBattleItemProgressInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NEMBLAHFCFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC44C0D0)
-#define NEMBLAHFCFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC44C100)
+#define NEMBLAHFCFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEEE50)
+#define NEMBLAHFCFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBEEE80)
 
-inline static constexpr unsigned int NEMBLAHFCFJ_TypeDefinitionIndex = 48632;
+inline static constexpr unsigned int NEMBLAHFCFJ_TypeDefinitionIndex = 49478;
 
 	class NEMBLAHFCFJ
 	{

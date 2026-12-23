@@ -3,10 +3,10 @@
 #include "unitysdk/HGEGFCADEEC.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define PNAMLHEHKHB_CTOR_OFFSET UNITYSDK_OFFSET(0xCC62820)
-#define PNAMLHEHKHB_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xCC62870)
+#define PNAMLHEHKHB_CTOR_OFFSET UNITYSDK_OFFSET(0xD48D2C0)
+#define PNAMLHEHKHB_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xD48D310)
 
-inline static constexpr unsigned int PNAMLHEHKHB_TypeDefinitionIndex = 71756;
+inline static constexpr unsigned int PNAMLHEHKHB_TypeDefinitionIndex = 72967;
 
 	class PNAMLHEHKHB : public ::HGEGFCADEEC
 	{

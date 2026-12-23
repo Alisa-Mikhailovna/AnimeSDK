@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define FNCGHDEINFN_CTOR_OFFSET UNITYSDK_OFFSET(0x167DC580)
+#define FNCGHDEINFN_CTOR_OFFSET UNITYSDK_OFFSET(0x172D5110)
 
-inline static constexpr unsigned int FNCGHDEINFN_TypeDefinitionIndex = 49281;
+inline static constexpr unsigned int FNCGHDEINFN_TypeDefinitionIndex = 50141;
 
 	class FNCGHDEINFN : public ::UnityEngine::Playables::PlayableBehaviour
 	{

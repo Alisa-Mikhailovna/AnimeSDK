@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EJKAHJBMLAE_CTOR_OFFSET UNITYSDK_OFFSET(0x164287C0)
+#define EJKAHJBMLAE_CTOR_OFFSET UNITYSDK_OFFSET(0x16EE72D0)
 
-inline static constexpr unsigned int EJKAHJBMLAE_TypeDefinitionIndex = 65668;
+inline static constexpr unsigned int EJKAHJBMLAE_TypeDefinitionIndex = 66856;
 
 	class EJKAHJBMLAE : public ::System::Object
 	{

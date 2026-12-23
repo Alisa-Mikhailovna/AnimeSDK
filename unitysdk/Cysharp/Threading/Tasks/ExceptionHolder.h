@@ -3,13 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace System::Runtime::ExceptionServices { class ExceptionDispatchInfo; }
 
-#define CYSHARP_THREADING_TASKS_EXCEPTIONHOLDER_CTOR_OFFSET UNITYSDK_OFFSET(0x203CA4A0)
-#define CYSHARP_THREADING_TASKS_EXCEPTIONHOLDER_FINALIZE_OFFSET UNITYSDK_OFFSET(0x203CA520)
-#define CYSHARP_THREADING_TASKS_EXCEPTIONHOLDER_GETEXCEPTION_OFFSET UNITYSDK_OFFSET(0x203CA4B0)
+#define CYSHARP_THREADING_TASKS_EXCEPTIONHOLDER_CTOR_OFFSET UNITYSDK_OFFSET(0x212C37B0)
+#define CYSHARP_THREADING_TASKS_EXCEPTIONHOLDER_FINALIZE_OFFSET UNITYSDK_OFFSET(0x212C3830)
+#define CYSHARP_THREADING_TASKS_EXCEPTIONHOLDER_GETEXCEPTION_OFFSET UNITYSDK_OFFSET(0x212C37C0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int ExceptionHolder_TypeDefinitionIndex = 39321;
+	inline static constexpr unsigned int ExceptionHolder_TypeDefinitionIndex = 39980;
 
 	class ExceptionHolder : public ::System::Object
 	{

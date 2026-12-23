@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace TMPro::SpriteAssetUtilities
 {
-	inline static constexpr unsigned int TexturePacker_JsonArray_Frame_TypeDefinitionIndex = 45776;
+	inline static constexpr unsigned int TexturePacker_JsonArray_Frame_TypeDefinitionIndex = 46604;
 
 	struct alignas(8) TexturePacker_JsonArray_Frame
 	{

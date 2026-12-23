@@ -3,15 +3,15 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define HLHDNHPLJDN_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB9300)
+#define HLHDNHPLJDN_CTOR_OFFSET UNITYSDK_OFFSET(0x17836610)
 
-inline static constexpr unsigned int HLHDNHPLJDN_TypeDefinitionIndex = 74137;
+inline static constexpr unsigned int HLHDNHPLJDN_TypeDefinitionIndex = 75347;
 
 	class HLHDNHPLJDN : public ::System::Attribute
 	{
 	public:
-		::System::String* AOHMIJNCCLI; // 0x10
-		::System::String* BDACPPLKLGL; // 0x18
+		::System::String* BDACPPLKLGL; // 0x10
+		::System::String* AOHMIJNCCLI; // 0x18
 		::System::Boolean GGCOENFCMOF; // 0x20
 		::System::Void _ctor(::System::String* a1, ::System::String* a2, ::System::Boolean a3)
 		{

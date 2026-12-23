@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int InverseMask_Mode_TypeDefinitionIndex = 74629;
+	inline static constexpr unsigned int InverseMask_Mode_TypeDefinitionIndex = 75843;
 
 	enum class InverseMask_Mode : ::System::Int32
 	{

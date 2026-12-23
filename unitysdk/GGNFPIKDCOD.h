@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GGNFPIKDCOD_TypeDefinitionIndex = 75251;
+inline static constexpr unsigned int GGNFPIKDCOD_TypeDefinitionIndex = 76483;
 
 	class GGNFPIKDCOD
 	{

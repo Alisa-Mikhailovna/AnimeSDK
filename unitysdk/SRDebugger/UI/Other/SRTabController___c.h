@@ -5,25 +5,25 @@ namespace SRDebugger::UI::Other { class SRTab; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define SRDEBUGGER_UI_OTHER_SRTABCONTROLLER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20014850)
-#define SRDEBUGGER_UI_OTHER_SRTABCONTROLLER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20014890)
-#define SRDEBUGGER_UI_OTHER_SRTABCONTROLLER___C__SORTTABS_B__21_0_OFFSET UNITYSDK_OFFSET(0x200148A0)
+#define SRDEBUGGER_UI_OTHER_SRTABCONTROLLER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20F0FE60)
+#define SRDEBUGGER_UI_OTHER_SRTABCONTROLLER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20F0FEA0)
+#define SRDEBUGGER_UI_OTHER_SRTABCONTROLLER___C__SORTTABS_B__21_0_OFFSET UNITYSDK_OFFSET(0x20F0FEB0)
 
 namespace SRDebugger::UI::Other
 {
-	inline static constexpr unsigned int SRTabController___c_TypeDefinitionIndex = 38942;
+	inline static constexpr unsigned int SRTabController___c_TypeDefinitionIndex = 39601;
 
 	class SRTabController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("SRDebugger.UI.Other", "<>c")->GetStaticField(0x34AB0);
+			return (::System::Object**)UnitySDK::FromName("SRDebugger.UI.Other", "<>c")->GetStaticField(0xBF10);
 		}
 
 		static ::System::Comparison_1<::SRDebugger::UI::Other::SRTab*>** StaticGet___9__21_0()
 		{
-			return (::System::Comparison_1<::SRDebugger::UI::Other::SRTab*>**)UnitySDK::FromName("SRDebugger.UI.Other", "<>c")->GetStaticField(0x34AB8);
+			return (::System::Comparison_1<::SRDebugger::UI::Other::SRTab*>**)UnitySDK::FromName("SRDebugger.UI.Other", "<>c")->GetStaticField(0xBF18);
 		}
 
 		static ::System::Void _cctor()

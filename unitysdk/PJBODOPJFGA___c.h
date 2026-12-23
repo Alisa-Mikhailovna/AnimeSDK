@@ -4,18 +4,18 @@
 class PJBODOPJFGA;
 namespace System { class Object; }
 
-#define PJBODOPJFGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2260B0)
-#define PJBODOPJFGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2260E0)
-#define PJBODOPJFGA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F2260F0)
+#define PJBODOPJFGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200EEEF0)
+#define PJBODOPJFGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200EEF20)
+#define PJBODOPJFGA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x200EEF30)
 
-inline static constexpr unsigned int PJBODOPJFGA___c_TypeDefinitionIndex = 27985;
+inline static constexpr unsigned int PJBODOPJFGA___c_TypeDefinitionIndex = 28703;
 
 	class PJBODOPJFGA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39A60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F4C0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/Client/SequentialPanelContainer/EdgeDirection.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define NPOHGAAMCPB_AACLJANIILC_OFFSET UNITYSDK_OFFSET(0xC601FA0)
-#define NPOHGAAMCPB_CTOR_OFFSET UNITYSDK_OFFSET(0xC602020)
+#define NPOHGAAMCPB_AACLJANIILC_OFFSET UNITYSDK_OFFSET(0xCDC3A10)
+#define NPOHGAAMCPB_CTOR_OFFSET UNITYSDK_OFFSET(0xCDC3A90)
 
-inline static constexpr unsigned int NPOHGAAMCPB_TypeDefinitionIndex = 76916;
+inline static constexpr unsigned int NPOHGAAMCPB_TypeDefinitionIndex = 78160;
 
 	class NPOHGAAMCPB : public ::HKHAKEGOLDK
 	{

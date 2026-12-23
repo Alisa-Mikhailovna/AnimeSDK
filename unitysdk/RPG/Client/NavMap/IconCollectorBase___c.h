@@ -5,31 +5,31 @@ namespace RPG::Client { class SubMissionData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_NAVMAP_ICONCOLLECTORBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE3EDF50)
-#define RPG_CLIENT_NAVMAP_ICONCOLLECTORBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE3EDF80)
-#define RPG_CLIENT_NAVMAP_ICONCOLLECTORBASE___C___COLLECTMAINNAVMAPTRACKINGMISSIONICON_B__23_0_OFFSET UNITYSDK_OFFSET(0xE3EDF90)
-#define RPG_CLIENT_NAVMAP_ICONCOLLECTORBASE___C___COLLECTSUBNAVMAPTRACKINGMISSIONICON_B__24_0_OFFSET UNITYSDK_OFFSET(0xE3EE000)
+#define RPG_CLIENT_NAVMAP_ICONCOLLECTORBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEDA4480)
+#define RPG_CLIENT_NAVMAP_ICONCOLLECTORBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEDA44C0)
+#define RPG_CLIENT_NAVMAP_ICONCOLLECTORBASE___C___COLLECTMAINNAVMAPTRACKINGMISSIONICON_B__23_0_OFFSET UNITYSDK_OFFSET(0xEDA44D0)
+#define RPG_CLIENT_NAVMAP_ICONCOLLECTORBASE___C___COLLECTSUBNAVMAPTRACKINGMISSIONICON_B__24_0_OFFSET UNITYSDK_OFFSET(0xEDA4540)
 
 namespace RPG::Client::NavMap
 {
-	inline static constexpr unsigned int IconCollectorBase___c_TypeDefinitionIndex = 76675;
+	inline static constexpr unsigned int IconCollectorBase___c_TypeDefinitionIndex = 77919;
 
 	class IconCollectorBase___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::SubMissionData*>** StaticGet___9__24_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0xB520);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0xB528);
+			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0x1A050);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::SubMissionData*>** StaticGet___9__23_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0xB530);
+			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0x1A058);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.NavMap", "<>c")->GetStaticField(0x1A060);
 		}
 
 		static ::System::Void _cctor()

@@ -5,16 +5,16 @@ class LBKDBJPNCGI;
 namespace RPG::Client::DiceCombat { class DiceCombatShopPageParam; }
 namespace RPG::Client::Promises { class IPromise; }
 
-#define LBKDBJPNCGI___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE95700)
-#define LBKDBJPNCGI___C__DISPLAYCLASS27_0__HANDLESHOWSHOPPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xBE98F40)
+#define LBKDBJPNCGI___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D44E0)
+#define LBKDBJPNCGI___C__DISPLAYCLASS27_0__HANDLESHOWSHOPPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xC5D7C60)
 
-inline static constexpr unsigned int LBKDBJPNCGI___c__DisplayClass27_0_TypeDefinitionIndex = 78439;
+inline static constexpr unsigned int LBKDBJPNCGI___c__DisplayClass27_0_TypeDefinitionIndex = 79684;
 
 	class LBKDBJPNCGI___c__DisplayClass27_0 : public ::System::Object
 	{
 	public:
-		::LBKDBJPNCGI* __4__this; // 0x10
-		::RPG::Client::DiceCombat::DiceCombatShopPageParam* param; // 0x18
+		::RPG::Client::DiceCombat::DiceCombatShopPageParam* param; // 0x10
+		::LBKDBJPNCGI* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LBKDBJPNCGI___C__DISPLAYCLASS27_0_CTOR_OFFSET))(this);

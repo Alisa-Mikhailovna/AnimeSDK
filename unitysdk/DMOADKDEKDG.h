@@ -3,10 +3,10 @@
 namespace RPG::Client { class PlanetFesAvatarStopMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DMOADKDEKDG_CTOR_OFFSET UNITYSDK_OFFSET(0x10640C40)
-#define DMOADKDEKDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10640C70)
+#define DMOADKDEKDG_CTOR_OFFSET UNITYSDK_OFFSET(0x11CCA990)
+#define DMOADKDEKDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11CCA9C0)
 
-inline static constexpr unsigned int DMOADKDEKDG_TypeDefinitionIndex = 59514;
+inline static constexpr unsigned int DMOADKDEKDG_TypeDefinitionIndex = 60648;
 
 	class DMOADKDEKDG
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TraceHeartDialNPC; }
 
-#define RPG_GAMECORE_TRACEHEARTDIALNPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3C420)
-#define RPG_GAMECORE_TRACEHEARTDIALNPC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE3C430)
-#define RPG_GAMECORE_TRACEHEARTDIALNPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE3C3F0)
+#define RPG_GAMECORE_TRACEHEARTDIALNPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE63D0)
+#define RPG_GAMECORE_TRACEHEARTDIALNPC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCE63E0)
+#define RPG_GAMECORE_TRACEHEARTDIALNPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE63A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TraceHeartDialNPC_TypeDefinitionIndex = 21565;
+	inline static constexpr unsigned int TraceHeartDialNPC_TypeDefinitionIndex = 22212;
 
 	class TraceHeartDialNPC : public ::RPG::GameCore::TaskConfig
 	{

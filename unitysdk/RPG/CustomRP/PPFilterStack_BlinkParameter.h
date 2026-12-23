@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPG_CUSTOMRP_PPFILTERSTACK_BLINKPARAMETER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x100E70)
-#define RPG_CUSTOMRP_PPFILTERSTACK_BLINKPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x100E20)
+#define RPG_CUSTOMRP_PPFILTERSTACK_BLINKPARAMETER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x107160)
+#define RPG_CUSTOMRP_PPFILTERSTACK_BLINKPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x107110)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PPFilterStack_BlinkParameter_TypeDefinitionIndex = 52943;
+	inline static constexpr unsigned int PPFilterStack_BlinkParameter_TypeDefinitionIndex = 54055;
 
 	struct alignas(4) PPFilterStack_BlinkParameter
 	{

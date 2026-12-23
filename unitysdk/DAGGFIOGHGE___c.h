@@ -4,18 +4,18 @@
 class DAGGFIOGHGE;
 namespace System { class Object; }
 
-#define DAGGFIOGHGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F42ABF0)
-#define DAGGFIOGHGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42AC30)
-#define DAGGFIOGHGE___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F42AC40)
+#define DAGGFIOGHGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202F86A0)
+#define DAGGFIOGHGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202F86E0)
+#define DAGGFIOGHGE___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x202F86F0)
 
-inline static constexpr unsigned int DAGGFIOGHGE___c_TypeDefinitionIndex = 32659;
+inline static constexpr unsigned int DAGGFIOGHGE___c_TypeDefinitionIndex = 33417;
 
 	class DAGGFIOGHGE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F7E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC6F0);
 		}
 
 		static ::System::Void _cctor()

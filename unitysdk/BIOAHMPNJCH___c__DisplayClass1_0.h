@@ -4,10 +4,10 @@
 class BIOAHMPNJCH;
 namespace RPG::Client { class UIController; }
 
-#define BIOAHMPNJCH___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE57750)
-#define BIOAHMPNJCH___C__DISPLAYCLASS1_0__TRYAUTOSHOW_B__0_OFFSET UNITYSDK_OFFSET(0xBE58590)
+#define BIOAHMPNJCH___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC56EC70)
+#define BIOAHMPNJCH___C__DISPLAYCLASS1_0__TRYAUTOSHOW_B__0_OFFSET UNITYSDK_OFFSET(0xC56FAB0)
 
-inline static constexpr unsigned int BIOAHMPNJCH___c__DisplayClass1_0_TypeDefinitionIndex = 84947;
+inline static constexpr unsigned int BIOAHMPNJCH___c__DisplayClass1_0_TypeDefinitionIndex = 87619;
 
 	class BIOAHMPNJCH___c__DisplayClass1_0 : public ::System::Object
 	{

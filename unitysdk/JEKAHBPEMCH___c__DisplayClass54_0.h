@@ -5,9 +5,9 @@ namespace RPG::GameCore { class FiveDimEffectItem; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class GameObject; }
 
-#define JEKAHBPEMCH___C__DISPLAYCLASS54_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB97F640)
+#define JEKAHBPEMCH___C__DISPLAYCLASS54_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC063480)
 
-inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass54_0_TypeDefinitionIndex = 79045;
+inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass54_0_TypeDefinitionIndex = 80290;
 
 	class JEKAHBPEMCH___c__DisplayClass54_0 : public ::System::Object
 	{

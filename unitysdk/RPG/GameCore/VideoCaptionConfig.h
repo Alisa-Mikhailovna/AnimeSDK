@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class VideoCaption; }
 namespace RPG::GameCore { class VideoCaptionConfig; }
 
-#define RPG_GAMECORE_VIDEOCAPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA1760)
-#define RPG_GAMECORE_VIDEOCAPTIONCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EEA16A0)
+#define RPG_GAMECORE_VIDEOCAPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4B790)
+#define RPG_GAMECORE_VIDEOCAPTIONCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD4B6D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VideoCaptionConfig_TypeDefinitionIndex = 17183;
+	inline static constexpr unsigned int VideoCaptionConfig_TypeDefinitionIndex = 17798;
 
 	class VideoCaptionConfig : public ::RPG::GameCore::JsonConfig
 	{

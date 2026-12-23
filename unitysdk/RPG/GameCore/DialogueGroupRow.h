@@ -8,23 +8,23 @@ namespace RPG::GameCore { class DialogueGroupRow; }
 namespace RPG::GameCore { class JsonEnum; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DIALOGUEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E840BC0)
-#define RPG_GAMECORE_DIALOGUEGROUPROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1E83FDB0)
-#define RPG_GAMECORE_DIALOGUEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E840070)
-#define RPG_GAMECORE_DIALOGUEGROUPROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1E840B50)
-#define RPG_GAMECORE_DIALOGUEGROUPROW_RESET_OFFSET UNITYSDK_OFFSET(0x1E840BB0)
+#define RPG_GAMECORE_DIALOGUEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D5AB0)
+#define RPG_GAMECORE_DIALOGUEGROUPROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1F6D4CA0)
+#define RPG_GAMECORE_DIALOGUEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6D4F60)
+#define RPG_GAMECORE_DIALOGUEGROUPROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1F6D5A40)
+#define RPG_GAMECORE_DIALOGUEGROUPROW_RESET_OFFSET UNITYSDK_OFFSET(0x1F6D5AA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DialogueGroupRow_TypeDefinitionIndex = 13203;
+	inline static constexpr unsigned int DialogueGroupRow_TypeDefinitionIndex = 13569;
 
 	class DialogueGroupRow : public ::System::Object
 	{
 	public:
-		::System::String* InteractTitle; // 0x10
-		::RPG::GameCore::JsonEnum* IconType; // 0x18
+		::RPG::GameCore::JsonEnum* IconType; // 0x10
+		::System::String* ActPath; // 0x18
 		::Il2CppArray<::System::UInt32>* ConditionIDs; // 0x20
-		::System::String* ActPath; // 0x28
+		::System::String* InteractTitle; // 0x28
 		::System::UInt32 Priority; // 0x30
 		::System::UInt32 GroupID; // 0x34
 		::RPG::GameCore::DialogueGroupType GroupType; // 0x38

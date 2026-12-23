@@ -3,10 +3,10 @@
 #include "unitysdk/NADABFJHEHM.h"
 namespace RPG::Client { class AnniversaryCollectionPanelData; }
 
-#define CHBLCGMGOEP_CTOR_OFFSET UNITYSDK_OFFSET(0xD63ED70)
-#define CHBLCGMGOEP_MNFDJHCGKNE_OFFSET UNITYSDK_OFFSET(0xD63ED80)
+#define CHBLCGMGOEP_CTOR_OFFSET UNITYSDK_OFFSET(0xE293030)
+#define CHBLCGMGOEP_MNFDJHCGKNE_OFFSET UNITYSDK_OFFSET(0xE293040)
 
-inline static constexpr unsigned int CHBLCGMGOEP_TypeDefinitionIndex = 63805;
+inline static constexpr unsigned int CHBLCGMGOEP_TypeDefinitionIndex = 64982;
 
 	class CHBLCGMGOEP : public ::NADABFJHEHM
 	{

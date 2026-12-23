@@ -4,9 +4,9 @@
 class NNOALJAEMCG;
 class OIHFMECAJBH;
 
-#define CDHILJAILCF_HLBOMGOBPPK_OFFSET UNITYSDK_OFFSET(0xD0D0D70)
+#define CDHILJAILCF_HLBOMGOBPPK_OFFSET UNITYSDK_OFFSET(0xDAED730)
 
-inline static constexpr unsigned int CDHILJAILCF_TypeDefinitionIndex = 65709;
+inline static constexpr unsigned int CDHILJAILCF_TypeDefinitionIndex = 66897;
 
 	class CDHILJAILCF : public ::System::Object
 	{

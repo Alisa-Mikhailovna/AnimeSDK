@@ -5,11 +5,11 @@
 namespace RPG::Client { class RogueMagicScepterDataItem; }
 namespace System { class Object; }
 
-#define BEBMFHAGBLK_CTOR_OFFSET UNITYSDK_OFFSET(0xB7C37A0)
-#define BEBMFHAGBLK_FNLKLLKLMBO_OFFSET UNITYSDK_OFFSET(0xB7C3850)
-#define BEBMFHAGBLK_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xB7C37B0)
+#define BEBMFHAGBLK_CTOR_OFFSET UNITYSDK_OFFSET(0xBEE0890)
+#define BEBMFHAGBLK_FNLKLLKLMBO_OFFSET UNITYSDK_OFFSET(0xBEE0940)
+#define BEBMFHAGBLK_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xBEE08A0)
 
-inline static constexpr unsigned int BEBMFHAGBLK_TypeDefinitionIndex = 69193;
+inline static constexpr unsigned int BEBMFHAGBLK_TypeDefinitionIndex = 70394;
 
 	class BEBMFHAGBLK : public ::System::Object
 	{

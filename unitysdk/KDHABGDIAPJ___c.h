@@ -4,18 +4,18 @@
 class KDHABGDIAPJ;
 namespace System { class Object; }
 
-#define KDHABGDIAPJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB16960)
-#define KDHABGDIAPJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB169A0)
-#define KDHABGDIAPJ___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FB169B0)
+#define KDHABGDIAPJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209F1710)
+#define KDHABGDIAPJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209F1750)
+#define KDHABGDIAPJ___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x209F1760)
 
-inline static constexpr unsigned int KDHABGDIAPJ___c_TypeDefinitionIndex = 29612;
+inline static constexpr unsigned int KDHABGDIAPJ___c_TypeDefinitionIndex = 30372;
 
 	class KDHABGDIAPJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51040);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60000);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder::Shapes
 {
-	inline static constexpr unsigned int StepGenerationType_TypeDefinitionIndex = 45546;
+	inline static constexpr unsigned int StepGenerationType_TypeDefinitionIndex = 46374;
 
 	enum class StepGenerationType : ::System::Int32
 	{

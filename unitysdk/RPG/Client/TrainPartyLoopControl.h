@@ -6,12 +6,12 @@ namespace Cinemachine { class CinemachineDollyCart; }
 namespace Cinemachine { class CinemachineVirtualCamera; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_TRAINPARTYLOOPCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xED6C950)
-#define RPG_CLIENT_TRAINPARTYLOOPCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xED6C750)
+#define RPG_CLIENT_TRAINPARTYLOOPCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xF7652E0)
+#define RPG_CLIENT_TRAINPARTYLOOPCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xF7650E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrainPartyLoopControl_TypeDefinitionIndex = 61534;
+	inline static constexpr unsigned int TrainPartyLoopControl_TypeDefinitionIndex = 62688;
 
 	class TrainPartyLoopControl : public ::UnityEngine::MonoBehaviour
 	{

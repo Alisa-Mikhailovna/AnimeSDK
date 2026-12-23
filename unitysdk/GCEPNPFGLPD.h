@@ -3,7 +3,7 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector2.h"
 
-inline static constexpr unsigned int GCEPNPFGLPD_TypeDefinitionIndex = 6220;
+inline static constexpr unsigned int GCEPNPFGLPD_TypeDefinitionIndex = 6233;
 
 	struct alignas(4) GCEPNPFGLPD
 	{

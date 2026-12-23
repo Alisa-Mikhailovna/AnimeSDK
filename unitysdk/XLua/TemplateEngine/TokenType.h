@@ -3,7 +3,7 @@
 
 namespace XLua::TemplateEngine
 {
-	inline static constexpr unsigned int TokenType_TypeDefinitionIndex = 51336;
+	inline static constexpr unsigned int TokenType_TypeDefinitionIndex = 52415;
 
 	enum class TokenType : ::System::Int32
 	{

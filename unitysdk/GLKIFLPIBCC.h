@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define GLKIFLPIBCC_CTOR_OFFSET UNITYSDK_OFFSET(0x16A3E170)
+#define GLKIFLPIBCC_CTOR_OFFSET UNITYSDK_OFFSET(0x1755AC90)
 
-inline static constexpr unsigned int GLKIFLPIBCC_TypeDefinitionIndex = 83352;
+inline static constexpr unsigned int GLKIFLPIBCC_TypeDefinitionIndex = 85279;
 
 	class GLKIFLPIBCC : public ::System::Object
 	{

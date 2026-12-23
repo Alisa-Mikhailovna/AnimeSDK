@@ -6,23 +6,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define CBPFNLKLFLJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF17800)
-#define CBPFNLKLFLJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF17840)
-#define CBPFNLKLFLJ___C__CREATE_B__11_0_OFFSET UNITYSDK_OFFSET(0x1EF17850)
+#define CBPFNLKLFLJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDBEB40)
+#define CBPFNLKLFLJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDBEB80)
+#define CBPFNLKLFLJ___C__CREATE_B__11_0_OFFSET UNITYSDK_OFFSET(0x1FDBEB90)
 
-inline static constexpr unsigned int CBPFNLKLFLJ___c_TypeDefinitionIndex = 6505;
+inline static constexpr unsigned int CBPFNLKLFLJ___c_TypeDefinitionIndex = 6518;
 
 	class CBPFNLKLFLJ___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B070);
-		}
-
 		static ::System::Func_2<::ICFEIEJDMIB, ::DGEPOBDMLDJ>** StaticGet___9__11_0()
 		{
-			return (::System::Func_2<::ICFEIEJDMIB, ::DGEPOBDMLDJ>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B078);
+			return (::System::Func_2<::ICFEIEJDMIB, ::DGEPOBDMLDJ>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21110);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21118);
 		}
 
 		static ::System::Void _cctor()

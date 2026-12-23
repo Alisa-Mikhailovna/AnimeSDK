@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int BasketTier_TypeDefinitionIndex = 79804;
+	inline static constexpr unsigned int BasketTier_TypeDefinitionIndex = 81385;
 
 	enum class BasketTier : ::System::Int32
 	{

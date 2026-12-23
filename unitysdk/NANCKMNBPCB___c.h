@@ -4,18 +4,18 @@
 class NANCKMNBPCB;
 namespace System { class Object; }
 
-#define NANCKMNBPCB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE04F20)
-#define NANCKMNBPCB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE04F50)
-#define NANCKMNBPCB___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x1FE04F60)
+#define NANCKMNBPCB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CEBB70)
+#define NANCKMNBPCB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CEBBA0)
+#define NANCKMNBPCB___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x20CEBBB0)
 
-inline static constexpr unsigned int NANCKMNBPCB___c_TypeDefinitionIndex = 32324;
+inline static constexpr unsigned int NANCKMNBPCB___c_TypeDefinitionIndex = 33082;
 
 	class NANCKMNBPCB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x671D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44740);
 		}
 
 		static ::System::Void _cctor()

@@ -5,10 +5,10 @@
 class FEFLMKBBDLO;
 class KBPCJPHHOPC;
 
-#define OCAPFGNGIHA_CTOR_OFFSET UNITYSDK_OFFSET(0xC65AB20)
-#define OCAPFGNGIHA_TRYSELECT_OFFSET UNITYSDK_OFFSET(0xC65A900)
+#define OCAPFGNGIHA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE73210)
+#define OCAPFGNGIHA_TRYSELECT_OFFSET UNITYSDK_OFFSET(0xCE72FF0)
 
-inline static constexpr unsigned int OCAPFGNGIHA_TypeDefinitionIndex = 80076;
+inline static constexpr unsigned int OCAPFGNGIHA_TypeDefinitionIndex = 81657;
 
 	class OCAPFGNGIHA : public ::System::Object
 	{

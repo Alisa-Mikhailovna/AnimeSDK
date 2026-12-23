@@ -8,13 +8,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_RTABILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC5AE80)
-#define RPG_GAMECORE_RTABILITYCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC5AE90)
-#define RPG_GAMECORE_RTABILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC5AE50)
+#define RPG_GAMECORE_RTABILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB02070)
+#define RPG_GAMECORE_RTABILITYCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB02080)
+#define RPG_GAMECORE_RTABILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB02040)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtAbilityConfig_TypeDefinitionIndex = 17817;
+	inline static constexpr unsigned int RtAbilityConfig_TypeDefinitionIndex = 18437;
 
 	class RtAbilityConfig : public ::RPG::GameCore::AbilityConfig
 	{

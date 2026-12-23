@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopElevationDither; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJOCMKICFPN_CTOR_OFFSET UNITYSDK_OFFSET(0xBA2D0E0)
-#define JJOCMKICFPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA2D110)
+#define JJOCMKICFPN_CTOR_OFFSET UNITYSDK_OFFSET(0xC119920)
+#define JJOCMKICFPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC119950)
 
-inline static constexpr unsigned int JJOCMKICFPN_TypeDefinitionIndex = 54458;
+inline static constexpr unsigned int JJOCMKICFPN_TypeDefinitionIndex = 55587;
 
 	class JJOCMKICFPN
 	{

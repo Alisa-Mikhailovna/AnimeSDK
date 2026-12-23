@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EStateParamModifyTime_TypeDefinitionIndex = 70786;
+	inline static constexpr unsigned int EStateParamModifyTime_TypeDefinitionIndex = 71989;
 
 	enum class EStateParamModifyTime : ::System::Int32
 	{

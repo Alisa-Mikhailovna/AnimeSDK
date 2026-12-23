@@ -7,13 +7,13 @@ namespace System { class Object; }
 namespace System::Threading { class ManualResetEvent; }
 namespace System::Threading { class WaitHandle; }
 
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_COMPLETE_1_OFFSET UNITYSDK_OFFSET(0x2030BCD0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_COMPLETE_OFFSET UNITYSDK_OFFSET(0x2030BCC0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x2030BFA0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ASYNCSTATE_OFFSET UNITYSDK_OFFSET(0x2030BDE0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ASYNCWAITHANDLE_OFFSET UNITYSDK_OFFSET(0x2030BDF0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_COMPLETEDSYNCHRONOUSLY_OFFSET UNITYSDK_OFFSET(0x2030BEE0)
-#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ISCOMPLETED_OFFSET UNITYSDK_OFFSET(0x2030BEF0)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_COMPLETE_1_OFFSET UNITYSDK_OFFSET(0x21206CD0)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_COMPLETE_OFFSET UNITYSDK_OFFSET(0x21206CC0)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x21206FA0)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ASYNCSTATE_OFFSET UNITYSDK_OFFSET(0x21206DE0)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ASYNCWAITHANDLE_OFFSET UNITYSDK_OFFSET(0x21206DF0)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_COMPLETEDSYNCHRONOUSLY_OFFSET UNITYSDK_OFFSET(0x21206EE0)
+#define SYSTEM_NET_HTTPSTREAMASYNCRESULT_GET_ISCOMPLETED_OFFSET UNITYSDK_OFFSET(0x21206EF0)
 
 namespace System::Net
 {
@@ -22,16 +22,17 @@ namespace System::Net
 	class HttpStreamAsyncResult : public ::System::Object
 	{
 	public:
-		::System::Object* locker; // 0x10
+		::System::Object* State; // 0x10
 		::System::Threading::ManualResetEvent* handle; // 0x18
-		::System::Object* State; // 0x20
-		::System::AsyncCallback* Callback; // 0x28
-		::System::Exception* Error; // 0x30
-		::Il2CppArray<::System::Byte>* Buffer; // 0x38
-		::System::Int32 SynchRead; // 0x40
-		::System::Int32 Count; // 0x44
-		::System::Int32 Offset; // 0x48
-		::System::Boolean completed; // 0x4C
+		::System::AsyncCallback* Callback; // 0x20
+		::System::Exception* Error; // 0x28
+		::Il2CppArray<::System::Byte>* Buffer; // 0x30
+		::System::Object* locker; // 0x38
+		::System::Int32 Count; // 0x40
+		::System::Boolean completed; // 0x44
+		::System::Byte _padding0[0x3];
+		::System::Int32 SynchRead; // 0x48
+		::System::Int32 Offset; // 0x4C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_NET_HTTPSTREAMASYNCRESULT_CTOR_OFFSET))(this);

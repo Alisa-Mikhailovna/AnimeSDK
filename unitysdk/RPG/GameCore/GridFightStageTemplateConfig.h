@@ -7,12 +7,12 @@ namespace RPG::GameCore { class GridFightStageTemplateConfig; }
 namespace RPG::GameCore { class GridFightWaveInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTSTAGETEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E957E90)
-#define RPG_GAMECORE_GRIDFIGHTSTAGETEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E957B60)
+#define RPG_GAMECORE_GRIDFIGHTSTAGETEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F831AE0)
+#define RPG_GAMECORE_GRIDFIGHTSTAGETEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8317B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightStageTemplateConfig_TypeDefinitionIndex = 18331;
+	inline static constexpr unsigned int GridFightStageTemplateConfig_TypeDefinitionIndex = 18951;
 
 	class GridFightStageTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

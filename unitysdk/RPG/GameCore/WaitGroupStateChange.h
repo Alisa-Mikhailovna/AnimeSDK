@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitGroupStateChange; }
 
-#define RPG_GAMECORE_WAITGROUPSTATECHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAC7B0)
-#define RPG_GAMECORE_WAITGROUPSTATECHANGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEAC7D0)
-#define RPG_GAMECORE_WAITGROUPSTATECHANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEAC770)
+#define RPG_GAMECORE_WAITGROUPSTATECHANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD56720)
+#define RPG_GAMECORE_WAITGROUPSTATECHANGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD56740)
+#define RPG_GAMECORE_WAITGROUPSTATECHANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD566E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitGroupStateChange_TypeDefinitionIndex = 21062;
+	inline static constexpr unsigned int WaitGroupStateChange_TypeDefinitionIndex = 21709;
 
 	class WaitGroupStateChange : public ::RPG::GameCore::AdvWaitingEventBase
 	{

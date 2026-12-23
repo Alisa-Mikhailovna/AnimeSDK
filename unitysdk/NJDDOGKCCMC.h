@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class CharacterOutfitPartConfig; }
 namespace System { class String; }
 
-#define NJDDOGKCCMC_CTOR_OFFSET UNITYSDK_OFFSET(0xC4EE3F0)
-#define NJDDOGKCCMC_KJPFJGHMMBJ_OFFSET UNITYSDK_OFFSET(0xC4EE2F0)
+#define NJDDOGKCCMC_CTOR_OFFSET UNITYSDK_OFFSET(0xCC9BF10)
+#define NJDDOGKCCMC_KJPFJGHMMBJ_OFFSET UNITYSDK_OFFSET(0xCC9BE50)
 
-inline static constexpr unsigned int NJDDOGKCCMC_TypeDefinitionIndex = 82952;
+inline static constexpr unsigned int NJDDOGKCCMC_TypeDefinitionIndex = 84860;
 
 	class NJDDOGKCCMC : public ::System::Object
 	{

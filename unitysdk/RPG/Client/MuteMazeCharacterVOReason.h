@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MuteMazeCharacterVOReason_TypeDefinitionIndex = 61782;
+	inline static constexpr unsigned int MuteMazeCharacterVOReason_TypeDefinitionIndex = 62936;
 
 	enum class MuteMazeCharacterVOReason : ::System::Int32
 	{

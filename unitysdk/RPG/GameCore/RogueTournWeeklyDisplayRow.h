@@ -6,12 +6,12 @@ class AJCJJOCGIEL;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournWeeklyDisplayRow; }
 
-#define RPG_GAMECORE_ROGUETOURNWEEKLYDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC55810)
-#define RPG_GAMECORE_ROGUETOURNWEEKLYDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC55650)
+#define RPG_GAMECORE_ROGUETOURNWEEKLYDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFC970)
+#define RPG_GAMECORE_ROGUETOURNWEEKLYDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAFC7B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournWeeklyDisplayRow_TypeDefinitionIndex = 15137;
+	inline static constexpr unsigned int RogueTournWeeklyDisplayRow_TypeDefinitionIndex = 15505;
 
 	class RogueTournWeeklyDisplayRow : public ::System::Object
 	{

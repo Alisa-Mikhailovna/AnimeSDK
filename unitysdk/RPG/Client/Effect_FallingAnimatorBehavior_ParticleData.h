@@ -4,12 +4,12 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR_PARTICLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD6F17A0)
-#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR_PARTICLEDATA_NLDLLPECLCH_OFFSET UNITYSDK_OFFSET(0xD6F1690)
+#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR_PARTICLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE087C70)
+#define RPG_CLIENT_EFFECT_FALLINGANIMATORBEHAVIOR_PARTICLEDATA_NLDLLPECLCH_OFFSET UNITYSDK_OFFSET(0xE087B60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_FallingAnimatorBehavior_ParticleData_TypeDefinitionIndex = 72442;
+	inline static constexpr unsigned int Effect_FallingAnimatorBehavior_ParticleData_TypeDefinitionIndex = 73657;
 
 	class Effect_FallingAnimatorBehavior_ParticleData : public ::System::Object
 	{

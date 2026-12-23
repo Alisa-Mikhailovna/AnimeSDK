@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeliobusPostType_TypeDefinitionIndex = 13891;
+	inline static constexpr unsigned int HeliobusPostType_TypeDefinitionIndex = 14257;
 
 	enum class HeliobusPostType : ::System::Int32
 	{

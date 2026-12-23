@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesCointFormulaTerm_TypeDefinitionIndex = 25029;
+	inline static constexpr unsigned int ChenLingFesCointFormulaTerm_TypeDefinitionIndex = 25684;
 
 	enum class ChenLingFesCointFormulaTerm : ::System::Int32
 	{

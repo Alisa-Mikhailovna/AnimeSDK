@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengeBossInfoPanelState_TypeDefinitionIndex = 25190;
+	inline static constexpr unsigned int ChallengeBossInfoPanelState_TypeDefinitionIndex = 25847;
 
 	enum class ChallengeBossInfoPanelState : ::System::Int32
 	{

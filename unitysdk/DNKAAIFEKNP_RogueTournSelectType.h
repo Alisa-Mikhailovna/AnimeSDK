@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DNKAAIFEKNP_RogueTournSelectType_TypeDefinitionIndex = 61262;
+inline static constexpr unsigned int DNKAAIFEKNP_RogueTournSelectType_TypeDefinitionIndex = 62399;
 
 	enum class DNKAAIFEKNP_RogueTournSelectType : ::System::Int32
 	{

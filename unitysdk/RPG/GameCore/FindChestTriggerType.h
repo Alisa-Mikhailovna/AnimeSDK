@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FindChestTriggerType_TypeDefinitionIndex = 13364;
+	inline static constexpr unsigned int FindChestTriggerType_TypeDefinitionIndex = 13730;
 
 	enum class FindChestTriggerType : ::System::Int32
 	{

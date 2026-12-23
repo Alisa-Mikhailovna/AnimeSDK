@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeHeroBasicType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PLBPNCJJDGF_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1B900)
-#define PLBPNCJJDGF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC1B930)
+#define PLBPNCJJDGF_CTOR_OFFSET UNITYSDK_OFFSET(0xD4413C0)
+#define PLBPNCJJDGF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4413F0)
 
-inline static constexpr unsigned int PLBPNCJJDGF_TypeDefinitionIndex = 53747;
+inline static constexpr unsigned int PLBPNCJJDGF_TypeDefinitionIndex = 54875;
 
 	class PLBPNCJJDGF
 	{

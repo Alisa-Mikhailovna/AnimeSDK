@@ -15,69 +15,69 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define RPG_CUSTOMRP_SWRTPASS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE19460)
-#define RPG_CUSTOMRP_SWRTPASS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1DE1A2A0)
-#define RPG_CUSTOMRP_SWRTPASS_GET_ACTIVE_OFFSET UNITYSDK_OFFSET(0x1DE19520)
-#define RPG_CUSTOMRP_SWRTPASS_GET_ATLASALBEDO_OFFSET UNITYSDK_OFFSET(0x1DE19630)
-#define RPG_CUSTOMRP_SWRTPASS_GET_ATLASNORMAL_OFFSET UNITYSDK_OFFSET(0x1DE19640)
-#define RPG_CUSTOMRP_SWRTPASS_GET_BLASINDEX_OFFSET UNITYSDK_OFFSET(0x1DE195F0)
-#define RPG_CUSTOMRP_SWRTPASS_GET_BLASOFFSETS8_OFFSET UNITYSDK_OFFSET(0x1DE195D0)
-#define RPG_CUSTOMRP_SWRTPASS_GET_BUILDREVISION_OFFSET UNITYSDK_OFFSET(0x1DE19540)
-#define RPG_CUSTOMRP_SWRTPASS_GET_BVHNODES8_OFFSET UNITYSDK_OFFSET(0x1DE195A0)
-#define RPG_CUSTOMRP_SWRTPASS_GET_INDICES_OFFSET UNITYSDK_OFFSET(0x1DE19560)
-#define RPG_CUSTOMRP_SWRTPASS_GET_LOCALTOWORLDS_OFFSET UNITYSDK_OFFSET(0x1DE19610)
-#define RPG_CUSTOMRP_SWRTPASS_GET_MATERIALS_OFFSET UNITYSDK_OFFSET(0x1DE19600)
-#define RPG_CUSTOMRP_SWRTPASS_GET_POSITIONS_OFFSET UNITYSDK_OFFSET(0x1DE19570)
-#define RPG_CUSTOMRP_SWRTPASS_GET_RENDERERINDEX8_OFFSET UNITYSDK_OFFSET(0x1DE195E0)
-#define RPG_CUSTOMRP_SWRTPASS_GET_TANGENTS_OFFSET UNITYSDK_OFFSET(0x1DE19580)
-#define RPG_CUSTOMRP_SWRTPASS_GET_TRIANGLE8_OFFSET UNITYSDK_OFFSET(0x1DE195C0)
-#define RPG_CUSTOMRP_SWRTPASS_GET_TRIANGLEINDEX8_OFFSET UNITYSDK_OFFSET(0x1DE195B0)
-#define RPG_CUSTOMRP_SWRTPASS_GET_UVS_OFFSET UNITYSDK_OFFSET(0x1DE19590)
-#define RPG_CUSTOMRP_SWRTPASS_GET_WORLDTOLOCALS_OFFSET UNITYSDK_OFFSET(0x1DE19620)
-#define RPG_CUSTOMRP_SWRTPASS_INNEREXCUTE_OFFSET UNITYSDK_OFFSET(0x1DE19650)
-#define RPG_CUSTOMRP_SWRTPASS_SET_ACTIVE_OFFSET UNITYSDK_OFFSET(0x1DE19530)
-#define RPG_CUSTOMRP_SWRTPASS_SET_BUILDREVISION_OFFSET UNITYSDK_OFFSET(0x1DE19550)
-#define RPG_CUSTOMRP_SWRTPASS_UPDATETESTCUBE_OFFSET UNITYSDK_OFFSET(0x1DE1B350)
-#define RPG_CUSTOMRP_SWRTPASS__ENSURERESULTRT_OFFSET UNITYSDK_OFFSET(0x1DE1BED0)
-#define RPG_CUSTOMRP_SWRTPASS__RECORDATLASBLIT_OFFSET UNITYSDK_OFFSET(0x1DE1AAA0)
-#define RPG_CUSTOMRP_SWRTPASS__RELEASERESULTRT_OFFSET UNITYSDK_OFFSET(0x1DE1C160)
+#define RPG_CUSTOMRP_SWRTPASS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC81020)
+#define RPG_CUSTOMRP_SWRTPASS_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1EC81E60)
+#define RPG_CUSTOMRP_SWRTPASS_GET_ACTIVE_OFFSET UNITYSDK_OFFSET(0x1EC810E0)
+#define RPG_CUSTOMRP_SWRTPASS_GET_ATLASALBEDO_OFFSET UNITYSDK_OFFSET(0x1EC811F0)
+#define RPG_CUSTOMRP_SWRTPASS_GET_ATLASNORMAL_OFFSET UNITYSDK_OFFSET(0x1EC81200)
+#define RPG_CUSTOMRP_SWRTPASS_GET_BLASINDEX_OFFSET UNITYSDK_OFFSET(0x1EC811B0)
+#define RPG_CUSTOMRP_SWRTPASS_GET_BLASOFFSETS8_OFFSET UNITYSDK_OFFSET(0x1EC81190)
+#define RPG_CUSTOMRP_SWRTPASS_GET_BUILDREVISION_OFFSET UNITYSDK_OFFSET(0x1EC81100)
+#define RPG_CUSTOMRP_SWRTPASS_GET_BVHNODES8_OFFSET UNITYSDK_OFFSET(0x1EC81160)
+#define RPG_CUSTOMRP_SWRTPASS_GET_INDICES_OFFSET UNITYSDK_OFFSET(0x1EC81120)
+#define RPG_CUSTOMRP_SWRTPASS_GET_LOCALTOWORLDS_OFFSET UNITYSDK_OFFSET(0x1EC811D0)
+#define RPG_CUSTOMRP_SWRTPASS_GET_MATERIALS_OFFSET UNITYSDK_OFFSET(0x1EC811C0)
+#define RPG_CUSTOMRP_SWRTPASS_GET_POSITIONS_OFFSET UNITYSDK_OFFSET(0x1EC81130)
+#define RPG_CUSTOMRP_SWRTPASS_GET_RENDERERINDEX8_OFFSET UNITYSDK_OFFSET(0x1EC811A0)
+#define RPG_CUSTOMRP_SWRTPASS_GET_TANGENTS_OFFSET UNITYSDK_OFFSET(0x1EC81140)
+#define RPG_CUSTOMRP_SWRTPASS_GET_TRIANGLE8_OFFSET UNITYSDK_OFFSET(0x1EC81180)
+#define RPG_CUSTOMRP_SWRTPASS_GET_TRIANGLEINDEX8_OFFSET UNITYSDK_OFFSET(0x1EC81170)
+#define RPG_CUSTOMRP_SWRTPASS_GET_UVS_OFFSET UNITYSDK_OFFSET(0x1EC81150)
+#define RPG_CUSTOMRP_SWRTPASS_GET_WORLDTOLOCALS_OFFSET UNITYSDK_OFFSET(0x1EC811E0)
+#define RPG_CUSTOMRP_SWRTPASS_INNEREXCUTE_OFFSET UNITYSDK_OFFSET(0x1EC81210)
+#define RPG_CUSTOMRP_SWRTPASS_SET_ACTIVE_OFFSET UNITYSDK_OFFSET(0x1EC810F0)
+#define RPG_CUSTOMRP_SWRTPASS_SET_BUILDREVISION_OFFSET UNITYSDK_OFFSET(0x1EC81110)
+#define RPG_CUSTOMRP_SWRTPASS_UPDATETESTCUBE_OFFSET UNITYSDK_OFFSET(0x1EC82F10)
+#define RPG_CUSTOMRP_SWRTPASS__ENSURERESULTRT_OFFSET UNITYSDK_OFFSET(0x1EC83A70)
+#define RPG_CUSTOMRP_SWRTPASS__RECORDATLASBLIT_OFFSET UNITYSDK_OFFSET(0x1EC82660)
+#define RPG_CUSTOMRP_SWRTPASS__RELEASERESULTRT_OFFSET UNITYSDK_OFFSET(0x1EC83CF0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int SWRTPass_TypeDefinitionIndex = 38799;
+	inline static constexpr unsigned int SWRTPass_TypeDefinitionIndex = 39459;
 
 	class SWRTPass : public ::System::Object
 	{
 	public:
-		::UnityEngine::ComputeBuffer* _Materials; // 0x10
-		::Il2CppArray<::UnityEngine::Rendering::RenderTargetIdentifier>* _CaptureColors; // 0x18
-		::UnityEngine::Rendering::RenderTargetBinding _CaptureBinding; // 0x20
-		::UnityEngine::ComputeBuffer* _Indices; // 0x68
-		::UnityEngine::RenderTexture* _AtlasNormal; // 0x70
-		::UnityEngine::ComputeBuffer* _TriangleIndex8; // 0x78
-		::UnityEngine::ComputeBuffer* _Tangents; // 0x80
-		::UnityEngine::ComputeBuffer* _BlasIndex; // 0x88
-		::Il2CppArray<::UnityEngine::Rendering::RenderBufferStoreAction>* _CaptureColorStores; // 0x90
-		::UnityEngine::ComputeBuffer* _Positions; // 0x98
-		::UnityEngine::RenderTexture* _ComputeResultRT; // 0xA0
-		::UnityEngine::Material* _CaptureMaterial; // 0xA8
-		::UnityEngine::Material* _BlitMaterial; // 0xB0
-		::UnityEngine::RenderTexture* _AtlasAlbedo; // 0xB8
-		::UnityEngine::ComputeBuffer* _UVs; // 0xC0
-		::UnityEngine::ComputeBuffer* _BlasOffsets8; // 0xC8
-		::SWRTAsset* _CurAsset; // 0xD0
-		::UnityEngine::ComputeBuffer* _Triangle8; // 0xD8
-		::UnityEngine::ComputeBuffer* _BVHNodes8; // 0xE0
-		::Il2CppArray<::UnityEngine::Rendering::RenderBufferLoadAction>* _CaptureColorLoads; // 0xE8
-		::UnityEngine::ComputeBuffer* _RendererIndex8; // 0xF0
-		::UnityEngine::ComputeBuffer* _LocalToWorlds; // 0xF8
-		::UnityEngine::ComputeBuffer* _WorldToLocals; // 0x100
-		::UnityEngine::ComputeShader* _CachedComputeCS; // 0x108
+		::UnityEngine::Material* _CaptureMaterial; // 0x10
+		::UnityEngine::Rendering::RenderTargetBinding _CaptureBinding; // 0x18
+		::SWRTAsset* _CurAsset; // 0x60
+		::UnityEngine::RenderTexture* _ComputeResultRT; // 0x68
+		::UnityEngine::ComputeBuffer* _Triangle8; // 0x70
+		::UnityEngine::ComputeShader* _CachedComputeCS; // 0x78
+		::UnityEngine::ComputeBuffer* _BlasIndex; // 0x80
+		::UnityEngine::ComputeBuffer* _Materials; // 0x88
+		::UnityEngine::ComputeBuffer* _Indices; // 0x90
+		::UnityEngine::Material* _BlitMaterial; // 0x98
+		::UnityEngine::ComputeBuffer* _WorldToLocals; // 0xA0
+		::UnityEngine::RenderTexture* _AtlasAlbedo; // 0xA8
+		::UnityEngine::ComputeBuffer* _Positions; // 0xB0
+		::UnityEngine::ComputeBuffer* _RendererIndex8; // 0xB8
+		::Il2CppArray<::UnityEngine::Rendering::RenderTargetIdentifier>* _CaptureColors; // 0xC0
+		::Il2CppArray<::UnityEngine::Rendering::RenderBufferLoadAction>* _CaptureColorLoads; // 0xC8
+		::Il2CppArray<::UnityEngine::Rendering::RenderBufferStoreAction>* _CaptureColorStores; // 0xD0
+		::UnityEngine::ComputeBuffer* _TriangleIndex8; // 0xD8
+		::UnityEngine::ComputeBuffer* _BlasOffsets8; // 0xE0
+		::UnityEngine::ComputeBuffer* _LocalToWorlds; // 0xE8
+		::UnityEngine::ComputeBuffer* _Tangents; // 0xF0
+		::UnityEngine::ComputeBuffer* _UVs; // 0xF8
+		::UnityEngine::RenderTexture* _AtlasNormal; // 0x100
+		::UnityEngine::ComputeBuffer* _BVHNodes8; // 0x108
 		::System::Int32 _BuildRevision_k__BackingField; // 0x110
 		::System::Int32 _CachedKernel; // 0x114
 		static ::RPG::CustomRP::SWRTPass** StaticGet__Active_k__BackingField()
 		{
-			return (::RPG::CustomRP::SWRTPass**)UnitySDK::FromName("RPG.CustomRP", "SWRTPass")->GetStaticField(0x2E9F0);
+			return (::RPG::CustomRP::SWRTPass**)UnitySDK::FromName("RPG.CustomRP", "SWRTPass")->GetStaticField(0x6C50);
 		}
 
 		// static const ::System::String* KeywordCompute; // 0x0

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKUTILS___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF1B90)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKUTILS___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE47B3F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipTrackUtils___c__DisplayClass9_0_TypeDefinitionIndex = 67119;
+	inline static constexpr unsigned int GridFightEquipTrackUtils___c__DisplayClass9_0_TypeDefinitionIndex = 68311;
 
 	class GridFightEquipTrackUtils___c__DisplayClass9_0 : public ::System::Object
 	{

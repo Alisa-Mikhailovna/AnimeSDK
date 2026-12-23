@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterVisibleReason_TypeDefinitionIndex = 58451;
+	inline static constexpr unsigned int CharacterVisibleReason_TypeDefinitionIndex = 59582;
 
 	enum class CharacterVisibleReason : ::System::Byte
 	{

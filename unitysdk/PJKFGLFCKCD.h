@@ -4,9 +4,9 @@
 class HIOEAKHGILF;
 class PEEDLCHFAFL;
 
-#define PJKFGLFCKCD_OHONOJAFMPM_OFFSET UNITYSDK_OFFSET(0xCBC1A00)
+#define PJKFGLFCKCD_OHONOJAFMPM_OFFSET UNITYSDK_OFFSET(0xD3DF0D0)
 
-inline static constexpr unsigned int PJKFGLFCKCD_TypeDefinitionIndex = 79396;
+inline static constexpr unsigned int PJKFGLFCKCD_TypeDefinitionIndex = 80641;
 
 	class PJKFGLFCKCD : public ::System::Object
 	{

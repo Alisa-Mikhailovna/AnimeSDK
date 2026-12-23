@@ -3,14 +3,14 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-inline static constexpr unsigned int KDFAEPFCFHN___O_TypeDefinitionIndex = 68364;
+inline static constexpr unsigned int KDFAEPFCFHN___O_TypeDefinitionIndex = 69556;
 
 	class KDFAEPFCFHN___O : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet__0____RefreshPamModuleFloorInfo()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>O")->GetStaticField(0x2BB80);
+			return (::System::Action**)UnitySDK::FromName("", "<>O")->GetStaticField(0x248E0);
 		}
 
 	};

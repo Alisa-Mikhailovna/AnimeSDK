@@ -4,9 +4,9 @@
 class BOFJHGFAJBN;
 namespace System { template <typename T> class Action_1; }
 
-#define BPGMHFLHAKH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB45D00)
+#define BPGMHFLHAKH_CTOR_OFFSET UNITYSDK_OFFSET(0xD15B240)
 
-inline static constexpr unsigned int BPGMHFLHAKH_TypeDefinitionIndex = 50723;
+inline static constexpr unsigned int BPGMHFLHAKH_TypeDefinitionIndex = 51580;
 
 	class BPGMHFLHAKH : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 class AkCommunicationSettings;
 namespace System { class String; }
 
-#define AKCOMMONCOMMSETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0x20836170)
-#define AKCOMMONCOMMSETTINGS_COPYTO_OFFSET UNITYSDK_OFFSET(0x20835600)
-#define AKCOMMONCOMMSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x20836130)
-#define AKCOMMONCOMMSETTINGS_VALIDATE_OFFSET UNITYSDK_OFFSET(0x208360F0)
+#define AKCOMMONCOMMSETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0x2172CE30)
+#define AKCOMMONCOMMSETTINGS_COPYTO_OFFSET UNITYSDK_OFFSET(0x2172C2C0)
+#define AKCOMMONCOMMSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x2172CDF0)
+#define AKCOMMONCOMMSETTINGS_VALIDATE_OFFSET UNITYSDK_OFFSET(0x2172CDB0)
 
-inline static constexpr unsigned int AkCommonCommSettings_TypeDefinitionIndex = 45917;
+inline static constexpr unsigned int AkCommonCommSettings_TypeDefinitionIndex = 46745;
 
 	class AkCommonCommSettings : public ::System::Object
 	{
@@ -25,7 +25,7 @@ inline static constexpr unsigned int AkCommonCommSettings_TypeDefinitionIndex = 
 		::AkCommunicationSettings_AkCommSystem m_commSystem; // 0x28
 		static ::System::UInt16* StaticGet_DefaultDiscoveryBroadcastPort()
 		{
-			return (::System::UInt16*)UnitySDK::FromName("", "AkCommonCommSettings")->GetStaticField(0x15BC0);
+			return (::System::UInt16*)UnitySDK::FromName("", "AkCommonCommSettings")->GetStaticField(0x122C0);
 		}
 
 		::System::Void _ctor()

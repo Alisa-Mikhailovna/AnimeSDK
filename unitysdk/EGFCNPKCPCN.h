@@ -4,26 +4,27 @@
 namespace RPG::GameCore { class SwitchBattleArea; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EGFCNPKCPCN_CCTOR_OFFSET UNITYSDK_OFFSET(0x152E1AC0)
-#define EGFCNPKCPCN_CTOR_OFFSET UNITYSDK_OFFSET(0x152E1210)
-#define EGFCNPKCPCN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x152E1230)
-#define EGFCNPKCPCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x152E12D0)
-#define EGFCNPKCPCN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x152E1280)
-#define EGFCNPKCPCN_TICK_OFFSET UNITYSDK_OFFSET(0x152E1770)
+#define EGFCNPKCPCN_CCTOR_OFFSET UNITYSDK_OFFSET(0x163069E0)
+#define EGFCNPKCPCN_CTOR_OFFSET UNITYSDK_OFFSET(0x16306130)
+#define EGFCNPKCPCN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16306150)
+#define EGFCNPKCPCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163061F0)
+#define EGFCNPKCPCN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x163061A0)
+#define EGFCNPKCPCN_TICK_OFFSET UNITYSDK_OFFSET(0x16306690)
 
-inline static constexpr unsigned int EGFCNPKCPCN_TypeDefinitionIndex = 56871;
+inline static constexpr unsigned int EGFCNPKCPCN_TypeDefinitionIndex = 58000;
 
 	class EGFCNPKCPCN : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SwitchBattleArea* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::System::Single JGKBGIEHILF; // 0x28
-		::System::Boolean ONANKDBEFFM; // 0x2C
-		::System::Boolean IELGJKINIBB; // 0x2D
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SwitchBattleArea* OFKGLJOAMLD; // 0x20
+		::System::Boolean IELGJKINIBB; // 0x28
+		::System::Boolean ONANKDBEFFM; // 0x29
+		::System::Byte _padding0[0x2];
+		::System::Single JGKBGIEHILF; // 0x2C
 		static ::System::Single* StaticGet_GFCIOHGKKEE()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "EGFCNPKCPCN")->GetStaticField(0x16330);
+			return (::System::Single*)UnitySDK::FromName("", "EGFCNPKCPCN")->GetStaticField(0x159E0);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SwitchBattleArea* a2)

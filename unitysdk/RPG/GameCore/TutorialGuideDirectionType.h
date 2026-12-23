@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialGuideDirectionType_TypeDefinitionIndex = 25300;
+	inline static constexpr unsigned int TutorialGuideDirectionType_TypeDefinitionIndex = 25957;
 
 	enum class TutorialGuideDirectionType : ::System::Int32
 	{

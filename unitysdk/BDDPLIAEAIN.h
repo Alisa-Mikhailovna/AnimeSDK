@@ -7,17 +7,17 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 
-#define BDDPLIAEAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEA5CB0)
-#define BDDPLIAEAIN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DEA5CC0)
-#define BDDPLIAEAIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEA5C70)
+#define BDDPLIAEAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED11120)
+#define BDDPLIAEAIN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED11130)
+#define BDDPLIAEAIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED110E0)
 
-inline static constexpr unsigned int BDDPLIAEAIN_TypeDefinitionIndex = 23101;
+inline static constexpr unsigned int BDDPLIAEAIN_TypeDefinitionIndex = 23749;
 
 	class BDDPLIAEAIN : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* KHBBNDBJAFK; // 0x18
-		::RPG::GameCore::DynamicString* FHLJGDGMMHK; // 0x20
+		::RPG::GameCore::DynamicString* FHLJGDGMMHK; // 0x18
+		::RPG::GameCore::DynamicFloat* KHBBNDBJAFK; // 0x20
 		::System::Boolean EPDBNDGLPGH; // 0x28
 		::System::Byte _padding0[0x3];
 		::RPG::GameCore::PropertyModifyFunction FKCKKFALPBK; // 0x2C

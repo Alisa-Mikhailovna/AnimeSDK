@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Spine/Pow.h"
 
-#define SPINE_POWOUT_APPLY_OFFSET UNITYSDK_OFFSET(0x1FF5C2F0)
-#define SPINE_POWOUT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF54490)
+#define SPINE_POWOUT_APPLY_OFFSET UNITYSDK_OFFSET(0x20E56BE0)
+#define SPINE_POWOUT_CTOR_OFFSET UNITYSDK_OFFSET(0x20E4EDE0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int PowOut_TypeDefinitionIndex = 40608;
+	inline static constexpr unsigned int PowOut_TypeDefinitionIndex = 41267;
 
 	class PowOut : public ::Spine::Pow
 	{

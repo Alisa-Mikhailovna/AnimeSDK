@@ -4,11 +4,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerHitVibration; }
 
-#define MKHAIAKFJFM_CTOR_OFFSET UNITYSDK_OFFSET(0xC252780)
-#define MKHAIAKFJFM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC2527B0)
-#define MKHAIAKFJFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2527F0)
+#define MKHAIAKFJFM_CTOR_OFFSET UNITYSDK_OFFSET(0xC9E3230)
+#define MKHAIAKFJFM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC9E3260)
+#define MKHAIAKFJFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9E32A0)
 
-inline static constexpr unsigned int MKHAIAKFJFM_TypeDefinitionIndex = 57687;
+inline static constexpr unsigned int MKHAIAKFJFM_TypeDefinitionIndex = 58818;
 
 	class MKHAIAKFJFM
 	{

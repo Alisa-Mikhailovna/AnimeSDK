@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define HPKFLCMEFOI_CTOR_OFFSET UNITYSDK_OFFSET(0x16D74FE0)
+#define HPKFLCMEFOI_CTOR_OFFSET UNITYSDK_OFFSET(0x178B7270)
 
-inline static constexpr unsigned int HPKFLCMEFOI_TypeDefinitionIndex = 56972;
+inline static constexpr unsigned int HPKFLCMEFOI_TypeDefinitionIndex = 58101;
 
 	class HPKFLCMEFOI : public ::System::Object
 	{

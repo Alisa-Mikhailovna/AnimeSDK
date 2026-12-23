@@ -3,10 +3,10 @@
 #include "unitysdk/MLKDDLHNNHH.h"
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define LIMGMCFNLMI_CTOR_OFFSET UNITYSDK_OFFSET(0xBF76010)
-#define LIMGMCFNLMI_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xBF75F80)
+#define LIMGMCFNLMI_CTOR_OFFSET UNITYSDK_OFFSET(0xC6D55F0)
+#define LIMGMCFNLMI_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC6D5560)
 
-inline static constexpr unsigned int LIMGMCFNLMI_TypeDefinitionIndex = 78611;
+inline static constexpr unsigned int LIMGMCFNLMI_TypeDefinitionIndex = 79856;
 
 	class LIMGMCFNLMI : public ::MLKDDLHNNHH
 	{

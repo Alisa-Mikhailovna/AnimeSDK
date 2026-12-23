@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PinballPuzzleEnableControlMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKGAHCBMEGE_CTOR_OFFSET UNITYSDK_OFFSET(0xBD04C40)
-#define KKGAHCBMEGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD04C70)
+#define KKGAHCBMEGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC4053A0)
+#define KKGAHCBMEGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4053D0)
 
-inline static constexpr unsigned int KKGAHCBMEGE_TypeDefinitionIndex = 59511;
+inline static constexpr unsigned int KKGAHCBMEGE_TypeDefinitionIndex = 60645;
 
 	class KKGAHCBMEGE
 	{

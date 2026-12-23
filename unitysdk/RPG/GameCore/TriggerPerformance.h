@@ -8,13 +8,13 @@ namespace RPG::GameCore { class LevelGraphValueSource; }
 namespace RPG::GameCore { class TriggerPerformance; }
 namespace RPG::GameCore { class TriggerPerformanceMask; }
 
-#define RPG_GAMECORE_TRIGGERPERFORMANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE6B600)
-#define RPG_GAMECORE_TRIGGERPERFORMANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE6B610)
-#define RPG_GAMECORE_TRIGGERPERFORMANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE6B5D0)
+#define RPG_GAMECORE_TRIGGERPERFORMANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD153C0)
+#define RPG_GAMECORE_TRIGGERPERFORMANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD153D0)
+#define RPG_GAMECORE_TRIGGERPERFORMANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD15390)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerPerformance_TypeDefinitionIndex = 20634;
+	inline static constexpr unsigned int TriggerPerformance_TypeDefinitionIndex = 21281;
 
 	class TriggerPerformance : public ::RPG::GameCore::TaskConfig
 	{

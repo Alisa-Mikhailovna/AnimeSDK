@@ -4,20 +4,20 @@
 namespace Proto { class BuyGoodsScRsp; }
 namespace System { class Object; }
 
-#define PROTO_BUYGOODSSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F29AB00)
-#define PROTO_BUYGOODSSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F29AB40)
-#define PROTO_BUYGOODSSCRSP___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F29AB50)
+#define PROTO_BUYGOODSSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20181D30)
+#define PROTO_BUYGOODSSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20181D70)
+#define PROTO_BUYGOODSSCRSP___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20181D80)
 
 namespace Proto
 {
-	inline static constexpr unsigned int BuyGoodsScRsp___c_TypeDefinitionIndex = 35097;
+	inline static constexpr unsigned int BuyGoodsScRsp___c_TypeDefinitionIndex = 35855;
 
 	class BuyGoodsScRsp___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4B720);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2B7A0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhonemeMarker_TypeDefinitionIndex = 48038;
+	inline static constexpr unsigned int PhonemeMarker_TypeDefinitionIndex = 48884;
 
 	struct alignas(8) PhonemeMarker
 	{

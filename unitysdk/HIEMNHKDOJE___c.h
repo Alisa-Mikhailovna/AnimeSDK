@@ -4,18 +4,18 @@
 class HIEMNHKDOJE;
 namespace System { class Object; }
 
-#define HIEMNHKDOJE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F88EB50)
-#define HIEMNHKDOJE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F88EB90)
-#define HIEMNHKDOJE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F88EBA0)
+#define HIEMNHKDOJE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20762620)
+#define HIEMNHKDOJE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20762660)
+#define HIEMNHKDOJE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20762670)
 
-inline static constexpr unsigned int HIEMNHKDOJE___c_TypeDefinitionIndex = 32294;
+inline static constexpr unsigned int HIEMNHKDOJE___c_TypeDefinitionIndex = 33052;
 
 	class HIEMNHKDOJE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x310F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1CC90);
 		}
 
 		static ::System::Void _cctor()

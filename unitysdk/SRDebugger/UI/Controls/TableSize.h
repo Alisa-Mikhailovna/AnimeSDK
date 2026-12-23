@@ -4,12 +4,12 @@
 namespace SRDebugger::UI::Controls { class TableSize; }
 namespace System { class String; }
 
-#define SRDEBUGGER_UI_CONTROLS_TABLESIZE_CTOR_OFFSET UNITYSDK_OFFSET(0x2000EED0)
-#define SRDEBUGGER_UI_CONTROLS_TABLESIZE_SYSTEM_ICOMPARABLE_SRDEBUGGER_UI_CONTROLS_TABLESIZE__COMPARETO_OFFSET UNITYSDK_OFFSET(0x2000EEA0)
+#define SRDEBUGGER_UI_CONTROLS_TABLESIZE_CTOR_OFFSET UNITYSDK_OFFSET(0x20F0A410)
+#define SRDEBUGGER_UI_CONTROLS_TABLESIZE_SYSTEM_ICOMPARABLE_SRDEBUGGER_UI_CONTROLS_TABLESIZE__COMPARETO_OFFSET UNITYSDK_OFFSET(0x20F0A3E0)
 
 namespace SRDebugger::UI::Controls
 {
-	inline static constexpr unsigned int TableSize_TypeDefinitionIndex = 38962;
+	inline static constexpr unsigned int TableSize_TypeDefinitionIndex = 39621;
 
 	class TableSize : public ::System::Object
 	{

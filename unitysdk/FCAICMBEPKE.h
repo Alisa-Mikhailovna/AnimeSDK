@@ -3,10 +3,10 @@
 class LJCIMDNCABJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCAICMBEPKE_CTOR_OFFSET UNITYSDK_OFFSET(0x165C6620)
-#define FCAICMBEPKE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165C6650)
+#define FCAICMBEPKE_CTOR_OFFSET UNITYSDK_OFFSET(0x170E4090)
+#define FCAICMBEPKE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170E40C0)
 
-inline static constexpr unsigned int FCAICMBEPKE_TypeDefinitionIndex = 53974;
+inline static constexpr unsigned int FCAICMBEPKE_TypeDefinitionIndex = 55103;
 
 	class FCAICMBEPKE
 	{

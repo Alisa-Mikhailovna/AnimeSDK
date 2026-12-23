@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_CRPCAMERAFOLLOWANDLOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0xF397BE0)
+#define RPGTOOLS_TIMELINE_CRPCAMERAFOLLOWANDLOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0xFD6BCF0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CRPCameraFollowAndLookAt_TypeDefinitionIndex = 48915;
+	inline static constexpr unsigned int CRPCameraFollowAndLookAt_TypeDefinitionIndex = 49764;
 
 	class CRPCameraFollowAndLookAt : public ::System::Object
 	{

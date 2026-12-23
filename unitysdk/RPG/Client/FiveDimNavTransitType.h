@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FiveDimNavTransitType_TypeDefinitionIndex = 65664;
+	inline static constexpr unsigned int FiveDimNavTransitType_TypeDefinitionIndex = 66852;
 
 	enum class FiveDimNavTransitType : ::System::Int32
 	{

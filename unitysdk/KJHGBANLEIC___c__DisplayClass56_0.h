@@ -4,10 +4,10 @@
 class EGEJIOKOFOF;
 namespace System { class String; }
 
-#define KJHGBANLEIC___C__DISPLAYCLASS56_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBCE9D40)
-#define KJHGBANLEIC___C__DISPLAYCLASS56_0__ADDTEM_B__0_OFFSET UNITYSDK_OFFSET(0xBCED430)
+#define KJHGBANLEIC___C__DISPLAYCLASS56_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E4230)
+#define KJHGBANLEIC___C__DISPLAYCLASS56_0__ADDTEM_B__0_OFFSET UNITYSDK_OFFSET(0xC3E7900)
 
-inline static constexpr unsigned int KJHGBANLEIC___c__DisplayClass56_0_TypeDefinitionIndex = 60876;
+inline static constexpr unsigned int KJHGBANLEIC___c__DisplayClass56_0_TypeDefinitionIndex = 62013;
 
 	class KJHGBANLEIC___c__DisplayClass56_0 : public ::System::Object
 	{

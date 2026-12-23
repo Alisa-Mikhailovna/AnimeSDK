@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BLKAMFKNIBG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EBA8CE0)
-#define BLKAMFKNIBG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBA92B0)
-#define BLKAMFKNIBG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EBA8E50)
-#define BLKAMFKNIBG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EBA8750)
-#define BLKAMFKNIBG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EBA89E0)
-#define BLKAMFKNIBG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EBA8EF0)
-#define BLKAMFKNIBG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EBA8F40)
-#define BLKAMFKNIBG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EBA8D20)
-#define BLKAMFKNIBG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EBA8980)
-#define BLKAMFKNIBG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EBA8B50)
-#define BLKAMFKNIBG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EBA8DB0)
-#define BLKAMFKNIBG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EBA86D0)
+#define BLKAMFKNIBG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1FA08F60)
+#define BLKAMFKNIBG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA09530)
+#define BLKAMFKNIBG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1FA090D0)
+#define BLKAMFKNIBG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1FA089D0)
+#define BLKAMFKNIBG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1FA08C60)
+#define BLKAMFKNIBG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1FA09170)
+#define BLKAMFKNIBG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1FA091C0)
+#define BLKAMFKNIBG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1FA08FA0)
+#define BLKAMFKNIBG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1FA08C00)
+#define BLKAMFKNIBG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1FA08DD0)
+#define BLKAMFKNIBG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1FA09030)
+#define BLKAMFKNIBG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1FA08950)
 
-inline static constexpr unsigned int BLKAMFKNIBG_TypeDefinitionIndex = 13844;
+inline static constexpr unsigned int BLKAMFKNIBG_TypeDefinitionIndex = 14210;
 
 	class BLKAMFKNIBG : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0x49B60);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTraitEquipEffectConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTraitEquipEffectConfigRow*>**)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0x49B68);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTraitEquipEffectConfigRow*>**)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0x431A0);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0x49B70);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0x431A8);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0x431B0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0xF0F0);
+			return (::System::Boolean*)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0xF790);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0xF0F1);
+			return (::System::Byte*)UnitySDK::FromName("", "BLKAMFKNIBG")->GetStaticField(0xF791);
 		}
 
 		static ::System::Void _cctor()

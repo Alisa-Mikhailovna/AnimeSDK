@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NAOBOKELEAN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E3FE070)
-#define NAOBOKELEAN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3FE5F0)
-#define NAOBOKELEAN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E3FE1E0)
-#define NAOBOKELEAN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E3FDB60)
-#define NAOBOKELEAN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E3FDDF0)
-#define NAOBOKELEAN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E3FE280)
-#define NAOBOKELEAN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E3FE2D0)
-#define NAOBOKELEAN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E3FE0B0)
-#define NAOBOKELEAN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E3FDD90)
-#define NAOBOKELEAN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E3FDF20)
-#define NAOBOKELEAN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E3FE140)
-#define NAOBOKELEAN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E3FDAE0)
+#define NAOBOKELEAN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F292F30)
+#define NAOBOKELEAN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2934B0)
+#define NAOBOKELEAN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F2930A0)
+#define NAOBOKELEAN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F292A20)
+#define NAOBOKELEAN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F292CB0)
+#define NAOBOKELEAN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F293140)
+#define NAOBOKELEAN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F293190)
+#define NAOBOKELEAN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F292F70)
+#define NAOBOKELEAN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F292C50)
+#define NAOBOKELEAN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F292DE0)
+#define NAOBOKELEAN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F293000)
+#define NAOBOKELEAN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F2929A0)
 
-inline static constexpr unsigned int NAOBOKELEAN_TypeDefinitionIndex = 11141;
+inline static constexpr unsigned int NAOBOKELEAN_TypeDefinitionIndex = 11473;
 
 	class NAOBOKELEAN : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraDuelEffectRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraDuelEffectRow*>**)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0x45E80);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0x45E88);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraDuelEffectRow*>**)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0x487F0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0x45E90);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0x487F8);
+		}
+
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0x48800);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0xEB00);
+			return (::System::Byte*)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0x10950);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0xEB01);
+			return (::System::Boolean*)UnitySDK::FromName("", "NAOBOKELEAN")->GetStaticField(0x10951);
 		}
 
 		static ::System::Void _cctor()

@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SpaceZooQuestRow; }
 
-#define RPG_GAMECORE_SPACEZOOQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED09E60)
-#define RPG_GAMECORE_SPACEZOOQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED097B0)
+#define RPG_GAMECORE_SPACEZOOQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC518B0)
+#define RPG_GAMECORE_SPACEZOOQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC51200)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpaceZooQuestRow_TypeDefinitionIndex = 12448;
+	inline static constexpr unsigned int SpaceZooQuestRow_TypeDefinitionIndex = 12813;
 
 	class SpaceZooQuestRow : public ::System::Object
 	{

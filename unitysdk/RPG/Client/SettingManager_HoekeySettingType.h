@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SettingManager_HoekeySettingType_TypeDefinitionIndex = 70255;
+	inline static constexpr unsigned int SettingManager_HoekeySettingType_TypeDefinitionIndex = 71457;
 
 	enum class SettingManager_HoekeySettingType : ::System::Int32
 	{

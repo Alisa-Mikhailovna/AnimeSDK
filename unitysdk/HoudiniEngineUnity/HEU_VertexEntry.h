@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HOUDINIENGINEUNITY_HEU_VERTEXENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB23410)
+#define HOUDINIENGINEUNITY_HEU_VERTEXENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1D93ED30)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_VertexEntry_TypeDefinitionIndex = 41615;
+	inline static constexpr unsigned int HEU_VertexEntry_TypeDefinitionIndex = 42273;
 
 	class HEU_VertexEntry : public ::System::Object
 	{

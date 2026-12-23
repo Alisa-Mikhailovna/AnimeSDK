@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/ActivityBeModelChargeHint.h"
 
-inline static constexpr unsigned int AMEKLEEOBBI_TypeDefinitionIndex = 57233;
+inline static constexpr unsigned int AMEKLEEOBBI_TypeDefinitionIndex = 58364;
 
 	struct alignas(8) AMEKLEEOBBI
 	{

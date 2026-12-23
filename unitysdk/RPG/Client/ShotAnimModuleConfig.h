@@ -4,12 +4,12 @@
 #include "unitysdk/RPG/Client/CameraModuleType.h"
 namespace RPG::Client { class ShotAnimMovementData; }
 
-#define RPG_CLIENT_SHOTANIMMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEB288A0)
-#define RPG_CLIENT_SHOTANIMMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xEB28850)
+#define RPG_CLIENT_SHOTANIMMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF4E29D0)
+#define RPG_CLIENT_SHOTANIMMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xF4E2980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ShotAnimModuleConfig_TypeDefinitionIndex = 71644;
+	inline static constexpr unsigned int ShotAnimModuleConfig_TypeDefinitionIndex = 72855;
 
 	class ShotAnimModuleConfig : public ::RPG::Client::CameraModuleConfigBase
 	{

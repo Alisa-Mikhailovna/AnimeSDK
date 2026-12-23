@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ModifyEntityBoostPoint; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFYENTITYBOOSTPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB0FB0)
-#define RPG_GAMECORE_MODIFYENTITYBOOSTPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB0FC0)
-#define RPG_GAMECORE_MODIFYENTITYBOOSTPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB0F80)
+#define RPG_GAMECORE_MODIFYENTITYBOOSTPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95B560)
+#define RPG_GAMECORE_MODIFYENTITYBOOSTPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95B570)
+#define RPG_GAMECORE_MODIFYENTITYBOOSTPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95B530)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifyEntityBoostPoint_TypeDefinitionIndex = 23020;
+	inline static constexpr unsigned int ModifyEntityBoostPoint_TypeDefinitionIndex = 23668;
 
 	class ModifyEntityBoostPoint : public ::RPG::GameCore::TaskConfig
 	{

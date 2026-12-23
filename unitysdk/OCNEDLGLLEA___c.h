@@ -4,18 +4,18 @@
 class OCNEDLGLLEA;
 namespace System { class Object; }
 
-#define OCNEDLGLLEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0B8950)
-#define OCNEDLGLLEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0B8990)
-#define OCNEDLGLLEA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F0B89A0)
+#define OCNEDLGLLEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF7E650)
+#define OCNEDLGLLEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF7E690)
+#define OCNEDLGLLEA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FF7E6A0)
 
-inline static constexpr unsigned int OCNEDLGLLEA___c_TypeDefinitionIndex = 30575;
+inline static constexpr unsigned int OCNEDLGLLEA___c_TypeDefinitionIndex = 31333;
 
 	class OCNEDLGLLEA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD890);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63780);
 		}
 
 		static ::System::Void _cctor()

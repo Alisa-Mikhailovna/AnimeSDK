@@ -4,20 +4,20 @@
 namespace Proto { class TakeRollShopRewardScRsp; }
 namespace System { class Object; }
 
-#define PROTO_TAKEROLLSHOPREWARDSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2E9170)
-#define PROTO_TAKEROLLSHOPREWARDSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2E91B0)
-#define PROTO_TAKEROLLSHOPREWARDSCRSP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F2E91C0)
+#define PROTO_TAKEROLLSHOPREWARDSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201B1C00)
+#define PROTO_TAKEROLLSHOPREWARDSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201B1C40)
+#define PROTO_TAKEROLLSHOPREWARDSCRSP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x201B1C50)
 
 namespace Proto
 {
-	inline static constexpr unsigned int TakeRollShopRewardScRsp___c_TypeDefinitionIndex = 34795;
+	inline static constexpr unsigned int TakeRollShopRewardScRsp___c_TypeDefinitionIndex = 35553;
 
 	class TakeRollShopRewardScRsp___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x52FF0);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x30C90);
 		}
 
 		static ::System::Void _cctor()

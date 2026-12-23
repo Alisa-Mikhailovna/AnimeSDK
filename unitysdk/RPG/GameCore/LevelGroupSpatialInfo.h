@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelGroupSpatialInfo; }
 
-#define RPG_GAMECORE_LEVELGROUPSPATIALINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F4C20)
-#define RPG_GAMECORE_LEVELGROUPSPATIALINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9F4BE0)
+#define RPG_GAMECORE_LEVELGROUPSPATIALINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89ED10)
+#define RPG_GAMECORE_LEVELGROUPSPATIALINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F89ECD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupSpatialInfo_TypeDefinitionIndex = 17374;
+	inline static constexpr unsigned int LevelGroupSpatialInfo_TypeDefinitionIndex = 17991;
 
 	class LevelGroupSpatialInfo : public ::RPG::GameCore::JsonConfig
 	{

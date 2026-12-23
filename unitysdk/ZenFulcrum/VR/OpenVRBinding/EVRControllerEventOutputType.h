@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRControllerEventOutputType_TypeDefinitionIndex = 40160;
+	inline static constexpr unsigned int EVRControllerEventOutputType_TypeDefinitionIndex = 40819;
 
 	enum class EVRControllerEventOutputType : ::System::Int32
 	{

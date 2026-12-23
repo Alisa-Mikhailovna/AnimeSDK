@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsRootHitCallback; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BEHPMOMPAOM_CTOR_OFFSET UNITYSDK_OFFSET(0xB7DAA10)
-#define BEHPMOMPAOM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB7DAA40)
+#define BEHPMOMPAOM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF9B20)
+#define BEHPMOMPAOM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEF9B50)
 
-inline static constexpr unsigned int BEHPMOMPAOM_TypeDefinitionIndex = 55847;
+inline static constexpr unsigned int BEHPMOMPAOM_TypeDefinitionIndex = 56976;
 
 	class BEHPMOMPAOM
 	{

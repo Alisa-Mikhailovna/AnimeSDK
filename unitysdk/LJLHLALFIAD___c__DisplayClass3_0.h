@@ -4,10 +4,10 @@
 namespace RPG::Client::FateRin::View::Card { class FateRinCardPosControlView; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define LJLHLALFIAD___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBFBBFF0)
-#define LJLHLALFIAD___C__DISPLAYCLASS3_0__CREATECLEARSKIPLAYOUTCOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xBFBD840)
+#define LJLHLALFIAD___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC71EE80)
+#define LJLHLALFIAD___C__DISPLAYCLASS3_0__CREATECLEARSKIPLAYOUTCOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xC7206D0)
 
-inline static constexpr unsigned int LJLHLALFIAD___c__DisplayClass3_0_TypeDefinitionIndex = 83623;
+inline static constexpr unsigned int LJLHLALFIAD___c__DisplayClass3_0_TypeDefinitionIndex = 85550;
 
 	class LJLHLALFIAD___c__DisplayClass3_0 : public ::System::Object
 	{

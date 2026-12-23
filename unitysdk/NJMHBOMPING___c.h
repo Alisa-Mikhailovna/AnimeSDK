@@ -4,18 +4,18 @@
 class NJMHBOMPING;
 namespace System { class Object; }
 
-#define NJMHBOMPING___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F03C710)
-#define NJMHBOMPING___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F03C750)
-#define NJMHBOMPING___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F03C760)
+#define NJMHBOMPING___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEFEFE0)
+#define NJMHBOMPING___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEFF020)
+#define NJMHBOMPING___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FEFF030)
 
-inline static constexpr unsigned int NJMHBOMPING___c_TypeDefinitionIndex = 30684;
+inline static constexpr unsigned int NJMHBOMPING___c_TypeDefinitionIndex = 31442;
 
 	class NJMHBOMPING___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D620);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x567E0);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OPDCFALBEEP_TypeDefinitionIndex = 44638;
+inline static constexpr unsigned int OPDCFALBEEP_TypeDefinitionIndex = 45335;
 
 	struct alignas(4) OPDCFALBEEP
 	{

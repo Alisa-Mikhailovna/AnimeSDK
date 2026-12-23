@@ -3,12 +3,12 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/XLua/HotfixFlag.h"
 
-#define XLUA_HOTFIXATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D665050)
-#define XLUA_HOTFIXATTRIBUTE_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x1D665040)
+#define XLUA_HOTFIXATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A8160)
+#define XLUA_HOTFIXATTRIBUTE_GET_FLAG_OFFSET UNITYSDK_OFFSET(0x1E4A8150)
 
 namespace XLua
 {
-	inline static constexpr unsigned int HotfixAttribute_TypeDefinitionIndex = 5618;
+	inline static constexpr unsigned int HotfixAttribute_TypeDefinitionIndex = 5630;
 
 	class HotfixAttribute : public ::System::Attribute
 	{

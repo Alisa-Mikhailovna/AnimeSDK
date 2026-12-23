@@ -6,10 +6,10 @@ class IOGNBKGNPFD;
 namespace Entitas { class IEntity; }
 namespace RPG::GameCore { class BaseLittleGameAbilityValueGetterConfig; }
 
-#define IPGFPDMNJIC_CTOR_OFFSET UNITYSDK_OFFSET(0xB854BA0)
-#define IPGFPDMNJIC_GETVALUE_OFFSET UNITYSDK_OFFSET(0xB8547D0)
+#define IPGFPDMNJIC_CTOR_OFFSET UNITYSDK_OFFSET(0xBF284B0)
+#define IPGFPDMNJIC_GETVALUE_OFFSET UNITYSDK_OFFSET(0xBF280E0)
 
-inline static constexpr unsigned int IPGFPDMNJIC_TypeDefinitionIndex = 79733;
+inline static constexpr unsigned int IPGFPDMNJIC_TypeDefinitionIndex = 81314;
 
 	class IPGFPDMNJIC : public ::System::Object
 	{

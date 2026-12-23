@@ -7,12 +7,12 @@ namespace RPG::GameCore { class BaseLittleGameAbilityTargetSelectorConfig; }
 namespace RPG::GameCore { class BaseLittleGameAbilityValueGetterConfig; }
 namespace RPG::GameCore { class PixAirCastCondition; }
 
-#define RPG_GAMECORE_PIXAIRCASTCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB32750)
-#define RPG_GAMECORE_PIXAIRCASTCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB325D0)
+#define RPG_GAMECORE_PIXAIRCASTCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DCD30)
+#define RPG_GAMECORE_PIXAIRCASTCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9DCBB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirCastCondition_TypeDefinitionIndex = 16407;
+	inline static constexpr unsigned int PixAirCastCondition_TypeDefinitionIndex = 16838;
 
 	class PixAirCastCondition : public ::RPG::GameCore::JsonConfig
 	{

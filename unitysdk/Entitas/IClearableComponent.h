@@ -3,7 +3,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int IClearableComponent_TypeDefinitionIndex = 10044;
+	inline static constexpr unsigned int IClearableComponent_TypeDefinitionIndex = 10173;
 
 	class IClearableComponent
 	{

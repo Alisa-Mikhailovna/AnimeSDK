@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/SyncCheckItemBase.h"
 
-#define MAMMNPKANJC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B64A0)
-#define MAMMNPKANJC__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0xC0B63C0)
+#define MAMMNPKANJC_CTOR_OFFSET UNITYSDK_OFFSET(0xC871CB0)
+#define MAMMNPKANJC__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0xC871BD0)
 
-inline static constexpr unsigned int MAMMNPKANJC_TypeDefinitionIndex = 61167;
+inline static constexpr unsigned int MAMMNPKANJC_TypeDefinitionIndex = 62304;
 
 	class MAMMNPKANJC : public ::RPG::Client::SyncCheckItemBase
 	{

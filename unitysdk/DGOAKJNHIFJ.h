@@ -8,10 +8,10 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DGOAKJNHIFJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xF42B550)
-#define DGOAKJNHIFJ_MHAHLFKCLKI_OFFSET UNITYSDK_OFFSET(0x1064F0)
+#define DGOAKJNHIFJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x103741B0)
+#define DGOAKJNHIFJ_MHAHLFKCLKI_OFFSET UNITYSDK_OFFSET(0x395F80)
 
-inline static constexpr unsigned int DGOAKJNHIFJ_TypeDefinitionIndex = 71354;
+inline static constexpr unsigned int DGOAKJNHIFJ_TypeDefinitionIndex = 72560;
 
 	struct alignas(8) DGOAKJNHIFJ
 	{
@@ -26,19 +26,19 @@ inline static constexpr unsigned int DGOAKJNHIFJ_TypeDefinitionIndex = 71354;
 		::RPG::MVector3 BBFOLEOPPPL; // 0x40
 		::RPG::MVector3 NMELCPIOKNO; // 0x4C
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Single>* GBPHKOAFCNE; // 0x58
-		static ::Il2CppArray<::MEEPKFKOAHA>** StaticGet_HKHKOPBHOBF()
-		{
-			return (::Il2CppArray<::MEEPKFKOAHA>**)UnitySDK::FromName("", "DGOAKJNHIFJ")->GetStaticField(0x5D3A0);
-		}
-
 		static ::Il2CppArray<::MEEPKFKOAHA>** StaticGet_JJGGODNBFKK()
 		{
-			return (::Il2CppArray<::MEEPKFKOAHA>**)UnitySDK::FromName("", "DGOAKJNHIFJ")->GetStaticField(0x5D3A8);
+			return (::Il2CppArray<::MEEPKFKOAHA>**)UnitySDK::FromName("", "DGOAKJNHIFJ")->GetStaticField(0x32A70);
 		}
 
 		static ::Il2CppArray<::MEEPKFKOAHA>** StaticGet_KDHKBFENLDH()
 		{
-			return (::Il2CppArray<::MEEPKFKOAHA>**)UnitySDK::FromName("", "DGOAKJNHIFJ")->GetStaticField(0x5D3B0);
+			return (::Il2CppArray<::MEEPKFKOAHA>**)UnitySDK::FromName("", "DGOAKJNHIFJ")->GetStaticField(0x32A78);
+		}
+
+		static ::Il2CppArray<::MEEPKFKOAHA>** StaticGet_HKHKOPBHOBF()
+		{
+			return (::Il2CppArray<::MEEPKFKOAHA>**)UnitySDK::FromName("", "DGOAKJNHIFJ")->GetStaticField(0x32A80);
 		}
 
 		static ::System::Void _cctor()

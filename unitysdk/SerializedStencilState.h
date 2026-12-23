@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Rendering/StencilOp.h"
 #include "unitysdk/UnityEngine/Rendering/StencilState.h"
 
-#define SERIALIZEDSTENCILSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x106FF0)
-#define SERIALIZEDSTENCILSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x107090)
+#define SERIALIZEDSTENCILSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x10CF00)
+#define SERIALIZEDSTENCILSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x10CFA0)
 
-inline static constexpr unsigned int SerializedStencilState_TypeDefinitionIndex = 48447;
+inline static constexpr unsigned int SerializedStencilState_TypeDefinitionIndex = 49293;
 
 	struct alignas(4) SerializedStencilState
 	{

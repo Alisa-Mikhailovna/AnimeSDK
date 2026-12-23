@@ -8,23 +8,24 @@ namespace RPG::GameCore { class ItemConfig; }
 namespace RPG::GameCore { class PlanetFesQuestRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB43BD0)
-#define RPG_GAMECORE_PLANETFESQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB43890)
+#define RPG_GAMECORE_PLANETFESQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9EE160)
+#define RPG_GAMECORE_PLANETFESQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9EDE20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesQuestRow_TypeDefinitionIndex = 12278;
+	inline static constexpr unsigned int PlanetFesQuestRow_TypeDefinitionIndex = 12641;
 
 	class PlanetFesQuestRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
 		::Il2CppArray<::RPG::GameCore::ItemConfig*>* RewardItemList; // 0x18
-		::RPG::Client::TextID Name; // 0x20
-		::System::UInt32 ID; // 0x30
-		::System::UInt32 FinishwayID; // 0x34
-		::RPG::Client::TextID Description; // 0x38
-		::RPG::GameCore::PlanetFesQuestType QuestType; // 0x48
+		::RPG::GameCore::PlanetFesQuestType QuestType; // 0x20
+		::System::UInt32 FinishwayID; // 0x24
+		::System::UInt32 ID; // 0x28
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Name; // 0x30
+		::RPG::Client::TextID Description; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLANETFESQUESTROW_CTOR_OFFSET))(this);

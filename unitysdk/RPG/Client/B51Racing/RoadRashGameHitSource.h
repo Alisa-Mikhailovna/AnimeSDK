@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int RoadRashGameHitSource_TypeDefinitionIndex = 84459;
+	inline static constexpr unsigned int RoadRashGameHitSource_TypeDefinitionIndex = 87131;
 
 	enum class RoadRashGameHitSource : ::System::Int32
 	{

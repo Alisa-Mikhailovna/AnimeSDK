@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EOPODGPDKMO_TypeDefinitionIndex = 25759;
+inline static constexpr unsigned int EOPODGPDKMO_TypeDefinitionIndex = 26417;
 
 	enum class EOPODGPDKMO : ::System::Int32
 	{

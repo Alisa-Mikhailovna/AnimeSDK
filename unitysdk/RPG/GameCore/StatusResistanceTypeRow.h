@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StatusResistanceTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STATUSRESISTANCETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED357D0)
-#define RPG_GAMECORE_STATUSRESISTANCETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED35250)
+#define RPG_GAMECORE_STATUSRESISTANCETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC7E300)
+#define RPG_GAMECORE_STATUSRESISTANCETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC7DD80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StatusResistanceTypeRow_TypeDefinitionIndex = 14348;
+	inline static constexpr unsigned int StatusResistanceTypeRow_TypeDefinitionIndex = 14714;
 
 	class StatusResistanceTypeRow : public ::System::Object
 	{

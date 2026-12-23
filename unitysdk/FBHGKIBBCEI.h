@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int FBHGKIBBCEI_TypeDefinitionIndex = 76058;
+inline static constexpr unsigned int FBHGKIBBCEI_TypeDefinitionIndex = 77290;
 
 	struct alignas(8) FBHGKIBBCEI
 	{

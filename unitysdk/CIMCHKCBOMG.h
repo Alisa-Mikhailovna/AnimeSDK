@@ -6,10 +6,10 @@ namespace RPG::Client { class GridFightConsumableInfo_GridFightConsumableItemUse
 namespace RPG::Client { class GridFightConsumableItemData; }
 namespace System { class String; }
 
-#define CIMCHKCBOMG_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0xD8FDE70)
-#define CIMCHKCBOMG_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FE250)
+#define CIMCHKCBOMG_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0xE5601E0)
+#define CIMCHKCBOMG_CTOR_OFFSET UNITYSDK_OFFSET(0xE5605C0)
 
-inline static constexpr unsigned int CIMCHKCBOMG_TypeDefinitionIndex = 66473;
+inline static constexpr unsigned int CIMCHKCBOMG_TypeDefinitionIndex = 67665;
 
 	class CIMCHKCBOMG : public ::System::Object
 	{

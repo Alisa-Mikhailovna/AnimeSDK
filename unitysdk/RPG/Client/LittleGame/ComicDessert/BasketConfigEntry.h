@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_BASKETCONFIGENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xDE79AA0)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_BASKETCONFIGENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xE8334A0)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int BasketConfigEntry_TypeDefinitionIndex = 80097;
+	inline static constexpr unsigned int BasketConfigEntry_TypeDefinitionIndex = 81678;
 
 	class BasketConfigEntry : public ::System::Object
 	{

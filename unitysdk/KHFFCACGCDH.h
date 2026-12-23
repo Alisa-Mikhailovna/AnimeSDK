@@ -3,10 +3,10 @@
 class HFHGEOOKHEP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KHFFCACGCDH_CTOR_OFFSET UNITYSDK_OFFSET(0xBC9A0F0)
-#define KHFFCACGCDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC9A120)
+#define KHFFCACGCDH_CTOR_OFFSET UNITYSDK_OFFSET(0xC38C0F0)
+#define KHFFCACGCDH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC38C120)
 
-inline static constexpr unsigned int KHFFCACGCDH_TypeDefinitionIndex = 59931;
+inline static constexpr unsigned int KHFFCACGCDH_TypeDefinitionIndex = 61067;
 
 	class KHFFCACGCDH
 	{

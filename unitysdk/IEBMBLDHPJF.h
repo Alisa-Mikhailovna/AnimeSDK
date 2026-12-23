@@ -11,12 +11,12 @@ namespace RPG::Client::Challenge::Tierce { class ChallengeTierceRecordOfBoss; }
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceRecordOfMemory; }
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceRecordOfStory; }
 
-#define IEBMBLDHPJF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16E52D60)
-#define IEBMBLDHPJF_DJNKECFKIJC_OFFSET UNITYSDK_OFFSET(0x16E52ED0)
-#define IEBMBLDHPJF_HCPELCFLADG_OFFSET UNITYSDK_OFFSET(0x16E53000)
-#define IEBMBLDHPJF_PBMLOCMBHPI_OFFSET UNITYSDK_OFFSET(0x16E52F70)
+#define IEBMBLDHPJF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x179DA610)
+#define IEBMBLDHPJF_DJNKECFKIJC_OFFSET UNITYSDK_OFFSET(0x179DA780)
+#define IEBMBLDHPJF_HCPELCFLADG_OFFSET UNITYSDK_OFFSET(0x179DA8B0)
+#define IEBMBLDHPJF_PBMLOCMBHPI_OFFSET UNITYSDK_OFFSET(0x179DA820)
 
-inline static constexpr unsigned int IEBMBLDHPJF_TypeDefinitionIndex = 84244;
+inline static constexpr unsigned int IEBMBLDHPJF_TypeDefinitionIndex = 86917;
 
 	class IEBMBLDHPJF : public ::System::Object
 	{

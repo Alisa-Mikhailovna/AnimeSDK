@@ -4,11 +4,11 @@
 namespace RPG::Client::LittleGame { class PlacementConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LITTLEGAME_BACKGROUNDLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCDC0)
+#define RPG_CLIENT_LITTLEGAME_BACKGROUNDLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA17100)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int BackgroundLayerConfig_TypeDefinitionIndex = 43293;
+	inline static constexpr unsigned int BackgroundLayerConfig_TypeDefinitionIndex = 43941;
 
 	class BackgroundLayerConfig : public ::System::Object
 	{

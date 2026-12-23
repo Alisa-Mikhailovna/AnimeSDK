@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SmartObjectPlayMode_TypeDefinitionIndex = 17537;
+	inline static constexpr unsigned int SmartObjectPlayMode_TypeDefinitionIndex = 18156;
 
 	enum class SmartObjectPlayMode : ::System::Int32
 	{

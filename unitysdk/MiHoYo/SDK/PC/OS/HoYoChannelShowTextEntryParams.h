@@ -4,21 +4,21 @@
 #include "unitysdk/MiHoYo/SDK/PC/OS/HoYoChannelShowTextEntryInputScope.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWTEXTENTRYPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B7D70)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWTEXTENTRYPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7D60)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWTEXTENTRYPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEDFC00)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWTEXTENTRYPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFC2E0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelShowTextEntryParams_TypeDefinitionIndex = 8620;
+	inline static constexpr unsigned int HoYoChannelShowTextEntryParams_TypeDefinitionIndex = 8693;
 
 	class HoYoChannelShowTextEntryParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{
 	public:
-		::System::String* title; // 0x18
-		::System::String* description; // 0x20
-		::System::String* defaultValue; // 0x28
-		::MiHoYo::SDK::PC::OS::HoYoChannelShowTextEntryInputScope scope; // 0x30
-		::System::Int32 maxLength; // 0x34
+		::System::String* title; // 0x20
+		::System::String* description; // 0x28
+		::System::String* defaultValue; // 0x30
+		::MiHoYo::SDK::PC::OS::HoYoChannelShowTextEntryInputScope scope; // 0x38
+		::System::Int32 maxLength; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELSHOWTEXTENTRYPARAMS_CTOR_OFFSET))(this);

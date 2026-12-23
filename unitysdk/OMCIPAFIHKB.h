@@ -4,10 +4,10 @@
 class MBLJIEELMKN;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define OMCIPAFIHKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC81F380)
-#define OMCIPAFIHKB_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC81F240)
+#define OMCIPAFIHKB_CTOR_OFFSET UNITYSDK_OFFSET(0xD021690)
+#define OMCIPAFIHKB_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xD021550)
 
-inline static constexpr unsigned int OMCIPAFIHKB_TypeDefinitionIndex = 78614;
+inline static constexpr unsigned int OMCIPAFIHKB_TypeDefinitionIndex = 79859;
 
 	class OMCIPAFIHKB : public ::MLKDDLHNNHH
 	{

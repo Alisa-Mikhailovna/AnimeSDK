@@ -3,7 +3,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int ICleanupSystem_TypeDefinitionIndex = 10053;
+	inline static constexpr unsigned int ICleanupSystem_TypeDefinitionIndex = 10182;
 
 	class ICleanupSystem
 	{

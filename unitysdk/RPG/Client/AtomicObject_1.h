@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AtomicObject_1_TypeDefinitionIndex = 60892;
+	inline static constexpr unsigned int AtomicObject_1_TypeDefinitionIndex = 62029;
 
 	template <typename T>
 	class AtomicObject_1 : public ::System::Object

@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class ABTestConfig; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_ABTESTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDA9D80)
+#define MIHOYO_SDK_ABTESTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBC5D90)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ABTestModel_TypeDefinitionIndex = 7871;
+	inline static constexpr unsigned int ABTestModel_TypeDefinitionIndex = 7915;
 
 	class ABTestModel : public ::System::Object
 	{

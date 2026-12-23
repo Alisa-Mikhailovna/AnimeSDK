@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightModifierShopUpRoleStarWithLimitRule; }
 
-#define RPG_GAMECORE_GRIDFIGHTMODIFIERSHOPUPROLESTARWITHLIMITRULE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E944220)
-#define RPG_GAMECORE_GRIDFIGHTMODIFIERSHOPUPROLESTARWITHLIMITRULE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9441E0)
+#define RPG_GAMECORE_GRIDFIGHTMODIFIERSHOPUPROLESTARWITHLIMITRULE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D4490)
+#define RPG_GAMECORE_GRIDFIGHTMODIFIERSHOPUPROLESTARWITHLIMITRULE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7D4450)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightModifierShopUpRoleStarWithLimitRule_TypeDefinitionIndex = 19565;
+	inline static constexpr unsigned int GridFightModifierShopUpRoleStarWithLimitRule_TypeDefinitionIndex = 20192;
 
 	class GridFightModifierShopUpRoleStarWithLimitRule : public ::RPG::GameCore::JsonConfig
 	{

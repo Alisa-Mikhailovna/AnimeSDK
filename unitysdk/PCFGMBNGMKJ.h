@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveAirline; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PCFGMBNGMKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC903500)
-#define PCFGMBNGMKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC903530)
+#define PCFGMBNGMKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD1128A0)
+#define PCFGMBNGMKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD1128D0)
 
-inline static constexpr unsigned int PCFGMBNGMKJ_TypeDefinitionIndex = 59640;
+inline static constexpr unsigned int PCFGMBNGMKJ_TypeDefinitionIndex = 60774;
 
 	class PCFGMBNGMKJ
 	{

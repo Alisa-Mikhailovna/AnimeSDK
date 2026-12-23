@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByBreakBaseDamage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NFMOPPKFHKA_CTOR_OFFSET UNITYSDK_OFFSET(0xC475550)
-#define NFMOPPKFHKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC475630)
+#define NFMOPPKFHKA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1BE70)
+#define NFMOPPKFHKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC1BF50)
 
-inline static constexpr unsigned int NFMOPPKFHKA_TypeDefinitionIndex = 56602;
+inline static constexpr unsigned int NFMOPPKFHKA_TypeDefinitionIndex = 57731;
 
 	class NFMOPPKFHKA
 	{

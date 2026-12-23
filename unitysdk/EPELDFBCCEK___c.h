@@ -4,18 +4,18 @@
 class EPELDFBCCEK;
 namespace System { class Object; }
 
-#define EPELDFBCCEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5EED10)
-#define EPELDFBCCEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5EED50)
-#define EPELDFBCCEK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5EED60)
+#define EPELDFBCCEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204BE990)
+#define EPELDFBCCEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204BE9D0)
+#define EPELDFBCCEK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x204BE9E0)
 
-inline static constexpr unsigned int EPELDFBCCEK___c_TypeDefinitionIndex = 30412;
+inline static constexpr unsigned int EPELDFBCCEK___c_TypeDefinitionIndex = 31170;
 
 	class EPELDFBCCEK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53160);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41BA0);
 		}
 
 		static ::System::Void _cctor()

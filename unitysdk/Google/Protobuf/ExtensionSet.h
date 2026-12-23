@@ -4,7 +4,7 @@
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int ExtensionSet_TypeDefinitionIndex = 5379;
+	inline static constexpr unsigned int ExtensionSet_TypeDefinitionIndex = 5391;
 
 	class ExtensionSet : public ::System::Object
 	{

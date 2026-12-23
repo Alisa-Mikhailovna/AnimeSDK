@@ -5,23 +5,23 @@ namespace RPG::Client { class EvolveBuildCard; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define KBNMOCNNMKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBBADD50)
-#define KBNMOCNNMKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBBADD80)
-#define KBNMOCNNMKO___C__CREATECARDS_B__1_0_OFFSET UNITYSDK_OFFSET(0xBBADD90)
+#define KBNMOCNNMKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC291FE0)
+#define KBNMOCNNMKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC292010)
+#define KBNMOCNNMKO___C__CREATECARDS_B__1_0_OFFSET UNITYSDK_OFFSET(0xC292020)
 
-inline static constexpr unsigned int KBNMOCNNMKO___c_TypeDefinitionIndex = 65236;
+inline static constexpr unsigned int KBNMOCNNMKO___c_TypeDefinitionIndex = 66420;
 
 	class KBNMOCNNMKO___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::EvolveBuildCard*>** StaticGet___9__1_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::EvolveBuildCard*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29290);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29298);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x20260);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::EvolveBuildCard*>** StaticGet___9__1_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::EvolveBuildCard*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x20268);
 		}
 
 		static ::System::Void _cctor()

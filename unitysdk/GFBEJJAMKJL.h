@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsBattleEventEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GFBEJJAMKJL_CTOR_OFFSET UNITYSDK_OFFSET(0x16922170)
-#define GFBEJJAMKJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x169221A0)
+#define GFBEJJAMKJL_CTOR_OFFSET UNITYSDK_OFFSET(0x17472290)
+#define GFBEJJAMKJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x174722C0)
 
-inline static constexpr unsigned int GFBEJJAMKJL_TypeDefinitionIndex = 55801;
+inline static constexpr unsigned int GFBEJJAMKJL_TypeDefinitionIndex = 56930;
 
 	class GFBEJJAMKJL
 	{

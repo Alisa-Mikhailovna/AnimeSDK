@@ -4,13 +4,13 @@
 namespace RPG::Client { class ItemData; }
 namespace RPG::GameCore { class GachaTokenShopConfig; }
 
-#define RPG_CLIENT_GACHATOKENDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDA1A1C0)
-#define RPG_CLIENT_GACHATOKENDATA_GET_ITEMDATA_OFFSET UNITYSDK_OFFSET(0xDA28070)
-#define RPG_CLIENT_GACHATOKENDATA_SET_ITEMDATA_OFFSET UNITYSDK_OFFSET(0xDA28080)
+#define RPG_CLIENT_GACHATOKENDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE3A5160)
+#define RPG_CLIENT_GACHATOKENDATA_GET_ITEMDATA_OFFSET UNITYSDK_OFFSET(0xE3B30A0)
+#define RPG_CLIENT_GACHATOKENDATA_SET_ITEMDATA_OFFSET UNITYSDK_OFFSET(0xE3B30B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GachaTokenData_TypeDefinitionIndex = 65769;
+	inline static constexpr unsigned int GachaTokenData_TypeDefinitionIndex = 66957;
 
 	class GachaTokenData : public ::System::Object
 	{

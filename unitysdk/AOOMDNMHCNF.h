@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OpenRaid; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AOOMDNMHCNF_CTOR_OFFSET UNITYSDK_OFFSET(0x169EE720)
-#define AOOMDNMHCNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169EE7D0)
+#define AOOMDNMHCNF_CTOR_OFFSET UNITYSDK_OFFSET(0x173AF7C0)
+#define AOOMDNMHCNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173AF870)
 
-inline static constexpr unsigned int AOOMDNMHCNF_TypeDefinitionIndex = 59498;
+inline static constexpr unsigned int AOOMDNMHCNF_TypeDefinitionIndex = 60632;
 
 	class AOOMDNMHCNF
 	{

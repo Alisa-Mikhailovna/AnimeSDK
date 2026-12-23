@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapSummonedMinions; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EAHJCPBLDKE_CTOR_OFFSET UNITYSDK_OFFSET(0x13469470)
-#define EAHJCPBLDKE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x13469490)
+#define EAHJCPBLDKE_CTOR_OFFSET UNITYSDK_OFFSET(0x14B05C00)
+#define EAHJCPBLDKE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x14B05C20)
 
-inline static constexpr unsigned int EAHJCPBLDKE_TypeDefinitionIndex = 60525;
+inline static constexpr unsigned int EAHJCPBLDKE_TypeDefinitionIndex = 61661;
 
 	class EAHJCPBLDKE
 	{

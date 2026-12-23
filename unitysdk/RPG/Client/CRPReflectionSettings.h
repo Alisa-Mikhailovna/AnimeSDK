@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_CRPREFLECTIONSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xD232E80)
+#define RPG_CLIENT_CRPREFLECTIONSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xDB68710)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CRPReflectionSettings_TypeDefinitionIndex = 69877;
+	inline static constexpr unsigned int CRPReflectionSettings_TypeDefinitionIndex = 71078;
 
 	class CRPReflectionSettings : public ::System::Object
 	{

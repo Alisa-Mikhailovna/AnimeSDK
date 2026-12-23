@@ -3,7 +3,7 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define SYSTEM_REFLECTION_ASSEMBLYKEYFILEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D41D840)
+#define SYSTEM_REFLECTION_ASSEMBLYKEYFILEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E25CF30)
 
 namespace System::Reflection
 {

@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightRole; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTRECOMMEND_CTOR_OFFSET UNITYSDK_OFFSET(0xDC8D9C0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTRECOMMEND_GET_DISPLAYROLE_OFFSET UNITYSDK_OFFSET(0xDC8D970)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTRECOMMEND_CTOR_OFFSET UNITYSDK_OFFSET(0xE62EA10)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTRECOMMEND_GET_DISPLAYROLE_OFFSET UNITYSDK_OFFSET(0xE62E9C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightRecommend_TypeDefinitionIndex = 66225;
+	inline static constexpr unsigned int GridFightSpotLightRecommend_TypeDefinitionIndex = 67413;
 
 	class GridFightSpotLightRecommend : public ::System::Object
 	{

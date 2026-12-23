@@ -4,18 +4,18 @@
 class GHMLCIMANAM;
 namespace System { class Object; }
 
-#define GHMLCIMANAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F77F7E0)
-#define GHMLCIMANAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F77F820)
-#define GHMLCIMANAM___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F77F830)
+#define GHMLCIMANAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20650510)
+#define GHMLCIMANAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20650550)
+#define GHMLCIMANAM___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20650560)
 
-inline static constexpr unsigned int GHMLCIMANAM___c_TypeDefinitionIndex = 29992;
+inline static constexpr unsigned int GHMLCIMANAM___c_TypeDefinitionIndex = 30752;
 
 	class GHMLCIMANAM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10470);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B5E0);
 		}
 
 		static ::System::Void _cctor()

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JAFEKIICGHB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD51040)
+#define JAFEKIICGHB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCA050)
 
-inline static constexpr unsigned int JAFEKIICGHB_TypeDefinitionIndex = 43341;
+inline static constexpr unsigned int JAFEKIICGHB_TypeDefinitionIndex = 43989;
 
 	class JAFEKIICGHB : public ::System::Object
 	{

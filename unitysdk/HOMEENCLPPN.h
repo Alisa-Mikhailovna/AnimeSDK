@@ -5,10 +5,10 @@ namespace RPG::GameCore { class AdvByCompareDynamicValue; }
 namespace RPG::GameCore { class ByCompareDynamicValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOMEENCLPPN_CTOR_OFFSET UNITYSDK_OFFSET(0x16D5F350)
-#define HOMEENCLPPN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D5F4C0)
+#define HOMEENCLPPN_CTOR_OFFSET UNITYSDK_OFFSET(0x178A1590)
+#define HOMEENCLPPN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x178A1700)
 
-inline static constexpr unsigned int HOMEENCLPPN_TypeDefinitionIndex = 55615;
+inline static constexpr unsigned int HOMEENCLPPN_TypeDefinitionIndex = 56744;
 
 	class HOMEENCLPPN
 	{

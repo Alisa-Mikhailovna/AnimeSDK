@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ChimeraBattleOverrideAttachPoint; }
 namespace RPG::GameCore { class ChimeraBattleTargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERABATTLEOVERRIDEATTACHPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A8120)
-#define RPG_GAMECORE_CHIMERABATTLEOVERRIDEATTACHPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7A8130)
-#define RPG_GAMECORE_CHIMERABATTLEOVERRIDEATTACHPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7AA160)
+#define RPG_GAMECORE_CHIMERABATTLEOVERRIDEATTACHPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F656D20)
+#define RPG_GAMECORE_CHIMERABATTLEOVERRIDEATTACHPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F656D30)
+#define RPG_GAMECORE_CHIMERABATTLEOVERRIDEATTACHPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F658020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraBattleOverrideAttachPoint_TypeDefinitionIndex = 16038;
+	inline static constexpr unsigned int ChimeraBattleOverrideAttachPoint_TypeDefinitionIndex = 16408;
 
 	class ChimeraBattleOverrideAttachPoint : public ::RPG::GameCore::ChimeraAbilityProgressBase
 	{

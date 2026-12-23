@@ -7,10 +7,10 @@ class PGENPMICILM;
 class POKKCEHMFMJ;
 namespace RPG::AvatarSystem { class AvatarPath; }
 
-#define LCLPKHCHBDO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBEAB560)
-#define LCLPKHCHBDO_CTOR_OFFSET UNITYSDK_OFFSET(0xBEAB4D0)
+#define LCLPKHCHBDO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC5F4A70)
+#define LCLPKHCHBDO_CTOR_OFFSET UNITYSDK_OFFSET(0xC5F49E0)
 
-inline static constexpr unsigned int LCLPKHCHBDO_TypeDefinitionIndex = 64037;
+inline static constexpr unsigned int LCLPKHCHBDO_TypeDefinitionIndex = 65214;
 
 	class LCLPKHCHBDO : public ::System::Object
 	{

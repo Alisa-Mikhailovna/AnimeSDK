@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightFormationRole; }
 
-#define BLOHPFEHNPK___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC412C50)
-#define BLOHPFEHNPK___C__DISPLAYCLASS22_0__GETROLEBYID_B__0_OFFSET UNITYSDK_OFFSET(0xC413F10)
+#define BLOHPFEHNPK___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCAEF370)
+#define BLOHPFEHNPK___C__DISPLAYCLASS22_0__GETROLEBYID_B__0_OFFSET UNITYSDK_OFFSET(0xCAF0670)
 
-inline static constexpr unsigned int BLOHPFEHNPK___c__DisplayClass22_0_TypeDefinitionIndex = 66223;
+inline static constexpr unsigned int BLOHPFEHNPK___c__DisplayClass22_0_TypeDefinitionIndex = 67411;
 
 	class BLOHPFEHNPK___c__DisplayClass22_0 : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/ActionItemType.h"
 #include "unitysdk/System/Object.h"
 
-#define OELBINFHAGL_LCJMKJPECAP_OFFSET UNITYSDK_OFFSET(0xC6E8F70)
+#define OELBINFHAGL_LCJMKJPECAP_OFFSET UNITYSDK_OFFSET(0xCF08BD0)
 
-inline static constexpr unsigned int OELBINFHAGL_TypeDefinitionIndex = 73202;
+inline static constexpr unsigned int OELBINFHAGL_TypeDefinitionIndex = 74413;
 
 	class OELBINFHAGL : public ::System::Object
 	{

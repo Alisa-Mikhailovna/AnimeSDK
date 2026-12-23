@@ -4,18 +4,18 @@
 class JPGKBLDLADF;
 namespace System { class Object; }
 
-#define JPGKBLDLADF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAE8A40)
-#define JPGKBLDLADF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAE8A80)
-#define JPGKBLDLADF___C___CCTOR_B__36_0_OFFSET UNITYSDK_OFFSET(0x1FAE8A90)
+#define JPGKBLDLADF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209C3970)
+#define JPGKBLDLADF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209C39B0)
+#define JPGKBLDLADF___C___CCTOR_B__36_0_OFFSET UNITYSDK_OFFSET(0x209C39C0)
 
-inline static constexpr unsigned int JPGKBLDLADF___c_TypeDefinitionIndex = 30098;
+inline static constexpr unsigned int JPGKBLDLADF___c_TypeDefinitionIndex = 30858;
 
 	class JPGKBLDLADF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49670);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59850);
 		}
 
 		static ::System::Void _cctor()

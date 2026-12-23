@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/CustomRP/Quality.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_CRPNPCSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xD232E70)
+#define RPG_CLIENT_CRPNPCSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xDB686F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CRPNPCSettings_TypeDefinitionIndex = 69881;
+	inline static constexpr unsigned int CRPNPCSettings_TypeDefinitionIndex = 71083;
 
 	class CRPNPCSettings : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_CRPSFXSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xD232E90)
+#define RPG_CLIENT_CRPSFXSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xDB68720)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CRPSFXSettings_TypeDefinitionIndex = 69878;
+	inline static constexpr unsigned int CRPSFXSettings_TypeDefinitionIndex = 71080;
 
 	class CRPSFXSettings : public ::System::Object
 	{

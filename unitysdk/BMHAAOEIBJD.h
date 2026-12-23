@@ -4,10 +4,10 @@
 class FJNBODHINDM;
 namespace System { class Object; }
 
-#define BMHAAOEIBJD_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xC43CC10)
-#define BMHAAOEIBJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC43CD60)
+#define BMHAAOEIBJD_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xCE15F60)
+#define BMHAAOEIBJD_CTOR_OFFSET UNITYSDK_OFFSET(0xCE160B0)
 
-inline static constexpr unsigned int BMHAAOEIBJD_TypeDefinitionIndex = 55349;
+inline static constexpr unsigned int BMHAAOEIBJD_TypeDefinitionIndex = 56478;
 
 	class BMHAAOEIBJD : public ::System::Object
 	{

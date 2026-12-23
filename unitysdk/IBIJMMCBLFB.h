@@ -5,11 +5,11 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define IBIJMMCBLFB_CTOR_OFFSET UNITYSDK_OFFSET(0x16DE5330)
-#define IBIJMMCBLFB_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0x16DE52A0)
-#define IBIJMMCBLFB_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0x16DE5220)
+#define IBIJMMCBLFB_CTOR_OFFSET UNITYSDK_OFFSET(0x179291C0)
+#define IBIJMMCBLFB_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0x17929130)
+#define IBIJMMCBLFB_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0x179290B0)
 
-inline static constexpr unsigned int IBIJMMCBLFB_TypeDefinitionIndex = 71788;
+inline static constexpr unsigned int IBIJMMCBLFB_TypeDefinitionIndex = 72999;
 
 	class IBIJMMCBLFB : public ::System::Object
 	{

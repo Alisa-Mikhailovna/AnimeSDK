@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class GIPELBHHIHI;
-class GIPELBHHIHI_AEHOOFFKNCB;
+class GIPELBHHIHI_NLKOGBAMMLM;
 namespace RPG::GameCore { class GameEntity; }
 
-#define GIPELBHHIHI___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1698A1C0)
-#define GIPELBHHIHI___C__DISPLAYCLASS11_0__TRYCREATEPOSESWITCHER_B__0_OFFSET UNITYSDK_OFFSET(0x1698BC20)
+#define GIPELBHHIHI___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x174E3D30)
+#define GIPELBHHIHI___C__DISPLAYCLASS11_0__TRYCREATEPOSESWITCHER_B__0_OFFSET UNITYSDK_OFFSET(0x174E5780)
 
-inline static constexpr unsigned int GIPELBHHIHI___c__DisplayClass11_0_TypeDefinitionIndex = 62007;
+inline static constexpr unsigned int GIPELBHHIHI___c__DisplayClass11_0_TypeDefinitionIndex = 63168;
 
 	class GIPELBHHIHI___c__DisplayClass11_0 : public ::System::Object
 	{
 	public:
-		::GIPELBHHIHI_AEHOOFFKNCB* volumeV2; // 0x10
+		::GIPELBHHIHI_NLKOGBAMMLM* volumeV2; // 0x10
 		::GIPELBHHIHI* __4__this; // 0x18
-		::System::UInt32 groupID; // 0x20
-		::System::UInt32 instanceID; // 0x24
+		::System::UInt32 instanceID; // 0x20
+		::System::UInt32 groupID; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GIPELBHHIHI___C__DISPLAYCLASS11_0_CTOR_OFFSET))(this);

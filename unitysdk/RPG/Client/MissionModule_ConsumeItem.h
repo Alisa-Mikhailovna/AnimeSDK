@@ -4,7 +4,7 @@ namespace RPG::GameCore { class MissionItemConfig; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionModule_ConsumeItem_TypeDefinitionIndex = 68071;
+	inline static constexpr unsigned int MissionModule_ConsumeItem_TypeDefinitionIndex = 69263;
 
 	struct alignas(8) MissionModule_ConsumeItem
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightAhaGrowthUpEffect; }
 
-#define RPG_CLIENT_GRIDFIGHTAHAGROWTHUPEFFECT___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDA5ADB0)
-#define RPG_CLIENT_GRIDFIGHTAHAGROWTHUPEFFECT___C__DISPLAYCLASS6_0___OPENSPRANKNUMEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDA5AEC0)
+#define RPG_CLIENT_GRIDFIGHTAHAGROWTHUPEFFECT___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE3E5D00)
+#define RPG_CLIENT_GRIDFIGHTAHAGROWTHUPEFFECT___C__DISPLAYCLASS6_0___OPENSPRANKNUMEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE3E5E10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightAhaGrowthUpEffect___c__DisplayClass6_0_TypeDefinitionIndex = 65959;
+	inline static constexpr unsigned int GridFightAhaGrowthUpEffect___c__DisplayClass6_0_TypeDefinitionIndex = 67147;
 
 	class GridFightAhaGrowthUpEffect___c__DisplayClass6_0 : public ::System::Object
 	{

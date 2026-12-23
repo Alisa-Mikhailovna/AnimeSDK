@@ -5,10 +5,10 @@
 class DLNGPHPNPAN;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DFCJNJPEMEC_CTOR_OFFSET UNITYSDK_OFFSET(0xF184D50)
-#define DFCJNJPEMEC_IHCMPLNLICP_OFFSET UNITYSDK_OFFSET(0xF184D60)
+#define DFCJNJPEMEC_CTOR_OFFSET UNITYSDK_OFFSET(0xFE106C0)
+#define DFCJNJPEMEC_IHCMPLNLICP_OFFSET UNITYSDK_OFFSET(0xFE106D0)
 
-inline static constexpr unsigned int DFCJNJPEMEC_TypeDefinitionIndex = 76934;
+inline static constexpr unsigned int DFCJNJPEMEC_TypeDefinitionIndex = 78178;
 
 	class DFCJNJPEMEC : public ::ONNMFEFHFMD
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class CIGJBHFHHAD;
 
-#define CIGJBHFHHAD___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8DF460)
-#define CIGJBHFHHAD___C__DISPLAYCLASS2_0___ONGROUPLOADED_B__0_OFFSET UNITYSDK_OFFSET(0xD8DF9D0)
+#define CIGJBHFHHAD___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE2D1980)
+#define CIGJBHFHHAD___C__DISPLAYCLASS2_0___ONGROUPLOADED_B__0_OFFSET UNITYSDK_OFFSET(0xE2D1EE0)
 
-inline static constexpr unsigned int CIGJBHFHHAD___c__DisplayClass2_0_TypeDefinitionIndex = 58537;
+inline static constexpr unsigned int CIGJBHFHHAD___c__DisplayClass2_0_TypeDefinitionIndex = 59668;
 
 	class CIGJBHFHHAD___c__DisplayClass2_0 : public ::System::Object
 	{

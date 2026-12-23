@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GKEPCDFBABH_CTOR_OFFSET UNITYSDK_OFFSET(0x169D31E0)
+#define GKEPCDFBABH_CTOR_OFFSET UNITYSDK_OFFSET(0x175333F0)
 
-inline static constexpr unsigned int GKEPCDFBABH_TypeDefinitionIndex = 83279;
+inline static constexpr unsigned int GKEPCDFBABH_TypeDefinitionIndex = 85193;
 
 	class GKEPCDFBABH : public ::System::Object
 	{

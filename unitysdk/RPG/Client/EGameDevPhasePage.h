@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EGameDevPhasePage_TypeDefinitionIndex = 62505;
+	inline static constexpr unsigned int EGameDevPhasePage_TypeDefinitionIndex = 63666;
 
 	enum class EGameDevPhasePage : ::System::Int32
 	{

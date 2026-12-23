@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/GameCore/RtPropertyModifyData.h"
 
-#define IMJEMBJBNBL_KBNJDPKPIKB_OFFSET UNITYSDK_OFFSET(0xB80C060)
+#define IMJEMBJBNBL_KBNJDPKPIKB_OFFSET UNITYSDK_OFFSET(0xBE908E0)
 
-inline static constexpr unsigned int IMJEMBJBNBL_TypeDefinitionIndex = 54897;
+inline static constexpr unsigned int IMJEMBJBNBL_TypeDefinitionIndex = 56026;
 
 	class IMJEMBJBNBL : public ::System::Object
 	{

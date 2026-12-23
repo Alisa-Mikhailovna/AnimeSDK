@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapRotationEntityEffect; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAPROTATIONENTITYEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA49D30)
-#define RPG_GAMECORE_MAPROTATIONENTITYEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA49C00)
+#define RPG_GAMECORE_MAPROTATIONENTITYEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F41D0)
+#define RPG_GAMECORE_MAPROTATIONENTITYEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F40A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationEntityEffect_TypeDefinitionIndex = 17195;
+	inline static constexpr unsigned int MapRotationEntityEffect_TypeDefinitionIndex = 17810;
 
 	class MapRotationEntityEffect : public ::RPG::GameCore::JsonConfig
 	{

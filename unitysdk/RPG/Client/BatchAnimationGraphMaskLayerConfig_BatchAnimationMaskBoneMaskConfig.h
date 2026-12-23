@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::Rendering { class BatchAnimationBoneMask; }
 
-#define RPG_CLIENT_BATCHANIMATIONGRAPHMASKLAYERCONFIG_BATCHANIMATIONMASKBONEMASKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD156570)
+#define RPG_CLIENT_BATCHANIMATIONGRAPHMASKLAYERCONFIG_BATCHANIMATIONMASKBONEMASKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD9F6E00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BatchAnimationGraphMaskLayerConfig_BatchAnimationMaskBoneMaskConfig_TypeDefinitionIndex = 61297;
+	inline static constexpr unsigned int BatchAnimationGraphMaskLayerConfig_BatchAnimationMaskBoneMaskConfig_TypeDefinitionIndex = 62434;
 
 	class BatchAnimationGraphMaskLayerConfig_BatchAnimationMaskBoneMaskConfig : public ::System::Object
 	{

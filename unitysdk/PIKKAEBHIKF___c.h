@@ -4,18 +4,18 @@
 class PIKKAEBHIKF;
 namespace System { class Object; }
 
-#define PIKKAEBHIKF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F21D830)
-#define PIKKAEBHIKF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F21D870)
-#define PIKKAEBHIKF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F21D880)
+#define PIKKAEBHIKF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200E66A0)
+#define PIKKAEBHIKF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200E66E0)
+#define PIKKAEBHIKF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200E66F0)
 
-inline static constexpr unsigned int PIKKAEBHIKF___c_TypeDefinitionIndex = 29954;
+inline static constexpr unsigned int PIKKAEBHIKF___c_TypeDefinitionIndex = 30714;
 
 	class PIKKAEBHIKF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x38C10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E370);
 		}
 
 		static ::System::Void _cctor()

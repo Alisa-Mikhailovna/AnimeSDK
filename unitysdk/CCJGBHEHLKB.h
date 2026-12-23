@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ActivityPlayerReturnRecommendData; }
 
-#define CCJGBHEHLKB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD0A8050)
-#define CCJGBHEHLKB_CTOR_OFFSET UNITYSDK_OFFSET(0xD0A82E0)
+#define CCJGBHEHLKB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD7EE6C0)
+#define CCJGBHEHLKB_CTOR_OFFSET UNITYSDK_OFFSET(0xD7EE950)
 
-inline static constexpr unsigned int CCJGBHEHLKB_TypeDefinitionIndex = 63288;
+inline static constexpr unsigned int CCJGBHEHLKB_TypeDefinitionIndex = 64466;
 
 	class CCJGBHEHLKB : public ::System::Object
 	{

@@ -1,0 +1,44 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+class HIKAAGHELPH;
+class ONGCKCLHJHL;
+namespace RPG::Client { class LocalizedText; }
+namespace UnityEngine::UI { class Image; }
+
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOBATTLEPREPAREENEMYINFOCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD5A4F30)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOBATTLEPREPAREENEMYINFOCONTROL__BINDENEMYIDENTITY_OFFSET UNITYSDK_OFFSET(0xD5A4830)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOBATTLEPREPAREENEMYINFOCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xD5A4550)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOBATTLEPREPAREENEMYINFOCONTROL__BINDPANELVISIBILITY_OFFSET UNITYSDK_OFFSET(0xD5A45B0)
+
+namespace RPG::Client::ActivityBangboo::View
+{
+	inline static constexpr unsigned int BangbooBattlePrepareEnemyInfoControl_TypeDefinitionIndex = 88218;
+
+	class BangbooBattlePrepareEnemyInfoControl
+	{
+	public:
+		::RPG::Client::LocalizedText* _nameText; // 0x60
+		::RPG::Client::LocalizedText* _descriptionText; // 0x68
+		::UnityEngine::UI::Image* _enemyIcon; // 0x70
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOBATTLEPREPAREENEMYINFOCONTROL_CTOR_OFFSET))(this);
+		}
+
+		::System::Void _Binding(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOBATTLEPREPAREENEMYINFOCONTROL__BINDING_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindPanelVisibility(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOBATTLEPREPAREENEMYINFOCONTROL__BINDPANELVISIBILITY_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindEnemyIdentity(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOBATTLEPREPAREENEMYINFOCONTROL__BINDENEMYIDENTITY_OFFSET))(this, a1);
+		}
+
+	};
+}

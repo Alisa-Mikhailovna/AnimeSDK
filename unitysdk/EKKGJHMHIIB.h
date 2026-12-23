@@ -4,10 +4,10 @@
 namespace RPG::Client { class CameraNamedDynamicOffset; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define EKKGJHMHIIB_CTOR_OFFSET UNITYSDK_OFFSET(0x164553C0)
-#define EKKGJHMHIIB_GLLOCAIDDLJ_OFFSET UNITYSDK_OFFSET(0x16455290)
+#define EKKGJHMHIIB_CTOR_OFFSET UNITYSDK_OFFSET(0x16F18410)
+#define EKKGJHMHIIB_GLLOCAIDDLJ_OFFSET UNITYSDK_OFFSET(0x16F182E0)
 
-inline static constexpr unsigned int EKKGJHMHIIB_TypeDefinitionIndex = 71527;
+inline static constexpr unsigned int EKKGJHMHIIB_TypeDefinitionIndex = 72733;
 
 	class EKKGJHMHIIB : public ::System::Object
 	{

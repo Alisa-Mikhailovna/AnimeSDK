@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerGroupEventOnDialogEnd; }
 
-#define DDLEIIEKIEE_CTOR_OFFSET UNITYSDK_OFFSET(0xEE2C340)
-#define DDLEIIEKIEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE2C370)
+#define DDLEIIEKIEE_CTOR_OFFSET UNITYSDK_OFFSET(0xFB723D0)
+#define DDLEIIEKIEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB72400)
 
-inline static constexpr unsigned int DDLEIIEKIEE_TypeDefinitionIndex = 54611;
+inline static constexpr unsigned int DDLEIIEKIEE_TypeDefinitionIndex = 55740;
 
 	class DDLEIIEKIEE
 	{

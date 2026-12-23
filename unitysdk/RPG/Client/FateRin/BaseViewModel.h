@@ -5,21 +5,21 @@ namespace RPG::Client::FateRin { class ViewModelEventHandler; }
 namespace RPG::Client::FateRin::Logging { class ILogger; }
 namespace RPG::Client::FateRin::Logging { class ILoggerFactory; }
 
-#define RPG_CLIENT_FATERIN_BASEVIEWMODEL_ADD_ONREFRESH_OFFSET UNITYSDK_OFFSET(0xD8777A0)
-#define RPG_CLIENT_FATERIN_BASEVIEWMODEL_CTOR_1_OFFSET UNITYSDK_OFFSET(0xD877720)
-#define RPG_CLIENT_FATERIN_BASEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD875DB0)
-#define RPG_CLIENT_FATERIN_BASEVIEWMODEL_REMOVE_ONREFRESH_OFFSET UNITYSDK_OFFSET(0xD877800)
-#define RPG_CLIENT_FATERIN_BASEVIEWMODEL__RAISEREFRESHEVENT_OFFSET UNITYSDK_OFFSET(0xD876780)
+#define RPG_CLIENT_FATERIN_BASEVIEWMODEL_ADD_ONREFRESH_OFFSET UNITYSDK_OFFSET(0xE20F120)
+#define RPG_CLIENT_FATERIN_BASEVIEWMODEL_CTOR_1_OFFSET UNITYSDK_OFFSET(0xE20F0A0)
+#define RPG_CLIENT_FATERIN_BASEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE20D740)
+#define RPG_CLIENT_FATERIN_BASEVIEWMODEL_REMOVE_ONREFRESH_OFFSET UNITYSDK_OFFSET(0xE20F180)
+#define RPG_CLIENT_FATERIN_BASEVIEWMODEL__RAISEREFRESHEVENT_OFFSET UNITYSDK_OFFSET(0xE20E100)
 
 namespace RPG::Client::FateRin
 {
-	inline static constexpr unsigned int BaseViewModel_TypeDefinitionIndex = 83405;
+	inline static constexpr unsigned int BaseViewModel_TypeDefinitionIndex = 85332;
 
 	class BaseViewModel : public ::System::Object
 	{
 	public:
-		::RPG::Client::FateRin::ViewModelEventHandler* OnRefresh; // 0x10
-		::RPG::Client::FateRin::Logging::ILogger* _Logger; // 0x18
+		::RPG::Client::FateRin::Logging::ILogger* _Logger; // 0x10
+		::RPG::Client::FateRin::ViewModelEventHandler* OnRefresh; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_FATERIN_BASEVIEWMODEL_CTOR_OFFSET))(this);

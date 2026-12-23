@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int EnemyType_TypeDefinitionIndex = 43285;
+	inline static constexpr unsigned int EnemyType_TypeDefinitionIndex = 43933;
 
 	enum class EnemyType : ::System::Int32
 	{

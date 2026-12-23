@@ -5,7 +5,7 @@
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int MotionBlurParameter_TypeDefinitionIndex = 49625;
+	inline static constexpr unsigned int MotionBlurParameter_TypeDefinitionIndex = 50487;
 
 	struct alignas(4) MotionBlurParameter
 	{

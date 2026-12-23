@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WriteCustomValueToStatistic; }
 
-#define MBBCOABFGON_CTOR_OFFSET UNITYSDK_OFFSET(0xC0BCDF0)
-#define MBBCOABFGON_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0BCE20)
+#define MBBCOABFGON_CTOR_OFFSET UNITYSDK_OFFSET(0xC87FB10)
+#define MBBCOABFGON_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC87FB40)
 
-inline static constexpr unsigned int MBBCOABFGON_TypeDefinitionIndex = 57019;
+inline static constexpr unsigned int MBBCOABFGON_TypeDefinitionIndex = 58148;
 
 	class MBBCOABFGON
 	{

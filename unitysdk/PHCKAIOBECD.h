@@ -4,9 +4,9 @@
 class IIIDOKNGBNL;
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define PHCKAIOBECD_MHKLAHPGHAE_OFFSET UNITYSDK_OFFSET(0xCB23060)
+#define PHCKAIOBECD_MHKLAHPGHAE_OFFSET UNITYSDK_OFFSET(0xD37A4E0)
 
-inline static constexpr unsigned int PHCKAIOBECD_TypeDefinitionIndex = 55604;
+inline static constexpr unsigned int PHCKAIOBECD_TypeDefinitionIndex = 56733;
 
 	class PHCKAIOBECD : public ::System::Object
 	{

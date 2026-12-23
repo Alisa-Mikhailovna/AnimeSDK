@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PetMarble
 {
-	inline static constexpr unsigned int PetMarbleTeamEditState_TypeDefinitionIndex = 76877;
+	inline static constexpr unsigned int PetMarbleTeamEditState_TypeDefinitionIndex = 78121;
 
 	enum class PetMarbleTeamEditState : ::System::Int32
 	{

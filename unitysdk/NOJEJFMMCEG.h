@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FixVec2.h"
 
-#define NOJEJFMMCEG_AKEJHIHBIDL_OFFSET UNITYSDK_OFFSET(0x27510)
+#define NOJEJFMMCEG_AKEJHIHBIDL_OFFSET UNITYSDK_OFFSET(0x2B720)
 
-inline static constexpr unsigned int NOJEJFMMCEG_TypeDefinitionIndex = 54843;
+inline static constexpr unsigned int NOJEJFMMCEG_TypeDefinitionIndex = 55972;
 
 	struct alignas(4) NOJEJFMMCEG
 	{

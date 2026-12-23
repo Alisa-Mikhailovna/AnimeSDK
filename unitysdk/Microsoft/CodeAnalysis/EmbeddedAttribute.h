@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MICROSOFT_CODEANALYSIS_EMBEDDEDATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20036130)
+#define MICROSOFT_CODEANALYSIS_EMBEDDEDATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20F31740)
 
 namespace Microsoft::CodeAnalysis
 {

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define CMEHCLFHINF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5D8F40)
+#define CMEHCLFHINF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E41BE70)
 
-inline static constexpr unsigned int CMEHCLFHINF_TypeDefinitionIndex = 42384;
+inline static constexpr unsigned int CMEHCLFHINF_TypeDefinitionIndex = 43029;
 
 	class CMEHCLFHINF : public ::System::Attribute
 	{

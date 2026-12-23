@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimVCameraBlendHint_TypeDefinitionIndex = 18776;
+	inline static constexpr unsigned int FiveDimVCameraBlendHint_TypeDefinitionIndex = 19396;
 
 	enum class FiveDimVCameraBlendHint : ::System::Int32
 	{

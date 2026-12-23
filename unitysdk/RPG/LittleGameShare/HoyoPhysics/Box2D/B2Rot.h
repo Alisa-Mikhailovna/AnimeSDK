@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2ROT_CTOR_OFFSET UNITYSDK_OFFSET(0xBA30)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2ROT_CTOR_OFFSET UNITYSDK_OFFSET(0xC030)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Rot_TypeDefinitionIndex = 37669;
+	inline static constexpr unsigned int B2Rot_TypeDefinitionIndex = 38329;
 
 	struct alignas(4) B2Rot
 	{

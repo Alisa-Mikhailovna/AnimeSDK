@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropInitFastDeliverPuzzle; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPINITFASTDELIVERPUZZLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB66F70)
-#define RPG_GAMECORE_PROPINITFASTDELIVERPUZZLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB66FB0)
-#define RPG_GAMECORE_PROPINITFASTDELIVERPUZZLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB66F10)
+#define RPG_GAMECORE_PROPINITFASTDELIVERPUZZLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3EC40)
+#define RPG_GAMECORE_PROPINITFASTDELIVERPUZZLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA3EC80)
+#define RPG_GAMECORE_PROPINITFASTDELIVERPUZZLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA3EBE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropInitFastDeliverPuzzle_TypeDefinitionIndex = 22552;
+	inline static constexpr unsigned int PropInitFastDeliverPuzzle_TypeDefinitionIndex = 23199;
 
 	class PropInitFastDeliverPuzzle : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddMazeBuff; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EHGBMLGICLA_CTOR_OFFSET UNITYSDK_OFFSET(0x163A45D0)
-#define EHGBMLGICLA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163A45E0)
+#define EHGBMLGICLA_CTOR_OFFSET UNITYSDK_OFFSET(0x16E95820)
+#define EHGBMLGICLA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E95830)
 
-inline static constexpr unsigned int EHGBMLGICLA_TypeDefinitionIndex = 59100;
+inline static constexpr unsigned int EHGBMLGICLA_TypeDefinitionIndex = 60232;
 
 	class EHGBMLGICLA
 	{

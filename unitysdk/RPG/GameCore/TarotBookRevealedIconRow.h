@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TarotBookRevealedIconRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TAROTBOOKREVEALEDICONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE26C60)
-#define RPG_GAMECORE_TAROTBOOKREVEALEDICONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE26AD0)
+#define RPG_GAMECORE_TAROTBOOKREVEALEDICONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD0BB0)
+#define RPG_GAMECORE_TAROTBOOKREVEALEDICONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCD0A20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotBookRevealedIconRow_TypeDefinitionIndex = 15388;
+	inline static constexpr unsigned int TarotBookRevealedIconRow_TypeDefinitionIndex = 15758;
 
 	class TarotBookRevealedIconRow : public ::System::Object
 	{

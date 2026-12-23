@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::Client { class MonoAutoMoveAndRotate_Vector3andSpace; }
 
-#define RPG_CLIENT_MONOAUTOMOVEANDROTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xE1C0BB0)
-#define RPG_CLIENT_MONOAUTOMOVEANDROTATE_START_OFFSET UNITYSDK_OFFSET(0xE1C08D0)
-#define RPG_CLIENT_MONOAUTOMOVEANDROTATE_UPDATE_OFFSET UNITYSDK_OFFSET(0xE1C0920)
+#define RPG_CLIENT_MONOAUTOMOVEANDROTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xEB73990)
+#define RPG_CLIENT_MONOAUTOMOVEANDROTATE_START_OFFSET UNITYSDK_OFFSET(0xEB736B0)
+#define RPG_CLIENT_MONOAUTOMOVEANDROTATE_UPDATE_OFFSET UNITYSDK_OFFSET(0xEB73700)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoAutoMoveAndRotate_TypeDefinitionIndex = 71805;
+	inline static constexpr unsigned int MonoAutoMoveAndRotate_TypeDefinitionIndex = 73016;
 
 	class MonoAutoMoveAndRotate : public ::UnityEngine::MonoBehaviour
 	{

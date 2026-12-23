@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK { class BackgroundWorker_BackgroundTask; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_BACKGROUNDWORKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB5BE8A0)
-#define MIHOYO_SDK_BACKGROUNDWORKER_STARTBACKGROUNDTASK_OFFSET UNITYSDK_OFFSET(0xB5BE770)
+#define MIHOYO_SDK_BACKGROUNDWORKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB8F66C0)
+#define MIHOYO_SDK_BACKGROUNDWORKER_STARTBACKGROUNDTASK_OFFSET UNITYSDK_OFFSET(0xB8F6570)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BackgroundWorker_TypeDefinitionIndex = 47317;
+	inline static constexpr unsigned int BackgroundWorker_TypeDefinitionIndex = 48149;
 
 	class BackgroundWorker : public ::System::Object
 	{

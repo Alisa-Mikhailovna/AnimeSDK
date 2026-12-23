@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LPDLKOJEJCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC080130)
+#define LPDLKOJEJCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC7EF310)
 
-inline static constexpr unsigned int LPDLKOJEJCP_TypeDefinitionIndex = 83349;
+inline static constexpr unsigned int LPDLKOJEJCP_TypeDefinitionIndex = 85276;
 
 	class LPDLKOJEJCP : public ::System::Object
 	{

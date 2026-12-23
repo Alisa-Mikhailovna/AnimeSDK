@@ -7,12 +7,12 @@ namespace RPG::GameCore { class AssistSkillUIConfig; }
 namespace RPG::GameCore { class SkillUIConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SKILLUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED022C0)
-#define RPG_GAMECORE_SKILLUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED00AA0)
+#define RPG_GAMECORE_SKILLUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC49D00)
+#define RPG_GAMECORE_SKILLUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC48480)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillUIConfig_TypeDefinitionIndex = 18355;
+	inline static constexpr unsigned int SkillUIConfig_TypeDefinitionIndex = 18975;
 
 	class SkillUIConfig : public ::RPG::GameCore::JsonConfig
 	{

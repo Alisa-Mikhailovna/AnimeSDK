@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ETimelineControlGameLevelFloor_TypeDefinitionIndex = 43486;
+	inline static constexpr unsigned int ETimelineControlGameLevelFloor_TypeDefinitionIndex = 44134;
 
 	enum class ETimelineControlGameLevelFloor : ::System::Int32
 	{

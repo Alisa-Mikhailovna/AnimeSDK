@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OHBBCOLMPGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC718F80)
+#define OHBBCOLMPGE_CTOR_OFFSET UNITYSDK_OFFSET(0xCF42AC0)
 
-inline static constexpr unsigned int OHBBCOLMPGE_TypeDefinitionIndex = 60950;
+inline static constexpr unsigned int OHBBCOLMPGE_TypeDefinitionIndex = 62087;
 
 	class OHBBCOLMPGE : public ::System::Object
 	{

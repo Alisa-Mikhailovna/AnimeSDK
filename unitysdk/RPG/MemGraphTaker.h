@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_MEMGRAPHTAKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE6AE80)
-#define RPG_MEMGRAPHTAKER_TAKE_OFFSET UNITYSDK_OFFSET(0x1FE6ADD0)
+#define RPG_MEMGRAPHTAKER_CTOR_OFFSET UNITYSDK_OFFSET(0x20D37D70)
+#define RPG_MEMGRAPHTAKER_TAKE_OFFSET UNITYSDK_OFFSET(0x20D37CC0)
 
 namespace RPG
 {
-	inline static constexpr unsigned int MemGraphTaker_TypeDefinitionIndex = 36076;
+	inline static constexpr unsigned int MemGraphTaker_TypeDefinitionIndex = 36834;
 
 	class MemGraphTaker : public ::System::Object
 	{

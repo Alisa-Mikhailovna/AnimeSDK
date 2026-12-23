@@ -3,7 +3,7 @@
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int LightOp_TypeDefinitionIndex = 50194;
+	inline static constexpr unsigned int LightOp_TypeDefinitionIndex = 51051;
 
 	enum class LightOp : ::System::Int32
 	{

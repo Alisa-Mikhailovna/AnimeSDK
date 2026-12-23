@@ -5,20 +5,20 @@ class CPFGNNGMPDJ;
 namespace RPG::Client { class MapDef; }
 namespace RPG::GameCore { class RuntimeGroupInfo; }
 
-#define FDKKDPIHFKL_CTOR_OFFSET UNITYSDK_OFFSET(0x165F7A00)
-#define FDKKDPIHFKL_GET_RUNTIMEGROUPINFO_OFFSET UNITYSDK_OFFSET(0x165F7A90)
-#define FDKKDPIHFKL_HIEIGBIMEMN_OFFSET UNITYSDK_OFFSET(0x165F7AB0)
-#define FDKKDPIHFKL_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x165F7A40)
-#define FDKKDPIHFKL_SET_RUNTIMEGROUPINFO_OFFSET UNITYSDK_OFFSET(0x165F7AA0)
+#define FDKKDPIHFKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1711D270)
+#define FDKKDPIHFKL_GET_RUNTIMEGROUPINFO_OFFSET UNITYSDK_OFFSET(0x1711D300)
+#define FDKKDPIHFKL_HIEIGBIMEMN_OFFSET UNITYSDK_OFFSET(0x1711D320)
+#define FDKKDPIHFKL_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x1711D2B0)
+#define FDKKDPIHFKL_SET_RUNTIMEGROUPINFO_OFFSET UNITYSDK_OFFSET(0x1711D310)
 
-inline static constexpr unsigned int FDKKDPIHFKL_TypeDefinitionIndex = 63542;
+inline static constexpr unsigned int FDKKDPIHFKL_TypeDefinitionIndex = 64720;
 
 	class FDKKDPIHFKL : public ::System::Object
 	{
 	public:
-		::CPFGNNGMPDJ* JCABNKODCOF; // 0x10
-		::RPG::GameCore::RuntimeGroupInfo* _RuntimeGroupInfo_k__BackingField; // 0x18
-		::RPG::Client::MapDef* JMOAJFAHMPO; // 0x20
+		::RPG::Client::MapDef* JMOAJFAHMPO; // 0x10
+		::CPFGNNGMPDJ* JCABNKODCOF; // 0x18
+		::RPG::GameCore::RuntimeGroupInfo* _RuntimeGroupInfo_k__BackingField; // 0x20
 		::System::Void _ctor(::RPG::Client::MapDef* a1, ::RPG::GameCore::RuntimeGroupInfo* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::MapDef*, ::RPG::GameCore::RuntimeGroupInfo*))((::PBYTE)hIl2Cpp + FDKKDPIHFKL_CTOR_OFFSET))(this, a1, a2);

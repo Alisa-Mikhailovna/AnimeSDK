@@ -1,17 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/MiHoYo/SDK/Confirm_ConfirmResult.h"
 #include "unitysdk/System/Object.h"
+namespace MiHoYo::SDK { template <typename T> class CallbackModel_1; }
 namespace MiHoYo::SDK::Win { class ComboManager; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CEAAA00)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__EXIT_B__0_OFFSET UNITYSDK_OFFSET(0x1CEBA260)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCD47E0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__SWITCHROLE_B__0_OFFSET UNITYSDK_OFFSET(0x1DCE34D0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__SWITCHROLE_B__1_OFFSET UNITYSDK_OFFSET(0x1DCE35E0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__SWITCHROLE_B__2_OFFSET UNITYSDK_OFFSET(0x1DCE3700)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__SWITCHROLE_B__3_OFFSET UNITYSDK_OFFSET(0x1DCE3820)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass45_0_TypeDefinitionIndex = 9438;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass45_0_TypeDefinitionIndex = 9551;
 
 	class ComboManager___c__DisplayClass45_0 : public ::System::Object
 	{
@@ -23,9 +26,24 @@ namespace MiHoYo::SDK::Win
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _Exit_b__0(::MiHoYo::SDK::Confirm_ConfirmResult a1)
+		::System::Void _SwitchRole_b__0(::System::String* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Confirm_ConfirmResult))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__EXIT_B__0_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__SWITCHROLE_B__0_OFFSET))(this, a1);
+		}
+
+		::System::Void _SwitchRole_b__1(::MiHoYo::SDK::CallbackModel_1<::System::String*>* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::CallbackModel_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__SWITCHROLE_B__1_OFFSET))(this, a1);
+		}
+
+		::System::Void _SwitchRole_b__2(::MiHoYo::SDK::CallbackModel_1<::System::String*>* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::CallbackModel_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__SWITCHROLE_B__2_OFFSET))(this, a1);
+		}
+
+		::System::Void _SwitchRole_b__3(::MiHoYo::SDK::CallbackModel_1<::System::String*>* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::CallbackModel_1<::System::String*>*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS45_0__SWITCHROLE_B__3_OFFSET))(this, a1);
 		}
 
 	};

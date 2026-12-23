@@ -4,7 +4,7 @@
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int Extensions_TypeDefinitionIndex = 9769;
+	inline static constexpr unsigned int Extensions_TypeDefinitionIndex = 9898;
 
 	class Extensions : public ::System::Object
 	{

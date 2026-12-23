@@ -5,9 +5,9 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define OBGAECGPEFF_JLEAOOKNMPO_OFFSET UNITYSDK_OFFSET(0xC642B50)
+#define OBGAECGPEFF_JLEAOOKNMPO_OFFSET UNITYSDK_OFFSET(0xCE584F0)
 
-inline static constexpr unsigned int OBGAECGPEFF_TypeDefinitionIndex = 56164;
+inline static constexpr unsigned int OBGAECGPEFF_TypeDefinitionIndex = 57293;
 
 	class OBGAECGPEFF : public ::System::Object
 	{

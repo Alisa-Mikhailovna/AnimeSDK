@@ -3,17 +3,17 @@
 #include "unitysdk/EFNJLACKEDH.h"
 class BKHHFIJCHEP;
 
-#define EPIKNKHCEDO_CTOR_OFFSET UNITYSDK_OFFSET(0x164E7EB0)
-#define EPIKNKHCEDO_HCOFMFKFMDK_OFFSET UNITYSDK_OFFSET(0x164E7FE0)
-#define EPIKNKHCEDO_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x164E7ED0)
+#define EPIKNKHCEDO_CTOR_OFFSET UNITYSDK_OFFSET(0x16FBECB0)
+#define EPIKNKHCEDO_HCOFMFKFMDK_OFFSET UNITYSDK_OFFSET(0x16FBEDE0)
+#define EPIKNKHCEDO_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x16FBECD0)
 
-inline static constexpr unsigned int EPIKNKHCEDO_TypeDefinitionIndex = 61648;
+inline static constexpr unsigned int EPIKNKHCEDO_TypeDefinitionIndex = 62802;
 
 	class EPIKNKHCEDO : public ::EFNJLACKEDH
 	{
 	public:
-		::System::Int32 BPILJHOEGJB; // 0x18
-		::System::UInt32 PEBIINOIIMP; // 0x1C
+		::System::UInt32 PEBIINOIIMP; // 0x18
+		::System::Int32 BPILJHOEGJB; // 0x1C
 		::System::Boolean KHMOBLGNNOD; // 0x20
 		::System::Void _ctor(::BKHHFIJCHEP* a1, ::System::UInt32 a2, ::System::Boolean a3, ::System::Int32 a4)
 		{

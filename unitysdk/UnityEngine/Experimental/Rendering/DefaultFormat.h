@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering
 {
-	inline static constexpr unsigned int DefaultFormat_TypeDefinitionIndex = 4948;
+	inline static constexpr unsigned int DefaultFormat_TypeDefinitionIndex = 4960;
 
 	enum class DefaultFormat : ::System::Int32
 	{

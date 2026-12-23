@@ -1,26 +1,26 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class NBCKPEELCFO_CNCCFDHIOHL;
+class NBCKPEELCFO_PCOONFOHAOE;
 
-inline static constexpr unsigned int NBCKPEELCFO___O_TypeDefinitionIndex = 63688;
+inline static constexpr unsigned int NBCKPEELCFO___O_TypeDefinitionIndex = 64865;
 
 	class NBCKPEELCFO___O : public ::System::Object
 	{
 	public:
-		static ::NBCKPEELCFO_CNCCFDHIOHL** StaticGet__2___CheckAlleyCoin()
+		static ::NBCKPEELCFO_PCOONFOHAOE** StaticGet__2___CheckAlleyCoin()
 		{
-			return (::NBCKPEELCFO_CNCCFDHIOHL**)UnitySDK::FromName("", "<>O")->GetStaticField(0x167D0);
+			return (::NBCKPEELCFO_PCOONFOHAOE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x1CF60);
 		}
 
-		static ::NBCKPEELCFO_CNCCFDHIOHL** StaticGet__1___CheckTakeMainMission()
+		static ::NBCKPEELCFO_PCOONFOHAOE** StaticGet__0___CheckFinishMainMission()
 		{
-			return (::NBCKPEELCFO_CNCCFDHIOHL**)UnitySDK::FromName("", "<>O")->GetStaticField(0x167D8);
+			return (::NBCKPEELCFO_PCOONFOHAOE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x1CF68);
 		}
 
-		static ::NBCKPEELCFO_CNCCFDHIOHL** StaticGet__0___CheckFinishMainMission()
+		static ::NBCKPEELCFO_PCOONFOHAOE** StaticGet__1___CheckTakeMainMission()
 		{
-			return (::NBCKPEELCFO_CNCCFDHIOHL**)UnitySDK::FromName("", "<>O")->GetStaticField(0x167E0);
+			return (::NBCKPEELCFO_PCOONFOHAOE**)UnitySDK::FromName("", "<>O")->GetStaticField(0x1CF70);
 		}
 
 	};

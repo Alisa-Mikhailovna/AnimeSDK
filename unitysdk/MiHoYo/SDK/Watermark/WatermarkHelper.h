@@ -5,21 +5,21 @@ namespace MiHoYo::SDK::Watermark { class WatermarkRequest; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_WATERMARK_WATERMARKHELPER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D19F200)
-#define MIHOYO_SDK_WATERMARK_WATERMARKHELPER_GETAPPID_OFFSET UNITYSDK_OFFSET(0x1D19ECE0)
-#define MIHOYO_SDK_WATERMARK_WATERMARKHELPER_GETWATERMARKREQUESTBODY_OFFSET UNITYSDK_OFFSET(0x1D19EA00)
-#define MIHOYO_SDK_WATERMARK_WATERMARKHELPER_GETWATERMARKREQUESTHEADER_OFFSET UNITYSDK_OFFSET(0x1D19EE50)
+#define MIHOYO_SDK_WATERMARK_WATERMARKHELPER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC7C590)
+#define MIHOYO_SDK_WATERMARK_WATERMARKHELPER_GETAPPID_OFFSET UNITYSDK_OFFSET(0x1DC7C070)
+#define MIHOYO_SDK_WATERMARK_WATERMARKHELPER_GETWATERMARKREQUESTBODY_OFFSET UNITYSDK_OFFSET(0x1DC7BD90)
+#define MIHOYO_SDK_WATERMARK_WATERMARKHELPER_GETWATERMARKREQUESTHEADER_OFFSET UNITYSDK_OFFSET(0x1DC7C1E0)
 
 namespace MiHoYo::SDK::Watermark
 {
-	inline static constexpr unsigned int WatermarkHelper_TypeDefinitionIndex = 8875;
+	inline static constexpr unsigned int WatermarkHelper_TypeDefinitionIndex = 8982;
 
 	class WatermarkHelper : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_appId()
 		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK.Watermark", "WatermarkHelper")->GetStaticField(0x251F0);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK.Watermark", "WatermarkHelper")->GetStaticField(0x14AC0);
 		}
 
 		::System::Void _ctor()

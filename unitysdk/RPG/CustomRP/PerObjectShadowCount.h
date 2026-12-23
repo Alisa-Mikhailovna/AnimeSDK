@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PerObjectShadowCount_TypeDefinitionIndex = 38473;
+	inline static constexpr unsigned int PerObjectShadowCount_TypeDefinitionIndex = 39133;
 
 	enum class PerObjectShadowCount : ::System::Int32
 	{

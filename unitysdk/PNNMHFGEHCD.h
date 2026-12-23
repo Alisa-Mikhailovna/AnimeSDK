@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class PetMarbleSpecialTalk; }
 
-#define PNNMHFGEHCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBC950)
-#define PNNMHFGEHCD_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DBBC960)
+#define PNNMHFGEHCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA16B70)
+#define PNNMHFGEHCD_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA16B80)
 
-inline static constexpr unsigned int PNNMHFGEHCD_TypeDefinitionIndex = 44087;
+inline static constexpr unsigned int PNNMHFGEHCD_TypeDefinitionIndex = 44745;
 
 	class PNNMHFGEHCD : public ::BKABEBEPPJK
 	{

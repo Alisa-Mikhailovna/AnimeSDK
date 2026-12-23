@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ToastType_TypeDefinitionIndex = 24955;
+	inline static constexpr unsigned int ToastType_TypeDefinitionIndex = 25610;
 
 	enum class ToastType : ::System::Int32
 	{

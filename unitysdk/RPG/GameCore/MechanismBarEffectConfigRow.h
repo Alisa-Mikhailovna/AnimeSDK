@@ -5,23 +5,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MechanismBarEffectConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MECHANISMBAREFFECTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA8C630)
-#define RPG_GAMECORE_MECHANISMBAREFFECTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA8C380)
+#define RPG_GAMECORE_MECHANISMBAREFFECTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F936A90)
+#define RPG_GAMECORE_MECHANISMBAREFFECTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9367E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MechanismBarEffectConfigRow_TypeDefinitionIndex = 14280;
+	inline static constexpr unsigned int MechanismBarEffectConfigRow_TypeDefinitionIndex = 14646;
 
 	class MechanismBarEffectConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* MazeBuffList; // 0x10
-		::System::String* MazeLevelGraph; // 0x18
-		::Il2CppArray<::System::String*>* BattlePlayerAbilityList; // 0x20
-		::Il2CppArray<::System::String*>* BattleEnemyAbilityList; // 0x28
+		::Il2CppArray<::System::String*>* BattlePlayerAbilityList; // 0x18
+		::Il2CppArray<::System::String*>* BattleEnemyAbilityList; // 0x20
+		::System::String* MazeLevelGraph; // 0x28
 		::System::UInt32 Phase; // 0x30
-		::System::UInt32 ValueThresh; // 0x34
-		::System::UInt32 ID; // 0x38
+		::System::UInt32 ID; // 0x34
+		::System::UInt32 ValueThresh; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MECHANISMBAREFFECTCONFIGROW_CTOR_OFFSET))(this);

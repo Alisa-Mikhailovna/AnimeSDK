@@ -6,17 +6,17 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class FiveDimSetBillboardInfo; }
 
-#define CAHCLMHKGKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC9AA0)
-#define CAHCLMHKGKG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBC9AB0)
-#define CAHCLMHKGKG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBC9A70)
+#define CAHCLMHKGKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA29F60)
+#define CAHCLMHKGKG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA29F70)
+#define CAHCLMHKGKG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA29F30)
 
-inline static constexpr unsigned int CAHCLMHKGKG_TypeDefinitionIndex = 21823;
+inline static constexpr unsigned int CAHCLMHKGKG_TypeDefinitionIndex = 22470;
 
 	class CAHCLMHKGKG : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::FiveDimSetBillboardInfo* OGAKGPFAHPM; // 0x18
-		::RPG::GameCore::DynamicString* ODMPMJCAHPN; // 0x20
+		::RPG::GameCore::DynamicString* ODMPMJCAHPN; // 0x18
+		::RPG::GameCore::FiveDimSetBillboardInfo* OGAKGPFAHPM; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CAHCLMHKGKG_CTOR_OFFSET))(this);

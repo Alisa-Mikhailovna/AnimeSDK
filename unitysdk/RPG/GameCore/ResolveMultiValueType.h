@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResolveMultiValueType_TypeDefinitionIndex = 18420;
+	inline static constexpr unsigned int ResolveMultiValueType_TypeDefinitionIndex = 19040;
 
 	enum class ResolveMultiValueType : ::System::Int32
 	{

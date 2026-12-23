@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroPuzzleReport; }
 
-#define EELGLEECCLN_CTOR_OFFSET UNITYSDK_OFFSET(0x147F6E30)
-#define EELGLEECCLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x147F6E60)
+#define EELGLEECCLN_CTOR_OFFSET UNITYSDK_OFFSET(0x162CF020)
+#define EELGLEECCLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x162CF050)
 
-inline static constexpr unsigned int EELGLEECCLN_TypeDefinitionIndex = 60236;
+inline static constexpr unsigned int EELGLEECCLN_TypeDefinitionIndex = 61372;
 
 	class EELGLEECCLN
 	{

@@ -4,11 +4,11 @@ namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class PropDestructImmediately; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GCHCIBJGILN_CTOR_OFFSET UNITYSDK_OFFSET(0x168A1F50)
-#define GCHCIBJGILN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x168A1F80)
-#define GCHCIBJGILN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168A1FD0)
+#define GCHCIBJGILN_CTOR_OFFSET UNITYSDK_OFFSET(0x173E82F0)
+#define GCHCIBJGILN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x173E8320)
+#define GCHCIBJGILN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173E8370)
 
-inline static constexpr unsigned int GCHCIBJGILN_TypeDefinitionIndex = 54334;
+inline static constexpr unsigned int GCHCIBJGILN_TypeDefinitionIndex = 55463;
 
 	class GCHCIBJGILN
 	{

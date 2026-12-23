@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleScoringType_TypeDefinitionIndex = 15592;
+	inline static constexpr unsigned int BattleScoringType_TypeDefinitionIndex = 15962;
 
 	enum class BattleScoringType : ::System::Int32
 	{

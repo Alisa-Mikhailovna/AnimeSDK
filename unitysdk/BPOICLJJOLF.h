@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define BPOICLJJOLF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB4ED50)
-#define BPOICLJJOLF_GET_ONFINISH_OFFSET UNITYSDK_OFFSET(0xCB4ED60)
+#define BPOICLJJOLF_CTOR_OFFSET UNITYSDK_OFFSET(0xD50F170)
+#define BPOICLJJOLF_GET_ONFINISH_OFFSET UNITYSDK_OFFSET(0xD50F180)
 
-inline static constexpr unsigned int BPOICLJJOLF_TypeDefinitionIndex = 78390;
+inline static constexpr unsigned int BPOICLJJOLF_TypeDefinitionIndex = 79635;
 
 	class BPOICLJJOLF : public ::System::Object
 	{

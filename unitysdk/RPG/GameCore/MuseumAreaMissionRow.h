@@ -5,21 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MuseumAreaMissionRow; }
 
-#define RPG_GAMECORE_MUSEUMAREAMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EADED10)
-#define RPG_GAMECORE_MUSEUMAREAMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EADE620)
+#define RPG_GAMECORE_MUSEUMAREAMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9892F0)
+#define RPG_GAMECORE_MUSEUMAREAMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F988C00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MuseumAreaMissionRow_TypeDefinitionIndex = 14377;
+	inline static constexpr unsigned int MuseumAreaMissionRow_TypeDefinitionIndex = 14743;
 
 	class MuseumAreaMissionRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 CollectItemNum; // 0x10
-		::System::UInt32 AreaID; // 0x14
-		::System::UInt32 MissionID; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID DialogDesc; // 0x20
+		::RPG::Client::TextID DialogDesc; // 0x10
+		::System::UInt32 AreaID; // 0x20
+		::System::UInt32 MissionID; // 0x24
+		::System::UInt32 CollectItemNum; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MUSEUMAREAMISSIONROW_CTOR_OFFSET))(this);

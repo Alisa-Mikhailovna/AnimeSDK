@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int GridLocalPoint_TypeDefinitionIndex = 43985;
+	inline static constexpr unsigned int GridLocalPoint_TypeDefinitionIndex = 44643;
 
 	enum class GridLocalPoint : ::System::Int32
 	{

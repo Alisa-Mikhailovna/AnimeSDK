@@ -13,14 +13,14 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HLFPDKHEBAB_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x16CB88F0)
-#define HLFPDKHEBAB_CCTOR_OFFSET UNITYSDK_OFFSET(0x16CB8930)
-#define HLFPDKHEBAB_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB81C0)
-#define HLFPDKHEBAB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x16CB8650)
-#define HLFPDKHEBAB_NFDHENMGIBA_OFFSET UNITYSDK_OFFSET(0x16CB8470)
-#define HLFPDKHEBAB_TICK_OFFSET UNITYSDK_OFFSET(0x16CB8880)
+#define HLFPDKHEBAB_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x17835BF0)
+#define HLFPDKHEBAB_CCTOR_OFFSET UNITYSDK_OFFSET(0x17835C30)
+#define HLFPDKHEBAB_CTOR_OFFSET UNITYSDK_OFFSET(0x178354C0)
+#define HLFPDKHEBAB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x17835950)
+#define HLFPDKHEBAB_NFDHENMGIBA_OFFSET UNITYSDK_OFFSET(0x17835770)
+#define HLFPDKHEBAB_TICK_OFFSET UNITYSDK_OFFSET(0x17835B80)
 
-inline static constexpr unsigned int HLFPDKHEBAB_TypeDefinitionIndex = 80396;
+inline static constexpr unsigned int HLFPDKHEBAB_TypeDefinitionIndex = 81977;
 
 	class HLFPDKHEBAB : public ::System::Object
 	{
@@ -29,7 +29,7 @@ inline static constexpr unsigned int HLFPDKHEBAB_TypeDefinitionIndex = 80396;
 		::AFNDGNFOAKC* HFOFIODMFGB; // 0x18
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChimeraDuelStatusType, ::System::String*>** StaticGet_NBEKIBIEAOJ()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChimeraDuelStatusType, ::System::String*>**)UnitySDK::FromName("", "HLFPDKHEBAB")->GetStaticField(0x166E0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChimeraDuelStatusType, ::System::String*>**)UnitySDK::FromName("", "HLFPDKHEBAB")->GetStaticField(0x78860);
 		}
 
 		::System::Void _ctor(::KAKADGHNMFK* a1, ::RPG::GameCore::ChimeraDuelStatusType a2, ::OMFDCMJIAHG* a3, ::HAJDFCHFBGN* a4)

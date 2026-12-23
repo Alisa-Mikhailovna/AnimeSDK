@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueAdventureRoomRow; }
 
-#define RPG_GAMECORE_ROGUEADVENTUREROOMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBED370)
-#define RPG_GAMECORE_ROGUEADVENTUREROOMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBED200)
+#define RPG_GAMECORE_ROGUEADVENTUREROOMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA94610)
+#define RPG_GAMECORE_ROGUEADVENTUREROOMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA944A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueAdventureRoomRow_TypeDefinitionIndex = 14867;
+	inline static constexpr unsigned int RogueAdventureRoomRow_TypeDefinitionIndex = 15235;
 
 	class RogueAdventureRoomRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 RoomID; // 0x10
-		::System::UInt32 ParamGroupID; // 0x14
+		::System::UInt32 ParamGroupID; // 0x10
+		::System::UInt32 RoomID; // 0x14
 		::RPG::GameCore::RogueAdventureGameplayType AdventureType; // 0x18
 		::System::Void _ctor()
 		{

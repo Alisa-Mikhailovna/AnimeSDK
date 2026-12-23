@@ -7,21 +7,21 @@ namespace RPG::Client::Prop { class ChimeraPreparationStateControllerBase; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CFEFEPKIBDP_CTOR_OFFSET UNITYSDK_OFFSET(0xD375980)
-#define CFEFEPKIBDP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD376130)
-#define CFEFEPKIBDP_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xD376050)
-#define CFEFEPKIBDP_KEAFKKMLOKE_OFFSET UNITYSDK_OFFSET(0xD375E40)
-#define CFEFEPKIBDP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xD375C00)
-#define CFEFEPKIBDP_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xD375DF0)
+#define CFEFEPKIBDP_CTOR_OFFSET UNITYSDK_OFFSET(0xDD7CD70)
+#define CFEFEPKIBDP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDD7D520)
+#define CFEFEPKIBDP_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xDD7D440)
+#define CFEFEPKIBDP_KEAFKKMLOKE_OFFSET UNITYSDK_OFFSET(0xDD7D230)
+#define CFEFEPKIBDP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xDD7CFF0)
+#define CFEFEPKIBDP_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xDD7D1E0)
 
-inline static constexpr unsigned int CFEFEPKIBDP_TypeDefinitionIndex = 81215;
+inline static constexpr unsigned int CFEFEPKIBDP_TypeDefinitionIndex = 83120;
 
 	class CFEFEPKIBDP : public ::System::Object
 	{
 	public:
 		::NOKCGCNICDJ* IPLGCJPLIKH; // 0x10
-		::RPG::Client::Prop::ChimeraPreparationStateControllerBase* DDCEKHJGMMJ; // 0x18
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::Prop::ChimeraPreparationState, ::RPG::Client::Prop::ChimeraPreparationStateControllerBase*>* IAIHPPPOMFD; // 0x20
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::Prop::ChimeraPreparationState, ::RPG::Client::Prop::ChimeraPreparationStateControllerBase*>* IAIHPPPOMFD; // 0x18
+		::RPG::Client::Prop::ChimeraPreparationStateControllerBase* DDCEKHJGMMJ; // 0x20
 		::System::Void _ctor(::System::Collections::Generic::List_1<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*>* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*>*))((::PBYTE)hIl2Cpp + CFEFEPKIBDP_CTOR_OFFSET))(this, a1);

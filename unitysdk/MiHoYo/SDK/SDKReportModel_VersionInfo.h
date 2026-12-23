@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_SDKREPORTMODEL_VERSIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1602E0)
+#define MIHOYO_SDK_SDKREPORTMODEL_VERSIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFAAAB0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SDKReportModel_VersionInfo_TypeDefinitionIndex = 7947;
+	inline static constexpr unsigned int SDKReportModel_VersionInfo_TypeDefinitionIndex = 7990;
 
 	class SDKReportModel_VersionInfo : public ::System::Object
 	{

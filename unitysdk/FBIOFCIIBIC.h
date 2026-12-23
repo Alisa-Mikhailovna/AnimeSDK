@@ -6,11 +6,11 @@ namespace RPG::GameCore { class BaseLittleGameAbilityTargetSelectorConfig; }
 namespace RPG::GameCore { class LittleGameAbilityTargetSelectorMissleTargetConfig; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define FBIOFCIIBIC_ABHMCPCPPPP_OFFSET UNITYSDK_OFFSET(0x165B8FB0)
-#define FBIOFCIIBIC_CTOR_OFFSET UNITYSDK_OFFSET(0x165B9130)
-#define FBIOFCIIBIC_HPMHPJIJAPB_OFFSET UNITYSDK_OFFSET(0x165B9070)
+#define FBIOFCIIBIC_ABHMCPCPPPP_OFFSET UNITYSDK_OFFSET(0x170D6290)
+#define FBIOFCIIBIC_CTOR_OFFSET UNITYSDK_OFFSET(0x170D6410)
+#define FBIOFCIIBIC_HPMHPJIJAPB_OFFSET UNITYSDK_OFFSET(0x170D6350)
 
-inline static constexpr unsigned int FBIOFCIIBIC_TypeDefinitionIndex = 79720;
+inline static constexpr unsigned int FBIOFCIIBIC_TypeDefinitionIndex = 81301;
 
 	class FBIOFCIIBIC : public ::System::Object
 	{

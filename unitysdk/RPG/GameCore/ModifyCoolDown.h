@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ModifyCoolDown; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFYCOOLDOWN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAAB7E0)
-#define RPG_GAMECORE_MODIFYCOOLDOWN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAAB7F0)
-#define RPG_GAMECORE_MODIFYCOOLDOWN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAAB7B0)
+#define RPG_GAMECORE_MODIFYCOOLDOWN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F955D90)
+#define RPG_GAMECORE_MODIFYCOOLDOWN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F955DA0)
+#define RPG_GAMECORE_MODIFYCOOLDOWN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F955D60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifyCoolDown_TypeDefinitionIndex = 23016;
+	inline static constexpr unsigned int ModifyCoolDown_TypeDefinitionIndex = 23664;
 
 	class ModifyCoolDown : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class GroupInitMemberEntityPropState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AAEEDFEBMOH_CTOR_OFFSET UNITYSDK_OFFSET(0xB7257D0)
-#define AAEEDFEBMOH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB725800)
+#define AAEEDFEBMOH_CTOR_OFFSET UNITYSDK_OFFSET(0xBA6E810)
+#define AAEEDFEBMOH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA6E840)
 
-inline static constexpr unsigned int AAEEDFEBMOH_TypeDefinitionIndex = 54075;
+inline static constexpr unsigned int AAEEDFEBMOH_TypeDefinitionIndex = 55204;
 
 	class AAEEDFEBMOH
 	{

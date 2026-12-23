@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NFBEPGMDJEB_TypeDefinitionIndex = 68958;
+inline static constexpr unsigned int NFBEPGMDJEB_TypeDefinitionIndex = 70159;
 
 	class NFBEPGMDJEB
 	{

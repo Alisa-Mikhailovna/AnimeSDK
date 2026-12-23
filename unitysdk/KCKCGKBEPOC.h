@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetIgnoreTimeRewindLockRangeLimit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCKCGKBEPOC_CTOR_OFFSET UNITYSDK_OFFSET(0xBBC57A0)
-#define KCKCGKBEPOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBC57D0)
+#define KCKCGKBEPOC_CTOR_OFFSET UNITYSDK_OFFSET(0xC2ABD00)
+#define KCKCGKBEPOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2ABD30)
 
-inline static constexpr unsigned int KCKCGKBEPOC_TypeDefinitionIndex = 54551;
+inline static constexpr unsigned int KCKCGKBEPOC_TypeDefinitionIndex = 55680;
 
 	class KCKCGKBEPOC
 	{

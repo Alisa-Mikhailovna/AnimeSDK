@@ -4,18 +4,18 @@
 class HIMPABPFMPG;
 namespace System { class Object; }
 
-#define HIMPABPFMPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F898940)
-#define HIMPABPFMPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F898970)
-#define HIMPABPFMPG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F898980)
+#define HIMPABPFMPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2076C4E0)
+#define HIMPABPFMPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2076C510)
+#define HIMPABPFMPG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2076C520)
 
-inline static constexpr unsigned int HIMPABPFMPG___c_TypeDefinitionIndex = 26452;
+inline static constexpr unsigned int HIMPABPFMPG___c_TypeDefinitionIndex = 27110;
 
 	class HIMPABPFMPG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32790);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E3E0);
 		}
 
 		static ::System::Void _cctor()

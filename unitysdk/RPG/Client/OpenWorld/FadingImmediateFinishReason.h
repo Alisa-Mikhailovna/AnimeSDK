@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int FadingImmediateFinishReason_TypeDefinitionIndex = 76084;
+	inline static constexpr unsigned int FadingImmediateFinishReason_TypeDefinitionIndex = 77316;
 
 	enum class FadingImmediateFinishReason : ::System::Int32
 	{

@@ -9,12 +9,12 @@ namespace RPG::GameCore { class FiveDimViewBakedInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_FIVEDIMBAKEDPRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BD280)
-#define RPG_GAMECORE_FIVEDIMBAKEDPRESETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8BD0A0)
+#define RPG_GAMECORE_FIVEDIMBAKEDPRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F751EA0)
+#define RPG_GAMECORE_FIVEDIMBAKEDPRESETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F751CC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimBakedPresetConfig_TypeDefinitionIndex = 16893;
+	inline static constexpr unsigned int FiveDimBakedPresetConfig_TypeDefinitionIndex = 17508;
 
 	class FiveDimBakedPresetConfig : public ::RPG::GameCore::JsonConfig
 	{

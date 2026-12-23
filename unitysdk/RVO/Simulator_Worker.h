@@ -5,22 +5,22 @@ namespace RVO { class Simulator; }
 namespace System { class Object; }
 namespace System::Threading { class ManualResetEvent; }
 
-#define RVO_SIMULATOR_WORKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB6F7790)
-#define RVO_SIMULATOR_WORKER_STEP_OFFSET UNITYSDK_OFFSET(0xB6F8870)
-#define RVO_SIMULATOR_WORKER_UPDATERANGE_OFFSET UNITYSDK_OFFSET(0xB6F8860)
-#define RVO_SIMULATOR_WORKER_UPDATE_OFFSET UNITYSDK_OFFSET(0xB6F8B70)
+#define RVO_SIMULATOR_WORKER_CTOR_OFFSET UNITYSDK_OFFSET(0xBA408F0)
+#define RVO_SIMULATOR_WORKER_STEP_OFFSET UNITYSDK_OFFSET(0xBA419D0)
+#define RVO_SIMULATOR_WORKER_UPDATERANGE_OFFSET UNITYSDK_OFFSET(0xBA419C0)
+#define RVO_SIMULATOR_WORKER_UPDATE_OFFSET UNITYSDK_OFFSET(0xBA41CD0)
 
 namespace RVO
 {
-	inline static constexpr unsigned int Simulator_Worker_TypeDefinitionIndex = 47070;
+	inline static constexpr unsigned int Simulator_Worker_TypeDefinitionIndex = 47899;
 
 	class Simulator_Worker : public ::System::Object
 	{
 	public:
-		::System::Threading::ManualResetEvent* doneEvent_; // 0x10
-		::RVO::Simulator* _simulator; // 0x18
-		::System::Int32 start_; // 0x20
-		::System::Int32 end_; // 0x24
+		::RVO::Simulator* _simulator; // 0x10
+		::System::Threading::ManualResetEvent* doneEvent_; // 0x18
+		::System::Int32 end_; // 0x20
+		::System::Int32 start_; // 0x24
 		::System::Void _ctor(::RVO::Simulator* a1, ::System::Int32 a2, ::System::Int32 a3, ::System::Threading::ManualResetEvent* a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::RVO::Simulator*, ::System::Int32, ::System::Int32, ::System::Threading::ManualResetEvent*))((::PBYTE)hIl2Cpp + RVO_SIMULATOR_WORKER_CTOR_OFFSET))(this, a1, a2, a3, a4);

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelPedestrianV2RoadInvisibleSegmentInfo; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADINVISIBLESEGMENTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA087D0)
-#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADINVISIBLESEGMENTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA086E0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADINVISIBLESEGMENTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B48A0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADINVISIBLESEGMENTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B47B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianV2RoadInvisibleSegmentInfo_TypeDefinitionIndex = 17458;
+	inline static constexpr unsigned int LevelPedestrianV2RoadInvisibleSegmentInfo_TypeDefinitionIndex = 18077;
 
 	class LevelPedestrianV2RoadInvisibleSegmentInfo : public ::RPG::GameCore::JsonConfig
 	{

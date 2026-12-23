@@ -9,7 +9,7 @@ class ANGGDDJJBKO;
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class JsonEnum; }
 
-inline static constexpr unsigned int EDFNHOHENHI_TypeDefinitionIndex = 55436;
+inline static constexpr unsigned int EDFNHOHENHI_TypeDefinitionIndex = 56565;
 
 	struct alignas(8) EDFNHOHENHI
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_QRLoginElements_TypeDefinitionIndex = 47848;
+	inline static constexpr unsigned int UIConstants_QRLoginElements_TypeDefinitionIndex = 48691;
 
 	class UIConstants_QRLoginElements : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class AFLNPEOHLHO;
 namespace System { class Object; }
 
-#define AFLNPEOHLHO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3D55A0)
-#define AFLNPEOHLHO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3D55D0)
-#define AFLNPEOHLHO___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F3D55E0)
+#define AFLNPEOHLHO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2029F8E0)
+#define AFLNPEOHLHO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2029F910)
+#define AFLNPEOHLHO___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x2029F920)
 
-inline static constexpr unsigned int AFLNPEOHLHO___c_TypeDefinitionIndex = 35262;
+inline static constexpr unsigned int AFLNPEOHLHO___c_TypeDefinitionIndex = 36020;
 
 	class AFLNPEOHLHO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3B020);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27040);
 		}
 
 		static ::System::Void _cctor()

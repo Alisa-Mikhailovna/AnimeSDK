@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OMCOBKDLALA_CTOR_OFFSET UNITYSDK_OFFSET(0xC81F840)
+#define OMCOBKDLALA_CTOR_OFFSET UNITYSDK_OFFSET(0xD021B50)
 
-inline static constexpr unsigned int OMCOBKDLALA_TypeDefinitionIndex = 49964;
+inline static constexpr unsigned int OMCOBKDLALA_TypeDefinitionIndex = 50826;
 
 	class OMCOBKDLALA : public ::System::Object
 	{

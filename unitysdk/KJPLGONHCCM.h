@@ -5,9 +5,9 @@ class JNKPPLPLFOM;
 namespace RPG::Client { class WolfBroGunPlayTarget; }
 namespace RPG::Client { class WolfBroGunPlayTargetActionConfig; }
 
-#define KJPLGONHCCM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBCF8710)
+#define KJPLGONHCCM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC3F5200)
 
-inline static constexpr unsigned int KJPLGONHCCM_TypeDefinitionIndex = 70640;
+inline static constexpr unsigned int KJPLGONHCCM_TypeDefinitionIndex = 71842;
 
 	class KJPLGONHCCM : public ::System::Object
 	{

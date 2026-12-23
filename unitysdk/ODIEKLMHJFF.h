@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class IRogueTournGame; }
 
-#define ODIEKLMHJFF_DHNBJGGFODA_OFFSET UNITYSDK_OFFSET(0xC69A230)
+#define ODIEKLMHJFF_DHNBJGGFODA_OFFSET UNITYSDK_OFFSET(0xCEB7780)
 
-inline static constexpr unsigned int ODIEKLMHJFF_TypeDefinitionIndex = 69586;
+inline static constexpr unsigned int ODIEKLMHJFF_TypeDefinitionIndex = 70787;
 
 	class ODIEKLMHJFF : public ::System::Object
 	{

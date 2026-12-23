@@ -4,20 +4,20 @@
 namespace Proto { class MissionSnapshot; }
 namespace System { class Object; }
 
-#define PROTO_MISSIONSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2D5F20)
-#define PROTO_MISSIONSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2D5F60)
-#define PROTO_MISSIONSNAPSHOT___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1F2D5F70)
+#define PROTO_MISSIONSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2019E820)
+#define PROTO_MISSIONSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2019E860)
+#define PROTO_MISSIONSNAPSHOT___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x2019E870)
 
 namespace Proto
 {
-	inline static constexpr unsigned int MissionSnapshot___c_TypeDefinitionIndex = 26338;
+	inline static constexpr unsigned int MissionSnapshot___c_TypeDefinitionIndex = 26996;
 
 	class MissionSnapshot___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x50D90);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2E8C0);
 		}
 
 		static ::System::Void _cctor()

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/MulticastDelegate.h"
 
-inline static constexpr unsigned int NJLMNDLDGNF_DelegateToBinary_1_TypeDefinitionIndex = 10837;
+inline static constexpr unsigned int NJLMNDLDGNF_DelegateToBinary_1_TypeDefinitionIndex = 11127;
 
 	template <typename T>
 	class NJLMNDLDGNF_DelegateToBinary_1 : public ::System::MulticastDelegate

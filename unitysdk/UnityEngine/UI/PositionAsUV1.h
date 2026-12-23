@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/UI/BaseMeshEffect.h"
 namespace UnityEngine::UI { class VertexHelper; }
 
-#define UNITYENGINE_UI_POSITIONASUV1_CTOR_OFFSET UNITYSDK_OFFSET(0x207DCC50)
-#define UNITYENGINE_UI_POSITIONASUV1_MODIFYMESH_OFFSET UNITYSDK_OFFSET(0x207DCC60)
+#define UNITYENGINE_UI_POSITIONASUV1_CTOR_OFFSET UNITYSDK_OFFSET(0x216D3AC0)
+#define UNITYENGINE_UI_POSITIONASUV1_MODIFYMESH_OFFSET UNITYSDK_OFFSET(0x216D3AD0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int PositionAsUV1_TypeDefinitionIndex = 6903;
+	inline static constexpr unsigned int PositionAsUV1_TypeDefinitionIndex = 6916;
 
 	class PositionAsUV1 : public ::UnityEngine::UI::BaseMeshEffect
 	{

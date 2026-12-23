@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LogicOperationType_TypeDefinitionIndex = 16617;
+	inline static constexpr unsigned int LogicOperationType_TypeDefinitionIndex = 17052;
 
 	enum class LogicOperationType : ::System::Int32
 	{

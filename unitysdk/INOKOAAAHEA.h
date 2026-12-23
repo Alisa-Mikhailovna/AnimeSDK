@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsEnableNegativeHP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define INOKOAAAHEA_CTOR_OFFSET UNITYSDK_OFFSET(0xB829C30)
-#define INOKOAAAHEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB829C60)
+#define INOKOAAAHEA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB2B40)
+#define INOKOAAAHEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEB2B70)
 
-inline static constexpr unsigned int INOKOAAAHEA_TypeDefinitionIndex = 56192;
+inline static constexpr unsigned int INOKOAAAHEA_TypeDefinitionIndex = 57321;
 
 	class INOKOAAAHEA
 	{

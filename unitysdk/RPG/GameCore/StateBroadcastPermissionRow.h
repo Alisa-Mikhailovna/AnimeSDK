@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StateBroadcastPermissionRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STATEBROADCASTPERMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED30B60)
-#define RPG_GAMECORE_STATEBROADCASTPERMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED30A10)
+#define RPG_GAMECORE_STATEBROADCASTPERMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC796B0)
+#define RPG_GAMECORE_STATEBROADCASTPERMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC79560)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StateBroadcastPermissionRow_TypeDefinitionIndex = 13444;
+	inline static constexpr unsigned int StateBroadcastPermissionRow_TypeDefinitionIndex = 13810;
 
 	class StateBroadcastPermissionRow : public ::System::Object
 	{

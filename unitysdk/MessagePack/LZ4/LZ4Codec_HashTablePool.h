@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MESSAGEPACK_LZ4_LZ4CODEC_HASHTABLEPOOL_GETUINTHASHTABLEPOOL_OFFSET UNITYSDK_OFFSET(0x1CD37FF0)
-#define MESSAGEPACK_LZ4_LZ4CODEC_HASHTABLEPOOL_GETUSHORTHASHTABLEPOOL_OFFSET UNITYSDK_OFFSET(0x1CD370B0)
+#define MESSAGEPACK_LZ4_LZ4CODEC_HASHTABLEPOOL_GETUINTHASHTABLEPOOL_OFFSET UNITYSDK_OFFSET(0x1DB53B30)
+#define MESSAGEPACK_LZ4_LZ4CODEC_HASHTABLEPOOL_GETUSHORTHASHTABLEPOOL_OFFSET UNITYSDK_OFFSET(0x1DB52BF0)
 
 namespace MessagePack::LZ4
 {
-	inline static constexpr unsigned int LZ4Codec_HashTablePool_TypeDefinitionIndex = 7291;
+	inline static constexpr unsigned int LZ4Codec_HashTablePool_TypeDefinitionIndex = 7304;
 
 	class LZ4Codec_HashTablePool : public ::System::Object
 	{

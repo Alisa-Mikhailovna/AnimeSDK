@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtModifierEventScope_TypeDefinitionIndex = 54947;
+	inline static constexpr unsigned int RtModifierEventScope_TypeDefinitionIndex = 56076;
 
 	enum class RtModifierEventScope : ::System::Int32
 	{

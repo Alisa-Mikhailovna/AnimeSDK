@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_TIMEREWINDANIMRAYCASTBIND_CTOR_OFFSET UNITYSDK_OFFSET(0xECD5190)
+#define RPG_CLIENT_TIMEREWINDANIMRAYCASTBIND_CTOR_OFFSET UNITYSDK_OFFSET(0xF6CD670)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindAnimRaycastBind_TypeDefinitionIndex = 62226;
+	inline static constexpr unsigned int TimeRewindAnimRaycastBind_TypeDefinitionIndex = 63387;
 
 	class TimeRewindAnimRaycastBind : public ::System::Object
 	{

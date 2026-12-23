@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_LOOPGENERATOR_RUNTIMESLIDER_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xDF35F60)
-#define RPG_CLIENT_LOOPGENERATOR_RUNTIMESLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0xDF36950)
+#define RPG_CLIENT_LOOPGENERATOR_RUNTIMESLIDER_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xE8F7580)
+#define RPG_CLIENT_LOOPGENERATOR_RUNTIMESLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F7F70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoopGenerator_RuntimeSlider_TypeDefinitionIndex = 75086;
+	inline static constexpr unsigned int LoopGenerator_RuntimeSlider_TypeDefinitionIndex = 76313;
 
 	class LoopGenerator_RuntimeSlider : public ::System::Object
 	{

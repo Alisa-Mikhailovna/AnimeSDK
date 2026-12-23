@@ -3,7 +3,7 @@
 #include "unitysdk/IPAGLJGIIJB.h"
 #include "unitysdk/JNIKNNFPBEJ.h"
 
-inline static constexpr unsigned int COCKPNPKGNP_TypeDefinitionIndex = 48718;
+inline static constexpr unsigned int COCKPNPKGNP_TypeDefinitionIndex = 49566;
 
 	struct alignas(4) COCKPNPKGNP
 	{

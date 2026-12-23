@@ -4,18 +4,18 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OGEBDDFKPNC_AAOOIGKJNNI_OFFSET UNITYSDK_OFFSET(0x1D650CF0)
-#define OGEBDDFKPNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D650D00)
-#define OGEBDDFKPNC_FGDKCJPMBEG_OFFSET UNITYSDK_OFFSET(0x1D650EA0)
-#define OGEBDDFKPNC_GCDOMBALANG_OFFSET UNITYSDK_OFFSET(0x1D650E30)
+#define OGEBDDFKPNC_AAOOIGKJNNI_OFFSET UNITYSDK_OFFSET(0x1E493E30)
+#define OGEBDDFKPNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E493E40)
+#define OGEBDDFKPNC_FGDKCJPMBEG_OFFSET UNITYSDK_OFFSET(0x1E493FE0)
+#define OGEBDDFKPNC_GCDOMBALANG_OFFSET UNITYSDK_OFFSET(0x1E493F70)
 
-inline static constexpr unsigned int OGEBDDFKPNC_TypeDefinitionIndex = 42481;
+inline static constexpr unsigned int OGEBDDFKPNC_TypeDefinitionIndex = 43126;
 
 	class OGEBDDFKPNC : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* AKBFAFMNKDG; // 0x10
-		::Il2CppArray<::System::String*>* MFMILOFFMAC; // 0x18
+		::Il2CppArray<::System::String*>* MFMILOFFMAC; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* AKBFAFMNKDG; // 0x18
 		::System::Void _ctor(::Il2CppArray<::System::String*>* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::String*>*))((::PBYTE)hIl2Cpp + OGEBDDFKPNC_CTOR_OFFSET))(this, a1);

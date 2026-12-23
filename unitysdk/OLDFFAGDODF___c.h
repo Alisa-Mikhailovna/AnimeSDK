@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define OLDFFAGDODF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC7FD910)
-#define OLDFFAGDODF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC7FD950)
-#define OLDFFAGDODF___C___TRYGETPROPERTYDESC_B__7_0_OFFSET UNITYSDK_OFFSET(0xC7FD960)
+#define OLDFFAGDODF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCFF7A10)
+#define OLDFFAGDODF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF7A50)
+#define OLDFFAGDODF___C___TRYGETPROPERTYDESC_B__7_0_OFFSET UNITYSDK_OFFSET(0xCFF7A60)
 
-inline static constexpr unsigned int OLDFFAGDODF___c_TypeDefinitionIndex = 67053;
+inline static constexpr unsigned int OLDFFAGDODF___c_TypeDefinitionIndex = 68245;
 
 	class OLDFFAGDODF___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__7_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x562D0);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C5F0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x562D8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C5F8);
 		}
 
 		static ::System::Void _cctor()

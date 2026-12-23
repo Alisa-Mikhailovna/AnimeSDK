@@ -4,21 +4,21 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS135_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE577660)
-#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS135_0___SAVETOGALLERY_B__0_OFFSET UNITYSDK_OFFSET(0xE578A80)
-#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS135_0___SAVETOGALLERY_B__1_OFFSET UNITYSDK_OFFSET(0xE578AA0)
+#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS135_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEF2E8D0)
+#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS135_0___SAVETOGALLERY_B__0_OFFSET UNITYSDK_OFFSET(0xEF2FCF0)
+#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS135_0___SAVETOGALLERY_B__1_OFFSET UNITYSDK_OFFSET(0xEF2FD10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphUtils___c__DisplayClass135_0_TypeDefinitionIndex = 71423;
+	inline static constexpr unsigned int PhotoGraphUtils___c__DisplayClass135_0_TypeDefinitionIndex = 72629;
 
 	class PhotoGraphUtils___c__DisplayClass135_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Boolean>* saveCallback; // 0x10
-		::Il2CppArray<::System::Byte>* mediaBytes; // 0x18
+		::System::String* desc; // 0x10
+		::System::Action_1<::System::Boolean>* saveCallback; // 0x18
 		::System::String* fileName; // 0x20
-		::System::String* desc; // 0x28
+		::Il2CppArray<::System::Byte>* mediaBytes; // 0x28
 		::System::String* title; // 0x30
 		::System::Void _ctor()
 		{

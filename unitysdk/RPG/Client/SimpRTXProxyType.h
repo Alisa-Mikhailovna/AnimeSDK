@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpRTXProxyType_TypeDefinitionIndex = 72157;
+	inline static constexpr unsigned int SimpRTXProxyType_TypeDefinitionIndex = 73370;
 
 	enum class SimpRTXProxyType : ::System::Int32
 	{

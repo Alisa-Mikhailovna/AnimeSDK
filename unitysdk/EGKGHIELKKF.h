@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionGenCurSectionWubbaboo; }
 
-#define EGKGHIELKKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D780350)
-#define EGKGHIELKKF_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D780360)
+#define EGKGHIELKKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C33D0)
+#define EGKGHIELKKF_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E5C33E0)
 
-inline static constexpr unsigned int EGKGHIELKKF_TypeDefinitionIndex = 38294;
+inline static constexpr unsigned int EGKGHIELKKF_TypeDefinitionIndex = 38954;
 
 	class EGKGHIELKKF : public ::GPLOFONGBGI
 	{

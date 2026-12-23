@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGamePropertyEntityVarBinding; }
 
-#define RPG_GAMECORE_LITTLEGAMEPROPERTYENTITYVARBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA26190)
-#define RPG_GAMECORE_LITTLEGAMEPROPERTYENTITYVARBINDING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA26150)
+#define RPG_GAMECORE_LITTLEGAMEPROPERTYENTITYVARBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D0690)
+#define RPG_GAMECORE_LITTLEGAMEPROPERTYENTITYVARBINDING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D0650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGamePropertyEntityVarBinding_TypeDefinitionIndex = 19088;
+	inline static constexpr unsigned int LittleGamePropertyEntityVarBinding_TypeDefinitionIndex = 19708;
 
 	class LittleGamePropertyEntityVarBinding : public ::RPG::GameCore::JsonConfig
 	{

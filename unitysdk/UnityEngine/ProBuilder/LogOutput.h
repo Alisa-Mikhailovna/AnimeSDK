@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int LogOutput_TypeDefinitionIndex = 45445;
+	inline static constexpr unsigned int LogOutput_TypeDefinitionIndex = 46273;
 
 	enum class LogOutput : ::System::Int32
 	{

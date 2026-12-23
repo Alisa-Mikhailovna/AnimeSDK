@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class CloseRogueNousPages; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPOBDEHNOKE_CTOR_OFFSET UNITYSDK_OFFSET(0x16855C10)
-#define FPOBDEHNOKE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16855C20)
-#define FPOBDEHNOKE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16855C60)
-#define FPOBDEHNOKE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16855D20)
-#define FPOBDEHNOKE_TICK_OFFSET UNITYSDK_OFFSET(0x16855D70)
+#define FPOBDEHNOKE_CTOR_OFFSET UNITYSDK_OFFSET(0x17354C00)
+#define FPOBDEHNOKE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17354C10)
+#define FPOBDEHNOKE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17354C50)
+#define FPOBDEHNOKE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17354D10)
+#define FPOBDEHNOKE_TICK_OFFSET UNITYSDK_OFFSET(0x17354D60)
 
-inline static constexpr unsigned int FPOBDEHNOKE_TypeDefinitionIndex = 59268;
+inline static constexpr unsigned int FPOBDEHNOKE_TypeDefinitionIndex = 60400;
 
 	class FPOBDEHNOKE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::CloseRogueNousPages* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::CloseRogueNousPages* OFKGLJOAMLD; // 0x20
 		// static const ::System::String* DNDBFANMBKD; // 0x0
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CloseRogueNousPages* a2)
 		{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarSkillTreePointType_TypeDefinitionIndex = 12790;
+	inline static constexpr unsigned int AvatarSkillTreePointType_TypeDefinitionIndex = 13152;
 
 	enum class AvatarSkillTreePointType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureAbilityPropertyRatio_TypeDefinitionIndex = 17663;
+	inline static constexpr unsigned int AdventureAbilityPropertyRatio_TypeDefinitionIndex = 18283;
 
 	enum class AdventureAbilityPropertyRatio : ::System::Int32
 	{

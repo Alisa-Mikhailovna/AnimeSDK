@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_ACTIVITYALLEY_ALLEYPACKMATREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0xCD0E530)
+#define RPG_CLIENT_ACTIVITYALLEY_ALLEYPACKMATREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0xD57DC60)
 
 namespace RPG::Client::ActivityAlley
 {
-	inline static constexpr unsigned int AlleyPackMatReference_TypeDefinitionIndex = 76270;
+	inline static constexpr unsigned int AlleyPackMatReference_TypeDefinitionIndex = 77514;
 
 	class AlleyPackMatReference : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,10 +4,10 @@
 class JBDOALOEMAB;
 namespace RPG::GameCore { class ChimeraDuelTalkNode; }
 
-#define HEFJABFBIKH_CTOR_OFFSET UNITYSDK_OFFSET(0x16B92940)
-#define HEFJABFBIKH_FOJGLOJGJBA_OFFSET UNITYSDK_OFFSET(0x16B92950)
+#define HEFJABFBIKH_CTOR_OFFSET UNITYSDK_OFFSET(0x177013C0)
+#define HEFJABFBIKH_FOJGLOJGJBA_OFFSET UNITYSDK_OFFSET(0x177013D0)
 
-inline static constexpr unsigned int HEFJABFBIKH_TypeDefinitionIndex = 80374;
+inline static constexpr unsigned int HEFJABFBIKH_TypeDefinitionIndex = 81955;
 
 	class HEFJABFBIKH : public ::HMDKMIJLJFH
 	{

@@ -4,18 +4,18 @@
 class LDJDPENEGNH;
 namespace System { class Object; }
 
-#define LDJDPENEGNH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC38520)
-#define LDJDPENEGNH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC38560)
-#define LDJDPENEGNH___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x1FC38570)
+#define LDJDPENEGNH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B16C10)
+#define LDJDPENEGNH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B16C50)
+#define LDJDPENEGNH___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x20B16C60)
 
-inline static constexpr unsigned int LDJDPENEGNH___c_TypeDefinitionIndex = 25816;
+inline static constexpr unsigned int LDJDPENEGNH___c_TypeDefinitionIndex = 26474;
 
 	class LDJDPENEGNH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2ACD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11830);
 		}
 
 		static ::System::Void _cctor()

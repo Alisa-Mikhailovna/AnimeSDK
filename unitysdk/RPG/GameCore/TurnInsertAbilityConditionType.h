@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnInsertAbilityConditionType_TypeDefinitionIndex = 18414;
+	inline static constexpr unsigned int TurnInsertAbilityConditionType_TypeDefinitionIndex = 19034;
 
 	enum class TurnInsertAbilityConditionType : ::System::Int32
 	{

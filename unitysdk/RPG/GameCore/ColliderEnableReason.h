@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ColliderEnableReason_TypeDefinitionIndex = 58453;
+	inline static constexpr unsigned int ColliderEnableReason_TypeDefinitionIndex = 59584;
 
 	enum class ColliderEnableReason : ::System::Int32
 	{

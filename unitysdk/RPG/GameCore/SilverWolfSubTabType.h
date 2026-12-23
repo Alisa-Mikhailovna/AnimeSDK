@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SilverWolfSubTabType_TypeDefinitionIndex = 12412;
+	inline static constexpr unsigned int SilverWolfSubTabType_TypeDefinitionIndex = 12777;
 
 	enum class SilverWolfSubTabType : ::System::Int32
 	{

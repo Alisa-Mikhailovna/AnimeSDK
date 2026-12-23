@@ -8,11 +8,11 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DGAOCHGKJKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEE82C0)
-#define DGAOCHGKJKJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DEE82D0)
-#define DGAOCHGKJKJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEE8290)
+#define DGAOCHGKJKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5F870)
+#define DGAOCHGKJKJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED5F880)
+#define DGAOCHGKJKJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED5F840)
 
-inline static constexpr unsigned int DGAOCHGKJKJ_TypeDefinitionIndex = 22886;
+inline static constexpr unsigned int DGAOCHGKJKJ_TypeDefinitionIndex = 23534;
 
 	class DGAOCHGKJKJ : public ::RPG::GameCore::TaskConfig
 	{

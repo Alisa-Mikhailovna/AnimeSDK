@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class TaskConfig; }
 
-#define BECGIIJOOJP_CTOR_OFFSET UNITYSDK_OFFSET(0xB7C45D0)
+#define BECGIIJOOJP_CTOR_OFFSET UNITYSDK_OFFSET(0xBEE16D0)
 
-inline static constexpr unsigned int BECGIIJOOJP_TypeDefinitionIndex = 62458;
+inline static constexpr unsigned int BECGIIJOOJP_TypeDefinitionIndex = 63619;
 
 	class BECGIIJOOJP : public ::System::Object
 	{

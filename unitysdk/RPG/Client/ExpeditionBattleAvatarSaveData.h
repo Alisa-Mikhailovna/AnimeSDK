@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_EXPEDITIONBATTLEAVATARSAVEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD80E5E0)
+#define RPG_CLIENT_EXPEDITIONBATTLEAVATARSAVEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE1A5920)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExpeditionBattleAvatarSaveData_TypeDefinitionIndex = 65280;
+	inline static constexpr unsigned int ExpeditionBattleAvatarSaveData_TypeDefinitionIndex = 66464;
 
 	class ExpeditionBattleAvatarSaveData : public ::System::Object
 	{

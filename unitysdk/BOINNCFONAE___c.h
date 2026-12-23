@@ -4,18 +4,18 @@
 class BOINNCFONAE;
 namespace System { class Object; }
 
-#define BOINNCFONAE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2FDB60)
-#define BOINNCFONAE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FDBA0)
-#define BOINNCFONAE___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F2FDBB0)
+#define BOINNCFONAE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201C94F0)
+#define BOINNCFONAE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201C9530)
+#define BOINNCFONAE___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x201C9540)
 
-inline static constexpr unsigned int BOINNCFONAE___c_TypeDefinitionIndex = 29405;
+inline static constexpr unsigned int BOINNCFONAE___c_TypeDefinitionIndex = 30165;
 
 	class BOINNCFONAE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x547F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x499F0);
 		}
 
 		static ::System::Void _cctor()

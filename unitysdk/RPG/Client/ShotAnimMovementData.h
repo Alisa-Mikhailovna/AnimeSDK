@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_SHOTANIMMOVEMENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEB288B0)
+#define RPG_CLIENT_SHOTANIMMOVEMENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4E29E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ShotAnimMovementData_TypeDefinitionIndex = 71604;
+	inline static constexpr unsigned int ShotAnimMovementData_TypeDefinitionIndex = 72810;
 
 	class ShotAnimMovementData : public ::System::Object
 	{

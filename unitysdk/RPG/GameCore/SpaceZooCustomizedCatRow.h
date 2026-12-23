@@ -4,20 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SpaceZooCustomizedCatRow; }
 
-#define RPG_GAMECORE_SPACEZOOCUSTOMIZEDCATROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED05F30)
-#define RPG_GAMECORE_SPACEZOOCUSTOMIZEDCATROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED05D80)
+#define RPG_GAMECORE_SPACEZOOCUSTOMIZEDCATROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4D980)
+#define RPG_GAMECORE_SPACEZOOCUSTOMIZEDCATROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC4D7D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpaceZooCustomizedCatRow_TypeDefinitionIndex = 12440;
+	inline static constexpr unsigned int SpaceZooCustomizedCatRow_TypeDefinitionIndex = 12805;
 
 	class SpaceZooCustomizedCatRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ChannelFeature; // 0x10
-		::System::Boolean NotShowDialog; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::UInt32 AddCatID; // 0x1C
+		::System::UInt32 AddCatID; // 0x18
+		::System::Boolean NotShowDialog; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SPACEZOOCUSTOMIZEDCATROW_CTOR_OFFSET))(this);

@@ -6,23 +6,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightAssistantMessageConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTASSISTANTMESSAGECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E92F9C0)
-#define RPG_GAMECORE_GRIDFIGHTASSISTANTMESSAGECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E92F640)
+#define RPG_GAMECORE_GRIDFIGHTASSISTANTMESSAGECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7BFBD0)
+#define RPG_GAMECORE_GRIDFIGHTASSISTANTMESSAGECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7BF850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightAssistantMessageConfigRow_TypeDefinitionIndex = 13509;
+	inline static constexpr unsigned int GridFightAssistantMessageConfigRow_TypeDefinitionIndex = 13875;
 
 	class GridFightAssistantMessageConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Int32>* TypePara; // 0x10
 		::RPG::Client::TextID Description; // 0x18
-		::System::Int32 ExclusiveID; // 0x28
+		::System::Int32 Interval; // 0x28
 		::System::Int32 Priority; // 0x2C
 		::RPG::GameCore::GridFightAssistantType AssistantMessageType; // 0x30
-		::System::Int32 Interval; // 0x34
-		::System::UInt32 ID; // 0x38
+		::System::UInt32 ID; // 0x34
+		::System::Int32 ExclusiveID; // 0x38
 		::System::UInt32 EndDivisionID; // 0x3C
 		::System::Void _ctor()
 		{

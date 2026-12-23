@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MCNEHNAAICP_CTOR_OFFSET UNITYSDK_OFFSET(0xC135C80)
-#define MCNEHNAAICP_DFIDFBPLEGF_OFFSET UNITYSDK_OFFSET(0xC135C10)
+#define MCNEHNAAICP_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B66E0)
+#define MCNEHNAAICP_DFIDFBPLEGF_OFFSET UNITYSDK_OFFSET(0xC8B6670)
 
-inline static constexpr unsigned int MCNEHNAAICP_TypeDefinitionIndex = 73456;
+inline static constexpr unsigned int MCNEHNAAICP_TypeDefinitionIndex = 74667;
 
 	class MCNEHNAAICP : public ::System::Object
 	{

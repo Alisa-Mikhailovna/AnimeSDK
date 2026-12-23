@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AimTargetType_TypeDefinitionIndex = 25278;
+	inline static constexpr unsigned int AimTargetType_TypeDefinitionIndex = 25935;
 
 	enum class AimTargetType : ::System::UInt16
 	{

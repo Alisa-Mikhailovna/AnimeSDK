@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ResidentPossessionConfigItem; }
 namespace RPG::GameCore { class ResidentPossessionInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RESIDENTPOSSESSIONCONFIGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD6070)
-#define RPG_GAMECORE_RESIDENTPOSSESSIONCONFIGITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBD5F40)
+#define RPG_GAMECORE_RESIDENTPOSSESSIONCONFIGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7D340)
+#define RPG_GAMECORE_RESIDENTPOSSESSIONCONFIGITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA7D210)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResidentPossessionConfigItem_TypeDefinitionIndex = 16704;
+	inline static constexpr unsigned int ResidentPossessionConfigItem_TypeDefinitionIndex = 17139;
 
 	class ResidentPossessionConfigItem : public ::RPG::GameCore::JsonConfig
 	{

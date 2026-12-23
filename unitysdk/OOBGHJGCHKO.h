@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByViewModeSwitchEmptyServant; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOBGHJGCHKO_CTOR_OFFSET UNITYSDK_OFFSET(0xC862280)
-#define OOBGHJGCHKO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8622B0)
+#define OOBGHJGCHKO_CTOR_OFFSET UNITYSDK_OFFSET(0xD065FA0)
+#define OOBGHJGCHKO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD065FD0)
 
-inline static constexpr unsigned int OOBGHJGCHKO_TypeDefinitionIndex = 54331;
+inline static constexpr unsigned int OOBGHJGCHKO_TypeDefinitionIndex = 55460;
 
 	class OOBGHJGCHKO
 	{

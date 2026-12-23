@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int TutorialNode_NodePlatform_TypeDefinitionIndex = 48268;
+inline static constexpr unsigned int TutorialNode_NodePlatform_TypeDefinitionIndex = 49114;
 
 	enum class TutorialNode_NodePlatform : ::System::Int32
 	{

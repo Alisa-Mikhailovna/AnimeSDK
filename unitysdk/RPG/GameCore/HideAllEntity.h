@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClearNpcDistanceTrigger; }
 namespace RPG::GameCore { class HideAllEntity; }
 
-#define RPG_GAMECORE_HIDEALLENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97B280)
-#define RPG_GAMECORE_HIDEALLENTITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E97B290)
-#define RPG_GAMECORE_HIDEALLENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97B250)
+#define RPG_GAMECORE_HIDEALLENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F854CB0)
+#define RPG_GAMECORE_HIDEALLENTITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F854CC0)
+#define RPG_GAMECORE_HIDEALLENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F854C80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HideAllEntity_TypeDefinitionIndex = 22056;
+	inline static constexpr unsigned int HideAllEntity_TypeDefinitionIndex = 22703;
 
 	class HideAllEntity : public ::RPG::GameCore::TaskConfig
 	{

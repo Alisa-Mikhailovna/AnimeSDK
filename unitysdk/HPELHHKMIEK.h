@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define HPELHHKMIEK_CTOR_OFFSET UNITYSDK_OFFSET(0x16D66720)
+#define HPELHHKMIEK_CTOR_OFFSET UNITYSDK_OFFSET(0x178A9A80)
 
-inline static constexpr unsigned int HPELHHKMIEK_TypeDefinitionIndex = 58405;
+inline static constexpr unsigned int HPELHHKMIEK_TypeDefinitionIndex = 59536;
 
 	class HPELHHKMIEK : public ::System::Object
 	{

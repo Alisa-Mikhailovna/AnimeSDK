@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class AdventureMonsterTriggerMoveToTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ELANPBFPKEA_CTOR_OFFSET UNITYSDK_OFFSET(0x16463FB0)
-#define ELANPBFPKEA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16463FC0)
-#define ELANPBFPKEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16464000)
-#define ELANPBFPKEA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x164643A0)
-#define ELANPBFPKEA_TICK_OFFSET UNITYSDK_OFFSET(0x16464490)
+#define ELANPBFPKEA_CTOR_OFFSET UNITYSDK_OFFSET(0x16F274E0)
+#define ELANPBFPKEA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16F274F0)
+#define ELANPBFPKEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F27530)
+#define ELANPBFPKEA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16F278D0)
+#define ELANPBFPKEA_TICK_OFFSET UNITYSDK_OFFSET(0x16F279C0)
 
-inline static constexpr unsigned int ELANPBFPKEA_TypeDefinitionIndex = 59144;
+inline static constexpr unsigned int ELANPBFPKEA_TypeDefinitionIndex = 60276;
 
 	class ELANPBFPKEA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::AdventureMonsterTriggerMoveToTarget* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::AdventureMonsterTriggerMoveToTarget* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdventureMonsterTriggerMoveToTarget* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AdventureMonsterTriggerMoveToTarget*))((::PBYTE)hIl2Cpp + ELANPBFPKEA_CTOR_OFFSET))(this, a1, a2);

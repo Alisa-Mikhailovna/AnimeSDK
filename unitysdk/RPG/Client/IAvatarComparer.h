@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IAvatarComparer_TypeDefinitionIndex = 64254;
+	inline static constexpr unsigned int IAvatarComparer_TypeDefinitionIndex = 65432;
 
 	class IAvatarComparer
 	{

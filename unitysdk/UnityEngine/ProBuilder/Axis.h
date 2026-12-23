@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int Axis_TypeDefinitionIndex = 45469;
+	inline static constexpr unsigned int Axis_TypeDefinitionIndex = 46297;
 
 	enum class Axis : ::System::Int32
 	{

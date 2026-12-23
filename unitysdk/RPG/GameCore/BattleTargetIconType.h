@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleTargetIconType_TypeDefinitionIndex = 12919;
+	inline static constexpr unsigned int BattleTargetIconType_TypeDefinitionIndex = 13285;
 
 	enum class BattleTargetIconType : ::System::Int32
 	{

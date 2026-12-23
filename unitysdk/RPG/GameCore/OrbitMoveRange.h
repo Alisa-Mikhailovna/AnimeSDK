@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class OrbitMoveRange; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ORBITMOVERANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFF3A0)
-#define RPG_GAMECORE_ORBITMOVERANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAFF160)
+#define RPG_GAMECORE_ORBITMOVERANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A9970)
+#define RPG_GAMECORE_ORBITMOVERANGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A9730)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OrbitMoveRange_TypeDefinitionIndex = 23286;
+	inline static constexpr unsigned int OrbitMoveRange_TypeDefinitionIndex = 23934;
 
 	class OrbitMoveRange : public ::RPG::GameCore::JsonConfig
 	{

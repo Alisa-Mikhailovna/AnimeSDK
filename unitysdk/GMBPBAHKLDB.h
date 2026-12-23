@@ -4,19 +4,20 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define GMBPBAHKLDB_CTOR_OFFSET UNITYSDK_OFFSET(0x16A4CCF0)
-#define GMBPBAHKLDB_GET_MUTED_OFFSET UNITYSDK_OFFSET(0x16A4CD00)
-#define GMBPBAHKLDB_GET_NOTIFYTYPE_OFFSET UNITYSDK_OFFSET(0x16A4CD20)
-#define GMBPBAHKLDB_INVOKE_OFFSET UNITYSDK_OFFSET(0x16A4CD30)
-#define GMBPBAHKLDB_SET_MUTED_OFFSET UNITYSDK_OFFSET(0x16A4CD10)
+#define GMBPBAHKLDB_CTOR_OFFSET UNITYSDK_OFFSET(0x17569BC0)
+#define GMBPBAHKLDB_GET_MUTED_OFFSET UNITYSDK_OFFSET(0x17569BD0)
+#define GMBPBAHKLDB_GET_NOTIFYTYPE_OFFSET UNITYSDK_OFFSET(0x17569BF0)
+#define GMBPBAHKLDB_INVOKE_OFFSET UNITYSDK_OFFSET(0x17569C00)
+#define GMBPBAHKLDB_SET_MUTED_OFFSET UNITYSDK_OFFSET(0x17569BE0)
 
-inline static constexpr unsigned int GMBPBAHKLDB_TypeDefinitionIndex = 75256;
+inline static constexpr unsigned int GMBPBAHKLDB_TypeDefinitionIndex = 76488;
 
 	class GMBPBAHKLDB : public ::System::Object
 	{
 	public:
-		::RPG::Client::NotifyType _NotifyType_k__BackingField; // 0x10
-		::System::Boolean _Muted_k__BackingField; // 0x14
+		::System::Boolean _Muted_k__BackingField; // 0x10
+		::System::Byte _padding0[0x3];
+		::RPG::Client::NotifyType _NotifyType_k__BackingField; // 0x14
 		::System::Void _ctor(::RPG::Client::NotifyType a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::NotifyType))((::PBYTE)hIl2Cpp + GMBPBAHKLDB_CTOR_OFFSET))(this, a1);

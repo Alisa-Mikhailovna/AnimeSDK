@@ -5,10 +5,10 @@
 class CKEOMFNPKPO;
 namespace RPG::Client { class IRogueMiracleInfo; }
 
-#define PKMLAHGCPEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC16110)
-#define PKMLAHGCPEL_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xCC16120)
+#define PKMLAHGCPEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD43BA20)
+#define PKMLAHGCPEL_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xD43BA30)
 
-inline static constexpr unsigned int PKMLAHGCPEL_TypeDefinitionIndex = 69037;
+inline static constexpr unsigned int PKMLAHGCPEL_TypeDefinitionIndex = 70238;
 
 	class PKMLAHGCPEL : public ::DOLNICOMJJM
 	{

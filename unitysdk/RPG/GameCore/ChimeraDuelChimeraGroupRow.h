@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraDuelChimeraGroupRow; }
 
-#define RPG_GAMECORE_CHIMERADUELCHIMERAGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7ADF10)
-#define RPG_GAMECORE_CHIMERADUELCHIMERAGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7AD990)
+#define RPG_GAMECORE_CHIMERADUELCHIMERAGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F65C730)
+#define RPG_GAMECORE_CHIMERADUELCHIMERAGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F65C1B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelChimeraGroupRow_TypeDefinitionIndex = 11157;
+	inline static constexpr unsigned int ChimeraDuelChimeraGroupRow_TypeDefinitionIndex = 11489;
 
 	class ChimeraDuelChimeraGroupRow : public ::System::Object
 	{

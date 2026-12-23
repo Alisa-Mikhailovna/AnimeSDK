@@ -4,10 +4,10 @@
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class GridFightRole; }
 
-#define KGPAIBFBADE_CTOR_OFFSET UNITYSDK_OFFSET(0xBC8CA20)
-#define KGPAIBFBADE_DPJAHBLOBOM_OFFSET UNITYSDK_OFFSET(0xBC8C9D0)
+#define KGPAIBFBADE_CTOR_OFFSET UNITYSDK_OFFSET(0xC37D9D0)
+#define KGPAIBFBADE_DPJAHBLOBOM_OFFSET UNITYSDK_OFFSET(0xC37D980)
 
-inline static constexpr unsigned int KGPAIBFBADE_TypeDefinitionIndex = 66889;
+inline static constexpr unsigned int KGPAIBFBADE_TypeDefinitionIndex = 68082;
 
 	class KGPAIBFBADE : public ::System::Object
 	{

@@ -6,10 +6,10 @@ class JKCBGFHPBJM;
 class OADLFAMLGPP;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MGMOCEDAKBA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1DC510)
-#define MGMOCEDAKBA_NMICMPPACIH_OFFSET UNITYSDK_OFFSET(0xC1DC5D0)
+#define MGMOCEDAKBA_CTOR_OFFSET UNITYSDK_OFFSET(0xC964010)
+#define MGMOCEDAKBA_NMICMPPACIH_OFFSET UNITYSDK_OFFSET(0xC9640D0)
 
-inline static constexpr unsigned int MGMOCEDAKBA_TypeDefinitionIndex = 63981;
+inline static constexpr unsigned int MGMOCEDAKBA_TypeDefinitionIndex = 65158;
 
 	class MGMOCEDAKBA : public ::System::Object
 	{

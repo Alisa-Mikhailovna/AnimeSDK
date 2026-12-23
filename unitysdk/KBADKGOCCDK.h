@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define KBADKGOCCDK_IMJGKLGBHOP_OFFSET UNITYSDK_OFFSET(0xBB74DE0)
-#define KBADKGOCCDK_LEEPLGMNNNH_OFFSET UNITYSDK_OFFSET(0xBB74D20)
+#define KBADKGOCCDK_IMJGKLGBHOP_OFFSET UNITYSDK_OFFSET(0xC2553F0)
+#define KBADKGOCCDK_LEEPLGMNNNH_OFFSET UNITYSDK_OFFSET(0xC255330)
 
-inline static constexpr unsigned int KBADKGOCCDK_TypeDefinitionIndex = 79841;
+inline static constexpr unsigned int KBADKGOCCDK_TypeDefinitionIndex = 81422;
 
 	class KBADKGOCCDK : public ::System::Object
 	{

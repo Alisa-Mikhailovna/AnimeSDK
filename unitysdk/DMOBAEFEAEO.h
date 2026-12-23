@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TransferMahJongLayoutEffect; }
 
-#define DMOBAEFEAEO_CTOR_OFFSET UNITYSDK_OFFSET(0x10640E00)
-#define DMOBAEFEAEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10640E30)
+#define DMOBAEFEAEO_CTOR_OFFSET UNITYSDK_OFFSET(0x11CCB800)
+#define DMOBAEFEAEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11CCB830)
 
-inline static constexpr unsigned int DMOBAEFEAEO_TypeDefinitionIndex = 56911;
+inline static constexpr unsigned int DMOBAEFEAEO_TypeDefinitionIndex = 58040;
 
 	class DMOBAEFEAEO
 	{

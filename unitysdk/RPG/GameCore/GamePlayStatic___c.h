@@ -5,25 +5,25 @@ namespace RPG::GameCore { class StageMonsterRewardItem; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF1C2B10)
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF1C2B50)
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C__GETMONSTERDROPREWARDDATA_B__101_0_OFFSET UNITYSDK_OFFSET(0xF1C2B60)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFB41B50)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFB41B90)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C__GETMONSTERDROPREWARDDATA_B__101_0_OFFSET UNITYSDK_OFFSET(0xFB41BA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GamePlayStatic___c_TypeDefinitionIndex = 60289;
+	inline static constexpr unsigned int GamePlayStatic___c_TypeDefinitionIndex = 61425;
 
 	class GamePlayStatic___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x6DD20);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x6C8D0);
 		}
 
 		static ::System::Comparison_1<::RPG::GameCore::StageMonsterRewardItem*>** StaticGet___9__101_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::StageMonsterRewardItem*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x6DD28);
+			return (::System::Comparison_1<::RPG::GameCore::StageMonsterRewardItem*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x6C8D8);
 		}
 
 		static ::System::Void _cctor()

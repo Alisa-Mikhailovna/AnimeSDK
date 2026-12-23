@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_POWERPOLE_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A2210)
+#define RPG_CLIENT_POWERPOLE_CTOR_OFFSET UNITYSDK_OFFSET(0xF0584C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PowerPole_TypeDefinitionIndex = 73106;
+	inline static constexpr unsigned int PowerPole_TypeDefinitionIndex = 74317;
 
 	class PowerPole : public ::UnityEngine::MonoBehaviour
 	{

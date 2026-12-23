@@ -3,18 +3,18 @@
 #include "unitysdk/BCFDAHOHJEA.h"
 namespace System { class String; }
 
-#define MPBOKMEEHGH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC2F7D90)
-#define MPBOKMEEHGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F7D60)
-#define MPBOKMEEHGH__ONBIND_OFFSET UNITYSDK_OFFSET(0xC2F7950)
+#define MPBOKMEEHGH_CCTOR_OFFSET UNITYSDK_OFFSET(0xCA95BF0)
+#define MPBOKMEEHGH_CTOR_OFFSET UNITYSDK_OFFSET(0xCA95BC0)
+#define MPBOKMEEHGH__ONBIND_OFFSET UNITYSDK_OFFSET(0xCA957A0)
 
-inline static constexpr unsigned int MPBOKMEEHGH_TypeDefinitionIndex = 73482;
+inline static constexpr unsigned int MPBOKMEEHGH_TypeDefinitionIndex = 74693;
 
 	class MPBOKMEEHGH : public ::BCFDAHOHJEA
 	{
 	public:
 		static ::System::String** StaticGet_JFCMCPFPDFP()
 		{
-			return (::System::String**)UnitySDK::FromName("", "MPBOKMEEHGH")->GetStaticField(0x10E80);
+			return (::System::String**)UnitySDK::FromName("", "MPBOKMEEHGH")->GetStaticField(0x13F10);
 		}
 
 		::System::Void _ctor()

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_REWARDPACKPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xE97AEB0)
+#define RPG_CLIENT_REWARDPACKPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xF338040)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RewardPackParams_TypeDefinitionIndex = 61418;
+	inline static constexpr unsigned int RewardPackParams_TypeDefinitionIndex = 62572;
 
 	class RewardPackParams : public ::System::Object
 	{

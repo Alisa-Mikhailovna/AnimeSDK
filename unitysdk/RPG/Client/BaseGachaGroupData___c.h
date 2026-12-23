@@ -5,31 +5,31 @@ namespace RPG::Client { class BaseGachaPoolData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_BASEGACHAGROUPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD1473F0)
-#define RPG_CLIENT_BASEGACHAGROUPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD147430)
-#define RPG_CLIENT_BASEGACHAGROUPDATA___C__ISFEATURECLOSED_B__6_0_OFFSET UNITYSDK_OFFSET(0xD1474D0)
-#define RPG_CLIENT_BASEGACHAGROUPDATA___C__ISVALID_B__5_0_OFFSET UNITYSDK_OFFSET(0xD147440)
+#define RPG_CLIENT_BASEGACHAGROUPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD9E7CC0)
+#define RPG_CLIENT_BASEGACHAGROUPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD9E7D00)
+#define RPG_CLIENT_BASEGACHAGROUPDATA___C__ISFEATURECLOSED_B__6_0_OFFSET UNITYSDK_OFFSET(0xD9E7DA0)
+#define RPG_CLIENT_BASEGACHAGROUPDATA___C__ISVALID_B__5_0_OFFSET UNITYSDK_OFFSET(0xD9E7D10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BaseGachaGroupData___c_TypeDefinitionIndex = 65753;
+	inline static constexpr unsigned int BaseGachaGroupData___c_TypeDefinitionIndex = 66941;
 
 	class BaseGachaGroupData___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::BaseGachaPoolData*, ::System::Boolean>** StaticGet___9__6_0()
+		static ::System::Func_2<::RPG::Client::BaseGachaPoolData*, ::System::Boolean>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::RPG::Client::BaseGachaPoolData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x58FA0);
+			return (::System::Func_2<::RPG::Client::BaseGachaPoolData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x627F0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x58FA8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x627F8);
 		}
 
-		static ::System::Func_2<::RPG::Client::BaseGachaPoolData*, ::System::Boolean>** StaticGet___9__5_0()
+		static ::System::Func_2<::RPG::Client::BaseGachaPoolData*, ::System::Boolean>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::RPG::Client::BaseGachaPoolData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x58FB0);
+			return (::System::Func_2<::RPG::Client::BaseGachaPoolData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x62800);
 		}
 
 		static ::System::Void _cctor()

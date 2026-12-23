@@ -4,18 +4,18 @@
 class GKIDLFGHOPP;
 namespace System { class Object; }
 
-#define GKIDLFGHOPP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7A8D10)
-#define GKIDLFGHOPP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7A8D40)
-#define GKIDLFGHOPP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7A8D50)
+#define GKIDLFGHOPP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206798E0)
+#define GKIDLFGHOPP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20679910)
+#define GKIDLFGHOPP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20679920)
 
-inline static constexpr unsigned int GKIDLFGHOPP___c_TypeDefinitionIndex = 26817;
+inline static constexpr unsigned int GKIDLFGHOPP___c_TypeDefinitionIndex = 27475;
 
 	class GKIDLFGHOPP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x153A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D890);
 		}
 
 		static ::System::Void _cctor()

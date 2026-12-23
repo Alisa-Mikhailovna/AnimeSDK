@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UILayer_TypeDefinitionIndex = 75154;
+	inline static constexpr unsigned int UILayer_TypeDefinitionIndex = 76381;
 
 	enum class UILayer : ::System::Int32
 	{

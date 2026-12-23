@@ -4,14 +4,13 @@
 class DLBGONGJBNC;
 namespace RPG::Client { class MatchThreeGameProp; }
 
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS6_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE6870)
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS6_1___UPDATEPLAYER_B__1_OFFSET UNITYSDK_OFFSET(0xDFEFF90)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS6_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE9A81C0)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS6_1___UPDATEPLAYER_B__1_OFFSET UNITYSDK_OFFSET(0xE9B1890)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass6_1_TypeDefinitionIndex = 67878;
+	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass6_1_TypeDefinitionIndex = 69070;
 
-	template <typename T>
 	class MatchThreeGame___c__DisplayClass6_1 : public ::System::Object
 	{
 	public:

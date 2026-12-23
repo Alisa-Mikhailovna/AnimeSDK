@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_SWORDTRAINING_SWORDTRAININGSTARTSTORYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEC15DE0)
+#define RPG_CLIENT_SWORDTRAINING_SWORDTRAININGSTARTSTORYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF60DD10)
 
 namespace RPG::Client::SwordTraining
 {
-	inline static constexpr unsigned int SwordTrainingStartStoryData_TypeDefinitionIndex = 77378;
+	inline static constexpr unsigned int SwordTrainingStartStoryData_TypeDefinitionIndex = 78622;
 
 	class SwordTrainingStartStoryData : public ::System::Object
 	{

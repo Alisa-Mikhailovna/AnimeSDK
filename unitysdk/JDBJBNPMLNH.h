@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FourRotateVoxel2DPlatformConfig; }
 
-#define JDBJBNPMLNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD56290)
+#define JDBJBNPMLNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCF1F0)
 
-inline static constexpr unsigned int JDBJBNPMLNH_TypeDefinitionIndex = 44167;
+inline static constexpr unsigned int JDBJBNPMLNH_TypeDefinitionIndex = 44825;
 
 	class JDBJBNPMLNH : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarblePhaseType_TypeDefinitionIndex = 11934;
+	inline static constexpr unsigned int MarblePhaseType_TypeDefinitionIndex = 12297;
 
 	enum class MarblePhaseType : ::System::Int32
 	{

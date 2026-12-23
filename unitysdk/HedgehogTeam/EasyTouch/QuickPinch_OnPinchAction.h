@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HEDGEHOGTEAM_EASYTOUCH_QUICKPINCH_ONPINCHACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17599A80)
+#define HEDGEHOGTEAM_EASYTOUCH_QUICKPINCH_ONPINCHACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E93560)
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int QuickPinch_OnPinchAction_TypeDefinitionIndex = 41241;
+	inline static constexpr unsigned int QuickPinch_OnPinchAction_TypeDefinitionIndex = 41899;
 
 	class QuickPinch_OnPinchAction
 	{

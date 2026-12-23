@@ -7,20 +7,20 @@ namespace RPG::GameCore { class GameEntityList; }
 namespace RPG::GameCore { class OpenTimeRewindSnapPageParam; }
 namespace System { class Action; }
 
-#define JPDCGBNGKLL_CCTOR_OFFSET UNITYSDK_OFFSET(0xBAE0260)
-#define JPDCGBNGKLL_FJJELPCBFNE_OFFSET UNITYSDK_OFFSET(0xBADFCB0)
-#define JPDCGBNGKLL_GFDHEJEAAKJ_OFFSET UNITYSDK_OFFSET(0xBADFF10)
-#define JPDCGBNGKLL_IHMOBDGAOMD_OFFSET UNITYSDK_OFFSET(0xBADFD80)
-#define JPDCGBNGKLL_KNOEMFGLKPI_OFFSET UNITYSDK_OFFSET(0xBADFE60)
+#define JPDCGBNGKLL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1D1790)
+#define JPDCGBNGKLL_FJJELPCBFNE_OFFSET UNITYSDK_OFFSET(0xC1D11E0)
+#define JPDCGBNGKLL_GFDHEJEAAKJ_OFFSET UNITYSDK_OFFSET(0xC1D1440)
+#define JPDCGBNGKLL_IHMOBDGAOMD_OFFSET UNITYSDK_OFFSET(0xC1D12B0)
+#define JPDCGBNGKLL_KNOEMFGLKPI_OFFSET UNITYSDK_OFFSET(0xC1D1390)
 
-inline static constexpr unsigned int JPDCGBNGKLL_TypeDefinitionIndex = 62228;
+inline static constexpr unsigned int JPDCGBNGKLL_TypeDefinitionIndex = 63389;
 
 	class JPDCGBNGKLL : public ::System::Object
 	{
 	public:
 		static ::System::Int32* StaticGet_KMFBDEHCLFG()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JPDCGBNGKLL")->GetStaticField(0x65B0);
+			return (::System::Int32*)UnitySDK::FromName("", "JPDCGBNGKLL")->GetStaticField(0x64F0);
 		}
 
 		static ::System::Void _cctor()

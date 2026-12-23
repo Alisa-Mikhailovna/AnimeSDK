@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindState_TypeDefinitionIndex = 24989;
+	inline static constexpr unsigned int TimeRewindState_TypeDefinitionIndex = 25644;
 
 	enum class TimeRewindState : ::System::Int32
 	{

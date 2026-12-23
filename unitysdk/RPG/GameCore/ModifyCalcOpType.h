@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifyCalcOpType_TypeDefinitionIndex = 13606;
+	inline static constexpr unsigned int ModifyCalcOpType_TypeDefinitionIndex = 13972;
 
 	enum class ModifyCalcOpType : ::System::Int32
 	{

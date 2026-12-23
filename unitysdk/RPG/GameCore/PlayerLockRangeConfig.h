@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerLockRangeConfig; }
 
-#define RPG_GAMECORE_PLAYERLOCKRANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB4F5B0)
-#define RPG_GAMECORE_PLAYERLOCKRANGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB4F040)
+#define RPG_GAMECORE_PLAYERLOCKRANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F9B10)
+#define RPG_GAMECORE_PLAYERLOCKRANGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F95A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerLockRangeConfig_TypeDefinitionIndex = 17786;
+	inline static constexpr unsigned int PlayerLockRangeConfig_TypeDefinitionIndex = 18406;
 
 	class PlayerLockRangeConfig : public ::RPG::GameCore::JsonConfig
 	{

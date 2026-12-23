@@ -6,23 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComicDessertForumCommentRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_COMICDESSERTFORUMCOMMENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DC280)
-#define RPG_GAMECORE_COMICDESSERTFORUMCOMMENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7DBF40)
+#define RPG_GAMECORE_COMICDESSERTFORUMCOMMENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69BD30)
+#define RPG_GAMECORE_COMICDESSERTFORUMCOMMENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F69B9F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertForumCommentRow_TypeDefinitionIndex = 11239;
+	inline static constexpr unsigned int ComicDessertForumCommentRow_TypeDefinitionIndex = 11571;
 
 	class ComicDessertForumCommentRow : public ::System::Object
 	{
 	public:
-		::System::String* UserIconPath; // 0x10
-		::System::String* TalkerIconPath; // 0x18
+		::System::String* TalkerIconPath; // 0x10
+		::System::String* UserIconPath; // 0x18
 		::RPG::Client::TextID CommentContent; // 0x20
-		::System::UInt32 ID; // 0x30
+		::System::Boolean IsPlayer; // 0x30
+		::System::Byte _padding0[0x3];
 		::System::UInt32 ParentCommentID; // 0x34
-		::RPG::Client::TextID UserName; // 0x38
-		::System::Boolean IsPlayer; // 0x48
+		::System::UInt32 ID; // 0x38
+		::System::Byte _padding1[0x4];
+		::RPG::Client::TextID UserName; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_COMICDESSERTFORUMCOMMENTROW_CTOR_OFFSET))(this);

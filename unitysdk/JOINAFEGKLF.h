@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define JOINAFEGKLF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E247600)
+#define JOINAFEGKLF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D3220)
 
-inline static constexpr unsigned int JOINAFEGKLF_TypeDefinitionIndex = 10390;
+inline static constexpr unsigned int JOINAFEGKLF_TypeDefinitionIndex = 10681;
 
 	class JOINAFEGKLF : public ::System::Attribute
 	{

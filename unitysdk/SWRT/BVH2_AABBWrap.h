@@ -4,7 +4,7 @@
 
 namespace SWRT
 {
-	inline static constexpr unsigned int BVH2_AABBWrap_TypeDefinitionIndex = 38424;
+	inline static constexpr unsigned int BVH2_AABBWrap_TypeDefinitionIndex = 39084;
 
 	struct alignas(4) BVH2_AABBWrap
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsUIPageOpen; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CINBNAPDDEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FEC40)
-#define CINBNAPDDEM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD8FEC70)
+#define CINBNAPDDEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE560FB0)
+#define CINBNAPDDEM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE560FE0)
 
-inline static constexpr unsigned int CINBNAPDDEM_TypeDefinitionIndex = 53709;
+inline static constexpr unsigned int CINBNAPDDEM_TypeDefinitionIndex = 54837;
 
 	class CINBNAPDDEM
 	{

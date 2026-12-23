@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int DictionaryFormatterBase_5_TypeDefinitionIndex = 7426;
+	inline static constexpr unsigned int DictionaryFormatterBase_5_TypeDefinitionIndex = 7439;
 
 	template <typename T1, typename T2, typename T3, typename T4, typename T5>
 	class DictionaryFormatterBase_5 : public ::System::Object

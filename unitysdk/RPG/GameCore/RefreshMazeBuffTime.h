@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class RefreshMazeBuffTime; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_REFRESHMAZEBUFFTIME_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8ED80)
-#define RPG_GAMECORE_REFRESHMAZEBUFFTIME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB8ED90)
-#define RPG_GAMECORE_REFRESHMAZEBUFFTIME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB8ED50)
+#define RPG_GAMECORE_REFRESHMAZEBUFFTIME_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA66DF0)
+#define RPG_GAMECORE_REFRESHMAZEBUFFTIME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA66E00)
+#define RPG_GAMECORE_REFRESHMAZEBUFFTIME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA66DC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RefreshMazeBuffTime_TypeDefinitionIndex = 20521;
+	inline static constexpr unsigned int RefreshMazeBuffTime_TypeDefinitionIndex = 21168;
 
 	class RefreshMazeBuffTime : public ::RPG::GameCore::TaskConfig
 	{

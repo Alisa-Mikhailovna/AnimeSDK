@@ -5,25 +5,25 @@ namespace RPGTools::RoadGenerator { class TrackSamplePointDetector_SpeedPoint; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF381B80)
-#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF381BC0)
-#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT___C___REBUILDSPEEDPOINTCACHE_B__194_0_OFFSET UNITYSDK_OFFSET(0xF381BD0)
+#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFD55820)
+#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFD55860)
+#define RPGTOOLS_ROADGENERATOR_FOLLOWROADMOVEMENT___C___REBUILDSPEEDPOINTCACHE_B__194_0_OFFSET UNITYSDK_OFFSET(0xFD55870)
 
 namespace RPGTools::RoadGenerator
 {
-	inline static constexpr unsigned int FollowRoadMovement___c_TypeDefinitionIndex = 49921;
+	inline static constexpr unsigned int FollowRoadMovement___c_TypeDefinitionIndex = 50783;
 
 	class FollowRoadMovement___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPGTools.RoadGenerator", "<>c")->GetStaticField(0x73D00);
-		}
-
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__194_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPGTools.RoadGenerator", "<>c")->GetStaticField(0x73D08);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPGTools.RoadGenerator", "<>c")->GetStaticField(0x3200);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPGTools.RoadGenerator", "<>c")->GetStaticField(0x3208);
 		}
 
 		static ::System::Void _cctor()

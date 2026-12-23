@@ -7,17 +7,17 @@ namespace RPG::GameCore { class SO_MoveTo; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TransformComponent; }
 
-#define PHPKNKJCKOA_AAPKNHGHGPA_OFFSET UNITYSDK_OFFSET(0xCB80630)
-#define PHPKNKJCKOA_BFJBKDGAJMO_OFFSET UNITYSDK_OFFSET(0xCB80BF0)
-#define PHPKNKJCKOA_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB80E20)
-#define PHPKNKJCKOA_CTOR_OFFSET UNITYSDK_OFFSET(0xCB804C0)
-#define PHPKNKJCKOA_EBDMKPBFDLB_OFFSET UNITYSDK_OFFSET(0xCB809E0)
-#define PHPKNKJCKOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB80530)
-#define PHPKNKJCKOA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB80CD0)
-#define PHPKNKJCKOA_OOGCMLCLMJF_OFFSET UNITYSDK_OFFSET(0xCB80C40)
-#define PHPKNKJCKOA_TICK_OFFSET UNITYSDK_OFFSET(0xCB80D90)
+#define PHPKNKJCKOA_AAPKNHGHGPA_OFFSET UNITYSDK_OFFSET(0xD39D5E0)
+#define PHPKNKJCKOA_BFJBKDGAJMO_OFFSET UNITYSDK_OFFSET(0xD39DB90)
+#define PHPKNKJCKOA_CCTOR_OFFSET UNITYSDK_OFFSET(0xD39DDC0)
+#define PHPKNKJCKOA_CTOR_OFFSET UNITYSDK_OFFSET(0xD39D470)
+#define PHPKNKJCKOA_EBDMKPBFDLB_OFFSET UNITYSDK_OFFSET(0xD39D990)
+#define PHPKNKJCKOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD39D4E0)
+#define PHPKNKJCKOA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD39DC70)
+#define PHPKNKJCKOA_OOGCMLCLMJF_OFFSET UNITYSDK_OFFSET(0xD39DBE0)
+#define PHPKNKJCKOA_TICK_OFFSET UNITYSDK_OFFSET(0xD39DD30)
 
-inline static constexpr unsigned int PHPKNKJCKOA_TypeDefinitionIndex = 53225;
+inline static constexpr unsigned int PHPKNKJCKOA_TypeDefinitionIndex = 54338;
 
 	class PHPKNKJCKOA
 	{
@@ -26,19 +26,19 @@ inline static constexpr unsigned int PHPKNKJCKOA_TypeDefinitionIndex = 53225;
 		::UnityEngine::Vector3 KOGCFJCMFLD; // 0x48
 		::System::Single NGAEMPHCOAI; // 0x54
 		::UnityEngine::Quaternion MBOJLOPIEEK; // 0x58
-		static ::System::Single* StaticGet_DCIBOJNNDCI()
+		static ::System::Single* StaticGet_OEJOIIMPMDP()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "PHPKNKJCKOA")->GetStaticField(0x15E30);
+			return (::System::Single*)UnitySDK::FromName("", "PHPKNKJCKOA")->GetStaticField(0x16850);
 		}
 
 		static ::System::Single* StaticGet_KJPPFFLLMAB()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "PHPKNKJCKOA")->GetStaticField(0x15E34);
+			return (::System::Single*)UnitySDK::FromName("", "PHPKNKJCKOA")->GetStaticField(0x16854);
 		}
 
-		static ::System::Single* StaticGet_OEJOIIMPMDP()
+		static ::System::Single* StaticGet_DCIBOJNNDCI()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "PHPKNKJCKOA")->GetStaticField(0x15E38);
+			return (::System::Single*)UnitySDK::FromName("", "PHPKNKJCKOA")->GetStaticField(0x16858);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SO_MoveTo* a2)

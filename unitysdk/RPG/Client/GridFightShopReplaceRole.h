@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/GridFightGameModifier.h"
 class NJKFOJJDGGG;
 
-#define RPG_CLIENT_GRIDFIGHTSHOPREPLACEROLE_CTOR_OFFSET UNITYSDK_OFFSET(0xDC7DE60)
+#define RPG_CLIENT_GRIDFIGHTSHOPREPLACEROLE_CTOR_OFFSET UNITYSDK_OFFSET(0xE61EF40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightShopReplaceRole_TypeDefinitionIndex = 66626;
+	inline static constexpr unsigned int GridFightShopReplaceRole_TypeDefinitionIndex = 67818;
 
 	class GridFightShopReplaceRole : public ::RPG::Client::GridFightGameModifier
 	{

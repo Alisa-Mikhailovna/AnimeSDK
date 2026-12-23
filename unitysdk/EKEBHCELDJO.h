@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GKPDKBNFDGM;
 
-#define EKEBHCELDJO_CTOR_OFFSET UNITYSDK_OFFSET(0x164497A0)
-#define EKEBHCELDJO_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0x16449740)
+#define EKEBHCELDJO_CTOR_OFFSET UNITYSDK_OFFSET(0x16F090A0)
+#define EKEBHCELDJO_MJEGFOMAOFH_OFFSET UNITYSDK_OFFSET(0x16F09040)
 
-inline static constexpr unsigned int EKEBHCELDJO_TypeDefinitionIndex = 63364;
+inline static constexpr unsigned int EKEBHCELDJO_TypeDefinitionIndex = 64542;
 
 	class EKEBHCELDJO : public ::System::Object
 	{

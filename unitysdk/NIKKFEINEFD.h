@@ -13,44 +13,44 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define NIKKFEINEFD_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F01D430)
-#define NIKKFEINEFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F01D7A0)
-#define NIKKFEINEFD_CLONE_OFFSET UNITYSDK_OFFSET(0x1F01CF80)
-#define NIKKFEINEFD_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F01CEF0)
-#define NIKKFEINEFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F01CEB0)
-#define NIKKFEINEFD_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F01D130)
-#define NIKKFEINEFD_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F01CFE0)
-#define NIKKFEINEFD_FAEKBILGPCO_OFFSET UNITYSDK_OFFSET(0x1F01CFC0)
-#define NIKKFEINEFD_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F01D260)
-#define NIKKFEINEFD_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1F01CE70)
-#define NIKKFEINEFD_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F01D5E0)
-#define NIKKFEINEFD_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F01D540)
-#define NIKKFEINEFD_NONMHMACDDG_OFFSET UNITYSDK_OFFSET(0x1F01CFD0)
-#define NIKKFEINEFD_OAPIGKOIMJL_OFFSET UNITYSDK_OFFSET(0x1F01CFB0)
-#define NIKKFEINEFD_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F01CEA0)
-#define NIKKFEINEFD_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F01D2D0)
-#define NIKKFEINEFD_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F01D330)
+#define NIKKFEINEFD_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FEDFDA0)
+#define NIKKFEINEFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEE0130)
+#define NIKKFEINEFD_CLONE_OFFSET UNITYSDK_OFFSET(0x1FEDF8F0)
+#define NIKKFEINEFD_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FEDF860)
+#define NIKKFEINEFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEDF820)
+#define NIKKFEINEFD_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FEDFAA0)
+#define NIKKFEINEFD_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FEDF950)
+#define NIKKFEINEFD_FAEKBILGPCO_OFFSET UNITYSDK_OFFSET(0x1FEDF940)
+#define NIKKFEINEFD_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FEDFBC0)
+#define NIKKFEINEFD_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FEDF7E0)
+#define NIKKFEINEFD_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FEDFF70)
+#define NIKKFEINEFD_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FEDFED0)
+#define NIKKFEINEFD_NONMHMACDDG_OFFSET UNITYSDK_OFFSET(0x1FEDF920)
+#define NIKKFEINEFD_OAPIGKOIMJL_OFFSET UNITYSDK_OFFSET(0x1FEDF930)
+#define NIKKFEINEFD_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FEDF810)
+#define NIKKFEINEFD_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FEDFC30)
+#define NIKKFEINEFD_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FEDFC90)
 
-inline static constexpr unsigned int NIKKFEINEFD_TypeDefinitionIndex = 27226;
+inline static constexpr unsigned int NIKKFEINEFD_TypeDefinitionIndex = 27944;
 
 	class NIKKFEINEFD : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::CIEEKOEECHB*>* FGGDAGFFDII; // 0x18
+		::Google::Protobuf::Collections::RepeatedField_1<::CIEEKOEECHB*>* FGGDAGFFDII; // 0x10
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
 		::System::UInt32 NAEACGPKNNH; // 0x20
-		static ::Google::Protobuf::FieldCodec_1<::CIEEKOEECHB*>** StaticGet_LECKOJGONDK()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::CIEEKOEECHB*>**)UnitySDK::FromName("", "NIKKFEINEFD")->GetStaticField(0x6CEC0);
-		}
-
 		static ::Google::Protobuf::MessageParser_1<::NIKKFEINEFD*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::NIKKFEINEFD*>**)UnitySDK::FromName("", "NIKKFEINEFD")->GetStaticField(0x6CEC8);
+			return (::Google::Protobuf::MessageParser_1<::NIKKFEINEFD*>**)UnitySDK::FromName("", "NIKKFEINEFD")->GetStaticField(0x51250);
 		}
 
-		// static const ::System::Object PLDKENJLKME; // 0x0
+		static ::Google::Protobuf::FieldCodec_1<::CIEEKOEECHB*>** StaticGet_LECKOJGONDK()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::CIEEKOEECHB*>**)UnitySDK::FromName("", "NIKKFEINEFD")->GetStaticField(0x51258);
+		}
+
 		// static const ::System::Object ICEKAEFCFNM; // 0x0
+		// static const ::System::Object PLDKENJLKME; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NIKKFEINEFD_CTOR_OFFSET))(this);
@@ -81,6 +81,11 @@ inline static constexpr unsigned int NIKKFEINEFD_TypeDefinitionIndex = 27226;
 			return ((::NIKKFEINEFD*(*)(::PVOID))((::PBYTE)hIl2Cpp + NIKKFEINEFD_CLONE_OFFSET))(this);
 		}
 
+		::Google::Protobuf::Collections::RepeatedField_1<::CIEEKOEECHB*>* NONMHMACDDG()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::CIEEKOEECHB*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NIKKFEINEFD_NONMHMACDDG_OFFSET))(this);
+		}
+
 		::System::UInt32 OAPIGKOIMJL()
 		{
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + NIKKFEINEFD_OAPIGKOIMJL_OFFSET))(this);
@@ -89,11 +94,6 @@ inline static constexpr unsigned int NIKKFEINEFD_TypeDefinitionIndex = 27226;
 		::System::Void FAEKBILGPCO(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NIKKFEINEFD_FAEKBILGPCO_OFFSET))(this, a1);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::CIEEKOEECHB*>* NONMHMACDDG()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::CIEEKOEECHB*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NIKKFEINEFD_NONMHMACDDG_OFFSET))(this);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int InputRangeType_TypeDefinitionIndex = 41802;
+	inline static constexpr unsigned int InputRangeType_TypeDefinitionIndex = 42460;
 
 	enum class InputRangeType : ::System::Int32
 	{

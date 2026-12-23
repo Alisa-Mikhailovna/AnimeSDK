@@ -3,10 +3,10 @@
 class NGAIHLKLKCH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CIBNECOGBOF_CTOR_OFFSET UNITYSDK_OFFSET(0xD8CF120)
-#define CIBNECOGBOF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD8CF150)
+#define CIBNECOGBOF_CTOR_OFFSET UNITYSDK_OFFSET(0xE2C0D90)
+#define CIBNECOGBOF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE2C0DC0)
 
-inline static constexpr unsigned int CIBNECOGBOF_TypeDefinitionIndex = 59693;
+inline static constexpr unsigned int CIBNECOGBOF_TypeDefinitionIndex = 60827;
 
 	class CIBNECOGBOF
 	{

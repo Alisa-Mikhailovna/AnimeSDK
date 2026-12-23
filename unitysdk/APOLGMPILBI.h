@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class MDIHMNFMNBH;
 
-#define APOLGMPILBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA2E1D0)
+#define APOLGMPILBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E87A000)
 
-inline static constexpr unsigned int APOLGMPILBI_TypeDefinitionIndex = 44793;
+inline static constexpr unsigned int APOLGMPILBI_TypeDefinitionIndex = 45490;
 
 	class APOLGMPILBI : public ::System::Object
 	{

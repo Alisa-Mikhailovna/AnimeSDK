@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Runtime/Remoting/ProviderData.h"
 
-#define SYSTEM_RUNTIME_REMOTING_FORMATTERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4604C0)
+#define SYSTEM_RUNTIME_REMOTING_FORMATTERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E29FC40)
 
 namespace System::Runtime::Remoting
 {

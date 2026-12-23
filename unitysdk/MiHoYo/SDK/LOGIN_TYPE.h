@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int LOGIN_TYPE_TypeDefinitionIndex = 8099;
+	inline static constexpr unsigned int LOGIN_TYPE_TypeDefinitionIndex = 8143;
 
 	enum class LOGIN_TYPE : ::System::Int32
 	{
@@ -26,5 +26,6 @@ namespace MiHoYo::SDK
 		AuthTicket = 16,
 		HUAWEI = 17,
 		Kid = 18,
+		DISCORD = 19,
 	};
 }

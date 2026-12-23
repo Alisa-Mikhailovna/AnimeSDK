@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ChimeraDuelChimeraPresetRow; }
 
-#define BBBEMIEOGAG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D070C0)
-#define BBBEMIEOGAG_FMHKLHAKMKO_OFFSET UNITYSDK_OFFSET(0x16D07080)
-#define BBBEMIEOGAG_GET__ROW_OFFSET UNITYSDK_OFFSET(0x16D07070)
+#define BBBEMIEOGAG_CTOR_OFFSET UNITYSDK_OFFSET(0x17964A30)
+#define BBBEMIEOGAG_FMHKLHAKMKO_OFFSET UNITYSDK_OFFSET(0x179649F0)
+#define BBBEMIEOGAG_GET__ROW_OFFSET UNITYSDK_OFFSET(0x179649E0)
 
-inline static constexpr unsigned int BBBEMIEOGAG_TypeDefinitionIndex = 64793;
+inline static constexpr unsigned int BBBEMIEOGAG_TypeDefinitionIndex = 65977;
 
 	class BBBEMIEOGAG : public ::System::Object
 	{

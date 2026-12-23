@@ -4,19 +4,19 @@
 class BMEBMENDJGA;
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define BMEBMENDJGA_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0xC4314C0)
-#define BMEBMENDJGA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC431380)
-#define BMEBMENDJGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4314B0)
+#define BMEBMENDJGA_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0xCE0A7B0)
+#define BMEBMENDJGA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCE0A660)
+#define BMEBMENDJGA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE0A7A0)
 
-inline static constexpr unsigned int BMEBMENDJGA_TypeDefinitionIndex = 80471;
+inline static constexpr unsigned int BMEBMENDJGA_TypeDefinitionIndex = 82052;
 
 	class BMEBMENDJGA : public ::System::Object
 	{
 	public:
 		::System::Int32 AALKFOHEIMI; // 0x10
-		::System::UInt32 PHFMCACHFIJ; // 0x14
+		::System::Int32 ALMKIPNHAFM; // 0x14
 		::System::Int32 KOPFHOPKFMH; // 0x18
-		::System::Int32 ALMKIPNHAFM; // 0x1C
+		::System::UInt32 PHFMCACHFIJ; // 0x1C
 		::System::Int32 MGLGPNNMKLH; // 0x20
 		::System::Void _ctor()
 		{

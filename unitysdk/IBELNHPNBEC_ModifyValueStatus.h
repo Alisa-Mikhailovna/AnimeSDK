@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IBELNHPNBEC_ModifyValueStatus_TypeDefinitionIndex = 73558;
+inline static constexpr unsigned int IBELNHPNBEC_ModifyValueStatus_TypeDefinitionIndex = 74769;
 
 	enum class IBELNHPNBEC_ModifyValueStatus : ::System::Int32
 	{

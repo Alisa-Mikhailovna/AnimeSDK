@@ -7,9 +7,9 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Runtime::Serialization::Formatters::Binary { class __BinaryWriter; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D49C280)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL_DUMP_OFFSET UNITYSDK_OFFSET(0x1D49C270)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL_WRITE_OFFSET UNITYSDK_OFFSET(0x1D49B580)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2DB830)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL_DUMP_OFFSET UNITYSDK_OFFSET(0x1E2DB820)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODCALL_WRITE_OFFSET UNITYSDK_OFFSET(0x1E2DAB30)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -18,11 +18,11 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class BinaryMethodCall : public ::System::Object
 	{
 	public:
-		::System::String* typeName; // 0x10
-		::System::Object* callContext; // 0x18
-		::Il2CppArray<::System::Type*>* argTypes; // 0x20
-		::System::String* methodName; // 0x28
-		::Il2CppArray<::System::Object*>* args; // 0x30
+		::Il2CppArray<::System::Object*>* args; // 0x10
+		::System::String* methodName; // 0x18
+		::System::Object* callContext; // 0x20
+		::System::String* typeName; // 0x28
+		::Il2CppArray<::System::Type*>* argTypes; // 0x30
 		::System::Runtime::Serialization::Formatters::Binary::MessageEnum messageEnum; // 0x38
 		::System::Boolean bArgsPrimitive; // 0x3C
 		::System::Void _ctor()

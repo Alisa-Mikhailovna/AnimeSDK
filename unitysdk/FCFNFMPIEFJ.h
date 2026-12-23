@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define FCFNFMPIEFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x165D2FF0)
+#define FCFNFMPIEFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x170F0BD0)
 
-inline static constexpr unsigned int FCFNFMPIEFJ_TypeDefinitionIndex = 83358;
+inline static constexpr unsigned int FCFNFMPIEFJ_TypeDefinitionIndex = 85285;
 
 	class FCFNFMPIEFJ : public ::System::Object
 	{

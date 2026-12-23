@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JAMLOIADIDB_CTOR_OFFSET UNITYSDK_OFFSET(0xB894170)
-#define JAMLOIADIDB_GET_SHOWBG_OFFSET UNITYSDK_OFFSET(0xB894150)
-#define JAMLOIADIDB_SET_SHOWBG_OFFSET UNITYSDK_OFFSET(0xB894160)
+#define JAMLOIADIDB_CTOR_OFFSET UNITYSDK_OFFSET(0xBF69630)
+#define JAMLOIADIDB_GET_SHOWBG_OFFSET UNITYSDK_OFFSET(0xBF69610)
+#define JAMLOIADIDB_SET_SHOWBG_OFFSET UNITYSDK_OFFSET(0xBF69620)
 
-inline static constexpr unsigned int JAMLOIADIDB_TypeDefinitionIndex = 81912;
+inline static constexpr unsigned int JAMLOIADIDB_TypeDefinitionIndex = 83817;
 
 	class JAMLOIADIDB : public ::System::Object
 	{

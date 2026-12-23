@@ -1,15 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MLHMKFMJKHD_TypeDefinitionIndex = 35547;
+inline static constexpr unsigned int MLHMKFMJKHD_TypeDefinitionIndex = 36305;
 
 	enum class MLHMKFMJKHD : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		IFIMNKDJOID = 3871,
-		HJGOLKMNBHL = 3887,
-		IPONEPLMCBI = 3874,
-		JLAEJCGNFBK = 3831,
-		CCMGEHOGJIM = 3819,
-		HEENPFACDCA = 3805,
+		IPONEPLMCBI = 3883,
+		IFIMNKDJOID = 3833,
+		HJGOLKMNBHL = 3842,
+		CCMGEHOGJIM = 3854,
+		JLAEJCGNFBK = 3896,
+		HEENPFACDCA = 3873,
 	};

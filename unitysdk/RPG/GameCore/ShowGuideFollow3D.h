@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_GAMECORE_SHOWGUIDEFOLLOW3D_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF04C0)
-#define RPG_GAMECORE_SHOWGUIDEFOLLOW3D_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1ECF04D0)
-#define RPG_GAMECORE_SHOWGUIDEFOLLOW3D_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECF0490)
+#define RPG_GAMECORE_SHOWGUIDEFOLLOW3D_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC37E40)
+#define RPG_GAMECORE_SHOWGUIDEFOLLOW3D_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1FC37E50)
+#define RPG_GAMECORE_SHOWGUIDEFOLLOW3D_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC37E10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowGuideFollow3D_TypeDefinitionIndex = 24798;
+	inline static constexpr unsigned int ShowGuideFollow3D_TypeDefinitionIndex = 25450;
 
 	class ShowGuideFollow3D : public ::RPG::GameCore::TaskConfig
 	{

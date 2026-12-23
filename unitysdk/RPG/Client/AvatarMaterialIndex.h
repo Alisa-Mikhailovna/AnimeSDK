@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarMaterialIndex_TypeDefinitionIndex = 61379;
+	inline static constexpr unsigned int AvatarMaterialIndex_TypeDefinitionIndex = 62516;
 
 	enum class AvatarMaterialIndex : ::System::Int32
 	{

@@ -1,28 +1,29 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/GridFightTraitSourceMask.h"
 #include "unitysdk/RPG/GameCore/PredicateConfig.h"
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ByGridFightHasSameTrait; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace SimpleJSON { class JSONNode; }
 
-#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E705D80)
-#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1E706050)
-#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E706010)
-#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E705D90)
-#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E705D40)
+#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5B4870)
+#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1F5B4B60)
+#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F5B4B20)
+#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F5B4880)
+#define RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F5B4830)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ByGridFightHasSameTrait_TypeDefinitionIndex = 22933;
+	inline static constexpr unsigned int ByGridFightHasSameTrait_TypeDefinitionIndex = 23581;
 
 	class ByGridFightHasSameTrait : public ::RPG::GameCore::PredicateConfig
 	{
 	public:
 		::RPG::GameCore::TargetEvaluator* TargetType1; // 0x20
 		::RPG::GameCore::TargetEvaluator* TargetType2; // 0x28
-		::System::Boolean IncludeOtherEffect; // 0x30
-		::System::Boolean IncludeInactiveTrait; // 0x31
+		::RPG::GameCore::GridFightTraitSourceMask TraitSourceMask; // 0x30
+		::System::Boolean IncludeInactiveTrait; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BYGRIDFIGHTHASSAMETRAIT_CTOR_OFFSET))(this);

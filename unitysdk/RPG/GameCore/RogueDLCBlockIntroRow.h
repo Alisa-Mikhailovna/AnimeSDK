@@ -7,25 +7,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCBlockIntroRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEDLCBLOCKINTROROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC04CF0)
-#define RPG_GAMECORE_ROGUEDLCBLOCKINTROROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC04480)
+#define RPG_GAMECORE_ROGUEDLCBLOCKINTROROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAABF90)
+#define RPG_GAMECORE_ROGUEDLCBLOCKINTROROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAAB720)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCBlockIntroRow_TypeDefinitionIndex = 14939;
+	inline static constexpr unsigned int RogueDLCBlockIntroRow_TypeDefinitionIndex = 15307;
 
 	class RogueDLCBlockIntroRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::RogueSubMode>* SubType; // 0x10
-		::System::String* BlockIntroIcon; // 0x18
+		::System::String* BlockIntroIcon; // 0x10
+		::Il2CppArray<::RPG::GameCore::RogueSubMode>* SubType; // 0x18
 		::System::String* BlockTypeChessBoardColor; // 0x20
-		::System::UInt32 BlockIntroID; // 0x28
-		::System::UInt32 Sort; // 0x2C
-		::System::UInt32 IntroGroup; // 0x30
+		::RPG::Client::TextID BlockIntroDesc; // 0x28
+		::System::UInt32 Sort; // 0x38
+		::System::UInt32 IntroGroup; // 0x3C
+		::System::UInt32 BlockIntroID; // 0x40
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID BlockIntroName; // 0x38
-		::RPG::Client::TextID BlockIntroDesc; // 0x48
+		::RPG::Client::TextID BlockIntroName; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEDLCBLOCKINTROROW_CTOR_OFFSET))(this);

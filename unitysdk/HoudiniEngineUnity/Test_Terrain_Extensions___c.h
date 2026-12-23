@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace UnityEngine { class Terrain; }
 
-#define HOUDINIENGINEUNITY_TEST_TERRAIN_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB3FAA0)
-#define HOUDINIENGINEUNITY_TEST_TERRAIN_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB3FAE0)
-#define HOUDINIENGINEUNITY_TEST_TERRAIN_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1CB3FAF0)
-#define HOUDINIENGINEUNITY_TEST_TERRAIN_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1CB3FB30)
+#define HOUDINIENGINEUNITY_TEST_TERRAIN_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D95B0D0)
+#define HOUDINIENGINEUNITY_TEST_TERRAIN_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D95B110)
+#define HOUDINIENGINEUNITY_TEST_TERRAIN_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D95B120)
+#define HOUDINIENGINEUNITY_TEST_TERRAIN_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D95B160)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Terrain_Extensions___c_TypeDefinitionIndex = 41740;
+	inline static constexpr unsigned int Test_Terrain_Extensions___c_TypeDefinitionIndex = 42398;
 
 	class Test_Terrain_Extensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Converter_2<::UnityEngine::Terrain*, ::HoudiniEngineUnity::Test_Terrain*>** StaticGet___9__2_0()
+		static ::System::Converter_2<::UnityEngine::Terrain*, ::HoudiniEngineUnity::Test_Terrain*>** StaticGet___9__1_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Terrain*, ::HoudiniEngineUnity::Test_Terrain*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68EA0);
+			return (::System::Converter_2<::UnityEngine::Terrain*, ::HoudiniEngineUnity::Test_Terrain*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39C90);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68EA8);
+			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39C98);
 		}
 
-		static ::System::Converter_2<::UnityEngine::Terrain*, ::HoudiniEngineUnity::Test_Terrain*>** StaticGet___9__1_0()
+		static ::System::Converter_2<::UnityEngine::Terrain*, ::HoudiniEngineUnity::Test_Terrain*>** StaticGet___9__2_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Terrain*, ::HoudiniEngineUnity::Test_Terrain*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68EB0);
+			return (::System::Converter_2<::UnityEngine::Terrain*, ::HoudiniEngineUnity::Test_Terrain*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39CA0);
 		}
 
 		static ::System::Void _cctor()

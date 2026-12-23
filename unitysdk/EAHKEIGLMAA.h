@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetReverse; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EAHKEIGLMAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1346ACC0)
-#define EAHKEIGLMAA_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x1346ACE0)
+#define EAHKEIGLMAA_CTOR_OFFSET UNITYSDK_OFFSET(0x14B07470)
+#define EAHKEIGLMAA_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x14B07490)
 
-inline static constexpr unsigned int EAHKEIGLMAA_TypeDefinitionIndex = 60483;
+inline static constexpr unsigned int EAHKEIGLMAA_TypeDefinitionIndex = 61619;
 
 	class EAHKEIGLMAA
 	{

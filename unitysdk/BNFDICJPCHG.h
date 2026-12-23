@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define BNFDICJPCHG_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
-#define BNFDICJPCHG_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2A3B0)
+#define BNFDICJPCHG_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
+#define BNFDICJPCHG_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2CAA0)
 
-inline static constexpr unsigned int BNFDICJPCHG_TypeDefinitionIndex = 69378;
+inline static constexpr unsigned int BNFDICJPCHG_TypeDefinitionIndex = 70579;
 
 	struct alignas(4) BNFDICJPCHG
 	{

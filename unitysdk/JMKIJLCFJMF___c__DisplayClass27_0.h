@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LittleGame::RoadRash { class RoadRashAbilityValueModifer; }
 
-#define JMKIJLCFJMF___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA99810)
-#define JMKIJLCFJMF___C__DISPLAYCLASS27_0___REMOVEMAXSPEEDMODIFIER_B__0_OFFSET UNITYSDK_OFFSET(0xBA99820)
+#define JMKIJLCFJMF___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC189CE0)
+#define JMKIJLCFJMF___C__DISPLAYCLASS27_0___REMOVEMAXSPEEDMODIFIER_B__0_OFFSET UNITYSDK_OFFSET(0xC189CF0)
 
-inline static constexpr unsigned int JMKIJLCFJMF___c__DisplayClass27_0_TypeDefinitionIndex = 59680;
+inline static constexpr unsigned int JMKIJLCFJMF___c__DisplayClass27_0_TypeDefinitionIndex = 60814;
 
 	class JMKIJLCFJMF___c__DisplayClass27_0 : public ::System::Object
 	{

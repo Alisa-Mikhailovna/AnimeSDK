@@ -4,18 +4,18 @@
 class CFNEMEIDMID;
 namespace System { class Object; }
 
-#define CFNEMEIDMID___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F36F060)
-#define CFNEMEIDMID___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F36F0A0)
-#define CFNEMEIDMID___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F36F0B0)
+#define CFNEMEIDMID___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2023C710)
+#define CFNEMEIDMID___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2023C750)
+#define CFNEMEIDMID___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2023C760)
 
-inline static constexpr unsigned int CFNEMEIDMID___c_TypeDefinitionIndex = 29519;
+inline static constexpr unsigned int CFNEMEIDMID___c_TypeDefinitionIndex = 30279;
 
 	class CFNEMEIDMID___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xAA50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58340);
 		}
 
 		static ::System::Void _cctor()

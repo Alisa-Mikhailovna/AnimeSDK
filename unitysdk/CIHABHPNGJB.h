@@ -6,11 +6,11 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CIHABHPNGJB_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E2B30)
-#define CIHABHPNGJB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD8E2B80)
-#define CIHABHPNGJB_HHIHNBDLEOJ_OFFSET UNITYSDK_OFFSET(0xD8E2DC0)
+#define CIHABHPNGJB_CTOR_OFFSET UNITYSDK_OFFSET(0xE2D5040)
+#define CIHABHPNGJB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE2D50B0)
+#define CIHABHPNGJB_HHIHNBDLEOJ_OFFSET UNITYSDK_OFFSET(0xE2D5330)
 
-inline static constexpr unsigned int CIHABHPNGJB_TypeDefinitionIndex = 60379;
+inline static constexpr unsigned int CIHABHPNGJB_TypeDefinitionIndex = 61515;
 
 	class CIHABHPNGJB
 	{

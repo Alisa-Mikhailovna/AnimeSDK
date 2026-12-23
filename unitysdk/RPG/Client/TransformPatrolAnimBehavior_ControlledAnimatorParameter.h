@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TransformPatrolAnimBehavior_ControlledAnimatorParameter_TypeDefinitionIndex = 72307;
+	inline static constexpr unsigned int TransformPatrolAnimBehavior_ControlledAnimatorParameter_TypeDefinitionIndex = 73522;
 
 	enum class TransformPatrolAnimBehavior_ControlledAnimatorParameter : ::System::Int32
 	{

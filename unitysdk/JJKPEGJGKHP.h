@@ -4,10 +4,10 @@ class BNFDPCPAELE;
 namespace RPG::Client { class Stage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJKPEGJGKHP_CTOR_OFFSET UNITYSDK_OFFSET(0xBA2ABB0)
-#define JJKPEGJGKHP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA2ABE0)
+#define JJKPEGJGKHP_CTOR_OFFSET UNITYSDK_OFFSET(0xC113640)
+#define JJKPEGJGKHP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC113670)
 
-inline static constexpr unsigned int JJKPEGJGKHP_TypeDefinitionIndex = 59841;
+inline static constexpr unsigned int JJKPEGJGKHP_TypeDefinitionIndex = 60975;
 
 	class JJKPEGJGKHP
 	{

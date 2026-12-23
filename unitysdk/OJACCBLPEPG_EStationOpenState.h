@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OJACCBLPEPG_EStationOpenState_TypeDefinitionIndex = 61101;
+inline static constexpr unsigned int OJACCBLPEPG_EStationOpenState_TypeDefinitionIndex = 62238;
 
 	enum class OJACCBLPEPG_EStationOpenState : ::System::Int32
 	{

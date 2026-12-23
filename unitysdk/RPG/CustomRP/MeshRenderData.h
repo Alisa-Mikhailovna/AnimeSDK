@@ -5,20 +5,20 @@ namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CUSTOMRP_MESHRENDERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDEE40)
-#define RPG_CUSTOMRP_MESHRENDERDATA_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x1DDDEDD0)
-#define RPG_CUSTOMRP_MESHRENDERDATA_RESET_OFFSET UNITYSDK_OFFSET(0x1DDDEE30)
+#define RPG_CUSTOMRP_MESHRENDERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC46AB0)
+#define RPG_CUSTOMRP_MESHRENDERDATA_GET_ISVALID_OFFSET UNITYSDK_OFFSET(0x1EC46A40)
+#define RPG_CUSTOMRP_MESHRENDERDATA_RESET_OFFSET UNITYSDK_OFFSET(0x1EC46AA0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MeshRenderData_TypeDefinitionIndex = 38833;
+	inline static constexpr unsigned int MeshRenderData_TypeDefinitionIndex = 39492;
 
 	class MeshRenderData : public ::System::Object
 	{
 	public:
-		::UnityEngine::MeshFilter* Mf; // 0x10
-		::UnityEngine::Transform* Trans; // 0x18
-		::UnityEngine::MeshRenderer* Mr; // 0x20
+		::UnityEngine::Transform* Trans; // 0x10
+		::UnityEngine::MeshRenderer* Mr; // 0x18
+		::UnityEngine::MeshFilter* Mf; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_MESHRENDERDATA_CTOR_OFFSET))(this);

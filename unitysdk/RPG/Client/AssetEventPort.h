@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AssetEventPort_TypeDefinitionIndex = 42370;
+	inline static constexpr unsigned int AssetEventPort_TypeDefinitionIndex = 43015;
 
 	enum class AssetEventPort : ::System::Int32
 	{

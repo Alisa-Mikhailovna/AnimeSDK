@@ -4,10 +4,10 @@
 class FBKGNHKJOPJ;
 namespace RPG::Client { class UIController; }
 
-#define FBKGNHKJOPJ___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x165BA620)
-#define FBKGNHKJOPJ___C__DISPLAYCLASS9_0___SHOWLAST_B__1_OFFSET UNITYSDK_OFFSET(0x165BA7E0)
+#define FBKGNHKJOPJ___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x170D7910)
+#define FBKGNHKJOPJ___C__DISPLAYCLASS9_0___SHOWLAST_B__1_OFFSET UNITYSDK_OFFSET(0x170D7AD0)
 
-inline static constexpr unsigned int FBKGNHKJOPJ___c__DisplayClass9_0_TypeDefinitionIndex = 75159;
+inline static constexpr unsigned int FBKGNHKJOPJ___c__DisplayClass9_0_TypeDefinitionIndex = 76386;
 
 	class FBKGNHKJOPJ___c__DisplayClass9_0 : public ::System::Object
 	{

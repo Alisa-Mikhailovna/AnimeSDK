@@ -5,23 +5,23 @@ class GDADEGMMPPD;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define KPEKFHGKGFN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE0A470)
-#define KPEKFHGKGFN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBE0A4B0)
-#define KPEKFHGKGFN___C__GETSHOWSPONSORS_B__5_0_OFFSET UNITYSDK_OFFSET(0xBE0A4C0)
+#define KPEKFHGKGFN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC575AD0)
+#define KPEKFHGKGFN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC575B10)
+#define KPEKFHGKGFN___C__GETSHOWSPONSORS_B__5_0_OFFSET UNITYSDK_OFFSET(0xC575B20)
 
-inline static constexpr unsigned int KPEKFHGKGFN___c_TypeDefinitionIndex = 83116;
+inline static constexpr unsigned int KPEKFHGKGFN___c_TypeDefinitionIndex = 85024;
 
 	class KPEKFHGKGFN___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::GDADEGMMPPD*>** StaticGet___9__5_0()
-		{
-			return (::System::Comparison_1<::GDADEGMMPPD*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5EB50);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5EB58);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4EA00);
+		}
+
+		static ::System::Comparison_1<::GDADEGMMPPD*>** StaticGet___9__5_0()
+		{
+			return (::System::Comparison_1<::GDADEGMMPPD*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4EA08);
 		}
 
 		static ::System::Void _cctor()

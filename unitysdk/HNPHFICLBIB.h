@@ -4,15 +4,15 @@
 class BACCOPOCMPC;
 namespace RPG::GameCore { class GameEntity; }
 
-#define HNPHFICLBIB_CTOR_OFFSET UNITYSDK_OFFSET(0x16D47A40)
+#define HNPHFICLBIB_CTOR_OFFSET UNITYSDK_OFFSET(0x17888A70)
 
-inline static constexpr unsigned int HNPHFICLBIB_TypeDefinitionIndex = 58303;
+inline static constexpr unsigned int HNPHFICLBIB_TypeDefinitionIndex = 59435;
 
 	class HNPHFICLBIB : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x10
-		::BACCOPOCMPC* GMFMGOKJCKP; // 0x18
+		::BACCOPOCMPC* GMFMGOKJCKP; // 0x10
+		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x18
 		::System::UInt32 PCCCKLNCLHB; // 0x20
 		::System::Void _ctor()
 		{

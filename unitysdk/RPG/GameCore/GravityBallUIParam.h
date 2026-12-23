@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_GAMECORE_GRAVITYBALLUIPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF1C9670)
+#define RPG_GAMECORE_GRAVITYBALLUIPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFB47AA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GravityBallUIParam_TypeDefinitionIndex = 54068;
+	inline static constexpr unsigned int GravityBallUIParam_TypeDefinitionIndex = 55197;
 
 	class GravityBallUIParam : public ::System::Object
 	{

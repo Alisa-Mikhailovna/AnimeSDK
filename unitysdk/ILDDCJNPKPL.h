@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class JEDPJHPMPJB;
 
-#define ILDDCJNPKPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1747D550)
-#define ILDDCJNPKPL_GET_RULE_OFFSET UNITYSDK_OFFSET(0x1747D560)
+#define ILDDCJNPKPL_CTOR_OFFSET UNITYSDK_OFFSET(0xBE51B30)
+#define ILDDCJNPKPL_GET_RULE_OFFSET UNITYSDK_OFFSET(0xBE51B40)
 
-inline static constexpr unsigned int ILDDCJNPKPL_TypeDefinitionIndex = 83494;
+inline static constexpr unsigned int ILDDCJNPKPL_TypeDefinitionIndex = 85421;
 
 	class ILDDCJNPKPL : public ::System::Object
 	{

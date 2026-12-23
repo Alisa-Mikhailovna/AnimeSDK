@@ -4,17 +4,17 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define AGIFGJHLPCO_CTOR_OFFSET UNITYSDK_OFFSET(0xD5EA430)
-#define AGIFGJHLPCO_MIFJNPKACOB_OFFSET UNITYSDK_OFFSET(0xD5E9FE0)
+#define AGIFGJHLPCO_CTOR_OFFSET UNITYSDK_OFFSET(0xF568D80)
+#define AGIFGJHLPCO_MIFJNPKACOB_OFFSET UNITYSDK_OFFSET(0xF568930)
 
-inline static constexpr unsigned int AGIFGJHLPCO_TypeDefinitionIndex = 69851;
+inline static constexpr unsigned int AGIFGJHLPCO_TypeDefinitionIndex = 71052;
 
 	class AGIFGJHLPCO : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_FPNHGIOHNPA()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)UnitySDK::FromName("", "AGIFGJHLPCO")->GetStaticField(0x4B8D0);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)UnitySDK::FromName("", "AGIFGJHLPCO")->GetStaticField(0x283A0);
 		}
 
 		::System::Void _ctor()

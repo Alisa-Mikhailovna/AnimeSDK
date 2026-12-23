@@ -4,19 +4,19 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define RPG_CUSTOMRP_TRACKBALLATTRIBUTE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DE20770)
-#define RPG_CUSTOMRP_TRACKBALLATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE20750)
+#define RPG_CUSTOMRP_TRACKBALLATTRIBUTE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EC87F40)
+#define RPG_CUSTOMRP_TRACKBALLATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC87F20)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int TrackballAttribute_TypeDefinitionIndex = 38689;
+	inline static constexpr unsigned int TrackballAttribute_TypeDefinitionIndex = 39349;
 
 	class TrackballAttribute : public ::System::Attribute
 	{
 	public:
-		::System::Single SliderMax; // 0x10
-		::System::Single SliderMin; // 0x14
-		::UnityEngine::Vector4 DefaultValue; // 0x18
+		::System::Single SliderMin; // 0x10
+		::UnityEngine::Vector4 DefaultValue; // 0x14
+		::System::Single SliderMax; // 0x24
 		::RPG::CustomRP::TrackballAttribute_Mode mode; // 0x28
 		::System::Void _ctor(::RPG::CustomRP::TrackballAttribute_Mode a1)
 		{

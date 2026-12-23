@@ -5,16 +5,16 @@
 class ACLMDNMDHLE;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LHIMBLCIHBN_CTOR_OFFSET UNITYSDK_OFFSET(0xBF4C200)
-#define LHIMBLCIHBN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBF4C160)
+#define LHIMBLCIHBN_CTOR_OFFSET UNITYSDK_OFFSET(0xC6AAE90)
+#define LHIMBLCIHBN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC6AADF0)
 
-inline static constexpr unsigned int LHIMBLCIHBN_TypeDefinitionIndex = 57304;
+inline static constexpr unsigned int LHIMBLCIHBN_TypeDefinitionIndex = 58434;
 
 	class LHIMBLCIHBN : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::ACLMDNMDHLE*>* AGMDLHDNBGK; // 0x10
-		::ACLMDNMDHLE* IBAADNINFCG; // 0x18
+		::ACLMDNMDHLE* IBAADNINFCG; // 0x10
+		::System::Collections::Generic::List_1<::ACLMDNMDHLE*>* AGMDLHDNBGK; // 0x18
 		::RPG::GameCore::FateTraitType FBFCPNADPKB; // 0x20
 		::System::Void _ctor()
 		{

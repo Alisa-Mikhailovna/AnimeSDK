@@ -7,29 +7,29 @@
 namespace RPG::GameCore { class AdventureCharacterController; }
 namespace RPG::GameCore { class FreeStyleComponent; }
 
-#define NKPNJJMCJNB_CTOR_OFFSET UNITYSDK_OFFSET(0xC531EF0)
-#define NKPNJJMCJNB_EPJFIHHDMAK_OFFSET UNITYSDK_OFFSET(0xC531D80)
-#define NKPNJJMCJNB_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC5315B0)
-#define NKPNJJMCJNB_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC4F2710)
-#define NKPNJJMCJNB_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0xC5318A0)
-#define NKPNJJMCJNB_MGJLINFADJK_OFFSET UNITYSDK_OFFSET(0xC531E10)
-#define NKPNJJMCJNB_PODJJPBKLDC_OFFSET UNITYSDK_OFFSET(0xC531EA0)
+#define NKPNJJMCJNB_CTOR_OFFSET UNITYSDK_OFFSET(0xCCE3DB0)
+#define NKPNJJMCJNB_EPJFIHHDMAK_OFFSET UNITYSDK_OFFSET(0xCCE3C40)
+#define NKPNJJMCJNB_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xCCE3480)
+#define NKPNJJMCJNB_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCCE3340)
+#define NKPNJJMCJNB_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0xCCE3760)
+#define NKPNJJMCJNB_MGJLINFADJK_OFFSET UNITYSDK_OFFSET(0xCCE3CD0)
+#define NKPNJJMCJNB_PODJJPBKLDC_OFFSET UNITYSDK_OFFSET(0xCCE3D60)
 
-inline static constexpr unsigned int NKPNJJMCJNB_TypeDefinitionIndex = 58211;
+inline static constexpr unsigned int NKPNJJMCJNB_TypeDefinitionIndex = 59343;
 
 	class NKPNJJMCJNB : public ::ADKFPNMPIDD
 	{
 	public:
 		::RPG::GameCore::FreeStyleComponent* KADINPKIGIB; // 0x28
 		::RPG::GameCore::AdventureCharacterController* CACEADPJLPB; // 0x30
-		::System::UInt32 EBJLPAFFKOM; // 0x38
-		::System::Single HBDJCFFDGDD; // 0x3C
-		::System::Nullable_1<::UnityEngine::Quaternion> HACHBGJADBI; // 0x40
-		::System::Byte _padding0[0xC];
-		::System::Nullable_1<::UnityEngine::Vector3> HGCCAGKEONO; // 0x54
-		::System::Byte _padding1[0x8];
-		::System::Single HDKKECHDBCN; // 0x64
-		::System::Boolean OAPHDBCJOPJ; // 0x68
+		::System::Boolean OAPHDBCJOPJ; // 0x38
+		::System::Byte _padding0[0x3];
+		::System::Single HDKKECHDBCN; // 0x3C
+		::System::Single HBDJCFFDGDD; // 0x40
+		::System::Nullable_1<::UnityEngine::Quaternion> HACHBGJADBI; // 0x44
+		::System::Byte _padding1[0xC];
+		::System::UInt32 EBJLPAFFKOM; // 0x58
+		::System::Nullable_1<::UnityEngine::Vector3> HGCCAGKEONO; // 0x5C
 		// static const ::System::Object FOJFHNENCHJ; // 0x0
 		// static const ::System::Object DGBGMMKGMHF; // 0x0
 		::System::Void _ctor()

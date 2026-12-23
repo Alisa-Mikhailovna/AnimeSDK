@@ -4,12 +4,12 @@
 namespace RPG::Client { class MissionChronicleSubPathData; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_MISSIONCHRONICLEMAINPATHDATA___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE15C650)
-#define RPG_CLIENT_MISSIONCHRONICLEMAINPATHDATA___C__DISPLAYCLASS27_0___SETCONNECTIONWAYDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE15D090)
+#define RPG_CLIENT_MISSIONCHRONICLEMAINPATHDATA___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEB0F170)
+#define RPG_CLIENT_MISSIONCHRONICLEMAINPATHDATA___C__DISPLAYCLASS27_0___SETCONNECTIONWAYDATA_B__0_OFFSET UNITYSDK_OFFSET(0xEB0FBB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionChronicleMainPathData___c__DisplayClass27_0_TypeDefinitionIndex = 68019;
+	inline static constexpr unsigned int MissionChronicleMainPathData___c__DisplayClass27_0_TypeDefinitionIndex = 69211;
 
 	class MissionChronicleMainPathData___c__DisplayClass27_0 : public ::System::Object
 	{

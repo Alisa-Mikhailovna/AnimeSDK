@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TutorialGuideDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TUTORIALGUIDEDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE7BBB0)
-#define RPG_GAMECORE_TUTORIALGUIDEDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE7B090)
+#define RPG_GAMECORE_TUTORIALGUIDEDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD25B10)
+#define RPG_GAMECORE_TUTORIALGUIDEDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD24FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialGuideDataRow_TypeDefinitionIndex = 15541;
+	inline static constexpr unsigned int TutorialGuideDataRow_TypeDefinitionIndex = 15911;
 
 	class TutorialGuideDataRow : public ::System::Object
 	{

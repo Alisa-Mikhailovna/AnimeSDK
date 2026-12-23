@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetupPropAnchorInRadius; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADKKINFACJM_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A83B0)
-#define ADKKINFACJM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7A83E0)
+#define ADKKINFACJM_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF63E0)
+#define ADKKINFACJM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAF6410)
 
-inline static constexpr unsigned int ADKKINFACJM_TypeDefinitionIndex = 59862;
+inline static constexpr unsigned int ADKKINFACJM_TypeDefinitionIndex = 60996;
 
 	class ADKKINFACJM
 	{

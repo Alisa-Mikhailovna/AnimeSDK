@@ -6,13 +6,13 @@ namespace RPG::Client { class NotifyHandler; }
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LCHGGJGGAKM_CCTOR_OFFSET UNITYSDK_OFFSET(0xBEA7CA0)
-#define LCHGGJGGAKM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA7C20)
-#define LCHGGJGGAKM_ENDDOOAMEFP_OFFSET UNITYSDK_OFFSET(0xBEA7AF0)
-#define LCHGGJGGAKM_OHLBBCBKLHN_OFFSET UNITYSDK_OFFSET(0xBEA7900)
-#define LCHGGJGGAKM_OOLBMLIDOOJ_OFFSET UNITYSDK_OFFSET(0xBEA79D0)
+#define LCHGGJGGAKM_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5F0FD0)
+#define LCHGGJGGAKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC5F0F50)
+#define LCHGGJGGAKM_ENDDOOAMEFP_OFFSET UNITYSDK_OFFSET(0xC5F0E20)
+#define LCHGGJGGAKM_OHLBBCBKLHN_OFFSET UNITYSDK_OFFSET(0xC5F0C30)
+#define LCHGGJGGAKM_OOLBMLIDOOJ_OFFSET UNITYSDK_OFFSET(0xC5F0D00)
 
-inline static constexpr unsigned int LCHGGJGGAKM_TypeDefinitionIndex = 67608;
+inline static constexpr unsigned int LCHGGJGGAKM_TypeDefinitionIndex = 68800;
 
 	class LCHGGJGGAKM : public ::System::Object
 	{
@@ -20,7 +20,7 @@ inline static constexpr unsigned int LCHGGJGGAKM_TypeDefinitionIndex = 67608;
 		::System::Collections::Generic::Dictionary_2<::System::Action*, ::RPG::Client::NotifyHandler*>* GNIDKBCKFMD; // 0x10
 		static ::LCHGGJGGAKM** StaticGet_FMJPMFEDIJL()
 		{
-			return (::LCHGGJGGAKM**)UnitySDK::FromName("", "LCHGGJGGAKM")->GetStaticField(0x1B1D0);
+			return (::LCHGGJGGAKM**)UnitySDK::FromName("", "LCHGGJGGAKM")->GetStaticField(0x269E0);
 		}
 
 		::System::Void _ctor()

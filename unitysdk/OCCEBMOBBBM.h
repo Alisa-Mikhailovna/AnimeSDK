@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 class OCCEBMOBBBM;
 namespace System { class String; }
 
-#define OCCEBMOBBBM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E457440)
-#define OCCEBMOBBBM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4571C0)
+#define OCCEBMOBBBM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2EE1C0)
+#define OCCEBMOBBBM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2EDF40)
 
-inline static constexpr unsigned int OCCEBMOBBBM_TypeDefinitionIndex = 14566;
+inline static constexpr unsigned int OCCEBMOBBBM_TypeDefinitionIndex = 14932;
 
 	class OCCEBMOBBBM : public ::System::Object
 	{
 	public:
-		::System::String* OPBOFEBHDCM; // 0x10
-		::Il2CppArray<::System::UInt32>* AKOCMKFLEBF; // 0x18
-		::System::String* OLOIFNNLKJP; // 0x20
-		::RPG::Client::TextID OENAMINOLLF; // 0x28
-		::System::UInt32 HDDIKPLHHPP; // 0x38
-		::System::UInt32 BEOFPCAACEP; // 0x3C
+		::Il2CppArray<::System::UInt32>* AKOCMKFLEBF; // 0x10
+		::System::String* OLOIFNNLKJP; // 0x18
+		::System::String* OPBOFEBHDCM; // 0x20
+		::System::UInt32 BEOFPCAACEP; // 0x28
+		::System::UInt32 HDDIKPLHHPP; // 0x2C
+		::RPG::Client::TextID OENAMINOLLF; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCCEBMOBBBM_CTOR_OFFSET))(this);

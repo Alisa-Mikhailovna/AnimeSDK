@@ -5,22 +5,22 @@ namespace RPG::GameCore { class RemoveMapPoseSwitcher; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define GEKBDOPFHBO_CTOR_OFFSET UNITYSDK_OFFSET(0x16917E00)
-#define GEKBDOPFHBO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16917E10)
-#define GEKBDOPFHBO_NODEDPINMHN_OFFSET UNITYSDK_OFFSET(0x169180F0)
-#define GEKBDOPFHBO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16917F40)
-#define GEKBDOPFHBO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16917E90)
-#define GEKBDOPFHBO_TICK_OFFSET UNITYSDK_OFFSET(0x16917EE0)
+#define GEKBDOPFHBO_CTOR_OFFSET UNITYSDK_OFFSET(0x174677D0)
+#define GEKBDOPFHBO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174677E0)
+#define GEKBDOPFHBO_NODEDPINMHN_OFFSET UNITYSDK_OFFSET(0x17467AC0)
+#define GEKBDOPFHBO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17467910)
+#define GEKBDOPFHBO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17467860)
+#define GEKBDOPFHBO_TICK_OFFSET UNITYSDK_OFFSET(0x174678B0)
 
-inline static constexpr unsigned int GEKBDOPFHBO_TypeDefinitionIndex = 54157;
+inline static constexpr unsigned int GEKBDOPFHBO_TypeDefinitionIndex = 55286;
 
 	class GEKBDOPFHBO : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
 		::RPG::GameCore::RemoveMapPoseSwitcher* IGHAHBNLIJA; // 0x20
-		::System::UInt32 BCAGKLKAFCF; // 0x28
-		::System::UInt32 GEFEOLMLPJN; // 0x2C
+		::System::UInt32 GEFEOLMLPJN; // 0x28
+		::System::UInt32 BCAGKLKAFCF; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RemoveMapPoseSwitcher* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RemoveMapPoseSwitcher*))((::PBYTE)hIl2Cpp + GEKBDOPFHBO_CTOR_OFFSET))(this, a1, a2);

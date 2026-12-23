@@ -3,7 +3,7 @@
 namespace System { class String; }
 namespace UnityEngine { class RuntimeAnimatorController; }
 
-inline static constexpr unsigned int GCICEGFOCOF_TypeDefinitionIndex = 70302;
+inline static constexpr unsigned int GCICEGFOCOF_TypeDefinitionIndex = 71504;
 
 	struct alignas(8) GCICEGFOCOF
 	{

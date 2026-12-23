@@ -5,12 +5,12 @@
 namespace RPGTools::Timeline::Discussion { class StandSlotUsageInfo; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_DISCUSSION_STANDSLOTUSAGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B5980)
-#define RPGTOOLS_TIMELINE_DISCUSSION_STANDSLOTUSAGEINFO_NBHCPBBGAKA_OFFSET UNITYSDK_OFFSET(0xF3B5840)
+#define RPGTOOLS_TIMELINE_DISCUSSION_STANDSLOTUSAGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xFD8B860)
+#define RPGTOOLS_TIMELINE_DISCUSSION_STANDSLOTUSAGEINFO_NBHCPBBGAKA_OFFSET UNITYSDK_OFFSET(0xFD8B720)
 
 namespace RPGTools::Timeline::Discussion
 {
-	inline static constexpr unsigned int StandSlotUsageInfo_TypeDefinitionIndex = 49827;
+	inline static constexpr unsigned int StandSlotUsageInfo_TypeDefinitionIndex = 50689;
 
 	class StandSlotUsageInfo : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillTreePointLevelType_TypeDefinitionIndex = 18297;
+	inline static constexpr unsigned int SkillTreePointLevelType_TypeDefinitionIndex = 18917;
 
 	enum class SkillTreePointLevelType : ::System::Int32
 	{

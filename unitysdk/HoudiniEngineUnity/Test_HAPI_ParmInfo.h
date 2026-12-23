@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace HoudiniEngineUnity { class Test_HAPI_ParmInfo; }
 
-#define HOUDINIENGINEUNITY_TEST_HAPI_PARMINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB3AB50)
-#define HOUDINIENGINEUNITY_TEST_HAPI_PARMINFO_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CB3AB60)
+#define HOUDINIENGINEUNITY_TEST_HAPI_PARMINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D956180)
+#define HOUDINIENGINEUNITY_TEST_HAPI_PARMINFO_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D956190)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_HAPI_ParmInfo_TypeDefinitionIndex = 41683;
+	inline static constexpr unsigned int Test_HAPI_ParmInfo_TypeDefinitionIndex = 42341;
 
 	class Test_HAPI_ParmInfo : public ::System::Object
 	{

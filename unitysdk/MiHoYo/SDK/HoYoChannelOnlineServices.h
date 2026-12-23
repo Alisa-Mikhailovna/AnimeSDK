@@ -2,6 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/DateTime.h"
 #include "unitysdk/System/Object.h"
+namespace MiHoYo::SDK { class HoYoChannelSDK_CallBack; }
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelCheckPermissionParams; }
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelCheckPermissionResult; }
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelPrivilegeParams; }
@@ -11,56 +12,71 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CCTOR_OFFSET UNITYSDK_OFFSET(0xB5FC5D0)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CHECKPERMISSION_OFFSET UNITYSDK_OFFSET(0xB5FBE60)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CHECKPRIVILEGE_OFFSET UNITYSDK_OFFSET(0xB5FB390)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CLEANUPTIMEDOUTCALLBACKS_OFFSET UNITYSDK_OFFSET(0xB5F5400)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CTOR_OFFSET UNITYSDK_OFFSET(0xB5EBFB0)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_ONCHECKPERMISSIONCALLBACK_OFFSET UNITYSDK_OFFSET(0xB5FAF40)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_ONCHECKPRIVILEGECALLBACK_OFFSET UNITYSDK_OFFSET(0xB5FAA40)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_ONRESOLVEPRIVILEGECALLBACK_OFFSET UNITYSDK_OFFSET(0xB5FAAF0)
-#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_RESOLVEPRIVILEGE_OFFSET UNITYSDK_OFFSET(0xB5FB710)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CCTOR_OFFSET UNITYSDK_OFFSET(0xB937060)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CHECKPERMISSION_OFFSET UNITYSDK_OFFSET(0xB936930)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CHECKPRIVILEGE_OFFSET UNITYSDK_OFFSET(0xB935EE0)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CLEANUPTIMEDOUTCALLBACKS_OFFSET UNITYSDK_OFFSET(0xB92F480)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_CTOR_OFFSET UNITYSDK_OFFSET(0xB926280)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_ONCHECKPERMISSIONCALLBACK_OFFSET UNITYSDK_OFFSET(0xB935A90)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_ONCHECKPRIVILEGECALLBACK_OFFSET UNITYSDK_OFFSET(0xB935590)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_ONRESOLVEPRIVILEGECALLBACK_OFFSET UNITYSDK_OFFSET(0xB935640)
+#define MIHOYO_SDK_HOYOCHANNELONLINESERVICES_RESOLVEPRIVILEGE_OFFSET UNITYSDK_OFFSET(0xB936220)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoChannelOnlineServices_TypeDefinitionIndex = 47566;
+	inline static constexpr unsigned int HoYoChannelOnlineServices_TypeDefinitionIndex = 48398;
 
 	class HoYoChannelOnlineServices : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelCheckPermissionResult*>*>** StaticGet_s_checkPermissionCallbacks()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelCheckPermissionResult*>*>**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x1C680);
-		}
-
-		static ::System::Object** StaticGet_s_privilegeLock()
-		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x1C688);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelPrivilegeResult*>*>** StaticGet_s_privilegeCallbacks()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelPrivilegeResult*>*>**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x1C690);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::DateTime>** StaticGet_s_privilegeTimeouts()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::DateTime>**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x1C698);
-		}
-
 		static ::MiHoYo::SDK::PC::OS::HoYoChannelPrivilegeResult** StaticGet_s_checkPrivilegeResult()
 		{
-			return (::MiHoYo::SDK::PC::OS::HoYoChannelPrivilegeResult**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x1C6A0);
+			return (::MiHoYo::SDK::PC::OS::HoYoChannelPrivilegeResult**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CA0);
 		}
 
-		static ::System::Object** StaticGet_s_checkPermissionLock()
+		static ::MiHoYo::SDK::HoYoChannelSDK_CallBack** StaticGet_s_checkPrivilegeThunk()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x1C6A8);
+			return (::MiHoYo::SDK::HoYoChannelSDK_CallBack**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CA8);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::DateTime>** StaticGet_s_checkPermissionTimeouts()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::DateTime>**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x1C6B0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::DateTime>**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CB0);
+		}
+
+		static ::MiHoYo::SDK::HoYoChannelSDK_CallBack** StaticGet_s_resolvePrivilegeThunk()
+		{
+			return (::MiHoYo::SDK::HoYoChannelSDK_CallBack**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CB8);
+		}
+
+		static ::MiHoYo::SDK::HoYoChannelSDK_CallBack** StaticGet_s_checkPermissionThunk()
+		{
+			return (::MiHoYo::SDK::HoYoChannelSDK_CallBack**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CC0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelCheckPermissionResult*>*>** StaticGet_s_checkPermissionCallbacks()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelCheckPermissionResult*>*>**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CC8);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelPrivilegeResult*>*>** StaticGet_s_privilegeCallbacks()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Action_1<::MiHoYo::SDK::PC::OS::HoYoChannelPrivilegeResult*>*>**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CD0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::DateTime>** StaticGet_s_privilegeTimeouts()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::DateTime>**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CD8);
+		}
+
+		static ::System::Object** StaticGet_s_privilegeLock()
+		{
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CE0);
+		}
+
+		static ::System::Object** StaticGet_s_checkPermissionLock()
+		{
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "HoYoChannelOnlineServices")->GetStaticField(0x69CE8);
 		}
 
 		// static const ::System::Object PRIVILEGE_TIMEOUT_SECONDS; // 0x0

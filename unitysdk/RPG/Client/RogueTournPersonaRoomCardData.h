@@ -4,12 +4,12 @@
 namespace RPG::Client { class RogueTournPersonaRoomCardData; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_ROGUETOURNPERSONAROOMCARDDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xEA95E90)
-#define RPG_CLIENT_ROGUETOURNPERSONAROOMCARDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEA95DD0)
+#define RPG_CLIENT_ROGUETOURNPERSONAROOMCARDDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xF453820)
+#define RPG_CLIENT_ROGUETOURNPERSONAROOMCARDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF453760)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournPersonaRoomCardData_TypeDefinitionIndex = 69682;
+	inline static constexpr unsigned int RogueTournPersonaRoomCardData_TypeDefinitionIndex = 70883;
 
 	class RogueTournPersonaRoomCardData : public ::RPG::Client::RogueTournPersonaRoomCardDataBase
 	{

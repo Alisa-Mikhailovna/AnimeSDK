@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasAssistAvatar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IHPMNOGAFDL_CTOR_OFFSET UNITYSDK_OFFSET(0x173E5FD0)
-#define IHPMNOGAFDL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x173E6000)
+#define IHPMNOGAFDL_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA23B0)
+#define IHPMNOGAFDL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBDA23E0)
 
-inline static constexpr unsigned int IHPMNOGAFDL_TypeDefinitionIndex = 55776;
+inline static constexpr unsigned int IHPMNOGAFDL_TypeDefinitionIndex = 56905;
 
 	class IHPMNOGAFDL
 	{

@@ -5,11 +5,11 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Transform; }
 
-#define UNITYCHAN_SPRINGMANAGER_SPRINGBONECLASS_CTOR_OFFSET UNITYSDK_OFFSET(0xF5017B0)
+#define UNITYCHAN_SPRINGMANAGER_SPRINGBONECLASS_CTOR_OFFSET UNITYSDK_OFFSET(0xFED9180)
 
 namespace UnityChan
 {
-	inline static constexpr unsigned int SpringManager_SpringBoneClass_TypeDefinitionIndex = 48728;
+	inline static constexpr unsigned int SpringManager_SpringBoneClass_TypeDefinitionIndex = 49576;
 
 	class SpringManager_SpringBoneClass : public ::System::Object
 	{

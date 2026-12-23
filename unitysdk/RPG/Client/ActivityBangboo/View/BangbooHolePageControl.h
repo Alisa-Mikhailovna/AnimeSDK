@@ -1,0 +1,108 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LFKBKMDMAEM.h"
+#include "unitysdk/System/ValueTuple_2.h"
+class FOMFNEIKBAO;
+class GKMHPMEJJNP;
+class HIKAAGHELPH;
+class JJLLMEENHJC;
+namespace RPG::Client { class AnimatorButton; }
+namespace RPG::Client { class MonoAnimationTrigger; }
+namespace RPG::Client { class TabView; }
+namespace RPG::Client { class UIStateCtrl; }
+namespace RPG::Client::ActivityBangboo::View { class BangbooHoleItemControl; }
+namespace RPG::UINavigation { class UINavigationArea; }
+namespace UnityEngine { class Animation; }
+
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD5CFEC0)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__BINDCOMMANDS_OFFSET UNITYSDK_OFFSET(0xD5CDB20)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__BINDHOLEITEMS_OFFSET UNITYSDK_OFFSET(0xD5CE750)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xD5CDAB0)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__BINDTABS_OFFSET UNITYSDK_OFFSET(0xD5CDE10)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__PLAYSWITCHSFX_OFFSET UNITYSDK_OFFSET(0xD5CFC90)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__POPULATING_OFFSET UNITYSDK_OFFSET(0xD5CF220)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_12_OFFSET UNITYSDK_OFFSET(0xD5D0150)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_13_OFFSET UNITYSDK_OFFSET(0xD5D01A0)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_3_OFFSET UNITYSDK_OFFSET(0xD5CFF00)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_4_OFFSET UNITYSDK_OFFSET(0xD5CFF50)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_6_OFFSET UNITYSDK_OFFSET(0xD5CFFC0)
+
+namespace RPG::Client::ActivityBangboo::View
+{
+	inline static constexpr unsigned int BangbooHolePageControl_TypeDefinitionIndex = 88272;
+
+	class BangbooHolePageControl
+	{
+	public:
+		::UnityEngine::Animation* _Animation; // 0x60
+		::RPG::Client::MonoAnimationTrigger* _AnimationTrigger; // 0x68
+		::RPG::Client::UIStateCtrl* _rootStateCtrl; // 0x70
+		::RPG::Client::TabView* _tabView; // 0x78
+		::RPG::Client::AnimatorButton* _BtnTabPrev; // 0x80
+		::RPG::Client::AnimatorButton* _BtnTabNext; // 0x88
+		::RPG::UINavigation::UINavigationArea* _ContentArea; // 0x90
+		::RPG::Client::AnimatorButton* _btnClose; // 0x98
+		::Il2CppArray<::RPG::Client::ActivityBangboo::View::BangbooHoleItemControl*>* _holeItems; // 0xA0
+		// static const ::System::Object _InfinityTabIndex; // 0x0
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL_CTOR_OFFSET))(this);
+		}
+
+		::System::Void _Binding(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__BINDING_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindCommands(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__BINDCOMMANDS_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindTabs(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__BINDTABS_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindHoleItems(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__BINDHOLEITEMS_OFFSET))(this, a1);
+		}
+
+		::System::Void _Populating(::JJLLMEENHJC* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::JJLLMEENHJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__POPULATING_OFFSET))(this, a1);
+		}
+
+		::System::Void _PlaySwitchSfx(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL__PLAYSWITCHSFX_OFFSET))(this, a1);
+		}
+
+		::FOMFNEIKBAO* __Populating_b__14_3(::FOMFNEIKBAO* a1)
+		{
+			return ((::FOMFNEIKBAO*(*)(::PVOID, ::FOMFNEIKBAO*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_3_OFFSET))(this, a1);
+		}
+
+		::FOMFNEIKBAO* __Populating_b__14_4(::FOMFNEIKBAO* a1)
+		{
+			return ((::FOMFNEIKBAO*(*)(::PVOID, ::FOMFNEIKBAO*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_4_OFFSET))(this, a1);
+		}
+
+		::FOMFNEIKBAO* __Populating_b__14_6(::FOMFNEIKBAO* a1)
+		{
+			return ((::FOMFNEIKBAO*(*)(::PVOID, ::FOMFNEIKBAO*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_6_OFFSET))(this, a1);
+		}
+
+		::FOMFNEIKBAO* __Populating_b__14_12(::FOMFNEIKBAO* a1)
+		{
+			return ((::FOMFNEIKBAO*(*)(::PVOID, ::FOMFNEIKBAO*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_12_OFFSET))(this, a1);
+		}
+
+		::FOMFNEIKBAO* __Populating_b__14_13(::FOMFNEIKBAO* a1)
+		{
+			return ((::FOMFNEIKBAO*(*)(::PVOID, ::FOMFNEIKBAO*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGECONTROL___POPULATING_B__14_13_OFFSET))(this, a1);
+		}
+
+	};
+}

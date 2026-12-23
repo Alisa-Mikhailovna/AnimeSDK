@@ -8,15 +8,15 @@ namespace RPG::Client { class IGridFightTraitShowEffect; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JNJAFADPJKH_BIHLHLDJOGG_OFFSET UNITYSDK_OFFSET(0xBAB0200)
-#define JNJAFADPJKH_BKOEHLMMGLP_OFFSET UNITYSDK_OFFSET(0xBAAEC60)
-#define JNJAFADPJKH_CTOR_OFFSET UNITYSDK_OFFSET(0xBAAD440)
-#define JNJAFADPJKH_DAIOGJNMBCO_OFFSET UNITYSDK_OFFSET(0xBAAD4D0)
-#define JNJAFADPJKH_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xBAAD310)
-#define JNJAFADPJKH_MNKBANHFBND_OFFSET UNITYSDK_OFFSET(0xBAAF700)
-#define JNJAFADPJKH_PPDFNIHBFOG_OFFSET UNITYSDK_OFFSET(0xBAADFB0)
+#define JNJAFADPJKH_BIHLHLDJOGG_OFFSET UNITYSDK_OFFSET(0xC1A1730)
+#define JNJAFADPJKH_BKOEHLMMGLP_OFFSET UNITYSDK_OFFSET(0xC1A0190)
+#define JNJAFADPJKH_CTOR_OFFSET UNITYSDK_OFFSET(0xC19E970)
+#define JNJAFADPJKH_DAIOGJNMBCO_OFFSET UNITYSDK_OFFSET(0xC19EA00)
+#define JNJAFADPJKH_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0xC19E840)
+#define JNJAFADPJKH_MNKBANHFBND_OFFSET UNITYSDK_OFFSET(0xC1A0C30)
+#define JNJAFADPJKH_PPDFNIHBFOG_OFFSET UNITYSDK_OFFSET(0xC19F4E0)
 
-inline static constexpr unsigned int JNJAFADPJKH_TypeDefinitionIndex = 66817;
+inline static constexpr unsigned int JNJAFADPJKH_TypeDefinitionIndex = 68010;
 
 	class JNJAFADPJKH : public ::System::Object
 	{
@@ -24,7 +24,7 @@ inline static constexpr unsigned int JNJAFADPJKH_TypeDefinitionIndex = 66817;
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::RPG::Client::IGridFightTraitShowEffect*>*>* CBHLKGEDNCN; // 0x10
 		static ::JNJAFADPJKH** StaticGet_FLMODBLFAGD()
 		{
-			return (::JNJAFADPJKH**)UnitySDK::FromName("", "JNJAFADPJKH")->GetStaticField(0x17C10);
+			return (::JNJAFADPJKH**)UnitySDK::FromName("", "JNJAFADPJKH")->GetStaticField(0x10BA0);
 		}
 
 		::System::Void _ctor()

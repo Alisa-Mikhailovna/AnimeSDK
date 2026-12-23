@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueBlackboardResultHandleTime_TypeDefinitionIndex = 69070;
+	inline static constexpr unsigned int RogueBlackboardResultHandleTime_TypeDefinitionIndex = 70271;
 
 	enum class RogueBlackboardResultHandleTime : ::System::Int32
 	{

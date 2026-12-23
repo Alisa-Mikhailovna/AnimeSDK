@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IFiveDimMapIcon_TypeDefinitionIndex = 64346;
+	inline static constexpr unsigned int IFiveDimMapIcon_TypeDefinitionIndex = 65524;
 
 	class IFiveDimMapIcon
 	{

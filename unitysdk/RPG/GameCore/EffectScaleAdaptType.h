@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectScaleAdaptType_TypeDefinitionIndex = 24952;
+	inline static constexpr unsigned int EffectScaleAdaptType_TypeDefinitionIndex = 25606;
 
 	enum class EffectScaleAdaptType : ::System::Int32
 	{

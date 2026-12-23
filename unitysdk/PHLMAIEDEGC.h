@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PHLMAIEDEGC_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7AC80)
+#define PHLMAIEDEGC_CTOR_OFFSET UNITYSDK_OFFSET(0xD397C40)
 
-inline static constexpr unsigned int PHLMAIEDEGC_TypeDefinitionIndex = 61230;
+inline static constexpr unsigned int PHLMAIEDEGC_TypeDefinitionIndex = 62367;
 
 	class PHLMAIEDEGC : public ::System::Object
 	{

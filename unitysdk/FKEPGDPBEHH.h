@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BOFJHGFAJBN.h"
 
-#define FKEPGDPBEHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1675BE10)
+#define FKEPGDPBEHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1724A6E0)
 
-inline static constexpr unsigned int FKEPGDPBEHH_TypeDefinitionIndex = 50731;
+inline static constexpr unsigned int FKEPGDPBEHH_TypeDefinitionIndex = 51588;
 
 	class FKEPGDPBEHH : public ::BOFJHGFAJBN
 	{

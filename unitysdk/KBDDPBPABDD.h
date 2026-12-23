@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KBDDPBPABDD_TypeDefinitionIndex = 42675;
+inline static constexpr unsigned int KBDDPBPABDD_TypeDefinitionIndex = 43320;
 
 	class KBDDPBPABDD
 	{

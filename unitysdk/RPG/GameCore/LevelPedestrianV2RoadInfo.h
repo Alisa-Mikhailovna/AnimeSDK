@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LevelPedestrianV2RoadInvisibleSegmentInfo; }
 namespace RPG::GameCore { class LevelPedestrianV2RoadPointInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA086D0)
-#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA08510)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B47A0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B45E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianV2RoadInfo_TypeDefinitionIndex = 17459;
+	inline static constexpr unsigned int LevelPedestrianV2RoadInfo_TypeDefinitionIndex = 18078;
 
 	class LevelPedestrianV2RoadInfo : public ::RPG::GameCore::JsonConfig
 	{

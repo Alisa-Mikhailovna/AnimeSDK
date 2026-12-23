@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Gradient; }
 
-#define ENVIROMENTSYSTEMV2SPACE_GRADIENTKEYFRAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x16566DD0)
+#define ENVIROMENTSYSTEMV2SPACE_GRADIENTKEYFRAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x170409B0)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int GradientKeyFrameConfig_TypeDefinitionIndex = 50557;
+	inline static constexpr unsigned int GradientKeyFrameConfig_TypeDefinitionIndex = 51414;
 
 	class GradientKeyFrameConfig : public ::System::Object
 	{

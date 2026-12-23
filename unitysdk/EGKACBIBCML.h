@@ -9,25 +9,25 @@ class IBCIBKEIBOE;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EGKACBIBCML_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x152F2870)
-#define EGKACBIBCML_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x152F2570)
-#define EGKACBIBCML_CCTOR_OFFSET UNITYSDK_OFFSET(0x152F2F30)
-#define EGKACBIBCML_EFJPJNJDFJM_OFFSET UNITYSDK_OFFSET(0x152F29D0)
-#define EGKACBIBCML_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x152F2CB0)
+#define EGKACBIBCML_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x16BEA140)
+#define EGKACBIBCML_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16BE9E40)
+#define EGKACBIBCML_CCTOR_OFFSET UNITYSDK_OFFSET(0x16BEA810)
+#define EGKACBIBCML_EFJPJNJDFJM_OFFSET UNITYSDK_OFFSET(0x16BEA2A0)
+#define EGKACBIBCML_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x16BEA580)
 
-inline static constexpr unsigned int EGKACBIBCML_TypeDefinitionIndex = 72139;
+inline static constexpr unsigned int EGKACBIBCML_TypeDefinitionIndex = 73352;
 
 	class EGKACBIBCML : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::IBCIBKEIBOE*>** StaticGet_ADICELELNNA()
-		{
-			return (::System::Collections::Generic::List_1<::IBCIBKEIBOE*>**)UnitySDK::FromName("", "EGKACBIBCML")->GetStaticField(0x73920);
-		}
-
 		static ::System::Collections::Generic::List_1<::IBCIBKEIBOE*>** StaticGet_HCNAHGKCCKG()
 		{
-			return (::System::Collections::Generic::List_1<::IBCIBKEIBOE*>**)UnitySDK::FromName("", "EGKACBIBCML")->GetStaticField(0x73928);
+			return (::System::Collections::Generic::List_1<::IBCIBKEIBOE*>**)UnitySDK::FromName("", "EGKACBIBCML")->GetStaticField(0x6E7E0);
+		}
+
+		static ::System::Collections::Generic::List_1<::IBCIBKEIBOE*>** StaticGet_ADICELELNNA()
+		{
+			return (::System::Collections::Generic::List_1<::IBCIBKEIBOE*>**)UnitySDK::FromName("", "EGKACBIBCML")->GetStaticField(0x6E7E8);
 		}
 
 		static ::System::Void _cctor()

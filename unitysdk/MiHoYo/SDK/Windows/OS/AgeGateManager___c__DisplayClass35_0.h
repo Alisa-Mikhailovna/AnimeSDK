@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK { class Web; }
 namespace System { class Action; }
 
-#define MIHOYO_SDK_WINDOWS_OS_AGEGATEMANAGER___C__DISPLAYCLASS35_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF910C0)
-#define MIHOYO_SDK_WINDOWS_OS_AGEGATEMANAGER___C__DISPLAYCLASS35_0__OPENAGEGATEWEBPAGE_B__0_OFFSET UNITYSDK_OFFSET(0x1CF93A20)
+#define MIHOYO_SDK_WINDOWS_OS_AGEGATEMANAGER___C__DISPLAYCLASS35_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDB21A0)
+#define MIHOYO_SDK_WINDOWS_OS_AGEGATEMANAGER___C__DISPLAYCLASS35_0__OPENAGEGATEWEBPAGE_B__0_OFFSET UNITYSDK_OFFSET(0x1DDB4B00)
 
 namespace MiHoYo::SDK::Windows::OS
 {
-	inline static constexpr unsigned int AgeGateManager___c__DisplayClass35_0_TypeDefinitionIndex = 8365;
+	inline static constexpr unsigned int AgeGateManager___c__DisplayClass35_0_TypeDefinitionIndex = 8414;
 
 	class AgeGateManager___c__DisplayClass35_0 : public ::System::Object
 	{

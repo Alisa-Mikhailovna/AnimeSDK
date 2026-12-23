@@ -4,18 +4,18 @@
 class NIFNAMDEPIL;
 namespace System { class Object; }
 
-#define NIFNAMDEPIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F015FD0)
-#define NIFNAMDEPIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F016010)
-#define NIFNAMDEPIL___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x1F016020)
+#define NIFNAMDEPIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FED7E10)
+#define NIFNAMDEPIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FED7E50)
+#define NIFNAMDEPIL___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x1FED7E60)
 
-inline static constexpr unsigned int NIFNAMDEPIL___c_TypeDefinitionIndex = 29511;
+inline static constexpr unsigned int NIFNAMDEPIL___c_TypeDefinitionIndex = 30271;
 
 	class NIFNAMDEPIL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CC60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50450);
 		}
 
 		static ::System::Void _cctor()

@@ -4,7 +4,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int GroupUpdated_1_TypeDefinitionIndex = 10041;
+	inline static constexpr unsigned int GroupUpdated_1_TypeDefinitionIndex = 10170;
 
 	template <typename T>
 	class GroupUpdated_1 : public ::System::MulticastDelegate

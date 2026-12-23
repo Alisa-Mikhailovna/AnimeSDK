@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ModifierHint; }
 
-#define RPG_GAMECORE_MODIFIERHINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA8920)
-#define RPG_GAMECORE_MODIFIERHINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA8760)
+#define RPG_GAMECORE_MODIFIERHINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F952E90)
+#define RPG_GAMECORE_MODIFIERHINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F952CD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierHint_TypeDefinitionIndex = 18405;
+	inline static constexpr unsigned int ModifierHint_TypeDefinitionIndex = 19025;
 
 	class ModifierHint : public ::RPG::GameCore::JsonConfig
 	{

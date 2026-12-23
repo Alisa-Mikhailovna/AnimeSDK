@@ -7,12 +7,12 @@ namespace RPG::GameCore { class MarbleBuffConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_GLOBALPETMARBLEBUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E929140)
-#define RPG_GAMECORE_GLOBALPETMARBLEBUFFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E90ECF0)
+#define RPG_GAMECORE_GLOBALPETMARBLEBUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B9780)
+#define RPG_GAMECORE_GLOBALPETMARBLEBUFFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7A24E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GlobalPetMarbleBuffConfig_TypeDefinitionIndex = 17073;
+	inline static constexpr unsigned int GlobalPetMarbleBuffConfig_TypeDefinitionIndex = 17688;
 
 	class GlobalPetMarbleBuffConfig : public ::RPG::GameCore::JsonConfig
 	{

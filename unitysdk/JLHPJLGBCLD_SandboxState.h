@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JLHPJLGBCLD_SandboxState_TypeDefinitionIndex = 77028;
+inline static constexpr unsigned int JLHPJLGBCLD_SandboxState_TypeDefinitionIndex = 78272;
 
 	enum class JLHPJLGBCLD_SandboxState : ::System::Int32
 	{

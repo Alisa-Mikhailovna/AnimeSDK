@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int AttachmentType_TypeDefinitionIndex = 40581;
+	inline static constexpr unsigned int AttachmentType_TypeDefinitionIndex = 41240;
 
 	enum class AttachmentType : ::System::Int32
 	{

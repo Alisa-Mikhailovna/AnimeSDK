@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int IPlaneReflection_TypeDefinitionIndex = 38563;
+	inline static constexpr unsigned int IPlaneReflection_TypeDefinitionIndex = 39223;
 
 	class IPlaneReflection
 	{

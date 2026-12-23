@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SetBpFeature; }
 namespace RPG::GameCore { class SpecialBpFeature; }
 
-#define RPG_GAMECORE_SETBPFEATURE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECAB450)
-#define RPG_GAMECORE_SETBPFEATURE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECAB460)
-#define RPG_GAMECORE_SETBPFEATURE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECAB420)
+#define RPG_GAMECORE_SETBPFEATURE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB52A70)
+#define RPG_GAMECORE_SETBPFEATURE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB52A80)
+#define RPG_GAMECORE_SETBPFEATURE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB52A40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetBpFeature_TypeDefinitionIndex = 23655;
+	inline static constexpr unsigned int SetBpFeature_TypeDefinitionIndex = 24303;
 
 	class SetBpFeature : public ::RPG::GameCore::TaskConfig
 	{

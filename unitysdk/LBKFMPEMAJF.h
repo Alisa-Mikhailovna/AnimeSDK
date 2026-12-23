@@ -2,22 +2,22 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LBKFMPEMAJF_CTOR_OFFSET UNITYSDK_OFFSET(0xBE99650)
-#define LBKFMPEMAJF_GET_DAY_OFFSET UNITYSDK_OFFSET(0xBE995F0)
-#define LBKFMPEMAJF_GET_MATCHID_OFFSET UNITYSDK_OFFSET(0xBE99610)
-#define LBKFMPEMAJF_GET_TRACKID_OFFSET UNITYSDK_OFFSET(0xBE99630)
-#define LBKFMPEMAJF_SET_DAY_OFFSET UNITYSDK_OFFSET(0xBE99600)
-#define LBKFMPEMAJF_SET_MATCHID_OFFSET UNITYSDK_OFFSET(0xBE99620)
-#define LBKFMPEMAJF_SET_TRACKID_OFFSET UNITYSDK_OFFSET(0xBE99640)
+#define LBKFMPEMAJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D8370)
+#define LBKFMPEMAJF_GET_DAY_OFFSET UNITYSDK_OFFSET(0xC5D8310)
+#define LBKFMPEMAJF_GET_MATCHID_OFFSET UNITYSDK_OFFSET(0xC5D8330)
+#define LBKFMPEMAJF_GET_TRACKID_OFFSET UNITYSDK_OFFSET(0xC5D8350)
+#define LBKFMPEMAJF_SET_DAY_OFFSET UNITYSDK_OFFSET(0xC5D8320)
+#define LBKFMPEMAJF_SET_MATCHID_OFFSET UNITYSDK_OFFSET(0xC5D8340)
+#define LBKFMPEMAJF_SET_TRACKID_OFFSET UNITYSDK_OFFSET(0xC5D8360)
 
-inline static constexpr unsigned int LBKFMPEMAJF_TypeDefinitionIndex = 84447;
+inline static constexpr unsigned int LBKFMPEMAJF_TypeDefinitionIndex = 87119;
 
 	class LBKFMPEMAJF : public ::System::Object
 	{
 	public:
-		::System::UInt32 _TrackID_k__BackingField; // 0x10
-		::System::UInt32 _MatchID_k__BackingField; // 0x14
-		::System::UInt32 _Day_k__BackingField; // 0x18
+		::System::UInt32 _MatchID_k__BackingField; // 0x10
+		::System::UInt32 _Day_k__BackingField; // 0x14
+		::System::UInt32 _TrackID_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LBKFMPEMAJF_CTOR_OFFSET))(this);

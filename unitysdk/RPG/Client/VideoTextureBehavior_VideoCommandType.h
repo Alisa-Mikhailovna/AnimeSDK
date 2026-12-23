@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VideoTextureBehavior_VideoCommandType_TypeDefinitionIndex = 75338;
+	inline static constexpr unsigned int VideoTextureBehavior_VideoCommandType_TypeDefinitionIndex = 76571;
 
 	enum class VideoTextureBehavior_VideoCommandType : ::System::Int32
 	{

@@ -6,22 +6,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhoneCaseConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PHONECASECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB24E10)
-#define RPG_GAMECORE_PHONECASECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB24BB0)
+#define RPG_GAMECORE_PHONECASECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CF480)
+#define RPG_GAMECORE_PHONECASECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9CF220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhoneCaseConfigRow_TypeDefinitionIndex = 14606;
+	inline static constexpr unsigned int PhoneCaseConfigRow_TypeDefinitionIndex = 14972;
 
 	class PhoneCaseConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* ImagePath; // 0x10
-		::System::String* PrefabPath; // 0x18
-		::System::String* ItemFigurePath; // 0x20
+		::System::String* ItemFigurePath; // 0x10
+		::System::String* ImagePath; // 0x18
+		::System::String* PrefabPath; // 0x20
 		::System::String* IconPath; // 0x28
-		::RPG::GameCore::PersonalizeShowType ShowType; // 0x30
-		::System::UInt32 ShowParam; // 0x34
+		::System::UInt32 ShowParam; // 0x30
+		::RPG::GameCore::PersonalizeShowType ShowType; // 0x34
 		::System::UInt32 CaseID; // 0x38
 		::System::Void _ctor()
 		{

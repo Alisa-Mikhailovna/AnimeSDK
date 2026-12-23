@@ -4,18 +4,18 @@
 class JHECCCANFGP;
 namespace System { class Object; }
 
-#define JHECCCANFGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA54840)
-#define JHECCCANFGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA54870)
-#define JHECCCANFGP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FA54880)
+#define JHECCCANFGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2094BFE0)
+#define JHECCCANFGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2094C010)
+#define JHECCCANFGP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2094C020)
 
-inline static constexpr unsigned int JHECCCANFGP___c_TypeDefinitionIndex = 34582;
+inline static constexpr unsigned int JHECCCANFGP___c_TypeDefinitionIndex = 35340;
 
 	class JHECCCANFGP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49830);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A000);
 		}
 
 		static ::System::Void _cctor()

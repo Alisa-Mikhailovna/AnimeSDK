@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightEquipDressType_TypeDefinitionIndex = 13514;
+	inline static constexpr unsigned int GridFightEquipDressType_TypeDefinitionIndex = 13880;
 
 	enum class GridFightEquipDressType : ::System::Int32
 	{

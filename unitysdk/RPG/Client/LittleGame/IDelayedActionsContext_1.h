@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IDelayedActionsContext_1_TypeDefinitionIndex = 43727;
+	inline static constexpr unsigned int IDelayedActionsContext_1_TypeDefinitionIndex = 44381;
 
 	template <typename T>
 	class IDelayedActionsContext_1

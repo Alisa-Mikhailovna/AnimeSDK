@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_ConfirmElements_TypeDefinitionIndex = 9184;
+	inline static constexpr unsigned int PluginUIConstants_ConfirmElements_TypeDefinitionIndex = 9303;
 
 	class PluginUIConstants_ConfirmElements : public ::System::Object
 	{

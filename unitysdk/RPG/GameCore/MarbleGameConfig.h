@@ -8,13 +8,13 @@ namespace RPG::GameCore { class MarbleNpcConfig; }
 namespace RPG::GameCore { class PetMarbleGameConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MARBLEGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA58210)
-#define RPG_GAMECORE_MARBLEGAMECONFIG_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1EA58220)
-#define RPG_GAMECORE_MARBLEGAMECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA581E0)
+#define RPG_GAMECORE_MARBLEGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F902660)
+#define RPG_GAMECORE_MARBLEGAMECONFIG_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F902670)
+#define RPG_GAMECORE_MARBLEGAMECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F902630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleGameConfig_TypeDefinitionIndex = 19114;
+	inline static constexpr unsigned int MarbleGameConfig_TypeDefinitionIndex = 19735;
 
 	class MarbleGameConfig : public ::RPG::GameCore::LittleGameConstConfig
 	{

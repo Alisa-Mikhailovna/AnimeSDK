@@ -4,16 +4,16 @@
 class HAILIPBNAJL;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HAILIPBNAJL___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7D37A0)
-#define HAILIPBNAJL___C__DISPLAYCLASS8_0___AICHECKNEEDUSELIMITEDDICE_B__0_OFFSET UNITYSDK_OFFSET(0x1D7DCD50)
+#define HAILIPBNAJL___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6169B0)
+#define HAILIPBNAJL___C__DISPLAYCLASS8_0___AICHECKNEEDUSELIMITEDDICE_B__0_OFFSET UNITYSDK_OFFSET(0x1E61FE90)
 
-inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass8_0_TypeDefinitionIndex = 37346;
+inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass8_0_TypeDefinitionIndex = 38006;
 
 	class HAILIPBNAJL___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Int32>* diceResults; // 0x10
-		::HAILIPBNAJL* __4__this; // 0x18
+		::HAILIPBNAJL* __4__this; // 0x10
+		::System::Collections::Generic::List_1<::System::Int32>* diceResults; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HAILIPBNAJL___C__DISPLAYCLASS8_0_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterFormationType_TypeDefinitionIndex = 25109;
+	inline static constexpr unsigned int CharacterFormationType_TypeDefinitionIndex = 25766;
 
 	enum class CharacterFormationType : ::System::Int32
 	{

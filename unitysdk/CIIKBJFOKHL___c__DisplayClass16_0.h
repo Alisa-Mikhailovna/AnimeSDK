@@ -5,10 +5,10 @@ class ALMFLCJCHKP;
 class CIIKBJFOKHL;
 namespace RPG::GameCore { class ChenLingBattleTargetEvaluator_RandomNSoldiers; }
 
-#define CIIKBJFOKHL___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8F5BE0)
-#define CIIKBJFOKHL___C__DISPLAYCLASS16_0___EVALUATERANDOMNSOLDIERS_B__0_OFFSET UNITYSDK_OFFSET(0xD8FA500)
+#define CIIKBJFOKHL___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE557E20)
+#define CIIKBJFOKHL___C__DISPLAYCLASS16_0___EVALUATERANDOMNSOLDIERS_B__0_OFFSET UNITYSDK_OFFSET(0xE55C870)
 
-inline static constexpr unsigned int CIIKBJFOKHL___c__DisplayClass16_0_TypeDefinitionIndex = 80608;
+inline static constexpr unsigned int CIIKBJFOKHL___c__DisplayClass16_0_TypeDefinitionIndex = 82189;
 
 	class CIIKBJFOKHL___c__DisplayClass16_0 : public ::System::Object
 	{

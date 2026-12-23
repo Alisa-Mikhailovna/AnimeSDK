@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_MAKINGCONFIGENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xDE91E90)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_MAKINGCONFIGENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xE84B840)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int MakingConfigEntry_TypeDefinitionIndex = 80099;
+	inline static constexpr unsigned int MakingConfigEntry_TypeDefinitionIndex = 81680;
 
 	class MakingConfigEntry : public ::System::Object
 	{

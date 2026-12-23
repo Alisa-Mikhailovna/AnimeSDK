@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/DiceCombatIgnoreDefendPointType.h"
 #include "unitysdk/System/Object.h"
 
-#define PINGIDJDIMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96EEB0)
+#define PINGIDJDIMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B2790)
 
-inline static constexpr unsigned int PINGIDJDIMH_TypeDefinitionIndex = 37395;
+inline static constexpr unsigned int PINGIDJDIMH_TypeDefinitionIndex = 38055;
 
 	class PINGIDJDIMH : public ::System::Object
 	{

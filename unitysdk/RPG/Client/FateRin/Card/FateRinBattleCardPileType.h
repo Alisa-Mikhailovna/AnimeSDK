@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Card
 {
-	inline static constexpr unsigned int FateRinBattleCardPileType_TypeDefinitionIndex = 83898;
+	inline static constexpr unsigned int FateRinBattleCardPileType_TypeDefinitionIndex = 85825;
 
 	enum class FateRinBattleCardPileType : ::System::Int32
 	{

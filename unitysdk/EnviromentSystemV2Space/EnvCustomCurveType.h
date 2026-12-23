@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvCustomCurveType_TypeDefinitionIndex = 50472;
+	inline static constexpr unsigned int EnvCustomCurveType_TypeDefinitionIndex = 51329;
 
 	enum class EnvCustomCurveType : ::System::Int32
 	{

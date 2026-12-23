@@ -5,16 +5,16 @@ class BPMMCDJNBDB;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define BPMMCDJNBDB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC5C40)
-#define BPMMCDJNBDB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBC5A90)
+#define BPMMCDJNBDB_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA26130)
+#define BPMMCDJNBDB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA25F80)
 
-inline static constexpr unsigned int BPMMCDJNBDB_TypeDefinitionIndex = 14110;
+inline static constexpr unsigned int BPMMCDJNBDB_TypeDefinitionIndex = 14476;
 
 	class BPMMCDJNBDB : public ::System::Object
 	{
 	public:
-		::System::String* OLOIFNNLKJP; // 0x10
-		::System::String* OOOAGMPJPGG; // 0x18
+		::System::String* OOOAGMPJPGG; // 0x10
+		::System::String* OLOIFNNLKJP; // 0x18
 		::System::UInt32 DGLJLJEHNNB; // 0x20
 		::System::UInt32 IFAGMAOMHCL; // 0x24
 		::System::Void _ctor()

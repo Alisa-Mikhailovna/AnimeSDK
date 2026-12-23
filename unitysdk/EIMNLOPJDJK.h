@@ -5,17 +5,17 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define EIMNLOPJDJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC17180)
+#define EIMNLOPJDJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA87A00)
 
-inline static constexpr unsigned int EIMNLOPJDJK_TypeDefinitionIndex = 43953;
+inline static constexpr unsigned int EIMNLOPJDJK_TypeDefinitionIndex = 44611;
 
 	class EIMNLOPJDJK : public ::System::Object
 	{
 	public:
 		::UnityEngine::Transform* IAODJMAEBGG; // 0x10
-		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x18
-		::UnityEngine::Quaternion NMELCPIOKNO; // 0x24
-		::UnityEngine::Vector3 NIBGNGICDOO; // 0x34
+		::UnityEngine::Quaternion NMELCPIOKNO; // 0x18
+		::UnityEngine::Vector3 NIBGNGICDOO; // 0x28
+		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EIMNLOPJDJK_CTOR_OFFSET))(this);

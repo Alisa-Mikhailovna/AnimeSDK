@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTimeRewindAttachPointVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NJFMDCANEDG_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F2E60)
-#define NJFMDCANEDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4F2E90)
+#define NJFMDCANEDG_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA0840)
+#define NJFMDCANEDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA0870)
 
-inline static constexpr unsigned int NJFMDCANEDG_TypeDefinitionIndex = 54553;
+inline static constexpr unsigned int NJFMDCANEDG_TypeDefinitionIndex = 55682;
 
 	class NJFMDCANEDG
 	{

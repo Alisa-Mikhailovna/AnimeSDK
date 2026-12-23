@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OKJKPOEGBCK_TypeDefinitionIndex = 33178;
+inline static constexpr unsigned int OKJKPOEGBCK_TypeDefinitionIndex = 33936;
 
 	enum class OKJKPOEGBCK : ::System::Int32
 	{

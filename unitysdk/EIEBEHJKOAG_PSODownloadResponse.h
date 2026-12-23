@@ -4,9 +4,9 @@
 #include "unitysdk/EIEBEHJKOAG_PSODownloadResponse_Status.h"
 #include "unitysdk/System/Object.h"
 
-#define EIEBEHJKOAG_PSODOWNLOADRESPONSE_CTOR_OFFSET UNITYSDK_OFFSET(0x163FFD00)
+#define EIEBEHJKOAG_PSODOWNLOADRESPONSE_CTOR_OFFSET UNITYSDK_OFFSET(0x16EB4A20)
 
-inline static constexpr unsigned int EIEBEHJKOAG_PSODownloadResponse_TypeDefinitionIndex = 48437;
+inline static constexpr unsigned int EIEBEHJKOAG_PSODownloadResponse_TypeDefinitionIndex = 49283;
 
 	class EIEBEHJKOAG_PSODownloadResponse : public ::System::Object
 	{

@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriDurationMeasurementScope_TypeDefinitionIndex = 41111;
+	inline static constexpr unsigned int CriDurationMeasurementScope_TypeDefinitionIndex = 41769;
 
 	struct alignas(4) CriDurationMeasurementScope
 	{

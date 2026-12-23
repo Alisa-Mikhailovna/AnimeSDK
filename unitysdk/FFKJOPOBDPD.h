@@ -4,17 +4,17 @@
 namespace UnityEngine { class Animation; }
 namespace UnityEngine::UI { class Text; }
 
-#define FFKJOPOBDPD_CTOR_OFFSET UNITYSDK_OFFSET(0x166635C0)
-#define FFKJOPOBDPD_DMKJAJLNEBK_OFFSET UNITYSDK_OFFSET(0x166632F0)
-#define FFKJOPOBDPD__ONBIND_OFFSET UNITYSDK_OFFSET(0x16663190)
+#define FFKJOPOBDPD_CTOR_OFFSET UNITYSDK_OFFSET(0x1718D790)
+#define FFKJOPOBDPD_DMKJAJLNEBK_OFFSET UNITYSDK_OFFSET(0x1718D4C0)
+#define FFKJOPOBDPD__ONBIND_OFFSET UNITYSDK_OFFSET(0x1718D360)
 
-inline static constexpr unsigned int FFKJOPOBDPD_TypeDefinitionIndex = 74360;
+inline static constexpr unsigned int FFKJOPOBDPD_TypeDefinitionIndex = 75570;
 
 	class FFKJOPOBDPD : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Text* FDFONIKBFMN; // 0x60
-		::UnityEngine::Animation* CBKKKAHJANC; // 0x68
+		::UnityEngine::UI::Text* FDFONIKBFMN; // 0x68
+		::UnityEngine::Animation* CBKKKAHJANC; // 0x70
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		// static const ::System::String* BMHGGFCLEPE; // 0x0
 		::System::Void _ctor()

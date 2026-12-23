@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchDialogueEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CMOGFMFNOBA_CTOR_OFFSET UNITYSDK_OFFSET(0xE3814D0)
-#define CMOGFMFNOBA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE381540)
+#define CMOGFMFNOBA_CTOR_OFFSET UNITYSDK_OFFSET(0xEFE0E80)
+#define CMOGFMFNOBA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEFE0EF0)
 
-inline static constexpr unsigned int CMOGFMFNOBA_TypeDefinitionIndex = 60370;
+inline static constexpr unsigned int CMOGFMFNOBA_TypeDefinitionIndex = 61506;
 
 	class CMOGFMFNOBA
 	{

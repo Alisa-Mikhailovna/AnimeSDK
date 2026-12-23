@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TextOverflowModes_TypeDefinitionIndex = 45725;
+	inline static constexpr unsigned int TextOverflowModes_TypeDefinitionIndex = 46553;
 
 	enum class TextOverflowModes : ::System::Int32
 	{

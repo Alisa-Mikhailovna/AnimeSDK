@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class DLEBDFILNJC;
 
-#define GJEKKFJDCAJ___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1699EC90)
-#define GJEKKFJDCAJ___C__DISPLAYCLASS6_0__GETOFFICEEVENT_B__0_OFFSET UNITYSDK_OFFSET(0x1699FF10)
+#define GJEKKFJDCAJ___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x174F87F0)
+#define GJEKKFJDCAJ___C__DISPLAYCLASS6_0__GETOFFICEEVENT_B__0_OFFSET UNITYSDK_OFFSET(0x174F9A70)
 
-inline static constexpr unsigned int GJEKKFJDCAJ___c__DisplayClass6_0_TypeDefinitionIndex = 83106;
+inline static constexpr unsigned int GJEKKFJDCAJ___c__DisplayClass6_0_TypeDefinitionIndex = 85014;
 
 	class GJEKKFJDCAJ___c__DisplayClass6_0 : public ::System::Object
 	{

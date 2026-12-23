@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesGachaType_TypeDefinitionIndex = 12270;
+	inline static constexpr unsigned int PlanetFesGachaType_TypeDefinitionIndex = 12633;
 
 	enum class PlanetFesGachaType : ::System::Int32
 	{

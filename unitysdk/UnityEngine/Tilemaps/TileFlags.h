@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Tilemaps
 {
-	inline static constexpr unsigned int TileFlags_TypeDefinitionIndex = 5867;
+	inline static constexpr unsigned int TileFlags_TypeDefinitionIndex = 5880;
 
 	enum class TileFlags : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace BansheeGz::BGSpline::Components
 {
-	inline static constexpr unsigned int BGCcTrs_CursorChangeModeEnum_TypeDefinitionIndex = 36985;
+	inline static constexpr unsigned int BGCcTrs_CursorChangeModeEnum_TypeDefinitionIndex = 37645;
 
 	enum class BGCcTrs_CursorChangeModeEnum : ::System::Int32
 	{

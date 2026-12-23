@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AdvPropSteer; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVPROPSTEER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BAB20)
-#define RPG_GAMECORE_ADVPROPSTEER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5BAB50)
-#define RPG_GAMECORE_ADVPROPSTEER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BAAD0)
+#define RPG_GAMECORE_ADVPROPSTEER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F466600)
+#define RPG_GAMECORE_ADVPROPSTEER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F466630)
+#define RPG_GAMECORE_ADVPROPSTEER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4665B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvPropSteer_TypeDefinitionIndex = 22455;
+	inline static constexpr unsigned int AdvPropSteer_TypeDefinitionIndex = 23102;
 
 	class AdvPropSteer : public ::RPG::GameCore::TaskConfig
 	{

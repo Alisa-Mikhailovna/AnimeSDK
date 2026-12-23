@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class SetDynamicValueByProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOJPINCJGNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F12C0)
+#define MOJPINCJGNI_CTOR_OFFSET UNITYSDK_OFFSET(0xCA8DC70)
 
-inline static constexpr unsigned int MOJPINCJGNI_TypeDefinitionIndex = 56648;
+inline static constexpr unsigned int MOJPINCJGNI_TypeDefinitionIndex = 57777;
 
 	class MOJPINCJGNI : public ::DNOPKLPLACJ
 	{

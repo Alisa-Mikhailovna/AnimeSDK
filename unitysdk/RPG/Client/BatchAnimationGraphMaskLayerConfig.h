@@ -5,11 +5,11 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::Rendering { class BatchAnimationClip; }
 
-#define RPG_CLIENT_BATCHANIMATIONGRAPHMASKLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD156560)
+#define RPG_CLIENT_BATCHANIMATIONGRAPHMASKLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD9F6DF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BatchAnimationGraphMaskLayerConfig_TypeDefinitionIndex = 61296;
+	inline static constexpr unsigned int BatchAnimationGraphMaskLayerConfig_TypeDefinitionIndex = 62433;
 
 	class BatchAnimationGraphMaskLayerConfig : public ::UnityEngine::ScriptableObject
 	{

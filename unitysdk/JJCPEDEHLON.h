@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JJCPEDEHLON_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD6F350)
+#define JJCPEDEHLON_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE8150)
 
-inline static constexpr unsigned int JJCPEDEHLON_TypeDefinitionIndex = 43932;
+inline static constexpr unsigned int JJCPEDEHLON_TypeDefinitionIndex = 44590;
 
 	class JJCPEDEHLON : public ::System::Object
 	{

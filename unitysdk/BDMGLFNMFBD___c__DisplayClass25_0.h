@@ -4,10 +4,10 @@
 class BDMGLFNMFBD;
 namespace UnityEngine { class GameObject; }
 
-#define BDMGLFNMFBD___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0x170C8EF0)
-#define BDMGLFNMFBD___C__DISPLAYCLASS25_0___PLAYEFFECTONBRICK_B__0_OFFSET UNITYSDK_OFFSET(0x170C9740)
+#define BDMGLFNMFBD___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB3AAE0)
+#define BDMGLFNMFBD___C__DISPLAYCLASS25_0___PLAYEFFECTONBRICK_B__0_OFFSET UNITYSDK_OFFSET(0xBB3B330)
 
-inline static constexpr unsigned int BDMGLFNMFBD___c__DisplayClass25_0_TypeDefinitionIndex = 81894;
+inline static constexpr unsigned int BDMGLFNMFBD___c__DisplayClass25_0_TypeDefinitionIndex = 83799;
 
 	class BDMGLFNMFBD___c__DisplayClass25_0 : public ::System::Object
 	{

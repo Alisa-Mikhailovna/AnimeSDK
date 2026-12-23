@@ -6,23 +6,23 @@ namespace System { class String; }
 namespace UnityEngine::Rendering { class VolumeComponent; }
 namespace UnityEngine::Rendering { class VolumeProfile; }
 
-#define KEPBHJAKHCL_BIHKNODHIDI_OFFSET UNITYSDK_OFFSET(0xBC0FCD0)
-#define KEPBHJAKHCL_CTOR_1_OFFSET UNITYSDK_OFFSET(0xBC0FB50)
-#define KEPBHJAKHCL_CTOR_OFFSET UNITYSDK_OFFSET(0xBC0FB20)
-#define KEPBHJAKHCL_DGPLBNAIIGN_OFFSET UNITYSDK_OFFSET(0xBC0FB60)
-#define KEPBHJAKHCL_GMFKFFBMACL_OFFSET UNITYSDK_OFFSET(0xBC101A0)
-#define KEPBHJAKHCL_KBFDFOGDILL_OFFSET UNITYSDK_OFFSET(0xBC0FFB0)
-#define KEPBHJAKHCL_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBC101F0)
+#define KEPBHJAKHCL_BIHKNODHIDI_OFFSET UNITYSDK_OFFSET(0xC2FD040)
+#define KEPBHJAKHCL_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC2FCEC0)
+#define KEPBHJAKHCL_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FCE90)
+#define KEPBHJAKHCL_DGPLBNAIIGN_OFFSET UNITYSDK_OFFSET(0xC2FCED0)
+#define KEPBHJAKHCL_GMFKFFBMACL_OFFSET UNITYSDK_OFFSET(0xC2FD510)
+#define KEPBHJAKHCL_KBFDFOGDILL_OFFSET UNITYSDK_OFFSET(0xC2FD320)
+#define KEPBHJAKHCL_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC2FD560)
 
-inline static constexpr unsigned int KEPBHJAKHCL_TypeDefinitionIndex = 50268;
+inline static constexpr unsigned int KEPBHJAKHCL_TypeDefinitionIndex = 51125;
 
 	class KEPBHJAKHCL : public ::DGICFAFGCPA
 	{
 	public:
-		::UnityEngine::Rendering::VolumeComponent* BJHBCJJDKML; // 0x20
-		::UnityEngine::Rendering::VolumeComponent* LOJMPFBJHLC; // 0x28
+		::UnityEngine::Rendering::VolumeComponent* LOJMPFBJHLC; // 0x20
+		::UnityEngine::Rendering::VolumeComponent* NHJPKHOMNCA; // 0x28
 		::UnityEngine::Rendering::VolumeComponent* PBKIIDDODAD; // 0x30
-		::UnityEngine::Rendering::VolumeComponent* NHJPKHOMNCA; // 0x38
+		::UnityEngine::Rendering::VolumeComponent* BJHBCJJDKML; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KEPBHJAKHCL_CTOR_OFFSET))(this);

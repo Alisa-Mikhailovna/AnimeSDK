@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightJadeShopEffect; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_GRIDFIGHTJADESHOPEFFECT___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBDA4A0)
-#define RPG_CLIENT_GRIDFIGHTJADESHOPEFFECT___C__DISPLAYCLASS26_0__BUYGOOD_B__0_OFFSET UNITYSDK_OFFSET(0xDBDC310)
+#define RPG_CLIENT_GRIDFIGHTJADESHOPEFFECT___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4FBEE0)
+#define RPG_CLIENT_GRIDFIGHTJADESHOPEFFECT___C__DISPLAYCLASS26_0__BUYGOOD_B__0_OFFSET UNITYSDK_OFFSET(0xE4FDE00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightJadeShopEffect___c__DisplayClass26_0_TypeDefinitionIndex = 67254;
+	inline static constexpr unsigned int GridFightJadeShopEffect___c__DisplayClass26_0_TypeDefinitionIndex = 68446;
 
 	class GridFightJadeShopEffect___c__DisplayClass26_0 : public ::System::Object
 	{

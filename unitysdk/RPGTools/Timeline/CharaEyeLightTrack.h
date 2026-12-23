@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_CHARAEYELIGHTTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF39EC00)
-#define RPGTOOLS_TIMELINE_CHARAEYELIGHTTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF39ED70)
+#define RPGTOOLS_TIMELINE_CHARAEYELIGHTTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD72DC0)
+#define RPGTOOLS_TIMELINE_CHARAEYELIGHTTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD72F30)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharaEyeLightTrack_TypeDefinitionIndex = 48962;
+	inline static constexpr unsigned int CharaEyeLightTrack_TypeDefinitionIndex = 49811;
 
 	class CharaEyeLightTrack : public ::RPGTools::Timeline::CharacterTrack
 	{

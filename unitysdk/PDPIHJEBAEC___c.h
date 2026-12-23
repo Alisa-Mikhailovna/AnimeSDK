@@ -6,23 +6,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define PDPIHJEBAEC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB6B9B0)
-#define PDPIHJEBAEC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB6B9E0)
-#define PDPIHJEBAEC___C__PROJECT_B__3_0_OFFSET UNITYSDK_OFFSET(0x1DB6B9F0)
+#define PDPIHJEBAEC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9C6FA0)
+#define PDPIHJEBAEC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C6FD0)
+#define PDPIHJEBAEC___C__PROJECT_B__3_0_OFFSET UNITYSDK_OFFSET(0x1E9C6FE0)
 
-inline static constexpr unsigned int PDPIHJEBAEC___c_TypeDefinitionIndex = 44351;
+inline static constexpr unsigned int PDPIHJEBAEC___c_TypeDefinitionIndex = 45009;
 
 	class PDPIHJEBAEC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59080);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30120);
 		}
 
 		static ::System::Func_3<::UnityEngine::Vector3, ::KLNKLOMDIIC, ::System::Single>** StaticGet___9__3_0()
 		{
-			return (::System::Func_3<::UnityEngine::Vector3, ::KLNKLOMDIIC, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59088);
+			return (::System::Func_3<::UnityEngine::Vector3, ::KLNKLOMDIIC, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30128);
 		}
 
 		static ::System::Void _cctor()

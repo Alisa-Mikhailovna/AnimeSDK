@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define PEDCIFADFOG_CTOR_OFFSET UNITYSDK_OFFSET(0xC93A7B0)
+#define PEDCIFADFOG_CTOR_OFFSET UNITYSDK_OFFSET(0xD189F90)
 
-inline static constexpr unsigned int PEDCIFADFOG_TypeDefinitionIndex = 76143;
+inline static constexpr unsigned int PEDCIFADFOG_TypeDefinitionIndex = 77375;
 
 	class PEDCIFADFOG
 	{

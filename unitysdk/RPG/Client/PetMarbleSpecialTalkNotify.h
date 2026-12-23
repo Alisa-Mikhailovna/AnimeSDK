@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PETMARBLESPECIALTALKNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0xE542140)
+#define RPG_CLIENT_PETMARBLESPECIALTALKNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0xEEF9620)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PetMarbleSpecialTalkNotify_TypeDefinitionIndex = 67762;
+	inline static constexpr unsigned int PetMarbleSpecialTalkNotify_TypeDefinitionIndex = 68954;
 
 	class PetMarbleSpecialTalkNotify : public ::System::Object
 	{

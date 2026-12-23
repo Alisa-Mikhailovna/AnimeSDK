@@ -6,9 +6,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define VECTOR3CURVEBUNDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE8E9A0)
+#define VECTOR3CURVEBUNDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20D5D010)
 
-inline static constexpr unsigned int Vector3CurveBundle_TypeDefinitionIndex = 45058;
+inline static constexpr unsigned int Vector3CurveBundle_TypeDefinitionIndex = 45781;
 
 	class Vector3CurveBundle : public ::System::Object
 	{

@@ -5,9 +5,9 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int OrderedAsyncEnumerable_1__OrderedAsyncEnumerator__CreateSortSource_d__11_TypeDefinitionIndex = 46557;
+	inline static constexpr unsigned int OrderedAsyncEnumerable_1__OrderedAsyncEnumerator__CreateSortSource_d__11_TypeDefinitionIndex = 47385;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11>
+	template <typename T>
 	struct alignas(8) OrderedAsyncEnumerable_1__OrderedAsyncEnumerator__CreateSortSource_d__11
 	{
 		::System::Int32 __1__state; // 0x0

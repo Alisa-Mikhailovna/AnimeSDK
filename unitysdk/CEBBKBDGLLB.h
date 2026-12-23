@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int CEBBKBDGLLB_TypeDefinitionIndex = 73064;
+inline static constexpr unsigned int CEBBKBDGLLB_TypeDefinitionIndex = 74275;
 
 	struct alignas(4) CEBBKBDGLLB
 	{

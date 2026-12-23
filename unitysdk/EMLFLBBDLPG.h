@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvEntitySetExtAnimLayerEnable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EMLFLBBDLPG_CTOR_OFFSET UNITYSDK_OFFSET(0x164A16A0)
-#define EMLFLBBDLPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164A16D0)
+#define EMLFLBBDLPG_CTOR_OFFSET UNITYSDK_OFFSET(0x16F66D60)
+#define EMLFLBBDLPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F66D90)
 
-inline static constexpr unsigned int EMLFLBBDLPG_TypeDefinitionIndex = 53475;
+inline static constexpr unsigned int EMLFLBBDLPG_TypeDefinitionIndex = 54588;
 
 	class EMLFLBBDLPG
 	{

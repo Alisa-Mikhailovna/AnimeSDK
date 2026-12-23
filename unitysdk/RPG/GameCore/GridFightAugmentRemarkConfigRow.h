@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightAugmentRemarkConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTAUGMENTREMARKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9303A0)
-#define RPG_GAMECORE_GRIDFIGHTAUGMENTREMARKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E930220)
+#define RPG_GAMECORE_GRIDFIGHTAUGMENTREMARKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C05B0)
+#define RPG_GAMECORE_GRIDFIGHTAUGMENTREMARKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C0430)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightAugmentRemarkConfigRow_TypeDefinitionIndex = 13479;
+	inline static constexpr unsigned int GridFightAugmentRemarkConfigRow_TypeDefinitionIndex = 13845;
 
 	class GridFightAugmentRemarkConfigRow : public ::System::Object
 	{

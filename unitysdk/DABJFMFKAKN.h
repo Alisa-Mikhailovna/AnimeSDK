@@ -7,20 +7,20 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class ParticleSystem; }
 namespace UnityEngine { class Transform; }
 
-#define DABJFMFKAKN_BLHLHDNGJOM_OFFSET UNITYSDK_OFFSET(0xE91DCA0)
-#define DABJFMFKAKN_CTOR_OFFSET UNITYSDK_OFFSET(0xE91DE80)
-#define DABJFMFKAKN_DEJEIKJJHCE_OFFSET UNITYSDK_OFFSET(0xE91DD70)
-#define DABJFMFKAKN_PEGNJCBFPFB_OFFSET UNITYSDK_OFFSET(0xE91DDC0)
+#define DABJFMFKAKN_BLHLHDNGJOM_OFFSET UNITYSDK_OFFSET(0xF5A4F80)
+#define DABJFMFKAKN_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A5160)
+#define DABJFMFKAKN_DEJEIKJJHCE_OFFSET UNITYSDK_OFFSET(0xF5A5050)
+#define DABJFMFKAKN_PEGNJCBFPFB_OFFSET UNITYSDK_OFFSET(0xF5A50A0)
 
-inline static constexpr unsigned int DABJFMFKAKN_TypeDefinitionIndex = 73364;
+inline static constexpr unsigned int DABJFMFKAKN_TypeDefinitionIndex = 74575;
 
 	class DABJFMFKAKN : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::ParticleSystem* AINFBDIJDEN; // 0x60
-		::UnityEngine::ParticleSystem* ENDFGNLJKGB; // 0x68
-		::UnityEngine::Transform* POICFHABNMJ; // 0x70
-		::UnityEngine::Vector3 LIJJDMDKLLF; // 0x78
+		::UnityEngine::Transform* POICFHABNMJ; // 0x68
+		::UnityEngine::ParticleSystem* ENDFGNLJKGB; // 0x70
+		::UnityEngine::ParticleSystem* AINFBDIJDEN; // 0x78
+		::UnityEngine::Vector3 LIJJDMDKLLF; // 0x80
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DABJFMFKAKN_CTOR_OFFSET))(this);

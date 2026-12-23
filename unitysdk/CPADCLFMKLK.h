@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BOFJHGFAJBN.h"
 
-#define CPADCLFMKLK_CTOR_OFFSET UNITYSDK_OFFSET(0xE61ACE0)
+#define CPADCLFMKLK_CTOR_OFFSET UNITYSDK_OFFSET(0xF2FD310)
 
-inline static constexpr unsigned int CPADCLFMKLK_TypeDefinitionIndex = 50728;
+inline static constexpr unsigned int CPADCLFMKLK_TypeDefinitionIndex = 51585;
 
 	class CPADCLFMKLK : public ::BOFJHGFAJBN
 	{

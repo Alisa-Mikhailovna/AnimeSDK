@@ -10,16 +10,16 @@ namespace RPG::Client::FateRin::Battle { class IFateRinBattleHudCardAreaViewMode
 namespace RPG::Client::FateRin::Battle { class IFateRinBattleHudInputBrain; }
 namespace RPG::Client::FateRin::Battle { class IFateRinCardHitTestService; }
 
-#define KMBPODMNLAN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBD87C00)
-#define KMBPODMNLAN_CTOR_OFFSET UNITYSDK_OFFSET(0xBD87B30)
+#define KMBPODMNLAN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC48B070)
+#define KMBPODMNLAN_CTOR_OFFSET UNITYSDK_OFFSET(0xC48AFA0)
 
-inline static constexpr unsigned int KMBPODMNLAN_TypeDefinitionIndex = 83708;
+inline static constexpr unsigned int KMBPODMNLAN_TypeDefinitionIndex = 85635;
 
 	class KMBPODMNLAN : public ::System::Object
 	{
 	public:
-		::JMIAGJADDDK* LFCGFHMCEFD; // 0x10
-		::CAEBEEOCLLI* ODBKGBNKPPJ; // 0x18
+		::CAEBEEOCLLI* ODBKGBNKPPJ; // 0x10
+		::JMIAGJADDDK* LFCGFHMCEFD; // 0x18
 		::MOHDOOBDGIL* JPOICDFFNLN; // 0x20
 		::System::Void _ctor(::OBJANKHLNGO* a1)
 		{

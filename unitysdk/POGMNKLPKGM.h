@@ -6,24 +6,24 @@ class POGMNKLPKGM;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define POGMNKLPKGM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E525830)
-#define POGMNKLPKGM_CREATENATIVEDICTIONARY_OFFSET UNITYSDK_OFFSET(0x1E525770)
-#define POGMNKLPKGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E525720)
-#define POGMNKLPKGM_READROW_OFFSET UNITYSDK_OFFSET(0x1E5257D0)
+#define POGMNKLPKGM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3BFF00)
+#define POGMNKLPKGM_CREATENATIVEDICTIONARY_OFFSET UNITYSDK_OFFSET(0x1F3BFE40)
+#define POGMNKLPKGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3BFDF0)
+#define POGMNKLPKGM_READROW_OFFSET UNITYSDK_OFFSET(0x1F3BFEA0)
 
-inline static constexpr unsigned int POGMNKLPKGM_TypeDefinitionIndex = 10847;
+inline static constexpr unsigned int POGMNKLPKGM_TypeDefinitionIndex = 11137;
 
 	class POGMNKLPKGM
 	{
 	public:
 		static ::POGMNKLPKGM** StaticGet_OBNANPFLCOO()
 		{
-			return (::POGMNKLPKGM**)UnitySDK::FromName("", "POGMNKLPKGM")->GetStaticField(0x27770);
+			return (::POGMNKLPKGM**)UnitySDK::FromName("", "POGMNKLPKGM")->GetStaticField(0x13310);
 		}
 
 		static ::IACGHDENOPA** StaticGet_LLFPDGEEGCD()
 		{
-			return (::IACGHDENOPA**)UnitySDK::FromName("", "POGMNKLPKGM")->GetStaticField(0x27778);
+			return (::IACGHDENOPA**)UnitySDK::FromName("", "POGMNKLPKGM")->GetStaticField(0x13318);
 		}
 
 		::System::Void _ctor(::System::String* a1)

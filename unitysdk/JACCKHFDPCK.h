@@ -8,18 +8,18 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define JACCKHFDPCK_CCTOR_OFFSET UNITYSDK_OFFSET(0xB876550)
-#define JACCKHFDPCK_DGBHFNCJEGP_OFFSET UNITYSDK_OFFSET(0xB876410)
-#define JACCKHFDPCK_DGIFGCJKELM_OFFSET UNITYSDK_OFFSET(0xB8762C0)
+#define JACCKHFDPCK_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF4AA30)
+#define JACCKHFDPCK_DGBHFNCJEGP_OFFSET UNITYSDK_OFFSET(0xBF4A8F0)
+#define JACCKHFDPCK_DGIFGCJKELM_OFFSET UNITYSDK_OFFSET(0xBF4A7A0)
 
-inline static constexpr unsigned int JACCKHFDPCK_TypeDefinitionIndex = 61394;
+inline static constexpr unsigned int JACCKHFDPCK_TypeDefinitionIndex = 62548;
 
 	class JACCKHFDPCK : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>** StaticGet_GGEDMGOGICB()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "JACCKHFDPCK")->GetStaticField(0x4E230);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "JACCKHFDPCK")->GetStaticField(0x254D0);
 		}
 
 		static ::System::Void _cctor()

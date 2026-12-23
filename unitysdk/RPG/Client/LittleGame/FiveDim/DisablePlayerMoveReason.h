@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int DisablePlayerMoveReason_TypeDefinitionIndex = 44420;
+	inline static constexpr unsigned int DisablePlayerMoveReason_TypeDefinitionIndex = 45078;
 
 	enum class DisablePlayerMoveReason : ::System::Int32
 	{

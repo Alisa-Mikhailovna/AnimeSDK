@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarTransitionConfig; }
 namespace RPG::GameCore { class CustomMazeBattleTransitionConfig; }
 
-#define RPG_GAMECORE_AVATARTRANSITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E652190)
-#define RPG_GAMECORE_AVATARTRANSITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6520D0)
+#define RPG_GAMECORE_AVATARTRANSITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4ECA30)
+#define RPG_GAMECORE_AVATARTRANSITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4EC940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarTransitionConfig_TypeDefinitionIndex = 17783;
+	inline static constexpr unsigned int AvatarTransitionConfig_TypeDefinitionIndex = 18403;
 
 	class AvatarTransitionConfig : public ::RPG::GameCore::JsonConfig
 	{

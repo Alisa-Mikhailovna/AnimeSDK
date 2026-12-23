@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/NotifyType.h"
 namespace System { class Object; }
 
-#define LMBPGMHIKPE_CTOR_OFFSET UNITYSDK_OFFSET(0xE590)
+#define LMBPGMHIKPE_CTOR_OFFSET UNITYSDK_OFFSET(0xEB90)
 #define LMBPGMHIKPE_GET_EVENTOBJECT_OFFSET UNITYSDK_OFFSET(0x1D40)
-#define LMBPGMHIKPE_GET_NOTIFYTYPE_OFFSET UNITYSDK_OFFSET(0xE600)
+#define LMBPGMHIKPE_GET_NOTIFYTYPE_OFFSET UNITYSDK_OFFSET(0xEC20)
 
-inline static constexpr unsigned int LMBPGMHIKPE_TypeDefinitionIndex = 66769;
+inline static constexpr unsigned int LMBPGMHIKPE_TypeDefinitionIndex = 67962;
 
 	struct alignas(8) LMBPGMHIKPE
 	{

@@ -29,523 +29,523 @@ namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine::Rendering { class IRPData; }
 
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ADDACTOR_OFFSET UNITYSDK_OFFSET(0x1DE15630)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ADDAMBIENTVOLUMNE_OFFSET UNITYSDK_OFFSET(0x1DE15A40)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ADDFLAG_OFFSET UNITYSDK_OFFSET(0x1DE15810)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ATTACHRENDERS_OFFSET UNITYSDK_OFFSET(0x1DE158F0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE148D0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_CHECKSPRBATCHOPT_OFFSET UNITYSDK_OFFSET(0x1DE148B0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_CLEANUPSHADOWCACHE_OFFSET UNITYSDK_OFFSET(0x1DE15D20)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_DECDITHER_OFFSET UNITYSDK_OFFSET(0x1DE15C20)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ENDUIPP_OFFSET UNITYSDK_OFFSET(0x1DE16040)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_FORCEUPDATESCENESHADOW_OFFSET UNITYSDK_OFFSET(0x1DE15D30)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GETCAMERAVERISON_OFFSET UNITYSDK_OFFSET(0x1DE15C90)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GET_SHADOWCENTERGO_OFFSET UNITYSDK_OFFSET(0x1DE16090)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GET_USEMPB_OFFSET UNITYSDK_OFFSET(0x1DE16180)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GET_USESRPBATCH_OFFSET UNITYSDK_OFFSET(0x1DE15520)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GET_VALIDLOCALREFLECTION_OFFSET UNITYSDK_OFFSET(0x1DE161F0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_HIDEACTOR_OFFSET UNITYSDK_OFFSET(0x1DE157C0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_INCDITHER_OFFSET UNITYSDK_OFFSET(0x1DE15BF0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_INCREASECAMERAVERSION_OFFSET UNITYSDK_OFFSET(0x1DE15CC0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ISFORCECSMPERFRAME_OFFSET UNITYSDK_OFFSET(0x1DE16120)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ONCHANGEENV_OFFSET UNITYSDK_OFFSET(0x1DE15530)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ONENTERSCENE_OFFSET UNITYSDK_OFFSET(0x1DE15030)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ONLEAVESCENE_OFFSET UNITYSDK_OFFSET(0x1DE15100)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ONQUIT_OFFSET UNITYSDK_OFFSET(0x1DE15600)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_QUERYACTOR_OFFSET UNITYSDK_OFFSET(0x1DE15A30)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REFRESHACTORRENDER_OFFSET UNITYSDK_OFFSET(0x1DE15860)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REFRESHACTOR_OFFSET UNITYSDK_OFFSET(0x1DE15830)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REGISTERCRPDATA_OFFSET UNITYSDK_OFFSET(0x1DE16340)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REMOVEABOVEOFFSET_OFFSET UNITYSDK_OFFSET(0x1DE159D0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REMOVEACTOR_OFFSET UNITYSDK_OFFSET(0x1DE15750)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REMOVEAMBIENTVOLUMNE_OFFSET UNITYSDK_OFFSET(0x1DE15B40)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REMOVEFLAG_OFFSET UNITYSDK_OFFSET(0x1DE15820)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETABOVEOFFSET_OFFSET UNITYSDK_OFFSET(0x1DE15700)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETCACHEPOSITION_OFFSET UNITYSDK_OFFSET(0x1DE15980)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETENABLEINDOORCHARACTERSHADOW_OFFSET UNITYSDK_OFFSET(0x1DE15E00)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETOBJLOCALLIGHT_OFFSET UNITYSDK_OFFSET(0x1DE15A10)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETSHADOWPROBEBLEND_OFFSET UNITYSDK_OFFSET(0x1DE15CF0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETUSEMPB_OFFSET UNITYSDK_OFFSET(0x1DE161C0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SET_SHADOWCENTERGO_OFFSET UNITYSDK_OFFSET(0x1DE160C0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_STARTUIPP_OFFSET UNITYSDK_OFFSET(0x1DE15E30)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_UNREGISTERCRPDATA_OFFSET UNITYSDK_OFFSET(0x1DE16580)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_UPDATEALLCRPDATA_OFFSET UNITYSDK_OFFSET(0x1DE165F0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__CLEARCRPDATA_OFFSET UNITYSDK_OFFSET(0x1DE153F0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__INIT_OFFSET UNITYSDK_OFFSET(0x1DE148A0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__ONLEAVESCENE_OFFSET UNITYSDK_OFFSET(0x1DE148C0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__ONSCENELOADED_OFFSET UNITYSDK_OFFSET(0x1DE168E0)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__ONSCENEUNLOADED_OFFSET UNITYSDK_OFFSET(0x1DE16910)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ADDACTOR_OFFSET UNITYSDK_OFFSET(0x1EC7D1F0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ADDAMBIENTVOLUMNE_OFFSET UNITYSDK_OFFSET(0x1EC7D600)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ADDFLAG_OFFSET UNITYSDK_OFFSET(0x1EC7D3D0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ATTACHRENDERS_OFFSET UNITYSDK_OFFSET(0x1EC7D4B0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC7C490)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_CHECKSPRBATCHOPT_OFFSET UNITYSDK_OFFSET(0x1EC7C470)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_CLEANUPSHADOWCACHE_OFFSET UNITYSDK_OFFSET(0x1EC7D8E0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_DECDITHER_OFFSET UNITYSDK_OFFSET(0x1EC7D7E0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ENDUIPP_OFFSET UNITYSDK_OFFSET(0x1EC7DC00)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_FORCEUPDATESCENESHADOW_OFFSET UNITYSDK_OFFSET(0x1EC7D8F0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GETCAMERAVERISON_OFFSET UNITYSDK_OFFSET(0x1EC7D850)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GET_SHADOWCENTERGO_OFFSET UNITYSDK_OFFSET(0x1EC7DC50)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GET_USEMPB_OFFSET UNITYSDK_OFFSET(0x1EC7DD40)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GET_USESRPBATCH_OFFSET UNITYSDK_OFFSET(0x1EC7D0E0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_GET_VALIDLOCALREFLECTION_OFFSET UNITYSDK_OFFSET(0x1EC7DDB0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_HIDEACTOR_OFFSET UNITYSDK_OFFSET(0x1EC7D380)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_INCDITHER_OFFSET UNITYSDK_OFFSET(0x1EC7D7B0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_INCREASECAMERAVERSION_OFFSET UNITYSDK_OFFSET(0x1EC7D880)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ISFORCECSMPERFRAME_OFFSET UNITYSDK_OFFSET(0x1EC7DCE0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ONCHANGEENV_OFFSET UNITYSDK_OFFSET(0x1EC7D0F0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ONENTERSCENE_OFFSET UNITYSDK_OFFSET(0x1EC7CBF0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ONLEAVESCENE_OFFSET UNITYSDK_OFFSET(0x1EC7CCC0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_ONQUIT_OFFSET UNITYSDK_OFFSET(0x1EC7D1C0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_QUERYACTOR_OFFSET UNITYSDK_OFFSET(0x1EC7D5F0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REFRESHACTORRENDER_OFFSET UNITYSDK_OFFSET(0x1EC7D420)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REFRESHACTOR_OFFSET UNITYSDK_OFFSET(0x1EC7D3F0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REGISTERCRPDATA_OFFSET UNITYSDK_OFFSET(0x1EC7DF00)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REMOVEABOVEOFFSET_OFFSET UNITYSDK_OFFSET(0x1EC7D590)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REMOVEACTOR_OFFSET UNITYSDK_OFFSET(0x1EC7D310)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REMOVEAMBIENTVOLUMNE_OFFSET UNITYSDK_OFFSET(0x1EC7D700)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_REMOVEFLAG_OFFSET UNITYSDK_OFFSET(0x1EC7D3E0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETABOVEOFFSET_OFFSET UNITYSDK_OFFSET(0x1EC7D2C0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETCACHEPOSITION_OFFSET UNITYSDK_OFFSET(0x1EC7D540)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETENABLEINDOORCHARACTERSHADOW_OFFSET UNITYSDK_OFFSET(0x1EC7D9C0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETOBJLOCALLIGHT_OFFSET UNITYSDK_OFFSET(0x1EC7D5D0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETSHADOWPROBEBLEND_OFFSET UNITYSDK_OFFSET(0x1EC7D8B0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SETUSEMPB_OFFSET UNITYSDK_OFFSET(0x1EC7DD80)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_SET_SHADOWCENTERGO_OFFSET UNITYSDK_OFFSET(0x1EC7DC80)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_STARTUIPP_OFFSET UNITYSDK_OFFSET(0x1EC7D9F0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_UNREGISTERCRPDATA_OFFSET UNITYSDK_OFFSET(0x1EC7E140)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS_UPDATEALLCRPDATA_OFFSET UNITYSDK_OFFSET(0x1EC7E1B0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__CLEARCRPDATA_OFFSET UNITYSDK_OFFSET(0x1EC7CFB0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__INIT_OFFSET UNITYSDK_OFFSET(0x1EC7C460)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__ONLEAVESCENE_OFFSET UNITYSDK_OFFSET(0x1EC7C480)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__ONSCENELOADED_OFFSET UNITYSDK_OFFSET(0x1EC7E4A0)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS__ONSCENEUNLOADED_OFFSET UNITYSDK_OFFSET(0x1EC7E4D0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RenderingGlobalVars_TypeDefinitionIndex = 38571;
+	inline static constexpr unsigned int RenderingGlobalVars_TypeDefinitionIndex = 39231;
 
 	class RenderingGlobalVars : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::RPG::CustomRP::IPlaneReflection*>** StaticGet_localReflection()
+		static ::UnityEngine::PassTagID* StaticGet__Scene_Lux_Emission_()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::CustomRP::IPlaneReflection*>**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFA0);
-		}
-
-		static ::Il2CppArray<::UnityEngine::Matrix4x4>** StaticGet_capsules()
-		{
-			return (::Il2CppArray<::UnityEngine::Matrix4x4>**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFA8);
-		}
-
-		static ::UnityEngine::PassTagID* StaticGet_CustomForwardOpaque()
-		{
-			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFB0);
-		}
-
-		static ::RPG::CustomRP::AvatarEffectInfo** StaticGet_AvatarEffectsHalfRes()
-		{
-			return (::RPG::CustomRP::AvatarEffectInfo**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFC0);
-		}
-
-		static ::RPG::CustomRP::BlackboardMgr** StaticGet_blackboardMgr()
-		{
-			return (::RPG::CustomRP::BlackboardMgr**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFC8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Behaviour*, ::UnityEngine::Rendering::IRPData*>** StaticGet__CRPDisableDataCache()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Behaviour*, ::UnityEngine::Rendering::IRPData*>**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFD0);
-		}
-
-		static ::RPG::CustomRP::AvatarEffectInfo** StaticGet_AvatarEffects()
-		{
-			return (::RPG::CustomRP::AvatarEffectInfo**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFD8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Behaviour*, ::UnityEngine::Rendering::IRPData*>** StaticGet__CRPDataCache()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Behaviour*, ::UnityEngine::Rendering::IRPData*>**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFE0);
+			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C20);
 		}
 
 		static ::UnityEngine::PassTagID* StaticGet_ForwardEmission()
 		{
-			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFE8);
+			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C30);
 		}
 
-		static ::UnityEngine::PassTagID* StaticGet__Scene_Lux_Emission_()
+		static ::UnityEngine::PassTagID* StaticGet_CustomForwardOpaque()
 		{
-			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xCFF8);
+			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C40);
 		}
 
-		static ::UnityEngine::PassTagID* StaticGet_CustomRPTransparent()
+		static ::RPG::CustomRP::BlackboardMgr** StaticGet_blackboardMgr()
 		{
-			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xD008);
+			return (::RPG::CustomRP::BlackboardMgr**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C50);
 		}
 
 		static ::UnityEngine::PassTagID* StaticGet_LightingGBufferEyeHair()
 		{
-			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xD018);
-		}
-
-		static ::UnityEngine::GameObject** StaticGet__shadowCenterGo()
-		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xD028);
-		}
-
-		static ::UnityEngine::RenderTexture** StaticGet__UIPPRT()
-		{
-			return (::UnityEngine::RenderTexture**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xD030);
-		}
-
-		static ::PlaneReflectionProxy** StaticGet_PlaneReflectionProxy()
-		{
-			return (::PlaneReflectionProxy**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xD038);
+			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C58);
 		}
 
 		static ::RPG::CustomRP::IEngineEnvSystem** StaticGet_engienEnvSystem()
 		{
-			return (::RPG::CustomRP::IEngineEnvSystem**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xD040);
+			return (::RPG::CustomRP::IEngineEnvSystem**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C68);
+		}
+
+		static ::RPG::CustomRP::AvatarEffectInfo** StaticGet_AvatarEffects()
+		{
+			return (::RPG::CustomRP::AvatarEffectInfo**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C70);
+		}
+
+		static ::RPG::CustomRP::AvatarEffectInfo** StaticGet_AvatarEffectsHalfRes()
+		{
+			return (::RPG::CustomRP::AvatarEffectInfo**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C78);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Behaviour*, ::UnityEngine::Rendering::IRPData*>** StaticGet__CRPDisableDataCache()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Behaviour*, ::UnityEngine::Rendering::IRPData*>**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C80);
+		}
+
+		static ::UnityEngine::RenderTexture** StaticGet__UIPPRT()
+		{
+			return (::UnityEngine::RenderTexture**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C88);
+		}
+
+		static ::UnityEngine::PassTagID* StaticGet_CustomRPTransparent()
+		{
+			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1C90);
+		}
+
+		static ::PlaneReflectionProxy** StaticGet_PlaneReflectionProxy()
+		{
+			return (::PlaneReflectionProxy**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1CA0);
+		}
+
+		static ::Il2CppArray<::UnityEngine::Matrix4x4>** StaticGet_capsules()
+		{
+			return (::Il2CppArray<::UnityEngine::Matrix4x4>**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1CA8);
 		}
 
 		static ::UnityEngine::PassTagID* StaticGet_CustomRPTransparent2()
 		{
-			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xD048);
+			return (::UnityEngine::PassTagID*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1CB0);
 		}
 
-		static ::System::Int32* StaticGet_StencilMonsterStart()
+		static ::UnityEngine::GameObject** StaticGet__shadowCenterGo()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1920);
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1CC0);
 		}
 
-		static ::System::Single* StaticGet_PerObjectShadowHighQulityRange()
+		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Behaviour*, ::UnityEngine::Rendering::IRPData*>** StaticGet__CRPDataCache()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1924);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Behaviour*, ::UnityEngine::Rendering::IRPData*>**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1CC8);
 		}
 
-		static ::System::Boolean* StaticGet_EnablePostProcessing()
+		static ::System::Collections::Generic::List_1<::RPG::CustomRP::IPlaneReflection*>** StaticGet_localReflection()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1928);
-		}
-
-		static ::System::Boolean* StaticGet_IsStoryMode()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1929);
-		}
-
-		static ::System::Boolean* StaticGet_RTSupported_R10G10B10A2()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x192A);
-		}
-
-		static ::System::Boolean* StaticGet_DrawTransparentObjects()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x192B);
-		}
-
-		static ::UnityEngine::Vector4* StaticGet_capsuleColor()
-		{
-			return (::UnityEngine::Vector4*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x192C);
-		}
-
-		static ::System::Boolean* StaticGet_DisableLowQualityEyeHairStencil()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x193C);
-		}
-
-		static ::System::Boolean* StaticGet_MaskCSMBlend()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x193D);
-		}
-
-		static ::System::Boolean* StaticGet_EnableSSR()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x193E);
-		}
-
-		static ::System::Boolean* StaticGet_EnableSkipDraw()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x193F);
-		}
-
-		static ::System::UInt32* StaticGet_LocalShadowCasterRenderingLayerMask()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1940);
-		}
-
-		static ::RPG::CustomRP::BlurParam* StaticGet_PlaneBlurParam()
-		{
-			return (::RPG::CustomRP::BlurParam*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1944);
-		}
-
-		static ::System::UInt32* StaticGet_DynamicShadowRenderingLayerMask()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x194C);
-		}
-
-		static ::System::UInt32* StaticGet_DisableCullingRenderingLayerMask()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1950);
-		}
-
-		static ::System::UInt32* StaticGet_PreDepthAlphaTestLayerMask()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1954);
-		}
-
-		static ::System::UInt32* StaticGet_ReflectorCasterRenderingLayerMask()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1958);
-		}
-
-		static ::System::Single* StaticGet_ignoreMainLightLimit()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x195C);
-		}
-
-		static ::System::Boolean* StaticGet_OnePassShadowOnlyResolve()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1960);
-		}
-
-		static ::System::Boolean* StaticGet_needForceUpdateEnv()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1961);
-		}
-
-		static ::System::Boolean* StaticGet__UseMPB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1962);
-		}
-
-		static ::System::Boolean* StaticGet_DisableLocalLightLerp()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1963);
-		}
-
-		static ::System::UInt32* StaticGet_DefaultRenderingLayerMask()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1964);
-		}
-
-		static ::System::Int32* StaticGet_DisableUpdate()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1968);
-		}
-
-		static ::RPG::CustomRP::EProbeResOverride* StaticGet_ProbeResOverride()
-		{
-			return (::RPG::CustomRP::EProbeResOverride*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x196C);
-		}
-
-		static ::System::Int32* StaticGet_DisableLocalMainLight()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1970);
-		}
-
-		static ::System::UInt32* StaticGet_SSRReflactorRenderingLayerMask()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1974);
-		}
-
-		static ::RPG::CustomRP::EPlaneReflectionMode* StaticGet_PlaneReflectionMode()
-		{
-			return (::RPG::CustomRP::EPlaneReflectionMode*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1978);
-		}
-
-		static ::System::Int32* StaticGet_StencilCharacterStart()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x197C);
-		}
-
-		static ::System::Boolean* StaticGet_DrawOpaqueObjects()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1980);
-		}
-
-		static ::System::Boolean* StaticGet_EnableIndoorCharacterShadow()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1981);
-		}
-
-		static ::System::Boolean* StaticGet_RTSupported_ARGBFloat()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1982);
-		}
-
-		static ::System::Boolean* StaticGet_DeferProbe()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1983);
-		}
-
-		static ::System::UInt32* StaticGet_AdditionalReflectionCasterRLM()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1984);
-		}
-
-		static ::System::Single* StaticGet_PlanarReflectionRTScale()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1988);
-		}
-
-		static ::System::Boolean* StaticGet_ForwardUpdateShadow()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x198C);
-		}
-
-		static ::System::Boolean* StaticGet_RTSupported_R10G11B11UF()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x198D);
-		}
-
-		static ::System::Boolean* StaticGet_DebugDisableVSM()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x198E);
-		}
-
-		static ::System::Boolean* StaticGet_RenderAddLight()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x198F);
-		}
-
-		static ::System::Int32* StaticGet_CharacterDitherCounter()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1990);
-		}
-
-		static ::System::Boolean* StaticGet_IsUnLimitShadowCount()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1994);
-		}
-
-		static ::System::Boolean* StaticGet_EnableSkillRadial()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1995);
-		}
-
-		static ::System::Boolean* StaticGet_AlwaysUpdateReflection()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1996);
-		}
-
-		static ::System::Boolean* StaticGet_Enable_Update_Bounds()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1997);
-		}
-
-		static ::System::Boolean* StaticGet_FlushEnvCmdNoMainCamera()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1998);
-		}
-
-		static ::System::Boolean* StaticGet_EnableDetachable()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1999);
-		}
-
-		static ::System::Boolean* StaticGet_WaterMarkEnable()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x199A);
-		}
-
-		static ::System::Boolean* StaticGet_DisablePOSMOpt()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x199B);
-		}
-
-		static ::System::Int32* StaticGet_CharacterDefaultStencil()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x199C);
-		}
-
-		static ::UnityEngine::Color* StaticGet_IndoorSceneLightColor()
-		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19A0);
+			return (::System::Collections::Generic::List_1<::RPG::CustomRP::IPlaneReflection*>**)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x1CD0);
 		}
 
 		static ::System::UInt32* StaticGet_AvatarEffectPropExRenderingLayerMask()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19B0);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x980);
 		}
 
-		static ::System::UInt32* StaticGet_ShadowCasterRenderingLayerMask()
+		static ::System::Single* StaticGet_ignoreMainLightLimit()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19B4);
+			return (::System::Single*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x984);
 		}
 
-		static ::System::UInt32* StaticGet_TransparentPreDapthLayerMask()
+		static ::System::Single* StaticGet_PerObjectShadowHighQulityRange()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19B8);
+			return (::System::Single*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x988);
+		}
+
+		static ::System::UInt32* StaticGet_AdditionalReflectionCasterRLM()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x98C);
 		}
 
 		static ::System::Boolean* StaticGet_DebugNewResolutionConfig()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19BC);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x990);
 		}
 
-		static ::System::Boolean* StaticGet_ForceNoCSMBlend()
+		static ::System::Boolean* StaticGet_DisableLocalLightLerp()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19BD);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x991);
 		}
 
 		static ::System::Boolean* StaticGet_LockShadowCenterGo()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19BE);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x992);
 		}
 
-		static ::System::Boolean* StaticGet_DebugForceCSMPerFrame()
+		static ::System::Boolean* StaticGet_WaterMarkEnable()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19BF);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x993);
 		}
 
-		static ::System::Int32* StaticGet_CameraChangedVersion()
+		static ::System::Boolean* StaticGet_FlushEnvCmdNoMainCamera()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19C0);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x994);
 		}
 
-		static ::System::UInt32* StaticGet_ReflectorRenderingLayerMask()
+		static ::System::Boolean* StaticGet_ForwardUpdateShadow()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19C4);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x995);
 		}
 
-		static ::System::Int32* StaticGet_StoryCharacterCount()
+		static ::System::Boolean* StaticGet_needForceUpdateEnv()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19C8);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x996);
 		}
 
-		static ::System::Int32* StaticGet__LastLightLevel()
+		static ::System::Boolean* StaticGet_DebugDisableVSM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19CC);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x997);
 		}
 
-		static ::System::Int32* StaticGet_capsuleCount()
+		static ::System::UInt32* StaticGet_DisableCullingRenderingLayerMask()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19D0);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x998);
 		}
 
-		static ::System::UInt32* StaticGet_AddtionalDepthRenderingLayerMask()
+		static ::System::Int32* StaticGet_StencilMonsterStart()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19D4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x99C);
 		}
 
-		static ::System::Int32* StaticGet_Bounds_Upd_Frequecy()
+		static ::System::UInt32* StaticGet_LocalShadowCasterRenderingLayerMask()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19D8);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9A0);
 		}
 
-		static ::System::Boolean* StaticGet_DrawRefectorPass()
+		static ::RPG::CustomRP::EPlaneReflectionMode* StaticGet_PlaneReflectionMode()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19DC);
+			return (::RPG::CustomRP::EPlaneReflectionMode*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9A4);
 		}
 
-		static ::System::Boolean* StaticGet_EnableShadowProbeBlend()
+		static ::RPG::CustomRP::BlurParam* StaticGet_PlaneBlurParam()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19DD);
+			return (::RPG::CustomRP::BlurParam*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9A8);
 		}
 
-		static ::System::Boolean* StaticGet_DisableMainCamera()
+		static ::RPG::CustomRP::EProbeResOverride* StaticGet_ProbeResOverride()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19DE);
+			return (::RPG::CustomRP::EProbeResOverride*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9B0);
 		}
 
-		static ::System::Boolean* StaticGet_capsuleAOUseHizMip()
+		static ::System::Int32* StaticGet_StencilCharacterStart()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19DF);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9B4);
+		}
+
+		static ::System::UInt32* StaticGet_DefaultRenderingLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9B8);
 		}
 
 		static ::System::UInt32* StaticGet_ShadowReceiverRenderingLayerMask()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19E0);
-		}
-
-		static ::System::Int32* StaticGet_AdvCharaStencilFace()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19E4);
-		}
-
-		static ::System::Boolean* StaticGet_RTSupported_ARGBHalf()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19E8);
-		}
-
-		static ::System::Boolean* StaticGet_CSMBlend()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19E9);
-		}
-
-		static ::System::Boolean* StaticGet_EnableViewportMask()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19EA);
-		}
-
-		static ::System::Boolean* StaticGet_DrawOutline()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19EB);
-		}
-
-		static ::System::UInt32* StaticGet_ExclusiveShadowCasterRenderingLayerMask()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19EC);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9BC);
 		}
 
 		static ::System::UInt32* StaticGet_MotionVectorsRenderingLayerMask()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x19F0);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9C0);
+		}
+
+		static ::System::Boolean* StaticGet_EnablePostProcessing()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9C4);
+		}
+
+		static ::System::Boolean* StaticGet_DebugForceCSMPerFrame()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9C5);
+		}
+
+		static ::System::Boolean* StaticGet_DrawOpaqueObjects()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9C6);
+		}
+
+		static ::System::Boolean* StaticGet_IsUnLimitShadowCount()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9C7);
+		}
+
+		static ::System::Int32* StaticGet_CharacterDitherCounter()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9C8);
+		}
+
+		static ::System::Boolean* StaticGet_EnableSkipDraw()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9CC);
+		}
+
+		static ::System::Boolean* StaticGet_RenderAddLight()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9CD);
+		}
+
+		static ::System::Boolean* StaticGet_EnableSSR()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9CE);
+		}
+
+		static ::System::Boolean* StaticGet_EnableSkillRadial()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9CF);
+		}
+
+		static ::System::UInt32* StaticGet_TransparentPreDapthLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9D0);
+		}
+
+		static ::System::UInt32* StaticGet_SSRReflactorRenderingLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9D4);
+		}
+
+		static ::System::Boolean* StaticGet_capsuleAOUseHizMip()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9D8);
+		}
+
+		static ::System::Boolean* StaticGet_OnePassShadowOnlyResolve()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9D9);
+		}
+
+		static ::System::Boolean* StaticGet_DisableMainCamera()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9DA);
+		}
+
+		static ::System::Boolean* StaticGet_DisablePOSMOpt()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9DB);
+		}
+
+		static ::System::Int32* StaticGet__LastLightLevel()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9DC);
+		}
+
+		static ::System::Boolean* StaticGet_RTSupported_ARGBHalf()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9E0);
+		}
+
+		static ::System::Boolean* StaticGet_ForceNoCSMBlend()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9E1);
+		}
+
+		static ::System::Boolean* StaticGet_Enable_Update_Bounds()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9E2);
+		}
+
+		static ::System::Boolean* StaticGet_EnableViewportMask()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9E3);
+		}
+
+		static ::System::Int32* StaticGet_DisableLocalMainLight()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9E4);
+		}
+
+		static ::System::Int32* StaticGet_StoryCharacterCount()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9E8);
+		}
+
+		static ::System::Int32* StaticGet_capsuleCount()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9EC);
+		}
+
+		static ::System::UInt32* StaticGet_DynamicShadowRenderingLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9F0);
+		}
+
+		static ::System::Boolean* StaticGet__UseMPB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9F4);
+		}
+
+		static ::System::Boolean* StaticGet_RTSupported_ARGBFloat()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9F5);
+		}
+
+		static ::System::Boolean* StaticGet_IsStoryMode()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9F6);
+		}
+
+		static ::System::Boolean* StaticGet_DeferProbe()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9F7);
+		}
+
+		static ::UnityEngine::Color* StaticGet_IndoorSceneLightColor()
+		{
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0x9F8);
+		}
+
+		static ::System::Int32* StaticGet_DisableUpdate()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA08);
+		}
+
+		static ::System::Int32* StaticGet_CameraChangedVersion()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA0C);
+		}
+
+		static ::System::UInt32* StaticGet_ReflectorCasterRenderingLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA10);
+		}
+
+		static ::System::Boolean* StaticGet_RTSupported_R10G10B10A2()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA14);
+		}
+
+		static ::System::Boolean* StaticGet_DrawRefectorPass()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA15);
+		}
+
+		static ::System::Boolean* StaticGet_RTSupported_R10G11B11UF()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA16);
+		}
+
+		static ::System::Boolean* StaticGet_DrawOutline()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA17);
+		}
+
+		static ::System::UInt32* StaticGet_PreDepthAlphaTestLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA18);
+		}
+
+		static ::UnityEngine::Vector4* StaticGet_capsuleColor()
+		{
+			return (::UnityEngine::Vector4*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA1C);
+		}
+
+		static ::System::UInt32* StaticGet_AddtionalDepthRenderingLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA2C);
+		}
+
+		static ::System::UInt32* StaticGet_ReflectorRenderingLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA30);
+		}
+
+		static ::System::Boolean* StaticGet_EnableIndoorCharacterShadow()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA34);
+		}
+
+		static ::System::Boolean* StaticGet_AlwaysUpdateReflection()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA35);
+		}
+
+		static ::System::Boolean* StaticGet_CSMBlend()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA36);
+		}
+
+		static ::System::Boolean* StaticGet_DrawTransparentObjects()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA37);
+		}
+
+		static ::System::Int32* StaticGet_Bounds_Upd_Frequecy()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA38);
+		}
+
+		static ::System::Boolean* StaticGet_EnableDetachable()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA3C);
+		}
+
+		static ::System::Boolean* StaticGet_DisableLowQualityEyeHairStencil()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA3D);
+		}
+
+		static ::System::Boolean* StaticGet_EnableShadowProbeBlend()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA3E);
+		}
+
+		static ::System::Boolean* StaticGet_MaskCSMBlend()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA3F);
+		}
+
+		static ::System::Int32* StaticGet_CharacterDefaultStencil()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA40);
+		}
+
+		static ::System::UInt32* StaticGet_ExclusiveShadowCasterRenderingLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA44);
+		}
+
+		static ::System::UInt32* StaticGet_ShadowCasterRenderingLayerMask()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA48);
+		}
+
+		static ::System::Int32* StaticGet_AdvCharaStencilFace()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA4C);
+		}
+
+		static ::System::Single* StaticGet_PlanarReflectionRTScale()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.CustomRP", "RenderingGlobalVars")->GetStaticField(0xA50);
 		}
 
 		// static const ::System::Object PROBE_OFFSET_Y; // 0x0

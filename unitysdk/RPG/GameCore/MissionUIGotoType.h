@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionUIGotoType_TypeDefinitionIndex = 19172;
+	inline static constexpr unsigned int MissionUIGotoType_TypeDefinitionIndex = 19793;
 
 	enum class MissionUIGotoType : ::System::Int32
 	{

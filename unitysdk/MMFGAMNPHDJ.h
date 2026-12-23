@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MMFGAMNPHDJ_TypeDefinitionIndex = 67657;
+inline static constexpr unsigned int MMFGAMNPHDJ_TypeDefinitionIndex = 68849;
 
 	struct alignas(4) MMFGAMNPHDJ
 	{

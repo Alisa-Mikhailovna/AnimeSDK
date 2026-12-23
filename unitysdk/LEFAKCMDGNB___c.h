@@ -4,18 +4,18 @@
 class LEFAKCMDGNB;
 namespace System { class Object; }
 
-#define LEFAKCMDGNB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC46D40)
-#define LEFAKCMDGNB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC46D70)
-#define LEFAKCMDGNB___C___CCTOR_B__67_0_OFFSET UNITYSDK_OFFSET(0x1FC46D80)
+#define LEFAKCMDGNB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B25420)
+#define LEFAKCMDGNB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B25450)
+#define LEFAKCMDGNB___C___CCTOR_B__67_0_OFFSET UNITYSDK_OFFSET(0x20B25460)
 
-inline static constexpr unsigned int LEFAKCMDGNB___c_TypeDefinitionIndex = 34103;
+inline static constexpr unsigned int LEFAKCMDGNB___c_TypeDefinitionIndex = 34861;
 
 	class LEFAKCMDGNB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D0C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13840);
 		}
 
 		static ::System::Void _cctor()

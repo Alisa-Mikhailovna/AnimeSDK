@@ -3,7 +3,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int ObjectTranslator_LOGLEVEL_TypeDefinitionIndex = 51117;
+	inline static constexpr unsigned int ObjectTranslator_LOGLEVEL_TypeDefinitionIndex = 52196;
 
 	enum class ObjectTranslator_LOGLEVEL : ::System::Int32
 	{

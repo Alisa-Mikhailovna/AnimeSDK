@@ -4,11 +4,11 @@
 namespace RPG::Client { class ConfirmDialogContext; }
 namespace System { class String; }
 
-#define LODAOADEKHE_CTOR_OFFSET UNITYSDK_OFFSET(0xC054480)
-#define LODAOADEKHE_GNNMGJMFNAE_OFFSET UNITYSDK_OFFSET(0xC053F90)
-#define LODAOADEKHE_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC053E40)
+#define LODAOADEKHE_CTOR_OFFSET UNITYSDK_OFFSET(0xC7C1F60)
+#define LODAOADEKHE_GNNMGJMFNAE_OFFSET UNITYSDK_OFFSET(0xC7C1A70)
+#define LODAOADEKHE_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC7C1920)
 
-inline static constexpr unsigned int LODAOADEKHE_TypeDefinitionIndex = 62494;
+inline static constexpr unsigned int LODAOADEKHE_TypeDefinitionIndex = 63655;
 
 	class LODAOADEKHE : public ::System::Object
 	{

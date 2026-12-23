@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class CalcPitchAngle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AOKAJPCKFOP_CTOR_OFFSET UNITYSDK_OFFSET(0x16728B10)
-#define AOKAJPCKFOP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16728BF0)
+#define AOKAJPCKFOP_CTOR_OFFSET UNITYSDK_OFFSET(0x17398A50)
+#define AOKAJPCKFOP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17398B30)
 
-inline static constexpr unsigned int AOKAJPCKFOP_TypeDefinitionIndex = 57562;
+inline static constexpr unsigned int AOKAJPCKFOP_TypeDefinitionIndex = 58693;
 
 	class AOKAJPCKFOP
 	{

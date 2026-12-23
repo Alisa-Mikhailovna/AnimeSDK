@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class KGHLIHCOLKE;
 
-#define KBJIPAGOLCI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD82580)
+#define KBJIPAGOLCI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B3150)
 
-inline static constexpr unsigned int KBJIPAGOLCI_TypeDefinitionIndex = 44185;
+inline static constexpr unsigned int KBJIPAGOLCI_TypeDefinitionIndex = 44843;
 
 	class KBJIPAGOLCI : public ::System::Object
 	{

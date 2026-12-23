@@ -6,13 +6,13 @@ namespace RPG::GameCore { class FiveDimInteractEmitterConfig; }
 namespace RPG::GameCore { class FiveDimTriggerShape; }
 namespace RPG::GameCore { class PropButtonConfig; }
 
-#define RPG_GAMECORE_FIVEDIMINTERACTEMITTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D1110)
-#define RPG_GAMECORE_FIVEDIMINTERACTEMITTERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8D1120)
-#define RPG_GAMECORE_FIVEDIMINTERACTEMITTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8D10E0)
+#define RPG_GAMECORE_FIVEDIMINTERACTEMITTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F765770)
+#define RPG_GAMECORE_FIVEDIMINTERACTEMITTERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F765780)
+#define RPG_GAMECORE_FIVEDIMINTERACTEMITTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F765740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimInteractEmitterConfig_TypeDefinitionIndex = 18721;
+	inline static constexpr unsigned int FiveDimInteractEmitterConfig_TypeDefinitionIndex = 19341;
 
 	class FiveDimInteractEmitterConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

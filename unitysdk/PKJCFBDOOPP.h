@@ -3,18 +3,18 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define PKJCFBDOOPP_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEC910)
+#define PKJCFBDOOPP_CTOR_OFFSET UNITYSDK_OFFSET(0xD412250)
 
-inline static constexpr unsigned int PKJCFBDOOPP_TypeDefinitionIndex = 53169;
+inline static constexpr unsigned int PKJCFBDOOPP_TypeDefinitionIndex = 54281;
 
 	class PKJCFBDOOPP : public ::System::Attribute
 	{
 	public:
-		::System::String* IOHNCODOJHC; // 0x10
-		::System::String* BAGMCLHAOMG; // 0x18
-		::System::String* NLKIBBGEEHI; // 0x20
-		::System::String* FIIJMECGFIA; // 0x28
-		::System::String* IDIEGDHBBFH; // 0x30
+		::System::String* IDIEGDHBBFH; // 0x10
+		::System::String* IOHNCODOJHC; // 0x18
+		::System::String* BAGMCLHAOMG; // 0x20
+		::System::String* NLKIBBGEEHI; // 0x28
+		::System::String* FIIJMECGFIA; // 0x30
 		::System::String* BLMOECIMHNO; // 0x38
 		::System::Void _ctor()
 		{

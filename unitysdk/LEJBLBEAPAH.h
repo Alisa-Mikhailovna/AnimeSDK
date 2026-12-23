@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define LEJBLBEAPAH_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xBEEE2C0)
+#define LEJBLBEAPAH_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xC63D5D0)
 
-inline static constexpr unsigned int LEJBLBEAPAH_TypeDefinitionIndex = 79699;
+inline static constexpr unsigned int LEJBLBEAPAH_TypeDefinitionIndex = 81280;
 
 	class LEJBLBEAPAH : public ::System::Object
 	{

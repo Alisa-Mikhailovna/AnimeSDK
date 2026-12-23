@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int InputField_EditState_TypeDefinitionIndex = 6758;
+	inline static constexpr unsigned int InputField_EditState_TypeDefinitionIndex = 6771;
 
 	enum class InputField_EditState : ::System::Int32
 	{

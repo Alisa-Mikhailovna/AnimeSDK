@@ -5,49 +5,49 @@
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class Transform; }
 
-#define NENAEDAOCDI_CCTOR_OFFSET UNITYSDK_OFFSET(0xC44E920)
-#define NENAEDAOCDI_GDOHCMKJAPK_OFFSET UNITYSDK_OFFSET(0xC44E150)
-#define NENAEDAOCDI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC44E0F0)
-#define NENAEDAOCDI_HCCKBPDFINA_OFFSET UNITYSDK_OFFSET(0xC44E3C0)
+#define NENAEDAOCDI_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBF1670)
+#define NENAEDAOCDI_GDOHCMKJAPK_OFFSET UNITYSDK_OFFSET(0xCBF0E50)
+#define NENAEDAOCDI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xCBF0DD0)
+#define NENAEDAOCDI_HCCKBPDFINA_OFFSET UNITYSDK_OFFSET(0xCBF10F0)
 
-inline static constexpr unsigned int NENAEDAOCDI_TypeDefinitionIndex = 75119;
+inline static constexpr unsigned int NENAEDAOCDI_TypeDefinitionIndex = 76346;
 
 	class NENAEDAOCDI : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Transform** StaticGet_DHJPAMNMOGO()
-		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x2BC20);
-		}
-
 		static ::UnityEngine::Transform** StaticGet_KGIJAGKPGMO()
 		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x2BC28);
+			return (::UnityEngine::Transform**)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x2A7D0);
+		}
+
+		static ::UnityEngine::Transform** StaticGet_DHJPAMNMOGO()
+		{
+			return (::UnityEngine::Transform**)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x2A7D8);
 		}
 
 		static ::UnityEngine::Camera** StaticGet_IEMGKEFBPCG()
 		{
-			return (::UnityEngine::Camera**)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x2BC30);
-		}
-
-		static ::UnityEngine::Vector3* StaticGet_BKHBJLICFPM()
-		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x8FF0);
+			return (::UnityEngine::Camera**)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x2A7E0);
 		}
 
 		static ::UnityEngine::Vector3* StaticGet_LHLFBFGOGGN()
 		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x8FFC);
-		}
-
-		static ::UnityEngine::Vector3* StaticGet_PFMBDNAPPJH()
-		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x9008);
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x8C70);
 		}
 
 		static ::System::Boolean* StaticGet_MFMCJABEDLE()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x9014);
+			return (::System::Boolean*)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x8C7C);
+		}
+
+		static ::UnityEngine::Vector3* StaticGet_BKHBJLICFPM()
+		{
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x8C80);
+		}
+
+		static ::UnityEngine::Vector3* StaticGet_PFMBDNAPPJH()
+		{
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "NENAEDAOCDI")->GetStaticField(0x8C8C);
 		}
 
 		static ::System::Void _cctor()

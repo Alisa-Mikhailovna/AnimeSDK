@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK::Uploader { class Task; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_UPLOADER_OSSUPLOADER_CTOR_OFFSET UNITYSDK_OFFSET(0xB6C7F20)
-#define MIHOYO_SDK_UPLOADER_OSSUPLOADER_INTERNALUPLOAD_OFFSET UNITYSDK_OFFSET(0xB6C8050)
+#define MIHOYO_SDK_UPLOADER_OSSUPLOADER_CTOR_OFFSET UNITYSDK_OFFSET(0xBA10C60)
+#define MIHOYO_SDK_UPLOADER_OSSUPLOADER_INTERNALUPLOAD_OFFSET UNITYSDK_OFFSET(0xBA10D90)
 
 namespace MiHoYo::SDK::Uploader
 {
-	inline static constexpr unsigned int OSSUploader_TypeDefinitionIndex = 47696;
+	inline static constexpr unsigned int OSSUploader_TypeDefinitionIndex = 48539;
 
 	class OSSUploader : public ::MiHoYo::SDK::Uploader::Uploader
 	{

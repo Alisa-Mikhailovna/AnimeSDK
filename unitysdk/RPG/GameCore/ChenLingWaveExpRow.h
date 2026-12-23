@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingWaveExpRow; }
 
-#define RPG_GAMECORE_CHENLINGWAVEEXPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A5680)
-#define RPG_GAMECORE_CHENLINGWAVEEXPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7A5560)
+#define RPG_GAMECORE_CHENLINGWAVEEXPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6542D0)
+#define RPG_GAMECORE_CHENLINGWAVEEXPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6541B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingWaveExpRow_TypeDefinitionIndex = 11102;
+	inline static constexpr unsigned int ChenLingWaveExpRow_TypeDefinitionIndex = 11434;
 
 	class ChenLingWaveExpRow : public ::System::Object
 	{

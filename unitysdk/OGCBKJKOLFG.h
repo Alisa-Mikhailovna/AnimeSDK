@@ -8,20 +8,20 @@ namespace RPG::GameCore { class SetDynamicValueByModifierValue; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define OGCBKJKOLFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC70CD40)
-#define OGCBKJKOLFG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC70CE10)
-#define OGCBKJKOLFG_IOONKCMPADG_OFFSET UNITYSDK_OFFSET(0xC70D150)
-#define OGCBKJKOLFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC70CE50)
-#define OGCBKJKOLFG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC70D420)
-#define OGCBKJKOLFG_TICK_OFFSET UNITYSDK_OFFSET(0xC70D470)
+#define OGCBKJKOLFG_CTOR_OFFSET UNITYSDK_OFFSET(0xCF32BB0)
+#define OGCBKJKOLFG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCF32C80)
+#define OGCBKJKOLFG_IOONKCMPADG_OFFSET UNITYSDK_OFFSET(0xCF32FC0)
+#define OGCBKJKOLFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF32CC0)
+#define OGCBKJKOLFG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCF33290)
+#define OGCBKJKOLFG_TICK_OFFSET UNITYSDK_OFFSET(0xCF332E0)
 
-inline static constexpr unsigned int OGCBKJKOLFG_TypeDefinitionIndex = 56642;
+inline static constexpr unsigned int OGCBKJKOLFG_TypeDefinitionIndex = 57771;
 
 	class OGCBKJKOLFG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetDynamicValueByModifierValue* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetDynamicValueByModifierValue* OFKGLJOAMLD; // 0x20
 		::RPG::GameCore::StringHash DIJHOMCLPEG; // 0x28
 		::RPG::GameCore::ArrayPoolWrapper_1<::RPG::GameCore::TurnBasedModifierInstance*> NMJKNKGGBOD; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetDynamicValueByModifierValue* a2)

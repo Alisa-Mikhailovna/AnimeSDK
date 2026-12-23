@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LOLIPPMAFCI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E3216E0)
-#define LOLIPPMAFCI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E321CB0)
-#define LOLIPPMAFCI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E321850)
-#define LOLIPPMAFCI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E321150)
-#define LOLIPPMAFCI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E3213E0)
-#define LOLIPPMAFCI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E3218F0)
-#define LOLIPPMAFCI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E321940)
-#define LOLIPPMAFCI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E321720)
-#define LOLIPPMAFCI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E321380)
-#define LOLIPPMAFCI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E321550)
-#define LOLIPPMAFCI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E3217B0)
-#define LOLIPPMAFCI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E3210D0)
+#define LOLIPPMAFCI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1B2C40)
+#define LOLIPPMAFCI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1B3210)
+#define LOLIPPMAFCI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1B2DB0)
+#define LOLIPPMAFCI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1B26B0)
+#define LOLIPPMAFCI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1B2940)
+#define LOLIPPMAFCI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1B2E50)
+#define LOLIPPMAFCI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1B2EA0)
+#define LOLIPPMAFCI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1B2C80)
+#define LOLIPPMAFCI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1B28E0)
+#define LOLIPPMAFCI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1B2AB0)
+#define LOLIPPMAFCI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1B2D10)
+#define LOLIPPMAFCI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1B2630)
 
-inline static constexpr unsigned int LOLIPPMAFCI_TypeDefinitionIndex = 11117;
+inline static constexpr unsigned int LOLIPPMAFCI_TypeDefinitionIndex = 11449;
 
 	class LOLIPPMAFCI : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChenLingFesItemRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChenLingFesItemRow*>**)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0x40CE0);
+		}
+
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0x36D10);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0x40CE8);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0x36D18);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChenLingFesItemRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChenLingFesItemRow*>**)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0x36D20);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0xBC40);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0x40CF0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0xBC41);
+			return (::System::Byte*)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0xF000);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "LOLIPPMAFCI")->GetStaticField(0xF001);
 		}
 
 		static ::System::Void _cctor()

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_AIRLINEBIRDWAY_CURVERANGE_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xECD90)
-#define RPG_CLIENT_AIRLINEBIRDWAY_CURVERANGE_NINDHOGICJD_OFFSET UNITYSDK_OFFSET(0xECDF0)
+#define RPG_CLIENT_AIRLINEBIRDWAY_CURVERANGE_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xF1FC0)
+#define RPG_CLIENT_AIRLINEBIRDWAY_CURVERANGE_NINDHOGICJD_OFFSET UNITYSDK_OFFSET(0xF2020)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AirlineBirdWay_CurveRange_TypeDefinitionIndex = 61078;
+	inline static constexpr unsigned int AirlineBirdWay_CurveRange_TypeDefinitionIndex = 62215;
 
 	struct alignas(8) AirlineBirdWay_CurveRange
 	{

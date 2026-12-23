@@ -8,18 +8,18 @@ class GLPPDCIBMIH;
 class IJFIHJJPHNA;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LADCEAIPJIO_ACKKLEOAMCH_OFFSET UNITYSDK_OFFSET(0x1D8A0EA0)
-#define LADCEAIPJIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A0E20)
-#define LADCEAIPJIO_PCGCDDDBMFE_OFFSET UNITYSDK_OFFSET(0x1D8A12A0)
+#define LADCEAIPJIO_ACKKLEOAMCH_OFFSET UNITYSDK_OFFSET(0x1E6E4640)
+#define LADCEAIPJIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E45C0)
+#define LADCEAIPJIO_PCGCDDDBMFE_OFFSET UNITYSDK_OFFSET(0x1E6E4A40)
 
-inline static constexpr unsigned int LADCEAIPJIO_TypeDefinitionIndex = 37155;
+inline static constexpr unsigned int LADCEAIPJIO_TypeDefinitionIndex = 37815;
 
 	class LADCEAIPJIO : public ::EGDGOMKKEJI
 	{
 	public:
-		::System::Collections::Generic::List_1<::GLPPDCIBMIH*>* MIIHADANIEI; // 0x38
+		::System::Collections::Generic::List_1<::GLPPDCIBMIH*>* FPAJMIJIPEH; // 0x38
 		::GGDIMKDOIGA* MLDDDJAEJKH; // 0x40
-		::System::Collections::Generic::List_1<::GLPPDCIBMIH*>* FPAJMIJIPEH; // 0x48
+		::System::Collections::Generic::List_1<::GLPPDCIBMIH*>* MIIHADANIEI; // 0x48
 		::System::Void _ctor(::GGDIMKDOIGA* a1, ::IJFIHJJPHNA* a2, ::Il2CppArray<::RPG::GameCore::FixPoint>* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::GGDIMKDOIGA*, ::IJFIHJJPHNA*, ::Il2CppArray<::RPG::GameCore::FixPoint>*))((::PBYTE)hIl2Cpp + LADCEAIPJIO_CTOR_OFFSET))(this, a1, a2, a3);

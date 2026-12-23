@@ -8,12 +8,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceActionBase; }
 namespace RPG::GameCore { class CakeRacePickupItemConfig; }
 
-#define RPG_GAMECORE_CAKERACEPICKUPITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E764400)
-#define RPG_GAMECORE_CAKERACEPICKUPITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E764190)
+#define RPG_GAMECORE_CAKERACEPICKUPITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F613060)
+#define RPG_GAMECORE_CAKERACEPICKUPITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F612DF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRacePickupItemConfig_TypeDefinitionIndex = 18581;
+	inline static constexpr unsigned int CakeRacePickupItemConfig_TypeDefinitionIndex = 19201;
 
 	class CakeRacePickupItemConfig : public ::RPG::GameCore::JsonConfig
 	{

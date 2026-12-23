@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleTargetType_TypeDefinitionIndex = 25065;
+	inline static constexpr unsigned int MarbleTargetType_TypeDefinitionIndex = 25721;
 
 	enum class MarbleTargetType : ::System::Int32
 	{

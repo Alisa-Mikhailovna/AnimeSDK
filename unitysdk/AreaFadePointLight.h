@@ -6,11 +6,11 @@
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define AREAFADEPOINTLIGHT_CTOR_OFFSET UNITYSDK_OFFSET(0x16A25B90)
-#define AREAFADEPOINTLIGHT_MANKKFNCLJK_OFFSET UNITYSDK_OFFSET(0x16A25560)
-#define AREAFADEPOINTLIGHT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16A25B10)
+#define AREAFADEPOINTLIGHT_CTOR_OFFSET UNITYSDK_OFFSET(0x176ABA30)
+#define AREAFADEPOINTLIGHT_MANKKFNCLJK_OFFSET UNITYSDK_OFFSET(0x176AB3E0)
+#define AREAFADEPOINTLIGHT_ONENABLE_OFFSET UNITYSDK_OFFSET(0x176AB990)
 
-inline static constexpr unsigned int AreaFadePointLight_TypeDefinitionIndex = 48367;
+inline static constexpr unsigned int AreaFadePointLight_TypeDefinitionIndex = 49213;
 
 	class AreaFadePointLight : public ::UnityEngine::MonoBehaviour
 	{

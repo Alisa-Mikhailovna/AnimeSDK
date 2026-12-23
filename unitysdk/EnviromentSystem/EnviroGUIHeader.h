@@ -5,13 +5,13 @@ namespace EnviromentSystem { class EnviroGUIHeader; }
 namespace EnviromentSystem { class EnviroProperty; }
 namespace System { class String; }
 
-#define ENVIROMENTSYSTEM_ENVIROGUIHEADER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16505B70)
-#define ENVIROMENTSYSTEM_ENVIROGUIHEADER_CTOR_OFFSET UNITYSDK_OFFSET(0x16505880)
-#define ENVIROMENTSYSTEM_ENVIROGUIHEADER_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0x16505BE0)
+#define ENVIROMENTSYSTEM_ENVIROGUIHEADER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16FE1B20)
+#define ENVIROMENTSYSTEM_ENVIROGUIHEADER_CTOR_OFFSET UNITYSDK_OFFSET(0x16FE16E0)
+#define ENVIROMENTSYSTEM_ENVIROGUIHEADER_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0x16FE1B90)
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroGUIHeader_TypeDefinitionIndex = 50697;
+	inline static constexpr unsigned int EnviroGUIHeader_TypeDefinitionIndex = 51554;
 
 	class EnviroGUIHeader : public ::EnviromentSystem::EnviroProperty
 	{

@@ -4,21 +4,21 @@ class GOKNJPBGBLE;
 class HIKAAGHELPH;
 namespace UnityEngine::UI { class Slider; }
 
-#define RPG_CLIENT_AVATARHPBARCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD053EA0)
-#define RPG_CLIENT_AVATARHPBARCONTROL__BINDHP_OFFSET UNITYSDK_OFFSET(0xD053440)
-#define RPG_CLIENT_AVATARHPBARCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xD0533E0)
-#define RPG_CLIENT_AVATARHPBARCONTROL__BINDPLUSHP_OFFSET UNITYSDK_OFFSET(0xD053B10)
+#define RPG_CLIENT_AVATARHPBARCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD944030)
+#define RPG_CLIENT_AVATARHPBARCONTROL__BINDHP_OFFSET UNITYSDK_OFFSET(0xD943580)
+#define RPG_CLIENT_AVATARHPBARCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xD943520)
+#define RPG_CLIENT_AVATARHPBARCONTROL__BINDPLUSHP_OFFSET UNITYSDK_OFFSET(0xD943C80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarHpBarControl_TypeDefinitionIndex = 61374;
+	inline static constexpr unsigned int AvatarHpBarControl_TypeDefinitionIndex = 62511;
 
 	class AvatarHpBarControl
 	{
 	public:
-		::UnityEngine::UI::Slider* _HpDangerSlider; // 0x70
-		::UnityEngine::UI::Slider* _HpNormalSlider; // 0x78
-		::UnityEngine::UI::Slider* _HpPlusSlider; // 0x80
+		::UnityEngine::UI::Slider* _HpDangerSlider; // 0x60
+		::UnityEngine::UI::Slider* _HpNormalSlider; // 0x68
+		::UnityEngine::UI::Slider* _HpPlusSlider; // 0x70
 		// static const ::System::Object _DangerHpRatioThreshold; // 0x0
 		::System::Void _ctor()
 		{

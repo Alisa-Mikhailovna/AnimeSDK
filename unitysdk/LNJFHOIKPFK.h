@@ -4,10 +4,10 @@
 class BOEEDNCHKMI;
 namespace RPG::Client::Compliance::Ftc::DirectPurchase { class FtcDirectPurchase; }
 
-#define LNJFHOIKPFK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC043C10)
-#define LNJFHOIKPFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC043BC0)
+#define LNJFHOIKPFK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC7B11A0)
+#define LNJFHOIKPFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B1150)
 
-inline static constexpr unsigned int LNJFHOIKPFK_TypeDefinitionIndex = 77001;
+inline static constexpr unsigned int LNJFHOIKPFK_TypeDefinitionIndex = 78245;
 
 	class LNJFHOIKPFK : public ::System::Object
 	{

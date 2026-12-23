@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BFOFICAMFGM_TypeDefinitionIndex = 74418;
+inline static constexpr unsigned int BFOFICAMFGM_TypeDefinitionIndex = 75629;
 
 	class BFOFICAMFGM
 	{

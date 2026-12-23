@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTurntableConfigRow; }
 
-#define RPG_GAMECORE_ROGUETURNTABLECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC56BA0)
-#define RPG_GAMECORE_ROGUETURNTABLECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC56530)
+#define RPG_GAMECORE_ROGUETURNTABLECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFDD00)
+#define RPG_GAMECORE_ROGUETURNTABLECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAFD690)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTurntableConfigRow_TypeDefinitionIndex = 14826;
+	inline static constexpr unsigned int RogueTurntableConfigRow_TypeDefinitionIndex = 15194;
 
 	class RogueTurntableConfigRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::RogueTurntableRewardLevel RewardLevel; // 0x10
-		::System::UInt32 PrepareTime; // 0x14
-		::System::UInt32 ParamGroupID; // 0x18
+		::System::UInt32 PrepareTime; // 0x10
+		::System::UInt32 ParamGroupID; // 0x14
+		::RPG::GameCore::RogueTurntableRewardLevel RewardLevel; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUETURNTABLECONFIGROW_CTOR_OFFSET))(this);

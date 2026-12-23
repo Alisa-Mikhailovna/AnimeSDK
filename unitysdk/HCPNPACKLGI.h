@@ -6,11 +6,11 @@ class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceBaseTargetSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define HCPNPACKLGI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1D7E63E0)
-#define HCPNPACKLGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E6480)
-#define HCPNPACKLGI_IMBNGHDBDLJ_OFFSET UNITYSDK_OFFSET(0x1D7E64B0)
+#define HCPNPACKLGI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E6293F0)
+#define HCPNPACKLGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E629490)
+#define HCPNPACKLGI_IMBNGHDBDLJ_OFFSET UNITYSDK_OFFSET(0x1E6294C0)
 
-inline static constexpr unsigned int HCPNPACKLGI_TypeDefinitionIndex = 38363;
+inline static constexpr unsigned int HCPNPACKLGI_TypeDefinitionIndex = 39023;
 
 	class HCPNPACKLGI
 	{

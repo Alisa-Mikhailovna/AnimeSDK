@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NHHJAONHDDG_TypeDefinitionIndex = 29316;
+inline static constexpr unsigned int NHHJAONHDDG_TypeDefinitionIndex = 30076;
 
 	enum class NHHJAONHDDG : ::System::Int32
 	{

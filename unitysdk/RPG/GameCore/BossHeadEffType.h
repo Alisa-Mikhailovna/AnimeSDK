@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BossHeadEffType_TypeDefinitionIndex = 25189;
+	inline static constexpr unsigned int BossHeadEffType_TypeDefinitionIndex = 25846;
 
 	enum class BossHeadEffType : ::System::Int32
 	{

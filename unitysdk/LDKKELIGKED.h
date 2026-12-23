@@ -5,12 +5,12 @@ namespace RPG::Client::Promises { class Promise; }
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraWorkFireBullet; }
 
-#define LDKKELIGKED_CTOR_OFFSET UNITYSDK_OFFSET(0xBECC600)
-#define LDKKELIGKED_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xBECC650)
-#define LDKKELIGKED_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xBECC690)
-#define LDKKELIGKED__START_B__2_0_OFFSET UNITYSDK_OFFSET(0xBECC8B0)
+#define LDKKELIGKED_CTOR_OFFSET UNITYSDK_OFFSET(0xC618B30)
+#define LDKKELIGKED_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xC618B80)
+#define LDKKELIGKED_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC618BC0)
+#define LDKKELIGKED__START_B__2_0_OFFSET UNITYSDK_OFFSET(0xC618DE0)
 
-inline static constexpr unsigned int LDKKELIGKED_TypeDefinitionIndex = 81147;
+inline static constexpr unsigned int LDKKELIGKED_TypeDefinitionIndex = 83052;
 
 	class LDKKELIGKED : public ::System::Object
 	{
@@ -18,8 +18,8 @@ inline static constexpr unsigned int LDKKELIGKED_TypeDefinitionIndex = 81147;
 		::RPG::GameCore::ChimeraWorkFireBullet* IGHAHBNLIJA; // 0x10
 		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x18
 		::RPG::Client::Promises::Promise* KKHPFDBFKHH; // 0x20
-		::System::UInt32 NCBAPGKFFJA; // 0x28
-		::System::UInt32 AJLJMGEEKOJ; // 0x2C
+		::System::UInt32 AJLJMGEEKOJ; // 0x28
+		::System::UInt32 NCBAPGKFFJA; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::ChimeraWorkFireBullet* a1, ::System::UInt32 a2, ::System::UInt32 a3, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard* a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ChimeraWorkFireBullet*, ::System::UInt32, ::System::UInt32, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard*))((::PBYTE)hIl2Cpp + LDKKELIGKED_CTOR_OFFSET))(this, a1, a2, a3, a4);

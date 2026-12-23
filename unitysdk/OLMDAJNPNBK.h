@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OLMDAJNPNBK_CTOR_OFFSET UNITYSDK_OFFSET(0xC80DDA0)
+#define OLMDAJNPNBK_CTOR_OFFSET UNITYSDK_OFFSET(0xD00A930)
 
-inline static constexpr unsigned int OLMDAJNPNBK_TypeDefinitionIndex = 84041;
+inline static constexpr unsigned int OLMDAJNPNBK_TypeDefinitionIndex = 86701;
 
 	class OLMDAJNPNBK : public ::System::Object
 	{

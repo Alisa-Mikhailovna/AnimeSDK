@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ToastManagerRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TOASTMANAGERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3A950)
-#define RPG_GAMECORE_TOASTMANAGERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE39F80)
+#define RPG_GAMECORE_TOASTMANAGERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE4900)
+#define RPG_GAMECORE_TOASTMANAGERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCE3F30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ToastManagerRow_TypeDefinitionIndex = 15461;
+	inline static constexpr unsigned int ToastManagerRow_TypeDefinitionIndex = 15831;
 
 	class ToastManagerRow : public ::System::Object
 	{

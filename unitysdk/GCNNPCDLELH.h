@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/CharacterAdventureSomatoType.h"
 #include "unitysdk/UnityEngine/AI/ObstacleAvoidanceType.h"
 
-#define GCNNPCDLELH_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x304FBD0)
+#define GCNNPCDLELH_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x3078520)
 
-inline static constexpr unsigned int GCNNPCDLELH_TypeDefinitionIndex = 58348;
+inline static constexpr unsigned int GCNNPCDLELH_TypeDefinitionIndex = 59480;
 
 	struct alignas(4) GCNNPCDLELH
 	{

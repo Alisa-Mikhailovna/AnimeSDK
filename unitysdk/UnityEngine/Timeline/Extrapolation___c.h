@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define UNITYENGINE_TIMELINE_EXTRAPOLATION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2063C630)
-#define UNITYENGINE_TIMELINE_EXTRAPOLATION___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2063C660)
-#define UNITYENGINE_TIMELINE_EXTRAPOLATION___C__SORTCLIPSBYSTARTTIME_B__2_0_OFFSET UNITYSDK_OFFSET(0x2063C670)
+#define UNITYENGINE_TIMELINE_EXTRAPOLATION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x21533EF0)
+#define UNITYENGINE_TIMELINE_EXTRAPOLATION___C_CTOR_OFFSET UNITYSDK_OFFSET(0x21533F20)
+#define UNITYENGINE_TIMELINE_EXTRAPOLATION___C__SORTCLIPSBYSTARTTIME_B__2_0_OFFSET UNITYSDK_OFFSET(0x21533F30)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int Extrapolation___c_TypeDefinitionIndex = 39802;
+	inline static constexpr unsigned int Extrapolation___c_TypeDefinitionIndex = 40461;
 
 	class Extrapolation___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x40AF0);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x126F0);
 		}
 
 		static ::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>** StaticGet___9__2_0()
 		{
-			return (::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x40AF8);
+			return (::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x126F8);
 		}
 
 		static ::System::Void _cctor()

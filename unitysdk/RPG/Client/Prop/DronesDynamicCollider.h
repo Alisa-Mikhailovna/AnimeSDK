@@ -4,13 +4,13 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_PROP_DRONESDYNAMICCOLLIDER_AWAKE_OFFSET UNITYSDK_OFFSET(0xE736F50)
-#define RPG_CLIENT_PROP_DRONESDYNAMICCOLLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0xE737150)
-#define RPG_CLIENT_PROP_DRONESDYNAMICCOLLIDER_SWITCH_OFFSET UNITYSDK_OFFSET(0xE736FF0)
+#define RPG_CLIENT_PROP_DRONESDYNAMICCOLLIDER_AWAKE_OFFSET UNITYSDK_OFFSET(0xF0ED170)
+#define RPG_CLIENT_PROP_DRONESDYNAMICCOLLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0xF0ED370)
+#define RPG_CLIENT_PROP_DRONESDYNAMICCOLLIDER_SWITCH_OFFSET UNITYSDK_OFFSET(0xF0ED210)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int DronesDynamicCollider_TypeDefinitionIndex = 81297;
+	inline static constexpr unsigned int DronesDynamicCollider_TypeDefinitionIndex = 83202;
 
 	class DronesDynamicCollider : public ::UnityEngine::MonoBehaviour
 	{

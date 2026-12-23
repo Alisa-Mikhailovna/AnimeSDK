@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class AnniversaryCollectionPanelData; }
 
-#define NADABFJHEHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC318F20)
-#define NADABFJHEHM_KHCMGMOCHKN_OFFSET UNITYSDK_OFFSET(0xC318FB0)
-#define NADABFJHEHM_MNFDJHCGKNE_OFFSET UNITYSDK_OFFSET(0xC318F30)
+#define NADABFJHEHM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAB7C20)
+#define NADABFJHEHM_KHCMGMOCHKN_OFFSET UNITYSDK_OFFSET(0xCAB7CB0)
+#define NADABFJHEHM_MNFDJHCGKNE_OFFSET UNITYSDK_OFFSET(0xCAB7C30)
 
-inline static constexpr unsigned int NADABFJHEHM_TypeDefinitionIndex = 63804;
+inline static constexpr unsigned int NADABFJHEHM_TypeDefinitionIndex = 64981;
 
 	class NADABFJHEHM : public ::System::Object
 	{

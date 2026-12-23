@@ -6,7 +6,7 @@ namespace XLua { class ObjectTranslator; }
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaTable__GetKeys_d__16_1_TypeDefinitionIndex = 51264;
+	inline static constexpr unsigned int LuaTable__GetKeys_d__16_1_TypeDefinitionIndex = 52343;
 
 	template <typename T>
 	class LuaTable__GetKeys_d__16_1 : public ::System::Object

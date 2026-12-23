@@ -9,13 +9,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_ADVSETAILEADWAY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BD4B0)
-#define RPG_GAMECORE_ADVSETAILEADWAY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5BD4F0)
-#define RPG_GAMECORE_ADVSETAILEADWAY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BD450)
+#define RPG_GAMECORE_ADVSETAILEADWAY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F468F90)
+#define RPG_GAMECORE_ADVSETAILEADWAY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F468FD0)
+#define RPG_GAMECORE_ADVSETAILEADWAY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F468F30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvSetAILeadWay_TypeDefinitionIndex = 22605;
+	inline static constexpr unsigned int AdvSetAILeadWay_TypeDefinitionIndex = 23252;
 
 	class AdvSetAILeadWay : public ::RPG::GameCore::TaskConfig
 	{

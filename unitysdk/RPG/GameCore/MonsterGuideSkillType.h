@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterGuideSkillType_TypeDefinitionIndex = 14360;
+	inline static constexpr unsigned int MonsterGuideSkillType_TypeDefinitionIndex = 14726;
 
 	enum class MonsterGuideSkillType : ::System::Int32
 	{

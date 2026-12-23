@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DialogueCostType_TypeDefinitionIndex = 13218;
+	inline static constexpr unsigned int DialogueCostType_TypeDefinitionIndex = 13584;
 
 	enum class DialogueCostType : ::System::Int32
 	{

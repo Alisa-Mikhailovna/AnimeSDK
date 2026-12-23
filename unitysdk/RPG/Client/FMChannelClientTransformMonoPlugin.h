@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/FMChannelClientTransformMode.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_FMCHANNELCLIENTTRANSFORMMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD826C70)
+#define RPG_CLIENT_FMCHANNELCLIENTTRANSFORMMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BDC80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FMChannelClientTransformMonoPlugin_TypeDefinitionIndex = 72253;
+	inline static constexpr unsigned int FMChannelClientTransformMonoPlugin_TypeDefinitionIndex = 73466;
 
 	class FMChannelClientTransformMonoPlugin
 	{

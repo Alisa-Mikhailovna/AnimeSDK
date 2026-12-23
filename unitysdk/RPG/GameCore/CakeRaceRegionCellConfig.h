@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceRegionCellConfig; }
 
-#define RPG_GAMECORE_CAKERACEREGIONCELLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E764840)
-#define RPG_GAMECORE_CAKERACEREGIONCELLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7645F0)
+#define RPG_GAMECORE_CAKERACEREGIONCELLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6134A0)
+#define RPG_GAMECORE_CAKERACEREGIONCELLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F613250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceRegionCellConfig_TypeDefinitionIndex = 18579;
+	inline static constexpr unsigned int CakeRaceRegionCellConfig_TypeDefinitionIndex = 19199;
 
 	class CakeRaceRegionCellConfig : public ::RPG::GameCore::JsonConfig
 	{

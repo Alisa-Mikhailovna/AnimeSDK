@@ -4,9 +4,9 @@
 class BNLHGENFEHG;
 class FDPALAEIHPB;
 
-#define CEFAEJLOCFC_CTOR_OFFSET UNITYSDK_OFFSET(0xD0EDA80)
+#define CEFAEJLOCFC_CTOR_OFFSET UNITYSDK_OFFSET(0xDB0D640)
 
-inline static constexpr unsigned int CEFAEJLOCFC_TypeDefinitionIndex = 78872;
+inline static constexpr unsigned int CEFAEJLOCFC_TypeDefinitionIndex = 80117;
 
 	class CEFAEJLOCFC : public ::DJJKNHPLHDI
 	{

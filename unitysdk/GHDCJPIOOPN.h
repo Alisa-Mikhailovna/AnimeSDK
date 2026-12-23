@@ -5,20 +5,20 @@ class KFELGAIGHAP;
 namespace RPG::GameCore { class FinishHitStateImmediately; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GHDCJPIOOPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1694FEC0)
-#define GHDCJPIOOPN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1694FED0)
-#define GHDCJPIOOPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1694FF10)
-#define GHDCJPIOOPN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x169500F0)
-#define GHDCJPIOOPN_TICK_OFFSET UNITYSDK_OFFSET(0x16950140)
+#define GHDCJPIOOPN_CTOR_OFFSET UNITYSDK_OFFSET(0x174A2FA0)
+#define GHDCJPIOOPN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174A2FB0)
+#define GHDCJPIOOPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174A2FF0)
+#define GHDCJPIOOPN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x174A31D0)
+#define GHDCJPIOOPN_TICK_OFFSET UNITYSDK_OFFSET(0x174A3220)
 
-inline static constexpr unsigned int GHDCJPIOOPN_TypeDefinitionIndex = 56240;
+inline static constexpr unsigned int GHDCJPIOOPN_TypeDefinitionIndex = 57369;
 
 	class GHDCJPIOOPN : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::FinishHitStateImmediately* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::KFELGAIGHAP* HFOFIODMFGB; // 0x28
+		::KFELGAIGHAP* HFOFIODMFGB; // 0x18
+		::RPG::GameCore::FinishHitStateImmediately* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::FinishHitStateImmediately* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::FinishHitStateImmediately*))((::PBYTE)hIl2Cpp + GHDCJPIOOPN_CTOR_OFFSET))(this, a1, a2);

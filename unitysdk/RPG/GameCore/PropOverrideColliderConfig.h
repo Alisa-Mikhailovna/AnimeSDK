@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropOverrideColliderConfig; }
 
-#define RPG_GAMECORE_PROPOVERRIDECOLLIDERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB697D0)
-#define RPG_GAMECORE_PROPOVERRIDECOLLIDERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB633A0)
+#define RPG_GAMECORE_PROPOVERRIDECOLLIDERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA41560)
+#define RPG_GAMECORE_PROPOVERRIDECOLLIDERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA3B080)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropOverrideColliderConfig_TypeDefinitionIndex = 17753;
+	inline static constexpr unsigned int PropOverrideColliderConfig_TypeDefinitionIndex = 18373;
 
 	class PropOverrideColliderConfig : public ::RPG::GameCore::JsonConfig
 	{

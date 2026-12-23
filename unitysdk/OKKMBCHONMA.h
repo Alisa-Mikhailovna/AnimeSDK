@@ -5,11 +5,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class GameWorld; }
 namespace System { class String; }
 
-#define OKKMBCHONMA_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E46F0)
-#define OKKMBCHONMA_DAGCNLBDMIA_OFFSET UNITYSDK_OFFSET(0xC7E47F0)
-#define OKKMBCHONMA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7E49B0)
+#define OKKMBCHONMA_CTOR_OFFSET UNITYSDK_OFFSET(0xCFDE2F0)
+#define OKKMBCHONMA_DAGCNLBDMIA_OFFSET UNITYSDK_OFFSET(0xCFDE3C0)
+#define OKKMBCHONMA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCFDE580)
 
-inline static constexpr unsigned int OKKMBCHONMA_TypeDefinitionIndex = 61531;
+inline static constexpr unsigned int OKKMBCHONMA_TypeDefinitionIndex = 62685;
 
 	class OKKMBCHONMA : public ::System::Object
 	{

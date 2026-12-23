@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeSlowCurve_TypeDefinitionIndex = 18375;
+	inline static constexpr unsigned int TimeSlowCurve_TypeDefinitionIndex = 18995;
 
 	enum class TimeSlowCurve : ::System::Int32
 	{

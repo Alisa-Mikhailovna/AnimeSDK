@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int FBILMBMKIEN_TypeDefinitionIndex = 59032;
+inline static constexpr unsigned int FBILMBMKIEN_TypeDefinitionIndex = 60164;
 
 	class FBILMBMKIEN : public ::System::Object
 	{

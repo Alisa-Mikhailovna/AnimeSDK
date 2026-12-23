@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class NotifyFarmUnlock; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BOAKFPMPBPB_CTOR_OFFSET UNITYSDK_OFFSET(0xC767EB0)
-#define BOAKFPMPBPB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC767EE0)
+#define BOAKFPMPBPB_CTOR_OFFSET UNITYSDK_OFFSET(0xD1377A0)
+#define BOAKFPMPBPB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD1377D0)
 
-inline static constexpr unsigned int BOAKFPMPBPB_TypeDefinitionIndex = 54194;
+inline static constexpr unsigned int BOAKFPMPBPB_TypeDefinitionIndex = 55323;
 
 	class BOAKFPMPBPB
 	{

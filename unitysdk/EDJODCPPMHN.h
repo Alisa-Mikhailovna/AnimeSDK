@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/GHODJENKHNE.h"
 
-#define EDJODCPPMHN_CTOR_OFFSET UNITYSDK_OFFSET(0x140E23F0)
+#define EDJODCPPMHN_CTOR_OFFSET UNITYSDK_OFFSET(0x15D0DD90)
 
-inline static constexpr unsigned int EDJODCPPMHN_TypeDefinitionIndex = 75242;
+inline static constexpr unsigned int EDJODCPPMHN_TypeDefinitionIndex = 76474;
 
 	class EDJODCPPMHN : public ::GHODJENKHNE
 	{

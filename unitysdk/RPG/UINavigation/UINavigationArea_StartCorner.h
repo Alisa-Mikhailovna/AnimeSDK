@@ -3,7 +3,7 @@
 
 namespace RPG::UINavigation
 {
-	inline static constexpr unsigned int UINavigationArea_StartCorner_TypeDefinitionIndex = 52817;
+	inline static constexpr unsigned int UINavigationArea_StartCorner_TypeDefinitionIndex = 53906;
 
 	enum class UINavigationArea_StartCorner : ::System::Int32
 	{

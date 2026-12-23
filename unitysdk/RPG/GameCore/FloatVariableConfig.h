@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FloatVariableConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FLOATVARIABLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EF2F0)
-#define RPG_GAMECORE_FLOATVARIABLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8EF1E0)
+#define RPG_GAMECORE_FLOATVARIABLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7849D0)
+#define RPG_GAMECORE_FLOATVARIABLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7848C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FloatVariableConfig_TypeDefinitionIndex = 15649;
+	inline static constexpr unsigned int FloatVariableConfig_TypeDefinitionIndex = 16019;
 
 	class FloatVariableConfig : public ::RPG::GameCore::JsonConfig
 	{

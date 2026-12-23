@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JHGPKBIJHDE_TypeDefinitionIndex = 31499;
+inline static constexpr unsigned int JHGPKBIJHDE_TypeDefinitionIndex = 32257;
 
 	enum class JHGPKBIJHDE : ::System::Int32
 	{

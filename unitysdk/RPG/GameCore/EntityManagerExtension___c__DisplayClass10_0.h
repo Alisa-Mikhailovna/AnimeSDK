@@ -6,19 +6,19 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class NPCDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ENTITYMANAGEREXTENSION___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF0E8160)
-#define RPG_GAMECORE_ENTITYMANAGEREXTENSION___C__DISPLAYCLASS10_0__CLIENTCREATEMAPNPC_B__0_OFFSET UNITYSDK_OFFSET(0xF0E8170)
+#define RPG_GAMECORE_ENTITYMANAGEREXTENSION___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFAC0190)
+#define RPG_GAMECORE_ENTITYMANAGEREXTENSION___C__DISPLAYCLASS10_0__CLIENTCREATEMAPNPC_B__0_OFFSET UNITYSDK_OFFSET(0xFAE1DE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityManagerExtension___c__DisplayClass10_0_TypeDefinitionIndex = 59008;
+	inline static constexpr unsigned int EntityManagerExtension___c__DisplayClass10_0_TypeDefinitionIndex = 60139;
 
 	class EntityManagerExtension___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::NPCDataRow* npcRow; // 0x10
-		::RPG::Client::MapNpcDef* npcDef; // 0x18
-		::System::String* aiPath; // 0x20
+		::System::String* aiPath; // 0x10
+		::RPG::GameCore::NPCDataRow* npcRow; // 0x18
+		::RPG::Client::MapNpcDef* npcDef; // 0x20
 		::System::Boolean isAIPathEmpty; // 0x28
 		::System::Void _ctor()
 		{

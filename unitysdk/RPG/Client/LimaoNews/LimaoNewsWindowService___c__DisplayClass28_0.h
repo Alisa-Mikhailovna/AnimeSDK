@@ -5,12 +5,12 @@ class OBJANKHLNGO;
 namespace RPG::Client::LimaoNews { class LimaoNewsPlanData; }
 namespace RPG::Client::LimaoNews { class LimaoNewsPostSubmitViewModel; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSWINDOWSERVICE___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE43280)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSWINDOWSERVICE___C__DISPLAYCLASS28_0__SHOWPLANSUBMITWINDOW_B__0_OFFSET UNITYSDK_OFFSET(0xDE44550)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSWINDOWSERVICE___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7CD1B0)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSWINDOWSERVICE___C__DISPLAYCLASS28_0__SHOWPLANSUBMITWINDOW_B__0_OFFSET UNITYSDK_OFFSET(0xE7CDF30)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsWindowService___c__DisplayClass28_0_TypeDefinitionIndex = 83126;
+	inline static constexpr unsigned int LimaoNewsWindowService___c__DisplayClass28_0_TypeDefinitionIndex = 85034;
 
 	class LimaoNewsWindowService___c__DisplayClass28_0 : public ::System::Object
 	{

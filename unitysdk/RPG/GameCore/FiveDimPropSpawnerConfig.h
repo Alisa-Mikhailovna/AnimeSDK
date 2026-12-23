@@ -9,13 +9,13 @@ namespace RPG::GameCore { class FiveDimPropSpawnerParam; }
 namespace RPG::GameCore { class LittleGameEvent; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMPROPSPAWNERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DFBD0)
-#define RPG_GAMECORE_FIVEDIMPROPSPAWNERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8DFBE0)
-#define RPG_GAMECORE_FIVEDIMPROPSPAWNERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DFB90)
+#define RPG_GAMECORE_FIVEDIMPROPSPAWNERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F774A20)
+#define RPG_GAMECORE_FIVEDIMPROPSPAWNERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F774A30)
+#define RPG_GAMECORE_FIVEDIMPROPSPAWNERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7749E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPropSpawnerConfig_TypeDefinitionIndex = 18751;
+	inline static constexpr unsigned int FiveDimPropSpawnerConfig_TypeDefinitionIndex = 19371;
 
 	class FiveDimPropSpawnerConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

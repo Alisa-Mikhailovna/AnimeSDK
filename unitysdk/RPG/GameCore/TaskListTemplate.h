@@ -8,12 +8,12 @@ namespace RPG::GameCore { class TaskListTemplate; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_TASKLISTTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE28880)
-#define RPG_GAMECORE_TASKLISTTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE286C0)
+#define RPG_GAMECORE_TASKLISTTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD2780)
+#define RPG_GAMECORE_TASKLISTTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD25C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TaskListTemplate_TypeDefinitionIndex = 15801;
+	inline static constexpr unsigned int TaskListTemplate_TypeDefinitionIndex = 16171;
 
 	class TaskListTemplate : public ::RPG::GameCore::JsonConfig
 	{

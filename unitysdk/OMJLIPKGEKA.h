@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleImmuneAttackBack; }
 
-#define OMJLIPKGEKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5FCC0)
-#define OMJLIPKGEKA_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DB5FCD0)
+#define OMJLIPKGEKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BB250)
+#define OMJLIPKGEKA_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E9BB260)
 
-inline static constexpr unsigned int OMJLIPKGEKA_TypeDefinitionIndex = 44113;
+inline static constexpr unsigned int OMJLIPKGEKA_TypeDefinitionIndex = 44771;
 
 	class OMJLIPKGEKA : public ::BKABEBEPPJK
 	{

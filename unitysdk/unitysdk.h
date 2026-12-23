@@ -1,7 +1,7 @@
 #pragma once
-// AnimeSDK 4.7 name-resolution core (public SDK style).
+// AnimeSDK 4.8 name-resolution core (public SDK style).
 // Class lookups resolve through the il2cpp dispatch table anchored at the
-// byte-verified class-name getter (GameAssembly + 0x94D0). Only il2cpp runtime
+// byte-verified class-name getter (GameAssembly + 0x9AD0). Only il2cpp runtime
 // APIs are used; no external tooling is required to use generated headers.
 #include <stdint.h>
 #include <windows.h>
@@ -15,8 +15,8 @@
 #define UNITYSDK_OFFSET(offset) offset
 #endif
 
-// 4.7 static field pool pointer (GameAssembly global).
-#define STATICFIELDSPOOL_OFFSET UNITYSDK_OFFSET(0x98B25C8)
+// 4.8 static field pool pointer (GameAssembly global).
+#define STATICFIELDSPOOL_OFFSET UNITYSDK_OFFSET(0x9B2C558)
 
 inline HMODULE hIl2Cpp = NULL;
 
@@ -24,7 +24,7 @@ struct Il2CppClass;
 
 namespace UnitySDK
 {
-	// lanylow-era dispatch table indices (stable across HSR builds).
+	// Dispatch table indices resolved from the live HSR build.
 	enum ApiIndex
 	{
 		IDX_ASSEMBLY_IMAGE = 22,
@@ -33,9 +33,9 @@ namespace UnitySDK
 		IDX_CLASS_GET_PARENT = 40,
 		IDX_DOMAIN_GET = 63,
 		IDX_DOMAIN_GET_ASSEMBLIES = 65,
-		IDX_IMAGE_GET_NAME = 168,
-		IDX_IMAGE_GET_CLASS_COUNT = 169,
-		IDX_IMAGE_GET_CLASS = 170,
+		IDX_IMAGE_GET_NAME = 179,
+		IDX_IMAGE_GET_CLASS_COUNT = 180,
+		IDX_IMAGE_GET_CLASS = 181,
 	};
 
 	inline void** g_table = nullptr;
@@ -55,14 +55,22 @@ namespace UnitySDK
 
 		hIl2Cpp = gameAssembly;
 		const ULONGLONG gaBase = reinterpret_cast<ULONGLONG>(gameAssembly);
-		const ULONGLONG nameGetter = gaBase + 0x94D0;
+		const ULONGLONG nameGetter = gaBase + 0x9AD0;
 
 		const BYTE* code = reinterpret_cast<const BYTE*>(nameGetter);
 		if (code[0] != 0x48 || code[1] != 0x8B || code[2] != 0x41 || code[3] != 0x20 || code[4] != 0xC3)
 			return false;
 
 		BYTE* address = reinterpret_cast<BYTE*>(unityPlayer);
-		const BYTE* end = address + 0x2600000ULL;
+		SIZE_T upImageSize = 0x4000000ULL;
+		const auto* dos = reinterpret_cast<const IMAGE_DOS_HEADER*>(address);
+		if (dos->e_magic == IMAGE_DOS_SIGNATURE && dos->e_lfanew > 0 && dos->e_lfanew < 0x100000)
+		{
+			const auto* nt = reinterpret_cast<const IMAGE_NT_HEADERS64*>(address + dos->e_lfanew);
+			if (nt->Signature == IMAGE_NT_SIGNATURE && nt->OptionalHeader.SizeOfImage > 0)
+				upImageSize = nt->OptionalHeader.SizeOfImage;
+		}
+		const BYTE* end = address + upImageSize;
 		while (address < end)
 		{
 			MEMORY_BASIC_INFORMATION mbi = {};

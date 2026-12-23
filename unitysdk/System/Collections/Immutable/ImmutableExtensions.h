@@ -4,7 +4,7 @@
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int ImmutableExtensions_TypeDefinitionIndex = 6645;
+	inline static constexpr unsigned int ImmutableExtensions_TypeDefinitionIndex = 6658;
 
 	class ImmutableExtensions : public ::System::Object
 	{

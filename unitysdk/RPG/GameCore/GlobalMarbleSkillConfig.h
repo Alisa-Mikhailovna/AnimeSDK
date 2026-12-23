@@ -7,12 +7,12 @@ namespace RPG::GameCore { class MarbleSkillConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_GLOBALMARBLESKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E928DC0)
-#define RPG_GAMECORE_GLOBALMARBLESKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E90E8D0)
+#define RPG_GAMECORE_GLOBALMARBLESKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B9400)
+#define RPG_GAMECORE_GLOBALMARBLESKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7A2120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GlobalMarbleSkillConfig_TypeDefinitionIndex = 17066;
+	inline static constexpr unsigned int GlobalMarbleSkillConfig_TypeDefinitionIndex = 17681;
 
 	class GlobalMarbleSkillConfig : public ::RPG::GameCore::JsonConfig
 	{

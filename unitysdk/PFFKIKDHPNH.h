@@ -5,20 +5,20 @@ namespace RPG::Client { class RoadRashGameModifier_TimedState; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PFFKIKDHPNH_CTOR_OFFSET UNITYSDK_OFFSET(0xCAEFCE0)
-#define PFFKIKDHPNH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCAEFCF0)
-#define PFFKIKDHPNH_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xCAEFF00)
-#define PFFKIKDHPNH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAEFD30)
-#define PFFKIKDHPNH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCAEFD80)
-#define PFFKIKDHPNH_TICK_OFFSET UNITYSDK_OFFSET(0xCAEFDD0)
+#define PFFKIKDHPNH_CTOR_OFFSET UNITYSDK_OFFSET(0xD340E20)
+#define PFFKIKDHPNH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD340E30)
+#define PFFKIKDHPNH_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xD341040)
+#define PFFKIKDHPNH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD340E70)
+#define PFFKIKDHPNH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD340EC0)
+#define PFFKIKDHPNH_TICK_OFFSET UNITYSDK_OFFSET(0xD340F10)
 
-inline static constexpr unsigned int PFFKIKDHPNH_TypeDefinitionIndex = 59688;
+inline static constexpr unsigned int PFFKIKDHPNH_TypeDefinitionIndex = 60822;
 
 	class PFFKIKDHPNH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::Client::RoadRashGameModifier_TimedState* OFKGLJOAMLD; // 0x20
+		::RPG::Client::RoadRashGameModifier_TimedState* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Single BPAIDCADMDO; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::Client::RoadRashGameModifier_TimedState* a2)
 		{

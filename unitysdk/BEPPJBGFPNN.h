@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class ANDGGDFGMGK;
 
-#define BEPPJBGFPNN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA395C0)
+#define BEPPJBGFPNN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E887510)
 
-inline static constexpr unsigned int BEPPJBGFPNN_TypeDefinitionIndex = 44210;
+inline static constexpr unsigned int BEPPJBGFPNN_TypeDefinitionIndex = 44868;
 
 	class BEPPJBGFPNN : public ::System::Object
 	{

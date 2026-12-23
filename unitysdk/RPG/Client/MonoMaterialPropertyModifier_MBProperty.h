@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoMaterialPropertyModifier_MBProperty_TypeDefinitionIndex = 70455;
+	inline static constexpr unsigned int MonoMaterialPropertyModifier_MBProperty_TypeDefinitionIndex = 71657;
 
 	struct alignas(8) MonoMaterialPropertyModifier_MBProperty
 	{

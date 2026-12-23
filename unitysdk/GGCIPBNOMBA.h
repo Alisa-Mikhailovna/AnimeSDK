@@ -6,24 +6,24 @@ namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraBattleRunOut; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define GGCIPBNOMBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1693C920)
-#define GGCIPBNOMBA_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0x1693D1C0)
-#define GGCIPBNOMBA_LONNFPKGNCN_OFFSET UNITYSDK_OFFSET(0x1693D090)
-#define GGCIPBNOMBA_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1693C9A0)
+#define GGCIPBNOMBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1748E2E0)
+#define GGCIPBNOMBA_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0x1748EB80)
+#define GGCIPBNOMBA_LONNFPKGNCN_OFFSET UNITYSDK_OFFSET(0x1748EA50)
+#define GGCIPBNOMBA_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1748E360)
 
-inline static constexpr unsigned int GGCIPBNOMBA_TypeDefinitionIndex = 81138;
+inline static constexpr unsigned int GGCIPBNOMBA_TypeDefinitionIndex = 83043;
 
 	class GGCIPBNOMBA : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ChimeraBattleRunOut* IGHAHBNLIJA; // 0x10
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* ECJADDMLLPJ; // 0x10
 		::RPG::Client::Promises::Promise* KKHPFDBFKHH; // 0x18
-		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x20
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* ECJADDMLLPJ; // 0x28
+		::RPG::GameCore::ChimeraBattleRunOut* IGHAHBNLIJA; // 0x20
+		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x28
 		::System::UInt32 MEFAHAJDKKJ; // 0x30
 		::System::UInt32 AJLJMGEEKOJ; // 0x34
-		::System::UInt32 LEKGODGIMCH; // 0x38
-		::System::UInt32 IDCDJCNHDHC; // 0x3C
+		::System::UInt32 IDCDJCNHDHC; // 0x38
+		::System::UInt32 LEKGODGIMCH; // 0x3C
 		::System::Void _ctor(::RPG::GameCore::ChimeraBattleRunOut* a1, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard* a2, ::System::UInt32 a3, ::System::UInt32 a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ChimeraBattleRunOut*, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard*, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + GGCIPBNOMBA_CTOR_OFFSET))(this, a1, a2, a3, a4);

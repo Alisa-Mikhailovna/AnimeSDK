@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LGGELBFHJIM;
 
-#define BJDOCGAJBOK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5C260)
-#define BJDOCGAJBOK_LOMPGELJCLM_OFFSET UNITYSDK_OFFSET(0xBE5C270)
+#define BJDOCGAJBOK_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F8950)
+#define BJDOCGAJBOK_LOMPGELJCLM_OFFSET UNITYSDK_OFFSET(0xC7F8960)
 
-inline static constexpr unsigned int BJDOCGAJBOK_TypeDefinitionIndex = 81827;
+inline static constexpr unsigned int BJDOCGAJBOK_TypeDefinitionIndex = 83732;
 
 	class BJDOCGAJBOK : public ::System::Object
 	{

@@ -4,20 +4,20 @@
 class KFELGAIGHAP;
 namespace System { class String; }
 
-#define AAIKGGJKMID_CTOR_OFFSET UNITYSDK_OFFSET(0xB729390)
+#define AAIKGGJKMID_CTOR_OFFSET UNITYSDK_OFFSET(0xBA72A40)
 
-inline static constexpr unsigned int AAIKGGJKMID_TypeDefinitionIndex = 57465;
+inline static constexpr unsigned int AAIKGGJKMID_TypeDefinitionIndex = 58597;
 
 	class AAIKGGJKMID : public ::System::Object
 	{
 	public:
-		::KFELGAIGHAP* MGFLFCHMGPA; // 0x10
-		::KFELGAIGHAP* MGJLINFADJK; // 0x18
-		::System::String* COIONCALMPM; // 0x20
-		::System::Boolean FODGKPILOHC; // 0x28
-		::System::Boolean GOBEOHHCNLA; // 0x29
+		::KFELGAIGHAP* MGJLINFADJK; // 0x10
+		::System::String* COIONCALMPM; // 0x18
+		::KFELGAIGHAP* MGFLFCHMGPA; // 0x20
+		::System::Boolean GOBEOHHCNLA; // 0x28
+		::System::Boolean CCEPACIHEOC; // 0x29
 		::System::Boolean EBPLOCJJDGF; // 0x2A
-		::System::Boolean CCEPACIHEOC; // 0x2B
+		::System::Boolean FODGKPILOHC; // 0x2B
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AAIKGGJKMID_CTOR_OFFSET))(this);

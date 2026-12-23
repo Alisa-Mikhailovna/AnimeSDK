@@ -4,12 +4,12 @@
 class IFEABBJBIGK;
 namespace RPG::Client::FateRin::View::Battle { class FateRinBattleCardFlowRunner; }
 
-#define RPG_CLIENT_FATERIN_VIEW_BATTLE_FATERINBATTLECARDFLOWRUNNER___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD93DEB0)
-#define RPG_CLIENT_FATERIN_VIEW_BATTLE_FATERINBATTLECARDFLOWRUNNER___C__DISPLAYCLASS25_0___TRACK_B__0_OFFSET UNITYSDK_OFFSET(0xD93DF50)
+#define RPG_CLIENT_FATERIN_VIEW_BATTLE_FATERINBATTLECARDFLOWRUNNER___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE281E50)
+#define RPG_CLIENT_FATERIN_VIEW_BATTLE_FATERINBATTLECARDFLOWRUNNER___C__DISPLAYCLASS25_0___TRACK_B__0_OFFSET UNITYSDK_OFFSET(0xE281EF0)
 
 namespace RPG::Client::FateRin::View::Battle
 {
-	inline static constexpr unsigned int FateRinBattleCardFlowRunner___c__DisplayClass25_0_TypeDefinitionIndex = 83447;
+	inline static constexpr unsigned int FateRinBattleCardFlowRunner___c__DisplayClass25_0_TypeDefinitionIndex = 85374;
 
 	class FateRinBattleCardFlowRunner___c__DisplayClass25_0 : public ::System::Object
 	{

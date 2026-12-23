@@ -4,9 +4,9 @@
 class DDENCEMCKLN;
 namespace System { class String; }
 
-#define KOMMMDMLAFE_BAKDIMJICMN_OFFSET UNITYSDK_OFFSET(0x1D62DE60)
+#define KOMMMDMLAFE_BAKDIMJICMN_OFFSET UNITYSDK_OFFSET(0x1E470E70)
 
-inline static constexpr unsigned int KOMMMDMLAFE_TypeDefinitionIndex = 42535;
+inline static constexpr unsigned int KOMMMDMLAFE_TypeDefinitionIndex = 43180;
 
 	class KOMMMDMLAFE : public ::System::Object
 	{

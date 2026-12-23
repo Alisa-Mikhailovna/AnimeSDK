@@ -6,19 +6,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClockParkCardTipsTypeRow; }
 
-#define RPG_GAMECORE_CLOCKPARKCARDTIPSTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7CB950)
-#define RPG_GAMECORE_CLOCKPARKCARDTIPSTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7CB270)
+#define RPG_GAMECORE_CLOCKPARKCARDTIPSTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F68B2C0)
+#define RPG_GAMECORE_CLOCKPARKCARDTIPSTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F68ABE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkCardTipsTypeRow_TypeDefinitionIndex = 11190;
+	inline static constexpr unsigned int ClockParkCardTipsTypeRow_TypeDefinitionIndex = 11522;
 
 	class ClockParkCardTipsTypeRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID CardTips_Detail; // 0x10
-		::RPG::GameCore::ClockParkCardTipsTypeEnum CardTipsTypeID; // 0x20
+		::RPG::GameCore::ClockParkCardTipsTypeEnum CardTipsTypeID; // 0x10
 		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID CardTips_Detail; // 0x18
 		::RPG::Client::TextID CardTips; // 0x28
 		::System::Void _ctor()
 		{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define MACCDOJMOPK_BLJLIHCPEAK_OFFSET UNITYSDK_OFFSET(0xC0A0640)
-#define MACCDOJMOPK_HILJEAIAMEL_OFFSET UNITYSDK_OFFSET(0xC0A0600)
+#define MACCDOJMOPK_BLJLIHCPEAK_OFFSET UNITYSDK_OFFSET(0xC857300)
+#define MACCDOJMOPK_HILJEAIAMEL_OFFSET UNITYSDK_OFFSET(0xC8572C0)
 
-inline static constexpr unsigned int MACCDOJMOPK_TypeDefinitionIndex = 52797;
+inline static constexpr unsigned int MACCDOJMOPK_TypeDefinitionIndex = 53880;
 
 	class MACCDOJMOPK : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class RenderTestCameraConfig; }
 namespace UnityEngine::Rendering { class VolumeProfile; }
 
-#define RPG_CLIENT_DEBUGRENDERTESTCAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0xD560600)
+#define RPG_CLIENT_DEBUGRENDERTESTCAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0xDEA1ED0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DebugRenderTestCamera_TypeDefinitionIndex = 70288;
+	inline static constexpr unsigned int DebugRenderTestCamera_TypeDefinitionIndex = 71490;
 
 	class DebugRenderTestCamera : public ::UnityEngine::MonoBehaviour
 	{

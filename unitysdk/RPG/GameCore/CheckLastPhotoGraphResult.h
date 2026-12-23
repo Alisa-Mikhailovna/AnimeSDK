@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CheckLastPhotoGraphResult; }
 namespace RPG::GameCore { class PhotoGraphResultContainer; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_CHECKLASTPHOTOGRAPHRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78CB20)
-#define RPG_GAMECORE_CHECKLASTPHOTOGRAPHRESULT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E78CB30)
-#define RPG_GAMECORE_CHECKLASTPHOTOGRAPHRESULT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E78CAF0)
+#define RPG_GAMECORE_CHECKLASTPHOTOGRAPHRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63B770)
+#define RPG_GAMECORE_CHECKLASTPHOTOGRAPHRESULT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F63B780)
+#define RPG_GAMECORE_CHECKLASTPHOTOGRAPHRESULT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63B740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CheckLastPhotoGraphResult_TypeDefinitionIndex = 22010;
+	inline static constexpr unsigned int CheckLastPhotoGraphResult_TypeDefinitionIndex = 22657;
 
 	class CheckLastPhotoGraphResult : public ::RPG::GameCore::TaskConfig
 	{

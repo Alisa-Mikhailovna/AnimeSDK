@@ -5,29 +5,29 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/GameCore/FixVec2.h"
 
-#define MFGPGANELFK_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1AD4F0)
-#define MFGPGANELFK_COHHMPBOLGM_OFFSET UNITYSDK_OFFSET(0xC1ACAB0)
-#define MFGPGANELFK_FNILNONEOGJ_OFFSET UNITYSDK_OFFSET(0xC1ACA30)
-#define MFGPGANELFK_PJIMBHJBADK_OFFSET UNITYSDK_OFFSET(0xC1ACBE0)
+#define MFGPGANELFK_CCTOR_OFFSET UNITYSDK_OFFSET(0xC9300A0)
+#define MFGPGANELFK_COHHMPBOLGM_OFFSET UNITYSDK_OFFSET(0xC92F660)
+#define MFGPGANELFK_FNILNONEOGJ_OFFSET UNITYSDK_OFFSET(0xC92F5E0)
+#define MFGPGANELFK_PJIMBHJBADK_OFFSET UNITYSDK_OFFSET(0xC92F790)
 
-inline static constexpr unsigned int MFGPGANELFK_TypeDefinitionIndex = 55392;
+inline static constexpr unsigned int MFGPGANELFK_TypeDefinitionIndex = 56521;
 
 	class MFGPGANELFK : public ::System::Object
 	{
 	public:
-		static ::RPG::GameCore::FixPoint* StaticGet_LMOMOFMGJCA()
-		{
-			return (::RPG::GameCore::FixPoint*)UnitySDK::FromName("", "MFGPGANELFK")->GetStaticField(0xCD0);
-		}
-
 		static ::RPG::GameCore::IVec2* StaticGet_ENDKNALEOMC()
 		{
-			return (::RPG::GameCore::IVec2*)UnitySDK::FromName("", "MFGPGANELFK")->GetStaticField(0xCD8);
+			return (::RPG::GameCore::IVec2*)UnitySDK::FromName("", "MFGPGANELFK")->GetStaticField(0x44C0);
+		}
+
+		static ::RPG::GameCore::FixPoint* StaticGet_LMOMOFMGJCA()
+		{
+			return (::RPG::GameCore::FixPoint*)UnitySDK::FromName("", "MFGPGANELFK")->GetStaticField(0x44C8);
 		}
 
 		static ::RPG::GameCore::FixPoint* StaticGet_LMFODKEBNME()
 		{
-			return (::RPG::GameCore::FixPoint*)UnitySDK::FromName("", "MFGPGANELFK")->GetStaticField(0xCE0);
+			return (::RPG::GameCore::FixPoint*)UnitySDK::FromName("", "MFGPGANELFK")->GetStaticField(0x44D0);
 		}
 
 		static ::System::Void _cctor()

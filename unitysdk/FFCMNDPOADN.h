@@ -7,25 +7,24 @@ class FCOEMCEDLNL;
 class FFCMNDPOADN;
 namespace System { class String; }
 
-#define FFCMNDPOADN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFBE340)
-#define FFCMNDPOADN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DFBE360)
-#define FFCMNDPOADN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFBE2F0)
+#define FFCMNDPOADN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3B060)
+#define FFCMNDPOADN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE3B080)
+#define FFCMNDPOADN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE3B010)
 
-inline static constexpr unsigned int FFCMNDPOADN_TypeDefinitionIndex = 21846;
+inline static constexpr unsigned int FFCMNDPOADN_TypeDefinitionIndex = 22493;
 
 	class FFCMNDPOADN : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::System::String* CDMFNHJGGKF; // 0x18
-		::System::Single IIPKCANDFBK; // 0x20
-		::RPG::GameCore::PPEffectFilterPriority NALMBOOCCIN; // 0x24
-		::System::Boolean FIKBKDJAFON; // 0x28
-		::System::Boolean IOBJFEJFLJP; // 0x29
-		::System::Byte _padding0[0x2];
-		::System::Single IEHPFADHJFD; // 0x2C
-		::RPG::GameCore::PPEffectFilterPriorityGroup OMJNGMHJPBD; // 0x30
-		::System::Single KFLFCJLBCBC; // 0x34
-		::System::Single JGNDPDFEBBO; // 0x38
+		::System::Single KFLFCJLBCBC; // 0x20
+		::RPG::GameCore::PPEffectFilterPriorityGroup OMJNGMHJPBD; // 0x24
+		::System::Single IIPKCANDFBK; // 0x28
+		::System::Single JGNDPDFEBBO; // 0x2C
+		::System::Single IEHPFADHJFD; // 0x30
+		::RPG::GameCore::PPEffectFilterPriority NALMBOOCCIN; // 0x34
+		::System::Boolean FIKBKDJAFON; // 0x38
+		::System::Boolean IOBJFEJFLJP; // 0x39
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFCMNDPOADN_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class CharacterLineLightGroup_CLLG_Point;
 
-#define CHARACTERLINELIGHTGROUP_CLLG_LINE_CTOR_OFFSET UNITYSDK_OFFSET(0xE8FD280)
-#define CHARACTERLINELIGHTGROUP_CLLG_LINE_GJCADMIGBDA_OFFSET UNITYSDK_OFFSET(0xE8FD610)
+#define CHARACTERLINELIGHTGROUP_CLLG_LINE_CTOR_OFFSET UNITYSDK_OFFSET(0xF31A610)
+#define CHARACTERLINELIGHTGROUP_CLLG_LINE_GJCADMIGBDA_OFFSET UNITYSDK_OFFSET(0xF31A9A0)
 
-inline static constexpr unsigned int CharacterLineLightGroup_CLLG_Line_TypeDefinitionIndex = 48492;
+inline static constexpr unsigned int CharacterLineLightGroup_CLLG_Line_TypeDefinitionIndex = 49338;
 
 	class CharacterLineLightGroup_CLLG_Line : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByFastDeliverHasMultiRoute; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JNCIENHAIEF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA4CB0)
-#define JNCIENHAIEF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAA4CE0)
+#define JNCIENHAIEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC195860)
+#define JNCIENHAIEF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC195890)
 
-inline static constexpr unsigned int JNCIENHAIEF_TypeDefinitionIndex = 54276;
+inline static constexpr unsigned int JNCIENHAIEF_TypeDefinitionIndex = 55405;
 
 	class JNCIENHAIEF
 	{

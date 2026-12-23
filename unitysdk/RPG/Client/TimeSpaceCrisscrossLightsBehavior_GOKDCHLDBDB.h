@@ -8,110 +8,110 @@ namespace System { class String; }
 namespace UnityEngine { class Gradient; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xED0E030)
-#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_CCTOR_OFFSET UNITYSDK_OFFSET(0xED0ECA0)
-#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_CTOR_OFFSET UNITYSDK_OFFSET(0xED09830)
-#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_DPCDEAPBJGP_OFFSET UNITYSDK_OFFSET(0xED0D590)
-#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_HLEHEJFPKCK_OFFSET UNITYSDK_OFFSET(0xED0EA60)
-#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_KOAJIAMELBF_OFFSET UNITYSDK_OFFSET(0xED0E8B0)
-#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_NDDNGOOKCOL_OFFSET UNITYSDK_OFFSET(0xED0E560)
-#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_NKPJNGEBBOM_OFFSET UNITYSDK_OFFSET(0xED0E710)
+#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xF706820)
+#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_CCTOR_OFFSET UNITYSDK_OFFSET(0xF707470)
+#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_CTOR_OFFSET UNITYSDK_OFFSET(0xF702050)
+#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_DPCDEAPBJGP_OFFSET UNITYSDK_OFFSET(0xF705D80)
+#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_HLEHEJFPKCK_OFFSET UNITYSDK_OFFSET(0xF707250)
+#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_KOAJIAMELBF_OFFSET UNITYSDK_OFFSET(0xF7070A0)
+#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_NDDNGOOKCOL_OFFSET UNITYSDK_OFFSET(0xF706D50)
+#define RPG_CLIENT_TIMESPACECRISSCROSSLIGHTSBEHAVIOR_GOKDCHLDBDB_NKPJNGEBBOM_OFFSET UNITYSDK_OFFSET(0xF706F00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeSpaceCrisscrossLightsBehavior_GOKDCHLDBDB_TypeDefinitionIndex = 72197;
+	inline static constexpr unsigned int TimeSpaceCrisscrossLightsBehavior_GOKDCHLDBDB_TypeDefinitionIndex = 73410;
 
 	class TimeSpaceCrisscrossLightsBehavior_GOKDCHLDBDB : public ::System::Object
 	{
 	public:
-		::UnityEngine::Texture2D* JPDCGGGHFPK; // 0x10
-		::UnityEngine::Texture2D* ILPIHIDECEF; // 0x18
-		::System::Single EBCCAKKPGID; // 0x20
-		::System::Single NIJGIHPNFGC; // 0x24
-		::System::Single JACHFNCCNKN; // 0x28
-		::System::Single AALHHJBPNFK; // 0x2C
+		::UnityEngine::Texture2D* ILPIHIDECEF; // 0x10
+		::UnityEngine::Texture2D* JPDCGGGHFPK; // 0x18
+		::System::Single ADMFMCMANBO; // 0x20
+		::System::Single HODGPPFCHBC; // 0x24
+		::System::Single GCOBCACECEH; // 0x28
+		::System::Single GCPBJBCGEGA; // 0x2C
 		::System::Single MLKMAKMBDCN; // 0x30
-		::System::Single GCPBJBCGEGA; // 0x34
-		::System::Single GCOBCACECEH; // 0x38
-		::System::Single DPACPLCBMMC; // 0x3C
+		::System::Single DPACPLCBMMC; // 0x34
+		::System::Single JACHFNCCNKN; // 0x38
+		::System::Single AALHHJBPNFK; // 0x3C
 		::System::Single EGCJEDOJACO; // 0x40
-		::System::Single ADMFMCMANBO; // 0x44
-		::System::Single OHCHDNHHFHD; // 0x48
-		::System::Single HODGPPFCHBC; // 0x4C
+		::System::Single EBCCAKKPGID; // 0x44
+		::System::Single NIJGIHPNFGC; // 0x48
+		::System::Single OHCHDNHHFHD; // 0x4C
 		::UnityEngine::Vector3 PAJDHIHOJIJ; // 0x50
-		static ::System::Int32* StaticGet_PAMADFAKAAG()
+		static ::System::Int32* StaticGet_FGLFPPENBKI()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84B0);
-		}
-
-		static ::System::Int32* StaticGet_NFFOAJKMGBF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84B4);
-		}
-
-		static ::System::Int32* StaticGet_EFJLKNOCLIN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84B8);
-		}
-
-		static ::System::Int32* StaticGet_FINLMEOOOOP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84BC);
-		}
-
-		static ::System::Int32* StaticGet_PANFLCEKCCG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84C0);
-		}
-
-		static ::System::Int32* StaticGet_NEFNJAMKPLM()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84C4);
-		}
-
-		static ::System::Int32* StaticGet_AHJOOPCAAJD()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84C8);
-		}
-
-		static ::System::Int32* StaticGet_HCHODDMNMOM()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84CC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x9080);
 		}
 
 		static ::System::Int32* StaticGet_CKMBMJHEJJA()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84D0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x9084);
 		}
 
-		static ::System::Int32* StaticGet_IAJDGLGEEKL()
+		static ::System::Int32* StaticGet_PANFLCEKCCG()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84D4);
-		}
-
-		static ::System::Int32* StaticGet_NPMDGBKIOME()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84D8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x9088);
 		}
 
 		static ::System::Int32* StaticGet_GAPJGIGAKAJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84DC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x908C);
+		}
+
+		static ::System::Int32* StaticGet_HCHODDMNMOM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x9090);
+		}
+
+		static ::System::Int32* StaticGet_IAJDGLGEEKL()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x9094);
+		}
+
+		static ::System::Int32* StaticGet_EFJLKNOCLIN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x9098);
+		}
+
+		static ::System::Int32* StaticGet_NPMDGBKIOME()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x909C);
+		}
+
+		static ::System::Int32* StaticGet_AHJOOPCAAJD()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x90A0);
+		}
+
+		static ::System::Int32* StaticGet_NFFOAJKMGBF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x90A4);
 		}
 
 		static ::System::Int32* StaticGet_EKJAGDJEKLK()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84E0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x90A8);
 		}
 
-		static ::System::Int32* StaticGet_FGLFPPENBKI()
+		static ::System::Int32* StaticGet_FINLMEOOOOP()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84E4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x90AC);
 		}
 
 		static ::System::Int32* StaticGet_KONGHHFFNMN()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x84E8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x90B0);
+		}
+
+		static ::System::Int32* StaticGet_PAMADFAKAAG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x90B4);
+		}
+
+		static ::System::Int32* StaticGet_NEFNJAMKPLM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "GOKDCHLDBDB")->GetStaticField(0x90B8);
 		}
 
 		::System::Void _ctor(::EnviromentSystem::EnviromentProfile* a1)

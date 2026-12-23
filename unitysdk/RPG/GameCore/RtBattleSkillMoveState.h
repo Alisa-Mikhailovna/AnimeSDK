@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleSkillMoveState_TypeDefinitionIndex = 55409;
+	inline static constexpr unsigned int RtBattleSkillMoveState_TypeDefinitionIndex = 56538;
 
 	enum class RtBattleSkillMoveState : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SpaceZooCatType_TypeDefinitionIndex = 69915;
+	inline static constexpr unsigned int SpaceZooCatType_TypeDefinitionIndex = 71117;
 
 	enum class SpaceZooCatType : ::System::Int32
 	{

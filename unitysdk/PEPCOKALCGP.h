@@ -6,11 +6,11 @@ class KAKADGHNMFK;
 namespace RPG::GameCore { class ChimeraDuelEffectConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PEPCOKALCGP_CTOR_OFFSET UNITYSDK_OFFSET(0xCADA8B0)
-#define PEPCOKALCGP_EDBDAAKMDFI_OFFSET UNITYSDK_OFFSET(0xCADA240)
-#define PEPCOKALCGP_GICABFLDIPA_OFFSET UNITYSDK_OFFSET(0xCAD9C00)
+#define PEPCOKALCGP_CTOR_OFFSET UNITYSDK_OFFSET(0xD32A520)
+#define PEPCOKALCGP_EDBDAAKMDFI_OFFSET UNITYSDK_OFFSET(0xD329EB0)
+#define PEPCOKALCGP_GICABFLDIPA_OFFSET UNITYSDK_OFFSET(0xD329870)
 
-inline static constexpr unsigned int PEPCOKALCGP_TypeDefinitionIndex = 80233;
+inline static constexpr unsigned int PEPCOKALCGP_TypeDefinitionIndex = 81814;
 
 	class PEPCOKALCGP : public ::FJNNEOKOCJD
 	{

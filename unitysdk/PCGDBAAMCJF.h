@@ -4,10 +4,10 @@
 class NAELLPLNFKM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PCGDBAAMCJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC903A90)
-#define PCGDBAAMCJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC903B70)
+#define PCGDBAAMCJF_CTOR_OFFSET UNITYSDK_OFFSET(0xD114600)
+#define PCGDBAAMCJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD1146E0)
 
-inline static constexpr unsigned int PCGDBAAMCJF_TypeDefinitionIndex = 57596;
+inline static constexpr unsigned int PCGDBAAMCJF_TypeDefinitionIndex = 58727;
 
 	class PCGDBAAMCJF
 	{

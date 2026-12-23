@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IEventReceiverContext_1_TypeDefinitionIndex = 43726;
+	inline static constexpr unsigned int IEventReceiverContext_1_TypeDefinitionIndex = 44380;
 
 	template <typename T>
 	class IEventReceiverContext_1

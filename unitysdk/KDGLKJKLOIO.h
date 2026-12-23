@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class GHNMNFHDCME;
 
-#define KDGLKJKLOIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D890330)
+#define KDGLKJKLOIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6D3780)
 
-inline static constexpr unsigned int KDGLKJKLOIO_TypeDefinitionIndex = 37369;
+inline static constexpr unsigned int KDGLKJKLOIO_TypeDefinitionIndex = 38029;
 
 	class KDGLKJKLOIO : public ::System::Object
 	{

@@ -6,15 +6,15 @@
 class LJAPBLLGAJN;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OMAHHACEANO_CTOR_OFFSET UNITYSDK_OFFSET(0xC815800)
+#define OMAHHACEANO_CTOR_OFFSET UNITYSDK_OFFSET(0xD012890)
 
-inline static constexpr unsigned int OMAHHACEANO_TypeDefinitionIndex = 58852;
+inline static constexpr unsigned int OMAHHACEANO_TypeDefinitionIndex = 59983;
 
 	class OMAHHACEANO : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AttackType, ::System::Double>* FNFFCPLHPGI; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::LJAPBLLGAJN*>* LHHEGCIAHPD; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::LJAPBLLGAJN*>* LHHEGCIAHPD; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AttackType, ::System::Double>* FNFFCPLHPGI; // 0x18
 		::RPG::GameCore::FixPoint NEMOMKPCCMG; // 0x20
 		::RPG::GameCore::FixPoint LIOCBCEJAIF; // 0x28
 		::System::Void _ctor()

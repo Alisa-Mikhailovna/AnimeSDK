@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChallengePeakRewardState_TypeDefinitionIndex = 64619;
+	inline static constexpr unsigned int ChallengePeakRewardState_TypeDefinitionIndex = 65803;
 
 	enum class ChallengePeakRewardState : ::System::Int32
 	{

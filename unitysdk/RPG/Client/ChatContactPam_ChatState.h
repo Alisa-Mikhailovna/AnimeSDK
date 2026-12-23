@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChatContactPam_ChatState_TypeDefinitionIndex = 64656;
+	inline static constexpr unsigned int ChatContactPam_ChatState_TypeDefinitionIndex = 65840;
 
 	enum class ChatContactPam_ChatState : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 class ALKKNOJJLFL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OFDKNFJMPAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F6170)
-#define OFDKNFJMPAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6F61A0)
+#define OFDKNFJMPAG_CTOR_OFFSET UNITYSDK_OFFSET(0xCF18080)
+#define OFDKNFJMPAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF180B0)
 
-inline static constexpr unsigned int OFDKNFJMPAG_TypeDefinitionIndex = 59896;
+inline static constexpr unsigned int OFDKNFJMPAG_TypeDefinitionIndex = 61032;
 
 	class OFDKNFJMPAG
 	{

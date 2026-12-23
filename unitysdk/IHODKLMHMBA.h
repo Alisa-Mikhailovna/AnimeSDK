@@ -3,10 +3,10 @@
 class FFCMNDPOADN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IHODKLMHMBA_CTOR_OFFSET UNITYSDK_OFFSET(0x173DDE40)
-#define IHODKLMHMBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173DDE70)
+#define IHODKLMHMBA_CTOR_OFFSET UNITYSDK_OFFSET(0xBD9A280)
+#define IHODKLMHMBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD9A2B0)
 
-inline static constexpr unsigned int IHODKLMHMBA_TypeDefinitionIndex = 54136;
+inline static constexpr unsigned int IHODKLMHMBA_TypeDefinitionIndex = 55265;
 
 	class IHODKLMHMBA
 	{

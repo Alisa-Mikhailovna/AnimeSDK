@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HideSummonUnit; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_HIDESUMMONUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97D280)
-#define RPG_GAMECORE_HIDESUMMONUNIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E97D290)
-#define RPG_GAMECORE_HIDESUMMONUNIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97D240)
+#define RPG_GAMECORE_HIDESUMMONUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F856CB0)
+#define RPG_GAMECORE_HIDESUMMONUNIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F856CC0)
+#define RPG_GAMECORE_HIDESUMMONUNIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F856C70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HideSummonUnit_TypeDefinitionIndex = 20696;
+	inline static constexpr unsigned int HideSummonUnit_TypeDefinitionIndex = 21343;
 
 	class HideSummonUnit : public ::RPG::GameCore::TaskConfig
 	{

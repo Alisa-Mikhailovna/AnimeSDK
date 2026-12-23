@@ -8,11 +8,11 @@ namespace RPG::GameCore { class DiceCombatDiceSelectorConfig_Pair; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FMAGDFMJFLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7A55D0)
-#define FMAGDFMJFLI_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1D7A55E0)
-#define FMAGDFMJFLI_POGIHFGICGO_OFFSET UNITYSDK_OFFSET(0x1D7A5970)
+#define FMAGDFMJFLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5E86A0)
+#define FMAGDFMJFLI_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1E5E86B0)
+#define FMAGDFMJFLI_POGIHFGICGO_OFFSET UNITYSDK_OFFSET(0x1E5E8A40)
 
-inline static constexpr unsigned int FMAGDFMJFLI_TypeDefinitionIndex = 37302;
+inline static constexpr unsigned int FMAGDFMJFLI_TypeDefinitionIndex = 37962;
 
 	class FMAGDFMJFLI : public ::IFNMPBPNBIF
 	{

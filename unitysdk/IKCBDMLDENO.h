@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IKCBDMLDENO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3E4B0)
+#define IKCBDMLDENO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB3DE0)
 
-inline static constexpr unsigned int IKCBDMLDENO_TypeDefinitionIndex = 42965;
+inline static constexpr unsigned int IKCBDMLDENO_TypeDefinitionIndex = 43611;
 
 	class IKCBDMLDENO : public ::System::Object
 	{

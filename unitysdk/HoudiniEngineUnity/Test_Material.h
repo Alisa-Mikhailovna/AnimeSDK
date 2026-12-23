@@ -4,13 +4,13 @@
 namespace HoudiniEngineUnity { class Test_Material; }
 namespace UnityEngine { class Material; }
 
-#define HOUDINIENGINEUNITY_TEST_MATERIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB3BC00)
-#define HOUDINIENGINEUNITY_TEST_MATERIAL_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CB3BC30)
-#define HOUDINIENGINEUNITY_TEST_MATERIAL_ISNULL_OFFSET UNITYSDK_OFFSET(0x1CB3BC10)
+#define HOUDINIENGINEUNITY_TEST_MATERIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D957230)
+#define HOUDINIENGINEUNITY_TEST_MATERIAL_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D957260)
+#define HOUDINIENGINEUNITY_TEST_MATERIAL_ISNULL_OFFSET UNITYSDK_OFFSET(0x1D957240)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Material_TypeDefinitionIndex = 41691;
+	inline static constexpr unsigned int Test_Material_TypeDefinitionIndex = 42349;
 
 	class Test_Material : public ::System::Object
 	{

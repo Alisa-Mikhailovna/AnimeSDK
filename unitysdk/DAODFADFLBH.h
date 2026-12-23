@@ -9,20 +9,20 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DAODFADFLBH_CTOR_OFFSET UNITYSDK_OFFSET(0xE92A400)
-#define DAODFADFLBH_HPFANEEJCBM_OFFSET UNITYSDK_OFFSET(0xE92AD00)
-#define DAODFADFLBH_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0xE92ADB0)
-#define DAODFADFLBH_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0xE92A480)
-#define DAODFADFLBH_UPDATEITEM_OFFSET UNITYSDK_OFFSET(0xE92A580)
+#define DAODFADFLBH_CTOR_OFFSET UNITYSDK_OFFSET(0xF5B35A0)
+#define DAODFADFLBH_HPFANEEJCBM_OFFSET UNITYSDK_OFFSET(0xF5B3EA0)
+#define DAODFADFLBH_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0xF5B3F50)
+#define DAODFADFLBH_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0xF5B3620)
+#define DAODFADFLBH_UPDATEITEM_OFFSET UNITYSDK_OFFSET(0xF5B3720)
 
-inline static constexpr unsigned int DAODFADFLBH_TypeDefinitionIndex = 67187;
+inline static constexpr unsigned int DAODFADFLBH_TypeDefinitionIndex = 68379;
 
 	class DAODFADFLBH : public ::RPG::Client::GridFightUpdateSummarizer
 	{
 	public:
 		::System::Collections::Generic::List_1<::System::Object*>* PHDHADDNFPI; // 0x10
-		::RPG::Client::GridFightTraitElationLaughPointEffect* LBNBPMIFDHI; // 0x18
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* OLMBFGGHPJM; // 0x20
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* OLMBFGGHPJM; // 0x18
+		::RPG::Client::GridFightTraitElationLaughPointEffect* LBNBPMIFDHI; // 0x20
 		::System::Void _ctor(::RPG::Client::GridFightTraitElationLaughPointEffect* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::GridFightTraitElationLaughPointEffect*))((::PBYTE)hIl2Cpp + DAODFADFLBH_CTOR_OFFSET))(this, a1);

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int NCDGEIIMHDA_TypeDefinitionIndex = 25328;
+inline static constexpr unsigned int NCDGEIIMHDA_TypeDefinitionIndex = 25985;
 
 	class NCDGEIIMHDA : public ::System::Object
 	{

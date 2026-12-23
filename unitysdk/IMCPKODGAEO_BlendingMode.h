@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IMCPKODGAEO_BlendingMode_TypeDefinitionIndex = 50068;
+inline static constexpr unsigned int IMCPKODGAEO_BlendingMode_TypeDefinitionIndex = 50932;
 
 	enum class IMCPKODGAEO_BlendingMode : ::System::Int32
 	{

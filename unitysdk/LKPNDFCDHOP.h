@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsFakeSkillByName; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LKPNDFCDHOP_CTOR_OFFSET UNITYSDK_OFFSET(0xBFFC520)
-#define LKPNDFCDHOP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFFC550)
+#define LKPNDFCDHOP_CTOR_OFFSET UNITYSDK_OFFSET(0xC760230)
+#define LKPNDFCDHOP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC760260)
 
-inline static constexpr unsigned int LKPNDFCDHOP_TypeDefinitionIndex = 55822;
+inline static constexpr unsigned int LKPNDFCDHOP_TypeDefinitionIndex = 56951;
 
 	class LKPNDFCDHOP
 	{

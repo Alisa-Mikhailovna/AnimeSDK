@@ -3,27 +3,27 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/HideFlags.h"
 
-#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0x17501500)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x175014F0)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_GET_FORCELEGACY_OFFSET UNITYSDK_OFFSET(0x17501450)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_GET_GLOBALHIDEFLAGS_OFFSET UNITYSDK_OFFSET(0x174FF720)
-#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_SET_FORCELEGACY_OFFSET UNITYSDK_OFFSET(0x17501490)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_CCTOR_OFFSET UNITYSDK_OFFSET(0x17DFB510)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x17DFB500)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_GET_FORCELEGACY_OFFSET UNITYSDK_OFFSET(0x17DFB460)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_GET_GLOBALHIDEFLAGS_OFFSET UNITYSDK_OFFSET(0x17DF9730)
+#define COFFEE_UIEXTENSIONS_UIPARTICLEPROJECTSETTINGS_SET_FORCELEGACY_OFFSET UNITYSDK_OFFSET(0x17DFB4A0)
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticleProjectSettings_TypeDefinitionIndex = 40872;
+	inline static constexpr unsigned int UIParticleProjectSettings_TypeDefinitionIndex = 41530;
 
 	class UIParticleProjectSettings : public ::System::Object
 	{
 	public:
-		static ::System::Boolean* StaticGet_m_HideGeneratedObjects()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleProjectSettings")->GetStaticField(0x620);
-		}
-
 		static ::System::Boolean* StaticGet_s_ForceLegacy()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleProjectSettings")->GetStaticField(0x621);
+			return (::System::Boolean*)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleProjectSettings")->GetStaticField(0x650);
+		}
+
+		static ::System::Boolean* StaticGet_m_HideGeneratedObjects()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("Coffee.UIExtensions", "UIParticleProjectSettings")->GetStaticField(0x651);
 		}
 
 		::System::Void _ctor()

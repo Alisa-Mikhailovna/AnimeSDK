@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class CCEIJBFAOAI;
-class IALBJEGDCFI_CCLFIJNFBEL;
+class IALBJEGDCFI_LBFENPABAOB;
 class LJDKNPLNBOA;
 
-#define KAGDNGHDNNN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBB5A5A0)
-#define KAGDNGHDNNN_CTOR_OFFSET UNITYSDK_OFFSET(0xBB5A630)
+#define KAGDNGHDNNN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC1F6D50)
+#define KAGDNGHDNNN_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F6DE0)
 
-inline static constexpr unsigned int KAGDNGHDNNN_TypeDefinitionIndex = 82269;
+inline static constexpr unsigned int KAGDNGHDNNN_TypeDefinitionIndex = 84180;
 
 	class KAGDNGHDNNN : public ::System::Object
 	{
@@ -18,9 +18,9 @@ inline static constexpr unsigned int KAGDNGHDNNN_TypeDefinitionIndex = 82269;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KAGDNGHDNNN_CTOR_OFFSET))(this);
 		}
 
-		static ::LJDKNPLNBOA* BPLPBPMEODA(::CCEIJBFAOAI* a1, ::IALBJEGDCFI_CCLFIJNFBEL* a2)
+		static ::LJDKNPLNBOA* BPLPBPMEODA(::CCEIJBFAOAI* a1, ::IALBJEGDCFI_LBFENPABAOB* a2)
 		{
-			return ((::LJDKNPLNBOA*(*)(::CCEIJBFAOAI*, ::IALBJEGDCFI_CCLFIJNFBEL*))((::PBYTE)hIl2Cpp + KAGDNGHDNNN_BPLPBPMEODA_OFFSET))(a1, a2);
+			return ((::LJDKNPLNBOA*(*)(::CCEIJBFAOAI*, ::IALBJEGDCFI_LBFENPABAOB*))((::PBYTE)hIl2Cpp + KAGDNGHDNNN_BPLPBPMEODA_OFFSET))(a1, a2);
 		}
 
 	};

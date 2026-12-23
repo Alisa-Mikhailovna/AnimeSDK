@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FontType_TypeDefinitionIndex = 74644;
+	inline static constexpr unsigned int FontType_TypeDefinitionIndex = 75858;
 
 	enum class FontType : ::System::Int32
 	{

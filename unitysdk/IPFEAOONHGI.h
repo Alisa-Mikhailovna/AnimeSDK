@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/MVector3.h"
 #include "unitysdk/System/Object.h"
 
-#define IPFEAOONHGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D867470)
+#define IPFEAOONHGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6AA770)
 
-inline static constexpr unsigned int IPFEAOONHGI_TypeDefinitionIndex = 37758;
+inline static constexpr unsigned int IPFEAOONHGI_TypeDefinitionIndex = 38418;
 
 	class IPFEAOONHGI : public ::System::Object
 	{

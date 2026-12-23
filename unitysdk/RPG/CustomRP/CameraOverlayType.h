@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CameraOverlayType_TypeDefinitionIndex = 38623;
+	inline static constexpr unsigned int CameraOverlayType_TypeDefinitionIndex = 39283;
 
 	enum class CameraOverlayType : ::System::Int32
 	{

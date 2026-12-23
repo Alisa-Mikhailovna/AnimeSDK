@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int IFieldAccessor_TypeDefinitionIndex = 5553;
+	inline static constexpr unsigned int IFieldAccessor_TypeDefinitionIndex = 5565;
 
 	class IFieldAccessor
 	{

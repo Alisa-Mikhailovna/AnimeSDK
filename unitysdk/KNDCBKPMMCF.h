@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByHasLockTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KNDCBKPMMCF_CTOR_OFFSET UNITYSDK_OFFSET(0xBDCD800)
-#define KNDCBKPMMCF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBDCD830)
+#define KNDCBKPMMCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC4D61E0)
+#define KNDCBKPMMCF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4D6210)
 
-inline static constexpr unsigned int KNDCBKPMMCF_TypeDefinitionIndex = 55084;
+inline static constexpr unsigned int KNDCBKPMMCF_TypeDefinitionIndex = 56213;
 
 	class KNDCBKPMMCF
 	{

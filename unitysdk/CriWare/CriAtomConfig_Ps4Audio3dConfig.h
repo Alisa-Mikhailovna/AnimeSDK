@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace CriWare { class CriAtomConfig_Ps4Audio3dConfig_VoicePoolConfig; }
 
-#define CRIWARE_CRIATOMCONFIG_PS4AUDIO3DCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x175119E0)
+#define CRIWARE_CRIATOMCONFIG_PS4AUDIO3DCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17E0B930)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomConfig_Ps4Audio3dConfig_TypeDefinitionIndex = 41141;
+	inline static constexpr unsigned int CriAtomConfig_Ps4Audio3dConfig_TypeDefinitionIndex = 41799;
 
 	class CriAtomConfig_Ps4Audio3dConfig : public ::System::Object
 	{

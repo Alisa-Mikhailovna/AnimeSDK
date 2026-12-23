@@ -6,29 +6,29 @@ class PHCMIJEDENP;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PAEKOKFPOIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8C99C0)
-#define PAEKOKFPOIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC8C9A00)
-#define PAEKOKFPOIM___C__ENTERCRAFT_B__7_0_OFFSET UNITYSDK_OFFSET(0xC8C9A10)
-#define PAEKOKFPOIM___C__ENTERCRAFT_B__7_1_OFFSET UNITYSDK_OFFSET(0xC8C9A30)
+#define PAEKOKFPOIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD0D5050)
+#define PAEKOKFPOIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D5090)
+#define PAEKOKFPOIM___C__ENTERCRAFT_B__7_0_OFFSET UNITYSDK_OFFSET(0xD0D50A0)
+#define PAEKOKFPOIM___C__ENTERCRAFT_B__7_1_OFFSET UNITYSDK_OFFSET(0xD0D50C0)
 
-inline static constexpr unsigned int PAEKOKFPOIM___c_TypeDefinitionIndex = 82470;
+inline static constexpr unsigned int PAEKOKFPOIM___c_TypeDefinitionIndex = 84380;
 
 	class PAEKOKFPOIM___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::PHCMIJEDENP*, ::KNHCNPDALBB*>** StaticGet___9__7_1()
-		{
-			return (::System::Func_2<::PHCMIJEDENP*, ::KNHCNPDALBB*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E8A0);
-		}
-
 		static ::System::Func_2<::PHCMIJEDENP*, ::System::Boolean>** StaticGet___9__7_0()
 		{
-			return (::System::Func_2<::PHCMIJEDENP*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E8A8);
+			return (::System::Func_2<::PHCMIJEDENP*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76FD0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E8B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76FD8);
+		}
+
+		static ::System::Func_2<::PHCMIJEDENP*, ::KNHCNPDALBB*>** StaticGet___9__7_1()
+		{
+			return (::System::Func_2<::PHCMIJEDENP*, ::KNHCNPDALBB*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76FE0);
 		}
 
 		static ::System::Void _cctor()

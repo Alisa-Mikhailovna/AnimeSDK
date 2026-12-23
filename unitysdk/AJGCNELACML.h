@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareNpcMonsterRank; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AJGCNELACML_CTOR_OFFSET UNITYSDK_OFFSET(0x12D9AA60)
-#define AJGCNELACML_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12D9AA90)
+#define AJGCNELACML_CTOR_OFFSET UNITYSDK_OFFSET(0x12A513D0)
+#define AJGCNELACML_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12A51400)
 
-inline static constexpr unsigned int AJGCNELACML_TypeDefinitionIndex = 55718;
+inline static constexpr unsigned int AJGCNELACML_TypeDefinitionIndex = 56847;
 
 	class AJGCNELACML
 	{

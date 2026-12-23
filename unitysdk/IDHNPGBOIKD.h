@@ -4,16 +4,16 @@
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define IDHNPGBOIKD_CTOR_OFFSET UNITYSDK_OFFSET(0x16E3E9B0)
-#define IDHNPGBOIKD_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x16E3E960)
+#define IDHNPGBOIKD_CTOR_OFFSET UNITYSDK_OFFSET(0x179C6000)
+#define IDHNPGBOIKD_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x179C5FB0)
 
-inline static constexpr unsigned int IDHNPGBOIKD_TypeDefinitionIndex = 85174;
+inline static constexpr unsigned int IDHNPGBOIKD_TypeDefinitionIndex = 88533;
 
 	class IDHNPGBOIKD : public ::System::Object
 	{
 	public:
-		::System::String* GKHIHPGCLIK; // 0x10
-		::UnityEngine::Object* BKDOPGFCEKH; // 0x18
+		::UnityEngine::Object* BKDOPGFCEKH; // 0x10
+		::System::String* GKHIHPGCLIK; // 0x18
 		::System::Int64 GDBJDAOOCOH; // 0x20
 		::System::Void _ctor()
 		{

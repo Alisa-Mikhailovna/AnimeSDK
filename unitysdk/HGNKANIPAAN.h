@@ -4,10 +4,10 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define HGNKANIPAAN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC8F880)
-#define HGNKANIPAAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC8F8F0)
+#define HGNKANIPAAN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EB00870)
+#define HGNKANIPAAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB008E0)
 
-inline static constexpr unsigned int HGNKANIPAAN_TypeDefinitionIndex = 43945;
+inline static constexpr unsigned int HGNKANIPAAN_TypeDefinitionIndex = 44603;
 
 	class HGNKANIPAAN : public ::System::Object
 	{

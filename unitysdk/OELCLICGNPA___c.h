@@ -5,23 +5,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define OELCLICGNPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC6E9310)
-#define OELCLICGNPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC6E9350)
-#define OELCLICGNPA___C__CREATEITEM_B__1_0_OFFSET UNITYSDK_OFFSET(0xC6E9360)
+#define OELCLICGNPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF08F70)
+#define OELCLICGNPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF08FB0)
+#define OELCLICGNPA___C__CREATEITEM_B__1_0_OFFSET UNITYSDK_OFFSET(0xCF08FC0)
 
-inline static constexpr unsigned int OELCLICGNPA___c_TypeDefinitionIndex = 67504;
+inline static constexpr unsigned int OELCLICGNPA___c_TypeDefinitionIndex = 68696;
 
 	class OELCLICGNPA___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x686E0);
-		}
-
 		static ::System::Func_1<::System::String*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x686E8);
+			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60C00);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60C08);
 		}
 
 		static ::System::Void _cctor()

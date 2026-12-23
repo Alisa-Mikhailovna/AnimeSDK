@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightShopRefreshType_TypeDefinitionIndex = 66941;
+	inline static constexpr unsigned int GridFightShopRefreshType_TypeDefinitionIndex = 68134;
 
 	enum class GridFightShopRefreshType : ::System::Int32
 	{

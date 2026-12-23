@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasSecretWeak; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BNENPMOCOHL_CTOR_OFFSET UNITYSDK_OFFSET(0xC7496C0)
-#define BNENPMOCOHL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7496F0)
+#define BNENPMOCOHL_CTOR_OFFSET UNITYSDK_OFFSET(0xCE39960)
+#define BNENPMOCOHL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE39990)
 
-inline static constexpr unsigned int BNENPMOCOHL_TypeDefinitionIndex = 55784;
+inline static constexpr unsigned int BNENPMOCOHL_TypeDefinitionIndex = 56913;
 
 	class BNENPMOCOHL
 	{

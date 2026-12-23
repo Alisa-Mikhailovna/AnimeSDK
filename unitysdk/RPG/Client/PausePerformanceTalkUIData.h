@@ -2,17 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PAUSEPERFORMANCETALKUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE4E73E0)
+#define RPG_CLIENT_PAUSEPERFORMANCETALKUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEE9E130)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PausePerformanceTalkUIData_TypeDefinitionIndex = 62106;
+	inline static constexpr unsigned int PausePerformanceTalkUIData_TypeDefinitionIndex = 63267;
 
 	class PausePerformanceTalkUIData : public ::System::Object
 	{
 	public:
-		::System::Int32 SimpleTalkClipTimeMS; // 0x10
-		::System::Boolean IsPause; // 0x14
+		::System::Boolean IsPause; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Int32 SimpleTalkClipTimeMS; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PAUSEPERFORMANCETALKUIDATA_CTOR_OFFSET))(this);

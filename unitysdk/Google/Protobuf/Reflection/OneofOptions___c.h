@@ -4,20 +4,20 @@
 namespace Google::Protobuf::Reflection { class OneofOptions; }
 namespace System { class Object; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_ONEOFOPTIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CA207D0)
-#define GOOGLE_PROTOBUF_REFLECTION_ONEOFOPTIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA20810)
-#define GOOGLE_PROTOBUF_REFLECTION_ONEOFOPTIONS___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1CA20820)
+#define GOOGLE_PROTOBUF_REFLECTION_ONEOFOPTIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D83C0C0)
+#define GOOGLE_PROTOBUF_REFLECTION_ONEOFOPTIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D83C100)
+#define GOOGLE_PROTOBUF_REFLECTION_ONEOFOPTIONS___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1D83C110)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int OneofOptions___c_TypeDefinitionIndex = 5505;
+	inline static constexpr unsigned int OneofOptions___c_TypeDefinitionIndex = 5517;
 
 	class OneofOptions___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Google.Protobuf.Reflection", "<>c")->GetStaticField(0x1F830);
+			return (::System::Object**)UnitySDK::FromName("Google.Protobuf.Reflection", "<>c")->GetStaticField(0x1A780);
 		}
 
 		static ::System::Void _cctor()

@@ -5,19 +5,19 @@ class EMGLNOILCAJ;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define EMGLNOILCAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7B8A0)
-#define EMGLNOILCAJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF7B600)
+#define EMGLNOILCAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF7A90)
+#define EMGLNOILCAJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDF77F0)
 
-inline static constexpr unsigned int EMGLNOILCAJ_TypeDefinitionIndex = 14574;
+inline static constexpr unsigned int EMGLNOILCAJ_TypeDefinitionIndex = 14940;
 
 	class EMGLNOILCAJ : public ::System::Object
 	{
 	public:
-		::System::String* KILFKBDMJGI; // 0x10
-		::System::String* OLOIFNNLKJP; // 0x18
-		::System::String* FJDFAJDHIBI; // 0x20
-		::System::String* BDACPPLKLGL; // 0x28
-		::System::String* OENAMINOLLF; // 0x30
+		::System::String* BDACPPLKLGL; // 0x10
+		::System::String* KILFKBDMJGI; // 0x18
+		::System::String* OLOIFNNLKJP; // 0x20
+		::System::String* OENAMINOLLF; // 0x28
+		::System::String* FJDFAJDHIBI; // 0x30
 		::System::String* JOAPPDJLNNN; // 0x38
 		::System::UInt32 PHFMCACHFIJ; // 0x40
 		::System::UInt32 IODLAAIECIG; // 0x44

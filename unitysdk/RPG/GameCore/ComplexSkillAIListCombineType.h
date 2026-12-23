@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComplexSkillAIListCombineType_TypeDefinitionIndex = 15746;
+	inline static constexpr unsigned int ComplexSkillAIListCombineType_TypeDefinitionIndex = 16116;
 
 	enum class ComplexSkillAIListCombineType : ::System::Int32
 	{

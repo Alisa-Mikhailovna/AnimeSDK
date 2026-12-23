@@ -5,17 +5,17 @@ class BJPKBDFIHKF;
 class CDEAABODKCP;
 namespace RPG::Client { class GridFightEquipItemData; }
 
-#define BJPKBDFIHKF___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0FCB90)
-#define BJPKBDFIHKF___C__DISPLAYCLASS9_0__UPDATEROLE_B__0_OFFSET UNITYSDK_OFFSET(0xC100BD0)
-#define BJPKBDFIHKF___C__DISPLAYCLASS9_0__UPDATEROLE_B__1_OFFSET UNITYSDK_OFFSET(0xC100C10)
+#define BJPKBDFIHKF___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC80DD10)
+#define BJPKBDFIHKF___C__DISPLAYCLASS9_0__UPDATEROLE_B__0_OFFSET UNITYSDK_OFFSET(0xC811EF0)
+#define BJPKBDFIHKF___C__DISPLAYCLASS9_0__UPDATEROLE_B__1_OFFSET UNITYSDK_OFFSET(0xC811F30)
 
-inline static constexpr unsigned int BJPKBDFIHKF___c__DisplayClass9_0_TypeDefinitionIndex = 66539;
+inline static constexpr unsigned int BJPKBDFIHKF___c__DisplayClass9_0_TypeDefinitionIndex = 67731;
 
 	class BJPKBDFIHKF___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::BJPKBDFIHKF* __4__this; // 0x10
-		::CDEAABODKCP* roleSever; // 0x18
+		::CDEAABODKCP* roleSever; // 0x10
+		::BJPKBDFIHKF* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BJPKBDFIHKF___C__DISPLAYCLASS9_0_CTOR_OFFSET))(this);

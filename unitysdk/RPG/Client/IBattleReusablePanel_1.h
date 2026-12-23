@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IBattleReusablePanel_1_TypeDefinitionIndex = 74377;
+	inline static constexpr unsigned int IBattleReusablePanel_1_TypeDefinitionIndex = 75587;
 
 	template <typename T>
 	class IBattleReusablePanel_1

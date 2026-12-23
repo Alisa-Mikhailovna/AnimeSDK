@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChronicleMiddleMissionPackConfig; }
 namespace RPG::GameCore { class MiddleMissionPackConfig; }
 
-#define RPG_GAMECORE_CHRONICLEMIDDLEMISSIONPACKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C2850)
-#define RPG_GAMECORE_CHRONICLEMIDDLEMISSIONPACKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7C2790)
+#define RPG_GAMECORE_CHRONICLEMIDDLEMISSIONPACKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F671230)
+#define RPG_GAMECORE_CHRONICLEMIDDLEMISSIONPACKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F671170)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChronicleMiddleMissionPackConfig_TypeDefinitionIndex = 19169;
+	inline static constexpr unsigned int ChronicleMiddleMissionPackConfig_TypeDefinitionIndex = 19790;
 
 	class ChronicleMiddleMissionPackConfig : public ::RPG::GameCore::JsonConfig
 	{

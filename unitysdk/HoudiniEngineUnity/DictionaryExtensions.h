@@ -4,7 +4,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int DictionaryExtensions_TypeDefinitionIndex = 41600;
+	inline static constexpr unsigned int DictionaryExtensions_TypeDefinitionIndex = 42258;
 
 	class DictionaryExtensions : public ::System::Object
 	{

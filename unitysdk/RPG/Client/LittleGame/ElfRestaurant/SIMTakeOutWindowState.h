@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ElfRestaurant
 {
-	inline static constexpr unsigned int SIMTakeOutWindowState_TypeDefinitionIndex = 44626;
+	inline static constexpr unsigned int SIMTakeOutWindowState_TypeDefinitionIndex = 45284;
 
 	enum class SIMTakeOutWindowState : ::System::Int32
 	{

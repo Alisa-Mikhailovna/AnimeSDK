@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PamMoodType_TypeDefinitionIndex = 14458;
+	inline static constexpr unsigned int PamMoodType_TypeDefinitionIndex = 14824;
 
 	enum class PamMoodType : ::System::Int32
 	{

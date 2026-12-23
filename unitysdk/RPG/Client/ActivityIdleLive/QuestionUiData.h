@@ -7,30 +7,30 @@ namespace RPG::Client::ActivityIdleLive { class QuestionUiData; }
 namespace RPG::GameCore { class IdleLiveQuestionRow; }
 namespace System { class String; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xCE501A0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE50260)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_GET_ID_OFFSET UNITYSDK_OFFSET(0xCE50190)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_GET_UID_OFFSET UNITYSDK_OFFSET(0xCE50180)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xD6EA340)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD6EA400)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_GET_ID_OFFSET UNITYSDK_OFFSET(0xD6EA330)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_GET_UID_OFFSET UNITYSDK_OFFSET(0xD6EA320)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int QuestionUiData_TypeDefinitionIndex = 77759;
+	inline static constexpr unsigned int QuestionUiData_TypeDefinitionIndex = 79003;
 
 	class QuestionUiData : public ::System::Object
 	{
 	public:
-		::RPG::Client::ActivityIdleLive::GiftSenderUiData* SenderUiData; // 0x10
+		::System::String* Option1Icon; // 0x10
 		::System::String* SenderIcon; // 0x18
-		::System::String* Option1Icon; // 0x20
-		::System::String* Option2Icon; // 0x28
-		::System::UInt32 _Uid_k__BackingField; // 0x30
-		::System::Single Duration; // 0x34
-		::RPG::Client::TextID Content; // 0x38
+		::System::String* Option2Icon; // 0x20
+		::RPG::Client::ActivityIdleLive::GiftSenderUiData* SenderUiData; // 0x28
+		::RPG::Client::TextID Content; // 0x30
+		::System::UInt32 Option1Id; // 0x40
+		::System::UInt32 _Id_k__BackingField; // 0x44
 		::System::Boolean IsShow; // 0x48
 		::System::Byte _padding0[0x3];
-		::System::UInt32 _Id_k__BackingField; // 0x4C
-		::System::UInt32 Option1Id; // 0x50
-		::System::UInt32 Option2Id; // 0x54
+		::System::UInt32 Option2Id; // 0x4C
+		::System::UInt32 _Uid_k__BackingField; // 0x50
+		::System::Single Duration; // 0x54
 		::System::Void _ctor(::RPG::GameCore::IdleLiveQuestionRow* a1, ::System::UInt32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::IdleLiveQuestionRow*, ::System::UInt32))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONUIDATA_CTOR_OFFSET))(this, a1, a2);

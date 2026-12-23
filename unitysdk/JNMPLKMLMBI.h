@@ -4,18 +4,18 @@
 class LBJLBMOOJGM;
 namespace System { template <typename T> class Action_1; }
 
-#define JNMPLKMLMBI_CCTOR_OFFSET UNITYSDK_OFFSET(0xBAB9460)
-#define JNMPLKMLMBI_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB9540)
-#define JNMPLKMLMBI_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xBAB93C0)
+#define JNMPLKMLMBI_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1AA290)
+#define JNMPLKMLMBI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1AA370)
+#define JNMPLKMLMBI_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xC1AA1F0)
 
-inline static constexpr unsigned int JNMPLKMLMBI_TypeDefinitionIndex = 50818;
+inline static constexpr unsigned int JNMPLKMLMBI_TypeDefinitionIndex = 51736;
 
 	class JNMPLKMLMBI : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::LBJLBMOOJGM*>** StaticGet_BEJJCPGEMIG()
 		{
-			return (::System::Action_1<::LBJLBMOOJGM*>**)UnitySDK::FromName("", "JNMPLKMLMBI")->GetStaticField(0x1A1E0);
+			return (::System::Action_1<::LBJLBMOOJGM*>**)UnitySDK::FromName("", "JNMPLKMLMBI")->GetStaticField(0x117A0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 class CAHCLMHKGKG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MBEHOKIMGPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC0BE820)
-#define MBEHOKIMGPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0BE850)
+#define MBEHOKIMGPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC881540)
+#define MBEHOKIMGPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC881570)
 
-inline static constexpr unsigned int MBEHOKIMGPD_TypeDefinitionIndex = 54015;
+inline static constexpr unsigned int MBEHOKIMGPD_TypeDefinitionIndex = 55144;
 
 	class MBEHOKIMGPD
 	{

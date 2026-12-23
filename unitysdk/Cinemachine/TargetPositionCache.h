@@ -9,67 +9,67 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Transform; }
 
-#define CINEMACHINE_TARGETPOSITIONCACHE_CLEARCACHE_OFFSET UNITYSDK_OFFSET(0x174F1AD0)
-#define CINEMACHINE_TARGETPOSITIONCACHE_CREATEPLAYBACKCURVES_OFFSET UNITYSDK_OFFSET(0x174F1BA0)
-#define CINEMACHINE_TARGETPOSITIONCACHE_CTOR_OFFSET UNITYSDK_OFFSET(0x174F2830)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GETTARGETPOSITION_OFFSET UNITYSDK_OFFSET(0x174EF870)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GETTARGETROTATION_OFFSET UNITYSDK_OFFSET(0x174EFCA0)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CACHEMODE_OFFSET UNITYSDK_OFFSET(0x174F1990)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CACHETIMERANGE_OFFSET UNITYSDK_OFFSET(0x174F1E40)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CURRENTFRAME_OFFSET UNITYSDK_OFFSET(0x174F1E00)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CURRENTPLAYBACKTIMEVALID_OFFSET UNITYSDK_OFFSET(0x174F1D40)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CURRENTTIME_OFFSET UNITYSDK_OFFSET(0x174F1DE0)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_HASHURRENTTIME_OFFSET UNITYSDK_OFFSET(0x174F1D80)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_ISCAMERACUT_OFFSET UNITYSDK_OFFSET(0x174F1E20)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_ISEMPTY_OFFSET UNITYSDK_OFFSET(0x174F1DB0)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_ISRECORDING_OFFSET UNITYSDK_OFFSET(0x174F1D20)
-#define CINEMACHINE_TARGETPOSITIONCACHE_GET_USECACHE_OFFSET UNITYSDK_OFFSET(0x174F1970)
-#define CINEMACHINE_TARGETPOSITIONCACHE_SET_CACHEMODE_OFFSET UNITYSDK_OFFSET(0x174F19A0)
-#define CINEMACHINE_TARGETPOSITIONCACHE_SET_CURRENTFRAME_OFFSET UNITYSDK_OFFSET(0x174F1E10)
-#define CINEMACHINE_TARGETPOSITIONCACHE_SET_CURRENTTIME_OFFSET UNITYSDK_OFFSET(0x174F1DF0)
-#define CINEMACHINE_TARGETPOSITIONCACHE_SET_ISCAMERACUT_OFFSET UNITYSDK_OFFSET(0x174F1E30)
-#define CINEMACHINE_TARGETPOSITIONCACHE_SET_USECACHE_OFFSET UNITYSDK_OFFSET(0x174F1980)
+#define CINEMACHINE_TARGETPOSITIONCACHE_CLEARCACHE_OFFSET UNITYSDK_OFFSET(0x17DEBAE0)
+#define CINEMACHINE_TARGETPOSITIONCACHE_CREATEPLAYBACKCURVES_OFFSET UNITYSDK_OFFSET(0x17DEBBC0)
+#define CINEMACHINE_TARGETPOSITIONCACHE_CTOR_OFFSET UNITYSDK_OFFSET(0x17DEC850)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GETTARGETPOSITION_OFFSET UNITYSDK_OFFSET(0x17DE9860)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GETTARGETROTATION_OFFSET UNITYSDK_OFFSET(0x17DE9CA0)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CACHEMODE_OFFSET UNITYSDK_OFFSET(0x17DEB9A0)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CACHETIMERANGE_OFFSET UNITYSDK_OFFSET(0x17DEBE60)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CURRENTFRAME_OFFSET UNITYSDK_OFFSET(0x17DEBE20)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CURRENTPLAYBACKTIMEVALID_OFFSET UNITYSDK_OFFSET(0x17DEBD60)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_CURRENTTIME_OFFSET UNITYSDK_OFFSET(0x17DEBE00)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_HASHURRENTTIME_OFFSET UNITYSDK_OFFSET(0x17DEBDA0)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_ISCAMERACUT_OFFSET UNITYSDK_OFFSET(0x17DEBE40)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_ISEMPTY_OFFSET UNITYSDK_OFFSET(0x17DEBDD0)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_ISRECORDING_OFFSET UNITYSDK_OFFSET(0x17DEBD40)
+#define CINEMACHINE_TARGETPOSITIONCACHE_GET_USECACHE_OFFSET UNITYSDK_OFFSET(0x17DEB980)
+#define CINEMACHINE_TARGETPOSITIONCACHE_SET_CACHEMODE_OFFSET UNITYSDK_OFFSET(0x17DEB9B0)
+#define CINEMACHINE_TARGETPOSITIONCACHE_SET_CURRENTFRAME_OFFSET UNITYSDK_OFFSET(0x17DEBE30)
+#define CINEMACHINE_TARGETPOSITIONCACHE_SET_CURRENTTIME_OFFSET UNITYSDK_OFFSET(0x17DEBE10)
+#define CINEMACHINE_TARGETPOSITIONCACHE_SET_ISCAMERACUT_OFFSET UNITYSDK_OFFSET(0x17DEBE50)
+#define CINEMACHINE_TARGETPOSITIONCACHE_SET_USECACHE_OFFSET UNITYSDK_OFFSET(0x17DEB990)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int TargetPositionCache_TypeDefinitionIndex = 40775;
+	inline static constexpr unsigned int TargetPositionCache_TypeDefinitionIndex = 41434;
 
 	class TargetPositionCache : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Object*>** StaticGet_m_Cache()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Object*>**)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0xAD0);
-		}
-
-		static ::System::Single* StaticGet__CurrentTime_k__BackingField()
-		{
-			return (::System::Single*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x5E0);
-		}
-
-		static ::System::Int32* StaticGet__CurrentFrame_k__BackingField()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x5E4);
-		}
-
-		static ::System::Boolean* StaticGet__IsCameraCut_k__BackingField()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x5E8);
-		}
-
-		static ::System::Boolean* StaticGet__UseCache_k__BackingField()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x5E9);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Transform*, ::System::Object*>**)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0xB50);
 		}
 
 		static ::Cinemachine::TargetPositionCache_Mode* StaticGet_m_CacheMode()
 		{
-			return (::Cinemachine::TargetPositionCache_Mode*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x5EC);
+			return (::Cinemachine::TargetPositionCache_Mode*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x610);
+		}
+
+		static ::System::Int32* StaticGet__CurrentFrame_k__BackingField()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x614);
+		}
+
+		static ::System::Boolean* StaticGet__UseCache_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x618);
+		}
+
+		static ::System::Boolean* StaticGet__IsCameraCut_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x619);
+		}
+
+		static ::System::Single* StaticGet__CurrentTime_k__BackingField()
+		{
+			return (::System::Single*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x61C);
 		}
 
 		static ::Cinemachine::TargetPositionCache_TimeRange* StaticGet_m_CacheTimeRange()
 		{
-			return (::Cinemachine::TargetPositionCache_TimeRange*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x5F0);
+			return (::Cinemachine::TargetPositionCache_TimeRange*)UnitySDK::FromName("Cinemachine", "TargetPositionCache")->GetStaticField(0x620);
 		}
 
 		// static const ::System::Object CacheStepSize; // 0x0

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetBattleTargetMultiTargetSwitch; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDCKPCPPCKO_CTOR_OFFSET UNITYSDK_OFFSET(0x140CC6A0)
-#define EDCKPCPPCKO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140CC6D0)
+#define EDCKPCPPCKO_CTOR_OFFSET UNITYSDK_OFFSET(0x152433E0)
+#define EDCKPCPPCKO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15243410)
 
-inline static constexpr unsigned int EDCKPCPPCKO_TypeDefinitionIndex = 59790;
+inline static constexpr unsigned int EDCKPCPPCKO_TypeDefinitionIndex = 60924;
 
 	class EDCKPCPPCKO
 	{

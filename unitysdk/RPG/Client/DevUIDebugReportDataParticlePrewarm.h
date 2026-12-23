@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_DEVUIDEBUGREPORTDATAPARTICLEPREWARM_CTOR_OFFSET UNITYSDK_OFFSET(0xD56A400)
+#define RPG_CLIENT_DEVUIDEBUGREPORTDATAPARTICLEPREWARM_CTOR_OFFSET UNITYSDK_OFFSET(0xDEABC60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DevUIDebugReportDataParticlePrewarm_TypeDefinitionIndex = 70293;
+	inline static constexpr unsigned int DevUIDebugReportDataParticlePrewarm_TypeDefinitionIndex = 71495;
 
 	class DevUIDebugReportDataParticlePrewarm : public ::System::Object
 	{

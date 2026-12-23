@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeFloorUnlockRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAZEFLOORUNLOCKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA81FC0)
-#define RPG_GAMECORE_MAZEFLOORUNLOCKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA81E90)
+#define RPG_GAMECORE_MAZEFLOORUNLOCKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F92C5B0)
+#define RPG_GAMECORE_MAZEFLOORUNLOCKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F92C480)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeFloorUnlockRow_TypeDefinitionIndex = 14221;
+	inline static constexpr unsigned int MazeFloorUnlockRow_TypeDefinitionIndex = 14587;
 
 	class MazeFloorUnlockRow : public ::System::Object
 	{

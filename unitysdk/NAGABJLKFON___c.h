@@ -4,18 +4,18 @@
 class NAGABJLKFON;
 namespace System { class Object; }
 
-#define NAGABJLKFON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDFC680)
-#define NAGABJLKFON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDFC6C0)
-#define NAGABJLKFON___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FDFC6D0)
+#define NAGABJLKFON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CE3330)
+#define NAGABJLKFON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CE3370)
+#define NAGABJLKFON___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20CE3380)
 
-inline static constexpr unsigned int NAGABJLKFON___c_TypeDefinitionIndex = 34594;
+inline static constexpr unsigned int NAGABJLKFON___c_TypeDefinitionIndex = 35352;
 
 	class NAGABJLKFON___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66BE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43E10);
 		}
 
 		static ::System::Void _cctor()

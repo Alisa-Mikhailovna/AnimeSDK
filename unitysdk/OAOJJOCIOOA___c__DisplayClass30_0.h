@@ -5,10 +5,10 @@
 #include "unitysdk/System/Nullable_1.h"
 class OAOJJOCIOOA;
 
-#define OAOJJOCIOOA___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC62E9D0)
-#define OAOJJOCIOOA___C__DISPLAYCLASS30_0__ACQUIRETEMPORARYSUBSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0xC632100)
+#define OAOJJOCIOOA___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCDF5220)
+#define OAOJJOCIOOA___C__DISPLAYCLASS30_0__ACQUIRETEMPORARYSUBSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0xCDF8120)
 
-inline static constexpr unsigned int OAOJJOCIOOA___c__DisplayClass30_0_TypeDefinitionIndex = 61937;
+inline static constexpr unsigned int OAOJJOCIOOA___c__DisplayClass30_0_TypeDefinitionIndex = 63098;
 
 	class OAOJJOCIOOA___c__DisplayClass30_0 : public ::System::Object
 	{

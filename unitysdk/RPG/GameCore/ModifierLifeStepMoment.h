@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierLifeStepMoment_TypeDefinitionIndex = 18387;
+	inline static constexpr unsigned int ModifierLifeStepMoment_TypeDefinitionIndex = 19007;
 
 	enum class ModifierLifeStepMoment : ::System::Int32
 	{

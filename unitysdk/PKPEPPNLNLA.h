@@ -3,10 +3,10 @@
 class AEBBINNDPFD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKPEPPNLNLA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1AEF0)
-#define PKPEPPNLNLA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC1AF20)
+#define PKPEPPNLNLA_CTOR_OFFSET UNITYSDK_OFFSET(0xD440980)
+#define PKPEPPNLNLA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4409B0)
 
-inline static constexpr unsigned int PKPEPPNLNLA_TypeDefinitionIndex = 54044;
+inline static constexpr unsigned int PKPEPPNLNLA_TypeDefinitionIndex = 55173;
 
 	class PKPEPPNLNLA
 	{

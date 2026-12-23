@@ -4,10 +4,10 @@
 class GHHJNCOAIJF;
 namespace System { class String; }
 
-#define DJLMCLHGBFL_CTOR_OFFSET UNITYSDK_OFFSET(0xFFBE200)
-#define DJLMCLHGBFL_GET_STATUSCODE_OFFSET UNITYSDK_OFFSET(0xFFBE340)
+#define DJLMCLHGBFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1102C910)
+#define DJLMCLHGBFL_GET_STATUSCODE_OFFSET UNITYSDK_OFFSET(0x1102CA50)
 
-inline static constexpr unsigned int DJLMCLHGBFL_TypeDefinitionIndex = 71302;
+inline static constexpr unsigned int DJLMCLHGBFL_TypeDefinitionIndex = 72508;
 
 	class DJLMCLHGBFL : public ::FPNCAGDDHPO
 	{

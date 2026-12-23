@@ -9,12 +9,12 @@ namespace RPG::GameCore { class LevelGroupMissionConditionSet; }
 namespace RPG::GameCore { class LevelGroupSystemUnlockConditionSet; }
 namespace RPG::GameCore { class RtLevelGroupInstanceCommonInfo; }
 
-#define RPG_GAMECORE_RTLEVELGROUPINSTANCECOMMONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC73620)
-#define RPG_GAMECORE_RTLEVELGROUPINSTANCECOMMONINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC732E0)
+#define RPG_GAMECORE_RTLEVELGROUPINSTANCECOMMONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1AB90)
+#define RPG_GAMECORE_RTLEVELGROUPINSTANCECOMMONINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1A850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtLevelGroupInstanceCommonInfo_TypeDefinitionIndex = 17514;
+	inline static constexpr unsigned int RtLevelGroupInstanceCommonInfo_TypeDefinitionIndex = 18133;
 
 	class RtLevelGroupInstanceCommonInfo : public ::RPG::GameCore::JsonConfig
 	{

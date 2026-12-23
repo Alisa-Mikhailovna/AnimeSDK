@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerCustomPhotoGraphCondition; }
 
-#define CGIFOBJCACM_CTOR_OFFSET UNITYSDK_OFFSET(0xD637810)
-#define CGIFOBJCACM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD637840)
+#define CGIFOBJCACM_CTOR_OFFSET UNITYSDK_OFFSET(0xE02A4F0)
+#define CGIFOBJCACM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE02A520)
 
-inline static constexpr unsigned int CGIFOBJCACM_TypeDefinitionIndex = 54607;
+inline static constexpr unsigned int CGIFOBJCACM_TypeDefinitionIndex = 55736;
 
 	class CGIFOBJCACM
 	{

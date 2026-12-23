@@ -5,16 +5,16 @@ class OJACCBLPEPG;
 namespace RPG::Client { class IAssetOperation; }
 namespace System { class String; }
 
-#define OJACCBLPEPG___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC79F990)
-#define OJACCBLPEPG___C__DISPLAYCLASS40_0__ASYNCLOADASSET_B__0_OFFSET UNITYSDK_OFFSET(0xC79FBF0)
+#define OJACCBLPEPG___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCF950E0)
+#define OJACCBLPEPG___C__DISPLAYCLASS40_0__ASYNCLOADASSET_B__0_OFFSET UNITYSDK_OFFSET(0xCF95390)
 
-inline static constexpr unsigned int OJACCBLPEPG___c__DisplayClass40_0_TypeDefinitionIndex = 61105;
+inline static constexpr unsigned int OJACCBLPEPG___c__DisplayClass40_0_TypeDefinitionIndex = 62242;
 
 	class OJACCBLPEPG___c__DisplayClass40_0 : public ::System::Object
 	{
 	public:
-		::System::String* path; // 0x10
-		::OJACCBLPEPG* __4__this; // 0x18
+		::OJACCBLPEPG* __4__this; // 0x10
+		::System::String* path; // 0x18
 		::System::UInt32 groupID; // 0x20
 		::System::Void _ctor()
 		{

@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirEnemyDisplayConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PIXAIRENEMYDISPLAYCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB330F0)
-#define RPG_GAMECORE_PIXAIRENEMYDISPLAYCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB32CA0)
+#define RPG_GAMECORE_PIXAIRENEMYDISPLAYCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DD6D0)
+#define RPG_GAMECORE_PIXAIRENEMYDISPLAYCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9DD280)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirEnemyDisplayConfigRow_TypeDefinitionIndex = 12204;
+	inline static constexpr unsigned int PixAirEnemyDisplayConfigRow_TypeDefinitionIndex = 12567;
 
 	class PixAirEnemyDisplayConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* PrefabPath; // 0x10
 		::System::String* EnemyIcon; // 0x18
-		::System::UInt32 EnemyDisplayID; // 0x20
+		::RPG::Client::TextID PlayerTrashTalk; // 0x20
+		::System::UInt32 EnemyDisplayID; // 0x30
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID EnemyDeadTalk; // 0x28
-		::RPG::Client::TextID EnemyDesc; // 0x38
-		::RPG::Client::TextID EnemyName; // 0x48
-		::RPG::Client::TextID PlayerTrashTalk; // 0x58
-		::RPG::Client::TextID EnemyTrashTalk; // 0x68
+		::RPG::Client::TextID EnemyTrashTalk; // 0x38
+		::RPG::Client::TextID EnemyDeadTalk; // 0x48
+		::RPG::Client::TextID EnemyName; // 0x58
+		::RPG::Client::TextID EnemyDesc; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PIXAIRENEMYDISPLAYCONFIGROW_CTOR_OFFSET))(this);

@@ -4,18 +4,18 @@
 class IGGFCPNDMPN;
 namespace System { class Object; }
 
-#define IGGFCPNDMPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F96CE20)
-#define IGGFCPNDMPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F96CE60)
-#define IGGFCPNDMPN___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x1F96CE70)
+#define IGGFCPNDMPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20842890)
+#define IGGFCPNDMPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208428D0)
+#define IGGFCPNDMPN___C___CCTOR_B__32_0_OFFSET UNITYSDK_OFFSET(0x208428E0)
 
-inline static constexpr unsigned int IGGFCPNDMPN___c_TypeDefinitionIndex = 30967;
+inline static constexpr unsigned int IGGFCPNDMPN___c_TypeDefinitionIndex = 31725;
 
 	class IGGFCPNDMPN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x494F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31570);
 		}
 
 		static ::System::Void _cctor()

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DFFJLIFMENE_CTOR_OFFSET UNITYSDK_OFFSET(0xF1878C0)
+#define DFFJLIFMENE_CTOR_OFFSET UNITYSDK_OFFSET(0xFE13210)
 
-inline static constexpr unsigned int DFFJLIFMENE_TypeDefinitionIndex = 66338;
+inline static constexpr unsigned int DFFJLIFMENE_TypeDefinitionIndex = 67526;
 
 	class DFFJLIFMENE : public ::System::Object
 	{

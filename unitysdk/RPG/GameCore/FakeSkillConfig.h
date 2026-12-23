@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FakeSkillConfig; }
 
-#define RPG_GAMECORE_FAKESKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A24E0)
-#define RPG_GAMECORE_FAKESKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8A2380)
+#define RPG_GAMECORE_FAKESKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7372E0)
+#define RPG_GAMECORE_FAKESKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F737180)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FakeSkillConfig_TypeDefinitionIndex = 18353;
+	inline static constexpr unsigned int FakeSkillConfig_TypeDefinitionIndex = 18973;
 
 	class FakeSkillConfig : public ::RPG::GameCore::JsonConfig
 	{

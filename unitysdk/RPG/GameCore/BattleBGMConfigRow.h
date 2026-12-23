@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleBGMConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEBGMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E662740)
-#define RPG_GAMECORE_BATTLEBGMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E6625F0)
+#define RPG_GAMECORE_BATTLEBGMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F510C10)
+#define RPG_GAMECORE_BATTLEBGMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F510AC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleBGMConfigRow_TypeDefinitionIndex = 12896;
+	inline static constexpr unsigned int BattleBGMConfigRow_TypeDefinitionIndex = 13262;
 
 	class BattleBGMConfigRow : public ::System::Object
 	{

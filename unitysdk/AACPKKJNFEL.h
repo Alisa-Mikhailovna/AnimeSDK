@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ONEGHOPELAC.h"
 
-#define AACPKKJNFEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB722860)
+#define AACPKKJNFEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBA6B890)
 
-inline static constexpr unsigned int AACPKKJNFEL_TypeDefinitionIndex = 48985;
+inline static constexpr unsigned int AACPKKJNFEL_TypeDefinitionIndex = 49834;
 
 	class AACPKKJNFEL : public ::ONEGHOPELAC
 	{

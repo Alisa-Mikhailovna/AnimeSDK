@@ -11,47 +11,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LMMPNANCNLN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E315930)
-#define LMMPNANCNLN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E315F30)
-#define LMMPNANCNLN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E315AA0)
-#define LMMPNANCNLN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E315350)
-#define LMMPNANCNLN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E3155E0)
-#define LMMPNANCNLN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E315B40)
-#define LMMPNANCNLN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E315B90)
-#define LMMPNANCNLN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E315970)
-#define LMMPNANCNLN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E315580)
-#define LMMPNANCNLN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E315750)
-#define LMMPNANCNLN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E315A00)
-#define LMMPNANCNLN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E3152D0)
+#define LMMPNANCNLN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1A6EE0)
+#define LMMPNANCNLN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1A74E0)
+#define LMMPNANCNLN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1A7050)
+#define LMMPNANCNLN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1A6900)
+#define LMMPNANCNLN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1A6B90)
+#define LMMPNANCNLN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1A70F0)
+#define LMMPNANCNLN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1A7140)
+#define LMMPNANCNLN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1A6F20)
+#define LMMPNANCNLN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1A6B30)
+#define LMMPNANCNLN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1A6D00)
+#define LMMPNANCNLN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1A6FB0)
+#define LMMPNANCNLN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1A6880)
 
-inline static constexpr unsigned int LMMPNANCNLN_TypeDefinitionIndex = 13722;
+inline static constexpr unsigned int LMMPNANCNLN_TypeDefinitionIndex = 14088;
 
 	class LMMPNANCNLN : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightRoleRecomSpotLightConfigRow*>** StaticGet_EHNHPCGDOIO()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightRoleRecomSpotLightConfigRow*>**)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0x36430);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0x406E0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0x36438);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0x406E8);
 		}
 
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightRoleRecomSpotLightConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0x36440);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0xB960);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightRoleRecomSpotLightConfigRow*>**)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0x406F0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0xB961);
+			return (::System::Boolean*)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0xEED0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "LMMPNANCNLN")->GetStaticField(0xEED1);
 		}
 
 		static ::System::Void _cctor()

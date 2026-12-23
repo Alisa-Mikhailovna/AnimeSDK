@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int StripTarget_TypeDefinitionIndex = 36534;
+	inline static constexpr unsigned int StripTarget_TypeDefinitionIndex = 37292;
 
 	enum class StripTarget : ::System::Int32
 	{

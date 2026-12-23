@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchCurrentInsertTurnSource; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LCDGKKMFJOE_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA5BF0)
-#define LCDGKKMFJOE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEA5C40)
+#define LCDGKKMFJOE_CTOR_OFFSET UNITYSDK_OFFSET(0xC5EB610)
+#define LCDGKKMFJOE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5EB660)
 
-inline static constexpr unsigned int LCDGKKMFJOE_TypeDefinitionIndex = 60436;
+inline static constexpr unsigned int LCDGKKMFJOE_TypeDefinitionIndex = 61572;
 
 	class LCDGKKMFJOE
 	{

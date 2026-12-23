@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByGridFightProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PDCMIKOKGHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC913C50)
-#define PDCMIKOKGHJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC913D30)
+#define PDCMIKOKGHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD124900)
+#define PDCMIKOKGHJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD1249E0)
 
-inline static constexpr unsigned int PDCMIKOKGHJ_TypeDefinitionIndex = 56626;
+inline static constexpr unsigned int PDCMIKOKGHJ_TypeDefinitionIndex = 57755;
 
 	class PDCMIKOKGHJ
 	{

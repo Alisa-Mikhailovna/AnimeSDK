@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/BFOGLEGJOLK.h"
-#include "unitysdk/CBAELIMAJOI_ODNIALEFCAE.h"
+#include "unitysdk/CBAELIMAJOI_FJDIGGPJPML.h"
 #include "unitysdk/RPG/GameCore/AdapterEnumerator_2.h"
 #include "unitysdk/System/ValueTuple_3.h"
 class FCOEMCEDLNL;
@@ -15,71 +15,71 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CBAELIMAJOI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EBCBC80)
-#define CBAELIMAJOI_BHDOMIGFBCJ_OFFSET UNITYSDK_OFFSET(0x1EBCC9C0)
-#define CBAELIMAJOI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBCCE00)
-#define CBAELIMAJOI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EBCC3E0)
-#define CBAELIMAJOI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EBCBCC0)
-#define CBAELIMAJOI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EBCCB20)
-#define CBAELIMAJOI_HLPLHCPAKNF_OFFSET UNITYSDK_OFFSET(0x1EBCC910)
-#define CBAELIMAJOI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EBCC440)
-#define CBAELIMAJOI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EBCC490)
-#define CBAELIMAJOI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EBCBE70)
-#define CBAELIMAJOI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EBCCAB0)
-#define CBAELIMAJOI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EBCCD70)
-#define CBAELIMAJOI_MDDEBCEINEJ_OFFSET UNITYSDK_OFFSET(0x1EBCC060)
-#define CBAELIMAJOI_OKONOOJEJMJ_OFFSET UNITYSDK_OFFSET(0x1EBCC160)
-#define CBAELIMAJOI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EBCC000)
-#define CBAELIMAJOI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EBCCA30)
+#define CBAELIMAJOI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1FA2C140)
+#define CBAELIMAJOI_BHDOMIGFBCJ_OFFSET UNITYSDK_OFFSET(0x1FA2CE40)
+#define CBAELIMAJOI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA2D280)
+#define CBAELIMAJOI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1FA2C870)
+#define CBAELIMAJOI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1FA2C180)
+#define CBAELIMAJOI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1FA2CFA0)
+#define CBAELIMAJOI_HLPLHCPAKNF_OFFSET UNITYSDK_OFFSET(0x1FA2CD90)
+#define CBAELIMAJOI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1FA2C8D0)
+#define CBAELIMAJOI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1FA2C920)
+#define CBAELIMAJOI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1FA2C330)
+#define CBAELIMAJOI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1FA2CF30)
+#define CBAELIMAJOI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1FA2D1F0)
+#define CBAELIMAJOI_MDDEBCEINEJ_OFFSET UNITYSDK_OFFSET(0x1FA2C520)
+#define CBAELIMAJOI_OKONOOJEJMJ_OFFSET UNITYSDK_OFFSET(0x1FA2C610)
+#define CBAELIMAJOI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1FA2C4C0)
+#define CBAELIMAJOI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1FA2CEB0)
 
-inline static constexpr unsigned int CBAELIMAJOI_TypeDefinitionIndex = 15282;
+inline static constexpr unsigned int CBAELIMAJOI_TypeDefinitionIndex = 15652;
 
 	class CBAELIMAJOI : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x4C440);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x4C448);
-		}
-
 		static ::System::String** StaticGet_PCJBKGCDGPO()
 		{
-			return (::System::String**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x4C450);
-		}
-
-		static ::OFLIAAOJPJC** StaticGet_MLGLBKACPBD()
-		{
-			return (::OFLIAAOJPJC**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x4C458);
-		}
-
-		static ::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*>** StaticGet_LMHLKOHMNAL()
-		{
-			return (::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x4C460);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x4C468);
+			return (::System::String**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x44A40);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_KGADENKPMFA()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x4C470);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x44A48);
 		}
 
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		static ::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*>** StaticGet_LMHLKOHMNAL()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0xF750);
+			return (::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x44A50);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x44A58);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x44A60);
+		}
+
+		static ::OFLIAAOJPJC** StaticGet_MLGLBKACPBD()
+		{
+			return (::OFLIAAOJPJC**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x44A68);
+		}
+
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0x44A70);
 		}
 
 		static ::System::Boolean* StaticGet_GDOFOFOCOLC()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0xF751);
+			return (::System::Boolean*)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0xFDA0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "CBAELIMAJOI")->GetStaticField(0xFDA1);
 		}
 
 		static ::System::Void _cctor()
@@ -107,9 +107,9 @@ inline static constexpr unsigned int CBAELIMAJOI_TypeDefinitionIndex = 15282;
 			return ((::System::Void(*)(::System::ValueTuple_3<::System::Int32, ::System::Int32, ::System::Byte>, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*))((::PBYTE)hIl2Cpp + CBAELIMAJOI_MDDEBCEINEJ_OFFSET))(a1, a2);
 		}
 
-		static ::System::Boolean OKONOOJEJMJ(::CBAELIMAJOI_ODNIALEFCAE a1, ::RPG::GameCore::SpecialAvatarRelicSubValueRow* a2)
+		static ::System::Boolean OKONOOJEJMJ(::CBAELIMAJOI_FJDIGGPJPML a1, ::RPG::GameCore::SpecialAvatarRelicSubValueRow* a2)
 		{
-			return ((::System::Boolean(*)(::CBAELIMAJOI_ODNIALEFCAE, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*))((::PBYTE)hIl2Cpp + CBAELIMAJOI_OKONOOJEJMJ_OFFSET))(a1, a2);
+			return ((::System::Boolean(*)(::CBAELIMAJOI_FJDIGGPJPML, ::RPG::GameCore::SpecialAvatarRelicSubValueRow*))((::PBYTE)hIl2Cpp + CBAELIMAJOI_OKONOOJEJMJ_OFFSET))(a1, a2);
 		}
 
 		static ::System::Void PKPJFCDOFML(::System::String* a1)

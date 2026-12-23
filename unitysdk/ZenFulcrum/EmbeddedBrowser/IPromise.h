@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int IPromise_TypeDefinitionIndex = 40469;
+	inline static constexpr unsigned int IPromise_TypeDefinitionIndex = 41128;
 
 	class IPromise
 	{

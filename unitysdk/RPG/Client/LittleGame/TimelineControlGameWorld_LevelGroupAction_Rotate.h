@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/LittleGame/ETimelineControlGameLevelRotation.h"
 #include "unitysdk/RPG/Client/LittleGame/TimelineControlGameWorld_LevelGroupAction.h"
 
-#define RPG_CLIENT_LITTLEGAME_TIMELINECONTROLGAMEWORLD_LEVELGROUPACTION_ROTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCF90)
+#define RPG_CLIENT_LITTLEGAME_TIMELINECONTROLGAMEWORLD_LEVELGROUPACTION_ROTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA27510)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TimelineControlGameWorld_LevelGroupAction_Rotate_TypeDefinitionIndex = 43498;
+	inline static constexpr unsigned int TimelineControlGameWorld_LevelGroupAction_Rotate_TypeDefinitionIndex = 44146;
 
 	class TimelineControlGameWorld_LevelGroupAction_Rotate : public ::RPG::Client::LittleGame::TimelineControlGameWorld_LevelGroupAction
 	{

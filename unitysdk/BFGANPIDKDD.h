@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BFGANPIDKDD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E9ADD30)
-#define BFGANPIDKDD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9AE300)
-#define BFGANPIDKDD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E9ADEA0)
-#define BFGANPIDKDD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E9AD7A0)
-#define BFGANPIDKDD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E9ADA30)
-#define BFGANPIDKDD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E9ADF40)
-#define BFGANPIDKDD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E9ADF90)
-#define BFGANPIDKDD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E9ADD70)
-#define BFGANPIDKDD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E9AD9D0)
-#define BFGANPIDKDD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E9ADBA0)
-#define BFGANPIDKDD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E9ADE00)
-#define BFGANPIDKDD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E9AD720)
+#define BFGANPIDKDD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F8050F0)
+#define BFGANPIDKDD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8056C0)
+#define BFGANPIDKDD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F805260)
+#define BFGANPIDKDD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F804B60)
+#define BFGANPIDKDD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F804DF0)
+#define BFGANPIDKDD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F805300)
+#define BFGANPIDKDD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F805350)
+#define BFGANPIDKDD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F805130)
+#define BFGANPIDKDD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F804D90)
+#define BFGANPIDKDD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F804F60)
+#define BFGANPIDKDD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F8051C0)
+#define BFGANPIDKDD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F804AE0)
 
-inline static constexpr unsigned int BFGANPIDKDD_TypeDefinitionIndex = 13442;
+inline static constexpr unsigned int BFGANPIDKDD_TypeDefinitionIndex = 13808;
 
 	class BFGANPIDKDD : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0x43C50);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GrowthTargetTimeLimitTopRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GrowthTargetTimeLimitTopRow*>**)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0x43C58);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GrowthTargetTimeLimitTopRow*>**)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0x40F20);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0x40F28);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0x43C60);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0xE520);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0x40F30);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0xE521);
+			return (::System::Boolean*)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0xF090);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "BFGANPIDKDD")->GetStaticField(0xF091);
 		}
 
 		static ::System::Void _cctor()

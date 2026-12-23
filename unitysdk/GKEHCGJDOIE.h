@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GKEHCGJDOIE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC73EC0)
+#define GKEHCGJDOIE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE4E40)
 
-inline static constexpr unsigned int GKEHCGJDOIE_TypeDefinitionIndex = 42902;
+inline static constexpr unsigned int GKEHCGJDOIE_TypeDefinitionIndex = 43548;
 
 	class GKEHCGJDOIE : public ::System::Object
 	{

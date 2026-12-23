@@ -5,9 +5,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/PressBehaviour.h"
 #include "unitysdk/System/Object.h"
 
-#define LLJHLKDOMNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABCB50)
+#define LLJHLKDOMNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90CD80)
 
-inline static constexpr unsigned int LLJHLKDOMNB_TypeDefinitionIndex = 44698;
+inline static constexpr unsigned int LLJHLKDOMNB_TypeDefinitionIndex = 45395;
 
 	class LLJHLKDOMNB : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TextOutline_Mode_TypeDefinitionIndex = 74765;
+	inline static constexpr unsigned int TextOutline_Mode_TypeDefinitionIndex = 75985;
 
 	enum class TextOutline_Mode : ::System::Int32
 	{

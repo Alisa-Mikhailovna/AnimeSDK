@@ -4,7 +4,7 @@
 namespace System { class MonoListItem; }
 namespace System { class Object; }
 
-#define SYSTEM_MONOLISTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D406960)
+#define SYSTEM_MONOLISTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E245FD0)
 
 namespace System
 {
@@ -13,8 +13,8 @@ namespace System
 	class MonoListItem : public ::System::Object
 	{
 	public:
-		::System::Object* data; // 0x10
-		::System::MonoListItem* next; // 0x18
+		::System::MonoListItem* next; // 0x10
+		::System::Object* data; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_MONOLISTITEM_CTOR_OFFSET))(this);

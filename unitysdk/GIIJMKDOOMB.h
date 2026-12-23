@@ -8,29 +8,28 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define GIIJMKDOOMB_ANIOHCLHMKL_OFFSET UNITYSDK_OFFSET(0x16976B80)
-#define GIIJMKDOOMB_CTOR_OFFSET UNITYSDK_OFFSET(0x16976760)
-#define GIIJMKDOOMB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16976930)
-#define GIIJMKDOOMB_KKHAEKMFIOC_OFFSET UNITYSDK_OFFSET(0x16977120)
-#define GIIJMKDOOMB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16976BD0)
-#define GIIJMKDOOMB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16976D10)
-#define GIIJMKDOOMB_TICK_OFFSET UNITYSDK_OFFSET(0x16976EB0)
+#define GIIJMKDOOMB_ANIOHCLHMKL_OFFSET UNITYSDK_OFFSET(0x174CF6B0)
+#define GIIJMKDOOMB_CTOR_OFFSET UNITYSDK_OFFSET(0x174CF270)
+#define GIIJMKDOOMB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174CF460)
+#define GIIJMKDOOMB_KKHAEKMFIOC_OFFSET UNITYSDK_OFFSET(0x174CFC50)
+#define GIIJMKDOOMB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174CF700)
+#define GIIJMKDOOMB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x174CF840)
+#define GIIJMKDOOMB_TICK_OFFSET UNITYSDK_OFFSET(0x174CF9E0)
 
-inline static constexpr unsigned int GIIJMKDOOMB_TypeDefinitionIndex = 56321;
+inline static constexpr unsigned int GIIJMKDOOMB_TypeDefinitionIndex = 57450;
 
 	class GIIJMKDOOMB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::ListenPropInAnimState* OFKGLJOAMLD; // 0x20
-		::System::Collections::Generic::HashSet_1<::System::Int32>* HFHILHOCPNL; // 0x28
-		::KFELGAIGHAP* NMPLHCJKEOI; // 0x30
-		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x38
-		::KFELGAIGHAP* FFKBFPKEPEN; // 0x40
-		::System::Boolean CFDILKDNDPO; // 0x48
-		::System::Boolean KLHLDDIKAMB; // 0x49
-		::System::Byte _padding0[0x2];
-		::System::UInt32 NJGMBIDODOC; // 0x4C
+		::System::Collections::Generic::HashSet_1<::System::Int32>* HFHILHOCPNL; // 0x18
+		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x20
+		::RPG::GameCore::ListenPropInAnimState* OFKGLJOAMLD; // 0x28
+		::KFELGAIGHAP* FFKBFPKEPEN; // 0x30
+		::KFELGAIGHAP* NMPLHCJKEOI; // 0x38
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x40
+		::System::UInt32 NJGMBIDODOC; // 0x48
+		::System::Boolean CFDILKDNDPO; // 0x4C
+		::System::Boolean KLHLDDIKAMB; // 0x4D
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ListenPropInAnimState* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ListenPropInAnimState*))((::PBYTE)hIl2Cpp + GIIJMKDOOMB_CTOR_OFFSET))(this, a1, a2);

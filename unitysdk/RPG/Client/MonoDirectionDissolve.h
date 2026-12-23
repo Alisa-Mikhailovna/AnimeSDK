@@ -9,20 +9,20 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE_CCTOR_OFFSET UNITYSDK_OFFSET(0xE1E5FF0)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE_CTOR_OFFSET UNITYSDK_OFFSET(0xE1E5FE0)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xE1E5DD0)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE1E4360)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE_UPDATEMATERIAL_OFFSET UNITYSDK_OFFSET(0xE1E5710)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE_UPDATE_OFFSET UNITYSDK_OFFSET(0xE1E4D60)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE__CHECKTICK_OFFSET UNITYSDK_OFFSET(0xE1E5420)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE__CLOSEDISSOLVE_OFFSET UNITYSDK_OFFSET(0xE1E5140)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE__INCAMERA_OFFSET UNITYSDK_OFFSET(0xE1E53B0)
-#define RPG_CLIENT_MONODIRECTIONDISSOLVE__OPENDISSOLVE_OFFSET UNITYSDK_OFFSET(0xE1E4DF0)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB99380)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE_CTOR_OFFSET UNITYSDK_OFFSET(0xEB99370)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xEB99160)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE_ONENABLE_OFFSET UNITYSDK_OFFSET(0xEB976D0)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE_UPDATEMATERIAL_OFFSET UNITYSDK_OFFSET(0xEB98AA0)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE_UPDATE_OFFSET UNITYSDK_OFFSET(0xEB980F0)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE__CHECKTICK_OFFSET UNITYSDK_OFFSET(0xEB987B0)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE__CLOSEDISSOLVE_OFFSET UNITYSDK_OFFSET(0xEB984D0)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE__INCAMERA_OFFSET UNITYSDK_OFFSET(0xEB98740)
+#define RPG_CLIENT_MONODIRECTIONDISSOLVE__OPENDISSOLVE_OFFSET UNITYSDK_OFFSET(0xEB98180)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoDirectionDissolve_TypeDefinitionIndex = 71807;
+	inline static constexpr unsigned int MonoDirectionDissolve_TypeDefinitionIndex = 73018;
 
 	class MonoDirectionDissolve : public ::UnityEngine::MonoBehaviour
 	{
@@ -40,39 +40,39 @@ namespace RPG::Client
 		::System::Collections::Generic::List_1<::System::Single>* _EnableDissolve; // 0x48
 		::System::Collections::Generic::List_1<::System::Boolean>* _KeywordEnabled; // 0x50
 		::UnityEngine::Bounds _Bounds; // 0x58
-		static ::System::Int32* StaticGet__DissolveOnShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x15740);
-		}
-
-		static ::System::Int32* StaticGet__DirectionDissolveParamsShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x15744);
-		}
-
 		static ::System::Int32* StaticGet__DirectionDissolveDirectionShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x15748);
-		}
-
-		static ::System::Int32* StaticGet__DissoveOnShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x1574C);
-		}
-
-		static ::System::Int32* StaticGet__DirectionDissolveCenterShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x15750);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x155B0);
 		}
 
 		static ::System::Int32* StaticGet__SimpEmissionOnShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x15754);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x155B4);
+		}
+
+		static ::System::Int32* StaticGet__DissoveOnShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x155B8);
+		}
+
+		static ::System::Int32* StaticGet__DirectionDissolveCenterShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x155BC);
 		}
 
 		static ::System::Int32* StaticGet__UseDirectionDissolveShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x15758);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x155C0);
+		}
+
+		static ::System::Int32* StaticGet__DissolveOnShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x155C4);
+		}
+
+		static ::System::Int32* StaticGet__DirectionDissolveParamsShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "MonoDirectionDissolve")->GetStaticField(0x155C8);
 		}
 
 		::System::Void _ctor()

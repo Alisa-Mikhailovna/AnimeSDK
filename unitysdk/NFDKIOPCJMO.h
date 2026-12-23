@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class FDPALAEIHPB;
 
-#define NFDKIOPCJMO_CTOR_OFFSET UNITYSDK_OFFSET(0xC455250)
-#define NFDKIOPCJMO_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC455260)
+#define NFDKIOPCJMO_CTOR_OFFSET UNITYSDK_OFFSET(0xCBF8C10)
+#define NFDKIOPCJMO_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCBF8C20)
 
-inline static constexpr unsigned int NFDKIOPCJMO_TypeDefinitionIndex = 78135;
+inline static constexpr unsigned int NFDKIOPCJMO_TypeDefinitionIndex = 79380;
 
 	class NFDKIOPCJMO : public ::System::Object
 	{

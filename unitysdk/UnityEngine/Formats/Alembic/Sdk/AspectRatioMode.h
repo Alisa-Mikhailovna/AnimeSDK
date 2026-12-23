@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int AspectRatioMode_TypeDefinitionIndex = 46829;
+	inline static constexpr unsigned int AspectRatioMode_TypeDefinitionIndex = 47657;
 
 	enum class AspectRatioMode : ::System::Int32
 	{

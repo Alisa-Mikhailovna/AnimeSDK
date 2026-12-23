@@ -5,25 +5,25 @@ namespace RPG::Client { class FriendRankingInfo; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_MULTIPLAYERCAREERDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE337740)
-#define RPG_CLIENT_MULTIPLAYERCAREERDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE337780)
-#define RPG_CLIENT_MULTIPLAYERCAREERDATA___C___SORTANDSETRANKS_B__16_0_OFFSET UNITYSDK_OFFSET(0xE337790)
+#define RPG_CLIENT_MULTIPLAYERCAREERDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xECEC3B0)
+#define RPG_CLIENT_MULTIPLAYERCAREERDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xECEC3F0)
+#define RPG_CLIENT_MULTIPLAYERCAREERDATA___C___SORTANDSETRANKS_B__16_0_OFFSET UNITYSDK_OFFSET(0xECEC400)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MultiplayerCareerData___c_TypeDefinitionIndex = 68244;
+	inline static constexpr unsigned int MultiplayerCareerData___c_TypeDefinitionIndex = 69436;
 
 	class MultiplayerCareerData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x686A0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE0B0);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::FriendRankingInfo*>** StaticGet___9__16_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::FriendRankingInfo*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x686A8);
+			return (::System::Comparison_1<::RPG::Client::FriendRankingInfo*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE0B8);
 		}
 
 		static ::System::Void _cctor()

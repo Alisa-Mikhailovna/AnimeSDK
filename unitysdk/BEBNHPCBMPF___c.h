@@ -4,18 +4,18 @@
 class BEBNHPCBMPF;
 namespace System { class Object; }
 
-#define BEBNHPCBMPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD1E600)
-#define BEBNHPCBMPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD1E630)
-#define BEBNHPCBMPF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FD1E640)
+#define BEBNHPCBMPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BEA530)
+#define BEBNHPCBMPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BEA560)
+#define BEBNHPCBMPF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20BEA570)
 
-inline static constexpr unsigned int BEBNHPCBMPF___c_TypeDefinitionIndex = 33433;
+inline static constexpr unsigned int BEBNHPCBMPF___c_TypeDefinitionIndex = 34191;
 
 	class BEBNHPCBMPF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F710);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CD50);
 		}
 
 		static ::System::Void _cctor()

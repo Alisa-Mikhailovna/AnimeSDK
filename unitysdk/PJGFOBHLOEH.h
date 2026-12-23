@@ -6,22 +6,22 @@ namespace System { class String; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class Transform; }
 
-#define PJGFOBHLOEH_CTOR_OFFSET UNITYSDK_OFFSET(0xCBADEA0)
-#define PJGFOBHLOEH_LEFDKGKPDBG_OFFSET UNITYSDK_OFFSET(0xCBADD70)
-#define PJGFOBHLOEH_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCBAD7C0)
-#define PJGFOBHLOEH__ONBIND_OFFSET UNITYSDK_OFFSET(0xCBAD540)
+#define PJGFOBHLOEH_CTOR_OFFSET UNITYSDK_OFFSET(0xD3CB3F0)
+#define PJGFOBHLOEH_LEFDKGKPDBG_OFFSET UNITYSDK_OFFSET(0xD3CB2C0)
+#define PJGFOBHLOEH_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xD3CAD10)
+#define PJGFOBHLOEH__ONBIND_OFFSET UNITYSDK_OFFSET(0xD3CAA80)
 
-inline static constexpr unsigned int PJGFOBHLOEH_TypeDefinitionIndex = 73945;
+inline static constexpr unsigned int PJGFOBHLOEH_TypeDefinitionIndex = 75156;
 
 	class PJGFOBHLOEH : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* OLBMACDBDPC; // 0x60
-		::UnityEngine::Transform* HNALEMBOBFE; // 0x68
-		::UnityEngine::Animation* KCOAILOHDND; // 0x70
-		::UnityEngine::Transform* FJIBCEKMCBP; // 0x78
-		::UnityEngine::Transform* BHCJFANHLNL; // 0x80
-		::RPG::Client::FeixiaoSPPointState DLNIGFGLPLJ; // 0x88
+		::UnityEngine::Animation* KCOAILOHDND; // 0x68
+		::UnityEngine::Transform* FJIBCEKMCBP; // 0x70
+		::UnityEngine::Transform* OLBMACDBDPC; // 0x78
+		::UnityEngine::Transform* HNALEMBOBFE; // 0x80
+		::UnityEngine::Transform* BHCJFANHLNL; // 0x88
+		::RPG::Client::FeixiaoSPPointState DLNIGFGLPLJ; // 0x90
 		// static const ::System::String* OCMKGDHIOOP; // 0x0
 		// static const ::System::String* JIHALFPCDEK; // 0x0
 		// static const ::System::String* EDONMHIMPIL; // 0x0

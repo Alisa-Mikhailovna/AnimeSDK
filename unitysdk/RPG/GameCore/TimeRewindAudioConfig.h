@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TimeRewindAudioConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TIMEREWINDAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE361D0)
-#define RPG_GAMECORE_TIMEREWINDAUDIOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE36010)
+#define RPG_GAMECORE_TIMEREWINDAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE0180)
+#define RPG_GAMECORE_TIMEREWINDAUDIOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCDFFC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindAudioConfig_TypeDefinitionIndex = 16771;
+	inline static constexpr unsigned int TimeRewindAudioConfig_TypeDefinitionIndex = 17386;
 
 	class TimeRewindAudioConfig : public ::RPG::GameCore::JsonConfig
 	{

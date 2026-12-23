@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class UnlockTargetHP; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_UNLOCKTARGETHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE8B1B0)
-#define RPG_GAMECORE_UNLOCKTARGETHP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE8B1C0)
-#define RPG_GAMECORE_UNLOCKTARGETHP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE8B180)
+#define RPG_GAMECORE_UNLOCKTARGETHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD35120)
+#define RPG_GAMECORE_UNLOCKTARGETHP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD35130)
+#define RPG_GAMECORE_UNLOCKTARGETHP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD350F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UnlockTargetHP_TypeDefinitionIndex = 24067;
+	inline static constexpr unsigned int UnlockTargetHP_TypeDefinitionIndex = 24717;
 
 	class UnlockTargetHP : public ::RPG::GameCore::TaskConfig
 	{

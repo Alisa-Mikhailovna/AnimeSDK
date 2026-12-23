@@ -6,22 +6,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwordTrainingPartnerRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SWORDTRAININGPARTNERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFB690)
-#define RPG_GAMECORE_SWORDTRAININGPARTNERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDFAD70)
+#define RPG_GAMECORE_SWORDTRAININGPARTNERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA52F0)
+#define RPG_GAMECORE_SWORDTRAININGPARTNERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCA4A10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingPartnerRow_TypeDefinitionIndex = 12506;
+	inline static constexpr unsigned int SwordTrainingPartnerRow_TypeDefinitionIndex = 12871;
 
 	class SwordTrainingPartnerRow : public ::System::Object
 	{
 	public:
 		::System::String* PartnerImage; // 0x10
 		::Il2CppArray<::System::UInt32>* PartnerAbilityIDList; // 0x18
-		::System::UInt32 AvatarID; // 0x20
-		::System::UInt32 PartnerID; // 0x24
-		::RPG::Client::TextID PartnerName; // 0x28
-		::System::UInt32 UnlockID; // 0x38
+		::RPG::Client::TextID PartnerName; // 0x20
+		::System::UInt32 AvatarID; // 0x30
+		::System::UInt32 UnlockID; // 0x34
+		::System::UInt32 PartnerID; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SWORDTRAININGPARTNERROW_CTOR_OFFSET))(this);

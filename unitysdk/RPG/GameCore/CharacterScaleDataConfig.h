@@ -7,12 +7,12 @@ namespace RPG::GameCore { class EffectAdaptCharaScaleDataItem; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHARACTERSCALEDATACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E789C90)
-#define RPG_GAMECORE_CHARACTERSCALEDATACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E789BB0)
+#define RPG_GAMECORE_CHARACTERSCALEDATACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6386C0)
+#define RPG_GAMECORE_CHARACTERSCALEDATACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6385E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterScaleDataConfig_TypeDefinitionIndex = 16657;
+	inline static constexpr unsigned int CharacterScaleDataConfig_TypeDefinitionIndex = 17092;
 
 	class CharacterScaleDataConfig : public ::RPG::GameCore::JsonConfig
 	{

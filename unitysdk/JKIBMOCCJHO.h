@@ -3,10 +3,10 @@
 class PHKBMFDEOOK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JKIBMOCCJHO_CTOR_OFFSET UNITYSDK_OFFSET(0xBA45740)
-#define JKIBMOCCJHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA45770)
+#define JKIBMOCCJHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC132430)
+#define JKIBMOCCJHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC132460)
 
-inline static constexpr unsigned int JKIBMOCCJHO_TypeDefinitionIndex = 57649;
+inline static constexpr unsigned int JKIBMOCCJHO_TypeDefinitionIndex = 58780;
 
 	class JKIBMOCCJHO
 	{

@@ -6,20 +6,20 @@ namespace RPG::Client { class PipelineCameraEngine; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class VCameraBlendConfig; }
 
-#define IIOPPJBFFDG_CTOR_OFFSET UNITYSDK_OFFSET(0x1741DF60)
-#define IIOPPJBFFDG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1741DF70)
-#define IIOPPJBFFDG_JLNPBOCIDBI_OFFSET UNITYSDK_OFFSET(0x1741E120)
-#define IIOPPJBFFDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1741DFB0)
-#define IIOPPJBFFDG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1741E2A0)
-#define IIOPPJBFFDG_TICK_OFFSET UNITYSDK_OFFSET(0x1741E2F0)
+#define IIOPPJBFFDG_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE6870)
+#define IIOPPJBFFDG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBDE6880)
+#define IIOPPJBFFDG_JLNPBOCIDBI_OFFSET UNITYSDK_OFFSET(0xBDE6A30)
+#define IIOPPJBFFDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDE68C0)
+#define IIOPPJBFFDG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBDE6BB0)
+#define IIOPPJBFFDG_TICK_OFFSET UNITYSDK_OFFSET(0xBDE6C00)
 
-inline static constexpr unsigned int IIOPPJBFFDG_TypeDefinitionIndex = 56999;
+inline static constexpr unsigned int IIOPPJBFFDG_TypeDefinitionIndex = 58128;
 
 	class IIOPPJBFFDG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::VCameraBlendConfig* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::VCameraBlendConfig* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::VCameraBlendConfig* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::VCameraBlendConfig*))((::PBYTE)hIl2Cpp + IIOPPJBFFDG_CTOR_OFFSET))(this, a1, a2);

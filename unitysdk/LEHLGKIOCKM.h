@@ -5,10 +5,10 @@
 namespace RPG::Client { class LuaUIController; }
 namespace RPG::Client { class MonopolyOptionalGroupEventDisplayData; }
 
-#define LEHLGKIOCKM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEEA980)
-#define LEHLGKIOCKM_TRIGGER_OFFSET UNITYSDK_OFFSET(0xBEEA9A0)
+#define LEHLGKIOCKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC639C00)
+#define LEHLGKIOCKM_TRIGGER_OFFSET UNITYSDK_OFFSET(0xC639C20)
 
-inline static constexpr unsigned int LEHLGKIOCKM_TypeDefinitionIndex = 68221;
+inline static constexpr unsigned int LEHLGKIOCKM_TypeDefinitionIndex = 69413;
 
 	class LEHLGKIOCKM : public ::RPG::Client::MonopolyContentTrigger
 	{

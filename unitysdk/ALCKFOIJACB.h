@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureSetAttackTargetWithoutBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ALCKFOIJACB_CTOR_OFFSET UNITYSDK_OFFSET(0x163CFC90)
-#define ALCKFOIJACB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163CFCC0)
+#define ALCKFOIJACB_CTOR_OFFSET UNITYSDK_OFFSET(0x16D45A40)
+#define ALCKFOIJACB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D45A70)
 
-inline static constexpr unsigned int ALCKFOIJACB_TypeDefinitionIndex = 53638;
+inline static constexpr unsigned int ALCKFOIJACB_TypeDefinitionIndex = 54751;
 
 	class ALCKFOIJACB
 	{

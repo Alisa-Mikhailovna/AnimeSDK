@@ -3,7 +3,7 @@
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int LightTypeID_TypeDefinitionIndex = 50174;
+	inline static constexpr unsigned int LightTypeID_TypeDefinitionIndex = 51031;
 
 	enum class LightTypeID : ::System::Int32
 	{

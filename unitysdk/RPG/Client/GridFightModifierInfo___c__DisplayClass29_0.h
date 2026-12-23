@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class HEBDCPNECAD;
 
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBE3780)
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS29_0__TRYGETTRAITLIMITLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xDBE45E0)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE504420)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS29_0__TRYGETTRAITLIMITLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xE505080)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightModifierInfo___c__DisplayClass29_0_TypeDefinitionIndex = 66674;
+	inline static constexpr unsigned int GridFightModifierInfo___c__DisplayClass29_0_TypeDefinitionIndex = 67866;
 
 	class GridFightModifierInfo___c__DisplayClass29_0 : public ::System::Object
 	{

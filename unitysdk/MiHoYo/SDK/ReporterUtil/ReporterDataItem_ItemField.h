@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::ReporterUtil
 {
-	inline static constexpr unsigned int ReporterDataItem_ItemField_TypeDefinitionIndex = 47673;
+	inline static constexpr unsigned int ReporterDataItem_ItemField_TypeDefinitionIndex = 48516;
 
 	enum class ReporterDataItem_ItemField : ::System::Int32
 	{

@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define FEMPCEMMCNH_NAGDLKIEJAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E43C630)
+
+inline static constexpr unsigned int FEMPCEMMCNH_NAGDLKIEJAM_TypeDefinitionIndex = 43080;
+
+	class FEMPCEMMCNH_NAGDLKIEJAM : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::Int32>* MEOGBKGEFFF; // 0x10
+		::System::Int32 IEEKAABDCED; // 0x18
+		::System::Int32 MHFNEDKPPFO; // 0x1C
+		::System::Int32 MBNLJEMMPNC; // 0x20
+		::System::Void _ctor(::System::Int32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FEMPCEMMCNH_NAGDLKIEJAM_CTOR_OFFSET))(this, a1);
+		}
+
+	};

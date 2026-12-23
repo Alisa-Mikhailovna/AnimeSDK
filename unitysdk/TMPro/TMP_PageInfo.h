@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_PageInfo_TypeDefinitionIndex = 45757;
+	inline static constexpr unsigned int TMP_PageInfo_TypeDefinitionIndex = 46585;
 
 	struct alignas(4) TMP_PageInfo
 	{

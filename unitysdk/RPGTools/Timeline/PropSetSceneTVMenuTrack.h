@@ -3,12 +3,12 @@
 #include "unitysdk/RPGTools/Timeline/CharacterTrack.h"
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_PROPSETSCENETVMENUTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF40B790)
-#define RPGTOOLS_TIMELINE_PROPSETSCENETVMENUTRACK_ONCREATECLIP_OFFSET UNITYSDK_OFFSET(0xF40B6E0)
+#define RPGTOOLS_TIMELINE_PROPSETSCENETVMENUTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE14E0)
+#define RPGTOOLS_TIMELINE_PROPSETSCENETVMENUTRACK_ONCREATECLIP_OFFSET UNITYSDK_OFFSET(0xFDE1430)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int PropSetSceneTVMenuTrack_TypeDefinitionIndex = 49295;
+	inline static constexpr unsigned int PropSetSceneTVMenuTrack_TypeDefinitionIndex = 50155;
 
 	class PropSetSceneTVMenuTrack : public ::RPGTools::Timeline::CharacterTrack
 	{

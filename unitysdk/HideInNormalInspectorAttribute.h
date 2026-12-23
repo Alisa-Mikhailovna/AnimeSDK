@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define HIDEINNORMALINSPECTORATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB5B0160)
+#define HIDEINNORMALINSPECTORATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB8E7040)
 
-inline static constexpr unsigned int HideInNormalInspectorAttribute_TypeDefinitionIndex = 46949;
+inline static constexpr unsigned int HideInNormalInspectorAttribute_TypeDefinitionIndex = 47777;
 
 	class HideInNormalInspectorAttribute : public ::UnityEngine::PropertyAttribute
 	{

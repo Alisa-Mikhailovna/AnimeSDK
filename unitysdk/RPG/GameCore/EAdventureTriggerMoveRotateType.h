@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAdventureTriggerMoveRotateType_TypeDefinitionIndex = 25047;
+	inline static constexpr unsigned int EAdventureTriggerMoveRotateType_TypeDefinitionIndex = 25702;
 
 	enum class EAdventureTriggerMoveRotateType : ::System::Int32
 	{

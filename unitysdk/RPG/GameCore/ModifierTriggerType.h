@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierTriggerType_TypeDefinitionIndex = 10600;
+	inline static constexpr unsigned int ModifierTriggerType_TypeDefinitionIndex = 10891;
 
 	enum class ModifierTriggerType : ::System::Int32
 	{

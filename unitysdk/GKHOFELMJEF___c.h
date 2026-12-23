@@ -5,23 +5,23 @@ namespace RPG::Client { class GridFightMonsterAffixConfig; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define GKHOFELMJEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x169D5410)
-#define GKHOFELMJEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x169D5450)
-#define GKHOFELMJEF___C___GETREMOVEDAFFIXNAME_B__8_0_OFFSET UNITYSDK_OFFSET(0x169D5460)
+#define GKHOFELMJEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x175355F0)
+#define GKHOFELMJEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17535630)
+#define GKHOFELMJEF___C___GETREMOVEDAFFIXNAME_B__8_0_OFFSET UNITYSDK_OFFSET(0x17535640)
 
-inline static constexpr unsigned int GKHOFELMJEF___c_TypeDefinitionIndex = 48219;
+inline static constexpr unsigned int GKHOFELMJEF___c_TypeDefinitionIndex = 49065;
 
 	class GKHOFELMJEF___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B120);
+			return (::System::Func_2<::RPG::Client::GridFightMonsterAffixConfig*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A650);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B128);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A658);
 		}
 
 		static ::System::Void _cctor()

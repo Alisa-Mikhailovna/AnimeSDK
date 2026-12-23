@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int IExtendableMessage_1_TypeDefinitionIndex = 5403;
+	inline static constexpr unsigned int IExtendableMessage_1_TypeDefinitionIndex = 5415;
 
 	template <typename T>
 	class IExtendableMessage_1

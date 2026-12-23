@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM_RELATEDSKILLDETAILPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEB4E8B0)
+#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM_RELATEDSKILLDETAILPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF506690)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkillDetailInfoDialogInitParam_RelatedSkillDetailParam_TypeDefinitionIndex = 74169;
+	inline static constexpr unsigned int SkillDetailInfoDialogInitParam_RelatedSkillDetailParam_TypeDefinitionIndex = 75379;
 
 	class SkillDetailInfoDialogInitParam_RelatedSkillDetailParam : public ::System::Object
 	{

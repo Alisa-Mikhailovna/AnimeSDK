@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class FinishLevelGraph; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LEGDCBHLHFM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEE8370)
-#define LEGDCBHLHFM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBEE8790)
-#define LEGDCBHLHFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEE8380)
-#define LEGDCBHLHFM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBEE86E0)
-#define LEGDCBHLHFM_TICK_OFFSET UNITYSDK_OFFSET(0xBEE8730)
+#define LEGDCBHLHFM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6375F0)
+#define LEGDCBHLHFM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC637A10)
+#define LEGDCBHLHFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC637600)
+#define LEGDCBHLHFM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC637960)
+#define LEGDCBHLHFM_TICK_OFFSET UNITYSDK_OFFSET(0xC6379B0)
 
-inline static constexpr unsigned int LEGDCBHLHFM_TypeDefinitionIndex = 57571;
+inline static constexpr unsigned int LEGDCBHLHFM_TypeDefinitionIndex = 58702;
 
 	class LEGDCBHLHFM : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::FinishLevelGraph* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::FinishLevelGraph* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::FinishLevelGraph* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::FinishLevelGraph*))((::PBYTE)hIl2Cpp + LEGDCBHLHFM_CTOR_OFFSET))(this, a1, a2);

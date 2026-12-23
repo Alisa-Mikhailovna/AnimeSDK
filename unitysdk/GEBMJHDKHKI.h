@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GEBMJHDKHKI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E00EBB0)
-#define GEBMJHDKHKI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E00F130)
-#define GEBMJHDKHKI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E00ED20)
-#define GEBMJHDKHKI_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1E00E9E0)
-#define GEBMJHDKHKI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E00E5E0)
-#define GEBMJHDKHKI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E00E870)
-#define GEBMJHDKHKI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E00EDC0)
-#define GEBMJHDKHKI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E00EE10)
-#define GEBMJHDKHKI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E00EBF0)
-#define GEBMJHDKHKI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E00E810)
-#define GEBMJHDKHKI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E00EA60)
-#define GEBMJHDKHKI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E00EC80)
-#define GEBMJHDKHKI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E00E560)
+#define GEBMJHDKHKI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EE8F3F0)
+#define GEBMJHDKHKI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EE8F970)
+#define GEBMJHDKHKI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EE8F560)
+#define GEBMJHDKHKI_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1EE8F220)
+#define GEBMJHDKHKI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EE8EE20)
+#define GEBMJHDKHKI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EE8F0B0)
+#define GEBMJHDKHKI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EE8F600)
+#define GEBMJHDKHKI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EE8F650)
+#define GEBMJHDKHKI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EE8F430)
+#define GEBMJHDKHKI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EE8F050)
+#define GEBMJHDKHKI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EE8F2A0)
+#define GEBMJHDKHKI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EE8F4C0)
+#define GEBMJHDKHKI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EE8EDA0)
 
-inline static constexpr unsigned int GEBMJHDKHKI_TypeDefinitionIndex = 11267;
+inline static constexpr unsigned int GEBMJHDKHKI_TypeDefinitionIndex = 11599;
 
 	class GEBMJHDKHKI : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityTagRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityTagRow*>**)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0x62EA0);
+		}
+
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0xE660);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0x62EA8);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0xE668);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityTagRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityTagRow*>**)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0xE670);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0x2FC0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0x62EB0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0x2FC1);
+			return (::System::Byte*)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0x149A0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "GEBMJHDKHKI")->GetStaticField(0x149A1);
 		}
 
 		static ::System::Void _cctor()

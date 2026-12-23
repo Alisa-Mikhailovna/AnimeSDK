@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelPedestrianNodeInfo; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANNODEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA03680)
-#define RPG_GAMECORE_LEVELPEDESTRIANNODEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA03530)
+#define RPG_GAMECORE_LEVELPEDESTRIANNODEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8AFF60)
+#define RPG_GAMECORE_LEVELPEDESTRIANNODEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8AFE10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianNodeInfo_TypeDefinitionIndex = 17454;
+	inline static constexpr unsigned int LevelPedestrianNodeInfo_TypeDefinitionIndex = 18073;
 
 	class LevelPedestrianNodeInfo : public ::RPG::GameCore::JsonConfig
 	{

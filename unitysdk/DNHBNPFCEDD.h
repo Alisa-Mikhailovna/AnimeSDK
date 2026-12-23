@@ -5,20 +5,20 @@ class KFELGAIGHAP;
 namespace RPG::GameCore { class ProcessOpInSkillExecuting; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNHBNPFCEDD_CTOR_OFFSET UNITYSDK_OFFSET(0x126E6360)
-#define DNHBNPFCEDD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x126E63E0)
-#define DNHBNPFCEDD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x126E64B0)
-#define DNHBNPFCEDD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x126E6700)
-#define DNHBNPFCEDD_TICK_OFFSET UNITYSDK_OFFSET(0x126E6750)
+#define DNHBNPFCEDD_CTOR_OFFSET UNITYSDK_OFFSET(0x13E0BBC0)
+#define DNHBNPFCEDD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x13E0BC40)
+#define DNHBNPFCEDD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E0BD10)
+#define DNHBNPFCEDD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x13E0BF60)
+#define DNHBNPFCEDD_TICK_OFFSET UNITYSDK_OFFSET(0x13E0BFB0)
 
-inline static constexpr unsigned int DNHBNPFCEDD_TypeDefinitionIndex = 56449;
+inline static constexpr unsigned int DNHBNPFCEDD_TypeDefinitionIndex = 57578;
 
 	class DNHBNPFCEDD : public ::GELIALJDFBL
 	{
 	public:
-		::KFELGAIGHAP* NMMBJIFKJON; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::RPG::GameCore::ProcessOpInSkillExecuting* OFKGLJOAMLD; // 0x28
+		::RPG::GameCore::ProcessOpInSkillExecuting* OFKGLJOAMLD; // 0x18
+		::KFELGAIGHAP* NMMBJIFKJON; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ProcessOpInSkillExecuting* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ProcessOpInSkillExecuting*))((::PBYTE)hIl2Cpp + DNHBNPFCEDD_CTOR_OFFSET))(this, a1, a2);

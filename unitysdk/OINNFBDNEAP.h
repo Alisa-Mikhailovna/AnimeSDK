@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableAutoBlink; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OINNFBDNEAP_CTOR_OFFSET UNITYSDK_OFFSET(0xC798B00)
-#define OINNFBDNEAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC798B30)
+#define OINNFBDNEAP_CTOR_OFFSET UNITYSDK_OFFSET(0xCF8DE50)
+#define OINNFBDNEAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF8DE80)
 
-inline static constexpr unsigned int OINNFBDNEAP_TypeDefinitionIndex = 57078;
+inline static constexpr unsigned int OINNFBDNEAP_TypeDefinitionIndex = 58208;
 
 	class OINNFBDNEAP
 	{

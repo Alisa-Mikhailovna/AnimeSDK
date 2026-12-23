@@ -4,18 +4,18 @@
 class BAAGMMIDHDB;
 namespace System { class Object; }
 
-#define BAAGMMIDHDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA687B0)
-#define BAAGMMIDHDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA687F0)
-#define BAAGMMIDHDB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FA68800)
+#define BAAGMMIDHDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20935000)
+#define BAAGMMIDHDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20935040)
+#define BAAGMMIDHDB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20935050)
 
-inline static constexpr unsigned int BAAGMMIDHDB___c_TypeDefinitionIndex = 30103;
+inline static constexpr unsigned int BAAGMMIDHDB___c_TypeDefinitionIndex = 30863;
 
 	class BAAGMMIDHDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E290);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35B10);
 		}
 
 		static ::System::Void _cctor()

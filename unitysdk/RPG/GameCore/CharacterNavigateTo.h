@@ -7,13 +7,13 @@ namespace RPG::GameCore { class CharacterNavigateTo; }
 namespace RPG::GameCore { class DynamicString; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERNAVIGATETO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E784D40)
-#define RPG_GAMECORE_CHARACTERNAVIGATETO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E784D50)
-#define RPG_GAMECORE_CHARACTERNAVIGATETO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E784D00)
+#define RPG_GAMECORE_CHARACTERNAVIGATETO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F633770)
+#define RPG_GAMECORE_CHARACTERNAVIGATETO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F633780)
+#define RPG_GAMECORE_CHARACTERNAVIGATETO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F633730)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterNavigateTo_TypeDefinitionIndex = 21192;
+	inline static constexpr unsigned int CharacterNavigateTo_TypeDefinitionIndex = 21839;
 
 	class CharacterNavigateTo : public ::RPG::GameCore::TaskConfig
 	{

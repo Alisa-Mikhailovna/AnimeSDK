@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LiveStreamStageState_TypeDefinitionIndex = 63816;
+	inline static constexpr unsigned int LiveStreamStageState_TypeDefinitionIndex = 64993;
 
 	enum class LiveStreamStageState : ::System::Byte
 	{

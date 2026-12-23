@@ -9,12 +9,12 @@ namespace RPG::GameCore { class JsonOfflineCullingCellSerializeData; }
 namespace RPG::GameCore { class JsonOfflineCullingCellSubData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MFCCHLKCMPE_NHBLDMIHFDM_1_OFFSET UNITYSDK_OFFSET(0xC19F270)
-#define MFCCHLKCMPE_NHBLDMIHFDM_2_OFFSET UNITYSDK_OFFSET(0xC19F6A0)
-#define MFCCHLKCMPE_NHBLDMIHFDM_OFFSET UNITYSDK_OFFSET(0xC19EC50)
-#define MFCCHLKCMPE_OIOKFHDLKNB_OFFSET UNITYSDK_OFFSET(0xC19F8A0)
+#define MFCCHLKCMPE_NHBLDMIHFDM_1_OFFSET UNITYSDK_OFFSET(0xC921E70)
+#define MFCCHLKCMPE_NHBLDMIHFDM_2_OFFSET UNITYSDK_OFFSET(0xC9222A0)
+#define MFCCHLKCMPE_NHBLDMIHFDM_OFFSET UNITYSDK_OFFSET(0xC921850)
+#define MFCCHLKCMPE_OIOKFHDLKNB_OFFSET UNITYSDK_OFFSET(0xC9224A0)
 
-inline static constexpr unsigned int MFCCHLKCMPE_TypeDefinitionIndex = 75883;
+inline static constexpr unsigned int MFCCHLKCMPE_TypeDefinitionIndex = 77115;
 
 	class MFCCHLKCMPE : public ::System::Object
 	{

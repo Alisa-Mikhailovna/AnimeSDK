@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 
-#define MESSAGEPACK_FORMATTERS_QUATERNIONFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD08250)
-#define MESSAGEPACK_FORMATTERS_QUATERNIONFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD07EF0)
-#define MESSAGEPACK_FORMATTERS_QUATERNIONFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD07F70)
-#define MESSAGEPACK_FORMATTERS_QUATERNIONFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD07F00)
+#define MESSAGEPACK_FORMATTERS_QUATERNIONFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB23D90)
+#define MESSAGEPACK_FORMATTERS_QUATERNIONFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB23A30)
+#define MESSAGEPACK_FORMATTERS_QUATERNIONFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB23AB0)
+#define MESSAGEPACK_FORMATTERS_QUATERNIONFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB23A40)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int QuaternionFormatter_TypeDefinitionIndex = 7511;
+	inline static constexpr unsigned int QuaternionFormatter_TypeDefinitionIndex = 7524;
 
 	class QuaternionFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Quaternion>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Quaternion>**)UnitySDK::FromName("MessagePack.Formatters", "QuaternionFormatter")->GetStaticField(0x47A60);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Quaternion>**)UnitySDK::FromName("MessagePack.Formatters", "QuaternionFormatter")->GetStaticField(0x34D40);
 		}
 
 		::System::Void _ctor()

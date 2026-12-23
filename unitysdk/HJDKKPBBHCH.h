@@ -4,7 +4,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int HJDKKPBBHCH_TypeDefinitionIndex = 61816;
+inline static constexpr unsigned int HJDKKPBBHCH_TypeDefinitionIndex = 62970;
 
 	struct alignas(4) HJDKKPBBHCH
 	{

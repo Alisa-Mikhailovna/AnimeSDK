@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleItemProgressPrefabType_TypeDefinitionIndex = 25202;
+	inline static constexpr unsigned int BattleItemProgressPrefabType_TypeDefinitionIndex = 25859;
 
 	enum class BattleItemProgressPrefabType : ::System::Int32
 	{

@@ -5,23 +5,23 @@ namespace RPG::Client { class BaseLobby; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define IILCHDOMOME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17404390)
-#define IILCHDOMOME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x174043D0)
-#define IILCHDOMOME___C___BEGINJOINLOBBY_B__7_0_OFFSET UNITYSDK_OFFSET(0x174043E0)
+#define IILCHDOMOME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBDCC5E0)
+#define IILCHDOMOME___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBDCC620)
+#define IILCHDOMOME___C___BEGINJOINLOBBY_B__7_0_OFFSET UNITYSDK_OFFSET(0xBDCC630)
 
-inline static constexpr unsigned int IILCHDOMOME___c_TypeDefinitionIndex = 67975;
+inline static constexpr unsigned int IILCHDOMOME___c_TypeDefinitionIndex = 69167;
 
 	class IILCHDOMOME___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67DF0);
-		}
-
 		static ::System::Func_2<::RPG::Client::BaseLobby*, ::RPG::Client::BaseLobby*>** StaticGet___9__7_0()
 		{
-			return (::System::Func_2<::RPG::Client::BaseLobby*, ::RPG::Client::BaseLobby*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67DF8);
+			return (::System::Func_2<::RPG::Client::BaseLobby*, ::RPG::Client::BaseLobby*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E6C0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E6C8);
 		}
 
 		static ::System::Void _cctor()

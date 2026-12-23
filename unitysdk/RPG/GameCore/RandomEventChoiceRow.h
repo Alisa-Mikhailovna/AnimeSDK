@@ -5,24 +5,24 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RandomEventChoiceRow; }
 
-#define RPG_GAMECORE_RANDOMEVENTCHOICEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB84110)
-#define RPG_GAMECORE_RANDOMEVENTCHOICEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB83E30)
+#define RPG_GAMECORE_RANDOMEVENTCHOICEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5BF80)
+#define RPG_GAMECORE_RANDOMEVENTCHOICEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA5BCA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RandomEventChoiceRow_TypeDefinitionIndex = 14405;
+	inline static constexpr unsigned int RandomEventChoiceRow_TypeDefinitionIndex = 14771;
 
 	class RandomEventChoiceRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 EventCostOption; // 0x10
-		::System::UInt32 EventRewardFund; // 0x14
+		::System::UInt32 ChoiceID; // 0x10
+		::System::UInt32 EventRewardBuff; // 0x14
 		::RPG::Client::TextID Option; // 0x18
-		::System::Boolean IsCancel; // 0x28
+		::System::UInt32 EventRewardFund; // 0x28
+		::System::UInt32 EventBuffDay; // 0x2C
+		::System::Boolean IsCancel; // 0x30
 		::System::Byte _padding0[0x3];
-		::System::UInt32 ChoiceID; // 0x2C
-		::System::UInt32 EventBuffDay; // 0x30
-		::System::UInt32 EventRewardBuff; // 0x34
+		::System::UInt32 EventCostOption; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_RANDOMEVENTCHOICEROW_CTOR_OFFSET))(this);

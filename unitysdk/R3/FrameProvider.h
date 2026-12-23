@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define R3_FRAMEPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A9FC0)
+#define R3_FRAMEPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3EC680)
 
 namespace R3
 {
-	inline static constexpr unsigned int FrameProvider_TypeDefinitionIndex = 36847;
+	inline static constexpr unsigned int FrameProvider_TypeDefinitionIndex = 10381;
 
 	class FrameProvider : public ::System::Object
 	{

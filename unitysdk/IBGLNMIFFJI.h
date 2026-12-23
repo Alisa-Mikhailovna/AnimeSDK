@@ -6,10 +6,10 @@ class PKBOFOOJCGL;
 namespace RPG::GameCore { class HipplenIncidentRandomStepConfig; }
 namespace RPG::GameCore { class HipplenIncidentStepConfig; }
 
-#define IBGLNMIFFJI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16DDCC10)
-#define IBGLNMIFFJI_ODHGGOOEIAC_OFFSET UNITYSDK_OFFSET(0x16DDCE90)
+#define IBGLNMIFFJI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x179207E0)
+#define IBGLNMIFFJI_ODHGGOOEIAC_OFFSET UNITYSDK_OFFSET(0x17920A60)
 
-inline static constexpr unsigned int IBGLNMIFFJI_TypeDefinitionIndex = 77882;
+inline static constexpr unsigned int IBGLNMIFFJI_TypeDefinitionIndex = 79126;
 
 	class IBGLNMIFFJI : public ::System::Object
 	{

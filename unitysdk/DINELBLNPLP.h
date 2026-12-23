@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class MonopolyDestroyWorld; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DINELBLNPLP_CTOR_OFFSET UNITYSDK_OFFSET(0xF98A920)
-#define DINELBLNPLP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF98AA50)
-#define DINELBLNPLP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF98A930)
-#define DINELBLNPLP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF98AA00)
-#define DINELBLNPLP_TICK_OFFSET UNITYSDK_OFFSET(0xF98AA90)
+#define DINELBLNPLP_CTOR_OFFSET UNITYSDK_OFFSET(0x10A01260)
+#define DINELBLNPLP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x10A01390)
+#define DINELBLNPLP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10A01270)
+#define DINELBLNPLP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x10A01340)
+#define DINELBLNPLP_TICK_OFFSET UNITYSDK_OFFSET(0x10A013D0)
 
-inline static constexpr unsigned int DINELBLNPLP_TypeDefinitionIndex = 59476;
+inline static constexpr unsigned int DINELBLNPLP_TypeDefinitionIndex = 60610;
 
 	class DINELBLNPLP : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::MonopolyDestroyWorld* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::MonopolyDestroyWorld* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::MonopolyDestroyWorld* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::MonopolyDestroyWorld*))((::PBYTE)hIl2Cpp + DINELBLNPLP_CTOR_OFFSET))(this, a1, a2);

@@ -7,23 +7,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightMazeBuffEnhanceConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTMAZEBUFFENHANCECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93EF00)
-#define RPG_GAMECORE_GRIDFIGHTMAZEBUFFENHANCECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E93EBC0)
+#define RPG_GAMECORE_GRIDFIGHTMAZEBUFFENHANCECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CF110)
+#define RPG_GAMECORE_GRIDFIGHTMAZEBUFFENHANCECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7CEDD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightMazeBuffEnhanceConfigRow_TypeDefinitionIndex = 13789;
+	inline static constexpr unsigned int GridFightMazeBuffEnhanceConfigRow_TypeDefinitionIndex = 14155;
 
 	class GridFightMazeBuffEnhanceConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* AbilityName; // 0x10
 		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x18
-		::RPG::Client::TextID EnhanceName; // 0x20
-		::RPG::Client::TextID EnhanceDesc; // 0x30
-		::System::UInt32 ID; // 0x40
+		::RPG::Client::TextID EnhanceDesc; // 0x20
+		::System::UInt32 ID; // 0x30
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID EnhanceSimpleDesc; // 0x48
+		::RPG::Client::TextID EnhanceSimpleDesc; // 0x38
+		::RPG::Client::TextID EnhanceName; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTMAZEBUFFENHANCECONFIGROW_CTOR_OFFSET))(this);

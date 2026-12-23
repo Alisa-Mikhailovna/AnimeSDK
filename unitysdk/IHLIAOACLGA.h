@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideTimeRewindSpecularMatStyle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IHLIAOACLGA_CTOR_OFFSET UNITYSDK_OFFSET(0x173DCC80)
-#define IHLIAOACLGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173DCCB0)
+#define IHLIAOACLGA_CTOR_OFFSET UNITYSDK_OFFSET(0xBD93C50)
+#define IHLIAOACLGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD93C80)
 
-inline static constexpr unsigned int IHLIAOACLGA_TypeDefinitionIndex = 54542;
+inline static constexpr unsigned int IHLIAOACLGA_TypeDefinitionIndex = 55671;
 
 	class IHLIAOACLGA
 	{

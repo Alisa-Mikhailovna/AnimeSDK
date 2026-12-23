@@ -5,12 +5,12 @@
 namespace HoudiniEngineUnity { class HEU_HandleParamBinding; }
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_HANDLEPARAMBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA8D4E0)
-#define HOUDINIENGINEUNITY_HEU_HANDLEPARAMBINDING_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CA8E630)
+#define HOUDINIENGINEUNITY_HEU_HANDLEPARAMBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8A8E80)
+#define HOUDINIENGINEUNITY_HEU_HANDLEPARAMBINDING_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D8A9FD0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_HandleParamBinding_TypeDefinitionIndex = 41503;
+	inline static constexpr unsigned int HEU_HandleParamBinding_TypeDefinitionIndex = 42161;
 
 	class HEU_HandleParamBinding : public ::System::Object
 	{

@@ -5,18 +5,18 @@ class KJHIAECCGBD;
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_PSMANAGER___C__DISPLAYCLASS45_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4BF600)
-#define RPG_CLIENT_PSMANAGER___C__DISPLAYCLASS45_0__GETPSSESSIONDATAWITHSESSIONID_B__0_OFFSET UNITYSDK_OFFSET(0xE4C01D0)
+#define RPG_CLIENT_PSMANAGER___C__DISPLAYCLASS45_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE763E0)
+#define RPG_CLIENT_PSMANAGER___C__DISPLAYCLASS45_0__GETPSSESSIONDATAWITHSESSIONID_B__0_OFFSET UNITYSDK_OFFSET(0xEE76FB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PSManager___c__DisplayClass45_0_TypeDefinitionIndex = 68675;
+	inline static constexpr unsigned int PSManager___c__DisplayClass45_0_TypeDefinitionIndex = 69876;
 
 	class PSManager___c__DisplayClass45_0 : public ::System::Object
 	{
 	public:
-		::System::String* sessionId; // 0x10
-		::System::Action_1<::KJHIAECCGBD*>* callback; // 0x18
+		::System::Action_1<::KJHIAECCGBD*>* callback; // 0x10
+		::System::String* sessionId; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PSMANAGER___C__DISPLAYCLASS45_0_CTOR_OFFSET))(this);

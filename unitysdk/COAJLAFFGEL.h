@@ -5,17 +5,17 @@ class COAJLAFFGEL;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define COAJLAFFGEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EED9BB0)
-#define COAJLAFFGEL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EED9BF0)
-#define COAJLAFFGEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EED9B50)
+#define COAJLAFFGEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD8F110)
+#define COAJLAFFGEL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD8F150)
+#define COAJLAFFGEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD8F0B0)
 
-inline static constexpr unsigned int COAJLAFFGEL_TypeDefinitionIndex = 22951;
+inline static constexpr unsigned int COAJLAFFGEL_TypeDefinitionIndex = 23599;
 
 	class COAJLAFFGEL : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* NDNEJBFPCHC; // 0x18
-		::RPG::GameCore::TargetEvaluator* IBOBKJHBHBK; // 0x20
+		::RPG::GameCore::TargetEvaluator* IBOBKJHBHBK; // 0x18
+		::RPG::GameCore::TargetEvaluator* NDNEJBFPCHC; // 0x20
 		::System::Boolean BKIKMIIPEHA; // 0x28
 		::System::Void _ctor()
 		{

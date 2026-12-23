@@ -5,10 +5,10 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JLHHBAFIDJF_CTOR_OFFSET UNITYSDK_OFFSET(0xBA73FB0)
-#define JLHHBAFIDJF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA74020)
+#define JLHHBAFIDJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC162150)
+#define JLHHBAFIDJF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1621C0)
 
-inline static constexpr unsigned int JLHHBAFIDJF_TypeDefinitionIndex = 60378;
+inline static constexpr unsigned int JLHHBAFIDJF_TypeDefinitionIndex = 61514;
 
 	class JLHHBAFIDJF
 	{

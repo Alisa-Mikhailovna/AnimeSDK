@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightModifierAddNpcAndBonusRuleConfig; }
 
-#define RPG_GAMECORE_GRIDFIGHTMODIFIERADDNPCANDBONUSRULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93F9E0)
-#define RPG_GAMECORE_GRIDFIGHTMODIFIERADDNPCANDBONUSRULECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E93F9A0)
+#define RPG_GAMECORE_GRIDFIGHTMODIFIERADDNPCANDBONUSRULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CFBF0)
+#define RPG_GAMECORE_GRIDFIGHTMODIFIERADDNPCANDBONUSRULECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7CFBB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightModifierAddNpcAndBonusRuleConfig_TypeDefinitionIndex = 19798;
+	inline static constexpr unsigned int GridFightModifierAddNpcAndBonusRuleConfig_TypeDefinitionIndex = 20425;
 
 	class GridFightModifierAddNpcAndBonusRuleConfig : public ::RPG::GameCore::JsonConfig
 	{

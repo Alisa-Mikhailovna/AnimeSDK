@@ -3,7 +3,7 @@
 
 namespace MessagePack::Unity::Extension
 {
-	inline static constexpr unsigned int IReverseEndianessHelper_TypeDefinitionIndex = 10161;
+	inline static constexpr unsigned int IReverseEndianessHelper_TypeDefinitionIndex = 10290;
 
 	class IReverseEndianessHelper
 	{

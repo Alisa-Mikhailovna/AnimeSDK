@@ -5,18 +5,18 @@ namespace RPG::Client { class GridFightEquipInfo; }
 namespace RPG::Client { class GridFightTraitElationLaughPointEffect; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD1620)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS8_0__GETRECIPESCANCRAFTBYELATIONLAUGHPOINTEQUIPS_B__2_OFFSET UNITYSDK_OFFSET(0xDAD3350)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE459B00)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTMAPINFO___C__DISPLAYCLASS8_0__GETRECIPESCANCRAFTBYELATIONLAUGHPOINTEQUIPS_B__2_OFFSET UNITYSDK_OFFSET(0xE45B930)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipCraftMapInfo___c__DisplayClass8_0_TypeDefinitionIndex = 66056;
+	inline static constexpr unsigned int GridFightEquipCraftMapInfo___c__DisplayClass8_0_TypeDefinitionIndex = 67244;
 
 	class GridFightEquipCraftMapInfo___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightEquipInfo* equipInfo; // 0x10
-		::RPG::Client::GridFightTraitElationLaughPointEffect* effect; // 0x18
+		::RPG::Client::GridFightTraitElationLaughPointEffect* effect; // 0x10
+		::RPG::Client::GridFightEquipInfo* equipInfo; // 0x18
 		::System::UInt32 seasonID; // 0x20
 		::System::Void _ctor()
 		{

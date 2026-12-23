@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class BaseChimeraDuelNode; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define HAMNJNDCEEH_CTOR_OFFSET UNITYSDK_OFFSET(0x16B1DEB0)
-#define HAMNJNDCEEH_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x16B1CF00)
-#define HAMNJNDCEEH_PHMGIKGGMHA_OFFSET UNITYSDK_OFFSET(0x16B1D990)
+#define HAMNJNDCEEH_CTOR_OFFSET UNITYSDK_OFFSET(0x1763E060)
+#define HAMNJNDCEEH_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1763D0B0)
+#define HAMNJNDCEEH_PHMGIKGGMHA_OFFSET UNITYSDK_OFFSET(0x1763DB40)
 
-inline static constexpr unsigned int HAMNJNDCEEH_TypeDefinitionIndex = 80352;
+inline static constexpr unsigned int HAMNJNDCEEH_TypeDefinitionIndex = 81933;
 
 	class HAMNJNDCEEH : public ::System::Object
 	{

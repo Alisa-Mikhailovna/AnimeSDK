@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_TransformToMaterialBehavior_TransformPropertyScale_ScaleWMode_TypeDefinitionIndex = 72556;
+	inline static constexpr unsigned int Effect_TransformToMaterialBehavior_TransformPropertyScale_ScaleWMode_TypeDefinitionIndex = 73771;
 
 	enum class Effect_TransformToMaterialBehavior_TransformPropertyScale_ScaleWMode : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::Client { class TriggerEffectParams; }
 
-#define RPG_CLIENT_TRIGGEREFFECTCALLBACKPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x94B0)
+#define RPG_CLIENT_TRIGGEREFFECTCALLBACKPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x9AB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TriggerEffectCallbackParams_TypeDefinitionIndex = 71873;
+	inline static constexpr unsigned int TriggerEffectCallbackParams_TypeDefinitionIndex = 73084;
 
 	struct alignas(8) TriggerEffectCallbackParams
 	{

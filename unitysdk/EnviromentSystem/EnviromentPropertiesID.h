@@ -3,7 +3,7 @@
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviromentPropertiesID_TypeDefinitionIndex = 50661;
+	inline static constexpr unsigned int EnviromentPropertiesID_TypeDefinitionIndex = 51518;
 
 	enum class EnviromentPropertiesID : ::System::Int32
 	{

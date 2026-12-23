@@ -4,17 +4,17 @@
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::GameCore { class AvatarRowData; }
 
-#define HEMEGIFGOEP_ANALOEDDDHD_OFFSET UNITYSDK_OFFSET(0x16B9FA30)
-#define HEMEGIFGOEP_CTOR_OFFSET UNITYSDK_OFFSET(0x16B9FB30)
-#define HEMEGIFGOEP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16B9FAA0)
+#define HEMEGIFGOEP_ANALOEDDDHD_OFFSET UNITYSDK_OFFSET(0x177102E0)
+#define HEMEGIFGOEP_CTOR_OFFSET UNITYSDK_OFFSET(0x177103E0)
+#define HEMEGIFGOEP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x17710350)
 
-inline static constexpr unsigned int HEMEGIFGOEP_TypeDefinitionIndex = 64061;
+inline static constexpr unsigned int HEMEGIFGOEP_TypeDefinitionIndex = 65239;
 
 	class HEMEGIFGOEP : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::AvatarRowData* APPIHABBCGK; // 0x10
-		::RPG::AvatarSystem::IAvatar* BBBMGEAKHEB; // 0x18
+		::RPG::AvatarSystem::IAvatar* BBBMGEAKHEB; // 0x10
+		::RPG::GameCore::AvatarRowData* APPIHABBCGK; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HEMEGIFGOEP_CTOR_OFFSET))(this);

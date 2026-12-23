@@ -3,10 +3,10 @@
 #include "unitysdk/MKADHMMGGNA.h"
 #include "unitysdk/RPG/Client/Prop/DestroyRootPuzzleChessType.h"
 
-#define AMFOBPIOFJC_CIGPLCIKPLE_OFFSET UNITYSDK_OFFSET(0x163EBFE0)
-#define AMFOBPIOFJC_CTOR_OFFSET UNITYSDK_OFFSET(0x163EC030)
+#define AMFOBPIOFJC_CIGPLCIKPLE_OFFSET UNITYSDK_OFFSET(0x17097130)
+#define AMFOBPIOFJC_CTOR_OFFSET UNITYSDK_OFFSET(0x17097180)
 
-inline static constexpr unsigned int AMFOBPIOFJC_TypeDefinitionIndex = 81289;
+inline static constexpr unsigned int AMFOBPIOFJC_TypeDefinitionIndex = 83194;
 
 	class AMFOBPIOFJC : public ::MKADHMMGGNA
 	{

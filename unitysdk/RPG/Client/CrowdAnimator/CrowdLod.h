@@ -4,7 +4,7 @@
 
 namespace RPG::Client::CrowdAnimator
 {
-	inline static constexpr unsigned int CrowdLod_TypeDefinitionIndex = 75865;
+	inline static constexpr unsigned int CrowdLod_TypeDefinitionIndex = 77096;
 
 	struct alignas(8) CrowdLod
 	{

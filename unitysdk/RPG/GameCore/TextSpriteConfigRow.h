@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TextSpriteConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TEXTSPRITECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE31590)
-#define RPG_GAMECORE_TEXTSPRITECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE31460)
+#define RPG_GAMECORE_TEXTSPRITECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCDB590)
+#define RPG_GAMECORE_TEXTSPRITECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCDB460)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TextSpriteConfigRow_TypeDefinitionIndex = 15445;
+	inline static constexpr unsigned int TextSpriteConfigRow_TypeDefinitionIndex = 15815;
 
 	class TextSpriteConfigRow : public ::System::Object
 	{

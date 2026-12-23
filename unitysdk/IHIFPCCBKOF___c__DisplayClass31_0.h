@@ -5,10 +5,10 @@ class BANDDFEHONE;
 namespace System { template <typename T> class Predicate_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IHIFPCCBKOF___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0x173D88D0)
-#define IHIFPCCBKOF___C__DISPLAYCLASS31_0___PREPAREACTIVEDATALIST_B__0_OFFSET UNITYSDK_OFFSET(0x173D9220)
+#define IHIFPCCBKOF___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBD8FEE0)
+#define IHIFPCCBKOF___C__DISPLAYCLASS31_0___PREPAREACTIVEDATALIST_B__0_OFFSET UNITYSDK_OFFSET(0xBD90860)
 
-inline static constexpr unsigned int IHIFPCCBKOF___c__DisplayClass31_0_TypeDefinitionIndex = 74230;
+inline static constexpr unsigned int IHIFPCCBKOF___c__DisplayClass31_0_TypeDefinitionIndex = 75440;
 
 	class IHIFPCCBKOF___c__DisplayClass31_0 : public ::System::Object
 	{

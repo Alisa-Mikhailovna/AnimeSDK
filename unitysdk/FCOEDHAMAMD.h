@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIfGroupIsOccupied; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCOEDHAMAMD_CTOR_OFFSET UNITYSDK_OFFSET(0x165E9280)
-#define FCOEDHAMAMD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165E92B0)
+#define FCOEDHAMAMD_CTOR_OFFSET UNITYSDK_OFFSET(0x171073E0)
+#define FCOEDHAMAMD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17107410)
 
-inline static constexpr unsigned int FCOEDHAMAMD_TypeDefinitionIndex = 53706;
+inline static constexpr unsigned int FCOEDHAMAMD_TypeDefinitionIndex = 54834;
 
 	class FCOEDHAMAMD
 	{

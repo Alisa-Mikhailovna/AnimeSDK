@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int SwitchPlatformState_TypeDefinitionIndex = 44447;
+	inline static constexpr unsigned int SwitchPlatformState_TypeDefinitionIndex = 45105;
 
 	enum class SwitchPlatformState : ::System::Int32
 	{

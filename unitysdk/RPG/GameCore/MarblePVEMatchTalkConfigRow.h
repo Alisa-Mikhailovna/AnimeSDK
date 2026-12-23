@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarblePVEMatchTalkConfigRow; }
 
-#define RPG_GAMECORE_MARBLEPVEMATCHTALKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5D7E0)
-#define RPG_GAMECORE_MARBLEPVEMATCHTALKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA5D660)
+#define RPG_GAMECORE_MARBLEPVEMATCHTALKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F907C30)
+#define RPG_GAMECORE_MARBLEPVEMATCHTALKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F907AB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarblePVEMatchTalkConfigRow_TypeDefinitionIndex = 11916;
+	inline static constexpr unsigned int MarblePVEMatchTalkConfigRow_TypeDefinitionIndex = 12279;
 
 	class MarblePVEMatchTalkConfigRow : public ::System::Object
 	{

@@ -7,21 +7,21 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define NDBIPEFKBOP_BFLENEMBIBM_OFFSET UNITYSDK_OFFSET(0xC3A8650)
-#define NDBIPEFKBOP_CTOR_OFFSET UNITYSDK_OFFSET(0xC3A8270)
-#define NDBIPEFKBOP_EACDPDDBFFN_OFFSET UNITYSDK_OFFSET(0xC3A85C0)
-#define NDBIPEFKBOP_FLFNCOOPJFB_OFFSET UNITYSDK_OFFSET(0xC3A88F0)
-#define NDBIPEFKBOP_HABGKBDIJOG_OFFSET UNITYSDK_OFFSET(0xC3A8C20)
-#define NDBIPEFKBOP_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC3A8E30)
-#define NDBIPEFKBOP_OHONOHHMOMB_OFFSET UNITYSDK_OFFSET(0xC3A83C0)
+#define NDBIPEFKBOP_BFLENEMBIBM_OFFSET UNITYSDK_OFFSET(0xCB96610)
+#define NDBIPEFKBOP_CTOR_OFFSET UNITYSDK_OFFSET(0xCB962A0)
+#define NDBIPEFKBOP_EACDPDDBFFN_OFFSET UNITYSDK_OFFSET(0xCB96580)
+#define NDBIPEFKBOP_FLFNCOOPJFB_OFFSET UNITYSDK_OFFSET(0xCB968B0)
+#define NDBIPEFKBOP_HABGKBDIJOG_OFFSET UNITYSDK_OFFSET(0xCB96BE0)
+#define NDBIPEFKBOP_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xCB96DF0)
+#define NDBIPEFKBOP_OHONOHHMOMB_OFFSET UNITYSDK_OFFSET(0xCB963B0)
 
-inline static constexpr unsigned int NDBIPEFKBOP_TypeDefinitionIndex = 60952;
+inline static constexpr unsigned int NDBIPEFKBOP_TypeDefinitionIndex = 62089;
 
 	class NDBIPEFKBOP : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* BDNBPNJJICG; // 0x10
-		::System::Collections::Generic::HashSet_1<::System::String*>* NPOCGAAKACB; // 0x18
+		::System::Collections::Generic::HashSet_1<::System::String*>* NPOCGAAKACB; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Int32>* BDNBPNJJICG; // 0x18
 		::System::Boolean CMGBCHMFAFF; // 0x20
 		::System::Void _ctor()
 		{

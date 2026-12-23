@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LittleGameSandboxLegacyHandled_TypeDefinitionIndex = 61919;
+	inline static constexpr unsigned int LittleGameSandboxLegacyHandled_TypeDefinitionIndex = 63080;
 
 	enum class LittleGameSandboxLegacyHandled : ::System::Int32
 	{

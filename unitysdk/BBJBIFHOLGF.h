@@ -6,11 +6,11 @@ class FEEDKBAABMP;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BBJBIFHOLGF_ABGELBMDOPK_OFFSET UNITYSDK_OFFSET(0x16D132C0)
-#define BBJBIFHOLGF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16D131E0)
-#define BBJBIFHOLGF_CTOR_OFFSET UNITYSDK_OFFSET(0x16D13270)
+#define BBJBIFHOLGF_ABGELBMDOPK_OFFSET UNITYSDK_OFFSET(0x17970B30)
+#define BBJBIFHOLGF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17970A50)
+#define BBJBIFHOLGF_CTOR_OFFSET UNITYSDK_OFFSET(0x17970AE0)
 
-inline static constexpr unsigned int BBJBIFHOLGF_TypeDefinitionIndex = 63967;
+inline static constexpr unsigned int BBJBIFHOLGF_TypeDefinitionIndex = 65144;
 
 	class BBJBIFHOLGF : public ::System::Object
 	{

@@ -10,77 +10,77 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class Collider; }
 
-#define PEEDLCHFAFL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBA9EC0)
-#define PEEDLCHFAFL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBA9EF0)
-#define PEEDLCHFAFL___C__CREATECAMERAVIEW_B__386_0_OFFSET UNITYSDK_OFFSET(0x1DBAA430)
-#define PEEDLCHFAFL___C__CREATEVIEW_B__384_0_OFFSET UNITYSDK_OFFSET(0x1DBAA410)
-#define PEEDLCHFAFL___C__GET_CHECKDISABLEINTERACT_B__337_0_OFFSET UNITYSDK_OFFSET(0x1DBAA200)
-#define PEEDLCHFAFL___C__GET_PHYSICSPROXYFILTER_B__335_0_OFFSET UNITYSDK_OFFSET(0x1DBAA100)
-#define PEEDLCHFAFL___C__GET_PLAYERFILTER_B__331_0_OFFSET UNITYSDK_OFFSET(0x1DBA9FE0)
-#define PEEDLCHFAFL___C__GET_PLAYERPHYSICSPROXYFILTER_B__329_0_OFFSET UNITYSDK_OFFSET(0x1DBA9F40)
-#define PEEDLCHFAFL___C__GET_PROPPHYSICSPROXYFILTER_B__333_0_OFFSET UNITYSDK_OFFSET(0x1DBAA070)
-#define PEEDLCHFAFL___C__GET__ENTITYFILTER_B__339_0_OFFSET UNITYSDK_OFFSET(0x1DBAA3E0)
-#define PEEDLCHFAFL___C__GET__MUSICSYNCCALLBACKINFOONPLAYERCREATEACTION_B__118_0_OFFSET UNITYSDK_OFFSET(0x1DBA9F20)
-#define PEEDLCHFAFL___C__GET__MUSICSYNCCALLBACKINFOONPLAYERDESTROYACTION_B__116_0_OFFSET UNITYSDK_OFFSET(0x1DBA9F00)
+#define PEEDLCHFAFL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA03ED0)
+#define PEEDLCHFAFL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA03F00)
+#define PEEDLCHFAFL___C__CREATECAMERAVIEW_B__386_0_OFFSET UNITYSDK_OFFSET(0x1EA044B0)
+#define PEEDLCHFAFL___C__CREATEVIEW_B__384_0_OFFSET UNITYSDK_OFFSET(0x1EA04490)
+#define PEEDLCHFAFL___C__GET_CHECKDISABLEINTERACT_B__337_0_OFFSET UNITYSDK_OFFSET(0x1EA04220)
+#define PEEDLCHFAFL___C__GET_PHYSICSPROXYFILTER_B__335_0_OFFSET UNITYSDK_OFFSET(0x1EA04110)
+#define PEEDLCHFAFL___C__GET_PLAYERFILTER_B__331_0_OFFSET UNITYSDK_OFFSET(0x1EA03FF0)
+#define PEEDLCHFAFL___C__GET_PLAYERPHYSICSPROXYFILTER_B__329_0_OFFSET UNITYSDK_OFFSET(0x1EA03F50)
+#define PEEDLCHFAFL___C__GET_PROPPHYSICSPROXYFILTER_B__333_0_OFFSET UNITYSDK_OFFSET(0x1EA04080)
+#define PEEDLCHFAFL___C__GET__ENTITYFILTER_B__339_0_OFFSET UNITYSDK_OFFSET(0x1EA04460)
+#define PEEDLCHFAFL___C__GET__MUSICSYNCCALLBACKINFOONPLAYERCREATEACTION_B__118_0_OFFSET UNITYSDK_OFFSET(0x1EA03F30)
+#define PEEDLCHFAFL___C__GET__MUSICSYNCCALLBACKINFOONPLAYERDESTROYACTION_B__116_0_OFFSET UNITYSDK_OFFSET(0x1EA03F10)
 
-inline static constexpr unsigned int PEEDLCHFAFL___c_TypeDefinitionIndex = 44576;
+inline static constexpr unsigned int PEEDLCHFAFL___c_TypeDefinitionIndex = 45234;
 
 	class PEEDLCHFAFL___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__329_0()
-		{
-			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59CE0);
-		}
-
 		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__333_0()
 		{
-			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59CE8);
-		}
-
-		static ::System::Action_1<::PEEDLCHFAFL*>** StaticGet___9__116_0()
-		{
-			return (::System::Action_1<::PEEDLCHFAFL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59CF0);
-		}
-
-		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__339_0()
-		{
-			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59CF8);
-		}
-
-		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__331_0()
-		{
-			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59D00);
-		}
-
-		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__335_0()
-		{
-			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59D08);
-		}
-
-		static ::System::Action_2<::PEEDLCHFAFL*, ::HIOEAKHGILF*>** StaticGet___9__386_0()
-		{
-			return (::System::Action_2<::PEEDLCHFAFL*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59D10);
-		}
-
-		static ::System::Action_2<::PEEDLCHFAFL*, ::HIOEAKHGILF*>** StaticGet___9__384_0()
-		{
-			return (::System::Action_2<::PEEDLCHFAFL*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59D18);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59D20);
-		}
-
-		static ::System::Func_2<::PEEDLCHFAFL*, ::System::Boolean>** StaticGet___9__337_0()
-		{
-			return (::System::Func_2<::PEEDLCHFAFL*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59D28);
+			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30EF0);
 		}
 
 		static ::System::Action_1<::PEEDLCHFAFL*>** StaticGet___9__118_0()
 		{
-			return (::System::Action_1<::PEEDLCHFAFL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59D30);
+			return (::System::Action_1<::PEEDLCHFAFL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30EF8);
+		}
+
+		static ::System::Action_2<::PEEDLCHFAFL*, ::HIOEAKHGILF*>** StaticGet___9__386_0()
+		{
+			return (::System::Action_2<::PEEDLCHFAFL*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F00);
+		}
+
+		static ::System::Action_1<::PEEDLCHFAFL*>** StaticGet___9__116_0()
+		{
+			return (::System::Action_1<::PEEDLCHFAFL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F08);
+		}
+
+		static ::System::Func_2<::PEEDLCHFAFL*, ::System::Boolean>** StaticGet___9__337_0()
+		{
+			return (::System::Func_2<::PEEDLCHFAFL*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F10);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F18);
+		}
+
+		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__329_0()
+		{
+			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F20);
+		}
+
+		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__331_0()
+		{
+			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F28);
+		}
+
+		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__335_0()
+		{
+			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F30);
+		}
+
+		static ::System::Action_2<::PEEDLCHFAFL*, ::HIOEAKHGILF*>** StaticGet___9__384_0()
+		{
+			return (::System::Action_2<::PEEDLCHFAFL*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F38);
+		}
+
+		static ::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__339_0()
+		{
+			return (::System::Func_3<::PEEDLCHFAFL*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F40);
 		}
 
 		static ::System::Void _cctor()

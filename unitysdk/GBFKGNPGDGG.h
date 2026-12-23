@@ -8,10 +8,10 @@ class NOEOAMBCKHB;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GBFKGNPGDGG_CKJLCALCLDD_OFFSET UNITYSDK_OFFSET(0x168805A0)
-#define GBFKGNPGDGG_OPJJDLHLLJC_OFFSET UNITYSDK_OFFSET(0x16880B70)
+#define GBFKGNPGDGG_CKJLCALCLDD_OFFSET UNITYSDK_OFFSET(0x17380920)
+#define GBFKGNPGDGG_OPJJDLHLLJC_OFFSET UNITYSDK_OFFSET(0x17380EF0)
 
-inline static constexpr unsigned int GBFKGNPGDGG_TypeDefinitionIndex = 79828;
+inline static constexpr unsigned int GBFKGNPGDGG_TypeDefinitionIndex = 81409;
 
 	class GBFKGNPGDGG : public ::System::Object
 	{

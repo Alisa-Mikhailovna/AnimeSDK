@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueCompositionTypeDisableOperation_TypeDefinitionIndex = 15208;
+	inline static constexpr unsigned int RogueCompositionTypeDisableOperation_TypeDefinitionIndex = 15576;
 
 	enum class RogueCompositionTypeDisableOperation : ::System::Int32
 	{

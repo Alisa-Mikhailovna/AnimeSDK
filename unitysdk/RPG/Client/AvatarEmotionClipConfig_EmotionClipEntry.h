@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarEmotionClipConfig_EmotionClipEntry_TypeDefinitionIndex = 71372;
+	inline static constexpr unsigned int AvatarEmotionClipConfig_EmotionClipEntry_TypeDefinitionIndex = 72578;
 
 	struct alignas(8) AvatarEmotionClipConfig_EmotionClipEntry
 	{

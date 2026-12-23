@@ -5,19 +5,19 @@ class ODOJDFGEKFF;
 namespace RPG::GameCore { class ReleaseEnvProfileForStory; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KGAKHFJEDCM_CTOR_OFFSET UNITYSDK_OFFSET(0xBC5D0E0)
-#define KGAKHFJEDCM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBC5D0F0)
-#define KGAKHFJEDCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC5D130)
-#define KGAKHFJEDCM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBC5D3A0)
-#define KGAKHFJEDCM_TICK_OFFSET UNITYSDK_OFFSET(0xBC5D3F0)
+#define KGAKHFJEDCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC349D90)
+#define KGAKHFJEDCM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC349DA0)
+#define KGAKHFJEDCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC349DE0)
+#define KGAKHFJEDCM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC34A050)
+#define KGAKHFJEDCM_TICK_OFFSET UNITYSDK_OFFSET(0xC34A0A0)
 
-inline static constexpr unsigned int KGAKHFJEDCM_TypeDefinitionIndex = 59638;
+inline static constexpr unsigned int KGAKHFJEDCM_TypeDefinitionIndex = 60772;
 
 	class KGAKHFJEDCM : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ReleaseEnvProfileForStory* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ReleaseEnvProfileForStory* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::ODOJDFGEKFF* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::ODOJDFGEKFF*))((::PBYTE)hIl2Cpp + KGAKHFJEDCM_CTOR_OFFSET))(this, a1, a2);

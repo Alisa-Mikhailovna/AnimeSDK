@@ -4,18 +4,18 @@
 class HNOJGAGPFBG;
 namespace System { class Object; }
 
-#define HNOJGAGPFBG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8DFB50)
-#define HNOJGAGPFBG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8DFB80)
-#define HNOJGAGPFBG___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F8DFB90)
+#define HNOJGAGPFBG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207B5A20)
+#define HNOJGAGPFBG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207B5A50)
+#define HNOJGAGPFBG___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x207B5A60)
 
-inline static constexpr unsigned int HNOJGAGPFBG___c_TypeDefinitionIndex = 29243;
+inline static constexpr unsigned int HNOJGAGPFBG___c_TypeDefinitionIndex = 30003;
 
 	class HNOJGAGPFBG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F3E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26500);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WeaknessFilterType_TypeDefinitionIndex = 25167;
+	inline static constexpr unsigned int WeaknessFilterType_TypeDefinitionIndex = 25824;
 
 	enum class WeaknessFilterType : ::System::Int32
 	{

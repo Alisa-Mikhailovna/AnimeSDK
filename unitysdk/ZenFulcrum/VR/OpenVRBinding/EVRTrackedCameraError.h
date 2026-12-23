@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRTrackedCameraError_TypeDefinitionIndex = 40169;
+	inline static constexpr unsigned int EVRTrackedCameraError_TypeDefinitionIndex = 40828;
 
 	enum class EVRTrackedCameraError : ::System::Int32
 	{

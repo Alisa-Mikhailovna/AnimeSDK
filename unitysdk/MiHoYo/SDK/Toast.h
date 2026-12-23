@@ -7,19 +7,19 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UI { class Text; }
 
-#define MIHOYO_SDK_TOAST_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D16B240)
-#define MIHOYO_SDK_TOAST_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D16BD80)
-#define MIHOYO_SDK_TOAST_CTOR_OFFSET UNITYSDK_OFFSET(0x1D16BD40)
-#define MIHOYO_SDK_TOAST_DELAYHIDE_OFFSET UNITYSDK_OFFSET(0x1D16BC70)
-#define MIHOYO_SDK_TOAST_HIDE_OFFSET UNITYSDK_OFFSET(0x1D16B940)
-#define MIHOYO_SDK_TOAST_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1D16BBB0)
-#define MIHOYO_SDK_TOAST_SHOWPLUGINUI_OFFSET UNITYSDK_OFFSET(0x1D16B410)
-#define MIHOYO_SDK_TOAST_SHOW_OFFSET UNITYSDK_OFFSET(0x1D1569B0)
-#define MIHOYO_SDK_TOAST_START_OFFSET UNITYSDK_OFFSET(0x1D16B370)
+#define MIHOYO_SDK_TOAST_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DFB6910)
+#define MIHOYO_SDK_TOAST_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFB7AE0)
+#define MIHOYO_SDK_TOAST_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB7AA0)
+#define MIHOYO_SDK_TOAST_DELAYHIDE_OFFSET UNITYSDK_OFFSET(0x1DFB79D0)
+#define MIHOYO_SDK_TOAST_HIDE_OFFSET UNITYSDK_OFFSET(0x1DFB76A0)
+#define MIHOYO_SDK_TOAST_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1DFB7910)
+#define MIHOYO_SDK_TOAST_SHOWPLUGINUI_OFFSET UNITYSDK_OFFSET(0x1DFB6B20)
+#define MIHOYO_SDK_TOAST_SHOW_OFFSET UNITYSDK_OFFSET(0x1DFB7040)
+#define MIHOYO_SDK_TOAST_START_OFFSET UNITYSDK_OFFSET(0x1DFB6A80)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Toast_TypeDefinitionIndex = 8237;
+	inline static constexpr unsigned int Toast_TypeDefinitionIndex = 8284;
 
 	class Toast : public ::MiHoYo::SDK::UIElement
 	{
@@ -28,12 +28,12 @@ namespace MiHoYo::SDK
 		::UnityEngine::UI::Text* contentText; // 0x60
 		static ::System::Collections::Generic::List_1<::System::Action*>** StaticGet_sm_autoHideTask()
 		{
-			return (::System::Collections::Generic::List_1<::System::Action*>**)UnitySDK::FromName("MiHoYo.SDK", "Toast")->GetStaticField(0x1EF00);
+			return (::System::Collections::Generic::List_1<::System::Action*>**)UnitySDK::FromName("MiHoYo.SDK", "Toast")->GetStaticField(0x12290);
 		}
 
 		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
 		{
-			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "Toast")->GetStaticField(0x1EF08);
+			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "Toast")->GetStaticField(0x12298);
 		}
 
 		// static const ::System::String* PrefabName; // 0x0

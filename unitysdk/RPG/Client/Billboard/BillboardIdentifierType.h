@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Billboard
 {
-	inline static constexpr unsigned int BillboardIdentifierType_TypeDefinitionIndex = 77303;
+	inline static constexpr unsigned int BillboardIdentifierType_TypeDefinitionIndex = 78547;
 
 	enum class BillboardIdentifierType : ::System::Int32
 	{

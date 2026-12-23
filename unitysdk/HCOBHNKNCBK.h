@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByRankActivatedFromLineup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HCOBHNKNCBK_CTOR_OFFSET UNITYSDK_OFFSET(0x16B6D630)
-#define HCOBHNKNCBK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16B6D660)
+#define HCOBHNKNCBK_CTOR_OFFSET UNITYSDK_OFFSET(0x176D8A00)
+#define HCOBHNKNCBK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x176D8A30)
 
-inline static constexpr unsigned int HCOBHNKNCBK_TypeDefinitionIndex = 55879;
+inline static constexpr unsigned int HCOBHNKNCBK_TypeDefinitionIndex = 57008;
 
 	class HCOBHNKNCBK
 	{

@@ -8,49 +8,49 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_RECHARGESHOPMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE8C32C0)
-#define RPG_CLIENT_RECHARGESHOPMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE8C32F0)
-#define RPG_CLIENT_RECHARGESHOPMODULE___C__GETSHOPGIFTSBYSHOPID_B__37_0_OFFSET UNITYSDK_OFFSET(0xE8C3360)
-#define RPG_CLIENT_RECHARGESHOPMODULE___C__GETSHOPGIFTSBYSHOPID_B__37_1_OFFSET UNITYSDK_OFFSET(0xE8C3370)
-#define RPG_CLIENT_RECHARGESHOPMODULE___C__REQUESTDATA_B__24_0_OFFSET UNITYSDK_OFFSET(0xE8C3300)
-#define RPG_CLIENT_RECHARGESHOPMODULE___C___ONGETRECHARGEGIFTINFOSCRSP_B__32_0_OFFSET UNITYSDK_OFFSET(0xE8C3340)
-#define RPG_CLIENT_RECHARGESHOPMODULE___C___REQUESTDATA_B__26_1_OFFSET UNITYSDK_OFFSET(0xE8C3330)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF2797D0)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF279800)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C__GETSHOPGIFTSBYSHOPID_B__37_0_OFFSET UNITYSDK_OFFSET(0xF279870)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C__GETSHOPGIFTSBYSHOPID_B__37_1_OFFSET UNITYSDK_OFFSET(0xF279880)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C__REQUESTDATA_B__24_0_OFFSET UNITYSDK_OFFSET(0xF279810)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C___ONGETRECHARGEGIFTINFOSCRSP_B__32_0_OFFSET UNITYSDK_OFFSET(0xF279850)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C___REQUESTDATA_B__26_1_OFFSET UNITYSDK_OFFSET(0xF279840)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RechargeShopModule___c_TypeDefinitionIndex = 68734;
+	inline static constexpr unsigned int RechargeShopModule___c_TypeDefinitionIndex = 69935;
 
 	class RechargeShopModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Boolean, ::System::Boolean>** StaticGet___9__26_1()
+		static ::System::Func_2<::JBNGCJJDLHL*, ::System::UInt32>** StaticGet___9__32_0()
 		{
-			return (::System::Func_2<::System::Boolean, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69150);
+			return (::System::Func_2<::JBNGCJJDLHL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x682D0);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::System::Boolean, ::System::Boolean>** StaticGet___9__26_1()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69158);
+			return (::System::Func_2<::System::Boolean, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x682D8);
 		}
 
 		static ::System::Action_1<::System::Boolean>** StaticGet___9__24_0()
 		{
-			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69160);
+			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x682E0);
 		}
 
-		static ::System::Func_2<::JBNGCJJDLHL*, ::System::UInt32>** StaticGet___9__32_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::JBNGCJJDLHL*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69168);
-		}
-
-		static ::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::RPG::Client::RechargeGiftData*>, ::System::UInt32>** StaticGet___9__37_0()
-		{
-			return (::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::RPG::Client::RechargeGiftData*>, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69170);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x682E8);
 		}
 
 		static ::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::RPG::Client::RechargeGiftData*>, ::RPG::Client::RechargeGiftData*>** StaticGet___9__37_1()
 		{
-			return (::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::RPG::Client::RechargeGiftData*>, ::RPG::Client::RechargeGiftData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69178);
+			return (::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::RPG::Client::RechargeGiftData*>, ::RPG::Client::RechargeGiftData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x682F0);
+		}
+
+		static ::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::RPG::Client::RechargeGiftData*>, ::System::UInt32>** StaticGet___9__37_0()
+		{
+			return (::System::Func_2<::System::ValueTuple_2<::System::UInt32, ::RPG::Client::RechargeGiftData*>, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x682F8);
 		}
 
 		static ::System::Void _cctor()

@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTraitEffectIdConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTTRAITEFFECTIDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95A470)
-#define RPG_GAMECORE_GRIDFIGHTTRAITEFFECTIDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95A210)
+#define RPG_GAMECORE_GRIDFIGHTTRAITEFFECTIDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8340B0)
+#define RPG_GAMECORE_GRIDFIGHTTRAITEFFECTIDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F833E50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitEffectIdConfigRow_TypeDefinitionIndex = 13801;
+	inline static constexpr unsigned int GridFightTraitEffectIdConfigRow_TypeDefinitionIndex = 14167;
 
 	class GridFightTraitEffectIdConfigRow : public ::System::Object
 	{

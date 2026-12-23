@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ComponentMode_TypeDefinitionIndex = 45463;
+	inline static constexpr unsigned int ComponentMode_TypeDefinitionIndex = 46291;
 
 	enum class ComponentMode : ::System::Int32
 	{

@@ -5,12 +5,12 @@ namespace RPG::Client { class MonoAnimatorStateSimpleEvent; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_MONOANIMATORSTATESIMPLEEVENT_STATEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BF680)
-#define RPG_CLIENT_MONOANIMATORSTATESIMPLEEVENT_STATEEVENT_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xE1BF620)
+#define RPG_CLIENT_MONOANIMATORSTATESIMPLEEVENT_STATEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xEB71A80)
+#define RPG_CLIENT_MONOANIMATORSTATESIMPLEEVENT_STATEEVENT_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xEB71760)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoAnimatorStateSimpleEvent_StateEvent_TypeDefinitionIndex = 70466;
+	inline static constexpr unsigned int MonoAnimatorStateSimpleEvent_StateEvent_TypeDefinitionIndex = 71668;
 
 	class MonoAnimatorStateSimpleEvent_StateEvent : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class DNCEOOPHIOK;
 namespace System { class Object; }
 
-#define DNCEOOPHIOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4D05D0)
-#define DNCEOOPHIOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D0610)
-#define DNCEOOPHIOK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F4D0620)
+#define DNCEOOPHIOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2039F3D0)
+#define DNCEOOPHIOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2039F410)
+#define DNCEOOPHIOK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2039F420)
 
-inline static constexpr unsigned int DNCEOOPHIOK___c_TypeDefinitionIndex = 34720;
+inline static constexpr unsigned int DNCEOOPHIOK___c_TypeDefinitionIndex = 35478;
 
 	class DNCEOOPHIOK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3B090);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22DB0);
 		}
 
 		static ::System::Void _cctor()

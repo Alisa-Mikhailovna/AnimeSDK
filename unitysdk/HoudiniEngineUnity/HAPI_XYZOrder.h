@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_XYZOrder_TypeDefinitionIndex = 41452;
+	inline static constexpr unsigned int HAPI_XYZOrder_TypeDefinitionIndex = 42110;
 
 	enum class HAPI_XYZOrder : ::System::Int32
 	{

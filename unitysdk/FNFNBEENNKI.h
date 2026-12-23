@@ -3,9 +3,9 @@
 #include "unitysdk/LNOGLCJCKEI.h"
 #include "unitysdk/System/Object.h"
 
-#define FNFNBEENNKI_CTOR_OFFSET UNITYSDK_OFFSET(0x167E1150)
+#define FNFNBEENNKI_CTOR_OFFSET UNITYSDK_OFFSET(0x172D9D20)
 
-inline static constexpr unsigned int FNFNBEENNKI_TypeDefinitionIndex = 79837;
+inline static constexpr unsigned int FNFNBEENNKI_TypeDefinitionIndex = 81418;
 
 	class FNFNBEENNKI : public ::System::Object
 	{

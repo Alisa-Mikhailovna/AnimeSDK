@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TerrainDeformationReceiverMonoPlugin_DeformationLayerSettings.h"
 
-#define RPG_CLIENT_TERRAINDEFORMATIONRECEIVERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xECB7180)
+#define RPG_CLIENT_TERRAINDEFORMATIONRECEIVERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF6AEDB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TerrainDeformationReceiverMonoPlugin_TypeDefinitionIndex = 73011;
+	inline static constexpr unsigned int TerrainDeformationReceiverMonoPlugin_TypeDefinitionIndex = 74222;
 
 	class TerrainDeformationReceiverMonoPlugin
 	{

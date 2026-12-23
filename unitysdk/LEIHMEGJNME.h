@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddWeakness; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LEIHMEGJNME_CTOR_OFFSET UNITYSDK_OFFSET(0xBEEAAF0)
-#define LEIHMEGJNME_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEEAB90)
+#define LEIHMEGJNME_CTOR_OFFSET UNITYSDK_OFFSET(0xC639D70)
+#define LEIHMEGJNME_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC639E10)
 
-inline static constexpr unsigned int LEIHMEGJNME_TypeDefinitionIndex = 55996;
+inline static constexpr unsigned int LEIHMEGJNME_TypeDefinitionIndex = 57125;
 
 	class LEIHMEGJNME
 	{

@@ -4,7 +4,7 @@ namespace UnityEngine { class Texture; }
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DLSSPass_ViewResources_TypeDefinitionIndex = 38484;
+	inline static constexpr unsigned int DLSSPass_ViewResources_TypeDefinitionIndex = 39144;
 
 	struct alignas(8) DLSSPass_ViewResources
 	{

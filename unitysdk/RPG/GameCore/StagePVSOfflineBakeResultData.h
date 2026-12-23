@@ -8,12 +8,12 @@ namespace RPG::GameCore { class StagePVSOfflineSceneItemInfo; }
 namespace RPG::GameCore { class StagePVSOfflineVolumeResult; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STAGEPVSOFFLINEBAKERESULTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED23DF0)
-#define RPG_GAMECORE_STAGEPVSOFFLINEBAKERESULTDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED23B80)
+#define RPG_GAMECORE_STAGEPVSOFFLINEBAKERESULTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6BBE0)
+#define RPG_GAMECORE_STAGEPVSOFFLINEBAKERESULTDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6B970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StagePVSOfflineBakeResultData_TypeDefinitionIndex = 19377;
+	inline static constexpr unsigned int StagePVSOfflineBakeResultData_TypeDefinitionIndex = 20004;
 
 	class StagePVSOfflineBakeResultData : public ::RPG::GameCore::JsonConfig
 	{

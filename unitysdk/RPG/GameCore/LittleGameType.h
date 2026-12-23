@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameType_TypeDefinitionIndex = 18998;
+	inline static constexpr unsigned int LittleGameType_TypeDefinitionIndex = 19618;
 
 	enum class LittleGameType : ::System::Int32
 	{
@@ -24,5 +24,6 @@ namespace RPG::GameCore
 		RoadRash = 461,
 		MarbleCoopBoss = 462,
 		ComicDessert = 471,
+		BangbooVsChenling = 481,
 	};
 }

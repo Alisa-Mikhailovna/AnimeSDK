@@ -7,21 +7,22 @@ namespace Entitas { class IEntity; }
 namespace RPG::GameCore { class LittleGameBaseEventAction; }
 namespace System { class String; }
 
-#define KMGHEKCKAAP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAB4C40)
-#define KMGHEKCKAAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB4CB0)
+#define KMGHEKCKAAP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E904E20)
+#define KMGHEKCKAAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E904E90)
 
-inline static constexpr unsigned int KMGHEKCKAAP_TypeDefinitionIndex = 42990;
+inline static constexpr unsigned int KMGHEKCKAAP_TypeDefinitionIndex = 43636;
 
 	class KMGHEKCKAAP : public ::System::Object
 	{
 	public:
-		::RPG::GCFreeClosure::ClosureEvent_2<::Entitas::IEntity*, ::NDNNILEFPHG*> ECIECIEAMOK; // 0x10
-		::System::Byte _padding0[0x8];
+		::System::String* OEPLADOIMOC; // 0x10
+		::Il2CppArray<::RPG::GameCore::LittleGameBaseEventAction*>* GGHCKBHGHFC; // 0x18
 		::NDNNILEFPHG* NNACKOBKFGE; // 0x20
-		::System::String* OEPLADOIMOC; // 0x28
-		::Il2CppArray<::RPG::GameCore::LittleGameBaseEventAction*>* GGHCKBHGHFC; // 0x30
-		::System::Single PNJEGPAFNCI; // 0x38
-		::System::Boolean KAGICIAJEEA; // 0x3C
+		::RPG::GCFreeClosure::ClosureEvent_2<::Entitas::IEntity*, ::NDNNILEFPHG*> ECIECIEAMOK; // 0x28
+		::System::Byte _padding0[0x8];
+		::System::Boolean KAGICIAJEEA; // 0x38
+		::System::Byte _padding1[0x3];
+		::System::Single PNJEGPAFNCI; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KMGHEKCKAAP_CTOR_OFFSET))(this);

@@ -5,19 +5,19 @@
 namespace RPG::GameCore { class SetDynamicValueByMultiModifierValueSum; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKNOBEPIMJN_CTOR_OFFSET UNITYSDK_OFFSET(0xCC196D0)
-#define PKNOBEPIMJN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC197A0)
-#define PKNOBEPIMJN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC197E0)
-#define PKNOBEPIMJN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC1A130)
-#define PKNOBEPIMJN_TICK_OFFSET UNITYSDK_OFFSET(0xCC1A180)
+#define PKNOBEPIMJN_CTOR_OFFSET UNITYSDK_OFFSET(0xD43F170)
+#define PKNOBEPIMJN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD43F240)
+#define PKNOBEPIMJN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD43F280)
+#define PKNOBEPIMJN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD43FBC0)
+#define PKNOBEPIMJN_TICK_OFFSET UNITYSDK_OFFSET(0xD43FC10)
 
-inline static constexpr unsigned int PKNOBEPIMJN_TypeDefinitionIndex = 56644;
+inline static constexpr unsigned int PKNOBEPIMJN_TypeDefinitionIndex = 57773;
 
 	class PKNOBEPIMJN : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetDynamicValueByMultiModifierValueSum* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetDynamicValueByMultiModifierValueSum* OFKGLJOAMLD; // 0x20
 		::RPG::GameCore::StringHash DIJHOMCLPEG; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetDynamicValueByMultiModifierValueSum* a2)
 		{

@@ -4,18 +4,18 @@
 class BACPIBIJPPH;
 namespace System { class Object; }
 
-#define BACPIBIJPPH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA6B160)
-#define BACPIBIJPPH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA6B1A0)
-#define BACPIBIJPPH___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FA6B1B0)
+#define BACPIBIJPPH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209379E0)
+#define BACPIBIJPPH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20937A20)
+#define BACPIBIJPPH___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20937A30)
 
-inline static constexpr unsigned int BACPIBIJPPH___c_TypeDefinitionIndex = 27183;
+inline static constexpr unsigned int BACPIBIJPPH___c_TypeDefinitionIndex = 27901;
 
 	class BACPIBIJPPH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E3C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x361A0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,10 +4,10 @@
 namespace RPG::Client { class ScheduleData; }
 namespace System { class Action; }
 
-#define BFBKEIJIFEL___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB7E8130)
-#define BFBKEIJIFEL___C__DISPLAYCLASS6_0__REGISTERSCHEDULECLOSEWATCH_B__0_OFFSET UNITYSDK_OFFSET(0xB7E9000)
+#define BFBKEIJIFEL___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF08E40)
+#define BFBKEIJIFEL___C__DISPLAYCLASS6_0__REGISTERSCHEDULECLOSEWATCH_B__0_OFFSET UNITYSDK_OFFSET(0xBF09D00)
 
-inline static constexpr unsigned int BFBKEIJIFEL___c__DisplayClass6_0_TypeDefinitionIndex = 68650;
+inline static constexpr unsigned int BFBKEIJIFEL___c__DisplayClass6_0_TypeDefinitionIndex = 69851;
 
 	class BFBKEIJIFEL___c__DisplayClass6_0 : public ::System::Object
 	{

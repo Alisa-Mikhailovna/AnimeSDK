@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CriWare/CriAtomExAcf_AisacGraphType.h"
 
-#define CRIWARE_CRIATOMEXACF_AISACGRAPHINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x305D6F0)
+#define CRIWARE_CRIATOMEXACF_AISACGRAPHINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3085DF0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAcf_AisacGraphInfo_TypeDefinitionIndex = 41009;
+	inline static constexpr unsigned int CriAtomExAcf_AisacGraphInfo_TypeDefinitionIndex = 41667;
 
 	struct alignas(4) CriAtomExAcf_AisacGraphInfo
 	{

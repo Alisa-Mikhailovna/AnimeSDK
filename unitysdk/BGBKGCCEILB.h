@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class AdventureMonsterTriggerMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BGBKGCCEILB_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFE180)
-#define BGBKGCCEILB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBAFE190)
-#define BGBKGCCEILB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAFE1D0)
-#define BGBKGCCEILB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBAFE550)
-#define BGBKGCCEILB_TICK_OFFSET UNITYSDK_OFFSET(0xBAFE640)
+#define BGBKGCCEILB_CTOR_OFFSET UNITYSDK_OFFSET(0xC20BBA0)
+#define BGBKGCCEILB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC20BBB0)
+#define BGBKGCCEILB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC20BBF0)
+#define BGBKGCCEILB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC20BF70)
+#define BGBKGCCEILB_TICK_OFFSET UNITYSDK_OFFSET(0xC20C060)
 
-inline static constexpr unsigned int BGBKGCCEILB_TypeDefinitionIndex = 59143;
+inline static constexpr unsigned int BGBKGCCEILB_TypeDefinitionIndex = 60275;
 
 	class BGBKGCCEILB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::AdventureMonsterTriggerMove* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::AdventureMonsterTriggerMove* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdventureMonsterTriggerMove* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AdventureMonsterTriggerMove*))((::PBYTE)hIl2Cpp + BGBKGCCEILB_CTOR_OFFSET))(this, a1, a2);

@@ -14,12 +14,12 @@ namespace RPG::GameCore { class StageVolumeConfigV2; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_STAGEREGIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED259F0)
-#define RPG_GAMECORE_STAGEREGIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED25600)
+#define RPG_GAMECORE_STAGEREGIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6D7E0)
+#define RPG_GAMECORE_STAGEREGIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6D3F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageRegionConfig_TypeDefinitionIndex = 19384;
+	inline static constexpr unsigned int StageRegionConfig_TypeDefinitionIndex = 20011;
 
 	class StageRegionConfig : public ::RPG::GameCore::JsonConfig
 	{

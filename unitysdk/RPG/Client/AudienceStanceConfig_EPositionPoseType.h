@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudienceStanceConfig_EPositionPoseType_TypeDefinitionIndex = 71112;
+	inline static constexpr unsigned int AudienceStanceConfig_EPositionPoseType_TypeDefinitionIndex = 72318;
 
 	enum class AudienceStanceConfig_EPositionPoseType : ::System::Int32
 	{

@@ -6,25 +6,25 @@ namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace UnityEngine { class Component; }
 namespace UnityEngine { class Object; }
 
-#define UNITYENGINE_FORMATS_ALEMBIC_UTIL_ALEMBICRECORDER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20432430)
-#define UNITYENGINE_FORMATS_ALEMBIC_UTIL_ALEMBICRECORDER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20432470)
-#define UNITYENGINE_FORMATS_ALEMBIC_UTIL_ALEMBICRECORDER___C__GETTARGETS_B__35_0_OFFSET UNITYSDK_OFFSET(0x20432480)
+#define UNITYENGINE_FORMATS_ALEMBIC_UTIL_ALEMBICRECORDER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x21329990)
+#define UNITYENGINE_FORMATS_ALEMBIC_UTIL_ALEMBICRECORDER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x213299D0)
+#define UNITYENGINE_FORMATS_ALEMBIC_UTIL_ALEMBICRECORDER___C__GETTARGETS_B__35_0_OFFSET UNITYSDK_OFFSET(0x213299E0)
 
 namespace UnityEngine::Formats::Alembic::Util
 {
-	inline static constexpr unsigned int AlembicRecorder___c_TypeDefinitionIndex = 46806;
+	inline static constexpr unsigned int AlembicRecorder___c_TypeDefinitionIndex = 47634;
 
 	class AlembicRecorder___c : public ::System::Object
 	{
 	public:
-		static ::System::Converter_2<::UnityEngine::Object*, ::UnityEngine::Component*>** StaticGet___9__35_0()
-		{
-			return (::System::Converter_2<::UnityEngine::Object*, ::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.Formats.Alembic.Util", "<>c")->GetStaticField(0x12790);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.Formats.Alembic.Util", "<>c")->GetStaticField(0x12798);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.Formats.Alembic.Util", "<>c")->GetStaticField(0x62140);
+		}
+
+		static ::System::Converter_2<::UnityEngine::Object*, ::UnityEngine::Component*>** StaticGet___9__35_0()
+		{
+			return (::System::Converter_2<::UnityEngine::Object*, ::UnityEngine::Component*>**)UnitySDK::FromName("UnityEngine.Formats.Alembic.Util", "<>c")->GetStaticField(0x62148);
 		}
 
 		static ::System::Void _cctor()

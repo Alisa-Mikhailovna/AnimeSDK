@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int AsyncReactiveProperty_1_WaitAsyncSource___c_TypeDefinitionIndex = 39051;
+	inline static constexpr unsigned int AsyncReactiveProperty_1_WaitAsyncSource___c_TypeDefinitionIndex = 39710;
 
 	template <typename T>
 	class AsyncReactiveProperty_1_WaitAsyncSource___c : public ::System::Object

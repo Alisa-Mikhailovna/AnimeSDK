@@ -8,11 +8,11 @@ class EAGPPDDBBIM;
 class JKOOAIOBGHP;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define OAHGJEPDPED_CLPGLOKIECN_OFFSET UNITYSDK_OFFSET(0xC6203F0)
-#define OAHGJEPDPED_CTOR_OFFSET UNITYSDK_OFFSET(0xC6206B0)
-#define OAHGJEPDPED_TRYSELECT_OFFSET UNITYSDK_OFFSET(0xC620050)
+#define OAHGJEPDPED_CLPGLOKIECN_OFFSET UNITYSDK_OFFSET(0xCDE69E0)
+#define OAHGJEPDPED_CTOR_OFFSET UNITYSDK_OFFSET(0xCDE6CA0)
+#define OAHGJEPDPED_TRYSELECT_OFFSET UNITYSDK_OFFSET(0xCDE6640)
 
-inline static constexpr unsigned int OAHGJEPDPED_TypeDefinitionIndex = 80074;
+inline static constexpr unsigned int OAHGJEPDPED_TypeDefinitionIndex = 81655;
 
 	class OAHGJEPDPED : public ::System::Object
 	{

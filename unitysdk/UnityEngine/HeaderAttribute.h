@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 namespace System { class String; }
 
-#define UNITYENGINE_HEADERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x206A3AB0)
+#define UNITYENGINE_HEADERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2159BEA0)
 
 namespace UnityEngine
 {

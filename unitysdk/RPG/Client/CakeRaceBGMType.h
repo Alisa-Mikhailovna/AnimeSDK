@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceBGMType_TypeDefinitionIndex = 64434;
+	inline static constexpr unsigned int CakeRaceBGMType_TypeDefinitionIndex = 65616;
 
 	enum class CakeRaceBGMType : ::System::Int32
 	{

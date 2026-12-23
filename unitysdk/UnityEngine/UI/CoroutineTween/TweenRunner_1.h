@@ -6,7 +6,7 @@ namespace UnityEngine { class MonoBehaviour; }
 
 namespace UnityEngine::UI::CoroutineTween
 {
-	inline static constexpr unsigned int TweenRunner_1_TypeDefinitionIndex = 6912;
+	inline static constexpr unsigned int TweenRunner_1_TypeDefinitionIndex = 6925;
 
 	template <typename T>
 	class TweenRunner_1 : public ::System::Object

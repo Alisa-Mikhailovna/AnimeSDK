@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_ParameterModifier_ModifierAction_TypeDefinitionIndex = 41525;
+	inline static constexpr unsigned int HEU_ParameterModifier_ModifierAction_TypeDefinitionIndex = 42183;
 
 	enum class HEU_ParameterModifier_ModifierAction : ::System::Int32
 	{

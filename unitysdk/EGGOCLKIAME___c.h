@@ -4,18 +4,18 @@
 class EGGOCLKIAME;
 namespace System { class Object; }
 
-#define EGGOCLKIAME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F576AC0)
-#define EGGOCLKIAME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F576B00)
-#define EGGOCLKIAME___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F576B10)
+#define EGGOCLKIAME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20446AF0)
+#define EGGOCLKIAME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20446B30)
+#define EGGOCLKIAME___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20446B40)
 
-inline static constexpr unsigned int EGGOCLKIAME___c_TypeDefinitionIndex = 33489;
+inline static constexpr unsigned int EGGOCLKIAME___c_TypeDefinitionIndex = 34247;
 
 	class EGGOCLKIAME___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53200);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x329C0);
 		}
 
 		static ::System::Void _cctor()

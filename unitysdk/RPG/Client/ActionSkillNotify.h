@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_CLIENT_ACTIONSKILLNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0xCCEE290)
+#define RPG_CLIENT_ACTIONSKILLNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0xD55D970)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActionSkillNotify_TypeDefinitionIndex = 74433;
+	inline static constexpr unsigned int ActionSkillNotify_TypeDefinitionIndex = 75644;
 
 	class ActionSkillNotify : public ::System::Object
 	{

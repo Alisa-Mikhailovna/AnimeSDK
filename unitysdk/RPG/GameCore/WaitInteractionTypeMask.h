@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitInteractionTypeMask_TypeDefinitionIndex = 24944;
+	inline static constexpr unsigned int WaitInteractionTypeMask_TypeDefinitionIndex = 25598;
 
 	enum class WaitInteractionTypeMask : ::System::UInt32
 	{

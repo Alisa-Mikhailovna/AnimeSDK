@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_LISTGOODSINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D01D200)
+#define MIHOYO_SDK_LISTGOODSINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE577C0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ListGoodsInfo_TypeDefinitionIndex = 7600;
+	inline static constexpr unsigned int ListGoodsInfo_TypeDefinitionIndex = 7615;
 
 	class ListGoodsInfo : public ::System::Object
 	{

@@ -5,23 +5,23 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define EMAFOGNODKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1647A510)
-#define EMAFOGNODKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1647A540)
-#define EMAFOGNODKM___C___REFRESHHUDACTIVESTATE_B__55_0_OFFSET UNITYSDK_OFFSET(0x1647A550)
+#define EMAFOGNODKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16F3E180)
+#define EMAFOGNODKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16F3E1B0)
+#define EMAFOGNODKM___C___REFRESHHUDACTIVESTATE_B__55_0_OFFSET UNITYSDK_OFFSET(0x16F3E1C0)
 
-inline static constexpr unsigned int EMAFOGNODKM___c_TypeDefinitionIndex = 73829;
+inline static constexpr unsigned int EMAFOGNODKM___c_TypeDefinitionIndex = 75040;
 
 	class EMAFOGNODKM___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27D20);
-		}
-
 		static ::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>** StaticGet___9__55_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27D28);
+			return (::System::Func_2<::RPG::GameCore::GameEntity*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B90);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B98);
 		}
 
 		static ::System::Void _cctor()

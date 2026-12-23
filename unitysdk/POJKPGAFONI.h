@@ -6,24 +6,25 @@ namespace RPG::GameCore { class QuestProgressChangeListener; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define POJKPGAFONI_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA02F0)
-#define POJKPGAFONI_DFJAMCIAJPP_OFFSET UNITYSDK_OFFSET(0xCCA0570)
-#define POJKPGAFONI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCCA0600)
-#define POJKPGAFONI_NPKJMIHJACM_OFFSET UNITYSDK_OFFSET(0xCCA0900)
-#define POJKPGAFONI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA0310)
-#define POJKPGAFONI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCCA04B0)
-#define POJKPGAFONI_TICK_OFFSET UNITYSDK_OFFSET(0xCCA0760)
+#define POJKPGAFONI_CTOR_OFFSET UNITYSDK_OFFSET(0xD4CC180)
+#define POJKPGAFONI_DFJAMCIAJPP_OFFSET UNITYSDK_OFFSET(0xD4CC3C0)
+#define POJKPGAFONI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD4CC470)
+#define POJKPGAFONI_NPKJMIHJACM_OFFSET UNITYSDK_OFFSET(0xD4CC6F0)
+#define POJKPGAFONI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4CC1A0)
+#define POJKPGAFONI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD4CC370)
+#define POJKPGAFONI_TICK_OFFSET UNITYSDK_OFFSET(0xD4CC550)
 
-inline static constexpr unsigned int POJKPGAFONI_TypeDefinitionIndex = 59626;
+inline static constexpr unsigned int POJKPGAFONI_TypeDefinitionIndex = 60760;
 
 	class POJKPGAFONI : public ::GELIALJDFBL
 	{
 	public:
-		::GELIALJDFBL* MJOEBIHKEIG; // 0x18
-		::RPG::GameCore::QuestProgressChangeListener* IGHAHBNLIJA; // 0x20
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x28
-		::System::UInt32 AIDHKEPNBKJ; // 0x30
-		::System::Boolean BJIMNGNKDGD; // 0x34
+		::RPG::GameCore::QuestProgressChangeListener* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
+		::GELIALJDFBL* MJOEBIHKEIG; // 0x28
+		::System::Boolean BJIMNGNKDGD; // 0x30
+		::System::Byte _padding0[0x3];
+		::System::UInt32 AIDHKEPNBKJ; // 0x34
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::QuestProgressChangeListener* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::QuestProgressChangeListener*))((::PBYTE)hIl2Cpp + POJKPGAFONI_CTOR_OFFSET))(this, a1, a2);

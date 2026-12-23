@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroGunPlayPuzzleSetupStartupMode; }
 
-#define FGLJNDGCANK_CTOR_OFFSET UNITYSDK_OFFSET(0x16687DD0)
-#define FGLJNDGCANK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16687E00)
+#define FGLJNDGCANK_CTOR_OFFSET UNITYSDK_OFFSET(0x171B5E50)
+#define FGLJNDGCANK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171B5E80)
 
-inline static constexpr unsigned int FGLJNDGCANK_TypeDefinitionIndex = 60230;
+inline static constexpr unsigned int FGLJNDGCANK_TypeDefinitionIndex = 61366;
 
 	class FGLJNDGCANK
 	{

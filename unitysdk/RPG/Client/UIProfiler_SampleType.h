@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIProfiler_SampleType_TypeDefinitionIndex = 75293;
+	inline static constexpr unsigned int UIProfiler_SampleType_TypeDefinitionIndex = 76525;
 
 	enum class UIProfiler_SampleType : ::System::Int32
 	{

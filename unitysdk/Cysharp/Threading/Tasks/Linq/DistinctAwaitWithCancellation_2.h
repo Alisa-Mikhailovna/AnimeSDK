@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int DistinctAwaitWithCancellation_2_TypeDefinitionIndex = 46371;
+	inline static constexpr unsigned int DistinctAwaitWithCancellation_2_TypeDefinitionIndex = 47199;
 
 	template <typename T1, typename T2>
 	class DistinctAwaitWithCancellation_2 : public ::System::Object

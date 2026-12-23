@@ -4,7 +4,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int HmdRect2_t_TypeDefinitionIndex = 40203;
+	inline static constexpr unsigned int HmdRect2_t_TypeDefinitionIndex = 40862;
 
 	struct alignas(4) HmdRect2_t
 	{

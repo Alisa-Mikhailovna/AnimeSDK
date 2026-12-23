@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchLastKillTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NPHAAPHFGEE_CTOR_OFFSET UNITYSDK_OFFSET(0xC5ED310)
-#define NPHAAPHFGEE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5ED380)
+#define NPHAAPHFGEE_CTOR_OFFSET UNITYSDK_OFFSET(0xCDAE6A0)
+#define NPHAAPHFGEE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCDAE710)
 
-inline static constexpr unsigned int NPHAAPHFGEE_TypeDefinitionIndex = 60401;
+inline static constexpr unsigned int NPHAAPHFGEE_TypeDefinitionIndex = 61537;
 
 	class NPHAAPHFGEE
 	{

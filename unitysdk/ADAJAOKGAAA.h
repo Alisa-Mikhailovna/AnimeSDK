@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define ADAJAOKGAAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D702F40)
+#define ADAJAOKGAAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E545E40)
 
-inline static constexpr unsigned int ADAJAOKGAAA_TypeDefinitionIndex = 37986;
+inline static constexpr unsigned int ADAJAOKGAAA_TypeDefinitionIndex = 38646;
 
 	class ADAJAOKGAAA : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define CRIWARE_CRIATOMEXACF_SELECTORLABELINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x305D8E0)
+#define CRIWARE_CRIATOMEXACF_SELECTORLABELINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3085FE0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAcf_SelectorLabelInfo_TypeDefinitionIndex = 41013;
+	inline static constexpr unsigned int CriAtomExAcf_SelectorLabelInfo_TypeDefinitionIndex = 41671;
 
 	struct alignas(8) CriAtomExAcf_SelectorLabelInfo
 	{

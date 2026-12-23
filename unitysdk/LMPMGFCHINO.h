@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetLoopHitFeatureParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMPMGFCHINO_CTOR_OFFSET UNITYSDK_OFFSET(0xC030900)
-#define LMPMGFCHINO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC030930)
+#define LMPMGFCHINO_CTOR_OFFSET UNITYSDK_OFFSET(0xC79D6C0)
+#define LMPMGFCHINO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC79D6F0)
 
-inline static constexpr unsigned int LMPMGFCHINO_TypeDefinitionIndex = 53603;
+inline static constexpr unsigned int LMPMGFCHINO_TypeDefinitionIndex = 54716;
 
 	class LMPMGFCHINO
 	{

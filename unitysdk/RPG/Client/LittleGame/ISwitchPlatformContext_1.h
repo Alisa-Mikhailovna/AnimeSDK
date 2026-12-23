@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ISwitchPlatformContext_1_TypeDefinitionIndex = 43751;
+	inline static constexpr unsigned int ISwitchPlatformContext_1_TypeDefinitionIndex = 44405;
 
 	template <typename T>
 	class ISwitchPlatformContext_1

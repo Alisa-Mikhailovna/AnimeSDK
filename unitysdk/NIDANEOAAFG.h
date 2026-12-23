@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTurnOwnerHasActionInTurn; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NIDANEOAAFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC4C2540)
-#define NIDANEOAAFG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4C2570)
+#define NIDANEOAAFG_CTOR_OFFSET UNITYSDK_OFFSET(0xCC6D7E0)
+#define NIDANEOAAFG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC6D810)
 
-inline static constexpr unsigned int NIDANEOAAFG_TypeDefinitionIndex = 55896;
+inline static constexpr unsigned int NIDANEOAAFG_TypeDefinitionIndex = 57025;
 
 	class NIDANEOAAFG
 	{

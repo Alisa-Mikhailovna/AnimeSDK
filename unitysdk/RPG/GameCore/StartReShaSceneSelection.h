@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class StartReShaSceneSelection; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_STARTRESHASCENESELECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2FB50)
-#define RPG_GAMECORE_STARTRESHASCENESELECTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED2FB60)
-#define RPG_GAMECORE_STARTRESHASCENESELECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED2FB20)
+#define RPG_GAMECORE_STARTRESHASCENESELECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC78510)
+#define RPG_GAMECORE_STARTRESHASCENESELECTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC78520)
+#define RPG_GAMECORE_STARTRESHASCENESELECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC784E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StartReShaSceneSelection_TypeDefinitionIndex = 22433;
+	inline static constexpr unsigned int StartReShaSceneSelection_TypeDefinitionIndex = 23080;
 
 	class StartReShaSceneSelection : public ::RPG::GameCore::TaskConfig
 	{

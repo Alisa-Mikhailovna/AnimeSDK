@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class BLBHACNKKFC;
 
-#define JMOHIGODILA_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9ED70)
-#define JMOHIGODILA_GET_NOTIFY_OFFSET UNITYSDK_OFFSET(0xBA9ED60)
+#define JMOHIGODILA_CTOR_OFFSET UNITYSDK_OFFSET(0xC18F8F0)
+#define JMOHIGODILA_GET_NOTIFY_OFFSET UNITYSDK_OFFSET(0xC18F8E0)
 
-inline static constexpr unsigned int JMOHIGODILA_TypeDefinitionIndex = 78385;
+inline static constexpr unsigned int JMOHIGODILA_TypeDefinitionIndex = 79630;
 
 	class JMOHIGODILA : public ::System::Object
 	{

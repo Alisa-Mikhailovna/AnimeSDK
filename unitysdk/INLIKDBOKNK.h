@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByAllowInstantKill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define INLIKDBOKNK_CTOR_OFFSET UNITYSDK_OFFSET(0xB827D70)
-#define INLIKDBOKNK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB827DA0)
+#define INLIKDBOKNK_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB0A90)
+#define INLIKDBOKNK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEB0AC0)
 
-inline static constexpr unsigned int INLIKDBOKNK_TypeDefinitionIndex = 55642;
+inline static constexpr unsigned int INLIKDBOKNK_TypeDefinitionIndex = 56771;
 
 	class INLIKDBOKNK
 	{

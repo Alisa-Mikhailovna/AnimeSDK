@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleEntitySkillLevelWhiteBoxData; }
 
-#define RPG_GAMECORE_BATTLEENTITYSKILLLEVELWHITEBOXDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E666760)
-#define RPG_GAMECORE_BATTLEENTITYSKILLLEVELWHITEBOXDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E666600)
+#define RPG_GAMECORE_BATTLEENTITYSKILLLEVELWHITEBOXDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F514FF0)
+#define RPG_GAMECORE_BATTLEENTITYSKILLLEVELWHITEBOXDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F514E90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleEntitySkillLevelWhiteBoxData_TypeDefinitionIndex = 23172;
+	inline static constexpr unsigned int BattleEntitySkillLevelWhiteBoxData_TypeDefinitionIndex = 23820;
 
 	class BattleEntitySkillLevelWhiteBoxData : public ::RPG::GameCore::JsonConfig
 	{

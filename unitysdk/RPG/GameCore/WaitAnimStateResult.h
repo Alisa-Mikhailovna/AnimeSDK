@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitAnimStateResult_TypeDefinitionIndex = 58401;
+	inline static constexpr unsigned int WaitAnimStateResult_TypeDefinitionIndex = 59532;
 
 	enum class WaitAnimStateResult : ::System::Int32
 	{

@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ROGUETOURNPERSONASTYLEEXPCHANGEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEA9E1B0)
+#define RPG_CLIENT_ROGUETOURNPERSONASTYLEEXPCHANGEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF45B370)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournPersonaStyleExpChangeParam_TypeDefinitionIndex = 68988;
+	inline static constexpr unsigned int RogueTournPersonaStyleExpChangeParam_TypeDefinitionIndex = 70189;
 
 	class RogueTournPersonaStyleExpChangeParam : public ::System::Object
 	{
 	public:
 		::System::UInt32 NewExp; // 0x10
 		::System::UInt32 NewLevel; // 0x14
-		::System::UInt32 OldExp; // 0x18
-		::System::Int32 DeltaExp; // 0x1C
+		::System::Int32 DeltaExp; // 0x18
+		::System::UInt32 OldExp; // 0x1C
 		::System::UInt32 OldLevel; // 0x20
 		::System::Void _ctor()
 		{

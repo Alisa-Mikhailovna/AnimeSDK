@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ValueFromVariateType_TypeDefinitionIndex = 18383;
+	inline static constexpr unsigned int ValueFromVariateType_TypeDefinitionIndex = 19003;
 
 	enum class ValueFromVariateType : ::System::Int32
 	{

@@ -1,22 +1,22 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HNJJNHPFBGO_TypeDefinitionIndex = 33247;
+inline static constexpr unsigned int HNJJNHPFBGO_TypeDefinitionIndex = 34005;
 
 	enum class HNJJNHPFBGO : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		CFHHFHMGAGL = 927,
-		PJEHEOLCFCF = 948,
-		BMAEEOHLFLO = 970,
-		CCMMJODPCJB = 919,
-		OKMJKNLLHKP = 959,
-		POAMGCLPCAF = 918,
-		IKABMLMGLHN = 952,
-		JIJBFNKJHIJ = 935,
-		OJKCEKKDLEL = 947,
-		MNGGMLBGPOO = 987,
-		EEHHGFOMFAD = 906,
-		OIHECCNGJKO = 931,
-		HMHBBKILIFK = 974,
+		OKMJKNLLHKP = 907,
+		EEHHGFOMFAD = 926,
+		CCMMJODPCJB = 954,
+		CFHHFHMGAGL = 908,
+		IKABMLMGLHN = 981,
+		JIJBFNKJHIJ = 943,
+		BMAEEOHLFLO = 978,
+		OJKCEKKDLEL = 969,
+		POAMGCLPCAF = 991,
+		PJEHEOLCFCF = 904,
+		HMHBBKILIFK = 983,
+		MNGGMLBGPOO = 942,
+		OIHECCNGJKO = 996,
 	};

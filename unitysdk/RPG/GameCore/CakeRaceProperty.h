@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceProperty_TypeDefinitionIndex = 18486;
+	inline static constexpr unsigned int CakeRaceProperty_TypeDefinitionIndex = 19106;
 
 	enum class CakeRaceProperty : ::System::Int32
 	{

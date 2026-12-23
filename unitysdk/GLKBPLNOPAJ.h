@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GLKBPLNOPAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16A3E160)
+#define GLKBPLNOPAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1755AC80)
 
-inline static constexpr unsigned int GLKBPLNOPAJ_TypeDefinitionIndex = 79833;
+inline static constexpr unsigned int GLKBPLNOPAJ_TypeDefinitionIndex = 81414;
 
 	class GLKBPLNOPAJ : public ::System::Object
 	{

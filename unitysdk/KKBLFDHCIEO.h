@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class HDJIGMBHENE;
 
-#define KKBLFDHCIEO_CTOR_OFFSET UNITYSDK_OFFSET(0xBCFD2A0)
-#define KKBLFDHCIEO_DEGFEAHKFCG_OFFSET UNITYSDK_OFFSET(0xBCFD1A0)
+#define KKBLFDHCIEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F8F90)
+#define KKBLFDHCIEO_DEGFEAHKFCG_OFFSET UNITYSDK_OFFSET(0xC3F8E90)
 
-inline static constexpr unsigned int KKBLFDHCIEO_TypeDefinitionIndex = 62553;
+inline static constexpr unsigned int KKBLFDHCIEO_TypeDefinitionIndex = 63714;
 
 	class KKBLFDHCIEO : public ::System::Object
 	{

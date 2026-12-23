@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueAdvRoomCandyCrashPropInfo; }
 
-#define RPG_GAMECORE_ROGUEADVROOMCANDYCRASHPROPINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBEC890)
-#define RPG_GAMECORE_ROGUEADVROOMCANDYCRASHPROPINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBEC740)
+#define RPG_GAMECORE_ROGUEADVROOMCANDYCRASHPROPINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA93B30)
+#define RPG_GAMECORE_ROGUEADVROOMCANDYCRASHPROPINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA939E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueAdvRoomCandyCrashPropInfo_TypeDefinitionIndex = 18058;
+	inline static constexpr unsigned int RogueAdvRoomCandyCrashPropInfo_TypeDefinitionIndex = 18678;
 
 	class RogueAdvRoomCandyCrashPropInfo : public ::RPG::GameCore::JsonConfig
 	{

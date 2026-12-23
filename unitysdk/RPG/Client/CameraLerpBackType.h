@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraLerpBackType_TypeDefinitionIndex = 71594;
+	inline static constexpr unsigned int CameraLerpBackType_TypeDefinitionIndex = 72800;
 
 	enum class CameraLerpBackType : ::System::Int32
 	{

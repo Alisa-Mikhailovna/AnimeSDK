@@ -6,10 +6,10 @@ class FCOEMCEDLNL;
 class FPHEGOFOLFM;
 namespace System { class String; }
 
-#define FPHEGOFOLFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFF5700)
-#define FPHEGOFOLFM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFF55C0)
+#define FPHEGOFOLFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE75050)
+#define FPHEGOFOLFM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE74F10)
 
-inline static constexpr unsigned int FPHEGOFOLFM_TypeDefinitionIndex = 11680;
+inline static constexpr unsigned int FPHEGOFOLFM_TypeDefinitionIndex = 12043;
 
 	class FPHEGOFOLFM : public ::System::Object
 	{

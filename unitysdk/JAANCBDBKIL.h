@@ -12,12 +12,12 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JAANCBDBKIL_GHCCGDNOGKF_OFFSET UNITYSDK_OFFSET(0xB86FB70)
-#define JAANCBDBKIL_IFEFFDKMLMH_OFFSET UNITYSDK_OFFSET(0xB86F610)
-#define JAANCBDBKIL_JKOJDDMPDLK_OFFSET UNITYSDK_OFFSET(0xB86F150)
-#define JAANCBDBKIL_LKCNAHIAMOM_OFFSET UNITYSDK_OFFSET(0xB86EB10)
+#define JAANCBDBKIL_GHCCGDNOGKF_OFFSET UNITYSDK_OFFSET(0xBF44080)
+#define JAANCBDBKIL_IFEFFDKMLMH_OFFSET UNITYSDK_OFFSET(0xBF43B20)
+#define JAANCBDBKIL_JKOJDDMPDLK_OFFSET UNITYSDK_OFFSET(0xBF43660)
+#define JAANCBDBKIL_LKCNAHIAMOM_OFFSET UNITYSDK_OFFSET(0xBF43020)
 
-inline static constexpr unsigned int JAANCBDBKIL_TypeDefinitionIndex = 80079;
+inline static constexpr unsigned int JAANCBDBKIL_TypeDefinitionIndex = 81660;
 
 	class JAANCBDBKIL : public ::System::Object
 	{

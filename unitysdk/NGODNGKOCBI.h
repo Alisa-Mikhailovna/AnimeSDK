@@ -3,10 +3,10 @@
 class MNAKABIKBLP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGODNGKOCBI_CTOR_OFFSET UNITYSDK_OFFSET(0xC48ECA0)
-#define NGODNGKOCBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC48ECD0)
+#define NGODNGKOCBI_CTOR_OFFSET UNITYSDK_OFFSET(0xCC37B10)
+#define NGODNGKOCBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC37B40)
 
-inline static constexpr unsigned int NGODNGKOCBI_TypeDefinitionIndex = 54014;
+inline static constexpr unsigned int NGODNGKOCBI_TypeDefinitionIndex = 55143;
 
 	class NGODNGKOCBI
 	{

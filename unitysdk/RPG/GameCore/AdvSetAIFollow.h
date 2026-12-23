@@ -9,13 +9,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVSETAIFOLLOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BC9D0)
-#define RPG_GAMECORE_ADVSETAIFOLLOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5BCA80)
-#define RPG_GAMECORE_ADVSETAIFOLLOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BC900)
+#define RPG_GAMECORE_ADVSETAIFOLLOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4684B0)
+#define RPG_GAMECORE_ADVSETAIFOLLOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F468560)
+#define RPG_GAMECORE_ADVSETAIFOLLOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4683E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvSetAIFollow_TypeDefinitionIndex = 22606;
+	inline static constexpr unsigned int AdvSetAIFollow_TypeDefinitionIndex = 23253;
 
 	class AdvSetAIFollow : public ::RPG::GameCore::TaskConfig
 	{

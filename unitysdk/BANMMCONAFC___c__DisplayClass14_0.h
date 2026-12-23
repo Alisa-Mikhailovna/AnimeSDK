@@ -5,10 +5,10 @@
 namespace RPG::Client { class MonoEffect; }
 namespace System { template <typename T> class Action_1; }
 
-#define BANMMCONAFC___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D01D80)
-#define BANMMCONAFC___C__DISPLAYCLASS14_0___DRAWLASER_B__0_OFFSET UNITYSDK_OFFSET(0x16D01EC0)
+#define BANMMCONAFC___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1795F5D0)
+#define BANMMCONAFC___C__DISPLAYCLASS14_0___DRAWLASER_B__0_OFFSET UNITYSDK_OFFSET(0x1795F710)
 
-inline static constexpr unsigned int BANMMCONAFC___c__DisplayClass14_0_TypeDefinitionIndex = 80635;
+inline static constexpr unsigned int BANMMCONAFC___c__DisplayClass14_0_TypeDefinitionIndex = 82216;
 
 	class BANMMCONAFC___c__DisplayClass14_0 : public ::System::Object
 	{

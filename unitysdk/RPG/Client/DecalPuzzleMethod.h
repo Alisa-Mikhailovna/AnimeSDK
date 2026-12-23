@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DecalPuzzleMethod_TypeDefinitionIndex = 70608;
+	inline static constexpr unsigned int DecalPuzzleMethod_TypeDefinitionIndex = 71810;
 
 	enum class DecalPuzzleMethod : ::System::Int32
 	{

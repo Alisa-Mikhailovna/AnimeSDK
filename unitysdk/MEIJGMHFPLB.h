@@ -4,24 +4,25 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG { template <typename T> class PoolHashSet_1; }
 
-#define MEIJGMHFPLB_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAE67E0)
-#define MEIJGMHFPLB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE68A0)
-#define MEIJGMHFPLB_ONALLOC_OFFSET UNITYSDK_OFFSET(0x1DAE66F0)
+#define MEIJGMHFPLB_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E937390)
+#define MEIJGMHFPLB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E937440)
+#define MEIJGMHFPLB_ONALLOC_OFFSET UNITYSDK_OFFSET(0x1E9372A0)
 
-inline static constexpr unsigned int MEIJGMHFPLB_TypeDefinitionIndex = 44518;
+inline static constexpr unsigned int MEIJGMHFPLB_TypeDefinitionIndex = 45176;
 
 	class MEIJGMHFPLB : public ::NOOHPODHIAA
 	{
 	public:
 		::RPG::PoolHashSet_1<::System::Int32>* IDOGNEJAOHB; // 0x338
-		::System::Int32 LPLJOOKLAEG; // 0x340
-		::UnityEngine::Vector3 CBKGAFODLKL; // 0x344
-		::System::Int32 MKBEABBPCJE; // 0x350
-		::System::Boolean BPJLDFOFFOM; // 0x354
-		::System::Boolean HFJKJFAABIF; // 0x355
-		::System::Boolean HAJKKJJKOFK; // 0x356
-		::System::Boolean ILHCJFKCHBM; // 0x357
-		::System::Boolean LEONIHNBBHF; // 0x358
+		::System::Boolean ILHCJFKCHBM; // 0x340
+		::System::Boolean LEONIHNBBHF; // 0x341
+		::System::Boolean HFJKJFAABIF; // 0x342
+		::System::Byte _padding0[0x1];
+		::System::Int32 LPLJOOKLAEG; // 0x344
+		::System::Int32 MKBEABBPCJE; // 0x348
+		::UnityEngine::Vector3 CBKGAFODLKL; // 0x34C
+		::System::Boolean HAJKKJJKOFK; // 0x358
+		::System::Boolean BPJLDFOFFOM; // 0x359
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEIJGMHFPLB_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsSwordTrainingSkillCanLearn; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BKDKKCBABCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC104810)
-#define BKDKKCBABCM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC104850)
+#define BKDKKCBABCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC815B00)
+#define BKDKKCBABCM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC815B40)
 
-inline static constexpr unsigned int BKDKKCBABCM_TypeDefinitionIndex = 55854;
+inline static constexpr unsigned int BKDKKCBABCM_TypeDefinitionIndex = 56983;
 
 	class BKDKKCBABCM
 	{

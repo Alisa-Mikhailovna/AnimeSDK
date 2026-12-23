@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int StageHarmonyLightModLinkSlot_DJLPONHKPCL_TypeDefinitionIndex = 48569;
+inline static constexpr unsigned int StageHarmonyLightModLinkSlot_DJLPONHKPCL_TypeDefinitionIndex = 49415;
 
 	struct alignas(4) StageHarmonyLightModLinkSlot_DJLPONHKPCL
 	{

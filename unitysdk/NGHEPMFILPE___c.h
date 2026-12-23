@@ -4,18 +4,18 @@
 class NGHEPMFILPE;
 namespace System { class Object; }
 
-#define NGHEPMFILPE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE52ED0)
-#define NGHEPMFILPE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE52F10)
-#define NGHEPMFILPE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FE52F20)
+#define NGHEPMFILPE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEB9750)
+#define NGHEPMFILPE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB9790)
+#define NGHEPMFILPE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FEB97A0)
 
-inline static constexpr unsigned int NGHEPMFILPE___c_TypeDefinitionIndex = 27710;
+inline static constexpr unsigned int NGHEPMFILPE___c_TypeDefinitionIndex = 28428;
 
 	class NGHEPMFILPE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A400);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D740);
 		}
 
 		static ::System::Void _cctor()

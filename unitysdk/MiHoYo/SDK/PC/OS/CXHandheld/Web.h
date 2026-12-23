@@ -4,21 +4,21 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_WEB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D096890)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_WEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D096880)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_WEB_HANDLEWEBCLOSECALLBACK_OFFSET UNITYSDK_OFFSET(0x1D096700)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_WEB_OPENURLINBROWSER_OFFSET UNITYSDK_OFFSET(0x1D089780)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_WEB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DED7850)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_WEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DED7840)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_WEB_HANDLEWEBCLOSECALLBACK_OFFSET UNITYSDK_OFFSET(0x1DED76C0)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_WEB_OPENURLINBROWSER_OFFSET UNITYSDK_OFFSET(0x1DED7650)
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int Web_TypeDefinitionIndex = 8785;
+	inline static constexpr unsigned int Web_TypeDefinitionIndex = 8883;
 
 	class Web : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet_webCloseCallback()
 		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.PC.OS.CXHandheld", "Web")->GetStaticField(0xF1A0);
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK.PC.OS.CXHandheld", "Web")->GetStaticField(0x1BF0);
 		}
 
 		::System::Void _ctor()

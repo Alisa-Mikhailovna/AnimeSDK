@@ -6,25 +6,25 @@ namespace RPG::GameCore { class RequestSetServerGroupPropertyV2; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define DNJOIOBINCP_CTOR_OFFSET UNITYSDK_OFFSET(0x126F5BE0)
-#define DNJOIOBINCP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x126F6110)
-#define DNJOIOBINCP_OBBAMDNOEHC_OFFSET UNITYSDK_OFFSET(0x126F6150)
-#define DNJOIOBINCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x126F5C50)
-#define DNJOIOBINCP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x126F5BF0)
-#define DNJOIOBINCP_TICK_OFFSET UNITYSDK_OFFSET(0x126F60B0)
+#define DNJOIOBINCP_CTOR_OFFSET UNITYSDK_OFFSET(0x13E1B3C0)
+#define DNJOIOBINCP_DISPOSE_OFFSET UNITYSDK_OFFSET(0x13E1B8F0)
+#define DNJOIOBINCP_OBBAMDNOEHC_OFFSET UNITYSDK_OFFSET(0x13E1B930)
+#define DNJOIOBINCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E1B430)
+#define DNJOIOBINCP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x13E1B3D0)
+#define DNJOIOBINCP_TICK_OFFSET UNITYSDK_OFFSET(0x13E1B890)
 
-inline static constexpr unsigned int DNJOIOBINCP_TypeDefinitionIndex = 54366;
+inline static constexpr unsigned int DNJOIOBINCP_TypeDefinitionIndex = 55495;
 
 	class DNJOIOBINCP : public ::GELIALJDFBL
 	{
 	public:
 		::KFELGAIGHAP* MACKGFGJMLE; // 0x18
 		::RPG::GameCore::RequestSetServerGroupPropertyV2* OFKGLJOAMLD; // 0x20
-		::KFELGAIGHAP* BCEOFGNHABE; // 0x28
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x30
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::KFELGAIGHAP* BCEOFGNHABE; // 0x30
 		::System::UInt32 DLHOKIMOHFG; // 0x38
-		::System::UInt32 PEEFHNHDBMF; // 0x3C
-		::System::UInt32 GILPDKAEMGP; // 0x40
+		::System::UInt32 GILPDKAEMGP; // 0x3C
+		::System::UInt32 PEEFHNHDBMF; // 0x40
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RequestSetServerGroupPropertyV2* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RequestSetServerGroupPropertyV2*))((::PBYTE)hIl2Cpp + DNJOIOBINCP_CTOR_OFFSET))(this, a1, a2);

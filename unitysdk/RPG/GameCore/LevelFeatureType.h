@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelFeatureType_TypeDefinitionIndex = 17355;
+	inline static constexpr unsigned int LevelFeatureType_TypeDefinitionIndex = 17972;
 
 	enum class LevelFeatureType : ::System::Int32
 	{

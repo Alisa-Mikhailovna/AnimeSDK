@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesEffectType_TypeDefinitionIndex = 12237;
+	inline static constexpr unsigned int PlanetFesEffectType_TypeDefinitionIndex = 12600;
 
 	enum class PlanetFesEffectType : ::System::Int32
 	{

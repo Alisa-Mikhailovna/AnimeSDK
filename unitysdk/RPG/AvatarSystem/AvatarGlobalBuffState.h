@@ -3,7 +3,7 @@
 
 namespace RPG::AvatarSystem
 {
-	inline static constexpr unsigned int AvatarGlobalBuffState_TypeDefinitionIndex = 53065;
+	inline static constexpr unsigned int AvatarGlobalBuffState_TypeDefinitionIndex = 54177;
 
 	enum class AvatarGlobalBuffState : ::System::Int32
 	{

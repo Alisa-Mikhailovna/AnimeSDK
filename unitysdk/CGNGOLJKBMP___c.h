@@ -4,18 +4,18 @@
 class CGNGOLJKBMP;
 namespace System { class Object; }
 
-#define CGNGOLJKBMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F381D30)
-#define CGNGOLJKBMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F381D60)
-#define CGNGOLJKBMP___C___CCTOR_B__73_0_OFFSET UNITYSDK_OFFSET(0x1F381D70)
+#define CGNGOLJKBMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2024F390)
+#define CGNGOLJKBMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2024F3C0)
+#define CGNGOLJKBMP___C___CCTOR_B__73_0_OFFSET UNITYSDK_OFFSET(0x2024F3D0)
 
-inline static constexpr unsigned int CGNGOLJKBMP___c_TypeDefinitionIndex = 34556;
+inline static constexpr unsigned int CGNGOLJKBMP___c_TypeDefinitionIndex = 35314;
 
 	class CGNGOLJKBMP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD9F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A310);
 		}
 
 		static ::System::Void _cctor()

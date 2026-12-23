@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_PROP_CHIMERADUELEFFECTBRIDGE_CTOR_OFFSET UNITYSDK_OFFSET(0xE6FB520)
+#define RPG_CLIENT_PROP_CHIMERADUELEFFECTBRIDGE_CTOR_OFFSET UNITYSDK_OFFSET(0xF0B17F0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraDuelEffectBridge_TypeDefinitionIndex = 81033;
+	inline static constexpr unsigned int ChimeraDuelEffectBridge_TypeDefinitionIndex = 82938;
 
 	class ChimeraDuelEffectBridge : public ::UnityEngine::MonoBehaviour
 	{

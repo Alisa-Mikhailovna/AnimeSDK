@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int RoadRashBlueFireSource_TypeDefinitionIndex = 43886;
+	inline static constexpr unsigned int RoadRashBlueFireSource_TypeDefinitionIndex = 44544;
 
 	enum class RoadRashBlueFireSource : ::System::Int32
 	{

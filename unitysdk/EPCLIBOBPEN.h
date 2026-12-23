@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckTimelineEntityState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EPCLIBOBPEN_CTOR_OFFSET UNITYSDK_OFFSET(0x164E1B20)
-#define EPCLIBOBPEN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164E1B50)
+#define EPCLIBOBPEN_CTOR_OFFSET UNITYSDK_OFFSET(0x16FB7980)
+#define EPCLIBOBPEN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16FB79B0)
 
-inline static constexpr unsigned int EPCLIBOBPEN_TypeDefinitionIndex = 54528;
+inline static constexpr unsigned int EPCLIBOBPEN_TypeDefinitionIndex = 55657;
 
 	class EPCLIBOBPEN
 	{

@@ -7,11 +7,11 @@ class PEKPNJMOGLC;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OACFKPLKHPE_BLFCHHCEFBH_OFFSET UNITYSDK_OFFSET(0x1D6F65B0)
-#define OACFKPLKHPE_CMDEKLDALHK_OFFSET UNITYSDK_OFFSET(0x1D6F6530)
-#define OACFKPLKHPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6F6630)
+#define OACFKPLKHPE_BLFCHHCEFBH_OFFSET UNITYSDK_OFFSET(0x1E539520)
+#define OACFKPLKHPE_CMDEKLDALHK_OFFSET UNITYSDK_OFFSET(0x1E5394A0)
+#define OACFKPLKHPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5395A0)
 
-inline static constexpr unsigned int OACFKPLKHPE_TypeDefinitionIndex = 42876;
+inline static constexpr unsigned int OACFKPLKHPE_TypeDefinitionIndex = 43521;
 
 	class OACFKPLKHPE : public ::System::Object
 	{

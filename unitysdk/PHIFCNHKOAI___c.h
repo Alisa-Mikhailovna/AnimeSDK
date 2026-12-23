@@ -4,18 +4,18 @@
 class PHIFCNHKOAI;
 namespace System { class Object; }
 
-#define PHIFCNHKOAI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F20D7F0)
-#define PHIFCNHKOAI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F20D830)
-#define PHIFCNHKOAI___C___CCTOR_B__82_0_OFFSET UNITYSDK_OFFSET(0x1F20D840)
+#define PHIFCNHKOAI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200D5A30)
+#define PHIFCNHKOAI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200D5A70)
+#define PHIFCNHKOAI___C___CCTOR_B__82_0_OFFSET UNITYSDK_OFFSET(0x200D5A80)
 
-inline static constexpr unsigned int PHIFCNHKOAI___c_TypeDefinitionIndex = 30394;
+inline static constexpr unsigned int PHIFCNHKOAI___c_TypeDefinitionIndex = 31152;
 
 	class PHIFCNHKOAI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x361D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C860);
 		}
 
 		static ::System::Void _cctor()

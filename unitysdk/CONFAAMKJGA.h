@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropAttachPointRendererSetVisibility; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CONFAAMKJGA_CTOR_OFFSET UNITYSDK_OFFSET(0xE60C6B0)
-#define CONFAAMKJGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE60C6E0)
+#define CONFAAMKJGA_CTOR_OFFSET UNITYSDK_OFFSET(0xF2EEB40)
+#define CONFAAMKJGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF2EEB70)
 
-inline static constexpr unsigned int CONFAAMKJGA_TypeDefinitionIndex = 59558;
+inline static constexpr unsigned int CONFAAMKJGA_TypeDefinitionIndex = 60692;
 
 	class CONFAAMKJGA
 	{

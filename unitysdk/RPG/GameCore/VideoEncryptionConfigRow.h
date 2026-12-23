@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class VideoEncryptionConfigRow; }
 
-#define RPG_GAMECORE_VIDEOENCRYPTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA2790)
-#define RPG_GAMECORE_VIDEOENCRYPTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EEA2610)
+#define RPG_GAMECORE_VIDEOENCRYPTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4C790)
+#define RPG_GAMECORE_VIDEOENCRYPTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD4C610)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VideoEncryptionConfigRow_TypeDefinitionIndex = 15576;
+	inline static constexpr unsigned int VideoEncryptionConfigRow_TypeDefinitionIndex = 15946;
 
 	class VideoEncryptionConfigRow : public ::System::Object
 	{

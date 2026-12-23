@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int KOKIAKGOCIK_TypeDefinitionIndex = 6367;
+inline static constexpr unsigned int KOKIAKGOCIK_TypeDefinitionIndex = 6380;
 
 	class KOKIAKGOCIK : public ::System::Object
 	{

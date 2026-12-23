@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_COMPONENTMODEL_ADDINGNEWEVENTARGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A4950)
+#define SYSTEM_COMPONENTMODEL_ADDINGNEWEVENTARGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E3CA0)
 
 namespace System::ComponentModel
 {
-	inline static constexpr unsigned int AddingNewEventArgs_TypeDefinitionIndex = 9577;
+	inline static constexpr unsigned int AddingNewEventArgs_TypeDefinitionIndex = 9706;
 
 	class AddingNewEventArgs : public ::System::Object
 	{

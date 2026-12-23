@@ -6,21 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrackPhotoTrashCanConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRACKPHOTOTRASHCANCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3FF80)
-#define RPG_GAMECORE_TRACKPHOTOTRASHCANCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE3F860)
+#define RPG_GAMECORE_TRACKPHOTOTRASHCANCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE9F30)
+#define RPG_GAMECORE_TRACKPHOTOTRASHCANCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCE9810)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrackPhotoTrashCanConfigRow_TypeDefinitionIndex = 12578;
+	inline static constexpr unsigned int TrackPhotoTrashCanConfigRow_TypeDefinitionIndex = 12943;
 
 	class TrackPhotoTrashCanConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* ExtraAnimList; // 0x10
-		::System::String* IconPath; // 0x18
-		::System::UInt32 ExtraScore; // 0x20
-		::System::UInt32 Score; // 0x24
-		::System::UInt32 NpcTemplateID; // 0x28
+		::System::String* IconPath; // 0x10
+		::Il2CppArray<::System::String*>* ExtraAnimList; // 0x18
+		::System::UInt32 Score; // 0x20
+		::System::UInt32 NpcTemplateID; // 0x24
+		::System::UInt32 ExtraScore; // 0x28
 		::RPG::GameCore::TrackPhotoCanType CanTypeID; // 0x2C
 		::System::Void _ctor()
 		{

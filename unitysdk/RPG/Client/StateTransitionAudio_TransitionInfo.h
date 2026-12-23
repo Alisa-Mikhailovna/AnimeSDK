@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_STATETRANSITIONAUDIO_TRANSITIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEBE16C0)
-#define RPG_CLIENT_STATETRANSITIONAUDIO_TRANSITIONINFO_GET_STATEHASH_OFFSET UNITYSDK_OFFSET(0xEBE14F0)
+#define RPG_CLIENT_STATETRANSITIONAUDIO_TRANSITIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF5D92E0)
+#define RPG_CLIENT_STATETRANSITIONAUDIO_TRANSITIONINFO_GET_STATEHASH_OFFSET UNITYSDK_OFFSET(0xF5D90F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StateTransitionAudio_TransitionInfo_TypeDefinitionIndex = 70802;
+	inline static constexpr unsigned int StateTransitionAudio_TransitionInfo_TypeDefinitionIndex = 72005;
 
 	class StateTransitionAudio_TransitionInfo : public ::System::Object
 	{

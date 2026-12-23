@@ -4,9 +4,9 @@
 #include "unitysdk/MLMFEFCOOIC.h"
 #include "unitysdk/RootMotion/IKJob/IKTransformRef.h"
 
-#define EOCABHPJJJP_CIJDJDICMMM_OFFSET UNITYSDK_OFFSET(0x30490A0)
+#define EOCABHPJJJP_CIJDJDICMMM_OFFSET UNITYSDK_OFFSET(0x3070C50)
 
-inline static constexpr unsigned int EOCABHPJJJP_TypeDefinitionIndex = 70401;
+inline static constexpr unsigned int EOCABHPJJJP_TypeDefinitionIndex = 71603;
 
 	struct alignas(8) EOCABHPJJJP
 	{

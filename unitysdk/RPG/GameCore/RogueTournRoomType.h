@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournRoomType_TypeDefinitionIndex = 10616;
+	inline static constexpr unsigned int RogueTournRoomType_TypeDefinitionIndex = 10907;
 
 	enum class RogueTournRoomType : ::System::Int32
 	{

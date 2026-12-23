@@ -9,49 +9,49 @@ namespace TMPro { class TMP_Text; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::UI { class Selectable; }
 
-#define TMPRO_TMP_DEFAULTCONTROLS_CCTOR_OFFSET UNITYSDK_OFFSET(0x2059F9C0)
-#define TMPRO_TMP_DEFAULTCONTROLS_CREATEBUTTON_OFFSET UNITYSDK_OFFSET(0x2059BEF0)
-#define TMPRO_TMP_DEFAULTCONTROLS_CREATEDROPDOWN_OFFSET UNITYSDK_OFFSET(0x2059DB50)
-#define TMPRO_TMP_DEFAULTCONTROLS_CREATEINPUTFIELD_OFFSET UNITYSDK_OFFSET(0x2059C500)
-#define TMPRO_TMP_DEFAULTCONTROLS_CREATESCROLLBAR_OFFSET UNITYSDK_OFFSET(0x2059B9D0)
-#define TMPRO_TMP_DEFAULTCONTROLS_CREATETEXT_OFFSET UNITYSDK_OFFSET(0x2059C420)
-#define TMPRO_TMP_DEFAULTCONTROLS_CREATEUIELEMENTROOT_OFFSET UNITYSDK_OFFSET(0x2059B5E0)
-#define TMPRO_TMP_DEFAULTCONTROLS_CREATEUIOBJECT_OFFSET UNITYSDK_OFFSET(0x2059B650)
-#define TMPRO_TMP_DEFAULTCONTROLS_SETDEFAULTCOLORTRANSITIONVALUES_OFFSET UNITYSDK_OFFSET(0x2059B8C0)
-#define TMPRO_TMP_DEFAULTCONTROLS_SETDEFAULTTEXTVALUES_OFFSET UNITYSDK_OFFSET(0x2059B830)
-#define TMPRO_TMP_DEFAULTCONTROLS_SETLAYERRECURSIVELY_OFFSET UNITYSDK_OFFSET(0x2059B8E0)
-#define TMPRO_TMP_DEFAULTCONTROLS_SETPARENTANDALIGN_OFFSET UNITYSDK_OFFSET(0x2059B780)
+#define TMPRO_TMP_DEFAULTCONTROLS_CCTOR_OFFSET UNITYSDK_OFFSET(0x21496F70)
+#define TMPRO_TMP_DEFAULTCONTROLS_CREATEBUTTON_OFFSET UNITYSDK_OFFSET(0x214933C0)
+#define TMPRO_TMP_DEFAULTCONTROLS_CREATEDROPDOWN_OFFSET UNITYSDK_OFFSET(0x214950D0)
+#define TMPRO_TMP_DEFAULTCONTROLS_CREATEINPUTFIELD_OFFSET UNITYSDK_OFFSET(0x21493A50)
+#define TMPRO_TMP_DEFAULTCONTROLS_CREATESCROLLBAR_OFFSET UNITYSDK_OFFSET(0x21492E60)
+#define TMPRO_TMP_DEFAULTCONTROLS_CREATETEXT_OFFSET UNITYSDK_OFFSET(0x21493930)
+#define TMPRO_TMP_DEFAULTCONTROLS_CREATEUIELEMENTROOT_OFFSET UNITYSDK_OFFSET(0x21492A50)
+#define TMPRO_TMP_DEFAULTCONTROLS_CREATEUIOBJECT_OFFSET UNITYSDK_OFFSET(0x21492AE0)
+#define TMPRO_TMP_DEFAULTCONTROLS_SETDEFAULTCOLORTRANSITIONVALUES_OFFSET UNITYSDK_OFFSET(0x21492D50)
+#define TMPRO_TMP_DEFAULTCONTROLS_SETDEFAULTTEXTVALUES_OFFSET UNITYSDK_OFFSET(0x21492CC0)
+#define TMPRO_TMP_DEFAULTCONTROLS_SETLAYERRECURSIVELY_OFFSET UNITYSDK_OFFSET(0x21492D70)
+#define TMPRO_TMP_DEFAULTCONTROLS_SETPARENTANDALIGN_OFFSET UNITYSDK_OFFSET(0x21492C10)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_DefaultControls_TypeDefinitionIndex = 45633;
+	inline static constexpr unsigned int TMP_DefaultControls_TypeDefinitionIndex = 46461;
 
 	class TMP_DefaultControls : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Color* StaticGet_s_DefaultSelectableColor()
-		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x154D0);
-		}
-
-		static ::UnityEngine::Vector2* StaticGet_s_TextElementSize()
-		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x154E0);
-		}
-
 		static ::UnityEngine::Vector2* StaticGet_s_ThickElementSize()
 		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x154E8);
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x10880);
+		}
+
+		static ::UnityEngine::Color* StaticGet_s_DefaultSelectableColor()
+		{
+			return (::UnityEngine::Color*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x10888);
 		}
 
 		static ::UnityEngine::Vector2* StaticGet_s_ThinElementSize()
 		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x154F0);
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x10898);
+		}
+
+		static ::UnityEngine::Vector2* StaticGet_s_TextElementSize()
+		{
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x108A0);
 		}
 
 		static ::UnityEngine::Color* StaticGet_s_TextColor()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x154F8);
+			return (::UnityEngine::Color*)UnitySDK::FromName("TMPro", "TMP_DefaultControls")->GetStaticField(0x108A8);
 		}
 
 		// static const ::System::Object kWidth; // 0x0

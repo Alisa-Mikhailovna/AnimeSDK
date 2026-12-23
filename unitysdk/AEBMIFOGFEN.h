@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BCIAMPIIHPF.h"
 
-#define AEBMIFOGFEN_CONFIAMBBBC_OFFSET UNITYSDK_OFFSET(0xB7B0700)
-#define AEBMIFOGFEN_CTOR_OFFSET UNITYSDK_OFFSET(0xB7B0740)
+#define AEBMIFOGFEN_CONFIAMBBBC_OFFSET UNITYSDK_OFFSET(0xDA7E220)
+#define AEBMIFOGFEN_CTOR_OFFSET UNITYSDK_OFFSET(0xDA7E260)
 
-inline static constexpr unsigned int AEBMIFOGFEN_TypeDefinitionIndex = 72615;
+inline static constexpr unsigned int AEBMIFOGFEN_TypeDefinitionIndex = 73830;
 
 	class AEBMIFOGFEN : public ::BCIAMPIIHPF
 	{

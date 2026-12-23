@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GlobalTaskListTemplateConfig; }
 namespace RPG::GameCore { class TaskListTemplate; }
 
-#define RPG_GAMECORE_GLOBALTASKLISTTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E929730)
-#define RPG_GAMECORE_GLOBALTASKLISTTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E929640)
+#define RPG_GAMECORE_GLOBALTASKLISTTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B9DD0)
+#define RPG_GAMECORE_GLOBALTASKLISTTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7AC660)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GlobalTaskListTemplateConfig_TypeDefinitionIndex = 18402;
+	inline static constexpr unsigned int GlobalTaskListTemplateConfig_TypeDefinitionIndex = 19022;
 
 	class GlobalTaskListTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

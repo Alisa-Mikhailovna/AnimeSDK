@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define TMPRO_KERNINGPAIRKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x3EB6930)
+#define TMPRO_KERNINGPAIRKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x3F05610)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int KerningPairKey_TypeDefinitionIndex = 45651;
+	inline static constexpr unsigned int KerningPairKey_TypeDefinitionIndex = 46479;
 
 	struct alignas(4) KerningPairKey
 	{

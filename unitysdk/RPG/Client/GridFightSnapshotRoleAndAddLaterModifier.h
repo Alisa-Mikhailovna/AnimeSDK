@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/GridFightGameModifier.h"
 class NJKFOJJDGGG;
 
-#define RPG_CLIENT_GRIDFIGHTSNAPSHOTROLEANDADDLATERMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0xDC802A0)
-#define RPG_CLIENT_GRIDFIGHTSNAPSHOTROLEANDADDLATERMODIFIER_UPDATE_OFFSET UNITYSDK_OFFSET(0xDC802B0)
+#define RPG_CLIENT_GRIDFIGHTSNAPSHOTROLEANDADDLATERMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0xE620C30)
+#define RPG_CLIENT_GRIDFIGHTSNAPSHOTROLEANDADDLATERMODIFIER_UPDATE_OFFSET UNITYSDK_OFFSET(0xE620C40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSnapshotRoleAndAddLaterModifier_TypeDefinitionIndex = 66656;
+	inline static constexpr unsigned int GridFightSnapshotRoleAndAddLaterModifier_TypeDefinitionIndex = 67848;
 
 	class GridFightSnapshotRoleAndAddLaterModifier : public ::RPG::Client::GridFightGameModifier
 	{

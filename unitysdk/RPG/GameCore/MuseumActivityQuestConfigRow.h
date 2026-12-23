@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MuseumActivityQuestConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MUSEUMACTIVITYQUESTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EADBD90)
-#define RPG_GAMECORE_MUSEUMACTIVITYQUESTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EADBBE0)
+#define RPG_GAMECORE_MUSEUMACTIVITYQUESTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F986370)
+#define RPG_GAMECORE_MUSEUMACTIVITYQUESTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9861C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MuseumActivityQuestConfigRow_TypeDefinitionIndex = 14407;
+	inline static constexpr unsigned int MuseumActivityQuestConfigRow_TypeDefinitionIndex = 14773;
 
 	class MuseumActivityQuestConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* QuestIconPath; // 0x10
-		::Il2CppArray<::System::UInt32>* QuestList; // 0x18
-		::System::String* Name; // 0x20
+		::System::String* Name; // 0x18
+		::Il2CppArray<::System::UInt32>* QuestList; // 0x20
 		::System::UInt32 ID; // 0x28
 		::System::Void _ctor()
 		{

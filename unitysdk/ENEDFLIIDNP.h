@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ENEDFLIIDNP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC24E40)
+#define ENEDFLIIDNP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA95770)
 
-inline static constexpr unsigned int ENEDFLIIDNP_TypeDefinitionIndex = 43315;
+inline static constexpr unsigned int ENEDFLIIDNP_TypeDefinitionIndex = 43963;
 
 	class ENEDFLIIDNP : public ::System::Object
 	{
 	public:
-		::System::Boolean CJLDFMAFFBI; // 0x10
-		::System::Boolean ABKBOGIGAEH; // 0x11
+		::System::Single ELFMCDEAGAM; // 0x10
+		::System::Boolean CJLDFMAFFBI; // 0x14
+		::System::Boolean ABKBOGIGAEH; // 0x15
 		::System::Byte _padding0[0x2];
-		::System::Single GNJEMNHOPGJ; // 0x14
-		::System::Single ELFMCDEAGAM; // 0x18
-		::System::Single FIJLEDEKBJP; // 0x1C
+		::System::Single FIJLEDEKBJP; // 0x18
+		::System::Single GNJEMNHOPGJ; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENEDFLIIDNP_CTOR_OFFSET))(this);

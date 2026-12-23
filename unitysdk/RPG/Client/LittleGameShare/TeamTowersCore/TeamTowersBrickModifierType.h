@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::TeamTowersCore
 {
-	inline static constexpr unsigned int TeamTowersBrickModifierType_TypeDefinitionIndex = 38101;
+	inline static constexpr unsigned int TeamTowersBrickModifierType_TypeDefinitionIndex = 38761;
 
 	enum class TeamTowersBrickModifierType : ::System::Byte
 	{

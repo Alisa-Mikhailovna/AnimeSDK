@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearRecordEntityFormation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKKNIOCFOLO_CTOR_OFFSET UNITYSDK_OFFSET(0xBD1BA80)
-#define KKKNIOCFOLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD1BAB0)
+#define KKKNIOCFOLO_CTOR_OFFSET UNITYSDK_OFFSET(0xC41C780)
+#define KKKNIOCFOLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC41C7B0)
 
-inline static constexpr unsigned int KKKNIOCFOLO_TypeDefinitionIndex = 56466;
+inline static constexpr unsigned int KKKNIOCFOLO_TypeDefinitionIndex = 57595;
 
 	class KKKNIOCFOLO
 	{

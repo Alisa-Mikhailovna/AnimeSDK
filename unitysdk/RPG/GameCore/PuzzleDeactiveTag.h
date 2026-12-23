@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PuzzleDeactiveTag_TypeDefinitionIndex = 58616;
+	inline static constexpr unsigned int PuzzleDeactiveTag_TypeDefinitionIndex = 59747;
 
 	enum class PuzzleDeactiveTag : ::System::Byte
 	{

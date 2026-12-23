@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingInstanceLodState_TypeDefinitionIndex = 76070;
+	inline static constexpr unsigned int StreamingInstanceLodState_TypeDefinitionIndex = 77302;
 
 	enum class StreamingInstanceLodState : ::System::Int16
 	{

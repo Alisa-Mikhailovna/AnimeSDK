@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int TextureColorSpace_TypeDefinitionIndex = 36497;
+	inline static constexpr unsigned int TextureColorSpace_TypeDefinitionIndex = 37255;
 
 	enum class TextureColorSpace : ::System::Int32
 	{

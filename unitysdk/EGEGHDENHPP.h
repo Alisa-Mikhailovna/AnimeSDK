@@ -7,11 +7,11 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace RPG::GameCore { class ChimeraDuelGroupEntitiesSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define EGEGHDENHPP_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0x152DFEE0)
-#define EGEGHDENHPP_CTOR_OFFSET UNITYSDK_OFFSET(0x152E00E0)
-#define EGEGHDENHPP_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0x152E0020)
+#define EGEGHDENHPP_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0x16304E00)
+#define EGEGHDENHPP_CTOR_OFFSET UNITYSDK_OFFSET(0x16305000)
+#define EGEGHDENHPP_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0x16304F40)
 
-inline static constexpr unsigned int EGEGHDENHPP_TypeDefinitionIndex = 80241;
+inline static constexpr unsigned int EGEGHDENHPP_TypeDefinitionIndex = 81822;
 
 	class EGEGHDENHPP : public ::System::Object
 	{

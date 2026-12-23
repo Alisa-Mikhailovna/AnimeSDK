@@ -4,11 +4,11 @@
 namespace Spine::Unity { class AnimationReferenceAsset; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define SPINE_UNITY_PLAYABLES_SPINEANIMATIONSTATEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA1CB0)
+#define SPINE_UNITY_PLAYABLES_SPINEANIMATIONSTATEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x20E9D1A0)
 
 namespace Spine::Unity::Playables
 {
-	inline static constexpr unsigned int SpineAnimationStateBehaviour_TypeDefinitionIndex = 46936;
+	inline static constexpr unsigned int SpineAnimationStateBehaviour_TypeDefinitionIndex = 47764;
 
 	class SpineAnimationStateBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

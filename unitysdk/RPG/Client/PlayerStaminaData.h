@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayerStaminaData_TypeDefinitionIndex = 68614;
+	inline static constexpr unsigned int PlayerStaminaData_TypeDefinitionIndex = 69806;
 
 	struct alignas(4) PlayerStaminaData
 	{

@@ -6,9 +6,9 @@ class BPHJOOGJPKD;
 class GGDIMKDOIGA;
 class IJFIHJJPHNA;
 
-#define AMGFMLIDDAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7158A0)
+#define AMGFMLIDDAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E558750)
 
-inline static constexpr unsigned int AMGFMLIDDAF_TypeDefinitionIndex = 37464;
+inline static constexpr unsigned int AMGFMLIDDAF_TypeDefinitionIndex = 38124;
 
 	class AMGFMLIDDAF : public ::OFJHHGBDJHM
 	{

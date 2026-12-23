@@ -11,11 +11,11 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define RPG_EDITOR_BGCURVEPCG_LINEARMODULEGENERATOR_MODULEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEF66220)
+#define RPG_EDITOR_BGCURVEPCG_LINEARMODULEGENERATOR_MODULEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF95D6B0)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int BGCurvePCG_LinearModuleGenerator_ModuleData_TypeDefinitionIndex = 53132;
+	inline static constexpr unsigned int BGCurvePCG_LinearModuleGenerator_ModuleData_TypeDefinitionIndex = 54244;
 
 	class BGCurvePCG_LinearModuleGenerator_ModuleData : public ::System::Object
 	{

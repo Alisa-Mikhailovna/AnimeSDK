@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MapNpcType_TypeDefinitionIndex = 63545;
+	inline static constexpr unsigned int MapNpcType_TypeDefinitionIndex = 64723;
 
 	enum class MapNpcType : ::System::Int32
 	{

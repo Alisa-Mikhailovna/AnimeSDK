@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FateValueChangeInfo; }
 
-#define RPG_GAMECORE_FATEVALUECHANGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8ABD20)
-#define RPG_GAMECORE_FATEVALUECHANGEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8ABCE0)
+#define RPG_GAMECORE_FATEVALUECHANGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F740AF0)
+#define RPG_GAMECORE_FATEVALUECHANGEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F740AB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateValueChangeInfo_TypeDefinitionIndex = 19449;
+	inline static constexpr unsigned int FateValueChangeInfo_TypeDefinitionIndex = 20076;
 
 	class FateValueChangeInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TABehaviorBase.h"
 
-#define RPG_CLIENT_CUBEMAPGENERATORBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xD548180)
+#define RPG_CLIENT_CUBEMAPGENERATORBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xDE89980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CubemapGeneratorBehavior_TypeDefinitionIndex = 73019;
+	inline static constexpr unsigned int CubemapGeneratorBehavior_TypeDefinitionIndex = 74230;
 
 	class CubemapGeneratorBehavior : public ::RPG::Client::TABehaviorBase
 	{

@@ -5,25 +5,25 @@ namespace RPG::Client { class SkillRelatedAvatarData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_SKILLRELATEDAVATARDATAGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB4F560)
-#define RPG_CLIENT_SKILLRELATEDAVATARDATAGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEB4F5A0)
-#define RPG_CLIENT_SKILLRELATEDAVATARDATAGROUP___C___INIT_B__4_0_OFFSET UNITYSDK_OFFSET(0xEB4F5B0)
+#define RPG_CLIENT_SKILLRELATEDAVATARDATAGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF507340)
+#define RPG_CLIENT_SKILLRELATEDAVATARDATAGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF507380)
+#define RPG_CLIENT_SKILLRELATEDAVATARDATAGROUP___C___INIT_B__4_0_OFFSET UNITYSDK_OFFSET(0xF507390)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkillRelatedAvatarDataGroup___c_TypeDefinitionIndex = 63889;
+	inline static constexpr unsigned int SkillRelatedAvatarDataGroup___c_TypeDefinitionIndex = 65066;
 
 	class SkillRelatedAvatarDataGroup___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x739B0);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::SkillRelatedAvatarData*>** StaticGet___9__4_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::SkillRelatedAvatarData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x739B8);
+			return (::System::Comparison_1<::RPG::Client::SkillRelatedAvatarData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE490);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE498);
 		}
 
 		static ::System::Void _cctor()

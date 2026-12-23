@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::CustomRP { class BloomStage; }
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLOOMANIMATEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1053A0)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_BLOOMANIMATEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10B2E0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int BloomAnimateParameter_TypeDefinitionIndex = 49587;
+	inline static constexpr unsigned int BloomAnimateParameter_TypeDefinitionIndex = 50449;
 
 	struct alignas(8) BloomAnimateParameter
 	{

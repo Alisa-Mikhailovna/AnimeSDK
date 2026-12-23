@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwordTrainingBranchInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SWORDTRAININGBRANCHINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF8060)
-#define RPG_GAMECORE_SWORDTRAININGBRANCHINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDF7F30)
+#define RPG_GAMECORE_SWORDTRAININGBRANCHINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA1D00)
+#define RPG_GAMECORE_SWORDTRAININGBRANCHINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCA1BD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingBranchInfo_TypeDefinitionIndex = 20660;
+	inline static constexpr unsigned int SwordTrainingBranchInfo_TypeDefinitionIndex = 21307;
 
 	class SwordTrainingBranchInfo : public ::RPG::GameCore::JsonConfig
 	{

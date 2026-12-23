@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CaptureBoundary_PivotStat_TypeDefinitionIndex = 38524;
+	inline static constexpr unsigned int CaptureBoundary_PivotStat_TypeDefinitionIndex = 39184;
 
 	enum class CaptureBoundary_PivotStat : ::System::Int32
 	{

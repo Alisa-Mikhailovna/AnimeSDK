@@ -6,11 +6,11 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::U2D { class SpriteAtlas; }
 
-#define UNITYENGINE_U2D_SPRITEATLASMANAGER_ADD_ATLASREGISTERED_OFFSET UNITYSDK_OFFSET(0x206EB440)
-#define UNITYENGINE_U2D_SPRITEATLASMANAGER_POSTREGISTEREDATLAS_OFFSET UNITYSDK_OFFSET(0x206EB5A0)
-#define UNITYENGINE_U2D_SPRITEATLASMANAGER_REGISTER_OFFSET UNITYSDK_OFFSET(0x206EB5D0)
-#define UNITYENGINE_U2D_SPRITEATLASMANAGER_REMOVE_ATLASREGISTERED_OFFSET UNITYSDK_OFFSET(0x206EB4F0)
-#define UNITYENGINE_U2D_SPRITEATLASMANAGER_REQUESTATLAS_OFFSET UNITYSDK_OFFSET(0x206EB390)
+#define UNITYENGINE_U2D_SPRITEATLASMANAGER_ADD_ATLASREGISTERED_OFFSET UNITYSDK_OFFSET(0x215E16D0)
+#define UNITYENGINE_U2D_SPRITEATLASMANAGER_POSTREGISTEREDATLAS_OFFSET UNITYSDK_OFFSET(0x215E1830)
+#define UNITYENGINE_U2D_SPRITEATLASMANAGER_REGISTER_OFFSET UNITYSDK_OFFSET(0x215E1860)
+#define UNITYENGINE_U2D_SPRITEATLASMANAGER_REMOVE_ATLASREGISTERED_OFFSET UNITYSDK_OFFSET(0x215E1780)
+#define UNITYENGINE_U2D_SPRITEATLASMANAGER_REQUESTATLAS_OFFSET UNITYSDK_OFFSET(0x215E1620)
 
 namespace UnityEngine::U2D
 {
@@ -21,12 +21,12 @@ namespace UnityEngine::U2D
 	public:
 		static ::System::Action_2<::System::String*, ::System::Action_1<::UnityEngine::U2D::SpriteAtlas*>*>** StaticGet_atlasRequested()
 		{
-			return (::System::Action_2<::System::String*, ::System::Action_1<::UnityEngine::U2D::SpriteAtlas*>*>**)UnitySDK::FromName("UnityEngine.U2D", "SpriteAtlasManager")->GetStaticField(0x12DC0);
+			return (::System::Action_2<::System::String*, ::System::Action_1<::UnityEngine::U2D::SpriteAtlas*>*>**)UnitySDK::FromName("UnityEngine.U2D", "SpriteAtlasManager")->GetStaticField(0xC9B0);
 		}
 
 		static ::System::Action_1<::UnityEngine::U2D::SpriteAtlas*>** StaticGet_atlasRegistered()
 		{
-			return (::System::Action_1<::UnityEngine::U2D::SpriteAtlas*>**)UnitySDK::FromName("UnityEngine.U2D", "SpriteAtlasManager")->GetStaticField(0x12DC8);
+			return (::System::Action_1<::UnityEngine::U2D::SpriteAtlas*>**)UnitySDK::FromName("UnityEngine.U2D", "SpriteAtlasManager")->GetStaticField(0xC9B8);
 		}
 
 		static ::System::Boolean RequestAtlas(::System::String* a1)

@@ -5,25 +5,25 @@ class FCHFCKDICNA;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_CHENLINGBATTLESTAGEDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3D7AA0)
-#define RPG_CLIENT_CHENLINGBATTLESTAGEDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3D7AD0)
-#define RPG_CLIENT_CHENLINGBATTLESTAGEDATA___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xD3D7AE0)
+#define RPG_CLIENT_CHENLINGBATTLESTAGEDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCC45C0)
+#define RPG_CLIENT_CHENLINGBATTLESTAGEDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCC45F0)
+#define RPG_CLIENT_CHENLINGBATTLESTAGEDATA___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xDCC4600)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChenLingBattleStageData___c_TypeDefinitionIndex = 62842;
+	inline static constexpr unsigned int ChenLingBattleStageData___c_TypeDefinitionIndex = 64018;
 
 	class ChenLingBattleStageData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69180);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x94F0);
 		}
 
 		static ::System::Comparison_1<::FCHFCKDICNA*>** StaticGet___9__0_0()
 		{
-			return (::System::Comparison_1<::FCHFCKDICNA*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69188);
+			return (::System::Comparison_1<::FCHFCKDICNA*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x94F8);
 		}
 
 		static ::System::Void _cctor()

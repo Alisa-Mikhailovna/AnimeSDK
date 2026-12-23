@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int PieceRemoveReason_TypeDefinitionIndex = 43984;
+	inline static constexpr unsigned int PieceRemoveReason_TypeDefinitionIndex = 44642;
 
 	enum class PieceRemoveReason : ::System::Int32
 	{

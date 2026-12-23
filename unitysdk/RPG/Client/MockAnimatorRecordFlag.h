@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MockAnimatorRecordFlag_TypeDefinitionIndex = 75448;
+	inline static constexpr unsigned int MockAnimatorRecordFlag_TypeDefinitionIndex = 76682;
 
 	enum class MockAnimatorRecordFlag : ::System::UInt32
 	{

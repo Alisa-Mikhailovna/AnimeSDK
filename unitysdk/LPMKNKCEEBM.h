@@ -7,90 +7,90 @@ namespace RPG::Client { class CmdLineQualitySettingsModel; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LPMKNKCEEBM_ANGDEAMKJNA_OFFSET UNITYSDK_OFFSET(0x1FEE4F00)
-#define LPMKNKCEEBM_CCBGOKFILBA_OFFSET UNITYSDK_OFFSET(0x1FEE4320)
-#define LPMKNKCEEBM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEE5080)
-#define LPMKNKCEEBM_EHCMGCJIAHJ_OFFSET UNITYSDK_OFFSET(0x1FEE4970)
-#define LPMKNKCEEBM_EKLABOGPIJB_OFFSET UNITYSDK_OFFSET(0x1FEE4040)
-#define LPMKNKCEEBM_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x1FEE5770)
-#define LPMKNKCEEBM_GINLBEMFDMA_OFFSET UNITYSDK_OFFSET(0x1FEE3ED0)
-#define LPMKNKCEEBM_HHHFEJLNPED_OFFSET UNITYSDK_OFFSET(0x1FEE4800)
-#define LPMKNKCEEBM_KEOFOAACNIA_OFFSET UNITYSDK_OFFSET(0x1FEE4AE0)
-#define LPMKNKCEEBM_LBFKEOOKBLA_OFFSET UNITYSDK_OFFSET(0x1FEE4490)
-#define LPMKNKCEEBM_LMPFJFKJGBI_OFFSET UNITYSDK_OFFSET(0x1FEE4C50)
-#define LPMKNKCEEBM_LNHDHAPPIKK_OFFSET UNITYSDK_OFFSET(0x1FEE4DC0)
-#define LPMKNKCEEBM_LPPBNPEIDDO_OFFSET UNITYSDK_OFFSET(0x1FEE5810)
-#define LPMKNKCEEBM_NABFDPAOKCJ_OFFSET UNITYSDK_OFFSET(0x1FEE4600)
-#define LPMKNKCEEBM_PMCJDOKAAJK_OFFSET UNITYSDK_OFFSET(0x1FEE41B0)
+#define LPMKNKCEEBM_ANGDEAMKJNA_OFFSET UNITYSDK_OFFSET(0x20DB4270)
+#define LPMKNKCEEBM_CCBGOKFILBA_OFFSET UNITYSDK_OFFSET(0x20DB3690)
+#define LPMKNKCEEBM_CCTOR_OFFSET UNITYSDK_OFFSET(0x20DB43F0)
+#define LPMKNKCEEBM_EHCMGCJIAHJ_OFFSET UNITYSDK_OFFSET(0x20DB3CE0)
+#define LPMKNKCEEBM_EKLABOGPIJB_OFFSET UNITYSDK_OFFSET(0x20DB33B0)
+#define LPMKNKCEEBM_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x20DB4AE0)
+#define LPMKNKCEEBM_GINLBEMFDMA_OFFSET UNITYSDK_OFFSET(0x20DB3240)
+#define LPMKNKCEEBM_HHHFEJLNPED_OFFSET UNITYSDK_OFFSET(0x20DB3B70)
+#define LPMKNKCEEBM_KEOFOAACNIA_OFFSET UNITYSDK_OFFSET(0x20DB3E50)
+#define LPMKNKCEEBM_LBFKEOOKBLA_OFFSET UNITYSDK_OFFSET(0x20DB3800)
+#define LPMKNKCEEBM_LMPFJFKJGBI_OFFSET UNITYSDK_OFFSET(0x20DB3FC0)
+#define LPMKNKCEEBM_LNHDHAPPIKK_OFFSET UNITYSDK_OFFSET(0x20DB4130)
+#define LPMKNKCEEBM_LPPBNPEIDDO_OFFSET UNITYSDK_OFFSET(0x20DB4B80)
+#define LPMKNKCEEBM_NABFDPAOKCJ_OFFSET UNITYSDK_OFFSET(0x20DB3970)
+#define LPMKNKCEEBM_PMCJDOKAAJK_OFFSET UNITYSDK_OFFSET(0x20DB3520)
 
-inline static constexpr unsigned int LPMKNKCEEBM_TypeDefinitionIndex = 36138;
+inline static constexpr unsigned int LPMKNKCEEBM_TypeDefinitionIndex = 36896;
 
 	class LPMKNKCEEBM : public ::System::Object
 	{
 	public:
+		static ::System::String** StaticGet_HBNAMJMCHAI()
+		{
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x357E0);
+		}
+
 		static ::System::String** StaticGet_CFELEGNAEDK()
 		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55EC0);
-		}
-
-		static ::System::String** StaticGet_AKKIKMLENGC()
-		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55EC8);
-		}
-
-		static ::System::String** StaticGet_CFOHMEONKEO()
-		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55ED0);
-		}
-
-		static ::System::String** StaticGet_NIBPIEPDKDP()
-		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55ED8);
-		}
-
-		static ::System::String** StaticGet_HFEANMPCPFG()
-		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55EE0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::AJKLCFNAHBH*>** StaticGet_GALMAHKFILD()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::AJKLCFNAHBH*>**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55EE8);
-		}
-
-		static ::System::String** StaticGet_ENGDIHDLHEI()
-		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55EF0);
-		}
-
-		static ::System::String** StaticGet_HAJJBKJKAIL()
-		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55EF8);
-		}
-
-		static ::System::String** StaticGet_OIABHILFAFG()
-		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55F00);
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x357E8);
 		}
 
 		static ::System::String** StaticGet_JHGPCFGCPIN()
 		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55F08);
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x357F0);
 		}
 
-		static ::System::String** StaticGet_HBNAMJMCHAI()
+		static ::System::String** StaticGet_HFEANMPCPFG()
 		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55F10);
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x357F8);
+		}
+
+		static ::System::String** StaticGet_HAJJBKJKAIL()
+		{
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35800);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::AJKLCFNAHBH*>** StaticGet_GALMAHKFILD()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::AJKLCFNAHBH*>**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35808);
 		}
 
 		static ::System::String** StaticGet_MIFHCNENJPH()
 		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55F18);
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35810);
 		}
 
 		static ::System::String** StaticGet_CKBFHGEGFAC()
 		{
-			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x55F20);
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35818);
+		}
+
+		static ::System::String** StaticGet_ENGDIHDLHEI()
+		{
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35820);
+		}
+
+		static ::System::String** StaticGet_NIBPIEPDKDP()
+		{
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35828);
+		}
+
+		static ::System::String** StaticGet_CFOHMEONKEO()
+		{
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35830);
+		}
+
+		static ::System::String** StaticGet_AKKIKMLENGC()
+		{
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35838);
+		}
+
+		static ::System::String** StaticGet_OIABHILFAFG()
+		{
+			return (::System::String**)UnitySDK::FromName("", "LPMKNKCEEBM")->GetStaticField(0x35840);
 		}
 
 		static ::System::Void _cctor()

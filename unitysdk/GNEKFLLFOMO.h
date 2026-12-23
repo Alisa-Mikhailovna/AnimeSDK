@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/GELIALJDFBL.h"
-class LHJIFCEDHAP_NDCJAJHGHCO;
+class LHJIFCEDHAP_NAHBCJGHOBJ;
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class GameLevelObjectRefConfig; }
 namespace RPG::GameCore { class LevelCurveInstance; }
@@ -9,24 +9,24 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TravelShipArriveTo; }
 namespace System { class String; }
 
-#define GNEKFLLFOMO_CTOR_OFFSET UNITYSDK_OFFSET(0x16A82210)
-#define GNEKFLLFOMO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16A82220)
-#define GNEKFLLFOMO_DMOHPMAIMEE_OFFSET UNITYSDK_OFFSET(0x16A82750)
-#define GNEKFLLFOMO_INMFMFPMMOC_OFFSET UNITYSDK_OFFSET(0x16A82A20)
-#define GNEKFLLFOMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A822C0)
-#define GNEKFLLFOMO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16A829D0)
-#define GNEKFLLFOMO_TICK_OFFSET UNITYSDK_OFFSET(0x16A82260)
+#define GNEKFLLFOMO_CTOR_OFFSET UNITYSDK_OFFSET(0x1759F900)
+#define GNEKFLLFOMO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1759F910)
+#define GNEKFLLFOMO_DMOHPMAIMEE_OFFSET UNITYSDK_OFFSET(0x1759FE40)
+#define GNEKFLLFOMO_INMFMFPMMOC_OFFSET UNITYSDK_OFFSET(0x175A0110)
+#define GNEKFLLFOMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1759F9B0)
+#define GNEKFLLFOMO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x175A00C0)
+#define GNEKFLLFOMO_TICK_OFFSET UNITYSDK_OFFSET(0x1759F950)
 
-inline static constexpr unsigned int GNEKFLLFOMO_TypeDefinitionIndex = 54595;
+inline static constexpr unsigned int GNEKFLLFOMO_TypeDefinitionIndex = 55724;
 
 	class GNEKFLLFOMO : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TravelShipArriveTo* OFKGLJOAMLD; // 0x18
-		::LHJIFCEDHAP_NDCJAJHGHCO* MBOEDFCNCJF; // 0x20
+		::System::String* IJMGEMMNNPI; // 0x18
+		::RPG::GameCore::TravelShipArriveTo* OFKGLJOAMLD; // 0x20
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
-		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x30
-		::System::String* IJMGEMMNNPI; // 0x38
+		::LHJIFCEDHAP_NAHBCJGHOBJ* MBOEDFCNCJF; // 0x30
+		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TravelShipArriveTo* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TravelShipArriveTo*))((::PBYTE)hIl2Cpp + GNEKFLLFOMO_CTOR_OFFSET))(this, a1, a2);

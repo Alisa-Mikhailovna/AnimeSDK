@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int HoverKind_TypeDefinitionIndex = 44737;
+	inline static constexpr unsigned int HoverKind_TypeDefinitionIndex = 45434;
 
 	enum class HoverKind : ::System::Int32
 	{

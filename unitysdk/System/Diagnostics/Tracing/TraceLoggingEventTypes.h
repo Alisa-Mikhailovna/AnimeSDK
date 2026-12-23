@@ -11,14 +11,14 @@ namespace System::Diagnostics::Tracing { class NameInfo; }
 namespace System::Diagnostics::Tracing { class TraceLoggingTypeInfo; }
 namespace System::Reflection { class ParameterInfo; }
 
-#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D36F130)
-#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_CTOR_2_OFFSET UNITYSDK_OFFSET(0x1D3880C0)
-#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_CTOR_OFFSET UNITYSDK_OFFSET(0x1D373700)
-#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_GETNAMEINFO_OFFSET UNITYSDK_OFFSET(0x1D369340)
-#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1D3887B0)
-#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_GET_TAGS_OFFSET UNITYSDK_OFFSET(0x1D3887C0)
-#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_MAKEARRAY_1_OFFSET UNITYSDK_OFFSET(0x1D387F00)
-#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_MAKEARRAY_OFFSET UNITYSDK_OFFSET(0x1D3883A0)
+#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E1AD8F0)
+#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_CTOR_2_OFFSET UNITYSDK_OFFSET(0x1E1C6890)
+#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_CTOR_OFFSET UNITYSDK_OFFSET(0x1E1B1EF0)
+#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_GETNAMEINFO_OFFSET UNITYSDK_OFFSET(0x1E1A79E0)
+#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1E1C6F80)
+#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_GET_TAGS_OFFSET UNITYSDK_OFFSET(0x1E1C6F90)
+#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_MAKEARRAY_1_OFFSET UNITYSDK_OFFSET(0x1E1C66D0)
+#define SYSTEM_DIAGNOSTICS_TRACING_TRACELOGGINGEVENTTYPES_MAKEARRAY_OFFSET UNITYSDK_OFFSET(0x1E1C6B70)
 
 namespace System::Diagnostics::Tracing
 {
@@ -27,17 +27,17 @@ namespace System::Diagnostics::Tracing
 	class TraceLoggingEventTypes : public ::System::Object
 	{
 	public:
-		::System::String* name; // 0x10
-		::Il2CppArray<::System::Byte>* typeMetadata; // 0x18
-		::System::Diagnostics::Tracing::ConcurrentSet_2<::System::Collections::Generic::KeyValuePair_2<::System::String*, ::System::Diagnostics::Tracing::EventTags>, ::System::Diagnostics::Tracing::NameInfo*> nameInfos; // 0x20
-		::Il2CppArray<::System::Diagnostics::Tracing::TraceLoggingTypeInfo*>* typeInfos; // 0x28
-		::System::Byte opcode; // 0x30
-		::System::Byte level; // 0x31
+		::Il2CppArray<::System::Byte>* typeMetadata; // 0x10
+		::Il2CppArray<::System::Diagnostics::Tracing::TraceLoggingTypeInfo*>* typeInfos; // 0x18
+		::System::String* name; // 0x20
+		::System::Diagnostics::Tracing::ConcurrentSet_2<::System::Collections::Generic::KeyValuePair_2<::System::String*, ::System::Diagnostics::Tracing::EventTags>, ::System::Diagnostics::Tracing::NameInfo*> nameInfos; // 0x28
+		::System::Int32 dataCount; // 0x30
+		::System::Int32 pinCount; // 0x34
+		::System::Byte opcode; // 0x38
+		::System::Byte level; // 0x39
 		::System::Byte _padding0[0x2];
-		::System::Diagnostics::Tracing::EventTags tags; // 0x34
-		::System::Int32 pinCount; // 0x38
-		::System::Int32 scratchSize; // 0x3C
-		::System::Int32 dataCount; // 0x40
+		::System::Diagnostics::Tracing::EventTags tags; // 0x3C
+		::System::Int32 scratchSize; // 0x40
 		::System::Byte _padding1[0x4];
 		::System::Diagnostics::Tracing::EventKeywords keywords; // 0x48
 		::System::Void _ctor(::System::String* a1, ::System::Diagnostics::Tracing::EventTags a2, ::Il2CppArray<::System::Type*>* a3)

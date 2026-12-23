@@ -6,32 +6,32 @@
 namespace System { class String; }
 namespace System::IO { class Stream; }
 
-#define DIOOCGBADPF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEB6C60)
-#define DIOOCGBADPF_DIAOALDNCIM_1_OFFSET UNITYSDK_OFFSET(0x1FEB6980)
-#define DIOOCGBADPF_DIAOALDNCIM_OFFSET UNITYSDK_OFFSET(0x1FEB6910)
-#define DIOOCGBADPF_FHJLLHCLPNP_OFFSET UNITYSDK_OFFSET(0x1FEB6B80)
-#define DIOOCGBADPF_JCEBBPKPNLK_OFFSET UNITYSDK_OFFSET(0x1FEB6A90)
-#define DIOOCGBADPF_KNEHEDGMFKB_OFFSET UNITYSDK_OFFSET(0x1FEB67B0)
-#define DIOOCGBADPF_NDHICLCLKBH_OFFSET UNITYSDK_OFFSET(0x1FEB6BF0)
+#define DIOOCGBADPF_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D860B0)
+#define DIOOCGBADPF_DIAOALDNCIM_1_OFFSET UNITYSDK_OFFSET(0x20D85DD0)
+#define DIOOCGBADPF_DIAOALDNCIM_OFFSET UNITYSDK_OFFSET(0x20D85D60)
+#define DIOOCGBADPF_FHJLLHCLPNP_OFFSET UNITYSDK_OFFSET(0x20D85FD0)
+#define DIOOCGBADPF_JCEBBPKPNLK_OFFSET UNITYSDK_OFFSET(0x20D85EE0)
+#define DIOOCGBADPF_KNEHEDGMFKB_OFFSET UNITYSDK_OFFSET(0x20D85C00)
+#define DIOOCGBADPF_NDHICLCLKBH_OFFSET UNITYSDK_OFFSET(0x20D86040)
 
-inline static constexpr unsigned int DIOOCGBADPF_TypeDefinitionIndex = 36198;
+inline static constexpr unsigned int DIOOCGBADPF_TypeDefinitionIndex = 36956;
 
 	class DIOOCGBADPF : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_LCEHLLJPDBM()
 		{
-			return (::System::String**)UnitySDK::FromName("", "DIOOCGBADPF")->GetStaticField(0x9620);
+			return (::System::String**)UnitySDK::FromName("", "DIOOCGBADPF")->GetStaticField(0x4F00);
 		}
 
 		static ::System::String** StaticGet_EOOAOBGPFKC()
 		{
-			return (::System::String**)UnitySDK::FromName("", "DIOOCGBADPF")->GetStaticField(0x9628);
+			return (::System::String**)UnitySDK::FromName("", "DIOOCGBADPF")->GetStaticField(0x4F08);
 		}
 
 		static ::RPG::Client::FileVisitorPosMode* StaticGet_JMCNIANAFBO()
 		{
-			return (::RPG::Client::FileVisitorPosMode*)UnitySDK::FromName("", "DIOOCGBADPF")->GetStaticField(0x930);
+			return (::RPG::Client::FileVisitorPosMode*)UnitySDK::FromName("", "DIOOCGBADPF")->GetStaticField(0x3450);
 		}
 
 		static ::System::Void _cctor()

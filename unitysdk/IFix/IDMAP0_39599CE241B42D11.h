@@ -3,7 +3,7 @@
 
 namespace IFix
 {
-	inline static constexpr unsigned int IDMAP0_39599CE241B42D11_TypeDefinitionIndex = 46065;
+	inline static constexpr unsigned int IDMAP0_39599CE241B42D11_TypeDefinitionIndex = 46893;
 
 	enum class IDMAP0_39599CE241B42D11 : ::System::Int32
 	{

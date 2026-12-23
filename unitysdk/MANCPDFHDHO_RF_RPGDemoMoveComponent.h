@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MANCPDFHDHO_RF_RPGDemoMoveComponent_TypeDefinitionIndex = 38111;
+inline static constexpr unsigned int MANCPDFHDHO_RF_RPGDemoMoveComponent_TypeDefinitionIndex = 38771;
 
 	enum class MANCPDFHDHO_RF_RPGDemoMoveComponent : ::System::Byte
 	{

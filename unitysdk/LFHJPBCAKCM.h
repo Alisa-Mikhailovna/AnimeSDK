@@ -4,11 +4,11 @@ class NMFCOFBDPKK;
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LFHJPBCAKCM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF03BF0)
-#define LFHJPBCAKCM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBF03C20)
-#define LFHJPBCAKCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF03C60)
+#define LFHJPBCAKCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC653A70)
+#define LFHJPBCAKCM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC653AA0)
+#define LFHJPBCAKCM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC653AE0)
 
-inline static constexpr unsigned int LFHJPBCAKCM_TypeDefinitionIndex = 54984;
+inline static constexpr unsigned int LFHJPBCAKCM_TypeDefinitionIndex = 56113;
 
 	class LFHJPBCAKCM
 	{

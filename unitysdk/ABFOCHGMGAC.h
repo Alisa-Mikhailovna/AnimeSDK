@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LockTargetShield; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ABFOCHGMGAC_CTOR_OFFSET UNITYSDK_OFFSET(0xB755DA0)
-#define ABFOCHGMGAC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB755DD0)
+#define ABFOCHGMGAC_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA0220)
+#define ABFOCHGMGAC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAA0250)
 
-inline static constexpr unsigned int ABFOCHGMGAC_TypeDefinitionIndex = 56335;
+inline static constexpr unsigned int ABFOCHGMGAC_TypeDefinitionIndex = 57464;
 
 	class ABFOCHGMGAC
 	{

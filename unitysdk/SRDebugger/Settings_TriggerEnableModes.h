@@ -3,7 +3,7 @@
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int Settings_TriggerEnableModes_TypeDefinitionIndex = 38905;
+	inline static constexpr unsigned int Settings_TriggerEnableModes_TypeDefinitionIndex = 39564;
 
 	enum class Settings_TriggerEnableModes : ::System::Int32
 	{

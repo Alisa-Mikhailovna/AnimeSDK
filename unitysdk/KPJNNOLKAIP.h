@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KPJNNOLKAIP_ACGBIOICLEO_OFFSET UNITYSDK_OFFSET(0xBE15010)
+#define KPJNNOLKAIP_ACGBIOICLEO_OFFSET UNITYSDK_OFFSET(0xC582680)
 
-inline static constexpr unsigned int KPJNNOLKAIP_TypeDefinitionIndex = 79861;
+inline static constexpr unsigned int KPJNNOLKAIP_TypeDefinitionIndex = 81442;
 
 	class KPJNNOLKAIP : public ::System::Object
 	{

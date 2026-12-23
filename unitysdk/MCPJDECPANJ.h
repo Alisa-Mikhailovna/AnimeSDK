@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LPHINGPIEAJ;
 
-#define MCPJDECPANJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC13A6A0)
-#define MCPJDECPANJ_NACJFKDONCG_OFFSET UNITYSDK_OFFSET(0xC13A520)
+#define MCPJDECPANJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC8BB100)
+#define MCPJDECPANJ_NACJFKDONCG_OFFSET UNITYSDK_OFFSET(0xC8BAF80)
 
-inline static constexpr unsigned int MCPJDECPANJ_TypeDefinitionIndex = 79942;
+inline static constexpr unsigned int MCPJDECPANJ_TypeDefinitionIndex = 81523;
 
 	class MCPJDECPANJ : public ::System::Object
 	{

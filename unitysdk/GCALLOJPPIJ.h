@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GCALLOJPPIJ_TypeDefinitionIndex = 26831;
+inline static constexpr unsigned int GCALLOJPPIJ_TypeDefinitionIndex = 27489;
 
 	enum class GCALLOJPPIJ : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 class MOPOKJECALI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PIJABFONEEI_CTOR_OFFSET UNITYSDK_OFFSET(0xCB914D0)
-#define PIJABFONEEI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB91500)
+#define PIJABFONEEI_CTOR_OFFSET UNITYSDK_OFFSET(0xD3AE7E0)
+#define PIJABFONEEI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3AE810)
 
-inline static constexpr unsigned int PIJABFONEEI_TypeDefinitionIndex = 56566;
+inline static constexpr unsigned int PIJABFONEEI_TypeDefinitionIndex = 57695;
 
 	class PIJABFONEEI
 	{

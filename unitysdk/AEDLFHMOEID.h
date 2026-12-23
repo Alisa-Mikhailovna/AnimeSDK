@@ -5,19 +5,19 @@ namespace System { class String; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class GameObject; }
 
-#define AEDLFHMOEID_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xB7B1EA0)
-#define AEDLFHMOEID_CTOR_OFFSET UNITYSDK_OFFSET(0xB7B2000)
-#define AEDLFHMOEID_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xB7B1E10)
-#define AEDLFHMOEID_KKHOMFOPFJA_OFFSET UNITYSDK_OFFSET(0xB7B1F10)
-#define AEDLFHMOEID__ONBIND_OFFSET UNITYSDK_OFFSET(0xB7B1D70)
+#define AEDLFHMOEID_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xDA81C60)
+#define AEDLFHMOEID_CTOR_OFFSET UNITYSDK_OFFSET(0xDA81DC0)
+#define AEDLFHMOEID_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xDA81BD0)
+#define AEDLFHMOEID_KKHOMFOPFJA_OFFSET UNITYSDK_OFFSET(0xDA81CD0)
+#define AEDLFHMOEID__ONBIND_OFFSET UNITYSDK_OFFSET(0xDA81B30)
 
-inline static constexpr unsigned int AEDLFHMOEID_TypeDefinitionIndex = 74008;
+inline static constexpr unsigned int AEDLFHMOEID_TypeDefinitionIndex = 75219;
 
 	class AEDLFHMOEID : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animation* PMOJILOJEPE; // 0x60
 		::UnityEngine::GameObject* ADBCGAPLGOL; // 0x68
+		::UnityEngine::Animation* PMOJILOJEPE; // 0x70
 		// static const ::System::String* AILCOOFIDPG; // 0x0
 		// static const ::System::String* IIPEBGKKNLC; // 0x0
 		::System::Void _ctor()

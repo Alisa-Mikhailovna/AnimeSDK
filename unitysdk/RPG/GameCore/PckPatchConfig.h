@@ -8,13 +8,13 @@ namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_PCKPATCHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB0D570)
-#define RPG_GAMECORE_PCKPATCHCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1EB0D580)
-#define RPG_GAMECORE_PCKPATCHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB0D470)
+#define RPG_GAMECORE_PCKPATCHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B7B20)
+#define RPG_GAMECORE_PCKPATCHCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F9B7B30)
+#define RPG_GAMECORE_PCKPATCHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B7A20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PckPatchConfig_TypeDefinitionIndex = 16559;
+	inline static constexpr unsigned int PckPatchConfig_TypeDefinitionIndex = 16990;
 
 	class PckPatchConfig : public ::RPG::GameCore::JsonConfig
 	{

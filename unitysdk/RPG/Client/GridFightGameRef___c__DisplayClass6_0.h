@@ -7,20 +7,20 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB2C410)
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS6_0__SENDGRIDFIGHTREADGAMEREFUPDATEREQ_B__0_OFFSET UNITYSDK_OFFSET(0xDB2C420)
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS6_0__SENDGRIDFIGHTREADGAMEREFUPDATEREQ_B__1_OFFSET UNITYSDK_OFFSET(0xDB2C490)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4ADD00)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS6_0__SENDGRIDFIGHTREADGAMEREFUPDATEREQ_B__0_OFFSET UNITYSDK_OFFSET(0xE4B7800)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS6_0__SENDGRIDFIGHTREADGAMEREFUPDATEREQ_B__1_OFFSET UNITYSDK_OFFSET(0xE4B7870)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRef___c__DisplayClass6_0_TypeDefinitionIndex = 66255;
+	inline static constexpr unsigned int GridFightGameRef___c__DisplayClass6_0_TypeDefinitionIndex = 67443;
 
 	class GridFightGameRef___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
 		::System::Action_1<::System::Boolean>* callback; // 0x10
-		::RPG::Client::GridFightGameRef* __4__this; // 0x18
-		::Il2CppArray<::System::String*>* ids; // 0x20
+		::Il2CppArray<::System::String*>* ids; // 0x18
+		::RPG::Client::GridFightGameRef* __4__this; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS6_0_CTOR_OFFSET))(this);

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CELESTIALBODYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE8FB470)
+#define CELESTIALBODYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF318850)
 
-inline static constexpr unsigned int CelestialBodyData_TypeDefinitionIndex = 48335;
+inline static constexpr unsigned int CelestialBodyData_TypeDefinitionIndex = 49181;
 
 	class CelestialBodyData : public ::System::Object
 	{

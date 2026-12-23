@@ -4,14 +4,13 @@
 namespace RPG::Client::Prop { class InsertionPuzzleItem; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_PROP_INSERTIONPUZZLEBOARD___C__DISPLAYCLASS13_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE75DC10)
-#define RPG_CLIENT_PROP_INSERTIONPUZZLEBOARD___C__DISPLAYCLASS13_1__PLAYERROTATEAROUNDCENTER_B__0_OFFSET UNITYSDK_OFFSET(0xE75DC20)
+#define RPG_CLIENT_PROP_INSERTIONPUZZLEBOARD___C__DISPLAYCLASS13_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF1148D0)
+#define RPG_CLIENT_PROP_INSERTIONPUZZLEBOARD___C__DISPLAYCLASS13_1__PLAYERROTATEAROUNDCENTER_B__0_OFFSET UNITYSDK_OFFSET(0xF1148E0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int InsertionPuzzleBoard___c__DisplayClass13_1_TypeDefinitionIndex = 81361;
+	inline static constexpr unsigned int InsertionPuzzleBoard___c__DisplayClass13_1_TypeDefinitionIndex = 83266;
 
-	template <typename T>
 	class InsertionPuzzleBoard___c__DisplayClass13_1 : public ::System::Object
 	{
 	public:

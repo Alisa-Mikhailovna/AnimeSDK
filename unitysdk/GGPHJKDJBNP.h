@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define GGPHJKDJBNP_CTOR_OFFSET UNITYSDK_OFFSET(0x1694D560)
+#define GGPHJKDJBNP_CTOR_OFFSET UNITYSDK_OFFSET(0x1749FC10)
 
-inline static constexpr unsigned int GGPHJKDJBNP_TypeDefinitionIndex = 48838;
+inline static constexpr unsigned int GGPHJKDJBNP_TypeDefinitionIndex = 49687;
 
 	class GGPHJKDJBNP : public ::UnityEngine::Playables::PlayableBehaviour
 	{

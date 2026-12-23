@@ -4,7 +4,7 @@ namespace RPG::Client::CityCarFlow { class MonoCityCar; }
 
 namespace RPG::Client::CityCarFlow
 {
-	inline static constexpr unsigned int MonoCityCarEmitter_Rule_TypeDefinitionIndex = 85099;
+	inline static constexpr unsigned int MonoCityCarEmitter_Rule_TypeDefinitionIndex = 88458;
 
 	struct alignas(8) MonoCityCarEmitter_Rule
 	{

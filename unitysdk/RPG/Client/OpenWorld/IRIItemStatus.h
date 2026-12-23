@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int IRIItemStatus_TypeDefinitionIndex = 76033;
+	inline static constexpr unsigned int IRIItemStatus_TypeDefinitionIndex = 77265;
 
 	enum class IRIItemStatus : ::System::Int32
 	{

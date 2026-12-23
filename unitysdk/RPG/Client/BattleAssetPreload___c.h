@@ -5,25 +5,25 @@ namespace RPG::Client { class BattleAssetPreload_AssetPreloadGroup; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_BATTLEASSETPRELOAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD15C0A0)
-#define RPG_CLIENT_BATTLEASSETPRELOAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD15C0D0)
-#define RPG_CLIENT_BATTLEASSETPRELOAD___C__SET_PRELOADPHASE_B__80_0_OFFSET UNITYSDK_OFFSET(0xD15C0E0)
+#define RPG_CLIENT_BATTLEASSETPRELOAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD9FC6A0)
+#define RPG_CLIENT_BATTLEASSETPRELOAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD9FC6D0)
+#define RPG_CLIENT_BATTLEASSETPRELOAD___C__SET_PRELOADPHASE_B__80_0_OFFSET UNITYSDK_OFFSET(0xD9FC6E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleAssetPreload___c_TypeDefinitionIndex = 60941;
+	inline static constexpr unsigned int BattleAssetPreload___c_TypeDefinitionIndex = 62078;
 
 	class BattleAssetPreload___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x59E90);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x633D0);
 		}
 
 		static ::System::Action_1<::System::Object*>** StaticGet___9__80_0()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x59E98);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x633D8);
 		}
 
 		static ::System::Void _cctor()

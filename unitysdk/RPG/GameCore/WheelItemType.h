@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WheelItemType_TypeDefinitionIndex = 25293;
+	inline static constexpr unsigned int WheelItemType_TypeDefinitionIndex = 25950;
 
 	enum class WheelItemType : ::System::Int32
 	{

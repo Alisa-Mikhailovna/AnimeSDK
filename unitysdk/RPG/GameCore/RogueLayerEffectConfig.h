@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueLayerEffectConfig; }
 
-#define RPG_GAMECORE_ROGUELAYEREFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC1BAF0)
-#define RPG_GAMECORE_ROGUELAYEREFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC1BAB0)
+#define RPG_GAMECORE_ROGUELAYEREFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC2D70)
+#define RPG_GAMECORE_ROGUELAYEREFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAC2D30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueLayerEffectConfig_TypeDefinitionIndex = 18091;
+	inline static constexpr unsigned int RogueLayerEffectConfig_TypeDefinitionIndex = 18711;
 
 	class RogueLayerEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

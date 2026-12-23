@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/GHADLBDBHNA.h"
 
-#define DKFLMHICIJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D777130)
+#define DKFLMHICIJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BA190)
 
-inline static constexpr unsigned int DKFLMHICIJG_TypeDefinitionIndex = 37795;
+inline static constexpr unsigned int DKFLMHICIJG_TypeDefinitionIndex = 38455;
 
 	class DKFLMHICIJG : public ::GHADLBDBHNA
 	{

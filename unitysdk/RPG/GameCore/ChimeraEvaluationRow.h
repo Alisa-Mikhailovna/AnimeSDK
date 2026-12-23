@@ -6,19 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraEvaluationRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERAEVALUATIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BD730)
-#define RPG_GAMECORE_CHIMERAEVALUATIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7BD4C0)
+#define RPG_GAMECORE_CHIMERAEVALUATIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66BED0)
+#define RPG_GAMECORE_CHIMERAEVALUATIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F66BC60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraEvaluationRow_TypeDefinitionIndex = 13095;
+	inline static constexpr unsigned int ChimeraEvaluationRow_TypeDefinitionIndex = 13461;
 
 	class ChimeraEvaluationRow : public ::System::Object
 	{
 	public:
 		::System::String* ConditionJson; // 0x10
-		::RPG::Client::TextID EvaluationName; // 0x18
-		::RPG::Client::TextID EvaluationDesc; // 0x28
+		::RPG::Client::TextID EvaluationDesc; // 0x18
+		::RPG::Client::TextID EvaluationName; // 0x28
 		::System::UInt32 EvaluationID; // 0x38
 		::System::UInt32 GroupID; // 0x3C
 		::System::Void _ctor()

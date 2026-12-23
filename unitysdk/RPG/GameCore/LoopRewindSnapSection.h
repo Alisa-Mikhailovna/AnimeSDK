@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LoopRewindSnapSection; }
 
-#define RPG_GAMECORE_LOOPREWINDSNAPSECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38EA0)
-#define RPG_GAMECORE_LOOPREWINDSNAPSECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA38D20)
+#define RPG_GAMECORE_LOOPREWINDSNAPSECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E3320)
+#define RPG_GAMECORE_LOOPREWINDSNAPSECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E31A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LoopRewindSnapSection_TypeDefinitionIndex = 20976;
+	inline static constexpr unsigned int LoopRewindSnapSection_TypeDefinitionIndex = 21623;
 
 	class LoopRewindSnapSection : public ::RPG::GameCore::JsonConfig
 	{

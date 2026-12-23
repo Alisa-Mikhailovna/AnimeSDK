@@ -6,22 +6,22 @@ class LLFEHBKEFDM;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace System { class String; }
 
-#define LLFEHBKEFDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E309910)
-#define LLFEHBKEFDM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E309980)
-#define LLFEHBKEFDM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E309880)
+#define LLFEHBKEFDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F19A1A0)
+#define LLFEHBKEFDM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F19A210)
+#define LLFEHBKEFDM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F19A110)
 
-inline static constexpr unsigned int LLFEHBKEFDM_TypeDefinitionIndex = 23315;
+inline static constexpr unsigned int LLFEHBKEFDM_TypeDefinitionIndex = 23963;
 
 	class LLFEHBKEFDM : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::System::String*>* NGIMHEEFALB; // 0x18
-		::Il2CppArray<::System::String*>* MFMLJBGBBJI; // 0x20
-		::RPG::GameCore::DynamicFloat* KNAGKOPDEAJ; // 0x28
-		::Il2CppArray<::System::String*>* ANLGDGBOHCA; // 0x30
-		::Il2CppArray<::System::String*>* JGDMGEKAHMI; // 0x38
-		::System::String* ECNKCCNJNPJ; // 0x40
-		::Il2CppArray<::System::String*>* OJFKGJBEDEG; // 0x48
+		::Il2CppArray<::System::String*>* OJFKGJBEDEG; // 0x18
+		::RPG::GameCore::DynamicFloat* KNAGKOPDEAJ; // 0x20
+		::System::String* ECNKCCNJNPJ; // 0x28
+		::Il2CppArray<::System::String*>* NGIMHEEFALB; // 0x30
+		::Il2CppArray<::System::String*>* MFMLJBGBBJI; // 0x38
+		::Il2CppArray<::System::String*>* ANLGDGBOHCA; // 0x40
+		::Il2CppArray<::System::String*>* JGDMGEKAHMI; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LLFEHBKEFDM_CTOR_OFFSET))(this);

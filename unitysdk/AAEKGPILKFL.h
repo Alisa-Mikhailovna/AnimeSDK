@@ -3,10 +3,10 @@
 class EOCOMGDMJBD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define AAEKGPILKFL_CTOR_OFFSET UNITYSDK_OFFSET(0xB7271E0)
-#define AAEKGPILKFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB727210)
+#define AAEKGPILKFL_CTOR_OFFSET UNITYSDK_OFFSET(0xBA70210)
+#define AAEKGPILKFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA70240)
 
-inline static constexpr unsigned int AAEKGPILKFL_TypeDefinitionIndex = 55453;
+inline static constexpr unsigned int AAEKGPILKFL_TypeDefinitionIndex = 56582;
 
 	class AAEKGPILKFL
 	{

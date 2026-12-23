@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRComponentProperty_TypeDefinitionIndex = 40187;
+	inline static constexpr unsigned int EVRComponentProperty_TypeDefinitionIndex = 40846;
 
 	enum class EVRComponentProperty : ::System::Int32
 	{

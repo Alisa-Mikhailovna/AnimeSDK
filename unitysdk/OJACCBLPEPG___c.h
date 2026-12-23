@@ -5,23 +5,23 @@ class CBABAAOHGHH;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define OJACCBLPEPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC79FB60)
-#define OJACCBLPEPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC79FB90)
-#define OJACCBLPEPG___C__SKIPVIRTUALTIMETABLETONEXTSUBWAYARRIVED_B__28_0_OFFSET UNITYSDK_OFFSET(0xC79FBA0)
+#define OJACCBLPEPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF952D0)
+#define OJACCBLPEPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF95310)
+#define OJACCBLPEPG___C__SKIPVIRTUALTIMETABLETONEXTSUBWAYARRIVED_B__28_0_OFFSET UNITYSDK_OFFSET(0xCF95320)
 
-inline static constexpr unsigned int OJACCBLPEPG___c_TypeDefinitionIndex = 61104;
+inline static constexpr unsigned int OJACCBLPEPG___c_TypeDefinitionIndex = 62241;
 
 	class OJACCBLPEPG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x561B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69230);
 		}
 
 		static ::System::Func_2<::CBABAAOHGHH*, ::System::Boolean>** StaticGet___9__28_0()
 		{
-			return (::System::Func_2<::CBABAAOHGHH*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x561B8);
+			return (::System::Func_2<::CBABAAOHGHH*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69238);
 		}
 
 		static ::System::Void _cctor()

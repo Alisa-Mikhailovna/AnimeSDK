@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareChallengeLeft; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FKOFEHLGNLF_CTOR_OFFSET UNITYSDK_OFFSET(0x167932A0)
-#define FKOFEHLGNLF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x167932D0)
+#define FKOFEHLGNLF_CTOR_OFFSET UNITYSDK_OFFSET(0x172832C0)
+#define FKOFEHLGNLF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x172832F0)
 
-inline static constexpr unsigned int FKOFEHLGNLF_TypeDefinitionIndex = 55684;
+inline static constexpr unsigned int FKOFEHLGNLF_TypeDefinitionIndex = 56813;
 
 	class FKOFEHLGNLF
 	{

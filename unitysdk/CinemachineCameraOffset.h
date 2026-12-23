@@ -6,10 +6,10 @@
 #include "unitysdk/Cinemachine/CameraState.h"
 namespace Cinemachine { class CinemachineVirtualCameraBase; }
 
-#define CINEMACHINECAMERAOFFSET_CTOR_OFFSET UNITYSDK_OFFSET(0x174FA5E0)
-#define CINEMACHINECAMERAOFFSET_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0x174FA110)
+#define CINEMACHINECAMERAOFFSET_CTOR_OFFSET UNITYSDK_OFFSET(0x17DF45F0)
+#define CINEMACHINECAMERAOFFSET_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0x17DF4120)
 
-inline static constexpr unsigned int CinemachineCameraOffset_TypeDefinitionIndex = 40640;
+inline static constexpr unsigned int CinemachineCameraOffset_TypeDefinitionIndex = 41299;
 
 	class CinemachineCameraOffset : public ::Cinemachine::CinemachineExtension
 	{

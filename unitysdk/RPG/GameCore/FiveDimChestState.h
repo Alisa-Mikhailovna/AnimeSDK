@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimChestState_TypeDefinitionIndex = 18715;
+	inline static constexpr unsigned int FiveDimChestState_TypeDefinitionIndex = 19335;
 
 	enum class FiveDimChestState : ::System::Int32
 	{

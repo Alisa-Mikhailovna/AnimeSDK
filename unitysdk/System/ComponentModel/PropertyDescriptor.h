@@ -8,10 +8,10 @@ namespace System { class Type; }
 namespace System::Collections { class IList; }
 namespace System::ComponentModel { class TypeConverter; }
 
-#define SYSTEM_COMPONENTMODEL_PROPERTYDESCRIPTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x2029E400)
-#define SYSTEM_COMPONENTMODEL_PROPERTYDESCRIPTOR_EQUALS_OFFSET UNITYSDK_OFFSET(0x2029E410)
-#define SYSTEM_COMPONENTMODEL_PROPERTYDESCRIPTOR_FILLATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x2029E630)
-#define SYSTEM_COMPONENTMODEL_PROPERTYDESCRIPTOR_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x2029E640)
+#define SYSTEM_COMPONENTMODEL_PROPERTYDESCRIPTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x211996C0)
+#define SYSTEM_COMPONENTMODEL_PROPERTYDESCRIPTOR_EQUALS_OFFSET UNITYSDK_OFFSET(0x211996D0)
+#define SYSTEM_COMPONENTMODEL_PROPERTYDESCRIPTOR_FILLATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x211998F0)
+#define SYSTEM_COMPONENTMODEL_PROPERTYDESCRIPTOR_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x21199900)
 
 namespace System::ComponentModel
 {
@@ -20,8 +20,8 @@ namespace System::ComponentModel
 	class PropertyDescriptor : public ::System::ComponentModel::MemberDescriptor
 	{
 	public:
-		::System::ComponentModel::TypeConverter* converter; // 0x60
-		::Il2CppArray<::System::Type*>* editorTypes; // 0x68
+		::Il2CppArray<::System::Type*>* editorTypes; // 0x60
+		::System::ComponentModel::TypeConverter* converter; // 0x68
 		::Il2CppArray<::System::Object*>* editors; // 0x70
 		::System::Int32 editorCount; // 0x78
 		::System::Void _ctor(::System::String* a1, ::Il2CppArray<::System::Attribute*>* a2)

@@ -5,21 +5,21 @@
 class MBBPMEANHCL;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define JCMGAAFJHHN_CTOR_OFFSET UNITYSDK_OFFSET(0xB8EB1E0)
-#define JCMGAAFJHHN_GET_CACHEKEY_OFFSET UNITYSDK_OFFSET(0xB8EB1A0)
-#define JCMGAAFJHHN_GET_ID_OFFSET UNITYSDK_OFFSET(0xB8EB1B0)
-#define JCMGAAFJHHN_GET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0xB8EB1D0)
-#define JCMGAAFJHHN_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xB8EB1C0)
+#define JCMGAAFJHHN_CTOR_OFFSET UNITYSDK_OFFSET(0xBFC9270)
+#define JCMGAAFJHHN_GET_CACHEKEY_OFFSET UNITYSDK_OFFSET(0xBFC9230)
+#define JCMGAAFJHHN_GET_ID_OFFSET UNITYSDK_OFFSET(0xBFC9240)
+#define JCMGAAFJHHN_GET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0xBFC9260)
+#define JCMGAAFJHHN_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xBFC9250)
 
-inline static constexpr unsigned int JCMGAAFJHHN_TypeDefinitionIndex = 82873;
+inline static constexpr unsigned int JCMGAAFJHHN_TypeDefinitionIndex = 84781;
 
 	class JCMGAAFJHHN : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::IReadOnlyList_1<::System::Int32>* _ParamList_k__BackingField; // 0x10
-		::System::UInt32 _ID_k__BackingField; // 0x18
-		::RPG::Client::MechCraft::MechCraftConditionType _Type_k__BackingField; // 0x1C
-		::System::Int32 _CacheKey_k__BackingField; // 0x20
+		::RPG::Client::MechCraft::MechCraftConditionType _Type_k__BackingField; // 0x18
+		::System::Int32 _CacheKey_k__BackingField; // 0x1C
+		::System::UInt32 _ID_k__BackingField; // 0x20
 		::System::Void _ctor(::MBBPMEANHCL* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::MBBPMEANHCL*))((::PBYTE)hIl2Cpp + JCMGAAFJHHN_CTOR_OFFSET))(this, a1);

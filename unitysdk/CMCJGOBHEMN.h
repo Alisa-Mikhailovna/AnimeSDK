@@ -5,12 +5,12 @@ class KFNCAIHIHCM;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CMCJGOBHEMN_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0xE3661F0)
-#define CMCJGOBHEMN_CTOR_OFFSET UNITYSDK_OFFSET(0xE3662D0)
-#define CMCJGOBHEMN_NHMEGICGKHG_OFFSET UNITYSDK_OFFSET(0xE366130)
-#define CMCJGOBHEMN_NHMHMBBMKID_OFFSET UNITYSDK_OFFSET(0xE3660D0)
+#define CMCJGOBHEMN_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0xED6EDC0)
+#define CMCJGOBHEMN_CTOR_OFFSET UNITYSDK_OFFSET(0xED6EEA0)
+#define CMCJGOBHEMN_NHMEGICGKHG_OFFSET UNITYSDK_OFFSET(0xED6ED00)
+#define CMCJGOBHEMN_NHMHMBBMKID_OFFSET UNITYSDK_OFFSET(0xED6ECA0)
 
-inline static constexpr unsigned int CMCJGOBHEMN_TypeDefinitionIndex = 67432;
+inline static constexpr unsigned int CMCJGOBHEMN_TypeDefinitionIndex = 68624;
 
 	class CMCJGOBHEMN : public ::System::Object
 	{

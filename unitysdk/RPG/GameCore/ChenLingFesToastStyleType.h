@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesToastStyleType_TypeDefinitionIndex = 18595;
+	inline static constexpr unsigned int ChenLingFesToastStyleType_TypeDefinitionIndex = 19215;
 
 	enum class ChenLingFesToastStyleType : ::System::Int32
 	{

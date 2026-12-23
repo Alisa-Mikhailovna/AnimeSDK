@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MIGEAMGGJFN_SummonUnitSummonerType_TypeDefinitionIndex = 63626;
+inline static constexpr unsigned int MIGEAMGGJFN_SummonUnitSummonerType_TypeDefinitionIndex = 64803;
 
 	enum class MIGEAMGGJFN_SummonUnitSummonerType : ::System::Int32
 	{

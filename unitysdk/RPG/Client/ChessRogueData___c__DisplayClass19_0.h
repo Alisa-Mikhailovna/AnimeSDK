@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ChessRogueModifierDataItem; }
 
-#define RPG_CLIENT_CHESSROGUEDATA___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD4566F0)
-#define RPG_CLIENT_CHESSROGUEDATA___C__DISPLAYCLASS19_0___TRYREMOVEROGUEMODIFIER_B__0_OFFSET UNITYSDK_OFFSET(0xD456720)
+#define RPG_CLIENT_CHESSROGUEDATA___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD90630)
+#define RPG_CLIENT_CHESSROGUEDATA___C__DISPLAYCLASS19_0___TRYREMOVEROGUEMODIFIER_B__0_OFFSET UNITYSDK_OFFSET(0xDD90660)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChessRogueData___c__DisplayClass19_0_TypeDefinitionIndex = 68874;
+	inline static constexpr unsigned int ChessRogueData___c__DisplayClass19_0_TypeDefinitionIndex = 70075;
 
 	class ChessRogueData___c__DisplayClass19_0 : public ::System::Object
 	{

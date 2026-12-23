@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareLastKillType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AMHJDKGBNDP_CTOR_OFFSET UNITYSDK_OFFSET(0x163EE260)
-#define AMHJDKGBNDP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x163EE290)
+#define AMHJDKGBNDP_CTOR_OFFSET UNITYSDK_OFFSET(0x17099520)
+#define AMHJDKGBNDP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17099550)
 
-inline static constexpr unsigned int AMHJDKGBNDP_TypeDefinitionIndex = 55705;
+inline static constexpr unsigned int AMHJDKGBNDP_TypeDefinitionIndex = 56834;
 
 	class AMHJDKGBNDP
 	{

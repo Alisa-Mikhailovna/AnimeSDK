@@ -5,9 +5,9 @@ class BKHHFIJCHEP;
 class IBPGDJEBPFN;
 class JCLBAEHIBLA;
 
-#define CEOPAIMDOHN_CTOR_OFFSET UNITYSDK_OFFSET(0xD35D5F0)
+#define CEOPAIMDOHN_CTOR_OFFSET UNITYSDK_OFFSET(0xDD64590)
 
-inline static constexpr unsigned int CEOPAIMDOHN_TypeDefinitionIndex = 61625;
+inline static constexpr unsigned int CEOPAIMDOHN_TypeDefinitionIndex = 62779;
 
 	class CEOPAIMDOHN : public ::DAMIINECKKH
 	{

@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_Result_TypeDefinitionIndex = 41424;
+	inline static constexpr unsigned int HAPI_Result_TypeDefinitionIndex = 42082;
 
 	enum class HAPI_Result : ::System::Int32
 	{

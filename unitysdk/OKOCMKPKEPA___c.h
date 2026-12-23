@@ -5,23 +5,23 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class Material; }
 
-#define OKOCMKPKEPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC7EE060)
-#define OKOCMKPKEPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC7EE0A0)
-#define OKOCMKPKEPA___C___CTOR_B__30_0_OFFSET UNITYSDK_OFFSET(0xC7EE0B0)
+#define OKOCMKPKEPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCFE8070)
+#define OKOCMKPKEPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCFE80B0)
+#define OKOCMKPKEPA___C___CTOR_B__30_0_OFFSET UNITYSDK_OFFSET(0xCFE80C0)
 
-inline static constexpr unsigned int OKOCMKPKEPA___c_TypeDefinitionIndex = 48802;
+inline static constexpr unsigned int OKOCMKPKEPA___c_TypeDefinitionIndex = 49651;
 
 	class OKOCMKPKEPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x562A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C030);
 		}
 
 		static ::System::Func_2<::UnityEngine::Material*, ::UnityEngine::Material*>** StaticGet___9__30_0()
 		{
-			return (::System::Func_2<::UnityEngine::Material*, ::UnityEngine::Material*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x562A8);
+			return (::System::Func_2<::UnityEngine::Material*, ::UnityEngine::Material*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C038);
 		}
 
 		static ::System::Void _cctor()

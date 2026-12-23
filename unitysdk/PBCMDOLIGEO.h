@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HighlightEntityActionBar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBCMDOLIGEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC8E5AD0)
-#define PBCMDOLIGEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8E5B00)
+#define PBCMDOLIGEO_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F2E80)
+#define PBCMDOLIGEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0F2EB0)
 
-inline static constexpr unsigned int PBCMDOLIGEO_TypeDefinitionIndex = 56278;
+inline static constexpr unsigned int PBCMDOLIGEO_TypeDefinitionIndex = 57407;
 
 	class PBCMDOLIGEO
 	{

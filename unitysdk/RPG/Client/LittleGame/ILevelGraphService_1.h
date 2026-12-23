@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ILevelGraphService_1_TypeDefinitionIndex = 43387;
+	inline static constexpr unsigned int ILevelGraphService_1_TypeDefinitionIndex = 44035;
 
 	template <typename T>
 	class ILevelGraphService_1

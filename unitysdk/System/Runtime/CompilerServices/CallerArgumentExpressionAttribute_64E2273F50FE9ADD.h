@@ -1,0 +1,22 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Attribute.h"
+namespace System { class String; }
+
+#define SYSTEM_RUNTIME_COMPILERSERVICES_CALLERARGUMENTEXPRESSIONATTRIBUTE_64E2273F50FE9ADD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3EFC20)
+
+namespace System::Runtime::CompilerServices
+{
+	inline static constexpr unsigned int CallerArgumentExpressionAttribute_64E2273F50FE9ADD_TypeDefinitionIndex = 10337;
+
+	class CallerArgumentExpressionAttribute_64E2273F50FE9ADD : public ::System::Attribute
+	{
+	public:
+		::System::String* _ParameterName_k__BackingField; // 0x10
+		::System::Void _ctor(::System::String* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_COMPILERSERVICES_CALLERARGUMENTEXPRESSIONATTRIBUTE_64E2273F50FE9ADD_CTOR_OFFSET))(this, a1);
+		}
+
+	};
+}

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvForceHideBillboard; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FIHAGHDNPLM_CTOR_OFFSET UNITYSDK_OFFSET(0x166C7BB0)
-#define FIHAGHDNPLM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166C7BE0)
+#define FIHAGHDNPLM_CTOR_OFFSET UNITYSDK_OFFSET(0x171F9180)
+#define FIHAGHDNPLM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171F91B0)
 
-inline static constexpr unsigned int FIHAGHDNPLM_TypeDefinitionIndex = 53481;
+inline static constexpr unsigned int FIHAGHDNPLM_TypeDefinitionIndex = 54594;
 
 	class FIHAGHDNPLM
 	{

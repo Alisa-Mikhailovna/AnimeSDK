@@ -3,10 +3,10 @@
 #include "unitysdk/PFDHDMPMEGE.h"
 #include "unitysdk/System/Object.h"
 
-#define OKIPLLDOPCA_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D5100)
-#define OKIPLLDOPCA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7D5110)
+#define OKIPLLDOPCA_CTOR_OFFSET UNITYSDK_OFFSET(0xCFCEC20)
+#define OKIPLLDOPCA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCFCEC30)
 
-inline static constexpr unsigned int OKIPLLDOPCA_TypeDefinitionIndex = 48722;
+inline static constexpr unsigned int OKIPLLDOPCA_TypeDefinitionIndex = 49570;
 
 	class OKIPLLDOPCA : public ::System::Object
 	{

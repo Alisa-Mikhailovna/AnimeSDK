@@ -5,25 +5,25 @@ namespace RPG::Client { class ToggleButton; }
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_TOGGLEBUTTONGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xED1E8F0)
-#define RPG_CLIENT_TOGGLEBUTTONGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xED1E930)
-#define RPG_CLIENT_TOGGLEBUTTONGROUP___C__ANYTOGGLESON_B__3_0_OFFSET UNITYSDK_OFFSET(0xED1E940)
+#define RPG_CLIENT_TOGGLEBUTTONGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF717240)
+#define RPG_CLIENT_TOGGLEBUTTONGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF717280)
+#define RPG_CLIENT_TOGGLEBUTTONGROUP___C__ANYTOGGLESON_B__3_0_OFFSET UNITYSDK_OFFSET(0xF717290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ToggleButtonGroup___c_TypeDefinitionIndex = 74772;
+	inline static constexpr unsigned int ToggleButtonGroup___c_TypeDefinitionIndex = 75992;
 
 	class ToggleButtonGroup___c : public ::System::Object
 	{
 	public:
 		static ::System::Predicate_1<::RPG::Client::ToggleButton*>** StaticGet___9__3_0()
 		{
-			return (::System::Predicate_1<::RPG::Client::ToggleButton*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2B330);
+			return (::System::Predicate_1<::RPG::Client::ToggleButton*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2EE40);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2B338);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2EE48);
 		}
 
 		static ::System::Void _cctor()

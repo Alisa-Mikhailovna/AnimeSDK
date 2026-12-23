@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KCLIKAPODAD;
 
-#define DNMOMHFDFGI_CTOR_OFFSET UNITYSDK_OFFSET(0x12DD3DB0)
-#define DNMOMHFDFGI_JKIBFIBAMKB_OFFSET UNITYSDK_OFFSET(0x12DD3DC0)
+#define DNMOMHFDFGI_CTOR_OFFSET UNITYSDK_OFFSET(0x13E89300)
+#define DNMOMHFDFGI_JKIBFIBAMKB_OFFSET UNITYSDK_OFFSET(0x13E89310)
 
-inline static constexpr unsigned int DNMOMHFDFGI_TypeDefinitionIndex = 64299;
+inline static constexpr unsigned int DNMOMHFDFGI_TypeDefinitionIndex = 65477;
 
 	class DNMOMHFDFGI : public ::System::Object
 	{

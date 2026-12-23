@@ -3,9 +3,9 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define KDMCICBOLJD_CTOR_OFFSET UNITYSDK_OFFSET(0xBBF1A40)
+#define KDMCICBOLJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D9430)
 
-inline static constexpr unsigned int KDMCICBOLJD_TypeDefinitionIndex = 80350;
+inline static constexpr unsigned int KDMCICBOLJD_TypeDefinitionIndex = 81931;
 
 	class KDMCICBOLJD : public ::System::Exception
 	{

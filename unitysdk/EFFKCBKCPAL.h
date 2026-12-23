@@ -6,10 +6,10 @@ class CMDIMAOAEIB;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define EFFKCBKCPAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1480CBA0)
-#define EFFKCBKCPAL_NPMPLDEGIJJ_OFFSET UNITYSDK_OFFSET(0x1480CBB0)
+#define EFFKCBKCPAL_CTOR_OFFSET UNITYSDK_OFFSET(0x162E5DC0)
+#define EFFKCBKCPAL_NPMPLDEGIJJ_OFFSET UNITYSDK_OFFSET(0x162E5DD0)
 
-inline static constexpr unsigned int EFFKCBKCPAL_TypeDefinitionIndex = 77083;
+inline static constexpr unsigned int EFFKCBKCPAL_TypeDefinitionIndex = 78327;
 
 	class EFFKCBKCPAL : public ::System::Object
 	{

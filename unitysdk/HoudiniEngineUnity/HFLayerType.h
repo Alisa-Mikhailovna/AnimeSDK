@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HFLayerType_TypeDefinitionIndex = 41744;
+	inline static constexpr unsigned int HFLayerType_TypeDefinitionIndex = 42402;
 
 	enum class HFLayerType : ::System::Int32
 	{

@@ -7,19 +7,19 @@ namespace RPGTools::Timeline { class CharacterFullBodyClip; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define FKANLHLBPLJ_AGEDNFOKALF_OFFSET UNITYSDK_OFFSET(0x16751410)
-#define FKANLHLBPLJ_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0x16750CB0)
-#define FKANLHLBPLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16751880)
-#define FKANLHLBPLJ_OBCKIOEGOGL_OFFSET UNITYSDK_OFFSET(0x167514B0)
-#define FKANLHLBPLJ_PMEJBHFCCJO_OFFSET UNITYSDK_OFFSET(0x16751660)
+#define FKANLHLBPLJ_AGEDNFOKALF_OFFSET UNITYSDK_OFFSET(0x1723F790)
+#define FKANLHLBPLJ_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0x1723F030)
+#define FKANLHLBPLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1723FC00)
+#define FKANLHLBPLJ_OBCKIOEGOGL_OFFSET UNITYSDK_OFFSET(0x1723F830)
+#define FKANLHLBPLJ_PMEJBHFCCJO_OFFSET UNITYSDK_OFFSET(0x1723F9E0)
 
-inline static constexpr unsigned int FKANLHLBPLJ_TypeDefinitionIndex = 48990;
+inline static constexpr unsigned int FKANLHLBPLJ_TypeDefinitionIndex = 49839;
 
 	class FKANLHLBPLJ : public ::RPGTools::Timeline::CustomEventBehaviour
 	{
 	public:
-		::BMDLLJPCEDN* EABKOHGCHFP; // 0x20
-		::Il2CppArray<::RPGTools::Timeline::CharacterFullBodyChainData*>* MMAEKLBBLOD; // 0x28
+		::Il2CppArray<::RPGTools::Timeline::CharacterFullBodyChainData*>* MMAEKLBBLOD; // 0x20
+		::BMDLLJPCEDN* EABKOHGCHFP; // 0x28
 		::RPGTools::Timeline::CharacterFullBodyClip* PJCDEGEDNFA; // 0x30
 		::System::Void _ctor()
 		{

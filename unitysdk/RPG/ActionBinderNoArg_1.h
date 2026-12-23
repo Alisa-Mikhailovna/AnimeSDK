@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int ActionBinderNoArg_1_TypeDefinitionIndex = 6350;
+	inline static constexpr unsigned int ActionBinderNoArg_1_TypeDefinitionIndex = 6363;
 
 	template <typename T>
 	class ActionBinderNoArg_1

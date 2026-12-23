@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesReportType_TypeDefinitionIndex = 68596;
+	inline static constexpr unsigned int PlanetFesReportType_TypeDefinitionIndex = 69788;
 
 	enum class PlanetFesReportType : ::System::Int32
 	{

@@ -7,24 +7,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SpaceZooFeatureConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SPACEZOOFEATURECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED06ED0)
-#define RPG_GAMECORE_SPACEZOOFEATURECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED06730)
+#define RPG_GAMECORE_SPACEZOOFEATURECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4E920)
+#define RPG_GAMECORE_SPACEZOOFEATURECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC4E180)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpaceZooFeatureConfigRow_TypeDefinitionIndex = 12431;
+	inline static constexpr unsigned int SpaceZooFeatureConfigRow_TypeDefinitionIndex = 12796;
 
 	class SpaceZooFeatureConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* ImagePath; // 0x10
-		::System::String* FeatureKey; // 0x18
-		::System::String* LargeImagePath; // 0x20
-		::System::UInt32 FeatureID; // 0x28
-		::System::UInt32 UnlockMissionID; // 0x2C
-		::RPG::Client::TextID Name; // 0x30
-		::RPG::GameCore::SpaceZooChannelType Channel; // 0x40
-		::System::UInt32 ResearchPoint; // 0x44
+		::System::String* LargeImagePath; // 0x10
+		::System::String* ImagePath; // 0x18
+		::System::String* FeatureKey; // 0x20
+		::System::UInt32 UnlockMissionID; // 0x28
+		::System::UInt32 ResearchPoint; // 0x2C
+		::System::UInt32 FeatureID; // 0x30
+		::RPG::GameCore::SpaceZooChannelType Channel; // 0x34
+		::RPG::Client::TextID Name; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SPACEZOOFEATURECONFIGROW_CTOR_OFFSET))(this);

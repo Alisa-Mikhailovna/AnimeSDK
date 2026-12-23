@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class SomatoCommonCameraConfig; }
 
-#define PFBOPCJOKDO_CTOR_OFFSET UNITYSDK_OFFSET(0xCAE9AA0)
+#define PFBOPCJOKDO_CTOR_OFFSET UNITYSDK_OFFSET(0xD339800)
 
-inline static constexpr unsigned int PFBOPCJOKDO_TypeDefinitionIndex = 57710;
+inline static constexpr unsigned int PFBOPCJOKDO_TypeDefinitionIndex = 58841;
 
 	class PFBOPCJOKDO : public ::System::Object
 	{

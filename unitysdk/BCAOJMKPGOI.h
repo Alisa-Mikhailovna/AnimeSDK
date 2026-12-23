@@ -6,19 +6,19 @@ class EDFANOKAAPJ;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BCAOJMKPGOI_CTOR_OFFSET UNITYSDK_OFFSET(0x170995C0)
-#define BCAOJMKPGOI_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0x17099DE0)
-#define BCAOJMKPGOI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17099CD0)
-#define BCAOJMKPGOI_KELLMBGNIJE_OFFSET UNITYSDK_OFFSET(0x17099FE0)
-#define BCAOJMKPGOI_MMAEFKBHOOH_OFFSET UNITYSDK_OFFSET(0x1709A090)
+#define BCAOJMKPGOI_CTOR_OFFSET UNITYSDK_OFFSET(0xBB01D40)
+#define BCAOJMKPGOI_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0xBB02560)
+#define BCAOJMKPGOI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBB02450)
+#define BCAOJMKPGOI_KELLMBGNIJE_OFFSET UNITYSDK_OFFSET(0xBB02760)
+#define BCAOJMKPGOI_MMAEFKBHOOH_OFFSET UNITYSDK_OFFSET(0xBB02810)
 
-inline static constexpr unsigned int BCAOJMKPGOI_TypeDefinitionIndex = 51105;
+inline static constexpr unsigned int BCAOJMKPGOI_TypeDefinitionIndex = 52184;
 
 	class BCAOJMKPGOI : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Collections::Generic::HashSet_1<::EDFANOKAAPJ*>*>* IDJPMKDPMKJ; // 0x10
-		::System::Collections::Generic::List_1<::EDFANOKAAPJ*>* ECIKLDGMMNJ; // 0x18
+		::System::Collections::Generic::List_1<::EDFANOKAAPJ*>* ECIKLDGMMNJ; // 0x10
+		::Il2CppArray<::System::Collections::Generic::HashSet_1<::EDFANOKAAPJ*>*>* IDJPMKDPMKJ; // 0x18
 		::System::Boolean IKCCLIAIGCL; // 0x20
 		::System::Void _ctor()
 		{

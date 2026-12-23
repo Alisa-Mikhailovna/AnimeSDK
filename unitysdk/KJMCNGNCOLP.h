@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KJMCNGNCOLP_CTOR_OFFSET UNITYSDK_OFFSET(0xBCF3C50)
+#define KJMCNGNCOLP_CTOR_OFFSET UNITYSDK_OFFSET(0xC3EDE70)
 
-inline static constexpr unsigned int KJMCNGNCOLP_TypeDefinitionIndex = 59784;
+inline static constexpr unsigned int KJMCNGNCOLP_TypeDefinitionIndex = 60918;
 
 	class KJMCNGNCOLP : public ::System::Object
 	{

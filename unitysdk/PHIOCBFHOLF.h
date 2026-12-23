@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class EffectPluginManager; }
 
-#define PHIOCBFHOLF_HIBMFAPHDFD_OFFSET UNITYSDK_OFFSET(0xCB745D0)
+#define PHIOCBFHOLF_HIBMFAPHDFD_OFFSET UNITYSDK_OFFSET(0xD3915A0)
 
-inline static constexpr unsigned int PHIOCBFHOLF_TypeDefinitionIndex = 72754;
+inline static constexpr unsigned int PHIOCBFHOLF_TypeDefinitionIndex = 73969;
 
 	class PHIOCBFHOLF : public ::System::Object
 	{

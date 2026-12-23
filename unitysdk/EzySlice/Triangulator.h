@@ -6,13 +6,13 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EZYSLICE_TRIANGULATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xB58A570)
-#define EZYSLICE_TRIANGULATOR_MONOTONECHAIN_1_OFFSET UNITYSDK_OFFSET(0xB5886A0)
-#define EZYSLICE_TRIANGULATOR_MONOTONECHAIN_OFFSET UNITYSDK_OFFSET(0xB58A4D0)
+#define EZYSLICE_TRIANGULATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C15D0)
+#define EZYSLICE_TRIANGULATOR_MONOTONECHAIN_1_OFFSET UNITYSDK_OFFSET(0xB8BF700)
+#define EZYSLICE_TRIANGULATOR_MONOTONECHAIN_OFFSET UNITYSDK_OFFSET(0xB8C1530)
 
 namespace EzySlice
 {
-	inline static constexpr unsigned int Triangulator_TypeDefinitionIndex = 48030;
+	inline static constexpr unsigned int Triangulator_TypeDefinitionIndex = 48876;
 
 	class Triangulator : public ::System::Object
 	{

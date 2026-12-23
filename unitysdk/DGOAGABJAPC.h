@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class TeamDataComponent; }
 
-inline static constexpr unsigned int DGOAGABJAPC_TypeDefinitionIndex = 57034;
+inline static constexpr unsigned int DGOAGABJAPC_TypeDefinitionIndex = 58164;
 
 	struct alignas(8) DGOAGABJAPC
 	{

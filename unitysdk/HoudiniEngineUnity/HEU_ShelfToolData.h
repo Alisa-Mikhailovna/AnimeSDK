@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_SHELFTOOLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB0C1B0)
+#define HOUDINIENGINEUNITY_HEU_SHELFTOOLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D927A50)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_ShelfToolData_TypeDefinitionIndex = 41636;
+	inline static constexpr unsigned int HEU_ShelfToolData_TypeDefinitionIndex = 42294;
 
 	class HEU_ShelfToolData : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class FAHIACFGMMP;
 namespace System { class Object; }
 
-#define FAHIACFGMMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6072B0)
-#define FAHIACFGMMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6072F0)
-#define FAHIACFGMMP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F607300)
+#define FAHIACFGMMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204D6B20)
+#define FAHIACFGMMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204D6B60)
+#define FAHIACFGMMP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x204D6B70)
 
-inline static constexpr unsigned int FAHIACFGMMP___c_TypeDefinitionIndex = 27448;
+inline static constexpr unsigned int FAHIACFGMMP___c_TypeDefinitionIndex = 28166;
 
 	class FAHIACFGMMP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55440);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x440D0);
 		}
 
 		static ::System::Void _cctor()

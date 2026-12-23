@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialBattleOperationType_TypeDefinitionIndex = 25296;
+	inline static constexpr unsigned int TutorialBattleOperationType_TypeDefinitionIndex = 25953;
 
 	enum class TutorialBattleOperationType : ::System::Int32
 	{

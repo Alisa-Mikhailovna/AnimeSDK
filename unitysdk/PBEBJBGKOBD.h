@@ -3,10 +3,10 @@
 namespace RPG::Client { class PlanetFesClearSpinAnim; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBEBJBGKOBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC8EE0F0)
-#define PBEBJBGKOBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8EE120)
+#define PBEBJBGKOBD_CTOR_OFFSET UNITYSDK_OFFSET(0xD0FD130)
+#define PBEBJBGKOBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0FD160)
 
-inline static constexpr unsigned int PBEBJBGKOBD_TypeDefinitionIndex = 59515;
+inline static constexpr unsigned int PBEBJBGKOBD_TypeDefinitionIndex = 60649;
 
 	class PBEBJBGKOBD
 	{

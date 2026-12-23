@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PEFDNLKKOKH_CTOR_OFFSET UNITYSDK_OFFSET(0xC941C80)
+#define PEFDNLKKOKH_CTOR_OFFSET UNITYSDK_OFFSET(0xD191270)
 
-inline static constexpr unsigned int PEFDNLKKOKH_TypeDefinitionIndex = 74957;
+inline static constexpr unsigned int PEFDNLKKOKH_TypeDefinitionIndex = 76183;
 
 	class PEFDNLKKOKH : public ::System::Object
 	{

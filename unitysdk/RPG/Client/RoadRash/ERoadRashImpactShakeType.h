@@ -3,7 +3,7 @@
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int ERoadRashImpactShakeType_TypeDefinitionIndex = 78168;
+	inline static constexpr unsigned int ERoadRashImpactShakeType_TypeDefinitionIndex = 79413;
 
 	enum class ERoadRashImpactShakeType : ::System::Int32
 	{

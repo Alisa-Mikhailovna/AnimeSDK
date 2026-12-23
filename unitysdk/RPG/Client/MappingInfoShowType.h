@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MappingInfoShowType_TypeDefinitionIndex = 64355;
+	inline static constexpr unsigned int MappingInfoShowType_TypeDefinitionIndex = 65533;
 
 	enum class MappingInfoShowType : ::System::Int32
 	{

@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BaseChenLingBattleAbilityNodeConfig; }
 namespace RPG::GameCore { class ChenLingParallelConfig; }
 
-#define RPG_GAMECORE_CHENLINGPARALLELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A3390)
-#define RPG_GAMECORE_CHENLINGPARALLELCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7A33A0)
-#define RPG_GAMECORE_CHENLINGPARALLELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7A3340)
+#define RPG_GAMECORE_CHENLINGPARALLELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F652130)
+#define RPG_GAMECORE_CHENLINGPARALLELCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F652140)
+#define RPG_GAMECORE_CHENLINGPARALLELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6520E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingParallelConfig_TypeDefinitionIndex = 15973;
+	inline static constexpr unsigned int ChenLingParallelConfig_TypeDefinitionIndex = 16343;
 
 	class ChenLingParallelConfig : public ::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig
 	{

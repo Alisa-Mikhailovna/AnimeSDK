@@ -5,21 +5,21 @@
 namespace RPG::Client { class LocalizedText; }
 namespace UnityEngine { class Transform; }
 
-#define GAGGKGFMFPG_CIJOMANLDLO_OFFSET UNITYSDK_OFFSET(0x1686EFB0)
-#define GAGGKGFMFPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1686F060)
-#define GAGGKGFMFPG_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0x1686EF50)
-#define GAGGKGFMFPG__ONBIND_OFFSET UNITYSDK_OFFSET(0x1686EDA0)
-#define GAGGKGFMFPG__ONINITPARAMS_OFFSET UNITYSDK_OFFSET(0x1686ED40)
+#define GAGGKGFMFPG_CIJOMANLDLO_OFFSET UNITYSDK_OFFSET(0x1736E110)
+#define GAGGKGFMFPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1736E1C0)
+#define GAGGKGFMFPG_NHPDCPKMNAM_OFFSET UNITYSDK_OFFSET(0x1736E0B0)
+#define GAGGKGFMFPG__ONBIND_OFFSET UNITYSDK_OFFSET(0x1736DF00)
+#define GAGGKGFMFPG__ONINITPARAMS_OFFSET UNITYSDK_OFFSET(0x1736DEA0)
 
-inline static constexpr unsigned int GAGGKGFMFPG_TypeDefinitionIndex = 73826;
+inline static constexpr unsigned int GAGGKGFMFPG_TypeDefinitionIndex = 75037;
 
 	class GAGGKGFMFPG : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::LocalizedText* EAEFJPKNMJJ; // 0x60
-		::UnityEngine::Transform* KKMDAOCHKFF; // 0x68
-		::System::Int32 COEMCOBPMKD; // 0x70
-		::System::Boolean AKBPNMEFGAO; // 0x74
+		::RPG::Client::LocalizedText* EAEFJPKNMJJ; // 0x68
+		::UnityEngine::Transform* KKMDAOCHKFF; // 0x70
+		::System::Int32 COEMCOBPMKD; // 0x78
+		::System::Boolean AKBPNMEFGAO; // 0x7C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GAGGKGFMFPG_CTOR_OFFSET))(this);

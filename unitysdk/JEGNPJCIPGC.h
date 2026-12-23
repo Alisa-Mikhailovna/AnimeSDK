@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HipplenGameSwitchCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JEGNPJCIPGC_CTOR_OFFSET UNITYSDK_OFFSET(0xB967BE0)
-#define JEGNPJCIPGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB967C10)
+#define JEGNPJCIPGC_CTOR_OFFSET UNITYSDK_OFFSET(0xC04B7C0)
+#define JEGNPJCIPGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC04B7F0)
 
-inline static constexpr unsigned int JEGNPJCIPGC_TypeDefinitionIndex = 53379;
+inline static constexpr unsigned int JEGNPJCIPGC_TypeDefinitionIndex = 54492;
 
 	class JEGNPJCIPGC
 	{

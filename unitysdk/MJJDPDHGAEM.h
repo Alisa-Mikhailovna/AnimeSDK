@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class DHCNDENHLGO;
 
-#define MJJDPDHGAEM_OFIMIEJMOGE_OFFSET UNITYSDK_OFFSET(0xC225600)
+#define MJJDPDHGAEM_OFIMIEJMOGE_OFFSET UNITYSDK_OFFSET(0xC9B46E0)
 
-inline static constexpr unsigned int MJJDPDHGAEM_TypeDefinitionIndex = 84351;
+inline static constexpr unsigned int MJJDPDHGAEM_TypeDefinitionIndex = 87023;
 
 	class MJJDPDHGAEM : public ::System::Object
 	{

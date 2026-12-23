@@ -6,21 +6,22 @@ class FCOEMCEDLNL;
 class JFDPLMMJDJD;
 namespace System { class String; }
 
-#define JFDPLMMJDJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E210650)
-#define JFDPLMMJDJD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E210350)
+#define JFDPLMMJDJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F09DBF0)
+#define JFDPLMMJDJD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F09D8F0)
 
-inline static constexpr unsigned int JFDPLMMJDJD_TypeDefinitionIndex = 12075;
+inline static constexpr unsigned int JFDPLMMJDJD_TypeDefinitionIndex = 12438;
 
 	class JFDPLMMJDJD : public ::System::Object
 	{
 	public:
 		::System::String* OOLEAPLDIEA; // 0x10
-		::System::Boolean BEDKAABCNDD; // 0x18
+		::RPG::Client::TextID OENAMINOLLF; // 0x18
+		::System::Boolean BEDKAABCNDD; // 0x28
 		::System::Byte _padding0[0x3];
-		::System::UInt32 PHFMCACHFIJ; // 0x1C
-		::RPG::Client::TextID JMBJBDDMNLO; // 0x20
-		::RPG::Client::TextID OENAMINOLLF; // 0x30
-		::System::UInt32 BNLCCCCMABF; // 0x40
+		::System::UInt32 PHFMCACHFIJ; // 0x2C
+		::System::UInt32 BNLCCCCMABF; // 0x30
+		::System::Byte _padding1[0x4];
+		::RPG::Client::TextID JMBJBDDMNLO; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JFDPLMMJDJD_CTOR_OFFSET))(this);

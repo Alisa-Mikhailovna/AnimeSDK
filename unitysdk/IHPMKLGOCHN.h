@@ -5,10 +5,10 @@ class CIIKBJFOKHL;
 namespace RPG::GameCore { class BaseChenLingBattleEffect; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IHPMKLGOCHN_CTOR_OFFSET UNITYSDK_OFFSET(0x173E5FC0)
-#define IHPMKLGOCHN_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x173E56C0)
+#define IHPMKLGOCHN_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA23A0)
+#define IHPMKLGOCHN_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xBDA1AA0)
 
-inline static constexpr unsigned int IHPMKLGOCHN_TypeDefinitionIndex = 80624;
+inline static constexpr unsigned int IHPMKLGOCHN_TypeDefinitionIndex = 82205;
 
 	class IHPMKLGOCHN : public ::System::Object
 	{

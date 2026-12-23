@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DarkTeamFightFormationParams; }
 
-#define RPG_GAMECORE_DARKTEAMFIGHTFORMATIONPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8066D0)
-#define RPG_GAMECORE_DARKTEAMFIGHTFORMATIONPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8064E0)
+#define RPG_GAMECORE_DARKTEAMFIGHTFORMATIONPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C6370)
+#define RPG_GAMECORE_DARKTEAMFIGHTFORMATIONPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6C6180)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DarkTeamFightFormationParams_TypeDefinitionIndex = 16743;
+	inline static constexpr unsigned int DarkTeamFightFormationParams_TypeDefinitionIndex = 17178;
 
 	class DarkTeamFightFormationParams : public ::RPG::GameCore::JsonConfig
 	{

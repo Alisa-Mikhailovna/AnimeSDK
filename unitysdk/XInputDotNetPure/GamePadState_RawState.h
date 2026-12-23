@@ -4,7 +4,7 @@
 
 namespace XInputDotNetPure
 {
-	inline static constexpr unsigned int GamePadState_RawState_TypeDefinitionIndex = 41762;
+	inline static constexpr unsigned int GamePadState_RawState_TypeDefinitionIndex = 42420;
 
 	struct alignas(4) GamePadState_RawState
 	{

@@ -4,27 +4,27 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/RaycastHit.h"
 #include "unitysdk/UnityEngine/Vector2.h"
-class BKDEDNJCIMG_LJHMDBAMEHO;
+class BKDEDNJCIMG_IPLOLODKAKK;
 class PAIBKBFBNJN;
 namespace UnityEngine { class Camera; }
 
-#define BKDEDNJCIMG_CCTOR_OFFSET UNITYSDK_OFFSET(0xC104690)
-#define BKDEDNJCIMG_MNPFDFDBMNG_OFFSET UNITYSDK_OFFSET(0xC103F60)
-#define BKDEDNJCIMG_NBKMCMJICBP_OFFSET UNITYSDK_OFFSET(0xC104120)
+#define BKDEDNJCIMG_CCTOR_OFFSET UNITYSDK_OFFSET(0xC815980)
+#define BKDEDNJCIMG_MNPFDFDBMNG_OFFSET UNITYSDK_OFFSET(0xC815250)
+#define BKDEDNJCIMG_NBKMCMJICBP_OFFSET UNITYSDK_OFFSET(0xC815410)
 
-inline static constexpr unsigned int BKDEDNJCIMG_TypeDefinitionIndex = 79767;
+inline static constexpr unsigned int BKDEDNJCIMG_TypeDefinitionIndex = 81348;
 
 	class BKDEDNJCIMG : public ::System::Object
 	{
 	public:
-		static ::BKDEDNJCIMG_LJHMDBAMEHO** StaticGet_GLKDBNONLAD()
-		{
-			return (::BKDEDNJCIMG_LJHMDBAMEHO**)UnitySDK::FromName("", "BKDEDNJCIMG")->GetStaticField(0x6DBD0);
-		}
-
 		static ::Il2CppArray<::UnityEngine::RaycastHit>** StaticGet_LIEMGOHMCCD()
 		{
-			return (::Il2CppArray<::UnityEngine::RaycastHit>**)UnitySDK::FromName("", "BKDEDNJCIMG")->GetStaticField(0x6DBD8);
+			return (::Il2CppArray<::UnityEngine::RaycastHit>**)UnitySDK::FromName("", "BKDEDNJCIMG")->GetStaticField(0x5FC70);
+		}
+
+		static ::BKDEDNJCIMG_IPLOLODKAKK** StaticGet_GLKDBNONLAD()
+		{
+			return (::BKDEDNJCIMG_IPLOLODKAKK**)UnitySDK::FromName("", "BKDEDNJCIMG")->GetStaticField(0x5FC78);
 		}
 
 		static ::System::Void _cctor()

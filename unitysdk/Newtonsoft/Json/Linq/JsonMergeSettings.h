@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NEWTONSOFT_JSON_LINQ_JSONMERGESETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5570B0)
+#define NEWTONSOFT_JSON_LINQ_JSONMERGESETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E396300)
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int JsonMergeSettings_TypeDefinitionIndex = 9763;
+	inline static constexpr unsigned int JsonMergeSettings_TypeDefinitionIndex = 9892;
 
 	class JsonMergeSettings : public ::System::Object
 	{

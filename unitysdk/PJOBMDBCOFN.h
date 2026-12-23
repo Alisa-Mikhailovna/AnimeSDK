@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Version; }
 
-#define PJOBMDBCOFN_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC8DB0)
+#define PJOBMDBCOFN_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E6520)
 
-inline static constexpr unsigned int PJOBMDBCOFN_TypeDefinitionIndex = 85119;
+inline static constexpr unsigned int PJOBMDBCOFN_TypeDefinitionIndex = 88478;
 
 	class PJOBMDBCOFN : public ::System::Object
 	{

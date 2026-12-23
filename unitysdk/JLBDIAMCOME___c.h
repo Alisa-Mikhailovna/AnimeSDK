@@ -4,18 +4,18 @@
 class JLBDIAMCOME;
 namespace System { class Object; }
 
-#define JLBDIAMCOME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAA2970)
-#define JLBDIAMCOME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAA29A0)
-#define JLBDIAMCOME___C___CCTOR_B__36_0_OFFSET UNITYSDK_OFFSET(0x1FAA29B0)
+#define JLBDIAMCOME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2097D770)
+#define JLBDIAMCOME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2097D7A0)
+#define JLBDIAMCOME___C___CCTOR_B__36_0_OFFSET UNITYSDK_OFFSET(0x2097D7B0)
 
-inline static constexpr unsigned int JLBDIAMCOME___c_TypeDefinitionIndex = 34824;
+inline static constexpr unsigned int JLBDIAMCOME___c_TypeDefinitionIndex = 35582;
 
 	class JLBDIAMCOME___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x520E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50250);
 		}
 
 		static ::System::Void _cctor()

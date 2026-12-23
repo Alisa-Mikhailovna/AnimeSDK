@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CRIWARE_CRIATOMEX_CUBOIDEXTENT_DEFAULT_OFFSET UNITYSDK_OFFSET(0x17515530)
+#define CRIWARE_CRIATOMEX_CUBOIDEXTENT_DEFAULT_OFFSET UNITYSDK_OFFSET(0x17E0F480)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_CuboidExtent_TypeDefinitionIndex = 40944;
+	inline static constexpr unsigned int CriAtomEx_CuboidExtent_TypeDefinitionIndex = 41602;
 
 	struct alignas(4) CriAtomEx_CuboidExtent
 	{

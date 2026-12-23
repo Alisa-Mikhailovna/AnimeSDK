@@ -5,25 +5,25 @@ namespace RPG::CustomRP { class IPlaneReflection; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE16940)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE16980)
-#define RPG_CUSTOMRP_RENDERINGGLOBALVARS___C__GET_VALIDLOCALREFLECTION_B__111_0_OFFSET UNITYSDK_OFFSET(0x1DE16990)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC7E500)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC7E540)
+#define RPG_CUSTOMRP_RENDERINGGLOBALVARS___C__GET_VALIDLOCALREFLECTION_B__111_0_OFFSET UNITYSDK_OFFSET(0x1EC7E550)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RenderingGlobalVars___c_TypeDefinitionIndex = 38573;
+	inline static constexpr unsigned int RenderingGlobalVars___c_TypeDefinitionIndex = 39233;
 
 	class RenderingGlobalVars___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x2D380);
+			return (::System::Object**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x55A0);
 		}
 
 		static ::System::Func_2<::RPG::CustomRP::IPlaneReflection*, ::System::Boolean>** StaticGet___9__111_0()
 		{
-			return (::System::Func_2<::RPG::CustomRP::IPlaneReflection*, ::System::Boolean>**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x2D388);
+			return (::System::Func_2<::RPG::CustomRP::IPlaneReflection*, ::System::Boolean>**)UnitySDK::FromName("RPG.CustomRP", "<>c")->GetStaticField(0x55A8);
 		}
 
 		static ::System::Void _cctor()

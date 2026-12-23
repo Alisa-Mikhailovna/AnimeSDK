@@ -8,12 +8,12 @@ namespace RPG::GameCore { class TutorialGuideTextAdaptConfig; }
 namespace RPG::GameCore { class TutorialJsonConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TUTORIALJSONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE7F950)
-#define RPG_GAMECORE_TUTORIALJSONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE7F550)
+#define RPG_GAMECORE_TUTORIALJSONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD298D0)
+#define RPG_GAMECORE_TUTORIALJSONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD294D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialJsonConfig_TypeDefinitionIndex = 24856;
+	inline static constexpr unsigned int TutorialJsonConfig_TypeDefinitionIndex = 25508;
 
 	class TutorialJsonConfig : public ::RPG::GameCore::JsonConfig
 	{

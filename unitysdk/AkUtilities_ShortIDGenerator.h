@@ -3,25 +3,25 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define AKUTILITIES_SHORTIDGENERATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x208C9B00)
-#define AKUTILITIES_SHORTIDGENERATOR_COMPUTE_OFFSET UNITYSDK_OFFSET(0x208C7690)
-#define AKUTILITIES_SHORTIDGENERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x208C9DF0)
-#define AKUTILITIES_SHORTIDGENERATOR_GET_HASHSIZE_OFFSET UNITYSDK_OFFSET(0x208C9C70)
-#define AKUTILITIES_SHORTIDGENERATOR_SET_HASHSIZE_OFFSET UNITYSDK_OFFSET(0x208C9C00)
+#define AKUTILITIES_SHORTIDGENERATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x217C0680)
+#define AKUTILITIES_SHORTIDGENERATOR_COMPUTE_OFFSET UNITYSDK_OFFSET(0x217BE310)
+#define AKUTILITIES_SHORTIDGENERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x217C0970)
+#define AKUTILITIES_SHORTIDGENERATOR_GET_HASHSIZE_OFFSET UNITYSDK_OFFSET(0x217C07F0)
+#define AKUTILITIES_SHORTIDGENERATOR_SET_HASHSIZE_OFFSET UNITYSDK_OFFSET(0x217C0780)
 
-inline static constexpr unsigned int AkUtilities_ShortIDGenerator_TypeDefinitionIndex = 45928;
+inline static constexpr unsigned int AkUtilities_ShortIDGenerator_TypeDefinitionIndex = 46756;
 
 	class AkUtilities_ShortIDGenerator : public ::System::Object
 	{
 	public:
 		static ::System::Byte* StaticGet_s_hashSize()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "ShortIDGenerator")->GetStaticField(0x11A0);
+			return (::System::Byte*)UnitySDK::FromName("", "ShortIDGenerator")->GetStaticField(0x13520);
 		}
 
 		static ::System::UInt32* StaticGet_s_mask()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("", "ShortIDGenerator")->GetStaticField(0x11A4);
+			return (::System::UInt32*)UnitySDK::FromName("", "ShortIDGenerator")->GetStaticField(0x13524);
 		}
 
 		// static const ::System::Object s_prime32; // 0x0

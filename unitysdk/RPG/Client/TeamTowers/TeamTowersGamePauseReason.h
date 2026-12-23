@@ -3,7 +3,7 @@
 
 namespace RPG::Client::TeamTowers
 {
-	inline static constexpr unsigned int TeamTowersGamePauseReason_TypeDefinitionIndex = 81881;
+	inline static constexpr unsigned int TeamTowersGamePauseReason_TypeDefinitionIndex = 83786;
 
 	enum class TeamTowersGamePauseReason : ::System::Int32
 	{

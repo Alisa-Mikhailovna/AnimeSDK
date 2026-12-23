@@ -3,7 +3,7 @@
 
 namespace CriWare::CriMana
 {
-	inline static constexpr unsigned int CodecType_TypeDefinitionIndex = 41180;
+	inline static constexpr unsigned int CodecType_TypeDefinitionIndex = 41838;
 
 	enum class CodecType : ::System::Int32
 	{

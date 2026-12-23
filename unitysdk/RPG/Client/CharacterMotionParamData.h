@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CharacterMotionParamData_TypeDefinitionIndex = 75372;
+	inline static constexpr unsigned int CharacterMotionParamData_TypeDefinitionIndex = 76606;
 
 	struct alignas(4) CharacterMotionParamData
 	{

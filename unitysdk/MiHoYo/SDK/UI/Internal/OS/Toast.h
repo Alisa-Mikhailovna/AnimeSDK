@@ -4,13 +4,13 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_UI_INTERNAL_OS_TOAST_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1976E0)
-#define MIHOYO_SDK_UI_INTERNAL_OS_TOAST_GET_ONTOASTCOMPLETED_OFFSET UNITYSDK_OFFSET(0x1D197670)
-#define MIHOYO_SDK_UI_INTERNAL_OS_TOAST_SHOW_OFFSET UNITYSDK_OFFSET(0x1D197680)
+#define MIHOYO_SDK_UI_INTERNAL_OS_TOAST_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFE2F50)
+#define MIHOYO_SDK_UI_INTERNAL_OS_TOAST_GET_ONTOASTCOMPLETED_OFFSET UNITYSDK_OFFSET(0x1DFE2EE0)
+#define MIHOYO_SDK_UI_INTERNAL_OS_TOAST_SHOW_OFFSET UNITYSDK_OFFSET(0x1DFE2EF0)
 
 namespace MiHoYo::SDK::UI::Internal::OS
 {
-	inline static constexpr unsigned int Toast_TypeDefinitionIndex = 8454;
+	inline static constexpr unsigned int Toast_TypeDefinitionIndex = 8515;
 
 	class Toast : public ::System::Object
 	{

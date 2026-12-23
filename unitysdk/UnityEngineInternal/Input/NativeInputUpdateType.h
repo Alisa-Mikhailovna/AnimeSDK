@@ -3,7 +3,7 @@
 
 namespace UnityEngineInternal::Input
 {
-	inline static constexpr unsigned int NativeInputUpdateType_TypeDefinitionIndex = 5800;
+	inline static constexpr unsigned int NativeInputUpdateType_TypeDefinitionIndex = 5813;
 
 	enum class NativeInputUpdateType : ::System::Int32
 	{

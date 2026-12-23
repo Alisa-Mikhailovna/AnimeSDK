@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CustomLightQualityFilter_TypeDefinitionIndex = 38633;
+	inline static constexpr unsigned int CustomLightQualityFilter_TypeDefinitionIndex = 39293;
 
 	enum class CustomLightQualityFilter : ::System::Int32
 	{

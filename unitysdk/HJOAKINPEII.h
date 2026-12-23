@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapBattleEventCaster; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HJOAKINPEII_CTOR_OFFSET UNITYSDK_OFFSET(0x16C833A0)
-#define HJOAKINPEII_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x16C833C0)
+#define HJOAKINPEII_CTOR_OFFSET UNITYSDK_OFFSET(0x17800540)
+#define HJOAKINPEII_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x17800560)
 
-inline static constexpr unsigned int HJOAKINPEII_TypeDefinitionIndex = 60507;
+inline static constexpr unsigned int HJOAKINPEII_TypeDefinitionIndex = 61643;
 
 	class HJOAKINPEII
 	{

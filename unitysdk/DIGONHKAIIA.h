@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByDefenderFaction; }
 
-#define DIGONHKAIIA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEE0D0)
-#define DIGONHKAIIA_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DBEE0F0)
+#define DIGONHKAIIA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5DEE0)
+#define DIGONHKAIIA_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1EA5DF00)
 
-inline static constexpr unsigned int DIGONHKAIIA_TypeDefinitionIndex = 44122;
+inline static constexpr unsigned int DIGONHKAIIA_TypeDefinitionIndex = 44780;
 
 	class DIGONHKAIIA : public ::LHJPMDPJPEC
 	{

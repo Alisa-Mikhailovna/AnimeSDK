@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative_FrameCommand_TypeDefinitionIndex = 40322;
+	inline static constexpr unsigned int BrowserNative_FrameCommand_TypeDefinitionIndex = 40981;
 
 	enum class BrowserNative_FrameCommand : ::System::Int32
 	{

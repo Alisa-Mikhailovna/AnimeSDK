@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EmojiGenderEnum_TypeDefinitionIndex = 13298;
+	inline static constexpr unsigned int EmojiGenderEnum_TypeDefinitionIndex = 13664;
 
 	enum class EmojiGenderEnum : ::System::Int32
 	{

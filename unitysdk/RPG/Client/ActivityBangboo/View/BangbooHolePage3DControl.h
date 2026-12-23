@@ -1,0 +1,94 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/LFKBKMDMAEM.h"
+class BOJNAOPNGHF;
+class FOMFNEIKBAO;
+class HIKAAGHELPH;
+class JJLLMEENHJC;
+class KMBDJPOGAJE;
+namespace RPG::Client { class LocalRotationSwitcher; }
+namespace RPG::Client { class WorldPositionSource; }
+namespace RPG::Client::ActivityBangboo::View { class BangbooHole3DControl; }
+namespace System { class String; }
+namespace UnityEngine { class Animator; }
+
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD5CBD60)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xD5C94F0)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL__POPULATING_OFFSET UNITYSDK_OFFSET(0xD5CB960)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL__RESOLVETRIGGER_OFFSET UNITYSDK_OFFSET(0xD5CBCA0)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_1_OFFSET UNITYSDK_OFFSET(0xD5CBDA0)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_2_OFFSET UNITYSDK_OFFSET(0xD5CBE20)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_3_OFFSET UNITYSDK_OFFSET(0xD5CC070)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_5_OFFSET UNITYSDK_OFFSET(0xD5CBFF0)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_6_OFFSET UNITYSDK_OFFSET(0xD5CC040)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_8_OFFSET UNITYSDK_OFFSET(0xD5CC240)
+#define RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_9_OFFSET UNITYSDK_OFFSET(0xD5CC290)
+
+namespace RPG::Client::ActivityBangboo::View
+{
+	inline static constexpr unsigned int BangbooHolePage3DControl_TypeDefinitionIndex = 88270;
+
+	class BangbooHolePage3DControl
+	{
+	public:
+		::UnityEngine::Animator* _Animator; // 0x60
+		::Il2CppArray<::RPG::Client::ActivityBangboo::View::BangbooHole3DControl*>* _holes; // 0x68
+		::Il2CppArray<::RPG::Client::WorldPositionSource*>* _LevelSources; // 0x70
+		::RPG::Client::LocalRotationSwitcher* _BallRotation; // 0x78
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL_CTOR_OFFSET))(this);
+		}
+
+		::System::Void _Binding(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL__BINDING_OFFSET))(this, a1);
+		}
+
+		::System::Void _Populating(::JJLLMEENHJC* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::JJLLMEENHJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL__POPULATING_OFFSET))(this, a1);
+		}
+
+		static ::System::String* _ResolveTrigger(::System::Boolean a1, ::System::Boolean a2, ::System::Boolean a3)
+		{
+			return ((::System::String*(*)(::System::Boolean, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL__RESOLVETRIGGER_OFFSET))(a1, a2, a3);
+		}
+
+		::System::Void __Populating_b__5_1(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_1_OFFSET))(this, a1);
+		}
+
+		::FOMFNEIKBAO* __Populating_b__5_2(::FOMFNEIKBAO* a1)
+		{
+			return ((::FOMFNEIKBAO*(*)(::PVOID, ::FOMFNEIKBAO*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_2_OFFSET))(this, a1);
+		}
+
+		::System::Void __Populating_b__5_5(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_5_OFFSET))(this, a1);
+		}
+
+		::System::Void __Populating_b__5_6(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_6_OFFSET))(this, a1);
+		}
+
+		::FOMFNEIKBAO* __Populating_b__5_3(::FOMFNEIKBAO* a1)
+		{
+			return ((::FOMFNEIKBAO*(*)(::PVOID, ::FOMFNEIKBAO*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_3_OFFSET))(this, a1);
+		}
+
+		::System::Void __Populating_b__5_8(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_8_OFFSET))(this, a1);
+		}
+
+		::System::Void __Populating_b__5_9(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYBANGBOO_VIEW_BANGBOOHOLEPAGE3DCONTROL___POPULATING_B__5_9_OFFSET))(this, a1);
+		}
+
+	};
+}

@@ -4,12 +4,12 @@
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ROGUETOURNSENDPACKETCMD_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA9970)
-#define RPG_CLIENT_ROGUETOURNSENDPACKETCMD_SENDREVIVEROGUEAVATARCSREQ_OFFSET UNITYSDK_OFFSET(0xEAA98B0)
+#define RPG_CLIENT_ROGUETOURNSENDPACKETCMD_CTOR_OFFSET UNITYSDK_OFFSET(0xF4667C0)
+#define RPG_CLIENT_ROGUETOURNSENDPACKETCMD_SENDREVIVEROGUEAVATARCSREQ_OFFSET UNITYSDK_OFFSET(0xF466700)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournSendPacketCmd_TypeDefinitionIndex = 69755;
+	inline static constexpr unsigned int RogueTournSendPacketCmd_TypeDefinitionIndex = 70956;
 
 	class RogueTournSendPacketCmd : public ::System::Object
 	{

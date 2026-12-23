@@ -5,17 +5,17 @@ class FACMNJFJEFP;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define FACMNJFJEFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF9BFC0)
-#define FACMNJFJEFP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF9BFD0)
-#define FACMNJFJEFP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF9BF90)
+#define FACMNJFJEFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE183E0)
+#define FACMNJFJEFP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE183F0)
+#define FACMNJFJEFP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE183B0)
 
-inline static constexpr unsigned int FACMNJFJEFP_TypeDefinitionIndex = 22954;
+inline static constexpr unsigned int FACMNJFJEFP_TypeDefinitionIndex = 23602;
 
 	class FACMNJFJEFP : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* NDNEJBFPCHC; // 0x18
-		::RPG::GameCore::TargetEvaluator* DPCFJILMMCL; // 0x20
+		::RPG::GameCore::TargetEvaluator* DPCFJILMMCL; // 0x18
+		::RPG::GameCore::TargetEvaluator* NDNEJBFPCHC; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FACMNJFJEFP_CTOR_OFFSET))(this);

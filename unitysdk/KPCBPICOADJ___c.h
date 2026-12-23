@@ -4,18 +4,18 @@
 class KPCBPICOADJ;
 namespace System { class Object; }
 
-#define KPCBPICOADJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBF4540)
-#define KPCBPICOADJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBF4570)
-#define KPCBPICOADJ___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FBF4580)
+#define KPCBPICOADJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AD0460)
+#define KPCBPICOADJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AD0490)
+#define KPCBPICOADJ___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20AD04A0)
 
-inline static constexpr unsigned int KPCBPICOADJ___c_TypeDefinitionIndex = 31823;
+inline static constexpr unsigned int KPCBPICOADJ___c_TypeDefinitionIndex = 32581;
 
 	class KPCBPICOADJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1FBA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8230);
 		}
 
 		static ::System::Void _cctor()

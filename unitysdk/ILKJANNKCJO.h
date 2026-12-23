@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class AdventureDyingParam; }
 
-#define ILKJANNKCJO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1749C1F0)
-#define ILKJANNKCJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1749C240)
+#define ILKJANNKCJO_CLEAR_OFFSET UNITYSDK_OFFSET(0xBE71210)
+#define ILKJANNKCJO_CTOR_OFFSET UNITYSDK_OFFSET(0xBE71260)
 
-inline static constexpr unsigned int ILKJANNKCJO_TypeDefinitionIndex = 59157;
+inline static constexpr unsigned int ILKJANNKCJO_TypeDefinitionIndex = 60289;
 
 	class ILKJANNKCJO : public ::System::Object
 	{

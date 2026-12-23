@@ -5,16 +5,16 @@ class FCOEMCEDLNL;
 class HNJPENLPJKC;
 namespace System { class String; }
 
-#define HNJPENLPJKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0ADBB0)
-#define HNJPENLPJKC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0ADA30)
+#define HNJPENLPJKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF44F40)
+#define HNJPENLPJKC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF44DC0)
 
-inline static constexpr unsigned int HNJPENLPJKC_TypeDefinitionIndex = 12894;
+inline static constexpr unsigned int HNJPENLPJKC_TypeDefinitionIndex = 13260;
 
 	class HNJPENLPJKC : public ::System::Object
 	{
 	public:
-		::System::String* DHMDAEKJENF; // 0x10
-		::System::String* OLOIFNNLKJP; // 0x18
+		::System::String* OLOIFNNLKJP; // 0x10
+		::System::String* DHMDAEKJENF; // 0x18
 		::System::UInt32 PHFMCACHFIJ; // 0x20
 		::System::Void _ctor()
 		{

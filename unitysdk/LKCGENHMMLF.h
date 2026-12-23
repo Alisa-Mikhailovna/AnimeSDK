@@ -4,9 +4,9 @@
 class FEFFMCCAOCO;
 namespace RPG::GameCore { class BaseLittleGameAbilityEffectConfig; }
 
-#define LKCGENHMMLF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1D8BE4D0)
+#define LKCGENHMMLF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E701CF0)
 
-inline static constexpr unsigned int LKCGENHMMLF_TypeDefinitionIndex = 38065;
+inline static constexpr unsigned int LKCGENHMMLF_TypeDefinitionIndex = 38725;
 
 	class LKCGENHMMLF : public ::System::Object
 	{

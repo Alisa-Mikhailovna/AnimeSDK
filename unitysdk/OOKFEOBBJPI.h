@@ -7,12 +7,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define OOKFEOBBJPI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1EF899C0)
-#define OOKFEOBBJPI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF8B3F0)
-#define OOKFEOBBJPI_KPHCAJNLJBM_OFFSET UNITYSDK_OFFSET(0x1EF8B0A0)
-#define OOKFEOBBJPI_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x1EF8A620)
+#define OOKFEOBBJPI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1FE30CC0)
+#define OOKFEOBBJPI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE326B0)
+#define OOKFEOBBJPI_KPHCAJNLJBM_OFFSET UNITYSDK_OFFSET(0x1FE32360)
+#define OOKFEOBBJPI_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x1FE31920)
 
-inline static constexpr unsigned int OOKFEOBBJPI_TypeDefinitionIndex = 6199;
+inline static constexpr unsigned int OOKFEOBBJPI_TypeDefinitionIndex = 6212;
 
 	class OOKFEOBBJPI : public ::System::Object
 	{

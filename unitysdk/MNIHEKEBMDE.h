@@ -3,7 +3,7 @@
 class GBJHJNNIFMB;
 class LCMFNHDEOGB;
 
-inline static constexpr unsigned int MNIHEKEBMDE_TypeDefinitionIndex = 74330;
+inline static constexpr unsigned int MNIHEKEBMDE_TypeDefinitionIndex = 75540;
 
 	struct alignas(8) MNIHEKEBMDE
 	{

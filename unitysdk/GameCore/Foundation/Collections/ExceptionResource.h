@@ -3,7 +3,7 @@
 
 namespace GameCore::Foundation::Collections
 {
-	inline static constexpr unsigned int ExceptionResource_TypeDefinitionIndex = 6342;
+	inline static constexpr unsigned int ExceptionResource_TypeDefinitionIndex = 6355;
 
 	enum class ExceptionResource : ::System::Int32
 	{

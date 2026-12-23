@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MaterialIDLUTFloat_TypeDefinitionIndex = 38812;
+	inline static constexpr unsigned int MaterialIDLUTFloat_TypeDefinitionIndex = 39471;
 
 	enum class MaterialIDLUTFloat : ::System::Int32
 	{

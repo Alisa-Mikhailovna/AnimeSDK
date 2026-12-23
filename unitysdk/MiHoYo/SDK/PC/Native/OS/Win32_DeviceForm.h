@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::Native::OS
 {
-	inline static constexpr unsigned int Win32_DeviceForm_TypeDefinitionIndex = 8490;
+	inline static constexpr unsigned int Win32_DeviceForm_TypeDefinitionIndex = 8551;
 
 	enum class Win32_DeviceForm : ::System::Int32
 	{

@@ -5,16 +5,16 @@
 class EMKNLNNLNKE;
 class JAODHHPIKGJ;
 
-#define EMKNLNNLNKE___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16498640)
-#define EMKNLNNLNKE___C__DISPLAYCLASS18_0___FIXOCCLUDEDPLAYERDEPTH_B__0_OFFSET UNITYSDK_OFFSET(0x164A1640)
+#define EMKNLNNLNKE___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16F5D560)
+#define EMKNLNNLNKE___C__DISPLAYCLASS18_0___FIXOCCLUDEDPLAYERDEPTH_B__0_OFFSET UNITYSDK_OFFSET(0x16F66560)
 
-inline static constexpr unsigned int EMKNLNNLNKE___c__DisplayClass18_0_TypeDefinitionIndex = 79119;
+inline static constexpr unsigned int EMKNLNNLNKE___c__DisplayClass18_0_TypeDefinitionIndex = 80364;
 
 	class EMKNLNNLNKE___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::JAODHHPIKGJ* board; // 0x10
-		::EMKNLNNLNKE* __4__this; // 0x18
+		::EMKNLNNLNKE* __4__this; // 0x10
+		::JAODHHPIKGJ* board; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EMKNLNNLNKE___C__DISPLAYCLASS18_0_CTOR_OFFSET))(this);

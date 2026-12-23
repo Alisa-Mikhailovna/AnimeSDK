@@ -3,9 +3,9 @@
 #include "unitysdk/ICBHGLKDANP.h"
 #include "unitysdk/System/Object.h"
 
-#define BJFPHNECJII_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3BD50)
+#define BJFPHNECJII_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889CE0)
 
-inline static constexpr unsigned int BJFPHNECJII_TypeDefinitionIndex = 43243;
+inline static constexpr unsigned int BJFPHNECJII_TypeDefinitionIndex = 43891;
 
 	class BJFPHNECJII : public ::System::Object
 	{

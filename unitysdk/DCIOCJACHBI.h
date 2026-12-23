@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvAddVisionUseCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DCIOCJACHBI_CTOR_OFFSET UNITYSDK_OFFSET(0xEBA9970)
-#define DCIOCJACHBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEBA99A0)
+#define DCIOCJACHBI_CTOR_OFFSET UNITYSDK_OFFSET(0xF868D70)
+#define DCIOCJACHBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF868DA0)
 
-inline static constexpr unsigned int DCIOCJACHBI_TypeDefinitionIndex = 53441;
+inline static constexpr unsigned int DCIOCJACHBI_TypeDefinitionIndex = 54554;
 
 	class DCIOCJACHBI
 	{

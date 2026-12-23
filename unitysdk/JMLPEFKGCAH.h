@@ -3,9 +3,9 @@
 class LPNPMKNMMOK;
 namespace RPG::GameCore { class GameEntity; }
 
-#define JMLPEFKGCAH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBA9CB50)
+#define JMLPEFKGCAH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC18D3A0)
 
-inline static constexpr unsigned int JMLPEFKGCAH_TypeDefinitionIndex = 54948;
+inline static constexpr unsigned int JMLPEFKGCAH_TypeDefinitionIndex = 56077;
 
 	struct alignas(8) JMLPEFKGCAH
 	{

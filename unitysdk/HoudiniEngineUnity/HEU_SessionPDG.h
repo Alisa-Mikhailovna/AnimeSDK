@@ -4,7 +4,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_SessionPDG_TypeDefinitionIndex = 41564;
+	inline static constexpr unsigned int HEU_SessionPDG_TypeDefinitionIndex = 42222;
 
 	class HEU_SessionPDG : public ::System::Object
 	{

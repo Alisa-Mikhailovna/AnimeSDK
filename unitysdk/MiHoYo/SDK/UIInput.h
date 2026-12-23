@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UIInput_TypeDefinitionIndex = 8129;
+	inline static constexpr unsigned int UIInput_TypeDefinitionIndex = 8173;
 
 	enum class UIInput : ::System::Int32
 	{

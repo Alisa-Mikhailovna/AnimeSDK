@@ -5,25 +5,25 @@ namespace RPG::GameCore { class DynamicValue; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 
-#define RPG_CLIENT_PROGRESS_CAKERACEPROGRESSINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6A9AF0)
-#define RPG_CLIENT_PROGRESS_CAKERACEPROGRESSINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A9B20)
-#define RPG_CLIENT_PROGRESS_CAKERACEPROGRESSINFO___C__INIT_B__5_0_OFFSET UNITYSDK_OFFSET(0xE6A9B30)
+#define RPG_CLIENT_PROGRESS_CAKERACEPROGRESSINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF0606C0)
+#define RPG_CLIENT_PROGRESS_CAKERACEPROGRESSINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF0606F0)
+#define RPG_CLIENT_PROGRESS_CAKERACEPROGRESSINFO___C__INIT_B__5_0_OFFSET UNITYSDK_OFFSET(0xF060700)
 
 namespace RPG::Client::Progress
 {
-	inline static constexpr unsigned int CakeRaceProgressInfo___c_TypeDefinitionIndex = 77177;
+	inline static constexpr unsigned int CakeRaceProgressInfo___c_TypeDefinitionIndex = 78421;
 
 	class CakeRaceProgressInfo___c : public ::System::Object
 	{
 	public:
 		static ::System::Converter_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__5_0()
 		{
-			return (::System::Converter_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.Progress", "<>c")->GetStaticField(0x4AD70);
+			return (::System::Converter_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.Progress", "<>c")->GetStaticField(0x45D60);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.Progress", "<>c")->GetStaticField(0x4AD78);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.Progress", "<>c")->GetStaticField(0x45D68);
 		}
 
 		static ::System::Void _cctor()

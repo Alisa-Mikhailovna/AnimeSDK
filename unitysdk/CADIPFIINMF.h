@@ -4,10 +4,10 @@
 class MCDOIAPPMBF;
 namespace RPG::GameCore { class MiParameterConfigBase; }
 
-#define CADIPFIINMF_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xCB601D0)
-#define CADIPFIINMF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB60290)
+#define CADIPFIINMF_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xD521470)
+#define CADIPFIINMF_CTOR_OFFSET UNITYSDK_OFFSET(0xD521530)
 
-inline static constexpr unsigned int CADIPFIINMF_TypeDefinitionIndex = 65583;
+inline static constexpr unsigned int CADIPFIINMF_TypeDefinitionIndex = 66771;
 
 	class CADIPFIINMF : public ::System::Object
 	{

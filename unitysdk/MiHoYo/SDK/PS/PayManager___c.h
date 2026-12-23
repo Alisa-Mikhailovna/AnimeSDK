@@ -8,31 +8,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PS_PAYMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D0FA560)
-#define MIHOYO_SDK_PS_PAYMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0FA5A0)
-#define MIHOYO_SDK_PS_PAYMANAGER___C__CHECKPSPAY_B__17_1_OFFSET UNITYSDK_OFFSET(0x1D0FA5D0)
-#define MIHOYO_SDK_PS_PAYMANAGER___C__REFRESHPRODUCTCACHE_B__16_0_OFFSET UNITYSDK_OFFSET(0x1D0FA5B0)
+#define MIHOYO_SDK_PS_PAYMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF44C80)
+#define MIHOYO_SDK_PS_PAYMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF44CC0)
+#define MIHOYO_SDK_PS_PAYMANAGER___C__CHECKPSPAY_B__17_1_OFFSET UNITYSDK_OFFSET(0x1DF44CF0)
+#define MIHOYO_SDK_PS_PAYMANAGER___C__REFRESHPRODUCTCACHE_B__16_0_OFFSET UNITYSDK_OFFSET(0x1DF44CD0)
 
 namespace MiHoYo::SDK::PS
 {
-	inline static constexpr unsigned int PayManager___c_TypeDefinitionIndex = 8924;
+	inline static constexpr unsigned int PayManager___c_TypeDefinitionIndex = 9031;
 
 	class PayManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>** StaticGet___9__17_1()
+		static ::System::Func_2<::System::Object*, ::MiHoYo::SDK::Console::ConsoleProduct>** StaticGet___9__16_0()
 		{
-			return (::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x169C0);
+			return (::System::Func_2<::System::Object*, ::MiHoYo::SDK::Console::ConsoleProduct>**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0xA320);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x169C8);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0xA328);
 		}
 
-		static ::System::Func_2<::System::Object*, ::MiHoYo::SDK::Console::ConsoleProduct>** StaticGet___9__16_0()
+		static ::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>** StaticGet___9__17_1()
 		{
-			return (::System::Func_2<::System::Object*, ::MiHoYo::SDK::Console::ConsoleProduct>**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x169D0);
+			return (::System::Action_1<::MiHoYo::SDK::NetworkResponseModel*>**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0xA330);
 		}
 
 		static ::System::Void _cctor()

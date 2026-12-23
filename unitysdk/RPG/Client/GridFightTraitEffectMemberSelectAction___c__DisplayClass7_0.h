@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightGridMember; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAITEFFECTMEMBERSELECTACTION___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDCDD9C0)
-#define RPG_CLIENT_GRIDFIGHTTRAITEFFECTMEMBERSELECTACTION___C__DISPLAYCLASS7_0__GETSELECTEDROLEUIDS_B__1_OFFSET UNITYSDK_OFFSET(0xDCDD9F0)
+#define RPG_CLIENT_GRIDFIGHTTRAITEFFECTMEMBERSELECTACTION___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE67FA00)
+#define RPG_CLIENT_GRIDFIGHTTRAITEFFECTMEMBERSELECTACTION___C__DISPLAYCLASS7_0__GETSELECTEDROLEUIDS_B__1_OFFSET UNITYSDK_OFFSET(0xE67FB80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitEffectMemberSelectAction___c__DisplayClass7_0_TypeDefinitionIndex = 66721;
+	inline static constexpr unsigned int GridFightTraitEffectMemberSelectAction___c__DisplayClass7_0_TypeDefinitionIndex = 67914;
 
 	class GridFightTraitEffectMemberSelectAction___c__DisplayClass7_0 : public ::System::Object
 	{

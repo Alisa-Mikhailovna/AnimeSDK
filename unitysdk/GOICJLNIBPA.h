@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class GameObject; }
 
-#define GOICJLNIBPA_CTOR_OFFSET UNITYSDK_OFFSET(0x16AB99E0)
-#define GOICJLNIBPA_GETBOUNDCENTER_OFFSET UNITYSDK_OFFSET(0x16AB9BE0)
-#define GOICJLNIBPA_GETRECT_OFFSET UNITYSDK_OFFSET(0x16AB9C50)
+#define GOICJLNIBPA_CTOR_OFFSET UNITYSDK_OFFSET(0x175DADD0)
+#define GOICJLNIBPA_GETBOUNDCENTER_OFFSET UNITYSDK_OFFSET(0x175DAFD0)
+#define GOICJLNIBPA_GETRECT_OFFSET UNITYSDK_OFFSET(0x175DB040)
 
-inline static constexpr unsigned int GOICJLNIBPA_TypeDefinitionIndex = 48533;
+inline static constexpr unsigned int GOICJLNIBPA_TypeDefinitionIndex = 49379;
 
 	class GOICJLNIBPA : public ::System::Object
 	{

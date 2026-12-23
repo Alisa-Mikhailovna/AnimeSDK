@@ -4,10 +4,10 @@
 class AOBICCEGAMM;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IGOJNKPNAPA_CTOR_OFFSET UNITYSDK_OFFSET(0x173C8370)
-#define IGOJNKPNAPA_KMHHKMENOEH_OFFSET UNITYSDK_OFFSET(0x173C8240)
+#define IGOJNKPNAPA_CTOR_OFFSET UNITYSDK_OFFSET(0xBD79090)
+#define IGOJNKPNAPA_KMHHKMENOEH_OFFSET UNITYSDK_OFFSET(0xBD78F60)
 
-inline static constexpr unsigned int IGOJNKPNAPA_TypeDefinitionIndex = 69089;
+inline static constexpr unsigned int IGOJNKPNAPA_TypeDefinitionIndex = 70290;
 
 	class IGOJNKPNAPA : public ::System::Object
 	{

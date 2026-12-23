@@ -7,26 +7,26 @@ namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EBDPKHANCDG_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0x13A9E5D0)
-#define EBDPKHANCDG_CTOR_OFFSET UNITYSDK_OFFSET(0x13A9E350)
-#define EBDPKHANCDG_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0x13A9EA90)
-#define EBDPKHANCDG_GET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0x13A9ED30)
-#define EBDPKHANCDG_LMGLHEKNHKD_OFFSET UNITYSDK_OFFSET(0x13A9EB90)
-#define EBDPKHANCDG_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x13A9E790)
-#define EBDPKHANCDG_SET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0x13A9ED40)
+#define EBDPKHANCDG_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0x14B26280)
+#define EBDPKHANCDG_CTOR_OFFSET UNITYSDK_OFFSET(0x14B26000)
+#define EBDPKHANCDG_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0x14B26740)
+#define EBDPKHANCDG_GET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0x14B269E0)
+#define EBDPKHANCDG_LMGLHEKNHKD_OFFSET UNITYSDK_OFFSET(0x14B26840)
+#define EBDPKHANCDG_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x14B26440)
+#define EBDPKHANCDG_SET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0x14B269F0)
 
-inline static constexpr unsigned int EBDPKHANCDG_TypeDefinitionIndex = 81179;
+inline static constexpr unsigned int EBDPKHANCDG_TypeDefinitionIndex = 83084;
 
 	class EBDPKHANCDG : public ::System::Object
 	{
 	public:
 		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* NHNHKBJJKPP; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* PNHFIJMPEKH; // 0x18
-		::System::Action* MECKBKLEHAN; // 0x20
+		::System::Action* MECKBKLEHAN; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::Vector3>* PNHFIJMPEKH; // 0x20
 		::System::Collections::Generic::HashSet_1<::System::UInt32>* ECJADDMLLPJ; // 0x28
-		::System::Boolean _IsFinished_k__BackingField; // 0x30
+		::System::Single FOMCKBAHCFM; // 0x30
+		::System::Boolean _IsFinished_k__BackingField; // 0x34
 		::System::Byte _padding0[0x3];
-		::System::Single FOMCKBAHCFM; // 0x34
 		::System::Single MFLNKDOADDG; // 0x38
 		::System::Void _ctor(::System::Collections::Generic::HashSet_1<::System::UInt32>* a1, ::System::Action* a2, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard* a3, ::System::Single a4)
 		{

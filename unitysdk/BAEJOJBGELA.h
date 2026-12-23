@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RA_TriggerInstantAbility; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BAEJOJBGELA_CTOR_OFFSET UNITYSDK_OFFSET(0x16CE57E0)
-#define BAEJOJBGELA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CE5810)
+#define BAEJOJBGELA_CTOR_OFFSET UNITYSDK_OFFSET(0x176C1080)
+#define BAEJOJBGELA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176C10B0)
 
-inline static constexpr unsigned int BAEJOJBGELA_TypeDefinitionIndex = 53209;
+inline static constexpr unsigned int BAEJOJBGELA_TypeDefinitionIndex = 54322;
 
 	class BAEJOJBGELA
 	{

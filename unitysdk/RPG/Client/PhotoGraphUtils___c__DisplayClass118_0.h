@@ -5,20 +5,20 @@ namespace System { class Action; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine::UI { class Image; }
 
-#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS118_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE574120)
-#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS118_0__ASYNCADDIMAGEWATERMARK_B__0_OFFSET UNITYSDK_OFFSET(0xE578510)
-#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS118_0__ASYNCADDIMAGEWATERMARK_B__1_OFFSET UNITYSDK_OFFSET(0xE578570)
+#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS118_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEF2B390)
+#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS118_0__ASYNCADDIMAGEWATERMARK_B__0_OFFSET UNITYSDK_OFFSET(0xEF2F780)
+#define RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS118_0__ASYNCADDIMAGEWATERMARK_B__1_OFFSET UNITYSDK_OFFSET(0xEF2F7E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphUtils___c__DisplayClass118_0_TypeDefinitionIndex = 71419;
+	inline static constexpr unsigned int PhotoGraphUtils___c__DisplayClass118_0_TypeDefinitionIndex = 72625;
 
 	class PhotoGraphUtils___c__DisplayClass118_0 : public ::System::Object
 	{
 	public:
 		::UnityEngine::UI::Image* img; // 0x10
-		::System::Action* finishCallback; // 0x18
-		::UnityEngine::RenderTexture* rt; // 0x20
+		::UnityEngine::RenderTexture* rt; // 0x18
+		::System::Action* finishCallback; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PHOTOGRAPHUTILS___C__DISPLAYCLASS118_0_CTOR_OFFSET))(this);

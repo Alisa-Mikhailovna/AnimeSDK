@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattlePhaseFinishType_TypeDefinitionIndex = 60576;
+	inline static constexpr unsigned int BattlePhaseFinishType_TypeDefinitionIndex = 61712;
 
 	enum class BattlePhaseFinishType : ::System::Int32
 	{

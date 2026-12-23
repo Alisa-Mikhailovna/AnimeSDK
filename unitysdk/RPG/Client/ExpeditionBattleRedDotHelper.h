@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define RPG_CLIENT_EXPEDITIONBATTLEREDDOTHELPER_GETNEWUNLOCKMAPS_OFFSET UNITYSDK_OFFSET(0xD8186D0)
-#define RPG_CLIENT_EXPEDITIONBATTLEREDDOTHELPER_ISFINISHALLAVAILABLEMAP_OFFSET UNITYSDK_OFFSET(0xD8187B0)
+#define RPG_CLIENT_EXPEDITIONBATTLEREDDOTHELPER_GETNEWUNLOCKMAPS_OFFSET UNITYSDK_OFFSET(0xE1A4A70)
+#define RPG_CLIENT_EXPEDITIONBATTLEREDDOTHELPER_ISFINISHALLAVAILABLEMAP_OFFSET UNITYSDK_OFFSET(0xE1A4BB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExpeditionBattleRedDotHelper_TypeDefinitionIndex = 65303;
+	inline static constexpr unsigned int ExpeditionBattleRedDotHelper_TypeDefinitionIndex = 66487;
 
 	class ExpeditionBattleRedDotHelper : public ::System::Object
 	{

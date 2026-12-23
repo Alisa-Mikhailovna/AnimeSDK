@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class BoxingClubLevelInstance; }
 
-#define DGEKJJIIKAD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xF417E50)
-#define DGEKJJIIKAD_CTOR_OFFSET UNITYSDK_OFFSET(0xF417F90)
+#define DGEKJJIIKAD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1035DC90)
+#define DGEKJJIIKAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1035DDD0)
 
-inline static constexpr unsigned int DGEKJJIIKAD_TypeDefinitionIndex = 64388;
+inline static constexpr unsigned int DGEKJJIIKAD_TypeDefinitionIndex = 65566;
 
 	class DGEKJJIIKAD : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_APPUTILS_CNAMEDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xCFF1330)
+#define RPG_CLIENT_APPUTILS_CNAMEDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xD8E1D30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AppUtils_CNameData_TypeDefinitionIndex = 60555;
+	inline static constexpr unsigned int AppUtils_CNameData_TypeDefinitionIndex = 61691;
 
 	struct alignas(8) AppUtils_CNameData
 	{
@@ -14,7 +14,7 @@ namespace RPG::Client
 		::System::String* CName; // 0x18
 		static ::RPG::Client::AppUtils_CNameData* StaticGet_Emtpy()
 		{
-			return (::RPG::Client::AppUtils_CNameData*)UnitySDK::FromName("RPG.Client", "CNameData")->GetStaticField(0x4F640);
+			return (::RPG::Client::AppUtils_CNameData*)UnitySDK::FromName("RPG.Client", "CNameData")->GetStaticField(0x4F960);
 		}
 
 		static ::System::Void _cctor()

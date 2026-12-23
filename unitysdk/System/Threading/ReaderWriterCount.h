@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System::Threading { class ReaderWriterCount; }
 
-#define SYSTEM_THREADING_READERWRITERCOUNT_CTOR_OFFSET UNITYSDK_OFFSET(0x200ECED0)
+#define SYSTEM_THREADING_READERWRITERCOUNT_CTOR_OFFSET UNITYSDK_OFFSET(0x20FE8480)
 
 namespace System::Threading
 {

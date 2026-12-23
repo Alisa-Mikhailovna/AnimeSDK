@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IMatchThreeBirdData_TypeDefinitionIndex = 67926;
+	inline static constexpr unsigned int IMatchThreeBirdData_TypeDefinitionIndex = 69118;
 
 	class IMatchThreeBirdData
 	{

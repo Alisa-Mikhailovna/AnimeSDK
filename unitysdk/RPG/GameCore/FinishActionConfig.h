@@ -7,13 +7,13 @@ namespace RPG::GameCore { class FinishActionConfig; }
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FINISHACTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B54B0)
-#define RPG_GAMECORE_FINISHACTIONCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E8B54C0)
-#define RPG_GAMECORE_FINISHACTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8B5330)
+#define RPG_GAMECORE_FINISHACTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F74A2D0)
+#define RPG_GAMECORE_FINISHACTIONCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F74A2E0)
+#define RPG_GAMECORE_FINISHACTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F74A150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FinishActionConfig_TypeDefinitionIndex = 19201;
+	inline static constexpr unsigned int FinishActionConfig_TypeDefinitionIndex = 19822;
 
 	class FinishActionConfig : public ::RPG::GameCore::JsonConfig
 	{

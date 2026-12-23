@@ -6,11 +6,11 @@ namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::Events { class UnityEvent; }
 namespace UnityEngine::UI { class Image; }
 
-#define RPG_CLIENT_UIPAGETURNMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEE9E300)
+#define RPG_CLIENT_UIPAGETURNMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF88D9A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIPageTurnMonoPlugin_TypeDefinitionIndex = 73041;
+	inline static constexpr unsigned int UIPageTurnMonoPlugin_TypeDefinitionIndex = 74252;
 
 	class UIPageTurnMonoPlugin
 	{

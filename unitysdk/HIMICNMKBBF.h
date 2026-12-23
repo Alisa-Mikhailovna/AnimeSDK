@@ -8,11 +8,11 @@ class LFCKLPMBGGI;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define HIMICNMKBBF_EFMKONMGMNA_OFFSET UNITYSDK_OFFSET(0x1D60C150)
-#define HIMICNMKBBF_GOEAPGOAIEB_OFFSET UNITYSDK_OFFSET(0x1D60C1A0)
-#define HIMICNMKBBF_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x1D60C410)
+#define HIMICNMKBBF_EFMKONMGMNA_OFFSET UNITYSDK_OFFSET(0x1E44F140)
+#define HIMICNMKBBF_GOEAPGOAIEB_OFFSET UNITYSDK_OFFSET(0x1E44F190)
+#define HIMICNMKBBF_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x1E44F400)
 
-inline static constexpr unsigned int HIMICNMKBBF_TypeDefinitionIndex = 42503;
+inline static constexpr unsigned int HIMICNMKBBF_TypeDefinitionIndex = 43148;
 
 	class HIMICNMKBBF : public ::System::Object
 	{

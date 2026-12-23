@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFearCharacterCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GBECGIKDOEA_CTOR_OFFSET UNITYSDK_OFFSET(0x1687FDC0)
-#define GBECGIKDOEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1687FDF0)
+#define GBECGIKDOEA_CTOR_OFFSET UNITYSDK_OFFSET(0x17380140)
+#define GBECGIKDOEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17380170)
 
-inline static constexpr unsigned int GBECGIKDOEA_TypeDefinitionIndex = 55699;
+inline static constexpr unsigned int GBECGIKDOEA_TypeDefinitionIndex = 56828;
 
 	class GBECGIKDOEA
 	{

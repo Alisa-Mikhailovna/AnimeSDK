@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::DepletablePool { class DepletablePool; }
 
-#define BEDGJKLLPKK_CTOR_OFFSET UNITYSDK_OFFSET(0xB7C8350)
-#define BEDGJKLLPKK_LDBNPFDLNPF_OFFSET UNITYSDK_OFFSET(0xB7C82B0)
+#define BEDGJKLLPKK_CTOR_OFFSET UNITYSDK_OFFSET(0xBEE5400)
+#define BEDGJKLLPKK_LDBNPFDLNPF_OFFSET UNITYSDK_OFFSET(0xBEE5360)
 
-inline static constexpr unsigned int BEDGJKLLPKK_TypeDefinitionIndex = 76968;
+inline static constexpr unsigned int BEDGJKLLPKK_TypeDefinitionIndex = 78212;
 
 	class BEDGJKLLPKK : public ::System::Object
 	{

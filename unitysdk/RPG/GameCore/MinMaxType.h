@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MinMaxType_TypeDefinitionIndex = 16618;
+	inline static constexpr unsigned int MinMaxType_TypeDefinitionIndex = 17053;
 
 	enum class MinMaxType : ::System::Int32
 	{

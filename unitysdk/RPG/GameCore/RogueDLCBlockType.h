@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCBlockType_TypeDefinitionIndex = 10599;
+	inline static constexpr unsigned int RogueDLCBlockType_TypeDefinitionIndex = 10890;
 
 	enum class RogueDLCBlockType : ::System::Int32
 	{

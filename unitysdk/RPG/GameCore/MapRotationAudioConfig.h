@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapRotationAudioConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAPROTATIONAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA496D0)
-#define RPG_GAMECORE_MAPROTATIONAUDIOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA495C0)
+#define RPG_GAMECORE_MAPROTATIONAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F3BA0)
+#define RPG_GAMECORE_MAPROTATIONAUDIOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F3A90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationAudioConfig_TypeDefinitionIndex = 17204;
+	inline static constexpr unsigned int MapRotationAudioConfig_TypeDefinitionIndex = 17819;
 
 	class MapRotationAudioConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define OPEEJMCCEMG_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC8A93C0)
-#define OPEEJMCCEMG_CTOR_OFFSET UNITYSDK_OFFSET(0xC8A9360)
+#define OPEEJMCCEMG_CTOR_1_OFFSET UNITYSDK_OFFSET(0xD0B1C40)
+#define OPEEJMCCEMG_CTOR_OFFSET UNITYSDK_OFFSET(0xD0B1BE0)
 
-inline static constexpr unsigned int OPEEJMCCEMG_TypeDefinitionIndex = 76161;
+inline static constexpr unsigned int OPEEJMCCEMG_TypeDefinitionIndex = 77393;
 
 	class OPEEJMCCEMG
 	{

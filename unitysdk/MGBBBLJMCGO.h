@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RequestMissionCustomValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGBBBLJMCGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C6E20)
-#define MGBBBLJMCGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1C6E50)
+#define MGBBBLJMCGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC94AD50)
+#define MGBBBLJMCGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC94AD80)
 
-inline static constexpr unsigned int MGBBBLJMCGO_TypeDefinitionIndex = 54364;
+inline static constexpr unsigned int MGBBBLJMCGO_TypeDefinitionIndex = 55493;
 
 	class MGBBBLJMCGO
 	{

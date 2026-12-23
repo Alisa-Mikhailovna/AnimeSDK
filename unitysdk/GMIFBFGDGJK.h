@@ -3,10 +3,10 @@
 class IFBFJDCECML;
 namespace Entitas { template <typename T> class IMatcher_1; }
 
-#define GMIFBFGDGJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7C95D0)
-#define GMIFBFGDGJK_GETCORESTATETREEMATCHER_OFFSET UNITYSDK_OFFSET(0x1D7C9530)
+#define GMIFBFGDGJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E60C7E0)
+#define GMIFBFGDGJK_GETCORESTATETREEMATCHER_OFFSET UNITYSDK_OFFSET(0x1E60C740)
 
-inline static constexpr unsigned int GMIFBFGDGJK_TypeDefinitionIndex = 37976;
+inline static constexpr unsigned int GMIFBFGDGJK_TypeDefinitionIndex = 38636;
 
 	class GMIFBFGDGJK
 	{

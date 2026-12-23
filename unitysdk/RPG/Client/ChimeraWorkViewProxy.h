@@ -3,18 +3,18 @@
 #include "unitysdk/RPG/Client/BaseChimeraViewProxy.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_CHIMERAWORKVIEWPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D1A70)
-#define RPG_CLIENT_CHIMERAWORKVIEWPROXY_POSTEVENT_OFFSET UNITYSDK_OFFSET(0xD4D1680)
+#define RPG_CLIENT_CHIMERAWORKVIEWPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xDE0CD70)
+#define RPG_CLIENT_CHIMERAWORKVIEWPROXY_POSTEVENT_OFFSET UNITYSDK_OFFSET(0xDE0C980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraWorkViewProxy_TypeDefinitionIndex = 70604;
+	inline static constexpr unsigned int ChimeraWorkViewProxy_TypeDefinitionIndex = 71806;
 
 	class ChimeraWorkViewProxy : public ::RPG::Client::BaseChimeraViewProxy
 	{
 	public:
-		::System::Int32 IndexInRound; // 0x30
-		::System::Int32 Phase; // 0x34
+		::System::Int32 Phase; // 0x30
+		::System::Int32 IndexInRound; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHIMERAWORKVIEWPROXY_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveEffectOnCharacter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CEDFFPCDGOE_CTOR_OFFSET UNITYSDK_OFFSET(0xD0E95E0)
-#define CEDFFPCDGOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0E9610)
+#define CEDFFPCDGOE_CTOR_OFFSET UNITYSDK_OFFSET(0xDB09180)
+#define CEDFFPCDGOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDB091B0)
 
-inline static constexpr unsigned int CEDFFPCDGOE_TypeDefinitionIndex = 59642;
+inline static constexpr unsigned int CEDFFPCDGOE_TypeDefinitionIndex = 60776;
 
 	class CEDFFPCDGOE
 	{

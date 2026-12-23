@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TraceEntityMappingInfo; }
 
-#define MMNNJGFBPHK_CTOR_OFFSET UNITYSDK_OFFSET(0xC29B260)
-#define MMNNJGFBPHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC29B290)
+#define MMNNJGFBPHK_CTOR_OFFSET UNITYSDK_OFFSET(0xCA30590)
+#define MMNNJGFBPHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA305C0)
 
-inline static constexpr unsigned int MMNNJGFBPHK_TypeDefinitionIndex = 54573;
+inline static constexpr unsigned int MMNNJGFBPHK_TypeDefinitionIndex = 55702;
 
 	class MMNNJGFBPHK
 	{

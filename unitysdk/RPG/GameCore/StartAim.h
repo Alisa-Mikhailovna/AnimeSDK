@@ -8,13 +8,13 @@ namespace RPG::GameCore { class StartAim; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STARTAIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2D580)
-#define RPG_GAMECORE_STARTAIM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED2D5B0)
-#define RPG_GAMECORE_STARTAIM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED2D530)
+#define RPG_GAMECORE_STARTAIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC75F80)
+#define RPG_GAMECORE_STARTAIM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC75FB0)
+#define RPG_GAMECORE_STARTAIM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC75F30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StartAim_TypeDefinitionIndex = 22814;
+	inline static constexpr unsigned int StartAim_TypeDefinitionIndex = 23461;
 
 	class StartAim : public ::RPG::GameCore::TaskConfig
 	{

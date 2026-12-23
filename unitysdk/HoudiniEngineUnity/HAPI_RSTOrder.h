@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_RSTOrder_TypeDefinitionIndex = 41451;
+	inline static constexpr unsigned int HAPI_RSTOrder_TypeDefinitionIndex = 42109;
 
 	enum class HAPI_RSTOrder : ::System::Int32
 	{

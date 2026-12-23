@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MFGGGCLCOLD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1AC670)
-#define MFGGGCLCOLD___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC1AC6B0)
-#define MFGGGCLCOLD___C__GETEDGEINDEXBYRAY_B__14_0_OFFSET UNITYSDK_OFFSET(0xC1AC6C0)
+#define MFGGGCLCOLD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC92F220)
+#define MFGGGCLCOLD___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC92F260)
+#define MFGGGCLCOLD___C__GETEDGEINDEXBYRAY_B__14_0_OFFSET UNITYSDK_OFFSET(0xC92F270)
 
-inline static constexpr unsigned int MFGGGCLCOLD___c_TypeDefinitionIndex = 63587;
+inline static constexpr unsigned int MFGGGCLCOLD___c_TypeDefinitionIndex = 64765;
 
 	class MFGGGCLCOLD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72950);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78130);
 		}
 
 		static ::System::Comparison_1<::System::ValueTuple_2<::System::Double, ::System::Int32>>** StaticGet___9__14_0()
 		{
-			return (::System::Comparison_1<::System::ValueTuple_2<::System::Double, ::System::Int32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72958);
+			return (::System::Comparison_1<::System::ValueTuple_2<::System::Double, ::System::Int32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78138);
 		}
 
 		static ::System::Void _cctor()

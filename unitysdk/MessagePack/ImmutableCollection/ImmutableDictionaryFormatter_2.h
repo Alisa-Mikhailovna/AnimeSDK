@@ -3,7 +3,7 @@
 
 namespace MessagePack::ImmutableCollection
 {
-	inline static constexpr unsigned int ImmutableDictionaryFormatter_2_TypeDefinitionIndex = 7367;
+	inline static constexpr unsigned int ImmutableDictionaryFormatter_2_TypeDefinitionIndex = 7380;
 
 	template <typename T1, typename T2>
 	class ImmutableDictionaryFormatter_2

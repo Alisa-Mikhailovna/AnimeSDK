@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationPointUIType_TypeDefinitionIndex = 25108;
+	inline static constexpr unsigned int ElationPointUIType_TypeDefinitionIndex = 25765;
 
 	enum class ElationPointUIType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitBonusType_TypeDefinitionIndex = 10577;
+	inline static constexpr unsigned int GridFightTraitBonusType_TypeDefinitionIndex = 10868;
 
 	enum class GridFightTraitBonusType : ::System::Int32
 	{

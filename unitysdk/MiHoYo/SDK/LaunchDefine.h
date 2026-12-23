@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_LAUNCHDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D01D1F0)
+#define MIHOYO_SDK_LAUNCHDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE577B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int LaunchDefine_TypeDefinitionIndex = 7593;
+	inline static constexpr unsigned int LaunchDefine_TypeDefinitionIndex = 7608;
 
 	class LaunchDefine : public ::System::Object
 	{

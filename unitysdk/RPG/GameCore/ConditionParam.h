@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ConditionParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONDITIONPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7E6B20)
-#define RPG_GAMECORE_CONDITIONPARAM_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7E6A10)
+#define RPG_GAMECORE_CONDITIONPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A66F0)
+#define RPG_GAMECORE_CONDITIONPARAM_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6A65E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConditionParam_TypeDefinitionIndex = 13146;
+	inline static constexpr unsigned int ConditionParam_TypeDefinitionIndex = 13512;
 
 	class ConditionParam : public ::System::Object
 	{

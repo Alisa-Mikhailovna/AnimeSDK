@@ -3,10 +3,10 @@
 #include "unitysdk/WwiseObjectReference.h"
 #include "unitysdk/WwiseObjectType.h"
 
-#define WWISESWITCHGROUPREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x208E6B90)
-#define WWISESWITCHGROUPREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x208E6B80)
+#define WWISESWITCHGROUPREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x217DD700)
+#define WWISESWITCHGROUPREFERENCE_GET_WWISEOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x217DD6F0)
 
-inline static constexpr unsigned int WwiseSwitchGroupReference_TypeDefinitionIndex = 45966;
+inline static constexpr unsigned int WwiseSwitchGroupReference_TypeDefinitionIndex = 46794;
 
 	class WwiseSwitchGroupReference : public ::WwiseObjectReference
 	{

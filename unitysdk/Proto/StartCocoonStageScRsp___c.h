@@ -4,20 +4,20 @@
 namespace Proto { class StartCocoonStageScRsp; }
 namespace System { class Object; }
 
-#define PROTO_STARTCOCOONSTAGESCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2E49D0)
-#define PROTO_STARTCOCOONSTAGESCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2E4A10)
-#define PROTO_STARTCOCOONSTAGESCRSP___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1F2E4A20)
+#define PROTO_STARTCOCOONSTAGESCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201AD170)
+#define PROTO_STARTCOCOONSTAGESCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201AD1B0)
+#define PROTO_STARTCOCOONSTAGESCRSP___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x201AD1C0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int StartCocoonStageScRsp___c_TypeDefinitionIndex = 34949;
+	inline static constexpr unsigned int StartCocoonStageScRsp___c_TypeDefinitionIndex = 35707;
 
 	class StartCocoonStageScRsp___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x52650);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x30180);
 		}
 
 		static ::System::Void _cctor()

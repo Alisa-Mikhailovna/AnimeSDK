@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdaptEntityPosition; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FIGEAEDHAJO_CTOR_OFFSET UNITYSDK_OFFSET(0x166C7220)
-#define FIGEAEDHAJO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166C7250)
+#define FIGEAEDHAJO_CTOR_OFFSET UNITYSDK_OFFSET(0x171F87F0)
+#define FIGEAEDHAJO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171F8820)
 
-inline static constexpr unsigned int FIGEAEDHAJO_TypeDefinitionIndex = 59093;
+inline static constexpr unsigned int FIGEAEDHAJO_TypeDefinitionIndex = 60225;
 
 	class FIGEAEDHAJO
 	{

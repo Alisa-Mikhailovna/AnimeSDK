@@ -4,18 +4,18 @@
 class AMIMPEBJMAP;
 namespace System { class Object; }
 
-#define AMIMPEBJMAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7DF790)
-#define AMIMPEBJMAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DF7D0)
-#define AMIMPEBJMAP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F7DF7E0)
+#define AMIMPEBJMAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206A5D10)
+#define AMIMPEBJMAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206A5D50)
+#define AMIMPEBJMAP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x206A5D60)
 
-inline static constexpr unsigned int AMIMPEBJMAP___c_TypeDefinitionIndex = 33067;
+inline static constexpr unsigned int AMIMPEBJMAP___c_TypeDefinitionIndex = 33825;
 
 	class AMIMPEBJMAP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x405C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30D00);
 		}
 
 		static ::System::Void _cctor()

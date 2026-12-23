@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2ShapeId.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SENSORBEGINTOUCHEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xFEB0)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SENSORBEGINTOUCHEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x136E0)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SensorBeginTouchEvent_TypeDefinitionIndex = 37676;
+	inline static constexpr unsigned int B2SensorBeginTouchEvent_TypeDefinitionIndex = 38336;
 
 	struct alignas(4) B2SensorBeginTouchEvent
 	{

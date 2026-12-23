@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExpeditionBattleMapState_TypeDefinitionIndex = 65286;
+	inline static constexpr unsigned int ExpeditionBattleMapState_TypeDefinitionIndex = 66470;
 
 	enum class ExpeditionBattleMapState : ::System::Int32
 	{

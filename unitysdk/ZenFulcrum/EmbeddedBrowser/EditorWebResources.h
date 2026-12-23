@@ -4,18 +4,18 @@
 namespace System { class String; }
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_EDITORWEBRESOURCES_CTOR_OFFSET UNITYSDK_OFFSET(0x2090AB80)
-#define ZENFULCRUM_EMBEDDEDBROWSER_EDITORWEBRESOURCES_HANDLEREQUEST_OFFSET UNITYSDK_OFFSET(0x2090AC40)
+#define ZENFULCRUM_EMBEDDEDBROWSER_EDITORWEBRESOURCES_CTOR_OFFSET UNITYSDK_OFFSET(0x218016B0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_EDITORWEBRESOURCES_HANDLEREQUEST_OFFSET UNITYSDK_OFFSET(0x21801770)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int EditorWebResources_TypeDefinitionIndex = 40429;
+	inline static constexpr unsigned int EditorWebResources_TypeDefinitionIndex = 41088;
 
 	class EditorWebResources : public ::ZenFulcrum::EmbeddedBrowser::WebResources
 	{
 	public:
-		::System::String* basePath; // 0x10
-		::System::Text::RegularExpressions::Regex* matchDots; // 0x18
+		::System::Text::RegularExpressions::Regex* matchDots; // 0x10
+		::System::String* basePath; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ZENFULCRUM_EMBEDDEDBROWSER_EDITORWEBRESOURCES_CTOR_OFFSET))(this);

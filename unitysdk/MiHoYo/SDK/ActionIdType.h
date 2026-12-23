@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ActionIdType_TypeDefinitionIndex = 7603;
+	inline static constexpr unsigned int ActionIdType_TypeDefinitionIndex = 7618;
 
 	enum class ActionIdType : ::System::Int32
 	{
@@ -39,5 +39,6 @@ namespace MiHoYo::SDK
 		ageGateBan = 1024,
 		paymentRestriction = 1025,
 		googlePCNativeSDK = 1036,
+		discordBind = 1050,
 	};
 }

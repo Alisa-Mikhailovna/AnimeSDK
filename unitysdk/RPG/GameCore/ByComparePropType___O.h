@@ -5,14 +5,14 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ByComparePropType___O_TypeDefinitionIndex = 20652;
+	inline static constexpr unsigned int ByComparePropType___O_TypeDefinitionIndex = 21299;
 
 	class ByComparePropType___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x53A00);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6C760);
 		}
 
 	};

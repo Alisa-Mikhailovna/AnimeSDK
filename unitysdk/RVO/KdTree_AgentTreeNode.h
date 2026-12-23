@@ -3,7 +3,7 @@
 
 namespace RVO
 {
-	inline static constexpr unsigned int KdTree_AgentTreeNode_TypeDefinitionIndex = 47057;
+	inline static constexpr unsigned int KdTree_AgentTreeNode_TypeDefinitionIndex = 47886;
 
 	struct alignas(4) KdTree_AgentTreeNode
 	{

@@ -8,11 +8,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::EventSystems { class PointerEventData; }
 
-#define DMHKKMFEJNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1063B8B0)
-#define DMHKKMFEJNH_EFLNDNGCCGN_OFFSET UNITYSDK_OFFSET(0x1063B4E0)
-#define DMHKKMFEJNH_NMNHDLBGDIE_OFFSET UNITYSDK_OFFSET(0x1063B790)
+#define DMHKKMFEJNH_CTOR_OFFSET UNITYSDK_OFFSET(0x11CC2E50)
+#define DMHKKMFEJNH_EFLNDNGCCGN_OFFSET UNITYSDK_OFFSET(0x11CC2A80)
+#define DMHKKMFEJNH_NMNHDLBGDIE_OFFSET UNITYSDK_OFFSET(0x11CC2D30)
 
-inline static constexpr unsigned int DMHKKMFEJNH_TypeDefinitionIndex = 75175;
+inline static constexpr unsigned int DMHKKMFEJNH_TypeDefinitionIndex = 76403;
 
 	class DMHKKMFEJNH : public ::System::Object
 	{

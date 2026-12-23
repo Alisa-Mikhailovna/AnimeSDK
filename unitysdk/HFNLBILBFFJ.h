@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RedirectActionDelayChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HFNLBILBFFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16BD3B20)
-#define HFNLBILBFFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BD3B50)
+#define HFNLBILBFFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17747B80)
+#define HFNLBILBFFJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17747BB0)
 
-inline static constexpr unsigned int HFNLBILBFFJ_TypeDefinitionIndex = 56468;
+inline static constexpr unsigned int HFNLBILBFFJ_TypeDefinitionIndex = 57597;
 
 	class HFNLBILBFFJ
 	{

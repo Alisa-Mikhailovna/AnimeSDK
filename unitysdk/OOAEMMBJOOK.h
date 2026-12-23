@@ -4,10 +4,10 @@
 class BFHEHDNBJLL;
 namespace System { class String; }
 
-#define OOAEMMBJOOK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC8608A0)
-#define OOAEMMBJOOK_CTOR_OFFSET UNITYSDK_OFFSET(0xC860920)
+#define OOAEMMBJOOK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD0645F0)
+#define OOAEMMBJOOK_CTOR_OFFSET UNITYSDK_OFFSET(0xD064670)
 
-inline static constexpr unsigned int OOAEMMBJOOK_TypeDefinitionIndex = 62483;
+inline static constexpr unsigned int OOAEMMBJOOK_TypeDefinitionIndex = 63644;
 
 	class OOAEMMBJOOK : public ::System::Object
 	{

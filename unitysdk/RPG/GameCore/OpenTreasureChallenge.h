@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class OpenTreasureChallenge; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_OPENTREASURECHALLENGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFB750)
-#define RPG_GAMECORE_OPENTREASURECHALLENGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAFB760)
-#define RPG_GAMECORE_OPENTREASURECHALLENGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAFB720)
+#define RPG_GAMECORE_OPENTREASURECHALLENGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A5D40)
+#define RPG_GAMECORE_OPENTREASURECHALLENGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9A5D50)
+#define RPG_GAMECORE_OPENTREASURECHALLENGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A5D10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OpenTreasureChallenge_TypeDefinitionIndex = 20806;
+	inline static constexpr unsigned int OpenTreasureChallenge_TypeDefinitionIndex = 21453;
 
 	class OpenTreasureChallenge : public ::RPG::GameCore::TaskConfig
 	{

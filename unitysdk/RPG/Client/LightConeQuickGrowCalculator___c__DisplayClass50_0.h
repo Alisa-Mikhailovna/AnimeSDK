@@ -4,12 +4,12 @@
 namespace RPG::Client { class EquipmentItemData; }
 namespace RPG::Client { class LightConeQuickGrowCalculator; }
 
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDDD0190)
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS50_0___CALCULATETOTALLIGHTCONECOUNT_B__0_OFFSET UNITYSDK_OFFSET(0xDDD0760)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7753B0)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS50_0___CALCULATETOTALLIGHTCONECOUNT_B__0_OFFSET UNITYSDK_OFFSET(0xE775980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeQuickGrowCalculator___c__DisplayClass50_0_TypeDefinitionIndex = 67656;
+	inline static constexpr unsigned int LightConeQuickGrowCalculator___c__DisplayClass50_0_TypeDefinitionIndex = 68848;
 
 	class LightConeQuickGrowCalculator___c__DisplayClass50_0 : public ::System::Object
 	{

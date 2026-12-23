@@ -3,9 +3,9 @@
 #include "unitysdk/CFJDNIMHGOG.h"
 namespace System { class String; }
 
-#define KNDIKMNHAGN_CTOR_OFFSET UNITYSDK_OFFSET(0xBDCE260)
+#define KNDIKMNHAGN_CTOR_OFFSET UNITYSDK_OFFSET(0xC4D6C40)
 
-inline static constexpr unsigned int KNDIKMNHAGN_TypeDefinitionIndex = 56789;
+inline static constexpr unsigned int KNDIKMNHAGN_TypeDefinitionIndex = 57918;
 
 	class KNDIKMNHAGN : public ::CFJDNIMHGOG
 	{

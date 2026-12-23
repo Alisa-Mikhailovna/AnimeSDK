@@ -9,39 +9,39 @@ namespace RVO { class Obstacle; }
 namespace RVO { class Simulator; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define RVO_AGENT_COMPUTENEIGHBORS_OFFSET UNITYSDK_OFFSET(0xB6E7A30)
-#define RVO_AGENT_COMPUTENEWVELOCITY_OFFSET UNITYSDK_OFFSET(0xB6E7D30)
-#define RVO_AGENT_CTOR_OFFSET UNITYSDK_OFFSET(0xB6E7940)
-#define RVO_AGENT_INSERTAGENTNEIGHBOR_OFFSET UNITYSDK_OFFSET(0xB6EC520)
-#define RVO_AGENT_INSERTOBSTACLENEIGHBOR_OFFSET UNITYSDK_OFFSET(0xB6ED0B0)
-#define RVO_AGENT_LINEARPROGRAM1_OFFSET UNITYSDK_OFFSET(0xB6EDAF0)
-#define RVO_AGENT_LINEARPROGRAM2_OFFSET UNITYSDK_OFFSET(0xB6EA3C0)
-#define RVO_AGENT_LINEARPROGRAM3_OFFSET UNITYSDK_OFFSET(0xB6EA950)
-#define RVO_AGENT_UPDATE_OFFSET UNITYSDK_OFFSET(0xB6EDA60)
+#define RVO_AGENT_COMPUTENEIGHBORS_OFFSET UNITYSDK_OFFSET(0xBA30AD0)
+#define RVO_AGENT_COMPUTENEWVELOCITY_OFFSET UNITYSDK_OFFSET(0xBA30DC0)
+#define RVO_AGENT_CTOR_OFFSET UNITYSDK_OFFSET(0xBA309E0)
+#define RVO_AGENT_INSERTAGENTNEIGHBOR_OFFSET UNITYSDK_OFFSET(0xBA35470)
+#define RVO_AGENT_INSERTOBSTACLENEIGHBOR_OFFSET UNITYSDK_OFFSET(0xBA36000)
+#define RVO_AGENT_LINEARPROGRAM1_OFFSET UNITYSDK_OFFSET(0xBA368E0)
+#define RVO_AGENT_LINEARPROGRAM2_OFFSET UNITYSDK_OFFSET(0xBA332D0)
+#define RVO_AGENT_LINEARPROGRAM3_OFFSET UNITYSDK_OFFSET(0xBA338A0)
+#define RVO_AGENT_UPDATE_OFFSET UNITYSDK_OFFSET(0xBA36880)
 
 namespace RVO
 {
-	inline static constexpr unsigned int Agent_TypeDefinitionIndex = 47055;
+	inline static constexpr unsigned int Agent_TypeDefinitionIndex = 47884;
 
 	class Agent : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::IList_1<::RVO::Line>* orcaLines_; // 0x10
-		::System::Collections::Generic::IList_1<::System::Collections::Generic::KeyValuePair_2<::System::Single, ::RVO::Agent*>>* agentNeighbors_; // 0x18
-		::RVO::Simulator* _simulator; // 0x20
-		::System::Collections::Generic::IList_1<::System::Collections::Generic::KeyValuePair_2<::System::Single, ::RVO::Obstacle*>>* obstacleNeighbors_; // 0x28
+		::System::Collections::Generic::IList_1<::System::Collections::Generic::KeyValuePair_2<::System::Single, ::RVO::Obstacle*>>* obstacleNeighbors_; // 0x18
+		::System::Collections::Generic::IList_1<::System::Collections::Generic::KeyValuePair_2<::System::Single, ::RVO::Agent*>>* agentNeighbors_; // 0x20
+		::RVO::Simulator* _simulator; // 0x28
 		::System::Single maxSpeed_; // 0x30
-		::RVO::Vector2 velocity_; // 0x34
-		::System::Single neighborDist_; // 0x3C
-		::System::Single timeHorizonObst_; // 0x40
-		::System::Single height_; // 0x44
-		::RVO::Vector2 newVelocity_; // 0x48
-		::System::Single timeHorizon_; // 0x50
-		::System::Single radius_; // 0x54
-		::RVO::Vector2 prefVelocity_; // 0x58
-		::System::Int32 maxNeighbors_; // 0x60
-		::System::Int32 id_; // 0x64
-		::RVO::Vector2 position_; // 0x68
+		::RVO::Vector2 prefVelocity_; // 0x34
+		::RVO::Vector2 newVelocity_; // 0x3C
+		::System::Single radius_; // 0x44
+		::System::Int32 id_; // 0x48
+		::System::Single height_; // 0x4C
+		::System::Single timeHorizonObst_; // 0x50
+		::RVO::Vector2 velocity_; // 0x54
+		::System::Int32 maxNeighbors_; // 0x5C
+		::System::Single neighborDist_; // 0x60
+		::RVO::Vector2 position_; // 0x64
+		::System::Single timeHorizon_; // 0x6C
 		::System::Void _ctor(::RVO::Simulator* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RVO::Simulator*))((::PBYTE)hIl2Cpp + RVO_AGENT_CTOR_OFFSET))(this, a1);

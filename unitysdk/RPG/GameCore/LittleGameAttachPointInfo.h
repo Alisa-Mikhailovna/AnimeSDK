@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameAttachPointInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMEATTACHPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA1E210)
-#define RPG_GAMECORE_LITTLEGAMEATTACHPOINTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA1DFB0)
+#define RPG_GAMECORE_LITTLEGAMEATTACHPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C8660)
+#define RPG_GAMECORE_LITTLEGAMEATTACHPOINTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C8400)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameAttachPointInfo_TypeDefinitionIndex = 19016;
+	inline static constexpr unsigned int LittleGameAttachPointInfo_TypeDefinitionIndex = 19636;
 
 	class LittleGameAttachPointInfo : public ::RPG::GameCore::JsonConfig
 	{

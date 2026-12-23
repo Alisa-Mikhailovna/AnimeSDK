@@ -3,7 +3,7 @@
 
 namespace UnityChan
 {
-	inline static constexpr unsigned int SpringManager_BoneTag_TypeDefinitionIndex = 48725;
+	inline static constexpr unsigned int SpringManager_BoneTag_TypeDefinitionIndex = 49573;
 
 	enum class SpringManager_BoneTag : ::System::Int32
 	{

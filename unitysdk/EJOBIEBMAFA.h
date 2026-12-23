@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareTargetNatureID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EJOBIEBMAFA_CTOR_OFFSET UNITYSDK_OFFSET(0x1643A4F0)
-#define EJOBIEBMAFA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1643A520)
+#define EJOBIEBMAFA_CTOR_OFFSET UNITYSDK_OFFSET(0x16EF9B00)
+#define EJOBIEBMAFA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16EF9B30)
 
-inline static constexpr unsigned int EJOBIEBMAFA_TypeDefinitionIndex = 55746;
+inline static constexpr unsigned int EJOBIEBMAFA_TypeDefinitionIndex = 56875;
 
 	class EJOBIEBMAFA
 	{

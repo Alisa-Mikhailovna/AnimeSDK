@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ElationConfig; }
 namespace RPG::GameCore { class SkillAbilityConfig; }
 namespace RPG::GameCore { class SkillConfig; }
 
-#define RPG_GAMECORE_COMMONSKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DE9F0)
-#define RPG_GAMECORE_COMMONSKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7DE8C0)
+#define RPG_GAMECORE_COMMONSKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69E4A0)
+#define RPG_GAMECORE_COMMONSKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F69E370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CommonSkill_TypeDefinitionIndex = 18311;
+	inline static constexpr unsigned int CommonSkill_TypeDefinitionIndex = 18931;
 
 	class CommonSkill : public ::RPG::GameCore::JsonConfig
 	{

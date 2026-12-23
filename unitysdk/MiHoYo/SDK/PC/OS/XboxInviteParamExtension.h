@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXINVITEPARAMEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C9500)
+#define MIHOYO_SDK_PC_OS_XBOXINVITEPARAMEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF11450)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxInviteParamExtension_TypeDefinitionIndex = 8684;
+	inline static constexpr unsigned int XboxInviteParamExtension_TypeDefinitionIndex = 8763;
 
 	class XboxInviteParamExtension : public ::System::Object
 	{

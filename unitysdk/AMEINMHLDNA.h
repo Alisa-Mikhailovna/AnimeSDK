@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AMEINMHLDNA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DE84860)
-#define AMEINMHLDNA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE853B0)
-#define AMEINMHLDNA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DE84C00)
-#define AMEINMHLDNA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DE848A0)
-#define AMEINMHLDNA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DE850F0)
-#define AMEINMHLDNA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DE84CA0)
-#define AMEINMHLDNA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DE84CF0)
-#define AMEINMHLDNA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DE84AD0)
-#define AMEINMHLDNA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DE85090)
-#define AMEINMHLDNA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DE85260)
-#define AMEINMHLDNA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DE84B60)
-#define AMEINMHLDNA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DE85010)
+#define AMEINMHLDNA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ECEE860)
+#define AMEINMHLDNA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ECEF3B0)
+#define AMEINMHLDNA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ECEEC00)
+#define AMEINMHLDNA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ECEE8A0)
+#define AMEINMHLDNA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ECEF0F0)
+#define AMEINMHLDNA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ECEECA0)
+#define AMEINMHLDNA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ECEECF0)
+#define AMEINMHLDNA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ECEEAD0)
+#define AMEINMHLDNA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ECEF090)
+#define AMEINMHLDNA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ECEF260)
+#define AMEINMHLDNA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ECEEB60)
+#define AMEINMHLDNA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ECEF010)
 
-inline static constexpr unsigned int AMEINMHLDNA_TypeDefinitionIndex = 15321;
+inline static constexpr unsigned int AMEINMHLDNA_TypeDefinitionIndex = 15691;
 
 	class AMEINMHLDNA : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::StageInvasionConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::StageInvasionConfigRow*>**)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0x30320);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0x30328);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0x37C40);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0x30330);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0x37C48);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::StageInvasionConfigRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::StageInvasionConfigRow*>**)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0x37C50);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0xA2C0);
+			return (::System::Boolean*)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0xD010);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0xA2C1);
+			return (::System::Byte*)UnitySDK::FromName("", "AMEINMHLDNA")->GetStaticField(0xD011);
 		}
 
 		static ::System::Void _cctor()

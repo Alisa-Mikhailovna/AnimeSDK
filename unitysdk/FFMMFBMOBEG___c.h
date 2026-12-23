@@ -4,18 +4,18 @@
 class FFMMFBMOBEG;
 namespace System { class Object; }
 
-#define FFMMFBMOBEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F660370)
-#define FFMMFBMOBEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6603B0)
-#define FFMMFBMOBEG___C___CCTOR_B__64_0_OFFSET UNITYSDK_OFFSET(0x1F6603C0)
+#define FFMMFBMOBEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20530530)
+#define FFMMFBMOBEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20530570)
+#define FFMMFBMOBEG___C___CCTOR_B__64_0_OFFSET UNITYSDK_OFFSET(0x20530580)
 
-inline static constexpr unsigned int FFMMFBMOBEG___c_TypeDefinitionIndex = 35790;
+inline static constexpr unsigned int FFMMFBMOBEG___c_TypeDefinitionIndex = 36548;
 
 	class FFMMFBMOBEG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CC90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4DDB0);
 		}
 
 		static ::System::Void _cctor()

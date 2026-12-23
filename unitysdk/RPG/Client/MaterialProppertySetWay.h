@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialProppertySetWay_TypeDefinitionIndex = 71770;
+	inline static constexpr unsigned int MaterialProppertySetWay_TypeDefinitionIndex = 72981;
 
 	enum class MaterialProppertySetWay : ::System::Int32
 	{

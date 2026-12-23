@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_EMOTION_EMOBAKEDPOSE_CTOR_OFFSET UNITYSDK_OFFSET(0xF3C3C70)
+#define RPGTOOLS_TIMELINE_EMOTION_EMOBAKEDPOSE_CTOR_OFFSET UNITYSDK_OFFSET(0xFD997B0)
 
 namespace RPGTools::Timeline::Emotion
 {
-	inline static constexpr unsigned int EmoBakedPose_TypeDefinitionIndex = 49792;
+	inline static constexpr unsigned int EmoBakedPose_TypeDefinitionIndex = 50654;
 
 	class EmoBakedPose : public ::System::Object
 	{

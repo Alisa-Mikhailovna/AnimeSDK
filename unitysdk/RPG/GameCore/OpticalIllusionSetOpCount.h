@@ -6,13 +6,13 @@ namespace RPG::GameCore { class OpticalIllusionSetOpCount; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_OPTICALILLUSIONSETOPCOUNT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFD340)
-#define RPG_GAMECORE_OPTICALILLUSIONSETOPCOUNT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAFD370)
-#define RPG_GAMECORE_OPTICALILLUSIONSETOPCOUNT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAFD2F0)
+#define RPG_GAMECORE_OPTICALILLUSIONSETOPCOUNT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A7930)
+#define RPG_GAMECORE_OPTICALILLUSIONSETOPCOUNT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9A7960)
+#define RPG_GAMECORE_OPTICALILLUSIONSETOPCOUNT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A78E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OpticalIllusionSetOpCount_TypeDefinitionIndex = 22625;
+	inline static constexpr unsigned int OpticalIllusionSetOpCount_TypeDefinitionIndex = 23272;
 
 	class OpticalIllusionSetOpCount : public ::RPG::GameCore::TaskConfig
 	{

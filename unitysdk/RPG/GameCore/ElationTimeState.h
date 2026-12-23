@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationTimeState_TypeDefinitionIndex = 57265;
+	inline static constexpr unsigned int ElationTimeState_TypeDefinitionIndex = 58395;
 
 	enum class ElationTimeState : ::System::Int32
 	{

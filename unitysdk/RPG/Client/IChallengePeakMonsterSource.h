@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IChallengePeakMonsterSource_TypeDefinitionIndex = 64642;
+	inline static constexpr unsigned int IChallengePeakMonsterSource_TypeDefinitionIndex = 65826;
 
 	class IChallengePeakMonsterSource
 	{

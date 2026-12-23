@@ -5,12 +5,12 @@ namespace RPGTools { class StoryDurationTimeConfig; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPGTOOLS_STORYDURATIONTIMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF382BD0)
-#define RPGTOOLS_STORYDURATIONTIMECONFIG_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xF382B80)
+#define RPGTOOLS_STORYDURATIONTIMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD56890)
+#define RPGTOOLS_STORYDURATIONTIMECONFIG_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xFD56840)
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int StoryDurationTimeConfig_TypeDefinitionIndex = 48812;
+	inline static constexpr unsigned int StoryDurationTimeConfig_TypeDefinitionIndex = 49661;
 
 	class StoryDurationTimeConfig : public ::UnityEngine::ScriptableObject
 	{
@@ -18,7 +18,7 @@ namespace RPGTools
 		::System::Collections::Generic::List_1<::System::Object*>* Data; // 0x18
 		static ::RPGTools::StoryDurationTimeConfig** StaticGet__Instance()
 		{
-			return (::RPGTools::StoryDurationTimeConfig**)UnitySDK::FromName("RPGTools", "StoryDurationTimeConfig")->GetStaticField(0x73D10);
+			return (::RPGTools::StoryDurationTimeConfig**)UnitySDK::FromName("RPGTools", "StoryDurationTimeConfig")->GetStaticField(0x34B0);
 		}
 
 		// static const ::System::String* ConfigPath; // 0x0

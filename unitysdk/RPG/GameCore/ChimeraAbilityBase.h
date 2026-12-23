@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ChimeraAbilityBase; }
 namespace RPG::GameCore { class ChimeraBattleConditionEvaluator; }
 namespace RPG::GameCore { class ChimeraBattleExtraConditionEvaluator; }
 
-#define RPG_GAMECORE_CHIMERAABILITYBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A6670)
-#define RPG_GAMECORE_CHIMERAABILITYBASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7A6830)
-#define RPG_GAMECORE_CHIMERAABILITYBASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7A6680)
+#define RPG_GAMECORE_CHIMERAABILITYBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6552C0)
+#define RPG_GAMECORE_CHIMERAABILITYBASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F655480)
+#define RPG_GAMECORE_CHIMERAABILITYBASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6552D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraAbilityBase_TypeDefinitionIndex = 15998;
+	inline static constexpr unsigned int ChimeraAbilityBase_TypeDefinitionIndex = 16368;
 
 	class ChimeraAbilityBase : public ::RPG::GameCore::JsonConfig
 	{

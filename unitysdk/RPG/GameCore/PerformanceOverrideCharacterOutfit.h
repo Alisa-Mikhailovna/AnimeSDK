@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceOverrideCharacterOutfit; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PERFORMANCEOVERRIDECHARACTEROUTFIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB167E0)
-#define RPG_GAMECORE_PERFORMANCEOVERRIDECHARACTEROUTFIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB16690)
+#define RPG_GAMECORE_PERFORMANCEOVERRIDECHARACTEROUTFIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C0E20)
+#define RPG_GAMECORE_PERFORMANCEOVERRIDECHARACTEROUTFIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9C0D00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceOverrideCharacterOutfit_TypeDefinitionIndex = 22248;
+	inline static constexpr unsigned int PerformanceOverrideCharacterOutfit_TypeDefinitionIndex = 22895;
 
 	class PerformanceOverrideCharacterOutfit : public ::RPG::GameCore::JsonConfig
 	{

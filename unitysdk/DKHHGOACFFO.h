@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AKGFIFMIGNC.h"
 
-#define DKHHGOACFFO_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE61D0)
-#define DKHHGOACFFO_KIGBILLGNOH_OFFSET UNITYSDK_OFFSET(0xFFE5F90)
+#define DKHHGOACFFO_CTOR_OFFSET UNITYSDK_OFFSET(0x11054A90)
+#define DKHHGOACFFO_KIGBILLGNOH_OFFSET UNITYSDK_OFFSET(0x11054850)
 
-inline static constexpr unsigned int DKHHGOACFFO_TypeDefinitionIndex = 79445;
+inline static constexpr unsigned int DKHHGOACFFO_TypeDefinitionIndex = 80690;
 
 	class DKHHGOACFFO : public ::AKGFIFMIGNC
 	{

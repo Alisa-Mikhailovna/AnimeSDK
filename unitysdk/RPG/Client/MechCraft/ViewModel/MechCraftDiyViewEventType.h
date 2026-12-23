@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftDiyViewEventType_TypeDefinitionIndex = 82393;
+	inline static constexpr unsigned int MechCraftDiyViewEventType_TypeDefinitionIndex = 84303;
 
 	enum class MechCraftDiyViewEventType : ::System::Int32
 	{

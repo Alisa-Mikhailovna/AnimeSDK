@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SkillDamageTypePreshowConfig; }
 
-#define RPG_GAMECORE_SKILLDAMAGETYPEPRESHOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED010F0)
-#define RPG_GAMECORE_SKILLDAMAGETYPEPRESHOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED00F60)
+#define RPG_GAMECORE_SKILLDAMAGETYPEPRESHOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC48AD0)
+#define RPG_GAMECORE_SKILLDAMAGETYPEPRESHOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC48940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillDamageTypePreshowConfig_TypeDefinitionIndex = 17281;
+	inline static constexpr unsigned int SkillDamageTypePreshowConfig_TypeDefinitionIndex = 17898;
 
 	class SkillDamageTypePreshowConfig : public ::RPG::GameCore::JsonConfig
 	{

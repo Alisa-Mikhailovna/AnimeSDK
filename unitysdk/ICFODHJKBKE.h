@@ -5,11 +5,11 @@ namespace RPG::Client { class MusicRhythmTrack; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ICFODHJKBKE_CTOR_OFFSET UNITYSDK_OFFSET(0x16DF8D90)
-#define ICFODHJKBKE_FBAIMADCMBF_OFFSET UNITYSDK_OFFSET(0x16DF8BC0)
-#define ICFODHJKBKE_MNDHIAJICBB_OFFSET UNITYSDK_OFFSET(0x16DF89A0)
+#define ICFODHJKBKE_CTOR_OFFSET UNITYSDK_OFFSET(0x1793CEE0)
+#define ICFODHJKBKE_FBAIMADCMBF_OFFSET UNITYSDK_OFFSET(0x1793CD10)
+#define ICFODHJKBKE_MNDHIAJICBB_OFFSET UNITYSDK_OFFSET(0x1793CAF0)
 
-inline static constexpr unsigned int ICFODHJKBKE_TypeDefinitionIndex = 63215;
+inline static constexpr unsigned int ICFODHJKBKE_TypeDefinitionIndex = 64393;
 
 	class ICFODHJKBKE : public ::System::Object
 	{

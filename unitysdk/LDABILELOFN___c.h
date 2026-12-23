@@ -4,18 +4,18 @@
 class LDABILELOFN;
 namespace System { class Object; }
 
-#define LDABILELOFN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC2F040)
-#define LDABILELOFN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC2F070)
-#define LDABILELOFN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FC2F080)
+#define LDABILELOFN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B0D7D0)
+#define LDABILELOFN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B0D800)
+#define LDABILELOFN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20B0D810)
 
-inline static constexpr unsigned int LDABILELOFN___c_TypeDefinitionIndex = 28448;
+inline static constexpr unsigned int LDABILELOFN___c_TypeDefinitionIndex = 29166;
 
 	class LDABILELOFN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x291F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFF80);
 		}
 
 		static ::System::Void _cctor()

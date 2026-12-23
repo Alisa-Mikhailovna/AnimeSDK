@@ -5,17 +5,17 @@ class FCOEMCEDLNL;
 class LDJMFMBBDFK;
 namespace System { class String; }
 
-#define LDJMFMBBDFK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2D82C0)
-#define LDJMFMBBDFK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E2D82D0)
-#define LDJMFMBBDFK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2D8290)
+#define LDJMFMBBDFK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F168A70)
+#define LDJMFMBBDFK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F168A80)
+#define LDJMFMBBDFK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F168A40)
 
-inline static constexpr unsigned int LDJMFMBBDFK_TypeDefinitionIndex = 23770;
+inline static constexpr unsigned int LDJMFMBBDFK_TypeDefinitionIndex = 24418;
 
 	class LDJMFMBBDFK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* MDBHPILLAPA; // 0x18
-		::Il2CppArray<::System::String*>* MMCPCPAEEAH; // 0x20
+		::Il2CppArray<::System::String*>* MMCPCPAEEAH; // 0x18
+		::System::String* MDBHPILLAPA; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LDJMFMBBDFK_CTOR_OFFSET))(this);

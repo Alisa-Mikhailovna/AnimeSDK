@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define BIDFKKAKOLB_CTOR_OFFSET UNITYSDK_OFFSET(0xBE352F0)
-#define BIDFKKAKOLB_GET_ISDISKFULL_OFFSET UNITYSDK_OFFSET(0xBE35350)
-#define BIDFKKAKOLB_SET_ISDISKFULL_OFFSET UNITYSDK_OFFSET(0xBE35360)
+#define BIDFKKAKOLB_CTOR_OFFSET UNITYSDK_OFFSET(0xC54C370)
+#define BIDFKKAKOLB_GET_ISDISKFULL_OFFSET UNITYSDK_OFFSET(0xC54C3D0)
+#define BIDFKKAKOLB_SET_ISDISKFULL_OFFSET UNITYSDK_OFFSET(0xC54C3E0)
 
-inline static constexpr unsigned int BIDFKKAKOLB_TypeDefinitionIndex = 62657;
+inline static constexpr unsigned int BIDFKKAKOLB_TypeDefinitionIndex = 63818;
 
 	class BIDFKKAKOLB : public ::System::Exception
 	{

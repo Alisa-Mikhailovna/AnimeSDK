@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int StyleGenerateType_TypeDefinitionIndex = 25403;
+	inline static constexpr unsigned int StyleGenerateType_TypeDefinitionIndex = 26061;
 
 	enum class StyleGenerateType : ::System::Int32
 	{

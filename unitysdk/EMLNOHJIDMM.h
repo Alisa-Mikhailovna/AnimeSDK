@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCanPlayIdleShow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EMLNOHJIDMM_CTOR_OFFSET UNITYSDK_OFFSET(0x164A18E0)
-#define EMLNOHJIDMM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164A1910)
+#define EMLNOHJIDMM_CTOR_OFFSET UNITYSDK_OFFSET(0x16F66FA0)
+#define EMLNOHJIDMM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F66FD0)
 
-inline static constexpr unsigned int EMLNOHJIDMM_TypeDefinitionIndex = 54289;
+inline static constexpr unsigned int EMLNOHJIDMM_TypeDefinitionIndex = 55418;
 
 	class EMLNOHJIDMM
 	{

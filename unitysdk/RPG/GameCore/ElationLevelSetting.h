@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElationLevelSetting; }
 
-#define RPG_GAMECORE_ELATIONLEVELSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8702F0)
-#define RPG_GAMECORE_ELATIONLEVELSETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8701A0)
+#define RPG_GAMECORE_ELATIONLEVELSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F705170)
+#define RPG_GAMECORE_ELATIONLEVELSETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F705020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationLevelSetting_TypeDefinitionIndex = 17320;
+	inline static constexpr unsigned int ElationLevelSetting_TypeDefinitionIndex = 17937;
 
 	class ElationLevelSetting : public ::RPG::GameCore::JsonConfig
 	{

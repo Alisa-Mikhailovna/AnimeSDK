@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/AnchorType.h"
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/ComicDessertSlotBasketView.h"
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTTOFUBASKETVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDE90EE0)
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTTOFUBASKETVIEW_HIBJNGKEKOG_OFFSET UNITYSDK_OFFSET(0xDE904F0)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTTOFUBASKETVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE84A880)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTTOFUBASKETVIEW_HIBJNGKEKOG_OFFSET UNITYSDK_OFFSET(0xE849FA0)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertTofuBasketView_TypeDefinitionIndex = 80101;
+	inline static constexpr unsigned int ComicDessertTofuBasketView_TypeDefinitionIndex = 81682;
 
 	class ComicDessertTofuBasketView : public ::RPG::Client::LittleGame::ComicDessert::ComicDessertSlotBasketView
 	{

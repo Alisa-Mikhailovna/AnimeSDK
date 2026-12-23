@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_DIAGNOSTICS_CODEANALYSIS_MAYBENULLWHENATTRIBUTE_47F154DF4D4E49D7_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD61F70)
+#define SYSTEM_DIAGNOSTICS_CODEANALYSIS_MAYBENULLWHENATTRIBUTE_47F154DF4D4E49D7_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7D9C0)
 
 namespace System::Diagnostics::CodeAnalysis
 {
-	inline static constexpr unsigned int MaybeNullWhenAttribute_47F154DF4D4E49D7_TypeDefinitionIndex = 7537;
+	inline static constexpr unsigned int MaybeNullWhenAttribute_47F154DF4D4E49D7_TypeDefinitionIndex = 7550;
 
 	class MaybeNullWhenAttribute_47F154DF4D4E49D7 : public ::System::Attribute
 	{

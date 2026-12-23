@@ -3,10 +3,10 @@
 class GLBAFPOFIKK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MHDAHIALMAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E3E00)
-#define MHDAHIALMAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1E3E30)
+#define MHDAHIALMAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC96C250)
+#define MHDAHIALMAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC96C280)
 
-inline static constexpr unsigned int MHDAHIALMAO_TypeDefinitionIndex = 56684;
+inline static constexpr unsigned int MHDAHIALMAO_TypeDefinitionIndex = 57813;
 
 	class MHDAHIALMAO
 	{

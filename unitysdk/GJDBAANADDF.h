@@ -6,10 +6,10 @@ class CJPDCBEEOKA;
 namespace System { class Object; }
 namespace System::Reflection { class MethodInfo; }
 
-#define GJDBAANADDF_CREATE_OFFSET UNITYSDK_OFFSET(0x16998560)
-#define GJDBAANADDF_CTOR_OFFSET UNITYSDK_OFFSET(0x16998670)
+#define GJDBAANADDF_CREATE_OFFSET UNITYSDK_OFFSET(0x174F2260)
+#define GJDBAANADDF_CTOR_OFFSET UNITYSDK_OFFSET(0x174F2370)
 
-inline static constexpr unsigned int GJDBAANADDF_TypeDefinitionIndex = 75270;
+inline static constexpr unsigned int GJDBAANADDF_TypeDefinitionIndex = 76502;
 
 	class GJDBAANADDF : public ::System::Object
 	{

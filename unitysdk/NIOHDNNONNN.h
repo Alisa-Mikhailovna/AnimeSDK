@@ -4,16 +4,16 @@
 class FCOEMCEDLNL;
 class NIOHDNNONNN;
 
-#define NIOHDNNONNN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E42A2B0)
-#define NIOHDNNONNN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E42A120)
+#define NIOHDNNONNN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2C0510)
+#define NIOHDNNONNN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2C0380)
 
-inline static constexpr unsigned int NIOHDNNONNN_TypeDefinitionIndex = 14102;
+inline static constexpr unsigned int NIOHDNNONNN_TypeDefinitionIndex = 14468;
 
 	class NIOHDNNONNN : public ::System::Object
 	{
 	public:
-		::System::UInt32 JNFGLIOMLEJ; // 0x10
-		::System::UInt32 IIAJADPLGLH; // 0x14
+		::System::UInt32 IIAJADPLGLH; // 0x10
+		::System::UInt32 JNFGLIOMLEJ; // 0x14
 		::System::Boolean JOPENKFKBOH; // 0x18
 		::System::Void _ctor()
 		{

@@ -5,23 +5,23 @@ class EIBJGIEGOML;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define LMLLMDCKLBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E315250)
-#define LMLLMDCKLBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E315280)
-#define LMLLMDCKLBI___C___BUILDEXRANKROWSBYAVATARID_B__19_0_OFFSET UNITYSDK_OFFSET(0x1E315290)
+#define LMLLMDCKLBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1A6800)
+#define LMLLMDCKLBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1A6830)
+#define LMLLMDCKLBI___C___BUILDEXRANKROWSBYAVATARID_B__19_0_OFFSET UNITYSDK_OFFSET(0x1F1A6840)
 
-inline static constexpr unsigned int LMLLMDCKLBI___c_TypeDefinitionIndex = 12825;
+inline static constexpr unsigned int LMLLMDCKLBI___c_TypeDefinitionIndex = 13188;
 
 	class LMLLMDCKLBI___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::EIBJGIEGOML*>** StaticGet___9__19_0()
 		{
-			return (::System::Comparison_1<::EIBJGIEGOML*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x363E0);
+			return (::System::Comparison_1<::EIBJGIEGOML*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40690);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x363E8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40698);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShaderPropertySetType_TypeDefinitionIndex = 25267;
+	inline static constexpr unsigned int ShaderPropertySetType_TypeDefinitionIndex = 25924;
 
 	enum class ShaderPropertySetType : ::System::Int32
 	{

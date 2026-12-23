@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OpType_TypeDefinitionIndex = 42357;
+	inline static constexpr unsigned int OpType_TypeDefinitionIndex = 43002;
 
 	enum class OpType : ::System::Int32
 	{

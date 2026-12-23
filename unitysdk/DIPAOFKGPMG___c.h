@@ -8,23 +8,23 @@ namespace RPG::Client { class RelicItemData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define DIPAOFKGPMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF98C4A0)
-#define DIPAOFKGPMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF98C4E0)
-#define DIPAOFKGPMG___C__GETPREVIEWAVATARWITHVIRTUALRELICS_B__19_0_OFFSET UNITYSDK_OFFSET(0xF98C4F0)
+#define DIPAOFKGPMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x10A02DA0)
+#define DIPAOFKGPMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x10A02DE0)
+#define DIPAOFKGPMG___C__GETPREVIEWAVATARWITHVIRTUALRELICS_B__19_0_OFFSET UNITYSDK_OFFSET(0x10A02DF0)
 
-inline static constexpr unsigned int DIPAOFKGPMG___c_TypeDefinitionIndex = 64133;
+inline static constexpr unsigned int DIPAOFKGPMG___c_TypeDefinitionIndex = 65311;
 
 	class DIPAOFKGPMG___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::RelicItemData*, ::System::ValueTuple_2<::RPG::GameCore::RelicType, ::KGHMBCLFFLG*>>** StaticGet___9__19_0()
-		{
-			return (::System::Func_2<::RPG::Client::RelicItemData*, ::System::ValueTuple_2<::RPG::GameCore::RelicType, ::KGHMBCLFFLG*>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66C40);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66C48);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3AEB0);
+		}
+
+		static ::System::Func_2<::RPG::Client::RelicItemData*, ::System::ValueTuple_2<::RPG::GameCore::RelicType, ::KGHMBCLFFLG*>>** StaticGet___9__19_0()
+		{
+			return (::System::Func_2<::RPG::Client::RelicItemData*, ::System::ValueTuple_2<::RPG::GameCore::RelicType, ::KGHMBCLFFLG*>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3AEB8);
 		}
 
 		static ::System::Void _cctor()

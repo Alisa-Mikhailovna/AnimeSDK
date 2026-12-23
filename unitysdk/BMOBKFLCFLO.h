@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class PetMarbleBuffText; }
 
-#define BMOBKFLCFLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3DCC0)
-#define BMOBKFLCFLO_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DA3DCD0)
+#define BMOBKFLCFLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88BC90)
+#define BMOBKFLCFLO_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E88BCA0)
 
-inline static constexpr unsigned int BMOBKFLCFLO_TypeDefinitionIndex = 44086;
+inline static constexpr unsigned int BMOBKFLCFLO_TypeDefinitionIndex = 44744;
 
 	class BMOBKFLCFLO : public ::BKABEBEPPJK
 	{

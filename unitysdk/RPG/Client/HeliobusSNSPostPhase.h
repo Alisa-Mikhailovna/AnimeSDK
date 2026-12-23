@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HeliobusSNSPostPhase_TypeDefinitionIndex = 67591;
+	inline static constexpr unsigned int HeliobusSNSPostPhase_TypeDefinitionIndex = 68783;
 
 	enum class HeliobusSNSPostPhase : ::System::Int32
 	{

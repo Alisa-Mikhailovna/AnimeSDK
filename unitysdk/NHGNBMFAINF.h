@@ -5,45 +5,45 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define NHGNBMFAINF_ALIGJKCICHG_OFFSET UNITYSDK_OFFSET(0xC49FAA0)
-#define NHGNBMFAINF_BGFGBADLKCJ_OFFSET UNITYSDK_OFFSET(0xC49FDC0)
-#define NHGNBMFAINF_CCTOR_OFFSET UNITYSDK_OFFSET(0xC49FE30)
-#define NHGNBMFAINF_GPDOEHKMLOK_OFFSET UNITYSDK_OFFSET(0xC49FBE0)
-#define NHGNBMFAINF_MJDEFKGACDG_OFFSET UNITYSDK_OFFSET(0xC49FD40)
+#define NHGNBMFAINF_ALIGJKCICHG_OFFSET UNITYSDK_OFFSET(0xCC48920)
+#define NHGNBMFAINF_BGFGBADLKCJ_OFFSET UNITYSDK_OFFSET(0xCC48C40)
+#define NHGNBMFAINF_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC48CB0)
+#define NHGNBMFAINF_GPDOEHKMLOK_OFFSET UNITYSDK_OFFSET(0xCC48A60)
+#define NHGNBMFAINF_MJDEFKGACDG_OFFSET UNITYSDK_OFFSET(0xCC48BC0)
 
-inline static constexpr unsigned int NHGNBMFAINF_TypeDefinitionIndex = 81528;
+inline static constexpr unsigned int NHGNBMFAINF_TypeDefinitionIndex = 83433;
 
 	class NHGNBMFAINF : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Vector2Int* StaticGet_JBGHFDAKJDD()
+		static ::System::Int32* StaticGet_AHLHICBECGN()
 		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0xB820);
-		}
-
-		static ::UnityEngine::Vector2Int* StaticGet_MMEEICBJGBO()
-		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0xB828);
+			return (::System::Int32*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0x9110);
 		}
 
 		static ::UnityEngine::Vector2Int* StaticGet_BMFIPKPLLJM()
 		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0xB830);
-		}
-
-		static ::System::Int32* StaticGet_AHLHICBECGN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0xB838);
-		}
-
-		static ::UnityEngine::Vector2Int* StaticGet_MEEGDBLPJHO()
-		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0xB83C);
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0x9114);
 		}
 
 		static ::UnityEngine::Vector2Int* StaticGet_BBNMBHNPIDM()
 		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0xB844);
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0x911C);
+		}
+
+		static ::UnityEngine::Vector2Int* StaticGet_MMEEICBJGBO()
+		{
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0x9124);
+		}
+
+		static ::UnityEngine::Vector2Int* StaticGet_MEEGDBLPJHO()
+		{
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0x912C);
+		}
+
+		static ::UnityEngine::Vector2Int* StaticGet_JBGHFDAKJDD()
+		{
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "NHGNBMFAINF")->GetStaticField(0x9134);
 		}
 
 		static ::System::Void _cctor()

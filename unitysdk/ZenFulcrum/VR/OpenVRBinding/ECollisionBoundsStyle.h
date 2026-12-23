@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int ECollisionBoundsStyle_TypeDefinitionIndex = 40161;
+	inline static constexpr unsigned int ECollisionBoundsStyle_TypeDefinitionIndex = 40820;
 
 	enum class ECollisionBoundsStyle : ::System::Int32
 	{

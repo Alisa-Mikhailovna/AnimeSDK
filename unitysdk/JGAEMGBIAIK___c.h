@@ -4,18 +4,18 @@
 class JGAEMGBIAIK;
 namespace System { class Object; }
 
-#define JGAEMGBIAIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA42370)
-#define JGAEMGBIAIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA423B0)
-#define JGAEMGBIAIK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FA423C0)
+#define JGAEMGBIAIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2091CF10)
+#define JGAEMGBIAIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2091CF50)
+#define JGAEMGBIAIK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2091CF60)
 
-inline static constexpr unsigned int JGAEMGBIAIK___c_TypeDefinitionIndex = 30122;
+inline static constexpr unsigned int JGAEMGBIAIK___c_TypeDefinitionIndex = 30882;
 
 	class JGAEMGBIAIK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x660D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x487E0);
 		}
 
 		static ::System::Void _cctor()

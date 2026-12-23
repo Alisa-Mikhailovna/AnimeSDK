@@ -8,11 +8,11 @@
 namespace System { class Object; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_SKIRTIKCONFIG_RUNTIME_CTOR_OFFSET UNITYSDK_OFFSET(0xEB538C0)
+#define RPG_CLIENT_SKIRTIKCONFIG_RUNTIME_CTOR_OFFSET UNITYSDK_OFFSET(0xF50B700)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkirtIKConfig_Runtime_TypeDefinitionIndex = 70326;
+	inline static constexpr unsigned int SkirtIKConfig_Runtime_TypeDefinitionIndex = 71528;
 
 	class SkirtIKConfig_Runtime : public ::UnityEngine::ScriptableObject
 	{

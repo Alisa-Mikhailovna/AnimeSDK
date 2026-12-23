@@ -3,7 +3,7 @@
 
 namespace RPG::UINavigation
 {
-	inline static constexpr unsigned int UINavigationArea_EntryOrigin_TypeDefinitionIndex = 52818;
+	inline static constexpr unsigned int UINavigationArea_EntryOrigin_TypeDefinitionIndex = 53907;
 
 	enum class UINavigationArea_EntryOrigin : ::System::Int32
 	{

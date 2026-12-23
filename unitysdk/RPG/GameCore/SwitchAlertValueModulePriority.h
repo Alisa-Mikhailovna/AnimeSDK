@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchAlertValueModulePriority_TypeDefinitionIndex = 58360;
+	inline static constexpr unsigned int SwitchAlertValueModulePriority_TypeDefinitionIndex = 59492;
 
 	enum class SwitchAlertValueModulePriority : ::System::Int32
 	{

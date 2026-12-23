@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class WaypointConfig; }
 
-#define RPG_GAMECORE_WAYPOINTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB88E0)
-#define RPG_GAMECORE_WAYPOINTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB8820)
+#define RPG_GAMECORE_WAYPOINTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD62850)
+#define RPG_GAMECORE_WAYPOINTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD62790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaypointConfig_TypeDefinitionIndex = 17659;
+	inline static constexpr unsigned int WaypointConfig_TypeDefinitionIndex = 18279;
 
 	class WaypointConfig : public ::RPG::GameCore::JsonConfig
 	{

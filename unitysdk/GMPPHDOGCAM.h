@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchAvatarByID; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GMPPHDOGCAM_CTOR_OFFSET UNITYSDK_OFFSET(0x16A60CE0)
-#define GMPPHDOGCAM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16A60D50)
+#define GMPPHDOGCAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1757E300)
+#define GMPPHDOGCAM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1757E350)
 
-inline static constexpr unsigned int GMPPHDOGCAM_TypeDefinitionIndex = 60513;
+inline static constexpr unsigned int GMPPHDOGCAM_TypeDefinitionIndex = 61649;
 
 	class GMPPHDOGCAM
 	{

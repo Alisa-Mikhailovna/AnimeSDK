@@ -3,17 +3,17 @@
 #include "unitysdk/HFCIKOMDEIM.h"
 #include "unitysdk/BCMNLOPKLDO.h"
 
-#define FDFGAJBKPMD_APHKGPOCPBG_OFFSET UNITYSDK_OFFSET(0x165EF2B0)
-#define FDFGAJBKPMD_BKJAIHLBGAC_OFFSET UNITYSDK_OFFSET(0x165EF320)
-#define FDFGAJBKPMD_CCTOR_OFFSET UNITYSDK_OFFSET(0x165EFA40)
-#define FDFGAJBKPMD_COEONDABKIH_OFFSET UNITYSDK_OFFSET(0x165EEE40)
-#define FDFGAJBKPMD_CTOR_OFFSET UNITYSDK_OFFSET(0x165EEE10)
-#define FDFGAJBKPMD_DDNEBCGEFKC_OFFSET UNITYSDK_OFFSET(0x165EF200)
-#define FDFGAJBKPMD_FOCIPHMHHEB_OFFSET UNITYSDK_OFFSET(0x165EEE50)
-#define FDFGAJBKPMD_GAJOGNKBPJC_OFFSET UNITYSDK_OFFSET(0x165EEF90)
-#define FDFGAJBKPMD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x165EEE60)
+#define FDFGAJBKPMD_APHKGPOCPBG_OFFSET UNITYSDK_OFFSET(0x17113AB0)
+#define FDFGAJBKPMD_BKJAIHLBGAC_OFFSET UNITYSDK_OFFSET(0x17113B20)
+#define FDFGAJBKPMD_CCTOR_OFFSET UNITYSDK_OFFSET(0x17114240)
+#define FDFGAJBKPMD_COEONDABKIH_OFFSET UNITYSDK_OFFSET(0x17113640)
+#define FDFGAJBKPMD_CTOR_OFFSET UNITYSDK_OFFSET(0x17113610)
+#define FDFGAJBKPMD_DDNEBCGEFKC_OFFSET UNITYSDK_OFFSET(0x17113A00)
+#define FDFGAJBKPMD_FOCIPHMHHEB_OFFSET UNITYSDK_OFFSET(0x17113650)
+#define FDFGAJBKPMD_GAJOGNKBPJC_OFFSET UNITYSDK_OFFSET(0x17113790)
+#define FDFGAJBKPMD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x17113660)
 
-inline static constexpr unsigned int FDFGAJBKPMD_TypeDefinitionIndex = 60593;
+inline static constexpr unsigned int FDFGAJBKPMD_TypeDefinitionIndex = 61729;
 
 	class FDFGAJBKPMD : public ::HFCIKOMDEIM
 	{
@@ -21,22 +21,22 @@ inline static constexpr unsigned int FDFGAJBKPMD_TypeDefinitionIndex = 60593;
 		::System::Boolean IFMHOHEHFBL; // 0x38
 		static ::System::Single* StaticGet_JOEDMKOGLBL()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "FDFGAJBKPMD")->GetStaticField(0xF780);
-		}
-
-		static ::System::Int32* StaticGet_MNOMBDMBECB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "FDFGAJBKPMD")->GetStaticField(0xF784);
-		}
-
-		static ::System::Int32* StaticGet_GCFGMNILOMM()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "FDFGAJBKPMD")->GetStaticField(0xF788);
+			return (::System::Single*)UnitySDK::FromName("", "FDFGAJBKPMD")->GetStaticField(0x8150);
 		}
 
 		static ::System::Boolean* StaticGet_IFPNNBIHMDF()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "FDFGAJBKPMD")->GetStaticField(0xF78C);
+			return (::System::Boolean*)UnitySDK::FromName("", "FDFGAJBKPMD")->GetStaticField(0x8154);
+		}
+
+		static ::System::Int32* StaticGet_MNOMBDMBECB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "FDFGAJBKPMD")->GetStaticField(0x8158);
+		}
+
+		static ::System::Int32* StaticGet_GCFGMNILOMM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "FDFGAJBKPMD")->GetStaticField(0x815C);
 		}
 
 		::System::Void _ctor()

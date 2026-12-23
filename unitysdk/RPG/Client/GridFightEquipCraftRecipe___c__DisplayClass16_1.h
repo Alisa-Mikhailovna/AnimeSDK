@@ -5,14 +5,13 @@
 namespace RPG::Client { class GridFightEquipItemData; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTRECIPE___C__DISPLAYCLASS16_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD4DD0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTRECIPE___C__DISPLAYCLASS16_1___CANCRAFTTOROLEWITHSOURCE_B__0_OFFSET UNITYSDK_OFFSET(0xDAD4E80)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTRECIPE___C__DISPLAYCLASS16_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE45D6A0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTRECIPE___C__DISPLAYCLASS16_1___CANCRAFTTOROLEWITHSOURCE_B__0_OFFSET UNITYSDK_OFFSET(0xE45D750)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipCraftRecipe___c__DisplayClass16_1_TypeDefinitionIndex = 66044;
+	inline static constexpr unsigned int GridFightEquipCraftRecipe___c__DisplayClass16_1_TypeDefinitionIndex = 67232;
 
-	template <typename T>
 	class GridFightEquipCraftRecipe___c__DisplayClass16_1 : public ::System::Object
 	{
 	public:

@@ -4,11 +4,11 @@
 namespace Entitas { class ContextInfo; }
 namespace Entitas { class IContext; }
 
-#define ENTITAS_CONTEXTINFOEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759D3A0)
+#define ENTITAS_CONTEXTINFOEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96E40)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int ContextInfoException_TypeDefinitionIndex = 10000;
+	inline static constexpr unsigned int ContextInfoException_TypeDefinitionIndex = 10129;
 
 	class ContextInfoException : public ::Entitas::EntitasException
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DPBCJGCPMLE_TypeDefinitionIndex = 27794;
+inline static constexpr unsigned int DPBCJGCPMLE_TypeDefinitionIndex = 28512;
 
 	enum class DPBCJGCPMLE : ::System::Int32
 	{

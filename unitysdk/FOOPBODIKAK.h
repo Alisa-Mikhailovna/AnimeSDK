@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchCurrentGroupNPCMonsters; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOOPBODIKAK_CTOR_OFFSET UNITYSDK_OFFSET(0x16837F80)
-#define FOOPBODIKAK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16837FD0)
+#define FOOPBODIKAK_CTOR_OFFSET UNITYSDK_OFFSET(0x17333E30)
+#define FOOPBODIKAK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17333E80)
 
-inline static constexpr unsigned int FOOPBODIKAK_TypeDefinitionIndex = 60359;
+inline static constexpr unsigned int FOOPBODIKAK_TypeDefinitionIndex = 61495;
 
 	class FOOPBODIKAK
 	{

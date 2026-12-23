@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvNotifyEventType_TypeDefinitionIndex = 50371;
+	inline static constexpr unsigned int EnvNotifyEventType_TypeDefinitionIndex = 51228;
 
 	enum class EnvNotifyEventType : ::System::Int32
 	{

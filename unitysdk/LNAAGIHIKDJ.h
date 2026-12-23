@@ -4,13 +4,13 @@
 #include "unitysdk/RPG/Client/TextID.h"
 namespace System { class String; }
 
-#define LNAAGIHIKDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC0315B0)
-#define LNAAGIHIKDJ_GET_CONTENT_OFFSET UNITYSDK_OFFSET(0xC031570)
-#define LNAAGIHIKDJ_GET_RARITY_OFFSET UNITYSDK_OFFSET(0xC031580)
-#define LNAAGIHIKDJ_GET_SENDERICON_OFFSET UNITYSDK_OFFSET(0xC0315A0)
-#define LNAAGIHIKDJ_GET_SENDERNAME_OFFSET UNITYSDK_OFFSET(0xC031590)
+#define LNAAGIHIKDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC79E370)
+#define LNAAGIHIKDJ_GET_CONTENT_OFFSET UNITYSDK_OFFSET(0xC79E330)
+#define LNAAGIHIKDJ_GET_RARITY_OFFSET UNITYSDK_OFFSET(0xC79E340)
+#define LNAAGIHIKDJ_GET_SENDERICON_OFFSET UNITYSDK_OFFSET(0xC79E360)
+#define LNAAGIHIKDJ_GET_SENDERNAME_OFFSET UNITYSDK_OFFSET(0xC79E350)
 
-inline static constexpr unsigned int LNAAGIHIKDJ_TypeDefinitionIndex = 70881;
+inline static constexpr unsigned int LNAAGIHIKDJ_TypeDefinitionIndex = 72084;
 
 	class LNAAGIHIKDJ : public ::MFLJIEBFMOF
 	{
@@ -18,8 +18,8 @@ inline static constexpr unsigned int LNAAGIHIKDJ_TypeDefinitionIndex = 70881;
 		::System::String* _SenderIcon_k__BackingField; // 0x18
 		::System::UInt32 _Rarity_k__BackingField; // 0x20
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID _SenderName_k__BackingField; // 0x28
-		::RPG::Client::TextID _Content_k__BackingField; // 0x38
+		::RPG::Client::TextID _Content_k__BackingField; // 0x28
+		::RPG::Client::TextID _SenderName_k__BackingField; // 0x38
 		::System::Void _ctor(::RPG::Client::TextID a1, ::System::UInt32 a2, ::System::UInt32 a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::TextID, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + LNAAGIHIKDJ_CTOR_OFFSET))(this, a1, a2, a3);

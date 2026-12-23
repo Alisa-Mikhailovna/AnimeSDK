@@ -3,7 +3,7 @@
 
 namespace RPG::Work
 {
-	inline static constexpr unsigned int WorkFlags_TypeDefinitionIndex = 45117;
+	inline static constexpr unsigned int WorkFlags_TypeDefinitionIndex = 45840;
 
 	enum class WorkFlags : ::System::Int32
 	{

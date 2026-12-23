@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MGPICBIPEDP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E368570)
-#define MGPICBIPEDP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E368B40)
-#define MGPICBIPEDP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E3686E0)
-#define MGPICBIPEDP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E367FE0)
-#define MGPICBIPEDP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E368270)
-#define MGPICBIPEDP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E368780)
-#define MGPICBIPEDP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E3687D0)
-#define MGPICBIPEDP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E3685B0)
-#define MGPICBIPEDP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E368210)
-#define MGPICBIPEDP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E3683E0)
-#define MGPICBIPEDP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E368640)
-#define MGPICBIPEDP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E367F60)
+#define MGPICBIPEDP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1FC410)
+#define MGPICBIPEDP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1FC9E0)
+#define MGPICBIPEDP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1FC580)
+#define MGPICBIPEDP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1FBE80)
+#define MGPICBIPEDP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1FC110)
+#define MGPICBIPEDP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1FC620)
+#define MGPICBIPEDP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1FC670)
+#define MGPICBIPEDP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1FC450)
+#define MGPICBIPEDP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1FC0B0)
+#define MGPICBIPEDP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1FC280)
+#define MGPICBIPEDP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1FC4E0)
+#define MGPICBIPEDP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1FBE00)
 
-inline static constexpr unsigned int MGPICBIPEDP_TypeDefinitionIndex = 10959;
+inline static constexpr unsigned int MGPICBIPEDP_TypeDefinitionIndex = 11251;
 
 	class MGPICBIPEDP : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0x3A850);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0x44700);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityAvatarDeliverRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityAvatarDeliverRow*>**)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0x3A858);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityAvatarDeliverRow*>**)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0x44708);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0x3A860);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0x44710);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0xCD90);
+			return (::System::Byte*)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0xFCE0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0xCD91);
+			return (::System::Boolean*)UnitySDK::FromName("", "MGPICBIPEDP")->GetStaticField(0xFCE1);
 		}
 
 		static ::System::Void _cctor()

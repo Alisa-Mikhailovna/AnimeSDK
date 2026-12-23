@@ -4,18 +4,18 @@
 class FOCOJIDPAGO;
 namespace System { class Object; }
 
-#define FOCOJIDPAGO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6E45A0)
-#define FOCOJIDPAGO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E45E0)
-#define FOCOJIDPAGO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F6E45F0)
+#define FOCOJIDPAGO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205B6150)
+#define FOCOJIDPAGO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205B6190)
+#define FOCOJIDPAGO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x205B61A0)
 
-inline static constexpr unsigned int FOCOJIDPAGO___c_TypeDefinitionIndex = 30207;
+inline static constexpr unsigned int FOCOJIDPAGO___c_TypeDefinitionIndex = 30965;
 
 	class FOCOJIDPAGO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4FF60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A8C0);
 		}
 
 		static ::System::Void _cctor()

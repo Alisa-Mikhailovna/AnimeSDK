@@ -4,12 +4,12 @@
 namespace RPG::Client { class ChimeraEvaluationData; }
 namespace RPG::Client { class ChimeraEvaluationDisplayData; }
 
-#define RPG_CLIENT_CHIMERAEVALUATIONDISPLAYDATA_COMPARETO_OFFSET UNITYSDK_OFFSET(0xD4A9D00)
-#define RPG_CLIENT_CHIMERAEVALUATIONDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD4A9D70)
+#define RPG_CLIENT_CHIMERAEVALUATIONDISPLAYDATA_COMPARETO_OFFSET UNITYSDK_OFFSET(0xDDE5080)
+#define RPG_CLIENT_CHIMERAEVALUATIONDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDDE50F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraEvaluationDisplayData_TypeDefinitionIndex = 64925;
+	inline static constexpr unsigned int ChimeraEvaluationDisplayData_TypeDefinitionIndex = 66109;
 
 	class ChimeraEvaluationDisplayData : public ::System::Object
 	{

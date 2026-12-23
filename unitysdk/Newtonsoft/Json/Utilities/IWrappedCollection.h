@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int IWrappedCollection_TypeDefinitionIndex = 9669;
+	inline static constexpr unsigned int IWrappedCollection_TypeDefinitionIndex = 9798;
 
 	class IWrappedCollection
 	{

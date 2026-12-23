@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SwordTrainingEndingRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SWORDTRAININGENDINGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF8D50)
-#define RPG_GAMECORE_SWORDTRAININGENDINGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDF8A20)
+#define RPG_GAMECORE_SWORDTRAININGENDINGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA29F0)
+#define RPG_GAMECORE_SWORDTRAININGENDINGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCA26C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingEndingRow_TypeDefinitionIndex = 12497;
+	inline static constexpr unsigned int SwordTrainingEndingRow_TypeDefinitionIndex = 12862;
 
 	class SwordTrainingEndingRow : public ::System::Object
 	{
@@ -19,11 +19,11 @@ namespace RPG::GameCore
 		::System::String* StoryUnlockImage; // 0x10
 		::System::String* StoryImage; // 0x18
 		::RPG::Client::TextID UnlockDesc; // 0x20
-		::System::UInt32 QuestID; // 0x30
-		::System::UInt32 RewardID; // 0x34
-		::System::UInt32 EndingID; // 0x38
-		::System::UInt32 StoryID; // 0x3C
-		::RPG::Client::TextID StoryTitle; // 0x40
+		::RPG::Client::TextID StoryTitle; // 0x30
+		::System::UInt32 QuestID; // 0x40
+		::System::UInt32 StoryID; // 0x44
+		::System::UInt32 RewardID; // 0x48
+		::System::UInt32 EndingID; // 0x4C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SWORDTRAININGENDINGROW_CTOR_OFFSET))(this);

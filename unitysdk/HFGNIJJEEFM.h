@@ -5,10 +5,10 @@
 class OIFNCDILIHL;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HFGNIJJEEFM_APEKMCOPAGJ_OFFSET UNITYSDK_OFFSET(0x16BC1E60)
-#define HFGNIJJEEFM_FAAJALELEDO_OFFSET UNITYSDK_OFFSET(0x16BC1F00)
+#define HFGNIJJEEFM_APEKMCOPAGJ_OFFSET UNITYSDK_OFFSET(0x177346F0)
+#define HFGNIJJEEFM_FAAJALELEDO_OFFSET UNITYSDK_OFFSET(0x17734790)
 
-inline static constexpr unsigned int HFGNIJJEEFM_TypeDefinitionIndex = 79752;
+inline static constexpr unsigned int HFGNIJJEEFM_TypeDefinitionIndex = 81333;
 
 	class HFGNIJJEEFM : public ::System::Object
 	{

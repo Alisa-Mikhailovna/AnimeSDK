@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class DEEJKBIMHAA;
 
-#define FJLAKILIMEN_LMIEIPAKDGC_OFFSET UNITYSDK_OFFSET(0x304CE90)
-#define FJLAKILIMEN_PAKIJFOGOJF_OFFSET UNITYSDK_OFFSET(0x304CEA0)
+#define FJLAKILIMEN_LMIEIPAKDGC_OFFSET UNITYSDK_OFFSET(0x3074E40)
+#define FJLAKILIMEN_PAKIJFOGOJF_OFFSET UNITYSDK_OFFSET(0x3074E50)
 
-inline static constexpr unsigned int FJLAKILIMEN_TypeDefinitionIndex = 55582;
+inline static constexpr unsigned int FJLAKILIMEN_TypeDefinitionIndex = 56711;
 
 	struct alignas(4) FJLAKILIMEN
 	{

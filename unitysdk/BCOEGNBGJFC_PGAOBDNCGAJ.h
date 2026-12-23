@@ -1,0 +1,24 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int BCOEGNBGJFC_PGAOBDNCGAJ_TypeDefinitionIndex = 34976;
+
+	enum class BCOEGNBGJFC_PGAOBDNCGAJ : ::System::Int32
+	{
+		NLCDGIPGFDJ = 0,
+		NLJPONKBMFI = 14,
+		BBNEGKCNMBA = 8,
+		PKPIEFOBHKH = 15,
+		FKMADCAFJMC = 4,
+		PHLEDABHDML = 5,
+		DDLADFJMEEC = 9,
+		OJEANDPABHC = 10,
+		CLLEJEPNBDH = 7,
+		DNHKNALBAMG = 3,
+		LBBCJHOPEPH = 12,
+		KDFGAKDCMIK = 6,
+		PMOBKAPNAOE = 2,
+		HEDNHMLDAHF = 1,
+		OBMGLCHBFOM = 13,
+		JGHCKHAPAGG = 85,
+	};

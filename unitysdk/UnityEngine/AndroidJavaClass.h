@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/AndroidJavaObject.h"
 namespace System { class String; }
 
-#define UNITYENGINE_ANDROIDJAVACLASS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20660060)
-#define UNITYENGINE_ANDROIDJAVACLASS_CTOR_OFFSET UNITYSDK_OFFSET(0x2065FDC0)
-#define UNITYENGINE_ANDROIDJAVACLASS__ANDROIDJAVACLASS_OFFSET UNITYSDK_OFFSET(0x2065FDE0)
+#define UNITYENGINE_ANDROIDJAVACLASS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x21557970)
+#define UNITYENGINE_ANDROIDJAVACLASS_CTOR_OFFSET UNITYSDK_OFFSET(0x215576D0)
+#define UNITYENGINE_ANDROIDJAVACLASS__ANDROIDJAVACLASS_OFFSET UNITYSDK_OFFSET(0x215576F0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AndroidJavaClass_TypeDefinitionIndex = 5688;
+	inline static constexpr unsigned int AndroidJavaClass_TypeDefinitionIndex = 5701;
 
 	class AndroidJavaClass : public ::UnityEngine::AndroidJavaObject
 	{

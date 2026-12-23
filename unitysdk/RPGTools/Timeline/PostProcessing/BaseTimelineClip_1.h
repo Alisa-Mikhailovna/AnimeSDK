@@ -4,7 +4,7 @@
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int BaseTimelineClip_1_TypeDefinitionIndex = 49576;
+	inline static constexpr unsigned int BaseTimelineClip_1_TypeDefinitionIndex = 50438;
 
 	template <typename T>
 	class BaseTimelineClip_1 : public ::RPGTools::Timeline::PostProcessing::BaseTimelineClip

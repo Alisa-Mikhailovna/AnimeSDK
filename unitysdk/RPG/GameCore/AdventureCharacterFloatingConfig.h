@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdventureCharacterFloatingConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENTURECHARACTERFLOATINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D64A0)
-#define RPG_GAMECORE_ADVENTURECHARACTERFLOATINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5D62A0)
+#define RPG_GAMECORE_ADVENTURECHARACTERFLOATINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F482000)
+#define RPG_GAMECORE_ADVENTURECHARACTERFLOATINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F481E00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureCharacterFloatingConfig_TypeDefinitionIndex = 17655;
+	inline static constexpr unsigned int AdventureCharacterFloatingConfig_TypeDefinitionIndex = 18275;
 
 	class AdventureCharacterFloatingConfig : public ::RPG::GameCore::JsonConfig
 	{

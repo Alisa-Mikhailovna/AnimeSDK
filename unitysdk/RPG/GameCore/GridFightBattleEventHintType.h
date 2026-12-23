@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightBattleEventHintType_TypeDefinitionIndex = 25194;
+	inline static constexpr unsigned int GridFightBattleEventHintType_TypeDefinitionIndex = 25851;
 
 	enum class GridFightBattleEventHintType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRandomAccessStrategy_1_TypeDefinitionIndex = 61244;
+	inline static constexpr unsigned int IRandomAccessStrategy_1_TypeDefinitionIndex = 62381;
 
 	template <typename T>
 	class IRandomAccessStrategy_1

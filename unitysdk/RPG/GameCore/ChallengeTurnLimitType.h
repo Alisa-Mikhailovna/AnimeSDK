@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengeTurnLimitType_TypeDefinitionIndex = 25171;
+	inline static constexpr unsigned int ChallengeTurnLimitType_TypeDefinitionIndex = 25828;
 
 	enum class ChallengeTurnLimitType : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class CBONHEMLCJG;
 namespace System { class Object; }
 
-#define CBONHEMLCJG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F336480)
-#define CBONHEMLCJG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3364C0)
-#define CBONHEMLCJG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3364D0)
+#define CBONHEMLCJG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20203AA0)
+#define CBONHEMLCJG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20203AE0)
+#define CBONHEMLCJG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20203AF0)
 
-inline static constexpr unsigned int CBONHEMLCJG___c_TypeDefinitionIndex = 35366;
+inline static constexpr unsigned int CBONHEMLCJG___c_TypeDefinitionIndex = 36124;
 
 	class CBONHEMLCJG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A9A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x500D0);
 		}
 
 		static ::System::Void _cctor()

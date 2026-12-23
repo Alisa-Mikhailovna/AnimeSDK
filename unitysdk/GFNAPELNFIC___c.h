@@ -4,18 +4,18 @@
 class GFNAPELNFIC;
 namespace System { class Object; }
 
-#define GFNAPELNFIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F762200)
-#define GFNAPELNFIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F762240)
-#define GFNAPELNFIC___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F762250)
+#define GFNAPELNFIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20632F80)
+#define GFNAPELNFIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20632FC0)
+#define GFNAPELNFIC___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20632FD0)
 
-inline static constexpr unsigned int GFNAPELNFIC___c_TypeDefinitionIndex = 25965;
+inline static constexpr unsigned int GFNAPELNFIC___c_TypeDefinitionIndex = 26623;
 
 	class GFNAPELNFIC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD2E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69AE0);
 		}
 
 		static ::System::Void _cctor()

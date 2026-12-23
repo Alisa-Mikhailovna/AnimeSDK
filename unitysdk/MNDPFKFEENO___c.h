@@ -4,18 +4,18 @@
 class MNDPFKFEENO;
 namespace System { class Object; }
 
-#define MNDPFKFEENO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDCBEE0)
-#define MNDPFKFEENO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDCBF10)
-#define MNDPFKFEENO___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x1FDCBF20)
+#define MNDPFKFEENO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CB0890)
+#define MNDPFKFEENO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CB08C0)
+#define MNDPFKFEENO___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x20CB08D0)
 
-inline static constexpr unsigned int MNDPFKFEENO___c_TypeDefinitionIndex = 30672;
+inline static constexpr unsigned int MNDPFKFEENO___c_TypeDefinitionIndex = 31430;
 
 	class MNDPFKFEENO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F190);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E120);
 		}
 
 		static ::System::Void _cctor()

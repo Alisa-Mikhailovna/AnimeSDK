@@ -14,7 +14,7 @@ namespace System { class String; }
 
 namespace Codable
 {
-	inline static constexpr unsigned int JSONNode_Enumerator_TypeDefinitionIndex = 47097;
+	inline static constexpr unsigned int JSONNode_Enumerator_TypeDefinitionIndex = 47926;
 
 	struct alignas(8) JSONNode_Enumerator
 	{

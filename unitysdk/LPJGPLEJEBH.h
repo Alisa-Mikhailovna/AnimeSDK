@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByDrinkMakerCheersStoryLastMakedDrinkIsPositive; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPJGPLEJEBH_CTOR_OFFSET UNITYSDK_OFFSET(0xC0838E0)
-#define LPJGPLEJEBH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC083910)
+#define LPJGPLEJEBH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F2780)
+#define LPJGPLEJEBH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7F27B0)
 
-inline static constexpr unsigned int LPJGPLEJEBH_TypeDefinitionIndex = 59218;
+inline static constexpr unsigned int LPJGPLEJEBH_TypeDefinitionIndex = 60350;
 
 	class LPJGPLEJEBH
 	{

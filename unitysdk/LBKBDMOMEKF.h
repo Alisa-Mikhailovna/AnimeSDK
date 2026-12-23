@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetIronTombInfinityHPUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LBKBDMOMEKF_CTOR_OFFSET UNITYSDK_OFFSET(0xBE93570)
-#define LBKBDMOMEKF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE935A0)
+#define LBKBDMOMEKF_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D2360)
+#define LBKBDMOMEKF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5D2390)
 
-inline static constexpr unsigned int LBKBDMOMEKF_TypeDefinitionIndex = 56715;
+inline static constexpr unsigned int LBKBDMOMEKF_TypeDefinitionIndex = 57844;
 
 	class LBKBDMOMEKF
 	{

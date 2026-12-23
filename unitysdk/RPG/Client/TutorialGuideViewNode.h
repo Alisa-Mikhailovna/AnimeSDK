@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace UnityEngine { class Component; }
 
-#define RPG_CLIENT_TUTORIALGUIDEVIEWNODE_CTOR_OFFSET UNITYSDK_OFFSET(0xEDABD70)
-#define RPG_CLIENT_TUTORIALGUIDEVIEWNODE_GETCOMPONENTTYPE_OFFSET UNITYSDK_OFFSET(0xEDABD80)
+#define RPG_CLIENT_TUTORIALGUIDEVIEWNODE_CTOR_OFFSET UNITYSDK_OFFSET(0xF7A4360)
+#define RPG_CLIENT_TUTORIALGUIDEVIEWNODE_GETCOMPONENTTYPE_OFFSET UNITYSDK_OFFSET(0xF7A4370)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TutorialGuideViewNode_TypeDefinitionIndex = 70159;
+	inline static constexpr unsigned int TutorialGuideViewNode_TypeDefinitionIndex = 71361;
 
 	class TutorialGuideViewNode : public ::System::Object
 	{

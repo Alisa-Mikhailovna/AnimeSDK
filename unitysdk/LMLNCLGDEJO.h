@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FDNCLPGAKOA.h"
 
-#define LMLNCLGDEJO_CTOR_OFFSET UNITYSDK_OFFSET(0xC02C050)
+#define LMLNCLGDEJO_CTOR_OFFSET UNITYSDK_OFFSET(0xC798AF0)
 
-inline static constexpr unsigned int LMLNCLGDEJO_TypeDefinitionIndex = 55448;
+inline static constexpr unsigned int LMLNCLGDEJO_TypeDefinitionIndex = 56577;
 
 	class LMLNCLGDEJO : public ::FDNCLPGAKOA
 	{

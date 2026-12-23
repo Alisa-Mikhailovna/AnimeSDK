@@ -7,12 +7,12 @@ namespace RPG::Client { class BattleToMazeShotConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_BATTLETRANSITIONMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD1C99A0)
-#define RPG_CLIENT_BATTLETRANSITIONMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xD1C9950)
+#define RPG_CLIENT_BATTLETRANSITIONMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDA6B430)
+#define RPG_CLIENT_BATTLETRANSITIONMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xDA6B3E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleTransitionModuleConfig_TypeDefinitionIndex = 71625;
+	inline static constexpr unsigned int BattleTransitionModuleConfig_TypeDefinitionIndex = 72835;
 
 	class BattleTransitionModuleConfig : public ::RPG::Client::CameraModuleConfigBase
 	{

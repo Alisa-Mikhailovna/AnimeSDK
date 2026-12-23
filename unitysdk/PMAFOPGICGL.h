@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerPropEventInBattle; }
 
-#define PMAFOPGICGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC407E0)
-#define PMAFOPGICGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC40810)
+#define PMAFOPGICGL_CTOR_OFFSET UNITYSDK_OFFSET(0xD469390)
+#define PMAFOPGICGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4693C0)
 
-inline static constexpr unsigned int PMAFOPGICGL_TypeDefinitionIndex = 56966;
+inline static constexpr unsigned int PMAFOPGICGL_TypeDefinitionIndex = 58095;
 
 	class PMAFOPGICGL
 	{

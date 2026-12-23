@@ -7,13 +7,13 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_EASYFOG_CTOR_OFFSET UNITYSDK_OFFSET(0xD6D03E0)
-#define RPG_CLIENT_EASYFOG_GET_FOGNORMALMAP_OFFSET UNITYSDK_OFFSET(0xD6D0390)
-#define RPG_CLIENT_EASYFOG_GET_OPACITYMAP_OFFSET UNITYSDK_OFFSET(0xD6D0340)
+#define RPG_CLIENT_EASYFOG_CTOR_OFFSET UNITYSDK_OFFSET(0xE0657A0)
+#define RPG_CLIENT_EASYFOG_GET_FOGNORMALMAP_OFFSET UNITYSDK_OFFSET(0xE065750)
+#define RPG_CLIENT_EASYFOG_GET_OPACITYMAP_OFFSET UNITYSDK_OFFSET(0xE065700)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EasyFog_TypeDefinitionIndex = 72762;
+	inline static constexpr unsigned int EasyFog_TypeDefinitionIndex = 73977;
 
 	class EasyFog
 	{

@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IRICLUSTERBUILDER_IRIMATERIALPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xB860DA0)
+#define IRICLUSTERBUILDER_IRIMATERIALPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xBF352E0)
 
 namespace IRIClusterBuilder
 {
-	inline static constexpr unsigned int IRIMaterialParams_TypeDefinitionIndex = 48774;
+	inline static constexpr unsigned int IRIMaterialParams_TypeDefinitionIndex = 49623;
 
 	class IRIMaterialParams : public ::UnityEngine::ScriptableObject
 	{

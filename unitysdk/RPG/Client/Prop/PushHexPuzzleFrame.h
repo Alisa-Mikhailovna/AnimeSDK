@@ -5,13 +5,13 @@
 namespace RPG::Client::Prop { class PuzzleBoardBase; }
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_PROP_PUSHHEXPUZZLEFRAME_CTOR_OFFSET UNITYSDK_OFFSET(0xE7E4450)
-#define RPG_CLIENT_PROP_PUSHHEXPUZZLEFRAME_FINNPDJCNAI_OFFSET UNITYSDK_OFFSET(0xE7E4190)
-#define RPG_CLIENT_PROP_PUSHHEXPUZZLEFRAME_INIT_OFFSET UNITYSDK_OFFSET(0xE7E28E0)
+#define RPG_CLIENT_PROP_PUSHHEXPUZZLEFRAME_CTOR_OFFSET UNITYSDK_OFFSET(0xF199A60)
+#define RPG_CLIENT_PROP_PUSHHEXPUZZLEFRAME_FINNPDJCNAI_OFFSET UNITYSDK_OFFSET(0xF1997A0)
+#define RPG_CLIENT_PROP_PUSHHEXPUZZLEFRAME_INIT_OFFSET UNITYSDK_OFFSET(0xF197F00)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PushHexPuzzleFrame_TypeDefinitionIndex = 81354;
+	inline static constexpr unsigned int PushHexPuzzleFrame_TypeDefinitionIndex = 83259;
 
 	class PushHexPuzzleFrame : public ::RPG::Client::Prop::HexPuzzleItemBase
 	{

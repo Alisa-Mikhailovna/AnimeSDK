@@ -6,13 +6,13 @@ namespace RPG::GameCore { class NoteComboTemplateNoteConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_NOTECOMBOTEMPLATENOTECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF26D0)
-#define RPG_GAMECORE_NOTECOMBOTEMPLATENOTECONFIG_MNDNJNAJOFC_OFFSET UNITYSDK_OFFSET(0x1EAF26E0)
-#define RPG_GAMECORE_NOTECOMBOTEMPLATENOTECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF2690)
+#define RPG_GAMECORE_NOTECOMBOTEMPLATENOTECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99CCE0)
+#define RPG_GAMECORE_NOTECOMBOTEMPLATENOTECONFIG_MNDNJNAJOFC_OFFSET UNITYSDK_OFFSET(0x1F99CCF0)
+#define RPG_GAMECORE_NOTECOMBOTEMPLATENOTECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99CCA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NoteComboTemplateNoteConfig_TypeDefinitionIndex = 17139;
+	inline static constexpr unsigned int NoteComboTemplateNoteConfig_TypeDefinitionIndex = 17754;
 
 	class NoteComboTemplateNoteConfig : public ::RPG::GameCore::JsonConfig
 	{

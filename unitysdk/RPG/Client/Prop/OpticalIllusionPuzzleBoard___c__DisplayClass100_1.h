@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Prop { class OpticalIllusionPuzzleBoard_IBMIJELKFCI; }
 
-#define RPG_CLIENT_PROP_OPTICALILLUSIONPUZZLEBOARD___C__DISPLAYCLASS100_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE7AA4B0)
-#define RPG_CLIENT_PROP_OPTICALILLUSIONPUZZLEBOARD___C__DISPLAYCLASS100_1___BFS_B__1_OFFSET UNITYSDK_OFFSET(0xE7AAC10)
+#define RPG_CLIENT_PROP_OPTICALILLUSIONPUZZLEBOARD___C__DISPLAYCLASS100_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF15FC60)
+#define RPG_CLIENT_PROP_OPTICALILLUSIONPUZZLEBOARD___C__DISPLAYCLASS100_1___BFS_B__1_OFFSET UNITYSDK_OFFSET(0xF1602D0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OpticalIllusionPuzzleBoard___c__DisplayClass100_1_TypeDefinitionIndex = 81442;
+	inline static constexpr unsigned int OpticalIllusionPuzzleBoard___c__DisplayClass100_1_TypeDefinitionIndex = 83346;
 
-	template <typename T>
 	class OpticalIllusionPuzzleBoard___c__DisplayClass100_1 : public ::System::Object
 	{
 	public:

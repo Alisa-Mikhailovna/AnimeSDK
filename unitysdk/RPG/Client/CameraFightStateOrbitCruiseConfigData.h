@@ -5,12 +5,12 @@
 namespace RPG::Client { class CameraFightStateOrbitCruiseConfigData; }
 namespace System { class String; }
 
-#define RPG_CLIENT_CAMERAFIGHTSTATEORBITCRUISECONFIGDATA_AEOIKFNKAAP_OFFSET UNITYSDK_OFFSET(0xD29AB00)
-#define RPG_CLIENT_CAMERAFIGHTSTATEORBITCRUISECONFIGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD29AAC0)
+#define RPG_CLIENT_CAMERAFIGHTSTATEORBITCRUISECONFIGDATA_AEOIKFNKAAP_OFFSET UNITYSDK_OFFSET(0xDBD2470)
+#define RPG_CLIENT_CAMERAFIGHTSTATEORBITCRUISECONFIGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDBD2430)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraFightStateOrbitCruiseConfigData_TypeDefinitionIndex = 71539;
+	inline static constexpr unsigned int CameraFightStateOrbitCruiseConfigData_TypeDefinitionIndex = 72745;
 
 	class CameraFightStateOrbitCruiseConfigData : public ::System::Object
 	{

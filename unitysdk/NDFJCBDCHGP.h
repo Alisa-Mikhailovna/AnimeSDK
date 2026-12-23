@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class NDFJCBDCHGP;
 namespace System { class String; }
 
-#define NDFJCBDCHGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E40C690)
-#define NDFJCBDCHGP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E40C510)
+#define NDFJCBDCHGP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2A16D0)
+#define NDFJCBDCHGP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2A1550)
 
-inline static constexpr unsigned int NDFJCBDCHGP_TypeDefinitionIndex = 11698;
+inline static constexpr unsigned int NDFJCBDCHGP_TypeDefinitionIndex = 12061;
 
 	class NDFJCBDCHGP : public ::System::Object
 	{

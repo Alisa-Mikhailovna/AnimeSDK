@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/CameraModuleConfigBase.h"
 #include "unitysdk/RPG/Client/CameraModuleType.h"
 
-#define RPG_CLIENT_SMOOTHRESULTMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEB55AB0)
-#define RPG_CLIENT_SMOOTHRESULTMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xEB55A60)
+#define RPG_CLIENT_SMOOTHRESULTMODULECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF50D8F0)
+#define RPG_CLIENT_SMOOTHRESULTMODULECONFIG_JIGLNEDJDCC_OFFSET UNITYSDK_OFFSET(0xF50D8A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SmoothResultModuleConfig_TypeDefinitionIndex = 71645;
+	inline static constexpr unsigned int SmoothResultModuleConfig_TypeDefinitionIndex = 72856;
 
 	class SmoothResultModuleConfig : public ::RPG::Client::CameraModuleConfigBase
 	{

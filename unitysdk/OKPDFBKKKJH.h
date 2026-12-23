@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ResetWolfBroAchievementData; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OKPDFBKKKJH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F5E70)
-#define OKPDFBKKKJH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7F5EA0)
+#define OKPDFBKKKJH_CTOR_OFFSET UNITYSDK_OFFSET(0xCFEFE30)
+#define OKPDFBKKKJH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCFEFE60)
 
-inline static constexpr unsigned int OKPDFBKKKJH_TypeDefinitionIndex = 59656;
+inline static constexpr unsigned int OKPDFBKKKJH_TypeDefinitionIndex = 60790;
 
 	class OKPDFBKKKJH
 	{

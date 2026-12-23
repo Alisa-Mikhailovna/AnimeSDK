@@ -6,7 +6,7 @@ namespace RPG::GameCore { class TaskContext; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationListenerBase_1_TypeDefinitionIndex = 54150;
+	inline static constexpr unsigned int MapRotationListenerBase_1_TypeDefinitionIndex = 55279;
 
 	template <typename T>
 	class MapRotationListenerBase_1 : public ::GELIALJDFBL

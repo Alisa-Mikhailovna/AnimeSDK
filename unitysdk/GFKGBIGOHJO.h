@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace Proto { class MonopolyActionResult; }
 
-#define GFKGBIGOHJO_CTOR_OFFSET UNITYSDK_OFFSET(0x169355E0)
-#define GFKGBIGOHJO_TRIGGER_OFFSET UNITYSDK_OFFSET(0x169355A0)
+#define GFKGBIGOHJO_CTOR_OFFSET UNITYSDK_OFFSET(0x17486F50)
+#define GFKGBIGOHJO_TRIGGER_OFFSET UNITYSDK_OFFSET(0x17486F10)
 
-inline static constexpr unsigned int GFKGBIGOHJO_TypeDefinitionIndex = 68176;
+inline static constexpr unsigned int GFKGBIGOHJO_TypeDefinitionIndex = 69368;
 
 	class GFKGBIGOHJO : public ::System::Object
 	{

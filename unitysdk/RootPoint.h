@@ -4,9 +4,9 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define ROOTPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xF47D430)
+#define ROOTPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xFE51C30)
 
-inline static constexpr unsigned int RootPoint_TypeDefinitionIndex = 48166;
+inline static constexpr unsigned int RootPoint_TypeDefinitionIndex = 49012;
 
 	class RootPoint : public ::System::Object
 	{

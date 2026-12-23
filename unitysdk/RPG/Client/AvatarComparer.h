@@ -7,13 +7,13 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class IComparer_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define RPG_CLIENT_AVATARCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0xD028F70)
-#define RPG_CLIENT_AVATARCOMPARER__ACCEPTIMPL_OFFSET UNITYSDK_OFFSET(0xD028FD0)
-#define RPG_CLIENT_AVATARCOMPARER__COMPAREIMPL_OFFSET UNITYSDK_OFFSET(0xD029550)
+#define RPG_CLIENT_AVATARCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0xD919980)
+#define RPG_CLIENT_AVATARCOMPARER__ACCEPTIMPL_OFFSET UNITYSDK_OFFSET(0xD9199E0)
+#define RPG_CLIENT_AVATARCOMPARER__COMPAREIMPL_OFFSET UNITYSDK_OFFSET(0xD919F60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarComparer_TypeDefinitionIndex = 64248;
+	inline static constexpr unsigned int AvatarComparer_TypeDefinitionIndex = 65426;
 
 	class AvatarComparer : public ::RPG::Client::AvatarComparerBase
 	{

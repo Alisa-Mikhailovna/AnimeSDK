@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define ENTITAS_MATCHEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x175A1420)
+#define ENTITAS_MATCHEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E9AEF0)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int MatcherException_TypeDefinitionIndex = 10052;
+	inline static constexpr unsigned int MatcherException_TypeDefinitionIndex = 10181;
 
 	class MatcherException : public ::System::Exception
 	{

@@ -10,12 +10,12 @@ namespace RPG::GameCore { class ChimeraDuelRandomEntitiesSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FFLGMOLOGLL_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0x16664380)
-#define FFLGMOLOGLL_CTOR_OFFSET UNITYSDK_OFFSET(0x16664720)
-#define FFLGMOLOGLL_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0x16664590)
-#define FFLGMOLOGLL_OAGDIHGBBOI_OFFSET UNITYSDK_OFFSET(0x16664320)
+#define FFLGMOLOGLL_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0x1718EDB0)
+#define FFLGMOLOGLL_CTOR_OFFSET UNITYSDK_OFFSET(0x1718F000)
+#define FFLGMOLOGLL_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0x1718EE70)
+#define FFLGMOLOGLL_OAGDIHGBBOI_OFFSET UNITYSDK_OFFSET(0x1718ED50)
 
-inline static constexpr unsigned int FFLGMOLOGLL_TypeDefinitionIndex = 80271;
+inline static constexpr unsigned int FFLGMOLOGLL_TypeDefinitionIndex = 81852;
 
 	class FFLGMOLOGLL : public ::System::Object
 	{

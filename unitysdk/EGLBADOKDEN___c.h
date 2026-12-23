@@ -4,18 +4,18 @@
 class EGLBADOKDEN;
 namespace System { class Object; }
 
-#define EGLBADOKDEN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F57BFB0)
-#define EGLBADOKDEN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F57BFF0)
-#define EGLBADOKDEN___C___CCTOR_B__128_0_OFFSET UNITYSDK_OFFSET(0x1F57C000)
+#define EGLBADOKDEN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2044BFD0)
+#define EGLBADOKDEN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2044C010)
+#define EGLBADOKDEN___C___CCTOR_B__128_0_OFFSET UNITYSDK_OFFSET(0x2044C020)
 
-inline static constexpr unsigned int EGLBADOKDEN___c_TypeDefinitionIndex = 29484;
+inline static constexpr unsigned int EGLBADOKDEN___c_TypeDefinitionIndex = 30244;
 
 	class EGLBADOKDEN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x404B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33060);
 		}
 
 		static ::System::Void _cctor()

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define JEOEOLCIPCF_CTOR_OFFSET UNITYSDK_OFFSET(0xB98ABC0)
+#define JEOEOLCIPCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC06ECC0)
 
-inline static constexpr unsigned int JEOEOLCIPCF_TypeDefinitionIndex = 49120;
+inline static constexpr unsigned int JEOEOLCIPCF_TypeDefinitionIndex = 49973;
 
 	class JEOEOLCIPCF : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillUISpecialButtonType_TypeDefinitionIndex = 18354;
+	inline static constexpr unsigned int SkillUISpecialButtonType_TypeDefinitionIndex = 18974;
 
 	enum class SkillUISpecialButtonType : ::System::Int32
 	{

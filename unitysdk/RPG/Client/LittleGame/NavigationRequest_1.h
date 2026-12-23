@@ -6,7 +6,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int NavigationRequest_1_TypeDefinitionIndex = 43391;
+	inline static constexpr unsigned int NavigationRequest_1_TypeDefinitionIndex = 44039;
 
 	template <typename T>
 	class NavigationRequest_1 : public ::System::Object

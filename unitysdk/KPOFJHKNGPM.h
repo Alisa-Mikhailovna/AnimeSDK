@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchPetPartyRole; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KPOFJHKNGPM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE248F0)
-#define KPOFJHKNGPM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE24960)
+#define KPOFJHKNGPM_CTOR_OFFSET UNITYSDK_OFFSET(0xC5936F0)
+#define KPOFJHKNGPM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC593760)
 
-inline static constexpr unsigned int KPOFJHKNGPM_TypeDefinitionIndex = 54683;
+inline static constexpr unsigned int KPOFJHKNGPM_TypeDefinitionIndex = 55812;
 
 	class KPOFJHKNGPM
 	{

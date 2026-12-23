@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MMPCHKHFEIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8D1430)
+#define MMPCHKHFEIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E714E10)
 
-inline static constexpr unsigned int MMPCHKHFEIK_TypeDefinitionIndex = 38024;
+inline static constexpr unsigned int MMPCHKHFEIK_TypeDefinitionIndex = 38684;
 
 	class MMPCHKHFEIK : public ::System::Object
 	{

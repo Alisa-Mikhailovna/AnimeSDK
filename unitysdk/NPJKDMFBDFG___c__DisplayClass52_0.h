@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define NPJKDMFBDFG___C__DISPLAYCLASS52_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5F5F00)
-#define NPJKDMFBDFG___C__DISPLAYCLASS52_0__DOACTIVEPROFILE_B__0_OFFSET UNITYSDK_OFFSET(0xC5FB890)
+#define NPJKDMFBDFG___C__DISPLAYCLASS52_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCDB71F0)
+#define NPJKDMFBDFG___C__DISPLAYCLASS52_0__DOACTIVEPROFILE_B__0_OFFSET UNITYSDK_OFFSET(0xCDBCB30)
 
-inline static constexpr unsigned int NPJKDMFBDFG___c__DisplayClass52_0_TypeDefinitionIndex = 50507;
+inline static constexpr unsigned int NPJKDMFBDFG___c__DisplayClass52_0_TypeDefinitionIndex = 51364;
 
 	class NPJKDMFBDFG___c__DisplayClass52_0 : public ::System::Object
 	{

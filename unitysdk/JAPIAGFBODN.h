@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define JAPIAGFBODN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E1FE930)
-#define JAPIAGFBODN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E1FF250)
-#define JAPIAGFBODN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E1FEA10)
-#define JAPIAGFBODN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E138DC0)
-#define JAPIAGFBODN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E1FEF50)
-#define JAPIAGFBODN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E1FEAB0)
-#define JAPIAGFBODN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E1FEB00)
-#define JAPIAGFBODN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E1C2460)
-#define JAPIAGFBODN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E1FEEF0)
-#define JAPIAGFBODN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E1FF0C0)
-#define JAPIAGFBODN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E1FE970)
-#define JAPIAGFBODN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E1FEE70)
+#define JAPIAGFBODN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F08BB60)
+#define JAPIAGFBODN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F08C480)
+#define JAPIAGFBODN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F08BC40)
+#define JAPIAGFBODN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EFC6720)
+#define JAPIAGFBODN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F08C180)
+#define JAPIAGFBODN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F08BCE0)
+#define JAPIAGFBODN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F08BD30)
+#define JAPIAGFBODN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F04E610)
+#define JAPIAGFBODN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F08C120)
+#define JAPIAGFBODN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F08C2F0)
+#define JAPIAGFBODN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F08BBA0)
+#define JAPIAGFBODN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F08C0A0)
 
-inline static constexpr unsigned int JAPIAGFBODN_TypeDefinitionIndex = 15248;
+inline static constexpr unsigned int JAPIAGFBODN_TypeDefinitionIndex = 15618;
 
 	class JAPIAGFBODN : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ServerInteractVerificationRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ServerInteractVerificationRow*>**)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x29E30);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x2F780);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x29E38);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x2F788);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ServerInteractVerificationRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x29E40);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ServerInteractVerificationRow*>**)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x2F790);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x8660);
+			return (::System::Boolean*)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x9550);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x8661);
+			return (::System::Byte*)UnitySDK::FromName("", "JAPIAGFBODN")->GetStaticField(0x9551);
 		}
 
 		static ::System::Void _cctor()

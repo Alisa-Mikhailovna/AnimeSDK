@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_PHANTOMPLAYERRECORDFRAMES_RPG_CLIENT_LITTLEGAME_MOVE_MOVESTATE_AUTOGEN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCA600)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_PHANTOMPLAYERRECORDFRAMES_RPG_CLIENT_LITTLEGAME_MOVE_MOVESTATE_AUTOGEN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA24B30)
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PhantomPlayerRecordFrames_RPG_Client_LittleGame_Move_MoveState_AutoGen_TypeDefinitionIndex = 44618;
+	inline static constexpr unsigned int PhantomPlayerRecordFrames_RPG_Client_LittleGame_Move_MoveState_AutoGen_TypeDefinitionIndex = 45276;
 
 	class PhantomPlayerRecordFrames_RPG_Client_LittleGame_Move_MoveState_AutoGen
 	{

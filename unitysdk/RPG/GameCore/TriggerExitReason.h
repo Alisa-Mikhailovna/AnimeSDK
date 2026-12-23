@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerExitReason_TypeDefinitionIndex = 58739;
+	inline static constexpr unsigned int TriggerExitReason_TypeDefinitionIndex = 59870;
 
 	enum class TriggerExitReason : ::System::Int32
 	{

@@ -5,10 +5,10 @@ class KFBLAAJJHKF;
 class MHLFFIDFHLA;
 namespace System { class String; }
 
-#define DABJIAKHING_CLMIFGMPLBN_OFFSET UNITYSDK_OFFSET(0xE91E220)
-#define DABJIAKHING_NLCBLNNGOCH_OFFSET UNITYSDK_OFFSET(0xE91DED0)
+#define DABJIAKHING_CLMIFGMPLBN_OFFSET UNITYSDK_OFFSET(0xF5A5500)
+#define DABJIAKHING_NLCBLNNGOCH_OFFSET UNITYSDK_OFFSET(0xF5A51B0)
 
-inline static constexpr unsigned int DABJIAKHING_TypeDefinitionIndex = 55232;
+inline static constexpr unsigned int DABJIAKHING_TypeDefinitionIndex = 56361;
 
 	class DABJIAKHING : public ::System::Object
 	{

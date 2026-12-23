@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeEmojiRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREEEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA6F950)
-#define RPG_GAMECORE_MATCHTHREEEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA6F7B0)
+#define RPG_GAMECORE_MATCHTHREEEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F919DB0)
+#define RPG_GAMECORE_MATCHTHREEEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F919C10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeEmojiRow_TypeDefinitionIndex = 11982;
+	inline static constexpr unsigned int MatchThreeEmojiRow_TypeDefinitionIndex = 12345;
 
 	class MatchThreeEmojiRow : public ::System::Object
 	{

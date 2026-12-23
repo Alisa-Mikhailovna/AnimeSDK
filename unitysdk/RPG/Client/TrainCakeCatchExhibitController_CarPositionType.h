@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrainCakeCatchExhibitController_CarPositionType_TypeDefinitionIndex = 61499;
+	inline static constexpr unsigned int TrainCakeCatchExhibitController_CarPositionType_TypeDefinitionIndex = 62653;
 
 	enum class TrainCakeCatchExhibitController_CarPositionType : ::System::Int32
 	{

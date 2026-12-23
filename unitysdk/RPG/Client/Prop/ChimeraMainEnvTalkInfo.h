@@ -5,11 +5,11 @@
 namespace RPG::GameCore { class ChimeraTalkContent; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PROP_CHIMERAMAINENVTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE719540)
+#define RPG_CLIENT_PROP_CHIMERAMAINENVTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF0CF4A0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraMainEnvTalkInfo_TypeDefinitionIndex = 81218;
+	inline static constexpr unsigned int ChimeraMainEnvTalkInfo_TypeDefinitionIndex = 83123;
 
 	class ChimeraMainEnvTalkInfo : public ::System::Object
 	{

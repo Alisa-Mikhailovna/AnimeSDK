@@ -4,15 +4,15 @@
 class BJIACBNKCCJ;
 class IPNMGDFPLGL;
 
-#define HPMECOPBDBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBC270)
+#define HPMECOPBDBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2F1C0)
 
-inline static constexpr unsigned int HPMECOPBDBE_TypeDefinitionIndex = 43906;
+inline static constexpr unsigned int HPMECOPBDBE_TypeDefinitionIndex = 44564;
 
 	class HPMECOPBDBE : public ::System::Object
 	{
 	public:
-		::BJIACBNKCCJ* NDJINIMPHFH; // 0x10
-		::IPNMGDFPLGL* LDJIMLODGLG; // 0x18
+		::IPNMGDFPLGL* LDJIMLODGLG; // 0x10
+		::BJIACBNKCCJ* NDJINIMPHFH; // 0x18
 		::System::Single BJOCBPFKJDP; // 0x20
 		::System::Void _ctor()
 		{

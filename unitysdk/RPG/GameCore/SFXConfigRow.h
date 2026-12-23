@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SFXConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SFXCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC801D0)
-#define RPG_GAMECORE_SFXCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC7FFF0)
+#define RPG_GAMECORE_SFXCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB27420)
+#define RPG_GAMECORE_SFXCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB27240)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SFXConfigRow_TypeDefinitionIndex = 15241;
+	inline static constexpr unsigned int SFXConfigRow_TypeDefinitionIndex = 15609;
 
 	class SFXConfigRow : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class INAFIPCFLGB;
 namespace System { class Object; }
 
-#define INAFIPCFLGB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9C4470)
-#define INAFIPCFLGB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C44A0)
-#define INAFIPCFLGB___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F9C44B0)
+#define INAFIPCFLGB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2089CE20)
+#define INAFIPCFLGB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2089CE50)
+#define INAFIPCFLGB___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2089CE60)
 
-inline static constexpr unsigned int INAFIPCFLGB___c_TypeDefinitionIndex = 31719;
+inline static constexpr unsigned int INAFIPCFLGB___c_TypeDefinitionIndex = 32477;
 
 	class INAFIPCFLGB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54CE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C530);
 		}
 
 		static ::System::Void _cctor()

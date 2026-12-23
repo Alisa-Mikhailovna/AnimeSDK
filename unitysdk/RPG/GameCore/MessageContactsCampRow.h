@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MessageContactsCampRow; }
 
-#define RPG_GAMECORE_MESSAGECONTACTSCAMPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA900D0)
-#define RPG_GAMECORE_MESSAGECONTACTSCAMPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA8FA50)
+#define RPG_GAMECORE_MESSAGECONTACTSCAMPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F93A280)
+#define RPG_GAMECORE_MESSAGECONTACTSCAMPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F939C00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MessageContactsCampRow_TypeDefinitionIndex = 14630;
+	inline static constexpr unsigned int MessageContactsCampRow_TypeDefinitionIndex = 14996;
 
 	class MessageContactsCampRow : public ::System::Object
 	{

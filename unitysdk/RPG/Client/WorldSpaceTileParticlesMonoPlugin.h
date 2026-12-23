@@ -6,11 +6,11 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define RPG_CLIENT_WORLDSPACETILEPARTICLESMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEF44150)
+#define RPG_CLIENT_WORLDSPACETILEPARTICLESMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF93B5F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WorldSpaceTileParticlesMonoPlugin_TypeDefinitionIndex = 72694;
+	inline static constexpr unsigned int WorldSpaceTileParticlesMonoPlugin_TypeDefinitionIndex = 73909;
 
 	class WorldSpaceTileParticlesMonoPlugin
 	{

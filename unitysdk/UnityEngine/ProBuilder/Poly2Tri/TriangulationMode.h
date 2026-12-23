@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int TriangulationMode_TypeDefinitionIndex = 39683;
+	inline static constexpr unsigned int TriangulationMode_TypeDefinitionIndex = 40342;
 
 	enum class TriangulationMode : ::System::Int32
 	{

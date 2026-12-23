@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueNPCRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUENPCROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC2F070)
-#define RPG_GAMECORE_ROGUENPCROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC2EF70)
+#define RPG_GAMECORE_ROGUENPCROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD6250)
+#define RPG_GAMECORE_ROGUENPCROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAD6150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueNPCRow_TypeDefinitionIndex = 14963;
+	inline static constexpr unsigned int RogueNPCRow_TypeDefinitionIndex = 15331;
 
 	class RogueNPCRow : public ::System::Object
 	{

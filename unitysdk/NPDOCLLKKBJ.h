@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetRelationGroupMemberType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NPDOCLLKKBJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC5EA3E0)
-#define NPDOCLLKKBJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5EA410)
+#define NPDOCLLKKBJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCDAA720)
+#define NPDOCLLKKBJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCDAA750)
 
-inline static constexpr unsigned int NPDOCLLKKBJ_TypeDefinitionIndex = 56199;
+inline static constexpr unsigned int NPDOCLLKKBJ_TypeDefinitionIndex = 57328;
 
 	class NPDOCLLKKBJ
 	{

@@ -4,19 +4,19 @@
 namespace Spine::Unity { class SkeletonRendererInstruction; }
 namespace UnityEngine { class Mesh; }
 
-#define SPINE_UNITY_MESHRENDERERBUFFERS_SMARTMESH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1FFBF530)
-#define SPINE_UNITY_MESHRENDERERBUFFERS_SMARTMESH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFBFA60)
-#define SPINE_UNITY_MESHRENDERERBUFFERS_SMARTMESH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FFBF9E0)
+#define SPINE_UNITY_MESHRENDERERBUFFERS_SMARTMESH_CLEAR_OFFSET UNITYSDK_OFFSET(0x20EBA9C0)
+#define SPINE_UNITY_MESHRENDERERBUFFERS_SMARTMESH_CTOR_OFFSET UNITYSDK_OFFSET(0x20EBAEF0)
+#define SPINE_UNITY_MESHRENDERERBUFFERS_SMARTMESH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x20EBAE70)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int MeshRendererBuffers_SmartMesh_TypeDefinitionIndex = 46159;
+	inline static constexpr unsigned int MeshRendererBuffers_SmartMesh_TypeDefinitionIndex = 46987;
 
 	class MeshRendererBuffers_SmartMesh : public ::System::Object
 	{
 	public:
-		::UnityEngine::Mesh* mesh; // 0x10
-		::Spine::Unity::SkeletonRendererInstruction* instructionUsed; // 0x18
+		::Spine::Unity::SkeletonRendererInstruction* instructionUsed; // 0x10
+		::UnityEngine::Mesh* mesh; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SPINE_UNITY_MESHRENDERERBUFFERS_SMARTMESH_CTOR_OFFSET))(this);

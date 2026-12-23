@@ -4,13 +4,13 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class RectTransform; }
 
-#define RPG_CLIENT_MONOPOLYWORLDBOUNDARY_CTOR_OFFSET UNITYSDK_OFFSET(0xE30B920)
-#define RPG_CLIENT_MONOPOLYWORLDBOUNDARY_GETWORLDCORNERS_OFFSET UNITYSDK_OFFSET(0xE30B8C0)
-#define RPG_CLIENT_MONOPOLYWORLDBOUNDARY_START_OFFSET UNITYSDK_OFFSET(0xE30B750)
+#define RPG_CLIENT_MONOPOLYWORLDBOUNDARY_CTOR_OFFSET UNITYSDK_OFFSET(0xECC05A0)
+#define RPG_CLIENT_MONOPOLYWORLDBOUNDARY_GETWORLDCORNERS_OFFSET UNITYSDK_OFFSET(0xECC0540)
+#define RPG_CLIENT_MONOPOLYWORLDBOUNDARY_START_OFFSET UNITYSDK_OFFSET(0xECC03D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonopolyWorldBoundary_TypeDefinitionIndex = 74929;
+	inline static constexpr unsigned int MonopolyWorldBoundary_TypeDefinitionIndex = 76155;
 
 	class MonopolyWorldBoundary : public ::UnityEngine::MonoBehaviour
 	{

@@ -5,7 +5,7 @@
 class BGMKDGACBNI;
 class KADNINAMKGA;
 
-inline static constexpr unsigned int PCGNOLJJNLD_TypeDefinitionIndex = 55015;
+inline static constexpr unsigned int PCGNOLJJNLD_TypeDefinitionIndex = 56144;
 
 	struct alignas(8) PCGNOLJJNLD
 	{

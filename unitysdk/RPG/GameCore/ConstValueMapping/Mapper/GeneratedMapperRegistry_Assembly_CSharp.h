@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP__REGISTERALL_OFFSET UNITYSDK_OFFSET(0xF0AF880)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP__REGISTERALL_OFFSET UNITYSDK_OFFSET(0xFAA9AC0)
 
 namespace RPG::GameCore::ConstValueMapping::Mapper
 {
-	inline static constexpr unsigned int GeneratedMapperRegistry_Assembly_CSharp_TypeDefinitionIndex = 60542;
+	inline static constexpr unsigned int GeneratedMapperRegistry_Assembly_CSharp_TypeDefinitionIndex = 61678;
 
 	class GeneratedMapperRegistry_Assembly_CSharp : public ::System::Object
 	{

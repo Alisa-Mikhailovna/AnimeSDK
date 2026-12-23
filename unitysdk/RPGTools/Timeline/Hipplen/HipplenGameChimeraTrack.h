@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_HIPPLEN_HIPPLENGAMECHIMERATRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3DE9B0)
-#define RPGTOOLS_TIMELINE_HIPPLEN_HIPPLENGAMECHIMERATRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3DEB50)
+#define RPGTOOLS_TIMELINE_HIPPLEN_HIPPLENGAMECHIMERATRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDB4320)
+#define RPGTOOLS_TIMELINE_HIPPLEN_HIPPLENGAMECHIMERATRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDB44C0)
 
 namespace RPGTools::Timeline::Hipplen
 {
-	inline static constexpr unsigned int HipplenGameChimeraTrack_TypeDefinitionIndex = 49696;
+	inline static constexpr unsigned int HipplenGameChimeraTrack_TypeDefinitionIndex = 50558;
 
 	class HipplenGameChimeraTrack : public ::RPGTools::Timeline::CustomUniqueNameTrack
 	{

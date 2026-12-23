@@ -3,7 +3,7 @@
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int Settings_ShortcutActions_TypeDefinitionIndex = 38903;
+	inline static constexpr unsigned int Settings_ShortcutActions_TypeDefinitionIndex = 39562;
 
 	enum class Settings_ShortcutActions : ::System::Int32
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int COPKPNCABFO_TextureExportFormat_TypeDefinitionIndex = 52840;
+inline static constexpr unsigned int COPKPNCABFO_TextureExportFormat_TypeDefinitionIndex = 53931;
 
 	enum class COPKPNCABFO_TextureExportFormat : ::System::Int32
 	{

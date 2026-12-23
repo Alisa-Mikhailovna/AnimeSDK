@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-inline static constexpr unsigned int ICHIALIFCIJ_TypeDefinitionIndex = 57175;
+inline static constexpr unsigned int ICHIALIFCIJ_TypeDefinitionIndex = 58306;
 
 	struct alignas(4) ICHIALIFCIJ
 	{

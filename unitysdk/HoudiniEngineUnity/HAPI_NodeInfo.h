@@ -4,7 +4,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_NodeInfo_TypeDefinitionIndex = 41473;
+	inline static constexpr unsigned int HAPI_NodeInfo_TypeDefinitionIndex = 42131;
 
 	struct alignas(4) HAPI_NodeInfo
 	{

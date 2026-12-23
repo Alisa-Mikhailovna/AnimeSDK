@@ -5,22 +5,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveQuestionRow; }
 
-#define RPG_GAMECORE_IDLELIVEQUESTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E992040)
-#define RPG_GAMECORE_IDLELIVEQUESTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E991DC0)
+#define RPG_GAMECORE_IDLELIVEQUESTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86BA00)
+#define RPG_GAMECORE_IDLELIVEQUESTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86B780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveQuestionRow_TypeDefinitionIndex = 11881;
+	inline static constexpr unsigned int IdleLiveQuestionRow_TypeDefinitionIndex = 12244;
 
 	class IdleLiveQuestionRow : public ::System::Object
 	{
 	public:
-		::System::Single Duration; // 0x10
+		::System::UInt32 Option1; // 0x10
 		::System::UInt32 ID; // 0x14
-		::RPG::Client::TextID Content; // 0x18
-		::System::UInt32 SenderID; // 0x28
-		::System::UInt32 Option2; // 0x2C
-		::System::UInt32 Option1; // 0x30
+		::System::UInt32 SenderID; // 0x18
+		::System::UInt32 Option2; // 0x1C
+		::System::Single Duration; // 0x20
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Content; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVEQUESTIONROW_CTOR_OFFSET))(this);

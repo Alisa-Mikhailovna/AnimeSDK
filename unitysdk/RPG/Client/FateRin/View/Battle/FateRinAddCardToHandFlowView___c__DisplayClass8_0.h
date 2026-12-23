@@ -6,18 +6,18 @@ namespace RPG::Client::FateRin::Battle { class IFateRinBattleHudCardAreaViewMode
 namespace RPG::Client::FateRin::View::Card { class FateRinCardPosControlView; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define RPG_CLIENT_FATERIN_VIEW_BATTLE_FATERINADDCARDTOHANDFLOWVIEW___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD935B90)
-#define RPG_CLIENT_FATERIN_VIEW_BATTLE_FATERINADDCARDTOHANDFLOWVIEW___C__DISPLAYCLASS8_0___CREATEPREPARECARDSCOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xD936820)
+#define RPG_CLIENT_FATERIN_VIEW_BATTLE_FATERINADDCARDTOHANDFLOWVIEW___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE27AC00)
+#define RPG_CLIENT_FATERIN_VIEW_BATTLE_FATERINADDCARDTOHANDFLOWVIEW___C__DISPLAYCLASS8_0___CREATEPREPARECARDSCOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xE27B7E0)
 
 namespace RPG::Client::FateRin::View::Battle
 {
-	inline static constexpr unsigned int FateRinAddCardToHandFlowView___c__DisplayClass8_0_TypeDefinitionIndex = 83434;
+	inline static constexpr unsigned int FateRinAddCardToHandFlowView___c__DisplayClass8_0_TypeDefinitionIndex = 85361;
 
 	class FateRinAddCardToHandFlowView___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::FateRin::Battle::IFateRinBattleHudCardAreaViewModel* cardAreaVm; // 0x10
-		::System::Collections::Generic::IList_1<::RPG::Client::FateRin::View::Card::FateRinCardPosControlView*>* posCtrls; // 0x18
+		::System::Collections::Generic::IList_1<::RPG::Client::FateRin::View::Card::FateRinCardPosControlView*>* posCtrls; // 0x10
+		::RPG::Client::FateRin::Battle::IFateRinBattleHudCardAreaViewModel* cardAreaVm; // 0x18
 		::System::Collections::Generic::IList_1<::UnityEngine::Vector3>* spawnWorldPositions; // 0x20
 		::System::Void _ctor()
 		{

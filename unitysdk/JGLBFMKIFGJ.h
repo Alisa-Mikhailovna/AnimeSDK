@@ -12,34 +12,34 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JGLBFMKIFGJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xB9B8690)
-#define JGLBFMKIFGJ_CJHOKFDDMAD_OFFSET UNITYSDK_OFFSET(0xB9B7BF0)
-#define JGLBFMKIFGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B7580)
-#define JGLBFMKIFGJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB9B75D0)
-#define JGLBFMKIFGJ_EILJDOKJADD_OFFSET UNITYSDK_OFFSET(0xB9B8040)
-#define JGLBFMKIFGJ_FFIPPBBDFIK_OFFSET UNITYSDK_OFFSET(0xB9B7D20)
-#define JGLBFMKIFGJ_IEDEPMNGMJP_OFFSET UNITYSDK_OFFSET(0xB9B8530)
-#define JGLBFMKIFGJ_LGOJDJBABID_OFFSET UNITYSDK_OFFSET(0xB9B84D0)
-#define JGLBFMKIFGJ_LMNCCLONKAA_OFFSET UNITYSDK_OFFSET(0xB9B85C0)
-#define JGLBFMKIFGJ_MPANPKKMDOI_OFFSET UNITYSDK_OFFSET(0xB9B8180)
-#define JGLBFMKIFGJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9B7690)
-#define JGLBFMKIFGJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB9B7C70)
-#define JGLBFMKIFGJ_TICK_OFFSET UNITYSDK_OFFSET(0xB9B7CC0)
+#define JGLBFMKIFGJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xC09DB90)
+#define JGLBFMKIFGJ_CJHOKFDDMAD_OFFSET UNITYSDK_OFFSET(0xC09D0F0)
+#define JGLBFMKIFGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC09CA80)
+#define JGLBFMKIFGJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC09CAD0)
+#define JGLBFMKIFGJ_EILJDOKJADD_OFFSET UNITYSDK_OFFSET(0xC09D540)
+#define JGLBFMKIFGJ_FFIPPBBDFIK_OFFSET UNITYSDK_OFFSET(0xC09D220)
+#define JGLBFMKIFGJ_IEDEPMNGMJP_OFFSET UNITYSDK_OFFSET(0xC09DA30)
+#define JGLBFMKIFGJ_LGOJDJBABID_OFFSET UNITYSDK_OFFSET(0xC09D9D0)
+#define JGLBFMKIFGJ_LMNCCLONKAA_OFFSET UNITYSDK_OFFSET(0xC09DAC0)
+#define JGLBFMKIFGJ_MPANPKKMDOI_OFFSET UNITYSDK_OFFSET(0xC09D680)
+#define JGLBFMKIFGJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC09CB90)
+#define JGLBFMKIFGJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC09D170)
+#define JGLBFMKIFGJ_TICK_OFFSET UNITYSDK_OFFSET(0xC09D1C0)
 
-inline static constexpr unsigned int JGLBFMKIFGJ_TypeDefinitionIndex = 54348;
+inline static constexpr unsigned int JGLBFMKIFGJ_TypeDefinitionIndex = 55477;
 
 	class JGLBFMKIFGJ : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::MazePuzzleOrigamiColonyRow* OPEGEBLMMII; // 0x20
-		::System::Collections::Generic::List_1<::RPG::Client::MapPropDef*>* PKJBOFFIELG; // 0x28
+		::RPG::GameCore::MazePuzzleOrigamiColonyRow* OPEGEBLMMII; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::MapPropDef*>* PKJBOFFIELG; // 0x20
+		::System::Collections::Generic::List_1<::RPG::GameCore::MazePuzzleOrigamiRow*>* IHPLGIBHEPE; // 0x28
 		::RPG::GameCore::PropsReqInteractByColonyMirrorTakenDiff* OFKGLJOAMLD; // 0x30
-		::System::Collections::Generic::List_1<::RPG::GameCore::MazePuzzleOrigamiRow*>* IHPLGIBHEPE; // 0x38
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x38
 		::System::UInt32 FMJAHJGAKNE; // 0x40
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::PropState, ::System::UInt32>** StaticGet_BFIPCKLFEPA()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::PropState, ::System::UInt32>**)UnitySDK::FromName("", "JGLBFMKIFGJ")->GetStaticField(0x69B30);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::PropState, ::System::UInt32>**)UnitySDK::FromName("", "JGLBFMKIFGJ")->GetStaticField(0x78C20);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropsReqInteractByColonyMirrorTakenDiff* a2)

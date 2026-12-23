@@ -5,20 +5,20 @@ namespace RPG::GameCore { class AvatarSkillRow; }
 namespace RPG::GameCore { class AvatarSkillTreeRow; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_SKILLTREECHANGE_SKILLTREECHANGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEB4F740)
-#define RPG_CLIENT_SKILLTREECHANGE_SKILLTREECHANGEINFO_GET_HASSIMPLEDESC_OFFSET UNITYSDK_OFFSET(0xEB4FF50)
-#define RPG_CLIENT_SKILLTREECHANGE_SKILLTREECHANGEINFO_SETSKILL_OFFSET UNITYSDK_OFFSET(0xEB51020)
+#define RPG_CLIENT_SKILLTREECHANGE_SKILLTREECHANGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF507520)
+#define RPG_CLIENT_SKILLTREECHANGE_SKILLTREECHANGEINFO_GET_HASSIMPLEDESC_OFFSET UNITYSDK_OFFSET(0xF507D30)
+#define RPG_CLIENT_SKILLTREECHANGE_SKILLTREECHANGEINFO_SETSKILL_OFFSET UNITYSDK_OFFSET(0xF508E00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkillTreeChange_SkillTreeChangeInfo_TypeDefinitionIndex = 63907;
+	inline static constexpr unsigned int SkillTreeChange_SkillTreeChangeInfo_TypeDefinitionIndex = 65084;
 
 	class SkillTreeChange_SkillTreeChangeInfo : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::GameCore::AvatarSkillRow*>* SubSkills; // 0x10
+		::RPG::GameCore::AvatarSkillTreeRow* Point; // 0x10
 		::RPG::GameCore::AvatarSkillRow* Skill; // 0x18
-		::RPG::GameCore::AvatarSkillTreeRow* Point; // 0x20
+		::System::Collections::Generic::List_1<::RPG::GameCore::AvatarSkillRow*>* SubSkills; // 0x20
 		::System::Void _ctor(::RPG::GameCore::AvatarSkillTreeRow* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::AvatarSkillTreeRow*))((::PBYTE)hIl2Cpp + RPG_CLIENT_SKILLTREECHANGE_SKILLTREECHANGEINFO_CTOR_OFFSET))(this, a1);

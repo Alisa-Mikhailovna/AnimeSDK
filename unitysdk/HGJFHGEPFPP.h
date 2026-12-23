@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IReadOnlyDictionary_2; }
 
-#define HGJFHGEPFPP_CTOR_OFFSET UNITYSDK_OFFSET(0x16BEDD70)
-#define HGJFHGEPFPP_GET_SENDERRUNTIMEID_OFFSET UNITYSDK_OFFSET(0x16BEDD80)
-#define HGJFHGEPFPP_GET_VALUEPAYLOADS_OFFSET UNITYSDK_OFFSET(0x16BEDD90)
+#define HGJFHGEPFPP_CTOR_OFFSET UNITYSDK_OFFSET(0x17761F80)
+#define HGJFHGEPFPP_GET_SENDERRUNTIMEID_OFFSET UNITYSDK_OFFSET(0x17761F90)
+#define HGJFHGEPFPP_GET_VALUEPAYLOADS_OFFSET UNITYSDK_OFFSET(0x17761FA0)
 
-inline static constexpr unsigned int HGJFHGEPFPP_TypeDefinitionIndex = 79636;
+inline static constexpr unsigned int HGJFHGEPFPP_TypeDefinitionIndex = 81217;
 
 	class HGJFHGEPFPP : public ::System::Object
 	{

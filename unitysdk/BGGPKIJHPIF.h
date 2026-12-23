@@ -4,9 +4,9 @@
 class PNKOJKOOLNO;
 namespace RPG::Client { class MaterialSubmitterGroup; }
 
-#define BGGPKIJHPIF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBB105B0)
+#define BGGPKIJHPIF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC222280)
 
-inline static constexpr unsigned int BGGPKIJHPIF_TypeDefinitionIndex = 63203;
+inline static constexpr unsigned int BGGPKIJHPIF_TypeDefinitionIndex = 64381;
 
 	class BGGPKIJHPIF : public ::System::Object
 	{

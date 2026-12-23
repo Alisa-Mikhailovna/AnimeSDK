@@ -9,13 +9,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class ShowHipplenBubbleTalk; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWHIPPLENBUBBLETALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF2C80)
-#define RPG_GAMECORE_SHOWHIPPLENBUBBLETALK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECF2C90)
-#define RPG_GAMECORE_SHOWHIPPLENBUBBLETALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF2C40)
+#define RPG_GAMECORE_SHOWHIPPLENBUBBLETALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC3A600)
+#define RPG_GAMECORE_SHOWHIPPLENBUBBLETALK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC3A610)
+#define RPG_GAMECORE_SHOWHIPPLENBUBBLETALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC3A5C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowHipplenBubbleTalk_TypeDefinitionIndex = 21643;
+	inline static constexpr unsigned int ShowHipplenBubbleTalk_TypeDefinitionIndex = 22290;
 
 	class ShowHipplenBubbleTalk : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EntitySpawnConfig; }
 
-#define RPG_GAMECORE_ENTITYSPAWNCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E886140)
-#define RPG_GAMECORE_ENTITYSPAWNCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E884C50)
+#define RPG_GAMECORE_ENTITYSPAWNCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F71B290)
+#define RPG_GAMECORE_ENTITYSPAWNCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F719DA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntitySpawnConfig_TypeDefinitionIndex = 19404;
+	inline static constexpr unsigned int EntitySpawnConfig_TypeDefinitionIndex = 20031;
 
 	class EntitySpawnConfig : public ::RPG::GameCore::JsonConfig
 	{

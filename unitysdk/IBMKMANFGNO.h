@@ -14,28 +14,28 @@ namespace RPG::Client { class RogueMagicUnitDataItem; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IBMKMANFGNO_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0x16DEC130)
-#define IBMKMANFGNO_CTOR_OFFSET UNITYSDK_OFFSET(0x16DEBF00)
-#define IBMKMANFGNO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16DEC000)
-#define IBMKMANFGNO_DMEKAAEPJHE_OFFSET UNITYSDK_OFFSET(0x16DEC670)
-#define IBMKMANFGNO_GETALLSLOTCOUNT_OFFSET UNITYSDK_OFFSET(0x16DED540)
-#define IBMKMANFGNO_GETLOCKEDUNITS_OFFSET UNITYSDK_OFFSET(0x16DED500)
-#define IBMKMANFGNO_GETSLOTUNITDATAITEM_OFFSET UNITYSDK_OFFSET(0x16DED5C0)
-#define IBMKMANFGNO_GETSLOTUNITUID_OFFSET UNITYSDK_OFFSET(0x16DED420)
-#define IBMKMANFGNO_JLDMHKBIPAA_OFFSET UNITYSDK_OFFSET(0x16DEC1D0)
-#define IBMKMANFGNO_LNJBKOHLEDO_OFFSET UNITYSDK_OFFSET(0x16DECB90)
-#define IBMKMANFGNO_PHCNFKPFCOM_OFFSET UNITYSDK_OFFSET(0x16DED490)
+#define IBMKMANFGNO_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0x17930380)
+#define IBMKMANFGNO_CTOR_OFFSET UNITYSDK_OFFSET(0x17930150)
+#define IBMKMANFGNO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17930250)
+#define IBMKMANFGNO_DMEKAAEPJHE_OFFSET UNITYSDK_OFFSET(0x179308C0)
+#define IBMKMANFGNO_GETALLSLOTCOUNT_OFFSET UNITYSDK_OFFSET(0x17931780)
+#define IBMKMANFGNO_GETLOCKEDUNITS_OFFSET UNITYSDK_OFFSET(0x17931740)
+#define IBMKMANFGNO_GETSLOTUNITDATAITEM_OFFSET UNITYSDK_OFFSET(0x17931800)
+#define IBMKMANFGNO_GETSLOTUNITUID_OFFSET UNITYSDK_OFFSET(0x17931660)
+#define IBMKMANFGNO_JLDMHKBIPAA_OFFSET UNITYSDK_OFFSET(0x17930420)
+#define IBMKMANFGNO_LNJBKOHLEDO_OFFSET UNITYSDK_OFFSET(0x17930DE0)
+#define IBMKMANFGNO_PHCNFKPFCOM_OFFSET UNITYSDK_OFFSET(0x179316D0)
 
-inline static constexpr unsigned int IBMKMANFGNO_TypeDefinitionIndex = 69363;
+inline static constexpr unsigned int IBMKMANFGNO_TypeDefinitionIndex = 70564;
 
 	class IBMKMANFGNO : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::RogueMagicMountType, ::System::UInt32>* BKADBEIPNJC; // 0x10
-		::RPG::Client::RogueMagicScepterDataItem* PAKNADCNPMB; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::RogueMagicUnitDataItem*>* MHCEPJECNGO; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::GameCore::RogueMagicMountType, ::System::UInt32>, ::System::UInt32>* LMKAMANCJOD; // 0x18
 		::RPG::Client::RogueMagicScepterInfo* OLOCIGECHBG; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::GameCore::RogueMagicMountType, ::System::UInt32>, ::System::UInt32>* LMKAMANCJOD; // 0x28
-		::System::Collections::Generic::List_1<::RPG::Client::RogueMagicUnitDataItem*>* MHCEPJECNGO; // 0x30
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::RogueMagicMountType, ::System::UInt32>* BKADBEIPNJC; // 0x28
+		::RPG::Client::RogueMagicScepterDataItem* PAKNADCNPMB; // 0x30
 		::System::Void _ctor(::RPG::Client::RogueMagicScepterInfo* a1, ::RPG::Client::RogueMagicScepterDataItem* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::RogueMagicScepterInfo*, ::RPG::Client::RogueMagicScepterDataItem*))((::PBYTE)hIl2Cpp + IBMKMANFGNO_CTOR_OFFSET))(this, a1, a2);

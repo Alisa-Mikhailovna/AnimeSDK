@@ -3,15 +3,15 @@
 #include "unitysdk/DGFHDEOIOKG.h"
 #include "unitysdk/System/Object.h"
 
-#define OKCMNGIELDI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB57130)
+#define OKCMNGIELDI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9AA250)
 
-inline static constexpr unsigned int OKCMNGIELDI_TypeDefinitionIndex = 43191;
+inline static constexpr unsigned int OKCMNGIELDI_TypeDefinitionIndex = 43839;
 
 	class OKCMNGIELDI : public ::System::Object
 	{
 	public:
-		::DGFHDEOIOKG BKEIHICLIKK; // 0x10
-		::DGFHDEOIOKG ADCOPNEMJDB; // 0x38
+		::DGFHDEOIOKG ADCOPNEMJDB; // 0x10
+		::DGFHDEOIOKG BKEIHICLIKK; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OKCMNGIELDI_CTOR_OFFSET))(this);

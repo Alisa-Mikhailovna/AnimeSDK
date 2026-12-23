@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define EGPBMMBCIHB_CTOR_OFFSET UNITYSDK_OFFSET(0x152FB540)
+#define EGPBMMBCIHB_CTOR_OFFSET UNITYSDK_OFFSET(0x16BF2F20)
 
-inline static constexpr unsigned int EGPBMMBCIHB_TypeDefinitionIndex = 66337;
+inline static constexpr unsigned int EGPBMMBCIHB_TypeDefinitionIndex = 67525;
 
 	class EGPBMMBCIHB : public ::System::Object
 	{

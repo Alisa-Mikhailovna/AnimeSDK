@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudioManager_AudioDownloadState_TypeDefinitionIndex = 61011;
+	inline static constexpr unsigned int AudioManager_AudioDownloadState_TypeDefinitionIndex = 62148;
 
 	enum class AudioManager_AudioDownloadState : ::System::Int32
 	{

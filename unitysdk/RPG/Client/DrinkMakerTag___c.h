@@ -5,25 +5,25 @@ namespace RPG::Client { class DrinkMakerTag; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_DRINKMAKERTAG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD6BB680)
-#define RPG_CLIENT_DRINKMAKERTAG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD6BB6C0)
-#define RPG_CLIENT_DRINKMAKERTAG___C__GETALLTAGNAMESBYTYPE_B__0_0_OFFSET UNITYSDK_OFFSET(0xD6BB6D0)
+#define RPG_CLIENT_DRINKMAKERTAG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE050490)
+#define RPG_CLIENT_DRINKMAKERTAG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE0504D0)
+#define RPG_CLIENT_DRINKMAKERTAG___C__GETALLTAGNAMESBYTYPE_B__0_0_OFFSET UNITYSDK_OFFSET(0xE0504E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DrinkMakerTag___c_TypeDefinitionIndex = 65079;
+	inline static constexpr unsigned int DrinkMakerTag___c_TypeDefinitionIndex = 66263;
 
 	class DrinkMakerTag___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::DrinkMakerTag*>** StaticGet___9__0_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::DrinkMakerTag*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x310A0);
+			return (::System::Comparison_1<::RPG::Client::DrinkMakerTag*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3F710);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x310A8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3F718);
 		}
 
 		static ::System::Void _cctor()

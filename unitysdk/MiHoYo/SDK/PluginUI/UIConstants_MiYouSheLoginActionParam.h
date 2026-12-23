@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_MiYouSheLoginActionParam_TypeDefinitionIndex = 47843;
+	inline static constexpr unsigned int UIConstants_MiYouSheLoginActionParam_TypeDefinitionIndex = 48686;
 
 	class UIConstants_MiYouSheLoginActionParam : public ::System::Object
 	{

@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameWorld; }
 namespace RPG::GameCore { class SkillData; }
 
-#define PCAHBEILAIO_HHFDAIJIIJN_OFFSET UNITYSDK_OFFSET(0xC8FE530)
+#define PCAHBEILAIO_HHFDAIJIIJN_OFFSET UNITYSDK_OFFSET(0xD10D8E0)
 
-inline static constexpr unsigned int PCAHBEILAIO_TypeDefinitionIndex = 58899;
+inline static constexpr unsigned int PCAHBEILAIO_TypeDefinitionIndex = 60030;
 
 	class PCAHBEILAIO : public ::System::Object
 	{

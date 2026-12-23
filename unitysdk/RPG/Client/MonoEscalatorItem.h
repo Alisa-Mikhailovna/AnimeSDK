@@ -4,11 +4,11 @@
 namespace RPG::Client { class MonoMovementPropHandle; }
 namespace UnityEngine { class Collider; }
 
-#define RPG_CLIENT_MONOESCALATORITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE278B80)
+#define RPG_CLIENT_MONOESCALATORITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEC2D690)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEscalatorItem_TypeDefinitionIndex = 70538;
+	inline static constexpr unsigned int MonoEscalatorItem_TypeDefinitionIndex = 71740;
 
 	class MonoEscalatorItem : public ::UnityEngine::MonoBehaviour
 	{

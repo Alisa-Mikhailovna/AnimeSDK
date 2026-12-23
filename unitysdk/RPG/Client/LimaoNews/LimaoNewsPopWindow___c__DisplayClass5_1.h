@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOPWINDOW___C__DISPLAYCLASS5_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDE0A5F0)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOPWINDOW___C__DISPLAYCLASS5_1___SHOWFROM_B__0_OFFSET UNITYSDK_OFFSET(0xDE0A600)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOPWINDOW___C__DISPLAYCLASS5_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE7B0480)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOPWINDOW___C__DISPLAYCLASS5_1___SHOWFROM_B__0_OFFSET UNITYSDK_OFFSET(0xE7B0490)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsPopWindow___c__DisplayClass5_1_TypeDefinitionIndex = 83130;
+	inline static constexpr unsigned int LimaoNewsPopWindow___c__DisplayClass5_1_TypeDefinitionIndex = 85038;
 
-	template <typename T>
 	class LimaoNewsPopWindow___c__DisplayClass5_1 : public ::System::Object
 	{
 	public:

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_ReactivationElements_TypeDefinitionIndex = 9241;
+	inline static constexpr unsigned int PluginUIConstants_ReactivationElements_TypeDefinitionIndex = 9360;
 
 	class PluginUIConstants_ReactivationElements : public ::System::Object
 	{

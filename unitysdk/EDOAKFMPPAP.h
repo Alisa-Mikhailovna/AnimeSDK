@@ -6,11 +6,11 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtCharacterFlagVisual; }
 namespace RPG::GameCore { class RtCharacterVisual; }
 
-#define EDOAKFMPPAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF425C0)
-#define EDOAKFMPPAP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF425D0)
-#define EDOAKFMPPAP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF42590)
+#define EDOAKFMPPAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDBD6C0)
+#define EDOAKFMPPAP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDBD6D0)
+#define EDOAKFMPPAP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDBD690)
 
-inline static constexpr unsigned int EDOAKFMPPAP_TypeDefinitionIndex = 24549;
+inline static constexpr unsigned int EDOAKFMPPAP_TypeDefinitionIndex = 25199;
 
 	class EDOAKFMPPAP : public ::RPG::GameCore::TaskConfig
 	{

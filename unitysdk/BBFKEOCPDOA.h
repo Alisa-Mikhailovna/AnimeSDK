@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsInStoryMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BBFKEOCPDOA_CTOR_OFFSET UNITYSDK_OFFSET(0x16D0B6F0)
-#define BBFKEOCPDOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D0B720)
+#define BBFKEOCPDOA_CTOR_OFFSET UNITYSDK_OFFSET(0x17968FD0)
+#define BBFKEOCPDOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17969000)
 
-inline static constexpr unsigned int BBFKEOCPDOA_TypeDefinitionIndex = 54311;
+inline static constexpr unsigned int BBFKEOCPDOA_TypeDefinitionIndex = 55440;
 
 	class BBFKEOCPDOA
 	{

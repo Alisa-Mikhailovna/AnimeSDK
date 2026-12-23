@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EraFlipGroupConfig; }
 
-#define RPG_GAMECORE_ERAFLIPGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88D140)
-#define RPG_GAMECORE_ERAFLIPGROUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E88D080)
+#define RPG_GAMECORE_ERAFLIPGROUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F722270)
+#define RPG_GAMECORE_ERAFLIPGROUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7221B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EraFlipGroupConfig_TypeDefinitionIndex = 16781;
+	inline static constexpr unsigned int EraFlipGroupConfig_TypeDefinitionIndex = 17396;
 
 	class EraFlipGroupConfig : public ::RPG::GameCore::JsonConfig
 	{

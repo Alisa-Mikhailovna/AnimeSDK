@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingFesAwardRow; }
 
-#define RPG_GAMECORE_CHENLINGFESAWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79D0C0)
-#define RPG_GAMECORE_CHENLINGFESAWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E79CED0)
+#define RPG_GAMECORE_CHENLINGFESAWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64C520)
+#define RPG_GAMECORE_CHENLINGFESAWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F64C330)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesAwardRow_TypeDefinitionIndex = 11122;
+	inline static constexpr unsigned int ChenLingFesAwardRow_TypeDefinitionIndex = 11454;
 
 	class ChenLingFesAwardRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 AdjustNum; // 0x10
-		::System::UInt32 ID; // 0x14
-		::System::UInt32 ExtraItem; // 0x18
-		::System::UInt32 ExtendNum; // 0x1C
+		::System::UInt32 ID; // 0x10
+		::System::UInt32 ExtendNum; // 0x14
+		::System::UInt32 AdjustNum; // 0x18
+		::System::UInt32 ExtraItem; // 0x1C
 		::System::UInt32 RerollNum; // 0x20
 		::System::Void _ctor()
 		{

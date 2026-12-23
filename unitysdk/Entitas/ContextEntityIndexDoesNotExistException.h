@@ -4,11 +4,11 @@
 namespace Entitas { class IContext; }
 namespace System { class String; }
 
-#define ENTITAS_CONTEXTENTITYINDEXDOESNOTEXISTEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759D060)
+#define ENTITAS_CONTEXTENTITYINDEXDOESNOTEXISTEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96B00)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int ContextEntityIndexDoesNotExistException_TypeDefinitionIndex = 9999;
+	inline static constexpr unsigned int ContextEntityIndexDoesNotExistException_TypeDefinitionIndex = 10128;
 
 	class ContextEntityIndexDoesNotExistException : public ::Entitas::EntitasException
 	{

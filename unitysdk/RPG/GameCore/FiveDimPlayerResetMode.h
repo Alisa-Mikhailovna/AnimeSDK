@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPlayerResetMode_TypeDefinitionIndex = 18694;
+	inline static constexpr unsigned int FiveDimPlayerResetMode_TypeDefinitionIndex = 19314;
 
 	enum class FiveDimPlayerResetMode : ::System::Int32
 	{

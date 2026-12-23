@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_MUSICVISUALIZATION_CUEEVENT_CUEEVENTNAMELOOKUP_CTOR_1_OFFSET UNITYSDK_OFFSET(0xE3B9C20)
-#define RPG_CLIENT_MUSICVISUALIZATION_CUEEVENT_CUEEVENTNAMELOOKUP_CTOR_OFFSET UNITYSDK_OFFSET(0xE3B9C30)
+#define RPG_CLIENT_MUSICVISUALIZATION_CUEEVENT_CUEEVENTNAMELOOKUP_CTOR_1_OFFSET UNITYSDK_OFFSET(0xED2DAB0)
+#define RPG_CLIENT_MUSICVISUALIZATION_CUEEVENT_CUEEVENTNAMELOOKUP_CTOR_OFFSET UNITYSDK_OFFSET(0xED2DAC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MusicVisualization_CueEvent_CueEventNameLookUp_TypeDefinitionIndex = 72786;
+	inline static constexpr unsigned int MusicVisualization_CueEvent_CueEventNameLookUp_TypeDefinitionIndex = 74001;
 
 	class MusicVisualization_CueEvent_CueEventNameLookUp : public ::System::Object
 	{

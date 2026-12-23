@@ -5,17 +5,17 @@ namespace System { class String; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Text; }
 
-#define JDOGOCHLJNM_CTOR_OFFSET UNITYSDK_OFFSET(0xB959BF0)
-#define JDOGOCHLJNM_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xB959B40)
-#define JDOGOCHLJNM__ONBIND_OFFSET UNITYSDK_OFFSET(0xB9599D0)
+#define JDOGOCHLJNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC03ACC0)
+#define JDOGOCHLJNM_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC03AC10)
+#define JDOGOCHLJNM__ONBIND_OFFSET UNITYSDK_OFFSET(0xC03AAA0)
 
-inline static constexpr unsigned int JDOGOCHLJNM_TypeDefinitionIndex = 74368;
+inline static constexpr unsigned int JDOGOCHLJNM_TypeDefinitionIndex = 75578;
 
 	class JDOGOCHLJNM : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Image* LPMHMLOGPPN; // 0x60
-		::UnityEngine::UI::Text* CALNLFBNMPM; // 0x68
+		::UnityEngine::UI::Image* LPMHMLOGPPN; // 0x68
+		::UnityEngine::UI::Text* CALNLFBNMPM; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JDOGOCHLJNM_CTOR_OFFSET))(this);

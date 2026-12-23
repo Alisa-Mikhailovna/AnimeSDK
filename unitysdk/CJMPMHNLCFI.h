@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueBySkillMaxHitSplitCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CJMPMHNLCFI_CTOR_OFFSET UNITYSDK_OFFSET(0xE08A480)
-#define CJMPMHNLCFI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE08A560)
+#define CJMPMHNLCFI_CTOR_OFFSET UNITYSDK_OFFSET(0xEA967C0)
+#define CJMPMHNLCFI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEA968A0)
 
-inline static constexpr unsigned int CJMPMHNLCFI_TypeDefinitionIndex = 56654;
+inline static constexpr unsigned int CJMPMHNLCFI_TypeDefinitionIndex = 57783;
 
 	class CJMPMHNLCFI
 	{

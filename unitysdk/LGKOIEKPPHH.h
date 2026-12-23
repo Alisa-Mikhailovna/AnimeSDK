@@ -5,18 +5,18 @@ namespace RPG::GameCore { class CharacterAtlasFaceMappingConfig; }
 namespace RPG::GameCore { class CharacterAtlasFaceSet; }
 namespace System { class String; }
 
-#define LGKOIEKPPHH_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xBF31F70)
-#define LGKOIEKPPHH_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xBF31E80)
-#define LGKOIEKPPHH_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xBF31F20)
+#define LGKOIEKPPHH_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xC68F5D0)
+#define LGKOIEKPPHH_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xC68F500)
+#define LGKOIEKPPHH_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xC68F580)
 
-inline static constexpr unsigned int LGKOIEKPPHH_TypeDefinitionIndex = 75408;
+inline static constexpr unsigned int LGKOIEKPPHH_TypeDefinitionIndex = 76642;
 
 	class LGKOIEKPPHH : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::CharacterAtlasFaceMappingConfig** StaticGet_IGHAHBNLIJA()
 		{
-			return (::RPG::GameCore::CharacterAtlasFaceMappingConfig**)UnitySDK::FromName("", "LGKOIEKPPHH")->GetStaticField(0x5DBC0);
+			return (::RPG::GameCore::CharacterAtlasFaceMappingConfig**)UnitySDK::FromName("", "LGKOIEKPPHH")->GetStaticField(0x67BD0);
 		}
 
 		static ::System::Void HCFINLKPIHL()

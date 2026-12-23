@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DashOverrideCalcMode_TypeDefinitionIndex = 18736;
+	inline static constexpr unsigned int DashOverrideCalcMode_TypeDefinitionIndex = 19356;
 
 	enum class DashOverrideCalcMode : ::System::Int32
 	{

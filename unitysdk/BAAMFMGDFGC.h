@@ -6,10 +6,10 @@
 namespace RPG::Client { class GridFightCyreneModifyConfig; }
 namespace RPG::Client { class GridFightRoleSkillDetail; }
 
-#define BAAMFMGDFGC_AAKNNKHCLMA_OFFSET UNITYSDK_OFFSET(0x16CD77D0)
-#define BAAMFMGDFGC_CTOR_OFFSET UNITYSDK_OFFSET(0x16CD77C0)
+#define BAAMFMGDFGC_AAKNNKHCLMA_OFFSET UNITYSDK_OFFSET(0x176B3270)
+#define BAAMFMGDFGC_CTOR_OFFSET UNITYSDK_OFFSET(0x176B3260)
 
-inline static constexpr unsigned int BAAMFMGDFGC_TypeDefinitionIndex = 67048;
+inline static constexpr unsigned int BAAMFMGDFGC_TypeDefinitionIndex = 68240;
 
 	class BAAMFMGDFGC : public ::System::Object
 	{

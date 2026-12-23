@@ -3,10 +3,10 @@
 class ELDPEBJEFNC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define AAOALNNEEOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB739400)
-#define AAOALNNEEOJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB739430)
+#define AAOALNNEEOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBA83300)
+#define AAOALNNEEOJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA83330)
 
-inline static constexpr unsigned int AAOALNNEEOJ_TypeDefinitionIndex = 54016;
+inline static constexpr unsigned int AAOALNNEEOJ_TypeDefinitionIndex = 55145;
 
 	class AAOALNNEEOJ
 	{

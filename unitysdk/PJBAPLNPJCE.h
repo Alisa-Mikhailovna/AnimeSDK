@@ -5,20 +5,20 @@ class LOKBAGIKJHB;
 namespace Google::Protobuf { class ByteString; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define PJBAPLNPJCE_BLJAOPKDOKJ_OFFSET UNITYSDK_OFFSET(0xCBA3270)
-#define PJBAPLNPJCE_CNMCCIGKDNF_OFFSET UNITYSDK_OFFSET(0xCBA2CE0)
-#define PJBAPLNPJCE_CTOR_OFFSET UNITYSDK_OFFSET(0xCBA3480)
-#define PJBAPLNPJCE_FFALMOPIEND_OFFSET UNITYSDK_OFFSET(0xCBA2B30)
-#define PJBAPLNPJCE_LAPPCCOFMPL_OFFSET UNITYSDK_OFFSET(0xCBA3170)
+#define PJBAPLNPJCE_BLJAOPKDOKJ_OFFSET UNITYSDK_OFFSET(0xD3C0610)
+#define PJBAPLNPJCE_CNMCCIGKDNF_OFFSET UNITYSDK_OFFSET(0xD3C0080)
+#define PJBAPLNPJCE_CTOR_OFFSET UNITYSDK_OFFSET(0xD3C0820)
+#define PJBAPLNPJCE_FFALMOPIEND_OFFSET UNITYSDK_OFFSET(0xD3BFEC0)
+#define PJBAPLNPJCE_LAPPCCOFMPL_OFFSET UNITYSDK_OFFSET(0xD3C0510)
 
-inline static constexpr unsigned int PJBAPLNPJCE_TypeDefinitionIndex = 68627;
+inline static constexpr unsigned int PJBAPLNPJCE_TypeDefinitionIndex = 69819;
 
 	class PJBAPLNPJCE : public ::System::Object
 	{
 	public:
 		static ::System::Boolean* StaticGet_GBKLKFDBLDH()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "PJBAPLNPJCE")->GetStaticField(0x15ED0);
+			return (::System::Boolean*)UnitySDK::FromName("", "PJBAPLNPJCE")->GetStaticField(0x16870);
 		}
 
 		::System::Void _ctor()

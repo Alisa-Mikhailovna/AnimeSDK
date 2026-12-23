@@ -4,7 +4,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int OutlineStyle_TypeDefinitionIndex = 79924;
+	inline static constexpr unsigned int OutlineStyle_TypeDefinitionIndex = 81505;
 
 	struct alignas(4) OutlineStyle
 	{

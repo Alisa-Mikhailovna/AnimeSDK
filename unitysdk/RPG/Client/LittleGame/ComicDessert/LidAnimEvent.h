@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int LidAnimEvent_TypeDefinitionIndex = 80091;
+	inline static constexpr unsigned int LidAnimEvent_TypeDefinitionIndex = 81672;
 
 	enum class LidAnimEvent : ::System::Int32
 	{

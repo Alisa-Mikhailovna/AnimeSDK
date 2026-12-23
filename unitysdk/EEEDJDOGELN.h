@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroTeleportTiming; }
 
-#define EEEDJDOGELN_CTOR_OFFSET UNITYSDK_OFFSET(0x147EA360)
-#define EEEDJDOGELN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x147EA390)
+#define EEEDJDOGELN_CTOR_OFFSET UNITYSDK_OFFSET(0x15D39C80)
+#define EEEDJDOGELN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15D39CB0)
 
-inline static constexpr unsigned int EEEDJDOGELN_TypeDefinitionIndex = 60239;
+inline static constexpr unsigned int EEEDJDOGELN_TypeDefinitionIndex = 61375;
 
 	class EEEDJDOGELN
 	{

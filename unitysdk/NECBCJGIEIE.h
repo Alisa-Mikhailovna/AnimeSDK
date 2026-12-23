@@ -3,29 +3,29 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_3.h"
 #include "unitysdk/System/ValueTuple_2.h"
-class NECBCJGIEIE_ILKLIMGPMMP;
+class NECBCJGIEIE_HNDIKEIIKAJ;
 class PBGNKMMDBGD;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class SortedDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NECBCJGIEIE_AFMOOIOMNGK_OFFSET UNITYSDK_OFFSET(0x1D90B020)
-#define NECBCJGIEIE_ALHFALBOLOE_OFFSET UNITYSDK_OFFSET(0x1D90A150)
-#define NECBCJGIEIE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D909B70)
-#define NECBCJGIEIE_GAPIKLPFMLD_OFFSET UNITYSDK_OFFSET(0x1D909FD0)
-#define NECBCJGIEIE_MIMPOIOIOFM_OFFSET UNITYSDK_OFFSET(0x1D90AAB0)
-#define NECBCJGIEIE_OIPHGBIAPMI_OFFSET UNITYSDK_OFFSET(0x1D909C80)
-#define NECBCJGIEIE_OKPFCDEKBCJ_OFFSET UNITYSDK_OFFSET(0x1D90ADD0)
+#define NECBCJGIEIE_AFMOOIOMNGK_OFFSET UNITYSDK_OFFSET(0x1E74E9E0)
+#define NECBCJGIEIE_ALHFALBOLOE_OFFSET UNITYSDK_OFFSET(0x1E74DB10)
+#define NECBCJGIEIE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E74D530)
+#define NECBCJGIEIE_GAPIKLPFMLD_OFFSET UNITYSDK_OFFSET(0x1E74D990)
+#define NECBCJGIEIE_MIMPOIOIOFM_OFFSET UNITYSDK_OFFSET(0x1E74E480)
+#define NECBCJGIEIE_OIPHGBIAPMI_OFFSET UNITYSDK_OFFSET(0x1E74D640)
+#define NECBCJGIEIE_OKPFCDEKBCJ_OFFSET UNITYSDK_OFFSET(0x1E74E7A0)
 
-inline static constexpr unsigned int NECBCJGIEIE_TypeDefinitionIndex = 38229;
+inline static constexpr unsigned int NECBCJGIEIE_TypeDefinitionIndex = 38889;
 
 	class NECBCJGIEIE : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::SortedDictionary_2<::System::UInt32, ::System::Object*>* HJCOANHJMMO; // 0x10
+		::System::Collections::Generic::SortedDictionary_2<::System::UInt64, ::System::Collections::Generic::List_1<::System::ValueTuple_3<::System::UInt32, ::System::UInt32, ::System::UInt32>>*>* FEGAFKJJHCO; // 0x10
 		::PBGNKMMDBGD* PDENFEFCAGN; // 0x18
-		::System::Collections::Generic::SortedDictionary_2<::System::UInt64, ::System::Collections::Generic::List_1<::System::ValueTuple_3<::System::UInt32, ::System::UInt32, ::System::UInt32>>*>* FEGAFKJJHCO; // 0x20
+		::System::Collections::Generic::SortedDictionary_2<::System::UInt32, ::System::Object*>* HJCOANHJMMO; // 0x20
 		::System::Void _ctor(::PBGNKMMDBGD* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::PBGNKMMDBGD*))((::PBYTE)hIl2Cpp + NECBCJGIEIE_CTOR_OFFSET))(this, a1);
@@ -51,9 +51,9 @@ inline static constexpr unsigned int NECBCJGIEIE_TypeDefinitionIndex = 38229;
 			return ((::System::Void(*)(::PVOID, ::System::UInt32, ::System::UInt32, ::System::UInt32))((::PBYTE)hIl2Cpp + NECBCJGIEIE_OKPFCDEKBCJ_OFFSET))(this, a1, a2, a3);
 		}
 
-		::NECBCJGIEIE_ILKLIMGPMMP* MIMPOIOIOFM(::System::UInt32 a1)
+		::NECBCJGIEIE_HNDIKEIIKAJ* MIMPOIOIOFM(::System::UInt32 a1)
 		{
-			return ((::NECBCJGIEIE_ILKLIMGPMMP*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NECBCJGIEIE_MIMPOIOIOFM_OFFSET))(this, a1);
+			return ((::NECBCJGIEIE_HNDIKEIIKAJ*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NECBCJGIEIE_MIMPOIOIOFM_OFFSET))(this, a1);
 		}
 
 		::System::UInt64 AFMOOIOMNGK()

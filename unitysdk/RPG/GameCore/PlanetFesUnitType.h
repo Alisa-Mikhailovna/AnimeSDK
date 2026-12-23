@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesUnitType_TypeDefinitionIndex = 12233;
+	inline static constexpr unsigned int PlanetFesUnitType_TypeDefinitionIndex = 12596;
 
 	enum class PlanetFesUnitType : ::System::Int32
 	{

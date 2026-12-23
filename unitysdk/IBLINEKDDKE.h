@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class IBEJMEEEJMB;
 
-#define IBLINEKDDKE_IGLFJBCPILA_OFFSET UNITYSDK_OFFSET(0x16DE7C00)
+#define IBLINEKDDKE_IGLFJBCPILA_OFFSET UNITYSDK_OFFSET(0x1792BAD0)
 
-inline static constexpr unsigned int IBLINEKDDKE_TypeDefinitionIndex = 58809;
+inline static constexpr unsigned int IBLINEKDDKE_TypeDefinitionIndex = 59940;
 
 	class IBLINEKDDKE : public ::System::Object
 	{

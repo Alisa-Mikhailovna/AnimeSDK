@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GLBHHMGOOEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC755D0)
+#define GLBHHMGOOEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE6580)
 
-inline static constexpr unsigned int GLBHHMGOOEK_TypeDefinitionIndex = 44242;
+inline static constexpr unsigned int GLBHHMGOOEK_TypeDefinitionIndex = 44900;
 
 	class GLBHHMGOOEK : public ::System::Object
 	{

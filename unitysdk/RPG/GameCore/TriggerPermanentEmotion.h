@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerPermanentEmotion; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRIGGERPERMANENTEMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE6BCB0)
-#define RPG_GAMECORE_TRIGGERPERMANENTEMOTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE6BCC0)
-#define RPG_GAMECORE_TRIGGERPERMANENTEMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE6BC70)
+#define RPG_GAMECORE_TRIGGERPERMANENTEMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD15A70)
+#define RPG_GAMECORE_TRIGGERPERMANENTEMOTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD15A80)
+#define RPG_GAMECORE_TRIGGERPERMANENTEMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD15A30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerPermanentEmotion_TypeDefinitionIndex = 22279;
+	inline static constexpr unsigned int TriggerPermanentEmotion_TypeDefinitionIndex = 22926;
 
 	class TriggerPermanentEmotion : public ::RPG::GameCore::TaskConfig
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/TimeProvider.h"
 
-#define SYSTEM_TIMEPROVIDER_SYSTEMTIMEPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD675B0)
+#define SYSTEM_TIMEPROVIDER_SYSTEMTIMEPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB835F0)
 
 namespace System
 {
-	inline static constexpr unsigned int TimeProvider_SystemTimeProvider_TypeDefinitionIndex = 10182;
+	inline static constexpr unsigned int TimeProvider_SystemTimeProvider_TypeDefinitionIndex = 9703;
 
 	class TimeProvider_SystemTimeProvider : public ::System::TimeProvider
 	{

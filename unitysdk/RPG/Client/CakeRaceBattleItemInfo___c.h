@@ -5,25 +5,25 @@ namespace RPG::Client { class CakeRaceBattleItemDataItem; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_CAKERACEBATTLEITEMINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD26BE30)
-#define RPG_CLIENT_CAKERACEBATTLEITEMINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD26BE60)
-#define RPG_CLIENT_CAKERACEBATTLEITEMINFO___C___INITBATTLEITEMDATAITEMS_B__5_0_OFFSET UNITYSDK_OFFSET(0xD26BE70)
+#define RPG_CLIENT_CAKERACEBATTLEITEMINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDBA3BA0)
+#define RPG_CLIENT_CAKERACEBATTLEITEMINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDBA3BD0)
+#define RPG_CLIENT_CAKERACEBATTLEITEMINFO___C___INITBATTLEITEMDATAITEMS_B__5_0_OFFSET UNITYSDK_OFFSET(0xDBA3BE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceBattleItemInfo___c_TypeDefinitionIndex = 64438;
+	inline static constexpr unsigned int CakeRaceBattleItemInfo___c_TypeDefinitionIndex = 65620;
 
 	class CakeRaceBattleItemInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::CakeRaceBattleItemDataItem*>** StaticGet___9__5_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::CakeRaceBattleItemDataItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5CA50);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5CA58);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E430);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::CakeRaceBattleItemDataItem*>** StaticGet___9__5_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::CakeRaceBattleItemDataItem*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E438);
 		}
 
 		static ::System::Void _cctor()

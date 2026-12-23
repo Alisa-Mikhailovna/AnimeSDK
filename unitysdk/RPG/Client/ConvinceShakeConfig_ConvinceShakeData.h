@@ -4,11 +4,11 @@
 namespace RPGTools::Timeline { class CameraShakeConfig; }
 namespace System { class String; }
 
-#define RPG_CLIENT_CONVINCESHAKECONFIG_CONVINCESHAKEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD53A6E0)
+#define RPG_CLIENT_CONVINCESHAKECONFIG_CONVINCESHAKEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDE7BEC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ConvinceShakeConfig_ConvinceShakeData_TypeDefinitionIndex = 62053;
+	inline static constexpr unsigned int ConvinceShakeConfig_ConvinceShakeData_TypeDefinitionIndex = 63214;
 
 	class ConvinceShakeConfig_ConvinceShakeData : public ::System::Object
 	{

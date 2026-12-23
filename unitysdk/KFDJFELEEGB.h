@@ -5,10 +5,10 @@
 class OBFCJHPPJFE;
 namespace RPG::AvatarSystem::Property { template <typename T> class IPropertyModifierProvider_1; }
 
-#define KFDJFELEEGB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBC21B70)
-#define KFDJFELEEGB_CTOR_OFFSET UNITYSDK_OFFSET(0xBC21C20)
+#define KFDJFELEEGB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC30DCD0)
+#define KFDJFELEEGB_CTOR_OFFSET UNITYSDK_OFFSET(0xC30DD80)
 
-inline static constexpr unsigned int KFDJFELEEGB_TypeDefinitionIndex = 64042;
+inline static constexpr unsigned int KFDJFELEEGB_TypeDefinitionIndex = 65219;
 
 	class KFDJFELEEGB : public ::System::Object
 	{

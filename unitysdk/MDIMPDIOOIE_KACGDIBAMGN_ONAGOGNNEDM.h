@@ -1,0 +1,64 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class MDIMPDIOOIE;
+class NALGGFHJEBB;
+namespace System { class Object; }
+
+#define MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E480A50)
+#define MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4809E0)
+#define MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E480BD0)
+#define MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1E480B90)
+#define MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1E480C30)
+#define MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1E480BA0)
+#define MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1E480CC0)
+
+inline static constexpr unsigned int MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_TypeDefinitionIndex = 43177;
+
+	class MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM : public ::System::Object
+	{
+	public:
+		::MDIMPDIOOIE* CCGCJBBPAJN; // 0x10
+		::NALGGFHJEBB* DMAFEKFPOOE; // 0x18
+		::Il2CppArray<::System::UInt32>* FEOBCKNEKHO; // 0x20
+		::System::UInt32 DEFBCHJCDGL; // 0x28
+		::System::Int32 DIOFGJKGHNF; // 0x2C
+		::System::Int64 BBFOLEOPPPL; // 0x30
+		::System::Int32 IIGDAFBBEMP; // 0x38
+		::System::UInt32 ELFDDLBMMPC; // 0x3C
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_CTOR_OFFSET))(this);
+		}
+
+		::System::Void _ctor_1(::MDIMPDIOOIE* a1, ::System::Int32 a2, ::NALGGFHJEBB* a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::MDIMPDIOOIE*, ::System::Int32, ::NALGGFHJEBB*))((::PBYTE)hIl2Cpp + MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_CTOR_1_OFFSET))(this, a1, a2, a3);
+		}
+
+		::System::Int32 get_Current()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Object* System_Collections_IEnumerator_get_Current()
+		{
+			return ((::System::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET))(this);
+		}
+
+		::System::Void Dispose()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_DISPOSE_OFFSET))(this);
+		}
+
+		::System::Boolean MoveNext()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_MOVENEXT_OFFSET))(this);
+		}
+
+		::System::Void System_Collections_IEnumerator_Reset()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDIMPDIOOIE_KACGDIBAMGN_ONAGOGNNEDM_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET))(this);
+		}
+
+	};

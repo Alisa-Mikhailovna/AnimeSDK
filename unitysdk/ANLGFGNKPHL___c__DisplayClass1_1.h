@@ -3,12 +3,11 @@
 #include "unitysdk/System/Object.h"
 class AEPEINGEKCD;
 
-#define ANLGFGNKPHL___C__DISPLAYCLASS1_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1670F920)
-#define ANLGFGNKPHL___C__DISPLAYCLASS1_1__CREATE_B__2_OFFSET UNITYSDK_OFFSET(0x167101D0)
+#define ANLGFGNKPHL___C__DISPLAYCLASS1_1_CTOR_OFFSET UNITYSDK_OFFSET(0x170C41E0)
+#define ANLGFGNKPHL___C__DISPLAYCLASS1_1__CREATE_B__2_OFFSET UNITYSDK_OFFSET(0x170C4A70)
 
-inline static constexpr unsigned int ANLGFGNKPHL___c__DisplayClass1_1_TypeDefinitionIndex = 81132;
+inline static constexpr unsigned int ANLGFGNKPHL___c__DisplayClass1_1_TypeDefinitionIndex = 83037;
 
-	template <typename T>
 	class ANLGFGNKPHL___c__DisplayClass1_1 : public ::System::Object
 	{
 	public:

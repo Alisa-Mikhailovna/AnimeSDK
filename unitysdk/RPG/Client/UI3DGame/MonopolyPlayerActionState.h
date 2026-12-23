@@ -3,7 +3,7 @@
 
 namespace RPG::Client::UI3DGame
 {
-	inline static constexpr unsigned int MonopolyPlayerActionState_TypeDefinitionIndex = 78121;
+	inline static constexpr unsigned int MonopolyPlayerActionState_TypeDefinitionIndex = 79366;
 
 	enum class MonopolyPlayerActionState : ::System::Int32
 	{

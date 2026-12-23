@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AttachmentVisibilityNode; }
 namespace RPG::GameCore { class SetAttachmentScale; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETATTACHMENTSCALE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA6D00)
-#define RPG_GAMECORE_SETATTACHMENTSCALE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECA6D20)
-#define RPG_GAMECORE_SETATTACHMENTSCALE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECA6B80)
+#define RPG_GAMECORE_SETATTACHMENTSCALE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB4E220)
+#define RPG_GAMECORE_SETATTACHMENTSCALE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB4E240)
+#define RPG_GAMECORE_SETATTACHMENTSCALE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB4E0A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetAttachmentScale_TypeDefinitionIndex = 22786;
+	inline static constexpr unsigned int SetAttachmentScale_TypeDefinitionIndex = 23433;
 
 	class SetAttachmentScale : public ::RPG::GameCore::TaskConfig
 	{

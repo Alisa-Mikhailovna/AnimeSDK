@@ -5,10 +5,10 @@ class IOHBHDJGCPK;
 class PIGILFCALBA;
 namespace RPG::GameCore { class LittleGameLevelConfig; }
 
-#define IOHBHDJGCPK___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB835F60)
-#define IOHBHDJGCPK___C__DISPLAYCLASS3_0__STARTLONGTAILLEVEL_B__0_OFFSET UNITYSDK_OFFSET(0xB836F50)
+#define IOHBHDJGCPK___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC6A60)
+#define IOHBHDJGCPK___C__DISPLAYCLASS3_0__STARTLONGTAILLEVEL_B__0_OFFSET UNITYSDK_OFFSET(0xBEC7A30)
 
-inline static constexpr unsigned int IOHBHDJGCPK___c__DisplayClass3_0_TypeDefinitionIndex = 77128;
+inline static constexpr unsigned int IOHBHDJGCPK___c__DisplayClass3_0_TypeDefinitionIndex = 78372;
 
 	class IOHBHDJGCPK___c__DisplayClass3_0 : public ::System::Object
 	{

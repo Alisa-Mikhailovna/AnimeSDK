@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StateTreeTransitionToType_TypeDefinitionIndex = 15748;
+	inline static constexpr unsigned int StateTreeTransitionToType_TypeDefinitionIndex = 16118;
 
 	enum class StateTreeTransitionToType : ::System::Int32
 	{

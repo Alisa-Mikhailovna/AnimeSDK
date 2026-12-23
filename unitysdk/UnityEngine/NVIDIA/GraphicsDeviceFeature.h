@@ -3,7 +3,7 @@
 
 namespace UnityEngine::NVIDIA
 {
-	inline static constexpr unsigned int GraphicsDeviceFeature_TypeDefinitionIndex = 5038;
+	inline static constexpr unsigned int GraphicsDeviceFeature_TypeDefinitionIndex = 5050;
 
 	enum class GraphicsDeviceFeature : ::System::Int32
 	{

@@ -4,21 +4,21 @@
 #include "unitysdk/System/RuntimeTypeHandle.h"
 namespace System { class String; }
 
-#define AKGCCADNCEK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D70D340)
+#define AKGCCADNCEK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5501F0)
 
-inline static constexpr unsigned int AKGCCADNCEK_TypeDefinitionIndex = 37983;
+inline static constexpr unsigned int AKGCCADNCEK_TypeDefinitionIndex = 38643;
 
 	class AKGCCADNCEK : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_MLFGMEBDJLD()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AKGCCADNCEK")->GetStaticField(0xE850);
-		}
-
 		static ::Il2CppArray<::System::RuntimeTypeHandle>** StaticGet_FJFMMIIMAGL()
 		{
-			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "AKGCCADNCEK")->GetStaticField(0xE858);
+			return (::Il2CppArray<::System::RuntimeTypeHandle>**)UnitySDK::FromName("", "AKGCCADNCEK")->GetStaticField(0x452A0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_MLFGMEBDJLD()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AKGCCADNCEK")->GetStaticField(0x452A8);
 		}
 
 		// static const ::System::Object NMGAJKCCJKO; // 0x0

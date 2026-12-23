@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/EGameDevPhasePage.h"
 #include "unitysdk/System/Object.h"
 
-#define EINCCFAGAHO_CTOR_OFFSET UNITYSDK_OFFSET(0x16413690)
+#define EINCCFAGAHO_CTOR_OFFSET UNITYSDK_OFFSET(0x16ED1400)
 
-inline static constexpr unsigned int EINCCFAGAHO_TypeDefinitionIndex = 62504;
+inline static constexpr unsigned int EINCCFAGAHO_TypeDefinitionIndex = 63665;
 
 	class EINCCFAGAHO : public ::System::Object
 	{

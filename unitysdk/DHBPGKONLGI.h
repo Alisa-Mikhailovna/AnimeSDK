@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DHBPGKONLGI_CTOR_OFFSET UNITYSDK_OFFSET(0xF446320)
-#define DHBPGKONLGI_GET_ENTITYRUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF446300)
-#define DHBPGKONLGI_GET_RARITYLIST_OFFSET UNITYSDK_OFFSET(0xF446310)
+#define DHBPGKONLGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1038ED40)
+#define DHBPGKONLGI_GET_ENTITYRUNTIMEID_OFFSET UNITYSDK_OFFSET(0x1038ED20)
+#define DHBPGKONLGI_GET_RARITYLIST_OFFSET UNITYSDK_OFFSET(0x1038ED30)
 
-inline static constexpr unsigned int DHBPGKONLGI_TypeDefinitionIndex = 77748;
+inline static constexpr unsigned int DHBPGKONLGI_TypeDefinitionIndex = 78992;
 
 	class DHBPGKONLGI : public ::System::Object
 	{

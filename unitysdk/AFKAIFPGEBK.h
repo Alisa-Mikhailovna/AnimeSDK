@@ -8,11 +8,11 @@ class ICCCNAJCCLE;
 namespace RPG::Client { class BattleAvatarNihiluxCustomUIData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AFKAIFPGEBK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD5C15A0)
-#define AFKAIFPGEBK_CTOR_OFFSET UNITYSDK_OFFSET(0xD5C1B00)
-#define AFKAIFPGEBK_FMDHMPHHAAE_OFFSET UNITYSDK_OFFSET(0xD5C1A80)
+#define AFKAIFPGEBK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xDAAAAE0)
+#define AFKAIFPGEBK_CTOR_OFFSET UNITYSDK_OFFSET(0xDAAB040)
+#define AFKAIFPGEBK_FMDHMPHHAAE_OFFSET UNITYSDK_OFFSET(0xDAAAFC0)
 
-inline static constexpr unsigned int AFKAIFPGEBK_TypeDefinitionIndex = 74226;
+inline static constexpr unsigned int AFKAIFPGEBK_TypeDefinitionIndex = 75436;
 
 	class AFKAIFPGEBK : public ::System::Object
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore::Booklet { class ChapterConfig; }
 namespace RPG::GameCore::Booklet { class SectionSynopsis; }
 
-#define RPG_GAMECORE_BOOKLET_CHAPTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E682820)
-#define RPG_GAMECORE_BOOKLET_CHAPTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E682640)
+#define RPG_GAMECORE_BOOKLET_CHAPTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5312B0)
+#define RPG_GAMECORE_BOOKLET_CHAPTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F5310D0)
 
 namespace RPG::GameCore::Booklet
 {
-	inline static constexpr unsigned int ChapterConfig_TypeDefinitionIndex = 25439;
+	inline static constexpr unsigned int ChapterConfig_TypeDefinitionIndex = 26097;
 
 	class ChapterConfig : public ::RPG::GameCore::JsonConfig
 	{

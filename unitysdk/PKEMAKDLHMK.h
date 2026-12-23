@@ -5,21 +5,21 @@ namespace RPG::GameCore { class DevPlayPerformanceE; }
 namespace RPG::GameCore { class LevelGraphComponent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKEMAKDLHMK_CTOR_OFFSET UNITYSDK_OFFSET(0xCBDECE0)
-#define PKEMAKDLHMK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCBDECF0)
-#define PKEMAKDLHMK_LCLJHMOCHJD_OFFSET UNITYSDK_OFFSET(0xCBDEF20)
-#define PKEMAKDLHMK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBDEDA0)
-#define PKEMAKDLHMK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCBDEE60)
-#define PKEMAKDLHMK_TICK_OFFSET UNITYSDK_OFFSET(0xCBDEEB0)
+#define PKEMAKDLHMK_CTOR_OFFSET UNITYSDK_OFFSET(0xD404160)
+#define PKEMAKDLHMK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD404170)
+#define PKEMAKDLHMK_LCLJHMOCHJD_OFFSET UNITYSDK_OFFSET(0xD4043A0)
+#define PKEMAKDLHMK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD404220)
+#define PKEMAKDLHMK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD4042E0)
+#define PKEMAKDLHMK_TICK_OFFSET UNITYSDK_OFFSET(0xD404330)
 
-inline static constexpr unsigned int PKEMAKDLHMK_TypeDefinitionIndex = 53878;
+inline static constexpr unsigned int PKEMAKDLHMK_TypeDefinitionIndex = 55006;
 
 	class PKEMAKDLHMK : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::GameCore::DevPlayPerformanceE* EJJEEJENLDA; // 0x18
-		::RPG::GameCore::LevelGraphComponent* HDHOHOOHBPF; // 0x20
-		::RPG::GameCore::TaskContext* APKCDIIEJLO; // 0x28
+		::RPG::GameCore::TaskContext* APKCDIIEJLO; // 0x20
+		::RPG::GameCore::LevelGraphComponent* HDHOHOOHBPF; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::DevPlayPerformanceE* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::DevPlayPerformanceE*))((::PBYTE)hIl2Cpp + PKEMAKDLHMK_CTOR_OFFSET))(this, a1, a2);

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BKCFIHPCEMA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1034A0)
-#define BKCFIHPCEMA_GAOBNIHOCLL_OFFSET UNITYSDK_OFFSET(0xC1033F0)
+#define BKCFIHPCEMA_CTOR_OFFSET UNITYSDK_OFFSET(0xC814790)
+#define BKCFIHPCEMA_GAOBNIHOCLL_OFFSET UNITYSDK_OFFSET(0xC8146E0)
 
-inline static constexpr unsigned int BKCFIHPCEMA_TypeDefinitionIndex = 69269;
+inline static constexpr unsigned int BKCFIHPCEMA_TypeDefinitionIndex = 70470;
 
 	class BKCFIHPCEMA : public ::System::Object
 	{

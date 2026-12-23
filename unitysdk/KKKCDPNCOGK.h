@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define KKKCDPNCOGK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1A140)
-#define KKKCDPNCOGK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1A130)
+#define KKKCDPNCOGK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1CB20)
+#define KKKCDPNCOGK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1CB10)
 
-inline static constexpr unsigned int KKKCDPNCOGK_TypeDefinitionIndex = 73070;
+inline static constexpr unsigned int KKKCDPNCOGK_TypeDefinitionIndex = 74281;
 
 	struct alignas(4) KKKCDPNCOGK
 	{

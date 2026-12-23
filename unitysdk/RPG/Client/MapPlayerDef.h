@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_MAPPLAYERDEF_CTOR_OFFSET UNITYSDK_OFFSET(0xDFAAAB0)
+#define RPG_CLIENT_MAPPLAYERDEF_CTOR_OFFSET UNITYSDK_OFFSET(0xE96C000)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MapPlayerDef_TypeDefinitionIndex = 63547;
+	inline static constexpr unsigned int MapPlayerDef_TypeDefinitionIndex = 64725;
 
 	class MapPlayerDef : public ::RPG::Client::MapEntityDef
 	{

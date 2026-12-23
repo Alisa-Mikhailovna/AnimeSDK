@@ -4,18 +4,18 @@
 class PKENAGKIECB;
 namespace System { class Object; }
 
-#define PKENAGKIECB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F23AC60)
-#define PKENAGKIECB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F23AC90)
-#define PKENAGKIECB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F23ACA0)
+#define PKENAGKIECB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20103B80)
+#define PKENAGKIECB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20103BB0)
+#define PKENAGKIECB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20103BC0)
 
-inline static constexpr unsigned int PKENAGKIECB___c_TypeDefinitionIndex = 28470;
+inline static constexpr unsigned int PKENAGKIECB___c_TypeDefinitionIndex = 29190;
 
 	class PKENAGKIECB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C080);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x20EB0);
 		}
 
 		static ::System::Void _cctor()

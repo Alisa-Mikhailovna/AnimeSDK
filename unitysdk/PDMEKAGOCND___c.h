@@ -4,18 +4,18 @@
 class PDMEKAGOCND;
 namespace System { class Object; }
 
-#define PDMEKAGOCND___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1DE330)
-#define PDMEKAGOCND___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1DE370)
-#define PDMEKAGOCND___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F1DE380)
+#define PDMEKAGOCND___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200A6390)
+#define PDMEKAGOCND___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200A63D0)
+#define PDMEKAGOCND___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x200A63E0)
 
-inline static constexpr unsigned int PDMEKAGOCND___c_TypeDefinitionIndex = 30857;
+inline static constexpr unsigned int PDMEKAGOCND___c_TypeDefinitionIndex = 31615;
 
 	class PDMEKAGOCND___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F4D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13BE0);
 		}
 
 		static ::System::Void _cctor()

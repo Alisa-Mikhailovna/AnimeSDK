@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int MatchThreeOpponentLiveState_TypeDefinitionIndex = 44003;
+	inline static constexpr unsigned int MatchThreeOpponentLiveState_TypeDefinitionIndex = 44661;
 
 	enum class MatchThreeOpponentLiveState : ::System::Int32
 	{

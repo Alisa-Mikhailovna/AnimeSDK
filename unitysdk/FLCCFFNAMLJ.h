@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class FLCCFFNAMLJ;
 
-#define FLCCFFNAMLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x167993D0)
-#define FLCCFFNAMLJ_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0x16799300)
+#define FLCCFFNAMLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17289600)
+#define FLCCFFNAMLJ_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0x17289530)
 
-inline static constexpr unsigned int FLCCFFNAMLJ_TypeDefinitionIndex = 72805;
+inline static constexpr unsigned int FLCCFFNAMLJ_TypeDefinitionIndex = 74020;
 
 	class FLCCFFNAMLJ : public ::System::Object
 	{

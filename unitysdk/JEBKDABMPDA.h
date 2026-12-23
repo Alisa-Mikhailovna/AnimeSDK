@@ -3,10 +3,10 @@
 #include "unitysdk/EGFGCOMABKB.h"
 #include "unitysdk/RPG/Client/LittleGame/FiveDim/PropMoveState.h"
 
-#define JEBKDABMPDA_BPMGPFLHPLC_OFFSET UNITYSDK_OFFSET(0xB9621C0)
-#define JEBKDABMPDA_CTOR_OFFSET UNITYSDK_OFFSET(0xB962210)
+#define JEBKDABMPDA_BPMGPFLHPLC_OFFSET UNITYSDK_OFFSET(0xC043180)
+#define JEBKDABMPDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC0431D0)
 
-inline static constexpr unsigned int JEBKDABMPDA_TypeDefinitionIndex = 79368;
+inline static constexpr unsigned int JEBKDABMPDA_TypeDefinitionIndex = 80613;
 
 	class JEBKDABMPDA : public ::EGFGCOMABKB
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceAnimState_TypeDefinitionIndex = 18577;
+	inline static constexpr unsigned int CakeRaceAnimState_TypeDefinitionIndex = 19197;
 
 	enum class CakeRaceAnimState : ::System::Int32
 	{

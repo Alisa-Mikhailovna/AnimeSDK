@@ -6,12 +6,12 @@ namespace RPG::Client::Compliance::Ftc::DropLink { class FtcDropLink; }
 namespace RPG::Client::Compliance::Ftc::DropLink { class IFtcDropLink; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKREPOSITORY_CTOR_OFFSET UNITYSDK_OFFSET(0xD520A00)
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKREPOSITORY_GET_OFFSET UNITYSDK_OFFSET(0xD51FFF0)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKREPOSITORY_CTOR_OFFSET UNITYSDK_OFFSET(0xDE619F0)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKREPOSITORY_GET_OFFSET UNITYSDK_OFFSET(0xDE60FE0)
 
 namespace RPG::Client::Compliance::Ftc::DropLink
 {
-	inline static constexpr unsigned int FtcDropLinkRepository_TypeDefinitionIndex = 76992;
+	inline static constexpr unsigned int FtcDropLinkRepository_TypeDefinitionIndex = 78236;
 
 	class FtcDropLinkRepository : public ::System::Object
 	{

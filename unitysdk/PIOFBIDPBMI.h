@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/TextID.h"
 namespace System { class String; }
 
-#define PIOFBIDPBMI_KDPEDNKCMEB_OFFSET UNITYSDK_OFFSET(0xE9910)
+#define PIOFBIDPBMI_KDPEDNKCMEB_OFFSET UNITYSDK_OFFSET(0xEDEA0)
 
-inline static constexpr unsigned int PIOFBIDPBMI_TypeDefinitionIndex = 58143;
+inline static constexpr unsigned int PIOFBIDPBMI_TypeDefinitionIndex = 59275;
 
 	struct alignas(8) PIOFBIDPBMI
 	{

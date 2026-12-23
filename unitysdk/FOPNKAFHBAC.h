@@ -5,10 +5,10 @@ namespace RPG::GameCore { class LittleGameFetchProxyByID; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FOPNKAFHBAC_CTOR_OFFSET UNITYSDK_OFFSET(0x16838B00)
-#define FOPNKAFHBAC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16838B70)
+#define FOPNKAFHBAC_CTOR_OFFSET UNITYSDK_OFFSET(0x173349B0)
+#define FOPNKAFHBAC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17334A20)
 
-inline static constexpr unsigned int FOPNKAFHBAC_TypeDefinitionIndex = 60384;
+inline static constexpr unsigned int FOPNKAFHBAC_TypeDefinitionIndex = 61520;
 
 	class FOPNKAFHBAC
 	{

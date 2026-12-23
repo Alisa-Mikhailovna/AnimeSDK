@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NELEJGOMCPO.h"
 
-#define IJLEJPJPCBH_CTOR_OFFSET UNITYSDK_OFFSET(0x1743EAD0)
-#define IJLEJPJPCBH_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0x1743EA10)
+#define IJLEJPJPCBH_CTOR_OFFSET UNITYSDK_OFFSET(0xBE0A170)
+#define IJLEJPJPCBH_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0xBE0A0B0)
 
-inline static constexpr unsigned int IJLEJPJPCBH_TypeDefinitionIndex = 74503;
+inline static constexpr unsigned int IJLEJPJPCBH_TypeDefinitionIndex = 75714;
 
 	class IJLEJPJPCBH : public ::NELEJGOMCPO
 	{

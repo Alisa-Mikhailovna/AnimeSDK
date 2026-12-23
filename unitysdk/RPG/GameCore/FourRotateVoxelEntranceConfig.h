@@ -6,13 +6,13 @@ namespace RPG::GameCore { class FiveDimBaseEventAction; }
 namespace RPG::GameCore { class FourRotateVoxelEntranceConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELENTRANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F8050)
-#define RPG_GAMECORE_FOURROTATEVOXELENTRANCECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8F8060)
-#define RPG_GAMECORE_FOURROTATEVOXELENTRANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F8010)
+#define RPG_GAMECORE_FOURROTATEVOXELENTRANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78D810)
+#define RPG_GAMECORE_FOURROTATEVOXELENTRANCECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F78D850)
+#define RPG_GAMECORE_FOURROTATEVOXELENTRANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78D790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelEntranceConfig_TypeDefinitionIndex = 16920;
+	inline static constexpr unsigned int FourRotateVoxelEntranceConfig_TypeDefinitionIndex = 17535;
 
 	class FourRotateVoxelEntranceConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

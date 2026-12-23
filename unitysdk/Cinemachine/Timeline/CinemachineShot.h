@@ -10,13 +10,13 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 namespace UnityEngine::Timeline { class IPropertyCollector; }
 
-#define CINEMACHINE_TIMELINE_CINEMACHINESHOT_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x174F39E0)
-#define CINEMACHINE_TIMELINE_CINEMACHINESHOT_CTOR_OFFSET UNITYSDK_OFFSET(0x174F3C20)
-#define CINEMACHINE_TIMELINE_CINEMACHINESHOT_GATHERPROPERTIES_OFFSET UNITYSDK_OFFSET(0x174F3B10)
+#define CINEMACHINE_TIMELINE_CINEMACHINESHOT_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0x17DEDA00)
+#define CINEMACHINE_TIMELINE_CINEMACHINESHOT_CTOR_OFFSET UNITYSDK_OFFSET(0x17DEDC40)
+#define CINEMACHINE_TIMELINE_CINEMACHINESHOT_GATHERPROPERTIES_OFFSET UNITYSDK_OFFSET(0x17DEDB30)
 
 namespace Cinemachine::Timeline
 {
-	inline static constexpr unsigned int CinemachineShot_TypeDefinitionIndex = 40810;
+	inline static constexpr unsigned int CinemachineShot_TypeDefinitionIndex = 41469;
 
 	class CinemachineShot : public ::UnityEngine::Playables::PlayableAsset
 	{

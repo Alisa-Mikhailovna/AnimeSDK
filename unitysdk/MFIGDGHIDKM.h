@@ -3,10 +3,10 @@
 class IANEMJNCHDN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MFIGDGHIDKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC1B1380)
-#define MFIGDGHIDKM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1B13B0)
+#define MFIGDGHIDKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC933EA0)
+#define MFIGDGHIDKM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC933ED0)
 
-inline static constexpr unsigned int MFIGDGHIDKM_TypeDefinitionIndex = 55326;
+inline static constexpr unsigned int MFIGDGHIDKM_TypeDefinitionIndex = 56455;
 
 	class MFIGDGHIDKM
 	{

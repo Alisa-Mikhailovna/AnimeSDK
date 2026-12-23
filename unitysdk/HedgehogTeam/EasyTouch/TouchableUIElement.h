@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define HEDGEHOGTEAM_EASYTOUCH_TOUCHABLEUIELEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1759BB70)
+#define HEDGEHOGTEAM_EASYTOUCH_TOUCHABLEUIELEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x17E95620)
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int TouchableUIElement_TypeDefinitionIndex = 41317;
+	inline static constexpr unsigned int TouchableUIElement_TypeDefinitionIndex = 41975;
 
 	class TouchableUIElement : public ::UnityEngine::MonoBehaviour
 	{

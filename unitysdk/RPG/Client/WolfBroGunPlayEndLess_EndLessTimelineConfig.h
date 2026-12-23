@@ -4,7 +4,7 @@ namespace RPG::Client { class WolfBroGunPlayRoadMapConfig; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WolfBroGunPlayEndLess_EndLessTimelineConfig_TypeDefinitionIndex = 70690;
+	inline static constexpr unsigned int WolfBroGunPlayEndLess_EndLessTimelineConfig_TypeDefinitionIndex = 71892;
 
 	struct alignas(8) WolfBroGunPlayEndLess_EndLessTimelineConfig
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HDLGCAKBPEP_TypeDefinitionIndex = 43994;
+inline static constexpr unsigned int HDLGCAKBPEP_TypeDefinitionIndex = 44652;
 
 	struct alignas(4) HDLGCAKBPEP
 	{

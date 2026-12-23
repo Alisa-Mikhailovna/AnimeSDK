@@ -4,9 +4,9 @@
 class BCOEGNBGJFC;
 class EIAKOPHIHOA;
 
-#define CDKAPNMIEPJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD0D4280)
+#define CDKAPNMIEPJ_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xDAF16E0)
 
-inline static constexpr unsigned int CDKAPNMIEPJ_TypeDefinitionIndex = 69303;
+inline static constexpr unsigned int CDKAPNMIEPJ_TypeDefinitionIndex = 70504;
 
 	class CDKAPNMIEPJ : public ::System::Object
 	{

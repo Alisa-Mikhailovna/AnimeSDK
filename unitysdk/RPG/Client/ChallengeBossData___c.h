@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_CHALLENGEBOSSDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD2DBD50)
-#define RPG_CLIENT_CHALLENGEBOSSDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD2DBD90)
-#define RPG_CLIENT_CHALLENGEBOSSDATA___C__GETVORACITYINVASIONLEVEL_B__18_0_OFFSET UNITYSDK_OFFSET(0xD2DBDA0)
+#define RPG_CLIENT_CHALLENGEBOSSDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC13200)
+#define RPG_CLIENT_CHALLENGEBOSSDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC13240)
+#define RPG_CLIENT_CHALLENGEBOSSDATA___C__GETVORACITYINVASIONLEVEL_B__18_0_OFFSET UNITYSDK_OFFSET(0xDC13250)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChallengeBossData___c_TypeDefinitionIndex = 64516;
+	inline static constexpr unsigned int ChallengeBossData___c_TypeDefinitionIndex = 65698;
 
 	class ChallengeBossData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x626F0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76B00);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::System::UInt32>** StaticGet___9__18_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x626F8);
+			return (::System::Func_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76B08);
 		}
 
 		static ::System::Void _cctor()

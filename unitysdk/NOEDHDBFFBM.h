@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int NOEDHDBFFBM_TypeDefinitionIndex = 50079;
+inline static constexpr unsigned int NOEDHDBFFBM_TypeDefinitionIndex = 50943;
 
 	class NOEDHDBFFBM : public ::System::Object
 	{

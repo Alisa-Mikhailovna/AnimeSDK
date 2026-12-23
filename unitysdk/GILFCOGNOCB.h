@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GILFCOGNOCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC6F3F0)
+#define GILFCOGNOCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE0330)
 
-inline static constexpr unsigned int GILFCOGNOCB_TypeDefinitionIndex = 43885;
+inline static constexpr unsigned int GILFCOGNOCB_TypeDefinitionIndex = 44543;
 
 	class GILFCOGNOCB : public ::System::Object
 	{

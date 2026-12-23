@@ -4,18 +4,18 @@
 class AHBLKPAJDPI;
 namespace System { class Object; }
 
-#define AHBLKPAJDPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F520B70)
-#define AHBLKPAJDPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F520BB0)
-#define AHBLKPAJDPI___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F520BC0)
+#define AHBLKPAJDPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203ED150)
+#define AHBLKPAJDPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203ED190)
+#define AHBLKPAJDPI___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x203ED1A0)
 
-inline static constexpr unsigned int AHBLKPAJDPI___c_TypeDefinitionIndex = 27140;
+inline static constexpr unsigned int AHBLKPAJDPI___c_TypeDefinitionIndex = 27858;
 
 	class AHBLKPAJDPI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D400);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29970);
 		}
 
 		static ::System::Void _cctor()

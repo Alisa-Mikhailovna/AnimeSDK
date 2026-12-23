@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_DamageValueCompare; }
 
-#define PHIBBEBOOKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96EB40)
-#define PHIBBEBOOKF_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D96EB60)
+#define PHIBBEBOOKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B2420)
+#define PHIBBEBOOKF_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E7B2440)
 
-inline static constexpr unsigned int PHIBBEBOOKF_TypeDefinitionIndex = 37245;
+inline static constexpr unsigned int PHIBBEBOOKF_TypeDefinitionIndex = 37905;
 
 	class PHIBBEBOOKF : public ::HHOHBHGLHHF
 	{

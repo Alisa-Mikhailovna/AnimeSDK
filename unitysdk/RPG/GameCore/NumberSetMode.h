@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NumberSetMode_TypeDefinitionIndex = 25117;
+	inline static constexpr unsigned int NumberSetMode_TypeDefinitionIndex = 25774;
 
 	enum class NumberSetMode : ::System::Int32
 	{

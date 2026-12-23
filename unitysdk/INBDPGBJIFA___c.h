@@ -5,20 +5,20 @@
 class INBDPGBJIFA;
 namespace System { class Object; }
 
-#define INBDPGBJIFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9C6AF0)
-#define INBDPGBJIFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C6B20)
-#define INBDPGBJIFA___C___CCTOR_B__73_0_OFFSET UNITYSDK_OFFSET(0x1F9C6B30)
-#define INBDPGBJIFA___C___CCTOR_B__73_1_OFFSET UNITYSDK_OFFSET(0x1F9C6B60)
-#define INBDPGBJIFA___C___CCTOR_B__73_2_OFFSET UNITYSDK_OFFSET(0x1F9C6B70)
+#define INBDPGBJIFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2089F410)
+#define INBDPGBJIFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2089F440)
+#define INBDPGBJIFA___C___CCTOR_B__73_0_OFFSET UNITYSDK_OFFSET(0x2089F450)
+#define INBDPGBJIFA___C___CCTOR_B__73_1_OFFSET UNITYSDK_OFFSET(0x2089F480)
+#define INBDPGBJIFA___C___CCTOR_B__73_2_OFFSET UNITYSDK_OFFSET(0x2089F490)
 
-inline static constexpr unsigned int INBDPGBJIFA___c_TypeDefinitionIndex = 34896;
+inline static constexpr unsigned int INBDPGBJIFA___c_TypeDefinitionIndex = 35654;
 
 	class INBDPGBJIFA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54F90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CB00);
 		}
 
 		static ::System::Void _cctor()

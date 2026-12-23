@@ -4,18 +4,18 @@
 class FMIGHLPJAME;
 namespace System { class Object; }
 
-#define FMIGHLPJAME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6D2FD0)
-#define FMIGHLPJAME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D3010)
-#define FMIGHLPJAME___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F6D3020)
+#define FMIGHLPJAME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205A4D10)
+#define FMIGHLPJAME___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205A4D50)
+#define FMIGHLPJAME___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205A4D60)
 
-inline static constexpr unsigned int FMIGHLPJAME___c_TypeDefinitionIndex = 35852;
+inline static constexpr unsigned int FMIGHLPJAME___c_TypeDefinitionIndex = 36610;
 
 	class FMIGHLPJAME___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D990);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58F10);
 		}
 
 		static ::System::Void _cctor()

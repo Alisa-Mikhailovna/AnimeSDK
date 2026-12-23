@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetNpcStatus; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MCAGHCABMFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC0D78D0)
-#define MCAGHCABMFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0D7900)
+#define MCAGHCABMFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC89ACC0)
+#define MCAGHCABMFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC89ACF0)
 
-inline static constexpr unsigned int MCAGHCABMFK_TypeDefinitionIndex = 54412;
+inline static constexpr unsigned int MCAGHCABMFK_TypeDefinitionIndex = 55541;
 
 	class MCAGHCABMFK
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define ILLECHADOKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3EAB0)
+#define ILLECHADOKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB43E0)
 
-inline static constexpr unsigned int ILLECHADOKP_TypeDefinitionIndex = 43942;
+inline static constexpr unsigned int ILLECHADOKP_TypeDefinitionIndex = 44600;
 
 	class ILLECHADOKP : public ::System::Object
 	{

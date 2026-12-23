@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_BATTLELOGUPLOADCONTENT_CTOR_OFFSET UNITYSDK_OFFSET(0xD1A5450)
+#define RPG_CLIENT_BATTLELOGUPLOADCONTENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDA46790)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleLogUploadContent_TypeDefinitionIndex = 62334;
+	inline static constexpr unsigned int BattleLogUploadContent_TypeDefinitionIndex = 63495;
 
 	class BattleLogUploadContent : public ::System::Object
 	{

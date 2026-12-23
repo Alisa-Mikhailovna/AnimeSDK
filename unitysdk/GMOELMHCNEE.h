@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/AttackDamageType.h"
 #include "unitysdk/GMOELMHCNEE___c__DisplayClass1_0.h"
+#include "unitysdk/GMOELMHCNEE___c__DisplayClass1_1.h"
 namespace RPG::GameCore { class AddWeakByTeamAttackType; }
 namespace RPG::GameCore { class TaskContext; }
-namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GMOELMHCNEE_CCTOR_OFFSET UNITYSDK_OFFSET(0x16A5D510)
-#define GMOELMHCNEE_CTOR_OFFSET UNITYSDK_OFFSET(0x16A5BAF0)
-#define GMOELMHCNEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A5BBA0)
-#define GMOELMHCNEE__ONTASKBEGIN_G___ADDWEAK_1_0_OFFSET UNITYSDK_OFFSET(0x16A5D2C0)
+#define GMOELMHCNEE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1757AB20)
+#define GMOELMHCNEE_CTOR_OFFSET UNITYSDK_OFFSET(0x17579100)
+#define GMOELMHCNEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175791B0)
+#define GMOELMHCNEE__ONTASKBEGIN_G___ADDWEAK_1_0_OFFSET UNITYSDK_OFFSET(0x1757A8D0)
 
-inline static constexpr unsigned int GMOELMHCNEE_TypeDefinitionIndex = 55993;
+inline static constexpr unsigned int GMOELMHCNEE_TypeDefinitionIndex = 57122;
 
 	class GMOELMHCNEE
 	{
@@ -20,7 +20,7 @@ inline static constexpr unsigned int GMOELMHCNEE_TypeDefinitionIndex = 55993;
 		::System::Collections::Generic::List_1<::RPG::GameCore::AttackDamageType>* DOIMPKLDJFO; // 0x28
 		static ::System::Collections::Generic::List_1<::RPG::GameCore::AttackDamageType>** StaticGet_BKJPPNCGPOD()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::GameCore::AttackDamageType>**)UnitySDK::FromName("", "GMOELMHCNEE")->GetStaticField(0x6D200);
+			return (::System::Collections::Generic::List_1<::RPG::GameCore::AttackDamageType>**)UnitySDK::FromName("", "GMOELMHCNEE")->GetStaticField(0x6C740);
 		}
 
 		// static const ::System::String* AHKFNMKDDAD; // 0x0
@@ -39,9 +39,9 @@ inline static constexpr unsigned int GMOELMHCNEE_TypeDefinitionIndex = 55993;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GMOELMHCNEE_ONTASKBEGIN_OFFSET))(this);
 		}
 
-		::System::Void _OnTaskBegin_g___AddWeak_1_0(::RPG::GameCore::AttackDamageType a1, ::GMOELMHCNEE___c__DisplayClass1_0 a2, ::System::Object* a3)
+		::System::Void _OnTaskBegin_g___AddWeak_1_0(::RPG::GameCore::AttackDamageType a1, ::GMOELMHCNEE___c__DisplayClass1_0 a2, ::GMOELMHCNEE___c__DisplayClass1_1 a3)
 		{
-			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::AttackDamageType, ::GMOELMHCNEE___c__DisplayClass1_0, ::System::Object*))((::PBYTE)hIl2Cpp + GMOELMHCNEE__ONTASKBEGIN_G___ADDWEAK_1_0_OFFSET))(this, a1, a2, a3);
+			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::AttackDamageType, ::GMOELMHCNEE___c__DisplayClass1_0, ::GMOELMHCNEE___c__DisplayClass1_1))((::PBYTE)hIl2Cpp + GMOELMHCNEE__ONTASKBEGIN_G___ADDWEAK_1_0_OFFSET))(this, a1, a2, a3);
 		}
 
 	};

@@ -4,11 +4,11 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_PERSTATEPARAMBEAT_CTOR_OFFSET UNITYSDK_OFFSET(0xE4F0F00)
+#define RPG_CLIENT_PERSTATEPARAMBEAT_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA7C30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PerStateParamBeat_TypeDefinitionIndex = 72781;
+	inline static constexpr unsigned int PerStateParamBeat_TypeDefinitionIndex = 73996;
 
 	class PerStateParamBeat : public ::System::Object
 	{

@@ -4,17 +4,17 @@
 class OCMFIOAJPLA;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OCMFIOAJPLA_COMPARETO_OFFSET UNITYSDK_OFFSET(0xC6759E0)
-#define OCMFIOAJPLA_CTOR_OFFSET UNITYSDK_OFFSET(0xC675A50)
+#define OCMFIOAJPLA_COMPARETO_OFFSET UNITYSDK_OFFSET(0xCE8EEA0)
+#define OCMFIOAJPLA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE8EF10)
 
-inline static constexpr unsigned int OCMFIOAJPLA_TypeDefinitionIndex = 64934;
+inline static constexpr unsigned int OCMFIOAJPLA_TypeDefinitionIndex = 66118;
 
 	class OCMFIOAJPLA : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::System::UInt32>* CEMHBIPFIBC; // 0x10
-		::System::UInt32 LLDCHLHNADA; // 0x18
-		::System::UInt32 PPDAGPPKEJD; // 0x1C
+		::System::UInt32 PPDAGPPKEJD; // 0x18
+		::System::UInt32 LLDCHLHNADA; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCMFIOAJPLA_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityHipplen
 {
-	inline static constexpr unsigned int ActivityHipplenGameStateType_TypeDefinitionIndex = 77859;
+	inline static constexpr unsigned int ActivityHipplenGameStateType_TypeDefinitionIndex = 79103;
 
 	enum class ActivityHipplenGameStateType : ::System::Int32
 	{

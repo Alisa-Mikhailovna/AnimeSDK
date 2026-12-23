@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LIGHTRATIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC099920)
+#define LIGHTRATIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC850560)
 
-inline static constexpr unsigned int LightRatioConfig_TypeDefinitionIndex = 48590;
+inline static constexpr unsigned int LightRatioConfig_TypeDefinitionIndex = 49436;
 
 	class LightRatioConfig : public ::UnityEngine::ScriptableObject
 	{

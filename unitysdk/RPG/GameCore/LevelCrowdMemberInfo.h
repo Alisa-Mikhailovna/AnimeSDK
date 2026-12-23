@@ -11,12 +11,12 @@ namespace RPG::GameCore { class LevelLookAtPositionInfo; }
 namespace RPG::GameCore { class LevelNPCPossessionInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELCROWDMEMBERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9EB0B0)
-#define RPG_GAMECORE_LEVELCROWDMEMBERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9EAA90)
+#define RPG_GAMECORE_LEVELCROWDMEMBERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F894D60)
+#define RPG_GAMECORE_LEVELCROWDMEMBERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F894740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelCrowdMemberInfo_TypeDefinitionIndex = 17447;
+	inline static constexpr unsigned int LevelCrowdMemberInfo_TypeDefinitionIndex = 18066;
 
 	class LevelCrowdMemberInfo : public ::RPG::GameCore::JsonConfig
 	{

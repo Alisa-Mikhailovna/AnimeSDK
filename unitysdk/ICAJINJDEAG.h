@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveEntityFromRelationGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ICAJINJDEAG_CTOR_OFFSET UNITYSDK_OFFSET(0x16DF3ED0)
-#define ICAJINJDEAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DF3F00)
+#define ICAJINJDEAG_CTOR_OFFSET UNITYSDK_OFFSET(0x17938030)
+#define ICAJINJDEAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17938060)
 
-inline static constexpr unsigned int ICAJINJDEAG_TypeDefinitionIndex = 56197;
+inline static constexpr unsigned int ICAJINJDEAG_TypeDefinitionIndex = 57326;
 
 	class ICAJINJDEAG
 	{

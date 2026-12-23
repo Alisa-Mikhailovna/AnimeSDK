@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MechCraftEffectType_TypeDefinitionIndex = 12054;
+	inline static constexpr unsigned int MechCraftEffectType_TypeDefinitionIndex = 12417;
 
 	enum class MechCraftEffectType : ::System::Int32
 	{

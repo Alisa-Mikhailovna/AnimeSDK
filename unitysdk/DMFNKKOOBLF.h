@@ -5,20 +5,20 @@
 namespace RPG::Client { class GridFightPhanionUniqueTraitEffect; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define DMFNKKOOBLF_CTOR_OFFSET UNITYSDK_OFFSET(0x10636440)
-#define DMFNKKOOBLF_FDAFLPCLCEJ_OFFSET UNITYSDK_OFFSET(0x106368C0)
-#define DMFNKKOOBLF_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0x10636490)
-#define DMFNKKOOBLF_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0x10636950)
-#define DMFNKKOOBLF_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0x106366F0)
+#define DMFNKKOOBLF_CTOR_OFFSET UNITYSDK_OFFSET(0x1169D770)
+#define DMFNKKOOBLF_FDAFLPCLCEJ_OFFSET UNITYSDK_OFFSET(0x1169DBF0)
+#define DMFNKKOOBLF_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0x1169D7C0)
+#define DMFNKKOOBLF_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0x1169DC80)
+#define DMFNKKOOBLF_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0x1169DA20)
 
-inline static constexpr unsigned int DMFNKKOOBLF_TypeDefinitionIndex = 67221;
+inline static constexpr unsigned int DMFNKKOOBLF_TypeDefinitionIndex = 68413;
 
 	class DMFNKKOOBLF : public ::BCILMJOBEAD
 	{
 	public:
 		::RPG::Client::GridFightPhanionUniqueTraitEffect* LBNBPMIFDHI; // 0x18
-		::System::UInt32 PEFGNHCHOAB; // 0x20
-		::System::UInt32 PGGCJPJPKLD; // 0x24
+		::System::UInt32 PGGCJPJPKLD; // 0x20
+		::System::UInt32 PEFGNHCHOAB; // 0x24
 		::System::Void _ctor(::RPG::Client::GridFightPhanionUniqueTraitEffect* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::GridFightPhanionUniqueTraitEffect*))((::PBYTE)hIl2Cpp + DMFNKKOOBLF_CTOR_OFFSET))(this, a1);

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TimeRewindOverlayMaterials; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TIMEREWINDOVERLAYMATERIALS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE37C00)
-#define RPG_GAMECORE_TIMEREWINDOVERLAYMATERIALS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE37AB0)
+#define RPG_GAMECORE_TIMEREWINDOVERLAYMATERIALS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE1BB0)
+#define RPG_GAMECORE_TIMEREWINDOVERLAYMATERIALS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE1A60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindOverlayMaterials_TypeDefinitionIndex = 17735;
+	inline static constexpr unsigned int TimeRewindOverlayMaterials_TypeDefinitionIndex = 18355;
 
 	class TimeRewindOverlayMaterials : public ::RPG::GameCore::JsonConfig
 	{

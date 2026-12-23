@@ -7,18 +7,18 @@ namespace RPG::Client { class GridFightGameModifier; }
 namespace RPG::Client { class GridFightPreparationEffectEvent; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define EOOAKOEBPBB_CTOR_OFFSET UNITYSDK_OFFSET(0x164DBC70)
-#define EOOAKOEBPBB_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0x164DB9B0)
-#define EOOAKOEBPBB_UPDATEADDITEM_OFFSET UNITYSDK_OFFSET(0x164DBB60)
-#define EOOAKOEBPBB_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0x164DBC00)
+#define EOOAKOEBPBB_CTOR_OFFSET UNITYSDK_OFFSET(0x16FB1710)
+#define EOOAKOEBPBB_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0x16FB1460)
+#define EOOAKOEBPBB_UPDATEADDITEM_OFFSET UNITYSDK_OFFSET(0x16FB1600)
+#define EOOAKOEBPBB_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0x16FB16A0)
 
-inline static constexpr unsigned int EOOAKOEBPBB_TypeDefinitionIndex = 66902;
+inline static constexpr unsigned int EOOAKOEBPBB_TypeDefinitionIndex = 68095;
 
 	class EOOAKOEBPBB : public ::RPG::Client::GridFightUpdateSummarizer
 	{
 	public:
-		::RPG::Client::GridFightGameModifier* GAJHLFGLCCK; // 0x10
-		::RPG::Client::GridFightPreparationEffectEvent* FEMHOGGGPIG; // 0x18
+		::RPG::Client::GridFightPreparationEffectEvent* FEMHOGGGPIG; // 0x10
+		::RPG::Client::GridFightGameModifier* GAJHLFGLCCK; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EOOAKOEBPBB_CTOR_OFFSET))(this);

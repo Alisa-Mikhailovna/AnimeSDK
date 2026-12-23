@@ -4,12 +4,12 @@
 class ECLKNNECNFK;
 namespace RPG::Client { class GridFightAugment; }
 
-#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDA66A50)
-#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C__DISPLAYCLASS12_0__UPDATE_B__0_OFFSET UNITYSDK_OFFSET(0xDA66D90)
+#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE3F1BD0)
+#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C__DISPLAYCLASS12_0__UPDATE_B__0_OFFSET UNITYSDK_OFFSET(0xE3F1F10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightAugmentInfo___c__DisplayClass12_0_TypeDefinitionIndex = 65827;
+	inline static constexpr unsigned int GridFightAugmentInfo___c__DisplayClass12_0_TypeDefinitionIndex = 67015;
 
 	class GridFightAugmentInfo___c__DisplayClass12_0 : public ::System::Object
 	{

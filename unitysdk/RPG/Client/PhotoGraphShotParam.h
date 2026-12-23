@@ -5,11 +5,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PHOTOGRAPHSHOTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE557D00)
+#define RPG_CLIENT_PHOTOGRAPHSHOTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEF0F110)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphShotParam_TypeDefinitionIndex = 62305;
+	inline static constexpr unsigned int PhotoGraphShotParam_TypeDefinitionIndex = 63466;
 
 	class PhotoGraphShotParam : public ::System::Object
 	{

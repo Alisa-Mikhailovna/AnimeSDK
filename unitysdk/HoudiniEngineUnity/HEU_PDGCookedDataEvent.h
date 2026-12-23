@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HOUDINIENGINEUNITY_HEU_PDGCOOKEDDATAEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1CADE000)
+#define HOUDINIENGINEUNITY_HEU_PDGCOOKEDDATAEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8F9980)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PDGCookedDataEvent_TypeDefinitionIndex = 41505;
+	inline static constexpr unsigned int HEU_PDGCookedDataEvent_TypeDefinitionIndex = 42163;
 
 	class HEU_PDGCookedDataEvent
 	{

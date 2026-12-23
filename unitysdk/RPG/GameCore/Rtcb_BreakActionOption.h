@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int Rtcb_BreakActionOption_TypeDefinitionIndex = 55114;
+	inline static constexpr unsigned int Rtcb_BreakActionOption_TypeDefinitionIndex = 56243;
 
 	enum class Rtcb_BreakActionOption : ::System::Int32
 	{

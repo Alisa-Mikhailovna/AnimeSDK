@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ChronicleLogicConnectionNodeConfig; }
 namespace RPG::GameCore { class ChronicleNodeConfig; }
 namespace RPG::GameCore { class MissionChronicleConfig; }
 
-#define RPG_GAMECORE_MISSIONCHRONICLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9E9C0)
-#define RPG_GAMECORE_MISSIONCHRONICLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA9E800)
+#define RPG_GAMECORE_MISSIONCHRONICLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F948C60)
+#define RPG_GAMECORE_MISSIONCHRONICLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F948AA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionChronicleConfig_TypeDefinitionIndex = 19166;
+	inline static constexpr unsigned int MissionChronicleConfig_TypeDefinitionIndex = 19787;
 
 	class MissionChronicleConfig : public ::RPG::GameCore::JsonConfig
 	{

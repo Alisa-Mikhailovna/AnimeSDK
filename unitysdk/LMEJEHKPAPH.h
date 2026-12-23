@@ -1,24 +1,24 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DMGLFMNEJGL;
 class LMEJEHKPAPH;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define LMEJEHKPAPH_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xC01C270)
-#define LMEJEHKPAPH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC01C5C0)
-#define LMEJEHKPAPH_CTOR_OFFSET UNITYSDK_OFFSET(0xC01C210)
-#define LMEJEHKPAPH_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xC01C220)
+#define LMEJEHKPAPH_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xC7887B0)
+#define LMEJEHKPAPH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC788B00)
+#define LMEJEHKPAPH_CTOR_OFFSET UNITYSDK_OFFSET(0xC788750)
+#define LMEJEHKPAPH_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xC788760)
 
-inline static constexpr unsigned int LMEJEHKPAPH_TypeDefinitionIndex = 69118;
+inline static constexpr unsigned int LMEJEHKPAPH_TypeDefinitionIndex = 70319;
 
 	class LMEJEHKPAPH : public ::System::Object
 	{
 	public:
 		static ::LMEJEHKPAPH** StaticGet_FMJPMFEDIJL()
 		{
-			return (::LMEJEHKPAPH**)UnitySDK::FromName("", "LMEJEHKPAPH")->GetStaticField(0x69910);
+			return (::LMEJEHKPAPH**)UnitySDK::FromName("", "LMEJEHKPAPH")->GetStaticField(0x6CDD0);
 		}
 
 		::System::Void _ctor()
@@ -36,9 +36,9 @@ inline static constexpr unsigned int LMEJEHKPAPH_TypeDefinitionIndex = 69118;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + LMEJEHKPAPH_JBIOGKPHKKC_OFFSET))(this);
 		}
 
-		::System::Object* BEJAJNEFHIB(::System::String* a1, ::DMGLFMNEJGL* a2)
+		::System::Object* BEJAJNEFHIB(::System::String* a1, ::RPG::Client::ITextProcessorContextProvider* a2)
 		{
-			return ((::System::Object*(*)(::PVOID, ::System::String*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + LMEJEHKPAPH_BEJAJNEFHIB_OFFSET))(this, a1, a2);
+			return ((::System::Object*(*)(::PVOID, ::System::String*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + LMEJEHKPAPH_BEJAJNEFHIB_OFFSET))(this, a1, a2);
 		}
 
 	};

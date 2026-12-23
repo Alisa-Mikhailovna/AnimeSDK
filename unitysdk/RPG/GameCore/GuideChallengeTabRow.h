@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GuideChallengeTabRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GUIDECHALLENGETABROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9622C0)
-#define RPG_GAMECORE_GUIDECHALLENGETABROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9618E0)
+#define RPG_GAMECORE_GUIDECHALLENGETABROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F83BF40)
+#define RPG_GAMECORE_GUIDECHALLENGETABROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F83B560)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GuideChallengeTabRow_TypeDefinitionIndex = 13456;
+	inline static constexpr unsigned int GuideChallengeTabRow_TypeDefinitionIndex = 13822;
 
 	class GuideChallengeTabRow : public ::System::Object
 	{
@@ -20,11 +20,11 @@ namespace RPG::GameCore
 		::System::String* IconPath; // 0x10
 		::System::String* ResBarKey; // 0x18
 		::RPG::Client::TextID Desc; // 0x20
-		::System::UInt32 IntroDataID; // 0x30
+		::System::UInt32 Priority; // 0x30
 		::RPG::GameCore::GuideChallengeType GuideType; // 0x34
-		::System::UInt32 ID; // 0x38
-		::System::UInt32 Priority; // 0x3C
-		::RPG::Client::TextID Name; // 0x40
+		::RPG::Client::TextID Name; // 0x38
+		::System::UInt32 IntroDataID; // 0x48
+		::System::UInt32 ID; // 0x4C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GUIDECHALLENGETABROW_CTOR_OFFSET))(this);

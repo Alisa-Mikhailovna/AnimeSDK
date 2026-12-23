@@ -6,10 +6,10 @@ class FCOEMCEDLNL;
 class HAELNJMDBMN;
 namespace System { class String; }
 
-#define HAELNJMDBMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E059360)
-#define HAELNJMDBMN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E059100)
+#define HAELNJMDBMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEDC540)
+#define HAELNJMDBMN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEDC2E0)
 
-inline static constexpr unsigned int HAELNJMDBMN_TypeDefinitionIndex = 14585;
+inline static constexpr unsigned int HAELNJMDBMN_TypeDefinitionIndex = 14951;
 
 	class HAELNJMDBMN : public ::System::Object
 	{

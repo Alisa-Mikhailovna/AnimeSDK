@@ -1,21 +1,21 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/MHDBCOLPEDF_GBNJNLGJMGJ.h"
+#include "unitysdk/MHDBCOLPEDF_IOAHMCFEKIE.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define MHDBCOLPEDF_ALMHPKHFPPI_OFFSET UNITYSDK_OFFSET(0xC1E3E80)
-#define MHDBCOLPEDF_BALHFHLBLPA_OFFSET UNITYSDK_OFFSET(0xC1E5FC0)
-#define MHDBCOLPEDF_BOHJLMADOMF_OFFSET UNITYSDK_OFFSET(0xC1E4AF0)
-#define MHDBCOLPEDF_GMBBMMFAJGE_OFFSET UNITYSDK_OFFSET(0xC1E4570)
-#define MHDBCOLPEDF_HPNGFLEFKEL_OFFSET UNITYSDK_OFFSET(0xC1E4B60)
-#define MHDBCOLPEDF_IHGLLMBBABJ_OFFSET UNITYSDK_OFFSET(0xC1E5950)
-#define MHDBCOLPEDF_MEIMHFNPMDM_OFFSET UNITYSDK_OFFSET(0xC1E3FB0)
-#define MHDBCOLPEDF_OCPEOPNNGNH_OFFSET UNITYSDK_OFFSET(0xC1E58C0)
+#define MHDBCOLPEDF_ALMHPKHFPPI_OFFSET UNITYSDK_OFFSET(0xC96C2D0)
+#define MHDBCOLPEDF_BALHFHLBLPA_OFFSET UNITYSDK_OFFSET(0xC96E410)
+#define MHDBCOLPEDF_BOHJLMADOMF_OFFSET UNITYSDK_OFFSET(0xC96CF40)
+#define MHDBCOLPEDF_GMBBMMFAJGE_OFFSET UNITYSDK_OFFSET(0xC96C9C0)
+#define MHDBCOLPEDF_HPNGFLEFKEL_OFFSET UNITYSDK_OFFSET(0xC96CFB0)
+#define MHDBCOLPEDF_IHGLLMBBABJ_OFFSET UNITYSDK_OFFSET(0xC96DDA0)
+#define MHDBCOLPEDF_MEIMHFNPMDM_OFFSET UNITYSDK_OFFSET(0xC96C400)
+#define MHDBCOLPEDF_OCPEOPNNGNH_OFFSET UNITYSDK_OFFSET(0xC96DD10)
 
-inline static constexpr unsigned int MHDBCOLPEDF_TypeDefinitionIndex = 61059;
+inline static constexpr unsigned int MHDBCOLPEDF_TypeDefinitionIndex = 62196;
 
 	class MHDBCOLPEDF : public ::System::Object
 	{
@@ -29,14 +29,14 @@ inline static constexpr unsigned int MHDBCOLPEDF_TypeDefinitionIndex = 61059;
 			return ((::System::Single(*)(::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + MHDBCOLPEDF_ALMHPKHFPPI_OFFSET))(a1, a2, a3);
 		}
 
-		static ::MHDBCOLPEDF_GBNJNLGJMGJ MEIMHFNPMDM(::UnityEngine::Transform* a1, ::UnityEngine::Quaternion a2, ::System::Single a3, ::UnityEngine::Vector3 a4, ::UnityEngine::Vector3 a5, ::System::Single a6, ::System::Boolean a7, ::System::Int32 a8)
+		static ::MHDBCOLPEDF_IOAHMCFEKIE MEIMHFNPMDM(::UnityEngine::Transform* a1, ::UnityEngine::Quaternion a2, ::System::Single a3, ::UnityEngine::Vector3 a4, ::UnityEngine::Vector3 a5, ::System::Single a6, ::System::Boolean a7, ::System::Int32 a8)
 		{
-			return ((::MHDBCOLPEDF_GBNJNLGJMGJ(*)(::UnityEngine::Transform*, ::UnityEngine::Quaternion, ::System::Single, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + MHDBCOLPEDF_MEIMHFNPMDM_OFFSET))(a1, a2, a3, a4, a5, a6, a7, a8);
+			return ((::MHDBCOLPEDF_IOAHMCFEKIE(*)(::UnityEngine::Transform*, ::UnityEngine::Quaternion, ::System::Single, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + MHDBCOLPEDF_MEIMHFNPMDM_OFFSET))(a1, a2, a3, a4, a5, a6, a7, a8);
 		}
 
-		static ::UnityEngine::Quaternion HPNGFLEFKEL(::UnityEngine::Transform* a1, ::UnityEngine::Quaternion a2, ::System::Single a3, ::UnityEngine::Vector3 a4, ::UnityEngine::Vector3 a5, ::System::Single a6, ::MHDBCOLPEDF_GBNJNLGJMGJ a7)
+		static ::UnityEngine::Quaternion HPNGFLEFKEL(::UnityEngine::Transform* a1, ::UnityEngine::Quaternion a2, ::System::Single a3, ::UnityEngine::Vector3 a4, ::UnityEngine::Vector3 a5, ::System::Single a6, ::MHDBCOLPEDF_IOAHMCFEKIE a7)
 		{
-			return ((::UnityEngine::Quaternion(*)(::UnityEngine::Transform*, ::UnityEngine::Quaternion, ::System::Single, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::MHDBCOLPEDF_GBNJNLGJMGJ))((::PBYTE)hIl2Cpp + MHDBCOLPEDF_HPNGFLEFKEL_OFFSET))(a1, a2, a3, a4, a5, a6, a7);
+			return ((::UnityEngine::Quaternion(*)(::UnityEngine::Transform*, ::UnityEngine::Quaternion, ::System::Single, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::System::Single, ::MHDBCOLPEDF_IOAHMCFEKIE))((::PBYTE)hIl2Cpp + MHDBCOLPEDF_HPNGFLEFKEL_OFFSET))(a1, a2, a3, a4, a5, a6, a7);
 		}
 
 		static ::System::Boolean GMBBMMFAJGE(::UnityEngine::Quaternion a1, ::UnityEngine::Quaternion a2, ::UnityEngine::Vector3 a3, ::UnityEngine::Vector3 a4, ::System::Single a5)

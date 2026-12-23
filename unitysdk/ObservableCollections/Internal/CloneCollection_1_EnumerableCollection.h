@@ -4,7 +4,7 @@
 
 namespace ObservableCollections::Internal
 {
-	inline static constexpr unsigned int CloneCollection_1_EnumerableCollection_TypeDefinitionIndex = 36813;
+	inline static constexpr unsigned int CloneCollection_1_EnumerableCollection_TypeDefinitionIndex = 10322;
 
 	template <typename T>
 	class CloneCollection_1_EnumerableCollection : public ::System::Object

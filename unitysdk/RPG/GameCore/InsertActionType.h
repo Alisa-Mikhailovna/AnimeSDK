@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InsertActionType_TypeDefinitionIndex = 18380;
+	inline static constexpr unsigned int InsertActionType_TypeDefinitionIndex = 19000;
 
 	enum class InsertActionType : ::System::Int32
 	{

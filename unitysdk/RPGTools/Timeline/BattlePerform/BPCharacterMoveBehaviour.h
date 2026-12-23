@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 namespace RPGTools::Timeline::BattlePerform { class BPCharacterMoveData; }
 
-#define RPGTOOLS_TIMELINE_BATTLEPERFORM_BPCHARACTERMOVEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF392E20)
-#define RPGTOOLS_TIMELINE_BATTLEPERFORM_BPCHARACTERMOVEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xF392D00)
+#define RPGTOOLS_TIMELINE_BATTLEPERFORM_BPCHARACTERMOVEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFD66D50)
+#define RPGTOOLS_TIMELINE_BATTLEPERFORM_BPCHARACTERMOVEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xFD66C30)
 
 namespace RPGTools::Timeline::BattlePerform
 {
-	inline static constexpr unsigned int BPCharacterMoveBehaviour_TypeDefinitionIndex = 49863;
+	inline static constexpr unsigned int BPCharacterMoveBehaviour_TypeDefinitionIndex = 50725;
 
 	class BPCharacterMoveBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

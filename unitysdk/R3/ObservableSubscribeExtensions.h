@@ -4,7 +4,7 @@
 
 namespace R3
 {
-	inline static constexpr unsigned int ObservableSubscribeExtensions_TypeDefinitionIndex = 36850;
+	inline static constexpr unsigned int ObservableSubscribeExtensions_TypeDefinitionIndex = 10387;
 
 	class ObservableSubscribeExtensions : public ::System::Object
 	{

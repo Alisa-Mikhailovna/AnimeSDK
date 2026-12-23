@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CPGEJLFBDNP_CTOR_OFFSET UNITYSDK_OFFSET(0xE620810)
+#define CPGEJLFBDNP_CTOR_OFFSET UNITYSDK_OFFSET(0xF303030)
 
-inline static constexpr unsigned int CPGEJLFBDNP_TypeDefinitionIndex = 84778;
+inline static constexpr unsigned int CPGEJLFBDNP_TypeDefinitionIndex = 87450;
 
 	class CPGEJLFBDNP : public ::System::Object
 	{

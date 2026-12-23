@@ -4,19 +4,19 @@ namespace RPG::GameCore { class SetCharLightToEntityDir; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define PFAGPGKAHHN_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAE4090)
-#define PFAGPGKAHHN_CTOR_OFFSET UNITYSDK_OFFSET(0xCAE3350)
-#define PFAGPGKAHHN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCAE3380)
-#define PFAGPGKAHHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAE33C0)
+#define PFAGPGKAHHN_CCTOR_OFFSET UNITYSDK_OFFSET(0xD333DD0)
+#define PFAGPGKAHHN_CTOR_OFFSET UNITYSDK_OFFSET(0xD3330C0)
+#define PFAGPGKAHHN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD3330F0)
+#define PFAGPGKAHHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD333130)
 
-inline static constexpr unsigned int PFAGPGKAHHN_TypeDefinitionIndex = 54383;
+inline static constexpr unsigned int PFAGPGKAHHN_TypeDefinitionIndex = 55512;
 
 	class PFAGPGKAHHN
 	{
 	public:
 		static ::System::String** StaticGet_FJFEBMKPGLO()
 		{
-			return (::System::String**)UnitySDK::FromName("", "PFAGPGKAHHN")->GetStaticField(0x672D0);
+			return (::System::String**)UnitySDK::FromName("", "PFAGPGKAHHN")->GetStaticField(0x3C310);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetCharLightToEntityDir* a2)

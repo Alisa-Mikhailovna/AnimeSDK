@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class AdventureAudioManager; }
 
-#define RPG_CLIENT_ADVENTUREAUDIOMANAGER___C__DISPLAYCLASS90_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCF2E490)
-#define RPG_CLIENT_ADVENTUREAUDIOMANAGER___C__DISPLAYCLASS90_0___ONOPENCHEST_B__0_OFFSET UNITYSDK_OFFSET(0xCF308D0)
+#define RPG_CLIENT_ADVENTUREAUDIOMANAGER___C__DISPLAYCLASS90_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD81DF50)
+#define RPG_CLIENT_ADVENTUREAUDIOMANAGER___C__DISPLAYCLASS90_0___ONOPENCHEST_B__0_OFFSET UNITYSDK_OFFSET(0xD8203C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventureAudioManager___c__DisplayClass90_0_TypeDefinitionIndex = 61779;
+	inline static constexpr unsigned int AdventureAudioManager___c__DisplayClass90_0_TypeDefinitionIndex = 62933;
 
 	class AdventureAudioManager___c__DisplayClass90_0 : public ::System::Object
 	{

@@ -5,18 +5,18 @@
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_LITTLEGAME_CHIMERATURNBASEDSTAGECHANGECOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xDE77C30)
-#define RPG_CLIENT_LITTLEGAME_CHIMERATURNBASEDSTAGECHANGECOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0xDE77BE0)
+#define RPG_CLIENT_LITTLEGAME_CHIMERATURNBASEDSTAGECHANGECOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xE831640)
+#define RPG_CLIENT_LITTLEGAME_CHIMERATURNBASEDSTAGECHANGECOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0xE8315F0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ChimeraTurnBasedStageChangeCommand_TypeDefinitionIndex = 78968;
+	inline static constexpr unsigned int ChimeraTurnBasedStageChangeCommand_TypeDefinitionIndex = 80213;
 
 	class ChimeraTurnBasedStageChangeCommand : public ::System::Object
 	{
 	public:
-		::System::UInt32 _TurnIndex; // 0x10
-		::RPG::GameCore::ChimeraTurnBasedStage NewStage; // 0x14
+		::RPG::GameCore::ChimeraTurnBasedStage NewStage; // 0x10
+		::System::UInt32 _TurnIndex; // 0x14
 		::System::Void _ctor(::RPG::GameCore::ChimeraTurnBasedStage a1, ::System::UInt32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ChimeraTurnBasedStage, ::System::UInt32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_CHIMERATURNBASEDSTAGECHANGECOMMAND_CTOR_OFFSET))(this, a1, a2);

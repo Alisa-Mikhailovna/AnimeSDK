@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TargetTimeSlow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TARGETTIMESLOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE23CD0)
-#define RPG_GAMECORE_TARGETTIMESLOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE23D80)
-#define RPG_GAMECORE_TARGETTIMESLOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE23C00)
+#define RPG_GAMECORE_TARGETTIMESLOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCCDC30)
+#define RPG_GAMECORE_TARGETTIMESLOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCCDCE0)
+#define RPG_GAMECORE_TARGETTIMESLOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCCDB60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetTimeSlow_TypeDefinitionIndex = 23544;
+	inline static constexpr unsigned int TargetTimeSlow_TypeDefinitionIndex = 24192;
 
 	class TargetTimeSlow : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class RuntimeGroupInfo; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GCICBJENBEH_CTOR_OFFSET UNITYSDK_OFFSET(0x168B1FB0)
+#define GCICBJENBEH_CTOR_OFFSET UNITYSDK_OFFSET(0x173F9AB0)
 
-inline static constexpr unsigned int GCICBJENBEH_TypeDefinitionIndex = 48183;
+inline static constexpr unsigned int GCICBJENBEH_TypeDefinitionIndex = 49029;
 
 	class GCICBJENBEH : public ::System::Object
 	{

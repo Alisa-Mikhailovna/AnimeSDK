@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HitBoxType_TypeDefinitionIndex = 58077;
+	inline static constexpr unsigned int HitBoxType_TypeDefinitionIndex = 59208;
 
 	enum class HitBoxType : ::System::Byte
 	{

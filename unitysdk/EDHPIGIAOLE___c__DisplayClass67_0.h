@@ -4,10 +4,10 @@
 class KDFFHMDFALG;
 namespace System { class String; }
 
-#define EDHPIGIAOLE___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0x140DAEA0)
-#define EDHPIGIAOLE___C__DISPLAYCLASS67_0___STARTMOVEIMPV2_B__0_OFFSET UNITYSDK_OFFSET(0x140DB4C0)
+#define EDHPIGIAOLE___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0x15D06880)
+#define EDHPIGIAOLE___C__DISPLAYCLASS67_0___STARTMOVEIMPV2_B__0_OFFSET UNITYSDK_OFFSET(0x15D06E90)
 
-inline static constexpr unsigned int EDHPIGIAOLE___c__DisplayClass67_0_TypeDefinitionIndex = 58640;
+inline static constexpr unsigned int EDHPIGIAOLE___c__DisplayClass67_0_TypeDefinitionIndex = 59771;
 
 	class EDHPIGIAOLE___c__DisplayClass67_0 : public ::System::Object
 	{

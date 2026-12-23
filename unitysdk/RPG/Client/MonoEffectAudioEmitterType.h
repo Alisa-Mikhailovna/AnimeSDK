@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectAudioEmitterType_TypeDefinitionIndex = 71997;
+	inline static constexpr unsigned int MonoEffectAudioEmitterType_TypeDefinitionIndex = 73210;
 
 	enum class MonoEffectAudioEmitterType : ::System::Int32
 	{

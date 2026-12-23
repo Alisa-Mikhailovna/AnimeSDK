@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KDNNNPMJINB;
 
-#define KDNNNPMJINB___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6ED0A0)
-#define KDNNNPMJINB___C__DISPLAYCLASS5_0__ITERATEAFFECTEDCELLS_B__0_OFFSET UNITYSDK_OFFSET(0x1D6ED0B0)
+#define KDNNNPMJINB___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E530020)
+#define KDNNNPMJINB___C__DISPLAYCLASS5_0__ITERATEAFFECTEDCELLS_B__0_OFFSET UNITYSDK_OFFSET(0x1E530030)
 
-inline static constexpr unsigned int KDNNNPMJINB___c__DisplayClass5_0_TypeDefinitionIndex = 42757;
+inline static constexpr unsigned int KDNNNPMJINB___c__DisplayClass5_0_TypeDefinitionIndex = 43402;
 
 	class KDNNNPMJINB___c__DisplayClass5_0 : public ::System::Object
 	{

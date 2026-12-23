@@ -6,23 +6,23 @@ namespace RPG::Client { class MonoLoopedRotaion; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class MonoBehaviour; }
 
-#define BBGGEMHCPHD_CTOR_OFFSET UNITYSDK_OFFSET(0x16D0E3A0)
-#define BBGGEMHCPHD_DOOGHKLOJIO_OFFSET UNITYSDK_OFFSET(0x16D0D730)
-#define BBGGEMHCPHD_HBOHKIPCHHE_OFFSET UNITYSDK_OFFSET(0x16D0D6E0)
-#define BBGGEMHCPHD_HPNDIIPEFLJ_OFFSET UNITYSDK_OFFSET(0x16D0D690)
-#define BBGGEMHCPHD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16D0D350)
+#define BBGGEMHCPHD_CTOR_OFFSET UNITYSDK_OFFSET(0x1796BC80)
+#define BBGGEMHCPHD_DOOGHKLOJIO_OFFSET UNITYSDK_OFFSET(0x1796B010)
+#define BBGGEMHCPHD_HBOHKIPCHHE_OFFSET UNITYSDK_OFFSET(0x1796AFC0)
+#define BBGGEMHCPHD_HPNDIIPEFLJ_OFFSET UNITYSDK_OFFSET(0x1796AF70)
+#define BBGGEMHCPHD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1796AC30)
 
-inline static constexpr unsigned int BBGGEMHCPHD_TypeDefinitionIndex = 72341;
+inline static constexpr unsigned int BBGGEMHCPHD_TypeDefinitionIndex = 73556;
 
 	class BBGGEMHCPHD : public ::RPG::Client::BehaviorBase
 	{
 	public:
 		::RPG::Client::MonoLoopedRotaion* HMHMGLCEALK; // 0x18
 		::UnityEngine::GameObject* JPCMHJPCJLP; // 0x20
-		::System::Single JKFCIKKAJCC; // 0x28
-		::System::Single LAFPNEPFKLG; // 0x2C
-		::UnityEngine::Vector3 HPCHCEFOKJB; // 0x30
-		::System::Single PGMIOKKLHIE; // 0x3C
+		::System::Single LAFPNEPFKLG; // 0x28
+		::System::Single JKFCIKKAJCC; // 0x2C
+		::System::Single PGMIOKKLHIE; // 0x30
+		::UnityEngine::Vector3 HPCHCEFOKJB; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BBGGEMHCPHD_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int MovieAchievementType_TypeDefinitionIndex = 43356;
+	inline static constexpr unsigned int MovieAchievementType_TypeDefinitionIndex = 44004;
 
 	enum class MovieAchievementType : ::System::Int32
 	{

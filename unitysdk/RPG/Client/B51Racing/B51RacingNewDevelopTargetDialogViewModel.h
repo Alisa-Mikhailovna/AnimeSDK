@@ -6,19 +6,19 @@ class MINFEAKALGE;
 namespace RPG::Client::B51Racing { class B51RacingDevelopValueIconListViewModel; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_B51RACING_B51RACINGNEWDEVELOPTARGETDIALOGVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD112B70)
+#define RPG_CLIENT_B51RACING_B51RACINGNEWDEVELOPTARGETDIALOGVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD9B2C20)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingNewDevelopTargetDialogViewModel_TypeDefinitionIndex = 84808;
+	inline static constexpr unsigned int B51RacingNewDevelopTargetDialogViewModel_TypeDefinitionIndex = 87480;
 
 	class B51RacingNewDevelopTargetDialogViewModel : public ::System::Object
 	{
 	public:
 		::MINFEAKALGE* SkillConfig; // 0x10
-		::KIIGKJKMCHP* PartConfig; // 0x18
-		::System::Action* OnClose; // 0x20
-		::RPG::Client::B51Racing::B51RacingDevelopValueIconListViewModel* PartRequireStatIconList; // 0x28
+		::RPG::Client::B51Racing::B51RacingDevelopValueIconListViewModel* PartRequireStatIconList; // 0x18
+		::KIIGKJKMCHP* PartConfig; // 0x20
+		::System::Action* OnClose; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_B51RACING_B51RACINGNEWDEVELOPTARGETDIALOGVIEWMODEL_CTOR_OFFSET))(this);

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FormationTargetDistanceConfig; }
 
-#define RPG_GAMECORE_FORMATIONTARGETDISTANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F64B0)
-#define RPG_GAMECORE_FORMATIONTARGETDISTANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F6330)
+#define RPG_GAMECORE_FORMATIONTARGETDISTANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78BBB0)
+#define RPG_GAMECORE_FORMATIONTARGETDISTANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78BA30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FormationTargetDistanceConfig_TypeDefinitionIndex = 18364;
+	inline static constexpr unsigned int FormationTargetDistanceConfig_TypeDefinitionIndex = 18984;
 
 	class FormationTargetDistanceConfig : public ::RPG::GameCore::JsonConfig
 	{

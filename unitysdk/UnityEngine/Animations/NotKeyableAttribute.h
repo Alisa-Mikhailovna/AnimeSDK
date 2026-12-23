@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Animations
 {
-	inline static constexpr unsigned int NotKeyableAttribute_TypeDefinitionIndex = 5752;
+	inline static constexpr unsigned int NotKeyableAttribute_TypeDefinitionIndex = 5765;
 
 	class NotKeyableAttribute : public ::System::Attribute
 	{

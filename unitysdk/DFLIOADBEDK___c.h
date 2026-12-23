@@ -4,18 +4,18 @@
 class DFLIOADBEDK;
 namespace System { class Object; }
 
-#define DFLIOADBEDK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4816C0)
-#define DFLIOADBEDK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F481700)
-#define DFLIOADBEDK___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F481710)
+#define DFLIOADBEDK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2034F320)
+#define DFLIOADBEDK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2034F360)
+#define DFLIOADBEDK___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x2034F370)
 
-inline static constexpr unsigned int DFLIOADBEDK___c_TypeDefinitionIndex = 28507;
+inline static constexpr unsigned int DFLIOADBEDK___c_TypeDefinitionIndex = 29227;
 
 	class DFLIOADBEDK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2DCD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A470);
 		}
 
 		static ::System::Void _cctor()

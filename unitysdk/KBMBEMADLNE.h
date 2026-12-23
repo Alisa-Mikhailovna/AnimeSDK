@@ -4,10 +4,10 @@
 class JFMOKAKOEEJ;
 namespace RPG::GameCore { class ItemDisplaySortNewRow; }
 
-#define KBMBEMADLNE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBBA8CF0)
-#define KBMBEMADLNE_CTOR_OFFSET UNITYSDK_OFFSET(0xBBA8DA0)
+#define KBMBEMADLNE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC28CF10)
+#define KBMBEMADLNE_CTOR_OFFSET UNITYSDK_OFFSET(0xC28CFD0)
 
-inline static constexpr unsigned int KBMBEMADLNE_TypeDefinitionIndex = 67668;
+inline static constexpr unsigned int KBMBEMADLNE_TypeDefinitionIndex = 68860;
 
 	class KBMBEMADLNE : public ::System::Object
 	{

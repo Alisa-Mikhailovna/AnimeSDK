@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class ILJDILDNADJ;
 
-#define ILJDILDNADJ___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17495220)
-#define ILJDILDNADJ___C__DISPLAYCLASS26_0___PLAYROGUETOURNFADE_B__0_OFFSET UNITYSDK_OFFSET(0x17496360)
+#define ILJDILDNADJ___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE69750)
+#define ILJDILDNADJ___C__DISPLAYCLASS26_0___PLAYROGUETOURNFADE_B__0_OFFSET UNITYSDK_OFFSET(0xBE6A880)
 
-inline static constexpr unsigned int ILJDILDNADJ___c__DisplayClass26_0_TypeDefinitionIndex = 74307;
+inline static constexpr unsigned int ILJDILDNADJ___c__DisplayClass26_0_TypeDefinitionIndex = 75517;
 
 	class ILJDILDNADJ___c__DisplayClass26_0 : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSelectSkillEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GDDMEFKNGBB_CTOR_OFFSET UNITYSDK_OFFSET(0x168CD0B0)
-#define GDDMEFKNGBB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x168CD0E0)
+#define GDDMEFKNGBB_CTOR_OFFSET UNITYSDK_OFFSET(0x17415CC0)
+#define GDDMEFKNGBB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17415CF0)
 
-inline static constexpr unsigned int GDDMEFKNGBB_TypeDefinitionIndex = 55729;
+inline static constexpr unsigned int GDDMEFKNGBB_TypeDefinitionIndex = 56858;
 
 	class GDDMEFKNGBB
 	{

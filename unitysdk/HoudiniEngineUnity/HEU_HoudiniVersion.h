@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HOUDINIENGINEUNITY_HEU_HOUDINIVERSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1CAB4A00)
+#define HOUDINIENGINEUNITY_HEU_HOUDINIVERSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8D03A0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_HoudiniVersion_TypeDefinitionIndex = 41500;
+	inline static constexpr unsigned int HEU_HoudiniVersion_TypeDefinitionIndex = 42158;
 
 	class HEU_HoudiniVersion : public ::System::Object
 	{

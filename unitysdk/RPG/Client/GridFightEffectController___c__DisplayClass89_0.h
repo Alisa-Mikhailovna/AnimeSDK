@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightEffectController; }
 namespace RPG::Client { class GridFightUpgradeRefreshEffect; }
 
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS89_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB7960)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS89_0___PLAYUPGRADEREFRESHEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDAB7970)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS89_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE43CC50)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS89_0___PLAYUPGRADEREFRESHEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE441290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass89_0_TypeDefinitionIndex = 66001;
+	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass89_0_TypeDefinitionIndex = 67189;
 
 	class GridFightEffectController___c__DisplayClass89_0 : public ::System::Object
 	{

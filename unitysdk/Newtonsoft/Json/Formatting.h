@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int Formatting_TypeDefinitionIndex = 9592;
+	inline static constexpr unsigned int Formatting_TypeDefinitionIndex = 9721;
 
 	enum class Formatting : ::System::Int32
 	{

@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine::ProBuilder { class WingedEdge; }
 
-#define UNITYENGINE_PROBUILDER_WINGEDEDGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2054C3B0)
-#define UNITYENGINE_PROBUILDER_WINGEDEDGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2054C3F0)
-#define UNITYENGINE_PROBUILDER_WINGEDEDGE___C__SORTCOMMONINDEXESBYADJACENCY_B__32_1_OFFSET UNITYSDK_OFFSET(0x2054C400)
-#define UNITYENGINE_PROBUILDER_WINGEDEDGE___C__SORTCOMMONINDEXESBYADJACENCY_B__32_2_OFFSET UNITYSDK_OFFSET(0x2054C420)
+#define UNITYENGINE_PROBUILDER_WINGEDEDGE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x21443960)
+#define UNITYENGINE_PROBUILDER_WINGEDEDGE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x214439A0)
+#define UNITYENGINE_PROBUILDER_WINGEDEDGE___C__SORTCOMMONINDEXESBYADJACENCY_B__32_1_OFFSET UNITYSDK_OFFSET(0x214439B0)
+#define UNITYENGINE_PROBUILDER_WINGEDEDGE___C__SORTCOMMONINDEXESBYADJACENCY_B__32_2_OFFSET UNITYSDK_OFFSET(0x214439D0)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int WingedEdge___c_TypeDefinitionIndex = 45530;
+	inline static constexpr unsigned int WingedEdge___c_TypeDefinitionIndex = 46358;
 
 	class WingedEdge___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::UnityEngine::ProBuilder::Edge, ::System::Int32>** StaticGet___9__32_2()
+		{
+			return (::System::Func_2<::UnityEngine::ProBuilder::Edge, ::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x479A0);
+		}
+
 		static ::System::Func_2<::UnityEngine::ProBuilder::WingedEdge*, ::UnityEngine::ProBuilder::Edge>** StaticGet___9__32_1()
 		{
-			return (::System::Func_2<::UnityEngine::ProBuilder::WingedEdge*, ::UnityEngine::ProBuilder::Edge>**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x69FC0);
+			return (::System::Func_2<::UnityEngine::ProBuilder::WingedEdge*, ::UnityEngine::ProBuilder::Edge>**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x479A8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x69FC8);
-		}
-
-		static ::System::Func_2<::UnityEngine::ProBuilder::Edge, ::System::Int32>** StaticGet___9__32_2()
-		{
-			return (::System::Func_2<::UnityEngine::ProBuilder::Edge, ::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x69FD0);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.ProBuilder", "<>c")->GetStaticField(0x479B0);
 		}
 
 		static ::System::Void _cctor()

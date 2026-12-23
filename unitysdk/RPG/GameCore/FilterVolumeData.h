@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FilterVolumeData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FILTERVOLUMEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B3E60)
-#define RPG_GAMECORE_FILTERVOLUMEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8B3C70)
+#define RPG_GAMECORE_FILTERVOLUMEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F748C80)
+#define RPG_GAMECORE_FILTERVOLUMEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F748A90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FilterVolumeData_TypeDefinitionIndex = 19341;
+	inline static constexpr unsigned int FilterVolumeData_TypeDefinitionIndex = 19968;
 
 	class FilterVolumeData : public ::RPG::GameCore::JsonConfig
 	{

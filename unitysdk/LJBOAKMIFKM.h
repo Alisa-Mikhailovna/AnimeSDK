@@ -5,10 +5,10 @@ namespace RPG::GameCore { class AddBehaviorFlagForModifier; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define LJBOAKMIFKM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF7C610)
-#define LJBOAKMIFKM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF7C640)
+#define LJBOAKMIFKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6DCE00)
+#define LJBOAKMIFKM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6DCE30)
 
-inline static constexpr unsigned int LJBOAKMIFKM_TypeDefinitionIndex = 56358;
+inline static constexpr unsigned int LJBOAKMIFKM_TypeDefinitionIndex = 57487;
 
 	class LJBOAKMIFKM
 	{

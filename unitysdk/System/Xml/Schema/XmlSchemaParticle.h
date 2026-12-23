@@ -5,10 +5,10 @@
 #include "unitysdk/System/Decimal.h"
 namespace System::Xml::Schema { class XmlSchemaParticle; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAPARTICLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20198AD0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAPARTICLE_CTOR_OFFSET UNITYSDK_OFFSET(0x201961A0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAPARTICLE_SET_MAXOCCURS_OFFSET UNITYSDK_OFFSET(0x20196ED0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAPARTICLE_SET_MINOCCURS_OFFSET UNITYSDK_OFFSET(0x20196D10)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAPARTICLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x21093F90)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAPARTICLE_CTOR_OFFSET UNITYSDK_OFFSET(0x21091680)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAPARTICLE_SET_MAXOCCURS_OFFSET UNITYSDK_OFFSET(0x210923B0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAPARTICLE_SET_MINOCCURS_OFFSET UNITYSDK_OFFSET(0x210921F0)
 
 namespace System::Xml::Schema
 {
@@ -17,12 +17,12 @@ namespace System::Xml::Schema
 	class XmlSchemaParticle : public ::System::Xml::Schema::XmlSchemaAnnotated
 	{
 	public:
-		::System::Decimal maxOccurs; // 0x10
+		::System::Decimal minOccurs; // 0x10
 		::System::Xml::Schema::XmlSchemaParticle_Occurs flags; // 0x20
-		::System::Decimal minOccurs; // 0x24
+		::System::Decimal maxOccurs; // 0x24
 		static ::System::Xml::Schema::XmlSchemaParticle** StaticGet_Empty()
 		{
-			return (::System::Xml::Schema::XmlSchemaParticle**)UnitySDK::FromName("System.Xml.Schema", "XmlSchemaParticle")->GetStaticField(0x2F810);
+			return (::System::Xml::Schema::XmlSchemaParticle**)UnitySDK::FromName("System.Xml.Schema", "XmlSchemaParticle")->GetStaticField(0x30EE0);
 		}
 
 		::System::Void _ctor()

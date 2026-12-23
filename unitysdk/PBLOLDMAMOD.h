@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/RogueBlackboardResultHandleTime.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PBLOLDMAMOD_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F9420)
-#define PBLOLDMAMOD_GET_HANDLETIME_OFFSET UNITYSDK_OFFSET(0xC8F9430)
+#define PBLOLDMAMOD_CTOR_OFFSET UNITYSDK_OFFSET(0xD1087A0)
+#define PBLOLDMAMOD_GET_HANDLETIME_OFFSET UNITYSDK_OFFSET(0xD1087B0)
 
-inline static constexpr unsigned int PBLOLDMAMOD_TypeDefinitionIndex = 69071;
+inline static constexpr unsigned int PBLOLDMAMOD_TypeDefinitionIndex = 70272;
 
 	class PBLOLDMAMOD : public ::System::Attribute
 	{

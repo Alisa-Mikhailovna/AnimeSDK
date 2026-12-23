@@ -4,11 +4,10 @@
 class BHJEBMOOJED;
 namespace System { class Object; }
 
-#define CJIFOFPHIJO___C__DISPLAYCLASS1_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDB894E0)
+#define CJIFOFPHIJO___C__DISPLAYCLASS1_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE587590)
 
-inline static constexpr unsigned int CJIFOFPHIJO___c__DisplayClass1_1_TypeDefinitionIndex = 77283;
+inline static constexpr unsigned int CJIFOFPHIJO___c__DisplayClass1_1_TypeDefinitionIndex = 78527;
 
-	template <typename T>
 	class CJIFOFPHIJO___c__DisplayClass1_1 : public ::System::Object
 	{
 	public:

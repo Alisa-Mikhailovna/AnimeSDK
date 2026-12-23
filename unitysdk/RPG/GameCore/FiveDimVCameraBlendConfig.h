@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimVCameraBlendConfig; }
 namespace RPG::GameCore { class FloatCurve; }
 
-#define RPG_GAMECORE_FIVEDIMVCAMERABLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EC9C0)
-#define RPG_GAMECORE_FIVEDIMVCAMERABLENDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8EA6B0)
+#define RPG_GAMECORE_FIVEDIMVCAMERABLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F781E90)
+#define RPG_GAMECORE_FIVEDIMVCAMERABLENDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F77FB80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimVCameraBlendConfig_TypeDefinitionIndex = 18777;
+	inline static constexpr unsigned int FiveDimVCameraBlendConfig_TypeDefinitionIndex = 19397;
 
 	class FiveDimVCameraBlendConfig : public ::RPG::GameCore::JsonConfig
 	{

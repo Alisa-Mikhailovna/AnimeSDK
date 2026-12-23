@@ -4,10 +4,10 @@
 class OOLJJHMLHBH;
 namespace RPG::Client { class RogueTournBuildRefShareCodeDataItem; }
 
-#define GMPEFHMBKMD_CTOR_OFFSET UNITYSDK_OFFSET(0x16A5F410)
-#define GMPEFHMBKMD_FNCNMCEOALF_OFFSET UNITYSDK_OFFSET(0x16A5F240)
+#define GMPEFHMBKMD_CTOR_OFFSET UNITYSDK_OFFSET(0x1757CA30)
+#define GMPEFHMBKMD_FNCNMCEOALF_OFFSET UNITYSDK_OFFSET(0x1757C850)
 
-inline static constexpr unsigned int GMPEFHMBKMD_TypeDefinitionIndex = 69503;
+inline static constexpr unsigned int GMPEFHMBKMD_TypeDefinitionIndex = 70704;
 
 	class GMPEFHMBKMD : public ::System::Object
 	{

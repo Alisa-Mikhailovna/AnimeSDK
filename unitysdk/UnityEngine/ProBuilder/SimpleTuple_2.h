@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int SimpleTuple_2_TypeDefinitionIndex = 45510;
+	inline static constexpr unsigned int SimpleTuple_2_TypeDefinitionIndex = 46338;
 
 	template <typename T1, typename T2>
 	struct alignas(8) SimpleTuple_2

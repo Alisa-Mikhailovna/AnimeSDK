@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SilverWolf999UltraSkillUIState_TypeDefinitionIndex = 25178;
+	inline static constexpr unsigned int SilverWolf999UltraSkillUIState_TypeDefinitionIndex = 25835;
 
 	enum class SilverWolf999UltraSkillUIState : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ISUNMANAGEDATTRIBUTE_AC92DA0118667625_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F8460)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ISUNMANAGEDATTRIBUTE_AC92DA0118667625_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83C3C0)
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int IsUnmanagedAttribute_AC92DA0118667625_TypeDefinitionIndex = 37014;
+	inline static constexpr unsigned int IsUnmanagedAttribute_AC92DA0118667625_TypeDefinitionIndex = 37674;
 
 	class IsUnmanagedAttribute_AC92DA0118667625 : public ::System::Attribute
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ST_ByInAttackAngle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KIMOBGCPCDC_CTOR_OFFSET UNITYSDK_OFFSET(0xBCCC260)
-#define KIMOBGCPCDC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBCCC350)
+#define KIMOBGCPCDC_CTOR_OFFSET UNITYSDK_OFFSET(0xC3C4740)
+#define KIMOBGCPCDC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3C4830)
 
-inline static constexpr unsigned int KIMOBGCPCDC_TypeDefinitionIndex = 53304;
+inline static constexpr unsigned int KIMOBGCPCDC_TypeDefinitionIndex = 54417;
 
 	class KIMOBGCPCDC
 	{

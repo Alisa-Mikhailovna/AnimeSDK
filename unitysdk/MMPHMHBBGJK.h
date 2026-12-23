@@ -6,18 +6,17 @@
 class FCOEMCEDLNL;
 class MMPHMHBBGJK;
 
-#define MMPHMHBBGJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E78A0)
-#define MMPHMHBBGJK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3E76C0)
+#define MMPHMHBBGJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F27C5E0)
+#define MMPHMHBBGJK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F27C400)
 
-inline static constexpr unsigned int MMPHMHBBGJK_TypeDefinitionIndex = 11576;
+inline static constexpr unsigned int MMPHMHBBGJK_TypeDefinitionIndex = 11939;
 
 	class MMPHMHBBGJK : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* MDEBFIFOKHH; // 0x10
-		::System::UInt32 ACCJKGEKHKP; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID GPNOCGKJJCG; // 0x20
+		::RPG::Client::TextID GPNOCGKJJCG; // 0x18
+		::System::UInt32 ACCJKGEKHKP; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMPHMHBBGJK_CTOR_OFFSET))(this);

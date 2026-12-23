@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattlePerformActorCreateType_TypeDefinitionIndex = 25223;
+	inline static constexpr unsigned int BattlePerformActorCreateType_TypeDefinitionIndex = 25880;
 
 	enum class BattlePerformActorCreateType : ::System::Int32
 	{

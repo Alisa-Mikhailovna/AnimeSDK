@@ -8,7 +8,7 @@ namespace System { class String; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NpcBodyEyeConfig_TypeDefinitionIndex = 61335;
+	inline static constexpr unsigned int NpcBodyEyeConfig_TypeDefinitionIndex = 62472;
 
 	struct alignas(8) NpcBodyEyeConfig
 	{

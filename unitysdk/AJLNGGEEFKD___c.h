@@ -4,18 +4,18 @@
 class AJLNGGEEFKD;
 namespace System { class Object; }
 
-#define AJLNGGEEFKD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F680420)
-#define AJLNGGEEFKD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F680450)
-#define AJLNGGEEFKD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F680460)
+#define AJLNGGEEFKD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2054AA90)
+#define AJLNGGEEFKD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2054AAC0)
+#define AJLNGGEEFKD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2054AAD0)
 
-inline static constexpr unsigned int AJLNGGEEFKD___c_TypeDefinitionIndex = 25872;
+inline static constexpr unsigned int AJLNGGEEFKD___c_TypeDefinitionIndex = 26530;
 
 	class AJLNGGEEFKD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DA50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2C190);
 		}
 
 		static ::System::Void _cctor()

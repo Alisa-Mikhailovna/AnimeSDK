@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ManikinAvatarConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MANIKINAVATARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA42010)
-#define RPG_GAMECORE_MANIKINAVATARCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA41F40)
+#define RPG_GAMECORE_MANIKINAVATARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8EC4C0)
+#define RPG_GAMECORE_MANIKINAVATARCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8EC3F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ManikinAvatarConfig_TypeDefinitionIndex = 19154;
+	inline static constexpr unsigned int ManikinAvatarConfig_TypeDefinitionIndex = 19775;
 
 	class ManikinAvatarConfig : public ::RPG::GameCore::JsonConfig
 	{

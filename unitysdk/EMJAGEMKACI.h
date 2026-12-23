@@ -5,9 +5,9 @@
 class OPEJFIDCNPO;
 namespace RPG::GameCore { class ComplexSkillAIConfig; }
 
-#define EMJAGEMKACI_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x16491790)
+#define EMJAGEMKACI_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x16F56110)
 
-inline static constexpr unsigned int EMJAGEMKACI_TypeDefinitionIndex = 55509;
+inline static constexpr unsigned int EMJAGEMKACI_TypeDefinitionIndex = 56638;
 
 	class EMJAGEMKACI : public ::System::Object
 	{

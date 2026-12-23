@@ -11,67 +11,67 @@ namespace System::Collections::Concurrent { template <typename T1, typename T2> 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JGNINEMLMBA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E2180A0)
-#define JGNINEMLMBA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E219470)
-#define JGNINEMLMBA_CGNDLFCBAKB_OFFSET UNITYSDK_OFFSET(0x1E219320)
-#define JGNINEMLMBA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E218210)
-#define JGNINEMLMBA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E217B60)
-#define JGNINEMLMBA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E217DF0)
-#define JGNINEMLMBA_HFBAFEEPOLN_OFFSET UNITYSDK_OFFSET(0x1E219360)
-#define JGNINEMLMBA_HIHCFCDFMPF_OFFSET UNITYSDK_OFFSET(0x1E218840)
-#define JGNINEMLMBA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E2182B0)
-#define JGNINEMLMBA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E218300)
-#define JGNINEMLMBA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E2180E0)
-#define JGNINEMLMBA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E217D90)
-#define JGNINEMLMBA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E217F60)
-#define JGNINEMLMBA_PGGCDAEGNFL_OFFSET UNITYSDK_OFFSET(0x1E218780)
-#define JGNINEMLMBA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E218170)
-#define JGNINEMLMBA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E217AE0)
-#define JGNINEMLMBA_PPDJAGBENGN_OFFSET UNITYSDK_OFFSET(0x1E219260)
+#define JGNINEMLMBA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F0A4120)
+#define JGNINEMLMBA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0A5460)
+#define JGNINEMLMBA_CGNDLFCBAKB_OFFSET UNITYSDK_OFFSET(0x1F0A5310)
+#define JGNINEMLMBA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F0A4200)
+#define JGNINEMLMBA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EFC4CF0)
+#define JGNINEMLMBA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F0A3E70)
+#define JGNINEMLMBA_HFBAFEEPOLN_OFFSET UNITYSDK_OFFSET(0x1F0A5350)
+#define JGNINEMLMBA_HIHCFCDFMPF_OFFSET UNITYSDK_OFFSET(0x1F0A4830)
+#define JGNINEMLMBA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F0A42A0)
+#define JGNINEMLMBA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F0A42F0)
+#define JGNINEMLMBA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F04DF50)
+#define JGNINEMLMBA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F0A3E10)
+#define JGNINEMLMBA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F0A3FE0)
+#define JGNINEMLMBA_PGGCDAEGNFL_OFFSET UNITYSDK_OFFSET(0x1F0A4770)
+#define JGNINEMLMBA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F0A4160)
+#define JGNINEMLMBA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F0A3D90)
+#define JGNINEMLMBA_PPDJAGBENGN_OFFSET UNITYSDK_OFFSET(0x1F0A5250)
 
-inline static constexpr unsigned int JGNINEMLMBA_TypeDefinitionIndex = 13460;
+inline static constexpr unsigned int JGNINEMLMBA_TypeDefinitionIndex = 13826;
 
 	class JGNINEMLMBA : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::System::UInt32>** StaticGet_JCEHCFOELBL()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::List_1<::System::UInt32>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x2D430);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x2D438);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>** StaticGet_HICKGKPNJMK()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x2D440);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::GuideChallengeDataConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::GuideChallengeDataConfigRow*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x2D448);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x308A0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>** StaticGet_LADMBEFDCIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x2D450);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x308A8);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x2D458);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x308B0);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::UInt32>** StaticGet_JCEHCFOELBL()
+		{
+			return (::System::Collections::Generic::List_1<::System::UInt32>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x308B8);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>** StaticGet_HICKGKPNJMK()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x308C0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::GuideChallengeDataConfigRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::GuideChallengeDataConfigRow*>**)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x308C8);
 		}
 
 		static ::System::Boolean* StaticGet_LINNHMPNCJG()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x9630);
+			return (::System::Boolean*)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x9950);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x9631);
+			return (::System::Boolean*)UnitySDK::FromName("", "JGNINEMLMBA")->GetStaticField(0x9951);
 		}
 
 		static ::System::Void _cctor()

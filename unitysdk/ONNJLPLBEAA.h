@@ -5,20 +5,20 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerCheckpointRecover; }
 namespace System { class Object; }
 
-#define ONNJLPLBEAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC85E4C0)
-#define ONNJLPLBEAA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC85E4D0)
-#define ONNJLPLBEAA_LJMFCBPLEEC_OFFSET UNITYSDK_OFFSET(0xC85E5F0)
-#define ONNJLPLBEAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC85E570)
-#define ONNJLPLBEAA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC85E730)
-#define ONNJLPLBEAA_TICK_OFFSET UNITYSDK_OFFSET(0xC85E510)
+#define ONNJLPLBEAA_CTOR_OFFSET UNITYSDK_OFFSET(0xD061F70)
+#define ONNJLPLBEAA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD061F80)
+#define ONNJLPLBEAA_LJMFCBPLEEC_OFFSET UNITYSDK_OFFSET(0xD0620A0)
+#define ONNJLPLBEAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD062020)
+#define ONNJLPLBEAA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD0621E0)
+#define ONNJLPLBEAA_TICK_OFFSET UNITYSDK_OFFSET(0xD061FC0)
 
-inline static constexpr unsigned int ONNJLPLBEAA_TypeDefinitionIndex = 60041;
+inline static constexpr unsigned int ONNJLPLBEAA_TypeDefinitionIndex = 61177;
 
 	class ONNJLPLBEAA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TriggerCheckpointRecover* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::TriggerCheckpointRecover* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerCheckpointRecover* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerCheckpointRecover*))((::PBYTE)hIl2Cpp + ONNJLPLBEAA_CTOR_OFFSET))(this, a1, a2);

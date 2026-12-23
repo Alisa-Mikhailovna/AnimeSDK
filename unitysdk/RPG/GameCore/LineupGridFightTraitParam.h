@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LineupGridFightTraitParam; }
 
-#define RPG_GAMECORE_LINEUPGRIDFIGHTTRAITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA16E80)
-#define RPG_GAMECORE_LINEUPGRIDFIGHTTRAITPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA16D00)
+#define RPG_GAMECORE_LINEUPGRIDFIGHTTRAITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C12D0)
+#define RPG_GAMECORE_LINEUPGRIDFIGHTTRAITPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C1150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LineupGridFightTraitParam_TypeDefinitionIndex = 18290;
+	inline static constexpr unsigned int LineupGridFightTraitParam_TypeDefinitionIndex = 18910;
 
 	class LineupGridFightTraitParam : public ::RPG::GameCore::JsonConfig
 	{

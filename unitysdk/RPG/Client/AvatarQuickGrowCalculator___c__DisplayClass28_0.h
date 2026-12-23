@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class NAIEKONLHAL;
 
-#define RPG_CLIENT_AVATARQUICKGROWCALCULATOR___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD06E6A0)
-#define RPG_CLIENT_AVATARQUICKGROWCALCULATOR___C__DISPLAYCLASS28_0___FILLREQCOSTLISTS_B__0_OFFSET UNITYSDK_OFFSET(0xD06E820)
+#define RPG_CLIENT_AVATARQUICKGROWCALCULATOR___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD95F190)
+#define RPG_CLIENT_AVATARQUICKGROWCALCULATOR___C__DISPLAYCLASS28_0___FILLREQCOSTLISTS_B__0_OFFSET UNITYSDK_OFFSET(0xD95F310)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarQuickGrowCalculator___c__DisplayClass28_0_TypeDefinitionIndex = 63885;
+	inline static constexpr unsigned int AvatarQuickGrowCalculator___c__DisplayClass28_0_TypeDefinitionIndex = 65062;
 
 	class AvatarQuickGrowCalculator___c__DisplayClass28_0 : public ::System::Object
 	{

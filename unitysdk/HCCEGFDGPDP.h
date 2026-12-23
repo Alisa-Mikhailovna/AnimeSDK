@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define HCCEGFDGPDP_CTOR_OFFSET UNITYSDK_OFFSET(0x16B59A50)
+#define HCCEGFDGPDP_CTOR_OFFSET UNITYSDK_OFFSET(0x176C2F60)
 
-inline static constexpr unsigned int HCCEGFDGPDP_TypeDefinitionIndex = 49234;
+inline static constexpr unsigned int HCCEGFDGPDP_TypeDefinitionIndex = 50094;
 
 	class HCCEGFDGPDP : public ::UnityEngine::Playables::PlayableBehaviour
 	{

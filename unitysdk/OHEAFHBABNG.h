@@ -3,10 +3,10 @@
 class KHJCNJAILFO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OHEAFHBABNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC71C1F0)
-#define OHEAFHBABNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC71C220)
+#define OHEAFHBABNG_CTOR_OFFSET UNITYSDK_OFFSET(0xCF45D20)
+#define OHEAFHBABNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF45D50)
 
-inline static constexpr unsigned int OHEAFHBABNG_TypeDefinitionIndex = 59898;
+inline static constexpr unsigned int OHEAFHBABNG_TypeDefinitionIndex = 61034;
 
 	class OHEAFHBABNG
 	{

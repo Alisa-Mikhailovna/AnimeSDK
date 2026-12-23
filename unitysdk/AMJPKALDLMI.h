@@ -6,11 +6,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AMJPKALDLMI_CTOR_OFFSET UNITYSDK_OFFSET(0x163F3900)
-#define AMJPKALDLMI_GOBLKKJBMHK_OFFSET UNITYSDK_OFFSET(0x163F2D40)
-#define AMJPKALDLMI_NLBNJGKAMII_OFFSET UNITYSDK_OFFSET(0x163F2CA0)
+#define AMJPKALDLMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1709EFA0)
+#define AMJPKALDLMI_GOBLKKJBMHK_OFFSET UNITYSDK_OFFSET(0x1709E3E0)
+#define AMJPKALDLMI_NLBNJGKAMII_OFFSET UNITYSDK_OFFSET(0x1709E340)
 
-inline static constexpr unsigned int AMJPKALDLMI_TypeDefinitionIndex = 54893;
+inline static constexpr unsigned int AMJPKALDLMI_TypeDefinitionIndex = 56022;
 
 	class AMJPKALDLMI : public ::KIFCLJJAOFJ
 	{

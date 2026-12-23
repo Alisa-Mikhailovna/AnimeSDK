@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MOLBEJFGGAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F1B70)
+#define MOLBEJFGGAE_CTOR_OFFSET UNITYSDK_OFFSET(0xCA8E520)
 
-inline static constexpr unsigned int MOLBEJFGGAE_TypeDefinitionIndex = 76209;
+inline static constexpr unsigned int MOLBEJFGGAE_TypeDefinitionIndex = 77452;
 
 	class MOLBEJFGGAE : public ::System::Attribute
 	{

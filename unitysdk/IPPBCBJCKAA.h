@@ -5,11 +5,11 @@ class PFHMJLDOIHP;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class AvatarOutfit; }
 
-#define IPPBCBJCKAA_CTOR_OFFSET UNITYSDK_OFFSET(0xB85B3C0)
-#define IPPBCBJCKAA_GET_OUTFIT_OFFSET UNITYSDK_OFFSET(0xB85B4D0)
-#define IPPBCBJCKAA_ODLGFNPHMDJ_OFFSET UNITYSDK_OFFSET(0xB85B430)
+#define IPPBCBJCKAA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2F4F0)
+#define IPPBCBJCKAA_GET_OUTFIT_OFFSET UNITYSDK_OFFSET(0xBF2F5D0)
+#define IPPBCBJCKAA_ODLGFNPHMDJ_OFFSET UNITYSDK_OFFSET(0xBF2F560)
 
-inline static constexpr unsigned int IPPBCBJCKAA_TypeDefinitionIndex = 83988;
+inline static constexpr unsigned int IPPBCBJCKAA_TypeDefinitionIndex = 85915;
 
 	class IPPBCBJCKAA : public ::System::Object
 	{

@@ -1,20 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class FEMJNDGPBKO_PINAIAPNGMA;
+class FEMJNDGPBKO_BMLEPCDNCGH;
 namespace RPG::Client { class IAssetOperation; }
 namespace RPG::Client { class OnAssetOperationDelegate; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FEMJNDGPBKO_CCLOABELDPG_OFFSET UNITYSDK_OFFSET(0x16640340)
-#define FEMJNDGPBKO_CTOR_OFFSET UNITYSDK_OFFSET(0x16640E60)
-#define FEMJNDGPBKO_IDPFIMKAMDN_OFFSET UNITYSDK_OFFSET(0x16640800)
-#define FEMJNDGPBKO_IOLGKDEMHJI_OFFSET UNITYSDK_OFFSET(0x16640670)
-#define FEMJNDGPBKO_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x166409E0)
-#define FEMJNDGPBKO_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x16640450)
+#define FEMJNDGPBKO_CCLOABELDPG_OFFSET UNITYSDK_OFFSET(0x171687F0)
+#define FEMJNDGPBKO_CTOR_OFFSET UNITYSDK_OFFSET(0x17169310)
+#define FEMJNDGPBKO_IDPFIMKAMDN_OFFSET UNITYSDK_OFFSET(0x17168CB0)
+#define FEMJNDGPBKO_IOLGKDEMHJI_OFFSET UNITYSDK_OFFSET(0x17168B20)
+#define FEMJNDGPBKO_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x17168E90)
+#define FEMJNDGPBKO_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x17168900)
 
-inline static constexpr unsigned int FEMJNDGPBKO_TypeDefinitionIndex = 50207;
+inline static constexpr unsigned int FEMJNDGPBKO_TypeDefinitionIndex = 51064;
 
 	class FEMJNDGPBKO : public ::System::Object
 	{
@@ -25,9 +25,9 @@ inline static constexpr unsigned int FEMJNDGPBKO_TypeDefinitionIndex = 50207;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FEMJNDGPBKO_CTOR_OFFSET))(this);
 		}
 
-		::FEMJNDGPBKO_PINAIAPNGMA* CCLOABELDPG(::RPG::Client::IAssetOperation* a1, ::RPG::Client::OnAssetOperationDelegate* a2)
+		::FEMJNDGPBKO_BMLEPCDNCGH* CCLOABELDPG(::RPG::Client::IAssetOperation* a1, ::RPG::Client::OnAssetOperationDelegate* a2)
 		{
-			return ((::FEMJNDGPBKO_PINAIAPNGMA*(*)(::PVOID, ::RPG::Client::IAssetOperation*, ::RPG::Client::OnAssetOperationDelegate*))((::PBYTE)hIl2Cpp + FEMJNDGPBKO_CCLOABELDPG_OFFSET))(this, a1, a2);
+			return ((::FEMJNDGPBKO_BMLEPCDNCGH*(*)(::PVOID, ::RPG::Client::IAssetOperation*, ::RPG::Client::OnAssetOperationDelegate*))((::PBYTE)hIl2Cpp + FEMJNDGPBKO_CCLOABELDPG_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void PJPFIHFAHGO()

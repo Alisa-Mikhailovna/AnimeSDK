@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define OGKHOEGNFOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC713A70)
-#define OGKHOEGNFOF_FILLNOTIFYTYPESTO_OFFSET UNITYSDK_OFFSET(0xC713A90)
-#define OGKHOEGNFOF__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0xC713B20)
+#define OGKHOEGNFOF_CTOR_OFFSET UNITYSDK_OFFSET(0xCF3A4E0)
+#define OGKHOEGNFOF_FILLNOTIFYTYPESTO_OFFSET UNITYSDK_OFFSET(0xCF3A500)
+#define OGKHOEGNFOF__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0xCF3A590)
 
-inline static constexpr unsigned int OGKHOEGNFOF_TypeDefinitionIndex = 61150;
+inline static constexpr unsigned int OGKHOEGNFOF_TypeDefinitionIndex = 62287;
 
 	class OGKHOEGNFOF : public ::RPG::Client::SyncCheckItemBase
 	{

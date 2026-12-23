@@ -6,12 +6,12 @@ namespace RPG::Client::FateRin::Logging { class ILogger; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_FATERIN_AUXILIARY_SUPERDEBUGLOGGERFACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xD875CA0)
-#define RPG_CLIENT_FATERIN_AUXILIARY_SUPERDEBUGLOGGERFACTORY_GETLOGGER_OFFSET UNITYSDK_OFFSET(0xD875B40)
+#define RPG_CLIENT_FATERIN_AUXILIARY_SUPERDEBUGLOGGERFACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xE20D630)
+#define RPG_CLIENT_FATERIN_AUXILIARY_SUPERDEBUGLOGGERFACTORY_GETLOGGER_OFFSET UNITYSDK_OFFSET(0xE20D4D0)
 
 namespace RPG::Client::FateRin::Auxiliary
 {
-	inline static constexpr unsigned int SuperDebugLoggerFactory_TypeDefinitionIndex = 83842;
+	inline static constexpr unsigned int SuperDebugLoggerFactory_TypeDefinitionIndex = 85769;
 
 	class SuperDebugLoggerFactory : public ::System::Object
 	{

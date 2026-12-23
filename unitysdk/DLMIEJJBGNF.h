@@ -4,9 +4,9 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DLMIEJJBGNF_CTOR_OFFSET UNITYSDK_OFFSET(0x106228D0)
+#define DLMIEJJBGNF_CTOR_OFFSET UNITYSDK_OFFSET(0x11689C80)
 
-inline static constexpr unsigned int DLMIEJJBGNF_TypeDefinitionIndex = 48627;
+inline static constexpr unsigned int DLMIEJJBGNF_TypeDefinitionIndex = 49473;
 
 	class DLMIEJJBGNF : public ::System::Object
 	{

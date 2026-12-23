@@ -6,13 +6,13 @@ namespace RPG::GameCore { class SetHeadButtonEff; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETHEADBUTTONEFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC8070)
-#define RPG_GAMECORE_SETHEADBUTTONEFF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC80B0)
-#define RPG_GAMECORE_SETHEADBUTTONEFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC8010)
+#define RPG_GAMECORE_SETHEADBUTTONEFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB6F6C0)
+#define RPG_GAMECORE_SETHEADBUTTONEFF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB6F700)
+#define RPG_GAMECORE_SETHEADBUTTONEFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB6F660)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetHeadButtonEff_TypeDefinitionIndex = 23165;
+	inline static constexpr unsigned int SetHeadButtonEff_TypeDefinitionIndex = 23813;
 
 	class SetHeadButtonEff : public ::RPG::GameCore::TaskConfig
 	{

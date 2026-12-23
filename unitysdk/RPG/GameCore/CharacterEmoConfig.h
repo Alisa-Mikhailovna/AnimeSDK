@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterEmoConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTEREMOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E781680)
-#define RPG_GAMECORE_CHARACTEREMOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E781480)
+#define RPG_GAMECORE_CHARACTEREMOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6300B0)
+#define RPG_GAMECORE_CHARACTEREMOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F62FEB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterEmoConfig_TypeDefinitionIndex = 16677;
+	inline static constexpr unsigned int CharacterEmoConfig_TypeDefinitionIndex = 17112;
 
 	class CharacterEmoConfig : public ::RPG::GameCore::JsonConfig
 	{

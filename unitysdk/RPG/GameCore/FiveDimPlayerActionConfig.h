@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimBaseEventAction; }
 namespace RPG::GameCore { class FiveDimPlayerActionConfig; }
 
-#define RPG_GAMECORE_FIVEDIMPLAYERACTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DC280)
-#define RPG_GAMECORE_FIVEDIMPLAYERACTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DC1C0)
+#define RPG_GAMECORE_FIVEDIMPLAYERACTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7718F0)
+#define RPG_GAMECORE_FIVEDIMPLAYERACTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F771830)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPlayerActionConfig_TypeDefinitionIndex = 16832;
+	inline static constexpr unsigned int FiveDimPlayerActionConfig_TypeDefinitionIndex = 17447;
 
 	class FiveDimPlayerActionConfig : public ::RPG::GameCore::JsonConfig
 	{

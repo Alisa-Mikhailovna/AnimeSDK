@@ -3,7 +3,7 @@
 
 namespace RPG::PS
 {
-	inline static constexpr unsigned int TrcRestrictionStatus_TypeDefinitionIndex = 52976;
+	inline static constexpr unsigned int TrcRestrictionStatus_TypeDefinitionIndex = 54088;
 
 	enum class TrcRestrictionStatus : ::System::Int32
 	{

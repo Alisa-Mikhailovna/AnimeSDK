@@ -10,9 +10,9 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToLookup_Lookup_2__CreateAsync_d__6_TypeDefinitionIndex = 46717;
+	inline static constexpr unsigned int ToLookup_Lookup_2__CreateAsync_d__6_TypeDefinitionIndex = 47545;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
+	template <typename T1, typename T2>
 	struct alignas(8) ToLookup_Lookup_2__CreateAsync_d__6
 	{
 		::System::Int32 __1__state; // 0x0

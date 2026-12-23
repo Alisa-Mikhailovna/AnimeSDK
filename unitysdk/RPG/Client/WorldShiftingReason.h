@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WorldShiftingReason_TypeDefinitionIndex = 62326;
+	inline static constexpr unsigned int WorldShiftingReason_TypeDefinitionIndex = 63487;
 
 	enum class WorldShiftingReason : ::System::Int32
 	{

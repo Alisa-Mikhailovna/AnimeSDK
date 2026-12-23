@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/CustomRP/CRPScriptableRenderData.h"
 namespace RPG::CustomRP { class CustomPostProcessData; }
 
-#define RPG_CUSTOMRP_CRPRENDERERDATABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAF290)
-#define RPG_CUSTOMRP_CRPRENDERERDATABASE_RELOADRES_OFFSET UNITYSDK_OFFSET(0x1DDAEC40)
+#define RPG_CUSTOMRP_CRPRENDERERDATABASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC15A50)
+#define RPG_CUSTOMRP_CRPRENDERERDATABASE_RELOADRES_OFFSET UNITYSDK_OFFSET(0x1EC15520)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPRendererDataBase_TypeDefinitionIndex = 38795;
+	inline static constexpr unsigned int CRPRendererDataBase_TypeDefinitionIndex = 39455;
 
 	class CRPRendererDataBase : public ::RPG::CustomRP::CRPScriptableRenderData
 	{

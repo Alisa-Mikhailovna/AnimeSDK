@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T> class IEqualityCo
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Distinct_2_TypeDefinitionIndex = 46367;
+	inline static constexpr unsigned int Distinct_2_TypeDefinitionIndex = 47195;
 
 	template <typename T1, typename T2>
 	class Distinct_2 : public ::System::Object

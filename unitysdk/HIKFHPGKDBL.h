@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveTimelineEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HIKFHPGKDBL_CTOR_OFFSET UNITYSDK_OFFSET(0x16C3F0A0)
-#define HIKFHPGKDBL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C3F0D0)
+#define HIKFHPGKDBL_CTOR_OFFSET UNITYSDK_OFFSET(0x177B95C0)
+#define HIKFHPGKDBL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177B95F0)
 
-inline static constexpr unsigned int HIKFHPGKDBL_TypeDefinitionIndex = 54548;
+inline static constexpr unsigned int HIKFHPGKDBL_TypeDefinitionIndex = 55677;
 
 	class HIKFHPGKDBL
 	{

@@ -5,21 +5,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SKillNavigationConfigRow; }
 
-#define RPG_GAMECORE_SKILLNAVIGATIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC811C0)
-#define RPG_GAMECORE_SKILLNAVIGATIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC80AA0)
+#define RPG_GAMECORE_SKILLNAVIGATIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB28410)
+#define RPG_GAMECORE_SKILLNAVIGATIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB27CF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SKillNavigationConfigRow_TypeDefinitionIndex = 13980;
+	inline static constexpr unsigned int SKillNavigationConfigRow_TypeDefinitionIndex = 14346;
 
 	class SKillNavigationConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Left; // 0x10
+		::RPG::GameCore::AvatarBaseType AvatarBaseType; // 0x10
 		::System::UInt32 Right; // 0x14
-		::System::UInt32 Down; // 0x18
-		::RPG::GameCore::AvatarBaseType AvatarBaseType; // 0x1C
-		::System::UInt32 PointID; // 0x20
+		::System::UInt32 PointID; // 0x18
+		::System::UInt32 Down; // 0x1C
+		::System::UInt32 Left; // 0x20
 		::System::UInt32 Up; // 0x24
 		::System::Void _ctor()
 		{

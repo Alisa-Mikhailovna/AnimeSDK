@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SingleBlockUIStyle_TypeDefinitionIndex = 25239;
+	inline static constexpr unsigned int SingleBlockUIStyle_TypeDefinitionIndex = 25896;
 
 	enum class SingleBlockUIStyle : ::System::Int32
 	{

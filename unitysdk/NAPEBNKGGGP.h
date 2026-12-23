@@ -5,7 +5,7 @@
 #include "unitysdk/RPG/GameCore/StageInvasionMonsterUIStyle.h"
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int NAPEBNKGGGP_TypeDefinitionIndex = 56311;
+inline static constexpr unsigned int NAPEBNKGGGP_TypeDefinitionIndex = 57440;
 
 	struct alignas(8) NAPEBNKGGGP
 	{

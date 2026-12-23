@@ -4,18 +4,18 @@
 class FKOGDINOBDF;
 namespace System { class Object; }
 
-#define FKOGDINOBDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6B8960)
-#define FKOGDINOBDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B89A0)
-#define FKOGDINOBDF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F6B89B0)
+#define FKOGDINOBDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2058A7B0)
+#define FKOGDINOBDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2058A7F0)
+#define FKOGDINOBDF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2058A800)
 
-inline static constexpr unsigned int FKOGDINOBDF___c_TypeDefinitionIndex = 33752;
+inline static constexpr unsigned int FKOGDINOBDF___c_TypeDefinitionIndex = 34510;
 
 	class FKOGDINOBDF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49540);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56DF0);
 		}
 
 		static ::System::Void _cctor()

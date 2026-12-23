@@ -5,16 +5,16 @@
 namespace RPG::GameCore { class MultithreadConfig; }
 namespace RPG::GameCore { class ThreadTaskConfig; }
 
-#define FCNDAKOABIH_IICJACHLPNG_OFFSET UNITYSDK_OFFSET(0x165E82A0)
+#define FCNDAKOABIH_IICJACHLPNG_OFFSET UNITYSDK_OFFSET(0x17106410)
 
-inline static constexpr unsigned int FCNDAKOABIH_TypeDefinitionIndex = 54764;
+inline static constexpr unsigned int FCNDAKOABIH_TypeDefinitionIndex = 55893;
 
 	class FCNDAKOABIH : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::MultithreadConfig** StaticGet_KHEDFLAEHLP()
 		{
-			return (::RPG::GameCore::MultithreadConfig**)UnitySDK::FromName("", "FCNDAKOABIH")->GetStaticField(0x4BA10);
+			return (::RPG::GameCore::MultithreadConfig**)UnitySDK::FromName("", "FCNDAKOABIH")->GetStaticField(0x23610);
 		}
 
 		static ::RPG::GameCore::ThreadTaskConfig* IICJACHLPNG(::RPG::GameCore::ThreadTaskType a1)

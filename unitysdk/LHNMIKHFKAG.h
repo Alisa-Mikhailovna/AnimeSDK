@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define LHNMIKHFKAG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCA0)
+#define LHNMIKHFKAG_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE0)
 
-inline static constexpr unsigned int LHNMIKHFKAG_TypeDefinitionIndex = 71494;
+inline static constexpr unsigned int LHNMIKHFKAG_TypeDefinitionIndex = 72700;
 
 	struct alignas(4) LHNMIKHFKAG
 	{

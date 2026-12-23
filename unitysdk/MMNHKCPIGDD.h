@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MMNHKCPIGDD_TypeDefinitionIndex = 16685;
+inline static constexpr unsigned int MMNHKCPIGDD_TypeDefinitionIndex = 17120;
 
 	enum class MMNHKCPIGDD : ::System::Int32
 	{

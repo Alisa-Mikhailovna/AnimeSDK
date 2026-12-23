@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetBillboardInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OLNFHEPHLKG_CTOR_OFFSET UNITYSDK_OFFSET(0xC810600)
-#define OLNFHEPHLKG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC810630)
+#define OLNFHEPHLKG_CTOR_OFFSET UNITYSDK_OFFSET(0xD00D190)
+#define OLNFHEPHLKG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD00D1C0)
 
-inline static constexpr unsigned int OLNFHEPHLKG_TypeDefinitionIndex = 59794;
+inline static constexpr unsigned int OLNFHEPHLKG_TypeDefinitionIndex = 60928;
 
 	class OLNFHEPHLKG
 	{

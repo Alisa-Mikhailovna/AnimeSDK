@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchLocalPlayerPet; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ECOPDHEAHGA_CTOR_OFFSET UNITYSDK_OFFSET(0x13AC9450)
-#define ECOPDHEAHGA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x13AC94C0)
+#define ECOPDHEAHGA_CTOR_OFFSET UNITYSDK_OFFSET(0x15235200)
+#define ECOPDHEAHGA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x15235250)
 
-inline static constexpr unsigned int ECOPDHEAHGA_TypeDefinitionIndex = 60381;
+inline static constexpr unsigned int ECOPDHEAHGA_TypeDefinitionIndex = 61517;
 
 	class ECOPDHEAHGA
 	{

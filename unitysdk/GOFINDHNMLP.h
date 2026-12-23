@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroInterruptAllProjectiles; }
 
-#define GOFINDHNMLP_CTOR_OFFSET UNITYSDK_OFFSET(0x16AB45A0)
-#define GOFINDHNMLP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AB45D0)
+#define GOFINDHNMLP_CTOR_OFFSET UNITYSDK_OFFSET(0x175D5A10)
+#define GOFINDHNMLP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175D5A40)
 
-inline static constexpr unsigned int GOFINDHNMLP_TypeDefinitionIndex = 60231;
+inline static constexpr unsigned int GOFINDHNMLP_TypeDefinitionIndex = 61367;
 
 	class GOFINDHNMLP
 	{

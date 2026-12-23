@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FSVOverridItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FSVOVERRIDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A2370)
-#define RPG_GAMECORE_FSVOVERRIDITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8A2220)
+#define RPG_GAMECORE_FSVOVERRIDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F737170)
+#define RPG_GAMECORE_FSVOVERRIDITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F737020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FSVOverridItem_TypeDefinitionIndex = 19228;
+	inline static constexpr unsigned int FSVOverridItem_TypeDefinitionIndex = 19849;
 
 	class FSVOverridItem : public ::RPG::GameCore::JsonConfig
 	{

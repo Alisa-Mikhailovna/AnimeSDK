@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define JIDKACGCHMA_CTOR_OFFSET UNITYSDK_OFFSET(0xBA10A90)
+#define JIDKACGCHMA_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F81A0)
 
-inline static constexpr unsigned int JIDKACGCHMA_TypeDefinitionIndex = 71633;
+inline static constexpr unsigned int JIDKACGCHMA_TypeDefinitionIndex = 72844;
 
 	class JIDKACGCHMA : public ::System::Object
 	{

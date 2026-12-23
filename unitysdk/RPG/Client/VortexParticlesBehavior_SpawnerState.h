@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VortexParticlesBehavior_SpawnerState_TypeDefinitionIndex = 72351;
+	inline static constexpr unsigned int VortexParticlesBehavior_SpawnerState_TypeDefinitionIndex = 73566;
 
 	enum class VortexParticlesBehavior_SpawnerState : ::System::Int32
 	{

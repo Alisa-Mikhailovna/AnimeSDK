@@ -4,17 +4,17 @@
 #include "unitysdk/RPG/GameCore/FixVec3.h"
 #include "unitysdk/System/Object.h"
 
-#define LEHBJLFHDAD_CTOR_OFFSET UNITYSDK_OFFSET(0xBEEA600)
+#define LEHBJLFHDAD_CTOR_OFFSET UNITYSDK_OFFSET(0xC639880)
 
-inline static constexpr unsigned int LEHBJLFHDAD_TypeDefinitionIndex = 55437;
+inline static constexpr unsigned int LEHBJLFHDAD_TypeDefinitionIndex = 56566;
 
 	class LEHBJLFHDAD : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FixVec3 PECPBEOHOJC; // 0x10
-		::System::UInt32 NJGKCPOOHDM; // 0x28
+		::RPG::GameCore::FixPoint LCLKOMCBGJO; // 0x10
+		::System::UInt32 NJGKCPOOHDM; // 0x18
 		::System::Byte _padding0[0x4];
-		::RPG::GameCore::FixPoint LCLKOMCBGJO; // 0x30
+		::RPG::GameCore::FixVec3 PECPBEOHOJC; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LEHBJLFHDAD_CTOR_OFFSET))(this);

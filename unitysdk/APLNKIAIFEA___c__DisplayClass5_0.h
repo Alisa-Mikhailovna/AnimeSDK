@@ -6,16 +6,16 @@ class GIDPDEJAAED;
 class MONJFDPKFBA;
 namespace RPG::Client::Promises { class IPromise; }
 
-#define APLNKIAIFEA___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16A13560)
-#define APLNKIAIFEA___C__DISPLAYCLASS5_0__DIRECTACQUIREPARTASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x16A15470)
+#define APLNKIAIFEA___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17698D30)
+#define APLNKIAIFEA___C__DISPLAYCLASS5_0__DIRECTACQUIREPARTASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1769AC40)
 
-inline static constexpr unsigned int APLNKIAIFEA___c__DisplayClass5_0_TypeDefinitionIndex = 84596;
+inline static constexpr unsigned int APLNKIAIFEA___c__DisplayClass5_0_TypeDefinitionIndex = 87268;
 
 	class APLNKIAIFEA___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::MONJFDPKFBA* carBeforeDevelop; // 0x10
-		::APLNKIAIFEA* __4__this; // 0x18
+		::APLNKIAIFEA* __4__this; // 0x10
+		::MONJFDPKFBA* carBeforeDevelop; // 0x18
 		::System::UInt32 partID; // 0x20
 		::System::Void _ctor()
 		{

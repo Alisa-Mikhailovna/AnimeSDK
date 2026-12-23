@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAnimSplitFrameEventType_TypeDefinitionIndex = 57115;
+	inline static constexpr unsigned int EAnimSplitFrameEventType_TypeDefinitionIndex = 58246;
 
 	enum class EAnimSplitFrameEventType : ::System::Int32
 	{

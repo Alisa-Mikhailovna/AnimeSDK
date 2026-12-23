@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define STAGEBUDGETTOOL_BLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xF49FA50)
+#define STAGEBUDGETTOOL_BLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xFE75BC0)
 
 namespace StageBudgetTool
 {
-	inline static constexpr unsigned int Block_TypeDefinitionIndex = 48751;
+	inline static constexpr unsigned int Block_TypeDefinitionIndex = 49600;
 
 	class Block : public ::System::Object
 	{

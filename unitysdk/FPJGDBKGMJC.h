@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EndPropSceneSelection; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPJGDBKGMJC_CTOR_OFFSET UNITYSDK_OFFSET(0x168509D0)
-#define FPJGDBKGMJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16850A00)
+#define FPJGDBKGMJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1734F480)
+#define FPJGDBKGMJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1734F4B0)
 
-inline static constexpr unsigned int FPJGDBKGMJC_TypeDefinitionIndex = 59356;
+inline static constexpr unsigned int FPJGDBKGMJC_TypeDefinitionIndex = 60490;
 
 	class FPJGDBKGMJC
 	{

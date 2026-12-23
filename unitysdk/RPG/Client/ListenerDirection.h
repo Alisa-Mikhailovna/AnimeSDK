@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ListenerDirection_TypeDefinitionIndex = 61028;
+	inline static constexpr unsigned int ListenerDirection_TypeDefinitionIndex = 62165;
 
 	enum class ListenerDirection : ::System::Int32
 	{

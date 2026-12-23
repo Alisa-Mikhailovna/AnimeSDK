@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_GAMECORE_TALKTRIGGER_SHOWTALKBTNPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF281660)
-#define RPG_GAMECORE_TALKTRIGGER_SHOWTALKBTNPARAM_RESET_OFFSET UNITYSDK_OFFSET(0xF283980)
+#define RPG_GAMECORE_TALKTRIGGER_SHOWTALKBTNPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFC4A680)
+#define RPG_GAMECORE_TALKTRIGGER_SHOWTALKBTNPARAM_RESET_OFFSET UNITYSDK_OFFSET(0xFC4A580)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TalkTrigger_ShowTalkBtnParam_TypeDefinitionIndex = 58761;
+	inline static constexpr unsigned int TalkTrigger_ShowTalkBtnParam_TypeDefinitionIndex = 59892;
 
 	class TalkTrigger_ShowTalkBtnParam : public ::System::Object
 	{

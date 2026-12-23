@@ -3,12 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define MNCOPNHONHO___C__DISPLAYCLASS166_4_CTOR_OFFSET UNITYSDK_OFFSET(0xC2B1810)
-#define MNCOPNHONHO___C__DISPLAYCLASS166_4__SETCAMERAACTIVEWITHWORLDALIGN_B__8_OFFSET UNITYSDK_OFFSET(0xC2C1BA0)
+#define MNCOPNHONHO___C__DISPLAYCLASS166_4_CTOR_OFFSET UNITYSDK_OFFSET(0xCA568A0)
+#define MNCOPNHONHO___C__DISPLAYCLASS166_4__SETCAMERAACTIVEWITHWORLDALIGN_B__8_OFFSET UNITYSDK_OFFSET(0xCA568B0)
 
-inline static constexpr unsigned int MNCOPNHONHO___c__DisplayClass166_4_TypeDefinitionIndex = 79026;
+inline static constexpr unsigned int MNCOPNHONHO___c__DisplayClass166_4_TypeDefinitionIndex = 80271;
 
-	template <typename T1, typename T2, typename T3, typename T4>
 	class MNCOPNHONHO___c__DisplayClass166_4 : public ::System::Object
 	{
 	public:

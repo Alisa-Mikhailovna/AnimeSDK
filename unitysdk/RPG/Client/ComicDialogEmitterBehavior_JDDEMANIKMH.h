@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ComicDialogEmitterBehavior_JDDEMANIKMH_TypeDefinitionIndex = 72857;
+	inline static constexpr unsigned int ComicDialogEmitterBehavior_JDDEMANIKMH_TypeDefinitionIndex = 74072;
 
 	struct alignas(4) ComicDialogEmitterBehavior_JDDEMANIKMH
 	{

@@ -3,8 +3,8 @@
 #include "unitysdk/System/Object.h"
 namespace System::Threading::Tasks { template <typename T> class Task_1; }
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCTASKCACHE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D44DAB0)
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCTASKCACHE_CREATEINT32TASKS_OFFSET UNITYSDK_OFFSET(0x1D44D980)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCTASKCACHE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E28D2F0)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCTASKCACHE_CREATEINT32TASKS_OFFSET UNITYSDK_OFFSET(0x1E28D1C0)
 
 namespace System::Runtime::CompilerServices
 {
@@ -15,17 +15,17 @@ namespace System::Runtime::CompilerServices
 	public:
 		static ::System::Threading::Tasks::Task_1<::System::Boolean>** StaticGet_FalseTask()
 		{
-			return (::System::Threading::Tasks::Task_1<::System::Boolean>**)UnitySDK::FromName("System.Runtime.CompilerServices", "AsyncTaskCache")->GetStaticField(0x19830);
-		}
-
-		static ::Il2CppArray<::System::Threading::Tasks::Task_1<::System::Int32>*>** StaticGet_Int32Tasks()
-		{
-			return (::Il2CppArray<::System::Threading::Tasks::Task_1<::System::Int32>*>**)UnitySDK::FromName("System.Runtime.CompilerServices", "AsyncTaskCache")->GetStaticField(0x19838);
+			return (::System::Threading::Tasks::Task_1<::System::Boolean>**)UnitySDK::FromName("System.Runtime.CompilerServices", "AsyncTaskCache")->GetStaticField(0x1C0F0);
 		}
 
 		static ::System::Threading::Tasks::Task_1<::System::Boolean>** StaticGet_TrueTask()
 		{
-			return (::System::Threading::Tasks::Task_1<::System::Boolean>**)UnitySDK::FromName("System.Runtime.CompilerServices", "AsyncTaskCache")->GetStaticField(0x19840);
+			return (::System::Threading::Tasks::Task_1<::System::Boolean>**)UnitySDK::FromName("System.Runtime.CompilerServices", "AsyncTaskCache")->GetStaticField(0x1C0F8);
+		}
+
+		static ::Il2CppArray<::System::Threading::Tasks::Task_1<::System::Int32>*>** StaticGet_Int32Tasks()
+		{
+			return (::Il2CppArray<::System::Threading::Tasks::Task_1<::System::Int32>*>**)UnitySDK::FromName("System.Runtime.CompilerServices", "AsyncTaskCache")->GetStaticField(0x1C100);
 		}
 
 		static ::System::Void _cctor()

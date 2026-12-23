@@ -6,19 +6,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyGridTypeConfigRow; }
 
-#define RPG_GAMECORE_TRAINPARTYGRIDTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE44E60)
-#define RPG_GAMECORE_TRAINPARTYGRIDTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE44C40)
+#define RPG_GAMECORE_TRAINPARTYGRIDTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCEECB0)
+#define RPG_GAMECORE_TRAINPARTYGRIDTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCEEA90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyGridTypeConfigRow_TypeDefinitionIndex = 15465;
+	inline static constexpr unsigned int TrainPartyGridTypeConfigRow_TypeDefinitionIndex = 15835;
 
 	class TrainPartyGridTypeConfigRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID GridTypeTipInfo; // 0x10
-		::RPG::GameCore::TrainPartyGridType GridType; // 0x20
+		::RPG::GameCore::TrainPartyGridType GridType; // 0x10
 		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID GridTypeTipInfo; // 0x18
 		::RPG::Client::TextID GridTypeName; // 0x28
 		::System::Void _ctor()
 		{

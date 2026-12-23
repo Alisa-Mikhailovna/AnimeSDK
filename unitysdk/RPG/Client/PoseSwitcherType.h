@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PoseSwitcherType_TypeDefinitionIndex = 61992;
+	inline static constexpr unsigned int PoseSwitcherType_TypeDefinitionIndex = 63153;
 
 	enum class PoseSwitcherType : ::System::Int32
 	{

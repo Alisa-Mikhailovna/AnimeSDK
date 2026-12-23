@@ -4,10 +4,10 @@
 class JEKAHBPEMCH;
 namespace UnityEngine { class Transform; }
 
-#define JEKAHBPEMCH___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9752F0)
-#define JEKAHBPEMCH___C__DISPLAYCLASS11_0__PLAYERENTERSHADOW_B__0_OFFSET UNITYSDK_OFFSET(0xB980510)
+#define JEKAHBPEMCH___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0590B0)
+#define JEKAHBPEMCH___C__DISPLAYCLASS11_0__PLAYERENTERSHADOW_B__0_OFFSET UNITYSDK_OFFSET(0xC064350)
 
-inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass11_0_TypeDefinitionIndex = 79037;
+inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass11_0_TypeDefinitionIndex = 80282;
 
 	class JEKAHBPEMCH___c__DisplayClass11_0 : public ::System::Object
 	{

@@ -8,13 +8,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RTINSERTSKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC70460)
-#define RPG_GAMECORE_RTINSERTSKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC704A0)
-#define RPG_GAMECORE_RTINSERTSKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC70400)
+#define RPG_GAMECORE_RTINSERTSKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB179D0)
+#define RPG_GAMECORE_RTINSERTSKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB17A10)
+#define RPG_GAMECORE_RTINSERTSKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB17970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtInsertSkill_TypeDefinitionIndex = 24677;
+	inline static constexpr unsigned int RtInsertSkill_TypeDefinitionIndex = 25327;
 
 	class RtInsertSkill : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetNpcAlertConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LAJGEFDLJLM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE76F60)
-#define LAJGEFDLJLM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE76F90)
+#define LAJGEFDLJLM_CTOR_OFFSET UNITYSDK_OFFSET(0xC5ADE70)
+#define LAJGEFDLJLM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5ADEA0)
 
-inline static constexpr unsigned int LAJGEFDLJLM_TypeDefinitionIndex = 53605;
+inline static constexpr unsigned int LAJGEFDLJLM_TypeDefinitionIndex = 54718;
 
 	class LAJGEFDLJLM
 	{

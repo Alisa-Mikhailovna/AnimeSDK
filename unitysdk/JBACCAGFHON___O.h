@@ -23,104 +23,104 @@ class NAJCEIHIIIP;
 class PAIKIFFPMNH;
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-inline static constexpr unsigned int JBACCAGFHON___O_TypeDefinitionIndex = 80744;
+inline static constexpr unsigned int JBACCAGFHON___O_TypeDefinitionIndex = 82325;
 
 	class JBACCAGFHON___O : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::JBACCAGFHON*, ::CFCBKPOGNHF*>** StaticGet__11___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::CFCBKPOGNHF*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5DFE0);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::HHOJMPHDOAK*>** StaticGet__18___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::HHOJMPHDOAK*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5DFE8);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::GBHADOLNLHE*>** StaticGet__13___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::GBHADOLNLHE*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5DFF0);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::PAIKIFFPMNH*>** StaticGet__1___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::PAIKIFFPMNH*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5DFF8);
-		}
-
 		static ::System::Func_2<::JBACCAGFHON*, ::EGDAOGCDJBB*>** StaticGet__16___Create()
 		{
-			return (::System::Func_2<::JBACCAGFHON*, ::EGDAOGCDJBB*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E000);
+			return (::System::Func_2<::JBACCAGFHON*, ::EGDAOGCDJBB*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x78080);
 		}
 
 		static ::System::Func_2<::JBACCAGFHON*, ::JEIFBCPKIDA*>** StaticGet__0___Create()
 		{
-			return (::System::Func_2<::JBACCAGFHON*, ::JEIFBCPKIDA*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E008);
+			return (::System::Func_2<::JBACCAGFHON*, ::JEIFBCPKIDA*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x78088);
 		}
 
 		static ::System::Func_2<::JBACCAGFHON*, ::CPMPDLEPIKP*>** StaticGet__8___Create()
 		{
-			return (::System::Func_2<::JBACCAGFHON*, ::CPMPDLEPIKP*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E010);
+			return (::System::Func_2<::JBACCAGFHON*, ::CPMPDLEPIKP*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x78090);
 		}
 
 		static ::System::Func_2<::JBACCAGFHON*, ::AFLHEGNAGAB*>** StaticGet__2___Create()
 		{
-			return (::System::Func_2<::JBACCAGFHON*, ::AFLHEGNAGAB*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E018);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::BOBJFFPMFDB*>** StaticGet__12___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::BOBJFFPMFDB*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E020);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::HOBAKOLBNMI*>** StaticGet__7___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::HOBAKOLBNMI*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E028);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::GCHGOOJFCFP*>** StaticGet__5___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::GCHGOOJFCFP*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E030);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::FMOEFNOMPOG*>** StaticGet__15___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::FMOEFNOMPOG*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E038);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::NAJCEIHIIIP*>** StaticGet__17___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::NAJCEIHIIIP*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E040);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::DICKPDFNEHP*>** StaticGet__14___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::DICKPDFNEHP*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E048);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::MIMCAGPCALM*>** StaticGet__10___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::MIMCAGPCALM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E050);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::MKAEECGEMME*>** StaticGet__4___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::MKAEECGEMME*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E058);
-		}
-
-		static ::System::Func_2<::JBACCAGFHON*, ::GGNCONNFMHM*>** StaticGet__3___Create()
-		{
-			return (::System::Func_2<::JBACCAGFHON*, ::GGNCONNFMHM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E060);
+			return (::System::Func_2<::JBACCAGFHON*, ::AFLHEGNAGAB*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x78098);
 		}
 
 		static ::System::Func_2<::JBACCAGFHON*, ::ECPGBDINBAB*>** StaticGet__9___Create()
 		{
-			return (::System::Func_2<::JBACCAGFHON*, ::ECPGBDINBAB*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E068);
+			return (::System::Func_2<::JBACCAGFHON*, ::ECPGBDINBAB*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780A0);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::FMOEFNOMPOG*>** StaticGet__15___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::FMOEFNOMPOG*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780A8);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::HHOJMPHDOAK*>** StaticGet__18___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::HHOJMPHDOAK*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780B0);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::GCHGOOJFCFP*>** StaticGet__5___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::GCHGOOJFCFP*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780B8);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::CFCBKPOGNHF*>** StaticGet__11___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::CFCBKPOGNHF*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780C0);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::GGNCONNFMHM*>** StaticGet__3___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::GGNCONNFMHM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780C8);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::BOBJFFPMFDB*>** StaticGet__12___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::BOBJFFPMFDB*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780D0);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::MKAEECGEMME*>** StaticGet__4___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::MKAEECGEMME*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780D8);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::MIMCAGPCALM*>** StaticGet__10___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::MIMCAGPCALM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780E0);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::NAJCEIHIIIP*>** StaticGet__17___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::NAJCEIHIIIP*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780E8);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::PAIKIFFPMNH*>** StaticGet__1___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::PAIKIFFPMNH*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780F0);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::DICKPDFNEHP*>** StaticGet__14___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::DICKPDFNEHP*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x780F8);
 		}
 
 		static ::System::Func_2<::JBACCAGFHON*, ::KIIMBJDNGLG*>** StaticGet__6___Create()
 		{
-			return (::System::Func_2<::JBACCAGFHON*, ::KIIMBJDNGLG*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x5E070);
+			return (::System::Func_2<::JBACCAGFHON*, ::KIIMBJDNGLG*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x78100);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::GBHADOLNLHE*>** StaticGet__13___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::GBHADOLNLHE*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x78108);
+		}
+
+		static ::System::Func_2<::JBACCAGFHON*, ::HOBAKOLBNMI*>** StaticGet__7___Create()
+		{
+			return (::System::Func_2<::JBACCAGFHON*, ::HOBAKOLBNMI*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x78110);
 		}
 
 	};

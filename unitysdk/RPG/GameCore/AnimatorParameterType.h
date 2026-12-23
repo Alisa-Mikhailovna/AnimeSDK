@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimatorParameterType_TypeDefinitionIndex = 16451;
+	inline static constexpr unsigned int AnimatorParameterType_TypeDefinitionIndex = 16882;
 
 	enum class AnimatorParameterType : ::System::Int32
 	{

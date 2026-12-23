@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/PlayerChallengeRecordData.h"
 class BPLFICOBKKK;
 
-#define RPG_CLIENT_PLAYERSTORYRECORDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE69A1E0)
-#define RPG_CLIENT_PLAYERSTORYRECORDDATA_SYNC_OFFSET UNITYSDK_OFFSET(0xE69A210)
+#define RPG_CLIENT_PLAYERSTORYRECORDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF0504E0)
+#define RPG_CLIENT_PLAYERSTORYRECORDDATA_SYNC_OFFSET UNITYSDK_OFFSET(0xF050500)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayerStoryRecordData_TypeDefinitionIndex = 65719;
+	inline static constexpr unsigned int PlayerStoryRecordData_TypeDefinitionIndex = 66907;
 
 	class PlayerStoryRecordData : public ::RPG::Client::PlayerChallengeRecordData
 	{

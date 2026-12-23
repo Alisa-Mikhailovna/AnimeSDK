@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CharaEyeLight_BloomIntensityID_TypeDefinitionIndex = 72216;
+	inline static constexpr unsigned int CharaEyeLight_BloomIntensityID_TypeDefinitionIndex = 73429;
 
 	enum class CharaEyeLight_BloomIntensityID : ::System::Int32
 	{

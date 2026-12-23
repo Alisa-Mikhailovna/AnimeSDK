@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFloorCustomFloat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BGHIBCMKGOO_CTOR_OFFSET UNITYSDK_OFFSET(0xBB10650)
-#define BGHIBCMKGOO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB10680)
+#define BGHIBCMKGOO_CTOR_OFFSET UNITYSDK_OFFSET(0xC222320)
+#define BGHIBCMKGOO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC222350)
 
-inline static constexpr unsigned int BGHIBCMKGOO_TypeDefinitionIndex = 53664;
+inline static constexpr unsigned int BGHIBCMKGOO_TypeDefinitionIndex = 54792;
 
 	class BGHIBCMKGOO
 	{

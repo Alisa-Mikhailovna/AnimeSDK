@@ -4,10 +4,10 @@
 class FJNBODHINDM;
 namespace System { class Object; }
 
-#define PCNHBHBGLGK_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xC90E560)
-#define PCNHBHBGLGK_CTOR_OFFSET UNITYSDK_OFFSET(0xC90E7C0)
+#define PCNHBHBGLGK_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xD11F1C0)
+#define PCNHBHBGLGK_CTOR_OFFSET UNITYSDK_OFFSET(0xD11F420)
 
-inline static constexpr unsigned int PCNHBHBGLGK_TypeDefinitionIndex = 55454;
+inline static constexpr unsigned int PCNHBHBGLGK_TypeDefinitionIndex = 56583;
 
 	class PCNHBHBGLGK : public ::System::Object
 	{

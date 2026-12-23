@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemGradientMode_TypeDefinitionIndex = 5261;
+	inline static constexpr unsigned int ParticleSystemGradientMode_TypeDefinitionIndex = 5273;
 
 	enum class ParticleSystemGradientMode : ::System::Int32
 	{

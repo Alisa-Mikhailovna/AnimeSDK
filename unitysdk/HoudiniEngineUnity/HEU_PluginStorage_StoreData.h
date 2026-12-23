@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_PLUGINSTORAGE_STOREDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB03E60)
+#define HOUDINIENGINEUNITY_HEU_PLUGINSTORAGE_STOREDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D91F780)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PluginStorage_StoreData_TypeDefinitionIndex = 41417;
+	inline static constexpr unsigned int HEU_PluginStorage_StoreData_TypeDefinitionIndex = 42075;
 
 	class HEU_PluginStorage_StoreData : public ::System::Object
 	{

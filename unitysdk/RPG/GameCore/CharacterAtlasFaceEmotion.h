@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterAtlasFaceEmotion; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERATLASFACEEMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E77A750)
-#define RPG_GAMECORE_CHARACTERATLASFACEEMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E77A640)
+#define RPG_GAMECORE_CHARACTERATLASFACEEMOTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F629370)
+#define RPG_GAMECORE_CHARACTERATLASFACEEMOTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F629260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterAtlasFaceEmotion_TypeDefinitionIndex = 22283;
+	inline static constexpr unsigned int CharacterAtlasFaceEmotion_TypeDefinitionIndex = 22930;
 
 	class CharacterAtlasFaceEmotion : public ::RPG::GameCore::JsonConfig
 	{

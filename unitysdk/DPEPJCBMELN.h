@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchRogueMagicScepterList; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DPEPJCBMELN_CTOR_OFFSET UNITYSDK_OFFSET(0x12DF6420)
-#define DPEPJCBMELN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x12DF6470)
+#define DPEPJCBMELN_CTOR_OFFSET UNITYSDK_OFFSET(0x144BE790)
+#define DPEPJCBMELN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x144BE7E0)
 
-inline static constexpr unsigned int DPEPJCBMELN_TypeDefinitionIndex = 60405;
+inline static constexpr unsigned int DPEPJCBMELN_TypeDefinitionIndex = 61541;
 
 	class DPEPJCBMELN
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DebateUIType_TypeDefinitionIndex = 25057;
+	inline static constexpr unsigned int DebateUIType_TypeDefinitionIndex = 25713;
 
 	enum class DebateUIType : ::System::Int32
 	{

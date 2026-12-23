@@ -4,12 +4,12 @@
 namespace RPG::Client::LimaoNews { class LimaoNewsWindowService; }
 namespace RPG::Client::LimaoNews { class LimaoNewsWorkProgressResultViewModel; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSWINDOWSERVICE___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE43920)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSWINDOWSERVICE___C__DISPLAYCLASS34_0__SHOWWORKPROGRESSRESULTPAGEBYVIEWMODEL_B__0_OFFSET UNITYSDK_OFFSET(0xDE44630)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSWINDOWSERVICE___C__DISPLAYCLASS34_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7CD740)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSWINDOWSERVICE___C__DISPLAYCLASS34_0__SHOWWORKPROGRESSRESULTPAGEBYVIEWMODEL_B__0_OFFSET UNITYSDK_OFFSET(0xE7CE010)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsWindowService___c__DisplayClass34_0_TypeDefinitionIndex = 83127;
+	inline static constexpr unsigned int LimaoNewsWindowService___c__DisplayClass34_0_TypeDefinitionIndex = 85035;
 
 	class LimaoNewsWindowService___c__DisplayClass34_0 : public ::System::Object
 	{

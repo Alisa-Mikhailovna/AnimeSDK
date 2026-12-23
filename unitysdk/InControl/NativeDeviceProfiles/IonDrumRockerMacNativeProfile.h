@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/NativeDeviceProfiles/Xbox360DriverMacNativeProfile.h"
 
-#define INCONTROL_NATIVEDEVICEPROFILES_IONDRUMROCKERMACNATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CBA1310)
-#define INCONTROL_NATIVEDEVICEPROFILES_IONDRUMROCKERMACNATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CBA1290)
+#define INCONTROL_NATIVEDEVICEPROFILES_IONDRUMROCKERMACNATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9BCB30)
+#define INCONTROL_NATIVEDEVICEPROFILES_IONDRUMROCKERMACNATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1D9BCAB0)
 
 namespace InControl::NativeDeviceProfiles
 {
-	inline static constexpr unsigned int IonDrumRockerMacNativeProfile_TypeDefinitionIndex = 42125;
+	inline static constexpr unsigned int IonDrumRockerMacNativeProfile_TypeDefinitionIndex = 42783;
 
 	class IonDrumRockerMacNativeProfile : public ::InControl::NativeDeviceProfiles::Xbox360DriverMacNativeProfile
 	{

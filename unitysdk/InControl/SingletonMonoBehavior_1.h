@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace InControl
 {
-	inline static constexpr unsigned int SingletonMonoBehavior_1_TypeDefinitionIndex = 41889;
+	inline static constexpr unsigned int SingletonMonoBehavior_1_TypeDefinitionIndex = 42547;
 
 	template <typename T>
 	class SingletonMonoBehavior_1 : public ::UnityEngine::MonoBehaviour

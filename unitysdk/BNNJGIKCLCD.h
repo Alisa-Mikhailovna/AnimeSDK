@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ReplaceCharacterEmotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BNNJGIKCLCD_CTOR_OFFSET UNITYSDK_OFFSET(0xC762B60)
-#define BNNJGIKCLCD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC762B90)
+#define BNNJGIKCLCD_CTOR_OFFSET UNITYSDK_OFFSET(0xD1322E0)
+#define BNNJGIKCLCD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD132310)
 
-inline static constexpr unsigned int BNNJGIKCLCD_TypeDefinitionIndex = 57085;
+inline static constexpr unsigned int BNNJGIKCLCD_TypeDefinitionIndex = 58215;
 
 	class BNNJGIKCLCD
 	{

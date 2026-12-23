@@ -5,19 +5,19 @@ namespace System { class String; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Button; }
 
-#define CCMLHBNNEGG_CTOR_OFFSET UNITYSDK_OFFSET(0xD0B8780)
-#define CCMLHBNNEGG_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0xD0B8620)
-#define CCMLHBNNEGG_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0xD0B8690)
+#define CCMLHBNNEGG_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD2D50)
+#define CCMLHBNNEGG_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0xDAD2BF0)
+#define CCMLHBNNEGG_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0xDAD2C60)
 
-inline static constexpr unsigned int CCMLHBNNEGG_TypeDefinitionIndex = 74972;
+inline static constexpr unsigned int CCMLHBNNEGG_TypeDefinitionIndex = 76198;
 
 	class CCMLHBNNEGG : public ::LBAMBIMMJKB
 	{
 	public:
 		::UnityEngine::Transform* HBFGLBPANNP; // 0x18
-		::UnityEngine::UI::Button* KBPPAEMBDFN; // 0x20
+		::UnityEngine::UI::Button* MKIJAAIAIOB; // 0x20
 		::UnityEngine::UI::Button* KGNBGFLCEDB; // 0x28
-		::UnityEngine::UI::Button* MKIJAAIAIOB; // 0x30
+		::UnityEngine::UI::Button* KBPPAEMBDFN; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CCMLHBNNEGG_CTOR_OFFSET))(this);

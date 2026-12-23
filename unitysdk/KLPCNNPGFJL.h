@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddTimelineEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KLPCNNPGFJL_CTOR_OFFSET UNITYSDK_OFFSET(0xBD815C0)
-#define KLPCNNPGFJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD815F0)
+#define KLPCNNPGFJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC484AB0)
+#define KLPCNNPGFJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC484AE0)
 
-inline static constexpr unsigned int KLPCNNPGFJL_TypeDefinitionIndex = 54523;
+inline static constexpr unsigned int KLPCNNPGFJL_TypeDefinitionIndex = 55652;
 
 	class KLPCNNPGFJL
 	{

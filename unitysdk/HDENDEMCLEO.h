@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HDENDEMCLEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC81B10)
+#define HDENDEMCLEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF2B30)
 
-inline static constexpr unsigned int HDENDEMCLEO_TypeDefinitionIndex = 43310;
+inline static constexpr unsigned int HDENDEMCLEO_TypeDefinitionIndex = 43958;
 
 	class HDENDEMCLEO : public ::System::Object
 	{

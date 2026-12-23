@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CINEMACHINE_CINEMACHINESTATEDRIVENCAMERA_PARENTHASH_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
+#define CINEMACHINE_CINEMACHINESTATEDRIVENCAMERA_PARENTHASH_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineStateDrivenCamera_ParentHash_TypeDefinitionIndex = 40681;
+	inline static constexpr unsigned int CinemachineStateDrivenCamera_ParentHash_TypeDefinitionIndex = 41340;
 
 	struct alignas(4) CinemachineStateDrivenCamera_ParentHash
 	{

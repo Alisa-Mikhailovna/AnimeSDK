@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FrameTimeBudgetType_TypeDefinitionIndex = 73090;
+	inline static constexpr unsigned int FrameTimeBudgetType_TypeDefinitionIndex = 74301;
 
 	enum class FrameTimeBudgetType : ::System::Int32
 	{

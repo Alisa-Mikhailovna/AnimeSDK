@@ -3,9 +3,9 @@
 #include "unitysdk/MABHMGJMHFC_EventUsage.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MABHMGJMHFC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E32E3E0)
+#define MABHMGJMHFC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1BF940)
 
-inline static constexpr unsigned int MABHMGJMHFC_TypeDefinitionIndex = 25492;
+inline static constexpr unsigned int MABHMGJMHFC_TypeDefinitionIndex = 26150;
 
 	class MABHMGJMHFC : public ::System::Attribute
 	{

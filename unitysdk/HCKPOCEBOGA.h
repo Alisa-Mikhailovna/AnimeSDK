@@ -6,23 +6,23 @@ namespace RPG::Client::Prop { class WolfBroPuzzleBoard; }
 namespace RPG::GameCore { class RestoreWolfBroPuzzleArchive; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HCKPOCEBOGA_CTOR_OFFSET UNITYSDK_OFFSET(0x16B63B20)
-#define HCKPOCEBOGA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B63FC0)
-#define HCKPOCEBOGA_DPFMDIHKNMC_OFFSET UNITYSDK_OFFSET(0x16B64300)
-#define HCKPOCEBOGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B63C00)
-#define HCKPOCEBOGA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16B63E70)
-#define HCKPOCEBOGA_TICK_OFFSET UNITYSDK_OFFSET(0x16B641A0)
+#define HCKPOCEBOGA_CTOR_OFFSET UNITYSDK_OFFSET(0x176CDBC0)
+#define HCKPOCEBOGA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x176CE060)
+#define HCKPOCEBOGA_DPFMDIHKNMC_OFFSET UNITYSDK_OFFSET(0x176CE3A0)
+#define HCKPOCEBOGA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176CDCA0)
+#define HCKPOCEBOGA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x176CDF10)
+#define HCKPOCEBOGA_TICK_OFFSET UNITYSDK_OFFSET(0x176CE240)
 
-inline static constexpr unsigned int HCKPOCEBOGA_TypeDefinitionIndex = 59657;
+inline static constexpr unsigned int HCKPOCEBOGA_TypeDefinitionIndex = 60791;
 
 	class HCKPOCEBOGA : public ::GELIALJDFBL
 	{
 	public:
-		::KFELGAIGHAP* EHOAHCNLNAN; // 0x18
+		::RPG::Client::Prop::WolfBroPuzzleBoard* PNMFAOJNNIC; // 0x18
 		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
-		::KFELGAIGHAP* BBLAHCCDCDH; // 0x28
-		::RPG::Client::Prop::WolfBroPuzzleBoard* PNMFAOJNNIC; // 0x30
-		::RPG::GameCore::RestoreWolfBroPuzzleArchive* IGHAHBNLIJA; // 0x38
+		::RPG::GameCore::RestoreWolfBroPuzzleArchive* IGHAHBNLIJA; // 0x28
+		::KFELGAIGHAP* BBLAHCCDCDH; // 0x30
+		::KFELGAIGHAP* EHOAHCNLNAN; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RestoreWolfBroPuzzleArchive* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RestoreWolfBroPuzzleArchive*))((::PBYTE)hIl2Cpp + HCKPOCEBOGA_CTOR_OFFSET))(this, a1, a2);

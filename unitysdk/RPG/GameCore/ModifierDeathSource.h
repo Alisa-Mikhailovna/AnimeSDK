@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierDeathSource_TypeDefinitionIndex = 18423;
+	inline static constexpr unsigned int ModifierDeathSource_TypeDefinitionIndex = 19043;
 
 	enum class ModifierDeathSource : ::System::Int32
 	{

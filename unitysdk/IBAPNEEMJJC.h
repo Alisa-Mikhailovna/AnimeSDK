@@ -5,17 +5,17 @@
 class HEKHCLACHJE;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyCollection_1; }
 
-#define IBAPNEEMJJC_CTOR_OFFSET UNITYSDK_OFFSET(0x16DD2590)
-#define IBAPNEEMJJC_GET_DELTA_OFFSET UNITYSDK_OFFSET(0x16DD2580)
-#define IBAPNEEMJJC_GET_TARGETS_OFFSET UNITYSDK_OFFSET(0x16DD2570)
+#define IBAPNEEMJJC_CTOR_OFFSET UNITYSDK_OFFSET(0x17915800)
+#define IBAPNEEMJJC_GET_DELTA_OFFSET UNITYSDK_OFFSET(0x179157F0)
+#define IBAPNEEMJJC_GET_TARGETS_OFFSET UNITYSDK_OFFSET(0x179157E0)
 
-inline static constexpr unsigned int IBAPNEEMJJC_TypeDefinitionIndex = 82578;
+inline static constexpr unsigned int IBAPNEEMJJC_TypeDefinitionIndex = 84488;
 
 	class IBAPNEEMJJC : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IReadOnlyCollection_1<::RPG::Client::MechCraft::MechCraftAttributeType>* _Targets_k__BackingField; // 0x10
-		::HEKHCLACHJE* _Delta_k__BackingField; // 0x18
+		::HEKHCLACHJE* _Delta_k__BackingField; // 0x10
+		::System::Collections::Generic::IReadOnlyCollection_1<::RPG::Client::MechCraft::MechCraftAttributeType>* _Targets_k__BackingField; // 0x18
 		::System::Void _ctor(::System::Collections::Generic::IReadOnlyCollection_1<::RPG::Client::MechCraft::MechCraftAttributeType>* a1, ::HEKHCLACHJE* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IReadOnlyCollection_1<::RPG::Client::MechCraft::MechCraftAttributeType>*, ::HEKHCLACHJE*))((::PBYTE)hIl2Cpp + IBAPNEEMJJC_CTOR_OFFSET))(this, a1, a2);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int AssemblyPhase_TypeDefinitionIndex = 44761;
+	inline static constexpr unsigned int AssemblyPhase_TypeDefinitionIndex = 45458;
 
 	enum class AssemblyPhase : ::System::Int32
 	{

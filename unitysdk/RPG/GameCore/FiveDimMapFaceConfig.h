@@ -8,12 +8,12 @@ namespace RPG::GameCore { class FiveDimMapFaceConfig; }
 namespace RPG::GameCore { class FiveDimMapSurfaceConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMMAPFACECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D4630)
-#define RPG_GAMECORE_FIVEDIMMAPFACECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8D4320)
+#define RPG_GAMECORE_FIVEDIMMAPFACECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7692E0)
+#define RPG_GAMECORE_FIVEDIMMAPFACECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F768FD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimMapFaceConfig_TypeDefinitionIndex = 18683;
+	inline static constexpr unsigned int FiveDimMapFaceConfig_TypeDefinitionIndex = 19303;
 
 	class FiveDimMapFaceConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ILBattleAvatarPromotionEffectType_TypeDefinitionIndex = 13932;
+	inline static constexpr unsigned int ILBattleAvatarPromotionEffectType_TypeDefinitionIndex = 14298;
 
 	enum class ILBattleAvatarPromotionEffectType : ::System::Int32
 	{

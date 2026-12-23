@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TalkModule_OptionType_TypeDefinitionIndex = 69981;
+	inline static constexpr unsigned int TalkModule_OptionType_TypeDefinitionIndex = 71183;
 
 	enum class TalkModule_OptionType : ::System::Int32
 	{

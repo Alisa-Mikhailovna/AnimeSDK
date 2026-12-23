@@ -8,24 +8,24 @@ namespace RPG::GameCore { class LevelInsertAbilityFinish; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_CLEAR_OFFSET UNITYSDK_OFFSET(0xF1F5810)
-#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_CTOR_OFFSET UNITYSDK_OFFSET(0xF1F5930)
-#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF1F58E0)
-#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF1F5890)
-#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_INIT_OFFSET UNITYSDK_OFFSET(0xF1F5710)
+#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_CLEAR_OFFSET UNITYSDK_OFFSET(0xFBBD1B0)
+#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_CTOR_OFFSET UNITYSDK_OFFSET(0xFBBD2D0)
+#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xFBBD280)
+#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xFBBD230)
+#define RPG_GAMECORE_LEVELINSERTABILITYFINISH_INIT_OFFSET UNITYSDK_OFFSET(0xFBBD0B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelInsertAbilityFinish_TypeDefinitionIndex = 58058;
+	inline static constexpr unsigned int LevelInsertAbilityFinish_TypeDefinitionIndex = 59189;
 
 	class LevelInsertAbilityFinish : public ::CMPGEAFHHDC
 	{
 	public:
-		::RPG::GameCore::GameEntity* CasterEntity; // 0x18
+		::System::String* InsertAbilityName; // 0x18
 		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* TargetList; // 0x20
-		::System::String* InsertAbilityName; // 0x28
-		::System::Boolean ShowInActionBar; // 0x30
-		::System::Boolean Silence; // 0x31
+		::RPG::GameCore::GameEntity* CasterEntity; // 0x28
+		::System::Boolean Silence; // 0x30
+		::System::Boolean ShowInActionBar; // 0x31
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LEVELINSERTABILITYFINISH_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearDialogCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FGCHEJGIOMI_CTOR_OFFSET UNITYSDK_OFFSET(0x16671A50)
-#define FGCHEJGIOMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16671A80)
+#define FGCHEJGIOMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1719C480)
+#define FGCHEJGIOMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1719C4B0)
 
-inline static constexpr unsigned int FGCHEJGIOMI_TypeDefinitionIndex = 59265;
+inline static constexpr unsigned int FGCHEJGIOMI_TypeDefinitionIndex = 60397;
 
 	class FGCHEJGIOMI
 	{

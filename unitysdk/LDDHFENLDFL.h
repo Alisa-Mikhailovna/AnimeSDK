@@ -4,10 +4,10 @@
 class DIHCJLDIMNA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LDDHFENLDFL_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB2340)
-#define LDDHFENLDFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEB2420)
+#define LDDHFENLDFL_CTOR_OFFSET UNITYSDK_OFFSET(0xC5FE650)
+#define LDDHFENLDFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5FE730)
 
-inline static constexpr unsigned int LDDHFENLDFL_TypeDefinitionIndex = 56615;
+inline static constexpr unsigned int LDDHFENLDFL_TypeDefinitionIndex = 57744;
 
 	class LDDHFENLDFL
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MapPropDef; }
 
-#define BIDDFDEAEGB___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE32EA0)
-#define BIDDFDEAEGB___C__DISPLAYCLASS42_0___UPDATEPROP_B__0_OFFSET UNITYSDK_OFFSET(0xBE351E0)
+#define BIDDFDEAEGB___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC549EF0)
+#define BIDDFDEAEGB___C__DISPLAYCLASS42_0___UPDATEPROP_B__0_OFFSET UNITYSDK_OFFSET(0xC54C260)
 
-inline static constexpr unsigned int BIDDFDEAEGB___c__DisplayClass42_0_TypeDefinitionIndex = 63530;
+inline static constexpr unsigned int BIDDFDEAEGB___c__DisplayClass42_0_TypeDefinitionIndex = 64708;
 
 	class BIDDFDEAEGB___c__DisplayClass42_0 : public ::System::Object
 	{

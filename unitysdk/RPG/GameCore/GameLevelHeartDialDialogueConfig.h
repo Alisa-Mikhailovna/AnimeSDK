@@ -7,12 +7,12 @@ namespace RPG::GameCore { class GameLevelHeartDialPerformance; }
 namespace RPG::GameCore { class LevelDialogInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GAMELEVELHEARTDIALDIALOGUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E921280)
-#define RPG_GAMECORE_GAMELEVELHEARTDIALDIALOGUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E920F30)
+#define RPG_GAMECORE_GAMELEVELHEARTDIALDIALOGUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B18C0)
+#define RPG_GAMECORE_GAMELEVELHEARTDIALDIALOGUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7B1570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameLevelHeartDialDialogueConfig_TypeDefinitionIndex = 17587;
+	inline static constexpr unsigned int GameLevelHeartDialDialogueConfig_TypeDefinitionIndex = 18206;
 
 	class GameLevelHeartDialDialogueConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/NADABFJHEHM.h"
 namespace RPG::Client { class AnniversaryCollectionPanelData; }
 
-#define NKNHLLEFDOM_CTOR_OFFSET UNITYSDK_OFFSET(0xC523C00)
-#define NKNHLLEFDOM_MNFDJHCGKNE_OFFSET UNITYSDK_OFFSET(0xC523C10)
+#define NKNHLLEFDOM_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD24D0)
+#define NKNHLLEFDOM_MNFDJHCGKNE_OFFSET UNITYSDK_OFFSET(0xCCD24E0)
 
-inline static constexpr unsigned int NKNHLLEFDOM_TypeDefinitionIndex = 63806;
+inline static constexpr unsigned int NKNHLLEFDOM_TypeDefinitionIndex = 64983;
 
 	class NKNHLLEFDOM : public ::NADABFJHEHM
 	{

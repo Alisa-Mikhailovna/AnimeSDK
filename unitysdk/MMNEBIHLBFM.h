@@ -4,10 +4,10 @@
 class JGLCNFPHNEA;
 namespace RPG::Client::DepletablePool { class DepletablePool; }
 
-#define MMNEBIHLBFM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC296C50)
-#define MMNEBIHLBFM_CTOR_OFFSET UNITYSDK_OFFSET(0xC297140)
+#define MMNEBIHLBFM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCA2BFD0)
+#define MMNEBIHLBFM_CTOR_OFFSET UNITYSDK_OFFSET(0xCA2C4C0)
 
-inline static constexpr unsigned int MMNEBIHLBFM_TypeDefinitionIndex = 76977;
+inline static constexpr unsigned int MMNEBIHLBFM_TypeDefinitionIndex = 78221;
 
 	class MMNEBIHLBFM : public ::System::Object
 	{

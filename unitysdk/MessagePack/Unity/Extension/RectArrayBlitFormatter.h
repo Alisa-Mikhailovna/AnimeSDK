@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define MESSAGEPACK_UNITY_EXTENSION_RECTARRAYBLITFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCEC4C0)
-#define MESSAGEPACK_UNITY_EXTENSION_RECTARRAYBLITFORMATTER_GET_TYPECODE_OFFSET UNITYSDK_OFFSET(0x1CCEC4B0)
+#define MESSAGEPACK_UNITY_EXTENSION_RECTARRAYBLITFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB08000)
+#define MESSAGEPACK_UNITY_EXTENSION_RECTARRAYBLITFORMATTER_GET_TYPECODE_OFFSET UNITYSDK_OFFSET(0x1DB07FF0)
 
 namespace MessagePack::Unity::Extension
 {
-	inline static constexpr unsigned int RectArrayBlitFormatter_TypeDefinitionIndex = 10171;
+	inline static constexpr unsigned int RectArrayBlitFormatter_TypeDefinitionIndex = 10300;
 
 	class RectArrayBlitFormatter
 	{

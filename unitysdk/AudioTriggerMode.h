@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AudioTriggerMode_TypeDefinitionIndex = 48547;
+inline static constexpr unsigned int AudioTriggerMode_TypeDefinitionIndex = 49393;
 
 	enum class AudioTriggerMode : ::System::Int32
 	{

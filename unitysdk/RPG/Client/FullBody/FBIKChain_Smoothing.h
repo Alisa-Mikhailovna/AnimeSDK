@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FullBody
 {
-	inline static constexpr unsigned int FBIKChain_Smoothing_TypeDefinitionIndex = 76377;
+	inline static constexpr unsigned int FBIKChain_Smoothing_TypeDefinitionIndex = 77621;
 
 	enum class FBIKChain_Smoothing : ::System::Int32
 	{

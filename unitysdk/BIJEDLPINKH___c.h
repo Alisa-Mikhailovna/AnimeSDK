@@ -4,18 +4,18 @@
 class BIJEDLPINKH;
 namespace System { class Object; }
 
-#define BIJEDLPINKH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F160530)
-#define BIJEDLPINKH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F160570)
-#define BIJEDLPINKH___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F160580)
+#define BIJEDLPINKH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20007550)
+#define BIJEDLPINKH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20007590)
+#define BIJEDLPINKH___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x200075A0)
 
-inline static constexpr unsigned int BIJEDLPINKH___c_TypeDefinitionIndex = 30901;
+inline static constexpr unsigned int BIJEDLPINKH___c_TypeDefinitionIndex = 31659;
 
 	class BIJEDLPINKH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A530);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42360);
 		}
 
 		static ::System::Void _cctor()

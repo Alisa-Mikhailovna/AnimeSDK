@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierInfectType_TypeDefinitionIndex = 25156;
+	inline static constexpr unsigned int ModifierInfectType_TypeDefinitionIndex = 25813;
 
 	enum class ModifierInfectType : ::System::Int32
 	{

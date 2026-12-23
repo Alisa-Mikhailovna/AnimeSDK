@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightTrailblazeBoughtProperty; }
 namespace RPG::GameCore { class GridFightTrailblazeGoodsConfigRow; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDCB96E0)
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__DISPLAYCLASS11_0__SYNCBOUGHTGOODS_B__0_OFFSET UNITYSDK_OFFSET(0xDCBADF0)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE65AA80)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__DISPLAYCLASS11_0__SYNCBOUGHTGOODS_B__0_OFFSET UNITYSDK_OFFSET(0xE65C0C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTrailblazeEffect___c__DisplayClass11_0_TypeDefinitionIndex = 67276;
+	inline static constexpr unsigned int GridFightTrailblazeEffect___c__DisplayClass11_0_TypeDefinitionIndex = 68468;
 
 	class GridFightTrailblazeEffect___c__DisplayClass11_0 : public ::System::Object
 	{

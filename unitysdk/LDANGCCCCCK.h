@@ -6,17 +6,17 @@ class LDANGCCCCCK;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define LDANGCCCCCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2D1500)
-#define LDANGCCCCCK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E2D1510)
-#define LDANGCCCCCK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2D14D0)
+#define LDANGCCCCCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F161CD0)
+#define LDANGCCCCCK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F161CE0)
+#define LDANGCCCCCK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F161CA0)
 
-inline static constexpr unsigned int LDANGCCCCCK_TypeDefinitionIndex = 21885;
+inline static constexpr unsigned int LDANGCCCCCK_TypeDefinitionIndex = 22532;
 
 	class LDANGCCCCCK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::System::String* MGJPIILDPMF; // 0x20
+		::System::String* MGJPIILDPMF; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LDANGCCCCCK_CTOR_OFFSET))(this);

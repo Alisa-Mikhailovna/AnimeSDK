@@ -6,20 +6,20 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class Object; }
 
-#define IOLJJKJGGFK_CTOR_OFFSET UNITYSDK_OFFSET(0xB846910)
-#define IOLJJKJGGFK_FOEBLLFDCIH_OFFSET UNITYSDK_OFFSET(0xB846840)
+#define IOLJJKJGGFK_CTOR_OFFSET UNITYSDK_OFFSET(0xBED6FF0)
+#define IOLJJKJGGFK_FOEBLLFDCIH_OFFSET UNITYSDK_OFFSET(0xBEC5AA0)
 
-inline static constexpr unsigned int IOLJJKJGGFK_TypeDefinitionIndex = 62327;
+inline static constexpr unsigned int IOLJJKJGGFK_TypeDefinitionIndex = 63488;
 
 	class IOLJJKJGGFK : public ::System::Object
 	{
 	public:
 		::System::Object* LOMLIPOLBKM; // 0x10
-		::RPG::Client::WorldShiftingReason KDHPKOFLNFM; // 0x18
-		::UnityEngine::Vector3 DGHHMAPHHOK; // 0x1C
-		::UnityEngine::Quaternion MCPHEDGBAOF; // 0x28
-		::UnityEngine::Quaternion JDLKKPIFNDD; // 0x38
-		::UnityEngine::Vector3 JMKBGFNBOAO; // 0x48
+		::UnityEngine::Vector3 JMKBGFNBOAO; // 0x18
+		::UnityEngine::Vector3 DGHHMAPHHOK; // 0x24
+		::UnityEngine::Quaternion MCPHEDGBAOF; // 0x30
+		::RPG::Client::WorldShiftingReason KDHPKOFLNFM; // 0x40
+		::UnityEngine::Quaternion JDLKKPIFNDD; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IOLJJKJGGFK_CTOR_OFFSET))(this);

@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarblePhaseRow; }
 
-#define RPG_GAMECORE_MARBLEPHASEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5EC00)
-#define RPG_GAMECORE_MARBLEPHASEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA5E5C0)
+#define RPG_GAMECORE_MARBLEPHASEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F909050)
+#define RPG_GAMECORE_MARBLEPHASEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F908A10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarblePhaseRow_TypeDefinitionIndex = 11924;
+	inline static constexpr unsigned int MarblePhaseRow_TypeDefinitionIndex = 12287;
 
 	class MarblePhaseRow : public ::System::Object
 	{

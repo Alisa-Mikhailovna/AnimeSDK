@@ -7,16 +7,16 @@ class PICFNOPIMNB;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define PICFNOPIMNB___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB838E0)
-#define PICFNOPIMNB___C__DISPLAYCLASS4_0__GETDISPLAYDATA_B__0_OFFSET UNITYSDK_OFFSET(0xCB84DA0)
+#define PICFNOPIMNB___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3A0940)
+#define PICFNOPIMNB___C__DISPLAYCLASS4_0__GETDISPLAYDATA_B__0_OFFSET UNITYSDK_OFFSET(0xD3A1E00)
 
-inline static constexpr unsigned int PICFNOPIMNB___c__DisplayClass4_0_TypeDefinitionIndex = 53030;
+inline static constexpr unsigned int PICFNOPIMNB___c__DisplayClass4_0_TypeDefinitionIndex = 54142;
 
 	class PICFNOPIMNB___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::PICFNOPIMNB* __4__this; // 0x10
-		::RPG::AvatarSystem::IAvatar* avatar; // 0x18
+		::RPG::AvatarSystem::IAvatar* avatar; // 0x10
+		::PICFNOPIMNB* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PICFNOPIMNB___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);

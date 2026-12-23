@@ -4,18 +4,18 @@
 class FHLEBDMFCHL;
 namespace System { class Object; }
 
-#define FHLEBDMFCHL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6945F0)
-#define FHLEBDMFCHL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F694630)
-#define FHLEBDMFCHL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F694640)
+#define FHLEBDMFCHL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20565980)
+#define FHLEBDMFCHL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205659C0)
+#define FHLEBDMFCHL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x205659D0)
 
-inline static constexpr unsigned int FHLEBDMFCHL___c_TypeDefinitionIndex = 30930;
+inline static constexpr unsigned int FHLEBDMFCHL___c_TypeDefinitionIndex = 31688;
 
 	class FHLEBDMFCHL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43D30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50600);
 		}
 
 		static ::System::Void _cctor()

@@ -7,17 +7,17 @@ class IKIJNECGDFB;
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define IKIJNECGDFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E101E50)
-#define IKIJNECGDFB_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E101E60)
-#define IKIJNECGDFB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E101E20)
+#define IKIJNECGDFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF8AEC0)
+#define IKIJNECGDFB_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF8AED0)
+#define IKIJNECGDFB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF8AE90)
 
-inline static constexpr unsigned int IKIJNECGDFB_TypeDefinitionIndex = 22818;
+inline static constexpr unsigned int IKIJNECGDFB_TypeDefinitionIndex = 23465;
 
 	class IKIJNECGDFB : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::GOCOEDLLDFP*>* FCPLACGGGKP; // 0x18
-		::System::String* FKODHMAJOAB; // 0x20
+		::System::String* FKODHMAJOAB; // 0x18
+		::Il2CppArray<::GOCOEDLLDFP*>* FCPLACGGGKP; // 0x20
 		::Il2CppArray<::RPG::GameCore::TaskConfig*>* JMBDGIALBEN; // 0x28
 		::System::Void _ctor()
 		{

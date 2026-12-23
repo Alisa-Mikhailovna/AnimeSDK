@@ -6,18 +6,18 @@
 class CPNBEPCCCDH;
 class FCOEMCEDLNL;
 
-#define CPNBEPCCCDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEE6EB0)
-#define CPNBEPCCCDH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEE6ED0)
-#define CPNBEPCCCDH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEE6E70)
+#define CPNBEPCCCDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD9E040)
+#define CPNBEPCCCDH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD9E060)
+#define CPNBEPCCCDH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD9E000)
 
-inline static constexpr unsigned int CPNBEPCCCDH_TypeDefinitionIndex = 21809;
+inline static constexpr unsigned int CPNBEPCCCDH_TypeDefinitionIndex = 22456;
 
 	class CPNBEPCCCDH : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::Single GADCHMOGPAO; // 0x18
-		::RPG::GameCore::FiveDimPlayerResetMode FCGFFAJIBKA; // 0x1C
-		::RPG::GameCore::FiveDimPlayerResetSweepDirection OJPNBGDKPJP; // 0x20
+		::RPG::GameCore::FiveDimPlayerResetMode FCGFFAJIBKA; // 0x18
+		::RPG::GameCore::FiveDimPlayerResetSweepDirection OJPNBGDKPJP; // 0x1C
+		::System::Single GADCHMOGPAO; // 0x20
 		::System::Single NIDNKPMPIHL; // 0x24
 		::System::Void _ctor()
 		{

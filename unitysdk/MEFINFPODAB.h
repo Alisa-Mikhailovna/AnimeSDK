@@ -7,25 +7,25 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 class DFFPKLFKGAO;
-class GLDAMFHLMPM_LINELOKDPNG;
+class GLDAMFHLMPM_EOOPBLIIPGP;
 class MADHNHEMBOJ;
 namespace RPG::Client { class CloudUIPosReporterMono; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class RectTransform; }
 
-#define MEFINFPODAB_AEDKLEBHLCG_OFFSET UNITYSDK_OFFSET(0xC1741C0)
-#define MEFINFPODAB_CDAGCKHFKBO_OFFSET UNITYSDK_OFFSET(0xC174360)
-#define MEFINFPODAB_CTOR_OFFSET UNITYSDK_OFFSET(0xC175180)
-#define MEFINFPODAB_DNLHBKDMIHI_OFFSET UNITYSDK_OFFSET(0xC173E30)
-#define MEFINFPODAB_GNPKMOLBNMI_OFFSET UNITYSDK_OFFSET(0xC1746E0)
-#define MEFINFPODAB_HLLAJNELHPL_OFFSET UNITYSDK_OFFSET(0xC174EB0)
-#define MEFINFPODAB_IAOPPMMMOII_OFFSET UNITYSDK_OFFSET(0xC175020)
-#define MEFINFPODAB_IOBFPODCOFL_OFFSET UNITYSDK_OFFSET(0xC174080)
-#define MEFINFPODAB_OFDKPMPKAIA_OFFSET UNITYSDK_OFFSET(0xC175150)
-#define MEFINFPODAB_OJPLJKMHFPE_OFFSET UNITYSDK_OFFSET(0xC174C20)
+#define MEFINFPODAB_AEDKLEBHLCG_OFFSET UNITYSDK_OFFSET(0xC8F6700)
+#define MEFINFPODAB_CDAGCKHFKBO_OFFSET UNITYSDK_OFFSET(0xC8F68A0)
+#define MEFINFPODAB_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F76C0)
+#define MEFINFPODAB_DNLHBKDMIHI_OFFSET UNITYSDK_OFFSET(0xC8F6370)
+#define MEFINFPODAB_GNPKMOLBNMI_OFFSET UNITYSDK_OFFSET(0xC8F6C20)
+#define MEFINFPODAB_HLLAJNELHPL_OFFSET UNITYSDK_OFFSET(0xC8F73F0)
+#define MEFINFPODAB_IAOPPMMMOII_OFFSET UNITYSDK_OFFSET(0xC8F7560)
+#define MEFINFPODAB_IOBFPODCOFL_OFFSET UNITYSDK_OFFSET(0xC8F65C0)
+#define MEFINFPODAB_OFDKPMPKAIA_OFFSET UNITYSDK_OFFSET(0xC8F7690)
+#define MEFINFPODAB_OJPLJKMHFPE_OFFSET UNITYSDK_OFFSET(0xC8F7160)
 
-inline static constexpr unsigned int MEFINFPODAB_TypeDefinitionIndex = 61130;
+inline static constexpr unsigned int MEFINFPODAB_TypeDefinitionIndex = 62267;
 
 	class MEFINFPODAB : public ::System::Object
 	{
@@ -41,19 +41,19 @@ inline static constexpr unsigned int MEFINFPODAB_TypeDefinitionIndex = 61130;
 			return ((::System::Collections::Generic::List_1<::System::Object*>*(*)(::PVOID, ::RPG::Client::CloudUIPosReporterMono*))((::PBYTE)hIl2Cpp + MEFINFPODAB_DNLHBKDMIHI_OFFSET))(this, a1);
 		}
 
-		::System::Boolean IOBFPODCOFL(::UnityEngine::RectTransform* a1, ::GLDAMFHLMPM_LINELOKDPNG* a2)
+		::System::Boolean IOBFPODCOFL(::UnityEngine::RectTransform* a1, ::GLDAMFHLMPM_EOOPBLIIPGP* a2)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::RectTransform*, ::GLDAMFHLMPM_LINELOKDPNG*))((::PBYTE)hIl2Cpp + MEFINFPODAB_IOBFPODCOFL_OFFSET))(this, a1, a2);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::RectTransform*, ::GLDAMFHLMPM_EOOPBLIIPGP*))((::PBYTE)hIl2Cpp + MEFINFPODAB_IOBFPODCOFL_OFFSET))(this, a1, a2);
 		}
 
-		::System::Boolean AEDKLEBHLCG(::UnityEngine::RectTransform* a1, ::GLDAMFHLMPM_LINELOKDPNG* a2)
+		::System::Boolean AEDKLEBHLCG(::UnityEngine::RectTransform* a1, ::GLDAMFHLMPM_EOOPBLIIPGP* a2)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::RectTransform*, ::GLDAMFHLMPM_LINELOKDPNG*))((::PBYTE)hIl2Cpp + MEFINFPODAB_AEDKLEBHLCG_OFFSET))(this, a1, a2);
+			return ((::System::Boolean(*)(::PVOID, ::UnityEngine::RectTransform*, ::GLDAMFHLMPM_EOOPBLIIPGP*))((::PBYTE)hIl2Cpp + MEFINFPODAB_AEDKLEBHLCG_OFFSET))(this, a1, a2);
 		}
 
-		::GLDAMFHLMPM_LINELOKDPNG* GNPKMOLBNMI(::UnityEngine::RectTransform* a1, ::UnityEngine::Vector3 a2, ::UnityEngine::Vector3 a3, ::GLDAMFHLMPM_UIElementType a4)
+		::GLDAMFHLMPM_EOOPBLIIPGP* GNPKMOLBNMI(::UnityEngine::RectTransform* a1, ::UnityEngine::Vector3 a2, ::UnityEngine::Vector3 a3, ::GLDAMFHLMPM_UIElementType a4)
 		{
-			return ((::GLDAMFHLMPM_LINELOKDPNG*(*)(::PVOID, ::UnityEngine::RectTransform*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::GLDAMFHLMPM_UIElementType))((::PBYTE)hIl2Cpp + MEFINFPODAB_GNPKMOLBNMI_OFFSET))(this, a1, a2, a3, a4);
+			return ((::GLDAMFHLMPM_EOOPBLIIPGP*(*)(::PVOID, ::UnityEngine::RectTransform*, ::UnityEngine::Vector3, ::UnityEngine::Vector3, ::GLDAMFHLMPM_UIElementType))((::PBYTE)hIl2Cpp + MEFINFPODAB_GNPKMOLBNMI_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::System::Nullable_1<::UnityEngine::Vector2> CDAGCKHFKBO()

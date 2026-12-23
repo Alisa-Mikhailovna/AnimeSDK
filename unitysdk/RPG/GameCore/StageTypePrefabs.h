@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageTypePrefabs; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STAGETYPEPREFABS_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED272B0)
-#define RPG_GAMECORE_STAGETYPEPREFABS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED271C0)
+#define RPG_GAMECORE_STAGETYPEPREFABS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6F0D0)
+#define RPG_GAMECORE_STAGETYPEPREFABS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6EFE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageTypePrefabs_TypeDefinitionIndex = 16522;
+	inline static constexpr unsigned int StageTypePrefabs_TypeDefinitionIndex = 16953;
 
 	class StageTypePrefabs : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,10 +6,10 @@ namespace System { class String; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define EFFECT_SETMATERIALPROPERTYBYRULES_CTOR_OFFSET UNITYSDK_OFFSET(0x164F5E00)
-#define EFFECT_SETMATERIALPROPERTYBYRULES_ONENABLE_OFFSET UNITYSDK_OFFSET(0x164F5D90)
+#define EFFECT_SETMATERIALPROPERTYBYRULES_CTOR_OFFSET UNITYSDK_OFFSET(0x16FCFCD0)
+#define EFFECT_SETMATERIALPROPERTYBYRULES_ONENABLE_OFFSET UNITYSDK_OFFSET(0x16FCFC60)
 
-inline static constexpr unsigned int Effect_SetMaterialPropertyByRules_TypeDefinitionIndex = 48484;
+inline static constexpr unsigned int Effect_SetMaterialPropertyByRules_TypeDefinitionIndex = 49330;
 
 	class Effect_SetMaterialPropertyByRules : public ::UnityEngine::MonoBehaviour
 	{

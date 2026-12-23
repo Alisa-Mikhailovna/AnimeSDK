@@ -4,19 +4,19 @@
 class GLLFJFJBIBC;
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceSessionStageResultBase; }
 
-#define IJHEEJFBLLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1743A200)
-#define IJHEEJFBLLD_GET_LINEUP_OFFSET UNITYSDK_OFFSET(0x1743A1E0)
-#define IJHEEJFBLLD_GET_RESULT_OFFSET UNITYSDK_OFFSET(0x1743A1C0)
-#define IJHEEJFBLLD_SET_LINEUP_OFFSET UNITYSDK_OFFSET(0x1743A1F0)
-#define IJHEEJFBLLD_SET_RESULT_OFFSET UNITYSDK_OFFSET(0x1743A1D0)
+#define IJHEEJFBLLD_CTOR_OFFSET UNITYSDK_OFFSET(0xBE04970)
+#define IJHEEJFBLLD_GET_LINEUP_OFFSET UNITYSDK_OFFSET(0xBE04950)
+#define IJHEEJFBLLD_GET_RESULT_OFFSET UNITYSDK_OFFSET(0xBE04930)
+#define IJHEEJFBLLD_SET_LINEUP_OFFSET UNITYSDK_OFFSET(0xBE04960)
+#define IJHEEJFBLLD_SET_RESULT_OFFSET UNITYSDK_OFFSET(0xBE04940)
 
-inline static constexpr unsigned int IJHEEJFBLLD_TypeDefinitionIndex = 84262;
+inline static constexpr unsigned int IJHEEJFBLLD_TypeDefinitionIndex = 86935;
 
 	class IJHEEJFBLLD : public ::System::Object
 	{
 	public:
-		::GLLFJFJBIBC* _Lineup_k__BackingField; // 0x10
-		::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase* _Result_k__BackingField; // 0x18
+		::RPG::Client::Challenge::Tierce::ChallengeTierceSessionStageResultBase* _Result_k__BackingField; // 0x10
+		::GLLFJFJBIBC* _Lineup_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IJHEEJFBLLD_CTOR_OFFSET))(this);

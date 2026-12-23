@@ -5,9 +5,9 @@ namespace RPG::GameCore { class MatchThreeScoreCurveRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MHFDIJDNJNN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEC260)
+#define MHFDIJDNJNN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93CD20)
 
-inline static constexpr unsigned int MHFDIJDNJNN_TypeDefinitionIndex = 43226;
+inline static constexpr unsigned int MHFDIJDNJNN_TypeDefinitionIndex = 43874;
 
 	class MHFDIJDNJNN : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByComparePerformance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKBEKIPNPGG_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD6990)
-#define PKBEKIPNPGG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBD69C0)
+#define PKBEKIPNPGG_CTOR_OFFSET UNITYSDK_OFFSET(0xD3F4600)
+#define PKBEKIPNPGG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD3F4630)
 
-inline static constexpr unsigned int PKBEKIPNPGG_TypeDefinitionIndex = 53689;
+inline static constexpr unsigned int PKBEKIPNPGG_TypeDefinitionIndex = 54817;
 
 	class PKBEKIPNPGG
 	{

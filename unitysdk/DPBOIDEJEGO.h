@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetControlSkillMapping; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DPBOIDEJEGO_CTOR_OFFSET UNITYSDK_OFFSET(0x12DF4600)
-#define DPBOIDEJEGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DF4630)
+#define DPBOIDEJEGO_CTOR_OFFSET UNITYSDK_OFFSET(0x144BC850)
+#define DPBOIDEJEGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x144BC880)
 
-inline static constexpr unsigned int DPBOIDEJEGO_TypeDefinitionIndex = 56564;
+inline static constexpr unsigned int DPBOIDEJEGO_TypeDefinitionIndex = 57693;
 
 	class DPBOIDEJEGO
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GuardingState_TypeDefinitionIndex = 53531;
+	inline static constexpr unsigned int GuardingState_TypeDefinitionIndex = 54644;
 
 	enum class GuardingState : ::System::Int32
 	{

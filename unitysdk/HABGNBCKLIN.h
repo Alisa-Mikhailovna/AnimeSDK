@@ -3,10 +3,10 @@
 class LDHPCFBEPGF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HABGNBCKLIN_CTOR_OFFSET UNITYSDK_OFFSET(0x16AF6F40)
-#define HABGNBCKLIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AF6F70)
+#define HABGNBCKLIN_CTOR_OFFSET UNITYSDK_OFFSET(0x176203B0)
+#define HABGNBCKLIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176203E0)
 
-inline static constexpr unsigned int HABGNBCKLIN_TypeDefinitionIndex = 59757;
+inline static constexpr unsigned int HABGNBCKLIN_TypeDefinitionIndex = 60891;
 
 	class HABGNBCKLIN
 	{

@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByWeakness; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CELKIABDADM_CTOR_OFFSET UNITYSDK_OFFSET(0xD34AA40)
-#define CELKIABDADM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD34AB20)
+#define CELKIABDADM_CTOR_OFFSET UNITYSDK_OFFSET(0xDD512B0)
+#define CELKIABDADM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDD51390)
 
-inline static constexpr unsigned int CELKIABDADM_TypeDefinitionIndex = 56667;
+inline static constexpr unsigned int CELKIABDADM_TypeDefinitionIndex = 57796;
 
 	class CELKIABDADM
 	{

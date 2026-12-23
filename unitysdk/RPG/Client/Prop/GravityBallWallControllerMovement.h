@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int GravityBallWallControllerMovement_TypeDefinitionIndex = 81332;
+	inline static constexpr unsigned int GravityBallWallControllerMovement_TypeDefinitionIndex = 83237;
 
 	enum class GravityBallWallControllerMovement : ::System::Int32
 	{

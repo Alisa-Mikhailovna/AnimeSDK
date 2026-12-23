@@ -5,23 +5,23 @@ class ILOOAAOHIIG;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define FCLEMGPEMJJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x165E6F10)
-#define FCLEMGPEMJJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x165E6F50)
-#define FCLEMGPEMJJ___C__HANDLEASSISTANTRECOMMENDCHANGED_B__40_0_OFFSET UNITYSDK_OFFSET(0x165E6F60)
+#define FCLEMGPEMJJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17105070)
+#define FCLEMGPEMJJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x171050B0)
+#define FCLEMGPEMJJ___C__HANDLEASSISTANTRECOMMENDCHANGED_B__40_0_OFFSET UNITYSDK_OFFSET(0x171050C0)
 
-inline static constexpr unsigned int FCLEMGPEMJJ___c_TypeDefinitionIndex = 82243;
+inline static constexpr unsigned int FCLEMGPEMJJ___c_TypeDefinitionIndex = 84154;
 
 	class FCLEMGPEMJJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B650);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21490);
 		}
 
 		static ::System::Func_2<::ILOOAAOHIIG*, ::System::Boolean>** StaticGet___9__40_0()
 		{
-			return (::System::Func_2<::ILOOAAOHIIG*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B658);
+			return (::System::Func_2<::ILOOAAOHIIG*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21498);
 		}
 
 		static ::System::Void _cctor()

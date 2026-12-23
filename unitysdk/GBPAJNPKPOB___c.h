@@ -4,18 +4,18 @@
 class GBPAJNPKPOB;
 namespace System { class Object; }
 
-#define GBPAJNPKPOB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F722B40)
-#define GBPAJNPKPOB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F722B80)
-#define GBPAJNPKPOB___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F722B90)
+#define GBPAJNPKPOB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205F4580)
+#define GBPAJNPKPOB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205F45C0)
+#define GBPAJNPKPOB___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x205F45D0)
 
-inline static constexpr unsigned int GBPAJNPKPOB___c_TypeDefinitionIndex = 32775;
+inline static constexpr unsigned int GBPAJNPKPOB___c_TypeDefinitionIndex = 33533;
 
 	class GBPAJNPKPOB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55BC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62BE0);
 		}
 
 		static ::System::Void _cctor()

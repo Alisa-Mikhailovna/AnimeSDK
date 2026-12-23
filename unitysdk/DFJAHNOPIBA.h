@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LoadSwordTrainingProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DFJAHNOPIBA_CTOR_OFFSET UNITYSDK_OFFSET(0xF18F930)
-#define DFJAHNOPIBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF18F960)
+#define DFJAHNOPIBA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE1B290)
+#define DFJAHNOPIBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE1B2C0)
 
-inline static constexpr unsigned int DFJAHNOPIBA_TypeDefinitionIndex = 56324;
+inline static constexpr unsigned int DFJAHNOPIBA_TypeDefinitionIndex = 57453;
 
 	class DFJAHNOPIBA
 	{

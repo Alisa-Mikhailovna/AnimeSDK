@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtBattleTriggerCameraAbility; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PIKGMPJELBI_CTOR_OFFSET UNITYSDK_OFFSET(0xCB95AA0)
-#define PIKGMPJELBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB95AD0)
+#define PIKGMPJELBI_CTOR_OFFSET UNITYSDK_OFFSET(0xD3B2DB0)
+#define PIKGMPJELBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3B2DE0)
 
-inline static constexpr unsigned int PIKGMPJELBI_TypeDefinitionIndex = 55321;
+inline static constexpr unsigned int PIKGMPJELBI_TypeDefinitionIndex = 56450;
 
 	class PIKGMPJELBI
 	{

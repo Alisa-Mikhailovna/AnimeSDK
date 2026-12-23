@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceMessageType_TypeDefinitionIndex = 11001;
+	inline static constexpr unsigned int CakeRaceMessageType_TypeDefinitionIndex = 11333;
 
 	enum class CakeRaceMessageType : ::System::Int32
 	{

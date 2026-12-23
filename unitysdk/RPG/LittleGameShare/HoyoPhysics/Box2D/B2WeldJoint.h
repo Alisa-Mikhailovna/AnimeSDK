@@ -6,7 +6,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2WeldJoint_TypeDefinitionIndex = 37735;
+	inline static constexpr unsigned int B2WeldJoint_TypeDefinitionIndex = 38395;
 
 	struct alignas(4) B2WeldJoint
 	{

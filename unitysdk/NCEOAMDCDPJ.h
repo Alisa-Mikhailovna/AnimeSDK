@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NCEOAMDCDPJ_TypeDefinitionIndex = 42701;
+inline static constexpr unsigned int NCEOAMDCDPJ_TypeDefinitionIndex = 43346;
 
 	class NCEOAMDCDPJ
 	{

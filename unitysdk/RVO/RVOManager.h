@@ -7,29 +7,29 @@ namespace RVO { class RVOAgent; }
 namespace RVO { class Simulator; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RVO_RVOMANAGER_ADDOBSTACLE_OFFSET UNITYSDK_OFFSET(0xB6F5C00)
-#define RVO_RVOMANAGER_ALLOCAGENT_OFFSET UNITYSDK_OFFSET(0xB6F59A0)
-#define RVO_RVOMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0xB6F7200)
-#define RVO_RVOMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xB6F4E10)
-#define RVO_RVOMANAGER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB6F5180)
-#define RVO_RVOMANAGER_GET_SIMULATOR_OFFSET UNITYSDK_OFFSET(0xB6F71F0)
-#define RVO_RVOMANAGER_PROCESSOBSTACLES_OFFSET UNITYSDK_OFFSET(0xB6F71A0)
-#define RVO_RVOMANAGER_RELEASEAGENT_OFFSET UNITYSDK_OFFSET(0xB6F5AE0)
-#define RVO_RVOMANAGER_SIMULATE_OFFSET UNITYSDK_OFFSET(0xB6F54E0)
+#define RVO_RVOMANAGER_ADDOBSTACLE_OFFSET UNITYSDK_OFFSET(0xBA3EAF0)
+#define RVO_RVOMANAGER_ALLOCAGENT_OFFSET UNITYSDK_OFFSET(0xBA3E890)
+#define RVO_RVOMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA400F0)
+#define RVO_RVOMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xBA3DD00)
+#define RVO_RVOMANAGER_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBA3E070)
+#define RVO_RVOMANAGER_GET_SIMULATOR_OFFSET UNITYSDK_OFFSET(0xBA400E0)
+#define RVO_RVOMANAGER_PROCESSOBSTACLES_OFFSET UNITYSDK_OFFSET(0xBA40090)
+#define RVO_RVOMANAGER_RELEASEAGENT_OFFSET UNITYSDK_OFFSET(0xBA3E9D0)
+#define RVO_RVOMANAGER_SIMULATE_OFFSET UNITYSDK_OFFSET(0xBA3E3D0)
 
 namespace RVO
 {
-	inline static constexpr unsigned int RVOManager_TypeDefinitionIndex = 47062;
+	inline static constexpr unsigned int RVOManager_TypeDefinitionIndex = 47891;
 
 	class RVOManager : public ::System::Object
 	{
 	public:
-		::RVO::Simulator* _Simulator; // 0x10
-		::System::Collections::Generic::List_1<::RVO::RVOAgent*>* _AgentPool; // 0x18
+		::System::Collections::Generic::List_1<::RVO::RVOAgent*>* _AgentPool; // 0x10
+		::RVO::Simulator* _Simulator; // 0x18
 		::System::Collections::Generic::List_1<::RVO::RVOAgent*>* _Agents; // 0x20
 		static ::RVO::RVOAgentParam* StaticGet_InvalidParam()
 		{
-			return (::RVO::RVOAgentParam*)UnitySDK::FromName("RVO", "RVOManager")->GetStaticField(0xAA90);
+			return (::RVO::RVOAgentParam*)UnitySDK::FromName("RVO", "RVOManager")->GetStaticField(0x5B40);
 		}
 
 		::System::Void _ctor()

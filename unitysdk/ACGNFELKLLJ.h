@@ -10,29 +10,29 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define ACGNFELKLLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE4EA10)
-#define ACGNFELKLLJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DE4EB80)
-#define ACGNFELKLLJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE4E9D0)
+#define ACGNFELKLLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECB7B00)
+#define ACGNFELKLLJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECB7C70)
+#define ACGNFELKLLJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECB7AC0)
 
-inline static constexpr unsigned int ACGNFELKLLJ_TypeDefinitionIndex = 24545;
+inline static constexpr unsigned int ACGNFELKLLJ_TypeDefinitionIndex = 25195;
 
 	class ACGNFELKLLJ : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* NNNAGHMNFKB; // 0x18
-		::System::String* ONOAKCNFMBC; // 0x20
-		::RPG::GameCore::DynamicFloat* FMHMAHCNDGB; // 0x28
-		::RPG::GameCore::DynamicFloat* CCAOGMEFNLB; // 0x30
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x38
+		::System::String* ONOAKCNFMBC; // 0x18
+		::RPG::GameCore::DynamicFloat* NNNAGHMNFKB; // 0x20
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
+		::Il2CppArray<::FPOFOJLALIE*>* FBGMBABKNNN; // 0x30
+		::RPG::GameCore::DynamicFloat* FMHMAHCNDGB; // 0x38
 		::System::String* PODFJDMHFMK; // 0x40
-		::RPG::GameCore::DynamicFloat* GCJMFBKLGHI; // 0x48
-		::Il2CppArray<::FPOFOJLALIE*>* FBGMBABKNNN; // 0x50
-		::System::Boolean NKNCKHBHOHC; // 0x58
-		::System::Boolean JJOMBGLMEBL; // 0x59
-		::System::Boolean CHHHLILDOBP; // 0x5A
-		::System::Boolean PPFBBBJIODA; // 0x5B
-		::RPG::GameCore::RtCharacterState OKKKNMDDMMP; // 0x5C
-		::RPG::GameCore::FixVec3 DCJFFIAPJME; // 0x60
+		::RPG::GameCore::DynamicFloat* CCAOGMEFNLB; // 0x48
+		::RPG::GameCore::DynamicFloat* GCJMFBKLGHI; // 0x50
+		::RPG::GameCore::FixVec3 DCJFFIAPJME; // 0x58
+		::RPG::GameCore::RtCharacterState OKKKNMDDMMP; // 0x70
+		::System::Boolean PPFBBBJIODA; // 0x74
+		::System::Boolean CHHHLILDOBP; // 0x75
+		::System::Boolean NKNCKHBHOHC; // 0x76
+		::System::Boolean JJOMBGLMEBL; // 0x77
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ACGNFELKLLJ_CTOR_OFFSET))(this);

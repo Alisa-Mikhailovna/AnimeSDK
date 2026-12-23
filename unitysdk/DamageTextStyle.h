@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define DAMAGETEXTSTYLE_CTOR_OFFSET UNITYSDK_OFFSET(0x13456040)
+#define DAMAGETEXTSTYLE_CTOR_OFFSET UNITYSDK_OFFSET(0x144F7F70)
 
-inline static constexpr unsigned int DamageTextStyle_TypeDefinitionIndex = 48598;
+inline static constexpr unsigned int DamageTextStyle_TypeDefinitionIndex = 49444;
 
 	class DamageTextStyle : public ::UnityEngine::ScriptableObject
 	{

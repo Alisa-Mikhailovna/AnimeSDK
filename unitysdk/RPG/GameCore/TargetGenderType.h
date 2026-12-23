@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetGenderType_TypeDefinitionIndex = 14663;
+	inline static constexpr unsigned int TargetGenderType_TypeDefinitionIndex = 15029;
 
 	enum class TargetGenderType : ::System::Int32
 	{

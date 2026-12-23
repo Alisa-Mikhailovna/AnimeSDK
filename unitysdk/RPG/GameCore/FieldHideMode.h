@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FieldHideMode_TypeDefinitionIndex = 16585;
+	inline static constexpr unsigned int FieldHideMode_TypeDefinitionIndex = 17019;
 
 	enum class FieldHideMode : ::System::Int32
 	{

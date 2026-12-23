@@ -5,10 +5,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define JJLHJLBOFON_EXECUTE_OFFSET UNITYSDK_OFFSET(0x14A10)
-#define JJLHJLBOFON_PBPMJBMJPPL_OFFSET UNITYSDK_OFFSET(0xBA2B4C0)
+#define JJLHJLBOFON_EXECUTE_OFFSET UNITYSDK_OFFSET(0x17340)
+#define JJLHJLBOFON_PBPMJBMJPPL_OFFSET UNITYSDK_OFFSET(0xC113F50)
 
-inline static constexpr unsigned int JJLHJLBOFON_TypeDefinitionIndex = 72445;
+inline static constexpr unsigned int JJLHJLBOFON_TypeDefinitionIndex = 73660;
 
 	struct alignas(8) JJLHJLBOFON
 	{

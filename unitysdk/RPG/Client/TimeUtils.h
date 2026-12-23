@@ -4,43 +4,43 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/Client/DateTimePro.h"
 
-#define RPG_CLIENT_TIMEUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEFC7C0)
-#define RPG_CLIENT_TIMEUTILS_GET_CLIENTNOWMSTIMESTAMP_OFFSET UNITYSDK_OFFSET(0x1FEFC330)
-#define RPG_CLIENT_TIMEUTILS_GET_CLIENTNOWTIMESTAMP_OFFSET UNITYSDK_OFFSET(0x1FEFC3D0)
-#define RPG_CLIENT_TIMEUTILS_GET_NETRTTMSTIME_OFFSET UNITYSDK_OFFSET(0x1FEFC4E0)
-#define RPG_CLIENT_TIMEUTILS_GET_NETSIGNALSTRENGTH_OFFSET UNITYSDK_OFFSET(0x1FEFC560)
-#define RPG_CLIENT_TIMEUTILS_GET_SERVERTIMEZONE_OFFSET UNITYSDK_OFFSET(0x1FEFC710)
-#define RPG_CLIENT_TIMEUTILS_SET_NETRTTMSTIME_OFFSET UNITYSDK_OFFSET(0x1FEFC520)
-#define RPG_CLIENT_TIMEUTILS_SET_SERVERTIMEZONE_OFFSET UNITYSDK_OFFSET(0x1FEFC750)
-#define RPG_CLIENT_TIMEUTILS_TIMESTAMPINSECONDSTODATETIME_1_OFFSET UNITYSDK_OFFSET(0x1FEFC650)
-#define RPG_CLIENT_TIMEUTILS_TIMESTAMPINSECONDSTODATETIME_2_OFFSET UNITYSDK_OFFSET(0x1FEFC6B0)
-#define RPG_CLIENT_TIMEUTILS_TIMESTAMPINSECONDSTODATETIME_OFFSET UNITYSDK_OFFSET(0x1FEFC5F0)
+#define RPG_CLIENT_TIMEUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0x20DCBB30)
+#define RPG_CLIENT_TIMEUTILS_GET_CLIENTNOWMSTIMESTAMP_OFFSET UNITYSDK_OFFSET(0x20DCB6A0)
+#define RPG_CLIENT_TIMEUTILS_GET_CLIENTNOWTIMESTAMP_OFFSET UNITYSDK_OFFSET(0x20DCB740)
+#define RPG_CLIENT_TIMEUTILS_GET_NETRTTMSTIME_OFFSET UNITYSDK_OFFSET(0x20DCB850)
+#define RPG_CLIENT_TIMEUTILS_GET_NETSIGNALSTRENGTH_OFFSET UNITYSDK_OFFSET(0x20DCB8D0)
+#define RPG_CLIENT_TIMEUTILS_GET_SERVERTIMEZONE_OFFSET UNITYSDK_OFFSET(0x20DCBA80)
+#define RPG_CLIENT_TIMEUTILS_SET_NETRTTMSTIME_OFFSET UNITYSDK_OFFSET(0x20DCB890)
+#define RPG_CLIENT_TIMEUTILS_SET_SERVERTIMEZONE_OFFSET UNITYSDK_OFFSET(0x20DCBAC0)
+#define RPG_CLIENT_TIMEUTILS_TIMESTAMPINSECONDSTODATETIME_1_OFFSET UNITYSDK_OFFSET(0x20DCB9C0)
+#define RPG_CLIENT_TIMEUTILS_TIMESTAMPINSECONDSTODATETIME_2_OFFSET UNITYSDK_OFFSET(0x20DCBA20)
+#define RPG_CLIENT_TIMEUTILS_TIMESTAMPINSECONDSTODATETIME_OFFSET UNITYSDK_OFFSET(0x20DCB960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeUtils_TypeDefinitionIndex = 36255;
+	inline static constexpr unsigned int TimeUtils_TypeDefinitionIndex = 37013;
 
 	class TimeUtils : public ::System::Object
 	{
 	public:
-		static ::System::Single* StaticGet__ServerTimeZone()
+		static ::System::Boolean* StaticGet__ServerTimeZoneSynced()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "TimeUtils")->GetStaticField(0x4420);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TimeUtils")->GetStaticField(0x5390);
 		}
 
 		static ::System::Single* StaticGet__NetRttMsTime_k__BackingField()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "TimeUtils")->GetStaticField(0x4424);
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "TimeUtils")->GetStaticField(0x5394);
+		}
+
+		static ::System::Single* StaticGet__ServerTimeZone()
+		{
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "TimeUtils")->GetStaticField(0x5398);
 		}
 
 		static ::System::DateTime* StaticGet_StartConstTime()
 		{
-			return (::System::DateTime*)UnitySDK::FromName("RPG.Client", "TimeUtils")->GetStaticField(0x4428);
-		}
-
-		static ::System::Boolean* StaticGet__ServerTimeZoneSynced()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "TimeUtils")->GetStaticField(0x4430);
+			return (::System::DateTime*)UnitySDK::FromName("RPG.Client", "TimeUtils")->GetStaticField(0x53A0);
 		}
 
 		static ::System::Void _cctor()

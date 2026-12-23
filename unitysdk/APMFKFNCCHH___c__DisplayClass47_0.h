@@ -4,10 +4,10 @@
 class APMFKFNCCHH;
 namespace System { class String; }
 
-#define APMFKFNCCHH___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16A1BC40)
-#define APMFKFNCCHH___C__DISPLAYCLASS47_0___ONTEXTLOADED_B__0_OFFSET UNITYSDK_OFFSET(0x16A1FCD0)
+#define APMFKFNCCHH___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0x176A1700)
+#define APMFKFNCCHH___C__DISPLAYCLASS47_0___ONTEXTLOADED_B__0_OFFSET UNITYSDK_OFFSET(0x176A5780)
 
-inline static constexpr unsigned int APMFKFNCCHH___c__DisplayClass47_0_TypeDefinitionIndex = 75901;
+inline static constexpr unsigned int APMFKFNCCHH___c__DisplayClass47_0_TypeDefinitionIndex = 77133;
 
 	class APMFKFNCCHH___c__DisplayClass47_0 : public ::System::Object
 	{

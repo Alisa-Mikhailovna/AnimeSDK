@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnBeforeTransformParentChangedHandler_TypeDefinitionIndex = 39453;
+	inline static constexpr unsigned int IAsyncOnBeforeTransformParentChangedHandler_TypeDefinitionIndex = 40112;
 
 	class IAsyncOnBeforeTransformParentChangedHandler
 	{

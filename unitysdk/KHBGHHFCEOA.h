@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define KHBGHHFCEOA_CTOR_OFFSET UNITYSDK_OFFSET(0xBC8FF20)
+#define KHBGHHFCEOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC380FF0)
 
-inline static constexpr unsigned int KHBGHHFCEOA_TypeDefinitionIndex = 49215;
+inline static constexpr unsigned int KHBGHHFCEOA_TypeDefinitionIndex = 50072;
 
 	class KHBGHHFCEOA : public ::UnityEngine::Playables::PlayableBehaviour
 	{

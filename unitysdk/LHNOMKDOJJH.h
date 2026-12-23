@@ -9,27 +9,27 @@ namespace RPG::GameCore { class RogueDLC1Dot3AdventureRoomManage; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LHNOMKDOJJH_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF57960)
-#define LHNOMKDOJJH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF54A20)
-#define LHNOMKDOJJH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBF54A70)
-#define LHNOMKDOJJH_KALFLJGAONC_OFFSET UNITYSDK_OFFSET(0xBF54F40)
-#define LHNOMKDOJJH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF54B10)
-#define LHNOMKDOJJH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBF573F0)
-#define LHNOMKDOJJH_PGAJCEEHBBA_OFFSET UNITYSDK_OFFSET(0xBF57440)
-#define LHNOMKDOJJH_TICK_OFFSET UNITYSDK_OFFSET(0xBF54AB0)
+#define LHNOMKDOJJH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC6B6730)
+#define LHNOMKDOJJH_CTOR_OFFSET UNITYSDK_OFFSET(0xC6B37F0)
+#define LHNOMKDOJJH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC6B3840)
+#define LHNOMKDOJJH_KALFLJGAONC_OFFSET UNITYSDK_OFFSET(0xC6B3D10)
+#define LHNOMKDOJJH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6B38E0)
+#define LHNOMKDOJJH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC6B61C0)
+#define LHNOMKDOJJH_PGAJCEEHBBA_OFFSET UNITYSDK_OFFSET(0xC6B6210)
+#define LHNOMKDOJJH_TICK_OFFSET UNITYSDK_OFFSET(0xC6B3880)
 
-inline static constexpr unsigned int LHNOMKDOJJH_TypeDefinitionIndex = 59702;
+inline static constexpr unsigned int LHNOMKDOJJH_TypeDefinitionIndex = 60836;
 
 	class LHNOMKDOJJH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::Client::AdventurePhase* FPILJLGACHP; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* OLHGEGCKCBE; // 0x28
-		::RPG::GameCore::RogueDLC1Dot3AdventureRoomManage* OFKGLJOAMLD; // 0x30
+		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* OLHGEGCKCBE; // 0x18
+		::RPG::GameCore::RogueDLC1Dot3AdventureRoomManage* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::Client::AdventurePhase* FPILJLGACHP; // 0x30
 		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_LGCFDMOGACA()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "LHNOMKDOJJH")->GetStaticField(0x5F6B0);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "LHNOMKDOJJH")->GetStaticField(0x69D40);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RogueDLC1Dot3AdventureRoomManage* a2)

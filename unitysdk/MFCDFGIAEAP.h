@@ -3,7 +3,7 @@
 class AJJMGKHEBFH;
 class MCKLINCMDKK;
 
-inline static constexpr unsigned int MFCDFGIAEAP_TypeDefinitionIndex = 37790;
+inline static constexpr unsigned int MFCDFGIAEAP_TypeDefinitionIndex = 38450;
 
 	struct alignas(8) MFCDFGIAEAP
 	{

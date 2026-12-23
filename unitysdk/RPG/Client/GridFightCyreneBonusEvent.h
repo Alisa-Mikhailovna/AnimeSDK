@@ -4,11 +4,11 @@
 namespace RPG::Client { class GridFightBonusResultData; }
 namespace RPG::Client { class GridFightShopSpecialGood; }
 
-#define RPG_CLIENT_GRIDFIGHTCYRENEBONUSEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDAA03C0)
+#define RPG_CLIENT_GRIDFIGHTCYRENEBONUSEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE42B520)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightCyreneBonusEvent_TypeDefinitionIndex = 66925;
+	inline static constexpr unsigned int GridFightCyreneBonusEvent_TypeDefinitionIndex = 68118;
 
 	class GridFightCyreneBonusEvent : public ::System::Object
 	{

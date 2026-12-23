@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DamageDataPropertyType_TypeDefinitionIndex = 25161;
+	inline static constexpr unsigned int DamageDataPropertyType_TypeDefinitionIndex = 25818;
 
 	enum class DamageDataPropertyType : ::System::Int32
 	{

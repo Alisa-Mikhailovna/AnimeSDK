@@ -4,10 +4,10 @@
 class OJHMEHAHDNI;
 namespace RPG::Client::Promises { class IPromise; }
 
-#define EGFHAJCOOPO___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x152EA2A0)
-#define EGFHAJCOOPO___C__DISPLAYCLASS8_0__REQUESTDATAANDSHOWMAINPAGEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x152ECEC0)
+#define EGFHAJCOOPO___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE42B0)
+#define EGFHAJCOOPO___C__DISPLAYCLASS8_0__REQUESTDATAANDSHOWMAINPAGEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x16BE42C0)
 
-inline static constexpr unsigned int EGFHAJCOOPO___c__DisplayClass8_0_TypeDefinitionIndex = 84533;
+inline static constexpr unsigned int EGFHAJCOOPO___c__DisplayClass8_0_TypeDefinitionIndex = 87205;
 
 	class EGFHAJCOOPO___c__DisplayClass8_0 : public ::System::Object
 	{

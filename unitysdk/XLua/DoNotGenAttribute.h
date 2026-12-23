@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_DONOTGENATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D665010)
+#define XLUA_DONOTGENATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A8120)
 
 namespace XLua
 {
-	inline static constexpr unsigned int DoNotGenAttribute_TypeDefinitionIndex = 5615;
+	inline static constexpr unsigned int DoNotGenAttribute_TypeDefinitionIndex = 5627;
 
 	class DoNotGenAttribute : public ::System::Attribute
 	{

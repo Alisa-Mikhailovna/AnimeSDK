@@ -11,54 +11,54 @@ namespace RPG::Client::CrowdAnimator { class CrowdPrototype; }
 namespace RPG::Client::CrowdAnimator { class CrowdVariant; }
 namespace System { class Object; }
 
-#define CKAMKNNDAFO_AJIGALIAMLJ_1_OFFSET UNITYSDK_OFFSET(0xE08D690)
-#define CKAMKNNDAFO_AJIGALIAMLJ_OFFSET UNITYSDK_OFFSET(0xE08D270)
-#define CKAMKNNDAFO_AODHDMJMBNO_OFFSET UNITYSDK_OFFSET(0xE08D480)
-#define CKAMKNNDAFO_CCTOR_OFFSET UNITYSDK_OFFSET(0xE08CDC0)
-#define CKAMKNNDAFO_FNJGFKFHPJA_OFFSET UNITYSDK_OFFSET(0xE08DA60)
-#define CKAMKNNDAFO_GIEMABLIHLF_OFFSET UNITYSDK_OFFSET(0xE08D9D0)
-#define CKAMKNNDAFO_HNPFGLDAEIE_OFFSET UNITYSDK_OFFSET(0xE08D810)
-#define CKAMKNNDAFO_JOOCENHOOED_1_OFFSET UNITYSDK_OFFSET(0xE08D5A0)
-#define CKAMKNNDAFO_JOOCENHOOED_OFFSET UNITYSDK_OFFSET(0xE08D180)
-#define CKAMKNNDAFO_KCOMICMBJCM_OFFSET UNITYSDK_OFFSET(0xE08D780)
-#define CKAMKNNDAFO_NIKACLEHEME_OFFSET UNITYSDK_OFFSET(0xE08D360)
-#define CKAMKNNDAFO_NNALCIHNPFE_OFFSET UNITYSDK_OFFSET(0xE08D940)
-#define CKAMKNNDAFO_PILNEEFIHOK_OFFSET UNITYSDK_OFFSET(0xE08D8B0)
-#define CKAMKNNDAFO_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xE08D030)
+#define CKAMKNNDAFO_AJIGALIAMLJ_1_OFFSET UNITYSDK_OFFSET(0xEA999D0)
+#define CKAMKNNDAFO_AJIGALIAMLJ_OFFSET UNITYSDK_OFFSET(0xEA995B0)
+#define CKAMKNNDAFO_AODHDMJMBNO_OFFSET UNITYSDK_OFFSET(0xEA997C0)
+#define CKAMKNNDAFO_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA99100)
+#define CKAMKNNDAFO_FNJGFKFHPJA_OFFSET UNITYSDK_OFFSET(0xEA99DA0)
+#define CKAMKNNDAFO_GIEMABLIHLF_OFFSET UNITYSDK_OFFSET(0xEA99D10)
+#define CKAMKNNDAFO_HNPFGLDAEIE_OFFSET UNITYSDK_OFFSET(0xEA99B50)
+#define CKAMKNNDAFO_JOOCENHOOED_1_OFFSET UNITYSDK_OFFSET(0xEA998E0)
+#define CKAMKNNDAFO_JOOCENHOOED_OFFSET UNITYSDK_OFFSET(0xEA994C0)
+#define CKAMKNNDAFO_KCOMICMBJCM_OFFSET UNITYSDK_OFFSET(0xEA99AC0)
+#define CKAMKNNDAFO_NIKACLEHEME_OFFSET UNITYSDK_OFFSET(0xEA996A0)
+#define CKAMKNNDAFO_NNALCIHNPFE_OFFSET UNITYSDK_OFFSET(0xEA99C80)
+#define CKAMKNNDAFO_PILNEEFIHOK_OFFSET UNITYSDK_OFFSET(0xEA99BF0)
+#define CKAMKNNDAFO_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xEA99370)
 
-inline static constexpr unsigned int CKAMKNNDAFO_TypeDefinitionIndex = 71085;
+inline static constexpr unsigned int CKAMKNNDAFO_TypeDefinitionIndex = 72291;
 
 	class CKAMKNNDAFO : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet_CGCPGJJHIMN()
+		static ::System::Object** StaticGet_CJJLFKBLJKD()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x2D2B0);
+			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x4120);
 		}
 
 		static ::System::Object** StaticGet_EOGNIHBOCBE()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x2D2B8);
-		}
-
-		static ::System::Object** StaticGet_PJOIIMGLKBM()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x2D2C0);
+			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x4128);
 		}
 
 		static ::System::Object** StaticGet_CHHOGMJFINC()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x2D2C8);
+			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x4130);
 		}
 
-		static ::System::Object** StaticGet_CJJLFKBLJKD()
+		static ::System::Object** StaticGet_CGCPGJJHIMN()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x2D2D0);
+			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x4138);
 		}
 
 		static ::System::Object** StaticGet_LIJACOBKEBJ()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x2D2D8);
+			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x4140);
+		}
+
+		static ::System::Object** StaticGet_PJOIIMGLKBM()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "CKAMKNNDAFO")->GetStaticField(0x4148);
 		}
 
 		static ::System::Void _cctor()

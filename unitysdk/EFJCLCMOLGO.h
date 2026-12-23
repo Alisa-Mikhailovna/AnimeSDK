@@ -5,9 +5,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntityList; }
 
-#define EFJCLCMOLGO_CTOR_OFFSET UNITYSDK_OFFSET(0x148100E0)
+#define EFJCLCMOLGO_CTOR_OFFSET UNITYSDK_OFFSET(0x162E9310)
 
-inline static constexpr unsigned int EFJCLCMOLGO_TypeDefinitionIndex = 48646;
+inline static constexpr unsigned int EFJCLCMOLGO_TypeDefinitionIndex = 49492;
 
 	class EFJCLCMOLGO : public ::System::Object
 	{

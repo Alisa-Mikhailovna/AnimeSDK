@@ -3,12 +3,12 @@
 namespace UnityEngine::UIElements { class MouseMoveEvent; }
 namespace UnityEngine::UIElements { class PointerMoveEvent; }
 
-#define UNITYENGINE_UIELEMENTS_MOUSEMOVEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2076B660)
-#define UNITYENGINE_UIELEMENTS_MOUSEMOVEEVENT_GETPOOLED_OFFSET UNITYSDK_OFFSET(0x2076B620)
+#define UNITYENGINE_UIELEMENTS_MOUSEMOVEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x216624A0)
+#define UNITYENGINE_UIELEMENTS_MOUSEMOVEEVENT_GETPOOLED_OFFSET UNITYSDK_OFFSET(0x21662460)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int MouseMoveEvent_TypeDefinitionIndex = 5970;
+	inline static constexpr unsigned int MouseMoveEvent_TypeDefinitionIndex = 5983;
 
 	class MouseMoveEvent
 	{

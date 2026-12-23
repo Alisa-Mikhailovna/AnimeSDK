@@ -7,13 +7,13 @@ namespace RPG::GameCore { class SetAdvEffectTowardAnchor; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETADVEFFECTTOWARDANCHOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA5D00)
-#define RPG_GAMECORE_SETADVEFFECTTOWARDANCHOR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECA5D10)
-#define RPG_GAMECORE_SETADVEFFECTTOWARDANCHOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECA5CD0)
+#define RPG_GAMECORE_SETADVEFFECTTOWARDANCHOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB4D220)
+#define RPG_GAMECORE_SETADVEFFECTTOWARDANCHOR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB4D230)
+#define RPG_GAMECORE_SETADVEFFECTTOWARDANCHOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB4D1F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetAdvEffectTowardAnchor_TypeDefinitionIndex = 22724;
+	inline static constexpr unsigned int SetAdvEffectTowardAnchor_TypeDefinitionIndex = 23371;
 
 	class SetAdvEffectTowardAnchor : public ::RPG::GameCore::TaskConfig
 	{

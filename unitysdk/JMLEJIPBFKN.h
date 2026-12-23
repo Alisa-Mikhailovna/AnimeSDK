@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareFourRotateVoxelCurrentDirection; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JMLEJIPBFKN_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9B060)
-#define JMLEJIPBFKN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA9B090)
+#define JMLEJIPBFKN_CTOR_OFFSET UNITYSDK_OFFSET(0xC18B8A0)
+#define JMLEJIPBFKN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC18B8D0)
 
-inline static constexpr unsigned int JMLEJIPBFKN_TypeDefinitionIndex = 54115;
+inline static constexpr unsigned int JMLEJIPBFKN_TypeDefinitionIndex = 55244;
 
 	class JMLEJIPBFKN
 	{

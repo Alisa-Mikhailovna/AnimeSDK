@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int FAADKDMPILK_TypeDefinitionIndex = 57537;
+inline static constexpr unsigned int FAADKDMPILK_TypeDefinitionIndex = 58668;
 
 	struct alignas(8) FAADKDMPILK
 	{

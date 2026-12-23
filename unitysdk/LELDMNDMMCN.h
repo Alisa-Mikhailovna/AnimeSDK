@@ -3,10 +3,10 @@
 class HEPJEEHMABM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LELDMNDMMCN_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF08C0)
-#define LELDMNDMMCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEF08F0)
+#define LELDMNDMMCN_CTOR_OFFSET UNITYSDK_OFFSET(0xC63FC50)
+#define LELDMNDMMCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC63FC80)
 
-inline static constexpr unsigned int LELDMNDMMCN_TypeDefinitionIndex = 53418;
+inline static constexpr unsigned int LELDMNDMMCN_TypeDefinitionIndex = 54531;
 
 	class LELDMNDMMCN
 	{

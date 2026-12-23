@@ -5,10 +5,10 @@ class OKIBHNGFOLI;
 namespace RPG::Client { class ScheduleData; }
 namespace System { class Action; }
 
-#define OKIBHNGFOLI___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D4BD0)
-#define OKIBHNGFOLI___C__DISPLAYCLASS2_0__TRYREGISTERSCHEDULEOPENCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xC7D50B0)
+#define OKIBHNGFOLI___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCFCE6F0)
+#define OKIBHNGFOLI___C__DISPLAYCLASS2_0__TRYREGISTERSCHEDULEOPENCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xCFCEBD0)
 
-inline static constexpr unsigned int OKIBHNGFOLI___c__DisplayClass2_0_TypeDefinitionIndex = 84983;
+inline static constexpr unsigned int OKIBHNGFOLI___c__DisplayClass2_0_TypeDefinitionIndex = 87655;
 
 	class OKIBHNGFOLI___c__DisplayClass2_0 : public ::System::Object
 	{

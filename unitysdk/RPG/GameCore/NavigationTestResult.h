@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NavigationTestResult_TypeDefinitionIndex = 58343;
+	inline static constexpr unsigned int NavigationTestResult_TypeDefinitionIndex = 59475;
 
 	enum class NavigationTestResult : ::System::Int32
 	{

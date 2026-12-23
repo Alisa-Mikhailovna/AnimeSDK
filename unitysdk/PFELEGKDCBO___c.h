@@ -4,18 +4,18 @@
 class PFELEGKDCBO;
 namespace System { class Object; }
 
-#define PFELEGKDCBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1F12F0)
-#define PFELEGKDCBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1F1330)
-#define PFELEGKDCBO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F1F1340)
+#define PFELEGKDCBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200B93C0)
+#define PFELEGKDCBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200B9400)
+#define PFELEGKDCBO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200B9410)
 
-inline static constexpr unsigned int PFELEGKDCBO___c_TypeDefinitionIndex = 27644;
+inline static constexpr unsigned int PFELEGKDCBO___c_TypeDefinitionIndex = 28362;
 
 	class PFELEGKDCBO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31F70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19540);
 		}
 
 		static ::System::Void _cctor()

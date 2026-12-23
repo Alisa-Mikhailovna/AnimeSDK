@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitPlayerPassBubbleBridge; }
 
-#define RPG_GAMECORE_WAITPLAYERPASSBUBBLEBRIDGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB07A0)
-#define RPG_GAMECORE_WAITPLAYERPASSBUBBLEBRIDGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB07B0)
-#define RPG_GAMECORE_WAITPLAYERPASSBUBBLEBRIDGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB0760)
+#define RPG_GAMECORE_WAITPLAYERPASSBUBBLEBRIDGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5A710)
+#define RPG_GAMECORE_WAITPLAYERPASSBUBBLEBRIDGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD5A720)
+#define RPG_GAMECORE_WAITPLAYERPASSBUBBLEBRIDGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD5A6D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitPlayerPassBubbleBridge_TypeDefinitionIndex = 22712;
+	inline static constexpr unsigned int WaitPlayerPassBubbleBridge_TypeDefinitionIndex = 23359;
 
 	class WaitPlayerPassBubbleBridge : public ::RPG::GameCore::AdvWaitingEventBase
 	{

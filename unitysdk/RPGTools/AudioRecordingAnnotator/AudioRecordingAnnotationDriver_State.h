@@ -3,7 +3,7 @@
 
 namespace RPGTools::AudioRecordingAnnotator
 {
-	inline static constexpr unsigned int AudioRecordingAnnotationDriver_State_TypeDefinitionIndex = 50035;
+	inline static constexpr unsigned int AudioRecordingAnnotationDriver_State_TypeDefinitionIndex = 50899;
 
 	enum class AudioRecordingAnnotationDriver_State : ::System::Int32
 	{

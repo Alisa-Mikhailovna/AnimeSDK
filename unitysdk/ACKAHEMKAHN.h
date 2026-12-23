@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableFieldEffectSoftZOffset; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ACKAHEMKAHN_CTOR_OFFSET UNITYSDK_OFFSET(0xB789FC0)
-#define ACKAHEMKAHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB789FF0)
+#define ACKAHEMKAHN_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD48C0)
+#define ACKAHEMKAHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAD48F0)
 
-inline static constexpr unsigned int ACKAHEMKAHN_TypeDefinitionIndex = 56188;
+inline static constexpr unsigned int ACKAHEMKAHN_TypeDefinitionIndex = 57317;
 
 	class ACKAHEMKAHN
 	{

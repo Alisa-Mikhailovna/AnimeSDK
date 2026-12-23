@@ -4,18 +4,18 @@
 class PNOAIGFGNKE;
 namespace System { class Object; }
 
-#define PNOAIGFGNKE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F270A40)
-#define PNOAIGFGNKE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F270A70)
-#define PNOAIGFGNKE___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F270A80)
+#define PNOAIGFGNKE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20139960)
+#define PNOAIGFGNKE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20139990)
+#define PNOAIGFGNKE___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x201399A0)
 
-inline static constexpr unsigned int PNOAIGFGNKE___c_TypeDefinitionIndex = 31184;
+inline static constexpr unsigned int PNOAIGFGNKE___c_TypeDefinitionIndex = 31942;
 
 	class PNOAIGFGNKE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43910);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x276D0);
 		}
 
 		static ::System::Void _cctor()

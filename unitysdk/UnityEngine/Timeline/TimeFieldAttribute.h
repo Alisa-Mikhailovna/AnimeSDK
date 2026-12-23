@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Timeline/TimeFieldAttribute_UseEditMode.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define UNITYENGINE_TIMELINE_TIMEFIELDATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x206434D0)
-#define UNITYENGINE_TIMELINE_TIMEFIELDATTRIBUTE_GET_USEEDITMODE_OFFSET UNITYSDK_OFFSET(0x206434C0)
+#define UNITYENGINE_TIMELINE_TIMEFIELDATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2153AD80)
+#define UNITYENGINE_TIMELINE_TIMEFIELDATTRIBUTE_GET_USEEDITMODE_OFFSET UNITYSDK_OFFSET(0x2153AD70)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TimeFieldAttribute_TypeDefinitionIndex = 39792;
+	inline static constexpr unsigned int TimeFieldAttribute_TypeDefinitionIndex = 40451;
 
 	class TimeFieldAttribute : public ::UnityEngine::PropertyAttribute
 	{

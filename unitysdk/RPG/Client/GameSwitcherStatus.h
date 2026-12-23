@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GameSwitcherStatus_TypeDefinitionIndex = 74826;
+	inline static constexpr unsigned int GameSwitcherStatus_TypeDefinitionIndex = 76052;
 
 	enum class GameSwitcherStatus : ::System::Int32
 	{

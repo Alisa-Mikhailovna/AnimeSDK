@@ -4,10 +4,10 @@
 class CFIAGNDOLBD;
 namespace RPG::Client { class GridFightPrayQuest; }
 
-#define GCLFOCEELOA_CBGILKCGKAG_OFFSET UNITYSDK_OFFSET(0x168B9B40)
-#define GCLFOCEELOA_CTOR_OFFSET UNITYSDK_OFFSET(0x168B9BF0)
+#define GCLFOCEELOA_CBGILKCGKAG_OFFSET UNITYSDK_OFFSET(0x17401660)
+#define GCLFOCEELOA_CTOR_OFFSET UNITYSDK_OFFSET(0x17401710)
 
-inline static constexpr unsigned int GCLFOCEELOA_TypeDefinitionIndex = 66767;
+inline static constexpr unsigned int GCLFOCEELOA_TypeDefinitionIndex = 67960;
 
 	class GCLFOCEELOA : public ::System::Object
 	{

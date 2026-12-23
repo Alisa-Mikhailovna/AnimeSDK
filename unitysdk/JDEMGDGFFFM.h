@@ -6,20 +6,20 @@ namespace RPG::Client::Pet { class IPet; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define JDEMGDGFFFM_BAKIJBBMPDI_OFFSET UNITYSDK_OFFSET(0xB908320)
-#define JDEMGDGFFFM_BKPDINENNFM_OFFSET UNITYSDK_OFFSET(0xB908050)
-#define JDEMGDGFFFM_DCIMCJAGEAI_OFFSET UNITYSDK_OFFSET(0xB907A00)
-#define JDEMGDGFFFM_HJBBLCCABLJ_OFFSET UNITYSDK_OFFSET(0xB907B70)
-#define JDEMGDGFFFM_PCBFFHPHEPE_OFFSET UNITYSDK_OFFSET(0xB908370)
+#define JDEMGDGFFFM_BAKIJBBMPDI_OFFSET UNITYSDK_OFFSET(0xBFE81D0)
+#define JDEMGDGFFFM_BKPDINENNFM_OFFSET UNITYSDK_OFFSET(0xBFE7F00)
+#define JDEMGDGFFFM_DCIMCJAGEAI_OFFSET UNITYSDK_OFFSET(0xBFE78B0)
+#define JDEMGDGFFFM_HJBBLCCABLJ_OFFSET UNITYSDK_OFFSET(0xBFE7A20)
+#define JDEMGDGFFFM_PCBFFHPHEPE_OFFSET UNITYSDK_OFFSET(0xBFE8220)
 
-inline static constexpr unsigned int JDEMGDGFFFM_TypeDefinitionIndex = 78040;
+inline static constexpr unsigned int JDEMGDGFFFM_TypeDefinitionIndex = 79285;
 
 	class JDEMGDGFFFM : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::Pet::PetIdentifier>** StaticGet_BKEJEPKOLDO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::Pet::PetIdentifier>**)UnitySDK::FromName("", "JDEMGDGFFFM")->GetStaticField(0x66850);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::Pet::PetIdentifier>**)UnitySDK::FromName("", "JDEMGDGFFFM")->GetStaticField(0x786F0);
 		}
 
 		static ::System::Boolean DCIMCJAGEAI(::System::UInt32 a1, ::RPG::Client::Pet::IPet* a2)

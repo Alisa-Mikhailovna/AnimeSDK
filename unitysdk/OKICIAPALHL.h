@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/NotifyType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define OKICIAPALHL_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D50F0)
+#define OKICIAPALHL_CTOR_OFFSET UNITYSDK_OFFSET(0xCFCEC10)
 
-inline static constexpr unsigned int OKICIAPALHL_TypeDefinitionIndex = 72205;
+inline static constexpr unsigned int OKICIAPALHL_TypeDefinitionIndex = 73418;
 
 	class OKICIAPALHL : public ::System::Attribute
 	{

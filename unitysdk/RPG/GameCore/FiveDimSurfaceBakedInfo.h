@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimSurfaceBakedInfo; }
 namespace RPG::GameCore { class FiveDimSurfacePoint; }
 
-#define RPG_GAMECORE_FIVEDIMSURFACEBAKEDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E9F80)
-#define RPG_GAMECORE_FIVEDIMSURFACEBAKEDINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8E9BA0)
+#define RPG_GAMECORE_FIVEDIMSURFACEBAKEDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F77F450)
+#define RPG_GAMECORE_FIVEDIMSURFACEBAKEDINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F77F070)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSurfaceBakedInfo_TypeDefinitionIndex = 16889;
+	inline static constexpr unsigned int FiveDimSurfaceBakedInfo_TypeDefinitionIndex = 17504;
 
 	class FiveDimSurfaceBakedInfo : public ::RPG::GameCore::JsonConfig
 	{

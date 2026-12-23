@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/IngredientType.h"
 #include "unitysdk/System/Object.h"
 
-#define ICLOAPMHPGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCBFB0)
+#define ICLOAPMHPGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3E600)
 
-inline static constexpr unsigned int ICLOAPMHPGB_TypeDefinitionIndex = 44745;
+inline static constexpr unsigned int ICLOAPMHPGB_TypeDefinitionIndex = 45442;
 
 	class ICLOAPMHPGB : public ::System::Object
 	{

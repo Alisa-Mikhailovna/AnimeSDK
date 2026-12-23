@@ -4,11 +4,11 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define NNOBKIHIEHP_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC5C2BC0)
-#define NNOBKIHIEHP_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C2B20)
-#define NNOBKIHIEHP_GET_SHARECODE_OFFSET UNITYSDK_OFFSET(0xC5C2C70)
+#define NNOBKIHIEHP_CTOR_1_OFFSET UNITYSDK_OFFSET(0xCD7EAD0)
+#define NNOBKIHIEHP_CTOR_OFFSET UNITYSDK_OFFSET(0xCD7EA30)
+#define NNOBKIHIEHP_GET_SHARECODE_OFFSET UNITYSDK_OFFSET(0xCD7EB80)
 
-inline static constexpr unsigned int NNOBKIHIEHP_TypeDefinitionIndex = 69451;
+inline static constexpr unsigned int NNOBKIHIEHP_TypeDefinitionIndex = 70652;
 
 	class NNOBKIHIEHP : public ::System::Exception
 	{

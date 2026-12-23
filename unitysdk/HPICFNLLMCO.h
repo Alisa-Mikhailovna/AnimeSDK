@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HPICFNLLMCO_TypeDefinitionIndex = 26950;
+inline static constexpr unsigned int HPICFNLLMCO_TypeDefinitionIndex = 27608;
 
 	enum class HPICFNLLMCO : ::System::Int32
 	{

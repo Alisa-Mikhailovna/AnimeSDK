@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DestructibleBridgeBind; }
 
-#define RPG_GAMECORE_DESTRUCTIBLEBRIDGEBIND_CTOR_OFFSET UNITYSDK_OFFSET(0x1E810E40)
-#define RPG_GAMECORE_DESTRUCTIBLEBRIDGEBIND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E810D50)
+#define RPG_GAMECORE_DESTRUCTIBLEBRIDGEBIND_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D0B10)
+#define RPG_GAMECORE_DESTRUCTIBLEBRIDGEBIND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D09F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DestructibleBridgeBind_TypeDefinitionIndex = 17742;
+	inline static constexpr unsigned int DestructibleBridgeBind_TypeDefinitionIndex = 18362;
 
 	class DestructibleBridgeBind : public ::RPG::GameCore::JsonConfig
 	{

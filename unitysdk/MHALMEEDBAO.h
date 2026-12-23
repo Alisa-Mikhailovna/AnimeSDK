@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MHALMEEDBAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E2FE0)
+#define MHALMEEDBAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC96B430)
 
-inline static constexpr unsigned int MHALMEEDBAO_TypeDefinitionIndex = 80351;
+inline static constexpr unsigned int MHALMEEDBAO_TypeDefinitionIndex = 81932;
 
 	class MHALMEEDBAO : public ::System::Object
 	{

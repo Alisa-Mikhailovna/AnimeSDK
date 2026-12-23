@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRSubmitFlags_TypeDefinitionIndex = 40152;
+	inline static constexpr unsigned int EVRSubmitFlags_TypeDefinitionIndex = 40811;
 
 	enum class EVRSubmitFlags : ::System::Int32
 	{

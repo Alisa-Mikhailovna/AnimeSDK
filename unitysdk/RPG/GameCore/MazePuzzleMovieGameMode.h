@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazePuzzleMovieGameMode_TypeDefinitionIndex = 14239;
+	inline static constexpr unsigned int MazePuzzleMovieGameMode_TypeDefinitionIndex = 14605;
 
 	enum class MazePuzzleMovieGameMode : ::System::Int32
 	{

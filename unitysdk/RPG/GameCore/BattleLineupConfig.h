@@ -8,12 +8,12 @@ namespace RPG::GameCore { class BattleLineupConfig; }
 namespace RPG::GameCore { class LineupGridFightConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLELINEUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E66FD10)
-#define RPG_GAMECORE_BATTLELINEUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E66FAD0)
+#define RPG_GAMECORE_BATTLELINEUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F51E670)
+#define RPG_GAMECORE_BATTLELINEUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F51E430)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleLineupConfig_TypeDefinitionIndex = 18292;
+	inline static constexpr unsigned int BattleLineupConfig_TypeDefinitionIndex = 18912;
 
 	class BattleLineupConfig : public ::RPG::GameCore::JsonConfig
 	{

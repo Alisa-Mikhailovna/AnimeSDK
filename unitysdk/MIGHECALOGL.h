@@ -7,22 +7,22 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define MIGHECALOGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC20BB70)
-#define MIGHECALOGL_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC20B1C0)
-#define MIGHECALOGL_INIJCJJLPKM_OFFSET UNITYSDK_OFFSET(0xC20B3B0)
-#define MIGHECALOGL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC20B120)
-#define MIGHECALOGL_LGBHGOKNJNF_OFFSET UNITYSDK_OFFSET(0xC20B450)
-#define MIGHECALOGL_MPFKCHHCIMO_OFFSET UNITYSDK_OFFSET(0xC20BAC0)
+#define MIGHECALOGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC999C10)
+#define MIGHECALOGL_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC999260)
+#define MIGHECALOGL_INIJCJJLPKM_OFFSET UNITYSDK_OFFSET(0xC999450)
+#define MIGHECALOGL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC9991C0)
+#define MIGHECALOGL_LGBHGOKNJNF_OFFSET UNITYSDK_OFFSET(0xC9994F0)
+#define MIGHECALOGL_MPFKCHHCIMO_OFFSET UNITYSDK_OFFSET(0xC999B60)
 
-inline static constexpr unsigned int MIGHECALOGL_TypeDefinitionIndex = 62322;
+inline static constexpr unsigned int MIGHECALOGL_TypeDefinitionIndex = 63483;
 
 	class MIGHECALOGL : public ::System::Object
 	{
 	public:
 		::System::String* LBMJJOOCCBD; // 0x10
-		::UnityEngine::Object* NCPNKDBIINJ; // 0x18
+		::System::Collections::Generic::Stack_1<::UnityEngine::GameObject*>* HAHBLPNJOKL; // 0x18
 		::UnityEngine::Transform* IDPCOKGLMMB; // 0x20
-		::System::Collections::Generic::Stack_1<::UnityEngine::GameObject*>* HAHBLPNJOKL; // 0x28
+		::UnityEngine::Object* NCPNKDBIINJ; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIGHECALOGL_CTOR_OFFSET))(this);

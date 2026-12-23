@@ -7,35 +7,35 @@ class NKIJFPHFJCO;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MCKHEFFODHO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC132620)
-#define MCKHEFFODHO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC132660)
-#define MCKHEFFODHO___C__GET_TUTORIALDRAGTARGET_B__66_0_OFFSET UNITYSDK_OFFSET(0xC132670)
-#define MCKHEFFODHO___C__RPG_CLIENT_MECHCRAFT_VIEWMODEL_IMECHCRAFTCRAFTEDITVIEWMODEL_GET_ISTUTORIALGUIDING_B__68_0_OFFSET UNITYSDK_OFFSET(0xC132680)
-#define MCKHEFFODHO___C___REFRESHCANCLEAR_B__157_0_OFFSET UNITYSDK_OFFSET(0xC132690)
+#define MCKHEFFODHO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8B0D40)
+#define MCKHEFFODHO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B0D80)
+#define MCKHEFFODHO___C__GET_TUTORIALDRAGTARGET_B__66_0_OFFSET UNITYSDK_OFFSET(0xC8B0D90)
+#define MCKHEFFODHO___C__RPG_CLIENT_MECHCRAFT_VIEWMODEL_IMECHCRAFTCRAFTEDITVIEWMODEL_GET_ISTUTORIALGUIDING_B__68_0_OFFSET UNITYSDK_OFFSET(0xC8B0DA0)
+#define MCKHEFFODHO___C___REFRESHCANCLEAR_B__157_0_OFFSET UNITYSDK_OFFSET(0xC8B0DB0)
 
-inline static constexpr unsigned int MCKHEFFODHO___c_TypeDefinitionIndex = 82279;
+inline static constexpr unsigned int MCKHEFFODHO___c_TypeDefinitionIndex = 84190;
 
 	class MCKHEFFODHO___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::NKIJFPHFJCO*, ::System::Boolean>** StaticGet___9__157_0()
+		static ::System::Func_2<::FPIKMMDHEDE*, ::System::Boolean>** StaticGet___9__68_0()
 		{
-			return (::System::Func_2<::NKIJFPHFJCO*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70E30);
+			return (::System::Func_2<::FPIKMMDHEDE*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77950);
 		}
 
-		static ::System::Func_2<::FPIKMMDHEDE*, ::DGHDHELLBBC*>** StaticGet___9__66_0()
+		static ::System::Func_2<::NKIJFPHFJCO*, ::System::Boolean>** StaticGet___9__157_0()
 		{
-			return (::System::Func_2<::FPIKMMDHEDE*, ::DGHDHELLBBC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70E38);
+			return (::System::Func_2<::NKIJFPHFJCO*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77958);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70E40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77960);
 		}
 
-		static ::System::Func_2<::FPIKMMDHEDE*, ::System::Boolean>** StaticGet___9__68_0()
+		static ::System::Func_2<::FPIKMMDHEDE*, ::DGHDHELLBBC*>** StaticGet___9__66_0()
 		{
-			return (::System::Func_2<::FPIKMMDHEDE*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70E48);
+			return (::System::Func_2<::FPIKMMDHEDE*, ::DGHDHELLBBC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77968);
 		}
 
 		static ::System::Void _cctor()

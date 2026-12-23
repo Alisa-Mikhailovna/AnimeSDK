@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LockFinalWaypointReason_TypeDefinitionIndex = 65681;
+	inline static constexpr unsigned int LockFinalWaypointReason_TypeDefinitionIndex = 66869;
 
 	enum class LockFinalWaypointReason : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MusicRhythmTemplateType_TypeDefinitionIndex = 17112;
+	inline static constexpr unsigned int MusicRhythmTemplateType_TypeDefinitionIndex = 17727;
 
 	enum class MusicRhythmTemplateType : ::System::Int32
 	{

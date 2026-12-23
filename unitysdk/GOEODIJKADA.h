@@ -5,18 +5,18 @@ namespace RPG::GameCore { class CinemachineVirtualCameraTemplateConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GOEODIJKADA_DDDKKAEMABH_OFFSET UNITYSDK_OFFSET(0x16AB3000)
-#define GOEODIJKADA_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0x16AB30A0)
-#define GOEODIJKADA_FNPMJDIAOCM_OFFSET UNITYSDK_OFFSET(0x16AB2E10)
+#define GOEODIJKADA_DDDKKAEMABH_OFFSET UNITYSDK_OFFSET(0x175D4470)
+#define GOEODIJKADA_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0x175D4510)
+#define GOEODIJKADA_FNPMJDIAOCM_OFFSET UNITYSDK_OFFSET(0x175D42B0)
 
-inline static constexpr unsigned int GOEODIJKADA_TypeDefinitionIndex = 75415;
+inline static constexpr unsigned int GOEODIJKADA_TypeDefinitionIndex = 76649;
 
 	class GOEODIJKADA : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::CinemachineVirtualCameraTemplateConfig*>** StaticGet_FCBHIJEOHCN()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::CinemachineVirtualCameraTemplateConfig*>**)UnitySDK::FromName("", "GOEODIJKADA")->GetStaticField(0x6E100);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::CinemachineVirtualCameraTemplateConfig*>**)UnitySDK::FromName("", "GOEODIJKADA")->GetStaticField(0x6DCD0);
 		}
 
 		static ::System::Void FNPMJDIAOCM()

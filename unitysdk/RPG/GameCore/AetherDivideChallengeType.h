@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AetherDivideChallengeType_TypeDefinitionIndex = 10919;
+	inline static constexpr unsigned int AetherDivideChallengeType_TypeDefinitionIndex = 11211;
 
 	enum class AetherDivideChallengeType : ::System::Int32
 	{

@@ -8,31 +8,31 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_CCTOR_OFFSET UNITYSDK_OFFSET(0x203C4B30)
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_CTOR_1_OFFSET UNITYSDK_OFFSET(0x203C4550)
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_CTOR_OFFSET UNITYSDK_OFFSET(0x203C44F0)
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_ENSUREINITIALIZEDCORE_OFFSET UNITYSDK_OFFSET(0x203C47D0)
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_ENSUREINITIALIZED_OFFSET UNITYSDK_OFFSET(0x203C4770)
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_GETAWAITER_OFFSET UNITYSDK_OFFSET(0x203C4780)
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_GET_TASK_OFFSET UNITYSDK_OFFSET(0x203C4720)
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_SETCOMPLETIONSOURCE_1_OFFSET UNITYSDK_OFFSET(0x203C49D0)
-#define CYSHARP_THREADING_TASKS_ASYNCLAZY_SETCOMPLETIONSOURCE_OFFSET UNITYSDK_OFFSET(0x203C4680)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_CCTOR_OFFSET UNITYSDK_OFFSET(0x212BE4D0)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_CTOR_1_OFFSET UNITYSDK_OFFSET(0x212BDEF0)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_CTOR_OFFSET UNITYSDK_OFFSET(0x212BDE90)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_ENSUREINITIALIZEDCORE_OFFSET UNITYSDK_OFFSET(0x212BE170)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_ENSUREINITIALIZED_OFFSET UNITYSDK_OFFSET(0x212BE110)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_GETAWAITER_OFFSET UNITYSDK_OFFSET(0x212BE120)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_GET_TASK_OFFSET UNITYSDK_OFFSET(0x212BE0C0)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_SETCOMPLETIONSOURCE_1_OFFSET UNITYSDK_OFFSET(0x212BE370)
+#define CYSHARP_THREADING_TASKS_ASYNCLAZY_SETCOMPLETIONSOURCE_OFFSET UNITYSDK_OFFSET(0x212BE020)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int AsyncLazy_TypeDefinitionIndex = 39045;
+	inline static constexpr unsigned int AsyncLazy_TypeDefinitionIndex = 39704;
 
 	class AsyncLazy : public ::System::Object
 	{
 	public:
-		::System::Object* syncLock; // 0x10
-		::Cysharp::Threading::Tasks::UniTaskCompletionSource* completionSource; // 0x18
+		::System::Func_1<::Cysharp::Threading::Tasks::UniTask>* taskFactory; // 0x10
+		::System::Object* syncLock; // 0x18
 		::Cysharp::Threading::Tasks::UniTask_Awaiter awaiter; // 0x20
-		::System::Func_1<::Cysharp::Threading::Tasks::UniTask>* taskFactory; // 0x30
+		::Cysharp::Threading::Tasks::UniTaskCompletionSource* completionSource; // 0x30
 		::System::Boolean initialized; // 0x38
 		static ::System::Action_1<::System::Object*>** StaticGet_continuation()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "AsyncLazy")->GetStaticField(0x36100);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "AsyncLazy")->GetStaticField(0xCFB0);
 		}
 
 		::System::Void _ctor(::System::Func_1<::Cysharp::Threading::Tasks::UniTask>* a1)

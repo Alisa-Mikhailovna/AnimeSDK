@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByInCustomZone; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCBNDEHPIML_CTOR_OFFSET UNITYSDK_OFFSET(0xC37E870)
-#define NCBNDEHPIML_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC37E8A0)
+#define NCBNDEHPIML_CTOR_OFFSET UNITYSDK_OFFSET(0xCB63890)
+#define NCBNDEHPIML_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB638C0)
 
-inline static constexpr unsigned int NCBNDEHPIML_TypeDefinitionIndex = 54278;
+inline static constexpr unsigned int NCBNDEHPIML_TypeDefinitionIndex = 55407;
 
 	class NCBNDEHPIML
 	{

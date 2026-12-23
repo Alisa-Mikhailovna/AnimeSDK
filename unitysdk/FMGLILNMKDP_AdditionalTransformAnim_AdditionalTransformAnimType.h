@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FMGLILNMKDP_AdditionalTransformAnim_AdditionalTransformAnimType_TypeDefinitionIndex = 72301;
+inline static constexpr unsigned int FMGLILNMKDP_AdditionalTransformAnim_AdditionalTransformAnimType_TypeDefinitionIndex = 73516;
 
 	enum class FMGLILNMKDP_AdditionalTransformAnim_AdditionalTransformAnimType : ::System::Int32
 	{

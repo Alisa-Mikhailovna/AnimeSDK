@@ -9,12 +9,12 @@ namespace RPG::GameCore { class ShaderPropertySetItem; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHADERPROPERTYSETITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE0840)
-#define RPG_GAMECORE_SHADERPROPERTYSETITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECE0630)
+#define RPG_GAMECORE_SHADERPROPERTYSETITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB87DF0)
+#define RPG_GAMECORE_SHADERPROPERTYSETITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB87BE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShaderPropertySetItem_TypeDefinitionIndex = 24305;
+	inline static constexpr unsigned int ShaderPropertySetItem_TypeDefinitionIndex = 24955;
 
 	class ShaderPropertySetItem : public ::RPG::GameCore::JsonConfig
 	{

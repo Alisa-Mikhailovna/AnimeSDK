@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int BBNJNAOJLGC_TypeDefinitionIndex = 71688;
+inline static constexpr unsigned int BBNJNAOJLGC_TypeDefinitionIndex = 72899;
 
 	class BBNJNAOJLGC : public ::System::Object
 	{

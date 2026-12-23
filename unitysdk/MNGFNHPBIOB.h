@@ -4,20 +4,20 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitMechanismBarPhase; }
 
-#define MNGFNHPBIOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC2C5660)
-#define MNGFNHPBIOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC2C5670)
-#define MNGFNHPBIOB_FBGHGOFHLAA_OFFSET UNITYSDK_OFFSET(0xC2C5740)
-#define MNGFNHPBIOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2C56B0)
-#define MNGFNHPBIOB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC2C5780)
-#define MNGFNHPBIOB_TICK_OFFSET UNITYSDK_OFFSET(0xC2C57D0)
+#define MNGFNHPBIOB_CTOR_OFFSET UNITYSDK_OFFSET(0xCA5ACD0)
+#define MNGFNHPBIOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCA5ACE0)
+#define MNGFNHPBIOB_FBGHGOFHLAA_OFFSET UNITYSDK_OFFSET(0xCA5ADB0)
+#define MNGFNHPBIOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA5AD20)
+#define MNGFNHPBIOB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCA5ADF0)
+#define MNGFNHPBIOB_TICK_OFFSET UNITYSDK_OFFSET(0xCA5AE40)
 
-inline static constexpr unsigned int MNGFNHPBIOB_TypeDefinitionIndex = 57013;
+inline static constexpr unsigned int MNGFNHPBIOB_TypeDefinitionIndex = 58142;
 
 	class MNGFNHPBIOB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::WaitMechanismBarPhase* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::WaitMechanismBarPhase* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitMechanismBarPhase* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WaitMechanismBarPhase*))((::PBYTE)hIl2Cpp + MNGFNHPBIOB_CTOR_OFFSET))(this, a1, a2);

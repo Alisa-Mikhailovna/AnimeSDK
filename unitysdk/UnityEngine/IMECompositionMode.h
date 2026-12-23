@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int IMECompositionMode_TypeDefinitionIndex = 5785;
+	inline static constexpr unsigned int IMECompositionMode_TypeDefinitionIndex = 5798;
 
 	enum class IMECompositionMode : ::System::Int32
 	{

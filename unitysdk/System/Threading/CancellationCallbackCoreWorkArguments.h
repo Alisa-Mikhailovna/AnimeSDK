@@ -3,7 +3,7 @@
 namespace System::Threading { class CancellationCallbackInfo; }
 namespace System::Threading { template <typename T> class SparselyPopulatedArrayFragment_1; }
 
-#define SYSTEM_THREADING_CANCELLATIONCALLBACKCOREWORKARGUMENTS_CTOR_OFFSET UNITYSDK_OFFSET(0x18D10)
+#define SYSTEM_THREADING_CANCELLATIONCALLBACKCOREWORKARGUMENTS_CTOR_OFFSET UNITYSDK_OFFSET(0x115C0)
 
 namespace System::Threading
 {

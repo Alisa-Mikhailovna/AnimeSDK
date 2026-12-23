@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarUpgradePart_TypeDefinitionIndex = 64284;
+	inline static constexpr unsigned int AvatarUpgradePart_TypeDefinitionIndex = 65462;
 
 	enum class AvatarUpgradePart : ::System::Int32
 	{

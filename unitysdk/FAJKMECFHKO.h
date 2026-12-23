@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class TaskConfig; }
 
-#define FAJKMECFHKO_HCDBMMFEHHK_1_OFFSET UNITYSDK_OFFSET(0x16596510)
-#define FAJKMECFHKO_HCDBMMFEHHK_OFFSET UNITYSDK_OFFSET(0x16596480)
+#define FAJKMECFHKO_HCDBMMFEHHK_1_OFFSET UNITYSDK_OFFSET(0x170703A0)
+#define FAJKMECFHKO_HCDBMMFEHHK_OFFSET UNITYSDK_OFFSET(0x17070310)
 
-inline static constexpr unsigned int FAJKMECFHKO_TypeDefinitionIndex = 58686;
+inline static constexpr unsigned int FAJKMECFHKO_TypeDefinitionIndex = 59817;
 
 	class FAJKMECFHKO : public ::System::Object
 	{

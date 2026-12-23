@@ -4,13 +4,13 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Sprite; }
 
-#define RPG_CLIENT_MINIMAPVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xE156430)
-#define RPG_CLIENT_MINIMAPVOLUME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xE156250)
-#define RPG_CLIENT_MINIMAPVOLUME_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE156170)
+#define RPG_CLIENT_MINIMAPVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xEB08F20)
+#define RPG_CLIENT_MINIMAPVOLUME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xEB08D40)
+#define RPG_CLIENT_MINIMAPVOLUME_ONENABLE_OFFSET UNITYSDK_OFFSET(0xEB08C60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MinimapVolume_TypeDefinitionIndex = 70457;
+	inline static constexpr unsigned int MinimapVolume_TypeDefinitionIndex = 71659;
 
 	class MinimapVolume : public ::UnityEngine::MonoBehaviour
 	{

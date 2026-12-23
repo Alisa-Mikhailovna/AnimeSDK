@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraConfigType_TypeDefinitionIndex = 16602;
+	inline static constexpr unsigned int VCameraConfigType_TypeDefinitionIndex = 17036;
 
 	enum class VCameraConfigType : ::System::Int32
 	{

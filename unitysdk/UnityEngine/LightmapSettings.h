@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Object.h"
 namespace UnityEngine { class LightmapData; }
 
-#define UNITYENGINE_LIGHTMAPSETTINGS_SET_LIGHTMAPS_OFFSET UNITYSDK_OFFSET(0x206A5700)
+#define UNITYENGINE_LIGHTMAPSETTINGS_SET_LIGHTMAPS_OFFSET UNITYSDK_OFFSET(0x2159DAF0)
 
 namespace UnityEngine
 {

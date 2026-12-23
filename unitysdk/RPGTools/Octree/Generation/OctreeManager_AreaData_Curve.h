@@ -5,12 +5,12 @@ class NGLFOJKOKBH;
 namespace BansheeGz::BGSpline::Curve { class BGCurve; }
 namespace RPGTools::Octree::Generation { class OctreeAreaData; }
 
-#define RPGTOOLS_OCTREE_GENERATION_OCTREEMANAGER_AREADATA_CURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xF377ED0)
-#define RPGTOOLS_OCTREE_GENERATION_OCTREEMANAGER_AREADATA_CURVE_OOJABELIMCE_OFFSET UNITYSDK_OFFSET(0xF377580)
+#define RPGTOOLS_OCTREE_GENERATION_OCTREEMANAGER_AREADATA_CURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xFD4B800)
+#define RPGTOOLS_OCTREE_GENERATION_OCTREEMANAGER_AREADATA_CURVE_OOJABELIMCE_OFFSET UNITYSDK_OFFSET(0xFD4AEB0)
 
 namespace RPGTools::Octree::Generation
 {
-	inline static constexpr unsigned int OctreeManager_AreaData_Curve_TypeDefinitionIndex = 49944;
+	inline static constexpr unsigned int OctreeManager_AreaData_Curve_TypeDefinitionIndex = 50806;
 
 	class OctreeManager_AreaData_Curve : public ::RPGTools::Octree::Generation::OctreeManager_AreaData
 	{

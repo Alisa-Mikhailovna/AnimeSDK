@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class FCOEMCEDLNL;
 
-#define MOMNMLHNPLH_BIKABOFADBP_OFFSET UNITYSDK_OFFSET(0x1E3F0720)
-#define MOMNMLHNPLH_DCDDKNNINEB_OFFSET UNITYSDK_OFFSET(0x1E3F0670)
+#define MOMNMLHNPLH_BIKABOFADBP_OFFSET UNITYSDK_OFFSET(0x1F2854A0)
+#define MOMNMLHNPLH_DCDDKNNINEB_OFFSET UNITYSDK_OFFSET(0x1F2853F0)
 
-inline static constexpr unsigned int MOMNMLHNPLH_TypeDefinitionIndex = 10831;
+inline static constexpr unsigned int MOMNMLHNPLH_TypeDefinitionIndex = 11121;
 
 	class MOMNMLHNPLH : public ::System::Object
 	{

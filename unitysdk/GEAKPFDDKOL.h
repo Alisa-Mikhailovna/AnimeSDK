@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class TaskContext; }
 
-#define GEAKPFDDKOL_CTOR_OFFSET UNITYSDK_OFFSET(0x3050010)
-#define GEAKPFDDKOL_NCFPHCFJGNN_OFFSET UNITYSDK_OFFSET(0x3050040)
+#define GEAKPFDDKOL_CTOR_OFFSET UNITYSDK_OFFSET(0x3078AB0)
+#define GEAKPFDDKOL_NCFPHCFJGNN_OFFSET UNITYSDK_OFFSET(0x3078AE0)
 
-inline static constexpr unsigned int GEAKPFDDKOL_TypeDefinitionIndex = 57395;
+inline static constexpr unsigned int GEAKPFDDKOL_TypeDefinitionIndex = 58525;
 
 	struct alignas(8) GEAKPFDDKOL
 	{

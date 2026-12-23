@@ -6,17 +6,17 @@ class NLPDKPANIMH;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define NLPDKPANIMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E439DD0)
-#define NLPDKPANIMH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E439DE0)
-#define NLPDKPANIMH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E439D90)
+#define NLPDKPANIMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2D0810)
+#define NLPDKPANIMH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2D0820)
+#define NLPDKPANIMH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2D07D0)
 
-inline static constexpr unsigned int NLPDKPANIMH_TypeDefinitionIndex = 24570;
+inline static constexpr unsigned int NLPDKPANIMH_TypeDefinitionIndex = 25220;
 
 	class NLPDKPANIMH : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::System::String* MKGLDELKOJF; // 0x20
+		::System::String* MKGLDELKOJF; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NLPDKPANIMH_CTOR_OFFSET))(this);

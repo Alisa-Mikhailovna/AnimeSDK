@@ -7,19 +7,19 @@
 namespace UnityEngine::ProBuilder { class ProBuilderMesh; }
 namespace UnityEngine::ProBuilder::Shapes { class Shape; }
 
-#define UNITYENGINE_PROBUILDER_SHAPES_PLANE_COPYSHAPE_OFFSET UNITYSDK_OFFSET(0x2052FEC0)
-#define UNITYENGINE_PROBUILDER_SHAPES_PLANE_CTOR_OFFSET UNITYSDK_OFFSET(0x20530210)
-#define UNITYENGINE_PROBUILDER_SHAPES_PLANE_REBUILDMESH_OFFSET UNITYSDK_OFFSET(0x2052FF60)
+#define UNITYENGINE_PROBUILDER_SHAPES_PLANE_COPYSHAPE_OFFSET UNITYSDK_OFFSET(0x21427470)
+#define UNITYENGINE_PROBUILDER_SHAPES_PLANE_CTOR_OFFSET UNITYSDK_OFFSET(0x214277C0)
+#define UNITYENGINE_PROBUILDER_SHAPES_PLANE_REBUILDMESH_OFFSET UNITYSDK_OFFSET(0x21427510)
 
 namespace UnityEngine::ProBuilder::Shapes
 {
-	inline static constexpr unsigned int Plane_TypeDefinitionIndex = 45539;
+	inline static constexpr unsigned int Plane_TypeDefinitionIndex = 46367;
 
 	class Plane : public ::UnityEngine::ProBuilder::Shapes::Shape
 	{
 	public:
-		::System::Int32 m_WidthSegments; // 0x10
-		::System::Int32 m_HeightSegments; // 0x14
+		::System::Int32 m_HeightSegments; // 0x10
+		::System::Int32 m_WidthSegments; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_PROBUILDER_SHAPES_PLANE_CTOR_OFFSET))(this);

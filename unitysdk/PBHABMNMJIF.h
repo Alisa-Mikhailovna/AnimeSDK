@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByAnchorAngleDiffWithMainCameraOverThan; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBHABMNMJIF_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F1800)
-#define PBHABMNMJIF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8F1830)
+#define PBHABMNMJIF_CTOR_OFFSET UNITYSDK_OFFSET(0xD100820)
+#define PBHABMNMJIF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD100850)
 
-inline static constexpr unsigned int PBHABMNMJIF_TypeDefinitionIndex = 59201;
+inline static constexpr unsigned int PBHABMNMJIF_TypeDefinitionIndex = 60333;
 
 	class PBHABMNMJIF
 	{

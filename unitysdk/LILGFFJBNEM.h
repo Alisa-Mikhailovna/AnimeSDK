@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LILGFFJBNEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABB970)
+#define LILGFFJBNEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90BBA0)
 
-inline static constexpr unsigned int LILGFFJBNEM_TypeDefinitionIndex = 44744;
+inline static constexpr unsigned int LILGFFJBNEM_TypeDefinitionIndex = 45441;
 
 	class LILGFFJBNEM : public ::System::Object
 	{

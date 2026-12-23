@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LDPPBELHLEI_EntityActionType_TypeDefinitionIndex = 60984;
+inline static constexpr unsigned int LDPPBELHLEI_EntityActionType_TypeDefinitionIndex = 62121;
 
 	enum class LDPPBELHLEI_EntityActionType : ::System::Int32
 	{

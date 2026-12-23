@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ChimeraBattleTargetEvaluator; }
 namespace RPG::GameCore { class ChimeraFireEffect; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERAFIREEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A9330)
-#define RPG_GAMECORE_CHIMERAFIREEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7A9340)
-#define RPG_GAMECORE_CHIMERAFIREEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7BD750)
+#define RPG_GAMECORE_CHIMERAFIREEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66BF40)
+#define RPG_GAMECORE_CHIMERAFIREEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F66BF50)
+#define RPG_GAMECORE_CHIMERAFIREEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F66BEF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraFireEffect_TypeDefinitionIndex = 16021;
+	inline static constexpr unsigned int ChimeraFireEffect_TypeDefinitionIndex = 16391;
 
 	class ChimeraFireEffect : public ::RPG::GameCore::ChimeraAbilityProgressBase
 	{

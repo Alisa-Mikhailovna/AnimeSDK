@@ -3,11 +3,11 @@
 #include "unitysdk/FDPFMFINJCO.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HCJAIOODMPC_CLEAR_OFFSET UNITYSDK_OFFSET(0x16B62B30)
-#define HCJAIOODMPC_CTOR_OFFSET UNITYSDK_OFFSET(0x16B62C00)
-#define HCJAIOODMPC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B62B90)
+#define HCJAIOODMPC_CLEAR_OFFSET UNITYSDK_OFFSET(0x176CCB90)
+#define HCJAIOODMPC_CTOR_OFFSET UNITYSDK_OFFSET(0x176CCC60)
+#define HCJAIOODMPC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x176CCBF0)
 
-inline static constexpr unsigned int HCJAIOODMPC_TypeDefinitionIndex = 69501;
+inline static constexpr unsigned int HCJAIOODMPC_TypeDefinitionIndex = 70702;
 
 	class HCJAIOODMPC : public ::FDPFMFINJCO
 	{

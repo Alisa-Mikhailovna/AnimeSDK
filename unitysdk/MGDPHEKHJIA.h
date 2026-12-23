@@ -5,20 +5,21 @@ namespace RPG::GameCore { class IdleLiveCLTriggerRow; }
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MGDPHEKHJIA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C9CD0)
-#define MGDPHEKHJIA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1C9EC0)
-#define MGDPHEKHJIA_DLFDEMDCBAH_OFFSET UNITYSDK_OFFSET(0xC1C9E00)
-#define MGDPHEKHJIA_HMOONNAFBJK_OFFSET UNITYSDK_OFFSET(0xC1C9D80)
-#define MGDPHEKHJIA_IIOIMDJJEDG_OFFSET UNITYSDK_OFFSET(0xC1C9F10)
+#define MGDPHEKHJIA_CTOR_OFFSET UNITYSDK_OFFSET(0xC94E4A0)
+#define MGDPHEKHJIA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC94E690)
+#define MGDPHEKHJIA_DLFDEMDCBAH_OFFSET UNITYSDK_OFFSET(0xC94E5D0)
+#define MGDPHEKHJIA_HMOONNAFBJK_OFFSET UNITYSDK_OFFSET(0xC94E550)
+#define MGDPHEKHJIA_IIOIMDJJEDG_OFFSET UNITYSDK_OFFSET(0xC94E6E0)
 
-inline static constexpr unsigned int MGDPHEKHJIA_TypeDefinitionIndex = 77787;
+inline static constexpr unsigned int MGDPHEKHJIA_TypeDefinitionIndex = 79031;
 
 	class MGDPHEKHJIA : public ::System::Object
 	{
 	public:
 		::System::Action* LIOAPMDFLPL; // 0x10
-		::System::UInt32 NHDBMIFNACP; // 0x18
-		::System::Boolean AFLGDFPEMNP; // 0x1C
+		::System::Boolean AFLGDFPEMNP; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::UInt32 NHDBMIFNACP; // 0x1C
 		::System::Void _ctor(::RPG::GameCore::IdleLiveCLTriggerRow* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::IdleLiveCLTriggerRow*))((::PBYTE)hIl2Cpp + MGDPHEKHJIA_CTOR_OFFSET))(this, a1);

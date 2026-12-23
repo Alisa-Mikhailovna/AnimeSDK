@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetAliasTokenType_TypeDefinitionIndex = 60351;
+	inline static constexpr unsigned int TargetAliasTokenType_TypeDefinitionIndex = 61487;
 
 	enum class TargetAliasTokenType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class BANDDFEHONE;
 
-#define IHIFPCCBKOF___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0x173D98F0)
-#define IHIFPCCBKOF___C__DISPLAYCLASS33_0___PREPAREELATIONACTIONPANELS_B__0_OFFSET UNITYSDK_OFFSET(0x173D9900)
+#define IHIFPCCBKOF___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBD90120)
+#define IHIFPCCBKOF___C__DISPLAYCLASS33_0___PREPAREELATIONACTIONPANELS_B__0_OFFSET UNITYSDK_OFFSET(0xBD908C0)
 
-inline static constexpr unsigned int IHIFPCCBKOF___c__DisplayClass33_0_TypeDefinitionIndex = 74232;
+inline static constexpr unsigned int IHIFPCCBKOF___c__DisplayClass33_0_TypeDefinitionIndex = 75442;
 
 	class IHIFPCCBKOF___c__DisplayClass33_0 : public ::System::Object
 	{

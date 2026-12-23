@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LockStance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MNLBOPPELPE_CTOR_OFFSET UNITYSDK_OFFSET(0xC2CFCA0)
-#define MNLBOPPELPE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2CFCD0)
+#define MNLBOPPELPE_CTOR_OFFSET UNITYSDK_OFFSET(0xCA67100)
+#define MNLBOPPELPE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA67130)
 
-inline static constexpr unsigned int MNLBOPPELPE_TypeDefinitionIndex = 56329;
+inline static constexpr unsigned int MNLBOPPELPE_TypeDefinitionIndex = 57458;
 
 	class MNLBOPPELPE
 	{

@@ -4,12 +4,12 @@
 #include "unitysdk/RPG/Client/Effect_TransformToMaterialBehavior_TransformPropertyDirection_DirectionMode.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define RPG_CLIENT_EFFECT_TRANSFORMTOMATERIALBEHAVIOR_TRANSFORMPROPERTYDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD73B740)
-#define RPG_CLIENT_EFFECT_TRANSFORMTOMATERIALBEHAVIOR_TRANSFORMPROPERTYDIRECTION_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xD73B250)
+#define RPG_CLIENT_EFFECT_TRANSFORMTOMATERIALBEHAVIOR_TRANSFORMPROPERTYDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE0D2710)
+#define RPG_CLIENT_EFFECT_TRANSFORMTOMATERIALBEHAVIOR_TRANSFORMPROPERTYDIRECTION_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xE0D2220)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_TransformToMaterialBehavior_TransformPropertyDirection_TypeDefinitionIndex = 72557;
+	inline static constexpr unsigned int Effect_TransformToMaterialBehavior_TransformPropertyDirection_TypeDefinitionIndex = 73772;
 
 	class Effect_TransformToMaterialBehavior_TransformPropertyDirection : public ::RPG::Client::Effect_TransformToMaterialBehavior_TransformProperty
 	{

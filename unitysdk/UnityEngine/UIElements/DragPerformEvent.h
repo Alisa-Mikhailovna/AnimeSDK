@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_DRAGPERFORMEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2075F440)
+#define UNITYENGINE_UIELEMENTS_DRAGPERFORMEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x21656280)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int DragPerformEvent_TypeDefinitionIndex = 5935;
+	inline static constexpr unsigned int DragPerformEvent_TypeDefinitionIndex = 5948;
 
 	class DragPerformEvent
 	{

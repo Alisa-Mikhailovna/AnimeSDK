@@ -3,11 +3,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define CODE_MONOBEHAVIOR_LEVEL_MONOTRAINPARTYBUILDEFFECTSETTING_SHADERFLOAT_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xFC570)
+#define CODE_MONOBEHAVIOR_LEVEL_MONOTRAINPARTYBUILDEFFECTSETTING_SHADERFLOAT_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x102630)
 
 namespace Code::MonoBehavior::Level
 {
-	inline static constexpr unsigned int MonoTrainPartyBuildEffectSetting_ShaderFloat_TypeDefinitionIndex = 51100;
+	inline static constexpr unsigned int MonoTrainPartyBuildEffectSetting_ShaderFloat_TypeDefinitionIndex = 52179;
 
 	struct alignas(8) MonoTrainPartyBuildEffectSetting_ShaderFloat
 	{

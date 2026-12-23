@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MEKOPONIEBI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E350CC0)
-#define MEKOPONIEBI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E351240)
-#define MEKOPONIEBI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E350E30)
-#define MEKOPONIEBI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E3507B0)
-#define MEKOPONIEBI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E350A40)
-#define MEKOPONIEBI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E350ED0)
-#define MEKOPONIEBI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E350F20)
-#define MEKOPONIEBI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E350D00)
-#define MEKOPONIEBI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E3509E0)
-#define MEKOPONIEBI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E350B70)
-#define MEKOPONIEBI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E350D90)
-#define MEKOPONIEBI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E350730)
+#define MEKOPONIEBI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1E3DA0)
+#define MEKOPONIEBI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1E4320)
+#define MEKOPONIEBI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1E3F10)
+#define MEKOPONIEBI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1E3890)
+#define MEKOPONIEBI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1E3B20)
+#define MEKOPONIEBI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1E3FB0)
+#define MEKOPONIEBI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1E4000)
+#define MEKOPONIEBI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1E3DE0)
+#define MEKOPONIEBI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1E3AC0)
+#define MEKOPONIEBI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1E3C50)
+#define MEKOPONIEBI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1E3E70)
+#define MEKOPONIEBI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1E3810)
 
-inline static constexpr unsigned int MEKOPONIEBI_TypeDefinitionIndex = 12245;
+inline static constexpr unsigned int MEKOPONIEBI_TypeDefinitionIndex = 12608;
 
 	class MEKOPONIEBI : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0x39730);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0x43550);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesLandRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesLandRow*>**)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0x39738);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesLandRow*>**)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0x43558);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0x39740);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0xC960);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0x43560);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0xC961);
+			return (::System::Boolean*)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0xF8A0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "MEKOPONIEBI")->GetStaticField(0xF8A1);
 		}
 
 		static ::System::Void _cctor()

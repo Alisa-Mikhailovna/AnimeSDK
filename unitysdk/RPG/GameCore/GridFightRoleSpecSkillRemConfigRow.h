@@ -8,22 +8,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightRoleSpecSkillRemConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTROLESPECSKILLREMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E950790)
-#define RPG_GAMECORE_GRIDFIGHTROLESPECSKILLREMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9504A0)
+#define RPG_GAMECORE_GRIDFIGHTROLESPECSKILLREMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7E0A00)
+#define RPG_GAMECORE_GRIDFIGHTROLESPECSKILLREMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7E0710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleSpecSkillRemConfigRow_TypeDefinitionIndex = 13664;
+	inline static constexpr unsigned int GridFightRoleSpecSkillRemConfigRow_TypeDefinitionIndex = 14030;
 
 	class GridFightRoleSpecSkillRemConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* Params; // 0x10
-		::RPG::GameCore::GridFightRoleSkillRemarkActivateType ActivateType; // 0x18
+		::System::UInt32 SkillID; // 0x18
 		::System::UInt32 RoleID; // 0x1C
-		::RPG::GameCore::GridFightSkillType SkillType; // 0x20
-		::RPG::GameCore::GridFightRoleSkillTagType SkillTag; // 0x24
-		::System::UInt32 SkillID; // 0x28
+		::RPG::GameCore::GridFightRoleSkillRemarkActivateType ActivateType; // 0x20
+		::RPG::GameCore::GridFightSkillType SkillType; // 0x24
+		::RPG::GameCore::GridFightRoleSkillTagType SkillTag; // 0x28
 		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID Desc; // 0x30
 		::System::Void _ctor()

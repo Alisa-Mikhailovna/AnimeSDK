@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RecolorConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RECOLORCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8A910)
-#define RPG_GAMECORE_RECOLORCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB8A7C0)
+#define RPG_GAMECORE_RECOLORCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA62780)
+#define RPG_GAMECORE_RECOLORCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA62630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RecolorConfigRow_TypeDefinitionIndex = 12721;
+	inline static constexpr unsigned int RecolorConfigRow_TypeDefinitionIndex = 13086;
 
 	class RecolorConfigRow : public ::System::Object
 	{

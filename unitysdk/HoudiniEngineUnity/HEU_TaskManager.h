@@ -6,38 +6,38 @@
 namespace HoudiniEngineUnity { class HEU_Task; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_ADDTASK_OFFSET UNITYSDK_OFFSET(0x1CB118D0)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB11690)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_COMPLETETASK_OFFSET UNITYSDK_OFFSET(0x1CB11E30)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB11EC0)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_EXECUTETASK_OFFSET UNITYSDK_OFFSET(0x1CB11E00)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_GETTASK_OFFSET UNITYSDK_OFFSET(0x1CB11760)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_INTERNALCOMPLETETASK_OFFSET UNITYSDK_OFFSET(0x1CB11E60)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_KILLTASK_1_OFFSET UNITYSDK_OFFSET(0x1CB11D60)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_KILLTASK_OFFSET UNITYSDK_OFFSET(0x1CB11AA0)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_REMOVETASK_OFFSET UNITYSDK_OFFSET(0x1CB11BA0)
-#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1CB11750)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_ADDTASK_OFFSET UNITYSDK_OFFSET(0x1D92D1B0)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D92CF70)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_COMPLETETASK_OFFSET UNITYSDK_OFFSET(0x1D92D710)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D92D7A0)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_EXECUTETASK_OFFSET UNITYSDK_OFFSET(0x1D92D6E0)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_GETTASK_OFFSET UNITYSDK_OFFSET(0x1D92D040)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_INTERNALCOMPLETETASK_OFFSET UNITYSDK_OFFSET(0x1D92D740)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_KILLTASK_1_OFFSET UNITYSDK_OFFSET(0x1D92D640)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_KILLTASK_OFFSET UNITYSDK_OFFSET(0x1D92D380)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_REMOVETASK_OFFSET UNITYSDK_OFFSET(0x1D92D480)
+#define HOUDINIENGINEUNITY_HEU_TASKMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D92D030)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_TaskManager_TypeDefinitionIndex = 41580;
+	inline static constexpr unsigned int HEU_TaskManager_TypeDefinitionIndex = 42238;
 
 	class HEU_TaskManager : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>** StaticGet__pendingRemove()
-		{
-			return (::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_TaskManager")->GetStaticField(0x67750);
-		}
-
 		static ::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>** StaticGet__pendingAdd()
 		{
-			return (::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_TaskManager")->GetStaticField(0x67758);
+			return (::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_TaskManager")->GetStaticField(0x37790);
+		}
+
+		static ::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>** StaticGet__pendingRemove()
+		{
+			return (::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_TaskManager")->GetStaticField(0x37798);
 		}
 
 		static ::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>** StaticGet__tasks()
 		{
-			return (::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_TaskManager")->GetStaticField(0x67760);
+			return (::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_Task*>**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_TaskManager")->GetStaticField(0x377A0);
 		}
 
 		static ::System::Void _cctor()

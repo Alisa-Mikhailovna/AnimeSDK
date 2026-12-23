@@ -4,18 +4,18 @@
 class HPHANFONFPF;
 namespace System { class Object; }
 
-#define HPHANFONFPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8F3E60)
-#define HPHANFONFPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F3E90)
-#define HPHANFONFPF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F8F3EA0)
+#define HPHANFONFPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207C9BF0)
+#define HPHANFONFPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207C9C20)
+#define HPHANFONFPF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x207C9C30)
 
-inline static constexpr unsigned int HPHANFONFPF___c_TypeDefinitionIndex = 31309;
+inline static constexpr unsigned int HPHANFONFPF___c_TypeDefinitionIndex = 32067;
 
 	class HPHANFONFPF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42530);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27CE0);
 		}
 
 		static ::System::Void _cctor()

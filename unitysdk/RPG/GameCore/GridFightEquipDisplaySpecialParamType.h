@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightEquipDisplaySpecialParamType_TypeDefinitionIndex = 13517;
+	inline static constexpr unsigned int GridFightEquipDisplaySpecialParamType_TypeDefinitionIndex = 13883;
 
 	enum class GridFightEquipDisplaySpecialParamType : ::System::Int32
 	{

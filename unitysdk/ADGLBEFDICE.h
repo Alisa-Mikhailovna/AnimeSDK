@@ -4,10 +4,10 @@
 #include "unitysdk/NOJEJFMMCEG.h"
 class FPNHGPEICOG;
 
-#define ADGLBEFDICE_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A0140)
-#define ADGLBEFDICE_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0xB79FD60)
+#define ADGLBEFDICE_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEDC70)
+#define ADGLBEFDICE_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0xBAED890)
 
-inline static constexpr unsigned int ADGLBEFDICE_TypeDefinitionIndex = 54846;
+inline static constexpr unsigned int ADGLBEFDICE_TypeDefinitionIndex = 55975;
 
 	class ADGLBEFDICE : public ::System::Object
 	{

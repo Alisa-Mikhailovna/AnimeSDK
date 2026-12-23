@@ -3,9 +3,9 @@
 #include "unitysdk/FMNFBBPPCNN.h"
 #include "unitysdk/System/Object.h"
 
-#define JGKEMOKPEBK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD5AB60)
+#define JGKEMOKPEBK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD3A50)
 
-inline static constexpr unsigned int JGKEMOKPEBK_TypeDefinitionIndex = 43252;
+inline static constexpr unsigned int JGKEMOKPEBK_TypeDefinitionIndex = 43900;
 
 	class JGKEMOKPEBK : public ::System::Object
 	{

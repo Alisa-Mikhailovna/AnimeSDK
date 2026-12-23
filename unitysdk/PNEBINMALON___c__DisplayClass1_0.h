@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace Proto { class ItemCost; }
 
-#define PNEBINMALON___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCC67800)
-#define PNEBINMALON___C__DISPLAYCLASS1_0__ADDCOSTITEM_B__0_OFFSET UNITYSDK_OFFSET(0xCC67B60)
+#define PNEBINMALON___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD492D50)
+#define PNEBINMALON___C__DISPLAYCLASS1_0__ADDCOSTITEM_B__0_OFFSET UNITYSDK_OFFSET(0xD4930B0)
 
-inline static constexpr unsigned int PNEBINMALON___c__DisplayClass1_0_TypeDefinitionIndex = 67627;
+inline static constexpr unsigned int PNEBINMALON___c__DisplayClass1_0_TypeDefinitionIndex = 68819;
 
 	class PNEBINMALON___c__DisplayClass1_0 : public ::System::Object
 	{

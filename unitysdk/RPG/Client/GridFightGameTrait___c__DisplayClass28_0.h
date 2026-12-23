@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightRole; }
 namespace RPG::Client { class GridFightTrait; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB59980)
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS28_0__GETGAINOTHERROLETRAITIDS_B__0_OFFSET UNITYSDK_OFFSET(0xDB59990)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4E3E10)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS28_0__GETGAINOTHERROLETRAITIDS_B__0_OFFSET UNITYSDK_OFFSET(0xE4E3E20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameTrait___c__DisplayClass28_0_TypeDefinitionIndex = 67303;
+	inline static constexpr unsigned int GridFightGameTrait___c__DisplayClass28_0_TypeDefinitionIndex = 68495;
 
 	class GridFightGameTrait___c__DisplayClass28_0 : public ::System::Object
 	{

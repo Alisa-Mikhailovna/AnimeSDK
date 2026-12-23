@@ -9,11 +9,11 @@ namespace RPG::Client { template <typename T> class AsyncActionProgress_1; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Tuple_2; }
 
-#define EJLIOMPMHHI___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1642CD80)
-#define EJLIOMPMHHI___C__DISPLAYCLASS12_0__ADDLOCALVERIFY_B__0_OFFSET UNITYSDK_OFFSET(0x16432510)
-#define EJLIOMPMHHI___C__DISPLAYCLASS12_0__ADDLOCALVERIFY_B__1_OFFSET UNITYSDK_OFFSET(0x16432470)
+#define EJLIOMPMHHI___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16EEB820)
+#define EJLIOMPMHHI___C__DISPLAYCLASS12_0__ADDLOCALVERIFY_B__0_OFFSET UNITYSDK_OFFSET(0x16EF0EA0)
+#define EJLIOMPMHHI___C__DISPLAYCLASS12_0__ADDLOCALVERIFY_B__1_OFFSET UNITYSDK_OFFSET(0x16EF0E30)
 
-inline static constexpr unsigned int EJLIOMPMHHI___c__DisplayClass12_0_TypeDefinitionIndex = 60842;
+inline static constexpr unsigned int EJLIOMPMHHI___c__DisplayClass12_0_TypeDefinitionIndex = 61979;
 
 	class EJLIOMPMHHI___c__DisplayClass12_0 : public ::System::Object
 	{

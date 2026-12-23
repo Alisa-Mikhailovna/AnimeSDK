@@ -6,12 +6,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine::ProBuilder { class ProBuilderMesh; }
 
-#define UNITYENGINE_PROBUILDER_SHAPES_SHAPE_CTOR_OFFSET UNITYSDK_OFFSET(0x2052A6F0)
-#define UNITYENGINE_PROBUILDER_SHAPES_SHAPE_UPDATEBOUNDS_OFFSET UNITYSDK_OFFSET(0x2052A670)
+#define UNITYENGINE_PROBUILDER_SHAPES_SHAPE_CTOR_OFFSET UNITYSDK_OFFSET(0x21421CA0)
+#define UNITYENGINE_PROBUILDER_SHAPES_SHAPE_UPDATEBOUNDS_OFFSET UNITYSDK_OFFSET(0x21421C20)
 
 namespace UnityEngine::ProBuilder::Shapes
 {
-	inline static constexpr unsigned int Shape_TypeDefinitionIndex = 45542;
+	inline static constexpr unsigned int Shape_TypeDefinitionIndex = 46370;
 
 	class Shape : public ::System::Object
 	{

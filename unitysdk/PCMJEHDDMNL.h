@@ -4,15 +4,15 @@
 class CCGFCHPPIDH;
 namespace System { class String; }
 
-#define PCMJEHDDMNL_CTOR_OFFSET UNITYSDK_OFFSET(0xC90DF60)
+#define PCMJEHDDMNL_CTOR_OFFSET UNITYSDK_OFFSET(0xD11EBD0)
 
-inline static constexpr unsigned int PCMJEHDDMNL_TypeDefinitionIndex = 66331;
+inline static constexpr unsigned int PCMJEHDDMNL_TypeDefinitionIndex = 67519;
 
 	class PCMJEHDDMNL : public ::System::Object
 	{
 	public:
-		::CCGFCHPPIDH* Data; // 0x10
-		::System::String* ID; // 0x18
+		::System::String* ID; // 0x10
+		::CCGFCHPPIDH* Data; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PCMJEHDDMNL_CTOR_OFFSET))(this);

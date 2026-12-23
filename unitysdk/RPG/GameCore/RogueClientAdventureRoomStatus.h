@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueClientAdventureRoomStatus_TypeDefinitionIndex = 59705;
+	inline static constexpr unsigned int RogueClientAdventureRoomStatus_TypeDefinitionIndex = 60839;
 
 	enum class RogueClientAdventureRoomStatus : ::System::Int32
 	{

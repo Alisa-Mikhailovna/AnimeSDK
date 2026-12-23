@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillLayerType_TypeDefinitionIndex = 58911;
+	inline static constexpr unsigned int SkillLayerType_TypeDefinitionIndex = 60042;
 
 	enum class SkillLayerType : ::System::Int32
 	{

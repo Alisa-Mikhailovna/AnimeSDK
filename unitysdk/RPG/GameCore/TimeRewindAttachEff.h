@@ -7,12 +7,12 @@ namespace RPG::GameCore { class TimeRewindAttachEff; }
 namespace RPG::GameCore { class TimeRewindSpreadEffConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TIMEREWINDATTACHEFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE35F50)
-#define RPG_GAMECORE_TIMEREWINDATTACHEFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE35CF0)
+#define RPG_GAMECORE_TIMEREWINDATTACHEFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCDFF00)
+#define RPG_GAMECORE_TIMEREWINDATTACHEFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCDFCA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindAttachEff_TypeDefinitionIndex = 16773;
+	inline static constexpr unsigned int TimeRewindAttachEff_TypeDefinitionIndex = 17388;
 
 	class TimeRewindAttachEff : public ::RPG::GameCore::JsonConfig
 	{

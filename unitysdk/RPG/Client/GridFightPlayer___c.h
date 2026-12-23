@@ -5,25 +5,25 @@ namespace RPG::GameCore { class GridFightVictoryBonusConfigRow; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_GRIDFIGHTPLAYER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC2F3A0)
-#define RPG_CLIENT_GRIDFIGHTPLAYER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC2F3E0)
-#define RPG_CLIENT_GRIDFIGHTPLAYER___C__GETVICTORYRULES_B__50_0_OFFSET UNITYSDK_OFFSET(0xDC2F3F0)
+#define RPG_CLIENT_GRIDFIGHTPLAYER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE5CF800)
+#define RPG_CLIENT_GRIDFIGHTPLAYER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE5CF840)
+#define RPG_CLIENT_GRIDFIGHTPLAYER___C__GETVICTORYRULES_B__50_0_OFFSET UNITYSDK_OFFSET(0xE5CF850)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPlayer___c_TypeDefinitionIndex = 66740;
+	inline static constexpr unsigned int GridFightPlayer___c_TypeDefinitionIndex = 67933;
 
 	class GridFightPlayer___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73070);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x14380);
 		}
 
 		static ::System::Comparison_1<::RPG::GameCore::GridFightVictoryBonusConfigRow*>** StaticGet___9__50_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::GridFightVictoryBonusConfigRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73078);
+			return (::System::Comparison_1<::RPG::GameCore::GridFightVictoryBonusConfigRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x14388);
 		}
 
 		static ::System::Void _cctor()

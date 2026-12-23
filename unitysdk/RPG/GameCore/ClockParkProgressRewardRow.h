@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClockParkProgressRewardRow; }
 
-#define RPG_GAMECORE_CLOCKPARKPROGRESSREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7CFB70)
-#define RPG_GAMECORE_CLOCKPARKPROGRESSREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7CF5D0)
+#define RPG_GAMECORE_CLOCKPARKPROGRESSREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F68F4A0)
+#define RPG_GAMECORE_CLOCKPARKPROGRESSREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F68EF40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkProgressRewardRow_TypeDefinitionIndex = 11212;
+	inline static constexpr unsigned int ClockParkProgressRewardRow_TypeDefinitionIndex = 11544;
 
 	class ClockParkProgressRewardRow : public ::System::Object
 	{

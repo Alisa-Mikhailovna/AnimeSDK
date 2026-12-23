@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameLevelVarCondition; }
 
-#define RPG_GAMECORE_LITTLEGAMELEVELVARCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA24CE0)
-#define RPG_GAMECORE_LITTLEGAMELEVELVARCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA24BA0)
+#define RPG_GAMECORE_LITTLEGAMELEVELVARCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8CF1B0)
+#define RPG_GAMECORE_LITTLEGAMELEVELVARCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CF070)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameLevelVarCondition_TypeDefinitionIndex = 19026;
+	inline static constexpr unsigned int LittleGameLevelVarCondition_TypeDefinitionIndex = 19646;
 
 	class LittleGameLevelVarCondition : public ::RPG::GameCore::JsonConfig
 	{

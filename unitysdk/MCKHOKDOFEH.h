@@ -8,18 +8,18 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MCKHOKDOFEH_CTOR_OFFSET UNITYSDK_OFFSET(0xC132830)
-#define MCKHOKDOFEH_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC132A80)
-#define MCKHOKDOFEH_FILTER_OFFSET UNITYSDK_OFFSET(0xC132A30)
-#define MCKHOKDOFEH_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC1328A0)
+#define MCKHOKDOFEH_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B0F20)
+#define MCKHOKDOFEH_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC8B1170)
+#define MCKHOKDOFEH_FILTER_OFFSET UNITYSDK_OFFSET(0xC8B1120)
+#define MCKHOKDOFEH_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC8B0F90)
 
-inline static constexpr unsigned int MCKHOKDOFEH_TypeDefinitionIndex = 79976;
+inline static constexpr unsigned int MCKHOKDOFEH_TypeDefinitionIndex = 81557;
 
 	class MCKHOKDOFEH
 	{
 	public:
-		::HLJNBBHKKMI* PDENFEFCAGN; // 0x28
-		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x30
+		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x28
+		::HLJNBBHKKMI* PDENFEFCAGN; // 0x30
 		::System::Void _ctor(::MJAOHLLPLGK* a1, ::HLJNBBHKKMI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::MJAOHLLPLGK*, ::HLJNBBHKKMI*))((::PBYTE)hIl2Cpp + MCKHOKDOFEH_CTOR_OFFSET))(this, a1, a2);

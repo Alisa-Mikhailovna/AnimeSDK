@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GuideChallengeType_TypeDefinitionIndex = 13455;
+	inline static constexpr unsigned int GuideChallengeType_TypeDefinitionIndex = 13821;
 
 	enum class GuideChallengeType : ::System::Int32
 	{

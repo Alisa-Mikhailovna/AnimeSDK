@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FPJDAJBKDMN.h"
 
-#define GCACCBNIGKA_CTOR_OFFSET UNITYSDK_OFFSET(0x304F5D0)
-#define GCACCBNIGKA_GET_INTENT_OFFSET UNITYSDK_OFFSET(0x304F5E0)
+#define GCACCBNIGKA_CTOR_OFFSET UNITYSDK_OFFSET(0x3077F10)
+#define GCACCBNIGKA_GET_INTENT_OFFSET UNITYSDK_OFFSET(0x3077F20)
 
-inline static constexpr unsigned int GCACCBNIGKA_TypeDefinitionIndex = 63578;
+inline static constexpr unsigned int GCACCBNIGKA_TypeDefinitionIndex = 64756;
 
 	struct alignas(4) GCACCBNIGKA
 	{

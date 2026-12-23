@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleAssetPreload_IPreloadTypeModifier_TypeDefinitionIndex = 60932;
+	inline static constexpr unsigned int BattleAssetPreload_IPreloadTypeModifier_TypeDefinitionIndex = 62069;
 
 	class BattleAssetPreload_IPreloadTypeModifier
 	{

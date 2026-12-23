@@ -3,10 +3,10 @@
 class JIBGBCAHCKA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GKEHFEBNJDO_CTOR_OFFSET UNITYSDK_OFFSET(0x169D2340)
-#define GKEHFEBNJDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169D2370)
+#define GKEHFEBNJDO_CTOR_OFFSET UNITYSDK_OFFSET(0x17532550)
+#define GKEHFEBNJDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17532580)
 
-inline static constexpr unsigned int GKEHFEBNJDO_TypeDefinitionIndex = 55042;
+inline static constexpr unsigned int GKEHFEBNJDO_TypeDefinitionIndex = 56171;
 
 	class GKEHFEBNJDO
 	{

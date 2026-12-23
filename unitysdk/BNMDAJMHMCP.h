@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveStageAbilityByName; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BNMDAJMHMCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC75ED70)
-#define BNMDAJMHMCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC75EDA0)
+#define BNMDAJMHMCP_CTOR_OFFSET UNITYSDK_OFFSET(0xD12E2B0)
+#define BNMDAJMHMCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD12E2E0)
 
-inline static constexpr unsigned int BNMDAJMHMCP_TypeDefinitionIndex = 56495;
+inline static constexpr unsigned int BNMDAJMHMCP_TypeDefinitionIndex = 57624;
 
 	class BNMDAJMHMCP
 	{

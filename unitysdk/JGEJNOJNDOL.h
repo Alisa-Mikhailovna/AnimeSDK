@@ -4,9 +4,9 @@
 class CEHLPJAPDIP;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JGEJNOJNDOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD5AB50)
+#define JGEJNOJNDOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD3A30)
 
-inline static constexpr unsigned int JGEJNOJNDOL_TypeDefinitionIndex = 42912;
+inline static constexpr unsigned int JGEJNOJNDOL_TypeDefinitionIndex = 43558;
 
 	class JGEJNOJNDOL : public ::System::Object
 	{

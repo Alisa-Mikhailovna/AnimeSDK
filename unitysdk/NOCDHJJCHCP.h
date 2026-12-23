@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropRestartFarmElement; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NOCDHJJCHCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D2070)
-#define NOCDHJJCHCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5D20A0)
+#define NOCDHJJCHCP_CTOR_OFFSET UNITYSDK_OFFSET(0xCD8DF50)
+#define NOCDHJJCHCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD8DF80)
 
-inline static constexpr unsigned int NOCDHJJCHCP_TypeDefinitionIndex = 59600;
+inline static constexpr unsigned int NOCDHJJCHCP_TypeDefinitionIndex = 60734;
 
 	class NOCDHJJCHCP
 	{

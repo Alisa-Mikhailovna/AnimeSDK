@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Pet::BlindBox { class IBlindBoxPetInstance; }
 
-#define RPG_CLIENT_PET_BLINDBOX_IBLINDBOXPETINSTANCEEXTENSIONS_ISCHROMAEFFECTIVE_OFFSET UNITYSDK_OFFSET(0xE508250)
+#define RPG_CLIENT_PET_BLINDBOX_IBLINDBOXPETINSTANCEEXTENSIONS_ISCHROMAEFFECTIVE_OFFSET UNITYSDK_OFFSET(0xEEBF7D0)
 
 namespace RPG::Client::Pet::BlindBox
 {
-	inline static constexpr unsigned int IBlindBoxPetInstanceExtensions_TypeDefinitionIndex = 78072;
+	inline static constexpr unsigned int IBlindBoxPetInstanceExtensions_TypeDefinitionIndex = 79317;
 
 	class IBlindBoxPetInstanceExtensions : public ::System::Object
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int IFEKBNIIBEL_TypeDefinitionIndex = 44464;
+inline static constexpr unsigned int IFEKBNIIBEL_TypeDefinitionIndex = 45122;
 
 	struct alignas(4) IFEKBNIIBEL
 	{

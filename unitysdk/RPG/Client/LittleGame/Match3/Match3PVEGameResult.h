@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int Match3PVEGameResult_TypeDefinitionIndex = 43980;
+	inline static constexpr unsigned int Match3PVEGameResult_TypeDefinitionIndex = 44638;
 
 	enum class Match3PVEGameResult : ::System::Int32
 	{

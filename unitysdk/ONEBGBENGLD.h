@@ -3,10 +3,10 @@
 class DGLBGFADHII;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ONEBGBENGLD_CTOR_OFFSET UNITYSDK_OFFSET(0xC84D350)
-#define ONEBGBENGLD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC84D380)
+#define ONEBGBENGLD_CTOR_OFFSET UNITYSDK_OFFSET(0xD050C20)
+#define ONEBGBENGLD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD050C50)
 
-inline static constexpr unsigned int ONEBGBENGLD_TypeDefinitionIndex = 56885;
+inline static constexpr unsigned int ONEBGBENGLD_TypeDefinitionIndex = 58014;
 
 	class ONEBGBENGLD
 	{

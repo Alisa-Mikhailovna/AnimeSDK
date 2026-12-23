@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class ECNEEKNHIOE;
 
-#define DLALBMFJKDK_CTOR_OFFSET UNITYSDK_OFFSET(0x105FFC50)
+#define DLALBMFJKDK_CTOR_OFFSET UNITYSDK_OFFSET(0x116633F0)
 
-inline static constexpr unsigned int DLALBMFJKDK_TypeDefinitionIndex = 83337;
+inline static constexpr unsigned int DLALBMFJKDK_TypeDefinitionIndex = 85264;
 
 	class DLALBMFJKDK : public ::System::Object
 	{

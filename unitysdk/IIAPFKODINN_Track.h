@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IIAPFKODINN_Track_TypeDefinitionIndex = 77021;
+inline static constexpr unsigned int IIAPFKODINN_Track_TypeDefinitionIndex = 78265;
 
 	enum class IIAPFKODINN_Track : ::System::Int32
 	{

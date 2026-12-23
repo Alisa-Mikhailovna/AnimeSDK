@@ -7,24 +7,24 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define IABNKKCCLFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16DA8910)
-#define IABNKKCCLFJ_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x16DA8990)
-#define IABNKKCCLFJ_MFCOINKALKA_OFFSET UNITYSDK_OFFSET(0x16DA8940)
+#define IABNKKCCLFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x178EB4E0)
+#define IABNKKCCLFJ_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x178EB560)
+#define IABNKKCCLFJ_MFCOINKALKA_OFFSET UNITYSDK_OFFSET(0x178EB510)
 
-inline static constexpr unsigned int IABNKKCCLFJ_TypeDefinitionIndex = 72127;
+inline static constexpr unsigned int IABNKKCCLFJ_TypeDefinitionIndex = 73340;
 
 	class IABNKKCCLFJ : public ::BEAIJJCDJHO
 	{
 	public:
 		::RPG::GameCore::GameEntity* BBMMBAKDJBC; // 0x20
 		::UnityEngine::AnimationCurve* NLIFDJHPHLP; // 0x28
-		::System::Single IEHPFADHJFD; // 0x30
-		::System::Single JHCNLPEJJLN; // 0x34
-		::System::Boolean CNOHJLMNBPJ; // 0x38
+		::System::Single JHCNLPEJJLN; // 0x30
+		::System::Boolean CNOHJLMNBPJ; // 0x34
 		::System::Byte _padding0[0x3];
+		::System::Single PHNGGJDKEOC; // 0x38
 		::System::Int32 DDKMCNFAECO; // 0x3C
-		::System::Single DCOGIEGFBPP; // 0x40
-		::System::Single PHNGGJDKEOC; // 0x44
+		::System::Single IEHPFADHJFD; // 0x40
+		::System::Single DCOGIEGFBPP; // 0x44
 		::System::Single LJLPEDJPKGP; // 0x48
 		::System::Single PCEJNJJMOLI; // 0x4C
 		::System::Void _ctor(::RPG::GameCore::PPEffectFilterPriorityGroup a1, ::RPG::GameCore::PPEffectFilterPriority a2)

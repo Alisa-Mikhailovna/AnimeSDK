@@ -3,7 +3,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int CollectObjects_TypeDefinitionIndex = 42327;
+	inline static constexpr unsigned int CollectObjects_TypeDefinitionIndex = 42985;
 
 	enum class CollectObjects : ::System::Int32
 	{

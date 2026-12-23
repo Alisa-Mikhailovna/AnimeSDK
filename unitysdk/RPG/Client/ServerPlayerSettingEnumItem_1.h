@@ -5,7 +5,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ServerPlayerSettingEnumItem_1_TypeDefinitionIndex = 68638;
+	inline static constexpr unsigned int ServerPlayerSettingEnumItem_1_TypeDefinitionIndex = 69830;
 
 	template <typename T>
 	class ServerPlayerSettingEnumItem_1 : public ::RPG::Client::ServerPlayerSettingItem

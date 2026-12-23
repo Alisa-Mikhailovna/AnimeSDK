@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsAutoBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OAGLDOFPCEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC61FB00)
-#define OAGLDOFPCEO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC61FB30)
+#define OAGLDOFPCEO_CTOR_OFFSET UNITYSDK_OFFSET(0xCDE4A50)
+#define OAGLDOFPCEO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCDE4A80)
 
-inline static constexpr unsigned int OAGLDOFPCEO_TypeDefinitionIndex = 55800;
+inline static constexpr unsigned int OAGLDOFPCEO_TypeDefinitionIndex = 56929;
 
 	class OAGLDOFPCEO
 	{

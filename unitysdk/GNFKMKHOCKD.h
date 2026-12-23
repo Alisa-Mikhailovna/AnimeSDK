@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define GNFKMKHOCKD_CTOR_OFFSET UNITYSDK_OFFSET(0x16A85260)
-#define GNFKMKHOCKD_GET_COMPONENTINTERFACES_OFFSET UNITYSDK_OFFSET(0x16A85250)
+#define GNFKMKHOCKD_CTOR_OFFSET UNITYSDK_OFFSET(0x175A2940)
+#define GNFKMKHOCKD_GET_COMPONENTINTERFACES_OFFSET UNITYSDK_OFFSET(0x175A2930)
 
-inline static constexpr unsigned int GNFKMKHOCKD_TypeDefinitionIndex = 76212;
+inline static constexpr unsigned int GNFKMKHOCKD_TypeDefinitionIndex = 77456;
 
 	class GNFKMKHOCKD : public ::System::Attribute
 	{

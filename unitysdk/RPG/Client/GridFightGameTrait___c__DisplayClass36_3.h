@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightRole; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS36_3_CTOR_OFFSET UNITYSDK_OFFSET(0xDB58BF0)
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS36_3__GETROLESBYTRAIT_B__3_OFFSET UNITYSDK_OFFSET(0xDB59B60)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS36_3_CTOR_OFFSET UNITYSDK_OFFSET(0xE4E2F90)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT___C__DISPLAYCLASS36_3__GETROLESBYTRAIT_B__3_OFFSET UNITYSDK_OFFSET(0xE4E3FF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameTrait___c__DisplayClass36_3_TypeDefinitionIndex = 67308;
+	inline static constexpr unsigned int GridFightGameTrait___c__DisplayClass36_3_TypeDefinitionIndex = 68500;
 
-	template <typename T1, typename T2, typename T3>
 	class GridFightGameTrait___c__DisplayClass36_3 : public ::System::Object
 	{
 	public:

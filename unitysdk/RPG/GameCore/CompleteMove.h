@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CompleteMove; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_COMPLETEMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DED10)
-#define RPG_GAMECORE_COMPLETEMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7DED50)
-#define RPG_GAMECORE_COMPLETEMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7DECB0)
+#define RPG_GAMECORE_COMPLETEMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69E7C0)
+#define RPG_GAMECORE_COMPLETEMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F69E800)
+#define RPG_GAMECORE_COMPLETEMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F69E760)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CompleteMove_TypeDefinitionIndex = 22873;
+	inline static constexpr unsigned int CompleteMove_TypeDefinitionIndex = 23521;
 
 	class CompleteMove : public ::RPG::GameCore::TaskConfig
 	{

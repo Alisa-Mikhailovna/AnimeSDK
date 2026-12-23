@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatPreviewValueType_TypeDefinitionIndex = 16293;
+	inline static constexpr unsigned int DiceCombatPreviewValueType_TypeDefinitionIndex = 16663;
 
 	enum class DiceCombatPreviewValueType : ::System::Int32
 	{

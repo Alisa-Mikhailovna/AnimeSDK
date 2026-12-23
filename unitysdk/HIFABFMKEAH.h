@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByFuncUnlockCheck; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HIFABFMKEAH_CTOR_OFFSET UNITYSDK_OFFSET(0x16C30820)
-#define HIFABFMKEAH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C30850)
+#define HIFABFMKEAH_CTOR_OFFSET UNITYSDK_OFFSET(0x177A8DE0)
+#define HIFABFMKEAH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x177A8E10)
 
-inline static constexpr unsigned int HIFABFMKEAH_TypeDefinitionIndex = 53193;
+inline static constexpr unsigned int HIFABFMKEAH_TypeDefinitionIndex = 54306;
 
 	class HIFABFMKEAH
 	{

@@ -5,11 +5,11 @@ namespace RPG::GameCore { class ByHasStanceWeakPreview; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JLEFGHCFKHB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA65450)
-#define JLEFGHCFKHB_DCFCCIFJGNB_OFFSET UNITYSDK_OFFSET(0xBA65870)
-#define JLEFGHCFKHB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA654A0)
+#define JLEFGHCFKHB_CTOR_OFFSET UNITYSDK_OFFSET(0xC153740)
+#define JLEFGHCFKHB_DCFCCIFJGNB_OFFSET UNITYSDK_OFFSET(0xC153B60)
+#define JLEFGHCFKHB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC153790)
 
-inline static constexpr unsigned int JLEFGHCFKHB_TypeDefinitionIndex = 55788;
+inline static constexpr unsigned int JLEFGHCFKHB_TypeDefinitionIndex = 56917;
 
 	class JLEFGHCFKHB
 	{

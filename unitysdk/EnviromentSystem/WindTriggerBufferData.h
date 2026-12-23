@@ -5,7 +5,7 @@
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int WindTriggerBufferData_TypeDefinitionIndex = 50707;
+	inline static constexpr unsigned int WindTriggerBufferData_TypeDefinitionIndex = 51564;
 
 	struct alignas(4) WindTriggerBufferData
 	{

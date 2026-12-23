@@ -6,23 +6,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AlleyDeskTalkRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ALLEYDESKTALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E601920)
-#define RPG_GAMECORE_ALLEYDESKTALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E6011E0)
+#define RPG_GAMECORE_ALLEYDESKTALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F49C3D0)
+#define RPG_GAMECORE_ALLEYDESKTALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F49BC90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlleyDeskTalkRow_TypeDefinitionIndex = 12699;
+	inline static constexpr unsigned int AlleyDeskTalkRow_TypeDefinitionIndex = 13064;
 
 	class AlleyDeskTalkRow : public ::System::Object
 	{
 	public:
 		::System::String* TalkTypeParam; // 0x10
-		::System::String* CustomString; // 0x18
-		::System::String* TextIDList; // 0x20
-		::System::UInt32 TalkWeight; // 0x28
-		::RPG::GameCore::AlleyTalkType TalkType; // 0x2C
-		::System::UInt32 TalkID; // 0x30
-		::System::UInt32 TalkPriority; // 0x34
+		::System::String* TextIDList; // 0x18
+		::System::String* CustomString; // 0x20
+		::RPG::GameCore::AlleyTalkType TalkType; // 0x28
+		::System::UInt32 TalkID; // 0x2C
+		::System::UInt32 TalkPriority; // 0x30
+		::System::UInt32 TalkWeight; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ALLEYDESKTALKROW_CTOR_OFFSET))(this);

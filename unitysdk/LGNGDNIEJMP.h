@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LGNGDNIEJMP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E2E8550)
-#define LGNGDNIEJMP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2E8B10)
-#define LGNGDNIEJMP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E2E86C0)
-#define LGNGDNIEJMP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E2E7FC0)
-#define LGNGDNIEJMP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E2E8250)
-#define LGNGDNIEJMP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E2E8760)
-#define LGNGDNIEJMP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E2E87B0)
-#define LGNGDNIEJMP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E2E8590)
-#define LGNGDNIEJMP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E2E81F0)
-#define LGNGDNIEJMP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E2E8380)
-#define LGNGDNIEJMP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E2E8620)
-#define LGNGDNIEJMP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E2E7F40)
+#define LGNGDNIEJMP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F178AB0)
+#define LGNGDNIEJMP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F179070)
+#define LGNGDNIEJMP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F178C20)
+#define LGNGDNIEJMP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F178520)
+#define LGNGDNIEJMP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1787B0)
+#define LGNGDNIEJMP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F178CC0)
+#define LGNGDNIEJMP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F178D10)
+#define LGNGDNIEJMP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F178AF0)
+#define LGNGDNIEJMP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F178750)
+#define LGNGDNIEJMP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1788E0)
+#define LGNGDNIEJMP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F178B80)
+#define LGNGDNIEJMP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1784A0)
 
-inline static constexpr unsigned int LGNGDNIEJMP_TypeDefinitionIndex = 13706;
+inline static constexpr unsigned int LGNGDNIEJMP_TypeDefinitionIndex = 14072;
 
 	class LGNGDNIEJMP : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0x327C0);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0x327C8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0x3E6C0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonTutorialConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonTutorialConfigRow*>**)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0x327D0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonTutorialConfigRow*>**)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0x3E6C8);
+		}
+
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0x3E6D0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0xAB20);
+			return (::System::Boolean*)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0xE7D0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0xAB21);
+			return (::System::Byte*)UnitySDK::FromName("", "LGNGDNIEJMP")->GetStaticField(0xE7D1);
 		}
 
 		static ::System::Void _cctor()

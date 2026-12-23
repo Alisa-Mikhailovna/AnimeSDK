@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CameraScreenScopeMode_TypeDefinitionIndex = 24948;
+	inline static constexpr unsigned int CameraScreenScopeMode_TypeDefinitionIndex = 25602;
 
 	enum class CameraScreenScopeMode : ::System::Int32
 	{

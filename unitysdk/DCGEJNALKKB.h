@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DCGEJNALKKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBDEDC0)
+#define DCGEJNALKKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4C340)
 
-inline static constexpr unsigned int DCGEJNALKKB_TypeDefinitionIndex = 44803;
+inline static constexpr unsigned int DCGEJNALKKB_TypeDefinitionIndex = 45500;
 
 	class DCGEJNALKKB : public ::System::Object
 	{

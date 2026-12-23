@@ -4,18 +4,18 @@
 class BDKIMOIFPIL;
 namespace System { class Object; }
 
-#define BDKIMOIFPIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD14270)
-#define BDKIMOIFPIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD142B0)
-#define BDKIMOIFPIL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FD142C0)
+#define BDKIMOIFPIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BDFF70)
+#define BDKIMOIFPIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BDFFB0)
+#define BDKIMOIFPIL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20BDFFC0)
 
-inline static constexpr unsigned int BDKIMOIFPIL___c_TypeDefinitionIndex = 30891;
+inline static constexpr unsigned int BDKIMOIFPIL___c_TypeDefinitionIndex = 31649;
 
 	class BDKIMOIFPIL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E540);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BC20);
 		}
 
 		static ::System::Void _cctor()

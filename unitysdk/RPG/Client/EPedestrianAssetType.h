@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EPedestrianAssetType_TypeDefinitionIndex = 71196;
+	inline static constexpr unsigned int EPedestrianAssetType_TypeDefinitionIndex = 72402;
 
 	enum class EPedestrianAssetType : ::System::Int32
 	{

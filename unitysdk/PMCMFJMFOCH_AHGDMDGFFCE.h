@@ -1,0 +1,33 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class CDEHGGILJOM;
+class DPDHMOALAFG;
+class PMCMFJMFOCH;
+
+#define PMCMFJMFOCH_AHGDMDGFFCE_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0xD470910)
+#define PMCMFJMFOCH_AHGDMDGFFCE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD470880)
+#define PMCMFJMFOCH_AHGDMDGFFCE_CTOR_OFFSET UNITYSDK_OFFSET(0xD470870)
+
+inline static constexpr unsigned int PMCMFJMFOCH_AHGDMDGFFCE_TypeDefinitionIndex = 84348;
+
+	class PMCMFJMFOCH_AHGDMDGFFCE : public ::System::Object
+	{
+	public:
+		::CDEHGGILJOM* HNBCJEICBFD; // 0x10
+		::System::Void _ctor(::CDEHGGILJOM* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::CDEHGGILJOM*))((::PBYTE)hIl2Cpp + PMCMFJMFOCH_AHGDMDGFFCE_CTOR_OFFSET))(this, a1);
+		}
+
+		::PMCMFJMFOCH* BPLPBPMEODA(::System::UInt32 a1)
+		{
+			return ((::PMCMFJMFOCH*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PMCMFJMFOCH_AHGDMDGFFCE_BPLPBPMEODA_OFFSET))(this, a1);
+		}
+
+		::PMCMFJMFOCH* BPLPBPMEODA_1(::DPDHMOALAFG* a1)
+		{
+			return ((::PMCMFJMFOCH*(*)(::PVOID, ::DPDHMOALAFG*))((::PBYTE)hIl2Cpp + PMCMFJMFOCH_AHGDMDGFFCE_BPLPBPMEODA_1_OFFSET))(this, a1);
+		}
+
+	};

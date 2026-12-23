@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChallengePeakReward_IServerAgent_TypeDefinitionIndex = 64621;
+	inline static constexpr unsigned int ChallengePeakReward_IServerAgent_TypeDefinitionIndex = 65805;
 
 	class ChallengePeakReward_IServerAgent
 	{

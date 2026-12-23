@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityInstanceState_TypeDefinitionIndex = 55564;
+	inline static constexpr unsigned int AbilityInstanceState_TypeDefinitionIndex = 56693;
 
 	enum class AbilityInstanceState : ::System::Int32
 	{

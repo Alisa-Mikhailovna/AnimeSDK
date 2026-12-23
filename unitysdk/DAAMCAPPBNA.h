@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtSkillAbort; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DAAMCAPPBNA_CTOR_OFFSET UNITYSDK_OFFSET(0xE91D400)
-#define DAAMCAPPBNA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE91D430)
+#define DAAMCAPPBNA_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A46E0)
+#define DAAMCAPPBNA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF5A4710)
 
-inline static constexpr unsigned int DAAMCAPPBNA_TypeDefinitionIndex = 55095;
+inline static constexpr unsigned int DAAMCAPPBNA_TypeDefinitionIndex = 56224;
 
 	class DAAMCAPPBNA
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimMoveBakedConfig; }
 
-#define KAKGILFLPNA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD819F0)
+#define KAKGILFLPNA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B25A0)
 
-inline static constexpr unsigned int KAKGILFLPNA_TypeDefinitionIndex = 44252;
+inline static constexpr unsigned int KAKGILFLPNA_TypeDefinitionIndex = 44910;
 
 	class KAKGILFLPNA : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoBalanceBallDeformer_DeformationMode_TypeDefinitionIndex = 70596;
+	inline static constexpr unsigned int MonoBalanceBallDeformer_DeformationMode_TypeDefinitionIndex = 71798;
 
 	enum class MonoBalanceBallDeformer_DeformationMode : ::System::Int32
 	{

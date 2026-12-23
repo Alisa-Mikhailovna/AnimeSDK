@@ -4,9 +4,9 @@
 class EHIEFPKGLAN;
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define MAEHLFNLFPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE4850)
+#define MAEHLFNLFPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9353A0)
 
-inline static constexpr unsigned int MAEHLFNLFPG_TypeDefinitionIndex = 42959;
+inline static constexpr unsigned int MAEHLFNLFPG_TypeDefinitionIndex = 43605;
 
 	class MAEHLFNLFPG : public ::System::Object
 	{

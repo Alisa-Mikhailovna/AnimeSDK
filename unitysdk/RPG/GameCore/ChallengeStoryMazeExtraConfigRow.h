@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChallengeStoryMazeExtraConfigRow; }
 
-#define RPG_GAMECORE_CHALLENGESTORYMAZEEXTRACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E774EB0)
-#define RPG_GAMECORE_CHALLENGESTORYMAZEEXTRACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E774D10)
+#define RPG_GAMECORE_CHALLENGESTORYMAZEEXTRACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F623A90)
+#define RPG_GAMECORE_CHALLENGESTORYMAZEEXTRACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6238F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengeStoryMazeExtraConfigRow_TypeDefinitionIndex = 13061;
+	inline static constexpr unsigned int ChallengeStoryMazeExtraConfigRow_TypeDefinitionIndex = 13427;
 
 	class ChallengeStoryMazeExtraConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* BattleTargetID; // 0x10
-		::System::UInt32 TurnLimit; // 0x18
+		::System::UInt32 ClearScore; // 0x18
 		::System::UInt32 ID; // 0x1C
-		::System::UInt32 ClearScore; // 0x20
+		::System::UInt32 TurnLimit; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHALLENGESTORYMAZEEXTRACONFIGROW_CTOR_OFFSET))(this);

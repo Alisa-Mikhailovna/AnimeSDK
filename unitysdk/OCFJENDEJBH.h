@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchCameraAnchorTargetList; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OCFJENDEJBH_CTOR_OFFSET UNITYSDK_OFFSET(0xC6644F0)
-#define OCFJENDEJBH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC664540)
+#define OCFJENDEJBH_CTOR_OFFSET UNITYSDK_OFFSET(0xCE7D7A0)
+#define OCFJENDEJBH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE7D7F0)
 
-inline static constexpr unsigned int OCFJENDEJBH_TypeDefinitionIndex = 60434;
+inline static constexpr unsigned int OCFJENDEJBH_TypeDefinitionIndex = 61570;
 
 	class OCFJENDEJBH
 	{

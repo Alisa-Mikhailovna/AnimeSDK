@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class ByteReadOnlyMemoryFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_BYTEREADONLYMEMORYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF8B10)
-#define MESSAGEPACK_FORMATTERS_BYTEREADONLYMEMORYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF8A40)
-#define MESSAGEPACK_FORMATTERS_BYTEREADONLYMEMORYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF8A90)
-#define MESSAGEPACK_FORMATTERS_BYTEREADONLYMEMORYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF8A50)
+#define MESSAGEPACK_FORMATTERS_BYTEREADONLYMEMORYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB14650)
+#define MESSAGEPACK_FORMATTERS_BYTEREADONLYMEMORYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB14580)
+#define MESSAGEPACK_FORMATTERS_BYTEREADONLYMEMORYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB145D0)
+#define MESSAGEPACK_FORMATTERS_BYTEREADONLYMEMORYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB14590)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ByteReadOnlyMemoryFormatter_TypeDefinitionIndex = 7385;
+	inline static constexpr unsigned int ByteReadOnlyMemoryFormatter_TypeDefinitionIndex = 7398;
 
 	class ByteReadOnlyMemoryFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::ByteReadOnlyMemoryFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::ByteReadOnlyMemoryFormatter**)UnitySDK::FromName("MessagePack.Formatters", "ByteReadOnlyMemoryFormatter")->GetStaticField(0x469B0);
+			return (::MessagePack::Formatters::ByteReadOnlyMemoryFormatter**)UnitySDK::FromName("MessagePack.Formatters", "ByteReadOnlyMemoryFormatter")->GetStaticField(0x340A0);
 		}
 
 		::System::Void _ctor()

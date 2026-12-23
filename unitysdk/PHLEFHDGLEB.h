@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyFateLevelParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PHLEFHDGLEB_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7A620)
-#define PHLEFHDGLEB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB7A650)
+#define PHLEFHDGLEB_CTOR_OFFSET UNITYSDK_OFFSET(0xD3975E0)
+#define PHLEFHDGLEB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD397610)
 
-inline static constexpr unsigned int PHLEFHDGLEB_TypeDefinitionIndex = 56383;
+inline static constexpr unsigned int PHLEFHDGLEB_TypeDefinitionIndex = 57512;
 
 	class PHLEFHDGLEB
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChooseDeliveryGroupRow; }
 
-#define RPG_GAMECORE_CHOOSEDELIVERYGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C1EB0)
-#define RPG_GAMECORE_CHOOSEDELIVERYGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7C1D70)
+#define RPG_GAMECORE_CHOOSEDELIVERYGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F670890)
+#define RPG_GAMECORE_CHOOSEDELIVERYGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F670750)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChooseDeliveryGroupRow_TypeDefinitionIndex = 13126;
+	inline static constexpr unsigned int ChooseDeliveryGroupRow_TypeDefinitionIndex = 13492;
 
 	class ChooseDeliveryGroupRow : public ::System::Object
 	{

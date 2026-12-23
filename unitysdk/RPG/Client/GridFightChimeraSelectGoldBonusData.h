@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_GRIDFIGHTCHIMERASELECTGOLDBONUSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDA90190)
+#define RPG_CLIENT_GRIDFIGHTCHIMERASELECTGOLDBONUSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE41B180)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightChimeraSelectGoldBonusData_TypeDefinitionIndex = 67154;
+	inline static constexpr unsigned int GridFightChimeraSelectGoldBonusData_TypeDefinitionIndex = 68346;
 
 	class GridFightChimeraSelectGoldBonusData : public ::System::Object
 	{

@@ -1,0 +1,25 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+class DHBOGGBEMFF_HBHPFFAICOL;
+
+#define MEIGMBOLDOF_LGLBLGJINOC_BLOHKMKGAOM_CTOR_OFFSET UNITYSDK_OFFSET(0xEB90)
+#define MEIGMBOLDOF_LGLBLGJINOC_BLOHKMKGAOM_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x24690)
+
+inline static constexpr unsigned int MEIGMBOLDOF_LGLBLGJINOC_BLOHKMKGAOM_TypeDefinitionIndex = 51048;
+
+	struct alignas(8) MEIGMBOLDOF_LGLBLGJINOC_BLOHKMKGAOM
+	{
+		::System::Int32 KBKCIKHHFDL; // 0x10
+		::System::Byte _padding0[0x4];
+		::DHBOGGBEMFF_HBHPFFAICOL* FFFAENJBCHN; // 0x18
+		::System::Void _ctor(::System::Int32 a1, ::DHBOGGBEMFF_HBHPFFAICOL* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::DHBOGGBEMFF_HBHPFFAICOL*))((::PBYTE)hIl2Cpp + MEIGMBOLDOF_LGLBLGJINOC_BLOHKMKGAOM_CTOR_OFFSET))(this, a1, a2);
+		}
+
+		::System::Boolean KKKIONIDKFA()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MEIGMBOLDOF_LGLBLGJINOC_BLOHKMKGAOM_KKKIONIDKFA_OFFSET))(this);
+		}
+
+	};

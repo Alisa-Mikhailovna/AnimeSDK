@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvGroupEnterCombat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KPOODNBKCNJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE63220)
-#define KPOODNBKCNJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE63250)
+#define KPOODNBKCNJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC5959C0)
+#define KPOODNBKCNJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5959F0)
 
-inline static constexpr unsigned int KPOODNBKCNJ_TypeDefinitionIndex = 53491;
+inline static constexpr unsigned int KPOODNBKCNJ_TypeDefinitionIndex = 54604;
 
 	class KPOODNBKCNJ
 	{

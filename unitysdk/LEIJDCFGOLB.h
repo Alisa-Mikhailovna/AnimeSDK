@@ -8,19 +8,19 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections { class IEnumerable; }
 
-#define LEIJDCFGOLB_ADJOFICLCML_OFFSET UNITYSDK_OFFSET(0x1D6300B0)
-#define LEIJDCFGOLB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D630180)
-#define LEIJDCFGOLB_EHPGFKGLBBJ_OFFSET UNITYSDK_OFFSET(0x1D62FFE0)
-#define LEIJDCFGOLB_HAGHKCMHEIG_OFFSET UNITYSDK_OFFSET(0x1D62FF20)
+#define LEIJDCFGOLB_ADJOFICLCML_OFFSET UNITYSDK_OFFSET(0x1E4730C0)
+#define LEIJDCFGOLB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E473190)
+#define LEIJDCFGOLB_EHPGFKGLBBJ_OFFSET UNITYSDK_OFFSET(0x1E472FF0)
+#define LEIJDCFGOLB_HAGHKCMHEIG_OFFSET UNITYSDK_OFFSET(0x1E472F30)
 
-inline static constexpr unsigned int LEIJDCFGOLB_TypeDefinitionIndex = 42567;
+inline static constexpr unsigned int LEIJDCFGOLB_TypeDefinitionIndex = 43212;
 
 	class LEIJDCFGOLB : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Object*>** StaticGet_HCFOAOMGJAE()
 		{
-			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("", "LEIJDCFGOLB")->GetStaticField(0xAD20);
+			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("", "LEIJDCFGOLB")->GetStaticField(0x4E310);
 		}
 
 		static ::System::Void _cctor()

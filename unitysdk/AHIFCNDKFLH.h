@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define AHIFCNDKFLH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DA0EFC0)
-#define AHIFCNDKFLH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA0F020)
+#define AHIFCNDKFLH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E853190)
+#define AHIFCNDKFLH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8531F0)
 
-inline static constexpr unsigned int AHIFCNDKFLH_TypeDefinitionIndex = 44459;
+inline static constexpr unsigned int AHIFCNDKFLH_TypeDefinitionIndex = 45117;
 
 	class AHIFCNDKFLH : public ::System::Object
 	{
 	public:
 		::System::String* PJNDKCMPMAO; // 0x10
-		::System::Boolean EDCNKGHPHFC; // 0x18
-		::System::Boolean ALFACIGNFJB; // 0x19
+		::System::Int32 MNMHMECGDAK; // 0x18
+		::System::Boolean ALFACIGNFJB; // 0x1C
+		::System::Boolean EDCNKGHPHFC; // 0x1D
 		::System::Byte _padding0[0x2];
-		::System::Int32 MNMHMECGDAK; // 0x1C
 		::System::Single PGCBHJLPHIF; // 0x20
 		::System::Void _ctor()
 		{

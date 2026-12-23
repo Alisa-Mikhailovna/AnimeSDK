@@ -4,9 +4,9 @@
 class KPNFHKGKPGL;
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define DFKFAIOPKLN_CTOR_OFFSET UNITYSDK_OFFSET(0xF191C80)
+#define DFKFAIOPKLN_CTOR_OFFSET UNITYSDK_OFFSET(0xFE1D5D0)
 
-inline static constexpr unsigned int DFKFAIOPKLN_TypeDefinitionIndex = 48092;
+inline static constexpr unsigned int DFKFAIOPKLN_TypeDefinitionIndex = 48938;
 
 	class DFKFAIOPKLN : public ::System::Object
 	{

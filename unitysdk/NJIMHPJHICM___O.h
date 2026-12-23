@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-inline static constexpr unsigned int NJIMHPJHICM___O_TypeDefinitionIndex = 50544;
+inline static constexpr unsigned int NJIMHPJHICM___O_TypeDefinitionIndex = 51401;
 
 	class NJIMHPJHICM___O : public ::System::Object
 	{

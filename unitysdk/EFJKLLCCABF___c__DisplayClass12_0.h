@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LMLNNHKJEIP;
 
-#define EFJKLLCCABF___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x14812170)
-#define EFJKLLCCABF___C__DISPLAYCLASS12_0___ENSURETEAMEDITCONTROLLER_B__0_OFFSET UNITYSDK_OFFSET(0x14812BD0)
+#define EFJKLLCCABF___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x162EB3B0)
+#define EFJKLLCCABF___C__DISPLAYCLASS12_0___ENSURETEAMEDITCONTROLLER_B__0_OFFSET UNITYSDK_OFFSET(0x162EBE10)
 
-inline static constexpr unsigned int EFJKLLCCABF___c__DisplayClass12_0_TypeDefinitionIndex = 61699;
+inline static constexpr unsigned int EFJKLLCCABF___c__DisplayClass12_0_TypeDefinitionIndex = 62853;
 
 	class EFJKLLCCABF___c__DisplayClass12_0 : public ::System::Object
 	{

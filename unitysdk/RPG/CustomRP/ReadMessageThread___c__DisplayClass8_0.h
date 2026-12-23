@@ -4,12 +4,12 @@
 namespace RPG::CustomRP { class IRPMessage; }
 namespace RPG::CustomRP { class ReadMessageThread; }
 
-#define RPG_CUSTOMRP_READMESSAGETHREAD___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE13580)
-#define RPG_CUSTOMRP_READMESSAGETHREAD___C__DISPLAYCLASS8_0___READMSG_B__0_OFFSET UNITYSDK_OFFSET(0x1DE13E00)
+#define RPG_CUSTOMRP_READMESSAGETHREAD___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC7B0E0)
+#define RPG_CUSTOMRP_READMESSAGETHREAD___C__DISPLAYCLASS8_0___READMSG_B__0_OFFSET UNITYSDK_OFFSET(0x1EC7B9C0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ReadMessageThread___c__DisplayClass8_0_TypeDefinitionIndex = 38841;
+	inline static constexpr unsigned int ReadMessageThread___c__DisplayClass8_0_TypeDefinitionIndex = 39500;
 
 	class ReadMessageThread___c__DisplayClass8_0 : public ::System::Object
 	{

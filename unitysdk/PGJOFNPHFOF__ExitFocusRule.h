@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PGJOFNPHFOF__ExitFocusRule_TypeDefinitionIndex = 79827;
+inline static constexpr unsigned int PGJOFNPHFOF__ExitFocusRule_TypeDefinitionIndex = 81408;
 
 	enum class PGJOFNPHFOF__ExitFocusRule : ::System::Int32
 	{

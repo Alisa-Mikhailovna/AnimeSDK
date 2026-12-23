@@ -11,55 +11,55 @@ namespace System::Collections::Concurrent { template <typename T1, typename T2> 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define DINBKLGGOCJ_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DEF5DB0)
-#define DINBKLGGOCJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DEF6660)
-#define DINBKLGGOCJ_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DEF5F20)
-#define DINBKLGGOCJ_ENCPFJNBFCF_OFFSET UNITYSDK_OFFSET(0x1DEF5850)
-#define DINBKLGGOCJ_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DEF52C0)
-#define DINBKLGGOCJ_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DEF5550)
-#define DINBKLGGOCJ_GGLBNODPAPA_OFFSET UNITYSDK_OFFSET(0x1DEF6380)
-#define DINBKLGGOCJ_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DEF5FC0)
-#define DINBKLGGOCJ_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DEF6010)
-#define DINBKLGGOCJ_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DEF5DF0)
-#define DINBKLGGOCJ_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DEF54F0)
-#define DINBKLGGOCJ_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DEF56C0)
-#define DINBKLGGOCJ_NPJGDNPHGED_OFFSET UNITYSDK_OFFSET(0x1DEF5AF0)
-#define DINBKLGGOCJ_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DEF5E80)
-#define DINBKLGGOCJ_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DEF5240)
+#define DINBKLGGOCJ_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ED6F1B0)
+#define DINBKLGGOCJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED6FA60)
+#define DINBKLGGOCJ_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ED6F320)
+#define DINBKLGGOCJ_ENCPFJNBFCF_OFFSET UNITYSDK_OFFSET(0x1ED6EC60)
+#define DINBKLGGOCJ_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ED6E6D0)
+#define DINBKLGGOCJ_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ED6E960)
+#define DINBKLGGOCJ_GGLBNODPAPA_OFFSET UNITYSDK_OFFSET(0x1ED6F780)
+#define DINBKLGGOCJ_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ED6F3C0)
+#define DINBKLGGOCJ_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ED6F410)
+#define DINBKLGGOCJ_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ED6F1F0)
+#define DINBKLGGOCJ_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ED6E900)
+#define DINBKLGGOCJ_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ED6EAD0)
+#define DINBKLGGOCJ_NPJGDNPHGED_OFFSET UNITYSDK_OFFSET(0x1ED6EF00)
+#define DINBKLGGOCJ_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ED6F280)
+#define DINBKLGGOCJ_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ED6E650)
 
-inline static constexpr unsigned int DINBKLGGOCJ_TypeDefinitionIndex = 13594;
+inline static constexpr unsigned int DINBKLGGOCJ_TypeDefinitionIndex = 13960;
 
 	class DINBKLGGOCJ : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x3C2B0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightRoleConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightRoleConfigRow*>**)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x3C2B8);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>** StaticGet_KCBABMNNGHD()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x3C2C0);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x51B20);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x51B28);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x3C2C8);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x51B30);
 		}
 
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightRoleConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0xD470);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightRoleConfigRow*>**)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x51B38);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0xD471);
+			return (::System::Boolean*)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x12470);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "DINBKLGGOCJ")->GetStaticField(0x12471);
 		}
 
 		static ::System::Void _cctor()

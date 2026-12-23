@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int IFiveDimEventActionService_1_TypeDefinitionIndex = 44593;
+	inline static constexpr unsigned int IFiveDimEventActionService_1_TypeDefinitionIndex = 45251;
 
 	template <typename T>
 	class IFiveDimEventActionService_1

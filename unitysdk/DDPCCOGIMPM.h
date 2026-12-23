@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroActivateBullet; }
 
-#define DDPCCOGIMPM_CTOR_OFFSET UNITYSDK_OFFSET(0xEE37FA0)
-#define DDPCCOGIMPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE37FD0)
+#define DDPCCOGIMPM_CTOR_OFFSET UNITYSDK_OFFSET(0xFB7F6C0)
+#define DDPCCOGIMPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB7F6F0)
 
-inline static constexpr unsigned int DDPCCOGIMPM_TypeDefinitionIndex = 60225;
+inline static constexpr unsigned int DDPCCOGIMPM_TypeDefinitionIndex = 61361;
 
 	class DDPCCOGIMPM
 	{

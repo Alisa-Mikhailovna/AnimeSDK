@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HEOKGLKBLNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E69E0)
+#define HEOKGLKBLNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E629A00)
 
-inline static constexpr unsigned int HEOKGLKBLNF_TypeDefinitionIndex = 37362;
+inline static constexpr unsigned int HEOKGLKBLNF_TypeDefinitionIndex = 38022;
 
 	class HEOKGLKBLNF : public ::System::Object
 	{

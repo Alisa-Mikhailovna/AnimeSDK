@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class LittleGameSpeedLineEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define POKIAGALCFA_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA1290)
-#define POKIAGALCFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCA12C0)
+#define POKIAGALCFA_CTOR_OFFSET UNITYSDK_OFFSET(0xD4CD010)
+#define POKIAGALCFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4CD040)
 
-inline static constexpr unsigned int POKIAGALCFA_TypeDefinitionIndex = 54134;
+inline static constexpr unsigned int POKIAGALCFA_TypeDefinitionIndex = 55263;
 
 	class POKIAGALCFA
 	{

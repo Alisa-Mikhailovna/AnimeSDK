@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwordTrainingEffectType_TypeDefinitionIndex = 12482;
+	inline static constexpr unsigned int SwordTrainingEffectType_TypeDefinitionIndex = 12847;
 
 	enum class SwordTrainingEffectType : ::System::Int32
 	{

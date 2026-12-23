@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FDJADOEAOLE_TypeDefinitionIndex = 31711;
+inline static constexpr unsigned int FDJADOEAOLE_TypeDefinitionIndex = 32469;
 
 	enum class FDJADOEAOLE : ::System::Int32
 	{

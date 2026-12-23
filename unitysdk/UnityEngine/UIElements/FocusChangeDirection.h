@@ -3,34 +3,34 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::UIElements { class FocusChangeDirection; }
 
-#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x207642C0)
-#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x207642A0)
-#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_GET_LASTVALUE_OFFSET UNITYSDK_OFFSET(0x20764240)
-#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_GET_NONE_OFFSET UNITYSDK_OFFSET(0x207641E0)
-#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_GET_UNSPECIFIED_OFFSET UNITYSDK_OFFSET(0x20764180)
-#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x207642B0)
+#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x2165B100)
+#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x2165B0E0)
+#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_GET_LASTVALUE_OFFSET UNITYSDK_OFFSET(0x2165B080)
+#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_GET_NONE_OFFSET UNITYSDK_OFFSET(0x2165B020)
+#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_GET_UNSPECIFIED_OFFSET UNITYSDK_OFFSET(0x2165AFC0)
+#define UNITYENGINE_UIELEMENTS_FOCUSCHANGEDIRECTION_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x2165B0F0)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int FocusChangeDirection_TypeDefinitionIndex = 5884;
+	inline static constexpr unsigned int FocusChangeDirection_TypeDefinitionIndex = 5897;
 
 	class FocusChangeDirection : public ::System::Object
 	{
 	public:
 		::System::Int32 m_Value; // 0x10
-		static ::UnityEngine::UIElements::FocusChangeDirection** StaticGet__lastValue_k__BackingField()
+		static ::UnityEngine::UIElements::FocusChangeDirection** StaticGet__unspecified_k__BackingField()
 		{
-			return (::UnityEngine::UIElements::FocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "FocusChangeDirection")->GetStaticField(0x27230);
+			return (::UnityEngine::UIElements::FocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "FocusChangeDirection")->GetStaticField(0x1E350);
 		}
 
 		static ::UnityEngine::UIElements::FocusChangeDirection** StaticGet__none_k__BackingField()
 		{
-			return (::UnityEngine::UIElements::FocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "FocusChangeDirection")->GetStaticField(0x27238);
+			return (::UnityEngine::UIElements::FocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "FocusChangeDirection")->GetStaticField(0x1E358);
 		}
 
-		static ::UnityEngine::UIElements::FocusChangeDirection** StaticGet__unspecified_k__BackingField()
+		static ::UnityEngine::UIElements::FocusChangeDirection** StaticGet__lastValue_k__BackingField()
 		{
-			return (::UnityEngine::UIElements::FocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "FocusChangeDirection")->GetStaticField(0x27240);
+			return (::UnityEngine::UIElements::FocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "FocusChangeDirection")->GetStaticField(0x1E360);
 		}
 
 		::System::Void _ctor(::System::Int32 a1)

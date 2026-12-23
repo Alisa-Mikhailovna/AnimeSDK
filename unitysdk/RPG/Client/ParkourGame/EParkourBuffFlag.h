@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int EParkourBuffFlag_TypeDefinitionIndex = 76321;
+	inline static constexpr unsigned int EParkourBuffFlag_TypeDefinitionIndex = 77565;
 
 	enum class EParkourBuffFlag : ::System::Int32
 	{

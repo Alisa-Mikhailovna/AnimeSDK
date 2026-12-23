@@ -3,9 +3,9 @@
 #include "unitysdk/ILEDHBPJGFC.h"
 class ALFCGCNDMIA;
 
-#define INEOKPGLKKN_CTOR_OFFSET UNITYSDK_OFFSET(0xB81A410)
+#define INEOKPGLKKN_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA3080)
 
-inline static constexpr unsigned int INEOKPGLKKN_TypeDefinitionIndex = 81880;
+inline static constexpr unsigned int INEOKPGLKKN_TypeDefinitionIndex = 83785;
 
 	class INEOKPGLKKN : public ::ILEDHBPJGFC
 	{

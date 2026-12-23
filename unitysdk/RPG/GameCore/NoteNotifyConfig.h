@@ -20,12 +20,12 @@ namespace RPG::GameCore { class ShowHintNotifyConfig; }
 namespace RPG::GameCore { class SoundNotifyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NOTENOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF33E0)
-#define RPG_GAMECORE_NOTENOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF3010)
+#define RPG_GAMECORE_NOTENOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99D9F0)
+#define RPG_GAMECORE_NOTENOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99D620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NoteNotifyConfig_TypeDefinitionIndex = 17122;
+	inline static constexpr unsigned int NoteNotifyConfig_TypeDefinitionIndex = 17737;
 
 	class NoteNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PJNLKIIAIBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBB7760)
+#define PJNLKIIAIBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA11960)
 
-inline static constexpr unsigned int PJNLKIIAIBA_TypeDefinitionIndex = 44282;
+inline static constexpr unsigned int PJNLKIIAIBA_TypeDefinitionIndex = 44940;
 
 	class PJNLKIIAIBA : public ::System::Object
 	{

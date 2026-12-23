@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PNECKGBKMEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D978770)
+#define PNECKGBKMEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BC0C0)
 
-inline static constexpr unsigned int PNECKGBKMEL_TypeDefinitionIndex = 37136;
+inline static constexpr unsigned int PNECKGBKMEL_TypeDefinitionIndex = 37796;
 
 	class PNECKGBKMEL : public ::System::Object
 	{

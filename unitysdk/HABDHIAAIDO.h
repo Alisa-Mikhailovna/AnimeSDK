@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StackAIUpperGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HABDHIAAIDO_CTOR_OFFSET UNITYSDK_OFFSET(0x16AF6B40)
-#define HABDHIAAIDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AF6B70)
+#define HABDHIAAIDO_CTOR_OFFSET UNITYSDK_OFFSET(0x1761FB60)
+#define HABDHIAAIDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1761FB90)
 
-inline static constexpr unsigned int HABDHIAAIDO_TypeDefinitionIndex = 48642;
+inline static constexpr unsigned int HABDHIAAIDO_TypeDefinitionIndex = 49488;
 
 	class HABDHIAAIDO
 	{

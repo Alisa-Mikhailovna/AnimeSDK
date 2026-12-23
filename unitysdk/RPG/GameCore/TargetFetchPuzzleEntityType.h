@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetFetchPuzzleEntityType_TypeDefinitionIndex = 25274;
+	inline static constexpr unsigned int TargetFetchPuzzleEntityType_TypeDefinitionIndex = 25931;
 
 	enum class TargetFetchPuzzleEntityType : ::System::Int32
 	{

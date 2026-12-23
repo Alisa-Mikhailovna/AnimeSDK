@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowRogueTalkBg; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DMHBBNANINK_CTOR_OFFSET UNITYSDK_OFFSET(0x106390D0)
-#define DMHBBNANINK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10639100)
+#define DMHBBNANINK_CTOR_OFFSET UNITYSDK_OFFSET(0x11CC05B0)
+#define DMHBBNANINK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11CC05E0)
 
-inline static constexpr unsigned int DMHBBNANINK_TypeDefinitionIndex = 59955;
+inline static constexpr unsigned int DMHBBNANINK_TypeDefinitionIndex = 61091;
 
 	class DMHBBNANINK
 	{

@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class SetDynamicValueByHPRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PPGADCPGELH_CTOR_OFFSET UNITYSDK_OFFSET(0xCCB7340)
+#define PPGADCPGELH_CTOR_OFFSET UNITYSDK_OFFSET(0xD4E4D30)
 
-inline static constexpr unsigned int PPGADCPGELH_TypeDefinitionIndex = 56633;
+inline static constexpr unsigned int PPGADCPGELH_TypeDefinitionIndex = 57762;
 
 	class PPGADCPGELH : public ::AMGELDFGKEL
 	{

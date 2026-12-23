@@ -7,13 +7,13 @@
 namespace RPGTools::Timeline { class HidePropBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_HIDEPROPCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3DC430)
-#define RPGTOOLS_TIMELINE_HIDEPROPCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3DC5E0)
-#define RPGTOOLS_TIMELINE_HIDEPROPCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF3DC5D0)
+#define RPGTOOLS_TIMELINE_HIDEPROPCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDB1CA0)
+#define RPGTOOLS_TIMELINE_HIDEPROPCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDB1E50)
+#define RPGTOOLS_TIMELINE_HIDEPROPCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDB1E40)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int HidePropClip_TypeDefinitionIndex = 49169;
+	inline static constexpr unsigned int HidePropClip_TypeDefinitionIndex = 50026;
 
 	class HidePropClip : public ::UnityEngine::Playables::PlayableAsset
 	{

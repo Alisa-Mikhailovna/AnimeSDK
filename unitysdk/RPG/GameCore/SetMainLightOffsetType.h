@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetMainLightOffsetType_TypeDefinitionIndex = 25224;
+	inline static constexpr unsigned int SetMainLightOffsetType_TypeDefinitionIndex = 25881;
 
 	enum class SetMainLightOffsetType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PlatformFlag_TypeDefinitionIndex = 38579;
+	inline static constexpr unsigned int PlatformFlag_TypeDefinitionIndex = 39239;
 
 	enum class PlatformFlag : ::System::UInt64
 	{

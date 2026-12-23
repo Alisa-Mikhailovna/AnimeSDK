@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ADCHCEGJPFN_CTOR_OFFSET UNITYSDK_OFFSET(0xB79C770)
+#define ADCHCEGJPFN_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEA220)
 
-inline static constexpr unsigned int ADCHCEGJPFN_TypeDefinitionIndex = 55447;
+inline static constexpr unsigned int ADCHCEGJPFN_TypeDefinitionIndex = 56576;
 
 	class ADCHCEGJPFN : public ::System::Object
 	{

@@ -2,19 +2,20 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FFPAFGCOKHK.h"
 
-#define NAMPAKJKBHH_CTOR_OFFSET UNITYSDK_OFFSET(0xC32CAB0)
-#define NAMPAKJKBHH_DAMDMJJKLON_OFFSET UNITYSDK_OFFSET(0xC32CAC0)
-#define NAMPAKJKBHH_GET_REVERSE_OFFSET UNITYSDK_OFFSET(0xC32CCC0)
-#define NAMPAKJKBHH_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC32CB50)
+#define NAMPAKJKBHH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB0D2B0)
+#define NAMPAKJKBHH_DAMDMJJKLON_OFFSET UNITYSDK_OFFSET(0xCB0D2C0)
+#define NAMPAKJKBHH_GET_REVERSE_OFFSET UNITYSDK_OFFSET(0xCB0D4C0)
+#define NAMPAKJKBHH_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xCB0D350)
 
-inline static constexpr unsigned int NAMPAKJKBHH_TypeDefinitionIndex = 76347;
+inline static constexpr unsigned int NAMPAKJKBHH_TypeDefinitionIndex = 77591;
 
 	class NAMPAKJKBHH : public ::FFPAFGCOKHK
 	{
 	public:
-		::System::Single DKOFFPPGEFI; // 0x40
+		::System::Boolean _Reverse_k__BackingField; // 0x40
+		::System::Byte _padding0[0x3];
 		::System::Int32 CICBCEIBAAO; // 0x44
-		::System::Boolean _Reverse_k__BackingField; // 0x48
+		::System::Single DKOFFPPGEFI; // 0x48
 		::System::Void _ctor(::System::Boolean a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NAMPAKJKBHH_CTOR_OFFSET))(this, a1);

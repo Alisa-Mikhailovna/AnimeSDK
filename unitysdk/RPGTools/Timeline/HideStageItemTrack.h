@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define RPGTOOLS_TIMELINE_HIDESTAGEITEMTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3DDDA0)
+#define RPGTOOLS_TIMELINE_HIDESTAGEITEMTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDB36E0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int HideStageItemTrack_TypeDefinitionIndex = 49179;
+	inline static constexpr unsigned int HideStageItemTrack_TypeDefinitionIndex = 50036;
 
 	class HideStageItemTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

@@ -6,11 +6,11 @@ class DGEPFHILKPM;
 class MIACNOIDADL;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define DCABBJOBMHL_BLCCOJJNBHD_OFFSET UNITYSDK_OFFSET(0xEB94220)
-#define DCABBJOBMHL_CTOR_OFFSET UNITYSDK_OFFSET(0xEB94140)
-#define DCABBJOBMHL_KOKCIONMPDI_OFFSET UNITYSDK_OFFSET(0xEB94150)
+#define DCABBJOBMHL_BLCCOJJNBHD_OFFSET UNITYSDK_OFFSET(0xF84F2A0)
+#define DCABBJOBMHL_CTOR_OFFSET UNITYSDK_OFFSET(0xF84F1C0)
+#define DCABBJOBMHL_KOKCIONMPDI_OFFSET UNITYSDK_OFFSET(0xF84F1D0)
 
-inline static constexpr unsigned int DCABBJOBMHL_TypeDefinitionIndex = 82899;
+inline static constexpr unsigned int DCABBJOBMHL_TypeDefinitionIndex = 84807;
 
 	class DCABBJOBMHL : public ::System::Object
 	{

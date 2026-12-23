@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class AIDecisionGroup; }
 
-#define JGCAJLNLEJB_NBHCPBBGAKA_OFFSET UNITYSDK_OFFSET(0xB9AE4C0)
+#define JGCAJLNLEJB_NBHCPBBGAKA_OFFSET UNITYSDK_OFFSET(0xC092860)
 
-inline static constexpr unsigned int JGCAJLNLEJB_TypeDefinitionIndex = 58996;
+inline static constexpr unsigned int JGCAJLNLEJB_TypeDefinitionIndex = 60127;
 
 	class JGCAJLNLEJB : public ::System::Object
 	{

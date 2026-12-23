@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoginNodeType_TypeDefinitionIndex = 62539;
+	inline static constexpr unsigned int LoginNodeType_TypeDefinitionIndex = 63700;
 
 	enum class LoginNodeType : ::System::Int32
 	{

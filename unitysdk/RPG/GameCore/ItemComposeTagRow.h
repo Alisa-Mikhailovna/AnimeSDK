@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ItemComposeTagRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ITEMCOMPOSETAGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A65C0)
-#define RPG_GAMECORE_ITEMCOMPOSETAGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9A5F90)
+#define RPG_GAMECORE_ITEMCOMPOSETAGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F87FEC0)
+#define RPG_GAMECORE_ITEMCOMPOSETAGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F87F890)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemComposeTagRow_TypeDefinitionIndex = 13999;
+	inline static constexpr unsigned int ItemComposeTagRow_TypeDefinitionIndex = 14365;
 
 	class ItemComposeTagRow : public ::System::Object
 	{
 	public:
 		::System::String* TagTextmapID; // 0x10
-		::System::UInt32 BelongTypeID; // 0x18
-		::System::UInt32 ItemComposeTagID; // 0x1C
+		::System::UInt32 ItemComposeTagID; // 0x18
+		::System::UInt32 BelongTypeID; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ITEMCOMPOSETAGROW_CTOR_OFFSET))(this);

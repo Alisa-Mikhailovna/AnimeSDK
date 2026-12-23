@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MoveTeam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFIFKPOLDLG_CTOR_OFFSET UNITYSDK_OFFSET(0xB997A80)
-#define JFIFKPOLDLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB997AB0)
+#define JFIFKPOLDLG_CTOR_OFFSET UNITYSDK_OFFSET(0xC07B840)
+#define JFIFKPOLDLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC07B870)
 
-inline static constexpr unsigned int JFIFKPOLDLG_TypeDefinitionIndex = 56408;
+inline static constexpr unsigned int JFIFKPOLDLG_TypeDefinitionIndex = 57537;
 
 	class JFIFKPOLDLG
 	{

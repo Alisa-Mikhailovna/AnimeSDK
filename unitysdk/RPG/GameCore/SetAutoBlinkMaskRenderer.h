@@ -6,13 +6,13 @@ namespace RPG::GameCore { class SetAutoBlinkMaskRenderer; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETAUTOBLINKMASKRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA7C70)
-#define RPG_GAMECORE_SETAUTOBLINKMASKRENDERER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECA7C80)
-#define RPG_GAMECORE_SETAUTOBLINKMASKRENDERER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECA7C40)
+#define RPG_GAMECORE_SETAUTOBLINKMASKRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB4F190)
+#define RPG_GAMECORE_SETAUTOBLINKMASKRENDERER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB4F1A0)
+#define RPG_GAMECORE_SETAUTOBLINKMASKRENDERER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB4F160)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetAutoBlinkMaskRenderer_TypeDefinitionIndex = 22788;
+	inline static constexpr unsigned int SetAutoBlinkMaskRenderer_TypeDefinitionIndex = 23435;
 
 	class SetAutoBlinkMaskRenderer : public ::RPG::GameCore::TaskConfig
 	{

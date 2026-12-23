@@ -7,12 +7,12 @@ namespace RPG::GameCore { class NewProjectileConfig; }
 namespace RPG::GameCore { class ProjectileData; }
 namespace RPG::GameCore { class RtProjectileDataList; }
 
-#define RPG_GAMECORE_RTPROJECTILEDATALIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC74E80)
-#define RPG_GAMECORE_RTPROJECTILEDATALIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC74CC0)
+#define RPG_GAMECORE_RTPROJECTILEDATALIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1C360)
+#define RPG_GAMECORE_RTPROJECTILEDATALIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1C1A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtProjectileDataList_TypeDefinitionIndex = 24598;
+	inline static constexpr unsigned int RtProjectileDataList_TypeDefinitionIndex = 25248;
 
 	class RtProjectileDataList : public ::RPG::GameCore::JsonConfig
 	{

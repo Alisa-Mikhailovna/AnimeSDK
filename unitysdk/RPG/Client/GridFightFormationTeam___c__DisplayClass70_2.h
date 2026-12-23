@@ -4,14 +4,13 @@
 class HBEFMKBPJMB;
 namespace RPG::Client { class GridFightFormationRole; }
 
-#define RPG_CLIENT_GRIDFIGHTFORMATIONTEAM___C__DISPLAYCLASS70_2_CTOR_OFFSET UNITYSDK_OFFSET(0xDAFEC60)
-#define RPG_CLIENT_GRIDFIGHTFORMATIONTEAM___C__DISPLAYCLASS70_2___SYNCTEAM_B__4_OFFSET UNITYSDK_OFFSET(0xDB01560)
+#define RPG_CLIENT_GRIDFIGHTFORMATIONTEAM___C__DISPLAYCLASS70_2_CTOR_OFFSET UNITYSDK_OFFSET(0xE488170)
+#define RPG_CLIENT_GRIDFIGHTFORMATIONTEAM___C__DISPLAYCLASS70_2___SYNCTEAM_B__4_OFFSET UNITYSDK_OFFSET(0xE48AA10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightFormationTeam___c__DisplayClass70_2_TypeDefinitionIndex = 66211;
+	inline static constexpr unsigned int GridFightFormationTeam___c__DisplayClass70_2_TypeDefinitionIndex = 67399;
 
-	template <typename T1, typename T2>
 	class GridFightFormationTeam___c__DisplayClass70_2 : public ::System::Object
 	{
 	public:

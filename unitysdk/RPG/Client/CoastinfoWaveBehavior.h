@@ -16,48 +16,48 @@ namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Object; }
 
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_AAMBDPNOFAG_OFFSET UNITYSDK_OFFSET(0xD4FA5F0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_ANFFLAJPOMN_OFFSET UNITYSDK_OFFSET(0xD4F9670)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_BKCOHBDJKOA_OFFSET UNITYSDK_OFFSET(0xD4FE240)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_CCPIHLBINAI_OFFSET UNITYSDK_OFFSET(0xD4F6750)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4FF090)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xD4FE950)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xD4FEDD0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_FBNKIDBAPOO_OFFSET UNITYSDK_OFFSET(0xD4FA2B0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_FCKJGDGGHGA_OFFSET UNITYSDK_OFFSET(0xD4F6630)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_FFBNLOKJAAH_OFFSET UNITYSDK_OFFSET(0xD4F6FB0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_FKKJAFKADHP_OFFSET UNITYSDK_OFFSET(0xD4FA7D0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_GET__OWNERMONOPLUGIN_OFFSET UNITYSDK_OFFSET(0xD4F8D50)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_GILPGMLBAHB_OFFSET UNITYSDK_OFFSET(0xD4FD380)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_HJEKCBAEDBD_OFFSET UNITYSDK_OFFSET(0xD4FDCC0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JAJAMEEMGCN_OFFSET UNITYSDK_OFFSET(0xD4F8DD0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JEFLGHICNJH_OFFSET UNITYSDK_OFFSET(0xD4FB4C0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JGGHDLAHENA_OFFSET UNITYSDK_OFFSET(0xD4F90E0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JIGJNOGKKJF_OFFSET UNITYSDK_OFFSET(0xD4F7030)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JPKHCNDFAEL_OFFSET UNITYSDK_OFFSET(0xD4FE9B0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KCMGJCNAIGH_OFFSET UNITYSDK_OFFSET(0xD4FD970)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KJDHILPBKBL_OFFSET UNITYSDK_OFFSET(0xD4FB7D0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KMGNKHONNHB_OFFSET UNITYSDK_OFFSET(0xD4F5EA0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KNEHIFFNHGJ_OFFSET UNITYSDK_OFFSET(0xD4F72D0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xD4FE7F0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MAMJJAJFDJK_OFFSET UNITYSDK_OFFSET(0xD4F9C50)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xD4FE8E0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MFCFLDLCJEL_OFFSET UNITYSDK_OFFSET(0xD4FADD0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MHMNHALFNMI_OFFSET UNITYSDK_OFFSET(0xD4FB1E0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MLCMJPOLIOO_OFFSET UNITYSDK_OFFSET(0xD4FCB70)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_NEKGALPLEOH_OFFSET UNITYSDK_OFFSET(0xD4FEAB0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_NKFABDFLDJF_OFFSET UNITYSDK_OFFSET(0xD4FEB70)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_OIBPOPCFDHA_OFFSET UNITYSDK_OFFSET(0xD4FEA10)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_OJFMMNCHBED_OFFSET UNITYSDK_OFFSET(0xD4F8240)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xD4FE880)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_PGOJHDBBJEB_OFFSET UNITYSDK_OFFSET(0xD4FC5E0)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_POOKPLGCKFE_OFFSET UNITYSDK_OFFSET(0xD4FEA70)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_TICK_OFFSET UNITYSDK_OFFSET(0xD4FEB10)
-#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR__COMPUTENEARFARFROMBOUNDS_G__EXTENTALONGDIR_2_0_OFFSET UNITYSDK_OFFSET(0xD4F6F70)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_AAMBDPNOFAG_OFFSET UNITYSDK_OFFSET(0xDE35B60)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_ANFFLAJPOMN_OFFSET UNITYSDK_OFFSET(0xDE34BE0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_BKCOHBDJKOA_OFFSET UNITYSDK_OFFSET(0xDE397B0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_CCPIHLBINAI_OFFSET UNITYSDK_OFFSET(0xDE31CC0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE3A600)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xDE39EC0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xDE3A340)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_FBNKIDBAPOO_OFFSET UNITYSDK_OFFSET(0xDE35820)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_FCKJGDGGHGA_OFFSET UNITYSDK_OFFSET(0xDE31BA0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_FFBNLOKJAAH_OFFSET UNITYSDK_OFFSET(0xDE32520)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_FKKJAFKADHP_OFFSET UNITYSDK_OFFSET(0xDE35D40)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_GET__OWNERMONOPLUGIN_OFFSET UNITYSDK_OFFSET(0xDE342C0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_GILPGMLBAHB_OFFSET UNITYSDK_OFFSET(0xDE388F0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_HJEKCBAEDBD_OFFSET UNITYSDK_OFFSET(0xDE39230)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JAJAMEEMGCN_OFFSET UNITYSDK_OFFSET(0xDE34340)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JEFLGHICNJH_OFFSET UNITYSDK_OFFSET(0xDE36A30)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JGGHDLAHENA_OFFSET UNITYSDK_OFFSET(0xDE34650)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JIGJNOGKKJF_OFFSET UNITYSDK_OFFSET(0xDE325A0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_JPKHCNDFAEL_OFFSET UNITYSDK_OFFSET(0xDE39F20)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KCMGJCNAIGH_OFFSET UNITYSDK_OFFSET(0xDE38EE0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KJDHILPBKBL_OFFSET UNITYSDK_OFFSET(0xDE36D40)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KMGNKHONNHB_OFFSET UNITYSDK_OFFSET(0xDE31410)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KNEHIFFNHGJ_OFFSET UNITYSDK_OFFSET(0xDE32840)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xDE39D60)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MAMJJAJFDJK_OFFSET UNITYSDK_OFFSET(0xDE351C0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xDE39E50)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MFCFLDLCJEL_OFFSET UNITYSDK_OFFSET(0xDE36340)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MHMNHALFNMI_OFFSET UNITYSDK_OFFSET(0xDE36750)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_MLCMJPOLIOO_OFFSET UNITYSDK_OFFSET(0xDE380E0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_NEKGALPLEOH_OFFSET UNITYSDK_OFFSET(0xDE3A020)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_NKFABDFLDJF_OFFSET UNITYSDK_OFFSET(0xDE3A0E0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_OIBPOPCFDHA_OFFSET UNITYSDK_OFFSET(0xDE39F80)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_OJFMMNCHBED_OFFSET UNITYSDK_OFFSET(0xDE337B0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xDE39DF0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_PGOJHDBBJEB_OFFSET UNITYSDK_OFFSET(0xDE37B50)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_POOKPLGCKFE_OFFSET UNITYSDK_OFFSET(0xDE39FE0)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR_TICK_OFFSET UNITYSDK_OFFSET(0xDE3A080)
+#define RPG_CLIENT_COASTINFOWAVEBEHAVIOR__COMPUTENEARFARFROMBOUNDS_G__EXTENTALONGDIR_2_0_OFFSET UNITYSDK_OFFSET(0xDE324E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CoastinfoWaveBehavior_TypeDefinitionIndex = 72905;
+	inline static constexpr unsigned int CoastinfoWaveBehavior_TypeDefinitionIndex = 74120;
 
 	class CoastinfoWaveBehavior : public ::RPG::Client::TABehaviorBase
 	{
@@ -136,109 +136,109 @@ namespace RPG::Client
 		::Il2CppArray<::System::Single>* _lodHalfExtents; // 0x240
 		::Il2CppArray<::UnityEngine::Vector3>* _lodTileExtents; // 0x248
 		::Il2CppArray<::UnityEngine::Vector3>* _lodTileScale; // 0x250
-		static ::System::Int32* StaticGet_ID_SeaClipAxes()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DB0);
-		}
-
-		static ::System::Int32* StaticGet_ID_RefSizeWS()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DB4);
-		}
-
-		static ::System::Int32* StaticGet_ID_RefUVAffineV()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DB8);
-		}
-
-		static ::System::Int32* StaticGet_ID_RefAxisT_WS()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DBC);
-		}
-
-		static ::System::Int32* StaticGet_ID_TileSeamEnabled()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DC0);
-		}
-
-		static ::System::Int32* StaticGet_ID_TileSeamMask()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DC4);
-		}
-
-		static ::System::Int32* StaticGet_ID_CustomLightMtxRow2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DC8);
-		}
-
-		static ::System::Int32* StaticGet_ID_RefAxisN_WS()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DCC);
-		}
-
-		static ::System::Int32* StaticGet_ID_SeaClipCount()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DD0);
-		}
-
-		static ::System::Int32* StaticGet_ID_RefUV01_11()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DD4);
-		}
-
-		static ::System::Int32* StaticGet_ID_RefUV00_10()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DD8);
-		}
-
 		static ::System::Int32* StaticGet_ID_TileSeamSpacing()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DDC);
-		}
-
-		static ::System::Int32* StaticGet_ID_TM_WrapMode()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DE0);
-		}
-
-		static ::System::Int32* StaticGet_ID_SeaClipCenterHalf()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DE4);
-		}
-
-		static ::System::Int32* StaticGet_ID_TM_Switch()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DE8);
-		}
-
-		static ::System::Int32* StaticGet_ID_CustomLightMtxRow1()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DEC);
-		}
-
-		static ::System::Int32* StaticGet_ID_CustomLightMtxRow0()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DF0);
-		}
-
-		static ::System::Int32* StaticGet_ID_CustomLightFinalDir()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DF4);
-		}
-
-		static ::System::Int32* StaticGet_ID_RefOriginWS()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DF8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E00);
 		}
 
 		static ::System::Int32* StaticGet_ID_RefUVAffineU()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4DFC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E04);
+		}
+
+		static ::System::Int32* StaticGet_ID_RefOriginWS()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E08);
+		}
+
+		static ::System::Int32* StaticGet_ID_RefAxisT_WS()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E0C);
+		}
+
+		static ::System::Int32* StaticGet_ID_SeaClipAxes()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E10);
+		}
+
+		static ::System::Int32* StaticGet_ID_RefSizeWS()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E14);
+		}
+
+		static ::System::Int32* StaticGet_ID_CustomLightMtxRow0()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E18);
+		}
+
+		static ::System::Int32* StaticGet_ID_CustomLightMtxRow1()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E1C);
 		}
 
 		static ::System::Int32* StaticGet_ID_CustomLightMode()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x4E00);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E20);
+		}
+
+		static ::System::Int32* StaticGet_ID_RefUV00_10()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E24);
+		}
+
+		static ::System::Int32* StaticGet_ID_RefAxisN_WS()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E28);
+		}
+
+		static ::System::Int32* StaticGet_ID_SeaClipCount()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E2C);
+		}
+
+		static ::System::Int32* StaticGet_ID_TileSeamEnabled()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E30);
+		}
+
+		static ::System::Int32* StaticGet_ID_SeaClipCenterHalf()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E34);
+		}
+
+		static ::System::Int32* StaticGet_ID_TileSeamMask()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E38);
+		}
+
+		static ::System::Int32* StaticGet_ID_TM_WrapMode()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E3C);
+		}
+
+		static ::System::Int32* StaticGet_ID_TM_Switch()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E40);
+		}
+
+		static ::System::Int32* StaticGet_ID_CustomLightMtxRow2()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E44);
+		}
+
+		static ::System::Int32* StaticGet_ID_RefUVAffineV()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E48);
+		}
+
+		static ::System::Int32* StaticGet_ID_RefUV01_11()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E4C);
+		}
+
+		static ::System::Int32* StaticGet_ID_CustomLightFinalDir()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "CoastinfoWaveBehavior")->GetStaticField(0x7E50);
 		}
 
 		// static const ::System::Object kMaxMeshGroups; // 0x0

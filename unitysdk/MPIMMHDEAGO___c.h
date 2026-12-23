@@ -4,18 +4,18 @@
 class MPIMMHDEAGO;
 namespace System { class Object; }
 
-#define MPIMMHDEAGO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDF4AD0)
-#define MPIMMHDEAGO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDF4B10)
-#define MPIMMHDEAGO___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FDF4B20)
+#define MPIMMHDEAGO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CDB800)
+#define MPIMMHDEAGO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CDB840)
+#define MPIMMHDEAGO___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20CDB850)
 
-inline static constexpr unsigned int MPIMMHDEAGO___c_TypeDefinitionIndex = 32037;
+inline static constexpr unsigned int MPIMMHDEAGO___c_TypeDefinitionIndex = 32795;
 
 	class MPIMMHDEAGO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66570);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42680);
 		}
 
 		static ::System::Void _cctor()

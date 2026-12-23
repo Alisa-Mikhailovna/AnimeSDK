@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NKOOKDOKLMK_CTOR_OFFSET UNITYSDK_OFFSET(0xC531070)
+#define NKOOKDOKLMK_CTOR_OFFSET UNITYSDK_OFFSET(0xCCE0C90)
 
-inline static constexpr unsigned int NKOOKDOKLMK_TypeDefinitionIndex = 74475;
+inline static constexpr unsigned int NKOOKDOKLMK_TypeDefinitionIndex = 75686;
 
 	class NKOOKDOKLMK : public ::System::Object
 	{

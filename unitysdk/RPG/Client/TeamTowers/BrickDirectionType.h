@@ -3,7 +3,7 @@
 
 namespace RPG::Client::TeamTowers
 {
-	inline static constexpr unsigned int BrickDirectionType_TypeDefinitionIndex = 81800;
+	inline static constexpr unsigned int BrickDirectionType_TypeDefinitionIndex = 83705;
 
 	enum class BrickDirectionType : ::System::UInt32
 	{

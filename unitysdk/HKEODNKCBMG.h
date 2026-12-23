@@ -3,9 +3,9 @@
 namespace RPG::GameCore { class AdventureTriggerMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HKEODNKCBMG_CTOR_OFFSET UNITYSDK_OFFSET(0x16C954C0)
+#define HKEODNKCBMG_CTOR_OFFSET UNITYSDK_OFFSET(0x17810AB0)
 
-inline static constexpr unsigned int HKEODNKCBMG_TypeDefinitionIndex = 59164;
+inline static constexpr unsigned int HKEODNKCBMG_TypeDefinitionIndex = 60296;
 
 	class HKEODNKCBMG
 	{

@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define RPG_CLIENT_MONOEFFECTPLUGINSKINNEDPARTICLES_PARTICLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE25E290)
+#define RPG_CLIENT_MONOEFFECTPLUGINSKINNEDPARTICLES_PARTICLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEC12680)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginSkinnedParticles_ParticleConfig_TypeDefinitionIndex = 71979;
+	inline static constexpr unsigned int MonoEffectPluginSkinnedParticles_ParticleConfig_TypeDefinitionIndex = 73192;
 
 	class MonoEffectPluginSkinnedParticles_ParticleConfig : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IProxyViewAssetContext_1_TypeDefinitionIndex = 43694;
+	inline static constexpr unsigned int IProxyViewAssetContext_1_TypeDefinitionIndex = 44348;
 
 	template <typename T>
 	class IProxyViewAssetContext_1

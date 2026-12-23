@@ -3,10 +3,10 @@
 class NNHBMIGFPHN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GONINENNNGM_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC0E00)
-#define GONINENNNGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AC0E30)
+#define GONINENNNGM_CTOR_OFFSET UNITYSDK_OFFSET(0x175E2310)
+#define GONINENNNGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175E2340)
 
-inline static constexpr unsigned int GONINENNNGM_TypeDefinitionIndex = 56431;
+inline static constexpr unsigned int GONINENNNGM_TypeDefinitionIndex = 57560;
 
 	class GONINENNNGM
 	{

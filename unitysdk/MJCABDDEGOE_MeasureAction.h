@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MJCABDDEGOE_MeasureAction_TypeDefinitionIndex = 63770;
+inline static constexpr unsigned int MJCABDDEGOE_MeasureAction_TypeDefinitionIndex = 64947;
 
 	enum class MJCABDDEGOE_MeasureAction : ::System::Int32
 	{

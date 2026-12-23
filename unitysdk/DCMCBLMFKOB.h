@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DCMCBLMFKOB_TypeDefinitionIndex = 25754;
+inline static constexpr unsigned int DCMCBLMFKOB_TypeDefinitionIndex = 26412;
 
 	enum class DCMCBLMFKOB : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropCurveMovePause; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OMHINGEKCBC_CTOR_OFFSET UNITYSDK_OFFSET(0xC82A7E0)
-#define OMHINGEKCBC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC82A810)
+#define OMHINGEKCBC_CTOR_OFFSET UNITYSDK_OFFSET(0xD02CC90)
+#define OMHINGEKCBC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD02CCC0)
 
-inline static constexpr unsigned int OMHINGEKCBC_TypeDefinitionIndex = 59563;
+inline static constexpr unsigned int OMHINGEKCBC_TypeDefinitionIndex = 60697;
 
 	class OMHINGEKCBC
 	{

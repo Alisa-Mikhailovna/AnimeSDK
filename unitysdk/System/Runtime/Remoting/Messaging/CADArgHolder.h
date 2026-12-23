@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_RUNTIME_REMOTING_MESSAGING_CADARGHOLDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D468460)
+#define SYSTEM_RUNTIME_REMOTING_MESSAGING_CADARGHOLDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2A7BE0)
 
 namespace System::Runtime::Remoting::Messaging
 {

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OGACILCJBDA_TypeDefinitionIndex = 43627;
+inline static constexpr unsigned int OGACILCJBDA_TypeDefinitionIndex = 44281;
 
 	class OGACILCJBDA
 	{

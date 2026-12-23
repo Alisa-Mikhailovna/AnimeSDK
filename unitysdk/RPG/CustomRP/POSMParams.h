@@ -4,20 +4,20 @@
 #include "unitysdk/UnityEngine/Matrix4x4.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CUSTOMRP_POSMPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDE1770)
+#define RPG_CUSTOMRP_POSMPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC49460)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int POSMParams_TypeDefinitionIndex = 38606;
+	inline static constexpr unsigned int POSMParams_TypeDefinitionIndex = 39266;
 
 	class POSMParams : public ::System::Object
 	{
 	public:
-		::UnityEngine::Matrix4x4 localToWorld; // 0x10
-		::UnityEngine::Matrix4x4 worldToBounds; // 0x50
-		::UnityEngine::Matrix4x4 oobbDelegateDrawMatrix; // 0x90
-		::UnityEngine::Vector3 forward; // 0xD0
-		::UnityEngine::Matrix4x4 worldToLocal; // 0xDC
+		::UnityEngine::Matrix4x4 worldToLocal; // 0x10
+		::UnityEngine::Matrix4x4 localToWorld; // 0x50
+		::UnityEngine::Matrix4x4 worldToBounds; // 0x90
+		::UnityEngine::Matrix4x4 oobbDelegateDrawMatrix; // 0xD0
+		::UnityEngine::Vector3 forward; // 0x110
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_POSMPARAMS_CTOR_OFFSET))(this);

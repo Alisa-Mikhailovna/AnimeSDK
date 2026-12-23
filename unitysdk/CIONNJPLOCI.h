@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CIONNJPLOCI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF2C290)
+#define CIONNJPLOCI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDD35F0)
 
-inline static constexpr unsigned int CIONNJPLOCI_TypeDefinitionIndex = 6317;
+inline static constexpr unsigned int CIONNJPLOCI_TypeDefinitionIndex = 6330;
 
 	class CIONNJPLOCI : public ::System::Object
 	{

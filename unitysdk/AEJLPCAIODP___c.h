@@ -4,18 +4,18 @@
 class AEJLPCAIODP;
 namespace System { class Object; }
 
-#define AEJLPCAIODP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3C6C40)
-#define AEJLPCAIODP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3C6C80)
-#define AEJLPCAIODP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3C6C90)
+#define AEJLPCAIODP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20291060)
+#define AEJLPCAIODP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202910A0)
+#define AEJLPCAIODP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x202910B0)
 
-inline static constexpr unsigned int AEJLPCAIODP___c_TypeDefinitionIndex = 33764;
+inline static constexpr unsigned int AEJLPCAIODP___c_TypeDefinitionIndex = 34522;
 
 	class AEJLPCAIODP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x394B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26000);
 		}
 
 		static ::System::Void _cctor()

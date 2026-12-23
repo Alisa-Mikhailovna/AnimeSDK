@@ -8,22 +8,22 @@ namespace RPG::GameCore { class RetargetList; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OHGPIBIJEMD_CTOR_OFFSET UNITYSDK_OFFSET(0xC724810)
-#define OHGPIBIJEMD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7249E0)
-#define OHGPIBIJEMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC724BE0)
-#define OHGPIBIJEMD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC7252F0)
-#define OHGPIBIJEMD_TICK_OFFSET UNITYSDK_OFFSET(0xC725040)
+#define OHGPIBIJEMD_CTOR_OFFSET UNITYSDK_OFFSET(0xCF4E460)
+#define OHGPIBIJEMD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCF4E630)
+#define OHGPIBIJEMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF4E830)
+#define OHGPIBIJEMD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCF4EF40)
+#define OHGPIBIJEMD_TICK_OFFSET UNITYSDK_OFFSET(0xCF4EC90)
 
-inline static constexpr unsigned int OHGPIBIJEMD_TypeDefinitionIndex = 56503;
+inline static constexpr unsigned int OHGPIBIJEMD_TypeDefinitionIndex = 57632;
 
 	class OHGPIBIJEMD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::GELIALJDFBL* LLHKOFLJFCH; // 0x20
-		::KFELGAIGHAP* FNLJDEPHGFK; // 0x28
+		::KFELGAIGHAP* FNLJDEPHGFK; // 0x18
+		::KFELGAIGHAP* ABLEHPJLDDM; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
 		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* BLOMOEJJCIK; // 0x30
-		::KFELGAIGHAP* ABLEHPJLDDM; // 0x38
+		::GELIALJDFBL* LLHKOFLJFCH; // 0x38
 		::RPG::GameCore::RetargetList* OFKGLJOAMLD; // 0x40
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RetargetList* a2)
 		{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelLittleGameLoadType_TypeDefinitionIndex = 17503;
+	inline static constexpr unsigned int LevelLittleGameLoadType_TypeDefinitionIndex = 18122;
 
 	enum class LevelLittleGameLoadType : ::System::Int32
 	{

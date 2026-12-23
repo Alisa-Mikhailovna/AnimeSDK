@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnumEnterPerformanceResult_TypeDefinitionIndex = 62073;
+	inline static constexpr unsigned int EnumEnterPerformanceResult_TypeDefinitionIndex = 63234;
 
 	enum class EnumEnterPerformanceResult : ::System::Int32
 	{

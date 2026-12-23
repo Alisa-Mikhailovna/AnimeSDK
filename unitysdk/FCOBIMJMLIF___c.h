@@ -4,18 +4,18 @@
 class FCOBIMJMLIF;
 namespace System { class Object; }
 
-#define FCOBIMJMLIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F636260)
-#define FCOBIMJMLIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6362A0)
-#define FCOBIMJMLIF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F6362B0)
+#define FCOBIMJMLIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20505B30)
+#define FCOBIMJMLIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20505B70)
+#define FCOBIMJMLIF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20505B80)
 
-inline static constexpr unsigned int FCOBIMJMLIF___c_TypeDefinitionIndex = 30722;
+inline static constexpr unsigned int FCOBIMJMLIF___c_TypeDefinitionIndex = 31480;
 
 	class FCOBIMJMLIF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58CE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48D10);
 		}
 
 		static ::System::Void _cctor()

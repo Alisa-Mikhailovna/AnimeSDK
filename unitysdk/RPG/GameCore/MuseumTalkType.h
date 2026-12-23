@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MuseumTalkType_TypeDefinitionIndex = 14410;
+	inline static constexpr unsigned int MuseumTalkType_TypeDefinitionIndex = 14776;
 
 	enum class MuseumTalkType : ::System::Int32
 	{

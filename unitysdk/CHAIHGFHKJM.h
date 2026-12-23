@@ -5,29 +5,28 @@ namespace RPG::Client { class ChimeraBattlePuzzleArea; }
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace System { class Action; }
 
-#define CHAIHGFHKJM_ABEJAIICNOJ_OFFSET UNITYSDK_OFFSET(0xD63D910)
-#define CHAIHGFHKJM_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xD63D080)
-#define CHAIHGFHKJM_CTOR_OFFSET UNITYSDK_OFFSET(0xD63D010)
-#define CHAIHGFHKJM_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0xD63DFE0)
-#define CHAIHGFHKJM_GET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xD63E200)
-#define CHAIHGFHKJM_GKLJACJDJPE_OFFSET UNITYSDK_OFFSET(0xD63D2A0)
-#define CHAIHGFHKJM_LMGLHEKNHKD_OFFSET UNITYSDK_OFFSET(0xD63E060)
-#define CHAIHGFHKJM_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xD63D220)
-#define CHAIHGFHKJM_SET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xD63E210)
+#define CHAIHGFHKJM_ABEJAIICNOJ_OFFSET UNITYSDK_OFFSET(0xE291BD0)
+#define CHAIHGFHKJM_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xE291340)
+#define CHAIHGFHKJM_CTOR_OFFSET UNITYSDK_OFFSET(0xE2912D0)
+#define CHAIHGFHKJM_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0xE2922A0)
+#define CHAIHGFHKJM_GET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xE2924C0)
+#define CHAIHGFHKJM_GKLJACJDJPE_OFFSET UNITYSDK_OFFSET(0xE291560)
+#define CHAIHGFHKJM_LMGLHEKNHKD_OFFSET UNITYSDK_OFFSET(0xE292320)
+#define CHAIHGFHKJM_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xE2914E0)
+#define CHAIHGFHKJM_SET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xE2924D0)
 
-inline static constexpr unsigned int CHAIHGFHKJM_TypeDefinitionIndex = 81178;
+inline static constexpr unsigned int CHAIHGFHKJM_TypeDefinitionIndex = 83083;
 
 	class CHAIHGFHKJM : public ::System::Object
 	{
 	public:
-		::RPG::Client::ChimeraBattlePuzzleArea* BJIAFANLGIB; // 0x10
-		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* NHNHKBJJKPP; // 0x18
-		::RPG::Client::ChimeraBattlePuzzleArea* GEJIPOFHMHO; // 0x20
-		::System::Action* MECKBKLEHAN; // 0x28
-		::System::Boolean _IsFinished_k__BackingField; // 0x30
-		::System::Byte _padding0[0x3];
-		::System::Single MFLNKDOADDG; // 0x34
-		::System::Single FOMCKBAHCFM; // 0x38
+		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* NHNHKBJJKPP; // 0x10
+		::System::Action* MECKBKLEHAN; // 0x18
+		::RPG::Client::ChimeraBattlePuzzleArea* BJIAFANLGIB; // 0x20
+		::RPG::Client::ChimeraBattlePuzzleArea* GEJIPOFHMHO; // 0x28
+		::System::Single MFLNKDOADDG; // 0x30
+		::System::Single FOMCKBAHCFM; // 0x34
+		::System::Boolean _IsFinished_k__BackingField; // 0x38
 		::System::Void _ctor(::RPG::Client::Prop::ChimeraBattlePuzzleBoard* a1, ::System::Action* a2, ::System::Single a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard*, ::System::Action*, ::System::Single))((::PBYTE)hIl2Cpp + CHAIHGFHKJM_CTOR_OFFSET))(this, a1, a2, a3);

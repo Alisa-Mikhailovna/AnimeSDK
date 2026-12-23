@@ -10,13 +10,13 @@ namespace RPG::GameCore { class SummonMonsterData; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class VCameraConfig; }
 
-#define RPG_GAMECORE_SUMMONMONSTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE95C0)
-#define RPG_GAMECORE_SUMMONMONSTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDE9620)
-#define RPG_GAMECORE_SUMMONMONSTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE9530)
+#define RPG_GAMECORE_SUMMONMONSTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC92C80)
+#define RPG_GAMECORE_SUMMONMONSTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC92CE0)
+#define RPG_GAMECORE_SUMMONMONSTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC92BF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonMonster_TypeDefinitionIndex = 23076;
+	inline static constexpr unsigned int SummonMonster_TypeDefinitionIndex = 23724;
 
 	class SummonMonster : public ::RPG::GameCore::TaskConfig
 	{

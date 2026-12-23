@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OCBJLBIEFJN_CTOR_OFFSET UNITYSDK_OFFSET(0xC65C370)
-#define OCBJLBIEFJN_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xC65C350)
-#define OCBJLBIEFJN_SET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xC65C360)
+#define OCBJLBIEFJN_CTOR_OFFSET UNITYSDK_OFFSET(0xCE75620)
+#define OCBJLBIEFJN_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xCE75600)
+#define OCBJLBIEFJN_SET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xCE75610)
 
-inline static constexpr unsigned int OCBJLBIEFJN_TypeDefinitionIndex = 82558;
+inline static constexpr unsigned int OCBJLBIEFJN_TypeDefinitionIndex = 84468;
 
 	class OCBJLBIEFJN : public ::System::Object
 	{

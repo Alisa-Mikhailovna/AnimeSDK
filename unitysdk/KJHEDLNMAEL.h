@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetStanceHintEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KJHEDLNMAEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBCE36F0)
-#define KJHEDLNMAEL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBCE3700)
-#define KJHEDLNMAEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCE3740)
-#define KJHEDLNMAEL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBCE38D0)
-#define KJHEDLNMAEL_TICK_OFFSET UNITYSDK_OFFSET(0xBCE3920)
+#define KJHEDLNMAEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DDBC0)
+#define KJHEDLNMAEL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC3DDBD0)
+#define KJHEDLNMAEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3DDC10)
+#define KJHEDLNMAEL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC3DDDB0)
+#define KJHEDLNMAEL_TICK_OFFSET UNITYSDK_OFFSET(0xC3DDE00)
 
-inline static constexpr unsigned int KJHEDLNMAEL_TypeDefinitionIndex = 56765;
+inline static constexpr unsigned int KJHEDLNMAEL_TypeDefinitionIndex = 57894;
 
 	class KJHEDLNMAEL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetStanceHintEffect* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetStanceHintEffect* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetStanceHintEffect* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetStanceHintEffect*))((::PBYTE)hIl2Cpp + KJHEDLNMAEL_CTOR_OFFSET))(this, a1, a2);

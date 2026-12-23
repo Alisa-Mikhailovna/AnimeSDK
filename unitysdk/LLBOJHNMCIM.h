@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowRogueHandbookUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LLBOJHNMCIM_CTOR_OFFSET UNITYSDK_OFFSET(0xC001570)
-#define LLBOJHNMCIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC001620)
+#define LLBOJHNMCIM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7685D0)
+#define LLBOJHNMCIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC768680)
 
-inline static constexpr unsigned int LLBOJHNMCIM_TypeDefinitionIndex = 59951;
+inline static constexpr unsigned int LLBOJHNMCIM_TypeDefinitionIndex = 61087;
 
 	class LLBOJHNMCIM
 	{

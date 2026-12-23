@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TriggerEntityEvent; }
 
-#define RPG_GAMECORE_TRIGGERENTITYEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE66710)
-#define RPG_GAMECORE_TRIGGERENTITYEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE66720)
-#define RPG_GAMECORE_TRIGGERENTITYEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE666E0)
+#define RPG_GAMECORE_TRIGGERENTITYEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD104D0)
+#define RPG_GAMECORE_TRIGGERENTITYEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD104E0)
+#define RPG_GAMECORE_TRIGGERENTITYEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD104A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerEntityEvent_TypeDefinitionIndex = 21058;
+	inline static constexpr unsigned int TriggerEntityEvent_TypeDefinitionIndex = 21705;
 
 	class TriggerEntityEvent : public ::RPG::GameCore::TaskConfig
 	{

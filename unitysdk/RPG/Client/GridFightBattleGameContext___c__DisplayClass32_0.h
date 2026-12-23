@@ -1,27 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-namespace RPG::Client { class GridFightRole; }
+namespace RPG::Client { class GridFightGridMember; }
 
-#define RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDA6F1C0)
-#define RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS32_0__GETROLESBYID_B__0_OFFSET UNITYSDK_OFFSET(0xDA713A0)
+#define RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE3FA220)
+#define RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS32_0__GETMEMBERBYPOS_B__0_OFFSET UNITYSDK_OFFSET(0xE3FE340)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBattleGameContext___c__DisplayClass32_0_TypeDefinitionIndex = 65851;
+	inline static constexpr unsigned int GridFightBattleGameContext___c__DisplayClass32_0_TypeDefinitionIndex = 67037;
 
 	class GridFightBattleGameContext___c__DisplayClass32_0 : public ::System::Object
 	{
 	public:
-		::System::UInt32 id; // 0x10
+		::System::UInt32 pos; // 0x10
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS32_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _GetRolesByID_b__0(::RPG::Client::GridFightRole* a1)
+		::System::Boolean _GetMemberByPos_b__0(::RPG::Client::GridFightGridMember* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::GridFightRole*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS32_0__GETROLESBYID_B__0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::RPG::Client::GridFightGridMember*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTBATTLEGAMECONTEXT___C__DISPLAYCLASS32_0__GETMEMBERBYPOS_B__0_OFFSET))(this, a1);
 		}
 
 	};

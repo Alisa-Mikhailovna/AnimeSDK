@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int DescriptorUtil_TypeDefinitionIndex = 36751;
+	inline static constexpr unsigned int DescriptorUtil_TypeDefinitionIndex = 37509;
 
 	class DescriptorUtil : public ::System::Object
 	{

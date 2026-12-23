@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareMonsterRank; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LIPCBFANEMP_CTOR_OFFSET UNITYSDK_OFFSET(0xBF76FB0)
-#define LIPCBFANEMP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF76FE0)
+#define LIPCBFANEMP_CTOR_OFFSET UNITYSDK_OFFSET(0xC6D6A10)
+#define LIPCBFANEMP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC6D6A40)
 
-inline static constexpr unsigned int LIPCBFANEMP_TypeDefinitionIndex = 55715;
+inline static constexpr unsigned int LIPCBFANEMP_TypeDefinitionIndex = 56844;
 
 	class LIPCBFANEMP
 	{

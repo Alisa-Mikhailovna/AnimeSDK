@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define APNAPEGCCAA_CTOR_OFFSET UNITYSDK_OFFSET(0x16A1FD20)
+#define APNAPEGCCAA_CTOR_OFFSET UNITYSDK_OFFSET(0x176A57D0)
 
-inline static constexpr unsigned int APNAPEGCCAA_TypeDefinitionIndex = 60309;
+inline static constexpr unsigned int APNAPEGCCAA_TypeDefinitionIndex = 61445;
 
 	class APNAPEGCCAA : public ::System::Object
 	{

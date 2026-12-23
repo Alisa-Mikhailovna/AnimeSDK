@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyPerformanceFreeStyleAction; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRAINPARTYPERFORMANCEFREESTYLEACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE47830)
-#define RPG_GAMECORE_TRAINPARTYPERFORMANCEFREESTYLEACTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE476E0)
+#define RPG_GAMECORE_TRAINPARTYPERFORMANCEFREESTYLEACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF1680)
+#define RPG_GAMECORE_TRAINPARTYPERFORMANCEFREESTYLEACTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCF1530)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyPerformanceFreeStyleAction_TypeDefinitionIndex = 16420;
+	inline static constexpr unsigned int TrainPartyPerformanceFreeStyleAction_TypeDefinitionIndex = 16851;
 
 	class TrainPartyPerformanceFreeStyleAction : public ::RPG::GameCore::JsonConfig
 	{

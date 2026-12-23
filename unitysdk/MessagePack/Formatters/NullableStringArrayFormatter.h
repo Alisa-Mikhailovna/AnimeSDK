@@ -7,21 +7,21 @@ namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class NullableStringArrayFormatter; }
 namespace System { class String; }
 
-#define MESSAGEPACK_FORMATTERS_NULLABLESTRINGARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD04FD0)
-#define MESSAGEPACK_FORMATTERS_NULLABLESTRINGARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD04DE0)
-#define MESSAGEPACK_FORMATTERS_NULLABLESTRINGARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD04EA0)
-#define MESSAGEPACK_FORMATTERS_NULLABLESTRINGARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD04DF0)
+#define MESSAGEPACK_FORMATTERS_NULLABLESTRINGARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB20B10)
+#define MESSAGEPACK_FORMATTERS_NULLABLESTRINGARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB20920)
+#define MESSAGEPACK_FORMATTERS_NULLABLESTRINGARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB209E0)
+#define MESSAGEPACK_FORMATTERS_NULLABLESTRINGARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB20930)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int NullableStringArrayFormatter_TypeDefinitionIndex = 7496;
+	inline static constexpr unsigned int NullableStringArrayFormatter_TypeDefinitionIndex = 7509;
 
 	class NullableStringArrayFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::NullableStringArrayFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::NullableStringArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "NullableStringArrayFormatter")->GetStaticField(0x47770);
+			return (::MessagePack::Formatters::NullableStringArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "NullableStringArrayFormatter")->GetStaticField(0x34B50);
 		}
 
 		::System::Void _ctor()

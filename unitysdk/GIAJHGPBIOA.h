@@ -3,10 +3,10 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define GIAJHGPBIOA_CTOR_OFFSET UNITYSDK_OFFSET(0x16968920)
-#define GIAJHGPBIOA_NDOIBJEHDEE_OFFSET UNITYSDK_OFFSET(0x16968980)
+#define GIAJHGPBIOA_CTOR_OFFSET UNITYSDK_OFFSET(0x174BD540)
+#define GIAJHGPBIOA_NDOIBJEHDEE_OFFSET UNITYSDK_OFFSET(0x174BD5A0)
 
-inline static constexpr unsigned int GIAJHGPBIOA_TypeDefinitionIndex = 71370;
+inline static constexpr unsigned int GIAJHGPBIOA_TypeDefinitionIndex = 72576;
 
 	class GIAJHGPBIOA : public ::System::Exception
 	{

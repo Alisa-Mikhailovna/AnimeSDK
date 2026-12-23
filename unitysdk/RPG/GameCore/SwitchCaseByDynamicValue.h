@@ -8,13 +8,13 @@ namespace RPG::GameCore { class SwitchCaseByDynamicValue; }
 namespace RPG::GameCore { class SwitchCaseTaskList; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SWITCHCASEBYDYNAMICVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEF790)
-#define RPG_GAMECORE_SWITCHCASEBYDYNAMICVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDEF7A0)
-#define RPG_GAMECORE_SWITCHCASEBYDYNAMICVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEF750)
+#define RPG_GAMECORE_SWITCHCASEBYDYNAMICVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC993F0)
+#define RPG_GAMECORE_SWITCHCASEBYDYNAMICVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC99400)
+#define RPG_GAMECORE_SWITCHCASEBYDYNAMICVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC993B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchCaseByDynamicValue_TypeDefinitionIndex = 24228;
+	inline static constexpr unsigned int SwitchCaseByDynamicValue_TypeDefinitionIndex = 24878;
 
 	class SwitchCaseByDynamicValue : public ::RPG::GameCore::TaskConfig
 	{

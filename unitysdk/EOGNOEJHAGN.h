@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EOGNOEJHAGN_TypeDefinitionIndex = 32416;
+inline static constexpr unsigned int EOGNOEJHAGN_TypeDefinitionIndex = 33174;
 
 	enum class EOGNOEJHAGN : ::System::Int32
 	{

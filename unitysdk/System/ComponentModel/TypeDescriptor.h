@@ -19,34 +19,34 @@ namespace System::ComponentModel { class TypeDescriptor_TypeDescriptionNode; }
 namespace System::ComponentModel { class WeakHashtable; }
 namespace System::Diagnostics { class BooleanSwitch; }
 
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_ADDPROVIDER_OFFSET UNITYSDK_OFFSET(0x202A9BE0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x202B3200)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_CHECKDEFAULTPROVIDER_OFFSET UNITYSDK_OFFSET(0x202AADE0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETATTRIBUTES_1_OFFSET UNITYSDK_OFFSET(0x202A6950)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETATTRIBUTES_2_OFFSET UNITYSDK_OFFSET(0x202AB7F0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x202A67A0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETCACHE_OFFSET UNITYSDK_OFFSET(0x202B1690)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETCONVERTER_OFFSET UNITYSDK_OFFSET(0x202B2720)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETDESCRIPTOR_1_OFFSET UNITYSDK_OFFSET(0x202ABFF0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x202AB6E0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETEXTENDEDDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x202AC1B0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETEXTENDERCOLLISIONSUFFIX_OFFSET UNITYSDK_OFFSET(0x202B2910)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETNODEFORBASETYPE_OFFSET UNITYSDK_OFFSET(0x202B2E10)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETPROVIDERRECURSIVE_OFFSET UNITYSDK_OFFSET(0x202B2F30)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETREFLECTIONTYPE_OFFSET UNITYSDK_OFFSET(0x2029A2D0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GET_COMOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x202A9B50)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GET_INTERFACETYPE_OFFSET UNITYSDK_OFFSET(0x202A9B80)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GET_METADATAVERSION_OFFSET UNITYSDK_OFFSET(0x202A9BB0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_NODEFOR_1_OFFSET UNITYSDK_OFFSET(0x202A9E70)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_NODEFOR_2_OFFSET UNITYSDK_OFFSET(0x202B2600)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_NODEFOR_3_OFFSET UNITYSDK_OFFSET(0x202B2F60)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_NODEFOR_OFFSET UNITYSDK_OFFSET(0x202B2840)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_PIPELINEFILTER_OFFSET UNITYSDK_OFFSET(0x202AE9B0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_PIPELINEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x202B16F0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_PIPELINEMERGE_OFFSET UNITYSDK_OFFSET(0x202AC2B0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_RAISEREFRESH_OFFSET UNITYSDK_OFFSET(0x202B3150)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_REFRESH_OFFSET UNITYSDK_OFFSET(0x202AA4C0)
-#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_SORTDESCRIPTORARRAY_OFFSET UNITYSDK_OFFSET(0x2029B6F0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_ADDPROVIDER_OFFSET UNITYSDK_OFFSET(0x211A4DB0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_CCTOR_OFFSET UNITYSDK_OFFSET(0x211AE3C0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_CHECKDEFAULTPROVIDER_OFFSET UNITYSDK_OFFSET(0x211A5FB0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETATTRIBUTES_1_OFFSET UNITYSDK_OFFSET(0x211A1B60)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETATTRIBUTES_2_OFFSET UNITYSDK_OFFSET(0x211A6960)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETATTRIBUTES_OFFSET UNITYSDK_OFFSET(0x211A19B0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETCACHE_OFFSET UNITYSDK_OFFSET(0x211AC830)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETCONVERTER_OFFSET UNITYSDK_OFFSET(0x211AD8E0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETDESCRIPTOR_1_OFFSET UNITYSDK_OFFSET(0x211A7180)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x211A6850)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETEXTENDEDDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x211A7340)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETEXTENDERCOLLISIONSUFFIX_OFFSET UNITYSDK_OFFSET(0x211ADAD0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETNODEFORBASETYPE_OFFSET UNITYSDK_OFFSET(0x211ADFD0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETPROVIDERRECURSIVE_OFFSET UNITYSDK_OFFSET(0x211AE0F0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GETREFLECTIONTYPE_OFFSET UNITYSDK_OFFSET(0x21195590)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GET_COMOBJECTTYPE_OFFSET UNITYSDK_OFFSET(0x211A4D20)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GET_INTERFACETYPE_OFFSET UNITYSDK_OFFSET(0x211A4D50)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_GET_METADATAVERSION_OFFSET UNITYSDK_OFFSET(0x211A4D80)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_NODEFOR_1_OFFSET UNITYSDK_OFFSET(0x211A5040)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_NODEFOR_2_OFFSET UNITYSDK_OFFSET(0x211AD7C0)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_NODEFOR_3_OFFSET UNITYSDK_OFFSET(0x211AE120)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_NODEFOR_OFFSET UNITYSDK_OFFSET(0x211ADA00)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_PIPELINEFILTER_OFFSET UNITYSDK_OFFSET(0x211A9B50)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_PIPELINEINITIALIZE_OFFSET UNITYSDK_OFFSET(0x211AC890)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_PIPELINEMERGE_OFFSET UNITYSDK_OFFSET(0x211A7440)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_RAISEREFRESH_OFFSET UNITYSDK_OFFSET(0x211AE310)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_REFRESH_OFFSET UNITYSDK_OFFSET(0x211A5690)
+#define SYSTEM_COMPONENTMODEL_TYPEDESCRIPTOR_SORTDESCRIPTORARRAY_OFFSET UNITYSDK_OFFSET(0x211969B0)
 
 namespace System::ComponentModel
 {
@@ -55,64 +55,64 @@ namespace System::ComponentModel
 	class TypeDescriptor : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Guid>** StaticGet__pipelineAttributeFilterKeys()
+		static ::System::Object** StaticGet__internalSyncObject()
 		{
-			return (::Il2CppArray<::System::Guid>**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B860);
+			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F750);
 		}
 
 		static ::System::Diagnostics::BooleanSwitch** StaticGet_TraceDescriptor()
 		{
-			return (::System::Diagnostics::BooleanSwitch**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B868);
+			return (::System::Diagnostics::BooleanSwitch**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F758);
 		}
 
 		static ::Il2CppArray<::System::Guid>** StaticGet__pipelineInitializeKeys()
 		{
-			return (::Il2CppArray<::System::Guid>**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B870);
+			return (::Il2CppArray<::System::Guid>**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F760);
 		}
 
-		static ::System::Collections::Hashtable** StaticGet__defaultProviders()
+		static ::Il2CppArray<::System::Guid>** StaticGet__pipelineAttributeFilterKeys()
 		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B878);
-		}
-
-		static ::System::ComponentModel::RefreshEventHandler** StaticGet_Refreshed()
-		{
-			return (::System::ComponentModel::RefreshEventHandler**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B880);
-		}
-
-		static ::System::Collections::Hashtable** StaticGet__providerTypeTable()
-		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B888);
-		}
-
-		static ::Il2CppArray<::System::Guid>** StaticGet__pipelineMergeKeys()
-		{
-			return (::Il2CppArray<::System::Guid>**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B890);
-		}
-
-		static ::System::Object** StaticGet__internalSyncObject()
-		{
-			return (::System::Object**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B898);
+			return (::Il2CppArray<::System::Guid>**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F768);
 		}
 
 		static ::Il2CppArray<::System::Guid>** StaticGet__pipelineFilterKeys()
 		{
-			return (::Il2CppArray<::System::Guid>**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B8A0);
+			return (::Il2CppArray<::System::Guid>**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F770);
+		}
+
+		static ::System::Collections::Hashtable** StaticGet__providerTypeTable()
+		{
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F778);
 		}
 
 		static ::System::ComponentModel::WeakHashtable** StaticGet__providerTable()
 		{
-			return (::System::ComponentModel::WeakHashtable**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x2B8A8);
+			return (::System::ComponentModel::WeakHashtable**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F780);
+		}
+
+		static ::Il2CppArray<::System::Guid>** StaticGet__pipelineMergeKeys()
+		{
+			return (::Il2CppArray<::System::Guid>**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F788);
+		}
+
+		static ::System::Collections::Hashtable** StaticGet__defaultProviders()
+		{
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F790);
+		}
+
+		static ::System::ComponentModel::RefreshEventHandler** StaticGet_Refreshed()
+		{
+			return (::System::ComponentModel::RefreshEventHandler**)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x3F798);
 		}
 
 		static ::System::Int32* StaticGet__metadataVersion()
 		{
-			return (::System::Int32*)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x8F60);
+			return (::System::Int32*)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0xEB90);
 		}
 
 		static ::System::Int32* StaticGet__collisionIndex()
 		{
-			return (::System::Int32*)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0x8F64);
+			return (::System::Int32*)UnitySDK::FromName("System.ComponentModel", "TypeDescriptor")->GetStaticField(0xEB94);
 		}
 
 		static ::System::Void _cctor()

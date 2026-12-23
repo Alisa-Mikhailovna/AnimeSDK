@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ILEMEHDHELP.h"
 
-#define CIADJCABOFD_CTOR_OFFSET UNITYSDK_OFFSET(0xD8CC910)
+#define CIADJCABOFD_CTOR_OFFSET UNITYSDK_OFFSET(0xE2BE450)
 
-inline static constexpr unsigned int CIADJCABOFD_TypeDefinitionIndex = 66772;
+inline static constexpr unsigned int CIADJCABOFD_TypeDefinitionIndex = 67965;
 
 	class CIADJCABOFD : public ::ILEMEHDHELP
 	{

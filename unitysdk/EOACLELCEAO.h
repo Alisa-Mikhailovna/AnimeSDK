@@ -4,10 +4,10 @@
 class KAANKGHDHCB;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define EOACLELCEAO_CTOR_OFFSET UNITYSDK_OFFSET(0x164C8DE0)
-#define EOACLELCEAO_MBOIPCKGKPE_OFFSET UNITYSDK_OFFSET(0x164C8D40)
+#define EOACLELCEAO_CTOR_OFFSET UNITYSDK_OFFSET(0x16F91F70)
+#define EOACLELCEAO_MBOIPCKGKPE_OFFSET UNITYSDK_OFFSET(0x16F91ED0)
 
-inline static constexpr unsigned int EOACLELCEAO_TypeDefinitionIndex = 85138;
+inline static constexpr unsigned int EOACLELCEAO_TypeDefinitionIndex = 88497;
 
 	class EOACLELCEAO : public ::NMBPFIMKHLA
 	{

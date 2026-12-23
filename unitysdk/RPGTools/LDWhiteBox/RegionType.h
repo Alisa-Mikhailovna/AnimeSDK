@@ -3,7 +3,7 @@
 
 namespace RPGTools::LDWhiteBox
 {
-	inline static constexpr unsigned int RegionType_TypeDefinitionIndex = 49981;
+	inline static constexpr unsigned int RegionType_TypeDefinitionIndex = 50843;
 
 	enum class RegionType : ::System::Int32
 	{

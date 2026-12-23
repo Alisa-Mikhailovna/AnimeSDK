@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_TALKDEBATECOUNTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEC47EC0)
+#define RPG_CLIENT_TALKDEBATECOUNTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF63FB60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TalkDebateCountInfo_TypeDefinitionIndex = 62067;
+	inline static constexpr unsigned int TalkDebateCountInfo_TypeDefinitionIndex = 63228;
 
 	class TalkDebateCountInfo : public ::System::Object
 	{

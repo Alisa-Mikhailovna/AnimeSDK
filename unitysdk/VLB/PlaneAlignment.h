@@ -3,7 +3,7 @@
 
 namespace VLB
 {
-	inline static constexpr unsigned int PlaneAlignment_TypeDefinitionIndex = 50063;
+	inline static constexpr unsigned int PlaneAlignment_TypeDefinitionIndex = 50927;
 
 	enum class PlaneAlignment : ::System::Int32
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CGGALGDHBFD_CTOR_OFFSET UNITYSDK_OFFSET(0xD6360A0)
+#define CGGALGDHBFD_CTOR_OFFSET UNITYSDK_OFFSET(0xE028CD0)
 
-inline static constexpr unsigned int CGGALGDHBFD_TypeDefinitionIndex = 81984;
+inline static constexpr unsigned int CGGALGDHBFD_TypeDefinitionIndex = 83895;
 
 	class CGGALGDHBFD : public ::System::Object
 	{

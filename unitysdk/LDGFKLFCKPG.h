@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddReShaEasterEggMatchRule; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LDGFKLFCKPG_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB7F80)
-#define LDGFKLFCKPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEB7FB0)
+#define LDGFKLFCKPG_CTOR_OFFSET UNITYSDK_OFFSET(0xC604340)
+#define LDGFKLFCKPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC604370)
 
-inline static constexpr unsigned int LDGFKLFCKPG_TypeDefinitionIndex = 53431;
+inline static constexpr unsigned int LDGFKLFCKPG_TypeDefinitionIndex = 54544;
 
 	class LDGFKLFCKPG
 	{

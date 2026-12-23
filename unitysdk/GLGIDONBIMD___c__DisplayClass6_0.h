@@ -6,19 +6,19 @@ class MEHINBDPFCF;
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define GLGIDONBIMD___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16A33EE0)
-#define GLGIDONBIMD___C__DISPLAYCLASS6_0__LOADBLOCK_B__0_OFFSET UNITYSDK_OFFSET(0x16A341E0)
-#define GLGIDONBIMD___C__DISPLAYCLASS6_0__LOADBLOCK_B__1_OFFSET UNITYSDK_OFFSET(0x16A34350)
-#define GLGIDONBIMD___C__DISPLAYCLASS6_0__LOADBLOCK_B__2_OFFSET UNITYSDK_OFFSET(0x16A34390)
+#define GLGIDONBIMD___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x175509A0)
+#define GLGIDONBIMD___C__DISPLAYCLASS6_0__LOADBLOCK_B__0_OFFSET UNITYSDK_OFFSET(0x17550CA0)
+#define GLGIDONBIMD___C__DISPLAYCLASS6_0__LOADBLOCK_B__1_OFFSET UNITYSDK_OFFSET(0x17550E10)
+#define GLGIDONBIMD___C__DISPLAYCLASS6_0__LOADBLOCK_B__2_OFFSET UNITYSDK_OFFSET(0x17550E50)
 
-inline static constexpr unsigned int GLGIDONBIMD___c__DisplayClass6_0_TypeDefinitionIndex = 50165;
+inline static constexpr unsigned int GLGIDONBIMD___c__DisplayClass6_0_TypeDefinitionIndex = 51022;
 
 	class GLGIDONBIMD___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::MEHINBDPFCF* loadingTask; // 0x10
+		::System::String* name; // 0x10
 		::GLGIDONBIMD* __4__this; // 0x18
-		::System::String* name; // 0x20
+		::MEHINBDPFCF* loadingTask; // 0x20
 		::System::Int32 blockResHandle; // 0x28
 		::System::Void _ctor()
 		{

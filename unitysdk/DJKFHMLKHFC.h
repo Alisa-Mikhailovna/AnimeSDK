@@ -5,11 +5,11 @@
 namespace RPG::Client { class IRogueTournPersonaStyle; }
 namespace System { class Object; }
 
-#define DJKFHMLKHFC_CTOR_OFFSET UNITYSDK_OFFSET(0xFFBADC0)
-#define DJKFHMLKHFC_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xFFBADD0)
-#define DJKFHMLKHFC_PJGLJFOHJCH_OFFSET UNITYSDK_OFFSET(0xFFBAE60)
+#define DJKFHMLKHFC_CTOR_OFFSET UNITYSDK_OFFSET(0x11028780)
+#define DJKFHMLKHFC_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0x11028790)
+#define DJKFHMLKHFC_PJGLJFOHJCH_OFFSET UNITYSDK_OFFSET(0x11028820)
 
-inline static constexpr unsigned int DJKFHMLKHFC_TypeDefinitionIndex = 69201;
+inline static constexpr unsigned int DJKFHMLKHFC_TypeDefinitionIndex = 70402;
 
 	class DJKFHMLKHFC : public ::System::Object
 	{

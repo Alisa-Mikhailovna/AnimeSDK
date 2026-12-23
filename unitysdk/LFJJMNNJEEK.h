@@ -7,18 +7,18 @@ class FCOEMCEDLNL;
 class LFJJMNNJEEK;
 namespace System { class String; }
 
-#define LFJJMNNJEEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2E18B0)
-#define LFJJMNNJEEK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E2E18C0)
-#define LFJJMNNJEEK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2E1880)
+#define LFJJMNNJEEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F172060)
+#define LFJJMNNJEEK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F172070)
+#define LFJJMNNJEEK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F172030)
 
-inline static constexpr unsigned int LFJJMNNJEEK_TypeDefinitionIndex = 20236;
+inline static constexpr unsigned int LFJJMNNJEEK_TypeDefinitionIndex = 20883;
 
 	class LFJJMNNJEEK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::System::String* FHLJGDGMMHK; // 0x18
-		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x20
-		::System::UInt32 NNKMEMKEPPA; // 0x24
+		::System::UInt32 NNKMEMKEPPA; // 0x20
+		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x24
 		::RPG::GameCore::FateRinCardPileType IANCHJFBKFC; // 0x28
 		::System::Void _ctor()
 		{

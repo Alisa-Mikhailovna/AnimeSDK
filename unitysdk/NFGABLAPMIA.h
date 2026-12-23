@@ -4,7 +4,7 @@
 #include "unitysdk/RPG/GameCore/StringHash.h"
 #include "unitysdk/RPG/GameCore/TurnBasedModifierEvent.h"
 
-inline static constexpr unsigned int NFGABLAPMIA_TypeDefinitionIndex = 55836;
+inline static constexpr unsigned int NFGABLAPMIA_TypeDefinitionIndex = 56965;
 
 	struct alignas(4) NFGABLAPMIA
 	{

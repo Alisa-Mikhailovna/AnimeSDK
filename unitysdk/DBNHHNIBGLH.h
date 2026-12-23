@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RefreshFormationCenter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBNHHNIBGLH_CTOR_OFFSET UNITYSDK_OFFSET(0xEB92F40)
-#define DBNHHNIBGLH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEB92F70)
+#define DBNHHNIBGLH_CTOR_OFFSET UNITYSDK_OFFSET(0xF84DD40)
+#define DBNHHNIBGLH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF84DD70)
 
-inline static constexpr unsigned int DBNHHNIBGLH_TypeDefinitionIndex = 57598;
+inline static constexpr unsigned int DBNHHNIBGLH_TypeDefinitionIndex = 58729;
 
 	class DBNHHNIBGLH
 	{

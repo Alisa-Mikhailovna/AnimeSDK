@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class CaptureCurrentInteractProp; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LDINBGEBBJA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB9580)
-#define LDINBGEBBJA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBEB9590)
-#define LDINBGEBBJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEB9640)
-#define LDINBGEBBJA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBEB97B0)
-#define LDINBGEBBJA_TICK_OFFSET UNITYSDK_OFFSET(0xBEB95E0)
+#define LDINBGEBBJA_CTOR_OFFSET UNITYSDK_OFFSET(0xC605930)
+#define LDINBGEBBJA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC605940)
+#define LDINBGEBBJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6059F0)
+#define LDINBGEBBJA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC605B60)
+#define LDINBGEBBJA_TICK_OFFSET UNITYSDK_OFFSET(0xC605990)
 
-inline static constexpr unsigned int LDINBGEBBJA_TypeDefinitionIndex = 53740;
+inline static constexpr unsigned int LDINBGEBBJA_TypeDefinitionIndex = 54868;
 
 	class LDINBGEBBJA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::CaptureCurrentInteractProp* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::CaptureCurrentInteractProp* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CaptureCurrentInteractProp* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::CaptureCurrentInteractProp*))((::PBYTE)hIl2Cpp + LDINBGEBBJA_CTOR_OFFSET))(this, a1, a2);

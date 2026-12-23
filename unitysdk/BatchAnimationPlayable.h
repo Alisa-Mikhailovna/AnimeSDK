@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Rendering/SynthesizerType.h"
 
-#define BATCHANIMATIONPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD8EC50)
+#define BATCHANIMATIONPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF53C0)
 
-inline static constexpr unsigned int BatchAnimationPlayable_TypeDefinitionIndex = 38397;
+inline static constexpr unsigned int BatchAnimationPlayable_TypeDefinitionIndex = 39057;
 
 	class BatchAnimationPlayable : public ::System::Object
 	{

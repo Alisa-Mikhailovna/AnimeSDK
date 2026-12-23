@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByIsTriggeredBlockDamage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCLLFGOIMPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x165E7B90)
-#define FCLLFGOIMPJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165E7BC0)
+#define FCLLFGOIMPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17105D00)
+#define FCLLFGOIMPJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17105D30)
 
-inline static constexpr unsigned int FCLLFGOIMPJ_TypeDefinitionIndex = 55007;
+inline static constexpr unsigned int FCLLFGOIMPJ_TypeDefinitionIndex = 56136;
 
 	class FCLLFGOIMPJ
 	{

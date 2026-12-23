@@ -4,10 +4,10 @@
 class LCOKLOGEKEL;
 namespace RPG::Client { class IRogueTournGameSettleResultComposition; }
 
-#define ADLLDJHEMDM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xB7AA7E0)
-#define ADLLDJHEMDM_CTOR_OFFSET UNITYSDK_OFFSET(0xB7AA8A0)
+#define ADLLDJHEMDM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBAF8850)
+#define ADLLDJHEMDM_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF8910)
 
-inline static constexpr unsigned int ADLLDJHEMDM_TypeDefinitionIndex = 69787;
+inline static constexpr unsigned int ADLLDJHEMDM_TypeDefinitionIndex = 70988;
 
 	class ADLLDJHEMDM : public ::System::Object
 	{

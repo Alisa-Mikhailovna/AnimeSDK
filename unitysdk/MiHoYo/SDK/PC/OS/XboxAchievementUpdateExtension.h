@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXACHIEVEMENTUPDATEEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C9410)
+#define MIHOYO_SDK_PC_OS_XBOXACHIEVEMENTUPDATEEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF11350)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxAchievementUpdateExtension_TypeDefinitionIndex = 8688;
+	inline static constexpr unsigned int XboxAchievementUpdateExtension_TypeDefinitionIndex = 8767;
 
 	class XboxAchievementUpdateExtension : public ::System::Object
 	{

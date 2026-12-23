@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Mesh; }
 
-#define RPG_CLIENT_COASTINFOWAVEMONOPLUGIN_TILEMESHCACHEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xD4FFD20)
+#define RPG_CLIENT_COASTINFOWAVEMONOPLUGIN_TILEMESHCACHEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xDE3B290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CoastinfoWaveMonoPlugin_TileMeshCacheEntry_TypeDefinitionIndex = 72910;
+	inline static constexpr unsigned int CoastinfoWaveMonoPlugin_TileMeshCacheEntry_TypeDefinitionIndex = 74125;
 
 	class CoastinfoWaveMonoPlugin_TileMeshCacheEntry : public ::System::Object
 	{

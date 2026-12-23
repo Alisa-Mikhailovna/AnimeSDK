@@ -7,38 +7,38 @@ namespace RPG::Client { class EnvironmentSystem; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CIGNGMNGCKI_BAIDMFGNDPH_OFFSET UNITYSDK_OFFSET(0xD8E0B60)
-#define CIGNGMNGCKI_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0xD8E07E0)
-#define CIGNGMNGCKI_BMLEMLOIPPB_OFFSET UNITYSDK_OFFSET(0xD8E1D20)
-#define CIGNGMNGCKI_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E06D0)
-#define CIGNGMNGCKI_FNEGFGMCOJO_OFFSET UNITYSDK_OFFSET(0xD8E0D10)
-#define CIGNGMNGCKI_GNCJAGHKEPO_OFFSET UNITYSDK_OFFSET(0xD8E09D0)
-#define CIGNGMNGCKI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xD8E2770)
-#define CIGNGMNGCKI_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xD8E06E0)
-#define CIGNGMNGCKI_OLKPOLHAIFM_OFFSET UNITYSDK_OFFSET(0xD8E2680)
+#define CIGNGMNGCKI_BAIDMFGNDPH_OFFSET UNITYSDK_OFFSET(0xE2D3070)
+#define CIGNGMNGCKI_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0xE2D2CF0)
+#define CIGNGMNGCKI_BMLEMLOIPPB_OFFSET UNITYSDK_OFFSET(0xE2D4230)
+#define CIGNGMNGCKI_CTOR_OFFSET UNITYSDK_OFFSET(0xE2D2BE0)
+#define CIGNGMNGCKI_FNEGFGMCOJO_OFFSET UNITYSDK_OFFSET(0xE2D3220)
+#define CIGNGMNGCKI_GNCJAGHKEPO_OFFSET UNITYSDK_OFFSET(0xE2D2EE0)
+#define CIGNGMNGCKI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xE2D4C80)
+#define CIGNGMNGCKI_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xE2D2BF0)
+#define CIGNGMNGCKI_OLKPOLHAIFM_OFFSET UNITYSDK_OFFSET(0xE2D4B90)
 
-inline static constexpr unsigned int CIGNGMNGCKI_TypeDefinitionIndex = 48327;
+inline static constexpr unsigned int CIGNGMNGCKI_TypeDefinitionIndex = 49173;
 
 	class CIGNGMNGCKI : public ::System::Object
 	{
 	public:
 		::EnvLocalVolume* LJOHADCJLGN; // 0x10
-		::EnvLocalVolume* BFJFENJJAFP; // 0x18
-		::RPG::Client::EnvironmentSystem* NGDKDCIDMBC; // 0x20
+		::RPG::Client::EnvironmentSystem* NGDKDCIDMBC; // 0x18
+		::EnvLocalVolume* BFJFENJJAFP; // 0x20
 		::UnityEngine::Vector3 BJNKIKNBFOJ; // 0x28
 		static ::System::Collections::Generic::List_1<::EnvLocalVolume*>** StaticGet_LHEGFPCLBML()
 		{
-			return (::System::Collections::Generic::List_1<::EnvLocalVolume*>**)UnitySDK::FromName("", "CIGNGMNGCKI")->GetStaticField(0x17360);
+			return (::System::Collections::Generic::List_1<::EnvLocalVolume*>**)UnitySDK::FromName("", "CIGNGMNGCKI")->GetStaticField(0x13940);
 		}
 
 		static ::System::Collections::Generic::List_1<::EnvLocalVolume*>** StaticGet_BNMOAACGJHG()
 		{
-			return (::System::Collections::Generic::List_1<::EnvLocalVolume*>**)UnitySDK::FromName("", "CIGNGMNGCKI")->GetStaticField(0x17368);
+			return (::System::Collections::Generic::List_1<::EnvLocalVolume*>**)UnitySDK::FromName("", "CIGNGMNGCKI")->GetStaticField(0x13948);
 		}
 
 		static ::System::Boolean* StaticGet_OBHCNLJCFGG()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "CIGNGMNGCKI")->GetStaticField(0x4C90);
+			return (::System::Boolean*)UnitySDK::FromName("", "CIGNGMNGCKI")->GetStaticField(0x6150);
 		}
 
 		::System::Void _ctor(::RPG::Client::EnvironmentSystem* a1)

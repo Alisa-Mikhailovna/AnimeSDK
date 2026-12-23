@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MLJIILDNDPL_TypeDefinitionIndex = 29716;
+inline static constexpr unsigned int MLJIILDNDPL_TypeDefinitionIndex = 30476;
 
 	enum class MLJIILDNDPL : ::System::Int32
 	{

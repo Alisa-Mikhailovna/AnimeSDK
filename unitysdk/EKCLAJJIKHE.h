@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetMunicipalStreamCenter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EKCLAJJIKHE_CTOR_OFFSET UNITYSDK_OFFSET(0x16447100)
-#define EKCLAJJIKHE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16447130)
+#define EKCLAJJIKHE_CTOR_OFFSET UNITYSDK_OFFSET(0x16F069F0)
+#define EKCLAJJIKHE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F06A20)
 
-inline static constexpr unsigned int EKCLAJJIKHE_TypeDefinitionIndex = 59825;
+inline static constexpr unsigned int EKCLAJJIKHE_TypeDefinitionIndex = 60959;
 
 	class EKCLAJJIKHE
 	{

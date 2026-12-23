@@ -6,12 +6,12 @@ namespace UnityEngine::Rendering { class BoolParameter; }
 namespace UnityEngine::Rendering { class FloatParameter; }
 namespace UnityEngine::Rendering { class Vector4Parameter; }
 
-#define RPG_CUSTOMRP_RPGBLOOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDE4200)
-#define RPG_CUSTOMRP_RPGBLOOM_ISACTIVEIMPL_OFFSET UNITYSDK_OFFSET(0x1DDE4120)
+#define RPG_CUSTOMRP_RPGBLOOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC4BEF0)
+#define RPG_CUSTOMRP_RPGBLOOM_ISACTIVEIMPL_OFFSET UNITYSDK_OFFSET(0x1EC4BE10)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGBloom_TypeDefinitionIndex = 38719;
+	inline static constexpr unsigned int RPGBloom_TypeDefinitionIndex = 39379;
 
 	class RPGBloom : public ::RPG::CustomRP::CustomVolumeComponent
 	{

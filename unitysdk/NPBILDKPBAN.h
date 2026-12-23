@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NPBILDKPBAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB38EC0)
+#define NPBILDKPBAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98B950)
 
-inline static constexpr unsigned int NPBILDKPBAN_TypeDefinitionIndex = 43195;
+inline static constexpr unsigned int NPBILDKPBAN_TypeDefinitionIndex = 43843;
 
 	class NPBILDKPBAN : public ::System::Object
 	{

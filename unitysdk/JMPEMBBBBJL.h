@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareMatchThreeBirdLocation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JMPEMBBBBJL_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9F060)
-#define JMPEMBBBBJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA9F090)
+#define JMPEMBBBBJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC18FBE0)
+#define JMPEMBBBBJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC18FC10)
 
-inline static constexpr unsigned int JMPEMBBBBJL_TypeDefinitionIndex = 54170;
+inline static constexpr unsigned int JMPEMBBBBJL_TypeDefinitionIndex = 55299;
 
 	class JMPEMBBBBJL
 	{

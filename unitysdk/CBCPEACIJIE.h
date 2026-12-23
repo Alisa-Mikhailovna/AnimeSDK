@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HGBGJIPLILP;
 
-#define CBCPEACIJIE_CTOR_OFFSET UNITYSDK_OFFSET(0xCE08400)
+#define CBCPEACIJIE_CTOR_OFFSET UNITYSDK_OFFSET(0xD7C0970)
 
-inline static constexpr unsigned int CBCPEACIJIE_TypeDefinitionIndex = 55451;
+inline static constexpr unsigned int CBCPEACIJIE_TypeDefinitionIndex = 56580;
 
 	class CBCPEACIJIE : public ::System::Object
 	{

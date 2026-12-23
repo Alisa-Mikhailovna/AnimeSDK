@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AntialiasingMode_TypeDefinitionIndex = 69868;
+	inline static constexpr unsigned int AntialiasingMode_TypeDefinitionIndex = 71069;
 
 	enum class AntialiasingMode : ::System::Int32
 	{

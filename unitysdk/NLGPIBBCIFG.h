@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class CAHLPKGIABH;
 
-#define NLGPIBBCIFG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1D91E4A0)
-#define NLGPIBBCIFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D91E4F0)
+#define NLGPIBBCIFG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E761E80)
+#define NLGPIBBCIFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E761ED0)
 
-inline static constexpr unsigned int NLGPIBBCIFG_TypeDefinitionIndex = 37763;
+inline static constexpr unsigned int NLGPIBBCIFG_TypeDefinitionIndex = 38423;
 
 	class NLGPIBBCIFG : public ::System::Object
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AddGridFightDropData; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADDGRIDFIGHTDROPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E597DE0)
-#define RPG_GAMECORE_ADDGRIDFIGHTDROPDATA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E597DF0)
-#define RPG_GAMECORE_ADDGRIDFIGHTDROPDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E597DB0)
+#define RPG_GAMECORE_ADDGRIDFIGHTDROPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F432890)
+#define RPG_GAMECORE_ADDGRIDFIGHTDROPDATA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F4328A0)
+#define RPG_GAMECORE_ADDGRIDFIGHTDROPDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F432860)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddGridFightDropData_TypeDefinitionIndex = 22947;
+	inline static constexpr unsigned int AddGridFightDropData_TypeDefinitionIndex = 23595;
 
 	class AddGridFightDropData : public ::RPG::GameCore::TaskConfig
 	{

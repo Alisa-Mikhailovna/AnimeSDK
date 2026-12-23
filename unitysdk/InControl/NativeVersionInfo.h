@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int NativeVersionInfo_TypeDefinitionIndex = 41847;
+	inline static constexpr unsigned int NativeVersionInfo_TypeDefinitionIndex = 42505;
 
 	struct alignas(4) NativeVersionInfo
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetPreUseSkillLevelGraphOPApplyTiming; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OONEOJJNEFL_CTOR_OFFSET UNITYSDK_OFFSET(0xC890FE0)
-#define OONEOJJNEFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC891010)
+#define OONEOJJNEFL_CTOR_OFFSET UNITYSDK_OFFSET(0xD096400)
+#define OONEOJJNEFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD096430)
 
-inline static constexpr unsigned int OONEOJJNEFL_TypeDefinitionIndex = 59831;
+inline static constexpr unsigned int OONEOJJNEFL_TypeDefinitionIndex = 60965;
 
 	class OONEOJJNEFL
 	{

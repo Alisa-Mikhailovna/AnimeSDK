@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraPhaseCondition; }
 namespace RPG::GameCore { class ChimeraPhaseConditionConfig; }
 
-#define RPG_GAMECORE_CHIMERAPHASECONDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BE210)
-#define RPG_GAMECORE_CHIMERAPHASECONDITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7BE120)
+#define RPG_GAMECORE_CHIMERAPHASECONDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66CCE0)
+#define RPG_GAMECORE_CHIMERAPHASECONDITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F66CBF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraPhaseConditionConfig_TypeDefinitionIndex = 16045;
+	inline static constexpr unsigned int ChimeraPhaseConditionConfig_TypeDefinitionIndex = 16415;
 
 	class ChimeraPhaseConditionConfig : public ::RPG::GameCore::JsonConfig
 	{

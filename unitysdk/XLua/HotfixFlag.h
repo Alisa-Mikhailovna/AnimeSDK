@@ -3,7 +3,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int HotfixFlag_TypeDefinitionIndex = 5617;
+	inline static constexpr unsigned int HotfixFlag_TypeDefinitionIndex = 5629;
 
 	enum class HotfixFlag : ::System::Int32
 	{

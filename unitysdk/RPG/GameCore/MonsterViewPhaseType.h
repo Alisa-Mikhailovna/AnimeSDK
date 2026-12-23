@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterViewPhaseType_TypeDefinitionIndex = 25118;
+	inline static constexpr unsigned int MonsterViewPhaseType_TypeDefinitionIndex = 25775;
 
 	enum class MonsterViewPhaseType : ::System::Int32
 	{

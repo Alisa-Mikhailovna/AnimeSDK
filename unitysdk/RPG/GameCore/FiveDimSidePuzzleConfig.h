@@ -6,12 +6,12 @@ namespace RPG::GameCore { class FiveDimSidePuzzleConfig; }
 namespace RPG::GameCore { class LittleGameDynamicVar; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMSIDEPUZZLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E6620)
-#define RPG_GAMECORE_FIVEDIMSIDEPUZZLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8E6480)
+#define RPG_GAMECORE_FIVEDIMSIDEPUZZLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F77AEF0)
+#define RPG_GAMECORE_FIVEDIMSIDEPUZZLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F77AD50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSidePuzzleConfig_TypeDefinitionIndex = 18722;
+	inline static constexpr unsigned int FiveDimSidePuzzleConfig_TypeDefinitionIndex = 19342;
 
 	class FiveDimSidePuzzleConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,11 +4,11 @@
 class JBFFCBPMKEF;
 namespace RPG::GameCore { class LevelGraphValueSource; }
 
-#define RPG_GAMECORE_LEVELGRAPHVALESOURCEEXTENSION_WRITETOCUSTOMDATA_OFFSET UNITYSDK_OFFSET(0xF1F2C30)
+#define RPG_GAMECORE_LEVELGRAPHVALESOURCEEXTENSION_WRITETOCUSTOMDATA_OFFSET UNITYSDK_OFFSET(0xFBBA570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGraphValeSourceExtension_TypeDefinitionIndex = 59004;
+	inline static constexpr unsigned int LevelGraphValeSourceExtension_TypeDefinitionIndex = 60135;
 
 	class LevelGraphValeSourceExtension : public ::System::Object
 	{

@@ -10,29 +10,29 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Immutable { template <typename T> class ImmutableHashSet_1; }
 
-#define HAMCAOCNLGB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16B19980)
-#define HAMCAOCNLGB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16B199C0)
-#define HAMCAOCNLGB___C__INIT_B__58_11_OFFSET UNITYSDK_OFFSET(0x16B19AB0)
-#define HAMCAOCNLGB___C__INIT_B__58_6_OFFSET UNITYSDK_OFFSET(0x16B199D0)
+#define HAMCAOCNLGB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17639B20)
+#define HAMCAOCNLGB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17639B60)
+#define HAMCAOCNLGB___C__INIT_B__58_11_OFFSET UNITYSDK_OFFSET(0x17639C50)
+#define HAMCAOCNLGB___C__INIT_B__58_6_OFFSET UNITYSDK_OFFSET(0x17639B70)
 
-inline static constexpr unsigned int HAMCAOCNLGB___c_TypeDefinitionIndex = 82318;
+inline static constexpr unsigned int HAMCAOCNLGB___c_TypeDefinitionIndex = 84229;
 
 	class HAMCAOCNLGB___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::IALBJEGDCFI*, ::R3::Observable_1<::NKIJFPHFJCO*>*>** StaticGet___9__58_11()
-		{
-			return (::System::Func_2<::IALBJEGDCFI*, ::R3::Observable_1<::NKIJFPHFJCO*>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x723D0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x723D8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76910);
+		}
+
+		static ::System::Func_2<::IALBJEGDCFI*, ::R3::Observable_1<::NKIJFPHFJCO*>*>** StaticGet___9__58_11()
+		{
+			return (::System::Func_2<::IALBJEGDCFI*, ::R3::Observable_1<::NKIJFPHFJCO*>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76918);
 		}
 
 		static ::System::Func_2<::DGHDHELLBBC*, ::System::Collections::Immutable::ImmutableHashSet_1<::UnityEngine::Vector2Int>*>** StaticGet___9__58_6()
 		{
-			return (::System::Func_2<::DGHDHELLBBC*, ::System::Collections::Immutable::ImmutableHashSet_1<::UnityEngine::Vector2Int>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x723E0);
+			return (::System::Func_2<::DGHDHELLBBC*, ::System::Collections::Immutable::ImmutableHashSet_1<::UnityEngine::Vector2Int>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76920);
 		}
 
 		static ::System::Void _cctor()

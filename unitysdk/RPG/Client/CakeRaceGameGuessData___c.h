@@ -5,25 +5,25 @@ namespace RPG::Client { class CakeRaceGameGuessCatData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_CAKERACEGAMEGUESSDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD27DD80)
-#define RPG_CLIENT_CAKERACEGAMEGUESSDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD27DDC0)
-#define RPG_CLIENT_CAKERACEGAMEGUESSDATA___C___INITCATDATALIST_B__16_0_OFFSET UNITYSDK_OFFSET(0xD27DDD0)
+#define RPG_CLIENT_CAKERACEGAMEGUESSDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDBB4C40)
+#define RPG_CLIENT_CAKERACEGAMEGUESSDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDBB4C80)
+#define RPG_CLIENT_CAKERACEGAMEGUESSDATA___C___INITCATDATALIST_B__16_0_OFFSET UNITYSDK_OFFSET(0xDBB4C90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceGameGuessData___c_TypeDefinitionIndex = 64479;
+	inline static constexpr unsigned int CakeRaceGameGuessData___c_TypeDefinitionIndex = 65661;
 
 	class CakeRaceGameGuessData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D450);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::CakeRaceGameGuessCatData*>** StaticGet___9__16_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::CakeRaceGameGuessCatData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5D458);
+			return (::System::Comparison_1<::RPG::Client::CakeRaceGameGuessCatData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E650);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E658);
 		}
 
 		static ::System::Void _cctor()

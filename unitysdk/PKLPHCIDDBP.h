@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/LCPNALBMKIB.h"
 
-#define PKLPHCIDDBP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC150F0)
-#define PKLPHCIDDBP_DANKHPIIDOH_OFFSET UNITYSDK_OFFSET(0xCC150B0)
+#define PKLPHCIDDBP_CTOR_OFFSET UNITYSDK_OFFSET(0xD43AA00)
+#define PKLPHCIDDBP_DANKHPIIDOH_OFFSET UNITYSDK_OFFSET(0xD43A9C0)
 
-inline static constexpr unsigned int PKLPHCIDDBP_TypeDefinitionIndex = 68111;
+inline static constexpr unsigned int PKLPHCIDDBP_TypeDefinitionIndex = 69303;
 
 	class PKLPHCIDDBP : public ::LCPNALBMKIB
 	{

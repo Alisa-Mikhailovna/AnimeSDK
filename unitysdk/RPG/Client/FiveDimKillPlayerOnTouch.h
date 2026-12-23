@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_FIVEDIMKILLPLAYERONTOUCH_CTOR_OFFSET UNITYSDK_OFFSET(0xD9A5BD0)
+#define RPG_CLIENT_FIVEDIMKILLPLAYERONTOUCH_CTOR_OFFSET UNITYSDK_OFFSET(0xE330EA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FiveDimKillPlayerOnTouch_TypeDefinitionIndex = 61682;
+	inline static constexpr unsigned int FiveDimKillPlayerOnTouch_TypeDefinitionIndex = 62836;
 
 	class FiveDimKillPlayerOnTouch : public ::UnityEngine::MonoBehaviour
 	{

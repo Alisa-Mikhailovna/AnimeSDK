@@ -5,25 +5,25 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_PROP_V470CURVEMOVEPUZZLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE830170)
-#define RPG_CLIENT_PROP_V470CURVEMOVEPUZZLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE8301B0)
-#define RPG_CLIENT_PROP_V470CURVEMOVEPUZZLE___C___BUILDALIASSPEEDPOINTS_B__21_0_OFFSET UNITYSDK_OFFSET(0xE8301C0)
+#define RPG_CLIENT_PROP_V470CURVEMOVEPUZZLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF1E5C60)
+#define RPG_CLIENT_PROP_V470CURVEMOVEPUZZLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF1E5CA0)
+#define RPG_CLIENT_PROP_V470CURVEMOVEPUZZLE___C___BUILDALIASSPEEDPOINTS_B__21_0_OFFSET UNITYSDK_OFFSET(0xF1E5CB0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int V470CurveMovePuzzle___c_TypeDefinitionIndex = 81687;
+	inline static constexpr unsigned int V470CurveMovePuzzle___c_TypeDefinitionIndex = 83592;
 
 	class V470CurveMovePuzzle___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::System::Object*>** StaticGet___9__21_0()
-		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x65720);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x65728);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x5EE00);
+		}
+
+		static ::System::Comparison_1<::System::Object*>** StaticGet___9__21_0()
+		{
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPG.Client.Prop", "<>c")->GetStaticField(0x5EE08);
 		}
 
 		static ::System::Void _cctor()

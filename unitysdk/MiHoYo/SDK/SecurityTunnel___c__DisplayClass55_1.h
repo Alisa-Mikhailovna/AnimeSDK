@@ -4,14 +4,13 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS55_1_CTOR_OFFSET UNITYSDK_OFFSET(0xB6AA8D0)
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS55_1__SAFEENQUEUECALLBACK_B__1_OFFSET UNITYSDK_OFFSET(0xB6AA8E0)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS55_1_CTOR_OFFSET UNITYSDK_OFFSET(0xB9E7460)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS55_1__SAFEENQUEUECALLBACK_B__1_OFFSET UNITYSDK_OFFSET(0xB9E7470)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass55_1_TypeDefinitionIndex = 47450;
+	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass55_1_TypeDefinitionIndex = 48282;
 
-	template <typename T>
 	class SecurityTunnel___c__DisplayClass55_1 : public ::System::Object
 	{
 	public:

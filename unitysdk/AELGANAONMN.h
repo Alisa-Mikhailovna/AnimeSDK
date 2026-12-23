@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AELGANAONMN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DE5B910)
-#define AELGANAONMN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE5BE90)
-#define AELGANAONMN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DE5BA80)
-#define AELGANAONMN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DE5B3C0)
-#define AELGANAONMN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DE5B650)
-#define AELGANAONMN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DE5BB20)
-#define AELGANAONMN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DE5BB70)
-#define AELGANAONMN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DE5B950)
-#define AELGANAONMN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DE5B5F0)
-#define AELGANAONMN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DE5B7C0)
-#define AELGANAONMN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DE5B9E0)
-#define AELGANAONMN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DE5B340)
+#define AELGANAONMN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ECC49D0)
+#define AELGANAONMN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ECC4F50)
+#define AELGANAONMN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ECC4B40)
+#define AELGANAONMN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ECC4480)
+#define AELGANAONMN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ECC4710)
+#define AELGANAONMN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ECC4BE0)
+#define AELGANAONMN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ECC4C30)
+#define AELGANAONMN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ECC4A10)
+#define AELGANAONMN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ECC46B0)
+#define AELGANAONMN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ECC4880)
+#define AELGANAONMN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ECC4AA0)
+#define AELGANAONMN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ECC4400)
 
-inline static constexpr unsigned int AELGANAONMN_TypeDefinitionIndex = 12976;
+inline static constexpr unsigned int AELGANAONMN_TypeDefinitionIndex = 13342;
 
 	class AELGANAONMN : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0x2C380);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::BookSeriesWorldConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::BookSeriesWorldConfigRow*>**)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0x2C388);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0x350D0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0x2C390);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0x350D8);
 		}
 
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::BookSeriesWorldConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0x9190);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::BookSeriesWorldConfigRow*>**)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0x350E0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0x9191);
+			return (::System::Boolean*)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0xC9C0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "AELGANAONMN")->GetStaticField(0xC9C1);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define CEFOCMCFGBK_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F14F0)
+#define CEFOCMCFGBK_CTOR_OFFSET UNITYSDK_OFFSET(0xDB110A0)
 
-inline static constexpr unsigned int CEFOCMCFGBK_TypeDefinitionIndex = 80466;
+inline static constexpr unsigned int CEFOCMCFGBK_TypeDefinitionIndex = 82047;
 
 	class CEFOCMCFGBK : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 class IRI_ModuleCustomData;
 
-#define IRI_REFCUSTOMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xB86C3F0)
+#define IRI_REFCUSTOMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF40900)
 
-inline static constexpr unsigned int IRI_RefCustomData_TypeDefinitionIndex = 48210;
+inline static constexpr unsigned int IRI_RefCustomData_TypeDefinitionIndex = 49056;
 
 	class IRI_RefCustomData : public ::UnityEngine::MonoBehaviour
 	{

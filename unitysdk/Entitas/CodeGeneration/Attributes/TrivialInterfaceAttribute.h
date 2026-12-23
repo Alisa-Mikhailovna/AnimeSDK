@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define ENTITAS_CODEGENERATION_ATTRIBUTES_TRIVIALINTERFACEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1759C8E0)
+#define ENTITAS_CODEGENERATION_ATTRIBUTES_TRIVIALINTERFACEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96380)
 
 namespace Entitas::CodeGeneration::Attributes
 {
-	inline static constexpr unsigned int TrivialInterfaceAttribute_TypeDefinitionIndex = 10096;
+	inline static constexpr unsigned int TrivialInterfaceAttribute_TypeDefinitionIndex = 10225;
 
 	class TrivialInterfaceAttribute : public ::System::Attribute
 	{

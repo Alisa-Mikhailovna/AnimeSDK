@@ -5,35 +5,35 @@ class EGBIFFCBKEH;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define LAMOJOPDBDI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D6EF930)
-#define LAMOJOPDBDI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6EF970)
-#define LAMOJOPDBDI___C__SORTEXAM_B__0_0_OFFSET UNITYSDK_OFFSET(0x1D6EF980)
-#define LAMOJOPDBDI___C__SORTEXAM_B__0_1_OFFSET UNITYSDK_OFFSET(0x1D6EF9A0)
-#define LAMOJOPDBDI___C__SORTEXAM_B__0_2_OFFSET UNITYSDK_OFFSET(0x1D6EF9C0)
+#define LAMOJOPDBDI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5328C0)
+#define LAMOJOPDBDI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E532900)
+#define LAMOJOPDBDI___C__SORTEXAM_B__0_0_OFFSET UNITYSDK_OFFSET(0x1E532910)
+#define LAMOJOPDBDI___C__SORTEXAM_B__0_1_OFFSET UNITYSDK_OFFSET(0x1E532930)
+#define LAMOJOPDBDI___C__SORTEXAM_B__0_2_OFFSET UNITYSDK_OFFSET(0x1E532950)
 
-inline static constexpr unsigned int LAMOJOPDBDI___c_TypeDefinitionIndex = 42873;
+inline static constexpr unsigned int LAMOJOPDBDI___c_TypeDefinitionIndex = 43518;
 
 	class LAMOJOPDBDI___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::EGBIFFCBKEH*, ::System::UInt32>** StaticGet___9__0_2()
+		{
+			return (::System::Func_2<::EGBIFFCBKEH*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55AF0);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11290);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55AF8);
 		}
 
 		static ::System::Func_2<::EGBIFFCBKEH*, ::System::UInt32>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::EGBIFFCBKEH*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11298);
+			return (::System::Func_2<::EGBIFFCBKEH*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55B00);
 		}
 
 		static ::System::Func_2<::EGBIFFCBKEH*, ::System::Boolean>** StaticGet___9__0_1()
 		{
-			return (::System::Func_2<::EGBIFFCBKEH*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x112A0);
-		}
-
-		static ::System::Func_2<::EGBIFFCBKEH*, ::System::UInt32>** StaticGet___9__0_2()
-		{
-			return (::System::Func_2<::EGBIFFCBKEH*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x112A8);
+			return (::System::Func_2<::EGBIFFCBKEH*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55B08);
 		}
 
 		static ::System::Void _cctor()

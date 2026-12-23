@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK { class ConfigIniModel; }
 
-#define MIHOYO_SDK_CONFIGINIUTIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDD7DA0)
-#define MIHOYO_SDK_CONFIGINIUTIL_LOADCONFIGINI_OFFSET UNITYSDK_OFFSET(0x1CDD7530)
+#define MIHOYO_SDK_CONFIGINIUTIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF66E0)
+#define MIHOYO_SDK_CONFIGINIUTIL_LOADCONFIGINI_OFFSET UNITYSDK_OFFSET(0x1DBF5E70)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfigIniUtil_TypeDefinitionIndex = 7985;
+	inline static constexpr unsigned int ConfigIniUtil_TypeDefinitionIndex = 8028;
 
 	class ConfigIniUtil : public ::System::Object
 	{

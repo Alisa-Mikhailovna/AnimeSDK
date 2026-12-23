@@ -4,9 +4,9 @@
 class IHCCOKDAFNE;
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define IEAIEOGFNOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCC070)
+#define IEAIEOGFNOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3FAE0)
 
-inline static constexpr unsigned int IEAIEOGFNOG_TypeDefinitionIndex = 42939;
+inline static constexpr unsigned int IEAIEOGFNOG_TypeDefinitionIndex = 43585;
 
 	class IEAIEOGFNOG : public ::System::Object
 	{

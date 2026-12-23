@@ -4,10 +4,10 @@
 class JEBPFBNCALB;
 namespace System { class Action; }
 
-#define JEBPFBNCALB___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6E5720)
-#define JEBPFBNCALB___C__DISPLAYCLASS7_0__SUBSCRIBE_B__0_OFFSET UNITYSDK_OFFSET(0x1D6E5730)
+#define JEBPFBNCALB___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5286A0)
+#define JEBPFBNCALB___C__DISPLAYCLASS7_0__SUBSCRIBE_B__0_OFFSET UNITYSDK_OFFSET(0x1E5286B0)
 
-inline static constexpr unsigned int JEBPFBNCALB___c__DisplayClass7_0_TypeDefinitionIndex = 42816;
+inline static constexpr unsigned int JEBPFBNCALB___c__DisplayClass7_0_TypeDefinitionIndex = 43461;
 
 	class JEBPFBNCALB___c__DisplayClass7_0 : public ::System::Object
 	{

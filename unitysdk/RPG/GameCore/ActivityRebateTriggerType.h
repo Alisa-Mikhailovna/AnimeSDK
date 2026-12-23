@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityRebateTriggerType_TypeDefinitionIndex = 12395;
+	inline static constexpr unsigned int ActivityRebateTriggerType_TypeDefinitionIndex = 12760;
 
 	enum class ActivityRebateTriggerType : ::System::Int32
 	{

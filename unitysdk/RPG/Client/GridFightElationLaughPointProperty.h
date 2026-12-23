@@ -15,58 +15,58 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_CCTOR_OFFSET UNITYSDK_OFFSET(0xDABF2F0)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xDABF1D0)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETBASEVALUE_OFFSET UNITYSDK_OFFSET(0xDABEE20)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETEXTRAEFFECTID_OFFSET UNITYSDK_OFFSET(0xDABF140)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTYFACTORCOUNT_OFFSET UNITYSDK_OFFSET(0xDABEA20)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTYFACTORTYPE_OFFSET UNITYSDK_OFFSET(0xDABEB60)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0xDABE940)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0xDABE8A0)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTY_OFFSET UNITYSDK_OFFSET(0xDABE7B0)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GET_DETAILPROPERTYCOUNT_OFFSET UNITYSDK_OFFSET(0xDABE700)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GET_OVERVIEWPROPERTYCOUNT_OFFSET UNITYSDK_OFFSET(0xDABE650)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GET_PROPERTYMAP_OFFSET UNITYSDK_OFFSET(0xDABF1C0)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_ISENHANCEPROPERTY_OFFSET UNITYSDK_OFFSET(0xDABF080)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_SETUPTRAIT_OFFSET UNITYSDK_OFFSET(0xDABDF60)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_UPDATE_OFFSET UNITYSDK_OFFSET(0xDABE0E0)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY__GETABILITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0xDABEFA0)
-#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY__GETFINALVALUE_OFFSET UNITYSDK_OFFSET(0xDABEC70)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_CCTOR_OFFSET UNITYSDK_OFFSET(0xE447D10)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xE447BF0)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETBASEVALUE_OFFSET UNITYSDK_OFFSET(0xE447840)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETEXTRAEFFECTID_OFFSET UNITYSDK_OFFSET(0xE447B60)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTYFACTORCOUNT_OFFSET UNITYSDK_OFFSET(0xE447440)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTYFACTORTYPE_OFFSET UNITYSDK_OFFSET(0xE447580)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0xE447360)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0xE4472C0)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GETPROPERTY_OFFSET UNITYSDK_OFFSET(0xE4471D0)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GET_DETAILPROPERTYCOUNT_OFFSET UNITYSDK_OFFSET(0xE447120)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GET_OVERVIEWPROPERTYCOUNT_OFFSET UNITYSDK_OFFSET(0xE447070)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_GET_PROPERTYMAP_OFFSET UNITYSDK_OFFSET(0xE447BE0)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_ISENHANCEPROPERTY_OFFSET UNITYSDK_OFFSET(0xE447AA0)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_SETUPTRAIT_OFFSET UNITYSDK_OFFSET(0xE4469A0)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY_UPDATE_OFFSET UNITYSDK_OFFSET(0xE446B20)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY__GETABILITYCOMPONENT_OFFSET UNITYSDK_OFFSET(0xE4479C0)
+#define RPG_CLIENT_GRIDFIGHTELATIONLAUGHPOINTPROPERTY__GETFINALVALUE_OFFSET UNITYSDK_OFFSET(0xE447690)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightElationLaughPointProperty_TypeDefinitionIndex = 67195;
+	inline static constexpr unsigned int GridFightElationLaughPointProperty_TypeDefinitionIndex = 68387;
 
 	class GridFightElationLaughPointProperty : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::FixPoint>* _PropertyMap_k__BackingField; // 0x10
-		::IIHGOLOEGHC* _FormulaContext; // 0x18
-		::RPG::Client::GridFightTraitElationLaughPointEffect* _Effect; // 0x20
-		::NFMGBKNCDLK* _StarModifierSource; // 0x28
-		static ::System::Collections::Generic::HashSet_1<::RPG::GameCore::AvatarPropertyType>** StaticGet__ExtraPropertyTypes()
-		{
-			return (::System::Collections::Generic::HashSet_1<::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x6D6E0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AvatarPropertyType, ::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>*>** StaticGet__FactorTypes()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AvatarPropertyType, ::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>*>**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x6D6E8);
-		}
-
+		::NFMGBKNCDLK* _StarModifierSource; // 0x10
+		::RPG::Client::GridFightTraitElationLaughPointEffect* _Effect; // 0x18
+		::IIHGOLOEGHC* _FormulaContext; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::FixPoint>* _PropertyMap_k__BackingField; // 0x28
 		static ::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>** StaticGet__DetailPropertyTypes()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x6D6F0);
+			return (::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x76720);
 		}
 
 		static ::CIADJCABOFD** StaticGet__Calculator()
 		{
-			return (::CIADJCABOFD**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x6D6F8);
+			return (::CIADJCABOFD**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x76728);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AvatarPropertyType, ::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>*>** StaticGet__FactorTypes()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::AvatarPropertyType, ::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>*>**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x76730);
+		}
+
+		static ::System::Collections::Generic::HashSet_1<::RPG::GameCore::AvatarPropertyType>** StaticGet__ExtraPropertyTypes()
+		{
+			return (::System::Collections::Generic::HashSet_1<::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x76738);
 		}
 
 		static ::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>** StaticGet__OverviewPropertyTypes()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x6D700);
+			return (::System::Collections::Generic::List_1<::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("RPG.Client", "GridFightElationLaughPointProperty")->GetStaticField(0x76740);
 		}
 
 		::System::Void _ctor()

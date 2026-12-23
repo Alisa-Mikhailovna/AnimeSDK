@@ -4,18 +4,18 @@
 class INHMDFDBGCL;
 namespace System { class Object; }
 
-#define INHMDFDBGCL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9CB750)
-#define INHMDFDBGCL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CB790)
-#define INHMDFDBGCL___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F9CB7A0)
+#define INHMDFDBGCL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208A4090)
+#define INHMDFDBGCL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208A40D0)
+#define INHMDFDBGCL___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x208A40E0)
 
-inline static constexpr unsigned int INHMDFDBGCL___c_TypeDefinitionIndex = 25587;
+inline static constexpr unsigned int INHMDFDBGCL___c_TypeDefinitionIndex = 26245;
 
 	class INHMDFDBGCL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56CE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D260);
 		}
 
 		static ::System::Void _cctor()

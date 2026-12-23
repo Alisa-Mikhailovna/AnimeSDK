@@ -4,19 +4,22 @@
 namespace RPG::GameCore { class SpritePreset; }
 namespace System { class String; }
 
-#define BCIIIJAPEMN_AEBDDMOIFEP_OFFSET UNITYSDK_OFFSET(0x170A2F60)
-#define BCIIIJAPEMN_CTOR_OFFSET UNITYSDK_OFFSET(0x170A31A0)
-#define BCIIIJAPEMN_JEHDGCMDDBC_OFFSET UNITYSDK_OFFSET(0x170A2CF0)
-#define BCIIIJAPEMN_NDNOIBMCAAG_OFFSET UNITYSDK_OFFSET(0x170A3060)
-#define BCIIIJAPEMN_NIGMOFOLENC_OFFSET UNITYSDK_OFFSET(0x170A2FF0)
-#define BCIIIJAPEMN_POCPBOGGOFD_OFFSET UNITYSDK_OFFSET(0x170A2E50)
+#define BCIIIJAPEMN_AEBDDMOIFEP_OFFSET UNITYSDK_OFFSET(0xBB0B630)
+#define BCIIIJAPEMN_BOHCJKBCHFN_OFFSET UNITYSDK_OFFSET(0xBB0BAD0)
+#define BCIIIJAPEMN_CTOR_OFFSET UNITYSDK_OFFSET(0xBB0BB40)
+#define BCIIIJAPEMN_DDDDIHDJOBG_OFFSET UNITYSDK_OFFSET(0xBB0B910)
+#define BCIIIJAPEMN_JEHDGCMDDBC_OFFSET UNITYSDK_OFFSET(0xBB0B360)
+#define BCIIIJAPEMN_NDNOIBMCAAG_OFFSET UNITYSDK_OFFSET(0xBB0B730)
+#define BCIIIJAPEMN_NIGMOFOLENC_OFFSET UNITYSDK_OFFSET(0xBB0B6C0)
+#define BCIIIJAPEMN_PCPDEOEIMBM_OFFSET UNITYSDK_OFFSET(0xBB0B870)
+#define BCIIIJAPEMN_POCPBOGGOFD_OFFSET UNITYSDK_OFFSET(0xBB0B520)
 
-inline static constexpr unsigned int BCIIIJAPEMN_TypeDefinitionIndex = 70981;
+inline static constexpr unsigned int BCIIIJAPEMN_TypeDefinitionIndex = 72186;
 
 	class BCIIIJAPEMN : public ::System::Object
 	{
 	public:
-		// static const ::System::String* INGDEEGMFHD; // 0x0
+		// static const ::System::String* KAPDGCPIDJE; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCIIIJAPEMN_CTOR_OFFSET))(this);
@@ -45,6 +48,21 @@ inline static constexpr unsigned int BCIIIJAPEMN_TypeDefinitionIndex = 70981;
 		static ::System::String* POCPBOGGOFD(::System::String* a1)
 		{
 			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + BCIIIJAPEMN_POCPBOGGOFD_OFFSET))(a1);
+		}
+
+		static ::System::String* PCPDEOEIMBM(::System::String* a1, ::System::String* a2)
+		{
+			return ((::System::String*(*)(::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + BCIIIJAPEMN_PCPDEOEIMBM_OFFSET))(a1, a2);
+		}
+
+		static ::System::String* DDDDIHDJOBG(::System::String* a1)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + BCIIIJAPEMN_DDDDIHDJOBG_OFFSET))(a1);
+		}
+
+		static ::System::String* BOHCJKBCHFN(::System::String* a1)
+		{
+			return ((::System::String*(*)(::System::String*))((::PBYTE)hIl2Cpp + BCIIIJAPEMN_BOHCJKBCHFN_OFFSET))(a1);
 		}
 
 	};

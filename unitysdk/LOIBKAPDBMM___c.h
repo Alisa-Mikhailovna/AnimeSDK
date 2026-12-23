@@ -4,18 +4,18 @@
 class LOIBKAPDBMM;
 namespace System { class Object; }
 
-#define LOIBKAPDBMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCE5A70)
-#define LOIBKAPDBMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE5AB0)
-#define LOIBKAPDBMM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FCE5AC0)
+#define LOIBKAPDBMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BC5580)
+#define LOIBKAPDBMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BC55C0)
+#define LOIBKAPDBMM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20BC55D0)
 
-inline static constexpr unsigned int LOIBKAPDBMM___c_TypeDefinitionIndex = 27929;
+inline static constexpr unsigned int LOIBKAPDBMM___c_TypeDefinitionIndex = 28647;
 
 	class LOIBKAPDBMM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45D10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28070);
 		}
 
 		static ::System::Void _cctor()

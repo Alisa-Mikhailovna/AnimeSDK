@@ -3,7 +3,7 @@
 
 namespace IRIClusterBuilder::Test
 {
-	inline static constexpr unsigned int IRICarTestManager_EPositionMode_TypeDefinitionIndex = 48792;
+	inline static constexpr unsigned int IRICarTestManager_EPositionMode_TypeDefinitionIndex = 49641;
 
 	enum class IRICarTestManager_EPositionMode : ::System::Int32
 	{

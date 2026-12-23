@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Events/UnityEvent.h"
 
-#define RPG_CLIENT_COLLIDERBUTTON_VOIDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xD500F90)
+#define RPG_CLIENT_COLLIDERBUTTON_VOIDEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDE3C500)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ColliderButton_VoidEvent_TypeDefinitionIndex = 74596;
+	inline static constexpr unsigned int ColliderButton_VoidEvent_TypeDefinitionIndex = 75808;
 
 	class ColliderButton_VoidEvent : public ::UnityEngine::Events::UnityEvent
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsSplitDamage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ENFCFMOFDHA_CTOR_OFFSET UNITYSDK_OFFSET(0x164BAF00)
-#define ENFCFMOFDHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164BAF30)
+#define ENFCFMOFDHA_CTOR_OFFSET UNITYSDK_OFFSET(0x16F80BC0)
+#define ENFCFMOFDHA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F80BF0)
 
-inline static constexpr unsigned int ENFCFMOFDHA_TypeDefinitionIndex = 55850;
+inline static constexpr unsigned int ENFCFMOFDHA_TypeDefinitionIndex = 56979;
 
 	class ENFCFMOFDHA
 	{

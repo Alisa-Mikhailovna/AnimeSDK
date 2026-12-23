@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/TurnState.h"
 #include "unitysdk/System/Object.h"
 
-#define DFJOJJKDIGH_CTOR_OFFSET UNITYSDK_OFFSET(0xF191730)
+#define DFJOJJKDIGH_CTOR_OFFSET UNITYSDK_OFFSET(0xFE1D080)
 
-inline static constexpr unsigned int DFJOJJKDIGH_TypeDefinitionIndex = 83378;
+inline static constexpr unsigned int DFJOJJKDIGH_TypeDefinitionIndex = 85305;
 
 	class DFJOJJKDIGH : public ::System::Object
 	{

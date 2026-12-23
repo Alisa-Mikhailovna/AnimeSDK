@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ForceKillValueType_TypeDefinitionIndex = 18406;
+	inline static constexpr unsigned int ForceKillValueType_TypeDefinitionIndex = 19026;
 
 	enum class ForceKillValueType : ::System::Int32
 	{

@@ -10,37 +10,37 @@ namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_HELIOBUSMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD52B50)
-#define RPG_CLIENT_HELIOBUSMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDD52B80)
-#define RPG_CLIENT_HELIOBUSMODULE___C___INITHELIOBUSSKILLDATA_B__66_0_OFFSET UNITYSDK_OFFSET(0xDD52B90)
-#define RPG_CLIENT_HELIOBUSMODULE___C___PREPAREMAINMISSIONDATA_B__97_0_OFFSET UNITYSDK_OFFSET(0xDD52BE0)
-#define RPG_CLIENT_HELIOBUSMODULE___C___PREPAREMAINMISSIONDATA_B__97_1_OFFSET UNITYSDK_OFFSET(0xDD52BF0)
+#define RPG_CLIENT_HELIOBUSMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6F55D0)
+#define RPG_CLIENT_HELIOBUSMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE6F5600)
+#define RPG_CLIENT_HELIOBUSMODULE___C___INITHELIOBUSSKILLDATA_B__66_0_OFFSET UNITYSDK_OFFSET(0xE6F5610)
+#define RPG_CLIENT_HELIOBUSMODULE___C___PREPAREMAINMISSIONDATA_B__97_0_OFFSET UNITYSDK_OFFSET(0xE6F5660)
+#define RPG_CLIENT_HELIOBUSMODULE___C___PREPAREMAINMISSIONDATA_B__97_1_OFFSET UNITYSDK_OFFSET(0xE6F5670)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HeliobusModule___c_TypeDefinitionIndex = 67586;
+	inline static constexpr unsigned int HeliobusModule___c_TypeDefinitionIndex = 68778;
 
 	class HeliobusModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__97_1()
-		{
-			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BED0);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::HeliobusSkillData*>** StaticGet___9__66_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::HeliobusSkillData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BED8);
+			return (::System::Comparison_1<::RPG::Client::HeliobusSkillData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x299C0);
 		}
 
-		static ::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::MainMissionData*>*>** StaticGet___9__97_0()
+		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__97_1()
 		{
-			return (::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::MainMissionData*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BEE0);
+			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x299C8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BEE8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x299D0);
+		}
+
+		static ::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::MainMissionData*>*>** StaticGet___9__97_0()
+		{
+			return (::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::MainMissionData*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x299D8);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class EGDFPDHNOKO;
 namespace System { class Object; }
 
-#define EGDFPDHNOKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F575980)
-#define EGDFPDHNOKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5759C0)
-#define EGDFPDHNOKO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5759D0)
+#define EGDFPDHNOKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204459B0)
+#define EGDFPDHNOKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204459F0)
+#define EGDFPDHNOKO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20445A00)
 
-inline static constexpr unsigned int EGDFPDHNOKO___c_TypeDefinitionIndex = 31160;
+inline static constexpr unsigned int EGDFPDHNOKO___c_TypeDefinitionIndex = 31918;
 
 	class EGDFPDHNOKO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52F90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32810);
 		}
 
 		static ::System::Void _cctor()

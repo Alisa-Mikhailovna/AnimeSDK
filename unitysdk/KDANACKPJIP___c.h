@@ -4,18 +4,18 @@
 class KDANACKPJIP;
 namespace System { class Object; }
 
-#define KDANACKPJIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB12F70)
-#define KDANACKPJIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB12FA0)
-#define KDANACKPJIP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FB12FB0)
+#define KDANACKPJIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209EDD00)
+#define KDANACKPJIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209EDD30)
+#define KDANACKPJIP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x209EDD40)
 
-inline static constexpr unsigned int KDANACKPJIP___c_TypeDefinitionIndex = 29024;
+inline static constexpr unsigned int KDANACKPJIP___c_TypeDefinitionIndex = 29784;
 
 	class KDANACKPJIP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50990);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FBB0);
 		}
 
 		static ::System::Void _cctor()

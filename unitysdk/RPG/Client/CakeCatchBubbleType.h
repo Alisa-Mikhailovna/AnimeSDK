@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeCatchBubbleType_TypeDefinitionIndex = 64401;
+	inline static constexpr unsigned int CakeCatchBubbleType_TypeDefinitionIndex = 65579;
 
 	enum class CakeCatchBubbleType : ::System::Int32
 	{

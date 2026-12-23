@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityLodTemplateName_TypeDefinitionIndex = 10505;
+	inline static constexpr unsigned int EntityLodTemplateName_TypeDefinitionIndex = 10796;
 
 	enum class EntityLodTemplateName : ::System::Int32
 	{

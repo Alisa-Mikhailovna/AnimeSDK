@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IBJPMEHJNMA_EnterBattlePriority_TypeDefinitionIndex = 56951;
+inline static constexpr unsigned int IBJPMEHJNMA_EnterBattlePriority_TypeDefinitionIndex = 58080;
 
 	enum class IBJPMEHJNMA_EnterBattlePriority : ::System::Int32
 	{

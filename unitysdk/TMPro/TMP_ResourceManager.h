@@ -7,38 +7,38 @@ namespace TMPro { class TMP_FontAsset; }
 namespace TMPro { class TMP_ResourceManager; }
 namespace TMPro { class TMP_Settings; }
 
-#define TMPRO_TMP_RESOURCEMANAGER_ADDFONTASSET_OFFSET UNITYSDK_OFFSET(0x205CEF10)
-#define TMPRO_TMP_RESOURCEMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x205CED20)
-#define TMPRO_TMP_RESOURCEMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0x205CEE10)
-#define TMPRO_TMP_RESOURCEMANAGER_GETTEXTSETTINGS_OFFSET UNITYSDK_OFFSET(0x205CEE20)
-#define TMPRO_TMP_RESOURCEMANAGER_REBUILDFONTASSETCACHE_OFFSET UNITYSDK_OFFSET(0x205CF1B0)
-#define TMPRO_TMP_RESOURCEMANAGER_TRYGETFONTASSET_OFFSET UNITYSDK_OFFSET(0x205CF0D0)
+#define TMPRO_TMP_RESOURCEMANAGER_ADDFONTASSET_OFFSET UNITYSDK_OFFSET(0x214C6740)
+#define TMPRO_TMP_RESOURCEMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x214C6550)
+#define TMPRO_TMP_RESOURCEMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0x214C6640)
+#define TMPRO_TMP_RESOURCEMANAGER_GETTEXTSETTINGS_OFFSET UNITYSDK_OFFSET(0x214C6650)
+#define TMPRO_TMP_RESOURCEMANAGER_REBUILDFONTASSETCACHE_OFFSET UNITYSDK_OFFSET(0x214C69E0)
+#define TMPRO_TMP_RESOURCEMANAGER_TRYGETFONTASSET_OFFSET UNITYSDK_OFFSET(0x214C6900)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_ResourceManager_TypeDefinitionIndex = 45697;
+	inline static constexpr unsigned int TMP_ResourceManager_TypeDefinitionIndex = 46525;
 
 	class TMP_ResourceManager : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::TMPro::TMP_FontAsset*>** StaticGet_s_FontAssetReferenceLookup()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::TMPro::TMP_FontAsset*>**)UnitySDK::FromName("TMPro", "TMP_ResourceManager")->GetStaticField(0x6AD40);
-		}
-
-		static ::System::Collections::Generic::List_1<::TMPro::TMP_FontAsset*>** StaticGet_s_FontAssetReferences()
-		{
-			return (::System::Collections::Generic::List_1<::TMPro::TMP_FontAsset*>**)UnitySDK::FromName("TMPro", "TMP_ResourceManager")->GetStaticField(0x6AD48);
-		}
-
 		static ::TMPro::TMP_Settings** StaticGet_s_TextSettings()
 		{
-			return (::TMPro::TMP_Settings**)UnitySDK::FromName("TMPro", "TMP_ResourceManager")->GetStaticField(0x6AD50);
+			return (::TMPro::TMP_Settings**)UnitySDK::FromName("TMPro", "TMP_ResourceManager")->GetStaticField(0x4A560);
 		}
 
 		static ::TMPro::TMP_ResourceManager** StaticGet_s_instance()
 		{
-			return (::TMPro::TMP_ResourceManager**)UnitySDK::FromName("TMPro", "TMP_ResourceManager")->GetStaticField(0x6AD58);
+			return (::TMPro::TMP_ResourceManager**)UnitySDK::FromName("TMPro", "TMP_ResourceManager")->GetStaticField(0x4A568);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::TMPro::TMP_FontAsset*>** StaticGet_s_FontAssetReferenceLookup()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::TMPro::TMP_FontAsset*>**)UnitySDK::FromName("TMPro", "TMP_ResourceManager")->GetStaticField(0x4A570);
+		}
+
+		static ::System::Collections::Generic::List_1<::TMPro::TMP_FontAsset*>** StaticGet_s_FontAssetReferences()
+		{
+			return (::System::Collections::Generic::List_1<::TMPro::TMP_FontAsset*>**)UnitySDK::FromName("TMPro", "TMP_ResourceManager")->GetStaticField(0x4A578);
 		}
 
 		static ::System::Void _cctor()

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ActiveTemplateVirtualCamera; }
 namespace RPG::GameCore { class DynamicString; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVETEMPLATEVIRTUALCAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E559780)
-#define RPG_GAMECORE_ACTIVETEMPLATEVIRTUALCAMERA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E559790)
-#define RPG_GAMECORE_ACTIVETEMPLATEVIRTUALCAMERA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E559740)
+#define RPG_GAMECORE_ACTIVETEMPLATEVIRTUALCAMERA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3F4160)
+#define RPG_GAMECORE_ACTIVETEMPLATEVIRTUALCAMERA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F3F4170)
+#define RPG_GAMECORE_ACTIVETEMPLATEVIRTUALCAMERA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3F4120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActiveTemplateVirtualCamera_TypeDefinitionIndex = 21164;
+	inline static constexpr unsigned int ActiveTemplateVirtualCamera_TypeDefinitionIndex = 21811;
 
 	class ActiveTemplateVirtualCamera : public ::RPG::GameCore::TaskConfig
 	{

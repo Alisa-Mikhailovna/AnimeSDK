@@ -6,10 +6,10 @@ namespace System { class String; }
 namespace System::Net { class IPAddress; }
 namespace System::Net { class IPHostEntry; }
 
-#define SYSTEM_NET_NCLUTILITIES_GETLOCALHOST_OFFSET UNITYSDK_OFFSET(0x2031BDD0)
-#define SYSTEM_NET_NCLUTILITIES_GET_LOCALADDRESSESLOCK_OFFSET UNITYSDK_OFFSET(0x2031BDF0)
-#define SYSTEM_NET_NCLUTILITIES_GET_LOCALADDRESSES_OFFSET UNITYSDK_OFFSET(0x2031B980)
-#define SYSTEM_NET_NCLUTILITIES_ISADDRESSLOCAL_OFFSET UNITYSDK_OFFSET(0x2031B900)
+#define SYSTEM_NET_NCLUTILITIES_GETLOCALHOST_OFFSET UNITYSDK_OFFSET(0x21216BF0)
+#define SYSTEM_NET_NCLUTILITIES_GET_LOCALADDRESSESLOCK_OFFSET UNITYSDK_OFFSET(0x21216C10)
+#define SYSTEM_NET_NCLUTILITIES_GET_LOCALADDRESSES_OFFSET UNITYSDK_OFFSET(0x212167A0)
+#define SYSTEM_NET_NCLUTILITIES_ISADDRESSLOCAL_OFFSET UNITYSDK_OFFSET(0x21216720)
 
 namespace System::Net
 {
@@ -18,19 +18,19 @@ namespace System::Net
 	class NclUtilities : public ::System::Object
 	{
 	public:
+		static ::Il2CppArray<::System::Net::IPAddress*>** StaticGet__LocalAddresses()
+		{
+			return (::Il2CppArray<::System::Net::IPAddress*>**)UnitySDK::FromName("System.Net", "NclUtilities")->GetStaticField(0x44DF0);
+		}
+
 		static ::System::String** StaticGet__LocalDomainName()
 		{
-			return (::System::String**)UnitySDK::FromName("System.Net", "NclUtilities")->GetStaticField(0x329D0);
+			return (::System::String**)UnitySDK::FromName("System.Net", "NclUtilities")->GetStaticField(0x44DF8);
 		}
 
 		static ::System::Object** StaticGet__LocalAddressesLock()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Net", "NclUtilities")->GetStaticField(0x329D8);
-		}
-
-		static ::Il2CppArray<::System::Net::IPAddress*>** StaticGet__LocalAddresses()
-		{
-			return (::Il2CppArray<::System::Net::IPAddress*>**)UnitySDK::FromName("System.Net", "NclUtilities")->GetStaticField(0x329E0);
+			return (::System::Object**)UnitySDK::FromName("System.Net", "NclUtilities")->GetStaticField(0x44E00);
 		}
 
 		static ::System::Boolean IsAddressLocal(::System::Net::IPAddress* a1)

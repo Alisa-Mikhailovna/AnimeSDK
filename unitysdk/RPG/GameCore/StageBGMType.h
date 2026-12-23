@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageBGMType_TypeDefinitionIndex = 25305;
+	inline static constexpr unsigned int StageBGMType_TypeDefinitionIndex = 25962;
 
 	enum class StageBGMType : ::System::Int32
 	{

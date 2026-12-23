@@ -6,16 +6,16 @@ class KNFCEJEJINK;
 namespace RPG::GameCore { class ChimeraDuelPlayEyeAnimationNode; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LCCKANIHNJM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA4AF0)
-#define LCCKANIHNJM_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xBEA4A50)
+#define LCCKANIHNJM_CTOR_OFFSET UNITYSDK_OFFSET(0xC5EA550)
+#define LCCKANIHNJM_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xC5EA4B0)
 
-inline static constexpr unsigned int LCCKANIHNJM_TypeDefinitionIndex = 80427;
+inline static constexpr unsigned int LCCKANIHNJM_TypeDefinitionIndex = 82008;
 
 	class LCCKANIHNJM : public ::HBLDGJCDJPF
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Int32>* KPJHIOKBJEI; // 0x10
-		::RPG::GameCore::ChimeraDuelPlayEyeAnimationNode* EABKOHGCHFP; // 0x18
+		::RPG::GameCore::ChimeraDuelPlayEyeAnimationNode* EABKOHGCHFP; // 0x10
+		::System::Collections::Generic::List_1<::System::Int32>* KPJHIOKBJEI; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LCCKANIHNJM_CTOR_OFFSET))(this);

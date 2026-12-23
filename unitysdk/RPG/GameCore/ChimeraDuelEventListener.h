@@ -7,12 +7,12 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace RPG::GameCore { class BaseChimeraDuelValueGetter; }
 namespace RPG::GameCore { class ChimeraDuelEventListener; }
 
-#define RPG_GAMECORE_CHIMERADUELEVENTLISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B18B0)
-#define RPG_GAMECORE_CHIMERADUELEVENTLISTENER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7B1700)
+#define RPG_GAMECORE_CHIMERADUELEVENTLISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6600D0)
+#define RPG_GAMECORE_CHIMERADUELEVENTLISTENER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F65FF20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelEventListener_TypeDefinitionIndex = 16180;
+	inline static constexpr unsigned int ChimeraDuelEventListener_TypeDefinitionIndex = 16550;
 
 	class ChimeraDuelEventListener : public ::RPG::GameCore::JsonConfig
 	{

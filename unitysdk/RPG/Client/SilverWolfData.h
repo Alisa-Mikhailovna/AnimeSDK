@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_SILVERWOLFDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEB2E810)
+#define RPG_CLIENT_SILVERWOLFDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4E8940)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SilverWolfData_TypeDefinitionIndex = 69901;
+	inline static constexpr unsigned int SilverWolfData_TypeDefinitionIndex = 71103;
 
 	class SilverWolfData : public ::System::Object
 	{

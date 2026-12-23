@@ -3,27 +3,27 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK { class MiHoYoSDKMainThreadChecker; }
 
-#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_CCTOR_OFFSET UNITYSDK_OFFSET(0xB634770)
-#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB634640)
-#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xB634650)
-#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_ISMAINTHREAD_OFFSET UNITYSDK_OFFSET(0xB634680)
-#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_SETMAINTHREADID_OFFSET UNITYSDK_OFFSET(0xB623A30)
+#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_CCTOR_OFFSET UNITYSDK_OFFSET(0xB9704C0)
+#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB970390)
+#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xB9703A0)
+#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_ISMAINTHREAD_OFFSET UNITYSDK_OFFSET(0xB9703D0)
+#define MIHOYO_SDK_MIHOYOSDKMAINTHREADCHECKER_SETMAINTHREADID_OFFSET UNITYSDK_OFFSET(0xB95F5E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKMainThreadChecker_TypeDefinitionIndex = 47504;
+	inline static constexpr unsigned int MiHoYoSDKMainThreadChecker_TypeDefinitionIndex = 48337;
 
 	class MiHoYoSDKMainThreadChecker : public ::System::Object
 	{
 	public:
 		static ::MiHoYo::SDK::MiHoYoSDKMainThreadChecker** StaticGet_sInstance()
 		{
-			return (::MiHoYo::SDK::MiHoYoSDKMainThreadChecker**)UnitySDK::FromName("MiHoYo.SDK", "MiHoYoSDKMainThreadChecker")->GetStaticField(0x24870);
+			return (::MiHoYo::SDK::MiHoYoSDKMainThreadChecker**)UnitySDK::FromName("MiHoYo.SDK", "MiHoYoSDKMainThreadChecker")->GetStaticField(0x6B9E0);
 		}
 
 		static ::System::Int32* StaticGet_sMainThreadId()
 		{
-			return (::System::Int32*)UnitySDK::FromName("MiHoYo.SDK", "MiHoYoSDKMainThreadChecker")->GetStaticField(0x6F80);
+			return (::System::Int32*)UnitySDK::FromName("MiHoYo.SDK", "MiHoYoSDKMainThreadChecker")->GetStaticField(0x154F0);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int KCPErrorCode_TypeDefinitionIndex = 47164;
+	inline static constexpr unsigned int KCPErrorCode_TypeDefinitionIndex = 47993;
 
 	enum class KCPErrorCode : ::System::Int32
 	{

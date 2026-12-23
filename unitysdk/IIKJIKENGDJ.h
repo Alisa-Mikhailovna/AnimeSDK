@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvPlayerAddAttachment; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IIKJIKENGDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x173FC690)
-#define IIKJIKENGDJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173FC6C0)
+#define IIKJIKENGDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBDC4950)
+#define IIKJIKENGDJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDC4980)
 
-inline static constexpr unsigned int IIKJIKENGDJ_TypeDefinitionIndex = 53571;
+inline static constexpr unsigned int IIKJIKENGDJ_TypeDefinitionIndex = 54684;
 
 	class IIKJIKENGDJ
 	{

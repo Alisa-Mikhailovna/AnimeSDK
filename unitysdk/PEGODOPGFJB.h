@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BoomRobotGameplayTriggerStart; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PEGODOPGFJB_CTOR_OFFSET UNITYSDK_OFFSET(0xC946F90)
-#define PEGODOPGFJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC946FC0)
+#define PEGODOPGFJB_CTOR_OFFSET UNITYSDK_OFFSET(0xD1965A0)
+#define PEGODOPGFJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD1965D0)
 
-inline static constexpr unsigned int PEGODOPGFJB_TypeDefinitionIndex = 53652;
+inline static constexpr unsigned int PEGODOPGFJB_TypeDefinitionIndex = 54780;
 
 	class PEGODOPGFJB
 	{

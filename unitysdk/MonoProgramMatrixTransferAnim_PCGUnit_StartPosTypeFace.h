@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MonoProgramMatrixTransferAnim_PCGUnit_StartPosTypeFace_TypeDefinitionIndex = 48544;
+inline static constexpr unsigned int MonoProgramMatrixTransferAnim_PCGUnit_StartPosTypeFace_TypeDefinitionIndex = 49390;
 
 	enum class MonoProgramMatrixTransferAnim_PCGUnit_StartPosTypeFace : ::System::Int32
 	{

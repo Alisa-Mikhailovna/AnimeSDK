@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LGLEBDPBHHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABAF90)
+#define LGLEBDPBHHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90B1A0)
 
-inline static constexpr unsigned int LGLEBDPBHHM_TypeDefinitionIndex = 43307;
+inline static constexpr unsigned int LGLEBDPBHHM_TypeDefinitionIndex = 43955;
 
 	class LGLEBDPBHHM : public ::System::Object
 	{

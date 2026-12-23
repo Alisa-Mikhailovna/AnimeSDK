@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BGKPPABKGHO_TypeDefinitionIndex = 58805;
+inline static constexpr unsigned int BGKPPABKGHO_TypeDefinitionIndex = 59936;
 
 	class BGKPPABKGHO
 	{

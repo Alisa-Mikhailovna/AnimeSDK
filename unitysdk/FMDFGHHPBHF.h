@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCustomLocationConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FMDFGHHPBHF_CTOR_OFFSET UNITYSDK_OFFSET(0x167BEF10)
-#define FMDFGHHPBHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167BEF40)
+#define FMDFGHHPBHF_CTOR_OFFSET UNITYSDK_OFFSET(0x172B1E20)
+#define FMDFGHHPBHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172B1E50)
 
-inline static constexpr unsigned int FMDFGHHPBHF_TypeDefinitionIndex = 57619;
+inline static constexpr unsigned int FMDFGHHPBHF_TypeDefinitionIndex = 58750;
 
 	class FMDFGHHPBHF
 	{

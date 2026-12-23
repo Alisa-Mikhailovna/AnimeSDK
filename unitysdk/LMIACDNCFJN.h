@@ -4,22 +4,22 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define LMIACDNCFJN_CKKGEBFPKAE_OFFSET UNITYSDK_OFFSET(0xC022C50)
-#define LMIACDNCFJN_CTOR_OFFSET UNITYSDK_OFFSET(0xC022C30)
+#define LMIACDNCFJN_CKKGEBFPKAE_OFFSET UNITYSDK_OFFSET(0xC78F610)
+#define LMIACDNCFJN_CTOR_OFFSET UNITYSDK_OFFSET(0xC78F5F0)
 
-inline static constexpr unsigned int LMIACDNCFJN_TypeDefinitionIndex = 66237;
+inline static constexpr unsigned int LMIACDNCFJN_TypeDefinitionIndex = 67425;
 
 	class LMIACDNCFJN : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Object*>* RoleList; // 0x10
 		::System::String* Title; // 0x18
-		::System::UInt32 DivisiionID; // 0x20
-		::System::UInt32 UID; // 0x24
-		::System::UInt32 SectionID; // 0x28
-		::System::UInt32 PlayerLevel; // 0x2C
-		::System::UInt32 CampID; // 0x30
-		::System::UInt32 ChapterID; // 0x34
+		::System::UInt32 UID; // 0x20
+		::System::UInt32 CampID; // 0x24
+		::System::UInt32 PlayerLevel; // 0x28
+		::System::UInt32 DivisiionID; // 0x2C
+		::System::UInt32 ChapterID; // 0x30
+		::System::UInt32 SectionID; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LMIACDNCFJN_CTOR_OFFSET))(this);

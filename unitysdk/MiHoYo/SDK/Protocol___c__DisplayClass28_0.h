@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK { class Protocol; }
 
-#define MIHOYO_SDK_PROTOCOL___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D133D80)
-#define MIHOYO_SDK_PROTOCOL___C__DISPLAYCLASS28_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1D1354B0)
+#define MIHOYO_SDK_PROTOCOL___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7CC30)
+#define MIHOYO_SDK_PROTOCOL___C__DISPLAYCLASS28_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1DF7E2B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Protocol___c__DisplayClass28_0_TypeDefinitionIndex = 8258;
+	inline static constexpr unsigned int Protocol___c__DisplayClass28_0_TypeDefinitionIndex = 8305;
 
 	class Protocol___c__DisplayClass28_0 : public ::System::Object
 	{

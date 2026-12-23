@@ -4,18 +4,18 @@
 class MCCHABOPEFJ;
 namespace System { class Object; }
 
-#define MCCHABOPEFJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD3A6B0)
-#define MCCHABOPEFJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD3A6F0)
-#define MCCHABOPEFJ___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD3A700)
+#define MCCHABOPEFJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C1B250)
+#define MCCHABOPEFJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C1B290)
+#define MCCHABOPEFJ___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20C1B2A0)
 
-inline static constexpr unsigned int MCCHABOPEFJ___c_TypeDefinitionIndex = 32718;
+inline static constexpr unsigned int MCCHABOPEFJ___c_TypeDefinitionIndex = 33476;
 
 	class MCCHABOPEFJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D4C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2C830);
 		}
 
 		static ::System::Void _cctor()

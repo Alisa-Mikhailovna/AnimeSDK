@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_PVSDEBUGMONO_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C0B60)
+#define RPG_CLIENT_PVSDEBUGMONO_CTOR_OFFSET UNITYSDK_OFFSET(0xEE77940)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PVSDebugMono_TypeDefinitionIndex = 70850;
+	inline static constexpr unsigned int PVSDebugMono_TypeDefinitionIndex = 72053;
 
 	class PVSDebugMono : public ::UnityEngine::MonoBehaviour
 	{

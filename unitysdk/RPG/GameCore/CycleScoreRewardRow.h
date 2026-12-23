@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CycleScoreRewardRow; }
 
-#define RPG_GAMECORE_CYCLESCOREREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7FEE20)
-#define RPG_GAMECORE_CYCLESCOREREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7FECE0)
+#define RPG_GAMECORE_CYCLESCOREREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6BEAA0)
+#define RPG_GAMECORE_CYCLESCOREREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6BE960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CycleScoreRewardRow_TypeDefinitionIndex = 13179;
+	inline static constexpr unsigned int CycleScoreRewardRow_TypeDefinitionIndex = 13545;
 
 	class CycleScoreRewardRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Score; // 0x10
+		::System::UInt32 Reward; // 0x10
 		::System::UInt32 ScoreRank; // 0x14
-		::System::UInt32 Reward; // 0x18
+		::System::UInt32 Score; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CYCLESCOREREWARDROW_CTOR_OFFSET))(this);

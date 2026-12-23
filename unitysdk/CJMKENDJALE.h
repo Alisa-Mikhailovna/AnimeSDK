@@ -6,11 +6,11 @@ class KGHMBCLFFLG;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define CJMKENDJALE_DELMBDMKBJK_OFFSET UNITYSDK_OFFSET(0xE08A260)
-#define CJMKENDJALE_DFACNDFPDHK_OFFSET UNITYSDK_OFFSET(0xE089AA0)
-#define CJMKENDJALE_EFKEHEAMAKI_OFFSET UNITYSDK_OFFSET(0xE089BA0)
+#define CJMKENDJALE_DELMBDMKBJK_OFFSET UNITYSDK_OFFSET(0xEA965A0)
+#define CJMKENDJALE_DFACNDFPDHK_OFFSET UNITYSDK_OFFSET(0xEA95DE0)
+#define CJMKENDJALE_EFKEHEAMAKI_OFFSET UNITYSDK_OFFSET(0xEA95EE0)
 
-inline static constexpr unsigned int CJMKENDJALE_TypeDefinitionIndex = 64085;
+inline static constexpr unsigned int CJMKENDJALE_TypeDefinitionIndex = 65263;
 
 	class CJMKENDJALE : public ::System::Object
 	{

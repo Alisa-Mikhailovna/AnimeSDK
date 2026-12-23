@@ -4,11 +4,11 @@
 namespace System::Collections::Specialized { class NotifyCollectionChangedEventArgs; }
 namespace System::ComponentModel { class PropertyChangedEventArgs; }
 
-#define COLLECTIONS_POOLED_EVENTARGSCACHE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5A5520)
+#define COLLECTIONS_POOLED_EVENTARGSCACHE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3E4870)
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int EventArgsCache_TypeDefinitionIndex = 5126;
+	inline static constexpr unsigned int EventArgsCache_TypeDefinitionIndex = 5138;
 
 	class EventArgsCache : public ::System::Object
 	{

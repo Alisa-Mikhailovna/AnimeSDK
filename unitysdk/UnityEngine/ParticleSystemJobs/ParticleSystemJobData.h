@@ -7,7 +7,7 @@
 
 namespace UnityEngine::ParticleSystemJobs
 {
-	inline static constexpr unsigned int ParticleSystemJobData_TypeDefinitionIndex = 5300;
+	inline static constexpr unsigned int ParticleSystemJobData_TypeDefinitionIndex = 5312;
 
 	struct alignas(8) ParticleSystemJobData
 	{

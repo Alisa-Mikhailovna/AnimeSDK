@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BCFGMBEBAPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF0FD70)
+#define BCFGMBEBAPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB70B0)
 
-inline static constexpr unsigned int BCFGMBEBAPM_TypeDefinitionIndex = 6330;
+inline static constexpr unsigned int BCFGMBEBAPM_TypeDefinitionIndex = 6343;
 
 	class BCFGMBEBAPM : public ::System::Object
 	{

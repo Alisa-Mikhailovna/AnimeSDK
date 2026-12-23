@@ -4,12 +4,12 @@
 namespace RPGTools::Timeline { class ArchiveAsset; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_ARCHIVESTORYAREA_ABNMKAPKMGF_OFFSET UNITYSDK_OFFSET(0xF38AC10)
-#define RPGTOOLS_TIMELINE_ARCHIVESTORYAREA_CTOR_OFFSET UNITYSDK_OFFSET(0xF38ACE0)
+#define RPGTOOLS_TIMELINE_ARCHIVESTORYAREA_ABNMKAPKMGF_OFFSET UNITYSDK_OFFSET(0xFD5E770)
+#define RPGTOOLS_TIMELINE_ARCHIVESTORYAREA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD5E840)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ArchiveStoryArea_TypeDefinitionIndex = 49546;
+	inline static constexpr unsigned int ArchiveStoryArea_TypeDefinitionIndex = 50407;
 
 	class ArchiveStoryArea : public ::RPGTools::Timeline::ArchiveAsset
 	{

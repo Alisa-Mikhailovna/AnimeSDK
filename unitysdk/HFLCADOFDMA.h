@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/ILPPBGLJABD.h"
 
-#define HFLCADOFDMA_CTOR_OFFSET UNITYSDK_OFFSET(0x16BD0020)
-#define HFLCADOFDMA_OPMHNOIKBGA_OFFSET UNITYSDK_OFFSET(0x16BCFFE0)
+#define HFLCADOFDMA_CTOR_OFFSET UNITYSDK_OFFSET(0x17744000)
+#define HFLCADOFDMA_OPMHNOIKBGA_OFFSET UNITYSDK_OFFSET(0x17743FC0)
 
-inline static constexpr unsigned int HFLCADOFDMA_TypeDefinitionIndex = 63718;
+inline static constexpr unsigned int HFLCADOFDMA_TypeDefinitionIndex = 64895;
 
 	class HFLCADOFDMA : public ::ILPPBGLJABD
 	{

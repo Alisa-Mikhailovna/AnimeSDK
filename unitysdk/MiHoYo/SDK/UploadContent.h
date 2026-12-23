@@ -7,11 +7,11 @@ namespace MiHoYo::SDK { class UserInfo; }
 namespace MiHoYo::SDK { class VersionInfo; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_UPLOADCONTENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D19D990)
+#define MIHOYO_SDK_UPLOADCONTENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC7ACF0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UploadContent_TypeDefinitionIndex = 7882;
+	inline static constexpr unsigned int UploadContent_TypeDefinitionIndex = 7927;
 
 	class UploadContent : public ::System::Object
 	{

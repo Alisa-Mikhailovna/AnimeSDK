@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirShopRow; }
 
-#define RPG_GAMECORE_PIXAIRSHOPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB36940)
-#define RPG_GAMECORE_PIXAIRSHOPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB36820)
+#define RPG_GAMECORE_PIXAIRSHOPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E0F20)
+#define RPG_GAMECORE_PIXAIRSHOPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E0E00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirShopRow_TypeDefinitionIndex = 12198;
+	inline static constexpr unsigned int PixAirShopRow_TypeDefinitionIndex = 12561;
 
 	class PixAirShopRow : public ::System::Object
 	{

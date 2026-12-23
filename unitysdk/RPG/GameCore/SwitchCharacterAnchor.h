@@ -7,13 +7,13 @@ namespace RPG::GameCore { class SwitchCharacterAnchor; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SWITCHCHARACTERANCHOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDF0410)
-#define RPG_GAMECORE_SWITCHCHARACTERANCHOR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDF0420)
-#define RPG_GAMECORE_SWITCHCHARACTERANCHOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDF03D0)
+#define RPG_GAMECORE_SWITCHCHARACTERANCHOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC9A070)
+#define RPG_GAMECORE_SWITCHCHARACTERANCHOR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC9A080)
+#define RPG_GAMECORE_SWITCHCHARACTERANCHOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC9A030)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwitchCharacterAnchor_TypeDefinitionIndex = 21162;
+	inline static constexpr unsigned int SwitchCharacterAnchor_TypeDefinitionIndex = 21809;
 
 	class SwitchCharacterAnchor : public ::RPG::GameCore::TaskConfig
 	{

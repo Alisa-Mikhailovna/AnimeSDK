@@ -4,14 +4,13 @@
 namespace RPG::Client { class CakeRaceParticipantData; }
 namespace RPG::Client { class LobbyMemberData; }
 
-#define RPG_CLIENT_CAKERACELOBBY___C__DISPLAYCLASS7_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD2856B0)
-#define RPG_CLIENT_CAKERACELOBBY___C__DISPLAYCLASS7_1___SYNCPARTICIPANTS_B__1_OFFSET UNITYSDK_OFFSET(0xD285BB0)
+#define RPG_CLIENT_CAKERACELOBBY___C__DISPLAYCLASS7_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDBBBE70)
+#define RPG_CLIENT_CAKERACELOBBY___C__DISPLAYCLASS7_1___SYNCPARTICIPANTS_B__1_OFFSET UNITYSDK_OFFSET(0xDBBC250)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceLobby___c__DisplayClass7_1_TypeDefinitionIndex = 64492;
+	inline static constexpr unsigned int CakeRaceLobby___c__DisplayClass7_1_TypeDefinitionIndex = 65674;
 
-	template <typename T>
 	class CakeRaceLobby___c__DisplayClass7_1 : public ::System::Object
 	{
 	public:

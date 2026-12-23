@@ -5,7 +5,7 @@
 
 namespace RPGCamera
 {
-	inline static constexpr unsigned int CameraStateData_TypeDefinitionIndex = 46970;
+	inline static constexpr unsigned int CameraStateData_TypeDefinitionIndex = 47799;
 
 	struct alignas(4) CameraStateData
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AreaMapMenuIconRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AREAMAPMENUICONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E617960)
-#define RPG_GAMECORE_AREAMAPMENUICONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E617370)
+#define RPG_GAMECORE_AREAMAPMENUICONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4B2390)
+#define RPG_GAMECORE_AREAMAPMENUICONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4B1DA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AreaMapMenuIconRow_TypeDefinitionIndex = 14163;
+	inline static constexpr unsigned int AreaMapMenuIconRow_TypeDefinitionIndex = 14529;
 
 	class AreaMapMenuIconRow : public ::System::Object
 	{

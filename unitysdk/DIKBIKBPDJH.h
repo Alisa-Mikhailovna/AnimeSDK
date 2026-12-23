@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTargetAbleToAction; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DIKBIKBPDJH_CTOR_OFFSET UNITYSDK_OFFSET(0xF9742E0)
-#define DIKBIKBPDJH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF974310)
+#define DIKBIKBPDJH_CTOR_OFFSET UNITYSDK_OFFSET(0x109E9C20)
+#define DIKBIKBPDJH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x109E9C50)
 
-inline static constexpr unsigned int DIKBIKBPDJH_TypeDefinitionIndex = 55855;
+inline static constexpr unsigned int DIKBIKBPDJH_TypeDefinitionIndex = 56984;
 
 	class DIKBIKBPDJH
 	{

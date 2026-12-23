@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JFPMCBDHGPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD5AB10)
+#define JFPMCBDHGPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD39F0)
 
-inline static constexpr unsigned int JFPMCBDHGPG_TypeDefinitionIndex = 43330;
+inline static constexpr unsigned int JFPMCBDHGPG_TypeDefinitionIndex = 43978;
 
 	class JFPMCBDHGPG : public ::System::Object
 	{

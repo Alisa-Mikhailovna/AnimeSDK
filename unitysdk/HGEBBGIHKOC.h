@@ -3,10 +3,10 @@
 class MIBMLOEAJII;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HGEBBGIHKOC_CTOR_OFFSET UNITYSDK_OFFSET(0x16BDE900)
-#define HGEBBGIHKOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BDE930)
+#define HGEBBGIHKOC_CTOR_OFFSET UNITYSDK_OFFSET(0x17752A50)
+#define HGEBBGIHKOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17752A80)
 
-inline static constexpr unsigned int HGEBBGIHKOC_TypeDefinitionIndex = 54513;
+inline static constexpr unsigned int HGEBBGIHKOC_TypeDefinitionIndex = 55642;
 
 	class HGEBBGIHKOC
 	{

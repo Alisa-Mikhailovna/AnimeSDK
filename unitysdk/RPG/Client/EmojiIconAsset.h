@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_EMOJIICONASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xD7B1140)
+#define RPG_CLIENT_EMOJIICONASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xE148130)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EmojiIconAsset_TypeDefinitionIndex = 61323;
+	inline static constexpr unsigned int EmojiIconAsset_TypeDefinitionIndex = 62460;
 
 	class EmojiIconAsset : public ::UnityEngine::ScriptableObject
 	{

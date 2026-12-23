@@ -6,9 +6,9 @@ namespace RPG::Client { class CameraModuleConfigCollection; }
 namespace RPG::Client { class PipelineCameraEngine; }
 namespace RPG::Client { class PipelineCameraGlobalConfig; }
 
-#define MEJAGBFOBCA_CTOR_OFFSET UNITYSDK_OFFSET(0xC18B000)
+#define MEJAGBFOBCA_CTOR_OFFSET UNITYSDK_OFFSET(0xC90DA70)
 
-inline static constexpr unsigned int MEJAGBFOBCA_TypeDefinitionIndex = 71692;
+inline static constexpr unsigned int MEJAGBFOBCA_TypeDefinitionIndex = 72903;
 
 	class MEJAGBFOBCA : public ::ELALAHMNKGK
 	{

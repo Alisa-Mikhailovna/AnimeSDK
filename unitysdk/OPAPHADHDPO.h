@@ -4,10 +4,10 @@
 class LMJFLOFPDLL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OPAPHADHDPO_CTOR_OFFSET UNITYSDK_OFFSET(0xC89E2F0)
-#define OPAPHADHDPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC89E3D0)
+#define OPAPHADHDPO_CTOR_OFFSET UNITYSDK_OFFSET(0xD0A6900)
+#define OPAPHADHDPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0A69E0)
 
-inline static constexpr unsigned int OPAPHADHDPO_TypeDefinitionIndex = 57595;
+inline static constexpr unsigned int OPAPHADHDPO_TypeDefinitionIndex = 58726;
 
 	class OPAPHADHDPO
 	{

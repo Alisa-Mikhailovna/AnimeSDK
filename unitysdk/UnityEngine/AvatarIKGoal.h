@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AvatarIKGoal_TypeDefinitionIndex = 5700;
+	inline static constexpr unsigned int AvatarIKGoal_TypeDefinitionIndex = 5713;
 
 	enum class AvatarIKGoal : ::System::Int32
 	{

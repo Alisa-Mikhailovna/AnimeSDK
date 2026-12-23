@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityVoracityInvasionProgressBuffRow; }
 
-#define RPG_GAMECORE_ACTIVITYVORACITYINVASIONPROGRESSBUFFROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E594920)
-#define RPG_GAMECORE_ACTIVITYVORACITYINVASIONPROGRESSBUFFROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5947E0)
+#define RPG_GAMECORE_ACTIVITYVORACITYINVASIONPROGRESSBUFFROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42F360)
+#define RPG_GAMECORE_ACTIVITYVORACITYINVASIONPROGRESSBUFFROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F42F220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityVoracityInvasionProgressBuffRow_TypeDefinitionIndex = 12611;
+	inline static constexpr unsigned int ActivityVoracityInvasionProgressBuffRow_TypeDefinitionIndex = 12976;
 
 	class ActivityVoracityInvasionProgressBuffRow : public ::System::Object
 	{

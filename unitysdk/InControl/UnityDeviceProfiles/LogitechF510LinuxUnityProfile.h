@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_UNITYDEVICEPROFILES_LOGITECHF510LINUXUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CC5B7B0)
-#define INCONTROL_UNITYDEVICEPROFILES_LOGITECHF510LINUXUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CC5A520)
+#define INCONTROL_UNITYDEVICEPROFILES_LOGITECHF510LINUXUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA77260)
+#define INCONTROL_UNITYDEVICEPROFILES_LOGITECHF510LINUXUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1DA75FD0)
 
 namespace InControl::UnityDeviceProfiles
 {
-	inline static constexpr unsigned int LogitechF510LinuxUnityProfile_TypeDefinitionIndex = 41974;
+	inline static constexpr unsigned int LogitechF510LinuxUnityProfile_TypeDefinitionIndex = 42632;
 
 	class LogitechF510LinuxUnityProfile : public ::InControl::InputDeviceProfile
 	{

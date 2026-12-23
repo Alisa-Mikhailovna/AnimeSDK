@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvEndIsometric; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCIFDDCJEPO_CTOR_OFFSET UNITYSDK_OFFSET(0xBBC2FF0)
-#define KCIFDDCJEPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBC3020)
+#define KCIFDDCJEPO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A9560)
+#define KCIFDDCJEPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2A9590)
 
-inline static constexpr unsigned int KCIFDDCJEPO_TypeDefinitionIndex = 53463;
+inline static constexpr unsigned int KCIFDDCJEPO_TypeDefinitionIndex = 54576;
 
 	class KCIFDDCJEPO
 	{

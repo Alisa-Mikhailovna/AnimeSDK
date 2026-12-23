@@ -3,7 +3,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int RawObject_TypeDefinitionIndex = 51305;
+	inline static constexpr unsigned int RawObject_TypeDefinitionIndex = 52384;
 
 	class RawObject
 	{

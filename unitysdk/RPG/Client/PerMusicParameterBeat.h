@@ -4,11 +4,11 @@
 namespace RPG::Client { class PerStateParamBeat; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PERMUSICPARAMETERBEAT_CTOR_OFFSET UNITYSDK_OFFSET(0xE4F0C80)
+#define RPG_CLIENT_PERMUSICPARAMETERBEAT_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA79B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PerMusicParameterBeat_TypeDefinitionIndex = 72780;
+	inline static constexpr unsigned int PerMusicParameterBeat_TypeDefinitionIndex = 73995;
 
 	class PerMusicParameterBeat : public ::System::Object
 	{

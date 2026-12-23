@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class GEDMHFPPBHN;
 
-#define GAHPNAEGACM_CTOR_OFFSET UNITYSDK_OFFSET(0x16870390)
+#define GAHPNAEGACM_CTOR_OFFSET UNITYSDK_OFFSET(0x1736F4F0)
 
-inline static constexpr unsigned int GAHPNAEGACM_TypeDefinitionIndex = 73182;
+inline static constexpr unsigned int GAHPNAEGACM_TypeDefinitionIndex = 74393;
 
 	class GAHPNAEGACM : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define DIIKKFFLFJM_CTOR_OFFSET UNITYSDK_OFFSET(0xF9708F0)
+#define DIIKKFFLFJM_CTOR_OFFSET UNITYSDK_OFFSET(0x109E6240)
 
-inline static constexpr unsigned int DIIKKFFLFJM_TypeDefinitionIndex = 58810;
+inline static constexpr unsigned int DIIKKFFLFJM_TypeDefinitionIndex = 59941;
 
 	class DIIKKFFLFJM : public ::System::Attribute
 	{

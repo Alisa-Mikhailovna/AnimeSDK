@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JNGHAMCELFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D888510)
+#define JNGHAMCELFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6CB8F0)
 
-inline static constexpr unsigned int JNGHAMCELFP_TypeDefinitionIndex = 37387;
+inline static constexpr unsigned int JNGHAMCELFP_TypeDefinitionIndex = 38047;
 
 	class JNGHAMCELFP : public ::System::Object
 	{

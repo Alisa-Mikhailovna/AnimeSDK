@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DJNGLNNIAFL_CTOR_OFFSET UNITYSDK_OFFSET(0xFFC2660)
+#define DJNGLNNIAFL_CTOR_OFFSET UNITYSDK_OFFSET(0x110310B0)
 
-inline static constexpr unsigned int DJNGLNNIAFL_TypeDefinitionIndex = 65789;
+inline static constexpr unsigned int DJNGLNNIAFL_TypeDefinitionIndex = 66977;
 
 	class DJNGLNNIAFL : public ::System::Object
 	{

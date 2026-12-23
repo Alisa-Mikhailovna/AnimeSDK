@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_StorageType_TypeDefinitionIndex = 41444;
+	inline static constexpr unsigned int HAPI_StorageType_TypeDefinitionIndex = 42102;
 
 	enum class HAPI_StorageType : ::System::Int32
 	{

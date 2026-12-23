@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FateRinCaseBoardTeamRelationInfo; }
 
-#define RPG_GAMECORE_FATERINCASEBOARDTEAMRELATIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8AB100)
-#define RPG_GAMECORE_FATERINCASEBOARDTEAMRELATIONINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8AAF70)
+#define RPG_GAMECORE_FATERINCASEBOARDTEAMRELATIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F73FED0)
+#define RPG_GAMECORE_FATERINCASEBOARDTEAMRELATIONINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F73FD40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinCaseBoardTeamRelationInfo_TypeDefinitionIndex = 16391;
+	inline static constexpr unsigned int FateRinCaseBoardTeamRelationInfo_TypeDefinitionIndex = 16822;
 
 	class FateRinCaseBoardTeamRelationInfo : public ::RPG::GameCore::JsonConfig
 	{

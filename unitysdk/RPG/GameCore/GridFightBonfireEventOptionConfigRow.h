@@ -8,24 +8,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightBonfireEventOptionConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTBONFIREEVENTOPTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E931910)
-#define RPG_GAMECORE_GRIDFIGHTBONFIREEVENTOPTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9315A0)
+#define RPG_GAMECORE_GRIDFIGHTBONFIREEVENTOPTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C1B20)
+#define RPG_GAMECORE_GRIDFIGHTBONFIREEVENTOPTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C17B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightBonfireEventOptionConfigRow_TypeDefinitionIndex = 13572;
+	inline static constexpr unsigned int GridFightBonfireEventOptionConfigRow_TypeDefinitionIndex = 13938;
 
 	class GridFightBonfireEventOptionConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x10
 		::System::String* JsonPath; // 0x18
-		::RPG::Client::TextID Title; // 0x20
-		::RPG::Client::TextID Desc; // 0x30
-		::System::UInt32 OptionID; // 0x40
-		::System::UInt32 EventID; // 0x44
-		::System::UInt32 DialogID; // 0x48
-		::RPG::GameCore::GridFightBonfireOptionShowType OptionShowType; // 0x4C
+		::RPG::Client::TextID Desc; // 0x20
+		::System::UInt32 EventID; // 0x30
+		::System::UInt32 OptionID; // 0x34
+		::System::UInt32 DialogID; // 0x38
+		::RPG::GameCore::GridFightBonfireOptionShowType OptionShowType; // 0x3C
+		::RPG::Client::TextID Title; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTBONFIREEVENTOPTIONCONFIGROW_CTOR_OFFSET))(this);

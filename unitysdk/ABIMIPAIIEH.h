@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define ABIMIPAIIEH_DADCFBHGLOH_OFFSET UNITYSDK_OFFSET(0x3E851A0)
-#define ABIMIPAIIEH_DJJBNDDBKIH_OFFSET UNITYSDK_OFFSET(0x3E851C0)
+#define ABIMIPAIIEH_DADCFBHGLOH_OFFSET UNITYSDK_OFFSET(0x3ED3080)
+#define ABIMIPAIIEH_DJJBNDDBKIH_OFFSET UNITYSDK_OFFSET(0x3ED30A0)
 
-inline static constexpr unsigned int ABIMIPAIIEH_TypeDefinitionIndex = 10833;
+inline static constexpr unsigned int ABIMIPAIIEH_TypeDefinitionIndex = 11123;
 
 	struct alignas(4) ABIMIPAIIEH
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ShowBattleEventTips; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AELMAANENII_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B3DE0)
-#define AELMAANENII_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD5B3DF0)
-#define AELMAANENII_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5B3E30)
-#define AELMAANENII_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD5B3E90)
-#define AELMAANENII_TICK_OFFSET UNITYSDK_OFFSET(0xD5B3EE0)
+#define AELMAANENII_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8E290)
+#define AELMAANENII_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDA8E2A0)
+#define AELMAANENII_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDA8E2E0)
+#define AELMAANENII_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xDA8E340)
+#define AELMAANENII_TICK_OFFSET UNITYSDK_OFFSET(0xDA8E390)
 
-inline static constexpr unsigned int AELMAANENII_TypeDefinitionIndex = 57663;
+inline static constexpr unsigned int AELMAANENII_TypeDefinitionIndex = 58794;
 
 	class AELMAANENII : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowBattleEventTips* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowBattleEventTips* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowBattleEventTips* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowBattleEventTips*))((::PBYTE)hIl2Cpp + AELMAANENII_CTOR_OFFSET))(this, a1, a2);

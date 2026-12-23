@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HighlightOutlineSetting; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HIGHLIGHTOUTLINESETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97E020)
-#define RPG_GAMECORE_HIGHLIGHTOUTLINESETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97DE00)
+#define RPG_GAMECORE_HIGHLIGHTOUTLINESETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F857A50)
+#define RPG_GAMECORE_HIGHLIGHTOUTLINESETTING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F857830)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HighlightOutlineSetting_TypeDefinitionIndex = 17314;
+	inline static constexpr unsigned int HighlightOutlineSetting_TypeDefinitionIndex = 17931;
 
 	class HighlightOutlineSetting : public ::RPG::GameCore::JsonConfig
 	{

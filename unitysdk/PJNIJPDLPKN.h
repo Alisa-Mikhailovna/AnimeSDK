@@ -4,10 +4,10 @@
 class LMFOOOLDECA;
 class OMNJCDDMLHI;
 
-#define PJNIJPDLPKN_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC72F0)
-#define PJNIJPDLPKN_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCBC7300)
+#define PJNIJPDLPKN_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E4A20)
+#define PJNIJPDLPKN_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD3E4A30)
 
-inline static constexpr unsigned int PJNIJPDLPKN_TypeDefinitionIndex = 80674;
+inline static constexpr unsigned int PJNIJPDLPKN_TypeDefinitionIndex = 82255;
 
 	class PJNIJPDLPKN : public ::System::Object
 	{

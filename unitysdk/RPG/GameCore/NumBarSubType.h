@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NumBarSubType_TypeDefinitionIndex = 25121;
+	inline static constexpr unsigned int NumBarSubType_TypeDefinitionIndex = 25778;
 
 	enum class NumBarSubType : ::System::Int32
 	{

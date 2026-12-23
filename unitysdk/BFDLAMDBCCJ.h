@@ -8,12 +8,12 @@ namespace Entitas { class IEntity; }
 namespace RPG::GameCore { class BaseLittleGameAbilityValueGetterConfig; }
 namespace RPG::GameCore { class LittleGameAbilityValueGetterAttributeConfig; }
 
-#define BFDLAMDBCCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB7EAB20)
-#define BFDLAMDBCCJ_GETVALUE_OFFSET UNITYSDK_OFFSET(0xB7EA550)
-#define BFDLAMDBCCJ_GJNKFBEGBNF_OFFSET UNITYSDK_OFFSET(0xB7EA970)
-#define BFDLAMDBCCJ_LFOLHIFMLEN_OFFSET UNITYSDK_OFFSET(0xB7EA8B0)
+#define BFDLAMDBCCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBF0B830)
+#define BFDLAMDBCCJ_GETVALUE_OFFSET UNITYSDK_OFFSET(0xBF0B250)
+#define BFDLAMDBCCJ_GJNKFBEGBNF_OFFSET UNITYSDK_OFFSET(0xBF0B670)
+#define BFDLAMDBCCJ_LFOLHIFMLEN_OFFSET UNITYSDK_OFFSET(0xBF0B5B0)
 
-inline static constexpr unsigned int BFDLAMDBCCJ_TypeDefinitionIndex = 79730;
+inline static constexpr unsigned int BFDLAMDBCCJ_TypeDefinitionIndex = 81311;
 
 	class BFDLAMDBCCJ : public ::System::Object
 	{

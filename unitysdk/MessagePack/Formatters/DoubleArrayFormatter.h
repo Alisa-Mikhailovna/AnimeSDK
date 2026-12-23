@@ -6,21 +6,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class DoubleArrayFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_DOUBLEARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCFAD30)
-#define MESSAGEPACK_FORMATTERS_DOUBLEARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCFAA00)
-#define MESSAGEPACK_FORMATTERS_DOUBLEARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFAB40)
-#define MESSAGEPACK_FORMATTERS_DOUBLEARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFAA10)
+#define MESSAGEPACK_FORMATTERS_DOUBLEARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB16870)
+#define MESSAGEPACK_FORMATTERS_DOUBLEARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB16540)
+#define MESSAGEPACK_FORMATTERS_DOUBLEARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB16680)
+#define MESSAGEPACK_FORMATTERS_DOUBLEARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB16550)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int DoubleArrayFormatter_TypeDefinitionIndex = 7478;
+	inline static constexpr unsigned int DoubleArrayFormatter_TypeDefinitionIndex = 7491;
 
 	class DoubleArrayFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::DoubleArrayFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::DoubleArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "DoubleArrayFormatter")->GetStaticField(0x46C10);
+			return (::MessagePack::Formatters::DoubleArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "DoubleArrayFormatter")->GetStaticField(0x34520);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigDataPoolLoadMode_TypeDefinitionIndex = 10762;
+	inline static constexpr unsigned int ConfigDataPoolLoadMode_TypeDefinitionIndex = 11053;
 
 	enum class ConfigDataPoolLoadMode : ::System::Int32
 	{

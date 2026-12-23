@@ -4,18 +4,18 @@
 class EGELHCKMLNK;
 namespace System { class Object; }
 
-#define EGELHCKMLNK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5762D0)
-#define EGELHCKMLNK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F576310)
-#define EGELHCKMLNK___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F576320)
+#define EGELHCKMLNK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20446300)
+#define EGELHCKMLNK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20446340)
+#define EGELHCKMLNK___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20446350)
 
-inline static constexpr unsigned int EGELHCKMLNK___c_TypeDefinitionIndex = 33418;
+inline static constexpr unsigned int EGELHCKMLNK___c_TypeDefinitionIndex = 34176;
 
 	class EGELHCKMLNK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x530E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x329A0);
 		}
 
 		static ::System::Void _cctor()

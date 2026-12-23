@@ -6,9 +6,9 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define KMLBOMOHEDN_CTOR_OFFSET UNITYSDK_OFFSET(0xBDB1750)
+#define KMLBOMOHEDN_CTOR_OFFSET UNITYSDK_OFFSET(0xC4B7A30)
 
-inline static constexpr unsigned int KMLBOMOHEDN_TypeDefinitionIndex = 84781;
+inline static constexpr unsigned int KMLBOMOHEDN_TypeDefinitionIndex = 87453;
 
 	class KMLBOMOHEDN : public ::System::Object
 	{

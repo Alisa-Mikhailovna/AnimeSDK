@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/NNPDAHNCAMK.h"
 
-#define LGDGPIPEMFE_CTOR_OFFSET UNITYSDK_OFFSET(0xBF25D00)
+#define LGDGPIPEMFE_CTOR_OFFSET UNITYSDK_OFFSET(0xC6831B0)
 
-inline static constexpr unsigned int LGDGPIPEMFE_TypeDefinitionIndex = 63783;
+inline static constexpr unsigned int LGDGPIPEMFE_TypeDefinitionIndex = 64960;
 
 	class LGDGPIPEMFE : public ::NNPDAHNCAMK
 	{

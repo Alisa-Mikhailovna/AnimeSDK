@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ENpcLookAtMode_TypeDefinitionIndex = 10507;
+	inline static constexpr unsigned int ENpcLookAtMode_TypeDefinitionIndex = 10798;
 
 	enum class ENpcLookAtMode : ::System::Int32
 	{

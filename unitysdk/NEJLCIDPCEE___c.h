@@ -4,18 +4,18 @@
 class NEJLCIDPCEE;
 namespace System { class Object; }
 
-#define NEJLCIDPCEE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE39690)
-#define NEJLCIDPCEE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE396D0)
-#define NEJLCIDPCEE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FE396E0)
+#define NEJLCIDPCEE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D1FFE0)
+#define NEJLCIDPCEE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D20020)
+#define NEJLCIDPCEE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20D20030)
 
-inline static constexpr unsigned int NEJLCIDPCEE___c_TypeDefinitionIndex = 35503;
+inline static constexpr unsigned int NEJLCIDPCEE___c_TypeDefinitionIndex = 36261;
 
 	class NEJLCIDPCEE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x691F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49CC0);
 		}
 
 		static ::System::Void _cctor()

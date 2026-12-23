@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IsometricNotifyType_TypeDefinitionIndex = 25078;
+	inline static constexpr unsigned int IsometricNotifyType_TypeDefinitionIndex = 25734;
 
 	enum class IsometricNotifyType : ::System::Int32
 	{

@@ -7,24 +7,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeV2PVPRankRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREEV2PVPRANKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA77560)
-#define RPG_GAMECORE_MATCHTHREEV2PVPRANKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA77260)
+#define RPG_GAMECORE_MATCHTHREEV2PVPRANKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9219C0)
+#define RPG_GAMECORE_MATCHTHREEV2PVPRANKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9216C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeV2PVPRankRow_TypeDefinitionIndex = 12007;
+	inline static constexpr unsigned int MatchThreeV2PVPRankRow_TypeDefinitionIndex = 12370;
 
 	class MatchThreeV2PVPRankRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::MultiPlayerGameMode>* GameModeList; // 0x10
+		::System::String* BigIconPath; // 0x10
 		::System::String* IconPath; // 0x18
-		::System::String* BigIconPath; // 0x20
+		::Il2CppArray<::RPG::GameCore::MultiPlayerGameMode>* GameModeList; // 0x20
 		::System::String* SmallIconPath; // 0x28
-		::System::UInt32 RankID; // 0x30
+		::System::UInt32 Rank; // 0x30
 		::System::UInt32 MaxScore; // 0x34
 		::RPG::Client::TextID Name; // 0x38
-		::System::UInt32 Rank; // 0x48
+		::System::UInt32 RankID; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MATCHTHREEV2PVPRANKROW_CTOR_OFFSET))(this);

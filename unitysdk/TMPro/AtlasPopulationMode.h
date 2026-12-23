@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int AtlasPopulationMode_TypeDefinitionIndex = 45642;
+	inline static constexpr unsigned int AtlasPopulationMode_TypeDefinitionIndex = 46470;
 
 	enum class AtlasPopulationMode : ::System::Int32
 	{

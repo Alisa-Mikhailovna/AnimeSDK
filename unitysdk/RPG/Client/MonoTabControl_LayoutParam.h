@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_MONOTABCONTROL_LAYOUTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE2BCDB0)
+#define RPG_CLIENT_MONOTABCONTROL_LAYOUTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEC71C40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoTabControl_LayoutParam_TypeDefinitionIndex = 74688;
+	inline static constexpr unsigned int MonoTabControl_LayoutParam_TypeDefinitionIndex = 75902;
 
 	class MonoTabControl_LayoutParam : public ::System::Object
 	{

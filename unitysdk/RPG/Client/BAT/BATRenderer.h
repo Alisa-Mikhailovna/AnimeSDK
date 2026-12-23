@@ -8,13 +8,13 @@ namespace RPG::Client::BAT { class BATPrototype; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Camera; }
 
-#define RPG_CLIENT_BAT_BATRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0xD136210)
-#define RPG_CLIENT_BAT_BATRENDERER_GET_ARTBOUNDFULL_OFFSET UNITYSDK_OFFSET(0xD1360E0)
-#define RPG_CLIENT_BAT_BATRENDERER_GET_ARTBOUND_OFFSET UNITYSDK_OFFSET(0xD136030)
+#define RPG_CLIENT_BAT_BATRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0xD9D6090)
+#define RPG_CLIENT_BAT_BATRENDERER_GET_ARTBOUNDFULL_OFFSET UNITYSDK_OFFSET(0xD9D5F60)
+#define RPG_CLIENT_BAT_BATRENDERER_GET_ARTBOUND_OFFSET UNITYSDK_OFFSET(0xD9D5EB0)
 
 namespace RPG::Client::BAT
 {
-	inline static constexpr unsigned int BATRenderer_TypeDefinitionIndex = 75796;
+	inline static constexpr unsigned int BATRenderer_TypeDefinitionIndex = 77027;
 
 	class BATRenderer
 	{

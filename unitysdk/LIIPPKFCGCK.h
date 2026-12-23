@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LIIPPKFCGCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABB500)
+#define LIIPPKFCGCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90B730)
 
-inline static constexpr unsigned int LIIPPKFCGCK_TypeDefinitionIndex = 44706;
+inline static constexpr unsigned int LIIPPKFCGCK_TypeDefinitionIndex = 45403;
 
 	class LIIPPKFCGCK : public ::System::Object
 	{

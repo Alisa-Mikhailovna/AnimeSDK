@@ -3,11 +3,11 @@
 namespace RPG::GameCore { class ForcePlayerLockAdventureTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKNBDEMFKKI_CTOR_OFFSET UNITYSDK_OFFSET(0xBD1F420)
-#define KKNBDEMFKKI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBD1F450)
-#define KKNBDEMFKKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD1F490)
+#define KKNBDEMFKKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC420160)
+#define KKNBDEMFKKI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC420190)
+#define KKNBDEMFKKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4201D0)
 
-inline static constexpr unsigned int KKNBDEMFKKI_TypeDefinitionIndex = 54056;
+inline static constexpr unsigned int KKNBDEMFKKI_TypeDefinitionIndex = 55185;
 
 	class KKNBDEMFKKI
 	{

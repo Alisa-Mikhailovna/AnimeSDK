@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TeleportToRotatableRegion; }
 
-#define RPG_GAMECORE_TELEPORTTOROTATABLEREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2EF10)
-#define RPG_GAMECORE_TELEPORTTOROTATABLEREGION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE2EF20)
-#define RPG_GAMECORE_TELEPORTTOROTATABLEREGION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2EEE0)
+#define RPG_GAMECORE_TELEPORTTOROTATABLEREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD8EF0)
+#define RPG_GAMECORE_TELEPORTTOROTATABLEREGION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCD8F00)
+#define RPG_GAMECORE_TELEPORTTOROTATABLEREGION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD8EC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeleportToRotatableRegion_TypeDefinitionIndex = 21255;
+	inline static constexpr unsigned int TeleportToRotatableRegion_TypeDefinitionIndex = 21902;
 
 	class TeleportToRotatableRegion : public ::RPG::GameCore::TaskConfig
 	{

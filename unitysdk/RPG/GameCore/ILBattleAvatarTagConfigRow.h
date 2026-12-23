@@ -7,21 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ILBattleAvatarTagConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ILBATTLEAVATARTAGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9892C0)
-#define RPG_GAMECORE_ILBATTLEAVATARTAGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9890C0)
+#define RPG_GAMECORE_ILBATTLEAVATARTAGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F862C80)
+#define RPG_GAMECORE_ILBATTLEAVATARTAGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F862A80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ILBattleAvatarTagConfigRow_TypeDefinitionIndex = 13943;
+	inline static constexpr unsigned int ILBattleAvatarTagConfigRow_TypeDefinitionIndex = 14309;
 
 	class ILBattleAvatarTagConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* IconPath; // 0x10
-		::System::String* AssociatedStatusId; // 0x18
-		::RPG::GameCore::ILBattleAvatarTag ID; // 0x20
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Name; // 0x28
+		::System::String* AssociatedStatusId; // 0x10
+		::System::String* IconPath; // 0x18
+		::RPG::Client::TextID Name; // 0x20
+		::RPG::GameCore::ILBattleAvatarTag ID; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ILBATTLEAVATARTAGCONFIGROW_CTOR_OFFSET))(this);

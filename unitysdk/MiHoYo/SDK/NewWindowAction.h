@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NewWindowAction_TypeDefinitionIndex = 8101;
+	inline static constexpr unsigned int NewWindowAction_TypeDefinitionIndex = 8145;
 
 	enum class NewWindowAction : ::System::Int32
 	{

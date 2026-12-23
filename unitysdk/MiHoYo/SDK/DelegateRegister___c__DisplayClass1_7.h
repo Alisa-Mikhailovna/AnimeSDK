@@ -5,14 +5,13 @@ namespace MiHoYo::SDK { class MiHoYoSDKWebView; }
 namespace MiHoYo::SDK { class Web; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_DELEGATEREGISTER___C__DISPLAYCLASS1_7_CTOR_OFFSET UNITYSDK_OFFSET(0xB5D0C40)
-#define MIHOYO_SDK_DELEGATEREGISTER___C__DISPLAYCLASS1_7__REGISTERWEBFUNC_B__49_OFFSET UNITYSDK_OFFSET(0xB5D4070)
+#define MIHOYO_SDK_DELEGATEREGISTER___C__DISPLAYCLASS1_7_CTOR_OFFSET UNITYSDK_OFFSET(0xB90A960)
+#define MIHOYO_SDK_DELEGATEREGISTER___C__DISPLAYCLASS1_7__REGISTERWEBFUNC_B__49_OFFSET UNITYSDK_OFFSET(0xB90E030)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int DelegateRegister___c__DisplayClass1_7_TypeDefinitionIndex = 47311;
+	inline static constexpr unsigned int DelegateRegister___c__DisplayClass1_7_TypeDefinitionIndex = 48143;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7>
 	class DelegateRegister___c__DisplayClass1_7 : public ::System::Object
 	{
 	public:

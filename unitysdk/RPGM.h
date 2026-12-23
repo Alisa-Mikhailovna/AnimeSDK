@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPGM_CTOR_OFFSET UNITYSDK_OFFSET(0xF36B740)
+#define RPGM_CTOR_OFFSET UNITYSDK_OFFSET(0xFD3E3A0)
 
-inline static constexpr unsigned int RPGM_TypeDefinitionIndex = 48617;
+inline static constexpr unsigned int RPGM_TypeDefinitionIndex = 49463;
 
 	class RPGM : public ::UnityEngine::MonoBehaviour
 	{

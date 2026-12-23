@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ContentParticipation_TypeDefinitionIndex = 63567;
+	inline static constexpr unsigned int ContentParticipation_TypeDefinitionIndex = 64745;
 
 	enum class ContentParticipation : ::System::Int32
 	{

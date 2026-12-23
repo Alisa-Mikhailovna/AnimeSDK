@@ -7,31 +7,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_FIGHTACTIVITYUTILS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD9702B0)
-#define RPG_CLIENT_FIGHTACTIVITYUTILS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD9702E0)
-#define RPG_CLIENT_FIGHTACTIVITYUTILS___C__GETINSCHEDULEFIGHTGROUPS_B__0_0_OFFSET UNITYSDK_OFFSET(0xD9702F0)
-#define RPG_CLIENT_FIGHTACTIVITYUTILS___C__GETMONSTERIDSBYSTAGEID_B__2_0_OFFSET UNITYSDK_OFFSET(0xD970410)
+#define RPG_CLIENT_FIGHTACTIVITYUTILS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2FA950)
+#define RPG_CLIENT_FIGHTACTIVITYUTILS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE2FA980)
+#define RPG_CLIENT_FIGHTACTIVITYUTILS___C__GETINSCHEDULEFIGHTGROUPS_B__0_0_OFFSET UNITYSDK_OFFSET(0xE2FA990)
+#define RPG_CLIENT_FIGHTACTIVITYUTILS___C__GETMONSTERIDSBYSTAGEID_B__2_0_OFFSET UNITYSDK_OFFSET(0xE2FAAB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FightActivityUtils___c_TypeDefinitionIndex = 65617;
+	inline static constexpr unsigned int FightActivityUtils___c_TypeDefinitionIndex = 66805;
 
 	class FightActivityUtils___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x66880);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x679A0);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::MonsterRank>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::MonsterRank>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x66888);
+			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::MonsterRank>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x679A8);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::FightActivityGroupInfo>** StaticGet___9__0_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::FightActivityGroupInfo>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x66890);
+			return (::System::Comparison_1<::RPG::Client::FightActivityGroupInfo>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x679B0);
 		}
 
 		static ::System::Void _cctor()

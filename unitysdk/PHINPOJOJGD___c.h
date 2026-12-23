@@ -4,18 +4,18 @@
 class PHINPOJOJGD;
 namespace System { class Object; }
 
-#define PHINPOJOJGD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F20F930)
-#define PHINPOJOJGD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F20F970)
-#define PHINPOJOJGD___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F20F980)
+#define PHINPOJOJGD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200D7B60)
+#define PHINPOJOJGD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200D7BA0)
+#define PHINPOJOJGD___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x200D7BB0)
 
-inline static constexpr unsigned int PHINPOJOJGD___c_TypeDefinitionIndex = 33604;
+inline static constexpr unsigned int PHINPOJOJGD___c_TypeDefinitionIndex = 34362;
 
 	class PHINPOJOJGD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x369C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1CA70);
 		}
 
 		static ::System::Void _cctor()

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightPrayQuest; }
 
-#define KDNPIDIMMMB_ACAPCHBDIBF_OFFSET UNITYSDK_OFFSET(0xBBF3070)
-#define KDNPIDIMMMB_CTOR_OFFSET UNITYSDK_OFFSET(0xBBF3060)
-#define KDNPIDIMMMB_DIPFOIAKDDM_OFFSET UNITYSDK_OFFSET(0xBBF3270)
+#define KDNPIDIMMMB_ACAPCHBDIBF_OFFSET UNITYSDK_OFFSET(0xC2DAA40)
+#define KDNPIDIMMMB_CTOR_OFFSET UNITYSDK_OFFSET(0xC2DAA30)
+#define KDNPIDIMMMB_DIPFOIAKDDM_OFFSET UNITYSDK_OFFSET(0xC2DAC40)
 
-inline static constexpr unsigned int KDNPIDIMMMB_TypeDefinitionIndex = 66766;
+inline static constexpr unsigned int KDNPIDIMMMB_TypeDefinitionIndex = 67959;
 
 	class KDNPIDIMMMB : public ::System::Object
 	{

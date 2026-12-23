@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2Manifold.h"
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2ShapeId.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONTACTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x3E7B250)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONTACTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x3EC9100)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2ContactData_TypeDefinitionIndex = 37550;
+	inline static constexpr unsigned int B2ContactData_TypeDefinitionIndex = 38210;
 
 	struct alignas(4) B2ContactData
 	{

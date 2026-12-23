@@ -4,11 +4,11 @@
 #include "unitysdk/System/Buffers/ReadOnlySequence_1.h"
 namespace System { class String; }
 
-#define SYSTEM_RUNTIME_INTEROPSERVICES_SEQUENCEMARSHAL_TRYGETSTRING_OFFSET UNITYSDK_OFFSET(0x200F5E30)
+#define SYSTEM_RUNTIME_INTEROPSERVICES_SEQUENCEMARSHAL_TRYGETSTRING_OFFSET UNITYSDK_OFFSET(0x20FF13E0)
 
 namespace System::Runtime::InteropServices
 {
-	inline static constexpr unsigned int SequenceMarshal_TypeDefinitionIndex = 4995;
+	inline static constexpr unsigned int SequenceMarshal_TypeDefinitionIndex = 5007;
 
 	class SequenceMarshal : public ::System::Object
 	{

@@ -6,10 +6,10 @@ namespace RPG::Client::FateRin::Battle { class IFateRinBattleHudCardAreaViewMode
 namespace RPG::Client::FateRin::Battle { class IFateRinBattleHudInputBrain; }
 namespace RPG::Client::FateRin::Battle { class IFateRinCardHitTestService; }
 
-#define MOHDOOBDGIL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC2EB040)
-#define MOHDOOBDGIL_CTOR_OFFSET UNITYSDK_OFFSET(0xC2EB0E0)
+#define MOHDOOBDGIL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCA87A70)
+#define MOHDOOBDGIL_CTOR_OFFSET UNITYSDK_OFFSET(0xCA87B10)
 
-inline static constexpr unsigned int MOHDOOBDGIL_TypeDefinitionIndex = 83738;
+inline static constexpr unsigned int MOHDOOBDGIL_TypeDefinitionIndex = 85665;
 
 	class MOHDOOBDGIL : public ::System::Object
 	{

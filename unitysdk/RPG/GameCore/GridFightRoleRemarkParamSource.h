@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleRemarkParamSource_TypeDefinitionIndex = 13592;
+	inline static constexpr unsigned int GridFightRoleRemarkParamSource_TypeDefinitionIndex = 13958;
 
 	enum class GridFightRoleRemarkParamSource : ::System::Int32
 	{

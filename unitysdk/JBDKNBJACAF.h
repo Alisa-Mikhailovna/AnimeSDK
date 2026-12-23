@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTargetDirMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JBDKNBJACAF_CTOR_OFFSET UNITYSDK_OFFSET(0xB8A02D0)
-#define JBDKNBJACAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8A0300)
+#define JBDKNBJACAF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF75160)
+#define JBDKNBJACAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF75190)
 
-inline static constexpr unsigned int JBDKNBJACAF_TypeDefinitionIndex = 59848;
+inline static constexpr unsigned int JBDKNBJACAF_TypeDefinitionIndex = 60982;
 
 	class JBDKNBJACAF
 	{

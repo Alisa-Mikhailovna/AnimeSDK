@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int V470CurveMovePuzzle_KDKCMJDOPDB_TypeDefinitionIndex = 81686;
+	inline static constexpr unsigned int V470CurveMovePuzzle_KDKCMJDOPDB_TypeDefinitionIndex = 83591;
 
 	struct alignas(4) V470CurveMovePuzzle_KDKCMJDOPDB
 	{

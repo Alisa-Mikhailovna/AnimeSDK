@@ -7,12 +7,12 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TurnBasedModifierDependencyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TURNBASEDMODIFIERDEPENDENCYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE76880)
-#define RPG_GAMECORE_TURNBASEDMODIFIERDEPENDENCYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE74F30)
+#define RPG_GAMECORE_TURNBASEDMODIFIERDEPENDENCYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD20640)
+#define RPG_GAMECORE_TURNBASEDMODIFIERDEPENDENCYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD1ECF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnBasedModifierDependencyConfig_TypeDefinitionIndex = 18395;
+	inline static constexpr unsigned int TurnBasedModifierDependencyConfig_TypeDefinitionIndex = 19015;
 
 	class TurnBasedModifierDependencyConfig : public ::RPG::GameCore::JsonConfig
 	{

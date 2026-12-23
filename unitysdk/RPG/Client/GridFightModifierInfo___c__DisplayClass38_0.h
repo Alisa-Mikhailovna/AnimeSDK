@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightPrayQuestFinishType; }
 
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBE4000)
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS38_0__ISPRAYQUESTACTIVITED_B__0_OFFSET UNITYSDK_OFFSET(0xDBE46A0)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE504B60)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS38_0__ISPRAYQUESTACTIVITED_B__0_OFFSET UNITYSDK_OFFSET(0xE505140)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightModifierInfo___c__DisplayClass38_0_TypeDefinitionIndex = 66678;
+	inline static constexpr unsigned int GridFightModifierInfo___c__DisplayClass38_0_TypeDefinitionIndex = 67870;
 
 	class GridFightModifierInfo___c__DisplayClass38_0 : public ::System::Object
 	{

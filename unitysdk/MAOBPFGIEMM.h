@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetGraphDynamicString; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MAOBPFGIEMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B7A80)
-#define MAOBPFGIEMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0B7AB0)
+#define MAOBPFGIEMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC87A790)
+#define MAOBPFGIEMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC87A7C0)
 
-inline static constexpr unsigned int MAOBPFGIEMM_TypeDefinitionIndex = 54401;
+inline static constexpr unsigned int MAOBPFGIEMM_TypeDefinitionIndex = 55530;
 
 	class MAOBPFGIEMM
 	{

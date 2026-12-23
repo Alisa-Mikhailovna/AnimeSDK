@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DEJOLMFCPPH_COMPARE_OFFSET UNITYSDK_OFFSET(0xF172CB0)
-#define DEJOLMFCPPH_CTOR_OFFSET UNITYSDK_OFFSET(0xF1731C0)
+#define DEJOLMFCPPH_COMPARE_OFFSET UNITYSDK_OFFSET(0xFDFE1B0)
+#define DEJOLMFCPPH_CTOR_OFFSET UNITYSDK_OFFSET(0xFDFE6C0)
 
-inline static constexpr unsigned int DEJOLMFCPPH_TypeDefinitionIndex = 68506;
+inline static constexpr unsigned int DEJOLMFCPPH_TypeDefinitionIndex = 69698;
 
 	class DEJOLMFCPPH : public ::System::Object
 	{

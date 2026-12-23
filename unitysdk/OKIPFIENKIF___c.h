@@ -4,18 +4,18 @@
 class OKIPFIENKIF;
 namespace System { class Object; }
 
-#define OKIPFIENKIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F143DA0)
-#define OKIPFIENKIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F143DE0)
-#define OKIPFIENKIF___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F143DF0)
+#define OKIPFIENKIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2002B8D0)
+#define OKIPFIENKIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2002B910)
+#define OKIPFIENKIF___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x2002B920)
 
-inline static constexpr unsigned int OKIPFIENKIF___c_TypeDefinitionIndex = 29345;
+inline static constexpr unsigned int OKIPFIENKIF___c_TypeDefinitionIndex = 30105;
 
 	class OKIPFIENKIF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E570);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3140);
 		}
 
 		static ::System::Void _cctor()

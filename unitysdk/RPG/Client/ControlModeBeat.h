@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ControlModeBeat_TypeDefinitionIndex = 72779;
+	inline static constexpr unsigned int ControlModeBeat_TypeDefinitionIndex = 73994;
 
 	enum class ControlModeBeat : ::System::Int32
 	{

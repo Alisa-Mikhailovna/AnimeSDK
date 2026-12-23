@@ -3,10 +3,10 @@
 class DOHCNAGPAEM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ACGOLOOKINA_CTOR_OFFSET UNITYSDK_OFFSET(0xB786180)
-#define ACGOLOOKINA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB7861B0)
+#define ACGOLOOKINA_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD0A20)
+#define ACGOLOOKINA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAD0A50)
 
-inline static constexpr unsigned int ACGOLOOKINA_TypeDefinitionIndex = 53715;
+inline static constexpr unsigned int ACGOLOOKINA_TypeDefinitionIndex = 54843;
 
 	class ACGOLOOKINA
 	{

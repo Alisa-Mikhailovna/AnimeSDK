@@ -5,9 +5,9 @@
 #include "unitysdk/System/Object.h"
 class KFELGAIGHAP;
 
-#define DJJBLMHHLDL_CTOR_OFFSET UNITYSDK_OFFSET(0xFFB7350)
+#define DJJBLMHHLDL_CTOR_OFFSET UNITYSDK_OFFSET(0x11023FF0)
 
-inline static constexpr unsigned int DJJBLMHHLDL_TypeDefinitionIndex = 57045;
+inline static constexpr unsigned int DJJBLMHHLDL_TypeDefinitionIndex = 58175;
 
 	class DJJBLMHHLDL : public ::System::Object
 	{

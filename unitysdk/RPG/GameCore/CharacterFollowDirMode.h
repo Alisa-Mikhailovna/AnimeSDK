@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterFollowDirMode_TypeDefinitionIndex = 16750;
+	inline static constexpr unsigned int CharacterFollowDirMode_TypeDefinitionIndex = 17185;
 
 	enum class CharacterFollowDirMode : ::System::Int32
 	{

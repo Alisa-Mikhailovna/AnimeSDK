@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableIsometricTeleport; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PEFDIKBNLMD_CTOR_OFFSET UNITYSDK_OFFSET(0xC9419F0)
-#define PEFDIKBNLMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC941A20)
+#define PEFDIKBNLMD_CTOR_OFFSET UNITYSDK_OFFSET(0xD190FE0)
+#define PEFDIKBNLMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD191010)
 
-inline static constexpr unsigned int PEFDIKBNLMD_TypeDefinitionIndex = 53888;
+inline static constexpr unsigned int PEFDIKBNLMD_TypeDefinitionIndex = 55017;
 
 	class PEFDIKBNLMD
 	{

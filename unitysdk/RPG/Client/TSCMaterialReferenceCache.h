@@ -6,13 +6,13 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define RPG_CLIENT_TSCMATERIALREFERENCECACHE_ABEEPLFANAF_OFFSET UNITYSDK_OFFSET(0xEC43F10)
-#define RPG_CLIENT_TSCMATERIALREFERENCECACHE_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xEC441F0)
-#define RPG_CLIENT_TSCMATERIALREFERENCECACHE_CTOR_OFFSET UNITYSDK_OFFSET(0xEC43D40)
+#define RPG_CLIENT_TSCMATERIALREFERENCECACHE_ABEEPLFANAF_OFFSET UNITYSDK_OFFSET(0xF63BBB0)
+#define RPG_CLIENT_TSCMATERIALREFERENCECACHE_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xF63BE90)
+#define RPG_CLIENT_TSCMATERIALREFERENCECACHE_CTOR_OFFSET UNITYSDK_OFFSET(0xF63B9E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TSCMaterialReferenceCache_TypeDefinitionIndex = 72175;
+	inline static constexpr unsigned int TSCMaterialReferenceCache_TypeDefinitionIndex = 73388;
 
 	class TSCMaterialReferenceCache : public ::System::Object
 	{

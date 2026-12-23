@@ -4,18 +4,18 @@
 namespace RPG::Client { class MonoUIPivotContainmentDetect; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_MONOUIPIVOTCONTAINMENTDETECT___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE2CFD40)
-#define RPG_CLIENT_MONOUIPIVOTCONTAINMENTDETECT___C__DISPLAYCLASS17_0__SUBSCRIBEISCONTAINEDCHANGED_B__0_OFFSET UNITYSDK_OFFSET(0xE2CFF80)
+#define RPG_CLIENT_MONOUIPIVOTCONTAINMENTDETECT___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEC84BD0)
+#define RPG_CLIENT_MONOUIPIVOTCONTAINMENTDETECT___C__DISPLAYCLASS17_0__SUBSCRIBEISCONTAINEDCHANGED_B__0_OFFSET UNITYSDK_OFFSET(0xEC84E10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoUIPivotContainmentDetect___c__DisplayClass17_0_TypeDefinitionIndex = 74696;
+	inline static constexpr unsigned int MonoUIPivotContainmentDetect___c__DisplayClass17_0_TypeDefinitionIndex = 75910;
 
 	class MonoUIPivotContainmentDetect___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::MonoUIPivotContainmentDetect* __4__this; // 0x10
-		::System::Action* listener; // 0x18
+		::System::Action* listener; // 0x10
+		::RPG::Client::MonoUIPivotContainmentDetect* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MONOUIPIVOTCONTAINMENTDETECT___C__DISPLAYCLASS17_0_CTOR_OFFSET))(this);

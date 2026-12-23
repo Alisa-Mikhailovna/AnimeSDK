@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class ChenLingBattleEffectConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GHCICMIPMFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC65B30)
+#define GHCICMIPMFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD68D0)
 
-inline static constexpr unsigned int GHCICMIPMFJ_TypeDefinitionIndex = 44831;
+inline static constexpr unsigned int GHCICMIPMFJ_TypeDefinitionIndex = 45528;
 
 	class GHCICMIPMFJ : public ::System::Object
 	{

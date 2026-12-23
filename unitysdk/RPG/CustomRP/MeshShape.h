@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MeshShape_TypeDefinitionIndex = 38864;
+	inline static constexpr unsigned int MeshShape_TypeDefinitionIndex = 39523;
 
 	enum class MeshShape : ::System::Int32
 	{

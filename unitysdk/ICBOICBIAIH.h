@@ -4,10 +4,10 @@
 class GELEOLEEDHH;
 namespace RPG::GameCore { class FiveDimContactEventEmitterConfig; }
 
-#define ICBOICBIAIH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DCCBF20)
-#define ICBOICBIAIH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCBF80)
+#define ICBOICBIAIH_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EB3E550)
+#define ICBOICBIAIH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3E5D0)
 
-inline static constexpr unsigned int ICBOICBIAIH_TypeDefinitionIndex = 44300;
+inline static constexpr unsigned int ICBOICBIAIH_TypeDefinitionIndex = 44958;
 
 	class ICBOICBIAIH : public ::System::Object
 	{

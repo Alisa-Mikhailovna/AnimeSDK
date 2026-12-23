@@ -5,21 +5,21 @@ class EEBCIMFFFJF;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FunctionConfigRow; }
 
-#define RPG_GAMECORE_FUNCTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E902AE0)
-#define RPG_GAMECORE_FUNCTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9028E0)
+#define RPG_GAMECORE_FUNCTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7983D0)
+#define RPG_GAMECORE_FUNCTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7981D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FunctionConfigRow_TypeDefinitionIndex = 13387;
+	inline static constexpr unsigned int FunctionConfigRow_TypeDefinitionIndex = 13753;
 
 	class FunctionConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::EEBCIMFFFJF*>* OverrideGotoID; // 0x10
-		::Il2CppArray<::EEBCIMFFFJF*>* OverrideUnlockID; // 0x18
-		::System::UInt32 UnlockID; // 0x20
-		::System::UInt32 GotoID; // 0x24
-		::System::UInt32 ID; // 0x28
+		::Il2CppArray<::EEBCIMFFFJF*>* OverrideUnlockID; // 0x10
+		::Il2CppArray<::EEBCIMFFFJF*>* OverrideGotoID; // 0x18
+		::System::UInt32 ID; // 0x20
+		::System::UInt32 UnlockID; // 0x24
+		::System::UInt32 GotoID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_FUNCTIONCONFIGROW_CTOR_OFFSET))(this);

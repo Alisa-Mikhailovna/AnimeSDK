@@ -5,23 +5,23 @@ namespace RPG::Client::Promises { class IPromise; }
 namespace System { class Object; }
 namespace System { template <typename T> class Func_1; }
 
-#define LAFGBJEFHPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE71520)
-#define LAFGBJEFHPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBE71550)
-#define LAFGBJEFHPA___C___TRYCLOSEROGUETOURNENTRANCEPAGEINSTACK_B__11_0_OFFSET UNITYSDK_OFFSET(0xBE71560)
+#define LAFGBJEFHPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5A7900)
+#define LAFGBJEFHPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC5A7930)
+#define LAFGBJEFHPA___C___TRYCLOSEROGUETOURNENTRANCEPAGEINSTACK_B__11_0_OFFSET UNITYSDK_OFFSET(0xC5A7940)
 
-inline static constexpr unsigned int LAFGBJEFHPA___c_TypeDefinitionIndex = 69771;
+inline static constexpr unsigned int LAFGBJEFHPA___c_TypeDefinitionIndex = 70972;
 
 	class LAFGBJEFHPA___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__11_0()
-		{
-			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65640);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65648);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51220);
+		}
+
+		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__11_0()
+		{
+			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51228);
 		}
 
 		static ::System::Void _cctor()

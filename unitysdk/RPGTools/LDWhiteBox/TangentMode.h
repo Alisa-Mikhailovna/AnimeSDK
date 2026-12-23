@@ -3,7 +3,7 @@
 
 namespace RPGTools::LDWhiteBox
 {
-	inline static constexpr unsigned int TangentMode_TypeDefinitionIndex = 50012;
+	inline static constexpr unsigned int TangentMode_TypeDefinitionIndex = 50875;
 
 	enum class TangentMode : ::System::Int32
 	{

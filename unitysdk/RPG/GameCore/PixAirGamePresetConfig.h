@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirGamePresetConfig; }
 namespace RPG::GameCore { class PixAirPlanePresetConfig; }
 
-#define RPG_GAMECORE_PIXAIRGAMEPRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB352F0)
-#define RPG_GAMECORE_PIXAIRGAMEPRESETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB351D0)
+#define RPG_GAMECORE_PIXAIRGAMEPRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DF8D0)
+#define RPG_GAMECORE_PIXAIRGAMEPRESETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9DF7B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirGamePresetConfig_TypeDefinitionIndex = 16406;
+	inline static constexpr unsigned int PixAirGamePresetConfig_TypeDefinitionIndex = 16837;
 
 	class PixAirGamePresetConfig : public ::RPG::GameCore::JsonConfig
 	{

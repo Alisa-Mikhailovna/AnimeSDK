@@ -3,7 +3,7 @@
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatV2PopupSkillDescShowType_TypeDefinitionIndex = 78481;
+	inline static constexpr unsigned int DiceCombatV2PopupSkillDescShowType_TypeDefinitionIndex = 79726;
 
 	enum class DiceCombatV2PopupSkillDescShowType : ::System::Int32
 	{

@@ -4,22 +4,22 @@
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class Transform; }
 
-#define DKJPADJLJKI_CTOR_OFFSET UNITYSDK_OFFSET(0xFFEE5E0)
-#define DKJPADJLJKI_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0xFFEE420)
-#define DKJPADJLJKI_HCOIAPLKJPG_OFFSET UNITYSDK_OFFSET(0xFFEE550)
-#define DKJPADJLJKI_IDMOBNIGBDP_OFFSET UNITYSDK_OFFSET(0xFFEE4A0)
-#define DKJPADJLJKI_PLBBBPJGBMH_OFFSET UNITYSDK_OFFSET(0xFFEE370)
-#define DKJPADJLJKI__ONBIND_OFFSET UNITYSDK_OFFSET(0xFFEE180)
+#define DKJPADJLJKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1105D310)
+#define DKJPADJLJKI_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0x1105D140)
+#define DKJPADJLJKI_HCOIAPLKJPG_OFFSET UNITYSDK_OFFSET(0x1105D270)
+#define DKJPADJLJKI_IDMOBNIGBDP_OFFSET UNITYSDK_OFFSET(0x1105D1C0)
+#define DKJPADJLJKI_PLBBBPJGBMH_OFFSET UNITYSDK_OFFSET(0x1105D080)
+#define DKJPADJLJKI__ONBIND_OFFSET UNITYSDK_OFFSET(0x1105CE90)
 
-inline static constexpr unsigned int DKJPADJLJKI_TypeDefinitionIndex = 74022;
+inline static constexpr unsigned int DKJPADJLJKI_TypeDefinitionIndex = 75233;
 
 	class DKJPADJLJKI : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* GHGAKNDLKGM; // 0x60
-		::UnityEngine::Transform* FIACEDOMPEA; // 0x68
-		::UnityEngine::Transform* CDJGLKECPHI; // 0x70
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x78
+		::UnityEngine::Transform* CDJGLKECPHI; // 0x68
+		::UnityEngine::Transform* GHGAKNDLKGM; // 0x70
+		::UnityEngine::Transform* FIACEDOMPEA; // 0x78
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x80
 		// static const ::System::String* CMAAILAJKLG; // 0x0
 		// static const ::System::String* DGNLNMNPMGI; // 0x0
 		// static const ::System::String* ENFHEKDIEEN; // 0x0

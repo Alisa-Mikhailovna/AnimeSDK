@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsInDistrict; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GADGIEHNJOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1686B5F0)
-#define GADGIEHNJOL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1686B620)
+#define GADGIEHNJOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1736A730)
+#define GADGIEHNJOL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1736A760)
 
-inline static constexpr unsigned int GADGIEHNJOL_TypeDefinitionIndex = 54310;
+inline static constexpr unsigned int GADGIEHNJOL_TypeDefinitionIndex = 55439;
 
 	class GADGIEHNJOL
 	{

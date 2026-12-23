@@ -4,18 +4,18 @@
 class DFDCPCNBPAD;
 namespace System { class Object; }
 
-#define DFDCPCNBPAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F477550)
-#define DFDCPCNBPAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F477590)
-#define DFDCPCNBPAD___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F4775A0)
+#define DFDCPCNBPAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20345110)
+#define DFDCPCNBPAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20345150)
+#define DFDCPCNBPAD___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20345160)
 
-inline static constexpr unsigned int DFDCPCNBPAD___c_TypeDefinitionIndex = 29030;
+inline static constexpr unsigned int DFDCPCNBPAD___c_TypeDefinitionIndex = 29790;
 
 	class DFDCPCNBPAD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BFF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19590);
 		}
 
 		static ::System::Void _cctor()

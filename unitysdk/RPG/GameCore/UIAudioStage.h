@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UIAudioStage_TypeDefinitionIndex = 16542;
+	inline static constexpr unsigned int UIAudioStage_TypeDefinitionIndex = 16973;
 
 	enum class UIAudioStage : ::System::Int32
 	{

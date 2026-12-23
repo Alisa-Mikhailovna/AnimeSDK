@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SolverStageType_TypeDefinitionIndex = 37709;
+	inline static constexpr unsigned int B2SolverStageType_TypeDefinitionIndex = 38369;
 
 	enum class B2SolverStageType : ::System::Int32
 	{

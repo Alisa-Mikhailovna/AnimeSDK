@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ChenLingFesVCameraConfig; }
 namespace RPG::GameCore { class FloatCurve; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHENLINGFESGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79D9E0)
-#define RPG_GAMECORE_CHENLINGFESGAMECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E79D9F0)
-#define RPG_GAMECORE_CHENLINGFESGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E79D9B0)
+#define RPG_GAMECORE_CHENLINGFESGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64CE40)
+#define RPG_GAMECORE_CHENLINGFESGAMECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F64CE50)
+#define RPG_GAMECORE_CHENLINGFESGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F64CE10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesGameConfig_TypeDefinitionIndex = 18587;
+	inline static constexpr unsigned int ChenLingFesGameConfig_TypeDefinitionIndex = 19207;
 
 	class ChenLingFesGameConfig : public ::RPG::GameCore::LittleGameConstConfig
 	{

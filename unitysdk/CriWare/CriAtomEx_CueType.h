@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_CueType_TypeDefinitionIndex = 40947;
+	inline static constexpr unsigned int CriAtomEx_CueType_TypeDefinitionIndex = 41605;
 
 	enum class CriAtomEx_CueType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TransformComponent_ScaleSource_TypeDefinitionIndex = 58956;
+	inline static constexpr unsigned int TransformComponent_ScaleSource_TypeDefinitionIndex = 60087;
 
 	enum class TransformComponent_ScaleSource : ::System::Int32
 	{

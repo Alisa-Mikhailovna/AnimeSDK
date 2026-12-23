@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MAPIIGHJKEK_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B82D0)
+#define MAPIIGHJKEK_CTOR_OFFSET UNITYSDK_OFFSET(0xC87AFE0)
 
-inline static constexpr unsigned int MAPIIGHJKEK_TypeDefinitionIndex = 81979;
+inline static constexpr unsigned int MAPIIGHJKEK_TypeDefinitionIndex = 83890;
 
 	class MAPIIGHJKEK : public ::System::Object
 	{

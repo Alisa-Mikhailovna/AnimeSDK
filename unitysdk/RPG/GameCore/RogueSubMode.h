@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueSubMode_TypeDefinitionIndex = 10605;
+	inline static constexpr unsigned int RogueSubMode_TypeDefinitionIndex = 10896;
 
 	enum class RogueSubMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace TMPro::SpriteAssetUtilities
 {
-	inline static constexpr unsigned int SpriteAssetImportFormats_TypeDefinitionIndex = 45772;
+	inline static constexpr unsigned int SpriteAssetImportFormats_TypeDefinitionIndex = 46600;
 
 	enum class SpriteAssetImportFormats : ::System::Int32
 	{

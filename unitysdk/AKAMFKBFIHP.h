@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define AKAMFKBFIHP_CTOR_OFFSET UNITYSDK_OFFSET(0x12DAF380)
+#define AKAMFKBFIHP_CTOR_OFFSET UNITYSDK_OFFSET(0x16D1F170)
 
-inline static constexpr unsigned int AKAMFKBFIHP_TypeDefinitionIndex = 58416;
+inline static constexpr unsigned int AKAMFKBFIHP_TypeDefinitionIndex = 59547;
 
 	class AKAMFKBFIHP : public ::System::Object
 	{

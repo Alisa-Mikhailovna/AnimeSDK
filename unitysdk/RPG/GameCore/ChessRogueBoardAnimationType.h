@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChessRogueBoardAnimationType_TypeDefinitionIndex = 14911;
+	inline static constexpr unsigned int ChessRogueBoardAnimationType_TypeDefinitionIndex = 15279;
 
 	enum class ChessRogueBoardAnimationType : ::System::Int32
 	{

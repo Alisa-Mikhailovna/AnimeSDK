@@ -3,12 +3,12 @@
 #include "unitysdk/System/EventArgs.h"
 namespace System { class String; }
 
-#define SYSTEM_COMPONENTMODEL_PROPERTYCHANGINGEVENTARGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A4C00)
-#define SYSTEM_COMPONENTMODEL_PROPERTYCHANGINGEVENTARGS_SET_PROPERTYNAME_OFFSET UNITYSDK_OFFSET(0x1D5A4CB0)
+#define SYSTEM_COMPONENTMODEL_PROPERTYCHANGINGEVENTARGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E3F50)
+#define SYSTEM_COMPONENTMODEL_PROPERTYCHANGINGEVENTARGS_SET_PROPERTYNAME_OFFSET UNITYSDK_OFFSET(0x1E3E4000)
 
 namespace System::ComponentModel
 {
-	inline static constexpr unsigned int PropertyChangingEventArgs_TypeDefinitionIndex = 9584;
+	inline static constexpr unsigned int PropertyChangingEventArgs_TypeDefinitionIndex = 9713;
 
 	class PropertyChangingEventArgs : public ::System::EventArgs
 	{

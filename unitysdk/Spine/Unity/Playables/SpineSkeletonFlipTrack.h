@@ -7,13 +7,13 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 namespace UnityEngine::Timeline { class IPropertyCollector; }
 
-#define SPINE_UNITY_PLAYABLES_SPINESKELETONFLIPTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x1FFA65F0)
-#define SPINE_UNITY_PLAYABLES_SPINESKELETONFLIPTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA6690)
-#define SPINE_UNITY_PLAYABLES_SPINESKELETONFLIPTRACK_GATHERPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1FFA6680)
+#define SPINE_UNITY_PLAYABLES_SPINESKELETONFLIPTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0x20EA1B00)
+#define SPINE_UNITY_PLAYABLES_SPINESKELETONFLIPTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x20EA1BA0)
+#define SPINE_UNITY_PLAYABLES_SPINESKELETONFLIPTRACK_GATHERPROPERTIES_OFFSET UNITYSDK_OFFSET(0x20EA1B90)
 
 namespace Spine::Unity::Playables
 {
-	inline static constexpr unsigned int SpineSkeletonFlipTrack_TypeDefinitionIndex = 46942;
+	inline static constexpr unsigned int SpineSkeletonFlipTrack_TypeDefinitionIndex = 47770;
 
 	class SpineSkeletonFlipTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

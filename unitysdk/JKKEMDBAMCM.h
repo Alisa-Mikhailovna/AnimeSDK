@@ -5,11 +5,11 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define JKKEMDBAMCM_CTOR_OFFSET UNITYSDK_OFFSET(0xBA47A30)
-#define JKKEMDBAMCM_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0xBA479A0)
-#define JKKEMDBAMCM_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0xBA47910)
+#define JKKEMDBAMCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC134770)
+#define JKKEMDBAMCM_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0xC1346E0)
+#define JKKEMDBAMCM_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0xC134650)
 
-inline static constexpr unsigned int JKKEMDBAMCM_TypeDefinitionIndex = 71780;
+inline static constexpr unsigned int JKKEMDBAMCM_TypeDefinitionIndex = 72991;
 
 	class JKKEMDBAMCM : public ::System::Object
 	{

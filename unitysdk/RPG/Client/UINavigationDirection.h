@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UINavigationDirection_TypeDefinitionIndex = 75287;
+	inline static constexpr unsigned int UINavigationDirection_TypeDefinitionIndex = 76519;
 
 	enum class UINavigationDirection : ::System::Int32
 	{

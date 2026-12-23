@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_SERVERCODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1645F0)
+#define MIHOYO_SDK_SERVERCODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFAED80)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ServerCode_TypeDefinitionIndex = 7578;
+	inline static constexpr unsigned int ServerCode_TypeDefinitionIndex = 7593;
 
 	class ServerCode : public ::System::Object
 	{
@@ -30,8 +30,6 @@ namespace MiHoYo::SDK
 		// static const ::System::Object PAY_NOT_ELIGIBLE_PURCHASE; // 0x0
 		// static const ::System::Object ACTION_TICKET_INVALID; // 0x0
 		// static const ::System::Object PAY_ACCOUNT_ERROR; // 0x0
-		// static const ::System::Object GOOGLE_PC_TOKEN_ERROR; // 0x0
-		// static const ::System::Object PGOOGLE_PC_API_ERROR; // 0x0
 		// static const ::System::Object CN_PAY_ORDER_OVERDUE; // 0x0
 		// static const ::System::Object CN_PAY_ORDER_CLOSE; // 0x0
 		// static const ::System::Object CN_PAY_ORDER_FINISH; // 0x0
@@ -39,7 +37,6 @@ namespace MiHoYo::SDK
 		// static const ::System::Object LOGIN_AGE_GATE_REGISTER_RESTRICTED_CHALLENGE; // 0x0
 		// static const ::System::Object RISK_EC_BEGIN; // 0x0
 		// static const ::System::Object RISK_EC_BLOCKED; // 0x0
-		// static const ::System::Object RISK_EC_BLOCKED_BY_GOOGLEPC; // 0x0
 		// static const ::System::Object RISK_EC_END; // 0x0
 		// static const ::System::Object ACCOUNT_PLAT_INVALID_PARAMS; // 0x0
 		// static const ::System::Object ACCOUNT_PLAT_ACTION_TICKET_INVALID; // 0x0
@@ -65,10 +62,14 @@ namespace MiHoYo::SDK
 		// static const ::System::Object INVALID_AGE_GATE_EMAIL; // 0x0
 		// static const ::System::Object AGE_GATE_INVALID_PAYLOAD; // 0x0
 		// static const ::System::Object AGE_GATE_BR_CHALLENGE; // 0x0
+		// static const ::System::Object AGE_GATE_LOGIN_NEED_BIRTHDAY; // 0x0
+		// static const ::System::Object AGE_GATE_LOGIN_GAME_PERMISSION_DENIED; // 0x0
 		// static const ::System::Object AGE_GATE_TEEN_WITHOUT_VPC; // 0x0
 		// static const ::System::Object AGE_GATE_NEED_PERMISSION; // 0x0
 		// static const ::System::Object AGE_GATE_MINOR_WITHOUT_VPC; // 0x0
 		// static const ::System::Object AGE_GATE_INVALID_GAME_TOKEN; // 0x0
+		// static const ::System::Object AGE_GATE_BR_ADULT_NEED_AGE_ASSURANCE; // 0x0
+		// static const ::System::Object AGE_GATE_BR_PAYMENT_FORBIDDEN; // 0x0
 		// static const ::System::Object UGC_TOKEN_INVALID; // 0x0
 		// static const ::System::Object UGC_TOKEN_EXPIRED; // 0x0
 		// static const ::System::Object ACTION_TICKET_EXPIRED; // 0x0

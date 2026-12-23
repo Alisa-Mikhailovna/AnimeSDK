@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int QueueMode_TypeDefinitionIndex = 5743;
+	inline static constexpr unsigned int QueueMode_TypeDefinitionIndex = 5756;
 
 	enum class QueueMode : ::System::Int32
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int CHKOHFHNMBG_TypeDefinitionIndex = 50887;
+inline static constexpr unsigned int CHKOHFHNMBG_TypeDefinitionIndex = 51835;
 
 	class CHKOHFHNMBG : public ::System::Object
 	{

@@ -5,18 +5,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ResourceOverallRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RESOURCEOVERALLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD7560)
-#define RPG_GAMECORE_RESOURCEOVERALLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBD6FD0)
+#define RPG_GAMECORE_RESOURCEOVERALLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7E830)
+#define RPG_GAMECORE_RESOURCEOVERALLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA7E2A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResourceOverallRow_TypeDefinitionIndex = 14810;
+	inline static constexpr unsigned int ResourceOverallRow_TypeDefinitionIndex = 15178;
 
 	class ResourceOverallRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* CurrencyIDList; // 0x10
-		::System::String* PageKey; // 0x18
+		::System::String* PageKey; // 0x10
+		::Il2CppArray<::System::UInt32>* CurrencyIDList; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_RESOURCEOVERALLROW_CTOR_OFFSET))(this);

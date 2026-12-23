@@ -3,7 +3,7 @@
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int Settings_UIModes_TypeDefinitionIndex = 38906;
+	inline static constexpr unsigned int Settings_UIModes_TypeDefinitionIndex = 39565;
 
 	enum class Settings_UIModes : ::System::Int32
 	{

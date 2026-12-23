@@ -4,10 +4,10 @@
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class AnimatorControllerParameter; }
 
-#define HPPNJDAKAKO_HBIFBJENIIK_OFFSET UNITYSDK_OFFSET(0x30556A0)
-#define HPPNJDAKAKO_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0x3055690)
+#define HPPNJDAKAKO_HBIFBJENIIK_OFFSET UNITYSDK_OFFSET(0x307F480)
+#define HPPNJDAKAKO_PPEGOIODAKI_OFFSET UNITYSDK_OFFSET(0x307F470)
 
-inline static constexpr unsigned int HPPNJDAKAKO_TypeDefinitionIndex = 75444;
+inline static constexpr unsigned int HPPNJDAKAKO_TypeDefinitionIndex = 76678;
 
 	struct alignas(4) HPPNJDAKAKO
 	{

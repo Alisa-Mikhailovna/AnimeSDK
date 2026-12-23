@@ -5,7 +5,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int OffMeshLinkData_TypeDefinitionIndex = 5655;
+	inline static constexpr unsigned int OffMeshLinkData_TypeDefinitionIndex = 5668;
 
 	struct alignas(4) OffMeshLinkData
 	{

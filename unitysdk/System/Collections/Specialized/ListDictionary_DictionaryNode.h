@@ -4,7 +4,7 @@
 namespace System { class Object; }
 namespace System::Collections::Specialized { class ListDictionary_DictionaryNode; }
 
-#define SYSTEM_COLLECTIONS_SPECIALIZED_LISTDICTIONARY_DICTIONARYNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x202863B0)
+#define SYSTEM_COLLECTIONS_SPECIALIZED_LISTDICTIONARY_DICTIONARYNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x211815F0)
 
 namespace System::Collections::Specialized
 {

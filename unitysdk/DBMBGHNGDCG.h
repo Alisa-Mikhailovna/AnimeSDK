@@ -12,41 +12,41 @@ namespace UnityEngine { class RPGDensityMapGrassBlockData; }
 namespace UnityEngine { class RPGPointCloudGrassBlock; }
 namespace UnityEngine { class RPGPointCloudGrassBlockData; }
 
-#define DBMBGHNGDCG_BLIFBCCOCBG_OFFSET UNITYSDK_OFFSET(0xEB8F340)
-#define DBMBGHNGDCG_CLEAR_OFFSET UNITYSDK_OFFSET(0xEB8F950)
-#define DBMBGHNGDCG_CNHNHPCLBGE_OFFSET UNITYSDK_OFFSET(0xEB8F7D0)
-#define DBMBGHNGDCG_CTOR_OFFSET UNITYSDK_OFFSET(0xEB8EF90)
-#define DBMBGHNGDCG_DJJCENLOFNL_OFFSET UNITYSDK_OFFSET(0xEB8F9C0)
-#define DBMBGHNGDCG_EMPOHEAAGEM_OFFSET UNITYSDK_OFFSET(0xEB8F390)
-#define DBMBGHNGDCG_FADMCAOKNEP_OFFSET UNITYSDK_OFFSET(0xEB8FAD0)
-#define DBMBGHNGDCG_IGDIEBODAAH_OFFSET UNITYSDK_OFFSET(0xEB8FBF0)
-#define DBMBGHNGDCG_KPJGDHLENIP_1_OFFSET UNITYSDK_OFFSET(0xEB8F2A0)
-#define DBMBGHNGDCG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xEB8F200)
-#define DBMBGHNGDCG_LNPEPBEIABL_OFFSET UNITYSDK_OFFSET(0xEB8F4C0)
-#define DBMBGHNGDCG_OAAKNEJFBPJ_OFFSET UNITYSDK_OFFSET(0xEB8EF80)
+#define DBMBGHNGDCG_BLIFBCCOCBG_OFFSET UNITYSDK_OFFSET(0xF8496F0)
+#define DBMBGHNGDCG_CLEAR_OFFSET UNITYSDK_OFFSET(0xF849D00)
+#define DBMBGHNGDCG_CNHNHPCLBGE_OFFSET UNITYSDK_OFFSET(0xF849B80)
+#define DBMBGHNGDCG_CTOR_OFFSET UNITYSDK_OFFSET(0xF8492D0)
+#define DBMBGHNGDCG_DJJCENLOFNL_OFFSET UNITYSDK_OFFSET(0xF849D70)
+#define DBMBGHNGDCG_EMPOHEAAGEM_OFFSET UNITYSDK_OFFSET(0xF849740)
+#define DBMBGHNGDCG_FADMCAOKNEP_OFFSET UNITYSDK_OFFSET(0xF849E80)
+#define DBMBGHNGDCG_IGDIEBODAAH_OFFSET UNITYSDK_OFFSET(0xF849FA0)
+#define DBMBGHNGDCG_KPJGDHLENIP_1_OFFSET UNITYSDK_OFFSET(0xF849650)
+#define DBMBGHNGDCG_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xF8495B0)
+#define DBMBGHNGDCG_LNPEPBEIABL_OFFSET UNITYSDK_OFFSET(0xF849870)
+#define DBMBGHNGDCG_OAAKNEJFBPJ_OFFSET UNITYSDK_OFFSET(0xF8492C0)
 
-inline static constexpr unsigned int DBMBGHNGDCG_TypeDefinitionIndex = 76060;
+inline static constexpr unsigned int DBMBGHNGDCG_TypeDefinitionIndex = 77292;
 
 	class DBMBGHNGDCG : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::String*>* FPHJGLPPBOP; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* OECIKJPPOOO; // 0x18
-		::System::Collections::Generic::List_1<::System::Single>* JEPMBKBLIFC; // 0x20
-		::UnityEngine::RPGPointCloudGrassBlockData* JBAMGBLGEBJ; // 0x28
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* FDEBDPJFENF; // 0x30
-		::System::Collections::Generic::List_1<::System::Byte>* NCOHMMFINEA; // 0x38
-		::UnityEngine::RPGPointCloudGrassBlock* NHOEBAPIGKM; // 0x40
-		::System::Collections::Generic::List_1<::System::String*>* GELDIDBCHCC; // 0x48
-		::LJFHKAJPFNE* NFPCBMCGFDD; // 0x50
+		::System::Collections::Generic::List_1<::System::Single>* JEPMBKBLIFC; // 0x10
+		::RPG::GameCore::LodConfig* JBBMEJIJPBP; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* FDEBDPJFENF; // 0x20
+		::System::Collections::Generic::List_1<::System::UInt64>* GKPMBHHPEGF; // 0x28
+		::UnityEngine::RPGPointCloudGrassBlockData* JBAMGBLGEBJ; // 0x30
+		::UnityEngine::RPGDensityMapGrassBlock* IEHCJNFHECG; // 0x38
+		::System::Collections::Generic::List_1<::System::Byte>* NCOHMMFINEA; // 0x40
+		::UnityEngine::RPGPointCloudGrassBlock* NHOEBAPIGKM; // 0x48
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* FPKJNLHKFKK; // 0x50
 		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* IGCOEIBEFDN; // 0x58
-		::UnityEngine::RPGDensityMapGrassBlockData* CLHOBDAOMIJ; // 0x60
-		::UnityEngine::RPGDensityMapGrassBlock* IEHCJNFHECG; // 0x68
-		::System::Collections::Generic::List_1<::System::UInt64>* GKPMBHHPEGF; // 0x70
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* FPKJNLHKFKK; // 0x78
-		::RPG::GameCore::LodConfig* JBBMEJIJPBP; // 0x80
-		::RPG::GameCore::StageLodMapConfig* PBNONFEOHLD; // 0x88
-		::System::Collections::Generic::List_1<::System::UInt32>* PHIDMHJOJHE; // 0x90
+		::System::Collections::Generic::List_1<::System::String*>* FPHJGLPPBOP; // 0x60
+		::System::Collections::Generic::List_1<::System::String*>* GELDIDBCHCC; // 0x68
+		::UnityEngine::RPGDensityMapGrassBlockData* CLHOBDAOMIJ; // 0x70
+		::System::Collections::Generic::List_1<::System::UInt32>* OECIKJPPOOO; // 0x78
+		::LJFHKAJPFNE* NFPCBMCGFDD; // 0x80
+		::System::Collections::Generic::List_1<::System::UInt32>* PHIDMHJOJHE; // 0x88
+		::RPG::GameCore::StageLodMapConfig* PBNONFEOHLD; // 0x90
 		::System::Byte FCFLPEKEFBD; // 0x98
 		::System::Void _ctor()
 		{

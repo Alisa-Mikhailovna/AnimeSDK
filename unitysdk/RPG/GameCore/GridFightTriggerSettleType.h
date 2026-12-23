@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTriggerSettleType_TypeDefinitionIndex = 25099;
+	inline static constexpr unsigned int GridFightTriggerSettleType_TypeDefinitionIndex = 25756;
 
 	enum class GridFightTriggerSettleType : ::System::Int32
 	{

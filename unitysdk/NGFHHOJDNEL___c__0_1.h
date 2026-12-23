@@ -1,13 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
+namespace System { class IDisposable; }
 namespace System { class Object; }
 namespace System { class String; }
+namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace UnityEngine::Events { template <typename T> class UnityAction_1; }
 namespace UnityEngine::UI { class InputField; }
 
-inline static constexpr unsigned int NGFHHOJDNEL___c__0_1_TypeDefinitionIndex = 50973;
+inline static constexpr unsigned int NGFHHOJDNEL___c__0_1_TypeDefinitionIndex = 52016;
 
 	template <typename T>
 	class NGFHHOJDNEL___c__0_1 : public ::System::Object
@@ -23,14 +25,9 @@ inline static constexpr unsigned int NGFHHOJDNEL___c__0_1_TypeDefinitionIndex = 
 			return (::System::Action_2<::UnityEngine::UI::InputField*, ::System::String*>**)UnitySDK::FromName("", "<>c__0`1")->GetStaticField(0x0);
 		}
 
-		static ::System::Action_2<::UnityEngine::UI::InputField*, ::UnityEngine::Events::UnityAction_1<::System::String*>*>** StaticGet___9__0_1()
+		static ::System::Func_3<::UnityEngine::UI::InputField*, ::UnityEngine::Events::UnityAction_1<::System::String*>*, ::System::IDisposable*>** StaticGet___9__0_1()
 		{
-			return (::System::Action_2<::UnityEngine::UI::InputField*, ::UnityEngine::Events::UnityAction_1<::System::String*>*>**)UnitySDK::FromName("", "<>c__0`1")->GetStaticField(0x0);
-		}
-
-		static ::System::Action_2<::UnityEngine::UI::InputField*, ::UnityEngine::Events::UnityAction_1<::System::String*>*>** StaticGet___9__0_2()
-		{
-			return (::System::Action_2<::UnityEngine::UI::InputField*, ::UnityEngine::Events::UnityAction_1<::System::String*>*>**)UnitySDK::FromName("", "<>c__0`1")->GetStaticField(0x0);
+			return (::System::Func_3<::UnityEngine::UI::InputField*, ::UnityEngine::Events::UnityAction_1<::System::String*>*, ::System::IDisposable*>**)UnitySDK::FromName("", "<>c__0`1")->GetStaticField(0x0);
 		}
 
 	};

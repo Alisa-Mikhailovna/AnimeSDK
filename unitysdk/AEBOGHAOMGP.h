@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { class Type; }
@@ -9,18 +9,18 @@ namespace System::Collections::Concurrent { template <typename T1, typename T2> 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Reflection { class MemberInfo; }
 
-#define AEBOGHAOMGP_CCTOR_OFFSET UNITYSDK_OFFSET(0xB7B1430)
-#define AEBOGHAOMGP_OEBACHHOCII_OFFSET UNITYSDK_OFFSET(0xB7B08B0)
-#define AEBOGHAOMGP_OEPCGHPGFOK_OFFSET UNITYSDK_OFFSET(0xB7B0750)
+#define AEBOGHAOMGP_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA7EF50)
+#define AEBOGHAOMGP_OEBACHHOCII_OFFSET UNITYSDK_OFFSET(0xDA7E3D0)
+#define AEBOGHAOMGP_OEPCGHPGFOK_OFFSET UNITYSDK_OFFSET(0xDA7E270)
 
-inline static constexpr unsigned int AEBOGHAOMGP_TypeDefinitionIndex = 69182;
+inline static constexpr unsigned int AEBOGHAOMGP_TypeDefinitionIndex = 70383;
 
 	class AEBOGHAOMGP : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Reflection::MemberInfo*>*>** StaticGet_LFEOEENNDBB()
 		{
-			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Reflection::MemberInfo*>*>**)UnitySDK::FromName("", "AEBOGHAOMGP")->GetStaticField(0x41E30);
+			return (::System::Collections::Concurrent::ConcurrentDictionary_2<::System::Type*, ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Reflection::MemberInfo*>*>**)UnitySDK::FromName("", "AEBOGHAOMGP")->GetStaticField(0x22170);
 		}
 
 		// static const ::System::String* IBOJIJDDBHF; // 0x0
@@ -37,9 +37,9 @@ inline static constexpr unsigned int AEBOGHAOMGP_TypeDefinitionIndex = 69182;
 			return ((::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Reflection::MemberInfo*>*(*)(::System::Type*))((::PBYTE)hIl2Cpp + AEBOGHAOMGP_OEPCGHPGFOK_OFFSET))(a1);
 		}
 
-		static ::System::Object* OEBACHHOCII(::System::String* a1, ::DMGLFMNEJGL* a2)
+		static ::System::Object* OEBACHHOCII(::System::String* a1, ::RPG::Client::ITextProcessorContextProvider* a2)
 		{
-			return ((::System::Object*(*)(::System::String*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + AEBOGHAOMGP_OEBACHHOCII_OFFSET))(a1, a2);
+			return ((::System::Object*(*)(::System::String*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + AEBOGHAOMGP_OEBACHHOCII_OFFSET))(a1, a2);
 		}
 
 	};

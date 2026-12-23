@@ -4,12 +4,12 @@
 class FNKHNOMEMFD;
 namespace RPG::Client::BlindBox::Trade { class BlindBoxTradeFlowService; }
 
-#define RPG_CLIENT_BLINDBOX_TRADE_BLINDBOXTRADEFLOWSERVICE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD1FB8E0)
-#define RPG_CLIENT_BLINDBOX_TRADE_BLINDBOXTRADEFLOWSERVICE___C__DISPLAYCLASS12_0__PUBLISHPRIVATEORDER_B__0_OFFSET UNITYSDK_OFFSET(0xD1FDBD0)
+#define RPG_CLIENT_BLINDBOX_TRADE_BLINDBOXTRADEFLOWSERVICE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB31210)
+#define RPG_CLIENT_BLINDBOX_TRADE_BLINDBOXTRADEFLOWSERVICE___C__DISPLAYCLASS12_0__PUBLISHPRIVATEORDER_B__0_OFFSET UNITYSDK_OFFSET(0xDB33510)
 
 namespace RPG::Client::BlindBox::Trade
 {
-	inline static constexpr unsigned int BlindBoxTradeFlowService___c__DisplayClass12_0_TypeDefinitionIndex = 77223;
+	inline static constexpr unsigned int BlindBoxTradeFlowService___c__DisplayClass12_0_TypeDefinitionIndex = 78467;
 
 	class BlindBoxTradeFlowService___c__DisplayClass12_0 : public ::System::Object
 	{

@@ -5,7 +5,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int PinnedObject_1_TypeDefinitionIndex = 46871;
+	inline static constexpr unsigned int PinnedObject_1_TypeDefinitionIndex = 47699;
 
 	template <typename T>
 	class PinnedObject_1 : public ::System::Object

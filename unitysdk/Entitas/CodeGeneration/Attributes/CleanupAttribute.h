@@ -3,11 +3,11 @@
 #include "unitysdk/Entitas/CodeGeneration/Attributes/CleanupMode.h"
 #include "unitysdk/System/Attribute.h"
 
-#define ENTITAS_CODEGENERATION_ATTRIBUTES_CLEANUPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1759C800)
+#define ENTITAS_CODEGENERATION_ATTRIBUTES_CLEANUPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x17E962A0)
 
 namespace Entitas::CodeGeneration::Attributes
 {
-	inline static constexpr unsigned int CleanupAttribute_TypeDefinitionIndex = 10077;
+	inline static constexpr unsigned int CleanupAttribute_TypeDefinitionIndex = 10206;
 
 	class CleanupAttribute : public ::System::Attribute
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapRotationChargerConfig; }
 
-#define RPG_GAMECORE_MAPROTATIONCHARGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA499B0)
-#define RPG_GAMECORE_MAPROTATIONCHARGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA49840)
+#define RPG_GAMECORE_MAPROTATIONCHARGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F3E50)
+#define RPG_GAMECORE_MAPROTATIONCHARGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F3D10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationChargerConfig_TypeDefinitionIndex = 17191;
+	inline static constexpr unsigned int MapRotationChargerConfig_TypeDefinitionIndex = 17806;
 
 	class MapRotationChargerConfig : public ::RPG::GameCore::JsonConfig
 	{

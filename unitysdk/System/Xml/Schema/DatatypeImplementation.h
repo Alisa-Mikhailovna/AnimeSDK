@@ -20,30 +20,30 @@ namespace System::Xml::Schema { class XmlSchemaSimpleType; }
 namespace System::Xml::Schema { class XmlSchemaType; }
 namespace System::Xml::Schema { class XmlValueConverter; }
 
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_CCTOR_OFFSET UNITYSDK_OFFSET(0x20158720)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_COMPARE_OFFSET UNITYSDK_OFFSET(0x201622E0)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_CREATEBUILTINTYPES_OFFSET UNITYSDK_OFFSET(0x20160450)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_CREATEVALUECONVERTER_OFFSET UNITYSDK_OFFSET(0x20161ED0)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_CTOR_OFFSET UNITYSDK_OFFSET(0x20162340)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_DERIVEBYLIST_OFFSET UNITYSDK_OFFSET(0x2015E590)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_FINISHBUILTINTYPE_OFFSET UNITYSDK_OFFSET(0x20161760)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_FROMTYPENAME_OFFSET UNITYSDK_OFFSET(0x20161580)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_FROMXMLTOKENIZEDTYPE_OFFSET UNITYSDK_OFFSET(0x201614F0)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GETSIMPLETYPEFROMTYPECODE_OFFSET UNITYSDK_OFFSET(0x20161BF0)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GETTYPENAME_OFFSET UNITYSDK_OFFSET(0x20162240)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_ANYSIMPLETYPE_OFFSET UNITYSDK_OFFSET(0x20161430)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_BUILTINWHITESPACEFACET_OFFSET UNITYSDK_OFFSET(0x20162040)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_FACETSCHECKER_OFFSET UNITYSDK_OFFSET(0x20161EE0)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_RESTRICTION_OFFSET UNITYSDK_OFFSET(0x20162030)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_TOKENIZEDTYPE_OFFSET UNITYSDK_OFFSET(0x20161FD0)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_TYPECODE_OFFSET UNITYSDK_OFFSET(0x20162020)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_UNTYPEDATOMICTYPE_OFFSET UNITYSDK_OFFSET(0x20161490)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_VALUECONVERTER_OFFSET UNITYSDK_OFFSET(0x20161F40)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_VALUETYPE_OFFSET UNITYSDK_OFFSET(0x20161FE0)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_VARIETY_OFFSET UNITYSDK_OFFSET(0x20162010)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_ISEQUAL_OFFSET UNITYSDK_OFFSET(0x20161E40)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_PARSEVALUE_OFFSET UNITYSDK_OFFSET(0x20162050)
-#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_STARTBUILTINTYPE_OFFSET UNITYSDK_OFFSET(0x20161660)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_CCTOR_OFFSET UNITYSDK_OFFSET(0x21053C50)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_COMPARE_OFFSET UNITYSDK_OFFSET(0x2105D810)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_CREATEBUILTINTYPES_OFFSET UNITYSDK_OFFSET(0x2105B980)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_CREATEVALUECONVERTER_OFFSET UNITYSDK_OFFSET(0x2105D400)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_CTOR_OFFSET UNITYSDK_OFFSET(0x2105D870)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_DERIVEBYLIST_OFFSET UNITYSDK_OFFSET(0x21059AC0)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_FINISHBUILTINTYPE_OFFSET UNITYSDK_OFFSET(0x2105CC90)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_FROMTYPENAME_OFFSET UNITYSDK_OFFSET(0x2105CAB0)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_FROMXMLTOKENIZEDTYPE_OFFSET UNITYSDK_OFFSET(0x2105CA20)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GETSIMPLETYPEFROMTYPECODE_OFFSET UNITYSDK_OFFSET(0x2105D120)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GETTYPENAME_OFFSET UNITYSDK_OFFSET(0x2105D770)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_ANYSIMPLETYPE_OFFSET UNITYSDK_OFFSET(0x2105C960)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_BUILTINWHITESPACEFACET_OFFSET UNITYSDK_OFFSET(0x2105D570)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_FACETSCHECKER_OFFSET UNITYSDK_OFFSET(0x2105D410)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_RESTRICTION_OFFSET UNITYSDK_OFFSET(0x2105D560)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_TOKENIZEDTYPE_OFFSET UNITYSDK_OFFSET(0x2105D500)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_TYPECODE_OFFSET UNITYSDK_OFFSET(0x2105D550)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_UNTYPEDATOMICTYPE_OFFSET UNITYSDK_OFFSET(0x2105C9C0)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_VALUECONVERTER_OFFSET UNITYSDK_OFFSET(0x2105D470)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_VALUETYPE_OFFSET UNITYSDK_OFFSET(0x2105D510)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_GET_VARIETY_OFFSET UNITYSDK_OFFSET(0x2105D540)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_ISEQUAL_OFFSET UNITYSDK_OFFSET(0x2105D370)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_PARSEVALUE_OFFSET UNITYSDK_OFFSET(0x2105D580)
+#define SYSTEM_XML_SCHEMA_DATATYPEIMPLEMENTATION_STARTBUILTINTYPE_OFFSET UNITYSDK_OFFSET(0x2105CB90)
 
 namespace System::Xml::Schema
 {
@@ -52,429 +52,429 @@ namespace System::Xml::Schema
 	class DatatypeImplementation : public ::System::Xml::Schema::XmlSchemaDatatype
 	{
 	public:
-		::System::Xml::Schema::XmlSchemaType* parentSchemaType; // 0x10
-		::System::Xml::Schema::XmlValueConverter* valueConverter; // 0x18
+		::System::Xml::Schema::XmlValueConverter* valueConverter; // 0x10
+		::System::Xml::Schema::XmlSchemaType* parentSchemaType; // 0x18
 		::System::Xml::Schema::DatatypeImplementation* baseType; // 0x20
 		::System::Xml::Schema::RestrictionFacets* restriction; // 0x28
 		::System::Xml::Schema::XmlSchemaDatatypeVariety variety; // 0x30
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_anyAtomicType()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_string()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C010);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_char()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C018);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_base64Binary()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C020);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_timeNoTz()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C028);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_long()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C030);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_language()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C038);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_float()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C040);
-		}
-
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_qnameFacetsChecker()
-		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C048);
-		}
-
-		static ::Il2CppArray<::System::Object*>** StaticGet_c_XdrTypes()
-		{
-			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C050);
-		}
-
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_binaryFacetsChecker()
-		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C058);
-		}
-
-		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_yearMonthDurationType()
-		{
-			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C060);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_yearMonth()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C068);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_integer()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C070);
-		}
-
-		static ::Il2CppArray<::System::Object*>** StaticGet_c_XsdTypes()
-		{
-			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C078);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_time()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C080);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_unsignedShort()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C088);
-		}
-
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_miscFacetsChecker()
-		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C090);
-		}
-
-		static ::Il2CppArray<::System::Xml::Schema::XmlSchemaSimpleType*>** StaticGet_enumToTypeCode()
-		{
-			return (::Il2CppArray<::System::Xml::Schema::XmlSchemaSimpleType*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C098);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_unsignedInt()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0A0);
-		}
-
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_listFacetsChecker()
-		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0A8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_NMTOKEN()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0B0);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E170);
 		}
 
 		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_fixed()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0B8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_year()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0C0);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_ENUMERATION()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0C8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_NMTOKENS()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0D0);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_timeTz()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0D8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_decimal()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0E0);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_string()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0E8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_byte()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0F0);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_nonPositiveInteger()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C0F8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_anyURI()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C100);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_normalizedStringV1Compat()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C108);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_double()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C110);
-		}
-
-		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_untypedAtomicType()
-		{
-			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C118);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_IDREF()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C120);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_doubleXdr()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C128);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_unsignedByte()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C130);
-		}
-
-		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_dayTimeDurationType()
-		{
-			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C138);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_QNameXdr()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C140);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_short()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C148);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_dateTimeTz()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C150);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_boolean()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C158);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_day()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C160);
-		}
-
-		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_anySimpleType()
-		{
-			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C168);
-		}
-
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_unionFacetsChecker()
-		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C170);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_QName()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C178);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_uuid()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C180);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_untypedAtomicType()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C188);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_floatXdr()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C190);
-		}
-
-		static ::Il2CppArray<::System::Xml::Schema::DatatypeImplementation*>** StaticGet_c_tokenizedTypesXsd()
-		{
-			return (::Il2CppArray<::System::Xml::Schema::DatatypeImplementation*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C198);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_IDREFS()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1A0);
-		}
-
-		static ::System::Collections::Hashtable** StaticGet_builtinTypes()
-		{
-			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1A8);
-		}
-
-		static ::System::Xml::XmlQualifiedName** StaticGet_QnAnyType()
-		{
-			return (::System::Xml::XmlQualifiedName**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1B0);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_yearMonthDuration()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1B8);
-		}
-
-		static ::System::Xml::XmlQualifiedName** StaticGet_QnAnySimpleType()
-		{
-			return (::System::Xml::XmlQualifiedName**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1C0);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_anySimpleType()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1C8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_month()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1D0);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_ID()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1D8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_normalizedString()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1E0);
-		}
-
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_numeric2FacetsChecker()
-		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1E8);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_positiveInteger()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1F0);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E178);
 		}
 
 		static ::Il2CppArray<::System::Xml::Schema::DatatypeImplementation*>** StaticGet_c_tokenizedTypes()
 		{
-			return (::Il2CppArray<::System::Xml::Schema::DatatypeImplementation*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C1F8);
+			return (::Il2CppArray<::System::Xml::Schema::DatatypeImplementation*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E180);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_int()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_nonPositiveInteger()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C200);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E188);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_dayTimeDuration()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_IDREFS()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C208);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E190);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_nonNegativeInteger()
+		static ::System::Collections::Hashtable** StaticGet_builtinTypes()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C210);
+			return (::System::Collections::Hashtable**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E198);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_token()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_anyURI()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C218);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1A0);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_negativeInteger()
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_binaryFacetsChecker()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C220);
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1A8);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_NOTATION()
+		static ::System::Xml::XmlQualifiedName** StaticGet_QnAnySimpleType()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C228);
+			return (::System::Xml::XmlQualifiedName**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1B0);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_tokenV1Compat()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_doubleXdr()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C230);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1B8);
 		}
 
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_durationFacetsChecker()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_untypedAtomicType()
 		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C238);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1C0);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_duration()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_QNameXdr()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C240);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_dateTime()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C248);
-		}
-
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_monthDay()
-		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C250);
-		}
-
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_stringFacetsChecker()
-		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C258);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1C8);
 		}
 
 		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_date()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C260);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1D0);
 		}
 
-		static ::System::Xml::Schema::FacetsChecker** StaticGet_dateTimeFacetsChecker()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_int()
 		{
-			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C268);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1D8);
+		}
+
+		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_anySimpleType()
+		{
+			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1E0);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_long()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1E8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_month()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1F0);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_boolean()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E1F8);
+		}
+
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_qnameFacetsChecker()
+		{
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E200);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_dayTimeDuration()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E208);
+		}
+
+		static ::Il2CppArray<::System::Xml::Schema::DatatypeImplementation*>** StaticGet_c_tokenizedTypesXsd()
+		{
+			return (::Il2CppArray<::System::Xml::Schema::DatatypeImplementation*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E210);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_duration()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E218);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_unsignedByte()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E220);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_char()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E228);
+		}
+
+		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_untypedAtomicType()
+		{
+			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E230);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_language()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E238);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_year()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E240);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_floatXdr()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E248);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_day()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E250);
 		}
 
 		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_Name()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C270);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E258);
 		}
 
-		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_anyAtomicType()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_decimal()
 		{
-			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C278);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E260);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_NCName()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_timeNoTz()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C280);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E268);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_hexBinary()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_unsignedShort()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C288);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E270);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_ENTITY()
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_NMTOKEN()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C290);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E278);
 		}
 
-		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_dateTimeNoTz()
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_numeric2FacetsChecker()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C298);
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E280);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_tokenV1Compat()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E288);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_base64Binary()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E290);
 		}
 
 		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_ENTITIES()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C2A0);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E298);
 		}
 
 		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_unsignedLong()
 		{
-			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2C2A8);
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2A0);
+		}
+
+		static ::Il2CppArray<::System::Object*>** StaticGet_c_XdrTypes()
+		{
+			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2A8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_float()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2B0);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_anySimpleType()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2B8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_token()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2C0);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_ENUMERATION()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2C8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_NCName()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2D0);
+		}
+
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_unionFacetsChecker()
+		{
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2D8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_NMTOKENS()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2E0);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_yearMonth()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2E8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_monthDay()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2F0);
+		}
+
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_stringFacetsChecker()
+		{
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E2F8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_NOTATION()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E300);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_ID()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E308);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_ENTITY()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E310);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_dateTimeTz()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E318);
+		}
+
+		static ::Il2CppArray<::System::Object*>** StaticGet_c_XsdTypes()
+		{
+			return (::Il2CppArray<::System::Object*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E320);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_timeTz()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E328);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_short()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E330);
+		}
+
+		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_yearMonthDurationType()
+		{
+			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E338);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_positiveInteger()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E340);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_hexBinary()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E348);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_anyAtomicType()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E350);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_time()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E358);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_negativeInteger()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E360);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_uuid()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E368);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_normalizedString()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E370);
+		}
+
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_durationFacetsChecker()
+		{
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E378);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_double()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E380);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_normalizedStringV1Compat()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E388);
+		}
+
+		static ::Il2CppArray<::System::Xml::Schema::XmlSchemaSimpleType*>** StaticGet_enumToTypeCode()
+		{
+			return (::Il2CppArray<::System::Xml::Schema::XmlSchemaSimpleType*>**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E390);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_IDREF()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E398);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_dateTimeNoTz()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3A0);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_nonNegativeInteger()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3A8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_QName()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3B0);
+		}
+
+		static ::System::Xml::XmlQualifiedName** StaticGet_QnAnyType()
+		{
+			return (::System::Xml::XmlQualifiedName**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3B8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_unsignedInt()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3C0);
+		}
+
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_listFacetsChecker()
+		{
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3C8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_yearMonthDuration()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3D0);
+		}
+
+		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_anyAtomicType()
+		{
+			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3D8);
+		}
+
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_dateTimeFacetsChecker()
+		{
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3E0);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_dateTime()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3E8);
+		}
+
+		static ::System::Xml::Schema::XmlSchemaSimpleType** StaticGet_dayTimeDurationType()
+		{
+			return (::System::Xml::Schema::XmlSchemaSimpleType**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3F0);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_byte()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E3F8);
+		}
+
+		static ::System::Xml::Schema::DatatypeImplementation** StaticGet_c_integer()
+		{
+			return (::System::Xml::Schema::DatatypeImplementation**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E400);
+		}
+
+		static ::System::Xml::Schema::FacetsChecker** StaticGet_miscFacetsChecker()
+		{
+			return (::System::Xml::Schema::FacetsChecker**)UnitySDK::FromName("System.Xml.Schema", "DatatypeImplementation")->GetStaticField(0x2E408);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DKFPCAADLNA_TypeDefinitionIndex = 72004;
+inline static constexpr unsigned int DKFPCAADLNA_TypeDefinitionIndex = 73217;
 
 	class DKFPCAADLNA
 	{

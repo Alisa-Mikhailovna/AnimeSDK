@@ -5,25 +5,25 @@ namespace RPG::Client { class ChimeraWorkRoundOptionData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_CHIMERAWORKROUNDOPTIONSDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4D1600)
-#define RPG_CLIENT_CHIMERAWORKROUNDOPTIONSDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D1640)
-#define RPG_CLIENT_CHIMERAWORKROUNDOPTIONSDATA___C__GET_BANNEDARRANGEMENTS_B__9_0_OFFSET UNITYSDK_OFFSET(0xD4D1650)
+#define RPG_CLIENT_CHIMERAWORKROUNDOPTIONSDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE0C910)
+#define RPG_CLIENT_CHIMERAWORKROUNDOPTIONSDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDE0C950)
+#define RPG_CLIENT_CHIMERAWORKROUNDOPTIONSDATA___C__GET_BANNEDARRANGEMENTS_B__9_0_OFFSET UNITYSDK_OFFSET(0xDE0C960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraWorkRoundOptionsData___c_TypeDefinitionIndex = 64954;
+	inline static constexpr unsigned int ChimeraWorkRoundOptionsData___c_TypeDefinitionIndex = 66138;
 
 	class ChimeraWorkRoundOptionsData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x156D0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EFD0);
 		}
 
 		static ::System::Func_2<::RPG::Client::ChimeraWorkRoundOptionData*, ::Il2CppArray<::System::UInt32>*>** StaticGet___9__9_0()
 		{
-			return (::System::Func_2<::RPG::Client::ChimeraWorkRoundOptionData*, ::Il2CppArray<::System::UInt32>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x156D8);
+			return (::System::Func_2<::RPG::Client::ChimeraWorkRoundOptionData*, ::Il2CppArray<::System::UInt32>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EFD8);
 		}
 
 		static ::System::Void _cctor()

@@ -5,13 +5,13 @@
 #include "unitysdk/UnityEngine/TextCore/GlyphRect.h"
 namespace UnityEngine { class Sprite; }
 
-#define TMPRO_TMP_SPRITEGLYPH_CTOR_1_OFFSET UNITYSDK_OFFSET(0x205D3CB0)
-#define TMPRO_TMP_SPRITEGLYPH_CTOR_2_OFFSET UNITYSDK_OFFSET(0x205D3D00)
-#define TMPRO_TMP_SPRITEGLYPH_CTOR_OFFSET UNITYSDK_OFFSET(0x205D3980)
+#define TMPRO_TMP_SPRITEGLYPH_CTOR_1_OFFSET UNITYSDK_OFFSET(0x214CB570)
+#define TMPRO_TMP_SPRITEGLYPH_CTOR_2_OFFSET UNITYSDK_OFFSET(0x214CB5C0)
+#define TMPRO_TMP_SPRITEGLYPH_CTOR_OFFSET UNITYSDK_OFFSET(0x214CB240)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_SpriteGlyph_TypeDefinitionIndex = 45713;
+	inline static constexpr unsigned int TMP_SpriteGlyph_TypeDefinitionIndex = 46541;
 
 	class TMP_SpriteGlyph : public ::UnityEngine::TextCore::Glyph
 	{

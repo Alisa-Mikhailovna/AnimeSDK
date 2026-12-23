@@ -6,10 +6,10 @@
 namespace RPG::Client { class MonoEmoBlendShapesController; }
 namespace System { class Object; }
 
-#define DEKBOIPIBHM_CTOR_OFFSET UNITYSDK_OFFSET(0xF173260)
-#define DEKBOIPIBHM_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0xF1731D0)
+#define DEKBOIPIBHM_CTOR_OFFSET UNITYSDK_OFFSET(0xFDFE760)
+#define DEKBOIPIBHM_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0xFDFE6D0)
 
-inline static constexpr unsigned int DEKBOIPIBHM_TypeDefinitionIndex = 49805;
+inline static constexpr unsigned int DEKBOIPIBHM_TypeDefinitionIndex = 50667;
 
 	class DEKBOIPIBHM : public ::UnityEngine::Playables::PlayableBehaviour
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define LLIEBGABMIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8C1810)
+#define LLIEBGABMIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E705040)
 
-inline static constexpr unsigned int LLIEBGABMIO_TypeDefinitionIndex = 37988;
+inline static constexpr unsigned int LLIEBGABMIO_TypeDefinitionIndex = 38648;
 
 	class LLIEBGABMIO : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

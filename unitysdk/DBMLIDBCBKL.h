@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define DBMLIDBCBKL_CTOR_OFFSET UNITYSDK_OFFSET(0xEB91AF0)
-#define DBMLIDBCBKL_IOBPNAFKJCH_OFFSET UNITYSDK_OFFSET(0xEB91A70)
-#define DBMLIDBCBKL_MDOIFCJKHJK_OFFSET UNITYSDK_OFFSET(0xEB91AB0)
+#define DBMLIDBCBKL_CTOR_OFFSET UNITYSDK_OFFSET(0xF84C8F0)
+#define DBMLIDBCBKL_IOBPNAFKJCH_OFFSET UNITYSDK_OFFSET(0xF84C870)
+#define DBMLIDBCBKL_MDOIFCJKHJK_OFFSET UNITYSDK_OFFSET(0xF84C8B0)
 
-inline static constexpr unsigned int DBMLIDBCBKL_TypeDefinitionIndex = 48616;
+inline static constexpr unsigned int DBMLIDBCBKL_TypeDefinitionIndex = 49462;
 
 	class DBMLIDBCBKL : public ::System::Object
 	{

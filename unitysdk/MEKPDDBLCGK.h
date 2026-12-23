@@ -13,56 +13,56 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MEKPDDBLCGK_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FD59B30)
-#define MEKPDDBLCGK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD59EF0)
-#define MEKPDDBLCGK_CLONE_OFFSET UNITYSDK_OFFSET(0x1FD595A0)
-#define MEKPDDBLCGK_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FD594A0)
-#define MEKPDDBLCGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD59420)
-#define MEKPDDBLCGK_DPFLPFADJNK_OFFSET UNITYSDK_OFFSET(0x1FD59600)
-#define MEKPDDBLCGK_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FD59660)
-#define MEKPDDBLCGK_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FD59630)
-#define MEKPDDBLCGK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FD597C0)
-#define MEKPDDBLCGK_GJDHLMPNHIK_OFFSET UNITYSDK_OFFSET(0x1FD595D0)
-#define MEKPDDBLCGK_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FD593E0)
-#define MEKPDDBLCGK_JKLDHNNGNCK_OFFSET UNITYSDK_OFFSET(0x1FD595F0)
-#define MEKPDDBLCGK_KHINOGAEHBI_OFFSET UNITYSDK_OFFSET(0x1FD59620)
-#define MEKPDDBLCGK_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FD59DB0)
-#define MEKPDDBLCGK_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FD59CE0)
-#define MEKPDDBLCGK_MJOEMBBMBON_OFFSET UNITYSDK_OFFSET(0x1FD59610)
-#define MEKPDDBLCGK_OACFKOBFCIN_OFFSET UNITYSDK_OFFSET(0x1FD595E0)
-#define MEKPDDBLCGK_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FD59410)
-#define MEKPDDBLCGK_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FD59920)
-#define MEKPDDBLCGK_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FD59980)
+#define MEKPDDBLCGK_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20C3ABF0)
+#define MEKPDDBLCGK_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C3AFD0)
+#define MEKPDDBLCGK_CLONE_OFFSET UNITYSDK_OFFSET(0x20C3A650)
+#define MEKPDDBLCGK_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20C3A550)
+#define MEKPDDBLCGK_CTOR_OFFSET UNITYSDK_OFFSET(0x20C3A4D0)
+#define MEKPDDBLCGK_DPFLPFADJNK_OFFSET UNITYSDK_OFFSET(0x20C3A6B0)
+#define MEKPDDBLCGK_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20C3A710)
+#define MEKPDDBLCGK_EQUALS_OFFSET UNITYSDK_OFFSET(0x20C3A6E0)
+#define MEKPDDBLCGK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20C3A870)
+#define MEKPDDBLCGK_GJDHLMPNHIK_OFFSET UNITYSDK_OFFSET(0x20C3A680)
+#define MEKPDDBLCGK_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20C3A490)
+#define MEKPDDBLCGK_JKLDHNNGNCK_OFFSET UNITYSDK_OFFSET(0x20C3A6A0)
+#define MEKPDDBLCGK_KHINOGAEHBI_OFFSET UNITYSDK_OFFSET(0x20C3A6C0)
+#define MEKPDDBLCGK_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20C3AE80)
+#define MEKPDDBLCGK_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20C3ADB0)
+#define MEKPDDBLCGK_MJOEMBBMBON_OFFSET UNITYSDK_OFFSET(0x20C3A6D0)
+#define MEKPDDBLCGK_OACFKOBFCIN_OFFSET UNITYSDK_OFFSET(0x20C3A690)
+#define MEKPDDBLCGK_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20C3A4C0)
+#define MEKPDDBLCGK_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20C3A9D0)
+#define MEKPDDBLCGK_WRITETO_OFFSET UNITYSDK_OFFSET(0x20C3AA30)
 
-inline static constexpr unsigned int MEKPDDBLCGK_TypeDefinitionIndex = 27411;
+inline static constexpr unsigned int MEKPDDBLCGK_TypeDefinitionIndex = 28129;
 
 	class MEKPDDBLCGK : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* FLHOIFJLDCM; // 0x10
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
-		::Google::Protobuf::Collections::RepeatedField_1<::ABCHBKBKCDF*>* CBFGBDBJHID; // 0x20
+		::Google::Protobuf::Collections::RepeatedField_1<::ABCHBKBKCDF*>* CBFGBDBJHID; // 0x18
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x20
 		::System::UInt32 MNPCFPKHFAB; // 0x28
 		::System::UInt32 IDPMGABNGKO; // 0x2C
-		static ::Google::Protobuf::FieldCodec_1<::ABCHBKBKCDF*>** StaticGet_DDFODHOFBIP()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::ABCHBKBKCDF*>**)UnitySDK::FromName("", "MEKPDDBLCGK")->GetStaticField(0x51DF0);
-		}
-
 		static ::Google::Protobuf::MessageParser_1<::MEKPDDBLCGK*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::MEKPDDBLCGK*>**)UnitySDK::FromName("", "MEKPDDBLCGK")->GetStaticField(0x51DF8);
+			return (::Google::Protobuf::MessageParser_1<::MEKPDDBLCGK*>**)UnitySDK::FromName("", "MEKPDDBLCGK")->GetStaticField(0x300C0);
+		}
+
+		static ::Google::Protobuf::FieldCodec_1<::ABCHBKBKCDF*>** StaticGet_DDFODHOFBIP()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::ABCHBKBKCDF*>**)UnitySDK::FromName("", "MEKPDDBLCGK")->GetStaticField(0x300C8);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_JNLOIKKDOFA()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "MEKPDDBLCGK")->GetStaticField(0x51E00);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "MEKPDDBLCGK")->GetStaticField(0x300D0);
 		}
 
 		// static const ::System::Object INDBKLPEMDP; // 0x0
 		// static const ::System::Object OOGKNMKNJNI; // 0x0
-		// static const ::System::Object IMGDAOEBONP; // 0x0
 		// static const ::System::Object PMGMOKACFAP; // 0x0
+		// static const ::System::Object IMGDAOEBONP; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MEKPDDBLCGK_CTOR_OFFSET))(this);
@@ -113,14 +113,14 @@ inline static constexpr unsigned int MEKPDDBLCGK_TypeDefinitionIndex = 27411;
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MEKPDDBLCGK_DPFLPFADJNK_OFFSET))(this, a1);
 		}
 
-		::Google::Protobuf::Collections::RepeatedField_1<::ABCHBKBKCDF*>* MJOEMBBMBON()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::ABCHBKBKCDF*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MEKPDDBLCGK_MJOEMBBMBON_OFFSET))(this);
-		}
-
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* KHINOGAEHBI()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MEKPDDBLCGK_KHINOGAEHBI_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::ABCHBKBKCDF*>* MJOEMBBMBON()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::ABCHBKBKCDF*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MEKPDDBLCGK_MJOEMBBMBON_OFFSET))(this);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

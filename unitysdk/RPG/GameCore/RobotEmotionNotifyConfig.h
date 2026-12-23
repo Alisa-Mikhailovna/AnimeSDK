@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RobotEmotionNotifyConfig; }
 
-#define RPG_GAMECORE_ROBOTEMOTIONNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE60A0)
-#define RPG_GAMECORE_ROBOTEMOTIONNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBE5FC0)
+#define RPG_GAMECORE_ROBOTEMOTIONNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA8D340)
+#define RPG_GAMECORE_ROBOTEMOTIONNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA8D260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RobotEmotionNotifyConfig_TypeDefinitionIndex = 17127;
+	inline static constexpr unsigned int RobotEmotionNotifyConfig_TypeDefinitionIndex = 17742;
 
 	class RobotEmotionNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

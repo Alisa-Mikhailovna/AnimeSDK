@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2HexColor_TypeDefinitionIndex = 37612;
+	inline static constexpr unsigned int B2HexColor_TypeDefinitionIndex = 38272;
 
 	enum class B2HexColor : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DisableNpcSyncMovementReason_TypeDefinitionIndex = 75422;
+	inline static constexpr unsigned int DisableNpcSyncMovementReason_TypeDefinitionIndex = 76656;
 
 	enum class DisableNpcSyncMovementReason : ::System::Int32
 	{

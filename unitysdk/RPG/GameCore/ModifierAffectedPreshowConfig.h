@@ -8,12 +8,12 @@ namespace RPG::GameCore { class ModifierAffectedPreshowConfig; }
 namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFIERAFFECTEDPRESHOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA6380)
-#define RPG_GAMECORE_MODIFIERAFFECTEDPRESHOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA60D0)
+#define RPG_GAMECORE_MODIFIERAFFECTEDPRESHOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9508F0)
+#define RPG_GAMECORE_MODIFIERAFFECTEDPRESHOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F950640)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierAffectedPreshowConfig_TypeDefinitionIndex = 18343;
+	inline static constexpr unsigned int ModifierAffectedPreshowConfig_TypeDefinitionIndex = 18963;
 
 	class ModifierAffectedPreshowConfig : public ::RPG::GameCore::JsonConfig
 	{

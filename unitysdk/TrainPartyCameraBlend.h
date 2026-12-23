@@ -5,10 +5,10 @@
 #include "unitysdk/BDKPOKGBPIH.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define TRAINPARTYCAMERABLEND_CTOR_OFFSET UNITYSDK_OFFSET(0xF4F95F0)
-#define TRAINPARTYCAMERABLEND_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xF4F9570)
+#define TRAINPARTYCAMERABLEND_CTOR_OFFSET UNITYSDK_OFFSET(0xFED0FC0)
+#define TRAINPARTYCAMERABLEND_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xFED0F40)
 
-inline static constexpr unsigned int TrainPartyCameraBlend_TypeDefinitionIndex = 48134;
+inline static constexpr unsigned int TrainPartyCameraBlend_TypeDefinitionIndex = 48980;
 
 	class TrainPartyCameraBlend : public ::UnityEngine::MonoBehaviour
 	{

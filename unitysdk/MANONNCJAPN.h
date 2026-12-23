@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class CJCHKDLALDN;
 
-#define MANONNCJAPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8C94F0)
+#define MANONNCJAPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E70CE50)
 
-inline static constexpr unsigned int MANONNCJAPN_TypeDefinitionIndex = 37131;
+inline static constexpr unsigned int MANONNCJAPN_TypeDefinitionIndex = 37791;
 
 	class MANONNCJAPN : public ::System::Object
 	{

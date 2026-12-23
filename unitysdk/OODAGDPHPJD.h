@@ -13,39 +13,39 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationClip; }
 namespace UnityEngine { class AvatarMask; }
 
-#define OODAGDPHPJD_ACDGPABGIFE_OFFSET UNITYSDK_OFFSET(0xC870970)
-#define OODAGDPHPJD_APEMGFKKGLH_OFFSET UNITYSDK_OFFSET(0xC871440)
-#define OODAGDPHPJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC86FE80)
-#define OODAGDPHPJD_IHEMOMLOIAO_OFFSET UNITYSDK_OFFSET(0xC870C40)
-#define OODAGDPHPJD_IOJMFPEDAIP_OFFSET UNITYSDK_OFFSET(0xC870D30)
-#define OODAGDPHPJD_KCDBAJEGGKB_OFFSET UNITYSDK_OFFSET(0xC871310)
-#define OODAGDPHPJD_KDCPINKDNFK_OFFSET UNITYSDK_OFFSET(0xC870F60)
-#define OODAGDPHPJD_OFCFJCBHKNB_OFFSET UNITYSDK_OFFSET(0xC871200)
+#define OODAGDPHPJD_ACDGPABGIFE_OFFSET UNITYSDK_OFFSET(0xD074660)
+#define OODAGDPHPJD_APEMGFKKGLH_OFFSET UNITYSDK_OFFSET(0xD075130)
+#define OODAGDPHPJD_CTOR_OFFSET UNITYSDK_OFFSET(0xD073B70)
+#define OODAGDPHPJD_IHEMOMLOIAO_OFFSET UNITYSDK_OFFSET(0xD074930)
+#define OODAGDPHPJD_IOJMFPEDAIP_OFFSET UNITYSDK_OFFSET(0xD074A20)
+#define OODAGDPHPJD_KCDBAJEGGKB_OFFSET UNITYSDK_OFFSET(0xD075000)
+#define OODAGDPHPJD_KDCPINKDNFK_OFFSET UNITYSDK_OFFSET(0xD074C50)
+#define OODAGDPHPJD_OFCFJCBHKNB_OFFSET UNITYSDK_OFFSET(0xD074EF0)
 
-inline static constexpr unsigned int OODAGDPHPJD_TypeDefinitionIndex = 75688;
+inline static constexpr unsigned int OODAGDPHPJD_TypeDefinitionIndex = 76919;
 
 	class OODAGDPHPJD : public ::System::Object
 	{
 	public:
-		::CMIJJCMEOHI* NOJMBAFCOIM; // 0x10
-		::CMIJJCMEOHI* GCOKHMNKEDL; // 0x18
-		::RPG::Client::MonoEmoPlayableGraph* IKJNGHGBJMF; // 0x20
-		::CMIJJCMEOHI* KPOANKMDBBG; // 0x28
-		::CMIJJCMEOHI* OMEBFEIFHDP; // 0x30
-		::RPG::Client::Emotion::EmoPartType OLANIKKEMHG; // 0x38
-		::System::Boolean GPCEEDBJLIN; // 0x3C
-		::System::Boolean LCAIFIDLAGE; // 0x3D
+		::CMIJJCMEOHI* OMEBFEIFHDP; // 0x10
+		::RPG::Client::MonoEmoPlayableGraph* IKJNGHGBJMF; // 0x18
+		::CMIJJCMEOHI* KPOANKMDBBG; // 0x20
+		::CMIJJCMEOHI* NOJMBAFCOIM; // 0x28
+		::CMIJJCMEOHI* GCOKHMNKEDL; // 0x30
+		::UnityEngine::Animations::AnimationClipPlayable BODFBDCLJCN; // 0x38
+		::UnityEngine::Animations::AnimationMixerPlayable DFFBFLPEKMC; // 0x48
+		::UnityEngine::Animations::AnimationMixerPlayable OBNLCGIIDLI; // 0x58
+		::RPG::Client::Emotion::EmoPartType OLANIKKEMHG; // 0x68
+		::System::Boolean LCAIFIDLAGE; // 0x6C
+		::System::Boolean GPCEEDBJLIN; // 0x6D
 		::System::Byte _padding0[0x2];
-		::UnityEngine::Animations::AnimationMixerPlayable OBNLCGIIDLI; // 0x40
-		::UnityEngine::Animations::AnimationClipPlayable BODFBDCLJCN; // 0x50
-		::UnityEngine::Animations::AnimationMixerPlayable GIJGMGGJEHJ; // 0x60
-		::UnityEngine::Animations::AnimationClipPlayable GMAHPJNGHOK; // 0x70
-		::UnityEngine::Animations::AnimationMixerPlayable DFFBFLPEKMC; // 0x80
-		::UnityEngine::Animations::AnimationLayerMixerPlayable MDDFEPCEPKE; // 0x90
-		::UnityEngine::Animations::AnimationMixerPlayable PGBAENDHGDA; // 0xA0
+		::UnityEngine::Animations::AnimationLayerMixerPlayable MDDFEPCEPKE; // 0x70
+		::UnityEngine::Animations::AnimationClipPlayable GMAHPJNGHOK; // 0x80
+		::UnityEngine::Animations::AnimationMixerPlayable PGBAENDHGDA; // 0x90
+		::UnityEngine::Animations::AnimationMixerPlayable GIJGMGGJEHJ; // 0xA0
 		static ::System::Int32* StaticGet_NBDNJGMLKIG()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "OODAGDPHPJD")->GetStaticField(0x10F90);
+			return (::System::Int32*)UnitySDK::FromName("", "OODAGDPHPJD")->GetStaticField(0x15E60);
 		}
 
 		::System::Void _ctor(::UnityEngine::Playables::PlayableGraph a1, ::RPG::Client::Emotion::EmoPartType a2, ::RPG::Client::MonoEmoPlayableGraph* a3, ::UnityEngine::AvatarMask* a4, ::UnityEngine::AnimationClip* a5)

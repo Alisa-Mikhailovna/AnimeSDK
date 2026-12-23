@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvIsometricSetZoomState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OKJHNNLKFFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D53E0)
-#define OKJHNNLKFFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7D5410)
+#define OKJHNNLKFFD_CTOR_OFFSET UNITYSDK_OFFSET(0xCFCEF00)
+#define OKJHNNLKFFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCFCEF30)
 
-inline static constexpr unsigned int OKJHNNLKFFD_TypeDefinitionIndex = 53495;
+inline static constexpr unsigned int OKJHNNLKFFD_TypeDefinitionIndex = 54608;
 
 	class OKJHNNLKFFD
 	{

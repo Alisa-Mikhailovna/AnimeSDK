@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define LMCMMPCAAHH_CLEAR_OFFSET UNITYSDK_OFFSET(0xC01A7D0)
-#define LMCMMPCAAHH_CTOR_OFFSET UNITYSDK_OFFSET(0xC01A820)
+#define LMCMMPCAAHH_CLEAR_OFFSET UNITYSDK_OFFSET(0xC784DA0)
+#define LMCMMPCAAHH_CTOR_OFFSET UNITYSDK_OFFSET(0xC784DF0)
 
-inline static constexpr unsigned int LMCMMPCAAHH_TypeDefinitionIndex = 56892;
+inline static constexpr unsigned int LMCMMPCAAHH_TypeDefinitionIndex = 58021;
 
 	class LMCMMPCAAHH : public ::System::Object
 	{

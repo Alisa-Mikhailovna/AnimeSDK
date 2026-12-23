@@ -3,12 +3,12 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define UNITYENGINE_ANDROIDJAVAEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x2065DDA0)
-#define UNITYENGINE_ANDROIDJAVAEXCEPTION_GET_STACKTRACE_OFFSET UNITYSDK_OFFSET(0x20660110)
+#define UNITYENGINE_ANDROIDJAVAEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x215556B0)
+#define UNITYENGINE_ANDROIDJAVAEXCEPTION_GET_STACKTRACE_OFFSET UNITYSDK_OFFSET(0x21557A20)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AndroidJavaException_TypeDefinitionIndex = 5683;
+	inline static constexpr unsigned int AndroidJavaException_TypeDefinitionIndex = 5696;
 
 	class AndroidJavaException : public ::System::Exception
 	{

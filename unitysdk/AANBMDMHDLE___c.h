@@ -5,29 +5,29 @@ class GGJFAFONDHN;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define AANBMDMHDLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB7350E0)
-#define AANBMDMHDLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB735110)
-#define AANBMDMHDLE___C__POSTINIT_B__6_0_OFFSET UNITYSDK_OFFSET(0xB735120)
-#define AANBMDMHDLE___C__POSTINIT_B__6_1_OFFSET UNITYSDK_OFFSET(0xB735130)
+#define AANBMDMHDLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA7EFA0)
+#define AANBMDMHDLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBA7EFD0)
+#define AANBMDMHDLE___C__POSTINIT_B__6_0_OFFSET UNITYSDK_OFFSET(0xBA7EFE0)
+#define AANBMDMHDLE___C__POSTINIT_B__6_1_OFFSET UNITYSDK_OFFSET(0xBA7EFF0)
 
-inline static constexpr unsigned int AANBMDMHDLE___c_TypeDefinitionIndex = 50439;
+inline static constexpr unsigned int AANBMDMHDLE___c_TypeDefinitionIndex = 51296;
 
 	class AANBMDMHDLE___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::GGJFAFONDHN*>** StaticGet___9__6_1()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Action_1<::GGJFAFONDHN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36C70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x18BC0);
 		}
 
 		static ::System::Action_1<::GGJFAFONDHN*>** StaticGet___9__6_0()
 		{
-			return (::System::Action_1<::GGJFAFONDHN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36C78);
+			return (::System::Action_1<::GGJFAFONDHN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x18BC8);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Action_1<::GGJFAFONDHN*>** StaticGet___9__6_1()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36C80);
+			return (::System::Action_1<::GGJFAFONDHN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x18BD0);
 		}
 
 		static ::System::Void _cctor()

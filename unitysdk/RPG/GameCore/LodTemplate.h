@@ -6,13 +6,13 @@ namespace RPG::GameCore { class LodDetail; }
 namespace RPG::GameCore { class LodTemplate; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LODTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA36060)
-#define RPG_GAMECORE_LODTEMPLATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA36070)
-#define RPG_GAMECORE_LODTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA35E10)
+#define RPG_GAMECORE_LODTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E0570)
+#define RPG_GAMECORE_LODTEMPLATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8E0580)
+#define RPG_GAMECORE_LODTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E0320)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LodTemplate_TypeDefinitionIndex = 19388;
+	inline static constexpr unsigned int LodTemplate_TypeDefinitionIndex = 20015;
 
 	class LodTemplate : public ::RPG::GameCore::JsonConfig
 	{

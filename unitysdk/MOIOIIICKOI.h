@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/EventSystems/MoveDirection.h"
 
-#define MOIOIIICKOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC2EBC40)
-#define MOIOIIICKOI_GET_MOVEDIRECTION_OFFSET UNITYSDK_OFFSET(0xC2EBC20)
-#define MOIOIIICKOI_SET_MOVEDIRECTION_OFFSET UNITYSDK_OFFSET(0xC2EBC30)
+#define MOIOIIICKOI_CTOR_OFFSET UNITYSDK_OFFSET(0xCA88670)
+#define MOIOIIICKOI_GET_MOVEDIRECTION_OFFSET UNITYSDK_OFFSET(0xCA88650)
+#define MOIOIIICKOI_SET_MOVEDIRECTION_OFFSET UNITYSDK_OFFSET(0xCA88660)
 
-inline static constexpr unsigned int MOIOIIICKOI_TypeDefinitionIndex = 70909;
+inline static constexpr unsigned int MOIOIIICKOI_TypeDefinitionIndex = 72113;
 
 	class MOIOIIICKOI : public ::System::Object
 	{

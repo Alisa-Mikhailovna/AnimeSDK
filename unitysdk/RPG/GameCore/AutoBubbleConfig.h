@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AutoBubbleConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AUTOBUBBLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E629B80)
-#define RPG_GAMECORE_AUTOBUBBLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E629990)
+#define RPG_GAMECORE_AUTOBUBBLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C4570)
+#define RPG_GAMECORE_AUTOBUBBLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4C4380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AutoBubbleConfig_TypeDefinitionIndex = 17116;
+	inline static constexpr unsigned int AutoBubbleConfig_TypeDefinitionIndex = 17731;
 
 	class AutoBubbleConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,19 +6,19 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define KBNEBNCGMOC_CCTOR_OFFSET UNITYSDK_OFFSET(0xBBAD6F0)
-#define KBNEBNCGMOC_CTOR_OFFSET UNITYSDK_OFFSET(0xBBAD0C0)
-#define KBNEBNCGMOC_ODEBBPOGCMA_OFFSET UNITYSDK_OFFSET(0xBBAD4E0)
-#define KBNEBNCGMOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBAD0F0)
+#define KBNEBNCGMOC_CCTOR_OFFSET UNITYSDK_OFFSET(0xC291980)
+#define KBNEBNCGMOC_CTOR_OFFSET UNITYSDK_OFFSET(0xC291360)
+#define KBNEBNCGMOC_ODEBBPOGCMA_OFFSET UNITYSDK_OFFSET(0xC291780)
+#define KBNEBNCGMOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC291390)
 
-inline static constexpr unsigned int KBNEBNCGMOC_TypeDefinitionIndex = 59605;
+inline static constexpr unsigned int KBNEBNCGMOC_TypeDefinitionIndex = 60739;
 
 	class KBNEBNCGMOC
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::UnityEngine::Renderer*>** StaticGet_MOECGMPCECP()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("", "KBNEBNCGMOC")->GetStaticField(0x29260);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Renderer*>**)UnitySDK::FromName("", "KBNEBNCGMOC")->GetStaticField(0x20220);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropSetVisibility* a2)

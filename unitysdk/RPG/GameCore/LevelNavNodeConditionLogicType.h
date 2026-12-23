@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNavNodeConditionLogicType_TypeDefinitionIndex = 17326;
+	inline static constexpr unsigned int LevelNavNodeConditionLogicType_TypeDefinitionIndex = 17943;
 
 	enum class LevelNavNodeConditionLogicType : ::System::Int32
 	{

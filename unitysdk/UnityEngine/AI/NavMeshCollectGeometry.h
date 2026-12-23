@@ -3,7 +3,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int NavMeshCollectGeometry_TypeDefinitionIndex = 5666;
+	inline static constexpr unsigned int NavMeshCollectGeometry_TypeDefinitionIndex = 5679;
 
 	enum class NavMeshCollectGeometry : ::System::Int32
 	{

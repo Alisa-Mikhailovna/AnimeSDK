@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERBODYCONTROLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF39F530)
+#define RPGTOOLS_TIMELINE_CHARACTERBODYCONTROLDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD738B0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterBodyControlData_TypeDefinitionIndex = 48970;
+	inline static constexpr unsigned int CharacterBodyControlData_TypeDefinitionIndex = 49819;
 
 	class CharacterBodyControlData : public ::System::Object
 	{

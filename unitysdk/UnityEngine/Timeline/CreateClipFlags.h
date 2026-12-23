@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int CreateClipFlags_TypeDefinitionIndex = 39785;
+	inline static constexpr unsigned int CreateClipFlags_TypeDefinitionIndex = 40444;
 
 	enum class CreateClipFlags : ::System::Int32
 	{

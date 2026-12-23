@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureLinearMovementControlType_TypeDefinitionIndex = 58284;
+	inline static constexpr unsigned int AdventureLinearMovementControlType_TypeDefinitionIndex = 59416;
 
 	enum class AdventureLinearMovementControlType : ::System::Int32
 	{

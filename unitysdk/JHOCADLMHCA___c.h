@@ -6,29 +6,29 @@ namespace Newtonsoft::Json::Linq { class JToken; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define JHOCADLMHCA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB9E2F30)
-#define JHOCADLMHCA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB9E2F70)
-#define JHOCADLMHCA___C__GETSHEETVALUES_B__4_0_OFFSET UNITYSDK_OFFSET(0xB9E2F80)
-#define JHOCADLMHCA___C__GETSHEETVALUES_B__4_1_OFFSET UNITYSDK_OFFSET(0xB9E2FA0)
+#define JHOCADLMHCA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC0CA1F0)
+#define JHOCADLMHCA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC0CA230)
+#define JHOCADLMHCA___C__GETSHEETVALUES_B__4_0_OFFSET UNITYSDK_OFFSET(0xC0CA240)
+#define JHOCADLMHCA___C__GETSHEETVALUES_B__4_1_OFFSET UNITYSDK_OFFSET(0xC0CA260)
 
-inline static constexpr unsigned int JHOCADLMHCA___c_TypeDefinitionIndex = 51082;
+inline static constexpr unsigned int JHOCADLMHCA___c_TypeDefinitionIndex = 52161;
 
 	class JHOCADLMHCA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB4F0);
-		}
-
-		static ::System::Func_3<::Newtonsoft::Json::Linq::JToken*, ::System::Int32, ::System::ValueTuple_2<::Newtonsoft::Json::Linq::JToken*, ::System::Int32>>** StaticGet___9__4_0()
-		{
-			return (::System::Func_3<::Newtonsoft::Json::Linq::JToken*, ::System::Int32, ::System::ValueTuple_2<::Newtonsoft::Json::Linq::JToken*, ::System::Int32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB4F8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D70);
 		}
 
 		static ::System::Func_3<::Newtonsoft::Json::Linq::JToken*, ::System::Int32, ::System::ValueTuple_2<::Newtonsoft::Json::Linq::JToken*, ::System::Int32>>** StaticGet___9__4_1()
 		{
-			return (::System::Func_3<::Newtonsoft::Json::Linq::JToken*, ::System::Int32, ::System::ValueTuple_2<::Newtonsoft::Json::Linq::JToken*, ::System::Int32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB500);
+			return (::System::Func_3<::Newtonsoft::Json::Linq::JToken*, ::System::Int32, ::System::ValueTuple_2<::Newtonsoft::Json::Linq::JToken*, ::System::Int32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D78);
+		}
+
+		static ::System::Func_3<::Newtonsoft::Json::Linq::JToken*, ::System::Int32, ::System::ValueTuple_2<::Newtonsoft::Json::Linq::JToken*, ::System::Int32>>** StaticGet___9__4_0()
+		{
+			return (::System::Func_3<::Newtonsoft::Json::Linq::JToken*, ::System::Int32, ::System::ValueTuple_2<::Newtonsoft::Json::Linq::JToken*, ::System::Int32>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D80);
 		}
 
 		static ::System::Void _cctor()

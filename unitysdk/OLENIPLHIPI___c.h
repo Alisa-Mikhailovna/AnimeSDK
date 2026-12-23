@@ -4,18 +4,18 @@
 class OLENIPLHIPI;
 namespace System { class Object; }
 
-#define OLENIPLHIPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F14E230)
-#define OLENIPLHIPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F14E270)
-#define OLENIPLHIPI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F14E280)
+#define OLENIPLHIPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20035D50)
+#define OLENIPLHIPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20035D90)
+#define OLENIPLHIPI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20035DA0)
 
-inline static constexpr unsigned int OLENIPLHIPI___c_TypeDefinitionIndex = 32746;
+inline static constexpr unsigned int OLENIPLHIPI___c_TypeDefinitionIndex = 33504;
 
 	class OLENIPLHIPI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F380);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50B0);
 		}
 
 		static ::System::Void _cctor()

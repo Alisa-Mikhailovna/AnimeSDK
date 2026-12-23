@@ -2,24 +2,24 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/Nullable_1.h"
-class HBIOHKOEMDD_IHPDOPAKDCG;
+class HBIOHKOEMDD_FDJLIGGFCOM;
 class HJCHNOIBJCA;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HBIOHKOEMDD_ACJCNEMDIMO_OFFSET UNITYSDK_OFFSET(0x16B47C40)
-#define HBIOHKOEMDD_BHPPAOPKNLN_OFFSET UNITYSDK_OFFSET(0x16B48480)
-#define HBIOHKOEMDD_DGBALOPJACH_OFFSET UNITYSDK_OFFSET(0x16B482D0)
-#define HBIOHKOEMDD_EIIMJHKLELE_OFFSET UNITYSDK_OFFSET(0x16B481F0)
-#define HBIOHKOEMDD_GIDCHPLENHJ_OFFSET UNITYSDK_OFFSET(0x16B478D0)
-#define HBIOHKOEMDD_JFBFADEGHIA_OFFSET UNITYSDK_OFFSET(0x16B484F0)
-#define HBIOHKOEMDD_KJNEENLJCKH_OFFSET UNITYSDK_OFFSET(0x16B48A60)
-#define HBIOHKOEMDD_LMENDICPCFG_OFFSET UNITYSDK_OFFSET(0x16B48560)
-#define HBIOHKOEMDD_MDOJINMKBJM_OFFSET UNITYSDK_OFFSET(0x16B47A80)
-#define HBIOHKOEMDD_PPDAGPPKEJD_OFFSET UNITYSDK_OFFSET(0x16B47700)
+#define HBIOHKOEMDD_ACJCNEMDIMO_OFFSET UNITYSDK_OFFSET(0x176697F0)
+#define HBIOHKOEMDD_BHPPAOPKNLN_OFFSET UNITYSDK_OFFSET(0x1766A030)
+#define HBIOHKOEMDD_DGBALOPJACH_OFFSET UNITYSDK_OFFSET(0x17669E80)
+#define HBIOHKOEMDD_EIIMJHKLELE_OFFSET UNITYSDK_OFFSET(0x17669DA0)
+#define HBIOHKOEMDD_GIDCHPLENHJ_OFFSET UNITYSDK_OFFSET(0x17669480)
+#define HBIOHKOEMDD_JFBFADEGHIA_OFFSET UNITYSDK_OFFSET(0x1766A0A0)
+#define HBIOHKOEMDD_KJNEENLJCKH_OFFSET UNITYSDK_OFFSET(0x1766A610)
+#define HBIOHKOEMDD_LMENDICPCFG_OFFSET UNITYSDK_OFFSET(0x1766A110)
+#define HBIOHKOEMDD_MDOJINMKBJM_OFFSET UNITYSDK_OFFSET(0x17669630)
+#define HBIOHKOEMDD_PPDAGPPKEJD_OFFSET UNITYSDK_OFFSET(0x176692B0)
 
-inline static constexpr unsigned int HBIOHKOEMDD_TypeDefinitionIndex = 68665;
+inline static constexpr unsigned int HBIOHKOEMDD_TypeDefinitionIndex = 69866;
 
 	class HBIOHKOEMDD : public ::System::Object
 	{
@@ -39,24 +39,24 @@ inline static constexpr unsigned int HBIOHKOEMDD_TypeDefinitionIndex = 68665;
 			return ((::System::Collections::Generic::Dictionary_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>*(*)(::System::Collections::Generic::List_1<::RPG::AvatarSystem::IAvatar*>*))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_GIDCHPLENHJ_OFFSET))(a1);
 		}
 
-		static ::System::Int32 ACJCNEMDIMO(::HBIOHKOEMDD_IHPDOPAKDCG* a1, ::RPG::AvatarSystem::IAvatar* a2, ::RPG::AvatarSystem::IAvatar* a3)
+		static ::System::Int32 ACJCNEMDIMO(::HBIOHKOEMDD_FDJLIGGFCOM* a1, ::RPG::AvatarSystem::IAvatar* a2, ::RPG::AvatarSystem::IAvatar* a3)
 		{
-			return ((::System::Int32(*)(::HBIOHKOEMDD_IHPDOPAKDCG*, ::RPG::AvatarSystem::IAvatar*, ::RPG::AvatarSystem::IAvatar*))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_ACJCNEMDIMO_OFFSET))(a1, a2, a3);
+			return ((::System::Int32(*)(::HBIOHKOEMDD_FDJLIGGFCOM*, ::RPG::AvatarSystem::IAvatar*, ::RPG::AvatarSystem::IAvatar*))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_ACJCNEMDIMO_OFFSET))(a1, a2, a3);
 		}
 
-		static ::System::Int32 LMENDICPCFG(::HBIOHKOEMDD_IHPDOPAKDCG* a1, ::RPG::AvatarSystem::IAvatar* a2, ::RPG::AvatarSystem::IAvatar* a3)
+		static ::System::Int32 LMENDICPCFG(::HBIOHKOEMDD_FDJLIGGFCOM* a1, ::RPG::AvatarSystem::IAvatar* a2, ::RPG::AvatarSystem::IAvatar* a3)
 		{
-			return ((::System::Int32(*)(::HBIOHKOEMDD_IHPDOPAKDCG*, ::RPG::AvatarSystem::IAvatar*, ::RPG::AvatarSystem::IAvatar*))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_LMENDICPCFG_OFFSET))(a1, a2, a3);
+			return ((::System::Int32(*)(::HBIOHKOEMDD_FDJLIGGFCOM*, ::RPG::AvatarSystem::IAvatar*, ::RPG::AvatarSystem::IAvatar*))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_LMENDICPCFG_OFFSET))(a1, a2, a3);
 		}
 
-		static ::System::Int32 DGBALOPJACH(::HBIOHKOEMDD_IHPDOPAKDCG* a1, ::RPG::AvatarSystem::IAvatar* a2, ::RPG::AvatarSystem::IAvatar* a3, ::System::Int32 a4)
+		static ::System::Int32 DGBALOPJACH(::HBIOHKOEMDD_FDJLIGGFCOM* a1, ::RPG::AvatarSystem::IAvatar* a2, ::RPG::AvatarSystem::IAvatar* a3, ::System::Int32 a4)
 		{
-			return ((::System::Int32(*)(::HBIOHKOEMDD_IHPDOPAKDCG*, ::RPG::AvatarSystem::IAvatar*, ::RPG::AvatarSystem::IAvatar*, ::System::Int32))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_DGBALOPJACH_OFFSET))(a1, a2, a3, a4);
+			return ((::System::Int32(*)(::HBIOHKOEMDD_FDJLIGGFCOM*, ::RPG::AvatarSystem::IAvatar*, ::RPG::AvatarSystem::IAvatar*, ::System::Int32))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_DGBALOPJACH_OFFSET))(a1, a2, a3, a4);
 		}
 
-		static ::System::Int32 KJNEENLJCKH(::HBIOHKOEMDD_IHPDOPAKDCG* a1, ::RPG::AvatarSystem::IAvatar* a2)
+		static ::System::Int32 KJNEENLJCKH(::HBIOHKOEMDD_FDJLIGGFCOM* a1, ::RPG::AvatarSystem::IAvatar* a2)
 		{
-			return ((::System::Int32(*)(::HBIOHKOEMDD_IHPDOPAKDCG*, ::RPG::AvatarSystem::IAvatar*))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_KJNEENLJCKH_OFFSET))(a1, a2);
+			return ((::System::Int32(*)(::HBIOHKOEMDD_FDJLIGGFCOM*, ::RPG::AvatarSystem::IAvatar*))((::PBYTE)hIl2Cpp + HBIOHKOEMDD_KJNEENLJCKH_OFFSET))(a1, a2);
 		}
 
 		static ::System::UInt32 BHPPAOPKNLN(::HJCHNOIBJCA* a1, ::RPG::AvatarSystem::IAvatar* a2)

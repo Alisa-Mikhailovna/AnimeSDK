@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGamePositionType_TypeDefinitionIndex = 25021;
+	inline static constexpr unsigned int LittleGamePositionType_TypeDefinitionIndex = 25676;
 
 	enum class LittleGamePositionType : ::System::Int32
 	{

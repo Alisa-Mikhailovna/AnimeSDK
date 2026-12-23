@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int IceMachineState_TypeDefinitionIndex = 44743;
+	inline static constexpr unsigned int IceMachineState_TypeDefinitionIndex = 45440;
 
 	enum class IceMachineState : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BySaveModelWhenDead; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BHPDMEELLBK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE25E30)
-#define BHPDMEELLBK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE25E60)
+#define BHPDMEELLBK_CTOR_OFFSET UNITYSDK_OFFSET(0xC53CC80)
+#define BHPDMEELLBK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC53CCB0)
 
-inline static constexpr unsigned int BHPDMEELLBK_TypeDefinitionIndex = 57607;
+inline static constexpr unsigned int BHPDMEELLBK_TypeDefinitionIndex = 58738;
 
 	class BHPDMEELLBK
 	{

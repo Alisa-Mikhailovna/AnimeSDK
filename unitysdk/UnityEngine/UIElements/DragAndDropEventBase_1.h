@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int DragAndDropEventBase_1_TypeDefinitionIndex = 5930;
+	inline static constexpr unsigned int DragAndDropEventBase_1_TypeDefinitionIndex = 5943;
 
 	template <typename T>
 	class DragAndDropEventBase_1

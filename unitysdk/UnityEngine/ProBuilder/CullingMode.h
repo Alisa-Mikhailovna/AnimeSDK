@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int CullingMode_TypeDefinitionIndex = 45472;
+	inline static constexpr unsigned int CullingMode_TypeDefinitionIndex = 46300;
 
 	enum class CullingMode : ::System::Int32
 	{

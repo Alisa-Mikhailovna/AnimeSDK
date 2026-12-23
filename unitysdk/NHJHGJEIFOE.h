@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimDestructiblePropConfig; }
 
-#define NHJHGJEIFOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB27EA0)
+#define NHJHGJEIFOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97A850)
 
-inline static constexpr unsigned int NHJHGJEIFOE_TypeDefinitionIndex = 44435;
+inline static constexpr unsigned int NHJHGJEIFOE_TypeDefinitionIndex = 45093;
 
 	class NHJHGJEIFOE : public ::System::Object
 	{

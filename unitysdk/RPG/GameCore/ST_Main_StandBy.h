@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ST_Main_StandBy; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ST_MAIN_STANDBY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC93D50)
-#define RPG_GAMECORE_ST_MAIN_STANDBY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC93D60)
-#define RPG_GAMECORE_ST_MAIN_STANDBY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC93D20)
+#define RPG_GAMECORE_ST_MAIN_STANDBY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB3B000)
+#define RPG_GAMECORE_ST_MAIN_STANDBY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB3B010)
+#define RPG_GAMECORE_ST_MAIN_STANDBY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB3AFD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ST_Main_StandBy_TypeDefinitionIndex = 20431;
+	inline static constexpr unsigned int ST_Main_StandBy_TypeDefinitionIndex = 21078;
 
 	class ST_Main_StandBy : public ::RPG::GameCore::STTaskConfig
 	{

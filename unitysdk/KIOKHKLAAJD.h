@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionGeneratePickupItem; }
 
-#define KIOKHKLAAJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D892F20)
-#define KIOKHKLAAJD_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D892F30)
+#define KIOKHKLAAJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6D6370)
+#define KIOKHKLAAJD_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E6D6380)
 
-inline static constexpr unsigned int KIOKHKLAAJD_TypeDefinitionIndex = 38314;
+inline static constexpr unsigned int KIOKHKLAAJD_TypeDefinitionIndex = 38974;
 
 	class KIOKHKLAAJD : public ::GPLOFONGBGI
 	{

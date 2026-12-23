@@ -3,10 +3,10 @@
 class PEGGLPEAHBI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KOCMIBBLING_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE32B0)
-#define KOCMIBBLING_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDE32E0)
+#define KOCMIBBLING_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F4B20)
+#define KOCMIBBLING_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4F4B50)
 
-inline static constexpr unsigned int KOCMIBBLING_TypeDefinitionIndex = 56479;
+inline static constexpr unsigned int KOCMIBBLING_TypeDefinitionIndex = 57608;
 
 	class KOCMIBBLING
 	{

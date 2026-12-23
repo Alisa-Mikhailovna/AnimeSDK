@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdventureHitConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENTUREHITCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D74E0)
-#define RPG_GAMECORE_ADVENTUREHITCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BF820)
+#define RPG_GAMECORE_ADVENTUREHITCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F483250)
+#define RPG_GAMECORE_ADVENTUREHITCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F46B300)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureHitConfig_TypeDefinitionIndex = 16441;
+	inline static constexpr unsigned int AdventureHitConfig_TypeDefinitionIndex = 16872;
 
 	class AdventureHitConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BAVariantRes_1_TypeDefinitionIndex = 71474;
+	inline static constexpr unsigned int BAVariantRes_1_TypeDefinitionIndex = 72680;
 
 	template <typename T>
 	struct alignas(8) BAVariantRes_1

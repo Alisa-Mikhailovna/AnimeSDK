@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphResultContainerType_TypeDefinitionIndex = 25043;
+	inline static constexpr unsigned int PhotoGraphResultContainerType_TypeDefinitionIndex = 25698;
 
 	enum class PhotoGraphResultContainerType : ::System::Int32
 	{

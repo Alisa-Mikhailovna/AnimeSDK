@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_TranslateErrorCode_TypeDefinitionIndex = 47283;
+	inline static constexpr unsigned int MHYSDKC_TranslateErrorCode_TypeDefinitionIndex = 48115;
 
 	class MHYSDKC_TranslateErrorCode : public ::System::Object
 	{

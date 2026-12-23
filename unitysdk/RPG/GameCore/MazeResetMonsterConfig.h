@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeResetMonsterConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAZERESETMONSTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA8B040)
-#define RPG_GAMECORE_MAZERESETMONSTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA8AEF0)
+#define RPG_GAMECORE_MAZERESETMONSTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9354A0)
+#define RPG_GAMECORE_MAZERESETMONSTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F92A170)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeResetMonsterConfig_TypeDefinitionIndex = 17796;
+	inline static constexpr unsigned int MazeResetMonsterConfig_TypeDefinitionIndex = 18416;
 
 	class MazeResetMonsterConfig : public ::RPG::GameCore::JsonConfig
 	{

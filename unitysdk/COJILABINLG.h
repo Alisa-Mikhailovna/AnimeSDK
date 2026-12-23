@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define COJILABINLG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EEDCC60)
-#define COJILABINLG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EEDD230)
-#define COJILABINLG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EEDCDD0)
-#define COJILABINLG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EEDC6B0)
-#define COJILABINLG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EEDC940)
-#define COJILABINLG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EEDCE70)
-#define COJILABINLG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EEDCEC0)
-#define COJILABINLG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EEDCCA0)
-#define COJILABINLG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EEDC8E0)
-#define COJILABINLG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EEDCAB0)
-#define COJILABINLG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EEDCD30)
-#define COJILABINLG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EEDC630)
+#define COJILABINLG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1FD921C0)
+#define COJILABINLG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD92790)
+#define COJILABINLG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1FD92330)
+#define COJILABINLG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1FD91C10)
+#define COJILABINLG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1FD91EA0)
+#define COJILABINLG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1FD923D0)
+#define COJILABINLG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1FD92420)
+#define COJILABINLG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1FD92200)
+#define COJILABINLG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1FD91E40)
+#define COJILABINLG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1FD92010)
+#define COJILABINLG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1FD92290)
+#define COJILABINLG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1FD91B90)
 
-inline static constexpr unsigned int COJILABINLG_TypeDefinitionIndex = 13172;
+inline static constexpr unsigned int COJILABINLG_TypeDefinitionIndex = 13538;
 
 	class COJILABINLG : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CutsceneActorRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CutsceneActorRow*>**)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0x368F0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0x4CE80);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0x368F8);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0x4CE88);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CutsceneActorRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0x36900);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CutsceneActorRow*>**)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0x4CE90);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0xBAE0);
+			return (::System::Byte*)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0x114D0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0xBAE1);
+			return (::System::Boolean*)UnitySDK::FromName("", "COJILABINLG")->GetStaticField(0x114D1);
 		}
 
 		static ::System::Void _cctor()

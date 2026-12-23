@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ENVIROMENTSYSTEMV2SPACE_BLENDINGVALBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x16547970)
+#define ENVIROMENTSYSTEMV2SPACE_BLENDINGVALBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x170215A0)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int BlendingValBase_TypeDefinitionIndex = 50396;
+	inline static constexpr unsigned int BlendingValBase_TypeDefinitionIndex = 51253;
 
 	class BlendingValBase : public ::System::Object
 	{

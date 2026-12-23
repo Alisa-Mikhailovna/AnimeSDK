@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define BIOEFLBLFID_CTOR_OFFSET UNITYSDK_OFFSET(0xBE586F0)
-#define BIOEFLBLFID_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xBE58630)
+#define BIOEFLBLFID_CTOR_OFFSET UNITYSDK_OFFSET(0xC56FC10)
+#define BIOEFLBLFID_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xC56FB50)
 
-inline static constexpr unsigned int BIOEFLBLFID_TypeDefinitionIndex = 68742;
+inline static constexpr unsigned int BIOEFLBLFID_TypeDefinitionIndex = 69943;
 
 	class BIOEFLBLFID : public ::System::Object
 	{

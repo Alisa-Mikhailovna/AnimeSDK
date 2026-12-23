@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_LIVEROOMICONUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE4CF80)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_LIVEROOMICONUIDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD6E7120)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int LiveRoomIconUiData_TypeDefinitionIndex = 77755;
+	inline static constexpr unsigned int LiveRoomIconUiData_TypeDefinitionIndex = 78999;
 
 	class LiveRoomIconUiData : public ::System::Object
 	{

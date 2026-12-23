@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_MIHOYOSDKDLL___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF16C00)
-#define MIHOYO_SDK_WIN_MIHOYOSDKDLL___C__DISPLAYCLASS30_0__INIT_B__0_OFFSET UNITYSDK_OFFSET(0x1CF21B90)
+#define MIHOYO_SDK_WIN_MIHOYOSDKDLL___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD34E30)
+#define MIHOYO_SDK_WIN_MIHOYOSDKDLL___C__DISPLAYCLASS30_0__INIT_B__0_OFFSET UNITYSDK_OFFSET(0x1DD40840)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int MiHoYoSDKDll___c__DisplayClass30_0_TypeDefinitionIndex = 9445;
+	inline static constexpr unsigned int MiHoYoSDKDll___c__DisplayClass30_0_TypeDefinitionIndex = 9559;
 
 	class MiHoYoSDKDll___c__DisplayClass30_0 : public ::System::Object
 	{

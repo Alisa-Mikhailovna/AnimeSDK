@@ -9,35 +9,35 @@ namespace System { template <typename T1, typename T2, typename T3> class Action
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define AJHBPFJAJAC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x12D9BB60)
-#define AJHBPFJAJAC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x12D9BB90)
-#define AJHBPFJAJAC___C__INIT_B__1_0_OFFSET UNITYSDK_OFFSET(0x12D9BBA0)
-#define AJHBPFJAJAC___C__INIT_B__1_1_OFFSET UNITYSDK_OFFSET(0x12D9BD50)
-#define AJHBPFJAJAC___C__INIT_B__1_2_OFFSET UNITYSDK_OFFSET(0x12D9BD60)
+#define AJHBPFJAJAC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x12A524D0)
+#define AJHBPFJAJAC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x12A52500)
+#define AJHBPFJAJAC___C__INIT_B__1_0_OFFSET UNITYSDK_OFFSET(0x12A52510)
+#define AJHBPFJAJAC___C__INIT_B__1_1_OFFSET UNITYSDK_OFFSET(0x12A526B0)
+#define AJHBPFJAJAC___C__INIT_B__1_2_OFFSET UNITYSDK_OFFSET(0x12A526C0)
 
-inline static constexpr unsigned int AJHBPFJAJAC___c_TypeDefinitionIndex = 62720;
+inline static constexpr unsigned int AJHBPFJAJAC___c_TypeDefinitionIndex = 63881;
 
 	class AJHBPFJAJAC___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_3<::InControl::PlayerAction*, ::InControl::BindingSource*, ::System::Boolean>** StaticGet___9__1_0()
 		{
-			return (::System::Func_3<::InControl::PlayerAction*, ::InControl::BindingSource*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A030);
-		}
-
-		static ::System::Action_3<::InControl::PlayerAction*, ::InControl::BindingSource*, ::InControl::BindingSourceRejectionType>** StaticGet___9__1_2()
-		{
-			return (::System::Action_3<::InControl::PlayerAction*, ::InControl::BindingSource*, ::InControl::BindingSourceRejectionType>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A038);
-		}
-
-		static ::System::Action_2<::InControl::PlayerAction*, ::InControl::BindingSource*>** StaticGet___9__1_1()
-		{
-			return (::System::Action_2<::InControl::PlayerAction*, ::InControl::BindingSource*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A040);
+			return (::System::Func_3<::InControl::PlayerAction*, ::InControl::BindingSource*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F230);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A048);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F238);
+		}
+
+		static ::System::Action_2<::InControl::PlayerAction*, ::InControl::BindingSource*>** StaticGet___9__1_1()
+		{
+			return (::System::Action_2<::InControl::PlayerAction*, ::InControl::BindingSource*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F240);
+		}
+
+		static ::System::Action_3<::InControl::PlayerAction*, ::InControl::BindingSource*, ::InControl::BindingSourceRejectionType>** StaticGet___9__1_2()
+		{
+			return (::System::Action_3<::InControl::PlayerAction*, ::InControl::BindingSource*, ::InControl::BindingSourceRejectionType>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F248);
 		}
 
 		static ::System::Void _cctor()

@@ -4,12 +4,12 @@
 class FMHEHLIFNGJ;
 namespace RPG::Client::ActivityMarble { class MarblePVPManagerBase; }
 
-#define RPG_CLIENT_ACTIVITYMARBLE_MARBLEPVPMANAGERBASE___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE85CF0)
-#define RPG_CLIENT_ACTIVITYMARBLE_MARBLEPVPMANAGERBASE___C__DISPLAYCLASS18_0__STARTMATCH_B__0_OFFSET UNITYSDK_OFFSET(0xCE893E0)
+#define RPG_CLIENT_ACTIVITYMARBLE_MARBLEPVPMANAGERBASE___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD71F100)
+#define RPG_CLIENT_ACTIVITYMARBLE_MARBLEPVPMANAGERBASE___C__DISPLAYCLASS18_0__STARTMATCH_B__0_OFFSET UNITYSDK_OFFSET(0xD721FA0)
 
 namespace RPG::Client::ActivityMarble
 {
-	inline static constexpr unsigned int MarblePVPManagerBase___c__DisplayClass18_0_TypeDefinitionIndex = 78337;
+	inline static constexpr unsigned int MarblePVPManagerBase___c__DisplayClass18_0_TypeDefinitionIndex = 79582;
 
 	class MarblePVPManagerBase___c__DisplayClass18_0 : public ::System::Object
 	{

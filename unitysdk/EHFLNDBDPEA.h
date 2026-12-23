@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchFarmElementEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EHFLNDBDPEA_CTOR_OFFSET UNITYSDK_OFFSET(0x163A3F60)
-#define EHFLNDBDPEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x163A3FD0)
+#define EHFLNDBDPEA_CTOR_OFFSET UNITYSDK_OFFSET(0x16E951A0)
+#define EHFLNDBDPEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16E95210)
 
-inline static constexpr unsigned int EHFLNDBDPEA_TypeDefinitionIndex = 60531;
+inline static constexpr unsigned int EHFLNDBDPEA_TypeDefinitionIndex = 61667;
 
 	class EHFLNDBDPEA
 	{

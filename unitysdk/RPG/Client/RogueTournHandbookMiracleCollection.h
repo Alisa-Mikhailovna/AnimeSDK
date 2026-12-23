@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_ROGUETOURNHANDBOOKMIRACLECOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xEA5B690)
+#define RPG_CLIENT_ROGUETOURNHANDBOOKMIRACLECOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xF4187B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournHandbookMiracleCollection_TypeDefinitionIndex = 69600;
+	inline static constexpr unsigned int RogueTournHandbookMiracleCollection_TypeDefinitionIndex = 70801;
 
 	class RogueTournHandbookMiracleCollection
 	{

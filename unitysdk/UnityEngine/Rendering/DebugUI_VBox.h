@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/DebugUI_Container.h"
 
-#define UNITYENGINE_RENDERING_DEBUGUI_VBOX_CTOR_OFFSET UNITYSDK_OFFSET(0x205716B0)
+#define UNITYENGINE_RENDERING_DEBUGUI_VBOX_CTOR_OFFSET UNITYSDK_OFFSET(0x21468C30)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_VBox_TypeDefinitionIndex = 36455;
+	inline static constexpr unsigned int DebugUI_VBox_TypeDefinitionIndex = 37213;
 
 	class DebugUI_VBox : public ::UnityEngine::Rendering::DebugUI_Container
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ManualTriggerAnimEvent; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MANUALTRIGGERANIMEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA43C60)
-#define RPG_GAMECORE_MANUALTRIGGERANIMEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA43D90)
-#define RPG_GAMECORE_MANUALTRIGGERANIMEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA43C20)
+#define RPG_GAMECORE_MANUALTRIGGERANIMEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8EE150)
+#define RPG_GAMECORE_MANUALTRIGGERANIMEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8EE280)
+#define RPG_GAMECORE_MANUALTRIGGERANIMEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8EE110)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ManualTriggerAnimEvent_TypeDefinitionIndex = 23304;
+	inline static constexpr unsigned int ManualTriggerAnimEvent_TypeDefinitionIndex = 23952;
 
 	class ManualTriggerAnimEvent : public ::RPG::GameCore::TaskConfig
 	{

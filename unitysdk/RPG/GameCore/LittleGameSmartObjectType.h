@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSmartObjectType_TypeDefinitionIndex = 19037;
+	inline static constexpr unsigned int LittleGameSmartObjectType_TypeDefinitionIndex = 19657;
 
 	enum class LittleGameSmartObjectType : ::System::Int32
 	{

@@ -4,13 +4,13 @@
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF278130)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__DISPLAYCLASS33_0___ONCHARACTERLIMBO_B__0_OFFSET UNITYSDK_OFFSET(0xF27E5A0)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__DISPLAYCLASS33_0___ONCHARACTERLIMBO_B__1_OFFSET UNITYSDK_OFFSET(0xF27E6B0)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFC3EB90)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__DISPLAYCLASS33_0___ONCHARACTERLIMBO_B__0_OFFSET UNITYSDK_OFFSET(0xFC44F20)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__DISPLAYCLASS33_0___ONCHARACTERLIMBO_B__1_OFFSET UNITYSDK_OFFSET(0xFC45030)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StatisticsComponent___c__DisplayClass33_0_TypeDefinitionIndex = 58864;
+	inline static constexpr unsigned int StatisticsComponent___c__DisplayClass33_0_TypeDefinitionIndex = 59995;
 
 	class StatisticsComponent___c__DisplayClass33_0 : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareScepterFuncType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HLBMABLINDL_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB3BE0)
-#define HLBMABLINDL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16CB3C10)
+#define HLBMABLINDL_CTOR_OFFSET UNITYSDK_OFFSET(0x17830E50)
+#define HLBMABLINDL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17830E80)
 
-inline static constexpr unsigned int HLBMABLINDL_TypeDefinitionIndex = 56059;
+inline static constexpr unsigned int HLBMABLINDL_TypeDefinitionIndex = 57188;
 
 	class HLBMABLINDL
 	{

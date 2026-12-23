@@ -6,23 +6,23 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 
-#define NJIOAKCLACC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC4FBD90)
-#define NJIOAKCLACC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC4FBDC0)
-#define NJIOAKCLACC___C___ONTASKBEGINIMPL_B__17_0_OFFSET UNITYSDK_OFFSET(0xC4FBDD0)
+#define NJIOAKCLACC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCCA9940)
+#define NJIOAKCLACC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA9970)
+#define NJIOAKCLACC___C___ONTASKBEGINIMPL_B__17_0_OFFSET UNITYSDK_OFFSET(0xCCA9980)
 
-inline static constexpr unsigned int NJIOAKCLACC___c_TypeDefinitionIndex = 59161;
+inline static constexpr unsigned int NJIOAKCLACC___c_TypeDefinitionIndex = 60293;
 
 	class NJIOAKCLACC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3EC50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39EA0);
 		}
 
 		static ::System::Converter_2<::RPG::GameCore::GameEntity*, ::PDHLJJCMEDJ>** StaticGet___9__17_0()
 		{
-			return (::System::Converter_2<::RPG::GameCore::GameEntity*, ::PDHLJJCMEDJ>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3EC58);
+			return (::System::Converter_2<::RPG::GameCore::GameEntity*, ::PDHLJJCMEDJ>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39EA8);
 		}
 
 		static ::System::Void _cctor()

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_NET_SOCKETS_LINGEROPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x2032C740)
-#define SYSTEM_NET_SOCKETS_LINGEROPTION_SET_ENABLED_OFFSET UNITYSDK_OFFSET(0x2032C750)
-#define SYSTEM_NET_SOCKETS_LINGEROPTION_SET_LINGERTIME_OFFSET UNITYSDK_OFFSET(0x2032C760)
+#define SYSTEM_NET_SOCKETS_LINGEROPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x212273B0)
+#define SYSTEM_NET_SOCKETS_LINGEROPTION_SET_ENABLED_OFFSET UNITYSDK_OFFSET(0x212273C0)
+#define SYSTEM_NET_SOCKETS_LINGEROPTION_SET_LINGERTIME_OFFSET UNITYSDK_OFFSET(0x212273D0)
 
 namespace System::Net::Sockets
 {
@@ -13,8 +13,9 @@ namespace System::Net::Sockets
 	class LingerOption : public ::System::Object
 	{
 	public:
-		::System::Int32 lingerTime; // 0x10
-		::System::Boolean enabled; // 0x14
+		::System::Boolean enabled; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Int32 lingerTime; // 0x14
 		::System::Void _ctor(::System::Boolean a1, ::System::Int32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Boolean, ::System::Int32))((::PBYTE)hIl2Cpp + SYSTEM_NET_SOCKETS_LINGEROPTION_CTOR_OFFSET))(this, a1, a2);

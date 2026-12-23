@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int CrystalState_TypeDefinitionIndex = 44495;
+	inline static constexpr unsigned int CrystalState_TypeDefinitionIndex = 45153;
 
 	enum class CrystalState : ::System::Int32
 	{

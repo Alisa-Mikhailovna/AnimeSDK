@@ -6,10 +6,10 @@ class AJHEFPNNKKC;
 class DPDPDOIKOAG;
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define LEKINEMLMDM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF04A0)
-#define LEKINEMLMDM_NAKFPELKKFG_OFFSET UNITYSDK_OFFSET(0xBEF0550)
+#define LEKINEMLMDM_CTOR_OFFSET UNITYSDK_OFFSET(0xC63F830)
+#define LEKINEMLMDM_NAKFPELKKFG_OFFSET UNITYSDK_OFFSET(0xC63F8E0)
 
-inline static constexpr unsigned int LEKINEMLMDM_TypeDefinitionIndex = 63952;
+inline static constexpr unsigned int LEKINEMLMDM_TypeDefinitionIndex = 65129;
 
 	class LEKINEMLMDM : public ::System::Object
 	{

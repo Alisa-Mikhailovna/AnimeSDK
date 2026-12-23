@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivitySubModeType_TypeDefinitionIndex = 57227;
+	inline static constexpr unsigned int ActivitySubModeType_TypeDefinitionIndex = 58358;
 
 	enum class ActivitySubModeType : ::System::Int32
 	{

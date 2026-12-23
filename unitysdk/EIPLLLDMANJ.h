@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int EIPLLLDMANJ_TypeDefinitionIndex = 50970;
+inline static constexpr unsigned int EIPLLLDMANJ_TypeDefinitionIndex = 52013;
 
 	class EIPLLLDMANJ : public ::System::Object
 	{

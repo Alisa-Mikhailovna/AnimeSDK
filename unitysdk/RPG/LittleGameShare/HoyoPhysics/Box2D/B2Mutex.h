@@ -4,7 +4,7 @@ namespace System { class Object; }
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Mutex_TypeDefinitionIndex = 37649;
+	inline static constexpr unsigned int B2Mutex_TypeDefinitionIndex = 38309;
 
 	struct alignas(8) B2Mutex
 	{

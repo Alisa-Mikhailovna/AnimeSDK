@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GIGLIFEOKKG_CTOR_OFFSET UNITYSDK_OFFSET(0x16971450)
-#define GIGLIFEOKKG_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x16971130)
+#define GIGLIFEOKKG_CTOR_OFFSET UNITYSDK_OFFSET(0x174C9F60)
+#define GIGLIFEOKKG_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x174C9BF0)
 
-inline static constexpr unsigned int GIGLIFEOKKG_TypeDefinitionIndex = 63864;
+inline static constexpr unsigned int GIGLIFEOKKG_TypeDefinitionIndex = 65041;
 
 	class GIGLIFEOKKG : public ::System::Object
 	{

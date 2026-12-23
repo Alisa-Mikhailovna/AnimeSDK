@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TravelShipHideLandOnBtn; }
 
-#define FKGNGDONGMI_CTOR_OFFSET UNITYSDK_OFFSET(0x167602D0)
-#define FKGNGDONGMI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x167602E0)
-#define FKGNGDONGMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16760380)
-#define FKGNGDONGMI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x167606E0)
-#define FKGNGDONGMI_TICK_OFFSET UNITYSDK_OFFSET(0x16760320)
+#define FKGNGDONGMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1724EB40)
+#define FKGNGDONGMI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1724EB50)
+#define FKGNGDONGMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1724EBF0)
+#define FKGNGDONGMI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1724EF50)
+#define FKGNGDONGMI_TICK_OFFSET UNITYSDK_OFFSET(0x1724EB90)
 
-inline static constexpr unsigned int FKGNGDONGMI_TypeDefinitionIndex = 54599;
+inline static constexpr unsigned int FKGNGDONGMI_TypeDefinitionIndex = 55728;
 
 	class FKGNGDONGMI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::TravelShipHideLandOnBtn* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::TravelShipHideLandOnBtn* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TravelShipHideLandOnBtn* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TravelShipHideLandOnBtn*))((::PBYTE)hIl2Cpp + FKGNGDONGMI_CTOR_OFFSET))(this, a1, a2);

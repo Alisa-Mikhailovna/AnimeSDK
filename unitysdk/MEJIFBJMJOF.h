@@ -10,23 +10,23 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define MEJIFBJMJOF_ANAHFGMKJMB_OFFSET UNITYSDK_OFFSET(0xC18BBA0)
-#define MEJIFBJMJOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC18B070)
-#define MEJIFBJMJOF_GET_SKILLROWDATAPROVIDER_OFFSET UNITYSDK_OFFSET(0xC18B050)
-#define MEJIFBJMJOF_KILEPBKMIHE_OFFSET UNITYSDK_OFFSET(0xC18B550)
-#define MEJIFBJMJOF_LMHNAJPLMFI_OFFSET UNITYSDK_OFFSET(0xC18B4C0)
-#define MEJIFBJMJOF_PFBKHFIPJEC_OFFSET UNITYSDK_OFFSET(0xC18B3A0)
-#define MEJIFBJMJOF_SET_SKILLROWDATAPROVIDER_OFFSET UNITYSDK_OFFSET(0xC18B060)
+#define MEJIFBJMJOF_ANAHFGMKJMB_OFFSET UNITYSDK_OFFSET(0xC90E610)
+#define MEJIFBJMJOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC90DAE0)
+#define MEJIFBJMJOF_GET_SKILLROWDATAPROVIDER_OFFSET UNITYSDK_OFFSET(0xC90DAC0)
+#define MEJIFBJMJOF_KILEPBKMIHE_OFFSET UNITYSDK_OFFSET(0xC90DFC0)
+#define MEJIFBJMJOF_LMHNAJPLMFI_OFFSET UNITYSDK_OFFSET(0xC90DF30)
+#define MEJIFBJMJOF_PFBKHFIPJEC_OFFSET UNITYSDK_OFFSET(0xC90DE10)
+#define MEJIFBJMJOF_SET_SKILLROWDATAPROVIDER_OFFSET UNITYSDK_OFFSET(0xC90DAD0)
 
-inline static constexpr unsigned int MEJIFBJMJOF_TypeDefinitionIndex = 53040;
+inline static constexpr unsigned int MEJIFBJMJOF_TypeDefinitionIndex = 54152;
 
 	class MEJIFBJMJOF : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::IReadOnlyList_1<::BCGKEELAOEA*>* KBEMHKFOKOF; // 0x10
-		::PAIFNKMCPGB* _SkillRowDataProvider_k__BackingField; // 0x18
-		::OEFFFNEOGMC* MPKAFBADCAI; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::KHNFFHCLLIF*>* IEHKMMAEDMH; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::KHNFFHCLLIF*>* IEHKMMAEDMH; // 0x18
+		::PAIFNKMCPGB* _SkillRowDataProvider_k__BackingField; // 0x20
+		::OEFFFNEOGMC* MPKAFBADCAI; // 0x28
 		::System::Void _ctor(::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>* a1, ::OEFFFNEOGMC* a2, ::System::Collections::Generic::IReadOnlyList_1<::BCGKEELAOEA*>* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>*, ::OEFFFNEOGMC*, ::System::Collections::Generic::IReadOnlyList_1<::BCGKEELAOEA*>*))((::PBYTE)hIl2Cpp + MEJIFBJMJOF_CTOR_OFFSET))(this, a1, a2, a3);

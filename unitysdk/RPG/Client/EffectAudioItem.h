@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_EFFECTAUDIOITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD6D5E70)
+#define RPG_CLIENT_EFFECTAUDIOITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE06BEB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EffectAudioItem_TypeDefinitionIndex = 71999;
+	inline static constexpr unsigned int EffectAudioItem_TypeDefinitionIndex = 73212;
 
 	class EffectAudioItem : public ::System::Object
 	{

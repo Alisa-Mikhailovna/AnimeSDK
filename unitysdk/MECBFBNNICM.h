@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MECBFBNNICM_BDGELOGOIKA_OFFSET UNITYSDK_OFFSET(0xC16C4A0)
-#define MECBFBNNICM_CTOR_OFFSET UNITYSDK_OFFSET(0xC16C2E0)
-#define MECBFBNNICM_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC16C390)
-#define MECBFBNNICM_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xC16C420)
+#define MECBFBNNICM_BDGELOGOIKA_OFFSET UNITYSDK_OFFSET(0xC8EE990)
+#define MECBFBNNICM_CTOR_OFFSET UNITYSDK_OFFSET(0xC8EE7D0)
+#define MECBFBNNICM_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC8EE880)
+#define MECBFBNNICM_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xC8EE910)
 
-inline static constexpr unsigned int MECBFBNNICM_TypeDefinitionIndex = 68995;
+inline static constexpr unsigned int MECBFBNNICM_TypeDefinitionIndex = 70196;
 
 	class MECBFBNNICM : public ::System::Object
 	{

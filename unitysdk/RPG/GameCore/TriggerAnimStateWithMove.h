@@ -10,13 +10,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerAnimStateWithMove; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRIGGERANIMSTATEWITHMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE568A0)
-#define RPG_GAMECORE_TRIGGERANIMSTATEWITHMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE569B0)
-#define RPG_GAMECORE_TRIGGERANIMSTATEWITHMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE56770)
+#define RPG_GAMECORE_TRIGGERANIMSTATEWITHMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD006F0)
+#define RPG_GAMECORE_TRIGGERANIMSTATEWITHMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD00800)
+#define RPG_GAMECORE_TRIGGERANIMSTATEWITHMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD005C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerAnimStateWithMove_TypeDefinitionIndex = 22875;
+	inline static constexpr unsigned int TriggerAnimStateWithMove_TypeDefinitionIndex = 23523;
 
 	class TriggerAnimStateWithMove : public ::RPG::GameCore::TaskConfig
 	{

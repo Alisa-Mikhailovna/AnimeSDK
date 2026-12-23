@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetEvaluatorImpl_1_TypeDefinitionIndex = 60473;
+	inline static constexpr unsigned int TargetEvaluatorImpl_1_TypeDefinitionIndex = 61609;
 
 	template <typename T>
 	class TargetEvaluatorImpl_1

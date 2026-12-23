@@ -7,22 +7,22 @@ namespace R3 { template <typename T> class ReactiveProperty_1; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define FMKKFAJDKMG_AFADJMFGCGN_OFFSET UNITYSDK_OFFSET(0x167D15B0)
-#define FMKKFAJDKMG_CTOR_OFFSET UNITYSDK_OFFSET(0x167D15F0)
-#define FMKKFAJDKMG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x167D19A0)
-#define FMKKFAJDKMG_EGBHEPJHELB_OFFSET UNITYSDK_OFFSET(0x167D18A0)
-#define FMKKFAJDKMG_GET_REDDOTTYPE_OFFSET UNITYSDK_OFFSET(0x167D15A0)
-#define FMKKFAJDKMG_NOHIKPFNDLL_OFFSET UNITYSDK_OFFSET(0x167D17B0)
+#define FMKKFAJDKMG_AFADJMFGCGN_OFFSET UNITYSDK_OFFSET(0x172C8BF0)
+#define FMKKFAJDKMG_CTOR_OFFSET UNITYSDK_OFFSET(0x172C8C30)
+#define FMKKFAJDKMG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x172C8FE0)
+#define FMKKFAJDKMG_EGBHEPJHELB_OFFSET UNITYSDK_OFFSET(0x172C8EE0)
+#define FMKKFAJDKMG_GET_REDDOTTYPE_OFFSET UNITYSDK_OFFSET(0x172C8BE0)
+#define FMKKFAJDKMG_NOHIKPFNDLL_OFFSET UNITYSDK_OFFSET(0x172C8DF0)
 
-inline static constexpr unsigned int FMKKFAJDKMG_TypeDefinitionIndex = 81968;
+inline static constexpr unsigned int FMKKFAJDKMG_TypeDefinitionIndex = 83879;
 
 	class FMKKFAJDKMG : public ::System::Object
 	{
 	public:
-		::System::Action* KLCCHKCJDHC; // 0x10
-		::System::String* NOIGFGJJDLB; // 0x18
-		::JLODHPMMJFM* MHBFNKIFLNN; // 0x20
-		::R3::ReactiveProperty_1<::RPG::GameCore::RedDotType>* _RedDotType_k__BackingField; // 0x28
+		::R3::ReactiveProperty_1<::RPG::GameCore::RedDotType>* _RedDotType_k__BackingField; // 0x10
+		::JLODHPMMJFM* MHBFNKIFLNN; // 0x18
+		::System::Action* KLCCHKCJDHC; // 0x20
+		::System::String* NOIGFGJJDLB; // 0x28
 		::System::Void _ctor(::JLODHPMMJFM* a1, ::System::String* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::JLODHPMMJFM*, ::System::String*))((::PBYTE)hIl2Cpp + FMKKFAJDKMG_CTOR_OFFSET))(this, a1, a2);

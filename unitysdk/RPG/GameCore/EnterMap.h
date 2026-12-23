@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class EnterMap; }
 
-#define RPG_GAMECORE_ENTERMAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E882720)
-#define RPG_GAMECORE_ENTERMAP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E882730)
-#define RPG_GAMECORE_ENTERMAP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8826F0)
+#define RPG_GAMECORE_ENTERMAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F717870)
+#define RPG_GAMECORE_ENTERMAP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F717880)
+#define RPG_GAMECORE_ENTERMAP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F717840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnterMap_TypeDefinitionIndex = 21958;
+	inline static constexpr unsigned int EnterMap_TypeDefinitionIndex = 22605;
 
 	class EnterMap : public ::RPG::GameCore::TaskConfig
 	{

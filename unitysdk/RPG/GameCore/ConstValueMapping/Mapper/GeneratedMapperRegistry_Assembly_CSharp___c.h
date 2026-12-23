@@ -5,55 +5,55 @@ class KMDMCCENAPE;
 class LJHCGAGNIKN;
 namespace System { class Object; }
 
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF0AFE80)
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF0AFEB0)
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_0_OFFSET UNITYSDK_OFFSET(0xF0AFEC0)
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_1_OFFSET UNITYSDK_OFFSET(0xF0B10E0)
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_2_OFFSET UNITYSDK_OFFSET(0xF0B2BD0)
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_3_OFFSET UNITYSDK_OFFSET(0xF0B2BE0)
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_4_OFFSET UNITYSDK_OFFSET(0xF0B30A0)
-#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_5_OFFSET UNITYSDK_OFFSET(0xF0B3570)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFAAA0C0)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFAAA0F0)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_0_OFFSET UNITYSDK_OFFSET(0xFAAA100)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_1_OFFSET UNITYSDK_OFFSET(0xFAAB320)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_2_OFFSET UNITYSDK_OFFSET(0xFAACE10)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_3_OFFSET UNITYSDK_OFFSET(0xFAACE20)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_4_OFFSET UNITYSDK_OFFSET(0xFAAD2E0)
+#define RPG_GAMECORE_CONSTVALUEMAPPING_MAPPER_GENERATEDMAPPERREGISTRY_ASSEMBLY_CSHARP___C___REGISTERALL_B__0_5_OFFSET UNITYSDK_OFFSET(0xFAAD7B0)
 
 namespace RPG::GameCore::ConstValueMapping::Mapper
 {
-	inline static constexpr unsigned int GeneratedMapperRegistry_Assembly_CSharp___c_TypeDefinitionIndex = 60543;
+	inline static constexpr unsigned int GeneratedMapperRegistry_Assembly_CSharp___c_TypeDefinitionIndex = 61679;
 
 	class GeneratedMapperRegistry_Assembly_CSharp___c : public ::System::Object
 	{
 	public:
-		static ::LJHCGAGNIKN** StaticGet___9__0_0()
-		{
-			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x6A340);
-		}
-
-		static ::LJHCGAGNIKN** StaticGet___9__0_2()
-		{
-			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x6A348);
-		}
-
-		static ::LJHCGAGNIKN** StaticGet___9__0_1()
-		{
-			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x6A350);
-		}
-
 		static ::LJHCGAGNIKN** StaticGet___9__0_4()
 		{
-			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x6A358);
+			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x67AA0);
 		}
 
-		static ::LJHCGAGNIKN** StaticGet___9__0_5()
+		static ::LJHCGAGNIKN** StaticGet___9__0_0()
 		{
-			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x6A360);
+			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x67AA8);
 		}
 
 		static ::LJHCGAGNIKN** StaticGet___9__0_3()
 		{
-			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x6A368);
+			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x67AB0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x6A370);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x67AB8);
+		}
+
+		static ::LJHCGAGNIKN** StaticGet___9__0_2()
+		{
+			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x67AC0);
+		}
+
+		static ::LJHCGAGNIKN** StaticGet___9__0_1()
+		{
+			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x67AC8);
+		}
+
+		static ::LJHCGAGNIKN** StaticGet___9__0_5()
+		{
+			return (::LJHCGAGNIKN**)UnitySDK::FromName("RPG.GameCore.ConstValueMapping.Mapper", "<>c")->GetStaticField(0x67AD0);
 		}
 
 		static ::System::Void _cctor()

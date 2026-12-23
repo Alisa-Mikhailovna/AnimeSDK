@@ -4,7 +4,7 @@
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int SerializationConstructorAttribute_TypeDefinitionIndex = 6177;
+	inline static constexpr unsigned int SerializationConstructorAttribute_TypeDefinitionIndex = 6190;
 
 	class SerializationConstructorAttribute : public ::System::Attribute
 	{

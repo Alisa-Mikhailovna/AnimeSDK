@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/NPCBodySize.h"
 #include "unitysdk/RPGTools/Timeline/Story/BaseStoryMoveRunData.h"
 
-#define RPGTOOLS_TIMELINE_STORY_NPCSTORYMOVERUNDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF45A130)
+#define RPGTOOLS_TIMELINE_STORY_NPCSTORYMOVERUNDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDEE220)
 
 namespace RPGTools::Timeline::Story
 {
-	inline static constexpr unsigned int NpcStoryMoveRunData_TypeDefinitionIndex = 49755;
+	inline static constexpr unsigned int NpcStoryMoveRunData_TypeDefinitionIndex = 50617;
 
 	class NpcStoryMoveRunData : public ::RPGTools::Timeline::Story::BaseStoryMoveRunData
 	{

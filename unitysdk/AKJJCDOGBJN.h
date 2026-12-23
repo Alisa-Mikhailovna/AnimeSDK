@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/UI/UIStateCtrl/UIStateActionTag.h"
 #include "unitysdk/System/Attribute.h"
 
-#define AKJJCDOGBJN_CTOR_OFFSET UNITYSDK_OFFSET(0x163BA4F0)
-#define AKJJCDOGBJN_GET_TAGS_OFFSET UNITYSDK_OFFSET(0x163BA500)
+#define AKJJCDOGBJN_CTOR_OFFSET UNITYSDK_OFFSET(0x16D2EE60)
+#define AKJJCDOGBJN_GET_TAGS_OFFSET UNITYSDK_OFFSET(0x16D2EE70)
 
-inline static constexpr unsigned int AKJJCDOGBJN_TypeDefinitionIndex = 76211;
+inline static constexpr unsigned int AKJJCDOGBJN_TypeDefinitionIndex = 77455;
 
 	class AKJJCDOGBJN : public ::System::Attribute
 	{

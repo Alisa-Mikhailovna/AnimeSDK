@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPGTools::Octree::Generation { class OctreeNodeData; }
 
-#define RPGTOOLS_OCTREE_GENERATION_OCTREENODEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3780B0)
+#define RPGTOOLS_OCTREE_GENERATION_OCTREENODEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD4B9E0)
 
 namespace RPGTools::Octree::Generation
 {
-	inline static constexpr unsigned int OctreeNodeData_TypeDefinitionIndex = 49932;
+	inline static constexpr unsigned int OctreeNodeData_TypeDefinitionIndex = 50794;
 
 	class OctreeNodeData : public ::System::Object
 	{

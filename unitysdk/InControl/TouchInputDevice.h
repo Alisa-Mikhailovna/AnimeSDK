@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDevice.h"
 
-#define INCONTROL_TOUCHINPUTDEVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CC04040)
+#define INCONTROL_TOUCHINPUTDEVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA1FB10)
 
 namespace InControl
 {
-	inline static constexpr unsigned int TouchInputDevice_TypeDefinitionIndex = 41862;
+	inline static constexpr unsigned int TouchInputDevice_TypeDefinitionIndex = 42520;
 
 	class TouchInputDevice : public ::InControl::InputDevice
 	{

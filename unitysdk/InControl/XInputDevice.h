@@ -4,24 +4,24 @@
 #include "unitysdk/XInputDotNetPure/GamePadState.h"
 namespace InControl { class XInputDeviceManager; }
 
-#define INCONTROL_XINPUTDEVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCE6C30)
-#define INCONTROL_XINPUTDEVICE_GETSTATE_OFFSET UNITYSDK_OFFSET(0x1CCE7A40)
-#define INCONTROL_XINPUTDEVICE_GET_DEVICEINDEX_OFFSET UNITYSDK_OFFSET(0x1CCE6C10)
-#define INCONTROL_XINPUTDEVICE_GET_ISCONNECTED_OFFSET UNITYSDK_OFFSET(0x1CCE7CC0)
-#define INCONTROL_XINPUTDEVICE_SET_DEVICEINDEX_OFFSET UNITYSDK_OFFSET(0x1CCE6C20)
-#define INCONTROL_XINPUTDEVICE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1CCE7060)
-#define INCONTROL_XINPUTDEVICE_VIBRATE_OFFSET UNITYSDK_OFFSET(0x1CCE7AF0)
+#define INCONTROL_XINPUTDEVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB02770)
+#define INCONTROL_XINPUTDEVICE_GETSTATE_OFFSET UNITYSDK_OFFSET(0x1DB03580)
+#define INCONTROL_XINPUTDEVICE_GET_DEVICEINDEX_OFFSET UNITYSDK_OFFSET(0x1DB02750)
+#define INCONTROL_XINPUTDEVICE_GET_ISCONNECTED_OFFSET UNITYSDK_OFFSET(0x1DB03800)
+#define INCONTROL_XINPUTDEVICE_SET_DEVICEINDEX_OFFSET UNITYSDK_OFFSET(0x1DB02760)
+#define INCONTROL_XINPUTDEVICE_UPDATE_OFFSET UNITYSDK_OFFSET(0x1DB02BA0)
+#define INCONTROL_XINPUTDEVICE_VIBRATE_OFFSET UNITYSDK_OFFSET(0x1DB03630)
 
 namespace InControl
 {
-	inline static constexpr unsigned int XInputDevice_TypeDefinitionIndex = 41894;
+	inline static constexpr unsigned int XInputDevice_TypeDefinitionIndex = 42552;
 
 	class XInputDevice : public ::InControl::InputDevice
 	{
 	public:
 		::InControl::XInputDeviceManager* owner; // 0x198
-		::System::Int32 _DeviceIndex_k__BackingField; // 0x1A0
-		::XInputDotNetPure::GamePadState state; // 0x1A4
+		::XInputDotNetPure::GamePadState state; // 0x1A0
+		::System::Int32 _DeviceIndex_k__BackingField; // 0x1F8
 		// static const ::System::Object LowerDeadZone; // 0x0
 		// static const ::System::Object UpperDeadZone; // 0x0
 		::System::Void _ctor(::System::Int32 a1, ::InControl::XInputDeviceManager* a2)

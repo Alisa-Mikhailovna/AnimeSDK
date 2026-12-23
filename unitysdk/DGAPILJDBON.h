@@ -8,20 +8,20 @@ namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 namespace UnityEngine { class Transform; }
 
-#define DGAPILJDBON_CTOR_OFFSET UNITYSDK_OFFSET(0xF413320)
-#define DGAPILJDBON_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF413730)
-#define DGAPILJDBON_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xF4138A0)
-#define DGAPILJDBON_LNGDBLEKGHG_OFFSET UNITYSDK_OFFSET(0xF413900)
-#define DGAPILJDBON_NIOPOKCOKKB_OFFSET UNITYSDK_OFFSET(0xF4136F0)
+#define DGAPILJDBON_CTOR_OFFSET UNITYSDK_OFFSET(0xFE3A910)
+#define DGAPILJDBON_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFE3AD10)
+#define DGAPILJDBON_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xFE3AE80)
+#define DGAPILJDBON_LNGDBLEKGHG_OFFSET UNITYSDK_OFFSET(0xFE3AEE0)
+#define DGAPILJDBON_NIOPOKCOKKB_OFFSET UNITYSDK_OFFSET(0xFE3ACD0)
 
-inline static constexpr unsigned int DGAPILJDBON_TypeDefinitionIndex = 76338;
+inline static constexpr unsigned int DGAPILJDBON_TypeDefinitionIndex = 77582;
 
 	class DGAPILJDBON : public ::System::Object
 	{
 	public:
 		::EAPGFKLGCDH FMJPMFEDIJL; // 0x10
-		::System::String* GFNAPNFFGPJ; // 0x20
-		::System::Func_1<::System::Boolean>* PDHKKDGOBEL; // 0x28
+		::System::Func_1<::System::Boolean>* PDHKKDGOBEL; // 0x20
+		::System::String* GFNAPNFFGPJ; // 0x28
 		::RPG::Client::ParkourGame::EffectConfig EABKOHGCHFP; // 0x30
 		::System::Void _ctor(::UnityEngine::Transform* a1, ::System::String* a2, ::RPG::Client::ParkourGame::EffectConfig a3)
 		{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ShowOfferingClockieUpgradeHint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPCKJIKGKLC_CTOR_OFFSET UNITYSDK_OFFSET(0x16840F60)
-#define FPCKJIKGKLC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16840F70)
-#define FPCKJIKGKLC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16840FB0)
-#define FPCKJIKGKLC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x168411F0)
-#define FPCKJIKGKLC_TICK_OFFSET UNITYSDK_OFFSET(0x16841240)
+#define FPCKJIKGKLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1733CE70)
+#define FPCKJIKGKLC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1733CE80)
+#define FPCKJIKGKLC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1733CEC0)
+#define FPCKJIKGKLC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1733D100)
+#define FPCKJIKGKLC_TICK_OFFSET UNITYSDK_OFFSET(0x1733D150)
 
-inline static constexpr unsigned int FPCKJIKGKLC_TypeDefinitionIndex = 54443;
+inline static constexpr unsigned int FPCKJIKGKLC_TypeDefinitionIndex = 55572;
 
 	class FPCKJIKGKLC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowOfferingClockieUpgradeHint* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowOfferingClockieUpgradeHint* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowOfferingClockieUpgradeHint* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowOfferingClockieUpgradeHint*))((::PBYTE)hIl2Cpp + FPCKJIKGKLC_CTOR_OFFSET))(this, a1, a2);

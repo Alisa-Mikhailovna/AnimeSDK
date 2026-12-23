@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LittleGameSandboxCompletionResult_TypeDefinitionIndex = 61940;
+	inline static constexpr unsigned int LittleGameSandboxCompletionResult_TypeDefinitionIndex = 63101;
 
 	enum class LittleGameSandboxCompletionResult : ::System::Int32
 	{

@@ -1,15 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OHCMLBPONOB_TypeDefinitionIndex = 34783;
+inline static constexpr unsigned int OHCMLBPONOB_TypeDefinitionIndex = 35541;
 
 	enum class OHCMLBPONOB : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		FNHGIIEDMOL = 6916,
-		OAOLKAMEEJA = 6904,
-		JLMAAPILPFM = 6908,
-		MGKPBJDFEFH = 6920,
-		IHMMENKJJGC = 6915,
-		EOKAIKAJHOP = 6909,
+		EOKAIKAJHOP = 6915,
+		IHMMENKJJGC = 6906,
+		FNHGIIEDMOL = 6914,
+		OAOLKAMEEJA = 6918,
+		MGKPBJDFEFH = 6912,
+		JLMAAPILPFM = 6919,
 	};

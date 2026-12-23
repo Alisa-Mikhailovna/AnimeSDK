@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/GridFightGameModifier.h"
 class NJKFOJJDGGG;
 
-#define RPG_CLIENT_GRIDFIGHTRANDOMEQUIPMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0xDC42070)
+#define RPG_CLIENT_GRIDFIGHTRANDOMEQUIPMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0xE5E3290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRandomEquipModifier_TypeDefinitionIndex = 66598;
+	inline static constexpr unsigned int GridFightRandomEquipModifier_TypeDefinitionIndex = 67790;
 
 	class GridFightRandomEquipModifier : public ::RPG::Client::GridFightGameModifier
 	{

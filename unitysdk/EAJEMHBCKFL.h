@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearFormationFaceDelta; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EAJEMHBCKFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1346CFA0)
-#define EAJEMHBCKFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1346CFD0)
+#define EAJEMHBCKFL_CTOR_OFFSET UNITYSDK_OFFSET(0x14B099F0)
+#define EAJEMHBCKFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B09A20)
 
-inline static constexpr unsigned int EAJEMHBCKFL_TypeDefinitionIndex = 56094;
+inline static constexpr unsigned int EAJEMHBCKFL_TypeDefinitionIndex = 57223;
 
 	class EAJEMHBCKFL
 	{

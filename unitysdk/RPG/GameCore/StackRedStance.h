@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class StackRedStance; }
 
-#define RPG_GAMECORE_STACKREDSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED155E0)
-#define RPG_GAMECORE_STACKREDSTANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED15640)
-#define RPG_GAMECORE_STACKREDSTANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED15560)
+#define RPG_GAMECORE_STACKREDSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5D1A0)
+#define RPG_GAMECORE_STACKREDSTANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC5D200)
+#define RPG_GAMECORE_STACKREDSTANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5D120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StackRedStance_TypeDefinitionIndex = 23054;
+	inline static constexpr unsigned int StackRedStance_TypeDefinitionIndex = 23702;
 
 	class StackRedStance : public ::RPG::GameCore::TaskConfig
 	{

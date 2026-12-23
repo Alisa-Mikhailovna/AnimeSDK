@@ -4,18 +4,18 @@
 class JEODEMHEBKC;
 namespace System { class Object; }
 
-#define JEODEMHEBKC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA2F640)
-#define JEODEMHEBKC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA2F680)
-#define JEODEMHEBKC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FA2F690)
+#define JEODEMHEBKC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2090A1F0)
+#define JEODEMHEBKC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2090A230)
+#define JEODEMHEBKC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2090A240)
 
-inline static constexpr unsigned int JEODEMHEBKC___c_TypeDefinitionIndex = 26872;
+inline static constexpr unsigned int JEODEMHEBKC___c_TypeDefinitionIndex = 27530;
 
 	class JEODEMHEBKC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62460);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47000);
 		}
 
 		static ::System::Void _cctor()

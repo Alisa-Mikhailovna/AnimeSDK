@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define DFGFJGJLDON_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEBCC0)
+#define DFGFJGJLDON_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA59310)
 
-inline static constexpr unsigned int DFGFJGJLDON_TypeDefinitionIndex = 44711;
+inline static constexpr unsigned int DFGFJGJLDON_TypeDefinitionIndex = 45408;
 
 	class DFGFJGJLDON : public ::System::Object
 	{

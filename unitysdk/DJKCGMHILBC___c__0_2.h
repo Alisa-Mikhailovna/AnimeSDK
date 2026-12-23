@@ -5,7 +5,7 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace UnityEngine { class Material; }
 
-inline static constexpr unsigned int DJKCGMHILBC___c__0_2_TypeDefinitionIndex = 50968;
+inline static constexpr unsigned int DJKCGMHILBC___c__0_2_TypeDefinitionIndex = 52011;
 
 	template <typename T1, typename T2>
 	class DJKCGMHILBC___c__0_2 : public ::System::Object
@@ -16,9 +16,9 @@ inline static constexpr unsigned int DJKCGMHILBC___c__0_2_TypeDefinitionIndex = 
 			return (::System::Object**)UnitySDK::FromName("", "<>c__0`2")->GetStaticField(0x0);
 		}
 
-		static ::System::Action_2<T1, ::UnityEngine::Material*>** StaticGet___9__0_0()
+		static ::System::Action_2<::System::Object*, ::UnityEngine::Material*>** StaticGet___9__0_0()
 		{
-			return (::System::Action_2<T1, ::UnityEngine::Material*>**)UnitySDK::FromName("", "<>c__0`2")->GetStaticField(0x0);
+			return (::System::Action_2<::System::Object*, ::UnityEngine::Material*>**)UnitySDK::FromName("", "<>c__0`2")->GetStaticField(0x0);
 		}
 
 	};

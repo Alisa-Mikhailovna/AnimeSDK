@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ICanvasElement_TypeDefinitionIndex = 6706;
+	inline static constexpr unsigned int ICanvasElement_TypeDefinitionIndex = 6719;
 
 	class ICanvasElement
 	{

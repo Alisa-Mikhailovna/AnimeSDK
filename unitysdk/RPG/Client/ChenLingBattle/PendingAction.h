@@ -8,23 +8,23 @@ namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 namespace RPG::Client::Promises { class IPromise; }
 namespace RPG::Client::Promises { class Promise; }
 
-#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD3BBE40)
-#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD3BBED0)
-#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_GET_ACTIONINFO_OFFSET UNITYSDK_OFFSET(0xD39B390)
-#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xD3BBF30)
-#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_ONENTER_OFFSET UNITYSDK_OFFSET(0xD3BBE50)
+#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDCA8200)
+#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDCA8290)
+#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_GET_ACTIONINFO_OFFSET UNITYSDK_OFFSET(0xDCA8330)
+#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xDCA82F0)
+#define RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_ONENTER_OFFSET UNITYSDK_OFFSET(0xDCA8210)
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int PendingAction_TypeDefinitionIndex = 78615;
+	inline static constexpr unsigned int PendingAction_TypeDefinitionIndex = 79860;
 
 	class PendingAction : public ::System::Object
 	{
 	public:
-		::RPG::Client::ChenLingBattle::ActionInfo* _ActionInfo; // 0x10
-		::RPG::Client::Promises::Promise* _FinishedPromise; // 0x18
-		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* _GameContext; // 0x20
-		::RPG::Client::LuaUIGameFlowContext* _Page; // 0x28
+		::RPG::Client::LuaUIGameFlowContext* _Page; // 0x10
+		::RPG::Client::ChenLingBattle::ActionInfo* _ActionInfo; // 0x18
+		::RPG::Client::Promises::Promise* _FinishedPromise; // 0x20
+		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* _GameContext; // 0x28
 		::System::Void _ctor(::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* a1, ::RPG::Client::ChenLingBattle::ActionInfo* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ChenLingBattle::ChenLingBattleGameContext*, ::RPG::Client::ChenLingBattle::ActionInfo*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHENLINGBATTLE_PENDINGACTION_CTOR_OFFSET))(this, a1, a2);

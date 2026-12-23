@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class CakeRaceCatAIConfig; }
 
-#define CKEIGJNHMDN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D758DC0)
+#define CKEIGJNHMDN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59BE00)
 
-inline static constexpr unsigned int CKEIGJNHMDN_TypeDefinitionIndex = 38175;
+inline static constexpr unsigned int CKEIGJNHMDN_TypeDefinitionIndex = 38835;
 
 	class CKEIGJNHMDN : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_RAIDBATTLESCORINGRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A4CB0)
+#define RPG_CLIENT_RAIDBATTLESCORINGRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xF25ADC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RaidBattleScoringResult_TypeDefinitionIndex = 68708;
+	inline static constexpr unsigned int RaidBattleScoringResult_TypeDefinitionIndex = 69909;
 
 	class RaidBattleScoringResult : public ::System::Object
 	{

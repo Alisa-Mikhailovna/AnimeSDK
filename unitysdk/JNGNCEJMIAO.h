@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCameraXAxisByPlayerTargetAxis; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JNGNCEJMIAO_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA9D40)
-#define JNGNCEJMIAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAA9D70)
+#define JNGNCEJMIAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC19B290)
+#define JNGNCEJMIAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC19B2C0)
 
-inline static constexpr unsigned int JNGNCEJMIAO_TypeDefinitionIndex = 59795;
+inline static constexpr unsigned int JNGNCEJMIAO_TypeDefinitionIndex = 60929;
 
 	class JNGNCEJMIAO
 	{

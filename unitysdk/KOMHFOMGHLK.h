@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchSummonMonsters; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KOMHFOMGHLK_CTOR_OFFSET UNITYSDK_OFFSET(0xBDF5DA0)
-#define KOMHFOMGHLK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBDF5DF0)
+#define KOMHFOMGHLK_CTOR_OFFSET UNITYSDK_OFFSET(0xC50B510)
+#define KOMHFOMGHLK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC50B560)
 
-inline static constexpr unsigned int KOMHFOMGHLK_TypeDefinitionIndex = 60424;
+inline static constexpr unsigned int KOMHFOMGHLK_TypeDefinitionIndex = 61560;
 
 	class KOMHFOMGHLK
 	{

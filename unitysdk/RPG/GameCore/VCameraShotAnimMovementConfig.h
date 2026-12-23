@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class VCameraShotAnimMovementConfig; }
 
-#define RPG_GAMECORE_VCAMERASHOTANIMMOVEMENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE91FA0)
-#define RPG_GAMECORE_VCAMERASHOTANIMMOVEMENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE8EB20)
+#define RPG_GAMECORE_VCAMERASHOTANIMMOVEMENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD3BFD0)
+#define RPG_GAMECORE_VCAMERASHOTANIMMOVEMENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD38A90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraShotAnimMovementConfig_TypeDefinitionIndex = 16576;
+	inline static constexpr unsigned int VCameraShotAnimMovementConfig_TypeDefinitionIndex = 17007;
 
 	class VCameraShotAnimMovementConfig : public ::RPG::GameCore::JsonConfig
 	{

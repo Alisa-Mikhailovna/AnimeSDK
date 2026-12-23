@@ -3,10 +3,10 @@
 class HDOCLPDDMKK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CMLNHMPMCFB_CTOR_OFFSET UNITYSDK_OFFSET(0xE37C7A0)
-#define CMLNHMPMCFB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE37C7D0)
+#define CMLNHMPMCFB_CTOR_OFFSET UNITYSDK_OFFSET(0xEFDC0E0)
+#define CMLNHMPMCFB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEFDC110)
 
-inline static constexpr unsigned int CMLNHMPMCFB_TypeDefinitionIndex = 54879;
+inline static constexpr unsigned int CMLNHMPMCFB_TypeDefinitionIndex = 56008;
 
 	class CMLNHMPMCFB
 	{

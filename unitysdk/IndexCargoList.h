@@ -4,9 +4,9 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define INDEXCARGOLIST_CTOR_OFFSET UNITYSDK_OFFSET(0xB86C540)
+#define INDEXCARGOLIST_CTOR_OFFSET UNITYSDK_OFFSET(0xBF40A50)
 
-inline static constexpr unsigned int IndexCargoList_TypeDefinitionIndex = 48116;
+inline static constexpr unsigned int IndexCargoList_TypeDefinitionIndex = 48962;
 
 	class IndexCargoList : public ::System::Object
 	{

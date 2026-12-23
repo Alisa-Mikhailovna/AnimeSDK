@@ -5,25 +5,25 @@ namespace RPG::Client { class RogueTournRelicCocoonData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ROGUETOURNRELICCOCOONCOLLECTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEAA42B0)
-#define RPG_CLIENT_ROGUETOURNRELICCOCOONCOLLECTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA42E0)
-#define RPG_CLIENT_ROGUETOURNRELICCOCOONCOLLECTION___C___GENERATECOCOONDATADICT_B__17_1_OFFSET UNITYSDK_OFFSET(0xEAA42F0)
+#define RPG_CLIENT_ROGUETOURNRELICCOCOONCOLLECTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF461170)
+#define RPG_CLIENT_ROGUETOURNRELICCOCOONCOLLECTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF4611A0)
+#define RPG_CLIENT_ROGUETOURNRELICCOCOONCOLLECTION___C___GENERATECOCOONDATADICT_B__17_1_OFFSET UNITYSDK_OFFSET(0xF4611B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournRelicCocoonCollection___c_TypeDefinitionIndex = 69712;
+	inline static constexpr unsigned int RogueTournRelicCocoonCollection___c_TypeDefinitionIndex = 70913;
 
 	class RogueTournRelicCocoonCollection___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72A30);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x773C0);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::RogueTournRelicCocoonData*>** StaticGet___9__17_1()
 		{
-			return (::System::Comparison_1<::RPG::Client::RogueTournRelicCocoonData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72A38);
+			return (::System::Comparison_1<::RPG::Client::RogueTournRelicCocoonData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x773C8);
 		}
 
 		static ::System::Void _cctor()

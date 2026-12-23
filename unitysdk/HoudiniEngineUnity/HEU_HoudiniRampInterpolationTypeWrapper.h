@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_HoudiniRampInterpolationTypeWrapper_TypeDefinitionIndex = 41545;
+	inline static constexpr unsigned int HEU_HoudiniRampInterpolationTypeWrapper_TypeDefinitionIndex = 42203;
 
 	enum class HEU_HoudiniRampInterpolationTypeWrapper : ::System::Int32
 	{

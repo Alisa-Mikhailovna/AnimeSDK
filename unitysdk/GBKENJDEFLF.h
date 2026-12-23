@@ -4,7 +4,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int GBKENJDEFLF_TypeDefinitionIndex = 61965;
+inline static constexpr unsigned int GBKENJDEFLF_TypeDefinitionIndex = 63126;
 
 	struct alignas(4) GBKENJDEFLF
 	{

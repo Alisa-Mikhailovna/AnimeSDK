@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define AFPFAGANDKO___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD5D6DD0)
-#define AFPFAGANDKO___C__DISPLAYCLASS4_0__ADDPRISMTRIGGER_B__0_OFFSET UNITYSDK_OFFSET(0xD5D8D50)
+#define AFPFAGANDKO___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAC1190)
+#define AFPFAGANDKO___C__DISPLAYCLASS4_0__ADDPRISMTRIGGER_B__0_OFFSET UNITYSDK_OFFSET(0xDAC3180)
 
-inline static constexpr unsigned int AFPFAGANDKO___c__DisplayClass4_0_TypeDefinitionIndex = 76096;
+inline static constexpr unsigned int AFPFAGANDKO___c__DisplayClass4_0_TypeDefinitionIndex = 77328;
 
 	class AFPFAGANDKO___c__DisplayClass4_0 : public ::System::Object
 	{

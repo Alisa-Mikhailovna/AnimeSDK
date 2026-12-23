@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitBuffEffect_TypeDefinitionIndex = 67364;
+	inline static constexpr unsigned int GridFightTraitBuffEffect_TypeDefinitionIndex = 68556;
 
 	class GridFightTraitBuffEffect
 	{

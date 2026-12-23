@@ -5,11 +5,11 @@
 class GFIMNLJALNN;
 class MIDAKCNMMPF;
 
-#define DIDMPBAABII_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBEDFF0)
-#define DIDMPBAABII_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEE0C0)
-#define DIDMPBAABII_NCPODAMBBHK_OFFSET UNITYSDK_OFFSET(0x1DBEE070)
+#define DIDMPBAABII_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA5DE00)
+#define DIDMPBAABII_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5DED0)
+#define DIDMPBAABII_NCPODAMBBHK_OFFSET UNITYSDK_OFFSET(0x1EA5DE80)
 
-inline static constexpr unsigned int DIDMPBAABII_TypeDefinitionIndex = 44381;
+inline static constexpr unsigned int DIDMPBAABII_TypeDefinitionIndex = 45039;
 
 	class DIDMPBAABII : public ::System::Object
 	{
@@ -17,10 +17,10 @@ inline static constexpr unsigned int DIDMPBAABII_TypeDefinitionIndex = 44381;
 		::MIDAKCNMMPF* CIBMFKKGFGN; // 0x10
 		::GFIMNLJALNN* PFLDGLBGPDC; // 0x18
 		::System::Int32 LAINCNBEMPF; // 0x20
-		::System::Int32 JBIFBLMDAMG; // 0x24
-		::System::Int32 DOACJFLCILA; // 0x28
-		::DIDMPBAABII_TrackPlayingState ONLDOAJIGMI; // 0x2C
-		::System::Double GAFENHHEBPG; // 0x30
+		::System::Int32 DOACJFLCILA; // 0x24
+		::System::Double GAFENHHEBPG; // 0x28
+		::System::Int32 JBIFBLMDAMG; // 0x30
+		::DIDMPBAABII_TrackPlayingState ONLDOAJIGMI; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIDMPBAABII_CTOR_OFFSET))(this);

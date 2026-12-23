@@ -3,7 +3,7 @@
 #include "unitysdk/UnityChan/SpringManager_BoneTag.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int GDDPPPNAHKA_TypeDefinitionIndex = 48715;
+inline static constexpr unsigned int GDDPPPNAHKA_TypeDefinitionIndex = 49563;
 
 	struct alignas(4) GDDPPPNAHKA
 	{

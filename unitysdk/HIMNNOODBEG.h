@@ -4,20 +4,20 @@
 #include "unitysdk/RPG/Client/BattleTargetStatus.h"
 namespace UnityEngine { class Transform; }
 
-#define HIMNNOODBEG_CTOR_OFFSET UNITYSDK_OFFSET(0x16C485C0)
-#define HIMNNOODBEG_EDIAINOHBOG_OFFSET UNITYSDK_OFFSET(0x16C48550)
-#define HIMNNOODBEG_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x16C483B0)
-#define HIMNNOODBEG__INITVARONCE_OFFSET UNITYSDK_OFFSET(0x16C48370)
-#define HIMNNOODBEG__ONBIND_OFFSET UNITYSDK_OFFSET(0x16C48250)
+#define HIMNNOODBEG_CTOR_OFFSET UNITYSDK_OFFSET(0x177C4310)
+#define HIMNNOODBEG_EDIAINOHBOG_OFFSET UNITYSDK_OFFSET(0x177C42A0)
+#define HIMNNOODBEG_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x177C4100)
+#define HIMNNOODBEG__INITVARONCE_OFFSET UNITYSDK_OFFSET(0x177C40C0)
+#define HIMNNOODBEG__ONBIND_OFFSET UNITYSDK_OFFSET(0x177C3FA0)
 
-inline static constexpr unsigned int HIMNNOODBEG_TypeDefinitionIndex = 73867;
+inline static constexpr unsigned int HIMNNOODBEG_TypeDefinitionIndex = 75078;
 
 	class HIMNNOODBEG : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* OPNILHIOKLG; // 0x60
-		::UnityEngine::Transform* HNALEMBOBFE; // 0x68
-		::RPG::Client::BattleTargetStatus LODNGAGNLCB; // 0x70
+		::UnityEngine::Transform* OPNILHIOKLG; // 0x68
+		::UnityEngine::Transform* HNALEMBOBFE; // 0x70
+		::RPG::Client::BattleTargetStatus LODNGAGNLCB; // 0x78
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

@@ -5,25 +5,25 @@ namespace RPG::Client { class RogueTournExhibitionData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROGUETOURNEXHIBITIONINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA53810)
-#define RPG_CLIENT_ROGUETOURNEXHIBITIONINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA53850)
-#define RPG_CLIENT_ROGUETOURNEXHIBITIONINFO___C__GET_UNLOCKEDEXHIBITIONCOUNT_B__26_0_OFFSET UNITYSDK_OFFSET(0xEA53860)
+#define RPG_CLIENT_ROGUETOURNEXHIBITIONINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF410930)
+#define RPG_CLIENT_ROGUETOURNEXHIBITIONINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF410970)
+#define RPG_CLIENT_ROGUETOURNEXHIBITIONINFO___C__GET_UNLOCKEDEXHIBITIONCOUNT_B__26_0_OFFSET UNITYSDK_OFFSET(0xF410980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournExhibitionInfo___c_TypeDefinitionIndex = 69520;
+	inline static constexpr unsigned int RogueTournExhibitionInfo___c_TypeDefinitionIndex = 70721;
 
 	class RogueTournExhibitionInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71BD0);
-		}
-
 		static ::System::Func_2<::RPG::Client::RogueTournExhibitionData*, ::System::Boolean>** StaticGet___9__26_0()
 		{
-			return (::System::Func_2<::RPG::Client::RogueTournExhibitionData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71BD8);
+			return (::System::Func_2<::RPG::Client::RogueTournExhibitionData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76CB0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76CB8);
 		}
 
 		static ::System::Void _cctor()

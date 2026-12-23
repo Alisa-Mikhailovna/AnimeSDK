@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PacketStatus_TypeDefinitionIndex = 45001;
+	inline static constexpr unsigned int PacketStatus_TypeDefinitionIndex = 45724;
 
 	enum class PacketStatus : ::System::Int32
 	{

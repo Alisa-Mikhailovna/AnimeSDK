@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define BPMADEEINBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5C7C0)
+#define BPMADEEINBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2FBC0)
 
-inline static constexpr unsigned int BPMADEEINBP_TypeDefinitionIndex = 43805;
+inline static constexpr unsigned int BPMADEEINBP_TypeDefinitionIndex = 44461;
 
 	class BPMADEEINBP : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

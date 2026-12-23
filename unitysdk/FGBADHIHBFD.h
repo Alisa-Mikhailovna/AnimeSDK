@@ -4,10 +4,10 @@
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace UnityEngine { class Object; }
 
-#define FGBADHIHBFD_OCJMANGGCCC_1_OFFSET UNITYSDK_OFFSET(0x1FF1AFD0)
-#define FGBADHIHBFD_OCJMANGGCCC_OFFSET UNITYSDK_OFFSET(0x1FF1AA90)
+#define FGBADHIHBFD_OCJMANGGCCC_1_OFFSET UNITYSDK_OFFSET(0x20E008C0)
+#define FGBADHIHBFD_OCJMANGGCCC_OFFSET UNITYSDK_OFFSET(0x20E00380)
 
-inline static constexpr unsigned int FGBADHIHBFD_TypeDefinitionIndex = 45225;
+inline static constexpr unsigned int FGBADHIHBFD_TypeDefinitionIndex = 45957;
 
 	class FGBADHIHBFD : public ::System::Object
 	{

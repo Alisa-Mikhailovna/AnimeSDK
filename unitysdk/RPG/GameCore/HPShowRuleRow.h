@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HPShowRuleRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HPSHOWRULEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9661C0)
-#define RPG_GAMECORE_HPSHOWRULEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E965B20)
+#define RPG_GAMECORE_HPSHOWRULEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F83FDF0)
+#define RPG_GAMECORE_HPSHOWRULEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F83F750)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HPShowRuleRow_TypeDefinitionIndex = 13870;
+	inline static constexpr unsigned int HPShowRuleRow_TypeDefinitionIndex = 14236;
 
 	class HPShowRuleRow : public ::System::Object
 	{
 	public:
 		::System::String* Color; // 0x10
-		::System::UInt32 ID; // 0x18
-		::System::Single Max; // 0x1C
+		::System::Single Max; // 0x18
+		::System::UInt32 ID; // 0x1C
 		::System::Boolean IsDanger; // 0x20
 		::System::Void _ctor()
 		{

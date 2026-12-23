@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BuildInAnimParam_TypeDefinitionIndex = 60307;
+	inline static constexpr unsigned int BuildInAnimParam_TypeDefinitionIndex = 61443;
 
 	enum class BuildInAnimParam : ::System::Int16
 	{

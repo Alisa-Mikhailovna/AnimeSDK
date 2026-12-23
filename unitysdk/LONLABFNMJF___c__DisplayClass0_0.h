@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class HIAHLINDEHP;
 
-#define LONLABFNMJF___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC06FE70)
-#define LONLABFNMJF___C__DISPLAYCLASS0_0__GETEQUIPPROPERTYCOMPARERESULT_B__0_OFFSET UNITYSDK_OFFSET(0xC06FE80)
+#define LONLABFNMJF___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC7DDE70)
+#define LONLABFNMJF___C__DISPLAYCLASS0_0__GETEQUIPPROPERTYCOMPARERESULT_B__0_OFFSET UNITYSDK_OFFSET(0xC7DDE80)
 
-inline static constexpr unsigned int LONLABFNMJF___c__DisplayClass0_0_TypeDefinitionIndex = 77576;
+inline static constexpr unsigned int LONLABFNMJF___c__DisplayClass0_0_TypeDefinitionIndex = 78820;
 
 	class LONLABFNMJF___c__DisplayClass0_0 : public ::System::Object
 	{

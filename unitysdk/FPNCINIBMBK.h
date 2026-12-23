@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SyncAnimWithBgm; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPNCINIBMBK_CTOR_OFFSET UNITYSDK_OFFSET(0x16854D40)
-#define FPNCINIBMBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16854D70)
+#define FPNCINIBMBK_CTOR_OFFSET UNITYSDK_OFFSET(0x17353D30)
+#define FPNCINIBMBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17353D60)
 
-inline static constexpr unsigned int FPNCINIBMBK_TypeDefinitionIndex = 57684;
+inline static constexpr unsigned int FPNCINIBMBK_TypeDefinitionIndex = 58815;
 
 	class FPNCINIBMBK
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/MiHoYo/SDK/KibanaBaseModel.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_KIBANAEVENTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D010940)
+#define MIHOYO_SDK_KIBANAEVENTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE4A0D0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int KibanaEventModel_TypeDefinitionIndex = 7891;
+	inline static constexpr unsigned int KibanaEventModel_TypeDefinitionIndex = 7936;
 
 	class KibanaEventModel : public ::MiHoYo::SDK::KibanaBaseModel
 	{

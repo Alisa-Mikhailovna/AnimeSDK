@@ -3,11 +3,11 @@
 #include "unitysdk/Entitas/EntitasException.h"
 namespace System { class String; }
 
-#define ENTITAS_CONTEXTDOESNOTCONTAINENTITYEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759CC70)
+#define ENTITAS_CONTEXTDOESNOTCONTAINENTITYEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96710)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int ContextDoesNotContainEntityException_TypeDefinitionIndex = 9997;
+	inline static constexpr unsigned int ContextDoesNotContainEntityException_TypeDefinitionIndex = 10126;
 
 	class ContextDoesNotContainEntityException : public ::Entitas::EntitasException
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetEnchantFeatureParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLLFFIIDPPC_CTOR_OFFSET UNITYSDK_OFFSET(0x16A3E7B0)
-#define GLLFFIIDPPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A3E7E0)
+#define GLLFFIIDPPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1755B2D0)
+#define GLLFFIIDPPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1755B300)
 
-inline static constexpr unsigned int GLLFFIIDPPC_TypeDefinitionIndex = 53600;
+inline static constexpr unsigned int GLLFFIIDPPC_TypeDefinitionIndex = 54713;
 
 	class GLLFFIIDPPC
 	{

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchLastSearchEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MALFLPEHNOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC0B4230)
-#define MALFLPEHNOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0B42A0)
+#define MALFLPEHNOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC86FA40)
+#define MALFLPEHNOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC86FAB0)
 
-inline static constexpr unsigned int MALFLPEHNOA_TypeDefinitionIndex = 60371;
+inline static constexpr unsigned int MALFLPEHNOA_TypeDefinitionIndex = 61507;
 
 	class MALFLPEHNOA
 	{

@@ -16,56 +16,56 @@ namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class SmoothMask; }
 namespace UnityEngine::UI { class Text; }
 
-#define FMBAMDDLLMO_AUTOBINDCALLBACK_OFFSET UNITYSDK_OFFSET(0x167B7290)
-#define FMBAMDDLLMO_AUTOREMOVECALLBACK_OFFSET UNITYSDK_OFFSET(0x167B7510)
-#define FMBAMDDLLMO_CPPEDLEIALN_OFFSET UNITYSDK_OFFSET(0x167B63B0)
-#define FMBAMDDLLMO_CTOR_OFFSET UNITYSDK_OFFSET(0x167B7750)
-#define FMBAMDDLLMO_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0x167B5540)
-#define FMBAMDDLLMO_EIEGENKODBN_OFFSET UNITYSDK_OFFSET(0x167B5FB0)
-#define FMBAMDDLLMO_EMIHBGIHCMD_OFFSET UNITYSDK_OFFSET(0x167B7070)
-#define FMBAMDDLLMO_FKEBMDNHDFK_OFFSET UNITYSDK_OFFSET(0x167B6FB0)
-#define FMBAMDDLLMO_GET_INDEX_OFFSET UNITYSDK_OFFSET(0x167B4810)
-#define FMBAMDDLLMO_GET_TRANS_OFFSET UNITYSDK_OFFSET(0x167B4830)
-#define FMBAMDDLLMO_HMKFHMKIOPK_OFFSET UNITYSDK_OFFSET(0x167B6030)
-#define FMBAMDDLLMO_IAHKKGHGJFN_OFFSET UNITYSDK_OFFSET(0x167B60B0)
-#define FMBAMDDLLMO_IPCBFOGOKKG_OFFSET UNITYSDK_OFFSET(0x167B7160)
-#define FMBAMDDLLMO_OMHAOIEPNCB_OFFSET UNITYSDK_OFFSET(0x167B6230)
-#define FMBAMDDLLMO_SET_INDEX_OFFSET UNITYSDK_OFFSET(0x167B4820)
-#define FMBAMDDLLMO__INITVARONCE_OFFSET UNITYSDK_OFFSET(0x167B5700)
-#define FMBAMDDLLMO__ONBIND_OFFSET UNITYSDK_OFFSET(0x167B4870)
-#define FMBAMDDLLMO__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0x167B5870)
+#define FMBAMDDLLMO_AUTOBINDCALLBACK_OFFSET UNITYSDK_OFFSET(0x172AA1C0)
+#define FMBAMDDLLMO_AUTOREMOVECALLBACK_OFFSET UNITYSDK_OFFSET(0x172AA440)
+#define FMBAMDDLLMO_CPPEDLEIALN_OFFSET UNITYSDK_OFFSET(0x172A92E0)
+#define FMBAMDDLLMO_CTOR_OFFSET UNITYSDK_OFFSET(0x172AA680)
+#define FMBAMDDLLMO_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0x172A8460)
+#define FMBAMDDLLMO_EIEGENKODBN_OFFSET UNITYSDK_OFFSET(0x172A8EE0)
+#define FMBAMDDLLMO_EMIHBGIHCMD_OFFSET UNITYSDK_OFFSET(0x172A9FA0)
+#define FMBAMDDLLMO_FKEBMDNHDFK_OFFSET UNITYSDK_OFFSET(0x172A9EE0)
+#define FMBAMDDLLMO_GET_INDEX_OFFSET UNITYSDK_OFFSET(0x172A7730)
+#define FMBAMDDLLMO_GET_TRANS_OFFSET UNITYSDK_OFFSET(0x172A7750)
+#define FMBAMDDLLMO_HMKFHMKIOPK_OFFSET UNITYSDK_OFFSET(0x172A8F60)
+#define FMBAMDDLLMO_IAHKKGHGJFN_OFFSET UNITYSDK_OFFSET(0x172A8FE0)
+#define FMBAMDDLLMO_IPCBFOGOKKG_OFFSET UNITYSDK_OFFSET(0x172AA090)
+#define FMBAMDDLLMO_OMHAOIEPNCB_OFFSET UNITYSDK_OFFSET(0x172A9160)
+#define FMBAMDDLLMO_SET_INDEX_OFFSET UNITYSDK_OFFSET(0x172A7740)
+#define FMBAMDDLLMO__INITVARONCE_OFFSET UNITYSDK_OFFSET(0x172A8620)
+#define FMBAMDDLLMO__ONBIND_OFFSET UNITYSDK_OFFSET(0x172A7790)
+#define FMBAMDDLLMO__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0x172A8790)
 
-inline static constexpr unsigned int FMBAMDDLLMO_TypeDefinitionIndex = 74146;
+inline static constexpr unsigned int FMBAMDDLLMO_TypeDefinitionIndex = 75356;
 
 	class FMBAMDDLLMO : public ::FMPCODLIOLG
 	{
 	public:
-		::System::String* PABPGCLAAMF; // 0x60
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::RPG::Client::ProgressBar*>* FGPACFGPMIF; // 0x68
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::Transform*>* FBJDADLJKBK; // 0x70
-		::UnityEngine::UI::Text* KHEKAEPGEFJ; // 0x78
-		::RPG::GameCore::LevelUIComponent* GEAHNEAGEBG; // 0x80
-		::RPG::Client::StoryFeverPileToast* NPAFJPLHKDM; // 0x88
-		::UnityEngine::UI::Button* LMBPJMHGLBE; // 0x90
-		::UnityEngine::Transform* CPGEABJPLMB; // 0x98
-		::System::String* IECFNAFDEGN; // 0xA0
-		::UnityEngine::UI::Text* CDDKKEHPBAO; // 0xA8
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::UI::SmoothMask*>* JPNMJNMNJEB; // 0xB0
-		::System::String* KIKBMCDIJJD; // 0xB8
-		::UnityEngine::Transform* MCNEMMCFEIK; // 0xC0
-		::UnityEngine::Animation* LJDAFFMNCBH; // 0xC8
-		::UnityEngine::UI::Text* ACPBNFHIHID; // 0xD0
-		::UnityEngine::Transform* PLNEDDNHEPC; // 0xD8
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::Animation*>* HCJAHGMOGPH; // 0xE0
-		::UnityEngine::UI::Button* PEBNIHKBICH; // 0xE8
-		::UnityEngine::Animator* KMDJLABGAIL; // 0xF0
-		::UnityEngine::Transform* OCFPCNALDKP; // 0xF8
-		::RPG::GameCore::FeverTimePeriodType AOMDAKBACJL; // 0x100
-		::System::Int32 _Index_k__BackingField; // 0x104
-		::System::Int32 MDLFDFILLJP; // 0x108
-		::System::UInt32 JGBABANKIKL; // 0x10C
-		::RPG::GameCore::FeverTimePeriodType DAEKEPDOFOG; // 0x110
-		::System::UInt32 LKGLNFBMHOG; // 0x114
+		::UnityEngine::Animator* KMDJLABGAIL; // 0x68
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::RPG::Client::ProgressBar*>* FGPACFGPMIF; // 0x70
+		::UnityEngine::Animation* LJDAFFMNCBH; // 0x78
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::UI::SmoothMask*>* JPNMJNMNJEB; // 0x80
+		::UnityEngine::Transform* MCNEMMCFEIK; // 0x88
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::Animation*>* HCJAHGMOGPH; // 0x90
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::Transform*>* FBJDADLJKBK; // 0x98
+		::UnityEngine::Transform* PLNEDDNHEPC; // 0xA0
+		::UnityEngine::Transform* CPGEABJPLMB; // 0xA8
+		::System::String* IECFNAFDEGN; // 0xB0
+		::UnityEngine::UI::Button* PEBNIHKBICH; // 0xB8
+		::UnityEngine::UI::Text* CDDKKEHPBAO; // 0xC0
+		::UnityEngine::Transform* OCFPCNALDKP; // 0xC8
+		::UnityEngine::UI::Text* KHEKAEPGEFJ; // 0xD0
+		::RPG::GameCore::LevelUIComponent* GEAHNEAGEBG; // 0xD8
+		::System::String* KIKBMCDIJJD; // 0xE0
+		::System::String* PABPGCLAAMF; // 0xE8
+		::RPG::Client::StoryFeverPileToast* NPAFJPLHKDM; // 0xF0
+		::UnityEngine::UI::Text* ACPBNFHIHID; // 0xF8
+		::UnityEngine::UI::Button* LMBPJMHGLBE; // 0x100
+		::System::UInt32 LKGLNFBMHOG; // 0x108
+		::RPG::GameCore::FeverTimePeriodType AOMDAKBACJL; // 0x10C
+		::System::Int32 MDLFDFILLJP; // 0x110
+		::RPG::GameCore::FeverTimePeriodType DAEKEPDOFOG; // 0x114
+		::System::Int32 _Index_k__BackingField; // 0x118
+		::System::UInt32 JGBABANKIKL; // 0x11C
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

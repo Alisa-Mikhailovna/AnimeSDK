@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/RogueMagicMountType.h"
 #include "unitysdk/System/Object.h"
 
-#define BPKNCADPBJL_KFDKJEKBFEM_OFFSET UNITYSDK_OFFSET(0x1EBC5A70)
-#define BPKNCADPBJL_LNMKGFCPNIF_OFFSET UNITYSDK_OFFSET(0x1EBC5A80)
+#define BPKNCADPBJL_KFDKJEKBFEM_OFFSET UNITYSDK_OFFSET(0x1FA25F60)
+#define BPKNCADPBJL_LNMKGFCPNIF_OFFSET UNITYSDK_OFFSET(0x1FA25F70)
 
-inline static constexpr unsigned int BPKNCADPBJL_TypeDefinitionIndex = 15634;
+inline static constexpr unsigned int BPKNCADPBJL_TypeDefinitionIndex = 16004;
 
 	class BPKNCADPBJL : public ::System::Object
 	{

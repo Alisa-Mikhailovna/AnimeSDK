@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class ParticleSystem; }
 
-#define AOJFALFPIFE_LLHPBDPNHMA_OFFSET UNITYSDK_OFFSET(0x167280B0)
+#define AOJFALFPIFE_LLHPBDPNHMA_OFFSET UNITYSDK_OFFSET(0x17397FF0)
 
-inline static constexpr unsigned int AOJFALFPIFE_TypeDefinitionIndex = 75290;
+inline static constexpr unsigned int AOJFALFPIFE_TypeDefinitionIndex = 76522;
 
 	class AOJFALFPIFE : public ::System::Object
 	{

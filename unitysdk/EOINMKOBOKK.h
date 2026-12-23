@@ -4,16 +4,16 @@
 class KFELGAIGHAP;
 namespace System { class String; }
 
-#define EOINMKOBOKK_CTOR_OFFSET UNITYSDK_OFFSET(0x164D6330)
-#define EOINMKOBOKK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x164D6260)
+#define EOINMKOBOKK_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA54C0)
+#define EOINMKOBOKK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16FA53F0)
 
-inline static constexpr unsigned int EOINMKOBOKK_TypeDefinitionIndex = 57071;
+inline static constexpr unsigned int EOINMKOBOKK_TypeDefinitionIndex = 58201;
 
 	class EOINMKOBOKK : public ::System::Object
 	{
 	public:
-		::KFELGAIGHAP* NGEALADFOOA; // 0x10
-		::System::String* DIEKBKFIFLK; // 0x18
+		::System::String* DIEKBKFIFLK; // 0x10
+		::KFELGAIGHAP* NGEALADFOOA; // 0x18
 		::System::Int32 EFEPKLBFGBF; // 0x20
 		::System::Void _ctor()
 		{

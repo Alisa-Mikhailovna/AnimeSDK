@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int FontWeight_TypeDefinitionIndex = 45729;
+	inline static constexpr unsigned int FontWeight_TypeDefinitionIndex = 46557;
 
 	enum class FontWeight : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 namespace ParticleRecorder { class ParticleClip; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PARTICLERECORDER_PARTICLESYSTEMITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD91F70)
+#define PARTICLERECORDER_PARTICLESYSTEMITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF8720)
 
 namespace ParticleRecorder
 {
-	inline static constexpr unsigned int ParticleSystemItem_TypeDefinitionIndex = 38417;
+	inline static constexpr unsigned int ParticleSystemItem_TypeDefinitionIndex = 39077;
 
 	class ParticleSystemItem : public ::System::Object
 	{

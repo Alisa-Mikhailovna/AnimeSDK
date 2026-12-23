@@ -3,32 +3,32 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define DGGLBGFGDOA_CCTOR_OFFSET UNITYSDK_OFFSET(0xF41B580)
-#define DGGLBGFGDOA_CTOR_OFFSET UNITYSDK_OFFSET(0xF41B570)
+#define DGGLBGFGDOA_CCTOR_OFFSET UNITYSDK_OFFSET(0x10361650)
+#define DGGLBGFGDOA_CTOR_OFFSET UNITYSDK_OFFSET(0x10361640)
 
-inline static constexpr unsigned int DGGLBGFGDOA_TypeDefinitionIndex = 81491;
+inline static constexpr unsigned int DGGLBGFGDOA_TypeDefinitionIndex = 83396;
 
 	class DGGLBGFGDOA : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_FHMMAOOCOPN()
-		{
-			return (::System::String**)UnitySDK::FromName("", "DGGLBGFGDOA")->GetStaticField(0x5B230);
-		}
-
-		static ::System::String** StaticGet_NCECAMLOOMI()
-		{
-			return (::System::String**)UnitySDK::FromName("", "DGGLBGFGDOA")->GetStaticField(0x5B238);
-		}
-
 		static ::System::String** StaticGet_OIPFHHEPHBH()
 		{
-			return (::System::String**)UnitySDK::FromName("", "DGGLBGFGDOA")->GetStaticField(0x5B240);
+			return (::System::String**)UnitySDK::FromName("", "DGGLBGFGDOA")->GetStaticField(0x31AB0);
 		}
 
 		static ::System::String** StaticGet_KENNHJJMKMN()
 		{
-			return (::System::String**)UnitySDK::FromName("", "DGGLBGFGDOA")->GetStaticField(0x5B248);
+			return (::System::String**)UnitySDK::FromName("", "DGGLBGFGDOA")->GetStaticField(0x31AB8);
+		}
+
+		static ::System::String** StaticGet_NCECAMLOOMI()
+		{
+			return (::System::String**)UnitySDK::FromName("", "DGGLBGFGDOA")->GetStaticField(0x31AC0);
+		}
+
+		static ::System::String** StaticGet_FHMMAOOCOPN()
+		{
+			return (::System::String**)UnitySDK::FromName("", "DGGLBGFGDOA")->GetStaticField(0x31AC8);
 		}
 
 		::System::Void _ctor()

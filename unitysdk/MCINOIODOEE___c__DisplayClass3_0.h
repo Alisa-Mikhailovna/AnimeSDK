@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class FPCIPPHCLGD;
 
-#define MCINOIODOEE___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0E8160)
-#define MCINOIODOEE___C__DISPLAYCLASS3_0__ENTER_B__0_OFFSET UNITYSDK_OFFSET(0xC0E8960)
+#define MCINOIODOEE___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC8AB9D0)
+#define MCINOIODOEE___C__DISPLAYCLASS3_0__ENTER_B__0_OFFSET UNITYSDK_OFFSET(0xC8AC1F0)
 
-inline static constexpr unsigned int MCINOIODOEE___c__DisplayClass3_0_TypeDefinitionIndex = 57138;
+inline static constexpr unsigned int MCINOIODOEE___c__DisplayClass3_0_TypeDefinitionIndex = 58269;
 
 	class MCINOIODOEE___c__DisplayClass3_0 : public ::System::Object
 	{

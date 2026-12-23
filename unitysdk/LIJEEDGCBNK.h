@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropPredicateWithEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LIJEEDGCBNK_CTOR_OFFSET UNITYSDK_OFFSET(0xBF6D990)
-#define LIJEEDGCBNK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF6D9C0)
+#define LIJEEDGCBNK_CTOR_OFFSET UNITYSDK_OFFSET(0xC6CCEC0)
+#define LIJEEDGCBNK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6CCEF0)
 
-inline static constexpr unsigned int LIJEEDGCBNK_TypeDefinitionIndex = 54339;
+inline static constexpr unsigned int LIJEEDGCBNK_TypeDefinitionIndex = 55468;
 
 	class LIJEEDGCBNK
 	{

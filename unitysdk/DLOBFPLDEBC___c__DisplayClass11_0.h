@@ -5,10 +5,10 @@ class DLOBFPLDEBC;
 namespace RPG::Client { class IAssetOperation; }
 namespace System { class String; }
 
-#define DLOBFPLDEBC___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1062B660)
-#define DLOBFPLDEBC___C__DISPLAYCLASS11_0__PRELOADTIMELINEREFASSETS_B__0_OFFSET UNITYSDK_OFFSET(0x1062BE40)
+#define DLOBFPLDEBC___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x11692970)
+#define DLOBFPLDEBC___C__DISPLAYCLASS11_0__PRELOADTIMELINEREFASSETS_B__0_OFFSET UNITYSDK_OFFSET(0x11693100)
 
-inline static constexpr unsigned int DLOBFPLDEBC___c__DisplayClass11_0_TypeDefinitionIndex = 49540;
+inline static constexpr unsigned int DLOBFPLDEBC___c__DisplayClass11_0_TypeDefinitionIndex = 50401;
 
 	class DLOBFPLDEBC___c__DisplayClass11_0 : public ::System::Object
 	{

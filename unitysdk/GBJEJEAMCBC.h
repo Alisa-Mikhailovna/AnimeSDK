@@ -5,9 +5,9 @@
 class DFBICHLFCLL;
 class JNFBANKKLJK;
 
-#define GBJEJEAMCBC_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1D7ABB40)
+#define GBJEJEAMCBC_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E5EEC60)
 
-inline static constexpr unsigned int GBJEJEAMCBC_TypeDefinitionIndex = 38058;
+inline static constexpr unsigned int GBJEJEAMCBC_TypeDefinitionIndex = 38718;
 
 	class GBJEJEAMCBC : public ::System::Object
 	{

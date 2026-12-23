@@ -6,7 +6,7 @@ namespace System { class String; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterOverrideConfig_OverrideSkillConfigContext_TypeDefinitionIndex = 16683;
+	inline static constexpr unsigned int CharacterOverrideConfig_OverrideSkillConfigContext_TypeDefinitionIndex = 17118;
 
 	struct alignas(8) CharacterOverrideConfig_OverrideSkillConfigContext
 	{

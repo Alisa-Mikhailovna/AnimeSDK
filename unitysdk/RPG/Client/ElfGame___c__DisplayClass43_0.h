@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace Cinemachine { class CinemachineBrain; }
 
-#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD768380)
-#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS43_0___TRYAPPLYBLEND_B__0_OFFSET UNITYSDK_OFFSET(0xD76A400)
+#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0FEE00)
+#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS43_0___TRYAPPLYBLEND_B__0_OFFSET UNITYSDK_OFFSET(0xE100E80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfGame___c__DisplayClass43_0_TypeDefinitionIndex = 65137;
+	inline static constexpr unsigned int ElfGame___c__DisplayClass43_0_TypeDefinitionIndex = 66321;
 
 	class ElfGame___c__DisplayClass43_0 : public ::System::Object
 	{

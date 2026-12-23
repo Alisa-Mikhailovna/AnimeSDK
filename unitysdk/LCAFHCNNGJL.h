@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareDamageCustomName; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LCAFHCNNGJL_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA28D0)
-#define LCAFHCNNGJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEA2900)
+#define LCAFHCNNGJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC5E4BC0)
+#define LCAFHCNNGJL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5E4BF0)
 
-inline static constexpr unsigned int LCAFHCNNGJL_TypeDefinitionIndex = 56053;
+inline static constexpr unsigned int LCAFHCNNGJL_TypeDefinitionIndex = 57182;
 
 	class LCAFHCNNGJL
 	{

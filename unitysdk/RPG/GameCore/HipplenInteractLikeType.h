@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenInteractLikeType_TypeDefinitionIndex = 10401;
+	inline static constexpr unsigned int HipplenInteractLikeType_TypeDefinitionIndex = 10692;
 
 	enum class HipplenInteractLikeType : ::System::Int32
 	{

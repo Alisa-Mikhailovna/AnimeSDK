@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EInflatableFighterSide_TypeDefinitionIndex = 70626;
+	inline static constexpr unsigned int EInflatableFighterSide_TypeDefinitionIndex = 71828;
 
 	enum class EInflatableFighterSide : ::System::Int32
 	{

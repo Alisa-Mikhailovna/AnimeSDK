@@ -3,10 +3,10 @@
 class AGINOJMPLJF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ABKIAIBAKDE_CTOR_OFFSET UNITYSDK_OFFSET(0xB768520)
-#define ABKIAIBAKDE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB768550)
+#define ABKIAIBAKDE_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB2A20)
+#define ABKIAIBAKDE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAB2A50)
 
-inline static constexpr unsigned int ABKIAIBAKDE_TypeDefinitionIndex = 53634;
+inline static constexpr unsigned int ABKIAIBAKDE_TypeDefinitionIndex = 54747;
 
 	class ABKIAIBAKDE
 	{

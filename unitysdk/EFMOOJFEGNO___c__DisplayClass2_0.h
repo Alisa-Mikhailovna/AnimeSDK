@@ -9,22 +9,22 @@ class LPHINGPIEAJ;
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define EFMOOJFEGNO___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x14820800)
-#define EFMOOJFEGNO___C__DISPLAYCLASS2_0___TRYCREATECUSTOMER_B__0_OFFSET UNITYSDK_OFFSET(0x148218C0)
-#define EFMOOJFEGNO___C__DISPLAYCLASS2_0___TRYCREATECUSTOMER_B__1_OFFSET UNITYSDK_OFFSET(0x14821A10)
+#define EFMOOJFEGNO___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x162F9B90)
+#define EFMOOJFEGNO___C__DISPLAYCLASS2_0___TRYCREATECUSTOMER_B__0_OFFSET UNITYSDK_OFFSET(0x162FAC50)
+#define EFMOOJFEGNO___C__DISPLAYCLASS2_0___TRYCREATECUSTOMER_B__1_OFFSET UNITYSDK_OFFSET(0x162FADA0)
 
-inline static constexpr unsigned int EFMOOJFEGNO___c__DisplayClass2_0_TypeDefinitionIndex = 79758;
+inline static constexpr unsigned int EFMOOJFEGNO___c__DisplayClass2_0_TypeDefinitionIndex = 81339;
 
 	class EFMOOJFEGNO___c__DisplayClass2_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* gameEntity; // 0x10
-		::NABBMLGAIBK customer; // 0x18
-		::EFMOOJFEGNO* __4__this; // 0x90
-		::System::String* servedTalkTextID; // 0x98
-		::LPHINGPIEAJ* entity; // 0xA0
-		::UnityEngine::Vector3 spawnPosition; // 0xA8
-		::UnityEngine::Quaternion spawnRotation; // 0xB4
+		::System::String* servedTalkTextID; // 0x10
+		::LPHINGPIEAJ* entity; // 0x18
+		::NABBMLGAIBK customer; // 0x20
+		::EFMOOJFEGNO* __4__this; // 0x98
+		::RPG::GameCore::GameEntity* gameEntity; // 0xA0
+		::UnityEngine::Quaternion spawnRotation; // 0xA8
+		::UnityEngine::Vector3 spawnPosition; // 0xB8
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EFMOOJFEGNO___C__DISPLAYCLASS2_0_CTOR_OFFSET))(this);

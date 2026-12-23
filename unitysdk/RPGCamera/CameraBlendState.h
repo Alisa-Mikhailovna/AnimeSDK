@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPGCamera/BaseCameraState.h"
 
-#define RPGCAMERA_CAMERABLENDSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xB6DB340)
+#define RPGCAMERA_CAMERABLENDSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA24420)
 
 namespace RPGCamera
 {
-	inline static constexpr unsigned int CameraBlendState_TypeDefinitionIndex = 46968;
+	inline static constexpr unsigned int CameraBlendState_TypeDefinitionIndex = 47797;
 
 	class CameraBlendState : public ::RPGCamera::BaseCameraState
 	{

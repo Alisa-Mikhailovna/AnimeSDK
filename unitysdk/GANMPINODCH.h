@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BoomRobotGameplayBoomEnd; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GANMPINODCH_CTOR_OFFSET UNITYSDK_OFFSET(0x16876DE0)
-#define GANMPINODCH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16876E10)
+#define GANMPINODCH_CTOR_OFFSET UNITYSDK_OFFSET(0x173769F0)
+#define GANMPINODCH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17376A20)
 
-inline static constexpr unsigned int GANMPINODCH_TypeDefinitionIndex = 53646;
+inline static constexpr unsigned int GANMPINODCH_TypeDefinitionIndex = 54774;
 
 	class GANMPINODCH
 	{

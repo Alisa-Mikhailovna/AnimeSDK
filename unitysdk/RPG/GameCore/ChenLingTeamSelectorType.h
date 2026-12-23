@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingTeamSelectorType_TypeDefinitionIndex = 15857;
+	inline static constexpr unsigned int ChenLingTeamSelectorType_TypeDefinitionIndex = 16227;
 
 	enum class ChenLingTeamSelectorType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraTalkPopDirection_TypeDefinitionIndex = 15981;
+	inline static constexpr unsigned int ChimeraTalkPopDirection_TypeDefinitionIndex = 16351;
 
 	enum class ChimeraTalkPopDirection : ::System::Int32
 	{

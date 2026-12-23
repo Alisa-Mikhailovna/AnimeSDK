@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define PKBDIJBDBOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5042F0)
+#define PKBDIJBDBOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F39D030)
 
-inline static constexpr unsigned int PKBDIJBDBOO_TypeDefinitionIndex = 25497;
+inline static constexpr unsigned int PKBDIJBDBOO_TypeDefinitionIndex = 26155;
 
 	class PKBDIJBDBOO : public ::System::Attribute
 	{

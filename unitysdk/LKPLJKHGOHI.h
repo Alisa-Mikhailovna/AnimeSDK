@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByIsEliteMonster; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LKPLJKHGOHI_CTOR_OFFSET UNITYSDK_OFFSET(0xBFFC2E0)
-#define LKPLJKHGOHI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFFC310)
+#define LKPLJKHGOHI_CTOR_OFFSET UNITYSDK_OFFSET(0xC75FFF0)
+#define LKPLJKHGOHI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC760020)
 
-inline static constexpr unsigned int LKPLJKHGOHI_TypeDefinitionIndex = 55618;
+inline static constexpr unsigned int LKPLJKHGOHI_TypeDefinitionIndex = 56747;
 
 	class LKPLJKHGOHI
 	{

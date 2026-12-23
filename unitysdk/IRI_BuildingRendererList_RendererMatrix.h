@@ -5,9 +5,9 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IRI_BUILDINGRENDERERLIST_RENDERERMATRIX_CTOR_OFFSET UNITYSDK_OFFSET(0xB868010)
+#define IRI_BUILDINGRENDERERLIST_RENDERERMATRIX_CTOR_OFFSET UNITYSDK_OFFSET(0xBF3C520)
 
-inline static constexpr unsigned int IRI_BuildingRendererList_RendererMatrix_TypeDefinitionIndex = 48195;
+inline static constexpr unsigned int IRI_BuildingRendererList_RendererMatrix_TypeDefinitionIndex = 49041;
 
 	class IRI_BuildingRendererList_RendererMatrix : public ::System::Object
 	{

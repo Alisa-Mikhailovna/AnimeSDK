@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PerformanceTools
 {
-	inline static constexpr unsigned int CpuProfileUploadState_TypeDefinitionIndex = 76182;
+	inline static constexpr unsigned int CpuProfileUploadState_TypeDefinitionIndex = 77414;
 
 	enum class CpuProfileUploadState : ::System::Int32
 	{

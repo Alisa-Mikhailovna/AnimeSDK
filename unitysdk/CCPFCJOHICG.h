@@ -5,11 +5,11 @@ class AGKHOGNMPMO;
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace System { template <typename T> class Action_1; }
 
-#define CCPFCJOHICG_CCTOR_OFFSET UNITYSDK_OFFSET(0xD0BD240)
-#define CCPFCJOHICG_CTOR_OFFSET UNITYSDK_OFFSET(0xD0BD230)
-#define CCPFCJOHICG_DCAJKPMEDDB_OFFSET UNITYSDK_OFFSET(0xD0BD170)
+#define CCPFCJOHICG_CCTOR_OFFSET UNITYSDK_OFFSET(0xDAD77E0)
+#define CCPFCJOHICG_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD77D0)
+#define CCPFCJOHICG_DCAJKPMEDDB_OFFSET UNITYSDK_OFFSET(0xDAD7710)
 
-inline static constexpr unsigned int CCPFCJOHICG_TypeDefinitionIndex = 50335;
+inline static constexpr unsigned int CCPFCJOHICG_TypeDefinitionIndex = 51192;
 
 	class CCPFCJOHICG : public ::JHPHMGHKGEN
 	{
@@ -17,7 +17,7 @@ inline static constexpr unsigned int CCPFCJOHICG_TypeDefinitionIndex = 50335;
 		::System::Action_1<::System::Boolean>* EOPEGKLDLLK; // 0x18
 		static ::System::Action_3<::System::Int64, ::System::Boolean, ::AGKHOGNMPMO*>** StaticGet_PNAMDCHGGEH()
 		{
-			return (::System::Action_3<::System::Int64, ::System::Boolean, ::AGKHOGNMPMO*>**)UnitySDK::FromName("", "CCPFCJOHICG")->GetStaticField(0x68F30);
+			return (::System::Action_3<::System::Int64, ::System::Boolean, ::AGKHOGNMPMO*>**)UnitySDK::FromName("", "CCPFCJOHICG")->GetStaticField(0x62050);
 		}
 
 		::System::Void _ctor()

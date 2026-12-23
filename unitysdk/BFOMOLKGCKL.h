@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ActiveFarmElement; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BFOMOLKGCKL_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFC780)
-#define BFOMOLKGCKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAFC7B0)
+#define BFOMOLKGCKL_CTOR_OFFSET UNITYSDK_OFFSET(0xC20A210)
+#define BFOMOLKGCKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC20A240)
 
-inline static constexpr unsigned int BFOMOLKGCKL_TypeDefinitionIndex = 57072;
+inline static constexpr unsigned int BFOMOLKGCKL_TypeDefinitionIndex = 58202;
 
 	class BFOMOLKGCKL
 	{

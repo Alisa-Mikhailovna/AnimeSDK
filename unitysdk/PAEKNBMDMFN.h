@@ -5,10 +5,10 @@ class ICCLDNDNHPD;
 class KNFCEJEJINK;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PAEKNBMDMFN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8C9010)
-#define PAEKNBMDMFN_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xC8C8F70)
+#define PAEKNBMDMFN_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D46A0)
+#define PAEKNBMDMFN_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xD0D4600)
 
-inline static constexpr unsigned int PAEKNBMDMFN_TypeDefinitionIndex = 80430;
+inline static constexpr unsigned int PAEKNBMDMFN_TypeDefinitionIndex = 82011;
 
 	class PAEKNBMDMFN : public ::HBLDGJCDJPF
 	{

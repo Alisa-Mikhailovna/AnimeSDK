@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindUIControlMode_TypeDefinitionIndex = 62209;
+	inline static constexpr unsigned int TimeRewindUIControlMode_TypeDefinitionIndex = 63370;
 
 	enum class TimeRewindUIControlMode : ::System::Int32
 	{

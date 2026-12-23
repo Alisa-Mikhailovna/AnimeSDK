@@ -4,10 +4,10 @@
 class AHIFCNDKFLH;
 namespace RPG::GameCore { class FiveDimPortalConfig; }
 
-#define DAIPIAECOBO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBD7880)
-#define DAIPIAECOBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD78F0)
+#define DAIPIAECOBO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA45010)
+#define DAIPIAECOBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA450A0)
 
-inline static constexpr unsigned int DAIPIAECOBO_TypeDefinitionIndex = 44460;
+inline static constexpr unsigned int DAIPIAECOBO_TypeDefinitionIndex = 45118;
 
 	class DAIPIAECOBO : public ::System::Object
 	{

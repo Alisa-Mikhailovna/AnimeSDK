@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class IRogueTournPersonaStyle; }
 
-#define LMGDNCNDAKK_CTOR_OFFSET UNITYSDK_OFFSET(0xC020A20)
-#define LMGDNCNDAKK_GET_STYLE_OFFSET UNITYSDK_OFFSET(0xC020A80)
-#define LMGDNCNDAKK_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xC020A30)
+#define LMGDNCNDAKK_CTOR_OFFSET UNITYSDK_OFFSET(0xC78D2A0)
+#define LMGDNCNDAKK_GET_STYLE_OFFSET UNITYSDK_OFFSET(0xC78D300)
+#define LMGDNCNDAKK_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xC78D2B0)
 
-inline static constexpr unsigned int LMGDNCNDAKK_TypeDefinitionIndex = 68982;
+inline static constexpr unsigned int LMGDNCNDAKK_TypeDefinitionIndex = 70183;
 
 	class LMGDNCNDAKK : public ::System::Object
 	{

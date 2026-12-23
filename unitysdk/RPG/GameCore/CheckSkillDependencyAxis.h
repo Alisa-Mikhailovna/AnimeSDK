@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AISkillDependencyConfig; }
 namespace RPG::GameCore { class CheckSkillDependencyAxis; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHECKSKILLDEPENDENCYAXIS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78D670)
-#define RPG_GAMECORE_CHECKSKILLDEPENDENCYAXIS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E78D680)
-#define RPG_GAMECORE_CHECKSKILLDEPENDENCYAXIS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E78D640)
+#define RPG_GAMECORE_CHECKSKILLDEPENDENCYAXIS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63C2C0)
+#define RPG_GAMECORE_CHECKSKILLDEPENDENCYAXIS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F63C2D0)
+#define RPG_GAMECORE_CHECKSKILLDEPENDENCYAXIS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63C290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CheckSkillDependencyAxis_TypeDefinitionIndex = 15665;
+	inline static constexpr unsigned int CheckSkillDependencyAxis_TypeDefinitionIndex = 16035;
 
 	class CheckSkillDependencyAxis : public ::RPG::GameCore::ConsiderationAxisConfig
 	{

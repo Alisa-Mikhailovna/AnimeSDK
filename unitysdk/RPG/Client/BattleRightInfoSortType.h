@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleRightInfoSortType_TypeDefinitionIndex = 74291;
+	inline static constexpr unsigned int BattleRightInfoSortType_TypeDefinitionIndex = 75501;
 
 	enum class BattleRightInfoSortType : ::System::Int32
 	{

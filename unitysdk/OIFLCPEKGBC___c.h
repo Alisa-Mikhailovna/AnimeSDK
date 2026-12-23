@@ -7,35 +7,35 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define OIFLCPEKGBC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC784660)
-#define OIFLCPEKGBC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC784690)
-#define OIFLCPEKGBC___C__GET_ISINASYNCINITIALIZE_B__36_0_OFFSET UNITYSDK_OFFSET(0xC7846A0)
-#define OIFLCPEKGBC___C__UNREGISTERTSCIRIRENDERERS_B__155_0_OFFSET UNITYSDK_OFFSET(0xC7846C0)
-#define OIFLCPEKGBC___C__UNREGISTERTSCIRIRENDERERS_B__155_1_OFFSET UNITYSDK_OFFSET(0xC784750)
+#define OIFLCPEKGBC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF78FD0)
+#define OIFLCPEKGBC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF79000)
+#define OIFLCPEKGBC___C__GET_ISINASYNCINITIALIZE_B__36_0_OFFSET UNITYSDK_OFFSET(0xCF79010)
+#define OIFLCPEKGBC___C__UNREGISTERTSCIRIRENDERERS_B__155_0_OFFSET UNITYSDK_OFFSET(0xCF79030)
+#define OIFLCPEKGBC___C__UNREGISTERTSCIRIRENDERERS_B__155_1_OFFSET UNITYSDK_OFFSET(0xCF790C0)
 
-inline static constexpr unsigned int OIFLCPEKGBC___c_TypeDefinitionIndex = 72188;
+inline static constexpr unsigned int OIFLCPEKGBC___c_TypeDefinitionIndex = 73401;
 
 	class OIFLCPEKGBC___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::TimeSpaceCrisscrossGroupBehavior*, ::System::Boolean>** StaticGet___9__36_0()
-		{
-			return (::System::Func_2<::RPG::Client::TimeSpaceCrisscrossGroupBehavior*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55F70);
-		}
-
 		static ::System::Predicate_1<::IDEFMHBFDKL*>** StaticGet___9__155_0()
 		{
-			return (::System::Predicate_1<::IDEFMHBFDKL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55F78);
-		}
-
-		static ::System::Predicate_1<::IDEFMHBFDKL*>** StaticGet___9__155_1()
-		{
-			return (::System::Predicate_1<::IDEFMHBFDKL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55F80);
+			return (::System::Predicate_1<::IDEFMHBFDKL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x64700);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55F88);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x64708);
+		}
+
+		static ::System::Predicate_1<::IDEFMHBFDKL*>** StaticGet___9__155_1()
+		{
+			return (::System::Predicate_1<::IDEFMHBFDKL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x64710);
+		}
+
+		static ::System::Func_2<::RPG::Client::TimeSpaceCrisscrossGroupBehavior*, ::System::Boolean>** StaticGet___9__36_0()
+		{
+			return (::System::Func_2<::RPG::Client::TimeSpaceCrisscrossGroupBehavior*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x64718);
 		}
 
 		static ::System::Void _cctor()

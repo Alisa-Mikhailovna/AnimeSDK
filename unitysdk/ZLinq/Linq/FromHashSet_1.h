@@ -5,7 +5,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace ZLinq::Linq
 {
-	inline static constexpr unsigned int FromHashSet_1_TypeDefinitionIndex = 6121;
+	inline static constexpr unsigned int FromHashSet_1_TypeDefinitionIndex = 6134;
 
 	template <typename T>
 	struct alignas(8) FromHashSet_1

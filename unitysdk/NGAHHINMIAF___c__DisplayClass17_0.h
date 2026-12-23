@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class HGCEOEHGPPE;
 
-#define NGAHHINMIAF___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC479DB0)
-#define NGAHHINMIAF___C__DISPLAYCLASS17_0__PROGRESSSTART_B__0_OFFSET UNITYSDK_OFFSET(0xC47B770)
+#define NGAHHINMIAF___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCC20840)
+#define NGAHHINMIAF___C__DISPLAYCLASS17_0__PROGRESSSTART_B__0_OFFSET UNITYSDK_OFFSET(0xCC221F0)
 
-inline static constexpr unsigned int NGAHHINMIAF___c__DisplayClass17_0_TypeDefinitionIndex = 60905;
+inline static constexpr unsigned int NGAHHINMIAF___c__DisplayClass17_0_TypeDefinitionIndex = 62042;
 
 	class NGAHHINMIAF___c__DisplayClass17_0 : public ::System::Object
 	{

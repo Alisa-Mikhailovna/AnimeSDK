@@ -4,18 +4,18 @@
 class GACKCPEPDAF;
 namespace System { class Object; }
 
-#define GACKCPEPDAF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F702F10)
-#define GACKCPEPDAF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F702F50)
-#define GACKCPEPDAF___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F702F60)
+#define GACKCPEPDAF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205D4B10)
+#define GACKCPEPDAF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205D4B50)
+#define GACKCPEPDAF___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x205D4B60)
 
-inline static constexpr unsigned int GACKCPEPDAF___c_TypeDefinitionIndex = 27574;
+inline static constexpr unsigned int GACKCPEPDAF___c_TypeDefinitionIndex = 28292;
 
 	class GACKCPEPDAF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53500);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FFD0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 class PHGMBKIHFBC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LEPNEOMOJAA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF30E0)
-#define LEPNEOMOJAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEF3110)
+#define LEPNEOMOJAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC642420)
+#define LEPNEOMOJAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC642450)
 
-inline static constexpr unsigned int LEPNEOMOJAA_TypeDefinitionIndex = 56448;
+inline static constexpr unsigned int LEPNEOMOJAA_TypeDefinitionIndex = 57577;
 
 	class LEPNEOMOJAA
 	{

@@ -4,18 +4,18 @@
 class DBLCGAOCKBK;
 namespace RPG::Client::FateRin::Battle { class IFateRinBattleModifierHintViewModel; }
 
-#define DBLCGAOCKBK_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB89CD0)
-#define DBLCGAOCKBK_COMPARE_OFFSET UNITYSDK_OFFSET(0xEB89960)
-#define DBLCGAOCKBK_CTOR_OFFSET UNITYSDK_OFFSET(0xEB89CC0)
+#define DBLCGAOCKBK_CCTOR_OFFSET UNITYSDK_OFFSET(0xF843F70)
+#define DBLCGAOCKBK_COMPARE_OFFSET UNITYSDK_OFFSET(0xF843C00)
+#define DBLCGAOCKBK_CTOR_OFFSET UNITYSDK_OFFSET(0xF843F60)
 
-inline static constexpr unsigned int DBLCGAOCKBK_TypeDefinitionIndex = 83767;
+inline static constexpr unsigned int DBLCGAOCKBK_TypeDefinitionIndex = 85694;
 
 	class DBLCGAOCKBK : public ::System::Object
 	{
 	public:
 		static ::DBLCGAOCKBK** StaticGet_FMJPMFEDIJL()
 		{
-			return (::DBLCGAOCKBK**)UnitySDK::FromName("", "DBLCGAOCKBK")->GetStaticField(0x4DC20);
+			return (::DBLCGAOCKBK**)UnitySDK::FromName("", "DBLCGAOCKBK")->GetStaticField(0x216C0);
 		}
 
 		::System::Void _ctor()

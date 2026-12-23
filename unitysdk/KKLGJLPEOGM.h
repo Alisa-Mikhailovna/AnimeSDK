@@ -3,10 +3,10 @@
 namespace RPG::Client { class ByPlantFesIsInMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKLGJLPEOGM_CTOR_OFFSET UNITYSDK_OFFSET(0xBD1BC00)
-#define KKLGJLPEOGM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBD1BC30)
+#define KKLGJLPEOGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC41C900)
+#define KKLGJLPEOGM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC41C930)
 
-inline static constexpr unsigned int KKLGJLPEOGM_TypeDefinitionIndex = 59230;
+inline static constexpr unsigned int KKLGJLPEOGM_TypeDefinitionIndex = 60362;
 
 	class KKLGJLPEOGM
 	{

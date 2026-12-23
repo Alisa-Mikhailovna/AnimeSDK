@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class LightningStrikeAreaConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LIGHTNINGSTRIKEAREACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA11B50)
-#define RPG_GAMECORE_LIGHTNINGSTRIKEAREACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA11670)
+#define RPG_GAMECORE_LIGHTNINGSTRIKEAREACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BB3A0)
+#define RPG_GAMECORE_LIGHTNINGSTRIKEAREACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8BAEA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LightningStrikeAreaConfig_TypeDefinitionIndex = 21413;
+	inline static constexpr unsigned int LightningStrikeAreaConfig_TypeDefinitionIndex = 22060;
 
 	class LightningStrikeAreaConfig : public ::RPG::GameCore::JsonConfig
 	{

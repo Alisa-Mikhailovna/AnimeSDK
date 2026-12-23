@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PMIAJMPNJOO_TypeDefinitionIndex = 65811;
+inline static constexpr unsigned int PMIAJMPNJOO_TypeDefinitionIndex = 66999;
 
 	class PMIAJMPNJOO
 	{

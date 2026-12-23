@@ -3,7 +3,7 @@
 
 namespace MiHoYoSDKJSON
 {
-	inline static constexpr unsigned int JSONTextMode_TypeDefinitionIndex = 47074;
+	inline static constexpr unsigned int JSONTextMode_TypeDefinitionIndex = 47903;
 
 	enum class JSONTextMode : ::System::Int32
 	{

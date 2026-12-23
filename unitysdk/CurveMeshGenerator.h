@@ -7,12 +7,12 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class MeshFilter; }
 namespace UnityEngine { class MeshRenderer; }
 
-#define CURVEMESHGENERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE91D110)
-#define CURVEMESHGENERATOR_HJMCKFEIOPN_OFFSET UNITYSDK_OFFSET(0xE91BEA0)
-#define CURVEMESHGENERATOR_START_OFFSET UNITYSDK_OFFSET(0xE91BC50)
-#define CURVEMESHGENERATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0xE91BCA0)
+#define CURVEMESHGENERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A43F0)
+#define CURVEMESHGENERATOR_HJMCKFEIOPN_OFFSET UNITYSDK_OFFSET(0xF5A3180)
+#define CURVEMESHGENERATOR_START_OFFSET UNITYSDK_OFFSET(0xF5A2F00)
+#define CURVEMESHGENERATOR_UPDATE_OFFSET UNITYSDK_OFFSET(0xF5A2F50)
 
-inline static constexpr unsigned int CurveMeshGenerator_TypeDefinitionIndex = 48295;
+inline static constexpr unsigned int CurveMeshGenerator_TypeDefinitionIndex = 49141;
 
 	class CurveMeshGenerator : public ::UnityEngine::MonoBehaviour
 	{

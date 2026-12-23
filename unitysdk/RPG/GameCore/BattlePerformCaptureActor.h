@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattlePerformCaptureActor; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEPERFORMCAPTUREACTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1E674700)
-#define RPG_GAMECORE_BATTLEPERFORMCAPTUREACTOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E674570)
+#define RPG_GAMECORE_BATTLEPERFORMCAPTUREACTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5230B0)
+#define RPG_GAMECORE_BATTLEPERFORMCAPTUREACTOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F522EF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattlePerformCaptureActor_TypeDefinitionIndex = 23831;
+	inline static constexpr unsigned int BattlePerformCaptureActor_TypeDefinitionIndex = 24481;
 
 	class BattlePerformCaptureActor : public ::RPG::GameCore::JsonConfig
 	{

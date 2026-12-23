@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPreShowRedStanceBreak; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNJEOBJBLBB_CTOR_OFFSET UNITYSDK_OFFSET(0xC599010)
-#define NNJEOBJBLBB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC599040)
+#define NNJEOBJBLBB_CTOR_OFFSET UNITYSDK_OFFSET(0xCD53E00)
+#define NNJEOBJBLBB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCD53E30)
 
-inline static constexpr unsigned int NNJEOBJBLBB_TypeDefinitionIndex = 55873;
+inline static constexpr unsigned int NNJEOBJBLBB_TypeDefinitionIndex = 57002;
 
 	class NNJEOBJBLBB
 	{

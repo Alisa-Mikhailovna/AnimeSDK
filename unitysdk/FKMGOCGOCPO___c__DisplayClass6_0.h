@@ -4,10 +4,10 @@
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 
-#define FKMGOCGOCPO___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1677D9F0)
-#define FKMGOCGOCPO___C__DISPLAYCLASS6_0__BUILDANIMGROUPEVENTTASKISCLIENTONLYERRORLOG_B__0_OFFSET UNITYSDK_OFFSET(0x1677E2A0)
+#define FKMGOCGOCPO___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1726CC10)
+#define FKMGOCGOCPO___C__DISPLAYCLASS6_0__BUILDANIMGROUPEVENTTASKISCLIENTONLYERRORLOG_B__0_OFFSET UNITYSDK_OFFSET(0x1726D4C0)
 
-inline static constexpr unsigned int FKMGOCGOCPO___c__DisplayClass6_0_TypeDefinitionIndex = 57113;
+inline static constexpr unsigned int FKMGOCGOCPO___c__DisplayClass6_0_TypeDefinitionIndex = 58244;
 
 	class FKMGOCGOCPO___c__DisplayClass6_0 : public ::System::Object
 	{

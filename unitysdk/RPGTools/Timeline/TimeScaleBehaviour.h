@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Playables/FrameData.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 
-#define RPGTOOLS_TIMELINE_TIMESCALEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF469BF0)
-#define RPGTOOLS_TIMELINE_TIMESCALEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xF469A40)
+#define RPGTOOLS_TIMELINE_TIMESCALEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFE3E410)
+#define RPGTOOLS_TIMELINE_TIMESCALEBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xFE3E270)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int TimeScaleBehaviour_TypeDefinitionIndex = 49556;
+	inline static constexpr unsigned int TimeScaleBehaviour_TypeDefinitionIndex = 50417;
 
 	class TimeScaleBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

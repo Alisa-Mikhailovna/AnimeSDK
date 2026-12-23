@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HPBar_ColorAnimState_TypeDefinitionIndex = 74619;
+	inline static constexpr unsigned int HPBar_ColorAnimState_TypeDefinitionIndex = 75831;
 
 	struct alignas(4) HPBar_ColorAnimState
 	{

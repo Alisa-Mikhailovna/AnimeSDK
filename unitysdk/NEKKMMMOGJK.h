@@ -5,22 +5,23 @@ namespace RPG::Client::LittleGame { class ElfRestaurantGameEntity; }
 namespace RPG::GameCore { class ST_Main_ElfWaiterCleanTable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NEKKMMMOGJK_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F90C0)
-#define NEKKMMMOGJK_MGLBACKKICI_OFFSET UNITYSDK_OFFSET(0xC3F95D0)
-#define NEKKMMMOGJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3F90F0)
-#define NEKKMMMOGJK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC3F9470)
-#define NEKKMMMOGJK_TICK_OFFSET UNITYSDK_OFFSET(0xC3F94C0)
+#define NEKKMMMOGJK_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEC430)
+#define NEKKMMMOGJK_MGLBACKKICI_OFFSET UNITYSDK_OFFSET(0xCBEC950)
+#define NEKKMMMOGJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBEC460)
+#define NEKKMMMOGJK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCBEC7F0)
+#define NEKKMMMOGJK_TICK_OFFSET UNITYSDK_OFFSET(0xCBEC840)
 
-inline static constexpr unsigned int NEKKMMMOGJK_TypeDefinitionIndex = 53274;
+inline static constexpr unsigned int NEKKMMMOGJK_TypeDefinitionIndex = 54387;
 
 	class NEKKMMMOGJK
 	{
 	public:
 		::RPG::Client::LittleGame::ElfRestaurantGameEntity* PBCEKCMKJNB; // 0x28
 		::RPG::Client::ElfRestaurantGameInstance* OFLDOAIGGDH; // 0x30
-		::System::Single MIIEMGLCLNF; // 0x38
+		::System::Boolean BIGCMCKDGCC; // 0x38
+		::System::Byte _padding0[0x3];
 		::System::Single GAELKHODKJP; // 0x3C
-		::System::Boolean BIGCMCKDGCC; // 0x40
+		::System::Single MIIEMGLCLNF; // 0x40
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ST_Main_ElfWaiterCleanTable* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ST_Main_ElfWaiterCleanTable*))((::PBYTE)hIl2Cpp + NEKKMMMOGJK_CTOR_OFFSET))(this, a1, a2);

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ANABDAAAEEA_DelayAnim_TypeDefinitionIndex = 73230;
+inline static constexpr unsigned int ANABDAAAEEA_DelayAnim_TypeDefinitionIndex = 74441;
 
 	enum class ANABDAAAEEA_DelayAnim : ::System::Int32
 	{

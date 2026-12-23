@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimEntityRotateConfig; }
 
-#define RPG_GAMECORE_FIVEDIMENTITYROTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C8460)
-#define RPG_GAMECORE_FIVEDIMENTITYROTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C8290)
+#define RPG_GAMECORE_FIVEDIMENTITYROTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F75C0F0)
+#define RPG_GAMECORE_FIVEDIMENTITYROTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F75BF20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimEntityRotateConfig_TypeDefinitionIndex = 18913;
+	inline static constexpr unsigned int FiveDimEntityRotateConfig_TypeDefinitionIndex = 19533;
 
 	class FiveDimEntityRotateConfig : public ::RPG::GameCore::JsonConfig
 	{

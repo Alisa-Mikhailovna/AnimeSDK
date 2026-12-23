@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GFFNGOOMMKL_StatisticPieceType_TypeDefinitionIndex = 78924;
+inline static constexpr unsigned int GFFNGOOMMKL_StatisticPieceType_TypeDefinitionIndex = 80169;
 
 	enum class GFFNGOOMMKL_StatisticPieceType : ::System::Int32
 	{

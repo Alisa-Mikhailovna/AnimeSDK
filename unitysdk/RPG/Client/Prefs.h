@@ -6,63 +6,63 @@ namespace RPG::Client { class SettingsPrefs; }
 namespace RPG::Client { class UserPrefs; }
 namespace RPG::Client::Promises { class IPromise; }
 
-#define RPG_CLIENT_PREFS_AUTOSAVE_OFFSET UNITYSDK_OFFSET(0xE6A6A80)
-#define RPG_CLIENT_PREFS_DELETEALL_OFFSET UNITYSDK_OFFSET(0xE6A6AE0)
-#define RPG_CLIENT_PREFS_FORCESAVE_OFFSET UNITYSDK_OFFSET(0xE6A6670)
-#define RPG_CLIENT_PREFS_GET_APP_OFFSET UNITYSDK_OFFSET(0xE690A30)
-#define RPG_CLIENT_PREFS_GET_PACKAGE_OFFSET UNITYSDK_OFFSET(0xE6A6BC0)
-#define RPG_CLIENT_PREFS_GET_SETTINGS_OFFSET UNITYSDK_OFFSET(0xE696A60)
-#define RPG_CLIENT_PREFS_GET_USER_OFFSET UNITYSDK_OFFSET(0xE68E4A0)
-#define RPG_CLIENT_PREFS_RECOVERFROMCLOUD_OFFSET UNITYSDK_OFFSET(0xE6A7010)
-#define RPG_CLIENT_PREFS_SET_APP_OFFSET UNITYSDK_OFFSET(0xE6A6B90)
-#define RPG_CLIENT_PREFS_SET_PACKAGE_OFFSET UNITYSDK_OFFSET(0xE6A6F80)
-#define RPG_CLIENT_PREFS_SET_SETTINGS_OFFSET UNITYSDK_OFFSET(0xE6A6BB0)
-#define RPG_CLIENT_PREFS_SET_USER_OFFSET UNITYSDK_OFFSET(0xE6A6BA0)
-#define RPG_CLIENT_PREFS_SWITCHTODEBUGPACKAGEPREFS_OFFSET UNITYSDK_OFFSET(0xE6A6B50)
-#define RPG_CLIENT_PREFS_TICKSAVE_OFFSET UNITYSDK_OFFSET(0xE6A66B0)
-#define RPG_CLIENT_PREFS__FORCESAVETOCLOUD_OFFSET UNITYSDK_OFFSET(0xE6A6770)
-#define RPG_CLIENT_PREFS__FORCESAVETOLOCAL_OFFSET UNITYSDK_OFFSET(0xE6A69B0)
+#define RPG_CLIENT_PREFS_AUTOSAVE_OFFSET UNITYSDK_OFFSET(0xF05D600)
+#define RPG_CLIENT_PREFS_DELETEALL_OFFSET UNITYSDK_OFFSET(0xF05D660)
+#define RPG_CLIENT_PREFS_FORCESAVE_OFFSET UNITYSDK_OFFSET(0xF05D1F0)
+#define RPG_CLIENT_PREFS_GET_APP_OFFSET UNITYSDK_OFFSET(0xF046D10)
+#define RPG_CLIENT_PREFS_GET_PACKAGE_OFFSET UNITYSDK_OFFSET(0xF05D740)
+#define RPG_CLIENT_PREFS_GET_SETTINGS_OFFSET UNITYSDK_OFFSET(0xF04CD20)
+#define RPG_CLIENT_PREFS_GET_USER_OFFSET UNITYSDK_OFFSET(0xF044790)
+#define RPG_CLIENT_PREFS_RECOVERFROMCLOUD_OFFSET UNITYSDK_OFFSET(0xF05DB90)
+#define RPG_CLIENT_PREFS_SET_APP_OFFSET UNITYSDK_OFFSET(0xF05D710)
+#define RPG_CLIENT_PREFS_SET_PACKAGE_OFFSET UNITYSDK_OFFSET(0xF05DB00)
+#define RPG_CLIENT_PREFS_SET_SETTINGS_OFFSET UNITYSDK_OFFSET(0xF05D730)
+#define RPG_CLIENT_PREFS_SET_USER_OFFSET UNITYSDK_OFFSET(0xF05D720)
+#define RPG_CLIENT_PREFS_SWITCHTODEBUGPACKAGEPREFS_OFFSET UNITYSDK_OFFSET(0xF05D6D0)
+#define RPG_CLIENT_PREFS_TICKSAVE_OFFSET UNITYSDK_OFFSET(0xF05D230)
+#define RPG_CLIENT_PREFS__FORCESAVETOCLOUD_OFFSET UNITYSDK_OFFSET(0xF05D2F0)
+#define RPG_CLIENT_PREFS__FORCESAVETOLOCAL_OFFSET UNITYSDK_OFFSET(0xF05D530)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Prefs_TypeDefinitionIndex = 60629;
+	inline static constexpr unsigned int Prefs_TypeDefinitionIndex = 61766;
 
 	class Prefs : public ::System::Object
 	{
 	public:
 		static ::RPG::Client::SettingsPrefs** StaticGet__SettingsPrefs()
 		{
-			return (::RPG::Client::SettingsPrefs**)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x4A790);
+			return (::RPG::Client::SettingsPrefs**)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x459C0);
 		}
 
 		static ::RPG::Client::AppPrefs** StaticGet__PackagePrefs()
 		{
-			return (::RPG::Client::AppPrefs**)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x4A798);
+			return (::RPG::Client::AppPrefs**)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x459C8);
 		}
 
 		static ::RPG::Client::AppPrefs** StaticGet__AppPrefs()
 		{
-			return (::RPG::Client::AppPrefs**)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x4A7A0);
+			return (::RPG::Client::AppPrefs**)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x459D0);
 		}
 
 		static ::RPG::Client::UserPrefs** StaticGet__UserPrefs()
 		{
-			return (::RPG::Client::UserPrefs**)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x4A7A8);
+			return (::RPG::Client::UserPrefs**)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x459D8);
 		}
 
 		static ::System::Boolean* StaticGet__NeedSave()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0xF320);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x100A0);
 		}
 
 		static ::System::UInt32* StaticGet__UserID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0xF324);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x100A4);
 		}
 
 		static ::System::Single* StaticGet__LastSaveTime()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0xF328);
+			return (::System::Single*)UnitySDK::FromName("RPG.Client", "Prefs")->GetStaticField(0x100A8);
 		}
 
 		// static const ::System::Object AutoSaveInterval; // 0x0

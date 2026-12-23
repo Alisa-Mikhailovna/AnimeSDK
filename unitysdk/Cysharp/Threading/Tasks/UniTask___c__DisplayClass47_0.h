@@ -5,12 +5,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0x203F3610)
-#define CYSHARP_THREADING_TASKS_UNITASK___C__DISPLAYCLASS47_0__ACTION_B__0_OFFSET UNITYSDK_OFFSET(0x203F60A0)
+#define CYSHARP_THREADING_TASKS_UNITASK___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0x212EC730)
+#define CYSHARP_THREADING_TASKS_UNITASK___C__DISPLAYCLASS47_0__ACTION_B__0_OFFSET UNITYSDK_OFFSET(0x212EEEF0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask___c__DisplayClass47_0_TypeDefinitionIndex = 39267;
+	inline static constexpr unsigned int UniTask___c__DisplayClass47_0_TypeDefinitionIndex = 39926;
 
 	class UniTask___c__DisplayClass47_0 : public ::System::Object
 	{

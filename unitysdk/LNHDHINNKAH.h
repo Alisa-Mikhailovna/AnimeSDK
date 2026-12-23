@@ -4,11 +4,11 @@
 namespace RPG::Client { class BaseChallengeTargetData; }
 namespace RPG::GameCore { class ChallengeTargetConfigRow; }
 
-#define LNHDHINNKAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC03E4B0)
-#define LNHDHINNKAH_FHGCBEFKCMO_OFFSET UNITYSDK_OFFSET(0xC03E040)
-#define LNHDHINNKAH_NPEAIDBJFLL_OFFSET UNITYSDK_OFFSET(0xC03E150)
+#define LNHDHINNKAH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7ABA30)
+#define LNHDHINNKAH_FHGCBEFKCMO_OFFSET UNITYSDK_OFFSET(0xC7AB5D0)
+#define LNHDHINNKAH_NPEAIDBJFLL_OFFSET UNITYSDK_OFFSET(0xC7AB6E0)
 
-inline static constexpr unsigned int LNHDHINNKAH_TypeDefinitionIndex = 64546;
+inline static constexpr unsigned int LNHDHINNKAH_TypeDefinitionIndex = 65728;
 
 	class LNHDHINNKAH : public ::System::Object
 	{

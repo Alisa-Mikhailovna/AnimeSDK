@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_ImagePacking_TypeDefinitionIndex = 41454;
+	inline static constexpr unsigned int HAPI_ImagePacking_TypeDefinitionIndex = 42112;
 
 	enum class HAPI_ImagePacking : ::System::Int32
 	{

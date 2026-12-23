@@ -4,18 +4,18 @@
 class LEGPFIAPLOO;
 namespace System { class Object; }
 
-#define LEGPFIAPLOO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC4E710)
-#define LEGPFIAPLOO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4E750)
-#define LEGPFIAPLOO___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FC4E760)
+#define LEGPFIAPLOO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B2CEC0)
+#define LEGPFIAPLOO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B2CF00)
+#define LEGPFIAPLOO___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20B2CF10)
 
-inline static constexpr unsigned int LEGPFIAPLOO___c_TypeDefinitionIndex = 30205;
+inline static constexpr unsigned int LEGPFIAPLOO___c_TypeDefinitionIndex = 30963;
 
 	class LEGPFIAPLOO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2E230);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14550);
 		}
 
 		static ::System::Void _cctor()

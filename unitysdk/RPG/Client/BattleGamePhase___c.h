@@ -4,31 +4,31 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_BATTLEGAMEPHASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD19ED80)
-#define RPG_CLIENT_BATTLEGAMEPHASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD19EDB0)
-#define RPG_CLIENT_BATTLEGAMEPHASE___C__PRECESSQUITBATTLE_B__57_0_OFFSET UNITYSDK_OFFSET(0xD19EEA0)
-#define RPG_CLIENT_BATTLEGAMEPHASE___C___INITAUDIO_B__9_0_OFFSET UNITYSDK_OFFSET(0xD19EDC0)
+#define RPG_CLIENT_BATTLEGAMEPHASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA40010)
+#define RPG_CLIENT_BATTLEGAMEPHASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA40040)
+#define RPG_CLIENT_BATTLEGAMEPHASE___C__PRECESSQUITBATTLE_B__61_0_OFFSET UNITYSDK_OFFSET(0xDA40130)
+#define RPG_CLIENT_BATTLEGAMEPHASE___C___INITAUDIO_B__9_0_OFFSET UNITYSDK_OFFSET(0xDA40050)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleGamePhase___c_TypeDefinitionIndex = 62339;
+	inline static constexpr unsigned int BattleGamePhase___c_TypeDefinitionIndex = 63500;
 
 	class BattleGamePhase___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__9_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5CAC0);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68090);
+		}
+
+		static ::System::Action** StaticGet___9__61_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68098);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5CAC8);
-		}
-
-		static ::System::Action** StaticGet___9__57_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5CAD0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x680A0);
 		}
 
 		static ::System::Void _cctor()
@@ -46,9 +46,9 @@ namespace RPG::Client
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_BATTLEGAMEPHASE___C___INITAUDIO_B__9_0_OFFSET))(this);
 		}
 
-		::System::Void _PrecessQuitBattle_b__57_0()
+		::System::Void _PrecessQuitBattle_b__61_0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_BATTLEGAMEPHASE___C__PRECESSQUITBATTLE_B__57_0_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_BATTLEGAMEPHASE___C__PRECESSQUITBATTLE_B__61_0_OFFSET))(this);
 		}
 
 	};

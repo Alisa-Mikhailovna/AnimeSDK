@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EntityPosAdaptionConfig; }
 
-#define RPG_GAMECORE_ENTITYPOSADAPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E885E10)
-#define RPG_GAMECORE_ENTITYPOSADAPTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E885A20)
+#define RPG_GAMECORE_ENTITYPOSADAPTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F71AF60)
+#define RPG_GAMECORE_ENTITYPOSADAPTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F71AB70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityPosAdaptionConfig_TypeDefinitionIndex = 20693;
+	inline static constexpr unsigned int EntityPosAdaptionConfig_TypeDefinitionIndex = 21340;
 
 	class EntityPosAdaptionConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,20 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GameplayGuideSubTypeDataConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GAMEPLAYGUIDESUBTYPEDATACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E926580)
-#define RPG_GAMECORE_GAMEPLAYGUIDESUBTYPEDATACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E925EA0)
+#define RPG_GAMECORE_GAMEPLAYGUIDESUBTYPEDATACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B6B90)
+#define RPG_GAMECORE_GAMEPLAYGUIDESUBTYPEDATACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7B64B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameplayGuideSubTypeDataConfigRow_TypeDefinitionIndex = 13449;
+	inline static constexpr unsigned int GameplayGuideSubTypeDataConfigRow_TypeDefinitionIndex = 13815;
 
 	class GameplayGuideSubTypeDataConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ItemListForType; // 0x10
 		::System::String* TabIconPath; // 0x18
-		::RPG::Client::TextID Name; // 0x20
-		::System::UInt32 SubTypeID; // 0x30
+		::System::UInt32 SubTypeID; // 0x20
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Name; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GAMEPLAYGUIDESUBTYPEDATACONFIGROW_CTOR_OFFSET))(this);

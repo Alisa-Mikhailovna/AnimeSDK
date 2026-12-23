@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MiConditionEntryConfig; }
 
-#define RPG_GAMECORE_MICONDITIONENTRYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA99990)
-#define RPG_GAMECORE_MICONDITIONENTRYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA99950)
+#define RPG_GAMECORE_MICONDITIONENTRYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F943B50)
+#define RPG_GAMECORE_MICONDITIONENTRYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F943B10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MiConditionEntryConfig_TypeDefinitionIndex = 17239;
+	inline static constexpr unsigned int MiConditionEntryConfig_TypeDefinitionIndex = 17854;
 
 	class MiConditionEntryConfig : public ::RPG::GameCore::JsonConfig
 	{

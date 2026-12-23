@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define JHOEDOPHEPC_CTOR_OFFSET UNITYSDK_OFFSET(0xB9EA830)
+#define JHOEDOPHEPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0D1710)
 
-inline static constexpr unsigned int JHOEDOPHEPC_TypeDefinitionIndex = 50143;
+inline static constexpr unsigned int JHOEDOPHEPC_TypeDefinitionIndex = 51000;
 
 	class JHOEDOPHEPC : public ::System::Attribute
 	{

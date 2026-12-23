@@ -1,0 +1,37 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/R3/Unit.h"
+class AAKKAIPJMMM;
+class CNBNDIABOEF;
+class EBADNKNPDIC;
+class IKJODLJFGCH;
+class NCPAMCNCDEK_HLAFDJJLPBA;
+
+#define GNJAKBFOMCD_KDJIJLJDPFE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x175B4220)
+#define GNJAKBFOMCD_KDJIJLJDPFE_CCFAOGDJOPD_OFFSET UNITYSDK_OFFSET(0x175B4C00)
+#define GNJAKBFOMCD_KDJIJLJDPFE_CTOR_OFFSET UNITYSDK_OFFSET(0x175B4210)
+
+inline static constexpr unsigned int GNJAKBFOMCD_KDJIJLJDPFE_TypeDefinitionIndex = 86563;
+
+	class GNJAKBFOMCD_KDJIJLJDPFE : public ::System::Object
+	{
+	public:
+		::NCPAMCNCDEK_HLAFDJJLPBA* LIBOBHONEBD; // 0x10
+		::AAKKAIPJMMM* IOACMMIAFAP; // 0x18
+		::System::Void _ctor(::NCPAMCNCDEK_HLAFDJJLPBA* a1, ::AAKKAIPJMMM* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::NCPAMCNCDEK_HLAFDJJLPBA*, ::AAKKAIPJMMM*))((::PBYTE)hIl2Cpp + GNJAKBFOMCD_KDJIJLJDPFE_CTOR_OFFSET))(this, a1, a2);
+		}
+
+		::IKJODLJFGCH* BPLPBPMEODA(::EBADNKNPDIC* a1)
+		{
+			return ((::IKJODLJFGCH*(*)(::PVOID, ::EBADNKNPDIC*))((::PBYTE)hIl2Cpp + GNJAKBFOMCD_KDJIJLJDPFE_BPLPBPMEODA_OFFSET))(this, a1);
+		}
+
+		::CNBNDIABOEF* CCFAOGDJOPD(::EBADNKNPDIC* a1, ::System::UInt32 a2, ::System::Boolean a3)
+		{
+			return ((::CNBNDIABOEF*(*)(::PVOID, ::EBADNKNPDIC*, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + GNJAKBFOMCD_KDJIJLJDPFE_CCFAOGDJOPD_OFFSET))(this, a1, a2, a3);
+		}
+
+	};

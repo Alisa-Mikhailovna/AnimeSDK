@@ -11,59 +11,59 @@ namespace TMPro { class TMP_FontAsset; }
 namespace UnityEngine { class Font; }
 namespace UnityEngine { class Material; }
 
-#define AIJADKIGLFM_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x12D7E420)
-#define AIJADKIGLFM_AGICDAAMNLA_OFFSET UNITYSDK_OFFSET(0x12D7DC10)
-#define AIJADKIGLFM_AKKJNAGLOCB_1_OFFSET UNITYSDK_OFFSET(0x12D7CF10)
-#define AIJADKIGLFM_AKKJNAGLOCB_OFFSET UNITYSDK_OFFSET(0x12D7CE40)
-#define AIJADKIGLFM_BGOMKDMBLKK_OFFSET UNITYSDK_OFFSET(0x12D7E000)
-#define AIJADKIGLFM_BOJMICJOPED_OFFSET UNITYSDK_OFFSET(0x12D7E640)
-#define AIJADKIGLFM_CCTOR_OFFSET UNITYSDK_OFFSET(0x12D7F030)
-#define AIJADKIGLFM_CHLOLNMMOEL_OFFSET UNITYSDK_OFFSET(0x12D7CB80)
-#define AIJADKIGLFM_GBIGAIDNPDM_OFFSET UNITYSDK_OFFSET(0x12D7D180)
-#define AIJADKIGLFM_ICHMPCOCBHK_OFFSET UNITYSDK_OFFSET(0x12D7D650)
-#define AIJADKIGLFM_JFILHKLKEJP_OFFSET UNITYSDK_OFFSET(0x12D7EA10)
-#define AIJADKIGLFM_JMMCOIFDCGA_OFFSET UNITYSDK_OFFSET(0x12D7E190)
-#define AIJADKIGLFM_KHABCFBKOLI_OFFSET UNITYSDK_OFFSET(0x12D7DE70)
-#define AIJADKIGLFM_LIGOINPBPLC_OFFSET UNITYSDK_OFFSET(0x12D7EF10)
-#define AIJADKIGLFM_LNIAFJHIEDB_OFFSET UNITYSDK_OFFSET(0x12D7D860)
-#define AIJADKIGLFM_MKGNPNPJNNJ_OFFSET UNITYSDK_OFFSET(0x12D7D360)
-#define AIJADKIGLFM_NLGPNKOMKGA_OFFSET UNITYSDK_OFFSET(0x12D7D430)
-#define AIJADKIGLFM_OHHICNGNPCN_OFFSET UNITYSDK_OFFSET(0x12D7EB10)
-#define AIJADKIGLFM_POHJFDLMOMM_OFFSET UNITYSDK_OFFSET(0x12D7E800)
+#define AIJADKIGLFM_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x12A34B70)
+#define AIJADKIGLFM_AGICDAAMNLA_OFFSET UNITYSDK_OFFSET(0x12A34340)
+#define AIJADKIGLFM_AKKJNAGLOCB_1_OFFSET UNITYSDK_OFFSET(0x12A33610)
+#define AIJADKIGLFM_AKKJNAGLOCB_OFFSET UNITYSDK_OFFSET(0x12A33540)
+#define AIJADKIGLFM_BGOMKDMBLKK_OFFSET UNITYSDK_OFFSET(0x12A34730)
+#define AIJADKIGLFM_BOJMICJOPED_OFFSET UNITYSDK_OFFSET(0x12A34DC0)
+#define AIJADKIGLFM_CCTOR_OFFSET UNITYSDK_OFFSET(0x12A357D0)
+#define AIJADKIGLFM_CHLOLNMMOEL_OFFSET UNITYSDK_OFFSET(0x12A33240)
+#define AIJADKIGLFM_GBIGAIDNPDM_OFFSET UNITYSDK_OFFSET(0x12A338B0)
+#define AIJADKIGLFM_ICHMPCOCBHK_OFFSET UNITYSDK_OFFSET(0x12A33D80)
+#define AIJADKIGLFM_JFILHKLKEJP_OFFSET UNITYSDK_OFFSET(0x12A351B0)
+#define AIJADKIGLFM_JMMCOIFDCGA_OFFSET UNITYSDK_OFFSET(0x12A348E0)
+#define AIJADKIGLFM_KHABCFBKOLI_OFFSET UNITYSDK_OFFSET(0x12A345A0)
+#define AIJADKIGLFM_LIGOINPBPLC_OFFSET UNITYSDK_OFFSET(0x12A356B0)
+#define AIJADKIGLFM_LNIAFJHIEDB_OFFSET UNITYSDK_OFFSET(0x12A33F90)
+#define AIJADKIGLFM_MKGNPNPJNNJ_OFFSET UNITYSDK_OFFSET(0x12A33A90)
+#define AIJADKIGLFM_NLGPNKOMKGA_OFFSET UNITYSDK_OFFSET(0x12A33B60)
+#define AIJADKIGLFM_OHHICNGNPCN_OFFSET UNITYSDK_OFFSET(0x12A352B0)
+#define AIJADKIGLFM_POHJFDLMOMM_OFFSET UNITYSDK_OFFSET(0x12A34F80)
 
-inline static constexpr unsigned int AIJADKIGLFM_TypeDefinitionIndex = 74606;
+inline static constexpr unsigned int AIJADKIGLFM_TypeDefinitionIndex = 75818;
 
 	class AIJADKIGLFM : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::TMPro::TMP_FontAsset*, ::System::Int32>** StaticGet_PMEMCMCAOPC()
+		static ::Il2CppArray<::System::String*>** StaticGet_MPIEKAPCOPN()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::TMPro::TMP_FontAsset*, ::System::Int32>**)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x58560);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x2D4C0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::FontAssetConfig*, ::UnityEngine::Font*>, ::TMPro::TMP_FontAsset*>** StaticGet_MMHNLDCEDNO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::FontAssetConfig*, ::UnityEngine::Font*>, ::TMPro::TMP_FontAsset*>**)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x58568);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_MPIEKAPCOPN()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x58570);
+			return (::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::FontAssetConfig*, ::UnityEngine::Font*>, ::TMPro::TMP_FontAsset*>**)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x2D4C8);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Font*>** StaticGet_ACFNBIIHKIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Font*>**)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x58578);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::UnityEngine::Font*>**)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x2D4D0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::TMPro::TMP_FontAsset*, ::System::Int32>** StaticGet_PMEMCMCAOPC()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::TMPro::TMP_FontAsset*, ::System::Int32>**)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x2D4D8);
 		}
 
 		static ::System::Boolean* StaticGet_JLPIKFOJPBJ()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x10A60);
+			return (::System::Boolean*)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x9170);
 		}
 
 		static ::System::Boolean* StaticGet_ECFACLNOKFG()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x10A61);
+			return (::System::Boolean*)UnitySDK::FromName("", "AIJADKIGLFM")->GetStaticField(0x9171);
 		}
 
 		// static const ::System::String* NFNCFMABGCC; // 0x0

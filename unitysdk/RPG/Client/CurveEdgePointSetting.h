@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/Client/CurveEdgePoint.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_CURVEEDGEPOINTSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0xF0290)
+#define RPG_CLIENT_CURVEEDGEPOINTSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0xF5B50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CurveEdgePointSetting_TypeDefinitionIndex = 70513;
+	inline static constexpr unsigned int CurveEdgePointSetting_TypeDefinitionIndex = 71715;
 
 	struct alignas(8) CurveEdgePointSetting
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTimeRewindTargetCurrentState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NINPCLMOPIO_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E87E0)
-#define NINPCLMOPIO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4E8810)
+#define NINPCLMOPIO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC959E0)
+#define NINPCLMOPIO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC95A10)
 
-inline static constexpr unsigned int NINPCLMOPIO_TypeDefinitionIndex = 54530;
+inline static constexpr unsigned int NINPCLMOPIO_TypeDefinitionIndex = 55659;
 
 	class NINPCLMOPIO
 	{

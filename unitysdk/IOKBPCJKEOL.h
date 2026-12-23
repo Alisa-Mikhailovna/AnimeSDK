@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEffectFrameCaptureMatTex; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IOKBPCJKEOL_CTOR_OFFSET UNITYSDK_OFFSET(0xB83BC40)
-#define IOKBPCJKEOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB83BC70)
+#define IOKBPCJKEOL_CTOR_OFFSET UNITYSDK_OFFSET(0xBECC440)
+#define IOKBPCJKEOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBECC470)
 
-inline static constexpr unsigned int IOKBPCJKEOL_TypeDefinitionIndex = 56681;
+inline static constexpr unsigned int IOKBPCJKEOL_TypeDefinitionIndex = 57810;
 
 	class IOKBPCJKEOL
 	{

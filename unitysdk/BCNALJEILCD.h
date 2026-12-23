@@ -6,23 +6,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FateRinCaseBoardEffectInfo; }
 namespace RPG::GameCore { class FateRinCaseBoardTeamRelationInfo; }
 
-#define BCNALJEILCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEA3A60)
-#define BCNALJEILCD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DEA3A80)
-#define BCNALJEILCD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEA3A10)
+#define BCNALJEILCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED0EE60)
+#define BCNALJEILCD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED0EE80)
+#define BCNALJEILCD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED0EE10)
 
-inline static constexpr unsigned int BCNALJEILCD_TypeDefinitionIndex = 20258;
+inline static constexpr unsigned int BCNALJEILCD_TypeDefinitionIndex = 20905;
 
 	class BCNALJEILCD : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FateRinCaseBoardEffectInfo*>* LDCJONHGDAN; // 0x18
 		::RPG::GameCore::FateRinCaseBoardTeamRelationInfo* NLKANDACMLF; // 0x20
-		::System::Single KJGIGGFHKEA; // 0x28
-		::System::Boolean GNDCCBNILML; // 0x2C
-		::System::Boolean EMFAOBHNLBF; // 0x2D
-		::System::Byte _padding0[0x2];
+		::System::Single NCMIKMNHBHC; // 0x28
+		::System::Single KJGIGGFHKEA; // 0x2C
 		::System::Single IEHPFADHJFD; // 0x30
-		::System::Single NCMIKMNHBHC; // 0x34
+		::System::Boolean EMFAOBHNLBF; // 0x34
+		::System::Boolean GNDCCBNILML; // 0x35
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCNALJEILCD_CTOR_OFFSET))(this);

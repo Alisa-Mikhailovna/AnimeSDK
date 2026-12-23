@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapSkillActualAttacker; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CBLAMLNFIAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCE18430)
-#define CBLAMLNFIAJ_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCE18450)
+#define CBLAMLNFIAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD7D1140)
+#define CBLAMLNFIAJ_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xD7D1160)
 
-inline static constexpr unsigned int CBLAMLNFIAJ_TypeDefinitionIndex = 60520;
+inline static constexpr unsigned int CBLAMLNFIAJ_TypeDefinitionIndex = 61656;
 
 	class CBLAMLNFIAJ
 	{

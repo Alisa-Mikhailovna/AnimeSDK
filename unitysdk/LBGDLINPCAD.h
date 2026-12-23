@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int LBGDLINPCAD_TypeDefinitionIndex = 25435;
+inline static constexpr unsigned int LBGDLINPCAD_TypeDefinitionIndex = 26093;
 
 	class LBGDLINPCAD : public ::System::Object
 	{

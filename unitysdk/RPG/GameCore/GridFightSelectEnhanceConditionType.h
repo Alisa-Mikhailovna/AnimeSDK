@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightSelectEnhanceConditionType_TypeDefinitionIndex = 13713;
+	inline static constexpr unsigned int GridFightSelectEnhanceConditionType_TypeDefinitionIndex = 14079;
 
 	enum class GridFightSelectEnhanceConditionType : ::System::Int32
 	{

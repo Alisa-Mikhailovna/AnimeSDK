@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ActiveFMChannelSource; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CPIAINFPJNE_CTOR_OFFSET UNITYSDK_OFFSET(0xE622930)
-#define CPIAINFPJNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE622960)
+#define CPIAINFPJNE_CTOR_OFFSET UNITYSDK_OFFSET(0xF3051A0)
+#define CPIAINFPJNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF3051D0)
 
-inline static constexpr unsigned int CPIAINFPJNE_TypeDefinitionIndex = 53372;
+inline static constexpr unsigned int CPIAINFPJNE_TypeDefinitionIndex = 54485;
 
 	class CPIAINFPJNE
 	{

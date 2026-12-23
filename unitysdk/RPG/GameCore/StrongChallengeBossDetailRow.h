@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StrongChallengeBossDetailRow; }
 
-#define RPG_GAMECORE_STRONGCHALLENGEBOSSDETAILROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDDB5A0)
-#define RPG_GAMECORE_STRONGCHALLENGEBOSSDETAILROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDDB3B0)
+#define RPG_GAMECORE_STRONGCHALLENGEBOSSDETAILROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC85570)
+#define RPG_GAMECORE_STRONGCHALLENGEBOSSDETAILROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC85380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StrongChallengeBossDetailRow_TypeDefinitionIndex = 12470;
+	inline static constexpr unsigned int StrongChallengeBossDetailRow_TypeDefinitionIndex = 12835;
 
 	class StrongChallengeBossDetailRow : public ::System::Object
 	{

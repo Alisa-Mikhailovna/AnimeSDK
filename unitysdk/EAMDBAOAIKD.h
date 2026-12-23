@@ -3,11 +3,11 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TutorialChimeraArrangementDisableDragging; }
 
-#define EAMDBAOAIKD_CTOR_OFFSET UNITYSDK_OFFSET(0x134752B0)
-#define EAMDBAOAIKD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x13475360)
-#define EAMDBAOAIKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x134752E0)
+#define EAMDBAOAIKD_CTOR_OFFSET UNITYSDK_OFFSET(0x14B11D00)
+#define EAMDBAOAIKD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14B11DB0)
+#define EAMDBAOAIKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B11D30)
 
-inline static constexpr unsigned int EAMDBAOAIKD_TypeDefinitionIndex = 60084;
+inline static constexpr unsigned int EAMDBAOAIKD_TypeDefinitionIndex = 61220;
 
 	class EAMDBAOAIKD
 	{

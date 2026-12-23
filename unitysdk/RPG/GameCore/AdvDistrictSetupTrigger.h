@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TriggerValidGuestConfig; }
 
-#define RPG_GAMECORE_ADVDISTRICTSETUPTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5AB400)
-#define RPG_GAMECORE_ADVDISTRICTSETUPTRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5AB4B0)
-#define RPG_GAMECORE_ADVDISTRICTSETUPTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5AB320)
+#define RPG_GAMECORE_ADVDISTRICTSETUPTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F445E80)
+#define RPG_GAMECORE_ADVDISTRICTSETUPTRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F445F30)
+#define RPG_GAMECORE_ADVDISTRICTSETUPTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F445DA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvDistrictSetupTrigger_TypeDefinitionIndex = 21537;
+	inline static constexpr unsigned int AdvDistrictSetupTrigger_TypeDefinitionIndex = 22184;
 
 	class AdvDistrictSetupTrigger : public ::RPG::GameCore::TaskConfig
 	{

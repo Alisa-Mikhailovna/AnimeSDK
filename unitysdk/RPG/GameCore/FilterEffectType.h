@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FilterEffectType_TypeDefinitionIndex = 25169;
+	inline static constexpr unsigned int FilterEffectType_TypeDefinitionIndex = 25826;
 
 	enum class FilterEffectType : ::System::Int32
 	{

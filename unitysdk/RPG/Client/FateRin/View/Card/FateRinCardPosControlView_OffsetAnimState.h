@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::View::Card
 {
-	inline static constexpr unsigned int FateRinCardPosControlView_OffsetAnimState_TypeDefinitionIndex = 83424;
+	inline static constexpr unsigned int FateRinCardPosControlView_OffsetAnimState_TypeDefinitionIndex = 85351;
 
 	enum class FateRinCardPosControlView_OffsetAnimState : ::System::Int32
 	{

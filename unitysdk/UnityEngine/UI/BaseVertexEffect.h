@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_UI_BASEVERTEXEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x2078F460)
+#define UNITYENGINE_UI_BASEVERTEXEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x21686340)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int BaseVertexEffect_TypeDefinitionIndex = 6898;
+	inline static constexpr unsigned int BaseVertexEffect_TypeDefinitionIndex = 6911;
 
 	class BaseVertexEffect : public ::System::Object
 	{

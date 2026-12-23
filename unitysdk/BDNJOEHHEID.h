@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGameShare/ReplicatedCondition.h"
 #include "unitysdk/System/Attribute.h"
 
-#define BDNJOEHHEID_CTOR_OFFSET UNITYSDK_OFFSET(0x1D725530)
+#define BDNJOEHHEID_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5683C0)
 
-inline static constexpr unsigned int BDNJOEHHEID_TypeDefinitionIndex = 37808;
+inline static constexpr unsigned int BDNJOEHHEID_TypeDefinitionIndex = 38468;
 
 	class BDNJOEHHEID : public ::System::Attribute
 	{

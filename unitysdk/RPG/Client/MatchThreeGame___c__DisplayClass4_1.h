@@ -4,14 +4,13 @@
 class KLGJDILNNDH;
 class LMLNNHKJEIP;
 
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS4_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE5DA0)
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS4_1__INITPLAYERS_B__2_OFFSET UNITYSDK_OFFSET(0xDFEFE50)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS4_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE9A76F0)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS4_1__INITPLAYERS_B__2_OFFSET UNITYSDK_OFFSET(0xE9B1750)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass4_1_TypeDefinitionIndex = 67875;
+	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass4_1_TypeDefinitionIndex = 69067;
 
-	template <typename T>
 	class MatchThreeGame___c__DisplayClass4_1 : public ::System::Object
 	{
 	public:

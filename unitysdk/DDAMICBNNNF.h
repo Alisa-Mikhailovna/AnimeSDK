@@ -6,24 +6,24 @@ namespace RPG::GameCore { class AdventureCharacterFloatingTemplateConfigs; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DDAMICBNNNF_CMFEGAGLPGM_OFFSET UNITYSDK_OFFSET(0xEE12120)
-#define DDAMICBNNNF_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xEE12170)
-#define DDAMICBNNNF_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xEE11EB0)
-#define DDAMICBNNNF_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xEE120D0)
+#define DDAMICBNNNF_CMFEGAGLPGM_OFFSET UNITYSDK_OFFSET(0xF87AE60)
+#define DDAMICBNNNF_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xF87AEB0)
+#define DDAMICBNNNF_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xF87AC20)
+#define DDAMICBNNNF_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xF87AE10)
 
-inline static constexpr unsigned int DDAMICBNNNF_TypeDefinitionIndex = 75419;
+inline static constexpr unsigned int DDAMICBNNNF_TypeDefinitionIndex = 76653;
 
 	class DDAMICBNNNF : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::AdventureCharacterFloatingTemplateConfigs** StaticGet_IGHAHBNLIJA()
 		{
-			return (::RPG::GameCore::AdventureCharacterFloatingTemplateConfigs**)UnitySDK::FromName("", "DDAMICBNNNF")->GetStaticField(0x541C0);
+			return (::RPG::GameCore::AdventureCharacterFloatingTemplateConfigs**)UnitySDK::FromName("", "DDAMICBNNNF")->GetStaticField(0x24DB0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::AdventureCharacterFloatingTemplateConfig*>** StaticGet_GMIOIPNILMI()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::AdventureCharacterFloatingTemplateConfig*>**)UnitySDK::FromName("", "DDAMICBNNNF")->GetStaticField(0x541C8);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::AdventureCharacterFloatingTemplateConfig*>**)UnitySDK::FromName("", "DDAMICBNNNF")->GetStaticField(0x24DB8);
 		}
 
 		// static const ::System::String* ICEPLFPKAHC; // 0x0

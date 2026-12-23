@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class RecommendEntryData; }
 
-#define RPG_CLIENT_RECOMMENDENTRYDATAREPOSITORY___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE8CADC0)
-#define RPG_CLIENT_RECOMMENDENTRYDATAREPOSITORY___C__DISPLAYCLASS4_0__GETBYITEMID_B__0_OFFSET UNITYSDK_OFFSET(0xE8CADF0)
+#define RPG_CLIENT_RECOMMENDENTRYDATAREPOSITORY___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF2812E0)
+#define RPG_CLIENT_RECOMMENDENTRYDATAREPOSITORY___C__DISPLAYCLASS4_0__GETBYITEMID_B__0_OFFSET UNITYSDK_OFFSET(0xF281310)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RecommendEntryDataRepository___c__DisplayClass4_0_TypeDefinitionIndex = 68745;
+	inline static constexpr unsigned int RecommendEntryDataRepository___c__DisplayClass4_0_TypeDefinitionIndex = 69946;
 
 	class RecommendEntryDataRepository___c__DisplayClass4_0 : public ::System::Object
 	{

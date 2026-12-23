@@ -3,10 +3,10 @@
 class BBLBOEGCHOK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define AFEDBNLAGFP_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B82D0)
-#define AFEDBNLAGFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5B8300)
+#define AFEDBNLAGFP_CTOR_OFFSET UNITYSDK_OFFSET(0xDAA0DC0)
+#define AFEDBNLAGFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDAA0DF0)
 
-inline static constexpr unsigned int AFEDBNLAGFP_TypeDefinitionIndex = 55034;
+inline static constexpr unsigned int AFEDBNLAGFP_TypeDefinitionIndex = 56163;
 
 	class AFEDBNLAGFP
 	{

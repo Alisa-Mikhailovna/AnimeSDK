@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BookContentData_BookContentType_TypeDefinitionIndex = 68311;
+	inline static constexpr unsigned int BookContentData_BookContentType_TypeDefinitionIndex = 69503;
 
 	enum class BookContentData_BookContentType : ::System::Int32
 	{

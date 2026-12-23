@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableSelectionProp; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FMGNCKPJLPH_CTOR_OFFSET UNITYSDK_OFFSET(0x167C68E0)
-#define FMGNCKPJLPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167C6910)
+#define FMGNCKPJLPH_CTOR_OFFSET UNITYSDK_OFFSET(0x172BC720)
+#define FMGNCKPJLPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172BC750)
 
-inline static constexpr unsigned int FMGNCKPJLPH_TypeDefinitionIndex = 59350;
+inline static constexpr unsigned int FMGNCKPJLPH_TypeDefinitionIndex = 60484;
 
 	class FMGNCKPJLPH
 	{

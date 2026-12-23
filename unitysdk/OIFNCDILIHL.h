@@ -6,9 +6,9 @@
 class GDCBKFDNOCL;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OIFNCDILIHL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB56FE0)
+#define OIFNCDILIHL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9AA0E0)
 
-inline static constexpr unsigned int OIFNCDILIHL_TypeDefinitionIndex = 44760;
+inline static constexpr unsigned int OIFNCDILIHL_TypeDefinitionIndex = 45457;
 
 	class OIFNCDILIHL : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class DirectDeliveryNoticeToastConfig; }
 
-#define IAGAFPENKDP_BPHHFLNIGID_OFFSET UNITYSDK_OFFSET(0x16DB6EE0)
+#define IAGAFPENKDP_BPHHFLNIGID_OFFSET UNITYSDK_OFFSET(0x178F9A70)
 
-inline static constexpr unsigned int IAGAFPENKDP_TypeDefinitionIndex = 65022;
+inline static constexpr unsigned int IAGAFPENKDP_TypeDefinitionIndex = 66206;
 
 	class IAGAFPENKDP : public ::System::Object
 	{

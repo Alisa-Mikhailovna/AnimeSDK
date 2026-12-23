@@ -4,14 +4,13 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_TEAMMANAGER___C__DISPLAYCLASS15_1_CTOR_OFFSET UNITYSDK_OFFSET(0xEC7F7B0)
-#define RPG_CLIENT_TEAMMANAGER___C__DISPLAYCLASS15_1__LOADBACKGROUNDPLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xEC8A5F0)
+#define RPG_CLIENT_TEAMMANAGER___C__DISPLAYCLASS15_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF677460)
+#define RPG_CLIENT_TEAMMANAGER___C__DISPLAYCLASS15_1__LOADBACKGROUNDPLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xF6822E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TeamManager___c__DisplayClass15_1_TypeDefinitionIndex = 62162;
+	inline static constexpr unsigned int TeamManager___c__DisplayClass15_1_TypeDefinitionIndex = 63323;
 
-	template <typename T>
 	class TeamManager___c__DisplayClass15_1 : public ::System::Object
 	{
 	public:

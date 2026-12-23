@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define LDBKEIPCNGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8BAAA0)
-#define LDBKEIPCNGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8BAAE0)
-#define LDBKEIPCNGA___C___TRYADDCOLORDICEMODIFIER_B__4_0_OFFSET UNITYSDK_OFFSET(0x1D8BAAF0)
+#define LDBKEIPCNGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E6FE240)
+#define LDBKEIPCNGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6FE280)
+#define LDBKEIPCNGA___C___TRYADDCOLORDICEMODIFIER_B__4_0_OFFSET UNITYSDK_OFFSET(0x1E6FE290)
 
-inline static constexpr unsigned int LDBKEIPCNGA___c_TypeDefinitionIndex = 37351;
+inline static constexpr unsigned int LDBKEIPCNGA___c_TypeDefinitionIndex = 38011;
 
 	class LDBKEIPCNGA___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC430);
+			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x622A0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC438);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x622A8);
 		}
 
 		static ::System::Void _cctor()

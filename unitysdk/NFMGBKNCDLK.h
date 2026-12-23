@@ -6,10 +6,10 @@ class CIEEHMBGEIF;
 class OFAKEFLLHNP;
 namespace RPG::Client { class GridFightTraitElationLaughPointEffect; }
 
-#define NFMGBKNCDLK_CTOR_OFFSET UNITYSDK_OFFSET(0xC474C40)
-#define NFMGBKNCDLK_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0xC474D10)
+#define NFMGBKNCDLK_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1B560)
+#define NFMGBKNCDLK_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0xCC1B630)
 
-inline static constexpr unsigned int NFMGBKNCDLK_TypeDefinitionIndex = 67191;
+inline static constexpr unsigned int NFMGBKNCDLK_TypeDefinitionIndex = 68383;
 
 	class NFMGBKNCDLK : public ::System::Object
 	{

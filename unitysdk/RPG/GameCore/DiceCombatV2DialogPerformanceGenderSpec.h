@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatV2DialogPerformanceGenderSpec_TypeDefinitionIndex = 16344;
+	inline static constexpr unsigned int DiceCombatV2DialogPerformanceGenderSpec_TypeDefinitionIndex = 16714;
 
 	enum class DiceCombatV2DialogPerformanceGenderSpec : ::System::Int32
 	{

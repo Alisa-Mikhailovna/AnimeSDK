@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LENGFHAGCNA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E2DDCB0)
-#define LENGFHAGCNA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2DE230)
-#define LENGFHAGCNA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E2DDE20)
-#define LENGFHAGCNA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E2DD760)
-#define LENGFHAGCNA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E2DD9F0)
-#define LENGFHAGCNA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E2DDEC0)
-#define LENGFHAGCNA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E2DDF10)
-#define LENGFHAGCNA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E2DDCF0)
-#define LENGFHAGCNA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E2DD990)
-#define LENGFHAGCNA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E2DDB20)
-#define LENGFHAGCNA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E2DDD80)
-#define LENGFHAGCNA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E2DD6E0)
+#define LENGFHAGCNA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F16E460)
+#define LENGFHAGCNA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F16E9E0)
+#define LENGFHAGCNA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F16E5D0)
+#define LENGFHAGCNA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F16DF10)
+#define LENGFHAGCNA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F16E1A0)
+#define LENGFHAGCNA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F16E670)
+#define LENGFHAGCNA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F16E6C0)
+#define LENGFHAGCNA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F16E4A0)
+#define LENGFHAGCNA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F16E140)
+#define LENGFHAGCNA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F16E2D0)
+#define LENGFHAGCNA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F16E530)
+#define LENGFHAGCNA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F16DE90)
 
-inline static constexpr unsigned int LENGFHAGCNA_TypeDefinitionIndex = 12313;
+inline static constexpr unsigned int LENGFHAGCNA_TypeDefinitionIndex = 12676;
 
 	class LENGFHAGCNA : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesRegionPhaseRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesRegionPhaseRow*>**)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0x32230);
-		}
-
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0x32238);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0x3E010);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0x32240);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0x3E018);
 		}
 
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesRegionPhaseRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0xA9E0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesRegionPhaseRow*>**)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0x3E020);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0xA9E1);
+			return (::System::Byte*)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0xE690);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "LENGFHAGCNA")->GetStaticField(0xE691);
 		}
 
 		static ::System::Void _cctor()

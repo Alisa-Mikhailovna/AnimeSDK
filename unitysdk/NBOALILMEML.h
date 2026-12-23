@@ -4,19 +4,18 @@
 class FCOEMCEDLNL;
 class NBOALILMEML;
 
-#define NBOALILMEML_CTOR_OFFSET UNITYSDK_OFFSET(0x1E405810)
-#define NBOALILMEML_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E405820)
-#define NBOALILMEML_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4057E0)
+#define NBOALILMEML_CTOR_OFFSET UNITYSDK_OFFSET(0x1F29A780)
+#define NBOALILMEML_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F29A790)
+#define NBOALILMEML_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F29A750)
 
-inline static constexpr unsigned int NBOALILMEML_TypeDefinitionIndex = 20574;
+inline static constexpr unsigned int NBOALILMEML_TypeDefinitionIndex = 21221;
 
 	class NBOALILMEML : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::Boolean EKGDOELGLFK; // 0x18
-		::System::Boolean DLPKOCANCMM; // 0x19
-		::System::Byte _padding0[0x2];
-		::System::Single CKBMJFBJOFH; // 0x1C
+		::System::Single CKBMJFBJOFH; // 0x18
+		::System::Boolean DLPKOCANCMM; // 0x1C
+		::System::Boolean EKGDOELGLFK; // 0x1D
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBOALILMEML_CTOR_OFFSET))(this);

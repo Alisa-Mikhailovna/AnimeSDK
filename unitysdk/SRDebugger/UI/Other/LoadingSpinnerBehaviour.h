@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/SRF/SRMonoBehaviour.h"
 
-#define SRDEBUGGER_UI_OTHER_LOADINGSPINNERBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x20013680)
-#define SRDEBUGGER_UI_OTHER_LOADINGSPINNERBEHAVIOUR_UPDATE_OFFSET UNITYSDK_OFFSET(0x20013450)
+#define SRDEBUGGER_UI_OTHER_LOADINGSPINNERBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0x20F0EC90)
+#define SRDEBUGGER_UI_OTHER_LOADINGSPINNERBEHAVIOUR_UPDATE_OFFSET UNITYSDK_OFFSET(0x20F0EA60)
 
 namespace SRDebugger::UI::Other
 {
-	inline static constexpr unsigned int LoadingSpinnerBehaviour_TypeDefinitionIndex = 38937;
+	inline static constexpr unsigned int LoadingSpinnerBehaviour_TypeDefinitionIndex = 39596;
 
 	class LoadingSpinnerBehaviour : public ::SRF::SRMonoBehaviour
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceOwlbertAnim; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAKERACEOWLBERTANIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E763C10)
-#define RPG_GAMECORE_CAKERACEOWLBERTANIM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E763A20)
+#define RPG_GAMECORE_CAKERACEOWLBERTANIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F612870)
+#define RPG_GAMECORE_CAKERACEOWLBERTANIM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F612680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceOwlbertAnim_TypeDefinitionIndex = 18531;
+	inline static constexpr unsigned int CakeRaceOwlbertAnim_TypeDefinitionIndex = 19151;
 
 	class CakeRaceOwlbertAnim : public ::RPG::GameCore::JsonConfig
 	{

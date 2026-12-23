@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LISTENPROPINANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA17210)
-#define RPG_GAMECORE_LISTENPROPINANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA17220)
-#define RPG_GAMECORE_LISTENPROPINANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA171E0)
+#define RPG_GAMECORE_LISTENPROPINANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C1660)
+#define RPG_GAMECORE_LISTENPROPINANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8C1670)
+#define RPG_GAMECORE_LISTENPROPINANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C1630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ListenPropInAnimState_TypeDefinitionIndex = 21022;
+	inline static constexpr unsigned int ListenPropInAnimState_TypeDefinitionIndex = 21669;
 
 	class ListenPropInAnimState : public ::RPG::GameCore::TaskConfig
 	{

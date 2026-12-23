@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NavigateTargetMode_TypeDefinitionIndex = 24921;
+	inline static constexpr unsigned int NavigateTargetMode_TypeDefinitionIndex = 25575;
 
 	enum class NavigateTargetMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int BaseEntityVisibleSystem_1_LevelVarCallbackCache_TypeDefinitionIndex = 43061;
+	inline static constexpr unsigned int BaseEntityVisibleSystem_1_LevelVarCallbackCache_TypeDefinitionIndex = 43707;
 
 	template <typename T>
 	class BaseEntityVisibleSystem_1_LevelVarCallbackCache

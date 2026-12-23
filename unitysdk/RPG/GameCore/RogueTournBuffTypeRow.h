@@ -6,22 +6,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournBuffTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUETOURNBUFFTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC45CF0)
-#define RPG_GAMECORE_ROGUETOURNBUFFTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC454F0)
+#define RPG_GAMECORE_ROGUETOURNBUFFTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAECEC0)
+#define RPG_GAMECORE_ROGUETOURNBUFFTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAEC680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournBuffTypeRow_TypeDefinitionIndex = 15173;
+	inline static constexpr unsigned int RogueTournBuffTypeRow_TypeDefinitionIndex = 15541;
 
 	class RogueTournBuffTypeRow : public ::System::Object
 	{
 	public:
-		::System::String* RogueBuffTypeIcon; // 0x10
-		::System::String* RogueBuffTypeSmallIcon; // 0x18
-		::System::String* RogueBuffTypeDecoName; // 0x20
-		::System::String* RogueBuffTypeLargeIcon; // 0x28
-		::RPG::Client::TextID RogueBuffTypeTitle; // 0x30
-		::RPG::Client::TextID RogueBuffTypeSubTitle; // 0x40
+		::System::String* RogueBuffTypeSmallIcon; // 0x10
+		::System::String* RogueBuffTypeLargeIcon; // 0x18
+		::System::String* RogueBuffTypeIcon; // 0x20
+		::System::String* RogueBuffTypeDecoName; // 0x28
+		::RPG::Client::TextID RogueBuffTypeSubTitle; // 0x30
+		::RPG::Client::TextID RogueBuffTypeTitle; // 0x40
 		::RPG::Client::TextID RogueBuffTypeName; // 0x50
 		::System::UInt32 RogueBuffType; // 0x60
 		::System::Void _ctor()

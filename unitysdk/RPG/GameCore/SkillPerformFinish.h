@@ -4,18 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SkillPerformFinish; }
 
-#define RPG_GAMECORE_SKILLPERFORMFINISH_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED01B00)
-#define RPG_GAMECORE_SKILLPERFORMFINISH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED01B10)
-#define RPG_GAMECORE_SKILLPERFORMFINISH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED01AD0)
+#define RPG_GAMECORE_SKILLPERFORMFINISH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC494E0)
+#define RPG_GAMECORE_SKILLPERFORMFINISH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC494F0)
+#define RPG_GAMECORE_SKILLPERFORMFINISH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC494B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillPerformFinish_TypeDefinitionIndex = 23045;
+	inline static constexpr unsigned int SkillPerformFinish_TypeDefinitionIndex = 23693;
 
 	class SkillPerformFinish : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::System::Boolean SkipAttackSettlement; // 0x18
+		::System::Boolean ProcessAttackEnd; // 0x19
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SKILLPERFORMFINISH_CTOR_OFFSET))(this);

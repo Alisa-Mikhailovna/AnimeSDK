@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByIsMoving; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IHOJCGKOLJC_CTOR_OFFSET UNITYSDK_OFFSET(0x173DE250)
-#define IHOJCGKOLJC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x173DE280)
+#define IHOJCGKOLJC_CTOR_OFFSET UNITYSDK_OFFSET(0xBD9A690)
+#define IHOJCGKOLJC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBD9A6C0)
 
-inline static constexpr unsigned int IHOJCGKOLJC_TypeDefinitionIndex = 55339;
+inline static constexpr unsigned int IHOJCGKOLJC_TypeDefinitionIndex = 56468;
 
 	class IHOJCGKOLJC
 	{

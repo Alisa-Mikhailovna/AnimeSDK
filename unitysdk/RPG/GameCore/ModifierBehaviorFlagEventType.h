@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierBehaviorFlagEventType_TypeDefinitionIndex = 17276;
+	inline static constexpr unsigned int ModifierBehaviorFlagEventType_TypeDefinitionIndex = 17893;
 
 	enum class ModifierBehaviorFlagEventType : ::System::Int32
 	{

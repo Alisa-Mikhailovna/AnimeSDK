@@ -8,13 +8,13 @@ namespace RPG::GameCore { class PropInitPuzzle; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPINITPUZZLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB67280)
-#define RPG_GAMECORE_PROPINITPUZZLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB672D0)
-#define RPG_GAMECORE_PROPINITPUZZLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB67200)
+#define RPG_GAMECORE_PROPINITPUZZLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3EF50)
+#define RPG_GAMECORE_PROPINITPUZZLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA3EFA0)
+#define RPG_GAMECORE_PROPINITPUZZLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA3EED0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropInitPuzzle_TypeDefinitionIndex = 20701;
+	inline static constexpr unsigned int PropInitPuzzle_TypeDefinitionIndex = 21348;
 
 	class PropInitPuzzle : public ::RPG::GameCore::TaskConfig
 	{

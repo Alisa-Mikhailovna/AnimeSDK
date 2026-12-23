@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/EventType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define KPFNABPGJOM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE0B010)
-#define KPFNABPGJOM_GET_TARGETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xBE0B020)
+#define KPFNABPGJOM_CTOR_OFFSET UNITYSDK_OFFSET(0xC576660)
+#define KPFNABPGJOM_GET_TARGETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC576670)
 
-inline static constexpr unsigned int KPFNABPGJOM_TypeDefinitionIndex = 57458;
+inline static constexpr unsigned int KPFNABPGJOM_TypeDefinitionIndex = 58590;
 
 	class KPFNABPGJOM : public ::System::Attribute
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IEvolveBuildCollectionGear_TypeDefinitionIndex = 65232;
+	inline static constexpr unsigned int IEvolveBuildCollectionGear_TypeDefinitionIndex = 66416;
 
 	class IEvolveBuildCollectionGear
 	{

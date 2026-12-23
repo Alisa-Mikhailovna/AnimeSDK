@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckLineupAvatarBaseType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BBEIKBBMKCB_CTOR_OFFSET UNITYSDK_OFFSET(0x16D0B040)
-#define BBEIKBBMKCB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D0B070)
+#define BBEIKBBMKCB_CTOR_OFFSET UNITYSDK_OFFSET(0x17968920)
+#define BBEIKBBMKCB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17968950)
 
-inline static constexpr unsigned int BBEIKBBMKCB_TypeDefinitionIndex = 53189;
+inline static constexpr unsigned int BBEIKBBMKCB_TypeDefinitionIndex = 54302;
 
 	class BBEIKBBMKCB
 	{

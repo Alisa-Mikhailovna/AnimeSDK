@@ -3,7 +3,7 @@
 
 namespace RPG::Client::NavMap
 {
-	inline static constexpr unsigned int UniverseData_SubNavMapCreateState_TypeDefinitionIndex = 76784;
+	inline static constexpr unsigned int UniverseData_SubNavMapCreateState_TypeDefinitionIndex = 78028;
 
 	enum class UniverseData_SubNavMapCreateState : ::System::Int32
 	{

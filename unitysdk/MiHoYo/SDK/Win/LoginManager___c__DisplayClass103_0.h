@@ -4,37 +4,47 @@
 #include "unitysdk/MiHoYo/SDK/UniWebViewMessage.h"
 namespace MiHoYo::SDK { class JSONNode; }
 namespace MiHoYo::SDK { class Web; }
-namespace MiHoYo::SDK::Win { class LoginManager; }
 namespace System { class String; }
-namespace System { template <typename T1, typename T2> class Action_2; }
+namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CEFDFF0)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__REGISTERACCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0x1CF03A70)
-#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__REGISTERACCOUNT_B__1_OFFSET UNITYSDK_OFFSET(0x1CF041F0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD1AE70)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__FORGETPASSWORD_B__0_OFFSET UNITYSDK_OFFSET(0x1DD207C0)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__FORGETPASSWORD_B__1_OFFSET UNITYSDK_OFFSET(0x1DD20C60)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__FORGETPASSWORD_B__2_OFFSET UNITYSDK_OFFSET(0x1DD21060)
+#define MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__FORGETPASSWORD_B__3_OFFSET UNITYSDK_OFFSET(0x1DD210E0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int LoginManager___c__DisplayClass103_0_TypeDefinitionIndex = 9470;
+	inline static constexpr unsigned int LoginManager___c__DisplayClass103_0_TypeDefinitionIndex = 9583;
 
 	class LoginManager___c__DisplayClass103_0 : public ::System::Object
 	{
 	public:
-		::System::Action_2<::System::String*, ::System::Boolean>* customCallback; // 0x10
-		::MiHoYo::SDK::Web* web; // 0x18
-		::MiHoYo::SDK::Win::LoginManager* __4__this; // 0x20
+		::MiHoYo::SDK::Web* web; // 0x10
+		::System::Action_1<::System::String*>* customCallback; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _RegisterAccount_b__0(::MiHoYo::SDK::JSONNode* a1)
+		::System::Void _ForgetPassword_b__0(::MiHoYo::SDK::JSONNode* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__REGISTERACCOUNT_B__0_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__FORGETPASSWORD_B__0_OFFSET))(this, a1);
 		}
 
-		::System::Void _RegisterAccount_b__1(::MiHoYo::SDK::Web* a1, ::MiHoYo::SDK::UniWebViewMessage a2)
+		::System::Void _ForgetPassword_b__1(::MiHoYo::SDK::JSONNode* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::UniWebViewMessage))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__REGISTERACCOUNT_B__1_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::JSONNode*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__FORGETPASSWORD_B__1_OFFSET))(this, a1);
+		}
+
+		::System::Boolean _ForgetPassword_b__2()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__FORGETPASSWORD_B__2_OFFSET))(this);
+		}
+
+		::System::Void _ForgetPassword_b__3(::MiHoYo::SDK::Web* a1, ::MiHoYo::SDK::UniWebViewMessage a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::Web*, ::MiHoYo::SDK::UniWebViewMessage))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_LOGINMANAGER___C__DISPLAYCLASS103_0__FORGETPASSWORD_B__3_OFFSET))(this, a1, a2);
 		}
 
 	};

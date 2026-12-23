@@ -4,20 +4,19 @@
 class NKGAIPKINJE;
 namespace RPG::GameCore { class CakeRacePickupItemConfig; }
 
-#define ENDBKLKOBFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D786B40)
-#define ENDBKLKOBFP_IAEKDNGGBEN_OFFSET UNITYSDK_OFFSET(0x1D786A80)
+#define ENDBKLKOBFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C9B50)
+#define ENDBKLKOBFP_IAEKDNGGBEN_OFFSET UNITYSDK_OFFSET(0x1E5C9A90)
 
-inline static constexpr unsigned int ENDBKLKOBFP_TypeDefinitionIndex = 38184;
+inline static constexpr unsigned int ENDBKLKOBFP_TypeDefinitionIndex = 38844;
 
 	class ENDBKLKOBFP : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::CakeRacePickupItemConfig* EABKOHGCHFP; // 0x10
-		::System::UInt32 KNAFKCLNNAH; // 0x18
-		::System::UInt32 GOCFOJJIAHL; // 0x1C
-		::System::Int32 EBJKJAGJGPK; // 0x20
-		::System::Byte _padding0[0x4];
-		::System::UInt64 KAMOPEEBOHJ; // 0x28
+		::System::Int32 EBJKJAGJGPK; // 0x18
+		::System::UInt32 KNAFKCLNNAH; // 0x1C
+		::System::UInt64 KAMOPEEBOHJ; // 0x20
+		::System::UInt32 GOCFOJJIAHL; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ENDBKLKOBFP_CTOR_OFFSET))(this);

@@ -8,17 +8,17 @@ class KHDHPOKJFDP;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FIDEMAJHMFB_CTOR_OFFSET UNITYSDK_OFFSET(0x166C4B00)
-#define FIDEMAJHMFB_ECGDIHEMNAO_OFFSET UNITYSDK_OFFSET(0x166C4830)
-#define FIDEMAJHMFB_NJDJNCMBKCE_OFFSET UNITYSDK_OFFSET(0x166C4A30)
-#define FIDEMAJHMFB_OODKMLPOIMK_OFFSET UNITYSDK_OFFSET(0x166C4590)
+#define FIDEMAJHMFB_CTOR_OFFSET UNITYSDK_OFFSET(0x171F60D0)
+#define FIDEMAJHMFB_ECGDIHEMNAO_OFFSET UNITYSDK_OFFSET(0x171F5E00)
+#define FIDEMAJHMFB_NJDJNCMBKCE_OFFSET UNITYSDK_OFFSET(0x171F6000)
+#define FIDEMAJHMFB_OODKMLPOIMK_OFFSET UNITYSDK_OFFSET(0x171F5B60)
 
-inline static constexpr unsigned int FIDEMAJHMFB_TypeDefinitionIndex = 73835;
+inline static constexpr unsigned int FIDEMAJHMFB_TypeDefinitionIndex = 75046;
 
 	class FIDEMAJHMFB : public ::FMPCODLIOLG
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::BattleScreenEffectType, ::ILAAABDFDMB*>* BKEJDEEINDF; // 0x60
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::BattleScreenEffectType, ::ILAAABDFDMB*>* BKEJDEEINDF; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FIDEMAJHMFB_CTOR_OFFSET))(this);

@@ -8,22 +8,22 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_CLEAR_OFFSET UNITYSDK_OFFSET(0xEF7AEF0)
-#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_CTOR_OFFSET UNITYSDK_OFFSET(0xEF7AFE0)
-#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xEF7AF90)
-#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xEF7AF40)
-#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_INIT_OFFSET UNITYSDK_OFFSET(0xEF7AE60)
+#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_CLEAR_OFFSET UNITYSDK_OFFSET(0xF972270)
+#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_CTOR_OFFSET UNITYSDK_OFFSET(0xF972360)
+#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF972310)
+#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF9722C0)
+#define RPG_GAMECORE_ABILITYSTANCETHRESHREACHED_INIT_OFFSET UNITYSDK_OFFSET(0xF9721E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityStanceThreshReached_TypeDefinitionIndex = 57808;
+	inline static constexpr unsigned int AbilityStanceThreshReached_TypeDefinitionIndex = 58939;
 
 	class AbilityStanceThreshReached : public ::CMPGEAFHHDC
 	{
 	public:
-		::RPG::GameCore::GameEntity* AttackerEntity; // 0x18
+		::RPG::GameCore::GameEntity* DefenderEntity; // 0x18
 		::System::Collections::Generic::List_1<::System::String*>* LockHPKeys; // 0x20
-		::RPG::GameCore::GameEntity* DefenderEntity; // 0x28
+		::RPG::GameCore::GameEntity* AttackerEntity; // 0x28
 		::System::Int32 SumStanceCount; // 0x30
 		::System::Byte _padding0[0x4];
 		::RPG::GameCore::FixPoint Threshold; // 0x38

@@ -8,28 +8,30 @@ namespace R3 { template <typename T> class Subject_1; }
 namespace System { class IDisposable; }
 namespace System { template <typename T> class Action_1; }
 
-#define NBKNHOHKDJI_AIPHJEHDPCB_OFFSET UNITYSDK_OFFSET(0x1FF38520)
-#define NBKNHOHKDJI_BJNMMBJDMOG_OFFSET UNITYSDK_OFFSET(0x1FF38990)
-#define NBKNHOHKDJI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF37750)
-#define NBKNHOHKDJI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FF38830)
-#define NBKNHOHKDJI_EJLPFEAEADE_OFFSET UNITYSDK_OFFSET(0x1FF37C80)
-#define NBKNHOHKDJI_EMGHGCGDEOL_OFFSET UNITYSDK_OFFSET(0x1FF384C0)
-#define NBKNHOHKDJI_SUBSCRIBECORE_OFFSET UNITYSDK_OFFSET(0x1FF385E0)
+#define NBKNHOHKDJI_AIPHJEHDPCB_OFFSET UNITYSDK_OFFSET(0x20E28120)
+#define NBKNHOHKDJI_BHDKDCHMPGG_OFFSET UNITYSDK_OFFSET(0x20E281E0)
+#define NBKNHOHKDJI_BJNMMBJDMOG_OFFSET UNITYSDK_OFFSET(0x20E28620)
+#define NBKNHOHKDJI_CTOR_OFFSET UNITYSDK_OFFSET(0x20E27CC0)
+#define NBKNHOHKDJI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x20E284C0)
+#define NBKNHOHKDJI_EMGHGCGDEOL_OFFSET UNITYSDK_OFFSET(0x20E28030)
+#define NBKNHOHKDJI_HDNCIADLEGC_OFFSET UNITYSDK_OFFSET(0x20E28090)
+#define NBKNHOHKDJI_SUBSCRIBECORE_OFFSET UNITYSDK_OFFSET(0x20E28270)
 
-inline static constexpr unsigned int NBKNHOHKDJI_TypeDefinitionIndex = 45316;
+inline static constexpr unsigned int NBKNHOHKDJI_TypeDefinitionIndex = 46116;
 
 	class NBKNHOHKDJI
 	{
 	public:
-		::System::IDisposable* JLPMGIHHHBG; // 0x10
-		::System::Action_1<::NBKNHOHKDJI*>* IOAEBFCPHCK; // 0x18
-		::R3::Subject_1<::R3::Unit>* AAEDJDAIACP; // 0x20
-		::System::Boolean AFGOLMJALGN; // 0x28
-		::System::Boolean KAIJFBNPEAE; // 0x29
-		::System::Boolean GFAMGLFOMGI; // 0x2A
-		::System::Void _ctor(::R3::Observable_1<::System::Boolean>* a1, ::System::Boolean a2, ::System::Action_1<::NBKNHOHKDJI*>* a3)
+		::R3::Subject_1<::R3::Unit>* AAEDJDAIACP; // 0x10
+		::System::IDisposable* JLPMGIHHHBG; // 0x18
+		::System::Action_1<::NBKNHOHKDJI*>* IOAEBFCPHCK; // 0x20
+		::System::Boolean GFAMGLFOMGI; // 0x28
+		::System::Boolean AFGOLMJALGN; // 0x29
+		::System::Byte _padding0[0x2];
+		::System::Int32 JLMMJPKMKKF; // 0x2C
+		::System::Void _ctor(::R3::Observable_1<::System::Boolean>* a1, ::System::Int32 a2, ::System::Action_1<::NBKNHOHKDJI*>* a3)
 		{
-			return ((::System::Void(*)(::PVOID, ::R3::Observable_1<::System::Boolean>*, ::System::Boolean, ::System::Action_1<::NBKNHOHKDJI*>*))((::PBYTE)hIl2Cpp + NBKNHOHKDJI_CTOR_OFFSET))(this, a1, a2, a3);
+			return ((::System::Void(*)(::PVOID, ::R3::Observable_1<::System::Boolean>*, ::System::Int32, ::System::Action_1<::NBKNHOHKDJI*>*))((::PBYTE)hIl2Cpp + NBKNHOHKDJI_CTOR_OFFSET))(this, a1, a2, a3);
 		}
 
 		::System::Boolean EMGHGCGDEOL()
@@ -37,9 +39,14 @@ inline static constexpr unsigned int NBKNHOHKDJI_TypeDefinitionIndex = 45316;
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NBKNHOHKDJI_EMGHGCGDEOL_OFFSET))(this);
 		}
 
-		::System::Void EJLPFEAEADE(::System::Boolean a1)
+		::System::Void HDNCIADLEGC()
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NBKNHOHKDJI_EJLPFEAEADE_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBKNHOHKDJI_HDNCIADLEGC_OFFSET))(this);
+		}
+
+		::System::Void BHDKDCHMPGG()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NBKNHOHKDJI_BHDKDCHMPGG_OFFSET))(this);
 		}
 
 		::System::IDisposable* SubscribeCore(::R3::Observer_1<::System::Boolean>* a1)

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class SetControlSkillMapping; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETCONTROLSKILLMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECAFA30)
-#define RPG_GAMECORE_SETCONTROLSKILLMAPPING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECAFA40)
-#define RPG_GAMECORE_SETCONTROLSKILLMAPPING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECAFA00)
+#define RPG_GAMECORE_SETCONTROLSKILLMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB570B0)
+#define RPG_GAMECORE_SETCONTROLSKILLMAPPING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB570C0)
+#define RPG_GAMECORE_SETCONTROLSKILLMAPPING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB57080)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetControlSkillMapping_TypeDefinitionIndex = 23133;
+	inline static constexpr unsigned int SetControlSkillMapping_TypeDefinitionIndex = 23781;
 
 	class SetControlSkillMapping : public ::RPG::GameCore::TaskConfig
 	{

@@ -6,32 +6,32 @@
 #include "unitysdk/UnityEngine/LayerMask.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define EIGEAJKEBGK_CCTOR_OFFSET UNITYSDK_OFFSET(0x164037F0)
-#define EIGEAJKEBGK_GEIKBPMEHHK_OFFSET UNITYSDK_OFFSET(0x16403790)
+#define EIGEAJKEBGK_CCTOR_OFFSET UNITYSDK_OFFSET(0x16EB8BF0)
+#define EIGEAJKEBGK_GEIKBPMEHHK_OFFSET UNITYSDK_OFFSET(0x16EB8B90)
 
-inline static constexpr unsigned int EIGEAJKEBGK_TypeDefinitionIndex = 50055;
+inline static constexpr unsigned int EIGEAJKEBGK_TypeDefinitionIndex = 50919;
 
 	class EIGEAJKEBGK : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Vector3* StaticGet_BFJMPGOIEND()
+		static ::System::Boolean* StaticGet_AMLFKIFMDAF()
 		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "EIGEAJKEBGK")->GetStaticField(0x4FB0);
-		}
-
-		static ::UnityEngine::LayerMask* StaticGet_NJHGKJIKBPB()
-		{
-			return (::UnityEngine::LayerMask*)UnitySDK::FromName("", "EIGEAJKEBGK")->GetStaticField(0x4FBC);
+			return (::System::Boolean*)UnitySDK::FromName("", "EIGEAJKEBGK")->GetStaticField(0x7A60);
 		}
 
 		static ::UnityEngine::Color* StaticGet_COEBBAICICB()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("", "EIGEAJKEBGK")->GetStaticField(0x4FC0);
+			return (::UnityEngine::Color*)UnitySDK::FromName("", "EIGEAJKEBGK")->GetStaticField(0x7A64);
 		}
 
-		static ::System::Boolean* StaticGet_AMLFKIFMDAF()
+		static ::UnityEngine::LayerMask* StaticGet_NJHGKJIKBPB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "EIGEAJKEBGK")->GetStaticField(0x4FD0);
+			return (::UnityEngine::LayerMask*)UnitySDK::FromName("", "EIGEAJKEBGK")->GetStaticField(0x7A74);
+		}
+
+		static ::UnityEngine::Vector3* StaticGet_BFJMPGOIEND()
+		{
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "EIGEAJKEBGK")->GetStaticField(0x7A78);
 		}
 
 		// static const ::System::String* MHJAEKOHKEM; // 0x0

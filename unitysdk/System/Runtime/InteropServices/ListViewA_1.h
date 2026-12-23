@@ -4,7 +4,7 @@
 
 namespace System::Runtime::InteropServices
 {
-	inline static constexpr unsigned int ListViewA_1_TypeDefinitionIndex = 6093;
+	inline static constexpr unsigned int ListViewA_1_TypeDefinitionIndex = 6106;
 
 	template <typename T>
 	class ListViewA_1 : public ::System::Object

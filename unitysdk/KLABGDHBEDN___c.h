@@ -4,18 +4,18 @@
 class KLABGDHBEDN;
 namespace System { class Object; }
 
-#define KLABGDHBEDN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB9BB00)
-#define KLABGDHBEDN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB9BB40)
-#define KLABGDHBEDN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FB9BB50)
+#define KLABGDHBEDN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A76ED0)
+#define KLABGDHBEDN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A76F10)
+#define KLABGDHBEDN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20A76F20)
 
-inline static constexpr unsigned int KLABGDHBEDN___c_TypeDefinitionIndex = 29114;
+inline static constexpr unsigned int KLABGDHBEDN___c_TypeDefinitionIndex = 29874;
 
 	class KLABGDHBEDN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x175E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6B880);
 		}
 
 		static ::System::Void _cctor()

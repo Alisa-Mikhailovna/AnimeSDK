@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class NDCLBAKBEIP;
 
-#define GHLFKNFJMBC___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6D8FF0)
-#define GHLFKNFJMBC___C__DISPLAYCLASS3_0__GETSORTEDTYPES_B__0_OFFSET UNITYSDK_OFFSET(0x1D6D9000)
+#define GHLFKNFJMBC___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E51BFD0)
+#define GHLFKNFJMBC___C__DISPLAYCLASS3_0__GETSORTEDTYPES_B__0_OFFSET UNITYSDK_OFFSET(0x1E51BFE0)
 
-inline static constexpr unsigned int GHLFKNFJMBC___c__DisplayClass3_0_TypeDefinitionIndex = 42864;
+inline static constexpr unsigned int GHLFKNFJMBC___c__DisplayClass3_0_TypeDefinitionIndex = 43509;
 
 	class GHLFKNFJMBC___c__DisplayClass3_0 : public ::System::Object
 	{

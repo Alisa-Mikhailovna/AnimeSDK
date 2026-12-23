@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK::PC::OS { class XboxStatisticEntry; }
 
-#define MIHOYO_SDK_PC_OS_XBOXSTATISTICSEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C95F0)
+#define MIHOYO_SDK_PC_OS_XBOXSTATISTICSEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF12490)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxStatisticsExtension_TypeDefinitionIndex = 8690;
+	inline static constexpr unsigned int XboxStatisticsExtension_TypeDefinitionIndex = 8769;
 
 	class XboxStatisticsExtension : public ::System::Object
 	{

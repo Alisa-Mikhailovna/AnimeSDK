@@ -4,18 +4,18 @@
 class BBMICCAEHFE;
 namespace System { class Object; }
 
-#define BBMICCAEHFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBC4D30)
-#define BBMICCAEHFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBC4D70)
-#define BBMICCAEHFE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FBC4D80)
+#define BBMICCAEHFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A913F0)
+#define BBMICCAEHFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A91430)
+#define BBMICCAEHFE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20A91440)
 
-inline static constexpr unsigned int BBMICCAEHFE___c_TypeDefinitionIndex = 34965;
+inline static constexpr unsigned int BBMICCAEHFE___c_TypeDefinitionIndex = 35723;
 
 	class BBMICCAEHFE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42B30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39220);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_PerformanceInfo_TypeDefinitionIndex = 40952;
+	inline static constexpr unsigned int CriAtomEx_PerformanceInfo_TypeDefinitionIndex = 41610;
 
 	struct alignas(4) CriAtomEx_PerformanceInfo
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroGunPlayPuzzleModifyEnergy; }
 
-#define MFKGKOCOJGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1B73E0)
-#define MFKGKOCOJGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1B7410)
+#define MFKGKOCOJGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC93A960)
+#define MFKGKOCOJGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC93A990)
 
-inline static constexpr unsigned int MFKGKOCOJGO_TypeDefinitionIndex = 60229;
+inline static constexpr unsigned int MFKGKOCOJGO_TypeDefinitionIndex = 61365;
 
 	class MFKGKOCOJGO
 	{

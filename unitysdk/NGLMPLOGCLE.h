@@ -5,20 +5,20 @@ namespace RPG::GameCore { class RogueDLC1Dot3DiceRotate; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define NGLMPLOGCLE_CTOR_OFFSET UNITYSDK_OFFSET(0xC48B1A0)
-#define NGLMPLOGCLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC48B1B0)
-#define NGLMPLOGCLE_LHOMIPANFKB_OFFSET UNITYSDK_OFFSET(0xC48B440)
-#define NGLMPLOGCLE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC48B2D0)
-#define NGLMPLOGCLE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC48B390)
-#define NGLMPLOGCLE_TICK_OFFSET UNITYSDK_OFFSET(0xC48B270)
+#define NGLMPLOGCLE_CTOR_OFFSET UNITYSDK_OFFSET(0xCC33FF0)
+#define NGLMPLOGCLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC34000)
+#define NGLMPLOGCLE_LHOMIPANFKB_OFFSET UNITYSDK_OFFSET(0xCC34290)
+#define NGLMPLOGCLE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC34120)
+#define NGLMPLOGCLE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC341E0)
+#define NGLMPLOGCLE_TICK_OFFSET UNITYSDK_OFFSET(0xCC340C0)
 
-inline static constexpr unsigned int NGLMPLOGCLE_TypeDefinitionIndex = 59712;
+inline static constexpr unsigned int NGLMPLOGCLE_TypeDefinitionIndex = 60846;
 
 	class NGLMPLOGCLE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::RogueDLC1Dot3DiceRotate* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::RogueDLC1Dot3DiceRotate* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RogueDLC1Dot3DiceRotate* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RogueDLC1Dot3DiceRotate*))((::PBYTE)hIl2Cpp + NGLMPLOGCLE_CTOR_OFFSET))(this, a1, a2);

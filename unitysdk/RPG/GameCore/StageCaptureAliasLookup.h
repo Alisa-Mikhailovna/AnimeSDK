@@ -7,12 +7,12 @@ namespace RPG::GameCore { class StageCaptureAliasLookup; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_STAGECAPTUREALIASLOOKUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED1B190)
-#define RPG_GAMECORE_STAGECAPTUREALIASLOOKUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED1B0B0)
+#define RPG_GAMECORE_STAGECAPTUREALIASLOOKUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC62F70)
+#define RPG_GAMECORE_STAGECAPTUREALIASLOOKUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC62E90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageCaptureAliasLookup_TypeDefinitionIndex = 19357;
+	inline static constexpr unsigned int StageCaptureAliasLookup_TypeDefinitionIndex = 19984;
 
 	class StageCaptureAliasLookup : public ::RPG::GameCore::JsonConfig
 	{

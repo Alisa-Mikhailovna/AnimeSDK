@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine::ProBuilder { class Face; }
 
-#define UNITYENGINE_PROBUILDER_MESHOPERATIONS_COMBINEMESHES___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204C26D0)
-#define UNITYENGINE_PROBUILDER_MESHOPERATIONS_COMBINEMESHES___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204C2710)
-#define UNITYENGINE_PROBUILDER_MESHOPERATIONS_COMBINEMESHES___C__SPLITBYMAXVERTEXCOUNT_B__5_0_OFFSET UNITYSDK_OFFSET(0x204C2720)
+#define UNITYENGINE_PROBUILDER_MESHOPERATIONS_COMBINEMESHES___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x213B9C10)
+#define UNITYENGINE_PROBUILDER_MESHOPERATIONS_COMBINEMESHES___C_CTOR_OFFSET UNITYSDK_OFFSET(0x213B9C50)
+#define UNITYENGINE_PROBUILDER_MESHOPERATIONS_COMBINEMESHES___C__SPLITBYMAXVERTEXCOUNT_B__5_0_OFFSET UNITYSDK_OFFSET(0x213B9C60)
 
 namespace UnityEngine::ProBuilder::MeshOperations
 {
-	inline static constexpr unsigned int CombineMeshes___c_TypeDefinitionIndex = 45558;
+	inline static constexpr unsigned int CombineMeshes___c_TypeDefinitionIndex = 46386;
 
 	class CombineMeshes___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::ProBuilder::Face*, ::System::Int32>** StaticGet___9__5_0()
-		{
-			return (::System::Func_2<::UnityEngine::ProBuilder::Face*, ::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder.MeshOperations", "<>c")->GetStaticField(0x67440);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.ProBuilder.MeshOperations", "<>c")->GetStaticField(0x67448);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.ProBuilder.MeshOperations", "<>c")->GetStaticField(0x413C0);
+		}
+
+		static ::System::Func_2<::UnityEngine::ProBuilder::Face*, ::System::Int32>** StaticGet___9__5_0()
+		{
+			return (::System::Func_2<::UnityEngine::ProBuilder::Face*, ::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder.MeshOperations", "<>c")->GetStaticField(0x413C8);
 		}
 
 		static ::System::Void _cctor()

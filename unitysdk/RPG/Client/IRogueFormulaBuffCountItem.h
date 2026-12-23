@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueFormulaBuffCountItem_TypeDefinitionIndex = 69147;
+	inline static constexpr unsigned int IRogueFormulaBuffCountItem_TypeDefinitionIndex = 70348;
 
 	class IRogueFormulaBuffCountItem
 	{

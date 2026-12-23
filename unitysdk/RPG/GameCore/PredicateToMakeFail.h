@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class PredicateToMakeFail; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PREDICATETOMAKEFAIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB58390)
-#define RPG_GAMECORE_PREDICATETOMAKEFAIL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB583A0)
-#define RPG_GAMECORE_PREDICATETOMAKEFAIL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB58360)
+#define RPG_GAMECORE_PREDICATETOMAKEFAIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA30090)
+#define RPG_GAMECORE_PREDICATETOMAKEFAIL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA300A0)
+#define RPG_GAMECORE_PREDICATETOMAKEFAIL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA30060)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PredicateToMakeFail_TypeDefinitionIndex = 24220;
+	inline static constexpr unsigned int PredicateToMakeFail_TypeDefinitionIndex = 24870;
 
 	class PredicateToMakeFail : public ::RPG::GameCore::TaskConfig
 	{

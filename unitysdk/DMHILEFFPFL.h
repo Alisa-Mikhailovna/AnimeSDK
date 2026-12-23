@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DMHILEFFPFL_TypeDefinitionIndex = 31260;
+inline static constexpr unsigned int DMHILEFFPFL_TypeDefinitionIndex = 32018;
 
 	enum class DMHILEFFPFL : ::System::Int32
 	{

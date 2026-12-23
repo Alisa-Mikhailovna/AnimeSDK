@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EFBJOPGBJNG_CTOR_OFFSET UNITYSDK_OFFSET(0x14807DF0)
+#define EFBJOPGBJNG_CTOR_OFFSET UNITYSDK_OFFSET(0x162E0FA0)
 
-inline static constexpr unsigned int EFBJOPGBJNG_TypeDefinitionIndex = 82972;
+inline static constexpr unsigned int EFBJOPGBJNG_TypeDefinitionIndex = 84880;
 
 	class EFBJOPGBJNG : public ::System::Object
 	{

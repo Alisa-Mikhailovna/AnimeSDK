@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LuaUIControllerEventId_TypeDefinitionIndex = 60704;
+	inline static constexpr unsigned int LuaUIControllerEventId_TypeDefinitionIndex = 61841;
 
 	enum class LuaUIControllerEventId : ::System::Int32
 	{

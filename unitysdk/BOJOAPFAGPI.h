@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define BOJOAPFAGPI_MEGNJCHOGEE_OFFSET UNITYSDK_OFFSET(0xC7741D0)
+#define BOJOAPFAGPI_MEGNJCHOGEE_OFFSET UNITYSDK_OFFSET(0xD144D80)
 
-inline static constexpr unsigned int BOJOAPFAGPI_TypeDefinitionIndex = 58792;
+inline static constexpr unsigned int BOJOAPFAGPI_TypeDefinitionIndex = 59923;
 
 	class BOJOAPFAGPI : public ::System::Object
 	{

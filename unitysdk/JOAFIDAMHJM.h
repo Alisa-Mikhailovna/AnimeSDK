@@ -5,9 +5,9 @@ namespace RPG::GameCore { class LevelTriggerInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define JOAFIDAMHJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD77E80)
+#define JOAFIDAMHJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A8660)
 
-inline static constexpr unsigned int JOAFIDAMHJM_TypeDefinitionIndex = 44285;
+inline static constexpr unsigned int JOAFIDAMHJM_TypeDefinitionIndex = 44943;
 
 	class JOAFIDAMHJM : public ::System::Object
 	{

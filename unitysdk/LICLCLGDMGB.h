@@ -4,9 +4,9 @@
 class AMNAMDLMADK;
 namespace RPG::Client { class GridFightTrailblazeGood; }
 
-#define LICLCLGDMGB_KMJNGGGPJPF_OFFSET UNITYSDK_OFFSET(0xBF5F940)
+#define LICLCLGDMGB_KMJNGGGPJPF_OFFSET UNITYSDK_OFFSET(0xC6BE5A0)
 
-inline static constexpr unsigned int LICLCLGDMGB_TypeDefinitionIndex = 67289;
+inline static constexpr unsigned int LICLCLGDMGB_TypeDefinitionIndex = 68481;
 
 	class LICLCLGDMGB : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Promises
 {
-	inline static constexpr unsigned int IPendingPromise_TypeDefinitionIndex = 9916;
+	inline static constexpr unsigned int IPendingPromise_TypeDefinitionIndex = 10045;
 
 	class IPendingPromise
 	{

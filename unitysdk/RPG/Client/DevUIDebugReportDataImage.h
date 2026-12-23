@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/UI/Image_Type.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_DEVUIDEBUGREPORTDATAIMAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xD56A3B0)
+#define RPG_CLIENT_DEVUIDEBUGREPORTDATAIMAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xDEABC10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DevUIDebugReportDataImage_TypeDefinitionIndex = 70297;
+	inline static constexpr unsigned int DevUIDebugReportDataImage_TypeDefinitionIndex = 71499;
 
 	class DevUIDebugReportDataImage : public ::System::Object
 	{

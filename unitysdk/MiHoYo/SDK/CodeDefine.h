@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_CODEDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDD0450)
+#define MIHOYO_SDK_CODEDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEC960)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int CodeDefine_TypeDefinitionIndex = 7576;
+	inline static constexpr unsigned int CodeDefine_TypeDefinitionIndex = 7591;
 
 	class CodeDefine : public ::System::Object
 	{
@@ -41,7 +41,6 @@ namespace MiHoYo::SDK
 		// static const ::System::Object HOYOPASS_TOKEN_INVALID; // 0x0
 		// static const ::System::Object EOS_DLL_ERROR; // 0x0
 		// static const ::System::Object EOS_TOKEN_ERROR; // 0x0
-		// static const ::System::Object GOOGLE_PC_TOKEN_ERROR; // 0x0
 		// static const ::System::Object GOOGLE_PC_SDK_INIT_FAILED; // 0x0
 		// static const ::System::Object STEAM_PC_SDK_INIT_FAILED; // 0x0
 		// static const ::System::Object XBOX_PC_SDK_INIT_FAILED; // 0x0

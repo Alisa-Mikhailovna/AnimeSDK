@@ -3,10 +3,10 @@
 class KHHLCOPIEBE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PHLLHPIELKL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7A990)
-#define PHLLHPIELKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB7A9C0)
+#define PHLLHPIELKL_CTOR_OFFSET UNITYSDK_OFFSET(0xD397950)
+#define PHLLHPIELKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD397980)
 
-inline static constexpr unsigned int PHLLHPIELKL_TypeDefinitionIndex = 53862;
+inline static constexpr unsigned int PHLLHPIELKL_TypeDefinitionIndex = 54990;
 
 	class PHLLHPIELKL
 	{

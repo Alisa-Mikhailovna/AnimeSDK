@@ -3,10 +3,10 @@
 #include "unitysdk/Entitas/Systems.h"
 namespace System { class String; }
 
-#define DJJKNHPLHDI_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DBD6610)
-#define DJJKNHPLHDI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEE380)
+#define DJJKNHPLHDI_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1EA42170)
+#define DJJKNHPLHDI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5E1A0)
 
-inline static constexpr unsigned int DJJKNHPLHDI_TypeDefinitionIndex = 42898;
+inline static constexpr unsigned int DJJKNHPLHDI_TypeDefinitionIndex = 43543;
 
 	class DJJKNHPLHDI : public ::Entitas::Systems
 	{

@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleBuffText; }
 
-#define FJKABDBPFEI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34880)
-#define FJKABDBPFEI_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DC34890)
+#define FJKABDBPFEI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA4AC0)
+#define FJKABDBPFEI_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EAA4AD0)
 
-inline static constexpr unsigned int FJKABDBPFEI_TypeDefinitionIndex = 44085;
+inline static constexpr unsigned int FJKABDBPFEI_TypeDefinitionIndex = 44743;
 
 	class FJKABDBPFEI : public ::BKABEBEPPJK
 	{

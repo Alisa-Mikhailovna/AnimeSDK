@@ -5,10 +5,10 @@ namespace RPG::Client { class GlobalDispatchData_ServerData; }
 namespace System { class Action; }
 namespace System::Collections { class IEnumerator; }
 
-#define DBFMNBKPKAL_CTOR_OFFSET UNITYSDK_OFFSET(0xEB82E70)
-#define DBFMNBKPKAL_DBIJFBJGGGN_OFFSET UNITYSDK_OFFSET(0xEB82E80)
+#define DBFMNBKPKAL_CTOR_OFFSET UNITYSDK_OFFSET(0xF5D3EF0)
+#define DBFMNBKPKAL_DBIJFBJGGGN_OFFSET UNITYSDK_OFFSET(0xF5D3F00)
 
-inline static constexpr unsigned int DBFMNBKPKAL_TypeDefinitionIndex = 71296;
+inline static constexpr unsigned int DBFMNBKPKAL_TypeDefinitionIndex = 72502;
 
 	class DBFMNBKPKAL : public ::System::Object
 	{

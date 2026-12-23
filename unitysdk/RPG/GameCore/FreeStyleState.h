@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FreeStyleState; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FREESTYLESTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FECD0)
-#define RPG_GAMECORE_FREESTYLESTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FEAC0)
+#define RPG_GAMECORE_FREESTYLESTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7945C0)
+#define RPG_GAMECORE_FREESTYLESTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7943B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleState_TypeDefinitionIndex = 17105;
+	inline static constexpr unsigned int FreeStyleState_TypeDefinitionIndex = 17720;
 
 	class FreeStyleState : public ::RPG::GameCore::JsonConfig
 	{

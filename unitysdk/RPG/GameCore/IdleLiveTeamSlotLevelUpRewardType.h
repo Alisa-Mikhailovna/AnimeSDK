@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveTeamSlotLevelUpRewardType_TypeDefinitionIndex = 11739;
+	inline static constexpr unsigned int IdleLiveTeamSlotLevelUpRewardType_TypeDefinitionIndex = 12102;
 
 	enum class IdleLiveTeamSlotLevelUpRewardType : ::System::Int32
 	{

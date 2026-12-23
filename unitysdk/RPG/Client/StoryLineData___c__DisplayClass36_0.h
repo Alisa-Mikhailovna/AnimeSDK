@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class MCMFHHKJDEE;
 
-#define RPG_CLIENT_STORYLINEDATA___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEBEFAB0)
-#define RPG_CLIENT_STORYLINEDATA___C__DISPLAYCLASS36_0__GETSTORYLINEFLOOR_B__0_OFFSET UNITYSDK_OFFSET(0xEBF0040)
+#define RPG_CLIENT_STORYLINEDATA___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF5E7690)
+#define RPG_CLIENT_STORYLINEDATA___C__DISPLAYCLASS36_0__GETSTORYLINEFLOOR_B__0_OFFSET UNITYSDK_OFFSET(0xF5E7C20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StoryLineData___c__DisplayClass36_0_TypeDefinitionIndex = 69935;
+	inline static constexpr unsigned int StoryLineData___c__DisplayClass36_0_TypeDefinitionIndex = 71137;
 
 	class StoryLineData___c__DisplayClass36_0 : public ::System::Object
 	{

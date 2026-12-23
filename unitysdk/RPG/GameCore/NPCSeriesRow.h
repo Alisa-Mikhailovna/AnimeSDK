@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NPCSeriesRow; }
 
-#define RPG_GAMECORE_NPCSERIESROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEC3A0)
-#define RPG_GAMECORE_NPCSERIESROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAEC2E0)
+#define RPG_GAMECORE_NPCSERIESROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F996980)
+#define RPG_GAMECORE_NPCSERIESROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9968C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCSeriesRow_TypeDefinitionIndex = 14439;
+	inline static constexpr unsigned int NPCSeriesRow_TypeDefinitionIndex = 14805;
 
 	class NPCSeriesRow : public ::System::Object
 	{

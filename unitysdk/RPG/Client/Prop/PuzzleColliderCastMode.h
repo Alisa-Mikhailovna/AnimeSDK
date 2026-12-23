@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PuzzleColliderCastMode_TypeDefinitionIndex = 81349;
+	inline static constexpr unsigned int PuzzleColliderCastMode_TypeDefinitionIndex = 83254;
 
 	enum class PuzzleColliderCastMode : ::System::Int32
 	{

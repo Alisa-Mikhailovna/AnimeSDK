@@ -4,18 +4,18 @@
 class FKEDPCMLIFE;
 namespace System { class Object; }
 
-#define FKEDPCMLIFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6B3220)
-#define FKEDPCMLIFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B3250)
-#define FKEDPCMLIFE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F6B3260)
+#define FKEDPCMLIFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20585080)
+#define FKEDPCMLIFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205850B0)
+#define FKEDPCMLIFE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205850C0)
 
-inline static constexpr unsigned int FKEDPCMLIFE___c_TypeDefinitionIndex = 34133;
+inline static constexpr unsigned int FKEDPCMLIFE___c_TypeDefinitionIndex = 34891;
 
 	class FKEDPCMLIFE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48760);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55F90);
 		}
 
 		static ::System::Void _cctor()

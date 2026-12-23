@@ -5,17 +5,17 @@ class LBKDBJPNCGI;
 namespace RPG::Client::DiceCombat { class DiceCombatPVPStartMatchParam; }
 namespace System { class Exception; }
 
-#define LBKDBJPNCGI___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE97400)
-#define LBKDBJPNCGI___C__DISPLAYCLASS37_0__STARTPVPMATCH_B__0_OFFSET UNITYSDK_OFFSET(0xBE990E0)
-#define LBKDBJPNCGI___C__DISPLAYCLASS37_0__STARTPVPMATCH_B__1_OFFSET UNITYSDK_OFFSET(0xBE99200)
+#define LBKDBJPNCGI___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D6120)
+#define LBKDBJPNCGI___C__DISPLAYCLASS37_0__STARTPVPMATCH_B__0_OFFSET UNITYSDK_OFFSET(0xC5D7E00)
+#define LBKDBJPNCGI___C__DISPLAYCLASS37_0__STARTPVPMATCH_B__1_OFFSET UNITYSDK_OFFSET(0xC5D7F20)
 
-inline static constexpr unsigned int LBKDBJPNCGI___c__DisplayClass37_0_TypeDefinitionIndex = 78441;
+inline static constexpr unsigned int LBKDBJPNCGI___c__DisplayClass37_0_TypeDefinitionIndex = 79686;
 
 	class LBKDBJPNCGI___c__DisplayClass37_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::DiceCombat::DiceCombatPVPStartMatchParam* param; // 0x10
-		::LBKDBJPNCGI* __4__this; // 0x18
+		::LBKDBJPNCGI* __4__this; // 0x10
+		::RPG::Client::DiceCombat::DiceCombatPVPStartMatchParam* param; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LBKDBJPNCGI___C__DISPLAYCLASS37_0_CTOR_OFFSET))(this);

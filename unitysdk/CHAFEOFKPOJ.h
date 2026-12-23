@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FourRotateVoxel2DPlatformConfig; }
 
-#define CHAFEOFKPOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA653E0)
+#define CHAFEOFKPOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38910)
 
-inline static constexpr unsigned int CHAFEOFKPOJ_TypeDefinitionIndex = 44213;
+inline static constexpr unsigned int CHAFEOFKPOJ_TypeDefinitionIndex = 44871;
 
 	class CHAFEOFKPOJ : public ::System::Object
 	{

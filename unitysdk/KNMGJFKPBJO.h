@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TrainPartyEventCharacterTriggerEmotion; }
 
-#define KNMGJFKPBJO_CTOR_OFFSET UNITYSDK_OFFSET(0xBDDB2F0)
-#define KNMGJFKPBJO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDDB320)
+#define KNMGJFKPBJO_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E5420)
+#define KNMGJFKPBJO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4E5450)
 
-inline static constexpr unsigned int KNMGJFKPBJO_TypeDefinitionIndex = 54585;
+inline static constexpr unsigned int KNMGJFKPBJO_TypeDefinitionIndex = 55714;
 
 	class KNMGJFKPBJO
 	{

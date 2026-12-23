@@ -3,11 +3,11 @@
 #include "unitysdk/SRF/SRMonoBehaviourEx.h"
 namespace UnityEngine::UI { class Text; }
 
-#define SRDEBUGGER_UI_CONTROLS_INFOBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0x20009AA0)
+#define SRDEBUGGER_UI_CONTROLS_INFOBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0x20F04FE0)
 
 namespace SRDebugger::UI::Controls
 {
-	inline static constexpr unsigned int InfoBlock_TypeDefinitionIndex = 38954;
+	inline static constexpr unsigned int InfoBlock_TypeDefinitionIndex = 39613;
 
 	class InfoBlock : public ::SRF::SRMonoBehaviourEx
 	{

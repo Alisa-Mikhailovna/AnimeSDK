@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MunicipalChatCharacterType_TypeDefinitionIndex = 17082;
+	inline static constexpr unsigned int MunicipalChatCharacterType_TypeDefinitionIndex = 17697;
 
 	enum class MunicipalChatCharacterType : ::System::Int32
 	{

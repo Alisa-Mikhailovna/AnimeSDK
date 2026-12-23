@@ -7,29 +7,29 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ABMAPHBEJFA_CCTOR_OFFSET UNITYSDK_OFFSET(0xB76A780)
-#define ABMAPHBEJFA_IEDAOBCAEEP_OFFSET UNITYSDK_OFFSET(0xB76A3C0)
-#define ABMAPHBEJFA_INMDIOHABLJ_OFFSET UNITYSDK_OFFSET(0xB76A640)
-#define ABMAPHBEJFA_PIBEJIEGMLP_OFFSET UNITYSDK_OFFSET(0xB76A500)
+#define ABMAPHBEJFA_CCTOR_OFFSET UNITYSDK_OFFSET(0xBAB5DE0)
+#define ABMAPHBEJFA_IEDAOBCAEEP_OFFSET UNITYSDK_OFFSET(0xBAB5A20)
+#define ABMAPHBEJFA_INMDIOHABLJ_OFFSET UNITYSDK_OFFSET(0xBAB5CA0)
+#define ABMAPHBEJFA_PIBEJIEGMLP_OFFSET UNITYSDK_OFFSET(0xBAB5B60)
 
-inline static constexpr unsigned int ABMAPHBEJFA_TypeDefinitionIndex = 84139;
+inline static constexpr unsigned int ABMAPHBEJFA_TypeDefinitionIndex = 86799;
 
 	class ABMAPHBEJFA : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChenLingFesToastStyleType, ::System::String*>** StaticGet_KFELEMDFEGK()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChenLingFesToastStyleType, ::System::String*>**)UnitySDK::FromName("", "ABMAPHBEJFA")->GetStaticField(0x39F80);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>** StaticGet_KCJKPDBIIBK()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>**)UnitySDK::FromName("", "ABMAPHBEJFA")->GetStaticField(0x39F88);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Type*>**)UnitySDK::FromName("", "ABMAPHBEJFA")->GetStaticField(0x1C970);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChenLingFesDialogStyleType, ::System::String*>** StaticGet_KILMAKECMBL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChenLingFesDialogStyleType, ::System::String*>**)UnitySDK::FromName("", "ABMAPHBEJFA")->GetStaticField(0x39F90);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChenLingFesDialogStyleType, ::System::String*>**)UnitySDK::FromName("", "ABMAPHBEJFA")->GetStaticField(0x1C978);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChenLingFesToastStyleType, ::System::String*>** StaticGet_KFELEMDFEGK()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChenLingFesToastStyleType, ::System::String*>**)UnitySDK::FromName("", "ABMAPHBEJFA")->GetStaticField(0x1C980);
 		}
 
 		static ::System::Void _cctor()

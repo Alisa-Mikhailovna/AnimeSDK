@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BaseChenLingBattleTargetEvaluator; }
 namespace RPG::GameCore { class BaseChenLingBattleValueGetter; }
 namespace RPG::GameCore { class ChenLingBattleAbility_ShowToast; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SHOWTOAST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7923B0)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SHOWTOAST_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7923C0)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SHOWTOAST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E792360)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SHOWTOAST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F641000)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SHOWTOAST_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F641010)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SHOWTOAST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F640FB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAbility_ShowToast_TypeDefinitionIndex = 15895;
+	inline static constexpr unsigned int ChenLingBattleAbility_ShowToast_TypeDefinitionIndex = 16265;
 
 	class ChenLingBattleAbility_ShowToast : public ::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig
 	{

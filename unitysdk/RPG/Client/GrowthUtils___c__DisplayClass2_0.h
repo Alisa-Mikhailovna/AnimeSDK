@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define RPG_CLIENT_GROWTHUTILS___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD18F30)
-#define RPG_CLIENT_GROWTHUTILS___C__DISPLAYCLASS2_0__HASUPGRADABLETRACENODE_B__0_OFFSET UNITYSDK_OFFSET(0xDD19020)
+#define RPG_CLIENT_GROWTHUTILS___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6BB600)
+#define RPG_CLIENT_GROWTHUTILS___C__DISPLAYCLASS2_0__HASUPGRADABLETRACENODE_B__0_OFFSET UNITYSDK_OFFSET(0xE6BB6F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GrowthUtils___c__DisplayClass2_0_TypeDefinitionIndex = 67535;
+	inline static constexpr unsigned int GrowthUtils___c__DisplayClass2_0_TypeDefinitionIndex = 68727;
 
 	class GrowthUtils___c__DisplayClass2_0 : public ::System::Object
 	{

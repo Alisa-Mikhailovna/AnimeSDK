@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareEvolveBuildGearLevel; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KMELPFDKFDH_CTOR_OFFSET UNITYSDK_OFFSET(0xBD91D90)
-#define KMELPFDKFDH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBD91DC0)
+#define KMELPFDKFDH_CTOR_OFFSET UNITYSDK_OFFSET(0xC495680)
+#define KMELPFDKFDH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4956B0)
 
-inline static constexpr unsigned int KMELPFDKFDH_TypeDefinitionIndex = 55697;
+inline static constexpr unsigned int KMELPFDKFDH_TypeDefinitionIndex = 56826;
 
 	class KMELPFDKFDH
 	{

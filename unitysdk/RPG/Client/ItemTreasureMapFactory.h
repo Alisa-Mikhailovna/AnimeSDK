@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ItemTreasureMap; }
 
-#define RPG_CLIENT_ITEMTREASUREMAPFACTORY_CANCREATE_OFFSET UNITYSDK_OFFSET(0xDDC2700)
-#define RPG_CLIENT_ITEMTREASUREMAPFACTORY_TRYCREATE_OFFSET UNITYSDK_OFFSET(0xDDC2770)
+#define RPG_CLIENT_ITEMTREASUREMAPFACTORY_CANCREATE_OFFSET UNITYSDK_OFFSET(0xE7679B0)
+#define RPG_CLIENT_ITEMTREASUREMAPFACTORY_TRYCREATE_OFFSET UNITYSDK_OFFSET(0xE767A20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemTreasureMapFactory_TypeDefinitionIndex = 67673;
+	inline static constexpr unsigned int ItemTreasureMapFactory_TypeDefinitionIndex = 68865;
 
 	class ItemTreasureMapFactory : public ::System::Object
 	{

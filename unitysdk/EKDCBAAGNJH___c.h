@@ -5,23 +5,23 @@ namespace RPG::GameCore { class BattleGridFightEquipData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define EKDCBAAGNJH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16449230)
-#define EKDCBAAGNJH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16449270)
-#define EKDCBAAGNJH___C___SETUPEQUIPITEMPANELS_B__9_0_OFFSET UNITYSDK_OFFSET(0x16449280)
+#define EKDCBAAGNJH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16F08B30)
+#define EKDCBAAGNJH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16F08B70)
+#define EKDCBAAGNJH___C___SETUPEQUIPITEMPANELS_B__9_0_OFFSET UNITYSDK_OFFSET(0x16F08B80)
 
-inline static constexpr unsigned int EKDCBAAGNJH___c_TypeDefinitionIndex = 74323;
+inline static constexpr unsigned int EKDCBAAGNJH___c_TypeDefinitionIndex = 75533;
 
 	class EKDCBAAGNJH___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::BattleGridFightEquipData*, ::System::Int32>** StaticGet___9__9_0()
-		{
-			return (::System::Func_2<::RPG::GameCore::BattleGridFightEquipData*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24F70);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24F78);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78AD0);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::BattleGridFightEquipData*, ::System::Int32>** StaticGet___9__9_0()
+		{
+			return (::System::Func_2<::RPG::GameCore::BattleGridFightEquipData*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78AD8);
 		}
 
 		static ::System::Void _cctor()

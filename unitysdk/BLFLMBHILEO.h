@@ -6,10 +6,10 @@ class BLFLMBHILEO;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define BLFLMBHILEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D7420)
-#define BLFLMBHILEO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9D72E0)
+#define BLFLMBHILEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA01560)
+#define BLFLMBHILEO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA01420)
 
-inline static constexpr unsigned int BLFLMBHILEO_TypeDefinitionIndex = 11994;
+inline static constexpr unsigned int BLFLMBHILEO_TypeDefinitionIndex = 12357;
 
 	class BLFLMBHILEO : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Prop { class ChimeraDuelBubbleData; }
 
-#define EPDOJAGOFCL_CTOR_OFFSET UNITYSDK_OFFSET(0x164E47D0)
-#define EPDOJAGOFCL_KAJDHKHENLI_OFFSET UNITYSDK_OFFSET(0x164E4770)
+#define EPDOJAGOFCL_CTOR_OFFSET UNITYSDK_OFFSET(0x16FBA630)
+#define EPDOJAGOFCL_KAJDHKHENLI_OFFSET UNITYSDK_OFFSET(0x16FBA5D0)
 
-inline static constexpr unsigned int EPDOJAGOFCL_TypeDefinitionIndex = 81023;
+inline static constexpr unsigned int EPDOJAGOFCL_TypeDefinitionIndex = 82928;
 
 	class EPDOJAGOFCL : public ::System::Object
 	{

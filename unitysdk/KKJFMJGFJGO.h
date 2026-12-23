@@ -4,10 +4,10 @@ namespace RPG::GameCore { class SetDynamicAttachPointEffectAdaptionConfig; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define KKJFMJGFJGO_CTOR_OFFSET UNITYSDK_OFFSET(0xBD170D0)
-#define KKJFMJGFJGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD17100)
+#define KKJFMJGFJGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC417DC0)
+#define KKJFMJGFJGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC417DF0)
 
-inline static constexpr unsigned int KKJFMJGFJGO_TypeDefinitionIndex = 56582;
+inline static constexpr unsigned int KKJFMJGFJGO_TypeDefinitionIndex = 57711;
 
 	class KKJFMJGFJGO
 	{

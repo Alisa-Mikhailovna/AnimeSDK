@@ -7,16 +7,16 @@ namespace System { class String; }
 namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Text; }
 
-#define MIHOYO_SDK_UI_BINDINGSUCCESS_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D177740)
-#define MIHOYO_SDK_UI_BINDINGSUCCESS_CLOSE_OFFSET UNITYSDK_OFFSET(0x1D178320)
-#define MIHOYO_SDK_UI_BINDINGSUCCESS_CONFIRMDIALOG_OFFSET UNITYSDK_OFFSET(0x1D178340)
-#define MIHOYO_SDK_UI_BINDINGSUCCESS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1784E0)
-#define MIHOYO_SDK_UI_BINDINGSUCCESS_HIDE_OFFSET UNITYSDK_OFFSET(0x1D178470)
-#define MIHOYO_SDK_UI_BINDINGSUCCESS_SHOW_OFFSET UNITYSDK_OFFSET(0x1D178360)
+#define MIHOYO_SDK_UI_BINDINGSUCCESS_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DFC46A0)
+#define MIHOYO_SDK_UI_BINDINGSUCCESS_CLOSE_OFFSET UNITYSDK_OFFSET(0x1DFC5330)
+#define MIHOYO_SDK_UI_BINDINGSUCCESS_CONFIRMDIALOG_OFFSET UNITYSDK_OFFSET(0x1DFC5350)
+#define MIHOYO_SDK_UI_BINDINGSUCCESS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFC54F0)
+#define MIHOYO_SDK_UI_BINDINGSUCCESS_HIDE_OFFSET UNITYSDK_OFFSET(0x1DFC5480)
+#define MIHOYO_SDK_UI_BINDINGSUCCESS_SHOW_OFFSET UNITYSDK_OFFSET(0x1DFC5370)
 
 namespace MiHoYo::SDK::UI
 {
-	inline static constexpr unsigned int BindingSuccess_TypeDefinitionIndex = 8395;
+	inline static constexpr unsigned int BindingSuccess_TypeDefinitionIndex = 8456;
 
 	class BindingSuccess : public ::MiHoYo::SDK::UIElement
 	{
@@ -32,7 +32,7 @@ namespace MiHoYo::SDK::UI
 		::System::Action* OnConfirmBtnClicked; // 0x98
 		static ::MiHoYo::SDK::UI::BindingSuccess** StaticGet_Instance()
 		{
-			return (::MiHoYo::SDK::UI::BindingSuccess**)UnitySDK::FromName("MiHoYo.SDK.UI", "BindingSuccess")->GetStaticField(0x1F4C0);
+			return (::MiHoYo::SDK::UI::BindingSuccess**)UnitySDK::FromName("MiHoYo.SDK.UI", "BindingSuccess")->GetStaticField(0x128D0);
 		}
 
 		// static const ::System::String* PrefabName; // 0x0

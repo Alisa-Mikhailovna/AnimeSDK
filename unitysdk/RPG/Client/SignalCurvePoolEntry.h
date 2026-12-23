@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_SIGNALCURVEPOOLENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xEB2AFD0)
+#define RPG_CLIENT_SIGNALCURVEPOOLENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xF4E5100)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SignalCurvePoolEntry_TypeDefinitionIndex = 72940;
+	inline static constexpr unsigned int SignalCurvePoolEntry_TypeDefinitionIndex = 74151;
 
 	class SignalCurvePoolEntry : public ::System::Object
 	{

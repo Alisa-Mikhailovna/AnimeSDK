@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class FateRinCaseBoardSimpleTalkData; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_FATERIN_CASEBOARD_CASEBOARDSIMPLETALKPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xD91A380)
+#define RPG_CLIENT_FATERIN_CASEBOARD_CASEBOARDSIMPLETALKPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xE25F530)
 
 namespace RPG::Client::FateRin::CaseBoard
 {
-	inline static constexpr unsigned int CaseBoardSimpleTalkParams_TypeDefinitionIndex = 83590;
+	inline static constexpr unsigned int CaseBoardSimpleTalkParams_TypeDefinitionIndex = 85517;
 
 	class CaseBoardSimpleTalkParams : public ::System::Object
 	{

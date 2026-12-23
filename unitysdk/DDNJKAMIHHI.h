@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DDNJKAMIHHI_TypeDefinitionIndex = 35256;
+inline static constexpr unsigned int DDNJKAMIHHI_TypeDefinitionIndex = 36014;
 
 	enum class DDNJKAMIHHI : ::System::Int32
 	{

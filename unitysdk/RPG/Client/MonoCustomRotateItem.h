@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOCUSTOMROTATEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE1DA0D0)
-#define RPG_CLIENT_MONOCUSTOMROTATEITEM_TICK_OFFSET UNITYSDK_OFFSET(0xE1D9F50)
+#define RPG_CLIENT_MONOCUSTOMROTATEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEB8CFF0)
+#define RPG_CLIENT_MONOCUSTOMROTATEITEM_TICK_OFFSET UNITYSDK_OFFSET(0xEB8CE70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoCustomRotateItem_TypeDefinitionIndex = 70727;
+	inline static constexpr unsigned int MonoCustomRotateItem_TypeDefinitionIndex = 71929;
 
 	class MonoCustomRotateItem : public ::UnityEngine::MonoBehaviour
 	{

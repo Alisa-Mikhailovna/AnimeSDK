@@ -8,17 +8,17 @@ class OPJIPMIPKNL;
 namespace RPG::Client::ComicDessert { class ComicDessertPictureDetailDialogViewModel; }
 namespace System { class String; }
 
-#define CPNNLLAMHPD_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F18E0)
-#define CPNNLLAMHPD_DPFOPKIHKNO_OFFSET UNITYSDK_OFFSET(0xE8F1C30)
-#define CPNNLLAMHPD_JMAEMEFEPHB_OFFSET UNITYSDK_OFFSET(0xE8F1960)
+#define CPNNLLAMHPD_CTOR_OFFSET UNITYSDK_OFFSET(0xF30EC30)
+#define CPNNLLAMHPD_DPFOPKIHKNO_OFFSET UNITYSDK_OFFSET(0xF30EF80)
+#define CPNNLLAMHPD_JMAEMEFEPHB_OFFSET UNITYSDK_OFFSET(0xF30ECB0)
 
-inline static constexpr unsigned int CPNNLLAMHPD_TypeDefinitionIndex = 77105;
+inline static constexpr unsigned int CPNNLLAMHPD_TypeDefinitionIndex = 78349;
 
 	class CPNNLLAMHPD : public ::System::Object
 	{
 	public:
-		::OPJIPMIPKNL* NNCCELNLHIL; // 0x10
-		::GJIPEHCDIBP* MNNCCGEEKGA; // 0x18
+		::GJIPEHCDIBP* MNNCCGEEKGA; // 0x10
+		::OPJIPMIPKNL* NNCCELNLHIL; // 0x18
 		::BGKBEIOJOFH* FKKLAPJGLDB; // 0x20
 		// static const ::System::String* GEJHHAMFLGL; // 0x0
 		::System::Void _ctor()

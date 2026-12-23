@@ -4,19 +4,19 @@
 class ICCLDNDNHPD;
 class KNFCEJEJINK;
 
-#define FNHCPKCKBKF_CTOR_OFFSET UNITYSDK_OFFSET(0x167E3470)
-#define FNHCPKCKBKF_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0x167E34A0)
+#define FNHCPKCKBKF_CTOR_OFFSET UNITYSDK_OFFSET(0x172DC170)
+#define FNHCPKCKBKF_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0x172DC1A0)
 
-inline static constexpr unsigned int FNHCPKCKBKF_TypeDefinitionIndex = 80408;
+inline static constexpr unsigned int FNHCPKCKBKF_TypeDefinitionIndex = 81989;
 
 	class FNHCPKCKBKF : public ::HBLDGJCDJPF
 	{
 	public:
 		::System::Int32 NOMMFKJOBOD; // 0x10
 		::System::Int32 NDBEJOPFPOC; // 0x14
-		::System::Int32 DDAHAJMOOMK; // 0x18
-		::System::Int32 BJHHAGGONAJ; // 0x1C
-		::System::Int32 PGPLOHEEHLN; // 0x20
+		::System::Int32 PGPLOHEEHLN; // 0x18
+		::System::Int32 DDAHAJMOOMK; // 0x1C
+		::System::Int32 BJHHAGGONAJ; // 0x20
 		::System::Int32 EGAKBLAGLPJ; // 0x24
 		::System::Void _ctor(::System::Int32 a1, ::System::Int32 a2, ::System::Int32 a3, ::System::Int32 a4, ::System::Int32 a5, ::System::Int32 a6)
 		{

@@ -3,10 +3,10 @@
 #include "unitysdk/GNGPLDGOEAI.h"
 namespace RPG::Client { class MonoExUICamera; }
 
-#define COIEHCGMKEH_CTOR_OFFSET UNITYSDK_OFFSET(0xE604610)
-#define COIEHCGMKEH_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xE604620)
+#define COIEHCGMKEH_CTOR_OFFSET UNITYSDK_OFFSET(0xF00EFC0)
+#define COIEHCGMKEH_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xF00EFD0)
 
-inline static constexpr unsigned int COIEHCGMKEH_TypeDefinitionIndex = 75078;
+inline static constexpr unsigned int COIEHCGMKEH_TypeDefinitionIndex = 76305;
 
 	class COIEHCGMKEH : public ::GNGPLDGOEAI
 	{

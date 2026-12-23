@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimLoadMode_TypeDefinitionIndex = 24906;
+	inline static constexpr unsigned int FiveDimLoadMode_TypeDefinitionIndex = 25558;
 
 	enum class FiveDimLoadMode : ::System::Int32
 	{

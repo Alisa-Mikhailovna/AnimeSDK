@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AddSneakEffect; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADDSNEAKEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59B670)
-#define RPG_GAMECORE_ADDSNEAKEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E59B680)
-#define RPG_GAMECORE_ADDSNEAKEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E59B640)
+#define RPG_GAMECORE_ADDSNEAKEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F436120)
+#define RPG_GAMECORE_ADDSNEAKEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F436130)
+#define RPG_GAMECORE_ADDSNEAKEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4360F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddSneakEffect_TypeDefinitionIndex = 22637;
+	inline static constexpr unsigned int AddSneakEffect_TypeDefinitionIndex = 23284;
 
 	class AddSneakEffect : public ::RPG::GameCore::TaskConfig
 	{

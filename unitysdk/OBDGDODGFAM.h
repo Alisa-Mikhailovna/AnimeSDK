@@ -4,9 +4,9 @@
 #include "unitysdk/NHHMEPILLHL.h"
 namespace RPG::Client { class RogueTournPersonaRoomCardDeckInfo; }
 
-#define OBDGDODGFAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC63BD40)
+#define OBDGDODGFAM_CTOR_OFFSET UNITYSDK_OFFSET(0xCE515B0)
 
-inline static constexpr unsigned int OBDGDODGFAM_TypeDefinitionIndex = 69042;
+inline static constexpr unsigned int OBDGDODGFAM_TypeDefinitionIndex = 70243;
 
 	class OBDGDODGFAM : public ::EBIMENNAEIE
 	{

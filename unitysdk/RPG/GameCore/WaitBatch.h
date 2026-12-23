@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitBatch; }
 namespace RPG::GameCore { class WaitBatchItem; }
 
-#define RPG_GAMECORE_WAITBATCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA6DD0)
-#define RPG_GAMECORE_WAITBATCH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEA6DE0)
-#define RPG_GAMECORE_WAITBATCH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA6D90)
+#define RPG_GAMECORE_WAITBATCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD50DA0)
+#define RPG_GAMECORE_WAITBATCH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD50DB0)
+#define RPG_GAMECORE_WAITBATCH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD50D60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitBatch_TypeDefinitionIndex = 24216;
+	inline static constexpr unsigned int WaitBatch_TypeDefinitionIndex = 24866;
 
 	class WaitBatch : public ::RPG::GameCore::TaskConfig
 	{

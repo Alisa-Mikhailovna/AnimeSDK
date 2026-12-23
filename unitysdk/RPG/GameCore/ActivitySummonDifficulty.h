@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivitySummonDifficulty_TypeDefinitionIndex = 12472;
+	inline static constexpr unsigned int ActivitySummonDifficulty_TypeDefinitionIndex = 12837;
 
 	enum class ActivitySummonDifficulty : ::System::Int32
 	{

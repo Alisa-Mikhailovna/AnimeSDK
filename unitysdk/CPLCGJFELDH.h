@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsCurrentModifierAlive; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CPLCGJFELDH_CTOR_OFFSET UNITYSDK_OFFSET(0xE8EDC30)
-#define CPLCGJFELDH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE8EDC60)
+#define CPLCGJFELDH_CTOR_OFFSET UNITYSDK_OFFSET(0xF309650)
+#define CPLCGJFELDH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF309680)
 
-inline static constexpr unsigned int CPLCGJFELDH_TypeDefinitionIndex = 55811;
+inline static constexpr unsigned int CPLCGJFELDH_TypeDefinitionIndex = 56940;
 
 	class CPLCGJFELDH
 	{

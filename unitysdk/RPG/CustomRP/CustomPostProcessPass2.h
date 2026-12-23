@@ -22,43 +22,43 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 namespace UnityEngine::Rendering { class VolumeStack; }
 
-#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1DD9FE70)
-#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD9B480)
-#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1DDA8EB0)
-#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_INNEREXECUTE_OFFSET UNITYSDK_OFFSET(0x1DDA8580)
-#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_ONCHANGEENV_OFFSET UNITYSDK_OFFSET(0x1DDA0620)
-#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_UPDATE_OFFSET UNITYSDK_OFFSET(0x1DDA8410)
+#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_CLEANUP_OFFSET UNITYSDK_OFFSET(0x1EC06650)
+#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC01CB0)
+#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1EC0F640)
+#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_INNEREXECUTE_OFFSET UNITYSDK_OFFSET(0x1EC0ED00)
+#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_ONCHANGEENV_OFFSET UNITYSDK_OFFSET(0x1EC06E10)
+#define RPG_CUSTOMRP_CUSTOMPOSTPROCESSPASS2_UPDATE_OFFSET UNITYSDK_OFFSET(0x1EC0EB90)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CustomPostProcessPass2_TypeDefinitionIndex = 38707;
+	inline static constexpr unsigned int CustomPostProcessPass2_TypeDefinitionIndex = 39367;
 
 	class CustomPostProcessPass2 : public ::System::Object
 	{
 	public:
-		::UnityEngine::MaterialPropertyBlock* _UberProperty; // 0x10
-		::RPG::CustomRP::RPGPPDownsampleRenderer* _DownsampleRenderer; // 0x18
-		::System::Collections::Generic::List_1<::RPG::CustomRP::CRPPostprocessSubPass2*>* _PassListA; // 0x20
-		::RPG::CustomRP::RPGPPPatternRenderer* _PPPatternRender; // 0x28
-		::RPG::CustomRP::RPGGaussianBlurRenderer* _GaussianBlurRenderer; // 0x30
-		::RPG::CustomRP::RPGLensGlitch2Renderer* _PPLensGlitch2Renderer; // 0x38
-		::RPG::CustomRP::RPGLensFlareRenderer* _LensFlareRenderer; // 0x40
-		::RPG::CustomRP::MaterialLibrary* _MaterialLib; // 0x48
-		::System::Collections::Generic::List_1<::RPG::CustomRP::CRPPostprocessSubPass2*>* _PassListB; // 0x50
-		::RPG::CustomRP::CustomPostProcessSettings* _Settings; // 0x58
-		::System::Collections::Generic::List_1<::RPG::CustomRP::CRPPostprocessSubPass2*>* _PassListC; // 0x60
-		::RPG::CustomRP::RPGDepthOfFieldRenderer* _DOFRenderer; // 0x68
-		::RPG::CustomRP::RPGBloomRenderer* _BloomRenderer; // 0x70
-		::UnityEngine::Rendering::VolumeStack* _StackRef; // 0x78
-		::RPG::CustomRP::MotionBlurRenderer* _MotionBlurRenderer; // 0x80
-		::RPG::CustomRP::RPGLensGlitchRenderer* _PPLensGlitchRenderer; // 0x88
-		::RPG::CustomRP::RPGFinalCompose* _FinalCompose; // 0x90
-		::RPG::CustomRP::RPGSkillRadialBlurRenderer* _SkillRadialBlurRenderer; // 0x98
-		::RPG::CustomRP::RPGRadialBlurRenderer* _RadialBlurRenderer; // 0xA0
+		::RPG::CustomRP::RPGFinalCompose* _FinalCompose; // 0x10
+		::System::Collections::Generic::List_1<::RPG::CustomRP::CRPPostprocessSubPass2*>* _PassListC; // 0x18
+		::RPG::CustomRP::RPGSkillRadialBlurRenderer* _SkillRadialBlurRenderer; // 0x20
+		::RPG::CustomRP::RPGDepthOfFieldRenderer* _DOFRenderer; // 0x28
+		::UnityEngine::Rendering::VolumeStack* _StackRef; // 0x30
+		::System::Collections::Generic::List_1<::RPG::CustomRP::CRPPostprocessSubPass2*>* _PassListA; // 0x38
+		::RPG::CustomRP::RPGLensGlitchRenderer* _PPLensGlitchRenderer; // 0x40
+		::RPG::CustomRP::RPGRadialBlurRenderer* _RadialBlurRenderer; // 0x48
+		::RPG::CustomRP::RPGLensFlareRenderer* _LensFlareRenderer; // 0x50
+		::System::Collections::Generic::List_1<::RPG::CustomRP::CRPPostprocessSubPass2*>* _PassListB; // 0x58
+		::UnityEngine::MaterialPropertyBlock* _UberProperty; // 0x60
+		::RPG::CustomRP::RPGPPDownsampleRenderer* _DownsampleRenderer; // 0x68
+		::RPG::CustomRP::MotionBlurRenderer* _MotionBlurRenderer; // 0x70
+		::RPG::CustomRP::RPGBloomRenderer* _BloomRenderer; // 0x78
+		::RPG::CustomRP::CustomPostProcessSettings* _Settings; // 0x80
+		::RPG::CustomRP::RPGPPPatternRenderer* _PPPatternRender; // 0x88
+		::RPG::CustomRP::MaterialLibrary* _MaterialLib; // 0x90
+		::RPG::CustomRP::RPGGaussianBlurRenderer* _GaussianBlurRenderer; // 0x98
+		::RPG::CustomRP::RPGLensGlitch2Renderer* _PPLensGlitch2Renderer; // 0xA0
 		::System::Int32 _SrcRT; // 0xA8
-		::System::Int32 _OutputRTTmpB; // 0xAC
+		::System::Int32 _OutputRTTmpA; // 0xAC
 		::System::Int32 _OutputRT; // 0xB0
-		::System::Int32 _OutputRTTmpA; // 0xB4
+		::System::Int32 _OutputRTTmpB; // 0xB4
 		// static const ::System::String* _Tag; // 0x0
 		::System::Void _ctor(::RPG::CustomRP::CRPRendererData* a1, ::System::Boolean a2)
 		{

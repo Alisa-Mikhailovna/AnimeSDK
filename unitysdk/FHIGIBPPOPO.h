@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetBtnBattleHintInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FHIGIBPPOPO_CTOR_OFFSET UNITYSDK_OFFSET(0x166A1190)
-#define FHIGIBPPOPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166A11C0)
+#define FHIGIBPPOPO_CTOR_OFFSET UNITYSDK_OFFSET(0x171D2370)
+#define FHIGIBPPOPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171D23A0)
 
-inline static constexpr unsigned int FHIGIBPPOPO_TypeDefinitionIndex = 56545;
+inline static constexpr unsigned int FHIGIBPPOPO_TypeDefinitionIndex = 57674;
 
 	class FHIGIBPPOPO
 	{

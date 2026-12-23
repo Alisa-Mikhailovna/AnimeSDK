@@ -6,29 +6,29 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Net { class IPAddress; }
 
-#define SYSTEM_NET_IPADDRESS_CCTOR_OFFSET UNITYSDK_OFFSET(0x20317930)
-#define SYSTEM_NET_IPADDRESS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x203165C0)
-#define SYSTEM_NET_IPADDRESS_CTOR_2_OFFSET UNITYSDK_OFFSET(0x20316770)
-#define SYSTEM_NET_IPADDRESS_CTOR_3_OFFSET UNITYSDK_OFFSET(0x203167C0)
-#define SYSTEM_NET_IPADDRESS_CTOR_OFFSET UNITYSDK_OFFSET(0x20316550)
-#define SYSTEM_NET_IPADDRESS_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20317560)
-#define SYSTEM_NET_IPADDRESS_EQUALS_OFFSET UNITYSDK_OFFSET(0x203175E0)
-#define SYSTEM_NET_IPADDRESS_GETADDRESSBYTES_OFFSET UNITYSDK_OFFSET(0x202F9C00)
-#define SYSTEM_NET_IPADDRESS_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20317780)
-#define SYSTEM_NET_IPADDRESS_GET_ADDRESSFAMILY_OFFSET UNITYSDK_OFFSET(0x20316B30)
-#define SYSTEM_NET_IPADDRESS_GET_ISBROADCAST_OFFSET UNITYSDK_OFFSET(0x20317570)
-#define SYSTEM_NET_IPADDRESS_GET_SCOPEID_OFFSET UNITYSDK_OFFSET(0x20316B40)
-#define SYSTEM_NET_IPADDRESS_HOSTTONETWORKORDER_1_OFFSET UNITYSDK_OFFSET(0x20317370)
-#define SYSTEM_NET_IPADDRESS_HOSTTONETWORKORDER_2_OFFSET UNITYSDK_OFFSET(0x203173A0)
-#define SYSTEM_NET_IPADDRESS_HOSTTONETWORKORDER_OFFSET UNITYSDK_OFFSET(0x20317310)
-#define SYSTEM_NET_IPADDRESS_INTERNALPARSE_OFFSET UNITYSDK_OFFSET(0x20316800)
-#define SYSTEM_NET_IPADDRESS_ISLOOPBACK_OFFSET UNITYSDK_OFFSET(0x20317460)
-#define SYSTEM_NET_IPADDRESS_MAPTOIPV6_OFFSET UNITYSDK_OFFSET(0x20317870)
-#define SYSTEM_NET_IPADDRESS_NETWORKTOHOSTORDER_1_OFFSET UNITYSDK_OFFSET(0x20317420)
-#define SYSTEM_NET_IPADDRESS_NETWORKTOHOSTORDER_OFFSET UNITYSDK_OFFSET(0x203173B0)
-#define SYSTEM_NET_IPADDRESS_PARSE_OFFSET UNITYSDK_OFFSET(0x202E5D50)
-#define SYSTEM_NET_IPADDRESS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x202E6250)
-#define SYSTEM_NET_IPADDRESS_TRYPARSE_OFFSET UNITYSDK_OFFSET(0x202E6060)
+#define SYSTEM_NET_IPADDRESS_CCTOR_OFFSET UNITYSDK_OFFSET(0x21212800)
+#define SYSTEM_NET_IPADDRESS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x212114C0)
+#define SYSTEM_NET_IPADDRESS_CTOR_2_OFFSET UNITYSDK_OFFSET(0x21211670)
+#define SYSTEM_NET_IPADDRESS_CTOR_3_OFFSET UNITYSDK_OFFSET(0x212116C0)
+#define SYSTEM_NET_IPADDRESS_CTOR_OFFSET UNITYSDK_OFFSET(0x21211450)
+#define SYSTEM_NET_IPADDRESS_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x21212430)
+#define SYSTEM_NET_IPADDRESS_EQUALS_OFFSET UNITYSDK_OFFSET(0x212124B0)
+#define SYSTEM_NET_IPADDRESS_GETADDRESSBYTES_OFFSET UNITYSDK_OFFSET(0x211F4C40)
+#define SYSTEM_NET_IPADDRESS_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x21212650)
+#define SYSTEM_NET_IPADDRESS_GET_ADDRESSFAMILY_OFFSET UNITYSDK_OFFSET(0x21211A00)
+#define SYSTEM_NET_IPADDRESS_GET_ISBROADCAST_OFFSET UNITYSDK_OFFSET(0x21212440)
+#define SYSTEM_NET_IPADDRESS_GET_SCOPEID_OFFSET UNITYSDK_OFFSET(0x21211A10)
+#define SYSTEM_NET_IPADDRESS_HOSTTONETWORKORDER_1_OFFSET UNITYSDK_OFFSET(0x21212240)
+#define SYSTEM_NET_IPADDRESS_HOSTTONETWORKORDER_2_OFFSET UNITYSDK_OFFSET(0x21212270)
+#define SYSTEM_NET_IPADDRESS_HOSTTONETWORKORDER_OFFSET UNITYSDK_OFFSET(0x212121E0)
+#define SYSTEM_NET_IPADDRESS_INTERNALPARSE_OFFSET UNITYSDK_OFFSET(0x21211700)
+#define SYSTEM_NET_IPADDRESS_ISLOOPBACK_OFFSET UNITYSDK_OFFSET(0x21212330)
+#define SYSTEM_NET_IPADDRESS_MAPTOIPV6_OFFSET UNITYSDK_OFFSET(0x21212740)
+#define SYSTEM_NET_IPADDRESS_NETWORKTOHOSTORDER_1_OFFSET UNITYSDK_OFFSET(0x212122F0)
+#define SYSTEM_NET_IPADDRESS_NETWORKTOHOSTORDER_OFFSET UNITYSDK_OFFSET(0x21212280)
+#define SYSTEM_NET_IPADDRESS_PARSE_OFFSET UNITYSDK_OFFSET(0x211E0D60)
+#define SYSTEM_NET_IPADDRESS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x211E1240)
+#define SYSTEM_NET_IPADDRESS_TRYPARSE_OFFSET UNITYSDK_OFFSET(0x211E1070)
 
 namespace System::Net
 {
@@ -37,45 +37,45 @@ namespace System::Net
 	class IPAddress : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt16>* m_Numbers; // 0x10
-		::System::String* m_ToString; // 0x18
-		::System::Int64 m_Address; // 0x20
-		::System::Net::Sockets::AddressFamily m_Family; // 0x28
-		::System::Int32 m_HashCode; // 0x2C
+		::System::String* m_ToString; // 0x10
+		::Il2CppArray<::System::UInt16>* m_Numbers; // 0x18
+		::System::Net::Sockets::AddressFamily m_Family; // 0x20
+		::System::Int32 m_HashCode; // 0x24
+		::System::Int64 m_Address; // 0x28
 		::System::Int64 m_ScopeId; // 0x30
+		static ::System::Net::IPAddress** StaticGet_Broadcast()
+		{
+			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x1D90);
+		}
+
 		static ::System::Net::IPAddress** StaticGet_IPv6Loopback()
 		{
-			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x15690);
+			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x1D98);
 		}
 
 		static ::System::Net::IPAddress** StaticGet_Any()
 		{
-			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x15698);
-		}
-
-		static ::System::Net::IPAddress** StaticGet_None()
-		{
-			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x156A0);
+			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x1DA0);
 		}
 
 		static ::System::Net::IPAddress** StaticGet_IPv6Any()
 		{
-			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x156A8);
+			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x1DA8);
+		}
+
+		static ::System::Net::IPAddress** StaticGet_None()
+		{
+			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x1DB0);
 		}
 
 		static ::System::Net::IPAddress** StaticGet_Loopback()
 		{
-			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x156B0);
+			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x1DB8);
 		}
 
 		static ::System::Net::IPAddress** StaticGet_IPv6None()
 		{
-			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x156B8);
-		}
-
-		static ::System::Net::IPAddress** StaticGet_Broadcast()
-		{
-			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x156C0);
+			return (::System::Net::IPAddress**)UnitySDK::FromName("System.Net", "IPAddress")->GetStaticField(0x1DC0);
 		}
 
 		// static const ::System::Object LoopbackMask; // 0x0

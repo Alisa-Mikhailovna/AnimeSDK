@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAttributeName_TypeDefinitionIndex = 15856;
+	inline static constexpr unsigned int ChenLingBattleAttributeName_TypeDefinitionIndex = 16226;
 
 	enum class ChenLingBattleAttributeName : ::System::Int32
 	{

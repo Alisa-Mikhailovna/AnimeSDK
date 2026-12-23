@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournRelicCocoonTeamSaveType_TypeDefinitionIndex = 69718;
+	inline static constexpr unsigned int RogueTournRelicCocoonTeamSaveType_TypeDefinitionIndex = 70919;
 
 	enum class RogueTournRelicCocoonTeamSaveType : ::System::Int32
 	{

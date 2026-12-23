@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_CSHARPCALLLUAATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D665000)
+#define XLUA_CSHARPCALLLUAATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A8110)
 
 namespace XLua
 {
-	inline static constexpr unsigned int CSharpCallLuaAttribute_TypeDefinitionIndex = 5605;
+	inline static constexpr unsigned int CSharpCallLuaAttribute_TypeDefinitionIndex = 5617;
 
 	class CSharpCallLuaAttribute : public ::System::Attribute
 	{

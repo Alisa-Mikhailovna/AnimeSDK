@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AdvPlayerAddAttachment; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVPLAYERADDATTACHMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B9C40)
-#define RPG_GAMECORE_ADVPLAYERADDATTACHMENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5B9C50)
-#define RPG_GAMECORE_ADVPLAYERADDATTACHMENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5B9C10)
+#define RPG_GAMECORE_ADVPLAYERADDATTACHMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F465720)
+#define RPG_GAMECORE_ADVPLAYERADDATTACHMENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F465730)
+#define RPG_GAMECORE_ADVPLAYERADDATTACHMENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4656F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvPlayerAddAttachment_TypeDefinitionIndex = 21387;
+	inline static constexpr unsigned int AdvPlayerAddAttachment_TypeDefinitionIndex = 22034;
 
 	class AdvPlayerAddAttachment : public ::RPG::GameCore::TaskConfig
 	{

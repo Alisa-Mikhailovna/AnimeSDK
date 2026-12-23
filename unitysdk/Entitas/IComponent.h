@@ -3,7 +3,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int IComponent_TypeDefinitionIndex = 10045;
+	inline static constexpr unsigned int IComponent_TypeDefinitionIndex = 10174;
 
 	class IComponent
 	{

@@ -6,21 +6,21 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GMEDAMAOAIN_CCTOR_OFFSET UNITYSDK_OFFSET(0x16A4E0A0)
-#define GMEDAMAOAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x16A4E090)
-#define GMEDAMAOAIN_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x16A4D120)
-#define GMEDAMAOAIN_JFOCGBEJGAC_OFFSET UNITYSDK_OFFSET(0x16A4D860)
-#define GMEDAMAOAIN_KGDGIGNOFNA_OFFSET UNITYSDK_OFFSET(0x16A4D710)
-#define GMEDAMAOAIN_MMGEGIJLJAB_OFFSET UNITYSDK_OFFSET(0x16A4D5B0)
+#define GMEDAMAOAIN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1756AFB0)
+#define GMEDAMAOAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1756AFA0)
+#define GMEDAMAOAIN_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x1756A030)
+#define GMEDAMAOAIN_JFOCGBEJGAC_OFFSET UNITYSDK_OFFSET(0x1756A770)
+#define GMEDAMAOAIN_KGDGIGNOFNA_OFFSET UNITYSDK_OFFSET(0x1756A620)
+#define GMEDAMAOAIN_MMGEGIJLJAB_OFFSET UNITYSDK_OFFSET(0x1756A4C0)
 
-inline static constexpr unsigned int GMEDAMAOAIN_TypeDefinitionIndex = 67085;
+inline static constexpr unsigned int GMEDAMAOAIN_TypeDefinitionIndex = 68277;
 
 	class GMEDAMAOAIN : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_LLFBFMNLPKO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "GMEDAMAOAIN")->GetStaticField(0x6CEF0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "GMEDAMAOAIN")->GetStaticField(0x6C1D0);
 		}
 
 		::System::Void _ctor()

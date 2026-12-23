@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HideInteractiveUIReason_TypeDefinitionIndex = 62675;
+	inline static constexpr unsigned int HideInteractiveUIReason_TypeDefinitionIndex = 63836;
 
 	enum class HideInteractiveUIReason : ::System::Int32
 	{

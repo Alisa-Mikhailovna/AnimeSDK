@@ -5,12 +5,12 @@
 namespace HoudiniEngineUnity { class HEU_InstancedInput; }
 namespace UnityEngine { class GameObject; }
 
-#define HOUDINIENGINEUNITY_HEU_INSTANCEDINPUT_CTOR_OFFSET UNITYSDK_OFFSET(0x1CACDE90)
-#define HOUDINIENGINEUNITY_HEU_INSTANCEDINPUT_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CACDBA0)
+#define HOUDINIENGINEUNITY_HEU_INSTANCEDINPUT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8E9830)
+#define HOUDINIENGINEUNITY_HEU_INSTANCEDINPUT_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D8E9540)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_InstancedInput_TypeDefinitionIndex = 41389;
+	inline static constexpr unsigned int HEU_InstancedInput_TypeDefinitionIndex = 42047;
 
 	class HEU_InstancedInput : public ::System::Object
 	{

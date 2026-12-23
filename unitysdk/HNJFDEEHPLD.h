@@ -3,10 +3,10 @@
 #include "unitysdk/KDEKNFKEEMB.h"
 namespace RPG::GameCore { class FloorTargetAgentConfig; }
 
-#define HNJFDEEHPLD_CTOR_OFFSET UNITYSDK_OFFSET(0x16D3CBE0)
-#define HNJFDEEHPLD_ISVALUEEQUALSTO_OFFSET UNITYSDK_OFFSET(0x16D3CC10)
+#define HNJFDEEHPLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1787BA70)
+#define HNJFDEEHPLD_ISVALUEEQUALSTO_OFFSET UNITYSDK_OFFSET(0x1787BAA0)
 
-inline static constexpr unsigned int HNJFDEEHPLD_TypeDefinitionIndex = 63502;
+inline static constexpr unsigned int HNJFDEEHPLD_TypeDefinitionIndex = 64680;
 
 	class HNJFDEEHPLD
 	{

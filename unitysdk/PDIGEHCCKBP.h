@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetupRotatableRegionAirlock; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PDIGEHCCKBP_CTOR_OFFSET UNITYSDK_OFFSET(0xC91A750)
-#define PDIGEHCCKBP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC91A780)
+#define PDIGEHCCKBP_CTOR_OFFSET UNITYSDK_OFFSET(0xD165640)
+#define PDIGEHCCKBP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD165670)
 
-inline static constexpr unsigned int PDIGEHCCKBP_TypeDefinitionIndex = 54162;
+inline static constexpr unsigned int PDIGEHCCKBP_TypeDefinitionIndex = 55291;
 
 	class PDIGEHCCKBP
 	{

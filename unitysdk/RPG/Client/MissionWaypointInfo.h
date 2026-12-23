@@ -6,7 +6,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionWaypointInfo_TypeDefinitionIndex = 68139;
+	inline static constexpr unsigned int MissionWaypointInfo_TypeDefinitionIndex = 69331;
 
 	struct alignas(4) MissionWaypointInfo
 	{

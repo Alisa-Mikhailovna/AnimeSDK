@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define BMBKJMIJLMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC41C5D0)
+#define BMBKJMIJLMM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF8FB0)
 
-inline static constexpr unsigned int BMBKJMIJLMM_TypeDefinitionIndex = 79832;
+inline static constexpr unsigned int BMBKJMIJLMM_TypeDefinitionIndex = 81413;
 
 	class BMBKJMIJLMM : public ::System::Object
 	{

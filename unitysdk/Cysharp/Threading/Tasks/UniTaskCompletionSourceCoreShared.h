@@ -4,19 +4,19 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_UNITASKCOMPLETIONSOURCECORESHARED_CCTOR_OFFSET UNITYSDK_OFFSET(0x203FEFB0)
-#define CYSHARP_THREADING_TASKS_UNITASKCOMPLETIONSOURCECORESHARED_COMPLETIONSENTINEL_OFFSET UNITYSDK_OFFSET(0x203FEF60)
+#define CYSHARP_THREADING_TASKS_UNITASKCOMPLETIONSOURCECORESHARED_CCTOR_OFFSET UNITYSDK_OFFSET(0x212F6DA0)
+#define CYSHARP_THREADING_TASKS_UNITASKCOMPLETIONSOURCECORESHARED_COMPLETIONSENTINEL_OFFSET UNITYSDK_OFFSET(0x212F6D50)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskCompletionSourceCoreShared_TypeDefinitionIndex = 39323;
+	inline static constexpr unsigned int UniTaskCompletionSourceCoreShared_TypeDefinitionIndex = 39982;
 
 	class UniTaskCompletionSourceCoreShared : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::System::Object*>** StaticGet_s_sentinel()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "UniTaskCompletionSourceCoreShared")->GetStaticField(0x390C0);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "UniTaskCompletionSourceCoreShared")->GetStaticField(0xE3B0);
 		}
 
 		static ::System::Void _cctor()

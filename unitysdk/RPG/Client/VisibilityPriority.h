@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VisibilityPriority_TypeDefinitionIndex = 63568;
+	inline static constexpr unsigned int VisibilityPriority_TypeDefinitionIndex = 64746;
 
 	enum class VisibilityPriority : ::System::Int32
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CBJGEAAOCHA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE17390)
+#define CBJGEAAOCHA_CTOR_OFFSET UNITYSDK_OFFSET(0xD7D00A0)
 
-inline static constexpr unsigned int CBJGEAAOCHA_TypeDefinitionIndex = 78388;
+inline static constexpr unsigned int CBJGEAAOCHA_TypeDefinitionIndex = 79633;
 
 	class CBJGEAAOCHA : public ::System::Object
 	{

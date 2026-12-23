@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/Client/TextID.h"
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
@@ -10,13 +10,13 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Text { class StringBuilder; }
 
-#define HOGDGHNFGFP_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0x16D55D30)
-#define HOGDGHNFGFP_CMEBBDJBEMO_OFFSET UNITYSDK_OFFSET(0x16D56790)
-#define HOGDGHNFGFP_CTOR_OFFSET UNITYSDK_OFFSET(0x16D570C0)
-#define HOGDGHNFGFP_GDIJGGAMELB_OFFSET UNITYSDK_OFFSET(0x16D56CC0)
-#define HOGDGHNFGFP_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x16D55CE0)
+#define HOGDGHNFGFP_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0x17896DD0)
+#define HOGDGHNFGFP_CMEBBDJBEMO_OFFSET UNITYSDK_OFFSET(0x17897830)
+#define HOGDGHNFGFP_CTOR_OFFSET UNITYSDK_OFFSET(0x17898190)
+#define HOGDGHNFGFP_GDIJGGAMELB_OFFSET UNITYSDK_OFFSET(0x17897D60)
+#define HOGDGHNFGFP_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x17896D80)
 
-inline static constexpr unsigned int HOGDGHNFGFP_TypeDefinitionIndex = 75497;
+inline static constexpr unsigned int HOGDGHNFGFP_TypeDefinitionIndex = 76731;
 
 	class HOGDGHNFGFP : public ::System::Object
 	{
@@ -36,9 +36,9 @@ inline static constexpr unsigned int HOGDGHNFGFP_TypeDefinitionIndex = 75497;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HOGDGHNFGFP_JBIOGKPHKKC_OFFSET))(this);
 		}
 
-		::System::Object* BEJAJNEFHIB(::System::String* a1, ::DMGLFMNEJGL* a2)
+		::System::Object* BEJAJNEFHIB(::System::String* a1, ::RPG::Client::ITextProcessorContextProvider* a2)
 		{
-			return ((::System::Object*(*)(::PVOID, ::System::String*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + HOGDGHNFGFP_BEJAJNEFHIB_OFFSET))(this, a1, a2);
+			return ((::System::Object*(*)(::PVOID, ::System::String*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + HOGDGHNFGFP_BEJAJNEFHIB_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void CMEBBDJBEMO()

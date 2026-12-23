@@ -4,14 +4,13 @@
 namespace RPG::Client { class GridFightEquipItemData; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKUTILS___C__DISPLAYCLASS9_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF1FE0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKUTILS___C__DISPLAYCLASS9_1__ISALLEQUIPGOT_B__0_OFFSET UNITYSDK_OFFSET(0xDAF2740)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKUTILS___C__DISPLAYCLASS9_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE47B840)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKUTILS___C__DISPLAYCLASS9_1__ISALLEQUIPGOT_B__0_OFFSET UNITYSDK_OFFSET(0xE47BFB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipTrackUtils___c__DisplayClass9_1_TypeDefinitionIndex = 67120;
+	inline static constexpr unsigned int GridFightEquipTrackUtils___c__DisplayClass9_1_TypeDefinitionIndex = 68312;
 
-	template <typename T>
 	class GridFightEquipTrackUtils___c__DisplayClass9_1 : public ::System::Object
 	{
 	public:

@@ -11,72 +11,72 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Reflection { class MethodInfo; }
 namespace System::Reflection { class ParameterInfo; }
 
-#define IFIX_CORE_GENERICDELEGATEFACTORY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB46D10)
-#define IFIX_CORE_GENERICDELEGATEFACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0x1CB45BF0)
-#define IFIX_CORE_GENERICDELEGATEFACTORY_PREVENTSTRIPPING_OFFSET UNITYSDK_OFFSET(0x1CB45AA0)
-#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__0_OFFSET UNITYSDK_OFFSET(0x1CB46DD0)
-#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__1_OFFSET UNITYSDK_OFFSET(0x1CB46E90)
-#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__2_OFFSET UNITYSDK_OFFSET(0x1CB46F20)
-#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__3_OFFSET UNITYSDK_OFFSET(0x1CB46FE0)
-#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__4_OFFSET UNITYSDK_OFFSET(0x1CB47070)
-#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__5_OFFSET UNITYSDK_OFFSET(0x1CB47290)
-#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__6_OFFSET UNITYSDK_OFFSET(0x1CB472A0)
+#define IFIX_CORE_GENERICDELEGATEFACTORY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D962340)
+#define IFIX_CORE_GENERICDELEGATEFACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0x1D961220)
+#define IFIX_CORE_GENERICDELEGATEFACTORY_PREVENTSTRIPPING_OFFSET UNITYSDK_OFFSET(0x1D9610D0)
+#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__0_OFFSET UNITYSDK_OFFSET(0x1D962400)
+#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__1_OFFSET UNITYSDK_OFFSET(0x1D9624C0)
+#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__2_OFFSET UNITYSDK_OFFSET(0x1D962550)
+#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__3_OFFSET UNITYSDK_OFFSET(0x1D962610)
+#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__4_OFFSET UNITYSDK_OFFSET(0x1D9626A0)
+#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__5_OFFSET UNITYSDK_OFFSET(0x1D9628C0)
+#define IFIX_CORE_GENERICDELEGATEFACTORY__CREATE_M__6_OFFSET UNITYSDK_OFFSET(0x1D9628D0)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int GenericDelegateFactory_TypeDefinitionIndex = 7129;
+	inline static constexpr unsigned int GenericDelegateFactory_TypeDefinitionIndex = 7142;
 
 	class GenericDelegateFactory : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Type*>** StaticGet___f__am_cache6()
+		static ::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Boolean>** StaticGet___f__am_cache4()
 		{
-			return (::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Type*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4C0);
-		}
-
-		static ::System::Func_2<::IFix::Core::GenericDelegate*, ::System::Delegate*>** StaticGet___f__am_cache5()
-		{
-			return (::System::Func_2<::IFix::Core::GenericDelegate*, ::System::Delegate*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4C8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::IFix::Core::GenericDelegate*, ::System::Delegate*>*>** StaticGet_genericDelegateCreatorCache()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::IFix::Core::GenericDelegate*, ::System::Delegate*>*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4D0);
-		}
-
-		static ::System::Func_2<::System::Reflection::MethodInfo*, ::System::Int32>** StaticGet___f__am_cache1()
-		{
-			return (::System::Func_2<::System::Reflection::MethodInfo*, ::System::Int32>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4D8);
+			return (::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Boolean>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4C0);
 		}
 
 		static ::System::Func_2<::System::Reflection::MethodInfo*, ::System::Int32>** StaticGet___f__am_cache3()
 		{
-			return (::System::Func_2<::System::Reflection::MethodInfo*, ::System::Int32>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4E0);
-		}
-
-		static ::Il2CppArray<::System::Reflection::MethodInfo*>** StaticGet_genericAction()
-		{
-			return (::Il2CppArray<::System::Reflection::MethodInfo*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4E8);
-		}
-
-		static ::System::Func_2<::System::Reflection::MethodInfo*, ::System::Boolean>** StaticGet___f__am_cache0()
-		{
-			return (::System::Func_2<::System::Reflection::MethodInfo*, ::System::Boolean>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4F0);
-		}
-
-		static ::System::Func_2<::System::Reflection::MethodInfo*, ::System::Boolean>** StaticGet___f__am_cache2()
-		{
-			return (::System::Func_2<::System::Reflection::MethodInfo*, ::System::Boolean>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4F8);
+			return (::System::Func_2<::System::Reflection::MethodInfo*, ::System::Int32>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4C8);
 		}
 
 		static ::Il2CppArray<::System::Reflection::MethodInfo*>** StaticGet_genericFunc()
 		{
-			return (::Il2CppArray<::System::Reflection::MethodInfo*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x500);
+			return (::Il2CppArray<::System::Reflection::MethodInfo*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4D0);
 		}
 
-		static ::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Boolean>** StaticGet___f__am_cache4()
+		static ::System::Func_2<::System::Reflection::MethodInfo*, ::System::Boolean>** StaticGet___f__am_cache0()
 		{
-			return (::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Boolean>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x508);
+			return (::System::Func_2<::System::Reflection::MethodInfo*, ::System::Boolean>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4D8);
+		}
+
+		static ::Il2CppArray<::System::Reflection::MethodInfo*>** StaticGet_genericAction()
+		{
+			return (::Il2CppArray<::System::Reflection::MethodInfo*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4E0);
+		}
+
+		static ::System::Func_2<::IFix::Core::GenericDelegate*, ::System::Delegate*>** StaticGet___f__am_cache5()
+		{
+			return (::System::Func_2<::IFix::Core::GenericDelegate*, ::System::Delegate*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4E8);
+		}
+
+		static ::System::Func_2<::System::Reflection::MethodInfo*, ::System::Boolean>** StaticGet___f__am_cache2()
+		{
+			return (::System::Func_2<::System::Reflection::MethodInfo*, ::System::Boolean>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4F0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::IFix::Core::GenericDelegate*, ::System::Delegate*>*>** StaticGet_genericDelegateCreatorCache()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_2<::IFix::Core::GenericDelegate*, ::System::Delegate*>*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x4F8);
+		}
+
+		static ::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Type*>** StaticGet___f__am_cache6()
+		{
+			return (::System::Func_2<::System::Reflection::ParameterInfo*, ::System::Type*>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x500);
+		}
+
+		static ::System::Func_2<::System::Reflection::MethodInfo*, ::System::Int32>** StaticGet___f__am_cache1()
+		{
+			return (::System::Func_2<::System::Reflection::MethodInfo*, ::System::Int32>**)UnitySDK::FromName("IFix.Core", "GenericDelegateFactory")->GetStaticField(0x508);
 		}
 
 		static ::System::Void _cctor()

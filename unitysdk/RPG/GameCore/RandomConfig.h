@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RANDOMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB83960)
-#define RPG_GAMECORE_RANDOMCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB839F0)
-#define RPG_GAMECORE_RANDOMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB838A0)
+#define RPG_GAMECORE_RANDOMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5B7D0)
+#define RPG_GAMECORE_RANDOMCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA5B860)
+#define RPG_GAMECORE_RANDOMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA5B710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RandomConfig_TypeDefinitionIndex = 24236;
+	inline static constexpr unsigned int RandomConfig_TypeDefinitionIndex = 24886;
 
 	class RandomConfig : public ::RPG::GameCore::CompositeConfig
 	{

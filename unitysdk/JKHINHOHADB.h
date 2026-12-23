@@ -4,11 +4,11 @@ namespace RPG::GameCore { class AdvEnableTrigger; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JKHINHOHADB_CMMJFAELBKE_OFFSET UNITYSDK_OFFSET(0xBA44FF0)
-#define JKHINHOHADB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA44FC0)
-#define JKHINHOHADB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA45190)
+#define JKHINHOHADB_CMMJFAELBKE_OFFSET UNITYSDK_OFFSET(0xC131CE0)
+#define JKHINHOHADB_CTOR_OFFSET UNITYSDK_OFFSET(0xC131CB0)
+#define JKHINHOHADB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC131E80)
 
-inline static constexpr unsigned int JKHINHOHADB_TypeDefinitionIndex = 53462;
+inline static constexpr unsigned int JKHINHOHADB_TypeDefinitionIndex = 54575;
 
 	class JKHINHOHADB
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvPlayerEnterAlertDeviceTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GMIMODOENIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16A55410)
-#define GMIMODOENIJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A55440)
+#define GMIMODOENIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x175725F0)
+#define GMIMODOENIJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17572620)
 
-inline static constexpr unsigned int GMIMODOENIJ_TypeDefinitionIndex = 53574;
+inline static constexpr unsigned int GMIMODOENIJ_TypeDefinitionIndex = 54687;
 
 	class GMIMODOENIJ
 	{

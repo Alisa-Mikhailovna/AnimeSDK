@@ -7,19 +7,19 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JOEHFJMCKLA_ACFOGLDEKHM_OFFSET UNITYSDK_OFFSET(0xBACBCA0)
-#define JOEHFJMCKLA_CTOR_OFFSET UNITYSDK_OFFSET(0xBACB630)
-#define JOEHFJMCKLA_ENJKFNCJBNG_OFFSET UNITYSDK_OFFSET(0xBACBC40)
-#define JOEHFJMCKLA_GET_TRIALAVATARS_OFFSET UNITYSDK_OFFSET(0xBACBC30)
-#define JOEHFJMCKLA_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xBACBEB0)
+#define JOEHFJMCKLA_ACFOGLDEKHM_OFFSET UNITYSDK_OFFSET(0xC1BCBE0)
+#define JOEHFJMCKLA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BC570)
+#define JOEHFJMCKLA_ENJKFNCJBNG_OFFSET UNITYSDK_OFFSET(0xC1BCB80)
+#define JOEHFJMCKLA_GET_TRIALAVATARS_OFFSET UNITYSDK_OFFSET(0xC1BCB70)
+#define JOEHFJMCKLA_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xC1BCDF0)
 
-inline static constexpr unsigned int JOEHFJMCKLA_TypeDefinitionIndex = 84851;
+inline static constexpr unsigned int JOEHFJMCKLA_TypeDefinitionIndex = 87523;
 
 	class JOEHFJMCKLA : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IReadOnlyList_1<::RPG::AvatarSystem::IAvatar*>* _TrialAvatars_k__BackingField; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::AvatarSystem::IAvatar*>* INDIHCIOMKL; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::AvatarSystem::IAvatar*>* INDIHCIOMKL; // 0x10
+		::System::Collections::Generic::IReadOnlyList_1<::RPG::AvatarSystem::IAvatar*>* _TrialAvatars_k__BackingField; // 0x18
 		::System::Collections::Generic::List_1<::RPG::AvatarSystem::IAvatar*>* ACCBLIEJOJN; // 0x20
 		::System::Void _ctor(::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>* a1)
 		{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ABBHAALIBAH_TypeDefinitionIndex = 25858;
+inline static constexpr unsigned int ABBHAALIBAH_TypeDefinitionIndex = 26516;
 
 	enum class ABBHAALIBAH : ::System::Int32
 	{

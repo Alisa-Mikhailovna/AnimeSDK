@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SkipTriggerSound; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ANCFCMDDPHL_CTOR_OFFSET UNITYSDK_OFFSET(0x166FA5E0)
-#define ANCFCMDDPHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166FA610)
+#define ANCFCMDDPHL_CTOR_OFFSET UNITYSDK_OFFSET(0x170AE8D0)
+#define ANCFCMDDPHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170AE900)
 
-inline static constexpr unsigned int ANCFCMDDPHL_TypeDefinitionIndex = 57679;
+inline static constexpr unsigned int ANCFCMDDPHL_TypeDefinitionIndex = 58810;
 
 	class ANCFCMDDPHL
 	{

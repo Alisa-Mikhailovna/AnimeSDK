@@ -5,29 +5,29 @@ namespace RPG::Client { class ExpeditionBattleTeam; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define BAIBJGAMDAI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16CEFDB0)
-#define BAIBJGAMDAI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16CEFDF0)
-#define BAIBJGAMDAI___C__GETTEAMMEMBERCOUNTMAP_B__35_0_OFFSET UNITYSDK_OFFSET(0x16CEFE00)
-#define BAIBJGAMDAI___C__GETTEAMMEMBERCOUNTMAP_B__35_1_OFFSET UNITYSDK_OFFSET(0x16CEFE20)
+#define BAIBJGAMDAI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1794D4A0)
+#define BAIBJGAMDAI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1794D4E0)
+#define BAIBJGAMDAI___C__GETTEAMMEMBERCOUNTMAP_B__35_0_OFFSET UNITYSDK_OFFSET(0x1794D4F0)
+#define BAIBJGAMDAI___C__GETTEAMMEMBERCOUNTMAP_B__35_1_OFFSET UNITYSDK_OFFSET(0x1794D510)
 
-inline static constexpr unsigned int BAIBJGAMDAI___c_TypeDefinitionIndex = 65322;
+inline static constexpr unsigned int BAIBJGAMDAI___c_TypeDefinitionIndex = 66506;
 
 	class BAIBJGAMDAI___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65A20);
-		}
-
 		static ::System::Func_2<::RPG::Client::ExpeditionBattleTeam*, ::System::UInt32>** StaticGet___9__35_0()
 		{
-			return (::System::Func_2<::RPG::Client::ExpeditionBattleTeam*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65A28);
+			return (::System::Func_2<::RPG::Client::ExpeditionBattleTeam*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x461C0);
 		}
 
 		static ::System::Func_2<::RPG::Client::ExpeditionBattleTeam*, ::System::UInt32>** StaticGet___9__35_1()
 		{
-			return (::System::Func_2<::RPG::Client::ExpeditionBattleTeam*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65A30);
+			return (::System::Func_2<::RPG::Client::ExpeditionBattleTeam*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x461C8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x461D0);
 		}
 
 		static ::System::Void _cctor()

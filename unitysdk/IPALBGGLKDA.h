@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/Match3/Match3GameState.h"
 #include "unitysdk/System/Object.h"
 
-#define IPALBGGLKDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD50A60)
+#define IPALBGGLKDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC9A60)
 
-inline static constexpr unsigned int IPALBGGLKDA_TypeDefinitionIndex = 43216;
+inline static constexpr unsigned int IPALBGGLKDA_TypeDefinitionIndex = 43864;
 
 	class IPALBGGLKDA : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define RPG_CUSTOMRP_RPUTILITY___C__DISPLAYCLASS129_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE12460)
-#define RPG_CUSTOMRP_RPUTILITY___C__DISPLAYCLASS129_0__GETASSEMBLYTYPE_B__0_OFFSET UNITYSDK_OFFSET(0x1DE12AC0)
+#define RPG_CUSTOMRP_RPUTILITY___C__DISPLAYCLASS129_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC79FD0)
+#define RPG_CUSTOMRP_RPUTILITY___C__DISPLAYCLASS129_0__GETASSEMBLYTYPE_B__0_OFFSET UNITYSDK_OFFSET(0x1EC7A620)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPUtility___c__DisplayClass129_0_TypeDefinitionIndex = 38829;
+	inline static constexpr unsigned int RPUtility___c__DisplayClass129_0_TypeDefinitionIndex = 39488;
 
 	class RPUtility___c__DisplayClass129_0 : public ::System::Object
 	{

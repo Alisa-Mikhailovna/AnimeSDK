@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int BiliBiliInitCode_TypeDefinitionIndex = 9325;
+	inline static constexpr unsigned int BiliBiliInitCode_TypeDefinitionIndex = 9441;
 
 	enum class BiliBiliInitCode : ::System::Int32
 	{

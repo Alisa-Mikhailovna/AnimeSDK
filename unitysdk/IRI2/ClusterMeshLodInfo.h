@@ -4,7 +4,7 @@
 
 namespace IRI2
 {
-	inline static constexpr unsigned int ClusterMeshLodInfo_TypeDefinitionIndex = 50740;
+	inline static constexpr unsigned int ClusterMeshLodInfo_TypeDefinitionIndex = 51597;
 
 	struct alignas(8) ClusterMeshLodInfo
 	{

@@ -6,7 +6,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FullBodyBipedChainBlender_1_TypeDefinitionIndex = 70544;
+	inline static constexpr unsigned int FullBodyBipedChainBlender_1_TypeDefinitionIndex = 71746;
 
 	template <typename T>
 	class FullBodyBipedChainBlender_1 : public ::System::Object

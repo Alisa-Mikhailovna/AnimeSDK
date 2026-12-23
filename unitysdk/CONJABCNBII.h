@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ModifyMazePuzzleChallenge; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CONJABCNBII_CTOR_OFFSET UNITYSDK_OFFSET(0xE60D090)
-#define CONJABCNBII_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE60D0A0)
-#define CONJABCNBII_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE60D0E0)
-#define CONJABCNBII_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xE60D3C0)
-#define CONJABCNBII_TICK_OFFSET UNITYSDK_OFFSET(0xE60D410)
+#define CONJABCNBII_CTOR_OFFSET UNITYSDK_OFFSET(0xF2EF520)
+#define CONJABCNBII_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF2EF530)
+#define CONJABCNBII_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF2EF570)
+#define CONJABCNBII_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF2EF850)
+#define CONJABCNBII_TICK_OFFSET UNITYSDK_OFFSET(0xF2EF8A0)
 
-inline static constexpr unsigned int CONJABCNBII_TypeDefinitionIndex = 54188;
+inline static constexpr unsigned int CONJABCNBII_TypeDefinitionIndex = 55317;
 
 	class CONJABCNBII : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ModifyMazePuzzleChallenge* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ModifyMazePuzzleChallenge* OFKGLJOAMLD; // 0x20
 		::System::UInt32 DNCPEJNPCBC; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ModifyMazePuzzleChallenge* a2)
 		{

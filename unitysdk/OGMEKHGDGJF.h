@@ -6,22 +6,21 @@
 class IDDAAPNDMJC;
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define OGMEKHGDGJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC713F20)
+#define OGMEKHGDGJF_CTOR_OFFSET UNITYSDK_OFFSET(0xCF3A9C0)
 
-inline static constexpr unsigned int OGMEKHGDGJF_TypeDefinitionIndex = 58983;
+inline static constexpr unsigned int OGMEKHGDGJF_TypeDefinitionIndex = 60114;
 
 	class OGMEKHGDGJF : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::TurnBasedModifierInstance* MIAJNJNECOG; // 0x10
 		::IDDAAPNDMJC* PGOOCHNOKBH; // 0x18
-		::System::Int32 JEADKAFLEAH; // 0x20
-		::RPG::GameCore::StanceMode FCGFFAJIBKA; // 0x24
-		::System::Int32 PKICDFAEPKE; // 0x28
-		::System::Byte _padding0[0x4];
-		::RPG::GameCore::FixPoint JBDEGMONPNP; // 0x30
-		::RPG::GameCore::FixPoint MBACHJJGMCI; // 0x38
-		::RPG::GameCore::FixPoint MDAIMLBJFAD; // 0x40
+		::RPG::GameCore::FixPoint MBACHJJGMCI; // 0x20
+		::RPG::GameCore::FixPoint JBDEGMONPNP; // 0x28
+		::RPG::GameCore::FixPoint MDAIMLBJFAD; // 0x30
+		::System::Int32 PKICDFAEPKE; // 0x38
+		::System::Int32 JEADKAFLEAH; // 0x3C
+		::RPG::GameCore::StanceMode FCGFFAJIBKA; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OGMEKHGDGJF_CTOR_OFFSET))(this);

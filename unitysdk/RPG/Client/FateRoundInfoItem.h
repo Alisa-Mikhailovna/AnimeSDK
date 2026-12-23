@@ -6,36 +6,36 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_FATEROUNDINFOITEM_CCTOR_OFFSET UNITYSDK_OFFSET(0xD953200)
-#define RPG_CLIENT_FATEROUNDINFOITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD952ED0)
-#define RPG_CLIENT_FATEROUNDINFOITEM_GET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xD953160)
-#define RPG_CLIENT_FATEROUNDINFOITEM_GET_NUMTEXT_OFFSET UNITYSDK_OFFSET(0xD953030)
-#define RPG_CLIENT_FATEROUNDINFOITEM_GET_ROUNDINDEX_OFFSET UNITYSDK_OFFSET(0xD952EE0)
-#define RPG_CLIENT_FATEROUNDINFOITEM_GET_ROUNDTYPETEXT_OFFSET UNITYSDK_OFFSET(0xD952F60)
-#define RPG_CLIENT_FATEROUNDINFOITEM_GET_ROUNDTYPE_OFFSET UNITYSDK_OFFSET(0xD952F20)
+#define RPG_CLIENT_FATEROUNDINFOITEM_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2DD8D0)
+#define RPG_CLIENT_FATEROUNDINFOITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE2DD5A0)
+#define RPG_CLIENT_FATEROUNDINFOITEM_GET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xE2DD830)
+#define RPG_CLIENT_FATEROUNDINFOITEM_GET_NUMTEXT_OFFSET UNITYSDK_OFFSET(0xE2DD700)
+#define RPG_CLIENT_FATEROUNDINFOITEM_GET_ROUNDINDEX_OFFSET UNITYSDK_OFFSET(0xE2DD5B0)
+#define RPG_CLIENT_FATEROUNDINFOITEM_GET_ROUNDTYPETEXT_OFFSET UNITYSDK_OFFSET(0xE2DD630)
+#define RPG_CLIENT_FATEROUNDINFOITEM_GET_ROUNDTYPE_OFFSET UNITYSDK_OFFSET(0xE2DD5F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateRoundInfoItem_TypeDefinitionIndex = 65560;
+	inline static constexpr unsigned int FateRoundInfoItem_TypeDefinitionIndex = 66748;
 
 	class FateRoundInfoItem : public ::System::Object
 	{
 	public:
 		::System::UInt32 _RoundIndex; // 0x10
 		::RPG::GameCore::FateRoundType _RoundType; // 0x14
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRoundType, ::System::String*>** StaticGet__RoundType2Icon()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRoundType, ::System::String*>**)UnitySDK::FromName("RPG.Client", "FateRoundInfoItem")->GetStaticField(0x65B10);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::TextID>** StaticGet__Index2NumText()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::TextID>**)UnitySDK::FromName("RPG.Client", "FateRoundInfoItem")->GetStaticField(0x65B18);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::TextID>**)UnitySDK::FromName("RPG.Client", "FateRoundInfoItem")->GetStaticField(0x64060);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRoundType, ::System::String*>** StaticGet__RoundType2Icon()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRoundType, ::System::String*>**)UnitySDK::FromName("RPG.Client", "FateRoundInfoItem")->GetStaticField(0x64068);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRoundType, ::RPG::Client::TextID>** StaticGet__RoundType2Text()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRoundType, ::RPG::Client::TextID>**)UnitySDK::FromName("RPG.Client", "FateRoundInfoItem")->GetStaticField(0x65B20);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRoundType, ::RPG::Client::TextID>**)UnitySDK::FromName("RPG.Client", "FateRoundInfoItem")->GetStaticField(0x64070);
 		}
 
 		::System::Void _ctor(::System::UInt32 a1, ::RPG::GameCore::FateRoundType a2)

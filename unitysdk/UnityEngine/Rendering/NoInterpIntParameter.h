@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_RENDERING_NOINTERPINTPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x20576400)
+#define UNITYENGINE_RENDERING_NOINTERPINTPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2146D950)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int NoInterpIntParameter_TypeDefinitionIndex = 36554;
+	inline static constexpr unsigned int NoInterpIntParameter_TypeDefinitionIndex = 37312;
 
 	class NoInterpIntParameter
 	{

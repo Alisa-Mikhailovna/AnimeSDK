@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/PamActionType.h"
 #include "unitysdk/RPG/GameCore/PamPlaceType.h"
 
-inline static constexpr unsigned int AKMDNONDDEL_TypeDefinitionIndex = 68366;
+inline static constexpr unsigned int AKMDNONDDEL_TypeDefinitionIndex = 69558;
 
 	struct alignas(4) AKMDNONDDEL
 	{

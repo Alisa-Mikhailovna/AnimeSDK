@@ -5,17 +5,17 @@
 class FPNHGPEICOG;
 namespace System { class Object; }
 
-#define KLILIMIBADI_CCTOR_OFFSET UNITYSDK_OFFSET(0xBD762B0)
-#define KLILIMIBADI_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0xBD75D90)
+#define KLILIMIBADI_CCTOR_OFFSET UNITYSDK_OFFSET(0xC4797B0)
+#define KLILIMIBADI_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0xC479290)
 
-inline static constexpr unsigned int KLILIMIBADI_TypeDefinitionIndex = 54842;
+inline static constexpr unsigned int KLILIMIBADI_TypeDefinitionIndex = 55971;
 
 	class KLILIMIBADI : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet_DAEHJGBBOFI()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "KLILIMIBADI")->GetStaticField(0x555E0);
+			return (::System::Object**)UnitySDK::FromName("", "KLILIMIBADI")->GetStaticField(0x42670);
 		}
 
 		static ::System::Void _cctor()

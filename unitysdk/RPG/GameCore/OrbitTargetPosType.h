@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OrbitTargetPosType_TypeDefinitionIndex = 25139;
+	inline static constexpr unsigned int OrbitTargetPosType_TypeDefinitionIndex = 25796;
 
 	enum class OrbitTargetPosType : ::System::Int32
 	{

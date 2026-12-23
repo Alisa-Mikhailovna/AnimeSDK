@@ -6,18 +6,18 @@ class GLLIPCNMDBO;
 class HGJFHGEPFPP;
 class JMPDHEIBHPL;
 
-#define JMPDHEIBHPL_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA9F020)
-#define JMPDHEIBHPL_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9F010)
-#define JMPDHEIBHPL_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xBA9EE30)
+#define JMPDHEIBHPL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC18FBA0)
+#define JMPDHEIBHPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC18FB90)
+#define JMPDHEIBHPL_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC18F9B0)
 
-inline static constexpr unsigned int JMPDHEIBHPL_TypeDefinitionIndex = 79632;
+inline static constexpr unsigned int JMPDHEIBHPL_TypeDefinitionIndex = 81213;
 
 	class JMPDHEIBHPL : public ::System::Object
 	{
 	public:
 		static ::JMPDHEIBHPL** StaticGet_FMJPMFEDIJL()
 		{
-			return (::JMPDHEIBHPL**)UnitySDK::FromName("", "JMPDHEIBHPL")->GetStaticField(0x179C0);
+			return (::JMPDHEIBHPL**)UnitySDK::FromName("", "JMPDHEIBHPL")->GetStaticField(0xF4A0);
 		}
 
 		::System::Void _ctor()

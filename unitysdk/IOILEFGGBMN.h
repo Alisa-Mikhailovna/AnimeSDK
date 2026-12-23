@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class KGIBAGMFENA;
 
-#define IOILEFGGBMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD50A10)
+#define IOILEFGGBMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC9A10)
 
-inline static constexpr unsigned int IOILEFGGBMN_TypeDefinitionIndex = 44183;
+inline static constexpr unsigned int IOILEFGGBMN_TypeDefinitionIndex = 44841;
 
 	class IOILEFGGBMN : public ::System::Object
 	{

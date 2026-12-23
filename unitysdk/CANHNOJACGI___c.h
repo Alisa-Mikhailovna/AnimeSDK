@@ -4,18 +4,18 @@
 class CANHNOJACGI;
 namespace System { class Object; }
 
-#define CANHNOJACGI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F322F60)
-#define CANHNOJACGI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F322FA0)
-#define CANHNOJACGI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F322FB0)
+#define CANHNOJACGI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201F04B0)
+#define CANHNOJACGI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201F04F0)
+#define CANHNOJACGI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x201F0500)
 
-inline static constexpr unsigned int CANHNOJACGI___c_TypeDefinitionIndex = 34652;
+inline static constexpr unsigned int CANHNOJACGI___c_TypeDefinitionIndex = 35410;
 
 	class CANHNOJACGI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58D30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E340);
 		}
 
 		static ::System::Void _cctor()

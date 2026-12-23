@@ -3,17 +3,17 @@
 #include "unitysdk/RPG/Client/LittleGame/DuelChimeraState.h"
 #include "unitysdk/System/Object.h"
 
-#define JJKIGLIJCPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD6F360)
+#define JJKIGLIJCPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE81B0)
 
-inline static constexpr unsigned int JJKIGLIJCPA_TypeDefinitionIndex = 42952;
+inline static constexpr unsigned int JJKIGLIJCPA_TypeDefinitionIndex = 43598;
 
 	class JJKIGLIJCPA : public ::System::Object
 	{
 	public:
 		::System::UInt32 PJNNPOKJEFD; // 0x10
 		::System::UInt32 PJJDMBCIBDM; // 0x14
-		::System::Int32 KKOHJJCHHCI; // 0x18
-		::RPG::Client::LittleGame::DuelChimeraState MEPFOEEGBEA; // 0x1C
+		::RPG::Client::LittleGame::DuelChimeraState MEPFOEEGBEA; // 0x18
+		::System::Int32 KKOHJJCHHCI; // 0x1C
 		::System::UInt32 GLADDBDMANG; // 0x20
 		::System::Void _ctor()
 		{

@@ -3,10 +3,10 @@
 class EPJLDNFONEE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BACADLKAHLM_CTOR_OFFSET UNITYSDK_OFFSET(0x16CDE760)
-#define BACADLKAHLM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16CDE790)
+#define BACADLKAHLM_CTOR_OFFSET UNITYSDK_OFFSET(0x176BA020)
+#define BACADLKAHLM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x176BA050)
 
-inline static constexpr unsigned int BACADLKAHLM_TypeDefinitionIndex = 56080;
+inline static constexpr unsigned int BACADLKAHLM_TypeDefinitionIndex = 57209;
 
 	class BACADLKAHLM
 	{

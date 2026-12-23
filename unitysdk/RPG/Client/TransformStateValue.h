@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_TRANSFORMSTATEVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xED7CC50)
+#define RPG_CLIENT_TRANSFORMSTATEVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xF7755D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TransformStateValue_TypeDefinitionIndex = 72991;
+	inline static constexpr unsigned int TransformStateValue_TypeDefinitionIndex = 74202;
 
 	class TransformStateValue : public ::RPG::Client::StateValueEntry
 	{

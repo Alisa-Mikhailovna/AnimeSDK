@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPamActionPhaseTalk; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GFFEKFLGJEC_CTOR_OFFSET UNITYSDK_OFFSET(0x169287F0)
-#define GFFEKFLGJEC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16928820)
+#define GFFEKFLGJEC_CTOR_OFFSET UNITYSDK_OFFSET(0x17478A60)
+#define GFFEKFLGJEC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17478A90)
 
-inline static constexpr unsigned int GFFEKFLGJEC_TypeDefinitionIndex = 54317;
+inline static constexpr unsigned int GFFEKFLGJEC_TypeDefinitionIndex = 55446;
 
 	class GFFEKFLGJEC
 	{

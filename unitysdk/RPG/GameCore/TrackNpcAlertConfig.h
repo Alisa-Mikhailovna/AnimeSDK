@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrackNpcAlertConfig; }
 namespace RPG::GameCore { class TrackNpcAlertValueConfig; }
 
-#define RPG_GAMECORE_TRACKNPCALERTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3D950)
-#define RPG_GAMECORE_TRACKNPCALERTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE3D870)
+#define RPG_GAMECORE_TRACKNPCALERTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE7900)
+#define RPG_GAMECORE_TRACKNPCALERTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE7820)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrackNpcAlertConfig_TypeDefinitionIndex = 22585;
+	inline static constexpr unsigned int TrackNpcAlertConfig_TypeDefinitionIndex = 23232;
 
 	class TrackNpcAlertConfig : public ::RPG::GameCore::JsonConfig
 	{

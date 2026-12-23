@@ -5,16 +5,16 @@
 class DJFOGDKHPKO;
 namespace System { class Object; }
 
-#define PMCOCHDJINJ_CLEAR_OFFSET UNITYSDK_OFFSET(0xCC45B10)
-#define PMCOCHDJINJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCC45B60)
+#define PMCOCHDJINJ_CLEAR_OFFSET UNITYSDK_OFFSET(0xD470990)
+#define PMCOCHDJINJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD4709E0)
 
-inline static constexpr unsigned int PMCOCHDJINJ_TypeDefinitionIndex = 55282;
+inline static constexpr unsigned int PMCOCHDJINJ_TypeDefinitionIndex = 56411;
 
 	class PMCOCHDJINJ : public ::System::Object
 	{
 	public:
-		::System::Object* NEEOLLJLEGA; // 0x10
-		::DJFOGDKHPKO* CHOFPMKEKGG; // 0x18
+		::DJFOGDKHPKO* CHOFPMKEKGG; // 0x10
+		::System::Object* NEEOLLJLEGA; // 0x18
 		::RPG::GameCore::RtLifeBindingType PPPOGKPOPBA; // 0x20
 		::System::Void _ctor()
 		{

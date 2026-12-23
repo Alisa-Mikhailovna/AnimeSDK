@@ -7,31 +7,31 @@ class PJJEJBLIDHH;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PJJEJBLIDHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5011C0)
-#define PJJEJBLIDHH_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1E5016D0)
-#define PJJEJBLIDHH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5011D0)
-#define PJJEJBLIDHH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E501180)
+#define PJJEJBLIDHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F399F00)
+#define PJJEJBLIDHH_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1F39A410)
+#define PJJEJBLIDHH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F399F10)
+#define PJJEJBLIDHH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F399EC0)
 
-inline static constexpr unsigned int PJJEJBLIDHH_TypeDefinitionIndex = 22942;
+inline static constexpr unsigned int PJJEJBLIDHH_TypeDefinitionIndex = 23590;
 
 	class PJJEJBLIDHH : public ::RPG::GameCore::SetDynamicValueBase
 	{
 	public:
-		::System::String* FJJLDLJLPOG; // 0x18
-		::System::String* AGKOACAIOLC; // 0x20
-		::System::String* OBAOKPAKMJH; // 0x28
-		::System::String* LHHGLFEBLOP; // 0x30
-		::System::String* IDNAOKPDKGO; // 0x38
-		::System::String* BEKIDHJAPCK; // 0x40
-		::System::String* JONILGEFMHE; // 0x48
-		::System::String* KNJHFPCBCEK; // 0x50
-		::System::String* POHMMGAGLDE; // 0x58
-		::System::String* JAEJPNNEJBI; // 0x60
-		::System::String* HDANOJDJMKF; // 0x68
-		::System::Boolean CAACKHBBECO; // 0x70
-		::System::Boolean GMKILIONLJM; // 0x71
+		::System::String* JONILGEFMHE; // 0x18
+		::System::String* KNJHFPCBCEK; // 0x20
+		::System::String* FJJLDLJLPOG; // 0x28
+		::System::String* POHMMGAGLDE; // 0x30
+		::System::String* LHHGLFEBLOP; // 0x38
+		::System::String* HDANOJDJMKF; // 0x40
+		::System::String* AGKOACAIOLC; // 0x48
+		::System::String* JAEJPNNEJBI; // 0x50
+		::System::String* OBAOKPAKMJH; // 0x58
+		::System::String* IDNAOKPDKGO; // 0x60
+		::System::String* BEKIDHJAPCK; // 0x68
+		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x70
+		::System::Boolean CAACKHBBECO; // 0x74
+		::System::Boolean GMKILIONLJM; // 0x75
 		::System::Byte _padding0[0x2];
-		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x74
 		::System::UInt32 BNCKFPAGOMF; // 0x78
 		::System::Void _ctor()
 		{

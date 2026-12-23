@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-inline static constexpr unsigned int DIBGJNBGOBG_TypeDefinitionIndex = 45345;
+inline static constexpr unsigned int DIBGJNBGOBG_TypeDefinitionIndex = 46169;
 
 	class DIBGJNBGOBG : public ::System::Object
 	{

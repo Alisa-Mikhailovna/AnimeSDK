@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComicDessertForumPostRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_COMICDESSERTFORUMPOSTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DC7B0)
-#define RPG_GAMECORE_COMICDESSERTFORUMPOSTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7DC290)
+#define RPG_GAMECORE_COMICDESSERTFORUMPOSTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69C260)
+#define RPG_GAMECORE_COMICDESSERTFORUMPOSTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F69BD40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertForumPostRow_TypeDefinitionIndex = 11237;
+	inline static constexpr unsigned int ComicDessertForumPostRow_TypeDefinitionIndex = 11569;
 
 	class ComicDessertForumPostRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* CommentIDList; // 0x10
-		::System::String* PosterIconPath; // 0x18
-		::System::String* PostPicPath; // 0x20
-		::RPG::Client::TextID PlayerComment2; // 0x28
-		::System::UInt32 PlayerComment1ID; // 0x38
-		::System::UInt32 PlayerComment2ID; // 0x3C
-		::RPG::Client::TextID PosterName; // 0x40
-		::RPG::Client::TextID PlayerComment1; // 0x50
-		::RPG::Client::TextID PostTitle; // 0x60
+		::System::String* PostPicPath; // 0x18
+		::System::String* PosterIconPath; // 0x20
+		::RPG::Client::TextID PosterName; // 0x28
+		::RPG::Client::TextID PlayerComment1; // 0x38
+		::RPG::Client::TextID PostTitle; // 0x48
+		::System::UInt32 PlayerComment1ID; // 0x58
+		::System::UInt32 PlayerComment2ID; // 0x5C
+		::RPG::Client::TextID PlayerComment2; // 0x60
 		::System::UInt32 ID; // 0x70
 		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID PostContent; // 0x78

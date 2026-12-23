@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TalkSentenceMultiVoiceRow; }
 
-#define RPG_GAMECORE_TALKSENTENCEMULTIVOICEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE08260)
-#define RPG_GAMECORE_TALKSENTENCEMULTIVOICEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE07890)
+#define RPG_GAMECORE_TALKSENTENCEMULTIVOICEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCB1FC0)
+#define RPG_GAMECORE_TALKSENTENCEMULTIVOICEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCB15F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TalkSentenceMultiVoiceRow_TypeDefinitionIndex = 15380;
+	inline static constexpr unsigned int TalkSentenceMultiVoiceRow_TypeDefinitionIndex = 15750;
 
 	class TalkSentenceMultiVoiceRow : public ::System::Object
 	{

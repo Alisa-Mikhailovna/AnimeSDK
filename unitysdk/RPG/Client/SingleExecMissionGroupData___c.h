@@ -5,25 +5,25 @@ namespace RPG::Client { class SubMissionData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_SINGLEEXECMISSIONGROUPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB4D0B0)
-#define RPG_CLIENT_SINGLEEXECMISSIONGROUPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEB4D0E0)
-#define RPG_CLIENT_SINGLEEXECMISSIONGROUPDATA___C__ADDSUBMISSION_B__1_0_OFFSET UNITYSDK_OFFSET(0xEB4D0F0)
+#define RPG_CLIENT_SINGLEEXECMISSIONGROUPDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF504E90)
+#define RPG_CLIENT_SINGLEEXECMISSIONGROUPDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF504EC0)
+#define RPG_CLIENT_SINGLEEXECMISSIONGROUPDATA___C__ADDSUBMISSION_B__1_0_OFFSET UNITYSDK_OFFSET(0xF504ED0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SingleExecMissionGroupData___c_TypeDefinitionIndex = 68137;
+	inline static constexpr unsigned int SingleExecMissionGroupData___c_TypeDefinitionIndex = 69329;
 
 	class SingleExecMissionGroupData___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::SubMissionData*>** StaticGet___9__1_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73930);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73938);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE250);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::SubMissionData*>** StaticGet___9__1_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::SubMissionData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE258);
 		}
 
 		static ::System::Void _cctor()

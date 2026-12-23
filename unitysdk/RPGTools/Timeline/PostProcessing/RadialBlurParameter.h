@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_RADIALBLURPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x105FE0)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_RADIALBLURPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10BF20)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int RadialBlurParameter_TypeDefinitionIndex = 49639;
+	inline static constexpr unsigned int RadialBlurParameter_TypeDefinitionIndex = 50501;
 
 	struct alignas(4) RadialBlurParameter
 	{

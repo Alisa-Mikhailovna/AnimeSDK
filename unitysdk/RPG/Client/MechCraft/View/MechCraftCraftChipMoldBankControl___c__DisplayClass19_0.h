@@ -8,12 +8,12 @@ namespace SuperScrollView { class LoopGridViewItem; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace XLua { class LuaTable; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTCHIPMOLDBANKCONTROL___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE057E20)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTCHIPMOLDBANKCONTROL___C__DISPLAYCLASS19_0___REFRESHMOLDS_B__0_OFFSET UNITYSDK_OFFSET(0xE058380)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTCHIPMOLDBANKCONTROL___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA18FF0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTCHIPMOLDBANKCONTROL___C__DISPLAYCLASS19_0___REFRESHMOLDS_B__0_OFFSET UNITYSDK_OFFSET(0xEA19550)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftCraftChipMoldBankControl___c__DisplayClass19_0_TypeDefinitionIndex = 82632;
+	inline static constexpr unsigned int MechCraftCraftChipMoldBankControl___c__DisplayClass19_0_TypeDefinitionIndex = 84542;
 
 	class MechCraftCraftChipMoldBankControl___c__DisplayClass19_0 : public ::System::Object
 	{

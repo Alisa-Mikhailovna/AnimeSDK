@@ -6,13 +6,13 @@ namespace RPG::GameCore { class StartSubGraphRaw; }
 namespace RPG::GameCore { class SubLevelGraphDynamicOverrideSet; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STARTSUBGRAPHRAW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2FEE0)
-#define RPG_GAMECORE_STARTSUBGRAPHRAW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED2FEF0)
-#define RPG_GAMECORE_STARTSUBGRAPHRAW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED2FEB0)
+#define RPG_GAMECORE_STARTSUBGRAPHRAW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC788A0)
+#define RPG_GAMECORE_STARTSUBGRAPHRAW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC788B0)
+#define RPG_GAMECORE_STARTSUBGRAPHRAW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC78870)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StartSubGraphRaw_TypeDefinitionIndex = 21056;
+	inline static constexpr unsigned int StartSubGraphRaw_TypeDefinitionIndex = 21703;
 
 	class StartSubGraphRaw : public ::RPG::GameCore::TaskConfig
 	{

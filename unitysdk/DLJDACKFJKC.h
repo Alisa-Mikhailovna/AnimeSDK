@@ -6,23 +6,23 @@ class EOHNDDIAKOA;
 class NPMAIAEDIHK;
 namespace System { class String; }
 
-#define DLJDACKFJKC_CCTOR_OFFSET UNITYSDK_OFFSET(0x10610B60)
-#define DLJDACKFJKC_CTOR_OFFSET UNITYSDK_OFFSET(0x10610B50)
-#define DLJDACKFJKC_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x10610790)
+#define DLJDACKFJKC_CCTOR_OFFSET UNITYSDK_OFFSET(0x116779B0)
+#define DLJDACKFJKC_CTOR_OFFSET UNITYSDK_OFFSET(0x116779A0)
+#define DLJDACKFJKC_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x116775E0)
 
-inline static constexpr unsigned int DLJDACKFJKC_TypeDefinitionIndex = 64714;
+inline static constexpr unsigned int DLJDACKFJKC_TypeDefinitionIndex = 65898;
 
 	class DLJDACKFJKC : public ::System::Object
 	{
 	public:
-		static ::EGDPGOHKLPI** StaticGet_IFCMENDDFIK()
-		{
-			return (::EGDPGOHKLPI**)UnitySDK::FromName("", "DLJDACKFJKC")->GetStaticField(0x51920);
-		}
-
 		static ::EOHNDDIAKOA** StaticGet_ILBAIDFFNEC()
 		{
-			return (::EOHNDDIAKOA**)UnitySDK::FromName("", "DLJDACKFJKC")->GetStaticField(0x51928);
+			return (::EOHNDDIAKOA**)UnitySDK::FromName("", "DLJDACKFJKC")->GetStaticField(0x42190);
+		}
+
+		static ::EGDPGOHKLPI** StaticGet_IFCMENDDFIK()
+		{
+			return (::EGDPGOHKLPI**)UnitySDK::FromName("", "DLJDACKFJKC")->GetStaticField(0x42198);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureSkillType_TypeDefinitionIndex = 17672;
+	inline static constexpr unsigned int AdventureSkillType_TypeDefinitionIndex = 18292;
 
 	enum class AdventureSkillType : ::System::Int32
 	{

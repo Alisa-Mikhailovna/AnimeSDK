@@ -4,12 +4,12 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_THREADDISPATCHER___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D169D00)
-#define MIHOYO_SDK_THREADDISPATCHER___C__DISPLAYCLASS5_0__RUNASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1D169F10)
+#define MIHOYO_SDK_THREADDISPATCHER___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB46B0)
+#define MIHOYO_SDK_THREADDISPATCHER___C__DISPLAYCLASS5_0__RUNASYNC_B__0_OFFSET UNITYSDK_OFFSET(0x1DFB48B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ThreadDispatcher___c__DisplayClass5_0_TypeDefinitionIndex = 8041;
+	inline static constexpr unsigned int ThreadDispatcher___c__DisplayClass5_0_TypeDefinitionIndex = 8084;
 
 	class ThreadDispatcher___c__DisplayClass5_0 : public ::System::Object
 	{

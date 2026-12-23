@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/UI/Button.h"
 namespace UnityEngine::EventSystems { class PointerEventData; }
 
-#define SRDEBUGGER_UI_CONTROLS_MULTITAPBUTTON_CTOR_OFFSET UNITYSDK_OFFSET(0x20009B20)
-#define SRDEBUGGER_UI_CONTROLS_MULTITAPBUTTON_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0x20009AB0)
+#define SRDEBUGGER_UI_CONTROLS_MULTITAPBUTTON_CTOR_OFFSET UNITYSDK_OFFSET(0x20F05060)
+#define SRDEBUGGER_UI_CONTROLS_MULTITAPBUTTON_ONPOINTERCLICK_OFFSET UNITYSDK_OFFSET(0x20F04FF0)
 
 namespace SRDebugger::UI::Controls
 {
-	inline static constexpr unsigned int MultiTapButton_TypeDefinitionIndex = 38955;
+	inline static constexpr unsigned int MultiTapButton_TypeDefinitionIndex = 39614;
 
 	class MultiTapButton : public ::UnityEngine::UI::Button
 	{

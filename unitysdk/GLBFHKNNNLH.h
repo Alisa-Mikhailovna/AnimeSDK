@@ -3,10 +3,10 @@
 class CCLMIFCEBID;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLBFHKNNNLH_CTOR_OFFSET UNITYSDK_OFFSET(0x16A2C570)
-#define GLBFHKNNNLH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A2C5A0)
+#define GLBFHKNNNLH_CTOR_OFFSET UNITYSDK_OFFSET(0x17548430)
+#define GLBFHKNNNLH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17548460)
 
-inline static constexpr unsigned int GLBFHKNNNLH_TypeDefinitionIndex = 53814;
+inline static constexpr unsigned int GLBFHKNNNLH_TypeDefinitionIndex = 54942;
 
 	class GLBFHKNNNLH
 	{

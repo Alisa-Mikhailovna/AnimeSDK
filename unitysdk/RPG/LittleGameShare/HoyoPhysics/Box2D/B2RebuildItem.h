@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2RebuildItem_TypeDefinitionIndex = 37665;
+	inline static constexpr unsigned int B2RebuildItem_TypeDefinitionIndex = 38325;
 
 	struct alignas(4) B2RebuildItem
 	{

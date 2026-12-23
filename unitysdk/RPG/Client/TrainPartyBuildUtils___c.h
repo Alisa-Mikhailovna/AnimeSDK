@@ -5,31 +5,31 @@ namespace RPG::GameCore { class DynamicValue; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_TRAINPARTYBUILDUTILS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xED6BFB0)
-#define RPG_CLIENT_TRAINPARTYBUILDUTILS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xED6BFF0)
-#define RPG_CLIENT_TRAINPARTYBUILDUTILS___C__GET_DISPLAY_WALL_BADGE_SLOT_ID_ARRAY_B__37_0_OFFSET UNITYSDK_OFFSET(0xED6C060)
-#define RPG_CLIENT_TRAINPARTYBUILDUTILS___C__GET_DISPLAY_WALL_PHOTO_SLOT_ID_ARRAY_B__35_0_OFFSET UNITYSDK_OFFSET(0xED6C000)
+#define RPG_CLIENT_TRAINPARTYBUILDUTILS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF764950)
+#define RPG_CLIENT_TRAINPARTYBUILDUTILS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF764980)
+#define RPG_CLIENT_TRAINPARTYBUILDUTILS___C__GET_DISPLAY_WALL_BADGE_SLOT_ID_ARRAY_B__37_0_OFFSET UNITYSDK_OFFSET(0xF7649F0)
+#define RPG_CLIENT_TRAINPARTYBUILDUTILS___C__GET_DISPLAY_WALL_PHOTO_SLOT_ID_ARRAY_B__35_0_OFFSET UNITYSDK_OFFSET(0xF764990)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrainPartyBuildUtils___c_TypeDefinitionIndex = 70113;
+	inline static constexpr unsigned int TrainPartyBuildUtils___c_TypeDefinitionIndex = 71315;
 
 	class TrainPartyBuildUtils___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__37_0()
-		{
-			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x32C10);
-		}
-
 		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__35_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x32C18);
+			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34020);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>** StaticGet___9__37_0()
+		{
+			return (::System::Func_2<::RPG::GameCore::DynamicValue*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34028);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x32C20);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x34030);
 		}
 
 		static ::System::Void _cctor()

@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class JSONNode; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_COMBOUSERMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDD1050)
+#define MIHOYO_SDK_COMBOUSERMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBED560)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ComboUserModel_TypeDefinitionIndex = 7878;
+	inline static constexpr unsigned int ComboUserModel_TypeDefinitionIndex = 7923;
 
 	class ComboUserModel : public ::System::Object
 	{

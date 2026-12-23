@@ -5,12 +5,12 @@ namespace RPG::Client::ActivityIdleLive { class IdleLiveTechTreeNode; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEBASETECHTREE___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCDA92B0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEBASETECHTREE___C__DISPLAYCLASS0_0__CREATE_B__2_OFFSET UNITYSDK_OFFSET(0xCDA9FC0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEBASETECHTREE___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD68B200)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEBASETECHTREE___C__DISPLAYCLASS0_0__CREATE_B__2_OFFSET UNITYSDK_OFFSET(0xD68B210)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveBaseTechTree___c__DisplayClass0_0_TypeDefinitionIndex = 77727;
+	inline static constexpr unsigned int IdleLiveBaseTechTree___c__DisplayClass0_0_TypeDefinitionIndex = 78971;
 
 	class IdleLiveBaseTechTree___c__DisplayClass0_0 : public ::System::Object
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS76_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB14080)
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS76_0__ADDEQUIP_B__0_OFFSET UNITYSDK_OFFSET(0xDB18560)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS76_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE49E640)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS76_0__ADDEQUIP_B__0_OFFSET UNITYSDK_OFFSET(0xE4A29F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameFormationEditor___c__DisplayClass76_0_TypeDefinitionIndex = 66191;
+	inline static constexpr unsigned int GridFightGameFormationEditor___c__DisplayClass76_0_TypeDefinitionIndex = 67379;
 
 	class GridFightGameFormationEditor___c__DisplayClass76_0 : public ::System::Object
 	{

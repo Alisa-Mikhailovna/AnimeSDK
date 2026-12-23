@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanarReflection_Quality_TypeDefinitionIndex = 72130;
+	inline static constexpr unsigned int PlanarReflection_Quality_TypeDefinitionIndex = 73343;
 
 	enum class PlanarReflection_Quality : ::System::Int32
 	{

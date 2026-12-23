@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertToastType_TypeDefinitionIndex = 80136;
+	inline static constexpr unsigned int ComicDessertToastType_TypeDefinitionIndex = 81717;
 
 	enum class ComicDessertToastType : ::System::Int32
 	{

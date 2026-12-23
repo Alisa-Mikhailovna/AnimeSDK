@@ -4,12 +4,12 @@
 namespace RPG::Client { class BaseGameFlow; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONRESPONSESERVICE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE4F890)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONRESPONSESERVICE___C__DISPLAYCLASS12_0___TRIGGERGIFT_B__0_OFFSET UNITYSDK_OFFSET(0xCE4FD10)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONRESPONSESERVICE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD6E9A30)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_QUESTIONRESPONSESERVICE___C__DISPLAYCLASS12_0___TRIGGERGIFT_B__0_OFFSET UNITYSDK_OFFSET(0xD6E9EB0)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int QuestionResponseService___c__DisplayClass12_0_TypeDefinitionIndex = 77684;
+	inline static constexpr unsigned int QuestionResponseService___c__DisplayClass12_0_TypeDefinitionIndex = 78928;
 
 	class QuestionResponseService___c__DisplayClass12_0 : public ::System::Object
 	{

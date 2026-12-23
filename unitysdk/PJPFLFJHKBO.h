@@ -3,10 +3,10 @@
 class EJOCPHPCKDL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PJPFLFJHKBO_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC8F30)
-#define PJPFLFJHKBO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBC8F60)
+#define PJPFLFJHKBO_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E6BD0)
+#define PJPFLFJHKBO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3E6C00)
 
-inline static constexpr unsigned int PJPFLFJHKBO_TypeDefinitionIndex = 59935;
+inline static constexpr unsigned int PJPFLFJHKBO_TypeDefinitionIndex = 61071;
 
 	class PJPFLFJHKBO
 	{

@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class HBFIBDGJLHE_LPFAAFCEJOO;
+namespace System { class String; }
+
+#define HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_CTOR_OFFSET UNITYSDK_OFFSET(0x17664F30)
+#define HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_GET_INTERSECTIONNAME_OFFSET UNITYSDK_OFFSET(0x17665550)
+#define HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_GET_INTERSECTION_OFFSET UNITYSDK_OFFSET(0x17665570)
+#define HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_NHONNHCIOOJ_OFFSET UNITYSDK_OFFSET(0x17664F40)
+#define HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_SET_INTERSECTIONNAME_OFFSET UNITYSDK_OFFSET(0x17665560)
+#define HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_SET_INTERSECTION_OFFSET UNITYSDK_OFFSET(0x17665580)
+
+inline static constexpr unsigned int HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_TypeDefinitionIndex = 88413;
+
+	class HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN : public ::System::Object
+	{
+	public:
+		::HBFIBDGJLHE_LPFAAFCEJOO* _Intersection_k__BackingField; // 0x10
+		::System::String* _IntersectionName_k__BackingField; // 0x18
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_CTOR_OFFSET))(this);
+		}
+
+		::System::String* get_IntersectionName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_GET_INTERSECTIONNAME_OFFSET))(this);
+		}
+
+		::System::Void set_IntersectionName(::System::String* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_SET_INTERSECTIONNAME_OFFSET))(this, a1);
+		}
+
+		::HBFIBDGJLHE_LPFAAFCEJOO* get_Intersection()
+		{
+			return ((::HBFIBDGJLHE_LPFAAFCEJOO*(*)(::PVOID))((::PBYTE)hIl2Cpp + HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_GET_INTERSECTION_OFFSET))(this);
+		}
+
+		::System::Void set_Intersection(::HBFIBDGJLHE_LPFAAFCEJOO* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HBFIBDGJLHE_LPFAAFCEJOO*))((::PBYTE)hIl2Cpp + HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_SET_INTERSECTION_OFFSET))(this, a1);
+		}
+
+		::System::Single NHONNHCIOOJ()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + HBFIBDGJLHE_PAMCCLAJCGK_KCENNPPEEKN_NHONNHCIOOJ_OFFSET))(this);
+		}
+
+	};

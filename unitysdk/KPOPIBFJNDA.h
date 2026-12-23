@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/Client/LittleGame/TRFMsgType.h"
 namespace System { class Object; }
 
-#define KPOPIBFJNDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB8630)
-#define KPOPIBFJNDA_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1DAB8640)
+#define KPOPIBFJNDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E908840)
+#define KPOPIBFJNDA_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1E908850)
 
-inline static constexpr unsigned int KPOPIBFJNDA_TypeDefinitionIndex = 43446;
+inline static constexpr unsigned int KPOPIBFJNDA_TypeDefinitionIndex = 44094;
 
 	class KPOPIBFJNDA : public ::KIDPCOMKMKJ
 	{

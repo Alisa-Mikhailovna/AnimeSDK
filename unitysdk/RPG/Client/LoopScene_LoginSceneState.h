@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoopScene_LoginSceneState_TypeDefinitionIndex = 70820;
+	inline static constexpr unsigned int LoopScene_LoginSceneState_TypeDefinitionIndex = 72023;
 
 	enum class LoopScene_LoginSceneState : ::System::Int32
 	{

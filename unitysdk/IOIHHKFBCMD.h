@@ -4,9 +4,9 @@
 class PDADGGHNJKF;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IOIHHKFBCMD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD50A00)
+#define IOIHHKFBCMD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC9A00)
 
-inline static constexpr unsigned int IOIHHKFBCMD_TypeDefinitionIndex = 43817;
+inline static constexpr unsigned int IOIHHKFBCMD_TypeDefinitionIndex = 44475;
 
 	class IOIHHKFBCMD : public ::System::Object
 	{

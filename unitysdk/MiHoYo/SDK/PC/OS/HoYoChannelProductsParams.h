@@ -3,17 +3,17 @@
 #include "unitysdk/MiHoYo/SDK/PC/OS/HoYoChannelAsyncParams.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRODUCTSPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0AC840)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRODUCTSPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B7A40)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRODUCTSPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEF4260)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELPRODUCTSPARAMS_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFC010)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelProductsParams_TypeDefinitionIndex = 8599;
+	inline static constexpr unsigned int HoYoChannelProductsParams_TypeDefinitionIndex = 8672;
 
 	class HoYoChannelProductsParams : public ::MiHoYo::SDK::PC::OS::HoYoChannelAsyncParams
 	{
 	public:
-		::Il2CppArray<::System::String*>* productIds; // 0x18
+		::Il2CppArray<::System::String*>* productIds; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_PC_OS_HOYOCHANNELPRODUCTSPARAMS_CTOR_OFFSET))(this);

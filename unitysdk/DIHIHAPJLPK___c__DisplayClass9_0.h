@@ -5,10 +5,10 @@
 class DIHIHAPJLPK;
 namespace RPG::Client { class MonoEffect; }
 
-#define DIHIHAPJLPK___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF96FB20)
-#define DIHIHAPJLPK___C__DISPLAYCLASS9_0___TRIGGERGAINENERGYEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xF970790)
+#define DIHIHAPJLPK___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x109E4D20)
+#define DIHIHAPJLPK___C__DISPLAYCLASS9_0___TRIGGERGAINENERGYEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0x109E5990)
 
-inline static constexpr unsigned int DIHIHAPJLPK___c__DisplayClass9_0_TypeDefinitionIndex = 58541;
+inline static constexpr unsigned int DIHIHAPJLPK___c__DisplayClass9_0_TypeDefinitionIndex = 59672;
 
 	class DIHIHAPJLPK___c__DisplayClass9_0 : public ::System::Object
 	{

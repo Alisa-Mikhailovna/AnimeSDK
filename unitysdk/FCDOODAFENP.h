@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByCompareEnhancedID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCDOODAFENP_CTOR_OFFSET UNITYSDK_OFFSET(0x165CEF10)
-#define FCDOODAFENP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165CEF40)
+#define FCDOODAFENP_CTOR_OFFSET UNITYSDK_OFFSET(0x170EC9C0)
+#define FCDOODAFENP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170EC9F0)
 
-inline static constexpr unsigned int FCDOODAFENP_TypeDefinitionIndex = 54272;
+inline static constexpr unsigned int FCDOODAFENP_TypeDefinitionIndex = 55401;
 
 	class FCDOODAFENP
 	{

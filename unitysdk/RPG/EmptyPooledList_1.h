@@ -5,7 +5,7 @@ namespace Collections::Pooled { template <typename T> class PooledList_1; }
 
 namespace RPG
 {
-	inline static constexpr unsigned int EmptyPooledList_1_TypeDefinitionIndex = 6371;
+	inline static constexpr unsigned int EmptyPooledList_1_TypeDefinitionIndex = 6384;
 
 	template <typename T>
 	class EmptyPooledList_1 : public ::System::Object

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3Int.h"
 
-#define RPG_CUSTOMRP_VOXELBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xEF55CB0)
+#define RPG_CUSTOMRP_VOXELBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xF94D150)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int VoxelBlock_TypeDefinitionIndex = 52937;
+	inline static constexpr unsigned int VoxelBlock_TypeDefinitionIndex = 54049;
 
 	class VoxelBlock : public ::System::Object
 	{

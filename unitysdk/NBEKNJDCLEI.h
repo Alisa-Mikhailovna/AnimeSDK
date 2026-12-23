@@ -4,7 +4,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int NBEKNJDCLEI_TypeDefinitionIndex = 61817;
+inline static constexpr unsigned int NBEKNJDCLEI_TypeDefinitionIndex = 62971;
 
 	struct alignas(4) NBEKNJDCLEI
 	{

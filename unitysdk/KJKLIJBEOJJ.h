@@ -3,18 +3,18 @@
 #include "unitysdk/KNFCEJEJINK.h"
 namespace RPG::Client::Prop { class ChimeraDuelBubbleEvent; }
 
-#define KJKLIJBEOJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBCF26A0)
-#define KJKLIJBEOJJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBCF2750)
-#define KJKLIJBEOJJ_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0xBCF26B0)
+#define KJKLIJBEOJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC3EC630)
+#define KJKLIJBEOJJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC3EC6E0)
+#define KJKLIJBEOJJ_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0xC3EC640)
 
-inline static constexpr unsigned int KJKLIJBEOJJ_TypeDefinitionIndex = 81001;
+inline static constexpr unsigned int KJKLIJBEOJJ_TypeDefinitionIndex = 82906;
 
 	class KJKLIJBEOJJ : public ::KNFCEJEJINK
 	{
 	public:
 		::RPG::Client::Prop::ChimeraDuelBubbleEvent* FLPMDDEMIBJ; // 0x18
-		::System::Boolean OELBLBCINNB; // 0x20
-		::System::Boolean MFLJMFPCNFL; // 0x21
+		::System::Boolean MFLJMFPCNFL; // 0x20
+		::System::Boolean OELBLBCINNB; // 0x21
 		::System::Byte _padding0[0x2];
 		::System::Single HBDJCFFDGDD; // 0x24
 		::System::Void _ctor(::RPG::Client::Prop::ChimeraDuelBubbleEvent* a1, ::System::Boolean a2)

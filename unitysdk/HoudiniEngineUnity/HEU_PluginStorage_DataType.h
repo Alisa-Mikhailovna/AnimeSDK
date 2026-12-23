@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PluginStorage_DataType_TypeDefinitionIndex = 41416;
+	inline static constexpr unsigned int HEU_PluginStorage_DataType_TypeDefinitionIndex = 42074;
 
 	enum class HEU_PluginStorage_DataType : ::System::Int32
 	{

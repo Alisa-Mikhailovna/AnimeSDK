@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LineupRecommendationType_TypeDefinitionIndex = 70055;
+	inline static constexpr unsigned int LineupRecommendationType_TypeDefinitionIndex = 71257;
 
 	enum class LineupRecommendationType : ::System::Int32
 	{

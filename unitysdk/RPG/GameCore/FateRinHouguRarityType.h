@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinHouguRarityType_TypeDefinitionIndex = 10555;
+	inline static constexpr unsigned int FateRinHouguRarityType_TypeDefinitionIndex = 10846;
 
 	enum class FateRinHouguRarityType : ::System::Int32
 	{

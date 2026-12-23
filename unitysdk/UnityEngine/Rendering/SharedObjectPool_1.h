@@ -7,7 +7,7 @@ namespace UnityEngine::Rendering { template <typename T> class SharedObjectPool_
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int SharedObjectPool_1_TypeDefinitionIndex = 36434;
+	inline static constexpr unsigned int SharedObjectPool_1_TypeDefinitionIndex = 37192;
 
 	template <typename T>
 	class SharedObjectPool_1 : public ::System::Object

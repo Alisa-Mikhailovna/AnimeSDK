@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PLUGINUI_UICONSTANTS_CTOR_OFFSET UNITYSDK_OFFSET(0xB68EF10)
+#define MIHOYO_SDK_PLUGINUI_UICONSTANTS_CTOR_OFFSET UNITYSDK_OFFSET(0xB9CB8A0)
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_TypeDefinitionIndex = 47824;
+	inline static constexpr unsigned int UIConstants_TypeDefinitionIndex = 48667;
 
 	class UIConstants : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExtraLevelResultType_TypeDefinitionIndex = 11215;
+	inline static constexpr unsigned int ExtraLevelResultType_TypeDefinitionIndex = 11547;
 
 	enum class ExtraLevelResultType : ::System::Int32
 	{

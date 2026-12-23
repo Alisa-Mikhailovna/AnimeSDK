@@ -5,20 +5,20 @@
 class MEAECMOABPE;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LKHCJACFNKI_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0xBFE8B70)
-#define LKHCJACFNKI_CCTOR_OFFSET UNITYSDK_OFFSET(0xBFE9190)
-#define LKHCJACFNKI_CEEFDPKLOIP_OFFSET UNITYSDK_OFFSET(0xBFE8EF0)
-#define LKHCJACFNKI_GNCJAGHKEPO_OFFSET UNITYSDK_OFFSET(0xBFE8C40)
-#define LKHCJACFNKI_IAONPECOKLB_OFFSET UNITYSDK_OFFSET(0xBFE8CF0)
+#define LKHCJACFNKI_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0xC74C7B0)
+#define LKHCJACFNKI_CCTOR_OFFSET UNITYSDK_OFFSET(0xC74CDD0)
+#define LKHCJACFNKI_CEEFDPKLOIP_OFFSET UNITYSDK_OFFSET(0xC74CB30)
+#define LKHCJACFNKI_GNCJAGHKEPO_OFFSET UNITYSDK_OFFSET(0xC74C880)
+#define LKHCJACFNKI_IAONPECOKLB_OFFSET UNITYSDK_OFFSET(0xC74C930)
 
-inline static constexpr unsigned int LKHCJACFNKI_TypeDefinitionIndex = 60976;
+inline static constexpr unsigned int LKHCJACFNKI_TypeDefinitionIndex = 62113;
 
 	class LKHCJACFNKI : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::StageType, ::MEAECMOABPE*>** StaticGet_GLENLDLOJJL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::StageType, ::MEAECMOABPE*>**)UnitySDK::FromName("", "LKHCJACFNKI")->GetStaticField(0x68540);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::StageType, ::MEAECMOABPE*>**)UnitySDK::FromName("", "LKHCJACFNKI")->GetStaticField(0x6DA40);
 		}
 
 		static ::System::Void _cctor()

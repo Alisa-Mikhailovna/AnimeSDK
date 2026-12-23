@@ -6,12 +6,12 @@ class ELDKEKGOENH;
 namespace RPGTools::Timeline { class ArchiveAsset; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 
-#define RPGTOOLS_TIMELINE_BINDINGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3955F0)
-#define RPGTOOLS_TIMELINE_BINDINGDATA_PFMNODOHKGB_OFFSET UNITYSDK_OFFSET(0xF395390)
+#define RPGTOOLS_TIMELINE_BINDINGDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD696D0)
+#define RPGTOOLS_TIMELINE_BINDINGDATA_PFMNODOHKGB_OFFSET UNITYSDK_OFFSET(0xFD69450)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int BindingData_TypeDefinitionIndex = 49551;
+	inline static constexpr unsigned int BindingData_TypeDefinitionIndex = 50412;
 
 	class BindingData : public ::UnityEngine::ScriptableObject
 	{

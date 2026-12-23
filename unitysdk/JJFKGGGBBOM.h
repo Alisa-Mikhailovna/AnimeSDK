@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideMonsterSkillInViewMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJFKGGGBBOM_CTOR_OFFSET UNITYSDK_OFFSET(0xBA26170)
-#define JJFKGGGBBOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA261A0)
+#define JJFKGGGBBOM_CTOR_OFFSET UNITYSDK_OFFSET(0xC10EA40)
+#define JJFKGGGBBOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC10EA70)
 
-inline static constexpr unsigned int JJFKGGGBBOM_TypeDefinitionIndex = 59403;
+inline static constexpr unsigned int JJFKGGGBBOM_TypeDefinitionIndex = 60537;
 
 	class JJFKGGGBBOM
 	{

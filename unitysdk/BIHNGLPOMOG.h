@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareTargetCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BIHNGLPOMOG_CTOR_OFFSET UNITYSDK_OFFSET(0xBE3B8A0)
-#define BIHNGLPOMOG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE3B8D0)
+#define BIHNGLPOMOG_CTOR_OFFSET UNITYSDK_OFFSET(0xC552940)
+#define BIHNGLPOMOG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC552970)
 
-inline static constexpr unsigned int BIHNGLPOMOG_TypeDefinitionIndex = 55744;
+inline static constexpr unsigned int BIHNGLPOMOG_TypeDefinitionIndex = 56873;
 
 	class BIHNGLPOMOG
 	{

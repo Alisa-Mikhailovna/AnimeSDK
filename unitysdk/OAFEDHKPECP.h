@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RecordUseAvatarGlobalBuff; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OAFEDHKPECP_CTOR_OFFSET UNITYSDK_OFFSET(0xC61D4C0)
-#define OAFEDHKPECP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC61D4F0)
+#define OAFEDHKPECP_CTOR_OFFSET UNITYSDK_OFFSET(0xCDE23C0)
+#define OAFEDHKPECP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDE23F0)
 
-inline static constexpr unsigned int OAFEDHKPECP_TypeDefinitionIndex = 56467;
+inline static constexpr unsigned int OAFEDHKPECP_TypeDefinitionIndex = 57596;
 
 	class OAFEDHKPECP
 	{

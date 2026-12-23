@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEntityUnselectable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GFBDMLJGMKA_CTOR_OFFSET UNITYSDK_OFFSET(0x169220F0)
-#define GFBDMLJGMKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16922120)
+#define GFBDMLJGMKA_CTOR_OFFSET UNITYSDK_OFFSET(0x17472210)
+#define GFBDMLJGMKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17472240)
 
-inline static constexpr unsigned int GFBDMLJGMKA_TypeDefinitionIndex = 56694;
+inline static constexpr unsigned int GFBDMLJGMKA_TypeDefinitionIndex = 57823;
 
 	class GFBDMLJGMKA
 	{

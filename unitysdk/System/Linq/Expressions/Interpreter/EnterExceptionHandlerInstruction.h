@@ -5,12 +5,12 @@ namespace System { class String; }
 namespace System::Linq::Expressions::Interpreter { class EnterExceptionHandlerInstruction; }
 namespace System::Linq::Expressions::Interpreter { class InterpretedFrame; }
 
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x20092560)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_CTOR_OFFSET UNITYSDK_OFFSET(0x200924E0)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_GET_CONSUMEDSTACK_OFFSET UNITYSDK_OFFSET(0x20092530)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_GET_INSTRUCTIONNAME_OFFSET UNITYSDK_OFFSET(0x200924F0)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_GET_PRODUCEDSTACK_OFFSET UNITYSDK_OFFSET(0x20092540)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_RUN_OFFSET UNITYSDK_OFFSET(0x20092550)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x20F8DB40)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_CTOR_OFFSET UNITYSDK_OFFSET(0x20F8DAC0)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_GET_CONSUMEDSTACK_OFFSET UNITYSDK_OFFSET(0x20F8DB10)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_GET_INSTRUCTIONNAME_OFFSET UNITYSDK_OFFSET(0x20F8DAD0)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_GET_PRODUCEDSTACK_OFFSET UNITYSDK_OFFSET(0x20F8DB20)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_ENTEREXCEPTIONHANDLERINSTRUCTION_RUN_OFFSET UNITYSDK_OFFSET(0x20F8DB30)
 
 namespace System::Linq::Expressions::Interpreter
 {
@@ -20,14 +20,14 @@ namespace System::Linq::Expressions::Interpreter
 	{
 	public:
 		::System::Boolean _hasValue; // 0x10
-		static ::System::Linq::Expressions::Interpreter::EnterExceptionHandlerInstruction** StaticGet_Void()
-		{
-			return (::System::Linq::Expressions::Interpreter::EnterExceptionHandlerInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "EnterExceptionHandlerInstruction")->GetStaticField(0x40A20);
-		}
-
 		static ::System::Linq::Expressions::Interpreter::EnterExceptionHandlerInstruction** StaticGet_NonVoid()
 		{
-			return (::System::Linq::Expressions::Interpreter::EnterExceptionHandlerInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "EnterExceptionHandlerInstruction")->GetStaticField(0x40A28);
+			return (::System::Linq::Expressions::Interpreter::EnterExceptionHandlerInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "EnterExceptionHandlerInstruction")->GetStaticField(0x51880);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::EnterExceptionHandlerInstruction** StaticGet_Void()
+		{
+			return (::System::Linq::Expressions::Interpreter::EnterExceptionHandlerInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "EnterExceptionHandlerInstruction")->GetStaticField(0x51888);
 		}
 
 		::System::Void _ctor(::System::Boolean a1)

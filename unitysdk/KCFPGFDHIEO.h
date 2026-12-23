@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchCaster; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KCFPGFDHIEO_CTOR_OFFSET UNITYSDK_OFFSET(0xBBBFFE0)
-#define KCFPGFDHIEO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBBC0030)
+#define KCFPGFDHIEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A47D0)
+#define KCFPGFDHIEO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2A4820)
 
-inline static constexpr unsigned int KCFPGFDHIEO_TypeDefinitionIndex = 60484;
+inline static constexpr unsigned int KCFPGFDHIEO_TypeDefinitionIndex = 61620;
 
 	class KCFPGFDHIEO
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SettingDisplayModeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETTINGDISPLAYMODEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECDD150)
-#define RPG_GAMECORE_SETTINGDISPLAYMODEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECDC720)
+#define RPG_GAMECORE_SETTINGDISPLAYMODEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB84700)
+#define RPG_GAMECORE_SETTINGDISPLAYMODEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB83CD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SettingDisplayModeRow_TypeDefinitionIndex = 15249;
+	inline static constexpr unsigned int SettingDisplayModeRow_TypeDefinitionIndex = 15619;
 
 	class SettingDisplayModeRow : public ::System::Object
 	{

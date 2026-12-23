@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define FLOATINGPROXYPARTICLE_CTOR_OFFSET UNITYSDK_OFFSET(0x304E410)
-#define FLOATINGPROXYPARTICLE_MFDJHAAOODM_OFFSET UNITYSDK_OFFSET(0x16866BE0)
-#define FLOATINGPROXYPARTICLE_OGPDIJFMIHM_OFFSET UNITYSDK_OFFSET(0x168677D0)
+#define FLOATINGPROXYPARTICLE_CTOR_OFFSET UNITYSDK_OFFSET(0x30766B0)
+#define FLOATINGPROXYPARTICLE_MFDJHAAOODM_OFFSET UNITYSDK_OFFSET(0x17365CF0)
+#define FLOATINGPROXYPARTICLE_OGPDIJFMIHM_OFFSET UNITYSDK_OFFSET(0x173668E0)
 
-inline static constexpr unsigned int FloatingProxyParticle_TypeDefinitionIndex = 48520;
+inline static constexpr unsigned int FloatingProxyParticle_TypeDefinitionIndex = 49366;
 
 	struct alignas(4) FloatingProxyParticle
 	{

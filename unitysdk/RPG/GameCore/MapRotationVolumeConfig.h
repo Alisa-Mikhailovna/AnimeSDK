@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapRotationCameraConfig; }
 namespace RPG::GameCore { class MapRotationVolumeConfig; }
 
-#define RPG_GAMECORE_MAPROTATIONVOLUMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4B1A0)
-#define RPG_GAMECORE_MAPROTATIONVOLUMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA4AD30)
+#define RPG_GAMECORE_MAPROTATIONVOLUMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F5640)
+#define RPG_GAMECORE_MAPROTATIONVOLUMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F51D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationVolumeConfig_TypeDefinitionIndex = 17190;
+	inline static constexpr unsigned int MapRotationVolumeConfig_TypeDefinitionIndex = 17805;
 
 	class MapRotationVolumeConfig : public ::RPG::GameCore::JsonConfig
 	{

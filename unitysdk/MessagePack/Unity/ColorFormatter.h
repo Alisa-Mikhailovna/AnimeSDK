@@ -6,13 +6,13 @@
 #include "unitysdk/UnityEngine/Color.h"
 namespace MessagePack { class MessagePackSerializerOptions; }
 
-#define MESSAGEPACK_UNITY_COLORFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCEC380)
-#define MESSAGEPACK_UNITY_COLORFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCEBF20)
-#define MESSAGEPACK_UNITY_COLORFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCEBEB0)
+#define MESSAGEPACK_UNITY_COLORFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB07EC0)
+#define MESSAGEPACK_UNITY_COLORFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB07A60)
+#define MESSAGEPACK_UNITY_COLORFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB079F0)
 
 namespace MessagePack::Unity
 {
-	inline static constexpr unsigned int ColorFormatter_TypeDefinitionIndex = 10130;
+	inline static constexpr unsigned int ColorFormatter_TypeDefinitionIndex = 10259;
 
 	class ColorFormatter : public ::System::Object
 	{

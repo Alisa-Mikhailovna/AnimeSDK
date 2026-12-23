@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IGenericEventService_1_TypeDefinitionIndex = 43382;
+	inline static constexpr unsigned int IGenericEventService_1_TypeDefinitionIndex = 44030;
 
 	template <typename T>
 	class IGenericEventService_1

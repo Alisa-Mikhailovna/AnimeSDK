@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrackNpcVisionConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRACKNPCVISIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3E480)
-#define RPG_GAMECORE_TRACKNPCVISIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE3E0F0)
+#define RPG_GAMECORE_TRACKNPCVISIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE8430)
+#define RPG_GAMECORE_TRACKNPCVISIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE80A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrackNpcVisionConfig_TypeDefinitionIndex = 16443;
+	inline static constexpr unsigned int TrackNpcVisionConfig_TypeDefinitionIndex = 16874;
 
 	class TrackNpcVisionConfig : public ::RPG::GameCore::JsonConfig
 	{

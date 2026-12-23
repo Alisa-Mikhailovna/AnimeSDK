@@ -5,12 +5,12 @@ namespace RPG::Client { class EntityTimelineControlNode; }
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_ENTITYTIMELINECONTROLNODE_CTOR_OFFSET UNITYSDK_OFFSET(0xD7BC2E0)
-#define RPG_CLIENT_ENTITYTIMELINECONTROLNODE_NBHCPBBGAKA_OFFSET UNITYSDK_OFFSET(0xD7BC220)
+#define RPG_CLIENT_ENTITYTIMELINECONTROLNODE_CTOR_OFFSET UNITYSDK_OFFSET(0xE1532F0)
+#define RPG_CLIENT_ENTITYTIMELINECONTROLNODE_NBHCPBBGAKA_OFFSET UNITYSDK_OFFSET(0xE153230)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EntityTimelineControlNode_TypeDefinitionIndex = 65210;
+	inline static constexpr unsigned int EntityTimelineControlNode_TypeDefinitionIndex = 66394;
 
 	class EntityTimelineControlNode : public ::System::Object
 	{

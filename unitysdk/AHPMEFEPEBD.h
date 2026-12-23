@@ -8,30 +8,30 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define AHPMEFEPEBD_CLEAR_OFFSET UNITYSDK_OFFSET(0xF14D660)
-#define AHPMEFEPEBD_CTOR_OFFSET UNITYSDK_OFFSET(0xF14DD20)
-#define AHPMEFEPEBD_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xF14DD00)
-#define AHPMEFEPEBD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xF14D2D0)
-#define AHPMEFEPEBD_ONKHPOCEODP_OFFSET UNITYSDK_OFFSET(0xF14D6F0)
-#define AHPMEFEPEBD_SET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xF14DD10)
+#define AHPMEFEPEBD_CLEAR_OFFSET UNITYSDK_OFFSET(0xF596E30)
+#define AHPMEFEPEBD_CTOR_OFFSET UNITYSDK_OFFSET(0xF597500)
+#define AHPMEFEPEBD_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xF5974E0)
+#define AHPMEFEPEBD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xF596A90)
+#define AHPMEFEPEBD_ONKHPOCEODP_OFFSET UNITYSDK_OFFSET(0xF596EC0)
+#define AHPMEFEPEBD_SET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xF5974F0)
 
-inline static constexpr unsigned int AHPMEFEPEBD_TypeDefinitionIndex = 58311;
+inline static constexpr unsigned int AHPMEFEPEBD_TypeDefinitionIndex = 59443;
 
 	class AHPMEFEPEBD : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::GameEntity* IDHIFEDLFDN; // 0x10
 		::Il2CppArray<::System::Single>* FNKPDLLALIO; // 0x18
-		::Il2CppArray<::UnityEngine::Vector3>* FJKLKJCBJGC; // 0x20
-		::UnityEngine::Transform* AFIBNIPMICJ; // 0x28
-		::RPG::GameCore::AdventureMoveOnNavMeshFaceToType MLMEAGPKCIA; // 0x30
-		::System::Single IJKFPHAKDEA; // 0x34
-		::System::Single HBDJCFFDGDD; // 0x38
-		::System::Boolean _IsActive_k__BackingField; // 0x3C
+		::UnityEngine::Transform* AFIBNIPMICJ; // 0x20
+		::Il2CppArray<::UnityEngine::Vector3>* FJKLKJCBJGC; // 0x28
+		::System::Single IJKFPHAKDEA; // 0x30
+		::System::Boolean _IsActive_k__BackingField; // 0x34
 		::System::Byte _padding0[0x3];
-		::System::Single NPINECOCALC; // 0x40
-		::UnityEngine::Vector3 CBBLCMFPEOL; // 0x44
-		::System::Single HPCHCEFOKJB; // 0x50
+		::System::Single HPCHCEFOKJB; // 0x38
+		::UnityEngine::Vector3 CBBLCMFPEOL; // 0x3C
+		::RPG::GameCore::AdventureMoveOnNavMeshFaceToType MLMEAGPKCIA; // 0x48
+		::System::Single NPINECOCALC; // 0x4C
+		::System::Single HBDJCFFDGDD; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AHPMEFEPEBD_CTOR_OFFSET))(this);

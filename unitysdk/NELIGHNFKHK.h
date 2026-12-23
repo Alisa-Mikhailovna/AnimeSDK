@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyCurrentSkillDelayCost; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NELIGHNFKHK_CTOR_OFFSET UNITYSDK_OFFSET(0xC44BB90)
-#define NELIGHNFKHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC44BBC0)
+#define NELIGHNFKHK_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEE910)
+#define NELIGHNFKHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBEE940)
 
-inline static constexpr unsigned int NELIGHNFKHK_TypeDefinitionIndex = 56372;
+inline static constexpr unsigned int NELIGHNFKHK_TypeDefinitionIndex = 57501;
 
 	class NELIGHNFKHK
 	{

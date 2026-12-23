@@ -5,23 +5,23 @@ namespace RPG::Client { class VoracityInvasionProgressBuffData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define EEDKHIFBBDM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x147EA060)
-#define EEDKHIFBBDM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x147EA0A0)
-#define EEDKHIFBBDM___C__GETSORTEDBUFFLIST_B__2_0_OFFSET UNITYSDK_OFFSET(0x147EA0B0)
+#define EEDKHIFBBDM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x15D39980)
+#define EEDKHIFBBDM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x15D399C0)
+#define EEDKHIFBBDM___C__GETSORTEDBUFFLIST_B__2_0_OFFSET UNITYSDK_OFFSET(0x15D399D0)
 
-inline static constexpr unsigned int EEDKHIFBBDM___c_TypeDefinitionIndex = 70215;
+inline static constexpr unsigned int EEDKHIFBBDM___c_TypeDefinitionIndex = 71417;
 
 	class EEDKHIFBBDM___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::VoracityInvasionProgressBuffData*>** StaticGet___9__2_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::VoracityInvasionProgressBuffData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73550);
+			return (::System::Comparison_1<::RPG::Client::VoracityInvasionProgressBuffData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CBA0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73558);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CBA8);
 		}
 
 		static ::System::Void _cctor()

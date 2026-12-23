@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropFastDeliverInitEntity; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPFASTDELIVERINITENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB65FE0)
-#define RPG_GAMECORE_PROPFASTDELIVERINITENTITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB66080)
-#define RPG_GAMECORE_PROPFASTDELIVERINITENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB65FA0)
+#define RPG_GAMECORE_PROPFASTDELIVERINITENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3DC70)
+#define RPG_GAMECORE_PROPFASTDELIVERINITENTITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA3DD10)
+#define RPG_GAMECORE_PROPFASTDELIVERINITENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA3DC30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropFastDeliverInitEntity_TypeDefinitionIndex = 22554;
+	inline static constexpr unsigned int PropFastDeliverInitEntity_TypeDefinitionIndex = 23201;
 
 	class PropFastDeliverInitEntity : public ::RPG::GameCore::TaskConfig
 	{

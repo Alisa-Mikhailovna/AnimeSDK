@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MoveStageOnTargetForward; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JHLODCOCFJI_CTOR_OFFSET UNITYSDK_OFFSET(0xB9DD170)
-#define JHLODCOCFJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9DD1A0)
+#define JHLODCOCFJI_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C4480)
+#define JHLODCOCFJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0C44B0)
 
-inline static constexpr unsigned int JHLODCOCFJI_TypeDefinitionIndex = 56406;
+inline static constexpr unsigned int JHLODCOCFJI_TypeDefinitionIndex = 57535;
 
 	class JHLODCOCFJI
 	{

@@ -4,12 +4,12 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_QA_AUTOMATA_UAUTODEBUG_LOGFORMAT_OFFSET UNITYSDK_OFFSET(0xF348060)
-#define RPG_QA_AUTOMATA_UAUTODEBUG_LOG_OFFSET UNITYSDK_OFFSET(0xF347FE0)
+#define RPG_QA_AUTOMATA_UAUTODEBUG_LOGFORMAT_OFFSET UNITYSDK_OFFSET(0xFD10A40)
+#define RPG_QA_AUTOMATA_UAUTODEBUG_LOG_OFFSET UNITYSDK_OFFSET(0xFD109C0)
 
 namespace RPG::QA::Automata
 {
-	inline static constexpr unsigned int UAutoDebug_TypeDefinitionIndex = 52908;
+	inline static constexpr unsigned int UAutoDebug_TypeDefinitionIndex = 54020;
 
 	class UAutoDebug : public ::System::Object
 	{

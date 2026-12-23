@@ -4,18 +4,18 @@
 class NCLGCOEMLIF;
 namespace System { class Object; }
 
-#define NCLGCOEMLIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE20520)
-#define NCLGCOEMLIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE20560)
-#define NCLGCOEMLIF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FE20570)
+#define NCLGCOEMLIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D07080)
+#define NCLGCOEMLIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D070C0)
+#define NCLGCOEMLIF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20D070D0)
 
-inline static constexpr unsigned int NCLGCOEMLIF___c_TypeDefinitionIndex = 32437;
+inline static constexpr unsigned int NCLGCOEMLIF___c_TypeDefinitionIndex = 33195;
 
 	class NCLGCOEMLIF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68490);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47610);
 		}
 
 		static ::System::Void _cctor()

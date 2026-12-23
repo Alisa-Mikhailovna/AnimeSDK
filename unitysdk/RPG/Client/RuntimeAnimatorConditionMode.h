@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RuntimeAnimatorConditionMode_TypeDefinitionIndex = 70782;
+	inline static constexpr unsigned int RuntimeAnimatorConditionMode_TypeDefinitionIndex = 71985;
 
 	enum class RuntimeAnimatorConditionMode : ::System::Int32
 	{

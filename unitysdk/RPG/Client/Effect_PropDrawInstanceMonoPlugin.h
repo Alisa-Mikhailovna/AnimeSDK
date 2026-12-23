@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Matrix4x4.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_EFFECT_PROPDRAWINSTANCEMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD7283C0)
-#define RPG_CLIENT_EFFECT_PROPDRAWINSTANCEMONOPLUGIN_SETINSTANCEMATRICES_OFFSET UNITYSDK_OFFSET(0xD728310)
+#define RPG_CLIENT_EFFECT_PROPDRAWINSTANCEMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE0BF2C0)
+#define RPG_CLIENT_EFFECT_PROPDRAWINSTANCEMONOPLUGIN_SETINSTANCEMATRICES_OFFSET UNITYSDK_OFFSET(0xE0BF210)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_PropDrawInstanceMonoPlugin_TypeDefinitionIndex = 72514;
+	inline static constexpr unsigned int Effect_PropDrawInstanceMonoPlugin_TypeDefinitionIndex = 73729;
 
 	class Effect_PropDrawInstanceMonoPlugin
 	{

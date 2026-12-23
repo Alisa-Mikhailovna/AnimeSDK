@@ -16,34 +16,34 @@ namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Text; }
 
-#define RPG_CLIENT_ELATIONBUFFPRESENTER_CREAT_OFFSET UNITYSDK_OFFSET(0xD740430)
-#define RPG_CLIENT_ELATIONBUFFPRESENTER_CTOR_OFFSET UNITYSDK_OFFSET(0xD740500)
-#define RPG_CLIENT_ELATIONBUFFPRESENTER_ONCLOSEOVERVIEWCLICK_OFFSET UNITYSDK_OFFSET(0xD741430)
-#define RPG_CLIENT_ELATIONBUFFPRESENTER_ONOPENOVERVIEWCLICK_OFFSET UNITYSDK_OFFSET(0xD7413B0)
-#define RPG_CLIENT_ELATIONBUFFPRESENTER_SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xD740570)
-#define RPG_CLIENT_ELATIONBUFFPRESENTER__MERGEBUFFDATABYLIFE_OFFSET UNITYSDK_OFFSET(0xD740C90)
-#define RPG_CLIENT_ELATIONBUFFPRESENTER__REFRESHICONPREFAB_OFFSET UNITYSDK_OFFSET(0xD740B20)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER_CREAT_OFFSET UNITYSDK_OFFSET(0xE0D7420)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER_CTOR_OFFSET UNITYSDK_OFFSET(0xE0D74F0)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER_ONCLOSEOVERVIEWCLICK_OFFSET UNITYSDK_OFFSET(0xE0D8410)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER_ONOPENOVERVIEWCLICK_OFFSET UNITYSDK_OFFSET(0xE0D8390)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER_SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xE0D7550)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER__MERGEBUFFDATABYLIFE_OFFSET UNITYSDK_OFFSET(0xE0D7C70)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER__REFRESHICONPREFAB_OFFSET UNITYSDK_OFFSET(0xE0D7B00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElationBuffPresenter_TypeDefinitionIndex = 73173;
+	inline static constexpr unsigned int ElationBuffPresenter_TypeDefinitionIndex = 74384;
 
 	class ElationBuffPresenter : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* _IconRoot; // 0x10
-		::UnityEngine::UI::Text* _TotalNihiluxDescText; // 0x18
-		::UnityEngine::UI::Text* _TotalPointText; // 0x20
-		::UnityEngine::UI::Button* _OpenOverviewBtn; // 0x28
+		::UnityEngine::UI::Text* _TextTitle; // 0x10
+		::UnityEngine::UI::Button* _OpenOverviewBtn; // 0x18
+		::UnityEngine::Transform* _NodeMax; // 0x20
+		::UnityEngine::UI::Text* _TotalNihiluxDescText; // 0x28
 		::UnityEngine::UI::Text* _TotalDescText; // 0x30
-		::UnityEngine::Transform* _NodeMax; // 0x38
-		::UnityEngine::UI::Text* _TextTitle; // 0x40
-		::UnityEngine::Transform* _LineBottom; // 0x48
-		::UnityEngine::Transform* _NodeMaxHint; // 0x50
-		::UnityEngine::Transform* _NodeDesc; // 0x58
-		::RPG::Client::NodeListViewPanel_1<::LDJIOJPKFAJ*>* _ElationBuffList; // 0x60
-		::RPG::Client::PrefabLoadMeta* _PrefabLoadMeta; // 0x68
-		::UnityEngine::UI::Button* _CloseOverviewBtn; // 0x70
+		::UnityEngine::UI::Button* _CloseOverviewBtn; // 0x38
+		::RPG::Client::NodeListViewPanel_1<::LDJIOJPKFAJ*>* _ElationBuffList; // 0x40
+		::UnityEngine::GameObject* _IconRoot; // 0x48
+		::UnityEngine::Transform* _NodeDesc; // 0x50
+		::RPG::Client::PrefabLoadMeta* _PrefabLoadMeta; // 0x58
+		::UnityEngine::UI::Text* _TotalPointText; // 0x60
+		::UnityEngine::Transform* _LineBottom; // 0x68
+		::UnityEngine::Transform* _NodeMaxHint; // 0x70
 		::System::Nullable_1<::System::Int32> _IconPrefabIndex; // 0x78
 		::System::Void _ctor(::RPG::Client::ElationBuffPresenterUIParam* a1)
 		{

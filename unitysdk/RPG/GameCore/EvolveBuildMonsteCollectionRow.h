@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EvolveBuildMonsteCollectionRow; }
 
-#define RPG_GAMECORE_EVOLVEBUILDMONSTECOLLECTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E890F80)
-#define RPG_GAMECORE_EVOLVEBUILDMONSTECOLLECTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E890960)
+#define RPG_GAMECORE_EVOLVEBUILDMONSTECOLLECTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F725DA0)
+#define RPG_GAMECORE_EVOLVEBUILDMONSTECOLLECTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7257C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildMonsteCollectionRow_TypeDefinitionIndex = 11455;
+	inline static constexpr unsigned int EvolveBuildMonsteCollectionRow_TypeDefinitionIndex = 11818;
 
 	class EvolveBuildMonsteCollectionRow : public ::System::Object
 	{

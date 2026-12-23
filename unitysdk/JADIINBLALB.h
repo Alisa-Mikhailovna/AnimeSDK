@@ -1,20 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JADIINBLALB_TypeDefinitionIndex = 32492;
+inline static constexpr unsigned int JADIINBLALB_TypeDefinitionIndex = 33250;
 
 	enum class JADIINBLALB : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		GJHBHLCAFPG = 5118,
-		LBBFEOIBHGK = 5171,
-		EHJLKMMHGFM = 5159,
-		LEFONMLBIGB = 5170,
-		IMJKPOEDFDH = 5119,
-		INBLCJJGMKJ = 5174,
-		FMGAHJHKACP = 5187,
-		HFCGJMALAFG = 5131,
-		HAGCKNHKEOG = 5106,
-		INODKICNKCI = 5127,
-		HBHECCOIPBC = 5105,
+		INODKICNKCI = 5108,
+		HAGCKNHKEOG = 5126,
+		IMJKPOEDFDH = 5154,
+		INBLCJJGMKJ = 5183,
+		GJHBHLCAFPG = 5191,
+		LBBFEOIBHGK = 5133,
+		HFCGJMALAFG = 5196,
+		FMGAHJHKACP = 5142,
+		HBHECCOIPBC = 5173,
+		EHJLKMMHGFM = 5107,
+		LEFONMLBIGB = 5178,
 	};

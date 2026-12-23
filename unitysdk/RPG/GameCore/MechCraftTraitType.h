@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MechCraftTraitType_TypeDefinitionIndex = 12027;
+	inline static constexpr unsigned int MechCraftTraitType_TypeDefinitionIndex = 12390;
 
 	enum class MechCraftTraitType : ::System::Int32
 	{

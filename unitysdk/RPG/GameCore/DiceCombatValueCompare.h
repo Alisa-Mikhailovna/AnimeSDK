@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatValueCompare_TypeDefinitionIndex = 16269;
+	inline static constexpr unsigned int DiceCombatValueCompare_TypeDefinitionIndex = 16639;
 
 	enum class DiceCombatValueCompare : ::System::Int32
 	{

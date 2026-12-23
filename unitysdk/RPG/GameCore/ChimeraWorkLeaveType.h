@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraWorkLeaveType_TypeDefinitionIndex = 15983;
+	inline static constexpr unsigned int ChimeraWorkLeaveType_TypeDefinitionIndex = 16353;
 
 	enum class ChimeraWorkLeaveType : ::System::Int32
 	{

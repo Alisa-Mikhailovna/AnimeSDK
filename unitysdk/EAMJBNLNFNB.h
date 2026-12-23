@@ -3,47 +3,47 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define EAMJBNLNFNB_CCTOR_OFFSET UNITYSDK_OFFSET(0x134753E0)
-#define EAMJBNLNFNB_CTOR_OFFSET UNITYSDK_OFFSET(0x134753D0)
+#define EAMJBNLNFNB_CCTOR_OFFSET UNITYSDK_OFFSET(0x14B11E30)
+#define EAMJBNLNFNB_CTOR_OFFSET UNITYSDK_OFFSET(0x14B11E20)
 
-inline static constexpr unsigned int EAMJBNLNFNB_TypeDefinitionIndex = 61306;
+inline static constexpr unsigned int EAMJBNLNFNB_TypeDefinitionIndex = 62443;
 
 	class EAMJBNLNFNB : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_PDLGOGFGNKJ()
-		{
-			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x1AA80);
-		}
-
-		static ::System::String** StaticGet_KEBGFEBMOIN()
-		{
-			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x1AA88);
-		}
-
-		static ::System::String** StaticGet_MEDDJBBFGKK()
-		{
-			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x1AA90);
-		}
-
 		static ::System::String** StaticGet_LJIDBOJFICD()
 		{
-			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x1AA98);
+			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x86D0);
 		}
 
 		static ::System::String** StaticGet_GIMHBJFLCCO()
 		{
-			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x1AAA0);
+			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x86D8);
 		}
 
 		static ::System::String** StaticGet_FFONHOEAOID()
 		{
-			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x1AAA8);
+			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x86E0);
 		}
 
 		static ::System::String** StaticGet_AGNCBCLHEBM()
 		{
-			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x1AAB0);
+			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x86E8);
+		}
+
+		static ::System::String** StaticGet_PDLGOGFGNKJ()
+		{
+			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x86F0);
+		}
+
+		static ::System::String** StaticGet_MEDDJBBFGKK()
+		{
+			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x86F8);
+		}
+
+		static ::System::String** StaticGet_KEBGFEBMOIN()
+		{
+			return (::System::String**)UnitySDK::FromName("", "EAMJBNLNFNB")->GetStaticField(0x8700);
 		}
 
 		::System::Void _ctor()

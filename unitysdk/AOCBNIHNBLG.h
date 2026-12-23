@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TutorialWaitCustomString; }
 
-#define AOCBNIHNBLG_CTOR_OFFSET UNITYSDK_OFFSET(0x1671DA80)
+#define AOCBNIHNBLG_CTOR_OFFSET UNITYSDK_OFFSET(0x1738D980)
 
-inline static constexpr unsigned int AOCBNIHNBLG_TypeDefinitionIndex = 60101;
+inline static constexpr unsigned int AOCBNIHNBLG_TypeDefinitionIndex = 61237;
 
 	class AOCBNIHNBLG : public ::MPLFJICIMNH
 	{

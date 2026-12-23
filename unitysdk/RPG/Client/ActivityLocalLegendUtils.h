@@ -8,27 +8,27 @@ namespace RPG::Client { class MonsterData; }
 namespace RPG::Client { class StarFightRedDotFilter; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0xCE76760)
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_CREATEFRIENDRECOMMENDATION_OFFSET UNITYSDK_OFFSET(0xCE76120)
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_CREATESTATISTICSRECOMMENDATION_OFFSET UNITYSDK_OFFSET(0xCE760D0)
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_GETMONSTERDATALIST_OFFSET UNITYSDK_OFFSET(0xCE76170)
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_GET_NATIVEFILTER_OFFSET UNITYSDK_OFFSET(0xCE765D0)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0xD710AE0)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_CREATEFRIENDRECOMMENDATION_OFFSET UNITYSDK_OFFSET(0xD7104B0)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_CREATESTATISTICSRECOMMENDATION_OFFSET UNITYSDK_OFFSET(0xD710460)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_GETMONSTERDATALIST_OFFSET UNITYSDK_OFFSET(0xD710500)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDUTILS_GET_NATIVEFILTER_OFFSET UNITYSDK_OFFSET(0xD710950)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityLocalLegendUtils_TypeDefinitionIndex = 62968;
+	inline static constexpr unsigned int ActivityLocalLegendUtils_TypeDefinitionIndex = 64144;
 
 	class ActivityLocalLegendUtils : public ::System::Object
 	{
 	public:
 		static ::RPG::Client::StarFightRedDotFilter** StaticGet__NativeFilter()
 		{
-			return (::RPG::Client::StarFightRedDotFilter**)UnitySDK::FromName("RPG.Client", "ActivityLocalLegendUtils")->GetStaticField(0x2A550);
+			return (::RPG::Client::StarFightRedDotFilter**)UnitySDK::FromName("RPG.Client", "ActivityLocalLegendUtils")->GetStaticField(0x38B90);
 		}
 
 		static ::System::UInt32* StaticGet_REWARD_ID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "ActivityLocalLegendUtils")->GetStaticField(0x88D0);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "ActivityLocalLegendUtils")->GetStaticField(0xD3D0);
 		}
 
 		static ::System::Void _cctor()

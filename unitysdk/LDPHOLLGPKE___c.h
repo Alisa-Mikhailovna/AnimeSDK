@@ -4,18 +4,18 @@
 class LDPHOLLGPKE;
 namespace System { class Object; }
 
-#define LDPHOLLGPKE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC42210)
-#define LDPHOLLGPKE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC42250)
-#define LDPHOLLGPKE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FC42260)
+#define LDPHOLLGPKE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B20930)
+#define LDPHOLLGPKE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B20970)
+#define LDPHOLLGPKE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20B20980)
 
-inline static constexpr unsigned int LDPHOLLGPKE___c_TypeDefinitionIndex = 31381;
+inline static constexpr unsigned int LDPHOLLGPKE___c_TypeDefinitionIndex = 32139;
 
 	class LDPHOLLGPKE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BF70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13280);
 		}
 
 		static ::System::Void _cctor()

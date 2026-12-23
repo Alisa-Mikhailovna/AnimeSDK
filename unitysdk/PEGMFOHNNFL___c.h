@@ -4,18 +4,18 @@
 class PEGMFOHNNFL;
 namespace System { class Object; }
 
-#define PEGMFOHNNFL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1E6DA0)
-#define PEGMFOHNNFL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1E6DE0)
-#define PEGMFOHNNFL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F1E6DF0)
+#define PEGMFOHNNFL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200AEE90)
+#define PEGMFOHNNFL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200AEED0)
+#define PEGMFOHNNFL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x200AEEE0)
 
-inline static constexpr unsigned int PEGMFOHNNFL___c_TypeDefinitionIndex = 29970;
+inline static constexpr unsigned int PEGMFOHNNFL___c_TypeDefinitionIndex = 30730;
 
 	class PEGMFOHNNFL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30610);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14560);
 		}
 
 		static ::System::Void _cctor()

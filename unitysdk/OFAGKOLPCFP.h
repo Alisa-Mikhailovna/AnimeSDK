@@ -4,10 +4,10 @@
 #include "unitysdk/OIPMNNAHIFP.h"
 class PEDNMPONAAO;
 
-#define OFAGKOLPCFP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC6F2920)
-#define OFAGKOLPCFP_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F2A00)
+#define OFAGKOLPCFP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCF14570)
+#define OFAGKOLPCFP_CTOR_OFFSET UNITYSDK_OFFSET(0xCF14650)
 
-inline static constexpr unsigned int OFAGKOLPCFP_TypeDefinitionIndex = 64093;
+inline static constexpr unsigned int OFAGKOLPCFP_TypeDefinitionIndex = 65271;
 
 	class OFAGKOLPCFP : public ::System::Object
 	{

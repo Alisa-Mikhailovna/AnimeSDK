@@ -5,7 +5,7 @@ namespace UnityEngine::VFX { class VisualEffectAsset; }
 
 namespace UnityEngine::VFX
 {
-	inline static constexpr unsigned int VFXEventAttribute_TypeDefinitionIndex = 6044;
+	inline static constexpr unsigned int VFXEventAttribute_TypeDefinitionIndex = 6057;
 
 	class VFXEventAttribute : public ::System::Object
 	{

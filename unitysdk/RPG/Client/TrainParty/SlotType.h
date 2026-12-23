@@ -3,7 +3,7 @@
 
 namespace RPG::Client::TrainParty
 {
-	inline static constexpr unsigned int SlotType_TypeDefinitionIndex = 76461;
+	inline static constexpr unsigned int SlotType_TypeDefinitionIndex = 77705;
 
 	enum class SlotType : ::System::Int32
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define CHFBOKNPNPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCFB0)
+#define CHFBOKNPNPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA38B60)
 
-inline static constexpr unsigned int CHFBOKNPNPN_TypeDefinitionIndex = 43038;
+inline static constexpr unsigned int CHFBOKNPNPN_TypeDefinitionIndex = 43684;
 
 	class CHFBOKNPNPN : public ::System::Exception
 	{

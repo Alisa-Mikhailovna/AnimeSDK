@@ -3,10 +3,10 @@
 class AEFGJJICLON;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BGCIPDAANJK_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFE7B0)
-#define BGCIPDAANJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAFE7E0)
+#define BGCIPDAANJK_CTOR_OFFSET UNITYSDK_OFFSET(0xC20C490)
+#define BGCIPDAANJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC20C4C0)
 
-inline static constexpr unsigned int BGCIPDAANJK_TypeDefinitionIndex = 54988;
+inline static constexpr unsigned int BGCIPDAANJK_TypeDefinitionIndex = 56117;
 
 	class BGCIPDAANJK
 	{

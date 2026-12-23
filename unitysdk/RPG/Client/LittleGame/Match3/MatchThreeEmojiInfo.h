@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_LITTLEGAME_MATCH3_MATCHTHREEEMOJIINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCC310)
+#define RPG_CLIENT_LITTLEGAME_MATCH3_MATCHTHREEEMOJIINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA26880)
 
 namespace RPG::Client::LittleGame::Match3
 {
-	inline static constexpr unsigned int MatchThreeEmojiInfo_TypeDefinitionIndex = 43998;
+	inline static constexpr unsigned int MatchThreeEmojiInfo_TypeDefinitionIndex = 44656;
 
 	class MatchThreeEmojiInfo : public ::System::Object
 	{

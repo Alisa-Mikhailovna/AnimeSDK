@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightRoleSwitchConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTROLESWITCHCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E951670)
-#define RPG_GAMECORE_GRIDFIGHTROLESWITCHCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9514A0)
+#define RPG_GAMECORE_GRIDFIGHTROLESWITCHCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7E18E0)
+#define RPG_GAMECORE_GRIDFIGHTROLESWITCHCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7E1710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleSwitchConfigRow_TypeDefinitionIndex = 13629;
+	inline static constexpr unsigned int GridFightRoleSwitchConfigRow_TypeDefinitionIndex = 13995;
 
 	class GridFightRoleSwitchConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ParamList; // 0x10
-		::RPG::GameCore::RoleSwitchCondType Condition; // 0x18
-		::System::UInt32 RoleID; // 0x1C
+		::System::UInt32 RoleID; // 0x18
+		::RPG::GameCore::RoleSwitchCondType Condition; // 0x1C
 		::System::UInt32 BaseRoleID; // 0x20
 		::System::Void _ctor()
 		{

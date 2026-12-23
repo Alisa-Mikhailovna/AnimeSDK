@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int ISlotTimeline_TypeDefinitionIndex = 40528;
+	inline static constexpr unsigned int ISlotTimeline_TypeDefinitionIndex = 41187;
 
 	class ISlotTimeline
 	{

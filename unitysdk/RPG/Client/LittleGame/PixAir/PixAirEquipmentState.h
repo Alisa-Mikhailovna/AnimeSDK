@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::PixAir
 {
-	inline static constexpr unsigned int PixAirEquipmentState_TypeDefinitionIndex = 44666;
+	inline static constexpr unsigned int PixAirEquipmentState_TypeDefinitionIndex = 45363;
 
 	enum class PixAirEquipmentState : ::System::Int32
 	{

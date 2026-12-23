@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEmoPlayableGraph_EyeState_TypeDefinitionIndex = 73139;
+	inline static constexpr unsigned int MonoEmoPlayableGraph_EyeState_TypeDefinitionIndex = 74350;
 
 	enum class MonoEmoPlayableGraph_EyeState : ::System::Int32
 	{

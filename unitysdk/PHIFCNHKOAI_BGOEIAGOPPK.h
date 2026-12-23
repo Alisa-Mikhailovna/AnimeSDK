@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int PHIFCNHKOAI_BGOEIAGOPPK_TypeDefinitionIndex = 31151;
+
+	enum class PHIFCNHKOAI_BGOEIAGOPPK : ::System::Int32
+	{
+		NLCDGIPGFDJ = 0,
+		FFBEPFLBHPL = 85,
+		JLCLHAKNMLL = 1116,
+		LFIDNOAECMN = 1477,
+		MCCMPFENGCD = 785,
+		IJBCFCMIJNK = 231,
+		FLDEMEJEODJ = 1851,
+		KDBKIPPHMFI = 108,
+		IFDICIIOHHI = 649,
+		GDAMHENIIDJ = 1592,
+		GEPGMIEPBMB = 822,
+		DPKFJEEJABC = 1652,
+		BMFKPELKAJF = 1426,
+	};

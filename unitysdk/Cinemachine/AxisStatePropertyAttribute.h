@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define CINEMACHINE_AXISSTATEPROPERTYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x174A4050)
+#define CINEMACHINE_AXISSTATEPROPERTYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x17D9E130)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int AxisStatePropertyAttribute_TypeDefinitionIndex = 40751;
+	inline static constexpr unsigned int AxisStatePropertyAttribute_TypeDefinitionIndex = 41410;
 
 	class AxisStatePropertyAttribute : public ::UnityEngine::PropertyAttribute
 	{

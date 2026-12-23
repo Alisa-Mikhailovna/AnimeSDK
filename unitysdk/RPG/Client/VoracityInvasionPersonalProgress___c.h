@@ -5,25 +5,25 @@ namespace RPG::Client { class QuestData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_VORACITYINVASIONPERSONALPROGRESS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEF1CDF0)
-#define RPG_CLIENT_VORACITYINVASIONPERSONALPROGRESS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEF1CE30)
-#define RPG_CLIENT_VORACITYINVASIONPERSONALPROGRESS___C__GET_QUESTDATALIST_B__6_0_OFFSET UNITYSDK_OFFSET(0xEF1CE40)
+#define RPG_CLIENT_VORACITYINVASIONPERSONALPROGRESS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF9136E0)
+#define RPG_CLIENT_VORACITYINVASIONPERSONALPROGRESS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF913720)
+#define RPG_CLIENT_VORACITYINVASIONPERSONALPROGRESS___C__GET_QUESTDATALIST_B__6_0_OFFSET UNITYSDK_OFFSET(0xF913730)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VoracityInvasionPersonalProgress___c_TypeDefinitionIndex = 70210;
+	inline static constexpr unsigned int VoracityInvasionPersonalProgress___c_TypeDefinitionIndex = 71412;
 
 	class VoracityInvasionPersonalProgress___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x550A0);
+			return (::System::Func_2<::RPG::Client::QuestData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x49D20);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x550A8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x49D28);
 		}
 
 		static ::System::Void _cctor()

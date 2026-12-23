@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int SealAnimType_TypeDefinitionIndex = 43148;
+	inline static constexpr unsigned int SealAnimType_TypeDefinitionIndex = 43796;
 
 	enum class SealAnimType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CharacterReplaceOriginMaterial; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IMOFBPNDDBD_CTOR_OFFSET UNITYSDK_OFFSET(0xB810F50)
-#define IMOFBPNDDBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB810F80)
+#define IMOFBPNDDBD_CTOR_OFFSET UNITYSDK_OFFSET(0xBE983D0)
+#define IMOFBPNDDBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE98400)
 
-inline static constexpr unsigned int IMOFBPNDDBD_TypeDefinitionIndex = 57564;
+inline static constexpr unsigned int IMOFBPNDDBD_TypeDefinitionIndex = 58695;
 
 	class IMOFBPNDDBD
 	{

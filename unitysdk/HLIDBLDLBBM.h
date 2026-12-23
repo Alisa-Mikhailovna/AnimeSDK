@@ -15,81 +15,81 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define HLIDBLDLBBM_BCECGGBFEHK_OFFSET UNITYSDK_OFFSET(0x1F8BC520)
-#define HLIDBLDLBBM_BELBNJKGKAG_OFFSET UNITYSDK_OFFSET(0x1F8BC530)
-#define HLIDBLDLBBM_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F8BCC70)
-#define HLIDBLDLBBM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8BD440)
-#define HLIDBLDLBBM_CGPEBNJCGPF_OFFSET UNITYSDK_OFFSET(0x1F8BC540)
-#define HLIDBLDLBBM_CIBEMIPAPLH_OFFSET UNITYSDK_OFFSET(0x1F8BC4D0)
-#define HLIDBLDLBBM_CLONE_OFFSET UNITYSDK_OFFSET(0x1F8BC3E0)
-#define HLIDBLDLBBM_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F8BC2A0)
-#define HLIDBLDLBBM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BC230)
-#define HLIDBLDLBBM_DBFHLAPFFPP_OFFSET UNITYSDK_OFFSET(0x1F8BC4C0)
-#define HLIDBLDLBBM_DGKKOJFDIMH_OFFSET UNITYSDK_OFFSET(0x1F8BC490)
-#define HLIDBLDLBBM_DLBJCOEDMIN_OFFSET UNITYSDK_OFFSET(0x1F8BC480)
-#define HLIDBLDLBBM_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F8BC5B0)
-#define HLIDBLDLBBM_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F8BC550)
-#define HLIDBLDLBBM_FEAIHEKBAIM_OFFSET UNITYSDK_OFFSET(0x1F8BC4B0)
-#define HLIDBLDLBBM_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F8BC6D0)
-#define HLIDBLDLBBM_GJADKBNFLPP_OFFSET UNITYSDK_OFFSET(0x1F8BC4F0)
-#define HLIDBLDLBBM_GKMJBFOINMH_OFFSET UNITYSDK_OFFSET(0x1F8BC500)
-#define HLIDBLDLBBM_ICMCGHDHBMJ_OFFSET UNITYSDK_OFFSET(0x1F8BC510)
-#define HLIDBLDLBBM_IONAOLENJBF_OFFSET UNITYSDK_OFFSET(0x1F8BC4E0)
-#define HLIDBLDLBBM_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1F8BC1C0)
-#define HLIDBLDLBBM_LAIBDDKPHCA_OFFSET UNITYSDK_OFFSET(0x1F8BC470)
-#define HLIDBLDLBBM_LHPMMFKFOAI_OFFSET UNITYSDK_OFFSET(0x1F8BC430)
-#define HLIDBLDLBBM_LPCNADNIAAA_OFFSET UNITYSDK_OFFSET(0x1F8BC460)
-#define HLIDBLDLBBM_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F8BD230)
-#define HLIDBLDLBBM_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F8BD0E0)
-#define HLIDBLDLBBM_NACAIOJLBNP_OFFSET UNITYSDK_OFFSET(0x1F8BC450)
-#define HLIDBLDLBBM_NDFFKGLCBOA_OFFSET UNITYSDK_OFFSET(0x1F8BC4A0)
-#define HLIDBLDLBBM_NIOKFMNHIGE_OFFSET UNITYSDK_OFFSET(0x1F8BC440)
-#define HLIDBLDLBBM_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F8BC220)
-#define HLIDBLDLBBM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F8BC7B0)
-#define HLIDBLDLBBM_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F8BC810)
+#define HLIDBLDLBBM_BCECGGBFEHK_OFFSET UNITYSDK_OFFSET(0x20792020)
+#define HLIDBLDLBBM_BELBNJKGKAG_OFFSET UNITYSDK_OFFSET(0x20792030)
+#define HLIDBLDLBBM_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20792830)
+#define HLIDBLDLBBM_CCTOR_OFFSET UNITYSDK_OFFSET(0x20793010)
+#define HLIDBLDLBBM_CGPEBNJCGPF_OFFSET UNITYSDK_OFFSET(0x20792040)
+#define HLIDBLDLBBM_CIBEMIPAPLH_OFFSET UNITYSDK_OFFSET(0x207920A0)
+#define HLIDBLDLBBM_CLONE_OFFSET UNITYSDK_OFFSET(0x20791F90)
+#define HLIDBLDLBBM_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20791E60)
+#define HLIDBLDLBBM_CTOR_OFFSET UNITYSDK_OFFSET(0x20791DF0)
+#define HLIDBLDLBBM_DBFHLAPFFPP_OFFSET UNITYSDK_OFFSET(0x20792090)
+#define HLIDBLDLBBM_DGKKOJFDIMH_OFFSET UNITYSDK_OFFSET(0x20791FF0)
+#define HLIDBLDLBBM_DLBJCOEDMIN_OFFSET UNITYSDK_OFFSET(0x207920D0)
+#define HLIDBLDLBBM_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20792160)
+#define HLIDBLDLBBM_EQUALS_OFFSET UNITYSDK_OFFSET(0x20792100)
+#define HLIDBLDLBBM_FEAIHEKBAIM_OFFSET UNITYSDK_OFFSET(0x207920B0)
+#define HLIDBLDLBBM_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20792280)
+#define HLIDBLDLBBM_GJADKBNFLPP_OFFSET UNITYSDK_OFFSET(0x20792070)
+#define HLIDBLDLBBM_GKMJBFOINMH_OFFSET UNITYSDK_OFFSET(0x20792080)
+#define HLIDBLDLBBM_ICMCGHDHBMJ_OFFSET UNITYSDK_OFFSET(0x20792010)
+#define HLIDBLDLBBM_IONAOLENJBF_OFFSET UNITYSDK_OFFSET(0x20791FE0)
+#define HLIDBLDLBBM_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20791D80)
+#define HLIDBLDLBBM_LAIBDDKPHCA_OFFSET UNITYSDK_OFFSET(0x207920C0)
+#define HLIDBLDLBBM_LHPMMFKFOAI_OFFSET UNITYSDK_OFFSET(0x207920E0)
+#define HLIDBLDLBBM_LPCNADNIAAA_OFFSET UNITYSDK_OFFSET(0x20792060)
+#define HLIDBLDLBBM_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20792DF0)
+#define HLIDBLDLBBM_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20792CA0)
+#define HLIDBLDLBBM_NACAIOJLBNP_OFFSET UNITYSDK_OFFSET(0x20792050)
+#define HLIDBLDLBBM_NDFFKGLCBOA_OFFSET UNITYSDK_OFFSET(0x20792000)
+#define HLIDBLDLBBM_NIOKFMNHIGE_OFFSET UNITYSDK_OFFSET(0x207920F0)
+#define HLIDBLDLBBM_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20791DE0)
+#define HLIDBLDLBBM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20792370)
+#define HLIDBLDLBBM_WRITETO_OFFSET UNITYSDK_OFFSET(0x207923D0)
 
-inline static constexpr unsigned int HLIDBLDLBBM_TypeDefinitionIndex = 29233;
+inline static constexpr unsigned int HLIDBLDLBBM_TypeDefinitionIndex = 29993;
 
 	class HLIDBLDLBBM : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::EHMEPOMCGNG*>* FIPHIFKJKDA; // 0x18
-		::Google::Protobuf::Collections::RepeatedField_1<::LPGJPLMHKFL*>* HGELOMDPHGI; // 0x20
+		::Google::Protobuf::Collections::RepeatedField_1<::EHMEPOMCGNG*>* FIPHIFKJKDA; // 0x10
+		::Google::Protobuf::Collections::RepeatedField_1<::LPGJPLMHKFL*>* HGELOMDPHGI; // 0x18
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x20
 		::System::UInt64 OGLCKCMGDNJ; // 0x28
-		::System::UInt32 ELMMELNDEBE; // 0x30
-		::System::UInt32 EHHPPMPDJOM; // 0x34
-		::System::UInt32 IJOPDHHJBGN; // 0x38
-		::System::UInt32 OKNGIHGGAPI; // 0x3C
-		::System::Boolean ICMBCPLLDLA; // 0x40
-		::System::Boolean FCDHKKAHONG; // 0x41
+		::System::Boolean FCDHKKAHONG; // 0x30
+		::System::Boolean ICMBCPLLDLA; // 0x31
 		::System::Byte _padding0[0x2];
-		::DILHPBMCOFK AGIEMFKEBEC; // 0x44
-		static ::Google::Protobuf::MessageParser_1<::HLIDBLDLBBM*>** StaticGet_CHLCMCKIGKG()
-		{
-			return (::Google::Protobuf::MessageParser_1<::HLIDBLDLBBM*>**)UnitySDK::FromName("", "HLIDBLDLBBM")->GetStaticField(0x38890);
-		}
-
+		::System::UInt32 IJOPDHHJBGN; // 0x34
+		::System::UInt32 EHHPPMPDJOM; // 0x38
+		::DILHPBMCOFK AGIEMFKEBEC; // 0x3C
+		::System::UInt32 OKNGIHGGAPI; // 0x40
+		::System::UInt32 ELMMELNDEBE; // 0x44
 		static ::Google::Protobuf::FieldCodec_1<::EHMEPOMCGNG*>** StaticGet_PAIEBPAJMBG()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::EHMEPOMCGNG*>**)UnitySDK::FromName("", "HLIDBLDLBBM")->GetStaticField(0x38898);
+			return (::Google::Protobuf::FieldCodec_1<::EHMEPOMCGNG*>**)UnitySDK::FromName("", "HLIDBLDLBBM")->GetStaticField(0x22900);
+		}
+
+		static ::Google::Protobuf::MessageParser_1<::HLIDBLDLBBM*>** StaticGet_CHLCMCKIGKG()
+		{
+			return (::Google::Protobuf::MessageParser_1<::HLIDBLDLBBM*>**)UnitySDK::FromName("", "HLIDBLDLBBM")->GetStaticField(0x22908);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::LPGJPLMHKFL*>** StaticGet_DABOCGGDGAP()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::LPGJPLMHKFL*>**)UnitySDK::FromName("", "HLIDBLDLBBM")->GetStaticField(0x388A0);
+			return (::Google::Protobuf::FieldCodec_1<::LPGJPLMHKFL*>**)UnitySDK::FromName("", "HLIDBLDLBBM")->GetStaticField(0x22910);
 		}
 
-		// static const ::System::Object LEADAINFKLE; // 0x0
-		// static const ::System::Object EHLCLFDDKDA; // 0x0
-		// static const ::System::Object CHOFGGDOMBK; // 0x0
-		// static const ::System::Object POKHONLHDKF; // 0x0
-		// static const ::System::Object JIHDJDPFNCC; // 0x0
-		// static const ::System::Object FAPGHBODPOE; // 0x0
 		// static const ::System::Object NCHMGNOPAAO; // 0x0
-		// static const ::System::Object PDDPIDJFIDB; // 0x0
+		// static const ::System::Object POKHONLHDKF; // 0x0
 		// static const ::System::Object GDNKJDNMILL; // 0x0
 		// static const ::System::Object ILIOGFABCNK; // 0x0
+		// static const ::System::Object EHLCLFDDKDA; // 0x0
+		// static const ::System::Object PDDPIDJFIDB; // 0x0
+		// static const ::System::Object FAPGHBODPOE; // 0x0
+		// static const ::System::Object JIHDJDPFNCC; // 0x0
+		// static const ::System::Object CHOFGGDOMBK; // 0x0
+		// static const ::System::Object LEADAINFKLE; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_CTOR_OFFSET))(this);
@@ -120,34 +120,9 @@ inline static constexpr unsigned int HLIDBLDLBBM_TypeDefinitionIndex = 29233;
 			return ((::HLIDBLDLBBM*(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_CLONE_OFFSET))(this);
 		}
 
-		::System::UInt32 LHPMMFKFOAI()
+		::Google::Protobuf::Collections::RepeatedField_1<::EHMEPOMCGNG*>* IONAOLENJBF()
 		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_LHPMMFKFOAI_OFFSET))(this);
-		}
-
-		::System::Void NIOKFMNHIGE(::System::UInt32 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_NIOKFMNHIGE_OFFSET))(this, a1);
-		}
-
-		::System::UInt32 NACAIOJLBNP()
-		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_NACAIOJLBNP_OFFSET))(this);
-		}
-
-		::System::Void LPCNADNIAAA(::System::UInt32 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_LPCNADNIAAA_OFFSET))(this, a1);
-		}
-
-		::System::Boolean LAIBDDKPHCA()
-		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_LAIBDDKPHCA_OFFSET))(this);
-		}
-
-		::System::Void DLBJCOEDMIN(::System::Boolean a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_DLBJCOEDMIN_OFFSET))(this, a1);
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::EHMEPOMCGNG*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_IONAOLENJBF_OFFSET))(this);
 		}
 
 		::System::UInt32 DGKKOJFDIMH()
@@ -158,36 +133,6 @@ inline static constexpr unsigned int HLIDBLDLBBM_TypeDefinitionIndex = 29233;
 		::System::Void NDFFKGLCBOA(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_NDFFKGLCBOA_OFFSET))(this, a1);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::LPGJPLMHKFL*>* FEAIHEKBAIM()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::LPGJPLMHKFL*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_FEAIHEKBAIM_OFFSET))(this);
-		}
-
-		::System::UInt64 DBFHLAPFFPP()
-		{
-			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_DBFHLAPFFPP_OFFSET))(this);
-		}
-
-		::System::Void CIBEMIPAPLH(::System::UInt64 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_CIBEMIPAPLH_OFFSET))(this, a1);
-		}
-
-		::Google::Protobuf::Collections::RepeatedField_1<::EHMEPOMCGNG*>* IONAOLENJBF()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::EHMEPOMCGNG*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_IONAOLENJBF_OFFSET))(this);
-		}
-
-		::DILHPBMCOFK GJADKBNFLPP()
-		{
-			return ((::DILHPBMCOFK(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_GJADKBNFLPP_OFFSET))(this);
-		}
-
-		::System::Void GKMJBFOINMH(::DILHPBMCOFK a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::DILHPBMCOFK))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_GKMJBFOINMH_OFFSET))(this, a1);
 		}
 
 		::System::Boolean ICMCGHDHBMJ()
@@ -208,6 +153,61 @@ inline static constexpr unsigned int HLIDBLDLBBM_TypeDefinitionIndex = 29233;
 		::System::Void CGPEBNJCGPF(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_CGPEBNJCGPF_OFFSET))(this, a1);
+		}
+
+		::System::UInt32 NACAIOJLBNP()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_NACAIOJLBNP_OFFSET))(this);
+		}
+
+		::System::Void LPCNADNIAAA(::System::UInt32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_LPCNADNIAAA_OFFSET))(this, a1);
+		}
+
+		::DILHPBMCOFK GJADKBNFLPP()
+		{
+			return ((::DILHPBMCOFK(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_GJADKBNFLPP_OFFSET))(this);
+		}
+
+		::System::Void GKMJBFOINMH(::DILHPBMCOFK a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::DILHPBMCOFK))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_GKMJBFOINMH_OFFSET))(this, a1);
+		}
+
+		::System::UInt64 DBFHLAPFFPP()
+		{
+			return ((::System::UInt64(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_DBFHLAPFFPP_OFFSET))(this);
+		}
+
+		::System::Void CIBEMIPAPLH(::System::UInt64 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt64))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_CIBEMIPAPLH_OFFSET))(this, a1);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::LPGJPLMHKFL*>* FEAIHEKBAIM()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::LPGJPLMHKFL*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_FEAIHEKBAIM_OFFSET))(this);
+		}
+
+		::System::Boolean LAIBDDKPHCA()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_LAIBDDKPHCA_OFFSET))(this);
+		}
+
+		::System::Void DLBJCOEDMIN(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_DLBJCOEDMIN_OFFSET))(this, a1);
+		}
+
+		::System::UInt32 LHPMMFKFOAI()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_LHPMMFKFOAI_OFFSET))(this);
+		}
+
+		::System::Void NIOKFMNHIGE(::System::UInt32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + HLIDBLDLBBM_NIOKFMNHIGE_OFFSET))(this, a1);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

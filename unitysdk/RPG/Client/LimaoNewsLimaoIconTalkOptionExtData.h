@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LIMAONEWSLIMAOICONTALKOPTIONEXTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDE4A0E0)
+#define RPG_CLIENT_LIMAONEWSLIMAOICONTALKOPTIONEXTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE7D39A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LimaoNewsLimaoIconTalkOptionExtData_TypeDefinitionIndex = 69987;
+	inline static constexpr unsigned int LimaoNewsLimaoIconTalkOptionExtData_TypeDefinitionIndex = 71189;
 
 	class LimaoNewsLimaoIconTalkOptionExtData : public ::System::Object
 	{

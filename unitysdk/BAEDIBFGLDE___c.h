@@ -4,18 +4,18 @@
 class BAEDIBFGLDE;
 namespace System { class Object; }
 
-#define BAEDIBFGLDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA6D2A0)
-#define BAEDIBFGLDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA6D2E0)
-#define BAEDIBFGLDE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FA6D2F0)
+#define BAEDIBFGLDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20939AF0)
+#define BAEDIBFGLDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20939B30)
+#define BAEDIBFGLDE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20939B40)
 
-inline static constexpr unsigned int BAEDIBFGLDE___c_TypeDefinitionIndex = 28596;
+inline static constexpr unsigned int BAEDIBFGLDE___c_TypeDefinitionIndex = 29356;
 
 	class BAEDIBFGLDE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E5F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x365C0);
 		}
 
 		static ::System::Void _cctor()

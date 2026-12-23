@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Prop { class ChimeraDuelBubbleData; }
 
-#define CLJKFDBEHOK_CTOR_OFFSET UNITYSDK_OFFSET(0xE356630)
-#define CLJKFDBEHOK_KAJDHKHENLI_OFFSET UNITYSDK_OFFSET(0xE3565D0)
+#define CLJKFDBEHOK_CTOR_OFFSET UNITYSDK_OFFSET(0xED5E8D0)
+#define CLJKFDBEHOK_KAJDHKHENLI_OFFSET UNITYSDK_OFFSET(0xED5E870)
 
-inline static constexpr unsigned int CLJKFDBEHOK_TypeDefinitionIndex = 81024;
+inline static constexpr unsigned int CLJKFDBEHOK_TypeDefinitionIndex = 82929;
 
 	class CLJKFDBEHOK : public ::System::Object
 	{

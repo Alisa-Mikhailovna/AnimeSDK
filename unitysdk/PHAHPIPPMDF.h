@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PHAHPIPPMDF_TypeDefinitionIndex = 27792;
+inline static constexpr unsigned int PHAHPIPPMDF_TypeDefinitionIndex = 28510;
 
 	enum class PHAHPIPPMDF : ::System::Int32
 	{

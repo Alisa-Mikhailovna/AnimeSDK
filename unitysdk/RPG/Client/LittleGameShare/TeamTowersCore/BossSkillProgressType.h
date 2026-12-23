@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::TeamTowersCore
 {
-	inline static constexpr unsigned int BossSkillProgressType_TypeDefinitionIndex = 38003;
+	inline static constexpr unsigned int BossSkillProgressType_TypeDefinitionIndex = 38663;
 
 	enum class BossSkillProgressType : ::System::Byte
 	{

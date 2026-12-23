@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_VIGNETTEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x106370)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_VIGNETTEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10C2B0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int VignetteParameter_TypeDefinitionIndex = 49670;
+	inline static constexpr unsigned int VignetteParameter_TypeDefinitionIndex = 50532;
 
 	struct alignas(4) VignetteParameter
 	{

@@ -3,10 +3,10 @@
 class ANNAJHLHKLD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MDAFBMOOCLK_CTOR_OFFSET UNITYSDK_OFFSET(0xC13A6B0)
-#define MDAFBMOOCLK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC13A6E0)
+#define MDAFBMOOCLK_CTOR_OFFSET UNITYSDK_OFFSET(0xC8BB110)
+#define MDAFBMOOCLK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8BB140)
 
-inline static constexpr unsigned int MDAFBMOOCLK_TypeDefinitionIndex = 57612;
+inline static constexpr unsigned int MDAFBMOOCLK_TypeDefinitionIndex = 58743;
 
 	class MDAFBMOOCLK
 	{

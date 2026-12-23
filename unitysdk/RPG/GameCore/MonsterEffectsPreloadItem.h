@@ -6,12 +6,12 @@ namespace RPG::GameCore { class MonsterEffectsPreloadItem; }
 namespace RPG::GameCore { class PreloadItemSilence; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MONSTEREFFECTSPRELOADITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EACB3D0)
-#define RPG_GAMECORE_MONSTEREFFECTSPRELOADITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EACB240)
+#define RPG_GAMECORE_MONSTEREFFECTSPRELOADITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F975840)
+#define RPG_GAMECORE_MONSTEREFFECTSPRELOADITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9756B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterEffectsPreloadItem_TypeDefinitionIndex = 16528;
+	inline static constexpr unsigned int MonsterEffectsPreloadItem_TypeDefinitionIndex = 16959;
 
 	class MonsterEffectsPreloadItem : public ::RPG::GameCore::JsonConfig
 	{

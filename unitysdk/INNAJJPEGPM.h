@@ -6,22 +6,22 @@ namespace RPG::GameCore { class PropCurveReadMoveRatio; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define INNAJJPEGPM_CTOR_OFFSET UNITYSDK_OFFSET(0xB829080)
-#define INNAJJPEGPM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB829090)
-#define INNAJJPEGPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8290E0)
-#define INNAJJPEGPM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB8296A0)
-#define INNAJJPEGPM_TICK_OFFSET UNITYSDK_OFFSET(0xB8291B0)
+#define INNAJJPEGPM_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB1D60)
+#define INNAJJPEGPM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBEB1D70)
+#define INNAJJPEGPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEB1DC0)
+#define INNAJJPEGPM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBEB2380)
+#define INNAJJPEGPM_TICK_OFFSET UNITYSDK_OFFSET(0xBEB1E90)
 
-inline static constexpr unsigned int INNAJJPEGPM_TypeDefinitionIndex = 59572;
+inline static constexpr unsigned int INNAJJPEGPM_TypeDefinitionIndex = 60706;
 
 	class INNAJJPEGPM : public ::GELIALJDFBL
 	{
 	public:
-		::System::String* CHMOJFKDIMF; // 0x18
-		::RPG::GameCore::PropCurveReadMoveRatio* IGHAHBNLIJA; // 0x20
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x28
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
+		::System::String* CHMOJFKDIMF; // 0x20
+		::RPG::GameCore::GameEntity* DCOOJFFNBMH; // 0x28
 		::RPG::GameCore::GameEntity* FFPOIKCEIDI; // 0x30
-		::RPG::GameCore::GameEntity* DCOOJFFNBMH; // 0x38
+		::RPG::GameCore::PropCurveReadMoveRatio* IGHAHBNLIJA; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropCurveReadMoveRatio* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PropCurveReadMoveRatio*))((::PBYTE)hIl2Cpp + INNAJJPEGPM_CTOR_OFFSET))(this, a1, a2);

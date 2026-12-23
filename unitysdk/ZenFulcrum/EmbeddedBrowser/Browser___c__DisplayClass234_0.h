@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace ZenFulcrum::EmbeddedBrowser { class Browser; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS234_0_CTOR_OFFSET UNITYSDK_OFFSET(0x208F3750)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS234_0__SETOVERLAY_B__0_OFFSET UNITYSDK_OFFSET(0x208F7310)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS234_0__SETOVERLAY_B__1_OFFSET UNITYSDK_OFFSET(0x208F7340)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS234_0_CTOR_OFFSET UNITYSDK_OFFSET(0x217EA1A0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS234_0__SETOVERLAY_B__0_OFFSET UNITYSDK_OFFSET(0x217EDCE0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS234_0__SETOVERLAY_B__1_OFFSET UNITYSDK_OFFSET(0x217EDD10)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass234_0_TypeDefinitionIndex = 40285;
+	inline static constexpr unsigned int Browser___c__DisplayClass234_0_TypeDefinitionIndex = 40944;
 
 	class Browser___c__DisplayClass234_0 : public ::System::Object
 	{
 	public:
-		::ZenFulcrum::EmbeddedBrowser::Browser* __4__this; // 0x10
-		::ZenFulcrum::EmbeddedBrowser::Browser* overlayBrowser; // 0x18
+		::ZenFulcrum::EmbeddedBrowser::Browser* overlayBrowser; // 0x10
+		::ZenFulcrum::EmbeddedBrowser::Browser* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS234_0_CTOR_OFFSET))(this);

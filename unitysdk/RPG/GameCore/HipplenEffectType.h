@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenEffectType_TypeDefinitionIndex = 11673;
+	inline static constexpr unsigned int HipplenEffectType_TypeDefinitionIndex = 12036;
 
 	enum class HipplenEffectType : ::System::Int32
 	{

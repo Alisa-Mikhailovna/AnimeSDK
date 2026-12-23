@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIProceduralShapeStrokeAlignment_TypeDefinitionIndex = 74781;
+	inline static constexpr unsigned int UIProceduralShapeStrokeAlignment_TypeDefinitionIndex = 76002;
 
 	enum class UIProceduralShapeStrokeAlignment : ::System::Int32
 	{

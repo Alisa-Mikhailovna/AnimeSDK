@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BlockCameraDitherUpdate; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MBHEHKOACJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C0D00)
-#define MBHEHKOACJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0C0D30)
+#define MBHEHKOACJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC883A30)
+#define MBHEHKOACJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC883A60)
 
-inline static constexpr unsigned int MBHEHKOACJF_TypeDefinitionIndex = 59198;
+inline static constexpr unsigned int MBHEHKOACJF_TypeDefinitionIndex = 60330;
 
 	class MBHEHKOACJF
 	{

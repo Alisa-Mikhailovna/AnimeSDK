@@ -4,12 +4,12 @@
 namespace RPG::Client { class ChatMessageData; }
 namespace RPG::Client { class ChatMessageInviteData; }
 
-#define RPG_CLIENT_MPINVITEHELPER_ACCEPTINVITATION_OFFSET UNITYSDK_OFFSET(0xDF4A430)
-#define RPG_CLIENT_MPINVITEHELPER_ACCEPTLOBBYINVITATION_OFFSET UNITYSDK_OFFSET(0xDF4A4D0)
+#define RPG_CLIENT_MPINVITEHELPER_ACCEPTINVITATION_OFFSET UNITYSDK_OFFSET(0xE90BB60)
+#define RPG_CLIENT_MPINVITEHELPER_ACCEPTLOBBYINVITATION_OFFSET UNITYSDK_OFFSET(0xE90BC00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MPInviteHelper_TypeDefinitionIndex = 61393;
+	inline static constexpr unsigned int MPInviteHelper_TypeDefinitionIndex = 62547;
 
 	class MPInviteHelper : public ::System::Object
 	{

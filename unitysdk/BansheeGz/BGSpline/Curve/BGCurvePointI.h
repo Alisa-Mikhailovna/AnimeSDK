@@ -3,7 +3,7 @@
 
 namespace BansheeGz::BGSpline::Curve
 {
-	inline static constexpr unsigned int BGCurvePointI_TypeDefinitionIndex = 36951;
+	inline static constexpr unsigned int BGCurvePointI_TypeDefinitionIndex = 37611;
 
 	class BGCurvePointI
 	{

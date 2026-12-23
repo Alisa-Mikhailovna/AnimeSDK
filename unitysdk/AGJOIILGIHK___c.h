@@ -7,35 +7,35 @@ namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define AGJOIILGIHK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD5F3200)
-#define AGJOIILGIHK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD5F3240)
-#define AGJOIILGIHK___C__GETPLAYERINDEX_B__21_0_OFFSET UNITYSDK_OFFSET(0xD5F3420)
-#define AGJOIILGIHK___C___REFRESHCHATMESSAGEDATALIST_B__1_0_OFFSET UNITYSDK_OFFSET(0xD5F3250)
-#define AGJOIILGIHK___C___REFRESHCHATMESSAGEDATALIST_B__1_1_OFFSET UNITYSDK_OFFSET(0xD5F3290)
+#define AGJOIILGIHK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF571B10)
+#define AGJOIILGIHK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF571B50)
+#define AGJOIILGIHK___C__GETPLAYERINDEX_B__21_0_OFFSET UNITYSDK_OFFSET(0xF571D30)
+#define AGJOIILGIHK___C___REFRESHCHATMESSAGEDATALIST_B__1_0_OFFSET UNITYSDK_OFFSET(0xF571B60)
+#define AGJOIILGIHK___C___REFRESHCHATMESSAGEDATALIST_B__1_1_OFFSET UNITYSDK_OFFSET(0xF571BA0)
 
-inline static constexpr unsigned int AGJOIILGIHK___c_TypeDefinitionIndex = 68346;
+inline static constexpr unsigned int AGJOIILGIHK___c_TypeDefinitionIndex = 69538;
 
 	class AGJOIILGIHK___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Int64>>** StaticGet___9__21_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BD20);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::ChatMessageData*>** StaticGet___9__1_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::ChatMessageData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BD28);
+			return (::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Int64>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28660);
 		}
 
 		static ::System::Predicate_1<::RPG::Client::ChatMessageData*>** StaticGet___9__1_1()
 		{
-			return (::System::Predicate_1<::RPG::Client::ChatMessageData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BD30);
+			return (::System::Predicate_1<::RPG::Client::ChatMessageData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28668);
 		}
 
-		static ::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Int64>>** StaticGet___9__21_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Int64>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BD38);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28670);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::ChatMessageData*>** StaticGet___9__1_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::ChatMessageData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28678);
 		}
 
 		static ::System::Void _cctor()

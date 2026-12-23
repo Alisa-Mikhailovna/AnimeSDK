@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WorkNodeState_TypeDefinitionIndex = 62445;
+	inline static constexpr unsigned int WorkNodeState_TypeDefinitionIndex = 63606;
 
 	enum class WorkNodeState : ::System::Int32
 	{

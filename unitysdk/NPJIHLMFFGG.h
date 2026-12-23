@@ -7,11 +7,11 @@ namespace RPG::GameCore { class OptionTriggerInfo; }
 namespace System { class Action; }
 namespace System { template <typename T> class Func_1; }
 
-#define NPJIHLMFFGG_CTOR_OFFSET UNITYSDK_OFFSET(0xC5EE5B0)
-#define NPJIHLMFFGG_DOONENTER_OFFSET UNITYSDK_OFFSET(0xC5EE620)
-#define NPJIHLMFFGG_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xC5EE6A0)
+#define NPJIHLMFFGG_CTOR_OFFSET UNITYSDK_OFFSET(0xCDAF940)
+#define NPJIHLMFFGG_DOONENTER_OFFSET UNITYSDK_OFFSET(0xCDAF9B0)
+#define NPJIHLMFFGG_DOONEXIT_OFFSET UNITYSDK_OFFSET(0xCDAFA30)
 
-inline static constexpr unsigned int NPJIHLMFFGG_TypeDefinitionIndex = 81584;
+inline static constexpr unsigned int NPJIHLMFFGG_TypeDefinitionIndex = 83489;
 
 	class NPJIHLMFFGG : public ::FKHGEDHCPHJ
 	{

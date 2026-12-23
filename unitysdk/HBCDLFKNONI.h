@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class PlayCrossHairPreviewFadeIn; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HBCDLFKNONI_CTOR_OFFSET UNITYSDK_OFFSET(0x16B28220)
-#define HBCDLFKNONI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B28230)
-#define HBCDLFKNONI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B28270)
-#define HBCDLFKNONI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16B28360)
-#define HBCDLFKNONI_TICK_OFFSET UNITYSDK_OFFSET(0x16B283B0)
+#define HBCDLFKNONI_CTOR_OFFSET UNITYSDK_OFFSET(0x17648AB0)
+#define HBCDLFKNONI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17648AC0)
+#define HBCDLFKNONI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17648B00)
+#define HBCDLFKNONI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17648BF0)
+#define HBCDLFKNONI_TICK_OFFSET UNITYSDK_OFFSET(0x17648C40)
 
-inline static constexpr unsigned int HBCDLFKNONI_TypeDefinitionIndex = 57582;
+inline static constexpr unsigned int HBCDLFKNONI_TypeDefinitionIndex = 58713;
 
 	class HBCDLFKNONI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::PlayCrossHairPreviewFadeIn* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::PlayCrossHairPreviewFadeIn* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PlayCrossHairPreviewFadeIn* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PlayCrossHairPreviewFadeIn*))((::PBYTE)hIl2Cpp + HBCDLFKNONI_CTOR_OFFSET))(this, a1, a2);

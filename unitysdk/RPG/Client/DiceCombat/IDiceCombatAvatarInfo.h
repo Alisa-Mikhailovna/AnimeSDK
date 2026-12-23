@@ -3,7 +3,7 @@
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int IDiceCombatAvatarInfo_TypeDefinitionIndex = 78420;
+	inline static constexpr unsigned int IDiceCombatAvatarInfo_TypeDefinitionIndex = 79665;
 
 	class IDiceCombatAvatarInfo
 	{

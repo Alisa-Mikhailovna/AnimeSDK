@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_XML_BITS_CCTOR_OFFSET UNITYSDK_OFFSET(0x20142F10)
-#define SYSTEM_XML_BITS_COUNT_OFFSET UNITYSDK_OFFSET(0x20142D50)
-#define SYSTEM_XML_BITS_LEASTPOSITION_OFFSET UNITYSDK_OFFSET(0x20142DF0)
+#define SYSTEM_XML_BITS_CCTOR_OFFSET UNITYSDK_OFFSET(0x2103E400)
+#define SYSTEM_XML_BITS_COUNT_OFFSET UNITYSDK_OFFSET(0x2103E240)
+#define SYSTEM_XML_BITS_LEASTPOSITION_OFFSET UNITYSDK_OFFSET(0x2103E2E0)
 
 namespace System::Xml
 {
@@ -13,29 +13,29 @@ namespace System::Xml
 	class Bits : public ::System::Object
 	{
 	public:
-		static ::System::UInt32* StaticGet_MASK_1111111111111111()
+		static ::System::UInt32* StaticGet_MASK_0011001100110011()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x8A40);
+			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x9020);
 		}
 
 		static ::System::UInt32* StaticGet_MASK_0101010101010101()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x8A44);
-		}
-
-		static ::System::UInt32* StaticGet_MASK_0011001100110011()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x8A48);
-		}
-
-		static ::System::UInt32* StaticGet_MASK_0000111100001111()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x8A4C);
+			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x9024);
 		}
 
 		static ::System::UInt32* StaticGet_MASK_0000000011111111()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x8A50);
+			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x9028);
+		}
+
+		static ::System::UInt32* StaticGet_MASK_0000111100001111()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x902C);
+		}
+
+		static ::System::UInt32* StaticGet_MASK_1111111111111111()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("System.Xml", "Bits")->GetStaticField(0x9030);
 		}
 
 		static ::System::Void _cctor()

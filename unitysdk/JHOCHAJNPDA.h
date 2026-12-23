@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class AOJHHINKJHL;
 
-#define JHOCHAJNPDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD64280)
+#define JHOCHAJNPDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBDD000)
 
-inline static constexpr unsigned int JHOCHAJNPDA_TypeDefinitionIndex = 44152;
+inline static constexpr unsigned int JHOCHAJNPDA_TypeDefinitionIndex = 44810;
 
 	class JHOCHAJNPDA : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ST_ByDistToGuardPosition; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MNEJIECBIGN_CTOR_OFFSET UNITYSDK_OFFSET(0xC2C4560)
-#define MNEJIECBIGN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2C4680)
+#define MNEJIECBIGN_CTOR_OFFSET UNITYSDK_OFFSET(0xCA59BD0)
+#define MNEJIECBIGN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCA59CF0)
 
-inline static constexpr unsigned int MNEJIECBIGN_TypeDefinitionIndex = 53291;
+inline static constexpr unsigned int MNEJIECBIGN_TypeDefinitionIndex = 54404;
 
 	class MNEJIECBIGN
 	{

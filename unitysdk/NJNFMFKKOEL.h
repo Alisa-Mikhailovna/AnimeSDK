@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareStanceCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NJNFMFKKOEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC509A30)
-#define NJNFMFKKOEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC509A60)
+#define NJNFMFKKOEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCCB7B80)
+#define NJNFMFKKOEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCCB7BB0)
 
-inline static constexpr unsigned int NJNFMFKKOEL_TypeDefinitionIndex = 55740;
+inline static constexpr unsigned int NJNFMFKKOEL_TypeDefinitionIndex = 56869;
 
 	class NJNFMFKKOEL
 	{

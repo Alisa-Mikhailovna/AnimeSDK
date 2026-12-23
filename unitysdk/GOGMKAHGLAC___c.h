@@ -6,23 +6,23 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 
-#define GOGMKAHGLAC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16AB6D50)
-#define GOGMKAHGLAC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16AB6D90)
-#define GOGMKAHGLAC___C__ONTASKBEGIN_B__2_0_OFFSET UNITYSDK_OFFSET(0x16AB6DA0)
+#define GOGMKAHGLAC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x175D8110)
+#define GOGMKAHGLAC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x175D8150)
+#define GOGMKAHGLAC___C__ONTASKBEGIN_B__2_0_OFFSET UNITYSDK_OFFSET(0x175D8160)
 
-inline static constexpr unsigned int GOGMKAHGLAC___c_TypeDefinitionIndex = 60007;
+inline static constexpr unsigned int GOGMKAHGLAC___c_TypeDefinitionIndex = 61143;
 
 	class GOGMKAHGLAC___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70C60);
-		}
-
 		static ::System::Converter_2<::RPG::GameCore::GameEntity*, ::PDHLJJCMEDJ>** StaticGet___9__2_0()
 		{
-			return (::System::Converter_2<::RPG::GameCore::GameEntity*, ::PDHLJJCMEDJ>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70C68);
+			return (::System::Converter_2<::RPG::GameCore::GameEntity*, ::PDHLJJCMEDJ>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DDB0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DDB8);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class DIKBPKAKENO;
 namespace System { class Object; }
 
-#define DIKBPKAKENO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F49D650)
-#define DIKBPKAKENO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F49D680)
-#define DIKBPKAKENO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F49D690)
+#define DIKBPKAKENO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2036B350)
+#define DIKBPKAKENO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2036B380)
+#define DIKBPKAKENO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2036B390)
 
-inline static constexpr unsigned int DIKBPKAKENO___c_TypeDefinitionIndex = 34290;
+inline static constexpr unsigned int DIKBPKAKENO___c_TypeDefinitionIndex = 35048;
 
 	class DIKBPKAKENO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32C30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D0D0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,11 +4,11 @@
 namespace RPG::Client::Promises { class Promise; }
 namespace RPG::GameCore { class ChimeraDeleteEffect; }
 
-#define BFFKEABOKDM_CTOR_OFFSET UNITYSDK_OFFSET(0xB7EC420)
-#define BFFKEABOKDM_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xB7EC450)
-#define BFFKEABOKDM_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xB7EC490)
+#define BFFKEABOKDM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF0D0F0)
+#define BFFKEABOKDM_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xBF0D120)
+#define BFFKEABOKDM_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xBF0D160)
 
-inline static constexpr unsigned int BFFKEABOKDM_TypeDefinitionIndex = 81146;
+inline static constexpr unsigned int BFFKEABOKDM_TypeDefinitionIndex = 83051;
 
 	class BFFKEABOKDM : public ::System::Object
 	{

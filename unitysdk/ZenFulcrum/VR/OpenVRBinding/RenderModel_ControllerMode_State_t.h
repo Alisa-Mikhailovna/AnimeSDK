@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int RenderModel_ControllerMode_State_t_TypeDefinitionIndex = 40253;
+	inline static constexpr unsigned int RenderModel_ControllerMode_State_t_TypeDefinitionIndex = 40912;
 
 	struct alignas(4) RenderModel_ControllerMode_State_t
 	{

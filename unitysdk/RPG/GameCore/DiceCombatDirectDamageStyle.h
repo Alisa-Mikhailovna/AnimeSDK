@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatDirectDamageStyle_TypeDefinitionIndex = 16207;
+	inline static constexpr unsigned int DiceCombatDirectDamageStyle_TypeDefinitionIndex = 16577;
 
 	enum class DiceCombatDirectDamageStyle : ::System::Int32
 	{

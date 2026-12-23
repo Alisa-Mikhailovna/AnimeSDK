@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionGenCurSectionBubbleCell; }
 
-#define KMAOCONLMFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D89D960)
-#define KMAOCONLMFL_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D89D970)
+#define KMAOCONLMFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E1100)
+#define KMAOCONLMFL_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E6E1110)
 
-inline static constexpr unsigned int KMAOCONLMFL_TypeDefinitionIndex = 38293;
+inline static constexpr unsigned int KMAOCONLMFL_TypeDefinitionIndex = 38953;
 
 	class KMAOCONLMFL : public ::GPLOFONGBGI
 	{

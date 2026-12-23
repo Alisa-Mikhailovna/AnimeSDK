@@ -3,10 +3,10 @@
 #include "unitysdk/WwiseObjectReference.h"
 namespace System { class String; }
 
-#define WWISEGROUPVALUEOBJECTREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x208E69D0)
-#define WWISEGROUPVALUEOBJECTREFERENCE_GET_DISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x208E68D0)
+#define WWISEGROUPVALUEOBJECTREFERENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x217DD540)
+#define WWISEGROUPVALUEOBJECTREFERENCE_GET_DISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x217DD440)
 
-inline static constexpr unsigned int WwiseGroupValueObjectReference_TypeDefinitionIndex = 45961;
+inline static constexpr unsigned int WwiseGroupValueObjectReference_TypeDefinitionIndex = 46789;
 
 	class WwiseGroupValueObjectReference : public ::WwiseObjectReference
 	{

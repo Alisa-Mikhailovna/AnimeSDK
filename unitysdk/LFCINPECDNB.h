@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class NpcSetupTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LFCINPECDNB_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF89C0)
-#define LFCINPECDNB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEF89F0)
+#define LFCINPECDNB_CTOR_OFFSET UNITYSDK_OFFSET(0xC648820)
+#define LFCINPECDNB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC648850)
 
-inline static constexpr unsigned int LFCINPECDNB_TypeDefinitionIndex = 59492;
+inline static constexpr unsigned int LFCINPECDNB_TypeDefinitionIndex = 60626;
 
 	class LFCINPECDNB
 	{

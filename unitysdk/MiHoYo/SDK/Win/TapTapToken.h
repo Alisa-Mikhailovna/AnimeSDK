@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_TAPTAPTOKEN_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF81BA0)
-#define MIHOYO_SDK_WIN_TAPTAPTOKEN_ISVALID_OFFSET UNITYSDK_OFFSET(0x1CF81BB0)
+#define MIHOYO_SDK_WIN_TAPTAPTOKEN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDA3090)
+#define MIHOYO_SDK_WIN_TAPTAPTOKEN_ISVALID_OFFSET UNITYSDK_OFFSET(0x1DDA30A0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int TapTapToken_TypeDefinitionIndex = 9380;
+	inline static constexpr unsigned int TapTapToken_TypeDefinitionIndex = 9491;
 
 	class TapTapToken : public ::System::Object
 	{

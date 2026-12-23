@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NKMBADFLNJD_NotifyValueEnum_TypeDefinitionIndex = 60127;
+inline static constexpr unsigned int NKMBADFLNJD_NotifyValueEnum_TypeDefinitionIndex = 61263;
 
 	enum class NKMBADFLNJD_NotifyValueEnum : ::System::Int32
 	{

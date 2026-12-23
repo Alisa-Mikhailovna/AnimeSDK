@@ -7,59 +7,59 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace UnityEngine { class Transform; }
 
-#define NAOPMDAAGHL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC33C710)
-#define NAOPMDAAGHL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC33C750)
-#define NAOPMDAAGHL___C__CREATECUSTOMERENTITYANDVIEW_B__12_0_OFFSET UNITYSDK_OFFSET(0xC33C790)
-#define NAOPMDAAGHL___C__CREATEEMPLOYEEENTITYANDVIEW_B__18_0_OFFSET UNITYSDK_OFFSET(0xC33C7F0)
-#define NAOPMDAAGHL___C__CREATEFOODENTITYANDVIEW_B__24_0_OFFSET UNITYSDK_OFFSET(0xC33C820)
-#define NAOPMDAAGHL___C__CREATEHEADWAITERENTITYANDVIEW_B__17_0_OFFSET UNITYSDK_OFFSET(0xC33C7C0)
-#define NAOPMDAAGHL___C__CREATEOBSTACLEENTITYANDVIEW_B__32_0_OFFSET UNITYSDK_OFFSET(0xC33C850)
-#define NAOPMDAAGHL___C__CREATESPECIALCUSTOMERENTITYANDVIEW_B__11_0_OFFSET UNITYSDK_OFFSET(0xC33C760)
-#define NAOPMDAAGHL___C__CREATETAKEOUTENTITYANDVIEW_B__34_0_OFFSET UNITYSDK_OFFSET(0xC33C880)
+#define NAOPMDAAGHL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB1D2A0)
+#define NAOPMDAAGHL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCB1D2E0)
+#define NAOPMDAAGHL___C__CREATECUSTOMERENTITYANDVIEW_B__12_0_OFFSET UNITYSDK_OFFSET(0xCB1D320)
+#define NAOPMDAAGHL___C__CREATEEMPLOYEEENTITYANDVIEW_B__18_0_OFFSET UNITYSDK_OFFSET(0xCB1D380)
+#define NAOPMDAAGHL___C__CREATEFOODENTITYANDVIEW_B__24_0_OFFSET UNITYSDK_OFFSET(0xCB1D3B0)
+#define NAOPMDAAGHL___C__CREATEHEADWAITERENTITYANDVIEW_B__17_0_OFFSET UNITYSDK_OFFSET(0xCB1D350)
+#define NAOPMDAAGHL___C__CREATEOBSTACLEENTITYANDVIEW_B__32_0_OFFSET UNITYSDK_OFFSET(0xCB1D3E0)
+#define NAOPMDAAGHL___C__CREATESPECIALCUSTOMERENTITYANDVIEW_B__11_0_OFFSET UNITYSDK_OFFSET(0xCB1D2F0)
+#define NAOPMDAAGHL___C__CREATETAKEOUTENTITYANDVIEW_B__34_0_OFFSET UNITYSDK_OFFSET(0xCB1D410)
 
-inline static constexpr unsigned int NAOPMDAAGHL___c_TypeDefinitionIndex = 79596;
+inline static constexpr unsigned int NAOPMDAAGHL___c_TypeDefinitionIndex = 80841;
 
 	class NAOPMDAAGHL___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__18_0()
-		{
-			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15DC0);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15DC8);
-		}
-
-		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__11_0()
-		{
-			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15DD0);
-		}
-
-		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__24_0()
-		{
-			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15DD8);
-		}
-
-		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__32_0()
-		{
-			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15DE0);
-		}
-
 		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__12_0()
 		{
-			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15DE8);
+			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C240);
 		}
 
-		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__34_0()
+		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__18_0()
 		{
-			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15DF0);
+			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C248);
 		}
 
 		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__17_0()
 		{
-			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15DF8);
+			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C250);
+		}
+
+		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__11_0()
+		{
+			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C258);
+		}
+
+		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__32_0()
+		{
+			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C260);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C268);
+		}
+
+		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__34_0()
+		{
+			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C270);
+		}
+
+		static ::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>** StaticGet___9__24_0()
+		{
+			return (::System::Action_3<::NAOPMDAAGHL*, ::RPG::Client::LittleGame::ElfRestaurantGameEntity*, ::UnityEngine::Transform*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C278);
 		}
 
 		static ::System::Void _cctor()

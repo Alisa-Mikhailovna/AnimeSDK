@@ -25,63 +25,63 @@ namespace UnityEngine { class Coroutine; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define JCKNEKIMNOB_AJAMJDIIFDO_OFFSET UNITYSDK_OFFSET(0xB8DEAA0)
-#define JCKNEKIMNOB_BBLMMNLCMGM_OFFSET UNITYSDK_OFFSET(0xB8DBCD0)
-#define JCKNEKIMNOB_CABMDGEGMBJ_OFFSET UNITYSDK_OFFSET(0xB8E4AB0)
-#define JCKNEKIMNOB_CADCBMJBEOJ_OFFSET UNITYSDK_OFFSET(0xB8E80B0)
-#define JCKNEKIMNOB_CCTOR_OFFSET UNITYSDK_OFFSET(0xB8E8490)
-#define JCKNEKIMNOB_CDLGNGACDBO_OFFSET UNITYSDK_OFFSET(0xB8DFE70)
-#define JCKNEKIMNOB_CTOR_OFFSET UNITYSDK_OFFSET(0xB8DB9E0)
-#define JCKNEKIMNOB_DFDEJFPHGFM_OFFSET UNITYSDK_OFFSET(0xB8DEBE0)
-#define JCKNEKIMNOB_DHPKGGBCJKP_OFFSET UNITYSDK_OFFSET(0xB8E7D10)
-#define JCKNEKIMNOB_DICAELPKMGJ_OFFSET UNITYSDK_OFFSET(0xB8E2440)
-#define JCKNEKIMNOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0xB8DCB00)
-#define JCKNEKIMNOB_HCIADEBEGCF_OFFSET UNITYSDK_OFFSET(0xB8DE9D0)
-#define JCKNEKIMNOB_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xB8DBD40)
-#define JCKNEKIMNOB_JCFFHKHIENK_OFFSET UNITYSDK_OFFSET(0xB8DC390)
-#define JCKNEKIMNOB_JNPCKNGKPEH_OFFSET UNITYSDK_OFFSET(0xB8E40C0)
-#define JCKNEKIMNOB_KFHNINFLDIL_OFFSET UNITYSDK_OFFSET(0xB8E2B10)
-#define JCKNEKIMNOB_KLPFNEIKPLF_OFFSET UNITYSDK_OFFSET(0xB8E4260)
-#define JCKNEKIMNOB_LATEEXECUTE_OFFSET UNITYSDK_OFFSET(0xB8E23F0)
-#define JCKNEKIMNOB_LLJJGLGNCCO_OFFSET UNITYSDK_OFFSET(0xB8E7EF0)
-#define JCKNEKIMNOB_TEARDOWN_OFFSET UNITYSDK_OFFSET(0xB8DC6E0)
-#define JCKNEKIMNOB___ADD2DBRICKTUTORIALTRIGGER_B__17_0_OFFSET UNITYSDK_OFFSET(0xB8E84E0)
+#define JCKNEKIMNOB_AJAMJDIIFDO_OFFSET UNITYSDK_OFFSET(0xBFBCB10)
+#define JCKNEKIMNOB_BBLMMNLCMGM_OFFSET UNITYSDK_OFFSET(0xBFB9D90)
+#define JCKNEKIMNOB_CABMDGEGMBJ_OFFSET UNITYSDK_OFFSET(0xBFC2AD0)
+#define JCKNEKIMNOB_CADCBMJBEOJ_OFFSET UNITYSDK_OFFSET(0xBFC6100)
+#define JCKNEKIMNOB_CCTOR_OFFSET UNITYSDK_OFFSET(0xBFC64E0)
+#define JCKNEKIMNOB_CDLGNGACDBO_OFFSET UNITYSDK_OFFSET(0xBFBDEE0)
+#define JCKNEKIMNOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBFB9AA0)
+#define JCKNEKIMNOB_DFDEJFPHGFM_OFFSET UNITYSDK_OFFSET(0xBFBCC50)
+#define JCKNEKIMNOB_DHPKGGBCJKP_OFFSET UNITYSDK_OFFSET(0xBFC5D60)
+#define JCKNEKIMNOB_DICAELPKMGJ_OFFSET UNITYSDK_OFFSET(0xBFC0470)
+#define JCKNEKIMNOB_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBFBABC0)
+#define JCKNEKIMNOB_HCIADEBEGCF_OFFSET UNITYSDK_OFFSET(0xBFBCA40)
+#define JCKNEKIMNOB_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xBFB9E00)
+#define JCKNEKIMNOB_JCFFHKHIENK_OFFSET UNITYSDK_OFFSET(0xBFBA450)
+#define JCKNEKIMNOB_JNPCKNGKPEH_OFFSET UNITYSDK_OFFSET(0xBFC20E0)
+#define JCKNEKIMNOB_KFHNINFLDIL_OFFSET UNITYSDK_OFFSET(0xBFC0B40)
+#define JCKNEKIMNOB_KLPFNEIKPLF_OFFSET UNITYSDK_OFFSET(0xBFC2280)
+#define JCKNEKIMNOB_LATEEXECUTE_OFFSET UNITYSDK_OFFSET(0xBFC0420)
+#define JCKNEKIMNOB_LLJJGLGNCCO_OFFSET UNITYSDK_OFFSET(0xBFC5F40)
+#define JCKNEKIMNOB_TEARDOWN_OFFSET UNITYSDK_OFFSET(0xBFBA7A0)
+#define JCKNEKIMNOB___ADD2DBRICKTUTORIALTRIGGER_B__17_0_OFFSET UNITYSDK_OFFSET(0xBFC6560)
 
-inline static constexpr unsigned int JCKNEKIMNOB_TypeDefinitionIndex = 79152;
+inline static constexpr unsigned int JCKNEKIMNOB_TypeDefinitionIndex = 80397;
 
 	class JCKNEKIMNOB : public ::System::Object
 	{
 	public:
-		::MNCOPNHONHO* PDENFEFCAGN; // 0x10
-		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGlobalData* FDFBDBKGIHH; // 0x18
-		::System::Collections::Generic::List_1<::FiveDimRenderingPanelRuntime*>* GFFIPGCAPEC; // 0x20
-		::BABNOKHOBCF* FKINCGODJEP; // 0x28
-		::System::Collections::Generic::List_1<::UnityEngine::Coroutine*>* GLHGACAJCIK; // 0x30
-		::System::Collections::Generic::Dictionary_2<::DNFFEFPKDPC*, ::DNFFEFPKDPC*>* PKLCDNJJJLA; // 0x38
-		::UnityEngine::Coroutine* GMFBKOINJPG; // 0x40
-		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelRuntimeInspector* OAJHMKGDIEF; // 0x48
-		::System::Collections::Generic::Dictionary_2<::DNFFEFPKDPC*, ::System::Tuple_2<::UnityEngine::GameObject*, ::BansheeGz::BGSpline::Curve::BGCurve*>*>* BEFGJHIKIAG; // 0x50
-		::UnityEngine::Transform* JMLFOIGADAD; // 0x58
-		::UnityEngine::Transform* HIKCADADBAF; // 0x60
-		::System::Collections::Generic::HashSet_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelStructGameView*>* DAALMBLDCIF; // 0x68
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord, ::System::Collections::Generic::List_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameView*>*>* JJLEMINNGHC; // 0x70
-		::System::Collections::Generic::Dictionary_2<::INMMPMDELKE*, ::System::Object*>* LPIBEECADGC; // 0x78
-		::System::Boolean CKJBKBBGILB; // 0x80
-		::System::Boolean CMGLIFGEFAE; // 0x81
-		::System::Boolean LKAJJDACDFF; // 0x82
-		static ::System::Int32* StaticGet_CPHHCCMOFEK()
+		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelRuntimeInspector* OAJHMKGDIEF; // 0x10
+		::BABNOKHOBCF* FKINCGODJEP; // 0x18
+		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGlobalData* FDFBDBKGIHH; // 0x20
+		::UnityEngine::Coroutine* GMFBKOINJPG; // 0x28
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord, ::System::Collections::Generic::List_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameView*>*>* JJLEMINNGHC; // 0x30
+		::System::Collections::Generic::Dictionary_2<::DNFFEFPKDPC*, ::System::Tuple_2<::UnityEngine::GameObject*, ::BansheeGz::BGSpline::Curve::BGCurve*>*>* BEFGJHIKIAG; // 0x38
+		::System::Collections::Generic::List_1<::FiveDimRenderingPanelRuntime*>* GFFIPGCAPEC; // 0x40
+		::MNCOPNHONHO* PDENFEFCAGN; // 0x48
+		::UnityEngine::Transform* JMLFOIGADAD; // 0x50
+		::System::Collections::Generic::Dictionary_2<::INMMPMDELKE*, ::System::Object*>* LPIBEECADGC; // 0x58
+		::System::Collections::Generic::HashSet_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelStructGameView*>* DAALMBLDCIF; // 0x60
+		::System::Collections::Generic::List_1<::UnityEngine::Coroutine*>* GLHGACAJCIK; // 0x68
+		::UnityEngine::Transform* HIKCADADBAF; // 0x70
+		::System::Collections::Generic::Dictionary_2<::DNFFEFPKDPC*, ::DNFFEFPKDPC*>* PKLCDNJJJLA; // 0x78
+		::System::Boolean CMGLIFGEFAE; // 0x80
+		::System::Boolean LKAJJDACDFF; // 0x81
+		::System::Boolean CKJBKBBGILB; // 0x82
+		static ::System::Boolean* StaticGet_MICOJCNHKIF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JCKNEKIMNOB")->GetStaticField(0x14740);
+			return (::System::Boolean*)UnitySDK::FromName("", "JCKNEKIMNOB")->GetStaticField(0x16620);
 		}
 
 		static ::System::Int32* StaticGet_DHBKEBKGIEE()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JCKNEKIMNOB")->GetStaticField(0x14744);
+			return (::System::Int32*)UnitySDK::FromName("", "JCKNEKIMNOB")->GetStaticField(0x16624);
 		}
 
-		static ::System::Boolean* StaticGet_MICOJCNHKIF()
+		static ::System::Int32* StaticGet_CPHHCCMOFEK()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JCKNEKIMNOB")->GetStaticField(0x14748);
+			return (::System::Int32*)UnitySDK::FromName("", "JCKNEKIMNOB")->GetStaticField(0x16628);
 		}
 
 		// static const ::System::String* FOFMJLPIHNA; // 0x0

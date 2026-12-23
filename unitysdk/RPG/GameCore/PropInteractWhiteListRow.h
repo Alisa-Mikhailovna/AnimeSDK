@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropInteractWhiteListRow; }
 
-#define RPG_GAMECORE_PROPINTERACTWHITELISTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB67940)
-#define RPG_GAMECORE_PROPINTERACTWHITELISTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB678A0)
+#define RPG_GAMECORE_PROPINTERACTWHITELISTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3F610)
+#define RPG_GAMECORE_PROPINTERACTWHITELISTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA3F570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropInteractWhiteListRow_TypeDefinitionIndex = 13308;
+	inline static constexpr unsigned int PropInteractWhiteListRow_TypeDefinitionIndex = 13674;
 
 	class PropInteractWhiteListRow : public ::System::Object
 	{

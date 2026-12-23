@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class SwordTrainingGameInstance; }
 
-#define MKDPKDOJIGB___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC248B70)
-#define MKDPKDOJIGB___C__DISPLAYCLASS2_0___ONENTER_B__0_OFFSET UNITYSDK_OFFSET(0xC248C70)
+#define MKDPKDOJIGB___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC9D9CF0)
+#define MKDPKDOJIGB___C__DISPLAYCLASS2_0___ONENTER_B__0_OFFSET UNITYSDK_OFFSET(0xC9D9DF0)
 
-inline static constexpr unsigned int MKDPKDOJIGB___c__DisplayClass2_0_TypeDefinitionIndex = 77364;
+inline static constexpr unsigned int MKDPKDOJIGB___c__DisplayClass2_0_TypeDefinitionIndex = 78608;
 
 	class MKDPKDOJIGB___c__DisplayClass2_0 : public ::System::Object
 	{

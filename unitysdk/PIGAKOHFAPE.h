@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PIGAKOHFAPE_CTOR_OFFSET UNITYSDK_OFFSET(0xCB87DC0)
+#define PIGAKOHFAPE_CTOR_OFFSET UNITYSDK_OFFSET(0xD3A4E40)
 
-inline static constexpr unsigned int PIGAKOHFAPE_TypeDefinitionIndex = 50403;
+inline static constexpr unsigned int PIGAKOHFAPE_TypeDefinitionIndex = 51260;
 
 	class PIGAKOHFAPE : public ::System::Attribute
 	{

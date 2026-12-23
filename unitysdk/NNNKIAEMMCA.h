@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class DMDPOFBLBIE;
 
-#define NNNKIAEMMCA_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C21F0)
-#define NNNKIAEMMCA_LNGKNPJIOML_OFFSET UNITYSDK_OFFSET(0xC5C2070)
+#define NNNKIAEMMCA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD7E100)
+#define NNNKIAEMMCA_LNGKNPJIOML_OFFSET UNITYSDK_OFFSET(0xCD7DF80)
 
-inline static constexpr unsigned int NNNKIAEMMCA_TypeDefinitionIndex = 74513;
+inline static constexpr unsigned int NNNKIAEMMCA_TypeDefinitionIndex = 75724;
 
 	class NNNKIAEMMCA : public ::System::Object
 	{

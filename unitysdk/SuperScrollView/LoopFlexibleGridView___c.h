@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF4B9B30)
-#define SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF4B9B70)
-#define SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C__SETGRIDITEMS_B__35_0_OFFSET UNITYSDK_OFFSET(0xF4B9B80)
+#define SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFE91570)
+#define SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFE915B0)
+#define SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C__SETGRIDITEMS_B__36_0_OFFSET UNITYSDK_OFFSET(0xFE915C0)
 
 namespace SuperScrollView
 {
-	inline static constexpr unsigned int LoopFlexibleGridView___c_TypeDefinitionIndex = 48675;
+	inline static constexpr unsigned int LoopFlexibleGridView___c_TypeDefinitionIndex = 49521;
 
 	class LoopFlexibleGridView___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Collections::Generic::List_1<::System::Int32>*>** StaticGet___9__35_0()
-		{
-			return (::System::Action_1<::System::Collections::Generic::List_1<::System::Int32>*>**)UnitySDK::FromName("SuperScrollView", "<>c")->GetStaticField(0x14280);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("SuperScrollView", "<>c")->GetStaticField(0x14288);
+			return (::System::Object**)UnitySDK::FromName("SuperScrollView", "<>c")->GetStaticField(0x1AD30);
+		}
+
+		static ::System::Action_1<::System::Collections::Generic::List_1<::System::Int32>*>** StaticGet___9__36_0()
+		{
+			return (::System::Action_1<::System::Collections::Generic::List_1<::System::Int32>*>**)UnitySDK::FromName("SuperScrollView", "<>c")->GetStaticField(0x1AD38);
 		}
 
 		static ::System::Void _cctor()
@@ -36,9 +36,9 @@ namespace SuperScrollView
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _SetGridItems_b__35_0(::System::Collections::Generic::List_1<::System::Int32>* a1)
+		::System::Void _SetGridItems_b__36_0(::System::Collections::Generic::List_1<::System::Int32>* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Int32>*))((::PBYTE)hIl2Cpp + SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C__SETGRIDITEMS_B__35_0_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::System::Int32>*))((::PBYTE)hIl2Cpp + SUPERSCROLLVIEW_LOOPFLEXIBLEGRIDVIEW___C__SETGRIDITEMS_B__36_0_OFFSET))(this, a1);
 		}
 
 	};

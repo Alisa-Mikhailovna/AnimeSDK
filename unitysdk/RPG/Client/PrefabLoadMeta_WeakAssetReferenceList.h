@@ -7,22 +7,22 @@ namespace System::Collections::Generic { template <typename T> class IEnumerator
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A5AF0)
-#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xE6A6270)
-#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_GET_COUNT_OFFSET UNITYSDK_OFFSET(0xE6A6220)
-#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_GET_ITEM_OFFSET UNITYSDK_OFFSET(0xE6A5F40)
-#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_RELEASE_OFFSET UNITYSDK_OFFSET(0xE6A6100)
-#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xE6A6310)
+#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_CTOR_OFFSET UNITYSDK_OFFSET(0xF05C670)
+#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xF05CDF0)
+#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_GET_COUNT_OFFSET UNITYSDK_OFFSET(0xF05CDA0)
+#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_GET_ITEM_OFFSET UNITYSDK_OFFSET(0xF05CAC0)
+#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_RELEASE_OFFSET UNITYSDK_OFFSET(0xF05CC80)
+#define RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xF05CE90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PrefabLoadMeta_WeakAssetReferenceList_TypeDefinitionIndex = 74966;
+	inline static constexpr unsigned int PrefabLoadMeta_WeakAssetReferenceList_TypeDefinitionIndex = 76192;
 
 	class PrefabLoadMeta_WeakAssetReferenceList : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::WeakAssetReference>* _MultiPrefabReferences; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* _GameObjects; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* _GameObjects; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::WeakAssetReference>* _MultiPrefabReferences; // 0x18
 		::System::Void _ctor(::System::Collections::Generic::List_1<::RPG::Client::WeakAssetReference>* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::RPG::Client::WeakAssetReference>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_PREFABLOADMETA_WEAKASSETREFERENCELIST_CTOR_OFFSET))(this, a1);

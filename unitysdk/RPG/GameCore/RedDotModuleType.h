@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RedDotModuleType_TypeDefinitionIndex = 25313;
+	inline static constexpr unsigned int RedDotModuleType_TypeDefinitionIndex = 25970;
 
 	enum class RedDotModuleType : ::System::Int32
 	{

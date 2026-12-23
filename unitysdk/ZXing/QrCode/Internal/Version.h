@@ -7,35 +7,35 @@ namespace ZXing::QrCode::Internal { class ErrorCorrectionLevel; }
 namespace ZXing::QrCode::Internal { class Version; }
 namespace ZXing::QrCode::Internal { class Version_ECBlocks; }
 
-#define ZXING_QRCODE_INTERNAL_VERSION_BUILDVERSIONS_OFFSET UNITYSDK_OFFSET(0x2098C4F0)
-#define ZXING_QRCODE_INTERNAL_VERSION_CCTOR_OFFSET UNITYSDK_OFFSET(0x20994ED0)
-#define ZXING_QRCODE_INTERNAL_VERSION_CTOR_OFFSET UNITYSDK_OFFSET(0x2098C420)
-#define ZXING_QRCODE_INTERNAL_VERSION_GETECBLOCKSFORLEVEL_OFFSET UNITYSDK_OFFSET(0x20983ED0)
-#define ZXING_QRCODE_INTERNAL_VERSION_GETVERSIONFORNUMBER_OFFSET UNITYSDK_OFFSET(0x20983A90)
-#define ZXING_QRCODE_INTERNAL_VERSION_GET_DIMENSIONFORVERSION_OFFSET UNITYSDK_OFFSET(0x20984EF0)
-#define ZXING_QRCODE_INTERNAL_VERSION_GET_TOTALCODEWORDS_OFFSET UNITYSDK_OFFSET(0x2098C4D0)
-#define ZXING_QRCODE_INTERNAL_VERSION_GET_VERSIONNUMBER_OFFSET UNITYSDK_OFFSET(0x2098C4C0)
-#define ZXING_QRCODE_INTERNAL_VERSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2098C4E0)
+#define ZXING_QRCODE_INTERNAL_VERSION_BUILDVERSIONS_OFFSET UNITYSDK_OFFSET(0x21883A30)
+#define ZXING_QRCODE_INTERNAL_VERSION_CCTOR_OFFSET UNITYSDK_OFFSET(0x2188C410)
+#define ZXING_QRCODE_INTERNAL_VERSION_CTOR_OFFSET UNITYSDK_OFFSET(0x21883960)
+#define ZXING_QRCODE_INTERNAL_VERSION_GETECBLOCKSFORLEVEL_OFFSET UNITYSDK_OFFSET(0x2187B410)
+#define ZXING_QRCODE_INTERNAL_VERSION_GETVERSIONFORNUMBER_OFFSET UNITYSDK_OFFSET(0x2187AFD0)
+#define ZXING_QRCODE_INTERNAL_VERSION_GET_DIMENSIONFORVERSION_OFFSET UNITYSDK_OFFSET(0x2187C430)
+#define ZXING_QRCODE_INTERNAL_VERSION_GET_TOTALCODEWORDS_OFFSET UNITYSDK_OFFSET(0x21883A10)
+#define ZXING_QRCODE_INTERNAL_VERSION_GET_VERSIONNUMBER_OFFSET UNITYSDK_OFFSET(0x21883A00)
+#define ZXING_QRCODE_INTERNAL_VERSION_TOSTRING_OFFSET UNITYSDK_OFFSET(0x21883A20)
 
 namespace ZXing::QrCode::Internal
 {
-	inline static constexpr unsigned int Version_TypeDefinitionIndex = 7004;
+	inline static constexpr unsigned int Version_TypeDefinitionIndex = 7017;
 
 	class Version : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Int32>* alignmentPatternCenters; // 0x10
-		::Il2CppArray<::System::Object*>* ecBlocks; // 0x18
-		::System::Int32 versionNumber; // 0x20
-		::System::Int32 totalCodewords; // 0x24
+		::Il2CppArray<::System::Object*>* ecBlocks; // 0x10
+		::Il2CppArray<::System::Int32>* alignmentPatternCenters; // 0x18
+		::System::Int32 totalCodewords; // 0x20
+		::System::Int32 versionNumber; // 0x24
 		static ::Il2CppArray<::System::Int32>** StaticGet_VERSION_DECODE_INFO()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.QrCode.Internal", "Version")->GetStaticField(0x45B00);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.QrCode.Internal", "Version")->GetStaticField(0x331C0);
 		}
 
 		static ::Il2CppArray<::ZXing::QrCode::Internal::Version*>** StaticGet_VERSIONS()
 		{
-			return (::Il2CppArray<::ZXing::QrCode::Internal::Version*>**)UnitySDK::FromName("ZXing.QrCode.Internal", "Version")->GetStaticField(0x45B08);
+			return (::Il2CppArray<::ZXing::QrCode::Internal::Version*>**)UnitySDK::FromName("ZXing.QrCode.Internal", "Version")->GetStaticField(0x331C8);
 		}
 
 		::System::Void _ctor(::System::Int32 a1, ::Il2CppArray<::System::Int32>* a2, ::Il2CppArray<::System::Object*>* a3)

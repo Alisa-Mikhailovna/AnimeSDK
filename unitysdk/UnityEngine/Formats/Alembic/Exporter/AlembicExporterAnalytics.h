@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Formats/Alembic/Exporter/AlembicExporterAnalytics_AlembicExporterAnalyticsEvent.h"
 namespace UnityEngine::Formats::Alembic::Util { class AlembicRecorderSettings; }
 
-#define UNITYENGINE_FORMATS_ALEMBIC_EXPORTER_ALEMBICEXPORTERANALYTICS_CREATEEVENT_OFFSET UNITYSDK_OFFSET(0x20416E60)
-#define UNITYENGINE_FORMATS_ALEMBIC_EXPORTER_ALEMBICEXPORTERANALYTICS_SENDANALYTICS_OFFSET UNITYSDK_OFFSET(0x20415E20)
+#define UNITYENGINE_FORMATS_ALEMBIC_EXPORTER_ALEMBICEXPORTERANALYTICS_CREATEEVENT_OFFSET UNITYSDK_OFFSET(0x2130E3F0)
+#define UNITYENGINE_FORMATS_ALEMBIC_EXPORTER_ALEMBICEXPORTERANALYTICS_SENDANALYTICS_OFFSET UNITYSDK_OFFSET(0x2130D3E0)
 
 namespace UnityEngine::Formats::Alembic::Exporter
 {
-	inline static constexpr unsigned int AlembicExporterAnalytics_TypeDefinitionIndex = 46919;
+	inline static constexpr unsigned int AlembicExporterAnalytics_TypeDefinitionIndex = 47747;
 
 	class AlembicExporterAnalytics : public ::System::Object
 	{

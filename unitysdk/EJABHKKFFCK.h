@@ -4,9 +4,9 @@
 class LEGNLMENMJK;
 namespace RPG::Client::ChenLingBattle { class IEntity; }
 
-#define EJABHKKFFCK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16416090)
+#define EJABHKKFFCK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16ED46B0)
 
-inline static constexpr unsigned int EJABHKKFFCK_TypeDefinitionIndex = 78699;
+inline static constexpr unsigned int EJABHKKFFCK_TypeDefinitionIndex = 79944;
 
 	class EJABHKKFFCK : public ::System::Object
 	{

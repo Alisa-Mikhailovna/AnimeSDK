@@ -3,39 +3,39 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PLAYERDEFAULTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE67FBA0)
-#define RPG_CLIENT_PLAYERDEFAULTINFO_GETHEADICONID_OFFSET UNITYSDK_OFFSET(0xE689930)
-#define RPG_CLIENT_PLAYERDEFAULTINFO_GET_HEADICONID_OFFSET UNITYSDK_OFFSET(0xE680F50)
-#define RPG_CLIENT_PLAYERDEFAULTINFO_GET_PERSONALCARDID_OFFSET UNITYSDK_OFFSET(0xE681040)
-#define RPG_CLIENT_PLAYERDEFAULTINFO_GET_SIGNATURE_OFFSET UNITYSDK_OFFSET(0xE681240)
-#define RPG_CLIENT_PLAYERDEFAULTINFO_SET_HEADICONID_OFFSET UNITYSDK_OFFSET(0xE680FA0)
-#define RPG_CLIENT_PLAYERDEFAULTINFO_SET_PERSONALCARDID_OFFSET UNITYSDK_OFFSET(0xE681160)
-#define RPG_CLIENT_PLAYERDEFAULTINFO_SET_SIGNATURE_OFFSET UNITYSDK_OFFSET(0xE6812B0)
-#define RPG_CLIENT_PLAYERDEFAULTINFO__GETDEFAULTSIGNATURE_OFFSET UNITYSDK_OFFSET(0xE689A50)
+#define RPG_CLIENT_PLAYERDEFAULTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF040020)
+#define RPG_CLIENT_PLAYERDEFAULTINFO_GETHEADICONID_OFFSET UNITYSDK_OFFSET(0xF03F910)
+#define RPG_CLIENT_PLAYERDEFAULTINFO_GET_HEADICONID_OFFSET UNITYSDK_OFFSET(0xF03FA30)
+#define RPG_CLIENT_PLAYERDEFAULTINFO_GET_PERSONALCARDID_OFFSET UNITYSDK_OFFSET(0xF03FB20)
+#define RPG_CLIENT_PLAYERDEFAULTINFO_GET_SIGNATURE_OFFSET UNITYSDK_OFFSET(0xF03FC40)
+#define RPG_CLIENT_PLAYERDEFAULTINFO_SET_HEADICONID_OFFSET UNITYSDK_OFFSET(0xF03FA80)
+#define RPG_CLIENT_PLAYERDEFAULTINFO_SET_PERSONALCARDID_OFFSET UNITYSDK_OFFSET(0xF03FAD0)
+#define RPG_CLIENT_PLAYERDEFAULTINFO_SET_SIGNATURE_OFFSET UNITYSDK_OFFSET(0xF03FFB0)
+#define RPG_CLIENT_PLAYERDEFAULTINFO__GETDEFAULTSIGNATURE_OFFSET UNITYSDK_OFFSET(0xF03FCB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayerDefaultInfo_TypeDefinitionIndex = 68609;
+	inline static constexpr unsigned int PlayerDefaultInfo_TypeDefinitionIndex = 69801;
 
 	class PlayerDefaultInfo : public ::System::Object
 	{
 	public:
 		::System::String* _Signature; // 0x10
-		::System::UInt32 _PersonalCardID; // 0x18
-		::System::UInt32 _HeadIconID; // 0x1C
-		static ::System::String** StaticGet__DEFAULTSIGNATURE()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "PlayerDefaultInfo")->GetStaticField(0x46A20);
-		}
-
+		::System::UInt32 _HeadIconID; // 0x18
+		::System::UInt32 _PersonalCardID; // 0x1C
 		static ::System::String** StaticGet__CacheLanguageType()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "PlayerDefaultInfo")->GetStaticField(0x46A28);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "PlayerDefaultInfo")->GetStaticField(0x43B70);
+		}
+
+		static ::System::String** StaticGet__DEFAULTSIGNATURE()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "PlayerDefaultInfo")->GetStaticField(0x43B78);
 		}
 
 		static ::System::UInt32* StaticGet__DEFAULTHEADICONID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PlayerDefaultInfo")->GetStaticField(0xEBD0);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "PlayerDefaultInfo")->GetStaticField(0xFA70);
 		}
 
 		::System::Void _ctor()

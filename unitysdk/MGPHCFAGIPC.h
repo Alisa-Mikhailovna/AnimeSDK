@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTargetAlwaysAutoBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGPHCFAGIPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E08F0)
-#define MGPHCFAGIPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1E0920)
+#define MGPHCFAGIPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC968C60)
+#define MGPHCFAGIPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC968C90)
 
-inline static constexpr unsigned int MGPHCFAGIPC_TypeDefinitionIndex = 56769;
+inline static constexpr unsigned int MGPHCFAGIPC_TypeDefinitionIndex = 57898;
 
 	class MGPHCFAGIPC
 	{

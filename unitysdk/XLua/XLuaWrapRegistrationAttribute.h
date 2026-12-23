@@ -3,12 +3,12 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/XLua/XLuaWrapRegistrationKind.h"
 
-#define XLUA_XLUAWRAPREGISTRATIONATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1630F2F0)
-#define XLUA_XLUAWRAPREGISTRATIONATTRIBUTE_GET_REGISTRATIONKIND_OFFSET UNITYSDK_OFFSET(0x1630F2E0)
+#define XLUA_XLUAWRAPREGISTRATIONATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x16D0E5B0)
+#define XLUA_XLUAWRAPREGISTRATIONATTRIBUTE_GET_REGISTRATIONKIND_OFFSET UNITYSDK_OFFSET(0x16D0E5A0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int XLuaWrapRegistrationAttribute_TypeDefinitionIndex = 51333;
+	inline static constexpr unsigned int XLuaWrapRegistrationAttribute_TypeDefinitionIndex = 52412;
 
 	class XLuaWrapRegistrationAttribute : public ::System::Attribute
 	{

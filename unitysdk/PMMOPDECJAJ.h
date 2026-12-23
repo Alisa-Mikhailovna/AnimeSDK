@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/HoverKind.h"
 #include "unitysdk/System/Object.h"
 
-#define PMMOPDECJAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBC940)
+#define PMMOPDECJAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA16B60)
 
-inline static constexpr unsigned int PMMOPDECJAJ_TypeDefinitionIndex = 44738;
+inline static constexpr unsigned int PMMOPDECJAJ_TypeDefinitionIndex = 45435;
 
 	class PMMOPDECJAJ : public ::System::Object
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ManikinPetConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MANIKINPETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA43610)
-#define RPG_GAMECORE_MANIKINPETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA43200)
+#define RPG_GAMECORE_MANIKINPETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8EDB00)
+#define RPG_GAMECORE_MANIKINPETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8ED6F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ManikinPetConfig_TypeDefinitionIndex = 17646;
+	inline static constexpr unsigned int ManikinPetConfig_TypeDefinitionIndex = 18266;
 
 	class ManikinPetConfig : public ::RPG::GameCore::JsonConfig
 	{

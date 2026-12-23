@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int FieldOptions_Types_CType_TypeDefinitionIndex = 36720;
+	inline static constexpr unsigned int FieldOptions_Types_CType_TypeDefinitionIndex = 37478;
 
 	enum class FieldOptions_Types_CType : ::System::Int32
 	{

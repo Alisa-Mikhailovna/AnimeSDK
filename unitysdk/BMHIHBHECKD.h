@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BMHIHBHECKD_TypeDefinitionIndex = 31707;
+inline static constexpr unsigned int BMHIHBHECKD_TypeDefinitionIndex = 32465;
 
 	enum class BMHIHBHECKD : ::System::Int32
 	{

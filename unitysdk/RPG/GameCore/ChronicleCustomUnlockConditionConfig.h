@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChronicleCustomUnlockConditionConfig; }
 
-#define RPG_GAMECORE_CHRONICLECUSTOMUNLOCKCONDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C2660)
-#define RPG_GAMECORE_CHRONICLECUSTOMUNLOCKCONDITIONCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7C2520)
+#define RPG_GAMECORE_CHRONICLECUSTOMUNLOCKCONDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F671040)
+#define RPG_GAMECORE_CHRONICLECUSTOMUNLOCKCONDITIONCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F670F00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChronicleCustomUnlockConditionConfig_TypeDefinitionIndex = 19161;
+	inline static constexpr unsigned int ChronicleCustomUnlockConditionConfig_TypeDefinitionIndex = 19782;
 
 	class ChronicleCustomUnlockConditionConfig : public ::RPG::GameCore::JsonConfig
 	{

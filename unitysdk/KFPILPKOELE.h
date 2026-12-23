@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OODEOHIDMEG;
 
-#define KFPILPKOELE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA6AB00)
+#define KFPILPKOELE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BA560)
 
-inline static constexpr unsigned int KFPILPKOELE_TypeDefinitionIndex = 44873;
+inline static constexpr unsigned int KFPILPKOELE_TypeDefinitionIndex = 45570;
 
 	class KFPILPKOELE : public ::System::Object
 	{

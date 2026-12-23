@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class EGBIFFCBKEH;
 
-#define OLPNCGKAGNK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC815600)
-#define OLPNCGKAGNK_CTOR_OFFSET UNITYSDK_OFFSET(0xC8156A0)
+#define OLPNCGKAGNK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD012690)
+#define OLPNCGKAGNK_CTOR_OFFSET UNITYSDK_OFFSET(0xD012730)
 
-inline static constexpr unsigned int OLPNCGKAGNK_TypeDefinitionIndex = 82937;
+inline static constexpr unsigned int OLPNCGKAGNK_TypeDefinitionIndex = 84845;
 
 	class OLPNCGKAGNK : public ::System::Object
 	{

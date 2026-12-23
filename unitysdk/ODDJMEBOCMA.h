@@ -5,10 +5,10 @@
 class IKHMHNOIGAB;
 namespace RPG::Client { class IRogueMiracleInfo; }
 
-#define ODDJMEBOCMA_CTOR_OFFSET UNITYSDK_OFFSET(0xC6976B0)
-#define ODDJMEBOCMA_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xC6976C0)
+#define ODDJMEBOCMA_CTOR_OFFSET UNITYSDK_OFFSET(0xCEB4B50)
+#define ODDJMEBOCMA_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xCEB4B60)
 
-inline static constexpr unsigned int ODDJMEBOCMA_TypeDefinitionIndex = 69038;
+inline static constexpr unsigned int ODDJMEBOCMA_TypeDefinitionIndex = 70239;
 
 	class ODDJMEBOCMA : public ::DOLNICOMJJM
 	{

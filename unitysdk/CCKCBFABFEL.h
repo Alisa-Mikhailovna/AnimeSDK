@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTargetTrackMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CCKCBFABFEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD0B3460)
-#define CCKCBFABFEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0B3490)
+#define CCKCBFABFEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDACD370)
+#define CCKCBFABFEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDACD3A0)
 
-inline static constexpr unsigned int CCKCBFABFEL_TypeDefinitionIndex = 59853;
+inline static constexpr unsigned int CCKCBFABFEL_TypeDefinitionIndex = 60987;
 
 	class CCKCBFABFEL
 	{

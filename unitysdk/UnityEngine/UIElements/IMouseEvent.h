@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IMouseEvent_TypeDefinitionIndex = 5965;
+	inline static constexpr unsigned int IMouseEvent_TypeDefinitionIndex = 5978;
 
 	class IMouseEvent
 	{

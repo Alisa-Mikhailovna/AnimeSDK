@@ -3,29 +3,30 @@
 #include "unitysdk/RPG/GameCore/CompareType.h"
 #include "unitysdk/System/Object.h"
 class BKKBKPHMMGA;
+namespace RPG::Client { class FloorSavedData; }
 namespace RPG::Client::NavMap { class IMapDataSource; }
 namespace RPG::GameCore { class LevelNavNodeConditionInfo; }
 namespace System { class String; }
 
-#define BKKBKPHMMGA_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xC123050)
-#define BKKBKPHMMGA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC122B60)
-#define BKKBKPHMMGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC122C00)
-#define BKKBKPHMMGA_DGCFBHPFCHE_OFFSET UNITYSDK_OFFSET(0xC122F60)
-#define BKKBKPHMMGA_DIAECFNOPBK_OFFSET UNITYSDK_OFFSET(0xC122E80)
-#define BKKBKPHMMGA_GBIJDFPIDDK_OFFSET UNITYSDK_OFFSET(0xC122C10)
-#define BKKBKPHMMGA_OKPLPEELPBC_OFFSET UNITYSDK_OFFSET(0xC122CF0)
+#define BKKBKPHMMGA_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xC8343C0)
+#define BKKBKPHMMGA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC833EF0)
+#define BKKBKPHMMGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC833F80)
+#define BKKBKPHMMGA_DGCFBHPFCHE_OFFSET UNITYSDK_OFFSET(0xC8342D0)
+#define BKKBKPHMMGA_DIAECFNOPBK_OFFSET UNITYSDK_OFFSET(0xC834210)
+#define BKKBKPHMMGA_GBIJDFPIDDK_OFFSET UNITYSDK_OFFSET(0xC833F90)
+#define BKKBKPHMMGA_OKPLPEELPBC_OFFSET UNITYSDK_OFFSET(0xC834080)
 
-inline static constexpr unsigned int BKKBKPHMMGA_TypeDefinitionIndex = 68304;
+inline static constexpr unsigned int BKKBKPHMMGA_TypeDefinitionIndex = 69496;
 
 	class BKKBKPHMMGA : public ::System::Object
 	{
 	public:
-		::RPG::Client::NavMap::IMapDataSource* PBDGDLLLHMA; // 0x10
-		::System::String* GIDAEFPOGHI; // 0x18
-		::System::Boolean JLJGEJHCLMP; // 0x20
-		::System::Byte _padding0[0x3];
-		::System::Int32 AIKAPJELHNK; // 0x24
+		::System::String* GIDAEFPOGHI; // 0x10
+		::RPG::Client::FloorSavedData* MAGMHDLKPDB; // 0x18
+		::RPG::Client::NavMap::IMapDataSource* PBDGDLLLHMA; // 0x20
 		::RPG::GameCore::CompareType HALJJEPLFAE; // 0x28
+		::System::Int32 AIKAPJELHNK; // 0x2C
+		::System::Boolean JLJGEJHCLMP; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BKKBKPHMMGA_CTOR_OFFSET))(this);

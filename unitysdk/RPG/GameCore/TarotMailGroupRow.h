@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TarotMailGroupRow; }
 
-#define RPG_GAMECORE_TAROTMAILGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE278D0)
-#define RPG_GAMECORE_TAROTMAILGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE27750)
+#define RPG_GAMECORE_TAROTMAILGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD1820)
+#define RPG_GAMECORE_TAROTMAILGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCD16A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotMailGroupRow_TypeDefinitionIndex = 15402;
+	inline static constexpr unsigned int TarotMailGroupRow_TypeDefinitionIndex = 15772;
 
 	class TarotMailGroupRow : public ::System::Object
 	{

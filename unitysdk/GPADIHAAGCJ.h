@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasPausedElationTime; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GPADIHAAGCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC3130)
-#define GPADIHAAGCJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16AC3160)
+#define GPADIHAAGCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x175EA300)
+#define GPADIHAAGCJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x175EA330)
 
-inline static constexpr unsigned int GPADIHAAGCJ_TypeDefinitionIndex = 55833;
+inline static constexpr unsigned int GPADIHAAGCJ_TypeDefinitionIndex = 56962;
 
 	class GPADIHAAGCJ
 	{

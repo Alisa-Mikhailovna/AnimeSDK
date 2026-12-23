@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NEFGBOPDKEH_TypeDefinitionIndex = 80039;
+inline static constexpr unsigned int NEFGBOPDKEH_TypeDefinitionIndex = 81620;
 
 	class NEFGBOPDKEH
 	{

@@ -6,25 +6,25 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClockParkEffectRow; }
 
-#define RPG_GAMECORE_CLOCKPARKEFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7CDEC0)
-#define RPG_GAMECORE_CLOCKPARKEFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7CDAC0)
+#define RPG_GAMECORE_CLOCKPARKEFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F68D830)
+#define RPG_GAMECORE_CLOCKPARKEFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F68D430)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkEffectRow_TypeDefinitionIndex = 11196;
+	inline static constexpr unsigned int ClockParkEffectRow_TypeDefinitionIndex = 11528;
 
 	class ClockParkEffectRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* ParamList; // 0x10
-		::Il2CppArray<::System::UInt32>* PlayCardEffectDescParamList; // 0x18
-		::System::Int32 Param2; // 0x20
-		::System::UInt32 EffectID; // 0x24
-		::RPG::Client::TextID PlayCardEffectDesc; // 0x28
-		::RPG::GameCore::ClockParkEffectType EffectType; // 0x38
-		::System::Int32 DiceParam; // 0x3C
-		::System::Int32 Param1; // 0x40
-		::System::Int32 Param3; // 0x44
+		::Il2CppArray<::System::UInt32>* PlayCardEffectDescParamList; // 0x10
+		::Il2CppArray<::System::UInt32>* ParamList; // 0x18
+		::RPG::Client::TextID PlayCardEffectDesc; // 0x20
+		::System::Int32 Param2; // 0x30
+		::System::Int32 DiceParam; // 0x34
+		::System::Int32 Param1; // 0x38
+		::System::UInt32 EffectID; // 0x3C
+		::System::Int32 Param3; // 0x40
+		::RPG::GameCore::ClockParkEffectType EffectType; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CLOCKPARKEFFECTROW_CTOR_OFFSET))(this);

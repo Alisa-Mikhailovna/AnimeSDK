@@ -7,26 +7,26 @@ namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Terrain; }
 namespace UnityEngine { class Texture; }
 
-#define OJHGNKEBPHO_DECJJPDKPLJ_OFFSET UNITYSDK_OFFSET(0xC7AEC40)
-#define OJHGNKEBPHO_HGOEOGBCLJG_OFFSET UNITYSDK_OFFSET(0xC7AEDD0)
-#define OJHGNKEBPHO_HHJGEDJKENL_OFFSET UNITYSDK_OFFSET(0xC7AED40)
-#define OJHGNKEBPHO_HMEOAFFMHNE_OFFSET UNITYSDK_OFFSET(0xC7AED80)
-#define OJHGNKEBPHO_IALLMNNHOJA_OFFSET UNITYSDK_OFFSET(0xC7AE960)
-#define OJHGNKEBPHO_PAGJNLMPDJI_OFFSET UNITYSDK_OFFSET(0xC7AECC0)
+#define OJHGNKEBPHO_DECJJPDKPLJ_OFFSET UNITYSDK_OFFSET(0xCFA4AD0)
+#define OJHGNKEBPHO_HGOEOGBCLJG_OFFSET UNITYSDK_OFFSET(0xCFA4C60)
+#define OJHGNKEBPHO_HHJGEDJKENL_OFFSET UNITYSDK_OFFSET(0xCFA4BD0)
+#define OJHGNKEBPHO_HMEOAFFMHNE_OFFSET UNITYSDK_OFFSET(0xCFA4C10)
+#define OJHGNKEBPHO_IALLMNNHOJA_OFFSET UNITYSDK_OFFSET(0xCFA47F0)
+#define OJHGNKEBPHO_PAGJNLMPDJI_OFFSET UNITYSDK_OFFSET(0xCFA4B50)
 
-inline static constexpr unsigned int OJHGNKEBPHO_TypeDefinitionIndex = 52890;
+inline static constexpr unsigned int OJHGNKEBPHO_TypeDefinitionIndex = 54002;
 
 	class OJHGNKEBPHO : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::RenderTexture** StaticGet_BOLHAAMHGIM()
 		{
-			return (::UnityEngine::RenderTexture**)UnitySDK::FromName("", "OJHGNKEBPHO")->GetStaticField(0x561E0);
+			return (::UnityEngine::RenderTexture**)UnitySDK::FromName("", "OJHGNKEBPHO")->GetStaticField(0x69740);
 		}
 
 		static ::System::Boolean* StaticGet_JAENOPLFFHA()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OJHGNKEBPHO")->GetStaticField(0x10850);
+			return (::System::Boolean*)UnitySDK::FromName("", "OJHGNKEBPHO")->GetStaticField(0x151A0);
 		}
 
 		static ::UnityEngine::RenderTexture* IALLMNNHOJA()

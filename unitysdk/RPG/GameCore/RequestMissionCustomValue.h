@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class RequestMissionCustomValue; }
 
-#define RPG_GAMECORE_REQUESTMISSIONCUSTOMVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBA1750)
-#define RPG_GAMECORE_REQUESTMISSIONCUSTOMVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBA17C0)
-#define RPG_GAMECORE_REQUESTMISSIONCUSTOMVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBA16C0)
+#define RPG_GAMECORE_REQUESTMISSIONCUSTOMVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA79840)
+#define RPG_GAMECORE_REQUESTMISSIONCUSTOMVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA798B0)
+#define RPG_GAMECORE_REQUESTMISSIONCUSTOMVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA797B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RequestMissionCustomValue_TypeDefinitionIndex = 20780;
+	inline static constexpr unsigned int RequestMissionCustomValue_TypeDefinitionIndex = 21427;
 
 	class RequestMissionCustomValue : public ::RPG::GameCore::TaskConfig
 	{

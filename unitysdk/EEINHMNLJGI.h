@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EEINHMNLJGI_PFIMEIAAPEH_1_OFFSET UNITYSDK_OFFSET(0x1EF3C7F0)
-#define EEINHMNLJGI_PFIMEIAAPEH_OFFSET UNITYSDK_OFFSET(0x1EF3C7E0)
+#define EEINHMNLJGI_PFIMEIAAPEH_1_OFFSET UNITYSDK_OFFSET(0x1FDE3B80)
+#define EEINHMNLJGI_PFIMEIAAPEH_OFFSET UNITYSDK_OFFSET(0x1FDE3B70)
 
-inline static constexpr unsigned int EEINHMNLJGI_TypeDefinitionIndex = 6417;
+inline static constexpr unsigned int EEINHMNLJGI_TypeDefinitionIndex = 6430;
 
 	class EEINHMNLJGI : public ::System::Object
 	{

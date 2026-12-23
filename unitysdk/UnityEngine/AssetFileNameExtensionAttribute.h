@@ -4,7 +4,7 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define UNITYENGINE_ASSETFILENAMEEXTENSIONATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2074CAE0)
+#define UNITYENGINE_ASSETFILENAMEEXTENSIONATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x216438A0)
 
 namespace UnityEngine
 {

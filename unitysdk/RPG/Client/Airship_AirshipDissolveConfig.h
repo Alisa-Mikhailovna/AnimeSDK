@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Airship_AirshipDissolveConfig_TypeDefinitionIndex = 61066;
+	inline static constexpr unsigned int Airship_AirshipDissolveConfig_TypeDefinitionIndex = 62203;
 
 	struct alignas(4) Airship_AirshipDissolveConfig
 	{

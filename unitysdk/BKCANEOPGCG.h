@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchPropSceneObjClickHintAttachPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BKCANEOPGCG_CTOR_OFFSET UNITYSDK_OFFSET(0xC102D90)
-#define BKCANEOPGCG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC102DC0)
+#define BKCANEOPGCG_CTOR_OFFSET UNITYSDK_OFFSET(0xC814080)
+#define BKCANEOPGCG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8140B0)
 
-inline static constexpr unsigned int BKCANEOPGCG_TypeDefinitionIndex = 54486;
+inline static constexpr unsigned int BKCANEOPGCG_TypeDefinitionIndex = 55615;
 
 	class BKCANEOPGCG
 	{

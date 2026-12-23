@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsMatchTeammateCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JNLHMIGDECO_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB63F0)
-#define JNLHMIGDECO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAB6420)
+#define JNLHMIGDECO_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A7220)
+#define JNLHMIGDECO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1A7250)
 
-inline static constexpr unsigned int JNLHMIGDECO_TypeDefinitionIndex = 55841;
+inline static constexpr unsigned int JNLHMIGDECO_TypeDefinitionIndex = 56970;
 
 	class JNLHMIGDECO
 	{

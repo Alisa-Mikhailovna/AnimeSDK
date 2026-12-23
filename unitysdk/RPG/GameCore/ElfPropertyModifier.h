@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfPropertyModifier; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELFPROPERTYMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8752D0)
-#define RPG_GAMECORE_ELFPROPERTYMODIFIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E875140)
+#define RPG_GAMECORE_ELFPROPERTYMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70A460)
+#define RPG_GAMECORE_ELFPROPERTYMODIFIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F70A2D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfPropertyModifier_TypeDefinitionIndex = 18648;
+	inline static constexpr unsigned int ElfPropertyModifier_TypeDefinitionIndex = 19268;
 
 	class ElfPropertyModifier : public ::RPG::GameCore::JsonConfig
 	{

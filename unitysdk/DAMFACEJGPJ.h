@@ -3,16 +3,15 @@
 #include "unitysdk/RPG/Client/LittleGame/PixAir/PixAirGameState.h"
 #include "unitysdk/System/Object.h"
 
-#define DAMFACEJGPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD7980)
+#define DAMFACEJGPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA45130)
 
-inline static constexpr unsigned int DAMFACEJGPJ_TypeDefinitionIndex = 44663;
+inline static constexpr unsigned int DAMFACEJGPJ_TypeDefinitionIndex = 45360;
 
 	class DAMFACEJGPJ : public ::System::Object
 	{
 	public:
-		::System::Boolean KBEJHKAFIIF; // 0x10
-		::System::Byte _padding0[0x3];
-		::RPG::Client::LittleGame::PixAir::PixAirGameState MEPFOEEGBEA; // 0x14
+		::RPG::Client::LittleGame::PixAir::PixAirGameState MEPFOEEGBEA; // 0x10
+		::System::Boolean KBEJHKAFIIF; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DAMFACEJGPJ_CTOR_OFFSET))(this);

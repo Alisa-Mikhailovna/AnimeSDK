@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace UnityEngine { class GameObject; }
 
-#define DPKGEGJBEFD_CTOR_OFFSET UNITYSDK_OFFSET(0x13447D90)
+#define DPKGEGJBEFD_CTOR_OFFSET UNITYSDK_OFFSET(0x144E5D10)
 
-inline static constexpr unsigned int DPKGEGJBEFD_TypeDefinitionIndex = 58423;
+inline static constexpr unsigned int DPKGEGJBEFD_TypeDefinitionIndex = 59554;
 
 	class DPKGEGJBEFD : public ::System::Object
 	{

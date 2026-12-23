@@ -4,18 +4,18 @@
 class GACMFAOEKMP;
 namespace System { class Object; }
 
-#define GACMFAOEKMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F703BA0)
-#define GACMFAOEKMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F703BE0)
-#define GACMFAOEKMP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F703BF0)
+#define GACMFAOEKMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205D5700)
+#define GACMFAOEKMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205D5740)
+#define GACMFAOEKMP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x205D5750)
 
-inline static constexpr unsigned int GACMFAOEKMP___c_TypeDefinitionIndex = 31769;
+inline static constexpr unsigned int GACMFAOEKMP___c_TypeDefinitionIndex = 32527;
 
 	class GACMFAOEKMP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53600);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60060);
 		}
 
 		static ::System::Void _cctor()

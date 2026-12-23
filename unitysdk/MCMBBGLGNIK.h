@@ -6,26 +6,26 @@ class FCOEMCEDLNL;
 class MCMBBGLGNIK;
 namespace System { class String; }
 
-#define MCMBBGLGNIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E33E240)
-#define MCMBBGLGNIK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E33DDD0)
+#define MCMBBGLGNIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1D1300)
+#define MCMBBGLGNIK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1D0E90)
 
-inline static constexpr unsigned int MCMBBGLGNIK_TypeDefinitionIndex = 12071;
+inline static constexpr unsigned int MCMBBGLGNIK_TypeDefinitionIndex = 12434;
 
 	class MCMBBGLGNIK : public ::System::Object
 	{
 	public:
-		::System::String* FBKAMIHGLFK; // 0x10
+		::System::String* KCLDOCJPEPO; // 0x10
 		::System::String* IEJKJKDFGAG; // 0x18
-		::System::String* KCLDOCJPEPO; // 0x20
+		::System::String* PNFOMBOEKJN; // 0x20
 		::System::String* ACPJGPFJAOO; // 0x28
-		::System::String* ADIIIAFGFJB; // 0x30
+		::System::String* JFNMGODGCAA; // 0x30
 		::System::String* DDLJDMFBDJA; // 0x38
-		::System::String* JCNLGFPDCBL; // 0x40
-		::System::String* JFNMGODGCAA; // 0x48
-		::System::String* PNFOMBOEKJN; // 0x50
-		::System::String* KGHMLPKFDNG; // 0x58
-		::System::String* EILBLKKAIDJ; // 0x60
-		::System::String* FIPKFIOMAJI; // 0x68
+		::System::String* EILBLKKAIDJ; // 0x40
+		::System::String* FIPKFIOMAJI; // 0x48
+		::System::String* FBKAMIHGLFK; // 0x50
+		::System::String* ADIIIAFGFJB; // 0x58
+		::System::String* JCNLGFPDCBL; // 0x60
+		::System::String* KGHMLPKFDNG; // 0x68
 		::NEBMBGBIHHH CADLBIKGCCP; // 0x70
 		::System::UInt32 PHFMCACHFIJ; // 0x74
 		::System::Void _ctor()

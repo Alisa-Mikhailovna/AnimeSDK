@@ -5,19 +5,19 @@
 namespace RPG::GameCore { class SetDynamicValueByGridFightTraitBonusDropCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AFHDCCIDFKH_CTOR_OFFSET UNITYSDK_OFFSET(0xD5BD1D0)
-#define AFHDCCIDFKH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD5BD2A0)
-#define AFHDCCIDFKH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5BD2E0)
-#define AFHDCCIDFKH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD5BDE20)
-#define AFHDCCIDFKH_TICK_OFFSET UNITYSDK_OFFSET(0xD5BDE70)
+#define AFHDCCIDFKH_CTOR_OFFSET UNITYSDK_OFFSET(0xDAA5CC0)
+#define AFHDCCIDFKH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDAA5D90)
+#define AFHDCCIDFKH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDAA5DD0)
+#define AFHDCCIDFKH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xDAA6910)
+#define AFHDCCIDFKH_TICK_OFFSET UNITYSDK_OFFSET(0xDAA6960)
 
-inline static constexpr unsigned int AFHDCCIDFKH_TypeDefinitionIndex = 56623;
+inline static constexpr unsigned int AFHDCCIDFKH_TypeDefinitionIndex = 57752;
 
 	class AFHDCCIDFKH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetDynamicValueByGridFightTraitBonusDropCount* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetDynamicValueByGridFightTraitBonusDropCount* OFKGLJOAMLD; // 0x20
 		::RPG::GameCore::StringHash DIJHOMCLPEG; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetDynamicValueByGridFightTraitBonusDropCount* a2)
 		{

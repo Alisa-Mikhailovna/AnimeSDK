@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int IScrollHandler_TypeDefinitionIndex = 6932;
+	inline static constexpr unsigned int IScrollHandler_TypeDefinitionIndex = 6945;
 
 	class IScrollHandler
 	{

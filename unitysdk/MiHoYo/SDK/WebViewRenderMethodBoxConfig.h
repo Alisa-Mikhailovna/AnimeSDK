@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WEBVIEWRENDERMETHODBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE618A0)
+#define MIHOYO_SDK_WEBVIEWRENDERMETHODBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC88CD0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int WebViewRenderMethodBoxConfig_TypeDefinitionIndex = 7931;
+	inline static constexpr unsigned int WebViewRenderMethodBoxConfig_TypeDefinitionIndex = 7974;
 
 	class WebViewRenderMethodBoxConfig : public ::System::Object
 	{

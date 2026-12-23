@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionBattleBranchComparer_TypeDefinitionIndex = 16354;
+	inline static constexpr unsigned int ExpeditionBattleBranchComparer_TypeDefinitionIndex = 16785;
 
 	enum class ExpeditionBattleBranchComparer : ::System::Int32
 	{

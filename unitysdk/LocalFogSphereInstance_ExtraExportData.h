@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define LOCALFOGSPHEREINSTANCE_EXTRAEXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xC09E740)
+#define LOCALFOGSPHEREINSTANCE_EXTRAEXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xC8552C0)
 
-inline static constexpr unsigned int LocalFogSphereInstance_ExtraExportData_TypeDefinitionIndex = 48499;
+inline static constexpr unsigned int LocalFogSphereInstance_ExtraExportData_TypeDefinitionIndex = 49345;
 
 	class LocalFogSphereInstance_ExtraExportData : public ::System::Object
 	{

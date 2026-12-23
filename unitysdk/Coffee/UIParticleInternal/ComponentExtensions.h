@@ -4,7 +4,7 @@
 
 namespace Coffee::UIParticleInternal
 {
-	inline static constexpr unsigned int ComponentExtensions_TypeDefinitionIndex = 40836;
+	inline static constexpr unsigned int ComponentExtensions_TypeDefinitionIndex = 41495;
 
 	class ComponentExtensions : public ::System::Object
 	{

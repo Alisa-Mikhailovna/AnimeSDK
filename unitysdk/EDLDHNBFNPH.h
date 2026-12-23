@@ -3,10 +3,10 @@
 namespace RPG::Client { class RoadRashGameAbility_UltimateV2; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDLDHNBFNPH_CTOR_OFFSET UNITYSDK_OFFSET(0x140E73C0)
-#define EDLDHNBFNPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140E73F0)
+#define EDLDHNBFNPH_CTOR_OFFSET UNITYSDK_OFFSET(0x15D137A0)
+#define EDLDHNBFNPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15D137D0)
 
-inline static constexpr unsigned int EDLDHNBFNPH_TypeDefinitionIndex = 59667;
+inline static constexpr unsigned int EDLDHNBFNPH_TypeDefinitionIndex = 60801;
 
 	class EDLDHNBFNPH
 	{

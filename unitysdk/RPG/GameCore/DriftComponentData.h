@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DriftComponentData; }
 
-#define RPG_GAMECORE_DRIFTCOMPONENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E857520)
-#define RPG_GAMECORE_DRIFTCOMPONENTDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E856DE0)
+#define RPG_GAMECORE_DRIFTCOMPONENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6EC4C0)
+#define RPG_GAMECORE_DRIFTCOMPONENTDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6EBD80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DriftComponentData_TypeDefinitionIndex = 19378;
+	inline static constexpr unsigned int DriftComponentData_TypeDefinitionIndex = 20005;
 
 	class DriftComponentData : public ::RPG::GameCore::JsonConfig
 	{

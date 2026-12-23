@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSimpleHitBoxHitPlayerAction_TypeDefinitionIndex = 18764;
+	inline static constexpr unsigned int FiveDimSimpleHitBoxHitPlayerAction_TypeDefinitionIndex = 19384;
 
 	enum class FiveDimSimpleHitBoxHitPlayerAction : ::System::Int32
 	{

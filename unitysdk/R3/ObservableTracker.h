@@ -9,48 +9,48 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Text { class StringBuilder; }
 
-#define R3_OBSERVABLETRACKER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5AB270)
-#define R3_OBSERVABLETRACKER_REMOVETRACKING_OFFSET UNITYSDK_OFFSET(0x1D5AB1C0)
-#define R3_OBSERVABLETRACKER_TRYTRACKACTIVESUBSCRIPTIONCORE_OFFSET UNITYSDK_OFFSET(0x1D5AA700)
-#define R3_OBSERVABLETRACKER_TRYTRACKACTIVESUBSCRIPTION_OFFSET UNITYSDK_OFFSET(0x1D5AA660)
-#define R3_OBSERVABLETRACKER_TYPEBEAUTIFY_OFFSET UNITYSDK_OFFSET(0x1D5AAB80)
-#define R3_OBSERVABLETRACKER_UNWRAPTRACKABLEDISPOSABLE_OFFSET UNITYSDK_OFFSET(0x1D5AAB20)
+#define R3_OBSERVABLETRACKER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3EDD30)
+#define R3_OBSERVABLETRACKER_REMOVETRACKING_OFFSET UNITYSDK_OFFSET(0x1E3EDC80)
+#define R3_OBSERVABLETRACKER_TRYTRACKACTIVESUBSCRIPTIONCORE_OFFSET UNITYSDK_OFFSET(0x1E3ED1E0)
+#define R3_OBSERVABLETRACKER_TRYTRACKACTIVESUBSCRIPTION_OFFSET UNITYSDK_OFFSET(0x1E3ED160)
+#define R3_OBSERVABLETRACKER_TYPEBEAUTIFY_OFFSET UNITYSDK_OFFSET(0x1E3ED660)
+#define R3_OBSERVABLETRACKER_UNWRAPTRACKABLEDISPOSABLE_OFFSET UNITYSDK_OFFSET(0x1E3ED600)
 
 namespace R3
 {
-	inline static constexpr unsigned int ObservableTracker_TypeDefinitionIndex = 36854;
+	inline static constexpr unsigned int ObservableTracker_TypeDefinitionIndex = 10391;
 
 	class ObservableTracker : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::R3::TrackingState>** StaticGet_iterateCache()
 		{
-			return (::System::Collections::Generic::List_1<::R3::TrackingState>**)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0xA10);
+			return (::System::Collections::Generic::List_1<::R3::TrackingState>**)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x830);
 		}
 
 		static ::R3::Internal::WeakDictionary_2<::R3::TrackableDisposable*, ::R3::TrackingState>** StaticGet_tracking()
 		{
-			return (::R3::Internal::WeakDictionary_2<::R3::TrackableDisposable*, ::R3::TrackingState>**)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0xA18);
-		}
-
-		static ::System::Int32* StaticGet_trackingIdCounter()
-		{
-			return (::System::Int32*)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x540);
-		}
-
-		static ::System::Boolean* StaticGet_EnableTracking()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x544);
+			return (::R3::Internal::WeakDictionary_2<::R3::TrackableDisposable*, ::R3::TrackingState>**)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x838);
 		}
 
 		static ::System::Boolean* StaticGet_dirty()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x545);
+			return (::System::Boolean*)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x4F0);
 		}
 
 		static ::System::Boolean* StaticGet_EnableStackTrace()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x546);
+			return (::System::Boolean*)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x4F1);
+		}
+
+		static ::System::Boolean* StaticGet_EnableTracking()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x4F2);
+		}
+
+		static ::System::Int32* StaticGet_trackingIdCounter()
+		{
+			return (::System::Int32*)UnitySDK::FromName("R3", "ObservableTracker")->GetStaticField(0x4F4);
 		}
 
 		static ::System::Void _cctor()

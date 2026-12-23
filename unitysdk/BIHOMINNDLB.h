@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByCompareInvasionLevel; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BIHOMINNDLB_CTOR_OFFSET UNITYSDK_OFFSET(0xBE3BAB0)
-#define BIHOMINNDLB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE3BAE0)
+#define BIHOMINNDLB_CTOR_OFFSET UNITYSDK_OFFSET(0xC552B50)
+#define BIHOMINNDLB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC552B80)
 
-inline static constexpr unsigned int BIHOMINNDLB_TypeDefinitionIndex = 55616;
+inline static constexpr unsigned int BIHOMINNDLB_TypeDefinitionIndex = 56745;
 
 	class BIHOMINNDLB
 	{

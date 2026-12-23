@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DrinkMakerLayerRow; }
 
-#define RPG_GAMECORE_DRINKMAKERLAYERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E85EE30)
-#define RPG_GAMECORE_DRINKMAKERLAYERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E85ED20)
+#define RPG_GAMECORE_DRINKMAKERLAYERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6F3DD0)
+#define RPG_GAMECORE_DRINKMAKERLAYERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6F3CC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DrinkMakerLayerRow_TypeDefinitionIndex = 13242;
+	inline static constexpr unsigned int DrinkMakerLayerRow_TypeDefinitionIndex = 13608;
 
 	class DrinkMakerLayerRow : public ::System::Object
 	{

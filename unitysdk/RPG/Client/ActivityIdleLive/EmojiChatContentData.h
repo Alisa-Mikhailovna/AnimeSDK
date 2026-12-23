@@ -4,19 +4,18 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_EMOJICHATCONTENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD95120)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_EMOJICHATCONTENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD676BE0)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int EmojiChatContentData_TypeDefinitionIndex = 77671;
+	inline static constexpr unsigned int EmojiChatContentData_TypeDefinitionIndex = 78915;
 
 	class EmojiChatContentData : public ::System::Object
 	{
 	public:
 		::System::String* Emoji; // 0x10
-		::System::Int32 EmojiTextNum; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID SenderName; // 0x20
+		::RPG::Client::TextID SenderName; // 0x18
+		::System::Int32 EmojiTextNum; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYIDLELIVE_EMOJICHATCONTENTDATA_CTOR_OFFSET))(this);

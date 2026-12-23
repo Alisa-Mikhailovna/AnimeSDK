@@ -5,10 +5,10 @@ namespace RPG::Client::ActivityMarble { class IMarbleData; }
 namespace RPG::Client::PetMarble { class PetMarbleData; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BEMEKKKMHLO_CTOR_OFFSET UNITYSDK_OFFSET(0xB7E10A0)
-#define BEMEKKKMHLO_GETMARBLEBYIDINTERFACE_OFFSET UNITYSDK_OFFSET(0xB7E1130)
+#define BEMEKKKMHLO_CTOR_OFFSET UNITYSDK_OFFSET(0xBF01D70)
+#define BEMEKKKMHLO_GETMARBLEBYIDINTERFACE_OFFSET UNITYSDK_OFFSET(0xBF01E00)
 
-inline static constexpr unsigned int BEMEKKKMHLO_TypeDefinitionIndex = 76884;
+inline static constexpr unsigned int BEMEKKKMHLO_TypeDefinitionIndex = 78128;
 
 	class BEMEKKKMHLO : public ::System::Object
 	{

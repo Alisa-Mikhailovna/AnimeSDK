@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GroupSystemUnlockDataRow; }
 
-#define RPG_GAMECORE_GROUPSYSTEMUNLOCKDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9605D0)
-#define RPG_GAMECORE_GROUPSYSTEMUNLOCKDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9604B0)
+#define RPG_GAMECORE_GROUPSYSTEMUNLOCKDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F83A260)
+#define RPG_GAMECORE_GROUPSYSTEMUNLOCKDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F83A140)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupSystemUnlockDataRow_TypeDefinitionIndex = 13407;
+	inline static constexpr unsigned int GroupSystemUnlockDataRow_TypeDefinitionIndex = 13773;
 
 	class GroupSystemUnlockDataRow : public ::System::Object
 	{

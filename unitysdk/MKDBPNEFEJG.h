@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MKDBPNEFEJG_TypeDefinitionIndex = 26438;
+inline static constexpr unsigned int MKDBPNEFEJG_TypeDefinitionIndex = 27096;
 
 	enum class MKDBPNEFEJG : ::System::Int32
 	{

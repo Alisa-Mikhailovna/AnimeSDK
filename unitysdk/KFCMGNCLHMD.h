@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define KFCMGNCLHMD_CTOR_OFFSET UNITYSDK_OFFSET(0xBC1BF90)
+#define KFCMGNCLHMD_CTOR_OFFSET UNITYSDK_OFFSET(0xC308560)
 
-inline static constexpr unsigned int KFCMGNCLHMD_TypeDefinitionIndex = 81655;
+inline static constexpr unsigned int KFCMGNCLHMD_TypeDefinitionIndex = 83560;
 
 	class KFCMGNCLHMD
 	{

@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 namespace UnityEngine::Rendering { class VolumeComponent; }
 
-#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205945A0)
-#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205945D0)
-#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C__ONENABLE_B__2_0_OFFSET UNITYSDK_OFFSET(0x205945E0)
+#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2148BA10)
+#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2148BA40)
+#define UNITYENGINE_RENDERING_VOLUMEPROFILE___C__ONENABLE_B__2_0_OFFSET UNITYSDK_OFFSET(0x2148BA50)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int VolumeProfile___c_TypeDefinitionIndex = 36589;
+	inline static constexpr unsigned int VolumeProfile___c_TypeDefinitionIndex = 37347;
 
 	class VolumeProfile___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x5BF20);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x3D730);
 		}
 
 		static ::System::Predicate_1<::UnityEngine::Rendering::VolumeComponent*>** StaticGet___9__2_0()
 		{
-			return (::System::Predicate_1<::UnityEngine::Rendering::VolumeComponent*>**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x5BF28);
+			return (::System::Predicate_1<::UnityEngine::Rendering::VolumeComponent*>**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x3D738);
 		}
 
 		static ::System::Void _cctor()

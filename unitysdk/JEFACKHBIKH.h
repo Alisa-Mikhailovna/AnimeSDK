@@ -4,11 +4,11 @@ namespace RPG::Client { class QuestData; }
 namespace RPG::GameCore { class ScalePropByCollectionProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JEFACKHBIKH_AJMHFCJAKEJ_OFFSET UNITYSDK_OFFSET(0xB964B20)
-#define JEFACKHBIKH_CTOR_OFFSET UNITYSDK_OFFSET(0xB964860)
-#define JEFACKHBIKH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB964890)
+#define JEFACKHBIKH_AJMHFCJAKEJ_OFFSET UNITYSDK_OFFSET(0xC048670)
+#define JEFACKHBIKH_CTOR_OFFSET UNITYSDK_OFFSET(0xC0483B0)
+#define JEFACKHBIKH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0483E0)
 
-inline static constexpr unsigned int JEFACKHBIKH_TypeDefinitionIndex = 59769;
+inline static constexpr unsigned int JEFACKHBIKH_TypeDefinitionIndex = 60903;
 
 	class JEFACKHBIKH
 	{

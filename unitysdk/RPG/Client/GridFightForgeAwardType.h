@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightForgeAwardType_TypeDefinitionIndex = 66583;
+	inline static constexpr unsigned int GridFightForgeAwardType_TypeDefinitionIndex = 67775;
 
 	enum class GridFightForgeAwardType : ::System::Int32
 	{

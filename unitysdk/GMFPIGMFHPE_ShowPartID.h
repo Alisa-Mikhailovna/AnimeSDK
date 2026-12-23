@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GMFPIGMFHPE_ShowPartID_TypeDefinitionIndex = 73120;
+inline static constexpr unsigned int GMFPIGMFHPE_ShowPartID_TypeDefinitionIndex = 74331;
 
 	enum class GMFPIGMFHPE_ShowPartID : ::System::Int32
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define EKBGEFFPJGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC186F0)
+#define EKBGEFFPJGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA88F70)
 
-inline static constexpr unsigned int EKBGEFFPJGI_TypeDefinitionIndex = 43800;
+inline static constexpr unsigned int EKBGEFFPJGI_TypeDefinitionIndex = 44456;
 
 	class EKBGEFFPJGI : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

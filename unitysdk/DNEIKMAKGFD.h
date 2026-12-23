@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FormationMoveToStation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNEIKMAKGFD_CTOR_OFFSET UNITYSDK_OFFSET(0x126DD640)
-#define DNEIKMAKGFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x126DD670)
+#define DNEIKMAKGFD_CTOR_OFFSET UNITYSDK_OFFSET(0x137F0520)
+#define DNEIKMAKGFD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x137F0550)
 
-inline static constexpr unsigned int DNEIKMAKGFD_TypeDefinitionIndex = 59374;
+inline static constexpr unsigned int DNEIKMAKGFD_TypeDefinitionIndex = 60508;
 
 	class DNEIKMAKGFD
 	{

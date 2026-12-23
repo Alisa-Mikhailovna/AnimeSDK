@@ -5,25 +5,25 @@ namespace RPG::Client { class PCResolution; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_RPGQUALITYSETTINGS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE88FB90)
-#define RPG_CLIENT_RPGQUALITYSETTINGS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE88FBC0)
-#define RPG_CLIENT_RPGQUALITYSETTINGS___C__GETALLDEVICERESOLUTIONS_B__76_0_OFFSET UNITYSDK_OFFSET(0xE88FBD0)
+#define RPG_CLIENT_RPGQUALITYSETTINGS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF245C70)
+#define RPG_CLIENT_RPGQUALITYSETTINGS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF245CA0)
+#define RPG_CLIENT_RPGQUALITYSETTINGS___C__GETALLDEVICERESOLUTIONS_B__76_0_OFFSET UNITYSDK_OFFSET(0xF245CB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGQualitySettings___c_TypeDefinitionIndex = 69867;
+	inline static constexpr unsigned int RPGQualitySettings___c_TypeDefinitionIndex = 71068;
 
 	class RPGQualitySettings___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::PCResolution*>** StaticGet___9__76_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PCResolution*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x67960);
+			return (::System::Comparison_1<::RPG::Client::PCResolution*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x62CC0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x67968);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x62CC8);
 		}
 
 		static ::System::Void _cctor()

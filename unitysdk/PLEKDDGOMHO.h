@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/B51RacingDisplayCarType.h"
 #include "unitysdk/System/Object.h"
 
-#define PLEKDDGOMHO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1F730)
-#define PLEKDDGOMHO_GET_DIAPLAYCARTYPE_OFFSET UNITYSDK_OFFSET(0xCC1F740)
+#define PLEKDDGOMHO_CTOR_OFFSET UNITYSDK_OFFSET(0xD445220)
+#define PLEKDDGOMHO_GET_DIAPLAYCARTYPE_OFFSET UNITYSDK_OFFSET(0xD445230)
 
-inline static constexpr unsigned int PLEKDDGOMHO_TypeDefinitionIndex = 84481;
+inline static constexpr unsigned int PLEKDDGOMHO_TypeDefinitionIndex = 87153;
 
 	class PLEKDDGOMHO : public ::System::Object
 	{

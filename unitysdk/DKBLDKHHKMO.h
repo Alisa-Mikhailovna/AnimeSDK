@@ -3,10 +3,10 @@
 class BIBONMCGDMH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DKBLDKHHKMO_CTOR_OFFSET UNITYSDK_OFFSET(0xFFD8060)
-#define DKBLDKHHKMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFD8090)
+#define DKBLDKHHKMO_CTOR_OFFSET UNITYSDK_OFFSET(0x11046940)
+#define DKBLDKHHKMO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11046970)
 
-inline static constexpr unsigned int DKBLDKHHKMO_TypeDefinitionIndex = 59760;
+inline static constexpr unsigned int DKBLDKHHKMO_TypeDefinitionIndex = 60894;
 
 	class DKBLDKHHKMO
 	{

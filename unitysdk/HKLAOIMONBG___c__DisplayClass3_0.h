@@ -4,16 +4,16 @@
 class FHFCJKKKNLP;
 class HKLAOIMONBG;
 
-#define HKLAOIMONBG___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16CA1750)
-#define HKLAOIMONBG___C__DISPLAYCLASS3_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x16CA1C30)
+#define HKLAOIMONBG___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1781E9A0)
+#define HKLAOIMONBG___C__DISPLAYCLASS3_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0x1781EE80)
 
-inline static constexpr unsigned int HKLAOIMONBG___c__DisplayClass3_0_TypeDefinitionIndex = 59424;
+inline static constexpr unsigned int HKLAOIMONBG___c__DisplayClass3_0_TypeDefinitionIndex = 60558;
 
 	class HKLAOIMONBG___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::FHFCJKKKNLP* gameFlowPrepareService; // 0x10
-		::HKLAOIMONBG* __4__this; // 0x18
+		::HKLAOIMONBG* __4__this; // 0x10
+		::FHFCJKKKNLP* gameFlowPrepareService; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HKLAOIMONBG___C__DISPLAYCLASS3_0_CTOR_OFFSET))(this);

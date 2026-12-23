@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DialogueDynamicContentParamType_TypeDefinitionIndex = 13219;
+	inline static constexpr unsigned int DialogueDynamicContentParamType_TypeDefinitionIndex = 13585;
 
 	enum class DialogueDynamicContentParamType : ::System::Int32
 	{

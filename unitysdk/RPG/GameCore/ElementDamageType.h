@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElementDamageType_TypeDefinitionIndex = 25100;
+	inline static constexpr unsigned int ElementDamageType_TypeDefinitionIndex = 25757;
 
 	enum class ElementDamageType : ::System::Int32
 	{

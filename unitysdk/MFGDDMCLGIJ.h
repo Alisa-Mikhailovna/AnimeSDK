@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_AttackEffect_IgnoreDefendPoint; }
 
-#define MFGDDMCLGIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8CC080)
-#define MFGDDMCLGIJ_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D8CC090)
+#define MFGDDMCLGIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E70FA10)
+#define MFGDDMCLGIJ_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E70FA20)
 
-inline static constexpr unsigned int MFGDDMCLGIJ_TypeDefinitionIndex = 37236;
+inline static constexpr unsigned int MFGDDMCLGIJ_TypeDefinitionIndex = 37896;
 
 	class MFGDDMCLGIJ : public ::AJBKGPOEBFG
 	{

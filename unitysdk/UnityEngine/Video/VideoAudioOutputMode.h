@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Video
 {
-	inline static constexpr unsigned int VideoAudioOutputMode_TypeDefinitionIndex = 6063;
+	inline static constexpr unsigned int VideoAudioOutputMode_TypeDefinitionIndex = 6076;
 
 	enum class VideoAudioOutputMode : ::System::Int32
 	{

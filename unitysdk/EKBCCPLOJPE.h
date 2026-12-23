@@ -4,16 +4,16 @@
 class IIEKKGNJJMC;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define EKBCCPLOJPE_CTOR_OFFSET UNITYSDK_OFFSET(0x16443A80)
-#define EKBCCPLOJPE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x16443940)
+#define EKBCCPLOJPE_CTOR_OFFSET UNITYSDK_OFFSET(0x16F03290)
+#define EKBCCPLOJPE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x16F03150)
 
-inline static constexpr unsigned int EKBCCPLOJPE_TypeDefinitionIndex = 78593;
+inline static constexpr unsigned int EKBCCPLOJPE_TypeDefinitionIndex = 79838;
 
 	class EKBCCPLOJPE : public ::MLKDDLHNNHH
 	{
 	public:
-		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x20
-		::IIEKKGNJJMC* CDEBJIOBPEM; // 0x28
+		::IIEKKGNJJMC* CDEBJIOBPEM; // 0x20
+		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x28
 		::System::Void _ctor(::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* a1, ::IIEKKGNJJMC* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ChenLingBattle::ChenLingBattleGameContext*, ::IIEKKGNJJMC*))((::PBYTE)hIl2Cpp + EKBCCPLOJPE_CTOR_OFFSET))(this, a1, a2);

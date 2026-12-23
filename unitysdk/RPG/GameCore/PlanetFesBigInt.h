@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesBigInt; }
 
-#define RPG_GAMECORE_PLANETFESBIGINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3CCA0)
-#define RPG_GAMECORE_PLANETFESBIGINT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3A640)
+#define RPG_GAMECORE_PLANETFESBIGINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E7270)
+#define RPG_GAMECORE_PLANETFESBIGINT_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E4C10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesBigInt_TypeDefinitionIndex = 12236;
+	inline static constexpr unsigned int PlanetFesBigInt_TypeDefinitionIndex = 12599;
 
 	class PlanetFesBigInt : public ::System::Object
 	{

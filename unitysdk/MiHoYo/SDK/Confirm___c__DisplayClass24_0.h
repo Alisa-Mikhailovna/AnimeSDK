@@ -5,12 +5,12 @@ namespace MiHoYo::SDK { class Confirm; }
 namespace MiHoYo::SDK { class Confirm_OnConfirmDelegate; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_CONFIRM___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDE6AE0)
-#define MIHOYO_SDK_CONFIRM___C__DISPLAYCLASS24_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1CDE72C0)
+#define MIHOYO_SDK_CONFIRM___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC05870)
+#define MIHOYO_SDK_CONFIRM___C__DISPLAYCLASS24_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1DC06030)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Confirm___c__DisplayClass24_0_TypeDefinitionIndex = 8247;
+	inline static constexpr unsigned int Confirm___c__DisplayClass24_0_TypeDefinitionIndex = 8294;
 
 	class Confirm___c__DisplayClass24_0 : public ::System::Object
 	{

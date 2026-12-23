@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByBattleMissionTalkFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PICDEFGPBPL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB832F0)
-#define PICDEFGPBPL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB83320)
+#define PICDEFGPBPL_CTOR_OFFSET UNITYSDK_OFFSET(0xD3A0350)
+#define PICDEFGPBPL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD3A0380)
 
-inline static constexpr unsigned int PICDEFGPBPL_TypeDefinitionIndex = 59202;
+inline static constexpr unsigned int PICDEFGPBPL_TypeDefinitionIndex = 60334;
 
 	class PICDEFGPBPL
 	{

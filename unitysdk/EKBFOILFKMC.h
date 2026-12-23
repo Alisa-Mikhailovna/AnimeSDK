@@ -5,10 +5,10 @@
 namespace Entitas { class ISystem; }
 namespace Entitas { class ITearDownSystem; }
 
-#define EKBFOILFKMC_CTOR_OFFSET UNITYSDK_OFFSET(0x16443A90)
-#define EKBFOILFKMC_TEARDOWN_OFFSET UNITYSDK_OFFSET(0x16443B80)
+#define EKBFOILFKMC_CTOR_OFFSET UNITYSDK_OFFSET(0x16F032A0)
+#define EKBFOILFKMC_TEARDOWN_OFFSET UNITYSDK_OFFSET(0x16F03390)
 
-inline static constexpr unsigned int EKBFOILFKMC_TypeDefinitionIndex = 79107;
+inline static constexpr unsigned int EKBFOILFKMC_TypeDefinitionIndex = 80352;
 
 	class EKBFOILFKMC : public ::System::Object
 	{

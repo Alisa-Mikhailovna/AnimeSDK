@@ -7,27 +7,27 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define ENLPCEFGHCJ_AIFJLBIEPFA_OFFSET UNITYSDK_OFFSET(0x164C3530)
-#define ENLPCEFGHCJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x164C3C70)
-#define ENLPCEFGHCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x164C3C60)
-#define ENLPCEFGHCJ_EAOCDOBNOOH_OFFSET UNITYSDK_OFFSET(0x164C2E30)
-#define ENLPCEFGHCJ_GPKCCLNFIBO_OFFSET UNITYSDK_OFFSET(0x164C3470)
-#define ENLPCEFGHCJ_JNGKBAHBKHI_OFFSET UNITYSDK_OFFSET(0x164C36C0)
-#define ENLPCEFGHCJ_MHIBGHDOLAM_OFFSET UNITYSDK_OFFSET(0x164C2F50)
+#define ENLPCEFGHCJ_AIFJLBIEPFA_OFFSET UNITYSDK_OFFSET(0x16F8C670)
+#define ENLPCEFGHCJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x16F8CDB0)
+#define ENLPCEFGHCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16F8CDA0)
+#define ENLPCEFGHCJ_EAOCDOBNOOH_OFFSET UNITYSDK_OFFSET(0x16F8BFB0)
+#define ENLPCEFGHCJ_GPKCCLNFIBO_OFFSET UNITYSDK_OFFSET(0x16F8C5B0)
+#define ENLPCEFGHCJ_JNGKBAHBKHI_OFFSET UNITYSDK_OFFSET(0x16F8C800)
+#define ENLPCEFGHCJ_MHIBGHDOLAM_OFFSET UNITYSDK_OFFSET(0x16F8C090)
 
-inline static constexpr unsigned int ENLPCEFGHCJ_TypeDefinitionIndex = 62611;
+inline static constexpr unsigned int ENLPCEFGHCJ_TypeDefinitionIndex = 63772;
 
 	class ENLPCEFGHCJ : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::HashSet_1<::System::String*>** StaticGet_GOBMLFPGJLH()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::String*>**)UnitySDK::FromName("", "ENLPCEFGHCJ")->GetStaticField(0x2DB00);
+			return (::System::Collections::Generic::HashSet_1<::System::String*>**)UnitySDK::FromName("", "ENLPCEFGHCJ")->GetStaticField(0x8B20);
 		}
 
 		static ::System::Object** StaticGet_NEIMDKJOLOB()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "ENLPCEFGHCJ")->GetStaticField(0x2DB08);
+			return (::System::Object**)UnitySDK::FromName("", "ENLPCEFGHCJ")->GetStaticField(0x8B28);
 		}
 
 		// static const ::System::String* KLFGNENIAMP; // 0x0

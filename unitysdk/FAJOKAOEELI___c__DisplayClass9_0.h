@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class FAJOKAOEELI;
-class FAJOKAOEELI_AJCIPGLGNJO;
+class FAJOKAOEELI_HMOGFNOBOAE;
 
-#define FAJOKAOEELI___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6D3530)
-#define FAJOKAOEELI___C__DISPLAYCLASS9_0___SUBSCRIBE_B__0_OFFSET UNITYSDK_OFFSET(0x1D6D3BD0)
+#define FAJOKAOEELI___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E516540)
+#define FAJOKAOEELI___C__DISPLAYCLASS9_0___SUBSCRIBE_B__0_OFFSET UNITYSDK_OFFSET(0x1E516BE0)
 
-inline static constexpr unsigned int FAJOKAOEELI___c__DisplayClass9_0_TypeDefinitionIndex = 42819;
+inline static constexpr unsigned int FAJOKAOEELI___c__DisplayClass9_0_TypeDefinitionIndex = 43464;
 
 	class FAJOKAOEELI___c__DisplayClass9_0 : public ::System::Object
 	{
 	public:
-		::FAJOKAOEELI_AJCIPGLGNJO* subject; // 0x10
+		::FAJOKAOEELI_HMOGFNOBOAE* subject; // 0x10
 		::FAJOKAOEELI* __4__this; // 0x18
 		::System::Void _ctor()
 		{

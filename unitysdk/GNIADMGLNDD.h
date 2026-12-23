@@ -5,10 +5,10 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define GNIADMGLNDD_CTOR_OFFSET UNITYSDK_OFFSET(0x16A941F0)
-#define GNIADMGLNDD_MGPLPPLEMPK_OFFSET UNITYSDK_OFFSET(0x16A93F80)
+#define GNIADMGLNDD_CTOR_OFFSET UNITYSDK_OFFSET(0x175B2BA0)
+#define GNIADMGLNDD_MGPLPPLEMPK_OFFSET UNITYSDK_OFFSET(0x175B29B0)
 
-inline static constexpr unsigned int GNIADMGLNDD_TypeDefinitionIndex = 58546;
+inline static constexpr unsigned int GNIADMGLNDD_TypeDefinitionIndex = 59677;
 
 	class GNIADMGLNDD : public ::FHKIKPOPLPJ
 	{

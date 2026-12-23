@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KDAELFIKPHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD82D50)
+#define KDAELFIKPHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B39C0)
 
-inline static constexpr unsigned int KDAELFIKPHH_TypeDefinitionIndex = 44806;
+inline static constexpr unsigned int KDAELFIKPHH_TypeDefinitionIndex = 45503;
 
 	class KDAELFIKPHH : public ::System::Object
 	{

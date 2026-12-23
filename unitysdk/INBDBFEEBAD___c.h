@@ -4,18 +4,18 @@
 class INBDBFEEBAD;
 namespace System { class Object; }
 
-#define INBDBFEEBAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9C5070)
-#define INBDBFEEBAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C50B0)
-#define INBDBFEEBAD___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F9C50C0)
+#define INBDBFEEBAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2089D9E0)
+#define INBDBFEEBAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2089DA20)
+#define INBDBFEEBAD___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x2089DA30)
 
-inline static constexpr unsigned int INBDBFEEBAD___c_TypeDefinitionIndex = 33200;
+inline static constexpr unsigned int INBDBFEEBAD___c_TypeDefinitionIndex = 33958;
 
 	class INBDBFEEBAD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54D50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C7A0);
 		}
 
 		static ::System::Void _cctor()

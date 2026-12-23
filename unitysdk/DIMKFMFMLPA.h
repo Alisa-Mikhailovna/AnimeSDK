@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/PatienceStage.h"
 #include "unitysdk/System/Object.h"
 
-#define DIMKFMFMLPA_ELKFFEIOGDN_OFFSET UNITYSDK_OFFSET(0xF988AF0)
-#define DIMKFMFMLPA_HOPNINFFJHM_OFFSET UNITYSDK_OFFSET(0xF9889D0)
-#define DIMKFMFMLPA_JFIDLIHKBFP_OFFSET UNITYSDK_OFFSET(0xF988A60)
+#define DIMKFMFMLPA_ELKFFEIOGDN_OFFSET UNITYSDK_OFFSET(0x109FF420)
+#define DIMKFMFMLPA_HOPNINFFJHM_OFFSET UNITYSDK_OFFSET(0x109FF300)
+#define DIMKFMFMLPA_JFIDLIHKBFP_OFFSET UNITYSDK_OFFSET(0x109FF390)
 
-inline static constexpr unsigned int DIMKFMFMLPA_TypeDefinitionIndex = 79855;
+inline static constexpr unsigned int DIMKFMFMLPA_TypeDefinitionIndex = 81436;
 
 	class DIMKFMFMLPA : public ::System::Object
 	{

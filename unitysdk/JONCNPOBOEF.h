@@ -8,26 +8,26 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace XLua { class LuaTable; }
 
-#define JONCNPOBOEF_AIGJICBKNJP_OFFSET UNITYSDK_OFFSET(0xBAD9AA0)
-#define JONCNPOBOEF_AMEKECLOMMM_1_OFFSET UNITYSDK_OFFSET(0xBAD9000)
-#define JONCNPOBOEF_AMEKECLOMMM_OFFSET UNITYSDK_OFFSET(0xBAD8CC0)
-#define JONCNPOBOEF_CJNDJIEGDOJ_OFFSET UNITYSDK_OFFSET(0xBAD93D0)
-#define JONCNPOBOEF_CTOR_OFFSET UNITYSDK_OFFSET(0xBADA5A0)
-#define JONCNPOBOEF_NILIPFGFPOM_OFFSET UNITYSDK_OFFSET(0xBADA1C0)
+#define JONCNPOBOEF_AIGJICBKNJP_OFFSET UNITYSDK_OFFSET(0xC1CA990)
+#define JONCNPOBOEF_AMEKECLOMMM_1_OFFSET UNITYSDK_OFFSET(0xC1C9EF0)
+#define JONCNPOBOEF_AMEKECLOMMM_OFFSET UNITYSDK_OFFSET(0xC1C9BB0)
+#define JONCNPOBOEF_CJNDJIEGDOJ_OFFSET UNITYSDK_OFFSET(0xC1CA2C0)
+#define JONCNPOBOEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC1CB480)
+#define JONCNPOBOEF_NILIPFGFPOM_OFFSET UNITYSDK_OFFSET(0xC1CB0A0)
 
-inline static constexpr unsigned int JONCNPOBOEF_TypeDefinitionIndex = 61281;
+inline static constexpr unsigned int JONCNPOBOEF_TypeDefinitionIndex = 62418;
 
 	class JONCNPOBOEF : public ::System::Object
 	{
 	public:
 		::RPG::Client::RPGProfilerMarker* PBPAADBDKIO; // 0x10
-		::System::String* BOIJNHAFIDH; // 0x18
-		::RPG::Client::RPGProfilerMarker* MHNHCBNCFPD; // 0x20
-		::RPG::Client::RPGProfilerMarker* FALLNHJEKLL; // 0x28
-		::RPG::Client::RPGProfilerMarker* NBCPAOCIHEL; // 0x30
-		::RPG::Client::RPGProfilerMarker* AABOMBAEELI; // 0x38
+		::RPG::Client::RPGProfilerMarker* DPBGHAPJHKC; // 0x18
+		::RPG::Client::RPGProfilerMarker* AABOMBAEELI; // 0x20
+		::RPG::Client::RPGProfilerMarker* MHNHCBNCFPD; // 0x28
+		::System::String* BOIJNHAFIDH; // 0x30
+		::RPG::Client::RPGProfilerMarker* FALLNHJEKLL; // 0x38
 		::HoudiniEngineUnity::JSONObject* EOCNNGBKFAN; // 0x40
-		::RPG::Client::RPGProfilerMarker* DPBGHAPJHKC; // 0x48
+		::RPG::Client::RPGProfilerMarker* NBCPAOCIHEL; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JONCNPOBOEF_CTOR_OFFSET))(this);

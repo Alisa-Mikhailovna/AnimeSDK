@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ServerPrefsType_TypeDefinitionIndex = 25315;
+	inline static constexpr unsigned int ServerPrefsType_TypeDefinitionIndex = 25972;
 
 	enum class ServerPrefsType : ::System::Int32
 	{
@@ -193,5 +193,7 @@ namespace RPG::GameCore
 		GridFightSeenMaxSeasonLevels = 4721,
 		ActivityRealityShowBadgeObtainDialogShowed = 4740,
 		RecommendShopSeenRechargeBenefitIDs = 4750,
+		ActivityBangbooBossLineupIDs = 4801,
+		ActivityBangbooPlayedNewPostIDs = 4802,
 	};
 }

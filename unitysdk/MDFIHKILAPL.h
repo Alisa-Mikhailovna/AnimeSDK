@@ -5,10 +5,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntityList; }
 
-#define MDFIHKILAPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC1531F0)
-#define MDFIHKILAPL_HPDAOJEINIE_OFFSET UNITYSDK_OFFSET(0xC1531A0)
+#define MDFIHKILAPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC8D3F50)
+#define MDFIHKILAPL_HPDAOJEINIE_OFFSET UNITYSDK_OFFSET(0xC8D3F00)
 
-inline static constexpr unsigned int MDFIHKILAPL_TypeDefinitionIndex = 59385;
+inline static constexpr unsigned int MDFIHKILAPL_TypeDefinitionIndex = 60519;
 
 	class MDFIHKILAPL : public ::System::Object
 	{

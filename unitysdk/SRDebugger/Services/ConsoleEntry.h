@@ -6,31 +6,31 @@ namespace SRDebugger::Services { class ConsoleEntry; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define SRDEBUGGER_SERVICES_CONSOLEENTRY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFEFDD0)
-#define SRDEBUGGER_SERVICES_CONSOLEENTRY_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FFEF8B0)
-#define SRDEBUGGER_SERVICES_CONSOLEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFEF8A0)
-#define SRDEBUGGER_SERVICES_CONSOLEENTRY_GET_MESSAGEPREVIEW_OFFSET UNITYSDK_OFFSET(0x1FFEF9C0)
-#define SRDEBUGGER_SERVICES_CONSOLEENTRY_GET_STACKTRACEPREVIEW_OFFSET UNITYSDK_OFFSET(0x1FFEFA80)
-#define SRDEBUGGER_SERVICES_CONSOLEENTRY_GET_STACKTRACE_OFFSET UNITYSDK_OFFSET(0x1FFEF9B0)
-#define SRDEBUGGER_SERVICES_CONSOLEENTRY_MATCHES_OFFSET UNITYSDK_OFFSET(0x1FFEFD40)
-#define SRDEBUGGER_SERVICES_CONSOLEENTRY_SET_STACKTRACE_OFFSET UNITYSDK_OFFSET(0x1FFEF960)
+#define SRDEBUGGER_SERVICES_CONSOLEENTRY_CCTOR_OFFSET UNITYSDK_OFFSET(0x20EEB2F0)
+#define SRDEBUGGER_SERVICES_CONSOLEENTRY_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20EEADD0)
+#define SRDEBUGGER_SERVICES_CONSOLEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x20EEADC0)
+#define SRDEBUGGER_SERVICES_CONSOLEENTRY_GET_MESSAGEPREVIEW_OFFSET UNITYSDK_OFFSET(0x20EEAEE0)
+#define SRDEBUGGER_SERVICES_CONSOLEENTRY_GET_STACKTRACEPREVIEW_OFFSET UNITYSDK_OFFSET(0x20EEAFA0)
+#define SRDEBUGGER_SERVICES_CONSOLEENTRY_GET_STACKTRACE_OFFSET UNITYSDK_OFFSET(0x20EEAED0)
+#define SRDEBUGGER_SERVICES_CONSOLEENTRY_MATCHES_OFFSET UNITYSDK_OFFSET(0x20EEB260)
+#define SRDEBUGGER_SERVICES_CONSOLEENTRY_SET_STACKTRACE_OFFSET UNITYSDK_OFFSET(0x20EEAE80)
 
 namespace SRDebugger::Services
 {
-	inline static constexpr unsigned int ConsoleEntry_TypeDefinitionIndex = 38985;
+	inline static constexpr unsigned int ConsoleEntry_TypeDefinitionIndex = 39644;
 
 	class ConsoleEntry : public ::System::Object
 	{
 	public:
-		::System::String* _messagePreview; // 0x10
-		::System::String* _stackTracePreview; // 0x18
-		::System::String* Message; // 0x20
+		::System::String* _stackTracePreview; // 0x10
+		::System::String* Message; // 0x18
+		::System::String* _messagePreview; // 0x20
 		::System::String* _stackTrace; // 0x28
 		::System::Int32 Count; // 0x30
 		::UnityEngine::LogType LogType; // 0x34
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet__stackTracePreviewMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("SRDebugger.Services", "ConsoleEntry")->GetStaticField(0x31CC0);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("SRDebugger.Services", "ConsoleEntry")->GetStaticField(0x9C60);
 		}
 
 		// static const ::System::Object MessagePreviewLength; // 0x0

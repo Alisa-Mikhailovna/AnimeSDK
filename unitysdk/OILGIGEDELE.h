@@ -5,9 +5,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimAvatarConfig; }
 
-#define OILGIGEDELE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB57000)
+#define OILGIGEDELE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9AA100)
 
-inline static constexpr unsigned int OILGIGEDELE_TypeDefinitionIndex = 44409;
+inline static constexpr unsigned int OILGIGEDELE_TypeDefinitionIndex = 45067;
 
 	class OILGIGEDELE : public ::System::Object
 	{

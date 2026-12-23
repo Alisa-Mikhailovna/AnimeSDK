@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DIKCFAICOHB_TypeDefinitionIndex = 29323;
+inline static constexpr unsigned int DIKCFAICOHB_TypeDefinitionIndex = 30083;
 
 	enum class DIKCFAICOHB : ::System::Int32
 	{

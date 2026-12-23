@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FloatMaterialBlock_TypeDefinitionIndex = 71886;
+	inline static constexpr unsigned int FloatMaterialBlock_TypeDefinitionIndex = 73099;
 
 	struct alignas(4) FloatMaterialBlock
 	{

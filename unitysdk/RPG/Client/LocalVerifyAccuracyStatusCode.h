@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LocalVerifyAccuracyStatusCode_TypeDefinitionIndex = 62616;
+	inline static constexpr unsigned int LocalVerifyAccuracyStatusCode_TypeDefinitionIndex = 63777;
 
 	enum class LocalVerifyAccuracyStatusCode : ::System::Int32
 	{

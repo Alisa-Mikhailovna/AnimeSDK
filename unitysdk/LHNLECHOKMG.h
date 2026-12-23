@@ -6,17 +6,17 @@ class LHNLECHOKMG;
 namespace RPG::GameCore { class DynamicString; }
 namespace System { class String; }
 
-#define LHNLECHOKMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2EEBD0)
-#define LHNLECHOKMG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E2EEBE0)
-#define LHNLECHOKMG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2EEBA0)
+#define LHNLECHOKMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F17F2C0)
+#define LHNLECHOKMG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F17F2D0)
+#define LHNLECHOKMG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F17F290)
 
-inline static constexpr unsigned int LHNLECHOKMG_TypeDefinitionIndex = 21784;
+inline static constexpr unsigned int LHNLECHOKMG_TypeDefinitionIndex = 22431;
 
 	class LHNLECHOKMG : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::System::String*>* MMMJJJOGBBI; // 0x18
-		::RPG::GameCore::DynamicString* ODMPMJCAHPN; // 0x20
+		::RPG::GameCore::DynamicString* ODMPMJCAHPN; // 0x18
+		::Il2CppArray<::System::String*>* MMMJJJOGBBI; // 0x20
 		::System::Boolean GEOPPFCKACN; // 0x28
 		::System::Void _ctor()
 		{

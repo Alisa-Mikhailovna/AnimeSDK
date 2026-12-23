@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int PoolablePooledSet_1_TypeDefinitionIndex = 5642;
+	inline static constexpr unsigned int PoolablePooledSet_1_TypeDefinitionIndex = 5655;
 
 	template <typename T>
 	class PoolablePooledSet_1

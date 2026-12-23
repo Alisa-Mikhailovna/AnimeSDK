@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Exception; }
 
-#define CYSHARP_THREADING_TASKS_EXCEPTIONEXTENSIONS_ISOPERATIONCANCELEDEXCEPTION_OFFSET UNITYSDK_OFFSET(0x203CA430)
+#define CYSHARP_THREADING_TASKS_EXCEPTIONEXTENSIONS_ISOPERATIONCANCELEDEXCEPTION_OFFSET UNITYSDK_OFFSET(0x212C3760)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int ExceptionExtensions_TypeDefinitionIndex = 39089;
+	inline static constexpr unsigned int ExceptionExtensions_TypeDefinitionIndex = 39748;
 
 	class ExceptionExtensions : public ::System::Object
 	{

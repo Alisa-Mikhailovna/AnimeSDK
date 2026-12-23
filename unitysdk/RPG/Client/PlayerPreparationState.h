@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayerPreparationState_TypeDefinitionIndex = 66733;
+	inline static constexpr unsigned int PlayerPreparationState_TypeDefinitionIndex = 67926;
 
 	enum class PlayerPreparationState : ::System::Int32
 	{

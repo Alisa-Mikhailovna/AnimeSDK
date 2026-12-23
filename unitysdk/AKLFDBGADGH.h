@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PlayerApplyInMapTeleport; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AKLFDBGADGH_CTOR_OFFSET UNITYSDK_OFFSET(0x163BBBF0)
-#define AKLFDBGADGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163BBC20)
+#define AKLFDBGADGH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D31C80)
+#define AKLFDBGADGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D31CB0)
 
-inline static constexpr unsigned int AKLFDBGADGH_TypeDefinitionIndex = 59544;
+inline static constexpr unsigned int AKLFDBGADGH_TypeDefinitionIndex = 60678;
 
 	class AKLFDBGADGH
 	{

@@ -5,10 +5,10 @@ class DEEJKBIMHAA;
 namespace RPG::GameCore { class RandomSelectDynamicValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AJBECMICCJB_CTOR_OFFSET UNITYSDK_OFFSET(0x12D8FAC0)
-#define AJBECMICCJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12D8FBD0)
+#define AJBECMICCJB_CTOR_OFFSET UNITYSDK_OFFSET(0x12A46540)
+#define AJBECMICCJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12A46650)
 
-inline static constexpr unsigned int AJBECMICCJB_TypeDefinitionIndex = 56456;
+inline static constexpr unsigned int AJBECMICCJB_TypeDefinitionIndex = 57585;
 
 	class AJBECMICCJB
 	{

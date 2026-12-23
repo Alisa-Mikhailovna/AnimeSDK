@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightEquipItemConfig; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTREFTRAITLAYERCALCULATOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC449D0)
-#define RPG_CLIENT_GRIDFIGHTREFTRAITLAYERCALCULATOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC44A10)
-#define RPG_CLIENT_GRIDFIGHTREFTRAITLAYERCALCULATOR___C___UPDATETRAITLAYER_B__13_0_OFFSET UNITYSDK_OFFSET(0xDC44A20)
+#define RPG_CLIENT_GRIDFIGHTREFTRAITLAYERCALCULATOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE5E5BA0)
+#define RPG_CLIENT_GRIDFIGHTREFTRAITLAYERCALCULATOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE5E5BE0)
+#define RPG_CLIENT_GRIDFIGHTREFTRAITLAYERCALCULATOR___C___UPDATETRAITLAYER_B__13_0_OFFSET UNITYSDK_OFFSET(0xE5E5BF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRefTraitLayerCalculator___c_TypeDefinitionIndex = 66362;
+	inline static constexpr unsigned int GridFightRefTraitLayerCalculator___c_TypeDefinitionIndex = 67550;
 
 	class GridFightRefTraitLayerCalculator___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x93A0);
-		}
-
 		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x93A8);
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x195C0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x195C8);
 		}
 
 		static ::System::Void _cctor()

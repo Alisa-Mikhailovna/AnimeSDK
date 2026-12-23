@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StopTimeline; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STOPTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED37AC0)
-#define RPG_GAMECORE_STOPTIMELINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED37AD0)
-#define RPG_GAMECORE_STOPTIMELINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED37A90)
+#define RPG_GAMECORE_STOPTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC805F0)
+#define RPG_GAMECORE_STOPTIMELINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC80600)
+#define RPG_GAMECORE_STOPTIMELINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC805C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StopTimeline_TypeDefinitionIndex = 20961;
+	inline static constexpr unsigned int StopTimeline_TypeDefinitionIndex = 21608;
 
 	class StopTimeline : public ::RPG::GameCore::TaskConfig
 	{

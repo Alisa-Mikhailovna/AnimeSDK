@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerPartnerAnimSync; }
 
-#define JFLGPNLHPEF_CTOR_OFFSET UNITYSDK_OFFSET(0xB99F760)
-#define JFLGPNLHPEF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB99F790)
+#define JFLGPNLHPEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC0835C0)
+#define JFLGPNLHPEF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0835F0)
 
-inline static constexpr unsigned int JFLGPNLHPEF_TypeDefinitionIndex = 56965;
+inline static constexpr unsigned int JFLGPNLHPEF_TypeDefinitionIndex = 58094;
 
 	class JFLGPNLHPEF
 	{

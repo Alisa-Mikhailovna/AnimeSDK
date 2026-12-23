@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int SnapshotInterpolateSystem_1_State_TypeDefinitionIndex = 37847;
+	inline static constexpr unsigned int SnapshotInterpolateSystem_1_State_TypeDefinitionIndex = 38507;
 
 	enum class SnapshotInterpolateSystem_1_State : ::System::Int32
 	{

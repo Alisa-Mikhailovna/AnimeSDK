@@ -6,18 +6,18 @@ class MBIADGFPAGK;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define MBIADGFPAGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E334B50)
-#define MBIADGFPAGK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E334B60)
-#define MBIADGFPAGK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E334B20)
+#define MBIADGFPAGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1C6260)
+#define MBIADGFPAGK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F1C6270)
+#define MBIADGFPAGK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1C6230)
 
-inline static constexpr unsigned int MBIADGFPAGK_TypeDefinitionIndex = 24177;
+inline static constexpr unsigned int MBIADGFPAGK_TypeDefinitionIndex = 24827;
 
 	class MBIADGFPAGK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* BHKHHEJDHGF; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
 		::RPG::GameCore::DynamicFloat* MMMKMGJLEFP; // 0x20
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
+		::RPG::GameCore::DynamicFloat* BHKHHEJDHGF; // 0x28
 		::RPG::GameCore::DynamicFloat* JPMFDBJAMNO; // 0x30
 		::System::Void _ctor()
 		{

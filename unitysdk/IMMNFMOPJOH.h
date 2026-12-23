@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define IMMNFMOPJOH_JMEOAHJLNNG_OFFSET UNITYSDK_OFFSET(0xB810810)
+#define IMMNFMOPJOH_JMEOAHJLNNG_OFFSET UNITYSDK_OFFSET(0xBE97D80)
 
-inline static constexpr unsigned int IMMNFMOPJOH_TypeDefinitionIndex = 71776;
+inline static constexpr unsigned int IMMNFMOPJOH_TypeDefinitionIndex = 72987;
 
 	class IMMNFMOPJOH : public ::System::Object
 	{

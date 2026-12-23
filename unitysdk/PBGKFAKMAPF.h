@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PBGKFAKMAPF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9692C0)
+#define PBGKFAKMAPF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7ACB90)
 
-inline static constexpr unsigned int PBGKFAKMAPF_TypeDefinitionIndex = 37386;
+inline static constexpr unsigned int PBGKFAKMAPF_TypeDefinitionIndex = 38046;
 
 	class PBGKFAKMAPF : public ::System::Object
 	{

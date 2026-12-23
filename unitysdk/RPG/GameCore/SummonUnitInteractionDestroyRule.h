@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SummonUnitInteractionDestroyRule; }
 
-#define RPG_GAMECORE_SUMMONUNITINTERACTIONDESTROYRULE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEDED0)
-#define RPG_GAMECORE_SUMMONUNITINTERACTIONDESTROYRULE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEDCC0)
+#define RPG_GAMECORE_SUMMONUNITINTERACTIONDESTROYRULE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC97AD0)
+#define RPG_GAMECORE_SUMMONUNITINTERACTIONDESTROYRULE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC978C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonUnitInteractionDestroyRule_TypeDefinitionIndex = 17775;
+	inline static constexpr unsigned int SummonUnitInteractionDestroyRule_TypeDefinitionIndex = 18395;
 
 	class SummonUnitInteractionDestroyRule : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpaceZooMaskType_TypeDefinitionIndex = 12428;
+	inline static constexpr unsigned int SpaceZooMaskType_TypeDefinitionIndex = 12793;
 
 	enum class SpaceZooMaskType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::CrowdAnimator
 {
-	inline static constexpr unsigned int EClipType_TypeDefinitionIndex = 75856;
+	inline static constexpr unsigned int EClipType_TypeDefinitionIndex = 77087;
 
 	enum class EClipType : ::System::Int32
 	{

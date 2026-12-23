@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_RoleInfo_TypeDefinitionIndex = 47223;
+	inline static constexpr unsigned int MHYSDKC_RoleInfo_TypeDefinitionIndex = 48052;
 
 	class MHYSDKC_RoleInfo : public ::System::Object
 	{

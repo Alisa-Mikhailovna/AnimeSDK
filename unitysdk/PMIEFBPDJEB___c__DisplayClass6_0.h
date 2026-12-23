@@ -4,10 +4,10 @@
 class ALMFLCJCHKP;
 class PMIEFBPDJEB;
 
-#define PMIEFBPDJEB___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCC4EFF0)
-#define PMIEFBPDJEB___C__DISPLAYCLASS6_0___CAST_B__0_OFFSET UNITYSDK_OFFSET(0xCC4F380)
+#define PMIEFBPDJEB___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD479E70)
+#define PMIEFBPDJEB___C__DISPLAYCLASS6_0___CAST_B__0_OFFSET UNITYSDK_OFFSET(0xD47A200)
 
-inline static constexpr unsigned int PMIEFBPDJEB___c__DisplayClass6_0_TypeDefinitionIndex = 80603;
+inline static constexpr unsigned int PMIEFBPDJEB___c__DisplayClass6_0_TypeDefinitionIndex = 82184;
 
 	class PMIEFBPDJEB___c__DisplayClass6_0 : public ::System::Object
 	{

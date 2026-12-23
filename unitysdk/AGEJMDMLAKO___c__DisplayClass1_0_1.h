@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::Events { template <typename T> class UnityEvent_1; }
 
-inline static constexpr unsigned int AGEJMDMLAKO___c__DisplayClass1_0_1_TypeDefinitionIndex = 51038;
+inline static constexpr unsigned int AGEJMDMLAKO___c__DisplayClass1_0_1_TypeDefinitionIndex = 52111;
 
 	template <typename T>
 	class AGEJMDMLAKO___c__DisplayClass1_0_1 : public ::System::Object

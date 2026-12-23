@@ -5,19 +5,19 @@
 namespace RPGTools::Timeline::VFX { class PageTearConfig; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_VFX_TALKPAGETEARDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF471560)
-#define RPGTOOLS_TIMELINE_VFX_TALKPAGETEARDATA_SETUP_OFFSET UNITYSDK_OFFSET(0xF4714C0)
+#define RPGTOOLS_TIMELINE_VFX_TALKPAGETEARDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE45CB0)
+#define RPGTOOLS_TIMELINE_VFX_TALKPAGETEARDATA_SETUP_OFFSET UNITYSDK_OFFSET(0xFE45C10)
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int TalkPageTearData_TypeDefinitionIndex = 49722;
+	inline static constexpr unsigned int TalkPageTearData_TypeDefinitionIndex = 50584;
 
 	class TalkPageTearData : public ::System::Object
 	{
 	public:
-		::System::String* OldPaperTexturePath; // 0x10
-		::System::String* BackTexturePath; // 0x18
-		::System::String* FrontTexturePath; // 0x20
+		::System::String* FrontTexturePath; // 0x10
+		::System::String* OldPaperTexturePath; // 0x18
+		::System::String* BackTexturePath; // 0x20
 		::System::Single OldPaperIntensity; // 0x28
 		::UnityEngine::Color OldPaperTint; // 0x2C
 		::System::Void _ctor()

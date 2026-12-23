@@ -8,13 +8,13 @@ namespace RPG::GameCore { class AdventureCharacterFloatingConfig; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERFLOATINGCONFIGCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3A17E0)
-#define RPGTOOLS_TIMELINE_CHARACTERFLOATINGCONFIGCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A1970)
-#define RPGTOOLS_TIMELINE_CHARACTERFLOATINGCONFIGCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF3A1960)
+#define RPGTOOLS_TIMELINE_CHARACTERFLOATINGCONFIGCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD75D00)
+#define RPGTOOLS_TIMELINE_CHARACTERFLOATINGCONFIGCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD75E90)
+#define RPGTOOLS_TIMELINE_CHARACTERFLOATINGCONFIGCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD75E80)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterFloatingConfigClip_TypeDefinitionIndex = 48983;
+	inline static constexpr unsigned int CharacterFloatingConfigClip_TypeDefinitionIndex = 49832;
 
 	class CharacterFloatingConfigClip : public ::UnityEngine::Playables::PlayableAsset
 	{

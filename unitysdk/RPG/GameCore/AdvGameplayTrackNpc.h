@@ -10,13 +10,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TrackNpcZoneConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVGAMEPLAYTRACKNPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5AFBA0)
-#define RPG_GAMECORE_ADVGAMEPLAYTRACKNPC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5AFC90)
-#define RPG_GAMECORE_ADVGAMEPLAYTRACKNPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5AFB60)
+#define RPG_GAMECORE_ADVGAMEPLAYTRACKNPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F44A5F0)
+#define RPG_GAMECORE_ADVGAMEPLAYTRACKNPC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F44A6E0)
+#define RPG_GAMECORE_ADVGAMEPLAYTRACKNPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F44A5B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvGameplayTrackNpc_TypeDefinitionIndex = 22589;
+	inline static constexpr unsigned int AdvGameplayTrackNpc_TypeDefinitionIndex = 23236;
 
 	class AdvGameplayTrackNpc : public ::RPG::GameCore::TaskConfig
 	{

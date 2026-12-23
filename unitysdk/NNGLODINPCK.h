@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NNGLODINPCK_CTOR_OFFSET UNITYSDK_OFFSET(0xC5915A0)
+#define NNGLODINPCK_CTOR_OFFSET UNITYSDK_OFFSET(0xCD49290)
 
-inline static constexpr unsigned int NNGLODINPCK_TypeDefinitionIndex = 75962;
+inline static constexpr unsigned int NNGLODINPCK_TypeDefinitionIndex = 77194;
 
 	class NNGLODINPCK : public ::System::Object
 	{

@@ -6,7 +6,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_WaitUntilPromise_1___c_TypeDefinitionIndex = 39184;
+	inline static constexpr unsigned int UniTask_WaitUntilPromise_1___c_TypeDefinitionIndex = 39843;
 
 	template <typename T>
 	class UniTask_WaitUntilPromise_1___c : public ::System::Object

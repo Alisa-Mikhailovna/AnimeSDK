@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_OPENWORLD_PVSRUNTIMEREPLAYCASEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE4A1660)
+#define RPG_CLIENT_OPENWORLD_PVSRUNTIMEREPLAYCASEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEE581B0)
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int PVSRuntimeReplayCaseData_TypeDefinitionIndex = 75888;
+	inline static constexpr unsigned int PVSRuntimeReplayCaseData_TypeDefinitionIndex = 77120;
 
 	class PVSRuntimeReplayCaseData : public ::System::Object
 	{

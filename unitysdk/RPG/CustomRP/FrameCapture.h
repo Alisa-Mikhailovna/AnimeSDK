@@ -14,79 +14,79 @@ namespace RPG::CustomRP { class FrameCapture_IFrameCaptureEndOP; }
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class RenderTexture; }
 
-#define RPG_CUSTOMRP_FRAMECAPTURE_CAPTUREBOUNDARY_OFFSET UNITYSDK_OFFSET(0x1DDD8B70)
-#define RPG_CUSTOMRP_FRAMECAPTURE_CAPTUREFRAME_OFFSET UNITYSDK_OFFSET(0x1DDD8B60)
-#define RPG_CUSTOMRP_FRAMECAPTURE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDD8C30)
-#define RPG_CUSTOMRP_FRAMECAPTURE_CPPUPDATECAPTURERT_OFFSET UNITYSDK_OFFSET(0x1DDD8530)
-#define RPG_CUSTOMRP_FRAMECAPTURE_GETCAPTURERTDESC_OFFSET UNITYSDK_OFFSET(0x1DDD8A70)
-#define RPG_CUSTOMRP_FRAMECAPTURE_GETCAPTURE_OFFSET UNITYSDK_OFFSET(0x1DDD8160)
-#define RPG_CUSTOMRP_FRAMECAPTURE_GETIMMEDIATELYCAPTURE_OFFSET UNITYSDK_OFFSET(0x1DDD7FF0)
-#define RPG_CUSTOMRP_FRAMECAPTURE_GETIMMEDIATELYTEXDESC_OFFSET UNITYSDK_OFFSET(0x1DDD7B70)
-#define RPG_CUSTOMRP_FRAMECAPTURE_GETTARGET_OFFSET UNITYSDK_OFFSET(0x1DDD8A40)
-#define RPG_CUSTOMRP_FRAMECAPTURE_GET_FLAGFROMIMMEDIATELYTASK_OFFSET UNITYSDK_OFFSET(0x1DDD8B80)
-#define RPG_CUSTOMRP_FRAMECAPTURE_GET_ISNEARIMMEDIATELYCAPFRAME_OFFSET UNITYSDK_OFFSET(0x1DDD8BC0)
-#define RPG_CUSTOMRP_FRAMECAPTURE_HASFEATURE_OFFSET UNITYSDK_OFFSET(0x1DDD8500)
-#define RPG_CUSTOMRP_FRAMECAPTURE_RELEASECAPTUREFROMIMMEDIATELY_OFFSET UNITYSDK_OFFSET(0x1DDD87D0)
-#define RPG_CUSTOMRP_FRAMECAPTURE_RELEASECAPTURE_OFFSET UNITYSDK_OFFSET(0x1DDD8840)
-#define RPG_CUSTOMRP_FRAMECAPTURE__CREATERT_OFFSET UNITYSDK_OFFSET(0x1DDD8680)
-#define RPG_CUSTOMRP_FRAMECAPTURE__HASFEATURE_OFFSET UNITYSDK_OFFSET(0x1DDD8150)
-#define RPG_CUSTOMRP_FRAMECAPTURE__UPDATERTDESC_OFFSET UNITYSDK_OFFSET(0x1DDD7CF0)
+#define RPG_CUSTOMRP_FRAMECAPTURE_CAPTUREBOUNDARY_OFFSET UNITYSDK_OFFSET(0x1EC40880)
+#define RPG_CUSTOMRP_FRAMECAPTURE_CAPTUREFRAME_OFFSET UNITYSDK_OFFSET(0x1EC40870)
+#define RPG_CUSTOMRP_FRAMECAPTURE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC40940)
+#define RPG_CUSTOMRP_FRAMECAPTURE_CPPUPDATECAPTURERT_OFFSET UNITYSDK_OFFSET(0x1EC40240)
+#define RPG_CUSTOMRP_FRAMECAPTURE_GETCAPTURERTDESC_OFFSET UNITYSDK_OFFSET(0x1EC40780)
+#define RPG_CUSTOMRP_FRAMECAPTURE_GETCAPTURE_OFFSET UNITYSDK_OFFSET(0x1EC3FE70)
+#define RPG_CUSTOMRP_FRAMECAPTURE_GETIMMEDIATELYCAPTURE_OFFSET UNITYSDK_OFFSET(0x1EC3FD00)
+#define RPG_CUSTOMRP_FRAMECAPTURE_GETIMMEDIATELYTEXDESC_OFFSET UNITYSDK_OFFSET(0x1EC3F880)
+#define RPG_CUSTOMRP_FRAMECAPTURE_GETTARGET_OFFSET UNITYSDK_OFFSET(0x1EC40750)
+#define RPG_CUSTOMRP_FRAMECAPTURE_GET_FLAGFROMIMMEDIATELYTASK_OFFSET UNITYSDK_OFFSET(0x1EC40890)
+#define RPG_CUSTOMRP_FRAMECAPTURE_GET_ISNEARIMMEDIATELYCAPFRAME_OFFSET UNITYSDK_OFFSET(0x1EC408D0)
+#define RPG_CUSTOMRP_FRAMECAPTURE_HASFEATURE_OFFSET UNITYSDK_OFFSET(0x1EC40210)
+#define RPG_CUSTOMRP_FRAMECAPTURE_RELEASECAPTUREFROMIMMEDIATELY_OFFSET UNITYSDK_OFFSET(0x1EC404E0)
+#define RPG_CUSTOMRP_FRAMECAPTURE_RELEASECAPTURE_OFFSET UNITYSDK_OFFSET(0x1EC40550)
+#define RPG_CUSTOMRP_FRAMECAPTURE__CREATERT_OFFSET UNITYSDK_OFFSET(0x1EC40390)
+#define RPG_CUSTOMRP_FRAMECAPTURE__HASFEATURE_OFFSET UNITYSDK_OFFSET(0x1EC3FE60)
+#define RPG_CUSTOMRP_FRAMECAPTURE__UPDATERTDESC_OFFSET UNITYSDK_OFFSET(0x1EC3FA00)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int FrameCapture_TypeDefinitionIndex = 38539;
+	inline static constexpr unsigned int FrameCapture_TypeDefinitionIndex = 39199;
 
 	class FrameCapture : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::RenderTexture** StaticGet__ReleaseRT()
+		static ::UnityEngine::RenderTexture** StaticGet__CaptureTarget()
 		{
-			return (::UnityEngine::RenderTexture**)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x28F20);
+			return (::UnityEngine::RenderTexture**)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x2490);
 		}
 
 		static ::RPG::CustomRP::FrameCapture_IFrameCaptureEndOP** StaticGet__OP()
 		{
-			return (::RPG::CustomRP::FrameCapture_IFrameCaptureEndOP**)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x28F28);
+			return (::RPG::CustomRP::FrameCapture_IFrameCaptureEndOP**)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x2498);
 		}
 
-		static ::UnityEngine::RenderTexture** StaticGet__CaptureTarget()
+		static ::UnityEngine::RenderTexture** StaticGet__ReleaseRT()
 		{
-			return (::UnityEngine::RenderTexture**)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x28F30);
-		}
-
-		static ::System::Int32* StaticGet__LastCapFrame()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x8550);
+			return (::UnityEngine::RenderTexture**)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x24A0);
 		}
 
 		static ::System::Int32* StaticGet__LastImmediatelyCapFrame()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x8554);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x13B0);
 		}
 
-		static ::RPG::CustomRP::FrameCapture_CaptureFeature* StaticGet__Feature()
+		static ::System::Int32* StaticGet__LastCapFrame()
 		{
-			return (::RPG::CustomRP::FrameCapture_CaptureFeature*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x8558);
-		}
-
-		static ::System::Single* StaticGet__PrevBlendingWeight()
-		{
-			return (::System::Single*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x855C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x13B4);
 		}
 
 		static ::RPG::CustomRP::FrameCapture_CaptureType* StaticGet__Type()
 		{
-			return (::RPG::CustomRP::FrameCapture_CaptureType*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x8560);
+			return (::RPG::CustomRP::FrameCapture_CaptureType*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x13B8);
 		}
 
-		static ::UnityEngine::RenderTextureDescriptor* StaticGet__Desc()
+		static ::System::Single* StaticGet__PrevBlendingWeight()
 		{
-			return (::UnityEngine::RenderTextureDescriptor*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x8564);
+			return (::System::Single*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x13BC);
 		}
 
 		static ::System::Boolean* StaticGet__FlagFromImmediatelyTask()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x8594);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x13C0);
+		}
+
+		static ::UnityEngine::RenderTextureDescriptor* StaticGet__Desc()
+		{
+			return (::UnityEngine::RenderTextureDescriptor*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x13C4);
+		}
+
+		static ::RPG::CustomRP::FrameCapture_CaptureFeature* StaticGet__Feature()
+		{
+			return (::RPG::CustomRP::FrameCapture_CaptureFeature*)UnitySDK::FromName("RPG.CustomRP", "FrameCapture")->GetStaticField(0x13F4);
 		}
 
 		static ::System::Void _cctor()

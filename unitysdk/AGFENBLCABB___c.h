@@ -4,18 +4,18 @@
 class AGFENBLCABB;
 namespace System { class Object; }
 
-#define AGFENBLCABB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3E9FA0)
-#define AGFENBLCABB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E9FE0)
-#define AGFENBLCABB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3E9FF0)
+#define AGFENBLCABB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203E6950)
+#define AGFENBLCABB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203E6990)
+#define AGFENBLCABB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203E69A0)
 
-inline static constexpr unsigned int AGFENBLCABB___c_TypeDefinitionIndex = 32306;
+inline static constexpr unsigned int AGFENBLCABB___c_TypeDefinitionIndex = 33064;
 
 	class AGFENBLCABB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C6B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29040);
 		}
 
 		static ::System::Void _cctor()

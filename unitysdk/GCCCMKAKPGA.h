@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/TextID.h"
 #include "unitysdk/System/Object.h"
 
-#define GCCCMKAKPGA_CTOR_OFFSET UNITYSDK_OFFSET(0x16896C40)
+#define GCCCMKAKPGA_CTOR_OFFSET UNITYSDK_OFFSET(0x173DB3A0)
 
-inline static constexpr unsigned int GCCCMKAKPGA_TypeDefinitionIndex = 56247;
+inline static constexpr unsigned int GCCCMKAKPGA_TypeDefinitionIndex = 57376;
 
 	class GCCCMKAKPGA : public ::System::Object
 	{

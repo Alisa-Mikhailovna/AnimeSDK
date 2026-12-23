@@ -4,16 +4,16 @@
 #include "unitysdk/IGKFNIEJGLM.h"
 namespace RPG::Client { class BattleSilverWolf999CustomUIData; }
 
-#define HICHCCPAIBB_CTOR_OFFSET UNITYSDK_OFFSET(0x16C2E650)
-#define HICHCCPAIBB__ONBIND_OFFSET UNITYSDK_OFFSET(0x16C2E5A0)
-#define HICHCCPAIBB__ONINITPARAMS_OFFSET UNITYSDK_OFFSET(0x16C2E540)
+#define HICHCCPAIBB_CTOR_OFFSET UNITYSDK_OFFSET(0x177A3050)
+#define HICHCCPAIBB__ONBIND_OFFSET UNITYSDK_OFFSET(0x177A2FA0)
+#define HICHCCPAIBB__ONINITPARAMS_OFFSET UNITYSDK_OFFSET(0x177A2F10)
 
-inline static constexpr unsigned int HICHCCPAIBB_TypeDefinitionIndex = 73270;
+inline static constexpr unsigned int HICHCCPAIBB_TypeDefinitionIndex = 74481;
 
 	class HICHCCPAIBB : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::BattleSilverWolf999CustomUIData* JNEALEEMIIF; // 0x60
+		::RPG::Client::BattleSilverWolf999CustomUIData* JNEALEEMIIF; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HICHCCPAIBB_CTOR_OFFSET))(this);

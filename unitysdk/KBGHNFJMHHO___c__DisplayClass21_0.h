@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class INNLEDLNDNN;
 
-#define KBGHNFJMHHO___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB84C90)
-#define KBGHNFJMHHO___C__DISPLAYCLASS21_0___SETUPBUTTONENABLE_B__0_OFFSET UNITYSDK_OFFSET(0xBB85F60)
+#define KBGHNFJMHHO___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC267120)
+#define KBGHNFJMHHO___C__DISPLAYCLASS21_0___SETUPBUTTONENABLE_B__0_OFFSET UNITYSDK_OFFSET(0xC268430)
 
-inline static constexpr unsigned int KBGHNFJMHHO___c__DisplayClass21_0_TypeDefinitionIndex = 73616;
+inline static constexpr unsigned int KBGHNFJMHHO___c__DisplayClass21_0_TypeDefinitionIndex = 74827;
 
 	class KBGHNFJMHHO___c__DisplayClass21_0 : public ::System::Object
 	{

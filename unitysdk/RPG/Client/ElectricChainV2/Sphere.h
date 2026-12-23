@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client::ElectricChainV2 { class Sampler; }
 
-#define RPG_CLIENT_ELECTRICCHAINV2_SPHERE_CTOR_OFFSET UNITYSDK_OFFSET(0xD748540)
-#define RPG_CLIENT_ELECTRICCHAINV2_SPHERE_LOICGIBKHMM_OFFSET UNITYSDK_OFFSET(0xD74B390)
+#define RPG_CLIENT_ELECTRICCHAINV2_SPHERE_CTOR_OFFSET UNITYSDK_OFFSET(0xE0DF3D0)
+#define RPG_CLIENT_ELECTRICCHAINV2_SPHERE_LOICGIBKHMM_OFFSET UNITYSDK_OFFSET(0xE0E22B0)
 
 namespace RPG::Client::ElectricChainV2
 {
-	inline static constexpr unsigned int Sphere_TypeDefinitionIndex = 75721;
+	inline static constexpr unsigned int Sphere_TypeDefinitionIndex = 76952;
 
 	class Sphere : public ::RPG::Client::ElectricChainV2::Shape
 	{

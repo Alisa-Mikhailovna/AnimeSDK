@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToHashSet_TypeDefinitionIndex = 46711;
+	inline static constexpr unsigned int ToHashSet_TypeDefinitionIndex = 47539;
 
 	class ToHashSet : public ::System::Object
 	{

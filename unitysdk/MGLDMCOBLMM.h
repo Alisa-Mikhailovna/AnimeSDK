@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByFormationIndex; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGLDMCOBLMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC1DB540)
-#define MGLDMCOBLMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1DB620)
+#define MGLDMCOBLMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC962CB0)
+#define MGLDMCOBLMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC962D90)
 
-inline static constexpr unsigned int MGLDMCOBLMM_TypeDefinitionIndex = 56622;
+inline static constexpr unsigned int MGLDMCOBLMM_TypeDefinitionIndex = 57751;
 
 	class MGLDMCOBLMM
 	{

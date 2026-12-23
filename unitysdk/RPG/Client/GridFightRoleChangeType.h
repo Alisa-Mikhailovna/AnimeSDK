@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRoleChangeType_TypeDefinitionIndex = 66897;
+	inline static constexpr unsigned int GridFightRoleChangeType_TypeDefinitionIndex = 68090;
 
 	enum class GridFightRoleChangeType : ::System::Int32
 	{

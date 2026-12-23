@@ -8,11 +8,11 @@ class GLFKCPNKGFP;
 class LPHINGPIEAJ;
 namespace System::Collections::Generic { template <typename T1, typename T2> class IReadOnlyDictionary_2; }
 
-#define HJDFKMLHNAL_CTOR_OFFSET UNITYSDK_OFFSET(0x16C59C60)
-#define HJDFKMLHNAL_NPOFEKBLAIH_OFFSET UNITYSDK_OFFSET(0x16C59C70)
-#define HJDFKMLHNAL_PFOOEFJNOIO_OFFSET UNITYSDK_OFFSET(0x16C5A200)
+#define HJDFKMLHNAL_CTOR_OFFSET UNITYSDK_OFFSET(0x177D5C10)
+#define HJDFKMLHNAL_NPOFEKBLAIH_OFFSET UNITYSDK_OFFSET(0x177D5C20)
+#define HJDFKMLHNAL_PFOOEFJNOIO_OFFSET UNITYSDK_OFFSET(0x177D61B0)
 
-inline static constexpr unsigned int HJDFKMLHNAL_TypeDefinitionIndex = 79794;
+inline static constexpr unsigned int HJDFKMLHNAL_TypeDefinitionIndex = 81375;
 
 	class HJDFKMLHNAL : public ::System::Object
 	{

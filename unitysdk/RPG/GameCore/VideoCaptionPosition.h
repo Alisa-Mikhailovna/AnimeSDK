@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VideoCaptionPosition_TypeDefinitionIndex = 17181;
+	inline static constexpr unsigned int VideoCaptionPosition_TypeDefinitionIndex = 17796;
 
 	enum class VideoCaptionPosition : ::System::Int32
 	{

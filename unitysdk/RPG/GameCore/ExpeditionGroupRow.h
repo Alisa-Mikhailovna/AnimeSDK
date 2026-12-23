@@ -6,20 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ExpeditionGroupRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EXPEDITIONGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E89F860)
-#define RPG_GAMECORE_EXPEDITIONGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E89F250)
+#define RPG_GAMECORE_EXPEDITIONGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F734650)
+#define RPG_GAMECORE_EXPEDITIONGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F734040)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionGroupRow_TypeDefinitionIndex = 13329;
+	inline static constexpr unsigned int ExpeditionGroupRow_TypeDefinitionIndex = 13695;
 
 	class ExpeditionGroupRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::System::UInt32 GroupID; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Name; // 0x20
+		::RPG::Client::TextID Name; // 0x18
+		::System::UInt32 GroupID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_EXPEDITIONGROUPROW_CTOR_OFFSET))(this);

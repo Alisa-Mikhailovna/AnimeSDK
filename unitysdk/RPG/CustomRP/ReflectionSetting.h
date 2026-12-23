@@ -5,11 +5,11 @@
 namespace RPG::CustomRP { class ReflectionSetting_SSGISettingData; }
 namespace RPG::CustomRP { class ReflectionSetting_SSRSettingData; }
 
-#define RPG_CUSTOMRP_REFLECTIONSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE13F50)
+#define RPG_CUSTOMRP_REFLECTIONSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC7BB10)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ReflectionSetting_TypeDefinitionIndex = 38781;
+	inline static constexpr unsigned int ReflectionSetting_TypeDefinitionIndex = 39441;
 
 	class ReflectionSetting : public ::System::Object
 	{

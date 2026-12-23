@@ -6,31 +6,31 @@ namespace RPG::Client { class ChimeraDuelItemData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_CHIMERADUELACHIEVEMENTDATAGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD47AE60)
-#define RPG_CLIENT_CHIMERADUELACHIEVEMENTDATAGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD47AEA0)
-#define RPG_CLIENT_CHIMERADUELACHIEVEMENTDATAGROUP___C___SORTCHIMERAGROUPDATALIST_B__4_0_OFFSET UNITYSDK_OFFSET(0xD47AEB0)
-#define RPG_CLIENT_CHIMERADUELACHIEVEMENTDATAGROUP___C___SORTITEMGROUPDATALIST_B__7_0_OFFSET UNITYSDK_OFFSET(0xD47B140)
+#define RPG_CLIENT_CHIMERADUELACHIEVEMENTDATAGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDDB5860)
+#define RPG_CLIENT_CHIMERADUELACHIEVEMENTDATAGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDDB58A0)
+#define RPG_CLIENT_CHIMERADUELACHIEVEMENTDATAGROUP___C___SORTCHIMERAGROUPDATALIST_B__4_0_OFFSET UNITYSDK_OFFSET(0xDDB58B0)
+#define RPG_CLIENT_CHIMERADUELACHIEVEMENTDATAGROUP___C___SORTITEMGROUPDATALIST_B__7_0_OFFSET UNITYSDK_OFFSET(0xDDB5B40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraDuelAchievementDataGroup___c_TypeDefinitionIndex = 64733;
+	inline static constexpr unsigned int ChimeraDuelAchievementDataGroup___c_TypeDefinitionIndex = 65917;
 
 	class ChimeraDuelAchievementDataGroup___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEF70);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::ChimeraDuelItemData*>** StaticGet___9__7_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ChimeraDuelItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEF78);
+			return (::System::Comparison_1<::RPG::Client::ChimeraDuelItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x18F30);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x18F38);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::ChimeraDuelChimeraData*>** StaticGet___9__4_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ChimeraDuelChimeraData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEF80);
+			return (::System::Comparison_1<::RPG::Client::ChimeraDuelChimeraData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x18F40);
 		}
 
 		static ::System::Void _cctor()

@@ -4,26 +4,26 @@
 namespace UnityEngine::UIElements { class FocusChangeDirection; }
 namespace UnityEngine::UIElements { class VisualElementFocusChangeDirection; }
 
-#define UNITYENGINE_UIELEMENTS_VISUALELEMENTFOCUSCHANGEDIRECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x207798B0)
-#define UNITYENGINE_UIELEMENTS_VISUALELEMENTFOCUSCHANGEDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x20779850)
-#define UNITYENGINE_UIELEMENTS_VISUALELEMENTFOCUSCHANGEDIRECTION_GET_LEFT_OFFSET UNITYSDK_OFFSET(0x20779790)
-#define UNITYENGINE_UIELEMENTS_VISUALELEMENTFOCUSCHANGEDIRECTION_GET_RIGHT_OFFSET UNITYSDK_OFFSET(0x207797F0)
+#define UNITYENGINE_UIELEMENTS_VISUALELEMENTFOCUSCHANGEDIRECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x21670720)
+#define UNITYENGINE_UIELEMENTS_VISUALELEMENTFOCUSCHANGEDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x216706C0)
+#define UNITYENGINE_UIELEMENTS_VISUALELEMENTFOCUSCHANGEDIRECTION_GET_LEFT_OFFSET UNITYSDK_OFFSET(0x21670600)
+#define UNITYENGINE_UIELEMENTS_VISUALELEMENTFOCUSCHANGEDIRECTION_GET_RIGHT_OFFSET UNITYSDK_OFFSET(0x21670660)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int VisualElementFocusChangeDirection_TypeDefinitionIndex = 5913;
+	inline static constexpr unsigned int VisualElementFocusChangeDirection_TypeDefinitionIndex = 5926;
 
 	class VisualElementFocusChangeDirection : public ::UnityEngine::UIElements::FocusChangeDirection
 	{
 	public:
-		static ::UnityEngine::UIElements::VisualElementFocusChangeDirection** StaticGet_s_Right()
-		{
-			return (::UnityEngine::UIElements::VisualElementFocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "VisualElementFocusChangeDirection")->GetStaticField(0x28890);
-		}
-
 		static ::UnityEngine::UIElements::VisualElementFocusChangeDirection** StaticGet_s_Left()
 		{
-			return (::UnityEngine::UIElements::VisualElementFocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "VisualElementFocusChangeDirection")->GetStaticField(0x28898);
+			return (::UnityEngine::UIElements::VisualElementFocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "VisualElementFocusChangeDirection")->GetStaticField(0x20300);
+		}
+
+		static ::UnityEngine::UIElements::VisualElementFocusChangeDirection** StaticGet_s_Right()
+		{
+			return (::UnityEngine::UIElements::VisualElementFocusChangeDirection**)UnitySDK::FromName("UnityEngine.UIElements", "VisualElementFocusChangeDirection")->GetStaticField(0x20308);
 		}
 
 		::System::Void _ctor(::System::Int32 a1)

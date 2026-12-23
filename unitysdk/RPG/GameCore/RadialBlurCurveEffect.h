@@ -6,13 +6,13 @@ namespace RPG::GameCore { class RadialBlurCurveEffect; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RADIALBLURCURVEEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB7E940)
-#define RPG_GAMECORE_RADIALBLURCURVEEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB7E9B0)
-#define RPG_GAMECORE_RADIALBLURCURVEEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB7E8B0)
+#define RPG_GAMECORE_RADIALBLURCURVEEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA56750)
+#define RPG_GAMECORE_RADIALBLURCURVEEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA567C0)
+#define RPG_GAMECORE_RADIALBLURCURVEEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA566C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RadialBlurCurveEffect_TypeDefinitionIndex = 20594;
+	inline static constexpr unsigned int RadialBlurCurveEffect_TypeDefinitionIndex = 21241;
 
 	class RadialBlurCurveEffect : public ::RPG::GameCore::TaskConfig
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdditionalDisplayData; }
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define RPG_GAMECORE_ADDITIONALDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59D3E0)
-#define RPG_GAMECORE_ADDITIONALDISPLAYDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E59D210)
+#define RPG_GAMECORE_ADDITIONALDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F437E90)
+#define RPG_GAMECORE_ADDITIONALDISPLAYDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F437CC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdditionalDisplayData_TypeDefinitionIndex = 22991;
+	inline static constexpr unsigned int AdditionalDisplayData_TypeDefinitionIndex = 23639;
 
 	class AdditionalDisplayData : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,10 +4,10 @@
 namespace RPG::Client { class GridFightConsumableItemData; }
 namespace RPG::Client { class GridFightItemFrameInfo; }
 
-#define JHLGCNOKHKI_ABGHHBNCNLL_OFFSET UNITYSDK_OFFSET(0xB9DD120)
-#define JHLGCNOKHKI_CTOR_OFFSET UNITYSDK_OFFSET(0xB9DD110)
+#define JHLGCNOKHKI_ABGHHBNCNLL_OFFSET UNITYSDK_OFFSET(0xC0C4430)
+#define JHLGCNOKHKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C4420)
 
-inline static constexpr unsigned int JHLGCNOKHKI_TypeDefinitionIndex = 66463;
+inline static constexpr unsigned int JHLGCNOKHKI_TypeDefinitionIndex = 67653;
 
 	class JHLGCNOKHKI : public ::System::Object
 	{

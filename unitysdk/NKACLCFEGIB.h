@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 class NPGCEFKJOIN;
 
-#define NKACLCFEGIB_JPEEKAAOCHI_OFFSET UNITYSDK_OFFSET(0x3E7F0B0)
+#define NKACLCFEGIB_JPEEKAAOCHI_OFFSET UNITYSDK_OFFSET(0x3ECCE40)
 
-inline static constexpr unsigned int NKACLCFEGIB_TypeDefinitionIndex = 43150;
+inline static constexpr unsigned int NKACLCFEGIB_TypeDefinitionIndex = 43798;
 
 	struct alignas(8) NKACLCFEGIB
 	{

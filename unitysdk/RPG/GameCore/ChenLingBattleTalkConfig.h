@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingAbilityConfig; }
 namespace RPG::GameCore { class ChenLingBattleTalkConfig; }
 
-#define RPG_GAMECORE_CHENLINGBATTLETALKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E798220)
-#define RPG_GAMECORE_CHENLINGBATTLETALKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E798170)
+#define RPG_GAMECORE_CHENLINGBATTLETALKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F646FC0)
+#define RPG_GAMECORE_CHENLINGBATTLETALKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F646F10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleTalkConfig_TypeDefinitionIndex = 15972;
+	inline static constexpr unsigned int ChenLingBattleTalkConfig_TypeDefinitionIndex = 16342;
 
 	class ChenLingBattleTalkConfig : public ::RPG::GameCore::JsonConfig
 	{

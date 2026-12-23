@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ST_ByCompareVariableBool; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCBGNBCLBOC_CTOR_OFFSET UNITYSDK_OFFSET(0x165C7AA0)
-#define FCBGNBCLBOC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165C7AD0)
+#define FCBGNBCLBOC_CTOR_OFFSET UNITYSDK_OFFSET(0x170E54E0)
+#define FCBGNBCLBOC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170E5510)
 
-inline static constexpr unsigned int FCBGNBCLBOC_TypeDefinitionIndex = 53287;
+inline static constexpr unsigned int FCBGNBCLBOC_TypeDefinitionIndex = 54400;
 
 	class FCBGNBCLBOC
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElectricChain_RandomType_TypeDefinitionIndex = 72434;
+	inline static constexpr unsigned int ElectricChain_RandomType_TypeDefinitionIndex = 73649;
 
 	enum class ElectricChain_RandomType : ::System::Int32
 	{

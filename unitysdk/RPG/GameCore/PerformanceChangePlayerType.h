@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceChangePlayerType_TypeDefinitionIndex = 10497;
+	inline static constexpr unsigned int PerformanceChangePlayerType_TypeDefinitionIndex = 10788;
 
 	enum class PerformanceChangePlayerType : ::System::Int32
 	{

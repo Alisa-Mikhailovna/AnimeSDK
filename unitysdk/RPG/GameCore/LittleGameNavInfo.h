@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameNavConnectInfo; }
 namespace RPG::GameCore { class LittleGameNavInfo; }
 
-#define RPG_GAMECORE_LITTLEGAMENAVINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA25BC0)
-#define RPG_GAMECORE_LITTLEGAMENAVINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA25B00)
+#define RPG_GAMECORE_LITTLEGAMENAVINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D0090)
+#define RPG_GAMECORE_LITTLEGAMENAVINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CFFD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameNavInfo_TypeDefinitionIndex = 17507;
+	inline static constexpr unsigned int LittleGameNavInfo_TypeDefinitionIndex = 18126;
 
 	class LittleGameNavInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Playables
 {
-	inline static constexpr unsigned int PlayableOutputExtensions_TypeDefinitionIndex = 4929;
+	inline static constexpr unsigned int PlayableOutputExtensions_TypeDefinitionIndex = 4941;
 
 	class PlayableOutputExtensions : public ::System::Object
 	{

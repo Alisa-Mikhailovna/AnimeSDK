@@ -3,7 +3,7 @@
 
 namespace Dest::Math
 {
-	inline static constexpr unsigned int ProjectionPlanes_TypeDefinitionIndex = 6269;
+	inline static constexpr unsigned int ProjectionPlanes_TypeDefinitionIndex = 6282;
 
 	enum class ProjectionPlanes : ::System::Int32
 	{

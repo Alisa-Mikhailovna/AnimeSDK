@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class EntityTimelineControlNodeSingleTransitionInfo; }
 
-#define RPG_CLIENT_ENTITYTIMELINECONTROLNODETRANSITION_CTOR_OFFSET UNITYSDK_OFFSET(0xD7BC300)
+#define RPG_CLIENT_ENTITYTIMELINECONTROLNODETRANSITION_CTOR_OFFSET UNITYSDK_OFFSET(0xE153310)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EntityTimelineControlNodeTransition_TypeDefinitionIndex = 65212;
+	inline static constexpr unsigned int EntityTimelineControlNodeTransition_TypeDefinitionIndex = 66396;
 
 	class EntityTimelineControlNodeTransition : public ::System::Object
 	{

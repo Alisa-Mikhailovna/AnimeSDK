@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int FieldType_TypeDefinitionIndex = 5547;
+	inline static constexpr unsigned int FieldType_TypeDefinitionIndex = 5559;
 
 	enum class FieldType : ::System::Int32
 	{

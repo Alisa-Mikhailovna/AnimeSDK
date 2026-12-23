@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int PropagationPaths_Type_TypeDefinitionIndex = 5998;
+	inline static constexpr unsigned int PropagationPaths_Type_TypeDefinitionIndex = 6011;
 
 	enum class PropagationPaths_Type : ::System::Int32
 	{

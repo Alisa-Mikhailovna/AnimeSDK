@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ExpeditionBattleFlowStateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EXPEDITIONBATTLEFLOWSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E89B390)
-#define RPG_GAMECORE_EXPEDITIONBATTLEFLOWSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E89B200)
+#define RPG_GAMECORE_EXPEDITIONBATTLEFLOWSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F730180)
+#define RPG_GAMECORE_EXPEDITIONBATTLEFLOWSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F72FFF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionBattleFlowStateConfig_TypeDefinitionIndex = 16383;
+	inline static constexpr unsigned int ExpeditionBattleFlowStateConfig_TypeDefinitionIndex = 16814;
 
 	class ExpeditionBattleFlowStateConfig : public ::RPG::GameCore::JsonConfig
 	{

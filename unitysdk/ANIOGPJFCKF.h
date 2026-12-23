@@ -7,20 +7,20 @@ namespace RPG::Client { class DiceCombatPhySimParameter; }
 namespace RPG::Client::DiceCombat { class DiceCombatRollDiceEffectParameter; }
 namespace UnityEngine { class GameObject; }
 
-#define ANIOGPJFCKF_CTOR_OFFSET UNITYSDK_OFFSET(0x16703800)
-#define ANIOGPJFCKF_EHIDMCPPDKK_OFFSET UNITYSDK_OFFSET(0x16703AB0)
-#define ANIOGPJFCKF_IAGJEBPKOOO_OFFSET UNITYSDK_OFFSET(0x16703AF0)
-#define ANIOGPJFCKF_KAEFBOLKNMC_OFFSET UNITYSDK_OFFSET(0x167038D0)
-#define ANIOGPJFCKF_NOECONCIBEO_OFFSET UNITYSDK_OFFSET(0x16703810)
+#define ANIOGPJFCKF_CTOR_OFFSET UNITYSDK_OFFSET(0x170B7EA0)
+#define ANIOGPJFCKF_EHIDMCPPDKK_OFFSET UNITYSDK_OFFSET(0x170B8150)
+#define ANIOGPJFCKF_IAGJEBPKOOO_OFFSET UNITYSDK_OFFSET(0x170B8190)
+#define ANIOGPJFCKF_KAEFBOLKNMC_OFFSET UNITYSDK_OFFSET(0x170B7F70)
+#define ANIOGPJFCKF_NOECONCIBEO_OFFSET UNITYSDK_OFFSET(0x170B7EB0)
 
-inline static constexpr unsigned int ANIOGPJFCKF_TypeDefinitionIndex = 78422;
+inline static constexpr unsigned int ANIOGPJFCKF_TypeDefinitionIndex = 79667;
 
 	class ANIOGPJFCKF : public ::System::Object
 	{
 	public:
 		::DDJMOBCGJJC* PGNKDKLMBJJ; // 0x10
-		::GPDLKLOEOJG* LFJOHJEPOKO; // 0x18
-		::RPG::Client::DiceCombat::DiceCombatRollDiceEffectParameter* EJGPIGLDFPG; // 0x20
+		::RPG::Client::DiceCombat::DiceCombatRollDiceEffectParameter* EJGPIGLDFPG; // 0x18
+		::GPDLKLOEOJG* LFJOHJEPOKO; // 0x20
 		::UnityEngine::GameObject* PJINGPLNBGA; // 0x28
 		::System::Void _ctor(::GPDLKLOEOJG* a1, ::DDJMOBCGJJC* a2)
 		{

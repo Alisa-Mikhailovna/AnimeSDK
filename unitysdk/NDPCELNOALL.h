@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/AdventureModifierBehaviorFlag.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define NDPCELNOALL_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DF430)
-#define NDPCELNOALL_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xC3DF440)
+#define NDPCELNOALL_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD1890)
+#define NDPCELNOALL_GET_FLAG_OFFSET UNITYSDK_OFFSET(0xCBD18A0)
 
-inline static constexpr unsigned int NDPCELNOALL_TypeDefinitionIndex = 58268;
+inline static constexpr unsigned int NDPCELNOALL_TypeDefinitionIndex = 59400;
 
 	class NDPCELNOALL : public ::BDENDNDOFLF
 	{

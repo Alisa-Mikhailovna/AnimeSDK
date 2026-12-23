@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JJMFOABLOCE_TypeDefinitionIndex = 25848;
+inline static constexpr unsigned int JJMFOABLOCE_TypeDefinitionIndex = 26506;
 
 	enum class JJMFOABLOCE : ::System::Int32
 	{

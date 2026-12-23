@@ -5,36 +5,36 @@ namespace Spine { class AtlasPage; }
 namespace Spine { class AtlasRegion; }
 namespace System { class String; }
 
-#define SPINE_ATLASREGION_CLONE_OFFSET UNITYSDK_OFFSET(0x1FF4F1F0)
-#define SPINE_ATLASREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF4D130)
-#define SPINE_ATLASREGION_GET_ORIGINALHEIGHT_OFFSET UNITYSDK_OFFSET(0x1FF4F1E0)
-#define SPINE_ATLASREGION_GET_ORIGINALWIDTH_OFFSET UNITYSDK_OFFSET(0x1FF4F1D0)
-#define SPINE_ATLASREGION_GET_PACKEDHEIGHT_OFFSET UNITYSDK_OFFSET(0x1FF4F1B0)
-#define SPINE_ATLASREGION_GET_PACKEDWIDTH_OFFSET UNITYSDK_OFFSET(0x1FF4F190)
-#define SPINE_ATLASREGION_SET_PACKEDHEIGHT_OFFSET UNITYSDK_OFFSET(0x1FF4F1C0)
-#define SPINE_ATLASREGION_SET_PACKEDWIDTH_OFFSET UNITYSDK_OFFSET(0x1FF4F1A0)
+#define SPINE_ATLASREGION_CLONE_OFFSET UNITYSDK_OFFSET(0x20E49A70)
+#define SPINE_ATLASREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x20E47940)
+#define SPINE_ATLASREGION_GET_ORIGINALHEIGHT_OFFSET UNITYSDK_OFFSET(0x20E49A60)
+#define SPINE_ATLASREGION_GET_ORIGINALWIDTH_OFFSET UNITYSDK_OFFSET(0x20E49A50)
+#define SPINE_ATLASREGION_GET_PACKEDHEIGHT_OFFSET UNITYSDK_OFFSET(0x20E49A30)
+#define SPINE_ATLASREGION_GET_PACKEDWIDTH_OFFSET UNITYSDK_OFFSET(0x20E49A10)
+#define SPINE_ATLASREGION_SET_PACKEDHEIGHT_OFFSET UNITYSDK_OFFSET(0x20E49A40)
+#define SPINE_ATLASREGION_SET_PACKEDWIDTH_OFFSET UNITYSDK_OFFSET(0x20E49A20)
 
 namespace Spine
 {
-	inline static constexpr unsigned int AtlasRegion_TypeDefinitionIndex = 40576;
+	inline static constexpr unsigned int AtlasRegion_TypeDefinitionIndex = 41235;
 
 	class AtlasRegion : public ::Spine::TextureRegion
 	{
 	public:
-		::Il2CppArray<::System::String*>* names; // 0x28
+		::Il2CppArray<::Il2CppArray<::System::Int32>*>* values; // 0x28
 		::System::String* name; // 0x30
-		::Spine::AtlasPage* page; // 0x38
-		::Il2CppArray<::Il2CppArray<::System::Int32>*>* values; // 0x40
-		::System::Int32 index; // 0x48
-		::System::Int32 originalHeight; // 0x4C
-		::System::Int32 y; // 0x50
-		::System::Int32 degrees; // 0x54
-		::System::Boolean rotate; // 0x58
+		::Il2CppArray<::System::String*>* names; // 0x38
+		::Spine::AtlasPage* page; // 0x40
+		::System::Single offsetY; // 0x48
+		::System::Int32 x; // 0x4C
+		::System::Int32 originalHeight; // 0x50
+		::System::Boolean rotate; // 0x54
 		::System::Byte _padding0[0x3];
-		::System::Single offsetY; // 0x5C
-		::System::Int32 originalWidth; // 0x60
-		::System::Int32 x; // 0x64
-		::System::Single offsetX; // 0x68
+		::System::Int32 originalWidth; // 0x58
+		::System::Int32 degrees; // 0x5C
+		::System::Single offsetX; // 0x60
+		::System::Int32 y; // 0x64
+		::System::Int32 index; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SPINE_ATLASREGION_CTOR_OFFSET))(this);

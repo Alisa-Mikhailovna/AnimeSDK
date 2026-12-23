@@ -6,12 +6,12 @@ namespace RPG::GameCore { class CharacterReplaceMaterialRender; }
 namespace RPG::GameCore { class CharacterReplaceMaterialRenderList; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERREPLACEMATERIALRENDERLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E789720)
-#define RPG_GAMECORE_CHARACTERREPLACEMATERIALRENDERLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E789400)
+#define RPG_GAMECORE_CHARACTERREPLACEMATERIALRENDERLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F638150)
+#define RPG_GAMECORE_CHARACTERREPLACEMATERIALRENDERLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F637E30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterReplaceMaterialRenderList_TypeDefinitionIndex = 17608;
+	inline static constexpr unsigned int CharacterReplaceMaterialRenderList_TypeDefinitionIndex = 18228;
 
 	class CharacterReplaceMaterialRenderList : public ::RPG::GameCore::JsonConfig
 	{

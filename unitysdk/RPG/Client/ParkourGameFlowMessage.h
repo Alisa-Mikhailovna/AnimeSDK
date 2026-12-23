@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParkourGameFlowMessage_TypeDefinitionIndex = 63243;
+	inline static constexpr unsigned int ParkourGameFlowMessage_TypeDefinitionIndex = 64421;
 
 	enum class ParkourGameFlowMessage : ::System::Int32
 	{

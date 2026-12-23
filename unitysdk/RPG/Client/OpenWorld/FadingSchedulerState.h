@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int FadingSchedulerState_TypeDefinitionIndex = 76081;
+	inline static constexpr unsigned int FadingSchedulerState_TypeDefinitionIndex = 77313;
 
 	enum class FadingSchedulerState : ::System::Int32
 	{

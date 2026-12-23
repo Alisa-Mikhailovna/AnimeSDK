@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrackNpcState_TypeDefinitionIndex = 53488;
+	inline static constexpr unsigned int TrackNpcState_TypeDefinitionIndex = 54601;
 
 	enum class TrackNpcState : ::System::Int32
 	{

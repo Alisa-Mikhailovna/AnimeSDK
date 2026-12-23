@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Marble
 {
-	inline static constexpr unsigned int MarbleActionSource_TypeDefinitionIndex = 44045;
+	inline static constexpr unsigned int MarbleActionSource_TypeDefinitionIndex = 44703;
 
 	enum class MarbleActionSource : ::System::Int32
 	{

@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleAddSkill; }
 
-#define KKAAODHAEKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB1740)
-#define KKAAODHAEKG_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DAB1750)
+#define KKAAODHAEKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E901940)
+#define KKAAODHAEKG_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E901950)
 
-inline static constexpr unsigned int KKAAODHAEKG_TypeDefinitionIndex = 44107;
+inline static constexpr unsigned int KKAAODHAEKG_TypeDefinitionIndex = 44765;
 
 	class KKAAODHAEKG : public ::BKABEBEPPJK
 	{

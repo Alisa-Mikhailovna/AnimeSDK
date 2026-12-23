@@ -8,12 +8,12 @@ namespace RPG::GameCore { class SingleAnimEventConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SINGLEANIMEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFCE80)
-#define RPG_GAMECORE_SINGLEANIMEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECFCB00)
+#define RPG_GAMECORE_SINGLEANIMEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC44860)
+#define RPG_GAMECORE_SINGLEANIMEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC444E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SingleAnimEventConfig_TypeDefinitionIndex = 16454;
+	inline static constexpr unsigned int SingleAnimEventConfig_TypeDefinitionIndex = 16885;
 
 	class SingleAnimEventConfig : public ::RPG::GameCore::JsonConfig
 	{

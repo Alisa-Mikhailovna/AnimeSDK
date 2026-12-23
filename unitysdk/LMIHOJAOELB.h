@@ -5,24 +5,24 @@
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define LMIHOJAOELB_AMAHNKJPOBM_OFFSET UNITYSDK_OFFSET(0xC025630)
-#define LMIHOJAOELB_CTOR_OFFSET UNITYSDK_OFFSET(0xC025940)
-#define LMIHOJAOELB_DHJBFGBPDLA_OFFSET UNITYSDK_OFFSET(0xC025740)
-#define LMIHOJAOELB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC0255A0)
-#define LMIHOJAOELB_GAIKIHDIOBM_OFFSET UNITYSDK_OFFSET(0xC025860)
-#define LMIHOJAOELB_JBENBABCOGB_OFFSET UNITYSDK_OFFSET(0xC025850)
-#define LMIHOJAOELB_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xC0255F0)
+#define LMIHOJAOELB_AMAHNKJPOBM_OFFSET UNITYSDK_OFFSET(0xC791E80)
+#define LMIHOJAOELB_CTOR_OFFSET UNITYSDK_OFFSET(0xC792190)
+#define LMIHOJAOELB_DHJBFGBPDLA_OFFSET UNITYSDK_OFFSET(0xC791F90)
+#define LMIHOJAOELB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC791DF0)
+#define LMIHOJAOELB_GAIKIHDIOBM_OFFSET UNITYSDK_OFFSET(0xC7920B0)
+#define LMIHOJAOELB_JBENBABCOGB_OFFSET UNITYSDK_OFFSET(0xC7920A0)
+#define LMIHOJAOELB_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xC791E40)
 
-inline static constexpr unsigned int LMIHOJAOELB_TypeDefinitionIndex = 58784;
+inline static constexpr unsigned int LMIHOJAOELB_TypeDefinitionIndex = 59915;
 
 	class LMIHOJAOELB : public ::RPG::GameCore::GameComponentBase
 	{
 	public:
-		::System::Action_1<::System::Boolean>* HDMPDMAPKJP; // 0x18
-		::System::Action_2<::RPG::GameCore::UnitStatus, ::RPG::GameCore::UnitStatus>* JIJMALNHDOG; // 0x20
+		::System::Action_2<::RPG::GameCore::UnitStatus, ::RPG::GameCore::UnitStatus>* JIJMALNHDOG; // 0x18
+		::System::Action_1<::System::Boolean>* HDMPDMAPKJP; // 0x20
 		::RPG::GameCore::UnitStatus CPPNFCBEJLK; // 0x28
-		::System::Boolean COFDOHGGLCG; // 0x2C
-		::System::Boolean KIBOPOOCEPL; // 0x2D
+		::System::Boolean KIBOPOOCEPL; // 0x2C
+		::System::Boolean COFDOHGGLCG; // 0x2D
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LMIHOJAOELB_CTOR_OFFSET))(this);

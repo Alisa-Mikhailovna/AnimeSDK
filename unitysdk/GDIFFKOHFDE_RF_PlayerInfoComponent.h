@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GDIFFKOHFDE_RF_PlayerInfoComponent_TypeDefinitionIndex = 38016;
+inline static constexpr unsigned int GDIFFKOHFDE_RF_PlayerInfoComponent_TypeDefinitionIndex = 38676;
 
 	enum class GDIFFKOHFDE_RF_PlayerInfoComponent : ::System::UInt16
 	{

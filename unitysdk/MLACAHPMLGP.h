@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowGridFightProgressToWhitebox; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MLACAHPMLGP_CTOR_OFFSET UNITYSDK_OFFSET(0xC25FC90)
-#define MLACAHPMLGP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC25FCC0)
+#define MLACAHPMLGP_CTOR_OFFSET UNITYSDK_OFFSET(0xC9F1800)
+#define MLACAHPMLGP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9F1830)
 
-inline static constexpr unsigned int MLACAHPMLGP_TypeDefinitionIndex = 59885;
+inline static constexpr unsigned int MLACAHPMLGP_TypeDefinitionIndex = 61019;
 
 	class MLACAHPMLGP
 	{

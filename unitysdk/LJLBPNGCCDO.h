@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InfiniteWaveInsertMonster; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LJLBPNGCCDO_CTOR_OFFSET UNITYSDK_OFFSET(0xBFBB3F0)
-#define LJLBPNGCCDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFBB420)
+#define LJLBPNGCCDO_CTOR_OFFSET UNITYSDK_OFFSET(0xC71E270)
+#define LJLBPNGCCDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC71E2A0)
 
-inline static constexpr unsigned int LJLBPNGCCDO_TypeDefinitionIndex = 56300;
+inline static constexpr unsigned int LJLBPNGCCDO_TypeDefinitionIndex = 57429;
 
 	class LJLBPNGCCDO
 	{

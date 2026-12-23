@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RtBattleTargetCameraFocusTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MCNHCGFAHBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC135C90)
-#define MCNHCGFAHBG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC135D00)
+#define MCNHCGFAHBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B66F0)
+#define MCNHCGFAHBG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8B6760)
 
-inline static constexpr unsigned int MCNHCGFAHBG_TypeDefinitionIndex = 54962;
+inline static constexpr unsigned int MCNHCGFAHBG_TypeDefinitionIndex = 56091;
 
 	class MCNHCGFAHBG
 	{

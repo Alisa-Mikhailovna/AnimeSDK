@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphTripodModeConfig; }
 
-#define RPG_GAMECORE_PHOTOGRAPHTRIPODMODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2D1A0)
-#define RPG_GAMECORE_PHOTOGRAPHTRIPODMODECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2D040)
+#define RPG_GAMECORE_PHOTOGRAPHTRIPODMODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D7780)
+#define RPG_GAMECORE_PHOTOGRAPHTRIPODMODECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D7620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphTripodModeConfig_TypeDefinitionIndex = 22046;
+	inline static constexpr unsigned int PhotoGraphTripodModeConfig_TypeDefinitionIndex = 22693;
 
 	class PhotoGraphTripodModeConfig : public ::RPG::GameCore::JsonConfig
 	{

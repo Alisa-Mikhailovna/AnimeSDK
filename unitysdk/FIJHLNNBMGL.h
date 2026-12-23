@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 class FIJHLNNBMGL;
 
-#define FIJHLNNBMGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFCFD50)
-#define FIJHLNNBMGL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFCFB30)
+#define FIJHLNNBMGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE4E970)
+#define FIJHLNNBMGL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE4E750)
 
-inline static constexpr unsigned int FIJHLNNBMGL_TypeDefinitionIndex = 14062;
+inline static constexpr unsigned int FIJHLNNBMGL_TypeDefinitionIndex = 14428;
 
 	class FIJHLNNBMGL : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* EDFKEENLOFF; // 0x10
-		::System::UInt32 BGOLMOKHCGD; // 0x18
+		::System::UInt32 CPCMBMBFBAI; // 0x18
 		::System::UInt32 JAKLCIIEDON; // 0x1C
 		::System::Boolean FPDNFOLDFOB; // 0x20
 		::System::Byte _padding0[0x3];
-		::System::UInt32 CPCMBMBFBAI; // 0x24
+		::System::UInt32 BGOLMOKHCGD; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FIJHLNNBMGL_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AcheronPowerNodeAnim_TypeDefinitionIndex = 73883;
+	inline static constexpr unsigned int AcheronPowerNodeAnim_TypeDefinitionIndex = 75094;
 
 	enum class AcheronPowerNodeAnim : ::System::Int32
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace RPG::GameCore { class BaseChimeraDuelValueGetter; }
 namespace RPG::GameCore { class ChimeraDuelRandomEntitiesSelectorConfig; }
 
-#define RPG_GAMECORE_CHIMERADUELRANDOMENTITIESSELECTORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B8470)
-#define RPG_GAMECORE_CHIMERADUELRANDOMENTITIESSELECTORCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7B8480)
-#define RPG_GAMECORE_CHIMERADUELRANDOMENTITIESSELECTORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7B8420)
+#define RPG_GAMECORE_CHIMERADUELRANDOMENTITIESSELECTORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F666C50)
+#define RPG_GAMECORE_CHIMERADUELRANDOMENTITIESSELECTORCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F666C60)
+#define RPG_GAMECORE_CHIMERADUELRANDOMENTITIESSELECTORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F666C00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelRandomEntitiesSelectorConfig_TypeDefinitionIndex = 16085;
+	inline static constexpr unsigned int ChimeraDuelRandomEntitiesSelectorConfig_TypeDefinitionIndex = 16455;
 
 	class ChimeraDuelRandomEntitiesSelectorConfig : public ::RPG::GameCore::BaseChimeraDuelEntitiesSelectorConfig
 	{

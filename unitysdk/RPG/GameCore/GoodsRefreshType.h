@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GoodsRefreshType_TypeDefinitionIndex = 15585;
+	inline static constexpr unsigned int GoodsRefreshType_TypeDefinitionIndex = 15955;
 
 	enum class GoodsRefreshType : ::System::Int32
 	{

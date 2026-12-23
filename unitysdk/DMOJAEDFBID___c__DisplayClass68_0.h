@@ -5,10 +5,10 @@ class JBOMDAAPCHD;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DMOJAEDFBID___C__DISPLAYCLASS68_0_CTOR_OFFSET UNITYSDK_OFFSET(0x10C3B510)
-#define DMOJAEDFBID___C__DISPLAYCLASS68_0___SETUPLINKEDITEM_B__0_OFFSET UNITYSDK_OFFSET(0x10C3B520)
+#define DMOJAEDFBID___C__DISPLAYCLASS68_0_CTOR_OFFSET UNITYSDK_OFFSET(0x11CCFCA0)
+#define DMOJAEDFBID___C__DISPLAYCLASS68_0___SETUPLINKEDITEM_B__0_OFFSET UNITYSDK_OFFSET(0x11CD1650)
 
-inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass68_0_TypeDefinitionIndex = 73298;
+inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass68_0_TypeDefinitionIndex = 74509;
 
 	class DMOJAEDFBID___c__DisplayClass68_0 : public ::System::Object
 	{

@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_BILLBOARDWAYPOINTMUTEXMANAGER_ENTITYMUTEXSTATUS_CTOR_OFFSET UNITYSDK_OFFSET(0xD1EA540)
+#define RPG_CLIENT_BILLBOARDWAYPOINTMUTEXMANAGER_ENTITYMUTEXSTATUS_CTOR_OFFSET UNITYSDK_OFFSET(0xDB1FE70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BillboardWayPointMutexManager_EntityMutexStatus_TypeDefinitionIndex = 61791;
+	inline static constexpr unsigned int BillboardWayPointMutexManager_EntityMutexStatus_TypeDefinitionIndex = 62945;
 
 	class BillboardWayPointMutexManager_EntityMutexStatus : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Boolean>* PlayingAnimStatus; // 0x10
-		::Il2CppArray<::System::Boolean>* MutexStatus; // 0x18
+		::Il2CppArray<::System::Boolean>* MutexStatus; // 0x10
+		::Il2CppArray<::System::Boolean>* PlayingAnimStatus; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_BILLBOARDWAYPOINTMUTEXMANAGER_ENTITYMUTEXSTATUS_CTOR_OFFSET))(this);

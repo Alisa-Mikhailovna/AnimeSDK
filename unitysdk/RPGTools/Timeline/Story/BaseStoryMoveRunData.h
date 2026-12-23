@@ -3,11 +3,11 @@
 #include "unitysdk/RPGTools/Timeline/Story/BaseStoryMoveData.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPGTOOLS_TIMELINE_STORY_BASESTORYMOVERUNDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF45A0E0)
+#define RPGTOOLS_TIMELINE_STORY_BASESTORYMOVERUNDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDEE1D0)
 
 namespace RPGTools::Timeline::Story
 {
-	inline static constexpr unsigned int BaseStoryMoveRunData_TypeDefinitionIndex = 49751;
+	inline static constexpr unsigned int BaseStoryMoveRunData_TypeDefinitionIndex = 50613;
 
 	class BaseStoryMoveRunData : public ::RPGTools::Timeline::Story::BaseStoryMoveData
 	{

@@ -4,12 +4,12 @@
 class KICPDGKGGHO;
 namespace RPG::Client { class PlanetFesActiveBuff; }
 
-#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6412F0)
-#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS47_0___SYNCREMOVEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0xE65B0B0)
+#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEFB5010)
+#define RPG_CLIENT_PLANETFESMODULE___C__DISPLAYCLASS47_0___SYNCREMOVEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0xEFCE8B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesModule___c__DisplayClass47_0_TypeDefinitionIndex = 68592;
+	inline static constexpr unsigned int PlanetFesModule___c__DisplayClass47_0_TypeDefinitionIndex = 69784;
 
 	class PlanetFesModule___c__DisplayClass47_0 : public ::System::Object
 	{

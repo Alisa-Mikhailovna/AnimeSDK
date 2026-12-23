@@ -3,7 +3,7 @@
 
 namespace RPGCamera
 {
-	inline static constexpr unsigned int CameraStateMgr_CmdType_TypeDefinitionIndex = 46977;
+	inline static constexpr unsigned int CameraStateMgr_CmdType_TypeDefinitionIndex = 47806;
 
 	enum class CameraStateMgr_CmdType : ::System::Int32
 	{

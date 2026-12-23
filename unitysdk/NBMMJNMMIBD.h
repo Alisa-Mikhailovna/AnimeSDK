@@ -9,11 +9,11 @@ class LEHAHJKOHKP;
 namespace RPG::GameCore { class ChimeraDuelEffectConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NBMMJNMMIBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC363CB0)
-#define NBMMJNMMIBD_GICABFLDIPA_OFFSET UNITYSDK_OFFSET(0xC363790)
-#define NBMMJNMMIBD_OAGDIHGBBOI_OFFSET UNITYSDK_OFFSET(0xC363730)
+#define NBMMJNMMIBD_CTOR_OFFSET UNITYSDK_OFFSET(0xCB47BE0)
+#define NBMMJNMMIBD_GICABFLDIPA_OFFSET UNITYSDK_OFFSET(0xCB476C0)
+#define NBMMJNMMIBD_OAGDIHGBBOI_OFFSET UNITYSDK_OFFSET(0xCB47660)
 
-inline static constexpr unsigned int NBMMJNMMIBD_TypeDefinitionIndex = 80222;
+inline static constexpr unsigned int NBMMJNMMIBD_TypeDefinitionIndex = 81803;
 
 	class NBMMJNMMIBD : public ::LDCOFDFFPBD
 	{

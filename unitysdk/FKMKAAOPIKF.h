@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 class FKMKAAOPIKF;
 namespace System { class String; }
 
-#define FKMKAAOPIKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFD89B0)
-#define FKMKAAOPIKF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFD87F0)
+#define FKMKAAOPIKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE57BD0)
+#define FKMKAAOPIKF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE57A10)
 
-inline static constexpr unsigned int FKMKAAOPIKF_TypeDefinitionIndex = 11694;
+inline static constexpr unsigned int FKMKAAOPIKF_TypeDefinitionIndex = 12057;
 
 	class FKMKAAOPIKF : public ::System::Object
 	{
 	public:
 		::System::String* BLKFELPDINH; // 0x10
-		::System::UInt32 LLGEOLMFMAB; // 0x18
-		::RPG::GameCore::HipplenMiniGameType GMPGDEINODK; // 0x1C
-		::System::UInt32 IHDKMCABFBO; // 0x20
+		::System::UInt32 IHDKMCABFBO; // 0x18
+		::System::UInt32 LLGEOLMFMAB; // 0x1C
+		::RPG::GameCore::HipplenMiniGameType GMPGDEINODK; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FKMKAAOPIKF_CTOR_OFFSET))(this);

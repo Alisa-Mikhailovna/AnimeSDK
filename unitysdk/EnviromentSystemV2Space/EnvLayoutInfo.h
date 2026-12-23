@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define ENVIROMENTSYSTEMV2SPACE_ENVLAYOUTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1654F380)
+#define ENVIROMENTSYSTEMV2SPACE_ENVLAYOUTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x17028F90)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvLayoutInfo_TypeDefinitionIndex = 50481;
+	inline static constexpr unsigned int EnvLayoutInfo_TypeDefinitionIndex = 51338;
 
 	class EnvLayoutInfo : public ::System::Object
 	{

@@ -5,20 +5,20 @@
 class GNHMFIJAGIP;
 namespace System { class Object; }
 
-#define GNHMFIJAGIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7F1940)
-#define GNHMFIJAGIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7F1970)
-#define GNHMFIJAGIP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7F1980)
-#define GNHMFIJAGIP___C___CCTOR_B__23_1_OFFSET UNITYSDK_OFFSET(0x1F7F19D0)
-#define GNHMFIJAGIP___C___CCTOR_B__23_2_OFFSET UNITYSDK_OFFSET(0x1F7F19E0)
+#define GNHMFIJAGIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206C2480)
+#define GNHMFIJAGIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206C24B0)
+#define GNHMFIJAGIP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206C24C0)
+#define GNHMFIJAGIP___C___CCTOR_B__23_1_OFFSET UNITYSDK_OFFSET(0x206C2510)
+#define GNHMFIJAGIP___C___CCTOR_B__23_2_OFFSET UNITYSDK_OFFSET(0x206C2520)
 
-inline static constexpr unsigned int GNHMFIJAGIP___c_TypeDefinitionIndex = 32204;
+inline static constexpr unsigned int GNHMFIJAGIP___c_TypeDefinitionIndex = 32962;
 
 	class GNHMFIJAGIP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A390);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59A0);
 		}
 
 		static ::System::Void _cctor()

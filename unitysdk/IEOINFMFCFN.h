@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class AOFHFKPKKJI;
 
-#define IEOINFMFCFN_CTOR_OFFSET UNITYSDK_OFFSET(0x16E75E50)
+#define IEOINFMFCFN_CTOR_OFFSET UNITYSDK_OFFSET(0x17A008A0)
 
-inline static constexpr unsigned int IEOINFMFCFN_TypeDefinitionIndex = 83376;
+inline static constexpr unsigned int IEOINFMFCFN_TypeDefinitionIndex = 85303;
 
 	class IEOINFMFCFN : public ::System::Object
 	{

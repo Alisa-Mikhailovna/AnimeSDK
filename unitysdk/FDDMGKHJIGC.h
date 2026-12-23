@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeIncomingActionCountDown; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FDDMGKHJIGC_CTOR_OFFSET UNITYSDK_OFFSET(0x165EE670)
-#define FDDMGKHJIGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165EE6A0)
+#define FDDMGKHJIGC_CTOR_OFFSET UNITYSDK_OFFSET(0x171122B0)
+#define FDDMGKHJIGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171122E0)
 
-inline static constexpr unsigned int FDDMGKHJIGC_TypeDefinitionIndex = 55967;
+inline static constexpr unsigned int FDDMGKHJIGC_TypeDefinitionIndex = 57096;
 
 	class FDDMGKHJIGC
 	{

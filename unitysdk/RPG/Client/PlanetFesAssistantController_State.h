@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesAssistantController_State_TypeDefinitionIndex = 68408;
+	inline static constexpr unsigned int PlanetFesAssistantController_State_TypeDefinitionIndex = 69600;
 
 	enum class PlanetFesAssistantController_State : ::System::Int32
 	{

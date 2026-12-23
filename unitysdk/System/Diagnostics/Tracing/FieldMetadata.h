@@ -5,10 +5,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define SYSTEM_DIAGNOSTICS_TRACING_FIELDMETADATA_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D37E920)
-#define SYSTEM_DIAGNOSTICS_TRACING_FIELDMETADATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D37E8E0)
-#define SYSTEM_DIAGNOSTICS_TRACING_FIELDMETADATA_ENCODE_OFFSET UNITYSDK_OFFSET(0x1D37ECA0)
-#define SYSTEM_DIAGNOSTICS_TRACING_FIELDMETADATA_INCREMENTSTRUCTFIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1D37EC30)
+#define SYSTEM_DIAGNOSTICS_TRACING_FIELDMETADATA_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E1BD120)
+#define SYSTEM_DIAGNOSTICS_TRACING_FIELDMETADATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E1BD0E0)
+#define SYSTEM_DIAGNOSTICS_TRACING_FIELDMETADATA_ENCODE_OFFSET UNITYSDK_OFFSET(0x1E1BD4A0)
+#define SYSTEM_DIAGNOSTICS_TRACING_FIELDMETADATA_INCREMENTSTRUCTFIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1E1BD430)
 
 namespace System::Diagnostics::Tracing
 {
@@ -17,10 +17,10 @@ namespace System::Diagnostics::Tracing
 	class FieldMetadata : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Byte>* custom; // 0x10
-		::System::String* name; // 0x18
-		::System::Byte outType; // 0x20
-		::System::Byte inType; // 0x21
+		::System::String* name; // 0x10
+		::Il2CppArray<::System::Byte>* custom; // 0x18
+		::System::Byte inType; // 0x20
+		::System::Byte outType; // 0x21
 		::System::UInt16 fixedCount; // 0x22
 		::System::Int32 nameSize; // 0x24
 		::System::Diagnostics::Tracing::EventFieldTags tags; // 0x28

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayVideoQTEStage_TypeDefinitionIndex = 74945;
+	inline static constexpr unsigned int PlayVideoQTEStage_TypeDefinitionIndex = 76171;
 
 	enum class PlayVideoQTEStage : ::System::Int32
 	{

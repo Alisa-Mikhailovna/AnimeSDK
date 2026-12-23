@@ -6,18 +6,18 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IGPLAOOIBCO_CCTOR_OFFSET UNITYSDK_OFFSET(0x173C8B60)
-#define IGPLAOOIBCO_CTOR_OFFSET UNITYSDK_OFFSET(0x173C8A10)
-#define IGPLAOOIBCO_NLEDGAMJKMG_OFFSET UNITYSDK_OFFSET(0x173C8A20)
+#define IGPLAOOIBCO_CCTOR_OFFSET UNITYSDK_OFFSET(0xBD798B0)
+#define IGPLAOOIBCO_CTOR_OFFSET UNITYSDK_OFFSET(0xBD79730)
+#define IGPLAOOIBCO_NLEDGAMJKMG_OFFSET UNITYSDK_OFFSET(0xBD79740)
 
-inline static constexpr unsigned int IGPLAOOIBCO_TypeDefinitionIndex = 66568;
+inline static constexpr unsigned int IGPLAOOIBCO_TypeDefinitionIndex = 67760;
 
 	class IGPLAOOIBCO : public ::System::Object
 	{
 	public:
 		static ::IGPLAOOIBCO** StaticGet_FMJPMFEDIJL()
 		{
-			return (::IGPLAOOIBCO**)UnitySDK::FromName("", "IGPLAOOIBCO")->GetStaticField(0x11CE0);
+			return (::IGPLAOOIBCO**)UnitySDK::FromName("", "IGPLAOOIBCO")->GetStaticField(0x20060);
 		}
 
 		::System::Void _ctor()

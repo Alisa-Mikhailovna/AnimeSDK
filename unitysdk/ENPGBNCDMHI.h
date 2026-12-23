@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvMonsterForbidSelect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ENPGBNCDMHI_CTOR_OFFSET UNITYSDK_OFFSET(0x164C7B20)
-#define ENPGBNCDMHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164C7B50)
+#define ENPGBNCDMHI_CTOR_OFFSET UNITYSDK_OFFSET(0x16F90CB0)
+#define ENPGBNCDMHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F90CE0)
 
-inline static constexpr unsigned int ENPGBNCDMHI_TypeDefinitionIndex = 59117;
+inline static constexpr unsigned int ENPGBNCDMHI_TypeDefinitionIndex = 60249;
 
 	class ENPGBNCDMHI
 	{

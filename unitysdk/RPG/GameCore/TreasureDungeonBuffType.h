@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TreasureDungeonBuffType_TypeDefinitionIndex = 12585;
+	inline static constexpr unsigned int TreasureDungeonBuffType_TypeDefinitionIndex = 12950;
 
 	enum class TreasureDungeonBuffType : ::System::Int32
 	{

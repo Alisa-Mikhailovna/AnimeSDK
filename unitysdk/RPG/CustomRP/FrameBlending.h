@@ -4,19 +4,19 @@
 namespace RPG::CustomRP { class FrameBlending_IFrameBlendingEndOP; }
 namespace UnityEngine { class RenderTexture; }
 
-#define RPG_CUSTOMRP_FRAMEBLENDING_ENDBLENDING_OFFSET UNITYSDK_OFFSET(0x1DDD7A30)
-#define RPG_CUSTOMRP_FRAMEBLENDING_STARTBLENDING_OFFSET UNITYSDK_OFFSET(0x1DDD79E0)
+#define RPG_CUSTOMRP_FRAMEBLENDING_ENDBLENDING_OFFSET UNITYSDK_OFFSET(0x1EC3F740)
+#define RPG_CUSTOMRP_FRAMEBLENDING_STARTBLENDING_OFFSET UNITYSDK_OFFSET(0x1EC3F6F0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int FrameBlending_TypeDefinitionIndex = 38535;
+	inline static constexpr unsigned int FrameBlending_TypeDefinitionIndex = 39195;
 
 	class FrameBlending : public ::System::Object
 	{
 	public:
 		static ::RPG::CustomRP::FrameBlending_IFrameBlendingEndOP** StaticGet__Op()
 		{
-			return (::RPG::CustomRP::FrameBlending_IFrameBlendingEndOP**)UnitySDK::FromName("RPG.CustomRP", "FrameBlending")->GetStaticField(0x2A4D0);
+			return (::RPG::CustomRP::FrameBlending_IFrameBlendingEndOP**)UnitySDK::FromName("RPG.CustomRP", "FrameBlending")->GetStaticField(0x2400);
 		}
 
 		static ::System::Void StartBlending(::UnityEngine::RenderTexture* a1, ::System::Single a2, ::System::Single a3, ::RPG::CustomRP::FrameBlending_IFrameBlendingEndOP* a4)

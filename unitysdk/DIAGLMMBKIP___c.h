@@ -4,18 +4,18 @@
 class DIAGLMMBKIP;
 namespace System { class Object; }
 
-#define DIAGLMMBKIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F496720)
-#define DIAGLMMBKIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F496760)
-#define DIAGLMMBKIP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F496770)
+#define DIAGLMMBKIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20364470)
+#define DIAGLMMBKIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203644B0)
+#define DIAGLMMBKIP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x203644C0)
 
-inline static constexpr unsigned int DIAGLMMBKIP___c_TypeDefinitionIndex = 35392;
+inline static constexpr unsigned int DIAGLMMBKIP___c_TypeDefinitionIndex = 36150;
 
 	class DIAGLMMBKIP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x313B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BE30);
 		}
 
 		static ::System::Void _cctor()

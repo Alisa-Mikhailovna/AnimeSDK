@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StackCrazyAIBehavior; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KFFPNOBMODN_CTOR_OFFSET UNITYSDK_OFFSET(0xBC261B0)
-#define KFFPNOBMODN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC261E0)
+#define KFFPNOBMODN_CTOR_OFFSET UNITYSDK_OFFSET(0xC312280)
+#define KFFPNOBMODN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3122B0)
 
-inline static constexpr unsigned int KFFPNOBMODN_TypeDefinitionIndex = 56837;
+inline static constexpr unsigned int KFFPNOBMODN_TypeDefinitionIndex = 57966;
 
 	class KFFPNOBMODN
 	{

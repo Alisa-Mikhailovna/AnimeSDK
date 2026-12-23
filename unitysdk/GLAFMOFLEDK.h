@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchAbilityGroup; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GLAFMOFLEDK_CTOR_OFFSET UNITYSDK_OFFSET(0x169E5DF0)
-#define GLAFMOFLEDK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x169E5E40)
+#define GLAFMOFLEDK_CTOR_OFFSET UNITYSDK_OFFSET(0x17547640)
+#define GLAFMOFLEDK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17547690)
 
-inline static constexpr unsigned int GLAFMOFLEDK_TypeDefinitionIndex = 60492;
+inline static constexpr unsigned int GLAFMOFLEDK_TypeDefinitionIndex = 61628;
 
 	class GLAFMOFLEDK
 	{

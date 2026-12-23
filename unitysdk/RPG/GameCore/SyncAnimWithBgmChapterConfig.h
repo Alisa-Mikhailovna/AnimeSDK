@@ -6,12 +6,12 @@ namespace RPG::GameCore { class SyncAnimWithBgmChapterConfig; }
 namespace RPG::GameCore { class SyncAnimWithBgmPhaseConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SYNCANIMWITHBGMCHAPTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFF490)
-#define RPG_GAMECORE_SYNCANIMWITHBGMCHAPTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDFF2F0)
+#define RPG_GAMECORE_SYNCANIMWITHBGMCHAPTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA90B0)
+#define RPG_GAMECORE_SYNCANIMWITHBGMCHAPTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCA8F10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SyncAnimWithBgmChapterConfig_TypeDefinitionIndex = 22801;
+	inline static constexpr unsigned int SyncAnimWithBgmChapterConfig_TypeDefinitionIndex = 23448;
 
 	class SyncAnimWithBgmChapterConfig : public ::RPG::GameCore::JsonConfig
 	{

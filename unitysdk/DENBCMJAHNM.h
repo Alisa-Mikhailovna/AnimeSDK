@@ -3,10 +3,10 @@
 class PLMHECGLFFM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DENBCMJAHNM_CTOR_OFFSET UNITYSDK_OFFSET(0xF17DB30)
-#define DENBCMJAHNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF17DB60)
+#define DENBCMJAHNM_CTOR_OFFSET UNITYSDK_OFFSET(0xFE09180)
+#define DENBCMJAHNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE091B0)
 
-inline static constexpr unsigned int DENBCMJAHNM_TypeDefinitionIndex = 53417;
+inline static constexpr unsigned int DENBCMJAHNM_TypeDefinitionIndex = 54530;
 
 	class DENBCMJAHNM
 	{

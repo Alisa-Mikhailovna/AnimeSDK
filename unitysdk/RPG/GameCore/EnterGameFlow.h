@@ -8,13 +8,13 @@ namespace RPG::GameCore { class EnterGameFlow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ENTERGAMEFLOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8821B0)
-#define RPG_GAMECORE_ENTERGAMEFLOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8821C0)
-#define RPG_GAMECORE_ENTERGAMEFLOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E882180)
+#define RPG_GAMECORE_ENTERGAMEFLOW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F717360)
+#define RPG_GAMECORE_ENTERGAMEFLOW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F717370)
+#define RPG_GAMECORE_ENTERGAMEFLOW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F717330)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnterGameFlow_TypeDefinitionIndex = 24520;
+	inline static constexpr unsigned int EnterGameFlow_TypeDefinitionIndex = 25170;
 
 	class EnterGameFlow : public ::RPG::GameCore::TaskConfig
 	{

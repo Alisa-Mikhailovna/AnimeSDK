@@ -3,7 +3,7 @@
 
 namespace RPG::Client::SkinnedGPUParticles
 {
-	inline static constexpr unsigned int SkinnedGPUParticlesBehavior_MotionHandleMode_TypeDefinitionIndex = 75824;
+	inline static constexpr unsigned int SkinnedGPUParticlesBehavior_MotionHandleMode_TypeDefinitionIndex = 77055;
 
 	enum class SkinnedGPUParticlesBehavior_MotionHandleMode : ::System::Int32
 	{

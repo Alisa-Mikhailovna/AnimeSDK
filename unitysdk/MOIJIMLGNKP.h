@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByIsNPCControlled; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOIJIMLGNKP_CTOR_OFFSET UNITYSDK_OFFSET(0xC2EB7B0)
-#define MOIJIMLGNKP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2EB7E0)
+#define MOIJIMLGNKP_CTOR_OFFSET UNITYSDK_OFFSET(0xCA881E0)
+#define MOIJIMLGNKP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCA88210)
 
-inline static constexpr unsigned int MOIJIMLGNKP_TypeDefinitionIndex = 55632;
+inline static constexpr unsigned int MOIJIMLGNKP_TypeDefinitionIndex = 56761;
 
 	class MOIJIMLGNKP
 	{

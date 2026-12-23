@@ -8,28 +8,28 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityHotVersionStatRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYHOTVERSIONSTATROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5790F0)
-#define RPG_GAMECORE_ACTIVITYHOTVERSIONSTATROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E578BD0)
+#define RPG_GAMECORE_ACTIVITYHOTVERSIONSTATROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F413B20)
+#define RPG_GAMECORE_ACTIVITYHOTVERSIONSTATROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F413600)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHotVersionStatRow_TypeDefinitionIndex = 11734;
+	inline static constexpr unsigned int ActivityHotVersionStatRow_TypeDefinitionIndex = 12097;
 
 	class ActivityHotVersionStatRow : public ::System::Object
 	{
 	public:
-		::System::String* ImagePath; // 0x10
-		::Il2CppArray<::System::UInt32>* ParamList; // 0x18
-		::System::UInt32 ID; // 0x20
+		::Il2CppArray<::System::UInt32>* ParamList; // 0x10
+		::System::String* ImagePath; // 0x18
+		::System::UInt32 GotoID; // 0x20
 		::RPG::GameCore::ActivityHotTagType Tag; // 0x24
-		::System::UInt32 GotoID; // 0x28
-		::System::UInt32 ActivityID; // 0x2C
-		::RPG::Client::TextID Name; // 0x30
-		::RPG::Client::TextID TimeDes; // 0x40
-		::RPG::Client::TextID DesName; // 0x50
-		::RPG::Client::TextID ItemDes; // 0x60
-		::System::Int32 SortWeight; // 0x70
-		::RPG::GameCore::ActivityHotVersionType Type; // 0x74
+		::RPG::Client::TextID DesName; // 0x28
+		::RPG::GameCore::ActivityHotVersionType Type; // 0x38
+		::System::UInt32 ID; // 0x3C
+		::RPG::Client::TextID ItemDes; // 0x40
+		::RPG::Client::TextID Name; // 0x50
+		::System::UInt32 ActivityID; // 0x60
+		::System::Int32 SortWeight; // 0x64
+		::RPG::Client::TextID TimeDes; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYHOTVERSIONSTATROW_CTOR_OFFSET))(this);

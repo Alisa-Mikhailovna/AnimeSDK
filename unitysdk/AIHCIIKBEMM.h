@@ -8,33 +8,33 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define AIHCIIKBEMM_CCTOR_OFFSET UNITYSDK_OFFSET(0xF163D70)
-#define AIHCIIKBEMM_CTOR_OFFSET UNITYSDK_OFFSET(0xF163590)
-#define AIHCIIKBEMM_GPBHFGKIDHJ_OFFSET UNITYSDK_OFFSET(0xF163790)
-#define AIHCIIKBEMM_NDDBJDEFEGO_OFFSET UNITYSDK_OFFSET(0xF1633E0)
-#define AIHCIIKBEMM_ODIFMOOCFEP_OFFSET UNITYSDK_OFFSET(0xF163A10)
+#define AIHCIIKBEMM_CCTOR_OFFSET UNITYSDK_OFFSET(0x12A2AB80)
+#define AIHCIIKBEMM_CTOR_OFFSET UNITYSDK_OFFSET(0x12A2A3A0)
+#define AIHCIIKBEMM_GPBHFGKIDHJ_OFFSET UNITYSDK_OFFSET(0x12A2A5A0)
+#define AIHCIIKBEMM_NDDBJDEFEGO_OFFSET UNITYSDK_OFFSET(0x12A2A1F0)
+#define AIHCIIKBEMM_ODIFMOOCFEP_OFFSET UNITYSDK_OFFSET(0x12A2A820)
 
-inline static constexpr unsigned int AIHCIIKBEMM_TypeDefinitionIndex = 57116;
+inline static constexpr unsigned int AIHCIIKBEMM_TypeDefinitionIndex = 58247;
 
 	class AIHCIIKBEMM : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Collections::Generic::Queue_1<::GELIALJDFBL*>*>* MFGMNHOKADJ; // 0x10
-		::System::Collections::Generic::HashSet_1<::GELIALJDFBL*>* CHIPJCHGJGC; // 0x18
+		::System::Collections::Generic::HashSet_1<::GELIALJDFBL*>* CHIPJCHGJGC; // 0x10
+		::Il2CppArray<::System::Collections::Generic::Queue_1<::GELIALJDFBL*>*>* MFGMNHOKADJ; // 0x18
 		::System::Int32 BLGCIEBLPCD; // 0x20
-		static ::Il2CppArray<::System::Collections::Generic::HashSet_1<::System::Type*>*>** StaticGet_JBGOKIGOHGD()
+		static ::Il2CppArray<::System::Type*>** StaticGet_EPDJCKDFDIH()
 		{
-			return (::Il2CppArray<::System::Collections::Generic::HashSet_1<::System::Type*>*>**)UnitySDK::FromName("", "AIHCIIKBEMM")->GetStaticField(0x54240);
+			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("", "AIHCIIKBEMM")->GetStaticField(0x2CE90);
 		}
 
 		static ::Il2CppArray<::System::Type*>** StaticGet_PPFOICKAIKM()
 		{
-			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("", "AIHCIIKBEMM")->GetStaticField(0x54248);
+			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("", "AIHCIIKBEMM")->GetStaticField(0x2CE98);
 		}
 
-		static ::Il2CppArray<::System::Type*>** StaticGet_EPDJCKDFDIH()
+		static ::Il2CppArray<::System::Collections::Generic::HashSet_1<::System::Type*>*>** StaticGet_JBGOKIGOHGD()
 		{
-			return (::Il2CppArray<::System::Type*>**)UnitySDK::FromName("", "AIHCIIKBEMM")->GetStaticField(0x54250);
+			return (::Il2CppArray<::System::Collections::Generic::HashSet_1<::System::Type*>*>**)UnitySDK::FromName("", "AIHCIIKBEMM")->GetStaticField(0x2CEA0);
 		}
 
 		::System::Void _ctor(::System::Int32 a1)

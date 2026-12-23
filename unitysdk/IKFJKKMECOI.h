@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetMonsterHUDVisibleType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IKFJKKMECOI_CTOR_OFFSET UNITYSDK_OFFSET(0x1745A640)
-#define IKFJKKMECOI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1745A670)
+#define IKFJKKMECOI_CTOR_OFFSET UNITYSDK_OFFSET(0xBE2C480)
+#define IKFJKKMECOI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE2C4B0)
 
-inline static constexpr unsigned int IKFJKKMECOI_TypeDefinitionIndex = 56737;
+inline static constexpr unsigned int IKFJKKMECOI_TypeDefinitionIndex = 57866;
 
 	class IKFJKKMECOI
 	{

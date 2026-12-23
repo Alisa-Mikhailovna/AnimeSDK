@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvMarkAsTauntProxy; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKJGCCLNGEP_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEC9A0)
-#define PKJGCCLNGEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBEC9D0)
+#define PKJGCCLNGEP_CTOR_OFFSET UNITYSDK_OFFSET(0xD4122E0)
+#define PKJGCCLNGEP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD412310)
 
-inline static constexpr unsigned int PKJGCCLNGEP_TypeDefinitionIndex = 53503;
+inline static constexpr unsigned int PKJGCCLNGEP_TypeDefinitionIndex = 54616;
 
 	class PKJGCCLNGEP
 	{

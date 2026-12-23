@@ -8,15 +8,15 @@
 namespace System { class Object; }
 namespace UnityEngine::UIElements::StyleSheets { class InheritedStylesData; }
 
-#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0x20771810)
-#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x20771270)
-#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20771670)
-#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_EQUALS_OFFSET UNITYSDK_OFFSET(0x20771510)
-#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x207716F0)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0x21668680)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x216680E0)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x216684E0)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_EQUALS_OFFSET UNITYSDK_OFFSET(0x21668380)
+#define UNITYENGINE_UIELEMENTS_STYLESHEETS_INHERITEDSTYLESDATA_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x21668560)
 
 namespace UnityEngine::UIElements::StyleSheets
 {
-	inline static constexpr unsigned int InheritedStylesData_TypeDefinitionIndex = 6018;
+	inline static constexpr unsigned int InheritedStylesData_TypeDefinitionIndex = 6031;
 
 	class InheritedStylesData : public ::System::Object
 	{
@@ -30,7 +30,7 @@ namespace UnityEngine::UIElements::StyleSheets
 		::UnityEngine::UIElements::StyleInt whiteSpace; // 0x74
 		static ::UnityEngine::UIElements::StyleSheets::InheritedStylesData** StaticGet_none()
 		{
-			return (::UnityEngine::UIElements::StyleSheets::InheritedStylesData**)UnitySDK::FromName("UnityEngine.UIElements.StyleSheets", "InheritedStylesData")->GetStaticField(0x28710);
+			return (::UnityEngine::UIElements::StyleSheets::InheritedStylesData**)UnitySDK::FromName("UnityEngine.UIElements.StyleSheets", "InheritedStylesData")->GetStaticField(0x1FEF0);
 		}
 
 		::System::Void _ctor()

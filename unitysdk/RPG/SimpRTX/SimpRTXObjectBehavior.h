@@ -1,0 +1,78 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/KHEFLMCICBH.h"
+#include "unitysdk/RPG/Client/TABehaviorBase.h"
+namespace RPG::SimpRTX { class SimpRTXObjectMonoPlugin; }
+
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_BKJGMFOKKKN_OFFSET UNITYSDK_OFFSET(0xFD1EC00)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_CEDEBBLNBBL_OFFSET UNITYSDK_OFFSET(0xFD1F2A0)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xFD1F520)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_GET__OWNERMONOPLUGIN_OFFSET UNITYSDK_OFFSET(0xFD1F390)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_GNCJAGHKEPO_OFFSET UNITYSDK_OFFSET(0xFD1EF90)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xFD1EAF0)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xFD1EF20)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_MGKOBPHBJOI_OFFSET UNITYSDK_OFFSET(0xFD1F240)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xFD1EB90)
+#define RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_TICK_OFFSET UNITYSDK_OFFSET(0xFD1F0B0)
+
+namespace RPG::SimpRTX
+{
+	inline static constexpr unsigned int SimpRTXObjectBehavior_TypeDefinitionIndex = 53968;
+
+	class SimpRTXObjectBehavior : public ::RPG::Client::TABehaviorBase
+	{
+	public:
+		::KHEFLMCICBH _Instance; // 0x38
+		::System::Int32 _LastInitializationCount; // 0x40
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_CTOR_OFFSET))(this);
+		}
+
+		::System::Void KPJGDHLENIP()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_KPJGDHLENIP_OFFSET))(this);
+		}
+
+		::System::Void PCNAKDOLCCD()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_PCNAKDOLCCD_OFFSET))(this);
+		}
+
+		::System::Void MFCDKJIHDEH()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_MFCDKJIHDEH_OFFSET))(this);
+		}
+
+		::System::Void Tick(::System::Single a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Single))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_TICK_OFFSET))(this, a1);
+		}
+
+		::System::Void MGKOBPHBJOI()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_MGKOBPHBJOI_OFFSET))(this);
+		}
+
+		::System::Void CEDEBBLNBBL()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_CEDEBBLNBBL_OFFSET))(this);
+		}
+
+		::System::Void BKJGMFOKKKN()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_BKJGMFOKKKN_OFFSET))(this);
+		}
+
+		::System::Void GNCJAGHKEPO()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_GNCJAGHKEPO_OFFSET))(this);
+		}
+
+		::RPG::SimpRTX::SimpRTXObjectMonoPlugin* get__OwnerMonoPlugin()
+		{
+			return ((::RPG::SimpRTX::SimpRTXObjectMonoPlugin*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_SIMPRTX_SIMPRTXOBJECTBEHAVIOR_GET__OWNERMONOPLUGIN_OFFSET))(this);
+		}
+
+	};
+}

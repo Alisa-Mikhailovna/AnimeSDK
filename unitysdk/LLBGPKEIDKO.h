@@ -7,12 +7,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LLBGPKEIDKO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABC330)
-#define LLBGPKEIDKO_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DABC5D0)
-#define LLBGPKEIDKO_FILTER_OFFSET UNITYSDK_OFFSET(0x1DABC4D0)
-#define LLBGPKEIDKO_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1DABC3B0)
+#define LLBGPKEIDKO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90C560)
+#define LLBGPKEIDKO_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E90C800)
+#define LLBGPKEIDKO_FILTER_OFFSET UNITYSDK_OFFSET(0x1E90C700)
+#define LLBGPKEIDKO_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1E90C5E0)
 
-inline static constexpr unsigned int LLBGPKEIDKO_TypeDefinitionIndex = 43856;
+inline static constexpr unsigned int LLBGPKEIDKO_TypeDefinitionIndex = 44514;
 
 	class LLBGPKEIDKO
 	{

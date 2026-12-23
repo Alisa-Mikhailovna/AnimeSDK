@@ -4,41 +4,41 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CF90060)
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF90050)
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETAUTHTICKETFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1CF8F170)
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETCMDLINEMAP_OFFSET UNITYSDK_OFFSET(0x1CF8F3B0)
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1CF8FFA0)
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETDEEPLINKFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1CF8FDF0)
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETSTORAGETYPEFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1CF8FC40)
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETTHIRDPARTYFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1CF8FA00)
-#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETTRACEIDFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1CF8F7C0)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDB1240)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDB1230)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETAUTHTICKETFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1DDB0350)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETCMDLINEMAP_OFFSET UNITYSDK_OFFSET(0x1DDB0590)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1DDB1180)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETDEEPLINKFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1DDB0FD0)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETSTORAGETYPEFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1DDB0E20)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETTHIRDPARTYFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1DDB0BE0)
+#define MIHOYO_SDK_WIN_WINDOWSUTILS_GETTRACEIDFROMCOMMANDLINE_OFFSET UNITYSDK_OFFSET(0x1DDB09A0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int WindowsUtils_TypeDefinitionIndex = 9495;
+	inline static constexpr unsigned int WindowsUtils_TypeDefinitionIndex = 9610;
 
 	class WindowsUtils : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_LOGIN_STORAGE_SESSION_TYPE()
-		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK.Win", "WindowsUtils")->GetStaticField(0x29D60);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_commandLineArgs()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "WindowsUtils")->GetStaticField(0x29D68);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "WindowsUtils")->GetStaticField(0x20DE0);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_cmdLineMap()
+		static ::System::String** StaticGet_LOGIN_STORAGE_SESSION_TYPE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "WindowsUtils")->GetStaticField(0x29D70);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK.Win", "WindowsUtils")->GetStaticField(0x20DE8);
 		}
 
 		static ::System::String** StaticGet_LOGIN_STORAGE_LOCAL_TYPE()
 		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK.Win", "WindowsUtils")->GetStaticField(0x29D78);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK.Win", "WindowsUtils")->GetStaticField(0x20DF0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_cmdLineMap()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "WindowsUtils")->GetStaticField(0x20DF8);
 		}
 
 		// static const ::System::String* LOGIN_AUTH_TICKET_KEY; // 0x0

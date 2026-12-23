@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int IChimeraDuelMainPuzzleStateMachine_TypeDefinitionIndex = 81041;
+	inline static constexpr unsigned int IChimeraDuelMainPuzzleStateMachine_TypeDefinitionIndex = 82946;
 
 	class IChimeraDuelMainPuzzleStateMachine
 	{

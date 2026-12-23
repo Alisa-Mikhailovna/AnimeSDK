@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByTotalHPFromMonsterID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GPBAJONNLLN_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC3220)
-#define GPBAJONNLLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AC3300)
+#define GPBAJONNLLN_CTOR_OFFSET UNITYSDK_OFFSET(0x175EB3A0)
+#define GPBAJONNLLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175EB480)
 
-inline static constexpr unsigned int GPBAJONNLLN_TypeDefinitionIndex = 56662;
+inline static constexpr unsigned int GPBAJONNLLN_TypeDefinitionIndex = 57791;
 
 	class GPBAJONNLLN
 	{

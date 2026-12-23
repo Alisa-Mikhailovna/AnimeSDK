@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BAMLBDMAJJC_TypeDefinitionIndex = 63606;
+inline static constexpr unsigned int BAMLBDMAJJC_TypeDefinitionIndex = 64783;
 
 	struct alignas(4) BAMLBDMAJJC
 	{

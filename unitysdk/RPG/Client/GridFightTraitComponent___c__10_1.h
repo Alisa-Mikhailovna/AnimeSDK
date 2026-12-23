@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitComponent___c__10_1_TypeDefinitionIndex = 67332;
+	inline static constexpr unsigned int GridFightTraitComponent___c__10_1_TypeDefinitionIndex = 68524;
 
 	template <typename T>
 	class GridFightTraitComponent___c__10_1 : public ::System::Object

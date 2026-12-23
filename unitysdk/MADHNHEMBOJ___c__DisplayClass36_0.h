@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ShowAttackTimeParam; }
 
-#define MADHNHEMBOJ___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0A8D10)
-#define MADHNHEMBOJ___C__DISPLAYCLASS36_0___ONUPDATEATTACKTIME_B__0_OFFSET UNITYSDK_OFFSET(0xC0ACAB0)
+#define MADHNHEMBOJ___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC85F970)
+#define MADHNHEMBOJ___C__DISPLAYCLASS36_0___ONUPDATEATTACKTIME_B__0_OFFSET UNITYSDK_OFFSET(0xC863700)
 
-inline static constexpr unsigned int MADHNHEMBOJ___c__DisplayClass36_0_TypeDefinitionIndex = 73190;
+inline static constexpr unsigned int MADHNHEMBOJ___c__DisplayClass36_0_TypeDefinitionIndex = 74401;
 
 	class MADHNHEMBOJ___c__DisplayClass36_0 : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class AJDPPONBABG;
 namespace System { class Object; }
 
-#define AJDPPONBABG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F67C520)
-#define AJDPPONBABG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F67C560)
-#define AJDPPONBABG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F67C570)
+#define AJDPPONBABG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20546BE0)
+#define AJDPPONBABG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20546C20)
+#define AJDPPONBABG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20546C30)
 
-inline static constexpr unsigned int AJDPPONBABG___c_TypeDefinitionIndex = 36054;
+inline static constexpr unsigned int AJDPPONBABG___c_TypeDefinitionIndex = 36812;
 
 	class AJDPPONBABG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D9A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BD10);
 		}
 
 		static ::System::Void _cctor()

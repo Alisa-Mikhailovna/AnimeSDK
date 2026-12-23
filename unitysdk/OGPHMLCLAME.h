@@ -3,10 +3,10 @@
 class HFBIPMKIEFP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OGPHMLCLAME_CTOR_OFFSET UNITYSDK_OFFSET(0xC7188F0)
-#define OGPHMLCLAME_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC718920)
+#define OGPHMLCLAME_CTOR_OFFSET UNITYSDK_OFFSET(0xCF42400)
+#define OGPHMLCLAME_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF42430)
 
-inline static constexpr unsigned int OGPHMLCLAME_TypeDefinitionIndex = 59958;
+inline static constexpr unsigned int OGPHMLCLAME_TypeDefinitionIndex = 61094;
 
 	class OGPHMLCLAME
 	{

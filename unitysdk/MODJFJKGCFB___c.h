@@ -5,53 +5,53 @@ class HKAJMEMCBLC;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MODJFJKGCFB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC2E7F80)
-#define MODJFJKGCFB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E7FB0)
-#define MODJFJKGCFB___C__GETACQUIRED_B__5_0_OFFSET UNITYSDK_OFFSET(0xC2E7FC0)
-#define MODJFJKGCFB___C__GETCOLLECTABLECARDIDS_B__7_0_OFFSET UNITYSDK_OFFSET(0xC2E7FE0)
-#define MODJFJKGCFB___C__GETCOLLECTABLECARDIDS_B__7_1_OFFSET UNITYSDK_OFFSET(0xC2E8000)
-#define MODJFJKGCFB___C__GET_ACQUIREDCOLLECTABLECOUNT_B__15_0_OFFSET UNITYSDK_OFFSET(0xC2E8060)
-#define MODJFJKGCFB___C__GET_ACQUIREDCOUNT_B__11_0_OFFSET UNITYSDK_OFFSET(0xC2E8020)
-#define MODJFJKGCFB___C__GET_COLLECTABLECOUNT_B__13_0_OFFSET UNITYSDK_OFFSET(0xC2E8040)
+#define MODJFJKGCFB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCA7F690)
+#define MODJFJKGCFB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7F6C0)
+#define MODJFJKGCFB___C__GETACQUIRED_B__5_0_OFFSET UNITYSDK_OFFSET(0xCA7F6D0)
+#define MODJFJKGCFB___C__GETCOLLECTABLECARDIDS_B__7_0_OFFSET UNITYSDK_OFFSET(0xCA7F6F0)
+#define MODJFJKGCFB___C__GETCOLLECTABLECARDIDS_B__7_1_OFFSET UNITYSDK_OFFSET(0xCA7F710)
+#define MODJFJKGCFB___C__GET_ACQUIREDCOLLECTABLECOUNT_B__15_0_OFFSET UNITYSDK_OFFSET(0xCA7F770)
+#define MODJFJKGCFB___C__GET_ACQUIREDCOUNT_B__11_0_OFFSET UNITYSDK_OFFSET(0xCA7F730)
+#define MODJFJKGCFB___C__GET_COLLECTABLECOUNT_B__13_0_OFFSET UNITYSDK_OFFSET(0xCA7F750)
 
-inline static constexpr unsigned int MODJFJKGCFB___c_TypeDefinitionIndex = 83874;
+inline static constexpr unsigned int MODJFJKGCFB___c_TypeDefinitionIndex = 85801;
 
 	class MODJFJKGCFB___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>** StaticGet___9__15_0()
-		{
-			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFE70);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFE78);
-		}
-
 		static ::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFE80);
-		}
-
-		static ::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>** StaticGet___9__11_0()
-		{
-			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFE88);
-		}
-
-		static ::System::Func_2<::HKAJMEMCBLC*, ::System::UInt32>** StaticGet___9__7_1()
-		{
-			return (::System::Func_2<::HKAJMEMCBLC*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFE90);
+			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11640);
 		}
 
 		static ::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFE98);
+			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11648);
 		}
 
 		static ::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>** StaticGet___9__7_0()
 		{
-			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFEA0);
+			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11650);
+		}
+
+		static ::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>** StaticGet___9__11_0()
+		{
+			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11658);
+		}
+
+		static ::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>** StaticGet___9__15_0()
+		{
+			return (::System::Func_2<::HKAJMEMCBLC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11660);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11668);
+		}
+
+		static ::System::Func_2<::HKAJMEMCBLC*, ::System::UInt32>** StaticGet___9__7_1()
+		{
+			return (::System::Func_2<::HKAJMEMCBLC*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11670);
 		}
 
 		static ::System::Void _cctor()

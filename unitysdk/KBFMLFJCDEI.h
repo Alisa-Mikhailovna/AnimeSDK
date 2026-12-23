@@ -6,18 +6,18 @@ class KBFMLFJCDEI;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define KBFMLFJCDEI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E250360)
-#define KBFMLFJCDEI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E250410)
-#define KBFMLFJCDEI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E250280)
+#define KBFMLFJCDEI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0DBFE0)
+#define KBFMLFJCDEI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F0DC090)
+#define KBFMLFJCDEI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F0DBF00)
 
-inline static constexpr unsigned int KBFMLFJCDEI_TypeDefinitionIndex = 23598;
+inline static constexpr unsigned int KBFMLFJCDEI_TypeDefinitionIndex = 24246;
 
 	class KBFMLFJCDEI : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::DynamicFloat* FBDCAKFILLA; // 0x18
-		::RPG::GameCore::DynamicFloat* PPFJEOOPFMM; // 0x20
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::RPG::GameCore::DynamicFloat* PPFJEOOPFMM; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KBFMLFJCDEI_CTOR_OFFSET))(this);

@@ -8,35 +8,35 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NOEOAMBCKHB_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D7A70)
-#define NOEOAMBCKHB_FBBEEOPNMHM_OFFSET UNITYSDK_OFFSET(0xC5D7610)
-#define NOEOAMBCKHB_FNACDFOALAJ_OFFSET UNITYSDK_OFFSET(0xC5D71B0)
-#define NOEOAMBCKHB_GET_BASE_OFFSET UNITYSDK_OFFSET(0xC5D70D0)
-#define NOEOAMBCKHB_GET_DECORATION_OFFSET UNITYSDK_OFFSET(0xC5D7110)
-#define NOEOAMBCKHB_GET_DISHID_OFFSET UNITYSDK_OFFSET(0xC5D70B0)
-#define NOEOAMBCKHB_GET_FILLINGS_OFFSET UNITYSDK_OFFSET(0xC5D70F0)
-#define NOEOAMBCKHB_GET_ISORDERED_OFFSET UNITYSDK_OFFSET(0xC5D7130)
-#define NOEOAMBCKHB_HDMPODFMCNF_OFFSET UNITYSDK_OFFSET(0xC5D7150)
-#define NOEOAMBCKHB_LPIDPFJNBCO_OFFSET UNITYSDK_OFFSET(0xC5D75B0)
-#define NOEOAMBCKHB_SET_BASE_OFFSET UNITYSDK_OFFSET(0xC5D70E0)
-#define NOEOAMBCKHB_SET_DECORATION_OFFSET UNITYSDK_OFFSET(0xC5D7120)
-#define NOEOAMBCKHB_SET_DISHID_OFFSET UNITYSDK_OFFSET(0xC5D70C0)
-#define NOEOAMBCKHB_SET_FILLINGS_OFFSET UNITYSDK_OFFSET(0xC5D7100)
-#define NOEOAMBCKHB_SET_ISORDERED_OFFSET UNITYSDK_OFFSET(0xC5D7140)
+#define NOEOAMBCKHB_CTOR_OFFSET UNITYSDK_OFFSET(0xCD93AC0)
+#define NOEOAMBCKHB_FBBEEOPNMHM_OFFSET UNITYSDK_OFFSET(0xCD93660)
+#define NOEOAMBCKHB_FNACDFOALAJ_OFFSET UNITYSDK_OFFSET(0xCD93200)
+#define NOEOAMBCKHB_GET_BASE_OFFSET UNITYSDK_OFFSET(0xCD93120)
+#define NOEOAMBCKHB_GET_DECORATION_OFFSET UNITYSDK_OFFSET(0xCD93160)
+#define NOEOAMBCKHB_GET_DISHID_OFFSET UNITYSDK_OFFSET(0xCD93100)
+#define NOEOAMBCKHB_GET_FILLINGS_OFFSET UNITYSDK_OFFSET(0xCD93140)
+#define NOEOAMBCKHB_GET_ISORDERED_OFFSET UNITYSDK_OFFSET(0xCD93180)
+#define NOEOAMBCKHB_HDMPODFMCNF_OFFSET UNITYSDK_OFFSET(0xCD931A0)
+#define NOEOAMBCKHB_LPIDPFJNBCO_OFFSET UNITYSDK_OFFSET(0xCD93600)
+#define NOEOAMBCKHB_SET_BASE_OFFSET UNITYSDK_OFFSET(0xCD93130)
+#define NOEOAMBCKHB_SET_DECORATION_OFFSET UNITYSDK_OFFSET(0xCD93170)
+#define NOEOAMBCKHB_SET_DISHID_OFFSET UNITYSDK_OFFSET(0xCD93110)
+#define NOEOAMBCKHB_SET_FILLINGS_OFFSET UNITYSDK_OFFSET(0xCD93150)
+#define NOEOAMBCKHB_SET_ISORDERED_OFFSET UNITYSDK_OFFSET(0xCD93190)
 
-inline static constexpr unsigned int NOEOAMBCKHB_TypeDefinitionIndex = 79863;
+inline static constexpr unsigned int NOEOAMBCKHB_TypeDefinitionIndex = 81444;
 
 	class NOEOAMBCKHB : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::GameCore::IngredientKind>* HFOFIODMFGB; // 0x10
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::IngredientKind, ::System::Int32>* PLFLIAMCCKB; // 0x18
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::IngredientKind, ::System::Int32>* PLFLIAMCCKB; // 0x10
+		::System::Collections::Generic::List_1<::RPG::GameCore::IngredientKind>* HFOFIODMFGB; // 0x18
 		::System::Collections::Generic::IReadOnlyList_1<::GDGNGFLEPIM>* _Fillings_k__BackingField; // 0x20
-		::System::UInt32 _DishID_k__BackingField; // 0x28
-		::RPG::GameCore::IngredientKind _Decoration_k__BackingField; // 0x2C
-		::System::Boolean _IsOrdered_k__BackingField; // 0x30
+		::System::Boolean _IsOrdered_k__BackingField; // 0x28
 		::System::Byte _padding0[0x3];
-		::RPG::GameCore::IngredientKind _Base_k__BackingField; // 0x34
+		::RPG::GameCore::IngredientKind _Base_k__BackingField; // 0x2C
+		::System::UInt32 _DishID_k__BackingField; // 0x30
+		::RPG::GameCore::IngredientKind _Decoration_k__BackingField; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NOEOAMBCKHB_CTOR_OFFSET))(this);

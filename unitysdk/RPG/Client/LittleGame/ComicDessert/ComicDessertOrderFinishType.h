@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertOrderFinishType_TypeDefinitionIndex = 79913;
+	inline static constexpr unsigned int ComicDessertOrderFinishType_TypeDefinitionIndex = 81494;
 
 	enum class ComicDessertOrderFinishType : ::System::UInt32
 	{

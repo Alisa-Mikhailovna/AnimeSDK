@@ -6,18 +6,18 @@ class GGADPFPIOGE;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define GGADPFPIOGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0199F0)
-#define GGADPFPIOGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E019A00)
-#define GGADPFPIOGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0199C0)
+#define GGADPFPIOGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE9AFB0)
+#define GGADPFPIOGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE9AFC0)
+#define GGADPFPIOGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE9AF80)
 
-inline static constexpr unsigned int GGADPFPIOGE_TypeDefinitionIndex = 23134;
+inline static constexpr unsigned int GGADPFPIOGE_TypeDefinitionIndex = 23782;
 
 	class GGADPFPIOGE : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* FOGOFODLIFL; // 0x18
-		::System::String* OFINIELALIP; // 0x20
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
+		::System::String* FOGOFODLIFL; // 0x20
+		::System::String* OFINIELALIP; // 0x28
 		::System::String* FMKKJGKFHHF; // 0x30
 		::System::Void _ctor()
 		{

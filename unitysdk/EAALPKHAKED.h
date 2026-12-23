@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_AttackerCompareDefender; }
 
-#define EAALPKHAKED_CTOR_OFFSET UNITYSDK_OFFSET(0x1D760A30)
-#define EAALPKHAKED_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D77C0F0)
+#define EAALPKHAKED_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5A3A90)
+#define EAALPKHAKED_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E5BF180)
 
-inline static constexpr unsigned int EAALPKHAKED_TypeDefinitionIndex = 37244;
+inline static constexpr unsigned int EAALPKHAKED_TypeDefinitionIndex = 37904;
 
 	class EAALPKHAKED : public ::HHOHBHGLHHF
 	{

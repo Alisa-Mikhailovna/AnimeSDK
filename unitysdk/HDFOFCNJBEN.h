@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/GameComponentBase.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define HDFOFCNJBEN_CTOR_OFFSET UNITYSDK_OFFSET(0x16B76DA0)
-#define HDFOFCNJBEN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B76D50)
+#define HDFOFCNJBEN_CTOR_OFFSET UNITYSDK_OFFSET(0x176E3320)
+#define HDFOFCNJBEN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x176E32D0)
 
-inline static constexpr unsigned int HDFOFCNJBEN_TypeDefinitionIndex = 58793;
+inline static constexpr unsigned int HDFOFCNJBEN_TypeDefinitionIndex = 59924;
 
 	class HDFOFCNJBEN : public ::RPG::GameCore::GameComponentBase
 	{

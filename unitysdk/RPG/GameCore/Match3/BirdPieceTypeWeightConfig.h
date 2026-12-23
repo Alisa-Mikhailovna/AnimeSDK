@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore::Match3 { class BirdPieceTypeWeightConfig; }
 
-#define RPG_GAMECORE_MATCH3_BIRDPIECETYPEWEIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA653C0)
-#define RPG_GAMECORE_MATCH3_BIRDPIECETYPEWEIGHTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA651D0)
+#define RPG_GAMECORE_MATCH3_BIRDPIECETYPEWEIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F90F820)
+#define RPG_GAMECORE_MATCH3_BIRDPIECETYPEWEIGHTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F90F630)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int BirdPieceTypeWeightConfig_TypeDefinitionIndex = 25416;
+	inline static constexpr unsigned int BirdPieceTypeWeightConfig_TypeDefinitionIndex = 26074;
 
 	class BirdPieceTypeWeightConfig : public ::RPG::GameCore::JsonConfig
 	{

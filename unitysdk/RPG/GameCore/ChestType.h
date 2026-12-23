@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChestType_TypeDefinitionIndex = 10475;
+	inline static constexpr unsigned int ChestType_TypeDefinitionIndex = 10766;
 
 	enum class ChestType : ::System::Int32
 	{

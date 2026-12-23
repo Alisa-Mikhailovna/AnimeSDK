@@ -8,29 +8,29 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Func_1; }
 
-#define OMNJCDDMLHI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB61280)
-#define OMNJCDDMLHI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB612C0)
-#define OMNJCDDMLHI___C___CTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1DB612D0)
-#define OMNJCDDMLHI___C___CTOR_B__43_1_OFFSET UNITYSDK_OFFSET(0x1DB61300)
+#define OMNJCDDMLHI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9BC810)
+#define OMNJCDDMLHI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BC850)
+#define OMNJCDDMLHI___C___CTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1E9BC860)
+#define OMNJCDDMLHI___C___CTOR_B__43_1_OFFSET UNITYSDK_OFFSET(0x1E9BC890)
 
-inline static constexpr unsigned int OMNJCDDMLHI___c_TypeDefinitionIndex = 43539;
+inline static constexpr unsigned int OMNJCDDMLHI___c_TypeDefinitionIndex = 44191;
 
 	class OMNJCDDMLHI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x589F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F5C0);
 		}
 
 		static ::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>** StaticGet___9__43_0()
 		{
-			return (::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x589F8);
+			return (::System::Func_2<::Entitas::IEntity*, ::Entitas::IAERC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F5C8);
 		}
 
 		static ::System::Func_1<::ALMFLCJCHKP*>** StaticGet___9__43_1()
 		{
-			return (::System::Func_1<::ALMFLCJCHKP*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58A00);
+			return (::System::Func_1<::ALMFLCJCHKP*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F5D0);
 		}
 
 		static ::System::Void _cctor()

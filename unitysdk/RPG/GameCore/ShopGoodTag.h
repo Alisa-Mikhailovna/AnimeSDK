@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShopGoodTag_TypeDefinitionIndex = 15587;
+	inline static constexpr unsigned int ShopGoodTag_TypeDefinitionIndex = 15957;
 
 	enum class ShopGoodTag : ::System::Int32
 	{

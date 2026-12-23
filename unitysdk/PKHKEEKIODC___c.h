@@ -4,18 +4,18 @@
 class PKHKEEKIODC;
 namespace System { class Object; }
 
-#define PKHKEEKIODC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F244710)
-#define PKHKEEKIODC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F244740)
-#define PKHKEEKIODC___C___CCTOR_B__196_0_OFFSET UNITYSDK_OFFSET(0x1F244750)
+#define PKHKEEKIODC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2010D4E0)
+#define PKHKEEKIODC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2010D510)
+#define PKHKEEKIODC___C___CCTOR_B__196_0_OFFSET UNITYSDK_OFFSET(0x2010D520)
 
-inline static constexpr unsigned int PKHKEEKIODC___c_TypeDefinitionIndex = 33965;
+inline static constexpr unsigned int PKHKEEKIODC___c_TypeDefinitionIndex = 34723;
 
 	class PKHKEEKIODC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CC80);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22600);
 		}
 
 		static ::System::Void _cctor()

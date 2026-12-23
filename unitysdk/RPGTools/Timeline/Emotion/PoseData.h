@@ -6,11 +6,11 @@ namespace RPGTools::Timeline::Emotion { class EmoBakedPoseData; }
 namespace RPGTools::Timeline::Emotion { class EmoData; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_EMOTION_POSEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3CBCA0)
+#define RPGTOOLS_TIMELINE_EMOTION_POSEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDA0D50)
 
 namespace RPGTools::Timeline::Emotion
 {
-	inline static constexpr unsigned int PoseData_TypeDefinitionIndex = 49787;
+	inline static constexpr unsigned int PoseData_TypeDefinitionIndex = 50649;
 
 	class PoseData : public ::System::Object
 	{

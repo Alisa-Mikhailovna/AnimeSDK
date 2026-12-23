@@ -4,11 +4,11 @@
 class CDNBNNIBDNF;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NMGBKPKKHMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC56B310)
-#define NMGBKPKKHMJ_HHNFFFMBIKD_OFFSET UNITYSDK_OFFSET(0xC56AC70)
-#define NMGBKPKKHMJ_KIGOLLCCOJM_OFFSET UNITYSDK_OFFSET(0xC56AB30)
+#define NMGBKPKKHMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCD1F370)
+#define NMGBKPKKHMJ_HHNFFFMBIKD_OFFSET UNITYSDK_OFFSET(0xCD1ECD0)
+#define NMGBKPKKHMJ_KIGOLLCCOJM_OFFSET UNITYSDK_OFFSET(0xCD1EB90)
 
-inline static constexpr unsigned int NMGBKPKKHMJ_TypeDefinitionIndex = 77162;
+inline static constexpr unsigned int NMGBKPKKHMJ_TypeDefinitionIndex = 78406;
 
 	class NMGBKPKKHMJ : public ::System::Object
 	{

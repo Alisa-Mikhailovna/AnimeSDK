@@ -9,13 +9,13 @@ namespace RPG::GameCore { class AssistWayPointConditionMain; }
 namespace RPG::GameCore { class AssistWayPointDistanceCondition; }
 namespace SimpleJSON { class JSONNode; }
 
-#define RPG_GAMECORE_ASSISTWAYPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E618F00)
-#define RPG_GAMECORE_ASSISTWAYPOINT_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E619000)
-#define RPG_GAMECORE_ASSISTWAYPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6188E0)
+#define RPG_GAMECORE_ASSISTWAYPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4B38F0)
+#define RPG_GAMECORE_ASSISTWAYPOINT_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F4B39F0)
+#define RPG_GAMECORE_ASSISTWAYPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4B32D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AssistWayPoint_TypeDefinitionIndex = 19192;
+	inline static constexpr unsigned int AssistWayPoint_TypeDefinitionIndex = 19813;
 
 	class AssistWayPoint : public ::RPG::GameCore::JsonConfig
 	{

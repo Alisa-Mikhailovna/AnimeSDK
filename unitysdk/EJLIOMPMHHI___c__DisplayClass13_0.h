@@ -7,17 +7,17 @@ class KGPCBBIOGLB;
 class LFCKLPMBGGI;
 namespace RPG::Client { template <typename T> class DataActionProgress_1; }
 
-#define EJLIOMPMHHI___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1642D210)
-#define EJLIOMPMHHI___C__DISPLAYCLASS13_0__ADDBLOCKHPATCH_B__0_OFFSET UNITYSDK_OFFSET(0x16432610)
-#define EJLIOMPMHHI___C__DISPLAYCLASS13_0__ADDBLOCKHPATCH_B__1_OFFSET UNITYSDK_OFFSET(0x16432550)
+#define EJLIOMPMHHI___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16EEBCB0)
+#define EJLIOMPMHHI___C__DISPLAYCLASS13_0__ADDBLOCKHPATCH_B__0_OFFSET UNITYSDK_OFFSET(0x16EF0FA0)
+#define EJLIOMPMHHI___C__DISPLAYCLASS13_0__ADDBLOCKHPATCH_B__1_OFFSET UNITYSDK_OFFSET(0x16EF0EE0)
 
-inline static constexpr unsigned int EJLIOMPMHHI___c__DisplayClass13_0_TypeDefinitionIndex = 60843;
+inline static constexpr unsigned int EJLIOMPMHHI___c__DisplayClass13_0_TypeDefinitionIndex = 61980;
 
 	class EJLIOMPMHHI___c__DisplayClass13_0 : public ::System::Object
 	{
 	public:
-		::EJLIOMPMHHI* __4__this; // 0x10
-		::RPG::Client::DataActionProgress_1<::LFCKLPMBGGI*>* progress; // 0x18
+		::RPG::Client::DataActionProgress_1<::LFCKLPMBGGI*>* progress; // 0x10
+		::EJLIOMPMHHI* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EJLIOMPMHHI___C__DISPLAYCLASS13_0_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FiveDimTransitionStatus_TypeDefinitionIndex = 65663;
+	inline static constexpr unsigned int FiveDimTransitionStatus_TypeDefinitionIndex = 66851;
 
 	enum class FiveDimTransitionStatus : ::System::Int32
 	{

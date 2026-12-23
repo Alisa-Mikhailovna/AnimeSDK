@@ -7,10 +7,10 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define INIPARSEREX_INIFILE_SECTIONITEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206794F0)
-#define INIPARSEREX_INIFILE_SECTIONITEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20679530)
-#define INIPARSEREX_INIFILE_SECTIONITEM___C__TOSTRING_B__30_0_OFFSET UNITYSDK_OFFSET(0x20679540)
-#define INIPARSEREX_INIFILE_SECTIONITEM___C__TOSTRING_B__30_1_OFFSET UNITYSDK_OFFSET(0x20679560)
+#define INIPARSEREX_INIFILE_SECTIONITEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x215712B0)
+#define INIPARSEREX_INIFILE_SECTIONITEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x215712F0)
+#define INIPARSEREX_INIFILE_SECTIONITEM___C__TOSTRING_B__30_0_OFFSET UNITYSDK_OFFSET(0x21571300)
+#define INIPARSEREX_INIFILE_SECTIONITEM___C__TOSTRING_B__30_1_OFFSET UNITYSDK_OFFSET(0x21571320)
 
 namespace IniParserEx
 {
@@ -19,19 +19,19 @@ namespace IniParserEx
 	class IniFile_SectionItem___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("IniParserEx", "<>c")->GetStaticField(0x9400);
-		}
-
 		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet___9__30_0()
 		{
-			return (::System::Func_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("IniParserEx", "<>c")->GetStaticField(0x9408);
+			return (::System::Func_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("IniParserEx", "<>c")->GetStaticField(0x5A850);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::String*, ::System::Object*>, ::System::String*>** StaticGet___9__30_1()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::String*, ::System::Object*>, ::System::String*>**)UnitySDK::FromName("IniParserEx", "<>c")->GetStaticField(0x9410);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::String*, ::System::Object*>, ::System::String*>**)UnitySDK::FromName("IniParserEx", "<>c")->GetStaticField(0x5A858);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("IniParserEx", "<>c")->GetStaticField(0x5A860);
 		}
 
 		static ::System::Void _cctor()

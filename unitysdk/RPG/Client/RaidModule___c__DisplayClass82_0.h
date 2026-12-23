@@ -4,12 +4,12 @@
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class MemberData; }
 
-#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS82_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE8B5190)
-#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS82_0__GETDEFAULTRAIDTEAMWITHTRIAL_B__0_OFFSET UNITYSDK_OFFSET(0xE8B51A0)
+#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS82_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF2690D0)
+#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS82_0__GETDEFAULTRAIDTEAMWITHTRIAL_B__0_OFFSET UNITYSDK_OFFSET(0xF26B5F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RaidModule___c__DisplayClass82_0_TypeDefinitionIndex = 68712;
+	inline static constexpr unsigned int RaidModule___c__DisplayClass82_0_TypeDefinitionIndex = 69913;
 
 	class RaidModule___c__DisplayClass82_0 : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleForceLaunchToTarget; }
 
-#define EGJPHIJIKKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC13C70)
-#define EGJPHIJIKKF_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DC13C80)
+#define EGJPHIJIKKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA84500)
+#define EGJPHIJIKKF_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA84510)
 
-inline static constexpr unsigned int EGJPHIJIKKF_TypeDefinitionIndex = 44082;
+inline static constexpr unsigned int EGJPHIJIKKF_TypeDefinitionIndex = 44740;
 
 	class EGJPHIJIKKF : public ::BKABEBEPPJK
 	{

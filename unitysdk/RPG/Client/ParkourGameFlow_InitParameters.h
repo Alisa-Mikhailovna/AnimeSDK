@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParkourGameFlow_InitParameters_TypeDefinitionIndex = 63245;
+	inline static constexpr unsigned int ParkourGameFlow_InitParameters_TypeDefinitionIndex = 64423;
 
 	struct alignas(4) ParkourGameFlow_InitParameters
 	{

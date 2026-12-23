@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingAISmoothConfig; }
 
-#define RPG_GAMECORE_CHENLINGAISMOOTHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78EB20)
-#define RPG_GAMECORE_CHENLINGAISMOOTHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E78E8B0)
+#define RPG_GAMECORE_CHENLINGAISMOOTHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63D770)
+#define RPG_GAMECORE_CHENLINGAISMOOTHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63D500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingAISmoothConfig_TypeDefinitionIndex = 15855;
+	inline static constexpr unsigned int ChenLingAISmoothConfig_TypeDefinitionIndex = 16225;
 
 	class ChenLingAISmoothConfig : public ::RPG::GameCore::JsonConfig
 	{

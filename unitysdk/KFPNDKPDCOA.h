@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPhotoGraphConditionSuccess; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KFPNDKPDCOA_CTOR_OFFSET UNITYSDK_OFFSET(0xBC59960)
-#define KFPNDKPDCOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBC59990)
+#define KFPNDKPDCOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC346550)
+#define KFPNDKPDCOA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC346580)
 
-inline static constexpr unsigned int KFPNDKPDCOA_TypeDefinitionIndex = 54324;
+inline static constexpr unsigned int KFPNDKPDCOA_TypeDefinitionIndex = 55453;
 
 	class KFPNDKPDCOA
 	{

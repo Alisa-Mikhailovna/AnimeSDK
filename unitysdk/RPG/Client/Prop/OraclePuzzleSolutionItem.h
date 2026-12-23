@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define RPG_CLIENT_PROP_ORACLEPUZZLESOLUTIONITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE7B9B70)
+#define RPG_CLIENT_PROP_ORACLEPUZZLESOLUTIONITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xF16F2F0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OraclePuzzleSolutionItem_TypeDefinitionIndex = 81470;
+	inline static constexpr unsigned int OraclePuzzleSolutionItem_TypeDefinitionIndex = 83375;
 
 	class OraclePuzzleSolutionItem : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class MEJFIDEOLBN;
 namespace System { class Object; }
 
-#define MEJFIDEOLBN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD58500)
-#define MEJFIDEOLBN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD58530)
-#define MEJFIDEOLBN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD58540)
+#define MEJFIDEOLBN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C395B0)
+#define MEJFIDEOLBN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C395F0)
+#define MEJFIDEOLBN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20C39600)
 
-inline static constexpr unsigned int MEJFIDEOLBN___c_TypeDefinitionIndex = 35466;
+inline static constexpr unsigned int MEJFIDEOLBN___c_TypeDefinitionIndex = 36224;
 
 	class MEJFIDEOLBN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51AB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2FE90);
 		}
 
 		static ::System::Void _cctor()

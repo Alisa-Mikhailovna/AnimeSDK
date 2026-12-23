@@ -6,12 +6,12 @@ namespace UnityEngine { class DisallowMultipleComponent; }
 namespace UnityEngine { class ExecuteInEditMode; }
 namespace UnityEngine { class RequireComponent; }
 
-#define UNITYENGINE_ATTRIBUTEHELPERENGINE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20684B40)
-#define UNITYENGINE_ATTRIBUTEHELPERENGINE_CHECKISEDITORSCRIPT_OFFSET UNITYSDK_OFFSET(0x20684990)
-#define UNITYENGINE_ATTRIBUTEHELPERENGINE_GETDEFAULTEXECUTIONORDERFOR_OFFSET UNITYSDK_OFFSET(0x20684AD0)
-#define UNITYENGINE_ATTRIBUTEHELPERENGINE_GETEXECUTEMODE_OFFSET UNITYSDK_OFFSET(0x20684800)
-#define UNITYENGINE_ATTRIBUTEHELPERENGINE_GETPARENTTYPEDISALLOWINGMULTIPLEINCLUSION_OFFSET UNITYSDK_OFFSET(0x20684150)
-#define UNITYENGINE_ATTRIBUTEHELPERENGINE_GETREQUIREDCOMPONENTS_OFFSET UNITYSDK_OFFSET(0x20684280)
+#define UNITYENGINE_ATTRIBUTEHELPERENGINE_CCTOR_OFFSET UNITYSDK_OFFSET(0x2157C8C0)
+#define UNITYENGINE_ATTRIBUTEHELPERENGINE_CHECKISEDITORSCRIPT_OFFSET UNITYSDK_OFFSET(0x2157C710)
+#define UNITYENGINE_ATTRIBUTEHELPERENGINE_GETDEFAULTEXECUTIONORDERFOR_OFFSET UNITYSDK_OFFSET(0x2157C850)
+#define UNITYENGINE_ATTRIBUTEHELPERENGINE_GETEXECUTEMODE_OFFSET UNITYSDK_OFFSET(0x2157C580)
+#define UNITYENGINE_ATTRIBUTEHELPERENGINE_GETPARENTTYPEDISALLOWINGMULTIPLEINCLUSION_OFFSET UNITYSDK_OFFSET(0x2157BED0)
+#define UNITYENGINE_ATTRIBUTEHELPERENGINE_GETREQUIREDCOMPONENTS_OFFSET UNITYSDK_OFFSET(0x2157C000)
 
 namespace UnityEngine
 {
@@ -20,19 +20,19 @@ namespace UnityEngine
 	class AttributeHelperEngine : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::UnityEngine::DisallowMultipleComponent*>** StaticGet__disallowMultipleComponentArray()
-		{
-			return (::Il2CppArray<::UnityEngine::DisallowMultipleComponent*>**)UnitySDK::FromName("UnityEngine", "AttributeHelperEngine")->GetStaticField(0xB130);
-		}
-
 		static ::Il2CppArray<::UnityEngine::RequireComponent*>** StaticGet__requireComponentArray()
 		{
-			return (::Il2CppArray<::UnityEngine::RequireComponent*>**)UnitySDK::FromName("UnityEngine", "AttributeHelperEngine")->GetStaticField(0xB138);
+			return (::Il2CppArray<::UnityEngine::RequireComponent*>**)UnitySDK::FromName("UnityEngine", "AttributeHelperEngine")->GetStaticField(0x5B550);
 		}
 
 		static ::Il2CppArray<::UnityEngine::ExecuteInEditMode*>** StaticGet__executeInEditModeArray()
 		{
-			return (::Il2CppArray<::UnityEngine::ExecuteInEditMode*>**)UnitySDK::FromName("UnityEngine", "AttributeHelperEngine")->GetStaticField(0xB140);
+			return (::Il2CppArray<::UnityEngine::ExecuteInEditMode*>**)UnitySDK::FromName("UnityEngine", "AttributeHelperEngine")->GetStaticField(0x5B558);
+		}
+
+		static ::Il2CppArray<::UnityEngine::DisallowMultipleComponent*>** StaticGet__disallowMultipleComponentArray()
+		{
+			return (::Il2CppArray<::UnityEngine::DisallowMultipleComponent*>**)UnitySDK::FromName("UnityEngine", "AttributeHelperEngine")->GetStaticField(0x5B560);
 		}
 
 		static ::System::Void _cctor()

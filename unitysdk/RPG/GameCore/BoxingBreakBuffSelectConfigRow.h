@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class BoxingBreakBuffSelectConfigRow; }
 
-#define RPG_GAMECORE_BOXINGBREAKBUFFSELECTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E689660)
-#define RPG_GAMECORE_BOXINGBREAKBUFFSELECTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E689010)
+#define RPG_GAMECORE_BOXINGBREAKBUFFSELECTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5380F0)
+#define RPG_GAMECORE_BOXINGBREAKBUFFSELECTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F537AA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BoxingBreakBuffSelectConfigRow_TypeDefinitionIndex = 12992;
+	inline static constexpr unsigned int BoxingBreakBuffSelectConfigRow_TypeDefinitionIndex = 13358;
 
 	class BoxingBreakBuffSelectConfigRow : public ::System::Object
 	{

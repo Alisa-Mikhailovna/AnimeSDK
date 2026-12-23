@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IIPBMNBPPJJ_TypeDefinitionIndex = 69006;
+inline static constexpr unsigned int IIPBMNBPPJJ_TypeDefinitionIndex = 70207;
 
 	class IIPBMNBPPJJ
 	{

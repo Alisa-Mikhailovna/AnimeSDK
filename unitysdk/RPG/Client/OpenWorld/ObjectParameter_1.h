@@ -5,7 +5,7 @@ namespace System::Collections::ObjectModel { template <typename T> class ReadOnl
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int ObjectParameter_1_TypeDefinitionIndex = 76166;
+	inline static constexpr unsigned int ObjectParameter_1_TypeDefinitionIndex = 77398;
 
 	template <typename T>
 	class ObjectParameter_1

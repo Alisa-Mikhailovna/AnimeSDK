@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OEDABANAJEK_TypeDefinitionIndex = 30804;
+inline static constexpr unsigned int OEDABANAJEK_TypeDefinitionIndex = 31562;
 
 	enum class OEDABANAJEK : ::System::Int32
 	{

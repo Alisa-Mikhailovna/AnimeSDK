@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MaterialSubmissionType_TypeDefinitionIndex = 12015;
+	inline static constexpr unsigned int MaterialSubmissionType_TypeDefinitionIndex = 12378;
 
 	enum class MaterialSubmissionType : ::System::Int32
 	{

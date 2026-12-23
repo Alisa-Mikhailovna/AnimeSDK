@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ItemConfig; }
 namespace RPG::GameCore { class MaterialSubmitterRow; }
 
-#define RPG_GAMECORE_MATERIALSUBMITTERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA79F40)
-#define RPG_GAMECORE_MATERIALSUBMITTERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA79CF0)
+#define RPG_GAMECORE_MATERIALSUBMITTERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9243A0)
+#define RPG_GAMECORE_MATERIALSUBMITTERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F924150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MaterialSubmitterRow_TypeDefinitionIndex = 12016;
+	inline static constexpr unsigned int MaterialSubmitterRow_TypeDefinitionIndex = 12379;
 
 	class MaterialSubmitterRow : public ::System::Object
 	{

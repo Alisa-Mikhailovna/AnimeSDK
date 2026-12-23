@@ -4,19 +4,19 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 
-#define CNNACDNLPHH_CTOR_OFFSET UNITYSDK_OFFSET(0xE5F2F80)
-#define CNNACDNLPHH_GET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xE5F2F70)
-#define CNNACDNLPHH_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xE5F3110)
-#define CNNACDNLPHH_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xE5F3170)
-#define CNNACDNLPHH_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xE5F31C0)
+#define CNNACDNLPHH_CTOR_OFFSET UNITYSDK_OFFSET(0xEFFD570)
+#define CNNACDNLPHH_GET_ISRUNNING_OFFSET UNITYSDK_OFFSET(0xEFFD560)
+#define CNNACDNLPHH_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xEFFD700)
+#define CNNACDNLPHH_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xEFFD760)
+#define CNNACDNLPHH_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xEFFD7B0)
 
-inline static constexpr unsigned int CNNACDNLPHH_TypeDefinitionIndex = 85153;
+inline static constexpr unsigned int CNNACDNLPHH_TypeDefinitionIndex = 88512;
 
 	class CNNACDNLPHH : public ::KAANKGHDHCB
 	{
 	public:
-		::System::Int32 COEMCOBPMKD; // 0x20
-		::System::Int32 DDEPHFKCBHI; // 0x24
+		::System::Int32 DDEPHFKCBHI; // 0x20
+		::System::Int32 COEMCOBPMKD; // 0x24
 		::System::Void _ctor(::System::Int32 a1, ::System::Int32 a2, ::System::String* a3, ::System::Collections::Generic::IDictionary_2<::System::String*, ::System::String*>* a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::String*, ::System::Collections::Generic::IDictionary_2<::System::String*, ::System::String*>*))((::PBYTE)hIl2Cpp + CNNACDNLPHH_CTOR_OFFSET))(this, a1, a2, a3, a4);

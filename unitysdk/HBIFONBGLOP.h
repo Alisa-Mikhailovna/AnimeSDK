@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HBIFONBGLOP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E062EB0)
-#define HBIFONBGLOP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E063480)
-#define HBIFONBGLOP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E063020)
-#define HBIFONBGLOP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E062900)
-#define HBIFONBGLOP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E062B90)
-#define HBIFONBGLOP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E0630C0)
-#define HBIFONBGLOP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E063110)
-#define HBIFONBGLOP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E062EF0)
-#define HBIFONBGLOP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E062B30)
-#define HBIFONBGLOP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E062D00)
-#define HBIFONBGLOP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E062F80)
-#define HBIFONBGLOP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E062880)
+#define HBIFONBGLOP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EEE6700)
+#define HBIFONBGLOP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EEE6CD0)
+#define HBIFONBGLOP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EEE6870)
+#define HBIFONBGLOP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EEE6150)
+#define HBIFONBGLOP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EEE63E0)
+#define HBIFONBGLOP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EEE6910)
+#define HBIFONBGLOP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EEE6960)
+#define HBIFONBGLOP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EEE6740)
+#define HBIFONBGLOP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EEE6380)
+#define HBIFONBGLOP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EEE6550)
+#define HBIFONBGLOP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EEE67D0)
+#define HBIFONBGLOP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EEE60D0)
 
-inline static constexpr unsigned int HBIFONBGLOP_TypeDefinitionIndex = 13170;
+inline static constexpr unsigned int HBIFONBGLOP_TypeDefinitionIndex = 13536;
 
 	class HBIFONBGLOP : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x13140);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CutSceneConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CutSceneConfigRow*>**)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x13148);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CutSceneConfigRow*>**)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x6B10);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x6B18);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x13150);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x6B20);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x3D90);
+			return (::System::Byte*)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x3A00);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x3D91);
+			return (::System::Boolean*)UnitySDK::FromName("", "HBIFONBGLOP")->GetStaticField(0x3A01);
 		}
 
 		static ::System::Void _cctor()

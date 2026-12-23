@@ -7,13 +7,13 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HIDEMODIFIEREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97CB10)
-#define RPG_GAMECORE_HIDEMODIFIEREFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E97CB20)
-#define RPG_GAMECORE_HIDEMODIFIEREFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97CAD0)
+#define RPG_GAMECORE_HIDEMODIFIEREFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F856540)
+#define RPG_GAMECORE_HIDEMODIFIEREFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F856550)
+#define RPG_GAMECORE_HIDEMODIFIEREFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F856500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HideModifierEffect_TypeDefinitionIndex = 24078;
+	inline static constexpr unsigned int HideModifierEffect_TypeDefinitionIndex = 24728;
 
 	class HideModifierEffect : public ::RPG::GameCore::TaskConfig
 	{

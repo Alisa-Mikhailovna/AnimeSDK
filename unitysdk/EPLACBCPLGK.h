@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class LittleGameEntityConfig; }
 
-#define EPLACBCPLGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D792400)
+#define EPLACBCPLGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D53E0)
 
-inline static constexpr unsigned int EPLACBCPLGK_TypeDefinitionIndex = 37761;
+inline static constexpr unsigned int EPLACBCPLGK_TypeDefinitionIndex = 38421;
 
 	class EPLACBCPLGK : public ::System::Object
 	{

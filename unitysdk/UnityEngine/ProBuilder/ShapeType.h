@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ShapeType_TypeDefinitionIndex = 45506;
+	inline static constexpr unsigned int ShapeType_TypeDefinitionIndex = 46334;
 
 	enum class ShapeType : ::System::Int32
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimPreloadInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMPRELOADINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DDD20)
-#define RPG_GAMECORE_FIVEDIMPRELOADINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DDBF0)
+#define RPG_GAMECORE_FIVEDIMPRELOADINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F773220)
+#define RPG_GAMECORE_FIVEDIMPRELOADINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7730F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPreloadInfo_TypeDefinitionIndex = 16892;
+	inline static constexpr unsigned int FiveDimPreloadInfo_TypeDefinitionIndex = 17507;
 
 	class FiveDimPreloadInfo : public ::RPG::GameCore::JsonConfig
 	{

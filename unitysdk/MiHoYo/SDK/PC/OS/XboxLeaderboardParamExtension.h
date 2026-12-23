@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_XBOXLEADERBOARDPARAMEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C9530)
+#define MIHOYO_SDK_PC_OS_XBOXLEADERBOARDPARAMEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF11480)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxLeaderboardParamExtension_TypeDefinitionIndex = 8682;
+	inline static constexpr unsigned int XboxLeaderboardParamExtension_TypeDefinitionIndex = 8761;
 
 	class XboxLeaderboardParamExtension : public ::System::Object
 	{

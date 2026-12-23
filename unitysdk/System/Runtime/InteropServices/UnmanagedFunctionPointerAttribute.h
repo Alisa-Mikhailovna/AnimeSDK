@@ -4,7 +4,7 @@
 #include "unitysdk/System/Runtime/InteropServices/CharSet.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_INTEROPSERVICES_UNMANAGEDFUNCTIONPOINTERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D451CB0)
+#define SYSTEM_RUNTIME_INTEROPSERVICES_UNMANAGEDFUNCTIONPOINTERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2912E0)
 
 namespace System::Runtime::InteropServices
 {
@@ -13,12 +13,11 @@ namespace System::Runtime::InteropServices
 	class UnmanagedFunctionPointerAttribute : public ::System::Attribute
 	{
 	public:
-		::System::Boolean SetLastError; // 0x10
-		::System::Boolean BestFitMapping; // 0x11
-		::System::Boolean ThrowOnUnmappableChar; // 0x12
-		::System::Byte _padding0[0x1];
-		::System::Runtime::InteropServices::CallingConvention m_callingConvention; // 0x14
-		::System::Runtime::InteropServices::CharSet CharSet; // 0x18
+		::System::Runtime::InteropServices::CallingConvention m_callingConvention; // 0x10
+		::System::Runtime::InteropServices::CharSet CharSet; // 0x14
+		::System::Boolean SetLastError; // 0x18
+		::System::Boolean BestFitMapping; // 0x19
+		::System::Boolean ThrowOnUnmappableChar; // 0x1A
 		::System::Void _ctor(::System::Runtime::InteropServices::CallingConvention a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Runtime::InteropServices::CallingConvention))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_INTEROPSERVICES_UNMANAGEDFUNCTIONPOINTERATTRIBUTE_CTOR_OFFSET))(this, a1);

@@ -6,20 +6,20 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define HLALBKIHMAD_AKAMIKMOPMD_OFFSET UNITYSDK_OFFSET(0x16CAFC70)
-#define HLALBKIHMAD_CKPJFFIINAP_OFFSET UNITYSDK_OFFSET(0x16CAF840)
-#define HLALBKIHMAD_CTOR_OFFSET UNITYSDK_OFFSET(0x16CAFE50)
-#define HLALBKIHMAD_FJPEEFLJEEP_OFFSET UNITYSDK_OFFSET(0x16CAF540)
-#define HLALBKIHMAD_IODILAIIBEP_OFFSET UNITYSDK_OFFSET(0x16CAF6E0)
+#define HLALBKIHMAD_AKAMIKMOPMD_OFFSET UNITYSDK_OFFSET(0x1782CEC0)
+#define HLALBKIHMAD_CKPJFFIINAP_OFFSET UNITYSDK_OFFSET(0x1782CA90)
+#define HLALBKIHMAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1782D0A0)
+#define HLALBKIHMAD_FJPEEFLJEEP_OFFSET UNITYSDK_OFFSET(0x1782C790)
+#define HLALBKIHMAD_IODILAIIBEP_OFFSET UNITYSDK_OFFSET(0x1782C930)
 
-inline static constexpr unsigned int HLALBKIHMAD_TypeDefinitionIndex = 75453;
+inline static constexpr unsigned int HLALBKIHMAD_TypeDefinitionIndex = 76687;
 
 	class HLALBKIHMAD : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* OIGGFCOBKCG; // 0x10
+		::RPG::GameCore::GameEntity* KNMIMHIBENA; // 0x10
 		::RPG::GameCore::GameEntity* KCKEHDGBGGG; // 0x18
-		::RPG::GameCore::GameEntity* KNMIMHIBENA; // 0x20
+		::UnityEngine::Transform* OIGGFCOBKCG; // 0x20
 		::System::Boolean MHEAIOMEGCA; // 0x28
 		::System::Void _ctor()
 		{

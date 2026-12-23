@@ -6,23 +6,23 @@ namespace RPG::Client { class RelicItemData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define LIICPMNHBPP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF6C8C0)
-#define LIICPMNHBPP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBF6C900)
-#define LIICPMNHBPP___C___GETORCREATEHIGHSCORERELICDATASBYRELICTYPE_B__13_0_OFFSET UNITYSDK_OFFSET(0xBF6C910)
+#define LIICPMNHBPP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC6CBDF0)
+#define LIICPMNHBPP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC6CBE30)
+#define LIICPMNHBPP___C___GETORCREATEHIGHSCORERELICDATASBYRELICTYPE_B__13_0_OFFSET UNITYSDK_OFFSET(0xC6CBE40)
 
-inline static constexpr unsigned int LIICPMNHBPP___c_TypeDefinitionIndex = 68843;
+inline static constexpr unsigned int LIICPMNHBPP___c_TypeDefinitionIndex = 70044;
 
 	class LIICPMNHBPP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x655E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AA30);
 		}
 
 		static ::System::Comparison_1<::System::ValueTuple_2<::System::Single, ::RPG::Client::RelicItemData*>>** StaticGet___9__13_0()
 		{
-			return (::System::Comparison_1<::System::ValueTuple_2<::System::Single, ::RPG::Client::RelicItemData*>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x655E8);
+			return (::System::Comparison_1<::System::ValueTuple_2<::System::Single, ::RPG::Client::RelicItemData*>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AA38);
 		}
 
 		static ::System::Void _cctor()

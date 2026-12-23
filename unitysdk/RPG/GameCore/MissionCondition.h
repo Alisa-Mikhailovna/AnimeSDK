@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MissionCondition; }
 
-#define RPG_GAMECORE_MISSIONCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9EC40)
-#define RPG_GAMECORE_MISSIONCONDITION_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA9EB40)
+#define RPG_GAMECORE_MISSIONCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F948EE0)
+#define RPG_GAMECORE_MISSIONCONDITION_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F948DE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionCondition_TypeDefinitionIndex = 14292;
+	inline static constexpr unsigned int MissionCondition_TypeDefinitionIndex = 14658;
 
 	class MissionCondition : public ::System::Object
 	{
 	public:
-		::System::UInt32 Value; // 0x10
-		::RPG::GameCore::MissionBeginType Type; // 0x14
+		::RPG::GameCore::MissionBeginType Type; // 0x10
+		::System::UInt32 Value; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MISSIONCONDITION_CTOR_OFFSET))(this);

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 
-#define ENVIROMENTSYSTEMV2SPACE_ENVATMOSPHEREQUALITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1654D720)
+#define ENVIROMENTSYSTEMV2SPACE_ENVATMOSPHEREQUALITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17027330)
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvAtmosphereQualityConfig_TypeDefinitionIndex = 50373;
+	inline static constexpr unsigned int EnvAtmosphereQualityConfig_TypeDefinitionIndex = 51230;
 
 	class EnvAtmosphereQualityConfig : public ::UnityEngine::ScriptableObject
 	{

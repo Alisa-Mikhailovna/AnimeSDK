@@ -6,21 +6,21 @@ namespace RPG::Client::LittleGame::FiveDim { class FiveDimMonoCamera; }
 namespace RPG::GameCore { class FiveDimCameraDOFConfig; }
 namespace RPG::GameCore { class FiveDimVCameraBlendConfig; }
 
-#define RPG_CLIENT_FIVEDIMMANAGER_CAMERACONTEXT_CLEAR_OFFSET UNITYSDK_OFFSET(0xD9ACEB0)
-#define RPG_CLIENT_FIVEDIMMANAGER_CAMERACONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0xD9ACF00)
+#define RPG_CLIENT_FIVEDIMMANAGER_CAMERACONTEXT_CLEAR_OFFSET UNITYSDK_OFFSET(0xE338ED0)
+#define RPG_CLIENT_FIVEDIMMANAGER_CAMERACONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0xE338F20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FiveDimManager_CameraContext_TypeDefinitionIndex = 61830;
+	inline static constexpr unsigned int FiveDimManager_CameraContext_TypeDefinitionIndex = 62984;
 
 	class FiveDimManager_CameraContext : public ::System::Object
 	{
 	public:
-		::RPG::Client::LittleGame::FiveDim::FiveDimMonoCamera* Camera; // 0x10
-		::RPG::GameCore::FiveDimCameraDOFConfig* DOFConfig; // 0x18
+		::RPG::GameCore::FiveDimVCameraBlendConfig* OutBlend; // 0x10
+		::RPG::Client::FiveDimGameInstance* Instance; // 0x18
 		::RPG::GameCore::FiveDimVCameraBlendConfig* InBlend; // 0x20
-		::RPG::Client::FiveDimGameInstance* Instance; // 0x28
-		::RPG::GameCore::FiveDimVCameraBlendConfig* OutBlend; // 0x30
+		::RPG::Client::LittleGame::FiveDim::FiveDimMonoCamera* Camera; // 0x28
+		::RPG::GameCore::FiveDimCameraDOFConfig* DOFConfig; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_FIVEDIMMANAGER_CAMERACONTEXT_CTOR_OFFSET))(this);

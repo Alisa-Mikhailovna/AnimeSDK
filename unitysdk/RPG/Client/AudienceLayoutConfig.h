@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_AUDIENCELAYOUTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD00DE40)
+#define RPG_CLIENT_AUDIENCELAYOUTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FEAF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudienceLayoutConfig_TypeDefinitionIndex = 71101;
+	inline static constexpr unsigned int AudienceLayoutConfig_TypeDefinitionIndex = 72307;
 
 	class AudienceLayoutConfig : public ::UnityEngine::ScriptableObject
 	{

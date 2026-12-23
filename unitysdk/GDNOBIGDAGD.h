@@ -8,29 +8,29 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Collider; }
 
-#define GDNOBIGDAGD_CCTOR_OFFSET UNITYSDK_OFFSET(0x168F2600)
-#define GDNOBIGDAGD_CTOR_OFFSET UNITYSDK_OFFSET(0x168F0D30)
-#define GDNOBIGDAGD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x168F1BD0)
-#define GDNOBIGDAGD_LHKFEMCGCNP_OFFSET UNITYSDK_OFFSET(0x168F1C50)
-#define GDNOBIGDAGD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168F0DC0)
-#define GDNOBIGDAGD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x168F1280)
-#define GDNOBIGDAGD_PEMELLLEHLE_OFFSET UNITYSDK_OFFSET(0x168F2220)
-#define GDNOBIGDAGD_TICK_OFFSET UNITYSDK_OFFSET(0x168F1B70)
+#define GDNOBIGDAGD_CCTOR_OFFSET UNITYSDK_OFFSET(0x174411C0)
+#define GDNOBIGDAGD_CTOR_OFFSET UNITYSDK_OFFSET(0x1743F910)
+#define GDNOBIGDAGD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174407B0)
+#define GDNOBIGDAGD_LHKFEMCGCNP_OFFSET UNITYSDK_OFFSET(0x17440820)
+#define GDNOBIGDAGD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1743F9A0)
+#define GDNOBIGDAGD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1743FE60)
+#define GDNOBIGDAGD_PEMELLLEHLE_OFFSET UNITYSDK_OFFSET(0x17440DF0)
+#define GDNOBIGDAGD_TICK_OFFSET UNITYSDK_OFFSET(0x17440750)
 
-inline static constexpr unsigned int GDNOBIGDAGD_TypeDefinitionIndex = 53602;
+inline static constexpr unsigned int GDNOBIGDAGD_TypeDefinitionIndex = 54715;
 
 	class GDNOBIGDAGD : public ::GELIALJDFBL
 	{
 	public:
-		::System::Collections::Generic::List_1<::UnityEngine::Collider*>* LNBCCNBBCIA; // 0x18
-		::System::Collections::Generic::List_1<::UnityEngine::Collider*>* DFBKGOCEDOG; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
-		::RPG::GameCore::GameEntityList* IGDHGLCHEDO; // 0x30
-		::RPG::GameCore::AdvSetIgnoreCollision* OFKGLJOAMLD; // 0x38
+		::System::Collections::Generic::List_1<::UnityEngine::Collider*>* DFBKGOCEDOG; // 0x18
+		::RPG::GameCore::AdvSetIgnoreCollision* OFKGLJOAMLD; // 0x20
+		::System::Collections::Generic::List_1<::UnityEngine::Collider*>* LNBCCNBBCIA; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x30
+		::RPG::GameCore::GameEntityList* IGDHGLCHEDO; // 0x38
 		::RPG::GameCore::GameEntityList* IMBFLHNCLNP; // 0x40
 		static ::System::Collections::Generic::List_1<::UnityEngine::Collider*>** StaticGet_LBLMADFNJOC()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Collider*>**)UnitySDK::FromName("", "GDNOBIGDAGD")->GetStaticField(0x65D50);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Collider*>**)UnitySDK::FromName("", "GDNOBIGDAGD")->GetStaticField(0x57760);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdvSetIgnoreCollision* a2)

@@ -5,20 +5,20 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TryShowSpaceZooNewCatDialog; }
 namespace System { class Object; }
 
-#define GBGDKGIMIPG_CTOR_OFFSET UNITYSDK_OFFSET(0x168815F0)
-#define GBGDKGIMIPG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16881600)
-#define GBGDKGIMIPG_MAABOAEONEP_OFFSET UNITYSDK_OFFSET(0x16881830)
-#define GBGDKGIMIPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168816C0)
-#define GBGDKGIMIPG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16881780)
-#define GBGDKGIMIPG_TICK_OFFSET UNITYSDK_OFFSET(0x168817D0)
+#define GBGDKGIMIPG_CTOR_OFFSET UNITYSDK_OFFSET(0x173C58A0)
+#define GBGDKGIMIPG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x173C58B0)
+#define GBGDKGIMIPG_MAABOAEONEP_OFFSET UNITYSDK_OFFSET(0x173C5AE0)
+#define GBGDKGIMIPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173C5970)
+#define GBGDKGIMIPG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x173C5A30)
+#define GBGDKGIMIPG_TICK_OFFSET UNITYSDK_OFFSET(0x173C5A80)
 
-inline static constexpr unsigned int GBGDKGIMIPG_TypeDefinitionIndex = 60075;
+inline static constexpr unsigned int GBGDKGIMIPG_TypeDefinitionIndex = 61211;
 
 	class GBGDKGIMIPG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TryShowSpaceZooNewCatDialog* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::TryShowSpaceZooNewCatDialog* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TryShowSpaceZooNewCatDialog* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TryShowSpaceZooNewCatDialog*))((::PBYTE)hIl2Cpp + GBGDKGIMIPG_CTOR_OFFSET))(this, a1, a2);

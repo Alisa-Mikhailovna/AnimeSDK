@@ -5,26 +5,26 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client::Prop { class DuelChimeraProxy; }
 
-#define LFAIOGHKNNK_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF3EF0)
-#define LFAIOGHKNNK_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xBEF4D40)
-#define LFAIOGHKNNK_HCOFMFKFMDK_OFFSET UNITYSDK_OFFSET(0xBEF4D90)
-#define LFAIOGHKNNK_HFKFNFKIEON_OFFSET UNITYSDK_OFFSET(0xBEF4B00)
-#define LFAIOGHKNNK_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBEF42A0)
-#define LFAIOGHKNNK_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xBEF3F00)
+#define LFAIOGHKNNK_CTOR_OFFSET UNITYSDK_OFFSET(0xC643220)
+#define LFAIOGHKNNK_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC644070)
+#define LFAIOGHKNNK_HCOFMFKFMDK_OFFSET UNITYSDK_OFFSET(0xC6440C0)
+#define LFAIOGHKNNK_HFKFNFKIEON_OFFSET UNITYSDK_OFFSET(0xC643E30)
+#define LFAIOGHKNNK_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC6435D0)
+#define LFAIOGHKNNK_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC643230)
 
-inline static constexpr unsigned int LFAIOGHKNNK_TypeDefinitionIndex = 80971;
+inline static constexpr unsigned int LFAIOGHKNNK_TypeDefinitionIndex = 82876;
 
 	class LFAIOGHKNNK : public ::System::Object
 	{
 	public:
-		::RPG::Client::Prop::DuelChimeraProxy* HKJLKMCDMGB; // 0x10
-		::RPG::Client::Prop::DuelChimeraProxy* IBLBKLNHKLL; // 0x18
+		::RPG::Client::Prop::DuelChimeraProxy* IBLBKLNHKLL; // 0x10
+		::RPG::Client::Prop::DuelChimeraProxy* HKJLKMCDMGB; // 0x18
 		::UnityEngine::Vector3 KGMNHAFNOHK; // 0x20
-		::System::Single FOMCKBAHCFM; // 0x2C
-		::UnityEngine::Quaternion OKBPGPNJMFL; // 0x30
-		::System::Single MFLNKDOADDG; // 0x40
-		::UnityEngine::Quaternion NGIMALNHLNI; // 0x44
-		::UnityEngine::Vector3 JNFHAIACECG; // 0x54
+		::UnityEngine::Quaternion OKBPGPNJMFL; // 0x2C
+		::UnityEngine::Vector3 JNFHAIACECG; // 0x3C
+		::UnityEngine::Quaternion NGIMALNHLNI; // 0x48
+		::System::Single MFLNKDOADDG; // 0x58
+		::System::Single FOMCKBAHCFM; // 0x5C
 		::System::Void _ctor(::RPG::Client::Prop::DuelChimeraProxy* a1, ::RPG::Client::Prop::DuelChimeraProxy* a2, ::System::Single a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::Prop::DuelChimeraProxy*, ::RPG::Client::Prop::DuelChimeraProxy*, ::System::Single))((::PBYTE)hIl2Cpp + LFAIOGHKNNK_CTOR_OFFSET))(this, a1, a2, a3);

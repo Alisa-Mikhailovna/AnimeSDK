@@ -5,11 +5,11 @@ namespace System { class Object; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_COMMONEFFECTMATERIALBLOCK_MBITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD51BD20)
+#define RPG_CLIENT_COMMONEFFECTMATERIALBLOCK_MBITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xDE57360)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CommonEffectMaterialBlock_MBItem_TypeDefinitionIndex = 72362;
+	inline static constexpr unsigned int CommonEffectMaterialBlock_MBItem_TypeDefinitionIndex = 73577;
 
 	class CommonEffectMaterialBlock_MBItem : public ::System::Object
 	{

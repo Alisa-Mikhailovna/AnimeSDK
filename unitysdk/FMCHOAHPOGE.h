@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class OverrideLightDeviceFollowColliderMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FMCHOAHPOGE_CTOR_OFFSET UNITYSDK_OFFSET(0x167BE2C0)
-#define FMCHOAHPOGE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x167BE3E0)
-#define FMCHOAHPOGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167BE2D0)
-#define FMCHOAHPOGE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x167BE420)
-#define FMCHOAHPOGE_TICK_OFFSET UNITYSDK_OFFSET(0x167BE470)
+#define FMCHOAHPOGE_CTOR_OFFSET UNITYSDK_OFFSET(0x172B11D0)
+#define FMCHOAHPOGE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x172B12F0)
+#define FMCHOAHPOGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172B11E0)
+#define FMCHOAHPOGE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x172B1330)
+#define FMCHOAHPOGE_TICK_OFFSET UNITYSDK_OFFSET(0x172B1380)
 
-inline static constexpr unsigned int FMCHOAHPOGE_TypeDefinitionIndex = 53912;
+inline static constexpr unsigned int FMCHOAHPOGE_TypeDefinitionIndex = 55041;
 
 	class FMCHOAHPOGE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::OverrideLightDeviceFollowColliderMode* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::OverrideLightDeviceFollowColliderMode* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::OverrideLightDeviceFollowColliderMode* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::OverrideLightDeviceFollowColliderMode*))((::PBYTE)hIl2Cpp + FMCHOAHPOGE_CTOR_OFFSET))(this, a1, a2);

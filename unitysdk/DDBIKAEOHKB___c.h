@@ -7,31 +7,31 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define DDBIKAEOHKB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE166F0)
-#define DDBIKAEOHKB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEE16730)
-#define DDBIKAEOHKB___C___BUILDHANDLERINSTANCES_B__10_0_OFFSET UNITYSDK_OFFSET(0xEE16740)
-#define DDBIKAEOHKB___C___CCTOR_B__17_0_OFFSET UNITYSDK_OFFSET(0xEE168B0)
-#define DDBIKAEOHKB___C___CCTOR_B__17_1_OFFSET UNITYSDK_OFFSET(0xEE16A00)
-#define DDBIKAEOHKB___C___CCTOR_B__17_2_OFFSET UNITYSDK_OFFSET(0xEE16B50)
-#define DDBIKAEOHKB___C___CCTOR_B__17_3_OFFSET UNITYSDK_OFFSET(0xEE16C00)
-#define DDBIKAEOHKB___C___CCTOR_B__17_4_OFFSET UNITYSDK_OFFSET(0xEE16CC0)
-#define DDBIKAEOHKB___C___CCTOR_B__17_5_OFFSET UNITYSDK_OFFSET(0xEE16D70)
-#define DDBIKAEOHKB___C___CCTOR_B__17_6_OFFSET UNITYSDK_OFFSET(0xEE16E30)
-#define DDBIKAEOHKB___C___CCTOR_B__17_7_OFFSET UNITYSDK_OFFSET(0xEE16EF0)
+#define DDBIKAEOHKB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF87F500)
+#define DDBIKAEOHKB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF87F540)
+#define DDBIKAEOHKB___C___BUILDHANDLERINSTANCES_B__10_0_OFFSET UNITYSDK_OFFSET(0xF87F550)
+#define DDBIKAEOHKB___C___CCTOR_B__17_0_OFFSET UNITYSDK_OFFSET(0xF87F6C0)
+#define DDBIKAEOHKB___C___CCTOR_B__17_1_OFFSET UNITYSDK_OFFSET(0xF87F810)
+#define DDBIKAEOHKB___C___CCTOR_B__17_2_OFFSET UNITYSDK_OFFSET(0xF87F960)
+#define DDBIKAEOHKB___C___CCTOR_B__17_3_OFFSET UNITYSDK_OFFSET(0xFB5B880)
+#define DDBIKAEOHKB___C___CCTOR_B__17_4_OFFSET UNITYSDK_OFFSET(0xFB5B940)
+#define DDBIKAEOHKB___C___CCTOR_B__17_5_OFFSET UNITYSDK_OFFSET(0xFB5B9F0)
+#define DDBIKAEOHKB___C___CCTOR_B__17_6_OFFSET UNITYSDK_OFFSET(0xFB5BAB0)
+#define DDBIKAEOHKB___C___CCTOR_B__17_7_OFFSET UNITYSDK_OFFSET(0xFB5BB70)
 
-inline static constexpr unsigned int DDBIKAEOHKB___c_TypeDefinitionIndex = 57192;
+inline static constexpr unsigned int DDBIKAEOHKB___c_TypeDefinitionIndex = 58323;
 
 	class DDBIKAEOHKB___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Type*, ::System::Boolean>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::System::Type*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54410);
+			return (::System::Func_2<::System::Type*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25270);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54418);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25278);
 		}
 
 		static ::System::Void _cctor()

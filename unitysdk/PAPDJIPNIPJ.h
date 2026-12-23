@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PAPDJIPNIPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC8E2370)
+#define PAPDJIPNIPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD0EF720)
 
-inline static constexpr unsigned int PAPDJIPNIPJ_TypeDefinitionIndex = 53928;
+inline static constexpr unsigned int PAPDJIPNIPJ_TypeDefinitionIndex = 55057;
 
 	class PAPDJIPNIPJ : public ::System::Object
 	{

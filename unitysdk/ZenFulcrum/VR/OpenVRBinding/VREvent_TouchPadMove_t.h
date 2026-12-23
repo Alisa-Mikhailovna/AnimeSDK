@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VREvent_TouchPadMove_t_TypeDefinitionIndex = 40214;
+	inline static constexpr unsigned int VREvent_TouchPadMove_t_TypeDefinitionIndex = 40873;
 
 	struct alignas(4) VREvent_TouchPadMove_t
 	{

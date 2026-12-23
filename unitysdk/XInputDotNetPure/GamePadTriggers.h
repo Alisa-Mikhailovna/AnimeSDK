@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define XINPUTDOTNETPURE_GAMEPADTRIGGERS_CTOR_OFFSET UNITYSDK_OFFSET(0xBA30)
+#define XINPUTDOTNETPURE_GAMEPADTRIGGERS_CTOR_OFFSET UNITYSDK_OFFSET(0xC030)
 #define XINPUTDOTNETPURE_GAMEPADTRIGGERS_GET_LEFT_OFFSET UNITYSDK_OFFSET(0x1D00)
 #define XINPUTDOTNETPURE_GAMEPADTRIGGERS_GET_RIGHT_OFFSET UNITYSDK_OFFSET(0x1D10)
 
 namespace XInputDotNetPure
 {
-	inline static constexpr unsigned int GamePadTriggers_TypeDefinitionIndex = 41760;
+	inline static constexpr unsigned int GamePadTriggers_TypeDefinitionIndex = 42418;
 
 	struct alignas(4) GamePadTriggers
 	{

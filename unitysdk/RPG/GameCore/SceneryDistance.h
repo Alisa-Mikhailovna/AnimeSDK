@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SceneryDistance_TypeDefinitionIndex = 17337;
+	inline static constexpr unsigned int SceneryDistance_TypeDefinitionIndex = 17954;
 
 	enum class SceneryDistance : ::System::Int32
 	{

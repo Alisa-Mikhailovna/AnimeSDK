@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MusicRhythmPresetSongRow; }
 
-#define RPG_GAMECORE_MUSICRHYTHMPRESETSONGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE80F0)
-#define RPG_GAMECORE_MUSICRHYTHMPRESETSONGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAE7EB0)
+#define RPG_GAMECORE_MUSICRHYTHMPRESETSONGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F992650)
+#define RPG_GAMECORE_MUSICRHYTHMPRESETSONGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F992410)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MusicRhythmPresetSongRow_TypeDefinitionIndex = 14432;
+	inline static constexpr unsigned int MusicRhythmPresetSongRow_TypeDefinitionIndex = 14798;
 
 	class MusicRhythmPresetSongRow : public ::System::Object
 	{

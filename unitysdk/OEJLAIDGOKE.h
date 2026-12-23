@@ -4,10 +4,10 @@
 class AHOKLDGHMFG;
 namespace RPG::GameCore { class SwordTrainingEffectRow; }
 
-#define OEJLAIDGOKE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC6E7DF0)
-#define OEJLAIDGOKE_COEMCOBPMKD_OFFSET UNITYSDK_OFFSET(0xC6E8020)
+#define OEJLAIDGOKE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCF06B10)
+#define OEJLAIDGOKE_COEMCOBPMKD_OFFSET UNITYSDK_OFFSET(0xCF06D40)
 
-inline static constexpr unsigned int OEJLAIDGOKE_TypeDefinitionIndex = 77341;
+inline static constexpr unsigned int OEJLAIDGOKE_TypeDefinitionIndex = 78585;
 
 	class OEJLAIDGOKE : public ::System::Object
 	{

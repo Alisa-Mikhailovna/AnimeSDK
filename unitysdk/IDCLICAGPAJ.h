@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByComparePropID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IDCLICAGPAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16E1AE30)
-#define IDCLICAGPAJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16E1AE60)
+#define IDCLICAGPAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x179A20D0)
+#define IDCLICAGPAJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x179A2100)
 
-inline static constexpr unsigned int IDCLICAGPAJ_TypeDefinitionIndex = 53693;
+inline static constexpr unsigned int IDCLICAGPAJ_TypeDefinitionIndex = 54821;
 
 	class IDCLICAGPAJ
 	{

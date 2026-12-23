@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantSuperEventType_TypeDefinitionIndex = 10394;
+	inline static constexpr unsigned int RestaurantSuperEventType_TypeDefinitionIndex = 10685;
 
 	enum class RestaurantSuperEventType : ::System::Int32
 	{

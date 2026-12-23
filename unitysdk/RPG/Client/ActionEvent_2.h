@@ -8,7 +8,7 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActionEvent_2_TypeDefinitionIndex = 60883;
+	inline static constexpr unsigned int ActionEvent_2_TypeDefinitionIndex = 62020;
 
 	template <typename T1, typename T2>
 	class ActionEvent_2 : public ::System::Object

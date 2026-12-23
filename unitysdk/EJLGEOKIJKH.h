@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EJLGEOKIJKH_TypeDefinitionIndex = 29260;
+inline static constexpr unsigned int EJLGEOKIJKH_TypeDefinitionIndex = 30020;
 
 	enum class EJLGEOKIJKH : ::System::Int32
 	{

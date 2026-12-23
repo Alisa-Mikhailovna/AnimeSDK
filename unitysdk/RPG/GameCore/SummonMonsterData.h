@@ -9,12 +9,12 @@ namespace RPG::GameCore { class SummonMonsterData; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SUMMONMONSTERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE9C50)
-#define RPG_GAMECORE_SUMMONMONSTERDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE8F50)
+#define RPG_GAMECORE_SUMMONMONSTERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC937E0)
+#define RPG_GAMECORE_SUMMONMONSTERDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC93310)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonMonsterData_TypeDefinitionIndex = 23077;
+	inline static constexpr unsigned int SummonMonsterData_TypeDefinitionIndex = 23725;
 
 	class SummonMonsterData : public ::RPG::GameCore::JsonConfig
 	{

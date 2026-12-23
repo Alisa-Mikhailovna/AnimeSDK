@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_Parameter_TypeDefinitionIndex = 40931;
+	inline static constexpr unsigned int CriAtomEx_Parameter_TypeDefinitionIndex = 41589;
 
 	enum class CriAtomEx_Parameter : ::System::Int32
 	{

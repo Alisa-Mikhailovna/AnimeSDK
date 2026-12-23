@@ -5,16 +5,16 @@ class GELIALJDFBL;
 class HIOAMIPNLIN;
 class KFELGAIGHAP;
 
-#define INFBEJJNIJO_CTOR_OFFSET UNITYSDK_OFFSET(0xB81AA00)
+#define INFBEJJNIJO_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA3670)
 
-inline static constexpr unsigned int INFBEJJNIJO_TypeDefinitionIndex = 57601;
+inline static constexpr unsigned int INFBEJJNIJO_TypeDefinitionIndex = 58732;
 
 	class INFBEJJNIJO : public ::System::Object
 	{
 	public:
 		::KFELGAIGHAP* DNCFBGANPCD; // 0x10
-		::GELIALJDFBL* FHAAHMEJMCI; // 0x18
-		::HIOAMIPNLIN* EAEJGPLLGMI; // 0x20
+		::HIOAMIPNLIN* EAEJGPLLGMI; // 0x18
+		::GELIALJDFBL* FHAAHMEJMCI; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + INFBEJJNIJO_CTOR_OFFSET))(this);

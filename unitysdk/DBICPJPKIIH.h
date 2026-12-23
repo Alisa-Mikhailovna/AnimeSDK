@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AGAGNDEHIOI.h"
-class GIPFFGFJCBF_PBICBEEGHJO;
+class GIPFFGFJCBF_GNHHMFGNOPA;
 class LEEEHNMHAAP;
 
-#define DBICPJPKIIH_CTOR_OFFSET UNITYSDK_OFFSET(0xEB86B30)
-#define DBICPJPKIIH_FIADDJLKIGB_OFFSET UNITYSDK_OFFSET(0xEB86AA0)
+#define DBICPJPKIIH_CTOR_OFFSET UNITYSDK_OFFSET(0xF5D7430)
+#define DBICPJPKIIH_FIADDJLKIGB_OFFSET UNITYSDK_OFFSET(0xF5D73A0)
 
-inline static constexpr unsigned int DBICPJPKIIH_TypeDefinitionIndex = 74072;
+inline static constexpr unsigned int DBICPJPKIIH_TypeDefinitionIndex = 75283;
 
 	class DBICPJPKIIH : public ::AGAGNDEHIOI
 	{
@@ -18,9 +18,9 @@ inline static constexpr unsigned int DBICPJPKIIH_TypeDefinitionIndex = 74072;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DBICPJPKIIH_CTOR_OFFSET))(this);
 		}
 
-		::LEEEHNMHAAP* FIADDJLKIGB(::GIPFFGFJCBF_PBICBEEGHJO* a1)
+		::LEEEHNMHAAP* FIADDJLKIGB(::GIPFFGFJCBF_GNHHMFGNOPA* a1)
 		{
-			return ((::LEEEHNMHAAP*(*)(::PVOID, ::GIPFFGFJCBF_PBICBEEGHJO*))((::PBYTE)hIl2Cpp + DBICPJPKIIH_FIADDJLKIGB_OFFSET))(this, a1);
+			return ((::LEEEHNMHAAP*(*)(::PVOID, ::GIPFFGFJCBF_GNHHMFGNOPA*))((::PBYTE)hIl2Cpp + DBICPJPKIIH_FIADDJLKIGB_OFFSET))(this, a1);
 		}
 
 	};

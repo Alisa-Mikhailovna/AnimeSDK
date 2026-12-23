@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class IMPNGAFPDLJ;
 
-#define IGJCMJCPBNK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3CB60)
+#define IGJCMJCPBNK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB2460)
 
-inline static constexpr unsigned int IGJCMJCPBNK_TypeDefinitionIndex = 43164;
+inline static constexpr unsigned int IGJCMJCPBNK_TypeDefinitionIndex = 43812;
 
 	class IGJCMJCPBNK : public ::System::Object
 	{

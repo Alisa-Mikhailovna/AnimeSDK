@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DisableRogueTitanBless; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OHPKLNDNPEA_CTOR_OFFSET UNITYSDK_OFFSET(0xC730BF0)
-#define OHPKLNDNPEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC730C20)
+#define OHPKLNDNPEA_CTOR_OFFSET UNITYSDK_OFFSET(0xCF5B730)
+#define OHPKLNDNPEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF5B760)
 
-inline static constexpr unsigned int OHPKLNDNPEA_TypeDefinitionIndex = 56178;
+inline static constexpr unsigned int OHPKLNDNPEA_TypeDefinitionIndex = 57307;
 
 	class OHPKLNDNPEA
 	{

@@ -7,22 +7,22 @@ namespace RPG::Client { class RoadRashGameAbility_FireProjectileCast; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CJPLKOILGIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE08B510)
-#define CJPLKOILGIG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE08B9A0)
-#define CJPLKOILGIG_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xE08BA40)
-#define CJPLKOILGIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE08B520)
-#define CJPLKOILGIG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xE08B9E0)
-#define CJPLKOILGIG_TICK_OFFSET UNITYSDK_OFFSET(0xE08B780)
+#define CJPLKOILGIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEA97860)
+#define CJPLKOILGIG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEA97CF0)
+#define CJPLKOILGIG_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xEA97D80)
+#define CJPLKOILGIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEA97870)
+#define CJPLKOILGIG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xEA97D30)
+#define CJPLKOILGIG_TICK_OFFSET UNITYSDK_OFFSET(0xEA97AD0)
 
-inline static constexpr unsigned int CJPLKOILGIG_TypeDefinitionIndex = 59660;
+inline static constexpr unsigned int CJPLKOILGIG_TypeDefinitionIndex = 60794;
 
 	class CJPLKOILGIG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::Client::RoadRashGameAbility_FireProjectileCast* OFKGLJOAMLD; // 0x18
-		::GHMGGIHEHJE* CFKHNPGEAJA; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
-		::MFIMCKDKDKG* LPCDHEMDNEL; // 0x30
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::MFIMCKDKDKG* LPCDHEMDNEL; // 0x20
+		::GHMGGIHEHJE* CFKHNPGEAJA; // 0x28
+		::RPG::Client::RoadRashGameAbility_FireProjectileCast* OFKGLJOAMLD; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::Client::RoadRashGameAbility_FireProjectileCast* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::Client::RoadRashGameAbility_FireProjectileCast*))((::PBYTE)hIl2Cpp + CJPLKOILGIG_CTOR_OFFSET))(this, a1, a2);

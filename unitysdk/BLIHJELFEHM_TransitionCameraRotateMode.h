@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BLIHJELFEHM_TransitionCameraRotateMode_TypeDefinitionIndex = 71587;
+inline static constexpr unsigned int BLIHJELFEHM_TransitionCameraRotateMode_TypeDefinitionIndex = 72793;
 
 	enum class BLIHJELFEHM_TransitionCameraRotateMode : ::System::Int32
 	{

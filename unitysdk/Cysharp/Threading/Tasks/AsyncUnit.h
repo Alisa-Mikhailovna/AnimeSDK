@@ -2,20 +2,20 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define CYSHARP_THREADING_TASKS_ASYNCUNIT_CCTOR_OFFSET UNITYSDK_OFFSET(0x203C4C10)
-#define CYSHARP_THREADING_TASKS_ASYNCUNIT_EQUALS_OFFSET UNITYSDK_OFFSET(0x30E00D0)
-#define CYSHARP_THREADING_TASKS_ASYNCUNIT_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x305E7C0)
-#define CYSHARP_THREADING_TASKS_ASYNCUNIT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3EADA50)
+#define CYSHARP_THREADING_TASKS_ASYNCUNIT_CCTOR_OFFSET UNITYSDK_OFFSET(0x212BE5B0)
+#define CYSHARP_THREADING_TASKS_ASYNCUNIT_EQUALS_OFFSET UNITYSDK_OFFSET(0x30F8270)
+#define CYSHARP_THREADING_TASKS_ASYNCUNIT_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3086EC0)
+#define CYSHARP_THREADING_TASKS_ASYNCUNIT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3EFCA30)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int AsyncUnit_TypeDefinitionIndex = 39061;
+	inline static constexpr unsigned int AsyncUnit_TypeDefinitionIndex = 39720;
 
 	struct alignas(4) AsyncUnit
 	{
 		static ::Cysharp::Threading::Tasks::AsyncUnit* StaticGet_Default()
 		{
-			return (::Cysharp::Threading::Tasks::AsyncUnit*)UnitySDK::FromName("Cysharp.Threading.Tasks", "AsyncUnit")->GetStaticField(0xB8D0);
+			return (::Cysharp::Threading::Tasks::AsyncUnit*)UnitySDK::FromName("Cysharp.Threading.Tasks", "AsyncUnit")->GetStaticField(0x4F00);
 		}
 
 		static ::System::Void _cctor()

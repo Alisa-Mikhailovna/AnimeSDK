@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int NEFGMEOHGLN_TypeDefinitionIndex = 50992;
+inline static constexpr unsigned int NEFGMEOHGLN_TypeDefinitionIndex = 52046;
 
 	class NEFGMEOHGLN : public ::System::Object
 	{

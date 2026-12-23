@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CRPCameraFlag_TypeDefinitionIndex = 38442;
+	inline static constexpr unsigned int CRPCameraFlag_TypeDefinitionIndex = 39102;
 
 	enum class CRPCameraFlag : ::System::Int32
 	{

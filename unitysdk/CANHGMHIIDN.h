@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddClientMazeBuff; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CANHGMHIIDN_CTOR_OFFSET UNITYSDK_OFFSET(0xCDFBD70)
-#define CANHGMHIIDN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDFBDC0)
+#define CANHGMHIIDN_CTOR_OFFSET UNITYSDK_OFFSET(0xD544AF0)
+#define CANHGMHIIDN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD544B40)
 
-inline static constexpr unsigned int CANHGMHIIDN_TypeDefinitionIndex = 59096;
+inline static constexpr unsigned int CANHGMHIIDN_TypeDefinitionIndex = 60228;
 
 	class CANHGMHIIDN
 	{

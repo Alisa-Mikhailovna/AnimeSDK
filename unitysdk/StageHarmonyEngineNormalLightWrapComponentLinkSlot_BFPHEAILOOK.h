@@ -4,9 +4,9 @@
 namespace RPG::CustomRP { class CustomAdditionalLightData; }
 namespace UnityEngine { class Light; }
 
-#define STAGEHARMONYENGINENORMALLIGHTWRAPCOMPONENTLINKSLOT_BFPHEAILOOK_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A4DA0)
+#define STAGEHARMONYENGINENORMALLIGHTWRAPCOMPONENTLINKSLOT_BFPHEAILOOK_CTOR_OFFSET UNITYSDK_OFFSET(0xFE7AF00)
 
-inline static constexpr unsigned int StageHarmonyEngineNormalLightWrapComponentLinkSlot_BFPHEAILOOK_TypeDefinitionIndex = 48399;
+inline static constexpr unsigned int StageHarmonyEngineNormalLightWrapComponentLinkSlot_BFPHEAILOOK_TypeDefinitionIndex = 49245;
 
 	class StageHarmonyEngineNormalLightWrapComponentLinkSlot_BFPHEAILOOK : public ::System::Object
 	{

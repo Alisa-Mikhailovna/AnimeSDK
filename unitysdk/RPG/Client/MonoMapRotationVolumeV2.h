@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_MONOMAPROTATIONVOLUMEV2_CTOR_OFFSET UNITYSDK_OFFSET(0xE29DE70)
+#define RPG_CLIENT_MONOMAPROTATIONVOLUMEV2_CTOR_OFFSET UNITYSDK_OFFSET(0xEC52D10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoMapRotationVolumeV2_TypeDefinitionIndex = 70558;
+	inline static constexpr unsigned int MonoMapRotationVolumeV2_TypeDefinitionIndex = 71760;
 
 	class MonoMapRotationVolumeV2 : public ::UnityEngine::MonoBehaviour
 	{

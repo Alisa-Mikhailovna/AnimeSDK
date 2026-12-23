@@ -5,18 +5,18 @@
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System { class Object; }
 
-#define PNJKHPMDMBP___C__DISPLAYCLASS3_1_CTOR_OFFSET UNITYSDK_OFFSET(0xCC6E0C0)
-#define PNJKHPMDMBP___C__DISPLAYCLASS3_1__ENTITYSORT_SORTBYMODIFIERDYNAMICFLOAT_B__2_OFFSET UNITYSDK_OFFSET(0xCC6EF80)
+#define PNJKHPMDMBP___C__DISPLAYCLASS3_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD4995E0)
+#define PNJKHPMDMBP___C__DISPLAYCLASS3_1__ENTITYSORT_SORTBYMODIFIERDYNAMICFLOAT_B__2_OFFSET UNITYSDK_OFFSET(0xD49A4A0)
 
-inline static constexpr unsigned int PNJKHPMDMBP___c__DisplayClass3_1_TypeDefinitionIndex = 56829;
+inline static constexpr unsigned int PNJKHPMDMBP___c__DisplayClass3_1_TypeDefinitionIndex = 57958;
 
-	template <typename T>
 	class PNJKHPMDMBP___c__DisplayClass3_1 : public ::System::Object
 	{
 	public:
 		::System::Object* CS___8__locals1; // 0x10
-		::RPG::GameCore::FixPoint score; // 0x18
-		::System::Int32 scoreCount; // 0x20
+		::System::Int32 scoreCount; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::GameCore::FixPoint score; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PNJKHPMDMBP___C__DISPLAYCLASS3_1_CTOR_OFFSET))(this);

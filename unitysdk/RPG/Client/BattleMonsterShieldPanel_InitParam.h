@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_CLIENT_BATTLEMONSTERSHIELDPANEL_INITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xD1A9AF0)
+#define RPG_CLIENT_BATTLEMONSTERSHIELDPANEL_INITPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xDA4B980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleMonsterShieldPanel_InitParam_TypeDefinitionIndex = 73765;
+	inline static constexpr unsigned int BattleMonsterShieldPanel_InitParam_TypeDefinitionIndex = 74976;
 
 	class BattleMonsterShieldPanel_InitParam : public ::System::Object
 	{

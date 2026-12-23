@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleEndReasonType_TypeDefinitionIndex = 25216;
+	inline static constexpr unsigned int BattleEndReasonType_TypeDefinitionIndex = 25873;
 
 	enum class BattleEndReasonType : ::System::Int32
 	{

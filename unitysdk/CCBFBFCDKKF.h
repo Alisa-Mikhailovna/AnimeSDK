@@ -5,10 +5,10 @@ namespace RPG::GameCore { class AddAdventureModifier; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CCBFBFCDKKF_CTOR_OFFSET UNITYSDK_OFFSET(0xCE265A0)
-#define CCBFBFCDKKF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE265D0)
+#define CCBFBFCDKKF_CTOR_OFFSET UNITYSDK_OFFSET(0xD7DF850)
+#define CCBFBFCDKKF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD7DF880)
 
-inline static constexpr unsigned int CCBFBFCDKKF_TypeDefinitionIndex = 59095;
+inline static constexpr unsigned int CCBFBFCDKKF_TypeDefinitionIndex = 60227;
 
 	class CCBFBFCDKKF
 	{

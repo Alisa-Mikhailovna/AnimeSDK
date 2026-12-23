@@ -5,7 +5,7 @@ namespace UnityEngine::UIElements { template <typename T> class ObjectPool_1; }
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int EventBase_1_TypeDefinitionIndex = 5940;
+	inline static constexpr unsigned int EventBase_1_TypeDefinitionIndex = 5953;
 
 	template <typename T>
 	class EventBase_1 : public ::UnityEngine::UIElements::EventBase

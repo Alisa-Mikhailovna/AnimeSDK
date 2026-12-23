@@ -5,25 +5,25 @@ class OGFNMNGJPIC;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define RPG_CLIENT_GRIDFIGHTBATTLEUTILS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA7D2E0)
-#define RPG_CLIENT_GRIDFIGHTBATTLEUTILS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA7D320)
-#define RPG_CLIENT_GRIDFIGHTBATTLEUTILS___C__GETDAMAGESTATISTICS_B__44_0_OFFSET UNITYSDK_OFFSET(0xDA7D330)
+#define RPG_CLIENT_GRIDFIGHTBATTLEUTILS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE408590)
+#define RPG_CLIENT_GRIDFIGHTBATTLEUTILS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE4085D0)
+#define RPG_CLIENT_GRIDFIGHTBATTLEUTILS___C__GETDAMAGESTATISTICS_B__44_0_OFFSET UNITYSDK_OFFSET(0xE4085E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBattleUtils___c_TypeDefinitionIndex = 74347;
+	inline static constexpr unsigned int GridFightBattleUtils___c_TypeDefinitionIndex = 75557;
 
 	class GridFightBattleUtils___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_3<::OGFNMNGJPIC*, ::OGFNMNGJPIC*, ::System::Int32>** StaticGet___9__44_0()
-		{
-			return (::System::Func_3<::OGFNMNGJPIC*, ::OGFNMNGJPIC*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CA90);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CA98);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E660);
+		}
+
+		static ::System::Func_3<::OGFNMNGJPIC*, ::OGFNMNGJPIC*, ::System::Int32>** StaticGet___9__44_0()
+		{
+			return (::System::Func_3<::OGFNMNGJPIC*, ::OGFNMNGJPIC*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E668);
 		}
 
 		static ::System::Void _cctor()

@@ -14,65 +14,65 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define EOBNGNENKNF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x164CB240)
-#define EOBNGNENKNF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x164CB270)
-#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_0_OFFSET UNITYSDK_OFFSET(0x164CB280)
-#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_1_OFFSET UNITYSDK_OFFSET(0x164CB610)
-#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_2_OFFSET UNITYSDK_OFFSET(0x164CB9C0)
-#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_3_OFFSET UNITYSDK_OFFSET(0x164CBD70)
-#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_4_OFFSET UNITYSDK_OFFSET(0x164CB5F0)
-#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_5_OFFSET UNITYSDK_OFFSET(0x164CB9A0)
-#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_6_OFFSET UNITYSDK_OFFSET(0x164CBD50)
-#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_7_OFFSET UNITYSDK_OFFSET(0x164CC100)
+#define EOBNGNENKNF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16F94260)
+#define EOBNGNENKNF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16F94290)
+#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_0_OFFSET UNITYSDK_OFFSET(0x16F942A0)
+#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_1_OFFSET UNITYSDK_OFFSET(0x16F94630)
+#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_2_OFFSET UNITYSDK_OFFSET(0x16F949E0)
+#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_3_OFFSET UNITYSDK_OFFSET(0x16F94D90)
+#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_4_OFFSET UNITYSDK_OFFSET(0x16F94610)
+#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_5_OFFSET UNITYSDK_OFFSET(0x16F949C0)
+#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_6_OFFSET UNITYSDK_OFFSET(0x16F94D70)
+#define EOBNGNENKNF___C__HANDLEPOSTPROCESS_B__1_7_OFFSET UNITYSDK_OFFSET(0x16F95120)
 
-inline static constexpr unsigned int EOBNGNENKNF___c_TypeDefinitionIndex = 69086;
+inline static constexpr unsigned int EOBNGNENKNF___c_TypeDefinitionIndex = 70287;
 
 	class EOBNGNENKNF___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::BLMOKNLHELE*, ::RPG::Client::IRogueMiracle*>** StaticGet___9__1_6()
+		static ::System::Func_2<::IGJPLPAALGG*, ::RPG::Client::IRogueMiracle*>** StaticGet___9__1_5()
 		{
-			return (::System::Func_2<::BLMOKNLHELE*, ::RPG::Client::IRogueMiracle*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30350);
+			return (::System::Func_2<::IGJPLPAALGG*, ::RPG::Client::IRogueMiracle*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9330);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::LFLFBJGMJCF*>*, ::HGOGDMAKHBE*>** StaticGet___9__1_3()
 		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::LFLFBJGMJCF*>*, ::HGOGDMAKHBE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30358);
-		}
-
-		static ::System::Func_2<::LFLFBJGMJCF*, ::RPG::Client::IRogueMiracle*>** StaticGet___9__1_7()
-		{
-			return (::System::Func_2<::LFLFBJGMJCF*, ::RPG::Client::IRogueMiracle*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30360);
-		}
-
-		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::LDOLNMEMGGL*>*, ::BNLCDPIPJBJ*>** StaticGet___9__1_0()
-		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::LDOLNMEMGGL*>*, ::BNLCDPIPJBJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30368);
-		}
-
-		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::BLMOKNLHELE*>*, ::PBFCMNEMBDI*>** StaticGet___9__1_2()
-		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::BLMOKNLHELE*>*, ::PBFCMNEMBDI*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30370);
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::LFLFBJGMJCF*>*, ::HGOGDMAKHBE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9338);
 		}
 
 		static ::System::Func_2<::LDOLNMEMGGL*, ::RPG::Client::IRogueMiracle*>** StaticGet___9__1_4()
 		{
-			return (::System::Func_2<::LDOLNMEMGGL*, ::RPG::Client::IRogueMiracle*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30378);
+			return (::System::Func_2<::LDOLNMEMGGL*, ::RPG::Client::IRogueMiracle*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9340);
 		}
 
-		static ::System::Func_2<::IGJPLPAALGG*, ::RPG::Client::IRogueMiracle*>** StaticGet___9__1_5()
+		static ::System::Func_2<::LFLFBJGMJCF*, ::RPG::Client::IRogueMiracle*>** StaticGet___9__1_7()
 		{
-			return (::System::Func_2<::IGJPLPAALGG*, ::RPG::Client::IRogueMiracle*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30380);
+			return (::System::Func_2<::LFLFBJGMJCF*, ::RPG::Client::IRogueMiracle*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9348);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::BLMOKNLHELE*>*, ::PBFCMNEMBDI*>** StaticGet___9__1_2()
+		{
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::BLMOKNLHELE*>*, ::PBFCMNEMBDI*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9350);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::IGJPLPAALGG*>*, ::CKNHDOLPFEK*>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::IGJPLPAALGG*>*, ::CKNHDOLPFEK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30388);
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::IGJPLPAALGG*>*, ::CKNHDOLPFEK*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9358);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::LDOLNMEMGGL*>*, ::BNLCDPIPJBJ*>** StaticGet___9__1_0()
+		{
+			return (::System::Func_2<::System::Collections::Generic::IEnumerable_1<::LDOLNMEMGGL*>*, ::BNLCDPIPJBJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9360);
+		}
+
+		static ::System::Func_2<::BLMOKNLHELE*, ::RPG::Client::IRogueMiracle*>** StaticGet___9__1_6()
+		{
+			return (::System::Func_2<::BLMOKNLHELE*, ::RPG::Client::IRogueMiracle*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9368);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30390);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9370);
 		}
 
 		static ::System::Void _cctor()

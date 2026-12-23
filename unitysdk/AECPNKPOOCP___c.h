@@ -4,18 +4,18 @@
 class AECPNKPOOCP;
 namespace System { class Object; }
 
-#define AECPNKPOOCP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFEDBF0)
-#define AECPNKPOOCP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFEDC30)
-#define AECPNKPOOCP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1EFEDC40)
+#define AECPNKPOOCP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE96250)
+#define AECPNKPOOCP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE96290)
+#define AECPNKPOOCP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FE962A0)
 
-inline static constexpr unsigned int AECPNKPOOCP___c_TypeDefinitionIndex = 26584;
+inline static constexpr unsigned int AECPNKPOOCP___c_TypeDefinitionIndex = 27242;
 
 	class AECPNKPOOCP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x386F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x25650);
 		}
 
 		static ::System::Void _cctor()

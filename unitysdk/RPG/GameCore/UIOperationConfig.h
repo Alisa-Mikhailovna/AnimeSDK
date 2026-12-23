@@ -6,12 +6,12 @@ namespace RPG::GameCore { class UIOperation; }
 namespace RPG::GameCore { class UIOperationConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_UIOPERATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE82D00)
-#define RPG_GAMECORE_UIOPERATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE81CC0)
+#define RPG_GAMECORE_UIOPERATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2CC70)
+#define RPG_GAMECORE_UIOPERATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD2BC30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UIOperationConfig_TypeDefinitionIndex = 24884;
+	inline static constexpr unsigned int UIOperationConfig_TypeDefinitionIndex = 25536;
 
 	class UIOperationConfig : public ::RPG::GameCore::JsonConfig
 	{

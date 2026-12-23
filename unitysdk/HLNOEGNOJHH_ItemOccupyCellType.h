@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HLNOEGNOJHH_ItemOccupyCellType_TypeDefinitionIndex = 80494;
+inline static constexpr unsigned int HLNOEGNOJHH_ItemOccupyCellType_TypeDefinitionIndex = 82075;
 
 	enum class HLNOEGNOJHH_ItemOccupyCellType : ::System::Int32
 	{

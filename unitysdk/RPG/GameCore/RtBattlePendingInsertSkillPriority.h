@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattlePendingInsertSkillPriority_TypeDefinitionIndex = 55401;
+	inline static constexpr unsigned int RtBattlePendingInsertSkillPriority_TypeDefinitionIndex = 56530;
 
 	enum class RtBattlePendingInsertSkillPriority : ::System::Int32
 	{

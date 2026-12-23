@@ -5,19 +5,19 @@ namespace RPG::Client { class GridFightGameRef; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS98_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB2CCB0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS98_0__UNLIKE_B__0_OFFSET UNITYSDK_OFFSET(0xDB2CCC0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS98_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4B4D30)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS98_0__UNLIKE_B__0_OFFSET UNITYSDK_OFFSET(0xE4B7FB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRef___c__DisplayClass98_0_TypeDefinitionIndex = 66263;
+	inline static constexpr unsigned int GridFightGameRef___c__DisplayClass98_0_TypeDefinitionIndex = 67451;
 
 	class GridFightGameRef___c__DisplayClass98_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Boolean>* callback; // 0x10
-		::System::String* id; // 0x18
-		::RPG::Client::GridFightGameRef* __4__this; // 0x20
+		::System::String* id; // 0x10
+		::RPG::Client::GridFightGameRef* __4__this; // 0x18
+		::System::Action_1<::System::Boolean>* callback; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS98_0_CTOR_OFFSET))(this);

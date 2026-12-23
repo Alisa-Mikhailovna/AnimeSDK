@@ -3,7 +3,7 @@
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int PinAlignment_TypeDefinitionIndex = 38900;
+	inline static constexpr unsigned int PinAlignment_TypeDefinitionIndex = 39559;
 
 	enum class PinAlignment : ::System::Int32
 	{

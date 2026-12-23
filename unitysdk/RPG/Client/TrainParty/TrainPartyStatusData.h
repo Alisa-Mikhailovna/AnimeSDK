@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_TRAINPARTY_TRAINPARTYSTATUSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xED691C0)
+#define RPG_CLIENT_TRAINPARTY_TRAINPARTYSTATUSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF761BA0)
 
 namespace RPG::Client::TrainParty
 {
-	inline static constexpr unsigned int TrainPartyStatusData_TypeDefinitionIndex = 76515;
+	inline static constexpr unsigned int TrainPartyStatusData_TypeDefinitionIndex = 77759;
 
 	class TrainPartyStatusData : public ::System::Object
 	{

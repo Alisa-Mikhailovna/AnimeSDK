@@ -6,19 +6,19 @@ namespace RPG::Client { class GridFightRole; }
 namespace RPG::Client { class GridFightSpotLightConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREFSPOTLIGHTRECOMMEND_COMPARETO_OFFSET UNITYSDK_OFFSET(0xDB3F520)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFSPOTLIGHTRECOMMEND_CTOR_OFFSET UNITYSDK_OFFSET(0xDB2D9A0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFSPOTLIGHTRECOMMEND_COMPARETO_OFFSET UNITYSDK_OFFSET(0xE4C7CB0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFSPOTLIGHTRECOMMEND_CTOR_OFFSET UNITYSDK_OFFSET(0xE4B8AC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRefSpotLightRecommend_TypeDefinitionIndex = 66284;
+	inline static constexpr unsigned int GridFightGameRefSpotLightRecommend_TypeDefinitionIndex = 67472;
 
 	class GridFightGameRefSpotLightRecommend : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightRole* Role; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::GridFightSpotLightConfig*>* SecondRecommends; // 0x18
-		::System::Collections::Generic::List_1<::RPG::Client::GridFightSpotLightConfig*>* MainRecommends; // 0x20
+		::System::Collections::Generic::List_1<::RPG::Client::GridFightSpotLightConfig*>* MainRecommends; // 0x10
+		::RPG::Client::GridFightRole* Role; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::GridFightSpotLightConfig*>* SecondRecommends; // 0x20
 		::System::Int32 Index; // 0x28
 		::System::Void _ctor()
 		{

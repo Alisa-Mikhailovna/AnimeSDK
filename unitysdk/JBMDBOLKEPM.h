@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterMaterialEffectEnable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JBMDBOLKEPM_CTOR_OFFSET UNITYSDK_OFFSET(0xB8AD030)
-#define JBMDBOLKEPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8AD060)
+#define JBMDBOLKEPM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF89730)
+#define JBMDBOLKEPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF89760)
 
-inline static constexpr unsigned int JBMDBOLKEPM_TypeDefinitionIndex = 54384;
+inline static constexpr unsigned int JBMDBOLKEPM_TypeDefinitionIndex = 55513;
 
 	class JBMDBOLKEPM
 	{

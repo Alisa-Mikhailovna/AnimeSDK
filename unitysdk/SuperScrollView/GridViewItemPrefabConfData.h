@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define SUPERSCROLLVIEW_GRIDVIEWITEMPREFABCONFDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4B2EC0)
+#define SUPERSCROLLVIEW_GRIDVIEWITEMPREFABCONFDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE892E0)
 
 namespace SuperScrollView
 {
-	inline static constexpr unsigned int GridViewItemPrefabConfData_TypeDefinitionIndex = 48680;
+	inline static constexpr unsigned int GridViewItemPrefabConfData_TypeDefinitionIndex = 49527;
 
 	class GridViewItemPrefabConfData : public ::System::Object
 	{

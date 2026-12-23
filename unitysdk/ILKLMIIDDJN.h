@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleConvertBuff; }
 
-#define ILKLMIIDDJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3E990)
-#define ILKLMIIDDJN_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DD3E9A0)
+#define ILKLMIIDDJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB42C0)
+#define ILKLMIIDDJN_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EBB42D0)
 
-inline static constexpr unsigned int ILKLMIIDDJN_TypeDefinitionIndex = 44078;
+inline static constexpr unsigned int ILKLMIIDDJN_TypeDefinitionIndex = 44736;
 
 	class ILKLMIIDDJN : public ::BKABEBEPPJK
 	{

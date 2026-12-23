@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JDEKPPKFFIB_CounterType_TypeDefinitionIndex = 73385;
+inline static constexpr unsigned int JDEKPPKFFIB_CounterType_TypeDefinitionIndex = 74596;
 
 	enum class JDEKPPKFFIB_CounterType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceSkipType_TypeDefinitionIndex = 10480;
+	inline static constexpr unsigned int PerformanceSkipType_TypeDefinitionIndex = 10771;
 
 	enum class PerformanceSkipType : ::System::Int32
 	{

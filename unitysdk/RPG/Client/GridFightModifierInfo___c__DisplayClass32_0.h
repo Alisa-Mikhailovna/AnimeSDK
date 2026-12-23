@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class EJIMJEHPKHN;
 
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBE3AB0)
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS32_0__ISALLTRAITDEACTIVATED_B__0_OFFSET UNITYSDK_OFFSET(0xDBE4670)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE504660)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__DISPLAYCLASS32_0__ISALLTRAITDEACTIVATED_B__0_OFFSET UNITYSDK_OFFSET(0xE505110)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightModifierInfo___c__DisplayClass32_0_TypeDefinitionIndex = 66677;
+	inline static constexpr unsigned int GridFightModifierInfo___c__DisplayClass32_0_TypeDefinitionIndex = 67869;
 
 	class GridFightModifierInfo___c__DisplayClass32_0 : public ::System::Object
 	{

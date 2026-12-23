@@ -9,12 +9,12 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitBatchItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITBATCHITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA7350)
-#define RPG_GAMECORE_WAITBATCHITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA7010)
+#define RPG_GAMECORE_WAITBATCHITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD51320)
+#define RPG_GAMECORE_WAITBATCHITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD50FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitBatchItem_TypeDefinitionIndex = 24215;
+	inline static constexpr unsigned int WaitBatchItem_TypeDefinitionIndex = 24865;
 
 	class WaitBatchItem : public ::RPG::GameCore::JsonConfig
 	{

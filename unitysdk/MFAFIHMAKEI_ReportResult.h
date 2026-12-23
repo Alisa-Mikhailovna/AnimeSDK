@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MFAFIHMAKEI_ReportResult_TypeDefinitionIndex = 59905;
+inline static constexpr unsigned int MFAFIHMAKEI_ReportResult_TypeDefinitionIndex = 61041;
 
 	enum class MFAFIHMAKEI_ReportResult : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByCurrentSkillName; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BICPGBNJMOL_CTOR_OFFSET UNITYSDK_OFFSET(0xBE29310)
-#define BICPGBNJMOL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE29340)
+#define BICPGBNJMOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC540380)
+#define BICPGBNJMOL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5403B0)
 
-inline static constexpr unsigned int BICPGBNJMOL_TypeDefinitionIndex = 55082;
+inline static constexpr unsigned int BICPGBNJMOL_TypeDefinitionIndex = 56211;
 
 	class BICPGBNJMOL
 	{

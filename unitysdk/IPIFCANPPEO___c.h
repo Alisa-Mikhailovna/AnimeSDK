@@ -4,18 +4,18 @@
 class IPIFCANPPEO;
 namespace System { class Object; }
 
-#define IPIFCANPPEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9ED030)
-#define IPIFCANPPEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9ED060)
-#define IPIFCANPPEO___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F9ED070)
+#define IPIFCANPPEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208C6020)
+#define IPIFCANPPEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208C6050)
+#define IPIFCANPPEO___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x208C6060)
 
-inline static constexpr unsigned int IPIFCANPPEO___c_TypeDefinitionIndex = 34455;
+inline static constexpr unsigned int IPIFCANPPEO___c_TypeDefinitionIndex = 35213;
 
 	class IPIFCANPPEO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59A50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x401A0);
 		}
 
 		static ::System::Void _cctor()

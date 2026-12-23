@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Rendering/FieldPrecision.h"
 namespace System { class String; }
 
-#define UNITYENGINE_RENDERING_SURFACEDATAATTRIBUTES_CTOR_1_OFFSET UNITYSDK_OFFSET(0x2057B3E0)
-#define UNITYENGINE_RENDERING_SURFACEDATAATTRIBUTES_CTOR_OFFSET UNITYSDK_OFFSET(0x2057B380)
+#define UNITYENGINE_RENDERING_SURFACEDATAATTRIBUTES_CTOR_1_OFFSET UNITYSDK_OFFSET(0x21472920)
+#define UNITYENGINE_RENDERING_SURFACEDATAATTRIBUTES_CTOR_OFFSET UNITYSDK_OFFSET(0x214728C0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int SurfaceDataAttributes_TypeDefinitionIndex = 36503;
+	inline static constexpr unsigned int SurfaceDataAttributes_TypeDefinitionIndex = 37261;
 
 	class SurfaceDataAttributes : public ::System::Attribute
 	{

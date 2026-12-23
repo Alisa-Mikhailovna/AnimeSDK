@@ -6,17 +6,17 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::IO { class TextReader; }
 
-#define SYSTEM_IO_TEXTREADER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D3F6BA0)
-#define SYSTEM_IO_TEXTREADER_CLOSE_OFFSET UNITYSDK_OFFSET(0x1D3F6200)
-#define SYSTEM_IO_TEXTREADER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D3F0F30)
-#define SYSTEM_IO_TEXTREADER_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x1D3F1900)
-#define SYSTEM_IO_TEXTREADER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1D3F62E0)
-#define SYSTEM_IO_TEXTREADER_PEEK_OFFSET UNITYSDK_OFFSET(0x1D3F63C0)
-#define SYSTEM_IO_TEXTREADER_READLINE_OFFSET UNITYSDK_OFFSET(0x1D3F6760)
-#define SYSTEM_IO_TEXTREADER_READTOEND_OFFSET UNITYSDK_OFFSET(0x1D3F65F0)
-#define SYSTEM_IO_TEXTREADER_READ_1_OFFSET UNITYSDK_OFFSET(0x1D3F63E0)
-#define SYSTEM_IO_TEXTREADER_READ_OFFSET UNITYSDK_OFFSET(0x1D3F63D0)
-#define SYSTEM_IO_TEXTREADER_SYNCHRONIZED_OFFSET UNITYSDK_OFFSET(0x1D3F6AF0)
+#define SYSTEM_IO_TEXTREADER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E235EC0)
+#define SYSTEM_IO_TEXTREADER_CLOSE_OFFSET UNITYSDK_OFFSET(0x1E235520)
+#define SYSTEM_IO_TEXTREADER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2302E0)
+#define SYSTEM_IO_TEXTREADER_DISPOSE_1_OFFSET UNITYSDK_OFFSET(0x1E230CA0)
+#define SYSTEM_IO_TEXTREADER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E235600)
+#define SYSTEM_IO_TEXTREADER_PEEK_OFFSET UNITYSDK_OFFSET(0x1E2356E0)
+#define SYSTEM_IO_TEXTREADER_READLINE_OFFSET UNITYSDK_OFFSET(0x1E235A80)
+#define SYSTEM_IO_TEXTREADER_READTOEND_OFFSET UNITYSDK_OFFSET(0x1E235910)
+#define SYSTEM_IO_TEXTREADER_READ_1_OFFSET UNITYSDK_OFFSET(0x1E235700)
+#define SYSTEM_IO_TEXTREADER_READ_OFFSET UNITYSDK_OFFSET(0x1E2356F0)
+#define SYSTEM_IO_TEXTREADER_SYNCHRONIZED_OFFSET UNITYSDK_OFFSET(0x1E235E10)
 
 namespace System::IO
 {
@@ -25,19 +25,19 @@ namespace System::IO
 	class TextReader : public ::System::MarshalByRefObject
 	{
 	public:
+		static ::System::IO::TextReader** StaticGet_Null()
+		{
+			return (::System::IO::TextReader**)UnitySDK::FromName("System.IO", "TextReader")->GetStaticField(0x13670);
+		}
+
 		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet__ReadDelegate()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("System.IO", "TextReader")->GetStaticField(0x18D50);
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("System.IO", "TextReader")->GetStaticField(0x13678);
 		}
 
 		static ::System::Func_2<::System::Object*, ::System::String*>** StaticGet__ReadLineDelegate()
 		{
-			return (::System::Func_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("System.IO", "TextReader")->GetStaticField(0x18D58);
-		}
-
-		static ::System::IO::TextReader** StaticGet_Null()
-		{
-			return (::System::IO::TextReader**)UnitySDK::FromName("System.IO", "TextReader")->GetStaticField(0x18D60);
+			return (::System::Func_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("System.IO", "TextReader")->GetStaticField(0x13680);
 		}
 
 		::System::Void _ctor()

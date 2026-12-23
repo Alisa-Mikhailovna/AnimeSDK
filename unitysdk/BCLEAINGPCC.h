@@ -4,9 +4,9 @@ class HLJNBBHKKMI;
 class JMHHBMNIJJB;
 namespace UnityEngine { class Transform; }
 
-#define BCLEAINGPCC_CTOR_OFFSET UNITYSDK_OFFSET(0x170A9880)
+#define BCLEAINGPCC_CTOR_OFFSET UNITYSDK_OFFSET(0xBB12290)
 
-inline static constexpr unsigned int BCLEAINGPCC_TypeDefinitionIndex = 79950;
+inline static constexpr unsigned int BCLEAINGPCC_TypeDefinitionIndex = 81531;
 
 	class BCLEAINGPCC
 	{

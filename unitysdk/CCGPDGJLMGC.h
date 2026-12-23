@@ -6,11 +6,11 @@ class OIIPJFDNPAH;
 namespace RPG::Client::TrainParty { class TrainPartyBuildDIYItem; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CCGPDGJLMGC_LGKGDLPFNCF_OFFSET UNITYSDK_OFFSET(0xCE2D890)
-#define CCGPDGJLMGC_NNMMBCDGKHL_OFFSET UNITYSDK_OFFSET(0xCE2E6D0)
-#define CCGPDGJLMGC_PAAEJIIFCNG_OFFSET UNITYSDK_OFFSET(0xCE2D8E0)
+#define CCGPDGJLMGC_LGKGDLPFNCF_OFFSET UNITYSDK_OFFSET(0xD7E7BF0)
+#define CCGPDGJLMGC_NNMMBCDGKHL_OFFSET UNITYSDK_OFFSET(0xD7E8A30)
+#define CCGPDGJLMGC_PAAEJIIFCNG_OFFSET UNITYSDK_OFFSET(0xD7E7C40)
 
-inline static constexpr unsigned int CCGPDGJLMGC_TypeDefinitionIndex = 70114;
+inline static constexpr unsigned int CCGPDGJLMGC_TypeDefinitionIndex = 71316;
 
 	class CCGPDGJLMGC : public ::System::Object
 	{

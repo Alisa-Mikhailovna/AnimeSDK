@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION5USBMACNATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CBC0490)
-#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION5USBMACNATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CBBF060)
+#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION5USBMACNATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9DBC90)
+#define INCONTROL_NATIVEDEVICEPROFILES_PLAYSTATION5USBMACNATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1D9DA860)
 
 namespace InControl::NativeDeviceProfiles
 {
-	inline static constexpr unsigned int PlayStation5USBMacNativeProfile_TypeDefinitionIndex = 42241;
+	inline static constexpr unsigned int PlayStation5USBMacNativeProfile_TypeDefinitionIndex = 42899;
 
 	class PlayStation5USBMacNativeProfile : public ::InControl::InputDeviceProfile
 	{

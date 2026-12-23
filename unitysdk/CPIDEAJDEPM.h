@@ -3,10 +3,10 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector2.h"
 
-#define CPIDEAJDEPM_NDFCJNAMFJG_OFFSET UNITYSDK_OFFSET(0x3E94820)
-#define CPIDEAJDEPM_PEFLJDOKOIL_OFFSET UNITYSDK_OFFSET(0x3E947B0)
+#define CPIDEAJDEPM_NDFCJNAMFJG_OFFSET UNITYSDK_OFFSET(0x3EE2570)
+#define CPIDEAJDEPM_PEFLJDOKOIL_OFFSET UNITYSDK_OFFSET(0x3EE2500)
 
-inline static constexpr unsigned int CPIDEAJDEPM_TypeDefinitionIndex = 6229;
+inline static constexpr unsigned int CPIDEAJDEPM_TypeDefinitionIndex = 6242;
 
 	struct alignas(4) CPIDEAJDEPM
 	{

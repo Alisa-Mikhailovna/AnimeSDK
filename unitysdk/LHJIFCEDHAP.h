@@ -1,29 +1,29 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/GELIALJDFBL.h"
-class LHJIFCEDHAP_NDCJAJHGHCO;
+class LHJIFCEDHAP_NAHBCJGHOBJ;
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class PropCurveSetStartPoint; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define LHJIFCEDHAP_CTOR_OFFSET UNITYSDK_OFFSET(0xBF4CF50)
-#define LHJIFCEDHAP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBF4CF60)
-#define LHJIFCEDHAP_INMFMFPMMOC_OFFSET UNITYSDK_OFFSET(0xBF4D930)
-#define LHJIFCEDHAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF4D130)
-#define LHJIFCEDHAP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBF4D080)
-#define LHJIFCEDHAP_TICK_OFFSET UNITYSDK_OFFSET(0xBF4D8D0)
+#define LHJIFCEDHAP_CTOR_OFFSET UNITYSDK_OFFSET(0xC6ABC00)
+#define LHJIFCEDHAP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC6ABC10)
+#define LHJIFCEDHAP_INMFMFPMMOC_OFFSET UNITYSDK_OFFSET(0xC6AC5C0)
+#define LHJIFCEDHAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6ABDE0)
+#define LHJIFCEDHAP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC6ABD30)
+#define LHJIFCEDHAP_TICK_OFFSET UNITYSDK_OFFSET(0xC6AC560)
 
-inline static constexpr unsigned int LHJIFCEDHAP_TypeDefinitionIndex = 59573;
+inline static constexpr unsigned int LHJIFCEDHAP_TypeDefinitionIndex = 60707;
 
 	class LHJIFCEDHAP : public ::GELIALJDFBL
 	{
 	public:
-		::LHJIFCEDHAP_NDCJAJHGHCO* MBOEDFCNCJF; // 0x18
-		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x20
-		::RPG::GameCore::PropCurveSetStartPoint* OFKGLJOAMLD; // 0x28
-		::System::String* IJMGEMMNNPI; // 0x30
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x38
+		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x18
+		::RPG::GameCore::PropCurveSetStartPoint* OFKGLJOAMLD; // 0x20
+		::LHJIFCEDHAP_NAHBCJGHOBJ* MBOEDFCNCJF; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x30
+		::System::String* IJMGEMMNNPI; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropCurveSetStartPoint* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PropCurveSetStartPoint*))((::PBYTE)hIl2Cpp + LHJIFCEDHAP_CTOR_OFFSET))(this, a1, a2);

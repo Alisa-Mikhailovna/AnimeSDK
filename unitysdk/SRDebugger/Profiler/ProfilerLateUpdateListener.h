@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class Action; }
 
-#define SRDEBUGGER_PROFILER_PROFILERLATEUPDATELISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFEBEA0)
-#define SRDEBUGGER_PROFILER_PROFILERLATEUPDATELISTENER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1FFEBE80)
+#define SRDEBUGGER_PROFILER_PROFILERLATEUPDATELISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE7380)
+#define SRDEBUGGER_PROFILER_PROFILERLATEUPDATELISTENER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x20EE7360)
 
 namespace SRDebugger::Profiler
 {
-	inline static constexpr unsigned int ProfilerLateUpdateListener_TypeDefinitionIndex = 39021;
+	inline static constexpr unsigned int ProfilerLateUpdateListener_TypeDefinitionIndex = 39680;
 
 	class ProfilerLateUpdateListener : public ::UnityEngine::MonoBehaviour
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HAGAHJEDCHF_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC790F0)
-#define HAGAHJEDCHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC79130)
+#define HAGAHJEDCHF_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EAEA0B0)
+#define HAGAHJEDCHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEA0F0)
 
-inline static constexpr unsigned int HAGAHJEDCHF_TypeDefinitionIndex = 44468;
+inline static constexpr unsigned int HAGAHJEDCHF_TypeDefinitionIndex = 45126;
 
 	class HAGAHJEDCHF : public ::System::Object
 	{

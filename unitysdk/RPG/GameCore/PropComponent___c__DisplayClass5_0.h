@@ -4,12 +4,12 @@
 namespace RPG::Client { class IAssetOperation; }
 namespace RPG::GameCore { class PropComponent; }
 
-#define RPG_GAMECORE_PROPCOMPONENT___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF2215D0)
-#define RPG_GAMECORE_PROPCOMPONENT___C__DISPLAYCLASS5_0__INITPUZZLE_B__0_OFFSET UNITYSDK_OFFSET(0xF2354D0)
+#define RPG_GAMECORE_PROPCOMPONENT___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFBFCD70)
+#define RPG_GAMECORE_PROPCOMPONENT___C__DISPLAYCLASS5_0__INITPUZZLE_B__0_OFFSET UNITYSDK_OFFSET(0xFBFCD80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropComponent___c__DisplayClass5_0_TypeDefinitionIndex = 58599;
+	inline static constexpr unsigned int PropComponent___c__DisplayClass5_0_TypeDefinitionIndex = 59730;
 
 	class PropComponent___c__DisplayClass5_0 : public ::System::Object
 	{

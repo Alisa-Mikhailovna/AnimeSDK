@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BossInfoBarCustomizedBaseClickConfig; }
 namespace RPG::GameCore { class ShowBossInfoBar; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SHOWBOSSINFOBAR_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEB8A0)
-#define RPG_GAMECORE_SHOWBOSSINFOBAR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECEB8B0)
-#define RPG_GAMECORE_SHOWBOSSINFOBAR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECEB870)
+#define RPG_GAMECORE_SHOWBOSSINFOBAR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC33220)
+#define RPG_GAMECORE_SHOWBOSSINFOBAR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC33230)
+#define RPG_GAMECORE_SHOWBOSSINFOBAR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC331F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowBossInfoBar_TypeDefinitionIndex = 23363;
+	inline static constexpr unsigned int ShowBossInfoBar_TypeDefinitionIndex = 24011;
 
 	class ShowBossInfoBar : public ::RPG::GameCore::TaskConfig
 	{

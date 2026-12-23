@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByScepterProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MBNEFGJKKFC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0D4340)
-#define MBNEFGJKKFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0D4420)
+#define MBNEFGJKKFC_CTOR_OFFSET UNITYSDK_OFFSET(0xC897760)
+#define MBNEFGJKKFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC897840)
 
-inline static constexpr unsigned int MBNEFGJKKFC_TypeDefinitionIndex = 56651;
+inline static constexpr unsigned int MBNEFGJKKFC_TypeDefinitionIndex = 57780;
 
 	class MBNEFGJKKFC
 	{

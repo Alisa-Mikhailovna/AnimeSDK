@@ -5,7 +5,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int AsyncTriggerBase_1_TypeDefinitionIndex = 39428;
+	inline static constexpr unsigned int AsyncTriggerBase_1_TypeDefinitionIndex = 40087;
 
 	template <typename T>
 	class AsyncTriggerBase_1 : public ::UnityEngine::MonoBehaviour

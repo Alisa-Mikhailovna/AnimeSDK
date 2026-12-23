@@ -3,11 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-inline static constexpr unsigned int MCDOACMKKGJ___c__DisplayClass1_0_2_TypeDefinitionIndex = 50981;
+inline static constexpr unsigned int MCDOACMKKGJ___c__DisplayClass1_0_2_TypeDefinitionIndex = 52021;
 
 	template <typename T1, typename T2>
 	class MCDOACMKKGJ___c__DisplayClass1_0_2 : public ::System::Object
 	{
 	public:
+		::System::Int32 count; // 0x0
 		::System::Action_2<::System::Int32, T1>* onLoaded; // 0x0
 	};

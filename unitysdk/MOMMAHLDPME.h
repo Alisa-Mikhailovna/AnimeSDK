@@ -3,10 +3,10 @@
 #include "unitysdk/JNOCOHFFHCP.h"
 namespace RPG::GameCore { class PropComponent; }
 
-#define MOMMAHLDPME_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F3D20)
-#define MOMMAHLDPME_GET_ICONID_OFFSET UNITYSDK_OFFSET(0xC2F3B40)
+#define MOMMAHLDPME_CTOR_OFFSET UNITYSDK_OFFSET(0xCA90400)
+#define MOMMAHLDPME_GET_ICONID_OFFSET UNITYSDK_OFFSET(0xCA901C0)
 
-inline static constexpr unsigned int MOMMAHLDPME_TypeDefinitionIndex = 62021;
+inline static constexpr unsigned int MOMMAHLDPME_TypeDefinitionIndex = 63182;
 
 	class MOMMAHLDPME : public ::JNOCOHFFHCP
 	{

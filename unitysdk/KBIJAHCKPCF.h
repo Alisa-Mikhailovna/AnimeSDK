@@ -3,10 +3,10 @@
 class EOKEPOEOCBJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KBIJAHCKPCF_CTOR_OFFSET UNITYSDK_OFFSET(0xBB8A660)
-#define KBIJAHCKPCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB8A690)
+#define KBIJAHCKPCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC26E660)
+#define KBIJAHCKPCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC26E690)
 
-inline static constexpr unsigned int KBIJAHCKPCF_TypeDefinitionIndex = 55331;
+inline static constexpr unsigned int KBIJAHCKPCF_TypeDefinitionIndex = 56460;
 
 	class KBIJAHCKPCF
 	{

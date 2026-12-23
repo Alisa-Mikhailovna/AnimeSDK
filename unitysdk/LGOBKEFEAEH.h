@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerRogueEnterNextRoom; }
 
-#define LGOBKEFEAEH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF34610)
-#define LGOBKEFEAEH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF34640)
+#define LGOBKEFEAEH_CTOR_OFFSET UNITYSDK_OFFSET(0xC693010)
+#define LGOBKEFEAEH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC693040)
 
-inline static constexpr unsigned int LGOBKEFEAEH_TypeDefinitionIndex = 60064;
+inline static constexpr unsigned int LGOBKEFEAEH_TypeDefinitionIndex = 61200;
 
 	class LGOBKEFEAEH
 	{

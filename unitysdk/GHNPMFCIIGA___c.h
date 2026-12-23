@@ -5,23 +5,23 @@ namespace RPG::Client { class PlanetFesMiniGameBetUp; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define GHNPMFCIIGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16967110)
-#define GHNPMFCIIGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16967140)
-#define GHNPMFCIIGA___C__CREATEBETUPS_B__1_0_OFFSET UNITYSDK_OFFSET(0x16967150)
+#define GHNPMFCIIGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x174BBD20)
+#define GHNPMFCIIGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x174BBD50)
+#define GHNPMFCIIGA___C__CREATEBETUPS_B__1_0_OFFSET UNITYSDK_OFFSET(0x174BBD60)
 
-inline static constexpr unsigned int GHNPMFCIIGA___c_TypeDefinitionIndex = 68548;
+inline static constexpr unsigned int GHNPMFCIIGA___c_TypeDefinitionIndex = 69740;
 
 	class GHNPMFCIIGA___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69060);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::PlanetFesMiniGameBetUp*>** StaticGet___9__1_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::PlanetFesMiniGameBetUp*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69068);
+			return (::System::Comparison_1<::RPG::Client::PlanetFesMiniGameBetUp*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61CA0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61CA8);
 		}
 
 		static ::System::Void _cctor()

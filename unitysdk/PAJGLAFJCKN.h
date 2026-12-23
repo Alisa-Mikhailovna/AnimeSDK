@@ -3,10 +3,10 @@
 class PHEIFPCCCOC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PAJGLAFJCKN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CDFE0)
-#define PAJGLAFJCKN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8CE010)
+#define PAJGLAFJCKN_CTOR_OFFSET UNITYSDK_OFFSET(0xD0DC920)
+#define PAJGLAFJCKN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0DC950)
 
-inline static constexpr unsigned int PAJGLAFJCKN_TypeDefinitionIndex = 56308;
+inline static constexpr unsigned int PAJGLAFJCKN_TypeDefinitionIndex = 57437;
 
 	class PAJGLAFJCKN
 	{

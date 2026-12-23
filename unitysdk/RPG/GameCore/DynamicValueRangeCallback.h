@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicValueRangeCallback; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_DYNAMICVALUERANGECALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86A8F0)
-#define RPG_GAMECORE_DYNAMICVALUERANGECALLBACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86A460)
+#define RPG_GAMECORE_DYNAMICVALUERANGECALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FF770)
+#define RPG_GAMECORE_DYNAMICVALUERANGECALLBACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6FF2E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicValueRangeCallback_TypeDefinitionIndex = 18390;
+	inline static constexpr unsigned int DynamicValueRangeCallback_TypeDefinitionIndex = 19010;
 
 	class DynamicValueRangeCallback : public ::RPG::GameCore::JsonConfig
 	{

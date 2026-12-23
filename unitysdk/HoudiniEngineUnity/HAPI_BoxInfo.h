@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HOUDINIENGINEUNITY_HAPI_BOXINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x322C210)
+#define HOUDINIENGINEUNITY_HAPI_BOXINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3259C10)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_BoxInfo_TypeDefinitionIndex = 41491;
+	inline static constexpr unsigned int HAPI_BoxInfo_TypeDefinitionIndex = 42149;
 
 	struct alignas(8) HAPI_BoxInfo
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveHitByTimeRewindListener; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILODMNOOOGD_CTOR_OFFSET UNITYSDK_OFFSET(0x174A1DB0)
-#define ILODMNOOOGD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174A1DE0)
+#define ILODMNOOOGD_CTOR_OFFSET UNITYSDK_OFFSET(0xBE7B9D0)
+#define ILODMNOOOGD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE7BA00)
 
-inline static constexpr unsigned int ILODMNOOOGD_TypeDefinitionIndex = 54547;
+inline static constexpr unsigned int ILODMNOOOGD_TypeDefinitionIndex = 55676;
 
 	class ILODMNOOOGD
 	{

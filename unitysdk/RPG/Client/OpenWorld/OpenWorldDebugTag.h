@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int OpenWorldDebugTag_TypeDefinitionIndex = 75903;
+	inline static constexpr unsigned int OpenWorldDebugTag_TypeDefinitionIndex = 77135;
 
 	enum class OpenWorldDebugTag : ::System::Int32
 	{

@@ -1,0 +1,224 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/FiveDimCameraPriority.h"
+#include "unitysdk/RPG/GameCore/FiveDimGameplayMode.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/HGBCMFANCOE.h"
+#include "unitysdk/HPKDNHLINPC.h"
+#include "unitysdk/UnityEngine/Quaternion.h"
+#include "unitysdk/UnityEngine/Vector3.h"
+class GLAKFODMCPH;
+class HFDDNMNGKNC;
+class HIOEAKHGILF;
+class KFJGDFIDKOI;
+class NDDFLGNNMDK;
+class PEEDLCHFAFL;
+namespace Entitas { template <typename T> class ICollector_1; }
+namespace Entitas { template <typename T> class IGroup_1; }
+namespace RPG::GameCore { class FiveDimGlobalCameraConfig; }
+namespace RPG::GameCore { class FiveDimMoveBakedConfig; }
+namespace RPG::GameCore { class FiveDimMoveConfig; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class ICollection_1; }
+
+#define FJKLPJPAHBM_LGMBCMJPNNB_CANPLAYERUSECAMERAOBSERVE_OFFSET UNITYSDK_OFFSET(0x17231100)
+#define FJKLPJPAHBM_LGMBCMJPNNB_CREATECAMERATRIGGERCOLLECTOR_OFFSET UNITYSDK_OFFSET(0x17230DF0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_CREATECAMERATRIGGER_OFFSET UNITYSDK_OFFSET(0x17230FC0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_CREATECAMERAVIEW_OFFSET UNITYSDK_OFFSET(0x17230F40)
+#define FJKLPJPAHBM_LGMBCMJPNNB_CREATEEMPTYENTITY_OFFSET UNITYSDK_OFFSET(0x172306E0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1722ADF0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_DESTROYENTITY_OFFSET UNITYSDK_OFFSET(0x17230740)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETCAMERABOUNDSENTITY_OFFSET UNITYSDK_OFFSET(0x172308A0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETCAMERAGRAVITYDIRECTION_OFFSET UNITYSDK_OFFSET(0x17231610)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETCAMERAGROUP_OFFSET UNITYSDK_OFFSET(0x17230C70)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETCAMERATRIGGERGROUP_OFFSET UNITYSDK_OFFSET(0x17230D30)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETENTITIESWITHCAMERAPRIORITY_OFFSET UNITYSDK_OFFSET(0x17230EE0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETENTITYBYCONFIGID_OFFSET UNITYSDK_OFFSET(0x172307A0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETENTITYBYRUNTIMEID_OFFSET UNITYSDK_OFFSET(0x17230680)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETFIRSTCHILD_OFFSET UNITYSDK_OFFSET(0x17230AE0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETPARENT_OFFSET UNITYSDK_OFFSET(0x17230840)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GETPLAYERMOVEBLACKBOARD_OFFSET UNITYSDK_OFFSET(0x17231070)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_GLOBALCAMERACONFIG_OFFSET UNITYSDK_OFFSET(0x17231280)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_LEVELUNITLENGTH_OFFSET UNITYSDK_OFFSET(0x17231430)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_MOVEBAKEDCONFIG_OFFSET UNITYSDK_OFFSET(0x17231390)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_MOVECONFIG_OFFSET UNITYSDK_OFFSET(0x17231300)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_OWNERGAMEENTITY_OFFSET UNITYSDK_OFFSET(0x172314F0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_PLAYERENTITY_OFFSET UNITYSDK_OFFSET(0x17231050)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_ROOTENTITY_OFFSET UNITYSDK_OFFSET(0x172314D0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_TIMESERVICE_OFFSET UNITYSDK_OFFSET(0x17231170)
+#define FJKLPJPAHBM_LGMBCMJPNNB_GET_TOPCAMERARUNTIMEID_OFFSET UNITYSDK_OFFSET(0x17231190)
+#define FJKLPJPAHBM_LGMBCMJPNNB_HASGAMEPLAYMODE_OFFSET UNITYSDK_OFFSET(0x17231560)
+#define FJKLPJPAHBM_LGMBCMJPNNB_ISPLAYERGRAVITYOPPOSITETOCAMERA_OFFSET UNITYSDK_OFFSET(0x172310B0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_LOGERROR_OFFSET UNITYSDK_OFFSET(0x172316A0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_SETLOCALTRANSFORM_OFFSET UNITYSDK_OFFSET(0x17230BA0)
+#define FJKLPJPAHBM_LGMBCMJPNNB_SETPARENT_OFFSET UNITYSDK_OFFSET(0x17230B40)
+#define FJKLPJPAHBM_LGMBCMJPNNB_SET_TOPCAMERARUNTIMEID_OFFSET UNITYSDK_OFFSET(0x17231200)
+
+inline static constexpr unsigned int FJKLPJPAHBM_LGMBCMJPNNB_TypeDefinitionIndex = 80495;
+
+	class FJKLPJPAHBM_LGMBCMJPNNB : public ::System::Object
+	{
+	public:
+		::NDDFLGNNMDK* FKINCGODJEP; // 0x10
+		::PEEDLCHFAFL* PDENFEFCAGN; // 0x18
+		::System::Void _ctor(::NDDFLGNNMDK* a1, ::PEEDLCHFAFL* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::NDDFLGNNMDK*, ::PEEDLCHFAFL*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_CTOR_OFFSET))(this, a1, a2);
+		}
+
+		::HIOEAKHGILF* GetEntityByRuntimeID(::System::Int32 a1)
+		{
+			return ((::HIOEAKHGILF*(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETENTITYBYRUNTIMEID_OFFSET))(this, a1);
+		}
+
+		::HIOEAKHGILF* CreateEmptyEntity(::System::String* a1)
+		{
+			return ((::HIOEAKHGILF*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_CREATEEMPTYENTITY_OFFSET))(this, a1);
+		}
+
+		::System::Void DestroyEntity(::HIOEAKHGILF* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIOEAKHGILF*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_DESTROYENTITY_OFFSET))(this, a1);
+		}
+
+		::HIOEAKHGILF* GetEntityByConfigID(::System::UInt32 a1)
+		{
+			return ((::HIOEAKHGILF*(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETENTITYBYCONFIGID_OFFSET))(this, a1);
+		}
+
+		::HIOEAKHGILF* GetParent(::HFDDNMNGKNC* a1)
+		{
+			return ((::HIOEAKHGILF*(*)(::PVOID, ::HFDDNMNGKNC*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETPARENT_OFFSET))(this, a1);
+		}
+
+		::HIOEAKHGILF* GetCameraBoundsEntity(::HFDDNMNGKNC* a1)
+		{
+			return ((::HIOEAKHGILF*(*)(::PVOID, ::HFDDNMNGKNC*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETCAMERABOUNDSENTITY_OFFSET))(this, a1);
+		}
+
+		::HIOEAKHGILF* GetFirstChild(::HIOEAKHGILF* a1)
+		{
+			return ((::HIOEAKHGILF*(*)(::PVOID, ::HIOEAKHGILF*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETFIRSTCHILD_OFFSET))(this, a1);
+		}
+
+		::System::Void SetParent(::HIOEAKHGILF* a1, ::HIOEAKHGILF* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIOEAKHGILF*, ::HIOEAKHGILF*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_SETPARENT_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void SetLocalTransform(::HIOEAKHGILF* a1, ::UnityEngine::Vector3 a2, ::UnityEngine::Quaternion a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIOEAKHGILF*, ::UnityEngine::Vector3, ::UnityEngine::Quaternion))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_SETLOCALTRANSFORM_OFFSET))(this, a1, a2, a3);
+		}
+
+		::Entitas::IGroup_1<::HIOEAKHGILF*>* GetCameraGroup()
+		{
+			return ((::Entitas::IGroup_1<::HIOEAKHGILF*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETCAMERAGROUP_OFFSET))(this);
+		}
+
+		::Entitas::IGroup_1<::HIOEAKHGILF*>* GetCameraTriggerGroup()
+		{
+			return ((::Entitas::IGroup_1<::HIOEAKHGILF*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETCAMERATRIGGERGROUP_OFFSET))(this);
+		}
+
+		::Entitas::ICollector_1<::HIOEAKHGILF*>* CreateCameraTriggerCollector()
+		{
+			return ((::Entitas::ICollector_1<::HIOEAKHGILF*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_CREATECAMERATRIGGERCOLLECTOR_OFFSET))(this);
+		}
+
+		::System::Collections::Generic::ICollection_1<::HIOEAKHGILF*>* GetEntitiesWithCameraPriority(::RPG::GameCore::FiveDimCameraPriority a1)
+		{
+			return ((::System::Collections::Generic::ICollection_1<::HIOEAKHGILF*>*(*)(::PVOID, ::RPG::GameCore::FiveDimCameraPriority))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETENTITIESWITHCAMERAPRIORITY_OFFSET))(this, a1);
+		}
+
+		::System::Void CreateCameraView(::HIOEAKHGILF* a1, ::System::String* a2, ::System::Boolean a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIOEAKHGILF*, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_CREATECAMERAVIEW_OFFSET))(this, a1, a2, a3);
+		}
+
+		::System::Void CreateCameraTrigger(::HIOEAKHGILF* a1, ::HPKDNHLINPC a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIOEAKHGILF*, ::HPKDNHLINPC))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_CREATECAMERATRIGGER_OFFSET))(this, a1, a2);
+		}
+
+		::HIOEAKHGILF* get_PlayerEntity()
+		{
+			return ((::HIOEAKHGILF*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_PLAYERENTITY_OFFSET))(this);
+		}
+
+		::HGBCMFANCOE GetPlayerMoveBlackBoard()
+		{
+			return ((::HGBCMFANCOE(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETPLAYERMOVEBLACKBOARD_OFFSET))(this);
+		}
+
+		::System::Boolean IsPlayerGravityOppositeToCamera()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_ISPLAYERGRAVITYOPPOSITETOCAMERA_OFFSET))(this);
+		}
+
+		::System::Boolean CanPlayerUseCameraObserve(::HGBCMFANCOE a1, ::System::Boolean a2)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::HGBCMFANCOE, ::System::Boolean))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_CANPLAYERUSECAMERAOBSERVE_OFFSET))(this, a1, a2);
+		}
+
+		::KFJGDFIDKOI* get_TimeService()
+		{
+			return ((::KFJGDFIDKOI*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_TIMESERVICE_OFFSET))(this);
+		}
+
+		::System::Int32 get_TopCameraRuntimeID()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_TOPCAMERARUNTIMEID_OFFSET))(this);
+		}
+
+		::System::Void set_TopCameraRuntimeID(::System::Int32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_SET_TOPCAMERARUNTIMEID_OFFSET))(this, a1);
+		}
+
+		::RPG::GameCore::FiveDimGlobalCameraConfig* get_GlobalCameraConfig()
+		{
+			return ((::RPG::GameCore::FiveDimGlobalCameraConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_GLOBALCAMERACONFIG_OFFSET))(this);
+		}
+
+		::RPG::GameCore::FiveDimMoveConfig* get_MoveConfig()
+		{
+			return ((::RPG::GameCore::FiveDimMoveConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_MOVECONFIG_OFFSET))(this);
+		}
+
+		::RPG::GameCore::FiveDimMoveBakedConfig* get_MoveBakedConfig()
+		{
+			return ((::RPG::GameCore::FiveDimMoveBakedConfig*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_MOVEBAKEDCONFIG_OFFSET))(this);
+		}
+
+		::System::Single get_LevelUnitLength()
+		{
+			return ((::System::Single(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_LEVELUNITLENGTH_OFFSET))(this);
+		}
+
+		::HIOEAKHGILF* get_RootEntity()
+		{
+			return ((::HIOEAKHGILF*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_ROOTENTITY_OFFSET))(this);
+		}
+
+		::GLAKFODMCPH* get_OwnerGameEntity()
+		{
+			return ((::GLAKFODMCPH*(*)(::PVOID))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GET_OWNERGAMEENTITY_OFFSET))(this);
+		}
+
+		::System::Boolean HasGameplayMode(::RPG::GameCore::FiveDimGameplayMode a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::RPG::GameCore::FiveDimGameplayMode))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_HASGAMEPLAYMODE_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::Vector3 GetCameraGravityDirection(::System::Int32 a1, ::HIOEAKHGILF* a2)
+		{
+			return ((::UnityEngine::Vector3(*)(::PVOID, ::System::Int32, ::HIOEAKHGILF*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_GETCAMERAGRAVITYDIRECTION_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void LogError(::System::String* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + FJKLPJPAHBM_LGMBCMJPNNB_LOGERROR_OFFSET))(this, a1);
+		}
+
+	};

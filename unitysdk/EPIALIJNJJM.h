@@ -4,16 +4,16 @@
 class PEBBBNOOCFO;
 namespace RPG::Client { class MapNpcDef; }
 
-#define EPIALIJNJJM_CTOR_OFFSET UNITYSDK_OFFSET(0x164E7D90)
-#define EPIALIJNJJM_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0x164E7DA0)
+#define EPIALIJNJJM_CTOR_OFFSET UNITYSDK_OFFSET(0x16FBEB90)
+#define EPIALIJNJJM_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0x16FBEBA0)
 
-inline static constexpr unsigned int EPIALIJNJJM_TypeDefinitionIndex = 62009;
+inline static constexpr unsigned int EPIALIJNJJM_TypeDefinitionIndex = 63170;
 
 	class EPIALIJNJJM : public ::System::Object
 	{
 	public:
-		::PEBBBNOOCFO* LKCGAFENIJG; // 0x10
-		::RPG::Client::MapNpcDef* CMBIMHDPELH; // 0x18
+		::RPG::Client::MapNpcDef* CMBIMHDPELH; // 0x10
+		::PEBBBNOOCFO* LKCGAFENIJG; // 0x18
 		::System::Void _ctor(::RPG::Client::MapNpcDef* a1, ::PEBBBNOOCFO* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::MapNpcDef*, ::PEBBBNOOCFO*))((::PBYTE)hIl2Cpp + EPIALIJNJJM_CTOR_OFFSET))(this, a1, a2);

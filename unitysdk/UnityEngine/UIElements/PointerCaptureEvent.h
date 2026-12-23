@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UIELEMENTS_POINTERCAPTUREEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2076D890)
+#define UNITYENGINE_UIELEMENTS_POINTERCAPTUREEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x216646D0)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int PointerCaptureEvent_TypeDefinitionIndex = 5920;
+	inline static constexpr unsigned int PointerCaptureEvent_TypeDefinitionIndex = 5933;
 
 	class PointerCaptureEvent
 	{

@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournBuildRefAvatarRow; }
 
-#define RPG_GAMECORE_ROGUETOURNBUILDREFAVATARROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC46B50)
-#define RPG_GAMECORE_ROGUETOURNBUILDREFAVATARROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC46570)
+#define RPG_GAMECORE_ROGUETOURNBUILDREFAVATARROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAEDD20)
+#define RPG_GAMECORE_ROGUETOURNBUILDREFAVATARROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAED740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournBuildRefAvatarRow_TypeDefinitionIndex = 15153;
+	inline static constexpr unsigned int RogueTournBuildRefAvatarRow_TypeDefinitionIndex = 15521;
 
 	class RogueTournBuildRefAvatarRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 AvatarID; // 0x10
-		::System::UInt32 SortWeight; // 0x14
+		::System::UInt32 SortWeight; // 0x10
+		::System::UInt32 AvatarID; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUETOURNBUILDREFAVATARROW_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByIsBattleSkillType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JGPOPMJBHMO_CTOR_OFFSET UNITYSDK_OFFSET(0xB9C7760)
-#define JGPOPMJBHMO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9C7790)
+#define JGPOPMJBHMO_CTOR_OFFSET UNITYSDK_OFFSET(0xC0AD380)
+#define JGPOPMJBHMO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0AD3B0)
 
-inline static constexpr unsigned int JGPOPMJBHMO_TypeDefinitionIndex = 55628;
+inline static constexpr unsigned int JGPOPMJBHMO_TypeDefinitionIndex = 56757;
 
 	class JGPOPMJBHMO
 	{

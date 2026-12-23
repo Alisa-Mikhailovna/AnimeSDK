@@ -7,12 +7,12 @@ namespace RPG::GameCore { class BattleLineupEquipmentConfig; }
 namespace RPG::GameCore { class BattleLineupSkillTreePoint; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AVATARLINEUPKEYLEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E638B20)
-#define RPG_GAMECORE_AVATARLINEUPKEYLEVELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6386D0)
+#define RPG_GAMECORE_AVATARLINEUPKEYLEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D3300)
+#define RPG_GAMECORE_AVATARLINEUPKEYLEVELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4D2EB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarLineupKeyLevelConfig_TypeDefinitionIndex = 18296;
+	inline static constexpr unsigned int AvatarLineupKeyLevelConfig_TypeDefinitionIndex = 18916;
 
 	class AvatarLineupKeyLevelConfig : public ::RPG::GameCore::JsonConfig
 	{

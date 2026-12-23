@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureTargetUseSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HPIIHMHKDIE_CTOR_OFFSET UNITYSDK_OFFSET(0x16D71CF0)
-#define HPIIHMHKDIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D71D20)
+#define HPIIHMHKDIE_CTOR_OFFSET UNITYSDK_OFFSET(0x178B3FA0)
+#define HPIIHMHKDIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178B3FD0)
 
-inline static constexpr unsigned int HPIIHMHKDIE_TypeDefinitionIndex = 59153;
+inline static constexpr unsigned int HPIIHMHKDIE_TypeDefinitionIndex = 60285;
 
 	class HPIIHMHKDIE
 	{

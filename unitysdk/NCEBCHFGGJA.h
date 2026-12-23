@@ -3,10 +3,10 @@
 class CNHIBDMIDEF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCEBCHFGGJA_CTOR_OFFSET UNITYSDK_OFFSET(0xC38E310)
-#define NCEBCHFGGJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC38E340)
+#define NCEBCHFGGJA_CTOR_OFFSET UNITYSDK_OFFSET(0xCB77B10)
+#define NCEBCHFGGJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB77B40)
 
-inline static constexpr unsigned int NCEBCHFGGJA_TypeDefinitionIndex = 56527;
+inline static constexpr unsigned int NCEBCHFGGJA_TypeDefinitionIndex = 57656;
 
 	class NCEBCHFGGJA
 	{

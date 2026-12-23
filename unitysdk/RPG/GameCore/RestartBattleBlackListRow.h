@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RestartBattleBlackListRow; }
 
-#define RPG_GAMECORE_RESTARTBATTLEBLACKLISTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD7610)
-#define RPG_GAMECORE_RESTARTBATTLEBLACKLISTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBD7570)
+#define RPG_GAMECORE_RESTARTBATTLEBLACKLISTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7E8E0)
+#define RPG_GAMECORE_RESTARTBATTLEBLACKLISTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA7E840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestartBattleBlackListRow_TypeDefinitionIndex = 15329;
+	inline static constexpr unsigned int RestartBattleBlackListRow_TypeDefinitionIndex = 15699;
 
 	class RestartBattleBlackListRow : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NavMeshLinkInfo; }
 
-#define RPG_GAMECORE_NAVMESHLINKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEF3C0)
-#define RPG_GAMECORE_NAVMESHLINKINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAEF270)
+#define RPG_GAMECORE_NAVMESHLINKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9999D0)
+#define RPG_GAMECORE_NAVMESHLINKINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F999850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NavMeshLinkInfo_TypeDefinitionIndex = 17481;
+	inline static constexpr unsigned int NavMeshLinkInfo_TypeDefinitionIndex = 18100;
 
 	class NavMeshLinkInfo : public ::RPG::GameCore::JsonConfig
 	{

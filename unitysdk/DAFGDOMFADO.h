@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByInTrackCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DAFGDOMFADO_CTOR_OFFSET UNITYSDK_OFFSET(0xE924A90)
-#define DAFGDOMFADO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE924AC0)
+#define DAFGDOMFADO_CTOR_OFFSET UNITYSDK_OFFSET(0xF5ABD60)
+#define DAFGDOMFADO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5ABD90)
 
-inline static constexpr unsigned int DAFGDOMFADO_TypeDefinitionIndex = 54307;
+inline static constexpr unsigned int DAFGDOMFADO_TypeDefinitionIndex = 55436;
 
 	class DAFGDOMFADO
 	{

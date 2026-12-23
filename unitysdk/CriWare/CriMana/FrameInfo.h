@@ -4,11 +4,11 @@
 #include "unitysdk/CriWare/CriMana/ColorSpaceConversionType.h"
 #include "unitysdk/System/Object.h"
 
-#define CRIWARE_CRIMANA_FRAMEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x17560690)
+#define CRIWARE_CRIMANA_FRAMEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x17E5A540)
 
 namespace CriWare::CriMana
 {
-	inline static constexpr unsigned int FrameInfo_TypeDefinitionIndex = 41186;
+	inline static constexpr unsigned int FrameInfo_TypeDefinitionIndex = 41844;
 
 	class FrameInfo : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int ObjectCreationHandling_TypeDefinitionIndex = 9614;
+	inline static constexpr unsigned int ObjectCreationHandling_TypeDefinitionIndex = 9743;
 
 	enum class ObjectCreationHandling : ::System::Int32
 	{

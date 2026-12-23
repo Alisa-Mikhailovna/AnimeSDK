@@ -4,13 +4,13 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define ROOTMOTION_FINALIK_IKSOLVER_NODE_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB713E30)
-#define ROOTMOTION_FINALIK_IKSOLVER_NODE_CTOR_2_OFFSET UNITYSDK_OFFSET(0xB713E50)
-#define ROOTMOTION_FINALIK_IKSOLVER_NODE_CTOR_OFFSET UNITYSDK_OFFSET(0xB713E10)
+#define ROOTMOTION_FINALIK_IKSOLVER_NODE_CTOR_1_OFFSET UNITYSDK_OFFSET(0xBA5CC60)
+#define ROOTMOTION_FINALIK_IKSOLVER_NODE_CTOR_2_OFFSET UNITYSDK_OFFSET(0xBA5CC80)
+#define ROOTMOTION_FINALIK_IKSOLVER_NODE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA5CC40)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int IKSolver_Node_TypeDefinitionIndex = 47046;
+	inline static constexpr unsigned int IKSolver_Node_TypeDefinitionIndex = 47875;
 
 	class IKSolver_Node : public ::RootMotion::FinalIK::IKSolver_Point
 	{

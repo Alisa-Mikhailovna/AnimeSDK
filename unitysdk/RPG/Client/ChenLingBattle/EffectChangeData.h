@@ -5,23 +5,25 @@ class PFPPACPMFDJ;
 namespace RPG::Client::ChenLingBattle { class EffectChangeData; }
 namespace RPG::Client::ChenLingBattle { class GridIndex; }
 
-#define RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CREATEBYDEATH_OFFSET UNITYSDK_OFFSET(0xD3BA8A0)
-#define RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CREATEBYEFFECT_OFFSET UNITYSDK_OFFSET(0xD3BA800)
-#define RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CREATEBYGRID_OFFSET UNITYSDK_OFFSET(0xD3BA940)
-#define RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD3BA7E0)
+#define RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CREATEBYDEATH_OFFSET UNITYSDK_OFFSET(0xDCA62C0)
+#define RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CREATEBYEFFECT_OFFSET UNITYSDK_OFFSET(0xDCA6220)
+#define RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CREATEBYGRID_OFFSET UNITYSDK_OFFSET(0xDCA6360)
+#define RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDCA6200)
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int EffectChangeData_TypeDefinitionIndex = 78577;
+	inline static constexpr unsigned int EffectChangeData_TypeDefinitionIndex = 79822;
 
 	class EffectChangeData : public ::System::Object
 	{
 	public:
 		::RPG::Client::ChenLingBattle::GridIndex* GridIndex; // 0x10
-		::System::UInt64 EffectUniqueID; // 0x18
-		::System::UInt32 ChangeValue; // 0x20
-		::System::UInt32 EntityUniqueID; // 0x24
-		::System::Boolean IsLevelUp; // 0x28
+		::System::UInt32 ChangeValue; // 0x18
+		::System::Boolean IsLevelUp; // 0x1C
+		::System::Byte _padding0[0x3];
+		::System::UInt32 EntityUniqueID; // 0x20
+		::System::Byte _padding1[0x4];
+		::System::UInt64 EffectUniqueID; // 0x28
 		::System::Void _ctor(::System::UInt64 a1, ::System::UInt32 a2, ::RPG::Client::ChenLingBattle::GridIndex* a3, ::System::UInt32 a4, ::System::Boolean a5)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt64, ::System::UInt32, ::RPG::Client::ChenLingBattle::GridIndex*, ::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHENLINGBATTLE_EFFECTCHANGEDATA_CTOR_OFFSET))(this, a1, a2, a3, a4, a5);

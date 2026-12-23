@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK { class JSONNode; }
 namespace MiHoYo::SDK { class JSONObject; }
 
-#define MIHOYO_SDK_PAYHELPER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1082F0)
-#define MIHOYO_SDK_PAYHELPER_SUPPORTARBITRAYPARAMINCREATEORDER_OFFSET UNITYSDK_OFFSET(0x1D107FB0)
+#define MIHOYO_SDK_PAYHELPER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF50CA0)
+#define MIHOYO_SDK_PAYHELPER_SUPPORTARBITRAYPARAMINCREATEORDER_OFFSET UNITYSDK_OFFSET(0x1DF10E30)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PayHelper_TypeDefinitionIndex = 8033;
+	inline static constexpr unsigned int PayHelper_TypeDefinitionIndex = 8076;
 
 	class PayHelper : public ::System::Object
 	{

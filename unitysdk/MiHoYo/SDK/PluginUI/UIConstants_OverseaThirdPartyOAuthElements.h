@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaThirdPartyOAuthElements_TypeDefinitionIndex = 47900;
+	inline static constexpr unsigned int UIConstants_OverseaThirdPartyOAuthElements_TypeDefinitionIndex = 48743;
 
 	class UIConstants_OverseaThirdPartyOAuthElements : public ::System::Object
 	{

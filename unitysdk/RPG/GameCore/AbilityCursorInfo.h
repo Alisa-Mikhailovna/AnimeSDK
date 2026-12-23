@@ -6,7 +6,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityCursorInfo_TypeDefinitionIndex = 55561;
+	inline static constexpr unsigned int AbilityCursorInfo_TypeDefinitionIndex = 56690;
 
 	struct alignas(8) AbilityCursorInfo
 	{

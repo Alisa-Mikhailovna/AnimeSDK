@@ -7,26 +7,26 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCAeonTalentRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEDLCAEONTALENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC02920)
-#define RPG_GAMECORE_ROGUEDLCAEONTALENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC020B0)
+#define RPG_GAMECORE_ROGUEDLCAEONTALENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAA9BC0)
+#define RPG_GAMECORE_ROGUEDLCAEONTALENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAA9350)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCAeonTalentRow_TypeDefinitionIndex = 14905;
+	inline static constexpr unsigned int RogueDLCAeonTalentRow_TypeDefinitionIndex = 15273;
 
 	class RogueDLCAeonTalentRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectDescParamList; // 0x10
-		::System::String* TalentIcon; // 0x18
-		::Il2CppArray<::System::UInt32>* GamePlayEffectList; // 0x20
+		::Il2CppArray<::System::UInt32>* GamePlayEffectList; // 0x10
+		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectDescParamList; // 0x18
+		::System::String* TalentIcon; // 0x20
 		::RPG::Client::TextID EffectDesc; // 0x28
-		::System::UInt32 AeonDimensionID; // 0x38
-		::System::UInt32 UnlockAeonDimensionPoint; // 0x3C
-		::RPG::Client::TextID EffectTitle; // 0x40
-		::System::Boolean IsImportant; // 0x50
+		::RPG::Client::TextID EffectTitle; // 0x38
+		::System::UInt32 AeonTalentID; // 0x48
+		::System::Boolean IsImportant; // 0x4C
 		::System::Byte _padding0[0x3];
-		::System::UInt32 AeonTalentID; // 0x54
+		::System::UInt32 AeonDimensionID; // 0x50
+		::System::UInt32 UnlockAeonDimensionPoint; // 0x54
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEDLCAEONTALENTROW_CTOR_OFFSET))(this);

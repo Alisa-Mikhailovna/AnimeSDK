@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StartMusicRhythmTask_Phase_TypeDefinitionIndex = 54452;
+	inline static constexpr unsigned int StartMusicRhythmTask_Phase_TypeDefinitionIndex = 55581;
 
 	enum class StartMusicRhythmTask_Phase : ::System::Int32
 	{

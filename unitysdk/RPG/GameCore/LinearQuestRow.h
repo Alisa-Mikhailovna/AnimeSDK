@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LinearQuestRow; }
 
-#define RPG_GAMECORE_LINEARQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA15950)
-#define RPG_GAMECORE_LINEARQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA152D0)
+#define RPG_GAMECORE_LINEARQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BFDA0)
+#define RPG_GAMECORE_LINEARQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8BF720)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LinearQuestRow_TypeDefinitionIndex = 14727;
+	inline static constexpr unsigned int LinearQuestRow_TypeDefinitionIndex = 15095;
 
 	class LinearQuestRow : public ::System::Object
 	{

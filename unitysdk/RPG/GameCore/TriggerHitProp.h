@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AdventureHitConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerHitProp; }
 
-#define RPG_GAMECORE_TRIGGERHITPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE67AF0)
-#define RPG_GAMECORE_TRIGGERHITPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE67B00)
-#define RPG_GAMECORE_TRIGGERHITPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE67AC0)
+#define RPG_GAMECORE_TRIGGERHITPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD118B0)
+#define RPG_GAMECORE_TRIGGERHITPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD118C0)
+#define RPG_GAMECORE_TRIGGERHITPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD11880)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerHitProp_TypeDefinitionIndex = 20547;
+	inline static constexpr unsigned int TriggerHitProp_TypeDefinitionIndex = 21194;
 
 	class TriggerHitProp : public ::RPG::GameCore::TaskConfig
 	{

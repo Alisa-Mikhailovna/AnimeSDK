@@ -5,25 +5,25 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_TEAMMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEC993C0)
-#define RPG_CLIENT_TEAMMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEC993F0)
-#define RPG_CLIENT_TEAMMODULE___C__SETTEAMMEMBER_B__39_0_OFFSET UNITYSDK_OFFSET(0xEC99400)
+#define RPG_CLIENT_TEAMMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF6910A0)
+#define RPG_CLIENT_TEAMMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF6910E0)
+#define RPG_CLIENT_TEAMMODULE___C__SETTEAMMEMBER_B__39_0_OFFSET UNITYSDK_OFFSET(0xF6910F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TeamModule___c_TypeDefinitionIndex = 70078;
+	inline static constexpr unsigned int TeamModule___c_TypeDefinitionIndex = 71280;
 
 	class TeamModule___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1DE80);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x24450);
 		}
 
 		static ::System::Predicate_1<::RPG::AvatarSystem::IAvatar*>** StaticGet___9__39_0()
 		{
-			return (::System::Predicate_1<::RPG::AvatarSystem::IAvatar*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1DE88);
+			return (::System::Predicate_1<::RPG::AvatarSystem::IAvatar*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x24458);
 		}
 
 		static ::System::Void _cctor()

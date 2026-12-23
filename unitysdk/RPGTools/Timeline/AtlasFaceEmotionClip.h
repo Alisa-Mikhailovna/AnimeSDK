@@ -8,13 +8,13 @@ namespace RPG::GameCore { class CharacterAtlasFaceEmotion; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF38AED0)
-#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF38B030)
-#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF38AEC0)
+#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD5EA30)
+#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD5EBC0)
+#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD5EA20)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AtlasFaceEmotionClip_TypeDefinitionIndex = 49059;
+	inline static constexpr unsigned int AtlasFaceEmotionClip_TypeDefinitionIndex = 49912;
 
 	class AtlasFaceEmotionClip : public ::UnityEngine::Playables::PlayableAsset
 	{

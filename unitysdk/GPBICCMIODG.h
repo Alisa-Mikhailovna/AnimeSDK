@@ -4,11 +4,11 @@ namespace RPG::GameCore { class BindSwitchPhotoGraphFuncBtn; }
 namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GPBICCMIODG_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC3800)
-#define GPBICCMIODG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16AC3820)
-#define GPBICCMIODG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AC3980)
+#define GPBICCMIODG_CTOR_OFFSET UNITYSDK_OFFSET(0x175EB980)
+#define GPBICCMIODG_DISPOSE_OFFSET UNITYSDK_OFFSET(0x175EB9A0)
+#define GPBICCMIODG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175EBB00)
 
-inline static constexpr unsigned int GPBICCMIODG_TypeDefinitionIndex = 53642;
+inline static constexpr unsigned int GPBICCMIODG_TypeDefinitionIndex = 54770;
 
 	class GPBICCMIODG
 	{

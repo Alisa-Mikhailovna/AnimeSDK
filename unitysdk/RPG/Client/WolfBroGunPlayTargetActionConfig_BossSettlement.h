@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/WolfBroGunPlayTargetActionConfig.h"
 class JNKPPLPLFOM;
 
-#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_BOSSSETTLEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0xEF349C0)
-#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_BOSSSETTLEMENT_EINKGFCBAJI_OFFSET UNITYSDK_OFFSET(0xEF34940)
+#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_BOSSSETTLEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0xF92B330)
+#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_BOSSSETTLEMENT_EINKGFCBAJI_OFFSET UNITYSDK_OFFSET(0xF92B2B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WolfBroGunPlayTargetActionConfig_BossSettlement_TypeDefinitionIndex = 70667;
+	inline static constexpr unsigned int WolfBroGunPlayTargetActionConfig_BossSettlement_TypeDefinitionIndex = 71869;
 
 	class WolfBroGunPlayTargetActionConfig_BossSettlement : public ::RPG::Client::WolfBroGunPlayTargetActionConfig
 	{

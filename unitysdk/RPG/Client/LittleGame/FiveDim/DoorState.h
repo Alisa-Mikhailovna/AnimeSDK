@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int DoorState_TypeDefinitionIndex = 44456;
+	inline static constexpr unsigned int DoorState_TypeDefinitionIndex = 45114;
 
 	enum class DoorState : ::System::Int32
 	{

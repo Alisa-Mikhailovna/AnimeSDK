@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class VCameraDOFFocusEntity; }
 
-#define RPG_GAMECORE_VCAMERADOFFOCUSENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE909B0)
-#define RPG_GAMECORE_VCAMERADOFFOCUSENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE901C0)
+#define RPG_GAMECORE_VCAMERADOFFOCUSENTITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD3A9C0)
+#define RPG_GAMECORE_VCAMERADOFFOCUSENTITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD3A130)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraDOFFocusEntity_TypeDefinitionIndex = 16587;
+	inline static constexpr unsigned int VCameraDOFFocusEntity_TypeDefinitionIndex = 17021;
 
 	class VCameraDOFFocusEntity : public ::RPG::GameCore::JsonConfig
 	{

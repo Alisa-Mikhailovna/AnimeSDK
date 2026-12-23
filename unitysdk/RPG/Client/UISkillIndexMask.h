@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UISkillIndexMask_TypeDefinitionIndex = 74032;
+	inline static constexpr unsigned int UISkillIndexMask_TypeDefinitionIndex = 75243;
 
 	enum class UISkillIndexMask : ::System::Int32
 	{

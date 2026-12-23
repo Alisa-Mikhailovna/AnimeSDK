@@ -5,9 +5,9 @@
 namespace System::Reflection { class Missing; }
 namespace System::Runtime::Serialization { class SerializationInfo; }
 
-#define SYSTEM_REFLECTION_MISSING_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D42D170)
-#define SYSTEM_REFLECTION_MISSING_CTOR_OFFSET UNITYSDK_OFFSET(0x1D42D0F0)
-#define SYSTEM_REFLECTION_MISSING_SYSTEM_RUNTIME_SERIALIZATION_ISERIALIZABLE_GETOBJECTDATA_OFFSET UNITYSDK_OFFSET(0x1D42D100)
+#define SYSTEM_REFLECTION_MISSING_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E26C810)
+#define SYSTEM_REFLECTION_MISSING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E26C790)
+#define SYSTEM_REFLECTION_MISSING_SYSTEM_RUNTIME_SERIALIZATION_ISERIALIZABLE_GETOBJECTDATA_OFFSET UNITYSDK_OFFSET(0x1E26C7A0)
 
 namespace System::Reflection
 {
@@ -18,7 +18,7 @@ namespace System::Reflection
 	public:
 		static ::System::Reflection::Missing** StaticGet_Value()
 		{
-			return (::System::Reflection::Missing**)UnitySDK::FromName("System.Reflection", "Missing")->GetStaticField(0x1D6F0);
+			return (::System::Reflection::Missing**)UnitySDK::FromName("System.Reflection", "Missing")->GetStaticField(0x1A830);
 		}
 
 		::System::Void _ctor()

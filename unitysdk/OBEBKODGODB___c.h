@@ -4,18 +4,18 @@
 class OBEBKODGODB;
 namespace System { class Object; }
 
-#define OBEBKODGODB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0A1B80)
-#define OBEBKODGODB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0A1BC0)
-#define OBEBKODGODB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F0A1BD0)
+#define OBEBKODGODB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF66950)
+#define OBEBKODGODB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF66990)
+#define OBEBKODGODB___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FF669A0)
 
-inline static constexpr unsigned int OBEBKODGODB___c_TypeDefinitionIndex = 32655;
+inline static constexpr unsigned int OBEBKODGODB___c_TypeDefinitionIndex = 33413;
 
 	class OBEBKODGODB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xAB20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61EC0);
 		}
 
 		static ::System::Void _cctor()

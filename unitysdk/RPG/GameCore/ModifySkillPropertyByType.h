@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ModifySkillPropertyByType; }
 namespace RPG::GameCore { class SkillDataPropertyModifyItem; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB4600)
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYTYPE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB4640)
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYTYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB45A0)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95EBB0)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYTYPE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95EBF0)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYTYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95EB50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifySkillPropertyByType_TypeDefinitionIndex = 24004;
+	inline static constexpr unsigned int ModifySkillPropertyByType_TypeDefinitionIndex = 24654;
 
 	class ModifySkillPropertyByType : public ::RPG::GameCore::TaskConfig
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DYNAMICPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E867710)
-#define RPG_GAMECORE_DYNAMICPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E867560)
+#define RPG_GAMECORE_DYNAMICPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FC700)
+#define RPG_GAMECORE_DYNAMICPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6FC550)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicParam_TypeDefinitionIndex = 18286;
+	inline static constexpr unsigned int DynamicParam_TypeDefinitionIndex = 18906;
 
 	class DynamicParam : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FixPointConst; }
 
-#define RPG_GAMECORE_FIXPOINTCONST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EDD40)
-#define RPG_GAMECORE_FIXPOINTCONST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8EDC10)
+#define RPG_GAMECORE_FIXPOINTCONST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F783240)
+#define RPG_GAMECORE_FIXPOINTCONST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F783110)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FixPointConst_TypeDefinitionIndex = 17214;
+	inline static constexpr unsigned int FixPointConst_TypeDefinitionIndex = 17829;
 
 	class FixPointConst : public ::RPG::GameCore::JsonConfig
 	{

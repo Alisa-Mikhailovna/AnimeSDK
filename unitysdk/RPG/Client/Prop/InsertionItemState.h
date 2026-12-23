@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int InsertionItemState_TypeDefinitionIndex = 81367;
+	inline static constexpr unsigned int InsertionItemState_TypeDefinitionIndex = 83272;
 
 	enum class InsertionItemState : ::System::Int32
 	{

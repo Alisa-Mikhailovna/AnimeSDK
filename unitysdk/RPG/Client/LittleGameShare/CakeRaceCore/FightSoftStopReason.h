@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::CakeRaceCore
 {
-	inline static constexpr unsigned int FightSoftStopReason_TypeDefinitionIndex = 38250;
+	inline static constexpr unsigned int FightSoftStopReason_TypeDefinitionIndex = 38910;
 
 	enum class FightSoftStopReason : ::System::Int32
 	{

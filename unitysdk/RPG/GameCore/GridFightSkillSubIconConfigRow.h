@@ -6,18 +6,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightSkillSubIconConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTSKILLSUBICONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E954E00)
-#define RPG_GAMECORE_GRIDFIGHTSKILLSUBICONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E954C70)
+#define RPG_GAMECORE_GRIDFIGHTSKILLSUBICONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F82EA50)
+#define RPG_GAMECORE_GRIDFIGHTSKILLSUBICONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F82E8C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightSkillSubIconConfigRow_TypeDefinitionIndex = 13635;
+	inline static constexpr unsigned int GridFightSkillSubIconConfigRow_TypeDefinitionIndex = 14001;
 
 	class GridFightSkillSubIconConfigRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GridFightSkillSubIconType SubIconType; // 0x10
-		::RPG::GameCore::GridFightRoleSkillComeFrom SkillComeFrom; // 0x14
+		::RPG::GameCore::GridFightRoleSkillComeFrom SkillComeFrom; // 0x10
+		::RPG::GameCore::GridFightSkillSubIconType SubIconType; // 0x14
 		::System::UInt32 SkillID; // 0x18
 		::System::Void _ctor()
 		{

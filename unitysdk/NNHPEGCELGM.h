@@ -7,35 +7,35 @@ namespace RPG::GameCore { class ResidentPossessionInfo; }
 namespace RPG::GameCore { template <typename T> class StringMemoryDictionary_1; }
 namespace System { class String; }
 
-#define NNHPEGCELGM_AIHGDHAKNML_OFFSET UNITYSDK_OFFSET(0xC597790)
-#define NNHPEGCELGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC597C80)
-#define NNHPEGCELGM_HNNPNJJKJIP_OFFSET UNITYSDK_OFFSET(0xC597470)
-#define NNHPEGCELGM_KOKHDJKCOCC_OFFSET UNITYSDK_OFFSET(0xC597B10)
-#define NNHPEGCELGM_ODPAPLIIDDD_OFFSET UNITYSDK_OFFSET(0xC597BD0)
+#define NNHPEGCELGM_AIHGDHAKNML_OFFSET UNITYSDK_OFFSET(0xCD4F480)
+#define NNHPEGCELGM_CTOR_OFFSET UNITYSDK_OFFSET(0xCD4F910)
+#define NNHPEGCELGM_HNNPNJJKJIP_OFFSET UNITYSDK_OFFSET(0xCD4F160)
+#define NNHPEGCELGM_KOKHDJKCOCC_OFFSET UNITYSDK_OFFSET(0xCD4F7D0)
+#define NNHPEGCELGM_ODPAPLIIDDD_OFFSET UNITYSDK_OFFSET(0xCD4F890)
 
-inline static constexpr unsigned int NNHPEGCELGM_TypeDefinitionIndex = 58415;
+inline static constexpr unsigned int NNHPEGCELGM_TypeDefinitionIndex = 59546;
 
 	class NNHPEGCELGM : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_KLFMBIKGOHO()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NNHPEGCELGM")->GetStaticField(0x526B0);
-		}
-
 		static ::RPG::GameCore::ResidentPossessionConfig** StaticGet_MAHJGKFIJNM()
 		{
-			return (::RPG::GameCore::ResidentPossessionConfig**)UnitySDK::FromName("", "NNHPEGCELGM")->GetStaticField(0x526B8);
-		}
-
-		static ::RPG::GameCore::StringMemoryDictionary_1<::Il2CppArray<::RPG::GameCore::ResidentPossessionInfo*>*>** StaticGet_DLHHMLOCKIL()
-		{
-			return (::RPG::GameCore::StringMemoryDictionary_1<::Il2CppArray<::RPG::GameCore::ResidentPossessionInfo*>*>**)UnitySDK::FromName("", "NNHPEGCELGM")->GetStaticField(0x526C0);
+			return (::RPG::GameCore::ResidentPossessionConfig**)UnitySDK::FromName("", "NNHPEGCELGM")->GetStaticField(0x445B0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_PFCDNDJGGMB()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NNHPEGCELGM")->GetStaticField(0x526C8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NNHPEGCELGM")->GetStaticField(0x445B8);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_KLFMBIKGOHO()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NNHPEGCELGM")->GetStaticField(0x445C0);
+		}
+
+		static ::RPG::GameCore::StringMemoryDictionary_1<::Il2CppArray<::RPG::GameCore::ResidentPossessionInfo*>*>** StaticGet_DLHHMLOCKIL()
+		{
+			return (::RPG::GameCore::StringMemoryDictionary_1<::Il2CppArray<::RPG::GameCore::ResidentPossessionInfo*>*>**)UnitySDK::FromName("", "NNHPEGCELGM")->GetStaticField(0x445C8);
 		}
 
 		::System::Void _ctor()

@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace RPG::Client::FateRin::Battle { class FateRinBattleHudHoverBrain; }
 
-#define HBHIBMCNPJL_BEMHFPJIJME_OFFSET UNITYSDK_OFFSET(0x16B462D0)
-#define HBHIBMCNPJL_CTOR_OFFSET UNITYSDK_OFFSET(0x16B46380)
+#define HBHIBMCNPJL_BEMHFPJIJME_OFFSET UNITYSDK_OFFSET(0x17667E90)
+#define HBHIBMCNPJL_CTOR_OFFSET UNITYSDK_OFFSET(0x17667F40)
 
-inline static constexpr unsigned int HBHIBMCNPJL_TypeDefinitionIndex = 83770;
+inline static constexpr unsigned int HBHIBMCNPJL_TypeDefinitionIndex = 85697;
 
 	class HBHIBMCNPJL : public ::OMCMJNICFCH
 	{

@@ -4,10 +4,10 @@
 class DFEPHMALKDK;
 namespace RPG::Client { class PlanetFesTradingCardApplyItem; }
 
-#define JIGBEFNLENA___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA15520)
-#define JIGBEFNLENA___C__DISPLAYCLASS7_0__SYNC_B__0_OFFSET UNITYSDK_OFFSET(0xBA1C1A0)
+#define JIGBEFNLENA___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC103AE0)
+#define JIGBEFNLENA___C__DISPLAYCLASS7_0__SYNC_B__0_OFFSET UNITYSDK_OFFSET(0xC103AF0)
 
-inline static constexpr unsigned int JIGBEFNLENA___c__DisplayClass7_0_TypeDefinitionIndex = 68527;
+inline static constexpr unsigned int JIGBEFNLENA___c__DisplayClass7_0_TypeDefinitionIndex = 69719;
 
 	class JIGBEFNLENA___c__DisplayClass7_0 : public ::System::Object
 	{

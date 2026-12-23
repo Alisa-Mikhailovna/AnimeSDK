@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HealFormulaType_TypeDefinitionIndex = 10442;
+	inline static constexpr unsigned int HealFormulaType_TypeDefinitionIndex = 10733;
 
 	enum class HealFormulaType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 class MLHMAPBJMKC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JMADHEMJIPN_CTOR_OFFSET UNITYSDK_OFFSET(0xBA83B90)
-#define JMADHEMJIPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA83BC0)
+#define JMADHEMJIPN_CTOR_OFFSET UNITYSDK_OFFSET(0xC173C70)
+#define JMADHEMJIPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC173CA0)
 
-inline static constexpr unsigned int JMADHEMJIPN_TypeDefinitionIndex = 53421;
+inline static constexpr unsigned int JMADHEMJIPN_TypeDefinitionIndex = 54534;
 
 	class JMADHEMJIPN
 	{

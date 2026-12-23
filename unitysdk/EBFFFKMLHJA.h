@@ -4,18 +4,18 @@
 class EBFFFKMLHJA;
 namespace RPG::Client::FateRin::Battle { class IFateRinBattleStatusViewModel; }
 
-#define EBFFFKMLHJA_CCTOR_OFFSET UNITYSDK_OFFSET(0x13AA02D0)
-#define EBFFFKMLHJA_COMPARE_OFFSET UNITYSDK_OFFSET(0x13AA0100)
-#define EBFFFKMLHJA_CTOR_OFFSET UNITYSDK_OFFSET(0x13AA02C0)
+#define EBFFFKMLHJA_CCTOR_OFFSET UNITYSDK_OFFSET(0x14B27F80)
+#define EBFFFKMLHJA_COMPARE_OFFSET UNITYSDK_OFFSET(0x14B27DB0)
+#define EBFFFKMLHJA_CTOR_OFFSET UNITYSDK_OFFSET(0x14B27F70)
 
-inline static constexpr unsigned int EBFFFKMLHJA_TypeDefinitionIndex = 83768;
+inline static constexpr unsigned int EBFFFKMLHJA_TypeDefinitionIndex = 85695;
 
 	class EBFFFKMLHJA : public ::System::Object
 	{
 	public:
 		static ::EBFFFKMLHJA** StaticGet_FMJPMFEDIJL()
 		{
-			return (::EBFFFKMLHJA**)UnitySDK::FromName("", "EBFFFKMLHJA")->GetStaticField(0x5BDB0);
+			return (::EBFFFKMLHJA**)UnitySDK::FromName("", "EBFFFKMLHJA")->GetStaticField(0x5BF80);
 		}
 
 		::System::Void _ctor()

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define DJECDMCCEBM_CTOR_OFFSET UNITYSDK_OFFSET(0xFFAFA30)
-#define DJECDMCCEBM_GKCBKLLPLMO_OFFSET UNITYSDK_OFFSET(0xFFAF9E0)
+#define DJECDMCCEBM_CTOR_OFFSET UNITYSDK_OFFSET(0x11018D00)
+#define DJECDMCCEBM_GKCBKLLPLMO_OFFSET UNITYSDK_OFFSET(0x11018CB0)
 
-inline static constexpr unsigned int DJECDMCCEBM_TypeDefinitionIndex = 65946;
+inline static constexpr unsigned int DJECDMCCEBM_TypeDefinitionIndex = 67134;
 
 	class DJECDMCCEBM : public ::System::Object
 	{

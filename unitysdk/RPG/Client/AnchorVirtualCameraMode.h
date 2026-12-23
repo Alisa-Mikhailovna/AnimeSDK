@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AnchorVirtualCameraMode_TypeDefinitionIndex = 70261;
+	inline static constexpr unsigned int AnchorVirtualCameraMode_TypeDefinitionIndex = 71463;
 
 	enum class AnchorVirtualCameraMode : ::System::Int32
 	{

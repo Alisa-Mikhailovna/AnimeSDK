@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightRole; }
 
-#define LNDMNIHCIBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC0380F0)
-#define LNDMNIHCIBG_EQUALS_OFFSET UNITYSDK_OFFSET(0xC037F90)
-#define LNDMNIHCIBG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xC038060)
+#define LNDMNIHCIBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A5690)
+#define LNDMNIHCIBG_EQUALS_OFFSET UNITYSDK_OFFSET(0xC7A5530)
+#define LNDMNIHCIBG_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xC7A5600)
 
-inline static constexpr unsigned int LNDMNIHCIBG_TypeDefinitionIndex = 66849;
+inline static constexpr unsigned int LNDMNIHCIBG_TypeDefinitionIndex = 68042;
 
 	class LNDMNIHCIBG : public ::System::Object
 	{

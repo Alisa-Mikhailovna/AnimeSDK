@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DDFBIDHLOPI_TypeDefinitionIndex = 43735;
+inline static constexpr unsigned int DDFBIDHLOPI_TypeDefinitionIndex = 44389;
 
 	class DDFBIDHLOPI
 	{

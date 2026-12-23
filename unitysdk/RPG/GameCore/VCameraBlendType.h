@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraBlendType_TypeDefinitionIndex = 16599;
+	inline static constexpr unsigned int VCameraBlendType_TypeDefinitionIndex = 17033;
 
 	enum class VCameraBlendType : ::System::Int32
 	{

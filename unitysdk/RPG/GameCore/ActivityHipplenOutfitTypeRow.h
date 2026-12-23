@@ -7,18 +7,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityHipplenOutfitTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYHIPPLENOUTFITTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E576D80)
-#define RPG_GAMECORE_ACTIVITYHIPPLENOUTFITTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E576B60)
+#define RPG_GAMECORE_ACTIVITYHIPPLENOUTFITTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4117B0)
+#define RPG_GAMECORE_ACTIVITYHIPPLENOUTFITTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F411590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHipplenOutfitTypeRow_TypeDefinitionIndex = 11722;
+	inline static constexpr unsigned int ActivityHipplenOutfitTypeRow_TypeDefinitionIndex = 12085;
 
 	class ActivityHipplenOutfitTypeRow : public ::System::Object
 	{
 	public:
-		::System::String* IconPath; // 0x10
-		::System::String* IconCheckPath; // 0x18
+		::System::String* IconCheckPath; // 0x10
+		::System::String* IconPath; // 0x18
 		::RPG::Client::TextID Name; // 0x20
 		::RPG::GameCore::HipplenOutfitType Type; // 0x30
 		::System::Void _ctor()

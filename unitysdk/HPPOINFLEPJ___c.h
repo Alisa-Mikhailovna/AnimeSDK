@@ -4,18 +4,18 @@
 class HPPOINFLEPJ;
 namespace System { class Object; }
 
-#define HPPOINFLEPJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8FE8F0)
-#define HPPOINFLEPJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8FE930)
-#define HPPOINFLEPJ___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F8FE940)
+#define HPPOINFLEPJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207D4640)
+#define HPPOINFLEPJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207D4680)
+#define HPPOINFLEPJ___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x207D4690)
 
-inline static constexpr unsigned int HPPOINFLEPJ___c_TypeDefinitionIndex = 33481;
+inline static constexpr unsigned int HPPOINFLEPJ___c_TypeDefinitionIndex = 34239;
 
 	class HPPOINFLEPJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45030);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28B00);
 		}
 
 		static ::System::Void _cctor()

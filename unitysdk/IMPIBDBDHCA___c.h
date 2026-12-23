@@ -4,18 +4,18 @@
 class IMPIBDBDHCA;
 namespace System { class Object; }
 
-#define IMPIBDBDHCA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9C3500)
-#define IMPIBDBDHCA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C3540)
-#define IMPIBDBDHCA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F9C3550)
+#define IMPIBDBDHCA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2089BEB0)
+#define IMPIBDBDHCA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2089BEF0)
+#define IMPIBDBDHCA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2089BF00)
 
-inline static constexpr unsigned int IMPIBDBDHCA___c_TypeDefinitionIndex = 34910;
+inline static constexpr unsigned int IMPIBDBDHCA___c_TypeDefinitionIndex = 35668;
 
 	class IMPIBDBDHCA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54C40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C370);
 		}
 
 		static ::System::Void _cctor()

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AdventureStackProperty; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVENTURESTACKPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5DCAC0)
-#define RPG_GAMECORE_ADVENTURESTACKPROPERTY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5DCAD0)
-#define RPG_GAMECORE_ADVENTURESTACKPROPERTY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5DCA90)
+#define RPG_GAMECORE_ADVENTURESTACKPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F488870)
+#define RPG_GAMECORE_ADVENTURESTACKPROPERTY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F488880)
+#define RPG_GAMECORE_ADVENTURESTACKPROPERTY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F488840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureStackProperty_TypeDefinitionIndex = 22152;
+	inline static constexpr unsigned int AdventureStackProperty_TypeDefinitionIndex = 22799;
 
 	class AdventureStackProperty : public ::RPG::GameCore::TaskConfig
 	{

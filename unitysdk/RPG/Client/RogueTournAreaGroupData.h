@@ -8,38 +8,37 @@ namespace RPG::Client { class RogueTournAreaGroupData; }
 namespace RPG::Client { template <typename T1, typename T2, typename T3> class RogueInstanceCacheManager_3; }
 namespace System { class String; }
 
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA2DA40)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEA2D610)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GETDATA_OFFSET UNITYSDK_OFFSET(0xEA2C010)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GET_AREAGROUP_OFFSET UNITYSDK_OFFSET(0xEA2D9E0)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GET_NAMEWITHROGUEMODE_OFFSET UNITYSDK_OFFSET(0xEA2DA20)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GET_NAME_OFFSET UNITYSDK_OFFSET(0xEA2DA00)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GET_NULL_OFFSET UNITYSDK_OFFSET(0xEA2D620)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_SET_AREAGROUP_OFFSET UNITYSDK_OFFSET(0xEA2D9F0)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_SET_NAMEWITHROGUEMODE_OFFSET UNITYSDK_OFFSET(0xEA2DA30)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_SET_NAME_OFFSET UNITYSDK_OFFSET(0xEA2DA10)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xEA2D8F0)
-#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA__CREATEDATA_OFFSET UNITYSDK_OFFSET(0xEA2D720)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xF3EABD0)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3EA7A0)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GETDATA_OFFSET UNITYSDK_OFFSET(0xF3E91A0)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GET_AREAGROUP_OFFSET UNITYSDK_OFFSET(0xF3EAB70)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GET_NAMEWITHROGUEMODE_OFFSET UNITYSDK_OFFSET(0xF3EABB0)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GET_NAME_OFFSET UNITYSDK_OFFSET(0xF3EAB90)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_GET_NULL_OFFSET UNITYSDK_OFFSET(0xF3EA7B0)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_SET_AREAGROUP_OFFSET UNITYSDK_OFFSET(0xF3EAB80)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_SET_NAMEWITHROGUEMODE_OFFSET UNITYSDK_OFFSET(0xF3EABC0)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_SET_NAME_OFFSET UNITYSDK_OFFSET(0xF3EABA0)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xF3EAA80)
+#define RPG_CLIENT_ROGUETOURNAREAGROUPDATA__CREATEDATA_OFFSET UNITYSDK_OFFSET(0xF3EA8B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournAreaGroupData_TypeDefinitionIndex = 69442;
+	inline static constexpr unsigned int RogueTournAreaGroupData_TypeDefinitionIndex = 70643;
 
 	class RogueTournAreaGroupData : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID _Name_k__BackingField; // 0x10
-		::RPG::GameCore::RogueTournAreaGroupID _AreaGroup_k__BackingField; // 0x20
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID _NameWithRogueMode_k__BackingField; // 0x28
-		static ::RPG::Client::RogueTournAreaGroupData** StaticGet__Null()
-		{
-			return (::RPG::Client::RogueTournAreaGroupData**)UnitySDK::FromName("RPG.Client", "RogueTournAreaGroupData")->GetStaticField(0x71230);
-		}
-
+		::RPG::Client::TextID _NameWithRogueMode_k__BackingField; // 0x20
+		::RPG::GameCore::RogueTournAreaGroupID _AreaGroup_k__BackingField; // 0x30
 		static ::RPG::Client::RogueInstanceCacheManager_3<::RPG::GameCore::RogueTournAreaGroupID, ::RPG::GameCore::RogueTournMode, ::RPG::Client::RogueTournAreaGroupData*>** StaticGet__CacheManager()
 		{
-			return (::RPG::Client::RogueInstanceCacheManager_3<::RPG::GameCore::RogueTournAreaGroupID, ::RPG::GameCore::RogueTournMode, ::RPG::Client::RogueTournAreaGroupData*>**)UnitySDK::FromName("RPG.Client", "RogueTournAreaGroupData")->GetStaticField(0x71238);
+			return (::RPG::Client::RogueInstanceCacheManager_3<::RPG::GameCore::RogueTournAreaGroupID, ::RPG::GameCore::RogueTournMode, ::RPG::Client::RogueTournAreaGroupData*>**)UnitySDK::FromName("RPG.Client", "RogueTournAreaGroupData")->GetStaticField(0x76580);
+		}
+
+		static ::RPG::Client::RogueTournAreaGroupData** StaticGet__Null()
+		{
+			return (::RPG::Client::RogueTournAreaGroupData**)UnitySDK::FromName("RPG.Client", "RogueTournAreaGroupData")->GetStaticField(0x76588);
 		}
 
 		::System::Void _ctor()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SRDEBUGGER_NUMBERRANGEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFEBB50)
+#define SRDEBUGGER_NUMBERRANGEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE7060)
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int NumberRangeAttribute_TypeDefinitionIndex = 38888;
+	inline static constexpr unsigned int NumberRangeAttribute_TypeDefinitionIndex = 39547;
 
 	class NumberRangeAttribute : public ::System::Attribute
 	{

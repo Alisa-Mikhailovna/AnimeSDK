@@ -4,9 +4,9 @@
 class JIJBCGDANLJ;
 class KPDKCEAFBHI;
 
-#define HGBELHFMMAC_CTOR_OFFSET UNITYSDK_OFFSET(0x16BD9200)
+#define HGBELHFMMAC_CTOR_OFFSET UNITYSDK_OFFSET(0x1774D340)
 
-inline static constexpr unsigned int HGBELHFMMAC_TypeDefinitionIndex = 78235;
+inline static constexpr unsigned int HGBELHFMMAC_TypeDefinitionIndex = 79480;
 
 	class HGBELHFMMAC : public ::DJJKNHPLHDI
 	{

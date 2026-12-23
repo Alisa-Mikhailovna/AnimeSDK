@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int COAHPDIDOHI_FinalRotationState_TypeDefinitionIndex = 53320;
+inline static constexpr unsigned int COAHPDIDOHI_FinalRotationState_TypeDefinitionIndex = 54433;
 
 	enum class COAHPDIDOHI_FinalRotationState : ::System::Byte
 	{

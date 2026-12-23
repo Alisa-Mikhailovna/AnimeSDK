@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemOverlapAction_TypeDefinitionIndex = 5271;
+	inline static constexpr unsigned int ParticleSystemOverlapAction_TypeDefinitionIndex = 5283;
 
 	enum class ParticleSystemOverlapAction : ::System::Int32
 	{

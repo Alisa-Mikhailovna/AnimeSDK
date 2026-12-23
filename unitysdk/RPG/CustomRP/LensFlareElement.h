@@ -6,11 +6,11 @@ namespace RPG::CustomRP { class GradientTex; }
 namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CUSTOMRP_LENSFLAREELEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDB3E0)
+#define RPG_CUSTOMRP_LENSFLAREELEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC430C0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int LensFlareElement_TypeDefinitionIndex = 38750;
+	inline static constexpr unsigned int LensFlareElement_TypeDefinitionIndex = 39410;
 
 	class LensFlareElement : public ::System::Object
 	{

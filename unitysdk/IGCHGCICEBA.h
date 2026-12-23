@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IGCHGCICEBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8567A0)
+#define IGCHGCICEBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E699A80)
 
-inline static constexpr unsigned int IGCHGCICEBA_TypeDefinitionIndex = 37396;
+inline static constexpr unsigned int IGCHGCICEBA_TypeDefinitionIndex = 38056;
 
 	class IGCHGCICEBA : public ::System::Object
 	{
 	public:
-		::System::Int32 LLHGINIFMLL; // 0x10
-		::System::Int32 PHJOMOGJHIF; // 0x14
+		::System::Int32 PHJOMOGJHIF; // 0x10
+		::System::Int32 LLHGINIFMLL; // 0x14
 		::System::Int32 IMKHIDEBGEB; // 0x18
 		::System::Void _ctor()
 		{

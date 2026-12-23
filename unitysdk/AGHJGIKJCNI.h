@@ -3,7 +3,7 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector3.h"
 
-inline static constexpr unsigned int AGHJGIKJCNI_TypeDefinitionIndex = 6246;
+inline static constexpr unsigned int AGHJGIKJCNI_TypeDefinitionIndex = 6259;
 
 	struct alignas(4) AGHJGIKJCNI
 	{

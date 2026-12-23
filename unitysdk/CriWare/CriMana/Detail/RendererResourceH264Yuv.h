@@ -4,11 +4,11 @@
 namespace CriWare::CriMana { class MovieInfo; }
 namespace UnityEngine { class Shader; }
 
-#define CRIWARE_CRIMANA_DETAIL_RENDERERRESOURCEH264YUV_CTOR_OFFSET UNITYSDK_OFFSET(0x1755F340)
+#define CRIWARE_CRIMANA_DETAIL_RENDERERRESOURCEH264YUV_CTOR_OFFSET UNITYSDK_OFFSET(0x17E591F0)
 
 namespace CriWare::CriMana::Detail
 {
-	inline static constexpr unsigned int RendererResourceH264Yuv_TypeDefinitionIndex = 41207;
+	inline static constexpr unsigned int RendererResourceH264Yuv_TypeDefinitionIndex = 41865;
 
 	class RendererResourceH264Yuv : public ::CriWare::CriMana::Detail::RendererResourceSofdecPrimeYuvRawData
 	{

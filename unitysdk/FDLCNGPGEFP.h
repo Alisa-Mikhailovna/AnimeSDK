@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FDLCNGPGEFP_CTOR_OFFSET UNITYSDK_OFFSET(0x165F7C80)
+#define FDLCNGPGEFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1711D4F0)
 
-inline static constexpr unsigned int FDLCNGPGEFP_TypeDefinitionIndex = 80787;
+inline static constexpr unsigned int FDLCNGPGEFP_TypeDefinitionIndex = 82368;
 
 	class FDLCNGPGEFP : public ::System::Object
 	{

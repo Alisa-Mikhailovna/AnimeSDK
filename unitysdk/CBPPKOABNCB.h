@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsExcludeInMultiCharacterFormation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CBPPKOABNCB_CTOR_OFFSET UNITYSDK_OFFSET(0xCE22FC0)
-#define CBPPKOABNCB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE22FF0)
+#define CBPPKOABNCB_CTOR_OFFSET UNITYSDK_OFFSET(0xD7DC1D0)
+#define CBPPKOABNCB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD7DC200)
 
-inline static constexpr unsigned int CBPPKOABNCB_TypeDefinitionIndex = 56696;
+inline static constexpr unsigned int CBPPKOABNCB_TypeDefinitionIndex = 57825;
 
 	class CBPPKOABNCB
 	{

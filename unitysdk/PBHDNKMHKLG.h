@@ -3,9 +3,9 @@
 #include "unitysdk/EnviromentSystemV2Space/EnvConfigType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PBHDNKMHKLG_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F1E00)
+#define PBHDNKMHKLG_CTOR_OFFSET UNITYSDK_OFFSET(0xD100E20)
 
-inline static constexpr unsigned int PBHDNKMHKLG_TypeDefinitionIndex = 50406;
+inline static constexpr unsigned int PBHDNKMHKLG_TypeDefinitionIndex = 51263;
 
 	class PBHDNKMHKLG : public ::System::Attribute
 	{

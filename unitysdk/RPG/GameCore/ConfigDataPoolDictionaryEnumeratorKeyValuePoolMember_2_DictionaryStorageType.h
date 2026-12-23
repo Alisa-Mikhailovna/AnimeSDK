@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigDataPoolDictionaryEnumeratorKeyValuePoolMember_2_DictionaryStorageType_TypeDefinitionIndex = 10799;
+	inline static constexpr unsigned int ConfigDataPoolDictionaryEnumeratorKeyValuePoolMember_2_DictionaryStorageType_TypeDefinitionIndex = 11090;
 
 	enum class ConfigDataPoolDictionaryEnumeratorKeyValuePoolMember_2_DictionaryStorageType : ::System::Int32
 	{

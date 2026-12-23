@@ -7,7 +7,7 @@ class NEPOAOEADBE;
 namespace RPG::Client { class BattleAvatarNihiluxCustomUIData; }
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int IOKPMIHIPGM_TypeDefinitionIndex = 56809;
+inline static constexpr unsigned int IOKPMIHIPGM_TypeDefinitionIndex = 57938;
 
 	struct alignas(8) IOKPMIHIPGM
 	{

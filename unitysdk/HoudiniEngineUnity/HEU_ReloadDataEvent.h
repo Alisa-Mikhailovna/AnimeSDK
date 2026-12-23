@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HOUDINIENGINEUNITY_HEU_RELOADDATAEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB04C40)
+#define HOUDINIENGINEUNITY_HEU_RELOADDATAEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D920560)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_ReloadDataEvent_TypeDefinitionIndex = 41336;
+	inline static constexpr unsigned int HEU_ReloadDataEvent_TypeDefinitionIndex = 41994;
 
 	class HEU_ReloadDataEvent
 	{

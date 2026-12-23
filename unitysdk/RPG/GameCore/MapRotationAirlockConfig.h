@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapRotationAirlockConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAPROTATIONAIRLOCKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA495B0)
-#define RPG_GAMECORE_MAPROTATIONAIRLOCKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA49280)
+#define RPG_GAMECORE_MAPROTATIONAIRLOCKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F3A80)
+#define RPG_GAMECORE_MAPROTATIONAIRLOCKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F3770)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationAirlockConfig_TypeDefinitionIndex = 17192;
+	inline static constexpr unsigned int MapRotationAirlockConfig_TypeDefinitionIndex = 17807;
 
 	class MapRotationAirlockConfig : public ::RPG::GameCore::JsonConfig
 	{

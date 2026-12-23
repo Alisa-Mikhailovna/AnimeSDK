@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IPropertyCollector_TypeDefinitionIndex = 39804;
+	inline static constexpr unsigned int IPropertyCollector_TypeDefinitionIndex = 40463;
 
 	class IPropertyCollector
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BLIHJELFEHM_TransitionMode_TypeDefinitionIndex = 71586;
+inline static constexpr unsigned int BLIHJELFEHM_TransitionMode_TypeDefinitionIndex = 72792;
 
 	enum class BLIHJELFEHM_TransitionMode : ::System::Int32
 	{

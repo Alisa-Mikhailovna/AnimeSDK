@@ -5,19 +5,19 @@ namespace System { class String; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define IMPABJLBFGK_CTOR_OFFSET UNITYSDK_OFFSET(0xB813720)
-#define IMPABJLBFGK_PGJGDNBDHIL_OFFSET UNITYSDK_OFFSET(0xB8137A0)
-#define IMPABJLBFGK_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB813860)
+#define IMPABJLBFGK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE9AC50)
+#define IMPABJLBFGK_PGJGDNBDHIL_OFFSET UNITYSDK_OFFSET(0xBE9ACD0)
+#define IMPABJLBFGK_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBE9AD90)
 
-inline static constexpr unsigned int IMPABJLBFGK_TypeDefinitionIndex = 72143;
+inline static constexpr unsigned int IMPABJLBFGK_TypeDefinitionIndex = 73356;
 
 	class IMPABJLBFGK : public ::System::Object
 	{
 	public:
-		::UnityEngine::Renderer* JAMDAALMOAL; // 0x10
-		::UnityEngine::MaterialPropertyBlock* DMOKGPMOFGM; // 0x18
-		::System::Single NHGFCDCCBNL; // 0x20
-		::System::Single NEHMFKCDKDI; // 0x24
+		::UnityEngine::MaterialPropertyBlock* DMOKGPMOFGM; // 0x10
+		::UnityEngine::Renderer* JAMDAALMOAL; // 0x18
+		::System::Single NEHMFKCDKDI; // 0x20
+		::System::Single NHGFCDCCBNL; // 0x24
 		::System::Int32 LAPPEBCGDEG; // 0x28
 		::System::Void _ctor(::UnityEngine::Renderer* a1, ::System::String* a2, ::System::Single a3)
 		{

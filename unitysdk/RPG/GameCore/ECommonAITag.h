@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ECommonAITag_TypeDefinitionIndex = 55508;
+	inline static constexpr unsigned int ECommonAITag_TypeDefinitionIndex = 56637;
 
 	enum class ECommonAITag : ::System::Byte
 	{

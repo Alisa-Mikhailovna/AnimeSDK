@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/Client/LittleGame/FiveDim/PhantomPlayerFinishMode.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int EMMEADNPNIB_TypeDefinitionIndex = 44397;
+inline static constexpr unsigned int EMMEADNPNIB_TypeDefinitionIndex = 45055;
 
 	struct alignas(8) EMMEADNPNIB
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HEHBOHOHNOP_TypeDefinitionIndex = 74934;
+inline static constexpr unsigned int HEHBOHOHNOP_TypeDefinitionIndex = 76160;
 
 	class HEHBOHOHNOP
 	{

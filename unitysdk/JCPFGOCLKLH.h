@@ -5,16 +5,16 @@ class GICMOLJPLGF;
 class JLPEICPFLMC;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define JCPFGOCLKLH_CTOR_OFFSET UNITYSDK_OFFSET(0xB8ED5A0)
-#define JCPFGOCLKLH_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xB8ED330)
+#define JCPFGOCLKLH_CTOR_OFFSET UNITYSDK_OFFSET(0xBFCD530)
+#define JCPFGOCLKLH_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xBFCD2C0)
 
-inline static constexpr unsigned int JCPFGOCLKLH_TypeDefinitionIndex = 78579;
+inline static constexpr unsigned int JCPFGOCLKLH_TypeDefinitionIndex = 79824;
 
 	class JCPFGOCLKLH : public ::MLKDDLHNNHH
 	{
 	public:
-		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x20
-		::JLPEICPFLMC* KCLPMCMIALP; // 0x28
+		::JLPEICPFLMC* KCLPMCMIALP; // 0x20
+		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x28
 		::GICMOLJPLGF* IFKKOHJDCCF; // 0x30
 		::System::Void _ctor(::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* a1, ::GICMOLJPLGF* a2, ::JLPEICPFLMC* a3)
 		{

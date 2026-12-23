@@ -6,13 +6,13 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace UnityEngine { class Gradient; }
 
-#define MESSAGEPACK_UNITY_GRADIENTFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCEE2B0)
-#define MESSAGEPACK_UNITY_GRADIENTFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCEDD00)
-#define MESSAGEPACK_UNITY_GRADIENTFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCED900)
+#define MESSAGEPACK_UNITY_GRADIENTFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB09DF0)
+#define MESSAGEPACK_UNITY_GRADIENTFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB09840)
+#define MESSAGEPACK_UNITY_GRADIENTFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB09440)
 
 namespace MessagePack::Unity
 {
-	inline static constexpr unsigned int GradientFormatter_TypeDefinitionIndex = 10140;
+	inline static constexpr unsigned int GradientFormatter_TypeDefinitionIndex = 10269;
 
 	class GradientFormatter : public ::System::Object
 	{

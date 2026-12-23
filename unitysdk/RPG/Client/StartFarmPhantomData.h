@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_STARTFARMPHANTOMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEBD81F0)
+#define RPG_CLIENT_STARTFARMPHANTOMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF551230)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StartFarmPhantomData_TypeDefinitionIndex = 62037;
+	inline static constexpr unsigned int StartFarmPhantomData_TypeDefinitionIndex = 63198;
 
 	class StartFarmPhantomData : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSteerMode_TypeDefinitionIndex = 25067;
+	inline static constexpr unsigned int PropSteerMode_TypeDefinitionIndex = 25723;
 
 	enum class PropSteerMode : ::System::Int32
 	{

@@ -4,13 +4,13 @@
 namespace RPG::Client { class ElfGame; }
 namespace RPG::Client::Promises { class Promise; }
 
-#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7640F0)
-#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS4_0__PREPAREEXITELFUI_B__0_OFFSET UNITYSDK_OFFSET(0xD76A420)
-#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS4_0__PREPAREEXITELFUI_B__1_OFFSET UNITYSDK_OFFSET(0xD76A440)
+#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0FAC30)
+#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS4_0__PREPAREEXITELFUI_B__0_OFFSET UNITYSDK_OFFSET(0xE100EA0)
+#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS4_0__PREPAREEXITELFUI_B__1_OFFSET UNITYSDK_OFFSET(0xE100EC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfGame___c__DisplayClass4_0_TypeDefinitionIndex = 65138;
+	inline static constexpr unsigned int ElfGame___c__DisplayClass4_0_TypeDefinitionIndex = 66322;
 
 	class ElfGame___c__DisplayClass4_0 : public ::System::Object
 	{

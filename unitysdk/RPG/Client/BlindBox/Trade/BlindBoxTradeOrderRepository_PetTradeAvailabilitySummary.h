@@ -3,7 +3,7 @@
 
 namespace RPG::Client::BlindBox::Trade
 {
-	inline static constexpr unsigned int BlindBoxTradeOrderRepository_PetTradeAvailabilitySummary_TypeDefinitionIndex = 77198;
+	inline static constexpr unsigned int BlindBoxTradeOrderRepository_PetTradeAvailabilitySummary_TypeDefinitionIndex = 78442;
 
 	struct alignas(4) BlindBoxTradeOrderRepository_PetTradeAvailabilitySummary
 	{

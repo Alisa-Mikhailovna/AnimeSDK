@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StreamingVolumeBlockParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STREAMINGVOLUMEBLOCKPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDDA7B0)
-#define RPG_GAMECORE_STREAMINGVOLUMEBLOCKPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDDA570)
+#define RPG_GAMECORE_STREAMINGVOLUMEBLOCKPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC84B90)
+#define RPG_GAMECORE_STREAMINGVOLUMEBLOCKPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC84950)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StreamingVolumeBlockParam_TypeDefinitionIndex = 19307;
+	inline static constexpr unsigned int StreamingVolumeBlockParam_TypeDefinitionIndex = 19934;
 
 	class StreamingVolumeBlockParam : public ::RPG::GameCore::JsonConfig
 	{

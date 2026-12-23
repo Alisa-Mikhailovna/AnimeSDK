@@ -5,23 +5,23 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define HGKDGEHABDA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16BF2FC0)
-#define HGKDGEHABDA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16BF3000)
-#define HGKDGEHABDA___C__UPDATEROLE_B__4_0_OFFSET UNITYSDK_OFFSET(0x16BF3010)
+#define HGKDGEHABDA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x177671B0)
+#define HGKDGEHABDA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x177671F0)
+#define HGKDGEHABDA___C__UPDATEROLE_B__4_0_OFFSET UNITYSDK_OFFSET(0x17767200)
 
-inline static constexpr unsigned int HGKDGEHABDA___c_TypeDefinitionIndex = 66901;
+inline static constexpr unsigned int HGKDGEHABDA___c_TypeDefinitionIndex = 68094;
 
 	class HGKDGEHABDA___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73AA0);
-		}
-
 		static ::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73AA8);
+			return (::System::Func_2<::RPG::Client::GridFightEquipItemData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77D00);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77D08);
 		}
 
 		static ::System::Void _cctor()

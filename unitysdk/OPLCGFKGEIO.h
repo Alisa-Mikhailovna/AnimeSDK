@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class FOAKMDKBOJJ;
 
-#define OPLCGFKGEIO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC8B1920)
-#define OPLCGFKGEIO_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B1D00)
+#define OPLCGFKGEIO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD0BB330)
+#define OPLCGFKGEIO_CTOR_OFFSET UNITYSDK_OFFSET(0xD0BB710)
 
-inline static constexpr unsigned int OPLCGFKGEIO_TypeDefinitionIndex = 55458;
+inline static constexpr unsigned int OPLCGFKGEIO_TypeDefinitionIndex = 56587;
 
 	class OPLCGFKGEIO : public ::System::Object
 	{

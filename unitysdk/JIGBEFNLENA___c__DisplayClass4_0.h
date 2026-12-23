@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class EPPIBFOLFKN;
 
-#define JIGBEFNLENA___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA14D30)
-#define JIGBEFNLENA___C__DISPLAYCLASS4_0__SYNC_B__0_OFFSET UNITYSDK_OFFSET(0xBA1C180)
+#define JIGBEFNLENA___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC103AB0)
+#define JIGBEFNLENA___C__DISPLAYCLASS4_0__SYNC_B__0_OFFSET UNITYSDK_OFFSET(0xC103AC0)
 
-inline static constexpr unsigned int JIGBEFNLENA___c__DisplayClass4_0_TypeDefinitionIndex = 68526;
+inline static constexpr unsigned int JIGBEFNLENA___c__DisplayClass4_0_TypeDefinitionIndex = 69718;
 
 	class JIGBEFNLENA___c__DisplayClass4_0 : public ::System::Object
 	{

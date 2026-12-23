@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_StrikeBackDamage; }
 
-#define LMMHCLOIFEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8C2580)
-#define LMMHCLOIFEB_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D8C2590)
+#define LMMHCLOIFEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E705E90)
+#define LMMHCLOIFEB_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E705EA0)
 
-inline static constexpr unsigned int LMMHCLOIFEB_TypeDefinitionIndex = 37243;
+inline static constexpr unsigned int LMMHCLOIFEB_TypeDefinitionIndex = 37903;
 
 	class LMMHCLOIFEB : public ::AJBKGPOEBFG
 	{

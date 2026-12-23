@@ -6,23 +6,23 @@ namespace RPG::GameCore { class EntityTimeRewindComponent; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EGEEPDAIFGO_CLEAR_OFFSET UNITYSDK_OFFSET(0x152DEA80)
-#define EGEEPDAIFGO_CTOR_OFFSET UNITYSDK_OFFSET(0x152DEB00)
-#define EGEEPDAIFGO_GPEHBFDFLHB_OFFSET UNITYSDK_OFFSET(0x152DE090)
-#define EGEEPDAIFGO_HPILNIEIPJI_OFFSET UNITYSDK_OFFSET(0x152DE250)
-#define EGEEPDAIFGO_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x152DDF40)
+#define EGEEPDAIFGO_CLEAR_OFFSET UNITYSDK_OFFSET(0x163039C0)
+#define EGEEPDAIFGO_CTOR_OFFSET UNITYSDK_OFFSET(0x16303A40)
+#define EGEEPDAIFGO_GPEHBFDFLHB_OFFSET UNITYSDK_OFFSET(0x16302F70)
+#define EGEEPDAIFGO_HPILNIEIPJI_OFFSET UNITYSDK_OFFSET(0x16303130)
+#define EGEEPDAIFGO_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16302E20)
 
-inline static constexpr unsigned int EGEEPDAIFGO_TypeDefinitionIndex = 62214;
+inline static constexpr unsigned int EGEEPDAIFGO_TypeDefinitionIndex = 63375;
 
 	class EGEEPDAIFGO : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* KBINOPCHKJC; // 0x10
-		::System::Object* OMHNKKKKNID; // 0x18
-		::RPG::GameCore::EntityTimeRewindComponent* FNKOAJJKJNC; // 0x20
-		::Il2CppArray<::RPG::GameCore::EntityTimeRewindComponent*>* KGDLDFAHHMI; // 0x28
-		::RPG::GameCore::BindTimeRewindMultiControlType GKEBDIGBODK; // 0x30
-		::System::Int32 NMFFGLHFDDE; // 0x34
+		::Il2CppArray<::RPG::GameCore::EntityTimeRewindComponent*>* KGDLDFAHHMI; // 0x10
+		::RPG::GameCore::EntityTimeRewindComponent* FNKOAJJKJNC; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* KBINOPCHKJC; // 0x20
+		::System::Object* OMHNKKKKNID; // 0x28
+		::System::Int32 NMFFGLHFDDE; // 0x30
+		::RPG::GameCore::BindTimeRewindMultiControlType GKEBDIGBODK; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EGEEPDAIFGO_CTOR_OFFSET))(this);

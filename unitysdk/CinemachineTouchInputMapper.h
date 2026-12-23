@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define CINEMACHINETOUCHINPUTMAPPER_CTOR_OFFSET UNITYSDK_OFFSET(0x174FAC60)
-#define CINEMACHINETOUCHINPUTMAPPER_GETINPUTAXIS_OFFSET UNITYSDK_OFFSET(0x174FAB90)
-#define CINEMACHINETOUCHINPUTMAPPER_START_OFFSET UNITYSDK_OFFSET(0x174FAAF0)
+#define CINEMACHINETOUCHINPUTMAPPER_CTOR_OFFSET UNITYSDK_OFFSET(0x17DF4C70)
+#define CINEMACHINETOUCHINPUTMAPPER_GETINPUTAXIS_OFFSET UNITYSDK_OFFSET(0x17DF4BA0)
+#define CINEMACHINETOUCHINPUTMAPPER_START_OFFSET UNITYSDK_OFFSET(0x17DF4B00)
 
-inline static constexpr unsigned int CinemachineTouchInputMapper_TypeDefinitionIndex = 40642;
+inline static constexpr unsigned int CinemachineTouchInputMapper_TypeDefinitionIndex = 41301;
 
 	class CinemachineTouchInputMapper : public ::UnityEngine::MonoBehaviour
 	{

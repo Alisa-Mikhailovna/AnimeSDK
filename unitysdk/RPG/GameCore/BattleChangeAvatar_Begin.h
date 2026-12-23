@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BattleChangeAvatar_Begin; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_BATTLECHANGEAVATAR_BEGIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E662E50)
-#define RPG_GAMECORE_BATTLECHANGEAVATAR_BEGIN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E662EC0)
-#define RPG_GAMECORE_BATTLECHANGEAVATAR_BEGIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E662DC0)
+#define RPG_GAMECORE_BATTLECHANGEAVATAR_BEGIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F511320)
+#define RPG_GAMECORE_BATTLECHANGEAVATAR_BEGIN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F511390)
+#define RPG_GAMECORE_BATTLECHANGEAVATAR_BEGIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F511290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleChangeAvatar_Begin_TypeDefinitionIndex = 23197;
+	inline static constexpr unsigned int BattleChangeAvatar_Begin_TypeDefinitionIndex = 23845;
 
 	class BattleChangeAvatar_Begin : public ::RPG::GameCore::TaskConfig
 	{

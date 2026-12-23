@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDialogueOptionDisplayRow; }
 
-#define RPG_GAMECORE_ROGUEDIALOGUEOPTIONDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC12AC0)
-#define RPG_GAMECORE_ROGUEDIALOGUEOPTIONDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC128D0)
+#define RPG_GAMECORE_ROGUEDIALOGUEOPTIONDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB9D60)
+#define RPG_GAMECORE_ROGUEDIALOGUEOPTIONDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAB9700)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDialogueOptionDisplayRow_TypeDefinitionIndex = 14976;
+	inline static constexpr unsigned int RogueDialogueOptionDisplayRow_TypeDefinitionIndex = 15344;
 
 	class RogueDialogueOptionDisplayRow : public ::System::Object
 	{

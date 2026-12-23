@@ -4,18 +4,18 @@
 class KINFINGMICK;
 namespace System { class Object; }
 
-#define KINFINGMICK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB7E6D0)
-#define KINFINGMICK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7E710)
-#define KINFINGMICK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FB7E720)
+#define KINFINGMICK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A593D0)
+#define KINFINGMICK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A59410)
+#define KINFINGMICK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20A59420)
 
-inline static constexpr unsigned int KINFINGMICK___c_TypeDefinitionIndex = 29355;
+inline static constexpr unsigned int KINFINGMICK___c_TypeDefinitionIndex = 30115;
 
 	class KINFINGMICK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13CB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69F70);
 		}
 
 		static ::System::Void _cctor()

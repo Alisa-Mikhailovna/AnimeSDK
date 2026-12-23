@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyMapCellUnit; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MONOPOLYMAPCELLUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABD9E0)
-#define RPG_GAMECORE_MONOPOLYMAPCELLUNIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EABD780)
+#define RPG_GAMECORE_MONOPOLYMAPCELLUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F967F50)
+#define RPG_GAMECORE_MONOPOLYMAPCELLUNIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F967CF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyMapCellUnit_TypeDefinitionIndex = 16400;
+	inline static constexpr unsigned int MonopolyMapCellUnit_TypeDefinitionIndex = 16831;
 
 	class MonopolyMapCellUnit : public ::RPG::GameCore::JsonConfig
 	{

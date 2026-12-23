@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DIBANKBACNG_TypeDefinitionIndex = 12037;
+inline static constexpr unsigned int DIBANKBACNG_TypeDefinitionIndex = 12400;
 
 	enum class DIBANKBACNG : ::System::Int32
 	{

@@ -7,20 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DamageResistanceTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DAMAGERESISTANCETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E804090)
-#define RPG_GAMECORE_DAMAGERESISTANCETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8039A0)
+#define RPG_GAMECORE_DAMAGERESISTANCETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C3D10)
+#define RPG_GAMECORE_DAMAGERESISTANCETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6C3620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DamageResistanceTypeRow_TypeDefinitionIndex = 14346;
+	inline static constexpr unsigned int DamageResistanceTypeRow_TypeDefinitionIndex = 14712;
 
 	class DamageResistanceTypeRow : public ::System::Object
 	{
 	public:
 		::System::String* Icon; // 0x10
 		::System::String* HighResistanceIcon; // 0x18
-		::RPG::Client::TextID HighResistance; // 0x20
-		::RPG::Client::TextID Resistance; // 0x30
+		::RPG::Client::TextID Resistance; // 0x20
+		::RPG::Client::TextID HighResistance; // 0x30
 		::RPG::GameCore::AttackDamageType Type; // 0x40
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Contains_TypeDefinitionIndex = 46350;
+	inline static constexpr unsigned int Contains_TypeDefinitionIndex = 47178;
 
 	class Contains : public ::System::Object
 	{

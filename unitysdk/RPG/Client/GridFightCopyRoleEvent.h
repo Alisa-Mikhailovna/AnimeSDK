@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightRole; }
 
-#define RPG_CLIENT_GRIDFIGHTCOPYROLEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDA9FE00)
+#define RPG_CLIENT_GRIDFIGHTCOPYROLEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE42AF50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightCopyRoleEvent_TypeDefinitionIndex = 66877;
+	inline static constexpr unsigned int GridFightCopyRoleEvent_TypeDefinitionIndex = 68070;
 
 	class GridFightCopyRoleEvent : public ::System::Object
 	{

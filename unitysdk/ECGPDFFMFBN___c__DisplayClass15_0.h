@@ -5,10 +5,10 @@ class ECGPDFFMFBN;
 namespace RPG::Client { class MonoEffect; }
 namespace UnityEngine { class Transform; }
 
-#define ECGPDFFMFBN___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0x13ABEBC0)
-#define ECGPDFFMFBN___C__DISPLAYCLASS15_0___DRAWLIGHTNINGRAY_B__0_OFFSET UNITYSDK_OFFSET(0x13ABEC10)
+#define ECGPDFFMFBN___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0x15228510)
+#define ECGPDFFMFBN___C__DISPLAYCLASS15_0___DRAWLIGHTNINGRAY_B__0_OFFSET UNITYSDK_OFFSET(0x15228560)
 
-inline static constexpr unsigned int ECGPDFFMFBN___c__DisplayClass15_0_TypeDefinitionIndex = 80631;
+inline static constexpr unsigned int ECGPDFFMFBN___c__DisplayClass15_0_TypeDefinitionIndex = 82212;
 
 	class ECGPDFFMFBN___c__DisplayClass15_0 : public ::System::Object
 	{

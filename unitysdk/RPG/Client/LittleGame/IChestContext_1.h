@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IChestContext_1_TypeDefinitionIndex = 43753;
+	inline static constexpr unsigned int IChestContext_1_TypeDefinitionIndex = 44407;
 
 	template <typename T>
 	class IChestContext_1

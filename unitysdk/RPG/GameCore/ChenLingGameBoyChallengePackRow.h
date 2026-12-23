@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingGameBoyChallengePackRow; }
 
-#define RPG_GAMECORE_CHENLINGGAMEBOYCHALLENGEPACKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A1A60)
-#define RPG_GAMECORE_CHENLINGGAMEBOYCHALLENGEPACKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7A18B0)
+#define RPG_GAMECORE_CHENLINGGAMEBOYCHALLENGEPACKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F650800)
+#define RPG_GAMECORE_CHENLINGGAMEBOYCHALLENGEPACKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F650650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingGameBoyChallengePackRow_TypeDefinitionIndex = 14260;
+	inline static constexpr unsigned int ChenLingGameBoyChallengePackRow_TypeDefinitionIndex = 14626;
 
 	class ChenLingGameBoyChallengePackRow : public ::System::Object
 	{
 	public:
 		::System::UInt32 RewardID; // 0x10
 		::System::UInt32 GameBoyChallengePackID; // 0x14
-		::System::UInt32 HardChallengeID; // 0x18
-		::System::UInt32 CheatChallengeID; // 0x1C
+		::System::UInt32 CheatChallengeID; // 0x18
+		::System::UInt32 HardChallengeID; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHENLINGGAMEBOYCHALLENGEPACKROW_CTOR_OFFSET))(this);

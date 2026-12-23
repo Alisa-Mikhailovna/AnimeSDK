@@ -6,12 +6,12 @@
 #include "unitysdk/System/Nullable_1.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_AUDIOMANAGER_AUDIOLISTENERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD020E40)
-#define RPG_CLIENT_AUDIOMANAGER_AUDIOLISTENERINFO_INIT_OFFSET UNITYSDK_OFFSET(0xD020D80)
+#define RPG_CLIENT_AUDIOMANAGER_AUDIOLISTENERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD90CA60)
+#define RPG_CLIENT_AUDIOMANAGER_AUDIOLISTENERINFO_INIT_OFFSET UNITYSDK_OFFSET(0xD9080F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudioManager_AudioListenerInfo_TypeDefinitionIndex = 61009;
+	inline static constexpr unsigned int AudioManager_AudioListenerInfo_TypeDefinitionIndex = 62146;
 
 	class AudioManager_AudioListenerInfo : public ::System::Object
 	{

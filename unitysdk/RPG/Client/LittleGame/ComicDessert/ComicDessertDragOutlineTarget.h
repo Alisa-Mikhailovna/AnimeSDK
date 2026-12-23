@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertDragOutlineTarget_TypeDefinitionIndex = 79885;
+	inline static constexpr unsigned int ComicDessertDragOutlineTarget_TypeDefinitionIndex = 81466;
 
 	enum class ComicDessertDragOutlineTarget : ::System::Int32
 	{

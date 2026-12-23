@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopPermanentEmotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCDKNHANCKD_CTOR_OFFSET UNITYSDK_OFFSET(0xC38D8E0)
-#define NCDKNHANCKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC38D910)
+#define NCDKNHANCKD_CTOR_OFFSET UNITYSDK_OFFSET(0xCB770E0)
+#define NCDKNHANCKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB77110)
 
-inline static constexpr unsigned int NCDKNHANCKD_TypeDefinitionIndex = 57105;
+inline static constexpr unsigned int NCDKNHANCKD_TypeDefinitionIndex = 58236;
 
 	class NCDKNHANCKD
 	{

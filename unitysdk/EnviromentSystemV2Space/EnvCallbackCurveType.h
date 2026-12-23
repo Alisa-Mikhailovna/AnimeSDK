@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvCallbackCurveType_TypeDefinitionIndex = 50638;
+	inline static constexpr unsigned int EnvCallbackCurveType_TypeDefinitionIndex = 51495;
 
 	enum class EnvCallbackCurveType : ::System::Int32
 	{

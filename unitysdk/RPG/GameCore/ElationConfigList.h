@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ElationCharacterUIConfig; }
 namespace RPG::GameCore { class ElationConfig; }
 namespace RPG::GameCore { class ElationConfigList; }
 
-#define RPG_GAMECORE_ELATIONCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E870190)
-#define RPG_GAMECORE_ELATIONCONFIGLIST_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E870080)
+#define RPG_GAMECORE_ELATIONCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F705010)
+#define RPG_GAMECORE_ELATIONCONFIGLIST_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F704F00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationConfigList_TypeDefinitionIndex = 16709;
+	inline static constexpr unsigned int ElationConfigList_TypeDefinitionIndex = 17144;
 
 	class ElationConfigList : public ::RPG::GameCore::JsonConfig
 	{

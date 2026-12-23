@@ -4,29 +4,29 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define AIHGALMCGPA_CTOR_1_OFFSET UNITYSDK_OFFSET(0xF164310)
-#define AIHGALMCGPA_CTOR_2_OFFSET UNITYSDK_OFFSET(0xF164410)
-#define AIHGALMCGPA_CTOR_3_OFFSET UNITYSDK_OFFSET(0xF164580)
-#define AIHGALMCGPA_CTOR_4_OFFSET UNITYSDK_OFFSET(0xF1646E0)
-#define AIHGALMCGPA_CTOR_OFFSET UNITYSDK_OFFSET(0xF164260)
-#define AIHGALMCGPA_GET_ALIAS_OFFSET UNITYSDK_OFFSET(0xF164230)
-#define AIHGALMCGPA_GET_CONTAINERNAME_OFFSET UNITYSDK_OFFSET(0xF164240)
-#define AIHGALMCGPA_GET_DECLARINGTYPE_OFFSET UNITYSDK_OFFSET(0xF164210)
-#define AIHGALMCGPA_GET_MEMBERNAMES_OFFSET UNITYSDK_OFFSET(0xF164250)
-#define AIHGALMCGPA_GET_MEMBERNAME_OFFSET UNITYSDK_OFFSET(0xF164220)
-#define AIHGALMCGPA_GET_PATH_OFFSET UNITYSDK_OFFSET(0xF164200)
+#define AIHGALMCGPA_CTOR_1_OFFSET UNITYSDK_OFFSET(0x12A2B120)
+#define AIHGALMCGPA_CTOR_2_OFFSET UNITYSDK_OFFSET(0x12A2B220)
+#define AIHGALMCGPA_CTOR_3_OFFSET UNITYSDK_OFFSET(0x12A2B390)
+#define AIHGALMCGPA_CTOR_4_OFFSET UNITYSDK_OFFSET(0x12A2B4F0)
+#define AIHGALMCGPA_CTOR_OFFSET UNITYSDK_OFFSET(0x12A2B070)
+#define AIHGALMCGPA_GET_ALIAS_OFFSET UNITYSDK_OFFSET(0x12A2B040)
+#define AIHGALMCGPA_GET_CONTAINERNAME_OFFSET UNITYSDK_OFFSET(0x12A2B050)
+#define AIHGALMCGPA_GET_DECLARINGTYPE_OFFSET UNITYSDK_OFFSET(0x12A2B020)
+#define AIHGALMCGPA_GET_MEMBERNAMES_OFFSET UNITYSDK_OFFSET(0x12A2B060)
+#define AIHGALMCGPA_GET_MEMBERNAME_OFFSET UNITYSDK_OFFSET(0x12A2B030)
+#define AIHGALMCGPA_GET_PATH_OFFSET UNITYSDK_OFFSET(0x12A2B010)
 
-inline static constexpr unsigned int AIHGALMCGPA_TypeDefinitionIndex = 50110;
+inline static constexpr unsigned int AIHGALMCGPA_TypeDefinitionIndex = 50967;
 
 	class AIHGALMCGPA : public ::System::Attribute
 	{
 	public:
-		::System::String* _Alias_k__BackingField; // 0x10
-		::System::Type* _DeclaringType_k__BackingField; // 0x18
-		::Il2CppArray<::System::String*>* _MemberNames_k__BackingField; // 0x20
+		::System::Type* _DeclaringType_k__BackingField; // 0x10
+		::System::String* _ContainerName_k__BackingField; // 0x18
+		::System::String* _Alias_k__BackingField; // 0x20
 		::System::String* _Path_k__BackingField; // 0x28
-		::System::String* _ContainerName_k__BackingField; // 0x30
-		::System::String* _MemberName_k__BackingField; // 0x38
+		::System::String* _MemberName_k__BackingField; // 0x30
+		::Il2CppArray<::System::String*>* _MemberNames_k__BackingField; // 0x38
 		::System::Void _ctor(::System::String* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + AIHGALMCGPA_CTOR_OFFSET))(this, a1);

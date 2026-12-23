@@ -4,9 +4,9 @@
 class FDPALAEIHPB;
 class PEMFMPIPNJN;
 
-#define PAGLJLCBBAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB66910)
+#define PAGLJLCBBAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C1ED0)
 
-inline static constexpr unsigned int PAGLJLCBBAK_TypeDefinitionIndex = 43461;
+inline static constexpr unsigned int PAGLJLCBBAK_TypeDefinitionIndex = 44109;
 
 	class PAGLJLCBBAK : public ::DJJKNHPLHDI
 	{

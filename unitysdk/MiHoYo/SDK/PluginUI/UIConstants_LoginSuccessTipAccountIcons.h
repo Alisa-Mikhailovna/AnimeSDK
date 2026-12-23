@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_LoginSuccessTipAccountIcons_TypeDefinitionIndex = 47833;
+	inline static constexpr unsigned int UIConstants_LoginSuccessTipAccountIcons_TypeDefinitionIndex = 48676;
 
 	class UIConstants_LoginSuccessTipAccountIcons : public ::System::Object
 	{
@@ -16,6 +16,7 @@ namespace MiHoYo::SDK::PluginUI
 		// static const ::System::String* TWITTER_ACCOUNT; // 0x0
 		// static const ::System::String* GOOGLE_ACCOUNT; // 0x0
 		// static const ::System::String* APPLE_ACCOUNT; // 0x0
+		// static const ::System::String* DISCORD_ACCOUNT; // 0x0
 		// static const ::System::String* MIHOYO_PHONE_ACCOUNT; // 0x0
 		// static const ::System::String* MIHOYO_EMAIL_ACCOUNT; // 0x0
 		// static const ::System::String* MIHOYO_USER_ACCOUNT; // 0x0

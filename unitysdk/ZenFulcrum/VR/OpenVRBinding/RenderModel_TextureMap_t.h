@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int RenderModel_TextureMap_t_TypeDefinitionIndex = 40249;
+	inline static constexpr unsigned int RenderModel_TextureMap_t_TypeDefinitionIndex = 40908;
 
 	struct alignas(4) RenderModel_TextureMap_t
 	{

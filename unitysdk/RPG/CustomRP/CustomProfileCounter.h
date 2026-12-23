@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CustomProfileCounter_TypeDefinitionIndex = 38853;
+	inline static constexpr unsigned int CustomProfileCounter_TypeDefinitionIndex = 39512;
 
 	enum class CustomProfileCounter : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class FHNOLIMEEOM;
 namespace System { class Object; }
 
-#define FHNOLIMEEOM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F698780)
-#define FHNOLIMEEOM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6987C0)
-#define FHNOLIMEEOM___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F6987D0)
+#define FHNOLIMEEOM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20569AF0)
+#define FHNOLIMEEOM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20569B30)
+#define FHNOLIMEEOM___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20569B40)
 
-inline static constexpr unsigned int FHNOLIMEEOM___c_TypeDefinitionIndex = 27255;
+inline static constexpr unsigned int FHNOLIMEEOM___c_TypeDefinitionIndex = 27973;
 
 	class FHNOLIMEEOM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44300);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50C20);
 		}
 
 		static ::System::Void _cctor()

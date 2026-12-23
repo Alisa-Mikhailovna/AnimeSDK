@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckLastBattleSkillDrop; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OJDJLCCIAKO_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A46F0)
-#define OJDJLCCIAKO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7A4720)
+#define OJDJLCCIAKO_CTOR_OFFSET UNITYSDK_OFFSET(0xCF9A450)
+#define OJDJLCCIAKO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCF9A480)
 
-inline static constexpr unsigned int OJDJLCCIAKO_TypeDefinitionIndex = 54292;
+inline static constexpr unsigned int OJDJLCCIAKO_TypeDefinitionIndex = 55421;
 
 	class OJDJLCCIAKO
 	{

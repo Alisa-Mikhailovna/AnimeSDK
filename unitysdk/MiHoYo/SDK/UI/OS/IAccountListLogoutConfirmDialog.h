@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IAccountListLogoutConfirmDialog_TypeDefinitionIndex = 8475;
+	inline static constexpr unsigned int IAccountListLogoutConfirmDialog_TypeDefinitionIndex = 8538;
 
 	class IAccountListLogoutConfirmDialog
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OpenTarotBookletPageForCharater; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HDLNFMINMBN_CTOR_OFFSET UNITYSDK_OFFSET(0x16B817F0)
-#define HDLNFMINMBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B81820)
+#define HDLNFMINMBN_CTOR_OFFSET UNITYSDK_OFFSET(0x176EE7C0)
+#define HDLNFMINMBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176EE7F0)
 
-inline static constexpr unsigned int HDLNFMINMBN_TypeDefinitionIndex = 54492;
+inline static constexpr unsigned int HDLNFMINMBN_TypeDefinitionIndex = 55621;
 
 	class HDLNFMINMBN
 	{

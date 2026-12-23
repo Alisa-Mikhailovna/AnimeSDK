@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/LayerMask.h"
 
-#define PGNIFAEKLPK_CTOR_OFFSET UNITYSDK_OFFSET(0xCB15110)
+#define PGNIFAEKLPK_CTOR_OFFSET UNITYSDK_OFFSET(0xD369190)
 
-inline static constexpr unsigned int PGNIFAEKLPK_TypeDefinitionIndex = 76141;
+inline static constexpr unsigned int PGNIFAEKLPK_TypeDefinitionIndex = 77373;
 
 	class PGNIFAEKLPK
 	{

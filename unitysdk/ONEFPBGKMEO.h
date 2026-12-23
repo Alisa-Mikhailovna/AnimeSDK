@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TimeRelayFlameSetSpecialFinalLevel; }
 
-#define ONEFPBGKMEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC84DF30)
-#define ONEFPBGKMEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC84DF60)
+#define ONEFPBGKMEO_CTOR_OFFSET UNITYSDK_OFFSET(0xD051830)
+#define ONEFPBGKMEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD051860)
 
-inline static constexpr unsigned int ONEFPBGKMEO_TypeDefinitionIndex = 54519;
+inline static constexpr unsigned int ONEFPBGKMEO_TypeDefinitionIndex = 55648;
 
 	class ONEFPBGKMEO
 	{

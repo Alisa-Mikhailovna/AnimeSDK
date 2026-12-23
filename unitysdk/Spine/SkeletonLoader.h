@@ -6,20 +6,20 @@ namespace Spine { class AttachmentLoader; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SPINE_SKELETONLOADER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF66CD0)
-#define SPINE_SKELETONLOADER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF66D60)
-#define SPINE_SKELETONLOADER_GET_SCALE_OFFSET UNITYSDK_OFFSET(0x1FF99AF0)
-#define SPINE_SKELETONLOADER_SET_SCALE_OFFSET UNITYSDK_OFFSET(0x1FF99B00)
+#define SPINE_SKELETONLOADER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20E616A0)
+#define SPINE_SKELETONLOADER_CTOR_OFFSET UNITYSDK_OFFSET(0x20E61730)
+#define SPINE_SKELETONLOADER_GET_SCALE_OFFSET UNITYSDK_OFFSET(0x20E94CA0)
+#define SPINE_SKELETONLOADER_SET_SCALE_OFFSET UNITYSDK_OFFSET(0x20E94CB0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int SkeletonLoader_TypeDefinitionIndex = 40623;
+	inline static constexpr unsigned int SkeletonLoader_TypeDefinitionIndex = 41282;
 
 	class SkeletonLoader : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* linkedMeshes; // 0x10
-		::Spine::AttachmentLoader* attachmentLoader; // 0x18
+		::Spine::AttachmentLoader* attachmentLoader; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* linkedMeshes; // 0x18
 		::System::Single scale; // 0x20
 		::System::Void _ctor(::Il2CppArray<::Spine::Atlas*>* a1)
 		{

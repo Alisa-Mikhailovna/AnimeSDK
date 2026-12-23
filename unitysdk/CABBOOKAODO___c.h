@@ -4,18 +4,18 @@
 class CABBOOKAODO;
 namespace System { class Object; }
 
-#define CABBOOKAODO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3155A0)
-#define CABBOOKAODO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3155E0)
-#define CABBOOKAODO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F3155F0)
+#define CABBOOKAODO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201E0D10)
+#define CABBOOKAODO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201E0D50)
+#define CABBOOKAODO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x201E0D60)
 
-inline static constexpr unsigned int CABBOOKAODO___c_TypeDefinitionIndex = 33515;
+inline static constexpr unsigned int CABBOOKAODO___c_TypeDefinitionIndex = 34273;
 
 	class CABBOOKAODO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57170);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D230);
 		}
 
 		static ::System::Void _cctor()

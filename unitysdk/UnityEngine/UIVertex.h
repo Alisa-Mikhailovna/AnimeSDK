@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define UNITYENGINE_UIVERTEX_CCTOR_OFFSET UNITYSDK_OFFSET(0x207595C0)
+#define UNITYENGINE_UIVERTEX_CCTOR_OFFSET UNITYSDK_OFFSET(0x21650400)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int UIVertex_TypeDefinitionIndex = 5060;
+	inline static constexpr unsigned int UIVertex_TypeDefinitionIndex = 5072;
 
 	struct alignas(4) UIVertex
 	{

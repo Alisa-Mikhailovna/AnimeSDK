@@ -4,14 +4,14 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define NAEEAOEHNAM_CLEAR_OFFSET UNITYSDK_OFFSET(0xC31A1B0)
-#define NAEEAOEHNAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC31A220)
-#define NAEEAOEHNAM_GET_ISPROPAGATEATTACK_OFFSET UNITYSDK_OFFSET(0xC31A190)
-#define NAEEAOEHNAM_GET_LOCKDAMAGEZERO_OFFSET UNITYSDK_OFFSET(0xC31A170)
-#define NAEEAOEHNAM_SET_ISPROPAGATEATTACK_OFFSET UNITYSDK_OFFSET(0xC31A1A0)
-#define NAEEAOEHNAM_SET_LOCKDAMAGEZERO_OFFSET UNITYSDK_OFFSET(0xC31A180)
+#define NAEEAOEHNAM_CLEAR_OFFSET UNITYSDK_OFFSET(0xCAB8F30)
+#define NAEEAOEHNAM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAB8FA0)
+#define NAEEAOEHNAM_GET_ISPROPAGATEATTACK_OFFSET UNITYSDK_OFFSET(0xCAB8F10)
+#define NAEEAOEHNAM_GET_LOCKDAMAGEZERO_OFFSET UNITYSDK_OFFSET(0xCAB8EF0)
+#define NAEEAOEHNAM_SET_ISPROPAGATEATTACK_OFFSET UNITYSDK_OFFSET(0xCAB8F20)
+#define NAEEAOEHNAM_SET_LOCKDAMAGEZERO_OFFSET UNITYSDK_OFFSET(0xCAB8F00)
 
-inline static constexpr unsigned int NAEEAOEHNAM_TypeDefinitionIndex = 55021;
+inline static constexpr unsigned int NAEEAOEHNAM_TypeDefinitionIndex = 56150;
 
 	class NAEEAOEHNAM : public ::System::Object
 	{
@@ -20,12 +20,12 @@ inline static constexpr unsigned int NAEEAOEHNAM_TypeDefinitionIndex = 55021;
 		::RPG::GameCore::GameEntity* GNOCBLOMLAC; // 0x18
 		::RPG::GameCore::GameEntity* OBGGPEHLPBG; // 0x20
 		::RPG::GameCore::FixPoint HDKGKHCCEGI; // 0x28
-		::System::Boolean BPKFCCGIEPH; // 0x30
-		::System::Boolean LBAFIMAMNPL; // 0x31
-		::System::Boolean _LockDamageZero_k__BackingField; // 0x32
-		::System::Boolean _IsPropagateAttack_k__BackingField; // 0x33
-		::System::Boolean KFHFGGIGAKK; // 0x34
-		::System::Boolean GNIKNANDLNH; // 0x35
+		::System::Boolean GNIKNANDLNH; // 0x30
+		::System::Boolean _IsPropagateAttack_k__BackingField; // 0x31
+		::System::Boolean BPKFCCGIEPH; // 0x32
+		::System::Boolean KFHFGGIGAKK; // 0x33
+		::System::Boolean LBAFIMAMNPL; // 0x34
+		::System::Boolean _LockDamageZero_k__BackingField; // 0x35
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NAEEAOEHNAM_CTOR_OFFSET))(this);

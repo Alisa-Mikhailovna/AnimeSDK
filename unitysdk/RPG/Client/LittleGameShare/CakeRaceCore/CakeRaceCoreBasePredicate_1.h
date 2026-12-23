@@ -5,7 +5,7 @@ class PBGNKMMDBGD;
 
 namespace RPG::Client::LittleGameShare::CakeRaceCore
 {
-	inline static constexpr unsigned int CakeRaceCoreBasePredicate_1_TypeDefinitionIndex = 38334;
+	inline static constexpr unsigned int CakeRaceCoreBasePredicate_1_TypeDefinitionIndex = 38994;
 
 	template <typename T>
 	class CakeRaceCoreBasePredicate_1 : public ::AJFCABOOKCA

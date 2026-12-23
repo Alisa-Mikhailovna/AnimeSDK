@@ -4,11 +4,11 @@
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class ParticleSystemRenderer; }
 
-#define PARTICLEVATSIZECONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD1150)
-#define PARTICLEVATSIZECONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xCCD0F70)
-#define PARTICLEVATSIZECONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0xCCD1030)
+#define PARTICLEVATSIZECONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xD4FFA90)
+#define PARTICLEVATSIZECONTROLLER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xD4FF8B0)
+#define PARTICLEVATSIZECONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0xD4FF970)
 
-inline static constexpr unsigned int ParticleVATSizeController_TypeDefinitionIndex = 48350;
+inline static constexpr unsigned int ParticleVATSizeController_TypeDefinitionIndex = 49196;
 
 	class ParticleVATSizeController : public ::UnityEngine::MonoBehaviour
 	{

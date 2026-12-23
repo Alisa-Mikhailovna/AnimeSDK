@@ -6,10 +6,10 @@ namespace RPG::Client::LittleGame::ComicDessert { class ComicDessertOrderDishCat
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EKBGNPHEABE_CTOR_OFFSET UNITYSDK_OFFSET(0x16443D30)
-#define EKBGNPHEABE_GDHBBOGKHGG_OFFSET UNITYSDK_OFFSET(0x16443D40)
+#define EKBGNPHEABE_CTOR_OFFSET UNITYSDK_OFFSET(0x16F03540)
+#define EKBGNPHEABE_GDHBBOGKHGG_OFFSET UNITYSDK_OFFSET(0x16F03550)
 
-inline static constexpr unsigned int EKBGNPHEABE_TypeDefinitionIndex = 79972;
+inline static constexpr unsigned int EKBGNPHEABE_TypeDefinitionIndex = 81553;
 
 	class EKBGNPHEABE : public ::System::Object
 	{

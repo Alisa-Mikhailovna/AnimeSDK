@@ -6,9 +6,9 @@ namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class GameObject; }
 
-#define JEKAHBPEMCH___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB97E060)
+#define JEKAHBPEMCH___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC061E70)
 
-inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass47_0_TypeDefinitionIndex = 79041;
+inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass47_0_TypeDefinitionIndex = 80286;
 
 	class JEKAHBPEMCH___c__DisplayClass47_0 : public ::System::Object
 	{

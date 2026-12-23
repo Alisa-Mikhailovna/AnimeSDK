@@ -4,18 +4,18 @@
 class HEPHIKELLEA;
 namespace System { class Object; }
 
-#define HEPHIKELLEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F858E10)
-#define HEPHIKELLEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F858E50)
-#define HEPHIKELLEA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F858E60)
+#define HEPHIKELLEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2072C960)
+#define HEPHIKELLEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2072C9A0)
+#define HEPHIKELLEA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2072C9B0)
 
-inline static constexpr unsigned int HEPHIKELLEA___c_TypeDefinitionIndex = 27087;
+inline static constexpr unsigned int HEPHIKELLEA___c_TypeDefinitionIndex = 27805;
 
 	class HEPHIKELLEA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28B50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13360);
 		}
 
 		static ::System::Void _cctor()

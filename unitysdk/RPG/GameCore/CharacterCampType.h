@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterCampType_TypeDefinitionIndex = 12767;
+	inline static constexpr unsigned int CharacterCampType_TypeDefinitionIndex = 13132;
 
 	enum class CharacterCampType : ::System::Int32
 	{

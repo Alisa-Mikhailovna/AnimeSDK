@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2Vec2.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CAPSULE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB90)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CAPSULE_CTOR_OFFSET UNITYSDK_OFFSET(0x20DB0)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Capsule_TypeDefinitionIndex = 37532;
+	inline static constexpr unsigned int B2Capsule_TypeDefinitionIndex = 38192;
 
 	struct alignas(4) B2Capsule
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int AOIBase_1_TypeDefinitionIndex = 76015;
+	inline static constexpr unsigned int AOIBase_1_TypeDefinitionIndex = 77247;
 
 	template <typename T>
 	class AOIBase_1

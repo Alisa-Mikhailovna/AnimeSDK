@@ -4,12 +4,12 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define RPG_CLIENT_SDKPLATFORM___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEAFC0B0)
-#define RPG_CLIENT_SDKPLATFORM___C__DISPLAYCLASS7_0__SHOWPSEMPTYSTOREDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xEAFC120)
+#define RPG_CLIENT_SDKPLATFORM___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF4B5F50)
+#define RPG_CLIENT_SDKPLATFORM___C__DISPLAYCLASS7_0__SHOWPSEMPTYSTOREDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xF4B5FC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SDKPlatform___c__DisplayClass7_0_TypeDefinitionIndex = 61257;
+	inline static constexpr unsigned int SDKPlatform___c__DisplayClass7_0_TypeDefinitionIndex = 62394;
 
 	class SDKPlatform___c__DisplayClass7_0 : public ::System::Object
 	{

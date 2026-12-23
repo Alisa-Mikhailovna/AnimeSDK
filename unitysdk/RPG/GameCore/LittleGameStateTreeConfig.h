@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AIVariableValueSource; }
 namespace RPG::GameCore { class LittleGameStateTreeConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMESTATETREECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA29A30)
-#define RPG_GAMECORE_LITTLEGAMESTATETREECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA29A40)
-#define RPG_GAMECORE_LITTLEGAMESTATETREECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA29A00)
+#define RPG_GAMECORE_LITTLEGAMESTATETREECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D4140)
+#define RPG_GAMECORE_LITTLEGAMESTATETREECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8D4150)
+#define RPG_GAMECORE_LITTLEGAMESTATETREECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D4110)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameStateTreeConfig_TypeDefinitionIndex = 19010;
+	inline static constexpr unsigned int LittleGameStateTreeConfig_TypeDefinitionIndex = 19630;
 
 	class LittleGameStateTreeConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Rendering/BAVariantKey.h"
 namespace System { class String; }
 
-#define BATCHANIMATIONHELPER_CREATEVARIANTKEY_OFFSET UNITYSDK_OFFSET(0x1DD8EBC0)
-#define BATCHANIMATIONHELPER_CREATEVARIANT_OFFSET UNITYSDK_OFFSET(0x1DD8EC10)
+#define BATCHANIMATIONHELPER_CREATEVARIANTKEY_OFFSET UNITYSDK_OFFSET(0x1EBF5330)
+#define BATCHANIMATIONHELPER_CREATEVARIANT_OFFSET UNITYSDK_OFFSET(0x1EBF5380)
 
-inline static constexpr unsigned int BatchAnimationHelper_TypeDefinitionIndex = 38404;
+inline static constexpr unsigned int BatchAnimationHelper_TypeDefinitionIndex = 39064;
 
 	class BatchAnimationHelper : public ::System::Object
 	{

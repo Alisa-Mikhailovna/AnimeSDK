@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KDFFHMDFALG_RegionLoadStep_TypeDefinitionIndex = 61961;
+inline static constexpr unsigned int KDFFHMDFALG_RegionLoadStep_TypeDefinitionIndex = 63122;
 
 	enum class KDFFHMDFALG_RegionLoadStep : ::System::Int32
 	{

@@ -1,0 +1,90 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class JDJIDCGFMNA;
+namespace RPG::Client { class UIPrefabLoader; }
+namespace System { class Action; }
+namespace UnityEngine { class GameObject; }
+
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_CTOR_OFFSET UNITYSDK_OFFSET(0xDF47E20)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_ENMAHFHIFJO_OFFSET UNITYSDK_OFFSET(0xDF499A0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_GET_CONFIG_OFFSET UNITYSDK_OFFSET(0xDF49930)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xDF49960)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_GET_ISCOMPLETED_OFFSET UNITYSDK_OFFSET(0xDF49980)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_GET_LOADER_OFFSET UNITYSDK_OFFSET(0xDF49940)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xDF47DA0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_OPEABHBDODE_OFFSET UNITYSDK_OFFSET(0xDF491E0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xDF49970)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_SET_ISCOMPLETED_OFFSET UNITYSDK_OFFSET(0xDF49990)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_SET_LOADER_OFFSET UNITYSDK_OFFSET(0xDF49950)
+
+namespace RPG::Client::DiceyDungeon
+{
+	inline static constexpr unsigned int DiceyDungeonGenreModelHost_BEAKGEKOJPL_TypeDefinitionIndex = 86453;
+
+	class DiceyDungeonGenreModelHost_BEAKGEKOJPL : public ::System::Object
+	{
+	public:
+		::System::Action* BBAONIHHGGL; // 0x10
+		::RPG::Client::UIPrefabLoader* _Loader_k__BackingField; // 0x18
+		::JDJIDCGFMNA* _Config_k__BackingField; // 0x20
+		::UnityEngine::GameObject* _Instance_k__BackingField; // 0x28
+		::System::Boolean _IsCompleted_k__BackingField; // 0x30
+		::System::Boolean GFAMGLFOMGI; // 0x31
+		::System::Void _ctor(::JDJIDCGFMNA* a1, ::RPG::Client::UIPrefabLoader* a2, ::System::Action* a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::JDJIDCGFMNA*, ::RPG::Client::UIPrefabLoader*, ::System::Action*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_CTOR_OFFSET))(this, a1, a2, a3);
+		}
+
+		::JDJIDCGFMNA* get_Config()
+		{
+			return ((::JDJIDCGFMNA*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_GET_CONFIG_OFFSET))(this);
+		}
+
+		::RPG::Client::UIPrefabLoader* get_Loader()
+		{
+			return ((::RPG::Client::UIPrefabLoader*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_GET_LOADER_OFFSET))(this);
+		}
+
+		::System::Void set_Loader(::RPG::Client::UIPrefabLoader* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UIPrefabLoader*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_SET_LOADER_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::GameObject* get_Instance()
+		{
+			return ((::UnityEngine::GameObject*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_GET_INSTANCE_OFFSET))(this);
+		}
+
+		::System::Void set_Instance(::UnityEngine::GameObject* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_SET_INSTANCE_OFFSET))(this, a1);
+		}
+
+		::System::Boolean get_IsCompleted()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_GET_ISCOMPLETED_OFFSET))(this);
+		}
+
+		::System::Void set_IsCompleted(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_SET_ISCOMPLETED_OFFSET))(this, a1);
+		}
+
+		::System::Void ENMAHFHIFJO(::UnityEngine::GameObject* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_ENMAHFHIFJO_OFFSET))(this, a1);
+		}
+
+		::System::Void OPEABHBDODE(::UnityEngine::GameObject* a1, ::RPG::Client::UIPrefabLoader* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::RPG::Client::UIPrefabLoader*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_OPEABHBDODE_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void HADOHLNHHGB()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONGENREMODELHOST_BEAKGEKOJPL_HADOHLNHHGB_OFFSET))(this);
+		}
+
+	};
+}

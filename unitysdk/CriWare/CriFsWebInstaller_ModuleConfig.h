@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsWebInstaller_ModuleConfig_TypeDefinitionIndex = 41098;
+	inline static constexpr unsigned int CriFsWebInstaller_ModuleConfig_TypeDefinitionIndex = 41756;
 
 	struct alignas(8) CriFsWebInstaller_ModuleConfig
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LOKFDBENEKJ_TriggerType_TypeDefinitionIndex = 77822;
+inline static constexpr unsigned int LOKFDBENEKJ_TriggerType_TypeDefinitionIndex = 79066;
 
 	enum class LOKFDBENEKJ_TriggerType : ::System::Int32
 	{

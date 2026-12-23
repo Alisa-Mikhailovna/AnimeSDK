@@ -4,10 +4,10 @@
 #include "unitysdk/FDRIStateOperation.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define FDRIMATSTATEOPERATION_CTOR_OFFSET UNITYSDK_OFFSET(0x165FE3D0)
-#define FDRIMATSTATEOPERATION_IJCPIKBPLOP_OFFSET UNITYSDK_OFFSET(0x165FE360)
+#define FDRIMATSTATEOPERATION_CTOR_OFFSET UNITYSDK_OFFSET(0x17124950)
+#define FDRIMATSTATEOPERATION_IJCPIKBPLOP_OFFSET UNITYSDK_OFFSET(0x171248D0)
 
-inline static constexpr unsigned int FDRIMatStateOperation_TypeDefinitionIndex = 48141;
+inline static constexpr unsigned int FDRIMatStateOperation_TypeDefinitionIndex = 48987;
 
 	class FDRIMatStateOperation : public ::FDRIStateOperation
 	{

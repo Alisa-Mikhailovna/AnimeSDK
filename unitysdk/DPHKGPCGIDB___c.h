@@ -5,23 +5,23 @@ class AOBICCEGAMM;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define DPHKGPCGIDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x12E03670)
-#define DPHKGPCGIDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x12E036A0)
-#define DPHKGPCGIDB___C__HANDLEPOSTPROCESS_B__0_0_OFFSET UNITYSDK_OFFSET(0x12E036B0)
+#define DPHKGPCGIDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x144CB9E0)
+#define DPHKGPCGIDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x144CBA10)
+#define DPHKGPCGIDB___C__HANDLEPOSTPROCESS_B__0_0_OFFSET UNITYSDK_OFFSET(0x144CBA20)
 
-inline static constexpr unsigned int DPHKGPCGIDB___c_TypeDefinitionIndex = 69095;
+inline static constexpr unsigned int DPHKGPCGIDB___c_TypeDefinitionIndex = 70296;
 
 	class DPHKGPCGIDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x710C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62B70);
 		}
 
 		static ::System::Predicate_1<::AOBICCEGAMM*>** StaticGet___9__0_0()
 		{
-			return (::System::Predicate_1<::AOBICCEGAMM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x710C8);
+			return (::System::Predicate_1<::AOBICCEGAMM*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62B78);
 		}
 
 		static ::System::Void _cctor()

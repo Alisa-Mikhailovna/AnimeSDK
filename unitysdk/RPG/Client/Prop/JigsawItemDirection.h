@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int JigsawItemDirection_TypeDefinitionIndex = 81392;
+	inline static constexpr unsigned int JigsawItemDirection_TypeDefinitionIndex = 83297;
 
 	enum class JigsawItemDirection : ::System::Int32
 	{

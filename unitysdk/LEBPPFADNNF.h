@@ -6,10 +6,10 @@ class ICCLDNDNHPD;
 class KNFCEJEJINK;
 namespace RPG::GameCore { class ChimeraDuelNpcLeaveNode; }
 
-#define LEBPPFADNNF_CTOR_OFFSET UNITYSDK_OFFSET(0xBEE2150)
-#define LEBPPFADNNF_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xBEE2070)
+#define LEBPPFADNNF_CTOR_OFFSET UNITYSDK_OFFSET(0xC631490)
+#define LEBPPFADNNF_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xC6313B0)
 
-inline static constexpr unsigned int LEBPPFADNNF_TypeDefinitionIndex = 80425;
+inline static constexpr unsigned int LEBPPFADNNF_TypeDefinitionIndex = 82006;
 
 	class LEBPPFADNNF : public ::HBLDGJCDJPF
 	{

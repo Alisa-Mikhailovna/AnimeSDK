@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PhantomPlayerFinishMode_TypeDefinitionIndex = 44396;
+	inline static constexpr unsigned int PhantomPlayerFinishMode_TypeDefinitionIndex = 45054;
 
 	enum class PhantomPlayerFinishMode : ::System::Int32
 	{

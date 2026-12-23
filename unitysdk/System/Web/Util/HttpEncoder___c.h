@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System::Web::Util { class HttpEncoder; }
 
-#define SYSTEM_WEB_UTIL_HTTPENCODER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203A9B00)
-#define SYSTEM_WEB_UTIL_HTTPENCODER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203A9B40)
-#define SYSTEM_WEB_UTIL_HTTPENCODER___C___CCTOR_B__13_0_OFFSET UNITYSDK_OFFSET(0x203A9B50)
+#define SYSTEM_WEB_UTIL_HTTPENCODER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212A36A0)
+#define SYSTEM_WEB_UTIL_HTTPENCODER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212A36E0)
+#define SYSTEM_WEB_UTIL_HTTPENCODER___C___CCTOR_B__13_0_OFFSET UNITYSDK_OFFSET(0x212A36F0)
 
 namespace System::Web::Util
 {
@@ -17,7 +17,7 @@ namespace System::Web::Util
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Web.Util", "<>c")->GetStaticField(0x3CD20);
+			return (::System::Object**)UnitySDK::FromName("System.Web.Util", "<>c")->GetStaticField(0x4D940);
 		}
 
 		static ::System::Void _cctor()

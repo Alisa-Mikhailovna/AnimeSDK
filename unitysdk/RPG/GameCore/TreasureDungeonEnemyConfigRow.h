@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TreasureDungeonEnemyConfigRow; }
 
-#define RPG_GAMECORE_TREASUREDUNGEONENEMYCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE52DF0)
-#define RPG_GAMECORE_TREASUREDUNGEONENEMYCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE52C30)
+#define RPG_GAMECORE_TREASUREDUNGEONENEMYCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCFCC40)
+#define RPG_GAMECORE_TREASUREDUNGEONENEMYCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCFCA80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TreasureDungeonEnemyConfigRow_TypeDefinitionIndex = 12599;
+	inline static constexpr unsigned int TreasureDungeonEnemyConfigRow_TypeDefinitionIndex = 12964;
 
 	class TreasureDungeonEnemyConfigRow : public ::System::Object
 	{

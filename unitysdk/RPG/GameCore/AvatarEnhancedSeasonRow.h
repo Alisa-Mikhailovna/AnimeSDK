@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarEnhancedSeasonRow; }
 
-#define RPG_GAMECORE_AVATARENHANCEDSEASONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E632EB0)
-#define RPG_GAMECORE_AVATARENHANCEDSEASONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E632D90)
+#define RPG_GAMECORE_AVATARENHANCEDSEASONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CD8A0)
+#define RPG_GAMECORE_AVATARENHANCEDSEASONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4CD780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarEnhancedSeasonRow_TypeDefinitionIndex = 12865;
+	inline static constexpr unsigned int AvatarEnhancedSeasonRow_TypeDefinitionIndex = 13228;
 
 	class AvatarEnhancedSeasonRow : public ::System::Object
 	{

@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class AAKEKBEKPJA_LIBLAELCOLE;
+class AAKEKBEKPJA_EBEBJHAKAHP;
 class DCNCHPKGHHN;
 class HBFPEEPJOPK;
 
-#define AAKEKBEKPJA___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB72F1D0)
-#define AAKEKBEKPJA___C__DISPLAYCLASS8_0___SENDCHALLENGEENDMATCHASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xB72F480)
+#define AAKEKBEKPJA___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA78900)
+#define AAKEKBEKPJA___C__DISPLAYCLASS8_0___SENDCHALLENGEENDMATCHASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xBA78BB0)
 
-inline static constexpr unsigned int AAKEKBEKPJA___c__DisplayClass8_0_TypeDefinitionIndex = 84637;
+inline static constexpr unsigned int AAKEKBEKPJA___c__DisplayClass8_0_TypeDefinitionIndex = 87309;
 
 	class AAKEKBEKPJA___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::AAKEKBEKPJA_LIBLAELCOLE* requestData; // 0x10
+		::AAKEKBEKPJA_EBEBJHAKAHP* requestData; // 0x10
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AAKEKBEKPJA___C__DISPLAYCLASS8_0_CTOR_OFFSET))(this);

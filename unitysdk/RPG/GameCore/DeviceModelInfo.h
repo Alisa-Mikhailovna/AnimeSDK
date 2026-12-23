@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DeviceModelInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DEVICEMODELINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8119C0)
-#define RPG_GAMECORE_DEVICEMODELINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E811870)
+#define RPG_GAMECORE_DEVICEMODELINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D1690)
+#define RPG_GAMECORE_DEVICEMODELINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D1540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DeviceModelInfo_TypeDefinitionIndex = 18431;
+	inline static constexpr unsigned int DeviceModelInfo_TypeDefinitionIndex = 19051;
 
 	class DeviceModelInfo : public ::RPG::GameCore::JsonConfig
 	{

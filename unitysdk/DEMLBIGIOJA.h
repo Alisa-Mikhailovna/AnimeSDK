@@ -6,23 +6,22 @@ class KFELGAIGHAP;
 namespace RPG::GameCore { class AdvLoopTimer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DEMLBIGIOJA_CTOR_OFFSET UNITYSDK_OFFSET(0xF17B6B0)
-#define DEMLBIGIOJA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF17B7C0)
-#define DEMLBIGIOJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF17B920)
-#define DEMLBIGIOJA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF17BC60)
-#define DEMLBIGIOJA_TICK_OFFSET UNITYSDK_OFFSET(0xF17B9C0)
+#define DEMLBIGIOJA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE06D00)
+#define DEMLBIGIOJA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFE06E10)
+#define DEMLBIGIOJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE06F70)
+#define DEMLBIGIOJA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xFE072B0)
+#define DEMLBIGIOJA_TICK_OFFSET UNITYSDK_OFFSET(0xFE07010)
 
-inline static constexpr unsigned int DEMLBIGIOJA_TypeDefinitionIndex = 53502;
+inline static constexpr unsigned int DEMLBIGIOJA_TypeDefinitionIndex = 54615;
 
 	class DEMLBIGIOJA : public ::GELIALJDFBL
 	{
 	public:
-		::KFELGAIGHAP* JELBGELHJLP; // 0x18
-		::GELIALJDFBL* ELLKKCBJCHJ; // 0x20
+		::GELIALJDFBL* ELLKKCBJCHJ; // 0x18
+		::KFELGAIGHAP* JELBGELHJLP; // 0x20
 		::RPG::GameCore::AdvLoopTimer* IGHAHBNLIJA; // 0x28
-		::System::Boolean HDPLEHFEOFC; // 0x30
-		::System::Byte _padding0[0x3];
-		::System::Single PGMIOKKLHIE; // 0x34
+		::System::Single PGMIOKKLHIE; // 0x30
+		::System::Boolean HDPLEHFEOFC; // 0x34
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdvLoopTimer* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AdvLoopTimer*))((::PBYTE)hIl2Cpp + DEMLBIGIOJA_CTOR_OFFSET))(this, a1, a2);

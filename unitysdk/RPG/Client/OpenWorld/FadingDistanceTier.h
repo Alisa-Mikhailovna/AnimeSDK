@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int FadingDistanceTier_TypeDefinitionIndex = 76088;
+	inline static constexpr unsigned int FadingDistanceTier_TypeDefinitionIndex = 77320;
 
 	enum class FadingDistanceTier : ::System::Int32
 	{

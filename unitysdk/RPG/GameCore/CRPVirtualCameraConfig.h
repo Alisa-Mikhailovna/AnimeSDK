@@ -9,12 +9,12 @@ namespace RPG::GameCore { class VCameraNoiseChange; }
 namespace RPG::GameCore { class VCameraNormalConfig; }
 namespace System { class Object; }
 
-#define RPG_GAMECORE_CRPVIRTUALCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7567D0)
-#define RPG_GAMECORE_CRPVIRTUALCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E756600)
+#define RPG_GAMECORE_CRPVIRTUALCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F605410)
+#define RPG_GAMECORE_CRPVIRTUALCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F605240)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CRPVirtualCameraConfig_TypeDefinitionIndex = 16592;
+	inline static constexpr unsigned int CRPVirtualCameraConfig_TypeDefinitionIndex = 17026;
 
 	class CRPVirtualCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

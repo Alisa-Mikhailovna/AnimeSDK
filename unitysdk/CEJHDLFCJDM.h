@@ -5,15 +5,15 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define CEJHDLFCJDM_CTOR_OFFSET UNITYSDK_OFFSET(0xD346AC0)
+#define CEJHDLFCJDM_CTOR_OFFSET UNITYSDK_OFFSET(0xDD4D240)
 
-inline static constexpr unsigned int CEJHDLFCJDM_TypeDefinitionIndex = 80051;
+inline static constexpr unsigned int CEJHDLFCJDM_TypeDefinitionIndex = 81632;
 
 	class CEJHDLFCJDM : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::Quaternion>* BDOIOLBHJIH; // 0x10
-		::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::Vector3>* GOAJNDCKGCC; // 0x18
+		::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::Vector3>* GOAJNDCKGCC; // 0x10
+		::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::Quaternion>* BDOIOLBHJIH; // 0x18
 		::UnityEngine::Vector3 DLKMKNFJLIK; // 0x20
 		::UnityEngine::Quaternion BMDHDNGHOFA; // 0x2C
 		::System::Void _ctor()

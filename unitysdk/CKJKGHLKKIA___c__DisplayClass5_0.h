@@ -5,10 +5,10 @@
 class AkCallbackInfo;
 class CKJKGHLKKIA;
 
-#define CKJKGHLKKIA___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE099CC0)
-#define CKJKGHLKKIA___C__DISPLAYCLASS5_0__POSTSFX_B__0_OFFSET UNITYSDK_OFFSET(0xE099ED0)
+#define CKJKGHLKKIA___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA8680)
+#define CKJKGHLKKIA___C__DISPLAYCLASS5_0__POSTSFX_B__0_OFFSET UNITYSDK_OFFSET(0xEAA8890)
 
-inline static constexpr unsigned int CKJKGHLKKIA___c__DisplayClass5_0_TypeDefinitionIndex = 49895;
+inline static constexpr unsigned int CKJKGHLKKIA___c__DisplayClass5_0_TypeDefinitionIndex = 50757;
 
 	class CKJKGHLKKIA___c__DisplayClass5_0 : public ::System::Object
 	{

@@ -11,25 +11,25 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define PAFFBKMDEPN_BFFOCNIGILL_OFFSET UNITYSDK_OFFSET(0xC8CB020)
-#define PAFFBKMDEPN_BNOJFKEFFHP_OFFSET UNITYSDK_OFFSET(0xC8CB1A0)
-#define PAFFBKMDEPN_CMDBJFLEOGI_OFFSET UNITYSDK_OFFSET(0xC8CA8D0)
-#define PAFFBKMDEPN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8C9ED0)
-#define PAFFBKMDEPN_FAGDDMHBJIJ_OFFSET UNITYSDK_OFFSET(0xC8CA590)
-#define PAFFBKMDEPN_FHJLKIBONPH_OFFSET UNITYSDK_OFFSET(0xC8CADB0)
-#define PAFFBKMDEPN_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC8CA050)
-#define PAFFBKMDEPN_NDJKBKNLIBE_OFFSET UNITYSDK_OFFSET(0xC8CAA40)
-#define PAFFBKMDEPN_ODKHAJKJENA_OFFSET UNITYSDK_OFFSET(0xC8CABB0)
-#define PAFFBKMDEPN_PMLJIMGJNJO_OFFSET UNITYSDK_OFFSET(0xC8CA380)
+#define PAFFBKMDEPN_BFFOCNIGILL_OFFSET UNITYSDK_OFFSET(0xD0D7C60)
+#define PAFFBKMDEPN_BNOJFKEFFHP_OFFSET UNITYSDK_OFFSET(0xD0D7DE0)
+#define PAFFBKMDEPN_CMDBJFLEOGI_OFFSET UNITYSDK_OFFSET(0xD0D7510)
+#define PAFFBKMDEPN_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D6B20)
+#define PAFFBKMDEPN_FAGDDMHBJIJ_OFFSET UNITYSDK_OFFSET(0xD0D71D0)
+#define PAFFBKMDEPN_FHJLKIBONPH_OFFSET UNITYSDK_OFFSET(0xD0D79F0)
+#define PAFFBKMDEPN_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xD0D6C90)
+#define PAFFBKMDEPN_NDJKBKNLIBE_OFFSET UNITYSDK_OFFSET(0xD0D7680)
+#define PAFFBKMDEPN_ODKHAJKJENA_OFFSET UNITYSDK_OFFSET(0xD0D77F0)
+#define PAFFBKMDEPN_PMLJIMGJNJO_OFFSET UNITYSDK_OFFSET(0xD0D6FC0)
 
-inline static constexpr unsigned int PAFFBKMDEPN_TypeDefinitionIndex = 76030;
+inline static constexpr unsigned int PAFFBKMDEPN_TypeDefinitionIndex = 77262;
 
 	class PAFFBKMDEPN : public ::PAOIIOIGCOJ
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::OpenWorld::StreamingItemData*, ::System::Collections::Generic::List_1<::LGPFGDFHIOM>*>* NLKGFBCLFMO; // 0x18
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::OpenWorld::StreamingItemData*, ::IDOHKCEJPJP>* JOIPMLKGAEG; // 0x20
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::OpenWorld::StreamingItemData*, ::KLEFGGIHGMI*>* DKFENCPCAHD; // 0x28
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::OpenWorld::StreamingItemData*, ::IDOHKCEJPJP>* JOIPMLKGAEG; // 0x18
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::OpenWorld::StreamingItemData*, ::KLEFGGIHGMI*>* DKFENCPCAHD; // 0x20
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::OpenWorld::StreamingItemData*, ::System::Collections::Generic::List_1<::LGPFGDFHIOM>*>* NLKGFBCLFMO; // 0x28
 		::System::Void _ctor(::LJFHKAJPFNE* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::LJFHKAJPFNE*))((::PBYTE)hIl2Cpp + PAFFBKMDEPN_CTOR_OFFSET))(this, a1);

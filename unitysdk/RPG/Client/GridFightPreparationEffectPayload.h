@@ -4,11 +4,11 @@
 namespace RPG::Client { class GridFightPreparationEffectSource; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_GRIDFIGHTPREPARATIONEFFECTPAYLOAD_CTOR_OFFSET UNITYSDK_OFFSET(0xDC387A0)
+#define RPG_CLIENT_GRIDFIGHTPREPARATIONEFFECTPAYLOAD_CTOR_OFFSET UNITYSDK_OFFSET(0xE5D8EC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPreparationEffectPayload_TypeDefinitionIndex = 66025;
+	inline static constexpr unsigned int GridFightPreparationEffectPayload_TypeDefinitionIndex = 67213;
 
 	class GridFightPreparationEffectPayload : public ::System::Object
 	{

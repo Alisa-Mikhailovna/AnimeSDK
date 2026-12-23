@@ -5,25 +5,25 @@ namespace RPG::GameCore { class RogueScoreRewardRow; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ROGUESCOREREWARDDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA1A540)
-#define RPG_CLIENT_ROGUESCOREREWARDDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA1A580)
-#define RPG_CLIENT_ROGUESCOREREWARDDATA___C__GETCURSCOREREWARDROWS_B__4_0_OFFSET UNITYSDK_OFFSET(0xEA1A590)
+#define RPG_CLIENT_ROGUESCOREREWARDDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF3D76D0)
+#define RPG_CLIENT_ROGUESCOREREWARDDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF3D7710)
+#define RPG_CLIENT_ROGUESCOREREWARDDATA___C__GETCURSCOREREWARDROWS_B__4_0_OFFSET UNITYSDK_OFFSET(0xF3D7720)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueScoreRewardData___c_TypeDefinitionIndex = 69414;
+	inline static constexpr unsigned int RogueScoreRewardData___c_TypeDefinitionIndex = 70615;
 
 	class RogueScoreRewardData___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::GameCore::RogueScoreRewardRow*>** StaticGet___9__4_0()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::RogueScoreRewardRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x70F60);
+			return (::System::Comparison_1<::RPG::GameCore::RogueScoreRewardRow*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x762D0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x70F68);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x762D8);
 		}
 
 		static ::System::Void _cctor()

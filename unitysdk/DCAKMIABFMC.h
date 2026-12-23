@@ -12,58 +12,58 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DCAKMIABFMC_AIEPGEJINON_OFFSET UNITYSDK_OFFSET(0xEB97450)
-#define DCAKMIABFMC_AMKIDINLCDN_OFFSET UNITYSDK_OFFSET(0xEB99450)
-#define DCAKMIABFMC_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB99710)
-#define DCAKMIABFMC_CTOR_OFFSET UNITYSDK_OFFSET(0xEB99680)
-#define DCAKMIABFMC_EBABBENLCPO_OFFSET UNITYSDK_OFFSET(0xEB990B0)
-#define DCAKMIABFMC_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0xEB971F0)
-#define DCAKMIABFMC_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0xEB972D0)
-#define DCAKMIABFMC_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0xEB97240)
-#define DCAKMIABFMC_UPDATESTART_OFFSET UNITYSDK_OFFSET(0xEB98E60)
-#define DCAKMIABFMC___FILLENTRYSTARTPOS_G__TAKE_4_0_OFFSET UNITYSDK_OFFSET(0xEB993A0)
+#define DCAKMIABFMC_AIEPGEJINON_OFFSET UNITYSDK_OFFSET(0xF852CE0)
+#define DCAKMIABFMC_AMKIDINLCDN_OFFSET UNITYSDK_OFFSET(0xF854CE0)
+#define DCAKMIABFMC_CCTOR_OFFSET UNITYSDK_OFFSET(0xF854FA0)
+#define DCAKMIABFMC_CTOR_OFFSET UNITYSDK_OFFSET(0xF854F10)
+#define DCAKMIABFMC_EBABBENLCPO_OFFSET UNITYSDK_OFFSET(0xF854940)
+#define DCAKMIABFMC_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0xF852A80)
+#define DCAKMIABFMC_UPDATEAFTER_OFFSET UNITYSDK_OFFSET(0xF852B60)
+#define DCAKMIABFMC_UPDATEBEFORE_OFFSET UNITYSDK_OFFSET(0xF852AD0)
+#define DCAKMIABFMC_UPDATESTART_OFFSET UNITYSDK_OFFSET(0xF8546F0)
+#define DCAKMIABFMC___FILLENTRYSTARTPOS_G__TAKE_4_0_OFFSET UNITYSDK_OFFSET(0xF854C30)
 
-inline static constexpr unsigned int DCAKMIABFMC_TypeDefinitionIndex = 76898;
+inline static constexpr unsigned int DCAKMIABFMC_TypeDefinitionIndex = 78142;
 
 	class DCAKMIABFMC : public ::BCILMJOBEAD
 	{
 	public:
 		::System::Collections::Generic::List_1<::RPG::Client::GridFightBonusDropData*>* CMHOAFCMBND; // 0x18
-		::RPG::Client::Treasury::GridFightTreasuryPendingAction* DJLPHDFJLEN; // 0x20
-		::System::Collections::Generic::List_1<::System::Object*>* BEHHICMOFIE; // 0x28
+		::System::Collections::Generic::List_1<::System::Object*>* BEHHICMOFIE; // 0x20
+		::RPG::Client::Treasury::GridFightTreasuryPendingAction* DJLPHDFJLEN; // 0x28
 		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_IDGKIEHGFFC()
 		{
-			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x50140);
-		}
-
-		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_CDJNAPGDIBP()
-		{
-			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x50148);
-		}
-
-		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_PIAGPBGBJBA()
-		{
-			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x50150);
-		}
-
-		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_PNKMPJODBLF()
-		{
-			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x50158);
-		}
-
-		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_GEBJMGBKEEB()
-		{
-			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x50160);
-		}
-
-		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_CICOFJBKBHC()
-		{
-			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x50168);
+			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x226E0);
 		}
 
 		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_HFEBHFHOCBL()
 		{
-			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x50170);
+			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x226E8);
+		}
+
+		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_CDJNAPGDIBP()
+		{
+			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x226F0);
+		}
+
+		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_GEBJMGBKEEB()
+		{
+			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x226F8);
+		}
+
+		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_PIAGPBGBJBA()
+		{
+			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x22700);
+		}
+
+		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_CICOFJBKBHC()
+		{
+			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x22708);
+		}
+
+		static ::Il2CppArray<::MJJIFGINJAJ>** StaticGet_PNKMPJODBLF()
+		{
+			return (::Il2CppArray<::MJJIFGINJAJ>**)UnitySDK::FromName("", "DCAKMIABFMC")->GetStaticField(0x22710);
 		}
 
 		::System::Void _ctor()

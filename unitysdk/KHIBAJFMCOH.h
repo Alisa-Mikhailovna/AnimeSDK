@@ -3,7 +3,7 @@
 #include "unitysdk/NGHKLMAIFFB.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-inline static constexpr unsigned int KHIBAJFMCOH_TypeDefinitionIndex = 70444;
+inline static constexpr unsigned int KHIBAJFMCOH_TypeDefinitionIndex = 71646;
 
 	struct alignas(8) KHIBAJFMCOH
 	{

@@ -4,17 +4,17 @@
 class JMHHBMNIJJB;
 namespace Entitas { class IContext; }
 
-#define MJAOHLLPLGK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAED1E0)
-#define MJAOHLLPLGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAED110)
-#define MJAOHLLPLGK_GET_ALLCONTEXTS_OFFSET UNITYSDK_OFFSET(0x1DAED230)
+#define MJAOHLLPLGK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E93DE50)
+#define MJAOHLLPLGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93DD80)
+#define MJAOHLLPLGK_GET_ALLCONTEXTS_OFFSET UNITYSDK_OFFSET(0x1E93DEA0)
 
-inline static constexpr unsigned int MJAOHLLPLGK_TypeDefinitionIndex = 44685;
+inline static constexpr unsigned int MJAOHLLPLGK_TypeDefinitionIndex = 45382;
 
 	class MJAOHLLPLGK : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::Entitas::IContext*>* _allContexts_k__BackingField; // 0x10
-		::JMHHBMNIJJB* KPCGACIKOOA; // 0x18
+		::JMHHBMNIJJB* KPCGACIKOOA; // 0x10
+		::Il2CppArray<::Entitas::IContext*>* _allContexts_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MJAOHLLPLGK_CTOR_OFFSET))(this);

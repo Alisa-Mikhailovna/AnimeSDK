@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class GridFightHideTraitEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNMPPFFGEJG_CTOR_OFFSET UNITYSDK_OFFSET(0xC5BD140)
-#define NNMPPFFGEJG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5BD170)
+#define NNMPPFFGEJG_CTOR_OFFSET UNITYSDK_OFFSET(0xCD78090)
+#define NNMPPFFGEJG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD780C0)
 
-inline static constexpr unsigned int NNMPPFFGEJG_TypeDefinitionIndex = 59382;
+inline static constexpr unsigned int NNMPPFFGEJG_TypeDefinitionIndex = 60516;
 
 	class NNMPPFFGEJG
 	{

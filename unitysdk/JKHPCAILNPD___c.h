@@ -6,29 +6,29 @@ class LHGAEBPLFFK;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define JKHPCAILNPD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D6EB130)
-#define JKHPCAILNPD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6EB170)
-#define JKHPCAILNPD___C___REFRESHFULLLINEBUFFEFFECT_B__26_0_OFFSET UNITYSDK_OFFSET(0x1D6EB180)
-#define JKHPCAILNPD___C___REFRESHFULLLINEBUFFEFFECT_B__26_1_OFFSET UNITYSDK_OFFSET(0x1D6EB1F0)
+#define JKHPCAILNPD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E52E0B0)
+#define JKHPCAILNPD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E52E0F0)
+#define JKHPCAILNPD___C___REFRESHFULLLINEBUFFEFFECT_B__26_0_OFFSET UNITYSDK_OFFSET(0x1E52E100)
+#define JKHPCAILNPD___C___REFRESHFULLLINEBUFFEFFECT_B__26_1_OFFSET UNITYSDK_OFFSET(0x1E52E170)
 
-inline static constexpr unsigned int JKHPCAILNPD___c_TypeDefinitionIndex = 42729;
+inline static constexpr unsigned int JKHPCAILNPD___c_TypeDefinitionIndex = 43374;
 
 	class JKHPCAILNPD___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::AGFFMOLFPEF*, ::System::Boolean>** StaticGet___9__26_1()
+		{
+			return (::System::Func_2<::AGFFMOLFPEF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55450);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x103C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55458);
 		}
 
 		static ::System::Func_2<::LHGAEBPLFFK*, ::AGFFMOLFPEF*>** StaticGet___9__26_0()
 		{
-			return (::System::Func_2<::LHGAEBPLFFK*, ::AGFFMOLFPEF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x103C8);
-		}
-
-		static ::System::Func_2<::AGFFMOLFPEF*, ::System::Boolean>** StaticGet___9__26_1()
-		{
-			return (::System::Func_2<::AGFFMOLFPEF*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x103D0);
+			return (::System::Func_2<::LHGAEBPLFFK*, ::AGFFMOLFPEF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55460);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchPhotoGraphMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNKHKFIAMDG_CTOR_OFFSET UNITYSDK_OFFSET(0xC5B3420)
-#define NNKHKFIAMDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5B3450)
+#define NNKHKFIAMDG_CTOR_OFFSET UNITYSDK_OFFSET(0xCD6E150)
+#define NNKHKFIAMDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD6E180)
 
-inline static constexpr unsigned int NNKHKFIAMDG_TypeDefinitionIndex = 54484;
+inline static constexpr unsigned int NNKHKFIAMDG_TypeDefinitionIndex = 55613;
 
 	class NNKHKFIAMDG
 	{

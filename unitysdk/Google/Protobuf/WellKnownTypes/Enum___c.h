@@ -4,20 +4,20 @@
 namespace Google::Protobuf::WellKnownTypes { class Enum; }
 namespace System { class Object; }
 
-#define GOOGLE_PROTOBUF_WELLKNOWNTYPES_ENUM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CA32A10)
-#define GOOGLE_PROTOBUF_WELLKNOWNTYPES_ENUM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA32A50)
-#define GOOGLE_PROTOBUF_WELLKNOWNTYPES_ENUM___C___CCTOR_B__45_0_OFFSET UNITYSDK_OFFSET(0x1CA32A60)
+#define GOOGLE_PROTOBUF_WELLKNOWNTYPES_ENUM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D84E3B0)
+#define GOOGLE_PROTOBUF_WELLKNOWNTYPES_ENUM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D84E3F0)
+#define GOOGLE_PROTOBUF_WELLKNOWNTYPES_ENUM___C___CCTOR_B__45_0_OFFSET UNITYSDK_OFFSET(0x1D84E400)
 
 namespace Google::Protobuf::WellKnownTypes
 {
-	inline static constexpr unsigned int Enum___c_TypeDefinitionIndex = 5456;
+	inline static constexpr unsigned int Enum___c_TypeDefinitionIndex = 5468;
 
 	class Enum___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Google.Protobuf.WellKnownTypes", "<>c")->GetStaticField(0x20500);
+			return (::System::Object**)UnitySDK::FromName("Google.Protobuf.WellKnownTypes", "<>c")->GetStaticField(0x1B6D0);
 		}
 
 		static ::System::Void _cctor()

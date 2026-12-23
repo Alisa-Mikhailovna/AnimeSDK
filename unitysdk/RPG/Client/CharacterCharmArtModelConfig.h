@@ -4,11 +4,11 @@
 namespace RPG::Client::TAUtils { class RendererSlots; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_CHARACTERCHARMARTMODELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD32BBE0)
+#define RPG_CLIENT_CHARACTERCHARMARTMODELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDC63330)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CharacterCharmArtModelConfig_TypeDefinitionIndex = 71713;
+	inline static constexpr unsigned int CharacterCharmArtModelConfig_TypeDefinitionIndex = 72924;
 
 	class CharacterCharmArtModelConfig : public ::UnityEngine::MonoBehaviour
 	{

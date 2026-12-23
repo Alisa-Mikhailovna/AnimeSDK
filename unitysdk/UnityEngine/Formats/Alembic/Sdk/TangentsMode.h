@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int TangentsMode_TypeDefinitionIndex = 46831;
+	inline static constexpr unsigned int TangentsMode_TypeDefinitionIndex = 47659;
 
 	enum class TangentsMode : ::System::Int32
 	{

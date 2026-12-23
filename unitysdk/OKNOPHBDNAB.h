@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OKNOPHBDNAB_AMIOJKLDALI_OFFSET UNITYSDK_OFFSET(0xC7EBFE0)
-#define OKNOPHBDNAB_FPPOHEPFLPC_OFFSET UNITYSDK_OFFSET(0xC7EBF80)
+#define OKNOPHBDNAB_AMIOJKLDALI_OFFSET UNITYSDK_OFFSET(0xCFE5FF0)
+#define OKNOPHBDNAB_FPPOHEPFLPC_OFFSET UNITYSDK_OFFSET(0xCFE5F90)
 
-inline static constexpr unsigned int OKNOPHBDNAB_TypeDefinitionIndex = 56159;
+inline static constexpr unsigned int OKNOPHBDNAB_TypeDefinitionIndex = 57288;
 
 	class OKNOPHBDNAB : public ::System::Object
 	{

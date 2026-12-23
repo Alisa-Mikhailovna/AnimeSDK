@@ -7,24 +7,24 @@ namespace System { class Object; }
 namespace System::IO { class BinaryReader; }
 namespace System::IO { class BinaryWriter; }
 
-#define HDG_RDTSERIALIZERVECTOR4_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB5A5F30)
-#define HDG_RDTSERIALIZERVECTOR4_CTOR_OFFSET UNITYSDK_OFFSET(0xB5A63E0)
-#define HDG_RDTSERIALIZERVECTOR4_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xB5AC010)
-#define HDG_RDTSERIALIZERVECTOR4_READ_OFFSET UNITYSDK_OFFSET(0xB5A63F0)
-#define HDG_RDTSERIALIZERVECTOR4_TOUNITYTYPE_OFFSET UNITYSDK_OFFSET(0xB5A5FE0)
-#define HDG_RDTSERIALIZERVECTOR4_WRITE_OFFSET UNITYSDK_OFFSET(0xB5A60F0)
+#define HDG_RDTSERIALIZERVECTOR4_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB8DCF60)
+#define HDG_RDTSERIALIZERVECTOR4_CTOR_OFFSET UNITYSDK_OFFSET(0xB8DD3E0)
+#define HDG_RDTSERIALIZERVECTOR4_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0xB8E2F40)
+#define HDG_RDTSERIALIZERVECTOR4_READ_OFFSET UNITYSDK_OFFSET(0xB8DD3F0)
+#define HDG_RDTSERIALIZERVECTOR4_TOUNITYTYPE_OFFSET UNITYSDK_OFFSET(0xB8DD040)
+#define HDG_RDTSERIALIZERVECTOR4_WRITE_OFFSET UNITYSDK_OFFSET(0xB8DD0F0)
 
 namespace Hdg
 {
-	inline static constexpr unsigned int rdtSerializerVector4_TypeDefinitionIndex = 48003;
+	inline static constexpr unsigned int rdtSerializerVector4_TypeDefinitionIndex = 48849;
 
 	class rdtSerializerVector4 : public ::System::Object
 	{
 	public:
 		::System::Single y; // 0x10
 		::System::Single x; // 0x14
-		::System::Single z; // 0x18
-		::System::Single w; // 0x1C
+		::System::Single w; // 0x18
+		::System::Single z; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDG_RDTSERIALIZERVECTOR4_CTOR_OFFSET))(this);

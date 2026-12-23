@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int CombatPerformanceEventType_TypeDefinitionIndex = 37361;
+	inline static constexpr unsigned int CombatPerformanceEventType_TypeDefinitionIndex = 38021;
 
 	enum class CombatPerformanceEventType : ::System::Byte
 	{

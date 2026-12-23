@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class AJHPHMDACGG;
 
-#define LJOKEFCOMNH_CTOR_OFFSET UNITYSDK_OFFSET(0xBFC0D50)
+#define LJOKEFCOMNH_CTOR_OFFSET UNITYSDK_OFFSET(0xC723C20)
 
-inline static constexpr unsigned int LJOKEFCOMNH_TypeDefinitionIndex = 83340;
+inline static constexpr unsigned int LJOKEFCOMNH_TypeDefinitionIndex = 85267;
 
 	class LJOKEFCOMNH : public ::System::Object
 	{

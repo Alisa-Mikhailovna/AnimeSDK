@@ -3,7 +3,7 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector3.h"
 
-inline static constexpr unsigned int OJICLIDLOLM_TypeDefinitionIndex = 6248;
+inline static constexpr unsigned int OJICLIDLOLM_TypeDefinitionIndex = 6261;
 
 	struct alignas(4) OJICLIDLOLM
 	{

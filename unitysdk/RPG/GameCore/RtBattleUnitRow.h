@@ -8,12 +8,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtBattleUnitRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RTBATTLEUNITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC62E70)
-#define RPG_GAMECORE_RTBATTLEUNITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC62780)
+#define RPG_GAMECORE_RTBATTLEUNITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB0A060)
+#define RPG_GAMECORE_RTBATTLEUNITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB09970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleUnitRow_TypeDefinitionIndex = 18208;
+	inline static constexpr unsigned int RtBattleUnitRow_TypeDefinitionIndex = 18828;
 
 	class RtBattleUnitRow : public ::RPG::GameCore::JsonConfig
 	{

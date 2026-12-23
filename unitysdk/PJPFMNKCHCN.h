@@ -4,10 +4,10 @@
 class OCIECNDOAKF;
 namespace RPG::GameCore { class TextJoinConfigRow; }
 
-#define PJPFMNKCHCN_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC9140)
-#define PJPFMNKCHCN_KIGIDKAFKEG_OFFSET UNITYSDK_OFFSET(0xCBC9060)
+#define PJPFMNKCHCN_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E6DE0)
+#define PJPFMNKCHCN_KIGIDKAFKEG_OFFSET UNITYSDK_OFFSET(0xD3E6D00)
 
-inline static constexpr unsigned int PJPFMNKCHCN_TypeDefinitionIndex = 76534;
+inline static constexpr unsigned int PJPFMNKCHCN_TypeDefinitionIndex = 77778;
 
 	class PJPFMNKCHCN : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define PEOEPDGDFEH_CTOR_OFFSET UNITYSDK_OFFSET(0xCAD6FC0)
+#define PEOEPDGDFEH_CTOR_OFFSET UNITYSDK_OFFSET(0xD326C30)
 
-inline static constexpr unsigned int PEOEPDGDFEH_TypeDefinitionIndex = 83366;
+inline static constexpr unsigned int PEOEPDGDFEH_TypeDefinitionIndex = 85293;
 
 	class PEOEPDGDFEH : public ::System::Object
 	{

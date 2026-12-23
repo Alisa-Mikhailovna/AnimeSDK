@@ -10,55 +10,54 @@ namespace Proto { class Goods; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PROTO_GOODS_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F2ACC70)
-#define PROTO_GOODS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2AD0C0)
-#define PROTO_GOODS_CLONE_OFFSET UNITYSDK_OFFSET(0x1F2AC810)
-#define PROTO_GOODS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F2AC7C0)
-#define PROTO_GOODS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2AC7B0)
-#define PROTO_GOODS_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F2AC970)
-#define PROTO_GOODS_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F2AC910)
-#define PROTO_GOODS_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F2AC9C0)
-#define PROTO_GOODS_GET_BEGINTIME_OFFSET UNITYSDK_OFFSET(0x1F2AC8F0)
-#define PROTO_GOODS_GET_BUYTIMES_OFFSET UNITYSDK_OFFSET(0x1F2AC890)
-#define PROTO_GOODS_GET_ENDTIME_OFFSET UNITYSDK_OFFSET(0x1F2AC8B0)
-#define PROTO_GOODS_GET_GOODSID_OFFSET UNITYSDK_OFFSET(0x1F2AC8D0)
-#define PROTO_GOODS_GET_ITEMID_OFFSET UNITYSDK_OFFSET(0x1F2AC870)
-#define PROTO_GOODS_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x1F2AC770)
-#define PROTO_GOODS_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F2AD000)
-#define PROTO_GOODS_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F2ACFA0)
-#define PROTO_GOODS_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F2AC7A0)
-#define PROTO_GOODS_SET_BEGINTIME_OFFSET UNITYSDK_OFFSET(0x1F2AC900)
-#define PROTO_GOODS_SET_BUYTIMES_OFFSET UNITYSDK_OFFSET(0x1F2AC8A0)
-#define PROTO_GOODS_SET_ENDTIME_OFFSET UNITYSDK_OFFSET(0x1F2AC8C0)
-#define PROTO_GOODS_SET_GOODSID_OFFSET UNITYSDK_OFFSET(0x1F2AC8E0)
-#define PROTO_GOODS_SET_ITEMID_OFFSET UNITYSDK_OFFSET(0x1F2AC880)
-#define PROTO_GOODS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F2ACA20)
-#define PROTO_GOODS_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F2ACA80)
+#define PROTO_GOODS_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20193DD0)
+#define PROTO_GOODS_CCTOR_OFFSET UNITYSDK_OFFSET(0x20194220)
+#define PROTO_GOODS_CLONE_OFFSET UNITYSDK_OFFSET(0x20193970)
+#define PROTO_GOODS_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20193920)
+#define PROTO_GOODS_CTOR_OFFSET UNITYSDK_OFFSET(0x20193910)
+#define PROTO_GOODS_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20193AD0)
+#define PROTO_GOODS_EQUALS_OFFSET UNITYSDK_OFFSET(0x20193A70)
+#define PROTO_GOODS_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20193B20)
+#define PROTO_GOODS_GET_BEGINTIME_OFFSET UNITYSDK_OFFSET(0x201939D0)
+#define PROTO_GOODS_GET_BUYTIMES_OFFSET UNITYSDK_OFFSET(0x20193A30)
+#define PROTO_GOODS_GET_ENDTIME_OFFSET UNITYSDK_OFFSET(0x201939F0)
+#define PROTO_GOODS_GET_GOODSID_OFFSET UNITYSDK_OFFSET(0x20193A50)
+#define PROTO_GOODS_GET_ITEMID_OFFSET UNITYSDK_OFFSET(0x20193A10)
+#define PROTO_GOODS_GET_PARSER_OFFSET UNITYSDK_OFFSET(0x201938D0)
+#define PROTO_GOODS_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20194160)
+#define PROTO_GOODS_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20194100)
+#define PROTO_GOODS_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20193900)
+#define PROTO_GOODS_SET_BEGINTIME_OFFSET UNITYSDK_OFFSET(0x201939E0)
+#define PROTO_GOODS_SET_BUYTIMES_OFFSET UNITYSDK_OFFSET(0x20193A40)
+#define PROTO_GOODS_SET_ENDTIME_OFFSET UNITYSDK_OFFSET(0x20193A00)
+#define PROTO_GOODS_SET_GOODSID_OFFSET UNITYSDK_OFFSET(0x20193A60)
+#define PROTO_GOODS_SET_ITEMID_OFFSET UNITYSDK_OFFSET(0x20193A20)
+#define PROTO_GOODS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20193B80)
+#define PROTO_GOODS_WRITETO_OFFSET UNITYSDK_OFFSET(0x20193BE0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int Goods_TypeDefinitionIndex = 35088;
+	inline static constexpr unsigned int Goods_TypeDefinitionIndex = 35846;
 
 	class Goods : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::UnknownFieldSet* _unknownFields; // 0x10
 		::System::Int64 endTime_; // 0x18
-		::System::UInt32 buyTimes_; // 0x20
+		::System::UInt32 goodsId_; // 0x20
 		::System::UInt32 itemId_; // 0x24
-		::System::UInt32 goodsId_; // 0x28
-		::System::Byte _padding0[0x4];
-		::System::Int64 beginTime_; // 0x30
+		::System::Int64 beginTime_; // 0x28
+		::System::UInt32 buyTimes_; // 0x30
 		static ::Google::Protobuf::MessageParser_1<::Proto::Goods*>** StaticGet__parser()
 		{
-			return (::Google::Protobuf::MessageParser_1<::Proto::Goods*>**)UnitySDK::FromName("Proto", "Goods")->GetStaticField(0x4E960);
+			return (::Google::Protobuf::MessageParser_1<::Proto::Goods*>**)UnitySDK::FromName("Proto", "Goods")->GetStaticField(0x2D010);
 		}
 
+		// static const ::System::Object BeginTimeFieldNumber; // 0x0
+		// static const ::System::Object EndTimeFieldNumber; // 0x0
 		// static const ::System::Object ItemIdFieldNumber; // 0x0
 		// static const ::System::Object BuyTimesFieldNumber; // 0x0
-		// static const ::System::Object EndTimeFieldNumber; // 0x0
 		// static const ::System::Object GoodsIdFieldNumber; // 0x0
-		// static const ::System::Object BeginTimeFieldNumber; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GOODS_CTOR_OFFSET))(this);
@@ -89,6 +88,26 @@ namespace Proto
 			return ((::Proto::Goods*(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GOODS_CLONE_OFFSET))(this);
 		}
 
+		::System::Int64 get_BeginTime()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GOODS_GET_BEGINTIME_OFFSET))(this);
+		}
+
+		::System::Void set_BeginTime(::System::Int64 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + PROTO_GOODS_SET_BEGINTIME_OFFSET))(this, a1);
+		}
+
+		::System::Int64 get_EndTime()
+		{
+			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GOODS_GET_ENDTIME_OFFSET))(this);
+		}
+
+		::System::Void set_EndTime(::System::Int64 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + PROTO_GOODS_SET_ENDTIME_OFFSET))(this, a1);
+		}
+
 		::System::UInt32 get_ItemId()
 		{
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GOODS_GET_ITEMID_OFFSET))(this);
@@ -109,16 +128,6 @@ namespace Proto
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_GOODS_SET_BUYTIMES_OFFSET))(this, a1);
 		}
 
-		::System::Int64 get_EndTime()
-		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GOODS_GET_ENDTIME_OFFSET))(this);
-		}
-
-		::System::Void set_EndTime(::System::Int64 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + PROTO_GOODS_SET_ENDTIME_OFFSET))(this, a1);
-		}
-
 		::System::UInt32 get_GoodsId()
 		{
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GOODS_GET_GOODSID_OFFSET))(this);
@@ -127,16 +136,6 @@ namespace Proto
 		::System::Void set_GoodsId(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PROTO_GOODS_SET_GOODSID_OFFSET))(this, a1);
-		}
-
-		::System::Int64 get_BeginTime()
-		{
-			return ((::System::Int64(*)(::PVOID))((::PBYTE)hIl2Cpp + PROTO_GOODS_GET_BEGINTIME_OFFSET))(this);
-		}
-
-		::System::Void set_BeginTime(::System::Int64 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + PROTO_GOODS_SET_BEGINTIME_OFFSET))(this, a1);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

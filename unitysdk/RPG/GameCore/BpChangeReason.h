@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BpChangeReason_TypeDefinitionIndex = 58123;
+	inline static constexpr unsigned int BpChangeReason_TypeDefinitionIndex = 59255;
 
 	enum class BpChangeReason : ::System::Int32
 	{

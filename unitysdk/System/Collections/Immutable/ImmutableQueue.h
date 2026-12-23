@@ -4,7 +4,7 @@
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int ImmutableQueue_TypeDefinitionIndex = 6654;
+	inline static constexpr unsigned int ImmutableQueue_TypeDefinitionIndex = 6667;
 
 	class ImmutableQueue : public ::System::Object
 	{

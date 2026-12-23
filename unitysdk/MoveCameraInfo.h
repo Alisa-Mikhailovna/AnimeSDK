@@ -5,11 +5,11 @@ namespace Cinemachine { class CinemachineDollyCart; }
 namespace Cinemachine { class CinemachineVirtualCamera; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define MOVECAMERAINFO_CIHFGJDCHIA_OFFSET UNITYSDK_OFFSET(0xC30FEA0)
-#define MOVECAMERAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xC30FF80)
-#define MOVECAMERAINFO_GET_ISFINISH_OFFSET UNITYSDK_OFFSET(0xC30FF70)
+#define MOVECAMERAINFO_CIHFGJDCHIA_OFFSET UNITYSDK_OFFSET(0xCAAE510)
+#define MOVECAMERAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCAAE5F0)
+#define MOVECAMERAINFO_GET_ISFINISH_OFFSET UNITYSDK_OFFSET(0xCAAE5E0)
 
-inline static constexpr unsigned int MoveCameraInfo_TypeDefinitionIndex = 48296;
+inline static constexpr unsigned int MoveCameraInfo_TypeDefinitionIndex = 49142;
 
 	class MoveCameraInfo : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRelicFilterPlanModifyData_TypeDefinitionIndex = 68834;
+	inline static constexpr unsigned int IRelicFilterPlanModifyData_TypeDefinitionIndex = 70035;
 
 	class IRelicFilterPlanModifyData
 	{

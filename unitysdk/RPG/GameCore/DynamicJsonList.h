@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicJsonConfig; }
 namespace RPG::GameCore { class DynamicJsonList; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DYNAMICJSONLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E866CB0)
-#define RPG_GAMECORE_DYNAMICJSONLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E866B20)
+#define RPG_GAMECORE_DYNAMICJSONLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6FBD80)
+#define RPG_GAMECORE_DYNAMICJSONLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6FBBF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicJsonList_TypeDefinitionIndex = 16647;
+	inline static constexpr unsigned int DynamicJsonList_TypeDefinitionIndex = 17082;
 
 	class DynamicJsonList : public ::RPG::GameCore::JsonConfig
 	{

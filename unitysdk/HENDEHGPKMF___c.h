@@ -4,18 +4,18 @@
 class HENDEHGPKMF;
 namespace System { class Object; }
 
-#define HENDEHGPKMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8568C0)
-#define HENDEHGPKMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F856900)
-#define HENDEHGPKMF___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F856910)
+#define HENDEHGPKMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2072A3F0)
+#define HENDEHGPKMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2072A430)
+#define HENDEHGPKMF___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x2072A440)
 
-inline static constexpr unsigned int HENDEHGPKMF___c_TypeDefinitionIndex = 25833;
+inline static constexpr unsigned int HENDEHGPKMF___c_TypeDefinitionIndex = 26491;
 
 	class HENDEHGPKMF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28880);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12FE0);
 		}
 
 		static ::System::Void _cctor()

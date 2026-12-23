@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/MVector2.h"
 #include "unitysdk/System/Object.h"
 
-#define EHABKALGJOF___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7806B0)
-#define EHABKALGJOF___C__DISPLAYCLASS0_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0x1D780710)
+#define EHABKALGJOF___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C3730)
+#define EHABKALGJOF___C__DISPLAYCLASS0_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0x1E5C3790)
 
-inline static constexpr unsigned int EHABKALGJOF___c__DisplayClass0_0_TypeDefinitionIndex = 38071;
+inline static constexpr unsigned int EHABKALGJOF___c__DisplayClass0_0_TypeDefinitionIndex = 38731;
 
 	class EHABKALGJOF___c__DisplayClass0_0 : public ::System::Object
 	{

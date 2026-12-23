@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetHLODSwitchDelay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BNDCIIPAEMC_CTOR_OFFSET UNITYSDK_OFFSET(0xC747390)
-#define BNDCIIPAEMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7473C0)
+#define BNDCIIPAEMC_CTOR_OFFSET UNITYSDK_OFFSET(0xCE37630)
+#define BNDCIIPAEMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE37660)
 
-inline static constexpr unsigned int BNDCIIPAEMC_TypeDefinitionIndex = 57099;
+inline static constexpr unsigned int BNDCIIPAEMC_TypeDefinitionIndex = 58230;
 
 	class BNDCIIPAEMC
 	{

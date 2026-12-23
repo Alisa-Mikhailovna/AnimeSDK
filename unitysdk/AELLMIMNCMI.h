@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropAnimTriggerRandomPlay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AELLMIMNCMI_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B3B10)
-#define AELLMIMNCMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5B3B40)
+#define AELLMIMNCMI_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8DFA0)
+#define AELLMIMNCMI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDA8DFD0)
 
-inline static constexpr unsigned int AELLMIMNCMI_TypeDefinitionIndex = 57084;
+inline static constexpr unsigned int AELLMIMNCMI_TypeDefinitionIndex = 58214;
 
 	class AELLMIMNCMI
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPGTOOLS_TIMELINE_STORY_BASESTORYMOVEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF45A110)
+#define RPGTOOLS_TIMELINE_STORY_BASESTORYMOVEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDEE200)
 
 namespace RPGTools::Timeline::Story
 {
-	inline static constexpr unsigned int BaseStoryMoveData_TypeDefinitionIndex = 49749;
+	inline static constexpr unsigned int BaseStoryMoveData_TypeDefinitionIndex = 50611;
 
 	class BaseStoryMoveData : public ::System::Object
 	{

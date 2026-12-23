@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_TransformComponent_TypeDefinitionIndex = 41450;
+	inline static constexpr unsigned int HAPI_TransformComponent_TypeDefinitionIndex = 42108;
 
 	enum class HAPI_TransformComponent : ::System::Int32
 	{

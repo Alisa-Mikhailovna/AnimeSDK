@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightStageLevelValueConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTSTAGELEVELVALUECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E956880)
-#define RPG_GAMECORE_GRIDFIGHTSTAGELEVELVALUECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E956710)
+#define RPG_GAMECORE_GRIDFIGHTSTAGELEVELVALUECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8304D0)
+#define RPG_GAMECORE_GRIDFIGHTSTAGELEVELVALUECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F830360)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightStageLevelValueConfigRow_TypeDefinitionIndex = 13743;
+	inline static constexpr unsigned int GridFightStageLevelValueConfigRow_TypeDefinitionIndex = 14109;
 
 	class GridFightStageLevelValueConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 LevelBaseHP; // 0x10
-		::System::UInt32 LevelBaseAttack; // 0x14
+		::System::UInt32 LevelBaseAttack; // 0x10
+		::System::UInt32 LevelBaseHP; // 0x14
 		::System::UInt32 StageID; // 0x18
 		::System::Void _ctor()
 		{

@@ -8,21 +8,21 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Collider; }
 namespace UnityEngine { class GameObject; }
 
-#define AKROOM_CTOR_OFFSET UNITYSDK_OFFSET(0x20869C40)
-#define AKROOM_EXIT_OFFSET UNITYSDK_OFFSET(0x20867720)
-#define AKROOM_GETAKROOMID_OFFSET UNITYSDK_OFFSET(0x20867310)
-#define AKROOM_GETID_OFFSET UNITYSDK_OFFSET(0x20867440)
-#define AKROOM_GET_ROOMCOUNT_OFFSET UNITYSDK_OFFSET(0x20867520)
-#define AKROOM_HANDLEEVENT_OFFSET UNITYSDK_OFFSET(0x20869BF0)
-#define AKROOM_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x20868F70)
-#define AKROOM_ONENABLE_OFFSET UNITYSDK_OFFSET(0x208677E0)
-#define AKROOM_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x208697A0)
-#define AKROOM_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x208698B0)
-#define AKROOM_POSTROOMTONE_OFFSET UNITYSDK_OFFSET(0x208699C0)
-#define AKROOM_SET_ROOMCOUNT_OFFSET UNITYSDK_OFFSET(0x20867530)
-#define AKROOM_TRYENTER_OFFSET UNITYSDK_OFFSET(0x20867540)
+#define AKROOM_CTOR_OFFSET UNITYSDK_OFFSET(0x217608B0)
+#define AKROOM_EXIT_OFFSET UNITYSDK_OFFSET(0x2175E390)
+#define AKROOM_GETAKROOMID_OFFSET UNITYSDK_OFFSET(0x2175DF80)
+#define AKROOM_GETID_OFFSET UNITYSDK_OFFSET(0x2175E0B0)
+#define AKROOM_GET_ROOMCOUNT_OFFSET UNITYSDK_OFFSET(0x2175E190)
+#define AKROOM_HANDLEEVENT_OFFSET UNITYSDK_OFFSET(0x21760860)
+#define AKROOM_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x2175FBE0)
+#define AKROOM_ONENABLE_OFFSET UNITYSDK_OFFSET(0x2175E450)
+#define AKROOM_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x21760410)
+#define AKROOM_ONTRIGGEREXIT_OFFSET UNITYSDK_OFFSET(0x21760520)
+#define AKROOM_POSTROOMTONE_OFFSET UNITYSDK_OFFSET(0x21760630)
+#define AKROOM_SET_ROOMCOUNT_OFFSET UNITYSDK_OFFSET(0x2175E1A0)
+#define AKROOM_TRYENTER_OFFSET UNITYSDK_OFFSET(0x2175E1B0)
 
-inline static constexpr unsigned int AkRoom_TypeDefinitionIndex = 46018;
+inline static constexpr unsigned int AkRoom_TypeDefinitionIndex = 46846;
 
 	class AkRoom : public ::AkTriggerHandler
 	{
@@ -36,14 +36,14 @@ inline static constexpr unsigned int AkRoom_TypeDefinitionIndex = 46018;
 		::System::Byte _padding0[0x4];
 		::System::Collections::Generic::List_1<::AkRoomAwareObject*>* roomAwareObjectsEntered; // 0x50
 		::System::Collections::Generic::List_1<::AkRoomAwareObject*>* roomAwareObjectsDetectedWhileDisabled; // 0x58
-		static ::System::Int32* StaticGet__RoomCount_k__BackingField()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "AkRoom")->GetStaticField(0x15C40);
-		}
-
 		static ::System::UInt64* StaticGet_INVALID_ROOM_ID()
 		{
-			return (::System::UInt64*)UnitySDK::FromName("", "AkRoom")->GetStaticField(0x15C48);
+			return (::System::UInt64*)UnitySDK::FromName("", "AkRoom")->GetStaticField(0x12760);
+		}
+
+		static ::System::Int32* StaticGet__RoomCount_k__BackingField()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "AkRoom")->GetStaticField(0x12768);
 		}
 
 		::System::Void _ctor()

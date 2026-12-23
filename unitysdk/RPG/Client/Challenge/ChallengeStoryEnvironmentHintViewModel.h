@@ -4,19 +4,19 @@
 #include "unitysdk/System/Nullable_1.h"
 namespace RPG::Client { class ChallengeStoryInstance; }
 
-#define RPG_CLIENT_CHALLENGE_CHALLENGESTORYENVIRONMENTHINTVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD2A41E0)
-#define RPG_CLIENT_CHALLENGE_CHALLENGESTORYENVIRONMENTHINTVIEWMODEL_GET_CURRENTSTAGEBUFFID_OFFSET UNITYSDK_OFFSET(0xD2A5C60)
-#define RPG_CLIENT_CHALLENGE_CHALLENGESTORYENVIRONMENTHINTVIEWMODEL_GET_CURRENTSTAGENUMBER_OFFSET UNITYSDK_OFFSET(0xD2A5C50)
+#define RPG_CLIENT_CHALLENGE_CHALLENGESTORYENVIRONMENTHINTVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDBDAE00)
+#define RPG_CLIENT_CHALLENGE_CHALLENGESTORYENVIRONMENTHINTVIEWMODEL_GET_CURRENTSTAGEBUFFID_OFFSET UNITYSDK_OFFSET(0xDBDC7F0)
+#define RPG_CLIENT_CHALLENGE_CHALLENGESTORYENVIRONMENTHINTVIEWMODEL_GET_CURRENTSTAGENUMBER_OFFSET UNITYSDK_OFFSET(0xDBDC7E0)
 
 namespace RPG::Client::Challenge
 {
-	inline static constexpr unsigned int ChallengeStoryEnvironmentHintViewModel_TypeDefinitionIndex = 84213;
+	inline static constexpr unsigned int ChallengeStoryEnvironmentHintViewModel_TypeDefinitionIndex = 86886;
 
 	class ChallengeStoryEnvironmentHintViewModel : public ::RPG::Client::Challenge::ChallengeEnvironmentHintViewModelBase
 	{
 	public:
-		::System::Int32 _CurrentStageNumber_k__BackingField; // 0x18
-		::System::Nullable_1<::System::UInt32> _CurrentStageBuffID_k__BackingField; // 0x1C
+		::System::Nullable_1<::System::UInt32> _CurrentStageBuffID_k__BackingField; // 0x18
+		::System::Int32 _CurrentStageNumber_k__BackingField; // 0x20
 		::System::Void _ctor(::RPG::Client::ChallengeStoryInstance* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ChallengeStoryInstance*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_CHALLENGESTORYENVIRONMENTHINTVIEWMODEL_CTOR_OFFSET))(this, a1);

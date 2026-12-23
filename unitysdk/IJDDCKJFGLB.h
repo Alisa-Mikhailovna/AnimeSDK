@@ -4,17 +4,17 @@
 class IOIIFAENPNH;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IJDDCKJFGLB_CTOR_OFFSET UNITYSDK_OFFSET(0x17421C00)
-#define IJDDCKJFGLB_HIDEJDELEEB_OFFSET UNITYSDK_OFFSET(0x17421BA0)
-#define IJDDCKJFGLB_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x17421AD0)
+#define IJDDCKJFGLB_CTOR_OFFSET UNITYSDK_OFFSET(0xBDEA4D0)
+#define IJDDCKJFGLB_HIDEJDELEEB_OFFSET UNITYSDK_OFFSET(0xBDEA470)
+#define IJDDCKJFGLB_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xBDEA3D0)
 
-inline static constexpr unsigned int IJDDCKJFGLB_TypeDefinitionIndex = 74110;
+inline static constexpr unsigned int IJDDCKJFGLB_TypeDefinitionIndex = 75321;
 
 	class IJDDCKJFGLB : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::IOIIFAENPNH*>* OHPGEHKFABM; // 0x10
-		::System::Collections::Generic::List_1<::IOIIFAENPNH*>* HPAPACKPNJD; // 0x18
+		::System::Collections::Generic::List_1<::IOIIFAENPNH*>* HPAPACKPNJD; // 0x10
+		::System::Collections::Generic::List_1<::IOIIFAENPNH*>* OHPGEHKFABM; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IJDDCKJFGLB_CTOR_OFFSET))(this);

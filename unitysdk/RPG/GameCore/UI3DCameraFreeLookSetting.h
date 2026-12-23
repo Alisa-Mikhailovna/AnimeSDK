@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_GAMECORE_UI3DCAMERAFREELOOKSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0xF32B1F0)
+#define RPG_GAMECORE_UI3DCAMERAFREELOOKSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0xFCF2F60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UI3DCameraFreeLookSetting_TypeDefinitionIndex = 58765;
+	inline static constexpr unsigned int UI3DCameraFreeLookSetting_TypeDefinitionIndex = 59896;
 
 	class UI3DCameraFreeLookSetting : public ::System::Object
 	{

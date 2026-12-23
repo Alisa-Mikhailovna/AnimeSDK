@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableFreelookCameraDragMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNMDLLJMKNA_CTOR_OFFSET UNITYSDK_OFFSET(0x12DD1E60)
-#define DNMDLLJMKNA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DD1E90)
+#define DNMDLLJMKNA_CTOR_OFFSET UNITYSDK_OFFSET(0x13E873A0)
+#define DNMDLLJMKNA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E873D0)
 
-inline static constexpr unsigned int DNMDLLJMKNA_TypeDefinitionIndex = 59345;
+inline static constexpr unsigned int DNMDLLJMKNA_TypeDefinitionIndex = 60479;
 
 	class DNMDLLJMKNA
 	{

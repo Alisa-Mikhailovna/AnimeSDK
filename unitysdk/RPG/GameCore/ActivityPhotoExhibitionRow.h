@@ -5,22 +5,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityPhotoExhibitionRow; }
 
-#define RPG_GAMECORE_ACTIVITYPHOTOEXHIBITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E57EDC0)
-#define RPG_GAMECORE_ACTIVITYPHOTOEXHIBITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E57EAB0)
+#define RPG_GAMECORE_ACTIVITYPHOTOEXHIBITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F419790)
+#define RPG_GAMECORE_ACTIVITYPHOTOEXHIBITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F419480)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityPhotoExhibitionRow_TypeDefinitionIndex = 12173;
+	inline static constexpr unsigned int ActivityPhotoExhibitionRow_TypeDefinitionIndex = 12536;
 
 	class ActivityPhotoExhibitionRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* PhotoID; // 0x10
 		::Il2CppArray<::System::UInt32>* CommentList; // 0x18
-		::RPG::Client::TextID Daily; // 0x20
+		::RPG::Client::TextID Tab; // 0x20
 		::System::UInt32 QuestID; // 0x30
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Tab; // 0x38
+		::RPG::Client::TextID Daily; // 0x38
 		::System::UInt32 GroupID; // 0x48
 		::System::UInt32 ActivityModuleID; // 0x4C
 		::System::Void _ctor()

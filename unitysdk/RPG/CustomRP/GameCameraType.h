@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int GameCameraType_TypeDefinitionIndex = 38501;
+	inline static constexpr unsigned int GameCameraType_TypeDefinitionIndex = 39161;
 
 	enum class GameCameraType : ::System::Int32
 	{

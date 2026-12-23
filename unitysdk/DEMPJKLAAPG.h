@@ -4,9 +4,9 @@
 class IMFGILLIKOL;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DEMPJKLAAPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE9200)
+#define DEMPJKLAAPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA567D0)
 
-inline static constexpr unsigned int DEMPJKLAAPG_TypeDefinitionIndex = 44788;
+inline static constexpr unsigned int DEMPJKLAAPG_TypeDefinitionIndex = 45485;
 
 	class DEMPJKLAAPG : public ::System::Object
 	{

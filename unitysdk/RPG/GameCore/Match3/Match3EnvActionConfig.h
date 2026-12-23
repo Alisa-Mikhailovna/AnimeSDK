@@ -7,12 +7,12 @@ namespace RPG::GameCore::Match3 { class Match3ConditionBase; }
 namespace RPG::GameCore::Match3 { class Match3EnvActionConfig; }
 namespace RPG::GameCore::Match3 { class Match3TriggerBase; }
 
-#define RPG_GAMECORE_MATCH3_MATCH3ENVACTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA690F0)
-#define RPG_GAMECORE_MATCH3_MATCH3ENVACTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA68FB0)
+#define RPG_GAMECORE_MATCH3_MATCH3ENVACTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F913550)
+#define RPG_GAMECORE_MATCH3_MATCH3ENVACTIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F913410)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int Match3EnvActionConfig_TypeDefinitionIndex = 25402;
+	inline static constexpr unsigned int Match3EnvActionConfig_TypeDefinitionIndex = 26060;
 
 	class Match3EnvActionConfig : public ::RPG::GameCore::JsonConfig
 	{

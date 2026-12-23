@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KKLCEAMODMP_TypeDefinitionIndex = 70053;
+inline static constexpr unsigned int KKLCEAMODMP_TypeDefinitionIndex = 71255;
 
 	class KKLCEAMODMP
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OpticalIllusionPlane_TypeDefinitionIndex = 81434;
+	inline static constexpr unsigned int OpticalIllusionPlane_TypeDefinitionIndex = 83339;
 
 	enum class OpticalIllusionPlane : ::System::Int32
 	{

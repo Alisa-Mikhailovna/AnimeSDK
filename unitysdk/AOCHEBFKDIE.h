@@ -3,17 +3,17 @@
 #include "unitysdk/FMPCODLIOLG.h"
 namespace UnityEngine { class Transform; }
 
-#define AOCHEBFKDIE_CTOR_OFFSET UNITYSDK_OFFSET(0x1671DB20)
-#define AOCHEBFKDIE_GET_INDEX_OFFSET UNITYSDK_OFFSET(0x1671DAA0)
-#define AOCHEBFKDIE_GET_TRANS_OFFSET UNITYSDK_OFFSET(0x1671DAC0)
-#define AOCHEBFKDIE_SET_INDEX_OFFSET UNITYSDK_OFFSET(0x1671DAB0)
+#define AOCHEBFKDIE_CTOR_OFFSET UNITYSDK_OFFSET(0x1738DA20)
+#define AOCHEBFKDIE_GET_INDEX_OFFSET UNITYSDK_OFFSET(0x1738D9A0)
+#define AOCHEBFKDIE_GET_TRANS_OFFSET UNITYSDK_OFFSET(0x1738D9C0)
+#define AOCHEBFKDIE_SET_INDEX_OFFSET UNITYSDK_OFFSET(0x1738D9B0)
 
-inline static constexpr unsigned int AOCHEBFKDIE_TypeDefinitionIndex = 74458;
+inline static constexpr unsigned int AOCHEBFKDIE_TypeDefinitionIndex = 75669;
 
 	class AOCHEBFKDIE : public ::FMPCODLIOLG
 	{
 	public:
-		::System::Int32 _Index_k__BackingField; // 0x60
+		::System::Int32 _Index_k__BackingField; // 0x68
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

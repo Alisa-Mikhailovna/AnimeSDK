@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PetPartyStopFacingConfig; }
 
-#define RPG_GAMECORE_PETPARTYSTOPFACINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB24790)
-#define RPG_GAMECORE_PETPARTYSTOPFACINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB244C0)
+#define RPG_GAMECORE_PETPARTYSTOPFACINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CEE00)
+#define RPG_GAMECORE_PETPARTYSTOPFACINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9CEB30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetPartyStopFacingConfig_TypeDefinitionIndex = 17762;
+	inline static constexpr unsigned int PetPartyStopFacingConfig_TypeDefinitionIndex = 18382;
 
 	class PetPartyStopFacingConfig : public ::RPG::GameCore::JsonConfig
 	{

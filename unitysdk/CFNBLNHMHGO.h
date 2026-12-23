@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define CFNBLNHMHGO_CTOR_OFFSET UNITYSDK_OFFSET(0xD606640)
+#define CFNBLNHMHGO_CTOR_OFFSET UNITYSDK_OFFSET(0xDFF78E0)
 
-inline static constexpr unsigned int CFNBLNHMHGO_TypeDefinitionIndex = 62509;
+inline static constexpr unsigned int CFNBLNHMHGO_TypeDefinitionIndex = 63670;
 
 	class CFNBLNHMHGO : public ::System::Object
 	{

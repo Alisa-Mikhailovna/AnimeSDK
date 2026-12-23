@@ -8,38 +8,38 @@ namespace RPG::GameCore { class SubMissionRow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_SUBMISSIONROW_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EDE6F30)
-#define RPG_GAMECORE_SUBMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE6A30)
-#define RPG_GAMECORE_SUBMISSIONROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1EDDFB90)
-#define RPG_GAMECORE_SUBMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDDFD70)
-#define RPG_GAMECORE_SUBMISSIONROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1EDE69B0)
-#define RPG_GAMECORE_SUBMISSIONROW_GETMAINMISSIONIDBYSUBMISSION_OFFSET UNITYSDK_OFFSET(0x1EDE6CF0)
-#define RPG_GAMECORE_SUBMISSIONROW_GET_INITED_OFFSET UNITYSDK_OFFSET(0x1EDE6A40)
-#define RPG_GAMECORE_SUBMISSIONROW_GET_MAINMISSIONID_OFFSET UNITYSDK_OFFSET(0x1EDE6F00)
-#define RPG_GAMECORE_SUBMISSIONROW_LAZYLOADLEGACYIDMAPPING_OFFSET UNITYSDK_OFFSET(0x1EDE6A60)
-#define RPG_GAMECORE_SUBMISSIONROW_RESET_OFFSET UNITYSDK_OFFSET(0x1EDE6A10)
-#define RPG_GAMECORE_SUBMISSIONROW_SET_INITED_OFFSET UNITYSDK_OFFSET(0x1EDE6A50)
+#define RPG_GAMECORE_SUBMISSIONROW_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC90D30)
+#define RPG_GAMECORE_SUBMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC90860)
+#define RPG_GAMECORE_SUBMISSIONROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1FC899C0)
+#define RPG_GAMECORE_SUBMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC89BA0)
+#define RPG_GAMECORE_SUBMISSIONROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1FC907E0)
+#define RPG_GAMECORE_SUBMISSIONROW_GETMAINMISSIONIDBYSUBMISSION_OFFSET UNITYSDK_OFFSET(0x1FC90AF0)
+#define RPG_GAMECORE_SUBMISSIONROW_GET_INITED_OFFSET UNITYSDK_OFFSET(0x1FC90870)
+#define RPG_GAMECORE_SUBMISSIONROW_GET_MAINMISSIONID_OFFSET UNITYSDK_OFFSET(0x1FC90D00)
+#define RPG_GAMECORE_SUBMISSIONROW_LAZYLOADLEGACYIDMAPPING_OFFSET UNITYSDK_OFFSET(0x1FC90890)
+#define RPG_GAMECORE_SUBMISSIONROW_RESET_OFFSET UNITYSDK_OFFSET(0x1FC90840)
+#define RPG_GAMECORE_SUBMISSIONROW_SET_INITED_OFFSET UNITYSDK_OFFSET(0x1FC90880)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubMissionRow_TypeDefinitionIndex = 14296;
+	inline static constexpr unsigned int SubMissionRow_TypeDefinitionIndex = 14662;
 
 	class SubMissionRow : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID TargetText; // 0x10
-		::RPG::Client::TextID DescrptionText; // 0x20
-		::System::Boolean _Inited_k__BackingField; // 0x30
+		::System::UInt32 SubMissionID; // 0x20
+		::System::Boolean _Inited_k__BackingField; // 0x24
 		::System::Byte _padding0[0x3];
-		::System::UInt32 SubMissionID; // 0x34
-		static ::System::String** StaticGet_MISSION_ID_PAIR_PATH()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.GameCore", "SubMissionRow")->GetStaticField(0x1F910);
-		}
-
+		::RPG::Client::TextID DescrptionText; // 0x28
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>** StaticGet__LegacyMissionIDPair()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("RPG.GameCore", "SubMissionRow")->GetStaticField(0x1F918);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("RPG.GameCore", "SubMissionRow")->GetStaticField(0xD920);
+		}
+
+		static ::System::String** StaticGet_MISSION_ID_PAIR_PATH()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.GameCore", "SubMissionRow")->GetStaticField(0xD928);
 		}
 
 		::System::Void _ctor()

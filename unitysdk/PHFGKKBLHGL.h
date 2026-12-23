@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropSetupOptionsTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PHFGKKBLHGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB708F0)
-#define PHFGKKBLHGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB70920)
+#define PHFGKKBLHGL_CTOR_OFFSET UNITYSDK_OFFSET(0xD38C7E0)
+#define PHFGKKBLHGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD38C810)
 
-inline static constexpr unsigned int PHFGKKBLHGL_TypeDefinitionIndex = 54345;
+inline static constexpr unsigned int PHFGKKBLHGL_TypeDefinitionIndex = 55474;
 
 	class PHFGKKBLHGL
 	{

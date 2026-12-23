@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define GCBGEIGIPHM_CTOR_OFFSET UNITYSDK_OFFSET(0x168951F0)
-#define GCBGEIGIPHM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16895180)
+#define GCBGEIGIPHM_CTOR_OFFSET UNITYSDK_OFFSET(0x173D99C0)
+#define GCBGEIGIPHM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x173D9950)
 
-inline static constexpr unsigned int GCBGEIGIPHM_TypeDefinitionIndex = 62254;
+inline static constexpr unsigned int GCBGEIGIPHM_TypeDefinitionIndex = 63415;
 
 	class GCBGEIGIPHM
 	{

@@ -8,12 +8,12 @@ namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_NPCBODYSIZEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE4727C0)
-#define RPG_CLIENT_NPCBODYSIZEINFO_KEPMMNCIGDK_OFFSET UNITYSDK_OFFSET(0xE472630)
+#define RPG_CLIENT_NPCBODYSIZEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEE28EB0)
+#define RPG_CLIENT_NPCBODYSIZEINFO_KEPMMNCIGDK_OFFSET UNITYSDK_OFFSET(0xEE28D20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NpcBodySizeInfo_TypeDefinitionIndex = 61332;
+	inline static constexpr unsigned int NpcBodySizeInfo_TypeDefinitionIndex = 62469;
 
 	class NpcBodySizeInfo : public ::System::Object
 	{

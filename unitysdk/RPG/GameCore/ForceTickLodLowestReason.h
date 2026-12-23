@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ForceTickLodLowestReason_TypeDefinitionIndex = 59021;
+	inline static constexpr unsigned int ForceTickLodLowestReason_TypeDefinitionIndex = 60153;
 
 	enum class ForceTickLodLowestReason : ::System::Int32
 	{

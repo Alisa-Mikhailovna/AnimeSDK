@@ -5,18 +5,18 @@ namespace RPG::AvatarSystem { class AvatarPath; }
 namespace RPG::Client { class MemberData; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_INCLUDEAVATARBASETYPECHALLENGETARGETDATA___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD82210)
-#define RPG_CLIENT_INCLUDEAVATARBASETYPECHALLENGETARGETDATA___C__DISPLAYCLASS5_0___CHECKINCLUDEBASICTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xDD82230)
+#define RPG_CLIENT_INCLUDEAVATARBASETYPECHALLENGETARGETDATA___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7270A0)
+#define RPG_CLIENT_INCLUDEAVATARBASETYPECHALLENGETARGETDATA___C__DISPLAYCLASS5_0___CHECKINCLUDEBASICTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xE7270C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IncludeAvatarBaseTypeChallengeTargetData___c__DisplayClass5_0_TypeDefinitionIndex = 64551;
+	inline static constexpr unsigned int IncludeAvatarBaseTypeChallengeTargetData___c__DisplayClass5_0_TypeDefinitionIndex = 65733;
 
 	class IncludeAvatarBaseTypeChallengeTargetData___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::System::Func_2<::RPG::Client::MemberData*, ::System::Boolean>* __9__0; // 0x10
-		::RPG::AvatarSystem::AvatarPath* avatarPath; // 0x18
+		::RPG::AvatarSystem::AvatarPath* avatarPath; // 0x10
+		::System::Func_2<::RPG::Client::MemberData*, ::System::Boolean>* __9__0; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_INCLUDEAVATARBASETYPECHALLENGETARGETDATA___C__DISPLAYCLASS5_0_CTOR_OFFSET))(this);

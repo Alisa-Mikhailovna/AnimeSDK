@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ConvinceGameplaySkillConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONVINCEGAMEPLAYSKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F0900)
-#define RPG_GAMECORE_CONVINCEGAMEPLAYSKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7F01E0)
+#define RPG_GAMECORE_CONVINCEGAMEPLAYSKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B0560)
+#define RPG_GAMECORE_CONVINCEGAMEPLAYSKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6AFE40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConvinceGameplaySkillConfigRow_TypeDefinitionIndex = 13167;
+	inline static constexpr unsigned int ConvinceGameplaySkillConfigRow_TypeDefinitionIndex = 13533;
 
 	class ConvinceGameplaySkillConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* SkillIconPath; // 0x10
-		::System::UInt32 ID; // 0x18
+		::RPG::Client::TextID SkillDescriptionID; // 0x18
+		::System::UInt32 ID; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID SkillDescriptionID; // 0x20
 		::RPG::Client::TextID SkillNameText; // 0x30
 		::System::Void _ctor()
 		{

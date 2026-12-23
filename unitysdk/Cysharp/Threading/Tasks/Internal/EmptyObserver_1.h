@@ -5,7 +5,7 @@ namespace Cysharp::Threading::Tasks::Internal { template <typename T> class Empt
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int EmptyObserver_1_TypeDefinitionIndex = 39627;
+	inline static constexpr unsigned int EmptyObserver_1_TypeDefinitionIndex = 40286;
 
 	template <typename T>
 	class EmptyObserver_1 : public ::System::Object

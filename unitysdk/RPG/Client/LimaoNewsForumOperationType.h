@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LimaoNewsForumOperationType_TypeDefinitionIndex = 10334;
+	inline static constexpr unsigned int LimaoNewsForumOperationType_TypeDefinitionIndex = 10625;
 
 	enum class LimaoNewsForumOperationType : ::System::Int32
 	{

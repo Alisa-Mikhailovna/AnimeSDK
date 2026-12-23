@@ -6,16 +6,16 @@ class CIEEHMBGEIF;
 class OFAKEFLLHNP;
 namespace RPG::Client { class GridFightElationLaughPointProperty; }
 
-#define JEMKFHEEFND_CTOR_OFFSET UNITYSDK_OFFSET(0xB989C70)
-#define JEMKFHEEFND_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0xB989D40)
+#define JEMKFHEEFND_CTOR_OFFSET UNITYSDK_OFFSET(0xC06DD40)
+#define JEMKFHEEFND_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0xC06DE10)
 
-inline static constexpr unsigned int JEMKFHEEFND_TypeDefinitionIndex = 67190;
+inline static constexpr unsigned int JEMKFHEEFND_TypeDefinitionIndex = 68382;
 
 	class JEMKFHEEFND : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightElationLaughPointProperty* AGFAPPGGKMA; // 0x10
-		::CIEEHMBGEIF* IAFNNMFIMOI; // 0x18
+		::CIEEHMBGEIF* IAFNNMFIMOI; // 0x10
+		::RPG::Client::GridFightElationLaughPointProperty* AGFAPPGGKMA; // 0x18
 		::System::Void _ctor(::RPG::Client::GridFightElationLaughPointProperty* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::GridFightElationLaughPointProperty*))((::PBYTE)hIl2Cpp + JEMKFHEEFND_CTOR_OFFSET))(this, a1);

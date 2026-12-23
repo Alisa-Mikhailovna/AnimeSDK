@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetRushBtnInteractable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LFMPCFCODPC_CTOR_OFFSET UNITYSDK_OFFSET(0xBF1B560)
-#define LFMPCFCODPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF1B590)
+#define LFMPCFCODPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC66CCA0)
+#define LFMPCFCODPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC66CCD0)
 
-inline static constexpr unsigned int LFMPCFCODPC_TypeDefinitionIndex = 59125;
+inline static constexpr unsigned int LFMPCFCODPC_TypeDefinitionIndex = 60257;
 
 	class LFMPCFCODPC
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Bounds.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPG_SCENEOPTIMIZER_PVSSCENEBUDGETSTATTOOL_PVSSCENEBUDGETSTATTOOLWINDOWVISUALIZEHELPER_OJEGBJLMMFA_CTOR_OFFSET UNITYSDK_OFFSET(0xF355400)
+#define RPG_SCENEOPTIMIZER_PVSSCENEBUDGETSTATTOOL_PVSSCENEBUDGETSTATTOOLWINDOWVISUALIZEHELPER_OJEGBJLMMFA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD1D1A0)
 
 namespace RPG::SceneOptimizer::PVSSceneBudgetStatTool
 {
-	inline static constexpr unsigned int PVSSceneBudgetStatToolWindowVisualizeHelper_OJEGBJLMMFA_TypeDefinitionIndex = 52875;
+	inline static constexpr unsigned int PVSSceneBudgetStatToolWindowVisualizeHelper_OJEGBJLMMFA_TypeDefinitionIndex = 53987;
 
 	class PVSSceneBudgetStatToolWindowVisualizeHelper_OJEGBJLMMFA : public ::System::Object
 	{

@@ -5,20 +5,20 @@ class GELIALJDFBL;
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitDynamicSkillButtonInput; }
 
-#define PHBJCJGPBCF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB207D0)
-#define PHBJCJGPBCF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB20890)
-#define PHBJCJGPBCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB209B0)
-#define PHBJCJGPBCF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB20960)
-#define PHBJCJGPBCF_TICK_OFFSET UNITYSDK_OFFSET(0xCB20A60)
+#define PHBJCJGPBCF_CTOR_OFFSET UNITYSDK_OFFSET(0xD377C50)
+#define PHBJCJGPBCF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD377D10)
+#define PHBJCJGPBCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD377E30)
+#define PHBJCJGPBCF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD377DE0)
+#define PHBJCJGPBCF_TICK_OFFSET UNITYSDK_OFFSET(0xD377EE0)
 
-inline static constexpr unsigned int PHBJCJGPBCF_TypeDefinitionIndex = 57011;
+inline static constexpr unsigned int PHBJCJGPBCF_TypeDefinitionIndex = 58140;
 
 	class PHBJCJGPBCF : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::WaitDynamicSkillButtonInput* OFKGLJOAMLD; // 0x20
-		::GELIALJDFBL* LLHKOFLJFCH; // 0x28
+		::GELIALJDFBL* LLHKOFLJFCH; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::WaitDynamicSkillButtonInput* OFKGLJOAMLD; // 0x28
 		::System::Single DKOFFPPGEFI; // 0x30
 		::System::Single EFKCJMFANEB; // 0x34
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitDynamicSkillButtonInput* a2)

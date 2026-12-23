@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_BILIBILIGAMEINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE6A890)
+#define MIHOYO_SDK_WIN_BILIBILIGAMEINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC91D50)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int BiliBiliGameInfoModel_TypeDefinitionIndex = 9336;
+	inline static constexpr unsigned int BiliBiliGameInfoModel_TypeDefinitionIndex = 9452;
 
 	class BiliBiliGameInfoModel : public ::System::Object
 	{

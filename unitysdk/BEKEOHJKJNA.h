@@ -3,11 +3,11 @@
 #include "unitysdk/NBCAOOBFHEA.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BEKEOHJKJNA_CNHKDDJGFAA_OFFSET UNITYSDK_OFFSET(0xFBF0)
-#define BEKEOHJKJNA_DNKPBLIOAOB_OFFSET UNITYSDK_OFFSET(0xFBE0)
-#define BEKEOHJKJNA_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xFC00)
+#define BEKEOHJKJNA_CNHKDDJGFAA_OFFSET UNITYSDK_OFFSET(0x13420)
+#define BEKEOHJKJNA_DNKPBLIOAOB_OFFSET UNITYSDK_OFFSET(0x13410)
+#define BEKEOHJKJNA_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x13430)
 
-inline static constexpr unsigned int BEKEOHJKJNA_TypeDefinitionIndex = 81357;
+inline static constexpr unsigned int BEKEOHJKJNA_TypeDefinitionIndex = 83262;
 
 	struct alignas(8) BEKEOHJKJNA
 	{

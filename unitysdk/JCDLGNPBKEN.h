@@ -4,9 +4,9 @@
 class AFEPOFEOCDI;
 class OMPCEECHGJK;
 
-#define JCDLGNPBKEN_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C1590)
+#define JCDLGNPBKEN_CTOR_OFFSET UNITYSDK_OFFSET(0xBF9DCF0)
 
-inline static constexpr unsigned int JCDLGNPBKEN_TypeDefinitionIndex = 78984;
+inline static constexpr unsigned int JCDLGNPBKEN_TypeDefinitionIndex = 80229;
 
 	class JCDLGNPBKEN : public ::DJJKNHPLHDI
 	{

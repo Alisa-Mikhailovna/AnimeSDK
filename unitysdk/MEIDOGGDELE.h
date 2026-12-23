@@ -4,20 +4,20 @@
 namespace UnityEngine { class ParticleSystem; }
 namespace UnityEngine { class Transform; }
 
-#define MEIDOGGDELE_CTOR_OFFSET UNITYSDK_OFFSET(0xC181CB0)
-#define MEIDOGGDELE_HLJEBPABFAD_OFFSET UNITYSDK_OFFSET(0xC181C20)
-#define MEIDOGGDELE__ONBIND_OFFSET UNITYSDK_OFFSET(0xC181A40)
-#define MEIDOGGDELE__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xC181BC0)
+#define MEIDOGGDELE_CTOR_OFFSET UNITYSDK_OFFSET(0xC904750)
+#define MEIDOGGDELE_HLJEBPABFAD_OFFSET UNITYSDK_OFFSET(0xC9046B0)
+#define MEIDOGGDELE__ONBIND_OFFSET UNITYSDK_OFFSET(0xC9044D0)
+#define MEIDOGGDELE__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xC904650)
 
-inline static constexpr unsigned int MEIDOGGDELE_TypeDefinitionIndex = 74384;
+inline static constexpr unsigned int MEIDOGGDELE_TypeDefinitionIndex = 75594;
 
 	class MEIDOGGDELE : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* AOKHJDHAAKP; // 0x60
-		::UnityEngine::ParticleSystem* MBJJHPKBCCC; // 0x68
-		::UnityEngine::Transform* DCCOIAKMMEE; // 0x70
-		::System::Boolean DAKHCIHNGBK; // 0x78
+		::UnityEngine::Transform* AOKHJDHAAKP; // 0x68
+		::UnityEngine::ParticleSystem* MBJJHPKBCCC; // 0x70
+		::UnityEngine::Transform* DCCOIAKMMEE; // 0x78
+		::System::Boolean DAKHCIHNGBK; // 0x80
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		// static const ::System::String* PCANCCCAJHL; // 0x0
 		::System::Void _ctor()

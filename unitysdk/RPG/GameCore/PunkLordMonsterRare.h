@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PunkLordMonsterRare_TypeDefinitionIndex = 12341;
+	inline static constexpr unsigned int PunkLordMonsterRare_TypeDefinitionIndex = 12706;
 
 	enum class PunkLordMonsterRare : ::System::Int32
 	{

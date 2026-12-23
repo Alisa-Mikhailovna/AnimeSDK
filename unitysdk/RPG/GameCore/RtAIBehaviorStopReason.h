@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtAIBehaviorStopReason_TypeDefinitionIndex = 55254;
+	inline static constexpr unsigned int RtAIBehaviorStopReason_TypeDefinitionIndex = 56383;
 
 	enum class RtAIBehaviorStopReason : ::System::Int32
 	{

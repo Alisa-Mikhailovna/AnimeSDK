@@ -4,22 +4,22 @@
 #include "unitysdk/System/Object.h"
 class FOEAEFCBCOM;
 
-#define FOEAEFCBCOM_CCTOR_OFFSET UNITYSDK_OFFSET(0x16814090)
-#define FOEAEFCBCOM_COMPARETO_OFFSET UNITYSDK_OFFSET(0x16814010)
-#define FOEAEFCBCOM_CTOR_OFFSET UNITYSDK_OFFSET(0x16814080)
+#define FOEAEFCBCOM_CCTOR_OFFSET UNITYSDK_OFFSET(0x17310010)
+#define FOEAEFCBCOM_COMPARETO_OFFSET UNITYSDK_OFFSET(0x1730FF90)
+#define FOEAEFCBCOM_CTOR_OFFSET UNITYSDK_OFFSET(0x17310000)
 
-inline static constexpr unsigned int FOEAEFCBCOM_TypeDefinitionIndex = 56838;
+inline static constexpr unsigned int FOEAEFCBCOM_TypeDefinitionIndex = 57967;
 
 	class FOEAEFCBCOM : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::SkillLayoutKey>* HHMKJMFNEPO; // 0x10
 		::System::Int32 NALMBOOCCIN; // 0x18
-		::System::Boolean EMLCJLOIMDK; // 0x1C
-		::System::Boolean NIFCBHHPIGD; // 0x1D
+		::System::Boolean NIFCBHHPIGD; // 0x1C
+		::System::Boolean EMLCJLOIMDK; // 0x1D
 		static ::FOEAEFCBCOM** StaticGet_HGLIFJGHADE()
 		{
-			return (::FOEAEFCBCOM**)UnitySDK::FromName("", "FOEAEFCBCOM")->GetStaticField(0x417C0);
+			return (::FOEAEFCBCOM**)UnitySDK::FromName("", "FOEAEFCBCOM")->GetStaticField(0x3B830);
 		}
 
 		::System::Void _ctor()

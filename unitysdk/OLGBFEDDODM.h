@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchDataViewUISelectLeave; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OLGBFEDDODM_CTOR_OFFSET UNITYSDK_OFFSET(0xC8039F0)
-#define OLGBFEDDODM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC803A40)
+#define OLGBFEDDODM_CTOR_OFFSET UNITYSDK_OFFSET(0xCFFDAD0)
+#define OLGBFEDDODM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCFFDB20)
 
-inline static constexpr unsigned int OLGBFEDDODM_TypeDefinitionIndex = 60530;
+inline static constexpr unsigned int OLGBFEDDODM_TypeDefinitionIndex = 61666;
 
 	class OLGBFEDDODM
 	{

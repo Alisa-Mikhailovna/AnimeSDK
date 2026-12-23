@@ -3,7 +3,7 @@
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int IImmutableSet_1_TypeDefinitionIndex = 6606;
+	inline static constexpr unsigned int IImmutableSet_1_TypeDefinitionIndex = 6619;
 
 	template <typename T>
 	class IImmutableSet_1

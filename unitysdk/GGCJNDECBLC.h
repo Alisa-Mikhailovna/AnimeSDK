@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GGCJNDECBLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1693D200)
+#define GGCJNDECBLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1748EBC0)
 
-inline static constexpr unsigned int GGCJNDECBLC_TypeDefinitionIndex = 49989;
+inline static constexpr unsigned int GGCJNDECBLC_TypeDefinitionIndex = 50851;
 
 	class GGCJNDECBLC : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Single>* HandleLeft; // 0x10
-		::Il2CppArray<::System::Single>* HandleRight; // 0x18
+		::Il2CppArray<::System::Single>* HandleRight; // 0x10
+		::Il2CppArray<::System::Single>* HandleLeft; // 0x18
 		::Il2CppArray<::System::Single>* Pos; // 0x20
 		::System::Void _ctor()
 		{

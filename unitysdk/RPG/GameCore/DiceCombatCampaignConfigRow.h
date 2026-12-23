@@ -7,34 +7,33 @@ class OHIAJFJDKAO;
 namespace RPG::GameCore { class DiceCombatCampaignConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DICECOMBATCAMPAIGNCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E844E70)
-#define RPG_GAMECORE_DICECOMBATCAMPAIGNCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E844260)
+#define RPG_GAMECORE_DICECOMBATCAMPAIGNCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D9DB0)
+#define RPG_GAMECORE_DICECOMBATCAMPAIGNCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6D9190)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatCampaignConfigRow_TypeDefinitionIndex = 11330;
+	inline static constexpr unsigned int DiceCombatCampaignConfigRow_TypeDefinitionIndex = 11662;
 
 	class DiceCombatCampaignConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::OHIAJFJDKAO*>* RuleGroupMapList; // 0x10
-		::System::String* IMGPath; // 0x18
-		::Il2CppArray<::System::UInt32>* DisplayProgress; // 0x20
-		::System::String* ProgressIMGPath; // 0x28
-		::System::String* MainPageIMGPath; // 0x30
+		::System::String* MainPageIMGPath; // 0x18
+		::System::String* ProgressIMGPath; // 0x20
+		::Il2CppArray<::System::UInt32>* DisplayProgress; // 0x28
+		::System::String* IMGPath; // 0x30
 		::System::String* MainPageSilhouettePath; // 0x38
-		::RPG::Client::TextID EnterProgress; // 0x40
-		::RPG::Client::TextID ExitProgress; // 0x50
-		::System::Boolean MustLose; // 0x60
-		::System::Boolean ExitMainPage; // 0x61
-		::System::Byte _padding0[0x2];
-		::System::UInt32 GroupEntityID; // 0x64
-		::System::UInt32 Progress; // 0x68
-		::System::UInt32 DiceCampaignID; // 0x6C
-		::System::UInt32 SubMissonID; // 0x70
-		::System::Byte _padding1[0x4];
-		::RPG::Client::TextID Name; // 0x78
-		::RPG::Client::TextID WinBattle; // 0x88
+		::RPG::Client::TextID Name; // 0x40
+		::System::UInt32 SubMissonID; // 0x50
+		::System::UInt32 DiceCampaignID; // 0x54
+		::System::Boolean ExitMainPage; // 0x58
+		::System::Boolean MustLose; // 0x59
+		::System::Byte _padding0[0x6];
+		::RPG::Client::TextID ExitProgress; // 0x60
+		::RPG::Client::TextID WinBattle; // 0x70
+		::RPG::Client::TextID EnterProgress; // 0x80
+		::System::UInt32 Progress; // 0x90
+		::System::UInt32 GroupEntityID; // 0x94
 		::RPG::Client::TextID LoseBattle; // 0x98
 		::RPG::Client::TextID ProgressTitle; // 0xA8
 		::System::Void _ctor()

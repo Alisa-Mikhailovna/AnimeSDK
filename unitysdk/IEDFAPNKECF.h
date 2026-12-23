@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/MVector3.h"
 
-inline static constexpr unsigned int IEDFAPNKECF_TypeDefinitionIndex = 6204;
+inline static constexpr unsigned int IEDFAPNKECF_TypeDefinitionIndex = 6217;
 
 	struct alignas(4) IEDFAPNKECF
 	{

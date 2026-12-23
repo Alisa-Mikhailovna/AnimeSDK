@@ -6,11 +6,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define OKFGOOLENCD_COOGNCHJOMF_OFFSET UNITYSDK_OFFSET(0xC7CFD50)
-#define OKFGOOLENCD_OLHCIHEPAFD_OFFSET UNITYSDK_OFFSET(0xC7CFE50)
-#define OKFGOOLENCD_PACFMNIDLKH_OFFSET UNITYSDK_OFFSET(0xC7CFFD0)
+#define OKFGOOLENCD_COOGNCHJOMF_OFFSET UNITYSDK_OFFSET(0xCFC6680)
+#define OKFGOOLENCD_OLHCIHEPAFD_OFFSET UNITYSDK_OFFSET(0xCFC6780)
+#define OKFGOOLENCD_PACFMNIDLKH_OFFSET UNITYSDK_OFFSET(0xCFC6900)
 
-inline static constexpr unsigned int OKFGOOLENCD_TypeDefinitionIndex = 77188;
+inline static constexpr unsigned int OKFGOOLENCD_TypeDefinitionIndex = 78432;
 
 	class OKFGOOLENCD : public ::System::Object
 	{

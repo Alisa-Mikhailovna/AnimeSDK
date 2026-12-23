@@ -5,9 +5,9 @@
 class BJHMBGLPOLB;
 class OOCCBMLAELL;
 
-#define FCKGNAJIKMF_CTOR_OFFSET UNITYSDK_OFFSET(0x165E42B0)
+#define FCKGNAJIKMF_CTOR_OFFSET UNITYSDK_OFFSET(0x17102410)
 
-inline static constexpr unsigned int FCKGNAJIKMF_TypeDefinitionIndex = 83317;
+inline static constexpr unsigned int FCKGNAJIKMF_TypeDefinitionIndex = 85244;
 
 	class FCKGNAJIKMF : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetPropCablelineVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MKNKALNOKEM_CTOR_OFFSET UNITYSDK_OFFSET(0xC25B970)
-#define MKNKALNOKEM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC25B9A0)
+#define MKNKALNOKEM_CTOR_OFFSET UNITYSDK_OFFSET(0xC9ED3D0)
+#define MKNKALNOKEM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9ED400)
 
-inline static constexpr unsigned int MKNKALNOKEM_TypeDefinitionIndex = 59833;
+inline static constexpr unsigned int MKNKALNOKEM_TypeDefinitionIndex = 60967;
 
 	class MKNKALNOKEM
 	{

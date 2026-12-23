@@ -4,18 +4,18 @@
 class FCABIGNMAPL;
 namespace System { class Object; }
 
-#define FCABIGNMAPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F623960)
-#define FCABIGNMAPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6239A0)
-#define FCABIGNMAPL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F6239B0)
+#define FCABIGNMAPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204F3260)
+#define FCABIGNMAPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204F32A0)
+#define FCABIGNMAPL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x204F32B0)
 
-inline static constexpr unsigned int FCABIGNMAPL___c_TypeDefinitionIndex = 30002;
+inline static constexpr unsigned int FCABIGNMAPL___c_TypeDefinitionIndex = 30762;
 
 	class FCABIGNMAPL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57970);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x471A0);
 		}
 
 		static ::System::Void _cctor()

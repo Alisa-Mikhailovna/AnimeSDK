@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF38B040)
-#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF38B140)
+#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONTRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD5EBD0)
+#define RPGTOOLS_TIMELINE_ATLASFACEEMOTIONTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD5ED10)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AtlasFaceEmotionTrack_TypeDefinitionIndex = 49061;
+	inline static constexpr unsigned int AtlasFaceEmotionTrack_TypeDefinitionIndex = 49914;
 
 	class AtlasFaceEmotionTrack : public ::RPGTools::Timeline::CharacterTrack
 	{

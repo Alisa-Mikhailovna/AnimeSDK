@@ -8,13 +8,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVCHASEBAILU_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5A97B0)
-#define RPG_GAMECORE_ADVCHASEBAILU_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5A97D0)
-#define RPG_GAMECORE_ADVCHASEBAILU_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5A9760)
+#define RPG_GAMECORE_ADVCHASEBAILU_CTOR_OFFSET UNITYSDK_OFFSET(0x1F444230)
+#define RPG_GAMECORE_ADVCHASEBAILU_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F444250)
+#define RPG_GAMECORE_ADVCHASEBAILU_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4441E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvChaseBailu_TypeDefinitionIndex = 22633;
+	inline static constexpr unsigned int AdvChaseBailu_TypeDefinitionIndex = 23280;
 
 	class AdvChaseBailu : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_POPIMAGEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D131CD0)
+#define MIHOYO_SDK_POPIMAGEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7A300)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PopImageModel_TypeDefinitionIndex = 8269;
+	inline static constexpr unsigned int PopImageModel_TypeDefinitionIndex = 8316;
 
 	class PopImageModel : public ::System::Object
 	{

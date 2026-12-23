@@ -7,12 +7,12 @@ namespace RPG::GameCore { class MovieGameConstConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_MOVIEGAMECONSTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD8940)
-#define RPG_GAMECORE_MOVIEGAMECONSTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAD8600)
+#define RPG_GAMECORE_MOVIEGAMECONSTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F982F20)
+#define RPG_GAMECORE_MOVIEGAMECONSTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F982BE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MovieGameConstConfig_TypeDefinitionIndex = 17707;
+	inline static constexpr unsigned int MovieGameConstConfig_TypeDefinitionIndex = 18327;
 
 	class MovieGameConstConfig : public ::RPG::GameCore::JsonConfig
 	{

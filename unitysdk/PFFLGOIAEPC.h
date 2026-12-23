@@ -6,17 +6,17 @@ class PFFLGOIAEPC;
 namespace RPG::GameCore { class ChenLingFesTargetConfig; }
 namespace System { class String; }
 
-#define PFFLGOIAEPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E7190)
-#define PFFLGOIAEPC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4E71A0)
-#define PFFLGOIAEPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4E7160)
+#define PFFLGOIAEPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F37FBF0)
+#define PFFLGOIAEPC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F37FC00)
+#define PFFLGOIAEPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F37FBC0)
 
-inline static constexpr unsigned int PFFLGOIAEPC_TypeDefinitionIndex = 21870;
+inline static constexpr unsigned int PFFLGOIAEPC_TypeDefinitionIndex = 22517;
 
 	class PFFLGOIAEPC : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::ChenLingFesTargetConfig* GMJKHCGCNKA; // 0x18
-		::System::String* MNDFOPKBHKP; // 0x20
+		::System::String* MNDFOPKBHKP; // 0x18
+		::RPG::GameCore::ChenLingFesTargetConfig* GMJKHCGCNKA; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PFFLGOIAEPC_CTOR_OFFSET))(this);

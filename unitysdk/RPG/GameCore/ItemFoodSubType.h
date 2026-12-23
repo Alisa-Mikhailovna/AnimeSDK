@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemFoodSubType_TypeDefinitionIndex = 14009;
+	inline static constexpr unsigned int ItemFoodSubType_TypeDefinitionIndex = 14375;
 
 	enum class ItemFoodSubType : ::System::Int32
 	{

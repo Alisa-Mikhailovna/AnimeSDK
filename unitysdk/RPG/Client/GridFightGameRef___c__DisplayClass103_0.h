@@ -5,12 +5,12 @@ namespace RPG::Client { class GridFightGameRef; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS103_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB2B6F0)
-#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS103_0__UNFAVOUR_B__0_OFFSET UNITYSDK_OFFSET(0xDB2B700)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS103_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4B5610)
+#define RPG_CLIENT_GRIDFIGHTGAMEREF___C__DISPLAYCLASS103_0__UNFAVOUR_B__0_OFFSET UNITYSDK_OFFSET(0xE4B6D90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRef___c__DisplayClass103_0_TypeDefinitionIndex = 66246;
+	inline static constexpr unsigned int GridFightGameRef___c__DisplayClass103_0_TypeDefinitionIndex = 67434;
 
 	class GridFightGameRef___c__DisplayClass103_0 : public ::System::Object
 	{

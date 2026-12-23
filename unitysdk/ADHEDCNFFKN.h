@@ -4,10 +4,10 @@
 class PMIAJMPNJOO;
 namespace RPG::GameCore { class GridFightAssistantMessageConfigRow; }
 
-#define ADHEDCNFFKN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xB7A0700)
-#define ADHEDCNFFKN_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A07D0)
+#define ADHEDCNFFKN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBAEE230)
+#define ADHEDCNFFKN_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEE300)
 
-inline static constexpr unsigned int ADHEDCNFFKN_TypeDefinitionIndex = 65815;
+inline static constexpr unsigned int ADHEDCNFFKN_TypeDefinitionIndex = 67003;
 
 	class ADHEDCNFFKN : public ::System::Object
 	{

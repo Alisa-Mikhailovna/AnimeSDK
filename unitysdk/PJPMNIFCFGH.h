@@ -7,26 +7,26 @@ namespace RPG::Client { class UIValueChangeAnimation; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Slider; }
 
-#define PJPMNIFCFGH_CMGEIPFCLKP_OFFSET UNITYSDK_OFFSET(0xCBCABD0)
-#define PJPMNIFCFGH_CTOR_OFFSET UNITYSDK_OFFSET(0xCBCB060)
-#define PJPMNIFCFGH_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0xCBCA890)
-#define PJPMNIFCFGH_GMGBICAHEJO_OFFSET UNITYSDK_OFFSET(0xCBCAF80)
-#define PJPMNIFCFGH_MONOGDDKHED_OFFSET UNITYSDK_OFFSET(0xCBCAE90)
-#define PJPMNIFCFGH_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCBCAA10)
-#define PJPMNIFCFGH__ONBIND_OFFSET UNITYSDK_OFFSET(0xCBCA530)
+#define PJPMNIFCFGH_CMGEIPFCLKP_OFFSET UNITYSDK_OFFSET(0xD3E8880)
+#define PJPMNIFCFGH_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E8D10)
+#define PJPMNIFCFGH_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0xD3E8540)
+#define PJPMNIFCFGH_GMGBICAHEJO_OFFSET UNITYSDK_OFFSET(0xD3E8C30)
+#define PJPMNIFCFGH_MONOGDDKHED_OFFSET UNITYSDK_OFFSET(0xD3E8B40)
+#define PJPMNIFCFGH_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xD3E86C0)
+#define PJPMNIFCFGH__ONBIND_OFFSET UNITYSDK_OFFSET(0xD3E81E0)
 
-inline static constexpr unsigned int PJPMNIFCFGH_TypeDefinitionIndex = 73590;
+inline static constexpr unsigned int PJPMNIFCFGH_TypeDefinitionIndex = 74801;
 
 	class PJPMNIFCFGH : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::UIValueChangeAnimation* OOMNKEIGLPJ; // 0x60
-		::RPG::Client::LocalizedText* ENKFGNANAEC; // 0x68
-		::UnityEngine::UI::Slider* KDAOJGPBBBG; // 0x70
+		::RPG::Client::LocalizedText* GGMELAEAODG; // 0x68
+		::RPG::Client::UIValueChangeAnimation* PNCGEDHHLFE; // 0x70
 		::UnityEngine::UI::Image* CHHAAJJCMCF; // 0x78
-		::RPG::Client::UIValueChangeAnimation* PNCGEDHHLFE; // 0x80
-		::RPG::Client::LocalizedText* GGMELAEAODG; // 0x88
-		::System::Boolean BMPFONACADL; // 0x90
+		::RPG::Client::UIValueChangeAnimation* OOMNKEIGLPJ; // 0x80
+		::UnityEngine::UI::Slider* KDAOJGPBBBG; // 0x88
+		::RPG::Client::LocalizedText* ENKFGNANAEC; // 0x90
+		::System::Boolean BMPFONACADL; // 0x98
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PJPMNIFCFGH_CTOR_OFFSET))(this);

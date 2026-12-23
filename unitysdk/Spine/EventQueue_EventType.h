@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int EventQueue_EventType_TypeDefinitionIndex = 40563;
+	inline static constexpr unsigned int EventQueue_EventType_TypeDefinitionIndex = 41222;
 
 	enum class EventQueue_EventType : ::System::Int32
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelGroupMissionCondition; }
 namespace RPG::GameCore { class LevelGroupMissionConditionSet; }
 
-#define RPG_GAMECORE_LEVELGROUPMISSIONCONDITIONSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F47C0)
-#define RPG_GAMECORE_LEVELGROUPMISSIONCONDITIONSET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9EB9D0)
+#define RPG_GAMECORE_LEVELGROUPMISSIONCONDITIONSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89E890)
+#define RPG_GAMECORE_LEVELGROUPMISSIONCONDITIONSET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F895680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupMissionConditionSet_TypeDefinitionIndex = 17376;
+	inline static constexpr unsigned int LevelGroupMissionConditionSet_TypeDefinitionIndex = 17993;
 
 	class LevelGroupMissionConditionSet : public ::RPG::GameCore::JsonConfig
 	{

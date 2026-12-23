@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PuzzleCustomEvent_TypeDefinitionIndex = 25062;
+	inline static constexpr unsigned int PuzzleCustomEvent_TypeDefinitionIndex = 25718;
 
 	enum class PuzzleCustomEvent : ::System::Int32
 	{

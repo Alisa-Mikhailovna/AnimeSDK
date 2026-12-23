@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemCostState_TypeDefinitionIndex = 67620;
+	inline static constexpr unsigned int ItemCostState_TypeDefinitionIndex = 68812;
 
 	enum class ItemCostState : ::System::Int32
 	{

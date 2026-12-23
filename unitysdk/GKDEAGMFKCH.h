@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasBillboard; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GKDEAGMFKCH_CTOR_OFFSET UNITYSDK_OFFSET(0x169CE950)
-#define GKDEAGMFKCH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x169CE980)
+#define GKDEAGMFKCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1752E360)
+#define GKDEAGMFKCH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1752E390)
 
-inline static constexpr unsigned int GKDEAGMFKCH_TypeDefinitionIndex = 55777;
+inline static constexpr unsigned int GKDEAGMFKCH_TypeDefinitionIndex = 56906;
 
 	class GKDEAGMFKCH
 	{

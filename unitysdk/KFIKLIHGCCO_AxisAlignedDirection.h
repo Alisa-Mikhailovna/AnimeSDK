@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KFIKLIHGCCO_AxisAlignedDirection_TypeDefinitionIndex = 52850;
+inline static constexpr unsigned int KFIKLIHGCCO_AxisAlignedDirection_TypeDefinitionIndex = 53941;
 
 	enum class KFIKLIHGCCO_AxisAlignedDirection : ::System::Int32
 	{

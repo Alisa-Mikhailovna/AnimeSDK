@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Runtime/Remoting/Metadata/SoapAttribute.h"
 
-#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPPARAMETERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D464C50)
+#define SYSTEM_RUNTIME_REMOTING_METADATA_SOAPPARAMETERATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2A43D0)
 
 namespace System::Runtime::Remoting::Metadata
 {

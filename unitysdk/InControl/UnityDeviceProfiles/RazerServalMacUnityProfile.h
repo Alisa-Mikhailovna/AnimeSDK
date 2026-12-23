@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_UNITYDEVICEPROFILES_RAZERSERVALMACUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCAE840)
-#define INCONTROL_UNITYDEVICEPROFILES_RAZERSERVALMACUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CCAD520)
+#define INCONTROL_UNITYDEVICEPROFILES_RAZERSERVALMACUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DACA2F0)
+#define INCONTROL_UNITYDEVICEPROFILES_RAZERSERVALMACUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1DAC8FD0)
 
 namespace InControl::UnityDeviceProfiles
 {
-	inline static constexpr unsigned int RazerServalMacUnityProfile_TypeDefinitionIndex = 42002;
+	inline static constexpr unsigned int RazerServalMacUnityProfile_TypeDefinitionIndex = 42660;
 
 	class RazerServalMacUnityProfile : public ::InControl::InputDeviceProfile
 	{

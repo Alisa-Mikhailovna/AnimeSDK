@@ -6,7 +6,7 @@ namespace System::Buffers { template <typename T> class ReadOnlySequenceSegment_
 
 namespace System::Buffers
 {
-	inline static constexpr unsigned int ReadOnlySequenceSegment_1_TypeDefinitionIndex = 5007;
+	inline static constexpr unsigned int ReadOnlySequenceSegment_1_TypeDefinitionIndex = 5019;
 
 	template <typename T>
 	class ReadOnlySequenceSegment_1 : public ::System::Object

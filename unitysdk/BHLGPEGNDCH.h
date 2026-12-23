@@ -3,10 +3,10 @@
 class KJNHIELIFEK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BHLGPEGNDCH_CTOR_OFFSET UNITYSDK_OFFSET(0xBB46E10)
-#define BHLGPEGNDCH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB46E40)
+#define BHLGPEGNDCH_CTOR_OFFSET UNITYSDK_OFFSET(0xC537ED0)
+#define BHLGPEGNDCH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC537F00)
 
-inline static constexpr unsigned int BHLGPEGNDCH_TypeDefinitionIndex = 57637;
+inline static constexpr unsigned int BHLGPEGNDCH_TypeDefinitionIndex = 58768;
 
 	class BHLGPEGNDCH
 	{

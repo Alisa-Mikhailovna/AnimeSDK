@@ -3,10 +3,10 @@
 class DLCGLBPNLAE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PLPNKBIIGDL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC3D290)
-#define PLPNKBIIGDL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC3D2C0)
+#define PLPNKBIIGDL_CTOR_OFFSET UNITYSDK_OFFSET(0xD465E60)
+#define PLPNKBIIGDL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD465E90)
 
-inline static constexpr unsigned int PLPNKBIIGDL_TypeDefinitionIndex = 53835;
+inline static constexpr unsigned int PLPNKBIIGDL_TypeDefinitionIndex = 54963;
 
 	class PLPNKBIIGDL
 	{

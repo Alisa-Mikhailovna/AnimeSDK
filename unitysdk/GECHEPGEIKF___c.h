@@ -4,18 +4,18 @@
 class GECHEPGEIKF;
 namespace System { class Object; }
 
-#define GECHEPGEIKF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F740FD0)
-#define GECHEPGEIKF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F741010)
-#define GECHEPGEIKF___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F741020)
+#define GECHEPGEIKF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20611DE0)
+#define GECHEPGEIKF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20611E20)
+#define GECHEPGEIKF___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x20611E30)
 
-inline static constexpr unsigned int GECHEPGEIKF___c_TypeDefinitionIndex = 29151;
+inline static constexpr unsigned int GECHEPGEIKF___c_TypeDefinitionIndex = 29911;
 
 	class GECHEPGEIKF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58130);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x64990);
 		}
 
 		static ::System::Void _cctor()

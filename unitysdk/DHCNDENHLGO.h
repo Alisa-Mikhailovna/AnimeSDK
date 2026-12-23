@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DHCNDENHLGO_CTOR_OFFSET UNITYSDK_OFFSET(0xF447E70)
-#define DHCNDENHLGO_GET_ID_OFFSET UNITYSDK_OFFSET(0xF447E50)
-#define DHCNDENHLGO_SET_ID_OFFSET UNITYSDK_OFFSET(0xF447E60)
+#define DHCNDENHLGO_CTOR_OFFSET UNITYSDK_OFFSET(0x10390860)
+#define DHCNDENHLGO_GET_ID_OFFSET UNITYSDK_OFFSET(0x10390840)
+#define DHCNDENHLGO_SET_ID_OFFSET UNITYSDK_OFFSET(0x10390850)
 
-inline static constexpr unsigned int DHCNDENHLGO_TypeDefinitionIndex = 84223;
+inline static constexpr unsigned int DHCNDENHLGO_TypeDefinitionIndex = 86896;
 
 	class DHCNDENHLGO : public ::System::Object
 	{

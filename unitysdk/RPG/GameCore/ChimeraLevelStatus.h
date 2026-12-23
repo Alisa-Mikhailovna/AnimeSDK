@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraLevelStatus; }
 
-#define RPG_GAMECORE_CHIMERALEVELSTATUS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BDBF0)
-#define RPG_GAMECORE_CHIMERALEVELSTATUS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7AA660)
+#define RPG_GAMECORE_CHIMERALEVELSTATUS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66C550)
+#define RPG_GAMECORE_CHIMERALEVELSTATUS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F658CC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraLevelStatus_TypeDefinitionIndex = 16006;
+	inline static constexpr unsigned int ChimeraLevelStatus_TypeDefinitionIndex = 16376;
 
 	class ChimeraLevelStatus : public ::RPG::GameCore::JsonConfig
 	{

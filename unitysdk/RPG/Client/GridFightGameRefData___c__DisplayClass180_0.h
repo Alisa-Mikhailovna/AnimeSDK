@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightGameRefTrait; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__DISPLAYCLASS180_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB35A20)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__DISPLAYCLASS180_0___ADDTRAITLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xDB38D40)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__DISPLAYCLASS180_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4BF8D0)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFDATA___C__DISPLAYCLASS180_0___ADDTRAITLAYER_B__0_OFFSET UNITYSDK_OFFSET(0xE4C1D00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRefData___c__DisplayClass180_0_TypeDefinitionIndex = 66276;
+	inline static constexpr unsigned int GridFightGameRefData___c__DisplayClass180_0_TypeDefinitionIndex = 67464;
 
 	class GridFightGameRefData___c__DisplayClass180_0 : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::ComponentModel { class PropertyChangedEventArgs; }
 
-#define IMBLMOCAFOO_CTOR_OFFSET UNITYSDK_OFFSET(0xB7FDF40)
-#define IMBLMOCAFOO_GGPEDBPMGHO_OFFSET UNITYSDK_OFFSET(0xB7FE1C0)
-#define IMBLMOCAFOO_LNEPAFGAPJH_OFFSET UNITYSDK_OFFSET(0xB7FE2F0)
+#define IMBLMOCAFOO_CTOR_OFFSET UNITYSDK_OFFSET(0xBE82470)
+#define IMBLMOCAFOO_GGPEDBPMGHO_OFFSET UNITYSDK_OFFSET(0xBE82720)
+#define IMBLMOCAFOO_LNEPAFGAPJH_OFFSET UNITYSDK_OFFSET(0xBE82850)
 
-inline static constexpr unsigned int IMBLMOCAFOO_TypeDefinitionIndex = 66826;
+inline static constexpr unsigned int IMBLMOCAFOO_TypeDefinitionIndex = 68019;
 
 	class IMBLMOCAFOO : public ::KKPPDDOFADO
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Promises
 {
-	inline static constexpr unsigned int PromiseState_TypeDefinitionIndex = 9883;
+	inline static constexpr unsigned int PromiseState_TypeDefinitionIndex = 10012;
 
 	enum class PromiseState : ::System::Int32
 	{

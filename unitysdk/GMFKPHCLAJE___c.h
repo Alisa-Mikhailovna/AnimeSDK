@@ -4,18 +4,18 @@
 class GMFKPHCLAJE;
 namespace System { class Object; }
 
-#define GMFKPHCLAJE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7E28F0)
-#define GMFKPHCLAJE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7E2930)
-#define GMFKPHCLAJE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7E2940)
+#define GMFKPHCLAJE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206B3490)
+#define GMFKPHCLAJE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206B34D0)
+#define GMFKPHCLAJE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206B34E0)
 
-inline static constexpr unsigned int GMFKPHCLAJE___c_TypeDefinitionIndex = 31399;
+inline static constexpr unsigned int GMFKPHCLAJE___c_TypeDefinitionIndex = 32157;
 
 	class GMFKPHCLAJE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x18620);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3770);
 		}
 
 		static ::System::Void _cctor()

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define RPG_CUSTOMRP_SHADERREMOTETEST_ACTIONATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE1FB10)
-#define RPG_CUSTOMRP_SHADERREMOTETEST_ACTIONATTRIBUTE_GET_DISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x1DE1FB00)
+#define RPG_CUSTOMRP_SHADERREMOTETEST_ACTIONATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC87670)
+#define RPG_CUSTOMRP_SHADERREMOTETEST_ACTIONATTRIBUTE_GET_DISPLAYNAME_OFFSET UNITYSDK_OFFSET(0x1EC87660)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ShaderRemoteTest_ActionAttribute_TypeDefinitionIndex = 38682;
+	inline static constexpr unsigned int ShaderRemoteTest_ActionAttribute_TypeDefinitionIndex = 39342;
 
 	class ShaderRemoteTest_ActionAttribute : public ::System::Attribute
 	{

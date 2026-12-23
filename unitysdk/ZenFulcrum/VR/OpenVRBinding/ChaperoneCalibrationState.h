@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int ChaperoneCalibrationState_TypeDefinitionIndex = 40174;
+	inline static constexpr unsigned int ChaperoneCalibrationState_TypeDefinitionIndex = 40833;
 
 	enum class ChaperoneCalibrationState : ::System::Int32
 	{

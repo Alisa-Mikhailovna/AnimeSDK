@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OFPMACBFBCL_CTOR_OFFSET UNITYSDK_OFFSET(0xC7079B0)
-#define OFPMACBFBCL_GAOBNIHOCLL_OFFSET UNITYSDK_OFFSET(0xC707900)
+#define OFPMACBFBCL_CTOR_OFFSET UNITYSDK_OFFSET(0xCF2CD80)
+#define OFPMACBFBCL_GAOBNIHOCLL_OFFSET UNITYSDK_OFFSET(0xCF2CCD0)
 
-inline static constexpr unsigned int OFPMACBFBCL_TypeDefinitionIndex = 69268;
+inline static constexpr unsigned int OFPMACBFBCL_TypeDefinitionIndex = 70469;
 
 	class OFPMACBFBCL : public ::System::Object
 	{

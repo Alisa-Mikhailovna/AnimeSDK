@@ -4,18 +4,18 @@
 class DFNKGEIEDOA;
 namespace System { class Object; }
 
-#define DFNKGEIEDOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F483B90)
-#define DFNKGEIEDOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F483BD0)
-#define DFNKGEIEDOA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F483BE0)
+#define DFNKGEIEDOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20351810)
+#define DFNKGEIEDOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20351850)
+#define DFNKGEIEDOA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20351860)
 
-inline static constexpr unsigned int DFNKGEIEDOA___c_TypeDefinitionIndex = 32810;
+inline static constexpr unsigned int DFNKGEIEDOA___c_TypeDefinitionIndex = 33568;
 
 	class DFNKGEIEDOA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2EA70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A6A0);
 		}
 
 		static ::System::Void _cctor()

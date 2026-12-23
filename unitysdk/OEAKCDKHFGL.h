@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class LevelGraphConfig; }
 
-inline static constexpr unsigned int OEAKCDKHFGL_TypeDefinitionIndex = 62253;
+inline static constexpr unsigned int OEAKCDKHFGL_TypeDefinitionIndex = 63414;
 
 	struct alignas(8) OEAKCDKHFGL
 	{

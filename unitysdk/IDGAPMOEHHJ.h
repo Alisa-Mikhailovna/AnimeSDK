@@ -5,9 +5,9 @@
 namespace RPG::GameCore { class StageMonsterWave; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IDGAPMOEHHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16E33380)
+#define IDGAPMOEHHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x179BA980)
 
-inline static constexpr unsigned int IDGAPMOEHHJ_TypeDefinitionIndex = 64321;
+inline static constexpr unsigned int IDGAPMOEHHJ_TypeDefinitionIndex = 65499;
 
 	class IDGAPMOEHHJ : public ::System::Object
 	{

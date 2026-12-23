@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FKJEJCFGKNJ.h"
 
-#define DABBFHEANCE_CTOR_OFFSET UNITYSDK_OFFSET(0xE91DAA0)
-#define DABBFHEANCE_DNFGFHMNDEF_OFFSET UNITYSDK_OFFSET(0xE91D920)
+#define DABBFHEANCE_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A4D80)
+#define DABBFHEANCE_DNFGFHMNDEF_OFFSET UNITYSDK_OFFSET(0xF5A4C00)
 
-inline static constexpr unsigned int DABBFHEANCE_TypeDefinitionIndex = 70893;
+inline static constexpr unsigned int DABBFHEANCE_TypeDefinitionIndex = 72096;
 
 	class DABBFHEANCE : public ::FKJEJCFGKNJ
 	{

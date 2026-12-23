@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HitMotionParams; }
 
-#define RPG_GAMECORE_HITMOTIONPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E983CF0)
-#define RPG_GAMECORE_HITMOTIONPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E983AC0)
+#define RPG_GAMECORE_HITMOTIONPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85D720)
+#define RPG_GAMECORE_HITMOTIONPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85D4F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HitMotionParams_TypeDefinitionIndex = 23007;
+	inline static constexpr unsigned int HitMotionParams_TypeDefinitionIndex = 23655;
 
 	class HitMotionParams : public ::RPG::GameCore::JsonConfig
 	{

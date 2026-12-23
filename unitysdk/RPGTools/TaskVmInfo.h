@@ -3,7 +3,7 @@
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int TaskVmInfo_TypeDefinitionIndex = 47956;
+	inline static constexpr unsigned int TaskVmInfo_TypeDefinitionIndex = 48802;
 
 	struct alignas(4) TaskVmInfo
 	{

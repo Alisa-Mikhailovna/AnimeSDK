@@ -14,12 +14,12 @@ namespace RPG::GameCore { class GameObjectPoolSetting; }
 namespace RPG::GameCore { class MonsterAssetPreloadConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DEVICESETTINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8133D0)
-#define RPG_GAMECORE_DEVICESETTINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E812EC0)
+#define RPG_GAMECORE_DEVICESETTINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D30A0)
+#define RPG_GAMECORE_DEVICESETTINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D2B90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DeviceSettingConfig_TypeDefinitionIndex = 16642;
+	inline static constexpr unsigned int DeviceSettingConfig_TypeDefinitionIndex = 17077;
 
 	class DeviceSettingConfig : public ::RPG::GameCore::JsonConfig
 	{

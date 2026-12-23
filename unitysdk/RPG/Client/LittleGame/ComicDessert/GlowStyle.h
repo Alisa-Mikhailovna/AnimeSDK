@@ -4,7 +4,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int GlowStyle_TypeDefinitionIndex = 79925;
+	inline static constexpr unsigned int GlowStyle_TypeDefinitionIndex = 81506;
 
 	struct alignas(4) GlowStyle
 	{

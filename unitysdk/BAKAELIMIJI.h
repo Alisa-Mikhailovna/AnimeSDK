@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BAKAELIMIJI_TypeDefinitionIndex = 31906;
+inline static constexpr unsigned int BAKAELIMIJI_TypeDefinitionIndex = 32664;
 
 	enum class BAKAELIMIJI : ::System::Int32
 	{

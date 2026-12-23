@@ -3,11 +3,11 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define XLUA_OBJECTPOOL_SLOT_CTOR_OFFSET UNITYSDK_OFFSET(0xE590)
+#define XLUA_OBJECTPOOL_SLOT_CTOR_OFFSET UNITYSDK_OFFSET(0xEB90)
 
 namespace XLua
 {
-	inline static constexpr unsigned int ObjectPool_Slot_TypeDefinitionIndex = 51294;
+	inline static constexpr unsigned int ObjectPool_Slot_TypeDefinitionIndex = 52373;
 
 	struct alignas(8) ObjectPool_Slot
 	{

@@ -1,0 +1,46 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class BDPNKGJPIPK;
+class BPACFAMJFDA;
+class EOKKIKPGOOF;
+class HGKAAPMDPKF;
+class JPMBBGHLKGK;
+class NFFAPNKNMBF;
+class OOOOHFOLEIA;
+
+#define KIPLGMBHDGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC3C8940)
+#define KIPLGMBHDGL_GJLNNLJCMEA_OFFSET UNITYSDK_OFFSET(0xC3C9100)
+#define KIPLGMBHDGL_JOFHBACJNLO_OFFSET UNITYSDK_OFFSET(0xC3C8A70)
+#define KIPLGMBHDGL_LAKBHEFLCLG_OFFSET UNITYSDK_OFFSET(0xC3C8BA0)
+
+inline static constexpr unsigned int KIPLGMBHDGL_TypeDefinitionIndex = 87812;
+
+	class KIPLGMBHDGL : public ::System::Object
+	{
+	public:
+		::NFFAPNKNMBF* MJHHLOPFDNK; // 0x10
+		::BPACFAMJFDA* PLBEEEOGDFD; // 0x18
+		::HGKAAPMDPKF* MNIEHGKNNBM; // 0x20
+		::BDPNKGJPIPK* LBNAGLIGKIO; // 0x28
+		::System::Void _ctor(::BDPNKGJPIPK* a1, ::HGKAAPMDPKF* a2, ::NFFAPNKNMBF* a3, ::BPACFAMJFDA* a4)
+		{
+			return ((::System::Void(*)(::PVOID, ::BDPNKGJPIPK*, ::HGKAAPMDPKF*, ::NFFAPNKNMBF*, ::BPACFAMJFDA*))((::PBYTE)hIl2Cpp + KIPLGMBHDGL_CTOR_OFFSET))(this, a1, a2, a3, a4);
+		}
+
+		::OOOOHFOLEIA* JOFHBACJNLO()
+		{
+			return ((::OOOOHFOLEIA*(*)(::PVOID))((::PBYTE)hIl2Cpp + KIPLGMBHDGL_JOFHBACJNLO_OFFSET))(this);
+		}
+
+		::System::Boolean LAKBHEFLCLG(::JPMBBGHLKGK* a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::JPMBBGHLKGK*))((::PBYTE)hIl2Cpp + KIPLGMBHDGL_LAKBHEFLCLG_OFFSET))(this, a1);
+		}
+
+		static ::System::Boolean GJLNNLJCMEA(::JPMBBGHLKGK* a1, ::EOKKIKPGOOF* a2)
+		{
+			return ((::System::Boolean(*)(::JPMBBGHLKGK*, ::EOKKIKPGOOF*))((::PBYTE)hIl2Cpp + KIPLGMBHDGL_GJLNNLJCMEA_OFFSET))(a1, a2);
+		}
+
+	};

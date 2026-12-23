@@ -4,18 +4,18 @@
 class BNBKEHDGIDK;
 namespace System { class Object; }
 
-#define BNBKEHDGIDK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2F2590)
-#define BNBKEHDGIDK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2F25D0)
-#define BNBKEHDGIDK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F2F25E0)
+#define BNBKEHDGIDK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201BC910)
+#define BNBKEHDGIDK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201BC950)
+#define BNBKEHDGIDK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x201BC960)
 
-inline static constexpr unsigned int BNBKEHDGIDK___c_TypeDefinitionIndex = 26647;
+inline static constexpr unsigned int BNBKEHDGIDK___c_TypeDefinitionIndex = 27305;
 
 	class BNBKEHDGIDK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53930);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x487B0);
 		}
 
 		static ::System::Void _cctor()

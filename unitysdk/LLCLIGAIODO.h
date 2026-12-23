@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LLCLIGAIODO_TypeDefinitionIndex = 76268;
+inline static constexpr unsigned int LLCLIGAIODO_TypeDefinitionIndex = 77512;
 
 	class LLCLIGAIODO
 	{

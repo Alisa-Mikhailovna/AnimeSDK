@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NounAtlasChangelnfoRow; }
 
-#define RPG_GAMECORE_NOUNATLASCHANGELNFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF4310)
-#define RPG_GAMECORE_NOUNATLASCHANGELNFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAF4200)
+#define RPG_GAMECORE_NOUNATLASCHANGELNFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99E920)
+#define RPG_GAMECORE_NOUNATLASCHANGELNFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F99E810)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NounAtlasChangelnfoRow_TypeDefinitionIndex = 12763;
+	inline static constexpr unsigned int NounAtlasChangelnfoRow_TypeDefinitionIndex = 13128;
 
 	class NounAtlasChangelnfoRow : public ::System::Object
 	{

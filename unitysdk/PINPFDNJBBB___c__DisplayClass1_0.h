@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class CIPCDNCKCGE;
 
-#define PINPFDNJBBB___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB9AF30)
-#define PINPFDNJBBB___C__DISPLAYCLASS1_0__GETMAP_B__0_OFFSET UNITYSDK_OFFSET(0xCB9C680)
+#define PINPFDNJBBB___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3B8280)
+#define PINPFDNJBBB___C__DISPLAYCLASS1_0__GETMAP_B__0_OFFSET UNITYSDK_OFFSET(0xD3B99E0)
 
-inline static constexpr unsigned int PINPFDNJBBB___c__DisplayClass1_0_TypeDefinitionIndex = 83541;
+inline static constexpr unsigned int PINPFDNJBBB___c__DisplayClass1_0_TypeDefinitionIndex = 85468;
 
 	class PINPFDNJBBB___c__DisplayClass1_0 : public ::System::Object
 	{

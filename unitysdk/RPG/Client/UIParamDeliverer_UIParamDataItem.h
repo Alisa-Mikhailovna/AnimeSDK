@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_UIPARAMDELIVERER_UIPARAMDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEE9E730)
+#define RPG_CLIENT_UIPARAMDELIVERER_UIPARAMDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xF88DDD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIParamDeliverer_UIParamDataItem_TypeDefinitionIndex = 71064;
+	inline static constexpr unsigned int UIParamDeliverer_UIParamDataItem_TypeDefinitionIndex = 72270;
 
 	class UIParamDeliverer_UIParamDataItem : public ::System::Object
 	{

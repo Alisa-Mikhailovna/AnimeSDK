@@ -6,13 +6,13 @@ namespace System { class String; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_EFFECT_TRANSFORMSHADERBIND_CTOR_OFFSET UNITYSDK_OFFSET(0xD739D60)
-#define RPG_CLIENT_EFFECT_TRANSFORMSHADERBIND_ONENABLE_OFFSET UNITYSDK_OFFSET(0xD739320)
-#define RPG_CLIENT_EFFECT_TRANSFORMSHADERBIND_UPDATE_OFFSET UNITYSDK_OFFSET(0xD7393F0)
+#define RPG_CLIENT_EFFECT_TRANSFORMSHADERBIND_CTOR_OFFSET UNITYSDK_OFFSET(0xE0D0D30)
+#define RPG_CLIENT_EFFECT_TRANSFORMSHADERBIND_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE0D02F0)
+#define RPG_CLIENT_EFFECT_TRANSFORMSHADERBIND_UPDATE_OFFSET UNITYSDK_OFFSET(0xE0D03C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_TransformShaderBind_TypeDefinitionIndex = 72548;
+	inline static constexpr unsigned int Effect_TransformShaderBind_TypeDefinitionIndex = 73763;
 
 	class Effect_TransformShaderBind : public ::UnityEngine::MonoBehaviour
 	{

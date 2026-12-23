@@ -4,11 +4,11 @@
 namespace RPG::Client { class PoolPropertyRecord; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_POOLPROPERTYSCRIPTABLEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A0FC0)
+#define RPG_CLIENT_POOLPROPERTYSCRIPTABLEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0xF057270)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PoolPropertyScriptableObject_TypeDefinitionIndex = 74704;
+	inline static constexpr unsigned int PoolPropertyScriptableObject_TypeDefinitionIndex = 75918;
 
 	class PoolPropertyScriptableObject : public ::UnityEngine::ScriptableObject
 	{

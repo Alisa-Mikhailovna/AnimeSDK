@@ -6,13 +6,13 @@ namespace RPG::GameCore { class SyncAnimWithBgm; }
 namespace RPG::GameCore { class SyncAnimWithBgmChapterConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SYNCANIMWITHBGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFF100)
-#define RPG_GAMECORE_SYNCANIMWITHBGM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDFF110)
-#define RPG_GAMECORE_SYNCANIMWITHBGM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDFF0D0)
+#define RPG_GAMECORE_SYNCANIMWITHBGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA8D20)
+#define RPG_GAMECORE_SYNCANIMWITHBGM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCA8D30)
+#define RPG_GAMECORE_SYNCANIMWITHBGM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCA8CF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SyncAnimWithBgm_TypeDefinitionIndex = 22802;
+	inline static constexpr unsigned int SyncAnimWithBgm_TypeDefinitionIndex = 23449;
 
 	class SyncAnimWithBgm : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_NETUTIL_HTTPRESPONSE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D033F10)
+#define MIHOYO_SDK_NETUTIL_HTTPRESPONSE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE6EC30)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NetUtil_HttpResponse_TypeDefinitionIndex = 8194;
+	inline static constexpr unsigned int NetUtil_HttpResponse_TypeDefinitionIndex = 8239;
 
 	class NetUtil_HttpResponse : public ::System::Object
 	{

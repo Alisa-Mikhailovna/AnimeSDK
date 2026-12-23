@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ITeamBuildCalculator_TypeDefinitionIndex = 70027;
+	inline static constexpr unsigned int ITeamBuildCalculator_TypeDefinitionIndex = 71229;
 
 	class ITeamBuildCalculator
 	{

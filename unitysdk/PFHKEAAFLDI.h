@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class LPHINGPIEAJ;
 
-#define PFHKEAAFLDI_HIKHHJLCDAD_OFFSET UNITYSDK_OFFSET(0xCAF25D0)
+#define PFHKEAAFLDI_HIKHHJLCDAD_OFFSET UNITYSDK_OFFSET(0xD343790)
 
-inline static constexpr unsigned int PFHKEAAFLDI_TypeDefinitionIndex = 79750;
+inline static constexpr unsigned int PFHKEAAFLDI_TypeDefinitionIndex = 81331;
 
 	class PFHKEAAFLDI : public ::System::Object
 	{

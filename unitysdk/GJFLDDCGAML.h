@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerAdditiveAnimState; }
 
-#define GJFLDDCGAML_CTOR_OFFSET UNITYSDK_OFFSET(0x169A18F0)
-#define GJFLDDCGAML_DISPOSE_OFFSET UNITYSDK_OFFSET(0x169A1900)
-#define GJFLDDCGAML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169A1940)
-#define GJFLDDCGAML_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x169A2000)
-#define GJFLDDCGAML_TICK_OFFSET UNITYSDK_OFFSET(0x169A2050)
+#define GJFLDDCGAML_CTOR_OFFSET UNITYSDK_OFFSET(0x174FB4A0)
+#define GJFLDDCGAML_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174FB4B0)
+#define GJFLDDCGAML_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174FB4F0)
+#define GJFLDDCGAML_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x174FBBE0)
+#define GJFLDDCGAML_TICK_OFFSET UNITYSDK_OFFSET(0x174FBC30)
 
-inline static constexpr unsigned int GJFLDDCGAML_TypeDefinitionIndex = 56915;
+inline static constexpr unsigned int GJFLDDCGAML_TypeDefinitionIndex = 58044;
 
 	class GJFLDDCGAML : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TriggerAdditiveAnimState* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TriggerAdditiveAnimState* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerAdditiveAnimState* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerAdditiveAnimState*))((::PBYTE)hIl2Cpp + GJFLDDCGAML_CTOR_OFFSET))(this, a1, a2);

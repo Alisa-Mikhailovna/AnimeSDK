@@ -5,31 +5,31 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CDBAB90)
-#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDBABD0)
-#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT___C__REQUESTABTESTCONFIG_B__2_0_OFFSET UNITYSDK_OFFSET(0x1CDBABE0)
-#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT___C__REQUESTABTESTCONFIG_B__2_1_OFFSET UNITYSDK_OFFSET(0x1CDBABF0)
+#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6AC0)
+#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6B00)
+#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT___C__REQUESTABTESTCONFIG_B__2_0_OFFSET UNITYSDK_OFFSET(0x1DBD6B10)
+#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT___C__REQUESTABTESTCONFIG_B__2_1_OFFSET UNITYSDK_OFFSET(0x1DBD6B20)
 
 namespace MiHoYo::SDK::Base::ABTestPlatform
 {
-	inline static constexpr unsigned int ABTestClient___c_TypeDefinitionIndex = 8865;
+	inline static constexpr unsigned int ABTestClient___c_TypeDefinitionIndex = 8972;
 
 	class ABTestClient___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__2_1()
+		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Base.ABTestPlatform", "<>c")->GetStaticField(0x52980);
+			return (::System::Func_2<::System::String*, ::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Base.ABTestPlatform", "<>c")->GetStaticField(0x3B350);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Base.ABTestPlatform", "<>c")->GetStaticField(0x52988);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Base.ABTestPlatform", "<>c")->GetStaticField(0x3B358);
 		}
 
-		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__2_0()
+		static ::System::Func_2<::System::String*, ::System::String*>** StaticGet___9__2_1()
 		{
-			return (::System::Func_2<::System::String*, ::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Base.ABTestPlatform", "<>c")->GetStaticField(0x52990);
+			return (::System::Func_2<::System::String*, ::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Base.ABTestPlatform", "<>c")->GetStaticField(0x3B360);
 		}
 
 		static ::System::Void _cctor()

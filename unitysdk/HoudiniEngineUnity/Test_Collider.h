@@ -4,13 +4,13 @@
 namespace HoudiniEngineUnity { class Test_Collider; }
 namespace UnityEngine { class Collider; }
 
-#define HOUDINIENGINEUNITY_TEST_COLLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB38EB0)
-#define HOUDINIENGINEUNITY_TEST_COLLIDER_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CB38EE0)
-#define HOUDINIENGINEUNITY_TEST_COLLIDER_ISNULL_OFFSET UNITYSDK_OFFSET(0x1CB38EC0)
+#define HOUDINIENGINEUNITY_TEST_COLLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9544E0)
+#define HOUDINIENGINEUNITY_TEST_COLLIDER_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D954510)
+#define HOUDINIENGINEUNITY_TEST_COLLIDER_ISNULL_OFFSET UNITYSDK_OFFSET(0x1D9544F0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Collider_TypeDefinitionIndex = 41694;
+	inline static constexpr unsigned int Test_Collider_TypeDefinitionIndex = 42352;
 
 	class Test_Collider : public ::System::Object
 	{

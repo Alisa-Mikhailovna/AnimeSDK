@@ -4,16 +4,16 @@
 class KAAMFILLIND;
 namespace RPG::GameCore { class DiceCombatAIEffectEvaluatorConfig_DiceAllSequence; }
 
-#define LFNDCKNBIFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8BCB10)
-#define LFNDCKNBIFL_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D8BCB20)
+#define LFNDCKNBIFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7002C0)
+#define LFNDCKNBIFL_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E7002D0)
 
-inline static constexpr unsigned int LFNDCKNBIFL_TypeDefinitionIndex = 37150;
+inline static constexpr unsigned int LFNDCKNBIFL_TypeDefinitionIndex = 37810;
 
 	class LFNDCKNBIFL : public ::PNECKGBKMEL
 	{
 	public:
-		::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DiceAllSequence* IGHAHBNLIJA; // 0x10
-		::KAAMFILLIND* EEFMDEHLLFI; // 0x18
+		::KAAMFILLIND* EEFMDEHLLFI; // 0x10
+		::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DiceAllSequence* IGHAHBNLIJA; // 0x18
 		::System::Void _ctor(::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DiceAllSequence* a1, ::KAAMFILLIND* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DiceAllSequence*, ::KAAMFILLIND*))((::PBYTE)hIl2Cpp + LFNDCKNBIFL_CTOR_OFFSET))(this, a1, a2);

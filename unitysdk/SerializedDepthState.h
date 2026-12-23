@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/Rendering/CompareFunction.h"
 #include "unitysdk/UnityEngine/Rendering/DepthState.h"
 
-#define SERIALIZEDDEPTHSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x106BE0)
-#define SERIALIZEDDEPTHSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x106C40)
+#define SERIALIZEDDEPTHSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x10CAF0)
+#define SERIALIZEDDEPTHSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x10CB50)
 
-inline static constexpr unsigned int SerializedDepthState_TypeDefinitionIndex = 48446;
+inline static constexpr unsigned int SerializedDepthState_TypeDefinitionIndex = 49292;
 
 	struct alignas(4) SerializedDepthState
 	{

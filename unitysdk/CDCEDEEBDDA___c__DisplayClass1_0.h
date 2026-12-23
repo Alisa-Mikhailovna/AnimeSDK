@@ -5,17 +5,17 @@ class CDCEDEEBDDA;
 class HEJJDLPNKMH;
 namespace RPG::Client { class GridFightRole; }
 
-#define CDCEDEEBDDA___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD0CAB70)
-#define CDCEDEEBDDA___C__DISPLAYCLASS1_0___GETISACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0xD0CAC10)
-#define CDCEDEEBDDA___C__DISPLAYCLASS1_0___GETISACTIVE_B__1_OFFSET UNITYSDK_OFFSET(0xD0CAD40)
+#define CDCEDEEBDDA___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAE5840)
+#define CDCEDEEBDDA___C__DISPLAYCLASS1_0___GETISACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0xDAE58E0)
+#define CDCEDEEBDDA___C__DISPLAYCLASS1_0___GETISACTIVE_B__1_OFFSET UNITYSDK_OFFSET(0xDAE5A10)
 
-inline static constexpr unsigned int CDCEDEEBDDA___c__DisplayClass1_0_TypeDefinitionIndex = 67396;
+inline static constexpr unsigned int CDCEDEEBDDA___c__DisplayClass1_0_TypeDefinitionIndex = 68588;
 
 	class CDCEDEEBDDA___c__DisplayClass1_0 : public ::System::Object
 	{
 	public:
-		::CDCEDEEBDDA* __4__this; // 0x10
-		::HEJJDLPNKMH* teamRepository; // 0x18
+		::HEJJDLPNKMH* teamRepository; // 0x10
+		::CDCEDEEBDDA* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CDCEDEEBDDA___C__DISPLAYCLASS1_0_CTOR_OFFSET))(this);

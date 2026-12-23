@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerEffectListOnCharacter; }
 
-#define BDCKMOCKDEJ_CTOR_OFFSET UNITYSDK_OFFSET(0x170B3EE0)
-#define BDCKMOCKDEJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170B3F10)
+#define BDCKMOCKDEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBB1E450)
+#define BDCKMOCKDEJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB1E480)
 
-inline static constexpr unsigned int BDCKMOCKDEJ_TypeDefinitionIndex = 60049;
+inline static constexpr unsigned int BDCKMOCKDEJ_TypeDefinitionIndex = 61185;
 
 	class BDCKMOCKDEJ
 	{

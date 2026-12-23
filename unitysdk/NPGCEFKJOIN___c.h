@@ -4,18 +4,18 @@
 class NPGCEFKJOIN;
 namespace System { class Object; }
 
-#define NPGCEFKJOIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F08CC20)
-#define NPGCEFKJOIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F08CC60)
-#define NPGCEFKJOIN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F08CC70)
+#define NPGCEFKJOIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF51AA0)
+#define NPGCEFKJOIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF51AE0)
+#define NPGCEFKJOIN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FF51AF0)
 
-inline static constexpr unsigned int NPGCEFKJOIN___c_TypeDefinitionIndex = 29313;
+inline static constexpr unsigned int NPGCEFKJOIN___c_TypeDefinitionIndex = 30073;
 
 	class NPGCEFKJOIN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72DB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60240);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareRotatableRegionLoadingState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HCHHIKDEDMK_CTOR_OFFSET UNITYSDK_OFFSET(0x16B614C0)
-#define HCHHIKDEDMK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16B614F0)
+#define HCHHIKDEDMK_CTOR_OFFSET UNITYSDK_OFFSET(0x176CAC40)
+#define HCHHIKDEDMK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x176CAC70)
 
-inline static constexpr unsigned int HCHHIKDEDMK_TypeDefinitionIndex = 54155;
+inline static constexpr unsigned int HCHHIKDEDMK_TypeDefinitionIndex = 55284;
 
 	class HCHHIKDEDMK
 	{

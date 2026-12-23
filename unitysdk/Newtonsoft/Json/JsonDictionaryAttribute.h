@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Newtonsoft/Json/JsonContainerAttribute.h"
 
-#define NEWTONSOFT_JSON_JSONDICTIONARYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D51E5D0)
+#define NEWTONSOFT_JSON_JSONDICTIONARYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E35D740)
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonDictionaryAttribute_TypeDefinitionIndex = 9595;
+	inline static constexpr unsigned int JsonDictionaryAttribute_TypeDefinitionIndex = 9724;
 
 	class JsonDictionaryAttribute : public ::Newtonsoft::Json::JsonContainerAttribute
 	{

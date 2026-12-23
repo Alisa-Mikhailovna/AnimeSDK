@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/SpritePackingRotation.h"
 
-#define SPINE_UNITY_SPINESPRITEATLASASSET_SAVEDREGIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE4670)
+#define SPINE_UNITY_SPINESPRITEATLASASSET_SAVEDREGIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x20EDFBE0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SpineSpriteAtlasAsset_SavedRegionInfo_TypeDefinitionIndex = 46087;
+	inline static constexpr unsigned int SpineSpriteAtlasAsset_SavedRegionInfo_TypeDefinitionIndex = 46915;
 
 	class SpineSpriteAtlasAsset_SavedRegionInfo : public ::System::Object
 	{

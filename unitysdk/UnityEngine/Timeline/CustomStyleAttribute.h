@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define UNITYENGINE_TIMELINE_CUSTOMSTYLEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2063A7E0)
+#define UNITYENGINE_TIMELINE_CUSTOMSTYLEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x215320A0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int CustomStyleAttribute_TypeDefinitionIndex = 39795;
+	inline static constexpr unsigned int CustomStyleAttribute_TypeDefinitionIndex = 40454;
 
 	class CustomStyleAttribute : public ::System::Attribute
 	{

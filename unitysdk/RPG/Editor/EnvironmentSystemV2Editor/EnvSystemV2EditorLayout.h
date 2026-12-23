@@ -6,12 +6,12 @@ namespace RPG::Editor::EnvironmentSystemV2Editor { class EnvSystemV2EditorLayout
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_EDITOR_ENVIRONMENTSYSTEMV2EDITOR_ENVSYSTEMV2EDITORLAYOUT_CTOR_OFFSET UNITYSDK_OFFSET(0xEF69F30)
-#define RPG_EDITOR_ENVIRONMENTSYSTEMV2EDITOR_ENVSYSTEMV2EDITORLAYOUT_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xEF69F20)
+#define RPG_EDITOR_ENVIRONMENTSYSTEMV2EDITOR_ENVSYSTEMV2EDITORLAYOUT_CTOR_OFFSET UNITYSDK_OFFSET(0xF9613B0)
+#define RPG_EDITOR_ENVIRONMENTSYSTEMV2EDITOR_ENVSYSTEMV2EDITORLAYOUT_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xF9613A0)
 
 namespace RPG::Editor::EnvironmentSystemV2Editor
 {
-	inline static constexpr unsigned int EnvSystemV2EditorLayout_TypeDefinitionIndex = 53185;
+	inline static constexpr unsigned int EnvSystemV2EditorLayout_TypeDefinitionIndex = 54298;
 
 	class EnvSystemV2EditorLayout : public ::UnityEngine::ScriptableObject
 	{

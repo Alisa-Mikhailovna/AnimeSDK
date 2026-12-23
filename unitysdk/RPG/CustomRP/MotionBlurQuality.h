@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MotionBlurQuality_TypeDefinitionIndex = 38758;
+	inline static constexpr unsigned int MotionBlurQuality_TypeDefinitionIndex = 39418;
 
 	enum class MotionBlurQuality : ::System::Int32
 	{

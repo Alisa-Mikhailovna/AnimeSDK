@@ -4,9 +4,9 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define GEHHDAPGKFG_BJFCPHAFOCE_OFFSET UNITYSDK_OFFSET(0x1690EEE0)
+#define GEHHDAPGKFG_BJFCPHAFOCE_OFFSET UNITYSDK_OFFSET(0x1745E6A0)
 
-inline static constexpr unsigned int GEHHDAPGKFG_TypeDefinitionIndex = 50227;
+inline static constexpr unsigned int GEHHDAPGKFG_TypeDefinitionIndex = 51084;
 
 	class GEHHDAPGKFG : public ::System::Object
 	{

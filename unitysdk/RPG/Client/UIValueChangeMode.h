@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIValueChangeMode_TypeDefinitionIndex = 71070;
+	inline static constexpr unsigned int UIValueChangeMode_TypeDefinitionIndex = 72276;
 
 	enum class UIValueChangeMode : ::System::Int32
 	{

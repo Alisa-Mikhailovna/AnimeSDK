@@ -4,7 +4,7 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-inline static constexpr unsigned int JCDJJEDDIMP_TransitionRule_1___c_TypeDefinitionIndex = 66140;
+inline static constexpr unsigned int JCDJJEDDIMP_TransitionRule_1___c_TypeDefinitionIndex = 67328;
 
 	template <typename T>
 	class JCDJJEDDIMP_TransitionRule_1___c : public ::System::Object

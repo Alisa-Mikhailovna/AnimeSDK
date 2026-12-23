@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HHDDFBJLHDM;
 
-#define CAMAJOHGKPC_CTOR_OFFSET UNITYSDK_OFFSET(0xCDF4E50)
+#define CAMAJOHGKPC_CTOR_OFFSET UNITYSDK_OFFSET(0xD53DB90)
 
-inline static constexpr unsigned int CAMAJOHGKPC_TypeDefinitionIndex = 83878;
+inline static constexpr unsigned int CAMAJOHGKPC_TypeDefinitionIndex = 85805;
 
 	class CAMAJOHGKPC : public ::System::Object
 	{

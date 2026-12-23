@@ -7,12 +7,12 @@ namespace RPG::GameCore { class AnimationZone; }
 namespace RPG::GameCore { class AnimatorStateGroupZoneDescConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ANIMATORSTATEGROUPZONEDESCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E615020)
-#define RPG_GAMECORE_ANIMATORSTATEGROUPZONEDESCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E614EA0)
+#define RPG_GAMECORE_ANIMATORSTATEGROUPZONEDESCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AFA50)
+#define RPG_GAMECORE_ANIMATORSTATEGROUPZONEDESCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4AF8D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimatorStateGroupZoneDescConfig_TypeDefinitionIndex = 16491;
+	inline static constexpr unsigned int AnimatorStateGroupZoneDescConfig_TypeDefinitionIndex = 16922;
 
 	class AnimatorStateGroupZoneDescConfig : public ::RPG::GameCore::JsonConfig
 	{

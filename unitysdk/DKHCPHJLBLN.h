@@ -8,83 +8,83 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace System::Reflection { class Assembly; }
 
-#define DKHCPHJLBLN_CCTOR_OFFSET UNITYSDK_OFFSET(0xFFE5860)
-#define DKHCPHJLBLN_DKIIGLAIMNL_OFFSET UNITYSDK_OFFSET(0xFFE3CA0)
-#define DKHCPHJLBLN_HMEBFMPPIEB_OFFSET UNITYSDK_OFFSET(0xFFE4DC0)
-#define DKHCPHJLBLN_IKBGDHPPDLH_OFFSET UNITYSDK_OFFSET(0xFFE2560)
-#define DKHCPHJLBLN_JNACBACPDEM_OFFSET UNITYSDK_OFFSET(0xFFE54F0)
-#define DKHCPHJLBLN_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xFFE5430)
-#define DKHCPHJLBLN_LLFPEANIJIC_OFFSET UNITYSDK_OFFSET(0xFFE4620)
-#define DKHCPHJLBLN_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0xFFE55B0)
-#define DKHCPHJLBLN_NDLJJFBNEAP_OFFSET UNITYSDK_OFFSET(0xFFE23C0)
-#define DKHCPHJLBLN_OBOJEIPJBBJ_OFFSET UNITYSDK_OFFSET(0xFFE2C80)
-#define DKHCPHJLBLN_OKCFAOIMOKA_OFFSET UNITYSDK_OFFSET(0xFFE2220)
-#define DKHCPHJLBLN_OLFFELAAEFF_OFFSET UNITYSDK_OFFSET(0xFFE2A00)
-#define DKHCPHJLBLN_PPBEHEGLOPD_OFFSET UNITYSDK_OFFSET(0xFFE1F50)
+#define DKHCPHJLBLN_CCTOR_OFFSET UNITYSDK_OFFSET(0x11054120)
+#define DKHCPHJLBLN_DKIIGLAIMNL_OFFSET UNITYSDK_OFFSET(0x11052560)
+#define DKHCPHJLBLN_HMEBFMPPIEB_OFFSET UNITYSDK_OFFSET(0x11053680)
+#define DKHCPHJLBLN_IKBGDHPPDLH_OFFSET UNITYSDK_OFFSET(0x11050E20)
+#define DKHCPHJLBLN_JNACBACPDEM_OFFSET UNITYSDK_OFFSET(0x11053DB0)
+#define DKHCPHJLBLN_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x11053CF0)
+#define DKHCPHJLBLN_LLFPEANIJIC_OFFSET UNITYSDK_OFFSET(0x11052EE0)
+#define DKHCPHJLBLN_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0x11053E70)
+#define DKHCPHJLBLN_NDLJJFBNEAP_OFFSET UNITYSDK_OFFSET(0x11050C80)
+#define DKHCPHJLBLN_OBOJEIPJBBJ_OFFSET UNITYSDK_OFFSET(0x11051540)
+#define DKHCPHJLBLN_OKCFAOIMOKA_OFFSET UNITYSDK_OFFSET(0x11050AE0)
+#define DKHCPHJLBLN_OLFFELAAEFF_OFFSET UNITYSDK_OFFSET(0x110512C0)
+#define DKHCPHJLBLN_PPBEHEGLOPD_OFFSET UNITYSDK_OFFSET(0x11050810)
 
-inline static constexpr unsigned int DKHCPHJLBLN_TypeDefinitionIndex = 85170;
+inline static constexpr unsigned int DKHCPHJLBLN_TypeDefinitionIndex = 88529;
 
 	class DKHCPHJLBLN : public ::System::Object
 	{
 	public:
-		static ::System::Reflection::Assembly** StaticGet_GKGJBCHOPIB()
+		static ::System::Reflection::Assembly** StaticGet_IMONHFNMCPD()
 		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68000);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_MBKJECMNENK()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68008);
-		}
-
-		static ::System::Reflection::Assembly** StaticGet_ONIKFMCJHDA()
-		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68010);
-		}
-
-		static ::System::Reflection::Assembly** StaticGet_JGCCKBDNOIJ()
-		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68018);
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC50);
 		}
 
 		static ::System::Reflection::Assembly** StaticGet_OLENABBNMEN()
 		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68020);
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC58);
 		}
 
-		static ::System::Reflection::Assembly** StaticGet_IMONHFNMCPD()
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_MBKJECMNENK()
 		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68028);
-		}
-
-		static ::System::Reflection::Assembly** StaticGet_ONHAHIEIHNB()
-		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68030);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC60);
 		}
 
 		static ::System::Reflection::Assembly** StaticGet_KKCCIOFNPDH()
 		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68038);
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC68);
+		}
+
+		static ::System::Reflection::Assembly** StaticGet_ONHAHIEIHNB()
+		{
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC70);
 		}
 
 		static ::System::Reflection::Assembly** StaticGet_KAELENPNIIN()
 		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68040);
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC78);
 		}
 
 		static ::System::Reflection::Assembly** StaticGet_MPPLBHPHKHP()
 		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68048);
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC80);
 		}
 
 		static ::System::Reflection::Assembly** StaticGet_EMOJAPPLEBK()
 		{
-			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x68050);
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC88);
+		}
+
+		static ::System::Reflection::Assembly** StaticGet_GKGJBCHOPIB()
+		{
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC90);
+		}
+
+		static ::System::Reflection::Assembly** StaticGet_ONIKFMCJHDA()
+		{
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3EC98);
+		}
+
+		static ::System::Reflection::Assembly** StaticGet_JGCCKBDNOIJ()
+		{
+			return (::System::Reflection::Assembly**)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x3ECA0);
 		}
 
 		static ::System::Char* StaticGet_APIDJJBCJEM()
 		{
-			return (::System::Char*)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0x14E70);
+			return (::System::Char*)UnitySDK::FromName("", "DKHCPHJLBLN")->GetStaticField(0xE940);
 		}
 
 		static ::System::Void _cctor()

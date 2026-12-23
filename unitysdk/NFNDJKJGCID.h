@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NFNDJKJGCID_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB18310)
+#define NFNDJKJGCID_CTOR_OFFSET UNITYSDK_OFFSET(0x1E96AA80)
 
-inline static constexpr unsigned int NFNDJKJGCID_TypeDefinitionIndex = 43245;
+inline static constexpr unsigned int NFNDJKJGCID_TypeDefinitionIndex = 43893;
 
 	class NFNDJKJGCID : public ::System::Object
 	{

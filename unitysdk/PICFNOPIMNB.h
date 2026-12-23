@@ -13,21 +13,21 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::ObjectModel { template <typename T> class ReadOnlyCollection_1; }
 
-#define PICFNOPIMNB_CTOR_OFFSET UNITYSDK_OFFSET(0xCB834A0)
-#define PICFNOPIMNB_GJEIOECKMBI_OFFSET UNITYSDK_OFFSET(0xCB838F0)
-#define PICFNOPIMNB_MBEGPPKOMIH_OFFSET UNITYSDK_OFFSET(0xCB83B90)
-#define PICFNOPIMNB_MCMLNIHFEIP_OFFSET UNITYSDK_OFFSET(0xCB83C10)
-#define PICFNOPIMNB_NOEJDCJIDND_OFFSET UNITYSDK_OFFSET(0xCB84350)
-#define PICFNOPIMNB_ODGBJHIDJKD_OFFSET UNITYSDK_OFFSET(0xCB83560)
+#define PICFNOPIMNB_CTOR_OFFSET UNITYSDK_OFFSET(0xD3A0500)
+#define PICFNOPIMNB_GJEIOECKMBI_OFFSET UNITYSDK_OFFSET(0xD3A0950)
+#define PICFNOPIMNB_MBEGPPKOMIH_OFFSET UNITYSDK_OFFSET(0xD3A0BF0)
+#define PICFNOPIMNB_MCMLNIHFEIP_OFFSET UNITYSDK_OFFSET(0xD3A0C70)
+#define PICFNOPIMNB_NOEJDCJIDND_OFFSET UNITYSDK_OFFSET(0xD3A13B0)
+#define PICFNOPIMNB_ODGBJHIDJKD_OFFSET UNITYSDK_OFFSET(0xD3A05C0)
 
-inline static constexpr unsigned int PICFNOPIMNB_TypeDefinitionIndex = 53028;
+inline static constexpr unsigned int PICFNOPIMNB_TypeDefinitionIndex = 54140;
 
 	class PICFNOPIMNB : public ::System::Object
 	{
 	public:
-		::System::Func_2<::RPG::GameCore::ConditionParam*, ::System::Boolean>* HLKLBKNLFFO; // 0x10
-		::System::Func_2<::OIPMNNAHIFP, ::System::Nullable_1<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData>>* FDNAPGPNDFB; // 0x18
-		::NNDKMMANHEA* JDANNEMAPJK; // 0x20
+		::NNDKMMANHEA* JDANNEMAPJK; // 0x10
+		::System::Func_2<::RPG::GameCore::ConditionParam*, ::System::Boolean>* HLKLBKNLFFO; // 0x18
+		::System::Func_2<::OIPMNNAHIFP, ::System::Nullable_1<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData>>* FDNAPGPNDFB; // 0x20
 		::System::Void _ctor(::NNDKMMANHEA* a1, ::System::Func_2<::RPG::GameCore::ConditionParam*, ::System::Boolean>* a2, ::System::Func_2<::OIPMNNAHIFP, ::System::Nullable_1<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData>>* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::NNDKMMANHEA*, ::System::Func_2<::RPG::GameCore::ConditionParam*, ::System::Boolean>*, ::System::Func_2<::OIPMNNAHIFP, ::System::Nullable_1<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData>>*))((::PBYTE)hIl2Cpp + PICFNOPIMNB_CTOR_OFFSET))(this, a1, a2, a3);

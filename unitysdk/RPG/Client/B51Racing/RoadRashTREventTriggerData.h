@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_B51RACING_ROADRASHTREVENTTRIGGERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD131F30)
+#define RPG_CLIENT_B51RACING_ROADRASHTREVENTTRIGGERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD9D2540)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int RoadRashTREventTriggerData_TypeDefinitionIndex = 84463;
+	inline static constexpr unsigned int RoadRashTREventTriggerData_TypeDefinitionIndex = 87135;
 
 	class RoadRashTREventTriggerData : public ::System::Object
 	{

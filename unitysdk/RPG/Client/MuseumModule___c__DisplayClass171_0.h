@@ -5,12 +5,12 @@ namespace RPG::Client { class MuseumModule; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_MUSEUMMODULE___C__DISPLAYCLASS171_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE395840)
-#define RPG_CLIENT_MUSEUMMODULE___C__DISPLAYCLASS171_0___REFRESHSTAFFAVAILABLE_B__0_OFFSET UNITYSDK_OFFSET(0xE3979D0)
+#define RPG_CLIENT_MUSEUMMODULE___C__DISPLAYCLASS171_0_CTOR_OFFSET UNITYSDK_OFFSET(0xED09740)
+#define RPG_CLIENT_MUSEUMMODULE___C__DISPLAYCLASS171_0___REFRESHSTAFFAVAILABLE_B__0_OFFSET UNITYSDK_OFFSET(0xED0B880)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MuseumModule___c__DisplayClass171_0_TypeDefinitionIndex = 68271;
+	inline static constexpr unsigned int MuseumModule___c__DisplayClass171_0_TypeDefinitionIndex = 69463;
 
 	class MuseumModule___c__DisplayClass171_0 : public ::System::Object
 	{

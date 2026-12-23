@@ -6,7 +6,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int NishastagaTriggerV2_FBOPGOCEPNA_TypeDefinitionIndex = 81739;
+	inline static constexpr unsigned int NishastagaTriggerV2_FBOPGOCEPNA_TypeDefinitionIndex = 83644;
 
 	struct alignas(8) NishastagaTriggerV2_FBOPGOCEPNA
 	{

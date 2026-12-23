@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_MONOEFFECTPLUGINDIALOGRENDERER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE247940)
-#define RPG_CLIENT_MONOEFFECTPLUGINDIALOGRENDERER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE247980)
-#define RPG_CLIENT_MONOEFFECTPLUGINDIALOGRENDERER___C__GET_DIALOGTARGETRENDERERS_B__27_0_OFFSET UNITYSDK_OFFSET(0xE247990)
+#define RPG_CLIENT_MONOEFFECTPLUGINDIALOGRENDERER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEBFBE60)
+#define RPG_CLIENT_MONOEFFECTPLUGINDIALOGRENDERER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEBFBEA0)
+#define RPG_CLIENT_MONOEFFECTPLUGINDIALOGRENDERER___C__GET_DIALOGTARGETRENDERERS_B__27_0_OFFSET UNITYSDK_OFFSET(0xEBFBEB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginDialogRenderer___c_TypeDefinitionIndex = 71955;
+	inline static constexpr unsigned int MonoEffectPluginDialogRenderer___c_TypeDefinitionIndex = 73168;
 
 	class MonoEffectPluginDialogRenderer___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5BC20);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E020);
 		}
 
 		static ::System::Func_2<::UnityEngine::Renderer*, ::System::Boolean>** StaticGet___9__27_0()
 		{
-			return (::System::Func_2<::UnityEngine::Renderer*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5BC28);
+			return (::System::Func_2<::UnityEngine::Renderer*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E028);
 		}
 
 		static ::System::Void _cctor()

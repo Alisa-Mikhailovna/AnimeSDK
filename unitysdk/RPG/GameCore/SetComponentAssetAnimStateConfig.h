@@ -6,12 +6,12 @@ namespace RPG::GameCore { class SetComponentAssetAnimParameterConfig; }
 namespace RPG::GameCore { class SetComponentAssetAnimStateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETCOMPONENTASSETANIMSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECAF440)
-#define RPG_GAMECORE_SETCOMPONENTASSETANIMSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECAF2E0)
+#define RPG_GAMECORE_SETCOMPONENTASSETANIMSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB56AC0)
+#define RPG_GAMECORE_SETCOMPONENTASSETANIMSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB56960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetComponentAssetAnimStateConfig_TypeDefinitionIndex = 23235;
+	inline static constexpr unsigned int SetComponentAssetAnimStateConfig_TypeDefinitionIndex = 23883;
 
 	class SetComponentAssetAnimStateConfig : public ::RPG::GameCore::JsonConfig
 	{

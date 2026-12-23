@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ChimeraBattleBaseEvaluator; }
 namespace RPG::GameCore { class ChimeraSetAnimatorParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERASETANIMATORPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A9670)
-#define RPG_GAMECORE_CHIMERASETANIMATORPARAM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7A9680)
-#define RPG_GAMECORE_CHIMERASETANIMATORPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7BE4E0)
+#define RPG_GAMECORE_CHIMERASETANIMATORPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66D180)
+#define RPG_GAMECORE_CHIMERASETANIMATORPARAM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F66D190)
+#define RPG_GAMECORE_CHIMERASETANIMATORPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F66D130)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraSetAnimatorParam_TypeDefinitionIndex = 16029;
+	inline static constexpr unsigned int ChimeraSetAnimatorParam_TypeDefinitionIndex = 16399;
 
 	class ChimeraSetAnimatorParam : public ::RPG::GameCore::ChimeraAbilityProgressBase
 	{

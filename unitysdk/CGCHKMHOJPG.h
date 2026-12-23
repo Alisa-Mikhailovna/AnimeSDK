@@ -3,10 +3,10 @@
 class GKDCKOPGIBN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGCHKMHOJPG_CTOR_OFFSET UNITYSDK_OFFSET(0xD633710)
-#define CGCHKMHOJPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD633740)
+#define CGCHKMHOJPG_CTOR_OFFSET UNITYSDK_OFFSET(0xE025D60)
+#define CGCHKMHOJPG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE025D90)
 
-inline static constexpr unsigned int CGCHKMHOJPG_TypeDefinitionIndex = 59379;
+inline static constexpr unsigned int CGCHKMHOJPG_TypeDefinitionIndex = 60513;
 
 	class CGCHKMHOJPG
 	{

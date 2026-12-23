@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RedDotGroupType_TypeDefinitionIndex = 25314;
+	inline static constexpr unsigned int RedDotGroupType_TypeDefinitionIndex = 25971;
 
 	enum class RedDotGroupType : ::System::Int32
 	{

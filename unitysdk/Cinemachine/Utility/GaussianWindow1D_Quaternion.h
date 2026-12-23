@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Quaternion.h"
 
-#define CINEMACHINE_UTILITY_GAUSSIANWINDOW1D_QUATERNION_COMPUTE_OFFSET UNITYSDK_OFFSET(0x174F5620)
-#define CINEMACHINE_UTILITY_GAUSSIANWINDOW1D_QUATERNION_CTOR_OFFSET UNITYSDK_OFFSET(0x174F55D0)
+#define CINEMACHINE_UTILITY_GAUSSIANWINDOW1D_QUATERNION_COMPUTE_OFFSET UNITYSDK_OFFSET(0x17DEF640)
+#define CINEMACHINE_UTILITY_GAUSSIANWINDOW1D_QUATERNION_CTOR_OFFSET UNITYSDK_OFFSET(0x17DEF5F0)
 
 namespace Cinemachine::Utility
 {
-	inline static constexpr unsigned int GaussianWindow1D_Quaternion_TypeDefinitionIndex = 40819;
+	inline static constexpr unsigned int GaussianWindow1D_Quaternion_TypeDefinitionIndex = 41478;
 
 	class GaussianWindow1D_Quaternion
 	{

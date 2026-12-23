@@ -6,15 +6,15 @@ namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xECF7F90)
-#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xECF7F70)
-#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_DESPAWNED_OFFSET UNITYSDK_OFFSET(0xECF7ED0)
-#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_HIGHLIGHTALL_OFFSET UNITYSDK_OFFSET(0xECF7F20)
-#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_SPAWNED_OFFSET UNITYSDK_OFFSET(0xECF7E80)
+#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_CCTOR_OFFSET UNITYSDK_OFFSET(0xF6F0670)
+#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF6F0650)
+#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_DESPAWNED_OFFSET UNITYSDK_OFFSET(0xF6F05B0)
+#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_HIGHLIGHTALL_OFFSET UNITYSDK_OFFSET(0xF6F0600)
+#define RPG_CLIENT_TIMESPACECRISSCROSSADDITIONSMONOPLUGIN_SPAWNED_OFFSET UNITYSDK_OFFSET(0xF6F0560)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeSpaceCrisscrossAdditionsMonoPlugin_TypeDefinitionIndex = 72164;
+	inline static constexpr unsigned int TimeSpaceCrisscrossAdditionsMonoPlugin_TypeDefinitionIndex = 73377;
 
 	class TimeSpaceCrisscrossAdditionsMonoPlugin
 	{
@@ -37,12 +37,12 @@ namespace RPG::Client
 		::RPG::Client::TSCMaterialReferenceCache* TSCMatRefCache; // 0x80
 		static ::System::Int32* StaticGet_MBPOIKBMIMJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TimeSpaceCrisscrossAdditionsMonoPlugin")->GetStaticField(0x83B0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TimeSpaceCrisscrossAdditionsMonoPlugin")->GetStaticField(0x8F30);
 		}
 
 		static ::System::Int32* StaticGet_FLGFKKKBIDE()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TimeSpaceCrisscrossAdditionsMonoPlugin")->GetStaticField(0x83B4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TimeSpaceCrisscrossAdditionsMonoPlugin")->GetStaticField(0x8F34);
 		}
 
 		::System::Void _ctor()

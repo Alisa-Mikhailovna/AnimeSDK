@@ -3,7 +3,7 @@
 #include "unitysdk/DCHICFMEANN.h"
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-inline static constexpr unsigned int DMCPMMBEDOL_TypeDefinitionIndex = 76879;
+inline static constexpr unsigned int DMCPMMBEDOL_TypeDefinitionIndex = 78123;
 
 	struct alignas(8) DMCPMMBEDOL
 	{

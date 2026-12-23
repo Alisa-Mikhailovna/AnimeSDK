@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ActivityRaidOrderRow; }
 namespace RPG::GameCore { class GoodsClass; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYRAIDORDERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E58A5C0)
-#define RPG_GAMECORE_ACTIVITYRAIDORDERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E58A350)
+#define RPG_GAMECORE_ACTIVITYRAIDORDERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F424FC0)
+#define RPG_GAMECORE_ACTIVITYRAIDORDERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F424D50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityRaidOrderRow_TypeDefinitionIndex = 12709;
+	inline static constexpr unsigned int ActivityRaidOrderRow_TypeDefinitionIndex = 13074;
 
 	class ActivityRaidOrderRow : public ::System::Object
 	{
@@ -20,8 +20,8 @@ namespace RPG::GameCore
 		::System::String* OrderTips; // 0x18
 		::Il2CppArray<::System::UInt32>* OrderTipsTime; // 0x20
 		::Il2CppArray<::System::UInt32>* OrderGoodList; // 0x28
-		::System::UInt32 OrderShip; // 0x30
-		::System::UInt32 OrderID; // 0x34
+		::System::UInt32 OrderID; // 0x30
+		::System::UInt32 OrderShip; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYRAIDORDERROW_CTOR_OFFSET))(this);

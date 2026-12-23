@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EOOHBIKEDMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC254E0)
+#define EOOHBIKEDMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA95EB0)
 
-inline static constexpr unsigned int EOOHBIKEDMH_TypeDefinitionIndex = 44750;
+inline static constexpr unsigned int EOOHBIKEDMH_TypeDefinitionIndex = 45447;
 
 	class EOOHBIKEDMH : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/FeverStyle.h"
 #include "unitysdk/System/Object.h"
 
-#define HAGPOGEIBBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC79140)
+#define HAGPOGEIBBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEA100)
 
-inline static constexpr unsigned int HAGPOGEIBBJ_TypeDefinitionIndex = 44733;
+inline static constexpr unsigned int HAGPOGEIBBJ_TypeDefinitionIndex = 45430;
 
 	class HAGPOGEIBBJ : public ::System::Object
 	{

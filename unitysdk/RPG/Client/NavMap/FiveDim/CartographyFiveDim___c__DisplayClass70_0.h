@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class APAHPCEMFND;
 
-#define RPG_CLIENT_NAVMAP_FIVEDIM_CARTOGRAPHYFIVEDIM___C__DISPLAYCLASS70_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE3D5DC0)
-#define RPG_CLIENT_NAVMAP_FIVEDIM_CARTOGRAPHYFIVEDIM___C__DISPLAYCLASS70_0__GETLEVELINSTANCE_B__0_OFFSET UNITYSDK_OFFSET(0xE3D5F90)
+#define RPG_CLIENT_NAVMAP_FIVEDIM_CARTOGRAPHYFIVEDIM___C__DISPLAYCLASS70_0_CTOR_OFFSET UNITYSDK_OFFSET(0xED8BA90)
+#define RPG_CLIENT_NAVMAP_FIVEDIM_CARTOGRAPHYFIVEDIM___C__DISPLAYCLASS70_0__GETLEVELINSTANCE_B__0_OFFSET UNITYSDK_OFFSET(0xED8BC60)
 
 namespace RPG::Client::NavMap::FiveDim
 {
-	inline static constexpr unsigned int CartographyFiveDim___c__DisplayClass70_0_TypeDefinitionIndex = 76798;
+	inline static constexpr unsigned int CartographyFiveDim___c__DisplayClass70_0_TypeDefinitionIndex = 78042;
 
 	class CartographyFiveDim___c__DisplayClass70_0 : public ::System::Object
 	{

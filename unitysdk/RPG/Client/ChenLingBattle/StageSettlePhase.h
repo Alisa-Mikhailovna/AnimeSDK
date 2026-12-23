@@ -8,21 +8,21 @@ namespace RPG::Client::Promises { class IPromise; }
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_CTOR_OFFSET UNITYSDK_OFFSET(0xD3CE250)
-#define RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_ONENTER_OFFSET UNITYSDK_OFFSET(0xD3CE260)
-#define RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_ONLEAVE_OFFSET UNITYSDK_OFFSET(0xD3CE980)
-#define RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_SWITCHTOPREPAREEDIT_OFFSET UNITYSDK_OFFSET(0xD3CEB50)
+#define RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_CTOR_OFFSET UNITYSDK_OFFSET(0xDCBB040)
+#define RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_ONENTER_OFFSET UNITYSDK_OFFSET(0xDCBB050)
+#define RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_ONLEAVE_OFFSET UNITYSDK_OFFSET(0xDCBB770)
+#define RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_SWITCHTOPREPAREEDIT_OFFSET UNITYSDK_OFFSET(0xDCBB940)
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int StageSettlePhase_TypeDefinitionIndex = 78658;
+	inline static constexpr unsigned int StageSettlePhase_TypeDefinitionIndex = 79903;
 
 	class StageSettlePhase : public ::RPG::Client::ChenLingBattle::GamePhase
 	{
 	public:
 		::RPG::Client::LuaUIGameFlowContext* _StageSettlePage; // 0x18
-		::RPG::Client::LuaUIGameFlowContext* _RoundSettlePage; // 0x20
-		::RPG::Client::StageSettleInfo* _StageSettleInfo; // 0x28
+		::RPG::Client::StageSettleInfo* _StageSettleInfo; // 0x20
+		::RPG::Client::LuaUIGameFlowContext* _RoundSettlePage; // 0x28
 		::System::Void _ctor(::GOCODBMFHPH* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::GOCODBMFHPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHENLINGBATTLE_STAGESETTLEPHASE_CTOR_OFFSET))(this, a1);

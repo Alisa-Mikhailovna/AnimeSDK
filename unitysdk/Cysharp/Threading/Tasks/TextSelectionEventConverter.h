@@ -4,13 +4,13 @@ namespace System { class String; }
 namespace UnityEngine::Events { template <typename T1, typename T2, typename T3> class UnityAction_3; }
 namespace UnityEngine::Events { template <typename T1, typename T2, typename T3> class UnityEvent_3; }
 
-#define CYSHARP_THREADING_TASKS_TEXTSELECTIONEVENTCONVERTER_CTOR_OFFSET UNITYSDK_OFFSET(0x203D7080)
-#define CYSHARP_THREADING_TASKS_TEXTSELECTIONEVENTCONVERTER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x203D71B0)
-#define CYSHARP_THREADING_TASKS_TEXTSELECTIONEVENTCONVERTER_INVOKECORE_OFFSET UNITYSDK_OFFSET(0x203D7150)
+#define CYSHARP_THREADING_TASKS_TEXTSELECTIONEVENTCONVERTER_CTOR_OFFSET UNITYSDK_OFFSET(0x212D0280)
+#define CYSHARP_THREADING_TASKS_TEXTSELECTIONEVENTCONVERTER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x212D03B0)
+#define CYSHARP_THREADING_TASKS_TEXTSELECTIONEVENTCONVERTER_INVOKECORE_OFFSET UNITYSDK_OFFSET(0x212D0350)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int TextSelectionEventConverter_TypeDefinitionIndex = 39409;
+	inline static constexpr unsigned int TextSelectionEventConverter_TypeDefinitionIndex = 40068;
 
 	class TextSelectionEventConverter
 	{

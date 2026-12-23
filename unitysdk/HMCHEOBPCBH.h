@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/EntityDestroyWaitReason.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define HMCHEOBPCBH_EQUALS_OFFSET UNITYSDK_OFFSET(0x30550B0)
+#define HMCHEOBPCBH_EQUALS_OFFSET UNITYSDK_OFFSET(0x307EDE0)
 
-inline static constexpr unsigned int HMCHEOBPCBH_TypeDefinitionIndex = 59037;
+inline static constexpr unsigned int HMCHEOBPCBH_TypeDefinitionIndex = 60169;
 
 	struct alignas(8) HMCHEOBPCBH
 	{

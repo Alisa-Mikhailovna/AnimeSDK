@@ -5,21 +5,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TarotWikiSubdataRow; }
 
-#define RPG_GAMECORE_TAROTWIKISUBDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE28280)
-#define RPG_GAMECORE_TAROTWIKISUBDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE27FE0)
+#define RPG_GAMECORE_TAROTWIKISUBDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD21D0)
+#define RPG_GAMECORE_TAROTWIKISUBDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCD1F30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotWikiSubdataRow_TypeDefinitionIndex = 15400;
+	inline static constexpr unsigned int TarotWikiSubdataRow_TypeDefinitionIndex = 15770;
 
 	class TarotWikiSubdataRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ChangeID; // 0x10
 		::RPG::Client::TextID Title; // 0x18
-		::System::UInt32 UnlockID; // 0x28
-		::System::UInt32 ID; // 0x2C
-		::RPG::Client::TextID Details; // 0x30
+		::RPG::Client::TextID Details; // 0x28
+		::System::UInt32 UnlockID; // 0x38
+		::System::UInt32 ID; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TAROTWIKISUBDATAROW_CTOR_OFFSET))(this);

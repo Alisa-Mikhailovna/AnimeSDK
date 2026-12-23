@@ -5,20 +5,20 @@
 class CFGGOBEDJOK;
 namespace System { class Object; }
 
-#define CFGGOBEDJOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F369660)
-#define CFGGOBEDJOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3696A0)
-#define CFGGOBEDJOK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F3696B0)
-#define CFGGOBEDJOK___C___CCTOR_B__28_1_OFFSET UNITYSDK_OFFSET(0x1F369700)
-#define CFGGOBEDJOK___C___CCTOR_B__28_2_OFFSET UNITYSDK_OFFSET(0x1F369710)
+#define CFGGOBEDJOK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20236D30)
+#define CFGGOBEDJOK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20236D70)
+#define CFGGOBEDJOK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20236D80)
+#define CFGGOBEDJOK___C___CCTOR_B__28_1_OFFSET UNITYSDK_OFFSET(0x20236DD0)
+#define CFGGOBEDJOK___C___CCTOR_B__28_2_OFFSET UNITYSDK_OFFSET(0x20236DE0)
 
-inline static constexpr unsigned int CFGGOBEDJOK___c_TypeDefinitionIndex = 26908;
+inline static constexpr unsigned int CFGGOBEDJOK___c_TypeDefinitionIndex = 27566;
 
 	class CFGGOBEDJOK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9860);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57970);
 		}
 
 		static ::System::Void _cctor()

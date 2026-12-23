@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 
-#define MESSAGEPACK_FORMATTERS_COMPLEXFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF9510)
-#define MESSAGEPACK_FORMATTERS_COMPLEXFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF92F0)
-#define MESSAGEPACK_FORMATTERS_COMPLEXFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF9360)
-#define MESSAGEPACK_FORMATTERS_COMPLEXFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF9300)
+#define MESSAGEPACK_FORMATTERS_COMPLEXFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB15050)
+#define MESSAGEPACK_FORMATTERS_COMPLEXFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB14E30)
+#define MESSAGEPACK_FORMATTERS_COMPLEXFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB14EA0)
+#define MESSAGEPACK_FORMATTERS_COMPLEXFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB14E40)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ComplexFormatter_TypeDefinitionIndex = 7507;
+	inline static constexpr unsigned int ComplexFormatter_TypeDefinitionIndex = 7520;
 
 	class ComplexFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Complex>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Complex>**)UnitySDK::FromName("MessagePack.Formatters", "ComplexFormatter")->GetStaticField(0x46AD0);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Numerics::Complex>**)UnitySDK::FromName("MessagePack.Formatters", "ComplexFormatter")->GetStaticField(0x341C0);
 		}
 
 		::System::Void _ctor()

@@ -5,18 +5,18 @@ namespace RPG::Client { class GridFightEffectController; }
 namespace RPG::Client { class GridFightGrowUpEffect; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS52_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB6F00)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS52_0__PLAYCLARAENHANCEEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDAB6F10)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS52_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE437F50)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS52_0__PLAYCLARAENHANCEEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE440960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass52_0_TypeDefinitionIndex = 65982;
+	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass52_0_TypeDefinitionIndex = 67170;
 
 	class GridFightEffectController___c__DisplayClass52_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightGrowUpEffect* effect; // 0x10
-		::RPG::Client::GridFightEffectController* __4__this; // 0x18
+		::RPG::Client::GridFightEffectController* __4__this; // 0x10
+		::RPG::Client::GridFightGrowUpEffect* effect; // 0x18
 		::System::Action* onFinish; // 0x20
 		::System::Void _ctor()
 		{

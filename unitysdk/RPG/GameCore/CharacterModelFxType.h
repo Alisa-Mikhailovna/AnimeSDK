@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterModelFxType_TypeDefinitionIndex = 58417;
+	inline static constexpr unsigned int CharacterModelFxType_TypeDefinitionIndex = 59548;
 
 	enum class CharacterModelFxType : ::System::Int32
 	{

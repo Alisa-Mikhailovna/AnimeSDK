@@ -7,21 +7,21 @@ namespace RPG::Client { template <typename T> class MLinkedLockFreeQueue_1; }
 namespace System { class Action; }
 namespace System::Threading { class Thread; }
 
-#define IHFGILEEIGA_BIKNEIMDBJK_OFFSET UNITYSDK_OFFSET(0x173CEE80)
-#define IHFGILEEIGA_BOJAGCJELAD_OFFSET UNITYSDK_OFFSET(0x173CED20)
-#define IHFGILEEIGA_CKHPNJOJDPF_OFFSET UNITYSDK_OFFSET(0x173CEC60)
-#define IHFGILEEIGA_CTOR_OFFSET UNITYSDK_OFFSET(0x173CF0F0)
-#define IHFGILEEIGA_EIECCOPEHJM_OFFSET UNITYSDK_OFFSET(0x173CECB0)
+#define IHFGILEEIGA_BIKNEIMDBJK_OFFSET UNITYSDK_OFFSET(0xBD862E0)
+#define IHFGILEEIGA_BOJAGCJELAD_OFFSET UNITYSDK_OFFSET(0xBD86180)
+#define IHFGILEEIGA_CKHPNJOJDPF_OFFSET UNITYSDK_OFFSET(0xBD860C0)
+#define IHFGILEEIGA_CTOR_OFFSET UNITYSDK_OFFSET(0xBD86550)
+#define IHFGILEEIGA_EIECCOPEHJM_OFFSET UNITYSDK_OFFSET(0xBD86110)
 
-inline static constexpr unsigned int IHFGILEEIGA_TypeDefinitionIndex = 60847;
+inline static constexpr unsigned int IHFGILEEIGA_TypeDefinitionIndex = 61984;
 
 	class IHFGILEEIGA : public ::System::Object
 	{
 	public:
-		::HIAMBDKHMIJ* DFBAMMDBOIA; // 0x10
-		::Il2CppArray<::System::Threading::Thread*>* MJHIBOMBAJE; // 0x18
-		::ELDOKLOMKNL* JLDAANDIJCN; // 0x20
-		::RPG::Client::MLinkedLockFreeQueue_1<::System::Action*>* PAINLBMDCJO; // 0x28
+		::RPG::Client::MLinkedLockFreeQueue_1<::System::Action*>* PAINLBMDCJO; // 0x10
+		::HIAMBDKHMIJ* DFBAMMDBOIA; // 0x18
+		::Il2CppArray<::System::Threading::Thread*>* MJHIBOMBAJE; // 0x20
+		::ELDOKLOMKNL* JLDAANDIJCN; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IHFGILEEIGA_CTOR_OFFSET))(this);

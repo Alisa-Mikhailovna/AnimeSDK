@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameLevelVarBinding; }
 namespace RPG::GameCore { class LittleGameLevelVarBindingMap; }
 
-#define RPG_GAMECORE_LITTLEGAMELEVELVARBINDINGMAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA24B90)
-#define RPG_GAMECORE_LITTLEGAMELEVELVARBINDINGMAP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA24AD0)
+#define RPG_GAMECORE_LITTLEGAMELEVELVARBINDINGMAP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8CF060)
+#define RPG_GAMECORE_LITTLEGAMELEVELVARBINDINGMAP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CEFA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameLevelVarBindingMap_TypeDefinitionIndex = 19057;
+	inline static constexpr unsigned int LittleGameLevelVarBindingMap_TypeDefinitionIndex = 19677;
 
 	class LittleGameLevelVarBindingMap : public ::RPG::GameCore::JsonConfig
 	{

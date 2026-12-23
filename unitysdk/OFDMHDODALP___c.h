@@ -4,18 +4,18 @@
 class OFDMHDODALP;
 namespace System { class Object; }
 
-#define OFDMHDODALP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0DC4B0)
-#define OFDMHDODALP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0DC4F0)
-#define OFDMHDODALP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F0DC500)
+#define OFDMHDODALP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFA2090)
+#define OFDMHDODALP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFA20D0)
+#define OFDMHDODALP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FFA20E0)
 
-inline static constexpr unsigned int OFDMHDODALP___c_TypeDefinitionIndex = 31206;
+inline static constexpr unsigned int OFDMHDODALP___c_TypeDefinitionIndex = 31964;
 
 	class OFDMHDODALP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11950);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69120);
 		}
 
 		static ::System::Void _cctor()

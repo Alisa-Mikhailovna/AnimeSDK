@@ -7,73 +7,73 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_BUILDCACHEDNULLLOG_OFFSET UNITYSDK_OFFSET(0xE17EFB0)
-#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_BUILDNULLLOG_OFFSET UNITYSDK_OFFSET(0xE17F310)
-#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xE199C00)
-#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_RECORDDISCARD_OFFSET UNITYSDK_OFFSET(0xE182820)
-#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_RECORDINITATTEMPT_OFFSET UNITYSDK_OFFSET(0xE181100)
-#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_RECORDINITSUCCESS_OFFSET UNITYSDK_OFFSET(0xE181220)
-#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_SHOULDLOG_OFFSET UNITYSDK_OFFSET(0xE17EF60)
+#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_BUILDCACHEDNULLLOG_OFFSET UNITYSDK_OFFSET(0xEB2FE80)
+#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_BUILDNULLLOG_OFFSET UNITYSDK_OFFSET(0xEB301E0)
+#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xEB4C4F0)
+#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_RECORDDISCARD_OFFSET UNITYSDK_OFFSET(0xEB336A0)
+#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_RECORDINITATTEMPT_OFFSET UNITYSDK_OFFSET(0xEB31FA0)
+#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_RECORDINITSUCCESS_OFFSET UNITYSDK_OFFSET(0xEB320C0)
+#define RPG_CLIENT_MISSIONMODULE_SUBMISSIONCONFIGDEBUGINFO_SHOULDLOG_OFFSET UNITYSDK_OFFSET(0xEB2FE30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionModule_SubMissionConfigDebugInfo_TypeDefinitionIndex = 68078;
+	inline static constexpr unsigned int MissionModule_SubMissionConfigDebugInfo_TypeDefinitionIndex = 69270;
 
 	struct alignas(4) MissionModule_SubMissionConfigDebugInfo
 	{
-		static ::System::Int32* StaticGet_s_DiscardCount()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152E0);
-		}
-
-		static ::System::Int32* StaticGet_s_LastAttemptRowHash()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152E4);
-		}
-
 		static ::System::Int32* StaticGet_s_InitAttemptCount()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152E8);
-		}
-
-		static ::System::Int32* StaticGet_s_LastDiscardModuleHash()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152EC);
-		}
-
-		static ::System::Boolean* StaticGet_s_LastAttemptHadConfig()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152F0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151D0);
 		}
 
 		static ::System::Boolean* StaticGet_s_LastDiscardHadConfig()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152F1);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151D4);
 		}
 
-		static ::System::Int32* StaticGet_s_LastAttemptModuleHash()
+		static ::System::Boolean* StaticGet_s_LastAttemptHadConfig()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152F4);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151D5);
 		}
 
-		static ::System::Int32* StaticGet_s_LastSuccessRowHash()
+		static ::System::Int32* StaticGet_s_LastDiscardModuleHash()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152F8);
-		}
-
-		static ::System::Int32* StaticGet_s_LastSuccessModuleHash()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x152FC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151D8);
 		}
 
 		static ::System::Int32* StaticGet_s_InitSuccessCount()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x15300);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151DC);
+		}
+
+		static ::System::Int32* StaticGet_s_LastSuccessModuleHash()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151E0);
+		}
+
+		static ::System::Int32* StaticGet_s_LastSuccessRowHash()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151E4);
+		}
+
+		static ::System::Int32* StaticGet_s_LastAttemptRowHash()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151E8);
+		}
+
+		static ::System::Int32* StaticGet_s_LastAttemptModuleHash()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151EC);
+		}
+
+		static ::System::Int32* StaticGet_s_DiscardCount()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151F0);
 		}
 
 		static ::System::Int32* StaticGet_s_LastDiscardRowHash()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x15304);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "SubMissionConfigDebugInfo")->GetStaticField(0x151F4);
 		}
 
 		// static const ::System::Object DEBUG_SUB_MISSION_ID; // 0x0

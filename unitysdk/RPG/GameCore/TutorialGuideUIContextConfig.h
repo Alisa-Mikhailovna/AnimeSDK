@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TutorialGuideUIContextConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TUTORIALGUIDEUICONTEXTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE7F3E0)
-#define RPG_GAMECORE_TUTORIALGUIDEUICONTEXTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE7F2A0)
+#define RPG_GAMECORE_TUTORIALGUIDEUICONTEXTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD29360)
+#define RPG_GAMECORE_TUTORIALGUIDEUICONTEXTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD29220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialGuideUIContextConfig_TypeDefinitionIndex = 24786;
+	inline static constexpr unsigned int TutorialGuideUIContextConfig_TypeDefinitionIndex = 25438;
 
 	class TutorialGuideUIContextConfig : public ::RPG::GameCore::JsonConfig
 	{

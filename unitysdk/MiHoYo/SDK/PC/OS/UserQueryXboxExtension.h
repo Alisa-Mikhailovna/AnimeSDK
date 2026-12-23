@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_USERQUERYXBOXEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C93F0)
+#define MIHOYO_SDK_PC_OS_USERQUERYXBOXEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF11330)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int UserQueryXboxExtension_TypeDefinitionIndex = 8652;
+	inline static constexpr unsigned int UserQueryXboxExtension_TypeDefinitionIndex = 8731;
 
 	class UserQueryXboxExtension : public ::System::Object
 	{

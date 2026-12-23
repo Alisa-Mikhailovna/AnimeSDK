@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PlayerSelectMotionMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ODKJHABCAIF_CTOR_OFFSET UNITYSDK_OFFSET(0xC69F0B0)
-#define ODKJHABCAIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC69F0E0)
+#define ODKJHABCAIF_CTOR_OFFSET UNITYSDK_OFFSET(0xCEBCBA0)
+#define ODKJHABCAIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCEBCBD0)
 
-inline static constexpr unsigned int ODKJHABCAIF_TypeDefinitionIndex = 59550;
+inline static constexpr unsigned int ODKJHABCAIF_TypeDefinitionIndex = 60684;
 
 	class ODKJHABCAIF
 	{

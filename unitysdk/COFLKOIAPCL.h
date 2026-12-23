@@ -4,9 +4,9 @@
 class OGLJNOJMKBF;
 namespace RPG::GameCore { class FiveDimSuiyangConfig; }
 
-#define COFLKOIAPCL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6D10)
+#define COFLKOIAPCL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA44490)
 
-inline static constexpr unsigned int COFLKOIAPCL_TypeDefinitionIndex = 44389;
+inline static constexpr unsigned int COFLKOIAPCL_TypeDefinitionIndex = 45047;
 
 	class COFLKOIAPCL : public ::System::Object
 	{

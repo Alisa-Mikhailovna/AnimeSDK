@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative_CursorType_TypeDefinitionIndex = 40318;
+	inline static constexpr unsigned int BrowserNative_CursorType_TypeDefinitionIndex = 40977;
 
 	enum class BrowserNative_CursorType : ::System::Int32
 	{

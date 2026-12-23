@@ -7,13 +7,13 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class ModifySPNew; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFYSPNEW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB2FE0)
-#define RPG_GAMECORE_MODIFYSPNEW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB2FF0)
-#define RPG_GAMECORE_MODIFYSPNEW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB2FA0)
+#define RPG_GAMECORE_MODIFYSPNEW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95D590)
+#define RPG_GAMECORE_MODIFYSPNEW_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95D5A0)
+#define RPG_GAMECORE_MODIFYSPNEW_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95D550)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifySPNew_TypeDefinitionIndex = 23047;
+	inline static constexpr unsigned int ModifySPNew_TypeDefinitionIndex = 23695;
 
 	class ModifySPNew : public ::RPG::GameCore::TaskConfig
 	{

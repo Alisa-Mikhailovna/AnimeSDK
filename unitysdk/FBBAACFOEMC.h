@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetReportCustomValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FBBAACFOEMC_CTOR_OFFSET UNITYSDK_OFFSET(0x165A8650)
-#define FBBAACFOEMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165A8680)
+#define FBBAACFOEMC_CTOR_OFFSET UNITYSDK_OFFSET(0x170831C0)
+#define FBBAACFOEMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170831F0)
 
-inline static constexpr unsigned int FBBAACFOEMC_TypeDefinitionIndex = 56753;
+inline static constexpr unsigned int FBBAACFOEMC_TypeDefinitionIndex = 57882;
 
 	class FBBAACFOEMC
 	{

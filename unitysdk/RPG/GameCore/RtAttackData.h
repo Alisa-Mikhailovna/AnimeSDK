@@ -17,12 +17,12 @@ namespace RPG::GameCore { class RtDamageExtraDataBase; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RTATTACKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC5DCD0)
-#define RPG_GAMECORE_RTATTACKDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC5CAD0)
+#define RPG_GAMECORE_RTATTACKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB04EC0)
+#define RPG_GAMECORE_RTATTACKDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB03CC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtAttackData_TypeDefinitionIndex = 24619;
+	inline static constexpr unsigned int RtAttackData_TypeDefinitionIndex = 25269;
 
 	class RtAttackData : public ::RPG::GameCore::JsonConfig
 	{

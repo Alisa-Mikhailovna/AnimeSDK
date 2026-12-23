@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_DEVUIDEBUGREPORTDATAPARTICLE_CTOR_OFFSET UNITYSDK_OFFSET(0xD56A3F0)
+#define RPG_CLIENT_DEVUIDEBUGREPORTDATAPARTICLE_CTOR_OFFSET UNITYSDK_OFFSET(0xDEABC50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DevUIDebugReportDataParticle_TypeDefinitionIndex = 70292;
+	inline static constexpr unsigned int DevUIDebugReportDataParticle_TypeDefinitionIndex = 71494;
 
 	class DevUIDebugReportDataParticle : public ::System::Object
 	{

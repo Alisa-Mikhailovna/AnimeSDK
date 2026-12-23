@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_PROP_STONEMOVEANIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE81F9C0)
+#define RPG_CLIENT_PROP_STONEMOVEANIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF1D5660)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int StoneMoveAnimConfig_TypeDefinitionIndex = 81259;
+	inline static constexpr unsigned int StoneMoveAnimConfig_TypeDefinitionIndex = 83164;
 
 	class StoneMoveAnimConfig : public ::System::Object
 	{

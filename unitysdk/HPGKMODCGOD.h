@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HPGKMODCGOD_CTOR_OFFSET UNITYSDK_OFFSET(0x16D66750)
-#define HPGKMODCGOD_INTERP_OFFSET UNITYSDK_OFFSET(0x16D667A0)
+#define HPGKMODCGOD_CTOR_OFFSET UNITYSDK_OFFSET(0x178A9AB0)
+#define HPGKMODCGOD_INTERP_OFFSET UNITYSDK_OFFSET(0x178A9B00)
 
-inline static constexpr unsigned int HPGKMODCGOD_TypeDefinitionIndex = 76150;
+inline static constexpr unsigned int HPGKMODCGOD_TypeDefinitionIndex = 77382;
 
 	class HPGKMODCGOD
 	{

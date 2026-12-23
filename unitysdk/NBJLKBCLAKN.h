@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetLevel; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NBJLKBCLAKN_CTOR_OFFSET UNITYSDK_OFFSET(0xC3505B0)
-#define NBJLKBCLAKN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3505E0)
+#define NBJLKBCLAKN_CTOR_OFFSET UNITYSDK_OFFSET(0xCB33480)
+#define NBJLKBCLAKN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB334B0)
 
-inline static constexpr unsigned int NBJLKBCLAKN_TypeDefinitionIndex = 56721;
+inline static constexpr unsigned int NBJLKBCLAKN_TypeDefinitionIndex = 57850;
 
 	class NBJLKBCLAKN
 	{

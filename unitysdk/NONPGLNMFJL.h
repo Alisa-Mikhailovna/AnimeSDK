@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideCustomDroneFuncBtn; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NONPGLNMFJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC5E62B0)
-#define NONPGLNMFJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5E62E0)
+#define NONPGLNMFJL_CTOR_OFFSET UNITYSDK_OFFSET(0xCDA64B0)
+#define NONPGLNMFJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDA64E0)
 
-inline static constexpr unsigned int NONPGLNMFJL_TypeDefinitionIndex = 54207;
+inline static constexpr unsigned int NONPGLNMFJL_TypeDefinitionIndex = 55336;
 
 	class NONPGLNMFJL
 	{

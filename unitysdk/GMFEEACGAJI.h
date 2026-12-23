@@ -5,10 +5,10 @@ namespace RPG::Client { class MonoEffect; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerSDFTextEffect; }
 
-#define GMFEEACGAJI_CTOR_OFFSET UNITYSDK_OFFSET(0x16A50500)
-#define GMFEEACGAJI_GEOAKBLMIEG_OFFSET UNITYSDK_OFFSET(0x16A505B0)
+#define GMFEEACGAJI_CTOR_OFFSET UNITYSDK_OFFSET(0x1756D480)
+#define GMFEEACGAJI_GEOAKBLMIEG_OFFSET UNITYSDK_OFFSET(0x1756D530)
 
-inline static constexpr unsigned int GMFEEACGAJI_TypeDefinitionIndex = 56969;
+inline static constexpr unsigned int GMFEEACGAJI_TypeDefinitionIndex = 58098;
 
 	class GMFEEACGAJI : public ::NFGENDDOCJJ
 	{

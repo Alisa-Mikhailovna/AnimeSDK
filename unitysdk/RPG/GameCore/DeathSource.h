@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DeathSource_TypeDefinitionIndex = 25112;
+	inline static constexpr unsigned int DeathSource_TypeDefinitionIndex = 25769;
 
 	enum class DeathSource : ::System::Int32
 	{

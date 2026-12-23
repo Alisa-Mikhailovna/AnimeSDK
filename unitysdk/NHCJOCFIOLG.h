@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NHCJOCFIOLG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DB22BF0)
-#define NHCJOCFIOLG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB22C50)
+#define NHCJOCFIOLG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E9755D0)
+#define NHCJOCFIOLG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E975630)
 
-inline static constexpr unsigned int NHCJOCFIOLG_TypeDefinitionIndex = 43076;
+inline static constexpr unsigned int NHCJOCFIOLG_TypeDefinitionIndex = 43724;
 
 	class NHCJOCFIOLG : public ::System::Object
 	{

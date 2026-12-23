@@ -8,10 +8,10 @@ class EPPEFKBPGDC;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define EPPEFKBPGDC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF99370)
-#define EPPEFKBPGDC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF98E00)
+#define EPPEFKBPGDC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE157D0)
+#define EPPEFKBPGDC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE15260)
 
-inline static constexpr unsigned int EPPEFKBPGDC_TypeDefinitionIndex = 11578;
+inline static constexpr unsigned int EPPEFKBPGDC_TypeDefinitionIndex = 11941;
 
 	class EPPEFKBPGDC : public ::System::Object
 	{
@@ -19,16 +19,16 @@ inline static constexpr unsigned int EPPEFKBPGDC_TypeDefinitionIndex = 11578;
 		::System::String* NGAGNNIHGFE; // 0x10
 		::Il2CppArray<::System::UInt32>* BEOGEKDEPLO; // 0x18
 		::Il2CppArray<::RPG::GameCore::FixPoint>* MDEBFIFOKHH; // 0x20
-		::RPG::Client::TextID LEPNNKOAOJF; // 0x28
-		::RPG::Client::TextID GMGEMCFDIOE; // 0x38
-		::RPG::Client::TextID CBCOAKMDBHD; // 0x48
-		::RPG::Client::TextID OKCCPDBENOJ; // 0x58
-		::System::UInt32 GDLLGLFCEHC; // 0x68
-		::System::UInt32 ILLBMODJJGP; // 0x6C
+		::System::UInt32 OHFGNODANEP; // 0x28
+		::System::UInt32 ILLBMODJJGP; // 0x2C
+		::RPG::Client::TextID CBCOAKMDBHD; // 0x30
+		::RPG::Client::TextID LEPNNKOAOJF; // 0x40
+		::RPG::Client::TextID OKCCPDBENOJ; // 0x50
+		::RPG::Client::TextID GMGEMCFDIOE; // 0x60
 		::RPG::GameCore::FateHouguType GMPGDEINODK; // 0x70
-		::System::UInt32 EFAIIOHKFGD; // 0x74
-		::System::UInt32 AMONFPEGLAF; // 0x78
-		::System::UInt32 OHFGNODANEP; // 0x7C
+		::System::UInt32 AMONFPEGLAF; // 0x74
+		::System::UInt32 EFAIIOHKFGD; // 0x78
+		::System::UInt32 GDLLGLFCEHC; // 0x7C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPPEFKBPGDC_CTOR_OFFSET))(this);

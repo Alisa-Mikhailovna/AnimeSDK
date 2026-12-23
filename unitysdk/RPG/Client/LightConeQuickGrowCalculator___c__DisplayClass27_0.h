@@ -5,18 +5,18 @@ namespace Proto { class ItemCost; }
 namespace RPG::Client { class LightConeQuickGrowCalculator; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDDCE800)
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS27_0___BUILDPROMOTIONCOSTLIST_B__0_OFFSET UNITYSDK_OFFSET(0xDDD0590)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE773A40)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS27_0___BUILDPROMOTIONCOSTLIST_B__0_OFFSET UNITYSDK_OFFSET(0xE7757B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeQuickGrowCalculator___c__DisplayClass27_0_TypeDefinitionIndex = 67654;
+	inline static constexpr unsigned int LightConeQuickGrowCalculator___c__DisplayClass27_0_TypeDefinitionIndex = 68846;
 
 	class LightConeQuickGrowCalculator___c__DisplayClass27_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::LightConeQuickGrowCalculator* __4__this; // 0x10
-		::System::Collections::Generic::List_1<::Proto::ItemCost*>* result; // 0x18
+		::System::Collections::Generic::List_1<::Proto::ItemCost*>* result; // 0x10
+		::RPG::Client::LightConeQuickGrowCalculator* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C__DISPLAYCLASS27_0_CTOR_OFFSET))(this);

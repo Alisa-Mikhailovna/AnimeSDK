@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleScreenEffectType_TypeDefinitionIndex = 25204;
+	inline static constexpr unsigned int BattleScreenEffectType_TypeDefinitionIndex = 25861;
 
 	enum class BattleScreenEffectType : ::System::Int32
 	{

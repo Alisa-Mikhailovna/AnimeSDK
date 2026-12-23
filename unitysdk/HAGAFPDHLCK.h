@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-class HAGAFPDHLCK_BFEEDDEBNLH;
+class HAGAFPDHLCK_OLFNOOEBKIF;
 class HAGAFPDHLCK_Section;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Mesh; }
 
-#define HAGAFPDHLCK_CFFLKCIPJKM_OFFSET UNITYSDK_OFFSET(0x16AF9F30)
-#define HAGAFPDHLCK_CTOR_OFFSET UNITYSDK_OFFSET(0x16AFCAE0)
-#define HAGAFPDHLCK_GFCAAHMGFDL_OFFSET UNITYSDK_OFFSET(0x16AFBF60)
-#define HAGAFPDHLCK_GFHPMLDBFGB_OFFSET UNITYSDK_OFFSET(0x16AFB590)
-#define HAGAFPDHLCK_LHOPKOFGELM_OFFSET UNITYSDK_OFFSET(0x16AFA960)
+#define HAGAFPDHLCK_CFFLKCIPJKM_OFFSET UNITYSDK_OFFSET(0x176234E0)
+#define HAGAFPDHLCK_CTOR_OFFSET UNITYSDK_OFFSET(0x17626040)
+#define HAGAFPDHLCK_GFCAAHMGFDL_OFFSET UNITYSDK_OFFSET(0x17625510)
+#define HAGAFPDHLCK_GFHPMLDBFGB_OFFSET UNITYSDK_OFFSET(0x17624B40)
+#define HAGAFPDHLCK_LHOPKOFGELM_OFFSET UNITYSDK_OFFSET(0x17623F10)
 
-inline static constexpr unsigned int HAGAFPDHLCK_TypeDefinitionIndex = 75754;
+inline static constexpr unsigned int HAGAFPDHLCK_TypeDefinitionIndex = 76985;
 
 	class HAGAFPDHLCK : public ::System::Object
 	{
@@ -35,9 +35,9 @@ inline static constexpr unsigned int HAGAFPDHLCK_TypeDefinitionIndex = 75754;
 			return ((::UnityEngine::Mesh*(*)(::HAGAFPDHLCK_Section*, ::System::Collections::Generic::List_1<::System::Object*>*, ::System::Boolean))((::PBYTE)hIl2Cpp + HAGAFPDHLCK_LHOPKOFGELM_OFFSET))(a1, a2, a3);
 		}
 
-		static ::UnityEngine::Mesh* GFHPMLDBFGB(::HAGAFPDHLCK_Section* a1, ::HAGAFPDHLCK_BFEEDDEBNLH* a2, ::System::Boolean a3)
+		static ::UnityEngine::Mesh* GFHPMLDBFGB(::HAGAFPDHLCK_Section* a1, ::HAGAFPDHLCK_OLFNOOEBKIF* a2, ::System::Boolean a3)
 		{
-			return ((::UnityEngine::Mesh*(*)(::HAGAFPDHLCK_Section*, ::HAGAFPDHLCK_BFEEDDEBNLH*, ::System::Boolean))((::PBYTE)hIl2Cpp + HAGAFPDHLCK_GFHPMLDBFGB_OFFSET))(a1, a2, a3);
+			return ((::UnityEngine::Mesh*(*)(::HAGAFPDHLCK_Section*, ::HAGAFPDHLCK_OLFNOOEBKIF*, ::System::Boolean))((::PBYTE)hIl2Cpp + HAGAFPDHLCK_GFHPMLDBFGB_OFFSET))(a1, a2, a3);
 		}
 
 		static ::UnityEngine::Mesh* GFCAAHMGFDL(::System::Collections::Generic::List_1<::UnityEngine::Vector3>* a1, ::System::Single a2, ::System::Int32 a3)

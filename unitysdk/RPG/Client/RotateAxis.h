@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RotateAxis_TypeDefinitionIndex = 72540;
+	inline static constexpr unsigned int RotateAxis_TypeDefinitionIndex = 73755;
 
 	enum class RotateAxis : ::System::Int32
 	{

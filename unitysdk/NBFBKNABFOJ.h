@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvHideRushBtn; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NBFBKNABFOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC344930)
-#define NBFBKNABFOJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC344960)
+#define NBFBKNABFOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCB264D0)
+#define NBFBKNABFOJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB26500)
 
-inline static constexpr unsigned int NBFBKNABFOJ_TypeDefinitionIndex = 59114;
+inline static constexpr unsigned int NBFBKNABFOJ_TypeDefinitionIndex = 60246;
 
 	class NBFBKNABFOJ
 	{

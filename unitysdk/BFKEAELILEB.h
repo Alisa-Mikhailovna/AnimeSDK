@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TwinkleFlipperLightDevice; }
 
-#define BFKEAELILEB_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF7EE0)
-#define BFKEAELILEB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBAF8050)
-#define BFKEAELILEB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAF7EF0)
-#define BFKEAELILEB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBAF8090)
-#define BFKEAELILEB_TICK_OFFSET UNITYSDK_OFFSET(0xBAF80E0)
+#define BFKEAELILEB_CTOR_OFFSET UNITYSDK_OFFSET(0xC2058C0)
+#define BFKEAELILEB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC205A30)
+#define BFKEAELILEB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2058D0)
+#define BFKEAELILEB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC205A70)
+#define BFKEAELILEB_TICK_OFFSET UNITYSDK_OFFSET(0xC205AC0)
 
-inline static constexpr unsigned int BFKEAELILEB_TypeDefinitionIndex = 53921;
+inline static constexpr unsigned int BFKEAELILEB_TypeDefinitionIndex = 55050;
 
 	class BFKEAELILEB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TwinkleFlipperLightDevice* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TwinkleFlipperLightDevice* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TwinkleFlipperLightDevice* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TwinkleFlipperLightDevice*))((::PBYTE)hIl2Cpp + BFKEAELILEB_CTOR_OFFSET))(this, a1, a2);

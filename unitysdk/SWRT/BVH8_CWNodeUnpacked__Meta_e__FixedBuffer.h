@@ -3,7 +3,7 @@
 
 namespace SWRT
 {
-	inline static constexpr unsigned int BVH8_CWNodeUnpacked__Meta_e__FixedBuffer_TypeDefinitionIndex = 38433;
+	inline static constexpr unsigned int BVH8_CWNodeUnpacked__Meta_e__FixedBuffer_TypeDefinitionIndex = 39093;
 
 	struct alignas(4) BVH8_CWNodeUnpacked__Meta_e__FixedBuffer
 	{

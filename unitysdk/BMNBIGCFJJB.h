@@ -6,11 +6,11 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SummonUnitChildEffectConfig; }
 namespace System { class String; }
 
-#define BMNBIGCFJJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBAD110)
-#define BMNBIGCFJJB_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBAD120)
-#define BMNBIGCFJJB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBACFC0)
+#define BMNBIGCFJJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA0D460)
+#define BMNBIGCFJJB_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA0D470)
+#define BMNBIGCFJJB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA0D310)
 
-inline static constexpr unsigned int BMNBIGCFJJB_TypeDefinitionIndex = 21398;
+inline static constexpr unsigned int BMNBIGCFJJB_TypeDefinitionIndex = 22045;
 
 	class BMNBIGCFJJB : public ::RPG::GameCore::JsonConfig
 	{

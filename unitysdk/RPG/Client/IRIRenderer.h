@@ -10,18 +10,18 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Collider; }
 
-#define RPG_CLIENT_IRIRENDERER_AWAKE_OFFSET UNITYSDK_OFFSET(0xDD6FE00)
-#define RPG_CLIENT_IRIRENDERER_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD70440)
-#define RPG_CLIENT_IRIRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0xDD70410)
-#define RPG_CLIENT_IRIRENDERER_EFFBPCOJJGP_OFFSET UNITYSDK_OFFSET(0xDD6FE50)
-#define RPG_CLIENT_IRIRENDERER_GET_UPDATETRANSFORM_OFFSET UNITYSDK_OFFSET(0xDD703F0)
-#define RPG_CLIENT_IRIRENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xDD702C0)
-#define RPG_CLIENT_IRIRENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xDD70190)
-#define RPG_CLIENT_IRIRENDERER_SET_UPDATETRANSFORM_OFFSET UNITYSDK_OFFSET(0xDD70400)
+#define RPG_CLIENT_IRIRENDERER_AWAKE_OFFSET UNITYSDK_OFFSET(0xE715240)
+#define RPG_CLIENT_IRIRENDERER_CCTOR_OFFSET UNITYSDK_OFFSET(0xE715880)
+#define RPG_CLIENT_IRIRENDERER_CTOR_OFFSET UNITYSDK_OFFSET(0xE715850)
+#define RPG_CLIENT_IRIRENDERER_EFFBPCOJJGP_OFFSET UNITYSDK_OFFSET(0xE715290)
+#define RPG_CLIENT_IRIRENDERER_GET_UPDATETRANSFORM_OFFSET UNITYSDK_OFFSET(0xE715830)
+#define RPG_CLIENT_IRIRENDERER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xE715700)
+#define RPG_CLIENT_IRIRENDERER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE7155D0)
+#define RPG_CLIENT_IRIRENDERER_SET_UPDATETRANSFORM_OFFSET UNITYSDK_OFFSET(0xE715840)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRIRenderer_TypeDefinitionIndex = 70844;
+	inline static constexpr unsigned int IRIRenderer_TypeDefinitionIndex = 72047;
 
 	class IRIRenderer : public ::UnityEngine::MonoBehaviour
 	{
@@ -36,22 +36,22 @@ namespace RPG::Client
 		::UnityEngine::Vector3 NCBBBANOECE; // 0x4C
 		static ::System::Collections::Generic::List_1<::RPG::Client::IRIRenderer*>** StaticGet_PHOKFJMLCDE()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::Client::IRIRenderer*>**)UnitySDK::FromName("RPG.Client", "IRIRenderer")->GetStaticField(0x1F500);
-		}
-
-		static ::RPG::Client::IRIManager** StaticGet_KJEGMPNCGEH()
-		{
-			return (::RPG::Client::IRIManager**)UnitySDK::FromName("RPG.Client", "IRIRenderer")->GetStaticField(0x1F508);
+			return (::System::Collections::Generic::List_1<::RPG::Client::IRIRenderer*>**)UnitySDK::FromName("RPG.Client", "IRIRenderer")->GetStaticField(0x2B050);
 		}
 
 		static ::System::Collections::Generic::HashSet_1<::RPG::Client::IRIRenderer*>** StaticGet_KPODFFOJOBN()
 		{
-			return (::System::Collections::Generic::HashSet_1<::RPG::Client::IRIRenderer*>**)UnitySDK::FromName("RPG.Client", "IRIRenderer")->GetStaticField(0x1F510);
+			return (::System::Collections::Generic::HashSet_1<::RPG::Client::IRIRenderer*>**)UnitySDK::FromName("RPG.Client", "IRIRenderer")->GetStaticField(0x2B058);
+		}
+
+		static ::RPG::Client::IRIManager** StaticGet_KJEGMPNCGEH()
+		{
+			return (::RPG::Client::IRIManager**)UnitySDK::FromName("RPG.Client", "IRIRenderer")->GetStaticField(0x2B060);
 		}
 
 		static ::System::Boolean* StaticGet_UseGlobalVolume()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "IRIRenderer")->GetStaticField(0x6D10);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "IRIRenderer")->GetStaticField(0x8DC0);
 		}
 
 		::System::Void _ctor()

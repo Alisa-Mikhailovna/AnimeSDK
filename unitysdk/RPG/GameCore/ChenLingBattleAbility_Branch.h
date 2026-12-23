@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BaseChenLingBattleAbilityNodeConfig; }
 namespace RPG::GameCore { class BaseChenLingBattlePredicate; }
 namespace RPG::GameCore { class ChenLingBattleAbility_Branch; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_BRANCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E790120)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_BRANCH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E790130)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_BRANCH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7900D0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_BRANCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63ED70)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_BRANCH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F63ED80)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_BRANCH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63ED20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAbility_Branch_TypeDefinitionIndex = 15906;
+	inline static constexpr unsigned int ChenLingBattleAbility_Branch_TypeDefinitionIndex = 16276;
 
 	class ChenLingBattleAbility_Branch : public ::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig
 	{

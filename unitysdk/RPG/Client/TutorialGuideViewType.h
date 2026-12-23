@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TutorialGuideViewType_TypeDefinitionIndex = 70158;
+	inline static constexpr unsigned int TutorialGuideViewType_TypeDefinitionIndex = 71360;
 
 	enum class TutorialGuideViewType : ::System::Int32
 	{

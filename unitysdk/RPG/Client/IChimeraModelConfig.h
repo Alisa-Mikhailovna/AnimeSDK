@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IChimeraModelConfig_TypeDefinitionIndex = 64846;
+	inline static constexpr unsigned int IChimeraModelConfig_TypeDefinitionIndex = 66030;
 
 	class IChimeraModelConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Rendering
 {
-	inline static constexpr unsigned int TextureCreationFlags_TypeDefinitionIndex = 4946;
+	inline static constexpr unsigned int TextureCreationFlags_TypeDefinitionIndex = 4958;
 
 	enum class TextureCreationFlags : ::System::Int32
 	{

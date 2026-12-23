@@ -4,10 +4,10 @@
 class NBLICBHDAFM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFKKNKNHAPM_CTOR_OFFSET UNITYSDK_OFFSET(0x16E8E550)
-#define IFKKNKNHAPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E8E630)
+#define IFKKNKNHAPM_CTOR_OFFSET UNITYSDK_OFFSET(0x17A1C250)
+#define IFKKNKNHAPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A1C330)
 
-inline static constexpr unsigned int IFKKNKNHAPM_TypeDefinitionIndex = 56233;
+inline static constexpr unsigned int IFKKNKNHAPM_TypeDefinitionIndex = 57362;
 
 	class IFKKNKNHAPM
 	{

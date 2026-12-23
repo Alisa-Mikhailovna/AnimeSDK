@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_REFLECTIONATTRIBUTEPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D55C340)
+#define NEWTONSOFT_JSON_SERIALIZATION_REFLECTIONATTRIBUTEPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E39B5B0)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int ReflectionAttributeProvider_TypeDefinitionIndex = 9701;
+	inline static constexpr unsigned int ReflectionAttributeProvider_TypeDefinitionIndex = 9830;
 
 	class ReflectionAttributeProvider : public ::System::Object
 	{

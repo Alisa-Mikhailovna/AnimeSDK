@@ -5,10 +5,10 @@ class ABMFJGJPDNI;
 namespace RPG { template <typename T> class PoolHashSet_1; }
 namespace RPG::Client::Pet { class IPet; }
 
-#define ABMFJGJPDNI___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB76C2E0)
-#define ABMFJGJPDNI___C__DISPLAYCLASS4_0___REFRESHPETPRELOAD_B__0_OFFSET UNITYSDK_OFFSET(0xB76C620)
+#define ABMFJGJPDNI___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB7940)
+#define ABMFJGJPDNI___C__DISPLAYCLASS4_0___REFRESHPETPRELOAD_B__0_OFFSET UNITYSDK_OFFSET(0xBAB7C80)
 
-inline static constexpr unsigned int ABMFJGJPDNI___c__DisplayClass4_0_TypeDefinitionIndex = 60998;
+inline static constexpr unsigned int ABMFJGJPDNI___c__DisplayClass4_0_TypeDefinitionIndex = 62135;
 
 	class ABMFJGJPDNI___c__DisplayClass4_0 : public ::System::Object
 	{

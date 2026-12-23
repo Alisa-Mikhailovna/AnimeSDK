@@ -5,7 +5,7 @@ namespace UnityEngine { class Cubemap; }
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroSceneClip_ReflectionProbeData_TypeDefinitionIndex = 50655;
+	inline static constexpr unsigned int EnviroSceneClip_ReflectionProbeData_TypeDefinitionIndex = 51512;
 
 	struct alignas(8) EnviroSceneClip_ReflectionProbeData
 	{

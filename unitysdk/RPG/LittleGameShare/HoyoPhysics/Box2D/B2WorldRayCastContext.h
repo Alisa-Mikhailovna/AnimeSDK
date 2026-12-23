@@ -6,11 +6,11 @@ namespace RPG::LittleGameShare::HoyoPhysics::Box2D { class B2World; }
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D { class b2CastResultFcn; }
 namespace System { class Object; }
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2WORLDRAYCASTCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x3E7CB80)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2WORLDRAYCASTCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x3ECAA20)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2WorldRayCastContext_TypeDefinitionIndex = 37748;
+	inline static constexpr unsigned int B2WorldRayCastContext_TypeDefinitionIndex = 38408;
 
 	struct alignas(8) B2WorldRayCastContext
 	{

@@ -6,18 +6,18 @@ class GHNMNFHDCME;
 class IJFIHJJPHNA;
 namespace RPG::GameCore { class DiceCombatInsertAbilityConfig; }
 
-#define GGGFJIPDCKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BE840)
+#define GGGFJIPDCKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E601A20)
 
-inline static constexpr unsigned int GGGFJIPDCKA_TypeDefinitionIndex = 37356;
+inline static constexpr unsigned int GGGFJIPDCKA_TypeDefinitionIndex = 38016;
 
 	class GGGFJIPDCKA : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::DiceCombatInsertAbilityConfig* EABKOHGCHFP; // 0x10
-		::IJFIHJJPHNA* EOBLJJBOBIN; // 0x18
-		::GHNMNFHDCME* ENHCCOOHNKG; // 0x20
+		::GHNMNFHDCME* ENHCCOOHNKG; // 0x10
+		::IJFIHJJPHNA* LHGPKEGOMKH; // 0x18
+		::RPG::GameCore::DiceCombatInsertAbilityConfig* EABKOHGCHFP; // 0x20
 		::Il2CppArray<::RPG::GameCore::FixPoint>* PBLPLDJKPEI; // 0x28
-		::IJFIHJJPHNA* LHGPKEGOMKH; // 0x30
+		::IJFIHJJPHNA* EOBLJJBOBIN; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GGGFJIPDCKA_CTOR_OFFSET))(this);

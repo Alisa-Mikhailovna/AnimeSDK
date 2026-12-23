@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Formats::Alembic::Util
 {
-	inline static constexpr unsigned int ExportScope_TypeDefinitionIndex = 46784;
+	inline static constexpr unsigned int ExportScope_TypeDefinitionIndex = 47612;
 
 	enum class ExportScope : ::System::Int32
 	{

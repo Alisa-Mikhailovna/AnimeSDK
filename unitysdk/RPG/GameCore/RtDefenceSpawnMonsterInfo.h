@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtDefenceSpawnMonsterInfo; }
 
-#define RPG_GAMECORE_RTDEFENCESPAWNMONSTERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6DEB0)
-#define RPG_GAMECORE_RTDEFENCESPAWNMONSTERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC6DC20)
+#define RPG_GAMECORE_RTDEFENCESPAWNMONSTERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB15420)
+#define RPG_GAMECORE_RTDEFENCESPAWNMONSTERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB15190)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDefenceSpawnMonsterInfo_TypeDefinitionIndex = 18232;
+	inline static constexpr unsigned int RtDefenceSpawnMonsterInfo_TypeDefinitionIndex = 18852;
 
 	class RtDefenceSpawnMonsterInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelDimensionFilterExprListCompareType_TypeDefinitionIndex = 17362;
+	inline static constexpr unsigned int LevelDimensionFilterExprListCompareType_TypeDefinitionIndex = 17979;
 
 	enum class LevelDimensionFilterExprListCompareType : ::System::Int32
 	{

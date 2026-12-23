@@ -4,18 +4,18 @@
 class MBLPEOFOOAF;
 namespace System { class Object; }
 
-#define MBLPEOFOOAF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD12040)
-#define MBLPEOFOOAF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD12080)
-#define MBLPEOFOOAF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FD12090)
+#define MBLPEOFOOAF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C13530)
+#define MBLPEOFOOAF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C13570)
+#define MBLPEOFOOAF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20C13580)
 
-inline static constexpr unsigned int MBLPEOFOOAF___c_TypeDefinitionIndex = 33499;
+inline static constexpr unsigned int MBLPEOFOOAF___c_TypeDefinitionIndex = 34257;
 
 	class MBLPEOFOOAF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4DD70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BF20);
 		}
 
 		static ::System::Void _cctor()

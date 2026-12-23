@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class TeamDataComponent; }
 
-inline static constexpr unsigned int BPPIINCJEPP_TypeDefinitionIndex = 57035;
+inline static constexpr unsigned int BPPIINCJEPP_TypeDefinitionIndex = 58165;
 
 	struct alignas(8) BPPIINCJEPP
 	{

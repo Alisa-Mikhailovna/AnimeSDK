@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class UniquePropRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_UNIQUEPROPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE85BA0)
-#define RPG_GAMECORE_UNIQUEPROPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE85A70)
+#define RPG_GAMECORE_UNIQUEPROPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2FB10)
+#define RPG_GAMECORE_UNIQUEPROPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD2F9E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UniquePropRow_TypeDefinitionIndex = 13177;
+	inline static constexpr unsigned int UniquePropRow_TypeDefinitionIndex = 13543;
 
 	class UniquePropRow : public ::System::Object
 	{

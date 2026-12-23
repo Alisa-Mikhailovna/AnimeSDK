@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerAidState_TypeDefinitionIndex = 56976;
+	inline static constexpr unsigned int TriggerAidState_TypeDefinitionIndex = 58105;
 
 	enum class TriggerAidState : ::System::Int32
 	{

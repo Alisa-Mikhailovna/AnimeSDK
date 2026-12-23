@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropSoundAttenuation; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPSOUNDATTENUATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB70230)
-#define RPG_GAMECORE_PROPSOUNDATTENUATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB70090)
+#define RPG_GAMECORE_PROPSOUNDATTENUATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA47FC0)
+#define RPG_GAMECORE_PROPSOUNDATTENUATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA47E20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSoundAttenuation_TypeDefinitionIndex = 17725;
+	inline static constexpr unsigned int PropSoundAttenuation_TypeDefinitionIndex = 18345;
 
 	class PropSoundAttenuation : public ::RPG::GameCore::JsonConfig
 	{

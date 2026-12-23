@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IOHKECJHIFA_CTOR_OFFSET UNITYSDK_OFFSET(0xB8375E0)
-#define IOHKECJHIFA_GET_LOADINGTRANSITION_OFFSET UNITYSDK_OFFSET(0xB8375D0)
+#define IOHKECJHIFA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC7DB0)
+#define IOHKECJHIFA_GET_LOADINGTRANSITION_OFFSET UNITYSDK_OFFSET(0xBEC7DA0)
 
-inline static constexpr unsigned int IOHKECJHIFA_TypeDefinitionIndex = 78387;
+inline static constexpr unsigned int IOHKECJHIFA_TypeDefinitionIndex = 79632;
 
 	class IOHKECJHIFA : public ::System::Object
 	{

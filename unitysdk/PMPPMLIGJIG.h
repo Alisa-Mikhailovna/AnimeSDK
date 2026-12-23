@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define PMPPMLIGJIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D978730)
+#define PMPPMLIGJIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BC080)
 
-inline static constexpr unsigned int PMPPMLIGJIG_TypeDefinitionIndex = 37984;
+inline static constexpr unsigned int PMPPMLIGJIG_TypeDefinitionIndex = 38644;
 
 	class PMPPMLIGJIG : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

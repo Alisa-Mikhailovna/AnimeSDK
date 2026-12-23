@@ -3,16 +3,16 @@
 #include "unitysdk/RPG/Client/LittleGame/BossPhase.h"
 #include "unitysdk/System/Object.h"
 
-#define OOMEABJAGJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB62A40)
+#define OOMEABJAGJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BDFD0)
 
-inline static constexpr unsigned int OOMEABJAGJE_TypeDefinitionIndex = 43349;
+inline static constexpr unsigned int OOMEABJAGJE_TypeDefinitionIndex = 43997;
 
 	class OOMEABJAGJE : public ::System::Object
 	{
 	public:
-		::System::Single EMFGEFNHOIB; // 0x10
-		::System::Int32 EHNHBJOJAAB; // 0x14
-		::RPG::Client::LittleGame::BossPhase PPOIJHJIMLL; // 0x18
+		::RPG::Client::LittleGame::BossPhase PPOIJHJIMLL; // 0x10
+		::System::Single EMFGEFNHOIB; // 0x14
+		::System::Int32 EHNHBJOJAAB; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OOMEABJAGJE_CTOR_OFFSET))(this);

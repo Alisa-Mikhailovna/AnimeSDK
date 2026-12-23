@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PingPongDropItemInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PINGPONGDROPITEMINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2E8E0)
-#define RPG_GAMECORE_PINGPONGDROPITEMINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2E740)
+#define RPG_GAMECORE_PINGPONGDROPITEMINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D8EC0)
+#define RPG_GAMECORE_PINGPONGDROPITEMINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D8D20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongDropItemInfo_TypeDefinitionIndex = 17156;
+	inline static constexpr unsigned int PingPongDropItemInfo_TypeDefinitionIndex = 17771;
 
 	class PingPongDropItemInfo : public ::RPG::GameCore::JsonConfig
 	{

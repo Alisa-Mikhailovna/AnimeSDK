@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/IPHMMEIDKHM.h"
 
-#define CHODAJIAJDG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5BA990)
+#define CHODAJIAJDG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3FDA10)
 
-inline static constexpr unsigned int CHODAJIAJDG_TypeDefinitionIndex = 42411;
+inline static constexpr unsigned int CHODAJIAJDG_TypeDefinitionIndex = 43056;
 
 	class CHODAJIAJDG : public ::IPHMMEIDKHM
 	{

@@ -24,12 +24,12 @@ namespace RPG::GameCore { class UIPanelGroup; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_GAMECOREUISETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E920D20)
-#define RPG_GAMECORE_GAMECOREUISETTING_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E915150)
+#define RPG_GAMECORE_GAMECOREUISETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B1330)
+#define RPG_GAMECORE_GAMECOREUISETTING_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7A8040)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameCoreUISetting_TypeDefinitionIndex = 17308;
+	inline static constexpr unsigned int GameCoreUISetting_TypeDefinitionIndex = 17925;
 
 	class GameCoreUISetting : public ::RPG::GameCore::JsonConfig
 	{

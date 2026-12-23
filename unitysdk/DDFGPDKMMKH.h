@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/PJPHDHBAADE.h"
 
-#define DDFGPDKMMKH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DED92C0)
+#define DDFGPDKMMKH_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED509A0)
 
-inline static constexpr unsigned int DDFGPDKMMKH_TypeDefinitionIndex = 25500;
+inline static constexpr unsigned int DDFGPDKMMKH_TypeDefinitionIndex = 26158;
 
 	class DDFGPDKMMKH : public ::PJPHDHBAADE
 	{

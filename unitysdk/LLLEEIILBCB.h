@@ -5,19 +5,19 @@ class JPMCBFLFDIL;
 namespace RPG::GameCore { class DynamicValue; }
 namespace System { class String; }
 
-#define LLLEEIILBCB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE3A740)
-#define LLLEEIILBCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE3A730)
-#define LLLEEIILBCB_DCCACKNOBKM_OFFSET UNITYSDK_OFFSET(0x1DE3A6F0)
-#define LLLEEIILBCB_FMMGNFDCMCN_OFFSET UNITYSDK_OFFSET(0x1DE3A680)
+#define LLLEEIILBCB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ECA2110)
+#define LLLEEIILBCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA2100)
+#define LLLEEIILBCB_DCCACKNOBKM_OFFSET UNITYSDK_OFFSET(0x1ECA20C0)
+#define LLLEEIILBCB_FMMGNFDCMCN_OFFSET UNITYSDK_OFFSET(0x1ECA2050)
 
-inline static constexpr unsigned int LLLEEIILBCB_TypeDefinitionIndex = 44951;
+inline static constexpr unsigned int LLLEEIILBCB_TypeDefinitionIndex = 45674;
 
 	class LLLEEIILBCB : public ::System::Object
 	{
 	public:
 		static ::JPMCBFLFDIL** StaticGet_FMJPMFEDIJL()
 		{
-			return (::JPMCBFLFDIL**)UnitySDK::FromName("", "LLLEEIILBCB")->GetStaticField(0x1060);
+			return (::JPMCBFLFDIL**)UnitySDK::FromName("", "LLLEEIILBCB")->GetStaticField(0x10E0);
 		}
 
 		::System::Void _ctor()

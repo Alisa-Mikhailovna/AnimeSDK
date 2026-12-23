@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/PropertyModifyFunction.h"
 
-#define HPHDBDFFDDJ_DHLFOMCKGGO_OFFSET UNITYSDK_OFFSET(0x3055500)
+#define HPHDBDFFDDJ_DHLFOMCKGGO_OFFSET UNITYSDK_OFFSET(0x307F2E0)
 
-inline static constexpr unsigned int HPHDBDFFDDJ_TypeDefinitionIndex = 57166;
+inline static constexpr unsigned int HPHDBDFFDDJ_TypeDefinitionIndex = 58297;
 
 	struct alignas(4) HPHDBDFFDDJ
 	{

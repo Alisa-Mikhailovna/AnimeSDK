@@ -5,24 +5,24 @@
 class GLPPDCIBMIH;
 namespace System { class Action; }
 
-#define MGMMCFLBCNM_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC1DC4A0)
-#define MGMMCFLBCNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC1DC490)
-#define MGMMCFLBCNM_GET_CALLBACK_OFFSET UNITYSDK_OFFSET(0xC1DC4D0)
-#define MGMMCFLBCNM_GET_EVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC1DC4C0)
-#define MGMMCFLBCNM_GET_FROM_OFFSET UNITYSDK_OFFSET(0xC1DC4E0)
-#define MGMMCFLBCNM_GET_TO_OFFSET UNITYSDK_OFFSET(0xC1DC4F0)
-#define MGMMCFLBCNM_GET_UID_OFFSET UNITYSDK_OFFSET(0xC1DC500)
+#define MGMMCFLBCNM_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC963FA0)
+#define MGMMCFLBCNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC963F90)
+#define MGMMCFLBCNM_GET_CALLBACK_OFFSET UNITYSDK_OFFSET(0xC963FD0)
+#define MGMMCFLBCNM_GET_EVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC963FC0)
+#define MGMMCFLBCNM_GET_FROM_OFFSET UNITYSDK_OFFSET(0xC963FE0)
+#define MGMMCFLBCNM_GET_TO_OFFSET UNITYSDK_OFFSET(0xC963FF0)
+#define MGMMCFLBCNM_GET_UID_OFFSET UNITYSDK_OFFSET(0xC964000)
 
-inline static constexpr unsigned int MGMMCFLBCNM_TypeDefinitionIndex = 78389;
+inline static constexpr unsigned int MGMMCFLBCNM_TypeDefinitionIndex = 79634;
 
 	class MGMMCFLBCNM : public ::System::Object
 	{
 	public:
-		::GLPPDCIBMIH* _From_k__BackingField; // 0x10
+		::GLPPDCIBMIH* _To_k__BackingField; // 0x10
 		::System::Action* _Callback_k__BackingField; // 0x18
-		::GLPPDCIBMIH* _To_k__BackingField; // 0x20
-		::RPG::Client::DiceCombat::DiceCombatV2DiceExchangeEventType _EventType_k__BackingField; // 0x28
-		::System::UInt32 _UID_k__BackingField; // 0x2C
+		::GLPPDCIBMIH* _From_k__BackingField; // 0x20
+		::System::UInt32 _UID_k__BackingField; // 0x28
+		::RPG::Client::DiceCombat::DiceCombatV2DiceExchangeEventType _EventType_k__BackingField; // 0x2C
 		::System::Void _ctor(::RPG::Client::DiceCombat::DiceCombatV2DiceExchangeEventType a1, ::System::Action* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::DiceCombat::DiceCombatV2DiceExchangeEventType, ::System::Action*))((::PBYTE)hIl2Cpp + MGMMCFLBCNM_CTOR_OFFSET))(this, a1, a2);

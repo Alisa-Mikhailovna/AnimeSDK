@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Base64ArgumentMarshaler_1_TypeDefinitionIndex = 36130;
+	inline static constexpr unsigned int Base64ArgumentMarshaler_1_TypeDefinitionIndex = 36888;
 
 	template <typename T>
 	class Base64ArgumentMarshaler_1 : public ::System::Object

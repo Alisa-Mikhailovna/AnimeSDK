@@ -4,10 +4,10 @@
 class BLCOAJAODFE;
 namespace System { class String; }
 
-#define KFLOFDNCIPO___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBC556D0)
-#define KFLOFDNCIPO___C__DISPLAYCLASS9_0__COMPILE_B__0_OFFSET UNITYSDK_OFFSET(0xBC55760)
+#define KFLOFDNCIPO___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC341C80)
+#define KFLOFDNCIPO___C__DISPLAYCLASS9_0__COMPILE_B__0_OFFSET UNITYSDK_OFFSET(0xC341D10)
 
-inline static constexpr unsigned int KFLOFDNCIPO___c__DisplayClass9_0_TypeDefinitionIndex = 67036;
+inline static constexpr unsigned int KFLOFDNCIPO___c__DisplayClass9_0_TypeDefinitionIndex = 68228;
 
 	class KFLOFDNCIPO___c__DisplayClass9_0 : public ::System::Object
 	{

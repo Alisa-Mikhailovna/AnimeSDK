@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class AddGlobalDynamicOffset; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CFADBIEBBDL_CTOR_OFFSET UNITYSDK_OFFSET(0xD360340)
-#define CFADBIEBBDL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD360350)
-#define CFADBIEBBDL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD360390)
-#define CFADBIEBBDL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD360840)
-#define CFADBIEBBDL_TICK_OFFSET UNITYSDK_OFFSET(0xD360890)
+#define CFADBIEBBDL_CTOR_OFFSET UNITYSDK_OFFSET(0xDD673C0)
+#define CFADBIEBBDL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xDD673D0)
+#define CFADBIEBBDL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDD67410)
+#define CFADBIEBBDL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xDD678C0)
+#define CFADBIEBBDL_TICK_OFFSET UNITYSDK_OFFSET(0xDD67910)
 
-inline static constexpr unsigned int CFADBIEBBDL_TypeDefinitionIndex = 59098;
+inline static constexpr unsigned int CFADBIEBBDL_TypeDefinitionIndex = 60230;
 
 	class CFADBIEBBDL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::AddGlobalDynamicOffset* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::AddGlobalDynamicOffset* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AddGlobalDynamicOffset* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AddGlobalDynamicOffset*))((::PBYTE)hIl2Cpp + CFADBIEBBDL_CTOR_OFFSET))(this, a1, a2);

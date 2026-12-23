@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IAPIIEJHLMP_TypeDefinitionIndex = 28719;
+inline static constexpr unsigned int IAPIIEJHLMP_TypeDefinitionIndex = 29479;
 
 	enum class IAPIIEJHLMP : ::System::Int32
 	{

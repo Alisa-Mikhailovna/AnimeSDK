@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueCandyCrashConfigRow; }
 
-#define RPG_GAMECORE_ROGUECANDYCRASHCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF8990)
-#define RPG_GAMECORE_ROGUECANDYCRASHCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBF82D0)
+#define RPG_GAMECORE_ROGUECANDYCRASHCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA9FB70)
+#define RPG_GAMECORE_ROGUECANDYCRASHCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA9F4B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueCandyCrashConfigRow_TypeDefinitionIndex = 14834;
+	inline static constexpr unsigned int RogueCandyCrashConfigRow_TypeDefinitionIndex = 15202;
 
 	class RogueCandyCrashConfigRow : public ::System::Object
 	{

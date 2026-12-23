@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityAetherDivideDataStatus_TypeDefinitionIndex = 62770;
+	inline static constexpr unsigned int ActivityAetherDivideDataStatus_TypeDefinitionIndex = 63946;
 
 	enum class ActivityAetherDivideDataStatus : ::System::Int32
 	{

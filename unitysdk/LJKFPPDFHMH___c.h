@@ -4,18 +4,18 @@
 class LJKFPPDFHMH;
 namespace System { class Object; }
 
-#define LJKFPPDFHMH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCA72F0)
-#define LJKFPPDFHMH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA7330)
-#define LJKFPPDFHMH___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FCA7340)
+#define LJKFPPDFHMH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B86DA0)
+#define LJKFPPDFHMH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B86DE0)
+#define LJKFPPDFHMH___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20B86DF0)
 
-inline static constexpr unsigned int LJKFPPDFHMH___c_TypeDefinitionIndex = 31095;
+inline static constexpr unsigned int LJKFPPDFHMH___c_TypeDefinitionIndex = 31853;
 
 	class LJKFPPDFHMH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39BB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x217C0);
 		}
 
 		static ::System::Void _cctor()

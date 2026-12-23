@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetLockHP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AGGIDADFNAC_CTOR_OFFSET UNITYSDK_OFFSET(0xD5E69A0)
-#define AGGIDADFNAC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD5E69D0)
+#define AGGIDADFNAC_CTOR_OFFSET UNITYSDK_OFFSET(0xF565340)
+#define AGGIDADFNAC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF565370)
 
-inline static constexpr unsigned int AGGIDADFNAC_TypeDefinitionIndex = 56334;
+inline static constexpr unsigned int AGGIDADFNAC_TypeDefinitionIndex = 57463;
 
 	class AGGIDADFNAC
 	{

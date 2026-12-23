@@ -3,10 +3,10 @@
 class JCBAIKOADID;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GFLFBNLAKOH_CTOR_OFFSET UNITYSDK_OFFSET(0x16935F10)
-#define GFLFBNLAKOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16935F40)
+#define GFLFBNLAKOH_CTOR_OFFSET UNITYSDK_OFFSET(0x17487880)
+#define GFLFBNLAKOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x174878B0)
 
-inline static constexpr unsigned int GFLFBNLAKOH_TypeDefinitionIndex = 55737;
+inline static constexpr unsigned int GFLFBNLAKOH_TypeDefinitionIndex = 56866;
 
 	class GFLFBNLAKOH
 	{

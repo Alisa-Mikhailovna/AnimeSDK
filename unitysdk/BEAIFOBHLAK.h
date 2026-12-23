@@ -3,10 +3,10 @@
 class NFFBDBNDOCG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BEAIFOBHLAK_CTOR_OFFSET UNITYSDK_OFFSET(0xB7C0010)
-#define BEAIFOBHLAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7C0040)
+#define BEAIFOBHLAK_CTOR_OFFSET UNITYSDK_OFFSET(0xBEDD0E0)
+#define BEAIFOBHLAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEDD110)
 
-inline static constexpr unsigned int BEAIFOBHLAK_TypeDefinitionIndex = 56795;
+inline static constexpr unsigned int BEAIFOBHLAK_TypeDefinitionIndex = 57924;
 
 	class BEAIFOBHLAK
 	{

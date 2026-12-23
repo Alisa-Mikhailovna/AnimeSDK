@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define DKLMLMFPLFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D777150)
+#define DKLMLMFPLFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BA1B0)
 
-inline static constexpr unsigned int DKLMLMFPLFB_TypeDefinitionIndex = 37805;
+inline static constexpr unsigned int DKLMLMFPLFB_TypeDefinitionIndex = 38465;
 
 	class DKLMLMFPLFB : public ::System::Attribute
 	{

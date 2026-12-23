@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GDADEGMMPPD;
 
-#define KPEKFHGKGFN___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE0A010)
-#define KPEKFHGKGFN___C__DISPLAYCLASS4_0__GETSPONSOR_B__0_OFFSET UNITYSDK_OFFSET(0xBE0A500)
+#define KPEKFHGKGFN___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC575670)
+#define KPEKFHGKGFN___C__DISPLAYCLASS4_0__GETSPONSOR_B__0_OFFSET UNITYSDK_OFFSET(0xC575B60)
 
-inline static constexpr unsigned int KPEKFHGKGFN___c__DisplayClass4_0_TypeDefinitionIndex = 83117;
+inline static constexpr unsigned int KPEKFHGKGFN___c__DisplayClass4_0_TypeDefinitionIndex = 85025;
 
 	class KPEKFHGKGFN___c__DisplayClass4_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GameObjectPoolInUseState_TypeDefinitionIndex = 60655;
+	inline static constexpr unsigned int GameObjectPoolInUseState_TypeDefinitionIndex = 61792;
 
 	enum class GameObjectPoolInUseState : ::System::Byte
 	{

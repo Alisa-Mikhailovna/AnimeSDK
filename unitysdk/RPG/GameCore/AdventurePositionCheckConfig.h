@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdventurePositionCheckConfig; }
 
-#define RPG_GAMECORE_ADVENTUREPOSITIONCHECKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5DB6B0)
-#define RPG_GAMECORE_ADVENTUREPOSITIONCHECKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5DB2A0)
+#define RPG_GAMECORE_ADVENTUREPOSITIONCHECKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F487460)
+#define RPG_GAMECORE_ADVENTUREPOSITIONCHECKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F487050)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventurePositionCheckConfig_TypeDefinitionIndex = 16446;
+	inline static constexpr unsigned int AdventurePositionCheckConfig_TypeDefinitionIndex = 16877;
 
 	class AdventurePositionCheckConfig : public ::RPG::GameCore::JsonConfig
 	{

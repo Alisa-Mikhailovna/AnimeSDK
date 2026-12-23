@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitTurnCount; }
 
-#define RPG_GAMECORE_WAITTURNCOUNT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB6850)
-#define RPG_GAMECORE_WAITTURNCOUNT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB68B0)
-#define RPG_GAMECORE_WAITTURNCOUNT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB67D0)
+#define RPG_GAMECORE_WAITTURNCOUNT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD607C0)
+#define RPG_GAMECORE_WAITTURNCOUNT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD60820)
+#define RPG_GAMECORE_WAITTURNCOUNT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD60740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitTurnCount_TypeDefinitionIndex = 23858;
+	inline static constexpr unsigned int WaitTurnCount_TypeDefinitionIndex = 24508;
 
 	class WaitTurnCount : public ::RPG::GameCore::TaskConfig
 	{

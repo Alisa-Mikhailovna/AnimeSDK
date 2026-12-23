@@ -5,12 +5,12 @@
 class ELGLKEAPLGM;
 namespace RPG::Client { class GridFightEquipItemData; }
 
-#define RPG_CLIENT_GRIDFIGHTFORGEEQUIPAWARDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF6870)
-#define RPG_CLIENT_GRIDFIGHTFORGEEQUIPAWARDDATA_GET_EQUIPITEMDATA_OFFSET UNITYSDK_OFFSET(0xDAF68C0)
+#define RPG_CLIENT_GRIDFIGHTFORGEEQUIPAWARDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE47FD20)
+#define RPG_CLIENT_GRIDFIGHTFORGEEQUIPAWARDDATA_GET_EQUIPITEMDATA_OFFSET UNITYSDK_OFFSET(0xE47FD70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightForgeEquipAwardData_TypeDefinitionIndex = 66585;
+	inline static constexpr unsigned int GridFightForgeEquipAwardData_TypeDefinitionIndex = 67777;
 
 	class GridFightForgeEquipAwardData : public ::RPG::Client::GridFightForgeAwardData
 	{

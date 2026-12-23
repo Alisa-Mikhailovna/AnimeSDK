@@ -3,7 +3,7 @@
 
 namespace UnityEngine::TextCore::LowLevel
 {
-	inline static constexpr unsigned int GlyphLoadFlags_TypeDefinitionIndex = 5854;
+	inline static constexpr unsigned int GlyphLoadFlags_TypeDefinitionIndex = 5867;
 
 	enum class GlyphLoadFlags : ::System::Int32
 	{

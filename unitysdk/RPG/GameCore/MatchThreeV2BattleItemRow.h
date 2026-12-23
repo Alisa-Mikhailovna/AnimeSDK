@@ -7,32 +7,32 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeV2BattleItemRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREEV2BATTLEITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA76520)
-#define RPG_GAMECORE_MATCHTHREEV2BATTLEITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA75EF0)
+#define RPG_GAMECORE_MATCHTHREEV2BATTLEITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F920980)
+#define RPG_GAMECORE_MATCHTHREEV2BATTLEITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F920350)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeV2BattleItemRow_TypeDefinitionIndex = 11999;
+	inline static constexpr unsigned int MatchThreeV2BattleItemRow_TypeDefinitionIndex = 12362;
 
 	class MatchThreeV2BattleItemRow : public ::System::Object
 	{
 	public:
-		::System::String* ItemEffectJson; // 0x10
-		::System::String* ItemIcon; // 0x18
-		::RPG::Client::TextID ItemHint; // 0x20
-		::RPG::Client::TextID ItemLevelUpDesc; // 0x30
-		::RPG::Client::TextID ItemDesc; // 0x40
-		::RPG::Client::TextID ItemUseFailHint; // 0x50
-		::RPG::GameCore::MatchThreePropType PropType; // 0x60
-		::System::UInt32 BattleItemID; // 0x64
-		::System::UInt32 InputGridCount; // 0x68
-		::System::Boolean IsUnlock; // 0x6C
+		::System::String* ItemIcon; // 0x10
+		::System::String* ItemEffectJson; // 0x18
+		::RPG::Client::TextID ItemLevelUpDesc; // 0x20
+		::System::UInt32 Order; // 0x30
+		::System::UInt32 LevelUpCost; // 0x34
+		::RPG::Client::TextID ItemDesc; // 0x38
+		::RPG::Client::TextID ItemName; // 0x48
+		::System::UInt32 InputGridCount; // 0x58
+		::RPG::GameCore::MatchThreePropType PropType; // 0x5C
+		::System::Boolean IsUnlock; // 0x60
 		::System::Byte _padding0[0x3];
-		::RPG::Client::TextID ItemName; // 0x70
-		::System::UInt32 ItemLevel; // 0x80
-		::System::UInt32 LevelUpCost; // 0x84
-		::System::UInt32 Order; // 0x88
-		::System::UInt32 ItemUseCount; // 0x8C
+		::System::UInt32 ItemLevel; // 0x64
+		::System::UInt32 BattleItemID; // 0x68
+		::System::UInt32 ItemUseCount; // 0x6C
+		::RPG::Client::TextID ItemHint; // 0x70
+		::RPG::Client::TextID ItemUseFailHint; // 0x80
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MATCHTHREEV2BATTLEITEMROW_CTOR_OFFSET))(this);

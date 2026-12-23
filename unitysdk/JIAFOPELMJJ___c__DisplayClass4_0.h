@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DHAFGMHPMHG_NNIFNAGDEHL;
+class DHAFGMHPMHG_MPLJCIFLIBO;
 class KPNOBBFKNHA;
 
-#define JIAFOPELMJJ___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9EEDA0)
-#define JIAFOPELMJJ___C__DISPLAYCLASS4_0__ONDESIGNDATAHPATCHFINISH_B__0_OFFSET UNITYSDK_OFFSET(0xBA08DB0)
+#define JIAFOPELMJJ___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0D5C70)
+#define JIAFOPELMJJ___C__DISPLAYCLASS4_0__ONDESIGNDATAHPATCHFINISH_B__0_OFFSET UNITYSDK_OFFSET(0xC0EFD90)
 
-inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass4_0_TypeDefinitionIndex = 60793;
+inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass4_0_TypeDefinitionIndex = 61930;
 
 	class JIAFOPELMJJ___c__DisplayClass4_0 : public ::System::Object
 	{
@@ -18,9 +18,9 @@ inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass4_0_TypeDefini
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JIAFOPELMJJ___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean _OnDesignDataHPatchFinish_b__0(::DHAFGMHPMHG_NNIFNAGDEHL* a1)
+		::System::Boolean _OnDesignDataHPatchFinish_b__0(::DHAFGMHPMHG_MPLJCIFLIBO* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::DHAFGMHPMHG_NNIFNAGDEHL*))((::PBYTE)hIl2Cpp + JIAFOPELMJJ___C__DISPLAYCLASS4_0__ONDESIGNDATAHPATCHFINISH_B__0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::DHAFGMHPMHG_MPLJCIFLIBO*))((::PBYTE)hIl2Cpp + JIAFOPELMJJ___C__DISPLAYCLASS4_0__ONDESIGNDATAHPATCHFINISH_B__0_OFFSET))(this, a1);
 		}
 
 	};

@@ -4,18 +4,18 @@
 class OKKEJHPLMLA;
 namespace System { class Object; }
 
-#define OKKEJHPLMLA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F145290)
-#define OKKEJHPLMLA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1452D0)
-#define OKKEJHPLMLA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F1452E0)
+#define OKKEJHPLMLA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2002CDA0)
+#define OKKEJHPLMLA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2002CDE0)
+#define OKKEJHPLMLA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2002CDF0)
 
-inline static constexpr unsigned int OKKEJHPLMLA___c_TypeDefinitionIndex = 27104;
+inline static constexpr unsigned int OKKEJHPLMLA___c_TypeDefinitionIndex = 27822;
 
 	class OKKEJHPLMLA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E6D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33B0);
 		}
 
 		static ::System::Void _cctor()

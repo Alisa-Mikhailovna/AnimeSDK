@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleAssetPreload_AssetState_TypeDefinitionIndex = 60938;
+	inline static constexpr unsigned int BattleAssetPreload_AssetState_TypeDefinitionIndex = 62075;
 
 	struct alignas(4) BattleAssetPreload_AssetState
 	{

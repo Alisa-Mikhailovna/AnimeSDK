@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int ShaderPropertyType_TypeDefinitionIndex = 4904;
+	inline static constexpr unsigned int ShaderPropertyType_TypeDefinitionIndex = 4916;
 
 	enum class ShaderPropertyType : ::System::Int32
 	{

@@ -4,17 +4,17 @@
 #include "unitysdk/System/Nullable_1.h"
 #include "unitysdk/System/Object.h"
 
-#define EJGNKNAGOON_CTOR_OFFSET UNITYSDK_OFFSET(0x1641C1C0)
+#define EJGNKNAGOON_CTOR_OFFSET UNITYSDK_OFFSET(0x16EDAD50)
 
-inline static constexpr unsigned int EJGNKNAGOON_TypeDefinitionIndex = 58957;
+inline static constexpr unsigned int EJGNKNAGOON_TypeDefinitionIndex = 60088;
 
 	class EJGNKNAGOON : public ::System::Object
 	{
 	public:
-		::RPG::MVector3 IGOFLKEBFLA; // 0x10
-		::System::Nullable_1<::RPG::MVector3> CJENCLECEHB; // 0x1C
+		::System::Single KLPCBAHLDBA; // 0x10
+		::System::Nullable_1<::RPG::MVector3> CJENCLECEHB; // 0x14
 		::System::Byte _padding0[0x8];
-		::System::Single KLPCBAHLDBA; // 0x2C
+		::RPG::MVector3 IGOFLKEBFLA; // 0x24
 		::RPG::MVector3 KJHBKJPKBOP; // 0x30
 		::System::Void _ctor()
 		{

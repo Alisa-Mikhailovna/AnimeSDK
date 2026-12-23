@@ -4,10 +4,10 @@ namespace RPG::Client::LittleGame { class ElfRestaurantGameEntity; }
 namespace RPG::GameCore { class ST_ElfByIsWaiterState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNJFLBGAGDD_CTOR_OFFSET UNITYSDK_OFFSET(0x126F5210)
-#define DNJFLBGAGDD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x126F5290)
+#define DNJFLBGAGDD_CTOR_OFFSET UNITYSDK_OFFSET(0x13E1AA00)
+#define DNJFLBGAGDD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x13E1AA80)
 
-inline static constexpr unsigned int DNJFLBGAGDD_TypeDefinitionIndex = 53255;
+inline static constexpr unsigned int DNJFLBGAGDD_TypeDefinitionIndex = 54368;
 
 	class DNJFLBGAGDD
 	{

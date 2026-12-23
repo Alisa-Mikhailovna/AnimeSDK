@@ -5,9 +5,9 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define SYSTEM_APPCONTEXT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2265F0)
-#define SYSTEM_APPCONTEXT_INITIALIZEDEFAULTSWITCHVALUES_OFFSET UNITYSDK_OFFSET(0x1D226030)
-#define SYSTEM_APPCONTEXT_TRYGETSWITCH_OFFSET UNITYSDK_OFFSET(0x1D226190)
+#define SYSTEM_APPCONTEXT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E064450)
+#define SYSTEM_APPCONTEXT_INITIALIZEDEFAULTSWITCHVALUES_OFFSET UNITYSDK_OFFSET(0x1E063E90)
+#define SYSTEM_APPCONTEXT_TRYGETSWITCH_OFFSET UNITYSDK_OFFSET(0x1E063FF0)
 
 namespace System
 {
@@ -18,12 +18,12 @@ namespace System
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>** StaticGet_s_switchMap()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)UnitySDK::FromName("System", "AppContext")->GetStaticField(0xCB20);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)UnitySDK::FromName("System", "AppContext")->GetStaticField(0x6370);
 		}
 
 		static ::System::Boolean* StaticGet_s_defaultsInitialized()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("System", "AppContext")->GetStaticField(0x17C0);
+			return (::System::Boolean*)UnitySDK::FromName("System", "AppContext")->GetStaticField(0x3820);
 		}
 
 		static ::System::Void _cctor()

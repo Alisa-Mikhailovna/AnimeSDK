@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int V470CurveMovePuzzlePhase_TypeDefinitionIndex = 81683;
+	inline static constexpr unsigned int V470CurveMovePuzzlePhase_TypeDefinitionIndex = 83588;
 
 	enum class V470CurveMovePuzzlePhase : ::System::Int32
 	{

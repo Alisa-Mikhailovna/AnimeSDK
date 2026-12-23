@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::Networking { class UnityWebRequest; }
 
-#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYWEBREQUESTRESULTEXTENSIONS_ISERROR_OFFSET UNITYSDK_OFFSET(0x203D1C60)
+#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYWEBREQUESTRESULTEXTENSIONS_ISERROR_OFFSET UNITYSDK_OFFSET(0x212CAF10)
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int UnityWebRequestResultExtensions_TypeDefinitionIndex = 39618;
+	inline static constexpr unsigned int UnityWebRequestResultExtensions_TypeDefinitionIndex = 40277;
 
 	class UnityWebRequestResultExtensions : public ::System::Object
 	{

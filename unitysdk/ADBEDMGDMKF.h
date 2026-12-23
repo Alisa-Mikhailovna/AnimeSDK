@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/FiveDim/PropMoveState.h"
 #include "unitysdk/System/Object.h"
 
-#define ADBEDMGDMKF_DNPIOGOPBAD_OFFSET UNITYSDK_OFFSET(0x1D9F9640)
+#define ADBEDMGDMKF_DNPIOGOPBAD_OFFSET UNITYSDK_OFFSET(0x1E83D5D0)
 
-inline static constexpr unsigned int ADBEDMGDMKF_TypeDefinitionIndex = 44555;
+inline static constexpr unsigned int ADBEDMGDMKF_TypeDefinitionIndex = 45213;
 
 	class ADBEDMGDMKF : public ::System::Object
 	{

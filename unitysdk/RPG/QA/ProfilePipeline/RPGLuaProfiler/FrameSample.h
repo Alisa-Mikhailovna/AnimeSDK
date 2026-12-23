@@ -4,11 +4,11 @@
 namespace RPG::QA::ProfilePipeline::RPGLuaProfiler { class Sample; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_QA_PROFILEPIPELINE_RPGLUAPROFILER_FRAMESAMPLE_CTOR_OFFSET UNITYSDK_OFFSET(0xF348810)
+#define RPG_QA_PROFILEPIPELINE_RPGLUAPROFILER_FRAMESAMPLE_CTOR_OFFSET UNITYSDK_OFFSET(0xFD111F0)
 
 namespace RPG::QA::ProfilePipeline::RPGLuaProfiler
 {
-	inline static constexpr unsigned int FrameSample_TypeDefinitionIndex = 52914;
+	inline static constexpr unsigned int FrameSample_TypeDefinitionIndex = 54026;
 
 	class FrameSample : public ::System::Object
 	{

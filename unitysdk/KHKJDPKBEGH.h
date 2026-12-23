@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KHKJDPKBEGH_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E285AD0)
-#define KHKJDPKBEGH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E286050)
-#define KHKJDPKBEGH_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E285C40)
-#define KHKJDPKBEGH_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1E285900)
-#define KHKJDPKBEGH_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E285500)
-#define KHKJDPKBEGH_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E285790)
-#define KHKJDPKBEGH_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E285CE0)
-#define KHKJDPKBEGH_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E285D30)
-#define KHKJDPKBEGH_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E285B10)
-#define KHKJDPKBEGH_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E285730)
-#define KHKJDPKBEGH_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E285980)
-#define KHKJDPKBEGH_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E285BA0)
-#define KHKJDPKBEGH_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E285480)
+#define KHKJDPKBEGH_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F113F80)
+#define KHKJDPKBEGH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F114550)
+#define KHKJDPKBEGH_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1140F0)
+#define KHKJDPKBEGH_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1F113D70)
+#define KHKJDPKBEGH_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F113970)
+#define KHKJDPKBEGH_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F113C00)
+#define KHKJDPKBEGH_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F114190)
+#define KHKJDPKBEGH_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1141E0)
+#define KHKJDPKBEGH_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F113FC0)
+#define KHKJDPKBEGH_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F113BA0)
+#define KHKJDPKBEGH_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F113DF0)
+#define KHKJDPKBEGH_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F114050)
+#define KHKJDPKBEGH_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1138F0)
 
-inline static constexpr unsigned int KHKJDPKBEGH_TypeDefinitionIndex = 11312;
+inline static constexpr unsigned int KHKJDPKBEGH_TypeDefinitionIndex = 11644;
 
 	class KHKJDPKBEGH : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityDiceCombatStageRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityDiceCombatStageRow*>**)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0x2D890);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0x39A20);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0x2D898);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0x39A28);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityDiceCombatStageRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0x2D8A0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityDiceCombatStageRow*>**)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0x39A30);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0x9820);
+			return (::System::Boolean*)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0xD7C0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0x9821);
+			return (::System::Byte*)UnitySDK::FromName("", "KHKJDPKBEGH")->GetStaticField(0xD7C1);
 		}
 
 		static ::System::Void _cctor()

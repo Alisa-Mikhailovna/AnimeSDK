@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::TeamTowersCore
 {
-	inline static constexpr unsigned int TeamTowersStatType_TypeDefinitionIndex = 38051;
+	inline static constexpr unsigned int TeamTowersStatType_TypeDefinitionIndex = 38711;
 
 	enum class TeamTowersStatType : ::System::Int32
 	{

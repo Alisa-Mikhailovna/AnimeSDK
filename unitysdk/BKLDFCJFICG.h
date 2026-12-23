@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FourRotateVoxelChestHintConfig; }
 
-#define BKLDFCJFICG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3D0F0)
+#define BKLDFCJFICG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88B0B0)
 
-inline static constexpr unsigned int BKLDFCJFICG_TypeDefinitionIndex = 44223;
+inline static constexpr unsigned int BKLDFCJFICG_TypeDefinitionIndex = 44881;
 
 	class BKLDFCJFICG : public ::System::Object
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_RPGQUALITYSETTINGSFORDEFAULTLEVEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE88FD30)
+#define RPG_CLIENT_RPGQUALITYSETTINGSFORDEFAULTLEVEL_CTOR_OFFSET UNITYSDK_OFFSET(0xF245E10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGQualitySettingsForDefaultLevel_TypeDefinitionIndex = 69886;
+	inline static constexpr unsigned int RPGQualitySettingsForDefaultLevel_TypeDefinitionIndex = 71088;
 
 	class RPGQualitySettingsForDefaultLevel : public ::System::Object
 	{

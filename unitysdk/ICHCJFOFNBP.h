@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchOnPartialFlipDevice; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ICHCJFOFNBP_CTOR_OFFSET UNITYSDK_OFFSET(0x16DF9600)
-#define ICHCJFOFNBP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DF9630)
+#define ICHCJFOFNBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1793D750)
+#define ICHCJFOFNBP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1793D780)
 
-inline static constexpr unsigned int ICHCJFOFNBP_TypeDefinitionIndex = 53920;
+inline static constexpr unsigned int ICHCJFOFNBP_TypeDefinitionIndex = 55049;
 
 	class ICHCJFOFNBP
 	{

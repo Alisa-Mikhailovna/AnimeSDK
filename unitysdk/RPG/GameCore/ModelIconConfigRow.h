@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ModelIconConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MODELICONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA60C0)
-#define RPG_GAMECORE_MODELICONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAA5F90)
+#define RPG_GAMECORE_MODELICONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F950630)
+#define RPG_GAMECORE_MODELICONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F950500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModelIconConfigRow_TypeDefinitionIndex = 12645;
+	inline static constexpr unsigned int ModelIconConfigRow_TypeDefinitionIndex = 13010;
 
 	class ModelIconConfigRow : public ::System::Object
 	{

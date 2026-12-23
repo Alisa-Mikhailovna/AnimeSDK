@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraDuelPresetTeamConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERADUELPRESETTEAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B7EA0)
-#define RPG_GAMECORE_CHIMERADUELPRESETTEAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7B7B30)
+#define RPG_GAMECORE_CHIMERADUELPRESETTEAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F666680)
+#define RPG_GAMECORE_CHIMERADUELPRESETTEAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F666310)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelPresetTeamConfig_TypeDefinitionIndex = 16185;
+	inline static constexpr unsigned int ChimeraDuelPresetTeamConfig_TypeDefinitionIndex = 16555;
 
 	class ChimeraDuelPresetTeamConfig : public ::RPG::GameCore::JsonConfig
 	{

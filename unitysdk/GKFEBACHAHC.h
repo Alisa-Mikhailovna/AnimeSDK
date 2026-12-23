@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GKFEBACHAHC_TypeDefinitionIndex = 25860;
+inline static constexpr unsigned int GKFEBACHAHC_TypeDefinitionIndex = 26518;
 
 	enum class GKFEBACHAHC : ::System::Int32
 	{

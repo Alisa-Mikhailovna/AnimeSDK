@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PuzzleType_TypeDefinitionIndex = 81516;
+	inline static constexpr unsigned int PuzzleType_TypeDefinitionIndex = 83421;
 
 	enum class PuzzleType : ::System::Int32
 	{

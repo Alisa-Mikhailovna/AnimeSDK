@@ -3,10 +3,10 @@
 #include "unitysdk/MLKDDLHNNHH.h"
 namespace RPG::Client { class PlanetFesFloatingController; }
 
-#define MFDDEJCPLON_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A2C50)
-#define MFDDEJCPLON_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xC1A2C00)
+#define MFDDEJCPLON_CTOR_OFFSET UNITYSDK_OFFSET(0xC925850)
+#define MFDDEJCPLON_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xC925800)
 
-inline static constexpr unsigned int MFDDEJCPLON_TypeDefinitionIndex = 76611;
+inline static constexpr unsigned int MFDDEJCPLON_TypeDefinitionIndex = 77855;
 
 	class MFDDEJCPLON : public ::MLKDDLHNNHH
 	{

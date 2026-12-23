@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DifficultyAdjustmentStageRow; }
 
-#define RPG_GAMECORE_DIFFICULTYADJUSTMENTSTAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E854760)
-#define RPG_GAMECORE_DIFFICULTYADJUSTMENTSTAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E854650)
+#define RPG_GAMECORE_DIFFICULTYADJUSTMENTSTAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E96A0)
+#define RPG_GAMECORE_DIFFICULTYADJUSTMENTSTAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6E9590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DifficultyAdjustmentStageRow_TypeDefinitionIndex = 15330;
+	inline static constexpr unsigned int DifficultyAdjustmentStageRow_TypeDefinitionIndex = 15700;
 
 	class DifficultyAdjustmentStageRow : public ::System::Object
 	{

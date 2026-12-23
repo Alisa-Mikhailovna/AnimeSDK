@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class RtBattleVCameraConfigChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ECKNFOACLIB_CTOR_OFFSET UNITYSDK_OFFSET(0x13AC5350)
-#define ECKNFOACLIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13AC5370)
+#define ECKNFOACLIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1522EE80)
+#define ECKNFOACLIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1522EEA0)
 
-inline static constexpr unsigned int ECKNFOACLIB_TypeDefinitionIndex = 55323;
+inline static constexpr unsigned int ECKNFOACLIB_TypeDefinitionIndex = 56452;
 
 	class ECKNFOACLIB : public ::FGAOFFOELCH
 	{

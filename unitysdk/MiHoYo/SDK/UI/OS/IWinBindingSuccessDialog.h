@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int IWinBindingSuccessDialog_TypeDefinitionIndex = 8461;
+	inline static constexpr unsigned int IWinBindingSuccessDialog_TypeDefinitionIndex = 8524;
 
 	class IWinBindingSuccessDialog
 	{

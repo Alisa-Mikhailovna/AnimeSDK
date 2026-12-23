@@ -4,13 +4,13 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define SOFA_CORE_SIMPLECOMMAND_CANEXECUTE_OFFSET UNITYSDK_OFFSET(0x1FF419C0)
-#define SOFA_CORE_SIMPLECOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF419B0)
-#define SOFA_CORE_SIMPLECOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1FF41A10)
+#define SOFA_CORE_SIMPLECOMMAND_CANEXECUTE_OFFSET UNITYSDK_OFFSET(0x20E3C110)
+#define SOFA_CORE_SIMPLECOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0x20E3C100)
+#define SOFA_CORE_SIMPLECOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0x20E3C160)
 
 namespace Sofa::Core
 {
-	inline static constexpr unsigned int SimpleCommand_TypeDefinitionIndex = 45155;
+	inline static constexpr unsigned int SimpleCommand_TypeDefinitionIndex = 45887;
 
 	class SimpleCommand : public ::System::Object
 	{

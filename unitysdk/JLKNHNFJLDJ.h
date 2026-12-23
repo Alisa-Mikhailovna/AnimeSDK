@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define JLKNHNFJLDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBA782D0)
-#define JLKNHNFJLDJ_TOSTRING_OFFSET UNITYSDK_OFFSET(0xBA782E0)
-#define JLKNHNFJLDJ_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xBA783A0)
+#define JLKNHNFJLDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC1677C0)
+#define JLKNHNFJLDJ_TOSTRING_OFFSET UNITYSDK_OFFSET(0xC1677D0)
+#define JLKNHNFJLDJ_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xC167890)
 
-inline static constexpr unsigned int JLKNHNFJLDJ_TypeDefinitionIndex = 69012;
+inline static constexpr unsigned int JLKNHNFJLDJ_TypeDefinitionIndex = 70213;
 
 	class JLKNHNFJLDJ : public ::System::Object
 	{

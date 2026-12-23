@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int RoadRashLapCompleteData_TypeDefinitionIndex = 84454;
+	inline static constexpr unsigned int RoadRashLapCompleteData_TypeDefinitionIndex = 87126;
 
 	struct alignas(4) RoadRashLapCompleteData
 	{

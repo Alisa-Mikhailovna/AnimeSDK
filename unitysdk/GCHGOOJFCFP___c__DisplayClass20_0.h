@@ -5,16 +5,16 @@ class AGCPAMNLCGN;
 class GCHGOOJFCFP;
 namespace RPG::Client::LittleGame::CakeRace { class CakeRaceCellWrapperMonoView; }
 
-#define GCHGOOJFCFP___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0x168A6460)
-#define GCHGOOJFCFP___C__DISPLAYCLASS20_0___PLAYCELLAPPEARANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x168A6470)
+#define GCHGOOJFCFP___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0x173EC800)
+#define GCHGOOJFCFP___C__DISPLAYCLASS20_0___PLAYCELLAPPEARANIMATION_B__0_OFFSET UNITYSDK_OFFSET(0x173EC810)
 
-inline static constexpr unsigned int GCHGOOJFCFP___c__DisplayClass20_0_TypeDefinitionIndex = 80825;
+inline static constexpr unsigned int GCHGOOJFCFP___c__DisplayClass20_0_TypeDefinitionIndex = 82406;
 
 	class GCHGOOJFCFP___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::LittleGame::CakeRace::CakeRaceCellWrapperMonoView* cellWrapperView; // 0x10
-		::GCHGOOJFCFP* __4__this; // 0x18
+		::GCHGOOJFCFP* __4__this; // 0x10
+		::RPG::Client::LittleGame::CakeRace::CakeRaceCellWrapperMonoView* cellWrapperView; // 0x18
 		::AGCPAMNLCGN* sectionEntity; // 0x20
 		::AGCPAMNLCGN* cellEntity; // 0x28
 		::System::Void _ctor()

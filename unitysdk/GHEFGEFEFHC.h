@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/ModifierBehaviorFlag.h"
 namespace RPG::GameCore { class TurnBasedAbilityComponent; }
 
-inline static constexpr unsigned int GHEFGEFEFHC_TypeDefinitionIndex = 57032;
+inline static constexpr unsigned int GHEFGEFEFHC_TypeDefinitionIndex = 58162;
 
 	struct alignas(8) GHEFGEFEFHC
 	{

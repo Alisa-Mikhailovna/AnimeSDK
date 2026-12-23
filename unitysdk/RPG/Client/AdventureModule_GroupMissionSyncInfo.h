@@ -7,26 +7,26 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_CLEAR_OFFSET UNITYSDK_OFFSET(0xCF512E0)
-#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCF51430)
-#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_GET_REFERENCESTATE_OFFSET UNITYSDK_OFFSET(0xCF51410)
-#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_ONALLOC_OFFSET UNITYSDK_OFFSET(0xCF51370)
-#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xCF513C0)
-#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_SET_REFERENCESTATE_OFFSET UNITYSDK_OFFSET(0xCF51420)
+#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_CLEAR_OFFSET UNITYSDK_OFFSET(0xD840CD0)
+#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD840E20)
+#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_GET_REFERENCESTATE_OFFSET UNITYSDK_OFFSET(0xD840E00)
+#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_ONALLOC_OFFSET UNITYSDK_OFFSET(0xD840D60)
+#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0xD840DB0)
+#define RPG_CLIENT_ADVENTUREMODULE_GROUPMISSIONSYNCINFO_SET_REFERENCESTATE_OFFSET UNITYSDK_OFFSET(0xD840E10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventureModule_GroupMissionSyncInfo_TypeDefinitionIndex = 63421;
+	inline static constexpr unsigned int AdventureModule_GroupMissionSyncInfo_TypeDefinitionIndex = 64599;
 
 	class AdventureModule_GroupMissionSyncInfo : public ::System::Object
 	{
 	public:
 		::System::Nullable_1<::System::ValueTuple_2<::System::UInt32, ::System::String*>> DeactiveMissionCustomValueKey; // 0x10
 		::System::Byte _padding0[0x10];
-		::System::Collections::Generic::List_1<::System::UInt32>* ActivatedMissions; // 0x28
-		::System::Nullable_1<::System::ValueTuple_2<::System::UInt32, ::System::String*>> ActiveMissionCustomValueKey; // 0x30
+		::System::Collections::Generic::List_1<::System::UInt32>* DeactivatedMissions; // 0x28
+		::System::Collections::Generic::List_1<::System::UInt32>* ActivatedMissions; // 0x30
+		::System::Nullable_1<::System::ValueTuple_2<::System::UInt32, ::System::String*>> ActiveMissionCustomValueKey; // 0x38
 		::System::Byte _padding1[0x10];
-		::System::Collections::Generic::List_1<::System::UInt32>* DeactivatedMissions; // 0x48
 		::RPG::AutoReleaseReferenceState _ReferenceState_k__BackingField; // 0x50
 		::System::Void _ctor()
 		{

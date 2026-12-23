@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TravelShipCameraMode_TypeDefinitionIndex = 70740;
+	inline static constexpr unsigned int TravelShipCameraMode_TypeDefinitionIndex = 71942;
 
 	enum class TravelShipCameraMode : ::System::Int32
 	{

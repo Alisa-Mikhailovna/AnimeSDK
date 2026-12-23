@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_CHIMERAWORKVIEWPROXY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4D1AD0)
-#define RPG_CLIENT_CHIMERAWORKVIEWPROXY___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D1B10)
-#define RPG_CLIENT_CHIMERAWORKVIEWPROXY___C__POSTEVENT_B__2_0_OFFSET UNITYSDK_OFFSET(0xD4D1B20)
+#define RPG_CLIENT_CHIMERAWORKVIEWPROXY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE0CDD0)
+#define RPG_CLIENT_CHIMERAWORKVIEWPROXY___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDE0CE10)
+#define RPG_CLIENT_CHIMERAWORKVIEWPROXY___C__POSTEVENT_B__2_0_OFFSET UNITYSDK_OFFSET(0xDE0CE20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraWorkViewProxy___c_TypeDefinitionIndex = 70605;
+	inline static constexpr unsigned int ChimeraWorkViewProxy___c_TypeDefinitionIndex = 71807;
 
 	class ChimeraWorkViewProxy___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__2_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x15720);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x15728);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1F080);
+		}
+
+		static ::System::Action** StaticGet___9__2_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1F088);
 		}
 
 		static ::System::Void _cctor()

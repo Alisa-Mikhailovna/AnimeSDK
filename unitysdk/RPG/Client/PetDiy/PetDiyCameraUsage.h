@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PetDiy
 {
-	inline static constexpr unsigned int PetDiyCameraUsage_TypeDefinitionIndex = 76623;
+	inline static constexpr unsigned int PetDiyCameraUsage_TypeDefinitionIndex = 77867;
 
 	enum class PetDiyCameraUsage : ::System::Int32
 	{

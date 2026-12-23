@@ -5,9 +5,9 @@ namespace System { class Object; }
 namespace System { class TimeZoneInfo_AdjustmentRule; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define SYSTEM_TIMEZONEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D301C30)
-#define SYSTEM_TIMEZONEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D301C70)
-#define SYSTEM_TIMEZONEINFO___C__CREATELOCALUNITY_B__19_0_OFFSET UNITYSDK_OFFSET(0x1D301C80)
+#define SYSTEM_TIMEZONEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E1400E0)
+#define SYSTEM_TIMEZONEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E140120)
+#define SYSTEM_TIMEZONEINFO___C__CREATELOCALUNITY_B__19_0_OFFSET UNITYSDK_OFFSET(0x1E140130)
 
 namespace System
 {
@@ -18,12 +18,12 @@ namespace System
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("System", "<>c")->GetStaticField(0x27E90);
+			return (::System::Object**)UnitySDK::FromName("System", "<>c")->GetStaticField(0x2AC40);
 		}
 
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__19_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("System", "<>c")->GetStaticField(0x27E98);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("System", "<>c")->GetStaticField(0x2AC48);
 		}
 
 		static ::System::Void _cctor()

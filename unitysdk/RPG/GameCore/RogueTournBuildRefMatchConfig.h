@@ -6,12 +6,12 @@ namespace RPG::GameCore { class RogueTournBuildRefMatchConfig; }
 namespace RPG::GameCore { class RogueTournBuildRefMatchFormulaRateConfig; }
 namespace RPG::GameCore { class RogueTournBuildRefMatchHexMiracleRateConfig; }
 
-#define RPG_GAMECORE_ROGUETOURNBUILDREFMATCHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC47040)
-#define RPG_GAMECORE_ROGUETOURNBUILDREFMATCHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC46EC0)
+#define RPG_GAMECORE_ROGUETOURNBUILDREFMATCHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAEE210)
+#define RPG_GAMECORE_ROGUETOURNBUILDREFMATCHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAEE090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournBuildRefMatchConfig_TypeDefinitionIndex = 17846;
+	inline static constexpr unsigned int RogueTournBuildRefMatchConfig_TypeDefinitionIndex = 18466;
 
 	class RogueTournBuildRefMatchConfig : public ::RPG::GameCore::JsonConfig
 	{

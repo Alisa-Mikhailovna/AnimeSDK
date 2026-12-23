@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopAim; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BDCIBMNGCOD_CTOR_OFFSET UNITYSDK_OFFSET(0x170B3BF0)
-#define BDCIBMNGCOD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170B3C20)
+#define BDCIBMNGCOD_CTOR_OFFSET UNITYSDK_OFFSET(0xBB1E0D0)
+#define BDCIBMNGCOD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB1E100)
 
-inline static constexpr unsigned int BDCIBMNGCOD_TypeDefinitionIndex = 57102;
+inline static constexpr unsigned int BDCIBMNGCOD_TypeDefinitionIndex = 58233;
 
 	class BDCIBMNGCOD
 	{

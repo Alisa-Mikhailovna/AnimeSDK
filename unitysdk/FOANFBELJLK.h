@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define FOANFBELJLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1680E620)
+#define FOANFBELJLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1730A5B0)
 
-inline static constexpr unsigned int FOANFBELJLK_TypeDefinitionIndex = 59882;
+inline static constexpr unsigned int FOANFBELJLK_TypeDefinitionIndex = 61016;
 
 	class FOANFBELJLK : public ::System::Object
 	{

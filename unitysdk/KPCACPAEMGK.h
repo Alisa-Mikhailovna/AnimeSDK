@@ -4,10 +4,10 @@
 #include "unitysdk/NOJEJFMMCEG.h"
 class FPNHGPEICOG;
 
-#define KPCACPAEMGK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE04410)
-#define KPCACPAEMGK_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0xBE03AC0)
+#define KPCACPAEMGK_CTOR_OFFSET UNITYSDK_OFFSET(0xC51A1B0)
+#define KPCACPAEMGK_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0xC519860)
 
-inline static constexpr unsigned int KPCACPAEMGK_TypeDefinitionIndex = 54848;
+inline static constexpr unsigned int KPCACPAEMGK_TypeDefinitionIndex = 55977;
 
 	class KPCACPAEMGK : public ::System::Object
 	{

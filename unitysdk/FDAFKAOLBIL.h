@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class AHEFENOJHLH;
 
-#define FDAFKAOLBIL_CTOR_OFFSET UNITYSDK_OFFSET(0x165EA6D0)
-#define FDAFKAOLBIL_LOPHDMAFCEF_OFFSET UNITYSDK_OFFSET(0x165EA4A0)
+#define FDAFKAOLBIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1710E2E0)
+#define FDAFKAOLBIL_LOPHDMAFCEF_OFFSET UNITYSDK_OFFSET(0x1710E0B0)
 
-inline static constexpr unsigned int FDAFKAOLBIL_TypeDefinitionIndex = 64115;
+inline static constexpr unsigned int FDAFKAOLBIL_TypeDefinitionIndex = 65293;
 
 	class FDAFKAOLBIL : public ::System::Object
 	{

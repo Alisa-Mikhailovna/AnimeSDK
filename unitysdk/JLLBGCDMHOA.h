@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerCustomStringList; }
 
-#define JLLBGCDMHOA_CTOR_OFFSET UNITYSDK_OFFSET(0xBA7A800)
-#define JLLBGCDMHOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA7A830)
+#define JLLBGCDMHOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC169CF0)
+#define JLLBGCDMHOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC169D20)
 
-inline static constexpr unsigned int JLLBGCDMHOA_TypeDefinitionIndex = 60042;
+inline static constexpr unsigned int JLLBGCDMHOA_TypeDefinitionIndex = 61178;
 
 	class JLLBGCDMHOA
 	{

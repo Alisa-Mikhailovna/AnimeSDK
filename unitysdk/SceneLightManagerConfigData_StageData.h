@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define SCENELIGHTMANAGERCONFIGDATA_STAGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF47D640)
+#define SCENELIGHTMANAGERCONFIGDATA_STAGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE51E40)
 
-inline static constexpr unsigned int SceneLightManagerConfigData_StageData_TypeDefinitionIndex = 48417;
+inline static constexpr unsigned int SceneLightManagerConfigData_StageData_TypeDefinitionIndex = 49263;
 
 	class SceneLightManagerConfigData_StageData : public ::System::Object
 	{

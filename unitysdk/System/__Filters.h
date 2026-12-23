@@ -5,11 +5,11 @@ namespace System { class Object; }
 namespace System { class __Filters; }
 namespace System::Reflection { class MemberInfo; }
 
-#define SYSTEM___FILTERS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D31ADF0)
-#define SYSTEM___FILTERS_CTOR_OFFSET UNITYSDK_OFFSET(0x1D31ADE0)
-#define SYSTEM___FILTERS_FILTERATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1D31A3C0)
-#define SYSTEM___FILTERS_FILTERIGNORECASE_OFFSET UNITYSDK_OFFSET(0x1D31ABA0)
-#define SYSTEM___FILTERS_FILTERNAME_OFFSET UNITYSDK_OFFSET(0x1D31A940)
+#define SYSTEM___FILTERS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E159360)
+#define SYSTEM___FILTERS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E159350)
+#define SYSTEM___FILTERS_FILTERATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1E158930)
+#define SYSTEM___FILTERS_FILTERIGNORECASE_OFFSET UNITYSDK_OFFSET(0x1E159110)
+#define SYSTEM___FILTERS_FILTERNAME_OFFSET UNITYSDK_OFFSET(0x1E158EB0)
 
 namespace System
 {
@@ -20,7 +20,7 @@ namespace System
 	public:
 		static ::System::__Filters** StaticGet_Instance()
 		{
-			return (::System::__Filters**)UnitySDK::FromName("System", "__Filters")->GetStaticField(0x285F0);
+			return (::System::__Filters**)UnitySDK::FromName("System", "__Filters")->GetStaticField(0x2B750);
 		}
 
 		::System::Void _ctor()

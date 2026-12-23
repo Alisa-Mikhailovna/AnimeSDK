@@ -4,18 +4,18 @@
 class AKHEOAIPAPA;
 namespace System { class Object; }
 
-#define AKHEOAIPAPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F68A260)
-#define AKHEOAIPAPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F68A2A0)
-#define AKHEOAIPAPA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F68A2B0)
+#define AKHEOAIPAPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20554B80)
+#define AKHEOAIPAPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20554BC0)
+#define AKHEOAIPAPA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20554BD0)
 
-inline static constexpr unsigned int AKHEOAIPAPA___c_TypeDefinitionIndex = 27576;
+inline static constexpr unsigned int AKHEOAIPAPA___c_TypeDefinitionIndex = 28294;
 
 	class AKHEOAIPAPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DC10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2CEB0);
 		}
 
 		static ::System::Void _cctor()

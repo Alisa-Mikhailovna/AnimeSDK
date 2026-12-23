@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class FILCLOOIFKF;
 
-#define ELFIKKJOJPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC24D90)
+#define ELFIKKJOJPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA95660)
 
-inline static constexpr unsigned int ELFIKKJOJPP_TypeDefinitionIndex = 44187;
+inline static constexpr unsigned int ELFIKKJOJPP_TypeDefinitionIndex = 44845;
 
 	class ELFIKKJOJPP : public ::System::Object
 	{

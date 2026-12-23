@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define UNITYENGINE_RENDERING_VECTOR4PARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2058CF00)
-#define UNITYENGINE_RENDERING_VECTOR4PARAMETER_INTERP_OFFSET UNITYSDK_OFFSET(0x2058D050)
+#define UNITYENGINE_RENDERING_VECTOR4PARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x21484370)
+#define UNITYENGINE_RENDERING_VECTOR4PARAMETER_INTERP_OFFSET UNITYSDK_OFFSET(0x214844C0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int Vector4Parameter_TypeDefinitionIndex = 36577;
+	inline static constexpr unsigned int Vector4Parameter_TypeDefinitionIndex = 37335;
 
 	class Vector4Parameter
 	{

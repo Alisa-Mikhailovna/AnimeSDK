@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HoyoTagContainer; }
 namespace RPG::GameCore { class MapRotationGlobalTagConfig; }
 
-#define RPG_GAMECORE_MAPROTATIONGLOBALTAGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4A9F0)
-#define RPG_GAMECORE_MAPROTATIONGLOBALTAGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA4A870)
+#define RPG_GAMECORE_MAPROTATIONGLOBALTAGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F4E90)
+#define RPG_GAMECORE_MAPROTATIONGLOBALTAGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F4D10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationGlobalTagConfig_TypeDefinitionIndex = 17208;
+	inline static constexpr unsigned int MapRotationGlobalTagConfig_TypeDefinitionIndex = 17823;
 
 	class MapRotationGlobalTagConfig : public ::RPG::GameCore::JsonConfig
 	{

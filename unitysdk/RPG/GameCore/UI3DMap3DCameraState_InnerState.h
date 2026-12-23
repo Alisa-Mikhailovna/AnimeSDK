@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UI3DMap3DCameraState_InnerState_TypeDefinitionIndex = 58776;
+	inline static constexpr unsigned int UI3DMap3DCameraState_InnerState_TypeDefinitionIndex = 59907;
 
 	enum class UI3DMap3DCameraState_InnerState : ::System::Int32
 	{

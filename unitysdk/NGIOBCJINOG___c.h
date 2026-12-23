@@ -4,18 +4,18 @@
 class NGIOBCJINOG;
 namespace System { class Object; }
 
-#define NGIOBCJINOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE54F10)
-#define NGIOBCJINOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE54F40)
-#define NGIOBCJINOG___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FE54F50)
+#define NGIOBCJINOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEBB780)
+#define NGIOBCJINOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEBB7B0)
+#define NGIOBCJINOG___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FEBB7C0)
 
-inline static constexpr unsigned int NGIOBCJINOG___c_TypeDefinitionIndex = 35863;
+inline static constexpr unsigned int NGIOBCJINOG___c_TypeDefinitionIndex = 36621;
 
 	class NGIOBCJINOG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6A560);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D9B0);
 		}
 
 		static ::System::Void _cctor()

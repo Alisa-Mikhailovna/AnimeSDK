@@ -7,7 +7,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int AllocFreeConcurrentStack_TypeDefinitionIndex = 6598;
+	inline static constexpr unsigned int AllocFreeConcurrentStack_TypeDefinitionIndex = 6611;
 
 	class AllocFreeConcurrentStack : public ::System::Object
 	{

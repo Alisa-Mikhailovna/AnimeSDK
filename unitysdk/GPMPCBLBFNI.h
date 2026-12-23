@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionPropertyModifier; }
 
-#define GPMPCBLBFNI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7CE250)
-#define GPMPCBLBFNI_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D7CE260)
+#define GPMPCBLBFNI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E611460)
+#define GPMPCBLBFNI_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E611470)
 
-inline static constexpr unsigned int GPMPCBLBFNI_TypeDefinitionIndex = 38319;
+inline static constexpr unsigned int GPMPCBLBFNI_TypeDefinitionIndex = 38979;
 
 	class GPMPCBLBFNI : public ::GPLOFONGBGI
 	{

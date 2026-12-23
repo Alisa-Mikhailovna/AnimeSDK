@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasInsertBattlePerform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HFBIKJMPGOL_CTOR_OFFSET UNITYSDK_OFFSET(0x16BADCC0)
-#define HFBIKJMPGOL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16BADCF0)
+#define HFBIKJMPGOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1771EFA0)
+#define HFBIKJMPGOL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1771EFD0)
 
-inline static constexpr unsigned int HFBIKJMPGOL_TypeDefinitionIndex = 55782;
+inline static constexpr unsigned int HFBIKJMPGOL_TypeDefinitionIndex = 56911;
 
 	class HFBIKJMPGOL
 	{

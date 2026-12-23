@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerRoomSubAreaConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYERROOMSUBAREACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB551E0)
-#define RPG_GAMECORE_PLAYERROOMSUBAREACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB54FE0)
+#define RPG_GAMECORE_PLAYERROOMSUBAREACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FF700)
+#define RPG_GAMECORE_PLAYERROOMSUBAREACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9FF500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerRoomSubAreaConfigRow_TypeDefinitionIndex = 14704;
+	inline static constexpr unsigned int PlayerRoomSubAreaConfigRow_TypeDefinitionIndex = 15070;
 
 	class PlayerRoomSubAreaConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* Icon; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::System::UInt32 StaticCameraID; // 0x28
-		::System::UInt32 ID; // 0x2C
+		::System::UInt32 StaticCameraID; // 0x18
+		::System::UInt32 ID; // 0x1C
+		::RPG::Client::TextID Name; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLAYERROOMSUBAREACONFIGROW_CTOR_OFFSET))(this);

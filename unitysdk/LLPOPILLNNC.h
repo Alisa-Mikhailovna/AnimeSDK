@@ -3,10 +3,10 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define LLPOPILLNNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC0194B0)
-#define LLPOPILLNNC_GET_CMDID_OFFSET UNITYSDK_OFFSET(0xC0194A0)
+#define LLPOPILLNNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC783A10)
+#define LLPOPILLNNC_GET_CMDID_OFFSET UNITYSDK_OFFSET(0xC783A00)
 
-inline static constexpr unsigned int LLPOPILLNNC_TypeDefinitionIndex = 71356;
+inline static constexpr unsigned int LLPOPILLNNC_TypeDefinitionIndex = 72562;
 
 	class LLPOPILLNNC : public ::System::Exception
 	{

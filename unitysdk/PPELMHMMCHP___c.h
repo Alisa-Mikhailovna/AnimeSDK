@@ -4,18 +4,18 @@
 class PPELMHMMCHP;
 namespace System { class Object; }
 
-#define PPELMHMMCHP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F287920)
-#define PPELMHMMCHP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F287950)
-#define PPELMHMMCHP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F287960)
+#define PPELMHMMCHP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20150A00)
+#define PPELMHMMCHP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20150A30)
+#define PPELMHMMCHP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20150A40)
 
-inline static constexpr unsigned int PPELMHMMCHP___c_TypeDefinitionIndex = 27210;
+inline static constexpr unsigned int PPELMHMMCHP___c_TypeDefinitionIndex = 27928;
 
 	class PPELMHMMCHP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48400);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29830);
 		}
 
 		static ::System::Void _cctor()

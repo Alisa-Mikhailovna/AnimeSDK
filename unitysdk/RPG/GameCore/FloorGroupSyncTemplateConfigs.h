@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FloorGroupSyncTemplateConfigs; }
 
-#define RPG_GAMECORE_FLOORGROUPSYNCTEMPLATECONFIGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F13B0)
-#define RPG_GAMECORE_FLOORGROUPSYNCTEMPLATECONFIGS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F1370)
+#define RPG_GAMECORE_FLOORGROUPSYNCTEMPLATECONFIGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F786AB0)
+#define RPG_GAMECORE_FLOORGROUPSYNCTEMPLATECONFIGS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F786A70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FloorGroupSyncTemplateConfigs_TypeDefinitionIndex = 17567;
+	inline static constexpr unsigned int FloorGroupSyncTemplateConfigs_TypeDefinitionIndex = 18186;
 
 	class FloorGroupSyncTemplateConfigs : public ::RPG::GameCore::JsonConfig
 	{

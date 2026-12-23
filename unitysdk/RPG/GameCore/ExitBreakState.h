@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ExitBreakState; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_EXITBREAKSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E898490)
-#define RPG_GAMECORE_EXITBREAKSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8984A0)
-#define RPG_GAMECORE_EXITBREAKSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E898460)
+#define RPG_GAMECORE_EXITBREAKSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F72D2B0)
+#define RPG_GAMECORE_EXITBREAKSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F72D2C0)
+#define RPG_GAMECORE_EXITBREAKSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F72D280)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExitBreakState_TypeDefinitionIndex = 24084;
+	inline static constexpr unsigned int ExitBreakState_TypeDefinitionIndex = 24734;
 
 	class ExitBreakState : public ::RPG::GameCore::TaskConfig
 	{

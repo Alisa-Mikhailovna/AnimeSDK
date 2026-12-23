@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageRegionPerformancePatch; }
 
-#define RPG_GAMECORE_STAGEREGIONPERFORMANCEPATCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED26040)
-#define RPG_GAMECORE_STAGEREGIONPERFORMANCEPATCH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED25A00)
+#define RPG_GAMECORE_STAGEREGIONPERFORMANCEPATCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6DE30)
+#define RPG_GAMECORE_STAGEREGIONPERFORMANCEPATCH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6D7F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageRegionPerformancePatch_TypeDefinitionIndex = 19383;
+	inline static constexpr unsigned int StageRegionPerformancePatch_TypeDefinitionIndex = 20010;
 
 	class StageRegionPerformancePatch : public ::RPG::GameCore::JsonConfig
 	{

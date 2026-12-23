@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BaseChimeraDuelNode; }
 namespace RPG::GameCore { class ChimeraDuelNodeSequence; }
 
-#define RPG_GAMECORE_CHIMERADUELNODESEQUENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B68F0)
-#define RPG_GAMECORE_CHIMERADUELNODESEQUENCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7B6800)
+#define RPG_GAMECORE_CHIMERADUELNODESEQUENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6650D0)
+#define RPG_GAMECORE_CHIMERADUELNODESEQUENCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F664FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelNodeSequence_TypeDefinitionIndex = 16141;
+	inline static constexpr unsigned int ChimeraDuelNodeSequence_TypeDefinitionIndex = 16511;
 
 	class ChimeraDuelNodeSequence : public ::RPG::GameCore::JsonConfig
 	{

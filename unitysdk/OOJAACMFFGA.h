@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class PhotoGraphAimContainerConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOJAACMFFGA_BFALCBKCFFF_OFFSET UNITYSDK_OFFSET(0xC889A80)
-#define OOJAACMFFGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC889A20)
+#define OOJAACMFFGA_BFALCBKCFFF_OFFSET UNITYSDK_OFFSET(0xD08EF30)
+#define OOJAACMFFGA_CTOR_OFFSET UNITYSDK_OFFSET(0xD08EEF0)
 
-inline static constexpr unsigned int OOJAACMFFGA_TypeDefinitionIndex = 71391;
+inline static constexpr unsigned int OOJAACMFFGA_TypeDefinitionIndex = 72597;
 
 	class OOJAACMFFGA : public ::BBHJHADOEID
 	{

@@ -6,23 +6,23 @@ namespace RPG::GameCore { class RefreshQingQueEnergyBarState; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define POFDBJOCKLG_CTOR_OFFSET UNITYSDK_OFFSET(0xCC91870)
-#define POFDBJOCKLG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC91AB0)
-#define POFDBJOCKLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC91AF0)
-#define POFDBJOCKLG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC92400)
-#define POFDBJOCKLG_TICK_OFFSET UNITYSDK_OFFSET(0xCC92450)
+#define POFDBJOCKLG_CTOR_OFFSET UNITYSDK_OFFSET(0xD4BD7F0)
+#define POFDBJOCKLG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD4BDA30)
+#define POFDBJOCKLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4BDA70)
+#define POFDBJOCKLG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD4BE380)
+#define POFDBJOCKLG_TICK_OFFSET UNITYSDK_OFFSET(0xD4BE3D0)
 
-inline static constexpr unsigned int POFDBJOCKLG_TypeDefinitionIndex = 56473;
+inline static constexpr unsigned int POFDBJOCKLG_TypeDefinitionIndex = 57602;
 
 	class POFDBJOCKLG : public ::GELIALJDFBL
 	{
 	public:
-		::Il2CppArray<::System::Object*>* GHPNFDDOJML; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
 		::RPG::GameCore::RefreshQingQueEnergyBarState* OFKGLJOAMLD; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
-		::RPG::GameCore::StringHash PGFABOACJBK; // 0x30
-		::RPG::GameCore::StringHash EONNKGEFNOD; // 0x34
-		::RPG::GameCore::StringHash PEBBMAFBICA; // 0x38
+		::Il2CppArray<::System::Object*>* GHPNFDDOJML; // 0x28
+		::RPG::GameCore::StringHash PEBBMAFBICA; // 0x30
+		::RPG::GameCore::StringHash PGFABOACJBK; // 0x34
+		::RPG::GameCore::StringHash EONNKGEFNOD; // 0x38
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RefreshQingQueEnergyBarState* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RefreshQingQueEnergyBarState*))((::PBYTE)hIl2Cpp + POFDBJOCKLG_CTOR_OFFSET))(this, a1, a2);

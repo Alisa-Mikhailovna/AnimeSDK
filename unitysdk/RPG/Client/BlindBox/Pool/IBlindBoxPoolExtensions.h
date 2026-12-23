@@ -4,12 +4,12 @@
 #include "unitysdk/RPG/Client/TextID.h"
 namespace RPG::Client::BlindBox::Pool { class IBlindBoxPool; }
 
-#define RPG_CLIENT_BLINDBOX_POOL_IBLINDBOXPOOLEXTENSIONS_GETCLOSEDHINTTEXT_OFFSET UNITYSDK_OFFSET(0xD1F2D80)
-#define RPG_CLIENT_BLINDBOX_POOL_IBLINDBOXPOOLEXTENSIONS_ISCLOSED_OFFSET UNITYSDK_OFFSET(0xD1F02F0)
+#define RPG_CLIENT_BLINDBOX_POOL_IBLINDBOXPOOLEXTENSIONS_GETCLOSEDHINTTEXT_OFFSET UNITYSDK_OFFSET(0xDB28690)
+#define RPG_CLIENT_BLINDBOX_POOL_IBLINDBOXPOOLEXTENSIONS_ISCLOSED_OFFSET UNITYSDK_OFFSET(0xDB25C00)
 
 namespace RPG::Client::BlindBox::Pool
 {
-	inline static constexpr unsigned int IBlindBoxPoolExtensions_TypeDefinitionIndex = 77275;
+	inline static constexpr unsigned int IBlindBoxPoolExtensions_TypeDefinitionIndex = 78519;
 
 	class IBlindBoxPoolExtensions : public ::System::Object
 	{

@@ -7,13 +7,13 @@ namespace RPG::Client { class TutorialGuideViewNode; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_TUTORIALGUIDEVIEWBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0xEDABD20)
-#define RPG_CLIENT_TUTORIALGUIDEVIEWBINDER_GET_NODELIST_OFFSET UNITYSDK_OFFSET(0xEDABCE0)
-#define RPG_CLIENT_TUTORIALGUIDEVIEWBINDER_GET_OFFSET UNITYSDK_OFFSET(0xEDABC10)
+#define RPG_CLIENT_TUTORIALGUIDEVIEWBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0xF7A4310)
+#define RPG_CLIENT_TUTORIALGUIDEVIEWBINDER_GET_NODELIST_OFFSET UNITYSDK_OFFSET(0xF7A42D0)
+#define RPG_CLIENT_TUTORIALGUIDEVIEWBINDER_GET_OFFSET UNITYSDK_OFFSET(0xF7A4200)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TutorialGuideViewBinder_TypeDefinitionIndex = 70160;
+	inline static constexpr unsigned int TutorialGuideViewBinder_TypeDefinitionIndex = 71362;
 
 	class TutorialGuideViewBinder : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SectionType_TypeDefinitionIndex = 42533;
+	inline static constexpr unsigned int SectionType_TypeDefinitionIndex = 43178;
 
 	enum class SectionType : ::System::UInt32
 	{

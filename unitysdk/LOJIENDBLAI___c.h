@@ -4,18 +4,18 @@
 class LOJIENDBLAI;
 namespace System { class Object; }
 
-#define LOJIENDBLAI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCE6EF0)
-#define LOJIENDBLAI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE6F30)
-#define LOJIENDBLAI___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FCE6F40)
+#define LOJIENDBLAI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BC6A00)
+#define LOJIENDBLAI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BC6A40)
+#define LOJIENDBLAI___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20BC6A50)
 
-inline static constexpr unsigned int LOJIENDBLAI___c_TypeDefinitionIndex = 31513;
+inline static constexpr unsigned int LOJIENDBLAI___c_TypeDefinitionIndex = 32271;
 
 	class LOJIENDBLAI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x460B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28280);
 		}
 
 		static ::System::Void _cctor()

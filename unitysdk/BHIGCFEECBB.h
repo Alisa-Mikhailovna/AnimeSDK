@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BoomRobotGameplayBoomHit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BHIGCFEECBB_CTOR_OFFSET UNITYSDK_OFFSET(0xBB45B20)
-#define BHIGCFEECBB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB45B50)
+#define BHIGCFEECBB_CTOR_OFFSET UNITYSDK_OFFSET(0xC536BF0)
+#define BHIGCFEECBB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC536C20)
 
-inline static constexpr unsigned int BHIGCFEECBB_TypeDefinitionIndex = 53647;
+inline static constexpr unsigned int BHIGCFEECBB_TypeDefinitionIndex = 54775;
 
 	class BHIGCFEECBB
 	{

@@ -8,12 +8,12 @@ namespace RPG::GameCore { class BattleLineupDevPresetConfig; }
 namespace RPG::GameCore { class LineupMazeBuffData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLELINEUPDEVPRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E670050)
-#define RPG_GAMECORE_BATTLELINEUPDEVPRESETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E66FD20)
+#define RPG_GAMECORE_BATTLELINEUPDEVPRESETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F51E9B0)
+#define RPG_GAMECORE_BATTLELINEUPDEVPRESETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F51E680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleLineupDevPresetConfig_TypeDefinitionIndex = 18303;
+	inline static constexpr unsigned int BattleLineupDevPresetConfig_TypeDefinitionIndex = 18923;
 
 	class BattleLineupDevPresetConfig : public ::RPG::GameCore::JsonConfig
 	{

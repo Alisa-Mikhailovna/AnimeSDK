@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define CINADEAHKGD_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FEC30)
-#define CINADEAHKGD_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xD8FE6D0)
+#define CINADEAHKGD_CTOR_OFFSET UNITYSDK_OFFSET(0xE560FA0)
+#define CINADEAHKGD_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xE560A40)
 
-inline static constexpr unsigned int CINADEAHKGD_TypeDefinitionIndex = 84219;
+inline static constexpr unsigned int CINADEAHKGD_TypeDefinitionIndex = 86892;
 
 	class CINADEAHKGD : public ::System::Object
 	{

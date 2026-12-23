@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Object.h"
 
-#define UNITYENGINE_AVATAR_CTOR_OFFSET UNITYSDK_OFFSET(0x20670A50)
+#define UNITYENGINE_AVATAR_CTOR_OFFSET UNITYSDK_OFFSET(0x21568820)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int Avatar_TypeDefinitionIndex = 5725;
+	inline static constexpr unsigned int Avatar_TypeDefinitionIndex = 5738;
 
 	class Avatar : public ::UnityEngine::Object
 	{

@@ -5,25 +5,25 @@ namespace RPG::Client { class BattleCollegeAimData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_BATTLECOLLEGEDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD178610)
-#define RPG_CLIENT_BATTLECOLLEGEDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD178650)
-#define RPG_CLIENT_BATTLECOLLEGEDATA___C__GETFIRSTUNFINISHEDAIMDATA_B__4_0_OFFSET UNITYSDK_OFFSET(0xD178660)
+#define RPG_CLIENT_BATTLECOLLEGEDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA19200)
+#define RPG_CLIENT_BATTLECOLLEGEDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA19240)
+#define RPG_CLIENT_BATTLECOLLEGEDATA___C__GETFIRSTUNFINISHEDAIMDATA_B__4_0_OFFSET UNITYSDK_OFFSET(0xDA19250)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleCollegeData___c_TypeDefinitionIndex = 64314;
+	inline static constexpr unsigned int BattleCollegeData___c_TypeDefinitionIndex = 65492;
 
 	class BattleCollegeData___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::BattleCollegeAimData*, ::System::Boolean>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::RPG::Client::BattleCollegeAimData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5C3F0);
+			return (::System::Func_2<::RPG::Client::BattleCollegeAimData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x64A60);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5C3F8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x64A68);
 		}
 
 		static ::System::Void _cctor()

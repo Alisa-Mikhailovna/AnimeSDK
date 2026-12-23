@@ -4,10 +4,10 @@
 namespace RPG::Client::RelicSmartSuit { class RelicSmartSuitCalculationResultData; }
 namespace RPG::Client::RelicSmartSuit { class RelicSmartSuitResultRelicInfo; }
 
-#define IOMECEHLPMF___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB8471A0)
-#define IOMECEHLPMF___C__DISPLAYCLASS4_0___GETRELICSMARTSUITINVENTORYRELICINFOS_B__0_OFFSET UNITYSDK_OFFSET(0xB8471E0)
+#define IOMECEHLPMF___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF18F40)
+#define IOMECEHLPMF___C__DISPLAYCLASS4_0___GETRELICSMARTSUITINVENTORYRELICINFOS_B__0_OFFSET UNITYSDK_OFFSET(0xBF18F50)
 
-inline static constexpr unsigned int IOMECEHLPMF___c__DisplayClass4_0_TypeDefinitionIndex = 76585;
+inline static constexpr unsigned int IOMECEHLPMF___c__DisplayClass4_0_TypeDefinitionIndex = 77829;
 
 	class IOMECEHLPMF___c__DisplayClass4_0 : public ::System::Object
 	{

@@ -7,12 +7,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KHAJGJOFOPE_CTOR_OFFSET UNITYSDK_OFFSET(0xBC8F620)
-#define KHAJGJOFOPE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBC8F2C0)
-#define KHAJGJOFOPE_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xBC8F0D0)
-#define KHAJGJOFOPE_KCHJGCLDMMM_OFFSET UNITYSDK_OFFSET(0xBC8F350)
+#define KHAJGJOFOPE_CTOR_OFFSET UNITYSDK_OFFSET(0xC3805D0)
+#define KHAJGJOFOPE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC380270)
+#define KHAJGJOFOPE_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC380080)
+#define KHAJGJOFOPE_KCHJGCLDMMM_OFFSET UNITYSDK_OFFSET(0xC380300)
 
-inline static constexpr unsigned int KHAJGJOFOPE_TypeDefinitionIndex = 57411;
+inline static constexpr unsigned int KHAJGJOFOPE_TypeDefinitionIndex = 58543;
 
 	class KHAJGJOFOPE : public ::System::Object
 	{

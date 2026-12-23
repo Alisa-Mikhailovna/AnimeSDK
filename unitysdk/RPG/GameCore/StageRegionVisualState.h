@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageRegionVisualState_TypeDefinitionIndex = 24902;
+	inline static constexpr unsigned int StageRegionVisualState_TypeDefinitionIndex = 25554;
 
 	enum class StageRegionVisualState : ::System::Int32
 	{

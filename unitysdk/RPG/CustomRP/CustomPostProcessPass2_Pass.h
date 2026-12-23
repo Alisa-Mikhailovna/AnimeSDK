@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CustomPostProcessPass2_Pass_TypeDefinitionIndex = 38708;
+	inline static constexpr unsigned int CustomPostProcessPass2_Pass_TypeDefinitionIndex = 39368;
 
 	enum class CustomPostProcessPass2_Pass : ::System::Int32
 	{

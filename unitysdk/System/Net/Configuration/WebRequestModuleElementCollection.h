@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Configuration/ConfigurationElementCollection.h"
 
-#define SYSTEM_NET_CONFIGURATION_WEBREQUESTMODULEELEMENTCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x202D1840)
+#define SYSTEM_NET_CONFIGURATION_WEBREQUESTMODULEELEMENTCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x211CC860)
 
 namespace System::Net::Configuration
 {

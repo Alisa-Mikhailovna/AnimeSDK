@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetRatioType_TypeDefinitionIndex = 25115;
+	inline static constexpr unsigned int TargetRatioType_TypeDefinitionIndex = 25772;
 
 	enum class TargetRatioType : ::System::Int32
 	{

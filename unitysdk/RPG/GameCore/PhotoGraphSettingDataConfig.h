@@ -9,12 +9,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphSettingDataConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PHOTOGRAPHSETTINGDATACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2C430)
-#define RPG_GAMECORE_PHOTOGRAPHSETTINGDATACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2BFF0)
+#define RPG_GAMECORE_PHOTOGRAPHSETTINGDATACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D6A10)
+#define RPG_GAMECORE_PHOTOGRAPHSETTINGDATACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D65D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphSettingDataConfig_TypeDefinitionIndex = 19245;
+	inline static constexpr unsigned int PhotoGraphSettingDataConfig_TypeDefinitionIndex = 19866;
 
 	class PhotoGraphSettingDataConfig : public ::RPG::GameCore::JsonConfig
 	{

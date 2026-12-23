@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ParkourRankingListConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PARKOURRANKINGLISTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB09640)
-#define RPG_GAMECORE_PARKOURRANKINGLISTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB09420)
+#define RPG_GAMECORE_PARKOURRANKINGLISTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B3C10)
+#define RPG_GAMECORE_PARKOURRANKINGLISTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9B39F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParkourRankingListConfigRow_TypeDefinitionIndex = 12163;
+	inline static constexpr unsigned int ParkourRankingListConfigRow_TypeDefinitionIndex = 12526;
 
 	class ParkourRankingListConfigRow : public ::System::Object
 	{

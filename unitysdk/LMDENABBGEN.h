@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetLevelChallengeTurnLimit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMDENABBGEN_CTOR_OFFSET UNITYSDK_OFFSET(0xC01A9F0)
-#define LMDENABBGEN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC01AA20)
+#define LMDENABBGEN_CTOR_OFFSET UNITYSDK_OFFSET(0xC784FC0)
+#define LMDENABBGEN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC784FF0)
 
-inline static constexpr unsigned int LMDENABBGEN_TypeDefinitionIndex = 56720;
+inline static constexpr unsigned int LMDENABBGEN_TypeDefinitionIndex = 57849;
 
 	class LMDENABBGEN
 	{

@@ -4,19 +4,19 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define OOLCJNAFGCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB62A30)
-#define OOLCJNAFGCE_ONPDAALFIIH_OFFSET UNITYSDK_OFFSET(0x1DB629E0)
+#define OOLCJNAFGCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BDFC0)
+#define OOLCJNAFGCE_ONPDAALFIIH_OFFSET UNITYSDK_OFFSET(0x1E9BDF70)
 
-inline static constexpr unsigned int OOLCJNAFGCE_TypeDefinitionIndex = 43230;
+inline static constexpr unsigned int OOLCJNAFGCE_TypeDefinitionIndex = 43878;
 
 	class OOLCJNAFGCE : public ::System::Object
 	{
 	public:
-		::System::UInt32 ONPIPJNFCDO; // 0x10
-		::System::Boolean AIAMHOBEECJ; // 0x14
+		::System::UInt32 FOPFDKNDOFL; // 0x10
+		::System::UInt32 DFEJABODPGM; // 0x14
+		::System::UInt32 ONPIPJNFCDO; // 0x18
+		::System::Boolean AIAMHOBEECJ; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::UInt32 DFEJABODPGM; // 0x18
-		::System::UInt32 FOPFDKNDOFL; // 0x1C
 		::RPG::Client::LittleGame::Match3::PerformMark NCAMLFJOLML; // 0x20
 		::System::Void _ctor()
 		{

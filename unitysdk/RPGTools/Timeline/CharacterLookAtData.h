@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class CharacterHeadConstraint; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERLOOKATDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A40D0)
+#define RPGTOOLS_TIMELINE_CHARACTERLOOKATDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD78790)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterLookAtData_TypeDefinitionIndex = 49008;
+	inline static constexpr unsigned int CharacterLookAtData_TypeDefinitionIndex = 49857;
 
 	class CharacterLookAtData : public ::System::Object
 	{

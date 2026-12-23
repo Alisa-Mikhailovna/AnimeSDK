@@ -2,30 +2,30 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BLEKHNKKPGM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5BE710)
-#define BLEKHNKKPGM_FIEOEFKGIJE_OFFSET UNITYSDK_OFFSET(0x1D5BE3A0)
-#define BLEKHNKKPGM_KJOFHPFEFIO_OFFSET UNITYSDK_OFFSET(0x1D5BE340)
-#define BLEKHNKKPGM_OLJONBLIMLE_OFFSET UNITYSDK_OFFSET(0x1D5BE1A0)
-#define BLEKHNKKPGM_OMBLDFAGIEJ_OFFSET UNITYSDK_OFFSET(0x1D5BE550)
+#define BLEKHNKKPGM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E401710)
+#define BLEKHNKKPGM_FIEOEFKGIJE_OFFSET UNITYSDK_OFFSET(0x1E4013A0)
+#define BLEKHNKKPGM_KJOFHPFEFIO_OFFSET UNITYSDK_OFFSET(0x1E401340)
+#define BLEKHNKKPGM_OLJONBLIMLE_OFFSET UNITYSDK_OFFSET(0x1E4011A0)
+#define BLEKHNKKPGM_OMBLDFAGIEJ_OFFSET UNITYSDK_OFFSET(0x1E401550)
 
-inline static constexpr unsigned int BLEKHNKKPGM_TypeDefinitionIndex = 42365;
+inline static constexpr unsigned int BLEKHNKKPGM_TypeDefinitionIndex = 43010;
 
 	class BLEKHNKKPGM : public ::System::Object
 	{
 	public:
-		static ::System::Boolean* StaticGet_BOJFKDPCKGI()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BLEKHNKKPGM")->GetStaticField(0x1B80);
-		}
-
 		static ::System::Boolean* StaticGet_KOOHOOAPILD()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BLEKHNKKPGM")->GetStaticField(0x1B81);
+			return (::System::Boolean*)UnitySDK::FromName("", "BLEKHNKKPGM")->GetStaticField(0x2FB0);
+		}
+
+		static ::System::Boolean* StaticGet_BOJFKDPCKGI()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "BLEKHNKKPGM")->GetStaticField(0x2FB1);
 		}
 
 		static ::System::Boolean* StaticGet_EOANOCIBEAM()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "BLEKHNKKPGM")->GetStaticField(0x1B82);
+			return (::System::Boolean*)UnitySDK::FromName("", "BLEKHNKKPGM")->GetStaticField(0x2FB2);
 		}
 
 		static ::System::Void _cctor()

@@ -5,15 +5,15 @@ namespace RPG::Client::ChenLingBattle { class Soldier; }
 namespace RPG::Client::ChenLingBattle { class SoldierPropertyChangeData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IDKGOGKFDOB_CTOR_OFFSET UNITYSDK_OFFSET(0x16E440C0)
+#define IDKGOGKFDOB_CTOR_OFFSET UNITYSDK_OFFSET(0x179CB640)
 
-inline static constexpr unsigned int IDKGOGKFDOB_TypeDefinitionIndex = 78715;
+inline static constexpr unsigned int IDKGOGKFDOB_TypeDefinitionIndex = 79960;
 
 	class IDKGOGKFDOB : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::ChenLingBattle::SoldierPropertyChangeData*>* NJLINBKDBGI; // 0x10
-		::RPG::Client::ChenLingBattle::Soldier* APDOFPIONOB; // 0x18
+		::RPG::Client::ChenLingBattle::Soldier* APDOFPIONOB; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::ChenLingBattle::SoldierPropertyChangeData*>* NJLINBKDBGI; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IDKGOGKFDOB_CTOR_OFFSET))(this);

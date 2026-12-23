@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsMazeSkillAffectCurrentWave; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ANIHJKILONJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16702420)
-#define ANIHJKILONJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16702450)
+#define ANIHJKILONJ_CTOR_OFFSET UNITYSDK_OFFSET(0x170B6A90)
+#define ANIHJKILONJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170B6AC0)
 
-inline static constexpr unsigned int ANIHJKILONJ_TypeDefinitionIndex = 55843;
+inline static constexpr unsigned int ANIHJKILONJ_TypeDefinitionIndex = 56972;
 
 	class ANIHJKILONJ
 	{

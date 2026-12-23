@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class FloorCustomStringConfig; }
 namespace System { class String; }
 
-#define ECCCMPOJNJE_CTOR_OFFSET UNITYSDK_OFFSET(0x13AB99B0)
-#define ECCCMPOJNJE_ISVALUEEQUALSTO_OFFSET UNITYSDK_OFFSET(0x13AB99E0)
+#define ECCCMPOJNJE_CTOR_OFFSET UNITYSDK_OFFSET(0x15222D20)
+#define ECCCMPOJNJE_ISVALUEEQUALSTO_OFFSET UNITYSDK_OFFSET(0x15222D50)
 
-inline static constexpr unsigned int ECCCMPOJNJE_TypeDefinitionIndex = 63500;
+inline static constexpr unsigned int ECCCMPOJNJE_TypeDefinitionIndex = 64678;
 
 	class ECCCMPOJNJE
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GLDAMFHLMPM_UIElementType_TypeDefinitionIndex = 61134;
+inline static constexpr unsigned int GLDAMFHLMPM_UIElementType_TypeDefinitionIndex = 62271;
 
 	enum class GLDAMFHLMPM_UIElementType : ::System::Int32
 	{

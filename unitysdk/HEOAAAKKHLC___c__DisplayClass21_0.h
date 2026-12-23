@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore::Match3 { class MatchThree1v1AIPriorityRetainMap; }
 
-#define HEOAAAKKHLC___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC8B590)
-#define HEOAAAKKHLC___C__DISPLAYCLASS21_0___GETPRIORITYRETAINCONFIG_B__0_OFFSET UNITYSDK_OFFSET(0x1DC8BFC0)
+#define HEOAAAKKHLC___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF7B90)
+#define HEOAAAKKHLC___C__DISPLAYCLASS21_0___GETPRIORITYRETAINCONFIG_B__0_OFFSET UNITYSDK_OFFSET(0x1EAFCF90)
 
-inline static constexpr unsigned int HEOAAAKKHLC___c__DisplayClass21_0_TypeDefinitionIndex = 44017;
+inline static constexpr unsigned int HEOAAAKKHLC___c__DisplayClass21_0_TypeDefinitionIndex = 44675;
 
 	class HEOAAAKKHLC___c__DisplayClass21_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector3.h"
 
-inline static constexpr unsigned int NKGMHBDANEB_TypeDefinitionIndex = 6244;
+inline static constexpr unsigned int NKGMHBDANEB_TypeDefinitionIndex = 6257;
 
 	struct alignas(4) NKGMHBDANEB
 	{

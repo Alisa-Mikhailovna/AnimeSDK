@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKCallbackModel_1_TypeDefinitionIndex = 47362;
+	inline static constexpr unsigned int MiHoYoSDKCallbackModel_1_TypeDefinitionIndex = 48194;
 
 	template <typename T>
 	class MiHoYoSDKCallbackModel_1 : public ::System::Object

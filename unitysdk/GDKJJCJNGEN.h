@@ -8,18 +8,18 @@ namespace RPG::GameCore { class GameWorld; }
 namespace RPG::GameCore { class RtLifeBindingConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GDKJJCJNGEN_CTOR_OFFSET UNITYSDK_OFFSET(0x168DC3D0)
-#define GDKJJCJNGEN_GBCNCENLMPA_OFFSET UNITYSDK_OFFSET(0x168DC0E0)
-#define GDKJJCJNGEN_ONPLUGININIT_OFFSET UNITYSDK_OFFSET(0x168DC000)
-#define GDKJJCJNGEN_ONPLUGINUNINIT_OFFSET UNITYSDK_OFFSET(0x168DC090)
+#define GDKJJCJNGEN_CTOR_OFFSET UNITYSDK_OFFSET(0x1742ABE0)
+#define GDKJJCJNGEN_GBCNCENLMPA_OFFSET UNITYSDK_OFFSET(0x1742A8F0)
+#define GDKJJCJNGEN_ONPLUGININIT_OFFSET UNITYSDK_OFFSET(0x1742A810)
+#define GDKJJCJNGEN_ONPLUGINUNINIT_OFFSET UNITYSDK_OFFSET(0x1742A8A0)
 
-inline static constexpr unsigned int GDKJJCJNGEN_TypeDefinitionIndex = 55287;
+inline static constexpr unsigned int GDKJJCJNGEN_TypeDefinitionIndex = 56416;
 
 	class GDKJJCJNGEN : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameWorld* IMMBMILPPFB; // 0x10
-		::ACBDGIHICCD* PJKNMFIDFLF; // 0x18
+		::ACBDGIHICCD* PJKNMFIDFLF; // 0x10
+		::RPG::GameCore::GameWorld* IMMBMILPPFB; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GDKJJCJNGEN_CTOR_OFFSET))(this);

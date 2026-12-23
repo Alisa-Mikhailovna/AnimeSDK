@@ -5,19 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightRoleAutoWeightConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTROLEAUTOWEIGHTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94CDE0)
-#define RPG_GAMECORE_GRIDFIGHTROLEAUTOWEIGHTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E94CC00)
+#define RPG_GAMECORE_GRIDFIGHTROLEAUTOWEIGHTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DD050)
+#define RPG_GAMECORE_GRIDFIGHTROLEAUTOWEIGHTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7DCE70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleAutoWeightConfigRow_TypeDefinitionIndex = 13631;
+	inline static constexpr unsigned int GridFightRoleAutoWeightConfigRow_TypeDefinitionIndex = 13997;
 
 	class GridFightRoleAutoWeightConfigRow : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::FixPoint OverWriteDamageCarry; // 0x10
-		::System::UInt32 RoleID; // 0x18
-		::System::Boolean IsDamageEnhancedByEquip; // 0x1C
+		::System::Boolean IsDamageEnhancedByEquip; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::UInt32 RoleID; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTROLEAUTOWEIGHTCONFIGROW_CTOR_OFFSET))(this);

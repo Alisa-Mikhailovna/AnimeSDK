@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin
 {
-	inline static constexpr unsigned int IFateRinExtraEffectViewModel_TypeDefinitionIndex = 83406;
+	inline static constexpr unsigned int IFateRinExtraEffectViewModel_TypeDefinitionIndex = 85333;
 
 	class IFateRinExtraEffectViewModel
 	{

@@ -4,18 +4,18 @@
 class GFMEMPALPAM;
 namespace System { class Object; }
 
-#define GFMEMPALPAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7604A0)
-#define GFMEMPALPAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7604E0)
-#define GFMEMPALPAM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7604F0)
+#define GFMEMPALPAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20631220)
+#define GFMEMPALPAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20631260)
+#define GFMEMPALPAM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20631270)
 
-inline static constexpr unsigned int GFMEMPALPAM___c_TypeDefinitionIndex = 33694;
+inline static constexpr unsigned int GFMEMPALPAM___c_TypeDefinitionIndex = 34452;
 
 	class GFMEMPALPAM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD070);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69800);
 		}
 
 		static ::System::Void _cctor()

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class PlayAnimationClip; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNLJAJLCEBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC5B6790)
-#define NNLJAJLCEBL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC5B67A0)
-#define NNLJAJLCEBL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5B67E0)
-#define NNLJAJLCEBL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC5B69E0)
-#define NNLJAJLCEBL_TICK_OFFSET UNITYSDK_OFFSET(0xC5B6A30)
+#define NNLJAJLCEBL_CTOR_OFFSET UNITYSDK_OFFSET(0xCD71530)
+#define NNLJAJLCEBL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCD71540)
+#define NNLJAJLCEBL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD71580)
+#define NNLJAJLCEBL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCD717B0)
+#define NNLJAJLCEBL_TICK_OFFSET UNITYSDK_OFFSET(0xCD71800)
 
-inline static constexpr unsigned int NNLJAJLCEBL_TypeDefinitionIndex = 56443;
+inline static constexpr unsigned int NNLJAJLCEBL_TypeDefinitionIndex = 57572;
 
 	class NNLJAJLCEBL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::PlayAnimationClip* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::PlayAnimationClip* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PlayAnimationClip* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PlayAnimationClip*))((::PBYTE)hIl2Cpp + NNLJAJLCEBL_CTOR_OFFSET))(this, a1, a2);

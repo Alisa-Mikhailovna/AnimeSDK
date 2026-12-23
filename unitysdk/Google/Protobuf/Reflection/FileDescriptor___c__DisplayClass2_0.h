@@ -10,20 +10,20 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace Google::Protobuf::Reflection { class ServiceDescriptor; }
 namespace Google::Protobuf::Reflection { class ServiceDescriptorProto; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA06880)
-#define GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x1CA0A380)
-#define GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0___CTOR_B__1_OFFSET UNITYSDK_OFFSET(0x1CA0A880)
-#define GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0___CTOR_B__2_OFFSET UNITYSDK_OFFSET(0x1CA0A930)
+#define GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D822470)
+#define GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x1D825F70)
+#define GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0___CTOR_B__1_OFFSET UNITYSDK_OFFSET(0x1D826470)
+#define GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0___CTOR_B__2_OFFSET UNITYSDK_OFFSET(0x1D826520)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int FileDescriptor___c__DisplayClass2_0_TypeDefinitionIndex = 5550;
+	inline static constexpr unsigned int FileDescriptor___c__DisplayClass2_0_TypeDefinitionIndex = 5562;
 
 	class FileDescriptor___c__DisplayClass2_0 : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::Reflection::FileDescriptor* __4__this; // 0x10
-		::Google::Protobuf::Reflection::GeneratedClrTypeInfo* generatedCodeInfo; // 0x18
+		::Google::Protobuf::Reflection::GeneratedClrTypeInfo* generatedCodeInfo; // 0x10
+		::Google::Protobuf::Reflection::FileDescriptor* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_FILEDESCRIPTOR___C__DISPLAYCLASS2_0_CTOR_OFFSET))(this);

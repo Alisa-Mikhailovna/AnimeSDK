@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int _PrivateImplementationDetails__93FF29DDCA460497___StaticArrayInitTypeSize_20_TypeDefinitionIndex = 6577;
+inline static constexpr unsigned int _PrivateImplementationDetails__93FF29DDCA460497___StaticArrayInitTypeSize_20_TypeDefinitionIndex = 6590;
 
 	struct alignas(4) _PrivateImplementationDetails__93FF29DDCA460497___StaticArrayInitTypeSize_20
 	{

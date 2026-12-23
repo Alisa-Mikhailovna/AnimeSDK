@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define BPCJJLMLGFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCB40500)
-#define BPCJJLMLGFJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB40450)
-#define BPCJJLMLGFJ_IIOIMDJJEDG_OFFSET UNITYSDK_OFFSET(0xCB40490)
+#define BPCJJLMLGFJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD155B30)
+#define BPCJJLMLGFJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD155A80)
+#define BPCJJLMLGFJ_IIOIMDJJEDG_OFFSET UNITYSDK_OFFSET(0xD155AC0)
 
-inline static constexpr unsigned int BPCJJLMLGFJ_TypeDefinitionIndex = 77783;
+inline static constexpr unsigned int BPCJJLMLGFJ_TypeDefinitionIndex = 79027;
 
 	class BPCJJLMLGFJ : public ::System::Object
 	{

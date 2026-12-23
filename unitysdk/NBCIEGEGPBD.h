@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StackStatusDesc; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NBCIEGEGPBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC342D00)
-#define NBCIEGEGPBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC342D30)
+#define NBCIEGEGPBD_CTOR_OFFSET UNITYSDK_OFFSET(0xCB248A0)
+#define NBCIEGEGPBD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB248D0)
 
-inline static constexpr unsigned int NBCIEGEGPBD_TypeDefinitionIndex = 56850;
+inline static constexpr unsigned int NBCIEGEGPBD_TypeDefinitionIndex = 57979;
 
 	class NBCIEGEGPBD
 	{

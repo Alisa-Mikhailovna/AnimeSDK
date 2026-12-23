@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace System::Reflection { class MethodInfo; }
 
-#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER_CODEGENHELPERSTYPEINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD2E890)
+#define MESSAGEPACK_INTERNAL_DYNAMICOBJECTTYPEBUILDER_CODEGENHELPERSTYPEINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB4A3D0)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int DynamicObjectTypeBuilder_CodeGenHelpersTypeInfo_TypeDefinitionIndex = 7326;
+	inline static constexpr unsigned int DynamicObjectTypeBuilder_CodeGenHelpersTypeInfo_TypeDefinitionIndex = 7339;
 
 	class DynamicObjectTypeBuilder_CodeGenHelpersTypeInfo : public ::System::Object
 	{
 	public:
 		static ::System::Reflection::MethodInfo** StaticGet_GetEncodedStringBytes()
 		{
-			return (::System::Reflection::MethodInfo**)UnitySDK::FromName("MessagePack.Internal", "CodeGenHelpersTypeInfo")->GetStaticField(0x49090);
+			return (::System::Reflection::MethodInfo**)UnitySDK::FromName("MessagePack.Internal", "CodeGenHelpersTypeInfo")->GetStaticField(0x35A70);
 		}
 
 		static ::System::Void _cctor()

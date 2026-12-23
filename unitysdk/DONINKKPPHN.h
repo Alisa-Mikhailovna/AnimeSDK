@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByBossTotalHP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DONINKKPPHN_CTOR_OFFSET UNITYSDK_OFFSET(0x12DED3F0)
-#define DONINKKPPHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DED4D0)
+#define DONINKKPPHN_CTOR_OFFSET UNITYSDK_OFFSET(0x144B5300)
+#define DONINKKPPHN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x144B53E0)
 
-inline static constexpr unsigned int DONINKKPPHN_TypeDefinitionIndex = 56601;
+inline static constexpr unsigned int DONINKKPPHN_TypeDefinitionIndex = 57730;
 
 	class DONINKKPPHN
 	{

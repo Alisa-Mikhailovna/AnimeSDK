@@ -4,18 +4,18 @@
 class BJNCNELEOMO;
 namespace System { class Object; }
 
-#define BJNCNELEOMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F16D6E0)
-#define BJNCNELEOMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F16D720)
-#define BJNCNELEOMO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F16D730)
+#define BJNCNELEOMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20014690)
+#define BJNCNELEOMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200146D0)
+#define BJNCNELEOMO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x200146E0)
 
-inline static constexpr unsigned int BJNCNELEOMO___c_TypeDefinitionIndex = 26198;
+inline static constexpr unsigned int BJNCNELEOMO___c_TypeDefinitionIndex = 26856;
 
 	class BJNCNELEOMO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4C1C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43900);
 		}
 
 		static ::System::Void _cctor()

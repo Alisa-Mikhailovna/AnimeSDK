@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityReCollectionConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYRECOLLECTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E58B960)
-#define RPG_GAMECORE_ACTIVITYRECOLLECTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E58B770)
+#define RPG_GAMECORE_ACTIVITYRECOLLECTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F426380)
+#define RPG_GAMECORE_ACTIVITYRECOLLECTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F426170)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityReCollectionConfigRow_TypeDefinitionIndex = 12385;
+	inline static constexpr unsigned int ActivityReCollectionConfigRow_TypeDefinitionIndex = 12750;
 
 	class ActivityReCollectionConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* PrefabPath; // 0x10
-		::System::String* IconPath; // 0x18
+		::System::String* IconPath; // 0x10
+		::System::String* PrefabPath; // 0x18
 		::System::UInt32 ID; // 0x20
 		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID Name; // 0x28

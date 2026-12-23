@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class LoseHPByRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FNJBHDJHIIG_CTOR_OFFSET UNITYSDK_OFFSET(0x167E6650)
-#define FNJBHDJHIIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167E6720)
+#define FNJBHDJHIIG_CTOR_OFFSET UNITYSDK_OFFSET(0x172DF340)
+#define FNJBHDJHIIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172DF410)
 
-inline static constexpr unsigned int FNJBHDJHIIG_TypeDefinitionIndex = 56345;
+inline static constexpr unsigned int FNJBHDJHIIG_TypeDefinitionIndex = 57474;
 
 	class FNJBHDJHIIG
 	{

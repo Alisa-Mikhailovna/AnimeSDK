@@ -4,18 +4,18 @@
 class DCJNIPEPHAM;
 namespace System { class Object; }
 
-#define DCJNIPEPHAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F44C320)
-#define DCJNIPEPHAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F44C360)
-#define DCJNIPEPHAM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F44C370)
+#define DCJNIPEPHAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20319E50)
+#define DCJNIPEPHAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20319E90)
+#define DCJNIPEPHAM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20319EA0)
 
-inline static constexpr unsigned int DCJNIPEPHAM___c_TypeDefinitionIndex = 35761;
+inline static constexpr unsigned int DCJNIPEPHAM___c_TypeDefinitionIndex = 36519;
 
 	class DCJNIPEPHAM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26620);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x111B0);
 		}
 
 		static ::System::Void _cctor()

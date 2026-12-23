@@ -5,18 +5,18 @@ class MGHKENFHAAC;
 namespace System { class String; }
 namespace UnityEngine { class Texture2D; }
 
-#define MGHKENFHAAC___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D27D0)
-#define MGHKENFHAAC___C__DISPLAYCLASS6_0__REPLACETEXTURE_B__0_OFFSET UNITYSDK_OFFSET(0xC1D3470)
+#define MGHKENFHAAC___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC956E90)
+#define MGHKENFHAAC___C__DISPLAYCLASS6_0__REPLACETEXTURE_B__0_OFFSET UNITYSDK_OFFSET(0xC957B30)
 
-inline static constexpr unsigned int MGHKENFHAAC___c__DisplayClass6_0_TypeDefinitionIndex = 58649;
+inline static constexpr unsigned int MGHKENFHAAC___c__DisplayClass6_0_TypeDefinitionIndex = 59780;
 
 	class MGHKENFHAAC___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::System::String* textureKey; // 0x10
-		::System::String* nodeName; // 0x18
-		::MGHKENFHAAC* __4__this; // 0x20
-		::System::String* texturePath; // 0x28
+		::System::String* texturePath; // 0x10
+		::MGHKENFHAAC* __4__this; // 0x18
+		::System::String* textureKey; // 0x20
+		::System::String* nodeName; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MGHKENFHAAC___C__DISPLAYCLASS6_0_CTOR_OFFSET))(this);

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OGNKOHNNFFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB54A10)
+#define OGNKOHNNFFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A7B60)
 
-inline static constexpr unsigned int OGNKOHNNFFH_TypeDefinitionIndex = 43110;
+inline static constexpr unsigned int OGNKOHNNFFH_TypeDefinitionIndex = 43758;
 
 	class OGNKOHNNFFH : public ::System::Object
 	{

@@ -6,23 +6,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TreasureDungeonGridBuffConfigRow; }
 
-#define RPG_GAMECORE_TREASUREDUNGEONGRIDBUFFCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE533C0)
-#define RPG_GAMECORE_TREASUREDUNGEONGRIDBUFFCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE530F0)
+#define RPG_GAMECORE_TREASUREDUNGEONGRIDBUFFCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCFD210)
+#define RPG_GAMECORE_TREASUREDUNGEONGRIDBUFFCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCFCF40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TreasureDungeonGridBuffConfigRow_TypeDefinitionIndex = 12597;
+	inline static constexpr unsigned int TreasureDungeonGridBuffConfigRow_TypeDefinitionIndex = 12962;
 
 	class TreasureDungeonGridBuffConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* TypeParam; // 0x10
 		::RPG::Client::TextID Desc; // 0x18
-		::System::UInt32 ParamInt; // 0x28
-		::System::UInt32 GridBuffMaxLevel; // 0x2C
-		::System::UInt32 GridBuffID; // 0x30
-		::RPG::GameCore::TreasureDungeonGridBuffType Type; // 0x34
-		::System::UInt32 DisplayMazeBuffID; // 0x38
+		::System::UInt32 GridBuffMaxLevel; // 0x28
+		::RPG::GameCore::TreasureDungeonGridBuffType Type; // 0x2C
+		::System::UInt32 DisplayMazeBuffID; // 0x30
+		::System::UInt32 GridBuffID; // 0x34
+		::System::UInt32 ParamInt; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TREASUREDUNGEONGRIDBUFFCONFIGROW_CTOR_OFFSET))(this);

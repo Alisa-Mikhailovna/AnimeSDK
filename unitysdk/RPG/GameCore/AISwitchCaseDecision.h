@@ -6,12 +6,12 @@ namespace RPG::GameCore { class AIDecisionUnitConfig; }
 namespace RPG::GameCore { class AISwitchCaseDecision; }
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define RPG_GAMECORE_AISWITCHCASEDECISION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E54AA80)
-#define RPG_GAMECORE_AISWITCHCASEDECISION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E54A940)
+#define RPG_GAMECORE_AISWITCHCASEDECISION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E5320)
+#define RPG_GAMECORE_AISWITCHCASEDECISION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3E51E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AISwitchCaseDecision_TypeDefinitionIndex = 15642;
+	inline static constexpr unsigned int AISwitchCaseDecision_TypeDefinitionIndex = 16012;
 
 	class AISwitchCaseDecision : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class EntityTimeRewindComponent; }
 
-#define RPG_GAMECORE_OPENTIMEREWINDSNAPPAGEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF215DC0)
+#define RPG_GAMECORE_OPENTIMEREWINDSNAPPAGEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFBDD750)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OpenTimeRewindSnapPageParam_TypeDefinitionIndex = 54540;
+	inline static constexpr unsigned int OpenTimeRewindSnapPageParam_TypeDefinitionIndex = 55669;
 
 	class OpenTimeRewindSnapPageParam : public ::System::Object
 	{

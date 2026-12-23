@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int BezierTangentMode_TypeDefinitionIndex = 45410;
+	inline static constexpr unsigned int BezierTangentMode_TypeDefinitionIndex = 46238;
 
 	enum class BezierTangentMode : ::System::Int32
 	{

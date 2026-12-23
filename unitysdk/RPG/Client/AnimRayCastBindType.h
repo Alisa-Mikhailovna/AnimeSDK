@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AnimRayCastBindType_TypeDefinitionIndex = 62225;
+	inline static constexpr unsigned int AnimRayCastBindType_TypeDefinitionIndex = 63386;
 
 	enum class AnimRayCastBindType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DrinkMakerRequestSourceType_TypeDefinitionIndex = 65041;
+	inline static constexpr unsigned int DrinkMakerRequestSourceType_TypeDefinitionIndex = 66225;
 
 	enum class DrinkMakerRequestSourceType : ::System::Int32
 	{

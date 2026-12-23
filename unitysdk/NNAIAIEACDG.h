@@ -5,20 +5,20 @@ class OPJPJKJMPNI;
 namespace RPG::GameCore { class StartMissionCameraTemplate; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNAIAIEACDG_CTOR_OFFSET UNITYSDK_OFFSET(0xC582F50)
-#define NNAIAIEACDG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC583A60)
-#define NNAIAIEACDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC583C40)
-#define NNAIAIEACDG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC583B50)
-#define NNAIAIEACDG_TICK_OFFSET UNITYSDK_OFFSET(0xC583BC0)
+#define NNAIAIEACDG_CTOR_OFFSET UNITYSDK_OFFSET(0xCD39870)
+#define NNAIAIEACDG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCD3A380)
+#define NNAIAIEACDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD3A560)
+#define NNAIAIEACDG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCD3A470)
+#define NNAIAIEACDG_TICK_OFFSET UNITYSDK_OFFSET(0xCD3A4E0)
 
-inline static constexpr unsigned int NNAIAIEACDG_TypeDefinitionIndex = 59993;
+inline static constexpr unsigned int NNAIAIEACDG_TypeDefinitionIndex = 61129;
 
 	class NNAIAIEACDG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::StartMissionCameraTemplate* OFKGLJOAMLD; // 0x18
+		::OPJPJKJMPNI* PFJBJDCKGMG; // 0x18
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::OPJPJKJMPNI* PFJBJDCKGMG; // 0x28
+		::RPG::GameCore::StartMissionCameraTemplate* OFKGLJOAMLD; // 0x28
 		// static const ::System::String* DLKGKBHGLOP; // 0x0
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::StartMissionCameraTemplate* a2)
 		{

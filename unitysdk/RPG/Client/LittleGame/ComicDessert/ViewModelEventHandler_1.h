@@ -4,7 +4,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ViewModelEventHandler_1_TypeDefinitionIndex = 80140;
+	inline static constexpr unsigned int ViewModelEventHandler_1_TypeDefinitionIndex = 81721;
 
 	template <typename T>
 	class ViewModelEventHandler_1 : public ::System::MulticastDelegate

@@ -4,12 +4,12 @@
 namespace Spine { class TrackEntry; }
 namespace Spine::Unity { class WaitForSpineAnimationEnd; }
 
-#define SPINE_UNITY_WAITFORSPINEANIMATIONEND_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE5010)
-#define SPINE_UNITY_WAITFORSPINEANIMATIONEND_NOWWAITFOR_OFFSET UNITYSDK_OFFSET(0x1FFE5020)
+#define SPINE_UNITY_WAITFORSPINEANIMATIONEND_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE0580)
+#define SPINE_UNITY_WAITFORSPINEANIMATIONEND_NOWWAITFOR_OFFSET UNITYSDK_OFFSET(0x20EE0590)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int WaitForSpineAnimationEnd_TypeDefinitionIndex = 46183;
+	inline static constexpr unsigned int WaitForSpineAnimationEnd_TypeDefinitionIndex = 47011;
 
 	class WaitForSpineAnimationEnd : public ::Spine::Unity::WaitForSpineAnimation
 	{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define XLUA_CAST_BYTE_CTOR_OFFSET UNITYSDK_OFFSET(0x15B75D10)
+#define XLUA_CAST_BYTE_CTOR_OFFSET UNITYSDK_OFFSET(0x16570DD0)
 
 namespace XLua::Cast
 {
-	inline static constexpr unsigned int Byte_TypeDefinitionIndex = 51343;
+	inline static constexpr unsigned int Byte_TypeDefinitionIndex = 52422;
 
 	class Byte
 	{

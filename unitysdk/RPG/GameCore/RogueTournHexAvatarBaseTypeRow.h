@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournHexAvatarBaseTypeRow; }
 
-#define RPG_GAMECORE_ROGUETOURNHEXAVATARBASETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC4F210)
-#define RPG_GAMECORE_ROGUETOURNHEXAVATARBASETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC4EBB0)
+#define RPG_GAMECORE_ROGUETOURNHEXAVATARBASETYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF6370)
+#define RPG_GAMECORE_ROGUETOURNHEXAVATARBASETYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAF5D10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournHexAvatarBaseTypeRow_TypeDefinitionIndex = 15185;
+	inline static constexpr unsigned int RogueTournHexAvatarBaseTypeRow_TypeDefinitionIndex = 15553;
 
 	class RogueTournHexAvatarBaseTypeRow : public ::System::Object
 	{

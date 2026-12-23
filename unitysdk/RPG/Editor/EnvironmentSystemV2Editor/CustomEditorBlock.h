@@ -4,11 +4,11 @@
 namespace RPG::Editor::EnvironmentSystemV2Editor { class EnvEditorCustomGUIData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_EDITOR_ENVIRONMENTSYSTEMV2EDITOR_CUSTOMEDITORBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xEF69CB0)
+#define RPG_EDITOR_ENVIRONMENTSYSTEMV2EDITOR_CUSTOMEDITORBLOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xF961130)
 
 namespace RPG::Editor::EnvironmentSystemV2Editor
 {
-	inline static constexpr unsigned int CustomEditorBlock_TypeDefinitionIndex = 53184;
+	inline static constexpr unsigned int CustomEditorBlock_TypeDefinitionIndex = 54297;
 
 	class CustomEditorBlock : public ::RPG::Editor::EnvironmentSystemV2Editor::EnvEditorBlock
 	{

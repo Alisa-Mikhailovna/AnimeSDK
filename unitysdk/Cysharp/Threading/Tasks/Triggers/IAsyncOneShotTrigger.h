@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOneShotTrigger_TypeDefinitionIndex = 39431;
+	inline static constexpr unsigned int IAsyncOneShotTrigger_TypeDefinitionIndex = 40090;
 
 	class IAsyncOneShotTrigger
 	{

@@ -5,10 +5,10 @@
 namespace RPG::Client::Pet { class IPetInstance; }
 namespace RPG::Client::Pet { class IPetLineup; }
 
-#define DONPAICOHMP_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x12DEDB50)
-#define DONPAICOHMP_LCJMKJPECAP_OFFSET UNITYSDK_OFFSET(0x12DEDC00)
+#define DONPAICOHMP_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x144B5A50)
+#define DONPAICOHMP_LCJMKJPECAP_OFFSET UNITYSDK_OFFSET(0x144B5B00)
 
-inline static constexpr unsigned int DONPAICOHMP_TypeDefinitionIndex = 77983;
+inline static constexpr unsigned int DONPAICOHMP_TypeDefinitionIndex = 79227;
 
 	class DONPAICOHMP : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsCharacterChangeSource; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLELGFNAHNF_CTOR_OFFSET UNITYSDK_OFFSET(0x16A329A0)
-#define GLELGFNAHNF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16A329D0)
+#define GLELGFNAHNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1754F2A0)
+#define GLELGFNAHNF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1754F2D0)
 
-inline static constexpr unsigned int GLELGFNAHNF_TypeDefinitionIndex = 56010;
+inline static constexpr unsigned int GLELGFNAHNF_TypeDefinitionIndex = 57139;
 
 	class GLELGFNAHNF
 	{

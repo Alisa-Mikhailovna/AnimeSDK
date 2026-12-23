@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimPortalTarget; }
 namespace RPG::GameCore { class FourRotateVoxelPortalTarget; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELPORTALTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FB830)
-#define RPG_GAMECORE_FOURROTATEVOXELPORTALTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FB6A0)
+#define RPG_GAMECORE_FOURROTATEVOXELPORTALTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F791110)
+#define RPG_GAMECORE_FOURROTATEVOXELPORTALTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F790F80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelPortalTarget_TypeDefinitionIndex = 16919;
+	inline static constexpr unsigned int FourRotateVoxelPortalTarget_TypeDefinitionIndex = 17534;
 
 	class FourRotateVoxelPortalTarget : public ::RPG::GameCore::JsonConfig
 	{

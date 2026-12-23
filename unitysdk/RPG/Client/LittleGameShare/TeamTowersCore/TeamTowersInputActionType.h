@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::TeamTowersCore
 {
-	inline static constexpr unsigned int TeamTowersInputActionType_TypeDefinitionIndex = 38039;
+	inline static constexpr unsigned int TeamTowersInputActionType_TypeDefinitionIndex = 38699;
 
 	enum class TeamTowersInputActionType : ::System::Int32
 	{

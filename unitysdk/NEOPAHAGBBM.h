@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByRandomChanceClientOnly; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NEOPAHAGBBM_CTOR_OFFSET UNITYSDK_OFFSET(0xC44FFA0)
-#define NEOPAHAGBBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC44FFD0)
+#define NEOPAHAGBBM_CTOR_OFFSET UNITYSDK_OFFSET(0xCBF2F60)
+#define NEOPAHAGBBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBF2F90)
 
-inline static constexpr unsigned int NEOPAHAGBBM_TypeDefinitionIndex = 55877;
+inline static constexpr unsigned int NEOPAHAGBBM_TypeDefinitionIndex = 57006;
 
 	class NEOPAHAGBBM
 	{

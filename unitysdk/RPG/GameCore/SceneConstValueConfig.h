@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SceneConstValueConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SCENECONSTVALUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9B6D0)
-#define RPG_GAMECORE_SCENECONSTVALUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9B420)
+#define RPG_GAMECORE_SCENECONSTVALUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB429E0)
+#define RPG_GAMECORE_SCENECONSTVALUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB426D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SceneConstValueConfig_TypeDefinitionIndex = 19370;
+	inline static constexpr unsigned int SceneConstValueConfig_TypeDefinitionIndex = 19997;
 
 	class SceneConstValueConfig : public ::RPG::GameCore::JsonConfig
 	{
@@ -23,6 +23,7 @@ namespace RPG::GameCore
 		::System::Single DefaultDynamicItemSizeForLod; // 0x28
 		::System::Int32 NormDistanceTemplateMaxVisionDistance; // 0x2C
 		::Il2CppArray<::System::Int32>* TAMonoTickIntervalByLOD; // 0x30
+		::Il2CppArray<::System::String*>* PVSBypassBlockNames; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SCENECONSTVALUECONFIG_CTOR_OFFSET))(this);

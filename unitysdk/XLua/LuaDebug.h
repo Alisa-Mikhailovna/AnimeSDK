@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define XLUA_LUADEBUG_CTOR_OFFSET UNITYSDK_OFFSET(0x15C7DC90)
+#define XLUA_LUADEBUG_CTOR_OFFSET UNITYSDK_OFFSET(0x166792B0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaDebug_TypeDefinitionIndex = 51302;
+	inline static constexpr unsigned int LuaDebug_TypeDefinitionIndex = 52381;
 
 	class LuaDebug : public ::System::Object
 	{

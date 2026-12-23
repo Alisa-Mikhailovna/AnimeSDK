@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_CLIENT_SHOWBOSSINFOPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEB28930)
-#define RPG_CLIENT_SHOWBOSSINFOPARAM_GET_ISSHOW_OFFSET UNITYSDK_OFFSET(0xEB288E0)
+#define RPG_CLIENT_SHOWBOSSINFOPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF4E2A60)
+#define RPG_CLIENT_SHOWBOSSINFOPARAM_GET_ISSHOW_OFFSET UNITYSDK_OFFSET(0xF4E2A10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ShowBossInfoParam_TypeDefinitionIndex = 74140;
+	inline static constexpr unsigned int ShowBossInfoParam_TypeDefinitionIndex = 75350;
 
 	class ShowBossInfoParam : public ::System::Object
 	{

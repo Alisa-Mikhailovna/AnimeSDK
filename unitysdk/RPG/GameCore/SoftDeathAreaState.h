@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SoftDeathAreaState_TypeDefinitionIndex = 58871;
+	inline static constexpr unsigned int SoftDeathAreaState_TypeDefinitionIndex = 60002;
 
 	enum class SoftDeathAreaState : ::System::Int32
 	{

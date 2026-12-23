@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Nullable_1.h"
 
-inline static constexpr unsigned int LNOGLCJCKEI_TypeDefinitionIndex = 79811;
+inline static constexpr unsigned int LNOGLCJCKEI_TypeDefinitionIndex = 81392;
 
 	struct alignas(8) LNOGLCJCKEI
 	{

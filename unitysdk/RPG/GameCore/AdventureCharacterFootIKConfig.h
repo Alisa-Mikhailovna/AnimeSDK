@@ -4,14 +4,14 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdventureCharacterFootIKConfig; }
 
-#define RPG_GAMECORE_ADVENTURECHARACTERFOOTIKCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5D66B0)
-#define RPG_GAMECORE_ADVENTURECHARACTERFOOTIKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D6670)
-#define RPG_GAMECORE_ADVENTURECHARACTERFOOTIKCONFIG_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1E5D6680)
-#define RPG_GAMECORE_ADVENTURECHARACTERFOOTIKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5D59C0)
+#define RPG_GAMECORE_ADVENTURECHARACTERFOOTIKCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F482210)
+#define RPG_GAMECORE_ADVENTURECHARACTERFOOTIKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4821D0)
+#define RPG_GAMECORE_ADVENTURECHARACTERFOOTIKCONFIG_GET_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1F4821E0)
+#define RPG_GAMECORE_ADVENTURECHARACTERFOOTIKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4814E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureCharacterFootIKConfig_TypeDefinitionIndex = 17603;
+	inline static constexpr unsigned int AdventureCharacterFootIKConfig_TypeDefinitionIndex = 18222;
 
 	class AdventureCharacterFootIKConfig : public ::RPG::GameCore::JsonConfig
 	{
@@ -21,7 +21,7 @@ namespace RPG::GameCore
 		::System::Single FootHeightOffset; // 0x18
 		static ::RPG::GameCore::AdventureCharacterFootIKConfig** StaticGet__Default_k__BackingField()
 		{
-			return (::RPG::GameCore::AdventureCharacterFootIKConfig**)UnitySDK::FromName("RPG.GameCore", "AdventureCharacterFootIKConfig")->GetStaticField(0x3F980);
+			return (::RPG::GameCore::AdventureCharacterFootIKConfig**)UnitySDK::FromName("RPG.GameCore", "AdventureCharacterFootIKConfig")->GetStaticField(0x57340);
 		}
 
 		::System::Void _ctor()

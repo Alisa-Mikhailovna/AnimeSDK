@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_EDITOR_SKILLDECOASSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6C8D0)
+#define RPG_EDITOR_SKILLDECOASSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF963D50)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int SkillDecoAssetConfig_TypeDefinitionIndex = 53145;
+	inline static constexpr unsigned int SkillDecoAssetConfig_TypeDefinitionIndex = 54257;
 
 	class SkillDecoAssetConfig : public ::System::Object
 	{

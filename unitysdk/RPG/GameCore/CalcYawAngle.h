@@ -7,13 +7,13 @@ namespace RPG::GameCore { class CalcYawAngle; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CALCYAWANGLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E766A90)
-#define RPG_GAMECORE_CALCYAWANGLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E766AA0)
-#define RPG_GAMECORE_CALCYAWANGLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E766A60)
+#define RPG_GAMECORE_CALCYAWANGLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6156F0)
+#define RPG_GAMECORE_CALCYAWANGLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F615700)
+#define RPG_GAMECORE_CALCYAWANGLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6156C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CalcYawAngle_TypeDefinitionIndex = 20580;
+	inline static constexpr unsigned int CalcYawAngle_TypeDefinitionIndex = 21227;
 
 	class CalcYawAngle : public ::RPG::GameCore::TaskConfig
 	{

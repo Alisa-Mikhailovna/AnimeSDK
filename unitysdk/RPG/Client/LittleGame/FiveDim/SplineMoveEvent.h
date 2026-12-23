@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int SplineMoveEvent_TypeDefinitionIndex = 44533;
+	inline static constexpr unsigned int SplineMoveEvent_TypeDefinitionIndex = 45191;
 
 	enum class SplineMoveEvent : ::System::Int32
 	{

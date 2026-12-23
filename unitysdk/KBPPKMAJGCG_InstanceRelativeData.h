@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-inline static constexpr unsigned int KBPPKMAJGCG_InstanceRelativeData_TypeDefinitionIndex = 72292;
+inline static constexpr unsigned int KBPPKMAJGCG_InstanceRelativeData_TypeDefinitionIndex = 73507;
 
 	struct alignas(4) KBPPKMAJGCG_InstanceRelativeData
 	{

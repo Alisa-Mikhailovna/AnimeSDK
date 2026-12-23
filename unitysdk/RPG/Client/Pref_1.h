@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Pref_1_TypeDefinitionIndex = 36246;
+	inline static constexpr unsigned int Pref_1_TypeDefinitionIndex = 37004;
 
 	template <typename T>
 	class Pref_1 : public ::RPG::Client::Pref

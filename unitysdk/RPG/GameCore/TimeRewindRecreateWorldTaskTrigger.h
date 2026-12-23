@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TimeRewindRecreateWorldTaskTrigger; }
 
-#define RPG_GAMECORE_TIMEREWINDRECREATEWORLDTASKTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE38580)
-#define RPG_GAMECORE_TIMEREWINDRECREATEWORLDTASKTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE38410)
+#define RPG_GAMECORE_TIMEREWINDRECREATEWORLDTASKTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE2530)
+#define RPG_GAMECORE_TIMEREWINDRECREATEWORLDTASKTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE23C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindRecreateWorldTaskTrigger_TypeDefinitionIndex = 21002;
+	inline static constexpr unsigned int TimeRewindRecreateWorldTaskTrigger_TypeDefinitionIndex = 21649;
 
 	class TimeRewindRecreateWorldTaskTrigger : public ::RPG::GameCore::JsonConfig
 	{

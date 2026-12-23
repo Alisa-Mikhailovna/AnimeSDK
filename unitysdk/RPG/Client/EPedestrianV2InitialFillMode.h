@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EPedestrianV2InitialFillMode_TypeDefinitionIndex = 71285;
+	inline static constexpr unsigned int EPedestrianV2InitialFillMode_TypeDefinitionIndex = 72491;
 
 	enum class EPedestrianV2InitialFillMode : ::System::Int32
 	{

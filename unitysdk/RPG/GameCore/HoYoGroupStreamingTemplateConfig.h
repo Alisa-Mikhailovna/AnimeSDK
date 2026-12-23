@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HoYoGroupStreamingTemplateConfig; }
 namespace RPG::GameCore { class HoYoGroupStreamingTemplateItem; }
 
-#define RPG_GAMECORE_HOYOGROUPSTREAMINGTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E984690)
-#define RPG_GAMECORE_HOYOGROUPSTREAMINGTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9845A0)
+#define RPG_GAMECORE_HOYOGROUPSTREAMINGTEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85E0F0)
+#define RPG_GAMECORE_HOYOGROUPSTREAMINGTEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85E000)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HoYoGroupStreamingTemplateConfig_TypeDefinitionIndex = 17522;
+	inline static constexpr unsigned int HoYoGroupStreamingTemplateConfig_TypeDefinitionIndex = 18141;
 
 	class HoYoGroupStreamingTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

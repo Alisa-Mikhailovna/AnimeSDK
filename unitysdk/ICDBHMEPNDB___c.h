@@ -4,18 +4,18 @@
 class ICDBHMEPNDB;
 namespace System { class Object; }
 
-#define ICDBHMEPNDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F93B8A0)
-#define ICDBHMEPNDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F93B8E0)
-#define ICDBHMEPNDB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F93B8F0)
+#define ICDBHMEPNDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208112F0)
+#define ICDBHMEPNDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20811330)
+#define ICDBHMEPNDB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20811340)
 
-inline static constexpr unsigned int ICDBHMEPNDB___c_TypeDefinitionIndex = 27272;
+inline static constexpr unsigned int ICDBHMEPNDB___c_TypeDefinitionIndex = 27990;
 
 	class ICDBHMEPNDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4AA90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B570);
 		}
 
 		static ::System::Void _cctor()

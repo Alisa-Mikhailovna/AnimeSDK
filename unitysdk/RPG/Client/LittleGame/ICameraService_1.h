@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ICameraService_1_TypeDefinitionIndex = 43377;
+	inline static constexpr unsigned int ICameraService_1_TypeDefinitionIndex = 44025;
 
 	template <typename T>
 	class ICameraService_1

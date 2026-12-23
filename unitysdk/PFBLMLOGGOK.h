@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/TextID.h"
 #include "unitysdk/System/Object.h"
 
-#define PFBLMLOGGOK_CTOR_OFFSET UNITYSDK_OFFSET(0xCAE9A90)
+#define PFBLMLOGGOK_CTOR_OFFSET UNITYSDK_OFFSET(0xD3397F0)
 
-inline static constexpr unsigned int PFBLMLOGGOK_TypeDefinitionIndex = 71386;
+inline static constexpr unsigned int PFBLMLOGGOK_TypeDefinitionIndex = 72592;
 
 	class PFBLMLOGGOK : public ::System::Object
 	{

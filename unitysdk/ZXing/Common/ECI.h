@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ZXING_COMMON_ECI_CTOR_OFFSET UNITYSDK_OFFSET(0x20955500)
-#define ZXING_COMMON_ECI_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x20955690)
+#define ZXING_COMMON_ECI_CTOR_OFFSET UNITYSDK_OFFSET(0x2184C5C0)
+#define ZXING_COMMON_ECI_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x2184C750)
 
 namespace ZXing::Common
 {
-	inline static constexpr unsigned int ECI_TypeDefinitionIndex = 6979;
+	inline static constexpr unsigned int ECI_TypeDefinitionIndex = 6992;
 
 	class ECI : public ::System::Object
 	{

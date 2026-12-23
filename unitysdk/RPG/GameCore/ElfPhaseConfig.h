@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfPhaseConfig; }
 namespace RPG::GameCore { class ElfPhaseItem; }
 
-#define RPG_GAMECORE_ELFPHASECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E874E70)
-#define RPG_GAMECORE_ELFPHASECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E874D80)
+#define RPG_GAMECORE_ELFPHASECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70A000)
+#define RPG_GAMECORE_ELFPHASECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F709F10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfPhaseConfig_TypeDefinitionIndex = 18617;
+	inline static constexpr unsigned int ElfPhaseConfig_TypeDefinitionIndex = 19237;
 
 	class ElfPhaseConfig : public ::RPG::GameCore::JsonConfig
 	{

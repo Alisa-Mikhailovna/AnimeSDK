@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonsterSneakConst; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MONSTERSNEAKCONST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD40D0)
-#define RPG_GAMECORE_MONSTERSNEAKCONST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAD3D00)
+#define RPG_GAMECORE_MONSTERSNEAKCONST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F97E6F0)
+#define RPG_GAMECORE_MONSTERSNEAKCONST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F97E320)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterSneakConst_TypeDefinitionIndex = 17289;
+	inline static constexpr unsigned int MonsterSneakConst_TypeDefinitionIndex = 17906;
 
 	class MonsterSneakConst : public ::RPG::GameCore::JsonConfig
 	{

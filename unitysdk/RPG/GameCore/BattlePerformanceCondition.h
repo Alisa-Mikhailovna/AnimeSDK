@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattlePerformanceCondition_TypeDefinitionIndex = 10510;
+	inline static constexpr unsigned int BattlePerformanceCondition_TypeDefinitionIndex = 10801;
 
 	enum class BattlePerformanceCondition : ::System::Int32
 	{

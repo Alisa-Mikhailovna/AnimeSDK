@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ChimeraDuelGameState_TypeDefinitionIndex = 42924;
+	inline static constexpr unsigned int ChimeraDuelGameState_TypeDefinitionIndex = 43570;
 
 	enum class ChimeraDuelGameState : ::System::Int32
 	{

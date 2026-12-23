@@ -7,11 +7,11 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace RPG::GameCore { class ChimeraDuelAbusolutePositionSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define MKENFAPLNPP_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xC24BCC0)
-#define MKENFAPLNPP_CTOR_OFFSET UNITYSDK_OFFSET(0xC24BEC0)
-#define MKENFAPLNPP_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0xC24BE00)
+#define MKENFAPLNPP_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xC9DC4C0)
+#define MKENFAPLNPP_CTOR_OFFSET UNITYSDK_OFFSET(0xC9DC6C0)
+#define MKENFAPLNPP_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0xC9DC600)
 
-inline static constexpr unsigned int MKENFAPLNPP_TypeDefinitionIndex = 80252;
+inline static constexpr unsigned int MKENFAPLNPP_TypeDefinitionIndex = 81833;
 
 	class MKENFAPLNPP : public ::System::Object
 	{

@@ -6,22 +6,22 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace UnityEngine { class GlobalJavaObjectRef; }
 
-#define UNITYENGINE_ANDROIDREFLECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x20663B40)
-#define UNITYENGINE_ANDROIDREFLECTION_GETCONSTRUCTORMEMBER_OFFSET UNITYSDK_OFFSET(0x20662FF0)
-#define UNITYENGINE_ANDROIDREFLECTION_GETFIELDCLASS_OFFSET UNITYSDK_OFFSET(0x20663820)
-#define UNITYENGINE_ANDROIDREFLECTION_GETFIELDMEMBER_OFFSET UNITYSDK_OFFSET(0x20663520)
-#define UNITYENGINE_ANDROIDREFLECTION_GETFIELDSIGNATURE_OFFSET UNITYSDK_OFFSET(0x206638F0)
-#define UNITYENGINE_ANDROIDREFLECTION_GETMETHODID_OFFSET UNITYSDK_OFFSET(0x20662EA0)
-#define UNITYENGINE_ANDROIDREFLECTION_GETMETHODMEMBER_OFFSET UNITYSDK_OFFSET(0x20663220)
-#define UNITYENGINE_ANDROIDREFLECTION_GETSTATICMETHODID_OFFSET UNITYSDK_OFFSET(0x20662D50)
-#define UNITYENGINE_ANDROIDREFLECTION_ISASSIGNABLEFROM_OFFSET UNITYSDK_OFFSET(0x20662CB0)
-#define UNITYENGINE_ANDROIDREFLECTION_ISPRIMITIVE_OFFSET UNITYSDK_OFFSET(0x20662C20)
-#define UNITYENGINE_ANDROIDREFLECTION_NEWPROXYINSTANCE_OFFSET UNITYSDK_OFFSET(0x20663A10)
-#define UNITYENGINE_ANDROIDREFLECTION_SETNATIVEEXCEPTIONONPROXY_OFFSET UNITYSDK_OFFSET(0x206620A0)
+#define UNITYENGINE_ANDROIDREFLECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x2155B450)
+#define UNITYENGINE_ANDROIDREFLECTION_GETCONSTRUCTORMEMBER_OFFSET UNITYSDK_OFFSET(0x2155A900)
+#define UNITYENGINE_ANDROIDREFLECTION_GETFIELDCLASS_OFFSET UNITYSDK_OFFSET(0x2155B130)
+#define UNITYENGINE_ANDROIDREFLECTION_GETFIELDMEMBER_OFFSET UNITYSDK_OFFSET(0x2155AE30)
+#define UNITYENGINE_ANDROIDREFLECTION_GETFIELDSIGNATURE_OFFSET UNITYSDK_OFFSET(0x2155B200)
+#define UNITYENGINE_ANDROIDREFLECTION_GETMETHODID_OFFSET UNITYSDK_OFFSET(0x2155A7B0)
+#define UNITYENGINE_ANDROIDREFLECTION_GETMETHODMEMBER_OFFSET UNITYSDK_OFFSET(0x2155AB30)
+#define UNITYENGINE_ANDROIDREFLECTION_GETSTATICMETHODID_OFFSET UNITYSDK_OFFSET(0x2155A660)
+#define UNITYENGINE_ANDROIDREFLECTION_ISASSIGNABLEFROM_OFFSET UNITYSDK_OFFSET(0x2155A5C0)
+#define UNITYENGINE_ANDROIDREFLECTION_ISPRIMITIVE_OFFSET UNITYSDK_OFFSET(0x2155A530)
+#define UNITYENGINE_ANDROIDREFLECTION_NEWPROXYINSTANCE_OFFSET UNITYSDK_OFFSET(0x2155B320)
+#define UNITYENGINE_ANDROIDREFLECTION_SETNATIVEEXCEPTIONONPROXY_OFFSET UNITYSDK_OFFSET(0x215599B0)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AndroidReflection_TypeDefinitionIndex = 5689;
+	inline static constexpr unsigned int AndroidReflection_TypeDefinitionIndex = 5702;
 
 	class AndroidReflection : public ::System::Object
 	{
@@ -31,22 +31,22 @@ namespace UnityEngine
 			return (::UnityEngine::GlobalJavaObjectRef**)UnitySDK::FromName("UnityEngine", "AndroidReflection")->GetStaticField(0x310);
 		}
 
-		static ::System::IntPtr* StaticGet_s_FieldGetDeclaringClass()
+		static ::System::IntPtr* StaticGet_s_ReflectionHelperGetFieldSignature()
 		{
 			return (::System::IntPtr*)UnitySDK::FromName("UnityEngine", "AndroidReflection")->GetStaticField(0x220);
 		}
 
-		static ::System::IntPtr* StaticGet_s_ReflectionHelperSetNativeExceptionOnProxy()
+		static ::System::IntPtr* StaticGet_s_ReflectionHelperNewProxyInstance()
 		{
 			return (::System::IntPtr*)UnitySDK::FromName("UnityEngine", "AndroidReflection")->GetStaticField(0x228);
 		}
 
-		static ::System::IntPtr* StaticGet_s_ReflectionHelperNewProxyInstance()
+		static ::System::IntPtr* StaticGet_s_ReflectionHelperSetNativeExceptionOnProxy()
 		{
 			return (::System::IntPtr*)UnitySDK::FromName("UnityEngine", "AndroidReflection")->GetStaticField(0x230);
 		}
 
-		static ::System::IntPtr* StaticGet_s_ReflectionHelperGetFieldSignature()
+		static ::System::IntPtr* StaticGet_s_ReflectionHelperGetConstructorID()
 		{
 			return (::System::IntPtr*)UnitySDK::FromName("UnityEngine", "AndroidReflection")->GetStaticField(0x238);
 		}
@@ -61,7 +61,7 @@ namespace UnityEngine
 			return (::System::IntPtr*)UnitySDK::FromName("UnityEngine", "AndroidReflection")->GetStaticField(0x248);
 		}
 
-		static ::System::IntPtr* StaticGet_s_ReflectionHelperGetConstructorID()
+		static ::System::IntPtr* StaticGet_s_FieldGetDeclaringClass()
 		{
 			return (::System::IntPtr*)UnitySDK::FromName("UnityEngine", "AndroidReflection")->GetStaticField(0x250);
 		}

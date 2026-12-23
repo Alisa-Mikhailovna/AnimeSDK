@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftDiyFocusTarget_TypeDefinitionIndex = 82394;
+	inline static constexpr unsigned int MechCraftDiyFocusTarget_TypeDefinitionIndex = 84304;
 
 	enum class MechCraftDiyFocusTarget : ::System::Int32
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class RogueGambleFuncShowUI; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_ROGUEGAMBLEFUNCSHOWUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC15F40)
-#define RPG_GAMECORE_ROGUEGAMBLEFUNCSHOWUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC15F50)
-#define RPG_GAMECORE_ROGUEGAMBLEFUNCSHOWUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC15F10)
+#define RPG_GAMECORE_ROGUEGAMBLEFUNCSHOWUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1FABD1C0)
+#define RPG_GAMECORE_ROGUEGAMBLEFUNCSHOWUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FABD1D0)
+#define RPG_GAMECORE_ROGUEGAMBLEFUNCSHOWUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FABD190)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueGambleFuncShowUI_TypeDefinitionIndex = 22507;
+	inline static constexpr unsigned int RogueGambleFuncShowUI_TypeDefinitionIndex = 23154;
 
 	class RogueGambleFuncShowUI : public ::RPG::GameCore::TaskConfig
 	{

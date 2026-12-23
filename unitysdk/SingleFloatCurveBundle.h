@@ -5,9 +5,9 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define SINGLEFLOATCURVEBUNDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE8E8D0)
+#define SINGLEFLOATCURVEBUNDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20D5CF40)
 
-inline static constexpr unsigned int SingleFloatCurveBundle_TypeDefinitionIndex = 45057;
+inline static constexpr unsigned int SingleFloatCurveBundle_TypeDefinitionIndex = 45780;
 
 	class SingleFloatCurveBundle : public ::System::Object
 	{

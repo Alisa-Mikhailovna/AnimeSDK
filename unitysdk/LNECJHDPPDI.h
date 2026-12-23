@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LNECJHDPPDI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAC8540)
+#define LNECJHDPPDI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9186B0)
 
-inline static constexpr unsigned int LNECJHDPPDI_TypeDefinitionIndex = 43533;
+inline static constexpr unsigned int LNECJHDPPDI_TypeDefinitionIndex = 44181;
 
 	class LNECJHDPPDI : public ::System::Object
 	{

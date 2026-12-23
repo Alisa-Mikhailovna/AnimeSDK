@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CJFEPENMDCO___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB79510)
-#define CJFEPENMDCO___C__DISPLAYCLASS6_0___ONTRYGETGLOBALDISPATCH_B__0_OFFSET UNITYSDK_OFFSET(0xDB796A0)
+#define CJFEPENMDCO___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE577560)
+#define CJFEPENMDCO___C__DISPLAYCLASS6_0___ONTRYGETGLOBALDISPATCH_B__0_OFFSET UNITYSDK_OFFSET(0xE5776F0)
 
-inline static constexpr unsigned int CJFEPENMDCO___c__DisplayClass6_0_TypeDefinitionIndex = 62502;
+inline static constexpr unsigned int CJFEPENMDCO___c__DisplayClass6_0_TypeDefinitionIndex = 63663;
 
 	class CJFEPENMDCO___c__DisplayClass6_0 : public ::System::Object
 	{

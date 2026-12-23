@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_PROP_BOXMANCOORD_ALJJDGONFDD_OFFSET UNITYSDK_OFFSET(0xE6C8250)
+#define RPG_CLIENT_PROP_BOXMANCOORD_ALJJDGONFDD_OFFSET UNITYSDK_OFFSET(0xF07F310)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int BoxmanCoord_TypeDefinitionIndex = 81613;
+	inline static constexpr unsigned int BoxmanCoord_TypeDefinitionIndex = 83518;
 
 	struct alignas(4) BoxmanCoord
 	{

@@ -3,10 +3,10 @@
 class EPBCMDMCIJE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PDBPNJKMBGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC912140)
-#define PDBPNJKMBGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC912170)
+#define PDBPNJKMBGE_CTOR_OFFSET UNITYSDK_OFFSET(0xD122D90)
+#define PDBPNJKMBGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD122DC0)
 
-inline static constexpr unsigned int PDBPNJKMBGE_TypeDefinitionIndex = 56942;
+inline static constexpr unsigned int PDBPNJKMBGE_TypeDefinitionIndex = 58071;
 
 	class PDBPNJKMBGE
 	{

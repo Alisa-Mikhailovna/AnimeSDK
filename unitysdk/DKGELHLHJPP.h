@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define DKGELHLHJPP_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE0CB0)
+#define DKGELHLHJPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1104F580)
 
-inline static constexpr unsigned int DKGELHLHJPP_TypeDefinitionIndex = 49318;
+inline static constexpr unsigned int DKGELHLHJPP_TypeDefinitionIndex = 50178;
 
 	class DKGELHLHJPP : public ::System::Attribute
 	{

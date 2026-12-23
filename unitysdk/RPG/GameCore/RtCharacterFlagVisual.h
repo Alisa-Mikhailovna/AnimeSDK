@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtCharacterFlagVisual; }
 namespace RPG::GameCore { class RtCharacterVisual; }
 
-#define RPG_GAMECORE_RTCHARACTERFLAGVISUAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6A0D0)
-#define RPG_GAMECORE_RTCHARACTERFLAGVISUAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC69FC0)
+#define RPG_GAMECORE_RTCHARACTERFLAGVISUAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB11DC0)
+#define RPG_GAMECORE_RTCHARACTERFLAGVISUAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB11CB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtCharacterFlagVisual_TypeDefinitionIndex = 24551;
+	inline static constexpr unsigned int RtCharacterFlagVisual_TypeDefinitionIndex = 25201;
 
 	class RtCharacterFlagVisual : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int IceMachineFinishStep_TypeDefinitionIndex = 44741;
+	inline static constexpr unsigned int IceMachineFinishStep_TypeDefinitionIndex = 45438;
 
 	enum class IceMachineFinishStep : ::System::Int32
 	{

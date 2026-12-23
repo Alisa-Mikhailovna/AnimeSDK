@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyFateContentParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNKCLJAHCEH_CTOR_OFFSET UNITYSDK_OFFSET(0xC59EE40)
-#define NNKCLJAHCEH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC59EE70)
+#define NNKCLJAHCEH_CTOR_OFFSET UNITYSDK_OFFSET(0xCD59B80)
+#define NNKCLJAHCEH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD59BB0)
 
-inline static constexpr unsigned int NNKCLJAHCEH_TypeDefinitionIndex = 56382;
+inline static constexpr unsigned int NNKCLJAHCEH_TypeDefinitionIndex = 57511;
 
 	class NNKCLJAHCEH
 	{

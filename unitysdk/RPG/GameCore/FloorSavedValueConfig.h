@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FloorSavedValueConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FLOORSAVEDVALUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F16B0)
-#define RPG_GAMECORE_FLOORSAVEDVALUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F13C0)
+#define RPG_GAMECORE_FLOORSAVEDVALUECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F786DB0)
+#define RPG_GAMECORE_FLOORSAVEDVALUECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F786AC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FloorSavedValueConfig_TypeDefinitionIndex = 18448;
+	inline static constexpr unsigned int FloorSavedValueConfig_TypeDefinitionIndex = 19068;
 
 	class FloorSavedValueConfig : public ::RPG::GameCore::JsonConfig
 	{

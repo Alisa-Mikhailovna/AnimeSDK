@@ -3,10 +3,10 @@
 class DBFILGIOEMP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HEHBGHMGIFG_CTOR_OFFSET UNITYSDK_OFFSET(0x16B96830)
-#define HEHBGHMGIFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B96860)
+#define HEHBGHMGIFG_CTOR_OFFSET UNITYSDK_OFFSET(0x17704B40)
+#define HEHBGHMGIFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17704B70)
 
-inline static constexpr unsigned int HEHBGHMGIFG_TypeDefinitionIndex = 56519;
+inline static constexpr unsigned int HEHBGHMGIFG_TypeDefinitionIndex = 57648;
 
 	class HEHBGHMGIFG
 	{

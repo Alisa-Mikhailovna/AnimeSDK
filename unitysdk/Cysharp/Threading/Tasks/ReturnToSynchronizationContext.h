@@ -4,12 +4,12 @@
 #include "unitysdk/Cysharp/Threading/Tasks/ReturnToSynchronizationContext_Awaiter.h"
 namespace System::Threading { class SynchronizationContext; }
 
-#define CYSHARP_THREADING_TASKS_RETURNTOSYNCHRONIZATIONCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x3EADDF0)
-#define CYSHARP_THREADING_TASKS_RETURNTOSYNCHRONIZATIONCONTEXT_DISPOSEASYNC_OFFSET UNITYSDK_OFFSET(0x3EADE00)
+#define CYSHARP_THREADING_TASKS_RETURNTOSYNCHRONIZATIONCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x3EFCDA0)
+#define CYSHARP_THREADING_TASKS_RETURNTOSYNCHRONIZATIONCONTEXT_DISPOSEASYNC_OFFSET UNITYSDK_OFFSET(0x3EFCDB0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int ReturnToSynchronizationContext_TypeDefinitionIndex = 39302;
+	inline static constexpr unsigned int ReturnToSynchronizationContext_TypeDefinitionIndex = 39961;
 
 	struct alignas(8) ReturnToSynchronizationContext
 	{

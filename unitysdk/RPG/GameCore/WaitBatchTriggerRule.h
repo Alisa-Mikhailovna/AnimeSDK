@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitBatchTriggerRule_TypeDefinitionIndex = 25259;
+	inline static constexpr unsigned int WaitBatchTriggerRule_TypeDefinitionIndex = 25916;
 
 	enum class WaitBatchTriggerRule : ::System::Int32
 	{

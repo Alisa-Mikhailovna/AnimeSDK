@@ -7,15 +7,16 @@ namespace RPG::Client { class SubMissionData; }
 namespace RPG::GameCore { class SubMissionInfoConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CMMCDPNEOHG_BBOOIHKKCNH_OFFSET UNITYSDK_OFFSET(0xE37CC60)
-#define CMMCDPNEOHG_DIDNEIKEMJC_OFFSET UNITYSDK_OFFSET(0xE37CB60)
-#define CMMCDPNEOHG_FCKNBMKMPGC_OFFSET UNITYSDK_OFFSET(0xE37C9D0)
-#define CMMCDPNEOHG_INOEHEOOMCA_OFFSET UNITYSDK_OFFSET(0xE37CC00)
-#define CMMCDPNEOHG_LACAGFCGGPM_OFFSET UNITYSDK_OFFSET(0xE37CD20)
-#define CMMCDPNEOHG_LHKDAODJOHC_OFFSET UNITYSDK_OFFSET(0xE37CA70)
-#define CMMCDPNEOHG_MMMGHLBMNHN_OFFSET UNITYSDK_OFFSET(0xE37C940)
+#define CMMCDPNEOHG_BBOOIHKKCNH_OFFSET UNITYSDK_OFFSET(0xEFDC5A0)
+#define CMMCDPNEOHG_DIDNEIKEMJC_OFFSET UNITYSDK_OFFSET(0xEFDC4A0)
+#define CMMCDPNEOHG_FCKNBMKMPGC_OFFSET UNITYSDK_OFFSET(0xEFDC310)
+#define CMMCDPNEOHG_INOEHEOOMCA_OFFSET UNITYSDK_OFFSET(0xEFDC540)
+#define CMMCDPNEOHG_LACAGFCGGPM_OFFSET UNITYSDK_OFFSET(0xEFDC700)
+#define CMMCDPNEOHG_LHKDAODJOHC_OFFSET UNITYSDK_OFFSET(0xEFDC3B0)
+#define CMMCDPNEOHG_MMMGHLBMNHN_OFFSET UNITYSDK_OFFSET(0xEFDC280)
+#define CMMCDPNEOHG_NCDLNAAIKMH_OFFSET UNITYSDK_OFFSET(0xEFDC660)
 
-inline static constexpr unsigned int CMMCDPNEOHG_TypeDefinitionIndex = 48185;
+inline static constexpr unsigned int CMMCDPNEOHG_TypeDefinitionIndex = 49031;
 
 	class CMMCDPNEOHG : public ::System::Object
 	{
@@ -48,6 +49,11 @@ inline static constexpr unsigned int CMMCDPNEOHG_TypeDefinitionIndex = 48185;
 		static ::System::Collections::Generic::List_1<::RPG::Client::SubMissionData*>* BBOOIHKKCNH()
 		{
 			return ((::System::Collections::Generic::List_1<::RPG::Client::SubMissionData*>*(*)())((::PBYTE)hIl2Cpp + CMMCDPNEOHG_BBOOIHKKCNH_OFFSET))();
+		}
+
+		static ::System::Collections::Generic::List_1<::RPG::Client::SubMissionData*>* NCDLNAAIKMH(::System::UInt32 a1)
+		{
+			return ((::System::Collections::Generic::List_1<::RPG::Client::SubMissionData*>*(*)(::System::UInt32))((::PBYTE)hIl2Cpp + CMMCDPNEOHG_NCDLNAAIKMH_OFFSET))(a1);
 		}
 
 		static ::RPG::GameCore::SubMissionInfoConfig* LACAGFCGGPM(::System::UInt32 a1)

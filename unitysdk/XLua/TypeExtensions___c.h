@@ -6,31 +6,31 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define XLUA_TYPEEXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x162F6CE0)
-#define XLUA_TYPEEXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x162F6D20)
-#define XLUA_TYPEEXTENSIONS___C__CSHARPNAME_B__13_0_OFFSET UNITYSDK_OFFSET(0x162F6D40)
-#define XLUA_TYPEEXTENSIONS___C__GETFRIENDLYNAME_B__12_0_OFFSET UNITYSDK_OFFSET(0x162F6D30)
+#define XLUA_TYPEEXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16CF5D00)
+#define XLUA_TYPEEXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16CF5D40)
+#define XLUA_TYPEEXTENSIONS___C__CSHARPNAME_B__13_0_OFFSET UNITYSDK_OFFSET(0x16CF5D60)
+#define XLUA_TYPEEXTENSIONS___C__GETFRIENDLYNAME_B__12_0_OFFSET UNITYSDK_OFFSET(0x16CF5D50)
 
 namespace XLua
 {
-	inline static constexpr unsigned int TypeExtensions___c_TypeDefinitionIndex = 51314;
+	inline static constexpr unsigned int TypeExtensions___c_TypeDefinitionIndex = 52393;
 
 	class TypeExtensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Type*, ::System::String*>** StaticGet___9__12_0()
-		{
-			return (::System::Func_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("XLua", "<>c")->GetStaticField(0x69CC0);
-		}
-
 		static ::System::Func_2<::System::Type*, ::System::String*>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("XLua", "<>c")->GetStaticField(0x69CC8);
+			return (::System::Func_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("XLua", "<>c")->GetStaticField(0x68640);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("XLua", "<>c")->GetStaticField(0x69CD0);
+			return (::System::Object**)UnitySDK::FromName("XLua", "<>c")->GetStaticField(0x68648);
+		}
+
+		static ::System::Func_2<::System::Type*, ::System::String*>** StaticGet___9__12_0()
+		{
+			return (::System::Func_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("XLua", "<>c")->GetStaticField(0x68650);
 		}
 
 		static ::System::Void _cctor()

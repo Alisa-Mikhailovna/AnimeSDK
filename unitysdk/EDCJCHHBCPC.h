@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EDCJCHHBCPC_TypeDefinitionIndex = 64001;
+inline static constexpr unsigned int EDCJCHHBCPC_TypeDefinitionIndex = 65178;
 
 	class EDCJCHHBCPC
 	{

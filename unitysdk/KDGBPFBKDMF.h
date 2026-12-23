@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KDGBPFBKDMF_CTOR_OFFSET UNITYSDK_OFFSET(0xBBE6F20)
+#define KDGBPFBKDMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC2CE670)
 
-inline static constexpr unsigned int KDGBPFBKDMF_TypeDefinitionIndex = 82976;
+inline static constexpr unsigned int KDGBPFBKDMF_TypeDefinitionIndex = 84884;
 
 	class KDGBPFBKDMF : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int LogTag_TypeDefinitionIndex = 6413;
+	inline static constexpr unsigned int LogTag_TypeDefinitionIndex = 6426;
 
 	enum class LogTag : ::System::Int32
 	{
@@ -132,5 +132,6 @@ namespace RPG
 		LevelEditor = 122,
 		Shop = 123,
 		Gacha = 124,
+		DiceyDungeon = 125,
 	};
 }

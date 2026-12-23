@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreelookCameraDragMode_TypeDefinitionIndex = 24997;
+	inline static constexpr unsigned int FreelookCameraDragMode_TypeDefinitionIndex = 25652;
 
 	enum class FreelookCameraDragMode : ::System::Int32
 	{

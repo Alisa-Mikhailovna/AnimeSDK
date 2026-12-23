@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IHGKHEGKBKE_AutoShowRequest_TypeDefinitionIndex = 84880;
+inline static constexpr unsigned int IHGKHEGKBKE_AutoShowRequest_TypeDefinitionIndex = 87552;
 
 	enum class IHGKHEGKBKE_AutoShowRequest : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AssistWayPointConditionOperator_TypeDefinitionIndex = 19173;
+	inline static constexpr unsigned int AssistWayPointConditionOperator_TypeDefinitionIndex = 19794;
 
 	enum class AssistWayPointConditionOperator : ::System::Int32
 	{

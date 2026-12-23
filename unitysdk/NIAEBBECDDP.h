@@ -6,10 +6,10 @@ namespace RPG::Client { class GridFightConsumableInfo_GridFightConsumableItemUse
 namespace RPG::Client { class GridFightConsumableItemData; }
 namespace System { class String; }
 
-#define NIAEBBECDDP_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0xC4BD0B0)
-#define NIAEBBECDDP_CTOR_OFFSET UNITYSDK_OFFSET(0xC4BD5C0)
+#define NIAEBBECDDP_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0xCC683E0)
+#define NIAEBBECDDP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC688F0)
 
-inline static constexpr unsigned int NIAEBBECDDP_TypeDefinitionIndex = 66478;
+inline static constexpr unsigned int NIAEBBECDDP_TypeDefinitionIndex = 67670;
 
 	class NIAEBBECDDP : public ::System::Object
 	{

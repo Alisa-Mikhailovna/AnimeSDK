@@ -4,18 +4,18 @@
 #include "unitysdk/RPG/Client/MechCraft/MechCraftChipTraitType.h"
 class PIIOAKOEACN;
 
-#define KMMHLCBLLMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6EE530)
-#define KMMHLCBLLMN_EDBDAAKMDFI_OFFSET UNITYSDK_OFFSET(0x1D6EE610)
-#define KMMHLCBLLMN_HIDEJDELEEB_OFFSET UNITYSDK_OFFSET(0x1D6EE4F0)
-#define KMMHLCBLLMN_NCLOMPDLJPB_OFFSET UNITYSDK_OFFSET(0x1D6EE540)
+#define KMMHLCBLLMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5314C0)
+#define KMMHLCBLLMN_EDBDAAKMDFI_OFFSET UNITYSDK_OFFSET(0x1E5315A0)
+#define KMMHLCBLLMN_HIDEJDELEEB_OFFSET UNITYSDK_OFFSET(0x1E531480)
+#define KMMHLCBLLMN_NCLOMPDLJPB_OFFSET UNITYSDK_OFFSET(0x1E5314D0)
 
-inline static constexpr unsigned int KMMHLCBLLMN_TypeDefinitionIndex = 42738;
+inline static constexpr unsigned int KMMHLCBLLMN_TypeDefinitionIndex = 43383;
 
 	class KMMHLCBLLMN : public ::BNMIBEFPHNF
 	{
 	public:
-		::System::Int32 COEMCOBPMKD; // 0x18
-		::RPG::Client::MechCraft::MechCraftChipTraitType PAEIOKFHAKI; // 0x1C
+		::RPG::Client::MechCraft::MechCraftChipTraitType PAEIOKFHAKI; // 0x18
+		::System::Int32 COEMCOBPMKD; // 0x1C
 		::System::Void _ctor(::RPG::Client::MechCraft::MechCraftChipTraitType a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::MechCraft::MechCraftChipTraitType))((::PBYTE)hIl2Cpp + KMMHLCBLLMN_CTOR_OFFSET))(this, a1);

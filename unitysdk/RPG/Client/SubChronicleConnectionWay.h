@@ -6,7 +6,7 @@ namespace RPG::Client { class MissionChronicleSubPathData; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SubChronicleConnectionWay_TypeDefinitionIndex = 68028;
+	inline static constexpr unsigned int SubChronicleConnectionWay_TypeDefinitionIndex = 69220;
 
 	struct alignas(8) SubChronicleConnectionWay
 	{

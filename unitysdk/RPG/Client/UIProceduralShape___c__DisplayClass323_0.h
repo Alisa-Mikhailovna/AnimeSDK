@@ -1,0 +1,13 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+namespace RPG::Client
+{
+	inline static constexpr unsigned int UIProceduralShape___c__DisplayClass323_0_TypeDefinitionIndex = 76009;
+
+	struct alignas(8) UIProceduralShape___c__DisplayClass323_0
+	{
+		::Il2CppArray<::System::Single>* pe; // 0x10
+		::System::Int32 n; // 0x18
+	};
+}

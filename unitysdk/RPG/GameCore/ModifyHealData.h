@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ModifyHealData; }
 
-#define RPG_GAMECORE_MODIFYHEALDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB1F80)
-#define RPG_GAMECORE_MODIFYHEALDATA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB2200)
-#define RPG_GAMECORE_MODIFYHEALDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB1F40)
+#define RPG_GAMECORE_MODIFYHEALDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95C530)
+#define RPG_GAMECORE_MODIFYHEALDATA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95C7B0)
+#define RPG_GAMECORE_MODIFYHEALDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95C4F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifyHealData_TypeDefinitionIndex = 24019;
+	inline static constexpr unsigned int ModifyHealData_TypeDefinitionIndex = 24669;
 
 	class ModifyHealData : public ::RPG::GameCore::TaskConfig
 	{

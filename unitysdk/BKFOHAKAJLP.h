@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BLLEONBDOMJ.h"
 
-#define BKFOHAKAJLP_CCTOR_OFFSET UNITYSDK_OFFSET(0xC10A700)
-#define BKFOHAKAJLP_CTOR_OFFSET UNITYSDK_OFFSET(0xC10A6F0)
-#define BKFOHAKAJLP_FGFNHDKKJBA_OFFSET UNITYSDK_OFFSET(0xC10A350)
+#define BKFOHAKAJLP_CCTOR_OFFSET UNITYSDK_OFFSET(0xC81B8A0)
+#define BKFOHAKAJLP_CTOR_OFFSET UNITYSDK_OFFSET(0xC81B890)
+#define BKFOHAKAJLP_FGFNHDKKJBA_OFFSET UNITYSDK_OFFSET(0xC81B4F0)
 
-inline static constexpr unsigned int BKFOHAKAJLP_TypeDefinitionIndex = 80740;
+inline static constexpr unsigned int BKFOHAKAJLP_TypeDefinitionIndex = 82321;
 
 	class BKFOHAKAJLP : public ::BLLEONBDOMJ
 	{
 	public:
 		static ::System::Int32* StaticGet_OCBKNPAHODJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "BKFOHAKAJLP")->GetStaticField(0x15CB0);
+			return (::System::Int32*)UnitySDK::FromName("", "BKFOHAKAJLP")->GetStaticField(0x13FA0);
 		}
 
 		::System::Void _ctor()

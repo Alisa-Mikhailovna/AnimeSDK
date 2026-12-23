@@ -5,20 +5,20 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitChimeraWorkRoundFinish; }
 namespace System { class Object; }
 
-#define DKDCMHNFCHD_CTOR_OFFSET UNITYSDK_OFFSET(0xFFDA980)
-#define DKDCMHNFCHD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFFDA990)
-#define DKDCMHNFCHD_NGHLLPKBNOA_OFFSET UNITYSDK_OFFSET(0xFFDABB0)
-#define DKDCMHNFCHD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFDAA10)
-#define DKDCMHNFCHD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xFFDAAD0)
-#define DKDCMHNFCHD_TICK_OFFSET UNITYSDK_OFFSET(0xFFDAB50)
+#define DKDCMHNFCHD_CTOR_OFFSET UNITYSDK_OFFSET(0x11049290)
+#define DKDCMHNFCHD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x110492A0)
+#define DKDCMHNFCHD_NGHLLPKBNOA_OFFSET UNITYSDK_OFFSET(0x110494C0)
+#define DKDCMHNFCHD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11049320)
+#define DKDCMHNFCHD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x110493E0)
+#define DKDCMHNFCHD_TICK_OFFSET UNITYSDK_OFFSET(0x11049460)
 
-inline static constexpr unsigned int DKDCMHNFCHD_TypeDefinitionIndex = 60149;
+inline static constexpr unsigned int DKDCMHNFCHD_TypeDefinitionIndex = 61285;
 
 	class DKDCMHNFCHD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::WaitChimeraWorkRoundFinish* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::WaitChimeraWorkRoundFinish* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitChimeraWorkRoundFinish* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WaitChimeraWorkRoundFinish*))((::PBYTE)hIl2Cpp + DKDCMHNFCHD_CTOR_OFFSET))(this, a1, a2);

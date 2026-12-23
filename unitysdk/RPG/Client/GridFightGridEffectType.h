@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGridEffectType_TypeDefinitionIndex = 66376;
+	inline static constexpr unsigned int GridFightGridEffectType_TypeDefinitionIndex = 67564;
 
 	enum class GridFightGridEffectType : ::System::Int32
 	{

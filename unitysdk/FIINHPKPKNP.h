@@ -5,10 +5,10 @@ class CIFAECNJBLC;
 class DDENCEMCKLN;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FIINHPKPKNP_FFDOLFKEALD_OFFSET UNITYSDK_OFFSET(0x1D5FA1E0)
-#define FIINHPKPKNP_OAENDNPFLCJ_OFFSET UNITYSDK_OFFSET(0x1D5FA090)
+#define FIINHPKPKNP_FFDOLFKEALD_OFFSET UNITYSDK_OFFSET(0x1E43D140)
+#define FIINHPKPKNP_OAENDNPFLCJ_OFFSET UNITYSDK_OFFSET(0x1E43CFF0)
 
-inline static constexpr unsigned int FIINHPKPKNP_TypeDefinitionIndex = 42402;
+inline static constexpr unsigned int FIINHPKPKNP_TypeDefinitionIndex = 43047;
 
 	class FIINHPKPKNP : public ::System::Object
 	{

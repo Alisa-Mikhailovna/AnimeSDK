@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define KGACEFBFCIG___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBC5AB90)
-#define KGACEFBFCIG___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xBC5AC90)
+#define KGACEFBFCIG___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC347860)
+#define KGACEFBFCIG___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xC347960)
 
-inline static constexpr unsigned int KGACEFBFCIG___c__DisplayClass1_0_TypeDefinitionIndex = 59561;
+inline static constexpr unsigned int KGACEFBFCIG___c__DisplayClass1_0_TypeDefinitionIndex = 60695;
 
 	class KGACEFBFCIG___c__DisplayClass1_0 : public ::System::Object
 	{

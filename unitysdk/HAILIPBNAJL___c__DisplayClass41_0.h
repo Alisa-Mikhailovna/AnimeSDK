@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HAILIPBNAJL___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7DBC80)
-#define HAILIPBNAJL___C__DISPLAYCLASS41_0___GETDICECONTENTWEIGHTLISTMAP_B__1_OFFSET UNITYSDK_OFFSET(0x1D7DCD30)
+#define HAILIPBNAJL___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E61EDE0)
+#define HAILIPBNAJL___C__DISPLAYCLASS41_0___GETDICECONTENTWEIGHTLISTMAP_B__1_OFFSET UNITYSDK_OFFSET(0x1E61FE70)
 
-inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass41_0_TypeDefinitionIndex = 37345;
+inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass41_0_TypeDefinitionIndex = 38005;
 
 	class HAILIPBNAJL___c__DisplayClass41_0 : public ::System::Object
 	{

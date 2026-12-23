@@ -7,9 +7,9 @@ namespace RPG::Client { template <typename T> class INewsTickerPoolableItemCreat
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define NLBBIDMLLIL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC544C40)
+#define NLBBIDMLLIL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCCF69F0)
 
-inline static constexpr unsigned int NLBBIDMLLIL_TypeDefinitionIndex = 70950;
+inline static constexpr unsigned int NLBBIDMLLIL_TypeDefinitionIndex = 72154;
 
 	class NLBBIDMLLIL : public ::System::Object
 	{

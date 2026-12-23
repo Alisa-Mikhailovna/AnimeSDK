@@ -4,18 +4,18 @@
 class EKNABKLPEEL;
 namespace System { class Object; }
 
-#define EKNABKLPEEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5AA2C0)
-#define EKNABKLPEEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5AA300)
-#define EKNABKLPEEL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5AA310)
+#define EKNABKLPEEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2047A140)
+#define EKNABKLPEEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2047A180)
+#define EKNABKLPEEL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2047A190)
 
-inline static constexpr unsigned int EKNABKLPEEL___c_TypeDefinitionIndex = 25737;
+inline static constexpr unsigned int EKNABKLPEEL___c_TypeDefinitionIndex = 26395;
 
 	class EKNABKLPEEL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48060);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39590);
 		}
 
 		static ::System::Void _cctor()

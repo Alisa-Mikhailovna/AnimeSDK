@@ -4,9 +4,9 @@
 class AJHPHMDACGG;
 class CPGHDGPPBJH;
 
-#define ABNKOJNOGFE_CTOR_OFFSET UNITYSDK_OFFSET(0xB7725F0)
+#define ABNKOJNOGFE_CTOR_OFFSET UNITYSDK_OFFSET(0xBABCA80)
 
-inline static constexpr unsigned int ABNKOJNOGFE_TypeDefinitionIndex = 83341;
+inline static constexpr unsigned int ABNKOJNOGFE_TypeDefinitionIndex = 85268;
 
 	class ABNKOJNOGFE : public ::System::Object
 	{

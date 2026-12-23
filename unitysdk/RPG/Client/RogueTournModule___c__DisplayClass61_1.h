@@ -2,14 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ROGUETOURNMODULE___C__DISPLAYCLASS61_1_CTOR_OFFSET UNITYSDK_OFFSET(0xEA6EB10)
-#define RPG_CLIENT_ROGUETOURNMODULE___C__DISPLAYCLASS61_1__APPLYROGUETOURNBUILDREF_B__4_OFFSET UNITYSDK_OFFSET(0xEA7C050)
+#define RPG_CLIENT_ROGUETOURNMODULE___C__DISPLAYCLASS61_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF42BBF0)
+#define RPG_CLIENT_ROGUETOURNMODULE___C__DISPLAYCLASS61_1__APPLYROGUETOURNBUILDREF_B__4_OFFSET UNITYSDK_OFFSET(0xF438FD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournModule___c__DisplayClass61_1_TypeDefinitionIndex = 69749;
+	inline static constexpr unsigned int RogueTournModule___c__DisplayClass61_1_TypeDefinitionIndex = 70950;
 
-	template <typename T>
 	class RogueTournModule___c__DisplayClass61_1 : public ::System::Object
 	{
 	public:

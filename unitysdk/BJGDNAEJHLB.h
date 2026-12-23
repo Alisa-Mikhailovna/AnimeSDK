@@ -4,23 +4,23 @@
 class FDPALAEIHPB;
 class PEMFMPIPNJN;
 
-#define BJGDNAEJHLB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3BD60)
-#define BJGDNAEJHLB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DA3BD80)
-#define BJGDNAEJHLB_TEARDOWN_OFFSET UNITYSDK_OFFSET(0x1DA3C2C0)
+#define BJGDNAEJHLB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889CF0)
+#define BJGDNAEJHLB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E889D10)
+#define BJGDNAEJHLB_TEARDOWN_OFFSET UNITYSDK_OFFSET(0x1E88A250)
 
-inline static constexpr unsigned int BJGDNAEJHLB_TypeDefinitionIndex = 43441;
+inline static constexpr unsigned int BJGDNAEJHLB_TypeDefinitionIndex = 44089;
 
 	class BJGDNAEJHLB : public ::System::Object
 	{
 	public:
-		static ::FDPALAEIHPB** StaticGet_BJPFDPILDDK()
-		{
-			return (::FDPALAEIHPB**)UnitySDK::FromName("", "BJGDNAEJHLB")->GetStaticField(0x16AE0);
-		}
-
 		static ::PEMFMPIPNJN** StaticGet_FKGGBEAELPE()
 		{
-			return (::PEMFMPIPNJN**)UnitySDK::FromName("", "BJGDNAEJHLB")->GetStaticField(0x16AE8);
+			return (::PEMFMPIPNJN**)UnitySDK::FromName("", "BJGDNAEJHLB")->GetStaticField(0x23BA0);
+		}
+
+		static ::FDPALAEIHPB** StaticGet_BJPFDPILDDK()
+		{
+			return (::FDPALAEIHPB**)UnitySDK::FromName("", "BJGDNAEJHLB")->GetStaticField(0x23BA8);
 		}
 
 		::System::Void _ctor(::FDPALAEIHPB* a1, ::PEMFMPIPNJN* a2)

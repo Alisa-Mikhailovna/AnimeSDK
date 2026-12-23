@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class HBIOHKOEMDD_IHPDOPAKDCG;
+class HBIOHKOEMDD_FDJLIGGFCOM;
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define HBIOHKOEMDD___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16B47C30)
-#define HBIOHKOEMDD___C__DISPLAYCLASS2_0__SORTBYREFERENCE_B__0_OFFSET UNITYSDK_OFFSET(0x16B48B50)
+#define HBIOHKOEMDD___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x176697E0)
+#define HBIOHKOEMDD___C__DISPLAYCLASS2_0__SORTBYREFERENCE_B__0_OFFSET UNITYSDK_OFFSET(0x1766A700)
 
-inline static constexpr unsigned int HBIOHKOEMDD___c__DisplayClass2_0_TypeDefinitionIndex = 68668;
+inline static constexpr unsigned int HBIOHKOEMDD___c__DisplayClass2_0_TypeDefinitionIndex = 69869;
 
 	class HBIOHKOEMDD___c__DisplayClass2_0 : public ::System::Object
 	{
 	public:
-		::HBIOHKOEMDD_IHPDOPAKDCG* ctx; // 0x10
+		::HBIOHKOEMDD_FDJLIGGFCOM* ctx; // 0x10
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HBIOHKOEMDD___C__DISPLAYCLASS2_0_CTOR_OFFSET))(this);

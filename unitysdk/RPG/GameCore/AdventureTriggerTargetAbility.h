@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AdventureTriggerTargetAbility; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENTURETRIGGERTARGETABILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5DF4E0)
-#define RPG_GAMECORE_ADVENTURETRIGGERTARGETABILITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5DF520)
-#define RPG_GAMECORE_ADVENTURETRIGGERTARGETABILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5DF480)
+#define RPG_GAMECORE_ADVENTURETRIGGERTARGETABILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F48B2C0)
+#define RPG_GAMECORE_ADVENTURETRIGGERTARGETABILITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F48B300)
+#define RPG_GAMECORE_ADVENTURETRIGGERTARGETABILITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F48B260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureTriggerTargetAbility_TypeDefinitionIndex = 20540;
+	inline static constexpr unsigned int AdventureTriggerTargetAbility_TypeDefinitionIndex = 21187;
 
 	class AdventureTriggerTargetAbility : public ::RPG::GameCore::TaskConfig
 	{

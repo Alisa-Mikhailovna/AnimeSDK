@@ -3,10 +3,10 @@
 class IPIMHIGNICC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IANPLLDOGBE_CTOR_OFFSET UNITYSDK_OFFSET(0x16DCBB40)
-#define IANPLLDOGBE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16DCBB70)
+#define IANPLLDOGBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1790ED00)
+#define IANPLLDOGBE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1790ED30)
 
-inline static constexpr unsigned int IANPLLDOGBE_TypeDefinitionIndex = 53922;
+inline static constexpr unsigned int IANPLLDOGBE_TypeDefinitionIndex = 55051;
 
 	class IANPLLDOGBE
 	{

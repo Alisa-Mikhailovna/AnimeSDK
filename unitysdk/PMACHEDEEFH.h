@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class BattleAudioState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PMACHEDEEFH_CTOR_OFFSET UNITYSDK_OFFSET(0xCC40580)
-#define PMACHEDEEFH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC40590)
-#define PMACHEDEEFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC405D0)
-#define PMACHEDEEFH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC40730)
-#define PMACHEDEEFH_TICK_OFFSET UNITYSDK_OFFSET(0xCC40780)
+#define PMACHEDEEFH_CTOR_OFFSET UNITYSDK_OFFSET(0xD469130)
+#define PMACHEDEEFH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD469140)
+#define PMACHEDEEFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD469180)
+#define PMACHEDEEFH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD4692E0)
+#define PMACHEDEEFH_TICK_OFFSET UNITYSDK_OFFSET(0xD469330)
 
-inline static constexpr unsigned int PMACHEDEEFH_TypeDefinitionIndex = 59183;
+inline static constexpr unsigned int PMACHEDEEFH_TypeDefinitionIndex = 60315;
 
 	class PMACHEDEEFH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::BattleAudioState* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::BattleAudioState* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::BattleAudioState* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::BattleAudioState*))((::PBYTE)hIl2Cpp + PMACHEDEEFH_CTOR_OFFSET))(this, a1, a2);

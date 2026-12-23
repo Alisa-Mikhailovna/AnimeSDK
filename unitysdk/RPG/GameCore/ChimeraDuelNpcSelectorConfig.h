@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraDuelNpcSelectorConfig; }
 
-#define RPG_GAMECORE_CHIMERADUELNPCSELECTORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B71C0)
-#define RPG_GAMECORE_CHIMERADUELNPCSELECTORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7B6B70)
+#define RPG_GAMECORE_CHIMERADUELNPCSELECTORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6659A0)
+#define RPG_GAMECORE_CHIMERADUELNPCSELECTORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F665350)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelNpcSelectorConfig_TypeDefinitionIndex = 16110;
+	inline static constexpr unsigned int ChimeraDuelNpcSelectorConfig_TypeDefinitionIndex = 16480;
 
 	class ChimeraDuelNpcSelectorConfig : public ::RPG::GameCore::JsonConfig
 	{

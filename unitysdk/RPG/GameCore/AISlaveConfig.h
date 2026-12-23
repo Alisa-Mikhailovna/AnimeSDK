@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AISlaveConfig; }
 
-#define RPG_GAMECORE_AISLAVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E54A6F0)
-#define RPG_GAMECORE_AISLAVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E54A580)
+#define RPG_GAMECORE_AISLAVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E4F90)
+#define RPG_GAMECORE_AISLAVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3E4E20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AISlaveConfig_TypeDefinitionIndex = 17399;
+	inline static constexpr unsigned int AISlaveConfig_TypeDefinitionIndex = 18016;
 
 	class AISlaveConfig : public ::RPG::GameCore::JsonConfig
 	{

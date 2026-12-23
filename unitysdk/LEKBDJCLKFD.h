@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LEKBDJCLKFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D631020)
-#define LEKBDJCLKFD_DIANDDDPEGO_OFFSET UNITYSDK_OFFSET(0x1D630FE0)
-#define LEKBDJCLKFD_IKDKNJFLBJP_OFFSET UNITYSDK_OFFSET(0x1D630F10)
-#define LEKBDJCLKFD_LDDELEKINOG_OFFSET UNITYSDK_OFFSET(0x1D630F40)
-#define LEKBDJCLKFD_LEDCFMLFPNH_OFFSET UNITYSDK_OFFSET(0x1D630E80)
+#define LEKBDJCLKFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E474030)
+#define LEKBDJCLKFD_DIANDDDPEGO_OFFSET UNITYSDK_OFFSET(0x1E473FF0)
+#define LEKBDJCLKFD_IKDKNJFLBJP_OFFSET UNITYSDK_OFFSET(0x1E473F20)
+#define LEKBDJCLKFD_LDDELEKINOG_OFFSET UNITYSDK_OFFSET(0x1E473F50)
+#define LEKBDJCLKFD_LEDCFMLFPNH_OFFSET UNITYSDK_OFFSET(0x1E473E90)
 
-inline static constexpr unsigned int LEKBDJCLKFD_TypeDefinitionIndex = 42356;
+inline static constexpr unsigned int LEKBDJCLKFD_TypeDefinitionIndex = 43001;
 
 	class LEKBDJCLKFD : public ::System::Object
 	{
 	public:
-		static ::System::Int32* StaticGet_HHDEOAPGBIM()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "LEKBDJCLKFD")->GetStaticField(0x1270);
-		}
-
 		static ::System::Single* StaticGet_HKJKMIIGJLM()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "LEKBDJCLKFD")->GetStaticField(0x1274);
+			return (::System::Single*)UnitySDK::FromName("", "LEKBDJCLKFD")->GetStaticField(0x8520);
+		}
+
+		static ::System::Int32* StaticGet_HHDEOAPGBIM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "LEKBDJCLKFD")->GetStaticField(0x8524);
 		}
 
 		// static const ::System::Object KJAIACONLEM; // 0x0

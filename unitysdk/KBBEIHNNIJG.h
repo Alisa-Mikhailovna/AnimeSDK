@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define KBBEIHNNIJG_ISPOOLABLE_OFFSET UNITYSDK_OFFSET(0xBB74E20)
+#define KBBEIHNNIJG_ISPOOLABLE_OFFSET UNITYSDK_OFFSET(0xC255430)
 
-inline static constexpr unsigned int KBBEIHNNIJG_TypeDefinitionIndex = 74861;
+inline static constexpr unsigned int KBBEIHNNIJG_TypeDefinitionIndex = 76087;
 
 	class KBBEIHNNIJG : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class WatermarkInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_CONFIGMANAGER_WATERMARKCONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDE5190)
+#define MIHOYO_SDK_CONFIGMANAGER_WATERMARKCONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC03F30)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfigManager_WatermarkConfigModel_TypeDefinitionIndex = 8214;
+	inline static constexpr unsigned int ConfigManager_WatermarkConfigModel_TypeDefinitionIndex = 8259;
 
 	class ConfigManager_WatermarkConfigModel : public ::System::Object
 	{

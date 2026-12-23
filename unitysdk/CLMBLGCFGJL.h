@@ -5,20 +5,20 @@ namespace RPG::Client { class GridFightRole; }
 namespace RPG::Client { class GridFightTrait; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CLMBLGCFGJL_CTOR_OFFSET UNITYSDK_OFFSET(0xE359980)
-#define CLMBLGCFGJL_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xE359F50)
-#define CLMBLGCFGJL_GET_ISSHOW_OFFSET UNITYSDK_OFFSET(0xE359FA0)
-#define CLMBLGCFGJL_LPBJDOMPMNA_OFFSET UNITYSDK_OFFSET(0xE3599C0)
-#define CLMBLGCFGJL__GET_ISSHOW_B__5_0_OFFSET UNITYSDK_OFFSET(0xE35A190)
-#define CLMBLGCFGJL___GETISACTIVE_B__1_0_OFFSET UNITYSDK_OFFSET(0xE35A050)
+#define CLMBLGCFGJL_CTOR_OFFSET UNITYSDK_OFFSET(0xED61C10)
+#define CLMBLGCFGJL_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xED621E0)
+#define CLMBLGCFGJL_GET_ISSHOW_OFFSET UNITYSDK_OFFSET(0xED62230)
+#define CLMBLGCFGJL_LPBJDOMPMNA_OFFSET UNITYSDK_OFFSET(0xED61C50)
+#define CLMBLGCFGJL__GET_ISSHOW_B__5_0_OFFSET UNITYSDK_OFFSET(0xED62420)
+#define CLMBLGCFGJL___GETISACTIVE_B__1_0_OFFSET UNITYSDK_OFFSET(0xED622E0)
 
-inline static constexpr unsigned int CLMBLGCFGJL_TypeDefinitionIndex = 67401;
+inline static constexpr unsigned int CLMBLGCFGJL_TypeDefinitionIndex = 68593;
 
 	class CLMBLGCFGJL : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightTrait* ENFAMOIAMGL; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* BDJNLOEBEIJ; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* BDJNLOEBEIJ; // 0x10
+		::RPG::Client::GridFightTrait* ENFAMOIAMGL; // 0x18
 		::System::Void _ctor(::Il2CppArray<::System::UInt32>* a1, ::RPG::Client::GridFightTrait* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::UInt32>*, ::RPG::Client::GridFightTrait*))((::PBYTE)hIl2Cpp + CLMBLGCFGJL_CTOR_OFFSET))(this, a1, a2);

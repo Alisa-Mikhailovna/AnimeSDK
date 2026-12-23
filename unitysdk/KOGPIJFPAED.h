@@ -3,10 +3,10 @@
 class LNFKIOADLAN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KOGPIJFPAED_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE9860)
-#define KOGPIJFPAED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDE9890)
+#define KOGPIJFPAED_CTOR_OFFSET UNITYSDK_OFFSET(0xC4FB160)
+#define KOGPIJFPAED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4FB190)
 
-inline static constexpr unsigned int KOGPIJFPAED_TypeDefinitionIndex = 59118;
+inline static constexpr unsigned int KOGPIJFPAED_TypeDefinitionIndex = 60250;
 
 	class KOGPIJFPAED
 	{

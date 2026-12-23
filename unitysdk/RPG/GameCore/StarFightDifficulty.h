@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StarFightDifficulty_TypeDefinitionIndex = 12455;
+	inline static constexpr unsigned int StarFightDifficulty_TypeDefinitionIndex = 12820;
 
 	enum class StarFightDifficulty : ::System::Int32
 	{

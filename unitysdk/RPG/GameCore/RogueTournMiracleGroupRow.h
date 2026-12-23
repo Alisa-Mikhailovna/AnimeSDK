@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournMiracleGroupRow; }
 
-#define RPG_GAMECORE_ROGUETOURNMIRACLEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC519E0)
-#define RPG_GAMECORE_ROGUETOURNMIRACLEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC51920)
+#define RPG_GAMECORE_ROGUETOURNMIRACLEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF8B40)
+#define RPG_GAMECORE_ROGUETOURNMIRACLEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAF8A80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournMiracleGroupRow_TypeDefinitionIndex = 15177;
+	inline static constexpr unsigned int RogueTournMiracleGroupRow_TypeDefinitionIndex = 15545;
 
 	class RogueTournMiracleGroupRow : public ::System::Object
 	{

@@ -6,12 +6,12 @@ namespace RPG::Client::ChenLingFes { class ChenLingFesItemData; }
 namespace Sofa::Core { template <typename T> class ObservableList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CPDKPMMIJNN_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0xE61D7D0)
-#define CPDKPMMIJNN_CTOR_OFFSET UNITYSDK_OFFSET(0xE61D9B0)
-#define CPDKPMMIJNN_GET_ITEMS_OFFSET UNITYSDK_OFFSET(0xE61D990)
-#define CPDKPMMIJNN_SET_ITEMS_OFFSET UNITYSDK_OFFSET(0xE61D9A0)
+#define CPDKPMMIJNN_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0xF2FFE70)
+#define CPDKPMMIJNN_CTOR_OFFSET UNITYSDK_OFFSET(0xF300050)
+#define CPDKPMMIJNN_GET_ITEMS_OFFSET UNITYSDK_OFFSET(0xF300030)
+#define CPDKPMMIJNN_SET_ITEMS_OFFSET UNITYSDK_OFFSET(0xF300040)
 
-inline static constexpr unsigned int CPDKPMMIJNN_TypeDefinitionIndex = 84069;
+inline static constexpr unsigned int CPDKPMMIJNN_TypeDefinitionIndex = 86729;
 
 	class CPDKPMMIJNN : public ::System::Object
 	{

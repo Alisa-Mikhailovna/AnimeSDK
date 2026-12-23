@@ -5,21 +5,21 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ChenLingFesPosition; }
 
-#define EGJDABKLFEF_AALCCPJCBME_OFFSET UNITYSDK_OFFSET(0x1DC13C00)
-#define EGJDABKLFEF_CDFLBJGENDB_OFFSET UNITYSDK_OFFSET(0x1DC13BB0)
-#define EGJDABKLFEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC13C50)
+#define EGJDABKLFEF_AALCCPJCBME_OFFSET UNITYSDK_OFFSET(0x1EA84490)
+#define EGJDABKLFEF_CDFLBJGENDB_OFFSET UNITYSDK_OFFSET(0x1EA84440)
+#define EGJDABKLFEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA844E0)
 
-inline static constexpr unsigned int EGJDABKLFEF_TypeDefinitionIndex = 44783;
+inline static constexpr unsigned int EGJDABKLFEF_TypeDefinitionIndex = 45480;
 
 	class EGJDABKLFEF : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::ChenLingFesPosition* FOCNBOANONM; // 0x10
-		::System::UInt32 PHFMCACHFIJ; // 0x18
-		::RPG::GameCore::ChenLingFesCellType GDIGGOLJIBJ; // 0x1C
+		::System::UInt32 CENIOCNLPCC; // 0x18
+		::System::UInt32 PHFMCACHFIJ; // 0x1C
 		::RPG::GameCore::ChenLingFesDirection PDMOFFGHMJF; // 0x20
-		::System::Int32 DJCOAFFJAID; // 0x24
-		::System::UInt32 CENIOCNLPCC; // 0x28
+		::RPG::GameCore::ChenLingFesCellType GDIGGOLJIBJ; // 0x24
+		::System::Int32 DJCOAFFJAID; // 0x28
 		::System::Boolean MNBBCAMDGDI; // 0x2C
 		::System::Boolean DPKBLOIGNHD; // 0x2D
 		::System::Void _ctor()

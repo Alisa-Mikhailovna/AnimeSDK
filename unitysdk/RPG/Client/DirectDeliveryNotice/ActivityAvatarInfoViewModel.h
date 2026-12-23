@@ -5,24 +5,24 @@ namespace RPG::Client::DirectDeliveryNotice { class ActivityAvatarInfoViewModel;
 namespace Sofa::Core { class SimpleCommand; }
 namespace System { class String; }
 
-#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOVIEWMODEL_CREATE_OFFSET UNITYSDK_OFFSET(0xD68BFA0)
-#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD68C0F0)
-#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOVIEWMODEL___CTOR_B__1_0_OFFSET UNITYSDK_OFFSET(0xD68C1B0)
+#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOVIEWMODEL_CREATE_OFFSET UNITYSDK_OFFSET(0xDFCBEA0)
+#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDFCBFF0)
+#define RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOVIEWMODEL___CTOR_B__1_0_OFFSET UNITYSDK_OFFSET(0xDFCC0B0)
 
 namespace RPG::Client::DirectDeliveryNotice
 {
-	inline static constexpr unsigned int ActivityAvatarInfoViewModel_TypeDefinitionIndex = 84021;
+	inline static constexpr unsigned int ActivityAvatarInfoViewModel_TypeDefinitionIndex = 85948;
 
 	class ActivityAvatarInfoViewModel : public ::Sofa::Core::ObservableObject
 	{
 	public:
 		::System::String* ProfessionName; // 0x18
 		::System::String* AvatarName; // 0x20
-		::Sofa::Core::SimpleCommand* OnAvatarDetailClick; // 0x28
-		::System::String* DamageTypeIcon; // 0x30
+		::System::String* DamageTypeIcon; // 0x28
+		::Sofa::Core::SimpleCommand* OnAvatarDetailClick; // 0x30
 		::System::String* ProfessionIcon; // 0x38
-		::System::UInt32 Rarity; // 0x40
-		::System::UInt32 AvatarID; // 0x44
+		::System::UInt32 AvatarID; // 0x40
+		::System::UInt32 Rarity; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_DIRECTDELIVERYNOTICE_ACTIVITYAVATARINFOVIEWMODEL_CTOR_OFFSET))(this);

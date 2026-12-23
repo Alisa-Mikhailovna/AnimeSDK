@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightSeasonRole; }
 
-#define RPG_CLIENT_GRIDFIGHTFORMATIONTEAM___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAFC690)
-#define RPG_CLIENT_GRIDFIGHTFORMATIONTEAM___C__DISPLAYCLASS43_0__ISROLEUNLOCK_B__0_OFFSET UNITYSDK_OFFSET(0xDB00B60)
+#define RPG_CLIENT_GRIDFIGHTFORMATIONTEAM___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE485BA0)
+#define RPG_CLIENT_GRIDFIGHTFORMATIONTEAM___C__DISPLAYCLASS43_0__ISROLEUNLOCK_B__0_OFFSET UNITYSDK_OFFSET(0xE48A010)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightFormationTeam___c__DisplayClass43_0_TypeDefinitionIndex = 66204;
+	inline static constexpr unsigned int GridFightFormationTeam___c__DisplayClass43_0_TypeDefinitionIndex = 67392;
 
 	class GridFightFormationTeam___c__DisplayClass43_0 : public ::System::Object
 	{

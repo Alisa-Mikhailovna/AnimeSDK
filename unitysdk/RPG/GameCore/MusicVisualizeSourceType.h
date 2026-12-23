@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MusicVisualizeSourceType_TypeDefinitionIndex = 25084;
+	inline static constexpr unsigned int MusicVisualizeSourceType_TypeDefinitionIndex = 25740;
 
 	enum class MusicVisualizeSourceType : ::System::Int32
 	{

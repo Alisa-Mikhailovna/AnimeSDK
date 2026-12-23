@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Patch
 {
-	inline static constexpr unsigned int RemoteType_TypeDefinitionIndex = 85111;
+	inline static constexpr unsigned int RemoteType_TypeDefinitionIndex = 88470;
 
 	enum class RemoteType : ::System::UInt16
 	{

@@ -3,10 +3,10 @@
 class CMFFNNENPNL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OFIMEDCJMLD_CTOR_OFFSET UNITYSDK_OFFSET(0xC6FC350)
-#define OFIMEDCJMLD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6FC380)
+#define OFIMEDCJMLD_CTOR_OFFSET UNITYSDK_OFFSET(0xCF213E0)
+#define OFIMEDCJMLD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF21410)
 
-inline static constexpr unsigned int OFIMEDCJMLD_TypeDefinitionIndex = 57609;
+inline static constexpr unsigned int OFIMEDCJMLD_TypeDefinitionIndex = 58740;
 
 	class OFIMEDCJMLD
 	{

@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int UniTaskAsyncEnumerable___c__128_2_TypeDefinitionIndex = 46214;
+	inline static constexpr unsigned int UniTaskAsyncEnumerable___c__128_2_TypeDefinitionIndex = 47042;
 
 	template <typename T1, typename T2>
 	class UniTaskAsyncEnumerable___c__128_2 : public ::System::Object

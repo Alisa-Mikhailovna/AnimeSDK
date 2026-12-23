@@ -5,19 +5,19 @@ class IFJAGMJNJIL;
 namespace RPG::Client::MechCraft::View { class MechCraftWorkshopLevelUpControl; }
 namespace System { class String; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTWORKSHOPLEVELUPCONTROL___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1042D0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTWORKSHOPLEVELUPCONTROL___C__DISPLAYCLASS7_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xE1046C0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTWORKSHOPLEVELUPCONTROL___C__DISPLAYCLASS7_0___REFRESH_B__1_OFFSET UNITYSDK_OFFSET(0xE104870)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTWORKSHOPLEVELUPCONTROL___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEAB6B50)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTWORKSHOPLEVELUPCONTROL___C__DISPLAYCLASS7_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xEAB6F40)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTWORKSHOPLEVELUPCONTROL___C__DISPLAYCLASS7_0___REFRESH_B__1_OFFSET UNITYSDK_OFFSET(0xEAB70F0)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftWorkshopLevelUpControl___c__DisplayClass7_0_TypeDefinitionIndex = 82854;
+	inline static constexpr unsigned int MechCraftWorkshopLevelUpControl___c__DisplayClass7_0_TypeDefinitionIndex = 84762;
 
 	class MechCraftWorkshopLevelUpControl___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::MechCraft::View::MechCraftWorkshopLevelUpControl* __4__this; // 0x10
-		::IFJAGMJNJIL* vm; // 0x18
+		::IFJAGMJNJIL* vm; // 0x10
+		::RPG::Client::MechCraft::View::MechCraftWorkshopLevelUpControl* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTWORKSHOPLEVELUPCONTROL___C__DISPLAYCLASS7_0_CTOR_OFFSET))(this);

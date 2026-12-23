@@ -4,9 +4,9 @@
 class AJHPHMDACGG;
 class CPGHDGPPBJH;
 
-#define LHGGOHFJFEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBF48F80)
+#define LHGGOHFJFEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A7C20)
 
-inline static constexpr unsigned int LHGGOHFJFEJ_TypeDefinitionIndex = 83338;
+inline static constexpr unsigned int LHGGOHFJFEJ_TypeDefinitionIndex = 85265;
 
 	class LHGGOHFJFEJ : public ::System::Object
 	{

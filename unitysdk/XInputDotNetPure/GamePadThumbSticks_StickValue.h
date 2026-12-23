@@ -2,14 +2,14 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define XINPUTDOTNETPURE_GAMEPADTHUMBSTICKS_STICKVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA30)
+#define XINPUTDOTNETPURE_GAMEPADTHUMBSTICKS_STICKVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xC030)
 #define XINPUTDOTNETPURE_GAMEPADTHUMBSTICKS_STICKVALUE_GET_VECTOR_OFFSET UNITYSDK_OFFSET(0x1D30)
 #define XINPUTDOTNETPURE_GAMEPADTHUMBSTICKS_STICKVALUE_GET_X_OFFSET UNITYSDK_OFFSET(0x1D00)
 #define XINPUTDOTNETPURE_GAMEPADTHUMBSTICKS_STICKVALUE_GET_Y_OFFSET UNITYSDK_OFFSET(0x1D10)
 
 namespace XInputDotNetPure
 {
-	inline static constexpr unsigned int GamePadThumbSticks_StickValue_TypeDefinitionIndex = 41759;
+	inline static constexpr unsigned int GamePadThumbSticks_StickValue_TypeDefinitionIndex = 42417;
 
 	struct alignas(4) GamePadThumbSticks_StickValue
 	{

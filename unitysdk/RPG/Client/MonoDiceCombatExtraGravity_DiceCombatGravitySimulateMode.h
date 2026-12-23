@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoDiceCombatExtraGravity_DiceCombatGravitySimulateMode_TypeDefinitionIndex = 65010;
+	inline static constexpr unsigned int MonoDiceCombatExtraGravity_DiceCombatGravitySimulateMode_TypeDefinitionIndex = 66194;
 
 	enum class MonoDiceCombatExtraGravity_DiceCombatGravitySimulateMode : ::System::Int32
 	{

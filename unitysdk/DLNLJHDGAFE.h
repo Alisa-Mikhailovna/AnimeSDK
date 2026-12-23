@@ -5,21 +5,21 @@ namespace RPG::Client { class UIController; }
 namespace RPG::GameCore { class ShowSwordTrainingConfirmGiveUpDialog; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DLNLJHDGAFE_CTOR_OFFSET UNITYSDK_OFFSET(0x10629970)
-#define DLNLJHDGAFE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x10629CB0)
-#define DLNLJHDGAFE_OGJFGCFPEHO_OFFSET UNITYSDK_OFFSET(0x10629B40)
-#define DLNLJHDGAFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10629980)
-#define DLNLJHDGAFE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x10629C60)
-#define DLNLJHDGAFE_TICK_OFFSET UNITYSDK_OFFSET(0x10629D00)
+#define DLNLJHDGAFE_CTOR_OFFSET UNITYSDK_OFFSET(0x11690C90)
+#define DLNLJHDGAFE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x11690FD0)
+#define DLNLJHDGAFE_OGJFGCFPEHO_OFFSET UNITYSDK_OFFSET(0x11690E60)
+#define DLNLJHDGAFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11690CA0)
+#define DLNLJHDGAFE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x11690F80)
+#define DLNLJHDGAFE_TICK_OFFSET UNITYSDK_OFFSET(0x11691020)
 
-inline static constexpr unsigned int DLNLJHDGAFE_TypeDefinitionIndex = 56817;
+inline static constexpr unsigned int DLNLJHDGAFE_TypeDefinitionIndex = 57946;
 
 	class DLNLJHDGAFE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowSwordTrainingConfirmGiveUpDialog* OFKGLJOAMLD; // 0x18
 		::RPG::Client::UIController* OGOFNHAGOPO; // 0x20
-		::RPG::GameCore::ShowSwordTrainingConfirmGiveUpDialog* OFKGLJOAMLD; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowSwordTrainingConfirmGiveUpDialog* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowSwordTrainingConfirmGiveUpDialog*))((::PBYTE)hIl2Cpp + DLNLJHDGAFE_CTOR_OFFSET))(this, a1, a2);

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class CakeRaceOwlbertAnimConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CAKERACEOWLBERTANIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E763D00)
-#define RPG_GAMECORE_CAKERACEOWLBERTANIMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E763C20)
+#define RPG_GAMECORE_CAKERACEOWLBERTANIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F612960)
+#define RPG_GAMECORE_CAKERACEOWLBERTANIMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F612880)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceOwlbertAnimConfig_TypeDefinitionIndex = 18532;
+	inline static constexpr unsigned int CakeRaceOwlbertAnimConfig_TypeDefinitionIndex = 19152;
 
 	class CakeRaceOwlbertAnimConfig : public ::RPG::GameCore::JsonConfig
 	{

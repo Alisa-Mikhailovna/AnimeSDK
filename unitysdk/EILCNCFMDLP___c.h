@@ -4,18 +4,18 @@
 class EILCNCFMDLP;
 namespace System { class Object; }
 
-#define EILCNCFMDLP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F58ECC0)
-#define EILCNCFMDLP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F58ED00)
-#define EILCNCFMDLP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F58ED10)
+#define EILCNCFMDLP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2045ECB0)
+#define EILCNCFMDLP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2045ECF0)
+#define EILCNCFMDLP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2045ED00)
 
-inline static constexpr unsigned int EILCNCFMDLP___c_TypeDefinitionIndex = 34606;
+inline static constexpr unsigned int EILCNCFMDLP___c_TypeDefinitionIndex = 35364;
 
 	class EILCNCFMDLP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43190);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36470);
 		}
 
 		static ::System::Void _cctor()

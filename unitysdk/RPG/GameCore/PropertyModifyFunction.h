@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropertyModifyFunction_TypeDefinitionIndex = 15798;
+	inline static constexpr unsigned int PropertyModifyFunction_TypeDefinitionIndex = 16168;
 
 	enum class PropertyModifyFunction : ::System::Int32
 	{

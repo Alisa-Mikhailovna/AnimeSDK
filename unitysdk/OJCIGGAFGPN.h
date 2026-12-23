@@ -1,15 +1,15 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OJCIGGAFGPN_TypeDefinitionIndex = 31485;
+inline static constexpr unsigned int OJCIGGAFGPN_TypeDefinitionIndex = 32243;
 
 	enum class OJCIGGAFGPN : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		AMBKBNMKIGP = 7335,
-		OBHHEJONGKJ = 7338,
-		HNAJMPLBNLF = 7350,
-		JFMFEFGAIBK = 7342,
-		KMDMCLGPIBC = 7348,
-		PFNIJFANCIE = 7334,
+		KMDMCLGPIBC = 7311,
+		OBHHEJONGKJ = 7301,
+		HNAJMPLBNLF = 7344,
+		JFMFEFGAIBK = 7316,
+		AMBKBNMKIGP = 7315,
+		PFNIJFANCIE = 7313,
 	};
